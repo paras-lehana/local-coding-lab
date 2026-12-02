@@ -1,0 +1,652 @@
+"""Collect a bounded native-context diagnostic on one owned Dhir server.
+
+This is inline supplied-context collection, not a file-tool or quality grader.
+Only the coordinator runs it after reviewing a recovery authorization. Inputs,
+tokenizer evidence, streams and memory observations remain in a fresh directory.
+"""
+from __future__ import annotations
+
+import argparse
+from datetime import datetime, timezone
+import hashlib
+import json
+import math
+from pathlib import Path
+import re
+import subprocess
+import sys
+import time
+from typing import Any, Callable, Optional
+import urllib.request
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+import benchmark  # noqa: E402
+import lab  # noqa: E402
+import trial  # noqa: E402
+from scripts import run_file_probe_candidate as file_probe  # noqa: E402
+from scripts import run_indic_candidate as owner  # noqa: E402
+
+FIXTURE = ROOT / "benchmarks/fixtures/context-ladder-v1"
+CHECKS = ROOT / "benchmarks/checks/context-ladder-v1.json"
+TARGETS = (1024, 4096, 8192, 12288)
+VARIANTS = ("cold", "repeat", "middle-edit", "omitted-history")
+OUTPUT_TOKENS = 1024
+MARGIN_TOKENS = 128
+NATIVE_CONTEXT = 16384
+TOLERANCE = 32
+FILLER_WORDS = (
+    "archive", "paper", "stone", "window", "garden", "ribbon", "shelf",
+    "cloud", "pencil", "basket", "meadow", "linen", "cabinet", "harbor",
+    "notebook", "copper", "lantern", "willow", "canvas", "marble",
+)
+
+
+def text_hash(text: str) -> str:
+    """Hash the exact UTF-8 text representation, without platform newlines."""
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def load_fixture() -> tuple[dict, str, dict]:
+    """Load pinned public input strings; never expose the separate rubric."""
+    pins = lab.read_json(FIXTURE / "fingerprints.json")
+    if (pins.get("fixture_id") != "context-ladder-v1"
+            or pins.get("version") != 1
+            or set(pins.get("files", {})) != {"facts.json", "prompt.txt"}):
+        raise ValueError("Unexpected context fixture fingerprint contract")
+    for name, expected in pins["files"].items():
+        path = owner.physical_path(FIXTURE / name)
+        if lab.digest(path) != expected:
+            raise ValueError("Context fixture bytes changed: " + name)
+    if lab.digest(owner.physical_path(CHECKS)) != pins["grader_only_sha256"]:
+        raise ValueError("Context fixture rubric fingerprint changed")
+    facts = lab.read_json(FIXTURE / "facts.json")
+    prompt = (FIXTURE / "prompt.txt").read_text(encoding="utf-8")
+    if (facts.get("fixture_id") != "context-ladder-v1"
+            or facts.get("version") != 1
+            or set(facts.get("blocks", {})) != {"beginning", "middle", "end"}
+            or not isinstance(facts.get("omitted_prompt"), str)
+            or not facts["omitted_prompt"].strip() or not prompt.strip()):
+        raise ValueError("Invalid context fixture source contract")
+    paths = set()
+    for block in facts["blocks"].values():
+        if (not isinstance(block, dict) or set(block) != {"path", "text"}
+                or any(not isinstance(v, str) or not v for v in block.values())
+                or not re.fullmatch(r"docs/[a-z0-9/-]+\.md", block["path"])
+                or block["path"] in paths):
+            raise ValueError("Invalid or duplicate synthetic source path")
+        paths.add(block["path"])
+    edit = facts.get("middle_edit", {})
+    if (set(edit) != {"old", "new"}
+            or any(not isinstance(v, str) or not v for v in edit.values())
+            or edit["old"] == edit["new"]
+            or facts["blocks"]["middle"]["text"].count(edit["old"]) != 1
+            or edit["new"] in json.dumps(facts["blocks"])):
+        raise ValueError("Middle intervention must replace one exact fact")
+    return facts, prompt, {
+        "files": pins["files"], "grader_only_sha256": pins["grader_only_sha256"],
+        "fingerprints_sha256": lab.digest(FIXTURE / "fingerprints.json"),
+        "delivery": "inline supplied sources; no file tools",
+    }
+
+
+def document(facts: dict, question: str, words: int,
+             edited: bool = False) -> tuple[str, dict]:
+    """Insert fixed source blocks in one deterministic neutral filler sequence."""
+    if type(words) is not int or not 0 <= words <= 32768:
+        raise ValueError("Invalid filler size")
+    filler = [FILLER_WORDS[i % len(FILLER_WORDS)] for i in range(words)]
+    cuts = (0, words * 5 // 100, words // 2, words * 95 // 100, words)
+    pieces = ["Supplied source bundle. Archive padding is background text.\n"]
+    offsets = {}
+    for index, name in enumerate(("beginning", "middle", "end")):
+        pieces.append(" ".join(filler[cuts[index]:cuts[index + 1]]) + "\n\n")
+        block = facts["blocks"][name]
+        text = block["text"]
+        if name == "middle" and edited:
+            text = text.replace(facts["middle_edit"]["old"],
+                                facts["middle_edit"]["new"], 1)
+        offsets[name] = len("".join(pieces))
+        pieces.append(f"File: {block['path']}\n{text}\n\n")
+    pieces.append(" ".join(filler[cuts[3]:cuts[4]]))
+    pieces.append("\n\nEnd of supplied source bundle.\n\n" + question)
+    return "".join(pieces), offsets
+
+
+def fit_input(target: int, build: Callable[[int], tuple[str, dict]],
+              measure: Callable[[str], dict]) -> tuple[str, dict, int]:
+    """Use bounded tokenizer-backed search, then require declared tolerance."""
+    if target not in TARGETS:
+        raise ValueError("Only the four predeclared input targets are allowed")
+    low, high = 0, target * 2
+    best = None
+    for _ in range(17):
+        if low > high:
+            break
+        count = (low + high) // 2
+        text, offsets = build(count)
+        measured = measure(text)
+        tokens = measured["count"]
+        if abs(tokens - target) <= TOLERANCE:
+            return text, measured | {"source_character_offsets": offsets}, count
+        if tokens <= target:
+            best = (text, measured | {"source_character_offsets": offsets},
+                    count)
+            low = count + 1
+        else:
+            high = count - 1
+    if best is not None and abs(best[1]["count"] - target) <= TOLERANCE:
+        return best
+    raise ValueError("Could not fit rendered input within32tokens of target")
+
+
+def validate_capacity(profile: dict, props: dict,
+                      targets: list[int]) -> int:
+    """Require the reviewed Dhir native bound and real one-slot capacity."""
+    args = profile["args"]
+    context = int(args[args.index("--ctx-size") + 1])
+    actual = props.get("default_generation_settings", {}).get("n_ctx")
+    if (profile["model"] not in {"dhir-2b-q4", "dhir-2b-q8"}
+            or context not in {4096, NATIVE_CONTEXT}
+            or type(actual) is not int or actual != context
+            or props.get("total_slots") != 1
+            or "--no-context-shift" not in args
+            or "--metrics" not in args
+            or args[args.index("--verbosity") + 1] != "4"
+            or any("rope" in arg for arg in args)
+            or not targets or targets != sorted(set(targets))
+            or any(t not in TARGETS for t in targets)):
+        raise ValueError("Native Dhir one-slot telemetry contract differs")
+    if any(t + TOLERANCE + OUTPUT_TOKENS + MARGIN_TOKENS > actual
+           for t in targets):
+        raise ValueError("Input target plus output reserve exceeds real slot")
+    return actual
+
+
+class LiveSession:
+    """Check current ownership and shared finite budgets around every API call."""
+
+    def __init__(self, output: Path, launcher: Any, baseline: str,
+                 end_time: float) -> None:
+        self.output = output
+        self.launcher = launcher
+        self.baseline = baseline
+        self.end_time = end_time
+        self.next_event_check = time.monotonic()
+
+    def live(self, cap: float = 15) -> float:
+        """Return a bounded remaining timeout, failing closed on guard loss."""
+        if (self.launcher.poll() is not None
+                or (self.output / "stop.request").exists()):
+            raise RuntimeError("Owned engine unavailable during context ladder")
+        if time.monotonic() >= self.next_event_check:
+            lab.check_hardware_events(self.baseline)
+            self.next_event_check = time.monotonic() + 30
+        remaining = self.end_time - time.monotonic()
+        if remaining <= 0:
+            raise TimeoutError("Context ladder total job budget expired")
+        return min(cap, remaining)
+
+    def api(self, route: str, payload: Optional[dict] = None) -> Any:
+        """Use loopback-only, no-proxy/no-redirect existing JSON requests."""
+        value = trial.request_json(owner.ENDPOINT, route, payload,
+                                   timeout=self.live())
+        self.live()
+        return value
+
+    def tokens(self, text: str) -> list[int]:
+        """Preserve token IDs; special tokens are already in rendered text."""
+        result = self.api("/tokenize", {"content": text, "add_special": False,
+                                        "parse_special": True})
+        ids = result.get("tokens")
+        if (not isinstance(ids, list) or len(ids) > NATIVE_CONTEXT * 4
+                or any(type(t) is not int or t < 0 for t in ids)):
+            raise ValueError("Tokenizer returned invalid token IDs")
+        return ids
+
+    def measure(self, text: str) -> dict:
+        """Count all rendered chat/template tokens before sending a request."""
+        rendered = self.api("/apply-template", {
+            "messages": [{"role": "user", "content": text}]})
+        prompt = rendered.get("prompt")
+        if not isinstance(prompt, str) or not prompt:
+            raise ValueError("Template endpoint returned no rendered prompt")
+        ids = self.tokens(prompt)
+        return {"count": len(ids), "token_ids": ids, "rendered": prompt,
+                "rendered_sha256": text_hash(prompt),
+                "input_text_sha256": text_hash(text),
+                "tokenizer_policy": "rendered; add_special=false; "
+                                    "parse_special=true"}
+
+
+def wait_ready(session: LiveSession, profile: dict, state: dict) -> None:
+    """Bound readiness by both the600s stage and remaining job allowance."""
+    started = time.monotonic()
+    old_end = session.end_time
+    session.end_time = min(old_end, started + 600)
+    try:
+        while True:
+            session.live()
+            try:
+                health = session.api("/health")
+                models = session.api("/v1/models")
+            except (OSError, ValueError):
+                time.sleep(min(1, session.live()))
+                continue
+            if health.get("status") != "ok":
+                time.sleep(min(1, session.live()))
+                continue
+            owner.indic.validate_ready(health, models, profile["alias"])
+            native = owner.owned_server_record(session.output, session.launcher)
+            state["listener_ownership"] = owner.assert_owned_listener(native)
+            state["native_process"] = native
+            break
+        state["load_seconds"] = time.monotonic() - started
+        owner.save_json(session.output / "props.json", session.api("/props"))
+        rendered = session.api("/apply-template", {
+            "messages": [{"role": "user", "content": "hi"}]})
+        owner.save_json(session.output / "default-template-probe.json", rendered)
+        prompt = rendered.get("prompt")
+        probe = profile.get("template_probe", {})
+        if (not isinstance(prompt, str) or not prompt
+                or any(s not in prompt for s in probe.get("contains", []))
+                or any(s in prompt for s in probe.get("excludes", []))):
+            raise ValueError("Effective template does not match profile probe")
+    finally:
+        session.end_time = old_end
+
+
+def snapshot(session: LiveSession, native_pid: int, path: Path) -> dict:
+    """Keep allocator capacity, retained tokens and physical counters distinct."""
+    session.live()
+    result = {"captured_utc": datetime.now(timezone.utc).isoformat(),
+              "system": lab.memory_snapshot(),
+              "server_process": lab.process_memory(native_pid),
+              "occupancy_note": "Slot n_prompt_tokens is a retained-token "
+                                "proxy, not physical KV-used bytes"}
+    for name, route in (("slots", "/slots"), ("props", "/props")):
+        try:
+            result[name] = session.api(route)
+        except (OSError, ValueError) as exc:
+            result[name + "_unavailable"] = str(exc)
+    try:
+        opener = urllib.request.build_opener(urllib.request.ProxyHandler({}),
+                                             benchmark.NoRedirect())
+        with opener.open(owner.ENDPOINT.removesuffix("/v1") + "/metrics",
+                         timeout=session.live()) as response:
+            raw = response.read(2 * 1024 * 1024 + 1)
+        if len(raw) > 2 * 1024 * 1024:
+            raise ValueError("Metrics response exceeds2MiB")
+        metrics = raw.decode("utf-8")
+        metrics_path = path.with_suffix(".metrics.txt")
+        with metrics_path.open("x", encoding="utf-8", newline="\n") as out:
+            out.write(metrics)
+        result["metrics"] = {"path": metrics_path.name,
+                             "sha256": text_hash(metrics)}
+    except (OSError, ValueError) as exc:
+        result["metrics_unavailable"] = str(exc)
+    session.live()
+    owner.save_json(path, result)
+    return result
+
+
+def allocation_evidence(output: Path) -> dict:
+    """Extract raw logged KV capacity lines without fabricating occupied bytes."""
+    logs = list((output / "server/runs").glob("*/server.log"))
+    if len(logs) != 1:
+        return {"status": "unavailable", "reason": "No unique server log"}
+    lines = logs[0].read_text(encoding="utf-8", errors="replace").splitlines()
+    selected = [{"line": i + 1, "text": line}
+                for i, line in enumerate(lines)
+                if "KV buffer size" in line
+                or ("llama_kv_cache:" in line and "cells" in line)]
+    return {"status": "observed" if selected else "unavailable",
+            "log": str(logs[0].relative_to(output)),
+            "log_sha256_at_capture": lab.digest(logs[0]), "lines": selected,
+            "note": "Allocation log evidence only; no physical used-byte "
+                    "gauge or attribution of system-memory deltas"}
+
+
+def collect_case(session: LiveSession, native_pid: int, name: str,
+                 text: str, measured: dict, alias: str, context: int,
+                 deadline: float, cache: bool,
+                 output_tokens: int = OUTPUT_TOKENS) -> dict:
+    """Freeze and bound a whole streamed request; partial work stays unscored."""
+    if measured["count"] + OUTPUT_TOKENS + MARGIN_TOKENS > context:
+        raise ValueError("Actual rendered input plus reserve exceeds slot")
+    case = session.output / "cases" / name
+    case.mkdir(parents=True, exist_ok=False)
+    owner.save_json(case / "tokens.json", measured)
+    payload = owner.indic.make_payload(text, alias, max_tokens=output_tokens)
+    payload["cache_prompt"] = cache
+    seconds = session.live(deadline)
+    request = case / "request.json"
+    response = case / "response.json"
+    owner.save_json(request, {"endpoint": owner.ENDPOINT, "payload": payload,
+                             "deadline": seconds,
+                             "response_file": str(response)})
+    snapshot(session, native_pid, case / "before.json")
+    started = time.monotonic()
+    receipt = {"id": name, "status": "running", "scored": False,
+               "input_tokens_measured": measured["count"],
+               "request_sha256": lab.digest(request),
+               "tokens_sha256": lab.digest(case / "tokens.json"),
+               "cache_requested": cache, "max_output_tokens": output_tokens,
+               "declared_case_deadline_seconds": deadline,
+               "worker_socket_timeout_seconds": seconds}
+    owner.save_json(case / "collection.json", receipt)
+    try:
+        outer_cap = session.live(deadline)
+        receipt["enforced_outer_cap_seconds"] = outer_cap
+        receipt["deadline_scope"] = (
+            "remaining-job-budget" if outer_cap < deadline else "whole-case")
+        owner.save_json(case / "collection.json", receipt)
+        code = owner.collect_child(
+            [sys.executable, "-u", str(owner.WORKER), "--worker", str(request)],
+            case / "worker.log", session.launcher,
+            session.output / "stop.request", outer_cap)
+        body = lab.read_json(response) if response.exists() else None
+        classified = owner.indic.classify_response(
+            body, f"worker_exit_{code}" if code else None)
+        usage = body.get("usage", {}) if isinstance(body, dict) else {}
+        usage = usage if isinstance(usage, dict) else {}
+        actual = usage.get("prompt_tokens")
+        calibrated = type(actual) is int and actual == measured["count"]
+        receipt.update(
+            status="collected" if classified["status"] == "complete"
+            and calibrated else "collection-stopped",
+            classification=classified, worker_returncode=code,
+            token_count_calibrated=calibrated, reported_prompt_tokens=actual,
+            usage=usage, timings=body.get("timings") if body else None,
+            benchmark=body.get("benchmark") if body else None,
+            response_sha256=lab.digest(response) if response.exists() else None,
+            limitation="Completion is not correctness; no grading performed")
+        if not calibrated:
+            receipt["token_count_error"] = (
+                "Usage and rendered count differ; stop, inspect policy, "
+                "do not silently relabel the rung")
+        details = usage.get("prompt_tokens_details")
+        cached = (details.get("cached_tokens")
+                  if isinstance(details, dict) else None)
+        if type(cached) is not int:
+            timings = body.get("timings") if isinstance(body, dict) else None
+            cached = timings.get("cache_n") if isinstance(timings, dict) else None
+        receipt["observed_cached_tokens"] = cached
+        receipt["reuse_observation"] = (
+            "reuse-observed" if type(cached) is int and cached > 0
+            else "reuse-not-observed" if cached == 0 else "unavailable")
+        receipt["cold_cache_control_verified"] = (
+            cached == 0 if not cache else None)
+        if not cache and (type(cached) is not int or cached != 0):
+            receipt.update(status="collection-stopped", cache_control_error=
+                           "Cold-request cache count is missing or nonzero")
+    except BaseException as exc:
+        receipt.update(status=("job-budget-exhausted"
+                       if receipt.get("deadline_scope") == "remaining-job-budget"
+                       else "deadline") if isinstance(exc, TimeoutError)
+                       else "infrastructure-stopped",
+                       reason=f"{type(exc).__name__}: {exc}")
+        raise
+    finally:
+        receipt["wall_seconds"] = time.monotonic() - started
+        receipt["before_sha256"] = lab.digest(case / "before.json")
+        try:
+            snapshot(session, native_pid, case / "after.json")
+            receipt["after_sha256"] = lab.digest(case / "after.json")
+        except Exception as exc:
+            receipt["after_unavailable"] = str(exc)
+        owner.save_json(case / "collection.json", receipt)
+    return receipt
+
+
+def ladder(session: LiveSession, state: dict, facts: dict, question: str,
+           targets: list[int], context: int, deadline: float,
+           checkpoint: Callable[[], None]) -> None:
+    """Run cold/repeat/edit/omission sequentially, checkpointing each outcome."""
+    pid, alias = state["native_process"]["pid"], state["profile"]["alias"]
+    state["planned_cases"] = [f"{t}-{v}" for t in targets for v in VARIANTS]
+    state["cases"] = []
+    state["not_run"] = list(state["planned_cases"])
+    checkpoint()
+    (session.output / "prepared").mkdir(exist_ok=False)
+    for target in targets:
+        # A separate preparation deadline cannot consume the generation budget.
+        previous_end = session.end_time
+        session.end_time = min(previous_end, time.monotonic() + 180)
+        try:
+            text, measured, words = fit_input(
+                target, lambda n: document(facts, question, n), session.measure)
+            measured["target"] = target
+            measured["filler_words"] = words
+            positions = {}
+            user_tokens = len(session.tokens(text))
+            bundle_end = text.index("\n\nEnd of supplied source bundle.")
+            source_tokens = len(session.tokens(text[:bundle_end]))
+            measured["source_bundle_tokens"] = source_tokens
+            for key, offset in measured["source_character_offsets"].items():
+                position = len(session.tokens(text[:offset]))
+                positions[key] = {"prefix_tokens": position,
+                                  "fraction_of_user_text":
+                                  position / max(1, user_tokens),
+                                  "fraction_of_source_bundle":
+                                  position / max(1, source_tokens)}
+            measured["fact_positions"] = positions
+            edited, _ = document(facts, question, words, edited=True)
+            edited_measure = session.measure(edited)
+            edited_measure["edit_delta_tokens"] = (
+                edited_measure["count"] - measured["count"])
+            omitted_measure = session.measure(facts["omitted_prompt"])
+        finally:
+            session.end_time = previous_end
+        prepared = session.output / "prepared" / f"{target}.json"
+        owner.save_json(prepared, {
+            "target": target, "cold_repeat_text": text,
+            "cold_repeat_measurement": measured, "middle_edit_text": edited,
+            "middle_edit_measurement": edited_measure,
+            "omitted_text": facts["omitted_prompt"],
+            "omitted_measurement": omitted_measure,
+            "grading": "not performed; no expected answers loaded"})
+        state.setdefault("prepared_inputs", []).append({
+            "target": target, "sha256": lab.digest(prepared)})
+        checkpoint()
+        for variant in VARIANTS:
+            name = f"{target}-{variant}"
+            selected_text, selected_measure = (
+                (edited, edited_measure) if variant == "middle-edit" else
+                (facts["omitted_prompt"], omitted_measure)
+                if variant == "omitted-history" else (text, measured))
+            state["current_case"] = name
+            checkpoint()
+            try:
+                result = collect_case(
+                    session, pid, name, selected_text, selected_measure, alias,
+                    context, deadline, variant in {"repeat", "middle-edit"})
+            except BaseException:
+                receipt = session.output / "cases" / name / "collection.json"
+                if receipt.exists():
+                    state["cases"].append(lab.read_json(receipt))
+                    state["not_run"].remove(name)
+                checkpoint()
+                raise
+            state["cases"].append(result)
+            state["not_run"].remove(name)
+            state.pop("current_case", None)
+            checkpoint()
+            if result["status"] != "collected":
+                state["status"] = "collection-stopped"
+                return
+    state["status"] = "collected"
+
+
+def execute(args: argparse.Namespace) -> int:
+    """Own the guard lifetime, preserve every attempt, then request normal stop."""
+    if sys.platform != "win32":
+        raise ValueError("Owned context controller requires Windows")
+    if (not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_.-]*", args.profile)
+            or not math.isfinite(args.deadline) or not 0 < args.deadline <= 600
+            or not math.isfinite(args.job_seconds)
+            or not 1200 <= args.job_seconds <= 10800):
+        raise ValueError("Require profile name, case cap<=600s, job1200..10800s")
+    profile_path = ROOT / "profiles" / (args.profile + ".json")
+    profile = lab.read_json(profile_path)
+    requested_ctx = int(profile["args"][
+        profile["args"].index("--ctx-size") + 1])
+    # The same validation repeats with real /props after load.
+    validate_capacity(profile, {"default_generation_settings": {
+        "n_ctx": requested_ctx}, "total_slots": 1}, args.targets)
+    auth_path = owner.physical_path(args.authorization)
+    authorization = lab.read_json(auth_path)
+    baseline = owner.validate_authorization(authorization, args.profile)
+    runtime = owner.physical_path(args.runtime)
+    model = owner.physical_path(args.model_path)
+    output = owner.physical_path(args.output, must_exist=False)
+    if not runtime.is_dir() or not model.is_file():
+        raise ValueError("Runtime directory/model file missing")
+    engines = list(runtime.rglob("llama-server.exe"))
+    if len(engines) != 1:
+        raise ValueError("Runtime must contain exactly one server executable")
+    binaries = [engines[0], *engines[0].parent.glob("*.dll")]
+    for binary in binaries:
+        owner.physical_path(binary)
+    lab.check_stop_floors(profile)
+    lab.check_reasoning_settings(profile)
+    spec = lab.model_spec(profile["model"])
+    for artifact, _ in lab.model_artifact_paths(model, spec):
+        owner.physical_path(artifact)
+    facts, question, pins = load_fixture()
+    output.mkdir(parents=True, exist_ok=False)
+    record = output / "owned-context-ladder.json"
+    state = {
+        "status": "preflight", "started_utc": datetime.now(
+            timezone.utc).isoformat(), "fixture_id": "context-ladder-v1",
+        "cohort": "diagnostic", "profile_name": args.profile,
+        "profile": profile, "profile_sha256": lab.digest(profile_path),
+        "authorization": authorization,
+        "authorization_sha256": lab.digest(auth_path), "fixture_pins": pins,
+        "model_path": str(model), "runtime_path": str(runtime),
+        "expected_model_spec": spec, "deadline_seconds": args.deadline,
+        "job_seconds": args.job_seconds, "targets": args.targets,
+        "normal_stop_reserve_seconds": 90,
+        "output_tokens": OUTPUT_TOKENS, "context_margin": MARGIN_TOKENS,
+        "requested_seed": 73, "requested_temperature": 0,
+        "reasoning_budget": None, "grading": "not performed",
+        "planned_cases": [f"{t}-{v}" for t in args.targets for v in VARIANTS],
+        "not_run": [f"{t}-{v}" for t in args.targets for v in VARIANTS],
+        "cases": [],
+        "resume": "Fresh directory only; completed receipts immutable. "
+                  "No automatic retries or promotion.",
+        "code_hashes": {str(p.relative_to(ROOT)): lab.digest(p) for p in (
+            Path(__file__), Path(owner.__file__), Path(file_probe.__file__),
+            ROOT / "lab.py", ROOT / "benchmark.py", owner.WORKER)},
+    }
+    owner.save_json(record, state)
+    launcher = None
+    # Reserve the existing guard's45s normal-stop allowance plus telemetry.
+    job_end = time.monotonic() + args.job_seconds - 90
+
+    def budget_digest(path: Path) -> str:
+        """Check budget around each finite local file hash before any launch."""
+        if time.monotonic() >= job_end:
+            raise TimeoutError("Preflight exhausted the job budget")
+        value = lab.digest(path)
+        if time.monotonic() >= job_end:
+            raise TimeoutError("Preflight hash exhausted the job budget")
+        return value
+
+    try:
+        owner.ensure_no_engines(output)
+        lab.check_hardware_events(baseline)
+        state["preflight"] = lab.memory_snapshot()
+        lab.check_memory(state["preflight"], profile, loading=True)
+        state["runtime_binary_sha256"] = {
+            path.name: budget_digest(path) for path in binaries}
+        state["catalog_sha256"] = {
+            name: budget_digest(ROOT / "catalog" / name)
+            for name in ("models.json", "runtime.json")}
+        interpreter = owner.guard_python()
+        state["guard_python"] = {"path": str(interpreter),
+                                 "sha256": budget_digest(interpreter)}
+        command = [str(interpreter), "-I", "-u", str(ROOT / "lab.py"),
+                   "--data-dir", str(output / "server"), "run", "--profile",
+                   args.profile, "--runtime-dir", str(runtime), "--model-path",
+                   str(model), "--port", str(owner.PORT), "--stop-file",
+                   str(output / "stop.request"), "--experimental", "--apply"]
+        state["launcher_command"] = command
+        owner.save_json(record, state)
+        if time.monotonic() >= job_end:
+            raise TimeoutError("Preflight exhausted the job budget")
+        with (output / "launcher.log").open("xb") as handle:
+            launcher = subprocess.Popen(command, cwd=ROOT, stdout=handle,
+                                         stderr=handle,
+                                         creationflags=owner.WINDOWLESS)
+        state.update(status="loading", launcher_pid=launcher.pid)
+        owner.save_json(record, state)
+        session = LiveSession(output, launcher, baseline, job_end)
+        wait_ready(session, profile, state)
+        context = validate_capacity(profile, lab.read_json(
+            output / "props.json"), args.targets)
+        session.live()
+        snapshot(session, state["native_process"]["pid"],
+                 output / "loaded-empty.json")
+        owner.save_json(output / "allocation-loaded.json",
+                        allocation_evidence(output))
+        # Plain greeting remains a separate64-token diagnostic qualification.
+        state["hi-cold"] = collect_case(
+            session, state["native_process"]["pid"], "greeting", "hi",
+            session.measure("hi"), profile["alias"], context, 600, False, 64)
+        if state["hi-cold"]["status"] != "collected":
+            raise RuntimeError("Greeting incomplete under its declared caps")
+        state["status"] = "collecting-context-ladder"
+        owner.save_json(record, state)
+        ladder(session, state, facts, question, args.targets, context,
+               args.deadline, lambda: owner.save_json(record, state))
+    except BaseException as exc:
+        state.update(status="failed", reason=f"{type(exc).__name__}: {exc}")
+    finally:
+        if launcher is not None:
+            try:
+                state["owned_stop"] = owner.stop_server(output, launcher)
+            except Exception as exc:
+                state.update(status="cleanup-required",
+                             cleanup_error=f"{type(exc).__name__}: {exc}")
+        try:
+            state["allocation_evidence"] = allocation_evidence(output)
+        except Exception as exc:
+            state["allocation_evidence"] = {"status": "unavailable",
+                                            "reason": str(exc)}
+        try:
+            lab.check_hardware_events(baseline)
+            state["new_hardware_event"] = False
+        except Exception as exc:
+            state.update(status="hardware-review-required",
+                         hardware_error=str(exc))
+        try:
+            state["postflight"] = lab.memory_snapshot()
+        except Exception as exc:
+            state["postflight_error"] = str(exc)
+        state["finished_utc"] = datetime.now(timezone.utc).isoformat()
+        owner.save_json(record, state)
+    print(json.dumps({key: state.get(key) for key in (
+        "status", "reason", "cleanup_error", "hardware_error", "not_run")},
+                     indent=2))
+    return 0 if state["status"] == "collected" else 2
+
+
+def main(argv: Optional[list[str]] = None) -> int:
+    """Require explicit identities; a4K profile must select only target1024."""
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--profile", required=True)
+    for name in ("runtime", "model-path", "output", "authorization"):
+        parser.add_argument("--" + name, type=Path, required=True)
+    parser.add_argument("--targets", type=int, nargs="+", default=list(TARGETS))
+    parser.add_argument("--deadline", type=float, default=600)
+    parser.add_argument("--job-seconds", type=float, default=10800)
+    try:
+        return execute(parser.parse_args(argv))
+    except (OSError, ValueError, KeyError, IndexError) as exc:
+        print("Cannot start context ladder: " + str(exc), file=sys.stderr)
+        return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

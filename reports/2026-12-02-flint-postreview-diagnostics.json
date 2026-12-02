@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-02",
+  "model": "Recursive Flint40B-A2.5B",
+  "weights": "UD-Q3_K_XL",
+  "profile": "profiles/flint-q3xl-private72k-native-u128.json",
+  "scope": "Post-review isolated execution of previously collected unchanged code; no new inference. These diagnostic groups do not alter original frozen denominators.",
+  "diagnostics": [
+    {
+      "id": "pool-edge",
+      "summary": "Empty/invalid-limit controls pass. Nonempty pool remains unresolved; zero worker invocations. Set.length used instead of Set.size.",
+      "raw_receipt": "local-data/2026-11-10-resumed/flint-native72-pool-edge-result.json",
+      "raw_sha256": "e71be09cd962a01087291a043e5b59ec8f0cab8b399b6648e834d91c9fbf7f04",
+      "result": {
+        "status": "exited",
+        "returncode": 1,
+        "stdout": "{\"diagnostic\":\"post-review-set-size\",\"controlsPassed\":true,\"empty\":[],\"invalidLimitRejected\":true,\"result\":{\"settled\":false},\"calls\":0,\"unhandledRejections\":[]}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "id": "ttl-nan",
+      "summary": "Finite-expiry control passes; NaN duration is accepted instead of raising ValueError.",
+      "raw_receipt": "local-data/2026-11-10-resumed/flint-native72-ttl-nan-result.json",
+      "raw_sha256": "fe9e1ab50ebd5eb18e7f9165b0e35fcdbe38a2a4c08d32a7fda7ccc03dc0e687",
+      "result": {
+        "probe": {
+          "status": "exited",
+          "returncode": 0,
+          "stdout": "{\"environment_keys\": [\"HOME\", \"LC_CTYPE\", \"PATH\", \"PWD\"]}\n{\"isolated_network\": true, \"no_host_homes\": true, \"python\": \"3.14.4\"}\n",
+          "stderr": ""
+        },
+        "limits": {
+          "wall_seconds_per_process": 20,
+          "cpu_seconds": 10,
+          "address_space_mib": 512
+        },
+        "runs": {
+          "behavior_checks.py": {
+            "status": "exited",
+            "returncode": 1,
+            "stdout": "",
+            "stderr": ".F\n======================================================================\nFAIL: test_nan_is_not_positive (__main__.DurationValidation.test_nan_is_not_positive)\nAn unordered NaN duration does not satisfy positive-number input.\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/behavior_checks.py\", line 22, in test_nan_is_not_positive\n    with self.assertRaises(ValueError):\n         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 2 tests in 0.003s\n\nFAILED (failures=1)\n"
+          },
+          "model_tests.py": {
+            "status": "exited",
+            "returncode": 0,
+            "stdout": "",
+            "stderr": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "ts-sparse",
+      "summary": "Strict TypeScript compilation passes. Dense-copy and explicit-undefined controls pass; sparse tags array is incorrectly accepted. Diagnostic2/3, not a changed frozen score.",
+      "raw_receipt": "local-data/2026-11-10-resumed/flint-native72-ts-sparse-result.json",
+      "raw_sha256": "abb76a69c59f053d22ae2aeca303e61f385d2b6f84820f50a7a1f69d47eb9173",
+      "result": {
+        "probe": {
+          "status": "exited",
+          "returncode": 0,
+          "stdout": "Separate network/process namespaces; no host homes or drives; input files read-only\n",
+          "stderr": ""
+        },
+        "runs": {
+          "typescript": {
+            "status": "exited",
+            "returncode": 1,
+            "stdout": "{\"compile_code\": 0, \"stdout\": \"\", \"stderr\": \"\"}\n{\"diagnostic\":\"post-review-sparse-tags-not-frozen-score\",\"passed\":2,\"total\":3,\"checks\":[{\"name\":\"dense string tags are accepted and copied\",\"passed\":true},{\"name\":\"a sparse tags array is rejected as not all strings\",\"passed\":false,\"error\":\"AssertionError [ERR_ASSERTION]: Missing expected exception (TypeError).\"},{\"name\":\"explicit undefined tag is rejected\",\"passed\":true}]}\n",
+            "stderr": ""
+          },
+          "sqlite": {
+            "status": "exited",
+            "returncode": 0,
+            "stdout": "{\"groups\": [{\"name\": \"data and event preservation\", \"passed\": true}, {\"name\": \"foreign key restoration\", \"passed\": true}, {\"name\": \"tenant-scoped uniqueness\", \"passed\": true}, {\"name\": \"attempt constraints and default\", \"passed\": true}, {\"name\": \"referential integrity enforcement\", \"passed\": true}, {\"name\": \"migration transaction\", \"passed\": true}], \"passed\": 6, \"total\": 6}\n",
+            "stderr": ""
+          }
+        },
+        "limits": {
+          "typescript_virtual_address_mib": 8192,
+          "typescript_heap_mib": 128,
+          "typescript_wall_seconds": 60,
+          "sqlite_address_mib": 512,
+          "sqlite_wall_seconds": 20
+        }
+      }
+    }
+  ]
+}

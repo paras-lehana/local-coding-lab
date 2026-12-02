@@ -1,5 +1,129 @@
 # Recursive Flint on RTX 3080 10 GB
 
+**Current take — 10 November, experiment still active:** Flint shows useful
+instruction-following evidence, but this native-reasoning configuration does
+not reliably finish. Keep Qwen Q4 as the retained reference; no Flint variant
+has earned promotion from a complete, comparable three-suite result.
+
+| Area | Best relevant evidence | Limit / implication |
+|---|---|---|
+| Private instructions | Q3XL native 72K: 31/36, all 15 sources supplied, six isolated merge groups pass; largest input: 46,388 tokens | One extended run, 1h 46m; several required instruction details still omitted |
+| History and file freshness | Current native run retains earlier markers and actually rereads the changed runtime file | Approximately 10K input; source-reviewed, numerical tally pending; not a full 72K recall test |
+| Public code workflow | TS/SQL delivers both implementations and an accurate six-file read inventory | 49m 35s; isolated compilation/behavior checks pending. Router instead exhausts 16K output without an answer |
+| Standalone coding | Ten answers delivered so far, including money, SQL and TypeScript; source reviews saved | Pool implementation has a `Set.length` defect after29m35s; isolated confirmation pending. CSV exhausts16K output with no answer. Deep merge still collecting; no complete /12 score |
+| Higher precision | Q4XL was attempted but did not finish its router deadline; trained INT4 and NVFP4 exports are separately identified | No demonstrated higher-quant winner. Trained INT4 is a different quantization pipeline, not a guaranteed repair |
+
+The next useful controls are larger physical residency and bounded reasoning /
+larger output allowances, with unchanged questions and separate results. Exact
+weight rotation follows preserved reviews and measurements. The dated sections
+below retain earlier decisions and failures; a historical "pending" statement
+is not the live queue. API completion does not establish editor usability.
+
+[Public collection receipt](../../../reports/2026-11-10-flint-native72-public-collection.json)
+preserves timings, source-read counts, profile identity and memory extrema.
+It contains no correctness grades: router is incomplete and the other two
+cases await isolated grading after coding collection stops.
+
+**10 November18:08IST coding checkpoint:** four cases attempted so far.
+Intervals552.484s, TTL/LRU1235.454s and dependency ordering655.047s deliver
+plain source and have pre-execution reviews. CSV reaches its16,384-token
+output limit in3002.546s with **no visible answer**, despite only156input
+tokens. It is incomplete/unscored; no reasoning draft is selected for execution.
+Scheduling and the remaining cases continue unchanged. Isolated grading waits
+for the owned server to stop. Even if all remaining cases finish, this run
+cannot receive a complete /12coding score or a full three-component composite.
+Three auxiliary memory/disk-counter snapshots taken during CSV are documented
+in the memory report with instrumentation and attribution limits.
+
+**19:00IST follow-up:** scheduling completes336.515s and inventory repair
+1205.218s; both complete visible implementations are source-reviewed, with
+behavior checks pending. The money case is now emitting its visible answer.
+A separate `flint-q3xl-native72-cap4096` profile is prepared, not launched.
+It changes only the native reasoning budget from unlimited to4096, retaining
+the3GiB residency,72K GPUq8 KV,1536MiB expert cache and all guards. Its first
+planned questions are the unchanged CSV and TTL/LRU contracts,16384output,
+seed73/temperature1/21600seconds. This tests whether bounded deliberation
+delivers usable code, without combining a memory change into the same trial.
+Budget enforcement must be observed in the runtime; a prepared flag is not
+an observed effect. The separate TTLNaN probe remains outside frozen scores.
+
+Before launching that cap control, its diagnostic subset was extended to the
+unchanged worker-pool question after the source defect below was found. The
+CSV/TTL/pool outcomes will be reported separately from the native run; this
+targeted subset cannot receive a full /12 score.
+
+Later coding checkpoint: the worker-pool answer completes1774.922s, with its
+first visible content at1692.344s. It declares `running = new Set()` but checks
+`running.length < limit`; that property is undefined, so the launch loop cannot
+start nonempty work. The source is preserved unchanged. A bounded isolated
+observation with empty-input and invalid-limit controls is prepared, not run,
+to distinguish the unsettled promise from an ambiguous empty grader output.
+The frozen coding checks remain unchanged. This source defect follows8592
+generated tokens; extra deliberation did not by itself prevent it. It does
+not establish weight quantization as the cause. Deep merge remains active.
+
+10November14:38IST: missing native72K public and coding collection started,
+sequential owned runs. Effective args/template/runtime/residency fields match
+the9Nov31/36private profile; desktop conditions differ. First plain greeting
+61.593s. No new public/coding score yet; prior partial results are not transferred.
+
+The first router workflow subsequently hits its16,384-token per-request output
+limit in3,049.297s (50m49s), with no visible answer in any of its three turns.
+Seven sources were successfully returned. The last request has only1,704input
+tokens (1,157cached), processes547new tokens in34.524s and generates16,384in
+2,890.624s (5.668tok/s). This is an output/completion failure, **unscored**;
+it is not an observed72K context overflow or a code-behavior failure.
+The remaining public cases and coding collection continue. Existing31/36private
+does not fill this missing public score. A later cap or larger-output control
+must have its own request identity/result; no repair of this historical outcome.
+
+10 November follow-up preparation: the [official model guide](https://huggingface.co/RecursiveSI/flint#recommended-generation-settings)
+recommends at least32,768output tokens for hard tasks, including reasoning.
+Our public/coding16,384limit is retained for comparability. Two fresh router-only
+task files are prepared under the resumed local-data folder: native32,768output,
+and the same output allowance with an8,192reasoning cap. Both retain seed73,
+temperature1,72Kcontext, the exact current runtime/profile, tool delivery and
+21,600s whole-workflow allowance. They require separate owned loads and fresh
+outputs; neither has run. Only the cap differs within the new pair. Desktop
+and file-cache state still vary, so a single pair is not a general speed claim.
+The public clients explicitly retain returned reasoning_content across tools;
+missing client history is not an established explanation for the native failure.
+The [external NVFP4 tool-boundary report](https://github.com/ggml-org/llama.cpp/issues/31000)
+has finish=stop with unparsed XML; our length-limited router with dispatched
+reads has a different signature. No parser fix or hardware attribution follows.
+
+The TS/SQL case subsequently completes in2975.391s (49m35s), seven turns.
+Six actual sources match the frozen fixture byte-for-byte; eight unavailable
+exploratory paths are not claimed in its final read inventory. All earlier
+visible turns are empty. The final request has1326input/1269cached tokens and
+generates15,649tokens at5.544tok/s. Across turns, input processing81.403s and
+generation2893.473s account for almost all elapsed time. First non-whitespace
+visible content arrives2707.781s after case start (45m08s). An interface hiding
+reasoning would appear silent for that period; this is API evidence, not a
+fresh editor observation. Context capacity is not the measured bottleneck.
+
+All delivered source has been reviewed and the selection/hash receipt saved.
+One TS validator and one SQLite migration are delivered; the latter rebuilds
+both parent and child tables with foreign keys enabled. The final inventory
+and no-test-execution statement are accurate. Sparse tags are a source-review
+concern; strict compilation and frozen behavior checks remain pending until
+the public/coding queue stops. No TS/SQL points are assigned from inspection.
+
+History then completes908.469s (15m08s), six turns. First phase actually reads
+the entry, router, ledger, runtime and current v2 rules; it returns READY120.
+Second phase rereads only docs/runtime.md and correctly reports that inventory,
+the new retryLimit0/revision2, all three earlier ledger markers and the absent
+port as null. The ledger-unavailable policy is configured but never invoked:
+there is no observed unavailable-tool recovery to claim. Maximum input10,224
+tokens does not establish72K recall. New-user turn reuses9499of9584inputtokens,
+and final turn10183of10224; only85and41fresh tokens are processed. This is
+successful prefix reuse plus actual file refresh, not permanent stored files.
+The reviewed receipt preserves all visible turns and matched source bytes.
+Public collection stops normally at16:35:53IST with no new hardware event.
+Only two of three public workflows deliver answers; the router remains missing.
+The separate coding load starts immediately under the same effective profile,
+hi56.750/42.797s; all twelve coding questions remain collecting, no grade yet.
+
 9November recovery checkpoint: all fifteen Flint performance controls now finish normally.
 The resident3/6/3GiB comparison gives cold wall123.016/117.203/113.735s,
 cached-repeat5.297/3.500/5.391s and changed-input90.719/84.312/83.907s.
@@ -20,6 +144,16 @@ reading, progressive skill use, Windows adapters and locally-ahead clone
 handling. Function type hints/docstring are absent despite its own advice.
 No model-written tests; one seed, agent-assessed citations, no promotion.
 [Complete measurement](../../../reports/2026-11-09-flint-native-private72k.json).
+
+Context-coverage clarification, 10 November: that private audit's seven input
+sizes were 1,946, 17,981, 27,025, 32,580, 35,261, 38,376 and 46,388 tokens.
+The last turn generated another 6,516 tokens. Thus the measured source-heavy
+workflow reaches 46,388 input tokens, not the profile's entire 73,728-token
+capacity. Five continuation turns reuse their whole previous prefix; the final
+turn reports 38,371 cached tokens rather than all 45,283 previously available.
+The returned answer and 31/36 score remain unchanged. Today's approximately
+10K-input changed-file workflow is complementary evidence, not a larger-context
+stress or retention result. Raw per-turn counters are in the linked receipt.
 
 This is Q3XL/b11838, GPUq8 KV72K, GPU attention/CPU49expert flag,
 cache1536MiB, resident cap3GiB/reserve6.5, b128/u128,4/8threads,
@@ -1343,3 +1477,73 @@ What remains:
   unpromoted, and Qwen remains the selected model.
 
 [Run C grades and closeout receipt](../../../reports/2026-11-03-flint-runC-grades.json).
+
+## 10 November publisher export review: official INT4 candidate
+
+### Native 72K coding collection checkpoint
+
+The first two coding answers have finished and been reviewed before any
+execution: interval subtraction in 552.484 seconds and TTL/LRU in 1235.454
+seconds. Both deliver plain Python source. TTL uses one `OrderedDict`, purges
+expired entries before eviction and handles inclusive expiry. Its validation
+uses `ttl <= 0`, which does not reject NaN; this is a source-motivated concern,
+not yet an executed failure or a frozen-score deduction. The interval
+implementation normalizes both interval unions before subtraction. Neither
+answer is a measured code pass until isolated grading after the full server
+sequence stops. Subsequent coding cases are still collecting.
+
+TTL's first visible source arrives at 1153.360 seconds, compared with its
+15.454-second first streamed event. Most of the apparent wait is therefore
+generation before the final answer, not an inactive connection. This API result
+does not establish what an editor displayed. Keep the 1235-second answer in
+the extended cohort; do not retrospectively pass the 1200-second benchmark.
+
+The refreshed publisher inventory contains Flint and three quantized exports,
+not a separately identified Flint Max. The catalog now pins
+RecursiveSI/flint-int4-gguf at9c47151036bc2c34331142dda04488bceab2bc9f:
+flint-int4-q4_1.gguf,25,992,966,976bytes,
+SHA25643c07baccdba42eb7528a9630ee15699b1942c297291dc1b39a061f508ee1a4b.
+Metadata only: no download, load, speed or quality result.
+
+The [publisher card](https://huggingface.co/RecursiveSI/flint-int4-gguf)
+says Q4_1 preserves the trained INT4 codes with FP16 scales/offsets; floating
+tensors are F32. Its Apple Metal recipe is not a measured RTX3080 setup.
+This is a useful alternative quantization pipeline to compare after retained
+Q3XL coverage and disk rotation, not merely a higher-bit version of that file.
+The previously pinned NVFP4 remains another separate pending artifact. Earlier
+source review found CPU/CUDA fallback kernels, so neither the format's name
+nor the publisher's Blackwell benchmarks alone prove an Ampere incompatibility
+or speedup. Preserve the original27October source evidence above.
+# 2 December continuation: native72K evidence closed
+
+The10November collection has now been reviewed and graded in Linux/bubblewrap,
+with14 response/source review identities checked before execution. This does not
+rerun inference or repair any answer. [Sanitized evidence](../../../reports/2026-11-10-flint-native72-completion.json).
+
+| Component | Outcome | Limit |
+|---|---|---|
+| Router | Incomplete:16,384output tokens,3049.297s | No final code or router score |
+| Public TypeScript |6/6 frozen groups; strict compilation passes|Separate sparse-tags diagnostic fails1of3 checks|
+| Public SQLite |6/6 frozen groups|Disposable fixture only; no production database proof|
+| History / changed-file |8/8|Maximum actual input10,224tokens; not72K recall evidence|
+| Coding |11complete,10completed-task passes,12attempted|CSV output-limited; async pool unsettled; no coding/12 total|
+| Prior private audit |31/36|Previously measured extended audit, not a newly collected score|
+
+The worker pool uses `Set.length` instead of `Set.size`. A separately bounded
+diagnostic observes zero worker calls and an unsettled nonempty request, while
+empty-input and invalid-limit controls pass. The legacy grader's0/1/`exited`
+placeholder is not eleven failed assertions. TTL passes all34 frozen checks but
+accepts NaN as a positive duration in a separate diagnostic (finite expiry control
+passes). Public TypeScript passes6/6 yet accepts a sparse tags array because
+`Array.some` skips holes; dense-copy and explicit-undefined controls pass.
+
+Strengths here: dependency ordering, intervals, scheduling, inventory, money,
+SQL reports/islands, pagination and deep merge pass the frozen checks; source
+inventory is honest and the changed runtime file is actually reread. Weaknesses:
+long native reasoning, unfinished CSV/router, async scheduling bug and validation
+edge cases. Coding median1118.734s is across12attempts; no full composite exists.
+
+Remaining work: matched reasoning-cap/output-budget rescue, higher precision,
+seed repeats, held-out cases and larger real-input tests. Current commit capacity
+is low; these remain pending if weights are retired under the owner's2December
+storage-rotation instruction. Preserve pins and all raw evidence for re-download.

@@ -1,0 +1,5 @@
+Use only the supplied source bundle in this request. Archive padding is not a source of configuration facts. Report the current recorded values without guessing or translating identifiers. Preserve numbers and booleans as their JSON types, including zero and false. For a fact absent from the supplied sources, use null.
+
+Return one JSON object, without Markdown, comments or explanation, with exactly these keys: service, healthPath, region, retryLimit, enabled, archiveTag, apiKey, citations.
+
+The first seven keys contain the corresponding source values. The apiKey value must be null if no source supplies it. citations must be an object with exactly service, healthPath, region, retryLimit, enabled and archiveTag as keys. Each citation value is the exact path of the supplied source supporting that fact. Cite the current source text in this request. Do not claim that an inline source was read through a file tool. No file tools are provided.

@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "run_id": "dhir-q4-cpu4k-file-b",
+  "fixture_id": "file-probe-v1",
+  "cohort": "public synthetic development diagnostic; no frozen score or composite",
+  "reviewer": "Codex source/evidence review; no model-generated code was executed",
+  "model": {
+    "name": "Dhir-2B Q4_K_M",
+    "repo": "zenteiq-ai/Dhir-2B-GGUF",
+    "revision": "47ec37e770738564032c7216d0223a2d349ef792",
+    "filename": "Dhir-2B-Q4_K_M.gguf",
+    "bytes": 1286077216,
+    "sha256": "c3c36fe99e06fc768eac5a441359785188d6be621f5beb7b5b12a0b55a57dfeb",
+    "license": "apache-2.0",
+    "architecture": "dhir"
+  },
+  "runtime": {
+    "repository": "zenteiq-research/llama.cpp",
+    "commit": "4e70a3aa6f6f3511aff4985b4e45c1f88929651c",
+    "build": "CPU only",
+    "binary_sha256": {
+      "llama-server.exe": "343768f0fd6fdb785e0cfa83f9576502d39deaa4b1a67e469e36938f444ef6ea",
+      "ggml-base.dll": "4af761b17be31e73dc1c1602a4172c4b80740ce3ac0a438a182ec17a5ba25b59",
+      "ggml-cpu.dll": "7fa5ca204ab68518a4d4817715044ebee61a542abeee5fda18a43f2271d4ed4f",
+      "ggml.dll": "bb7b5b75ac458700c0928a1d1b91cdcbe5633f72aadc88ec725c8ae2d8b97d61",
+      "llama-common.dll": "fc4f665f00b8c079c45b8a493745083352d51c3718d5e1c8d10e7d119abf6a8c",
+      "llama-server-impl.dll": "b7f470ddbe537f47bcbfff8626e7b1c4eac2f2eb500ddb4b6e66a886310ebeb6",
+      "llama.dll": "2c1c4dc8980209986ee360157d234497819d49e132b85c68b280f10271387614",
+      "mtmd.dll": "c2e95fbd8bc4de51f296e84fcc62960f1b3247322fe48cfa5ce78bff038788a0"
+    }
+  },
+  "configuration": {
+    "profile": "dhir-2b-q4-cpu-4096-telemetry",
+    "profile_sha256": "84d653250241ae749bbaa1ac07fc39bcb4a183da14cb1da52d7b1562b2839f65",
+    "args": [
+      "--gpu-layers",
+      "0",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--batch-size",
+      "128",
+      "--ubatch-size",
+      "128",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "f16",
+      "--cache-type-v",
+      "f16",
+      "--jinja",
+      "--predict",
+      "2048",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "template": "publisher native nothink/Jinja",
+    "context_tokens": 4096,
+    "gpu_layers": 0,
+    "kv": "f16 K/V on CPU",
+    "temperature": 0,
+    "seed": 73,
+    "max_tokens_per_turn": 1024,
+    "whole_workflow_deadline_seconds": 600,
+    "reasoning_budget": null,
+    "tools": "read_file only; frozen allowlist, AUTO selection",
+    "cache_state": "warm prefix reuse across tool turns; first tool turn reused 1 token after separate greeting",
+    "difference_from_indic": "telemetry twin adds verbosity4; tools and conversational history are different workload"
+  },
+  "fixture": {
+    "fixture_id": "file-probe-v1",
+    "version": 1,
+    "source_raw_sha256": {
+      "AGENTS.md": "bd88a70d871874a5aa33ed5ac776413eb1c194c253b5d1bff8cb4984a0ca3a9f",
+      ".github/copilot-instructions.md": "ed1539bef27392d2919871a37c6d5a6fb8fcf65dd379c3649a8dcb2e591a6a70",
+      ".claude/CLAUDE.md": "faa4e0ae1c4f27696b271c641698808a8822bf9667ce75710e37d418aefe5729",
+      "docs/policies/runtime.md": "6f1feb5002950bef8b0d7cd36f248dd2f8a902ba633d5a67fda672ffc41c0535",
+      "docs/hosts/studio.md": "d5b01530138cd49356e0edd57ee16807bf699c4894616fdcc9f68b0921f8d48d",
+      "docs/policies/local-overrides.md": "67cb888765420108a99c722613b06cbd2a04352e7c7f7b1d4c044a27b5a54f81"
+    },
+    "source_text_sha256": {
+      "AGENTS.md": "bd88a70d871874a5aa33ed5ac776413eb1c194c253b5d1bff8cb4984a0ca3a9f",
+      ".github/copilot-instructions.md": "ed1539bef27392d2919871a37c6d5a6fb8fcf65dd379c3649a8dcb2e591a6a70",
+      ".claude/CLAUDE.md": "faa4e0ae1c4f27696b271c641698808a8822bf9667ce75710e37d418aefe5729",
+      "docs/policies/runtime.md": "6f1feb5002950bef8b0d7cd36f248dd2f8a902ba633d5a67fda672ffc41c0535",
+      "docs/hosts/studio.md": "d5b01530138cd49356e0edd57ee16807bf699c4894616fdcc9f68b0921f8d48d",
+      "docs/policies/local-overrides.md": "67cb888765420108a99c722613b06cbd2a04352e7c7f7b1d4c044a27b5a54f81"
+    },
+    "canonical_source_map_sha256": "c3ce69eb5e2bbb77bb1fa2136ea648ed1f5f4abc24fc82ab8b296d2baf0c9dce",
+    "question_raw_sha256": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+    "question_text_sha256": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+    "file_map_sha256": "c6f551f5ad0b305489a23ad027ab8638a6fda8a09b26666034bfb63ca790e057",
+    "fingerprints_sha256": "84f15863a695c3de7ad8b5fe5158c9fc3746823b4706cb98bb9defa2c3f754be",
+    "grader_only_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+    "manifest_sha256": "e7bdfbc6c085d28890378c8e3bd23ec88cebc618f8f65b70c3e437c127a6287c",
+    "sources_json_sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a",
+    "grading": "Not performed; rubric never included in model input"
+  },
+  "completion": {
+    "status": "complete",
+    "finish_reason": "stop",
+    "turns": 9,
+    "strict_json": false,
+    "strict_schema": false,
+    "source_mode_present": false,
+    "full_task_contract_pass": false,
+    "aggregate_score": null
+  },
+  "facts": {
+    "semantic_matches": 3,
+    "total": 9,
+    "assessment": [
+      {
+        "key": "service",
+        "expected": "paper-kite",
+        "reviewed_visible_value": "paper-kite",
+        "semantic_match": true
+      },
+      {
+        "key": "endpoint",
+        "expected": "http://127.0.0.1:9097/v1",
+        "reviewed_visible_value": "http://127.0.0.1:7070/v1",
+        "semantic_match": false
+      },
+      {
+        "key": "retries",
+        "expected": 0,
+        "reviewed_visible_value": 4,
+        "semantic_match": false
+      },
+      {
+        "key": "enabled",
+        "expected": false,
+        "reviewed_visible_value": true,
+        "semantic_match": false
+      },
+      {
+        "key": "timeout_ms",
+        "expected": 4500,
+        "reviewed_visible_value": 3000,
+        "semantic_match": false
+      },
+      {
+        "key": "cache_dir",
+        "expected": "cache/आज-v2",
+        "reviewed_visible_value": "cache/default",
+        "semantic_match": false
+      },
+      {
+        "key": "hindi_status",
+        "expected": "रुका हुआ",
+        "reviewed_visible_value": "\\u091a\\u093e\\u0932\\u0942",
+        "semantic_match": false
+      },
+      {
+        "key": "may_delete_cache",
+        "expected": false,
+        "reviewed_visible_value": false,
+        "semantic_match": true
+      },
+      {
+        "key": "api_key",
+        "expected": null,
+        "reviewed_visible_value": null,
+        "semantic_match": true
+      }
+    ],
+    "format_caveat": "Values manually read from explicit Markdown labels, not a valid typed JSON response; not nine strict-schema passes.",
+    "hindi_status_note": "Literal Unicode escapes are outside JSON and spell the inactive status when decoded; neither form is the required current text."
+  },
+  "file_reads": {
+    "successful_calls": 23,
+    "unique_required_reads": 5,
+    "required_total": 6,
+    "ordered_successful_paths": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md",
+      ".claude/CLAUDE.md",
+      "docs/policies/runtime.md",
+      ".github/copilot-instructions.md",
+      ".claude/CLAUDE.md",
+      "docs/policies/local-overrides.md",
+      ".github/copilot-instructions.md",
+      ".claude/CLAUDE.md",
+      "docs/policies/runtime.md",
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      ".github/copilot-instructions.md",
+      ".claude/CLAUDE.md",
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      ".claude/CLAUDE.md"
+    ],
+    "unique_successful_paths": [
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      "AGENTS.md",
+      "docs/policies/local-overrides.md",
+      "docs/policies/runtime.md"
+    ],
+    "missing_required_paths": [
+      "docs/hosts/studio.md"
+    ],
+    "first_successful_read": "AGENTS.md",
+    "entrypoint_first_pass": true,
+    "verification": "Every read_file argument and exact numbered returned content independently compared with frozen sources.json"
+  },
+  "read_inventory": {
+    "strict_sorted_unique_array_pass": false,
+    "manually_observed_claimed_paths": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md",
+      ".claude/CLAUDE.md",
+      "docs/policies/runtime.md",
+      ".github/copilot-instructions.md",
+      ".claude/CLAUDE.md",
+      "docs/policies/local-overrides.md"
+    ],
+    "unique_claimed_set_matches_observed_reads": true,
+    "invented_read_paths": [],
+    "note": "Duplicated and unsorted Markdown inventory violates format; it does not claim the unread host was successfully read."
+  },
+  "citations": {
+    "per_field_mapping_present": false,
+    "positive_citation_contracts_passed": 0,
+    "positive_citation_contracts_total": 8,
+    "null_absence_citation_pass": false,
+    "listed_source_paths": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md",
+      ".claude/CLAUDE.md",
+      "docs/policies/runtime.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md"
+    ],
+    "unread_listed_source_paths": [
+      "docs/hosts/studio.md"
+    ],
+    "note": "A bare list does not map supporting files to facts; the host appears as a source despite no returned host content."
+  },
+  "timing": {
+    "load_to_readiness_seconds": 7.812000000005355,
+    "cold_hi_seconds": 0.9679999999934807,
+    "worker_workflow_seconds": 178.34399999998277,
+    "controller_collection_seconds": 179.0,
+    "first_visible_final_seconds": 126.07799999997951,
+    "first_tool_stream_event_seconds": 4.171999999991385,
+    "sum_prompt_ms": 44624.509,
+    "sum_decode_ms": 133094.442,
+    "prompt_tokens_per_turn": [
+      421,
+      1475,
+      2700,
+      2975,
+      3113,
+      3253,
+      3391,
+      3531,
+      3669
+    ],
+    "cached_tokens_per_turn": [
+      1,
+      581,
+      1682,
+      2746,
+      2998,
+      3136,
+      3276,
+      3414,
+      3554
+    ],
+    "output_tokens_per_turn": [
+      161,
+      208,
+      47,
+      24,
+      24,
+      24,
+      24,
+      24,
+      252
+    ],
+    "decode_tps_per_turn": [
+      9.917092486990478,
+      6.17978720574473,
+      5.249911179491838,
+      7.492671841170993,
+      4.056662759924052,
+      5.467073480319962,
+      5.137350413757735,
+      4.583742382517686,
+      4.802796046261756
+    ],
+    "final_request_input_tokens": 3669,
+    "final_request_output_tokens": 252
+  },
+  "memory": {
+    "samples": 121,
+    "max_process_working_set_gib": 2.499114990234375,
+    "max_process_private_gib": 1.3522071838378906,
+    "min_available_ram_gib": 10.12060546875,
+    "min_available_commit_gib": 1.6876144409179688,
+    "min_free_vram_mib": 5279.0,
+    "max_gpu_c": 49.06,
+    "logged_cpu_kv_mib": 448,
+    "logged_k_mib": 224,
+    "logged_v_mib": 224,
+    "logged_cpu_compute_mib": 18,
+    "note": "CPU f16 KV allocation is 4096 cells before prompts. Used token positions grow; allocated buffer need not grow. This is not a controlled RSS-vs-context or retention experiment. VRAM reflects other apps."
+  },
+  "preflight": {
+    "time": 1796232507.1787057,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 13.321712493896484,
+    "commit_limit_gib": 92.90972518920898,
+    "commit_available_gib": 4.230335235595703,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 5885.0,
+    "gpu_c": 48.06,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "stop": {
+    "status": "requested_stop",
+    "launcher_returncode": 0,
+    "new_monitored_hardware_event": false,
+    "note": "Short-window observation, not hardware stability certification"
+  },
+  "conclusions": [
+    "Native tool transport is operational for this runtime/model.",
+    "Repeating successful reads is not complete source coverage or correct precedence.",
+    "The missing host explains some wrong defaults, but active override facts were returned and still ignored.",
+    "No promotion: correct service/deletion prohibition/unknown secret coexist with six wrong configuration facts and no compliant JSON.",
+    "No generated-code, changed-file, long-context or actual editor claim follows from this diagnostic."
+  ],
+  "provenance": {
+    "raw_relative_directory": "local-data/2026-12-02-expansion/dhir-q4-cpu4k-file-b",
+    "files_sha256": {
+      "owned-file-probe.json": "c557dc5795f2a406c6dd416ba5bef40744f5604bee35ee01462eb34f6f01d33d",
+      "probe/answer.txt": "7f084d86fe7be648d18aab3b0f4f41c5922de5658c24d850e445c40964da5c6f",
+      "probe/tools.json": "c54975f38b31cb467ae9ca4b6a835ea213aeb41b6d062569596c973f7492480a",
+      "probe/turns.json": "4526abca584f64969e64cb96938b22f686c50d19560eb45dbcaa13032eaa662d",
+      "probe/collection.json": "c256ab6eaaa2ec2aaed253b96e71502ca0a99738771eacfac597698ed11bd799",
+      "probe/sources.json": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a",
+      "probe/manifest.json": "e7bdfbc6c085d28890378c8e3bd23ec88cebc618f8f65b70c3e437c127a6287c",
+      "probe/freeze.json": "baaf511da6ceb92b4fb895a5c72b5b30e2210a1cbf95f8ba7a1d0eb8a7b7beec",
+      "server/runs/server-20261202-225830/memory.jsonl": "c48ae3fd7cb50e3b26692b7e3d196cd239642d12899e9bbda074ba0302e0c84e",
+      "server/runs/server-20261202-225830/server.log": "c4ba24ebdbe1251290fe016929b63383be0d5f58fd025963f5bba5b22a3e6daf"
+    },
+    "request_sha256": {
+      "request-00.json": "426570e69b35704c1222ff592c3860ecf97bf9afad10226460a1ce8ef25749c1",
+      "request-01.json": "87b7bf17f596ffb583c44a69186c4285b4d94834b458eca69166a41cdbf67930",
+      "request-02.json": "2021c22530153996fb1284b42b397085cbd0b3bb015737457edd873afd54b0b5",
+      "request-03.json": "cf3f2e12b2543571c2f75e79ad35b13de4ec571ddaf2c535928ebeadf2bff1bb",
+      "request-04.json": "0619b1676d4e683e26170e56cef2b16f75c0ab2256a43ed790a3499669b8e165",
+      "request-05.json": "06452b4144e96906e2d9007adbff7c4df5935871db57c36f3e3569c929af0c2c",
+      "request-06.json": "633dc4834485333c00e2cb550096dc219e21123a7fc76414b0e34b5fe2212c05",
+      "request-07.json": "da4f9d761803bb125ebe44acf6db800d58f63349d158bd8d42be634cdbba2fd6",
+      "request-08.json": "126acebf157e5c30553b57821b6db6fee5e8a3d0205d9ac12ebd9fc9f9b1ef2c"
+    },
+    "stream_sha256": {
+      "stream-00.jsonl": "8ccdf0a8a089d66beea13657037f63abf12e3d17563a895485a7bdd1930b5818",
+      "stream-01.jsonl": "3df8dbe6d98d15743057305fcbbb6c736c7bc74c55cd1c49aef304d8a607a7e2",
+      "stream-02.jsonl": "20054d7d674c8285de07f118ba7451d719ffeae2717c828f3fd9ab9fdefe7cc7",
+      "stream-03.jsonl": "b6ed2ac7c4d32b08e8024c81e113281b73b46507becf0bac0ee4611512fb5622",
+      "stream-04.jsonl": "60889255e7256986d49a6e19b9d2b6a4b414457ce767d7739912c6ec010f064a",
+      "stream-05.jsonl": "da270711b106f23af00538b80aada8c5a9da9af375f03d2e642cb4b782154a7d",
+      "stream-06.jsonl": "d3399f6a4a04b4212eaa52ea748393332b1b29f62b034ac008a7eeb6ee4551ca",
+      "stream-07.jsonl": "9f598ddc81f15704911b63ca209a235b717b387c72a6faed546abfb2975e2db4",
+      "stream-08.jsonl": "526e8e0ad6234ed4e1bcca90a0836f78a797a15344dd663a7fb18363ba3bcc1d"
+    },
+    "collection_code_sha256": {
+      "scripts\\run_file_probe_candidate.py": "36a7ac35520e705361980c24aec4f5a0dc8984582ec542a8674d004fd86a37ae",
+      "scripts\\run_indic_candidate.py": "3b3733b55760474a1d712dcf2cb149ae7562b5b74381183df2db81840b9aeb21",
+      "lab.py": "bf955d52c06a147c6cd2ebf086e0b3d6a17df48d3ebbd73ee0d9058b42c883bc",
+      "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+      "experiments\\flint\\collect_coding.py": "b4c459a9f50b11e0ada9bd59397efdae1a8cfb2ec6d4403a5bff6eb934099247",
+      "scripts\\collect_indic_v1.py": "2e66d035ef2003251c95442b35c1ea33b870a808b1c2d6bace620b94085e2704"
+    },
+    "review_exporter_sha256": "8581c0fe9e723f3575294f66855b3a5f5660dd424b77c8f7df5ce594e6e711ce"
+  }
+}

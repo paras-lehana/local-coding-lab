@@ -1,0 +1,58 @@
+{
+    "schema_version":  1,
+    "started_utc":  "2026-12-02T16:38:04.1033263Z",
+    "status":  "retired",
+    "apply":  true,
+    "authorization":  "2026-12-02 exact old-weight rotation; keep evidence, not permanent baseline",
+    "plan_sha256":  "87d182bf545537ff2b3f21f5544b109bc2357e4f9a8ab34c2c654f8601deab0b",
+    "free_bytes_before":  11814690816,
+    "items":  [
+                  {
+                      "id":  "qwen36-q4",
+                      "path":  "E:\\llm\\models\\Qwen3.6-35B-A3B-UD-Q4_K_M.gguf",
+                      "bytes":  22134528992,
+                      "sha256":  "ac0e2c1189e055faa36eff361580e79c5bd6f8e76bffb4ce547f167d53e31a61",
+                      "repo":  "unsloth/Qwen3.6-35B-A3B-GGUF",
+                      "revision":  "a483e9e6cbd595906af30beda3187c2663a1118c",
+                      "filename":  "Qwen3.6-35B-A3B-UD-Q4_K_M.gguf",
+                      "report":  "docs/tasks/2026-10-16-memory-and-candidate-expansion/2026-10-16-memory-context-and-expanded-model-tests-v0.4.0.md",
+                      "report_sha256":  "a293e62ac0803e4f8f5f8569b1fd7c87b5d030d9afc1d1120eb27bdee7026b02",
+                      "reason":  "Owner December2 requests report-and-rotate including old baseline; existing measured comparisons preserved, unfinished fresh reference and tuning remain pending requiring re-download.",
+                      "verified_utc":  "2026-12-02T16:37:07.9652785Z",
+                      "deleted":  true,
+                      "last_write_utc":  "2026-10-13T13:34:02.1120804Z"
+                  },
+                  {
+                      "id":  "flint-q3xl",
+                      "path":  "E:\\llm\\models\\flint-UD-Q3_K_XL.gguf",
+                      "bytes":  18494977472,
+                      "sha256":  "91b8d85ab6ff7fb095d9a972f9afa6f3fa2b9acb642867a079f3e013ea3c350c",
+                      "repo":  "unsloth/flint-GGUF",
+                      "revision":  "20468edfc38ab43d6914cc88b08cbecb05d0fc62",
+                      "filename":  "flint-UD-Q3_K_XL.gguf",
+                      "report":  "docs/tasks/2026-10-23-flint/2026-10-23-recursive-flint-v0.8.0.md",
+                      "report_sha256":  "021dd2474ce2911de1d1a3b224d0b50f2cfff3003aa2a0e24bf66c680cef547d",
+                      "reason":  "December2 completed existing native source reviews and isolated grading. Router and CSV incomplete; cap/higher-quant follow-ups remain planned, not passed. Retire for candidate rotation.",
+                      "verified_utc":  "2026-12-02T16:37:48.7399541Z",
+                      "deleted":  true,
+                      "last_write_utc":  "2026-10-26T12:38:04.3740423Z"
+                  },
+                  {
+                      "id":  "gemma4-12b-qat",
+                      "path":  "E:\\llm\\models\\gemma-4-12b-it-qat-q4_0.gguf",
+                      "bytes":  6975879296,
+                      "sha256":  "93567e57a8fe10b23569b9d9ec38cd005deedf71e29477c421a4b83f418a538b",
+                      "repo":  "google/gemma-4-12B-it-qat-q4_0-gguf",
+                      "revision":  "29d097773436b69ff9feafd636ab4cf873786537",
+                      "filename":  "gemma-4-12b-it-qat-q4_0.gguf",
+                      "report":  "docs/tasks/2026-11-10-gemma12/2026-11-10-gemma12-v0.12.0.md",
+                      "report_sha256":  "b927006a0aded42eeff12b27ece2a010bf2f40169317c7c218fb01cd83338bc7",
+                      "reason":  "Complete extended72K result and prior variants reported. Higher-quant paired follow-up remains pending; redownload reference if selected. Owner prefers space over retaining all models.",
+                      "verified_utc":  "2026-12-02T16:38:04.1033263Z",
+                      "deleted":  true,
+                      "last_write_utc":  "2026-11-09T20:23:46.8845260Z"
+                  }
+              ],
+    "finished_utc":  "2026-12-02T16:38:09.8209056Z",
+    "free_bytes_after":  59420078080
+}

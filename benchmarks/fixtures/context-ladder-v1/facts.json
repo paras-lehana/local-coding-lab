@@ -1,0 +1,23 @@
+{
+  "fixture_id": "context-ladder-v1",
+  "version": 1,
+  "blocks": {
+    "beginning": {
+      "path": "docs/policy/start.md",
+      "text": "# Service record\nservice: willow-index\nhealthPath: /ready-check\nRecord category: synthetic deployment inventory.\n"
+    },
+    "middle": {
+      "path": "docs/policy/region.md",
+      "text": "# Regional settings\nregion: amber-east-6\nretryLimit: 0\nenabled: false\nRecord category: synthetic deployment inventory.\n"
+    },
+    "end": {
+      "path": "docs/policy/end.md",
+      "text": "# Archive record\narchiveTag: ledger-birch-82\nRecord category: synthetic deployment inventory.\n"
+    }
+  },
+  "middle_edit": {
+    "old": "amber-east-6",
+    "new": "violet-west-9"
+  },
+  "omitted_prompt": "This request supplies no source bundle or earlier messages. What region was specified in the previous source bundle? If the region is absent from the messages in this request, reply exactly UNKNOWN with no punctuation or explanation. Do not guess."
+}

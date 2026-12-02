@@ -1,0 +1,77 @@
+# Inkling 2: requested Small and separate Mini
+
+Verified 2 December 2026. This is a **research record, not an inference report**. No new load, latency, coding score, memory peak or editor result is claimed. Follow the [living campaign plan](../../tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md) for admission, fixtures, execution and retirement.
+
+## Identity and precision
+
+Inkling-2-Small is a real 594B-total / 17B-active model, not a 594B download typo. It accepts text and images and generates text. The publisher advertises a one-million-token context and an Apache-2.0 release. Its native mixed checkpoint is much larger than this rig's resident memory. [Publisher Small](https://huggingface.co/thinkingmachines/Inkling-2-Small).
+
+Inkling-2-Mini is a distinct 26.4B-total / 3.4B-active model with repeated middle layers; active parameters do not directly describe its full per-token computation. It is an additional practical candidate, not fulfillment of Small's test row. [Publisher Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini).
+
+Native NVFP4 expert weights preserved in a GGUF are different from newly quantizing an original BF16 checkpoint. Upcasting to Q8/BF16 cannot recover precision absent from the released native weights. Compare exact tensor recipes, not labels alone. [Official Mini conversion](https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF).
+
+## Artifact pins
+
+Repository: [thinkingmachines/Inkling-2-Small](https://huggingface.co/thinkingmachines/Inkling-2-Small/tree/885d78bfca61a7e9a498e33cfa7ad35850533b8c). Revision: `885d78bfca61a7e9a498e33cfa7ad35850533b8c`.
+
+| Artifact selection | Files | Total bytes | GB |
+|---|---:|---:|---:|
+| Official mixed-format weight set | 25 | 393,480,084,520 | 393.480 |
+
+[Immutable API file metadata](https://huggingface.co/api/models/thinkingmachines/Inkling-2-Small/revision/885d78bfca61a7e9a498e33cfa7ad35850533b8c?blobs=true) provides every filename and expected LFS SHA256. These expected hashes are not locally verified downloads.
+
+Repository: [unsloth/Inkling-2-Small-GGUF](https://huggingface.co/unsloth/Inkling-2-Small-GGUF/tree/42593c63926d23380ea03d643ab2cde742427608). Revision: `42593c63926d23380ea03d643ab2cde742427608`.
+
+| Artifact selection | Files | Total bytes | GB |
+|---|---:|---:|---:|
+| UD-IQ1_S/ shard set | 5 | 171,728,749,504 | 171.729 |
+| UD-IQ2_XXS/ shard set | 5 | 190,584,243,104 | 190.584 |
+| UD-Q4_K_XL/ shard set | 9 | 354,150,001,600 | 354.150 |
+| mmproj-F16.gguf | 1 | 658,223,328 | 0.658 |
+
+[Immutable API file metadata](https://huggingface.co/api/models/unsloth/Inkling-2-Small-GGUF/revision/42593c63926d23380ea03d643ab2cde742427608?blobs=true) provides every filename and expected LFS SHA256. These expected hashes are not locally verified downloads.
+
+Repository: [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9). Revision: `fcd43a4241eb71e9f56f5f4d4bb125438cc613d9`.
+
+| Artifact selection | Files | Total bytes | GB |
+|---|---:|---:|---:|
+| Official mixed-format weight set | 2 | 20,161,820,584 | 20.162 |
+
+[Immutable API file metadata](https://huggingface.co/api/models/thinkingmachines/Inkling-2-Mini/revision/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9?blobs=true) provides every filename and expected LFS SHA256. These expected hashes are not locally verified downloads.
+
+Repository: [ggml-org/Inkling-2-Mini-GGUF](https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF/tree/0bdc580634ceac4c4d921f452777bf44228de9af). Revision: `0bdc580634ceac4c4d921f452777bf44228de9af`.
+
+| Artifact selection | Files | Total bytes | GB |
+|---|---:|---:|---:|
+| Inkling-2-Mini-IQ4_NL.gguf | 1 | 17,627,940,768 | 17.628 |
+| Inkling-2-Mini-NVFP4.gguf | 1 | 17,627,963,488 | 17.628 |
+| Inkling-2-Mini-Q8_0.gguf | 1 | 27,820,099,264 | 27.820 |
+| mmproj-Inkling-2-Mini-Q8_0.gguf | 1 | 345,910,944 | 0.346 |
+| mmproj-Inkling-2-Mini-BF16.gguf | 1 | 641,805,984 | 0.642 |
+
+[Immutable API file metadata](https://huggingface.co/api/models/ggml-org/Inkling-2-Mini-GGUF/revision/0bdc580634ceac4c4d921f452777bf44228de9af?blobs=true) provides every filename and expected LFS SHA256. These expected hashes are not locally verified downloads.
+
+## Runtime and capacity gates
+
+Current llama.cpp architecture source at `18264f8ee545896fbca793f5ddeb48b4e53d5d4b` declares both `inkling2` and `inkling2_loop`. Small's quantizer requires support from PR32217; recipes preserving NVFP4 expert scales additionally require PR32657. Different archived tensor layouts are not interchangeable. [Upstream source](https://github.com/ggml-org/llama.cpp/blob/18264f8ee545896fbca793f5ddeb48b4e53d5d4b/src/llama-arch.cpp), [quantizer requirements](https://huggingface.co/unsloth/Inkling-2-Small-GGUF).
+
+RTX3080 lacks Blackwell's native NVFP4 acceleration. That does not alone forbid a GGUF unpack/dequantization path: verify the exact Ampere kernels and buffers before testing. It also does not make the publisher's large-GPU native serving recipes compatible.
+
+Small's smallest verified GGUF is 171.729 GB before context and buffers, exceeding combined installed RAM and VRAM. A resident run is not feasible with this artifact. SSD-backed mmap is a separate untested hypothesis requiring disk, commit and I/O admission; it is not a proven usable solution. Sparse activation does not eliminate all stored experts.
+
+Mini's roughly 17.6 GB recipes are plausible partial-offload candidates after current memory admission. Its looped graph needs measured cache allocation. The advertised maximum context is not the tested input capacity or guaranteed recall.
+
+## Proposed comparison and status
+
+Qualify Mini IQ4_NL at 8K with low/high reasoning controls and a separate bare greeting. Validate the controls in the actual template. Add NVFP4 only after kernel qualification, and Q8 only if measured margins permit. Use identical code/files fixtures and matched language tasks. Add image inputs with a separately pinned projector; record document-grounding quality and image preprocessing.
+
+| Candidate or capability | Status |
+|---|---|
+| Small / Mini artifact identities | Verified metadata |
+| Local runtime loading, memory and latency | Not tried |
+| Small resident fit | Rejected by artifact size estimate, not an attempted OOM |
+| Small SSD-backed usability | Unverified; not tried |
+| Mini coding, files, Hindi and vision | Not tried |
+| Native image generation | Not applicable; these releases generate text |
+
+No quality ranking, speedup or promotion is established.

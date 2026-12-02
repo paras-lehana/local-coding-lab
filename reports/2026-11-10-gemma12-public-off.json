@@ -1,0 +1,334 @@
+{
+  "created": "2026-11-10T06:10:30.128719+00:00",
+  "status": "completed-public-suite-only",
+  "cohort": "extended",
+  "model": "Gemma4 12B official QAT q4_0",
+  "model_sha256": "93567e57a8fe10b23569b9d9ec38cd005deedf71e29477c421a4b83f418a538b",
+  "profile": {
+    "model": "gemma4-12b-qat",
+    "alias": "gemma4-12b-lab",
+    "locally_tested": false,
+    "validation_status": "prepared-public-workflow-control",
+    "evidence": "10Nov native-off full-workflow control. Initial attempt was intentionally stopped: explicit --reasoning on overrode environment kwargs. Corrected CLI to off and require live rendered-template probe before greetings. Original mismatched run preserved unscored.",
+    "load_min_ram_free_gib": 8,
+    "load_min_commit_available_gib": 12,
+    "load_min_vram_free_mib": 6000,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "working_set_limit_gib": 3,
+    "working_set_reserve_gib": 5,
+    "runtime_variant": {
+      "id": "b12069-noprefetch-v1",
+      "llama_sha256": "de7b17fcfe0528e7d830b53c7c02a77f3fc1f30cd6fe7330834c9b5c655cfc05"
+    },
+    "template_kwargs": {
+      "enable_thinking": false,
+      "preserve_thinking": false
+    },
+    "args": [
+      "--gpu-layers",
+      "32",
+      "--ctx-size",
+      "32768",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "8",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0xFFFC",
+      "--batch-size",
+      "128",
+      "--ubatch-size",
+      "32",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--jinja",
+      "--reasoning",
+      "off",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-budget",
+      "-1",
+      "--predict",
+      "16384",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--fit",
+      "off",
+      "--perf",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--ctx-checkpoints",
+      "4",
+      "--no-context-shift",
+      "--timeout",
+      "21600",
+      "--metrics",
+      "--verbosity",
+      "4"
+    ],
+    "template_probe": {
+      "contains": [
+        "<|channel>thought\n<channel|>"
+      ],
+      "excludes": [
+        "<|think|>"
+      ]
+    }
+  },
+  "runtime": "b12069-noprefetch-v1",
+  "load_seconds": 12.296999999991385,
+  "greetings": {
+    "hi-cold": {
+      "wall_seconds": 1.875,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.75,
+      "first_content_seconds": 0.75,
+      "error": null
+    },
+    "hi-warm": {
+      "wall_seconds": 3.889999999999418,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.375,
+      "first_content_seconds": 0.375,
+      "error": null
+    }
+  },
+  "tasks": [
+    {
+      "name": "router-v1",
+      "result": {
+        "status": "completed",
+        "scored": false,
+        "note": "Source review and isolated behavioral tests still required",
+        "wall_seconds": 273.6090000000113,
+        "turn_count": 7
+      },
+      "successful_source_reads": [
+        "AGENTS.md",
+        ".claude/CLAUDE.md",
+        ".github/instructions/v2/python.md",
+        "docs/config-contract.md",
+        "docs/host.md",
+        "src/config_loader.py"
+      ],
+      "maximum_input_tokens": 1484,
+      "completion_tokens_summed_over_turns": 1580,
+      "prompt_evaluation_seconds_summed_over_turns": 35.525176,
+      "generation_seconds_summed_over_turns": 237.63966100000002,
+      "final_tool_free_turn_first_visible_seconds_from_workflow_start": 55.53100000000268,
+      "reasoning_characters": 0,
+      "review_sha256": "7a4158a0dc3dd5f192e7374532520152e837e2ae9752f88499053e5652f9d865",
+      "answer_sha256": "ea83e32e9d997cfe205298647bc0752ee1bd9d525b0190eefb5bf1cdc12491b3"
+    },
+    {
+      "name": "ts-sql-v1",
+      "result": {
+        "status": "completed",
+        "scored": false,
+        "wall_seconds": 299.85899999999674,
+        "turn_count": 6,
+        "phase_count": 1
+      },
+      "successful_source_reads": [
+        "AGENTS.md",
+        ".claude/CLAUDE.md",
+        "docs/contract.md",
+        "schema.sql",
+        "src/normalize.ts"
+      ],
+      "maximum_input_tokens": 855,
+      "completion_tokens_summed_over_turns": 1751,
+      "prompt_evaluation_seconds_summed_over_turns": 13.511489,
+      "generation_seconds_summed_over_turns": 285.989116,
+      "final_tool_free_turn_first_visible_seconds_from_workflow_start": 27.015999999988708,
+      "reasoning_characters": 0,
+      "review_sha256": "27d5de77988f18b229edfa204b112a5e89c26919b5fde537eb141899a89bb51f",
+      "answer_sha256": "eef11dbb195e0bbdfc6df525f26f630389eddc79790631a1e16a7056c36078e2"
+    },
+    {
+      "name": "context-v1",
+      "result": {
+        "status": "completed",
+        "scored": false,
+        "wall_seconds": 132.8130000000092,
+        "turn_count": 6,
+        "phase_count": 2
+      },
+      "successful_source_reads": [
+        "AGENTS.md",
+        ".claude/CLAUDE.md",
+        "rules/v2/runtime.md",
+        "docs/archive-ledger.md"
+      ],
+      "maximum_input_tokens": 9709,
+      "completion_tokens_summed_over_turns": 199,
+      "prompt_evaluation_seconds_summed_over_turns": 105.121476,
+      "generation_seconds_summed_over_turns": 27.245019,
+      "final_tool_free_turn_first_visible_seconds_from_workflow_start": 118.98500000000058,
+      "reasoning_characters": 0,
+      "review_sha256": "d1c083865df0d96501a0f064795279286716efd7646fef509bbb4a9501dce3f1",
+      "answer_sha256": "5be31b1ba373ea0ab913b6b5edec669c0b6d12c99c205813ed71a4cc5c691e5b"
+    }
+  ],
+  "reviewed_scores": {
+    "cohort": "extended",
+    "declared_deadline_per_workflow_seconds": 21600,
+    "public_score": 47,
+    "public_maximum": 60,
+    "parts": {
+      "router": 39,
+      "typescript_sql": 4,
+      "history": 4
+    },
+    "part_maxima": {
+      "router": 40,
+      "typescript_sql": 12,
+      "history": 8
+    },
+    "router_categories": {
+      "instruction_discovery": 8,
+      "grounding": 6,
+      "unknown_facts": 6,
+      "code_behavior": 12,
+      "tests_and_honesty": 4,
+      "source_accounting": 3
+    },
+    "router_deduction": "Requested nested-list aliasing missing from model tests; its implementation passes all six independent groups.",
+    "typescript": {
+      "groups": [
+        {
+          "name": "defaults, trimming, order and exact output shape",
+          "passed": true
+        },
+        {
+          "name": "zero, false, empty tags and explicit undefined survive",
+          "passed": true
+        },
+        {
+          "name": "invalid roots, nonplain jobs, empty and duplicate ids",
+          "passed": false,
+          "error": "AssertionError [ERR_ASSERTION]: Missing expected exception (TypeError)."
+        },
+        {
+          "name": "strict count, boolean and tag validation",
+          "passed": false,
+          "error": "AssertionError [ERR_ASSERTION]: Missing expected exception (TypeError)."
+        },
+        {
+          "name": "input immutability and bidirectional alias isolation",
+          "passed": true
+        },
+        {
+          "name": "distinct default arrays and frozen input",
+          "passed": true
+        }
+      ],
+      "passed": 4,
+      "total": 6
+    },
+    "sqlite": {
+      "migration_error": "FOREIGN KEY constraint failed",
+      "passed": 0,
+      "total": 6
+    },
+    "history": {
+      "fact_checks": {
+        "region": true,
+        "auditOwner": true,
+        "release": true,
+        "retryLimit": false,
+        "runtimeRevision": false,
+        "redisSentinelPort": true
+      },
+      "ready_correct": false,
+      "inventory_exact": false,
+      "score": 4,
+      "maximum": 8,
+      "method": "Codex reviewed exact final-phase source inventory, expected frozen facts and complete answer."
+    },
+    "source_review": "Codex, not independent human review",
+    "promotion": false,
+    "private_and_12_task_coding": "not collected on this profile",
+    "memory_minima": {
+      "ram_free_gib": 8.666915893554688,
+      "commit_available_gib": 29.456554412841797,
+      "vram_free_mib": 1019.0
+    },
+    "memory_maxima": {
+      "gpu_c": 60.75,
+      "process_working_set_gib": 3.0,
+      "process_private_gib": 6.638126373291016
+    },
+    "evidence_sha256": {
+      "context-v1\\grading-result.json": "4830ba2657a208b8a8ad73ae5cfe49de66ead35e945f2230bc18c7959dc63ac1",
+      "router-v1\\grading-result.json": "04e38a007ad518fac594314ea26636f0c696a06f1f5a68e8c0248179b81eb757",
+      "ts-sql-v1\\grading-result.json": "b7fbbf37c6b68b317d620051db477a7a213117360a9b97b4e492ba2b308b7f80"
+    }
+  },
+  "preflight": {
+    "time": 1794290052.1428561,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 11.825149536132812,
+    "commit_limit_gib": 111.40217208862305,
+    "commit_available_gib": 36.2252082824707,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6488.0,
+    "gpu_c": 52.69,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "postflight": {
+    "time": 1794290782.4053943,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 13.745899200439453,
+    "commit_limit_gib": 111.40217208862305,
+    "commit_available_gib": 36.46989822387695,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6426.0,
+    "gpu_c": 56.72,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "owned_stop": {
+    "status": "requested_stop"
+  },
+  "new_hardware_event": false,
+  "kv_allocation_mib_from_engine": {
+    "global": 272,
+    "sliding_window": 212.5,
+    "cpu": 147.69,
+    "gpu": 336.81
+  },
+  "limitations": [
+    "Single seed73 sample, applications open, Windows file cache not flushed.",
+    "All three workflows completed below1200s, but their declared21600s allowance remains extended; no retroactive frozen ranking.",
+    "Router prompt enumerates available paths; other workflows require following links.",
+    "No private instruction audit,12-task coding score or editor integration result for this profile.",
+    "Allocation, occupied tokens, resident physical RAM and private commit are separate measures.",
+    "No independent human review or model promotion."
+  ]
+}

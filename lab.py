@@ -392,8 +392,25 @@ def working_set_cap(profile: dict, snapshot: dict) -> float:
     return maximum
 
 
+def check_reasoning_settings(profile: dict) -> None:
+    """Reject a profile whose CLI silently overrides its declared thinking mode."""
+    intended = profile.get("template_kwargs", {}).get("enable_thinking")
+    if not isinstance(intended, bool):
+        return
+    args = profile.get("args", [])
+    explicit = None
+    for index, argument in enumerate(args):
+        if argument in ("--reasoning", "-rea") and index + 1 < len(args):
+            explicit = args[index + 1]
+        elif argument.startswith("--reasoning="):
+            explicit = argument.split("=", 1)[1]
+    if explicit in ("on", "off") and (explicit == "on") != intended:
+        raise ValueError("Profile enable_thinking conflicts with explicit --reasoning mode")
+
+
 def build_command(exe: Path, model: Path, profile: dict, port: int) -> list[str]:
     """Build an argument array, never interpolate paths into shell commands."""
+    check_reasoning_settings(profile)
     return [str(exe), "-m", str(model), "--host", "127.0.0.1", "--port", str(port),
             "--alias", profile["alias"], "--parallel", "1", *profile["args"]]
 

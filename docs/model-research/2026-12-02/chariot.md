@@ -1,0 +1,27 @@
+# Chariot: announced model sizes, downloads not yet verified
+
+Verified 2 December 2026. This is a **research record, not an inference report**. No new load, latency, coding score, memory peak or editor result is claimed. Follow the [living campaign plan](../../tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md) for admission, fixtures, execution and retirement.
+
+## Identity and availability
+
+The Indian government's 26 November launch release confirms Chariot's 10.7B, 1.7B and 745M model sizes. The largest is described as approximately 11B MoE with about 4B active parameters. “700M” is a rounded description, not a verified artifact identifier. The release also describes distinct speech products. [Government announcement](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341725&lang=1&reg=48).
+
+The [publisher site](https://chariot.in/) links its research and speech products. Its [Hugging Face organization](https://huggingface.co/chariot-ai) currently exposes IndicShift tokenizer repositories, not these three LLM weight sets.
+
+| Item | Disposition |
+|---|---|
+| 10.7B / 1.7B / 745M announcement | Verified |
+| LLM checkpoint IDs, weights, quants and runtime | Unverified |
+| LLM license | Unverified; tokenizer license is not model license |
+| Local inference or coding score | Not tried |
+| IndicShift tokenizer | Available research artifact; not an LLM |
+
+## Concrete artifact
+
+The tokenizer `chariot-ai/indic-shift-262k` was observed at revision `1457cdbad02f0841bcd024eff835fec2b7a92cc6`. Its card identifies Apache 2.0, with separate Unicode data licensing. It contains no model weight files. [Pinned repository](https://huggingface.co/chariot-ai/indic-shift-262k/tree/1457cdbad02f0841bcd024eff835fec2b7a92cc6).
+
+## Proposed tests and decision
+
+The distinct research proposition is Indic text handling in small models. Verify tokenizer round-trip and token counts on the same Hindi/English/Hinglish strings, while keeping token efficiency separate from answer correctness. After real LLM downloads exist, run identical source-grounded coding tasks, exact identifiers, mixed scripts and absent-fact checks.
+
+TTS/ASR need separate licensed audio fixtures, entity/numeral accuracy and speech timing; they do not enter the coding leaderboard. Do not infer that an announced 745M model is locally available or instruction-tuned. Keep all three requested sizes in the availability ledger.

@@ -1,6 +1,74 @@
 # Current model comparison
 
-10 November update: Gemma12's five residency/KV runs are recorded; four
+**2 December2026:** see the [evolving configuration matrix](experiment-matrix.md)
+for actual settings, evidence and explicit missing coverage. No new production
+winner is selected. Larger parameter count, higher precision and more allocated
+KV are hypotheses to test, not guarantees of better file-grounded code.
+
+| Model / latest measured configuration | Useful evidence | Defects / limits / decision |
+|---|---|---|
+| Dhir2B Q4, CPU4K f16KV, native nothink | Bare hi0.703s; eight short Indic answers delivered; numeral/inline-priority contracts pass; translation6/6 Codex-reviewed meaning criteria | Strict deterministic2/6; strict JSON5/8; code5/9 independent vectors; exact paths/default handling fail. Native16K; actual inputs79–190tokens. Separate tools below; GPU/context controls pending; not promoted |
+| Dhir2B Q8, matched CPU4K f16KV/native nothink | Bare hi1.219s; eight answers delivered; strict deterministic3/6; fixes numeric zero and the health path | Strict JSON4/8; code remains5/9 with different failures, including None and bool type; merge loses false/zero/empty values. Translation meaning6/6 Codex, format fail. Separate tools below; human review/GPU/context controls pending; no uniform quant improvement or promotion |
+| Dhir2B Q4, separate CPU4K file-probe/telemetry twin | Native tools work;23successful read responses,5/6required paths; starts AGENTS;178.344s complete | Missing host; ignores active overrides already read;3/9semantic facts, invalid JSON and no per-field citation map. Repeated reads consume context. GPU/context/changed-file controls remain pending |
+| Dhir2B Q8, separate CPU4K file-probe/telemetry twin | Native tools return6/6required files across25reads; starts AGENTS | Context-limit incomplete at219.078s:4007input+89output reaches4096. No complete final answer, no semantic/format/citation score; read coverage does not prove correct use |
+| Flint Q3XL native72K, b11838 isolated mmap build | Retained private31/36; newly graded TS6/6,SQL6/6,history8/8;10 passing completed coding implementations | Router and CSV incomplete; async-pool bug; separate NaN-TTL/sparse-array defects. No complete new composite. Weights retired with reproducible pins |
+| Gemma12 QAT native-off72K | Existing complete extended configuration: private13/36,public42/60,coding5/12 | False read claims and multiple code defects; descriptive47.39% composite is not frozen1200 ranking. Weights retired; higher quant remains pending |
+| Qwen3.6 Q4 mapped reference | Historical frozen private31/36,public52/60; earlier editor probes exist with limitations | Incomplete compatible three-suite total, coding/freshness defects; no current editor pass. Exact weights retired per owner's storage policy |
+
+[Dhir Q4/Q8 standalone comparison](tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md),
+[Q4 evidence](../reports/2026-12-02-dhir-q4-indic.json),
+[Q8 evidence](../reports/2026-12-02-dhir-q8-indic.json),
+[Q4 actual-file evidence](../reports/2026-12-02-dhir-q4-file-probe.json),
+[Q8 incomplete-file evidence](../reports/2026-12-02-dhir-q8-file-probe.json),
+[Flint completion](../reports/2026-11-10-flint-native72-completion.json),
+[release/quant verification](../research/releases/2026-12-02-candidate-verification.md),
+and [retirement receipt](../reports/2026-12-02-model-retirement.json).
+New candidates are research priorities, not ranked above measured models.
+
+Historical10November collection checkpoint (superseded by the grading above):
+Flint native72K continuation: router incomplete at16,384output/3049.297s;
+TS/SQL delivered in2975.391s and fully source-reviewed, isolated grading pending.
+Its six claimed source reads are genuine; eight unavailable exploratory reads
+are not claimed. First visible answer2707.781s. History completes908.469s with
+the correct120count, retained markers and an actual changed-runtime reread;
+review saved, final tally pending. Public stops normally/no new hardware event.
+The twelve coding tasks are collecting. No full public score or native composite exists yet.
+
+**10 November14:40IST: completed Gemma12 QAT72K/native-off profile:**
+public **42/60**, private **13/36**, coding **5/12**. All suites finished and
+were reviewed before isolated grading. This is one complete **extended**
+configuration (descriptive composite47.39%), not a frozen1200 ranking or promotion.
+The private answer called no file tools and falsely claimed linked sources read.
+The code failures include nested merge, money rounding, both SQL tasks,
+TypeScript and async scheduling. CSV passes the frozen120checks but fails three
+separately recorded quoted-empty-field diagnostics. Existing32K off/on/capped
+results remain separate. Flint's missing native72K public/coding collection is
+now active on its previously measured private31/36 profile. GPU diagnosis remains
+assigned to other agents; no hardware settings were changed.
+[Complete evidence](../reports/2026-11-10-gemma12-complete-off72.json).
+
+10November daytime, owner-directed continuation: **Gemma12 official QATq4,
+native thinking off, completes47/60public points**: router39/40,TS4/6,
+SQL0/6,history4/8. Whole workflows273.609/299.859/132.813seconds. It is an
+extended-cohort single sample; no private/12-task composite or promotion.
+The history miss occurs below10Kinput: unchanged archive facts are recalled,
+but the changed runtime is not read and a read is falsely claimed. This is
+not measured KV exhaustion. Native-on router reaches16K output in2723.766s
+without a visible answer, despite only1873input tokens in the final request;
+it remains unscored. Native-on finishes TS5/6, SQL0/6 and history5/8, with
+834.562s and490.375s whole-workflow times. Both modes miss the changed-file
+refresh and fail the SQL migration. No native-on /60 total exists because
+the router is incomplete. The separate4096-token reasoning-budget run finishes
+49/60 in2472.140s:router39,TS5,SQL0,history5. It restores router completion;
+the small gain over off still leaves changed-file and migration failures.
+TS/SQL grading is reused explicitly for a byte-identical native-on answer,
+not another execution. Fresh72K CPU-KV/off collection is now complete across all
+three suites (above); previous32K scores are not transferred.
+[Reviewed evidence](../reports/2026-11-10-gemma12-public-off.json) and
+[model analysis](tasks/2026-11-10-gemma12/2026-11-10-gemma12-v0.12.0.md).
+GPU diagnosis is assigned elsewhere; historical incidents below are preserved.
+
+10 November early checkpoint: Gemma12's five residency/KV runs are recorded; four
 merge implementations pass 5/5 independent groups, but assertion-count misses
 and one wrong model-written test remain. Flash Q2's resident3 control logs a
 new NVIDIA FECS error during hi at 02:27 IST; the owned tree and queue stop.
@@ -339,3 +407,13 @@ Private source records reviewed: the 20 October local-LLM campaign v1.0,
 local-llm skill evaluation/runtime/hardware/leaderboard references, 21 October
 IQ3_S attempt/stop receipts and Claude's current catalog/profile changes.
 Private instructions and raw answers are intentionally not copied here.
+# 2 December 2026 addendum
+
+The[expanded campaign](tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md)
+continues the Nov10 checklist. Flint native72K now has isolated TS6/6,SQL6/6,
+history8/8 and10completed coding passes across12attempts (11complete,CSV
+incomplete). Router also remains output-limited. No full suite total or composite
+is assigned. Separate diagnostics confirm unsettled async work, NaN TTL and sparse
+tags defects. See the[export](../reports/2026-11-10-flint-native72-completion.json)
+and[model report](tasks/2026-10-23-flint/2026-10-23-recursive-flint-v0.8.0.md).
+No new editor pass or model promotion follows from offline grading.

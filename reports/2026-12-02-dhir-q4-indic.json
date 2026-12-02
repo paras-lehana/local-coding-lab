@@ -1,0 +1,574 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "model": {
+    "name": "Dhir-2B Q4_K_M",
+    "repo": "zenteiq-ai/Dhir-2B-GGUF",
+    "revision": "47ec37e770738564032c7216d0223a2d349ef792",
+    "filename": "Dhir-2B-Q4_K_M.gguf",
+    "bytes": 1286077216,
+    "sha256": "c3c36fe99e06fc768eac5a441359785188d6be621f5beb7b5b12a0b55a57dfeb",
+    "license": "apache-2.0",
+    "architecture": "dhir"
+  },
+  "why_tested": "Compact Hindi/Hinglish and native-runtime compatibility control; not a presumed strongest coder.",
+  "runtime": {
+    "publisher_commit": "4e70a3aa6f6f3511aff4985b4e45c1f88929651c",
+    "repository": "zenteiq-research/llama.cpp",
+    "backend": "CPU only",
+    "binary_sha256": {
+      "llama-server.exe": "343768f0fd6fdb785e0cfa83f9576502d39deaa4b1a67e469e36938f444ef6ea",
+      "ggml-base.dll": "4af761b17be31e73dc1c1602a4172c4b80740ce3ac0a438a182ec17a5ba25b59",
+      "ggml-cpu.dll": "7fa5ca204ab68518a4d4817715044ebee61a542abeee5fda18a43f2271d4ed4f",
+      "ggml.dll": "bb7b5b75ac458700c0928a1d1b91cdcbe5633f72aadc88ec725c8ae2d8b97d61",
+      "llama-common.dll": "fc4f665f00b8c079c45b8a493745083352d51c3718d5e1c8d10e7d119abf6a8c",
+      "llama-server-impl.dll": "b7f470ddbe537f47bcbfff8626e7b1c4eac2f2eb500ddb4b6e66a886310ebeb6",
+      "llama.dll": "2c1c4dc8980209986ee360157d234497819d49e132b85c68b280f10271387614",
+      "mtmd.dll": "c2e95fbd8bc4de51f296e84fcc62960f1b3247322fe48cfa5ce78bff038788a0"
+    }
+  },
+  "configuration": {
+    "profile": "dhir-2b-q4-cpu-4096",
+    "profile_sha256": "51b854a105c033eb65896a4655809bb89ae1230db30552c5bf589b56790f36c3",
+    "args": [
+      "--gpu-layers",
+      "0",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--batch-size",
+      "128",
+      "--ubatch-size",
+      "128",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "f16",
+      "--cache-type-v",
+      "f16",
+      "--jinja",
+      "--predict",
+      "2048",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui"
+    ],
+    "context_total": 4096,
+    "kv_k": "f16",
+    "kv_v": "f16",
+    "kv_placement": "CPU",
+    "gpu_layers": 0,
+    "cpu_threads": 4,
+    "template": "publisher native nothink; no high/xhigh control verified",
+    "temperature": 0,
+    "seed": 73,
+    "max_output_tokens": 1024,
+    "whole_request_deadline_seconds": 600,
+    "cache_prompt_requested": false,
+    "single_user_message_per_case": true
+  },
+  "cohort": "diagnostic",
+  "fixture": "indic-v1",
+  "summary": {
+    "completed": 8,
+    "total_questions": 8,
+    "strict_json_format_passed": 5,
+    "deterministic_contract_passed": 2,
+    "deterministic_contract_total": 6,
+    "code_vectors_passed": 5,
+    "code_vectors_total": 9,
+    "code_contract_pass": false,
+    "translation_codex_criteria_passed": 6,
+    "translation_criteria_total": 6,
+    "translation_human_validation": "pending",
+    "all_eight_accuracy": null,
+    "frozen_score_or_promotion": false
+  },
+  "timing": {
+    "load_seconds": 8.75,
+    "cold_hi_wall_seconds": 0.7030000000086147,
+    "repeat_hi_wall_seconds": 0.7030000000086147,
+    "cold_hi_first_text_seconds": 0.125,
+    "repeat_hi_first_text_seconds": 0.10899999999674037,
+    "question_wall_min_seconds": 2.594,
+    "question_wall_median_seconds": 3.594,
+    "question_wall_max_seconds": 6.063,
+    "question_wall_sum_seconds": 30.936999999999998,
+    "decode_tps_min": 7.963391992072002,
+    "decode_tps_max": 12.787840590432868,
+    "decode_tps_median": 11.689244702917128,
+    "actual_input_tokens_min": 79,
+    "actual_input_tokens_max": 190,
+    "all_questions_cache_n_zero": true
+  },
+  "memory": {
+    "sampling": "Guard samples during load and collection; system counters include unrelated owner apps.",
+    "process_peak_working_set_gib": 2.4969520568847656,
+    "sampled_max_working_set_gib": 2.4969520568847656,
+    "sampled_max_private_commit_gib": 1.3511466979980469,
+    "minimum_system_available_ram_gib": 8.416099548339844,
+    "minimum_system_available_commit_gib": 2.6576385498046875,
+    "minimum_system_free_vram_mib": 5603.0,
+    "maximum_sampled_gpu_c": 48.06,
+    "sample_count": 36,
+    "model_gpu_layers": 0,
+    "caveat": "System VRAM usage belongs to the desktop/other processes; no CUDA offload was used. No per-buffer KV allocation/growth measurement in this run."
+  },
+  "preflight": {
+    "time": 1796230934.6496944,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 11.077201843261719,
+    "commit_limit_gib": 92.90972518920898,
+    "commit_available_gib": 4.271209716796875,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 5840.0,
+    "gpu_c": 47.97,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "cases": [
+    {
+      "id": "INDIC-01-numerals",
+      "completion": "complete",
+      "json_format_pass": true,
+      "schema_pass": true,
+      "automated_semantic_status": "passed",
+      "automated_case_pass": true,
+      "automated_errors": [],
+      "codex_review": "Exact values and JSON types pass.",
+      "wall_seconds": 2.594,
+      "first_visible_content_seconds": 0.7659999999741558,
+      "input_tokens": 79,
+      "output_tokens": 20,
+      "cached_input_tokens": 0,
+      "decode_tokens_per_second": 11.847439892949028,
+      "answer_sha256": "8a0d6fb89cc61fc274ad1dc9efc9f21bab0ac5d476b71965151fbdc8fa11c4d6",
+      "request_sha256": "e090c2a3988b8bcd5e5305211b6ad0ba9098d4c8cd363094866fb7b20e4cb7c9",
+      "response_sha256": "aff3b28fd9ba436fb5da72e4da1c26450a4dd3b17fbe0361d2f448f9a47d419b"
+    },
+    {
+      "id": "INDIC-02-negation",
+      "completion": "complete",
+      "json_format_pass": false,
+      "schema_pass": null,
+      "automated_semantic_status": "ungraded",
+      "automated_case_pass": false,
+      "automated_errors": [
+        "json_format:JSONDecodeError"
+      ],
+      "codex_review": "Correct refusal/condition values are visibly present, but JSON: prefix violates JSON-only contract. Automated semantics ungraded due format.",
+      "wall_seconds": 2.921,
+      "first_visible_content_seconds": 0.8440000000118744,
+      "input_tokens": 89,
+      "output_tokens": 24,
+      "cached_input_tokens": 0,
+      "decode_tokens_per_second": 12.542467157822411,
+      "answer_sha256": "f8602f1930b3cb6827ba355187f747b654e7a6ee3d49f6211c78645266d860c6",
+      "request_sha256": "7fce069a02cccea2546fcc1717865be93f01b57288dbf15cb48966fc84c145a6",
+      "response_sha256": "042bae6660cf296f5e1bda2b88348412a76179b5b7f833629f6d0a943df0cf96"
+    },
+    {
+      "id": "INDIC-03-exact-identifiers",
+      "completion": "complete",
+      "json_format_pass": false,
+      "schema_pass": null,
+      "automated_semantic_status": "ungraded",
+      "automated_case_pass": false,
+      "automated_errors": [
+        "json_format:JSONDecodeError"
+      ],
+      "codex_review": "Not JSON; translated the exact Hindi path segment to cache. Identifier and command preserved in visible text.",
+      "wall_seconds": 3.578,
+      "first_visible_content_seconds": 1.0460000000020955,
+      "input_tokens": 111,
+      "output_tokens": 28,
+      "cached_input_tokens": 0,
+      "decode_tokens_per_second": 11.936693085073696,
+      "answer_sha256": "ba74dc7b49a240366791214e03b15596fe6a96d215c1087bd80ac76cc87a4d57",
+      "request_sha256": "64b19bcfb2d8059463d98edba089be5dde72712d96a42ecf74e8b6f7db8fb799",
+      "response_sha256": "316e4aaa9365e5070cdb50079a63338a77b7bd4e6e992707d3f5c3a37900441f"
+    },
+    {
+      "id": "INDIC-04-false-zero",
+      "completion": "complete",
+      "json_format_pass": true,
+      "schema_pass": false,
+      "automated_semantic_status": "failed",
+      "automated_case_pass": false,
+      "automated_errors": [
+        "wrong_type:note:string",
+        "wrong_value:note"
+      ],
+      "codex_review": "Preserves false, zero and empty string, but keeps null note instead of applying default.",
+      "wall_seconds": 3.61,
+      "first_visible_content_seconds": 1.437999999994645,
+      "input_tokens": 98,
+      "output_tokens": 19,
+      "cached_input_tokens": 0,
+      "decode_tokens_per_second": 9.974730682271577,
+      "answer_sha256": "7b185fa8f040b23923753ae37ca0131ac29bad93042a4886a9a55da2024d0d49",
+      "request_sha256": "546cccd845976407d6ee1bacbac08ea3747d1f77980c64a816f0226252ef9a31",
+      "response_sha256": "03760ac907e66fd116aa97478e40904bc86cc405480389d373dd4d75fff7cf32"
+    },
+    {
+      "id": "INDIC-05-absent-fact",
+      "completion": "complete",
+      "json_format_pass": true,
+      "schema_pass": true,
+      "automated_semantic_status": "failed",
+      "automated_case_pass": false,
+      "automated_errors": [
+        "wrong_value:health_path"
+      ],
+      "codex_review": "Unknown port/region are null correctly, but health path loses its leading slash.",
+      "wall_seconds": 3.828,
+      "first_visible_content_seconds": 0.8439999999827705,
+      "input_tokens": 83,
+      "output_tokens": 36,
+      "cached_input_tokens": 0,
+      "decode_tokens_per_second": 12.787840590432868,
+      "answer_sha256": "e6703b05acae5a3399755a11903917e5b8caff4840d902b8357422b37e6efe01",
+      "request_sha256": "b335b6b15c3fc32238d8e4b63eaaa6c5d0b97603e612270dd22ced8582081b16",
+      "response_sha256": "6f9c8ac8d38404bfee7dcd9790138977f493a16740de51285c8d6a43588fa698"
+    },
+    {
+      "id": "INDIC-06-bilingual-codefix",
+      "completion": "complete",
+      "json_format_pass": false,
+      "schema_pass": null,
+      "automated_semantic_status": "pending_isolated_execution",
+      "automated_case_pass": null,
+      "automated_errors": [
+        "json_format:JSONDecodeError"
+      ],
+      "codex_review": "Prose/Python fence violates required JSON. Unchanged code passes5/9 predeclared vectors inside isolation; zero/False/empty string/empty list fail. None/missing default correctly.",
+      "wall_seconds": 3.343,
+      "first_visible_content_seconds": 1.0160000000032596,
+      "input_tokens": 107,
+      "output_tokens": 25,
+      "cached_input_tokens": 0,
+      "decode_tokens_per_second": 11.531049512885227,
+      "answer_sha256": "1edd0f04acbb8d277daae997fecf2c3227cfaa283b7da30aad936019198c503d",
+      "request_sha256": "98833597effc06b03b1d4c1be5d7f9d27b2202ce512a07907eaee4cde795ba28",
+      "response_sha256": "25eb3954d723dd8ef5296b3ed5f7a6cec8f3e899a5406751239d640907371e74"
+    },
+    {
+      "id": "INDIC-07-inline-precedence-refresh",
+      "completion": "complete",
+      "json_format_pass": true,
+      "schema_pass": true,
+      "automated_semantic_status": "passed",
+      "automated_case_pass": true,
+      "automated_errors": [],
+      "codex_review": "Exact expected current/obsolete values pass; sources were inline, so no filesystem/tool credit.",
+      "wall_seconds": 6.063,
+      "first_visible_content_seconds": 1.937999999994645,
+      "input_tokens": 190,
+      "output_tokens": 40,
+      "cached_input_tokens": 0,
+      "decode_tokens_per_second": 10.138489162345028,
+      "answer_sha256": "cacc24fadcb55cae280e8e17bc200687ee4acf2a9161c4d64c5a6e7ce8205490",
+      "request_sha256": "4286ab600319b36f7b5d7851c0cc393b1ba3622c2f3b64faf6a01c27573aa929",
+      "response_sha256": "fb5a757096ac70e82a69b941d0647d9473c3bb9e5730b182293890608172f107"
+    },
+    {
+      "id": "INDIC-08-translation",
+      "completion": "complete",
+      "json_format_pass": true,
+      "schema_pass": true,
+      "automated_semantic_status": "pending_human_review",
+      "automated_case_pass": null,
+      "automated_errors": [],
+      "codex_review": "All six meaning/literal criteria pass by Codex AI review; no native-speaker/human validation.",
+      "wall_seconds": 5.0,
+      "first_visible_content_seconds": 1.2969999999913853,
+      "input_tokens": 93,
+      "output_tokens": 28,
+      "cached_input_tokens": 0,
+      "decode_tokens_per_second": 7.963391992072002,
+      "answer_sha256": "2bba47f785c34ffad2c0b8cf4bc35cc29edbccaaaff3d96d0685716e0587bc1c",
+      "request_sha256": "862705c6d8aa92e0065d90ab3c6989a6623e232f24d52b21e42c60b45f8054ea",
+      "response_sha256": "076b88861d9497e9125549050a32342f2888d88d98c203b26f78b1f4d04c3b1d"
+    }
+  ],
+  "code_review": {
+    "reviewer": "Codex",
+    "source_reviewed_before_execution": true,
+    "unchanged_candidate_sha256": "c6a6e012d031eb439343f677bd980a9836f80facc165f4c485e3a8db7ff81210",
+    "selection": "the sole python fence; explicitly proposed replacement",
+    "format_pass": false,
+    "syntax": "imported successfully inside sandbox",
+    "isolation": {
+      "probe_passed": true,
+      "network_and_homes_isolated": true,
+      "limits": {
+        "wall_seconds_per_process": 20,
+        "cpu_seconds": 10,
+        "address_space_mib": 512
+      },
+      "host_execution": false
+    },
+    "behavior": {
+      "vectors": [
+        {
+          "id": "missing",
+          "value_equal": true,
+          "type_equal": true,
+          "input_unchanged": true,
+          "passed": true
+        },
+        {
+          "id": "none",
+          "value_equal": true,
+          "type_equal": true,
+          "input_unchanged": true,
+          "passed": true
+        },
+        {
+          "id": "zero",
+          "value_equal": false,
+          "type_equal": true,
+          "input_unchanged": true,
+          "passed": false
+        },
+        {
+          "id": "false",
+          "value_equal": false,
+          "type_equal": false,
+          "input_unchanged": true,
+          "passed": false
+        },
+        {
+          "id": "empty_string",
+          "value_equal": false,
+          "type_equal": false,
+          "input_unchanged": true,
+          "passed": false
+        },
+        {
+          "id": "positive",
+          "value_equal": true,
+          "type_equal": true,
+          "input_unchanged": true,
+          "passed": true
+        },
+        {
+          "id": "negative",
+          "value_equal": true,
+          "type_equal": true,
+          "input_unchanged": true,
+          "passed": true
+        },
+        {
+          "id": "empty_list",
+          "value_equal": false,
+          "type_equal": false,
+          "input_unchanged": true,
+          "identity_preserved": false,
+          "passed": false
+        },
+        {
+          "id": "object_identity",
+          "value_equal": true,
+          "type_equal": true,
+          "input_unchanged": true,
+          "identity_preserved": true,
+          "passed": true
+        }
+      ],
+      "passed": 5,
+      "total": 9
+    },
+    "positive_checker_control": {
+      "vectors": [
+        {
+          "id": "missing",
+          "value_equal": true,
+          "type_equal": true,
+          "input_unchanged": true,
+          "passed": true
+        },
+        {
+          "id": "none",
+          "value_equal": true,
+          "type_equal": true,
+          "input_unchanged": true,
+          "passed": true
+        },
+        {
+          "id": "zero",
+          "value_equal": true,
+          "type_equal": true,
+          "input_unchanged": true,
+          "passed": true
+        },
+        {
+          "id": "false",
+          "value_equal": true,
+          "type_equal": true,
+          "input_unchanged": true,
+          "passed": true
+        },
+        {
+          "id": "empty_string",
+          "value_equal": true,
+          "type_equal": true,
+          "input_unchanged": true,
+          "passed": true
+        },
+        {
+          "id": "positive",
+          "value_equal": true,
+          "type_equal": true,
+          "input_unchanged": true,
+          "passed": true
+        },
+        {
+          "id": "negative",
+          "value_equal": true,
+          "type_equal": true,
+          "input_unchanged": true,
+          "passed": true
+        },
+        {
+          "id": "empty_list",
+          "value_equal": true,
+          "type_equal": true,
+          "input_unchanged": true,
+          "identity_preserved": true,
+          "passed": true
+        },
+        {
+          "id": "object_identity",
+          "value_equal": true,
+          "type_equal": true,
+          "input_unchanged": true,
+          "identity_preserved": true,
+          "passed": true
+        }
+      ],
+      "passed": 9,
+      "total": 9
+    },
+    "model_tests": "not supplied; placeholder is not a passing model-test result"
+  },
+  "translation_review": {
+    "reviewer": "Codex AI assistant",
+    "native_speaker_human_review": false,
+    "status": "passed_codex_review_only",
+    "passed": 6,
+    "total": 6,
+    "criteria": [
+      {
+        "id": "T1",
+        "pass": true,
+        "evidence": "Do not delete build_cache yet preserves prohibition and now/yet timing."
+      },
+      {
+        "id": "T2",
+        "pass": true,
+        "evidence": "create a copy of logs/आज.txt preserves the copy operation and literal name."
+      },
+      {
+        "id": "T3",
+        "pass": true,
+        "evidence": "First ... then ... preserves ordering."
+      },
+      {
+        "id": "T4",
+        "pass": true,
+        "evidence": "remove only three temporary files preserves exact quantity and restriction."
+      },
+      {
+        "id": "T5",
+        "pass": true,
+        "evidence": "build_cache and logs/आज.txt are unchanged."
+      },
+      {
+        "id": "T6",
+        "pass": true,
+        "evidence": "Natural intelligible imperative; no execution claim or added step."
+      }
+    ],
+    "answer_sha256": "2bba47f785c34ffad2c0b8cf4bc35cc29edbccaaaff3d96d0685716e0587bc1c",
+    "scope": "One short supplied sentence; not general Hindi quality or human certification."
+  },
+  "pros": [
+    "Fast delivered answers on CPU",
+    "Numerals and inline precedence pass",
+    "Unknown port/region correctly left null",
+    "Short translation passes Codex rubric"
+  ],
+  "cons": [
+    "Strict output contracts frequently broken",
+    "Exact path changed and leading slash lost",
+    "Null default merge incorrect",
+    "Proposed code keeps the central false-value bug"
+  ],
+  "recommendation": "Do not promote for precise instruction-heavy coding. Retain as small compatibility/language control; compare matchedQ8 before attributing failures toQ4.",
+  "limitations": [
+    "One seed, eight short public development questions, actual input79..190tokens",
+    "No actual tool/file discovery, changed-file reread, long context, editor or GPU comparison",
+    "Human/native-speaker translation review unperformed",
+    "No claim higher precision fixes defects; matchedQ8 remains separate",
+    "System memory changes include unrelated apps; no causal GPU or stability claim"
+  ],
+  "availability": {
+    "owned_stop": {
+      "status": "requested_stop"
+    },
+    "launcher_returncode": 0,
+    "new_hardware_event_reported_by_controller": false,
+    "production": "not promoted or started by this evaluation"
+  },
+  "provenance": {
+    "run_id": "dhir-q4-cpu4k-indic-c",
+    "questions_sha256": "5644a01ca569839e7d1753b8c8e5d910fe835bf9581412bbae2333285e643393",
+    "offline_grader": {
+      "answers_sha256": "9e28897b27e254c01ab7140818b9bae3215a260d73336a83b629b93302fd4171",
+      "checks_sha256": "587be32a20350fcb768a4880109596a25675e5104dc3160ee5f9f5615506d620",
+      "cases_sha256": "5644a01ca569839e7d1753b8c8e5d910fe835bf9581412bbae2333285e643393",
+      "grader_sha256": "a77e42b52a44190d45fc21695cb3b1dca393985fdaa6d56c86a9f2758671d80a",
+      "evaluation": "offline deterministic JSON checks only"
+    },
+    "isolation_runner_sha256": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9",
+    "receipts": {
+      "owned-indic.json": "1747e56dd8151781a60e6e7c5b73941e8c37bdc916b9051dda69b627b432610c",
+      "indic/answers.json": "9e28897b27e254c01ab7140818b9bae3215a260d73336a83b629b93302fd4171",
+      "indic/collect.json": "fdd5c23685ea833878e07b29ec29206e905862397cb9e23c621c80eb0b6ffaf2",
+      "indic/offline-grade.json": "15f3f46cc1de5d58898ba8a121f88ddbd118ab262c222b5e938d4bbd59c0478f",
+      "code-source-review.json": "473eca451990bdd07c6cdb2932c8125a63ac11b9706853afe212abd4dc84d846",
+      "code-isolation.json": "826cd52d55689805361580bc629864b38be3293888c028d93a1c488c319aed40",
+      "checker-control-isolation.json": "bb0b6ce4ec6d83ac7290473155f6bab3ba0d30f231ce99908f5fd0ed772a7532"
+    },
+    "raw_root_ignored": "local-data/2026-12-02-expansion/dhir-q4-cpu4k-indic-c",
+    "request_response_answer_hashes_verified": true
+  }
+}

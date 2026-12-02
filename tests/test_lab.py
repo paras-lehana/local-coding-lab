@@ -45,6 +45,24 @@ class QuietHandler(BaseHTTPRequestHandler):
 class LabTests(unittest.TestCase):
     """Exercise failure boundaries, not a duplicate of model implementations."""
 
+    def test_catalog_and_profiles_have_unique_json_members(self) -> None:
+        """Repeated keys must not silently replace model pins or settings."""
+        def unique_members(pairs: list) -> dict:
+            """Reject ambiguity at every JSON object, including nested pins."""
+            result = {}
+            for key, value in pairs:
+                if key in result:
+                    raise ValueError(f"Duplicate JSON member: {key}")
+                result[key] = value
+            return result
+
+        paths = list((lab.ROOT / "catalog").glob("*.json"))
+        paths += list((lab.ROOT / "profiles").glob("*.json"))
+        for path in paths:
+            with self.subTest(path=path.name):
+                json.loads(path.read_text(encoding="utf-8-sig"),
+                           object_pairs_hook=unique_members)
+
     def test_archive_traversal_rejected(self) -> None:
         """Reject Windows and POSIX archive escapes before extraction."""
         for name in ("../outside", "C:/outside", "/outside", "..\\outside", "x:stream"):
@@ -172,6 +190,7 @@ class LabTests(unittest.TestCase):
             self.assertGreater(profile["load_min_ram_free_gib"], profile["stop_min_ram_free_gib"])
             self.assertGreater(profile["load_min_vram_free_mib"], profile["stop_min_vram_free_mib"])
             lab.check_stop_floors(profile)
+            lab.check_reasoning_settings(profile)
 
     def test_stop_floors_cannot_be_lowered(self) -> None:
         """A profile below the lab default RAM or commit stop floor is refused."""

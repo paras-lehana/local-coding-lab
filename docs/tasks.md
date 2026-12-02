@@ -1,5 +1,36 @@
 # Task log — Local Coding Lab
 
+## 2026-12-02 — expanded campaign execution
+
+Active: research and plan before downloads; evolving configuration/metric ledger;
+Hindi/USP fixtures; exact-file storage rotation; new model/runtime qualification.
+Owner authorizes autonomous work and retirement of reported reference weights.
+See [living plan](tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md).
+Completed source review and isolated Flint native72K grading: TS6/6, SQL6/6,
+history8/8; 10 passing completed coding implementations, one worker-pool bug and
+one output-limited CSV. Router incomplete, no complete suite total. TTL NaN and
+sparse-array diagnostics expose additional bugs; not frozen-suite score changes.
+Three old weights retired after full hashes; receipt preserves every pin/report.
+Freed47,605,385,760bytes; E:59,420,078,080bytes free immediately afterward.
+Dhir2B Q4 CPU4K now completes8/8short Indic answers and owned normal stop:
+strict contracts2/6; isolated code5/9vectors; translation6/6Codex-review criteria,
+not native-human validation. Bare hi0.703s, peak working set2.497GiB. Actual
+Q8 is now fully verified and reviewed: strict contracts3/6, code5/9, strict
+JSON4/8 versus Q4's2/6,5/9,5/8. Actual tools work: Q4 completes with5/6files,
+3/9visible facts; Q8 reads6/6 but fills4K context and ends without a complete
+answer. Final Q8 source-answer quality is unscored. Both owned stops normal;
+no new monitored hardware event. Earlier2.57GiB commit admission rejection and
+a/b harness failures remain separate. No production model or new IDE pass.
+
+23:18IST checkpoint:155offline tests pass, public audit532files/0findings,
+538relative links valid, retirement script parses. Ledger154configurations,
+75groups,74sealed attempts,72metrics,31dimensions; all80legacy refs retained.
+Context collector independently reviewed and prepared; no live ladder result.
+CUDA compilation resumed from pinned source with two workers after measured
+compiler-tree review; fresh admission4GiB commit/7GiB RAM and stronger2GiB
+commit stop, source/options unchanged. GPU/context inference and larger-model
+rotation remain pending. No engine is running beside the build.
+
 ## 2026-11-10 21:05 IST — Nov 10 2026 plan
 
 Latest scope: planning only; do not launch the next experiment from older active
@@ -20,6 +51,17 @@ or GPU diagnosis. Existing dirty experiment changes remain untouched.
 
 21:07IST: owner said "continue" after an interrupted turn; resumed plan validation/publication only. Live inventory again showed no inference engine.
 
+
+## 2026-11-10 14:40 IST: Gemma complete; Flint native gaps active
+
+Gemma72K/off all three suites complete:public42/60,private13/36,coding5/12;
+47.39% descriptive extended composite, no promotion. Isolated review confirms
+false read claims, nested/SQL/async/type defects. CSV's frozen120/120 pass
+retained with three newly exposed edge failures. Scorecard79records/0errors.
+Flint native72K public/coding active; effective profile compared equal to9Nov
+private31/36. No historical GPU diagnosis or hardware settings changed.
+Still pending: Flint completion/grading, Qwen reference capacity, Gemma higher
+precision, Flash/DFlash/raw-engine and dense-Qwen controls, final public audits.
 
 ## 2026-11-10 02:40 IST: measured checkpoint and hardware stop
 
@@ -2254,3 +2296,99 @@ No installer/routing change; remote link/Claude import/native Codex discovery
 probes not rerun, not claimed. No UI change requiring browser/mobile tests.
 No paid API comparison or new OpenRouter spend. Campaign remains partial;
 no publicity/posting action taken for this incomplete comparison.
+
+
+## 2026-11-10 daytime continuation
+
+Original request: "you please continue, gpu incidents are handled by other agents./"
+
+Owner explicitly resumes experiment work while assigning GPU diagnosis elsewhere.
+No hardware fix is assumed. Old02:27FECS evidence and earlier crash remain
+unchanged; fresh authorization/run records separate this phase. Current boot and
+driver remain unchanged. No engine or stress-test process observed; Ollama
+inventory/admission rechecked before launch. No new hardware investigation work.
+
+Start with Gemma12 full public router, TypeScript/SQL and history workflows,
+native thinking off, on the already measured32GPU/mixedq8/resident3/32K profile.
+This is a mode comparison, not a new default or a model promotion. Preserve
+21600second extended allowances and600second greetings; grading only after
+complete answer review and owned stop. Native-thinking and higher-precision
+comparisons, then Flash controls remain in the authorized campaign.
+
+11:36IST corrected Gemma12 native-off public collection stops normally; no new
+hardware event. All visible turns and source responses reviewed before isolated
+grading. Public47/60:router39,TS4,SQL0,history4. Python6independent/6own tests
+pass; TS compiles but two validation groups fail; SQL FK migration errors.
+History has no final-phase reads despite claiming one, with two wrong runtime
+facts below10Kinput. The full report/export and model/article indexes updated.
+Initial off attempt intentionally stopped for CLI/template mismatch; preserved
+unscored. Native-on full public run now collecting in resumed/gemma12-public-on-a,
+exec19677. Greetings18.781/18.500s; no score yet.66offline lab tests pass;
+3ownership checks across file/coding controllers and11Strata qualification checks
+pass. Added largerCPU-KV72K/private and coding collection helpers are prepared,
+not launched; expanded ownership/timing checks pending before use.
+
+Small tuned DFlash2 pack metadata pinned with SHA/bytes and license; not fetched.
+Legacy frontend can strip explicit native draft flags, so require offline and
+live effective-argument verification. Planned matched256expert-cache controls;
+published5070/Linux/free61GiB speed claim is not a local correctness result.
+No new model deletion, paid API spend, IDE typing or production promotion.
+
+12:47IST native-on Gemma public run ends normally, expanded postflight clean.
+Router output-limited after2723.766s with no delivered answer; unscored. Source
+review then isolated unchanged TS/SQL:5/6and0/6 in834.562s. History5/8 in490.375s:
+correct count/markers, but no changed-file read and false read claim. Public
+component export and standalone/comparison/article reports updated; no /60
+native-on total. Fresh4096budget suite collecting under exec45519.
+
+67offline lab tests pass,14Strata qualification checks,3expanded controller
+ownership checks across file/coding/private,5private timing checks, and4actual
+legacy frontend argument transforms pass. DFlash2pack/vocabulary/license
+downloaded and verified; no native draft trial yet. Baseline/draft plans use
+the same cache256/spec4settings and require engine activation evidence.
+No downloads, tests or generated-code grading beside current inference.
+
+Capped Gemma4096 public suite now completes49/60 in2472.140s; requested_stop,
+new_hardware_event=false. Router39/40 after6independent+7own isolated checks;
+TS5/6SQL0/6 grade explicitly reused for byte-identical prior native-on answer;
+history5/8, stale runtime and false reread claim. Public receipt exported.
+Full67offline tests pass again26.054s; new sequential-suite tests3/3pass.
+Scorecard78records validates and renders; no complete candidate promotion.
+
+Fresh gemma12-complete-off72-a sequence runs public,coding,private via exec3278,
+one owned72K CPUq8/resident4/native-off/topK20 configuration. Load12.313s,
+hi2.235/1.578s; actualCPU KV824.5MiB. Profiles/request semantics verified
+without changing the frozen clients. Private preservation=true retains no
+earlier reasoning in this off-only sequence. Collection active, scores pending.
+No app closures, hardware settings, paidAPI, IDE typing, model deletion or
+production change. GPU investigation remains assigned to other agents.
+
+13:53IST72Kpublic collection finishes: router318.406s,TS/SQL260.438s,
+history131.531s; normal stop/new_hardware_event=false. Complete visible/source
+review saved before execution. Router discards recursive return; SQL reenables
+FK inside transaction; history4/8 provisional(no runtime read,wrong count116).
+Coding now collecting on the exact same profile; first three cases complete
+86.516/115.078/61.032s. TTL source shows divergent LRU/data stores. CSV is
+still generating iterative drafting inside its visible Python code fence.
+No isolated grading beside inference and no score inferred from these reviews.
+Unchanged historical Flash resident3/capture recipe removed from the new
+queue's accepted controls; changed-condition follow-up needs its own plan.
+
+10Nov Flint native72K router output-limited after3049.297s:16384generated,1704input in final turn,no visible content. Seven successful source reads; unscored. Other public cases and coding remain collecting; no native /60 total can be assigned to this run.
+
+2026-11-10 15:46IST continuation: Flint native router incomplete3049.297s/output16384; TS/SQL still generating, coding follows. OfficialFlintguide recommends32768output; prepared native32768/cap8192 paired router tasks (unrun). Qwenres7 profile prepared from prior memory evidence, no inherited scores. Article ledger/source links and model/campaign/inventory updated. Scorecard lead wording corrected to frozen1200-only, validation pending engine stop. No concurrent grade/test/build/download; no GPU incident diagnosis.
+
+
+2026-11-10 16:25IST Flint TS/SQL completes2975.391s, six source reads/eight unavailable exploratory paths, accurate final read inventory. All visible turns reviewed, oneTS/oneSQL fence identified and hashed, review.json saved before execution. Firstvisible2707.781s; prefill81.403s,generation2893.473s. History collecting then12coding; no grade/tests/downloads beside engine. Furtherprimary-card screening records GLM5.3Flash320B/KimiK3.1Pro2.8T/Llama4size rationale as unrun, not quality failures. SmallerQwenres7 preparation now cites actual CUDA allocation sum4532.15MiB. Scorecardrender wording now correctly scopes absence of a full leader to frozen1200; roundtrip test pending engine stop.
+
+
+2026-11-10 17:18IST recovery: active Flint native72K coding owns exec46387. Intervals552.484s andTTL1235.454s complete, full plain-source reviews saved before execution; TTLNaN validation concern remains unexecuted. Dependency-order case still generating. Public TS/SQL/history reviews already saved; no grade/test/build/download alongside inference. Reviewed pinned Strata default/older-GPU guidance; added article implications without changing an engine or GPU settings. GPU incident diagnosis remains elsewhere.
+
+
+2026-11-10 17:52 IST checkpoint: Flint native72K coding has3completed/source-reviewed answers (intervals552.484s,TTL1235.454s,dag655.047s); CSV still generating beyond30min. No grades/tests/downloads beside inference. TTLNaN probe prepared with unchanged source and finite expiry control, unrun. Three read-only paging/disk counter samples recorded with scope/overhead caveats; no SSD saturation claim. Added46,388input-token coverage clarification for prior private31/36. Pinned Strata settings/older-GPU notes added toarticles; corrected historical LFM paging-only causal overclaim with dated addendum, not a rerun. GPU incidents remain with other agents. Required final audits/commits and remaining authorized model tests still pending.
+
+
+2026-11-10 19:02IST: nativeFlint money case completes1537.687s, first visible1495.750s,7038output/222input. Full two-file JSON source reviewed before execution; Decimal and final rounding approach, no inferred behavioral score. SQL report now collecting. Six complete coding implementations reviewed; CSV remains output-limited. Prepared cap4096 profile changes reasoning budget only for CSV/TTL follow-up; unrun. No inference-adjacent tests, grades, builds or downloads; GPU diagnosis remains elsewhere.
+
+
+2026-11-10 evening checkpoint: Flint native coding now has9delivered/source-reviewed implementations,1incompleteCSV,2remaining. Money1537.687s, SQLreport366.531s, SQLintervals453.328s, TSvalidation1032.250s; no executable grades yet. Worker pool collecting under exec46387, deep merge follows. Frozen suitehash still d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5. Prepared export_flint_native_completion.py and separate TS sparse-tag diagnostic; neither executed. Five follow-up commands saved in ignored flint-followups-plan.json; no queue armed. Cap4096 profile prepared only. Current SQL fences are formatting misses, not inferred execution failures. GPU diagnosis remains elsewhere.

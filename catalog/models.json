@@ -34,7 +34,7 @@
       "bytes": 22134528992,
       "sha256": "ac0e2c1189e055faa36eff361580e79c5bd6f8e76bffb4ce547f167d53e31a61",
       "upstream": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
-      "status": "9-Nov: retained reference weights; mapped64 private31/36 and public52/60, exact-profile coding incomplete. Production128K is a distinct profile and currently off pending admission. Historical editor probes retain documented defects; no fresh editor pass.",
+      "status": "Exact source GGUF retired2Dec after verification; historical evidence/settings retained. No current production endpoint; unfinished coverage requires re-download. See retirement receipt.",
       "thinking": "enable_thinking and preserve_thinking; no native xhigh"
     },
     "gemma4-26b-qat": {
@@ -253,8 +253,20 @@
       "url": "https://huggingface.co/unsloth/flint-GGUF/resolve/20468edfc38ab43d6914cc88b08cbecb05d0fc62/flint-UD-Q3_K_XL.gguf",
       "name": "Recursive Flint 40B-A2.5B UD-Q3_K_XL",
       "upstream": "https://huggingface.co/RecursiveSI/flint",
-      "status": "Retained.9Nov native72K/u128 private31/36 in6386.703s, six isolated merge groups pass. Earlier capped25/36 and router38/37 remain separate. Native TS/SQL and full coding coverage incomplete; not promoted.",
+      "status": "Exact source GGUF retired2Dec after full verification. Native72K private31/36; later reviewed TS6/6,SQL6/6,history8/8,10completed coding passes, one pool bug and one incompleteCSV. Router incomplete; no full composite. Higher-precision controls pending; not promoted.",
       "thinking": "Native reasoning; no validated low/high effort switch. Preserve reasoning history."
+    },
+    "flint-int4-official": {
+      "repo": "RecursiveSI/flint-int4-gguf",
+      "revision": "9c47151036bc2c34331142dda04488bceab2bc9f",
+      "filename": "flint-int4-q4_1.gguf",
+      "bytes": 25992966976,
+      "sha256": "43c07baccdba42eb7528a9630ee15699b1942c297291dc1b39a061f508ee1a4b",
+      "url": "https://huggingface.co/RecursiveSI/flint-int4-gguf/resolve/9c47151036bc2c34331142dda04488bceab2bc9f/flint-int4-q4_1.gguf",
+      "name": "Recursive Flint official trained INT4 export in Q4_1 GGUF",
+      "upstream": "https://huggingface.co/RecursiveSI/flint-int4-gguf",
+      "status": "Metadata pinned10Nov, not downloaded or loaded. Publisher targets Apple Metal; partial CUDA/CPU placement needs independent qualification. Trained INT4 export is a distinct pipeline from Unsloth GGUF and official NVFP4; never call it Flint Max.",
+      "thinking": "Native reasoning. Preserve reasoning_content. No established native ultra effort knob."
     },
     "flint-nvfp4": {
       "repo": "RecursiveSI/flint-nvfp4-gguf",
@@ -385,7 +397,7 @@
       "sha256": "93567e57a8fe10b23569b9d9ec38cd005deedf71e29477c421a4b83f418a538b",
       "upstream": "https://huggingface.co/google/gemma-4-12B-it",
       "license": "apache-2.0",
-      "status": "10Nov fully verified; resident2/3/2 greetings measured. Thinking on/off each pass5/5 isolated merge groups, with assertion-count misses. No full quality suite or promotion.",
+      "status": "Exact source GGUF retired2Dec after verification. Native-off72K complete extended private13/36,public42/60,coding5/12; separate32Koff47/60 and4096cap49/60 remain separate. Native-on router incomplete. Higher quant pending; no promotion.",
       "thinking": "enable_thinking native switch; verify embedded template; not xhigh"
     },
     "flash-next-q2-gguf": {
@@ -419,6 +431,17 @@
       "status": "10Nov metadata pinned, not downloaded. Ordinary PTQ Q6 versus earlier official QAT Q4 changes pipeline as well as bit width; no fit or quality claim.",
       "thinking": "Native enable_thinking, not xhigh; inspect actual embedded template."
     },
+    "gemma4-12b-qat-dynamic": {
+      "name": "Gemma4 12B QAT Unsloth Dynamic UD-Q4_K_XL",
+      "repo": "unsloth/gemma-4-12B-it-qat-GGUF",
+      "revision": "980b060c40a8539ac159e0501a3e0f66a6365af3",
+      "filename": "gemma-4-12B-it-qat-UD-Q4_K_XL.gguf",
+      "bytes": 6716356800,
+      "sha256": "90fd44e29e0d7cffeb0fd00dc73cfdab9ed0b0e95306ecf7821ea634c940c370",
+      "upstream": "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf",
+      "status": "10Nov publisher metadata pinned, not downloaded or loaded. Distinct QAT conversion pipeline from the tested Google Q4_0; vendor top1-agreement metrics are not local coding accuracy. Non-QAT Q6 remains a separate comparison.",
+      "thinking": "Native enable_thinking on/off; runtime token budgets are separate from native effort levels."
+    },
     "gemma4-31b-q6": {
       "name": "Gemma4 31B IT Q6_K",
       "repo": "unsloth/gemma-4-31B-it-GGUF",
@@ -449,6 +472,62 @@
           "remote_filename": "IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00002-of-00002.gguf"
         }
       ]
+    },
+    "dhir-2b-q4": {
+      "name": "Dhir-2B Q4_K_M",
+      "repo": "zenteiq-ai/Dhir-2B-GGUF",
+      "revision": "47ec37e770738564032c7216d0223a2d349ef792",
+      "filename": "Dhir-2B-Q4_K_M.gguf",
+      "bytes": 1286077216,
+      "sha256": "c3c36fe99e06fc768eac5a441359785188d6be621f5beb7b5b12a0b55a57dfeb",
+      "upstream": "https://huggingface.co/zenteiq-ai/Dhir-2B",
+      "license": "apache-2.0",
+      "status": "2Dec Q4 fully hash-verified; publisher CPU4K Indic2/6 strict contracts,5/9 code vectors; actual file probe5/6 reads,3/9 visible facts. GPU/context controls pending; no promotion. See standalone Dhir report.",
+      "architecture": "dhir",
+      "thinking": "Native nothink template; no verified high/xhigh switch. Native16K context.",
+      "required_runtime": "zenteiq-research/llama.cpp 4e70a3aa6f6f3511aff4985b4e45c1f88929651c"
+    },
+    "dhir-2b-q8": {
+      "name": "Dhir-2B Q8_0",
+      "repo": "zenteiq-ai/Dhir-2B-GGUF",
+      "revision": "47ec37e770738564032c7216d0223a2d349ef792",
+      "filename": "Dhir-2B-Q8_0.gguf",
+      "bytes": 2163767872,
+      "sha256": "1576cf1d75a34af6c84349dd3fdbd9db1b7af313a19f323ab380b4233725c949",
+      "upstream": "https://huggingface.co/zenteiq-ai/Dhir-2B",
+      "license": "apache-2.0",
+      "status": "2Dec Q8 fully hash-verified; matched CPU4K Indic3/6 strict contracts,5/9 code vectors. File probe reads6/6 but fills4K context without a complete answer; final quality unscored. GPU/context controls pending; no promotion.",
+      "architecture": "dhir",
+      "thinking": "Native nothink template; no verified high/xhigh switch. Native16K context.",
+      "required_runtime": "zenteiq-research/llama.cpp 4e70a3aa6f6f3511aff4985b4e45c1f88929651c"
+    },
+    "dhir-5b-q4": {
+      "name": "Dhir-5B-A1.7B Q4_K_M",
+      "repo": "zenteiq-ai/Dhir-5B-A1.7B-GGUF",
+      "revision": "b5381fa9c861244b0295dbbfe6b444a430626ede",
+      "filename": "Dhir-5B-A1.7B-Q4_K_M.gguf",
+      "bytes": 3361673024,
+      "sha256": "6e137eb3d1713419c73c9a4cad1ea6e851f6f9aa9c361c4715492c62cda5e1c9",
+      "upstream": "https://huggingface.co/zenteiq-ai/Dhir-5B-A1.7B",
+      "license": "apache-2.0",
+      "status": "2Dec metadata pinned; compatible publisher runtime being built. No inference result yet.",
+      "architecture": "dhirmoe",
+      "thinking": "Native nothink template; no verified high/xhigh switch. Native16K context.",
+      "required_runtime": "zenteiq-research/llama.cpp 4e70a3aa6f6f3511aff4985b4e45c1f88929651c"
+    },
+    "dhir-5b-q8": {
+      "name": "Dhir-5B-A1.7B Q8_0",
+      "repo": "zenteiq-ai/Dhir-5B-A1.7B-GGUF",
+      "revision": "b5381fa9c861244b0295dbbfe6b444a430626ede",
+      "filename": "Dhir-5B-A1.7B-Q8_0.gguf",
+      "bytes": 5422206560,
+      "sha256": "864d24e8572c5d781272d740ca9f6b4e56343f496dc59442a44508ebcb8d1945",
+      "upstream": "https://huggingface.co/zenteiq-ai/Dhir-5B-A1.7B",
+      "license": "apache-2.0",
+      "status": "2Dec metadata pinned; compatible publisher runtime being built. No inference result yet.",
+      "architecture": "dhirmoe",
+      "thinking": "Native nothink template; no verified high/xhigh switch. Native16K context.",
+      "required_runtime": "zenteiq-research/llama.cpp 4e70a3aa6f6f3511aff4985b4e45c1f88929651c"
     }
   }
 }

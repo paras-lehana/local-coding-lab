@@ -1,5 +1,63 @@
 # Local Coding Lab
 
+**2 December 2026: expanded campaign in progress.** Start with the
+[living plan and checklist](docs/tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md),
+[configuration matrix](docs/experiment-matrix.md), and [article review](research/reviews/2026-12-02-articles.md).
+The ledger preserves all 80 historical scorecard records, the 36 Nov10 coverage
+groups and newly verified candidates. New metrics default to `not-tried`; a
+download, capacity estimate or retired artifact is not a completed benchmark.
+
+Flint's previously collected native72K answers are now reviewed: TS6/6, SQL6/6,
+history8/8, ten passing completed coding implementations, one async-pool bug and
+one output-limited CSV answer. Its router is incomplete, so there is no complete
+new composite. Three reported weights were retired, freeing **47,605,385,760 bytes**;
+pins and evidence remain in the [retirement receipt](reports/2026-12-02-model-retirement.json).
+No production model is selected or running. The [Dhir2B Q4/Q8 report](docs/tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md)
+records fast CPU greetings but limited accuracy: Q4/Q8 pass2/6 and3/6 strict Indic
+contracts, both code fixes pass5/9 independent vectors, and strict JSON falls
+from5/8 to4/8 at Q8. This small sample does not show a uniform precision win.
+GPU, actual file-tool and long-context controls remain separately identified.
+Later dated evidence supersedes
+historical “active” or “keep selected” statements below.
+
+The [release review](research/releases/2026-12-02-candidate-verification.md) covers
+Qwen4, Chariot, Dhir, Sarvam, BharatGen and Inkling. Verified hosted releases and
+tokenizer-only repositories do not count as downloadable local models. HotRod's
+I/O improvements and approximate expert substitution get separate test arms.
+
+To inspect or extend the portable coverage ledger, use [this guide](docs/experiment-ledger.md).
+It records model/quant/runtime/settings subrows, evidence and artifact lifecycle;
+it does not silently launch engines, delete weights or invent scores.
+
+**10 November14:40IST: completed Gemma12 QAT72K/native-off profile:**
+public **42/60**, private **13/36**, coding **5/12**. All suites finished and
+were reviewed before isolated grading. This is one complete **extended**
+configuration (descriptive composite47.39%), not a frozen1200 ranking or promotion.
+The private answer called no file tools and falsely claimed linked sources read.
+The code failures include nested merge, money rounding, both SQL tasks,
+TypeScript and async scheduling. CSV passes the frozen120checks but fails three
+separately recorded quoted-empty-field diagnostics. Existing32K off/on/capped
+results remain separate. Flint's missing native72K public/coding collection is
+now active on its previously measured private31/36 profile. GPU diagnosis remains
+assigned to other agents; no hardware settings were changed.
+[Complete evidence](reports/2026-11-10-gemma12-complete-off72.json).
+
+**10 November daytime continuation:** the owner resumed model experiments while
+other agents handle GPU incidents. The prior incident evidence stays intact.
+Gemma12's native-off public suite completes **47/60**; an effective thinking-mode
+mismatch was caught before scoring, and the launcher now rejects conflicting
+CLI/template settings. Corrected native-off greetings take1.875/3.890seconds.
+Isolated grading confirms TS validation and SQL migration failures. History
+retains archive facts but misses the changed file below10Kinput, so more KV
+capacity would not repair that failure. Native-on now completes TS5/6,
+SQL0/6 and history5/8, but its router consumes16Koutput tokens without an
+answer. A4096-token reasoning cap completes49/60 in2472.140s: Python39/40,
+TS5/6,SQL0/6,history5/8. The cap restores a delivered router answer but does
+not fix stale-file reads or the migration. Fresh three-suite collection now
+uses one72K CPU-KV/native-off profile; no replacement is promoted.
+[Reviewed results](reports/2026-11-10-gemma12-public-off.json); follow the
+current experiment report below for the complete configuration and limits.
+
 **10 November measured update; further GPU trials stopped:** renewed model/quantization/tuning work is
 tracked in the [current experiment report](docs/tasks/2026-11-10-tuning/2026-11-10-tuning-v0.12.0.md).
 A separately verified Strata0.1.59 native engine passes short Flash Q2 tests;

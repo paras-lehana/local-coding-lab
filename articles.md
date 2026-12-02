@@ -1,5 +1,50 @@
 # Article ledger: claims, evidence and experiments
 
+### 10 November: Flint completion follow-up sources
+
+These primary-source follow-ups are distinct from the supplied article list.
+The active 16K-output measurements remain unchanged; new controls are prepared,
+not run. No code is graded while inference is active.
+
+Flint's native72K history case now completes908.469s: correct120record count,
+all three earlier markers, actual changed-runtime read and correct new zero
+value/revision. It reuses9499/9584 and10183/10224input tokens in the final two
+turns. This supports prefix retention plus source refresh on this10K-input
+fixture, not72K capacity or universal accuracy. The native router remains
+output-limited; TS/SQL is delivered/source-reviewed but awaits isolated grading.
+
+| Source | Claim | Local evidence / limits | Next experiment |
+|---|---|---|---|
+| [Official Flint INT4 export](https://huggingface.co/RecursiveSI/flint-int4-gguf) | Trained INT4 with mixed storage types | Unrun; Apple recipe is not3080 evidence | Inspect tensor placement; [review](research/reviews/2026-11-10-release-and-tuning.md#flint-int4-placement-follow-up-10-november-evening) |
+| [Official Flint generation guide](https://huggingface.co/RecursiveSI/flint#recommended-generation-settings) | Hard problems should receive at least 32,768 output tokens including reasoning; preserve reasoning between tool turns | Our frozen public/coding request limit is 16,384. Native router exhausts it after 3,049.297s with no visible answer. Both public clients preserve returned reasoning; this is not evidence of missing history transport | Fresh same-profile router with 32,768 output; separate matched 8,192 reasoning-cap arm. Preserve original incomplete result; larger-output controls are diagnostic |
+| [First-person llama.cpp discussion 31093](https://github.com/ggml-org/llama.cpp/discussions/31093) | An 8GB laptop user reports useful Flint Q4 throughput and avoids empty answers with a 1,024 reasoning cap | Different quant, machine, residency and large batching; reported speed is not transferable. Our earlier capped trials already exist. A cap is a completion hypothesis, not guaranteed correctness | Compare actual delivered answers and full wall time with identical sampling/profile; do not copy its large batch blindly |
+| [llama.cpp issue 31000](https://github.com/ggml-org/llama.cpp/issues/31000) | A Flint NVFP4 user observes literal tool XML remaining in reasoning with finish=stop | Their original raw wire stream is unavailable and cause unisolated. Our router ends with length, after seven successfully dispatched source reads: different observed signature | Keep finish reason, actual structured calls and raw streams; investigate this signature only if reproduced. Do not relabel output exhaustion as a proven parser bug |
+| [GLM, Kimi and Llama official-card screening](research/reviews/2026-11-10-release-and-tuning.md#broader-family-screening-10-november-afternoon) | Current cards distinguish total weights, active parameters and their context limits | GLM5.3Flash320B/18B, KimiK3.1Pro2.8T/104B, Scout109B/17B. Active size does not establish storage fit. Kimi's nominal4bit weights exceed this entire E: drive; the others have no qualified local artifact/profile here | Preserve screened/unrun status and capacity rationale. Finish current smaller candidates; no cloud score, quant estimate or context headline becomes a local coding result |
+
+
+10November14:40IST follow-up: Gemma12's completed72K CPU-KV/off profile
+scores42/60public,13/36private,5/12coding. The private audit supplies2052input
+tokens and receives no file-tool calls, despite a claimed linked-file inventory.
+More context capacity did not solve retrieval. The complete47.39%extended composite
+does not promote it. [Evidence](reports/2026-11-10-gemma12-complete-off72.json).
+
+10November daytime addendum: the owner resumes model work with GPU diagnosis
+assigned elsewhere. Gemma12's native-off public suite now completes47/60:
+Python39/40,TS/SQL4/12,history4/8. Its changed-file failure occurs below10K
+input, so it is not evidence that more KV memory is needed. Native-on fails
+to deliver the router within16Koutput. A4096-token cap finishes49/60, but
+still fails SQL and changed-file refresh; it takes2472.140s versus706.281s
+off. See the [capped export](reports/2026-11-10-gemma12-public-budget4096.json).
+
+Additional primary-source lead (not a supplied article):
+[Strata's RTX5070 DFlash2 community measurement](https://github.com/Niko1221/Strata/issues/5687)
+reports85.3tok/s median short-chat decode, but explicitly no correctness check,
+Linux,12GiB GPU and roughly61GiB free host memory. This does not transfer to the
+apps-open3080/10GiB profile. The small tuned drafter is
+[pinned for a matched experiment](experiments/strata/dflash2-pins.json), now
+downloaded and hash-verified; native inference remains unrun. Verify the actual frontend/native draft flags and total
+GPU allocation before crediting any accepted-draft percentage as speedup.
+
 10November continuation: [release and tuning review](research/reviews/2026-11-10-release-and-tuning.md)
 checks current official Qwen/Recursive/Google catalogs, Strata0.2.13 controls,
 and an observed VSCode search-process burst. These are primary-source follow-ups,
@@ -297,4 +342,77 @@ Detailed chronological checkpoints remain in docs/tasks.md and Git history.
 | A14 maximum reasoning | Same merge task: on636.437s/off82.797s, both5/5 independent behavior groups | Extra reasoning did not improve this task; exact assertion-count instruction missed in both. File-heavy work still needs native-mode comparison |
 | A14 RAM KV and GPU utilization | All-CPU q8 KV frees about337MiB of GPU allocation at32K; CPU32 merge82.297s, CPU34 113.890s | More occupied GPU memory did not demonstrate a speed gain. Token outputs differ; no full-output equivalence claim. Longer-context recall remains untested |
 | A14 generated tests and correctness | CPU34 implementation passes5groups but its own later-mutation assertion fails | Compile success and model-written tests are insufficient. Independent alias/null/scalar/list checks matter |
+| A14 maximum reasoning, full file workflow follow-up | Native-off Gemma12 public47/60; native-on router consumes16K output and2723.766s without final text. Budget4096 completes49/60 in2472.140s; native-off706.281s | Final native router request has1873input tokens. All modes miss changed-file refresh; extra KV cannot fix the missing tool call. Cap restores a delivered router answer; no native-on /60total or full three-suite winner |
+| A13 cache reuse and chat latency | Gemma history second turn: off reuses9607/9709input tokens,2.305snew prefill;on reuses79/9779,90.651sprefill | The template drops old reasoning with preservation false, changing the prefix. Cache reuse, KV capacity and file freshness are separate; preservation control is still unrun |
 | A06/A09 Flash capacity and stability | New static32K/resident3 run logs FECS during hi, despite free RAM/commit/VRAM above floors | Neither nominal74GB capacity nor small context guarantees a stable run. Exact cause unresolved; remaining flags, higher quant and standard llama route remain unrun |
+
+Further primary-source lead, not another owner-supplied article:
+[Recursive's official INT4 GGUF](https://huggingface.co/RecursiveSI/flint-int4-gguf)
+stores trained INT4 codes as Q4_1 with FP16 scales/offsets and floating F32
+tensors. Its25.99GB file is separately pinned, not downloaded or measured.
+This adds a useful quantization-pipeline comparison with Unsloth's mixed
+Q3XL and the already pinned official NVFP4; a filename bit count alone does
+not establish coding quality. Complete the retained model's missing suites
+before rotating it. Publisher Metal/Blackwell measurements are not3080 results.
+
+| Additional primary source | Claim | Our interpretation | Trial status |
+|---|---|---|---|
+| [Unsloth Gemma4 QAT conversion analysis](https://unsloth.ai/docs/models/gemma-4/qat) | BF16-trained quantization scales do not map losslessly to ordinary GGUF FP16 scales; their dynamic12B conversion reports88.76%top1 agreement versus74.08%for naiveQ4_0 | These are publisher distribution/agreement metrics, not coding success rates, and do not establish that our exact Google artifact causes the observed bugs. Quantizer/pipeline matters as well as bit count | Distinct6.716GB dynamic-QAT artifact identified; not downloaded. Non-QAT Q6 remains a separate requested comparison |
+| [Strata0.2.13 release](https://github.com/Niko1221/Strata/releases/tag/v0.2.13) | DFlash2 defaults improve some measured configurations; release explicitly notes output differences for one configuration and unremeasured final0.1.59packages | Require matched local settings, actual native drafter activation and answer checks; a faster draft is not itself a smarter model |339.695MBpack downloaded/hash-verified; four actual legacy-frontend argument-transform checks pass. No DFlash2 inference yet |
+
+| Article-driven hypothesis | Newly tested | Interpretation / next step |
+|---|---|---|
+| A14: more context and reasoning improve file-heavy coding |72K CPUq8/off completes all suites but private13/36 with no reads and public42/60; prior32Kcap49/60 remains separate |Capacity is necessary when input is large, but cannot guarantee retrieval or honest citations. Try stronger retained native reasoning model before high-quant promises |
+| A13: throughput alone can mislead |Gemma72coding median80.563s,5/12task passes; CSV19m03s passes frozen120checks then fails3edge cases |Measure usable complete output and correctness. Keep new edge diagnostics separate from frozen scores |
+
+Additional source review during Flint collection (10 November; no new Strata
+inference in this interval):
+
+| Source | What it says | What matters here | Evidence / next action |
+|---|---|---|---|
+| [Strata pinned 0.2.13 engine details](https://github.com/Niko1221/Strata/blob/v0.2.13/docs/DETAILS.md#rtx-30-series-sm_86-and-tesla-p100-sm_60-bitwise-decode-switches-on-by-default) | An RTX 30-series default set already enables several decode optimizations, including an AVX2 CPU expert path. Different CPU group arithmetic can still change greedy answers when drafting or residency changes | Do not count an already enabled flag as a newly discovered speedup. DFlash comparisons need answer checks, not just accepted-token percentages | Source/header read; the historical short-run logs did not yield an explicit default-set confirmation. Verify fresh effective native settings. No added IQ arithmetic override or claim of local byte parity |
+| [Strata older-GPU notes](https://github.com/Niko1221/Strata/blob/v0.2.13/docs/OLDER_GPUS.md) | Pascal/Volta/Turing have architecture-specific experimental kernels and precision choices; some need more VRAM or have changed rounding | The 3080 is Ampere. Copying P100/P40 tuning indiscriminately is unsupported and can add allocations or change arithmetic | No clocks, drivers, kernel rebuild or old-GPU switches changed. Keep the planned bounded cache/KV/prefill/drafting comparisons for this card |
+
+Strata's same pinned details document also reports weaker long-agent results
+with resident-expert routing bias. The prepared accuracy controls already set
+route prior, resident biases and tail skipping to zero. Keep that baseline;
+do not trade instruction accuracy for a speed-only headline. This is publisher
+evidence supporting the experiment design, not a new local quality score.
+
+## 2 December: new supplied articles and HotRod review
+
+The earlier dated rows remain intact. This addition reviews four new supplied
+articles and the forwarded HotRod article against primary sources. It adds no
+inference result. Full claims, citations and controlled experiments are in the
+[December review](research/reviews/2026-12-02-articles.md). Raw pastes remain private.
+
+| ID / source | What it says | Primary-source assessment / correction | Local evidence | Next experiment |
+|---|---|---|---|---|
+| A15. Andrew Zhu, “Strata: Run Qwen3.8-Flash-Next120 tokens/s Just One Gaming RTX GPU”,28Sep; [review](research/reviews/2026-12-02-articles.md#a15--strata-at120-tokens-per-second) |100–120decode t/s on5090; CPU/GPU expert overlap and MTP | Hardware, quant, actual input and speculation differ. Current upstream table shows decode declines with input growth. Expert count is per MoE layer;12GB is not a universal hard minimum | Source review only; existing Flash probes remain separately dated and incomplete for long coding | Exact-routing qualification, whole-workflow correctness and actual-input ladder |
+| A16. Vijayasekhar Deepak, “Run70B+ LLMs on a4GB GPU”,10Aug; [review](research/reviews/2026-12-02-articles.md#a16--airllm-and70b-on4gb-vram) | AirLLM streams layers and can retain high weight precision | Capacity is real in source; disk traffic, split storage and growing KV still matter. Article API snippet is not a verified OpenAI tool server | No new install/inference; source review only, cross-linkA08 | Tiny same-checkpoint proof, cleanup/prefetch controls, then supported dense BF16 if storage admits |
+| A17. Sumit Pandey, “I Build a Tool to Compare Open Source AI Models to Find One Best For Your Laptop”,18Nov; [tool](https://thinkidiot.com/tools/local-model-finder) | Fit estimates and benchmark catalog | Uses FP16 KV and excludes partial offload; installed64GB is not currently free64GB. Current76models versus article71 is a dated snapshot | Methodology/page read; no interactive Windows fit or model run | Compare predicted fits with measured profiles; never bypass live resource gates |
+| A18. Caspar Bannink, “Everyone Missed This New ‘Small’594B Open Weight Model”,17Nov; [review](research/reviews/2026-12-02-articles.md#a18--inkling2small594b) | Inkling2Small594B/17Bactive,1Mcontext and server-scale deployment | Primary identity/artifacts require the separate candidate receipt. Naive4-bit total storage alone is297GB decimal; active size does not determine all stored weights | Article/capacity screening only; no local quality result | Verify official identity/runtime/disk; do not substitute Mini or download based on active parameters |
+| A19. Owner-forwarded sumitssodhi88 HotRod article,3Nov/supplied19Nov; [repository](https://github.com/sangharshadhyeta/Strata-HotRod), [review](research/reviews/2026-12-02-articles.md#a19--strata-hotrod) |50–71t/s short outputs on3060/12GBLinux; learned prediction, pinned RAM, substitute experts, cached long-context turns | Configured262K examples contain8,554 or45,398input tokens. Warm0.4–0.5s is reuse. Small hand grades are not coding noninferiority; current masks/tail defaults need audit and predictor study uses abliterated weights | Pinned source review only, no HotRod build/load/score | HR00–05: exact routing first, then I/O and separately labelled approximation/precision/context arms |
+
+For this setup, the useful new hypothesis is better storage/prefetch behavior
+without losing source-grounded correctness. HotRod approximations may alter
+answers; AirLLM high precision may cost substantial I/O. Both need actual
+time-to-correct-code measurements, independent source/code checks and recorded
+memory placement. No article throughput or fit estimate changes the historical
+frozen1200 scores, extended status or unfinished-model coverage.
+
+### 2 December measured follow-up: precision is not a correctness switch
+
+The new [Dhir Q4/Q8 comparison](docs/tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md)
+tests the earlier supplied claim that a higher quant fixes syntax and reasoning.
+The matched CPU Indic screen improves from2/6 to3/6 strict contracts, while both
+code fixes pass5/9 vectors and strict JSON falls from5/8 to4/8. This is one small
+development sample, with matching architecture/template but unproved calibration
+equivalence; it is not a general ranking of quantization recipes.
+
+On actual source reading, Q4 completes with3/9 visible facts after5/6 required
+files were read. Q8 reads6/6, then consumes its4K context in repeated calls and
+ends incomplete. Those are different failure modes: missing/ignored sources
+versus a workflow that uses up its allotted context. Neither observation proves
+that a larger KV allocation alone will produce correct repository code. The
+planned controlled context ladder and larger-context file retry remain separate.

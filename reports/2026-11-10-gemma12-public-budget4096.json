@@ -1,0 +1,283 @@
+{
+  "created": "2026-11-10T08:10:00.540152+00:00",
+  "cohort": "extended",
+  "declared_deadline_per_workflow_seconds": 21600,
+  "public_score": 49,
+  "public_maximum": 60,
+  "parts": {
+    "router": "39/40",
+    "typescript": "5/6",
+    "sqlite": "0/6",
+    "history": "5/8"
+  },
+  "reasoning_budget_tokens_per_request": 4096,
+  "output_limit_tokens_per_request": 16384,
+  "profile": {
+    "model": "gemma4-12b-qat",
+    "alias": "gemma4-12b-lab",
+    "locally_tested": false,
+    "validation_status": "prepared-native-thinking-public-control",
+    "evidence": "Prepared10Nov owner-directed continuation. Same placement/context/sampling as off control; native thinking on and live rendered-template check. No inference implied by preparation.",
+    "load_min_ram_free_gib": 8,
+    "load_min_commit_available_gib": 12,
+    "load_min_vram_free_mib": 6000,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "working_set_limit_gib": 3,
+    "working_set_reserve_gib": 5,
+    "runtime_variant": {
+      "id": "b12069-noprefetch-v1",
+      "llama_sha256": "de7b17fcfe0528e7d830b53c7c02a77f3fc1f30cd6fe7330834c9b5c655cfc05"
+    },
+    "template_kwargs": {
+      "enable_thinking": true,
+      "preserve_thinking": false
+    },
+    "args": [
+      "--gpu-layers",
+      "32",
+      "--ctx-size",
+      "32768",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "8",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0xFFFC",
+      "--batch-size",
+      "128",
+      "--ubatch-size",
+      "32",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--jinja",
+      "--reasoning",
+      "on",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-budget",
+      "-1",
+      "--predict",
+      "16384",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--fit",
+      "off",
+      "--perf",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--ctx-checkpoints",
+      "4",
+      "--no-context-shift",
+      "--timeout",
+      "21600",
+      "--metrics",
+      "--verbosity",
+      "4"
+    ],
+    "template_probe": {
+      "contains": [
+        "<|think|>"
+      ],
+      "excludes": [
+        "<|channel>thought\n<channel|>"
+      ]
+    }
+  },
+  "runtime": "b12069-noprefetch-v1",
+  "model": "Gemma4 12B official QAT q4_0",
+  "model_sha256": "93567e57a8fe10b23569b9d9ec38cd005deedf71e29477c421a4b83f418a538b",
+  "load_seconds": 12.327999999994063,
+  "greetings": {
+    "hi-cold": {
+      "wall_seconds": 17.953000000008615,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.7339999999967404,
+      "first_content_seconds": 16.656000000002678,
+      "error": null
+    },
+    "hi-warm": {
+      "wall_seconds": 19.796999999991385,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.46899999999732245,
+      "first_content_seconds": 18.546999999991385,
+      "error": null
+    }
+  },
+  "preflight": {
+    "time": 1794295274.7622218,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 17.659046173095703,
+    "commit_limit_gib": 111.40217208862305,
+    "commit_available_gib": 35.35660171508789,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6328.0,
+    "gpu_c": 53.09,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "postflight": {
+    "time": 1794297806.941306,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 17.648738861083984,
+    "commit_limit_gib": 111.40217208862305,
+    "commit_available_gib": 35.570499420166016,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6475.0,
+    "gpu_c": 53.62,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "owned_stop": {
+    "status": "requested_stop"
+  },
+  "new_hardware_event": false,
+  "memory_minima": {
+    "ram_free_gib": 12.567707061767578,
+    "commit_available_gib": 27.36407470703125,
+    "vram_free_mib": 482.0
+  },
+  "memory_maxima": {
+    "gpu_c": 60.44,
+    "process_working_set_gib": 3.0000534057617188,
+    "process_private_gib": 6.488216400146484
+  },
+  "tasks": [
+    {
+      "name": "router-v1",
+      "result": {
+        "status": "completed",
+        "scored": false,
+        "note": "Source review and isolated behavioral tests still required",
+        "wall_seconds": 1058.2649999999994,
+        "turn_count": 7
+      },
+      "maximum_input_tokens": 1873,
+      "generation_seconds": 1034.829912,
+      "prefill_seconds": 22.996185,
+      "evidence_sha256": {
+        "review.json": "ab8d73b3161774532f6402006760e4d20d7f01543ed3687fd9c091fe3240739e",
+        "turns.json": "e538fc094334100a7e6445e5b54f2df11001a4dbfa2af8bf7dea0c6513565484",
+        "tools.json": "be2e2b2b1d2e57d764e011bdd9ac34f438b29bab228dd157d25408116110163a"
+      }
+    },
+    {
+      "name": "ts-sql-v1",
+      "result": {
+        "status": "completed",
+        "scored": false,
+        "wall_seconds": 903.7339999999967,
+        "turn_count": 7,
+        "phase_count": 1
+      },
+      "maximum_input_tokens": 1259,
+      "generation_seconds": 885.985723,
+      "prefill_seconds": 17.307736000000002,
+      "evidence_sha256": {
+        "review.json": "23bbc2fc73a668eec73d22b371fd74f14a9452d8719e0b069da1ae7b77491f2e",
+        "turns.json": "862a7e8a1f6b47ecabc52f25b4136bdf9ea2705b1d66d6f12d60fa796f6d7ace",
+        "tools.json": "f427e0d04544d91c000bf8d8c230a264cd57f85b81066912d531c625683f22f4"
+      }
+    },
+    {
+      "name": "context-v1",
+      "result": {
+        "status": "completed",
+        "scored": false,
+        "wall_seconds": 510.1409999999887,
+        "turn_count": 7,
+        "phase_count": 2
+      },
+      "maximum_input_tokens": 10101,
+      "generation_seconds": 315.84359500000005,
+      "prefill_seconds": 193.791198,
+      "evidence_sha256": {
+        "review.json": "cceef7a870c4c4bcc671f8ee257ddbcae0f26c303e5ae9daa15a320fbb6df3da",
+        "turns.json": "0c62de094130c857bae0a04d316a2d2ac3260579cc796de663f380a31ceadb28",
+        "tools.json": "917bb3a8a4c1b70e12afc10340a9551dbd2506540e9f2bed364c0dd972d50f2c"
+      }
+    }
+  ],
+  "typescript": {
+    "groups": [
+      {
+        "name": "defaults, trimming, order and exact output shape",
+        "passed": true
+      },
+      {
+        "name": "zero, false, empty tags and explicit undefined survive",
+        "passed": true
+      },
+      {
+        "name": "invalid roots, nonplain jobs, empty and duplicate ids",
+        "passed": false,
+        "error": "AssertionError [ERR_ASSERTION]: Missing expected exception (TypeError)."
+      },
+      {
+        "name": "strict count, boolean and tag validation",
+        "passed": true
+      },
+      {
+        "name": "input immutability and bidirectional alias isolation",
+        "passed": true
+      },
+      {
+        "name": "distinct default arrays and frozen input",
+        "passed": true
+      }
+    ],
+    "passed": 5,
+    "total": 6
+  },
+  "sqlite": {
+    "migration_error": "FOREIGN KEY constraint failed",
+    "passed": 0,
+    "total": 6
+  },
+  "history": {
+    "fact_checks": {
+      "region": true,
+      "auditOwner": true,
+      "release": true,
+      "retryLimit": false,
+      "runtimeRevision": false,
+      "redisSentinelPort": true
+    },
+    "ready_correct": true,
+    "inventory_exact": false,
+    "score": 5,
+    "maximum": 8,
+    "method": "Phase-aware review; all visible turns read; source bytes and case match the reviewed native-on run."
+  },
+  "limitations": [
+    "One seed73, apps open, file cache not cleared; Codex review, not independent human review.",
+    "TS/SQL uses explicitly reused prior isolated grade for byte-identical answer; no additional execution.",
+    "No private/coding components or model promotion.",
+    "Cap is per request, not a native effort level; server confirms forcing reasoning end sequence.",
+    "Greetings did not receive the public-task cap. Finite passes do not prove universal correctness."
+  ],
+  "wall_seconds": 2472.139999999985
+}

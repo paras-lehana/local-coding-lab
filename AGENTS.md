@@ -1,5 +1,28 @@
 # Local Coding Lab
 
+2 December2026 continuation: follow the living expanded campaign at
+docs/tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md.
+The owner explicitly requires research/plan/checklist before downloads, then
+test/tune/report/retire/repeat autonomously. Maintain a model/configuration ledger
+with expandable metrics; new columns default to not-tried for prior runs, with
+unsupported capabilities explicitly not-applicable and explained. Research/test
+each model's advertised strengths, including Hindi and supported modalities;
+image understanding, SVG/code output and native image generation are distinct.
+Current user permission supersedes old baseline-retention requirements: report
+and pin exact artifacts before retirement, including the reference when useful
+for space. Retirement never means unfinished tests are complete. Preserve raw
+evidence, runtimes and reproducible settings. Never delete entire model trees.
+
+
+10 November, owner-directed continuation: "you please continue, gpu incidents
+are handled by other agents./" Resume model experiments in fresh run directories;
+the prior campaign-wide hold below is superseded by this explicit instruction.
+GPU diagnosis belongs to the other agents. Preserve old incident evidence and
+avoid claiming it is fixed. Keep one owned engine, current memory floors and
+new-event monitoring; do not change clocks/drivers/BIOS/TDR or close owner apps.
+Current phase: local-data/2026-11-10-resumed/ and the10Nov campaign report.
+
+
 10November02:27IST: the new Strata0.1.59 static32K/resident3 Flash Q2 control
 logs nvlddmkm13, "Graphics FECS Exception: Logging error0x2", during hi.
 The expanded guard stops its owned tree; queue exits without later controls.

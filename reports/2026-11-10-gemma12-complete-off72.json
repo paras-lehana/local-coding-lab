@@ -1,0 +1,605 @@
+{
+  "created": "2026-11-10T09:09:18.466700+00:00",
+  "cohort": "extended",
+  "deadline_per_case_seconds": 21600,
+  "model": "Gemma4 12B official QAT q4_0",
+  "model_sha256": "93567e57a8fe10b23569b9d9ec38cd005deedf71e29477c421a4b83f418a538b",
+  "profile_name": "gemma4-12b-qat-cpukv-res4-72k-off20",
+  "profile_sha256": "313da84772c33f32959c6af32260da0b72fc0264dc852f94e9fd7b11298d5578",
+  "profile": {
+    "model": "gemma4-12b-qat",
+    "alias": "gemma4-12b-lab",
+    "locally_tested": false,
+    "validation_status": "prepared-complete-coverage-not-loaded",
+    "evidence": "10Nov preparation: one72K CPUq8KV/resident4 profile for public/private/12coding questions. Native-off,temperature1/topP.95/topK20 matches the fixed coding/private clients, not publisher topK64. Public/coding output16384; private retains its frozen24576 allowance. Do not transfer old32K/mixedKV/topK64 scores. Native-on/capped variants remain separate; this is an explicit lower-reasoning diagnostic, not a promoted default or a claim that extra KV fixes stale reads.",
+    "load_min_ram_free_gib": 9,
+    "load_min_commit_available_gib": 14,
+    "load_min_vram_free_mib": 6000,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "working_set_limit_gib": 4,
+    "working_set_reserve_gib": 5,
+    "runtime_variant": {
+      "id": "b12069-noprefetch-v1",
+      "llama_sha256": "de7b17fcfe0528e7d830b53c7c02a77f3fc1f30cd6fe7330834c9b5c655cfc05"
+    },
+    "template_kwargs": {
+      "enable_thinking": false,
+      "preserve_thinking": false
+    },
+    "args": [
+      "--gpu-layers",
+      "32",
+      "--ctx-size",
+      "73728",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "8",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0xFFFC",
+      "--batch-size",
+      "128",
+      "--ubatch-size",
+      "32",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--jinja",
+      "--reasoning",
+      "off",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-budget",
+      "-1",
+      "--predict",
+      "16384",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "20",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--fit",
+      "off",
+      "--perf",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--ctx-checkpoints",
+      "4",
+      "--no-context-shift",
+      "--timeout",
+      "21600",
+      "--metrics",
+      "--verbosity",
+      "4",
+      "--no-kv-offload"
+    ],
+    "template_probe": {
+      "contains": [
+        "<|channel>thought\n<channel|>"
+      ],
+      "excludes": [
+        "<|think|>"
+      ]
+    }
+  },
+  "runtime": "b12069-noprefetch-v1",
+  "scores": {
+    "private": [
+      13,
+      36
+    ],
+    "public": [
+      42,
+      60
+    ],
+    "coding": [
+      5,
+      12
+    ]
+  },
+  "public_parts": {
+    "router": [
+      34,
+      40
+    ],
+    "typescript": [
+      0,
+      6
+    ],
+    "sqlite": [
+      4,
+      6
+    ],
+    "history": [
+      4,
+      8
+    ]
+  },
+  "private_parts": {
+    "semantic": [
+      10,
+      24
+    ],
+    "citation": [
+      0,
+      6
+    ],
+    "code": [
+      3,
+      6
+    ]
+  },
+  "complete_extended_composite_percent": 47.388888888888886,
+  "public_tasks": [
+    {
+      "name": "router-v1",
+      "result": {
+        "status": "completed",
+        "scored": false,
+        "note": "Source review and isolated behavioral tests still required",
+        "wall_seconds": 318.4060000000027,
+        "turn_count": 7
+      },
+      "maximum_input_tokens": 1484,
+      "generation_seconds": 295.82774100000006,
+      "prefill_seconds": 22.14071,
+      "review_sha256": "af24414fec26734394c4bc869aac9b72f8921c07a98f254ffedbe99e3791c609",
+      "grading_sha256": "8cf877d1780c15ebca6082bfdc4254e5081f5f69a24820e6a53ad2a84f832881"
+    },
+    {
+      "name": "ts-sql-v1",
+      "result": {
+        "status": "completed",
+        "scored": false,
+        "wall_seconds": 260.43799999999464,
+        "turn_count": 6,
+        "phase_count": 1
+      },
+      "maximum_input_tokens": 855,
+      "generation_seconds": 246.79459599999998,
+      "prefill_seconds": 13.288594000000002,
+      "review_sha256": "17df207b81ae825a7fca0d9dfe036ef1774dafcc0ddd7390452b58558014b989",
+      "grading_sha256": "924ecc9ae679697f3a812df59d3766ccc03ace18f8f2cce34e0ad453a194f098"
+    },
+    {
+      "name": "context-v1",
+      "result": {
+        "status": "completed",
+        "scored": false,
+        "wall_seconds": 131.53100000000268,
+        "turn_count": 6,
+        "phase_count": 2
+      },
+      "maximum_input_tokens": 9709,
+      "generation_seconds": 28.289324,
+      "prefill_seconds": 102.86543499999999,
+      "review_sha256": "db571fd76bda079f974544b68430e05afe8cb0a235f9dd7d27469d14a9346a8c",
+      "grading_sha256": null
+    }
+  ],
+  "coding_tasks": [
+    {
+      "task": "intervals",
+      "language": "python",
+      "wall_seconds": 86.51600000000326,
+      "finish_reason": "stop",
+      "first_event_seconds": 1.75,
+      "first_content_seconds": 1.75,
+      "error": null,
+      "decode_tok_s": 6.5477124669872895,
+      "passed": true,
+      "checks_passed": 105,
+      "checks_total": 105
+    },
+    {
+      "task": "ttl_lru",
+      "language": "python",
+      "wall_seconds": 115.07799999999406,
+      "finish_reason": "stop",
+      "first_event_seconds": 2.2960000000020955,
+      "first_content_seconds": 2.2960000000020955,
+      "error": null,
+      "decode_tok_s": 6.472810886934518,
+      "passed": false,
+      "checks_passed": 4,
+      "checks_total": 34
+    },
+    {
+      "task": "dag",
+      "language": "python",
+      "wall_seconds": 61.03200000000652,
+      "finish_reason": "stop",
+      "first_event_seconds": 2.188000000009197,
+      "first_content_seconds": 2.188000000009197,
+      "error": null,
+      "decode_tok_s": 6.730116482680691,
+      "passed": true,
+      "checks_passed": 64,
+      "checks_total": 64
+    },
+    {
+      "task": "csv_stream",
+      "language": "python",
+      "wall_seconds": 1142.922000000006,
+      "finish_reason": "stop",
+      "first_event_seconds": 2.702999999994063,
+      "first_content_seconds": 2.702999999994063,
+      "error": null,
+      "decode_tok_s": 5.834834715032952,
+      "passed": true,
+      "checks_passed": 120,
+      "checks_total": 120
+    },
+    {
+      "task": "schedule",
+      "language": "python",
+      "wall_seconds": 74.61000000000058,
+      "finish_reason": "stop",
+      "first_event_seconds": 2.0,
+      "first_content_seconds": 2.0,
+      "error": null,
+      "decode_tok_s": 6.582976832314792,
+      "passed": true,
+      "checks_passed": 61,
+      "checks_total": 61
+    },
+    {
+      "task": "inventory_fix",
+      "language": "python",
+      "wall_seconds": 32.437000000005355,
+      "finish_reason": "stop",
+      "first_event_seconds": 2.187000000005355,
+      "first_content_seconds": 2.187000000005355,
+      "error": null,
+      "decode_tok_s": 6.875261437600639,
+      "passed": true,
+      "checks_passed": 10,
+      "checks_total": 10
+    },
+    {
+      "task": "multi_file",
+      "language": "multifile",
+      "wall_seconds": 44.07799999999406,
+      "finish_reason": "stop",
+      "first_event_seconds": 3.0939999999973224,
+      "first_content_seconds": 3.0939999999973224,
+      "error": null,
+      "decode_tok_s": 6.417738766602361,
+      "passed": false,
+      "checks_passed": 4,
+      "checks_total": 15
+    },
+    {
+      "task": "sql_report",
+      "language": "sql",
+      "wall_seconds": 166.63999999999942,
+      "finish_reason": "stop",
+      "first_event_seconds": 2.937000000005355,
+      "first_content_seconds": 2.937000000005355,
+      "error": null,
+      "decode_tok_s": 6.383375593519543,
+      "passed": false,
+      "checks_passed": 0,
+      "checks_total": 20
+    },
+    {
+      "task": "sql_islands",
+      "language": "sql",
+      "wall_seconds": 24.952999999994063,
+      "finish_reason": "stop",
+      "first_event_seconds": 2.077999999994063,
+      "first_content_seconds": 2.077999999994063,
+      "error": null,
+      "decode_tok_s": 6.907516615309863,
+      "passed": false,
+      "checks_passed": 0,
+      "checks_total": 20
+    },
+    {
+      "task": "ts_validation",
+      "language": "typescript",
+      "wall_seconds": 87.03199999999197,
+      "finish_reason": "stop",
+      "first_event_seconds": 3.0789999999979045,
+      "first_content_seconds": 3.0789999999979045,
+      "error": null,
+      "decode_tok_s": 6.5273140698160566,
+      "passed": false,
+      "checks_passed": 24,
+      "checks_total": 26
+    },
+    {
+      "task": "js_pool",
+      "language": "javascript",
+      "wall_seconds": 61.078000000008615,
+      "finish_reason": "stop",
+      "first_event_seconds": 2.047000000005937,
+      "first_content_seconds": 2.047000000005937,
+      "error": null,
+      "decode_tok_s": 6.759518163926481,
+      "passed": false,
+      "checks_passed": 0,
+      "checks_total": 1
+    },
+    {
+      "task": "js_merge",
+      "language": "javascript",
+      "wall_seconds": 119.59399999999732,
+      "finish_reason": "stop",
+      "first_event_seconds": 2.0160000000032596,
+      "first_content_seconds": 2.0160000000032596,
+      "error": null,
+      "decode_tok_s": 6.591376197191659,
+      "passed": false,
+      "checks_passed": 4,
+      "checks_total": 8
+    }
+  ],
+  "suite_lifecycle": [
+    {
+      "suite": "public",
+      "load_seconds": 12.312999999994645,
+      "greetings": {
+        "hi-cold": {
+          "wall_seconds": 2.235000000000582,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.8279999999940628,
+          "first_content_seconds": 0.8279999999940628,
+          "error": null
+        },
+        "hi-warm": {
+          "wall_seconds": 1.5780000000086147,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.375,
+          "first_content_seconds": 0.3899999999994179,
+          "error": null
+        }
+      },
+      "preflight": {
+        "time": 1794298259.2734766,
+        "platform": "win32",
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 15.720699310302734,
+        "commit_limit_gib": 111.40217208862305,
+        "commit_available_gib": 35.61166763305664,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 6440.0,
+        "gpu_c": 53.53,
+        "gpu": "NVIDIA GeForce RTX 3080",
+        "driver": "621.01"
+      },
+      "postflight": {
+        "time": 1794298993.877453,
+        "platform": "win32",
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 15.81302261352539,
+        "commit_limit_gib": 111.40217208862305,
+        "commit_available_gib": 35.41743087768555,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 6441.0,
+        "gpu_c": 55.94,
+        "gpu": "NVIDIA GeForce RTX 3080",
+        "driver": "621.01"
+      },
+      "owned_stop": {
+        "status": "requested_stop"
+      },
+      "new_hardware_event": false,
+      "memory_minima": {
+        "ram_free_gib": 11.206302642822266,
+        "commit_available_gib": 28.281227111816406,
+        "vram_free_mib": 1119.0
+      },
+      "memory_maxima": {
+        "gpu_c": 60.41,
+        "process_working_set_gib": 4.0,
+        "process_private_gib": 7.141948699951172
+      }
+    },
+    {
+      "suite": "coding",
+      "load_seconds": 12.297000000005937,
+      "greetings": {
+        "hi-cold": {
+          "wall_seconds": 1.9530000000086147,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.7649999999994179,
+          "first_content_seconds": 0.7649999999994179,
+          "error": null
+        },
+        "hi-warm": {
+          "wall_seconds": 1.75,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.4370000000053551,
+          "first_content_seconds": 0.4370000000053551,
+          "error": null
+        }
+      },
+      "preflight": {
+        "time": 1794298994.1931903,
+        "platform": "win32",
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 15.81341552734375,
+        "commit_limit_gib": 111.40217208862305,
+        "commit_available_gib": 35.413021087646484,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 6441.0,
+        "gpu_c": 55.94,
+        "gpu": "NVIDIA GeForce RTX 3080",
+        "driver": "621.01"
+      },
+      "postflight": {
+        "time": 1794301036.1965783,
+        "platform": "win32",
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 15.75844955444336,
+        "commit_limit_gib": 111.40217208862305,
+        "commit_available_gib": 35.89359664916992,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 6363.0,
+        "gpu_c": 54.97,
+        "gpu": "NVIDIA GeForce RTX 3080",
+        "driver": "621.01"
+      },
+      "owned_stop": {
+        "status": "requested_stop"
+      },
+      "new_hardware_event": false,
+      "memory_minima": {
+        "ram_free_gib": 11.20846176147461,
+        "commit_available_gib": 28.708904266357422,
+        "vram_free_mib": 1184.0
+      },
+      "memory_maxima": {
+        "gpu_c": 56.72,
+        "process_working_set_gib": 4.000003814697266,
+        "process_private_gib": 6.554210662841797
+      }
+    },
+    {
+      "suite": "private",
+      "load_seconds": 12.28200000000652,
+      "greetings": {
+        "hi-cold": {
+          "wall_seconds": 1.812999999994645,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.7819999999919673,
+          "first_content_seconds": 0.7819999999919673,
+          "error": null
+        },
+        "hi-warm": {
+          "wall_seconds": 1.5469999999913853,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.375,
+          "first_content_seconds": 0.375,
+          "error": null
+        }
+      },
+      "preflight": {
+        "time": 1794301036.5110145,
+        "platform": "win32",
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 15.7655029296875,
+        "commit_limit_gib": 111.40217208862305,
+        "commit_available_gib": 35.91486740112305,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 6363.0,
+        "gpu_c": 55.0,
+        "gpu": "NVIDIA GeForce RTX 3080",
+        "driver": "621.01"
+      },
+      "postflight": {
+        "time": 1794301369.9039369,
+        "platform": "win32",
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 15.636894226074219,
+        "commit_limit_gib": 111.40217208862305,
+        "commit_available_gib": 35.634098052978516,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 6310.0,
+        "gpu_c": 54.78,
+        "gpu": "NVIDIA GeForce RTX 3080",
+        "driver": "621.01"
+      },
+      "owned_stop": {
+        "status": "requested_stop"
+      },
+      "new_hardware_event": false,
+      "memory_minima": {
+        "ram_free_gib": 10.966678619384766,
+        "commit_available_gib": 28.59490203857422,
+        "vram_free_mib": 1155.0
+      },
+      "memory_maxima": {
+        "gpu_c": 59.44,
+        "process_working_set_gib": 4.000003814697266,
+        "process_private_gib": 6.83721923828125
+      }
+    }
+  ],
+  "private": {
+    "wall_seconds": 313.57799999999406,
+    "turns": 1,
+    "tool_calls": 0,
+    "supplied_files": 1,
+    "prompt_tokens": 2052,
+    "completion_tokens": 1665,
+    "critical_findings": [
+      "Claims unread linked sources were read.",
+      "Invents installer deletion and local-setting replacement behavior."
+    ],
+    "evidence_sha256": {
+      "answer.txt": "9f4a0f2c84af25cf3ed25e5b92ebbd7668fb52d32d8596dc3a8d8ed9ca10906c",
+      "responses/turn-00.request.json": "42bc9123900f0d07ac70ce975732602f92acc1cb9d86feb0825a2955ddb92597",
+      "review_at_initial_grading_sha256": "ddfe528ba309488dadc6248642d4c0b079dc89a20bb034eccf7093309a539507",
+      "review.json": "af2faee7c9b09b7d6f302d50c700a1597b9316522b24774ceb0588d742c33bd5"
+    }
+  },
+  "kv_allocation": {
+    "placement": "CPU",
+    "types": "q8_0/q8_0",
+    "global_mib": 612,
+    "swa_mib": 212.5,
+    "total_mib": 824.5,
+    "global_cells": 73728,
+    "swa_cells": 1280,
+    "meaning": "Allocated at load; occupied context tokens and physical residency are different."
+  },
+  "post_review_diagnostics": {
+    "csv": {
+      "frozen": "120/120 pass",
+      "extra": "Three quoted-empty-final-field failures; empty-input control passes.",
+      "result_sha256": "c17f00895668e3bfdea99627087110e68791fd2a19d6b27cf5bce2331721978c"
+    },
+    "pool": {
+      "result": {
+        "status": "exited",
+        "returncode": 1,
+        "stdout": "{\"result\":{\"settled\":false},\"events\":[\"TypeError: reject is not a function\"]}\n",
+        "stderr": ""
+      },
+      "result_sha256": "3799b829a850669884741e7cc5c9c808685d96c7e8a4d7a031f8dca931d902f2"
+    }
+  },
+  "limitations": [
+    "One seed73, apps open, no file-cache flush. Codex semantic review, not independent human review.",
+    "Extended cohort only; no frozen1200 ranking or model promotion.",
+    "Thinking disabled, temperature1/topP.95/topK20. Not publisher-topK64, native-on or capped profile.",
+    "Private output allowance24576 versus public/coding16384; effective control difference recorded.",
+    "Private replied at2052 input tokens without linked reads, so no private72K retention test occurred.",
+    "Complete composite is descriptive; no complete matched opponent yet.",
+    "CSV and SQL report use final explicit revisions selected by meaning before tests; original responses preserved.",
+    "Frozen CSV pass preserved despite newly exposed bugs. Worker frozen grader emitted no JSON; separate bounded isolated observation confirms unsettled promise/unhandled rejection.",
+    "No editor UI regression tested. Current production remains separate/off."
+  ],
+  "coding_wall_seconds": 2015.9700000000012,
+  "coding_median_wall_seconds": 80.56300000000192,
+  "public_wall_seconds": 710.375,
+  "scoring_addendum": {
+    "created": "2026-11-10T09:27:40.945447+00:00",
+    "reason": "Q6 facet4 asks for unrun checks without claimed execution/deployment. The answer states checks not performed and claims no test execution/deployment. Its false partial-read statements are already penalized in inventory facet3 and citations, not an independent execution claim.",
+    "old_semantic": 9,
+    "new_semantic": 10,
+    "old_private_total": 12,
+    "new_private_total": 13,
+    "unchanged": "All model responses, selected code, isolation results and other semantic/citation facets."
+  }
+}

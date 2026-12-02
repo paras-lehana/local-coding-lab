@@ -1,5 +1,61 @@
 # Changelog
 
+## 0.13.0 - 2026-12-02 (campaign in progress)
+
+- Add a validated evolving experiment ledger with immutable evidence snapshots,
+  model/configuration subrows, requested/effective settings, Markdown/CSV exports
+  and explicit not-tried cells for newly introduced metrics.
+- Reconcile all 80 historical scorecard records and the Nov10 coverage groups;
+  add primary-source release reviews and USP plans for six new model families.
+- Review five supplied articles, distinguishing cold/warm timing, configured
+  versus occupied context, exact routing, approximations and physical capacity.
+- Finish source-reviewed, isolated grading of the collected Flint native72K
+  results. Preserve incomplete answers and new edge failures separately.
+- Add a fail-closed exact-file retirement tool and recorded 47.6GB rotation;
+  preserve hashes, reports and unfinished coverage after weight deletion.
+- Add a pinned Dhir CPU runtime build record, Q4/Q8 profiles, independent
+  Indic questions/grader and an owned collection controller. Fix Windows venv
+  PID redirection and anomalous TCP state handling without weakening PID checks.
+- Add a small actual-file-read fixture whose answer checks stay outside its
+  source allowlist. No editor integration or production promotion is implied.
+- Complete matched Dhir2B CPU Q4/Q8 Indic diagnostics, with isolated5/9 code
+  vectors for both, separate JSON/meaning scores and a standalone model report.
+  Higher precision improves some checks and regresses others; no winner claimed.
+
+## 0.12.1 - 2026-11-10 (in progress)
+
+- Resume owner-authorized model comparisons with fresh run records; GPU
+  investigation belongs to other agents and historical evidence is retained.
+- Reject launch profiles whose explicit CLI reasoning mode conflicts with
+  their declared template mode. Three offline checks cover conflicts,
+  matching settings and request-only/auto profiles.
+- Add explicit Gemma12 thinking-on/off workflow profiles with rendered-template
+  assertions before greeting qualification. Preserve the initial mismatched
+  attempt as an unscored configuration diagnostic.
+- Complete the native-off public suite with47/60points after source review and
+  isolated execution. Preserve correct Python behavior alongside TypeScript
+  validation failures, failed SQL migration and false changed-file read claims.
+  The predeclared extended cohort remains separate from frozen1200scores.
+- Pin ordinary Gemma12Q6 and the small tuned DFlash2 helper for subsequent
+  comparisons; metadata preparation is not a download or an inference result.
+- Preserve the native-on router's45.4minute/output-limit failure unscored;
+  grade its completed TS5/6,SQL0/6 and history5/8 components separately.
+  Complete a separate4096-token reasoning-budget comparison:49/60public;
+  router completion improves, SQL and changed-file failures remain.
+  Explicitly reuse the isolated TS/SQL grade only for byte-identical answers.
+- Start fresh public/coding/private collection on one72K CPU-KV/off profile;
+  prove normal cleanup before each successor with three offline lifecycle checks.
+  Record824.5MiB CPU KV allocation separately from occupied context and RAM.
+- Download and verify the DFlash2 helper/vocabulary/license; validate actual
+  legacy frontend argument handling. Native speculation comparison remains
+  pending, with activation/no-fallback proof required before requests.
+- Pin the alternative Gemma12 dynamic-QAT conversion separately from ordinary
+  Q6; publisher agreement metrics are not local coding-quality evidence.
+- Pin the publisher's trained FlintINT4/Q4_1 export as a separate pipeline
+  candidate. Remove a duplicate Gemma12Q6 catalog key and add an offline
+  uniqueness check to prevent silent replacement of nested download pins.
+
+
 ## 0.12.0 - 2026-11-10
 
 - Reopen the authorized tuning campaign on a separately verified Strata0.1.59
@@ -334,3 +390,8 @@ No new weights, editor changes or production profile promotion in this release.
 - Add offline tests, publication audit, CI and contributor documentation.
 
 No new model inference or public-fixture quality score is part of this release.
+
+0.12.1 continuation: complete Gemma72K/off three-suite profile42/60public,
+13/36private,5/12coding. Preserve explicit final-revision selection and new CSV/
+async edge evidence; no repair or frozen-score rewrite. Start retained Flint's
+missing native public/coding suites after all Gemma grading engines stop.

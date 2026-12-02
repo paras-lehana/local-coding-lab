@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "source_repo": "https://github.com/zenteiq-research/llama.cpp",
+  "source_commit": "4e70a3aa6f6f3511aff4985b4e45c1f88929651c",
+  "source_modified": false,
+  "runtime_dir": "E:\\llm\\runtimes\\dhir-4e70a3aa-cpu",
+  "backend": "CPU only",
+  "cpu": "Ryzen7 5800X AVX2",
+  "version": "version: 0.9.0-dev (build 12237, commit 4e70a3aa6f6f)\nbuilt with MSVC 19.50.35725.0 for Windows AMD64\n",
+  "files": [
+    {
+      "filename": "ggml-base.dll",
+      "bytes": 719872,
+      "sha256": "4af761b17be31e73dc1c1602a4172c4b80740ce3ac0a438a182ec17a5ba25b59"
+    },
+    {
+      "filename": "ggml-cpu.dll",
+      "bytes": 1124864,
+      "sha256": "7fa5ca204ab68518a4d4817715044ebee61a542abeee5fda18a43f2271d4ed4f"
+    },
+    {
+      "filename": "ggml.dll",
+      "bytes": 61440,
+      "sha256": "bb7b5b75ac458700c0928a1d1b91cdcbe5633f72aadc88ec725c8ae2d8b97d61"
+    },
+    {
+      "filename": "llama-common.dll",
+      "bytes": 8954368,
+      "sha256": "fc4f665f00b8c079c45b8a493745083352d51c3718d5e1c8d10e7d119abf6a8c"
+    },
+    {
+      "filename": "llama-server-impl.dll",
+      "bytes": 4148736,
+      "sha256": "b7f470ddbe537f47bcbfff8626e7b1c4eac2f2eb500ddb4b6e66a886310ebeb6"
+    },
+    {
+      "filename": "llama-server.exe",
+      "bytes": 10240,
+      "sha256": "343768f0fd6fdb785e0cfa83f9576502d39deaa4b1a67e469e36938f444ef6ea"
+    },
+    {
+      "filename": "llama.dll",
+      "bytes": 3225088,
+      "sha256": "2c1c4dc8980209986ee360157d234497819d49e132b85c68b280f10271387614"
+    },
+    {
+      "filename": "mtmd.dll",
+      "bytes": 2938368,
+      "sha256": "c2e95fbd8bc4de51f296e84fcc62960f1b3247322fe48cfa5ce78bff038788a0"
+    }
+  ],
+  "build_script": "local-data/2026-12-02-expansion/build-dhir-cpu.cmd",
+  "build_script_sha256": "732bf1b66f7c015478905f23d87ccb82ca57ebcd0d036827f256b5042b30471a",
+  "cmake_cache_sha256": "ab3a01d2d0f558c4ae98ad04d227a2e1721ecf82898ac7eb315b38c6e3c7a223",
+  "build_log_sha256": "ae4f74e52ca5467901a7fd3a1a84af41287eee200922bb8c5e5691be097fbf18",
+  "identity_rebuild_log_sha256": "6450153be88b8365c1d6173f84471c6071ad1643d8d9382ab364eec5a0c7bfc0",
+  "note": "Built all components together. No inference yet. Source abbreviation set12chars for existing launcher identity gate; no weakened matching. Optional downloads/UI/SSL/server subprocess helpers disabled."
+}

@@ -4,7 +4,9 @@
 
 | # | Date | Time (IST) | Topic | Type | Status | Link |
 |---|---|---|---|---|---|---|
+|26|2026-12-02|Evening|Expanded campaign, articles and storage rotation|Research / Implementation / Experiment|Active|[Entry](#2026-12-02-expanded-campaign)|
 |25|2026-11-10|21:05|Nov 10 2026 plan|Research/Planning|Done; execution not started|[Entry](#2026-11-10-nov-10-2026-plan)|
+|24|2026-11-10|Daytime|Resume model work; GPU diagnosis delegated by owner|Research|Active|[Entry](#2026-11-10-daytime-continuation)|
 |23|2026-11-10|02:27 stop|Autonomous quantization and Flash tuning|Research / Experiment|Partial; measured Gemma controls, Flash hardware stop|[Entry](#2026-11-10-autonomous-tuning)|
 |22|2026-11-09|13:36|GPU restart, merged model/article reports|Research / Fix|Partial campaign; recovery checks complete|[Entry](#2026-11-09-local-llm-recovery-closeout)|
 |21|2026-11-09|Ongoing|Merge Claude, all-model reports and article-driven experiments|Research / Experiment|Partial; Flint native31/36,15 controls; Flash GPU crash preserved unscored|[Entry](#9-november-2026-merged-handoff-and-article-driven-continuation)|
@@ -2589,6 +2591,70 @@ Suggested next steps
 ```
 
 
+## 2026-11-10 daytime continuation
+
+Original request: "you please continue, gpu incidents are handled by other agents./"
+
+Owner explicitly resumes experiment work while assigning GPU diagnosis elsewhere.
+No hardware fix is assumed. Old02:27FECS evidence and earlier crash remain
+unchanged; fresh authorization/run records separate this phase. Current boot and
+driver remain unchanged. No engine or stress-test process observed; Ollama
+inventory/admission rechecked before launch. No new hardware investigation work.
+
+Start with Gemma12 full public router, TypeScript/SQL and history workflows,
+native thinking off, on the already measured32GPU/mixedq8/resident3/32K profile.
+This is a mode comparison, not a new default or a model promotion. Preserve
+21600second extended allowances and600second greetings; grading only after
+complete answer review and owned stop. Native-thinking and higher-precision
+comparisons, then Flash controls remain in the authorized campaign.
+
+
+Daytime continuation checkpoint,10November15:10IST (task still active):
+Gemma official12B QAT32K native-off47/60public, native-on router output-limit
+with TS5/6/SQL0/6/history5/8, and4096cap49/60 are recorded separately.
+Fresh72K CPUq8/off profile completes public42/60,private13/36,coding5/12;
+47.39%descriptive extended composite. Private score originally12 was corrected
+by crediting unrun-check facet without double-penalizing false read claims;
+original review/receipt and scorecard change log preserved. No behavior grade
+or generated source changed. Three additional CSV edge failures remain separate
+from its frozen120/120pass; a bounded isolated pool diagnostic confirms an
+unsettled promise/unhandled rejection. Scorecard79records/0errors.
+Flint native72K public/coding started14:38IST on the effective earlier31/36
+private profile; current first router answer still generating. No concurrent
+inference/grading/build/download. Model reports, articles, memory explanation
+and shared experiment lessons updated. Mandatory remaining audits/commits and
+canonical A-G closeout are pending, along with further authorized experiments.
+
+2026-11-10 15:46IST continuation: Flint native router incomplete3049.297s/output16384; TS/SQL still generating, coding follows. OfficialFlintguide recommends32768output; prepared native32768/cap8192 paired router tasks (unrun). Qwenres7 profile prepared from prior memory evidence, no inherited scores. Article ledger/source links and model/campaign/inventory updated. Scorecard lead wording corrected to frozen1200-only, validation pending engine stop. No concurrent grade/test/build/download; no GPU incident diagnosis.
+
+
+2026-11-10 16:25IST Flint TS/SQL completes2975.391s, six source reads/eight unavailable exploratory paths, accurate final read inventory. All visible turns reviewed, oneTS/oneSQL fence identified and hashed, review.json saved before execution. Firstvisible2707.781s; prefill81.403s,generation2893.473s. History collecting then12coding; no grade/tests/downloads beside engine. Furtherprimary-card screening records GLM5.3Flash320B/KimiK3.1Pro2.8T/Llama4size rationale as unrun, not quality failures. SmallerQwenres7 preparation now cites actual CUDA allocation sum4532.15MiB. Scorecardrender wording now correctly scopes absence of a full leader to frozen1200; roundtrip test pending engine stop.
+
+
+2026-11-10 17:18IST recovery: active Flint native72K coding owns exec46387. Intervals552.484s andTTL1235.454s complete, full plain-source reviews saved before execution; TTLNaN validation concern remains unexecuted. Dependency-order case still generating. Public TS/SQL/history reviews already saved; no grade/test/build/download alongside inference. Reviewed pinned Strata default/older-GPU guidance; added article implications without changing an engine or GPU settings. GPU incident diagnosis remains elsewhere.
+
+
+2026-11-10 17:52 IST checkpoint: Flint native72K coding has3completed/source-reviewed answers (intervals552.484s,TTL1235.454s,dag655.047s); CSV still generating beyond30min. No grades/tests/downloads beside inference. TTLNaN probe prepared with unchanged source and finite expiry control, unrun. Three read-only paging/disk counter samples recorded with scope/overhead caveats; no SSD saturation claim. Added46,388input-token coverage clarification for prior private31/36. Pinned Strata settings/older-GPU notes added toarticles; corrected historical LFM paging-only causal overclaim with dated addendum, not a rerun. GPU incidents remain with other agents. Required final audits/commits and remaining authorized model tests still pending.
+
+
+Evening continuation,10November(task active): nativeFlint now delivers nine
+coding implementations, with one CSV output-limit and the two JavaScript
+cases still collecting. New completions: money1537.687s, SQLreport366.531s,
+SQLintervals453.328s, TypeScript1032.250s. All ten response records have
+source-review receipts; none has been executed during inference. Both SQL
+answers add fences despite query-only instructions; keep that format issue
+separate from executable behavior. Prepared same-placement cap4096 CSV/TTL
+control, exact follow-up commands, a post-review sparse-tags check and a
+sanitized completion exporter; all remain unrun. Public collection exporter
+source snapshot matches its recorded SHA. Corrected the model index's stale
+no-complete-result statement to specify frozen1200; Gemma72/off already has a
+complete extended result. Re-read official Flint INT4 cards: plan tensor-level
+placement before copying a Q3GPU budget; this research creates no local fit
+claim. No model download/deletion, grade/test/build, hardware setting change,
+production change or editor typing occurred alongside the live benchmark.
+GPU incident investigation remains with other agents.
+
+
 ## 2026-11-10 Nov 10 2026 plan
 
 Continuation at21:07IST: owner said "continue". Resumed finalizing this planning deliverable; no new experiments launched.
@@ -2686,3 +2752,50 @@ Suggested next steps
 
 The planning task is complete. New model experiments, downloads and configuration changes were deliberately not started. Broad execution will take multiple days if many candidates qualify.
 ```
+
+
+<a id="2026-12-02-expanded-campaign"></a>
+## 2026-12-02 — expanded campaign, new articles and storage rotation
+
+### Original Prompt
+
+continue, also see if this helps
+
+Think hard, there is also qwen 4 released see if it actually has quantized versions now. try them too.
+
+Also i see a lot of space taken by the models, please delete older ones, we dont have leverage to keep models, we need to try, make full report and delete and try next, we can always download them later.
+
+then read this on 70b llm on 4gb gpu
+
+Then the tool to compare models, if that is of any use:
+
+then some small models too, one is attached but other ones are, sarvam new models for devices (i dont think their bigger models are quantized but if yes, we do try), dhir models, also new chariot model (they have 11B MoE, 1.7B and 700M models, we try all fitting in this gpu or find quantized or strata for them), bharatgen model,
+
+Again make a plan, the plan you always make update that in whats done, whats pending, what to do next so we always know what is left. Please apply more thinking on how to cover evrything and test fully then to start downloading and work blindly. the checklist should be in place, the model experiment should be sorted and planned first, we know what params to test, we also test extra params once its downloaded like image gen, hindi words (chariot performs better here for example), we research about the model USP, try that and keep that in mind to do that with other models. We also maintain for all models (all those done with all combination like hypertuning, strata, quantisation etc, thinking efffort as sub rows) the params we tried, the score, whatever you can think of, even if new columns you think during testing, add them and it defaults to not tried for the previous tested models but we make sure to test it for newer models. This sort of approach should also be coded, whatever i talked till now and whatever your previous instruction were. You are supposed to first work here and then continue downloading all models, trying all, make seperaate report for all, add to summary, the table, hypertune, repeat, research how to optimise that model, whats it is best in (you maintain this in summary too for each model). Please make all these as steps in approach and you always follow that
+
+Get started and dont wait for my approval till the endm you can start the plan immediately. no ask please.
+
+### Pre-flight context
+
+Repo E:/llm/local-coding-lab; branch experiment/flint-precision-20261024.
+Project and shared Windows/logging/experiment instructions read. Existing dirty
+work preserved. One owned engine; apps stay open; GPU investigation delegated.
+Latest owner instruction supersedes planning-only and permanent weight retention.
+Four attachments and forwarded HotRod article reviewed against primary sources.
+
+### Checkpoint
+
+Living plan written before downloads. Historical Flint grading completed offline;
+three exact old weights retired after full hashes, pins and report preservation.
+Ledger, Indic fixture, article/candidate records integrating; new quality tests
+not yet claimed. Canonical A–G closeout will follow verified execution results.
+
+23:18IST durable checkpoint, superseding the earlier preparation-only note:
+Q4/Q8 Indic and actual file-tool diagnostics reviewed and recorded in the
+standalone Dhir report. Q4 source facts3/9 after5/6reads; Q8 reads6/6 but4K
+exhaustion leaves final quality unscored. Completed Flint source/code grading
+and47,605,385,760byte exact-file retirement remain preserved. Ledger154rows,
+75groups,74sealed attempts,72metrics,31dimensions; all80historical references.
+155offline tests pass;532public files/0audit findings;538relative links valid.
+No API/editor promotion. Pinned custom CUDA build remains active under owned
+resource monitoring; controlled context/GPU comparisons have not run yet.

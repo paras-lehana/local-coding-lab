@@ -1,0 +1,19 @@
+{
+  "status": "downloaded-hash-verified-native-inference-unrun",
+  "source_revision": "d2f0964",
+  "release": "https://github.com/Niko1221/Strata/releases/tag/v0.2.13",
+  "filename": "qwen3.8-flash-next-dflash2.strata1.q4_0-selq4.pack",
+  "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.13/qwen3.8-flash-next-dflash2.strata1.q4_0-selq4.pack",
+  "bytes": 339694592,
+  "sha256": "4df2e5ab2b47c064afbe662e16e4f06569877125c2d0e2123a4ac755266c664c",
+  "license": "Apache-2.0; retain release data/dflash2-tuned/LICENSE and NOTICE.md",
+  "drafting_plan": "Compare no draft and DFlash2 with the same 256-slot expert-cache budget, spec4, 32K static int8 KV, CPU residency and sampling. Qualify effective native flags and startup logs; no automatic fallback. Measure complete coding after capped timings. The earlier cache256/spec2 control is not the matched draft baseline.",
+  "native_flags": ["--draft", "dflash2", "--draft-fallback", "none", "--draft-model", "<verified-pack>", "--mtp-draft-vocab", "<verified-vocabulary>", "--spec", "4", "--draft-cap", "4", "--draft-conf", "0.8"],
+  "limitations": [
+    "339694592 is disk bytes, not the total GPU allocation; source planning estimates715MiB for the older selector-q4 drafter path.",
+    "The current isolated legacy frontend declares ENGINE_SERVES_DFLASH2=False and can strip explicit flags when drafting is set. Require an offline effective-argument assertion before any native trial.",
+    "A successful smaller-card load and accepted drafts do not establish speedup or coding accuracy.",
+    "The external RTX5070 result is Linux,12GiB VRAM, roughly61GiB free RAM and a different quantization family. It explicitly lacks correctness checks.",
+    "No model or production promotion is implied by this planned helper-model experiment."
+  ]
+}

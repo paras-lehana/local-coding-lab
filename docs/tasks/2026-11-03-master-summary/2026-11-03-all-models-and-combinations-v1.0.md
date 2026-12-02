@@ -1,5 +1,36 @@
 # All models, combinations and tuning on an RTX 3080 10 GB (12 October to 3 November 2026)
 
+10November current addendum: one complete extended configuration now exists:
+Gemma12 officialQAT72K/CPUq8/resident4/native-off/T1topK20,public42/60,
+private13/36,coding5/12,composite47.39%. This is a poor-quality completed profile,
+not a frozen-cohort leader. The older dated inventory below remains historical.
+[Full settings, per-task results and limitations](../../../reports/2026-11-10-gemma12-complete-off72.json).
+
+### 10 November continuation configurations
+
+These rows extend the historical inventory. Prepared rows are not measured
+outcomes; a budget supplied by a request is part of the configuration even
+when the same server profile file is reused. All live runs below use one slot,
+apps open and the predeclared extended21600second allowance.
+
+| Configuration | Placement / controls | Latest outcome |
+|---|---|---|
+| Gemma12 officialQAT,32K/native-off | b12069;32GPU layers,mixedq8KV,resident3;T1/topK64 | Public47/60; no private/coding score on this exact profile |
+| Same Gemma32K/native-on | Identical placement/sampler; native thinking enabled | Router output-limited; TS5/6,SQL0/6,history5/8; no public total |
+| Same Gemma32K/on,request budget4096 | Same server; explicit reasoning cap | Public49/60; TS/SQL execution result reused only after byte-identity verification |
+| Gemma12 QAT,72K/native-off/topK20 |32GPU layers,allCPUq8KV,resident4 | Public42/60,private13/36,coding5/12; complete extended47.39%,not promoted |
+| FlintQ3XL native72K/u128 | b11838;GPU attention/q8KV,CPU49flag,1536MiB GPUexpert-cache budget,resident3;T1/topK20 | Prior private31/36; new router incomplete,TS/SQL/history reviewed but ungraded; coding still collecting. Public/coding16K output,private24K |
+| Flint same placement,reasoning4096 | Only reasoning cap differs; public/coding output remains16K | Prepared CSV/TTL/pool control; not launched |
+| Flint native72K,resident6 | Only resident maximum3to6GiB and corresponding RAM admission9.5to12.5change | Prepared complete-answer comparison followed by resident3 repeat; not launched |
+| Flint native72K,router32K output | Same native profile; new request allowance32768 | Prepared native versus budget8192 pair; neither launched; original16K failure retained |
+| QwenQ4 resident7 reference | b11562;CPU37,GPUq8/64K,b512/u128,4/8threads,native;13.5GiB RAM admission | Prepared fresh full-suite baseline; no inherited31/36 or52/60 scores |
+| QwenQ4 resident10 proposal | Same inference controls; larger resident maximum and16GiB RAM admission | Prepared, not loaded; availability must be checked afresh |
+
+Exact profiles and task-file provenance are linked from the
+[current campaign](../2026-11-10-tuning/2026-11-10-tuning-v0.12.0.md).
+Normal stopped runs and unfinished answers remain separate. Neither a larger
+context reservation nor a longer output allowance earns a correctness score.
+
 **9 November reconciliation:** this is the preserved historical configuration
 inventory. Use [the current merged report](../2026-11-09-merged-research/2026-11-09-merged-models-articles-and-experiments-v0.11.0.md)
 and [individual model index](../../models.md) for newer state. Q2 download and
@@ -32,11 +63,13 @@ score was changed. It rests on a reconciliation of 144 rows (as of 20:51 IST) in
 which both sources were opened for every conflict (section 2.2). Two rows were
 added and three updated in place after 20:51 (section 2.1, intro).
 
-**Status: no candidate has complete, compatible private, public and coding scores,
-so there is no full-composite leader.** On the components that exist, Qwen3.6-35B-A3B
+**3November snapshot: no candidate then had complete, compatible private, public
+and coding scores.** The10November addendum above records the first complete
+extended configuration; no promoted full-composite leader follows. On the older
+components, Qwen3.6-35B-A3B
 UD-Q4_K_M in the mapped64 profile remains the reference: 31/36 private and 52/60
 public, with the coding suite never collected on that profile. It does not fit
-while the owner's applications are open, and the production endpoint built on the
+under that snapshot's apps-open headroom, and the production endpoint built on the
 same weights has been off since 24 October 13:23.
 
 ## How to read this document

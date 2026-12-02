@@ -41,6 +41,25 @@ greetings, but no coding or long-context result follows from that.
 No new full-suite winner is declared. Complete matched baseline components and
 repeat finalists before promotion. Raw/private receipts stay outside Git.
 
+## Broader family screening, 10 November afternoon
+
+These are primary-source identity/capacity checks, not local benchmark results
+or new downloads. Approximate packed-weight arithmetic excludes quantization
+scales, unquantized tensors, runtime state, KV and Windows/app memory. It is not
+the size of a verified GGUF. This PC's E: volume reports463,316,447,232bytes total
+and3,285,258,240bytes free at the screening snapshot.
+
+| Candidate / primary source | Verified identity | Decision and reason not locally tested here |
+|---|---|---|
+| [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) |320B total/18B active; hybrid sparse/linear attention |At even nominal2bits, weights alone are about80decimalGB;4bits about160GB. It cannot be fully resident in the combined installed memory, much less current free memory. Disk-backed execution is a separate possible research direction, not proven impossible, but no artifact/runtime/fit is qualified here. Complete the smaller requested candidates first; no coding score or download |
+| [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) |2.8T total/104B active, published MXFP4/MXFP8 QAT and1Mcontext |Nominal4bit weights alone are about1.4TB, exceeding the entire designated E: volume. No local installation attempted. This is Moonshot's model, distinct from the small IFM K2 Horizon MoVA already queued |
+| [Llama4 Scout / Maverick](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) |Scout109B total/17B active; Maverick400B total/17B active. Official card dates release5April2025 |The17B name is active compute, not total storage. Scout nominal4bit is54.5GB before overhead and would depend heavily on mapping with apps open; Maverick is much larger. Neither has a fresh local artifact or result here. Lower priority than retained candidates; no unsupported claim that Llama cannot code |
+
+The publisher GLM evaluations use their own harnesses, long output budgets and
+multi-hour allowances. Those scores cannot be transferred to this PC's frozen
+1200second or extended local fixtures. New names remain screened/unrun, never
+silently treated as failed quality tests or added to a measured ranking.
+
 ## Standard llama route and runtime-specific switches
 
 The retained b12069 source advertises qwen4exp, Q2_0 tensor type42 and lazy PLE
@@ -106,3 +125,23 @@ NVIDIA FECS event during hi. The queue stopped. Fused-Q2, higher residency,
 other KV formats, native effort, IQ3 and the ordinary llama route did not run.
 See [campaign](../../docs/tasks/2026-11-10-tuning/2026-11-10-tuning-v0.12.0.md)
 and [incident](../../reports/2026-11-10-flash-fecs-stop.md).
+
+## Flint INT4 placement follow-up, 10 November evening
+
+The publisher's [INT4 GGUF card](https://huggingface.co/RecursiveSI/flint-int4-gguf)
+describes trained codes in Q4_1 storage, FP16 scale/offset metadata, and F32
+embeddings/other floating tensors. Its Apple/Metal example is a starting recipe,
+not3080 fit evidence. The next load plan must inspect actual tensor bytes and
+placement: copying the current Q3XL GPU/expert-cache budget blindly could exceed
+VRAM even though both filenames denote a low-bit model. No INT4 download or
+load occurred during the active Q3XL timing run.
+
+That card's client examples allow65,536generated tokens and explicitly share
+the context between input and output. A72K server cannot simultaneously retain
+72Kinput plus an extra65Kanswer. Our separate32K-output router diagnostic still
+uses72Ktotal capacity and unchanged no-context-shift; effective request/runtime
+limits must be checked. These allowances are not permanent file memory.
+The [MLX INT4 card](https://huggingface.co/RecursiveSI/flint-int4) instead lists
+approximately22.6GB, group64 affine INT4 projections/experts and INT8 embeddings.
+It is a different container/representation from the pinned25.993GB GGUF and is
+not a smaller interchangeable Windows download.

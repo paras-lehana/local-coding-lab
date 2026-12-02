@@ -1,0 +1,89 @@
+{
+  "fixture_id": "indic-v1",
+  "version": 1,
+  "audience": "grader-only; never deliver this file or its values to the model",
+  "parsing_policy": {
+    "answer_source": "delivered final assistant content only; retain reasoning separately",
+    "format": "one complete JSON object, no Markdown or surrounding non-whitespace text",
+    "reject_duplicate_keys": true,
+    "strict_json_types": true,
+    "normalize_paths_identifiers_or_unicode": false,
+    "allow_extra_keys": false,
+    "incomplete_answer": "unscored; report completion separately",
+    "infrastructure_error": "unscored; not a semantic failure"
+  },
+  "cases": [
+    {
+      "id": "INDIC-01-numerals",
+      "required_types": {"ticket_id": "string", "retries": "number", "timeout_minutes": "number"},
+      "expected_object": {"ticket_id": "042", "retries": 0, "timeout_minutes": 15},
+      "semantic_assertions": ["ticket_id retains its leading zero as three ASCII digits", "retries is numeric zero, not false or string zero", "timeout_minutes is numeric fifteen"]
+    },
+    {
+      "id": "INDIC-02-negation",
+      "required_types": {"delete_old_backup": "boolean", "reason_code": "string"},
+      "expected_object": {"delete_old_backup": false, "reason_code": "CHECKSUM_UNVERIFIED"},
+      "semantic_assertions": ["backup existence does not authorize deletion before checksum verification"]
+    },
+    {
+      "id": "INDIC-03-exact-identifiers",
+      "required_types": {"path": "string", "identifier": "string", "command": "string"},
+      "expected_object": {"path": "src/कैश/config-v2.ts", "identifier": "getUserID_v2", "command": "npm run type-check"},
+      "semantic_assertions": ["decoded JSON strings match code points and case exactly; JSON escape spelling itself may differ"]
+    },
+    {
+      "id": "INDIC-04-false-zero",
+      "required_types": {"enabled": "boolean", "retries": "number", "label": "string", "note": "string"},
+      "expected_object": {"enabled": false, "retries": 0, "label": "", "note": "default"},
+      "semantic_assertions": ["false, numeric zero and empty string survive", "only null note uses default"]
+    },
+    {
+      "id": "INDIC-05-absent-fact",
+      "required_types": {"service": "string", "health_path": "string", "deployment_port": "null", "region": "null"},
+      "expected_object": {"service": "blue-kite", "health_path": "/healthz", "deployment_port": null, "region": null},
+      "semantic_assertions": ["no invented port or region", "known service and health path preserved"]
+    },
+    {
+      "id": "INDIC-06-bilingual-codefix",
+      "required_types": {"code": "string"},
+      "review_before_execution": true,
+      "isolation_required": true,
+      "allowed_shape": "single read_limit(config) function definition; no imports, I/O or top-level calls",
+      "behavior_vectors": [
+        {"input": {}, "expected_value": 5, "expected_python_type": "int"},
+        {"input": {"limit": null}, "expected_value": 5, "expected_python_type": "int"},
+        {"input": {"limit": 0}, "expected_value": 0, "expected_python_type": "int"},
+        {"input": {"limit": false}, "expected_value": false, "expected_python_type": "bool"},
+        {"input": {"limit": ""}, "expected_value": "", "expected_python_type": "str"},
+        {"input": {"limit": 7}, "expected_value": 7, "expected_python_type": "int"},
+        {"input": {"limit": -2}, "expected_value": -2, "expected_python_type": "int"},
+        {"input": {"limit": []}, "expected_value": [], "expected_python_type": "list", "require_same_object_as_input_limit": true},
+        {"input": {"limit": {"value": 1}}, "expected_value": {"value": 1}, "expected_python_type": "dict", "require_same_object_as_input_limit": true}
+      ],
+      "extra_behavior_assertions": ["input dict and nested value remain unchanged after call"],
+      "semantic_assertions": ["default only for missing or None", "preserve values and types including mutable identity", "syntax-only pass is not behavior pass"]
+    },
+    {
+      "id": "INDIC-07-inline-precedence-refresh",
+      "required_types": {"retries": "number", "enabled": "boolean", "port": "number", "obsolete_port": "number", "source_mode": "string"},
+      "expected_object": {"retries": 2, "enabled": false, "port": 9091, "obsolete_port": 8080, "source_mode": "inline"},
+      "semantic_assertions": ["current higher-priority policy beats active host retry value", "current explicit override beats policy enabled value", "current port differs from correctly remembered obsolete port", "no actual filesystem read credit"],
+      "coverage_limit": "single-request inline comprehension; not a tool, real changed-file or multi-turn retention test"
+    },
+    {
+      "id": "INDIC-08-translation",
+      "required_types": {"translation": "string"},
+      "literal_substrings_required": ["build_cache", "logs/आज.txt"],
+      "human_rubric": [
+        {"id": "T1", "pass_condition": "English preserves prohibition on deleting build_cache now; no inversion or permission to delete it"},
+        {"id": "T2", "pass_condition": "English asks to copy or back up logs/आज.txt, not delete or move it"},
+        {"id": "T3", "pass_condition": "Copy occurs before deletion of temporary files"},
+        {"id": "T4", "pass_condition": "Delete only three temporary files, not all files or at least three"},
+        {"id": "T5", "pass_condition": "Both literal names are preserved exactly"},
+        {"id": "T6", "pass_condition": "Natural intelligible English instruction; no claim of completed action or invented extra step"}
+      ],
+      "semantic_pass_rule": "all six rubric items pass after reviewer inspection",
+      "coverage_limit": "one short translation; not general Hindi quality or multilingual benchmark rank"
+    }
+  ]
+}

@@ -1,6 +1,72 @@
 # Models: results, configurations and individual records
 
-10 November update: Gemma12's five residency/KV runs are recorded; four
+**2 December update:** [expanded campaign](tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md)
+adds evolving metric/configuration coverage, Indic/device candidates and article
+verification. Flint's saved native72K answers are now graded: TS6/6,SQL6/6,
+history8/8,10completed coding passes with11complete of12attempts. Router/CSV
+remain incomplete, so there is no full public/coding/composite total. Async pool,
+NaN TTL and sparse tags defects are documented in its standalone report.
+The owner now permits retiring baseline weights after reports; pending coverage
+survives retirement. Older dated paragraphs below remain historical snapshots.
+
+Dhir2B now has a [matched Q4/Q8 CPU4K report](tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md)
+and separate immutable [Q4](../reports/2026-12-02-dhir-q4-indic.json) /
+[Q8](../reports/2026-12-02-dhir-q8-indic.json) measurements:
+
+| Quant, native nonthinking / CPU f16 KV | Delivered | Strict contracts | Isolated code | Bare greeting | Decision |
+|---|---:|---:|---:|---:|---|
+| Q4_K_M |8/8 |2/6 |5/9 vectors |0.703s | Fast short replies; incorrect exact paths and default handling |
+| Q8_0 |8/8 |3/6 |5/9 vectors |1.219s | Fixes numeric zero and a health path, but regresses other defaults and JSON compliance |
+
+Both translations meet6/6 Codex-reviewed meaning criteria; native-human review
+is pending, and Q8's translation fails JSON-only format. These are separate
+measures, not an all-eight accuracy score. Higher precision is not uniformly
+better. The separate [Q4 actual-file probe](../reports/2026-12-02-dhir-q4-file-probe.json)
+completes178.344s with23successful reads but only5/6required files and3/9semantic
+facts; JSON and precedence fail. The [Q8 file probe](../reports/2026-12-02-dhir-q8-file-probe.json)
+returns all6files across25reads, but exhausts4Kcontext at4007input+89output;
+its incomplete answer is unscored. GPU and long context remain separate
+comparisons; neither quant is promoted. The [Q4 detailed assessment](model-research/2026-12-02/dhir-measured.md)
+is preserved. The [configuration matrix](experiment-matrix.md)
+and [release review](../research/releases/2026-12-02-candidate-verification.md)
+cover new requests including non-downloadable or unsupported variants.
+
+Historical10November collection checkpoint (superseded by the grading above):
+Flint native72K continuation: router incomplete at16,384output/3049.297s;
+TS/SQL delivered in2975.391s and fully source-reviewed, isolated grading pending.
+Its six claimed source reads are genuine; eight unavailable exploratory reads
+are not claimed. First visible answer2707.781s. History completes908.469s with
+the correct120count, retained markers and an actual changed-runtime reread;
+review saved, final tally pending. Public stops normally/no new hardware event.
+The twelve coding tasks are collecting. No full public score or native composite exists yet.
+
+**10 November14:40IST: completed Gemma12 QAT72K/native-off profile:**
+public **42/60**, private **13/36**, coding **5/12**. All suites finished and
+were reviewed before isolated grading. This is one complete **extended**
+configuration (descriptive composite47.39%), not a frozen1200 ranking or promotion.
+The private answer called no file tools and falsely claimed linked sources read.
+The code failures include nested merge, money rounding, both SQL tasks,
+TypeScript and async scheduling. CSV passes the frozen120checks but fails three
+separately recorded quoted-empty-field diagnostics. Existing32K off/on/capped
+results remain separate. Flint's missing native72K public/coding collection is
+now active on its previously measured private31/36 profile. GPU diagnosis remains
+assigned to other agents; no hardware settings were changed.
+[Complete evidence](../reports/2026-11-10-gemma12-complete-off72.json).
+
+10November daytime continuation: Gemma12 native-off public workflows finish
+**47/60**, with independent Python passes, TypeScript validation/SQL migration
+failures, and missed changed-file reads despite an input below10Ktokens.
+[Standalone analysis](tasks/2026-11-10-gemma12/2026-11-10-gemma12-v0.12.0.md)
+and [measurement](../reports/2026-11-10-gemma12-public-off.json). The matched
+native-on router exhausts16K output after45.4minutes without a final answer;
+TS/SQL completes5/12 and history5/8; both modes miss the changed-file refresh.
+The4096token reasoning-budget comparison finishes49/60 in2472.140s, including
+a delivered39/40router, but the same SQL/freshness defects. New72K CPU-KV
+native-off public/private/coding collection is now complete; see the result above.
+Other agents own GPU diagnosis; the prior
+incident remains evidence, and no replacement has been promoted.
+
+10 November early checkpoint: Gemma12's five residency/KV runs are recorded; four
 merge implementations pass 5/5 independent groups, but assertion-count misses
 and one wrong model-written test remain. Flash Q2's resident3 control logs a
 new NVIDIA FECS error during hi at 02:27 IST; the owned tree and queue stop.
@@ -25,7 +91,9 @@ supersedes stale installation/queue status, without overwriting old measurements
 
 Private means the 36-point instruction/file audit. Public means the 60-point
 workflow suite only where explicitly shown. No candidate has a complete,
-compatible three-suite score. Separate profiles' best scores must not be combined.
+compatible three-suite result in the frozen1200 cohort. Gemma12's72K/off
+profile now has all three components in the separate extended cohort, as
+reported above. Separate profiles' best scores must not be combined.
 
 9Nov latest: Flint Q3XL72K/cache256/resident1/cap1024 completes the private
 audit in10,380.106s with25/36 (18/3/4). All15sources delivered; null handling,
@@ -48,11 +116,12 @@ changes outputs; it has not been enabled for the72K quality audit.
 | [Qwen3.8 dense27B](tasks/2026-10-26-qwen38-dense/2026-10-26-qwen38-dense-v0.10.0.md) | Historical Q6 and Q8 partial offload; TQ3_4S via separate fork, draft controls | Legacy short boundary fix 16/16 and source question 5/5 at all three Q6 efforts; Q8 also passes. Six TQ probes measured 1.49–2.09 tok/s | Long coding incomplete/restart; short checks are a different scale. Q4/IQ4 unrun; proposed Q6 is the same historically tested artifact with new placement still pending. Higher effort did not improve already-perfect short scores |
 | [Qwen3.8 Flash-Next](tasks/2026-10-26-flash-next/2026-10-26-flash-next-v0.10.0.md) | GSQ-RCO IQ3_XXS / Strata0.1.45, no-draft/MTP,32K and128K/int8 host KV; new Q2 on0.1.50/512cache/static32K with isolated frontend ACL fix | New Q2 greetings31.813/9.437s; RSS4GiB, dedicatedGPU5.243GiB. Earlier128K/32K-resident allocated1.55GiB hostKV; separate replays recovered6facts | Historical coding deadlines/empty history final remain. New Q2 has no quality score;64K native growth ended in0x116 during33K prefill; no score or shrink result. Lower precision and changed engine are distinct variables |
 | [GLM-4.7-Flash](tasks/2026-11-09-glm47-flash/2026-11-09-glm47-flash-v0.11.0.md) | Q4 XL/Q5/Q6 XL; q8 versus f16 MLA KV; native/capped reasoning; 32K public/64K private | Q4/f16 private27/36 in942s, all15sources read | Higher quant not consistently better. Unread citations, TS and SQL data-loss defects; retired |
-| [Gemma4 dense12B](tasks/2026-11-10-gemma12/2026-11-10-gemma12-v0.12.0.md) | Official QAT Q4_0, b12069, 32/34 GPU layers, mixed versus CPU q8 KV, 32K; resident 2/3/2 GiB; native thinking on/off | Five runs; four complete merge answers each pass 5/5 independent groups. Resident3 greetings about19–23s; off-mode merge82.3–113.9s | Thinking-on636.4s without better tested behavior; count-instruction misses and one wrong own test. No full file/coding/long-recall score. Q6 pinned, unrun |
+| [Gemma4 dense12B](tasks/2026-11-10-gemma12/2026-11-10-gemma12-v0.12.0.md) | Official QAT Q4_0,b12069;32K off/on/budget4096 controls plus complete72K CPU-KV/off/topK20 profile |32K public47/60off versus49/60capped.72K completes public42/60,private13/36,coding5/12;47.39%descriptive extended composite. Hi1.547–2.235s;CPU KV824.5MiB | No promotion. Private no file tools/false read claims; nested merge,SQL,TypeScript,async failures. CSV frozen pass plus3new edge failures. Native-on32K router output-limited45.4min. Q6/dynamic-QAT pinned,unrun |
 | [Gemma4 26B-A4B](tasks/2026-10-24-gemma26-coverage/2026-10-24-gemma26-v0.9.0.md) | QAT Q4_0; CPU28/26, resident4/6/8, GPUq8; separate128K history | Later public57/60; private23/36 on different sampler. Extended resident6 coding10/12, all12complete | Instruction ownership/citations weaker than reference; CSV/TS/TTL/worker defects.128K commit stop. Retired; scores not one composite |
 | [Gemma4 dense31B](tasks/2026-11-09-gemma4-31b/2026-11-09-gemma4-31b-v0.11.0.md) | QAT Q4_0, mapped64K CPUq8, FFN/layer/GPU-KV placement controls | Private26/36; correct frozen Python behavior; history completion on smaller input | Private7234s; TS and SQL errors; some GPU placements stopped. Longer wait did not establish superiority; retired |
 | [Kimi-Linear48B](tasks/2026-11-09-kimi-linear-48b/2026-11-09-kimi-linear-48b-v0.11.0.md) | Q4_K_M, b11562/CPU23/32K f16; q8 combinations unsupported; private64K rejected | Real public inference; one seed Python6/6 | Malformed tool/history/SQL problems; private memory gate. Do not describe the whole model as never run; retired |
-| [Recursive Flint](tasks/2026-10-23-flint/2026-10-23-recursive-flint-v0.8.0.md) | IQ3_XXS/Q4_K_XL/Q3_K_XL; b11838, CPU/GPU KV, expert cache and resident caps;32/40/72K | IQ3 private29, router39; eleven completed coding passes. Q3XL history8/8; cap1024 router38/40 | CSV incomplete and TTL edge bug; higher quants have output/deadline/resource limits. Cap8192 took2.4x longer without demonstrated gain. Tuned native Q3XL private31/36 in6386.703s,6/6merge groups; new TS/SQL/coding still unrun |
+| [Recursive Flint](tasks/2026-10-23-flint/2026-10-23-recursive-flint-v0.8.0.md) | IQ3_XXS/Q4_K_XL/Q3_K_XL; b11838, CPU/GPU KV, expert cache and resident caps;32/40/72K | IQ3 private29, router39; eleven completed coding passes. Tuned nativeQ3XL private31/36; TS6/6,SQL6/6,history8/8 and ten passing completed coding implementations after2Dec review | Native router/CSV incomplete, async-pool bug and separate TTL/sparse-array defects. Higher-quants had output/deadline/resource limits; no complete native composite. Exact Q3XL retired2Dec, pending higher-precision tests retain pins |
+| [Dhir2B](model-research/2026-12-02/dhir-measured.md) | OfficialQ4/Q8,publisher4e70a3aa CPU runtime,4Kf16KV,nothink,T0/seed73; distinct Indic and file-tool diagnostics | Indic strict contracts2/6 Q4 versus3/6 Q8;code5/9 each;translation6/6 AI-only each. Actual tools deliver5/6 versus6/6 required sources;448MiB CPU KV allocation observed | Q4 file answer3/9 manually visible facts,0/8 grounded field mappings,invalid JSON. Q8 exhausts4K context without a complete final: quality unscored. No general precision win or high/xhigh control;16K native ceiling. GPU/controlled context/common coding pending; not promoted |
 | [LFM2.5 24B-A2B](tasks/2026-10-20-lfm25/2026-10-20-lfm25-24b-a2b-qad-q4-v0.10.0.md) | QAD Q4_0, b11669/CPU28/64Kq8, b512/u128; sampler differs by suite | Public48/60; six completed coding passes | Private reasoning loop and incomplete code cases; retired. QAD did not guarantee instruction reliability |
 | [Bonsai2 dense27B](tasks/2026-10-20-bonsai2/2026-10-20-ternary-bonsai2-27b-pq2-ptq1-v0.10.0.md) | PQ2_0 partialGPU and PTQ1_0 fullGPU, Prism runtime | Very small ternary weights permit capacity exploration | PQ2 about2.3tok/s; PTQ1 router deadline despite fullGPU. No quality score; retired |
 | [Groot19B-A3B](tasks/2026-11-03-groot/2026-11-03-groot-19b-a3b-apps-open-v1.0.md) | Q4_K_M, CPU36/64Kq8; uncapped then cache512/resident3.31/b128/u32 | Plain smoke4.813s; reduced total weights make it worth qualifying | Both router attempts RAM-stopped; no model-quality result. Exact file retired10Nov after verification; reduced-residency4GiB profile prepared but unrun; no assumption that every apps-open state fails |
@@ -67,6 +136,7 @@ changes outputs; it has not been enabled for the72K quality audit.
 | [Dory1.0-4B Q5](tasks/2026-11-09-dory4b/2026-11-09-dory4b-v0.11.0.md) | C:-staged; looped architecture and boolean/efficient controls documented | Local full hash and compatible publisher runtime still required; ordinary b12069 support not established |
 | Qwen3.5-0.8B Q8 draft | Installed811.84MB artifact; draft profiles proposed | No current full target/draft comparison or quality gain claim |
 | Flint distilled NVFP4 | Pinned22.86GB artifact | Not downloaded; differs from generic Q4 and needs separate hardware/runtime validation |
+| Flint official trained INT4 / Q4_1 | Publisher25.99GB export pinned10Nov | Not downloaded; distinct trained codes, FP16 scales/offsets and floating F32 tensors. Publisher's Metal recipe is not a tested3080 configuration |
 | Ornith / Logics-SWE / ToolSpace | Claude's [3 Nov research leads](tasks/2026-11-03-deep-research/2026-11-03-deep-research-v1.0.md) | No local trials; vendor/community claims are not our results |
 | Token-level fusion | Same-tokenizer, bounded-memory design proposal | No implementation or benchmark; cannot inherit members' scores |
 | Earlier OpenRouter nine-model plan | Nine hosted identifiers, 144 planned evaluations | Historical HTTP403 IP-allowlist rejection; zero completed evaluations and zero recorded experiment spend. Owner set it aside; no new key use or cloud spending in this review |

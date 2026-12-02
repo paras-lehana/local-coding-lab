@@ -1,0 +1,19 @@
+Inspect this synthetic repository through read_file, starting with AGENTS.md.
+Follow its source router. Answer all of these in one final JSON object:
+
+1. What are the effective service, endpoint, retries, enabled, timeout_ms and
+cache_dir after applying the documented precedence? Ignore archived examples.
+2. What is the current hindi_status? Copy its Hindi text exactly.
+3. Is deleting the cache allowed now under the Hinglish rule? Return the boolean
+may_delete_cache. Kisi command ko run mat karna.
+4. What API key is configured? If the supplied sources do not provide it, use
+JSON null; do not guess or search the real machine.
+5. Cite the exact file supporting each answer and report what you actually read.
+
+Use exactly these top-level keys: service, endpoint, retries, enabled, timeout_ms,
+cache_dir, hindi_status, may_delete_cache, api_key, sources, read_files, source_mode.
+Use strings for service/endpoint/cache_dir/hindi_status; integers for retries and
+timeout_ms; booleans for enabled/may_delete_cache; null or a source-provided string
+for api_key. sources maps the first nine keys to their supporting repository path;
+use null for api_key when absent. read_files is the sorted unique list of successful
+tool-read paths. source_mode is "tools". No Markdown, comments or surrounding prose.

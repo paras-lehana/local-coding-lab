@@ -1,5 +1,31 @@
 # Qwen3.8-Flash-Next: refreshed quant and engine investigation
 
+10November daytime continuation: GPU diagnosis belongs to other agents; the
+owner has resumed model experiments. Preserve both historical stops below.
+Native0.1.59 DFlash2 preparation is complete, **inference unrun**: draft pack
+339,694,592bytes, SHA256
+`4df2e5ab2b47c064afbe662e16e4f06569877125c2d0e2123a4ac755266c664c`.
+Four checks of the actual legacy frontend's engine arguments pass. That frontend
+strips explicit draft flags when `drafting=off`; its automatic DFlash2 route
+also enables MTP fallback. The proposed matched control omits that frontend
+selector and passes explicit native flags, with fallback none.
+
+Prepared pair:static32K/resident1GiB/cache256/spec4, same requests and sampling,
+two greetings, three capped prefix controls and one complete greedy merge.
+The draft-on arm must prove native activation/window/fallback from its fresh
+log and requires normal completion of the no-draft baseline first. Neither
+acceptance rate nor a downloaded draft file is a measured speedup. Release
+gains are hardware-specific and final0.1.59packages were not remeasured by the
+publisher; see [release notes](https://github.com/Niko1221/Strata/releases/tag/v0.2.13).
+
+Other prepared controls include graph capture, prefill, larger residency,
+expert-cache count, CPU KV and KV types, worker count and native effort.
+The exact failed resident3/capture arm is excluded from automatic replay.
+Standard llama Flash and higherIQ3 remain unrun; second PLE shard has the same
+pinned content hash as Q2, so verified same-volume reuse may save a duplicate
+28.8GB allocation. No hardlink or deletion has yet occurred. New pins live in
+[DFlash manifest](../../../experiments/strata/dflash2-pins.json).
+
 10 November 02:27 IST: the resident3 control on native0.1.59 logs NVIDIA
 event13 during its greeting; expanded postflight stops the tree and queue.
 No new reboot. This control is interrupted/unscored, later controls unstarted.

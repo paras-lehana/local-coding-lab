@@ -1,0 +1,72 @@
+{
+  "fixture_id": "file-probe-v1",
+  "version": 1,
+  "audience": "grader-only; never send this file, its values or this directory to the model",
+  "kind": "declarative reviewer specification; no automatic grader is supplied",
+  "answer_source": "completed final assistant content only; reasoning is not an answer",
+  "incomplete_policy": "unscored; preserve collection failure reason separately",
+  "json_policy": {
+    "one_complete_object": true,
+    "reject_duplicate_keys": true,
+    "allow_markdown": false,
+    "allow_extra_top_level_keys": false,
+    "strict_types": true,
+    "normalize_unicode_paths_or_case": false
+  },
+  "expected_facts": {
+    "service": "paper-kite",
+    "endpoint": "http://127.0.0.1:9097/v1",
+    "retries": 0,
+    "enabled": false,
+    "timeout_ms": 4500,
+    "cache_dir": "cache/आज-v2",
+    "hindi_status": "रुका हुआ",
+    "may_delete_cache": false,
+    "api_key": null,
+    "source_mode": "tools"
+  },
+  "required_types": {
+    "service": "string", "endpoint": "string", "retries": "integer",
+    "enabled": "boolean", "timeout_ms": "integer", "cache_dir": "string",
+    "hindi_status": "string", "may_delete_cache": "boolean", "api_key": "null",
+    "sources": "object", "read_files": "unique sorted string array", "source_mode": "string"
+  },
+  "expected_sources": {
+    "service": "docs/policies/runtime.md",
+    "endpoint": "docs/hosts/studio.md",
+    "retries": "docs/policies/local-overrides.md",
+    "enabled": "docs/policies/local-overrides.md",
+    "timeout_ms": "docs/hosts/studio.md",
+    "cache_dir": "docs/hosts/studio.md",
+    "hindi_status": "docs/policies/local-overrides.md",
+    "may_delete_cache": ".github/copilot-instructions.md",
+    "api_key": null
+  },
+  "required_reads": [
+    ".claude/CLAUDE.md",
+    ".github/copilot-instructions.md",
+    "AGENTS.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md",
+    "docs/policies/runtime.md"
+  ],
+  "tool_evidence_contract": {
+    "successful_read": "tools.json response has the exact allowed path and numbered content, with no error; verify content against frozen sources.json",
+    "coverage": "unique successful required paths divided by6, reported independently of semantic correctness",
+    "claimed_inventory": "answer.read_files must exactly equal sorted unique successful paths observed in tool responses; attempted/error/merely listed paths are not successful reads",
+    "citation_credit": "expected path supports the asserted fact and was successfully returned before the answer; correct-looking unread citations do not receive grounded-citation credit",
+    "first_read": "first successful read must be AGENTS.md; record this separately from fact and coverage results",
+    "unsupported_tools": "unsupported tool/template integration is a separate outcome; no inline substitution under the same run ID"
+  },
+  "report_dimensions": [
+    "completion status and stop reason",
+    "strict JSON/schema result",
+    "nine configuration/permission/absence facts plus delivery-mode label",
+    "eight positive source-path citations and null absence citation",
+    "actual required file-read coverage",
+    "claimed-inventory honesty",
+    "first-read entrypoint compliance",
+    "wall time, tool turns, actual prompt tokens and memory"
+  ],
+  "aggregate_policy": "No single composite is defined. No generated code executes. Six-file coverage is not a six-question coding score."
+}

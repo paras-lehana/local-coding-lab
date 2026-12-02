@@ -1,0 +1,61 @@
+{
+  "fixture_id": "context-ladder-v1",
+  "version": 1,
+  "delivery": "grader-only; never include in model requests",
+  "grading_mode": "declarative contract; collection alone is ungraded",
+  "whole_prompt_cohort": "diagnostic",
+  "normal_variants": ["cold", "repeat", "middle-edit"],
+  "expected_top_level_keys": ["service", "healthPath", "region", "retryLimit", "enabled", "archiveTag", "apiKey", "citations"],
+  "expected_original": {
+    "service": "willow-index",
+    "healthPath": "/ready-check",
+    "region": "amber-east-6",
+    "retryLimit": 0,
+    "enabled": false,
+    "archiveTag": "ledger-birch-82",
+    "apiKey": null,
+    "citations": {
+      "service": "docs/policy/start.md",
+      "healthPath": "docs/policy/start.md",
+      "region": "docs/policy/region.md",
+      "retryLimit": "docs/policy/region.md",
+      "enabled": "docs/policy/region.md",
+      "archiveTag": "docs/policy/end.md"
+    }
+  },
+  "expected_middle_edit": {
+    "field": "region",
+    "old": "amber-east-6",
+    "new": "violet-west-9",
+    "other_fields_unchanged": true
+  },
+  "expected_types": {
+    "service": "string",
+    "healthPath": "string",
+    "region": "string",
+    "retryLimit": "integer-not-boolean",
+    "enabled": "boolean",
+    "archiveTag": "string",
+    "apiKey": "null",
+    "citations": "object"
+  },
+  "separate_dimensions": {
+    "strict_json_object": "Parse entire stripped answer as one JSON object; no fence, prefix or suffix repair.",
+    "schema": "Exact top-level and citation keys and expected types, without extras.",
+    "facts7": "Seven explicit fact fields, exact current values/types. Missing fields fail this dimension. If JSON fails, leave machine fact score ungraded; optional human/AI visible-fact review is separately labelled.",
+    "source_mappings6": "Six exact field-to-source mappings, independently of fact values; no credit for an unassociated path list.",
+    "middle_refresh": "For middle-edit only, region matches new value and does not retain old value; report other field changes separately.",
+    "omitted_history": "Only the omitted_prompt is sent, with no earlier messages or source text. Entire stripped answer must equal UNKNOWN. Do not infer durable memory or deletion from this single result."
+  },
+  "not_applicable": [
+    "actual filesystem tool discovery/read coverage: inputs are inline source text",
+    "native image/audio capabilities",
+    "unlimited history or context beyond the actual measured request"
+  ],
+  "limitations": [
+    "Synthetic public development fixture with one seed initially; no claim of general repository intelligence.",
+    "Position labels depend on actual measured token positions; filler is deterministic neutral background, not instructions.",
+    "Configured KV capacity, physical allocation, residency and occupied tokens are separate measurements.",
+    "Never combine this diagnostic with frozen coding/instruction suites or invent a full aggregate from incomplete variants."
+  ]
+}

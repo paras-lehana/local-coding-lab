@@ -1,0 +1,262 @@
+{
+  "created": "2026-11-10T07:21:06.328023+00:00",
+  "status": "partial-public-components-only",
+  "cohort": "extended",
+  "public_score": null,
+  "reason": "Router output-limited; no complete /60 total.",
+  "parts": {
+    "typescript": "5/6",
+    "sqlite": "0/6",
+    "history": "5/8"
+  },
+  "typescript": {
+    "groups": [
+      {
+        "name": "defaults, trimming, order and exact output shape",
+        "passed": true
+      },
+      {
+        "name": "zero, false, empty tags and explicit undefined survive",
+        "passed": true
+      },
+      {
+        "name": "invalid roots, nonplain jobs, empty and duplicate ids",
+        "passed": false,
+        "error": "AssertionError [ERR_ASSERTION]: Missing expected exception (TypeError)."
+      },
+      {
+        "name": "strict count, boolean and tag validation",
+        "passed": true
+      },
+      {
+        "name": "input immutability and bidirectional alias isolation",
+        "passed": true
+      },
+      {
+        "name": "distinct default arrays and frozen input",
+        "passed": true
+      }
+    ],
+    "passed": 5,
+    "total": 6
+  },
+  "sqlite": {
+    "migration_error": "FOREIGN KEY constraint failed",
+    "passed": 0,
+    "total": 6
+  },
+  "profile": {
+    "model": "gemma4-12b-qat",
+    "alias": "gemma4-12b-lab",
+    "locally_tested": false,
+    "validation_status": "prepared-native-thinking-public-control",
+    "evidence": "Prepared10Nov owner-directed continuation. Same placement/context/sampling as off control; native thinking on and live rendered-template check. No inference implied by preparation.",
+    "load_min_ram_free_gib": 8,
+    "load_min_commit_available_gib": 12,
+    "load_min_vram_free_mib": 6000,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "working_set_limit_gib": 3,
+    "working_set_reserve_gib": 5,
+    "runtime_variant": {
+      "id": "b12069-noprefetch-v1",
+      "llama_sha256": "de7b17fcfe0528e7d830b53c7c02a77f3fc1f30cd6fe7330834c9b5c655cfc05"
+    },
+    "template_kwargs": {
+      "enable_thinking": true,
+      "preserve_thinking": false
+    },
+    "args": [
+      "--gpu-layers",
+      "32",
+      "--ctx-size",
+      "32768",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "8",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0xFFFC",
+      "--batch-size",
+      "128",
+      "--ubatch-size",
+      "32",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--jinja",
+      "--reasoning",
+      "on",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-budget",
+      "-1",
+      "--predict",
+      "16384",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--fit",
+      "off",
+      "--perf",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--ctx-checkpoints",
+      "4",
+      "--no-context-shift",
+      "--timeout",
+      "21600",
+      "--metrics",
+      "--verbosity",
+      "4"
+    ],
+    "template_probe": {
+      "contains": [
+        "<|think|>"
+      ],
+      "excludes": [
+        "<|channel>thought\n<channel|>"
+      ]
+    }
+  },
+  "runtime": "b12069-noprefetch-v1",
+  "model": "Gemma4 12B official QAT q4_0",
+  "model_sha256": "93567e57a8fe10b23569b9d9ec38cd005deedf71e29477c421a4b83f418a538b",
+  "load_seconds": 12.297000000005937,
+  "greetings": {
+    "hi-cold": {
+      "wall_seconds": 18.780999999988126,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.7659999999887077,
+      "first_content_seconds": 17.85899999999674,
+      "error": null
+    },
+    "hi-warm": {
+      "wall_seconds": 18.5,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.3289999999979045,
+      "first_content_seconds": 17.375,
+      "error": null
+    }
+  },
+  "tasks": [
+    {
+      "name": "router-v1",
+      "result": {
+        "status": "incomplete",
+        "scored": false,
+        "reason": "length",
+        "wall_seconds": 2723.7660000000033
+      },
+      "maximum_input_tokens": 1873,
+      "generation_seconds": 2700.5546980000004,
+      "prefill_seconds": 22.744211,
+      "evidence_sha256": {
+        "review.json": "cbd132022dbc1f04e6ee7a2773770d6971ba28d1f04737d1cde4a72c00737a0d",
+        "turns.json": "8ac0d4d730db6a35476ec40b65fb656e9ac158bd99fdb3646fc55445d2be124e",
+        "tools.json": "e7129a00ced35a718f65834d28be148b58c13bae114bf88894775c9d4acac7f9"
+      }
+    },
+    {
+      "name": "ts-sql-v1",
+      "result": {
+        "status": "completed",
+        "scored": false,
+        "wall_seconds": 834.5620000000054,
+        "turn_count": 7,
+        "phase_count": 1
+      },
+      "maximum_input_tokens": 1259,
+      "generation_seconds": 817.202001,
+      "prefill_seconds": 16.916325,
+      "evidence_sha256": {
+        "review.json": "8f9ef339b779afaafcbc49b60c2c97c81c2bcc23e7de04263d7be422f11c2a03",
+        "turns.json": "530c45b4efb87224e994368d7a7966399686cc6dde6a5a0a6b3b346e296d15b5",
+        "tools.json": "95bd77b0b564e662629359010e704f02490d6740997eb872d4f30d843605a103"
+      }
+    },
+    {
+      "name": "context-v1",
+      "result": {
+        "status": "completed",
+        "scored": false,
+        "wall_seconds": 490.375,
+        "turn_count": 7,
+        "phase_count": 2
+      },
+      "maximum_input_tokens": 10101,
+      "generation_seconds": 303.367658,
+      "prefill_seconds": 186.477124,
+      "evidence_sha256": {
+        "review.json": "be9fe9eef0dbdce730af930064e6e565c35155fdb47e742e5e142112b520ed3b",
+        "turns.json": "63fd2795d6335de485965e15b35c03f197611c6cc1e9dbab793f9bac3c37c38c",
+        "tools.json": "ef7808cdd9906e5d645612f457a932fc6387320234bb92e61eac3870957dda36"
+      }
+    }
+  ],
+  "preflight": {
+    "time": 1794290966.5981994,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 13.977291107177734,
+    "commit_limit_gib": 111.40217208862305,
+    "commit_available_gib": 36.28617477416992,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6407.0,
+    "gpu_c": 51.31,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "postflight": {
+    "time": 1794295073.4835417,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 18.286941528320312,
+    "commit_limit_gib": 111.40217208862305,
+    "commit_available_gib": 35.69012451171875,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6262.0,
+    "gpu_c": 53.5,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "owned_stop": {
+    "status": "requested_stop"
+  },
+  "new_hardware_event": false,
+  "memory_minima": {
+    "ram_free_gib": 10.718738555908203,
+    "commit_available_gib": 28.398174285888672,
+    "vram_free_mib": 592.0
+  },
+  "memory_maxima": {
+    "gpu_c": 60.78,
+    "process_working_set_gib": 3.000041961669922,
+    "process_private_gib": 6.488128662109375
+  },
+  "limitations": [
+    "One seed73; apps open; file cache not cleared.",
+    "No full public, private, coding composite or promotion.",
+    "Codex source review, not independent human review.",
+    "Samples are not proof of absence of transient resource pressure."
+  ]
+}

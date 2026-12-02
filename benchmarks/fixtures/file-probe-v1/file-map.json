@@ -1,0 +1,15 @@
+{
+  "fixture_id": "file-probe-v1",
+  "version": 1,
+  "allowed_paths": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md",
+    ".claude/CLAUDE.md",
+    "docs/policies/runtime.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md"
+  ],
+  "question_file": "question.txt",
+  "model_visible_metadata": false,
+  "note": "Only these six files become sources.json entries. Do not recursively include README, question, this map or the external grader rubric."
+}

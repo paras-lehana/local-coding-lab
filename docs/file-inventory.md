@@ -1,5 +1,138 @@
 # File inventory
 
+<!-- DEC2-INVENTORY-START -->
+## 2 December2026 campaign publication inventory
+
+This table includes the integrated Nov10 work recovered from the existing dirty
+tree and the Dec2 additions. It does not imply every prepared profile was run.
+No weights, SDK/runtime binaries, credentials or raw private outputs are published.
+The external E: owner instruction/skill updates are logged separately.
+
+| File | Purpose |
+|---|---|
+| `AGENTS.md` | Current owner authorization, plan-first execution and report/retire lifecycle. |
+| `CHANGELOG.md` | Versioned campaign/code/evidence changes. |
+| `README.md` | Entry points, measured outcomes and explicit current availability. |
+| `VERSION` | Portable lab version0.13.0. |
+| `articles.md` | All supplied article claims, source corrections, local evidence and next tests. |
+| `benchmarks/checks/context-ladder-v1.json` | Grader-only expected behavior; excluded from model source allowlists. |
+| `benchmarks/checks/file-probe-v1.json` | Grader-only expected behavior; excluded from model source allowlists. |
+| `benchmarks/fixtures/context-ladder-v1/README.md` | Frozen synthetic context-ladder-v1 input, source routing, hashes or collection/grading instructions. |
+| `benchmarks/fixtures/context-ladder-v1/facts.json` | Frozen synthetic context-ladder-v1 input, source routing, hashes or collection/grading instructions. |
+| `benchmarks/fixtures/context-ladder-v1/fingerprints.json` | Frozen synthetic context-ladder-v1 input, source routing, hashes or collection/grading instructions. |
+| `benchmarks/fixtures/context-ladder-v1/prompt.txt` | Frozen synthetic context-ladder-v1 input, source routing, hashes or collection/grading instructions. |
+| `benchmarks/fixtures/file-probe-v1/.claude/CLAUDE.md` | Frozen synthetic file-probe-v1 input, source routing, hashes or collection/grading instructions. |
+| `benchmarks/fixtures/file-probe-v1/.github/copilot-instructions.md` | Frozen synthetic file-probe-v1 input, source routing, hashes or collection/grading instructions. |
+| `benchmarks/fixtures/file-probe-v1/AGENTS.md` | Frozen synthetic file-probe-v1 input, source routing, hashes or collection/grading instructions. |
+| `benchmarks/fixtures/file-probe-v1/README.md` | Frozen synthetic file-probe-v1 input, source routing, hashes or collection/grading instructions. |
+| `benchmarks/fixtures/file-probe-v1/docs/hosts/studio.md` | Frozen synthetic file-probe-v1 input, source routing, hashes or collection/grading instructions. |
+| `benchmarks/fixtures/file-probe-v1/docs/policies/local-overrides.md` | Frozen synthetic file-probe-v1 input, source routing, hashes or collection/grading instructions. |
+| `benchmarks/fixtures/file-probe-v1/docs/policies/runtime.md` | Frozen synthetic file-probe-v1 input, source routing, hashes or collection/grading instructions. |
+| `benchmarks/fixtures/file-probe-v1/file-map.json` | Frozen synthetic file-probe-v1 input, source routing, hashes or collection/grading instructions. |
+| `benchmarks/fixtures/file-probe-v1/fingerprints.json` | Frozen synthetic file-probe-v1 input, source routing, hashes or collection/grading instructions. |
+| `benchmarks/fixtures/file-probe-v1/question.txt` | Frozen synthetic file-probe-v1 input, source routing, hashes or collection/grading instructions. |
+| `benchmarks/fixtures/indic-v1/COLLECTION.md` | Frozen synthetic indic-v1 input, source routing, hashes or collection/grading instructions. |
+| `benchmarks/fixtures/indic-v1/OFFLINE-GRADING.md` | Frozen synthetic indic-v1 input, source routing, hashes or collection/grading instructions. |
+| `benchmarks/fixtures/indic-v1/README.md` | Frozen synthetic indic-v1 input, source routing, hashes or collection/grading instructions. |
+| `benchmarks/fixtures/indic-v1/cases.json` | Frozen synthetic indic-v1 input, source routing, hashes or collection/grading instructions. |
+| `benchmarks/fixtures/indic-v1/checks.json` | Frozen synthetic indic-v1 input, source routing, hashes or collection/grading instructions. |
+| `campaign.py` | Validate, expand, seal and render evolving configuration/metric evidence. |
+| `catalog/experiment-ledger.json` | Compact immutable attempt snapshots, settings and explicit pending cells. |
+| `catalog/models.json` | Exact candidate artifact/revision/hash pins and availability. |
+| `catalog/runtime.json` | Pinned compatible publisher runtime and complete binary identities. |
+| `docs/experiment-ledger.md` | CLI/schema, evidence semantics and serialization/publication limits. |
+| `docs/experiment-matrix.md` | Generated human-readable configuration, metric and coverage table. |
+| `docs/file-inventory.md` | This exact file-by-file publication inventory; older inventories retained. |
+| `docs/memory-and-context.md` | Measured KV allocations, actual input lengths and retrieval limits. |
+| `docs/model-comparison.md` | Current model-wise strengths, failures, partial coverage and links. |
+| `docs/model-research/2026-12-02/bharatgen.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: bharatgen. |
+| `docs/model-research/2026-12-02/chariot.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: chariot. |
+| `docs/model-research/2026-12-02/dhir-experiment-cards.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: dhir experiment cards. |
+| `docs/model-research/2026-12-02/dhir-gpu-kv-ladder-design.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: dhir gpu kv ladder design. |
+| `docs/model-research/2026-12-02/dhir-measured.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: dhir measured. |
+| `docs/model-research/2026-12-02/dhir.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: dhir. |
+| `docs/model-research/2026-12-02/inkling.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: inkling. |
+| `docs/model-research/2026-12-02/qwen4.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: qwen4. |
+| `docs/model-research/2026-12-02/sarvam.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: sarvam. |
+| `docs/models.md` | Model report index and current interpretation, preserving historical checkpoints. |
+| `docs/prompts.md` | Owner prompt, preflight, decisions and canonical closeout/handoff. |
+| `docs/tasks.md` | Dated completed/pending work and persistent deferred/suggestion records. |
+| `docs/tasks/2026-10-20-lfm25/2026-10-20-lfm25-24b-a2b-qad-q4-v0.10.0.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
+| `docs/tasks/2026-10-23-flint/2026-10-23-recursive-flint-v0.8.0.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
+| `docs/tasks/2026-10-26-flash-next/2026-10-26-flash-next-v0.10.0.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
+| `docs/tasks/2026-11-03-master-summary/2026-11-03-all-models-and-combinations-v1.0.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
+| `docs/tasks/2026-11-10-gemma12/2026-11-10-gemma12-v0.12.0.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
+| `docs/tasks/2026-11-10-plan/2026-11-10-plan-v0.12.1.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
+| `docs/tasks/2026-11-10-tuning/2026-11-10-tuning-v0.12.0.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
+| `docs/tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
+| `docs/tasks/2026-12-02-dhir/owner-request.txt` | Original owner input retained alongside the single forwardable task/model report. |
+| `docs/tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
+| `docs/tasks/2026-12-02-expanded-campaign/owner-request.txt` | Original owner input retained alongside the single forwardable task/model report. |
+| `docs/tasks/README.md` | Forwardable campaign/model report index and coverage status. |
+| `experiments/strata/dflash2-pins.json` | Inherited verified draft artifact identity; not a new inference result. |
+| `lab.py` | Inherited Nov10 strict JSON and reasoning-setting conflict admission checks. |
+| `profiles/dhir-2b-q4-cpu-16384-q8_0.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-2b-q4-cpu-16384-telemetry.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-2b-q4-cpu-16384.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-2b-q4-cpu-4096-telemetry.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-2b-q4-cpu-4096.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-2b-q4-gpu-16384-f16.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-2b-q4-gpu-16384-q8_0.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-2b-q4-gpu-4096-f16.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-2b-q8-cpu-16384-q8_0.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-2b-q8-cpu-16384-telemetry.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-2b-q8-cpu-16384.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-2b-q8-cpu-4096-telemetry.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-2b-q8-cpu-4096.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-2b-q8-gpu-16384-f16.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-2b-q8-gpu-16384-q8_0.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-2b-q8-gpu-4096-f16.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/flint-q3xl-native72-cap4096.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/flint-q3xl-native72-res6.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/gemma4-12b-qat-cpukv-res4-72k-off20.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/gemma4-12b-qat-layer32-cpukv-res4-72k-think.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/gemma4-12b-qat-layer32-res3-32k-nothink.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/gemma4-12b-qat-layer32-res3-32k-think.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/qwen36-q4-res10-core0-64k.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/qwen36-q4-res7-core0-64k.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `reports/2026-11-10-flint-native72-completion.json` | Sanitized evidence/export: flint native72 completion; preserves cohort and limits. |
+| `reports/2026-11-10-flint-native72-public-collection.json` | Sanitized evidence/export: flint native72 public collection; preserves cohort and limits. |
+| `reports/2026-11-10-gemma12-complete-off72.json` | Sanitized evidence/export: gemma12 complete off72; preserves cohort and limits. |
+| `reports/2026-11-10-gemma12-public-budget4096.json` | Sanitized evidence/export: gemma12 public budget4096; preserves cohort and limits. |
+| `reports/2026-11-10-gemma12-public-off.json` | Sanitized evidence/export: gemma12 public off; preserves cohort and limits. |
+| `reports/2026-11-10-gemma12-public-on.json` | Sanitized evidence/export: gemma12 public on; preserves cohort and limits. |
+| `reports/2026-12-02-dhir-cpu-build.json` | Sanitized evidence/export: dhir cpu build; preserves cohort and limits. |
+| `reports/2026-12-02-dhir-q4-file-capacity.json` | Sanitized evidence/export: dhir q4 file capacity; preserves cohort and limits. |
+| `reports/2026-12-02-dhir-q4-file-probe.json` | Sanitized evidence/export: dhir q4 file probe; preserves cohort and limits. |
+| `reports/2026-12-02-dhir-q4-indic.json` | Sanitized evidence/export: dhir q4 indic; preserves cohort and limits. |
+| `reports/2026-12-02-dhir-q8-file-probe.json` | Sanitized evidence/export: dhir q8 file probe; preserves cohort and limits. |
+| `reports/2026-12-02-dhir-q8-indic.json` | Sanitized evidence/export: dhir q8 indic; preserves cohort and limits. |
+| `reports/2026-12-02-experiment-matrix.csv` | Sanitized evidence/export: experiment matrix; preserves cohort and limits. |
+| `reports/2026-12-02-flint-postreview-diagnostics.json` | Sanitized evidence/export: flint postreview diagnostics; preserves cohort and limits. |
+| `reports/2026-12-02-legacy-scorecard.json` | Sanitized evidence/export: legacy scorecard; preserves cohort and limits. |
+| `reports/2026-12-02-model-retirement.json` | Sanitized evidence/export: model retirement; preserves cohort and limits. |
+| `research/releases/2026-12-02-candidate-verification.md` | Dated source verification, article claims/corrections and controlled follow-up hypotheses. |
+| `research/reviews/2026-11-10-release-and-tuning.md` | Dated source verification, article claims/corrections and controlled follow-up hypotheses. |
+| `research/reviews/2026-12-02-articles.md` | Dated source verification, article claims/corrections and controlled follow-up hypotheses. |
+| `scripts/collect_indic_v1.py` | Frozen eight-question requests, complete streams and no automatic execution. |
+| `scripts/grade_indic_v1.py` | Strict schema/semantic checks, separate manual and isolated-code review. |
+| `scripts/retire-model-files.ps1` | Exact-file hash/report-verified retirement with recoverable receipts. |
+| `scripts/run_context_ladder_candidate.py` | Rendered-token context ladder, cache variants and separate memory observations. |
+| `scripts/run_file_probe_candidate.py` | Frozen allowlisted actual file-read collection with grader exclusion. |
+| `scripts/run_indic_candidate.py` | One owned native server, fresh admission, collection and normal stop. |
+| `tests/test_campaign_ledger.py` | Offline regression checks for campaign ledger. |
+| `tests/test_context_ladder_controller.py` | Offline regression checks for context ladder controller. |
+| `tests/test_file_probe_controller.py` | Offline regression checks for file probe controller. |
+| `tests/test_indic_collector.py` | Offline regression checks for indic collector. |
+| `tests/test_indic_controller.py` | Offline regression checks for indic controller. |
+| `tests/test_indic_grader.py` | Offline regression checks for indic grader. |
+| `tests/test_lab.py` | Offline regression checks for lab. |
+| `tests/test_reasoning_settings.py` | Offline regression checks for reasoning settings. |
+
+Inventory contains118 public changed/new files at this checkpoint.
+
+<!-- DEC2-INVENTORY-END -->
+
 ## 10 November planning-only handoff
 
 - `docs/tasks/2026-11-10-plan/2026-11-10-plan-v0.12.1.md`: Nov 10 2026 plan;36candidate/configuration groups,
@@ -12,6 +145,37 @@
 
 
 Initial repository contents and purpose, followed by subsequent change inventories.
+
+## 10 November daytime continuation, v0.12.1
+
+| Files | Purpose / actual status |
+|---|---|
+| AGENTS.md, README.md, CHANGELOG.md, VERSION | Owner-directed continuation, current measured outcomes and0.12.1 code changes |
+| lab.py, tests/test_reasoning_settings.py | Refuse CLI/template reasoning conflicts; live mode probe remains required |
+| tests/test_lab.py, catalog/models.json | Reject duplicate JSONmembers; pinned Gemma Q6/dynamic-QAT and official Flint INT4 candidates |
+| profiles/gemma4-12b-qat-layer32-res3-32k-nothink.json, profiles/gemma4-12b-qat-layer32-res3-32k-think.json | Public off/on comparisons with effective-template checks |
+| profiles/gemma4-12b-qat-layer32-cpukv-res4-72k-think.json | Prepared larger CPU-KV private profile; unrun |
+| profiles/qwen36-q4-res10-core0-64k.json | Fresh64K reference with current ownership/memory/affinity rules; old scores not transferred |
+| profiles/qwen36-q4-res7-core0-64k.json | Prepared smaller resident-memory reference; measured allocation rationale, unchanged stop floors, no inherited score |
+| profiles/flint-q3xl-native72-res6.json | Prepared longer-generation residency control; only host resident maximum and corresponding admission change, no inherited scores |
+| profiles/gemma4-12b-qat-cpukv-res4-72k-off20.json | Measured72K CPU-KV/off/topK20 configuration:42/60public,13/36private,5/12coding; no promotion |
+| experiments/strata/dflash2-pins.json | Pinned draft pack; downloaded and verified locally, native comparison pending |
+| reports/2026-11-10-gemma12-public-off.json | Complete reviewed extended public47/60, timings/resources/limits |
+| reports/2026-11-10-gemma12-public-on.json | Incomplete router and reviewed TS/SQL/history components; no /60total |
+| reports/2026-11-10-gemma12-public-budget4096.json | Complete capped public49/60; exact TS/SQL grading reuse and evidence hashes |
+| reports/2026-11-10-gemma12-complete-off72.json | Complete three-suite extended result; recorded semantic-score correction, unchanged behavioral checks and separate CSV/pool diagnostics |
+| articles.md, docs/models.md, docs/model-comparison.md | Article claims versus observed quality; current model-wise conclusions |
+| docs/memory-and-context.md | Measured prefix reuse versus reprocessing across the Gemma history follow-up; not KV exhaustion |
+| docs/tasks/2026-11-10-gemma12/2026-11-10-gemma12-v0.12.0.md | Gemma native modes, source refresh, validation/migration failures and pending precision controls |
+| docs/tasks/2026-11-10-tuning/2026-11-10-tuning-v0.12.0.md | Campaign execution queue and remaining gaps |
+| docs/tasks/2026-10-23-flint/2026-10-23-recursive-flint-v0.8.0.md | Official trained INT4 pipeline lead and active retained native public/coding coverage |
+| docs/tasks/2026-10-26-flash-next/2026-10-26-flash-next-v0.10.0.md | Downloaded DFlash2 pack, actual frontend argument checks and still-unrun native controls |
+| docs/tasks/2026-11-03-master-summary/2026-11-03-all-models-and-combinations-v1.0.md | Dated complete Gemma addendum; historical no-composite wording qualified |
+| docs/tasks.md, docs/prompts.md, docs/file-inventory.md | Continuation evidence, owner request and this inventory |
+
+Private sources, raw answers, collectors, receipts, weights and credentials
+remain outside Git. Prepared/downloaded artifacts are distinguished from
+measured inference; no editor or model-promotion claim follows.
 
 ## 10 November tuning continuation
 
@@ -331,3 +495,21 @@ not recommendations merely because their files exist.
 New raw run data, private instruction grading inputs and exact weight-deletion
 records remain ignored. Reviewed findings are published in
 `reports/2026-10-15-campaign.md`; capacity exclusions are in `research/reviews/`.
+
+10November14:40IST: `reports/2026-11-10-gemma12-complete-off72.json` adds
+sanitized complete public/private/coding scores, memory/timing and edge results.
+Gemma standalone, comparison/index, master inventory, article ledger and task
+records now link it. The measured profile metadata is updated only after its
+queue completed; original launch/profile hashes remain in the receipt.
+
+- `reports/2026-11-10-flint-native72-public-collection.json`: reviewed,
+  sanitized collection measurements for three public workflows; two delivered,
+  router output-limited, all code grades still pending. Source text and private
+  answers are excluded. The exact exporter source used is retained with the
+  ignored raw run; its later return-type annotation does not replace that hash.
+- The Flint report now starts with a current evidence/limitation table.
+  `docs/memory-and-context.md` distinguishes measured input sizes and scoped
+  paging counters; the LFM report preserves a dated correction to an earlier
+  unsupported claim that physical disk paging alone caused its slowdown.
+
+- profiles/flint-q3xl-native72-cap4096.json: prepared reasoning-only control; native budget4096 with unchanged72K/resident3/cache1536 placement and admission. Not loaded or graded.

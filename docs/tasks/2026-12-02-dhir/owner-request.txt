@@ -1,0 +1,15 @@
+continue, also see if this helps
+
+Think hard, there is also qwen 4 released see if it actually has quantized versions now. try them too.
+
+Also i see a lot of space taken by the models, please delete older ones, we dont have leverage to keep models, we need to try, make full report and delete and try next, we can always download them later.
+
+then read this on 70b llm on 4gb gpu
+
+Then the tool to compare models, if that is of any use:
+
+then some small models too, one is attached but other ones are, sarvam new models for devices (i dont think their bigger models are quantized but if yes, we do try), dhir models, also new chariot model (they have 11B MoE, 1.7B and 700M models, we try all fitting in this gpu or find quantized or strata for them), bharatgen model,
+
+Again make a plan, the plan you always make update that in whats done, whats pending, what to do next so we always know what is left. Please apply more thinking on how to cover evrything and test fully then to start downloading and work blindly. the checklist should be in place, the model experiment should be sorted and planned first, we know what params to test, we also test extra params once its downloaded like image gen, hindi words (chariot performs better here for example), we research about the model USP, try that and keep that in mind to do that with other models. We also maintain for all models (all those done with all combination like hypertuning, strata, quantisation etc, thinking efffort as sub rows) the params we tried, the score, whatever you can think of, even if new columns you think during testing, add them and it defaults to not tried for the previous tested models but we make sure to test it for newer models. This sort of approach should also be coded, whatever i talked till now and whatever your previous instruction were. You are supposed to first work here and then continue downloading all models, trying all, make seperaate report for all, add to summary, the table, hypertune, repeat, research how to optimise that model, whats it is best in (you maintain this in summary too for each model). Please make all these as steps in approach and you always follow that
+
+Get started and dont wait for my approval till the endm you can start the plan immediately. no ask please.

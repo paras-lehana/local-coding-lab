@@ -1,5 +1,92 @@
 # RAM, VRAM, quantization and context
 
+**2 December2026, Dhir2B CPU4K:** the verbose publisher-runtime log records
+**448.00MiB CPU KV allocation at load**, before the file question. The completed
+Q4 file probe later reaches3,669input tokens and252output tokens inside that
+4,096-token reservation. It reads five of the six required files, repeatedly
+opens some sources and returns incorrect configuration defaults. This is not
+evidence that4K KV was exhausted. Allocation, occupied tokens, actual retrieval
+and answer accuracy must remain separate measurements. Raw log:
+`local-data/2026-12-02-expansion/dhir-q4-cpu4k-file-b/server/runs/`.
+The new ladder will measure cold/repeated/edited/omitted histories at increasing
+**actual rendered input**, with output reserve; its planned16K rows are not
+completed memory-growth results. See the [Dhir record](tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md).
+
+The following10November allocation snapshot is historical, not a currently
+running process:
+
+10November active Flint72K configuration, separate from Gemma below: its runtime
+reserves1071MiB GPUq8 KV for73,728global cells plus27.89MiB for768sliding-window
+cells,1098.89MiB total (about1.073GiB). CUDA model1551.39MiB, compute175.35MiB
+and the separate1536MiB-budget expert cache (1531.97MiB actually allocated)
+also occupy device memory. These
+allocations are established at load; generated tokens occupy reserved cells.
+At16:07IST the sampled system had10.827GiB availableRAM,30.136GiB commit headroom
+and1938MiB devicefreeVRAM; serverworking set3GiB/privatecommit5.408GiB. Those
+overlapping counters cannot be added, and system-wide used memory includes
+Windows and open applications. The router's16K output exhaustion at1704input
+is not evidence of KV capacity exhaustion. This active-run snapshot is not a
+completed resource/quality qualification; full results belong in Flint's report.
+
+Allocated context and tested input length are different measurements:
+
+| Run | Largest measured input | What the evidence supports |
+|---|---:|---|
+| [Flint native private audit](../reports/2026-11-09-flint-native-private72k.json) | 46,388 tokens | Source-heavy workflow scored31/36; five continuations reused the full prior prefix, the last only part. Final generation adds6,516tokens. This does not qualify all73,728cells |
+| [Flint changed-file history](tasks/2026-10-23-flint/2026-10-23-recursive-flint-v0.8.0.md) | 10,224 tokens | Completed answer retains markers and actually reopens the revised file; source review saved, numerical tally pending |
+| [Gemma12 private audit](../reports/2026-11-10-gemma12-complete-off72.json) | 2,052 tokens | No linked-file tool reads despite72Kcapacity. Its13/36 result concerns retrieval/instruction behavior, not a measured long-context limit |
+
+Larger reservations cannot retrieve files by themselves. A model must receive
+their text or request a tool read, and it must refresh changed files even when
+older contents remain in a reusable prefix. Full-capacity recall, source
+freshness and cache reuse therefore need separate evidence.
+
+During Flint's CSV generation, three read-only Windows counter samples at
+12:17:32-12:17:44 UTC recorded183,265-264,536 process faults/second,
+157-1,363 system page-read operations/second and8,524,944-28,440,688 E:-volume
+read bytes/second. Process I/O reads were reported as zero, which does not
+exclude mapped-file paging. These scopes differ and include other applications;
+the samples neither attribute all reads to Flint nor establish SSD saturation.
+They are not an integrated trace. The extra counter queries add instrumentation
+overhead within that coding case. Raw observations are preserved in ignored
+`local-data/2026-11-10-resumed/flint-native72-csv-paging-samples.json`.
+The planned larger-residency comparison must use complete-answer timings and
+equivalent instrumentation before attributing a performance difference.
+
+10November72K Gemma12 CPU-KV launch: global cache612MiB for73728cells,
+sliding-window cache212.5MiB for1280cells; total824.5MiB allocated at load.
+Its32K predecessor allocates484.5MiB. This is reserved capacity, not RAM
+growing one allocation per incoming token. Context occupancy can rise inside
+that reservation. CUDA weights4573.66MiB and compute258.96MiB remain onGPU.
+The first active sample shows4GiBprocessworking set,6.804GiBprivatecommit,
+11.255GiBsystemRAMavailable and1180MiBdeviceVRAMfree. These overlapping
+counters must not be summed. The72K quality evaluation subsequently completed:
+public42/60,private13/36,coding5/12. Its private prompt had only2052input
+tokens and no linked-file reads, so that result does not test72K recall.
+Across all three suites minimum available RAM was10.967GiB, availablecommit
+28.281GiB and devicefreeVRAM1119MiB. No resource floor triggered.
+[Complete measured profile](../reports/2026-11-10-gemma12-complete-off72.json).
+
+Placement also affects execution. In the pinned runtime, no-KV-offload maps
+to offload_kqv=false; the non-flash graph explicitly places the KV-to-attention
+path onCPU, while the flash path has its own scheduling. Do not describe
+this flag as a universal memory-only switch with a fixed20%cost. Our measured
+buffers establish placement, not an operation-by-operation backend trace.
+Sources: [parameter mapping](https://github.com/ggml-org/llama.cpp/blob/e6192de0a62b73f566f825ecb531f7e4fe699eae/common/common.cpp#L1643)
+and [attention graph](https://github.com/ggml-org/llama.cpp/blob/e6192de0a62b73f566f825ecb531f7e4fe699eae/src/llama-graph.cpp#L2776).
+
+10 November Gemma file-workflow follow-up: native-off reuses 9,607 of 9,709
+input tokens in the second user turn, processing 102 new tokens in 2.305s.
+Native-on reuses only 79 of 9,779, processing 9,700 in 90.651s. Both profiles
+have the same 32K capacity and mixed q8 KV. The embedded template removes
+earlier reasoning when the next user message arrives with preservation false;
+the cache difference is consistent with that changed serialized prefix.
+This is separate from generation cost and from occupied/reserved KV memory.
+Both modes still fail to reopen the changed runtime file. Preserving a prefix
+does not establish source freshness or a correct answer. A preservation
+control must inspect the actual template and completed workflow before any
+default is changed; do not assume every model interprets that flag alike.
+
 10 November adds static32K controls on Strata0.1.59. A1GiB native resident
 working-set cap permits short Flash Q2 requests while applications stay open;
 it does not mean the full model occupies1GiB or fits entirely in RAM. The
@@ -827,10 +914,12 @@ was desktop growth these counters cannot attribute to a process.
   missing reading as a floor breach can stop a run on a telemetry failure. The
   21 October IQ3_S stop came from an nvidia-smi read error while 1,152 MiB or
   more VRAM remained free. Record which branch of the guard fired.
-- **Paging cuts decode speed.** Paging alone reduced LFM2.5 decode from about
-  23 to 4-5 tok/s: 72,783 page faults, median free RAM 2.67 GiB. Treat a
-  deadline under paging as an unscored throughput failure, not as evidence
-  about answer length.
+- **Low-memory throughput can fall sharply.** LFM2.5 recorded4.4-5.5tok/s
+  with72,783page faults and2.67GiB median freeRAM, versus about23tok/s in
+  later tasks with roughly6.3GiB free. This association does not prove that
+  physical disk paging alone caused the slowdown: the fault count includes
+  soft faults and the later task text differs. Preserve the deadline as
+  incomplete/unscored; neither answer length nor SSD traffic is isolated.
 - **Prism fork host memory.** The Prism fork held 9.6-9.8 GiB of private host
   memory throughout, even with every Bonsai PTQ1_0 layer on the GPU; CPU K/V
   accounts for only 2.1 GiB of that.

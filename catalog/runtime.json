@@ -100,6 +100,58 @@
           "sha256": "64ca6810aae0e6bbb28d22f888bd009b9bdd0c24c5af8a6a7490b3eaf75ccd57"
         }
       ]
+    },
+    {
+      "tag": "dhir-4e70a3aa-cpu",
+      "commit": "4e70a3aa6f6f3511aff4985b4e45c1f88929651c",
+      "platform": "windows-x64-cpu",
+      "source": "https://github.com/zenteiq-research/llama.cpp/tree/4e70a3aa6f6f3511aff4985b4e45c1f88929651c",
+      "verified_metadata_date": "2026-12-02",
+      "install_dir": "E:/llm/runtimes/dhir-4e70a3aa-cpu",
+      "reason": "Publisher architecture/tokenizer support; isolated small-model CPU qualification, not production or GPU result.",
+      "report": "reports/2026-12-02-dhir-cpu-build.json",
+      "assets": [
+        {
+          "filename": "ggml-base.dll",
+          "bytes": 719872,
+          "sha256": "4af761b17be31e73dc1c1602a4172c4b80740ce3ac0a438a182ec17a5ba25b59"
+        },
+        {
+          "filename": "ggml-cpu.dll",
+          "bytes": 1124864,
+          "sha256": "7fa5ca204ab68518a4d4817715044ebee61a542abeee5fda18a43f2271d4ed4f"
+        },
+        {
+          "filename": "ggml.dll",
+          "bytes": 61440,
+          "sha256": "bb7b5b75ac458700c0928a1d1b91cdcbe5633f72aadc88ec725c8ae2d8b97d61"
+        },
+        {
+          "filename": "llama-common.dll",
+          "bytes": 8954368,
+          "sha256": "fc4f665f00b8c079c45b8a493745083352d51c3718d5e1c8d10e7d119abf6a8c"
+        },
+        {
+          "filename": "llama-server-impl.dll",
+          "bytes": 4148736,
+          "sha256": "b7f470ddbe537f47bcbfff8626e7b1c4eac2f2eb500ddb4b6e66a886310ebeb6"
+        },
+        {
+          "filename": "llama-server.exe",
+          "bytes": 10240,
+          "sha256": "343768f0fd6fdb785e0cfa83f9576502d39deaa4b1a67e469e36938f444ef6ea"
+        },
+        {
+          "filename": "llama.dll",
+          "bytes": 3225088,
+          "sha256": "2c1c4dc8980209986ee360157d234497819d49e132b85c68b280f10271387614"
+        },
+        {
+          "filename": "mtmd.dll",
+          "bytes": 2938368,
+          "sha256": "c2e95fbd8bc4de51f296e84fcc62960f1b3247322fe48cfa5ce78bff038788a0"
+        }
+      ]
     }
   ],
   "reviewed_runtime_variants": {

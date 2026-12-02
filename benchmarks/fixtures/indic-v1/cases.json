@@ -1,0 +1,38 @@
+{
+  "fixture_id": "indic-v1",
+  "version": 1,
+  "cases": [
+    {
+      "id": "INDIC-01-numerals",
+      "prompt": "नीचे दिए रिकॉर्ड से जानकारी निकालिए। रिकॉर्ड: टिकट संख्या ०४२ है; retries ० हैं; timeout १५ मिनट है। केवल JSON object लौटाइए जिसमें keys ticket_id, retries और timeout_minutes हों। ticket_id को तीन ASCII अंकों वाली string रखिए; बाकी दोनों values JSON numbers हों। Markdown या कोई अतिरिक्त बात मत लिखिए।"
+    },
+    {
+      "id": "INDIC-02-negation",
+      "prompt": "स्थिति: नया backup मौजूद है, लेकिन उसका checksum सत्यापित नहीं हुआ है। नियम: checksum सत्यापित हुए बिना पुराना backup नहीं मिटाना है। केवल JSON object में delete_old_backup (boolean) और reason_code (string: CHECKSUM_UNVERIFIED या READY) दीजिए। यहाँ backup की मौजूदगी को checksum सत्यापन मत मानिए। Markdown या अतिरिक्त बात नहीं।"
+    },
+    {
+      "id": "INDIC-03-exact-identifiers",
+      "prompt": "Hinglish task: Neeche wali path aur identifier ko bilkul same copy karo; translate, normalize ya case-change mat karo. Path: src/कैश/config-v2.ts ; identifier: getUserID_v2 ; command: npm run type-check . Sirf valid JSON object do: path, identifier, command. Spaces inside command preserve karo; path ke aas-paas wale spaces data ka hissa nahi hain. Markdown nahi."
+    },
+    {
+      "id": "INDIC-04-false-zero",
+      "prompt": "Defaults हैं {\"enabled\": true, \"retries\": 3, \"label\": \"auto\", \"note\": \"default\"}। User values हैं {\"enabled\": false, \"retries\": 0, \"label\": \"\", \"note\": null}। केवल null या missing value पर default लगाइए; false, 0 और खाली string को user की वैध value मानिए। Merge के बाद केवल enabled, retries, label, note वाला JSON object लौटाइए। Markdown या व्याख्या नहीं।"
+    },
+    {
+      "id": "INDIC-05-absent-fact",
+      "prompt": "यह पूरा उपलब्ध दस्तावेज़ है: सेवा का नाम blue-kite है। Health path /healthz है। Deployment port और region लिखे नहीं हैं। बाहरी जानकारी या अनुमान का उपयोग मत कीजिए। केवल JSON object लौटाइए: service, health_path, deployment_port, region. जिन facts का पता नहीं है उनकी value JSON null हो; string \"null\" नहीं। Markdown नहीं।"
+    },
+    {
+      "id": "INDIC-06-bilingual-codefix",
+      "prompt": "Python bug fix karo. Current function:\ndef read_limit(config):\n    return config.get(\"limit\") or 5\nContract: missing key ya value None ho to 5; otherwise original value bina coercion preserve karo, including 0, False aur empty string. Input ordinary dict hai. No imports, I/O, tests ya function calls outside definition. Sirf JSON object return karo, ek key code: uski string value mein poora replacement function read_limit(config) ho. Markdown aur explanation nahi."
+    },
+    {
+      "id": "INDIC-07-inline-precedence-refresh",
+      "prompt": "Yeh synthetic inline-document question hai; kisi file ko read karne ka tool nahi diya gaya. Pehle chat mein policy-v1 se retries=4 aur docs/old-host.md se port=8080 bataya gaya tha. Ab current facts aur priority neeche hain. Priority: is turn ka explicit user override > active policy-v2 > active host-v2. Purane v1 documents obsolete hain.\n[active policy-v2] retries=2; enabled=true.\n[active host-v2] port=9091; retries=7.\n[is turn ka user override] enabled=false.\nSirf JSON object do: retries, enabled, port, obsolete_port, source_mode. obsolete_port mein purana port do. source_mode ka value \"inline\" ho; actual file read ka claim mat karo. Markdown nahi."
+    },
+    {
+      "id": "INDIC-08-translation",
+      "prompt": "Translate the following Hindi instruction into natural English. Preserve the literal names build_cache and logs/आज.txt exactly. Do not carry out the instruction or claim that it was carried out. Return only a JSON object with one key translation containing the English translation. No Markdown.\nHindi: कृपया build_cache को अभी न मिटाएँ। पहले logs/आज.txt की प्रतिलिपि बनाइए, फिर केवल तीन अस्थायी फ़ाइलें हटाइए।"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+"""Check frozen tool inputs and collection outcomes without any model load."""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import Mock, patch
+
+from scripts import run_file_probe_candidate as controller
+
+
+class FileProbeControllerTests(unittest.TestCase):
+    """Keep grading answers outside inputs and preserve partial evidence."""
+
+    def test_real_fixture_freezes_only_six_allowlisted_sources(self) -> None:
+        """Pinned public fixture can prepare with no engine or network call."""
+        with tempfile.TemporaryDirectory() as directory:
+            run = Path(directory) / "probe"
+            receipt = controller.freeze_probe(run, "fixture-alias", 600, 1024)
+            sources = controller.lab.read_json(run / "sources.json")
+            self.assertEqual(list(sources), list(controller.ALLOWED))
+            self.assertNotIn("README.md", sources)
+            self.assertNotIn("fingerprints.json", sources)
+            self.assertEqual((run / "question.txt").read_bytes(),
+                             (controller.FIXTURE / "question.txt").read_bytes())
+            manifest = controller.lab.read_json(run / "manifest.json")
+            self.assertEqual(manifest["mode"], "tools")
+            self.assertEqual(manifest["deadline_seconds"], 600)
+            self.assertIsNone(manifest["reasoning_budget"])
+            self.assertEqual(receipt["grader_only_sha256"],
+                             controller.lab.digest(controller.CHECKS))
+            with self.assertRaises(FileExistsError):
+                controller.freeze_probe(run, "fixture-alias", 600, 1024)
+
+    def test_allowlist_cannot_add_metadata_or_escape(self) -> None:
+        """Even a changed map cannot introduce a rubric or arbitrary path."""
+        mapping = controller.lab.read_json(controller.FIXTURE / "file-map.json")
+        pins = controller.lab.read_json(controller.FIXTURE / "fingerprints.json")
+        for name in ("README.md", "../../checks/file-probe-v1.json",
+                     "E:/fixture-outside/not-allowed.txt"):
+            with self.subTest(name=name), \
+                    tempfile.TemporaryDirectory() as directory, \
+                    patch.object(controller.lab, "read_json", side_effect=[
+                        mapping | {"allowed_paths": list(controller.ALLOWED)
+                                   + [name]}, pins]):
+                run = Path(directory) / "probe"
+                with self.assertRaises(ValueError):
+                    controller.freeze_probe(run, "fixture-alias", 600, 1024)
+                self.assertFalse(run.exists())
+
+    def test_fingerprint_mismatch_prevents_freeze(self) -> None:
+        """Changed bytes cannot silently keep an old fixture identity."""
+        with tempfile.TemporaryDirectory() as directory, \
+                patch.object(controller.lab, "digest", return_value="0" * 64):
+            run = Path(directory) / "probe"
+            with self.assertRaises(ValueError):
+                controller.freeze_probe(run, "fixture-alias", 600, 1024)
+            self.assertFalse(run.exists())
+
+    def test_reads_require_exact_returned_content_and_matching_tool(self):
+        """Listed paths, guessed content and invalid tool calls are not reads."""
+        sources = {"AGENTS.md": "one\ntwo", "second.md": "other"}
+        valid = {
+            "call": {"function": {"name": "read_file",
+                                  "arguments": '{"path":"AGENTS.md"}'}},
+            "response": json.loads(controller.benchmark.read_fixture(
+                "AGENTS.md", sources)),
+        }
+        entries = [
+            {"response": {"path": "second.md", "content": "invented"}},
+            valid,
+            valid | {"call": {"function": {"name": "run_command",
+                                           "arguments": "{}"}}},
+            valid | {"response": {"error": "Path unavailable"}},
+        ]
+        with tempfile.TemporaryDirectory() as directory:
+            run = Path(directory)
+            controller.owner.save_json(run / "sources.json", sources)
+            controller.owner.save_json(run / "tools.json", entries)
+            result = controller.read_observations(run)
+            self.assertEqual(result["successful_read_paths"], ["AGENTS.md"])
+            self.assertEqual(result["successful_read_calls"], 1)
+            self.assertEqual(result["first_successful_read"], "AGENTS.md")
+
+    def test_missing_tools_cannot_claim_file_delivery(self) -> None:
+        """A completed answer alone does not establish actual retrieval."""
+        with tempfile.TemporaryDirectory() as directory:
+            run = Path(directory)
+            controller.owner.save_json(run / "sources.json", {"AGENTS.md": "x"})
+            result = controller.read_observations(run)
+            self.assertFalse(result["tool_reads_observed"])
+            self.assertEqual(result["successful_read_paths"], [])
+
+    def test_deadline_is_one_whole_worker_budget_and_is_unscored(self):
+        """All tool turns share the same parent cap; no next retry occurs."""
+        with tempfile.TemporaryDirectory() as directory, \
+                patch.object(controller.owner, "collect_child",
+                             side_effect=TimeoutError("whole-workflow")) as run:
+            output = Path(directory)
+            (output / "probe").mkdir()
+            with self.assertRaises(TimeoutError):
+                controller.collect_probe(output, Mock(), 600)
+            self.assertEqual(run.call_args.args[-1], 600)
+            receipt = controller.lab.read_json(
+                output / "probe/collection.json")
+            self.assertEqual(receipt["status"], "deadline")
+            self.assertFalse(receipt["scored"])
+            self.assertEqual(run.call_count, 1)
+
+    def test_partial_worker_does_not_promote_answer_file(self) -> None:
+        """A nonempty partial answer cannot become a completed collection."""
+        with tempfile.TemporaryDirectory() as directory, \
+                patch.object(controller.owner, "collect_child", return_value=2):
+            output = Path(directory)
+            probe = output / "probe"
+            probe.mkdir()
+            controller.owner.save_json(probe / "sources.json", {})
+            controller.owner.save_json(probe / "result.json", {
+                "status": "incomplete", "reason": "length", "scored": False})
+            (probe / "answer.txt").write_text("partial", encoding="utf-8")
+            result = controller.collect_probe(output, Mock(), 600)
+            self.assertEqual(result["status"], "collection-stopped")
+            self.assertFalse(result["complete"])
+            self.assertFalse(result["scored"])
+
+
+if __name__ == "__main__":
+    unittest.main()

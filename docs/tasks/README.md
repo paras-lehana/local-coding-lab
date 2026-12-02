@@ -6,6 +6,8 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
+|2026-12-02|Expanded research, evolving matrix and model rotation|Active; historical reconciliation and retirement done; new Dhir trials underway|[Living campaign](2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md)|
+|2026-12-02|Dhir2B Q4/Q8 matched CPU diagnostics|Indic contracts2/6 vs3/6, code5/9 each; Q4 file3/9facts with5/6reads; Q8 all6reads but context-limit incomplete; no promotion; GPU/context pending|[Model record](2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md)|
 |2026-11-10|Nov 10 2026 plan — multi-agent evaluation and tuning|Plan complete; experiments not started|[Plan](2026-11-10-plan/2026-11-10-plan-v0.12.1.md)|
 |2026-11-10|Autonomous quantization/tuning campaign|Partial; Gemma controls complete, new Flash FECS event stops later trials|[Campaign](2026-11-10-tuning/2026-11-10-tuning-v0.12.0.md)|
 |2026-11-10|Gemma4 dense12B official QAT|Five runs; four isolated merge passes, own-test and instruction defects; full suites pending|[Model record](2026-11-10-gemma12/2026-11-10-gemma12-v0.12.0.md)|
