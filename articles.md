@@ -11,6 +11,14 @@ the large-model throughput claims in the articles.
 
 ### 3 December: measured speed, memory and accuracy
 
+Availability refresh10:42UTC: the bounded official Qwen4 listing is still empty,
+while Qwen3.8 lists six repositories including FP8 variants. The publisher
+describes hosted Qwen4-Max and forthcoming smaller open releases. Community
+names and an experimental architecture tag are insufficient new-release proof;
+[source record](docs/model-research/2026-12-02/qwen4.md),
+[exact listing receipt](reports/2026-12-03-qwen-release-discovery.json).
+No weights, hosted comparison, new model response or quality score follows.
+
 | Related claim | Local evidence | Interpretation / next control |
 |---|---|---|
 | A capped thinking block necessarily makes code worse, or a larger output cap is itself reasoning effort | Qwen9 nativeON cap512/4096 completes TTL34/34 in442.656s and merge4/8 in389.782s; cap1024/4096 returns34/34 and5/8 in560.750/543.016s. Unrestricted4096 TTL reaches1200.031s without final code; merge unrun | Both capped selected-two subtotals are1/2. More thinking has not established a reliable gain;1024 timing has an incidental desktop CPU confound. OldON2048 changes total allowance too. Matched OFF4096 remains pending; no trained ultra-effort scale |

@@ -1,0 +1,36 @@
+{
+  "schema": "bounded-official-publisher-discovery-v1",
+  "scope": "Dated public repository listing only; no weights, inference, runtime or quality test",
+  "qwen4": {
+    "fetched_utc": "2026-12-03T10:42:48.339701+00:00",
+    "url": "https://huggingface.co/api/models?author=Qwen&search=Qwen4&limit=20",
+    "raw_bytes": 2,
+    "raw_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model_ids": [],
+    "next_page_present": false,
+    "interpretation": "No matching official Qwen publisher repository in this listing. This is not proof against a future release or another publisher-linked identity.",
+    "publisher_announcement": "https://qwen.ai/blog?id=qwen4-max",
+    "announcement_disposition": "Hosted Max released; smaller open-source models described as forthcoming. No local artifact established."
+  },
+  "qwen38": {
+    "fetched_utc": "2026-12-03T10:42:48.803186+00:00",
+    "url": "https://huggingface.co/api/models?author=Qwen&search=Qwen3.8&limit=20",
+    "raw_bytes": 2807,
+    "raw_sha256": "6f8ce965f36a88a92ebb51024e4bf516689e780e0fb2d1f868f495cf5c878625",
+    "model_ids": [
+      "Qwen/Qwen3.8-27B",
+      "Qwen/Qwen3.8-Flash-Next",
+      "Qwen/Qwen3.8-2.4T-A95B",
+      "Qwen/Qwen3.8-27B-FP8",
+      "Qwen/Qwen3.8-Flash-Next-FP8",
+      "Qwen/Qwen3.8-2.4T-A95B-FP8"
+    ],
+    "next_page_present": false,
+    "interpretation": "Names and tags only. The qwen4_exp architecture tag on Flash-Next does not rename its trained model identity to an official downloadable Qwen4 release. FP8 is not a separately counted trained model."
+  },
+  "weights_downloaded": false,
+  "model_or_runtime_invoked": false,
+  "paid_api_invoked": false,
+  "additional_inference_observed_trained_models": 0,
+  "quality_score": null
+}

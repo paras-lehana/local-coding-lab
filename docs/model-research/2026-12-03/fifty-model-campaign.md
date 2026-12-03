@@ -2,6 +2,18 @@
 
 ## Finite next execution packet
 
+10:47UTC latest capacity observation: direct Windows memory telemetry shows
+0.893852GiB spare commit, below the unchanged1GiB runtime stop floor. The small
+read-only watch exits on its first sample without a model launch or retry.
+Immediately preceding named-engine inventory has no llama/Strata process and
+Ollama has0loaded models. [Observation](../../../reports/2026-12-03-capacity-observation.json).
+No background benchmark remains running. Independent source/reporting work is
+published; saved-output audit finds no genuinely new ready-to-grade answer in
+the inspected backlog. Do not launch heavier work merely to keep activity going.
+Native and real-editor lanes require an observed capacity improvement, followed
+by the same complete admission. No new approval is requested;18/50responses and
+0expanded-complete remain the actual state, with no retirement/promotion.
+
 Latest source/reporting continuation: the private384MiB process/job policy's
 v2passes15focused tests after fixing a stale final module-proof gap. Fresh
 initial admission rejects1.736881GiB availablecommit versus1.875required
@@ -269,7 +281,7 @@ not a reason to terminate unrelated useful research work.
 
 | Candidate | Keep visible and recheck |
 |---|---|
-| Qwen4 | Hosted Max announcement exists; official local checkpoint/quant unavailable in the dated review. Experimental graph code is not downloadable weights |
+| Qwen4 | Hosted Max verified; fresh3December10:42UTC official repository listing still empty. No local checkpoint/quant established. Community labels/experimental graph code are not publisher weights; [receipt](../../../reports/2026-12-03-qwen-release-discovery.json) |
 | Chariot10.7B/1.7B/745M | Launch verified; public tokenizer is not an LLM checkpoint. Require weights/license/runtime |
 | Sarvam105 original/1711 | Distinct lineages with large artifacts and conversion/routing conditions. No resident-fit claim from summed64GB RAM+10GB VRAM |
 | Inkling2Small594B | Smallest verified GGUF171.729GB; disk and memory disposition, no invented inference. Mini does not fulfill Small's row |

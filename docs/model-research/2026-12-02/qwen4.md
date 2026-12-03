@@ -2,6 +2,16 @@
 
 Verified 2 December 2026. This is a **research record, not an inference report**. No new load, latency, coding score, memory peak or editor result is claimed. Follow the [living campaign plan](../../tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md) for admission, fixtures, execution and retirement.
 
+**Latest refresh:3December10:42:48UTC.** Root rechecks the publisher announcement
+and saves bounded exact official-publisher metadata. The Qwen4 query again
+returns `[]` with no next page; the Qwen3.8 query returns six repositories,
+including27B, Flash-Next and2.4T-A95B plus their FP8 variants. See the
+[sanitized discovery receipt](../../../reports/2026-12-03-qwen-release-discovery.json).
+This is availability research only. Community Qwen4 names or a `qwen4_exp`
+architecture tag do not establish an official new trained release. No local
+Qwen4 checkpoint/quantization is verified, installed or tested by this refresh.
+[Qwen announcement](https://qwen.ai/blog?id=qwen4-max).
+
 ## Identity and availability
 
 Alibaba's 16 November announcement identifies Qwen4-Max as a hosted model with 2.4T total and 71B active parameters, native vision, and a one-million-token context limit. It says smaller open-weight releases are forthcoming. The official Qwen Hugging Face search returned no Qwen4 repositories during this review. This corrects the older “release unverified” label while preserving the distinction between an announced service and downloadable weights. [Publisher announcement](https://www.alibabagroup.com/en-US/document-2060139246777270272), [official repository query](https://huggingface.co/api/models?author=Qwen&search=Qwen4&limit=100).

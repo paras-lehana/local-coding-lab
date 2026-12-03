@@ -2,6 +2,39 @@
 
 > Last updated:2026-12-03. Latest dated receipts supersede older active queues.
 
+Resource/discovery follow-up validation:855publicfiles/0findings,1,241inline
+filelinks/0,595staged evidence-byte matches/0 and CR-aware staged whitespace/0.
+No public Python/PowerShell/runtime source changes since354testsPASS30.957s
+and fivePowerShell parsers/0; those checks are not repeated for prose/receipt
+updates. Main checkpointd9b9b28 is pushed. Final A–G resource-blocked record is
+persisted in prompts; task remains incomplete without an approval request.
+
+10:47UTC concrete resource block: root's direct GlobalMemoryStatusEx observation
+returns7.759239GiB free physical RAM but only0.893852GiB spare commit, below the
+existing1GiB runtime stop. The five-minute-maximum read-only watch ends on its
+first sample at its low-headroom condition; no five-minute recovery, native
+load or automatic retry is claimed. At10:46:28 the queried llama/Strata process
+names have no match and Ollama reports0loaded models. No benchmark is left
+running. Owner apps remain open; no hardware, pagefile, clock or gate changes.
+The sanitized observation separates current pressure from any model/restart
+cause; none established. Count18/50observed,0expanded-complete unchanged.
+
+The final independent saved-output audit is read: no verified new ready-to-grade
+coding/file final in the bounded inspected backlog. Flint/Gemma26/IQ3/Next80
+apparent gaps are already graded; other nulls remain incomplete or already have
+separate diagnostics. No needless WSL/grade rerun. Fresh primary discovery at
+10:42:48UTC records official Qwen4 listing[]/no pagination and six Qwen3.8
+repositories, including FP8variants. Publisher Max remains hosted with smaller
+open releases forthcoming. This refresh introduces no artifact/native/quality
+credit. Native/UI work cannot proceed until actual capacity improves and the
+same prospective source/resource/ownership/event conditions admit it.
+
+| Current owner requirement | Status | Actual disposition |
+|---|---|---|
+| Real normal coding in live VS Code | Not done in this continuation | Source/read/edit/freshness remains mandatory; insufficient current capacity, no API-to-UI substitution |
+| Reports/checklist before rotation | Partial | Current records, matrix and pending cells reconciled;0expanded checklists complete; no unfinished retirement |
+| At least50distinct models, no further approval questions | Partial |18observed checkpoints; no approval question, extra quants/admissions not counted |
+
 Coverage publication validation:354public offline testsPASS30.957s;853public
 files/0findings,1,236inline file targets/0, fivePowerShell parsers/0errors,
 593staged evidence byte comparisons/0 and CR-aware staged whitespace/0 pass.
