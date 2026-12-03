@@ -21,6 +21,8 @@ No weights, hosted comparison, new model response or quality score follows.
 
 | Related claim | Local evidence | Interpretation / next control |
 |---|---|---|
+| An identical request necessarily reuses hybrid KV, or slow repeats prove forgotten facts | [4B Q6 CPU16K](reports/2026-12-03-qwen35-4b-q6-cpu16-context.json): nine complete cases,8Krepeat deadline, six unrun. Seven JSON finals each7/7facts but0/6exact citations (`File: `prefix). All cached0; actual log explicitly forces hybrid/recurrent full reprocessing with checkpoints disabled | Retention, exact citation format and cache reuse are separate.8Kcold592.453s includes526.325s prefill. Test checkpoint0→2 separately: source predicts about100.5MiB recurrent payload for two snapshots, not another512MiB attention cache. No checkpoint experiment or physical KV-growth result yet |
+| Any partial GPU offload accelerates an otherwise identical request |4B Q6 GPU2/4K cold/repeat hi6.547/5.235s versus CPU4K3.406/3.438s; actual offload is one repeating block plus output,581.43MiB CUDA weights | One serial short pair, not a general GPU conclusion. Intermediate transfers and placement matter; collect coding and fuller GPU placement separately. A universal28-layer limit from another model is invalid |
 | A capped thinking block necessarily makes code worse, or a larger output cap is itself reasoning effort | Qwen9 nativeON cap512/4096 completes TTL34/34 in442.656s and merge4/8 in389.782s; cap1024/4096 returns34/34 and5/8 in560.750/543.016s. Unrestricted4096 TTL reaches1200.031s without final code; merge unrun | Both capped selected-two subtotals are1/2. More thinking has not established a reliable gain;1024 timing has an incidental desktop CPU confound. OldON2048 changes total allowance too. Matched OFF4096 remains pending; no trained ultra-effort scale |
 | Different hybrid geometry could improve long-context capacity | Independent [Granite4H-Tiny source review](docs/model-research/2026-12-03/granite4-h-tiny-plan.md): four attention blocks plus36Mamba2;16Kf16 attention128MiB plus one55.37MiB F32 recurrent row. No weights/native result | Conditional next architecture, not an intelligence/fit result. IBM specifies128K while the inspected NoPE converter writes1M. Verify actual template/tools/header, start f16, then matched q8/Q6/context/live-file controls; no native thinking-effort switch found |
 | A responsive high-precision small model is ready for autonomous coding |4B Q6 original-order full12 attempts all12: ten completed finals fail whole-task checks, CSV/pool length2048 remainnull. Multi-file JSON is malformed (0/1load check), strictTS23/26, inventory9/10. Barehi3.813s | Keep delivery, format and behavior separate. Neither Q6 nor a quick greeting guarantees syntactically valid JSON or correct code; full12 subtotal remainsnull. [Reviewed attempt](reports/2026-12-03-qwen35-4b-q6-cpu4-full12.json) |
@@ -60,12 +62,13 @@ reports are separately stopped greeting diagnostics with null quality scores.
 Q5 copy verification is complete, but no native Q5 result is claimed.
 The [native-on coding-pair report](reports/2026-12-03-qwen35-9b-q4-cpu16-on-ttlmerge.json)
 now records both incomplete finals and a metadata-only no-source grading receipt;
-no generated code was executed. Current canonical coverage is93candidate groups,
-309configurations,194sealed attempts,148metrics and32dimensions across222table
-columns, preserving186prior seals/301prior configuration-cell records/
-80historical reference rows/frozen CSV. These counts now include the first4B
-greeting/file/Indic and common4 rows plus9B512/1024capTTLmerge. The later full12,
-unrestricted and logical-sidecar receipts remain standalone, not ledger backfills.
+no generated code was executed. Current canonical coverage is96candidate groups,
+346configurations,224sealed attempts,153metrics and32dimensions across227table
+columns, preserving213prior seals/329prior configuration-cell records/
+80historical reference rows/frozen CSV. These counts include4B greeting/file/
+Indic/common4/full12,9B thinking controls, logical sidecar and the stopped4B
+CPU16K context rows. GPU2's newly graded coding remains separately reported,
+not an assumed ledger backfill.
 Earlier checkpoints remain historical. Candidate
 groups are not trained model identities:18are inference-observed and0expanded
 model checklists are complete.

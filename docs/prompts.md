@@ -58,6 +58,7 @@ not a final closeout or an owner approval checkpoint.
 
 | # | Date | Time (IST) | Topic | Type | Status | Link |
 |---|---|---|---|---|---|---|
+|29|2026-12-03|23:04|Safe memory cleanup and complete autonomous campaign|Research / Experiment|Active goal; targeted cleanup improves capacity, native renewal underway|[Entry](#2026-12-03-safe-cleanup-active-goal)|
 |28|2026-12-03|Ongoing|Continuous execution, live VS Code and fifty distinct models|Research / Implementation / Experiment|Partial; live collection blocked by spare Windows commit below stop floor; no approval question|[Entry](#2026-12-03-continuous-live-ide-campaign)|
 |27|2026-12-03|07:25|Plan ready; Qwen9 file/Indic and guarded continuation|Research / Implementation / Experiment|Partial campaign|[Entry](#2026-12-03--plan-ready-qwen9-execution-checkpoint)|
 |26|2026-12-02|Evening|Expanded campaign, articles and storage rotation|Research / Implementation / Experiment|Active|[Entry](#2026-12-02-expanded-campaign)|
@@ -4025,3 +4026,89 @@ Suggested next steps
 - Complete each model's required experimental checklist before claiming full coverage.
 - Select models using verified coding and instruction accuracy, with speed and advertised context reported separately.
 ```
+
+## 2026-12-03 safe cleanup active goal
+
+Original owner objective:
+> see to test you can clear safely the RAM, what ever application can be safely removed, but in any case, we still need to test all combinations. Anyways try things before getting to next model and PLEASE get to the next model without waiting for me. I want you to keep running until plan is complete following all checklist for all models
+
+Pre-flight: active goal retains the full campaign, all required combinations
+and model checklists, not a smaller count or metadata-only substitute. Installs
+remain under physical E:/llm. Current user consent permits individually reviewed
+safe application closure; drafts/editors, unknown active tasks and hardware/
+pagefile settings are preserved. No new approval question is required.
+
+17:36UTC actual cleanup: only verified hidden/background Phone Link is closed;
+its original process exits. Initial RAM8.620GiB/commit4.520GiB; later
+8.986GiB/6.546GiB. Process-private1.056GiB is distinct from the global increase.
+At that first review emulator/editors remain untouched. Fresh conditions can progress the already
+tested4BQ6model's pending16K context/real editor and useful controls.
+
+17:39:54UTC full-old-gap event/source review passes:15current engine sources
+verified and exact old-baseline hardware checker succeeds. New current-goal
+consent receipt77bfac4c... preserves the old full interval and exact profiles;
+old authorization is expired/historical, not silently reused. Narrow separate
+renewal requires root source review/tests and actual fresh admission before any
+native launch. Existing resource/event/ownership stops and profiles stay exact.
+Goal remains active;18observed identities/0expanded-complete still unchanged.
+
+17:43UTC root subsequently closes only the separately reviewed test emulator
+using normal WM_CLOSE; its exact original process exits without force kill.
+Google sign-in activity and no established ADB client were observed; an invalid
+instrumentation subcommand is not counted as a passing instrumentation check.
+Editors/browser/drafts remain intact. Fresh global capacity11.718GiB physical/
+11.596GiB spare commit is not entirely attributed to app closure. A separate
+consent revision c10a5fa4... retains the original full-gap event/source review
+and binds both cleanup receipts.
+
+17:50UTC renewed CPU16K authorization actually passes memory/full-artifact and
+header verification, then rejects before load because the strict runtime
+inventory forgot the preserved stock llama DLL backup. Its already recorded
+stock hash permits a narrowly verified inventory correction, not a runtime
+replacement or broad exception. The original failed receipt is preserved.
+Root's whole freshness-source review and13mocked controls pass0.086s; these
+are harness checks, not native/model results. Native context collection follows
+the corrected review/admission; no approval question or inflated model count.
+
+17:54UTC v2 exact source delta and all17mocked controls pass0.118s. Refreshed
+root-i-b authorization passes full artifact/runtime and initial/final admission;
+the original context controller starts the actual4BQ6CPU16K engine on8081.
+Barehi completes3.094s/first-final0.719s; the context ladder is in progress,
+with no quality/UI/completeness credit before its actual stop and review.
+
+18:28–18:40UTC actual continuation: CPU16K stops normally after nine complete
+cases,8Krepeat600s deadline and six unrun. Root reads every complete final;
+seven JSON/schema passes each7/7facts but0/6exact citations (`File: `prefix),
+both tested edits/UNKNOWN pass.8Kcold592.453s includes526.325s prefill; cached0
+throughout.13offline exporter controls pass0.089s after stop; exact sealed
+report71d5b3f1... preserves null/unrun outcomes. StaticCPUattentionKV512MiB
+plus recurrent50.25MiB; physical occupied growth remainsnull. The native log
+and source identify disabled hybrid checkpoints/full-prefix reprocessing;
+checkpoint2 is a separately planned, untested reuse control.
+
+GPU2/4K fresh authorization and greeting now genuinely pass with normal stop:
+load10.891s,hi6.547/5.235s, CUDAweights581.43MiB (one block plus output),
+CPUmapped3268.04MiB/CPUattentionKV128MiB/RS50.25MiB. Selected TTL/merge is
+collecting separately with unchanged gates. Do not use the partial CPU context
+packet as a complete IDE qualifier: measure useful fullerGPU/16K first, bind
+truthful identity, then perform actual file/edit/freshness in owned VS Code.
+Public report/matrix/checklist updates and model rotation continue autonomously.
+No additional trained checkpoint, completed checklist or promoted endpoint yet.
+
+18:45–19:02UTC continuation: root reviews whole delivered GPU2 sources and
+actual isolated outcomes: TTL14/34,merge4/8,0/2whole tasks, both namespace probes
+pass. Separate numeric report2969dab3... retains64cap greetings and distinct
+memory windows after7metadata tests pass0.038s. Context ledger now346configs/
+224seals, preserving213prior seals/329prior dictionaries/96candidate headers/
+80refs/frozenCSV. First14tests reveal four test-only cell-pointer lookup errors;
+corrected15tests pass11.319s; dry reconstruction and application pass.
+
+Finite fullGPU33/4KCPUKV→16KCPUKV→16KGPUf16KV source/profiles are adopted;
+12graph/.172s, final17authorization/.182s and public356tests/31.770s pass.
+Old profiles/metadata/source/evidence remain exact. Actual fullGPU33/4K admission
+rejects before load/hashing at3.930603GiB sparecommit versus7required despite
+6095MiB freeVRAM. No false GPUOOM/quality result. No engine/loaded Ollama model
+remains; active editor/browser memory is preserved. Refreshed own4B CPU4KON
+bindings pass22focused tests0.073s, retain3.25GiB admission and request-only
+cap512versusuncapped arms. Fresh24-source authorization is in progress;
+nativeON outputs and actual VS Code coding remain pending. No permission question.

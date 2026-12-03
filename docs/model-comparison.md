@@ -1,5 +1,20 @@
 # Current model comparison
 
+**Latest stopped context continuation:** [Qwen3.5-4B Q6 CPU16K](../reports/2026-12-03-qwen35-4b-q6-cpu16-context.json)
+completes nine cases;8Krepeat reaches600s and six later variants remain unrun.
+Seven JSON answers each return7/7typed facts but0/6exact citations due to
+literal`File: `prefixes. Both1K/4K edits and omitted-history UNKNOWN pass.
+8Kcold takes592.453s (526.325s prefill); every cached-token counter is0.
+Static CPUattentionKV512MiB plus recurrent50.25MiB do not measure physical
+occupied growth. Native explicitly reprocesses hybrid prefixes with checkpoints
+disabled. Separate GPU2/4K cold/repeat greetings6.547/5.235s complete normally,
+but are slower than CPU4K;581.43MiB CUDAweights are one block plus output.
+Selected GPU2 coding completes205.218s TTL and70.891s merge; isolated checks
+return14/34and4/8,0/2whole-task passes. Both namespace probes pass; source-only
+format separately fails on the fenced Python answer. Fuller placement, checkpoint reuse and
+actual VS Code source/edit/freshness are pending. No16K retention/IDE promotion;
+the partial CPU ladder does not meet the existing complete IDE qualifier.
+
 **New candidate admission only:** Qwen3-0.6BQ8,1.7BQ6 and4B-Instruct2507Q6
 are downloaded/full-hash-verified and separately source-qualified, but all
 reject before native load on Windows commit. Observed2.135/2.403/2.195GiB

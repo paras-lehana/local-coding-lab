@@ -1,0 +1,28 @@
+{
+  "model": "qwen35-4b-q6",
+  "alias": "qwen35-4b-q6-gpu33-gpukv16k-lab",
+  "locally_tested": false,
+  "validation_status": "prepared-source-only-next-control-not-qualified",
+  "evidence": "Prepared GPU33/16K GPU-f16-KV control, not a run. Only no-kv-offload to explicit kv-offload changes from GPU33/16K CPU-KV. On all32CUDA blocks the same offload_kqv flag selects CUDA for both512MiB attention KV and50.25MiB f32 recurrent state; this is cache/state placement, not quantization. no-op-offload stays fixed: pinned scheduler still chooses supported CUDA weight operations; that flag disables separate opportunistic CPU-hosted-weight offload. Model GPU span3352.154MiB includes tied output; CPU input497.314MiB remains. Provisional5504MiB VRAM rounds model3352.154+KV512+state50.25+1024 uncertainty+400 stopfloor. RAM8.5GiB/WS4.5/reserve3.5 unchanged; commit8.25GiB adds0.549GiB complete moved-cache/state capacity charged only as host-accounting uncertainty plus rounding to prior7.5, with no assumed host saving. Root must inspect actual CUDA/CPU cache and scheduler rows; no measured success,16K retention,effort or quality claim.",
+  "load_min_ram_free_gib": 8.5,
+  "load_min_commit_available_gib": 8.25,
+  "load_min_vram_free_mib": 5504,
+  "stop_min_ram_free_gib": 2.5,
+  "stop_min_commit_available_gib": 1,
+  "stop_min_vram_free_mib": 400,
+  "stop_gpu_c": 84,
+  "working_set_limit_gib": 4.5,
+  "working_set_reserve_gib": 3.5,
+  "runtime_variant": {"id": "b11838-noprefetch-v1", "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"},
+  "template_kwargs": {"enable_thinking": false},
+  "template_probe": {"contains": ["<|im_start|>assistant\n<think>\n\n</think>"], "excludes": []},
+  "args": [
+    "--gpu-layers", "33", "--ctx-size", "16384",
+    "--threads", "4", "--threads-batch", "4", "--cpu-mask", "0x5554", "--cpu-strict", "1", "--cpu-mask-batch", "0x5554", "--cpu-strict-batch", "1",
+    "--batch-size", "32", "--ubatch-size", "32", "--flash-attn", "on", "--cache-type-k", "f16", "--cache-type-v", "f16",
+    "--kv-offload", "--no-op-offload", "--no-host", "--load-mode", "mmap", "--no-repack", "--no-warmup",
+    "--jinja", "--reasoning", "off", "--reasoning-format", "deepseek", "--predict", "1024", "--temp", "0", "--top-p", "1", "--top-k", "0", "--min-p", "0", "--repeat-penalty", "1",
+    "--cache-ram", "0", "--ctx-checkpoints", "0", "--fit", "off", "--timeout", "1200", "--metrics", "--no-context-shift", "--offline", "--no-ui", "--verbosity", "4"
+  ],
+  "qwen35_4b_control": "gpu33-16k-gpukv-off"
+}

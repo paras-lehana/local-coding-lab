@@ -1,0 +1,28 @@
+{
+  "model": "qwen35-4b-q6",
+  "alias": "qwen35-4b-q6-gpu33-cpukv4k-lab",
+  "locally_tested": false,
+  "validation_status": "prepared-source-only-next-control-not-qualified",
+  "evidence": "Prepared GPU33/4K CPU-KV control, not a run. Only gpu-layers2 to33 changes from measured GPU2/4K; all32blocks plus output move in source, CPU input embedding remains521472000B, tied GPU output duplicate included in3514988544B GPU tensor spans. CPU f16 attention128MiB/recurrent50.25MiB remain; no-op-offload remains fixed. GPU2 greeting sampled private peak1.735046GiB and launch-range global commit draw2.275562GiB are distinct counters; global drift is not all model-attributable. Provisional7GiB commit budgets2.276 measured global draw+2.706GiB additional GPU spans charged as uncertainty+0.5 driver/workspace+1 stopfloor+0.5 desktop. VRAM4864MiB rounds3352.154MiB model+1024 uncertainty+400 stopfloor; RAM8GiB retainsWS4.5/reserve3.5. These are conservative qualification budgets, not Windows-accounting facts or fit guarantees. Verify actual buffers and counters; no source-derived subtraction from CPU commit.",
+  "load_min_ram_free_gib": 8,
+  "load_min_commit_available_gib": 7,
+  "load_min_vram_free_mib": 4864,
+  "stop_min_ram_free_gib": 2.5,
+  "stop_min_commit_available_gib": 1,
+  "stop_min_vram_free_mib": 400,
+  "stop_gpu_c": 84,
+  "working_set_limit_gib": 4.5,
+  "working_set_reserve_gib": 3.5,
+  "runtime_variant": {"id": "b11838-noprefetch-v1", "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"},
+  "template_kwargs": {"enable_thinking": false},
+  "template_probe": {"contains": ["<|im_start|>assistant\n<think>\n\n</think>"], "excludes": []},
+  "args": [
+    "--gpu-layers", "33", "--ctx-size", "4096",
+    "--threads", "4", "--threads-batch", "4", "--cpu-mask", "0x5554", "--cpu-strict", "1", "--cpu-mask-batch", "0x5554", "--cpu-strict-batch", "1",
+    "--batch-size", "32", "--ubatch-size", "32", "--flash-attn", "on", "--cache-type-k", "f16", "--cache-type-v", "f16",
+    "--no-kv-offload", "--no-op-offload", "--no-host", "--load-mode", "mmap", "--no-repack", "--no-warmup",
+    "--jinja", "--reasoning", "off", "--reasoning-format", "deepseek", "--predict", "1024", "--temp", "0", "--top-p", "1", "--top-k", "0", "--min-p", "0", "--repeat-penalty", "1",
+    "--cache-ram", "0", "--ctx-checkpoints", "0", "--fit", "off", "--timeout", "1200", "--metrics", "--no-context-shift", "--offline", "--no-ui", "--verbosity", "4"
+  ],
+  "qwen35_4b_control": "gpu33-4k-cpukv-off"
+}

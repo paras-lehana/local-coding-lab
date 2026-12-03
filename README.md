@@ -5,10 +5,20 @@ answers CPU4K hi in3.406/3.438s. Its actual-file task reads6/6sources but return
 7/9facts and6/8grounded fact/citation pairs; Indic4/6strict,JSON6/8, isolated
 codefix7/9. This is18observed trained identities, with0expanded checklists
 complete. Its common screen grades intervals72/105, TTL5/34 and merge4/8;
-pool is output-limited and unscored. Larger-context/GPU/full12/editor coverage remains open. Older counts
-and prepared-only wording below describe prior checkpoints. The stopped-engine
-ledger import now records301configurations/186sealed attempts/143metrics across
-217columns, preserving all182prior seals and297prior configuration dictionaries.
+pool is output-limited and unscored. The subsequent original-order full12 run
+has ten complete whole-task failures and two output-limited, unscored answers.
+The [CPU16K context attempt](reports/2026-12-03-qwen35-4b-q6-cpu16-context.json)
+now stops with nine complete cases, an8K-repeat deadline and six unrun cases.
+Seven JSON-bearing answers each preserve7/7typed facts but fail all six exact
+citation mappings because they prefix paths with `File: `. Both tested edits
+and omitted-history honesty pass.8Kcold takes592.453s; all cache counters are0.
+The separately stopped GPU2/4K greeting takes6.547/5.235s, slower than CPU4K;
+its selected coding comparison now fails both whole tasks (TTL14/34checks,
+merge4/8). Fuller GPU placement and real
+VS Code coding remain pending. Older counts and prepared-only
+wording below describe prior checkpoints. The latest published coverage ledger
+records96groups/346configurations/224sealed attempts/153metrics across227columns,
+preserving all213prior seals and329prior configuration dictionaries.
 
 **3 December 2026: expanded campaign in progress.** Start with the
 [living plan and checklist](docs/tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md),

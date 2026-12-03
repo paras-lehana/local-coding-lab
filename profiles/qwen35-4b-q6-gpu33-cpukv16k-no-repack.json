@@ -1,0 +1,28 @@
+{
+  "model": "qwen35-4b-q6",
+  "alias": "qwen35-4b-q6-gpu33-cpukv16k-lab",
+  "locally_tested": false,
+  "validation_status": "prepared-source-only-next-control-not-qualified",
+  "evidence": "Prepared GPU33/16K CPU-KV control, not a run. Only ctx-size4096 to16384 changes from the proposed GPU33/4K CPU-KV arm. Source GPU tensor span3514988544B and CPU input embedding521472000B stay fixed; f16 CPU attention capacity128 to512MiB, recurrent50.25MiB unchanged. CPU KV/offload/op-offload and checkpoints0 stay fixed. Provisional RAM8.5GiB retainsWS4.5/reserve3.5 plus0.5 headroom; commit7.5GiB adds0.375GiB source KV and0.125 workspace allowance to GPU33/4K7GiB. VRAM4992MiB adds128MiB context-workspace uncertainty to4864MiB, not a measured allocation. Gates are short-qualification budgets, not guarantees; no CPU commit saving is inferred from GPU weights. Real4K/8K/12K input ladder and actual16K-configured editor workflow are required before any long-context usefulness claim.",
+  "load_min_ram_free_gib": 8.5,
+  "load_min_commit_available_gib": 7.5,
+  "load_min_vram_free_mib": 4992,
+  "stop_min_ram_free_gib": 2.5,
+  "stop_min_commit_available_gib": 1,
+  "stop_min_vram_free_mib": 400,
+  "stop_gpu_c": 84,
+  "working_set_limit_gib": 4.5,
+  "working_set_reserve_gib": 3.5,
+  "runtime_variant": {"id": "b11838-noprefetch-v1", "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"},
+  "template_kwargs": {"enable_thinking": false},
+  "template_probe": {"contains": ["<|im_start|>assistant\n<think>\n\n</think>"], "excludes": []},
+  "args": [
+    "--gpu-layers", "33", "--ctx-size", "16384",
+    "--threads", "4", "--threads-batch", "4", "--cpu-mask", "0x5554", "--cpu-strict", "1", "--cpu-mask-batch", "0x5554", "--cpu-strict-batch", "1",
+    "--batch-size", "32", "--ubatch-size", "32", "--flash-attn", "on", "--cache-type-k", "f16", "--cache-type-v", "f16",
+    "--no-kv-offload", "--no-op-offload", "--no-host", "--load-mode", "mmap", "--no-repack", "--no-warmup",
+    "--jinja", "--reasoning", "off", "--reasoning-format", "deepseek", "--predict", "1024", "--temp", "0", "--top-p", "1", "--top-k", "0", "--min-p", "0", "--repeat-penalty", "1",
+    "--cache-ram", "0", "--ctx-checkpoints", "0", "--fit", "off", "--timeout", "1200", "--metrics", "--no-context-shift", "--offline", "--no-ui", "--verbosity", "4"
+  ],
+  "qwen35_4b_control": "gpu33-16k-cpukv-off"
+}

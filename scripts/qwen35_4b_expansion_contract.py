@@ -1,6 +1,6 @@
-"""Two reviewed-source proposals layered over the immutable4B Q6 V1 graph.
+"""Finite4B Q6 placement extension over the immutable V1 graph.
 
-Prepared only: CPU0/16K and GPU2/4K, both f16 CPU KV and thinking=false.
+Retain CPU0/16K and GPU2/4K; propose GPU33 CPU4K/CPU16K/GPU16K KV.
 No engine, full-weight hash, benchmark or generated-code execution lives here.
 Root must review/adopt this module, profiles and collector patches before use.
 """
@@ -14,7 +14,7 @@ from typing import Any, Dict, Mapping
 from scripts import qwen35_4b_graph_contract as base
 
 
-CONTRACT_VERSION = 2
+CONTRACT_VERSION = 3
 CONTROL_KEY = "qwen35_4b_control"
 BASE_SOURCE_SHA256 = (
     "6836ce19292848ab99db8f2816ec7f3f23b8f5a944c6678f06f419c858ec9a01"
@@ -77,6 +77,27 @@ CONTROLS = {
         "load_min_commit_available_gib": 4.5,
         "load_min_vram_free_mib": 2048,
     },
+    "gpu33-4k-cpukv-off": {
+        "context": 4096, "gpu_layers": 33, "kv_offload": False,
+        "alias": "qwen35-4b-q6-gpu33-cpukv4k-lab",
+        "load_min_ram_free_gib": 8,
+        "load_min_commit_available_gib": 7,
+        "load_min_vram_free_mib": 4864,
+    },
+    "gpu33-16k-cpukv-off": {
+        "context": 16384, "gpu_layers": 33, "kv_offload": False,
+        "alias": "qwen35-4b-q6-gpu33-cpukv16k-lab",
+        "load_min_ram_free_gib": 8.5,
+        "load_min_commit_available_gib": 7.5,
+        "load_min_vram_free_mib": 4992,
+    },
+    "gpu33-16k-gpukv-off": {
+        "context": 16384, "gpu_layers": 33, "kv_offload": True,
+        "alias": "qwen35-4b-q6-gpu33-gpukv16k-lab",
+        "load_min_ram_free_gib": 8.5,
+        "load_min_commit_available_gib": 8.25,
+        "load_min_vram_free_mib": 5504,
+    },
 }
 
 
@@ -108,7 +129,7 @@ def _verify_base_source() -> None:
 
 
 def expected_args(control_id: str) -> list[str]:
-    """Permit exactly one changed inference factor from the V1 argument list."""
+    """Permit only the finite reviewed layer/context/cache-placement recipe."""
     if not isinstance(control_id, str) or control_id not in CONTROLS:
         raise ValueError("Unknown exact Qwen4 expansion control")
     rule = CONTROLS[control_id]
@@ -118,11 +139,13 @@ def expected_args(control_id: str) -> list[str]:
         ("--gpu-layers", rule["gpu_layers"]),
     ):
         flags[flags.index(flag) + 1] = str(value)
+    if rule.get("kv_offload", False):
+        flags[flags.index("--no-kv-offload")] = "--kv-offload"
     return flags
 
 
 def profile_context(profile: dict) -> int:
-    """Accept only the two exact control shapes/gates, without widening V1."""
+    """Accept only five exact control shapes/gates, without widening V1."""
     _verify_base_source()
     if not isinstance(profile, dict) or set(profile) != PROFILE_FIELDS:
         raise ValueError("Qwen4 expansion profile fields differ")
@@ -171,8 +194,12 @@ def validate_environment(environ: Mapping[str, str]) -> Dict[str, Any]:
 def _extend_result(result: dict, profile: dict) -> dict:
     """Separate source placement predictions from native allocation evidence."""
     rule = CONTROLS[profile[CONTROL_KEY]]
+    gpu_layers = rule["gpu_layers"]
+    gpu_model = (3514988544 if gpu_layers == 33 else
+                 609671168 if gpu_layers == 2 else 0)
     result.update({
-        "contract_version": CONTRACT_VERSION,
+        # Historical two-control metadata remains unchanged in future calls.
+        "contract_version": 2 if gpu_layers in (0, 2) else CONTRACT_VERSION,
         "base_contract_version": base.CONTRACT_VERSION,
         "base_contract_source_sha256": BASE_SOURCE_SHA256,
         "control_id": profile[CONTROL_KEY],
@@ -182,17 +209,43 @@ def _extend_result(result: dict, profile: dict) -> dict:
             rule["context"] * 8 * 4 * 256 * 2 * 2,
         "source_expected_recurrent_capacity_bytes": 52690944,
         "source_expected_gpu_stored_tensor_span_bytes":
-            609671168 if rule["gpu_layers"] == 2 else 0,
+            gpu_model,
         "source_tied_gpu_embedding_duplicate_bytes":
-            521472000 if rule["gpu_layers"] == 2 else 0,
+            521472000 if gpu_layers > 0 else 0,
         "source_expected_cpu_stored_tensor_span_bytes":
-            3426789376 if rule["gpu_layers"] == 2 else 3514988544,
+            521472000 if gpu_layers == 33 else
+            3426789376 if gpu_layers == 2 else 3514988544,
         "placement_predictions_are_native_measurements": False,
         "limitations": "Exact source/header contract only. Guarded full "
             "artifact/runtime verification, actual buffer placement, memory "
             "qualification, quality and editor checks remain separate. "
             "GPU2 plus16K, thinking, other quants/KV and extra flags denied.",
     })
+    if gpu_layers == 33:
+        attention_bytes = rule["context"] * 8 * 4 * 256 * 2 * 2
+        offload = rule["kv_offload"]
+        result.update({
+            "source_expected_attention_kv_backend": "CUDA0" if offload else "CPU",
+            "source_expected_recurrent_backend": "CUDA0" if offload else "CPU",
+            "source_expected_cpu_attention_kv_capacity_bytes":
+                0 if offload else attention_bytes,
+            "source_expected_gpu_attention_kv_capacity_bytes":
+                attention_bytes if offload else 0,
+            "source_expected_cpu_recurrent_capacity_bytes":
+                0 if offload else 52690944,
+            "source_expected_gpu_recurrent_capacity_bytes":
+                52690944 if offload else 0,
+            "requested_op_offload": False,
+            "requested_context_checkpoints": 0,
+            "limitations": "Exact source/header contract only. GPU33 includes "
+                "all32 repeating blocks plus output; CPU input embedding stays "
+                "mapped and tied GPU output copy is included. KV offload moves "
+                "both attention and recurrent state when all layers are CUDA. "
+                "Backend allocation, scheduler path, Windows accounting, "
+                "fresh admission, quality and editor use remain unmeasured. "
+                "Operation offload, checkpoints, thinking, other quants/KV "
+                "and extra flags are denied.",
+        })
     return result
 
 

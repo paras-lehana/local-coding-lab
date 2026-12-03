@@ -2,6 +2,52 @@
 
 ## Finite next execution packet
 
+19:02UTC: GPU2 selected code has actual isolated14/34TTL,4/8merge,0/2whole
+passes; report2969dab3... preserves64cap greetings and separate memory windows.
+Context ledger is now346configs/224seals with all213oldseals/329oldconfigs exact.
+The finite fullGPU33/4KCPUKV→16KCPUKV→16KGPUf16KV controls are adopted, but first
+actual4K admission rejects before load/hashing at3.930603GiB sparecommit below
+7GiB, despite6095MiB freeVRAM. Do not call a source proposal a GPU result or
+reduce a gate automatically. Actual normal4B IDE remains pending; GPU33 binding
+is prepared only. Continue fitting nativeON CPU4K cap512/uncapped at2048total
+output, then useful remaining precision/cache/IDE lanes and distinct models.
+NativeON source22tests pass0.073s; fresh authorization is evaluating. No blind
+closed-app assumption: existing editors/browser remain, no old engine loaded.
+
+18:40UTC continuation: CPU16K is now stopped and reviewed, not still running.
+Nine complete cases include7/7typed facts in each of seven JSON finals but
+0/6exact citations because of literal`File: `prefixes; edits and omission honesty
+pass at1K/4K.8Kcold592.453s includes526.325s prefill.8Krepeat deadlines600s;
+six variants remain unrun. Cached0 throughout; native explicitly reprocesses
+the hybrid prefix with checkpoints disabled. Physical KV growth staysnull.
+The partial CPU packet does not qualify the unchanged real-IDE owner.
+Separate GPU2/4K greetings now pass actual admission/load/normal stop, but
+6.547/5.235s is slower than CPU4K. Native offloads one repeating block plus
+output581.43MiB, not two repeating blocks. Selected TTL/merge collection now
+runs under the same exact GPU2 control. Before choosing the live IDE setting,
+measure useful fuller placement, then16K and GPUKV as separate factors; obtain
+a complete chosen small-input qualifier rather than relabel the partial CPU
+ladder. Checkpoint2 is a distinct future reuse hypothesis. Then finish actual
+VS Code file/edit/freshness and useful nativeON/precision/capability controls,
+report/check checklist, and advance to distinct1.7BQ6/4BInstruct/Granite targets.
+No new identity or expanded completion:18/0. All older dated notes stay history.
+
+17:54UTC active-goal continuation: current owner consent permits individually
+reviewed safe cleanup. Root closes exact background Phone Link and then normally
+closes the reviewed test Android emulator, preserving editors/browser/drafts.
+Recovered current capacity admits the unchanged4BQ6CPU16K condition. A narrow
+authorizer inventory defect is corrected in a separate immutable source version:
+the preserved stock llama DLL is now obligatorily checked against its existing
+manifest hash. The old rejection is retained;17mocked controls pass0.118s.
+Full artifact/runtime/header/source/event checks and final admission pass at
+12.220GiB RAM/11.713GiB spare commit/7067MiB freeVRAM. Actual context collection
+is running: barehi3.094s; all four1K variants collected,4K underway. No completed
+ladder, accuracy, live editor or new trained identity is claimed yet.
+Continue the real editor source/edit/freshness chain after normal stop/review,
+then the planned thinking/GPU/KV controls. The10:47 capacity block below is
+historical and no longer the current admission result. Goal stays active;
+18observed/0expanded-complete and32remaining trained targets are unchanged.
+
 10:47UTC latest capacity observation: direct Windows memory telemetry shows
 0.893852GiB spare commit, below the unchanged1GiB runtime stop floor. The small
 read-only watch exits on its first sample without a model launch or retry.

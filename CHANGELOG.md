@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.13.3 - 2026-12-04 (campaign in progress)
+
+- Preserve the stopped4B Q6 CPU16K context ladder: nine complete cases, one
+  repeat deadline and six unrun. Facts, exact citation format and cache reuse
+  remain independent; no complete long-context or live editor qualification.
+- Extend the finite4B graph contract with fullGPU33/4K CPUKV,16K CPUKV and
+  16K GPUf16KV profiles. Layer, context and cache placement change in separate
+  arms; old two-control metadata/profiles and all resource stops remain exact.
+  These are experimental admission proposals, not native fit or quality claims.
+- Append context evidence to346configuration rows and224sealed attempts,
+  preserving all213prior seals,329prior configurations and80historical refs.
+  Actual model count remains18, with no expanded checklist complete.
+
 ## 0.13.2 - 2026-12-03 (campaign in progress)
 
 - Independently verify physical-E Qwen3.5-4B Q6 weights and collect CPU4K

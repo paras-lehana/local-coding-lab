@@ -1,6 +1,121 @@
 # Task log — Local Coding Lab
 
-> Last updated:2026-12-03. Latest dated receipts supersede older active queues.
+> Last updated:2026-12-04IST. Times below are explicitly UTC. Latest receipts supersede older active queues.
+
+18:45–19:02UTC actual GPU2 follow-up: both selected answers complete and root
+reads whole TTL fence0/JS final before existing WSL grading. Both namespace
+probes pass; TTL14/34/merge4/8,0/2whole-task passes. Whole times205.218/70.891s.
+TTL replacement evicts live values; merge null/clone/nested unsafe-key failures
+remain. Numeric-only public report2969dab3... is exported after7metadata tests
+pass0.038s and exact44-input root review; greetings retain their real64cap.
+Native memory windows, format failures and selected behavior stay separate.
+
+Context ledger adoption completes:346configs/224seals/96groups/153metrics/
+32dimensions/227columns. Original213seals,329complete configuration dictionaries,
+96candidate headers and80refs/frozenCSV remain exact. First14test run has four
+test-only KeyErrors from reading values directly out of selected-cell pointers;
+source/data unchanged. Corrected15tests pass11.319s, dry reconstruction and
+explicit application pass. Index86cf167c... /assembledc745213f... .
+
+Root adopts the finite three-arm GPU33 expansion with original source/profiles
+preserved privately and original two-control outputs unchanged.12prepared
+graph tests pass0.172s; final17authorization tests pass0.182s after exact
+profile/marker pairing is added; public356tests pass31.770s. Public audit886/0,
+file links1261/0, five tracked PowerShell sources parse without errors.
+The actual first GPU33/4K CPUKV authorization rejects before model/header/runtime
+work at9.476696GiB RAM/3.930603GiB commit/6095MiB freeVRAM, below unchanged
+7GiB commit gate. All evidence is kept;16K arms and actual4B IDE remain unrun.
+Current inventory contains no native engines/Ollama model; Windows editor/
+browser memory dominates the inspected processes. No forced closures occur.
+
+The source-only nativeONv3 binds the one adopted public module change without
+changing own4B CPU4K placement,3.25GiB commit gate or2048total/512per-block versus
+uncapped question budgets. Root reads sources/tests;22focused controls pass
+0.073s. A fresh24-source root consent/review preserves both event ranges and
+all original artifact/runtime checks. Authorization is now being evaluated;
+this is not yet a nativeON answer. Goal remains active,18observed/0complete.
+
+18:28–18:40UTC stopped-run continuation: unchanged CPU16K context owner exits
+normally, launcher0/no new monitored event, after nine complete cases,8Krepeat
+600s deadline and six unrun variants. Root reads all nine complete finals;
+seven JSON/schema passes each7/7typed facts but0/6exact citation mappings because
+of literal`File: `prefixes. Both1K/4K edits and omitted-history UNKNOWN pass.
+8Kcold8208input/173output takes592.453s, including526.325sprefill. Cached0 in
+every completed request; actual native says checkpoints disabled and forces
+hybrid/recurrent prefix reprocessing. Physical KV growth remainsnull. Exporter
+13offline controls pass0.089s after stop; exact public report71d5b3f1... records
+all16requested variants, without inventing grades/attempts for unrun cells.
+477samples: WSmax4.210732GiB/private1.356594; minRAM6.669331/commit6.761139/
+freeVRAM5816MiB/max49.34C. CPUattentionKV512MiB and recurrent50.25MiB are
+separate static capacities. Source-only checkpoint2 proposal remains untested.
+
+Fresh GPU2 authorization succeeds at12.514GiB RAM/7.921GiB sparecommit/6308MiB
+freeVRAM. Its existing greeting-only owner stops normally: load10.891s,
+cold6.547s/repeat5.235s; CUDAweights581.43MiB, CPUmapped3268.04MiB, CPUKV128MiB,
+RS50.25MiB, CUDAcompute18.63MiB. Only one repeating block plus output offloads.
+Root starts separate selected TTL/merge coding with the same exact profile,
+2048output/T0/seed73/1200s; no quality score yet. Source-only finite fullerGPU
+and truthful16KUI bindings are being prepared. The partial CPU ladder does not
+pass existing IDE qualification; GPU placement comes before choosing the live
+coding workflow. All existing floors/ownership/event/fullhash gates remain.
+Goal active,18observed/0expanded-complete; no approval question or model deletion.
+
+17:34–17:40UTC new active goal: owner explicitly permits safely closing reviewed
+applications to free capacity and requires autonomous completion of the full
+plan/checklists/combinations. This supersedes the earlier no-owner-app-close
+constraint only for individually reviewed safe cleanup; no broad process kill,
+uninstall, editor/draft loss or hardware/pagefile changes. Goal remains active.
+Initial fresh observation:8.620GiB RAM/4.520GiB spare commit. Root identifies
+hidden background PhoneExperienceHost, verifies exact executable/background
+command, PID+creation identity and no window, then closes only that instance.
+The process exits; no Phone Link process remains at the subsequent check.
+Private1.056GiB was attributed to that process. Fresh global snapshot shows
+8.986GiB RAM/6.546GiB spare commit; the entire global delta is not attributed to
+the closure. Android emulator and editors are preserved because their use is
+uncertain at that first inspection. Root subsequently reviews the exact
+ShubhMuhratTest emulator: Google sign-in activity, no established ADB client,
+specific PID/creation identity and a disposable test AVD command. Its own window
+receives normal WM_CLOSE and exits without a force kill, uninstall or data
+deletion. The subsequent17:43UTC snapshot is11.718GiB availableRAM/11.596GiB
+spare commit. Background drift prevents assigning that entire global increase
+to the two closed processes. Editors and browser windows remain open.
+
+The old2December15:45baseline is now over24hours old and cannot authorize a run.
+Root re-reads the entire narrow expansion authorizer and critical native context
+collector/graph paths, verifies15current engine-source pins and runs the exact
+lab.check_hardware_events over the FULL old interval. It passes with no matching
+stop event. New explicit consent/history receipt77bfac4c... records the current
+goal, unchanged two-profile SHA map and a17:39:54UTC baseline AFTER preserving
+the old interval review. This is not a bypass of a reported event. Fresh narrow
+authorization renewal is source-prepared separately; gates and old packets stay
+unchanged. First selected lane is existing4BQ6CPU16Kf16 context ladder, then real
+VS Code and useful GPU/thinking controls. No tiny fallback is needed merely to
+inflate the trained count while this existing model can progress.
+
+17:50UTC the first actual renewed CPU16K admission passes initial memory and
+full3,525,956,768-byte model/header verification, then stops before native load:
+the narrow authorizer's exact DLL inventory omits the preserved llama.stock.dll
+backup even though its SHA is recorded separately in the existing runtime
+manifest. No runtime bytes changed and no unknown DLL is being accepted.
+The immutable failure remains qwen4-cpu16k-authorization-refresh-root-i-a.
+Root reviewed the full freshness helper and13mocked tests;13pass0.086s.
+A separate minimal source correction will explicitly verify that backup's
+recorded stock hash while rejecting changed, missing or additional libraries.
+Original packets and gates stay exact. This is a harness inventory defect,
+not a model fit/quality failure, successful context run or permission checkpoint.
+
+17:54UTC the separate v2 source adds only mandatory stock-backup hash checking;
+root verifies its exact one-line parent delta and path/pin-only refresh delta.
+Seventeen mocked controls pass0.118s. A new20-source root review313d3029...
+binds the unchanged current consent; fresh root-i-b authorization passes full
+artifact/header/all-runtime-DLL checks and both old/new hardware-event ranges.
+Final admission:12.220GiB availableRAM/11.713GiB spare commit/7067MiB freeVRAM.
+The existing unchanged context collector then actually starts CPU0/16K at8081
+as native PID66276, owned run qwen4-q6-cpu16-context-root-i-a. Cold barehi
+finishes3.094s worker/3.531s controller,13input/10output, first final0.719s.
+It is collecting the1K/4K/8K/12K cold/repeat/edit/omitted ladder, not yet a
+completed context/quality/UI result. No second engine, grading or downloads run
+beside inference. The goal remains active beyond this checkpoint.
 
 Resource/discovery follow-up validation:855publicfiles/0findings,1,241inline
 filelinks/0,595staged evidence-byte matches/0 and CR-aware staged whitespace/0.

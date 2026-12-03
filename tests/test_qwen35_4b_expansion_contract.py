@@ -29,6 +29,18 @@ PROFILE_PINS = {
         "qwen35-4b-q6-gpu2-cpukv4k-no-repack.json",
         "621ff3cedd2d4bc06bb3944b8ed611659609bd958807a3e963e9e96e31659dca",
     ),
+    "gpu33-4k-cpukv-off": (
+        "qwen35-4b-q6-gpu33-cpukv4k-no-repack.json",
+        "e290228d629b5404222a7aafd9c572e781d3339854323161b6bb637ebf9c7409",
+    ),
+    "gpu33-16k-cpukv-off": (
+        "qwen35-4b-q6-gpu33-cpukv16k-no-repack.json",
+        "6b8bf2a691da1e6fe7e127148dc9c9a5328a4c0b60124b1adce7115eb9821724",
+    ),
+    "gpu33-16k-gpukv-off": (
+        "qwen35-4b-q6-gpu33-gpukv16k-no-repack.json",
+        "9e4a7794d069f3fb5362d06d36a0ef5da5bfb4b4623e2c064c51825e279c7aa0",
+    ),
 }
 V1_PROFILE = ROOT / "profiles/qwen35-4b-q6-cpu0-cpukv4k-no-repack.json"
 V1_PROFILE_SHA = (
@@ -333,6 +345,42 @@ class QwenFourBExpansionTests(unittest.TestCase):
         self.assertEqual(context.validate_capacity(gpu, small, [1024]), 4096)
         with self.assertRaises(ValueError):
             context.validate_capacity(gpu, small, [4096])
+
+    def test_full_gpu_controls_separate_layers_context_and_cache_placement(self):
+        """A placement comparison cannot hide a second inference change."""
+        expected = deepcopy(profile("gpu2-4k-off")["args"])
+        expected[expected.index("--gpu-layers") + 1] = "33"
+        self.assertEqual(profile("gpu33-4k-cpukv-off")["args"], expected)
+        expected[expected.index("--ctx-size") + 1] = "16384"
+        self.assertEqual(profile("gpu33-16k-cpukv-off")["args"], expected)
+        expected[expected.index("--no-kv-offload")] = "--kv-offload"
+        self.assertEqual(profile("gpu33-16k-gpukv-off")["args"], expected)
+
+    def test_full_gpu_source_spans_and_both_cache_backends_are_explicit(self):
+        """Keep input/output duplication and recurrent state out of fit claims."""
+        for name, gpu_kv, attention in (
+            ("gpu33-4k-cpukv-off", False, 134217728),
+            ("gpu33-16k-cpukv-off", False, 536870912),
+            ("gpu33-16k-gpukv-off", True, 536870912),
+        ):
+            with self.subTest(name=name):
+                result = control.validate_metadata(header(), profile(name))
+                self.assertEqual(result["contract_version"], 3)
+                self.assertEqual(result["source_expected_gpu_stored_tensor_span_bytes"],
+                                 3514988544)
+                self.assertEqual(result["source_expected_cpu_stored_tensor_span_bytes"],
+                                 521472000)
+                self.assertEqual(result["source_expected_attention_kv_backend"],
+                                 "CUDA0" if gpu_kv else "CPU")
+                self.assertEqual(result["source_expected_recurrent_backend"],
+                                 "CUDA0" if gpu_kv else "CPU")
+                self.assertEqual(result["source_expected_gpu_attention_kv_capacity_bytes"],
+                                 attention if gpu_kv else 0)
+                self.assertEqual(result["source_expected_gpu_recurrent_capacity_bytes"],
+                                 52690944 if gpu_kv else 0)
+                self.assertFalse(result["placement_predictions_are_native_measurements"])
+                self.assertFalse(result["requested_op_offload"])
+                self.assertIs(context.graph_contract(profile(name)), control)
 
 
 if __name__ == "__main__":

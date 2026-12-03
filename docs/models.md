@@ -1,5 +1,15 @@
 # Models: results, configurations and individual records
 
+**Latest measured continuation:** the[4B Q6 CPU16K context attempt](../reports/2026-12-03-qwen35-4b-q6-cpu16-context.json)
+stops normally after nine complete cases, an8K-repeat deadline and six unrun
+cases. Seven JSON answers each preserve7/7facts but0/6exact source mappings
+(`File: `prefix); both tested edits and UNKNOWN answers pass.8Kcold592.453s
+includes526.325s prefill. All cached-token counts are0; physical KV growth is
+unmeasured. Separate GPU2/4K greetings complete6.547/5.235s, with581.43MiB CUDA
+weights (one block plus output); selected TTL14/34andmerge4/8checks give0/2
+whole-task passes after isolated grading. Fuller
+GPU placement and real VS Code coding remain pending;18identities/0complete.
+
 **Latest source-qualified candidates, still without inference:**
 [Qwen3-0.6B Q8](tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md),
 [Qwen3-1.7B Q6](tasks/2026-12-03-qwen3-dense/qwen3-17b-q6.md) and
