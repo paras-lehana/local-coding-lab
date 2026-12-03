@@ -6,8 +6,10 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
+|2026-12-03|Qwen3.5-9B Q4 small-memory qualification|Hi3.953/4.250s; actual files6/6, facts9/9,citations7/8; Indic4/6(strict punctuation caveat),codefix9/9isolated. Common coding admission-rejected; larger-context/thinking/Q5 pending; no promotion|[Model record](2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md)|
+|2026-12-03|Dhir5B MoE Q4 CPU diagnostics|Indic2/6,code8/9; file1/6reads and1/9facts;16K/f16 inline ladder passes through8K input; q8KV saves525MiB but8Kcold deadlines after eight completed variants; common3failures/1screened; no promotion|[Model record](2026-12-03-dhir5/2026-12-03-dhir5-v0.13.0.md)|
 |2026-12-02|Expanded research, evolving matrix and model rotation|Active; historical reconciliation and retirement done; new Dhir trials underway|[Living campaign](2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md)|
-|2026-12-02|Dhir2B Q4/Q8 matched CPU diagnostics|Indic contracts2/6 vs3/6, code5/9 each; Q4 file3/9facts with5/6reads; Q8 all6reads but context-limit incomplete; no promotion; GPU/context pending|[Model record](2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md)|
+|2026-12-02|Dhir2B Q4/Q8 CPU/GPU diagnostics|Indic2/6 vs3/6; file/context defects retained; common coding0/4whole tasks each; Q4 KV/reuse measured through8K,12Ktimeout; Q4GPU fast but0/4whole coding; Q8GPU resource-stopped,no promotion|[Model record](2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md)|
 |2026-11-10|Nov 10 2026 plan — multi-agent evaluation and tuning|Plan complete; experiments not started|[Plan](2026-11-10-plan/2026-11-10-plan-v0.12.1.md)|
 |2026-11-10|Autonomous quantization/tuning campaign|Partial; Gemma controls complete, new Flash FECS event stops later trials|[Campaign](2026-11-10-tuning/2026-11-10-tuning-v0.12.0.md)|
 |2026-11-10|Gemma4 dense12B official QAT|Five runs; four isolated merge passes, own-test and instruction defects; full suites pending|[Model record](2026-11-10-gemma12/2026-11-10-gemma12-v0.12.0.md)|

@@ -12,7 +12,8 @@ import hashlib
 import io
 import json
 import math
-from pathlib import Path
+import os
+from pathlib import Path, PurePosixPath
 import re
 import sys
 from typing import Any, Dict, List, Optional, Tuple
@@ -32,6 +33,12 @@ OUTCOMES = {"completed", "partial", "output-limited", "deadline",
             "capacity-rejected", "harness-error", "unsupported"}
 DIMENSION_TYPES = {"string", "integer", "number", "boolean", "string-list"}
 METRIC_KINDS = {"number", "score", "text", "boolean"}
+STORAGE_FORMAT = "local-coding-lab-ledger-parts"
+STORAGE_VERSION = 1
+MAX_STORAGE_BYTES = 1024 * 1024 - 1
+DEFAULT_PART_BYTES = 512 * 1024
+PART_KINDS = ("metadata", "candidates", "configurations", "attempts",
+              "selection_history")
 
 
 class LedgerError(ValueError):
@@ -550,7 +557,12 @@ def render(data: dict, format_name: str) -> str:
     if format_name == "json":
         return json.dumps(materialize(data), indent=2,
                           ensure_ascii=False) + "\n"
-    headers, rows = table_rows(data)
+    return render_table(*table_rows(data), format_name)
+
+
+def render_table(headers: List[str], rows: List[List[str]],
+                 format_name: str) -> str:
+    """Share exact escaping across full and bounded table exports."""
     if format_name == "csv":
         stream = io.StringIO(newline="")
         writer = csv.writer(stream)
@@ -576,7 +588,88 @@ def render(data: dict, format_name: str) -> str:
     return "\n".join(lines)
 
 
-def read_json(path: Path) -> dict:
+def write_paged_tables(directory: Path, data: dict,
+                       part_bytes: int = DEFAULT_PART_BYTES) -> None:
+    """Publish complete bounded Markdown/CSV pages without dropping columns.
+
+    Each pair has identical configuration rows and all registered columns.
+    A fresh index and hashes retain provenance as the campaign grows; existing
+    monolithic exports and sealed evidence are left untouched.
+    """
+    validate(data)
+    require(type(part_bytes) is int
+            and 1024 <= part_bytes <= MAX_STORAGE_BYTES,
+            "Table limit must be 1024 through 1048575 bytes")
+    require(not directory.exists() and not directory.is_symlink(),
+            "Refusing to reuse a table export directory")
+    headers, rows = table_rows(data)
+    files, pages, current = [], [], []
+
+    def encoded(selected: List[List[str]]) -> Dict[str, bytes]:
+        """Measure actual encoded bytes, including repeated headers."""
+        return {kind: render_table(headers, selected, kind).encode("utf-8")
+                for kind in ("markdown", "csv")}
+
+    def append_page(selected: List[List[str]]) -> None:
+        """Keep each complete row together and pin both portable formats."""
+        page = {"number": len(pages) + 1,
+                "configuration_ids": [row[1] for row in selected],
+                "rows": len(selected), "files": []}
+        for kind, content in encoded(selected).items():
+            require(len(content) <= part_bytes,
+                    "One table row/header exceeds the chosen page limit")
+            extension = "md" if kind == "markdown" else "csv"
+            name = f"page-{page['number']:04}.{extension}"
+            page["files"].append({
+                "path": name, "bytes": len(content),
+                "sha256": hashlib.sha256(content).hexdigest()})
+            files.append((name, content))
+        pages.append(page)
+
+    for row in rows:
+        candidate = [*current, row]
+        if current and any(len(raw) > part_bytes
+                           for raw in encoded(candidate).values()):
+            append_page(current)
+            current = []
+        current.append(row)
+        require(all(len(raw) <= part_bytes
+                    for raw in encoded(current).values()),
+                "One table row/header exceeds the chosen page limit")
+    if current or not rows:
+        append_page(current)
+    manifest = storage_bytes({
+        "table_export_version": 1, "data_sha256": ledger_digest(data),
+        "rows": len(rows), "columns": len(headers), "headers": headers,
+        "page_limit_bytes": part_bytes, "pages": pages})
+    lines = ["# Experiment coverage pages", "",
+             f"{len(rows)} configurations; {len(headers)} columns per page.",
+             "All registered settings and metrics are retained on every page.",
+             "Missing tests remain not-tried; retirement is not completion.",
+             "These are coverage tables, not a ranking or model promotion.",
+             "", "[File hashes and source ledger identity](manifest.json)",
+             "", "| Page | Configurations | Markdown | CSV |",
+             "|---|---:|---|---|"]
+    for page in pages:
+        number = page["number"]
+        lines.append(f"| {number} | {page['rows']} | "
+                     f"[Table](page-{number:04}.md) | "
+                     f"[Download](page-{number:04}.csv) |")
+    index = ("\n".join(lines) + "\n").encode("utf-8")
+    require(max(len(manifest), len(index)) <= MAX_STORAGE_BYTES,
+            "Table index exceeds size limit; use a reviewed larger schema")
+    # Validate and encode every page before touching the destination. An I/O
+    # failure may leave an incomplete fresh directory, never a false manifest.
+    directory.mkdir(parents=True, exist_ok=False)
+    for name, content in [*files, ("index.md", index),
+                          ("manifest.json", manifest)]:
+        with (directory / name).open("xb") as output:
+            output.write(content)
+            output.flush()
+            os.fsync(output.fileno())
+
+
+def parse_json(text: str) -> Any:
     """Reject duplicate JSON keys and nonstandard numeric constants."""
     def pairs(items: List[tuple]) -> dict:
         """Detect data that ordinary json.load would silently overwrite."""
@@ -590,8 +683,243 @@ def read_json(path: Path) -> dict:
         """NaN and infinity have no valid place in a measurement ledger."""
         raise LedgerError("Nonfinite JSON constant: " + value)
 
-    return json.loads(path.read_text(encoding="utf-8-sig"),
-                      object_pairs_hook=pairs, parse_constant=bad_constant)
+    return json.loads(text, object_pairs_hook=pairs,
+                      parse_constant=bad_constant)
+
+
+def read_json(path: Path) -> Any:
+    """Read strict JSON without interpreting storage indexes or references."""
+    return parse_json(path.read_text(encoding="utf-8-sig"))
+
+
+def storage_bytes(value: Any) -> bytes:
+    """Encode stable portable bytes without discarding any ledger metadata."""
+    return (json.dumps(value, ensure_ascii=False,
+                       separators=(",", ":"), allow_nan=False) + "\n").encode(
+                           "utf-8")
+
+
+def ledger_digest(data: dict) -> str:
+    """Hash exact assembled data; list order and sparse cells stay meaningful."""
+    encoded = (json.dumps(data, sort_keys=True, ensure_ascii=False,
+                          separators=(",", ":"), allow_nan=False) + "\n")
+    return hashlib.sha256(encoded.encode("utf-8")).hexdigest()
+
+
+def safe_part_path(root: Path, name: Any) -> Path:
+    """Reject portable-path aliases, traversal and filesystem redirects."""
+    nonempty(name, "part path")
+    require("\\" not in name and not name.startswith("/"),
+            "Part path must be relative POSIX syntax")
+    parts = name.split("/")
+    reserved = {"con", "prn", "aux", "nul", "conin$", "conout$"}
+    reserved |= {prefix + str(n) for prefix in ("com", "lpt")
+                 for n in range(10)}
+    for segment in parts:
+        require(segment not in ("", ".", "..")
+                and not segment.endswith((" ", "."))
+                and not any(ord(char) < 32 or char in '<>:"|?*'
+                            for char in segment)
+                and segment.split(".")[0].casefold() not in reserved,
+                "Unsafe or nonportable part path")
+    require(PurePosixPath(name).suffix == ".json",
+            "Part path must name a JSON file")
+    root = root.resolve()
+    current = root
+    for segment in parts:
+        current /= segment
+        is_junction = getattr(current, "is_junction", lambda: False)
+        require(not current.is_symlink() and not is_junction(),
+                "Part path cannot traverse symlinks or junctions")
+    require(current.resolve().is_relative_to(root),
+            "Part path escapes the index directory")
+    return current
+
+
+def read_part(root: Path, reference: dict, seen: set) -> dict:
+    """Verify a bounded local part before decoding or joining its records."""
+    object_keys(reference, {"kind", "path", "bytes", "sha256"},
+                {"kind", "path", "bytes", "sha256"}, "part reference")
+    require(reference["kind"] in PART_KINDS, "Unknown part kind")
+    require(type(reference["bytes"]) is int
+            and 0 < reference["bytes"] <= MAX_STORAGE_BYTES,
+            "Part byte length exceeds the storage limit")
+    require(isinstance(reference["sha256"], str)
+            and SHA256.fullmatch(reference["sha256"]) is not None,
+            "Invalid part SHA256")
+    path = safe_part_path(root, reference["path"])
+    collision_key = reference["path"].casefold()
+    require(collision_key not in seen, "Duplicate/colliding part path")
+    seen.add(collision_key)
+    require(path.is_file(), "Missing ledger part: " + reference["path"])
+    require(path.stat().st_size == reference["bytes"],
+            "Ledger part byte length mismatch")
+    with path.open("rb") as source:
+        raw = source.read(MAX_STORAGE_BYTES + 1)
+    require(len(raw) == reference["bytes"], "Ledger part changed while read")
+    require(hashlib.sha256(raw).hexdigest() == reference["sha256"],
+            "Ledger part SHA256 mismatch")
+    part = parse_json(raw.decode("utf-8-sig"))
+    key = "data" if reference["kind"] == "metadata" else "records"
+    object_keys(part, {"kind", key}, {"kind", key}, "ledger part")
+    require(part["kind"] == reference["kind"], "Part kind mismatch")
+    return part
+
+
+def load_ledger(path: Path) -> dict:
+    """Load a legacy monolith or a verified split index into schema version1."""
+    raw = path.read_bytes()
+    index = parse_json(raw.decode("utf-8-sig"))
+    if not isinstance(index, dict) or "storage_format" not in index:
+        validate(index)
+        return index
+    require(len(raw) <= MAX_STORAGE_BYTES, "Ledger index exceeds size limit")
+    object_keys(index, {"storage_format", "storage_version", "data_sha256",
+                        "parts"},
+                {"storage_format", "storage_version", "data_sha256", "parts"},
+                "ledger index")
+    require(index["storage_format"] == STORAGE_FORMAT
+            and type(index["storage_version"]) is int
+            and index["storage_version"] == STORAGE_VERSION,
+            "Unsupported split-ledger storage version")
+    require(isinstance(index["data_sha256"], str)
+            and SHA256.fullmatch(index["data_sha256"]) is not None,
+            "Invalid assembled ledger SHA256")
+    require(isinstance(index["parts"], list) and bool(index["parts"]),
+            "Split ledger requires ordered parts")
+    seen, candidates = set(), {}
+    data, phase = None, -1
+    for reference in index["parts"]:
+        part = read_part(path.parent, reference, seen)
+        kind = part["kind"]
+        next_phase = PART_KINDS.index(kind)
+        require(next_phase >= phase, "Ledger parts are out of section order")
+        phase = next_phase
+        if kind == "metadata":
+            require(data is None, "Duplicate metadata part")
+            data = part["data"]
+            require(isinstance(data, dict)
+                    and data.get("candidates") == []
+                    and data.get("attempts") == []
+                    and ("selection_history" not in data
+                         or data["selection_history"] == []),
+                    "Metadata must contain empty record placeholders")
+            continue
+        require(data is not None, "Metadata must be the first part")
+        records = part["records"]
+        require(isinstance(records, list) and bool(records),
+                "Record parts must contain a nonempty list")
+        for record in records:
+            if kind == "candidates":
+                require(isinstance(record, dict)
+                        and record.get("configurations") == [],
+                        "Candidate headers require empty configurations")
+                identifier(record.get("id"), "candidate header id")
+                require(record["id"] not in candidates,
+                        "Duplicate candidate header")
+                candidates[record["id"]] = record
+                data["candidates"].append(record)
+            elif kind == "configurations":
+                object_keys(record, {"candidate_id", "configuration"},
+                            {"candidate_id", "configuration"},
+                            "configuration record")
+                identifier(record["candidate_id"], "configuration owner")
+                require(record["candidate_id"] in candidates,
+                        "Configuration references an unknown candidate")
+                candidates[record["candidate_id"]]["configurations"].append(
+                    record["configuration"])
+            else:
+                require(kind in data,
+                        "Record section is absent from metadata")
+                data[kind].append(record)
+    require(data is not None, "Missing metadata part")
+    require(ledger_digest(data) == index["data_sha256"],
+            "Assembled ledger SHA256 mismatch")
+    validate(data)
+    return data
+
+
+def pack_records(kind: str, records: list, limit: int) -> List[bytes]:
+    """Split only between records so individual sealed attempts stay intact."""
+    result, current = [], []
+    for record in records:
+        encoded = storage_bytes({"kind": kind,
+                                 "records": [*current, record]})
+        if len(encoded) > limit and current:
+            result.append(storage_bytes({"kind": kind, "records": current}))
+            current = []
+            encoded = storage_bytes({"kind": kind, "records": [record]})
+        require(len(encoded) <= limit,
+                f"One {kind} record exceeds part limit; increase it below 1MiB")
+        current.append(record)
+    if current:
+        result.append(storage_bytes({"kind": kind, "records": current}))
+    return result
+
+
+def write_split_ledger(path: Path, data: dict,
+                       part_bytes: int = DEFAULT_PART_BYTES) -> None:
+    """Write fresh bounded parts, then publish their complete index last."""
+    validate(data)
+    require(type(part_bytes) is int and 1024 <= part_bytes <= MAX_STORAGE_BYTES,
+            "Part limit must be 1024 through 1048575 bytes")
+    root = path.parent.resolve()
+    directory = path.stem + ".parts"
+    metadata = deepcopy(data)
+    for key in ("candidates", "attempts", "selection_history"):
+        if key in metadata:
+            metadata[key] = []
+    header = storage_bytes({"kind": "metadata", "data": metadata})
+    require(len(header) <= part_bytes, "Metadata exceeds part limit")
+    headers, configurations = [], []
+    for candidate in data["candidates"]:
+        item = deepcopy(candidate)
+        item["configurations"] = []
+        headers.append(item)
+        configurations.extend({"candidate_id": candidate["id"],
+                               "configuration": config}
+                              for config in candidate["configurations"])
+    batches = {"metadata": [header],
+               "candidates": pack_records("candidates", headers, part_bytes),
+               "configurations": pack_records("configurations",
+                                               configurations, part_bytes),
+               "attempts": pack_records("attempts", data["attempts"],
+                                        part_bytes),
+               "selection_history": pack_records("selection_history",
+                                                  data.get("selection_history", []),
+                                                  part_bytes)}
+    references, files = [], []
+    for kind in PART_KINDS:
+        for number, content in enumerate(batches[kind], 1):
+            name = f"{directory}/{kind}-{number:04}.json"
+            target = safe_part_path(root, name)
+            references.append({"kind": kind, "path": name,
+                               "bytes": len(content),
+                               "sha256": hashlib.sha256(content).hexdigest()})
+            files.append((target, content))
+    index = storage_bytes({"storage_format": STORAGE_FORMAT,
+                           "storage_version": STORAGE_VERSION,
+                           "data_sha256": ledger_digest(data),
+                           "parts": references})
+    require(len(index) <= MAX_STORAGE_BYTES, "Ledger index exceeds size limit")
+    require(not path.exists() and not path.is_symlink(),
+            "Refusing to overwrite ledger index")
+    part_directory = root / directory
+    require(not part_directory.exists() and not part_directory.is_symlink(),
+            "Refusing to reuse an existing ledger parts directory")
+    root.mkdir(parents=True, exist_ok=True)
+    part_directory.mkdir()
+    # Failures may leave an unreferenced fresh directory for manual review.
+    # Never delete old parts or publish an index before every new part exists.
+    for target, content in files:
+        with target.open("xb") as output:
+            output.write(content)
+            output.flush()
+            os.fsync(output.fileno())
+    with path.open("xb") as output:
+        output.write(index)
+        output.flush()
+        os.fsync(output.fileno())
 
 
 def write_fresh(path: Optional[Path], text: str) -> None:
@@ -610,6 +938,12 @@ def main(argv: Optional[List[str]] = None) -> int:
     parser.add_argument("--ledger", type=Path, required=True)
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("validate")
+    split = commands.add_parser("split")
+    split.add_argument("--output", type=Path, required=True)
+    split.add_argument("--part-bytes", type=int, default=DEFAULT_PART_BYTES)
+    tables = commands.add_parser("render-pages")
+    tables.add_argument("--output-dir", type=Path, required=True)
+    tables.add_argument("--part-bytes", type=int, default=DEFAULT_PART_BYTES)
     for name in ("render", "coverage"):
         command = commands.add_parser(name)
         if name == "render":
@@ -621,13 +955,15 @@ def main(argv: Optional[List[str]] = None) -> int:
         command = commands.add_parser(name)
         command.add_argument("--definition", type=Path, required=True)
         command.add_argument("--output", type=Path, required=True)
+        command.add_argument("--split-output", action="store_true")
+        command.add_argument("--part-bytes", type=int,
+                             default=DEFAULT_PART_BYTES)
         if name == "record-attempt":
             command.add_argument("--select", action="store_true")
             command.add_argument("--reason", default="")
     args = parser.parse_args(argv)
     try:
-        data = read_json(args.ledger)
-        validate(data)
+        data = load_ledger(args.ledger)
         if args.command == "validate":
             print(json.dumps({"valid": True, **coverage(data)}))
         elif args.command == "coverage":
@@ -635,6 +971,10 @@ def main(argv: Optional[List[str]] = None) -> int:
                         json.dumps(coverage(data), indent=2) + "\n")
         elif args.command == "render":
             write_fresh(args.output, render(data, args.format))
+        elif args.command == "split":
+            write_split_ledger(args.output, data, args.part_bytes)
+        elif args.command == "render-pages":
+            write_paged_tables(args.output_dir, data, args.part_bytes)
         else:
             definition = read_json(args.definition)
             if args.command == "add-metric":
@@ -642,9 +982,13 @@ def main(argv: Optional[List[str]] = None) -> int:
             else:
                 data = record_attempt(data, definition,
                                       args.select, args.reason)
-            write_fresh(args.output, render(data, "json"))
+            if args.split_output:
+                write_split_ledger(args.output, data, args.part_bytes)
+            else:
+                write_fresh(args.output, render(data, "json"))
         return 0
-    except (LedgerError, OSError, json.JSONDecodeError, TypeError) as exc:
+    except (LedgerError, OSError, UnicodeError,
+            json.JSONDecodeError, TypeError) as exc:
         print(f"campaign: {exc}", file=sys.stderr)
         return 2
 

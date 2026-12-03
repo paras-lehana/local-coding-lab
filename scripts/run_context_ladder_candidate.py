@@ -1,4 +1,4 @@
-"""Collect a bounded native-context diagnostic on one owned Dhir server.
+"""Collect a bounded diagnostic using an exact reviewed model graph contract.
 
 This is inline supplied-context collection, not a file-tool or quality grader.
 Only the coordinator runs it after reviewing a recovery authorization. Inputs,
@@ -26,6 +26,8 @@ import lab  # noqa: E402
 import trial  # noqa: E402
 from scripts import run_file_probe_candidate as file_probe  # noqa: E402
 from scripts import run_indic_candidate as owner  # noqa: E402
+from scripts import dhir_graph_contract as dhir_graph  # noqa: E402
+from scripts import qwen35_graph_contract as qwen_graph  # noqa: E402
 
 FIXTURE = ROOT / "benchmarks/fixtures/context-ladder-v1"
 CHECKS = ROOT / "benchmarks/checks/context-ladder-v1.json"
@@ -33,7 +35,7 @@ TARGETS = (1024, 4096, 8192, 12288)
 VARIANTS = ("cold", "repeat", "middle-edit", "omitted-history")
 OUTPUT_TOKENS = 1024
 MARGIN_TOKENS = 128
-NATIVE_CONTEXT = 16384
+MAX_TOKENIZER_IDS = 65536  # Defensive response bound, not model context.
 TOLERANCE = 32
 FILLER_WORDS = (
     "archive", "paper", "stone", "window", "garden", "ribbon", "shelf",
@@ -140,15 +142,24 @@ def fit_input(target: int, build: Callable[[int], tuple[str, dict]],
     raise ValueError("Could not fit rendered input within32tokens of target")
 
 
+def graph_contract(profile: dict) -> Any:
+    """Dispatch exact catalog IDs; never infer support from a model prefix."""
+    model = profile.get("model")
+    if isinstance(model, str) and model in dhir_graph.MODELS:
+        return dhir_graph
+    if isinstance(model, str) and model in qwen_graph.MODELS:
+        return qwen_graph
+    raise ValueError("No reviewed graph contract for this model ID")
+
+
 def validate_capacity(profile: dict, props: dict,
                       targets: list[int]) -> int:
-    """Require the reviewed Dhir native bound and real one-slot capacity."""
+    """Require the selected graph's native bound and real one-slot capacity."""
     args = profile["args"]
-    context = int(args[args.index("--ctx-size") + 1])
+    context = graph_contract(profile).profile_context(profile)
     actual = props.get("default_generation_settings", {}).get("n_ctx")
-    if (profile["model"] not in {"dhir-2b-q4", "dhir-2b-q8"}
-            or context not in {4096, NATIVE_CONTEXT}
-            or type(actual) is not int or actual != context
+    if (type(actual) is not int or actual != context
+            or type(props.get("total_slots")) is not int
             or props.get("total_slots") != 1
             or "--no-context-shift" not in args
             or "--metrics" not in args
@@ -156,7 +167,7 @@ def validate_capacity(profile: dict, props: dict,
             or any("rope" in arg for arg in args)
             or not targets or targets != sorted(set(targets))
             or any(t not in TARGETS for t in targets)):
-        raise ValueError("Native Dhir one-slot telemetry contract differs")
+        raise ValueError("Native graph one-slot telemetry contract differs")
     if any(t + TOLERANCE + OUTPUT_TOKENS + MARGIN_TOKENS > actual
            for t in targets):
         raise ValueError("Input target plus output reserve exceeds real slot")
@@ -194,12 +205,13 @@ class LiveSession:
         self.live()
         return value
 
-    def tokens(self, text: str) -> list[int]:
-        """Preserve token IDs; special tokens are already in rendered text."""
-        result = self.api("/tokenize", {"content": text, "add_special": False,
+    def tokens(self, text: str, *, add_special: bool = False) -> list[int]:
+        """Use native special-token policy only for complete rendered inputs."""
+        result = self.api("/tokenize", {"content": text,
+                                        "add_special": add_special,
                                         "parse_special": True})
         ids = result.get("tokens")
-        if (not isinstance(ids, list) or len(ids) > NATIVE_CONTEXT * 4
+        if (not isinstance(ids, list) or len(ids) > MAX_TOKENIZER_IDS
                 or any(type(t) is not int or t < 0 for t in ids)):
             raise ValueError("Tokenizer returned invalid token IDs")
         return ids
@@ -211,11 +223,16 @@ class LiveSession:
         prompt = rendered.get("prompt")
         if not isinstance(prompt, str) or not prompt:
             raise ValueError("Template endpoint returned no rendered prompt")
-        ids = self.tokens(prompt)
+        # Both pinned Dhir and b11838 chat completion paths tokenize rendered
+        # input with add_special=true/parse_special=true. Calibration checks
+        # the actual prompt usage for each native runtime/model combination.
+        # The vocabulary decides BOS/EOS insertion; do not add a numeric offset.
+        # Dhir's add_bos_token=true accounts for the earlier5-versus6 mismatch.
+        ids = self.tokens(prompt, add_special=True)
         return {"count": len(ids), "token_ids": ids, "rendered": prompt,
                 "rendered_sha256": text_hash(prompt),
                 "input_text_sha256": text_hash(text),
-                "tokenizer_policy": "rendered; add_special=false; "
+                "tokenizer_policy": "rendered; add_special=true; "
                                     "parse_special=true"}
 
 
@@ -307,10 +324,32 @@ def allocation_evidence(output: Path) -> dict:
                     "gauge or attribution of system-memory deltas"}
 
 
+def require_collected_greeting(receipt: dict) -> None:
+    """Distinguish completed output from failed measurement/cache controls."""
+    if receipt.get("status") == "collected":
+        return
+    if receipt.get("token_count_error"):
+        raise RuntimeError(
+            "Greeting token-count calibration failed: rendered="
+            f"{receipt.get('input_tokens_measured')}, reported="
+            f"{receipt.get('reported_prompt_tokens')}; response completion "
+            "remains recorded separately")
+    if receipt.get("cache_control_error"):
+        raise RuntimeError(
+            "Greeting cache-control check failed; response completion "
+            "remains recorded separately")
+    if receipt.get("classification", {}).get("status") != "complete":
+        raise RuntimeError(
+            "Greeting did not produce a complete response; inspect its "
+            "classification and declared caps")
+    raise RuntimeError("Greeting collection control failed; inspect receipt")
+
+
 def collect_case(session: LiveSession, native_pid: int, name: str,
                  text: str, measured: dict, alias: str, context: int,
                  deadline: float, cache: bool,
-                 output_tokens: int = OUTPUT_TOKENS) -> dict:
+                 output_tokens: int = OUTPUT_TOKENS,
+                 cohort: str = "diagnostic") -> dict:
     """Freeze and bound a whole streamed request; partial work stays unscored."""
     if measured["count"] + OUTPUT_TOKENS + MARGIN_TOKENS > context:
         raise ValueError("Actual rendered input plus reserve exceeds slot")
@@ -328,6 +367,7 @@ def collect_case(session: LiveSession, native_pid: int, name: str,
     snapshot(session, native_pid, case / "before.json")
     started = time.monotonic()
     receipt = {"id": name, "status": "running", "scored": False,
+               "cohort": cohort,
                "input_tokens_measured": measured["count"],
                "request_sha256": lab.digest(request),
                "tokens_sha256": lab.digest(case / "tokens.json"),
@@ -419,12 +459,18 @@ def ladder(session: LiveSession, state: dict, facts: dict, question: str,
             measured["target"] = target
             measured["filler_words"] = words
             positions = {}
-            user_tokens = len(session.tokens(text))
+            # Source positions are standalone user-text prefix token counts.
+            # Adding BOS/EOS to each substring would distort these positions.
+            user_tokens = len(session.tokens(text, add_special=False))
             bundle_end = text.index("\n\nEnd of supplied source bundle.")
-            source_tokens = len(session.tokens(text[:bundle_end]))
+            source_tokens = len(session.tokens(
+                text[:bundle_end], add_special=False))
             measured["source_bundle_tokens"] = source_tokens
+            measured["source_position_tokenizer_policy"] = (
+                "user-text prefixes; add_special=false; parse_special=true")
             for key, offset in measured["source_character_offsets"].items():
-                position = len(session.tokens(text[:offset]))
+                position = len(session.tokens(
+                    text[:offset], add_special=False))
                 positions[key] = {"prefix_tokens": position,
                                   "fraction_of_user_text":
                                   position / max(1, user_tokens),
@@ -460,7 +506,8 @@ def ladder(session: LiveSession, state: dict, facts: dict, question: str,
             try:
                 result = collect_case(
                     session, pid, name, selected_text, selected_measure, alias,
-                    context, deadline, variant in {"repeat", "middle-edit"})
+                    context, deadline, variant in {"repeat", "middle-edit"},
+                    cohort=state["cohort"])
             except BaseException:
                 receipt = session.output / "cases" / name / "collection.json"
                 if receipt.exists():
@@ -478,15 +525,25 @@ def ladder(session: LiveSession, state: dict, facts: dict, question: str,
     state["status"] = "collected"
 
 
+def validate_options(args: argparse.Namespace) -> None:
+    """Keep ordinary budgets unchanged; longer collection is explicitly labelled."""
+    maximum_case = 3600 if args.extended_diagnostic else 600
+    maximum_job = 21600 if args.extended_diagnostic else 10800
+    if (not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_.-]*", args.profile)
+            or not math.isfinite(args.deadline)
+            or not 0 < args.deadline <= maximum_case
+            or not math.isfinite(args.job_seconds)
+            or not 1200 <= args.job_seconds <= maximum_job):
+        raise ValueError(
+            "Require valid profile and finite budgets; ordinary case<=600s/"
+            "job<=10800s, explicit extended case<=3600s/job<=21600s")
+
+
 def execute(args: argparse.Namespace) -> int:
     """Own the guard lifetime, preserve every attempt, then request normal stop."""
     if sys.platform != "win32":
         raise ValueError("Owned context controller requires Windows")
-    if (not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_.-]*", args.profile)
-            or not math.isfinite(args.deadline) or not 0 < args.deadline <= 600
-            or not math.isfinite(args.job_seconds)
-            or not 1200 <= args.job_seconds <= 10800):
-        raise ValueError("Require profile name, case cap<=600s, job1200..10800s")
+    validate_options(args)
     profile_path = ROOT / "profiles" / (args.profile + ".json")
     profile = lab.read_json(profile_path)
     requested_ctx = int(profile["args"][
@@ -513,18 +570,25 @@ def execute(args: argparse.Namespace) -> int:
     spec = lab.model_spec(profile["model"])
     for artifact, _ in lab.model_artifact_paths(model, spec):
         owner.physical_path(artifact)
+    graph = graph_contract(profile)
+    graph_metadata = graph.inspect_profile_model(model, profile, spec)
     facts, question, pins = load_fixture()
     output.mkdir(parents=True, exist_ok=False)
     record = output / "owned-context-ladder.json"
     state = {
         "status": "preflight", "started_utc": datetime.now(
             timezone.utc).isoformat(), "fixture_id": "context-ladder-v1",
-        "cohort": "diagnostic", "profile_name": args.profile,
+        "cohort": ("extended-diagnostic" if args.extended_diagnostic
+                   else "diagnostic"),
+        "extended_diagnostic": args.extended_diagnostic,
+        "greeting_deadline_seconds": 600, "greeting_max_output_tokens": 64,
+        "profile_name": args.profile,
         "profile": profile, "profile_sha256": lab.digest(profile_path),
         "authorization": authorization,
         "authorization_sha256": lab.digest(auth_path), "fixture_pins": pins,
         "model_path": str(model), "runtime_path": str(runtime),
         "expected_model_spec": spec, "deadline_seconds": args.deadline,
+        "graph_metadata_validation": graph_metadata,
         "job_seconds": args.job_seconds, "targets": args.targets,
         "normal_stop_reserve_seconds": 90,
         "output_tokens": OUTPUT_TOKENS, "context_margin": MARGIN_TOKENS,
@@ -537,7 +601,8 @@ def execute(args: argparse.Namespace) -> int:
                   "No automatic retries or promotion.",
         "code_hashes": {str(p.relative_to(ROOT)): lab.digest(p) for p in (
             Path(__file__), Path(owner.__file__), Path(file_probe.__file__),
-            ROOT / "lab.py", ROOT / "benchmark.py", owner.WORKER)},
+            ROOT / "lab.py", ROOT / "benchmark.py", owner.WORKER,
+            Path(graph.__file__), Path(graph.gguf_metadata.__file__))},
     }
     owner.save_json(record, state)
     launcher = None
@@ -594,8 +659,7 @@ def execute(args: argparse.Namespace) -> int:
         state["hi-cold"] = collect_case(
             session, state["native_process"]["pid"], "greeting", "hi",
             session.measure("hi"), profile["alias"], context, 600, False, 64)
-        if state["hi-cold"]["status"] != "collected":
-            raise RuntimeError("Greeting incomplete under its declared caps")
+        require_collected_greeting(state["hi-cold"])
         state["status"] = "collecting-context-ladder"
         owner.save_json(record, state)
         ladder(session, state, facts, question, args.targets, context,
@@ -640,6 +704,9 @@ def main(argv: Optional[list[str]] = None) -> int:
         parser.add_argument("--" + name, type=Path, required=True)
     parser.add_argument("--targets", type=int, nargs="+", default=list(TARGETS))
     parser.add_argument("--deadline", type=float, default=600)
+    parser.add_argument("--extended-diagnostic", action="store_true",
+                        help="Label a fresh arm; allow case<=3600s and "
+                             "job<=21600s. Greeting remains600s/64tokens.")
     parser.add_argument("--job-seconds", type=float, default=10800)
     try:
         return execute(parser.parse_args(argv))

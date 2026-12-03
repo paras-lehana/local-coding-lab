@@ -1,0 +1,405 @@
+{
+  "schema": "qwen9-greeting-reviewed-v1",
+  "reviewed_utc": "2026-12-02T21:29:35.460465+00:00",
+  "run_id": "qwen9-q4-hi-a",
+  "cohort": "diagnostic",
+  "identity": {
+    "model": {
+      "name": "Qwen3.5-9B Q4_K_M (unsloth) - apps-open first qualification arm",
+      "repo": "unsloth/Qwen3.5-9B-GGUF",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "filename": "Qwen3.5-9B-Q4_K_M.gguf",
+      "bytes": 5680522464,
+      "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+    },
+    "profile": "qwen35-9b-q4-gpu2-cpukv4k-no-repack",
+    "profile_sha256": "16ef08e70cd1967db0fceed320eb943d7cbe3adbac65c1b1ee211210671ec64a",
+    "server_args": [
+      "--gpu-layers",
+      "2",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "64",
+      "--ubatch-size",
+      "64",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "f16",
+      "--cache-type-v",
+      "f16",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--reasoning",
+      "off",
+      "--reasoning-format",
+      "deepseek",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "runtime_binary_sha256": {
+      "cublas64_12.dll": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c",
+      "cublasLt64_12.dll": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+      "cudart64_12.dll": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc",
+      "ggml-base.dll": "83118add5514f7783bd58d49e05e9a6ac6387c44035445fd56c887b08b67e586",
+      "ggml-cpu-alderlake.dll": "c35ef7550b3d1c8f0ea0fcfeb1fd03ebe982f91fb979fa55ebdb2fc0ee8d66d7",
+      "ggml-cpu-cannonlake.dll": "1b46b95e52fe8ac006e80e9ff77e077b04418ce5b4f002f945c5e922fc6345f6",
+      "ggml-cpu-cascadelake.dll": "030898f59aaf773ec79ad77e60f26f254a763692e2c549ce17dd0a0accb0d0d2",
+      "ggml-cpu-cooperlake.dll": "605772b0ebffaaa699161df4541dc62474460d30acb82550c0afc16010b60ca6",
+      "ggml-cpu-haswell.dll": "fc8bd2dc36c47d12d929fa29a6c4c721a5323dfa22d80ff9e44a32d23a3231fc",
+      "ggml-cpu-icelake.dll": "1d9fe795917be49fc1831f3892cadbe82c64dd7ee20c2855dfeee385a4dfb945",
+      "ggml-cpu-ivybridge.dll": "0e35bec153581be1dedd04fe6ec72ba25941cab52f36d2f5cff27a75e652ac9e",
+      "ggml-cpu-piledriver.dll": "af5863190ed43e19dd47e890d9e13f22eaa693f5ab12fc7fc8354027f84b23e1",
+      "ggml-cpu-sandybridge.dll": "906ff0368813580ce31c236813f2663bbc6bf8607e1537f57ceee2804db793c4",
+      "ggml-cpu-sapphirerapids.dll": "c55031a8f3923f6894c088f9a1fe50fb50e2ea70f7277aa1fb865f28fb47a792",
+      "ggml-cpu-skylakex.dll": "a905a137d3b8edd7f4f02297504b6abc722a8742392a8128e78fc3d4df0d6061",
+      "ggml-cpu-sse42.dll": "5b90725f323e8beb589ebea3c2eea19c5d44b84f88d8a3239e9182e63c17708a",
+      "ggml-cpu-x64.dll": "9bd69dea6d503a625930ee1df6057859fe5eb44be14cc87dc271c6ac3cef55db",
+      "ggml-cpu-zen4.dll": "e4f48c52ddceb132e68732a7889aaa9b5d7f82ec000a7faac92437fe88b16038",
+      "ggml-cuda.dll": "2a236ec493a338827e09bc9960a0f2659a8d26a7f6df5ee3bddcc5537dac39c0",
+      "ggml-rpc.dll": "a56dcf6b394b03ede72076bb454897b4828600008a33b45a998519da77f89e21",
+      "ggml.dll": "fc1770d5b736a9c8c5b8f4285740a2f4b2d1bbcb4c95f3a36dbacb5a450c2d60",
+      "libomp.dll": "a12116ba72d1d6820407cf30be23da04ce79d6bb8a71a5ee71759c5a1faa6f1c",
+      "llama-batched-bench-impl.dll": "45e6fc3a1aeb7097a0b10e4d5d2287e4cb4817b604dd0a5f728b7cc2d4bf392a",
+      "llama-bench-impl.dll": "e861cd44526c746538f05a2b955fbadcc13a544dcd3b6788e3bb65975e298cb3",
+      "llama-cli-impl.dll": "8b1474e8fef6f7841c26f77e6ddfcbea51b739add3808e788222a2086988522c",
+      "llama-common.dll": "47b6c70c48826864d42395af19957b6c37d141ce3bcf807b924ffa6dc49723b4",
+      "llama-completion-impl.dll": "d2d79f2f6f6fee0d07c02488160b6abbe3ae711760a80a546298d83b9d11ef4e",
+      "llama-fit-params-impl.dll": "97bec3b7e91b71823d072e6ac1fab7ed2c96b12b49140d541bd953b8b91d84a7",
+      "llama-perplexity-impl.dll": "86c1197fb8fc076fa3067d1ab8b4c00148fda80f95e16e8c5a0ed712fb636346",
+      "llama-quantize-impl.dll": "88d9761b9fe8c2563bf9d318c949a14d7d261de7dd5fb2b883c04efc866ce965",
+      "llama-server-impl.dll": "d0966b37e2042a6a5ab94cb9fa13e500c0ce404668dd5ec318ac93d937c07358",
+      "llama-server.exe": "342205d726c0d897c6f8f968f3ef10dabf430b14e674c6418287b59ac7feec3d",
+      "mtmd.dll": "43415ed750982827b264c513f118ecf4f0039cd8598577dd7aceae3e52c357bb",
+      "llama.dll": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",
+      "llama.stock.dll": "2fadbe0fee0b91e79ed01adf132b50d42b5e9ccd3fb6e3e1600770d8b2af5652"
+    },
+    "runtime_source_commit": "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
+    "runtime_manifest_sha256": "ae877df158060a1ff29f0696c152201667b14d5a3add3ecf05e89f7a8189e0e3",
+    "header_sha256": "ed90584a53124282515834bd446095edbbcda39ad4ed994f0de9d9b30438839d",
+    "graph": {
+      "general.architecture": "qwen35",
+      "tensor_count": 427,
+      "general.file_type": 15,
+      "qwen35.block_count": 32,
+      "qwen35.context_length": 262144,
+      "qwen35.embedding_length": 4096,
+      "qwen35.feed_forward_length": 12288,
+      "qwen35.attention.head_count": 16,
+      "qwen35.attention.head_count_kv": 4,
+      "qwen35.attention.key_length": 256,
+      "qwen35.attention.value_length": 256,
+      "qwen35.ssm.conv_kernel": 4,
+      "qwen35.ssm.state_size": 128,
+      "qwen35.ssm.group_count": 16,
+      "qwen35.ssm.time_step_rank": 32,
+      "qwen35.ssm.inner_size": 4096,
+      "qwen35.full_attention_interval": 4,
+      "qwen35.rope.dimension_count": 64,
+      "qwen35.rope.freq_base": 10000000.0,
+      "qwen35.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+      "qwen35.rope.dimension_sections": [
+        11,
+        11,
+        10,
+        0
+      ]
+    },
+    "chat_template_sha256": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67",
+    "native_context_tokens": 262144,
+    "configured_context_tokens": 4096,
+    "template_kwargs": {
+      "enable_thinking": false
+    },
+    "reasoning_effort": null,
+    "controller_source_sha256": {
+      "scripts\\run_indic_candidate.py": "c620d2bce0ee01f8edaea6c466bba5ab66f37254ab071bd92bb819cc17c97398",
+      "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+      "experiments\\flint\\collect_coding.py": "b4c459a9f50b11e0ada9bd59397efdae1a8cfb2ec6d4403a5bff6eb934099247",
+      "scripts\\collect_indic_v1.py": "2e66d035ef2003251c95442b35c1ea33b870a808b1c2d6bace620b94085e2704",
+      "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1"
+    },
+    "actual_props_sha256": "be0f32f71ef19991a080b2fb8100804e41c0510fee9226b6b29c47ca3fdcbf91",
+    "template_probe_sha256": "a37e1e60f82db3c81a05df44b4ee9a8c1ef5db8c059ebca719ac010add56f8b0",
+    "qualification_scope": "Text-only first-arm snapshot; no native262K, vision, thinking-enabled or editor result inferred."
+  },
+  "stop": {
+    "normal_stop_verified": true,
+    "controller_status": "greetings-collected",
+    "guard_status": "requested_stop",
+    "new_monitored_hardware_event": false,
+    "stop_sha256": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+    "hardware_stability_claim": false
+  },
+  "controls": {
+    "context_tokens": 4096,
+    "output_tokens": 64,
+    "whole_case_deadline_seconds": 600,
+    "enable_thinking": false,
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "min_p": 0,
+    "seed": 73,
+    "gpu_layers": 2,
+    "cpu_kv": "f16"
+  },
+  "greetings": [
+    {
+      "id": "hi-cold",
+      "completion": "complete",
+      "finish_reason": "stop",
+      "plain_greeting_review": "Codex source review: appropriate plain greeting",
+      "answer_sha256": "fda564ba3f7a0f028106d468420f674898ed99ac5bf2765ac9586206e39d73c5",
+      "request_sha256": "3c9bddaaee248052b27f9681043f07d2f1b32bfafed9ce7ccad9fe987484cb13",
+      "response_sha256": "01230eb0d648dbfb3bee35ce09228954ea2fba6aa420075f97001c29dcafa73a",
+      "stream": {
+        "wall_seconds": 3.9530000000086147,
+        "first_event_seconds": 0.8900000000139698,
+        "first_content_seconds": 0.8900000000139698
+      },
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 13,
+        "prompt_ms": 848.397,
+        "prompt_per_token_ms": 65.2613076923077,
+        "prompt_per_second": 15.323015050736858,
+        "predicted_n": 10,
+        "predicted_ms": 3064.281,
+        "predicted_per_token_ms": 340.47566666666665,
+        "predicted_per_second": 2.937067455628253
+      },
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 13,
+        "total_tokens": 23
+      },
+      "cache_requested": false,
+      "observed_cached_tokens": 0,
+      "cache_reuse_observed": false,
+      "token_calibration": "Server-reported counts; this greeting collector did not independently tokenize."
+    },
+    {
+      "id": "hi-repeat",
+      "completion": "complete",
+      "finish_reason": "stop",
+      "plain_greeting_review": "Codex source review: appropriate plain greeting",
+      "answer_sha256": "fda564ba3f7a0f028106d468420f674898ed99ac5bf2765ac9586206e39d73c5",
+      "request_sha256": "ccee8339474f19becae6b20f02da3f788f8330acf620b4135d47c65c4aa84ab3",
+      "response_sha256": "d71cbef5741a1d1486baa41537967c884483c57f2e0c700d23880c3d817f3bdb",
+      "stream": {
+        "wall_seconds": 4.25,
+        "first_event_seconds": 1.062999999994645,
+        "first_content_seconds": 1.062999999994645
+      },
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 13,
+        "prompt_ms": 1024.047,
+        "prompt_per_token_ms": 78.77284615384616,
+        "prompt_per_second": 12.694729831736238,
+        "predicted_n": 10,
+        "predicted_ms": 3183.911,
+        "predicted_per_token_ms": 353.7678888888889,
+        "predicted_per_second": 2.826712178826607
+      },
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 13,
+        "total_tokens": 23
+      },
+      "cache_requested": true,
+      "observed_cached_tokens": 0,
+      "cache_reuse_observed": false,
+      "token_calibration": "Server-reported counts; this greeting collector did not independently tokenize."
+    }
+  ],
+  "completion": {
+    "completed": 2,
+    "requested": 2
+  },
+  "load_seconds": 11.96899999998277,
+  "memory": {
+    "sample_count": 14,
+    "counters": {
+      "process_working_set_gib": {
+        "minimum": 0.011455535888671875,
+        "maximum": 5.3784332275390625
+      },
+      "process_private_gib": {
+        "minimum": 0.005115509033203125,
+        "maximum": 2.083271026611328
+      },
+      "process_peak_working_set_gib": {
+        "minimum": 0.011455535888671875,
+        "maximum": 5.3784332275390625
+      },
+      "ram_free_gib": {
+        "minimum": 5.034782409667969,
+        "maximum": 10.484569549560547
+      },
+      "commit_available_gib": {
+        "minimum": 3.5566864013671875,
+        "maximum": 5.806423187255859
+      },
+      "vram_free_mib": {
+        "minimum": 4258.0,
+        "maximum": 5423.0
+      },
+      "gpu_c": {
+        "minimum": 33.25,
+        "maximum": 36.03
+      }
+    },
+    "literal_buffer_rows": [
+      {
+        "line": 158,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 4486.28
+      },
+      {
+        "line": 159,
+        "device": "CUDA0",
+        "kind": "model",
+        "reported_mib": 920.63
+      },
+      {
+        "line": 180,
+        "device": "CUDA_Host",
+        "kind": "output",
+        "reported_mib": 0.95
+      },
+      {
+        "line": 181,
+        "device": "CPU",
+        "kind": "KV",
+        "reported_mib": 128.0
+      },
+      {
+        "line": 192,
+        "device": "CUDA0",
+        "kind": "compute",
+        "reported_mib": 22.0
+      },
+      {
+        "line": 193,
+        "device": "CUDA_Host",
+        "kind": "compute",
+        "reported_mib": 14.6
+      }
+    ],
+    "buffer_rows_summed": false,
+    "physical_kv_growth_bytes": null,
+    "note": "Allocated buffers, private commit, resident working set and whole-device/system counters are distinct. Samples can miss peaks; desktop deltas include other applications.",
+    "recurrent_state_allocation_mib": 50.25,
+    "allocation_note": "CPU_Mapped is mapped weights; CUDA model allocation, CPU attention KV, recurrent state, RSS/private commit are distinct and are not summed as unique physical occupancy."
+  },
+  "preflight": {
+    "time": 1796246718.1842003,
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 10.352252960205078,
+    "commit_limit_gib": 92.90972518920898,
+    "commit_available_gib": 5.693901062011719,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 5423.0,
+    "gpu_c": 33.38
+  },
+  "postflight": {
+    "time": 1796246744.1833515,
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 10.47146987915039,
+    "commit_limit_gib": 92.90972518920898,
+    "commit_available_gib": 5.724193572998047,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 5423.0,
+    "gpu_c": 34.09
+  },
+  "native_placement": {
+    "output_layer_on_gpu": true,
+    "repeating_layers_on_gpu": 1,
+    "offloaded_layers_including_output": 2,
+    "total_layers_including_output": 33,
+    "initial_mmap_prefetch_disabled": true,
+    "cpu_repack_buffer_observed": false
+  },
+  "repeat_cache_observation": "The standalone repeated/rewound hi requested cache; both greetings report zero cached tokens. Native log explicitly forces full prompt reprocessing for lack of hybrid/recurrent cache data in this repeat. This does not establish absent reuse for append-only tool conversations.",
+  "quality_score": null,
+  "promoted": false,
+  "provenance": {
+    "review_sha256": "08898e252f2691a8f0baa79e827199289f0f8a866284e814ed1c84f2b11dcf0e",
+    "files_sha256": {
+      "owned-indic.json": "6789120eff6d02787f2d6f47069aaffea56515feb04e92ccd8a28616428315df",
+      "props.json": "be0f32f71ef19991a080b2fb8100804e41c0510fee9226b6b29c47ca3fdcbf91",
+      "default-template-probe.json": "a37e1e60f82db3c81a05df44b4ee9a8c1ef5db8c059ebca719ac010add56f8b0",
+      "reviewed-runtime-manifest.json": "ae877df158060a1ff29f0696c152201667b14d5a3add3ecf05e89f7a8189e0e3",
+      "server/runs/server-20261203-025527/stop.json": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+      "server/runs/server-20261203-025527/server.log": "be0d4df12c1e615ae349b3af8aee2f7230f897afddb72623d57600e93775d4fb",
+      "server/runs/server-20261203-025527/memory.jsonl": "afbcec5e406d800f38866c29efc54661eb045de4b6bc0c5735ba74c80a48c720",
+      "hi-cold-request.json": "3c9bddaaee248052b27f9681043f07d2f1b32bfafed9ce7ccad9fe987484cb13",
+      "hi-cold-response.json": "01230eb0d648dbfb3bee35ce09228954ea2fba6aa420075f97001c29dcafa73a",
+      "hi-cold-classification.json": "6d6353b3b5edef9b7a3a81473cd6347ddadc53a56659742bb874d00031da6264",
+      "hi-cold-memory.json": "34f18f6deff11a2793b7a03a5ec772b0553141821479c1ea6cb48e3d0368e157",
+      "hi-repeat-request.json": "ccee8339474f19becae6b20f02da3f788f8330acf620b4135d47c65c4aa84ab3",
+      "hi-repeat-response.json": "d71cbef5741a1d1486baa41537967c884483c57f2e0c700d23880c3d817f3bdb",
+      "hi-repeat-classification.json": "6d6353b3b5edef9b7a3a81473cd6347ddadc53a56659742bb874d00031da6264",
+      "hi-repeat-memory.json": "46422a933b9b5818cc615c994750ad007d3af41e51fbc04bf9760039a9a5f4bd"
+    },
+    "exporter_sha256": "ad0e7b5d40f3d11dbf96d03cf6bb02e62b040b1599a5215863ef53421d12cee2",
+    "shared_helper_sha256": "5d3b3024f8c645291220001adc7882b59414508182809790f82959b3d140443a",
+    "bounded_io_helper_sha256": "f04ee4d6c7c1ea2a45af6331b83f02fbafbfee513a2fb26643238b39648f73ca",
+    "qwen_graph_helper_sha256": "ce761c2d6281640bb9c99c535bb646e998f191cdc2db685730629caafb09b16e",
+    "source_review": "Codex source review; no model code executed by exporter",
+    "artifact_copy_receipt_sha256": "69d9c4e77f195c4d0128798948e31835afe67d112399ac41ccdbc2bcc8174c13"
+  },
+  "limitations": [
+    "Two short plain greetings establish bounded first-arm transport, not coding or source-grounding quality.",
+    "Only 13 server-reported input tokens; configured4K and native262K capacity are not tested retention.",
+    "Memory sampled14 times on this short run can miss peaks and does not bound later prefill or tools.",
+    "No actual-file, Hindi, code, vision, thinking-enabled, editor or long-context result inferred.",
+    "No-repack/prefetch and output-first GPU placement are exact runtime controls, not stock llama.cpp equivalence."
+  ]
+}

@@ -1,8 +1,14 @@
 # Dhir GPU placement and native-context experiment design
 
-Prepared 2 December 2026. These profiles and the context ladder are **planned,
-unrun experiments**. They do not establish CUDA support, fit, KV placement,
-recall quality or editor usability. The coordinator owns every engine launch;
+Prepared 2 December 2026; execution status updated3December. GPU16K profiles remain
+**planned, unrun experiments**. The pinned CUDA build is now installed; Q4 GPU4K
+greeting, Indic and common-code collection completed with normal stops. Q8 GPU4K
+greeting hit the unchanged commit floor. That resource interruption is not a
+quality score or hardware-error diagnosis. CPU4K/f16 and CPU16K/q8 Q4 ladders have
+[reviewed results](../../tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md).
+They confirm448MiB and952MiB CPU KV allocation respectively, with source/citation
+defects and a12Kcold prefill timeout. Those CPU measurements do not establish
+GPU16K fit, GPU16K KV placement or editor usability. The coordinator owns every engine launch;
 preparation never starts a queue. The existing [measured CPU Indic
 report](dhir-measured.md) remains a separate short-prompt diagnostic.
 
@@ -83,10 +89,12 @@ the per-request cap: greetings use64, Indic/file probes and ladder answers1024.
 | `dhir-2b-q8-cpu-16384-q8_0` | 0 | 16384/q8_0 | 7.25 | 3.75 | 500 |
 | `dhir-2b-q4-gpu-4096-f16` | 29 | 4096/f16 | 5 | 3 | 2500 |
 | `dhir-2b-q8-gpu-4096-f16` | 29 | 4096/f16 | 6 | 3 | 3500 |
-| `dhir-2b-q4-gpu-16384-f16` | 29 | 16384/f16 | 5 | 3 | 4400 |
-| `dhir-2b-q8-gpu-16384-f16` | 29 | 16384/f16 | 6 | 3 | 5400 |
-| `dhir-2b-q4-gpu-16384-q8_0` | 29 | 16384/q8_0 | 5 | 3 | 3500 |
-| `dhir-2b-q8-gpu-16384-q8_0` | 29 | 16384/q8_0 | 6 | 3 | 4500 |
+| `dhir-2b-q4-gpu-4096-f16-commit-reviewed` | 29 | 4096/f16 | 5 | 5 | 2500 |
+| `dhir-2b-q8-gpu-4096-f16-commit-reviewed` | 29 | 4096/f16 | 6 | 6 | 3500 |
+| `dhir-2b-q4-gpu-16384-f16` | 29 | 16384/f16 | 5 | 6.25 | 4400 |
+| `dhir-2b-q8-gpu-16384-f16` | 29 | 16384/f16 | 6 | 7.5 | 5400 |
+| `dhir-2b-q4-gpu-16384-q8_0` | 29 | 16384/q8_0 | 5 | 5.5 | 3500 |
+| `dhir-2b-q8-gpu-16384-q8_0` | 29 | 16384/q8_0 | 6 | 6.5 | 4500 |
 
 Every stop floor remains2.5GiB available RAM,1GiB available commit,400MiB free
 VRAM and84C GPU temperature ceiling. Available RAM includes reclaimable standby;
@@ -111,14 +119,47 @@ CPU input embeddings, tied-output duplication, CUDA context, graph workspace,
 padding and lazy allocations prevent equating file bytes with VRAM. Read the
 first v4 loader allocations before advancing. Raise an admission requirement
 with source/measurement evidence if necessary; never lower stop floors to force
-an arm through. GPU RAM gates5/6GiB and commit3GiB remain provisional; GPU KV
+an arm through. GPU RAM gates5/6GiB remain provisional; the original commit3GiB
+estimate was insufficient and is superseded for future GPU loads below. GPU KV
 does not imply zero host commitment. CPU16K gates7/8GiB RAM and4.5GiB commit are
 unchanged and must not be replaced by the smaller GPU estimates.
 
+### 3 December GPU commit admission correction
+
+The coordinator's Q4 GPU4K greeting started with5.143578GiB available commit,
+bottomed at2.525578GiB, and sampled2.494545GiB peak process private commitment.
+Q8 started at4.982933GiB, reached0.9953575GiB and triggered the1GiB stop floor;
+its sampled private peak was3.310043GiB. Q8 still had7.1289GiB available RAM
+and2171MiB free VRAM at their sampled minima. This demonstrates why RAM/VRAM
+alone cannot admit a Windows CUDA run. No new hardware event was reported.
+
+Q8's private peak is **right-censored by the interruption**; it is not a full
+load or generation peak. The global commit drops exceed sampled process private
+peaks by approximately0.123GiB for Q4 and0.678GiB for Q8. Those residuals include
+different-time samples and other processes/driver/system activity; do not assign
+them entirely to this model.
+
+The new conservative planning calculation is1GiB unchanged stop floor plus the
+observed private peak,1GiB desktop/system margin, the full extra KV payload,
+and an additional0.5GiB allowance for Q8's censored peak. Relative to4K/f16,
+16K/f16 adds1.3125GiB and16K/q8_0 adds0.4921875GiB. Counting all that GPU KV
+as possible additional host commitment is an admission assumption, not a claim
+about WDDM accounting or measured resident RAM. Rounded-up gates are in the
+table. These margins cannot guarantee admission remains sufficient as apps vary.
+
+Original measured4K profile bytes and receipts stay unchanged. Future4K runs
+use the fresh `-commit-reviewed` clones; only admission and descriptive metadata
+change. The four16K profiles had no matching ledger references or collected
+attempts when their unrun estimates were raised. Every actual run must preserve
+its full profile snapshot and original-byte SHA. Exact new authorization
+membership is required for the two clones; do not reset the event baseline.
+CPU routes retain their independent gates and remain available for useful work
+when the higher GPU commitment requirements reject admission.
+
 ### Separate CPU quantized-KV pair
 
-The two additional CPU16K/q8_0 profiles are source-supported proposals. They
-remain unrun. The pinned `ggml/src/ggml-cpu/ops.cpp` generic CPU flash-attention
+The Q4 CPU16K/q8_0 profile now completed1K/4K/8K variants; Q8 remains unrun.
+The pinned `ggml/src/ggml-cpu/ops.cpp` generic CPU flash-attention
 kernel uses K-type dot-product traits and V-type conversion to float.
 `ggml-cpu.c` registers q8_0 quantization and q8_0-by-q8_0 dot products;
 `ggml.c` registers q8_0 dequantization. `src/llama-context.cpp` requires flash

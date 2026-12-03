@@ -1,5 +1,43 @@
 # Task log — Local Coding Lab
 
+> Last updated:2026-12-03. Latest dated receipts supersede older active queues.
+
+## Session: 2026-12-03 — plan-ready Qwen9 checkpoint
+
+| Task | Status | Evidence / next action |
+|---|---|---|
+| Confirm Nov10plan and lower-executor handoff | Done | Living expanded plan, exact next-control table and configuration ledger |
+| Qwen9 actual file/Indic source review | Done |6/6files,9/9facts,7/8citations; Indic4/6frozen(punctuation caveat),JSON7/8,codefix9/9isolated,translation6/6AI |
+| Common coding | Partial | First attempt rejected before engine; next fresh run can wait2h for unchanged9GiB RAM/5GiB commit gate |
+| Publish reports and coverage | Done at this checkpoint |271configurations,159sealed attempts,105metrics; all155prior seals/80legacy refs preserved |
+| Broader contexts/quant/engine/model coverage | Pending | Do not infer completion from a prepared profile or reported small test |
+
+**Log 07:25 IST:** All282public tests pass30.733s with explicit Python exit0.
+Six Qwen file-export regression tests pass0.241s; three bounded-wait admission
+tests pass0.005s. Ledger validates;1047relative file links resolve, no URL/anchor
+claim; scriptsPowerShell3parse/0; public audit680files/0. One earlier full-suite
+run exposed the stale historical-CSV/current-ledger assertion, corrected to
+preserve old CSV bytes while verifying every current page. A subsequent OK
+test log had PowerShell stderr exit ambiguity; explicit wrapper now records0.
+No model scores changed by this harness correction. Optional authorization
+hash maps now reject changed profile bytes/malformed maps before collection.
+Last memory snapshot10.010GiB RAM/4.020GiB commit/5922MiB freeVRAM remains below
+the5GiB commit gate. No owner apps closed, no hardware settings changed, no
+paid API calls, model deletion, editor typing or production promotion.
+The source-reviewed ignored waiter is armed only after publication; it waits
+at most7200s, checks every30s and collects qwen9-q4-coding-b at most once.
+It stops for changed profile, expired authorization, foreign engine or new event;
+no automatic retries or generated-code execution. Current raw/stop receipts
+supersede this prepared handoff. Source review/grading is still required after it.
+
+Publication review:183paths are staged from the reviewed campaign scope; the
+file inventory also includes the integrated earlier Nov10work. Standard staged
+whitespace checking flags the frozen CRLF JavaScript evaluator's line endings.
+The `cr-at-eol`-aware check passes; its exact staged blob SHA remains
+8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2.
+The local attributes already disable normalization for that exact frozen file.
+No checker bytes or historical grades were changed to clean up whitespace.
+
 ## 2026-12-02 — expanded campaign execution
 
 Active: research and plan before downloads; evolving configuration/metric ledger;
@@ -30,6 +68,150 @@ CUDA compilation resumed from pinned source with two workers after measured
 compiler-tree review; fresh admission4GiB commit/7GiB RAM and stronger2GiB
 commit stop, source/options unchanged. GPU/context inference and larger-model
 rotation remain pending. No engine is running beside the build.
+
+23:35IST superseding checkpoint: the two-worker CUDA continuation stopped under
+its stricter2GiB commit floor (observed1.796749GiB,88.258s). Its owned tree is
+gone; no compiler error or model-quality conclusion. Context-a subsequently
+rejected before launch at2.316715GiB commit versus3GiB required. Four context
+variants remain unrun. Fresh doctor snapshots still show less than3GiB commit;
+no model or compiler is currently active. Apps, hardware settings and floors
+remain unchanged. A single-worker guard/installer and offline context exporter
+are prepared/source-reviewed but unexecuted, with exact next commands under
+ignored local-data/2026-12-02-expansion. FND01 calculator source/arithmetic audit
+is complete; no UI test or model prediction-error rate is claimed.
+
+23:52IST superseding checkpoint: context-b completed its greeting but exposed a
+collector BOS-token calibration error, preserved unscored. After the native
+tokenizer fix, context-c completed all four 1K variants and stopped normally,
+with no new monitored event. Usage exactly matches measured full-render tokens;
+the repeat reuses 1,055/1,056 tokens. Source review finds zero-to-null and citation
+mapping defects; deterministic export is pending. All159 public offline tests
+and15 focused ignored exporter tests pass. The distinct CPU16K q8-KV ladder is
+now running under the same event baseline and unchanged stop floors. Its actual
+load log confirms952MiB CPU KV and loaded process residency2.969GiB. No build,
+download or grading runs alongside it. CUDA single-worker continuation remains
+prepared, not active. Latest live receipts supersede this snapshot after restart.
+
+3December00:30IST superseding checkpoint:16K/q8 ladder completed twelve variants,
+then timed out during12Kcold prefill at600s. Owned normal stop, no new monitored
+event; three later12Kvariants unrun. Both context reports are now source-reviewed
+and frozen.4K/f16 sourced answers6/7facts,3/6mappings;16K/q8's4Krung7/7facts but
+0/6mappings;8Kfences fail strict JSON. No full ladder accuracy total. KV952MiB,
+sampled resident/private maxima2.997/1.853GiB. Offline176tests pass27.538s;
+exporter17tests passed for published reports,19passed after explicit extended
+support. Public audit549files/0findings; retirement PS parser passes. Common
+coding controller is validated and ready; no model or build active at checkpoint.
+Flint1.1 small4K qualification and HotRod Windows/Linux differences researched;
+these are planned controls, not new model results.
+
+3December00:57IST superseding checkpoint: both CPU4K common coding collections
+completed and were source-reviewed before isolated execution. Q4 and Q8 each
+pass0/4whole tasks; per-check results are11/105,4/34,9/11,3/8 for Q4 and
+39/105,4/34,6/11,2/8 for Q8. All8namespace probes pass. TTL's constructor
+failure prevents its valid operation traces from running; do not count those
+as5,400executed operations. Both normal stops/no new monitored event remain
+separate from quality failures. Portable reviewed grading and13offline tests
+are prepared; those public tests are not yet run. Ledger now204configurations,
+91groups,105sealed attempts,96metrics and31dimensions, preserving80legacy refs.
+Hash-verified split storage passed16focused tests and34ledger tests before this
+import; the full post-import suite remains pending. One-worker CUDA compilation
+is active at15/213remaining build edges, with unchanged source/options and2GiB
+commit stop. No inference, download or grading runs alongside it. CPU Q4's
+803.25MiB repack allocation motivates a separate unrun no-repack control; no
+equal RAM saving is assumed. Flint already used no-repack, so it has no second
+equivalent saving. Current reports do not promote a production/editor model.
+
+3December01:27IST superseding checkpoint: the first one-worker CUDA continuation
+stopped at51/213 because atomic status JSON replacement raised WinError5.
+Minimum sampled available commit was3.698GiB, above its2GiB floor; no compiler
+error or model-quality failure is established. Owned compiler cleanup completed.
+The separate [receipt](../reports/2026-12-03-dhir-cuda-build-status-stop.json)
+retains the evidence. A bounded replacement retry passes5tests including a real
+Windows file lock; a fresh single-b incremental build now runs with unchanged
+source/compiler settings and resource floors. Paged tables5, metadata3 and
+Dhir graph11 focused tests also pass. Native CPU job marker/allocation probes
+pass; its deadline probe exposes a cleanup race and remains preserved. Revised
+source and full offline/native validation are pending after compilation.
+Qwen's official Qwen4 repository query still returns HTTP200 with `[]` at
+3December01:21IST; no local Qwen4 weights or quantization result is invented.
+
+3December01:44IST checkpoint: single-b CUDA compilation finished rc0 in
+580.828s with no remaining compiler process. Installer-a rejected before copy
+because it wrongly required a PE cudart import; source-documented CUDA13.5
+Windows hybrid loading corrected in fresh installer-b. Installed runtime passes
+version4e70a3aa and CUDA0 RTX3080 device smokes. No driver/source options changed.
+Public offline264tests pass30.789s; CPU subset17 focused checks subsequently pass,
+including the new real isolated-Python CLI regression. All four revised native
+Windows Job fixtures pass; earlier deadline failure is preserved. CPU hi-a
+failed before model launch due the isolated import; fresh hi-b completes after
+the fix, cold0.953s. Q4 GPU4K also completes cold0.109s with29/29layers,
+1220.44MiB model and448MiB KV onCUDA0. Both have normal owned stops/no new
+monitored event. These short greetings do not establish coding quality.
+Matched Q8 qualification is next/active; read current receipts before resuming.
+Paged table exports preserve204rows/96metrics and flat MD/CSV byte parity.
+Actual2B Q4/Q8 headers match the new graph contracts. CPU subset installation,
+Flint1.1 V/E and larger-model rotation remain pending; no production promotion.
+
+3December02:04IST checkpoint: pinned CUDA build and installation completed.
+Matched CPU Q4/Q8 greetings complete normally in0.953/0.875s and1.187/1.156s
+(cold/repeat). GPU Q4 completes0.109/0.078s; GPU Q8 completes both replies but
+stops below1GiB available commit (minimum0.995GiB), so it is unqualified.
+No new monitored hardware event; no VRAM OOM or hardware-cause claim.
+Q4 GPU Indic delivers8/8 with2/6strict contracts,5/8JSON and explicitly reused
+byte-identical code5/9; translation6/6AI-only. Common coding receives four fresh
+isolated executions,0/4whole passes:5/105,4/34,7/11,3/8. All4isolation probes
+pass. GPU speed did not fix source/logic defects. Runtime logs confirm29/29
+layers,1220.44MiB weights and448MiB GPUKV. New4K and planned16K admission
+thresholds preserve measured profiles and account for observed commit pressure.
+Ledger221configurations/116sealed attempts/100metrics;105prior seals and80legacy
+references preserved. Four new paged tables retain every column; old pages remain.
+Dhir5B Q4 download completes and actual339tensor shapes/tokenizer scalars/template
+match pinned publisher sources. CPU4K hi qualifies with normal owned stop,
+11.469s load and0.766/0.922s replies,280MiB KV/1771.88MiB CPU_REPACK. Its Indic
+screen is active; read final receipts before resuming. No5B quality score yet.
+Flint CPU subset installed-not-native-qualified; separate V/E controller source
+review and8fake tests pass. Flint weights/V/E remain pending. No production model
+or live editor pass; owner applications and system settings remain untouched.
+
+03 December 02:27 IST checkpoint: Dhir5B Q4 standalone report and reviewed public
+Indic/file/common/context/no-repack receipts are prepared. Strict Indic2/6;
+fresh isolated code8/9; translation4/6 AI-only, native human review pending.
+File-b reads1/6required sources, facts1/9, JSON valid/schema invalid; file-a
+preload commit rejection retained separately. Common coding: intervals26/105,
+TTL4/34, merge3/8; pool screened/unscored. Fresh isolated compile-only probe
+passes and confirms invalid await, without evaluating candidate code or
+changing its frozen null behavior score. Seven syntax-controller and four
+common-export tests pass. CPU4K small supplied-context cold/repeat/edit each
+pass7/7facts,6/6citations; refresh and omission checks pass. This is a1056token
+input fixture, not16K usage or a file-discovery pass.
+Single-flag no-repack hi control: load8.047s, replies0.875/0.578s; sampled
+private0.399GiB versus2.134, RSS2.086 versus4.753; actual280MiBKV unchanged.
+New16K f16/q8 no-repack profiles retain stop floors and original incident
+baseline, with explicit new admission rationale. Original profiles unchanged.
+16Kf16 no-repack ladder is active in dhir5-q4-cpu16k-f16-no-repack-context-a;
+targets1K/4K/8K,600s per case. Do not run tests/graders/builds/downloads beside
+it; inspect final receipt and source-review before quality export. Native
+allocation is1120MiB CPUKV; occupied/resident memory remain distinct.
+Qwen3.5-9B Q4/Q5 next-candidate source card reviewed: stagedC: bytes still
+require verified physicalE: copies, exact artifacttemplate and small-memory
+qualification. Qwen4 hosted release rechecked; no verified local quant.
+Shared experiments source/index updated with measured memory/quality lessons
+through agent-context-maintenance; Claude/Codex routers read, existing pointers
+cover it and adapters unchanged. Shared commit/checks pending. Mainlab complete
+suite previously265pass; fresh ledger/profile/publication checks still pending.
+No production model or new IDE test; no owner apps/system settings changed.
+
+| Owner pointer | Current status | Evidence / remaining work |
+|---|---|---|
+| Verify/try Qwen4 quants | Partial | Hosted release verified; no verified local weights to download |
+| Report and retire older weights | Done for selected files |47,605,385,760bytes retired; exact pins and all evidence preserved |
+| Review new Strata/AirLLM/594B articles | Review done, trials pending |articles.md and December review; source/capacity limits explicit |
+| Assess model-finder tool | Source/arithmetic audit done |FND01 report; no interactive fit test or invented Dhir prediction |
+| Small/Indian models | Partial |Dhir2B Q4/Q8 measured; other family weights/runtime/access gates recorded |
+| Living plan/checklist | Done and maintained |Expanded plan continues Nov10 groups with explicit next steps |
+| Coding/Hindi/context/USP/settings coverage | Partial |Indic/file-tool/context and common4-case coding reviewed; both quants0/4whole coding tasks. Q4GPU quality reported; Q8GPU resource-stopped/unqualified; matched16K controls remain |
+| Code evolving table and defaults | Implemented |221configs/116sealed attempts/100metrics, all80legacy refs; context/common coding imported; bounded hash-verified storage; Flint1.1 artifact variants remain unrun |
+| Per-model reports/tune/rotate/repeat | Partial campaign |Standalone model reports/indexes published; no universal winner |
 
 ## 2026-11-10 21:05 IST — Nov 10 2026 plan
 
@@ -2161,6 +2343,17 @@ No new model hash/build/grading/offline tests overlap these timed requests.
 
 ## Agent Deferred
 
+### 2 December current register
+
+| Item | Deferred on | Status | Reason |
+|---|---|---|---|
+| Dhir native context/cache and common coding |2026-12-02|Small diagnostic coverage done3Dec; larger arms pending|CPU Q4/Q8 and GPUQ4 common4fail; context through8K complete then12Kdeadline. Dhir5 matched16K f16/q8 reported; q8partial. Full12/held-out and remaining precision controls are still separate |
+| Dhir CUDA runtime and actual GPU comparison |2026-12-02|Done3Dec for Q4 qualification/quality; Q8 resource-stopped|Pinned runtime installed and device-qualified; Q4fast but0/4common tasks. Q8commit-floorstop; revised gates retain later settings as unrun |
+| Dhir5B/Param2/Sarvam/Inkling/Flash-HotRod and other Nov10 arms |2026-12-02|Dhir5 Q4 diagnostic done; other arms pending|Dhir5 no promotion; higher precision and remaining models require candidate-specific runtime/access/storage/memory and exact-routing qualification |
+| Qwen9 common coding, context, thinking and Q5 |2026-12-03|Pending memory admission|File/Indic reviewed. Common4 first attempt rejected before load at6.634GiB RAM/2.343GiB commit; current ngl2 gates9/5. N01/N02 drafts are prepared, not authorized or run |
+| Qwen4/Chariot local weights and SarvamEdge artifacts |2026-12-02|Availability unverified|Hosted announcements/tokenizers do not establish downloadable checkpoints |
+| Complete ranking, seeds, held-out tasks and real editor checks |2026-12-02|Not complete|No compatible full finalist; API diagnostics do not prove editor usability; no typing constraint remains |
+
 | Item | Deferred on | Status | Reason |
 |---|---|---|---|
 | Nov10plan execution P0–P7 and actual editor checks |2026-11-10|Planned; not started|Planning-first request; existing no-typing constraint remains |
@@ -2199,6 +2392,16 @@ their dated availability, queue and completion statements are not live state.
 | Chrome DevTools browser_url substitution | 2026-10-17 | Separate editor tooling issue | Deferred outside current campaign |
 
 ## Agent Suggestions
+
+### 2 December current decisions
+
+| Suggestion | Raised on | Priority | Status |
+|---|---|---|---|
+| Finish measured Dhir context and source-use controls before further precision downloads |2026-12-02|High|Done3Dec for documented diagnostic screens; larger/full12 coverage remains explicitly pending |
+| Test HotRod exact routing/prefetch before expert substitutions |2026-12-02|High|Source audit/HR00-05 cards ready; no build/load yet |
+| Keep current RAM/commit admission separate from advertised installed capacity |2026-12-02|High|Applied; calculator source audit records the mismatch without invented prediction errors |
+| Choose the next larger candidate by source accuracy and feasible artifact/runtime, not parameter count |2026-12-02|High|Param2Q4 conditional on conversion/tokenizer qualification; remaining candidates retain explicit gates |
+| Finish Qwen9 common coding before its independent context/GPU/thinking/Q5 controls |2026-12-03|High|File6/6reads and9/9facts justify continued evaluation; no promotion before broader behavior, retention and integration checks |
 
 | Suggestion | Raised on | Priority | Status |
 |---|---|---|---|
@@ -2392,3 +2595,29 @@ queue's accepted controls; changed-condition follow-up needs its own plan.
 
 
 2026-11-10 evening checkpoint: Flint native coding now has9delivered/source-reviewed implementations,1incompleteCSV,2remaining. Money1537.687s, SQLreport366.531s, SQLintervals453.328s, TSvalidation1032.250s; no executable grades yet. Worker pool collecting under exec46387, deep merge follows. Frozen suitehash still d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5. Prepared export_flint_native_completion.py and separate TS sparse-tag diagnostic; neither executed. Five follow-up commands saved in ignored flint-followups-plan.json; no queue armed. Cap4096 profile prepared only. Current SQL fences are formatting misses, not inferred execution failures. GPU diagnosis remains elsewhere.
+
+03 December 03:00 IST checkpoint: Dhir5B matched16K no-repack comparison reviewed and
+published. f16 completes12 variants through8199input,1120MiBKV; q8 completes
+eight1K/4K variants,595MiBKV, then8Kcold hits600s (601.875s owned cancellation),
+three later cases unrun. All completed JSON cases7/7facts6/6citations; incomplete
+quality stays null. Both owned stops normal/no new monitored event. CPU q8
+4Kcold189.922s versus f1676.781s; one paired diagnostic, not general speed proof.
+Ledger now92groups/267configs/155attempts/105metrics/32dimensions; five full
+179-column pages. All116prior seals and80legacy refs preserved; old CSV unchanged.
+Full public280tests pass32.792s; five ignored Qwen exporter tests pass. Public
+audit636files/zero and scriptsPS3parse/zero before newest evidence additions;
+final publication audit/link/diff checks remain due. EOF blank line will be
+normalized in the final append. Shared experiment lessons committed/pushed
+as copilot-configs d37102c, preserving unrelated unstaged November log changes.
+Qwen3.5-9B Q4 copied to physical E: and fully verified twice (5680522464bytes,
+SHA03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8).
+ngl2/CPUf16KV4K/no-repack/no-prefetch/thinkingfalse qualifies:11.969sload,
+hi3.953/4.250s, actual920.63MiB CUDAweights,4486.28MiB mappedCPUweights,
+128MiB CPUattentionKV and50.25MiBrecurrentstate. Greeting private peak2.0833GiB,
+RSS5.3784GiB; no event/normal stop. Current actual-file probe qwen9-q4-file-a
+is collecting under owned exec11414; all six required sources returned, final
+answer still generating/unscored. Append-only tool reuse observed, unlike
+standalone repeatedhi's0cachedtokens. Next: source-gradefile, Indic, common
+coding, matchedcontext/thinking/quant controls subject fresh gates. No editor
+typing, app closure, hardware change, paidAPI, new retirement or production
+promotion. No blanket all-model completion claim.

@@ -358,21 +358,21 @@
       "upstream": "https://huggingface.co/Qwen/Qwen3.5-9B",
       "license": "apache-2.0 (https://huggingface.co/Qwen/Qwen3.5-9B/blob/main/LICENSE)",
       "architecture": "qwen35 (dense hybrid: 32 blocks, Gated DeltaNet linear attention with full attention every 4th block; hidden 4096, FFN 12288, 16 heads / 4 KV heads, head dim 256; native context 262144); supported by b11562 (LLM_ARCH_QWEN35, same arch as the Qwen3.5-0.8B draft)",
-      "thinking": "native boolean enable_thinking only: the embedded template (sha256 75bb500d...) opens <think> only when enable_thinking is true and emits an empty think block otherwise; preserve_thinking is not referenced (accepted and ignored); reasoning before the last user query is always dropped by the template"
+      "thinking": "3-Dec bounded Q5 header review: embedded template SHA256 7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67; explicit native boolean enable_thinking, empty think block when false/undefined. Full Q5 bytes and native behavior remain unverified; no high/xhigh effort result. See docs/model-research/2026-12-03/qwen9-small-memory-plan.md."
     },
     "qwen35-9b-q4": {
-      "name": "Qwen3.5-9B Q4_K_M (unsloth) - apps-open fallback if Q5 cannot fit",
+      "name": "Qwen3.5-9B Q4_K_M (unsloth) - apps-open first qualification arm",
       "filename": "Qwen3.5-9B-Q4_K_M.gguf",
       "remote_filename": "Qwen3.5-9B-Q4_K_M.gguf",
       "bytes": 5680522464,
       "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
-      "status": "9-Nov: prior Claude copy staged on C:; not installed at the E: catalog target, no inference. Full identity verification and E: capacity required before relocation or download. Never download through the legacy c-staging junction.",
+      "status": "3-Dec: existing staged Q4 copied to physical E: catalog target; stream hash and independent persisted-file SHA256 match exact pinned bytes. Source retained. Fresh ngl2/CPU-KV4K no-repack qualification planned; not production and no quality result yet.",
       "repo": "unsloth/Qwen3.5-9B-GGUF",
       "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
       "upstream": "https://huggingface.co/Qwen/Qwen3.5-9B",
       "license": "apache-2.0 (https://huggingface.co/Qwen/Qwen3.5-9B/blob/main/LICENSE)",
       "architecture": "qwen35 (dense hybrid: 32 blocks, Gated DeltaNet linear attention with full attention every 4th block; hidden 4096, FFN 12288, 16 heads / 4 KV heads, head dim 256; native context 262144); supported by b11562 (LLM_ARCH_QWEN35, same arch as the Qwen3.5-0.8B draft)",
-      "thinking": "native boolean enable_thinking only: the embedded template (sha256 75bb500d...) opens <think> only when enable_thinking is true and emits an empty think block otherwise; preserve_thinking is not referenced (accepted and ignored); reasoning before the last user query is always dropped by the template"
+      "thinking": "3-Dec verified Q4 embedded template SHA256 7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67; explicit native boolean enable_thinking, empty think block when false/undefined. First arm explicitly false. Native thinking=true remains a separate unrun control; no high/xhigh effort result. See docs/model-research/2026-12-03/qwen9-small-memory-plan.md."
     },
     "dory-4b-q5": {
       "name": "NVIDIA Nemotron-Labs Dory1.0 4B Q5_K_M (nvidia) - apps-open small-model arm",

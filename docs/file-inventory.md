@@ -13,8 +13,13 @@ The external E: owner instruction/skill updates are logged separately.
 | `AGENTS.md` | Current owner authorization, plan-first execution and report/retire lifecycle. |
 | `CHANGELOG.md` | Versioned campaign/code/evidence changes. |
 | `README.md` | Entry points, measured outcomes and explicit current availability. |
-| `VERSION` | Portable lab version0.13.0. |
+| `VERSION` | Portable lab version0.13.1. |
 | `articles.md` | All supplied article claims, source corrections, local evidence and next tests. |
+| `benchmarks/checks/coding-v1/.gitattributes` | Grader-only expected behavior; excluded from model source allowlists. |
+| `benchmarks/checks/coding-v1/README.md` | Grader-only expected behavior; excluded from model source allowlists. |
+| `benchmarks/checks/coding-v1/evaluate.py` | Grader-only expected behavior; excluded from model source allowlists. |
+| `benchmarks/checks/coding-v1/evaluate_js.cjs` | Grader-only expected behavior; excluded from model source allowlists. |
+| `benchmarks/checks/coding-v1/suite.py` | Grader-only expected behavior; excluded from model source allowlists. |
 | `benchmarks/checks/context-ladder-v1.json` | Grader-only expected behavior; excluded from model source allowlists. |
 | `benchmarks/checks/file-probe-v1.json` | Grader-only expected behavior; excluded from model source allowlists. |
 | `benchmarks/fixtures/context-ladder-v1/README.md` | Frozen synthetic context-ladder-v1 input, source routing, hashes or collection/grading instructions. |
@@ -37,9 +42,41 @@ The external E: owner instruction/skill updates are logged separately.
 | `benchmarks/fixtures/indic-v1/cases.json` | Frozen synthetic indic-v1 input, source routing, hashes or collection/grading instructions. |
 | `benchmarks/fixtures/indic-v1/checks.json` | Frozen synthetic indic-v1 input, source routing, hashes or collection/grading instructions. |
 | `campaign.py` | Validate, expand, seal and render evolving configuration/metric evidence. |
-| `catalog/experiment-ledger.json` | Compact immutable attempt snapshots, settings and explicit pending cells. |
+| `catalog/experiment-ledger-common-v1.parts/attempts-0001.json` | Bounded ledger data part: attempts-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-common-v1.parts/candidates-0001.json` | Bounded ledger data part: candidates-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-common-v1.parts/configurations-0001.json` | Bounded ledger data part: configurations-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-common-v1.parts/configurations-0002.json` | Bounded ledger data part: configurations-0002; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-common-v1.parts/metadata-0001.json` | Bounded ledger data part: metadata-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-common-v1.parts/selection_history-0001.json` | Bounded ledger data part: selection_history-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-dhir5-v1.parts/attempts-0001.json` | Bounded ledger data part: attempts-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-dhir5-v1.parts/attempts-0002.json` | Bounded ledger data part: attempts-0002; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-dhir5-v1.parts/candidates-0001.json` | Bounded ledger data part: candidates-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-dhir5-v1.parts/configurations-0001.json` | Bounded ledger data part: configurations-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-dhir5-v1.parts/configurations-0002.json` | Bounded ledger data part: configurations-0002; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-dhir5-v1.parts/metadata-0001.json` | Bounded ledger data part: metadata-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-dhir5-v1.parts/selection_history-0001.json` | Bounded ledger data part: selection_history-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-gpu-v1.parts/attempts-0001.json` | Bounded ledger data part: attempts-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-gpu-v1.parts/candidates-0001.json` | Bounded ledger data part: candidates-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-gpu-v1.parts/configurations-0001.json` | Bounded ledger data part: configurations-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-gpu-v1.parts/configurations-0002.json` | Bounded ledger data part: configurations-0002; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-gpu-v1.parts/metadata-0001.json` | Bounded ledger data part: metadata-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-gpu-v1.parts/selection_history-0001.json` | Bounded ledger data part: selection_history-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-qwen9-v1.parts/attempts-0001.json` | Bounded ledger data part: attempts-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-qwen9-v1.parts/attempts-0002.json` | Bounded ledger data part: attempts-0002; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-qwen9-v1.parts/candidates-0001.json` | Bounded ledger data part: candidates-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-qwen9-v1.parts/configurations-0001.json` | Bounded ledger data part: configurations-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-qwen9-v1.parts/configurations-0002.json` | Bounded ledger data part: configurations-0002; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-qwen9-v1.parts/metadata-0001.json` | Bounded ledger data part: metadata-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger-qwen9-v1.parts/selection_history-0001.json` | Bounded ledger data part: selection_history-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger.json` | Versioned storage index with ordered parts, byte/hash pins and assembled-data integrity. |
+| `catalog/experiment-ledger.parts/attempts-0001.json` | Bounded ledger data part: attempts-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger.parts/candidates-0001.json` | Bounded ledger data part: candidates-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger.parts/configurations-0001.json` | Bounded ledger data part: configurations-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger.parts/metadata-0001.json` | Bounded ledger data part: metadata-0001; index pins exact bytes/hash and preserves sealed attempts. |
+| `catalog/experiment-ledger.parts/selection_history-0001.json` | Bounded ledger data part: selection_history-0001; index pins exact bytes/hash and preserves sealed attempts. |
 | `catalog/models.json` | Exact candidate artifact/revision/hash pins and availability. |
 | `catalog/runtime.json` | Pinned compatible publisher runtime and complete binary identities. |
+| `cpu_runtime.py` | Pinned CPU-only binary closure, child environment, physical paths and PID/creation-time module observations. |
 | `docs/experiment-ledger.md` | CLI/schema, evidence semantics and serialization/publication limits. |
 | `docs/experiment-matrix.md` | Generated human-readable configuration, metric and coverage table. |
 | `docs/file-inventory.md` | This exact file-by-file publication inventory; older inventories retained. |
@@ -51,9 +88,13 @@ The external E: owner instruction/skill updates are logged separately.
 | `docs/model-research/2026-12-02/dhir-gpu-kv-ladder-design.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: dhir gpu kv ladder design. |
 | `docs/model-research/2026-12-02/dhir-measured.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: dhir measured. |
 | `docs/model-research/2026-12-02/dhir.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: dhir. |
+| `docs/model-research/2026-12-02/flint-release-refresh.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: flint release refresh. |
+| `docs/model-research/2026-12-02/flint-v11-feasibility.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: flint v11 feasibility. |
 | `docs/model-research/2026-12-02/inkling.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: inkling. |
 | `docs/model-research/2026-12-02/qwen4.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: qwen4. |
 | `docs/model-research/2026-12-02/sarvam.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: sarvam. |
+| `docs/model-research/2026-12-03/dhir5-memory-controls.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: dhir5 memory controls. |
+| `docs/model-research/2026-12-03/qwen9-small-memory-plan.md` | Candidate-specific primary-source identity, capabilities, experiment design or reviewed results: qwen9 small memory plan. |
 | `docs/models.md` | Model report index and current interpretation, preserving historical checkpoints. |
 | `docs/prompts.md` | Owner prompt, preflight, decisions and canonical closeout/handoff. |
 | `docs/tasks.md` | Dated completed/pending work and persistent deferred/suggestion records. |
@@ -61,6 +102,7 @@ The external E: owner instruction/skill updates are logged separately.
 | `docs/tasks/2026-10-23-flint/2026-10-23-recursive-flint-v0.8.0.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
 | `docs/tasks/2026-10-26-flash-next/2026-10-26-flash-next-v0.10.0.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
 | `docs/tasks/2026-11-03-master-summary/2026-11-03-all-models-and-combinations-v1.0.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
+| `docs/tasks/2026-11-09-qwen35-9b/2026-11-09-qwen35-9b-v0.11.0.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
 | `docs/tasks/2026-11-10-gemma12/2026-11-10-gemma12-v0.12.0.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
 | `docs/tasks/2026-11-10-plan/2026-11-10-plan-v0.12.1.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
 | `docs/tasks/2026-11-10-tuning/2026-11-10-tuning-v0.12.0.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
@@ -68,16 +110,29 @@ The external E: owner instruction/skill updates are logged separately.
 | `docs/tasks/2026-12-02-dhir/owner-request.txt` | Original owner input retained alongside the single forwardable task/model report. |
 | `docs/tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
 | `docs/tasks/2026-12-02-expanded-campaign/owner-request.txt` | Original owner input retained alongside the single forwardable task/model report. |
+| `docs/tasks/2026-12-03-dhir5/2026-12-03-dhir5-v0.13.0.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
+| `docs/tasks/2026-12-03-dhir5/user-request.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
+| `docs/tasks/2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md` | Standalone task/model report or dated continuation with exact settings, results, bugs and pending work. |
 | `docs/tasks/README.md` | Forwardable campaign/model report index and coverage status. |
+| `experiments/coding/README.md` | Portable reviewed-code grading workflow, isolation, manifest requirements and exact frozen checker provenance. |
+| `experiments/coding/grade_reviewed.py` | Portable reviewed-code grading workflow, isolation, manifest requirements and exact frozen checker provenance. |
+| `experiments/coding/review-manifest.example.json` | Portable reviewed-code grading workflow, isolation, manifest requirements and exact frozen checker provenance. |
+| `experiments/coding/review-manifest.schema.json` | Portable reviewed-code grading workflow, isolation, manifest requirements and exact frozen checker provenance. |
+| `experiments/cpu-memory/README.md` | Bounded Windows CPU-memory qualification helper and source-reviewed commit/ownership contracts; live validation is reported separately. |
+| `experiments/cpu-memory/probe_child.py` | Bounded Windows CPU-memory qualification helper and source-reviewed commit/ownership contracts; live validation is reported separately. |
+| `experiments/cpu-memory/validate_native.py` | Bounded Windows CPU-memory qualification helper and source-reviewed commit/ownership contracts; live validation is reported separately. |
+| `experiments/cpu-memory/windows_job.py` | Bounded Windows CPU-memory qualification helper and source-reviewed commit/ownership contracts; live validation is reported separately. |
 | `experiments/strata/dflash2-pins.json` | Inherited verified draft artifact identity; not a new inference result. |
-| `lab.py` | Inherited Nov10 strict JSON and reasoning-setting conflict admission checks. |
+| `lab.py` | Strict JSON/reasoning admission and exact CPU runtime environment/working-directory verification before native probes. |
 | `profiles/dhir-2b-q4-cpu-16384-q8_0.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/dhir-2b-q4-cpu-16384-telemetry.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/dhir-2b-q4-cpu-16384.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-2b-q4-cpu-4096-no-repack.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/dhir-2b-q4-cpu-4096-telemetry.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/dhir-2b-q4-cpu-4096.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/dhir-2b-q4-gpu-16384-f16.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/dhir-2b-q4-gpu-16384-q8_0.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-2b-q4-gpu-4096-f16-commit-reviewed.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/dhir-2b-q4-gpu-4096-f16.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/dhir-2b-q8-cpu-16384-q8_0.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/dhir-2b-q8-cpu-16384-telemetry.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
@@ -86,13 +141,23 @@ The external E: owner instruction/skill updates are logged separately.
 | `profiles/dhir-2b-q8-cpu-4096.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/dhir-2b-q8-gpu-16384-f16.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/dhir-2b-q8-gpu-16384-q8_0.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-2b-q8-gpu-4096-f16-commit-reviewed.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/dhir-2b-q8-gpu-4096-f16.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-5b-q4-cpu-16384-f16-no-repack.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-5b-q4-cpu-16384-f16.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-5b-q4-cpu-16384-q8_0-no-repack.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-5b-q4-cpu-16384-q8_0.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-5b-q4-cpu-4096-no-repack.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-5b-q4-cpu-4096-telemetry.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-5b-q4-gpu-4096-f16.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/dhir-5b-q8-cpu-4096-telemetry.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/flint-q3xl-native72-cap4096.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/flint-q3xl-native72-res6.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/gemma4-12b-qat-cpukv-res4-72k-off20.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/gemma4-12b-qat-layer32-cpukv-res4-72k-think.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/gemma4-12b-qat-layer32-res3-32k-nothink.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/gemma4-12b-qat-layer32-res3-32k-think.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
+| `profiles/qwen35-9b-q4-gpu2-cpukv4k-no-repack.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/qwen36-q4-res10-core0-64k.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `profiles/qwen36-q4-res7-core0-64k.json` | Exact separately named model/quant/context/KV/placement controls and resource gates; measured only where linked evidence exists. |
 | `reports/2026-11-10-flint-native72-completion.json` | Sanitized evidence/export: flint native72 completion; preserves cohort and limits. |
@@ -102,34 +167,117 @@ The external E: owner instruction/skill updates are logged separately.
 | `reports/2026-11-10-gemma12-public-off.json` | Sanitized evidence/export: gemma12 public off; preserves cohort and limits. |
 | `reports/2026-11-10-gemma12-public-on.json` | Sanitized evidence/export: gemma12 public on; preserves cohort and limits. |
 | `reports/2026-12-02-dhir-cpu-build.json` | Sanitized evidence/export: dhir cpu build; preserves cohort and limits. |
+| `reports/2026-12-02-dhir-cuda-build-resource-stop.json` | Sanitized evidence/export: dhir cuda build resource stop; preserves cohort and limits. |
+| `reports/2026-12-02-dhir-cuda-build.json` | Sanitized evidence/export: dhir cuda build; preserves cohort and limits. |
+| `reports/2026-12-02-dhir-q4-common-coding.json` | Sanitized evidence/export: dhir q4 common coding; preserves cohort and limits. |
+| `reports/2026-12-02-dhir-q4-context-c.json` | Sanitized evidence/export: dhir q4 context c; preserves cohort and limits. |
+| `reports/2026-12-02-dhir-q4-context-capacity.json` | Sanitized evidence/export: dhir q4 context capacity; preserves cohort and limits. |
+| `reports/2026-12-02-dhir-q4-context-harness-stop.json` | Sanitized evidence/export: dhir q4 context harness stop; preserves cohort and limits. |
+| `reports/2026-12-02-dhir-q4-context16k-a.json` | Sanitized evidence/export: dhir q4 context16k a; preserves cohort and limits. |
 | `reports/2026-12-02-dhir-q4-file-capacity.json` | Sanitized evidence/export: dhir q4 file capacity; preserves cohort and limits. |
 | `reports/2026-12-02-dhir-q4-file-probe.json` | Sanitized evidence/export: dhir q4 file probe; preserves cohort and limits. |
 | `reports/2026-12-02-dhir-q4-indic.json` | Sanitized evidence/export: dhir q4 indic; preserves cohort and limits. |
+| `reports/2026-12-02-dhir-q8-common-coding.json` | Sanitized evidence/export: dhir q8 common coding; preserves cohort and limits. |
 | `reports/2026-12-02-dhir-q8-file-probe.json` | Sanitized evidence/export: dhir q8 file probe; preserves cohort and limits. |
 | `reports/2026-12-02-dhir-q8-indic.json` | Sanitized evidence/export: dhir q8 indic; preserves cohort and limits. |
 | `reports/2026-12-02-experiment-matrix.csv` | Sanitized evidence/export: experiment matrix; preserves cohort and limits. |
 | `reports/2026-12-02-flint-postreview-diagnostics.json` | Sanitized evidence/export: flint postreview diagnostics; preserves cohort and limits. |
+| `reports/2026-12-02-flint-v11-release-metadata.json` | Sanitized evidence/export: flint v11 release metadata; preserves cohort and limits. |
 | `reports/2026-12-02-legacy-scorecard.json` | Sanitized evidence/export: legacy scorecard; preserves cohort and limits. |
 | `reports/2026-12-02-model-retirement.json` | Sanitized evidence/export: model retirement; preserves cohort and limits. |
+| `reports/2026-12-03-dhir-cpu-gpu-greetings.json` | Sanitized evidence/export: 2026 12 03 dhir cpu gpu greetings; preserves cohort and limits. |
+| `reports/2026-12-03-dhir-cuda-build-status-stop.json` | Sanitized evidence/export: 2026 12 03 dhir cuda build status stop; preserves cohort and limits. |
+| `reports/2026-12-03-dhir-q4-gpu-common-coding.json` | Sanitized evidence/export: 2026 12 03 dhir q4 gpu common coding; preserves cohort and limits. |
+| `reports/2026-12-03-dhir-q4-gpu-indic.json` | Sanitized evidence/export: 2026 12 03 dhir q4 gpu indic; preserves cohort and limits. |
+| `reports/2026-12-03-dhir5-q4-common-coding.json` | Sanitized evidence/export: 2026 12 03 dhir5 q4 common coding; preserves cohort and limits. |
+| `reports/2026-12-03-dhir5-q4-context-cpu4k.json` | Sanitized evidence/export: 2026 12 03 dhir5 q4 context cpu4k; preserves cohort and limits. |
+| `reports/2026-12-03-dhir5-q4-context16k-f16-no-repack.json` | Sanitized evidence/export: 2026 12 03 dhir5 q4 context16k f16 no repack; preserves cohort and limits. |
+| `reports/2026-12-03-dhir5-q4-context16k-q8-no-repack.json` | Sanitized evidence/export: 2026 12 03 dhir5 q4 context16k q8 no repack; preserves cohort and limits. |
+| `reports/2026-12-03-dhir5-q4-file-probe.json` | Sanitized evidence/export: 2026 12 03 dhir5 q4 file probe; preserves cohort and limits. |
+| `reports/2026-12-03-dhir5-q4-indic.json` | Sanitized evidence/export: 2026 12 03 dhir5 q4 indic; preserves cohort and limits. |
+| `reports/2026-12-03-dhir5-q4-repack-greetings.json` | Sanitized evidence/export: 2026 12 03 dhir5 q4 repack greetings; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-dhir5/index.md` | Sanitized evidence/export: index; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-dhir5/manifest.json` | Sanitized evidence/export: manifest; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-dhir5/page-0001.csv` | Sanitized evidence/export: page 0001; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-dhir5/page-0001.md` | Sanitized evidence/export: page 0001; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-dhir5/page-0002.csv` | Sanitized evidence/export: page 0002; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-dhir5/page-0002.md` | Sanitized evidence/export: page 0002; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-dhir5/page-0003.csv` | Sanitized evidence/export: page 0003; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-dhir5/page-0003.md` | Sanitized evidence/export: page 0003; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-dhir5/page-0004.csv` | Sanitized evidence/export: page 0004; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-dhir5/page-0004.md` | Sanitized evidence/export: page 0004; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-dhir5/page-0005.csv` | Sanitized evidence/export: page 0005; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-dhir5/page-0005.md` | Sanitized evidence/export: page 0005; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-gpu/index.md` | Sanitized evidence/export: index; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-gpu/manifest.json` | Sanitized evidence/export: manifest; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-gpu/page-0001.csv` | Sanitized evidence/export: page 0001; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-gpu/page-0001.md` | Sanitized evidence/export: page 0001; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-gpu/page-0002.csv` | Sanitized evidence/export: page 0002; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-gpu/page-0002.md` | Sanitized evidence/export: page 0002; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-gpu/page-0003.csv` | Sanitized evidence/export: page 0003; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-gpu/page-0003.md` | Sanitized evidence/export: page 0003; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-gpu/page-0004.csv` | Sanitized evidence/export: page 0004; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-gpu/page-0004.md` | Sanitized evidence/export: page 0004; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-qwen9/index.md` | Sanitized evidence/export: index; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-qwen9/manifest.json` | Sanitized evidence/export: manifest; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-qwen9/page-0001.csv` | Sanitized evidence/export: page 0001; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-qwen9/page-0001.md` | Sanitized evidence/export: page 0001; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-qwen9/page-0002.csv` | Sanitized evidence/export: page 0002; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-qwen9/page-0002.md` | Sanitized evidence/export: page 0002; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-qwen9/page-0003.csv` | Sanitized evidence/export: page 0003; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-qwen9/page-0003.md` | Sanitized evidence/export: page 0003; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-qwen9/page-0004.csv` | Sanitized evidence/export: page 0004; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-qwen9/page-0004.md` | Sanitized evidence/export: page 0004; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-qwen9/page-0005.csv` | Sanitized evidence/export: page 0005; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables-qwen9/page-0005.md` | Sanitized evidence/export: page 0005; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables/index.md` | Sanitized evidence/export: index; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables/manifest.json` | Sanitized evidence/export: manifest; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables/page-0001.csv` | Sanitized evidence/export: page 0001; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables/page-0001.md` | Sanitized evidence/export: page 0001; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables/page-0002.csv` | Sanitized evidence/export: page 0002; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables/page-0002.md` | Sanitized evidence/export: page 0002; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables/page-0003.csv` | Sanitized evidence/export: page 0003; preserves cohort and limits. |
+| `reports/2026-12-03-experiment-tables/page-0003.md` | Sanitized evidence/export: page 0003; preserves cohort and limits. |
+| `reports/2026-12-03-qwen35-9b-q4-coding-admission.json` | Sanitized evidence/export: 2026 12 03 qwen35 9b q4 coding admission; preserves cohort and limits. |
+| `reports/2026-12-03-qwen35-9b-q4-file-probe.json` | Sanitized evidence/export: 2026 12 03 qwen35 9b q4 file probe; preserves cohort and limits. |
+| `reports/2026-12-03-qwen35-9b-q4-greetings.json` | Sanitized evidence/export: 2026 12 03 qwen35 9b q4 greetings; preserves cohort and limits. |
+| `reports/2026-12-03-qwen35-9b-q4-indic.json` | Sanitized evidence/export: 2026 12 03 qwen35 9b q4 indic; preserves cohort and limits. |
+| `reports/2026-12-03-windows-job-validation.json` | Sanitized evidence/export: 2026 12 03 windows job validation; preserves cohort and limits. |
 | `research/releases/2026-12-02-candidate-verification.md` | Dated source verification, article claims/corrections and controlled follow-up hypotheses. |
 | `research/reviews/2026-11-10-release-and-tuning.md` | Dated source verification, article claims/corrections and controlled follow-up hypotheses. |
 | `research/reviews/2026-12-02-articles.md` | Dated source verification, article claims/corrections and controlled follow-up hypotheses. |
+| `research/reviews/2026-12-02-fit-calculator-calibration.md` | Dated source verification, article claims/corrections and controlled follow-up hypotheses. |
 | `scripts/collect_indic_v1.py` | Frozen eight-question requests, complete streams and no automatic execution. |
+| `scripts/dhir_graph_contract.py` | Pinned graph/header contracts and rejection of conflicting native-context overrides before collection. |
+| `scripts/gguf_metadata.py` | Bounded GGUF header inspection with optional tokenizer scalar observations; vocabulary arrays remain excluded. |
 | `scripts/grade_indic_v1.py` | Strict schema/semantic checks, separate manual and isolated-code review. |
+| `scripts/qwen35_graph_contract.py` | Exact Qwen3.5-9B Q4/Q5 header, graph, template and runtime contract; no long-context or higher-quant score inferred. |
 | `scripts/retire-model-files.ps1` | Exact-file hash/report-verified retirement with recoverable receipts. |
+| `scripts/run_coding_candidate.py` | Owned frozen-question coding collection with exact token reserves, provenance and explicit normal stop. |
 | `scripts/run_context_ladder_candidate.py` | Rendered-token context ladder, cache variants and separate memory observations. |
 | `scripts/run_file_probe_candidate.py` | Frozen allowlisted actual file-read collection with grader exclusion. |
 | `scripts/run_indic_candidate.py` | One owned native server, fresh admission, collection and normal stop. |
 | `tests/test_campaign_ledger.py` | Offline regression checks for campaign ledger. |
+| `tests/test_campaign_storage.py` | Offline regression checks for campaign storage. |
+| `tests/test_campaign_tables.py` | Offline regression checks for campaign tables. |
+| `tests/test_coding_candidate_controller.py` | Offline regression checks for coding candidate controller. |
+| `tests/test_common_coding_reviewed.py` | Offline regression checks for common coding reviewed. |
 | `tests/test_context_ladder_controller.py` | Offline regression checks for context ladder controller. |
+| `tests/test_cpu_runtime.py` | Offline regression checks for cpu runtime. |
+| `tests/test_dhir_graph_contract.py` | Offline regression checks for dhir graph contract. |
 | `tests/test_file_probe_controller.py` | Offline regression checks for file probe controller. |
+| `tests/test_gguf_metadata.py` | Offline regression checks for gguf metadata. |
 | `tests/test_indic_collector.py` | Offline regression checks for indic collector. |
 | `tests/test_indic_controller.py` | Offline regression checks for indic controller. |
 | `tests/test_indic_grader.py` | Offline regression checks for indic grader. |
 | `tests/test_lab.py` | Offline regression checks for lab. |
+| `tests/test_qwen35_collector_dispatch.py` | Offline regression checks for qwen35 collector dispatch. |
+| `tests/test_qwen35_graph_contract.py` | Offline regression checks for qwen35 graph contract. |
 | `tests/test_reasoning_settings.py` | Offline regression checks for reasoning settings. |
+| `tests/test_receipt_checkpoint.py` | Offline regression checks for receipt checkpoint. |
+| `tests/test_windows_job_stage.py` | Offline regression checks for windows job stage. |
 
-Inventory contains118 public changed/new files at this checkpoint.
+Inventory contains266 public changed/new files at this checkpoint.
 
 <!-- DEC2-INVENTORY-END -->
 

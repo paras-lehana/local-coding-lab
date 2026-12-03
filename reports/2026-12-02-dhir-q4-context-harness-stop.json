@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "run_id": "dhir-q4-cpu4k-context-b",
+  "outcome": "harness-error",
+  "raw_status": "failed",
+  "fixture_id": "context-ladder-v1",
+  "cohort": "diagnostic",
+  "model": {
+    "name": "Dhir-2B Q4_K_M",
+    "repo": "zenteiq-ai/Dhir-2B-GGUF",
+    "revision": "47ec37e770738564032c7216d0223a2d349ef792",
+    "filename": "Dhir-2B-Q4_K_M.gguf",
+    "bytes": 1286077216,
+    "sha256": "c3c36fe99e06fc768eac5a441359785188d6be621f5beb7b5b12a0b55a57dfeb",
+    "license": "apache-2.0",
+    "architecture": "dhir"
+  },
+  "runtime": {
+    "repository": "zenteiq-research/llama.cpp",
+    "commit": "4e70a3aa6f6f3511aff4985b4e45c1f88929651c",
+    "backend": "CPU only",
+    "binary_sha256": {
+      "llama-server.exe": "343768f0fd6fdb785e0cfa83f9576502d39deaa4b1a67e469e36938f444ef6ea",
+      "ggml-base.dll": "4af761b17be31e73dc1c1602a4172c4b80740ce3ac0a438a182ec17a5ba25b59",
+      "ggml-cpu.dll": "7fa5ca204ab68518a4d4817715044ebee61a542abeee5fda18a43f2271d4ed4f",
+      "ggml.dll": "bb7b5b75ac458700c0928a1d1b91cdcbe5633f72aadc88ec725c8ae2d8b97d61",
+      "llama-common.dll": "fc4f665f00b8c079c45b8a493745083352d51c3718d5e1c8d10e7d119abf6a8c",
+      "llama-server-impl.dll": "b7f470ddbe537f47bcbfff8626e7b1c4eac2f2eb500ddb4b6e66a886310ebeb6",
+      "llama.dll": "2c1c4dc8980209986ee360157d234497819d49e132b85c68b280f10271387614",
+      "mtmd.dll": "c2e95fbd8bc4de51f296e84fcc62960f1b3247322fe48cfa5ce78bff038788a0"
+    }
+  },
+  "profile": "dhir-2b-q4-cpu-4096-telemetry",
+  "profile_sha256": "84d653250241ae749bbaa1ac07fc39bcb4a183da14cb1da52d7b1562b2839f65",
+  "server_args": [
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--cpu-mask",
+    "0x5554",
+    "--cpu-strict",
+    "1",
+    "--cpu-mask-batch",
+    "0x5554",
+    "--batch-size",
+    "128",
+    "--ubatch-size",
+    "128",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--jinja",
+    "--predict",
+    "2048",
+    "--temp",
+    "0",
+    "--top-p",
+    "1",
+    "--top-k",
+    "0",
+    "--min-p",
+    "0",
+    "--repeat-penalty",
+    "1",
+    "--cache-ram",
+    "0",
+    "--fit",
+    "off",
+    "--timeout",
+    "1200",
+    "--metrics",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "requested_context_cases": [
+    "1024-cold",
+    "1024-repeat",
+    "1024-middle-edit",
+    "1024-omitted-history"
+  ],
+  "not_run": [
+    "1024-cold",
+    "1024-repeat",
+    "1024-middle-edit",
+    "1024-omitted-history"
+  ],
+  "requested_context_controls": {
+    "context_tokens": 4096,
+    "target_input_tokens": [
+      1024
+    ],
+    "output_tokens": 1024,
+    "context_margin": 128,
+    "deadline_seconds_per_request": 600.0,
+    "whole_job_seconds": 10800.0,
+    "seed": 73,
+    "temperature": 0
+  },
+  "engine_started": true,
+  "greeting_completed": true,
+  "context_cases_started": false,
+  "context_cases": [],
+  "context_quality_score": null,
+  "preflight": {
+    "time": 1796235060.857745,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 10.486763000488281,
+    "commit_limit_gib": 92.90972518920898,
+    "commit_available_gib": 4.049598693847656,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 5457.0,
+    "gpu_c": 34.47,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "postflight": {
+    "time": 1796235073.2243505,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 10.563671112060547,
+    "commit_limit_gib": 92.90972518920898,
+    "commit_available_gib": 4.012683868408203,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 5461.0,
+    "gpu_c": 34.47,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "load_to_readiness_seconds": 7.842999999993481,
+  "greeting": {
+    "request_payload": {
+      "model": "dhir-lab",
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 64,
+      "temperature": 0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "messages": [
+        {
+          "role": "user",
+          "content": "hi"
+        }
+      ]
+    },
+    "completed_answer": "Hi there! How can I help you today?",
+    "finish_reason": "stop",
+    "worker_returncode": 0,
+    "worker_request_seconds": 0.8129999999946449,
+    "controller_case_seconds": 1.547000000020489,
+    "first_content_seconds": 0.14100000000325963,
+    "server_reported_usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 6,
+      "total_tokens": 15,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "server_reported_timings": {
+      "cache_n": 0,
+      "prompt_n": 6,
+      "prompt_ms": 104.964,
+      "prompt_per_token_ms": 17.494,
+      "prompt_per_second": 57.16245569909683,
+      "predicted_n": 9,
+      "predicted_ms": 667.929,
+      "predicted_per_token_ms": 83.491125,
+      "predicted_per_second": 11.977320942794819
+    },
+    "collector_rendered_count": 5,
+    "collector_tokenizer_policy": "rendered; add_special=false; parse_special=true",
+    "rendered_prompt_sha256": "fbd3e25656aa28663e8c9e1d12b1cff9f9f46e8e7cb204a47005ba71825d19db",
+    "token_count_calibrated": false,
+    "observed_cached_tokens": 0,
+    "cold_cache_control_verified": true,
+    "correctness_grading": "not performed; ordinary greeting completion only"
+  },
+  "stop_classification": {
+    "raw_reason": "RuntimeError: Greeting incomplete under its declared caps",
+    "reviewed_reason": "Greeting completed normally, but collector token calibration disagreed5 versus6; fail-closed controller stopped before all context variants.",
+    "source_policy": {
+      "collector": "Rendered prompt tokenization used add_special=false, parse_special=true.",
+      "server": "Pinned ordinary completion path tokenizes string prompts with add_special=true and parse_special=true; the loaded Dhir metadata enables BOS.",
+      "model_add_bos": true,
+      "model_bos_token_id": 2,
+      "source_url": "https://github.com/zenteiq-research/llama.cpp/blob/4e70a3aa6f6f3511aff4985b4e45c1f88929651c/tools/server/server-context.cpp#L5379",
+      "tokenizer_url": "https://github.com/zenteiq-research/llama.cpp/blob/4e70a3aa6f6f3511aff4985b4e45c1f88929651c/tools/server/server-common.cpp#L991"
+    },
+    "correction_boundary": "Next collector must match the actual runtime tokenization policy and revalidate server usage. No arbitrary +1 correction, changed old receipt or silent relabeling."
+  },
+  "allocation": {
+    "device": "CPU",
+    "k_type": "f16",
+    "v_type": "f16",
+    "cells": 4096,
+    "layers": 28,
+    "total_mib": 448,
+    "k_mib": 224,
+    "v_mib": 224,
+    "evidence": {
+      "status": "observed",
+      "log": "server\\runs\\server-20261202-234104\\server.log",
+      "log_sha256_at_capture": "6f12c7092d461cc632fddd8e28e604abdbe20ec20d78e206baf0938545280454",
+      "lines": [
+        {
+          "line": 241,
+          "text": "0.01.577.520 I llama_kv_cache:        CPU KV buffer size =   448.00 MiB"
+        },
+        {
+          "line": 242,
+          "text": "0.01.577.532 I llama_kv_cache: size =  448.00 MiB (  4096 cells,  28 layers,  1/1 seqs), K (f16):  224.00 MiB, V (f16):  224.00 MiB"
+        }
+      ],
+      "note": "Allocation log evidence only; no physical used-byte gauge or attribution of system-memory deltas"
+    },
+    "limitation": "Observed fixed allocation only; no populated ladder, physical residency growth or retention result."
+  },
+  "stop": {
+    "status": "requested_stop",
+    "launcher_returncode": 0,
+    "new_monitored_hardware_event": false,
+    "limitation": "Short monitored interval; not hardware stability certification."
+  },
+  "started_utc": "2026-12-02T18:10:56.634832+00:00",
+  "finished_utc": "2026-12-02T18:11:13.286586+00:00",
+  "fixture_pins": {
+    "files": {
+      "facts.json": "fbc66f72e2f4e03f928c185dda5799af46f40adc78785a5fd8c3a2f145657613",
+      "prompt.txt": "d05482ee5617cd17e9d1f42fdbc79fc5a42e0882fe371df6944b6b364c1129ea"
+    },
+    "grader_only_sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8",
+    "fingerprints_sha256": "91d17878e9fe0aafbb44de1d59bb27dbc09e9b043418d7d6aa9c8b54bf578b44",
+    "delivery": "inline supplied sources; no file tools"
+  },
+  "collection_code_sha256": {
+    "scripts\\run_context_ladder_candidate.py": "03d0752ad1afb846722a29b1af2e47b830fe048ab90c7db986726f7eacac7d97",
+    "scripts\\run_indic_candidate.py": "3b3733b55760474a1d712dcf2cb149ae7562b5b74381183df2db81840b9aeb21",
+    "scripts\\run_file_probe_candidate.py": "36a7ac35520e705361980c24aec4f5a0dc8984582ec542a8674d004fd86a37ae",
+    "lab.py": "bf955d52c06a147c6cd2ebf086e0b3d6a17df48d3ebbd73ee0d9058b42c883bc",
+    "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+    "experiments\\flint\\collect_coding.py": "b4c459a9f50b11e0ada9bd59397efdae1a8cfb2ec6d4403a5bff6eb934099247"
+  },
+  "evidence": [
+    {
+      "path": "local-data/2026-12-02-expansion/dhir-q4-cpu4k-context-b/owned-context-ladder.json",
+      "sha256": "9cb2bfb94df7fdde7aada04bf28a2da1d4ec6a6d9234579a8e427dfb3ef16ba1",
+      "description": "Original controller stop, actual greeting and all context cases unrun."
+    },
+    {
+      "path": "local-data/2026-12-02-expansion/dhir-q4-cpu4k-context-b/cases/greeting/request.json",
+      "sha256": "4fca171f9349ccaaeb0746870b74fa1c0e9c4d6e81c2d42643151edec756df14",
+      "description": "Actual cold greeting request."
+    },
+    {
+      "path": "local-data/2026-12-02-expansion/dhir-q4-cpu4k-context-b/cases/greeting/tokens.json",
+      "sha256": "5e7faa2b52cc873dc0613afd400092735760230b85b9a94a4edda4bda2d9443f",
+      "description": "Five-token collector count and explicit add_special=false policy."
+    },
+    {
+      "path": "local-data/2026-12-02-expansion/dhir-q4-cpu4k-context-b/cases/greeting/response.json",
+      "sha256": "79a4880f6a8dfaa27172f5a5150b75961e214a210e7e0f413dbd4009ab94e6f8",
+      "description": "Completed response with server-reported six prompt tokens."
+    },
+    {
+      "path": "local-data/2026-12-02-expansion/dhir-q4-cpu4k-context-b/server/runs/server-20261202-234104/server.log",
+      "sha256": "6f12c7092d461cc632fddd8e28e604abdbe20ec20d78e206baf0938545280454",
+      "description": "Observed448MiB CPU KV and Dhir BOS metadata; exact local runtime log."
+    }
+  ],
+  "limitations": [
+    "The raw reason says greeting incomplete, but the response itself completed: the harness calibration failed, not generation.",
+    "No accuracy, citation, changed-context or omitted-history score exists because all four ladder variants are unrun.",
+    "Load latency, ordinary greeting time and allocation observations remain valid with their stated scope.",
+    "The tokenization-policy fix requires a new controller hash and fresh run; this record is immutable."
+  ]
+}

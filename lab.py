@@ -21,6 +21,11 @@ import urllib.request
 import zipfile
 
 ROOT = Path(__file__).resolve().parent
+# The owned launcher uses Python -I, which omits the script directory. Import
+# this trusted sibling explicitly ahead of any ambient working-directory path.
+sys.path.insert(0, str(ROOT))
+import cpu_runtime  # noqa: E402
+
 GIB = 1024 ** 3
 # Lab default stop floors (skill evaluation.md). A profile may raise them, never lower them:
 # 0.5 GiB floors let available RAM reach 0.42 GiB under the owner's apps on 3 Nov.
@@ -529,6 +534,8 @@ def process_gpu_snapshot(pid: int) -> dict:
 
 def runtime_environment(runtime: Path, profile: dict) -> tuple[dict, dict | None]:
     """Require an explicit identity for the isolated mmap-prefetch experiment."""
+    if cpu_runtime.is_cpu_variant(profile):
+        raise ValueError('CPU variant requires verified native environment AND cwd')
     env = dict(os.environ)
     env.pop('LLAMA_LAB_NO_MMAP_PREFETCH', None)
     env['LLAMA_ARG_CHAT_TEMPLATE_KWARGS'] = json.dumps(profile['template_kwargs'])
@@ -601,20 +608,37 @@ def run_server(args: argparse.Namespace, data: Path) -> None:
     check_single_server()
     with socket.socket() as probe:
         probe.bind(("127.0.0.1", args.port))
+    # Only the explicit CPU subset needs this new early identity/closure gate.
+    # Other variants retain their existing probe and environment behavior.
+    cpu_context = None
+    native_options = {}
+    if cpu_runtime.is_cpu_variant(profile):
+        cpu_context = cpu_runtime.prepare(
+            runtime, profile, read_json(ROOT / 'catalog/runtime.json'))
+        native_options = cpu_context.options()
     help_text = subprocess.run([str(executables[0]), "--help"], capture_output=True,
-                               text=True, encoding="utf-8", errors="replace", timeout=30)
+                               text=True, encoding="utf-8", errors="replace", timeout=30,
+                               **native_options)
+    if cpu_context is not None and help_text.returncode != 0:
+        raise ValueError('CPU runtime help probe failed')
     for flag in profile["args"]:
         if flag.startswith("--") and flag not in help_text.stdout + help_text.stderr:
             raise ValueError(f"Runtime does not advertise {flag}")
     version = subprocess.run([str(executables[0]), "--version"], capture_output=True,
-                             text=True, encoding="utf-8", errors="replace", timeout=30)
+                             text=True, encoding="utf-8", errors="replace", timeout=30,
+                             **native_options)
+    if cpu_context is not None and version.returncode != 0:
+        raise ValueError('CPU runtime version probe failed')
     runtime_catalog = read_json(ROOT / "catalog/runtime.json")
     reviewed = [runtime_catalog["commit"][:9]] + [
         alternate["commit"][:9] for alternate in runtime_catalog.get("reviewed_alternates", [])]
     if not any(commit in version.stdout + version.stderr for commit in reviewed):
         raise ValueError("Runtime commit is not the pinned b11562 or a reviewed alternate; "
                          "add a hash-verified entry to catalog/runtime.json reviewed_alternates")
-    env, variant = runtime_environment(runtime, profile)
+    if cpu_context is None:
+        env, variant = runtime_environment(runtime, profile)
+    else:
+        env, variant = cpu_context.env, cpu_context.manifest
     run_dir = data / "runs" / time.strftime("server-%Y%m%d-%H%M%S")
     run_dir.mkdir(parents=True, exist_ok=False)
     save_json(run_dir / "launch.json", {"command": command, "profile": profile,
@@ -627,7 +651,9 @@ def run_server(args: argparse.Namespace, data: Path) -> None:
     try:
         with (run_dir / "server.log").open("wb") as log:
             child = subprocess.Popen(command, stdout=log, stderr=log, env=env,
-                                     creationflags=subprocess.CREATE_NO_WINDOW)
+                                     creationflags=subprocess.CREATE_NO_WINDOW,
+                                     **({'cwd': str(cpu_context.runtime)}
+                                        if cpu_context is not None else {}))
             startup_watch_until = time.monotonic() + 120
             if profile.get('working_set_limit_gib') is not None:
                 save_json(run_dir / 'working-set-limit.json',

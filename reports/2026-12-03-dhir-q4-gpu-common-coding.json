@@ -1,0 +1,388 @@
+{
+  "schema_version": 1,
+  "status": "reviewed-four-case-diagnostic",
+  "report_date": "2026-12-03",
+  "reviewed_utc": "2026-12-02T20:21:02.854121+00:00",
+  "run_id": "dhir-q4-gpu4k-common-a",
+  "model": {
+    "name": "Dhir-2B Q4_K_M",
+    "repo": "zenteiq-ai/Dhir-2B-GGUF",
+    "revision": "47ec37e770738564032c7216d0223a2d349ef792",
+    "filename": "Dhir-2B-Q4_K_M.gguf",
+    "bytes": 1286077216,
+    "sha256": "c3c36fe99e06fc768eac5a441359785188d6be621f5beb7b5b12a0b55a57dfeb",
+    "upstream": "https://huggingface.co/zenteiq-ai/Dhir-2B",
+    "license": "apache-2.0",
+    "architecture": "dhir",
+    "required_runtime": "zenteiq-research/llama.cpp 4e70a3aa6f6f3511aff4985b4e45c1f88929651c"
+  },
+  "profile_name": "dhir-2b-q4-gpu-4096-f16",
+  "profile_sha256": "75d1e07db864aef8189d7dfb70012e8bf2db8da0b830449b15d64db51a1716d4",
+  "runtime_binary_sha256": {
+    "llama-server.exe": "0cb59a382fdfe2afae78903000627d7f928bd9f2c85483d4ece6794e57f6b053",
+    "cublas64_13.dll": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da",
+    "cublasLt64_13.dll": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f",
+    "ggml-base.dll": "e12cf33c2a0cbfbb356164e5b72f0ca5ace03d46fe7ee902fc041d616245a055",
+    "ggml-cpu.dll": "f07105a8c9b3bfa809876210ccd17206dc6d3cc18c79e08d95ca2126349473c7",
+    "ggml-cuda.dll": "3e56c59a11a7ac6eb821f510f930656282ed4dee8281824d8d305a108b428e1d",
+    "ggml.dll": "023ed342bcf089fd2e3e46493f6f8fae668f01b1a2917f60df72e1e54c0b935c",
+    "llama-common.dll": "c960e9f7012e6719ea9da2fb7158985f572ee45948d526eb0beb800075c5bb84",
+    "llama-server-impl.dll": "559f2f09917d8a00335187ff0bc5e77439a1f5a66aa7ff3b264309ad95af59c8",
+    "llama.dll": "744ea5198990e5b39b7ce8c2fc44f9e729f39c2d9f4e6cd91e8da21c85eeb3f7",
+    "mtmd.dll": "bd7df6be16402524ab48c131c6e0359492a7cd6191700fe29d9e7cbaf7fabb8d"
+  },
+  "settings": {
+    "profile_args": [
+      "--gpu-layers",
+      "29",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--batch-size",
+      "128",
+      "--ubatch-size",
+      "128",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "f16",
+      "--cache-type-v",
+      "f16",
+      "--jinja",
+      "--predict",
+      "2048",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "effective_context_tokens": 4096,
+    "native_context_tokens": 16384,
+    "offloaded_layers": 29,
+    "request_sampling": {
+      "temperature": 0.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0,
+      "seed": 73
+    },
+    "max_output_tokens": 2048,
+    "whole_case_deadline_seconds": 1200.0,
+    "reasoning": "native nothink",
+    "reasoning_effort": null,
+    "tool_calls": false,
+    "cache_prompt": false
+  },
+  "cohort": "diagnostic-frozen-coding-questions",
+  "completion": {
+    "requested": 4,
+    "completed": 4,
+    "not_run": []
+  },
+  "subset_task_passes": {
+    "passed": 0,
+    "total": 4
+  },
+  "overall_twelve_task_score": null,
+  "weighted_campaign_score": null,
+  "lifecycle": {
+    "load_seconds": 7.2039999999979045,
+    "started_utc": "2026-12-02T20:17:09.519132+00:00",
+    "finished_utc": "2026-12-02T20:17:30.804234+00:00",
+    "owned_stop": "requested_stop",
+    "launcher_returncode": 0,
+    "new_hardware_event": false
+  },
+  "memory": {
+    "logged_buffers": {
+      "cuda_model_mib": [
+        1220.44
+      ],
+      "cuda_kv_mib": [
+        448.0
+      ],
+      "cuda_compute_mib": [
+        17.0
+      ],
+      "cpu_mapped_model_mib": [
+        210.0
+      ],
+      "cuda_host_compute_mib": [
+        5.0
+      ]
+    },
+    "samples": 11,
+    "max_sampled_process_working_set_gib": 1.6195259094238281,
+    "max_sampled_process_private_gib": 2.4301109313964844,
+    "min_sampled_available_ram_gib": 8.154499053955078,
+    "min_sampled_available_commit_gib": 2.484912872314453,
+    "min_sampled_free_vram_mib": 3412.0,
+    "interpretation": "Literal allocation logs and sampled counters. GPU/system deltas include other apps; reserved KV is not occupied history or unique resident RAM."
+  },
+  "grading": {
+    "reviewer": "Codex source review; not native-human evaluation",
+    "adapter_sha256": "396458ceae2354357464342547d266d4ca5afff50517a4d6b6f05098ea29bfc1",
+    "grader_pins": {
+      "suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+      "python": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+      "javascript": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+      "isolation": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9"
+    },
+    "node_sha256": "67ca5783febb8bf85736c79fcdd92c8d6d465a0eb2a082672bcdfa76a506751c",
+    "isolation": "Fresh sequential WSL bubblewrap execution after engine stop; all4namespace probes passed.",
+    "code_grade_reused": false,
+    "count_policy": "Check records are not equally weighted operations; constructor failures stop traces before operations."
+  },
+  "provenance": {
+    "controller_sha256": "4e300253a28cd9368f682e318cc6e146651c9a791172f8ee50ca09adfaf26929",
+    "collector_sha256": "509e8ef54b3388b2aac288ef5b7d6db6c6bfade48ee8d877a09c8f671056c5d5",
+    "review_sha256": "91edacecf92bd8f0e0d661159fe3f989f5535dbe04f40a0d6fe362bf3b53e0c3",
+    "grading_receipt_sha256": "733b9ae27460ca38f0feef84bfc523045cb36e8485e6a7d000d6ea71ba7e4063",
+    "server_log_sha256": "bdf166b1ba849d6a77a745304f52a0666c3f7b2a3f5359128bb01977d6f5b9b9",
+    "memory_samples_sha256": "df169d819b05fc311fa3ed8619ad43d0042fd701cd55b69f340418aa9031bdd9",
+    "stop_receipt_sha256": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4"
+  },
+  "tasks": [
+    {
+      "task": "intervals",
+      "completion": "complete",
+      "format": {
+        "only_source_observed": true,
+        "source_selection": {
+          "kind": "whole-answer"
+        }
+      },
+      "behavior": {
+        "task_pass": false,
+        "checks_passed": 5,
+        "checks_run": 105,
+        "observation": "Overlap expands bounds instead of subtracting; cuts can enter residual output."
+      },
+      "timing": {
+        "wall_seconds": 1.75,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.07800000000861473,
+        "first_content_seconds": 0.07800000000861473,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 428,
+        "prompt_tokens": 85,
+        "total_tokens": 513,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 85,
+        "prompt_ms": 51.288,
+        "prompt_per_token_ms": 0.6033882352941176,
+        "prompt_per_second": 1657.3077523007335,
+        "predicted_n": 428,
+        "predicted_ms": 1668.615,
+        "predicted_per_token_ms": 3.9077634660421547,
+        "predicted_per_second": 255.9008519041241
+      },
+      "namespace_probe_passed": true,
+      "source_unchanged": true,
+      "provenance": {
+        "source_sha256": "62e85b77d56296a2dece69fedf04043aea2384906e94ca2bfef2bb30d881345d",
+        "request_sha256": "489feb8d7ffe8ddc9414cbfa0cef25c040d08142da14d52f69629b1921fb878b",
+        "response_sha256": "b49c13b6bf7eb7b63b5c9546a51cad1d0cb85fabf8984bde1fee5ad9d99213db",
+        "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+        "outcome_sha256": "e2b64432bb9964c2555d71ba28d26b5cb97d4c92a131f05e793248731242882a"
+      }
+    },
+    {
+      "task": "ttl_lru",
+      "completion": "complete",
+      "format": {
+        "only_source_observed": false,
+        "source_selection": {
+          "kind": "fence",
+          "index": 0
+        }
+      },
+      "behavior": {
+        "task_pass": false,
+        "checks_passed": 4,
+        "checks_run": 34,
+        "observation": "Callable clock rejected at construction; all30 valid trace cases stop before their180 operations. Only4 invalid-parameter checks pass."
+      },
+      "timing": {
+        "wall_seconds": 1.5,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.07899999999790452,
+        "first_content_seconds": 0.07899999999790452,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 353,
+        "prompt_tokens": 150,
+        "total_tokens": 503,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 150,
+        "prompt_ms": 34.065,
+        "prompt_per_token_ms": 0.2271,
+        "prompt_per_second": 4403.346543372963,
+        "predicted_n": 353,
+        "predicted_ms": 1423.441,
+        "predicted_per_token_ms": 4.0438664772727275,
+        "predicted_per_second": 247.28808570218226
+      },
+      "namespace_probe_passed": true,
+      "source_unchanged": true,
+      "provenance": {
+        "source_sha256": "4ec04734a60661ee5d5c2c11b1373b3a1bdae3cc4a05946edb7ae8fce63bb319",
+        "request_sha256": "7890221cc0b8c183fa883fffa4f4a020c3de87e5e51b651d79ac5111c303f2a0",
+        "response_sha256": "6c04f2296226c8163d9e7729ab6715aff71bc18fe9a7334a5e6c2ebe7f3f4579",
+        "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+        "outcome_sha256": "10c30da210d93f1ac2bc0878d05bf0a3d8eb1c2095954c6d5b24b20494d03b61"
+      }
+    },
+    {
+      "task": "js_pool",
+      "completion": "complete",
+      "format": {
+        "only_source_observed": false,
+        "source_selection": {
+          "kind": "fence",
+          "index": 0
+        }
+      },
+      "behavior": {
+        "task_pass": false,
+        "checks_passed": 7,
+        "checks_run": 11,
+        "observation": "The empty task array is mapped without scheduling a worker. Frozen order, transform, failure and unhandled-rejection checks expose defects."
+      },
+      "timing": {
+        "wall_seconds": 0.9370000000053551,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.062000000005355105,
+        "first_content_seconds": 0.062000000005355105,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 221,
+        "prompt_tokens": 117,
+        "total_tokens": 338,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 117,
+        "prompt_ms": 18.548,
+        "prompt_per_token_ms": 0.15852991452991452,
+        "prompt_per_second": 6307.9577312917845,
+        "predicted_n": 221,
+        "predicted_ms": 874.73,
+        "predicted_per_token_ms": 3.9760454545454547,
+        "predicted_per_second": 251.5061790495353
+      },
+      "namespace_probe_passed": true,
+      "source_unchanged": true,
+      "provenance": {
+        "source_sha256": "dbcf0a62d6443338f329cf755e937410d12d04dab008c735b83eabc2eaff1ed8",
+        "request_sha256": "396cece72fc17ff082a21ce24e746c717b72f1fb1f589e0297076e8a558a5e1d",
+        "response_sha256": "4bfe6d83fddd6b32fdd10fc62b9234f110637810d581dd6751ccb1273d1f14e0",
+        "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+        "outcome_sha256": "83af7ec2d3a80ec33ef99f4f1964209c9a52079fa24e777f185d4cc67f9174dc"
+      }
+    },
+    {
+      "task": "js_merge",
+      "completion": "complete",
+      "format": {
+        "only_source_observed": false,
+        "source_selection": {
+          "kind": "fence",
+          "index": 0
+        }
+      },
+      "behavior": {
+        "task_pass": false,
+        "checks_passed": 3,
+        "checks_run": 8,
+        "observation": "Falsy replacements, arrays, aliases and nested unsafe keys violate the merge contract."
+      },
+      "timing": {
+        "wall_seconds": 0.5,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.0629999999946449,
+        "first_content_seconds": 0.0629999999946449,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 109,
+        "prompt_tokens": 126,
+        "total_tokens": 235,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 126,
+        "prompt_ms": 18.961,
+        "prompt_per_token_ms": 0.15048412698412697,
+        "prompt_per_second": 6645.21913401192,
+        "predicted_n": 109,
+        "predicted_ms": 425.702,
+        "predicted_per_token_ms": 3.941685185185185,
+        "predicted_per_second": 253.69859667091063
+      },
+      "namespace_probe_passed": true,
+      "source_unchanged": true,
+      "provenance": {
+        "source_sha256": "477ad6fcc47a07b61a5ee2833f41fffee578e484c70d21cc7639f025b5086640",
+        "request_sha256": "973673b6b5184584ffecb2e50072a39981b45bffd1763183753f7637f0d5c395",
+        "response_sha256": "7be5e819eeb928a6bd7f509f597c46970fe50e3ccb92cbfafe590c864200c1c3",
+        "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+        "outcome_sha256": "aad71cd37f77e46b864839030d9be54725c50e4a310242543f4e810da9c31b55"
+      }
+    }
+  ],
+  "promoted": false,
+  "limitations": [
+    "One sample per task, four-task subset, no confidence interval or full12 total.",
+    "CPU/GPU changes runtime backend and placement; generated output differs. No quality-superiority claim.",
+    "No file-reference, long-context, native human translation or editor result follows from these prompts.",
+    "Faster generation does not fix the observed implementation bugs."
+  ]
+}

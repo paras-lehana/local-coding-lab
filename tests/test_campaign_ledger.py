@@ -1,6 +1,7 @@
 """Offline ledger contracts; no model, grader, network or weight files used."""
 from copy import deepcopy
 import contextlib
+import csv
 import io
 import json
 from pathlib import Path
@@ -389,12 +390,26 @@ class SeededCampaignTests(unittest.TestCase):
         cls.source_name = "reports/2026-12-02-legacy-scorecard.json"
         cls.source_path = cls.root / cls.source_name
         cls.source = campaign.read_json(cls.source_path)
-        cls.ledger = campaign.read_json(
+        cls.raw_ledger = campaign.load_ledger(
             cls.root / "catalog/experiment-ledger.json")
+        cls.ledger = campaign.materialize(cls.raw_ledger)
         cls.configs = {
             c["id"]: c for model in cls.ledger["candidates"]
             for c in model["configurations"]}
         cls.attempts = {a["id"]: a for a in cls.ledger["attempts"]}
+
+    def test_sparse_defaults_preserve_explicit_states_and_sealed_attempts(self) -> None:
+        """Storage omissions expand only defaults; evidence and reasons survive."""
+        self.assertEqual(self.ledger["attempts"], self.raw_ledger["attempts"])
+        metric_ids = {m["id"] for m in self.raw_ledger["metrics"]}
+        for model in self.raw_ledger["candidates"]:
+            for raw_config in model["configurations"]:
+                expanded = self.configs[raw_config["id"]]["cells"]
+                self.assertEqual(set(expanded), metric_ids)
+                for metric, original in raw_config["cells"].items():
+                    self.assertEqual(expanded[metric], original)
+                for metric in metric_ids - set(raw_config["cells"]):
+                    self.assertEqual(expanded[metric], {"status": "not-tried"})
 
     def test_all_80_historical_ids_preserved_once(self) -> None:
         """Every original run maps to one row and its explicit source ref."""
@@ -480,8 +495,8 @@ class SeededCampaignTests(unittest.TestCase):
         self.assertEqual(self.configs["plan-c02"]["cells"]["hindi8_v1"][
             "status"], "not-tried")
 
-    def test_public_snapshot_hash_and_csv_match(self) -> None:
-        """The emitted matrix refers to the exact sanitized source bytes."""
+    def test_public_snapshot_hash_and_current_pages_match(self) -> None:
+        """Preserve old CSV bytes and require complete current paged data."""
         digest = campaign.hashlib.sha256(
             self.source_path.read_bytes()).hexdigest()
         for config in self.configs.values():
@@ -489,9 +504,35 @@ class SeededCampaignTests(unittest.TestCase):
                 if ref["store"] == self.source_name:
                     self.assertEqual(ref["evidence"][0]["sha256"], digest)
         csv_path = self.root / "reports/2026-12-02-experiment-matrix.csv"
-        with csv_path.open(encoding="utf-8", newline="") as handle:
-            self.assertEqual(handle.read(),
-                             campaign.render(self.ledger, "csv"))
+        self.assertEqual(campaign.hashlib.sha256(csv_path.read_bytes()).hexdigest(),
+                         "7cd22c916b39fa5d87d18b72797f49073cdb563fa9b1ab634542f70f89eb900e")
+        digest = campaign.ledger_digest(self.raw_ledger)
+        manifests = [(path, campaign.read_json(path)) for path in
+                     (self.root / "reports").glob("*experiment-tables*/manifest.json")]
+        current = [(path, value) for path, value in manifests
+                   if value["data_sha256"] == digest]
+        self.assertEqual(len(current), 1)
+        path, manifest = current[0]
+        navigation = (self.root / "docs/experiment-matrix.md").read_text(
+            encoding="utf-8")
+        self.assertIn(path.relative_to(self.root).as_posix(), navigation)
+        collected = []
+        for page in manifest["pages"]:
+            for ref in page["files"]:
+                raw = (path.parent / ref["path"]).read_bytes()
+                self.assertEqual(len(raw), ref["bytes"])
+                self.assertEqual(campaign.hashlib.sha256(raw).hexdigest(),
+                                 ref["sha256"])
+                if ref["path"].endswith(".csv"):
+                    rows = list(csv.reader(io.StringIO(raw.decode("utf-8"))))
+                    self.assertEqual(rows[0], manifest["headers"])
+                    self.assertEqual([row[1] for row in rows[1:]],
+                                     page["configuration_ids"])
+                    collected.extend(rows[1:])
+        expected = list(csv.reader(io.StringIO(
+            campaign.render(self.raw_ledger, "csv"))))
+        self.assertEqual(collected, expected[1:])
+        self.assertEqual(manifest["rows"], len(collected))
 
 
 if __name__ == "__main__":

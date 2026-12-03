@@ -47,12 +47,27 @@ def guard_python() -> Path:
 
 
 def save_json(path: Path, value: Any) -> None:
-    """Atomically checkpoint an owned receipt without overwriting siblings."""
+    """Atomically checkpoint, tolerating brief Windows reader sharing locks.
+
+    Retry only replacement of the same fully serialized temporary file. Up to
+    20 attempts add at most1.9seconds of scheduled delay; filesystem calls
+    themselves are synchronous. A persistent failure propagates and preserves
+    both the prior receipt and temporary evidence, as before.
+    """
     temporary = path.with_name(path.name + "." + uuid.uuid4().hex + ".tmp")
     with temporary.open("x", encoding="utf-8", newline="\n") as handle:
         json.dump(value, handle, ensure_ascii=False, indent=2, allow_nan=False)
         handle.write("\n")
-    temporary.replace(path)
+    for attempt in range(20):
+        try:
+            temporary.replace(path)
+            return
+        except OSError as exc:
+            if (sys.platform != "win32"
+                    or getattr(exc, "winerror", None) not in (5, 32, 33)
+                    or attempt == 19):
+                raise
+            time.sleep(0.1)
 
 
 def utc_time(value: Any, field: str) -> datetime:
@@ -87,6 +102,17 @@ def validate_authorization(document: dict, profile: str,
     if not now - timedelta(hours=24) <= baseline <= authored <= now:
         raise ValueError("Recovery baseline/authorship must be ordered and "
                          "within the previous24hours")
+    if "profile_sha256" in document:
+        pins = document["profile_sha256"]
+        if (not isinstance(pins, dict) or set(pins) != set(profiles)
+                or any(not isinstance(pin, str)
+                       or re.fullmatch(r"[0-9a-f]{64}", pin) is None
+                       for pin in pins.values())):
+            raise ValueError("Recovery profile SHA256 map is malformed")
+        if re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_.-]*", profile) is None:
+            raise ValueError("Pinned profile must be a plain profile name")
+        if lab.digest(ROOT / "profiles" / (profile + ".json")) != pins[profile]:
+            raise ValueError("Authorized profile bytes changed")
     return baseline.isoformat()
 
 

@@ -152,9 +152,132 @@
           "sha256": "c2e95fbd8bc4de51f296e84fcc62960f1b3247322fe48cfa5ce78bff038788a0"
         }
       ]
+    },
+    {
+      "tag": "dhir-4e70a3aa-cuda135",
+      "commit": "4e70a3aa6f6f3511aff4985b4e45c1f88929651c",
+      "platform": "windows-x64-cuda13.5-sm86",
+      "source": "https://github.com/zenteiq-research/llama.cpp/tree/4e70a3aa6f6f3511aff4985b4e45c1f88929651c",
+      "verified_metadata_date": "2026-12-02",
+      "install_dir": "E:/llm/runtimes/dhir-4e70a3aa-cuda135",
+      "reason": "Same-source publisher Dhir CUDA build; version/device smokes passed. Model and GPU parity qualification pending.",
+      "report": "reports/2026-12-02-dhir-cuda-build.json",
+      "assets": [
+        {
+          "filename": "cublas64_13.dll",
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        {
+          "filename": "cublasLt64_13.dll",
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        },
+        {
+          "filename": "ggml-base.dll",
+          "bytes": 719872,
+          "sha256": "e12cf33c2a0cbfbb356164e5b72f0ca5ace03d46fe7ee902fc041d616245a055"
+        },
+        {
+          "filename": "ggml-cpu.dll",
+          "bytes": 1124864,
+          "sha256": "f07105a8c9b3bfa809876210ccd17206dc6d3cc18c79e08d95ca2126349473c7"
+        },
+        {
+          "filename": "ggml-cuda.dll",
+          "bytes": 35273728,
+          "sha256": "3e56c59a11a7ac6eb821f510f930656282ed4dee8281824d8d305a108b428e1d"
+        },
+        {
+          "filename": "ggml.dll",
+          "bytes": 61440,
+          "sha256": "023ed342bcf089fd2e3e46493f6f8fae668f01b1a2917f60df72e1e54c0b935c"
+        },
+        {
+          "filename": "llama-common.dll",
+          "bytes": 8954368,
+          "sha256": "c960e9f7012e6719ea9da2fb7158985f572ee45948d526eb0beb800075c5bb84"
+        },
+        {
+          "filename": "llama-server-impl.dll",
+          "bytes": 4148736,
+          "sha256": "559f2f09917d8a00335187ff0bc5e77439a1f5a66aa7ff3b264309ad95af59c8"
+        },
+        {
+          "filename": "llama-server.exe",
+          "bytes": 10240,
+          "sha256": "0cb59a382fdfe2afae78903000627d7f928bd9f2c85483d4ece6794e57f6b053"
+        },
+        {
+          "filename": "llama.dll",
+          "bytes": 3225088,
+          "sha256": "744ea5198990e5b39b7ce8c2fc44f9e729f39c2d9f4e6cd91e8da21c85eeb3f7"
+        },
+        {
+          "filename": "mtmd.dll",
+          "bytes": 2938368,
+          "sha256": "bd7df6be16402524ab48c131c6e0359492a7cd6191700fe29d9e7cbaf7fabb8d"
+        }
+      ]
     }
   ],
   "reviewed_runtime_variants": {
+    "b11838-noprefetch-cpu-v1": {
+      "base_commit": "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",
+      "source_patch": "experiments/llama-mmap-prefetch/loader-b11838.patch",
+      "validation": "Prepared CPU-only subset policy; installation, PE closure and native qualification pending. No new runtime or model result is claimed.",
+      "cpu_closure": {
+        "schema_version": 1,
+        "backend_policy": "cpu-only",
+        "parent_variant_id": "b11838-noprefetch-v1",
+        "parent_manifest_sha256": "ae877df158060a1ff29f0696c152201667b14d5a3add3ecf05e89f7a8189e0e3",
+        "patch_sha256": "8d8b8a6177ce19d099e1373e22f3b09d9e389cf9c7343b13f66e3b9abce0aae1",
+        "dynamic_cpu_roots": [
+          "ggml-cpu-alderlake.dll",
+          "ggml-cpu-cannonlake.dll",
+          "ggml-cpu-cascadelake.dll",
+          "ggml-cpu-cooperlake.dll",
+          "ggml-cpu-haswell.dll",
+          "ggml-cpu-icelake.dll",
+          "ggml-cpu-ivybridge.dll",
+          "ggml-cpu-piledriver.dll",
+          "ggml-cpu-sandybridge.dll",
+          "ggml-cpu-sapphirerapids.dll",
+          "ggml-cpu-skylakex.dll",
+          "ggml-cpu-sse42.dll",
+          "ggml-cpu-x64.dll",
+          "ggml-cpu-zen4.dll"
+        ],
+        "files": {
+          "ggml-base.dll": "83118add5514f7783bd58d49e05e9a6ac6387c44035445fd56c887b08b67e586",
+          "ggml-cpu-alderlake.dll": "c35ef7550b3d1c8f0ea0fcfeb1fd03ebe982f91fb979fa55ebdb2fc0ee8d66d7",
+          "ggml-cpu-cannonlake.dll": "1b46b95e52fe8ac006e80e9ff77e077b04418ce5b4f002f945c5e922fc6345f6",
+          "ggml-cpu-cascadelake.dll": "030898f59aaf773ec79ad77e60f26f254a763692e2c549ce17dd0a0accb0d0d2",
+          "ggml-cpu-cooperlake.dll": "605772b0ebffaaa699161df4541dc62474460d30acb82550c0afc16010b60ca6",
+          "ggml-cpu-haswell.dll": "fc8bd2dc36c47d12d929fa29a6c4c721a5323dfa22d80ff9e44a32d23a3231fc",
+          "ggml-cpu-icelake.dll": "1d9fe795917be49fc1831f3892cadbe82c64dd7ee20c2855dfeee385a4dfb945",
+          "ggml-cpu-ivybridge.dll": "0e35bec153581be1dedd04fe6ec72ba25941cab52f36d2f5cff27a75e652ac9e",
+          "ggml-cpu-piledriver.dll": "af5863190ed43e19dd47e890d9e13f22eaa693f5ab12fc7fc8354027f84b23e1",
+          "ggml-cpu-sandybridge.dll": "906ff0368813580ce31c236813f2663bbc6bf8607e1537f57ceee2804db793c4",
+          "ggml-cpu-sapphirerapids.dll": "c55031a8f3923f6894c088f9a1fe50fb50e2ea70f7277aa1fb865f28fb47a792",
+          "ggml-cpu-skylakex.dll": "a905a137d3b8edd7f4f02297504b6abc722a8742392a8128e78fc3d4df0d6061",
+          "ggml-cpu-sse42.dll": "5b90725f323e8beb589ebea3c2eea19c5d44b84f88d8a3239e9182e63c17708a",
+          "ggml-cpu-x64.dll": "9bd69dea6d503a625930ee1df6057859fe5eb44be14cc87dc271c6ac3cef55db",
+          "ggml-cpu-zen4.dll": "e4f48c52ddceb132e68732a7889aaa9b5d7f82ec000a7faac92437fe88b16038",
+          "ggml.dll": "fc1770d5b736a9c8c5b8f4285740a2f4b2d1bbcb4c95f3a36dbacb5a450c2d60",
+          "libomp.dll": "a12116ba72d1d6820407cf30be23da04ce79d6bb8a71a5ee71759c5a1faa6f1c",
+          "llama-common.dll": "47b6c70c48826864d42395af19957b6c37d141ce3bcf807b924ffa6dc49723b4",
+          "llama-fit-params-impl.dll": "97bec3b7e91b71823d072e6ac1fab7ed2c96b12b49140d541bd953b8b91d84a7",
+          "llama-fit-params.exe": "64f5de8a90e5e3795cb0a2c03b4731f8ece04bf4c3de6459e927787b31b34a96",
+          "llama-server-impl.dll": "d0966b37e2042a6a5ab94cb9fa13e500c0ce404668dd5ec318ac93d937c07358",
+          "llama-server.exe": "342205d726c0d897c6f8f968f3ef10dabf430b14e674c6418287b59ac7feec3d",
+          "llama-tokenize.exe": "a6431eed9e1c4489fd46a79989ec13b0bc3afc97bb48b59215c7a43035cf46ee",
+          "llama.dll": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",
+          "mtmd.dll": "43415ed750982827b264c513f118ecf4f0039cd8598577dd7aceae3e52c357bb"
+        }
+      }
+    },
     "b11838-noprefetch-v1": {
       "base_commit": "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
       "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",

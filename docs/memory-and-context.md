@@ -1,5 +1,44 @@
 # RAM, VRAM, quantization and context
 
+**3 December matched Dhir5B CPU cache comparison:** the same Q4 weights,
+16K capacity and no-repack controls allocate1120MiB f16 versus595MiB q8 KV.
+The f16 arm completes all12 cold/repeat/edit/omitted variants through8199
+actual input tokens. q8 completes the eight1K/4K variants with matching facts
+and citations;8Kcold reaches its600s deadline unfinished and three later
+variants remain unrun. At4K input, cold stream time is76.781s f16 versus
+189.922s q8. These single paired diagnostics show a525MiB allocation saving
+with a latency cost on this CPU path, not a universal quantized-KV speed rule.
+See the [f16 receipt](../reports/2026-12-03-dhir5-q4-context16k-f16-no-repack.json)
+and [q8 receipt](../reports/2026-12-03-dhir5-q4-context16k-q8-no-repack.json).
+
+Sampled private-memory peaks are1.231GiB f16 and0.719GiB q8; resident peaks
+are3.627/3.088GiB. KV allocation stays constant while token counts change.
+Neither process counter identifies physical KV pages separately. Cache reuse
+does not supply missing history; both omitted-history controls correctly answer
+UNKNOWN. Correct supplied-context recall coexists with Dhir5B's weak actual
+file-tool result, so more capacity cannot be credited with fixing retrieval.
+
+**3 December GPU comparison:** Dhir2B Q4 with29/29layers allocates1220.44MiB
+model weights,448MiB f16KV and17MiB compute onCUDA0 at4K. In its completed
+four-task coding screen, sampled process residency peaks at1.620GiB and private
+commit at2.430GiB; system available commit bottoms at2.485GiB. These measures
+overlap and must not be added as a total model footprint. The cache is reserved
+at load; this GPU run is not a growing-context ladder.
+
+Q8's GPU greeting control logs2057.47MiB weights and the same448MiB KV, but
+available Windows commit falls from4.983GiB to0.995GiB and the owned guard stops
+it. At the stop, physical RAM remains about7.17GiB available and the trial's
+minimum freeVRAM is2171MiB. FreeVRAM alone did not determine admission.
+The completed greetings do not qualify that profile. See the
+[frozen comparison](../reports/2026-12-03-dhir-cpu-gpu-greetings.json).
+
+New, unrun4K clones require5GiB freecommit forQ4 and6GiB forQ8. Planned16K
+GPU f16/q8 profiles require6.25/5.5GiB forQ4 and7.5/6.5GiB forQ8. Estimates
+include the measured private-memory peak, added KV allowance and desktop margin;
+charging the added GPU KV against commit is conservative budgeting, not proof
+of its exact Windows accounting. Existing measured profiles and stop floors
+are preserved. No16K GPU result follows from these estimates.
+
 **2 December2026, Dhir2B CPU4K:** the verbose publisher-runtime log records
 **448.00MiB CPU KV allocation at load**, before the file question. The completed
 Q4 file probe later reaches3,669input tokens and252output tokens inside that
@@ -8,9 +47,48 @@ opens some sources and returns incorrect configuration defaults. This is not
 evidence that4K KV was exhausted. Allocation, occupied tokens, actual retrieval
 and answer accuracy must remain separate measurements. Raw log:
 `local-data/2026-12-02-expansion/dhir-q4-cpu4k-file-b/server/runs/`.
-The new ladder will measure cold/repeated/edited/omitted histories at increasing
-**actual rendered input**, with output reserve; its planned16K rows are not
-completed memory-growth results. See the [Dhir record](tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md).
+The controlled 1K ladder now completes cold, repeated, edited and omitted-history
+requests. The three sourced requests each contain 1,056 measured input tokens;
+the repeat reuses 1,055, the middle edit reuses 449, and the separate omitted
+request contains 43 input tokens with no reuse. Cold/repeated first-content
+latency is 9.813/0.156 seconds; client-stream completion takes 25.485/15.672 seconds.
+These are cache observations, not correctness scores or a 16K qualification.
+See the [Dhir record](tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md).
+
+This answers the allocation question: the engine reserves its 448 MiB cache
+before the conversation grows. More processed tokens can occupy that reservation
+without a matching increase in total allocated bytes. Process residency and
+Windows commit are separate counters. At loaded-empty in this run, the process
+held 2.474 GiB resident and 1.345 GiB private memory. The live API does not expose
+physical used KV bytes; slot token counts must not be relabelled as that measure.
+Cache reuse also does not automatically deliver omitted files or persist chat
+across requests that do not include their history.
+
+The first ladder attempt was [rejected before load](../reports/2026-12-02-dhir-q4-context-capacity.json):
+9.307GiB available physical RAM, but2.317GiB available Windows commit against a
+3GiB gate. No engine was started, so these are desktop capacity counters rather
+than model resource usage. Q8's earlier file workflow did reach its4096-token
+ceiling (4007input+89output) and ended without a complete answer; that is a
+different failure from Q4's incorrect but completed answer. Do not treat both as
+forgetting caused by low-bit weights. The later CPU16K q8 trial now confirms
+**952.00 MiB at load** (476 MiB each for K and V), compared with the still
+unmeasured16K f16 estimate of1792MiB. Loaded-empty process residency is2.969GiB
+and private memory1.844GiB. The trial subsequently completes1K/4K/8Kvariants,
+then times out during12Kcold prefill at the600second cap; its owned stop is normal
+with no new monitored event. Whole-run sampled peaks are2.997GiB resident and
+1.853GiB private commit. At8K, reuse covers8198of8199input tokens and reduces
+client first text459.875→0.344s. The returned answers still fail strict JSON
+format; at4K facts pass7/7but exact source mappings fail0/6. See the
+[reviewed context receipt](../reports/2026-12-02-dhir-q4-context16k-a.json).
+Memory capacity, reuse speed and correct source handling are separate results.
+The q8 block scales make its payload53.125% of f16, rather than exactly half.
+
+A second attempt preserved a collector calibration error: its bare greeting
+completed, but token counting omitted the native BOS token. The corrected
+collector asks the runtime tokenizer to insert special tokens and verifies exact
+agreement with reported usage. It never adds a guessed one-token offset or
+retroactively repairs the failed receipt. All four subsequent 1K cases pass
+that calibration check and end with a normal owned stop.
 
 The following10November allocation snapshot is historical, not a currently
 running process:
@@ -33,7 +111,7 @@ Allocated context and tested input length are different measurements:
 | Run | Largest measured input | What the evidence supports |
 |---|---:|---|
 | [Flint native private audit](../reports/2026-11-09-flint-native-private72k.json) | 46,388 tokens | Source-heavy workflow scored31/36; five continuations reused the full prior prefix, the last only part. Final generation adds6,516tokens. This does not qualify all73,728cells |
-| [Flint changed-file history](tasks/2026-10-23-flint/2026-10-23-recursive-flint-v0.8.0.md) | 10,224 tokens | Completed answer retains markers and actually reopens the revised file; source review saved, numerical tally pending |
+| [Flint changed-file history](tasks/2026-10-23-flint/2026-10-23-recursive-flint-v0.8.0.md) | 10,224 tokens | Completed answer retains markers and actually reopens the revised file; December2 review scores8/8 in the separate native72K completion report |
 | [Gemma12 private audit](../reports/2026-11-10-gemma12-complete-off72.json) | 2,052 tokens | No linked-file tool reads despite72Kcapacity. Its13/36 result concerns retrieval/instruction behavior, not a measured long-context limit |
 
 Larger reservations cannot retrieve files by themselves. A model must receive
@@ -923,6 +1001,29 @@ was desktop growth these counters cannot attribute to a process.
 - **Prism fork host memory.** The Prism fork held 9.6-9.8 GiB of private host
   memory throughout, even with every Bonsai PTQ1_0 layer on the GPU; CPU K/V
   accounts for only 2.1 GiB of that.
+
+## Dhir CPU repacking and memory,3December2026
+
+The matched short CPU4K/f16 coding runs show why weight-file size is not a
+complete host-memory estimate. Q4 logs803.25MiB CPU_REPACK and peaks at1.351GiB
+private memory; Q8 has no selected CPU_REPACK allocation line and peaks at
+0.566GiB private memory despite its larger mapped file. Both allocate448MiB
+CPU KV; sampled resident peaks are2.497/2.529GiB. These are allocation/process
+observations, not exclusive physical ownership or proof that all desktop
+memory changes came from the model.
+
+Pinned source4e70a3aa maps`--no-repack` to disabling CPU extra buffer types
+(`common/arg.cpp`, `common/common.cpp`, `src/llama-model.cpp`). A separate
+Q4 profile keeps the same request/settings/gates and changes only this flag.
+It remains unrun: another CPU layout/kernel may change speed and numerical
+behavior, and removing a selected803.25MiB buffer does not establish an equal
+net RSS reduction. See the [Dhir report](tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md)
+for exact common-coding evidence and the planned control.
+
+This finding cannot be counted again for Flint: its measured profiles already
+use no-repack. Lowering its working-set residency cap also did not lower private
+memory by the same amount. Keep weight mapping, repacking, expert caches,
+allocated KV, occupied tokens, Windows commit and physical residency distinct.
 
 ## Completed apps-open precision comparison
 

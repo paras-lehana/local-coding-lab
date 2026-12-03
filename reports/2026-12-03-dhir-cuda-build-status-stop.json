@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "date_ist": "2026-12-03",
+  "build_id": "dhir-cuda-build-single",
+  "outcome": "controlled-status-write-interruption",
+  "reason": "WinError 5 access denied replacing the live status JSON",
+  "source_repo": "https://github.com/zenteiq-research/llama.cpp",
+  "source_commit": "4e70a3aa6f6f3511aff4985b4e45c1f88929651c",
+  "parallel_compiler_jobs": 1,
+  "started_utc": "2026-12-02T19:14:33.833895+00:00",
+  "finished_utc": "2026-12-02T19:49:37.327096+00:00",
+  "elapsed_build_seconds": 2096.25,
+  "sample_count": 413,
+  "admission": {
+    "commit_available_gib": 4,
+    "ram_free_gib": 7
+  },
+  "stop_floors": {
+    "commit_available_gib": 2,
+    "ram_free_gib": 2.5
+  },
+  "minimum_available_ram_gib": 9.654716491699219,
+  "minimum_available_commit_gib": 3.6980323791503906,
+  "last_sample": {
+    "time": 1796240974.2875822,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 10.052356719970703,
+    "commit_limit_gib": 92.90972518920898,
+    "commit_available_gib": 5.025871276855469,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 5407.0,
+    "gpu_c": 32.66,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01",
+    "telemetry_elapsed_seconds": 0.062000000005355105,
+    "since_previous_sample_seconds": 5.094000000011874
+  },
+  "owned_cleanup": {
+    "status": "owned-tree-stopped",
+    "taskkill_returncode": 0,
+    "compiler_inventory_after": []
+  },
+  "inference": false,
+  "compiler_error_established": false,
+  "quality_score": null,
+  "hardware_event_query": "not recorded by this build guard",
+  "proposed_change": "Bounded retry for Windows replacement sharing/access errors; no compiler flags, source, parallelism or resource floors changed.",
+  "limitations": [
+    "A concurrent reader may temporarily deny replacement; the lock holder was not identified.",
+    "This is not an observed memory-floor breach, compiler defect, model failure or hardware-crash diagnosis.",
+    "Incremental build progress is not a qualified GPU runtime.",
+    "New retry behavior and resumed build require separate validation."
+  ],
+  "evidence": [
+    {
+      "path": "local-data/2026-12-02-expansion/dhir-cuda-build-single.json",
+      "sha256": "7990738df88a54f8786604b08a17e7a6d2d7fff5f4b4222d2192ffce0e2cb5ff"
+    },
+    {
+      "path": "local-data/2026-12-02-expansion/dhir-cuda-build-single.log",
+      "sha256": "a7e68127abc4eb4f3425da5d6298ffc3c217a015ef96b6a13a3de487a81d2477"
+    },
+    {
+      "path": "local-data/2026-12-02-expansion/guard_cuda_build_resume_single.py",
+      "sha256": "cba973f3299ffc4896b39a842633902fd0256a0ddb4220c4b0af9adac6965112"
+    },
+    {
+      "path": "local-data/2026-12-02-expansion/build-dhir-cuda.cmd",
+      "sha256": "3267487c3309d9f7e30e7e19442363ce2b2c28927987bab890f0a10d2efdc401"
+    }
+  ]
+}

@@ -95,6 +95,33 @@ class IndicControllerTests(unittest.TestCase):
                 launch.assert_not_called()
                 self.assertFalse(args.output.exists())
 
+    def test_pinned_authorization_rejects_changed_profile_bytes(self):
+        """A still-current name/date cannot authorize different settings."""
+        pin = "a" * 64
+        document = self.authorization() | {
+            "profile_sha256": {"fixture-profile": pin}}
+        with patch.object(controller.lab, "digest", return_value=pin):
+            self.assertEqual(controller.validate_authorization(
+                document, "fixture-profile", self.now()),
+                "2026-12-02T12:00:00+00:00")
+        with patch.object(controller.lab, "digest", return_value="b" * 64):
+            with self.assertRaisesRegex(ValueError, "profile bytes changed"):
+                controller.validate_authorization(
+                    document, "fixture-profile", self.now())
+
+    def test_malformed_profile_pins_never_read_a_profile(self):
+        """Incomplete pins or non-hashes fail before native preparation."""
+        for pins in (None, {}, {"other-profile": "a" * 64},
+                     {"fixture-profile": True},
+                     {"fixture-profile": "A" * 64}):
+            with self.subTest(pins=pins), \
+                    patch.object(controller.lab, "digest") as digest:
+                with self.assertRaises(ValueError):
+                    controller.validate_authorization(
+                        self.authorization() | {"profile_sha256": pins},
+                        "fixture-profile", self.now())
+                digest.assert_not_called()
+
     def test_physical_path_rejects_escape_and_existing_output_is_fresh(self):
         """Output ownership requires containment and an unused directory."""
         with tempfile.TemporaryDirectory() as directory:

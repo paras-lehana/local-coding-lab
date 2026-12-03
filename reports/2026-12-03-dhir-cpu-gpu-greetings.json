@@ -1,0 +1,2127 @@
+{
+  "schema_version": 1,
+  "report_id": "2026-12-03-dhir-cpu-gpu-greetings",
+  "reviewer": "Codex source review; not native-human review",
+  "review_manifest_sha256": "891035c3ae740061a16b225baee543d2ddec860eb2f41fdde139fd55c34ffb37",
+  "exporter_sha256": "5cbd49212c115ad1bc917c5531d409f31616506cba1e51cff6202a65850cfcc8",
+  "evidence_sha256": {
+    "dhir-q4-cpu4k-gpu-pair-hi-b/owned-indic.json": "091f50a1f5daa8bbe9eabed2dbab2b41bb8c59fa9ad4000b18cbc2bc944b63b3",
+    "dhir-q4-cpu4k-gpu-pair-hi-b/props.json": "bd00f008362afef72daac0ebe59650396159ccc747f28d21ecad9656f0b1f5d2",
+    "dhir-q4-cpu4k-gpu-pair-hi-b/default-template-probe.json": "a1485ce2362323d9b3c96a10aacf8bd2045a0841124c7306be41623c680be8f4",
+    "dhir-q4-cpu4k-gpu-pair-hi-b/hi-cold-request.json": "2a0cb1b7a3290cc0f0cd4aa59154fd58994a032435ae5f430038385234139cc9",
+    "dhir-q4-cpu4k-gpu-pair-hi-b/hi-cold-response.json": "4f66711a67a1b9cb9681f15691cfe12fafb4ea5dae8f0242b9e2c1876b83ae81",
+    "dhir-q4-cpu4k-gpu-pair-hi-b/hi-cold-classification.json": "99cb65091f3b11540c0f3888bf2da739dcc252ce4829b33a1e2ebc7f9c493a5b",
+    "dhir-q4-cpu4k-gpu-pair-hi-b/hi-cold-memory.json": "9d49cf43d390ead49c6b9eca5f72ba50b78741c8c9312e387367f410aec5a9d9",
+    "dhir-q4-cpu4k-gpu-pair-hi-b/hi-repeat-request.json": "8849f0131e44c080cfedc40782bcc78a3718562df42d446e82242833e494ab9e",
+    "dhir-q4-cpu4k-gpu-pair-hi-b/hi-repeat-response.json": "fb672e254fc7ae27d60eb6c615908e146e46a0c008d804a5df4ec9683a1f65d1",
+    "dhir-q4-cpu4k-gpu-pair-hi-b/hi-repeat-classification.json": "99cb65091f3b11540c0f3888bf2da739dcc252ce4829b33a1e2ebc7f9c493a5b",
+    "dhir-q4-cpu4k-gpu-pair-hi-b/hi-repeat-memory.json": "cdcaa4adbe7454e894f837e5e2fbc383baba54dc9a2ee04a961c036841382fed",
+    "dhir-q4-cpu4k-gpu-pair-hi-b/server/runs/server-20261203-014225/launch.json": "81c7093b0fd48dd426f1334d27c3db9ff735c59fe062fa5c9e713bf7720e0979",
+    "dhir-q4-cpu4k-gpu-pair-hi-b/server/runs/server-20261203-014225/process.json": "e3068cc8e649a20f42eed8b394438a0f12eae11c4af13274c2142e71d97f7a0e",
+    "dhir-q4-cpu4k-gpu-pair-hi-b/server/runs/server-20261203-014225/memory.jsonl": "be91f3437a696f5f0e609c9edc7e378735b13966ffb0c60746b2a31b696d9f61",
+    "dhir-q4-cpu4k-gpu-pair-hi-b/server/runs/server-20261203-014225/server.log": "d8289e9518f381132c498465c1cb558e46871bab249df2377c69ad7eb5365cae",
+    "dhir-q4-cpu4k-gpu-pair-hi-b/server/runs/server-20261203-014225/stop.json": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+    "dhir-q4-gpu4k-hi-a/owned-indic.json": "e77d5867e169bc2e6702d9c9b799f2ad9d4762db49295d804bf855aa5d715a46",
+    "dhir-q4-gpu4k-hi-a/props.json": "141590ddb0c7795f93eab84451ee906a9ad7a74bf26e64c663f1d9d6274ac468",
+    "dhir-q4-gpu4k-hi-a/default-template-probe.json": "a1485ce2362323d9b3c96a10aacf8bd2045a0841124c7306be41623c680be8f4",
+    "dhir-q4-gpu4k-hi-a/hi-cold-request.json": "9beb746bc2045e75a74a4ab4212d230c004856c85848d383b5e926538177223d",
+    "dhir-q4-gpu4k-hi-a/hi-cold-response.json": "a420703a89abfdfe8e6c3d88dc1ab4b8b3dfcf21ecb2db54bacb648e50f5117c",
+    "dhir-q4-gpu4k-hi-a/hi-cold-classification.json": "7584d327cfb5cd126f35ae67ecd1c00c3b51b3a0aae84406f799de71075b50d2",
+    "dhir-q4-gpu4k-hi-a/hi-cold-memory.json": "728055bedad805b867b6bc84bd8c81838eea1ce5431dc1531c0567315db60310",
+    "dhir-q4-gpu4k-hi-a/hi-repeat-request.json": "d4fd01e3d43f5a884a9fca3ddb349d5ed29db37093c83eb078d029e8032deeff",
+    "dhir-q4-gpu4k-hi-a/hi-repeat-response.json": "6ac827c65cd5d80fbc57157d6cb8404076386a9a059bd651a97cddd42d0873b8",
+    "dhir-q4-gpu4k-hi-a/hi-repeat-classification.json": "99cb65091f3b11540c0f3888bf2da739dcc252ce4829b33a1e2ebc7f9c493a5b",
+    "dhir-q4-gpu4k-hi-a/hi-repeat-memory.json": "f671b36aa19226a3c56ee8600d95dc7c1801157928ee6f351a66fd040e98c4cb",
+    "dhir-q4-gpu4k-hi-a/server/runs/server-20261203-014307/launch.json": "fa646e7f0b7693734677c3a72e958648c2a1d342f224f04c68a8e22c0ff1f57f",
+    "dhir-q4-gpu4k-hi-a/server/runs/server-20261203-014307/process.json": "6e3faa3f68ea5250f94c3b743e1d1fcdeaee14d45813d3b0d0248610ba736534",
+    "dhir-q4-gpu4k-hi-a/server/runs/server-20261203-014307/memory.jsonl": "77b82feb63aec436923c68f093c8f968b36cbc2f1c2a4e09d71d11b99633e8f1",
+    "dhir-q4-gpu4k-hi-a/server/runs/server-20261203-014307/server.log": "85171ea760d9e37dec93a702a214adaa35cc0e4c578ca249b078f7e935d70caa",
+    "dhir-q4-gpu4k-hi-a/server/runs/server-20261203-014307/stop.json": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+    "dhir-q8-cpu4k-gpu-pair-hi-a/owned-indic.json": "13f1defaf2aa32455993f7e5d3ada2038ea77f79fb79df36bb5f4629f54b192b",
+    "dhir-q8-cpu4k-gpu-pair-hi-a/props.json": "1f55711ebc7c545586faa8c9eb9f84dd68f089e8b523f1e9c12c25054f1cac45",
+    "dhir-q8-cpu4k-gpu-pair-hi-a/default-template-probe.json": "a1485ce2362323d9b3c96a10aacf8bd2045a0841124c7306be41623c680be8f4",
+    "dhir-q8-cpu4k-gpu-pair-hi-a/hi-cold-request.json": "bc36b01806c46bfd3631c1c5f4c853e84a6894c67134cd16004626fd2624c34a",
+    "dhir-q8-cpu4k-gpu-pair-hi-a/hi-cold-response.json": "10475c74fd67677b84d73d5c863b60ffd2910f25bcbd5ab795b07f324a228e9d",
+    "dhir-q8-cpu4k-gpu-pair-hi-a/hi-cold-classification.json": "99cb65091f3b11540c0f3888bf2da739dcc252ce4829b33a1e2ebc7f9c493a5b",
+    "dhir-q8-cpu4k-gpu-pair-hi-a/hi-cold-memory.json": "52c7bb8ed31199958ba80d6434b086f9041610f2b2e5347640c647deba846556",
+    "dhir-q8-cpu4k-gpu-pair-hi-a/hi-repeat-request.json": "60a9bdaeb97c07e986d151309af1e7b3d6c9c77e64d313d91e6a8b37589a0bf1",
+    "dhir-q8-cpu4k-gpu-pair-hi-a/hi-repeat-response.json": "2d410d6dac5302118b375ca9d0afebc6cb48657bec0f3e9e3a37984f29c3164a",
+    "dhir-q8-cpu4k-gpu-pair-hi-a/hi-repeat-classification.json": "99cb65091f3b11540c0f3888bf2da739dcc252ce4829b33a1e2ebc7f9c493a5b",
+    "dhir-q8-cpu4k-gpu-pair-hi-a/hi-repeat-memory.json": "ec98c37123b1747a90224b790c452bb4693aa35430272db95619f59bc7a2e67f",
+    "dhir-q8-cpu4k-gpu-pair-hi-a/server/runs/server-20261203-014351/launch.json": "61cf419759eb8a69191aa1e9b0e2cb63aaa41051556a1c045b8b4116fcd2cb92",
+    "dhir-q8-cpu4k-gpu-pair-hi-a/server/runs/server-20261203-014351/process.json": "e30453a55ac54aabe215484dfeecb89af4ddf78a789c51ca1c02f65c66159ce0",
+    "dhir-q8-cpu4k-gpu-pair-hi-a/server/runs/server-20261203-014351/memory.jsonl": "db0e1674dd144f26ac047ea8c53c2ba8cf21be2b25311e6cafd9b075c08fca5d",
+    "dhir-q8-cpu4k-gpu-pair-hi-a/server/runs/server-20261203-014351/server.log": "176b072c90218c5e8e6eca6e5c705c5152972f7d5e797690308911670cb42c3f",
+    "dhir-q8-cpu4k-gpu-pair-hi-a/server/runs/server-20261203-014351/stop.json": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+    "dhir-q8-gpu4k-hi-a/owned-indic.json": "2be00ecfee97f3f78880998049a2dac5715aebc799390ed16fce9972d5931a1d",
+    "dhir-q8-gpu4k-hi-a/props.json": "7fa45cf4507d658fabc8888dddeb9cb71e7ecde440284cb5396250129afae11d",
+    "dhir-q8-gpu4k-hi-a/default-template-probe.json": "a1485ce2362323d9b3c96a10aacf8bd2045a0841124c7306be41623c680be8f4",
+    "dhir-q8-gpu4k-hi-a/hi-cold-request.json": "068a942272ec5d21ef30e41bb083b08aaf690d2f88b92edc13b57cd5c537f801",
+    "dhir-q8-gpu4k-hi-a/hi-cold-response.json": "efd84e4b45e54e4c85b4267dda8ca9af05bf93578c53603f3e2b133ad3ce5a04",
+    "dhir-q8-gpu4k-hi-a/hi-cold-classification.json": "99cb65091f3b11540c0f3888bf2da739dcc252ce4829b33a1e2ebc7f9c493a5b",
+    "dhir-q8-gpu4k-hi-a/hi-cold-memory.json": "45ffb766200a1f1e7c2dc635be3c400ee79edcbd086a38cc17a2eabf8358435b",
+    "dhir-q8-gpu4k-hi-a/hi-repeat-request.json": "871d44d25b7e75b25b06a42a6e03c4d8bd8925a0dc3eb530b057496a5411cae3",
+    "dhir-q8-gpu4k-hi-a/hi-repeat-response.json": "f06eaae26be5d27109e97445408ca850e33f1766ffe5d34c3414623e7da6a575",
+    "dhir-q8-gpu4k-hi-a/hi-repeat-classification.json": "99cb65091f3b11540c0f3888bf2da739dcc252ce4829b33a1e2ebc7f9c493a5b",
+    "dhir-q8-gpu4k-hi-a/hi-repeat-memory.json": "4013970dd135bb619203655b41dd8edf67d1006f62eb39c7814fe73bcb541fbe",
+    "dhir-q8-gpu4k-hi-a/server/runs/server-20261203-014449/launch.json": "d6a40bbb5978bf579c9ae7038825bcd3df004077105e49ced89a0f594576febc",
+    "dhir-q8-gpu4k-hi-a/server/runs/server-20261203-014449/process.json": "1a81eac9b3244f3ac0048a6bf3ddeeff19669714200b0e07c9d62bab4cadbdfa",
+    "dhir-q8-gpu4k-hi-a/server/runs/server-20261203-014449/memory.jsonl": "b9380ac691432361879c7d76ef78b6c55ee97d6f9261a44063fad0bb04157fc3",
+    "dhir-q8-gpu4k-hi-a/server/runs/server-20261203-014449/server.log": "2de2295bbfeae3878a3fe7b74aeedbc3e55b3710686298ea85e7016c0e8dedf3",
+    "dhir-q8-gpu4k-hi-a/server/runs/server-20261203-014449/stop.json": "7fd3aff742c5b31f6cca04ca89fef014235f530f916b4eef522e8fea189d3eb6",
+    "dhir-q4-cpu4k-gpu-pair-hi-a/owned-indic.json": "54e7c11ad8189e71069d7aee9407acb82b623bef7f8603dabd6c1ae16ae30a33",
+    "dhir-q4-cpu4k-gpu-pair-hi-a/launcher.log": "7d58e319975106707a779db0a6af8d9910dcb3e4ed320b6f943c7dfcac54dc04"
+  },
+  "scope": "Four one-load greeting diagnostics, CPU/CUDA publisher runtimes; not coding or long-context evaluations.",
+  "runs": [
+    {
+      "run_id": "dhir-q4-cpu4k-gpu-pair-hi-b",
+      "quantization": "Q4_K_M",
+      "backend": "cpu",
+      "started_utc": "2026-12-02T20:12:16.948592+00:00",
+      "finished_utc": "2026-12-02T20:12:34.985562+00:00",
+      "cohort": "diagnostic",
+      "model": {
+        "name": "Dhir-2B Q4_K_M",
+        "repo": "zenteiq-ai/Dhir-2B-GGUF",
+        "revision": "47ec37e770738564032c7216d0223a2d349ef792",
+        "filename": "Dhir-2B-Q4_K_M.gguf",
+        "bytes": 1286077216,
+        "sha256": "c3c36fe99e06fc768eac5a441359785188d6be621f5beb7b5b12a0b55a57dfeb",
+        "required_runtime": "zenteiq-research/llama.cpp 4e70a3aa6f6f3511aff4985b4e45c1f88929651c"
+      },
+      "runtime_name": "dhir-4e70a3aa-cpu",
+      "runtime_binary_sha256": {
+        "llama-server.exe": "343768f0fd6fdb785e0cfa83f9576502d39deaa4b1a67e469e36938f444ef6ea",
+        "ggml-base.dll": "4af761b17be31e73dc1c1602a4172c4b80740ce3ac0a438a182ec17a5ba25b59",
+        "ggml-cpu.dll": "7fa5ca204ab68518a4d4817715044ebee61a542abeee5fda18a43f2271d4ed4f",
+        "ggml.dll": "bb7b5b75ac458700c0928a1d1b91cdcbe5633f72aadc88ec725c8ae2d8b97d61",
+        "llama-common.dll": "fc4f665f00b8c079c45b8a493745083352d51c3718d5e1c8d10e7d119abf6a8c",
+        "llama-server-impl.dll": "b7f470ddbe537f47bcbfff8626e7b1c4eac2f2eb500ddb4b6e66a886310ebeb6",
+        "llama.dll": "2c1c4dc8980209986ee360157d234497819d49e132b85c68b280f10271387614",
+        "mtmd.dll": "c2e95fbd8bc4de51f296e84fcc62960f1b3247322fe48cfa5ce78bff038788a0"
+      },
+      "controller_source_sha256": {
+        "scripts\\run_indic_candidate.py": "c620d2bce0ee01f8edaea6c466bba5ab66f37254ab071bd92bb819cc17c97398",
+        "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+        "experiments\\flint\\collect_coding.py": "b4c459a9f50b11e0ada9bd59397efdae1a8cfb2ec6d4403a5bff6eb934099247",
+        "scripts\\collect_indic_v1.py": "2e66d035ef2003251c95442b35c1ea33b870a808b1c2d6bace620b94085e2704",
+        "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1"
+      },
+      "catalog_sha256": {
+        "models.json": "a97dd327328df75aac31db422737c1a21af20662701ee6cc6927f1d779cc03f7",
+        "runtime.json": "90bfdff0d3813772d77ffe43a8051c047d9544dc5375067406fccbb0b68afb73"
+      },
+      "profile_name": "dhir-2b-q4-cpu-4096-telemetry",
+      "profile_sha256": "84d653250241ae749bbaa1ac07fc39bcb4a183da14cb1da52d7b1562b2839f65",
+      "server_args": [
+        "--gpu-layers",
+        "0",
+        "--ctx-size",
+        "4096",
+        "--threads",
+        "4",
+        "--threads-batch",
+        "4",
+        "--cpu-mask",
+        "0x5554",
+        "--cpu-strict",
+        "1",
+        "--cpu-mask-batch",
+        "0x5554",
+        "--batch-size",
+        "128",
+        "--ubatch-size",
+        "128",
+        "--flash-attn",
+        "on",
+        "--cache-type-k",
+        "f16",
+        "--cache-type-v",
+        "f16",
+        "--jinja",
+        "--predict",
+        "2048",
+        "--temp",
+        "0",
+        "--top-p",
+        "1",
+        "--top-k",
+        "0",
+        "--min-p",
+        "0",
+        "--repeat-penalty",
+        "1",
+        "--cache-ram",
+        "0",
+        "--fit",
+        "off",
+        "--timeout",
+        "1200",
+        "--metrics",
+        "--no-context-shift",
+        "--offline",
+        "--no-ui",
+        "--verbosity",
+        "4"
+      ],
+      "parallel": 1,
+      "host": "127.0.0.1",
+      "port": 8081,
+      "gates": {
+        "load_min_ram_free_gib": 5.0,
+        "load_min_commit_available_gib": 3.0,
+        "load_min_vram_free_mib": 500,
+        "stop_min_ram_free_gib": 2.5,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "load_seconds": 8.328000000008615,
+      "native_template_verified": true,
+      "preflight": {
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 10.009246826171875,
+        "commit_limit_gib": 92.90972518920898,
+        "commit_available_gib": 5.032558441162109,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 5409.0,
+        "gpu_c": 33.19
+      },
+      "postflight": {
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 10.002437591552734,
+        "commit_limit_gib": 92.90972518920898,
+        "commit_available_gib": 5.023738861083984,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 5408.0,
+        "gpu_c": 33.16
+      },
+      "memory": {
+        "samples": 8,
+        "sampled_span_seconds": 7.608663082122803,
+        "counters": {
+          "ram_total_gib": {
+            "sample_count": 8,
+            "first": 63.909725189208984,
+            "last": 63.909725189208984,
+            "minimum": 63.909725189208984,
+            "maximum": 63.909725189208984
+          },
+          "ram_free_gib": {
+            "sample_count": 8,
+            "first": 9.963695526123047,
+            "last": 7.499824523925781,
+            "minimum": 7.3558349609375,
+            "maximum": 9.963695526123047
+          },
+          "commit_limit_gib": {
+            "sample_count": 8,
+            "first": 92.90972518920898,
+            "last": 92.90972518920898,
+            "minimum": 92.90972518920898,
+            "maximum": 92.90972518920898
+          },
+          "commit_available_gib": {
+            "sample_count": 8,
+            "first": 4.985485076904297,
+            "last": 3.639293670654297,
+            "minimum": 3.4496421813964844,
+            "maximum": 4.985485076904297
+          },
+          "vram_total_mib": {
+            "sample_count": 8,
+            "first": 10240.0,
+            "last": 10240.0,
+            "minimum": 10240.0,
+            "maximum": 10240.0
+          },
+          "vram_free_mib": {
+            "sample_count": 8,
+            "first": 5410.0,
+            "last": 5413.0,
+            "minimum": 5407.0,
+            "maximum": 5415.0
+          },
+          "gpu_c": {
+            "sample_count": 8,
+            "first": 33.19,
+            "last": 33.19,
+            "minimum": 33.12,
+            "maximum": 33.25
+          },
+          "process_working_set_gib": {
+            "sample_count": 8,
+            "first": 0.016292572021484375,
+            "last": 2.4765586853027344,
+            "minimum": 0.016292572021484375,
+            "maximum": 2.4765586853027344
+          },
+          "process_private_gib": {
+            "sample_count": 8,
+            "first": 0.0097503662109375,
+            "last": 1.3466796875,
+            "minimum": 0.0097503662109375,
+            "maximum": 1.3466796875
+          },
+          "process_peak_working_set_gib": {
+            "sample_count": 8,
+            "first": 0.016292572021484375,
+            "last": 2.4765586853027344,
+            "minimum": 0.016292572021484375,
+            "maximum": 2.4765586853027344
+          },
+          "process_page_fault_count": {
+            "sample_count": 8,
+            "first": 4400,
+            "last": 656775,
+            "minimum": 4400,
+            "maximum": 656775
+          }
+        },
+        "scope": "Owned process counters and whole-desktop/device counters sampled during load/greetings; sampling can miss peaks.",
+        "limitations": [
+          "Device VRAM and system commit changes include other applications; not a per-model physical allocation.",
+          "Private bytes are committed virtual memory; working set is resident memory, including mapped/shared pages.",
+          "Page-fault counts include soft faults; not disk reads. Short greetings do not measure context growth."
+        ]
+      },
+      "engine_allocations": {
+        "literal_buffer_rows": [
+          {
+            "line": 137,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 210.01
+          },
+          {
+            "line": 138,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 139,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 14.77
+          },
+          {
+            "line": 140,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 141,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 142,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 14.77
+          },
+          {
+            "line": 143,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 144,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 145,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 14.77
+          },
+          {
+            "line": 146,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 147,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 148,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.0
+          },
+          {
+            "line": 149,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 150,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 151,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.0
+          },
+          {
+            "line": 152,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 153,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 154,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 14.77
+          },
+          {
+            "line": 155,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 156,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 157,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.0
+          },
+          {
+            "line": 158,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 159,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 160,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.0
+          },
+          {
+            "line": 161,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 162,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 163,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 14.77
+          },
+          {
+            "line": 164,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 165,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 166,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.0
+          },
+          {
+            "line": 167,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 168,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 169,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.0
+          },
+          {
+            "line": 170,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 171,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 172,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 14.77
+          },
+          {
+            "line": 173,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 174,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 175,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.0
+          },
+          {
+            "line": 176,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 177,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 178,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.0
+          },
+          {
+            "line": 179,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 180,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 181,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 14.77
+          },
+          {
+            "line": 182,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 183,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 184,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.0
+          },
+          {
+            "line": 185,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 186,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 187,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.0
+          },
+          {
+            "line": 188,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 189,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 190,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 14.77
+          },
+          {
+            "line": 191,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 192,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 193,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.0
+          },
+          {
+            "line": 194,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 195,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 196,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.0
+          },
+          {
+            "line": 197,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 198,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 199,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 14.77
+          },
+          {
+            "line": 200,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 201,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 202,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.0
+          },
+          {
+            "line": 203,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 204,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 205,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.0
+          },
+          {
+            "line": 206,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 207,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 208,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 14.77
+          },
+          {
+            "line": 209,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 210,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 211,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 14.77
+          },
+          {
+            "line": 212,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 213,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 214,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 14.77
+          },
+          {
+            "line": 215,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 216,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 217,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 14.77
+          },
+          {
+            "line": 218,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 219,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 220,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 14.77
+          },
+          {
+            "line": 221,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.01
+          },
+          {
+            "line": 222,
+            "device": "CPU_REPACK",
+            "kind": "model",
+            "reported_mib": 803.25
+          },
+          {
+            "line": 240,
+            "device": "CPU",
+            "kind": "output",
+            "reported_mib": 0.5
+          },
+          {
+            "line": 241,
+            "device": "CPU",
+            "kind": "KV",
+            "reported_mib": 448.0
+          },
+          {
+            "line": 250,
+            "device": "CPU",
+            "kind": "compute",
+            "reported_mib": 18.0
+          }
+        ],
+        "summed": false,
+        "note": "Literal rounded engine buffer rows. Repeated mapped spans are not summed into unique physical memory or private commit."
+      },
+      "greetings": [
+        {
+          "variant": "hi-cold",
+          "status": "complete",
+          "request_sha256": "2a0cb1b7a3290cc0f0cd4aa59154fd58994a032435ae5f430038385234139cc9",
+          "response_sha256": "4f66711a67a1b9cb9681f15691cfe12fafb4ea5dae8f0242b9e2c1876b83ae81",
+          "request": {
+            "model": "dhir-lab",
+            "stream": true,
+            "stream_options": {
+              "include_usage": true
+            },
+            "max_tokens": 64,
+            "temperature": 0,
+            "top_p": 1.0,
+            "top_k": 0,
+            "min_p": 0,
+            "seed": 73,
+            "cache_prompt": false,
+            "messages": [
+              {
+                "role": "user",
+                "content": "hi"
+              }
+            ]
+          },
+          "deadline_seconds": 600,
+          "benchmark": {
+            "wall_seconds": 0.9530000000086147,
+            "finish_reason": "stop",
+            "first_event_seconds": 0.15599999998812564,
+            "first_content_seconds": 0.15599999998812564,
+            "error": null
+          },
+          "usage": {
+            "completion_tokens": 9,
+            "prompt_tokens": 6,
+            "total_tokens": 15,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 6,
+            "prompt_ms": 104.002,
+            "prompt_per_token_ms": 17.333666666666666,
+            "prompt_per_second": 57.691198246187575,
+            "predicted_n": 9,
+            "predicted_ms": 802.694,
+            "predicted_per_token_ms": 100.33675,
+            "predicted_per_second": 9.96643801996776
+          },
+          "visible_answer_reviewed": true,
+          "reasoning_empty": true,
+          "tool_calls": 0,
+          "quality_score": null,
+          "quality_note": "Greeting only; no coding/source/tool correctness grade."
+        },
+        {
+          "variant": "hi-repeat",
+          "status": "complete",
+          "request_sha256": "8849f0131e44c080cfedc40782bcc78a3718562df42d446e82242833e494ab9e",
+          "response_sha256": "fb672e254fc7ae27d60eb6c615908e146e46a0c008d804a5df4ec9683a1f65d1",
+          "request": {
+            "model": "dhir-lab",
+            "stream": true,
+            "stream_options": {
+              "include_usage": true
+            },
+            "max_tokens": 64,
+            "temperature": 0,
+            "top_p": 1.0,
+            "top_k": 0,
+            "min_p": 0,
+            "seed": 73,
+            "cache_prompt": true,
+            "messages": [
+              {
+                "role": "user",
+                "content": "hi"
+              }
+            ]
+          },
+          "deadline_seconds": 600,
+          "benchmark": {
+            "wall_seconds": 0.875,
+            "finish_reason": "stop",
+            "first_event_seconds": 0.15700000000651926,
+            "first_content_seconds": 0.15700000000651926,
+            "error": null
+          },
+          "usage": {
+            "completion_tokens": 9,
+            "prompt_tokens": 6,
+            "total_tokens": 15,
+            "prompt_tokens_details": {
+              "cached_tokens": 5
+            }
+          },
+          "server_timings": {
+            "cache_n": 5,
+            "prompt_n": 1,
+            "prompt_ms": 113.336,
+            "prompt_per_token_ms": 113.336,
+            "prompt_per_second": 8.823321804192842,
+            "predicted_n": 9,
+            "predicted_ms": 713.319,
+            "predicted_per_token_ms": 89.164875,
+            "predicted_per_second": 11.215178622748027
+          },
+          "visible_answer_reviewed": true,
+          "reasoning_empty": true,
+          "tool_calls": 0,
+          "quality_score": null,
+          "quality_note": "Greeting only; no coding/source/tool correctness grade."
+        }
+      ],
+      "qualification": {
+        "status": "short-greeting-qualified",
+        "qualified": true,
+        "normal_stop": true,
+        "new_monitored_hardware_event": false,
+        "quality_score": null
+      }
+    },
+    {
+      "run_id": "dhir-q4-gpu4k-hi-a",
+      "quantization": "Q4_K_M",
+      "backend": "gpu",
+      "started_utc": "2026-12-02T20:12:59.190717+00:00",
+      "finished_utc": "2026-12-02T20:13:14.042406+00:00",
+      "cohort": "diagnostic",
+      "model": {
+        "name": "Dhir-2B Q4_K_M",
+        "repo": "zenteiq-ai/Dhir-2B-GGUF",
+        "revision": "47ec37e770738564032c7216d0223a2d349ef792",
+        "filename": "Dhir-2B-Q4_K_M.gguf",
+        "bytes": 1286077216,
+        "sha256": "c3c36fe99e06fc768eac5a441359785188d6be621f5beb7b5b12a0b55a57dfeb",
+        "required_runtime": "zenteiq-research/llama.cpp 4e70a3aa6f6f3511aff4985b4e45c1f88929651c"
+      },
+      "runtime_name": "dhir-4e70a3aa-cuda135",
+      "runtime_binary_sha256": {
+        "llama-server.exe": "0cb59a382fdfe2afae78903000627d7f928bd9f2c85483d4ece6794e57f6b053",
+        "cublas64_13.dll": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da",
+        "cublasLt64_13.dll": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f",
+        "ggml-base.dll": "e12cf33c2a0cbfbb356164e5b72f0ca5ace03d46fe7ee902fc041d616245a055",
+        "ggml-cpu.dll": "f07105a8c9b3bfa809876210ccd17206dc6d3cc18c79e08d95ca2126349473c7",
+        "ggml-cuda.dll": "3e56c59a11a7ac6eb821f510f930656282ed4dee8281824d8d305a108b428e1d",
+        "ggml.dll": "023ed342bcf089fd2e3e46493f6f8fae668f01b1a2917f60df72e1e54c0b935c",
+        "llama-common.dll": "c960e9f7012e6719ea9da2fb7158985f572ee45948d526eb0beb800075c5bb84",
+        "llama-server-impl.dll": "559f2f09917d8a00335187ff0bc5e77439a1f5a66aa7ff3b264309ad95af59c8",
+        "llama.dll": "744ea5198990e5b39b7ce8c2fc44f9e729f39c2d9f4e6cd91e8da21c85eeb3f7",
+        "mtmd.dll": "bd7df6be16402524ab48c131c6e0359492a7cd6191700fe29d9e7cbaf7fabb8d"
+      },
+      "controller_source_sha256": {
+        "scripts\\run_indic_candidate.py": "c620d2bce0ee01f8edaea6c466bba5ab66f37254ab071bd92bb819cc17c97398",
+        "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+        "experiments\\flint\\collect_coding.py": "b4c459a9f50b11e0ada9bd59397efdae1a8cfb2ec6d4403a5bff6eb934099247",
+        "scripts\\collect_indic_v1.py": "2e66d035ef2003251c95442b35c1ea33b870a808b1c2d6bace620b94085e2704",
+        "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1"
+      },
+      "catalog_sha256": {
+        "models.json": "a97dd327328df75aac31db422737c1a21af20662701ee6cc6927f1d779cc03f7",
+        "runtime.json": "90bfdff0d3813772d77ffe43a8051c047d9544dc5375067406fccbb0b68afb73"
+      },
+      "profile_name": "dhir-2b-q4-gpu-4096-f16",
+      "profile_sha256": "75d1e07db864aef8189d7dfb70012e8bf2db8da0b830449b15d64db51a1716d4",
+      "server_args": [
+        "--gpu-layers",
+        "29",
+        "--ctx-size",
+        "4096",
+        "--threads",
+        "4",
+        "--threads-batch",
+        "4",
+        "--cpu-mask",
+        "0x5554",
+        "--cpu-strict",
+        "1",
+        "--cpu-mask-batch",
+        "0x5554",
+        "--batch-size",
+        "128",
+        "--ubatch-size",
+        "128",
+        "--flash-attn",
+        "on",
+        "--cache-type-k",
+        "f16",
+        "--cache-type-v",
+        "f16",
+        "--jinja",
+        "--predict",
+        "2048",
+        "--temp",
+        "0",
+        "--top-p",
+        "1",
+        "--top-k",
+        "0",
+        "--min-p",
+        "0",
+        "--repeat-penalty",
+        "1",
+        "--cache-ram",
+        "0",
+        "--fit",
+        "off",
+        "--timeout",
+        "1200",
+        "--metrics",
+        "--no-context-shift",
+        "--offline",
+        "--no-ui",
+        "--verbosity",
+        "4"
+      ],
+      "parallel": 1,
+      "host": "127.0.0.1",
+      "port": 8081,
+      "gates": {
+        "load_min_ram_free_gib": 5.0,
+        "load_min_commit_available_gib": 3.0,
+        "load_min_vram_free_mib": 2500,
+        "stop_min_ram_free_gib": 2.5,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "load_seconds": 7.562999999994645,
+      "native_template_verified": true,
+      "preflight": {
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 10.1429443359375,
+        "commit_limit_gib": 92.90972518920898,
+        "commit_available_gib": 5.183330535888672,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 5410.0,
+        "gpu_c": 33.16
+      },
+      "postflight": {
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 10.10507583618164,
+        "commit_limit_gib": 92.90972518920898,
+        "commit_available_gib": 5.126888275146484,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 5411.0,
+        "gpu_c": 35.06
+      },
+      "memory": {
+        "samples": 5,
+        "sampled_span_seconds": 4.2858617305755615,
+        "counters": {
+          "ram_total_gib": {
+            "sample_count": 5,
+            "first": 63.909725189208984,
+            "last": 63.909725189208984,
+            "minimum": 63.909725189208984,
+            "maximum": 63.909725189208984
+          },
+          "ram_free_gib": {
+            "sample_count": 5,
+            "first": 10.112335205078125,
+            "last": 8.479351043701172,
+            "minimum": 8.42690658569336,
+            "maximum": 10.112335205078125
+          },
+          "commit_limit_gib": {
+            "sample_count": 5,
+            "first": 92.90972518920898,
+            "last": 92.90972518920898,
+            "minimum": 92.90972518920898,
+            "maximum": 92.90972518920898
+          },
+          "commit_available_gib": {
+            "sample_count": 5,
+            "first": 5.143577575683594,
+            "last": 2.6138534545898438,
+            "minimum": 2.5255775451660156,
+            "maximum": 5.143577575683594
+          },
+          "vram_total_mib": {
+            "sample_count": 5,
+            "first": 10240.0,
+            "last": 10240.0,
+            "minimum": 10240.0,
+            "maximum": 10240.0
+          },
+          "vram_free_mib": {
+            "sample_count": 5,
+            "first": 5411.0,
+            "last": 3497.0,
+            "minimum": 3497.0,
+            "maximum": 5411.0
+          },
+          "gpu_c": {
+            "sample_count": 5,
+            "first": 33.16,
+            "last": 35.88,
+            "minimum": 33.16,
+            "maximum": 35.88
+          },
+          "process_working_set_gib": {
+            "sample_count": 5,
+            "first": 0.06658935546875,
+            "last": 1.596099853515625,
+            "minimum": 0.06658935546875,
+            "maximum": 1.596099853515625
+          },
+          "process_private_gib": {
+            "sample_count": 5,
+            "first": 0.25638580322265625,
+            "last": 2.4945449829101562,
+            "minimum": 0.25638580322265625,
+            "maximum": 2.4945449829101562
+          },
+          "process_peak_working_set_gib": {
+            "sample_count": 5,
+            "first": 0.06658935546875,
+            "last": 1.596099853515625,
+            "minimum": 0.06658935546875,
+            "maximum": 1.596099853515625
+          },
+          "process_page_fault_count": {
+            "sample_count": 5,
+            "first": 17858,
+            "last": 430361,
+            "minimum": 17858,
+            "maximum": 430361
+          }
+        },
+        "scope": "Owned process counters and whole-desktop/device counters sampled during load/greetings; sampling can miss peaks.",
+        "limitations": [
+          "Device VRAM and system commit changes include other applications; not a per-model physical allocation.",
+          "Private bytes are committed virtual memory; working set is resident memory, including mapped/shared pages.",
+          "Page-fault counts include soft faults; not disk reads. Short greetings do not measure context growth."
+        ]
+      },
+      "engine_allocations": {
+        "literal_buffer_rows": [
+          {
+            "line": 139,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 210.0
+          },
+          {
+            "line": 140,
+            "device": "CUDA0",
+            "kind": "model",
+            "reported_mib": 1220.44
+          },
+          {
+            "line": 158,
+            "device": "CUDA_Host",
+            "kind": "output",
+            "reported_mib": 0.5
+          },
+          {
+            "line": 159,
+            "device": "CUDA0",
+            "kind": "KV",
+            "reported_mib": 448.0
+          },
+          {
+            "line": 168,
+            "device": "CUDA0",
+            "kind": "compute",
+            "reported_mib": 17.0
+          },
+          {
+            "line": 169,
+            "device": "CUDA_Host",
+            "kind": "compute",
+            "reported_mib": 5.0
+          }
+        ],
+        "summed": false,
+        "note": "Literal rounded engine buffer rows. Repeated mapped spans are not summed into unique physical memory or private commit."
+      },
+      "greetings": [
+        {
+          "variant": "hi-cold",
+          "status": "complete",
+          "request_sha256": "9beb746bc2045e75a74a4ab4212d230c004856c85848d383b5e926538177223d",
+          "response_sha256": "a420703a89abfdfe8e6c3d88dc1ab4b8b3dfcf21ecb2db54bacb648e50f5117c",
+          "request": {
+            "model": "dhir-lab",
+            "stream": true,
+            "stream_options": {
+              "include_usage": true
+            },
+            "max_tokens": 64,
+            "temperature": 0,
+            "top_p": 1.0,
+            "top_k": 0,
+            "min_p": 0,
+            "seed": 73,
+            "cache_prompt": false,
+            "messages": [
+              {
+                "role": "user",
+                "content": "hi"
+              }
+            ]
+          },
+          "deadline_seconds": 600,
+          "benchmark": {
+            "wall_seconds": 0.10899999999674037,
+            "finish_reason": "stop",
+            "first_event_seconds": 0.062000000005355105,
+            "first_content_seconds": 0.062000000005355105,
+            "error": null
+          },
+          "usage": {
+            "completion_tokens": 8,
+            "prompt_tokens": 6,
+            "total_tokens": 14,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 6,
+            "prompt_ms": 20.509,
+            "prompt_per_token_ms": 3.4181666666666666,
+            "prompt_per_second": 292.55448827344094,
+            "predicted_n": 8,
+            "predicted_ms": 41.664,
+            "predicted_per_token_ms": 5.952,
+            "predicted_per_second": 168.01075268817203
+          },
+          "visible_answer_reviewed": true,
+          "reasoning_empty": true,
+          "tool_calls": 0,
+          "quality_score": null,
+          "quality_note": "Greeting only; no coding/source/tool correctness grade."
+        },
+        {
+          "variant": "hi-repeat",
+          "status": "complete",
+          "request_sha256": "d4fd01e3d43f5a884a9fca3ddb349d5ed29db37093c83eb078d029e8032deeff",
+          "response_sha256": "6ac827c65cd5d80fbc57157d6cb8404076386a9a059bd651a97cddd42d0873b8",
+          "request": {
+            "model": "dhir-lab",
+            "stream": true,
+            "stream_options": {
+              "include_usage": true
+            },
+            "max_tokens": 64,
+            "temperature": 0,
+            "top_p": 1.0,
+            "top_k": 0,
+            "min_p": 0,
+            "seed": 73,
+            "cache_prompt": true,
+            "messages": [
+              {
+                "role": "user",
+                "content": "hi"
+              }
+            ]
+          },
+          "deadline_seconds": 600,
+          "benchmark": {
+            "wall_seconds": 0.07800000000861473,
+            "finish_reason": "stop",
+            "first_event_seconds": 0.0470000000204891,
+            "first_content_seconds": 0.0470000000204891,
+            "error": null
+          },
+          "usage": {
+            "completion_tokens": 9,
+            "prompt_tokens": 6,
+            "total_tokens": 15,
+            "prompt_tokens_details": {
+              "cached_tokens": 5
+            }
+          },
+          "server_timings": {
+            "cache_n": 5,
+            "prompt_n": 1,
+            "prompt_ms": 4.922,
+            "prompt_per_token_ms": 4.922,
+            "prompt_per_second": 203.16944331572532,
+            "predicted_n": 9,
+            "predicted_ms": 32.919,
+            "predicted_per_token_ms": 4.114875,
+            "predicted_per_second": 243.02074789635168
+          },
+          "visible_answer_reviewed": true,
+          "reasoning_empty": true,
+          "tool_calls": 0,
+          "quality_score": null,
+          "quality_note": "Greeting only; no coding/source/tool correctness grade."
+        }
+      ],
+      "qualification": {
+        "status": "short-greeting-qualified",
+        "qualified": true,
+        "normal_stop": true,
+        "new_monitored_hardware_event": false,
+        "quality_score": null
+      }
+    },
+    {
+      "run_id": "dhir-q8-cpu4k-gpu-pair-hi-a",
+      "quantization": "Q8_0",
+      "backend": "cpu",
+      "started_utc": "2026-12-02T20:13:43.052559+00:00",
+      "finished_utc": "2026-12-02T20:13:59.113046+00:00",
+      "cohort": "diagnostic",
+      "model": {
+        "name": "Dhir-2B Q8_0",
+        "repo": "zenteiq-ai/Dhir-2B-GGUF",
+        "revision": "47ec37e770738564032c7216d0223a2d349ef792",
+        "filename": "Dhir-2B-Q8_0.gguf",
+        "bytes": 2163767872,
+        "sha256": "1576cf1d75a34af6c84349dd3fdbd9db1b7af313a19f323ab380b4233725c949",
+        "required_runtime": "zenteiq-research/llama.cpp 4e70a3aa6f6f3511aff4985b4e45c1f88929651c"
+      },
+      "runtime_name": "dhir-4e70a3aa-cpu",
+      "runtime_binary_sha256": {
+        "llama-server.exe": "343768f0fd6fdb785e0cfa83f9576502d39deaa4b1a67e469e36938f444ef6ea",
+        "ggml-base.dll": "4af761b17be31e73dc1c1602a4172c4b80740ce3ac0a438a182ec17a5ba25b59",
+        "ggml-cpu.dll": "7fa5ca204ab68518a4d4817715044ebee61a542abeee5fda18a43f2271d4ed4f",
+        "ggml.dll": "bb7b5b75ac458700c0928a1d1b91cdcbe5633f72aadc88ec725c8ae2d8b97d61",
+        "llama-common.dll": "fc4f665f00b8c079c45b8a493745083352d51c3718d5e1c8d10e7d119abf6a8c",
+        "llama-server-impl.dll": "b7f470ddbe537f47bcbfff8626e7b1c4eac2f2eb500ddb4b6e66a886310ebeb6",
+        "llama.dll": "2c1c4dc8980209986ee360157d234497819d49e132b85c68b280f10271387614",
+        "mtmd.dll": "c2e95fbd8bc4de51f296e84fcc62960f1b3247322fe48cfa5ce78bff038788a0"
+      },
+      "controller_source_sha256": {
+        "scripts\\run_indic_candidate.py": "c620d2bce0ee01f8edaea6c466bba5ab66f37254ab071bd92bb819cc17c97398",
+        "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+        "experiments\\flint\\collect_coding.py": "b4c459a9f50b11e0ada9bd59397efdae1a8cfb2ec6d4403a5bff6eb934099247",
+        "scripts\\collect_indic_v1.py": "2e66d035ef2003251c95442b35c1ea33b870a808b1c2d6bace620b94085e2704",
+        "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1"
+      },
+      "catalog_sha256": {
+        "models.json": "a97dd327328df75aac31db422737c1a21af20662701ee6cc6927f1d779cc03f7",
+        "runtime.json": "90bfdff0d3813772d77ffe43a8051c047d9544dc5375067406fccbb0b68afb73"
+      },
+      "profile_name": "dhir-2b-q8-cpu-4096-telemetry",
+      "profile_sha256": "91e3dc1a44d9eef73009b582e7b428df0df35087b76c907df7274afc42410c24",
+      "server_args": [
+        "--gpu-layers",
+        "0",
+        "--ctx-size",
+        "4096",
+        "--threads",
+        "4",
+        "--threads-batch",
+        "4",
+        "--cpu-mask",
+        "0x5554",
+        "--cpu-strict",
+        "1",
+        "--cpu-mask-batch",
+        "0x5554",
+        "--batch-size",
+        "128",
+        "--ubatch-size",
+        "128",
+        "--flash-attn",
+        "on",
+        "--cache-type-k",
+        "f16",
+        "--cache-type-v",
+        "f16",
+        "--jinja",
+        "--predict",
+        "2048",
+        "--temp",
+        "0",
+        "--top-p",
+        "1",
+        "--top-k",
+        "0",
+        "--min-p",
+        "0",
+        "--repeat-penalty",
+        "1",
+        "--cache-ram",
+        "0",
+        "--fit",
+        "off",
+        "--timeout",
+        "1200",
+        "--metrics",
+        "--no-context-shift",
+        "--offline",
+        "--no-ui",
+        "--verbosity",
+        "4"
+      ],
+      "parallel": 1,
+      "host": "127.0.0.1",
+      "port": 8081,
+      "gates": {
+        "load_min_ram_free_gib": 6.0,
+        "load_min_commit_available_gib": 3.0,
+        "load_min_vram_free_mib": 500,
+        "stop_min_ram_free_gib": 2.5,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "load_seconds": 7.452999999979511,
+      "native_template_verified": true,
+      "preflight": {
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 9.98687744140625,
+        "commit_limit_gib": 92.90972518920898,
+        "commit_available_gib": 5.045257568359375,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 5410.0,
+        "gpu_c": 33.62
+      },
+      "postflight": {
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 10.011314392089844,
+        "commit_limit_gib": 92.90972518920898,
+        "commit_available_gib": 5.100616455078125,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 5410.0,
+        "gpu_c": 33.59
+      },
+      "memory": {
+        "samples": 6,
+        "sampled_span_seconds": 5.410039901733398,
+        "counters": {
+          "ram_total_gib": {
+            "sample_count": 6,
+            "first": 63.909725189208984,
+            "last": 63.909725189208984,
+            "minimum": 63.909725189208984,
+            "maximum": 63.909725189208984
+          },
+          "ram_free_gib": {
+            "sample_count": 6,
+            "first": 9.97446060180664,
+            "last": 7.465435028076172,
+            "minimum": 7.424968719482422,
+            "maximum": 9.97446060180664
+          },
+          "commit_limit_gib": {
+            "sample_count": 6,
+            "first": 92.90972518920898,
+            "last": 92.90972518920898,
+            "minimum": 92.90972518920898,
+            "maximum": 92.90972518920898
+          },
+          "commit_available_gib": {
+            "sample_count": 6,
+            "first": 5.028072357177734,
+            "last": 4.505672454833984,
+            "minimum": 4.409919738769531,
+            "maximum": 5.028072357177734
+          },
+          "vram_total_mib": {
+            "sample_count": 6,
+            "first": 10240.0,
+            "last": 10240.0,
+            "minimum": 10240.0,
+            "maximum": 10240.0
+          },
+          "vram_free_mib": {
+            "sample_count": 6,
+            "first": 5410.0,
+            "last": 5410.0,
+            "minimum": 5410.0,
+            "maximum": 5415.0
+          },
+          "gpu_c": {
+            "sample_count": 6,
+            "first": 33.59,
+            "last": 33.59,
+            "minimum": 33.56,
+            "maximum": 33.62
+          },
+          "process_working_set_gib": {
+            "sample_count": 6,
+            "first": 0.01647186279296875,
+            "last": 2.509868621826172,
+            "minimum": 0.01647186279296875,
+            "maximum": 2.509868621826172
+          },
+          "process_private_gib": {
+            "sample_count": 6,
+            "first": 0.009937286376953125,
+            "last": 0.5606346130371094,
+            "minimum": 0.009937286376953125,
+            "maximum": 0.5606346130371094
+          },
+          "process_peak_working_set_gib": {
+            "sample_count": 6,
+            "first": 0.01647186279296875,
+            "last": 2.509868621826172,
+            "minimum": 0.01647186279296875,
+            "maximum": 2.509868621826172
+          },
+          "process_page_fault_count": {
+            "sample_count": 6,
+            "first": 4450,
+            "last": 665197,
+            "minimum": 4450,
+            "maximum": 665197
+          }
+        },
+        "scope": "Owned process counters and whole-desktop/device counters sampled during load/greetings; sampling can miss peaks.",
+        "limitations": [
+          "Device VRAM and system commit changes include other applications; not a per-model physical allocation.",
+          "Private bytes are committed virtual memory; working set is resident memory, including mapped/shared pages.",
+          "Page-fault counts include soft faults; not disk reads. Short greetings do not measure context growth."
+        ]
+      },
+      "engine_allocations": {
+        "literal_buffer_rows": [
+          {
+            "line": 132,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 2057.47
+          },
+          {
+            "line": 150,
+            "device": "CPU",
+            "kind": "output",
+            "reported_mib": 0.5
+          },
+          {
+            "line": 151,
+            "device": "CPU",
+            "kind": "KV",
+            "reported_mib": 448.0
+          },
+          {
+            "line": 160,
+            "device": "CPU",
+            "kind": "compute",
+            "reported_mib": 18.0
+          }
+        ],
+        "summed": false,
+        "note": "Literal rounded engine buffer rows. Repeated mapped spans are not summed into unique physical memory or private commit."
+      },
+      "greetings": [
+        {
+          "variant": "hi-cold",
+          "status": "complete",
+          "request_sha256": "bc36b01806c46bfd3631c1c5f4c853e84a6894c67134cd16004626fd2624c34a",
+          "response_sha256": "10475c74fd67677b84d73d5c863b60ffd2910f25bcbd5ab795b07f324a228e9d",
+          "request": {
+            "model": "dhir-lab",
+            "stream": true,
+            "stream_options": {
+              "include_usage": true
+            },
+            "max_tokens": 64,
+            "temperature": 0,
+            "top_p": 1.0,
+            "top_k": 0,
+            "min_p": 0,
+            "seed": 73,
+            "cache_prompt": false,
+            "messages": [
+              {
+                "role": "user",
+                "content": "hi"
+              }
+            ]
+          },
+          "deadline_seconds": 600,
+          "benchmark": {
+            "wall_seconds": 1.187000000005355,
+            "finish_reason": "stop",
+            "first_event_seconds": 0.23399999999674037,
+            "first_content_seconds": 0.23399999999674037,
+            "error": null
+          },
+          "usage": {
+            "completion_tokens": 9,
+            "prompt_tokens": 6,
+            "total_tokens": 15,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 6,
+            "prompt_ms": 189.604,
+            "prompt_per_token_ms": 31.60066666666667,
+            "prompt_per_second": 31.644902006286785,
+            "predicted_n": 9,
+            "predicted_ms": 954.634,
+            "predicted_per_token_ms": 119.32925,
+            "predicted_per_second": 8.380175019955292
+          },
+          "visible_answer_reviewed": true,
+          "reasoning_empty": true,
+          "tool_calls": 0,
+          "quality_score": null,
+          "quality_note": "Greeting only; no coding/source/tool correctness grade."
+        },
+        {
+          "variant": "hi-repeat",
+          "status": "complete",
+          "request_sha256": "60a9bdaeb97c07e986d151309af1e7b3d6c9c77e64d313d91e6a8b37589a0bf1",
+          "response_sha256": "2d410d6dac5302118b375ca9d0afebc6cb48657bec0f3e9e3a37984f29c3164a",
+          "request": {
+            "model": "dhir-lab",
+            "stream": true,
+            "stream_options": {
+              "include_usage": true
+            },
+            "max_tokens": 64,
+            "temperature": 0,
+            "top_p": 1.0,
+            "top_k": 0,
+            "min_p": 0,
+            "seed": 73,
+            "cache_prompt": true,
+            "messages": [
+              {
+                "role": "user",
+                "content": "hi"
+              }
+            ]
+          },
+          "deadline_seconds": 600,
+          "benchmark": {
+            "wall_seconds": 1.1559999999881256,
+            "finish_reason": "stop",
+            "first_event_seconds": 0.15599999998812564,
+            "first_content_seconds": 0.15599999998812564,
+            "error": null
+          },
+          "usage": {
+            "completion_tokens": 9,
+            "prompt_tokens": 6,
+            "total_tokens": 15,
+            "prompt_tokens_details": {
+              "cached_tokens": 5
+            }
+          },
+          "server_timings": {
+            "cache_n": 5,
+            "prompt_n": 1,
+            "prompt_ms": 117.855,
+            "prompt_per_token_ms": 117.855,
+            "prompt_per_second": 8.485002757625896,
+            "predicted_n": 9,
+            "predicted_ms": 996.877,
+            "predicted_per_token_ms": 124.609625,
+            "predicted_per_second": 8.025062269467547
+          },
+          "visible_answer_reviewed": true,
+          "reasoning_empty": true,
+          "tool_calls": 0,
+          "quality_score": null,
+          "quality_note": "Greeting only; no coding/source/tool correctness grade."
+        }
+      ],
+      "qualification": {
+        "status": "short-greeting-qualified",
+        "qualified": true,
+        "normal_stop": true,
+        "new_monitored_hardware_event": false,
+        "quality_score": null
+      }
+    },
+    {
+      "run_id": "dhir-q8-gpu4k-hi-a",
+      "quantization": "Q8_0",
+      "backend": "gpu",
+      "started_utc": "2026-12-02T20:14:39.772281+00:00",
+      "finished_utc": "2026-12-02T20:15:04.525503+00:00",
+      "cohort": "diagnostic",
+      "model": {
+        "name": "Dhir-2B Q8_0",
+        "repo": "zenteiq-ai/Dhir-2B-GGUF",
+        "revision": "47ec37e770738564032c7216d0223a2d349ef792",
+        "filename": "Dhir-2B-Q8_0.gguf",
+        "bytes": 2163767872,
+        "sha256": "1576cf1d75a34af6c84349dd3fdbd9db1b7af313a19f323ab380b4233725c949",
+        "required_runtime": "zenteiq-research/llama.cpp 4e70a3aa6f6f3511aff4985b4e45c1f88929651c"
+      },
+      "runtime_name": "dhir-4e70a3aa-cuda135",
+      "runtime_binary_sha256": {
+        "llama-server.exe": "0cb59a382fdfe2afae78903000627d7f928bd9f2c85483d4ece6794e57f6b053",
+        "cublas64_13.dll": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da",
+        "cublasLt64_13.dll": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f",
+        "ggml-base.dll": "e12cf33c2a0cbfbb356164e5b72f0ca5ace03d46fe7ee902fc041d616245a055",
+        "ggml-cpu.dll": "f07105a8c9b3bfa809876210ccd17206dc6d3cc18c79e08d95ca2126349473c7",
+        "ggml-cuda.dll": "3e56c59a11a7ac6eb821f510f930656282ed4dee8281824d8d305a108b428e1d",
+        "ggml.dll": "023ed342bcf089fd2e3e46493f6f8fae668f01b1a2917f60df72e1e54c0b935c",
+        "llama-common.dll": "c960e9f7012e6719ea9da2fb7158985f572ee45948d526eb0beb800075c5bb84",
+        "llama-server-impl.dll": "559f2f09917d8a00335187ff0bc5e77439a1f5a66aa7ff3b264309ad95af59c8",
+        "llama.dll": "744ea5198990e5b39b7ce8c2fc44f9e729f39c2d9f4e6cd91e8da21c85eeb3f7",
+        "mtmd.dll": "bd7df6be16402524ab48c131c6e0359492a7cd6191700fe29d9e7cbaf7fabb8d"
+      },
+      "controller_source_sha256": {
+        "scripts\\run_indic_candidate.py": "c620d2bce0ee01f8edaea6c466bba5ab66f37254ab071bd92bb819cc17c97398",
+        "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+        "experiments\\flint\\collect_coding.py": "b4c459a9f50b11e0ada9bd59397efdae1a8cfb2ec6d4403a5bff6eb934099247",
+        "scripts\\collect_indic_v1.py": "2e66d035ef2003251c95442b35c1ea33b870a808b1c2d6bace620b94085e2704",
+        "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1"
+      },
+      "catalog_sha256": {
+        "models.json": "a97dd327328df75aac31db422737c1a21af20662701ee6cc6927f1d779cc03f7",
+        "runtime.json": "90bfdff0d3813772d77ffe43a8051c047d9544dc5375067406fccbb0b68afb73"
+      },
+      "profile_name": "dhir-2b-q8-gpu-4096-f16",
+      "profile_sha256": "4d4f7cdecb2b3bf225b884e6baaf50a374475f196d39f2b0ea5ba5746c016046",
+      "server_args": [
+        "--gpu-layers",
+        "29",
+        "--ctx-size",
+        "4096",
+        "--threads",
+        "4",
+        "--threads-batch",
+        "4",
+        "--cpu-mask",
+        "0x5554",
+        "--cpu-strict",
+        "1",
+        "--cpu-mask-batch",
+        "0x5554",
+        "--batch-size",
+        "128",
+        "--ubatch-size",
+        "128",
+        "--flash-attn",
+        "on",
+        "--cache-type-k",
+        "f16",
+        "--cache-type-v",
+        "f16",
+        "--jinja",
+        "--predict",
+        "2048",
+        "--temp",
+        "0",
+        "--top-p",
+        "1",
+        "--top-k",
+        "0",
+        "--min-p",
+        "0",
+        "--repeat-penalty",
+        "1",
+        "--cache-ram",
+        "0",
+        "--fit",
+        "off",
+        "--timeout",
+        "1200",
+        "--metrics",
+        "--no-context-shift",
+        "--offline",
+        "--no-ui",
+        "--verbosity",
+        "4"
+      ],
+      "parallel": 1,
+      "host": "127.0.0.1",
+      "port": 8081,
+      "gates": {
+        "load_min_ram_free_gib": 6.0,
+        "load_min_commit_available_gib": 3.0,
+        "load_min_vram_free_mib": 3500,
+        "stop_min_ram_free_gib": 2.5,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "load_seconds": 12.187000000005355,
+      "native_template_verified": true,
+      "preflight": {
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 9.996444702148438,
+        "commit_limit_gib": 92.90972518920898,
+        "commit_available_gib": 4.999671936035156,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 5416.0,
+        "gpu_c": 33.44
+      },
+      "postflight": {
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 9.756401062011719,
+        "commit_limit_gib": 92.90972518920898,
+        "commit_available_gib": 4.454219818115234,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 5162.0,
+        "gpu_c": 37.0
+      },
+      "memory": {
+        "samples": 10,
+        "sampled_span_seconds": 12.287247657775879,
+        "counters": {
+          "ram_total_gib": {
+            "sample_count": 10,
+            "first": 63.909725189208984,
+            "last": 63.909725189208984,
+            "minimum": 63.909725189208984,
+            "maximum": 63.909725189208984
+          },
+          "ram_free_gib": {
+            "sample_count": 10,
+            "first": 9.966205596923828,
+            "last": 7.1684112548828125,
+            "minimum": 7.128978729248047,
+            "maximum": 9.966205596923828
+          },
+          "commit_limit_gib": {
+            "sample_count": 10,
+            "first": 92.90972518920898,
+            "last": 92.90972518920898,
+            "minimum": 92.90972518920898,
+            "maximum": 92.90972518920898
+          },
+          "commit_available_gib": {
+            "sample_count": 10,
+            "first": 4.982933044433594,
+            "last": 0.9953575134277344,
+            "minimum": 0.9953575134277344,
+            "maximum": 4.982933044433594
+          },
+          "vram_total_mib": {
+            "sample_count": 10,
+            "first": 10240.0,
+            "last": 10240.0,
+            "minimum": 10240.0,
+            "maximum": 10240.0
+          },
+          "vram_free_mib": {
+            "sample_count": 10,
+            "first": 5410.0,
+            "last": 2171.0,
+            "minimum": 2171.0,
+            "maximum": 5410.0
+          },
+          "gpu_c": {
+            "sample_count": 10,
+            "first": 33.5,
+            "last": 36.84,
+            "minimum": 33.5,
+            "maximum": 36.84
+          },
+          "process_working_set_gib": {
+            "sample_count": 10,
+            "first": 0.0679168701171875,
+            "last": 2.413898468017578,
+            "minimum": 0.0679168701171875,
+            "maximum": 2.413898468017578
+          },
+          "process_private_gib": {
+            "sample_count": 10,
+            "first": 0.2563896179199219,
+            "last": 3.221843719482422,
+            "minimum": 0.2563896179199219,
+            "maximum": 3.3100738525390625
+          },
+          "process_peak_working_set_gib": {
+            "sample_count": 10,
+            "first": 0.0679168701171875,
+            "last": 2.413898468017578,
+            "minimum": 0.0679168701171875,
+            "maximum": 2.413898468017578
+          },
+          "process_page_fault_count": {
+            "sample_count": 10,
+            "first": 18208,
+            "last": 646121,
+            "minimum": 18208,
+            "maximum": 646121
+          }
+        },
+        "scope": "Owned process counters and whole-desktop/device counters sampled during load/greetings; sampling can miss peaks.",
+        "limitations": [
+          "Device VRAM and system commit changes include other applications; not a per-model physical allocation.",
+          "Private bytes are committed virtual memory; working set is resident memory, including mapped/shared pages.",
+          "Page-fault counts include soft faults; not disk reads. Short greetings do not measure context growth."
+        ]
+      },
+      "engine_allocations": {
+        "literal_buffer_rows": [
+          {
+            "line": 134,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 272.0
+          },
+          {
+            "line": 135,
+            "device": "CUDA0",
+            "kind": "model",
+            "reported_mib": 2057.47
+          },
+          {
+            "line": 153,
+            "device": "CUDA_Host",
+            "kind": "output",
+            "reported_mib": 0.5
+          },
+          {
+            "line": 154,
+            "device": "CUDA0",
+            "kind": "KV",
+            "reported_mib": 448.0
+          },
+          {
+            "line": 163,
+            "device": "CUDA0",
+            "kind": "compute",
+            "reported_mib": 17.0
+          },
+          {
+            "line": 164,
+            "device": "CUDA_Host",
+            "kind": "compute",
+            "reported_mib": 5.0
+          }
+        ],
+        "summed": false,
+        "note": "Literal rounded engine buffer rows. Repeated mapped spans are not summed into unique physical memory or private commit."
+      },
+      "greetings": [
+        {
+          "variant": "hi-cold",
+          "status": "complete",
+          "request_sha256": "068a942272ec5d21ef30e41bb083b08aaf690d2f88b92edc13b57cd5c537f801",
+          "response_sha256": "efd84e4b45e54e4c85b4267dda8ca9af05bf93578c53603f3e2b133ad3ce5a04",
+          "request": {
+            "model": "dhir-lab",
+            "stream": true,
+            "stream_options": {
+              "include_usage": true
+            },
+            "max_tokens": 64,
+            "temperature": 0,
+            "top_p": 1.0,
+            "top_k": 0,
+            "min_p": 0,
+            "seed": 73,
+            "cache_prompt": false,
+            "messages": [
+              {
+                "role": "user",
+                "content": "hi"
+              }
+            ]
+          },
+          "deadline_seconds": 600,
+          "benchmark": {
+            "wall_seconds": 0.23399999999674037,
+            "finish_reason": "stop",
+            "first_event_seconds": 0.14100000000325963,
+            "first_content_seconds": 0.14100000000325963,
+            "error": null
+          },
+          "usage": {
+            "completion_tokens": 9,
+            "prompt_tokens": 6,
+            "total_tokens": 15,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 6,
+            "prompt_ms": 24.334,
+            "prompt_per_token_ms": 4.055666666666666,
+            "prompt_per_second": 246.5685871619956,
+            "predicted_n": 9,
+            "predicted_ms": 92.551,
+            "predicted_per_token_ms": 11.568875,
+            "predicted_per_second": 86.4388283216821
+          },
+          "visible_answer_reviewed": true,
+          "reasoning_empty": true,
+          "tool_calls": 0,
+          "quality_score": null,
+          "quality_note": "Greeting only; no coding/source/tool correctness grade."
+        },
+        {
+          "variant": "hi-repeat",
+          "status": "complete",
+          "request_sha256": "871d44d25b7e75b25b06a42a6e03c4d8bd8925a0dc3eb530b057496a5411cae3",
+          "response_sha256": "f06eaae26be5d27109e97445408ca850e33f1766ffe5d34c3414623e7da6a575",
+          "request": {
+            "model": "dhir-lab",
+            "stream": true,
+            "stream_options": {
+              "include_usage": true
+            },
+            "max_tokens": 64,
+            "temperature": 0,
+            "top_p": 1.0,
+            "top_k": 0,
+            "min_p": 0,
+            "seed": 73,
+            "cache_prompt": true,
+            "messages": [
+              {
+                "role": "user",
+                "content": "hi"
+              }
+            ]
+          },
+          "deadline_seconds": 600,
+          "benchmark": {
+            "wall_seconds": 0.15599999998812564,
+            "finish_reason": "stop",
+            "first_event_seconds": 0.07800000000861473,
+            "first_content_seconds": 0.09299999999348074,
+            "error": null
+          },
+          "usage": {
+            "completion_tokens": 9,
+            "prompt_tokens": 6,
+            "total_tokens": 15,
+            "prompt_tokens_details": {
+              "cached_tokens": 5
+            }
+          },
+          "server_timings": {
+            "cache_n": 5,
+            "prompt_n": 1,
+            "prompt_ms": 9.464,
+            "prompt_per_token_ms": 9.464,
+            "prompt_per_second": 105.66356720202873,
+            "predicted_n": 9,
+            "predicted_ms": 66.238,
+            "predicted_per_token_ms": 8.27975,
+            "predicted_per_second": 120.77659349618044
+          },
+          "visible_answer_reviewed": true,
+          "reasoning_empty": true,
+          "tool_calls": 0,
+          "quality_score": null,
+          "quality_note": "Greeting only; no coding/source/tool correctness grade."
+        }
+      ],
+      "qualification": {
+        "status": "resource-stopped-unqualified",
+        "qualified": false,
+        "normal_stop": false,
+        "guard_stop_reason": "commit_available_gib below 1.0 or unavailable",
+        "controller_status": "cleanup-required",
+        "new_monitored_hardware_event": false,
+        "quality_score": null,
+        "note": "Both greetings completed, but the overall qualification did not. No coding failure or OOM exception is inferred."
+      }
+    }
+  ],
+  "prior_harness_attempt": {
+    "run_id": "dhir-q4-cpu4k-gpu-pair-hi-a",
+    "status": "pre-native-harness-import-failure",
+    "quality_score": null,
+    "native_inference_started": false,
+    "new_monitored_hardware_event": false,
+    "started_utc": "2026-12-02T20:10:49.843302+00:00",
+    "finished_utc": "2026-12-02T20:10:58.273579+00:00",
+    "cause": "Guard's isolated Python could not import cpu_runtime; no native process receipt or model answers.",
+    "controller_status": "cleanup-required",
+    "normal_stop_claimed": false,
+    "source_hashes": {
+      "scripts\\run_indic_candidate.py": "c620d2bce0ee01f8edaea6c466bba5ab66f37254ab071bd92bb819cc17c97398",
+      "lab.py": "e26b172e6794c8954fbc3b9e81580d8b532cf666eab6dc5a41d76f09a1e3594a",
+      "experiments\\flint\\collect_coding.py": "b4c459a9f50b11e0ada9bd59397efdae1a8cfb2ec6d4403a5bff6eb934099247",
+      "scripts\\collect_indic_v1.py": "2e66d035ef2003251c95442b35c1ea33b870a808b1c2d6bace620b94085e2704",
+      "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1"
+    }
+  },
+  "counts": {
+    "attempted_native_runs": 4,
+    "completed_greeting_responses": 8,
+    "short_greeting_qualified_runs": 3,
+    "resource_stopped_runs": 1
+  },
+  "limits": [
+    "No aggregate coding accuracy, production promotion, IDE integration or stability verdict.",
+    "One sample per variant. Eight/nine output tokens make reported decode rates especially noisy.",
+    "Cold means cache_prompt=false after load/warmup; it is not OS cold-storage or first-ever CUDA execution.",
+    "Repeat resends the same standalone hi, with five prompt tokens reused; no multi-turn history test.",
+    "CPU and CUDA share publisher source but distinct backend builds. Q4 cold output differs by one token.",
+    "Resource-stopped Q8 GPU latency is descriptive incomplete-qualification evidence, not a successful configuration.",
+    "No new monitored hardware event means only the saved guard's checks/baseline, not proof of hardware repair."
+  ]
+}

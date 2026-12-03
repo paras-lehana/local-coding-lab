@@ -1,5 +1,41 @@
 # Article ledger: claims, evidence and experiments
 
+**Current 2 December checkpoint:** use the [new article review](research/reviews/2026-12-02-articles.md)
+and [model comparison](docs/model-comparison.md) for current dispositions.
+The older dated notes below preserve what was known then. Flint's collected
+TS/SQL/history and coding answers have now been graded; a missing final router
+answer still prevents a complete replacement ranking. The model-finder's
+[source/arithmetic audit](research/reviews/2026-12-02-fit-calculator-calibration.md)
+is complete. Dhir Q4/Q8 are measured small-model controls, not evidence for
+the large-model throughput claims in the articles.
+
+### 3 December: measured speed, memory and accuracy
+
+| Related claim | Local evidence | Interpretation / next control |
+|---|---|---|
+| More GPU use or higher weight precision fixes coding | Dhir2B GPU Q4 greetings0.109/0.078s, but common coding0/4whole tasks. CPU Q4/Q8 also0/4, with different defects | Speed and precision are separate from correct source-grounded behavior. No universal minimum-bit guarantee follows |
+| Free VRAM establishes that a model fits | Q8 GPU replies complete, then available system commit reaches0.995GiB; freeVRAM never below2171MiB | Budget Windows commit independently. Keep the failed qualification and use separately justified admission estimates |
+| KV allocation must grow with each message | Dhir4K reserves448MiB at load; CPU16K q8 reserves952MiB. Occupied/reused token counts vary within capacity | Test allocation, token occupancy, residency, reuse and answer accuracy separately; no automatic memory of omitted files |
+| All CPU model memory equals GGUF size | Dhir5B Q4 CPU4K logs1771.88MiB CPU_REPACK plus280MiB KV. A separate no-repack hi control removes repack and changes sampled private peak2.134→0.399GiB, RSS4.753→2.086GiB; both greetings complete | Measured short-run saving, not a bound on another architecture. The subsequent16K f16 ladder completes through8199input tokens with sampled private1.231GiB; KV precision and occupied tokens remain separate |
+| Quantized KV always improves long-context usability | Matched Dhir5B Q4/no-repack16K CPU controls reserve1120MiB f16 versus595MiB q8. Both pass the1K/4K fact/citation probes;4Kcold takes76.781s versus189.922s. f16 completes8K in181.281s; q8's8Kcold reaches600s unfinished | Savings and latency must both be measured. Prefer f16 for this measured CPU pair when admitted; q8 remains useful under tighter capacity. One run per arm is not a general CPU/GPU speed conclusion |
+| More context or higher quant is the only route to correct file use | Qwen3.5-9B Q4 at4K reads6/6sources and returns9/9facts,7/8citations; Dhir5's supplied-context success did not transfer to tool discovery | Model behavior, delivery and citations need direct tests. Qwen's deletion-rule citation is still wrong; larger-context/thinking/Q5 arms remain pending. Native262K is not exercised retention |
+| Every literal-check miss proves a copying defect | Qwen Indic command includes ` .`, which is present in its prompt but excluded by the frozen expected value | Keep its frozen4/6 strict score and label the ambiguity. Correct wording in a future cohort; do not silently repair a question or inflate this run's score |
+
+These are small-model controls, not a reproduction or refutation of Strata's
+125B throughput. Exact raw/HotRod and approximation controls remain separately
+planned. [GPU evidence](reports/2026-12-03-dhir-cpu-gpu-greetings.json) and
+[Dhir memory plan](docs/model-research/2026-12-03/dhir5-memory-controls.md).
+
+### 3 December: Flint 1.1 allocation source follow-up
+
+This is a primary-source follow-up, not a new supplied article or a model run.
+The [public feasibility audit](docs/model-research/2026-12-02/flint-v11-feasibility.md#3-december-source-audit-no-extra-repack-saving)
+retains the proposed6.5GiB available-commit gate for a4K/cache0/resident2 screen.
+
+| Source | Claim or proposed improvement | What the source and existing measurements establish | Next experiment |
+|---|---|---|---|
+| [Pinned Flint-capable llama.cpp](https://github.com/ggml-org/llama.cpp/tree/4231b23dc2c46661d01157aac5245bdcf03ce4b1), [old prefill controls](reports/2026-11-09-flint-prefill-controls.json) | Further reduce memory with no-repack, smaller residency, lazy experts or no GPU expert cache | Old Flint controls already use no-repack. Resident1/3 private peaks remain about3.907GiB. Flint experts lack the graph flag required by lazy-mode. Cache0 truly disables the cache object; a tiny positive cache can fail. Neither Dhir's repack saving nor GPU-buffer bytes can be deducted directly from Flint system commit | Qualify the separately budgeted4K/cache0 screen only when fresh gates pass. CPU-only and checkpoint0 remain distinct unmeasured proposals; no lower gate or new fit claim follows |
+
 ### 10 November: Flint completion follow-up sources
 
 These primary-source follow-ups are distinct from the supplied article list.
@@ -390,9 +426,9 @@ inference result. Full claims, citations and controlled experiments are in the
 |---|---|---|---|---|
 | A15. Andrew Zhu, “Strata: Run Qwen3.8-Flash-Next120 tokens/s Just One Gaming RTX GPU”,28Sep; [review](research/reviews/2026-12-02-articles.md#a15--strata-at120-tokens-per-second) |100–120decode t/s on5090; CPU/GPU expert overlap and MTP | Hardware, quant, actual input and speculation differ. Current upstream table shows decode declines with input growth. Expert count is per MoE layer;12GB is not a universal hard minimum | Source review only; existing Flash probes remain separately dated and incomplete for long coding | Exact-routing qualification, whole-workflow correctness and actual-input ladder |
 | A16. Vijayasekhar Deepak, “Run70B+ LLMs on a4GB GPU”,10Aug; [review](research/reviews/2026-12-02-articles.md#a16--airllm-and70b-on4gb-vram) | AirLLM streams layers and can retain high weight precision | Capacity is real in source; disk traffic, split storage and growing KV still matter. Article API snippet is not a verified OpenAI tool server | No new install/inference; source review only, cross-linkA08 | Tiny same-checkpoint proof, cleanup/prefetch controls, then supported dense BF16 if storage admits |
-| A17. Sumit Pandey, “I Build a Tool to Compare Open Source AI Models to Find One Best For Your Laptop”,18Nov; [tool](https://thinkidiot.com/tools/local-model-finder) | Fit estimates and benchmark catalog | Uses FP16 KV and excludes partial offload; installed64GB is not currently free64GB. Current76models versus article71 is a dated snapshot | Methodology/page read; no interactive Windows fit or model run | Compare predicted fits with measured profiles; never bypass live resource gates |
+| A17. Sumit Pandey, “I Build a Tool to Compare Open Source AI Models to Find One Best For Your Laptop”,18Nov; [tool](https://thinkidiot.com/tools/local-model-finder) | Fit estimates and benchmark catalog | Uses FP16 KV and excludes partial offload; installed64GB is not currently free64GB. Current76models versus article71 is a dated snapshot | [FND01 source/arithmetic audit](research/reviews/2026-12-02-fit-calculator-calibration.md): nominal51.2GiB RAM budget versus9.307GiB actually available and2.317GiB commit; Dhir absent, Flash artifacts differ. No UI test or fabricated prediction-error rate | Exact-artifact prediction/admission matrix; never bypass live resource gates |
 | A18. Caspar Bannink, “Everyone Missed This New ‘Small’594B Open Weight Model”,17Nov; [review](research/reviews/2026-12-02-articles.md#a18--inkling2small594b) | Inkling2Small594B/17Bactive,1Mcontext and server-scale deployment | Primary identity/artifacts require the separate candidate receipt. Naive4-bit total storage alone is297GB decimal; active size does not determine all stored weights | Article/capacity screening only; no local quality result | Verify official identity/runtime/disk; do not substitute Mini or download based on active parameters |
-| A19. Owner-forwarded sumitssodhi88 HotRod article,3Nov/supplied19Nov; [repository](https://github.com/sangharshadhyeta/Strata-HotRod), [review](research/reviews/2026-12-02-articles.md#a19--strata-hotrod) |50–71t/s short outputs on3060/12GBLinux; learned prediction, pinned RAM, substitute experts, cached long-context turns | Configured262K examples contain8,554 or45,398input tokens. Warm0.4–0.5s is reuse. Small hand grades are not coding noninferiority; current masks/tail defaults need audit and predictor study uses abliterated weights | Pinned source review only, no HotRod build/load/score | HR00–05: exact routing first, then I/O and separately labelled approximation/precision/context arms |
+| A19. Owner-forwarded sumitssodhi88 HotRod article,3Nov/supplied19Nov; [repository](https://github.com/sangharshadhyeta/Strata-HotRod), [review](research/reviews/2026-12-02-articles.md#a19--strata-hotrod) |50–71t/s short outputs on3060/12GBLinux; learned prediction, pinned RAM, substitute experts, cached long-context turns | Configured262K examples contain8,554 or45,398input tokens. Warm0.4–0.5s is reuse. Small hand grades are not coding noninferiority; masks/tail defaults need audit and predictor study uses abliterated weights. SSD fallback exists, but specific prefetch/RAM-release optimizations are Linux-only | [Pinned Windows/WSL source addendum](research/reviews/2026-12-02-articles.md#2-december-follow-up-ssd-tiers-are-real-windows-behavior-differs): no build/load/score; about6GiB free commit remains unqualified. Existing66.424GB shards exceed54.104GB free disk if duplicated | HR00–05: exact-routing native files-only versus bounded tier first; separately qualify WSL/Linux I/O, then approximation/precision/context arms |
 
 For this setup, the useful new hypothesis is better storage/prefetch behavior
 without losing source-grounded correctness. HotRod approximations may alter
@@ -416,3 +452,12 @@ ends incomplete. Those are different failure modes: missing/ignored sources
 versus a workflow that uses up its allotted context. Neither observation proves
 that a larger KV allocation alone will produce correct repository code. The
 planned controlled context ladder and larger-context file retry remain separate.
+
+### 3 December follow-up: completed controls and new source-derived proposals
+
+| Claim or source | What was actually established | Interpretation / next action |
+|---|---|---|
+| Higher weight precision repairs coding | Dhir2B CPU Q4/Q8 each complete four common coding answers but pass0/4 whole tasks. Q8 improves interval checks11/105 to39/105 while pool checks fall9/11 to6/11 and merge3/8 to2/8 | More bits are not a correctness guarantee. Preserve separate task denominators; do not pool them into a model intelligence percentage. [Measured comparison](docs/tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md) |
+| Larger KV keeps source references correct | Dhir CPU16K/q8 reserves952MiB at load. At actual4,089input tokens it recovers7/7 facts but0/6 exact source mappings;12Kcold prefill times out at600s | Allocated capacity, token occupancy, prefix reuse and citation correctness are distinct. The earlier4K/f16 arm changes two factors; matched16K f16/q8 GPU controls remain pending |
+| mmap and CPU placement might admit a larger model while apps stay open | Pinned Flint source permits a separate CPU-only/no-prefetch/no-repack4K path. Vocab-only tokenizer and no-allocation fit estimation can precede loading; neither is an inference pass | [CPU qualification proposal](docs/model-research/2026-12-02/flint-v11-feasibility.md#3-december-proposed-cpu-qualification-stages). Isolate the CPU dependency set and validate bounded commit enforcement first; do not silently lower the older GPU profile's admission gate |
+| Qwen4 released therefore local quants should exist | Official Qwen publisher query still returns HTTP200 and an empty model list at3December01:21IST | Hosted release and local artifact availability differ. [Dated primary-source refresh](docs/model-research/2026-12-02/qwen4.md#3-december-ist-availability-refresh); no local quant or model score invented |

@@ -1,9 +1,10 @@
 # Prompt log — Local Coding Lab
 
-> Last updated: 2026-11-10. See the measured tuning and hardware-stop entry.
+> Last updated: 2026-12-03. See the expanded campaign and dated continuations.
 
 | # | Date | Time (IST) | Topic | Type | Status | Link |
 |---|---|---|---|---|---|---|
+|27|2026-12-03|07:25|Plan ready; Qwen9 file/Indic and guarded continuation|Research / Implementation / Experiment|Partial campaign|[Entry](#2026-12-03--plan-ready-qwen9-execution-checkpoint)|
 |26|2026-12-02|Evening|Expanded campaign, articles and storage rotation|Research / Implementation / Experiment|Active|[Entry](#2026-12-02-expanded-campaign)|
 |25|2026-11-10|21:05|Nov 10 2026 plan|Research/Planning|Done; execution not started|[Entry](#2026-11-10-nov-10-2026-plan)|
 |24|2026-11-10|Daytime|Resume model work; GPU diagnosis delegated by owner|Research|Active|[Entry](#2026-11-10-daytime-continuation)|
@@ -2799,3 +2800,202 @@ and47,605,385,760byte exact-file retirement remain preserved. Ledger154rows,
 155offline tests pass;532public files/0audit findings;538relative links valid.
 No API/editor promotion. Pinned custom CUDA build remains active under owned
 resource monitoring; controlled context/GPU comparisons have not run yet.
+
+3December00:28IST superseding checkpoint: CUDA build is stopped and incomplete.
+The corrected CPU4K/f16 context-c run completes; cold/repeat/edit each6/7facts
+and3/6exact mappings, schema fail, correct edit and UNKNOWN omission. CPU16K/q8
+completes1K/4K/8Kvariants;12Kcold times out at600s with normal owned stop and no
+new monitored hardware event. At4K facts7/7 but citations0/6;8K fenced JSON fails
+strict format. KV952MiB allocated at load; sampled RSS2.997GiB/private1.853GiB.
+8K first text459.875→0.344s with8198/8199input tokens reused. Both reviewed
+reports are frozen under reports/2026-12-02-dhir-q4-context*.json. Current
+full offline suite176tests passes27.538s; exporter17tests passes1.087s and
+public audit549files/0findings. Extended-mode collector is tested; common
+coding collection remains next, with no model/code grading during inference.
+Flint1.1 source/quant pins and HotRod Windows/Linux differences are documented.
+This is an in-progress checkpoint, not the final A–G campaign closeout.
+
+3December00:57IST superseding checkpoint: CPU4K common coding Q4/Q8 both
+complete4answers, reviewed and graded only after normal owned stops. Both0/4
+whole-task passes; individual checks Q4=11/105,4/34,9/11,3/8 and
+Q8=39/105,4/34,6/11,2/8. Eight namespace probes pass; raw code/review hashes
+remain ignored. TTL valid traces abort at constructor, not5,400executed ops.
+Portable grading package and13public tests prepared, not yet run. Split ledger
+published with204configs/91groups/105sealed attempts/96metrics/31dimensions,
+all80legacy refs preserved. Storage-focused16 and ledger34tests passed before
+the common import; full post-import suite remains pending. Single-worker CUDA
+build is active,15/213remaining edges, preserving source/options and2GiB commit
+floor; no inference/download/grading alongside it. Dhir Q4's803.25MiB repack
+allocation is a new tuning hypothesis, not a claimed equal physical saving.
+Flint already disables repack; retain its proposed6.5GiB admission gate until
+actual evidence supports a different route. No new editor/prod availability.
+
+3December01:27IST continuation: preserved one-worker CUDA status-write WinError5 stop (51/213; min commit3.698GiB); owned compiler tree clean. Bounded replace retry5 tests pass incl real Windows lock; fresh single-b incremental build active, source/options/floors unchanged. Paged5+graph11+metadata3 checks pass. CPU job marker/allocation probes pass; deadline probe exposes cleanup race, revised validation pending. No new model result or production promotion. Official Qwen4 API search returns [] at01:21IST. See lab docs/tasks.md and status-stop receipt.
+
+
+3December01:44IST checkpoint: single-b CUDA compilation finished rc0 in
+580.828s with no remaining compiler process. Installer-a rejected before copy
+because it wrongly required a PE cudart import; source-documented CUDA13.5
+Windows hybrid loading corrected in fresh installer-b. Installed runtime passes
+version4e70a3aa and CUDA0 RTX3080 device smokes. No driver/source options changed.
+Public offline264tests pass30.789s; CPU subset17 focused checks subsequently pass,
+including the new real isolated-Python CLI regression. All four revised native
+Windows Job fixtures pass; earlier deadline failure is preserved. CPU hi-a
+failed before model launch due the isolated import; fresh hi-b completes after
+the fix, cold0.953s. Q4 GPU4K also completes cold0.109s with29/29layers,
+1220.44MiB model and448MiB KV onCUDA0. Both have normal owned stops/no new
+monitored event. These short greetings do not establish coding quality.
+Matched Q8 qualification is next/active; read current receipts before resuming.
+Paged table exports preserve204rows/96metrics and flat MD/CSV byte parity.
+Actual2B Q4/Q8 headers match the new graph contracts. CPU subset installation,
+Flint1.1 V/E and larger-model rotation remain pending; no production promotion.
+
+
+3December02:04IST checkpoint: pinned CUDA build and installation completed.
+Matched CPU Q4/Q8 greetings complete normally in0.953/0.875s and1.187/1.156s
+(cold/repeat). GPU Q4 completes0.109/0.078s; GPU Q8 completes both replies but
+stops below1GiB available commit (minimum0.995GiB), so it is unqualified.
+No new monitored hardware event; no VRAM OOM or hardware-cause claim.
+Q4 GPU Indic delivers8/8 with2/6strict contracts,5/8JSON and explicitly reused
+byte-identical code5/9; translation6/6AI-only. Common coding receives four fresh
+isolated executions,0/4whole passes:5/105,4/34,7/11,3/8. All4isolation probes
+pass. GPU speed did not fix source/logic defects. Runtime logs confirm29/29
+layers,1220.44MiB weights and448MiB GPUKV. New4K and planned16K admission
+thresholds preserve measured profiles and account for observed commit pressure.
+Ledger221configurations/116sealed attempts/100metrics;105prior seals and80legacy
+references preserved. Four new paged tables retain every column; old pages remain.
+Dhir5B Q4 download completes and actual339tensor shapes/tokenizer scalars/template
+match pinned publisher sources. CPU4K hi qualifies with normal owned stop,
+11.469s load and0.766/0.922s replies,280MiB KV/1771.88MiB CPU_REPACK. Its Indic
+screen is active; read final receipts before resuming. No5B quality score yet.
+Flint CPU subset installed-not-native-qualified; separate V/E controller source
+review and8fake tests pass. Flint weights/V/E remain pending. No production model
+or live editor pass; owner applications and system settings remain untouched.
+
+
+03 December 02:27 IST checkpoint: Dhir5B Q4 standalone report and reviewed public
+Indic/file/common/context/no-repack receipts are prepared. Strict Indic2/6;
+fresh isolated code8/9; translation4/6 AI-only, native human review pending.
+File-b reads1/6required sources, facts1/9, JSON valid/schema invalid; file-a
+preload commit rejection retained separately. Common coding: intervals26/105,
+TTL4/34, merge3/8; pool screened/unscored. Fresh isolated compile-only probe
+passes and confirms invalid await, without evaluating candidate code or
+changing its frozen null behavior score. Seven syntax-controller and four
+common-export tests pass. CPU4K small supplied-context cold/repeat/edit each
+pass7/7facts,6/6citations; refresh and omission checks pass. This is a1056token
+input fixture, not16K usage or a file-discovery pass.
+Single-flag no-repack hi control: load8.047s, replies0.875/0.578s; sampled
+private0.399GiB versus2.134, RSS2.086 versus4.753; actual280MiBKV unchanged.
+New16K f16/q8 no-repack profiles retain stop floors and original incident
+baseline, with explicit new admission rationale. Original profiles unchanged.
+16Kf16 no-repack ladder is active in dhir5-q4-cpu16k-f16-no-repack-context-a;
+targets1K/4K/8K,600s per case. Do not run tests/graders/builds/downloads beside
+it; inspect final receipt and source-review before quality export. Native
+allocation is1120MiB CPUKV; occupied/resident memory remain distinct.
+Qwen3.5-9B Q4/Q5 next-candidate source card reviewed: stagedC: bytes still
+require verified physicalE: copies, exact artifacttemplate and small-memory
+qualification. Qwen4 hosted release rechecked; no verified local quant.
+Shared experiments source/index updated with measured memory/quality lessons
+through agent-context-maintenance; Claude/Codex routers read, existing pointers
+cover it and adapters unchanged. Shared commit/checks pending. Mainlab complete
+suite previously265pass; fresh ledger/profile/publication checks still pending.
+No production model or new IDE test; no owner apps/system settings changed.
+
+03 December 03:00 IST checkpoint: Dhir5B matched16K no-repack comparison reviewed and
+published. f16 completes12 variants through8199input,1120MiBKV; q8 completes
+eight1K/4K variants,595MiBKV, then8Kcold hits600s (601.875s owned cancellation),
+three later cases unrun. All completed JSON cases7/7facts6/6citations; incomplete
+quality stays null. Both owned stops normal/no new monitored event. CPU q8
+4Kcold189.922s versus f1676.781s; one paired diagnostic, not general speed proof.
+Ledger now92groups/267configs/155attempts/105metrics/32dimensions; five full
+179-column pages. All116prior seals and80legacy refs preserved; old CSV unchanged.
+Full public280tests pass32.792s; five ignored Qwen exporter tests pass. Public
+audit636files/zero and scriptsPS3parse/zero before newest evidence additions;
+final publication audit/link/diff checks remain due. EOF blank line will be
+normalized in the final append. Shared experiment lessons committed/pushed
+as copilot-configs d37102c, preserving unrelated unstaged November log changes.
+Qwen3.5-9B Q4 copied to physical E: and fully verified twice (5680522464bytes,
+SHA03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8).
+ngl2/CPUf16KV4K/no-repack/no-prefetch/thinkingfalse qualifies:11.969sload,
+hi3.953/4.250s, actual920.63MiB CUDAweights,4486.28MiB mappedCPUweights,
+128MiB CPUattentionKV and50.25MiBrecurrentstate. Greeting private peak2.0833GiB,
+RSS5.3784GiB; no event/normal stop. Current actual-file probe qwen9-q4-file-a
+is collecting under owned exec11414; all six required sources returned, final
+answer still generating/unscored. Append-only tool reuse observed, unlike
+standalone repeatedhi's0cachedtokens. Next: source-gradefile, Indic, common
+coding, matchedcontext/thinking/quant controls subject fresh gates. No editor
+typing, app closure, hardware change, paidAPI, new retirement or production
+promotion. No blanket all-model completion claim.
+
+---
+
+## 2026-12-03 — plan-ready Qwen9 execution checkpoint
+
+**Time:** 07:25 IST. **Version:**0.13.1. **Branch:** experiment/flint-precision-20261024.
+
+### Original prompt
+
+> i hope the plan is made and hence i am using a lower model now, prompt me if not. continue
+
+### Pre-flight context
+
+- Existing Nov10plan plus current expanded campaign govern this continuation (project AGENTS and dated task logs read).
+- All new installs remain physical E:/llm; applications stay open, one engine, existing event baseline and resource floors remain (owner/project instructions).
+- Read shared Codex guide, router, platform/logging sources, Python and experiments guidance; used project methodology/reporting/grading rules. Shared experiment lessons already pushed as d37102c; existing Claude/Codex routing covers them, adapters unchanged.
+
+### Post-execution summaries
+
+**A. Business summary**
+
+Yes—the **Nov 10 2026 plan is made**, and the [living checklist](https://github.com/paras-lehana/local-coding-lab/blob/experiment/flint-precision-20261024/docs/tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md) tracks execution. The lower model can follow its ordered steps and gates.
+
+Continued Qwen3.5-9B Q4: greetings take about4seconds; the file workflow reads6/6sources, returns9/9facts and7/8correct citations in5m46s. Its small code fix passes9/9isolated checks. Broader coding is still pending memory admission; no winner is selected.
+
+**B. Technical summary**
+
+Published the [Qwen report](https://github.com/paras-lehana/local-coding-lab/blob/experiment/flint-precision-20261024/docs/tasks/2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md), updated the all-model comparison/articles, and preserved271configuration rows/159attempts. Exact changed files and purposes are in the file inventory. Version0.13.1; repository `paras-lehana/local-coding-lab`, branch `experiment/flint-precision-20261024`.
+
+Validation:282public tests pass,6file-export checks and3waiter checks pass; ledger valid,1,047relative file links resolve,3PowerShell files parse, public audit680files/0findings. The historical-CSV test was corrected to verify preserved bytes plus complete current pages. Profile authorization hashes are now enforced when supplied. No editor test or production promotion.
+
+**C. Request status**
+
+| # | Pointer Task | Original Pointer Text | Status | What Was Done |
+|---|---|---|---|---|
+|1|Confirm plan|“i hope the plan is made”|DONE|Nov10plan and living execution checklist exist|
+|2|Support lower executor|“using a lower model now”|DONE|Ordered controls, gates, exact settings, evidence and handoff are recorded|
+|3|Continue testing|“continue”|PARTIALLY DONE|File/Indic tests reviewed; next coding collection waits for memory admission|
+
+**D. Additional findings**
+
+Hindi strict checks score4/6, with one ambiguous punctuation miss in the frozen prompt. The code answer is correct but violates requested JSON formatting. More precision/context has not been shown to fix these defects. Dhir5's q8KV saves525MiB but was slower than f16 in the measured CPU pair.
+
+**E. Pending work**
+
+| Item | Status | Reason |
+|---|---|---|
+| Qwen coding,16K,GPU,thinking,Q5 |Pending|First coding attempt rejected before loading at6.6GiB free RAM/2.3GiB commit; profile requires9/5|
+| Remaining model/engine trials |Pending|Exact availability, runtime, disk and current-memory gates remain in the checklist|
+| Final ranking/editor use |Pending|Need complete behavior/context coverage and integration checks|
+
+The next coding run has a two-hour admission waiter: collect once if admitted, stop for new events/another engine, then retain outputs for source review. Your apps stay open.
+
+**F. Recommendation**
+
+Finish Qwen's common coding first, then independently test16K context, more GPU layers, native thinking and Q5. Keep missing metrics untried and select by correct completed repository work. No approval is needed for these already authorized steps.
+
+**G. Manager copy**
+
+```text
+Local Coding Lab — the execution plan is ready and the next model evaluation has progressed (version 0.13.1, 3 December 2026).
+
+What's done
+- The plan records the testing order, settings, completion rules and remaining models, so another executor can follow it.
+- Qwen's file test read all six documents and returned all nine facts correctly, with one incorrect citation.
+- A small code fix passed all nine independent checks. Language and formatting defects remain documented.
+- The comparison preserves 271 configurations and 159 attempts. Earlier evidence remains available.
+
+Suggested next steps
+- Finish broader coding when memory headroom permits, then compare context, GPU placement, thinking and precision independently.
+- The next coding collection can start automatically within a bounded waiting window if its resource requirements are met.
+- Keep the remaining model trials visible and avoid declaring a winner before repository accuracy and practical integration are established.
+```

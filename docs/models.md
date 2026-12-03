@@ -1,6 +1,6 @@
 # Models: results, configurations and individual records
 
-**2 December update:** [expanded campaign](tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md)
+**3 December update:** [expanded campaign](tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md)
 adds evolving metric/configuration coverage, Indic/device candidates and article
 verification. Flint's saved native72K answers are now graded: TS6/6,SQL6/6,
 history8/8,10completed coding passes with11complete of12attempts. Router/CSV
@@ -8,6 +8,25 @@ remain incomplete, so there is no full public/coding/composite total. Async pool
 NaN TTL and sparse tags defects are documented in its standalone report.
 The owner now permits retiring baseline weights after reports; pending coverage
 survives retirement. Older dated paragraphs below remain historical snapshots.
+
+[Qwen3.5-9B Q4 now has a measured first-arm record](tasks/2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md).
+Its full physical-E artifact hash is verified, and two nonthinking4K-profile
+greetings finish in3.953/4.250s with normal stop. Observed GPU model allocation
+is920.63MiB; CPU attentionKV128MiB and recurrent state50.25MiB are separate.
+The repeated standalone prompt reports no cache reuse, while later append-only
+tool turns do reuse prefixes. The actual-file workflow now completes346.110s:
+6/6sources,9/9typed facts,7/8grounded citations and honest read inventory.
+Indic strict contracts score4/6(one ambiguous command punctuation case),JSON7/8;
+the unchanged code fix passes9/9isolated vectors and translation6/6AI criteria.
+The first common-coding run is rejected before load for RAM/commit headroom.
+Long retention, thinking and higher precision remain pending; no promotion.
+
+Publisher enumeration on2December at18:20UTC found **Flint1.1**, released that day with
+new tool/instruction post-training. Its [separate release record](model-research/2026-12-02/flint-release-refresh.md)
+pins publisher and GGUF artifacts; no new weights have been downloaded or scored.
+Q4_K_M (23.388GB) is the next long-context Flint candidate, subject to runtime and
+current memory admission. Q3XL is a distinct smaller control. The requested
+"Flint Max" name remains unverified and is not silently replaced by1.1.
 
 Dhir2B now has a [matched Q4/Q8 CPU4K report](tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md)
 and separate immutable [Q4](../reports/2026-12-02-dhir-q4-indic.json) /
@@ -25,8 +44,45 @@ better. The separate [Q4 actual-file probe](../reports/2026-12-02-dhir-q4-file-p
 completes178.344s with23successful reads but only5/6required files and3/9semantic
 facts; JSON and precedence fail. The [Q8 file probe](../reports/2026-12-02-dhir-q8-file-probe.json)
 returns all6files across25reads, but exhausts4Kcontext at4007input+89output;
-its incomplete answer is unscored. GPU and long context remain separate
-comparisons; neither quant is promoted. The [Q4 detailed assessment](model-research/2026-12-02/dhir-measured.md)
+its incomplete answer is unscored. Q4's separate16K/q8 context ladder measures
+952MiB CPU KV and1K/4K/8K input reuse, with citation/format failures and a12Kcold
+timeout. The matched common coding screen completes all four tasks for each
+quant but neither passes any whole task. These are separate diagnostic cohorts;
+Q4 GPU4K qualification now completes with29/29layers: greetings0.109/0.078s,
+eight Indic answers with2/6strict contracts, and four common coding answers
+with0/4whole-task passes. The separate Q8 GPU greeting run is resource-stopped
+below1GiB available commit, so it is unqualified despite fast completed replies.
+See the [greeting comparison](../reports/2026-12-03-dhir-cpu-gpu-greetings.json)
+and [GPU coding evidence](../reports/2026-12-03-dhir-q4-gpu-common-coding.json).
+Native16K GPU controls have revised capacity estimates but remain unrun;
+neither quant is promoted. [Dhir5B MoE Q4](tasks/2026-12-03-dhir5/2026-12-03-dhir5-v0.13.0.md)
+now has reviewed CPU4K results:2/6 strict Indic contracts, a separate8/9
+isolated code fix and4/6 Codex translation criteria. Its actual-file probe
+reads only1/6 sources and returns1/9 facts with0/8 positive grounded citations.
+Explicit inline sources fare better: the1K-input cold/repeat/edit controls each
+pass7/7 facts and6/6 source mappings, with correct edit and honest UNKNOWN on
+omission. This is not file-tool credit. Common coding has three
+graded failures and one screened/unscored task; a separate unchanged-source
+compile-only check finds a non-async `await` SyntaxError. That does not fill
+the missing behavior grade. No four-task score or promotion; Q8 weights/GPU
+remain pending. A separate matched4K greeting control removes the
+1771.88MiB CPU_REPACK buffer; sampled private peak2.134→0.399GiB and resident
+peak4.753→2.086GiB accompany unchanged eight-token replies. This does not prove
+coding parity or a general speedup. The separate
+[16K/f16 no-repack ladder](../reports/2026-12-03-dhir5-q4-context16k-f16-no-repack.json)
+now completes all12 variants at1056/4089/8199input tokens: nine JSON answers
+each7/7facts and6/6mappings, three correct edits and threeUNKNOWN omissions.
+Allocated KV stays1120MiB; sampled private peak1.231GiB and resident3.627GiB
+are distinct counters. At8K, cold/repeat wall181.281/42.391s with0/8198cached
+tokens. The matched [q8 KV trial](../reports/2026-12-03-dhir5-q4-context16k-q8-no-repack.json)
+uses the same Q4 weights and reduces logged allocation to595MiB. Its eight
+completed1K/4K variants retain the same facts/citations/edit/omission contracts,
+but4K cold takes189.922s versus76.781s with f16. The8K cold request reaches its
+600s deadline; it and three later unrun variants remain unscored. Sampled
+private/resident peaks0.719/3.088GiB are distinct from occupied KV bytes. For
+this measured CPU pair, f16 completes more useful context work when its memory
+budget is available; this is not a general quantization-speed conclusion.
+The [Q4 detailed assessment](model-research/2026-12-02/dhir-measured.md)
 is preserved. The [configuration matrix](experiment-matrix.md)
 and [release review](../research/releases/2026-12-02-candidate-verification.md)
 cover new requests including non-downloadable or unsupported variants.
@@ -121,7 +177,7 @@ changes outputs; it has not been enabled for the72K quality audit.
 | [Gemma4 dense31B](tasks/2026-11-09-gemma4-31b/2026-11-09-gemma4-31b-v0.11.0.md) | QAT Q4_0, mapped64K CPUq8, FFN/layer/GPU-KV placement controls | Private26/36; correct frozen Python behavior; history completion on smaller input | Private7234s; TS and SQL errors; some GPU placements stopped. Longer wait did not establish superiority; retired |
 | [Kimi-Linear48B](tasks/2026-11-09-kimi-linear-48b/2026-11-09-kimi-linear-48b-v0.11.0.md) | Q4_K_M, b11562/CPU23/32K f16; q8 combinations unsupported; private64K rejected | Real public inference; one seed Python6/6 | Malformed tool/history/SQL problems; private memory gate. Do not describe the whole model as never run; retired |
 | [Recursive Flint](tasks/2026-10-23-flint/2026-10-23-recursive-flint-v0.8.0.md) | IQ3_XXS/Q4_K_XL/Q3_K_XL; b11838, CPU/GPU KV, expert cache and resident caps;32/40/72K | IQ3 private29, router39; eleven completed coding passes. Tuned nativeQ3XL private31/36; TS6/6,SQL6/6,history8/8 and ten passing completed coding implementations after2Dec review | Native router/CSV incomplete, async-pool bug and separate TTL/sparse-array defects. Higher-quants had output/deadline/resource limits; no complete native composite. Exact Q3XL retired2Dec, pending higher-precision tests retain pins |
-| [Dhir2B](model-research/2026-12-02/dhir-measured.md) | OfficialQ4/Q8,publisher4e70a3aa CPU runtime,4Kf16KV,nothink,T0/seed73; distinct Indic and file-tool diagnostics | Indic strict contracts2/6 Q4 versus3/6 Q8;code5/9 each;translation6/6 AI-only each. Actual tools deliver5/6 versus6/6 required sources;448MiB CPU KV allocation observed | Q4 file answer3/9 manually visible facts,0/8 grounded field mappings,invalid JSON. Q8 exhausts4K context without a complete final: quality unscored. No general precision win or high/xhigh control;16K native ceiling. GPU/controlled context/common coding pending; not promoted |
+| [Dhir2B](model-research/2026-12-02/dhir-measured.md) | OfficialQ4/Q8,publisher4e70a3aa CPU runtime,4Kf16KV,nothink,T0/seed73; separate Indic,file-tool and common coding diagnostics; Q4 CPU16K/q8 context ladder | Indic strict contracts2/6 Q4 versus3/6 Q8;code5/9 each;translation6/6 AI-only each. Actual tools deliver5/6 versus6/6 required sources. Q4 context measures448MiB KV at4K/f16 and952MiB at16K/q8; cold/repeat/edit/omission variants complete through8K input | Both quants complete four common coding tasks but pass0/4whole tasks. Q4 file facts3/9 manually,mappings0/8,invalid JSON; Q8 file final context-limited/unscored. Context citation/format defects persist;12Kcold times out. No general precision win or verified high/xhigh;16K ceiling. Matched16K precision/GPU and no-repack controls pending; not promoted |
 | [LFM2.5 24B-A2B](tasks/2026-10-20-lfm25/2026-10-20-lfm25-24b-a2b-qad-q4-v0.10.0.md) | QAD Q4_0, b11669/CPU28/64Kq8, b512/u128; sampler differs by suite | Public48/60; six completed coding passes | Private reasoning loop and incomplete code cases; retired. QAD did not guarantee instruction reliability |
 | [Bonsai2 dense27B](tasks/2026-10-20-bonsai2/2026-10-20-ternary-bonsai2-27b-pq2-ptq1-v0.10.0.md) | PQ2_0 partialGPU and PTQ1_0 fullGPU, Prism runtime | Very small ternary weights permit capacity exploration | PQ2 about2.3tok/s; PTQ1 router deadline despite fullGPU. No quality score; retired |
 | [Groot19B-A3B](tasks/2026-11-03-groot/2026-11-03-groot-19b-a3b-apps-open-v1.0.md) | Q4_K_M, CPU36/64Kq8; uncapped then cache512/resident3.31/b128/u32 | Plain smoke4.813s; reduced total weights make it worth qualifying | Both router attempts RAM-stopped; no model-quality result. Exact file retired10Nov after verification; reduced-residency4GiB profile prepared but unrun; no assumption that every apps-open state fails |

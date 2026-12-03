@@ -11,24 +11,87 @@ The tool uses Python's standard library. Run it from the repository root. All
 write commands require a fresh output filename and refuse to overwrite an
 existing file. Review the new version before adopting it as the next ledger.
 
-The initial public dataset is [catalog/experiment-ledger.json](../catalog/experiment-ledger.json),
-with a [readable matrix](experiment-matrix.md) and
-[CSV export](../reports/2026-12-02-experiment-matrix.csv). Its frozen
+The maintained public dataset is [catalog/experiment-ledger.json](../catalog/experiment-ledger.json),
+with a [current matrix index](experiment-matrix.md) and complete paired
+[Markdown/CSV pages](../reports/2026-12-03-experiment-tables-qwen9/index.md). Its frozen
 [December2 historical snapshot](../reports/2026-12-02-legacy-scorecard.json)
 accounts for all80maintained scorecard records. Imported evidence is not new
 inference; original statuses, cohorts, incomplete counts and addenda remain.
 
-The maintained JSON uses compact serialization and sparse default cells to stay
-below the repository's1MiB public-file limit. Only cells exactly equal to
-`{"status":"not-tried"}` may be omitted: `materialize` and all renderers restore
-those defaults, so displayed coverage is unchanged. Preserve every explicit
-reason, planned/running/blocked/N/A state, selected measurement and sealed attempt.
-Keep Markdown/CSV as readable views. After a future update, write reviewed JSON
-with `ensure_ascii=False` and `separators=(',', ':')`, check its UTF-8 byte length,
-and validate it again. Do not discard pending work or evidence to shrink a growing
-ledger. If this representation eventually exceeds the limit, design a versioned
-split format before publishing; the current single-file schema does not implement
-that split.
+The current [3 December Qwen9-inclusive paginated tables](../reports/2026-12-03-experiment-tables-qwen9/index.md)
+provide smaller downloads of the maintained coverage dataset: 92 candidate groups,
+271 configurations, 159 sealed attempts, 105 metrics and 32 setting dimensions.
+Five paired Markdown/CSV pages contain 81, 62, 47, 47 and 34 rows, with all 179
+columns repeated on each page. Each table file stays within the chosen 262144-byte limit. The
+[current manifest](../reports/2026-12-03-experiment-tables-qwen9/manifest.json)
+pins the source data digest, exact row identities and each file's bytes/SHA256.
+The Qwen9 import preserves all155earlier sealed attempts and80historical references.
+The preceding Dhir5 import preserved all116then-existing attempts. Rows separate Dhir5 greetings, Indic, actual file use, coding,
+compile-only syntax, no-repack memory observations and inline context variants.
+The 16K/f16 run has 12 graded variants; the matched q8 KV run has eight graded
+variants, one deadline observation and three blocked, uninvoked variants with no
+attempts. Its quality stays null for incomplete work. Qwen9 retains its original
+planned row plus four observed rows: greetings, actual files, Indic and a pre-engine
+coding admission rejection. No coding quality is inferred from that rejection.
+New metric columns default to not-tried for old rows rather than invented scores.
+
+The earlier [267-row Dhir5 checkpoint](../reports/2026-12-03-experiment-tables-dhir5/index.md)
+remains intact. The earlier [221-row GPU checkpoint](../reports/2026-12-03-experiment-tables-gpu/index.md)
+and its [manifest](../reports/2026-12-03-experiment-tables-gpu/manifest.json) remain
+unchanged: 83, 63, 47 and 28 rows with 172 columns. The earlier
+[204-row dated view](../reports/2026-12-03-experiment-tables/index.md)
+and its [manifest](../reports/2026-12-03-experiment-tables/manifest.json) remain
+unchanged:84,63and57rows with168columns. These dated views are not additional
+attempts or rankings. The legacy-named [CSV export](../reports/2026-12-02-experiment-matrix.csv)
+is preserved byte-for-byte at the 221-row GPU checkpoint, despite its older filename.
+Use the current page CSVs for every row. The complete current flat Markdown would
+be 1,135,420 bytes, above the repository's 1MiB file limit, so the canonical
+Markdown path now contains an explicit complete-page index. No rows or columns
+were discarded, and the historical CSV was not replaced with a different schema.
+Every later paginated import uses a fresh directory and retains older views.
+
+The maintained file is a **versioned storage index**. Its sibling
+named parts directory (currently `experiment-ledger-qwen9-v1.parts/`) contains ordered metadata, candidate headers,
+configurations, immutable attempts and selection history. Each reference pins a
+relative filename, byte length and SHA256. A separate SHA256 pins the assembled
+ledger. Every index and part stays below the repository's1MiB public-file limit;
+the writer targets512KiB per part and never splits an individual record.
+
+Use `campaign.load_ledger(path)` for either this index or an older monolithic
+ledger. It returns the same in-memory schema version1 used by validation,
+mutation, coverage and render functions. `campaign.read_json(path)` remains a
+generic strict JSON reader and does not follow references. The CLI uses the
+ledger loader automatically. Portable JSON rendering still produces a complete
+monolithic ledger; it can exceed the publication limit and belongs in an ignored
+temporary directory when large.
+
+Sparse default cells remain supported. Only cells exactly equal to
+`{"status":"not-tried"}` may be omitted: `materialize` and renderers restore them.
+Preserve every explicit reason, planned/blocked/N/A state, selected measurement
+and sealed attempt. Splitting does not alter data, infer scores, remove evidence
+or materialize absent cells. The migration retained all95existing seals,
+80historical references and194configuration/84metric semantics; its Markdown/CSV
+views were required to remain byte-identical. Later imports can add rows normally.
+
+The loader rejects missing or damaged parts, unsupported versions, absolute or
+traversing paths, Windows path aliases and device names, duplicate/case-colliding
+references, symlink/junction redirects beneath the resolved index directory,
+orphan/duplicate identities and modified
+attempt seals. It verifies each local part before assembling and validating the
+complete dataset. These are consistency checks, not cryptographic signatures:
+repository review still protects against someone rewriting data and its hashes.
+
+Writes require a fresh index filename **and** a fresh sibling parts directory.
+The writer prepares and validates all records, writes and flushes all parts, then
+writes the index last. An I/O failure can leave unreferenced parts or an incomplete
+new index for review; loading an incomplete index fails closed. Existing data
+remains untouched. Ancestors of the chosen index directory may themselves be
+redirects; containment is relative to that directory's resolved location. There
+is no automatic cleanup or replacement of previous data. This is not a
+multi-file transaction or a guarantee against concurrent filesystem changes.
+Do not copy an index without all its referenced parts. To adopt a replacement,
+first verify its full assembled data and rendered views, copy its fresh parts,
+then replace the intended index as a separately reviewed repository change.
 
 ## What a row and a column mean
 
@@ -167,8 +230,11 @@ python campaign.py --ledger ledger-v1.json render --format markdown --output cov
 python campaign.py --ledger ledger-v1.json render --format csv --output coverage-v1.csv
 python campaign.py --ledger ledger-v1.json render --format json --output materialized-v1.json
 python campaign.py --ledger ledger-v1.json coverage --output counts-v1.json
+python campaign.py --ledger ledger-v1.json split --output ledger-v2.json
+python campaign.py --ledger ledger-v1.json render-pages --output-dir tables-v1
 python campaign.py --ledger ledger-v1.json add-metric --definition new-metric.json --output ledger-v2.json
 python campaign.py --ledger ledger-v2.json record-attempt --definition attempt.json --output ledger-v3.json --select --reason "Reviewed complete run; retained prior snapshots"
+python campaign.py --ledger ledger-v2.json add-metric --definition new-metric.json --output ledger-v3.json --split-output
 ```
 
 `new-metric.json` contains one metric definition. `attempt.json` contains the
@@ -178,6 +244,26 @@ reviewed ledger revision. Do not mark planned guesses as effective settings.
 All commands validate input first. Duplicate JSON keys, unknown fields,
 unregistered dimensions, invalid values, NaN/Infinity, unknown identities and
 changed seals are errors with exit status 2. Successful commands exit 0.
+
+`split` converts either storage form into a fresh split index. Mutations retain
+the older monolithic-output default; pass `--split-output` for a bounded split
+result. `--part-bytes` selects a1024–1048575byte maximum (default524288).
+An oversized single metadata object or record fails before publication instead
+of truncating content. Version1 stores individual records whole; unusually large
+records require a separately reviewed schema extension, never dropped evidence.
+
+`render-pages` writes a fresh directory of paired Markdown and CSV pages, each
+with every registered column. It splits only between complete configuration
+rows and repeats headers. Its default page limit is524288bytes; `--part-bytes`
+uses the same bounds as split storage. A single oversized row fails explicitly
+before files are created. Existing full-table exports remain supported.
+
+The readable `index.md` links every page. `manifest.json` records the exact source
+ledger digest, configuration IDs, row/column counts and file hashes; it is written
+last after all pages succeed. An I/O failure can leave an incomplete fresh folder,
+which must not be treated as published output. The tool never overwrites it,
+drops a column to fit, rewrites sealed attempts or promotes a model. This keeps
+the growing experiment matrix within the public repository's file-size limit.
 
 ## Historical scorecard and comparisons
 
@@ -213,9 +299,15 @@ JSON files; it never reads weights or executes a model answer:
 
 ```powershell
 python -m unittest discover -s tests -p test_campaign_ledger.py -v
+python -m unittest discover -s tests -p test_campaign_storage.py -v
+python -m unittest discover -s tests -p test_campaign_tables.py -v
 ```
 
 It checks expanding columns, zero versus absence, N/A reasons, retired artifacts
 with pending tests, exact configuration/cohort identity, score denominators,
 partial composites, immutable snapshots, selection history, strict parsing,
 fresh-output refusal and escaping in Markdown/CSV.
+
+Storage tests cover exact roundtrip, unchanged exports/seals, old monolithic
+inputs, missing/corrupt parts, duplicate/orphan identities, unsafe paths and
+redirects, output collisions, bounded records and index-last write failure.

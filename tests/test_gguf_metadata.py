@@ -1,0 +1,80 @@
+"""Verify tokenizer qualification reads without loading model tensors."""
+from __future__ import annotations
+
+from pathlib import Path
+import struct
+import tempfile
+import unittest
+
+from scripts import gguf_metadata
+
+
+def gguf_string(value: str) -> bytes:
+    """Encode exact UTF-8 bytes in the GGUF string wire format."""
+    raw = value.encode('utf-8')
+    return struct.pack('<Q', len(raw)) + raw
+
+
+def inert_header() -> bytes:
+    """Build a metadata-only file with policy scalars and skipped arrays."""
+    fields = [
+        ('general.architecture', 8, gguf_string('dhirmoe')),
+        ('dhirmoe.context_length', 4, struct.pack('<I', 16384)),
+        ('tokenizer.ggml.model', 8, gguf_string('gpt2')),
+        ('tokenizer.ggml.bos_token_id', 4, struct.pack('<I', 1)),
+        ('tokenizer.ggml.eos_token_id', 4, struct.pack('<I', 2)),
+        ('tokenizer.ggml.eot_token_id', 4, struct.pack('<I', 3)),
+        ('tokenizer.ggml.add_bos_token', 7, struct.pack('<?', False)),
+        ('tokenizer.ggml.tokens', 9,
+         struct.pack('<IQ', 8, 2) + gguf_string('नमस्ते') + gguf_string('x')),
+        ('tokenizer.ggml.merges', 9,
+         struct.pack('<IQ', 8, 1) + gguf_string('a b')),
+        ('tokenizer.chat_template', 8, gguf_string('{{ messages }}')),
+    ]
+    return (b'GGUF' + struct.pack('<IQQ', 3, 0, len(fields))
+            + b''.join(gguf_string(key) + struct.pack('<I', kind) + value
+                       for key, kind, value in fields))
+
+
+class TokenizerMetadataTests(unittest.TestCase):
+    """Keep old evidence stable while exposing explicit token policy fields."""
+
+    def test_default_still_omits_tokenizer_scalars_and_arrays(self) -> None:
+        """Existing collectors receive the original subset without opt-in."""
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'inert.gguf'
+            path.write_bytes(inert_header())
+            result = gguf_metadata.inspect(path)
+        self.assertEqual(result['general.architecture'], 'dhirmoe')
+        self.assertEqual(result['tokenizer.chat_template'], '{{ messages }}')
+        self.assertEqual(
+            [key for key in result if key.startswith('tokenizer.')],
+            ['tokenizer.chat_template'])
+
+    def test_opt_in_preserves_ids_types_and_skips_large_arrays(self) -> None:
+        """False is retained as a policy flag, not omitted or coerced to an ID."""
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'inert.gguf'
+            path.write_bytes(inert_header())
+            result = gguf_metadata.inspect(
+                path, include_tokenizer_scalars=True)
+        self.assertEqual(result['tokenizer.ggml.model'], 'gpt2')
+        self.assertEqual(result['tokenizer.ggml.bos_token_id'], 1)
+        self.assertEqual(result['tokenizer.ggml.eos_token_id'], 2)
+        self.assertEqual(result['tokenizer.ggml.eot_token_id'], 3)
+        self.assertIs(result['tokenizer.ggml.add_bos_token'], False)
+        self.assertNotIn('tokenizer.ggml.tokens', result)
+        self.assertNotIn('tokenizer.ggml.merges', result)
+        self.assertEqual(result['tensor_count'], 0)
+
+    def test_truncated_scalar_string_is_not_accepted(self) -> None:
+        """Optional qualification must retain the parser's truncation check."""
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'inert.gguf'
+            path.write_bytes(inert_header()[:-1])
+            with self.assertRaisesRegex(ValueError, 'Truncated GGUF string'):
+                gguf_metadata.inspect(path, include_tokenizer_scalars=True)
+
+
+if __name__ == '__main__':
+    unittest.main()

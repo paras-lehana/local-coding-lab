@@ -21,3 +21,16 @@ The advertised context and vision capability are relevant to repository question
 Next discovery must establish a publisher-linked checkpoint and its actual architecture, template, license and full artifact size. Do not substitute a similarly named community repository or invent Qwen4-27B/35B variants. Once artifacts exist, apply the common instruction/code tests and matched English/Hindi/Hinglish inputs. Vision input and image generation require distinct capability evidence.
 
 No local quant, offload setting or reasoning control is recommended yet. Availability remains a dated research outcome, not a model-quality failure.
+
+## 3 December IST availability refresh
+
+At2December19:51:21UTC (3December01:21:21IST), the same unauthenticated
+official-publisher API query returned HTTP200 with the raw body `[]` and no
+pagination Link header. The local receipt retains the exact response body;
+an earlier PowerShell array-wrapper serialization is explicitly superseded for
+interpretation. This is a dated negative search, not proof against a future
+release or repositories under a different publisher-linked identity.
+
+The publisher's17November Chinese release also distinguishes hosted Max from
+forthcoming smaller open weights. No local Qwen4 load or quantization test was
+performed; the availability gate remains open. [Publisher release](https://data.alibabagroup.com/ecms-files/1532295521/33590049-ecd7-48f7-a7ee-d2632448fd00/%E3%80%90%E6%96%B0%E8%81%9E%E7%A8%BF%E3%80%91%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4%E6%8E%A8%E5%87%BA%20Qwen4-Max%20%E6%89%93%E9%80%A0%E5%85%A8%E6%96%B0%20AI%E5%B7%A5%E4%BD%9C%E3%80%81%E5%89%B5%E6%84%8F%E5%8F%8A%E6%8E%A2%E7%B4%A2%E5%A4%A5%E4%BC%B4.pdf).

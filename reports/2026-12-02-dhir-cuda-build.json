@@ -1,0 +1,467 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "status": "installed-smoke-passed",
+  "source_modified": false,
+  "source_repo": "https://github.com/zenteiq-research/llama.cpp",
+  "source_commit": "4e70a3aa6f6f3511aff4985b4e45c1f88929651c",
+  "runtime_dir": "E:/llm/runtimes/dhir-4e70a3aa-cuda135",
+  "backend": "CPU and CUDA; CUDA13.5 SDK, SM86-real only",
+  "build_parallelism": {
+    "initial": 1,
+    "final_resume": 1,
+    "two_worker_trial": "Resource-stopped at 1.796749 GiB available commit below its 2 GiB floor; no retry. Not a compiler failure.",
+    "effect": "Final source/compiler/kernel flags match the one-worker control",
+    "prior_phases": [
+      {
+        "receipt": "dhir-cuda-build-attempt.json",
+        "sha256": "d7cc05d31b66bfa9b00741ff29000135968e8bf2e869fd5d2cd529e61979c34e",
+        "status": "build-failed",
+        "reason": null,
+        "returncode": 1,
+        "min_available_commit_gib": 2.511127471923828,
+        "started": 1796231224.72853,
+        "finished": 1796231986.0240269
+      },
+      {
+        "receipt": "dhir-cuda-build-pause.json",
+        "sha256": "c4fe65f11f63e45d7466c88bc038f58651d589f0a5326f08492b03d291e1b226",
+        "status": "intentional-setup-stop",
+        "reason": "CPU Q4/Q8 controls now ready; stop owned compiler tree to avoid concurrent setup and inference. Resume the same Ninja build afterward.",
+        "returncode": null,
+        "min_available_commit_gib": null,
+        "started": null,
+        "finished": null
+      },
+      {
+        "receipt": "dhir-cuda-build-resume.json",
+        "sha256": "3879aad8aefa1418f1bee6dbe5cd0bdd5bfece6be515a1d258c4ea3906988971",
+        "status": "interrupted",
+        "reason": "Explicit owned build stop requested",
+        "returncode": null,
+        "min_available_commit_gib": 3.664295196533203,
+        "started": 1796233054.189625,
+        "finished": 1796233593.1115978
+      },
+      {
+        "receipt": "dhir-cuda-build-j2.json",
+        "sha256": "183eefbc242adb964f173e380b5449dc5e3aeabdf92b399544cb1a5f31d1f124",
+        "status": "interrupted",
+        "reason": "Build resource floor reached",
+        "returncode": null,
+        "min_available_commit_gib": 1.7967491149902344,
+        "started": 1796233629.9494267,
+        "finished": 1796233718.207125
+      },
+      {
+        "receipt": "dhir-cuda-build-single.json",
+        "sha256": "7990738df88a54f8786604b08a17e7a6d2d7fff5f4b4222d2192ffce0e2cb5ff",
+        "status": "interrupted",
+        "reason": "PermissionError: [WinError 5] Access is denied: 'E:\\\\llm\\\\local-coding-lab\\\\local-data\\\\2026-12-02-expansion\\\\dhir-cuda-build-single.json.75348db0f1b04aa88d72e9027233aed6.tmp' -> 'E:\\\\llm\\\\local-coding-lab\\\\local-data\\\\2026-12-02-expansion\\\\dhir-cuda-build-single.json'",
+        "returncode": 1,
+        "min_available_commit_gib": 3.6980323791503906,
+        "started": 1796238873.833895,
+        "finished": 1796240977.3270957
+      }
+    ]
+  },
+  "effective_cmake_options": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "CMAKE_CUDA_ARCHITECTURES": "86-real",
+    "GGML_BACKEND_DL": "OFF",
+    "GGML_CPU_ALL_VARIANTS": "OFF",
+    "GGML_CUDA": "ON",
+    "GGML_CUDA_CCCL_VERSION": "",
+    "GGML_CUDA_COMPRESSION_MODE": "size",
+    "GGML_CUDA_FA": "ON",
+    "GGML_CUDA_FA_ALL_QUANTS": "OFF",
+    "GGML_CUDA_FA_QUANTS": "q4_0-q4_0;q8_0-q8_0;f16-f16;bf16-bf16",
+    "GGML_CUDA_FORCE_CUBLAS": "OFF",
+    "GGML_CUDA_FORCE_MMQ": "OFF",
+    "GGML_CUDA_GRAPHS": "ON",
+    "GGML_CUDA_NCCL": "OFF",
+    "GGML_NATIVE": "ON",
+    "LLAMA_BUILD_EXAMPLES": "OFF",
+    "LLAMA_BUILD_SERVER": "ON",
+    "LLAMA_BUILD_TESTS": "OFF",
+    "LLAMA_BUILD_UI": "OFF"
+  },
+  "files": [
+    {
+      "filename": "cublas64_13.dll",
+      "bytes": 55212656,
+      "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da",
+      "origin": "official-CUDA-archive"
+    },
+    {
+      "filename": "cublasLt64_13.dll",
+      "bytes": 499102832,
+      "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f",
+      "origin": "official-CUDA-archive"
+    },
+    {
+      "filename": "ggml-base.dll",
+      "bytes": 719872,
+      "sha256": "e12cf33c2a0cbfbb356164e5b72f0ca5ace03d46fe7ee902fc041d616245a055",
+      "origin": "same-pinned-build"
+    },
+    {
+      "filename": "ggml-cpu.dll",
+      "bytes": 1124864,
+      "sha256": "f07105a8c9b3bfa809876210ccd17206dc6d3cc18c79e08d95ca2126349473c7",
+      "origin": "same-pinned-build"
+    },
+    {
+      "filename": "ggml-cuda.dll",
+      "bytes": 35273728,
+      "sha256": "3e56c59a11a7ac6eb821f510f930656282ed4dee8281824d8d305a108b428e1d",
+      "origin": "same-pinned-build"
+    },
+    {
+      "filename": "ggml.dll",
+      "bytes": 61440,
+      "sha256": "023ed342bcf089fd2e3e46493f6f8fae668f01b1a2917f60df72e1e54c0b935c",
+      "origin": "same-pinned-build"
+    },
+    {
+      "filename": "llama-common.dll",
+      "bytes": 8954368,
+      "sha256": "c960e9f7012e6719ea9da2fb7158985f572ee45948d526eb0beb800075c5bb84",
+      "origin": "same-pinned-build"
+    },
+    {
+      "filename": "llama-server-impl.dll",
+      "bytes": 4148736,
+      "sha256": "559f2f09917d8a00335187ff0bc5e77439a1f5a66aa7ff3b264309ad95af59c8",
+      "origin": "same-pinned-build"
+    },
+    {
+      "filename": "llama-server.exe",
+      "bytes": 10240,
+      "sha256": "0cb59a382fdfe2afae78903000627d7f928bd9f2c85483d4ece6794e57f6b053",
+      "origin": "same-pinned-build"
+    },
+    {
+      "filename": "llama.dll",
+      "bytes": 3225088,
+      "sha256": "744ea5198990e5b39b7ce8c2fc44f9e729f39c2d9f4e6cd91e8da21c85eeb3f7",
+      "origin": "same-pinned-build"
+    },
+    {
+      "filename": "mtmd.dll",
+      "bytes": 2938368,
+      "sha256": "bd7df6be16402524ab48c131c6e0359492a7cd6191700fe29d9e7cbaf7fabb8d",
+      "origin": "same-pinned-build"
+    }
+  ],
+  "dependency_resolution": {
+    "imports": {
+      "llama-server.exe": [
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "kernel32.dll",
+        "llama-server-impl.dll",
+        "vcruntime140.dll"
+      ],
+      "llama-server-impl.dll": [
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "ggml-base.dll",
+        "ggml.dll",
+        "kernel32.dll",
+        "llama-common.dll",
+        "llama.dll",
+        "msvcp140.dll",
+        "mtmd.dll",
+        "vcruntime140.dll",
+        "vcruntime140_1.dll",
+        "ws2_32.dll"
+      ],
+      "ggml-base.dll": [
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "kernel32.dll",
+        "msvcp140.dll",
+        "vcomp140.dll",
+        "vcruntime140.dll",
+        "vcruntime140_1.dll"
+      ],
+      "ggml.dll": [
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "kernel32.dll",
+        "msvcp140.dll",
+        "vcruntime140.dll",
+        "vcruntime140_1.dll"
+      ],
+      "llama-common.dll": [
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "ggml-base.dll",
+        "ggml.dll",
+        "kernel32.dll",
+        "llama.dll",
+        "msvcp140.dll",
+        "vcruntime140.dll",
+        "vcruntime140_1.dll",
+        "ws2_32.dll"
+      ],
+      "llama.dll": [
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "ggml-base.dll",
+        "ggml.dll",
+        "kernel32.dll",
+        "msvcp140.dll",
+        "vcruntime140.dll",
+        "vcruntime140_1.dll"
+      ],
+      "mtmd.dll": [
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "ggml-base.dll",
+        "ggml.dll",
+        "kernel32.dll",
+        "llama.dll",
+        "msvcp140.dll",
+        "vcruntime140.dll",
+        "vcruntime140_1.dll"
+      ],
+      "ggml-cpu.dll": [
+        "advapi32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "ggml-base.dll",
+        "kernel32.dll",
+        "msvcp140.dll",
+        "vcomp140.dll",
+        "vcruntime140.dll",
+        "vcruntime140_1.dll"
+      ],
+      "ggml-cuda.dll": [
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "cublas64_13.dll",
+        "ggml-base.dll",
+        "kernel32.dll",
+        "msvcp140.dll",
+        "vcruntime140.dll",
+        "vcruntime140_1.dll"
+      ],
+      "cublas64_13.dll": [
+        "cublaslt64_13.dll",
+        "kernel32.dll"
+      ],
+      "cublaslt64_13.dll": [
+        "kernel32.dll"
+      ]
+    },
+    "system_imports": [
+      "advapi32.dll",
+      "api-ms-win-crt-convert-l1-1-0.dll",
+      "api-ms-win-crt-environment-l1-1-0.dll",
+      "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-locale-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "api-ms-win-crt-time-l1-1-0.dll",
+      "api-ms-win-crt-utility-l1-1-0.dll",
+      "kernel32.dll",
+      "msvcp140.dll",
+      "vcomp140.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "ws2_32.dll"
+    ],
+    "method": "PE normal/delay imports plus explicitly reviewed CUDA Windows hybrid driver loader",
+    "driver_dynamic_dependencies": {
+      "source": "https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/#cudart-none-shared-static-hybrid-cudart",
+      "mode": "Windows CUDA hybrid loader, observed driver621.01",
+      "active_driver_service_image": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nvaki.inf_amd64_6f7850c18fd75e77\\nvlddmkm.sys",
+      "files": [
+        {
+          "filename": "nvcuda.dll",
+          "path": "C:\\WINDOWS\\System32\\nvcuda.dll",
+          "bytes": 4835048,
+          "sha256": "e52f89d528f4cc2977c90cb6337c2bc1c2fcb31bfa93822b15e936007d7cd26d",
+          "pe_imports": [
+            "advapi32.dll",
+            "kernel32.dll"
+          ],
+          "copied": false
+        },
+        {
+          "filename": "nvcuda_loader64.dll",
+          "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nvaki.inf_amd64_6f7850c18fd75e77\\nvcuda_loader64.dll",
+          "bytes": 4835048,
+          "sha256": "e52f89d528f4cc2977c90cb6337c2bc1c2fcb31bfa93822b15e936007d7cd26d",
+          "pe_imports": [
+            "advapi32.dll",
+            "kernel32.dll"
+          ],
+          "copied": false
+        },
+        {
+          "filename": "nvcuda64.dll",
+          "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nvaki.inf_amd64_6f7850c18fd75e77\\nvcuda64.dll",
+          "bytes": 11346664,
+          "sha256": "7947244512bdf7a49b99d8ee0488d24a31e6d4663dee1161f2e1454e5e52be22",
+          "pe_imports": [
+            "advapi32.dll",
+            "bcrypt.dll",
+            "gdi32.dll",
+            "kernel32.dll",
+            "ntdll.dll",
+            "shlwapi.dll",
+            "user32.dll",
+            "version.dll"
+          ],
+          "copied": false
+        },
+        {
+          "filename": "nvcudart_hybrid64.dll",
+          "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nvaki.inf_amd64_6f7850c18fd75e77\\nvcudart_hybrid64.dll",
+          "bytes": 1163496,
+          "sha256": "fcfa5a17af2fd6bad13628536adbb581ea1668508b963d8904768d8d5488496c",
+          "pe_imports": [
+            "api-ms-win-core-console-l1-1-0.dll",
+            "api-ms-win-core-datetime-l1-1-0.dll",
+            "api-ms-win-core-debug-l1-1-0.dll",
+            "api-ms-win-core-errorhandling-l1-1-0.dll",
+            "api-ms-win-core-file-l1-1-0.dll",
+            "api-ms-win-core-handle-l1-1-0.dll",
+            "api-ms-win-core-heap-l1-1-0.dll",
+            "api-ms-win-core-heap-l2-1-0.dll",
+            "api-ms-win-core-interlocked-l1-1-0.dll",
+            "api-ms-win-core-kernel32-legacy-ansi-l1-1-0.dll",
+            "api-ms-win-core-kernel32-legacy-l1-1-0.dll",
+            "api-ms-win-core-kernel32-legacy-l1-1-1.dll",
+            "api-ms-win-core-libraryloader-l1-2-0.dll",
+            "api-ms-win-core-libraryloader-l1-2-1.dll",
+            "api-ms-win-core-localization-l1-2-0.dll",
+            "api-ms-win-core-memory-l1-1-0.dll",
+            "api-ms-win-core-memory-l1-1-1.dll",
+            "api-ms-win-core-processenvironment-l1-1-0.dll",
+            "api-ms-win-core-processthreads-l1-1-0.dll",
+            "api-ms-win-core-processthreads-l1-1-1.dll",
+            "api-ms-win-core-processtopology-obsolete-l1-1-0.dll",
+            "api-ms-win-core-profile-l1-1-0.dll",
+            "api-ms-win-core-rtlsupport-l1-1-0.dll",
+            "api-ms-win-core-string-l1-1-0.dll",
+            "api-ms-win-core-synch-ansi-l1-1-0.dll",
+            "api-ms-win-core-synch-l1-1-0.dll",
+            "api-ms-win-core-synch-l1-2-0.dll",
+            "api-ms-win-core-synch-l1-2-1.dll",
+            "api-ms-win-core-sysinfo-l1-1-0.dll",
+            "api-ms-win-core-sysinfo-l1-2-0.dll",
+            "api-ms-win-core-systemtopology-l1-1-0.dll",
+            "api-ms-win-core-util-l1-1-0.dll"
+          ],
+          "copied": false
+        }
+      ],
+      "actual_loaded_paths_observed": false,
+      "scope": "Exact existing driver file pins and service-directory binding; no driver installation or modification."
+    },
+    "cudart_distribution": "No cudart DLL is copied unless actually imported. The Windows hybrid runtime is provided by the installed NVIDIA display driver.",
+    "source": "https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/#cudart-none-shared-static-hybrid-cudart"
+  },
+  "official_cuda": {
+    "libcublas": {
+      "version": "13.10.0.20",
+      "url": "https://developer.download.nvidia.com/compute/cuda/redist/libcublas/windows-x86_64/libcublas-windows-x86_64-13.10.0.20-archive.zip",
+      "sha256": "468d90ff5680fd08fd9130e6e443c6e0c934f2f98b6ae4189960b9d9039e8969",
+      "bytes": 426404439,
+      "members": {
+        "cublas64_13.dll": {
+          "member": "libcublas-windows-x86_64-13.10.0.20-archive/bin/x64/cublas64_13.dll",
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "member": "libcublas-windows-x86_64-13.10.0.20-archive/bin/x64/cublasLt64_13.dll",
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    }
+  },
+  "version": "version: 0.9.0-dev (build 12237, commit 4e70a3aa6f6f)\nbuilt with MSVC 19.50.35725.0 for Windows AMD64\n",
+  "devices": "Available devices:\n  CUDA0: NVIDIA GeForce RTX 3080 (10239 MiB, 9097 MiB free)\n",
+  "smoke_seconds": {
+    "--version": 0.40700000000651926,
+    "--list-devices": 0.514999999984866
+  },
+  "build_receipt": "dhir-cuda-build-single-b.json",
+  "build_receipt_sha256": "858772ce84a9be2ff1e5b2bae676bb85b470ffa61d6f17fc0589b2d972a04313",
+  "build_script_sha256": "3267487c3309d9f7e30e7e19442363ce2b2c28927987bab890f0a10d2efdc401",
+  "cmake_cache_sha256": "b9fd4caa511ee751bb8bdd2c6253fa17b950ce4625c89a87fd2a7cf8cc18a1ce",
+  "build_log_sha256": "91a583b19901453dcdca0eaa9763c9c2737e69bd4e8b4c68f5ded2d730a02241",
+  "installer_sha256": "eba26fc3b35244318ff975f8f02fab09106c6a4064894adbad383a7d7624cf34",
+  "prior_install": {
+    "receipt": "dhir-cuda-install/install.json",
+    "sha256": "e326aa656cb2c25e82abfd56ef2c8e7d198b5bdd62c9264a56de78f5e613e677",
+    "status": "failed-before-runtime-copy",
+    "reason": "ValueError: Dependency graph does not establish expected CUDA backend"
+  },
+  "catalog_before_sha256": "5d3a086b642b87a2c4967e3b5b1cfbd90fb52ef5a322fe31f597d8be38bef868",
+  "note": "Version/device smokes only. No model load, inference, numerical-equivalence, stability or editor qualification. Standalone build receipt; catalog publication checked separately."
+}

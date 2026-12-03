@@ -1,29 +1,60 @@
 # Current model comparison
 
-**2 December2026:** see the [evolving configuration matrix](experiment-matrix.md)
+**3 December2026:** see the [evolving configuration matrix](experiment-matrix.md)
 for actual settings, evidence and explicit missing coverage. No new production
 winner is selected. Larger parameter count, higher precision and more allocated
 KV are hypotheses to test, not guarantees of better file-grounded code.
 
 | Model / latest measured configuration | Useful evidence | Defects / limits / decision |
 |---|---|---|
-| Dhir2B Q4, CPU4K f16KV, native nothink | Bare hi0.703s; eight short Indic answers delivered; numeral/inline-priority contracts pass; translation6/6 Codex-reviewed meaning criteria | Strict deterministic2/6; strict JSON5/8; code5/9 independent vectors; exact paths/default handling fail. Native16K; actual inputs79–190tokens. Separate tools below; GPU/context controls pending; not promoted |
-| Dhir2B Q8, matched CPU4K f16KV/native nothink | Bare hi1.219s; eight answers delivered; strict deterministic3/6; fixes numeric zero and the health path | Strict JSON4/8; code remains5/9 with different failures, including None and bool type; merge loses false/zero/empty values. Translation meaning6/6 Codex, format fail. Separate tools below; human review/GPU/context controls pending; no uniform quant improvement or promotion |
-| Dhir2B Q4, separate CPU4K file-probe/telemetry twin | Native tools work;23successful read responses,5/6required paths; starts AGENTS;178.344s complete | Missing host; ignores active overrides already read;3/9semantic facts, invalid JSON and no per-field citation map. Repeated reads consume context. GPU/context/changed-file controls remain pending |
+| Qwen3.5-9B Q4, ngl2/CPU4K f16KV/no-repack, thinking disabled | Physical-E verified; hi3.953/4.250s. Actual files6/6reads,9/9facts,7/8citations in346.110s; honest inventory/absent key. Indic4/6strict,JSON7/8; code fix9/9isolated, translation6/6AI | Wrong deletion-rule citation; null-default and JSON-delivery defects; one frozen command-copy miss has ambiguous prompt punctuation. Append-only tool prefix reuse works although standalone repeat has0cached tokens. First common-coding attempt rejected before load at6.634GiB RAM/2.343GiB commit; broader code/context/thinking/Q5 pending, no promotion |
+| Dhir2B Q4, CPU4K f16KV, native nothink | Bare hi0.703s; eight short Indic answers delivered; numeral/inline-priority contracts pass; translation6/6 Codex-reviewed meaning criteria | Strict deterministic2/6; strict JSON5/8; code5/9 independent vectors; exact paths/default handling fail. Native16K; actual inputs79–190tokens. Separate file/context/common diagnostics below; matched16K precision,GPU and no-repack controls pending; not promoted |
+| Dhir2B Q8, matched CPU4K f16KV/native nothink | Bare hi1.219s; eight answers delivered; strict deterministic3/6; fixes numeric zero and the health path | Strict JSON4/8; code remains5/9 with different failures, including None and bool type; merge loses false/zero/empty values. Translation meaning6/6 Codex, format fail. Separate file/common results below; human review and matched16K/GPU controls pending; no uniform quant improvement or promotion |
+| Dhir2B Q4, separate CPU4K file-probe/telemetry twin | Native tools work;23successful read responses,5/6required paths; starts AGENTS;178.344s complete | Missing host; ignores active overrides already read;3/9semantic facts, invalid JSON and no per-field citation map. Repeated reads consume context. Later inline context/edit results below give no actual-file-reread credit; larger-context file-tool and GPU controls remain pending |
 | Dhir2B Q8, separate CPU4K file-probe/telemetry twin | Native tools return6/6required files across25reads; starts AGENTS | Context-limit incomplete at219.078s:4007input+89output reaches4096. No complete final answer, no semantic/format/citation score; read coverage does not prove correct use |
+| Dhir2B Q4, CPU4K/f16 controlled1Kinline context | Cold/repeat/edit each6/7facts; correct region edit; UNKNOWN when source history omitted;448MiB KV allocated at load |3/6exact source mappings each; null instead of zero, schema fails. Inline delivery gives no actual-file-tool credit |
+| Dhir2B Q4, CPU16K/q8 controlled input ladder |1K/4K/8Kvariants complete;952MiB CPU KV;8Kreuse8198/8199tokens, first text459.875→0.344s |At4Kfacts7/7but source mappings0/6;8KJSON fences fail strict format.12Kcold times out600s, later variants unrun; no full-ladder total or isolated KV-precision conclusion |
+| Dhir2B Q4, CPU4K/f16 common coding subset | All4 answers complete; isolated checks: intervals11/105, TTL4/34, pool9/11, merge3/8 |0/4whole-task passes. Incorrect subtraction, callable-clock rejection, incomplete scheduling and cloning/filtering defects. Diagnostic2048output cap; no coding/12 score |
+| Dhir2B Q8, matched CPU4K/f16 common coding subset | All4 answers complete; isolated checks: intervals39/105, TTL4/34, pool6/11, merge2/8 |0/4whole-task passes. Improvement on intervals does not offset pool/merge regressions; no uniform precision gain. Same small-task diagnostic, no full composite |
+| Dhir2B Q4, GPU4K/f16,29/29layers | Cold/repeat hi0.109/0.078s; Indic8/8complete in0.422–0.531s; common coding4/4answers in0.500–1.750s | Strict Indic2/6,JSON5/8; coding0/4whole tasks, checks5/105,4/34,7/11,3/8. Code speed does not establish correctness. Normal owned stops; no new monitored event |
+| Dhir2B Q8, GPU4K/f16 greeting qualification | Both answers complete in0.234/0.156s | Resource-stopped when available commit reaches0.995GiB. Unqualified, no GPU quality score. This is not a measured VRAM OOM or hardware crash; revised6GiB admission clone is unrun |
+| Dhir5B MoE Q4, CPU4K/f16, native nothink | Cold/repeat hi0.766/0.922s; Indic8/8 delivered, code8/9 isolated vectors; inline1K cold/repeat/edit each7/7facts and6/6source mappings, correct changed value and omitted-context UNKNOWN | Strict Indic2/6 and JSON5/8; translation4/6 Codex criteria. Actual file task only1/6sources,1/9facts,0/8grounded positive citations. Three common coding failures plus one screened/unscored; no subset aggregate. Native16K, no128K claim; no promotion |
+| Dhir5B Q4, separate CPU4K no-repack greeting control | Same eight-token greetings; sampled private peak2.134→0.399GiB, working set4.753→2.086GiB; CPU_REPACK1771.88MiB disappears, KV280MiB unchanged | Nine/six samples, apps open; cold slower and repeat faster in one pair, no general speedup or coding parity |
+| Dhir5B Q4, CPU16K/f16 no-repack input ladder |12/12variants through8199actual input tokens; each JSON7/7facts and6/6mappings; correct edits/UNKNOWN.8Kcold181.281s vs repeat42.391s;8198cached tokens | Static1120MiB CPUKV; sampled private1.231GiB/resident3.627GiB are not occupied-KV bytes. Inline fixture gives no actual file-read or full coding credit; no promotion |
+| Same Dhir5B Q4 weights, CPU16K/q8_0 KV no-repack |595MiB allocatedKV,525MiB below f16. Eight completed1K/4Kvariants retain facts/citations/edit/omission; sampled private0.719GiB/resident3.088GiB |4Kcold189.922s vs f1676.781s.8Kcold600s deadline; that partial answer and three later unrun variants have null quality. One serial pair, no general quant-speed or full12-case claim |
 | Flint Q3XL native72K, b11838 isolated mmap build | Retained private31/36; newly graded TS6/6,SQL6/6,history8/8;10 passing completed coding implementations | Router and CSV incomplete; async-pool bug; separate NaN-TTL/sparse-array defects. No complete new composite. Weights retired with reproducible pins |
 | Gemma12 QAT native-off72K | Existing complete extended configuration: private13/36,public42/60,coding5/12 | False read claims and multiple code defects; descriptive47.39% composite is not frozen1200 ranking. Weights retired; higher quant remains pending |
 | Qwen3.6 Q4 mapped reference | Historical frozen private31/36,public52/60; earlier editor probes exist with limitations | Incomplete compatible three-suite total, coding/freshness defects; no current editor pass. Exact weights retired per owner's storage policy |
 
+[Qwen9 standalone record](tasks/2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md),
+[Qwen9 greeting qualification](../reports/2026-12-03-qwen35-9b-q4-greetings.json),
+[Qwen9 actual-file result](../reports/2026-12-03-qwen35-9b-q4-file-probe.json),
+[Qwen9 Indic/code-fix result](../reports/2026-12-03-qwen35-9b-q4-indic.json),
 [Dhir Q4/Q8 standalone comparison](tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md),
 [Q4 evidence](../reports/2026-12-02-dhir-q4-indic.json),
 [Q8 evidence](../reports/2026-12-02-dhir-q8-indic.json),
 [Q4 actual-file evidence](../reports/2026-12-02-dhir-q4-file-probe.json),
 [Q8 incomplete-file evidence](../reports/2026-12-02-dhir-q8-file-probe.json),
+[CPU/GPU greeting evidence](../reports/2026-12-03-dhir-cpu-gpu-greetings.json),
+[GPU common coding evidence](../reports/2026-12-03-dhir-q4-gpu-common-coding.json),
+[GPU Indic evidence](../reports/2026-12-03-dhir-q4-gpu-indic.json),
+[Dhir5 standalone assessment](tasks/2026-12-03-dhir5/2026-12-03-dhir5-v0.13.0.md),
+[Dhir5 Indic evidence](../reports/2026-12-03-dhir5-q4-indic.json),
+[Dhir5 actual-file evidence](../reports/2026-12-03-dhir5-q4-file-probe.json),
+[Dhir5 inline context evidence](../reports/2026-12-03-dhir5-q4-context-cpu4k.json),
+[Dhir5 coding and separate syntax evidence](../reports/2026-12-03-dhir5-q4-common-coding.json),
+[Dhir5 repack memory control](../reports/2026-12-03-dhir5-q4-repack-greetings.json),
+[Dhir5 reviewed16K/f16 input ladder](../reports/2026-12-03-dhir5-q4-context16k-f16-no-repack.json),
+[Dhir5 reviewed16K/q8KV partial ladder](../reports/2026-12-03-dhir5-q4-context16k-q8-no-repack.json),
 [Flint completion](../reports/2026-11-10-flint-native72-completion.json),
 [release/quant verification](../research/releases/2026-12-02-candidate-verification.md),
 and [retirement receipt](../reports/2026-12-02-model-retirement.json).
 New candidates are research priorities, not ranked above measured models.
+The [Flint1.1 refresh](model-research/2026-12-02/flint-release-refresh.md) pins
+new Q4/Q6/Q8 and publisher variants; no local1.1 score exists. Its
+[feasibility review](model-research/2026-12-02/flint-v11-feasibility.md) separates
+a small4K qualification from later long-context expansion. Current commit
+availability and measured allocation govern admission, not installed RAM alone.
 
 Historical10November collection checkpoint (superseded by the grading above):
 Flint native72K continuation: router incomplete at16,384output/3049.297s;

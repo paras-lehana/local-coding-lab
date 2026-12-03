@@ -1,0 +1,164 @@
+# Bounded Windows CPU preparation stages
+
+**Harmless validation completed, 3 December2026; no model stage has run.**
+It is intended for short tokenizer/metadata and dry-allocation commands before
+a separate CPU model qualification.
+
+The original fixed native marker and allocation probes passed. The original
+deadline probe (`job-deadline-a` in ignored campaign data) instead returned
+`cleanup-required`: the job was empty before the original process handle
+signaled. That failed receipt is preserved. The source now waits for both
+conditions, without issuing a second termination after successful asynchronous
+job termination. It records numeric API errors and includes fake regressions.
+The revised source passes17offline contract tests and all four fresh native
+probes. See the [sanitized validation report](../../reports/2026-12-03-windows-job-validation.json)
+for source hashes, exact ceilings, observations and the preserved failed trial.
+
+| Revised native probe | Observed result | Wall time including cleanup |
+| --- | --- | ---: |
+| Marker | Fixed marker, exit0, owned cleanup confirmed | 0.109s |
+| Allocation | Rejected next4MiB chunk after56MiB in buffers; process peak66,600,960bytes below64MiB ceiling | 0.125s |
+| Deadline | Interrupted8second sleep at2seconds; job empty and process handle signaled | 2.000s |
+| Child rejection | Fixed child creation rejected, WinError1816; owned cleanup confirmed | 0.094s |
+
+Both limits were queried:64MiB per process and96MiB per job. The allocation
+case primarily exercises the lower process ceiling; it does not independently
+stress a different aggregate job ceiling. These small fixtures do not qualify
+a model, a CPU runtime closure, larger job limits or whole-system stability.
+
+`windows_job.py` is a standard-library module for Windows10/11 x64. Importing
+it starts nothing. It has no CLI, service, model downloader, runtime installer,
+admission policy or engine integration. Existing hardware/resource guards,
+artifact verification and authorization remain the caller's responsibility.
+
+The native child is created suspended and atomically assigned to a new unnamed
+job using `PROC_THREAD_ATTRIBUTE_JOB_LIST`. Before resuming, the wrapper checks:
+
+- Explicit process and job committed-memory ceilings read back from Windows.
+- Kill-on-job-close, no breakaway permissions and a one-process active limit.
+- Original process/thread handles, PID/TID, creation FILETIME, image path and
+  membership in that exact job.
+- A finite deadline and the caller's optional bounded monitor callback.
+
+Only the fresh log and NUL-input handles are inherited, using an explicit
+handle list. The job and native ownership handles are not inherited. No shell
+is involved; an absolute `.exe` is supplied as the application name. There are
+no retries, process-name kills or reopening of PIDs for termination. Limits
+apply at process creation; polling is not a substitute for the commit ceiling.
+Nested-parent-job restrictions may be stricter; assignment failure stops the
+attempt instead of enabling breakaway. The one-process limit intentionally
+rejects tools that need child processes.
+
+## Interface and evidence
+
+`run_bounded(argv, *, cwd, output, limits, timeout_seconds, environment, monitor)`
+accepts `Limits(process_bytes, job_bytes)`, an explicit environment mapping and
+an absent output directory whose physical parent already exists. Arguments
+must name a physical absolute `.exe`. Observable symlinks/junctions in paths
+are rejected; this is not a defense against concurrent filesystem mutation.
+The caller must serialize preparation and pin the complete runtime closure.
+
+The module creates `process.log`, a flushed `events.jsonl`, and a final fresh
+`receipt.json`. The receipt contains queried limits, native start identity,
+exit code, cleanup observations, elapsed time and argument/environment hashes.
+It omits raw prompt arguments/environment values; the child log can still
+contain sensitive output, so campaign evidence belongs under ignored
+`local-data/`. An existing output directory is never reused or overwritten.
+
+Statuses are `exited`, `deadline`, `observer-stop`, `failed`, or
+`cleanup-required`. A caller must require `exited`, exit code0, confirmed empty
+job/exited native handle and no cleanup errors before accepting a preparation
+stage. A nonzero exit is **not automatically an OOM or model-quality result**.
+The module has no memory-limit notification port and says so in its receipt.
+Closing the job is the final kill-on-close backstop; unconfirmed cleanup stays
+visible and must stop further stages. Successful asynchronous job termination
+must be followed by both job-empty and original-process-signaled observations.
+A direct original-handle termination fallback is allowed only when terminating
+the job failed; failures retain their operation and numeric error even if the
+fallback succeeds.
+The adapter constructs `OSError(GetLastError(), operation)`; its native Windows
+error number can therefore appear in the receipt's `errno` field while
+`winerror` is null. Interpret that number as the captured Win32 error, not as
+an established POSIX errno.
+
+The <=600s execution deadline includes setup after creating the fresh directory;
+cleanup has a separate15s bound. Win32 setup calls and filesystem operations
+are synchronous and cannot be interrupted by this loop. The monitor must itself
+use bounded calls; a blocking callback can delay deadline handling. The helper
+does not bound log disk usage or all system/kernel/file-cache memory. It does
+not restrict filesystem/network access and is not a sandbox for model code.
+
+## Validation before a real candidate
+
+The new `tests/test_windows_job_stage.py` uses only fake native APIs and temporary
+text files. It checks limit-query order, suspended membership, identity failure,
+pre-resume monitor stops, deadlines, termination fallback, fresh outputs and
+receipt privacy. It does not start processes, allocate a stress buffer, call a
+model or prove Win32 enforcement. Run it only after the coordinator releases
+the current build/inference slot, using the existing project Python:
+
+```powershell
+E:\llm\python\Scripts\python.exe -m unittest discover -s tests -p test_windows_job_stage.py -v
+```
+
+Verify the actual local interpreter path before using that illustrative command.
+Then review the source and perform separately recorded **harmless native** tests:
+
+1. Run an existing verified native Python executable printing one fixed marker;
+   confirm exact image/start identity, output and normal owned cleanup.
+2. Under a small but sufficient baseline limit, allocate fixed-size chunks only
+   up to a bounded modest total; confirm allocation rejection under the job
+   ceiling and record peak process/job commit. Do not infer enforcement solely
+   from an exception. Avoid globally stressing RAM; use a harmless reviewed
+   fixture and current admission floors.
+3. Run a sleeping harmless child under a short wall deadline; confirm the
+   owned process disappears and the receipt says deadline.
+4. Exercise setup/association failure, unexpected monitor exception, child
+   creation rejection and parent-job nesting; confirm no unowned process is
+   touched and no suspended process survives.
+5. Check x64 ctypes structure sizes against the SDK and both inherited handle
+   and job-list attributes against actual behavior. A passing fake-API suite
+   cannot substitute for these checks.
+
+The four revised harmless native validations above passed. No model load or
+controller integration is claimed; the original deadline failure remains
+separate evidence.
+
+### Fixed harmless native probes (coordinator only)
+
+`validate_native.py` only invokes the reviewed `probe_child.py` fixtures. It
+uses the existing native `sys._base_executable`, avoiding the Windows virtualenv
+redirector's extra process. No model, arbitrary command or source is accepted.
+Each case uses a64MiB process commit ceiling and96MiB job ceiling, verifies x64
+structure sizes and saves independent checks in `validation.json`. The source
+and receipt hashes are retained. The allocation fixture attempts at most192MiB
+in4MiB chunks, releases its buffers after rejection and reports that observation;
+expected observed peak commit must remain within the configured ceilings.
+
+Run from the repository root only after other workload slots are released and
+existing host admission checks pass. The parent directory below must exist;
+each leaf must be absent. Inspect each receipt and stop on any nonzero result.
+Do not paste this as an unattended queue or retry an existing directory.
+
+```powershell
+E:\llm\python\Scripts\python.exe experiments\cpu-memory\validate_native.py --case marker --output E:\llm\local-coding-lab\local-data\2026-12-02-expansion\job-marker-a
+E:\llm\python\Scripts\python.exe experiments\cpu-memory\validate_native.py --case allocation --output E:\llm\local-coding-lab\local-data\2026-12-02-expansion\job-allocation-a
+E:\llm\python\Scripts\python.exe experiments\cpu-memory\validate_native.py --case deadline --output E:\llm\local-coding-lab\local-data\2026-12-02-expansion\job-deadline-a
+E:\llm\python\Scripts\python.exe experiments\cpu-memory\validate_native.py --case child-rejection --output E:\llm\local-coding-lab\local-data\2026-12-02-expansion\job-child-rejection-a
+```
+
+Normal cases have a10second cap; the deadline fixture sleeps8seconds under
+a2second cap and must record its sleep-entry marker before owned termination.
+Child rejection remains a scoped observation because a stronger parent job or
+system policy could also reject creation. These checks do not enumerate every
+inherited handle or qualify a future model/runtime. Native failures and actual
+validation results must be documented before enabling CPU preparation stages.
+
+## Primary API references
+
+- [Committed-memory and peak-accounting fields](https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-jobobject_extended_limit_information).
+- [Job memory, active-process and kill-on-close flags](https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-jobobject_basic_limit_information).
+- [Atomic job-list and explicit inherited-handle attributes](https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-updateprocthreadattribute).
+- [CreateProcessW application, command line and handle semantics](https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-createprocessw).
+- [Job association and nested-job restrictions](https://learn.microsoft.com/en-us/windows/win32/api/jobapi2/nf-jobapi2-assignprocesstojobobject).
+- [ResumeThread suspend-count return contract](https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-resumethread).

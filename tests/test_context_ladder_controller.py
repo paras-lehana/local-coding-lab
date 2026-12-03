@@ -1,6 +1,7 @@
 """Verify context reserve, frozen inputs and partial evidence without inference."""
 from __future__ import annotations
 
+import argparse
 import copy
 from pathlib import Path
 import tempfile
@@ -36,7 +37,8 @@ class ContextLadderTests(unittest.TestCase):
 
     def test_effective_capacity_and_native_identity_cannot_be_spoofed(self):
         """Wrong effective context, extra slots or another family fail closed."""
-        for props in (self.props(8192), self.props() | {"total_slots": 2}):
+        for props in (self.props(8192), self.props() | {"total_slots": 2},
+                      self.props() | {"total_slots": True}):
             with self.subTest(props=props), self.assertRaises(ValueError):
                 controller.validate_capacity(self.profile(), props, [1024])
         profile = self.profile() | {"model": "unreviewed-family"}
@@ -46,6 +48,17 @@ class ContextLadderTests(unittest.TestCase):
         profile["args"].remove("--no-context-shift")
         with self.assertRaises(ValueError):
             controller.validate_capacity(profile, self.props(), [1024])
+
+    def test_moe_profile_keeps_actual_slot_and_output_reserve_contract(self):
+        """The5B ID is allowed, but4K still cannot fit a4K input target."""
+        profile = controller.lab.read_json(controller.ROOT / "profiles" /
+            "dhir-5b-q4-cpu-4096-telemetry.json")
+        self.assertEqual(controller.validate_capacity(
+            profile, self.props(4096), [1024]), 4096)
+        with self.assertRaises(ValueError):
+            controller.validate_capacity(profile, self.props(4096), [4096])
+        with self.assertRaises(ValueError):
+            controller.validate_capacity(profile, self.props(16384), [1024])
 
     def test_tokenizer_search_counts_rendered_overhead(self) -> None:
         """The chosen input includes template overhead, not raw word length."""
@@ -61,6 +74,37 @@ class ContextLadderTests(unittest.TestCase):
         self.assertEqual(len(text.split()) + 89, result["count"])
         self.assertLess(count, 1024)
         self.assertLessEqual(len(calls), 17)
+
+    def test_full_render_uses_native_special_token_policy_without_offset(self):
+        """Count returned IDs exactly, whether the model inserts tokens or not."""
+        rendered = "<|user|>hi<|assistant|><|nothink|>"
+        for ids in ([2, 9, 3785, 12, 10, 27], [9, 3785, 12, 10, 27],
+                    [2, 9, 3785, 12, 10, 27, 1]):
+            with self.subTest(ids=ids):
+                session = controller.LiveSession(
+                    Path("."), Mock(), "baseline", float("inf"))
+                with patch.object(session, "api", side_effect=[
+                        {"prompt": rendered}, {"tokens": ids}]) as request:
+                    measured = session.measure("hi")
+                self.assertEqual(measured["token_ids"], ids)
+                self.assertEqual(measured["count"], len(ids))
+                self.assertEqual(request.call_args_list[1].args, (
+                    "/tokenize", {"content": rendered, "add_special": True,
+                                  "parse_special": True}))
+                self.assertEqual(measured["tokenizer_policy"],
+                    "rendered; add_special=true; parse_special=true")
+
+    def test_source_prefix_tokens_exclude_automatic_special_tokens(self):
+        """A substring remains a text position, not a complete model request."""
+        session = controller.LiveSession(
+            Path("."), Mock(), "baseline", float("inf"))
+        with patch.object(session, "api", return_value={
+                "tokens": [913, 41]}) as request:
+            ids = session.tokens("archive prefix", add_special=False)
+        self.assertEqual(ids, [913, 41])
+        request.assert_called_once_with(
+            "/tokenize", {"content": "archive prefix", "add_special": False,
+                          "parse_special": True})
 
     def test_impossible_token_target_stops_in_bounded_calls(self) -> None:
         """An oversized template cannot cause endless fitting or truncation."""
@@ -97,7 +141,8 @@ class ContextLadderTests(unittest.TestCase):
         self.assertEqual(pins["grader_only_sha256"],
                          controller.lab.digest(controller.CHECKS))
 
-    def collect(self, directory: str, body: dict, code: int = 0) -> dict:
+    def collect(self, directory: str, body: dict, code: int = 0,
+                deadline: float = 600, cohort: str = "diagnostic") -> dict:
         """Simulate a saved streamed response while preserving receipt checks."""
         output = Path(directory)
         session = Mock(output=output, launcher=Mock())
@@ -116,7 +161,7 @@ class ContextLadderTests(unittest.TestCase):
                 patch.object(controller, "snapshot", snapshot):
             return controller.collect_case(
                 session, 123, "1024-cold", "source", {"count": 1024},
-                "fixture", 4096, 600, False)
+                "fixture", 4096, deadline, False, cohort=cohort)
 
     def response(self) -> dict:
         """Construct one complete response with explicit uncached input usage."""
@@ -139,6 +184,23 @@ class ContextLadderTests(unittest.TestCase):
             self.assertEqual(result["input_tokens_measured"], 1024)
             self.assertEqual(result["reported_prompt_tokens"], 1025)
             self.assertFalse(result["scored"])
+            self.assertEqual(result["classification"]["status"], "complete")
+            with self.assertRaisesRegex(
+                    RuntimeError, "token-count calibration failed"):
+                controller.require_collected_greeting(result)
+
+    def test_greeting_completion_and_cache_failure_have_distinct_messages(self):
+        """A valid answer rejected by a cache control is not called incomplete."""
+        controller.require_collected_greeting({"status": "collected"})
+        with self.assertRaisesRegex(RuntimeError, "cache-control check failed"):
+            controller.require_collected_greeting({
+                "status": "collection-stopped",
+                "classification": {"status": "complete"},
+                "cache_control_error": "uncached input reused tokens"})
+        with self.assertRaisesRegex(RuntimeError, "did not produce a complete"):
+            controller.require_collected_greeting({
+                "status": "collection-stopped",
+                "classification": {"status": "incomplete"}})
 
     def test_length_or_cached_cold_does_not_become_valid_collection(self):
         """Truncated output and a violated cold control remain separate issues."""
@@ -219,6 +281,56 @@ class ContextLadderTests(unittest.TestCase):
             self.assertEqual(receipt["declared_case_deadline_seconds"], 600)
             self.assertEqual(receipt["status"], "job-budget-exhausted")
             self.assertFalse(receipt["scored"])
+
+    def test_long_case_requires_explicit_extended_diagnostic(self):
+        """Longer budgets cannot silently relabel an ordinary diagnostic."""
+        values = dict(profile="fixture", deadline=600, job_seconds=10800,
+                      extended_diagnostic=False)
+        controller.validate_options(argparse.Namespace(**values))
+        for changed in ({"deadline": 601}, {"job_seconds": 10801},
+                        {"deadline": float("nan")}, {"deadline": float("inf")},
+                        {"job_seconds": float("inf")}, {"deadline": 0}):
+            with self.subTest(changed=changed), self.assertRaises(ValueError):
+                args = argparse.Namespace(**(values | changed))
+                controller.validate_options(args)
+        extended = values | {"extended_diagnostic": True, "deadline": 3600,
+                             "job_seconds": 18000}
+        controller.validate_options(argparse.Namespace(**extended))
+        for changed in ({"deadline": 3600.01}, {"job_seconds": 21601},
+                        {"job_seconds": 1199}, {"deadline": -1}):
+            with self.subTest(changed=changed), self.assertRaises(ValueError):
+                args = argparse.Namespace(**(extended | changed))
+                controller.validate_options(args)
+
+    def test_extended_case_records_its_cohort_and_cap(self):
+        """Individual receipts retain the extended identity without grading."""
+        with tempfile.TemporaryDirectory() as directory:
+            result = self.collect(directory, self.response(), deadline=3600,
+                                  cohort="extended-diagnostic")
+            self.assertEqual(result["status"], "collected")
+            self.assertEqual(result["cohort"], "extended-diagnostic")
+            self.assertEqual(result["declared_case_deadline_seconds"], 3600)
+            self.assertEqual(result["enforced_outer_cap_seconds"], 3600)
+            self.assertFalse(result["scored"])
+        with tempfile.TemporaryDirectory() as directory:
+            result = self.collect(directory, self.response())
+            self.assertEqual(result["cohort"], "diagnostic")
+            self.assertEqual(result["declared_case_deadline_seconds"], 600)
+
+    def test_cli_keeps_defaults_and_requires_explicit_extended_flag(self):
+        """Parser defaults do not change when longer diagnostics are added."""
+        base = ["--profile", "fixture", "--runtime", "runtime", "--model-path",
+                "weights", "--output", "fresh", "--authorization", "recovery"]
+        with patch.object(controller, "execute", return_value=0) as execute:
+            self.assertEqual(controller.main(base), 0)
+            args = execute.call_args.args[0]
+            self.assertFalse(args.extended_diagnostic)
+            self.assertEqual((args.deadline, args.job_seconds), (600, 10800))
+            self.assertEqual(controller.main(base + ["--extended-diagnostic",
+                "--deadline", "3600", "--job-seconds", "18000"]), 0)
+            args = execute.call_args.args[0]
+            self.assertTrue(args.extended_diagnostic)
+            self.assertEqual((args.deadline, args.job_seconds), (3600, 18000))
 
     def test_cpu_quantized_kv_pair_preserves_other_execution_flags(self):
         """The separately budgeted q8 cache arm does not alter the f16 control."""

@@ -1,10 +1,73 @@
 # Changelog
 
+## 0.13.1 - 2026-12-03 (campaign in progress)
+
+- Complete Qwen9 Q4 actual-file and Indic source review:6/6reads,9/9facts,
+  7/8citations; strict Indic4/6with a frozen punctuation ambiguity, codefix9/9
+  isolated. Preserve its later pre-engine coding admission rejection with no
+  quality score. Ledger now271rows/159sealed attempts; prior155seals survive.
+- Enforce optional authorization profile-hash maps before collection. Legacy
+  name/date-only documents remain compatible; malformed maps and changed
+  profile bytes are rejected. Add two focused regression methods. Replace the
+  stale test equating the historical221-row CSV with the live matrix by checks
+  for preserved CSV bytes and complete current pages.
+
+- Prepare bounded paired Markdown/CSV table exports with every column, source
+  ledger identity and file hashes; a manifest is published only after all pages.
+- Add explicit tokenizer scalar inspection without materializing vocabulary or
+  merge arrays, preserving the metadata reader's default evidence shape.
+- Prepare shared Dhir2B/5B artifact and graph checks before coding/context loads;
+  a header match does not certify tokenizer, kernels or model quality.
+- Record CPU common-coding Q4/Q8 results separately from context and Indic
+  tests. Both pass zero of four whole coding tasks; higher precision is not a
+  uniform improvement. Paged-export5, graph-contract11 and metadata3 focused
+  checks pass. The first post-build offline suite passes264tests; subsequent
+  isolated-launch import correction receives a separate regression run.
+- Preserve the single-worker CUDA build's status-file interruption separately
+  from its earlier memory stop. Add bounded Windows atomic-checkpoint retries;
+  all5 focused tests pass, including an owned real sharing-lock reproduction.
+- Prepare committed-memory-limited Windows CPU qualification stages. Initial
+  native timeout probe exposed an asynchronous cleanup race. All four revised
+  harmless native probes now pass, including deadline and child rejection;
+  the failed original receipt remains. These are not model-fit measurements.
+- Complete and pin the publisher CUDA build. Q4 GPU greetings and Indic/common
+  screens are fast but still fail whole coding tasks; Q8 GPU is resource-stopped
+  below the commit floor. Preserve completed timing observations and the failed
+  qualification separately. Add measured-pressure admission estimates as new
+  profiles, without changing tested4K profile bytes.
+- Publish221configuration rows,116sealed attempts and100metrics in bounded
+  pages, preserving105prior attempt seals and80legacy references. The refreshed
+  public offline suite passes265tests in30.173s.
+- Download and validate Dhir5B Q4's exact339tensor layouts and publisher
+  tokenizer/template scalars. CPU4K Indic, file, coding and context results
+  are reviewed separately: supplied-context success coexists with poor file
+  navigation and code failures. Preserve screened behavior grades as unscored;
+  record the independent isolated JavaScript syntax failure separately.
+- Measure Dhir5B's one-factor no-repack greeting: sampled private memory drops
+  2.134 to0.399GiB with the same280MiB KV allocation. A16K/f16 no-repack
+  ladder completes12 variants through8,199actual input tokens, with1120MiB
+  static CPU KV. Matched q8 reserves595MiB and completes1K/4K with matching
+  facts/citations, but its8Kcold request reaches600s unfinished; three later
+  variants remain unrun. Keep these partial results unscored.
+- Prepare an exact Qwen3.5-9B Q4/Q5 hybrid graph/template contract and a
+  separately named small-memory Q4 qualification profile. It begins at4K;
+  native262K metadata is not a tested context-capacity claim. Exact Q4 bytes
+  are verified on physical E:; first greetings complete3.953/4.250s with normal
+  stop. Actual file/code quality remains under evaluation. The updated public
+  suite passes280tests in32.792s; five additional offline exporter checks pass.
+- Extend the current coverage to267configurations,155sealed attempts and105
+  metrics across32setting dimensions. Five full179-column Markdown/CSV pages
+  replace the over1MiB flat Markdown view; all116prior seals,80legacy references
+  and the historical CSV remain unchanged.
+
 ## 0.13.0 - 2026-12-02 (campaign in progress)
 
 - Add a validated evolving experiment ledger with immutable evidence snapshots,
   model/configuration subrows, requested/effective settings, Markdown/CSV exports
   and explicit not-tried cells for newly introduced metrics.
+- Split the growing ledger into bounded hash-verified parts, preserving exact
+  assembled data, all earlier attempt seals and unchanged exported tables.
+  Old monolithic inputs remain supported; missing or changed parts fail closed.
 - Reconcile all 80 historical scorecard records and the Nov10 coverage groups;
   add primary-source release reviews and USP plans for six new model families.
 - Review five supplied articles, distinguishing cold/warm timing, configured
@@ -21,6 +84,30 @@
 - Complete matched Dhir2B CPU Q4/Q8 Indic diagnostics, with isolated5/9 code
   vectors for both, separate JSON/meaning scores and a standalone model report.
   Higher precision improves some checks and regresses others; no winner claimed.
+- Collect and source-review a matched four-task CPU coding screen. Both Q4/Q8
+  complete every answer but pass no whole task in isolated frozen checks.
+  Preserve per-case assertions and formatting separately; publish the reviewed
+  grading adapter and exact frozen evaluators for reuse, without a full/12 claim.
+- Preserve actual-file results separately from the new context collector:
+  Q4 completes with incorrect source use; Q8 reaches its4K ceiling unfinished.
+  The first context run is rejected before load by commit admission. Record the
+  separate CUDA build resource stop without attributing it to model quality.
+- Calibrate fit-calculator assumptions against dated local memory counters;
+  retain unmatched artifacts and absent catalog models as explicit limitations.
+- Correct seeded coverage tests to use the ledger's materialized default cells;
+  preserve sparse source bytes, explicit reasons and immutable attempts.
+- Correct full-render tokenizer calibration using native special-token insertion;
+  preserve standalone source-position counting and the failed original receipt.
+  The corrected 1K cache ladder completes all four cases with normal shutdown;
+  cache reuse and answer correctness remain independently reported.
+- Record the16K q8-KV ladder's completed1K/4K/8K variants and preserved12K
+  prefill timeout. Export reviewed source/format grades separately from memory
+  allocation, occupied tokens and cold/reused latency. No aggregate is inferred.
+- Add an explicit extended-context mode with finite per-case/job budgets while
+  preserving ordinary600s cases and600s/64token greetings. Add the portable,
+  frozen four-case coding controller with owned lifecycle and no auto-grading.
+- Refresh Flint1.1 pinned variants and Windows/WSL HotRod source feasibility;
+  preparation and publisher claims remain separate from local inference.
 
 ## 0.12.1 - 2026-11-10 (in progress)
 

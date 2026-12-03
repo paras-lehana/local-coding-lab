@@ -1,0 +1,529 @@
+{
+  "schema_version": 1,
+  "status": "reviewed-four-case-diagnostic",
+  "report_date": "2026-12-03",
+  "campaign_date": "2026-12-02",
+  "reviewed_utc": "2026-12-02T19:17:39.535311+00:00",
+  "run_id": "dhir-q8-cpu4k-common-a",
+  "parent_cohort": "diagnostic-frozen-coding-questions",
+  "raw_child_cohort": "frozen-1200s",
+  "cohort_note": "This is a parent diagnostic configuration. The raw legacy child label does not make this four-question,2048-output-token subset a full historical twelve-task score.",
+  "model": {
+    "name": "Dhir-2B Q8_0",
+    "repo": "zenteiq-ai/Dhir-2B-GGUF",
+    "revision": "47ec37e770738564032c7216d0223a2d349ef792",
+    "filename": "Dhir-2B-Q8_0.gguf",
+    "bytes": 2163767872,
+    "sha256": "1576cf1d75a34af6c84349dd3fdbd9db1b7af313a19f323ab380b4233725c949",
+    "upstream": "https://huggingface.co/zenteiq-ai/Dhir-2B",
+    "license": "apache-2.0",
+    "architecture": "dhir",
+    "required_runtime": "zenteiq-research/llama.cpp 4e70a3aa6f6f3511aff4985b4e45c1f88929651c"
+  },
+  "runtime_binary_sha256": {
+    "llama-server.exe": "343768f0fd6fdb785e0cfa83f9576502d39deaa4b1a67e469e36938f444ef6ea",
+    "ggml-base.dll": "4af761b17be31e73dc1c1602a4172c4b80740ce3ac0a438a182ec17a5ba25b59",
+    "ggml-cpu.dll": "7fa5ca204ab68518a4d4817715044ebee61a542abeee5fda18a43f2271d4ed4f",
+    "ggml.dll": "bb7b5b75ac458700c0928a1d1b91cdcbe5633f72aadc88ec725c8ae2d8b97d61",
+    "llama-common.dll": "fc4f665f00b8c079c45b8a493745083352d51c3718d5e1c8d10e7d119abf6a8c",
+    "llama-server-impl.dll": "b7f470ddbe537f47bcbfff8626e7b1c4eac2f2eb500ddb4b6e66a886310ebeb6",
+    "llama.dll": "2c1c4dc8980209986ee360157d234497819d49e132b85c68b280f10271387614",
+    "mtmd.dll": "c2e95fbd8bc4de51f296e84fcc62960f1b3247322fe48cfa5ce78bff038788a0"
+  },
+  "profile_name": "dhir-2b-q8-cpu-4096-telemetry",
+  "profile_sha256": "91e3dc1a44d9eef73009b582e7b428df0df35087b76c907df7274afc42410c24",
+  "settings": {
+    "profile_args": [
+      "--gpu-layers",
+      "0",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--batch-size",
+      "128",
+      "--ubatch-size",
+      "128",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "f16",
+      "--cache-type-v",
+      "f16",
+      "--jinja",
+      "--predict",
+      "2048",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "configured_context_tokens": 4096,
+    "native_context_tokens": 16384,
+    "gpu_layers": 0,
+    "placement": "CPU weights and CPU f16 KV",
+    "threads": 4,
+    "threads_batch": 4,
+    "batch": 128,
+    "ubatch": 128,
+    "parallel_slots": 1,
+    "mmap": true,
+    "no_context_shift": true,
+    "cache_type_k": "f16",
+    "cache_type_v": "f16",
+    "request_sampling": {
+      "temperature": 0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0,
+      "seed": 73
+    },
+    "max_output_tokens": 2048,
+    "whole_case_deadline_seconds": 1200,
+    "cache_prompt": false,
+    "tools": false,
+    "reasoning_effort": null,
+    "reasoning_note": "Native nothink template, no verified high/xhigh switch; all four delivered reasoning fields in this report are empty."
+  },
+  "completion": {
+    "requested": 4,
+    "completed": 4,
+    "incomplete": [],
+    "not_run": []
+  },
+  "subset_task_passes": {
+    "passed": 0,
+    "total": 4,
+    "scope": "These four diagnostic tasks only; each requires every frozen check to pass."
+  },
+  "overall_twelve_task_score": null,
+  "weighted_campaign_score": null,
+  "promoted": false,
+  "lifecycle": {
+    "started_utc": "2026-12-02T19:06:16.937869+00:00",
+    "finished_utc": "2026-12-02T19:09:35.569653+00:00",
+    "load_seconds": 8.85899999999674,
+    "load_measurement": "Owned launcher-to-ready observation; includes process and endpoint readiness, not a repeated timing distribution.",
+    "owned_stop": "requested_stop",
+    "launcher_returncode": 0,
+    "new_hardware_event": false
+  },
+  "greeting": {
+    "status": "complete",
+    "benchmark": {
+      "wall_seconds": 1.1559999999881256,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.2029999999795109,
+      "first_content_seconds": 0.2029999999795109,
+      "error": null
+    },
+    "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 6,
+      "total_tokens": 15,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 6,
+      "prompt_ms": 172.629,
+      "prompt_per_token_ms": 28.7715,
+      "prompt_per_second": 34.75661679092157,
+      "predicted_n": 9,
+      "predicted_ms": 954.648,
+      "predicted_per_token_ms": 119.331,
+      "predicted_per_second": 8.38005212392421
+    },
+    "request_sha256": "fa2446bd5bb233069231130b738d4840bd3a40b7a2e9f641239b6ee871346b85",
+    "response_sha256": "bd79268eb2d1e248d4506144581767dffa69485bb053da21d2078b5a50af1475"
+  },
+  "memory": {
+    "cpu_kv_allocated_mib": 448,
+    "configured_kv_cells": 4096,
+    "logged_buffers": {
+      "cpu_repack_model_mib": [],
+      "cpu_mapped_model_entry_count": 1,
+      "sum_of_rounded_cpu_mapped_model_entries_mib": 2057.47,
+      "cpu_compute_mib": [
+        18.0
+      ],
+      "interpretation": "Literal allocator log observations. Q4 reports a803.25MiB CPU_REPACK buffer; Q8 reports one2057.47MiB CPU_Mapped buffer and no CPU_REPACK allocation line. Both runtimes expose REPACK support. This supports a representation/allocation explanation for differing private commit, not a memory-leak claim or attribution of all desktop memory differences. Rounded mapped entries do not measure uniquely resident physical RAM."
+    },
+    "preflight": {
+      "time": 1796238381.043045,
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 11.657890319824219,
+      "commit_limit_gib": 92.90972518920898,
+      "commit_available_gib": 5.315944671630859,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 5367.0,
+      "gpu_c": 31.59
+    },
+    "post_greeting": {
+      "time": 1796238391.6957548,
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 9.107906341552734,
+      "commit_limit_gib": 92.90972518920898,
+      "commit_available_gib": 4.738777160644531,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 5371.0,
+      "gpu_c": 31.53
+    },
+    "postflight": {
+      "time": 1796238575.5696533,
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 11.697677612304688,
+      "commit_limit_gib": 92.90972518920898,
+      "commit_available_gib": 5.410449981689453,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 5371.0,
+      "gpu_c": 31.53
+    },
+    "observed_samples": 120,
+    "max_sampled_process_working_set_gib": 2.5287513732910156,
+    "max_sampled_process_private_gib": 0.5660018920898438,
+    "min_sampled_available_ram_gib": 8.962871551513672,
+    "min_sampled_available_commit_gib": 4.552097320556641,
+    "min_sampled_free_vram_mib": 5354.0,
+    "caveat": "CPU-only graph. System VRAM includes unrelated applications; it is not model allocation. KV buffer capacity, occupied tokens, process RSS/private bytes and unique physical RAM are different measures. Apps stayed open; no matched-system memory delta is attributed solely to quantization."
+  },
+  "grading": {
+    "reviewer": "Codex source review; not native-human evaluation",
+    "adapter_sha256": "396458ceae2354357464342547d266d4ca5afff50517a4d6b6f05098ea29bfc1",
+    "grader_pins": {
+      "suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+      "python": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+      "javascript": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+      "isolation": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9"
+    },
+    "node_sha256": "67ca5783febb8bf85736c79fcdd92c8d6d465a0eb2a082672bcdfa76a506751c",
+    "node_archive_sha256": "cc2f601cee82d9a5a233302fe307abc600727035fd7d2c3a3571755989e95008",
+    "isolation": "Sequential existing Ubuntu WSL bubblewrap; all four namespace probes in this report pass. Only selected unchanged source/checks/runtime are mounted read-only; no host execution or network.",
+    "python_limits": {
+      "address_space_mib": 768,
+      "cpu_seconds": 20,
+      "wall_seconds": 40
+    },
+    "javascript_limits": {
+      "node_heap_mib": 384,
+      "virtual_address_space_mib": 8192,
+      "cpu_seconds": 60,
+      "wall_seconds": 90
+    },
+    "offline_adapter_tests": {
+      "passed": 9,
+      "seconds": 0.094,
+      "scope": "Selection, malformed output, screening, infrastructure, count validation, basename collision and partial-receipt preservation; no model execution."
+    },
+    "format_policy": "Return only source is literal: Markdown fences fail formatting. Reviewed source extraction is separately graded unchanged; format does not silently change frozen behavior results.",
+    "count_policy": "Check records are not uniformly weighted assertions or a combined accuracy score. A constructor failure can stop a whole trace; no unexecuted operations are counted as passed."
+  },
+  "provenance": {
+    "controller_sha256": "e1f35196748d2832bbd8dcc7cbc8c9805f576c0c5aa8ef0a60852ab887919774",
+    "collector_sha256": "2af8e9bdf6151de64774194f4680794c452a940efd6e33addbddc29c520fdabc",
+    "review_sha256": "48d4027b73d8a144c355b9916b4772e909dfaa0a3bcb52b3253e0441af17576c",
+    "grading_receipt_sha256": "5f7345b1cb4f733d0e3fb133c6870b9f261bb3707ecf758d01402de022c99834",
+    "memory_samples_sha256": "d4690ebefbae68d6bee9017c656aa8a46e661ab0fbdec2ce65529e0c6059d987",
+    "server_log_sha256": "58cb3d0d3afad78ad4562797c9fcb7b360e4f91b5843898547ce0cff4da48bb7",
+    "stop_receipt_sha256": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+    "runtime_proof_sha256": "04c6407d7305017ea5e29f2ffdff76feaaae5eb5dfff636d93179667929d0615",
+    "collection_source_sha256": {
+      "scripts\\run_coding_candidate.py": "3e6a72d8772d3d0f26d4ad15bad72f7b6767600b4fe62bd96ae88bdf2717b751",
+      "scripts\\run_indic_candidate.py": "3b3733b55760474a1d712dcf2cb149ae7562b5b74381183df2db81840b9aeb21",
+      "scripts\\run_context_ladder_candidate.py": "a05ce93ccd8738d480a0385dc162481a09e08f94d574289e48f38229a30423d2",
+      "lab.py": "bf955d52c06a147c6cd2ebf086e0b3d6a17df48d3ebbd73ee0d9058b42c883bc",
+      "experiments\\flint\\collect_coding.py": "b4c459a9f50b11e0ada9bd59397efdae1a8cfb2ec6d4403a5bff6eb934099247",
+      "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+      "scripts\\gguf_metadata.py": "06c071f21941c843baf32dc5bdc6e6900592804a0e6937d6416133a1f149452c"
+    }
+  },
+  "limitations": [
+    "Single deterministic sample per task and quant; no confidence interval or general coding ranking.",
+    "Four frozen questions with2048 output reserve; this is not the full historical twelve-task cohort.",
+    "No file tools or instruction documents in these short prompts. File-reference and long-context evidence remains separately reported.",
+    "No GPU result or editor UI regression is established by these CPU controls.",
+    "Successful parsing/loading does not imply correct logic. Neither quant passes a whole task."
+  ],
+  "tasks": [
+    {
+      "task": "intervals",
+      "completion": "complete",
+      "finish_reason": "stop",
+      "format": {
+        "only_source_required": true,
+        "only_source_observed": false,
+        "markdown_fenced": true,
+        "source_selection": {
+          "kind": "fence",
+          "index": 0
+        },
+        "behavior_source_unchanged": true,
+        "surrounding_whitespace_trimmed": true
+      },
+      "behavior": {
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 39,
+        "checks_run": 105,
+        "expected_frozen_checks": 105,
+        "all_frozen_check_records_reached": true,
+        "compile_or_load_failure": false,
+        "reviewed_observation": "Source computes a cuts union but never applies it to the result; the final merged base interval is omitted. More frozen vectors pass than Q4, while subtraction remains incorrect."
+      },
+      "timing": {
+        "wall_seconds": 56.421999999991385,
+        "finish_reason": "stop",
+        "first_event_seconds": 1.562999999994645,
+        "first_content_seconds": 1.562999999994645,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 361,
+        "prompt_tokens": 85,
+        "total_tokens": 446,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 85,
+        "prompt_ms": 1505.833,
+        "prompt_per_token_ms": 17.715682352941176,
+        "prompt_per_second": 56.44716246755117,
+        "predicted_n": 361,
+        "predicted_ms": 54854.68,
+        "predicted_per_token_ms": 152.37411111111112,
+        "predicted_per_second": 6.562794642134453
+      },
+      "input_count_calibrated": true,
+      "cached_tokens_observed": 0,
+      "provenance": {
+        "source_sha256": "8c1395d9c51e1f926a6f2e3d4ae97b6a0af3383f42833e73e8f779844b992564",
+        "response_sha256": "4149cfb47ce73a081446167a9a8d88c0dcf7dc6d7acecd3e044395e974e118c4",
+        "request_sha256": "81db5e5d0ce4e623daf030680b38461f2a6004c9a4b262dfcab0ebb19064999b",
+        "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+        "outcome_sha256": "a94af338cd852e72317ae5caa78483e6d9fc64295e27b7920351276dc5fed8c6"
+      },
+      "namespace_probe_passed": true,
+      "isolated_returncode": 0
+    },
+    {
+      "task": "ttl_lru",
+      "completion": "complete",
+      "finish_reason": "stop",
+      "format": {
+        "only_source_required": true,
+        "only_source_observed": false,
+        "markdown_fenced": true,
+        "source_selection": {
+          "kind": "fence",
+          "index": 0
+        },
+        "behavior_source_unchanged": true,
+        "surrounding_whitespace_trimmed": true
+      },
+      "behavior": {
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 4,
+        "checks_run": 34,
+        "expected_frozen_checks": 34,
+        "all_frozen_check_records_reached": true,
+        "compile_or_load_failure": false,
+        "reviewed_observation": "All 30 valid 180-operation trace cases stop at construction because the callable clock is rejected as non-integer. Four invalid-parameter cases pass. This is 34 check records, not 5,400 successfully exercised cache operations."
+      },
+      "timing": {
+        "wall_seconds": 57.90600000001723,
+        "finish_reason": "stop",
+        "first_event_seconds": 2.625,
+        "first_content_seconds": 2.625,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 380,
+        "prompt_tokens": 150,
+        "total_tokens": 530,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 150,
+        "prompt_ms": 2573.358,
+        "prompt_per_token_ms": 17.155720000000002,
+        "prompt_per_second": 58.2895967059383,
+        "predicted_n": 380,
+        "predicted_ms": 55274.086,
+        "predicted_per_token_ms": 145.84191556728234,
+        "predicted_per_second": 6.856739340746403
+      },
+      "input_count_calibrated": true,
+      "cached_tokens_observed": 0,
+      "provenance": {
+        "source_sha256": "632e2a2532c16656b9c8b6e2440cd0cfbb018691f68e20e7811e3cb42b27d2aa",
+        "response_sha256": "b1abbbf27a3016b9d7f1b41c57578797cfdd8cbd4dce370fed52dc34c795162e",
+        "request_sha256": "b56473613c91b9b683682f8b7ff01eaf95bc374a530adbf6fd9da76b170ae37c",
+        "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+        "outcome_sha256": "10c30da210d93f1ac2bc0878d05bf0a3d8eb1c2095954c6d5b24b20494d03b61"
+      },
+      "namespace_probe_passed": true,
+      "isolated_returncode": 0
+    },
+    {
+      "task": "js_pool",
+      "completion": "complete",
+      "finish_reason": "stop",
+      "format": {
+        "only_source_required": true,
+        "only_source_observed": false,
+        "markdown_fenced": true,
+        "source_selection": {
+          "kind": "fence",
+          "index": 0
+        },
+        "behavior_source_unchanged": true,
+        "surrounding_whitespace_trimmed": true
+      },
+      "behavior": {
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 6,
+        "checks_run": 11,
+        "expected_frozen_checks": 11,
+        "all_frozen_check_records_reached": true,
+        "compile_or_load_failure": false,
+        "reviewed_observation": "Frozen empty-input, output-order, synchronous-result, first-failure and unhandled-rejection checks fail. The worker returns undefined and task() errors are swallowed; returned values and later scheduling remain incorrect."
+      },
+      "timing": {
+        "wall_seconds": 40.73399999999674,
+        "finish_reason": "stop",
+        "first_event_seconds": 2.6089999999967404,
+        "first_content_seconds": 2.6089999999967404,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 255,
+        "prompt_tokens": 117,
+        "total_tokens": 372,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 117,
+        "prompt_ms": 2561.147,
+        "prompt_per_token_ms": 21.8901452991453,
+        "prompt_per_second": 45.682657028276786,
+        "predicted_n": 255,
+        "predicted_ms": 38121.711,
+        "predicted_per_token_ms": 150.08547637795277,
+        "predicted_per_second": 6.662869880105853
+      },
+      "input_count_calibrated": true,
+      "cached_tokens_observed": 0,
+      "provenance": {
+        "source_sha256": "6e77836a6fee55d94724061c1ffceb1c22dff4bd58df6acc953863f66794011b",
+        "response_sha256": "39784ba9cfc3badb6aacfc9501620dbec1b832021098611b4c287083ca3c4b75",
+        "request_sha256": "adf1d73d94ace56956c296c349167b05e3cceaf518f14450ae0c9d9c1001643c",
+        "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+        "outcome_sha256": "bc8ff076f07f730a2500a2922075f54f19ba7612bdec47b35e64a2446403d49a"
+      },
+      "namespace_probe_passed": true,
+      "isolated_returncode": 0
+    },
+    {
+      "task": "js_merge",
+      "completion": "complete",
+      "finish_reason": "stop",
+      "format": {
+        "only_source_required": true,
+        "only_source_observed": false,
+        "markdown_fenced": true,
+        "source_selection": {
+          "kind": "fence",
+          "index": 0
+        },
+        "behavior_source_unchanged": true,
+        "surrounding_whitespace_trimmed": true
+      },
+      "behavior": {
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 2,
+        "checks_run": 8,
+        "expected_frozen_checks": 8,
+        "all_frozen_check_records_reached": true,
+        "compile_or_load_failure": false,
+        "reviewed_observation": "Frozen checks expose array-to-object conversion, aliases into both inputs, insufficient filtering of nested unsafe keys and failure to replace an object with a primitive. A right-side key filter does not satisfy the full contract."
+      },
+      "timing": {
+        "wall_seconds": 23.71899999998277,
+        "finish_reason": "stop",
+        "first_event_seconds": 2.187999999994645,
+        "first_content_seconds": 2.187999999994645,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 146,
+        "prompt_tokens": 126,
+        "total_tokens": 272,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 126,
+        "prompt_ms": 2116.157,
+        "prompt_per_token_ms": 16.794896825396826,
+        "prompt_per_second": 59.54189599353923,
+        "predicted_n": 146,
+        "predicted_ms": 21534.591,
+        "predicted_per_token_ms": 148.51442068965517,
+        "predicted_per_second": 6.733352864700333
+      },
+      "input_count_calibrated": true,
+      "cached_tokens_observed": 0,
+      "provenance": {
+        "source_sha256": "b80ee060d35fe628b3c478dc1de433f9463295887e9f30c22bd7331655670b14",
+        "response_sha256": "a26ec5720203962512c9d42808132a6e96e056d3943f185a2a914af2935950bd",
+        "request_sha256": "d7b70c3b30a154ff33afcf727f81fd003a9cc253d80a0d9dd4e023bf7f1b22ef",
+        "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+        "outcome_sha256": "829ddc93761403e7d012c453f21b3b2580263a66d435e6ed5bff441cf893d421"
+      },
+      "namespace_probe_passed": true,
+      "isolated_returncode": 0
+    }
+  ]
+}

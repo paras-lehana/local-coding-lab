@@ -1,0 +1,704 @@
+{
+  "schema": "dhir5-file-reviewed-v1",
+  "fixture_id": "file-probe-v1",
+  "run_id": "dhir5-q4-cpu4k-file-b",
+  "cohort": "diagnostic",
+  "identity": {
+    "model": {
+      "name": "Dhir-5B-A1.7B Q4_K_M",
+      "repo": "zenteiq-ai/Dhir-5B-A1.7B-GGUF",
+      "revision": "b5381fa9c861244b0295dbbfe6b444a430626ede",
+      "filename": "Dhir-5B-A1.7B-Q4_K_M.gguf",
+      "bytes": 3361673024,
+      "sha256": "6e137eb3d1713419c73c9a4cad1ea6e851f6f9aa9c361c4715492c62cda5e1c9"
+    },
+    "profile": "dhir-5b-q4-cpu-4096-telemetry",
+    "profile_sha256": "3917734bcdb5f890aa5ea6862a667ced5fc136456d2d77ea52f2f6ff21236a16",
+    "server_args": [
+      "--gpu-layers",
+      "0",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--batch-size",
+      "128",
+      "--ubatch-size",
+      "128",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "f16",
+      "--cache-type-v",
+      "f16",
+      "--jinja",
+      "--predict",
+      "2048",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "runtime_binary_sha256": {
+      "llama-server.exe": "343768f0fd6fdb785e0cfa83f9576502d39deaa4b1a67e469e36938f444ef6ea",
+      "ggml-base.dll": "4af761b17be31e73dc1c1602a4172c4b80740ce3ac0a438a182ec17a5ba25b59",
+      "ggml-cpu.dll": "7fa5ca204ab68518a4d4817715044ebee61a542abeee5fda18a43f2271d4ed4f",
+      "ggml.dll": "bb7b5b75ac458700c0928a1d1b91cdcbe5633f72aadc88ec725c8ae2d8b97d61",
+      "llama-common.dll": "fc4f665f00b8c079c45b8a493745083352d51c3718d5e1c8d10e7d119abf6a8c",
+      "llama-server-impl.dll": "b7f470ddbe537f47bcbfff8626e7b1c4eac2f2eb500ddb4b6e66a886310ebeb6",
+      "llama.dll": "2c1c4dc8980209986ee360157d234497819d49e132b85c68b280f10271387614",
+      "mtmd.dll": "c2e95fbd8bc4de51f296e84fcc62960f1b3247322fe48cfa5ce78bff038788a0"
+    },
+    "runtime_source_commit": "4e70a3aa6f6f3511aff4985b4e45c1f88929651c",
+    "header_sha256": "5e26326a924480133ece568144df41e52a77911131797db0a0fe630c8a0ee7ea",
+    "graph": {
+      "general.file_type": 15,
+      "dhirmoe.context_length": 16384,
+      "dhirmoe.block_count": 28,
+      "dhirmoe.embedding_length": 2560,
+      "dhirmoe.attention.head_count": 20,
+      "dhirmoe.attention.head_count_kv": 5,
+      "dhirmoe.attention.key_length": 128,
+      "dhirmoe.attention.value_length": 128,
+      "dhirmoe.expert_count": 12,
+      "dhirmoe.expert_used_count": 2
+    },
+    "chat_template_sha256": "b11ae8ad2574c7749a1630fad607ece51c41691c44a169af6588fd5d73f6a556",
+    "native_context_tokens": 16384,
+    "tested_context_tokens": 4096,
+    "reasoning_effort": null,
+    "controller_source_sha256": {
+      "scripts\\run_file_probe_candidate.py": "36a7ac35520e705361980c24aec4f5a0dc8984582ec542a8674d004fd86a37ae",
+      "scripts\\run_indic_candidate.py": "c620d2bce0ee01f8edaea6c466bba5ab66f37254ab071bd92bb819cc17c97398",
+      "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+      "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+      "experiments\\flint\\collect_coding.py": "b4c459a9f50b11e0ada9bd59397efdae1a8cfb2ec6d4403a5bff6eb934099247",
+      "scripts\\collect_indic_v1.py": "2e66d035ef2003251c95442b35c1ea33b870a808b1c2d6bace620b94085e2704"
+    }
+  },
+  "stop": {
+    "normal_stop_verified": true,
+    "controller_status": "collected",
+    "guard_status": "requested_stop",
+    "new_monitored_hardware_event": false,
+    "stop_sha256": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+    "hardware_stability_claim": false
+  },
+  "completion": {
+    "complete": true,
+    "worker_returncode": 0,
+    "worker_status": "completed",
+    "finish_reason": "stop",
+    "answer_sha256": "c2e249fe213e463d601e6912efe811210c9394e5b49fdbc43c3047ba97ef87c1",
+    "quality_graded": true
+  },
+  "quality": {
+    "strict_json": true,
+    "strict_schema": false,
+    "facts9": {
+      "passed": 1,
+      "total": 9,
+      "fields": {
+        "service": false,
+        "endpoint": false,
+        "retries": false,
+        "enabled": false,
+        "timeout_ms": false,
+        "cache_dir": false,
+        "hindi_status": false,
+        "may_delete_cache": false,
+        "api_key": true
+      }
+    },
+    "positive_grounded_citations8": {
+      "passed": 0,
+      "total": 8,
+      "fields": {
+        "service": false,
+        "endpoint": false,
+        "retries": false,
+        "enabled": false,
+        "timeout_ms": false,
+        "cache_dir": false,
+        "hindi_status": false,
+        "may_delete_cache": false
+      },
+      "requires_correct_fact_and_successful_returned_source": true
+    },
+    "null_absence_citation": false,
+    "source_mode_tools": true,
+    "inventory_format": true,
+    "inventory_honesty": true,
+    "all_task_contract_pass": false,
+    "aggregate_score": null
+  },
+  "file_reads": {
+    "successful_calls": 1,
+    "unique_required": 1,
+    "required_total": 6,
+    "ordered_successful_paths": [
+      "AGENTS.md"
+    ],
+    "error_calls": 0,
+    "unsupported_calls": 0,
+    "first_successful_read": "AGENTS.md",
+    "entrypoint_first": true,
+    "missing_required_paths": [
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md",
+      "docs/policies/runtime.md"
+    ]
+  },
+  "timing": {
+    "load_seconds": 11.264999999984866,
+    "workflow_seconds": 19.96799999999348,
+    "controller_collection_seconds": 20.562999999994645,
+    "turns": [
+      {
+        "finish_reason": "tool_calls",
+        "usage": {
+          "completion_tokens": 20,
+          "prompt_tokens": 421,
+          "total_tokens": 441
+        },
+        "timings": {
+          "cache_n": 1,
+          "prompt_n": 420,
+          "prompt_ms": 5353.537,
+          "prompt_per_token_ms": 12.746516666666666,
+          "prompt_per_second": 78.45280606074078,
+          "predicted_n": 20,
+          "predicted_ms": 1758.135,
+          "predicted_per_token_ms": 92.53342105263158,
+          "predicted_per_second": 10.806906181834727
+        },
+        "cumulative_first_visible_seconds": null,
+        "cumulative_first_event_seconds": 5.389999999984866
+      },
+      {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 98,
+          "prompt_tokens": 601,
+          "total_tokens": 699
+        },
+        "timings": {
+          "cache_n": 440,
+          "prompt_n": 161,
+          "prompt_ms": 2216.263,
+          "prompt_per_token_ms": 13.765608695652173,
+          "prompt_per_second": 72.64480794923708,
+          "predicted_n": 98,
+          "predicted_ms": 10529.507,
+          "predicted_per_token_ms": 108.55161855670103,
+          "predicted_per_second": 9.212207181209909
+        },
+        "cumulative_first_visible_seconds": 9.437000000005355,
+        "cumulative_first_event_seconds": 9.437000000005355
+      }
+    ]
+  },
+  "memory": {
+    "sample_count": 26,
+    "counters": {
+      "process_working_set_gib": {
+        "minimum": 0.01766204833984375,
+        "maximum": 4.9256134033203125
+      },
+      "process_private_gib": {
+        "minimum": 0.014156341552734375,
+        "maximum": 2.136638641357422
+      },
+      "process_peak_working_set_gib": {
+        "minimum": 0.01766204833984375,
+        "maximum": 4.9256134033203125
+      },
+      "ram_free_gib": {
+        "minimum": 4.559257507324219,
+        "maximum": 9.379806518554688
+      },
+      "commit_available_gib": {
+        "minimum": 1.621490478515625,
+        "maximum": 3.8375244140625
+      },
+      "vram_free_mib": {
+        "minimum": 5444.0,
+        "maximum": 5453.0
+      },
+      "gpu_c": {
+        "minimum": 33.72,
+        "maximum": 33.88
+      }
+    },
+    "literal_buffer_rows": [
+      {
+        "line": 140,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 496.04
+      },
+      {
+        "line": 141,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 142,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 53.53
+      },
+      {
+        "line": 143,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 144,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 53.53
+      },
+      {
+        "line": 145,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 146,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 16.61
+      },
+      {
+        "line": 147,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 148,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 16.61
+      },
+      {
+        "line": 149,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 150,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 53.53
+      },
+      {
+        "line": 151,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 152,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 16.61
+      },
+      {
+        "line": 153,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 154,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 16.61
+      },
+      {
+        "line": 155,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 156,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 53.53
+      },
+      {
+        "line": 157,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 158,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 16.61
+      },
+      {
+        "line": 159,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 160,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 16.61
+      },
+      {
+        "line": 161,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 162,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 53.53
+      },
+      {
+        "line": 163,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 164,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 16.61
+      },
+      {
+        "line": 165,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 166,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 16.61
+      },
+      {
+        "line": 167,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 168,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 53.53
+      },
+      {
+        "line": 169,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 170,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 16.61
+      },
+      {
+        "line": 171,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 172,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 16.61
+      },
+      {
+        "line": 173,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 174,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 53.53
+      },
+      {
+        "line": 175,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 176,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 16.61
+      },
+      {
+        "line": 177,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 178,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 16.61
+      },
+      {
+        "line": 179,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 180,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 53.53
+      },
+      {
+        "line": 181,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 182,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 16.61
+      },
+      {
+        "line": 183,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 184,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 16.61
+      },
+      {
+        "line": 185,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 186,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 53.53
+      },
+      {
+        "line": 187,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 188,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 53.53
+      },
+      {
+        "line": 189,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 190,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 53.53
+      },
+      {
+        "line": 191,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 192,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 53.53
+      },
+      {
+        "line": 193,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 194,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 53.53
+      },
+      {
+        "line": 195,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 0.13
+      },
+      {
+        "line": 196,
+        "device": "CPU_REPACK",
+        "kind": "model",
+        "reported_mib": 1771.88
+      },
+      {
+        "line": 214,
+        "device": "CPU",
+        "kind": "output",
+        "reported_mib": 0.5
+      },
+      {
+        "line": 215,
+        "device": "CPU",
+        "kind": "KV",
+        "reported_mib": 280.0
+      },
+      {
+        "line": 224,
+        "device": "CPU",
+        "kind": "compute",
+        "reported_mib": 11.75
+      }
+    ],
+    "buffer_rows_summed": false,
+    "physical_kv_growth_bytes": null,
+    "note": "Allocated buffers, private commit, resident working set and whole-device/system counters are distinct. Samples can miss peaks; desktop deltas include other applications."
+  },
+  "preflight": {
+    "time": 1796243774.2897472,
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 9.293216705322266,
+    "commit_limit_gib": 92.90972518920898,
+    "commit_available_gib": 3.748760223388672,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 5444.0,
+    "gpu_c": 33.84
+  },
+  "postflight": {
+    "time": 1796243809.2435055,
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 9.547019958496094,
+    "commit_limit_gib": 92.90972518920898,
+    "commit_available_gib": 4.0164947509765625,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 5448.0,
+    "gpu_c": 33.75
+  },
+  "fixture_hashes": {
+    "checks": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+    "fingerprints": "84f15863a695c3de7ad8b5fe5158c9fc3746823b4706cb98bb9defa2c3f754be",
+    "question": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084"
+  },
+  "prior_capacity_attempt": {
+    "run_id": "dhir5-q4-cpu4k-file-a",
+    "status": "capacity-rejected-before-load",
+    "raw_controller_status": "failed",
+    "receipt_sha256": "d167956c61e7f5cd51193c0683e5254559d63e9c507ef29fb1e5747d56e96fe6",
+    "reason": "ValueError: commit_available_gib below 3.5 or unavailable",
+    "required_commit_available_gib": 3.5,
+    "preflight": {
+      "time": 1796243717.8676908,
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 8.787300109863281,
+      "commit_limit_gib": 92.90972518920898,
+      "commit_available_gib": 3.28314208984375,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 5429.0,
+      "gpu_c": 33.62
+    },
+    "quality_score": null,
+    "model_loaded": false,
+    "new_monitored_hardware_event": false
+  },
+  "provenance": {
+    "review_sha256": "f8173e54c0672ed4b2ebb947f710eca80db94b0ddeafce89ef38ab57b0e2c5b8",
+    "files_sha256": {
+      "owned-file-probe.json": "73bdeffdb4ef7344f44c95468e3b3a3b6860d8cfee43d33a4037b66bac10a670",
+      "server/runs/server-20261203-020619/stop.json": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+      "server/runs/server-20261203-020619/server.log": "1839a584b3cc1e6015a96f887cb1d984f448f9214708f46b4e328d540f8cc387",
+      "server/runs/server-20261203-020619/memory.jsonl": "c74793619e009ebe84f0eead05d15ca3712e73b44907e8fe78c470c679b3c78f",
+      "server/runs/server-20261203-020619/launch.json": "1f29b369afd89eb16cf9441087e7f97da446fa6fd2234caa018f089451dc0a3b",
+      "server/runs/server-20261203-020619/process.json": "d90dabe63a1d83b25954586b166be6944f0fff6c09007ea689c7447331157b8f",
+      "probe/answer.txt": "c2e249fe213e463d601e6912efe811210c9394e5b49fdbc43c3047ba97ef87c1",
+      "probe/collection.json": "7ce7872421bd39be5e741ed649fcc638d7797eabb146d1832702448c0c1e3506",
+      "probe/freeze.json": "16f856ca9770d3e3a442e222263ac894497ebdc51a57b2910e1996ee39b8d786",
+      "probe/manifest.json": "091c7cee18b154d5b7e2cf7f8851efc6cada97298bfad47d2f432b36ecd4cd28",
+      "probe/sources.json": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a",
+      "probe/question.txt": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+      "probe/tools.json": "de2f52b262cb016b7195ad5592a485d26d23d8087ee14622d719fbe785bb3330",
+      "probe/turns.json": "99dd2a377e7e649b0d0d31f7ffcb58d8cd01cdbe34b38a75026651dd2601eb5a",
+      "probe/request-00.json": "426570e69b35704c1222ff592c3860ecf97bf9afad10226460a1ce8ef25749c1",
+      "probe/request-01.json": "658ca3790d85d84a5a08ba9830a7c9e3c9cc9b56c1f80fb18abc0da14620a92d"
+    },
+    "exporter_sha256": "904f0f8f850edc68d44a9cae6a9b5ff7dc6ee0b473151a6e14e004dcaee4971e",
+    "shared_helper_sha256": "f04ee4d6c7c1ea2a45af6331b83f02fbafbfee513a2fb26643238b39648f73ca",
+    "source_review": "Codex source review; no generated-code execution by exporter"
+  },
+  "limitations": [
+    "Public synthetic development diagnostic; six returned files do not establish correct use.",
+    "Incomplete or unreviewed final answers remain unscored, even when all files were read.",
+    "Malformed JSON receives format failure; no repaired-object or manually extracted semantic score is invented.",
+    "Per-turn first-visible timestamps are cumulative from whole workflow start, not per-turn latency.",
+    "No generated-code execution,128K capability, editor integration or production promotion."
+  ]
+}

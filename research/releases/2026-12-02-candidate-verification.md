@@ -10,6 +10,12 @@ Target: RTX3080 10 GB, 64 GB system RAM, Windows, with owner applications open. 
 
 ## Candidate disposition
 
+18:20UTC release refresh: [Flint1.1](../../docs/model-research/2026-12-02/flint-release-refresh.md)
+and its official INT4/NVFP4 checkpoints appeared in the current publisher API.
+GGUF Q4_K_M, Q3XL and higher-precision variants are pinned separately. All remain
+untested; the old Flint scores do not transfer. Flint Max remains an unresolved
+name, not proof that the1.1 release is Max.
+
 | Family | Verified change since earlier research | Next action and current limitation | Family record |
 |---|---|---|---|
 | Qwen4 | Hosted Qwen4-Max announcement verified; local weights not found | Retain dated availability row; do not invent a local variant | [Qwen4](../../docs/model-research/2026-12-02/qwen4.md) |
@@ -36,6 +42,14 @@ Param2 Q4 is the next smaller larger-model artifact (~10.544GB) after access and
 converter review; Sarvam30 and InklingMini require their own fresh resource gates.
 This is a feasibility-driven order, not a quality ranking. Sarvam1 base remains an
 optional completion-only control, separate from instructed coding candidates.
+
+18:20UTC priority addition: after the current small Dhir controls, **Flint1.1
+Q4_K_M** is the next long-context Flint candidate because its advertised training
+changes target the owner's tool/instruction problem. Its23.388GB artifact still
+needs a fresh placement/commit admission calculation. **Param2 Q4** remains the
+smaller Indic reasoning candidate after conversion qualification; it must not be
+presented as a native128K alternative. These are different evaluation lanes,
+not a prediction that either model is better. Dhir5B Q4 is the next small control.
 
 ## Common additions to the test matrix
 

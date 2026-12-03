@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "build_id": "dhir-cuda-build-j2",
+  "outcome": "controlled-resource-interruption",
+  "raw_status": "interrupted",
+  "reason": "Build resource floor reached",
+  "source_repo": "https://github.com/zenteiq-research/llama.cpp",
+  "source_commit": "4e70a3aa6f6f3511aff4985b4e45c1f88929651c",
+  "requested_build": {
+    "target": "llama-server",
+    "configuration": "Release",
+    "cuda_toolkit": "13.5.0",
+    "cuda_architectures": "86-real",
+    "parallel_compiler_jobs": 2,
+    "build_command_template": "cmake --build <owned-build-dir> --target llama-server --parallel 2",
+    "exact_command_source": {
+      "path": "local-data/2026-12-02-expansion/build-dhir-cuda-j2.cmd",
+      "sha256": "bd0ddf40595be122233cfeb14e5462d3bdd3f55da62a80a8ebefd3381677c0e8",
+      "description": "Exact locally retained configure/build command; public receipt omits machine command paths."
+    }
+  },
+  "started_utc": "2026-12-02T17:47:09.949427+00:00",
+  "finished_utc": "2026-12-02T17:48:38.207125+00:00",
+  "elapsed_seconds": 88.25769829750061,
+  "sample_count": 18,
+  "preflight": {
+    "time": 1796233629.881355,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 11.662117004394531,
+    "commit_limit_gib": 92.90972518920898,
+    "commit_available_gib": 4.361724853515625,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 5954.0,
+    "gpu_c": 47.66,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "last_sample_before_stop": {
+    "time": 1796233716.48208,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 9.55794906616211,
+    "commit_limit_gib": 92.90972518920898,
+    "commit_available_gib": 1.7967491149902344,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 5327.0,
+    "gpu_c": 47.94,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "minimum_sampled_available_ram_gib": 9.55794906616211,
+  "minimum_sampled_available_commit_gib": 1.7967491149902344,
+  "build_admission_gates": {
+    "available_ram_gib": 7,
+    "available_commit_gib": 4
+  },
+  "build_stop_floors": {
+    "available_ram_gib": 2.5,
+    "available_commit_gib": 2
+  },
+  "guard_behavior": "Guard interrupted the owned build tree and waited for process exit after its resource floor was crossed.",
+  "compiler_failure_established": false,
+  "model_failure_established": false,
+  "model_inference_in_this_build": false,
+  "quality_score": null,
+  "hardware_event_query_in_this_receipt": "not recorded; do not infer an event-free build from this resource receipt",
+  "prior_attempt_reference": "dhir-cuda-build-resume.json",
+  "evidence": [
+    {
+      "path": "local-data/2026-12-02-expansion/dhir-cuda-build-j2.json",
+      "sha256": "183eefbc242adb964f173e380b5449dc5e3aeabdf92b399544cb1a5f31d1f124",
+      "description": "Original build interruption and sampled system counters."
+    },
+    {
+      "path": "local-data/2026-12-02-expansion/guard_cuda_build_j2.py",
+      "sha256": "d410d79fb7a4d4e04196c420777bb75c6cc768ee9b91a0e249172677cfc80875",
+      "description": "Guard source: unchanged4GiB/7GiB admission and2GiB/2.5GiB stop floors."
+    },
+    {
+      "path": "reports/2026-12-02-dhir-cpu-build.json",
+      "sha256": "d1b0938bc92ab1410424257f8d9230491c0e5bd6d0c00108d36424e672d1be96",
+      "description": "Pinned publisher source identity already used by the separately qualified CPU build."
+    }
+  ],
+  "limitations": [
+    "Controlled interruption does not establish a compiler error, unsupported CUDA graph, model-quality failure or hardware crash.",
+    "System available commit includes concurrent desktop activity; this receipt cannot attribute the entire decline to compilation.",
+    "Partial build progress is not an installed, qualified GPU runtime. Future build completion and GPU inference need separate evidence.",
+    "Build elapsed time is not model inference performance or a ranking measurement."
+  ]
+}

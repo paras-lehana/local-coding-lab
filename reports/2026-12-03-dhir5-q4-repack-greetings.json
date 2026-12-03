@@ -1,0 +1,1114 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-03",
+  "reviewed_utc": "2026-12-02T20:53:47.277582+00:00",
+  "status": "reviewed-short-greeting-memory-control",
+  "cohort": "diagnostic",
+  "runs": [
+    {
+      "run_id": "dhir5-q4-cpu4k-hi-a",
+      "profile_name": "dhir-5b-q4-cpu-4096-telemetry",
+      "profile_sha256": "3917734bcdb5f890aa5ea6862a667ced5fc136456d2d77ea52f2f6ff21236a16",
+      "server_args": [
+        "--gpu-layers",
+        "0",
+        "--ctx-size",
+        "4096",
+        "--threads",
+        "4",
+        "--threads-batch",
+        "4",
+        "--cpu-mask",
+        "0x5554",
+        "--cpu-strict",
+        "1",
+        "--cpu-mask-batch",
+        "0x5554",
+        "--batch-size",
+        "128",
+        "--ubatch-size",
+        "128",
+        "--flash-attn",
+        "on",
+        "--cache-type-k",
+        "f16",
+        "--cache-type-v",
+        "f16",
+        "--jinja",
+        "--predict",
+        "2048",
+        "--temp",
+        "0",
+        "--top-p",
+        "1",
+        "--top-k",
+        "0",
+        "--min-p",
+        "0",
+        "--repeat-penalty",
+        "1",
+        "--cache-ram",
+        "0",
+        "--fit",
+        "off",
+        "--timeout",
+        "1200",
+        "--metrics",
+        "--no-context-shift",
+        "--offline",
+        "--no-ui",
+        "--verbosity",
+        "4"
+      ],
+      "runtime_binary_sha256": {
+        "llama-server.exe": "343768f0fd6fdb785e0cfa83f9576502d39deaa4b1a67e469e36938f444ef6ea",
+        "ggml-base.dll": "4af761b17be31e73dc1c1602a4172c4b80740ce3ac0a438a182ec17a5ba25b59",
+        "ggml-cpu.dll": "7fa5ca204ab68518a4d4817715044ebee61a542abeee5fda18a43f2271d4ed4f",
+        "ggml.dll": "bb7b5b75ac458700c0928a1d1b91cdcbe5633f72aadc88ec725c8ae2d8b97d61",
+        "llama-common.dll": "fc4f665f00b8c079c45b8a493745083352d51c3718d5e1c8d10e7d119abf6a8c",
+        "llama-server-impl.dll": "b7f470ddbe537f47bcbfff8626e7b1c4eac2f2eb500ddb4b6e66a886310ebeb6",
+        "llama.dll": "2c1c4dc8980209986ee360157d234497819d49e132b85c68b280f10271387614",
+        "mtmd.dll": "c2e95fbd8bc4de51f296e84fcc62960f1b3247322fe48cfa5ce78bff038788a0"
+      },
+      "controller_source_sha256": {
+        "scripts\\run_indic_candidate.py": "c620d2bce0ee01f8edaea6c466bba5ab66f37254ab071bd92bb819cc17c97398",
+        "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+        "experiments\\flint\\collect_coding.py": "b4c459a9f50b11e0ada9bd59397efdae1a8cfb2ec6d4403a5bff6eb934099247",
+        "scripts\\collect_indic_v1.py": "2e66d035ef2003251c95442b35c1ea33b870a808b1c2d6bace620b94085e2704",
+        "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1"
+      },
+      "qualification": {
+        "status": "short-greeting-qualified",
+        "qualified": true,
+        "normal_stop": true,
+        "new_monitored_hardware_event": false,
+        "quality_score": null
+      },
+      "model": {
+        "name": "Dhir-5B-A1.7B Q4_K_M",
+        "repo": "zenteiq-ai/Dhir-5B-A1.7B-GGUF",
+        "revision": "b5381fa9c861244b0295dbbfe6b444a430626ede",
+        "filename": "Dhir-5B-A1.7B-Q4_K_M.gguf",
+        "bytes": 3361673024,
+        "sha256": "6e137eb3d1713419c73c9a4cad1ea6e851f6f9aa9c361c4715492c62cda5e1c9"
+      },
+      "gates": {
+        "load_min_ram_free_gib": 7.5,
+        "load_min_commit_available_gib": 3.5,
+        "load_min_vram_free_mib": 500,
+        "stop_min_ram_free_gib": 2.5,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "load_seconds": 11.46899999998277,
+      "greetings": [
+        {
+          "variant": "hi-cold",
+          "status": "complete",
+          "request_sha256": "e116bab867d8375240fb763eb9f062c33f284b182a3b36842790997227ea9c5b",
+          "response_sha256": "aa13a6bb9b4d04d39be2c0e810824cae2ce87bef65134a6b1265f0f434d6972f",
+          "request": {
+            "model": "dhir-lab",
+            "stream": true,
+            "stream_options": {
+              "include_usage": true
+            },
+            "max_tokens": 64,
+            "temperature": 0,
+            "top_p": 1.0,
+            "top_k": 0,
+            "min_p": 0,
+            "seed": 73,
+            "cache_prompt": false,
+            "messages": [
+              {
+                "role": "user",
+                "content": "hi"
+              }
+            ]
+          },
+          "deadline_seconds": 600,
+          "benchmark": {
+            "wall_seconds": 0.7660000000032596,
+            "finish_reason": "stop",
+            "first_event_seconds": 0.1879999999946449,
+            "first_content_seconds": 0.1879999999946449,
+            "error": null
+          },
+          "usage": {
+            "completion_tokens": 8,
+            "prompt_tokens": 6,
+            "total_tokens": 14,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 6,
+            "prompt_ms": 143.845,
+            "prompt_per_token_ms": 23.974166666666665,
+            "prompt_per_second": 41.71156453126629,
+            "predicted_n": 8,
+            "predicted_ms": 564.976,
+            "predicted_per_token_ms": 80.71085714285714,
+            "predicted_per_second": 12.389906827900655
+          },
+          "visible_answer_reviewed": true,
+          "reasoning_empty": true,
+          "tool_calls": 0,
+          "quality_score": null,
+          "quality_note": "Greeting only; no coding/source/tool correctness grade."
+        },
+        {
+          "variant": "hi-repeat",
+          "status": "complete",
+          "request_sha256": "7f5043abed9883a3ce0dcc1252de94086b3aa3db6ff5b1291f966ccab0f28e48",
+          "response_sha256": "7514c5952527a226b6412b0b92d9f2dd441418808b84e11ec147299cd6ae3791",
+          "request": {
+            "model": "dhir-lab",
+            "stream": true,
+            "stream_options": {
+              "include_usage": true
+            },
+            "max_tokens": 64,
+            "temperature": 0,
+            "top_p": 1.0,
+            "top_k": 0,
+            "min_p": 0,
+            "seed": 73,
+            "cache_prompt": true,
+            "messages": [
+              {
+                "role": "user",
+                "content": "hi"
+              }
+            ]
+          },
+          "deadline_seconds": 600,
+          "benchmark": {
+            "wall_seconds": 0.9219999999913853,
+            "finish_reason": "stop",
+            "first_event_seconds": 0.34399999998277053,
+            "first_content_seconds": 0.34399999998277053,
+            "error": null
+          },
+          "usage": {
+            "completion_tokens": 8,
+            "prompt_tokens": 6,
+            "total_tokens": 14,
+            "prompt_tokens_details": {
+              "cached_tokens": 5
+            }
+          },
+          "server_timings": {
+            "cache_n": 5,
+            "prompt_n": 1,
+            "prompt_ms": 276.736,
+            "prompt_per_token_ms": 276.736,
+            "prompt_per_second": 3.6135522664199815,
+            "predicted_n": 8,
+            "predicted_ms": 577.928,
+            "predicted_per_token_ms": 82.56114285714285,
+            "predicted_per_second": 12.112235434171732
+          },
+          "visible_answer_reviewed": true,
+          "reasoning_empty": true,
+          "tool_calls": 0,
+          "quality_score": null,
+          "quality_note": "Greeting only; no coding/source/tool correctness grade."
+        }
+      ],
+      "engine_allocations": {
+        "literal_buffer_rows": [
+          {
+            "line": 140,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 496.04
+          },
+          {
+            "line": 141,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 142,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 53.53
+          },
+          {
+            "line": 143,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 144,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 53.53
+          },
+          {
+            "line": 145,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 146,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 16.61
+          },
+          {
+            "line": 147,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 148,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 16.61
+          },
+          {
+            "line": 149,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 150,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 53.53
+          },
+          {
+            "line": 151,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 152,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 16.61
+          },
+          {
+            "line": 153,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 154,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 16.61
+          },
+          {
+            "line": 155,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 156,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 53.53
+          },
+          {
+            "line": 157,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 158,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 16.61
+          },
+          {
+            "line": 159,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 160,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 16.61
+          },
+          {
+            "line": 161,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 162,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 53.53
+          },
+          {
+            "line": 163,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 164,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 16.61
+          },
+          {
+            "line": 165,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 166,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 16.61
+          },
+          {
+            "line": 167,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 168,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 53.53
+          },
+          {
+            "line": 169,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 170,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 16.61
+          },
+          {
+            "line": 171,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 172,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 16.61
+          },
+          {
+            "line": 173,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 174,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 53.53
+          },
+          {
+            "line": 175,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 176,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 16.61
+          },
+          {
+            "line": 177,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 178,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 16.61
+          },
+          {
+            "line": 179,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 180,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 53.53
+          },
+          {
+            "line": 181,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 182,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 16.61
+          },
+          {
+            "line": 183,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 184,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 16.61
+          },
+          {
+            "line": 185,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 186,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 53.53
+          },
+          {
+            "line": 187,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 188,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 53.53
+          },
+          {
+            "line": 189,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 190,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 53.53
+          },
+          {
+            "line": 191,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 192,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 53.53
+          },
+          {
+            "line": 193,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 194,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 53.53
+          },
+          {
+            "line": 195,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 0.13
+          },
+          {
+            "line": 196,
+            "device": "CPU_REPACK",
+            "kind": "model",
+            "reported_mib": 1771.88
+          },
+          {
+            "line": 214,
+            "device": "CPU",
+            "kind": "output",
+            "reported_mib": 0.5
+          },
+          {
+            "line": 215,
+            "device": "CPU",
+            "kind": "KV",
+            "reported_mib": 280.0
+          },
+          {
+            "line": 224,
+            "device": "CPU",
+            "kind": "compute",
+            "reported_mib": 11.75
+          }
+        ],
+        "summed": false,
+        "note": "Literal rounded engine buffer rows. Repeated mapped spans are not summed into unique physical memory or private commit."
+      },
+      "memory": {
+        "samples": 9,
+        "sampled_span_seconds": 8.649578094482422,
+        "counters": {
+          "ram_total_gib": {
+            "sample_count": 9,
+            "first": 63.909725189208984,
+            "last": 63.909725189208984,
+            "minimum": 63.909725189208984,
+            "maximum": 63.909725189208984
+          },
+          "ram_free_gib": {
+            "sample_count": 9,
+            "first": 10.275520324707031,
+            "last": 6.400920867919922,
+            "minimum": 5.544853210449219,
+            "maximum": 10.275520324707031
+          },
+          "commit_limit_gib": {
+            "sample_count": 9,
+            "first": 92.90972518920898,
+            "last": 92.90972518920898,
+            "minimum": 92.90972518920898,
+            "maximum": 92.90972518920898
+          },
+          "commit_available_gib": {
+            "sample_count": 9,
+            "first": 5.6006622314453125,
+            "last": 3.466766357421875,
+            "minimum": 3.3792037963867188,
+            "maximum": 5.6006622314453125
+          },
+          "vram_total_mib": {
+            "sample_count": 9,
+            "first": 10240.0,
+            "last": 10240.0,
+            "minimum": 10240.0,
+            "maximum": 10240.0
+          },
+          "vram_free_mib": {
+            "sample_count": 9,
+            "first": 5448.0,
+            "last": 5448.0,
+            "minimum": 5448.0,
+            "maximum": 5453.0
+          },
+          "gpu_c": {
+            "sample_count": 9,
+            "first": 33.62,
+            "last": 33.62,
+            "minimum": 33.56,
+            "maximum": 33.66
+          },
+          "process_working_set_gib": {
+            "sample_count": 9,
+            "first": 0.028774261474609375,
+            "last": 4.752956390380859,
+            "minimum": 0.028774261474609375,
+            "maximum": 4.752956390380859
+          },
+          "process_private_gib": {
+            "sample_count": 9,
+            "first": 0.022548675537109375,
+            "last": 2.1335983276367188,
+            "minimum": 0.022548675537109375,
+            "maximum": 2.1335983276367188
+          },
+          "process_peak_working_set_gib": {
+            "sample_count": 9,
+            "first": 0.028774261474609375,
+            "last": 4.752956390380859,
+            "minimum": 0.028774261474609375,
+            "maximum": 4.752956390380859
+          },
+          "process_page_fault_count": {
+            "sample_count": 9,
+            "first": 9244,
+            "last": 1254598,
+            "minimum": 9244,
+            "maximum": 1254598
+          }
+        },
+        "scope": "Owned process counters and whole-desktop/device counters sampled during load/greetings; sampling can miss peaks.",
+        "limitations": [
+          "Device VRAM and system commit changes include other applications; not a per-model physical allocation.",
+          "Private bytes are committed virtual memory; working set is resident memory, including mapped/shared pages.",
+          "Page-fault counts include soft faults; not disk reads. Short greetings do not measure context growth."
+        ]
+      },
+      "preflight": {
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 10.321552276611328,
+        "commit_limit_gib": 92.90972518920898,
+        "commit_available_gib": 5.691196441650391,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 5448.0,
+        "gpu_c": 33.62
+      },
+      "postflight": {
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 11.19677734375,
+        "commit_limit_gib": 92.90972518920898,
+        "commit_available_gib": 5.667854309082031,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 5448.0,
+        "gpu_c": 33.59
+      },
+      "evidence_sha256": {
+        "dhir5-q4-cpu4k-hi-a/owned-indic.json": "a6ef3e92c8a62d173076718c76b634b642b267420ff659f906080441c9abe15e",
+        "dhir5-q4-cpu4k-hi-a/props.json": "a6e04adb95e0c2c7521ee958988108fca1aa349f55b52032909e7b7f786cf71d",
+        "dhir5-q4-cpu4k-hi-a/default-template-probe.json": "a1485ce2362323d9b3c96a10aacf8bd2045a0841124c7306be41623c680be8f4",
+        "dhir5-q4-cpu4k-hi-a/hi-cold-request.json": "e116bab867d8375240fb763eb9f062c33f284b182a3b36842790997227ea9c5b",
+        "dhir5-q4-cpu4k-hi-a/hi-cold-response.json": "aa13a6bb9b4d04d39be2c0e810824cae2ce87bef65134a6b1265f0f434d6972f",
+        "dhir5-q4-cpu4k-hi-a/hi-cold-classification.json": "7584d327cfb5cd126f35ae67ecd1c00c3b51b3a0aae84406f799de71075b50d2",
+        "dhir5-q4-cpu4k-hi-a/hi-cold-memory.json": "b27e8161fb9ba4bb8ced901ae95a31737fc0329cb07c7f9a46ccd252bce0ef68",
+        "dhir5-q4-cpu4k-hi-a/hi-repeat-request.json": "7f5043abed9883a3ce0dcc1252de94086b3aa3db6ff5b1291f966ccab0f28e48",
+        "dhir5-q4-cpu4k-hi-a/hi-repeat-response.json": "7514c5952527a226b6412b0b92d9f2dd441418808b84e11ec147299cd6ae3791",
+        "dhir5-q4-cpu4k-hi-a/hi-repeat-classification.json": "7584d327cfb5cd126f35ae67ecd1c00c3b51b3a0aae84406f799de71075b50d2",
+        "dhir5-q4-cpu4k-hi-a/hi-repeat-memory.json": "7585e6659462d1b3781c7abf7d57fe1495adac368746e1548be1a02c1f4154cd",
+        "dhir5-q4-cpu4k-hi-a/server/runs/server-20261203-020051/launch.json": "27a829b09a0b73ab2442ddb3d952da12fc5b3aed7c336ec80258eef89c44e64c",
+        "dhir5-q4-cpu4k-hi-a/server/runs/server-20261203-020051/process.json": "16d860d07a2bcb46090bf0520c0f9dc1b23f333a95bbf207b547c25205dc936b",
+        "dhir5-q4-cpu4k-hi-a/server/runs/server-20261203-020051/memory.jsonl": "9c2f5be085c378d9eae58fb35ae5d06393b03d3634f6dce036a4294f3d090553",
+        "dhir5-q4-cpu4k-hi-a/server/runs/server-20261203-020051/server.log": "3c4f987bcbb09052acb9f0a61130fec7a3cf065afbb79d35ca6040ed49201903",
+        "dhir5-q4-cpu4k-hi-a/server/runs/server-20261203-020051/stop.json": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4"
+      }
+    },
+    {
+      "run_id": "dhir5-q4-cpu4k-no-repack-hi-a",
+      "profile_name": "dhir-5b-q4-cpu-4096-no-repack",
+      "profile_sha256": "34bbd27cb29b1eae4786cfe35b1b40fbd8361c90621135f68f858cd2f89d61ad",
+      "server_args": [
+        "--gpu-layers",
+        "0",
+        "--ctx-size",
+        "4096",
+        "--threads",
+        "4",
+        "--threads-batch",
+        "4",
+        "--cpu-mask",
+        "0x5554",
+        "--cpu-strict",
+        "1",
+        "--cpu-mask-batch",
+        "0x5554",
+        "--batch-size",
+        "128",
+        "--ubatch-size",
+        "128",
+        "--flash-attn",
+        "on",
+        "--cache-type-k",
+        "f16",
+        "--cache-type-v",
+        "f16",
+        "--jinja",
+        "--predict",
+        "2048",
+        "--temp",
+        "0",
+        "--top-p",
+        "1",
+        "--top-k",
+        "0",
+        "--min-p",
+        "0",
+        "--repeat-penalty",
+        "1",
+        "--cache-ram",
+        "0",
+        "--fit",
+        "off",
+        "--timeout",
+        "1200",
+        "--metrics",
+        "--no-context-shift",
+        "--offline",
+        "--no-ui",
+        "--verbosity",
+        "4",
+        "--no-repack"
+      ],
+      "runtime_binary_sha256": {
+        "llama-server.exe": "343768f0fd6fdb785e0cfa83f9576502d39deaa4b1a67e469e36938f444ef6ea",
+        "ggml-base.dll": "4af761b17be31e73dc1c1602a4172c4b80740ce3ac0a438a182ec17a5ba25b59",
+        "ggml-cpu.dll": "7fa5ca204ab68518a4d4817715044ebee61a542abeee5fda18a43f2271d4ed4f",
+        "ggml.dll": "bb7b5b75ac458700c0928a1d1b91cdcbe5633f72aadc88ec725c8ae2d8b97d61",
+        "llama-common.dll": "fc4f665f00b8c079c45b8a493745083352d51c3718d5e1c8d10e7d119abf6a8c",
+        "llama-server-impl.dll": "b7f470ddbe537f47bcbfff8626e7b1c4eac2f2eb500ddb4b6e66a886310ebeb6",
+        "llama.dll": "2c1c4dc8980209986ee360157d234497819d49e132b85c68b280f10271387614",
+        "mtmd.dll": "c2e95fbd8bc4de51f296e84fcc62960f1b3247322fe48cfa5ce78bff038788a0"
+      },
+      "controller_source_sha256": {
+        "scripts\\run_indic_candidate.py": "c620d2bce0ee01f8edaea6c466bba5ab66f37254ab071bd92bb819cc17c97398",
+        "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+        "experiments\\flint\\collect_coding.py": "b4c459a9f50b11e0ada9bd59397efdae1a8cfb2ec6d4403a5bff6eb934099247",
+        "scripts\\collect_indic_v1.py": "2e66d035ef2003251c95442b35c1ea33b870a808b1c2d6bace620b94085e2704",
+        "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1"
+      },
+      "qualification": {
+        "status": "short-greeting-qualified",
+        "qualified": true,
+        "normal_stop": true,
+        "new_monitored_hardware_event": false,
+        "quality_score": null
+      },
+      "model": {
+        "name": "Dhir-5B-A1.7B Q4_K_M",
+        "repo": "zenteiq-ai/Dhir-5B-A1.7B-GGUF",
+        "revision": "b5381fa9c861244b0295dbbfe6b444a430626ede",
+        "filename": "Dhir-5B-A1.7B-Q4_K_M.gguf",
+        "bytes": 3361673024,
+        "sha256": "6e137eb3d1713419c73c9a4cad1ea6e851f6f9aa9c361c4715492c62cda5e1c9"
+      },
+      "gates": {
+        "load_min_ram_free_gib": 7.5,
+        "load_min_commit_available_gib": 3.5,
+        "load_min_vram_free_mib": 500,
+        "stop_min_ram_free_gib": 2.5,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "load_seconds": 8.046999999991385,
+      "greetings": [
+        {
+          "variant": "hi-cold",
+          "status": "complete",
+          "request_sha256": "3ae9297b5a6514d4f205ddf5becb55ef6692586d3424104f9de1acf1acb75ec6",
+          "response_sha256": "fd3a736eb521d73aea6e98d7c0a5694d9c58188cb73a38cb4e1f6dbabd16d6ee",
+          "request": {
+            "model": "dhir-lab",
+            "stream": true,
+            "stream_options": {
+              "include_usage": true
+            },
+            "max_tokens": 64,
+            "temperature": 0,
+            "top_p": 1.0,
+            "top_k": 0,
+            "min_p": 0,
+            "seed": 73,
+            "cache_prompt": false,
+            "messages": [
+              {
+                "role": "user",
+                "content": "hi"
+              }
+            ]
+          },
+          "deadline_seconds": 600,
+          "benchmark": {
+            "wall_seconds": 0.875,
+            "finish_reason": "stop",
+            "first_event_seconds": 0.21900000001187436,
+            "first_content_seconds": 0.21900000001187436,
+            "error": null
+          },
+          "usage": {
+            "completion_tokens": 8,
+            "prompt_tokens": 6,
+            "total_tokens": 14,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 6,
+            "prompt_ms": 170.637,
+            "prompt_per_token_ms": 28.4395,
+            "prompt_per_second": 35.1623622074931,
+            "predicted_n": 8,
+            "predicted_ms": 656.855,
+            "predicted_per_token_ms": 93.83642857142857,
+            "predicted_per_second": 10.656842073212504
+          },
+          "visible_answer_reviewed": true,
+          "reasoning_empty": true,
+          "tool_calls": 0,
+          "quality_score": null,
+          "quality_note": "Greeting only; no coding/source/tool correctness grade."
+        },
+        {
+          "variant": "hi-repeat",
+          "status": "complete",
+          "request_sha256": "551da44a65d96919e3b9920d45d6028d92876310cc5cea66d252c9867f3079e6",
+          "response_sha256": "15b3ab522d80b08e595452471684f3ef474c7a544d38b425f5dc81d83e8d9365",
+          "request": {
+            "model": "dhir-lab",
+            "stream": true,
+            "stream_options": {
+              "include_usage": true
+            },
+            "max_tokens": 64,
+            "temperature": 0,
+            "top_p": 1.0,
+            "top_k": 0,
+            "min_p": 0,
+            "seed": 73,
+            "cache_prompt": true,
+            "messages": [
+              {
+                "role": "user",
+                "content": "hi"
+              }
+            ]
+          },
+          "deadline_seconds": 600,
+          "benchmark": {
+            "wall_seconds": 0.5779999999795109,
+            "finish_reason": "stop",
+            "first_event_seconds": 0.10899999999674037,
+            "first_content_seconds": 0.125,
+            "error": null
+          },
+          "usage": {
+            "completion_tokens": 8,
+            "prompt_tokens": 6,
+            "total_tokens": 14,
+            "prompt_tokens_details": {
+              "cached_tokens": 5
+            }
+          },
+          "server_timings": {
+            "cache_n": 5,
+            "prompt_n": 1,
+            "prompt_ms": 67.27,
+            "prompt_per_token_ms": 67.27,
+            "prompt_per_second": 14.865467518953473,
+            "predicted_n": 8,
+            "predicted_ms": 464.468,
+            "predicted_per_token_ms": 66.35257142857144,
+            "predicted_per_second": 15.071005968118364
+          },
+          "visible_answer_reviewed": true,
+          "reasoning_empty": true,
+          "tool_calls": 0,
+          "quality_score": null,
+          "quality_note": "Greeting only; no coding/source/tool correctness grade."
+        }
+      ],
+      "engine_allocations": {
+        "literal_buffer_rows": [
+          {
+            "line": 140,
+            "device": "CPU_Mapped",
+            "kind": "model",
+            "reported_mib": 3199.88
+          },
+          {
+            "line": 158,
+            "device": "CPU",
+            "kind": "output",
+            "reported_mib": 0.5
+          },
+          {
+            "line": 159,
+            "device": "CPU",
+            "kind": "KV",
+            "reported_mib": 280.0
+          },
+          {
+            "line": 168,
+            "device": "CPU",
+            "kind": "compute",
+            "reported_mib": 11.75
+          }
+        ],
+        "summed": false,
+        "note": "Literal rounded engine buffer rows. Repeated mapped spans are not summed into unique physical memory or private commit."
+      },
+      "memory": {
+        "samples": 6,
+        "sampled_span_seconds": 5.399353265762329,
+        "counters": {
+          "ram_total_gib": {
+            "sample_count": 6,
+            "first": 63.909725189208984,
+            "last": 63.909725189208984,
+            "minimum": 63.909725189208984,
+            "maximum": 63.909725189208984
+          },
+          "ram_free_gib": {
+            "sample_count": 6,
+            "first": 11.258647918701172,
+            "last": 9.12557601928711,
+            "minimum": 9.12557601928711,
+            "maximum": 11.258647918701172
+          },
+          "commit_limit_gib": {
+            "sample_count": 6,
+            "first": 92.90972518920898,
+            "last": 92.90972518920898,
+            "minimum": 92.90972518920898,
+            "maximum": 92.90972518920898
+          },
+          "commit_available_gib": {
+            "sample_count": 6,
+            "first": 5.706779479980469,
+            "last": 5.249000549316406,
+            "minimum": 5.203678131103516,
+            "maximum": 5.706779479980469
+          },
+          "vram_total_mib": {
+            "sample_count": 6,
+            "first": 10240.0,
+            "last": 10240.0,
+            "minimum": 10240.0,
+            "maximum": 10240.0
+          },
+          "vram_free_mib": {
+            "sample_count": 6,
+            "first": 5459.0,
+            "last": 5459.0,
+            "minimum": 5458.0,
+            "maximum": 5464.0
+          },
+          "gpu_c": {
+            "sample_count": 6,
+            "first": 33.47,
+            "last": 33.47,
+            "minimum": 33.44,
+            "maximum": 33.5
+          },
+          "process_working_set_gib": {
+            "sample_count": 6,
+            "first": 0.017810821533203125,
+            "last": 2.0857620239257812,
+            "minimum": 0.017810821533203125,
+            "maximum": 2.0857620239257812
+          },
+          "process_private_gib": {
+            "sample_count": 6,
+            "first": 0.01148223876953125,
+            "last": 0.3994941711425781,
+            "minimum": 0.01148223876953125,
+            "maximum": 0.3994941711425781
+          },
+          "process_peak_working_set_gib": {
+            "sample_count": 6,
+            "first": 0.0225372314453125,
+            "last": 2.0857620239257812,
+            "minimum": 0.0225372314453125,
+            "maximum": 2.0857620239257812
+          },
+          "process_page_fault_count": {
+            "sample_count": 6,
+            "first": 6169,
+            "last": 554620,
+            "minimum": 6169,
+            "maximum": 554620
+          }
+        },
+        "scope": "Owned process counters and whole-desktop/device counters sampled during load/greetings; sampling can miss peaks.",
+        "limitations": [
+          "Device VRAM and system commit changes include other applications; not a per-model physical allocation.",
+          "Private bytes are committed virtual memory; working set is resident memory, including mapped/shared pages.",
+          "Page-fault counts include soft faults; not disk reads. Short greetings do not measure context growth."
+        ]
+      },
+      "preflight": {
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 11.278045654296875,
+        "commit_limit_gib": 92.90972518920898,
+        "commit_available_gib": 5.734416961669922,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 5459.0,
+        "gpu_c": 33.47
+      },
+      "postflight": {
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 11.258033752441406,
+        "commit_limit_gib": 92.90972518920898,
+        "commit_available_gib": 5.703357696533203,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 5459.0,
+        "gpu_c": 33.44
+      },
+      "evidence_sha256": {
+        "dhir5-q4-cpu4k-no-repack-hi-a/owned-indic.json": "55913afbd2e2ae0523a2195c5606b7dd9b012c40beaebb0b203c69453fffe270",
+        "dhir5-q4-cpu4k-no-repack-hi-a/props.json": "337af63082661f50f4719766f4e89007fe14eb464ee75139e72e629d5e0665e2",
+        "dhir5-q4-cpu4k-no-repack-hi-a/default-template-probe.json": "a1485ce2362323d9b3c96a10aacf8bd2045a0841124c7306be41623c680be8f4",
+        "dhir5-q4-cpu4k-no-repack-hi-a/hi-cold-request.json": "3ae9297b5a6514d4f205ddf5becb55ef6692586d3424104f9de1acf1acb75ec6",
+        "dhir5-q4-cpu4k-no-repack-hi-a/hi-cold-response.json": "fd3a736eb521d73aea6e98d7c0a5694d9c58188cb73a38cb4e1f6dbabd16d6ee",
+        "dhir5-q4-cpu4k-no-repack-hi-a/hi-cold-classification.json": "7584d327cfb5cd126f35ae67ecd1c00c3b51b3a0aae84406f799de71075b50d2",
+        "dhir5-q4-cpu4k-no-repack-hi-a/hi-cold-memory.json": "ca20e8fe50c6e5b6934e0fe46cc268af86e3c95979a86e01ce7d9c7c69e8021f",
+        "dhir5-q4-cpu4k-no-repack-hi-a/hi-repeat-request.json": "551da44a65d96919e3b9920d45d6028d92876310cc5cea66d252c9867f3079e6",
+        "dhir5-q4-cpu4k-no-repack-hi-a/hi-repeat-response.json": "15b3ab522d80b08e595452471684f3ef474c7a544d38b425f5dc81d83e8d9365",
+        "dhir5-q4-cpu4k-no-repack-hi-a/hi-repeat-classification.json": "7584d327cfb5cd126f35ae67ecd1c00c3b51b3a0aae84406f799de71075b50d2",
+        "dhir5-q4-cpu4k-no-repack-hi-a/hi-repeat-memory.json": "9312d430451daa3aaadcee2c34029730dff59585f9cb818dddb043f3660b3190",
+        "dhir5-q4-cpu4k-no-repack-hi-a/server/runs/server-20261203-021516/launch.json": "2b56431e566660e302c76cd0ebae00a127bd3d02bd54deb33f231bbdc9100ebc",
+        "dhir5-q4-cpu4k-no-repack-hi-a/server/runs/server-20261203-021516/process.json": "82ad379b5f8cda51e248194499cabc757984fc218888552115977c4443188881",
+        "dhir5-q4-cpu4k-no-repack-hi-a/server/runs/server-20261203-021516/memory.jsonl": "3df46400474371812adc9aa0eb9389c5d9d2f7e4433d2d6e0cb5c01dee06c16f",
+        "dhir5-q4-cpu4k-no-repack-hi-a/server/runs/server-20261203-021516/server.log": "aed8928487b84d742781315190ff87cedd6b8ceb255a5b483af9595d7cae2be0",
+        "dhir5-q4-cpu4k-no-repack-hi-a/server/runs/server-20261203-021516/stop.json": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4"
+      }
+    }
+  ],
+  "comparison": {
+    "declared_inference_change": "Append --no-repack only; same artifact/runtime/4Kf16/threads/batches/requests/gates",
+    "controller_source_hashes_equal": true,
+    "visible_answer_equal": true,
+    "visible_answer": "Hi! How can I help you today?",
+    "response_tokens_each": 8,
+    "cpu_kv_allocated_mib_each": 280,
+    "sampled_private_peak_reduction_gib": 1.7341041564941406,
+    "sampled_working_set_peak_reduction_gib": 2.667194366455078,
+    "removed_logged_repack_buffer_mib": 1771.88,
+    "quality_score": null,
+    "general_speedup": null,
+    "interpretation": "Large sampled private-memory reduction accompanies disappearance of CPU_REPACK, while f16KV capacity stays280MiB. Cold and repeated latency move in different directions; one short pair does not establish a general speedup or coding equivalence."
+  },
+  "provenance": {
+    "exporter_sha256": "b3dda6c0b50dd8310a731ad76f5a0e3db3189796a4a16dc06b3aa5cf71e006fd",
+    "greeting_helper_sha256": "5cbd49212c115ad1bc917c5531d409f31616506cba1e51cff6202a65850cfcc8",
+    "runtime_reference_sha256": "a3180f58ee4d0d85c31034cbd7f5754248d75ae491fd1bd13ffabe1b03963c0d"
+  },
+  "limitations": [
+    "Nine versus six periodic samples; peaks can be missed. Measurements are separate loads with owner applications open.",
+    "Mapped spans are not summed; RSS, private commit and physical RAM are different quantities.",
+    "Repeated hi observes five cached tokens; this does not test history persistence or instruction retrieval.",
+    "An8-token identical greeting does not establish numerical or coding parity. Larger-context allocations and behavior remain separate tests.",
+    "No GPU, long-context, editor availability, stability certification or model promotion follows."
+  ]
+}

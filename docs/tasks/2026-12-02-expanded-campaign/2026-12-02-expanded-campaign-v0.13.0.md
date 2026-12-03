@@ -2,8 +2,37 @@
 
 Status: matched Dhir Q4/Q8 CPU Indic and actual-file-tool diagnostics are reported.
 Q4 completed with incorrect source use; Q8 exhausted4K context without a complete
-answer. The earlier commit admission rejection remains separate. GPU and controlled
-context qualification remain pending. This is the live continuation of the
+answer. The earlier commit admission rejection remains separate. The corrected
+4K context collector has completed and its reviewed export is frozen. The separate
+16K/q8-KV ladder completes1K/4K/8K variants, then times out during12K cold prefill
+at600s with normal stop and no new monitored event. Three later12K variants are
+unrun. The matched common coding screen now completes4/4answers for each quant,
+but both pass0/4whole tasks in isolated checks. The pinned single-worker CUDA build and corrected hybrid-runtime
+installer now pass version/device smokes. Q4 CPU/GPU4K greetings complete with
+normal owned stops, cold0.953/0.109s; actual29/29GPU layers,1220.44MiB GPU model
+and448MiB GPU KV. GPU Q4 now completes Indic8/8 (2/6strict) and common coding4/4answers
+(0/4whole tasks). GPU Q8 replies quickly but crosses the1GiB available-commit
+stop floor and is unqualified; larger GPU contexts remain pending revised gates.
+Dhir5B Q4 is downloaded, header/template reviewed and CPU4Khi qualified. Its
+Indic contracts pass2/6, separate code fix8/9; the actual-file workflow reads1/6
+required sources and gets1/9facts correct. Three frozen coding grades fail;
+the screened pool remains unscored and separately fails compilation. Small
+supplied-context cold/repeat/edit each pass7/7facts and6/6citations, with honest
+omission handling. The single-factor no-repack greeting control reduces sampled
+private memory2.134 to0.399GiB. Matched16K no-repack controls are now reviewed:
+f16 completes all12variants through8,199input; q8 completes1K/4K, then8Kcold
+hits600s with three later variants unrun. Allocated CPUKV is1120/595MiB.
+Qwen9B Q4 is now verified on physical E: and passes short greetings in
+3.953/4.250s. Its first actual-file workflow completes in346.110s, reads all
+six required sources, returns9/9typed facts and7/8grounded citations. The
+cache-deletion rule has the correct value but cites the wrong source. Indic
+completes8/8: frozen4/6strict contracts (one ambiguous punctuation miss),JSON7/8,
+codefix9/9isolated and translation6/6AI. Common coding is rejected before load
+at6.634GiB RAM/2.343GiB commit. This4K diagnostic is not long-context or editor
+qualification; retry only in a fresh directory after admission passes.
+Both the status-write build interruption and pre-engine isolated-import
+harness failure are preserved separately. No model promotion follows.
+This is the live continuation of the
 [Nov 10 plan](../2026-11-10-plan/2026-11-10-plan-v0.12.1.md), not a replacement for
 its measurements. Update this document at each completed checkpoint.
 
@@ -40,12 +69,12 @@ does not create an equivalent amount of available RAM or system commit.
 | D01 | Recover logs, process state, source instructions and disk | Done | Nov10 collection ended normally; later grading absent; prior dirty work preserved |
 | D02 | Verify new releases, variants, licenses, quants and architecture support | First pass done; availability gates remain | Six linked family records and pinned artifacts in the [release review](../../../research/releases/2026-12-02-candidate-verification.md); Qwen4/Chariot local weights are not invented |
 | D03 | Review five new article inputs including HotRod | Research done; proposed trials pending | [Article review](../../../research/reviews/2026-12-02-articles.md) and articles.md distinguish claims, corrections and local evidence |
-| D04 | Code evolving metrics and model/configuration coverage ledger | Implemented; final checks pending | JSON ledger and Markdown/CSV exports; controller checks passed before collection; newest renderer checks deferred during inference |
+| D04 | Code evolving metrics and model/configuration coverage ledger | Implemented and validated | JSON ledger and Markdown/CSV exports;155 offline tests passed at the published7722439 checkpoint. Subsequent evidence updates receive their own validation |
 | D05 | Grade existing Flint delivered answers; preserve incomplete router/CSV | Delivered-answer review done; coverage incomplete | Native72K TS6/6, SQL6/6, history8/8;10 passing completed coding implementations,11 completed/12 attempted; router/CSV incomplete, no full composite |
-| D06 | Reconcile all historical runs into coverage table | Done for current snapshot | All80 historical IDs mapped once;154 configuration rows,75 groups,72 metrics,74 attempt snapshots and31 dimensions. Dhir harness, admission, Indic and file-tool rows remain separate; missing metrics are not zero |
+| D06 | Reconcile all historical runs into coverage table | Done for current Qwen9 snapshot | All80 historical IDs mapped once;271 configuration rows,92 groups,105 metrics,159 sealed attempt snapshots and32 dimensions. Five full179-column pages preserve all prior155seals and historical CSV. Qwen greeting, file, Indic and coding-admission rows are separate; missing metrics are not zero |
 | D07 | Retire completed or explicitly deferred weight artifacts | Done for three recorded files | Receipt:47,605,385,760bytes retired; reports/runtime/pins remain; unfinished tests require re-download |
-| D08 | New small-model qualification and common benchmark | Dhir2B Q4 Indic and file-tool review done; common coding pending | Indic2/6 strict,code5/9,translation6/6 AI-only. File probe:5/6 required sources delivered,3/9 manually visible facts,0/8 field mappings; strict JSON/schema fail. No human/all-eight score or composite. See [measured record](../../model-research/2026-12-02/dhir-measured.md) |
-| D09 | Higher quant and runtime/settings comparisons while candidate is installed | Q4/Q8 Indic and file-tool pair reported; GPU/context qualification pending | Q8 Indic contracts3/6 vs Q4 2/6, code5/9 each, strict JSON4/8 vs5/8. Q8 file tools delivered6/6 sources but exhausted4096 context after219.078s; final correctness/JSON unscored. No uniform precision win |
+| D08 | New small-model qualification and common benchmark | Dhir2B Q4/Q8 common four-case screen collected and graded | Both complete4/4 but pass0/4whole tasks. Q4/Q8 interval checks11/105 vs39/105; TTL4/34 each; pool9/11 vs6/11; merge3/8 vs2/8. Format/actual checks remain separate; no fullcoding/12 or composite. See [standalone comparison](../2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md) |
+| D09 | Higher quant and runtime/settings comparisons while candidate is installed | Dhir2B Q4/Q8 CPU and GPU controls reported; Dhir5B matched16K f16/q8 reported with partial q8 coverage; Qwen9B first arm underway | Dhir2B higher precision is not a uniform win; GPU Q8 is resource-stopped. Dhir5B CPU KV falls1120→595MiB with q8, but4Kcold grows76.781→189.922s and8Kcold reaches600s unfinished. Qwen9B thinking, larger-context and higher-weight-quant controls remain separate pending rows |
 | D10 | Flash raw Strata / HotRod exact-path / approximation controls | Pending source/runtime audit | Separate numerical and quality effects; pinned native engine |
 | D11 | Large-model/dense/Indian-model rotation and Nov10 pending coverage | Pending prior gates | Every candidate tested or specific reproducible rejection |
 | D12 | Finalists: seeds, held-out coding, context occupancy and lifecycle | Pending useful candidate | Three seeds, source-aware tasks, memory data, actual integration gate |
@@ -140,39 +169,110 @@ coding intelligence. The completed Flint review and three-file retirement preced
 this queue. Follow the [Dhir cards](../../model-research/2026-12-02/dhir-experiment-cards.md)
 and [candidate manifest](../../../research/releases/2026-12-02-candidate-verification.md).
 
-1. **Finish Dhir2B Q4 CPU4K.** Run c's eight Indic answers are reviewed:2/6 strict
+**3December execution refinement:** the context run has ended with normal stop,
+and both reviewed reports are frozen. The portable four-case coding controller
+passes offline checks; the matched Q4/Q8 common screen is now collected and graded.
+Both fail all four whole tasks. Its2048output
+budget and four-task subset remain a diagnostic, not a full coding/12 score.
+One-factor16K f16-versus-q8 KV and larger-context file probes must keep separate
+receipts; the earlier4K/f16 versus16K/q8 pair changes two controls. The one-worker
+CUDA build and native qualification have now completed. GPUQ4 is faster but
+still fails all four coding tasks; GPUQ8 stops on available commit. Preserve
+the earlier interrupted builds as distinct attempts. Dhir5B Q4 has also completed
+its initial quality screens and a16K/f16 no-repack context ladder through8K
+actual input. The matched q8-KV ladder completes1K/4K, then8Kcold times out;
+three later variants remain unrun. Qwen9B now passes its separate short
+qualification; actual file and code screens follow. [Flint1.1 feasibility](../../model-research/2026-12-02/flint-v11-feasibility.md)
+defines the subsequent long-context candidate's source and memory gates; its
+publisher improvements cannot inherit the original Flint scores. New12K CPU
+extended diagnostics, if useful after a timeout, require explicit separate caps
+and a fresh run; never lengthen or repair the current600second receipt. The
+observed803.25MiB Q4 CPU_REPACK buffer also motivates a one-factor `--no-repack`
+control after the build: keep resource gates unchanged and measure the
+memory/performance/output tradeoff before recommending it for other models.
+
+1. **Dhir2B Q4 CPU4K evidence and remaining controls.** Run c's eight Indic answers are reviewed:2/6 strict
    contracts, code5/9 isolated vectors, translation6/6 AI-review criteria only.
    The code still mishandles false/zero/empty values; neither speed nor a good
    short translation qualifies it as the coding replacement. The saved six-file
    probe now verifies native read tools:5/6 required files,3/9 manually visible
    facts,0/8 field mappings and invalid JSON after178.344s. This is an actual
-   source-use failure despite successful tool delivery. Next is the common coding
-   screen and separately identified context controls. Runs a/b failed controller ownership
-   and listener checks; they are not model-quality failures. Collection is not a
-   correctness score. If tools fail, preserve that result rather than supplying
-   the file text inline and calling it the same task.
-2. **Dhir2B Q8 at matched4K.** Fully hash-verified and paired Indic screen done:
+   source-use failure despite successful tool delivery. The common coding screen
+   now completes all four answers but passes0/4 whole tasks; source-only format
+   passes1/4. Its separate CPU context results are summarized in lane4. Next are
+   the planned one-factor no-repack and matched context/precision controls, subject
+   to fresh admission. Runs a/b failed controller ownership and listener checks;
+   they are not model-quality failures. If tools fail, preserve that result rather
+   than supplying the file text inline and calling it the same task.
+2. **Dhir2B Q8 matched4K results.** Fully hash-verified and paired Indic screen done:
    strict contracts3/6, code5/9, strict JSON4/8. Q4 is2/6,5/9,5/8 respectively.
    Q8 improves some facts and regresses other behavior; no overall winner follows.
    Its paired actual-file probe delivered6/6 sources but repeated reads filled4K:
    final4007 input+89 output=4096, with no completed answer after219.078s.
    Final facts/citations/JSON are unscored;6/6 is delivery coverage only.
+   Common coding completes all four answers but passes0/4 whole tasks, with
+   literal source-only format0/4. It improves the interval checks while regressing
+   pool/merge checks; heterogeneous check counts do not form one accuracy score.
+   Matched16K context/weight precision and GPU comparisons remain pending.
    See the [standalone Dhir report](../2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md).
    Retain both only while immediate source/context/runtime controls need them.
-3. **Dhir GPU route.** Six official CUDA13.5 component archives are downloaded;
-   isolated sm86 compilation is paused while CPU inference runs. Qualification
-   remains pending; a completed build by itself will not prove model accuracy.
-   Compare CPU/GPU using the same verified artifact and prompts before tuning
-   layers or assuming all advertised kernels work. Never mix old CUDA12.4 DLLs.
-4. **Dhir KV/context.** Compare f16 with q8 KV at4K, then populate actual8K/16K
-   contexts with output reserve. Measure allocated KV, resident memory and occupied
-   tokens separately. At16K f16, Q4 requires7GiB available RAM and Q8 requires8GiB;
+3. **Dhir GPU route.** Six official CUDA13.5 component archives and isolated
+   sm86 compilation are complete; version/device and model qualification passed
+   for Q4. A prior two-worker continuation stopped
+   after88.258seconds when system commit headroom reached1.796749GiB, below its
+   stricter2GiB build floor. This is a controlled resource interruption, not a
+   compiler error or model crash. Concurrent desktop demand prevents attributing
+   the whole drop to the compiler. The later one-worker build completed in
+   580.828s; a separate status-write interruption also remains recorded.
+   Q4 GPU greetings take0.109/0.078s, Indic strict contracts2/6 and common
+   coding0/4 whole tasks. Q8 GPU's completed greetings precede a commit-floor
+   stop and do not qualify it. Matched larger-context controls remain pending
+   their revised gates. Never mix this runtime with old CUDA12.4 DLLs.
+4. **Dhir KV/context: measured CPU controls, then matched comparisons.** The
+   [4K/f16 receipt](../../../reports/2026-12-02-dhir-q4-context-c.json) confirms
+   448MiB CPU KV and all four1K variants. Cold/repeat/edit each score6/7 facts
+   and3/6 exact mappings; JSON parses but schema fails. The separate
+   [16K/q8 receipt](../../../reports/2026-12-02-dhir-q4-context16k-a.json) confirms
+   952MiB CPU KV and12 completed variants across1K/4K/8K actual input. At4K,
+   facts7/7 coexist with mappings0/6;8K fences fail strict JSON and semantic
+   extraction remains unscored. Omitted-history controls return exactUNKNOWN.
+   The12Kcold case times out at600s; later three variants are not run. Neither
+   report proves physical KV growth, and changing context plus KV precision
+   does not isolate their quality effects. Next compare f16/q8 at matched16K
+   and matched inputs, then Q4/Q8 weight precision and qualified GPU placement.
+   Measure allocated KV, resident memory and occupied tokens separately.
+   At16K f16, Q4 requires7GiB available RAM and Q8 requires8GiB;
    both require4.5GiB available commit. These are load gates, not measured peaks.
+   Separate16K q8 profiles require6.25/7.25GiB RAM for Q4/Q8 and3.75GiB commit,
+   based on952MiB KV rather than1792MiB f16. Q4's952MiB allocation is measured;
+   Q8/16K and16K/f16 remain unrun. Gates are conservative admission criteria,
+   not guaranteed peaks. The reviewed context collector targets actual1K/4K/8K/12K inputs
+   with1024output plus128margin, and tests cold/repeat/changed/omitted history.
+   Its first4K qualification was rejected before launch at2.316715GiB available
+   commit versus3GiB required; that attempt remains distinct from the later
+   successful collections and the tokenizer-harness stop. Physical memory growth
+   attributable specifically to occupied KV remains unmeasured.
    Keep stop floors2.5GiB RAM/1GiB commit/400MiB VRAM. A failed gate defers the run;
    it does not justify lowering floors. Dhir's native context remains16K.
 5. **Dhir5B MoE Q4, thenQ8 if admitted.** Requalify its distinct graph/template;
    use the same screens and Indic/source probes. Record MoE and dense results
    separately, and do not infer RAM fit from the active parameter count alone.
+   Q4 qualification and the four-task/Indic/file/small-context screens are now
+   reviewed. Its weak file navigation and code prevent promotion. The measured
+   no-repack memory reduction justifies new separately named16K controls:
+   f16 completes1K/4K/8K cold/repeat/edit/omitted variants; q8 completes1K/4K
+   with matching facts/citations, then times out at8Kcold. The later three
+   variants remain unrun. q8 saves525MiB allocation but4Kcold takes189.922s
+   versus76.781s for f16. Prefer f16 for this measured CPU context pair if
+   admitted; neither result fixes the model's observed tool/code defects.
+   Stop floors and the historical event baseline remain unchanged. Q8 weight
+   precision is still unrun, distinct from tested q8 KV. The next compact
+   instruction candidate Qwen3.5-9B Q4 is now copied and full-hash verified on
+   physical E:. Its ngl2/CPUf16KV4K no-repack greetings complete3.953/4.250s
+   with normal stop, actual128MiB attentionKV and50.25MiB recurrent state.
+   File/code quality remains under evaluation, followed by larger-context and
+   thinking controls and matchedQ5 if admitted. Old64K profiles cannot be reused
+   at today's available commit. See the [Qwen plan](../../model-research/2026-12-03/qwen9-small-memory-plan.md).
 6. **Optional Sarvam1 base Q4/Q8 control.** This is an8K completion-only,
    noncommercial base-model comparison. It is not an instruction assistant or a
    substitute for Sarvam's announced Edge speech/translation products. Skip the control
@@ -211,7 +311,7 @@ Consult the linked family records for source pins and exact quant variants.
 |---|---|---|---|
 | [Qwen4-Max](../../model-research/2026-12-02/qwen4.md) | Hindi/Hinglish, code and actual source reads: not tried locally | Text/image understanding: not tried; native image/audio output N/A for the researched text-output interface | Hosted release verified; local artifacts blocked/unverified; do not invent an open Qwen4 quant or an effort flag |
 | [Chariot10.7B/1.7B/745M](../../model-research/2026-12-02/chariot.md) | Indian-language/code-switch and source tasks: blocked on exact weights/template | Input/output modality support unverified; do not replace unknown with N/A | Tokenizers are not weights; per-size license, runtime, quant and reasoning controls unverified |
-| [Dhir2B/5B](../../model-research/2026-12-02/dhir.md) |2B Q4/Q8 Indic and actual reads reviewed. Q4 file facts3/9 manually/reads5/6/JSON fail; Q8 reads6/6 but context-limited final unscored. Common coding and5B not tried | Native image understanding/generation and ASR/TTS N/A for text-only releases; translation applicable,6/6 meaning criteria by AI only for each2B quant | Native nothink observed; high/xhigh switch unverified.16K ceiling; CPU4K f16 allocation448MiB observed. Controlled KV/context and GPU comparisons pending |
+| [Dhir2B/5B](../../model-research/2026-12-02/dhir.md) |2B CPUQ4/Q8 andGPUQ4 common screens0/4whole tasks.5B Q4: Indic2/6strict; separate code8/9; file facts1/9,reads1/6,JSON valid/schema invalid; three coding grades fail, pool screened plus separate syntax failure.5B small supplied-context facts7/7 andcitations6/6 | Native image understanding/generation and ASR/TTS N/A for text-only releases; translation AI meaning review6/6 each2B quant,4/6 for5B Q4; native human review pending | Native nothink; no verified high/xhigh.16K native ceiling.2BCPU16K/q8 has952MiB allocated KV,12Kcold timeout.5Bno-repack hi private0.399GiB versus2.134default; new16K controls active. Q8GPU2B resource-stopped.5BQ8/GPU remain unrun; no promotion |
 | [Sarvam Edge](../../model-research/2026-12-02/sarvam.md),74M ASR/24M TTS/150M translation | Instructed coding/file-chat ranking N/A to these separate products | ASR: word/character error and code-switched names; TTS: intelligibility/pronunciation/latency; translation: meaning/literal preservation. All blocked on public artifacts/SDK/license | Treat each product independently; no assumed llama-server support or common LLM effort flag |
 | Sarvam1 Q4/Q8 base | Completion and Indic-text preservation: not tried; instructed-chat benchmark N/A in this control | Native vision/image/audio N/A; source text/code completion is distinct from tool-agent evaluation |8K base completion, noncommercial; no supplied instruction template or verified high/xhigh control |
 | Sarvam30, original105 and105-1711 | Code/tools/Hindi, source freshness and long-input anchors: not tried | Native vision/image/audio N/A for researched text-only checkpoints | Native switches, GQA versus MLA, routed experts and exact conversion lineage require qualification. Draft DSpark only after target-only baseline; original105 is not1711 |
@@ -291,6 +391,23 @@ job. Never replay a failed queue automatically or lower memory floors to force f
   all70 existing attempts were preserved unchanged during the scope correction.
 
 ## Owner request
+
+18:20UTC release addition: the [Flint1.1 source audit](../../model-research/2026-12-02/flint-release-refresh.md)
+identifies new publisher weights and practical GGUFs. Add each artifact/quant as
+an untested configuration; never copy original Flint scores. After the small
+Dhir controls, Q4_K_M23.388GB is the next long-context Flint candidate and Q3XL
+18.544GB a separately admitted smaller control. Param2 Q4 remains the smaller
+Indic reasoning lane after converter qualification. Old Max-name uncertainty
+remains explicit. No new download or inference is implied by this release audit.
+
+Latest execution checkpoint, 2 December23:52IST: the corrected CPU4K Dhir Q4
+context control completes all four 1K variants with exact input-token calibration
+and normal stop. Original context-a admission rejection and context-b tokenizer
+mismatch remain preserved. The distinct CPU16K q8-KV ladder has started; its
+loaded allocation is952MiB, with actual1K/4K/8K/12K inputs collected separately.
+No16K quality outcome is asserted while it runs. The public offline suite passes
+159tests;15 focused exporter assertions pass separately. One owned inference
+engine is active; compilation, downloads and answer grading are paused.
 
 Continue the campaign; inspect the supplied Strata,70B/4GB,model-finder and594B
 articles plus HotRod; verify Qwen4 quants; include Sarvam,Dhīr,Chariot,BharatGen;

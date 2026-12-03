@@ -47,8 +47,14 @@ def read_value(stream: BinaryIO, kind: int, retain: bool) -> Any:
     raise ValueError(f'Unknown GGUF metadata type {kind}')
 
 
-def inspect(path: Path, total_bytes: int | None = None) -> dict:
-    """Return architecture/template fields while leaving tensor bytes unread."""
+def inspect(path: Path, total_bytes: int | None = None, *,
+            include_tokenizer_scalars: bool = False) -> dict:
+    """Optionally retain tokenizer scalars, never vocabulary/merge arrays.
+
+    The optional fields expose BOS/EOS/EOT IDs and tokenizer policies for
+    qualification. They do not establish vocabulary or tokenizer equivalence.
+    The default output remains unchanged for existing evidence collectors.
+    """
     with path.open('rb') as stream:
         if stream.read(4) != b'GGUF':
             raise ValueError('Not a GGUF file')
@@ -62,7 +68,8 @@ def inspect(path: Path, total_bytes: int | None = None) -> dict:
         for _ in range(count):
             key = read_value(stream, 8, True)
             kind = read_number(stream, 'I')
-            keep = not key.startswith('tokenizer.') or 'chat_template' in key
+            keep = (not key.startswith('tokenizer.') or 'chat_template' in key
+                    or (include_tokenizer_scalars and kind != 9))
             value = read_value(stream, kind, keep)
             if keep:
                 result[key] = value
@@ -101,12 +108,17 @@ def main() -> None:
     parser.add_argument('model', type=Path)
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--total-bytes', type=int)
+    parser.add_argument(
+        '--include-tokenizer-scalars', action='store_true',
+        help='Include tokenizer IDs/policy strings; skip vocabulary/merge arrays')
     args = parser.parse_args()
     if args.output.exists():
         parser.error('Output already exists')
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(json.dumps(inspect(args.model, args.total_bytes), indent=2),
-                           encoding='utf-8')
+    metadata = inspect(
+        args.model, args.total_bytes,
+        include_tokenizer_scalars=args.include_tokenizer_scalars)
+    args.output.write_text(json.dumps(metadata, indent=2), encoding='utf-8')
 
 
 if __name__ == '__main__':

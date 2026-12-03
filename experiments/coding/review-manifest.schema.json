@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reviewed frozen four-task coding manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["fixture_id", "reviewer", "controller_sha256", "collector_sha256", "runtime_pins", "tasks"],
+  "properties": {
+    "fixture_id": {"const": "frozen-coding-v1-four"},
+    "reviewer": {"type": "string", "minLength": 1},
+    "controller_sha256": {"$ref": "#/$defs/sha256"},
+    "collector_sha256": {"$ref": "#/$defs/sha256"},
+    "preparation_status": {"type": "string"},
+    "runtime_pins": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["node_sha256"],
+      "properties": {"node_sha256": {"$ref": "#/$defs/sha256"}}
+    },
+    "tasks": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "intervals": {"$ref": "#/$defs/task"},
+        "ttl_lru": {"$ref": "#/$defs/task"},
+        "js_pool": {"$ref": "#/$defs/task"},
+        "js_merge": {"$ref": "#/$defs/task"}
+      }
+    }
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "selection": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind"],
+          "properties": {"kind": {"const": "whole-answer"}}
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "index"],
+          "properties": {
+            "kind": {"const": "fence"},
+            "index": {"type": "integer", "minimum": 0}
+          }
+        }
+      ]
+    },
+    "task": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["approved_for_isolated_grading"],
+      "properties": {
+        "approved_for_isolated_grading": {"type": "boolean"},
+        "response_sha256": {"$ref": "#/$defs/sha256"},
+        "request_sha256": {"$ref": "#/$defs/sha256"},
+        "source_sha256": {"$ref": "#/$defs/sha256"},
+        "selection": {"$ref": "#/$defs/selection"},
+        "source_review": {"type": "string"}
+      },
+      "if": {
+        "properties": {"approved_for_isolated_grading": {"const": true}},
+        "required": ["approved_for_isolated_grading"]
+      },
+      "then": {"required": ["response_sha256", "request_sha256", "source_sha256", "selection"]}
+    }
+  }
+}

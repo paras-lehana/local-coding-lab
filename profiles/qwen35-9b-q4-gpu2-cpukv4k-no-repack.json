@@ -1,0 +1,40 @@
+{
+  "model": "qwen35-9b-q4",
+  "alias": "qwen35-9b-lab",
+  "locally_tested": false,
+  "validation_status": "planned-small-memory-qualification-not-production",
+  "evidence": "3Dec source/header-based qualification proposal; no Qwen9 inference or fresh full artifact verification yet. Exact b11838 ngl2 places output/output_norm plus block31 on GPU, approximately920.627MiB stored tensor spans; remaining blocks and input embedding stayCPU. These spans include alignment and are not runtime allocation. CPU4K f16 attentionKV128MiB plus approximately50.25MiB base recurrent state; snapshots/padding/workspaces require observed logs. No-repack and reviewed no-prefetch mmap variant avoid optional duplicate representation/prefaulting. Planning commit allowance:0.899GiB GPU tensor spans+0.4CUDA/driver+0.5workspace+0.75host/tokenizer/metadata+0.174KV/state+1stopfloor+0.5desktop=4.223GiB, rounded to5GiB admission. WDDM and backend allocations are not bounded by this estimate. RAM9GiB equals5.5GiB working-set cap+3.5GiB reserve; cap can cause paging and does not limit commit. VRAM2560MiB exceeds~921weights+~819runtime/workspace+400stopfloor. Existing profiles and gates unchanged. See docs/model-research/2026-12-03/qwen9-small-memory-plan.md.",
+  "load_min_ram_free_gib": 9,
+  "load_min_commit_available_gib": 5,
+  "load_min_vram_free_mib": 2560,
+  "stop_min_ram_free_gib": 2.5,
+  "stop_min_commit_available_gib": 1,
+  "stop_min_vram_free_mib": 400,
+  "stop_gpu_c": 84,
+  "working_set_limit_gib": 5.5,
+  "working_set_reserve_gib": 3.5,
+  "runtime_variant": {
+    "id": "b11838-noprefetch-v1",
+    "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+  },
+  "template_kwargs": {"enable_thinking": false},
+  "template_probe": {"contains": ["<|im_start|>assistant\n<think>\n\n</think>"], "excludes": []},
+  "args": [
+    "--gpu-layers", "2",
+    "--ctx-size", "4096",
+    "--threads", "4", "--threads-batch", "4",
+    "--cpu-mask", "0x5554", "--cpu-strict", "1",
+    "--cpu-mask-batch", "0x5554", "--cpu-strict-batch", "1",
+    "--batch-size", "64", "--ubatch-size", "64",
+    "--flash-attn", "on",
+    "--cache-type-k", "f16", "--cache-type-v", "f16",
+    "--no-kv-offload", "--no-op-offload", "--no-host",
+    "--load-mode", "mmap", "--no-repack", "--no-warmup",
+    "--jinja", "--reasoning", "off", "--reasoning-format", "deepseek",
+    "--predict", "1024", "--temp", "0", "--top-p", "1",
+    "--top-k", "0", "--min-p", "0", "--repeat-penalty", "1",
+    "--cache-ram", "0", "--ctx-checkpoints", "0",
+    "--fit", "off", "--timeout", "1200", "--metrics",
+    "--no-context-shift", "--offline", "--no-ui", "--verbosity", "4"
+  ]
+}

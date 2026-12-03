@@ -1,6 +1,6 @@
 # Local Coding Lab
 
-**2 December 2026: expanded campaign in progress.** Start with the
+**3 December 2026: expanded campaign in progress.** Start with the
 [living plan and checklist](docs/tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md),
 [configuration matrix](docs/experiment-matrix.md), and [article review](research/reviews/2026-12-02-articles.md).
 The ledger preserves all 80 historical scorecard records, the 36 Nov10 coverage
@@ -12,11 +12,53 @@ history8/8, ten passing completed coding implementations, one async-pool bug and
 one output-limited CSV answer. Its router is incomplete, so there is no complete
 new composite. Three reported weights were retired, freeing **47,605,385,760 bytes**;
 pins and evidence remain in the [retirement receipt](reports/2026-12-02-model-retirement.json).
-No production model is selected or running. The [Dhir2B Q4/Q8 report](docs/tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md)
+No production model is selected or running. The [Qwen3.5-9B record](docs/tasks/2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md)
+now reports4-second greetings,6/6actual source reads,9/9typed facts and7/8grounded
+citations in346.110s. Its Indic screen scores4/6frozen deterministic contracts
+(one punctuation ambiguity),7/8strict JSON and9/9isolated code-fix vectors.
+The first common-coding attempt was rejected before loading at6.634GiB available
+RAM/2.343GiB commit; no coding score or long-context qualification follows.
+The [Dhir2B Q4/Q8 report](docs/tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md)
 records fast CPU greetings but limited accuracy: Q4/Q8 pass2/6 and3/6 strict Indic
 contracts, both code fixes pass5/9 independent vectors, and strict JSON falls
 from5/8 to4/8 at Q8. This small sample does not show a uniform precision win.
-GPU, actual file-tool and long-context controls remain separately identified.
+GPU, actual file-tool and context controls remain separately identified.
+The actual-file pair is now reported: Q4 completes with incorrect source use;
+Q8 reads all required files but exhausts4K context unfinished. Later controlled
+context runs complete1K/f16 and1K/4K/8K inputs with16K/q8 KV. Prompt reuse reduces
+8K first-text latency459.875→0.344s, but source/format defects persist;12Kcold
+times out during prefill at600s and remains unscored. The first context admission
+rejection and tokenizer-harness stop remain preserved as separate attempts.
+The separate four-task coding screen completes for both quants, with0/4 whole
+task passes in isolated checks; higher precision improves intervals and regresses
+pool/merge behavior. The [reusable grading workflow](experiments/coding/README.md)
+preserves source review, isolation and individual check denominators.
+The pinned CUDA build now passes device qualification. Matched Q4 greetings
+take0.953/0.875s on CPU and0.109/0.078s on GPU (cold/repeat), but the GPU
+coding screen still passes0/4whole tasks. Its eight Indic answers complete in
+0.422–0.531s with2/6strict contracts. Speed has not repaired accuracy.
+Q8 GPU answers both greetings, then stops below1GiB available Windows commit;
+it is unqualified despite those completed answers. Raised admission gates are
+recorded as separate pending controls. See the
+[greeting receipt](reports/2026-12-03-dhir-cpu-gpu-greetings.json),
+[GPU coding receipt](reports/2026-12-03-dhir-q4-gpu-common-coding.json), and
+[GPU Indic receipt](reports/2026-12-03-dhir-q4-gpu-indic.json).
+Dhir5B MoE Q4 passes CPU4K qualification and the small supplied-context check:
+all seven facts and six citations are correct, including an edited fact. Its
+actual-file workflow reads only one of six required sources and gets one of nine
+facts right. Three completed coding answers fail their behavior checks; the
+fourth remains screened in the frozen grader and separately fails JavaScript
+compilation. See the [Dhir5B report](docs/tasks/2026-12-03-dhir5/2026-12-03-dhir5-v0.13.0.md).
+Disabling CPU weight repacking reduces sampled greeting private memory from
+2.134 to0.399GiB. The matched no-repack16K context controls now show a tradeoff:
+f16 completes all12 variants at approximately1K/4K/8K actual input, with correct
+supplied facts, citations, edited facts and omitted-history responses. q8 KV
+reduces logged attention-cache allocation from1120 to595MiB, but completes only
+the eight1K/4K variants;8K cold prefill reaches the600second deadline, leaving
+that answer unscored and three variants unrun. These synthetic inline checks do
+not establish actual file discovery, physical KV growth or full16K retention.
+This is not a production recommendation. The isolated Flint CPU runtime is installed
+but not native-qualified; its vocabulary/estimator stages remain pending.
 Later dated evidence supersedes
 historical “active” or “keep selected” statements below.
 
@@ -26,8 +68,11 @@ tokenizer-only repositories do not count as downloadable local models. HotRod's
 I/O improvements and approximate expert substitution get separate test arms.
 
 To inspect or extend the portable coverage ledger, use [this guide](docs/experiment-ledger.md).
-It records model/quant/runtime/settings subrows, evidence and artifact lifecycle;
-it does not silently launch engines, delete weights or invent scores.
+Its bounded, hash-verified parts record 271 configuration rows, 159 sealed attempts,
+105 metrics and 32 setting dimensions at this checkpoint, alongside artifact lifecycle.
+The [current tables](reports/2026-12-03-experiment-tables-qwen9/index.md) retain all
+179 columns across five bounded Markdown/CSV pages; earlier views remain historical.
+It does not silently launch engines, delete weights or invent scores.
 
 **10 November14:40IST: completed Gemma12 QAT72K/native-off profile:**
 public **42/60**, private **13/36**, coding **5/12**. All suites finished and

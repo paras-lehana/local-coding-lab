@@ -1,0 +1,152 @@
+{
+  "schema": "windows-job-reviewed-validation-v1",
+  "date_local": "2026-12-03",
+  "timezone": "Asia/Kolkata",
+  "status": "four-revised-harmless-native-probes-observed-expected",
+  "scope": "Windows x64 owned-process commit limits, deadline and cleanup; no model inference or runtime qualification",
+  "review": {
+    "reviewer": "Codex evaluation agent",
+    "method": "Read all four revised validation and native receipts, reviewed source, and matched their source hashes to current files. The coordinator executed the tests and probes; this reviewer did not rerun them.",
+    "private_data_removed": ["absolute executable paths", "PID/TID", "native process creation FILETIME", "environment and argument hashes"],
+    "raw_evidence_location": "ignored local-data/2026-12-02-expansion/job-<case>-b"
+  },
+  "source_sha256": {
+    "experiments/cpu-memory/windows_job.py": "f85a6f10a88b823fc93617149bbf2ce1656bb114bef122ade90eb34e2d04da36",
+    "experiments/cpu-memory/probe_child.py": "8b9da322c0ce622806ada54684afbf7efbde9d97ce3953f0021fc9f59242b8ef",
+    "experiments/cpu-memory/validate_native.py": "eed677ba4ae19426aa473a5c0457dd9989399cac515c603089ddf62cf176b1cf",
+    "tests/test_windows_job_stage.py": "530fa3800b44f29724f79c581e37afbfb3390632729a1abbeada099a01f6e458"
+  },
+  "offline_contract_tests": {
+    "status": "passed-reported-by-coordinator",
+    "tests_passed": 17,
+    "tests_total": 17,
+    "command": "python -m unittest discover -s tests -p test_windows_job_stage.py -v",
+    "execution_log_sha256": null,
+    "evidence_limit": "Coordinator reported the actual result; this report does not attach a separately reviewed test-output file. Fake APIs do not prove native Windows enforcement."
+  },
+  "fixed_native_controls": {
+    "child": "existing native Python3.12 executable; virtualenv redirector bypassed",
+    "process_commit_limit_bytes": 67108864,
+    "job_commit_limit_bytes": 100663296,
+    "active_process_limit": 1,
+    "queried_limit_flags": 8968,
+    "kill_on_job_close": true,
+    "breakaway_allowed": false,
+    "creation": "CREATE_SUSPENDED with atomic JOB_LIST and explicit HANDLE_LIST",
+    "cleanup_deadline_seconds": 15,
+    "allocation_chunk_bytes": 4194304,
+    "maximum_allocation_attempt_bytes": 201326592,
+    "deadline_fixture_sleep_seconds": 8
+  },
+  "common_observed_checks": {
+    "all_four_validations_status_observed_expected": true,
+    "exact_limits_queried_before_creation_before_resume_and_at_cleanup": true,
+    "original_native_identity_and_marker_pid_matched": true,
+    "resume_previous_suspend_count_exactly_one": true,
+    "all_owned_jobs_empty_and_original_process_handles_signaled": true,
+    "all_cleanup_error_lists_empty": true,
+    "observed_process_and_job_peaks_within_respective_limits": true
+  },
+  "ctypes_x64_structure_sizes_bytes": {
+    "BasicLimits": 64,
+    "ExtendedLimits": 144,
+    "Accounting": 48,
+    "SecurityAttributes": 24,
+    "StartupInfo": 104,
+    "StartupInfoEx": 112,
+    "ProcessInfo": 24
+  },
+  "cases": [
+    {
+      "case": "marker",
+      "started_utc": "2026-12-02T20:08:11.548205+00:00",
+      "native_status": "exited",
+      "exit_code": 0,
+      "validation": "observed-expected",
+      "deadline_seconds": 10,
+      "wall_seconds_including_cleanup": 0.10899999999674037,
+      "peak_process_commit_bytes": 8044544,
+      "peak_job_commit_bytes": 9207808,
+      "observation": "marker-complete",
+      "validation_sha256": "5c52edb979f36a853f6d2a3bc6e4961cef459ad1ce6dfa9aa3b2f2ff4ef5fd62",
+      "native_receipt_sha256": "4373f5aecd08bac277e6b9726879aa6d65ad671433faccf1ed437278dad499c8",
+      "process_log_sha256": "f106a08d0abf1778d73da6f96f6671e94e4fcd6bfb88f887c0ed6921385eeafd"
+    },
+    {
+      "case": "allocation",
+      "started_utc": "2026-12-02T20:08:16.213682+00:00",
+      "native_status": "exited",
+      "exit_code": 42,
+      "validation": "observed-expected",
+      "deadline_seconds": 10,
+      "wall_seconds_including_cleanup": 0.125,
+      "peak_process_commit_bytes": 66600960,
+      "peak_job_commit_bytes": 67772416,
+      "observation": "allocation-rejected",
+      "successfully_allocated_chunk_bytes_before_rejection": 58720256,
+      "rejected_next_chunk_bytes": 4194304,
+      "interpretation": "The fixed fixture caught MemoryError after56MiB in buffers and exited with its intentional42 code. Queried ceilings and observed peaks support bounded process-commit enforcement. Exit42 is the expected fixture observation, not an arbitrary-program success convention.",
+      "validation_sha256": "a0eb7df04f1a9f417f35ac8b902ad492e0e1d32a1dc72ccff78bc05d6bb4c240",
+      "native_receipt_sha256": "2f9753ff4ea994efd3eaf1c7877abf29d8f1c79427629c1d30ebb3e34d86dc98",
+      "process_log_sha256": "f089cba7c132206eff22a1056748718be4967b9c3effdc64fc5f6db377ece097"
+    },
+    {
+      "case": "deadline",
+      "started_utc": "2026-12-02T20:08:21.721657+00:00",
+      "native_status": "deadline",
+      "exit_code": 3758096385,
+      "validation": "observed-expected",
+      "deadline_seconds": 2,
+      "wall_seconds_including_cleanup": 2.0,
+      "peak_process_commit_bytes": 7655424,
+      "peak_job_commit_bytes": 8826880,
+      "observation": "sleep-entered; no completed-sleep marker",
+      "owned_job_termination_requested": true,
+      "interpretation": "The wrapper interrupted the8second sleep at its2second deadline and confirmed both empty job and signaled original process handle. The intentional owner exit code is not a model result.",
+      "validation_sha256": "aa06cae24aa92160032efaf1ed2b6a74518fe1c381fe14fc80fa1c41c5bcfa68",
+      "native_receipt_sha256": "637ab022b1920779304bbca84c12ce62f2875e1df3e8bbcf0b46ca74c63705f4",
+      "process_log_sha256": "d2b6b7a1860afd8bc16f67960f64b6aca3a34671aee3b9dff70d21857c5903a7"
+    },
+    {
+      "case": "child-rejection",
+      "started_utc": "2026-12-02T20:08:30.203630+00:00",
+      "native_status": "exited",
+      "exit_code": 0,
+      "validation": "observed-expected",
+      "deadline_seconds": 10,
+      "wall_seconds_including_cleanup": 0.09400000001187436,
+      "peak_process_commit_bytes": 7999488,
+      "peak_job_commit_bytes": 9175040,
+      "observation": "child-creation-rejected",
+      "child_creation_winerror": 1816,
+      "child_creation_errno": 12,
+      "interpretation": "The fixed harmless child could not be created under the one-process job. Stronger inherited jobs or system policy are not isolated by this single observation.",
+      "validation_sha256": "46b8bdee70042610425482f7a664abb71687b96d272802fe0c28672f87c68a8d",
+      "native_receipt_sha256": "4a7c147627919ecab5523ad7081b276ea44690b219216ffd9d20ed67506f4c1b",
+      "process_log_sha256": "783e360c56e6b0eb8bc8eb88eb06bb2f76f0a9fc0112b73277d76e32d015ac05"
+    }
+  ],
+  "preserved_prior_failure": {
+    "run_id": "job-deadline-a",
+    "native_receipt_sha256": "5722e3729fdb9bc787659d48da1c63094c0a1d4ac35cdcc236e2b0a9bb8df655",
+    "status": "cleanup-required",
+    "prior_status": "deadline",
+    "wall_seconds_including_cleanup": 2.0,
+    "owned_job_empty": true,
+    "owned_process_exited": false,
+    "cleanup_errors": ["OSError", "OSError"],
+    "numeric_error_unavailable_in_old_receipt": true,
+    "analysis": "The old implementation double-terminated immediately after asynchronous job termination and stopped waiting when only job membership became empty. The observed receipt does not identify the exact native OSError number. The revision waits for both job-empty and process-signaled, uses process-handle fallback only after a failed job termination, and preserves numeric API errors.",
+    "retrospectively_reclassified_as_pass": false
+  },
+  "limitations": [
+    "These are small fixed Python fixtures on one Windows host, not model loads, inference, CPU-runtime closure validation or hardware-stability tests.",
+    "The per-process64MiB and whole-job96MiB ceilings were both queried; this one-process allocation fixture primarily exercises the lower process ceiling. It does not independently stress a distinct whole-job aggregate ceiling.",
+    "The wrapper has no memory-limit notification port. MemoryError plus observed peaks and queried limits supports this scoped result without claiming a native limit-hit event was captured.",
+    "Committed bytes are not resident memory, file cache, mapped model size, KV occupancy, GPU memory or a complete machine-memory bound.",
+    "The probes do not enumerate every inherited handle or establish every parent-job nesting configuration. They preserve original handle identity and tested cleanup in these runs.",
+    "Synchronous Win32/filesystem calls and caller monitor callbacks are not preempted by the wrapper loop; callbacks must remain bounded.",
+    "No1GiB Flint stage,2GiB inference job, model admission change, download, CPU-only runtime installation or downstream L/G authorization is established by this report."
+  ],
+  "next_gate": "Use these exact validated helper bytes only after separately reviewed CPU closure, actual observed modules, pinned artifact, fresh resource/event checks and explicit staged-controller validation."
+}
