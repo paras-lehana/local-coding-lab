@@ -1,5 +1,13 @@
 # Qwen3 trained-checkpoint and capacity controls
 
+**10:01UTC CPU-subset follow-up:** actual static25binary hashes/PE/manifest
+pass; a separate2K/q8CPU profile and9focused mocked tests pass source review.
+Fresh admission rejects1.961208GiB availablecommit against2.25required. The
+[sealed CPU preflight](../../../reports/2026-12-03-qwen3-cpu-subset-preflight.json)
+keeps native allocations, responses and quality null. A distinct hard384MiB
+Windows Job control is being prepared; no existing profile/gate is reduced,
+and no tested-identity or editor-readiness credit follows from preparation.
+
 **09:39UTC disposition:** All three selected artifacts are now fully verified
 on physicalE, with independently bound310/310/398-tensor headers/templates.
 Twelve source/guard controls pass0.157s. The initial2K profiles are adopted,
@@ -25,7 +33,7 @@ small weights or to count extra quantizations as models.
 
 | Order / checkpoint | Exact selected quantizer artifact | Present state / reason |
 |---|---|---|
-| Planned next: Qwen3-4B-Instruct-2507 |[Q6_K](https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/tree/a06e946bb6b655725eafa393f4a9745d460374c9),3,306,261,600B,SHA256`cd7b21b38b3e71400587c184b6a9b04d3beb4d13fdae6464d4075dee4f1bc5ad`| Download completed09:22:34UTC; full hash verified; actual header398tensors. Complete graph/template/profile/native qualification pending |
+| Planned next: Qwen3-4B-Instruct-2507 |[Q6_K](https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/tree/a06e946bb6b655725eafa393f4a9745d460374c9),3,306,261,600B,SHA256`cd7b21b38b3e71400587c184b6a9b04d3beb4d13fdae6464d4075dee4f1bc5ad`| Download completed09:22:34UTC; full hash verified;398-tensor graph/template/profile contract reviewed and12three-model offline tests pass; native admission rejected |
 | Later trained pair: Qwen3-4B-Thinking-2507 |[Q6_K](https://huggingface.co/unsloth/Qwen3-4B-Thinking-2507-GGUF/tree/f40adb104d4d44aee52f398b60597c5866a973a3),3,306,261,632B,SHA256`1e849aece19183640fb2a0401e14e28cab540e67f28d495879b04ad5a94a2b16`| Remote metadata verified; not downloaded or native-tested |
 | Temporary constrained-host control: Qwen3-0.6B |[Q8_0](https://huggingface.co/unsloth/Qwen3-0.6B-GGUF/tree/50968a4468ef4233ed78cd7c3de230dd1d61a56b),639,447,744B,SHA256`e150ed544dfe6016930c026a93913a5e3184181ebfe6ab2223ae01dd0491784c`| Download completed09:24:52UTC, full hash verified; actual header310tensors. Native qualification unrun |
 | Next small coding control: Qwen3-1.7B |[Q6_K](https://huggingface.co/unsloth/Qwen3-1.7B-GGUF/tree/d7f544eead698dbd1f15126ef60b45a1e1933222),1,417,755,200B,SHA256`6a9cadec4883df6f3efcf337103479dcc6a3efa9f5f8cc64a904dba57808207a`| Downloaded09:30:58UTC/full hash verified;310-tensor header reviewed; fresh admission rejected before native |
@@ -40,7 +48,8 @@ The pinned [Instruct2507 config](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2
 has36layers,hidden2560,FFN9728,32query/8KVheads,head128 and262144positions.
 Its actual downloaded GGUF agrees on these geometry fields; the embedded
 generation suffix is the assistant prefix without an appended thinking block.
-The complete398tensor/type/header/native checks are still pending. Its
+The complete398tensor/type/header contract is reviewed; native checks remain
+pending after the fresh commit-capacity rejection. Its
 [publisher card](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/raw/cdbee75f17c01a7cc42f958dc650907174af0554/README.md)
 describes non-thinking-only operation. The
 [Thinking2507 card](https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md)

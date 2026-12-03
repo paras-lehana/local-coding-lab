@@ -50,3 +50,26 @@ bound independently. Tokenizer metadata does not qualify128K or vision.
 Continue the [finite family plan](../../model-research/2026-12-03/qwen3-next-controls.md)
 when the exact fresh gate admits.2K greetings do not qualify2048-output frozen
 coding or long-context work; those need later separately admitted profiles.
+
+## Separate same-source CPU-only runtime control
+
+The installed CPU-only subset retains the exact4231b23 source and10331e86
+llama.dll but excludes CUDA/backend libraries and uses a minimal native child
+environment. Root's actual static check09:56:29UTC passes all25binary hashes,
+normal/delay PE closure and the exactc8287c5a... manifest. This does not qualify
+native execution. The private parent requires actual owned PID/parent/FILETIME,
+listener and loaded-module proofs at readiness and after each greeting.
+
+The [separate CPU2K profile](../../../profiles/qwen3-0.6b-q8-cpu-subset-cpukv2k-off-no-repack.json)
+adds device none and a new2.25GiB commit forecast derived from a prior CPU-only
+no-repack measurement plus cache, uncertainty, stop and desktop margins. The
+original CUDA2.875GiB gate remains unchanged. Nine focused mocked controls pass
+0.123s and354public tests pass31.001s after adoption.
+
+Actual admission10:01:17UTC rejects before weights/native at9.265903GiB RAM,
+**1.961208GiB commit**,5467MiB freeVRAM and48.5C. No engine or loaded Ollama
+model is observed. See the [sealed preflight report](../../../reports/2026-12-03-qwen3-cpu-subset-preflight.json).
+All native timings, model scores and added tested identities remain null/zero;
+this is a separately recorded resource rejection, not an OOM or a memory-saving
+measurement. A hard-commit-bounded diagnostic is being prepared separately;
+its outcome and the live VS Code checklist remain pending.

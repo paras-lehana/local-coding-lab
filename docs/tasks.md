@@ -2,6 +2,23 @@
 
 > Last updated:2026-12-03. Latest dated receipts supersede older active queues.
 
+10:01UTC new CPU-subset control: actual static25binary/PE/manifest validation
+passes09:56:29UTC; nine root-run focused testsPASS0.123s. New exact profile
+262e9524... and root reviewfd7b1ae4... are adopted;354public testsPASS31.001s.
+Fresh admission rejects before weights/native at9.265903GiB RAM/1.961208GiB
+commit/5467MiB freeVRAM, below its separate2.25GiB forecast. All original CUDA
+gates and live stops remain unchanged. No model response, CPU saving, quality,
+IDE success or new trained identity is inferred. The static/preflight report
+and0.6Bmodel record are updated. A separate384MiB hard-commit-bounded native
+control is being prepared using the already native-validated Windows Job
+helper, without changing the rejected unbounded profile. Root retains engine
+ownership, baseline/events, fresh admission and the1GiB commit stop.
+
+Publication checkpoint5e4105d is pushed: three dense model records, artifact
+catalog entries/profiles, admission table, updated article findings and logs.
+825public files/0findings,1,207file links/0,566staged byte matches/0 and five
+PowerShell parsers/0errors pass. This publication does not end the campaign.
+
 09:50UTC resumed source/runtime control: all inference engines are off. The
 same-commit CPU-only subset b11838-noprefetch-cpu-v1 is physically installed,
 but its preserved installation receipt says installed-not-native-qualified.

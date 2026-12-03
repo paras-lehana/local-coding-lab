@@ -2,6 +2,19 @@
 
 ## Finite next execution packet
 
+10:01UTC CPU-only control: the same-commit installed subset passes root's
+actual25binary/PE/manifest check;9focused tests pass0.123s and354public tests
+pass31.001s. Its separately adopted2K/q8CPU profile still rejects before model
+load at1.961208GiB availablecommit versus2.25required. The
+[sealed preflight record](../../../reports/2026-12-03-qwen3-cpu-subset-preflight.json)
+preserves null native results. No old CUDA gate or runtime stop changes.
+Next source preparation is an explicitly separate Windows Job384MiB hard
+process/job commit control. Its proposed1.875GiB admission is384MiB ceiling
+plus the unchanged1GiB commit stop and0.5GiB desktop margin; actual enforcement,
+module identity, greetings, cleanup and current admission must pass. The
+unbounded2.25GiB CPU profile remains unchanged and rejected. This is not yet a
+native result, memory-saving measurement or an additional tested model.
+
 09:39UTC dense-control update: Qwen3-0.6BQ8,1.7BQ6 and4B-Instruct2507Q6
 artifacts are now full-hash-verified and metadata-qualified independently.
 Twelve contract/guard controls pass0.157s; three2K greeting profiles are adopted

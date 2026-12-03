@@ -11,6 +11,12 @@ commit2.135/2.403/2.195GiB versus2.875/3.125/3.5required. Their
 timings/quality. Downloaded models and source tests do not increase the actual
 18-model count; all expanded checklists remain incomplete.
 
+The separate same-source CPU-only subset now passes exact static inventory,
+binary hashes and PE closure. Its own2.25GiB admission also rejects before
+loading at1.961208GiB availablecommit. See the
+[CPU-subset preflight record](../reports/2026-12-03-qwen3-cpu-subset-preflight.json).
+This is not a native CPU-only qualification or a measured memory reduction.
+
 The new [Qwen3.5-4B Q6 record](tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md)
 contains actual CPU4K results: hi3.406/3.438s;6/6file reads but7/9facts,
 6/8grounded fact/citation pairs; Indic4/6strict,6/8JSON, codefix7/9isolated.
@@ -96,10 +102,11 @@ normally with no new monitored hardware event; this is not stability proof.
 Q5 has a fully verified physical-E copy, with no native Q5 result yet.
 The campaign now has18distinct inference-observed trained identities and
 0completed expanded model checklists; these are partial experiment records.
-The published ledger now contains93candidate groups,301configurations,
-186sealed attempts,143metrics and32dimensions across217table columns, including
-the first4B greeting/file/Indic rows. All182previous seals,297prior
-configuration/cell records,80historical reference rows and the frozen CSV survive.
+The published ledger now contains93candidate groups,309configurations,
+194sealed attempts,148metrics and32dimensions across222table columns, including
+the first4B greeting/file/Indic/common rows and9B512/1024coding controls.
+All186previous seals,301prior configuration/cell records,80historical
+reference rows and the frozen CSV survive this latest increment.
 The earlier176-seal/290-configuration checkpoint remains historical; its parts
 and pages are retained. These coverage counts do not imply complete model tests.
 

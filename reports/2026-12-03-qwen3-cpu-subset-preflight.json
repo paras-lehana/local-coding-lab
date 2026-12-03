@@ -1,0 +1,125 @@
+{
+  "schema": "local-coding-lab-cpu-subset-preflight-v1",
+  "reviewed_utc": "2026-12-03T10:01:17.570776+00:00",
+  "status": "static-runtime-verified-native-admission-rejected",
+  "model": {
+    "catalog_id": "qwen3-0.6b-q8",
+    "filename": "Qwen3-0.6B-Q8_0.gguf",
+    "bytes": 639447744,
+    "sha256": "e150ed544dfe6016930c026a93913a5e3184181ebfe6ab2223ae01dd0491784c",
+    "prior_complete_download_verification": true,
+    "full_model_reverification_in_this_admission": false
+  },
+  "runtime": {
+    "variant": "b11838-noprefetch-cpu-v1",
+    "base_commit": "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
+    "llama_dll_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",
+    "manifest_sha256": "c8287c5a2b3ce93697b833e387729a8e41d25f780d1e407090501af3278edf89",
+    "static_preparation": {
+      "observed_utc": "2026-12-03T09:56:29.785428+00:00",
+      "status": "passed",
+      "binary_count": 25,
+      "dynamic_cpu_roots": 14,
+      "checks": [
+        "Physical runtime and scratch paths",
+        "Exact flat inventory and full binary SHA256s",
+        "Bounded normal and delay PE import closure",
+        "Exact catalog-derived installed manifest",
+        "Minimal child environment and runtime working directory"
+      ],
+      "native_invoked": false,
+      "loaded_modules_observed": false
+    },
+    "native_qualified": false
+  },
+  "profile": {
+    "path": "profiles/qwen3-0.6b-q8-cpu-subset-cpukv2k-off-no-repack.json",
+    "sha256": "262e9524248b61547c04278a7a369eca214d8fe8604c721087dee4e51a34eadc",
+    "requested_context_tokens": 2048,
+    "gpu_layers": 0,
+    "device": "none",
+    "kv_k": "q8_0",
+    "kv_v": "q8_0",
+    "kv_placement": "CPU",
+    "weight_loading": "mmap; no repack; no mmap prefetch",
+    "threads": 4,
+    "batch": 16,
+    "ubatch": 16,
+    "reasoning": "off",
+    "template_enable_thinking": false,
+    "working_set_limit_gib": 1.75,
+    "working_set_reserve_gib": 2.5,
+    "greeting_max_tokens": 64,
+    "greeting_deadline_seconds": 600,
+    "estimated_kv_capacity_mib": 119,
+    "observed_kv_allocation_bytes": null
+  },
+  "admission": {
+    "status": "rejected-before-model-load",
+    "phase": "initial-idle-events-and-admission",
+    "available_ram_gib": 9.26590347290039,
+    "available_commit_gib": 1.9612083435058594,
+    "free_vram_mib": 5467.0,
+    "gpu_temperature_c": 48.5,
+    "required_ram_gib": 4.25,
+    "required_commit_gib": 2.25,
+    "required_vram_mib": 1024,
+    "stop_ram_gib": 2.5,
+    "stop_commit_gib": 1,
+    "stop_vram_mib": 400,
+    "stop_gpu_temperature_c": 84,
+    "observed_inference_engines": 0,
+    "observed_loaded_ollama_models": 0,
+    "new_monitored_hardware_event": false,
+    "automatic_retry": false,
+    "old_cuda_profile_or_gate_changed": false,
+    "owner_apps_closed": false
+  },
+  "forecast": {
+    "status": "new-separate-cpu-runtime-hypothesis-not-a-measured-fit",
+    "analogy_source": "reports/2026-12-03-dhir5-q4-repack-greetings.json",
+    "dhir_no_repack_sampled_private_peak_gib": 0.3994941711425781,
+    "dhir_attention_kv_mib": 280,
+    "qwen3_06b_estimated_2k_q8_kv_mib": 119,
+    "cross_build_graph_uncertainty_gib": 0.5,
+    "unchanged_commit_stop_gib": 1,
+    "desktop_margin_gib": 0.5,
+    "rounded_new_admission_gib": 2.25,
+    "old_cuda_admission_gib": 2.875,
+    "limitations": "Different model/build observations are an analogy; no causal CUDA saving or hard upper bound is established."
+  },
+  "validation": {
+    "root_whole_private_source_review": true,
+    "focused_mocked_tests_passed": 9,
+    "focused_mocked_tests_seconds": 0.123,
+    "public_tests_passed_after_profile_adoption": 354,
+    "public_tests_seconds": 31.001,
+    "cpu_contract_sha256": "bbe201082d0c2dd81708edf3346e513d91c67f07e172fa7d1c8d010be8327bb4",
+    "private_parent_sha256": "ea6ceaef0f4059f0573552cf1300983df0f3161fc6502f21cfdb7aa404a28250",
+    "focused_tests_sha256": "496376f72037d84e05c7deb8a6d8cc3f41decb239362b514539acaf60304a000",
+    "root_source_review_sha256": "fd7b1ae435000a1a3977a0fef494080acf42c9aa28fe3631a0c7ea774abb1c6a"
+  },
+  "results": {
+    "native_load_seconds": null,
+    "greeting_wall_seconds": null,
+    "tokens_per_second": null,
+    "code_score": null,
+    "file_score": null,
+    "live_vscode_pass": null,
+    "physical_kv_growth_bytes": null,
+    "additional_observed_trained_models": 0,
+    "expanded_checklist_complete": false
+  },
+  "private_evidence": [
+    "local-data/2026-12-03-autonomous/cpu-subset-static-review-root-f/receipt.json",
+    "local-data/2026-12-03-autonomous/qwen3-cpu-source-review-root-f/adoption.json",
+    "local-data/2026-12-03-autonomous/qwen3-cpu-subset-authorization-root-f-a/failure.json",
+    "local-data/2026-12-03-autonomous/qwen3-cpu-subset-authorization-root-f-a/memory-initial.json"
+  ],
+  "limitations": [
+    "Installation and static closure verification do not establish native execution or model quality.",
+    "The failed admission reads no full model payload and starts no engine; it is not a native OOM.",
+    "Three owned loaded-module observations are required by the reviewed parent but remain unrun.",
+    "A separately proposed hard-commit-bounded stage remains preparation, not an admitted or measured result."
+  ]
+}

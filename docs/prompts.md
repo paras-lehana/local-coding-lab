@@ -2,6 +2,18 @@
 
 > Last updated: 2026-12-03. See the expanded campaign and dated continuations.
 
+Ongoing28 continuation,3December10:01UTC: checkpoint5e4105d is pushed after
+825-file public audit/0,1,207file links/0,566staged evidence-byte matches/0 and
+fivePowerShell parsers/0. The separate CPU-only subset passes fresh static
+25binary/PE/manifest validation;9focused testsPASS0.123s and354public tests
+PASS31.001s. New CPU2K profile262e9524... keeps the old CUDA gate unchanged.
+Actual fresh admission rejects at1.961208GiB availablecommit against2.25GiB;
+no model payload/native inference or count credit. Root now source-prepares
+a distinct hard384MiB process/job commit control using the already native-tested
+helper; no lower runtime stop, apps closed or owner approval loop. Native
+measurements, actual VS Code coding, larger contexts and full50coverage remain
+active unfinished requirements, with explicit report checklists.
+
 Ongoing28 continuation,3December09:50UTC: three Qwen3 dense artifacts are now
 full-hash verified and their exact contracts/profiles adopted. Twelve private
 contract tests pass0.157s;354public tests pass33.935s. All three initial native
