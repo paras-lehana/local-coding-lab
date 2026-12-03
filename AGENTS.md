@@ -1,5 +1,23 @@
 # Local Coding Lab
 
+Hash-sealed JSON/CSV evidence must retain its exact bytes in Git. The repository
+attributes disable newline conversion for those formats. Before publishing new
+sealed reports/parts/tables, verify the staged blob hashes as well as working
+files; a successful working-tree audit alone cannot detect Git filter changes.
+
+3 December2026 owner continuation: execute the living plan continuously; do not
+end a turn merely because a phase checkpoint/report is published or ask the owner
+to say continue. The owner now explicitly authorizes normal coding/file-reference
+checks in live VS Code, superseding earlier no-typing constraints. Use a dedicated
+owned window and synthetic workspace, preserve owner drafts, verify the actual
+selected endpoint/model/context and source-ground every claimed file read.
+Finish each model's report checklist before exact-file retirement and the next
+model. The owner requests at least50distinct models before further approval
+questions: track trained model identities separately from quant/config rows;
+availability research, downloads and admission rejections do not count as models
+tested. Preserve safety/ownership/resource gates and continue independent useful
+work when a specific lane cannot run. Do not invent scores or completeness.
+
 2 December2026 continuation: follow the living expanded campaign at
 docs/tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md.
 The owner explicitly requires research/plan/checklist before downloads, then

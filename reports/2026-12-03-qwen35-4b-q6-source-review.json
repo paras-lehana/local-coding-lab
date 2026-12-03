@@ -1,0 +1,225 @@
+﻿{
+    "schema":  "qwen35-4b-q6-source-qualification-v1",
+    "review_date":  "2026-12-03",
+    "scope":  "Bounded metadata and static source correspondence only. No full model download, full weight hash, native load, offline unittest, coding grade or editor test.",
+    "artifact":  {
+                     "repo":  "unsloth/Qwen3.5-4B-GGUF",
+                     "revision":  "e87f176479d0855a907a41277aca2f8ee7a09523",
+                     "filename":  "Qwen3.5-4B-Q6_K.gguf",
+                     "bytes":  3525956768,
+                     "remote_expected_sha256":  "fdedd781c9ce676ab66b018ca247ff78e8a33c98098a822c1e2d5075e7718f66",
+                     "local_full_verified":  false
+                 },
+    "bounded_prefix":  {
+                           "chunks":  [
+                                          {
+                                              "schema":  "bounded-gguf-prefix-source-v1",
+                                              "source_url":  "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q6_K.gguf",
+                                              "request_range":  "bytes=0-8388607",
+                                              "response_status":  206,
+                                              "content_range":  "bytes 0-8388607/3525956768",
+                                              "content_length":  "8388608",
+                                              "bytes_saved":  8388608,
+                                              "sha256":  "6083dd07d1703b79c97fae44f18cdc696fd7768f92aa18c692ca33a0d6eec515",
+                                              "full_artifact_expected_bytes":  3525956768,
+                                              "full_artifact_downloaded":  false,
+                                              "tensor_payload_interpreted":  false,
+                                              "redirect_url_saved":  false
+                                          },
+                                          {
+                                              "schema":  "bounded-gguf-adjacent-prefix-chunk-v1",
+                                              "observed_utc":  "2026-12-03T02:56:04.048118+00:00",
+                                              "source_url":  "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q6_K.gguf",
+                                              "request_range":  "bytes=8388608-16777215",
+                                              "response_status":  206,
+                                              "content_range":  "bytes 8388608-16777215/3525956768",
+                                              "content_length":  "8388608",
+                                              "bytes_saved":  8388608,
+                                              "sha256":  "8e0eddfb5d9223fb303927fe9b45e410398d2dcc164c76d79ea6b2b1d27b8ee1",
+                                              "full_model_downloaded":  false,
+                                              "redirect_url_saved":  false
+                                          }
+                                      ],
+                           "complete_header":  {
+                                                   "schema":  "bounded-gguf-complete-header-source-v1",
+                                                   "prefix_chunks":  2,
+                                                   "prefix_bytes":  16777216,
+                                                   "prefix_sha256":  "5862b1f16794d4293b02ea72a98982da58db04458be4cf57d7a53dd2062074cf",
+                                                   "metadata_json_sha256":  "0106d7cc0d78176b2b729b5a69b48c207896708e23a6c585f362f1016d2f4f53",
+                                                   "metadata_end_bytes":  10943081,
+                                                   "tensor_data_start":  10968224,
+                                                   "tensor_count":  426,
+                                                   "full_model_downloaded":  false,
+                                                   "tensor_payload_interpreted":  false
+                                               },
+                           "initial8m":  "Valid firstpartial response, insufficient metadata: parserEOFinside tokenizer stringarray. Resolvedbyadjacent secondrange, notamodel/runtimefailure.",
+                           "body_contains_tensor_payload_after_header":  true,
+                           "tensor_payload_interpreted":  false
+                       },
+    "header_fixture":  {
+                           "path":  "tests/fixtures/qwen35-4b-q6-header.json",
+                           "bytes":  86921,
+                           "sha256":  "0106d7cc0d78176b2b729b5a69b48c207896708e23a6c585f362f1016d2f4f53"
+                       },
+    "primary_sources":  {
+                            "value":  [
+                                          {
+                                              "filename":  "config.json",
+                                              "source_url":  "https://huggingface.co/Qwen/Qwen3.5-4B/resolve/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/config.json",
+                                              "status":  200,
+                                              "bytes":  3161,
+                                              "sha256":  "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670"
+                                          },
+                                          {
+                                              "filename":  "tokenizer_config.json",
+                                              "source_url":  "https://huggingface.co/Qwen/Qwen3.5-4B/resolve/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/tokenizer_config.json",
+                                              "status":  200,
+                                              "bytes":  16710,
+                                              "sha256":  "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8"
+                                          },
+                                          {
+                                              "filename":  "chat_template.jinja",
+                                              "source_url":  "https://huggingface.co/Qwen/Qwen3.5-4B/resolve/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/chat_template.jinja",
+                                              "status":  200,
+                                              "bytes":  7756,
+                                              "sha256":  "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+                                          }
+                                      ],
+                            "Count":  3
+                        },
+    "tensor_source_review":  {
+                                 "schema":  "qwen35-4b-q6-static-source-correspondence-v1",
+                                 "kind":  "Metadata/source inspection, not unittest/native inference or numerical model comparison",
+                                 "source_commit":  "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
+                                 "source_url":  "https://github.com/ggml-org/llama.cpp/blob/4231b23dc2c46661d01157aac5245bdcf03ce4b1/src/models/qwen35.cpp",
+                                 "header_json_sha256":  "0106d7cc0d78176b2b729b5a69b48c207896708e23a6c585f362f1016d2f4f53",
+                                 "expected_tensor_count":  426,
+                                 "observed_tensor_count":  426,
+                                 "missing":  [
+
+                                             ],
+                                 "duplicate_names":  [
+
+                                                     ],
+                                 "shape_or_type_differences":  [
+
+                                                               ],
+                                 "quant_type_counts":  [
+                                                           {
+                                                               "ggml_type":  0,
+                                                               "count":  177
+                                                           },
+                                                           {
+                                                               "ggml_type":  14,
+                                                               "count":  177
+                                                           },
+                                                           {
+                                                               "ggml_type":  8,
+                                                               "count":  72
+                                                           }
+                                                       ],
+                                 "stored_output_weight_present":  false,
+                                 "tied_embedding_shape":  [
+                                                              2560,
+                                                              248320
+                                                          ],
+                                 "mtp_tensor_count":  0,
+                                 "native_model_load":  false,
+                                 "full_weight_sha256_verified":  false,
+                                 "offline_unittests_run":  false
+                             },
+    "selected_tokenizer_review":  {
+                                      "schema":  "qwen35-4b-selected-token-literals-v1",
+                                      "kind":  "Selected metadata string/source comparison, not native test",
+                                      "vocabulary_size":  248320,
+                                      "selected_literals":  [
+                                                                {
+                                                                    "id":  248044,
+                                                                    "publisher_literal":  "\u003c|endoftext|\u003e",
+                                                                    "gguf_literal":  "\u003c|endoftext|\u003e",
+                                                                    "equal":  true
+                                                                },
+                                                                {
+                                                                    "id":  248045,
+                                                                    "publisher_literal":  "\u003c|im_start|\u003e",
+                                                                    "gguf_literal":  "\u003c|im_start|\u003e",
+                                                                    "equal":  true
+                                                                },
+                                                                {
+                                                                    "id":  248046,
+                                                                    "publisher_literal":  "\u003c|im_end|\u003e",
+                                                                    "gguf_literal":  "\u003c|im_end|\u003e",
+                                                                    "equal":  true
+                                                                },
+                                                                {
+                                                                    "id":  248055,
+                                                                    "publisher_literal":  "\u003c|vision_pad|\u003e",
+                                                                    "gguf_literal":  "\u003c|vision_pad|\u003e",
+                                                                    "equal":  true
+                                                                },
+                                                                {
+                                                                    "id":  248058,
+                                                                    "publisher_literal":  "\u003ctool_call\u003e",
+                                                                    "gguf_literal":  "\u003ctool_call\u003e",
+                                                                    "equal":  true
+                                                                },
+                                                                {
+                                                                    "id":  248059,
+                                                                    "publisher_literal":  "\u003c/tool_call\u003e",
+                                                                    "gguf_literal":  "\u003c/tool_call\u003e",
+                                                                    "equal":  true
+                                                                },
+                                                                {
+                                                                    "id":  248068,
+                                                                    "publisher_literal":  "\u003cthink\u003e",
+                                                                    "gguf_literal":  "\u003cthink\u003e",
+                                                                    "equal":  true
+                                                                },
+                                                                {
+                                                                    "id":  248069,
+                                                                    "publisher_literal":  "\u003c/think\u003e",
+                                                                    "gguf_literal":  "\u003c/think\u003e",
+                                                                    "equal":  true
+                                                                }
+                                                            ],
+                                      "gguf_eos_id":  248046,
+                                      "gguf_pad_id":  248055,
+                                      "official_tokenizer_eos":  "\u003c|im_end|\u003e",
+                                      "official_tokenizer_pad":  "\u003c|endoftext|\u003e",
+                                      "official_add_bos":  false,
+                                      "full_vocabulary_or_tokenizer_equivalence_established":  false,
+                                      "native_tokenization_or_stop_behavior_tested":  false
+                                  },
+    "template":  {
+                     "embedded_gguf_sha256":  "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67",
+                     "publisher_current_sha256":  "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+                     "same_template":  false,
+                     "embedded_undefined":  "nonthinkingclosedthink",
+                     "publisher_undefined":  "thinkingopens",
+                     "first_profile_explicit_enable_thinking":  false,
+                     "native_template_rendering_tested":  false
+                 },
+    "source_allocation_estimates":  {
+                                        "attention_kv4k_f16_bytes":  134217728,
+                                        "attention_kv16k_f16_bytes":  536870912,
+                                        "recurrent_r_one_row_bytes":  2359296,
+                                        "recurrent_s_one_row_bytes":  50331648,
+                                        "recurrent_total_one_row_bytes":  52690944,
+                                        "recurrent_formula":  "24layers*4bytes*((4-1)*(4096+2*16*128)+128*4096),one sequence row,no snapshots",
+                                        "ngl2_selected_spans_bytes":  609671168,
+                                        "ngl6_selected_spans_bytes":  983859456,
+                                        "ngl8_selected_spans_bytes":  1174525696,
+                                        "ngl30_selected_spans_bytes":  3228989184,
+                                        "ngl33_selected_spans_bytes":  3514988544,
+                                        "input_embedding_span_bytes":  521472000,
+                                        "gpu_output_tied_embedding_may_duplicate_cpu_input":  true,
+                                        "scope":  "Storedspans includealignment; nativebackendpadding,workspaces/drivercommitandactualplacementneedlogs."
+                                    },
+    "native_source":  {
+                          "commit":  "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
+                          "qwen35":  "https://github.com/ggml-org/llama.cpp/blob/4231b23dc2c46661d01157aac5245bdcf03ce4b1/src/models/qwen35.cpp",
+                          "loader":  "https://github.com/ggml-org/llama.cpp/blob/4231b23dc2c46661d01157aac5245bdcf03ce4b1/src/llama-model-loader.cpp",
+                          "hparams":  "https://github.com/ggml-org/llama.cpp/blob/4231b23dc2c46661d01157aac5245bdcf03ce4b1/src/llama-hparams.cpp",
+                          "recurrent":  "https://github.com/ggml-org/llama.cpp/blob/4231b23dc2c46661d01157aac5245bdcf03ce4b1/src/llama-memory-recurrent.cpp"
+                      }
+}

@@ -4,10 +4,24 @@
 for actual settings, evidence and explicit missing coverage. No new production
 winner is selected. Larger parameter count, higher precision and more allocated
 KV are hypotheses to test, not guarantees of better file-grounded code.
+The published ledger currently has93candidate groups,297configurations,
+182sealed attempts,137metrics and32dimensions across211table columns, including
+the native-on greeting/coding reports below. It preserves176prior seals,
+290prior configuration/cell records,80historical references and the frozen CSV.
+The earlier176-seal checkpoint remains historical. The campaign still has17distinct
+inference-observed trained identities and0completed expanded checklists.
 
 | Model / latest measured configuration | Useful evidence | Defects / limits / decision |
 |---|---|---|
-| Qwen3.5-9B Q4, ngl2/CPU4K f16KV/no-repack, thinking disabled | Physical-E verified; hi3.953/4.250s. Actual files6/6reads,9/9facts,7/8citations in346.110s; honest inventory/absent key. Indic4/6strict,JSON7/8; code fix9/9isolated, translation6/6AI | Wrong deletion-rule citation; null-default and JSON-delivery defects; one frozen command-copy miss has ambiguous prompt punctuation. Append-only tool prefix reuse works although standalone repeat has0cached tokens. First common-coding attempt rejected before load at6.634GiB RAM/2.343GiB commit; broader code/context/thinking/Q5 pending, no promotion |
+| Qwen3.5-9B Q4, ngl2/CPU4K f16KV/no-repack, thinking disabled | Physical-E verified; hi3.953/4.250s. Actual files6/6reads,9/9facts,7/8citations in346.110s; honest inventory/absent key. Indic4/6strict,JSON7/8; code fix9/9isolated, translation6/6AI | Wrong deletion-rule citation; null-default and JSON-delivery defects; one frozen command-copy miss has ambiguous prompt punctuation. Append-only tool prefix reuse works although standalone repeat has0cached tokens. Common coding, CPU16first1K and native-on diagnostics reported separately below; coding-a and GPU16 N01 rejections retained. Q5/broader completed coding/larger actual inputs and full editor workflow pending; no promotion |
+| Qwen3.5-9B Q4, sameGPU2/CPU4K f16KV, diagnostic common-four questions |3/4answers complete; unchanged TTL passes34/34isolated checks. Load11.360s. Whole request TTL216.453s/pool308.391s/merge279.266s | Merge4/8failure; intervals2048output limit at818.360s; frozen pool exits0without grade JSON and staysnull. TTL source-only format fails. Separate pool diagnostic confirms sync/async defects.2/4behavior-graded; no subset/full12/composite total |
+| Qwen3.5-9B Q4, separateCPU0/16K f16KV, first1K inline context | All4variants complete; three source cases strictJSON/schema,7/7facts,6/6source mappings; correct middle edit and UNKNOWN. Cold/repeat/edit109.704/107.796/112.766s | Actual1029input tokens,57on omission; no file-read credit or16K retention proof. Repeat/edit0cached tokens. CPUKV512MiB+state50.25MiB are reservations, physical occupied growthnull. Sampled private peak1.368GiB/RSS5.5GiB; larger inputs/thinking-context/quant/fullIDEpending |
+| Qwen3.5-9B Q4, proposedGPU2/CPU16K f16KV N01 | Source/profile identity retained; no model answers | Capacity-rejected before authorization: available commit4.391GiB below unchanged5.5GiB gate despite RAM11.398GiB and5475MiB freeVRAM. No quality score, no OOM or newmodelcount |
+| Qwen3.5-9B Q4, CPU0/16K actual Continue2.0.0 GUI I01 | Visible READY confirmed; wire1088input/2output, native prefill61.515s, whole62.437s, first content-bearing chunk61.640s | Greeting only. First body30.296s is keepalive, not text. Automatic title request separate. I02files/I03edit/I04freshness not tried due ambiguous tool settings; isolated CDP GUI route pending. Owned normal stop; no production/Copilot/SSH claim |
+| Qwen3.5-9B Q4, separateCPU0/16K nonthinking O0 TTL/merge |2/2answers complete; reviewed isolated TTL4/34 and merge4/8, valid selected-two subtotal0/2; whole requests652.406/152.515s. Sampled private peak1.368GiB | Both whole tasks fail. OriginalGPU2/4K TTL34/34 remains a separate pass; new TTL source differs. Context, placement, desktop/cache history differ, so no causal placement conclusion. Native-on pair below delivers no final code; full12/weighted scores null |
+| Qwen3.5-9B Q4, CPU0/16K native-on, separate256cap greeting |11input/256output tokens in107.156s; actual open thinking suffix verified; owned normal stop | No final text, finish=length; collector fails closed before repeat. Qualitynull. Output-budget exhaustion is not a semantic failure or hardware crash; no trained high/ultra effort level |
+| Qwen3.5-9B Q4, CPU0/16K native-on, separate1024cap greeting pair | Both final greetings delivered,369output tokens each; cold/repeat149.937/172.906s, first final146.750/169.391s. Sampled private1.361866GiB/RSS5.5GiB; minimum RAM4.821117GiB/commit3.371449GiB/freeVRAM4732MiB | Greeting diagnostics only; cache requested on repeat but0cached. CPU KV512MiB and recurrent50.25MiB are capacities, physical occupied growthnull. Different caps are separate runs; native-on coding unscored and no mode-only latency/quality conclusion |
+| Qwen3.5-9B Q4, CPU0/16K native-on TTL/merge,1024greeting qualification/2048coding cap | TTL931.859s at2.218tok/s; merge867.312s at2.375tok/s. Each generates2048tokens and finishes length. Sampled private peak1.368828GiB; normal owned stop/no new monitored event |0/2finals: reasoning present, empty final text.0/2behavior-graded, all task/subset/full12/weighted scoresnull; metadata-only review executes no generated code. Output limits are not observed semantic/syntax failures. Coding payloads match OFF, but greeting budget and desktop/cache histories differ; no general mode-only claim |
 | Dhir2B Q4, CPU4K f16KV, native nothink | Bare hi0.703s; eight short Indic answers delivered; numeral/inline-priority contracts pass; translation6/6 Codex-reviewed meaning criteria | Strict deterministic2/6; strict JSON5/8; code5/9 independent vectors; exact paths/default handling fail. Native16K; actual inputs79–190tokens. Separate file/context/common diagnostics below; matched16K precision,GPU and no-repack controls pending; not promoted |
 | Dhir2B Q8, matched CPU4K f16KV/native nothink | Bare hi1.219s; eight answers delivered; strict deterministic3/6; fixes numeric zero and the health path | Strict JSON4/8; code remains5/9 with different failures, including None and bool type; merge loses false/zero/empty values. Translation meaning6/6 Codex, format fail. Separate file/common results below; human review and matched16K/GPU controls pending; no uniform quant improvement or promotion |
 | Dhir2B Q4, separate CPU4K file-probe/telemetry twin | Native tools work;23successful read responses,5/6required paths; starts AGENTS;178.344s complete | Missing host; ignores active overrides already read;3/9semantic facts, invalid JSON and no per-field citation map. Repeated reads consume context. Later inline context/edit results below give no actual-file-reread credit; larger-context file-tool and GPU controls remain pending |
@@ -30,6 +44,15 @@ KV are hypotheses to test, not guarantees of better file-grounded code.
 [Qwen9 greeting qualification](../reports/2026-12-03-qwen35-9b-q4-greetings.json),
 [Qwen9 actual-file result](../reports/2026-12-03-qwen35-9b-q4-file-probe.json),
 [Qwen9 Indic/code-fix result](../reports/2026-12-03-qwen35-9b-q4-indic.json),
+[Qwen9 common-four](../reports/2026-12-03-qwen35-9b-q4-common-coding.json),
+[Qwen9 CPU16 first1K](../reports/2026-12-03-qwen35-9b-q4-context16k-cpu0.json),
+[Qwen9 pool diagnostic](../reports/2026-12-03-qwen35-9b-q4-pool-post-review.json),
+[Qwen9 GPU16 admission](../reports/2026-12-03-qwen35-9b-q4-n01-admission.json),
+[Qwen9 CPU16 off TTL/merge](../reports/2026-12-03-qwen35-9b-q4-cpu16-off-ttlmerge.json),
+[Qwen9 actual GUI smoke](../reports/2026-12-03-qwen35-9b-q4-live-ide-smoke.json),
+[Qwen9 native-on256cap](../reports/2026-12-03-qwen35-9b-q4-thinking-hi256.json),
+[Qwen9 native-on1024cap](../reports/2026-12-03-qwen35-9b-q4-thinking-hi1024.json),
+[Qwen9 native-on coding pair](../reports/2026-12-03-qwen35-9b-q4-cpu16-on-ttlmerge.json),
 [Dhir Q4/Q8 standalone comparison](tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md),
 [Q4 evidence](../reports/2026-12-02-dhir-q4-indic.json),
 [Q8 evidence](../reports/2026-12-02-dhir-q8-indic.json),

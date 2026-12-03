@@ -196,3 +196,26 @@ Primary alternatives: [Flint1.1](https://huggingface.co/RecursiveSI/flint-v1.1),
 These are source-backed scope/availability observations, not local comparison
 scores. The staged header source, current source snapshots and full-hash receipt
 are preserved separately in ignored evidence; no private source content appears here.
+# Distinct CPU-only16K fallback,3December
+
+N01's unchanged GPU2/16K authorization was rejected before loading at
+11.398GiB available RAM,4.391GiB available system commit and5475MiB free VRAM.
+This is a capacity result, not a model-quality result. A later snapshot had
+3.697GiB commit. Owner applications remain open; do not lower N01's5.5GiB gate.
+
+Prepare a separate `qwen35-9b-q4-cpu0-cpukv16k-no-repack` placement control.
+Its sole inference argument change from N01 is gpu-layers2→0. Attention KV
+remains CPU f16,512MiB configured at16K, with separate~50.25MiB recurrent state.
+Its provisional own-commit envelope is2GiB: prior GPU2/4K peak private~2.016GiB
+minus~.899GiB stored GPU tensor spans plus.375GiB KV delta gives~1.492GiB,
+then~.508GiB uncertainty. PrivateBytes and WDDM system commit differ, so this
+subtraction is a test hypothesis, not a memory bound or fit guarantee.
+
+The distinct load gate is3.5GiB commit=2estimated own+1stop+.5desktop margin;
+RAM9.5GiB and VRAM1024MiB. All stop floors remain2.5GiB RAM/1GiB commit/
+400MiB VRAM/84C. Retain the5.5GiB working-set cap,3.5GiB reserve, no-repack,
+no-prefetch and native off-mode template. CUDA initialization may still consume
+memory even with zero tensor offload. Qualify plain hi then only1K input before
+larger context or editor tests; observe actual private/system commit and paging.
+This does not satisfy N01, GPU utilization, native thinking, higher quantization
+or live IDE coverage. Those keep separate pending cells. No apps are closed.

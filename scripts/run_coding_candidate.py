@@ -4,7 +4,7 @@ The existing streaming collector supplies per-case wall limits and raw evidence.
 This controller adds current ownership, native context checks and normal stop.
 It never grades, executes generated answers, downloads or retries a failed run.
 Scope: exact Dhir2B/5B Q4/Q8 and Qwen3.5-9B Q4/Q5 graph contracts;
-requested context remains4K/16K, with explicit nonthinking for Qwen.
+requested context remains4K/16K, with explicit matching native Qwen modes.
 New graph acceptance is not a successful runtime/model qualification result.
 """
 from __future__ import annotations
@@ -74,6 +74,7 @@ def frozen_tasks(source: Path, selection: str) -> List[dict]:
 def validate_options(args: argparse.Namespace) -> None:
     """Require explicit finite budgets; longer diagnostics are opt-in."""
     maximum = 21600 if args.extended_diagnostic else 1200
+    owner.greeting_token_cap(getattr(args, "greeting_max_tokens", 64))
     if (not math.isfinite(args.deadline)
             or not 0 < args.deadline <= maximum
             or not math.isfinite(args.temperature)
@@ -222,6 +223,8 @@ def execute(args: argparse.Namespace) -> int:
     if sys.platform != "win32":
         raise ValueError("The owned runtime controller requires Windows")
     validate_options(args)
+    greeting_cap = owner.greeting_token_cap(
+        getattr(args, "greeting_max_tokens", 64))
     profile_path = ROOT / "profiles" / (args.profile + ".json")
     profile = lab.read_json(profile_path)
     authorization_path = owner.physical_path(args.authorization)
@@ -274,7 +277,9 @@ def execute(args: argparse.Namespace) -> int:
         "request_sampling": {"temperature": args.temperature, "top_p": 0.95,
                              "top_k": 20, "min_p": 0, "seed": args.seed},
         "reasoning_budget_request_override": None,
-        "greeting_max_tokens": 64, "greeting_deadline_seconds": 600,
+        "greeting_max_tokens": greeting_cap, "greeting_deadline_seconds": 600,
+        "greeting_cap_cohort": "default64" if greeting_cap == 64
+            else "explicit-capped-diagnostic",
         "suite_sha256": SUITE_SHA256, "graded": False,
         "controller_scope": "Exact selected graph contract, requested4K/16K; "
                             "actual runtime qualification remains separate",
@@ -326,9 +331,10 @@ def execute(args: argparse.Namespace) -> int:
         context_tools.wait_ready(session, profile, state)
         capacity = effective_context(profile, lab.read_json(output / "props.json"), native)
         calibration = session.measure("hi")
-        require_reserve(calibration["count"], 64, capacity)
+        require_reserve(calibration["count"], greeting_cap, capacity)
         owner.save_json(output / "greeting-input.json", calibration)
-        state["hi-cold"] = owner.greeting(output, profile, launcher, False, 64)
+        state["hi-cold"] = owner.greeting(
+            output, profile, launcher, False, greeting_cap)
         if (state["hi-cold"].get("usage") or {}).get("prompt_tokens") != calibration["count"]:
             raise ValueError("Greeting tokenizer calibration differs from actual usage")
         counts = {}
@@ -385,6 +391,7 @@ def main(argv: List[str] | None = None) -> int:
     parser.add_argument("--deadline", type=float, default=1200)
     parser.add_argument("--extended-diagnostic", action="store_true")
     parser.add_argument("--max-tokens", type=int, default=2048)
+    parser.add_argument("--greeting-max-tokens", type=int, default=64)
     parser.add_argument("--temperature", type=float, default=0)
     parser.add_argument("--seed", type=int, default=73)
     try:

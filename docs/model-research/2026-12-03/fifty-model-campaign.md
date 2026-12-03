@@ -1,0 +1,242 @@
+# Fifty-model autonomous campaign
+
+3 December2026 checkpoint. This extends the
+[living campaign](../../tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md).
+It is an ordered research and execution plan, not a scheduler, a50-model result
+or permission to bypass the owned-process and resource guards.
+
+The conservative current audit identifies **17 trained checkpoint lineages with
+actual inference evidence** and **33 additional source-pinned targets**. All50
+current full-campaign checklists remain explicitly incomplete. A greeting or
+partial workflow establishes inference, not a completed coding evaluation.
+Several historical models have extensive tests, including one complete extended
+scorecard, while useful current tuning, held-out or live editor coverage remains.
+
+Use [model identities](../../../catalog/model-identities.json) for observed
+responses, exact tested artifact identities and public evidence references.
+The [50-target roster](../../../catalog/candidate-roster-50.json) contains
+publisher revisions, original quantizer revisions, full expected SHA256s,
+selected monoliths/shards, resource/runtime conditions and per-model checklists.
+New artifact hashes are remote metadata, not fresh local verification.
+
+## Counting and evidence
+
+The count is a trained checkpoint identity, never a quantization, GPU layer
+count, cache format, engine, runtime or effort setting. Q4/Q6/Q8 on the same
+checkpoint count once. Publisher documentation identifies distinct thinking and
+instruct post-training checkpoints as separate identities. Merely changing a
+model-card revision does not create a new model.
+
+Ternary Bonsai2's preserved report identifies a ternary rendition of
+Qwen3.8-27B. Its PQ2/PTQ1/Q2 recipes remain important experiments under that
+lineage until separate post-training is established. This produces17 conservative
+lineages, versus18 branded families if Bonsai were separately labelled. The
+same conservative rule applies to official trained-quant and QAT recipes.
+
+Historical original Next80 and KimiLinear produced real responses even though
+their evidence is not represented as completed response attempts in the current
+ledger associations. Their public reports support inclusion. Groot produced
+greetings and tools before RAM stops. K2-MoVA, Bolt, Dory and InklingMini have no
+local response evidence; downloaded or researched weights do not count.
+
+The pure [counting tool](../../../scripts/model_identity_coverage.py) keeps
+configuration rows, observed identities and full-checklist identities separate.
+Its response count requires both an exact artifact SHA256 and a pinned public
+report. These are reviewed attestations; the tool does not execute models or
+verify report contents. Run it only after the required offline-validation window:
+
+```powershell
+python -B scripts/model_identity_coverage.py
+```
+
+An unavailable or permanently blocked target remains untried. Add another
+verified checkpoint and actually run it before claiming50 models tested.
+Do not count an admission rejection, model download, successful loader or paid
+hosted evaluation as local response evidence.
+
+## Practical queue
+
+| Order | Candidate/work | Why it is useful | Advance or fallback condition |
+|---|---|---|---|
+| Q01 | Finish current Qwen3.5-9B useful controls and live VS Code | Already verified; actual-file task reads6/6sources and returns9/9facts, with a citation defect | Complete/report the baseline, context, thinking and useful precision/GPU arms; preserve every rejected or unrun cell |
+| Q02 | Flint1.1 Q4_K_M | New tool/instruction post-training targets original Flint's weaknesses | Use reviewed `a7ce8c4` artifact pin and fresh allocation gates; if not admitted, record rejection and progress Q03 |
+| Q03 | Qwen3.5-4B Q6_K |3.526GB weights and hybrid attention make a relevant compact precision/reasoning hypothesis | Verify full bytes, header, tied embeddings, exported template and graph before short CPU qualification |
+| Q04 | Qwen3-4B Thinking2507 Q6_K |3.306GB, separately trained thinking checkpoint | Start small context; substantially larger full-attention KV than Qwen3.5-4B |
+| Q05 | Qwen3-4B Instruct2507 Q6_K | Same-size nonthinking trained control | Match tasks/precision; this is not a bool-toggle arm of the thinking checkpoint |
+| Q06 | Phi4-mini Q6; Granite4H-Tiny Q4; Coder2.5-7B Q4; Gemma3-4B QAT | Compact architecture, code-specialist and multilingual diversity | Qualify native tool parsers and memory independently; no transferred scores |
+| Q07 | Remaining medium models, Param2 and larger candidates | Tests dense reasoning, agentic coding, Indic strengths and alternative cache designs | Runtime/provenance and fresh resource gates decide order; do not close owner apps |
+| Q08 | Dory, InklingMini, remaining Flash/Strata/HotRod controls | Requested looped/sparse architecture and engine studies | Separate compatible runtime and exact-route baseline first; approximations receive separate quality labels |
+
+Keep the active Qwen9 weights until the current model's checklist review and
+report are complete. A prepared profile or published report checkpoint alone is
+not the end of the autonomous campaign. When a lane cannot run, continue other
+useful admitted work and preserve its reason. An incomplete cell is not zero.
+
+## Headroom-specific controls
+
+The current Qwen9 N01 GPU2/16K control keeps its original **5.5GiB free-commit**
+gate. A snapshot with3.7–4.4GiB available commit does not admit it. The following
+are **new source-budget hypotheses**, not lower N01 gates or measured fits:
+
+| New control | Fresh RAM / commit / VRAM admission proposal | Reasoning and qualification |
+|---|---|---|
+| Qwen9 CPU0/16K, no-repack/no-prefetch |9.5GiB /3.5GiB /1024MiB | Removing approximately0.899GiB GPU tensor spans may reduce WDDM commit, while16K adds0.375GiB attention KV. A rough2GiB own-commit envelope plus1GiB stop floor and0.5GiB desktop margin gives3.5GiB. CPU workspace and retained CUDA context remain uncertain. Greet and1K first; no assumed8K qualification |
+| New Qwen3.5-4B Q6 CPU0/4K, batch32/u32, no-repack/no-prefetch |8GiB /3.25GiB /1024MiB | File-backed weights3.284GiB are distinct from private commit. Provisional1.75GiB own-commit envelope includes0.125GiB attention KV, approximately0.049GiB recurrent state,0.75GiB metadata/tokenizer,0.5GiB CPU/workspace uncertainty and0.325GiB extra allowance. Add1GiB floor and0.5GiB desktop margin. A4.5GiB resident cap plus3.5GiB reserve gives8GiB RAM admission; paging is possible |
+
+The Qwen9 arithmetic `2.016-0.899+0.375≈1.492GiB` is a useful hypothesis from
+the prior sampled process peak, not a valid identity between Windows PrivateBytes
+and device/system commit. Their overlap differs by allocation. Neither table
+row proves a hard upper bound. Require full artifact/runtime pins, a fresh
+event/ownership check, tiny greeting/tool qualification and actual allocation
+logs before a longer prompt. A separate CPU-only runtime would change both
+placement and runtime and must be labelled accordingly.
+
+Preserve stop floors: **2.5GiB availableRAM,1GiB availablecommit,400MiB freeVRAM,
+84°C GPU**. Do not lower them to make a candidate fit. No application closure,
+clock/BIOS/driver/pagefile changes, unrelated process termination or old
+hardware-interrupted queue rearming belongs to this experiment.
+
+## Context and model-specific strengths
+
+The pinned publisher configurations give these **attention-KV-only f16
+estimates**. Recurrent state, checkpoints, alignment, weights and workspace add
+memory. Native allocation and occupied-token tests remain required.
+
+| Candidate | Attention geometry |16K estimate |128K estimate | Separate question |
+|---|---|---:|---:|---|
+| Qwen3.5-4B |8full-attention blocks,4KVheads×256 |512MiB |4GiB | Does hybrid memory efficiency preserve instructions and source citations? |
+| Qwen3-4B Thinking/Instruct2507 |36full-attention blocks,8KVheads×128 |2304MiB |18GiB | Does deeper trained thinking improve behavior enough to justify larger KV? |
+| Phi4-mini |32blocks,8KVheads×128 |2048MiB |16GiB | Does compact dense reasoning improve exact code/default handling? |
+| Granite4H-Tiny |4attention plus36Mamba blocks,4KVheads×128 |128MiB |1GiB | Can a compact attention cache support useful grounded long-context work? |
+
+Sources: pinned configurations for
+[Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/config.json),
+[Qwen3-4B Thinking](https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/config.json),
+[Phi4-mini](https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/config.json),
+and [Granite4H-Tiny](https://huggingface.co/ibm-granite/granite-4.0-h-tiny/blob/791e0d3d28c86e106c9b6e0b4cecdee0375b6124/config.json).
+
+Qualify each model's actual template and reasoning parser. No generic
+ultra/xhigh setting is assumed. A publisher's maximum context or recommended
+output length is separate from this rig's configured capacity and measured
+recall. Read the pinned card before every new candidate; vendor strengths are
+hypotheses until these fixtures measure them.
+
+## Required checklist before advancing a model
+
+Each model report and catalog entry must explicitly resolve the following
+items as measured, failed, interrupted, unsupported or untried-with-reason.
+“Unsupported” requires source evidence. Finite passing tests do not certify
+bug-free code. An incomplete model sweep must remain labelled incomplete.
+
+| Item | Required evidence |
+|---|---|
+| Identity and research | Publisher/checkpoint, license, quantizer/revision/files/full hashes, architecture, capabilities and claimed USP; dated availability gaps |
+| Runtime and fit | Runtime/template pins, actual tensor inventory, fresh RAM/commit/VRAM, single-engine ownership, tiny qualification and normal stop |
+| Greeting and tooling | Bare greeting≤600s; real read tools, literal path/token preservation and effective request controls |
+| Instructions and file references | Actual AGENTS/.github/.claude reads, precedence, source citations, missing facts and honest read inventory |
+| Code correctness | Complete source review before offline isolated execution; syntax and behavior separate; preserve screened/incomplete answers unscored |
+| Context and history | Actual input occupancy, cold/repeat/edit/omission, beginning/middle/end facts, changed-file reread, KV allocation versus residency |
+| Useful tuning | Matched precision, native reasoning/budget, CPU/GPU placement, KV precision/location and batch controls; explain rejected/unhelpful arms |
+| Model USP and modalities | Same Hindi/Hinglish protected-token tasks and model-specific tests; image input, speech, SVG code and native image generation separate |
+| Live VS Code | Dedicated owned workspace: selected endpoint/model verified, greeting, code edit, current-file read, changed-file reread and prior chat marker |
+| Final report and rotation | Per-model bugs/pros/cons/settings/timings, evolving matrix/article updates, finalist seeds/held-out where relevant, exact-file retirement receipt and restore pins |
+
+One-factor controls precede combined profiles. Do not blindly run every
+Cartesian product on weak models; record why cells are not useful and deepen
+promising candidates. New metric columns default to not-tried for older models.
+Native-quality grading, downloads, builds, large hashes and inference never run
+concurrently on this constrained host.
+
+## Live editor protocol
+
+The owner now authorizes normal coding and file-reference work in actual
+VS Code. Use a dedicated disposable workspace/window and synthetic benchmark
+repository. Preserve owner drafts and verify focus before typing. Capture the
+actual selected local endpoint, request/response and generated changes. Run
+generated code only after source review in the existing isolated grader.
+
+Exercise a simple greeting, the instruction-file chain, a real code change,
+changed-file recovery, an earlier chat marker and an absent-source question.
+Record editor/version, actual input tokens, first visible/final timing and
+complete workflow duration. API health and context labels cannot satisfy this
+gate. No fake source citations or visible reasoning substituted for a final
+answer. A locked desktop or owner draft is a concrete editor-test disposition,
+not a reason to terminate unrelated useful research work.
+
+## Requested availability/runtime gaps
+
+| Candidate | Keep visible and recheck |
+|---|---|
+| Qwen4 | Hosted Max announcement exists; official local checkpoint/quant unavailable in the dated review. Experimental graph code is not downloadable weights |
+| Chariot10.7B/1.7B/745M | Launch verified; public tokenizer is not an LLM checkpoint. Require weights/license/runtime |
+| Sarvam105 original/1711 | Distinct lineages with large artifacts and conversion/routing conditions. No resident-fit claim from summed64GB RAM+10GB VRAM |
+| Inkling2Small594B | Smallest verified GGUF171.729GB; disk and memory disposition, no invented inference. Mini does not fulfill Small's row |
+| Patram1.5 | Separate gated document VLM; vision runtime/projector and OCR tasks required |
+| SarvamEdge | ASR/TTS/translation capability rows, not filler for50 coding-model identities |
+| Flint Max | Name unverified; Flint1.1 is separately named, not a silent replacement |
+| Strata/HotRod | Engine controls under the same Flash model. Exact routing first, approximations separately; Linux predictor performance does not prove Windows compatibility |
+
+The family research records remain in the
+[release verification](../../../research/releases/2026-12-02-candidate-verification.md).
+Freshly pinned alternatives must replace targets that cannot run before any
+50-tested claim. Full quality comparisons stay within their original fixtures,
+deadlines, cache states and requested controls. No production winner is selected
+by this roster.
+
+## All50 planned checkpoint targets
+
+Selected artifact size is decimalGB, not total memory. Every row's full
+checklist is incomplete. The machine-readable roster retains complete pins.
+
+| ID | Checkpoint | Selected GB | Evidence state / fit tier |
+|---|---|---:|---|
+| M01 | [Qwen3-Next-80B-A3B-Instruct IQ3_M (original historical installation)](https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/tree/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7) | 36.644 | observed-inference / historical-conditions-no-fresh-admission |
+| M02 | [Recursive Flint 40B-A2.5B UD-Q3_K_XL](https://huggingface.co/RecursiveSI/flint/tree/2a247be0c0aec895ccb0ac7ca92229ec6df37288) | 18.495 | observed-inference / historical-conditions-no-fresh-admission |
+| M03 | [Qwen3.6-35B-A3B UD-Q4_K_M](https://huggingface.co/Qwen/Qwen3.6-35B-A3B/tree/345d467b117d1fd5eda9b879a5988de9ae5f47a7) | 22.135 | observed-inference / historical-conditions-no-fresh-admission |
+| M04 | [Gemma 4 26B-A4B IT official QAT Q4_0](https://huggingface.co/google/gemma-4-26B-A4B-it/tree/4d7ae4984b7db7de8f8457170b3f1a419ee76d52) | 14.439 | observed-inference / historical-conditions-no-fresh-admission |
+| M05 | [GLM-4.7-Flash UD-Q4_K_XL](https://huggingface.co/zai-org/GLM-4.7-Flash/tree/7dd20894a642a0aa287e9827cb1a1f7f91386b67) | 17.520 | observed-inference / historical-conditions-no-fresh-admission |
+| M06 | [Gemma 4 31B IT official QAT Q4_0](https://huggingface.co/google/gemma-4-31B-it/tree/842da3794eaa0b77d5f08bae87a17459d91ff475) | 17.651 | observed-inference / historical-conditions-no-fresh-admission |
+| M07 | [Qwen3-Coder 30B A3B UD-Q4_K_XL](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/tree/b2cff646eb4bb1d68355c01b18ae02e7cf42d120) | 17.665 | observed-inference / historical-conditions-no-fresh-admission |
+| M08 | [Kimi Linear 48B A3B Instruct Q4_K_M](https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Instruct/tree/e1df551a447157d4658b573f9a695d57658590e9) | 30.061 | observed-inference / historical-conditions-no-fresh-admission |
+| M09 | [Qwen3-Coder Next 80B A3B Q4_K_M](https://huggingface.co/Qwen/Qwen3-Coder-Next/tree/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb) | 48.528 | observed-inference / historical-conditions-no-fresh-admission |
+| M10 | [LiquidAI LFM2.5-24B-A2B QAD Q4_0](https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/tree/3dc4cd09c9a2a99e1e819693e79d3aba5e9bb4f2) | 13.578 | observed-inference / historical-conditions-no-fresh-admission |
+| M11 | [Qwen3.8-27B dense UD-Q6_K (plain)](https://huggingface.co/Qwen/Qwen3.8-27B/tree/37561816e66b5b9153b1b64c10968c18c1e6f4a0) | 21.984 | observed-inference / historical-conditions-no-fresh-admission |
+| M12 | [Groot-19B-A3B-261023 Q4_K_M (bartowski)](https://huggingface.co/GrootTeam/Groot-19B-A3B-261023/tree/d089dadfe280289b2f3cd2ae9ef9796c2495529a) | 12.484 | observed-inference / historical-conditions-no-fresh-admission |
+| M13 | [Gemma4 12B IT official QAT Q4_0](https://huggingface.co/google/gemma-4-12B-it/tree/43c9d014b231474fa7212dbb48a762566c2b255d) | 6.976 | observed-inference / historical-conditions-no-fresh-admission |
+| M14 | [Qwen3.8-Flash-Next GSQ-RCO Q2_0 split GGUF](https://huggingface.co/Qwen/Qwen3.8-Flash-Next/tree/812d96e10a0dd82b69d749e68693698cf6c36daa) | 66.424 | observed-inference / historical-conditions-no-fresh-admission |
+| M15 | [Dhir-2B Q4_K_M](https://huggingface.co/zenteiq-ai/Dhir-2B/tree/7cbe444cd1e45e25197cfa0f683b2cb575858169) | 1.286 | observed-inference / historical-conditions-no-fresh-admission |
+| M16 | [Dhir-5B-A1.7B Q4_K_M](https://huggingface.co/zenteiq-ai/Dhir-5B-A1.7B/tree/b2e70cd2c335dd9758983992fcc734574dba866e) | 3.362 | observed-inference / historical-conditions-no-fresh-admission |
+| M17 | [Qwen3.5-9B Q4_K_M (unsloth) - apps-open first qualification arm](https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a) | 5.681 | observed-inference / historical-conditions-no-fresh-admission |
+| M18 | [Recursive Flint1.1 39.8B-A2.5B](https://huggingface.co/RecursiveSI/Flint-v1.1/tree/db1fdc0fbffecf3b1df4fa2b0d44b75e5237e469) | 23.388 | not-tried / large-conditional |
+| M19 | [Nemotron-Labs Dory1.0 4B](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16/tree/ee517dd388a9b348890ae1e00dacc5eb4d0c750d) | 3.673 | not-tried / small-runtime-blocked |
+| M20 | [K2 Horizon MoVA36B-A4B](https://huggingface.co/IFM/K2-Horizon-MoVA-36B-A4B/tree/3fb5edfa484350459fb6b7461f80b5701b7dd6b4) | 22.368 | not-tried / large-conditional |
+| M21 | [Nemotron3.5 Bolt74B-A9B 24GB](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB/tree/e0590ed2f3a564fd99725d9d891cb09deb7cc201) | 22.018 | not-tried / large-conditional |
+| M22 | [Sarvam30B](https://huggingface.co/sarvamai/sarvam-30b/tree/2784c524a2f2a08f597adc5530d13ec66079e347) | 19.571 | not-tried / large-conditional |
+| M23 | [Sarvam1 base2B](https://huggingface.co/sarvamai/sarvam-1/tree/e9607337286ddf496d4a2562b194e489dcf3feea) | 2.074 | not-tried / small-base-control |
+| M24 | [SarvamM24B](https://huggingface.co/sarvamai/sarvam-m/tree/01534a53c46f2788e392dbb3d994e0fa8f04d3fd) | 25.055 | not-tried / large-conditional |
+| M25 | [Param2-17B-A2.4B-Thinking](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking/tree/a49618234cc317129db8c77778973d3b2bb0d6d1) | 10.544 | not-tried / medium-provenance-gated |
+| M26 | [Inkling2Mini26.4B-A3.4B](https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9) | 17.628 | not-tried / large-runtime-blocked |
+| M27 | [Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B/tree/2fc06364715b967f1860aea9cf38778875588b17) | 0.639 | not-tried / small |
+| M28 | [Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B/tree/15852e8c16360a2fea060d615a32b45270f8a8fc) | 1.575 | not-tried / small |
+| M29 | [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a) | 3.526 | not-tried / small-priority |
+| M30 | [Qwen3-4B-Thinking-2507](https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/tree/768f209d9ea81521153ed38c47d515654e938aea) | 3.306 | not-tried / small-priority |
+| M31 | [Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554) | 3.306 | not-tried / small-priority |
+| M32 | [Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B/tree/b968826d9c46dd6066d109eabc6255188de91218) | 5.028 | not-tried / medium |
+| M33 | [Qwen3-14B](https://huggingface.co/Qwen/Qwen3-14B/tree/40c069824f4251a91eefaf281ebe4c544efd3e18) | 9.002 | not-tried / medium-conditional |
+| M34 | [Qwen3-32B](https://huggingface.co/Qwen/Qwen3-32B/tree/9216db5781bf21249d130ec9da846c4624c16137) | 19.762 | not-tried / large-conditional |
+| M35 | [Qwen2.5-Coder7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/tree/c03e6d358207e414f1eca0bb1891e29f1db0e242) | 4.683 | not-tried / small-priority |
+| M36 | [Qwen2.5-Coder14B-Instruct](https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct/tree/aedcc2d42b622764e023cf882b6652e646b95671) | 8.988 | not-tried / medium-conditional |
+| M37 | [Qwen2.5-Coder32B-Instruct](https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct/tree/381fc969f78efac66bc87ff7ddeadb7e73c218a7) | 19.851 | not-tried / large-conditional |
+| M38 | [Devstral-Small-2507 24B](https://huggingface.co/mistralai/Devstral-Small-2507/tree/bd165ab26cebbcc2eea2c4ecbfc07f3ac42b3c39) | 14.334 | not-tried / medium-conditional |
+| M39 | [MistralSmall3.2-24B-Instruct2506](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506/tree/95a6d26c4bfb886c58daf9d3f7332c857cb27b43) | 14.334 | not-tried / medium-conditional |
+| M40 | [Magistral-Small-2509 24B](https://huggingface.co/mistralai/Magistral-Small-2509/tree/a31cc96ab10cf19bc42c628fedf1e359e0853c49) | 14.334 | not-tried / medium-conditional |
+| M41 | [DeepSeekR1-Distill-Qwen14B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/tree/1df8507178afcc1bef68cd8c393f61a886323761) | 8.988 | not-tried / medium-conditional |
+| M42 | [DeepSeekR1-Distill-Qwen32B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B/tree/711ad2ea6aa40cfca18895e8aca02ab92df1a746) | 19.851 | not-tried / large-conditional |
+| M43 | [gpt-oss20B](https://huggingface.co/openai/gpt-oss-20b/tree/6cee5e81ee83917806bbde320786a8fb61efebee) | 12.110 | not-tried / medium-conditional |
+| M44 | [Granite4.0-h-tiny7B-A1B](https://huggingface.co/ibm-granite/granite-4.0-h-tiny/tree/791e0d3d28c86e106c9b6e0b4cecdee0375b6124) | 4.231 | not-tried / small-priority |
+| M45 | [Granite4.0-h-small32B-A9B](https://huggingface.co/ibm-granite/granite-4.0-h-small/tree/b8c0982bab7fde4eb48110f5a069527c008fab39) | 19.477 | not-tried / large-conditional |
+| M46 | [LFM2.5-1.2B-Instruct](https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct/tree/b9d816ab510f9a28dca37cb182e9da8b0226e13c) | 0.963 | not-tried / small |
+| M47 | [Phi4-mini-instruct3.8B](https://huggingface.co/microsoft/Phi-4-mini-instruct/tree/cfbefacb99257ffa30c83adab238a50856ac3083) | 3.156 | not-tried / small-priority |
+| M48 | [Olmo3-7B-Think](https://huggingface.co/allenai/Olmo-3-7B-Think/tree/d97e442d7cc678210054dbcc9b440894d62c89a4) | 4.472 | not-tried / small |
+| M49 | [Gemma3-12B-it](https://huggingface.co/google/gemma-3-12b-it/tree/96b6f1eccf38110c56df3a15bffe176da04bfd80) | 8.074 | not-tried / medium |
+| M50 | [Gemma3-4B-it](https://huggingface.co/google/gemma-3-4b-it/tree/093f9f388b31de276ce2de164bdc2081324b9767) | 3.155 | not-tried / small-priority |

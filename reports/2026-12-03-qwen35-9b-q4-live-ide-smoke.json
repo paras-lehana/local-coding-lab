@@ -1,0 +1,175 @@
+{
+  "schema": "qwen9-live-ide-smoke-reviewed-v1",
+  "cohort": "diagnostic-live-gui-greeting-only",
+  "run_id": "qwen9-q4-cpu16-live-ide-a",
+  "model_checklist_complete": false,
+  "identity": {
+    "profile": "qwen35-9b-q4-cpu0-cpukv16k-no-repack",
+    "profile_sha256": "48dea2d0652fee875c410190cb33b0be3e23101d91a66833b65d56de102d8651",
+    "model": {
+      "repo": "unsloth/Qwen3.5-9B-GGUF",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "filename": "Qwen3.5-9B-Q4_K_M.gguf",
+      "bytes": 5680522464,
+      "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+    },
+    "runtime_source_commit": "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
+    "runtime_manifest_sha256": "ae877df158060a1ff29f0696c152201667b14d5a3add3ecf05e89f7a8189e0e3",
+    "header_sha256": "ed90584a53124282515834bd446095edbbcda39ad4ed994f0de9d9b30438839d",
+    "chat_template_sha256": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67"
+  },
+  "configured_context_tokens": 16384,
+  "native_qualification": {
+    "load_seconds": 14.953000000008615,
+    "greeting_stream_wall_seconds": 8.625,
+    "greeting_first_content_seconds": 2.827999999979511,
+    "greeting_usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 10,
+      "total_tokens": 23,
+      "cached_tokens": 0
+    },
+    "greeting_native_timings": {
+      "cache_n": 0,
+      "prompt_n": 13,
+      "prompt_ms": 2767.405,
+      "prompt_per_second": 4.697541559692202,
+      "predicted_n": 10,
+      "predicted_ms": 5788.007,
+      "predicted_per_second": 1.5549393772329578
+    },
+    "separate_from_actual_gui": true
+  },
+  "gui": {
+    "client": "Continue",
+    "client_version": "2.0.0",
+    "prompt_id": "I01",
+    "delivery": "exposed-GUI-quick-action-empty-owned-scaffold",
+    "no_context_requested": true,
+    "native_model_api_called_by_driver": false,
+    "physical_input": false,
+    "final_marker": "READY",
+    "gui_visible_marker_root_reviewed": true,
+    "request_controls": {
+      "model": "qwen35-9b-lab",
+      "max_tokens": 2048,
+      "temperature": 0,
+      "top_p": 1,
+      "top_k": 0,
+      "min_p": 0,
+      "seed": 73,
+      "repeat_penalty": 1,
+      "stream": true,
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "message_count": 2,
+    "request_tool_schema_count": 0,
+    "usage": {
+      "prompt_tokens": 1088,
+      "completion_tokens": 2,
+      "total_tokens": 1090,
+      "cached_tokens": 0
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 1088,
+      "prompt_ms": 61514.72,
+      "prompt_per_second": 17.686823576535826,
+      "predicted_n": 2,
+      "predicted_ms": 775.98,
+      "predicted_per_second": 1.288693007551741
+    },
+    "transport_first_body_seconds": 30.296000000002095,
+    "transport_first_body_is_answer_text": false,
+    "first_content_bearing_chunk_seconds": 61.64000000001397,
+    "whole_request_seconds": 62.437000000005355,
+    "keepalive_chunk_seconds": [
+      30.296000000002095,
+      60.5
+    ],
+    "request_bytes": 5144,
+    "response_bytes": 1325,
+    "finish_reason": "stop",
+    "tools_files_edits_freshness_claimed": false
+  },
+  "automatic_title": {
+    "separate_request": true,
+    "max_output_tokens": 16,
+    "usage": {
+      "prompt_tokens": 78,
+      "completion_tokens": 5,
+      "total_tokens": 83,
+      "cached_tokens": 0
+    },
+    "whole_request_seconds": 5.562000000005355,
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 78,
+      "prompt_ms": 4031.516,
+      "prompt_per_second": 19.347560570266868,
+      "predicted_n": 5,
+      "predicted_ms": 1524.171,
+      "predicted_per_second": 2.6243774484621474
+    },
+    "title_text_exported": false
+  },
+  "remaining_editor_cases": {
+    "I02-files": {
+      "status": "not-tried",
+      "reason": "ambiguous unnamed tool-setting controls; no guessed tool-policy mutation"
+    },
+    "I03-code-edit": {
+      "status": "not-tried",
+      "reason": "ambiguous unnamed tool-setting controls; no guessed tool-policy mutation"
+    },
+    "I04-history-freshness": {
+      "status": "not-tried",
+      "reason": "ambiguous unnamed tool-setting controls; no guessed tool-policy mutation"
+    }
+  },
+  "stop": {
+    "normal_owned_stop_verified": true,
+    "finished_utc": "2026-12-03T03:39:20.983346+00:00",
+    "new_monitored_hardware_event": false,
+    "owned_experiment_windows_closed": true,
+    "recorded_requests": 2,
+    "hardware_stability_claim": false,
+    "production_availability_claim": false
+  },
+  "provenance": {
+    "approval_sha256": "38b044629180b158d2a6ff80517b27207ff0e11a6d92d81f246f90be62034239",
+    "parent_public_report": "reports/2026-12-03-qwen35-9b-q4-context16k-cpu0.json",
+    "parent_public_report_sha256": "0fe347a22a59222d6f3669f35b40443478fa2b659a36502023b6ba50965e743e",
+    "source_sha256": {
+      "owned-editor.json": "a1bae830cca6ba658ad7de5f044253a17c31d2304dc851868c11eb192291e8dc",
+      "props.json": "6916d9a8bbe29be3425d5fe90f7f120367c6a1702a67d7d35653ab54e76dab57",
+      "editor-wire/recorder.json": "3a34b4154152985c9b6e37c89acda48e0632a126d6da11393758efdcdec205b7",
+      "editor-wire/request-0001/receipt.json": "51104f9ff4f0d8e60ac390009b256bb8488a79892e6f64df3a85547115f96800",
+      "editor-wire/request-0001/request.body.bin": "106e42d430ba686e62719a9e7294686b5b995518fd0fffe59ed09176070897e6",
+      "editor-wire/request-0001/response.body.bin": "ac7d753119e3db73066288db629c7b2321650da6a0d38baed339f2c9fb6b2d92",
+      "editor-wire/request-0001/response.chunks.jsonl": "a3fcc78a71dd82d8c2b6ecea311865a4175f331c92c7cdd7667b6c5a8ecd3048",
+      "editor-wire/request-0002/receipt.json": "9a5e0ff759e9f6c199c12c579a9f7f76b985bf9623472108ad15884c1b43ca56",
+      "editor-wire/request-0002/request.body.bin": "46074a7b8e1691cd6ee67b8cf13f898ad13636bbcfa747b4b1954bb0298ec012",
+      "editor-wire/request-0002/response.body.bin": "55baacffd2edeccd5c8c66623df50c4d8a494cababe5e38dca3826cb54f9fe03",
+      "continue-driver-receipts/I01-d7ec6da3c2c7d58e36a1bed9cbb14f89.json": "3a3dec1835a73a36ac731b165bedba4ee923c435c11c34a20b1abad199399bfc",
+      "continue-driver-control-I01-preserved.json": "f35add4cb1e2fc07fd0b8085f9d9b2cb140d1f4ad8376fa2bf397c02b4d7abb3",
+      "server/runs/server-20261203-082737/stop.json": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+      "ui-i01-result-25.json": "076ee70358d661c501e0ebd1a4080864e288b240b3a0144ec90e24f23f35aa6c",
+      "ui-i01-result-25.png": "ae2c1992d3fe61bf6d21a268ab444100c54773e35f47bd79338abcc4712607a0",
+      "ui-close-owned-final-81.json": "3af0abedbc2339b4a266133e44978cd81bc40823ec90e0cae330755d2849ad6b",
+      "ui-owned-closed-82.json": "415dea066ad537547e17ced14b44d5190a7116999b910c30c8e19bbae63d8842",
+      "hi-cold-response.json": "37e05da52b27a4de150ca1669d399be07af8a2b9977fbc989f3ed41d9e9380c7"
+    },
+    "exporter_sha256": "e52238b700f15a31c901787636f143d03d042b9b9adedfb5a693f178ce35405b"
+  },
+  "limitations": [
+    "Greeting-only actual GUI evidence; no file/edit/freshness, Copilot or remote SSH qualification.",
+    "Two30s SSE keepalives are not visible answer text.",
+    "Configured16K is not measured16K input or permanent memory.",
+    "Private request/UI text and images are not exported.",
+    "No native-thinking answer, full coding score, promotion or general stability follows.",
+    "Reliable isolated CDP GUI routing and verified tool policy remain the next integration step."
+  ]
+}

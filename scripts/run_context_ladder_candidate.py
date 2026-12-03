@@ -28,6 +28,7 @@ from scripts import run_file_probe_candidate as file_probe  # noqa: E402
 from scripts import run_indic_candidate as owner  # noqa: E402
 from scripts import dhir_graph_contract as dhir_graph  # noqa: E402
 from scripts import qwen35_graph_contract as qwen_graph  # noqa: E402
+from scripts import qwen35_4b_graph_contract as qwen4_graph  # noqa: E402
 
 FIXTURE = ROOT / "benchmarks/fixtures/context-ladder-v1"
 CHECKS = ROOT / "benchmarks/checks/context-ladder-v1.json"
@@ -149,6 +150,8 @@ def graph_contract(profile: dict) -> Any:
         return dhir_graph
     if isinstance(model, str) and model in qwen_graph.MODELS:
         return qwen_graph
+    if isinstance(model, str) and model in qwen4_graph.MODELS:
+        return qwen4_graph
     raise ValueError("No reviewed graph contract for this model ID")
 
 
@@ -262,13 +265,7 @@ def wait_ready(session: LiveSession, profile: dict, state: dict) -> None:
         owner.save_json(session.output / "props.json", session.api("/props"))
         rendered = session.api("/apply-template", {
             "messages": [{"role": "user", "content": "hi"}]})
-        owner.save_json(session.output / "default-template-probe.json", rendered)
-        prompt = rendered.get("prompt")
-        probe = profile.get("template_probe", {})
-        if (not isinstance(prompt, str) or not prompt
-                or any(s not in prompt for s in probe.get("contains", []))
-                or any(s in prompt for s in probe.get("excludes", []))):
-            raise ValueError("Effective template does not match profile probe")
+        owner.record_template_probe(session.output, profile, rendered, state)
     finally:
         session.end_time = old_end
 
@@ -351,7 +348,7 @@ def collect_case(session: LiveSession, native_pid: int, name: str,
                  output_tokens: int = OUTPUT_TOKENS,
                  cohort: str = "diagnostic") -> dict:
     """Freeze and bound a whole streamed request; partial work stays unscored."""
-    if measured["count"] + OUTPUT_TOKENS + MARGIN_TOKENS > context:
+    if measured["count"] + output_tokens + MARGIN_TOKENS > context:
         raise ValueError("Actual rendered input plus reserve exceeds slot")
     case = session.output / "cases" / name
     case.mkdir(parents=True, exist_ok=False)
@@ -529,6 +526,7 @@ def validate_options(args: argparse.Namespace) -> None:
     """Keep ordinary budgets unchanged; longer collection is explicitly labelled."""
     maximum_case = 3600 if args.extended_diagnostic else 600
     maximum_job = 21600 if args.extended_diagnostic else 10800
+    owner.greeting_token_cap(getattr(args, "greeting_max_tokens", 64))
     if (not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_.-]*", args.profile)
             or not math.isfinite(args.deadline)
             or not 0 < args.deadline <= maximum_case
@@ -544,6 +542,8 @@ def execute(args: argparse.Namespace) -> int:
     if sys.platform != "win32":
         raise ValueError("Owned context controller requires Windows")
     validate_options(args)
+    greeting_cap = owner.greeting_token_cap(
+        getattr(args, "greeting_max_tokens", 64))
     profile_path = ROOT / "profiles" / (args.profile + ".json")
     profile = lab.read_json(profile_path)
     requested_ctx = int(profile["args"][
@@ -581,7 +581,10 @@ def execute(args: argparse.Namespace) -> int:
         "cohort": ("extended-diagnostic" if args.extended_diagnostic
                    else "diagnostic"),
         "extended_diagnostic": args.extended_diagnostic,
-        "greeting_deadline_seconds": 600, "greeting_max_output_tokens": 64,
+        "greeting_deadline_seconds": 600,
+        "greeting_max_output_tokens": greeting_cap,
+        "greeting_cap_cohort": "default64" if greeting_cap == 64
+            else "explicit-capped-diagnostic",
         "profile_name": args.profile,
         "profile": profile, "profile_sha256": lab.digest(profile_path),
         "authorization": authorization,
@@ -655,10 +658,11 @@ def execute(args: argparse.Namespace) -> int:
                  output / "loaded-empty.json")
         owner.save_json(output / "allocation-loaded.json",
                         allocation_evidence(output))
-        # Plain greeting remains a separate64-token diagnostic qualification.
+        # Greeting has its own explicit cap; the600s whole-case gate is fixed.
         state["hi-cold"] = collect_case(
             session, state["native_process"]["pid"], "greeting", "hi",
-            session.measure("hi"), profile["alias"], context, 600, False, 64)
+            session.measure("hi"), profile["alias"], context, 600, False,
+            greeting_cap)
         require_collected_greeting(state["hi-cold"])
         state["status"] = "collecting-context-ladder"
         owner.save_json(record, state)
@@ -704,9 +708,10 @@ def main(argv: Optional[list[str]] = None) -> int:
         parser.add_argument("--" + name, type=Path, required=True)
     parser.add_argument("--targets", type=int, nargs="+", default=list(TARGETS))
     parser.add_argument("--deadline", type=float, default=600)
+    parser.add_argument("--greeting-max-tokens", type=int, default=64)
     parser.add_argument("--extended-diagnostic", action="store_true",
                         help="Label a fresh arm; allow case<=3600s and "
-                             "job<=21600s. Greeting remains600s/64tokens.")
+                             "job<=21600s. Greeting remains600s with its own cap.")
     parser.add_argument("--job-seconds", type=float, default=10800)
     try:
         return execute(parser.parse_args(argv))

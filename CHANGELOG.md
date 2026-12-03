@@ -1,5 +1,36 @@
 # Changelog
 
+## 0.13.2 - 2026-12-03 (campaign in progress)
+
+- Preserve exact JSON/CSV evidence bytes in Git, including255historical
+  newline-only repairs. Staged audit verifies499files/zero mismatches;
+  measured working artifacts, recorded hashes and scores remain unchanged.
+
+- Add continuous execution, actual live VS Code coverage and a distinct-model
+  roster. The initial roster identifies17 inference-observed checkpoints;
+  quantizations, settings and admission rejections are counted separately.
+- Publish Qwen9 common-coding, CPU16K context and native-thinking diagnostics.
+  Keep output-limited answers, grader infrastructure gaps and observed code
+  failures separate. The original GPU2/4K TTL passes34/34, while a distinct
+  CPU0/16K off control passes4/34; neither establishes a causal placement effect.
+- Verify native boolean thinking in the actual rendered template. The256-token
+  ON greeting has no delivered final; a separate1024-token qualification delivers
+  both greetings in149.937/172.906s. This is not an ultra-effort quality result.
+  Both subsequent2048-token coding cases exhaust output without a final answer;
+  preserve null behavior scores and separate total-output from reasoning caps.
+- Publish297configuration rows,182sealed attempts,137metrics and211columns,
+  retaining all176prior attempts,290prior configurations/cells,80historical
+  references and the unchanged historical CSV. No full-model checklist is
+  completed by this metadata checkpoint.
+- Record an actual Continue greeting and its wire/native timings. File/edit/
+  freshness checks remain pending. Preserve three isolated frontend startup
+  failures and the source-backed updater hypothesis without changing owner apps.
+- Prepare and test an independent Qwen3.5-4B Q6 graph contract. Its downloaded
+  bounded metadata is source evidence; full weights and inference remain pending.
+- Copy and independently verify the exact Qwen9 Q5 artifact on physical E:.
+  Precision, increased resident-cap and quantized-KV follow-ups remain separate
+  planned controls, without inherited correctness scores.
+
 ## 0.13.1 - 2026-12-03 (campaign in progress)
 
 - Complete Qwen9 Q4 actual-file and Indic source review:6/6reads,9/9facts,

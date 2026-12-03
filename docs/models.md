@@ -9,17 +9,73 @@ NaN TTL and sparse tags defects are documented in its standalone report.
 The owner now permits retiring baseline weights after reports; pending coverage
 survives retirement. Older dated paragraphs below remain historical snapshots.
 
-[Qwen3.5-9B Q4 now has a measured first-arm record](tasks/2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md).
-Its full physical-E artifact hash is verified, and two nonthinking4K-profile
-greetings finish in3.953/4.250s with normal stop. Observed GPU model allocation
-is920.63MiB; CPU attentionKV128MiB and recurrent state50.25MiB are separate.
-The repeated standalone prompt reports no cache reuse, while later append-only
-tool turns do reuse prefixes. The actual-file workflow now completes346.110s:
-6/6sources,9/9typed facts,7/8grounded citations and honest read inventory.
-Indic strict contracts score4/6(one ambiguous command punctuation case),JSON7/8;
-the unchanged code fix passes9/9isolated vectors and translation6/6AI criteria.
-The first common-coding run is rejected before load for RAM/commit headroom.
-Long retention, thinking and higher precision remain pending; no promotion.
+[Qwen3.5-9B Q4](tasks/2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md)
+has source-reviewed partial coverage. The original GPU2/4K profile answers
+greetings in3.953/4.250s, reads6/6actual sources and returns9/9typed facts with
+7/8grounded citations in346.110s. Its Indic screen is4/6frozen strict contracts
+(one punctuation ambiguity),7/8JSON,9/9isolated codefix and6/6AI translation
+criteria. The newly admitted [common-four coding run](../reports/2026-12-03-qwen35-9b-q4-common-coding.json)
+completes3/4answers: TTL34/34pass, merge4/8fail, intervals output-limited and
+frozen pool unscored. A [separate pool diagnostic](../reports/2026-12-03-qwen35-9b-q4-pool-post-review.json)
+finds sync-worker TypeError and unresolved async result; it leaves the frozen
+null intact. No subset/full12/composite total exists.
+
+The separately reviewed [CPU0/16K nonthinking TTL/merge continuation](../reports/2026-12-03-qwen35-9b-q4-cpu16-off-ttlmerge.json)
+completes both answers: TTL4/34 fails in652.406s, merge4/8 fails in152.515s;
+the valid selected-two subtotal is0/2, with full12/weighted scores still null.
+Keep the originalGPU2/4K TTL34/34 pass separately; the later TTL source differs.
+Context, placement and desktop/cache histories differ, so this is not a causal
+placement comparison. The separately stopped native-on pair below yields no
+final implementation and therefore no native-on behavior score.
+
+GPU2/16K N01 is capacity-rejected at4.391GiB available commit against its
+unchanged5.5GiB gate. A distinct [CPU0/16K first1K control](../reports/2026-12-03-qwen35-9b-q4-context16k-cpu0.json)
+completes cold/repeat/middle-edit/omission: source cases each7/7typed facts,
+6/6source mappings and strict JSON, with correct edit and honest UNKNOWN.
+Actual inputs are1029tokens/57on omission, not16K retention. CPU KV reserves
+512MiB plus50.25MiB recurrent state; occupied growth is unmeasured. Repeated
+rewound requests report0cached tokens, unlike append-only file turns. Q5
+inference, broader/native-on completed coding, more GPU residency and larger actual inputs remain pending. The actual Continue2.0.0 GUI delivers
+READY onCPU0/16K:1088input/2output,62.437s whole request,61.640s first
+content-bearing chunk. Two earlier keepalives are not text. This is a partial
+greeting-only result. File/edit/freshness checks are not tried because tool
+settings are ambiguous; isolated CDP GUI routing and verified tool policy
+precede those checks. No model promotion follows.
+The [sanitized actual GUI report](../reports/2026-12-03-qwen35-9b-q4-live-ide-smoke.json)
+keeps load/native-hi qualification and automatic-title generation separate.
+
+Native thinking now has two separately stopped greeting diagnostics. The
+[256-cap cold run](../reports/2026-12-03-qwen35-9b-q4-thinking-hi256.json)
+spends107.156s and256output tokens without final text, then fails closed before
+a repeat. At a [separate1024cap](../reports/2026-12-03-qwen35-9b-q4-thinking-hi1024.json),
+cold/repeat deliver final text in149.937/172.906s, first final text at146.750/
+169.391s,369output tokens each and0cached tokens. The actual native template
+boolean is true; no trained high/ultra effort level is established. In147samples
+the1024arm peaks at1.361866GiB private commit and5.5GiB working set; minimum
+available RAM4.821117GiB, commit3.371449GiB and whole-device freeVRAM4732MiB.
+CPU attention512MiB and recurrent50.25MiB are separate capacities; occupied
+physical growth remains null.
+
+The [subsequent native-on TTL/merge pair](../reports/2026-12-03-qwen35-9b-q4-cpu16-on-ttlmerge.json)
+exhausts2048output tokens on each request: TTL931.859s and merge867.312s,
+both finish=length with reasoning but empty final text. Delivery is0/2 and
+behavior grading coverage0/2; all behavior/subset/full12/weighted scores remain
+null. The no-source metadata-only receipt executes no generated code. These
+are output-limit outcomes, not two observed behavioral failures. Coding
+payloads/budgets match OFF, but the greeting cap and desktop/cache history
+differ; no general mode-only latency or intelligence conclusion follows.
+454samples peak at1.368828GiB private commit and5.500004GiB working set;
+minimum RAM5.034500GiB/commit3.382656GiB/freeVRAM4648MiB. The owned run stops
+normally with no new monitored hardware event; this is not stability proof.
+Q5 has a fully verified physical-E copy, with no native Q5 result yet.
+The campaign remains17distinct inference-observed trained identities and
+0completed expanded model checklists; these are partial experiment records.
+The published ledger now contains93candidate groups,297configurations,
+182sealed attempts,137metrics and32dimensions across211table columns, including
+the native-on greeting/coding reports. All176previous seals,290prior
+configuration/cell records,80historical reference rows and the frozen CSV survive.
+The earlier176-seal/290-configuration checkpoint remains historical; its parts
+and pages are retained. These coverage counts do not imply complete model tests.
 
 Publisher enumeration on2December at18:20UTC found **Flint1.1**, released that day with
 new tool/instruction post-training. Its [separate release record](model-research/2026-12-02/flint-release-refresh.md)
@@ -188,7 +244,7 @@ changes outputs; it has not been enabled for the72K quality audit.
 
 | Candidate | Status / exact distinction | Why not counted as tested |
 |---|---|---|
-| [Qwen3.5-9B Q5/Q4](tasks/2026-11-09-qwen35-9b/2026-11-09-qwen35-9b-v0.11.0.md) | Claude staged both in a C: directory exposed by a junction; catalog pins exist. Partial-FFN/GPU-KV proposals plus a new Q4 GPU-layer/CPU-q8-KV64 alternative | No inference; new installs must stay E:. Full copy identity/admission before use; the new6500MiB VRAM gate is an estimate, not measured fit |
+| [Qwen3.5-9B Q5](tasks/2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md) | Physical-E Q5 copy fully verified3December. Q4 has separate partial inference results above; old64K/partial-FFN proposals remain historical | Native Q5 admission/inference not run; no precision comparison or extra trained-model identity. Source/artifact verification is not a quality test |
 | [Dory1.0-4B Q5](tasks/2026-11-09-dory4b/2026-11-09-dory4b-v0.11.0.md) | C:-staged; looped architecture and boolean/efficient controls documented | Local full hash and compatible publisher runtime still required; ordinary b12069 support not established |
 | Qwen3.5-0.8B Q8 draft | Installed811.84MB artifact; draft profiles proposed | No current full target/draft comparison or quality gain claim |
 | Flint distilled NVFP4 | Pinned22.86GB artifact | Not downloaded; differs from generic Q4 and needs separate hardware/runtime validation |
@@ -211,7 +267,8 @@ Template keywords, runtime controls and demonstrated answer quality are separate
 | Flint | Native reasoning plus engine token ceiling; no validated low/high scale | Router caps1024/8192 produced38/40 and37/40 in separate extended runs. Q3XL private cap1024 gives25/36 in2h53m; tuned native gives31/36 in1h46m with several controls changed. The cap can rearm per reasoning block, not a whole-workflow ceiling |
 | LFM2.5 | Native thinking without an effort scale | Private reasoning loop reached deadline despite strong public components |
 | Original Next80 Instruct / Coder30 / Coder-Next80 | Non-thinking checkpoints | An ultra/xhigh UI label cannot add a native reasoning mode |
-| Qwen3.5-9B / Dory4B | Prepared boolean/template controls; Dory also has efficient prompt mode and loop count | No inference yet. Loops change runtime computation; they are not just a larger token budget. Exact marker/runtime checks precede claims |
+| Qwen3.5-9B | Actual native template boolean true/false; no established high/ultra scale | Q4 native-on256cap produces no final text; separate1024cap cold/repeat final greetings take149.937/172.906s. Subsequent2048cap TTL/merge both exhaust output with no final source; behavior remainsnull. Caps/modes do not establish a quality gain |
+| Dory4B | Prepared boolean/template controls, efficient prompt mode and loop count | No inference yet. Loops change runtime computation; they are not just a larger token budget. Exact marker/runtime checks precede claims |
 
 The private benchmark intentionally serves frozen13October source snapshots,
 not today's live instruction repository. That preserves a fair comparison.

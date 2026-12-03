@@ -174,13 +174,7 @@ def wait_ready(output: Path, launcher: Any, profile: dict,
     rendered = trial.request_json(
         owner.ENDPOINT, "/apply-template",
         {"messages": [{"role": "user", "content": "hi"}]}, timeout=15)
-    owner.save_json(output / "default-template-probe.json", rendered)
-    prompt = rendered.get("prompt")
-    probe = profile.get("template_probe", {})
-    if (not isinstance(prompt, str) or not prompt
-            or any(s not in prompt for s in probe.get("contains", []))
-            or any(s in prompt for s in probe.get("excludes", []))):
-        raise ValueError("Effective template does not match profile probe")
+    owner.record_template_probe(output, profile, rendered, state)
 
 
 def collect_probe(output: Path, launcher: Any, deadline: float) -> dict:
@@ -228,11 +222,13 @@ def execute(args: argparse.Namespace) -> int:
     if (not math.isfinite(args.deadline) or not 0 < args.deadline <= 600
             or not 1 <= args.max_tokens <= 32768):
         raise ValueError("Require finite1..600s wall cap and valid output cap")
+    greeting_cap = owner.greeting_token_cap(
+        getattr(args, "greeting_max_tokens", 64))
     profile_path = ROOT / "profiles" / (args.profile + ".json")
     profile = lab.read_json(profile_path)
     flags = profile["args"]
     context = int(flags[flags.index("--ctx-size") + 1])
-    if args.max_tokens > context - 1024:
+    if max(args.max_tokens, greeting_cap) > context - 1024:
         raise ValueError("Output cap must leave at least1024context tokens")
     authorization_path = owner.physical_path(args.authorization)
     authorization = lab.read_json(authorization_path)
@@ -268,11 +264,14 @@ def execute(args: argparse.Namespace) -> int:
         "expected_model_spec": spec, "deadline_seconds": args.deadline,
         "max_tokens_per_turn": args.max_tokens, "reasoning_budget": None,
         "requested_seed": 73, "requested_temperature": 0,
-        "greeting_max_tokens": 64, "freeze": frozen,
+        "greeting_max_tokens": greeting_cap, "freeze": frozen,
+        "greeting_cap_cohort": "default64" if greeting_cap == 64
+            else "explicit-capped-diagnostic",
         "grading": "Not performed; no promotion or editor qualification",
         "code_hashes": {str(p.relative_to(ROOT)): lab.digest(p) for p in (
             Path(__file__), Path(owner.__file__), ROOT / "lab.py",
-            ROOT / "benchmark.py", owner.WORKER, owner.COLLECTOR)},
+            ROOT / "benchmark.py", owner.WORKER, owner.COLLECTOR,
+            Path(owner.qwen_graph.__file__))},
     }
     owner.save_json(record, state)
     launcher = None
@@ -306,7 +305,8 @@ def execute(args: argparse.Namespace) -> int:
         wait_ready(output, launcher, profile, baseline, state)
         state["status"] = "greeting"
         owner.save_json(record, state)
-        state["hi-cold"] = owner.greeting(output, profile, launcher, False, 64)
+        state["hi-cold"] = owner.greeting(
+            output, profile, launcher, False, greeting_cap)
         state["status"] = "collecting-file-probe"
         owner.save_json(record, state)
         state["collection"] = collect_probe(output, launcher, args.deadline)
@@ -346,6 +346,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         parser.add_argument("--" + name, type=Path, required=True)
     parser.add_argument("--deadline", type=float, default=600)
     parser.add_argument("--max-tokens", type=int, default=1024)
+    parser.add_argument("--greeting-max-tokens", type=int, default=64)
     try:
         return execute(parser.parse_args(argv))
     except (OSError, ValueError, KeyError) as exc:

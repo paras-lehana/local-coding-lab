@@ -17,7 +17,27 @@ now reports4-second greetings,6/6actual source reads,9/9typed facts and7/8ground
 citations in346.110s. Its Indic screen scores4/6frozen deterministic contracts
 (one punctuation ambiguity),7/8strict JSON and9/9isolated code-fix vectors.
 The first common-coding attempt was rejected before loading at6.634GiB available
-RAM/2.343GiB commit; no coding score or long-context qualification follows.
+RAM/2.343GiB commit. A later admitted four-question screen completes three:
+TTL passes34/34 isolated checks, merge fails4/8, intervals is output-limited,
+and the frozen pool grader produces no score. A separate diagnostic finds two
+pool defects. The CPU0/16K first1K input control returns all facts and citations
+correctly, including an edit and honest UNKNOWN; it does not prove16K retention.
+Actual Continue returns READY in62.437s with1088input tokens. File/edit/freshness
+integration remains pending; this greeting is distinct from the bare API check.
+The separate CPU0/16K thinking pair now preserves off-mode TTL4/34 and
+merge4/8 beside on-mode output exhaustion: both ON cases consume2048tokens
+without delivered code, in931.859/867.312s. Those ON behavior grades stay null.
+Q5 is verified on physical E:; matched precision and resident-cap tests follow
+fresh resource admission. No new model is promoted by these partial results.
+
+The [fifty-model campaign](docs/model-research/2026-12-03/fifty-model-campaign.md)
+tracks distinct trained checkpoints separately from quantization and tuning rows.
+Its initial roster has17identities with actual inference evidence and50pinned
+targets; it does not claim17complete expanded checklists. Reports must retain
+failed, incomplete, unsupported and untried cells before exact-file retirement.
+The next compact candidate, [Qwen3.5-4B Q6](docs/model-research/2026-12-03/qwen35-4b-q6-plan.md),
+has an independently reviewed source graph; weights and native tests remain
+pending. This is a4B Qwen3.5 checkpoint, not a local Qwen4 release.
 The [Dhir2B Q4/Q8 report](docs/tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md)
 records fast CPU greetings but limited accuracy: Q4/Q8 pass2/6 and3/6 strict Indic
 contracts, both code fixes pass5/9 independent vectors, and strict JSON falls
@@ -68,10 +88,12 @@ tokenizer-only repositories do not count as downloadable local models. HotRod's
 I/O improvements and approximate expert substitution get separate test arms.
 
 To inspect or extend the portable coverage ledger, use [this guide](docs/experiment-ledger.md).
-Its bounded, hash-verified parts record 271 configuration rows, 159 sealed attempts,
-105 metrics and 32 setting dimensions at this checkpoint, alongside artifact lifecycle.
-The [current tables](reports/2026-12-03-experiment-tables-qwen9/index.md) retain all
-179 columns across five bounded Markdown/CSV pages; earlier views remain historical.
+Its bounded, hash-verified parts record297configuration rows,182sealed attempts,
+137metrics and32setting dimensions at this checkpoint, alongside artifact lifecycle.
+The [current tables](reports/2026-12-03-experiment-tables-qwen9-native-results-v1/index.md)
+retain all211columns in bounded Markdown/CSV pages; earlier views remain historical.
+Native-ON greeting/coding diagnostics are now imported with incomplete behavior
+scores kept null. All176prior attempts and80historical references are preserved.
 It does not silently launch engines, delete weights or invent scores.
 
 **10 November14:40IST: completed Gemma12 QAT72K/native-off profile:**

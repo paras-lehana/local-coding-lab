@@ -1,0 +1,44 @@
+{
+    "schema":  "qwen9-gpu16-admission-reviewed-v1",
+    "control":  "N01",
+    "attempt":  "a",
+    "authored_utc":  "2026-12-03T02:43:08.022640+00:00",
+    "profile":  "qwen35-9b-q4-gpu2-cpukv16k-no-repack",
+    "profile_sha256":  "98b4974d9475e0de4f2cc304b3edf95d4163bdff03e6880de4120890762fde38",
+    "status":  "rejected-before-authorization",
+    "observed_preflight":  {
+                               "time":  1796265787.9205751,
+                               "platform":  "win32",
+                               "ram_total_gib":  63.909725189208984,
+                               "ram_free_gib":  11.398441314697266,
+                               "commit_limit_gib":  93.92618560791016,
+                               "commit_available_gib":  4.390960693359375,
+                               "vram_total_mib":  10240.0,
+                               "vram_free_mib":  5475.0,
+                               "gpu_c":  47.75,
+                               "gpu":  "NVIDIA GeForce RTX 3080",
+                               "driver":  "621.01"
+                           },
+    "required_load_minimums":  {
+                                   "ram_free_gib":  9.5,
+                                   "commit_available_gib":  5.5,
+                                   "vram_free_mib":  2560
+                               },
+    "rejected_check":  "commit_available_gib",
+    "error":  "ValueError: commit_available_gib below 5.5 or unavailable",
+    "automatic_retry":  false,
+    "inference_started":  false,
+    "quality_score":  null,
+    "new_inference_tested_identity":  false,
+    "existing_profile_gate_changed":  false,
+    "source_sha256":  {
+                          "n01-authorization-a-failure.json":  "f273eba09859ff902974b97faba045c709b7aee823565314dc564d3dff35fdad",
+                          "n01-authorization-a-preflight/memory-snapshot.json":  "467c175fa2ae8754a90303d092286218de136863c789ce53add512af19341954"
+                      },
+    "limitations":  [
+                        "Capacity rejection before authorization; no answer or model-quality result.",
+                        "Installed RAM and spare VRAM do not substitute for available Windows commit.",
+                        "Distinct CPU0/16K qualification has its own profile and source-budgeted gate; N01 was not weakened.",
+                        "No hardware error, VRAM OOM or stability conclusion is inferred from this admission failure."
+                    ]
+}

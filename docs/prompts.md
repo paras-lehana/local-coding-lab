@@ -4,6 +4,7 @@
 
 | # | Date | Time (IST) | Topic | Type | Status | Link |
 |---|---|---|---|---|---|---|
+|28|2026-12-03|Ongoing|Continuous execution, live VS Code and fifty distinct models|Research / Implementation / Experiment|Active; no phase-ending approval loop|[Entry](#2026-12-03-continuous-live-ide-campaign)|
 |27|2026-12-03|07:25|Plan ready; Qwen9 file/Indic and guarded continuation|Research / Implementation / Experiment|Partial campaign|[Entry](#2026-12-03--plan-ready-qwen9-execution-checkpoint)|
 |26|2026-12-02|Evening|Expanded campaign, articles and storage rotation|Research / Implementation / Experiment|Active|[Entry](#2026-12-02-expanded-campaign)|
 |25|2026-11-10|21:05|Nov 10 2026 plan|Research/Planning|Done; execution not started|[Entry](#2026-11-10-nov-10-2026-plan)|
@@ -2999,3 +3000,536 @@ Suggested next steps
 - The next coding collection can start automatically within a bounded waiting window if its resource requirements are met.
 - Keep the remaining model trials visible and avoid declaring a winner before repository accuracy and practical integration are established.
 ```
+
+## 2026-12-03 Continuous live IDE campaign
+
+**Owner requests:** "i told you you always continue your plan, dont wait for me."
+"and you do that normal coding and other stuff on live vs code, also once reports
+are made (confirm the checklist) and then continue to next model. Dont ever ask
+again unless you have tried at least 50 models/"
+
+**Active scope:** continue the living campaign autonomously, use one owned
+synthetic VS Code window for actual file/coding/freshness work, preserve owner
+windows and drafts, and confirm documentation readiness separately from measured
+coverage before retirement. Fifty means distinct trained checkpoints with real
+inference evidence; quants, admission rejects and research-only entries do not
+increase that count. The roster currently records17observed identities; it does
+not assert17complete expanded checklists. No further approval is required for
+the already authorized tests, exact-file rotation or publication.
+
+**Recovered evidence:** Qwen9 coding-b is reviewed and isolated: TTL34/34,
+merge4/8, pool grader emits no JSON (null); separate reviewed pool diagnostics
+show a synchronous-return TypeError and an unresolved immediate-async result.
+Intervals is output-limited and unexecuted. CPU0/16K completes the1K cold/repeat/
+edit/omitted control with correct facts/citations/refresh/UNKNOWN; repeat cache
+counts remain0. Its512MiB attentionKV and50.25MiB state are capacities, not proof
+of physical occupancy growth. GPU2/16K admission rejection remains unchanged.
+
+**Live checkpoint:** Continue2.0.0 in the dedicated owned extension-development
+window submits I01 through its registered GUI quick-action command. Actual wire
+request targets the pinned local alias with thinkingfalse, no tools,1088input
+and2output tokens; native prefill61514.72ms and decode775.98ms. READY is observed
+in the GUI screenshot. This uses an empty owned scaffold and noContext quick-
+action route, so it is distinct from manual typing and a bare API greeting.
+A second16-token title request is separate. Settings currently require a wider
+sidebar; file and saved-edit workflows are still pending. No production route,
+paid model, owner draft or generated-code execution is involved.
+
+**Instruction maintenance:** project AGENTS/model-reporting own the continuous-
+execution and report-checklist rules. Shared Codex/Claude routes were reviewed;
+their existing pointers remain sufficient, so neither adapter is changed.
+
+This entry remains active. Append the verified A-G checkpoint and publication
+checks before a commit; do not treat this working log as campaign completion.
+
+
+### Verified0.13.2 publication checkpoint — execution continues
+
+This is an ongoing checkpoint, not campaign completion or a request to continue.
+
+#### A. Business Summary
+
+DONE: the living plan now explicitly requires continuous execution, real editor
+coding/file checks and a report/checklist before rotation. The distinct-model
+roster separates trained checkpoints from precision/settings. Current evidence
+is available in per-model reports and297configuration rows with211columns.
+
+PARTIALLY DONE:17trained checkpoints have actual inference history; none has
+completed the new expanded checklist. Qwen9's previous actual-file probe gets
+9/9facts with7/8citations. Its coding is mixed. Thinking-on delivers neither
+selected implementation at the2048-token cap; both quality grades stay null.
+
+NOT DONE:50tested identities, broader Qwen9 precision/context coverage and the
+live file/edit/freshness checks remain pending. No replacement is promoted.
+
+Extra finding: the new isolated editor starts normally, but the test's extension
+development mode requests a missing localhost frontend. The idle model is
+stopped normally with zero editor requests; production-mode setup is prepared.
+
+#### B. Technical Summary
+
+The architecture retains one owned engine, explicit native-template validation,
+current RAM/commit/VRAM gates and source review before isolated generated-code
+execution. Model, quant, client, cache and request-budget conditions stay distinct.
+Native-on is a boolean; no verified high/xhigh/ultra-effort parameter is claimed.
+
+The original CPU16/off subset yields TTL4/34 and merge4/8. Earlier GPU2/4K TTL34/34
+remains separate. Native-on's1024-cap greetings complete149.937/172.906s; its
+2048-cap TTL/merge consume931.859/867.312s with empty finals. Root explicitly
+approves no source. The WSL adapter records null metadata and executes no model
+code. All raw reasoning/editor/host evidence remains ignored.
+
+Reviewed ledger imports/adopters publish93groups/297configs/182attempts/137metrics/
+32dimensions. They preserve176prior seals,290prior configs/cells,80legacy references
+and historical CSV SHA7cd22c91…. Prior table/part directories remain available.
+
+Actual validation:312public unittest tests pass32.390s;34ledger tests pass0.750s
+after final data adoption;10WS7 tests pass1.747s;22full12-v2 contract tests pass
+0.107s. Earlier29native/4B focused checks and seven ON1024 checks also pass.
+Public audit748files/0findings;1,121inline Markdown file targets resolve (not URL
+or heading-anchor validation); five PowerShell files parse with zero errors.
+The full12 TypeScript closure and isolated positive controls are still pending.
+
+Commands: public unittest discovery, focused prepared tests, WSL null-only
+two-case adapter, exact freeze/export, both reviewed ledger import/adoption
+steps, campaign validation, public-content audit, link check and PowerShell AST
+parsing. Model/controllers retain their exact source pins throughout collection.
+
+Dependency/setup work: Playwright1.65.3/greenlet3.5.6 installed in E: Python earlier
+with no browser download. Microsoft's official1.149.0 ZIP is independently
+SHA-verified; every extracted file is byte-matched to the pinned archive and
+the valid Microsoft signature checked. The ZIP's versioned layout corrected a
+prepared verifier assumption; no vendor file is patched. The owned GUI survives
+60seconds after exact title-prefix correction and is normally closed. Only the
+owned model/window is stopped; owner apps, clocks, settings and updater remain.
+No paid APIs, new model retirement or production change. Mobile/public-URL tests
+do not apply to this native desktop integration. GUI screenshots are private.
+
+Repository:paras-lehana/local-coding-lab, branch experiment/flint-precision-20261024.
+The checkpoint commit/push follows the validation below; work continues afterward.
+
+Files included in this checkpoint:
+- `AGENTS.md`: Continuous authorized execution, owned live IDE and distinct50-model rules.
+- `CHANGELOG.md`: Verified0.13.2 changes and coverage limits.
+- `README.md`: Current results, identity target and exact current table links.
+- `VERSION`: Advance ongoing checkpoint to0.13.2.
+- `articles.md`: Measured Qwen coding/thinking/KV findings versus supplied claims.
+- `catalog/candidate-roster-50.json`: Distinct trained-checkpoint/source roster; preparation is not inference.
+- `catalog/experiment-ledger-qwen9-continuation-v1.parts/attempts-0001.json`: Bounded immutable ledger data part; exact SHA in parent index.
+- `catalog/experiment-ledger-qwen9-continuation-v1.parts/attempts-0002.json`: Bounded immutable ledger data part; exact SHA in parent index.
+- `catalog/experiment-ledger-qwen9-continuation-v1.parts/candidates-0001.json`: Bounded immutable ledger data part; exact SHA in parent index.
+- `catalog/experiment-ledger-qwen9-continuation-v1.parts/configurations-0001.json`: Bounded immutable ledger data part; exact SHA in parent index.
+- `catalog/experiment-ledger-qwen9-continuation-v1.parts/configurations-0002.json`: Bounded immutable ledger data part; exact SHA in parent index.
+- `catalog/experiment-ledger-qwen9-continuation-v1.parts/metadata-0001.json`: Bounded immutable ledger data part; exact SHA in parent index.
+- `catalog/experiment-ledger-qwen9-continuation-v1.parts/selection_history-0001.json`: Bounded immutable ledger data part; exact SHA in parent index.
+- `catalog/experiment-ledger-qwen9-native-results-v1.parts/attempts-0001.json`: Bounded immutable ledger data part; exact SHA in parent index.
+- `catalog/experiment-ledger-qwen9-native-results-v1.parts/attempts-0002.json`: Bounded immutable ledger data part; exact SHA in parent index.
+- `catalog/experiment-ledger-qwen9-native-results-v1.parts/candidates-0001.json`: Bounded immutable ledger data part; exact SHA in parent index.
+- `catalog/experiment-ledger-qwen9-native-results-v1.parts/configurations-0001.json`: Bounded immutable ledger data part; exact SHA in parent index.
+- `catalog/experiment-ledger-qwen9-native-results-v1.parts/configurations-0002.json`: Bounded immutable ledger data part; exact SHA in parent index.
+- `catalog/experiment-ledger-qwen9-native-results-v1.parts/metadata-0001.json`: Bounded immutable ledger data part; exact SHA in parent index.
+- `catalog/experiment-ledger-qwen9-native-results-v1.parts/selection_history-0001.json`: Bounded immutable ledger data part; exact SHA in parent index.
+- `catalog/experiment-ledger.json`: Adopt reviewed182-attempt index, retaining earlier parts.
+- `catalog/model-identities.json`: Distinct trained-checkpoint/source roster; preparation is not inference.
+- `catalog/models.json`: Independent Qwen3.5-4B Q6 immutable source/artifact pins.
+- `docs/experiment-matrix.md`: Index all297rows/211columns on bounded current pages.
+- `docs/model-comparison.md`: Separate completed behavior, incompletion and unsupported rankings.
+- `docs/model-reporting.md`: Explicit report/coverage checklist and rotation requirements.
+- `docs/model-research/2026-12-03/fifty-model-campaign.md`: Model-wise execution/source plan or report, with measured versus pending coverage.
+- `docs/model-research/2026-12-03/qwen35-4b-q6-plan.md`: Model-wise execution/source plan or report, with measured versus pending coverage.
+- `docs/model-research/2026-12-03/qwen9-small-memory-plan.md`: Model-wise execution/source plan or report, with measured versus pending coverage.
+- `docs/models.md`: Model-wise current results, settings, evidence and gaps.
+- `docs/prompts.md`: Owner request and verified ongoing A-G checkpoint.
+- `docs/tasks.md`: Ordered active execution, actual outcomes and remaining work.
+- `docs/tasks/2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md`: Model-wise execution/source plan or report, with measured versus pending coverage.
+- `profiles/qwen35-4b-q6-cpu0-cpukv4k-no-repack.json`: Separately identified experimental exact model/context/native-mode profile.
+- `profiles/qwen35-9b-q4-cpu0-cpukv16k-no-repack.json`: Separately identified experimental exact model/context/native-mode profile.
+- `profiles/qwen35-9b-q4-cpu0-cpukv16k-thinking-no-repack.json`: Separately identified experimental exact model/context/native-mode profile.
+- `profiles/qwen35-9b-q4-cpu0-cpukv16k-ws7-no-repack.json`: Separately identified experimental exact model/context/native-mode profile.
+- `profiles/qwen35-9b-q4-gpu2-cpukv16k-no-repack.json`: Separately identified experimental exact model/context/native-mode profile.
+- `reports/2026-12-03-experiment-tables-qwen9-continuation-v1/index.md`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-continuation-v1/manifest.json`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-continuation-v1/page-0001.csv`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-continuation-v1/page-0001.md`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-continuation-v1/page-0002.csv`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-continuation-v1/page-0002.md`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-continuation-v1/page-0003.csv`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-continuation-v1/page-0003.md`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-continuation-v1/page-0004.csv`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-continuation-v1/page-0004.md`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-continuation-v1/page-0005.csv`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-continuation-v1/page-0005.md`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-continuation-v1/page-0006.csv`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-continuation-v1/page-0006.md`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-native-results-v1/index.md`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-native-results-v1/manifest.json`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-native-results-v1/page-0001.csv`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-native-results-v1/page-0001.md`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-native-results-v1/page-0002.csv`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-native-results-v1/page-0002.md`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-native-results-v1/page-0003.csv`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-native-results-v1/page-0003.md`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-native-results-v1/page-0004.csv`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-native-results-v1/page-0004.md`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-native-results-v1/page-0005.csv`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-native-results-v1/page-0005.md`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-native-results-v1/page-0006.csv`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-experiment-tables-qwen9-native-results-v1/page-0006.md`: Historical/current bounded full-column table page, manifest or index.
+- `reports/2026-12-03-qwen35-4b-q6-source-review.json`: Reviewed sanitized source/measurement/grade export; nulls preserved.
+- `reports/2026-12-03-qwen35-9b-q4-common-coding.json`: Reviewed sanitized source/measurement/grade export; nulls preserved.
+- `reports/2026-12-03-qwen35-9b-q4-context16k-cpu0.json`: Reviewed sanitized source/measurement/grade export; nulls preserved.
+- `reports/2026-12-03-qwen35-9b-q4-cpu16-off-ttlmerge.json`: Reviewed sanitized source/measurement/grade export; nulls preserved.
+- `reports/2026-12-03-qwen35-9b-q4-cpu16-on-ttlmerge.json`: Reviewed sanitized source/measurement/grade export; nulls preserved.
+- `reports/2026-12-03-qwen35-9b-q4-live-ide-smoke.json`: Reviewed sanitized source/measurement/grade export; nulls preserved.
+- `reports/2026-12-03-qwen35-9b-q4-n01-admission.json`: Reviewed sanitized source/measurement/grade export; nulls preserved.
+- `reports/2026-12-03-qwen35-9b-q4-pool-post-review.json`: Reviewed sanitized source/measurement/grade export; nulls preserved.
+- `reports/2026-12-03-qwen35-9b-q4-thinking-hi1024.json`: Reviewed sanitized source/measurement/grade export; nulls preserved.
+- `reports/2026-12-03-qwen35-9b-q4-thinking-hi256.json`: Reviewed sanitized source/measurement/grade export; nulls preserved.
+- `scripts/model_identity_coverage.py`: Exact graph/identity/controller integration and explicit greeting-budget checks.
+- `scripts/qwen35_4b_graph_contract.py`: Exact graph/identity/controller integration and explicit greeting-budget checks.
+- `scripts/qwen35_graph_contract.py`: Exact graph/identity/controller integration and explicit greeting-budget checks.
+- `scripts/run_coding_candidate.py`: Exact graph/identity/controller integration and explicit greeting-budget checks.
+- `scripts/run_context_ladder_candidate.py`: Exact graph/identity/controller integration and explicit greeting-budget checks.
+- `scripts/run_file_probe_candidate.py`: Exact graph/identity/controller integration and explicit greeting-budget checks.
+- `scripts/run_indic_candidate.py`: Exact graph/identity/controller integration and explicit greeting-budget checks.
+- `tests/fixtures/qwen35-4b-q6-header.json`: Offline native-mode/identity/4B graph checks or bounded golden fixture.
+- `tests/test_model_identity_coverage.py`: Offline native-mode/identity/4B graph checks or bounded golden fixture.
+- `tests/test_qwen35_4b_collector_dispatch.py`: Offline native-mode/identity/4B graph checks or bounded golden fixture.
+- `tests/test_qwen35_4b_graph_contract.py`: Offline native-mode/identity/4B graph checks or bounded golden fixture.
+- `tests/test_qwen35_native_controller_modes.py`: Offline native-mode/identity/4B graph checks or bounded golden fixture.
+
+#### C. User Pointer Status Table
+
+| # | Pointer Task | Original Pointer Text | Status | What Was Done |
+|---|---|---|---|---|
+|1|Continue autonomously|"i told you you always continue your plan, dont wait for me."|DONE|No phase approval pause; subsequent controls proceed under existing authorization|
+|2|Use live VS Code|"normal coding and other stuff on live vs code"|PARTIALLY DONE|Earlier real greeting preserved; isolated real-DOM client qualified; production-mode file/edit/freshness remains pending|
+|3|Report then rotate|"once reports are made (confirm the checklist) and then continue to next model"|PARTIALLY DONE|Required per-model checklist and reports updated; incomplete coverage remains visible; no new retirement|
+|4|Fifty actual models|"Dont ever ask again unless you have tried at least 50 models/"|PARTIALLY DONE|No approval question asked;17actual trained identities recorded against50pinned targets; quant/config rows do not inflate count|
+
+#### D. Additional Findings & Unrequested Work
+
+The test launcher initially rejects the normal Extension Development Host title
+prefix; root records the error and requalifies the same process rather than
+restarting. Development-mode Continue then requests localhost:5173 rather than
+bundled assets. This is a client setup failure, not model latency or quality.
+The first WS7 authorization is rejected before loading below10.5GiB free RAM;
+a fresh attempt after owned model/window closure passes. Both receipts remain.
+Source preparation identifies a real per-request reasoning-token cap; native
+512/1024/unrestricted4096 comparisons and exact graders are still unrun.
+
+#### E. Pending & Deferred Items
+
+| Item | Status | Reason / next action |
+|---|---|---|
+|Live instruction/file/edit/freshness|Partial|Normal isolated extension installation and actual selected-model/tool-policy checks follow|
+|Qwen9 WS7/Q5|Pending|Q5 is hash-verified on E:; fresh Q4WS7 authorization now passes; greetings and matched cases follow|
+|Reasoning512/1024 controls|Prepared|Source package exists; root review/tests/native evidence and exact exporter still needed|
+|KV/context growth|Partial|1K controls complete; distinct q8/4K/8K controls and physical/logical distinction remain|
+|Full12 and promotion|Pending|Broader collection, compiler closure, source review, isolation and finalist repeats required|
+|Next4B Q6 and50models|Prepared/partial|4B graph/source reviewed; no weights/inference yet; queue continues by actual admission|
+
+#### F. Agent Suggestions
+
+Measure deliberate reasoning budgets independently from total output: unlimited
+thinking can consume the entire cap without producing usable code. Compare Q5
+with matched controls rather than assuming precision fixes program behavior.
+Keep actual linked-file reads/freshness and long-input correctness ahead of a
+configured-context label or warm-token speed when selecting a practical model.
+This partial research checkpoint is not ready for a broad winner/promotion post.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — model evaluation and editor testing continue (version0.13.2,3December2026).
+
+What's done
+- The testing plan now tracks distinct models separately from precision and tuning settings.
+- Reports and comparison tables preserve297configurations and182recorded attempts, including earlier evidence.
+- Qwen's file-reference results are encouraging, but coding accuracy remains mixed. Two thinking-enabled coding requests exhausted their output allowance without delivering an answer; neither received an invented accuracy score.
+- The independent software tests passed. A fresh isolated editor starts successfully, and its development-mode setup issue is identified.
+
+Still in progress
+- Finish the real editor's instruction, file-edit and changed-file checks.
+- Compare higher precision, memory placement, context and explicit reasoning budgets before deciding what to keep.
+- Continue through the model queue. Seventeen trained models have inference history; the target is at least fifty, with honest coverage and individual reports.
+
+Suggested next steps
+- Choose by correct completed repository work and reliable context use.
+- Preserve unfinished results and retire only explicitly recorded artifacts after report review.
+```
+
+### Evidence byte-preservation correction
+
+Before publishing this ongoing checkpoint, the staged-byte audit finds271
+mismatches among499hash-sensitive files:241JSON and30CSV. Git newline
+normalization also affects historical evidence. The working evidence,
+recorded hashes, answers and scores are not rewritten. `.gitattributes`
+now disables text conversion for JSON/CSV, and explicit tracked-file
+renormalization stages the existing measured bytes. The staged check
+then verifies499files with0mismatches. The frozen JavaScript evaluator
+also retains its original bytes. All255additional historical file changes
+below are independently compared against HEAD after CRLF-to-LF
+normalization and contain no semantic changes. This fixes publication
+representation; earlier working-tree audits did not establish clone
+byte integrity. Historical CSV "unchanged" statements refer to the
+preserved raw working bytes; its Git representation is corrected here.
+
+Additional file inventory:
+
+- `.gitattributes`: Preserve exact hash-sealed JSON/CSV bytes in Git.
+- `benchmarks/fixtures/file-probe-v1/fingerprints.json`: Byte-only Git representation repair; existing working evidence retained.
+- `benchmarks/fixtures/prefill-native-v1/requests.json`: Byte-only Git representation repair; existing working evidence retained.
+- `benchmarks/plans/dense-calibration-tasks.json`: Byte-only Git representation repair; existing working evidence retained.
+- `benchmarks/plans/full-nonthinking-tasks.json`: Byte-only Git representation repair; existing working evidence retained.
+- `benchmarks/plans/full-thinking-tasks.json`: Byte-only Git representation repair; existing working evidence retained.
+- `benchmarks/plans/gemma-thinking-tasks.json`: Byte-only Git representation repair; existing working evidence retained.
+- `benchmarks/plans/glm-thinking-tasks.json`: Byte-only Git representation repair; existing working evidence retained.
+- `benchmarks/plans/long-history-tasks.json`: Byte-only Git representation repair; existing working evidence retained.
+- `benchmarks/plans/placement-tasks.json`: Byte-only Git representation repair; existing working evidence retained.
+- `benchmarks/plans/precision-extended-tasks.json`: Byte-only Git representation repair; existing working evidence retained.
+- `experiments/strata/artifacts.json`: Byte-only Git representation repair; existing working evidence retained.
+- `experiments/strata/engine-0159-pins.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/dhir-2b-q4-cpu-16384-q8_0.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/dhir-2b-q4-cpu-16384-telemetry.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/dhir-2b-q4-cpu-16384.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/dhir-2b-q4-cpu-4096-telemetry.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/dhir-2b-q4-cpu-4096.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/dhir-2b-q4-gpu-16384-f16.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/dhir-2b-q4-gpu-16384-q8_0.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/dhir-2b-q4-gpu-4096-f16.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/dhir-2b-q8-cpu-16384-q8_0.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/dhir-2b-q8-cpu-16384-telemetry.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/dhir-2b-q8-cpu-16384.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/dhir-2b-q8-cpu-4096-telemetry.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/dhir-2b-q8-cpu-4096.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/dhir-2b-q8-gpu-16384-f16.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/dhir-2b-q8-gpu-16384-q8_0.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/dhir-2b-q8-gpu-4096-f16.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-iq3xxs-moe36-cpukv64-b2048.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-iq3xxs-moe38-gpukv64-b2048.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-iq3xxs-moe38-gpukv64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-nvfp4-paging64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-cpu49-cache1024-resident5-extended64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-cpu49-cache1024-resident7-extended64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-cpu49-cache1536-resident4-extended32.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-cpu49-cache1536-resident6-extended32.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-cpu49-cache256-resident1-private72k.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-cpu49-cache512-measured32.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-cpu49-cache512-private72k.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-cpu49-cache512-resident1-output32k-ctx40k.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-cpu49-cache512-resident4-extended32.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-cpu49-cache512-resident5-extended64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-native72-cap4096.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-native72-res6.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-paging64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-prefill-b12069-u16-resident1.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-prefill-short2k-fullswa.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-prefill-short2k-windowed.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-prefill-u128-cache1536-resident3.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-prefill-u128-cache1536-resident6.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-prefill-u16-cache1536.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-prefill-u16-resident1.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-prefill-u16-resident3.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-prefill-u32-resident1.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-prefill-u4-resident1.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-prefill-u64-cache1536-resident3.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-prefill-u64-resident1.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-private72k-budget1024.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-private72k-native-u128.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q3xl-quality72k-u128-budget1024.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q4xl-cache1536-paging64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q4xl-cpu44-paging64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q4xl-cpu44-ub256-paging64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q4xl-cpu48-cache1536-paging64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/flint-q4xl-paging64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-12b-qat-cpukv-res4-72k-off20.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-12b-qat-layer32-cpukv-res3-32k.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-12b-qat-layer32-cpukv-res4-72k-think.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-12b-qat-layer32-guarded32.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-12b-qat-layer32-res3-32k-nothink.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-12b-qat-layer32-res3-32k-think.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-12b-qat-layer32-res3-32k.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-12b-qat-layer34-cpukv-res3-32k.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-12b-qat-layer36-cpukv-res3-32k.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-26b-cpu28-coverage64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-26b-cpu28-mapped-coverage64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-26b-cpu28-resident4-extended64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-26b-cpu28-resident6-extended128.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-26b-cpu30-cache448-resident2p5-128-b64u16.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-26b-cpu30-cache448-resident2p5-extended128.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-26b-cpu30-cache448-resident5-128-b64u16.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-26b-cpu30-resident2p5-extended128.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-26b-cpu30-resident4-extended128.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-dense-extended-candidate.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-dense-ffn32-diagnostic.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-dense-layer15-32-diagnostic.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-dense-layer15-candidate.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-dense-layer15-gpukv32-diagnostic.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-dense-noprefetch64-candidate.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/gemma4-dense-publisher64-candidate.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/k2-mova-q4-cpu48-vcpu-kvq4-64k.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/k2-mova-q4-resident6-extended32.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/nemotron-bolt-cpu88-coverage64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-context-cpu128.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-context-cpu64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-context-gpu128.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-iq3s-budget4096-cache1536-coverage64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-iq3s-budget4096-coverage64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-iq3s-cache1536-coverage64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-iq3s-coverage64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-iq4xs-coverage64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-iq4xs-cpu35-coverage64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-iq4xs-cpu35-paging64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-iq4xs-cpu35-presence15-paging64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-mapped-editor128-cpukv.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-mapped-editor64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-q4-coverage64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-q4-cpu40-cache2048-general32k.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-q4-matched-mmap64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-q4-noprefetch64-control.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-q4-res10-core0-64k.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-q4-res7-core0-64k.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-q4-spec-draft08b-mmap64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-q4-spec-ngram-mmap64.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-q6-mmap64-candidate.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-q6-noprefetch64-candidate.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-q6plain-cache2048-resident10-calibration.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-q6plain-cpu40-cache2048-general32k.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwen36-strata-control32.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwencoder-next-mmap64-candidate.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwencoder-next-noprefetch64-candidate.json`: Byte-only Git representation repair; existing working evidence retained.
+- `profiles/qwencoder-next-noprefetch64-recovery.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-14-placement-results.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-15-cache-results.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-15-finalist-results.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-15-private-results.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-15-qwen-precision-results.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-15-selection.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-16-coder-next.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-16-context-growth.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-16-dense-placement.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-16-gemma-template.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-16-gemma31.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-16-quantization-headers.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-16-qwen-precision-plan.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-16-runtime-controls.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-17-availability.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-17-historical-inventory.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-17-qwen-precision.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-17-retirement.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-18-production-restored.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-18-real-idle-cycle.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-18-strata-flash.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-18-strata-history-replays.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-18-strata-qwen.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-18-strata-ram-probes.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-19-azllm-preflight.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-19-interrupted-run.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-19-tq3-build.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-19-tq3-measurements.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-21-retirement-tq3.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-21-retirement.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-23-flint-cap2048.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-23-flint-coding.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-23-flint-gpukv-public.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-23-flint-native.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-23-flint-private.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-23-flint-smoke.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-23-retirement.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-b11838-prefetch-control.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-bolt-disk-rotation.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-flint-q4xl-cache1536.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-flint-q4xl-cpu44.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-flint-q4xl-retirement.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-gemma26-resident8-grades.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-gemma26-resident8-public.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-qwen-iq3s-budget-control.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-qwen-iq3s-cached-coding.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-qwen-iq3s-coverage.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-qwen-iq3s-native-coding.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-qwen-iq4xs-native-coding.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-qwen-iq4xs-presence-control.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-qwen-iq4xs-private.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-qwen-iq4xs-public.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-qwen-iq4xs-ram-stop.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-qwen-iq4xs-retirement.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-qwen-q4-native-coding.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-qwen-q4-native-js-resume.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-qwen-q4-resident7-coding.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-qwen-q6plain-install.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-qwen-q6plain-resident10-public.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-qwen-q6plain-resident7-public.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-qwen-q6plain-retirement.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-24-qwen-resident7-smoke.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-25-gemma26-cpu26-grades.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-25-gemma26-cpu26-private.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-25-gemma26-cpu26-public.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-26-article-qualification.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-26-flint-admission-rejections.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-26-flint-q3xl-greeting.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-26-gemma-residency-pair.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-26-gemma-resident4-calibration.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-26-gemma-resident6-coding.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-26-gemma128-cache-calibration.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-26-gemma128-calibrations.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-26-gemma128-history-resource-stop.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-26-memory-during-gemma.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-26-resume-capacity.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-26-reviewed-weight-retirement.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-27-flint-context-occupancy.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-27-flint-lowresident-greetings.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-27-flint-lowresident-io.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-27-flint-q3xl-file-workflows.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-27-flint-q3xl-router-limit.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-27-flint-q3xl-ts-limit.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-27-flint-router-budget1024.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-27-flint-router-input-comparison.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-27-memory-accounting.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-27-private-context-sizing.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-10-27-strata-environment.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-03-flash-next-q2-pack.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-03-reprefill-audit.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-09-b12069-prefetch-controls.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-09-flash-paging-observation.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-09-flash-q2-static-qualification.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-09-flash-q2-system-interruption.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-09-flint-native-private72k.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-09-flint-native-rollback-observation.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-09-flint-paging-observation.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-09-flint-prefill-controls.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-09-flint-q3xl-private72k.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-09-installer-archive-retirement.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-10-flash-fecs-stop.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-10-flash-tuning.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-10-flint-native72-completion.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-10-flint-native72-public-collection.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-10-gemma12-complete-off72.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-10-gemma12-public-budget4096.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-10-gemma12-public-off.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-10-gemma12-public-on.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-11-10-gemma12-tuning.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-02-dhir-cpu-build.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-02-dhir-q4-file-capacity.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-02-experiment-matrix.csv`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-02-flint-postreview-diagnostics.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-02-flint-v11-release-metadata.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-02-model-retirement.json`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-03-experiment-tables-dhir5/page-0001.csv`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-03-experiment-tables-dhir5/page-0002.csv`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-03-experiment-tables-dhir5/page-0003.csv`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-03-experiment-tables-dhir5/page-0004.csv`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-03-experiment-tables-dhir5/page-0005.csv`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-03-experiment-tables-gpu/page-0001.csv`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-03-experiment-tables-gpu/page-0002.csv`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-03-experiment-tables-gpu/page-0003.csv`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-03-experiment-tables-gpu/page-0004.csv`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-03-experiment-tables-qwen9/page-0001.csv`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-03-experiment-tables-qwen9/page-0002.csv`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-03-experiment-tables-qwen9/page-0003.csv`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-03-experiment-tables-qwen9/page-0004.csv`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-03-experiment-tables-qwen9/page-0005.csv`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-03-experiment-tables/page-0001.csv`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-03-experiment-tables/page-0002.csv`: Byte-only Git representation repair; existing working evidence retained.
+- `reports/2026-12-03-experiment-tables/page-0003.csv`: Byte-only Git representation repair; existing working evidence retained.
+- `research/reviews/2026-10-15-excluded-artifacts.json`: Byte-only Git representation repair; existing working evidence retained.

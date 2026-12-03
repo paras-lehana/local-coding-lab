@@ -28,6 +28,7 @@ sys.path.insert(0, str(ROOT))
 import lab  # noqa: E402
 import trial  # noqa: E402
 from scripts import collect_indic_v1 as indic  # noqa: E402
+from scripts import qwen35_graph_contract as qwen_graph  # noqa: E402
 
 ENDPOINT = "http://127.0.0.1:8081/v1"
 PORT = 8081
@@ -290,10 +291,37 @@ def collect_child(command: List[str], log: Path, launcher: Any,
         return watch_worker(child, launcher, stop, deadline)
 
 
+def greeting_token_cap(value: Any = 64) -> int:
+    """Keep explicit greeting caps bounded without boolean/int coercion."""
+    if type(value) is not int or not 1 <= value <= 4096:
+        raise ValueError("Greeting output cap must be an integer1..4096")
+    return value
+
+
+def record_template_probe(output: Path, profile: dict, rendered: dict,
+                          state: dict) -> None:
+    """Save actual rendering, then enforce declared and exact Qwen modes."""
+    save_json(output / "default-template-probe.json", rendered)
+    prompt = rendered.get("prompt")
+    probe = profile.get("template_probe", {})
+    if (not isinstance(prompt, str) or not prompt
+            or any(s not in prompt for s in probe.get("contains", []))
+            or any(s in prompt for s in probe.get("excludes", []))):
+        raise ValueError("Effective template does not match profile probe")
+    model = profile.get("model")
+    if isinstance(model, str) and model in qwen_graph.MODELS:
+        state["native_template_probe"] = qwen_graph.validate_native_probe(
+            profile, rendered)
+    else:
+        state["native_template_probe"] = {
+            "status": "profile-probe-matched", "qwen_native_mode": None}
+
+
 def greeting(output: Path, profile: dict, launcher: Any, cache: bool,
              max_tokens: int) -> dict:
     """Collect a plain hi without instructions, with a600second wall limit."""
     name = "hi-repeat" if cache else "hi-cold"
+    greeting_token_cap(max_tokens)
     request, response = (output / (name + suffix)
                          for suffix in ("-request.json", "-response.json"))
     payload = indic.make_payload("hi", profile["alias"], max_tokens=max_tokens)
@@ -357,14 +385,14 @@ def execute(args: argparse.Namespace) -> int:
     if not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_.-]*", args.profile):
         raise ValueError("Profile must be a plain repository profile name")
     if (not math.isfinite(args.deadline) or not 0 < args.deadline <= 600
-            or not 1 <= args.max_tokens <= 32768
-            or not 1 <= args.greeting_max_tokens <= 4096):
+            or not 1 <= args.max_tokens <= 32768):
         raise ValueError("Use a finite1..600s case cap and valid output budget")
+    greeting_cap = greeting_token_cap(getattr(args, "greeting_max_tokens", 64))
     profile_path = ROOT / "profiles" / (args.profile + ".json")
     profile = lab.read_json(profile_path)
     flags = profile["args"]
     context = int(flags[flags.index("--ctx-size") + 1])
-    if max(args.max_tokens, args.greeting_max_tokens) > context - 1024:
+    if max(args.max_tokens, greeting_cap) > context - 1024:
         raise ValueError("Output budget must leave at least1024context tokens")
     authorization_path = physical_path(args.authorization)
     authorization = lab.read_json(authorization_path)
@@ -396,14 +424,17 @@ def execute(args: argparse.Namespace) -> int:
         "runtime_path": str(runtime), "model_path": str(model),
         "expected_model_spec": spec, "deadline_seconds": args.deadline,
         "max_tokens": args.max_tokens, "requested_seed": 73,
-        "greeting_max_tokens": args.greeting_max_tokens,
+        "greeting_max_tokens": greeting_cap,
+        "greeting_cap_cohort": "default64" if greeting_cap == 64
+            else "explicit-capped-diagnostic",
         "greeting_policy": "New capped diagnostic; length is incomplete, "
                            "not an intrinsic latency verdict",
         "requested_temperature": 0, "grading": "not performed",
         "file_tool_probe": "not performed; root must qualify separately",
         "code_hashes": {str(p.relative_to(ROOT)): lab.digest(p)
                         for p in (Path(__file__), ROOT / "lab.py", WORKER,
-                                  COLLECTOR, ROOT / "benchmark.py")},
+                                  COLLECTOR, ROOT / "benchmark.py",
+                                  Path(qwen_graph.__file__))},
     }
     save_json(record, state)
     launcher = None
@@ -463,19 +494,13 @@ def execute(args: argparse.Namespace) -> int:
         rendered = trial.request_json(
             ENDPOINT, "/apply-template",
             {"messages": [{"role": "user", "content": "hi"}]}, timeout=15)
-        save_json(output / "default-template-probe.json", rendered)
-        prompt = rendered.get("prompt")
-        probe = profile.get("template_probe", {})
-        if (not isinstance(prompt, str) or not prompt
-                or any(s not in prompt for s in probe.get("contains", []))
-                or any(s in prompt for s in probe.get("excludes", []))):
-            raise ValueError("Effective template does not match profile probe")
+        record_template_probe(output, profile, rendered, state)
         state["status"] = "greetings"
         save_json(record, state)
         for cache in (False, True):
             name = "hi-repeat" if cache else "hi-cold"
             state[name] = greeting(output, profile, launcher, cache,
-                                   args.greeting_max_tokens)
+                                   greeting_cap)
             save_json(record, state)
         if args.greeting_only:
             state["status"] = "greetings-collected"

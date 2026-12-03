@@ -4,7 +4,8 @@ This module does not start an engine or prove native compatibility. The two
 bounded headers were reviewed independently; the guarded launcher must still
 verify full artifact/runtime bytes. Full tensor-shape review is a separate
 source receipt, not a repeated per-request check. Current scope is text-only,
-explicit thinking=false and native4K/16K allocation, not native262K capacity.
+explicit matching native thinking booleans and native4K/16K allocation, not
+native262K capacity. Native probe and quality checks remain separately required.
 """
 from __future__ import annotations
 
@@ -16,7 +17,7 @@ from typing import Any, Dict, Mapping
 
 from scripts import gguf_metadata
 
-CONTRACT_VERSION = 1
+CONTRACT_VERSION = 2
 SOURCE_COMMIT = "4231b23dc2c46661d01157aac5245bdcf03ce4b1"
 NATIVE_CONTEXT = 262144
 RUNTIME_VARIANT = {
@@ -103,14 +104,14 @@ def model_contract(model_id: str) -> Dict[str, Any]:
 
 
 def profile_context(profile: dict) -> int:
-    """Require a native4K/16K profile with explicit nonthinking controls."""
+    """Require native4K/16K and a matching explicit boolean/CLI thinking mode."""
     model_contract(profile.get("model"))
     if profile.get("runtime_variant") != RUNTIME_VARIANT:
         raise ValueError("Qwen runtime variant differs from reviewed source")
     kwargs = profile.get("template_kwargs")
     if (not isinstance(kwargs, dict) or set(kwargs) != {"enable_thinking"}
-            or kwargs["enable_thinking"] is not False):
-        raise ValueError("First Qwen contract requires thinking=false")
+            or type(kwargs["enable_thinking"]) is not bool):
+        raise ValueError("Qwen requires only explicit boolean thinking")
     flags = profile.get("args")
     required = ("--ctx-size", "--no-context-shift", "--jinja", "--reasoning")
     if (not isinstance(flags, list)
@@ -134,9 +135,35 @@ def profile_context(profile: dict) -> int:
     thinking_index = flags.index("--reasoning") + 1
     if (context_index >= len(flags)
             or flags[context_index] not in {"4096", "16384"}
-            or thinking_index >= len(flags) or flags[thinking_index] != "off"):
-        raise ValueError("Qwen requires native4K/16K and reasoning off")
+            or thinking_index >= len(flags)
+            or flags[thinking_index] != (
+                "on" if kwargs["enable_thinking"] else "off")):
+        raise ValueError("Qwen requires native4K/16K and matching reasoning")
     return int(flags[context_index])
+
+
+def validate_native_probe(profile: dict, rendered: dict) -> Dict[str, Any]:
+    """Check the actual simple-hi generation suffix for the declared mode.
+
+    Controllers must call this after saving their native /apply-template probe.
+    This verifies rendering, not trained effort, delivered reasoning or quality.
+    Existing false-only export helpers must remain false-only.
+    """
+    profile_context(profile)
+    prompt = rendered.get("prompt") if isinstance(rendered, dict) else None
+    thinking = profile["template_kwargs"]["enable_thinking"]
+    suffix = "<|im_start|>assistant\n<think>\n"
+    if not thinking:
+        suffix += "\n</think>\n\n"
+    if not isinstance(prompt, str) or not prompt.endswith(suffix):
+        raise ValueError("Actual Qwen native thinking suffix differs")
+    return {"enable_thinking": thinking,
+            "generation_suffix_sha256": hashlib.sha256(
+                suffix.encode("utf-8")).hexdigest(),
+            "rendered_prompt_sha256": hashlib.sha256(
+                prompt.encode("utf-8")).hexdigest(),
+            "effort_level": None,
+            "scope": "Simple native probe rendering only; no quality claim"}
 
 
 def validate_environment(environ: Mapping[str, str]) -> Dict[str, Any]:
@@ -195,14 +222,14 @@ def validate_metadata(metadata: dict, profile: dict) -> Dict[str, Any]:
         "tokenizer_scalar_observations": observed_tokenizer,
         "tokenizer_absence_note": "No BOS/add-BOS/add-EOS scalar observed; "
             "do not infer effective native special-token behavior from absence.",
-        "requested_template_kwargs": {"enable_thinking": False},
+        "requested_template_kwargs": dict(profile["template_kwargs"]),
         "metadata_snapshot_sha256": fingerprint(metadata),
         "reviewed_header_json_sha256": contract["reviewed_header_json_sha256"],
         "status": "header-contract-matched",
         "limitations": "Header and scalar match only. Full artifact hashes, "
             "source tensor-shape review, native template/token calibration, "
             "allocation and quality need separate qualification. No vision "
-            "or thinking-enabled result follows from this check.",
+            "or thinking quality result follows from this check.",
     }
 
 

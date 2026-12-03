@@ -1,0 +1,378 @@
+{
+  "schema": "qwen9-on1024qual-reviewed-v1",
+  "reviewed_utc": "2026-12-03T04:52:39.824019+00:00",
+  "run_id": "qwen9-q4-cpu16-on1024qual-ttlmerge-a",
+  "fixture_id": "frozen-coding-v1-ttlmerge",
+  "cohort": "qwen9-cpu16-on1024qual-ttlmerge-v1",
+  "raw_parent_cohort": "diagnostic-frozen-coding-questions",
+  "raw_child_cohort": "frozen-1200s",
+  "identity": {
+    "model": {
+      "repo": "unsloth/Qwen3.5-9B-GGUF",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "filename": "Qwen3.5-9B-Q4_K_M.gguf",
+      "bytes": 5680522464,
+      "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+    },
+    "profile": "qwen35-9b-q4-cpu0-cpukv16k-thinking-no-repack",
+    "profile_sha256": "bfcf22a96c742e7da33ded29e3a35dc1ee6c4c9919ae6e763e5dca5bcaf0928c",
+    "configured_context_tokens": 16384,
+    "native_context_tokens": 262144,
+    "template_kwargs": {
+      "enable_thinking": true
+    },
+    "reasoning_effort": null,
+    "runtime_source_commit": "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
+    "runtime_manifest_sha256": "ae877df158060a1ff29f0696c152201667b14d5a3add3ecf05e89f7a8189e0e3",
+    "runtime_binary_sha256": {
+      "cublas64_12.dll": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c",
+      "cublasLt64_12.dll": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+      "cudart64_12.dll": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc",
+      "ggml-base.dll": "83118add5514f7783bd58d49e05e9a6ac6387c44035445fd56c887b08b67e586",
+      "ggml-cpu-alderlake.dll": "c35ef7550b3d1c8f0ea0fcfeb1fd03ebe982f91fb979fa55ebdb2fc0ee8d66d7",
+      "ggml-cpu-cannonlake.dll": "1b46b95e52fe8ac006e80e9ff77e077b04418ce5b4f002f945c5e922fc6345f6",
+      "ggml-cpu-cascadelake.dll": "030898f59aaf773ec79ad77e60f26f254a763692e2c549ce17dd0a0accb0d0d2",
+      "ggml-cpu-cooperlake.dll": "605772b0ebffaaa699161df4541dc62474460d30acb82550c0afc16010b60ca6",
+      "ggml-cpu-haswell.dll": "fc8bd2dc36c47d12d929fa29a6c4c721a5323dfa22d80ff9e44a32d23a3231fc",
+      "ggml-cpu-icelake.dll": "1d9fe795917be49fc1831f3892cadbe82c64dd7ee20c2855dfeee385a4dfb945",
+      "ggml-cpu-ivybridge.dll": "0e35bec153581be1dedd04fe6ec72ba25941cab52f36d2f5cff27a75e652ac9e",
+      "ggml-cpu-piledriver.dll": "af5863190ed43e19dd47e890d9e13f22eaa693f5ab12fc7fc8354027f84b23e1",
+      "ggml-cpu-sandybridge.dll": "906ff0368813580ce31c236813f2663bbc6bf8607e1537f57ceee2804db793c4",
+      "ggml-cpu-sapphirerapids.dll": "c55031a8f3923f6894c088f9a1fe50fb50e2ea70f7277aa1fb865f28fb47a792",
+      "ggml-cpu-skylakex.dll": "a905a137d3b8edd7f4f02297504b6abc722a8742392a8128e78fc3d4df0d6061",
+      "ggml-cpu-sse42.dll": "5b90725f323e8beb589ebea3c2eea19c5d44b84f88d8a3239e9182e63c17708a",
+      "ggml-cpu-x64.dll": "9bd69dea6d503a625930ee1df6057859fe5eb44be14cc87dc271c6ac3cef55db",
+      "ggml-cpu-zen4.dll": "e4f48c52ddceb132e68732a7889aaa9b5d7f82ec000a7faac92437fe88b16038",
+      "ggml-cuda.dll": "2a236ec493a338827e09bc9960a0f2659a8d26a7f6df5ee3bddcc5537dac39c0",
+      "ggml-rpc.dll": "a56dcf6b394b03ede72076bb454897b4828600008a33b45a998519da77f89e21",
+      "ggml.dll": "fc1770d5b736a9c8c5b8f4285740a2f4b2d1bbcb4c95f3a36dbacb5a450c2d60",
+      "libomp.dll": "a12116ba72d1d6820407cf30be23da04ce79d6bb8a71a5ee71759c5a1faa6f1c",
+      "llama-batched-bench-impl.dll": "45e6fc3a1aeb7097a0b10e4d5d2287e4cb4817b604dd0a5f728b7cc2d4bf392a",
+      "llama-bench-impl.dll": "e861cd44526c746538f05a2b955fbadcc13a544dcd3b6788e3bb65975e298cb3",
+      "llama-cli-impl.dll": "8b1474e8fef6f7841c26f77e6ddfcbea51b739add3808e788222a2086988522c",
+      "llama-common.dll": "47b6c70c48826864d42395af19957b6c37d141ce3bcf807b924ffa6dc49723b4",
+      "llama-completion-impl.dll": "d2d79f2f6f6fee0d07c02488160b6abbe3ae711760a80a546298d83b9d11ef4e",
+      "llama-fit-params-impl.dll": "97bec3b7e91b71823d072e6ac1fab7ed2c96b12b49140d541bd953b8b91d84a7",
+      "llama-perplexity-impl.dll": "86c1197fb8fc076fa3067d1ab8b4c00148fda80f95e16e8c5a0ed712fb636346",
+      "llama-quantize-impl.dll": "88d9761b9fe8c2563bf9d318c949a14d7d261de7dd5fb2b883c04efc866ce965",
+      "llama-server-impl.dll": "d0966b37e2042a6a5ab94cb9fa13e500c0ce404668dd5ec318ac93d937c07358",
+      "llama-server.exe": "342205d726c0d897c6f8f968f3ef10dabf430b14e674c6418287b59ac7feec3d",
+      "mtmd.dll": "43415ed750982827b264c513f118ecf4f0039cd8598577dd7aceae3e52c357bb",
+      "llama.dll": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",
+      "llama.stock.dll": "2fadbe0fee0b91e79ed01adf132b50d42b5e9ccd3fb6e3e1600770d8b2af5652"
+    },
+    "server_args": [
+      "--gpu-layers",
+      "0",
+      "--ctx-size",
+      "16384",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "64",
+      "--ubatch-size",
+      "64",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "f16",
+      "--cache-type-v",
+      "f16",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--reasoning",
+      "on",
+      "--reasoning-format",
+      "deepseek",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "header_sha256": "ed90584a53124282515834bd446095edbbcda39ad4ed994f0de9d9b30438839d",
+    "chat_template_sha256": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67",
+    "controller_code_hashes": {
+      "scripts\\run_coding_candidate.py": "1aceb26b9fbe98a8955692ef9b6270f62d2c5db6548dd5bfc6a7fbfc01ad4a04",
+      "scripts\\run_indic_candidate.py": "981edfaf6ddd986b7f464e5456fc940d8d93f397fe99b695061011b6470b3791",
+      "scripts\\run_context_ladder_candidate.py": "2fe9a749d65ad5f59888802bbcd34da59ccd31303b37e0ea9057405a0b905b02",
+      "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+      "experiments\\flint\\collect_coding.py": "b4c459a9f50b11e0ada9bd59397efdae1a8cfb2ec6d4403a5bff6eb934099247",
+      "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+      "scripts\\gguf_metadata.py": "d957833c7043a756821a1df7585663f4d2f6c9b8a9cccebcb97bb2e7efecf8cf",
+      "scripts\\qwen35_graph_contract.py": "e30695655d36929627c43afc0ecb1c1656f96620da3e1d799137aad9be54f10f"
+    },
+    "actual_props_sha256": "2ae582cd41985243cff2b014bf85acc33b320fc792db982644b929ce8ba80c29",
+    "native_probe_sha256": "412fc5a309805d0cba8aea9e974c4c43af5a949ea4632235f3a6f06f9034b3ea"
+  },
+  "stop": {
+    "normal_stop_verified": true,
+    "controller_status": "collection-incomplete",
+    "guard_status": "requested_stop",
+    "new_monitored_hardware_event": false,
+    "stop_sha256": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+    "hardware_stability_claim": false
+  },
+  "controls": {
+    "tasks": [
+      "ttl_lru",
+      "js_merge"
+    ],
+    "output_tokens": 2048,
+    "whole_case_deadline_seconds": 1200,
+    "greeting_output_tokens": 1024,
+    "greeting_deadline_seconds": 600,
+    "temperature": 0.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0,
+    "seed": 73,
+    "cache_prompt": false,
+    "enable_thinking": true
+  },
+  "completion": {
+    "requested": 2,
+    "completed": 0
+  },
+  "behavior_grading_coverage": {
+    "requested": 2,
+    "graded": 0
+  },
+  "subset_task_passes": null,
+  "overall_twelve_task_score": null,
+  "weighted_campaign_score": null,
+  "promoted": false,
+  "load_seconds": 12.547000000020489,
+  "memory": {
+    "sample_count": 454,
+    "counters": {
+      "process_working_set_gib": {
+        "minimum": 0.011447906494140625,
+        "maximum": 5.500003814697266
+      },
+      "process_private_gib": {
+        "minimum": 0.005130767822265625,
+        "maximum": 1.3688278198242188
+      },
+      "process_peak_working_set_gib": {
+        "minimum": 0.011447906494140625,
+        "maximum": 5.50006103515625
+      },
+      "ram_free_gib": {
+        "minimum": 5.0345001220703125,
+        "maximum": 11.418663024902344
+      },
+      "commit_available_gib": {
+        "minimum": 3.3826560974121094,
+        "maximum": 5.8216094970703125
+      },
+      "vram_free_mib": {
+        "minimum": 4648.0,
+        "maximum": 5281.0
+      },
+      "gpu_c": {
+        "minimum": 46.97,
+        "maximum": 48.06
+      }
+    },
+    "literal_buffer_rows": [
+      {
+        "line": 157,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 5406.91
+      },
+      {
+        "line": 178,
+        "device": "CPU",
+        "kind": "output",
+        "reported_mib": 0.95
+      },
+      {
+        "line": 179,
+        "device": "CPU",
+        "kind": "KV",
+        "reported_mib": 512.0
+      },
+      {
+        "line": 190,
+        "device": "CUDA_Host",
+        "kind": "compute",
+        "reported_mib": 16.1
+      }
+    ],
+    "buffer_rows_summed": false,
+    "physical_kv_growth_bytes": null,
+    "note": "Allocated buffers, private commit, resident working set and whole-device/system counters are distinct. Samples can miss peaks; desktop deltas include other applications."
+  },
+  "tasks": [
+    {
+      "task": "ttl_lru",
+      "completion": "incomplete",
+      "format": null,
+      "behavior": {
+        "status": "unscored",
+        "task_pass": null,
+        "checks_passed": null,
+        "checks_run": null,
+        "expected_frozen_checks": 34
+      },
+      "request_sha256": "2d842950c811ceb02f05223c68fc13515c50d161b5b1b81b4995d7dc210a7106",
+      "finish_reason": "length",
+      "timing": {
+        "wall_seconds": 931.8589999999967,
+        "first_event_seconds": 9.062000000005355
+      },
+      "usage": {
+        "completion_tokens": 2048,
+        "prompt_tokens": 162,
+        "total_tokens": 2210
+      },
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 162,
+        "prompt_ms": 9009.466,
+        "prompt_per_token_ms": 55.61398765432099,
+        "prompt_per_second": 17.981087891335623,
+        "predicted_n": 2048,
+        "predicted_ms": 922795.502,
+        "predicted_per_token_ms": 450.80386028334146,
+        "predicted_per_second": 2.2182596204288823
+      },
+      "collector_timing": {
+        "wall_seconds": 931.8589999999967,
+        "first_event_seconds": 9.062000000005355,
+        "decode_tok_s": 2.2182596204288823
+      },
+      "collection_error": null,
+      "response_sha256": "7f8a33f8f7d727fe6a21d460ea78a20c9b601834fddf1fc32f9a0c99fbca3d48",
+      "delivered_final_text_present": false,
+      "reasoning_present": true,
+      "reason": "incomplete-or-failed-transport"
+    },
+    {
+      "task": "js_merge",
+      "completion": "incomplete",
+      "format": null,
+      "behavior": {
+        "status": "unscored",
+        "task_pass": null,
+        "checks_passed": null,
+        "checks_run": null,
+        "expected_frozen_checks": 8
+      },
+      "request_sha256": "e824565d554888110d11e1d588e9b39efc96c29f90e76417b6bc12ea6d67f40e",
+      "finish_reason": "length",
+      "timing": {
+        "wall_seconds": 867.3120000000054,
+        "first_event_seconds": 5.389999999984866
+      },
+      "usage": {
+        "completion_tokens": 2048,
+        "prompt_tokens": 128,
+        "total_tokens": 2176
+      },
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 128,
+        "prompt_ms": 5341.391,
+        "prompt_per_token_ms": 41.7296171875,
+        "prompt_per_second": 23.963795198666418,
+        "predicted_n": 2048,
+        "predicted_ms": 861916.23,
+        "predicted_per_token_ms": 421.06313141182216,
+        "predicted_per_second": 2.3749407758570693
+      },
+      "collector_timing": {
+        "wall_seconds": 867.3120000000054,
+        "first_event_seconds": 5.389999999984866,
+        "decode_tok_s": 2.3749407758570693
+      },
+      "collection_error": null,
+      "response_sha256": "a6e1468a7acd09243e1853b1c2c04b957fd28767b581e35998edf6c822513cda",
+      "delivered_final_text_present": false,
+      "reasoning_present": true,
+      "reason": "incomplete-or-failed-transport"
+    }
+  ],
+  "provenance": {
+    "review_sha256": "3c8824966e0d80768a69633c68ddd122b140a0fe7b2fce1dd4a961af44f23e9c",
+    "files_sha256": {
+      "owned-coding.json": "95346cdb5f88abb9f16d58fce0b81ef04c1fbf6030aa80530c3320f63ddea236",
+      "coding/collect.json": "9a63d656013644aa2ddc66a50aa6636f77291a718add47c7e29f0fbf2123d32a",
+      "frozen-suite.py": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+      "props.json": "2ae582cd41985243cff2b014bf85acc33b320fc792db982644b929ce8ba80c29",
+      "default-template-probe.json": "412fc5a309805d0cba8aea9e974c4c43af5a949ea4632235f3a6f06f9034b3ea",
+      "reviewed-ttlmerge-selection.json": "5b597c14f126eb2ae2cbd2749ca8478a1e054a380c839acd0d61d65023b08fb4",
+      "grading-ttlmerge-a/reviewed-grades.json": "9955dedc9610bb5d5df6cc9bc0ab246bb8ed28021ea6d9236fe6fad3d0e8acb8",
+      "reviewed-runtime-manifest.json": "ae877df158060a1ff29f0696c152201667b14d5a3add3ecf05e89f7a8189e0e3",
+      "coding/requests/ttl_lru.json": "2d842950c811ceb02f05223c68fc13515c50d161b5b1b81b4995d7dc210a7106",
+      "coding/responses/ttl_lru.json": "7f8a33f8f7d727fe6a21d460ea78a20c9b601834fddf1fc32f9a0c99fbca3d48",
+      "coding/requests/js_merge.json": "e824565d554888110d11e1d588e9b39efc96c29f90e76417b6bc12ea6d67f40e",
+      "coding/responses/js_merge.json": "a6e1468a7acd09243e1853b1c2c04b957fd28767b581e35998edf6c822513cda",
+      "server/runs/server-20261203-094810/stop.json": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+      "server/runs/server-20261203-094810/server.log": "444648fde4e2bf3c9d48e4d52149dc7b5582a6c03a5f8599c8b4173ce5729fa8",
+      "server/runs/server-20261203-094810/memory.jsonl": "fb987d942a26c029bc68e708758dcbc68e37501b284272185d05a9e06aee4df5",
+      "server/runs/server-20261203-094810/launch.json": "e46e4afccfe52551784d07e81f7b7a059b97c201e1285d529c8b8d88db0f41e5",
+      "server/runs/server-20261203-094810/process.json": "f615da6b6edb1f56232b7b9038dd49e4784c8184c5a8fe69bbb900adce4e65b6",
+      "hi-cold-request.json": "e4a369db3013c677883a8ca4a21c9944e5fb1dca3977054c8adf8017157ead8c",
+      "hi-cold-response.json": "0453b509c1dade07eec732869422181c5b0a71d62dcef0f75515a919594667f4",
+      "hi-cold-classification.json": "6d6353b3b5edef9b7a3a81473cd6347ddadc53a56659742bb874d00031da6264",
+      "greeting-input.json": "022e9756fa77117c39850774e89ccfe921ca2e11811828adb30566d5ed74bafc"
+    },
+    "adapter_sha256": "1309ddfb2204bb3924a00a51f17ba8fad8afe1cba4462582e7ff96d52dbc696f",
+    "frozen_generic_helper_sha256": "396458ceae2354357464342547d266d4ca5afff50517a4d6b6f05098ea29bfc1",
+    "exporter_sha256": "809aeaafa82cbe9c677db662be0b8ceca2d5eb8d02e56fa7a7efa370eb868be1",
+    "node_sha256": "67ca5783febb8bf85736c79fcdd92c8d6d465a0eb2a082672bcdfa76a506751c",
+    "grader_pins": {
+      "suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+      "python": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+      "javascript": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+      "isolation": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9"
+    }
+  },
+  "limitations": [
+    "ON qualification uses1024greeting tokens; old OFF uses256. Coding payloads/budgets match, but whole-workflow timing is not a mode-only comparison.",
+    "Two selected frozen development questions, not the four/12-task suite.",
+    "Only reviewed complete final source is graded; reasoning stays private.",
+    "Missing, partial, screened and infrastructure outcomes remain unscored.",
+    "No general coding, full16K retention, editor pass or promotion follows."
+  ]
+}

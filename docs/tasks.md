@@ -2,6 +2,196 @@
 
 > Last updated:2026-12-03. Latest dated receipts supersede older active queues.
 
+## Session: 2026-12-03 — continuous execution and live IDE coverage
+
+| Task | Status | Next action |
+|---|---|---|
+| Continue without phase-closeout approval loops | Active | Published checkpoints do not end plan execution |
+| Finish Qwen9 common coding | Two distinct controls reviewed | GPU2/4K: TTL34/34,merge4/8,pool grader-output null,intervals length-limited. Matched CPU0/16K off subset: TTL4/34,merge4/8; preserve both without a placement-causality claim |
+| Qualify context with apps open | First CPU16K/1K control done | N01 GPU16K rejected at4.391GiB available commit; distinct CPU0/16K completes all four1K variants,7/7facts and6/6source mappings on supplied-source cases, correct edit and UNKNOWN |
+| Real VSCode coding/files/freshness | Greeting observed; remaining checks pending | Earlier I01 READY in62.437s. New real-DOM ZIP frontend qualifies, but development-mode Continue requests absent localhost5173 assets. Zero editor requests; normal production-mode extension setup follows |
+| Report checklist, retirement and next model | Active policy | Preserve all incomplete/unsupported cells and exact hashes before deleting an artifact |
+| Fifty distinct tested models |17inference-observed identities;0expanded checklists complete | Roster separates trained identities from quant/settings/research-only groups; continue actual coverage before count increments |
+
+**3 December thinking-pair result:** The ON1024-qualification TTL and merge
+cases each use all2048 output tokens without any delivered final source, in
+931.859/867.312s. Both remain unscored; private reasoning is not implementation.
+Normal owned stop04:50:49UTC/no new monitored event. Root records explicit
+nonapproval of both empty finals. The WSL adapter writes null metadata without
+executing generated code; root freezes, reviews and adopts the separate ON
+report. No grading, tests, downloads or large hashes ran beside collection.
+Ten WS7 tests pass1.747s;22full12-v2 contract tests pass0.107s. The fresh public
+suite passes312tests in32.390s. Ledger continuation is now actually adopted:
+93groups/290configs/176seals/125metrics/32dimensions, all159prior seals and80
+historical references retained, historical CSV unchanged. New ON reports await
+their later import rather than borrowing these checkpoint counts.
+
+WS7 Q4 is source-adopted, but first fresh authorization is rejected before any
+load because available RAM is below10.5GiB. The failed attempt is preserved;
+neither its gates nor owner apps are changed. The official standalone frontend
+ZIP is downloaded and independently hash/entry validated with engines stopped:
+397,500,649bytes,3,820entries,1,105,188,265expanded bytes. Extraction, signature,
+source and live GUI checks follow as separate admissions. The4B Q6
+candidate remains next in the compact-model lane; no preparation increments
+the inference-tested identity count.
+
+**Later checkpoint:** the native-results ledger is now also adopted:
+93groups/297configs/182seals/137metrics/32dimensions/211columns. All176prior
+attempts,290prior configurations/cells,80references and historical CSV bytes
+are retained. Native-on greetings and the two no-final coding cases are included,
+with no behavior score invented. Final data receives34focused ledger checks
+(0.750s), public audit748files/0 and1,121valid inline Markdown file targets.
+Five PowerShell files parse without errors; full public312-test evidence remains.
+
+The official ZIP's3,820entries are all re-read and every extracted byte compared
+with the pinned archive after a prepared verifier assumes the older layout.
+Its actual versioned app directory is recorded, signature Valid/Microsoft and
+source confirms null product target excludes the installer-mutex branch. The
+new GUI survives60seconds. An overly strict title-prefix check is preserved and
+the same process requalified60.610s against the observed extension-host prefix.
+Normal palette click opens Continue; logs show development mode requests a
+nonexistent Vite server on localhost5173. The idle model stops normally/no event
+with0recorded editor requests; only the owned GUI is normally closed. A normal
+unmodified isolated E: extension install is the next client condition. This
+client failure is not a model quality or latency result.
+
+After owned model/window closure, a fresh WS7 Q4 authorization attempt b passes
+the unchanged gates. The earlier attempt a stays rejected and preserved. Next:
+WS7 cold/repeat qualification and matched precision, while source-only editor
+preparation continues. No tests/graders/downloads run beside native collection.
+
+Continue's supported normal-GUI "Enable Session Titles" preference is another
+separate prospective control. Source and the earlier GUI native log show the
+title request resets/replaces the live slot sequence with zero cached tokens.
+No next conversational turn was measured, so neither a later latency penalty
+nor lost client history is established. A fresh same-client two-turn A/B is
+prepared; no title setting or owner configuration has been changed.
+
+**3 December CPU16K pair continuation:** The original WS5.5/off TTL+merge
+collection finishes normally03:59:59UTC with no new monitored event. Both
+complete within1200s: TTL652.406s/1356output tokens and merge152.515s/397tokens.
+Root reads both complete final sources and approves unchanged fence/whole-answer
+selections separately. Existing WSL/bubblewrap namespace proofs pass; frozen
+checks yield TTL4/34 and merge4/8, both failed tasks. TTL duplicates methods and
+accesses a deleted key; merge turns arrays into objects. The Python fence also
+violates source-only formatting. The earlier GPU2/4K TTL34/34 remains unchanged;
+desktop/file-cache/history differ, so this is not proof of a placement effect.
+Six pure/mocked subset review/export regressions pass0.687s before grading.
+The two-task cohort has no full12/composite score. Its report and GUI metrics
+are being merged with the standalone model record and configuration ledger.
+
+Fresh native-on authorization passes unchanged CPU16K gates at10.128GiB RAM,
+4.507GiB available commit and5375MiB free VRAM. Native rendering verifies an
+open-think suffix with booleantrue; this is not an answer-quality result.
+Cold/repeat256-token/600s greetings are collecting separately before any on-mode
+coding. No tests, graders, builds or full downloads/hashes run beside inference.
+Prepared WS7/Q5 profiles remain separate later controls; the active WS5.5 pair
+is unchanged. Owner applications and production settings remain untouched.
+
+**3 December native-thinking qualification and editor launch:** Native-on with
+the256-output cap ends normally04:05:36UTC but its cold greeting is incomplete:
+11input/256output,107.156s, reasoning present and no final visible text. Repeat
+is not attempted. A separate1024-cap diagnostic completes cold/repeat in
+149.937/172.906s, with first visible final146.750/169.391s,11input/369output and
+zero cached tokens in both. Both deliver the same plain greeting and stop
+normally04:12:14UTC; no new monitored event. This is final-text qualification,
+not a reasoning-quality score or a trained high/ultra effort level.
+
+The exact Q5 artifact is copied to physical E: with engines stopped and its
+persisted6,577,841,376bytes independently SHA-verified; source retained. This
+is preparation, not another tested model identity. Seven separate ON1024
+subset-harness tests pass0.823s. Original WS5.5/off helpers and report remain
+immutable. The new ON1024-qualification TTL/merge collection is active in a
+fresh directory with coding2048/1200/T0.0 controls unchanged. Qualification
+cap differences are explicit; no pure-mode whole-workflow timing claim follows.
+
+The ledger continuation stages successfully after preserving a failed BOM-
+decoding attempt: hash original bytes, then decode UTF8-sig. Reviewed metadata
+contains93candidate groups/290configurations/176sealed attempts/125metrics,
+preserving all159prior attempts,80historical references and frozen CSV bytes.
+This staged bundle is not yet the canonical published ledger or a50-model result.
+
+Dedicated fresh VS Code/CDP launches bind only loopback9227, then exit before
+any prompt or DOM action. A cross-API timestamp equality check falsely rejects
+one host; a1ms tolerance fixes that bookkeeping, but the next application still
+exits after about33s. Keeping its parent alive does not fix it. Source review
+finds the installed application's30s updater-mutex wait; an owner-started silent
+updater remains active and main logging starts after this gate. This is a
+supported hypothesis pending verbose confirmation, not a GPU/model diagnosis.
+Do not kill the updater or owner editor. Prepare a genuine official portable
+VS Code archive under E: as a separate client-version condition; download and
+live verification must wait until inference stops. I02-I04 remain untried.
+
+**3 December09:20IST continuation:** The owned Continue2.0.0 GUI returns READY
+for frozen I01 through its registered quick-action path with an empty scaffold.
+Actual request1088input/2output tokens: native prefill61.515s, decode0.776s,
+proxy whole62.437s; two earlier30s keepalives are not visible answer text.
+The separate title request takes5.562s. Screenshot/readback and exact wire hashes
+are retained privately. I02-I04 remain untried because unnamed Tools controls
+cannot be identified safely with UIA. No tool execution policy was changed.
+The owned engine stops normally03:39:20UTC, hardware/cleanup errors null, two
+recorded requests; owned windows are closed. This is a greeting integration
+result, not a file/edit pass or production availability.
+
+The native thinking integration and independent Qwen3.5-4B Q6 source contract
+are adopted. Twenty-nine focused graph/controller tests pass0.177s after fixing
+a mocked HTTP function's missing payload argument; model scores are unchanged.
+All312public tests pass33.619s. Ten distinct-identity regressions pass separately;
+the initial50target roster records17actual inference identities and no completed
+expanded checklist. Native-on is not measured merely because its harness passes.
+The matched CPU16K/off TTL+merge run is now collecting with original5.5GiB cap,
+256-token greeting and2048-token/1200s coding limits. Do not run tests, grading,
+builds or full downloads/hashes beside it. Native-on authorization remains fresh
+and separately required; source-prepared Q5/WS7 controls never alter this pair.
+
+A separate real-DOM editor route is being prepared using an isolated E: VS Code
+profile and Continue global directory. Playwright1.65.3/greenlet3.5.6 were installed
+in the existing E: Python3.12venv with E: cache/temp while engines were stopped;
+no browser payload or owner profile/authentication was copied. Renderer debugging
+must be verified loopback/owned before attachment. GUI controls, rather than
+hidden model calls or Redux mutation, will drive this separately labelled trial.
+
+Owner corrections: "i told you you always continue your plan, dont wait for me."
+and "and you do that normal coding and other stuff on live vs code, also once
+reports are made (confirm the checklist) and then continue to next model. Dont
+ever ask again unless you have tried at least 50 models/". These supersede the
+old no-typing constraint and phase-ending behavior. The resource/ownership/event
+gates remain. One inference engine is active; source-only parallel planning is
+allowed, with no tests/builds/downloads/graders beside comparative timing.
+
+**3 December continuation:** Coding-b stops normally02:36:38UTC with no
+new monitored event. Root full-source selection is pinned; existing WSL/
+bubblewrap grading yields TTL34/34 and merge4/8. The frozen pool grader exits0
+without JSON, retained null. Separate post-review isolation demonstrates a
+synchronous-value TypeError and an unresolved result for an immediately
+resolved worker; empty input is the passing control. Intervals is incomplete,
+not executed or assigned incorrect-code credit. Three exact-payload export
+tests pass0.013s after correcting expected temperature0 to serialized0.0;
+exact fingerprints stay strict. Eleven prepared admission/native-contract
+tests pass0.032s. The native-on source patch itself remains unapplied.
+
+CPU0/16K first1K run stops normally02:53:33UTC. Cold/repeat/edit whole-case
+times109.704/107.796/112.766s; omitted source4.031s. Each supplied-source answer
+passes7/7typed facts and6/6source mappings; no filesystem-read credit. Edited
+middle fact refreshes; omitted request returns UNKNOWN. All repeat/edit cache
+observations are0, distinct from the append-only file-tool baseline's real
+reuse. Logged CPU attentionKV512MiB and recurrent state50.25MiB are capacities,
+not occupied-memory growth.153samples: private peak1.368GiB, resident cap5.5,
+minimum freeRAM6.706/commit4.262GiB/freeVRAM5121MiB. No long-input claim follows.
+
+The separately guarded live IDE owner is now active under ignored
+`local-data/2026-12-03-autonomous/qwen9-q4-cpu16-live-ide-a`, with recording
+client8082→native8081, exact alias qwen35-9b-lab and observed16K slot. Fourteen
+reviewed recorder/qualification checks pass1.015s, including real fake-backend
+SSE and cancellation checks. This is not a model score. Stop through its own
+stop.request before tests/builds/downloads/graders. Do not infer editor success:
+only configuration selection has been observed so far. Root opened one owned
+synthetic window and preserves every pre-existing window/draft. Direct Code.exe
+launch inherited ELECTRON_RUN_AS_NODE=1 and exited; the standard code.cmd CLI
+opens the window correctly. Semantic menu expansion/selection changes the
+Continue config; ambiguous Tiptap typing was refused without delivery. No
+physical-input fallback, hosted model call or generated-code execution occurred.
+
 ## Session: 2026-12-03 — plan-ready Qwen9 checkpoint
 
 | Task | Status | Evidence / next action |

@@ -528,6 +528,24 @@
       "architecture": "dhirmoe",
       "thinking": "Native nothink template; no verified high/xhigh switch. Native16K context.",
       "required_runtime": "zenteiq-research/llama.cpp 4e70a3aa6f6f3511aff4985b4e45c1f88929651c"
+    },
+    "qwen35-4b-q6": {
+      "name": "Qwen3.5-4B Q6_K (Unsloth) - compact precision control",
+      "repo": "unsloth/Qwen3.5-4B-GGUF",
+      "revision": "e87f176479d0855a907a41277aca2f8ee7a09523",
+      "filename": "Qwen3.5-4B-Q6_K.gguf",
+      "bytes": 3525956768,
+      "sha256": "fdedd781c9ce676ab66b018ca247ff78e8a33c98098a822c1e2d5075e7718f66",
+      "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q6_K.gguf",
+      "upstream": "https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "license": "apache-2.0",
+      "architecture": "qwen35 (4B dense hybrid:32blocks,24Gated DeltaNet recurrent and8full attention; hidden2560,FFN9216,16Q/4KVheads,head256; tied embedding/output; 426actualGGUFtensors,noMTP; native262144; source4231b23dc2c4)",
+      "status": "Prepared3December source-only CPU4K candidate. Twoadjacent8MiB HTTP206ranges provide completeGGUFheader; this is not completeweightdownload or localfullhash. Native load, allocation, tools, quality and editor tests unrun.",
+      "thinking": "EmbeddedGGUFtemplate requires explicit enable_thinking boolean: trueopens<think>,falseorundefinedclosesit. Publishercurrenttemplate defaults thinking whenundefined and differs in tool argument handling. Initialprofile thinking=false; no native high/xhigh field verified.",
+      "chat_template_sha256": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67",
+      "reviewed_header_json_sha256": "0106d7cc0d78176b2b729b5a69b48c207896708e23a6c585f362f1016d2f4f53",
+      "modalities": "Publisherfamily accepts images/video and emits text; this candidate scope is text-only with no projector. No native image generation claim.",
+      "source_review": "Officialconfiguration is32blocks,hidden2560,FFN9216,tiedembeddings,fullattentioneveryfourth,1optionalMTP inpublisherconfig. ActualGGUFhas426trunk-only tensors with nooutput.weight/noMTP. qwen35.cpp explicitly recognizes32blocks/hidden2560 as4B and falls backto tokenembedding foroutput. These source facts do not prove native kernels/tokenization or numericalequivalence."
     }
   }
 }

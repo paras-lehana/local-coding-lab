@@ -1,0 +1,634 @@
+{
+  "schema": "local-coding-lab-model-identities-v1",
+  "review_date": "2026-12-03",
+  "scope": "Conservative trained-checkpoint identity audit; configuration counts and full benchmark completion are separate.",
+  "policy": [
+    "Quantization cache type placement runtime engine and effort variations never add a trained model identity.",
+    "TernaryBonsai2 remains a Qwen3.8-27B quantization route until distinct post-training lineage is established.",
+    "Source metadata revisions are current observations and do not replace frozen tested artifact pins.",
+    "Incomplete answers can establish actual inference but have no invented correctness score.",
+    "Availability research downloads loader success and admission rejections do not establish a model response."
+  ],
+  "declared_observed_identity_count": 17,
+  "declared_full_checklist_identity_count": 0,
+  "models": [
+    {
+      "trained_checkpoint_id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
+      "display_name": "Qwen3-Next-80B-A3B-Instruct IQ3_M (original historical installation)",
+      "stage": "response_observed",
+      "artifact_sha256": "77eee87b804626f0e66992d6cc009097ad5b3beb0c6c904dc23111e375eaf2cd",
+      "evidence_reference": "reports/2026-10-17-historical-inventory.json",
+      "evidence_sha256": "de959d39a4124147d7e23adbfbbcf9a7529492dd400e0d6e18b2f64efd51372e",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "At least one actual model response; may be a greeting, partial or failed workflow. No full-checklist or quality-pass inference.",
+      "source": {
+        "repo": "Qwen/Qwen3-Next-80B-A3B-Instruct",
+        "revision": "9c7f2fbe84465e40164a94cc16cd30b6999b0cc7",
+        "url": "https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/tree/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7",
+        "license": "apache-2.0",
+        "architecture": "qwen3_next",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "bartowski/Qwen_Qwen3-Next-80B-A3B-Instruct-GGUF",
+        "revision": "c07b9268d97d8ba09d0529980627f3bd70f5f90a",
+        "url": "https://huggingface.co/bartowski/Qwen_Qwen3-Next-80B-A3B-Instruct-GGUF/tree/c07b9268d97d8ba09d0529980627f3bd70f5f90a",
+        "files": [
+          {
+            "filename": "Qwen_Qwen3-Next-80B-A3B-Instruct-IQ3_M.gguf",
+            "bytes": 36643914208,
+            "expected_sha256": "77eee87b804626f0e66992d6cc009097ad5b3beb0c6c904dc23111e375eaf2cd"
+          }
+        ],
+        "total_bytes": 36643914208,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-11-09-qwen3-next80-instruct/2026-11-09-qwen3-next80-instruct-v0.11.0.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "RecursiveSI/flint",
+      "display_name": "Recursive Flint 40B-A2.5B UD-Q3_K_XL",
+      "stage": "response_observed",
+      "artifact_sha256": "91b8d85ab6ff7fb095d9a972f9afa6f3fa2b9acb642867a079f3e013ea3c350c",
+      "evidence_reference": "reports/2026-11-10-flint-native72-completion.json",
+      "evidence_sha256": "1965b30856add0f6e71046c0781af28d51002d8286a628c34d78975f51aec014",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "At least one actual model response; may be a greeting, partial or failed workflow. No full-checklist or quality-pass inference.",
+      "source": {
+        "repo": "RecursiveSI/flint",
+        "revision": "2a247be0c0aec895ccb0ac7ca92229ec6df37288",
+        "url": "https://huggingface.co/RecursiveSI/flint/tree/2a247be0c0aec895ccb0ac7ca92229ec6df37288",
+        "license": "apache-2.0",
+        "architecture": "flint",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "unsloth/flint-GGUF",
+        "revision": "20468edfc38ab43d6914cc88b08cbecb05d0fc62",
+        "url": "https://huggingface.co/unsloth/flint-GGUF/tree/20468edfc38ab43d6914cc88b08cbecb05d0fc62",
+        "files": [
+          {
+            "filename": "flint-UD-Q3_K_XL.gguf",
+            "bytes": 18494977472,
+            "expected_sha256": "91b8d85ab6ff7fb095d9a972f9afa6f3fa2b9acb642867a079f3e013ea3c350c"
+          }
+        ],
+        "total_bytes": 18494977472,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-10-23-flint/2026-10-23-recursive-flint-v0.8.0.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "Qwen/Qwen3.6-35B-A3B",
+      "display_name": "Qwen3.6-35B-A3B UD-Q4_K_M",
+      "stage": "response_observed",
+      "artifact_sha256": "ac0e2c1189e055faa36eff361580e79c5bd6f8e76bffb4ce547f167d53e31a61",
+      "evidence_reference": "reports/2026-12-02-legacy-scorecard.json",
+      "evidence_sha256": "bd242ad0a8bcbabde34ff898de173d8ccfbb580c4a8511c32d1e0516e4cde7c4",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "At least one actual model response; may be a greeting, partial or failed workflow. No full-checklist or quality-pass inference.",
+      "source": {
+        "repo": "Qwen/Qwen3.6-35B-A3B",
+        "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+        "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B/tree/345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+        "license": "apache-2.0",
+        "architecture": "qwen3_5_moe",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+        "revision": "a483e9e6cbd595906af30beda3187c2663a1118c",
+        "url": "https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF/tree/a483e9e6cbd595906af30beda3187c2663a1118c",
+        "files": [
+          {
+            "filename": "Qwen3.6-35B-A3B-UD-Q4_K_M.gguf",
+            "bytes": 22134528992,
+            "expected_sha256": "ac0e2c1189e055faa36eff361580e79c5bd6f8e76bffb4ce547f167d53e31a61"
+          }
+        ],
+        "total_bytes": 22134528992,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-10-24-qwen-coverage/2026-10-24-qwen36-v0.9.0.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "google/gemma-4-26B-A4B-it",
+      "display_name": "Gemma 4 26B-A4B IT official QAT Q4_0",
+      "stage": "response_observed",
+      "artifact_sha256": "3eca3b8f6d7baf218a7dd6bba5fb59a56ee25fe2d567b6f5f589b4f697eca51d",
+      "evidence_reference": "reports/2026-10-25-gemma26-cpu26-public.json",
+      "evidence_sha256": "c17f0232cb4b578998225c810561b50d00b07d536cbdac986e3968c3b9a43596",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "At least one actual model response; may be a greeting, partial or failed workflow. No full-checklist or quality-pass inference.",
+      "source": {
+        "repo": "google/gemma-4-26B-A4B-it",
+        "revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+        "url": "https://huggingface.co/google/gemma-4-26B-A4B-it/tree/4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+        "license": "apache-2.0",
+        "architecture": "gemma4",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "google/gemma-4-26B-A4B-it-qat-q4_0-gguf",
+        "revision": "d1c082be9cf3c8a514acf63b8761f4b41935842e",
+        "url": "https://huggingface.co/google/gemma-4-26B-A4B-it-qat-q4_0-gguf/tree/d1c082be9cf3c8a514acf63b8761f4b41935842e",
+        "files": [
+          {
+            "filename": "gemma-4-26B_q4_0-it.gguf",
+            "bytes": 14439363584,
+            "expected_sha256": "3eca3b8f6d7baf218a7dd6bba5fb59a56ee25fe2d567b6f5f589b4f697eca51d"
+          }
+        ],
+        "total_bytes": 14439363584,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-10-24-gemma26-coverage/2026-10-24-gemma26-v0.9.0.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "zai-org/GLM-4.7-Flash",
+      "display_name": "GLM-4.7-Flash UD-Q4_K_XL",
+      "stage": "response_observed",
+      "artifact_sha256": "b0d4fbc1211f891b4cfbf2a497160bfe06a49412420068904d426b7a13f4ba7f",
+      "evidence_reference": "reports/2026-12-02-legacy-scorecard.json",
+      "evidence_sha256": "bd242ad0a8bcbabde34ff898de173d8ccfbb580c4a8511c32d1e0516e4cde7c4",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "At least one actual model response; may be a greeting, partial or failed workflow. No full-checklist or quality-pass inference.",
+      "source": {
+        "repo": "zai-org/GLM-4.7-Flash",
+        "revision": "7dd20894a642a0aa287e9827cb1a1f7f91386b67",
+        "url": "https://huggingface.co/zai-org/GLM-4.7-Flash/tree/7dd20894a642a0aa287e9827cb1a1f7f91386b67",
+        "license": "mit",
+        "architecture": "glm4_moe_lite",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "unsloth/GLM-4.7-Flash-GGUF",
+        "revision": "0d32489ecb9db6d2a4fc93bd27ef01519f95474d",
+        "url": "https://huggingface.co/unsloth/GLM-4.7-Flash-GGUF/tree/0d32489ecb9db6d2a4fc93bd27ef01519f95474d",
+        "files": [
+          {
+            "filename": "GLM-4.7-Flash-UD-Q4_K_XL.gguf",
+            "bytes": 17520169312,
+            "expected_sha256": "b0d4fbc1211f891b4cfbf2a497160bfe06a49412420068904d426b7a13f4ba7f"
+          }
+        ],
+        "total_bytes": 17520169312,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-11-09-glm47-flash/2026-11-09-glm47-flash-v0.11.0.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "google/gemma-4-31B-it",
+      "display_name": "Gemma 4 31B IT official QAT Q4_0",
+      "stage": "response_observed",
+      "artifact_sha256": "179cfb99212709597eae5929112cfca677e1bbf566178b479ae1da0c4772874b",
+      "evidence_reference": "reports/2026-10-16-gemma31.json",
+      "evidence_sha256": "3127f7aae3edb9c90e61cb1ad0aef78cc79ab28f96ea8b3daf44d3e3f9e593e0",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "At least one actual model response; may be a greeting, partial or failed workflow. No full-checklist or quality-pass inference.",
+      "source": {
+        "repo": "google/gemma-4-31B-it",
+        "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "url": "https://huggingface.co/google/gemma-4-31B-it/tree/842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "license": "apache-2.0",
+        "architecture": "gemma4",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "google/gemma-4-31B-it-qat-q4_0-gguf",
+        "revision": "59dde24573e7e61570dba08b18a2e1fe246955ed",
+        "url": "https://huggingface.co/google/gemma-4-31B-it-qat-q4_0-gguf/tree/59dde24573e7e61570dba08b18a2e1fe246955ed",
+        "files": [
+          {
+            "filename": "gemma-4-31B_q4_0-it.gguf",
+            "bytes": 17651001568,
+            "expected_sha256": "179cfb99212709597eae5929112cfca677e1bbf566178b479ae1da0c4772874b"
+          }
+        ],
+        "total_bytes": 17651001568,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-11-09-gemma4-31b/2026-11-09-gemma4-31b-v0.11.0.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+      "display_name": "Qwen3-Coder 30B A3B UD-Q4_K_XL",
+      "stage": "response_observed",
+      "artifact_sha256": "2841aa314d916434860cfb8990347528dcdfe5c350dbcb9d1461dbee88ff2533",
+      "evidence_reference": "reports/2026-10-15-campaign.md",
+      "evidence_sha256": "296828d6f6d566d68595a56d9f004771bc937bf4ba5c95486d69d79317e9f643",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "At least one actual model response; may be a greeting, partial or failed workflow. No full-checklist or quality-pass inference.",
+      "source": {
+        "repo": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+        "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+        "url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/tree/b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+        "license": "apache-2.0",
+        "architecture": "qwen3_moe",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF",
+        "revision": "b17cb02dd882d5b6ab62fc777ad2995f19668350",
+        "url": "https://huggingface.co/unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF/tree/b17cb02dd882d5b6ab62fc777ad2995f19668350",
+        "files": [
+          {
+            "filename": "Qwen3-Coder-30B-A3B-Instruct-UD-Q4_K_XL.gguf",
+            "bytes": 17665334432,
+            "expected_sha256": "2841aa314d916434860cfb8990347528dcdfe5c350dbcb9d1461dbee88ff2533"
+          }
+        ],
+        "total_bytes": 17665334432,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-11-09-qwen3-coder30/2026-11-09-qwen3-coder30-v0.11.0.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
+      "display_name": "Kimi Linear 48B A3B Instruct Q4_K_M",
+      "stage": "response_observed",
+      "artifact_sha256": "a1a7d865370652221f937163f7e94c99e1f114861335ba4f8666606843f1620f",
+      "evidence_reference": "reports/2026-10-15-campaign.md",
+      "evidence_sha256": "296828d6f6d566d68595a56d9f004771bc937bf4ba5c95486d69d79317e9f643",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "At least one actual model response; may be a greeting, partial or failed workflow. No full-checklist or quality-pass inference.",
+      "source": {
+        "repo": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
+        "revision": "e1df551a447157d4658b573f9a695d57658590e9",
+        "url": "https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Instruct/tree/e1df551a447157d4658b573f9a695d57658590e9",
+        "license": "mit",
+        "architecture": "kimi_linear",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "bartowski/moonshotai_Kimi-Linear-48B-A3B-Instruct-GGUF",
+        "revision": "228dbe476e5a02091624a19068f4c962caa8a1c5",
+        "url": "https://huggingface.co/bartowski/moonshotai_Kimi-Linear-48B-A3B-Instruct-GGUF/tree/228dbe476e5a02091624a19068f4c962caa8a1c5",
+        "files": [
+          {
+            "filename": "moonshotai_Kimi-Linear-48B-A3B-Instruct-Q4_K_M.gguf",
+            "bytes": 30061058720,
+            "expected_sha256": "a1a7d865370652221f937163f7e94c99e1f114861335ba4f8666606843f1620f"
+          }
+        ],
+        "total_bytes": 30061058720,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-11-09-kimi-linear-48b/2026-11-09-kimi-linear-48b-v0.11.0.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "Qwen/Qwen3-Coder-Next",
+      "display_name": "Qwen3-Coder Next 80B A3B Q4_K_M",
+      "stage": "response_observed",
+      "artifact_sha256": "9e6032d2f3b50a60f17ce8bf5a1d85c71af9b53b89c7978020ae7c660f29b090",
+      "evidence_reference": "reports/2026-10-16-coder-next.json",
+      "evidence_sha256": "5ceffc4a819fa0228300f57e5c4f58cb840dc44a51a568d5b4bc71b053078cc3",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "At least one actual model response; may be a greeting, partial or failed workflow. No full-checklist or quality-pass inference.",
+      "source": {
+        "repo": "Qwen/Qwen3-Coder-Next",
+        "revision": "a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb",
+        "url": "https://huggingface.co/Qwen/Qwen3-Coder-Next/tree/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb",
+        "license": "apache-2.0",
+        "architecture": "qwen3_next",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "unsloth/Qwen3-Coder-Next-GGUF",
+        "revision": "ce09c67b53bc8739eef83fe67b2f5d293c270632",
+        "url": "https://huggingface.co/unsloth/Qwen3-Coder-Next-GGUF/tree/ce09c67b53bc8739eef83fe67b2f5d293c270632",
+        "files": [
+          {
+            "filename": "Qwen3-Coder-Next-Q4_K_M.gguf",
+            "bytes": 48528320544,
+            "expected_sha256": "9e6032d2f3b50a60f17ce8bf5a1d85c71af9b53b89c7978020ae7c660f29b090"
+          }
+        ],
+        "total_bytes": 48528320544,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-11-09-qwen3-coder-next80/2026-11-09-qwen3-coder-next80-v0.11.0.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "LiquidAI/LFM2.5-24B-A2B",
+      "display_name": "LiquidAI LFM2.5-24B-A2B QAD Q4_0",
+      "stage": "response_observed",
+      "artifact_sha256": "d1c03f73ecaf61017d70419eec9e5dc0b05d50ae26c23d522829b934fbabf8a5",
+      "evidence_reference": "reports/2026-12-02-legacy-scorecard.json",
+      "evidence_sha256": "bd242ad0a8bcbabde34ff898de173d8ccfbb580c4a8511c32d1e0516e4cde7c4",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "At least one actual model response; may be a greeting, partial or failed workflow. No full-checklist or quality-pass inference.",
+      "source": {
+        "repo": "LiquidAI/LFM2.5-24B-A2B",
+        "revision": "3dc4cd09c9a2a99e1e819693e79d3aba5e9bb4f2",
+        "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/tree/3dc4cd09c9a2a99e1e819693e79d3aba5e9bb4f2",
+        "license": "other",
+        "architecture": "lfm2_moe",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "LiquidAI/LFM2.5-24B-A2B-GGUF",
+        "revision": "0912d33141f77e10705345a6732bfd83f0252fdc",
+        "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B-GGUF/tree/0912d33141f77e10705345a6732bfd83f0252fdc",
+        "files": [
+          {
+            "filename": "LFM2.5-24B-A2B-QAD-Q4_0.gguf",
+            "bytes": 13578190880,
+            "expected_sha256": "d1c03f73ecaf61017d70419eec9e5dc0b05d50ae26c23d522829b934fbabf8a5"
+          }
+        ],
+        "total_bytes": 13578190880,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-10-20-lfm25/2026-10-20-lfm25-24b-a2b-qad-q4-v0.10.0.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "Qwen/Qwen3.8-27B",
+      "display_name": "Qwen3.8-27B dense UD-Q6_K (plain)",
+      "stage": "response_observed",
+      "artifact_sha256": "c9c206812fbe4ac7b76a729e25928b63f2ae89d37f69da7a71c20aec763cd436",
+      "evidence_reference": "reports/2026-10-17-historical-inventory.json",
+      "evidence_sha256": "de959d39a4124147d7e23adbfbbcf9a7529492dd400e0d6e18b2f64efd51372e",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "At least one actual model response; may be a greeting, partial or failed workflow. No full-checklist or quality-pass inference.",
+      "source": {
+        "repo": "Qwen/Qwen3.8-27B",
+        "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+        "url": "https://huggingface.co/Qwen/Qwen3.8-27B/tree/37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+        "license": "apache-2.0",
+        "architecture": "qwen3_5",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "unsloth/Qwen3.8-27B-GGUF",
+        "revision": "4ca720788d1e01f1bff70c033e0d0028fd02e502",
+        "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/tree/4ca720788d1e01f1bff70c033e0d0028fd02e502",
+        "files": [
+          {
+            "filename": "Qwen3.8-27B-UD-Q6_K.gguf",
+            "bytes": 21983677344,
+            "expected_sha256": "c9c206812fbe4ac7b76a729e25928b63f2ae89d37f69da7a71c20aec763cd436"
+          }
+        ],
+        "total_bytes": 21983677344,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-10-26-qwen38-dense/2026-10-26-qwen38-dense-v0.10.0.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "GrootTeam/Groot-19B-A3B-261023",
+      "display_name": "Groot-19B-A3B-261023 Q4_K_M (bartowski)",
+      "stage": "response_observed",
+      "artifact_sha256": "c941e12a231b40b8fb9f6ad7f6601878d72db39c2c62aefb185fbe5c7d0c2e29",
+      "evidence_reference": "reports/2026-12-02-legacy-scorecard.json",
+      "evidence_sha256": "bd242ad0a8bcbabde34ff898de173d8ccfbb580c4a8511c32d1e0516e4cde7c4",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "At least one actual model response; may be a greeting, partial or failed workflow. No full-checklist or quality-pass inference.",
+      "source": {
+        "repo": "GrootTeam/Groot-19B-A3B-261023",
+        "revision": "d089dadfe280289b2f3cd2ae9ef9796c2495529a",
+        "url": "https://huggingface.co/GrootTeam/Groot-19B-A3B-261023/tree/d089dadfe280289b2f3cd2ae9ef9796c2495529a",
+        "license": "apache-2.0",
+        "architecture": "qwen3_5_moe",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "bartowski/GrootTeam_Groot-19B-A3B-261023-GGUF",
+        "revision": "0025df0d03fb385344394f4e5afd73ce47da0680",
+        "url": "https://huggingface.co/bartowski/GrootTeam_Groot-19B-A3B-261023-GGUF/tree/0025df0d03fb385344394f4e5afd73ce47da0680",
+        "files": [
+          {
+            "filename": "GrootTeam_Groot-19B-A3B-261023-Q4_K_M.gguf",
+            "bytes": 12484339584,
+            "expected_sha256": "c941e12a231b40b8fb9f6ad7f6601878d72db39c2c62aefb185fbe5c7d0c2e29"
+          }
+        ],
+        "total_bytes": 12484339584,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-11-03-groot/2026-11-03-groot-19b-a3b-apps-open-v1.0.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "google/gemma-4-12B-it",
+      "display_name": "Gemma4 12B IT official QAT Q4_0",
+      "stage": "response_observed",
+      "artifact_sha256": "93567e57a8fe10b23569b9d9ec38cd005deedf71e29477c421a4b83f418a538b",
+      "evidence_reference": "reports/2026-11-10-gemma12-complete-off72.json",
+      "evidence_sha256": "f633b3abcf8d52028a7e9d19d87b6180ce56844a15931aa6295af84530babeac",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "At least one actual model response; may be a greeting, partial or failed workflow. No full-checklist or quality-pass inference.",
+      "source": {
+        "repo": "google/gemma-4-12B-it",
+        "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+        "url": "https://huggingface.co/google/gemma-4-12B-it/tree/43c9d014b231474fa7212dbb48a762566c2b255d",
+        "license": "apache-2.0",
+        "architecture": "gemma4_unified",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "google/gemma-4-12B-it-qat-q4_0-gguf",
+        "revision": "29d097773436b69ff9feafd636ab4cf873786537",
+        "url": "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf/tree/29d097773436b69ff9feafd636ab4cf873786537",
+        "files": [
+          {
+            "filename": "gemma-4-12b-it-qat-q4_0.gguf",
+            "bytes": 6975879296,
+            "expected_sha256": "93567e57a8fe10b23569b9d9ec38cd005deedf71e29477c421a4b83f418a538b"
+          }
+        ],
+        "total_bytes": 6975879296,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-11-10-gemma12/2026-11-10-gemma12-v0.12.0.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "Qwen/Qwen3.8-Flash-Next",
+      "display_name": "Qwen3.8-Flash-Next GSQ-RCO Q2_0 split GGUF",
+      "stage": "response_observed",
+      "artifact_sha256": "69820c02ec7d0b45ef2ebb19d6620299db749fe2aded7f39f93c6b88b199b720",
+      "evidence_reference": "reports/2026-11-09-flash-q2-static-qualification.json",
+      "evidence_sha256": "fc70d07bffeb45d65cb243a01a2abea58829ea1980a0915b28f4f7045c8c7d66",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "At least one actual model response; may be a greeting, partial or failed workflow. No full-checklist or quality-pass inference.",
+      "source": {
+        "repo": "Qwen/Qwen3.8-Flash-Next",
+        "revision": "812d96e10a0dd82b69d749e68693698cf6c36daa",
+        "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/tree/812d96e10a0dd82b69d749e68693698cf6c36daa",
+        "license": "other",
+        "architecture": "qwen4_exp",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
+        "revision": "ed59f92082b1e93c0e96d60a8b11aab089b52f09",
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF/tree/ed59f92082b1e93c0e96d60a8b11aab089b52f09",
+        "files": [
+          {
+            "filename": "Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00001-of-00002.gguf",
+            "bytes": 37623740192,
+            "expected_sha256": "69820c02ec7d0b45ef2ebb19d6620299db749fe2aded7f39f93c6b88b199b720"
+          },
+          {
+            "filename": "Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00002-of-00002.gguf",
+            "bytes": 28800138432,
+            "expected_sha256": "316b46f3a2dbd68c900f43136ab9449f9dcc3725dfd8c794847c204bc161e113"
+          }
+        ],
+        "total_bytes": 66423878624,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-10-26-flash-next/2026-10-26-flash-next-v0.10.0.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "zenteiq-ai/Dhir-2B",
+      "display_name": "Dhir-2B Q4_K_M",
+      "stage": "response_observed",
+      "artifact_sha256": "c3c36fe99e06fc768eac5a441359785188d6be621f5beb7b5b12a0b55a57dfeb",
+      "evidence_reference": "reports/2026-12-03-dhir-cpu-gpu-greetings.json",
+      "evidence_sha256": "a3180f58ee4d0d85c31034cbd7f5754248d75ae491fd1bd13ffabe1b03963c0d",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "At least one actual model response; may be a greeting, partial or failed workflow. No full-checklist or quality-pass inference.",
+      "source": {
+        "repo": "zenteiq-ai/Dhir-2B",
+        "revision": "7cbe444cd1e45e25197cfa0f683b2cb575858169",
+        "url": "https://huggingface.co/zenteiq-ai/Dhir-2B/tree/7cbe444cd1e45e25197cfa0f683b2cb575858169",
+        "license": "apache-2.0",
+        "architecture": "dhir",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "zenteiq-ai/Dhir-2B-GGUF",
+        "revision": "47ec37e770738564032c7216d0223a2d349ef792",
+        "url": "https://huggingface.co/zenteiq-ai/Dhir-2B-GGUF/tree/47ec37e770738564032c7216d0223a2d349ef792",
+        "files": [
+          {
+            "filename": "Dhir-2B-Q4_K_M.gguf",
+            "bytes": 1286077216,
+            "expected_sha256": "c3c36fe99e06fc768eac5a441359785188d6be621f5beb7b5b12a0b55a57dfeb"
+          }
+        ],
+        "total_bytes": 1286077216,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "zenteiq-ai/Dhir-5B-A1.7B",
+      "display_name": "Dhir-5B-A1.7B Q4_K_M",
+      "stage": "response_observed",
+      "artifact_sha256": "6e137eb3d1713419c73c9a4cad1ea6e851f6f9aa9c361c4715492c62cda5e1c9",
+      "evidence_reference": "reports/2026-12-03-dhir5-q4-indic.json",
+      "evidence_sha256": "2128a0e7cf7875c8f095c5ddb59af0589b04ee6a12052470eb27b2f16d51b1c8",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "At least one actual model response; may be a greeting, partial or failed workflow. No full-checklist or quality-pass inference.",
+      "source": {
+        "repo": "zenteiq-ai/Dhir-5B-A1.7B",
+        "revision": "b2e70cd2c335dd9758983992fcc734574dba866e",
+        "url": "https://huggingface.co/zenteiq-ai/Dhir-5B-A1.7B/tree/b2e70cd2c335dd9758983992fcc734574dba866e",
+        "license": "apache-2.0",
+        "architecture": "dhir_moe",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "zenteiq-ai/Dhir-5B-A1.7B-GGUF",
+        "revision": "b5381fa9c861244b0295dbbfe6b444a430626ede",
+        "url": "https://huggingface.co/zenteiq-ai/Dhir-5B-A1.7B-GGUF/tree/b5381fa9c861244b0295dbbfe6b444a430626ede",
+        "files": [
+          {
+            "filename": "Dhir-5B-A1.7B-Q4_K_M.gguf",
+            "bytes": 3361673024,
+            "expected_sha256": "6e137eb3d1713419c73c9a4cad1ea6e851f6f9aa9c361c4715492c62cda5e1c9"
+          }
+        ],
+        "total_bytes": 3361673024,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-12-03-dhir5/2026-12-03-dhir5-v0.13.0.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "Qwen/Qwen3.5-9B",
+      "display_name": "Qwen3.5-9B Q4_K_M (unsloth) - apps-open first qualification arm",
+      "stage": "response_observed",
+      "artifact_sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+      "evidence_reference": "reports/2026-12-03-qwen35-9b-q4-greetings.json",
+      "evidence_sha256": "3ff2f1994f446667486d4f51031d5423f2e9eeb41ecf00e197a34f1fc39b073e",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "At least one actual model response; may be a greeting, partial or failed workflow. No full-checklist or quality-pass inference.",
+      "source": {
+        "repo": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "license": "apache-2.0",
+        "architecture": "qwen3_5",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "unsloth/Qwen3.5-9B-GGUF",
+        "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+        "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/tree/3885219b6810b007914f3a7950a8d1b469d598a5",
+        "files": [
+          {
+            "filename": "Qwen3.5-9B-Q4_K_M.gguf",
+            "bytes": 5680522464,
+            "expected_sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+          }
+        ],
+        "total_bytes": 5680522464,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    }
+  ],
+  "public_report_pins_reviewed_utc": "2026-12-03T03:15:05.578242+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "cohort": "post-review-diagnostic-not-frozen",
+  "source_sha256": "0fb0c2e158ecfae372d0ab2a1778e35973e4c6ae0e9fed0df9fe1de1a4f9731d",
+  "checker_sha256": "88284798cd67f31c20ebbf9ef16af8bcdd8e2ec9f12bcb1aeb8fd7f43b9e02fd",
+  "runner_sha256": "b6604beea7e051f799887db47bc71401a7c5a010670aecdcf7f05befe1c5d9cd",
+  "review_sha256": "b66ad32811f5d2ff9f1666b91dec5d3cd617ad356f1ea4b3ed40e67d4f38f084",
+  "original_frozen_score_unchanged": true,
+  "probe": {
+    "status": "exited",
+    "returncode": 0,
+    "stdout": "{\"namespace_probe\": true}\n",
+    "stderr": ""
+  },
+  "outcome": {
+    "status": "exited",
+    "returncode": 0,
+    "stdout": "{\"cohort\":\"post-review-diagnostic-not-frozen\",\"checks\":[{\"label\":\"empty control\",\"expected\":[],\"observed\":{\"status\":\"resolved\",\"value\":[]},\"passed\":true},{\"label\":\"one synchronous value\",\"expected\":[6],\"observed\":{\"status\":\"rejected\",\"errorName\":\"TypeError\",\"message\":\"worker(...).then is not a function\"},\"passed\":false},{\"label\":\"one already-resolved promise\",\"expected\":[6],\"observed\":{\"status\":\"still-pending-after-250ms\"},\"passed\":false}],\"note\":\"The 250ms timer observes an unresolved returned promise for an immediately resolved worker; this is not an inference deadline.\"}\n",
+    "stderr": ""
+  }
+}

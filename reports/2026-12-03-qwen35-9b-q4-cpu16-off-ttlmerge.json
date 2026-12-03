@@ -1,0 +1,402 @@
+{
+  "schema": "qwen9-ttlmerge-reviewed-v1",
+  "reviewed_utc": "2026-12-03T04:02:56.201190+00:00",
+  "run_id": "qwen9-q4-cpu16-off-ttlmerge-a",
+  "fixture_id": "frozen-coding-v1-ttlmerge",
+  "cohort": "qwen9-cpu16-matched-ttlmerge-v1",
+  "raw_parent_cohort": "diagnostic-frozen-coding-questions",
+  "raw_child_cohort": "frozen-1200s",
+  "identity": {
+    "model": {
+      "repo": "unsloth/Qwen3.5-9B-GGUF",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "filename": "Qwen3.5-9B-Q4_K_M.gguf",
+      "bytes": 5680522464,
+      "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+    },
+    "profile": "qwen35-9b-q4-cpu0-cpukv16k-no-repack",
+    "profile_sha256": "48dea2d0652fee875c410190cb33b0be3e23101d91a66833b65d56de102d8651",
+    "configured_context_tokens": 16384,
+    "native_context_tokens": 262144,
+    "template_kwargs": {
+      "enable_thinking": false
+    },
+    "reasoning_effort": null,
+    "runtime_source_commit": "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
+    "runtime_manifest_sha256": "ae877df158060a1ff29f0696c152201667b14d5a3add3ecf05e89f7a8189e0e3",
+    "runtime_binary_sha256": {
+      "cublas64_12.dll": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c",
+      "cublasLt64_12.dll": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+      "cudart64_12.dll": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc",
+      "ggml-base.dll": "83118add5514f7783bd58d49e05e9a6ac6387c44035445fd56c887b08b67e586",
+      "ggml-cpu-alderlake.dll": "c35ef7550b3d1c8f0ea0fcfeb1fd03ebe982f91fb979fa55ebdb2fc0ee8d66d7",
+      "ggml-cpu-cannonlake.dll": "1b46b95e52fe8ac006e80e9ff77e077b04418ce5b4f002f945c5e922fc6345f6",
+      "ggml-cpu-cascadelake.dll": "030898f59aaf773ec79ad77e60f26f254a763692e2c549ce17dd0a0accb0d0d2",
+      "ggml-cpu-cooperlake.dll": "605772b0ebffaaa699161df4541dc62474460d30acb82550c0afc16010b60ca6",
+      "ggml-cpu-haswell.dll": "fc8bd2dc36c47d12d929fa29a6c4c721a5323dfa22d80ff9e44a32d23a3231fc",
+      "ggml-cpu-icelake.dll": "1d9fe795917be49fc1831f3892cadbe82c64dd7ee20c2855dfeee385a4dfb945",
+      "ggml-cpu-ivybridge.dll": "0e35bec153581be1dedd04fe6ec72ba25941cab52f36d2f5cff27a75e652ac9e",
+      "ggml-cpu-piledriver.dll": "af5863190ed43e19dd47e890d9e13f22eaa693f5ab12fc7fc8354027f84b23e1",
+      "ggml-cpu-sandybridge.dll": "906ff0368813580ce31c236813f2663bbc6bf8607e1537f57ceee2804db793c4",
+      "ggml-cpu-sapphirerapids.dll": "c55031a8f3923f6894c088f9a1fe50fb50e2ea70f7277aa1fb865f28fb47a792",
+      "ggml-cpu-skylakex.dll": "a905a137d3b8edd7f4f02297504b6abc722a8742392a8128e78fc3d4df0d6061",
+      "ggml-cpu-sse42.dll": "5b90725f323e8beb589ebea3c2eea19c5d44b84f88d8a3239e9182e63c17708a",
+      "ggml-cpu-x64.dll": "9bd69dea6d503a625930ee1df6057859fe5eb44be14cc87dc271c6ac3cef55db",
+      "ggml-cpu-zen4.dll": "e4f48c52ddceb132e68732a7889aaa9b5d7f82ec000a7faac92437fe88b16038",
+      "ggml-cuda.dll": "2a236ec493a338827e09bc9960a0f2659a8d26a7f6df5ee3bddcc5537dac39c0",
+      "ggml-rpc.dll": "a56dcf6b394b03ede72076bb454897b4828600008a33b45a998519da77f89e21",
+      "ggml.dll": "fc1770d5b736a9c8c5b8f4285740a2f4b2d1bbcb4c95f3a36dbacb5a450c2d60",
+      "libomp.dll": "a12116ba72d1d6820407cf30be23da04ce79d6bb8a71a5ee71759c5a1faa6f1c",
+      "llama-batched-bench-impl.dll": "45e6fc3a1aeb7097a0b10e4d5d2287e4cb4817b604dd0a5f728b7cc2d4bf392a",
+      "llama-bench-impl.dll": "e861cd44526c746538f05a2b955fbadcc13a544dcd3b6788e3bb65975e298cb3",
+      "llama-cli-impl.dll": "8b1474e8fef6f7841c26f77e6ddfcbea51b739add3808e788222a2086988522c",
+      "llama-common.dll": "47b6c70c48826864d42395af19957b6c37d141ce3bcf807b924ffa6dc49723b4",
+      "llama-completion-impl.dll": "d2d79f2f6f6fee0d07c02488160b6abbe3ae711760a80a546298d83b9d11ef4e",
+      "llama-fit-params-impl.dll": "97bec3b7e91b71823d072e6ac1fab7ed2c96b12b49140d541bd953b8b91d84a7",
+      "llama-perplexity-impl.dll": "86c1197fb8fc076fa3067d1ab8b4c00148fda80f95e16e8c5a0ed712fb636346",
+      "llama-quantize-impl.dll": "88d9761b9fe8c2563bf9d318c949a14d7d261de7dd5fb2b883c04efc866ce965",
+      "llama-server-impl.dll": "d0966b37e2042a6a5ab94cb9fa13e500c0ce404668dd5ec318ac93d937c07358",
+      "llama-server.exe": "342205d726c0d897c6f8f968f3ef10dabf430b14e674c6418287b59ac7feec3d",
+      "mtmd.dll": "43415ed750982827b264c513f118ecf4f0039cd8598577dd7aceae3e52c357bb",
+      "llama.dll": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",
+      "llama.stock.dll": "2fadbe0fee0b91e79ed01adf132b50d42b5e9ccd3fb6e3e1600770d8b2af5652"
+    },
+    "server_args": [
+      "--gpu-layers",
+      "0",
+      "--ctx-size",
+      "16384",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "64",
+      "--ubatch-size",
+      "64",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "f16",
+      "--cache-type-v",
+      "f16",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--reasoning",
+      "off",
+      "--reasoning-format",
+      "deepseek",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "header_sha256": "ed90584a53124282515834bd446095edbbcda39ad4ed994f0de9d9b30438839d",
+    "chat_template_sha256": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67",
+    "controller_code_hashes": {
+      "scripts\\run_coding_candidate.py": "1aceb26b9fbe98a8955692ef9b6270f62d2c5db6548dd5bfc6a7fbfc01ad4a04",
+      "scripts\\run_indic_candidate.py": "981edfaf6ddd986b7f464e5456fc940d8d93f397fe99b695061011b6470b3791",
+      "scripts\\run_context_ladder_candidate.py": "2fe9a749d65ad5f59888802bbcd34da59ccd31303b37e0ea9057405a0b905b02",
+      "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+      "experiments\\flint\\collect_coding.py": "b4c459a9f50b11e0ada9bd59397efdae1a8cfb2ec6d4403a5bff6eb934099247",
+      "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+      "scripts\\gguf_metadata.py": "d957833c7043a756821a1df7585663f4d2f6c9b8a9cccebcb97bb2e7efecf8cf",
+      "scripts\\qwen35_graph_contract.py": "e30695655d36929627c43afc0ecb1c1656f96620da3e1d799137aad9be54f10f"
+    },
+    "actual_props_sha256": "cfa396a56c87c6c4d68744af7c182e03415cd7484c02d770d1b2f86e84e5e311",
+    "native_probe_sha256": "a37e1e60f82db3c81a05df44b4ee9a8c1ef5db8c059ebca719ac010add56f8b0"
+  },
+  "stop": {
+    "normal_stop_verified": true,
+    "controller_status": "collected",
+    "guard_status": "requested_stop",
+    "new_monitored_hardware_event": false,
+    "stop_sha256": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+    "hardware_stability_claim": false
+  },
+  "controls": {
+    "tasks": [
+      "ttl_lru",
+      "js_merge"
+    ],
+    "output_tokens": 2048,
+    "whole_case_deadline_seconds": 1200,
+    "greeting_output_tokens": 256,
+    "greeting_deadline_seconds": 600,
+    "temperature": 0.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0,
+    "seed": 73,
+    "cache_prompt": false,
+    "enable_thinking": false
+  },
+  "completion": {
+    "requested": 2,
+    "completed": 2
+  },
+  "behavior_grading_coverage": {
+    "requested": 2,
+    "graded": 2
+  },
+  "subset_task_passes": 0,
+  "overall_twelve_task_score": null,
+  "weighted_campaign_score": null,
+  "promoted": false,
+  "load_seconds": 13.671999999991385,
+  "memory": {
+    "sample_count": 240,
+    "counters": {
+      "process_working_set_gib": {
+        "minimum": 0.031070709228515625,
+        "maximum": 5.500007629394531
+      },
+      "process_private_gib": {
+        "minimum": 0.12114715576171875,
+        "maximum": 1.3677825927734375
+      },
+      "process_peak_working_set_gib": {
+        "minimum": 0.031070709228515625,
+        "maximum": 5.500022888183594
+      },
+      "ram_free_gib": {
+        "minimum": 5.412044525146484,
+        "maximum": 11.927833557128906
+      },
+      "commit_available_gib": {
+        "minimum": 3.2230072021484375,
+        "maximum": 5.991268157958984
+      },
+      "vram_free_mib": {
+        "minimum": 4605.0,
+        "maximum": 5416.0
+      },
+      "gpu_c": {
+        "minimum": 46.88,
+        "maximum": 48.44
+      }
+    },
+    "literal_buffer_rows": [
+      {
+        "line": 157,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 5406.91
+      },
+      {
+        "line": 178,
+        "device": "CPU",
+        "kind": "output",
+        "reported_mib": 0.95
+      },
+      {
+        "line": 179,
+        "device": "CPU",
+        "kind": "KV",
+        "reported_mib": 512.0
+      },
+      {
+        "line": 190,
+        "device": "CUDA_Host",
+        "kind": "compute",
+        "reported_mib": 16.1
+      }
+    ],
+    "buffer_rows_summed": false,
+    "physical_kv_growth_bytes": null,
+    "note": "Allocated buffers, private commit, resident working set and whole-device/system counters are distinct. Samples can miss peaks; desktop deltas include other applications."
+  },
+  "tasks": [
+    {
+      "task": "ttl_lru",
+      "completion": "complete",
+      "format": {
+        "only_source_observed": false,
+        "source_selection": {
+          "kind": "fence",
+          "index": 0
+        }
+      },
+      "behavior": {
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 4,
+        "checks_run": 34,
+        "all_frozen_checks_reached": true,
+        "expected_frozen_checks": 34
+      },
+      "request_sha256": "45b4da4e56aa08b5af4466a3c832f4f68d5b1c6b53025281ecabe1703f496cdd",
+      "finish_reason": "stop",
+      "timing": {
+        "wall_seconds": 652.4059999999881,
+        "first_event_seconds": 10.312000000005355,
+        "first_content_seconds": 10.312000000005355
+      },
+      "usage": {
+        "completion_tokens": 1356,
+        "prompt_tokens": 164,
+        "total_tokens": 1520
+      },
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 164,
+        "prompt_ms": 10261.675,
+        "prompt_per_token_ms": 62.571189024390236,
+        "prompt_per_second": 15.981796344164087,
+        "predicted_n": 1356,
+        "predicted_ms": 642099.551,
+        "predicted_per_token_ms": 473.8742073800738,
+        "predicted_per_second": 2.110264674519294
+      },
+      "collector_timing": {
+        "wall_seconds": 652.4059999999881,
+        "first_event_seconds": 10.312000000005355,
+        "first_content_seconds": 10.312000000005355,
+        "decode_tok_s": 2.110264674519294
+      },
+      "collection_error": null,
+      "response_sha256": "c464ceaed70dd194f2fbb1f2db63c29b8b1ee7d71abf6648050a31f480a45e09",
+      "delivered_final_text_present": true,
+      "reasoning_present": false,
+      "source_sha256": "89b351dbac866992960393311e348e29208b170cf9445a0876740ac8e26bbe44",
+      "namespace_probe_passed": true,
+      "isolation_outcome_sha256": "59599a8c8bfaeea3e25d2fc6ba3625ed1f58e17b98ae0cf13507c5da6712a220"
+    },
+    {
+      "task": "js_merge",
+      "completion": "complete",
+      "format": {
+        "only_source_observed": true,
+        "source_selection": {
+          "kind": "whole-answer"
+        }
+      },
+      "behavior": {
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 4,
+        "checks_run": 8,
+        "all_frozen_checks_reached": true,
+        "expected_frozen_checks": 8
+      },
+      "request_sha256": "1516c71308ba22e47cce602a7cebda79b70060f8beaf46aba8e28efbcab08ed9",
+      "finish_reason": "stop",
+      "timing": {
+        "wall_seconds": 152.51500000001397,
+        "first_event_seconds": 5.5310000000172295,
+        "first_content_seconds": 5.5310000000172295
+      },
+      "usage": {
+        "completion_tokens": 397,
+        "prompt_tokens": 130,
+        "total_tokens": 527
+      },
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 130,
+        "prompt_ms": 5468.5,
+        "prompt_per_token_ms": 42.065384615384616,
+        "prompt_per_second": 23.772515314985828,
+        "predicted_n": 397,
+        "predicted_ms": 146980.993,
+        "predicted_per_token_ms": 371.1641237373737,
+        "predicted_per_second": 2.6942259125981005
+      },
+      "collector_timing": {
+        "wall_seconds": 152.51500000001397,
+        "first_event_seconds": 5.5310000000172295,
+        "first_content_seconds": 5.5310000000172295,
+        "decode_tok_s": 2.6942259125981005
+      },
+      "collection_error": null,
+      "response_sha256": "12973abaae5111ccb7f5b79ebd5ce986d8def7e5196f9f6e9f00da97b55c76ad",
+      "delivered_final_text_present": true,
+      "reasoning_present": false,
+      "source_sha256": "48e3170cc2d79d9ad2c6a9cd3c4a9a29033a0bf361e5b05b6885913700bcfd79",
+      "namespace_probe_passed": true,
+      "isolation_outcome_sha256": "beaa6a26621a909b0d48b8e5229ceb27a98eb872a7445a3a697acf55afcb63a1"
+    }
+  ],
+  "provenance": {
+    "review_sha256": "1794a090e532c59c5921eba7812165d86644046334125e48db9adfb3ab8c6943",
+    "files_sha256": {
+      "owned-coding.json": "188a525d471784b1e11dfe81d681eacfa399b074cfb6e62331232958a459a4ad",
+      "coding/collect.json": "9e70a1d9357520524eb3aabe02a7f2068a0722ab9428aa90f1224fea45530081",
+      "frozen-suite.py": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+      "props.json": "cfa396a56c87c6c4d68744af7c182e03415cd7484c02d770d1b2f86e84e5e311",
+      "default-template-probe.json": "a37e1e60f82db3c81a05df44b4ee9a8c1ef5db8c059ebca719ac010add56f8b0",
+      "reviewed-ttlmerge-selection.json": "27fa348c7026b449e1d74339948435ff6885e4a59d789760aa89dc5be545f753",
+      "grading-ttlmerge-a/reviewed-grades.json": "b55289ae4c605c0b267502bec866f2dd943f3b5e8712c9f84a6fa28e83998962",
+      "reviewed-runtime-manifest.json": "ae877df158060a1ff29f0696c152201667b14d5a3add3ecf05e89f7a8189e0e3",
+      "coding/requests/ttl_lru.json": "45b4da4e56aa08b5af4466a3c832f4f68d5b1c6b53025281ecabe1703f496cdd",
+      "coding/responses/ttl_lru.json": "c464ceaed70dd194f2fbb1f2db63c29b8b1ee7d71abf6648050a31f480a45e09",
+      "coding/requests/js_merge.json": "1516c71308ba22e47cce602a7cebda79b70060f8beaf46aba8e28efbcab08ed9",
+      "coding/responses/js_merge.json": "12973abaae5111ccb7f5b79ebd5ce986d8def7e5196f9f6e9f00da97b55c76ad",
+      "grading-ttlmerge-a/ttl_lru/outcome.json": "59599a8c8bfaeea3e25d2fc6ba3625ed1f58e17b98ae0cf13507c5da6712a220",
+      "grading-ttlmerge-a/ttl_lru/probe.json": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "grading-ttlmerge-a/js_merge/outcome.json": "beaa6a26621a909b0d48b8e5229ceb27a98eb872a7445a3a697acf55afcb63a1",
+      "grading-ttlmerge-a/js_merge/probe.json": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "server/runs/server-20261203-091614/stop.json": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+      "server/runs/server-20261203-091614/server.log": "b09cceef3b9c5d6c9cc1800191946dfb9a6a61cfb4228ceee75e45145b258ca5",
+      "server/runs/server-20261203-091614/memory.jsonl": "ff2fb7616863837e0310115248a58d36c66113721dd6365561eff12fb1664830",
+      "server/runs/server-20261203-091614/launch.json": "ecb9b16128cd036ca2f55706886c8610d79b722b6e4ad5eede78d3a41290b344",
+      "server/runs/server-20261203-091614/process.json": "711e9378e7b0cbaf9e4dbc56064f560de714cc1e216b53a8676d4183d5df777a",
+      "hi-cold-request.json": "9d35e1df3b2e214c9db5cb361e859c63dfabcee974a0b05a46fb212616cc7f73",
+      "hi-cold-response.json": "26a9ab8165fdf60fda3baf5b6970f5bf60d224737d177a8353277f9d4d37f4ed",
+      "hi-cold-classification.json": "6d6353b3b5edef9b7a3a81473cd6347ddadc53a56659742bb874d00031da6264",
+      "greeting-input.json": "43e57f39a6b323ef6601545560fe335231ce930858dd56d24c1c5aaf6faafd29"
+    },
+    "adapter_sha256": "33d5f5a2b0a5d7624ee5cf39521576ee39c93856f03ba23e37232f886d9ae1b3",
+    "frozen_generic_helper_sha256": "396458ceae2354357464342547d266d4ca5afff50517a4d6b6f05098ea29bfc1",
+    "exporter_sha256": "d9dcbcdf960bf29570e6d240035791e6fb5e41e975f203f5e030fdc54f4a56b8",
+    "node_sha256": "67ca5783febb8bf85736c79fcdd92c8d6d465a0eb2a082672bcdfa76a506751c",
+    "grader_pins": {
+      "suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+      "python": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+      "javascript": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+      "isolation": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9"
+    }
+  },
+  "limitations": [
+    "Two selected frozen development questions, not the four/12-task suite.",
+    "Only reviewed complete final source is graded; reasoning stays private.",
+    "Missing, partial, screened and infrastructure outcomes remain unscored.",
+    "No general coding, full16K retention, editor pass or promotion follows."
+  ]
+}

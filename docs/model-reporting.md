@@ -66,3 +66,34 @@ hardware, workload, precision and settings. Keep publisher claims separate from
 local observations. Neither a warm cached turn nor a vendor's five-hour agent
 evaluation establishes this lab's cold 20-minute workflow performance. A passing
 finite test suite does not guarantee bug-free code or unlimited retained memory.
+
+## 3 December owner checklist: complete the record, then rotate
+
+The owner requires continuous execution, real VS Code coding checks, and a
+report/checklist review before retiring weights and moving to the next model.
+Use the table below inside each model's single report. Record one row per
+quant/runtime/context/placement/thinking condition in the coverage ledger.
+For every cell use `done`, `failed`, `incomplete`, `capacity-rejected`,
+`unsupported`, or `not-tried` with a concrete reason and evidence link.
+Documentation readiness and experimental coverage have separate statuses.
+Writing a reason for an unrun test does not make it tested.
+
+| Checklist item | Required record before retirement |
+|---|---|
+| Identity and provenance | Publisher/immutable revision/license, full weight bytes/SHA, runtime/source/binary closure, template/tokenizer and actual serving controls |
+| Short-request qualification | Cold/repeat greeting, final-visible timing, load, actual context/slot, owned normal stop and event/resource disposition |
+| Instructions and actual files | AGENTS + .github/.claude routers, successful returned sources, precedence, absent facts, citations, honest inventory and changed-file recovery |
+| Executable coding | Frozen questions, original completion/format, reviewed unchanged source and isolated behavior; record full12 coverage separately from smaller screens |
+| Context and memory | Configured versus actual input, cold/reuse/edit/omitted history, beginning/middle/end retrieval, KV/state allocation versus occupancy/RSS/private commit, RAM/VRAM minima |
+| Precision and useful tuning | Each planned quant/KV/placement/thinking arm, one-factor pairing where possible, measured benefit/regression, failed and unrun controls retained |
+| Advertised strengths | Matched Hindi/Hinglish/literal identifiers; model-specific USP and supported vision/audio separately; unsupported image generation explicitly identified |
+| Live VS Code | Dedicated owned workspace/window, actual selected model/endpoint/budgets, greeting, file reads, code edit and freshness; API health alone does not pass this item |
+| Decision and reproducibility | Pros/cons, observed bugs, best-fit tasks, limits, reproducible commands, per-model report/index/comparison/articles/matrix links and exact retirement receipt |
+
+The current owner target is at least50distinct inference-tested trained model
+identities before further approval questions. Track quants/settings and source-only
+availability records separately. Never promote a capacity rejection, download,
+configured context or prepared profile into a successful model test.
+Preserve the current one-engine and generated-code review/isolation requirements.
+Checkpoints may be committed and published during continuous work; publishing
+one does not require ending the active task or asking the owner to continue.

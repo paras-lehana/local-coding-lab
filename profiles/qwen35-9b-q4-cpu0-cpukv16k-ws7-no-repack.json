@@ -1,0 +1,40 @@
+{
+  "model": "qwen35-9b-q4",
+  "alias": "qwen35-9b-lab",
+  "locally_tested": false,
+  "validation_status": "planned-ws7-control-and-matched-precision-not-run",
+  "evidence": "Source-only separate WS7 control derived from exact CPU0/16K/off profile SHA48dea2d0652fee875c410190cb33b0be3e23101d91a66833b65d56de102d8651. All inference arguments, model, template, runtime, reserve and stop floors remain unchanged; resident-set maximum rises5.5 to7GiB and load admission rises9.5/3.5 to10.5GiB RAM/4.5GiB available commit. The original5.5GiB arm remains immutable. Measured Q4 CPU16 private peak1.367664GiB and stored tensor spans5.280184GiB motivate examining the cap; their sum is not measured simultaneous physical occupancy. HardWS MAX_ENABLE is enforced, but page-fault counts do not identify SSD reads or establish paging causality. Raised gates are provisional short-qualification margins, not unattended live-IDE qualification. This profile is also the matched Q4/off baseline for a later Q5/off WS7 precision pair. Retain event baseline2026-12-02T15:45:00+00:00 and require fresh source-reviewed authorization and idle inventory before each arm.",
+  "load_min_ram_free_gib": 10.5,
+  "load_min_commit_available_gib": 4.5,
+  "load_min_vram_free_mib": 1024,
+  "stop_min_ram_free_gib": 2.5,
+  "stop_min_commit_available_gib": 1,
+  "stop_min_vram_free_mib": 400,
+  "stop_gpu_c": 84,
+  "working_set_limit_gib": 7,
+  "working_set_reserve_gib": 3.5,
+  "runtime_variant": {
+    "id": "b11838-noprefetch-v1",
+    "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+  },
+  "template_kwargs": {"enable_thinking": false},
+  "template_probe": {
+    "contains": ["<|im_start|>assistant\n<think>\n\n</think>"],
+    "excludes": []
+  },
+  "args": [
+    "--gpu-layers", "0", "--ctx-size", "16384",
+    "--threads", "4", "--threads-batch", "4",
+    "--cpu-mask", "0x5554", "--cpu-strict", "1",
+    "--cpu-mask-batch", "0x5554", "--cpu-strict-batch", "1",
+    "--batch-size", "64", "--ubatch-size", "64", "--flash-attn", "on",
+    "--cache-type-k", "f16", "--cache-type-v", "f16",
+    "--no-kv-offload", "--no-op-offload", "--no-host",
+    "--load-mode", "mmap", "--no-repack", "--no-warmup", "--jinja",
+    "--reasoning", "off", "--reasoning-format", "deepseek",
+    "--predict", "1024", "--temp", "0", "--top-p", "1", "--top-k", "0",
+    "--min-p", "0", "--repeat-penalty", "1", "--cache-ram", "0",
+    "--ctx-checkpoints", "0", "--fit", "off", "--timeout", "1200",
+    "--metrics", "--no-context-shift", "--offline", "--no-ui", "--verbosity", "4"
+  ]
+}
