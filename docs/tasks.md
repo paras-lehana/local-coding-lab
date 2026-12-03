@@ -38,6 +38,14 @@ The `cr-at-eol`-aware check passes; its exact staged blob SHA remains
 The local attributes already disable normalization for that exact frozen file.
 No checker bytes or historical grades were changed to clean up whitespace.
 
+07:27IST: implementation/report checkpoint cbbfd01 committed and pushed to
+origin/experiment/flint-precision-20261024. Working tree was clean afterward.
+The bounded coding-b waiter is actually running (owned session29704), currently
+waiting at10.462GiB freeRAM/3.954GiB availablecommit/5799MiB freeVRAM; zero
+attempts launched. It began01:57:28UTC and expires after two hours if not admitted.
+No further tests/builds/downloads/graders may overlap a launched collection.
+Inspect its ignored state and the fresh coding-b receipt before further work.
+
 ## 2026-12-02 — expanded campaign execution
 
 Active: research and plan before downloads; evolving configuration/metric ledger;

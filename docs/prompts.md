@@ -2953,7 +2953,7 @@ Continued Qwen3.5-9B Q4: greetings take about4seconds; the file workflow reads6/
 
 **B. Technical summary**
 
-Published the [Qwen report](https://github.com/paras-lehana/local-coding-lab/blob/experiment/flint-precision-20261024/docs/tasks/2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md), updated the all-model comparison/articles, and preserved271configuration rows/159attempts. Exact changed files and purposes are in the file inventory. Version0.13.1; repository `paras-lehana/local-coding-lab`, branch `experiment/flint-precision-20261024`.
+Published the [Qwen report](https://github.com/paras-lehana/local-coding-lab/blob/experiment/flint-precision-20261024/docs/tasks/2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md), updated the all-model comparison/articles, and preserved271configuration rows/159attempts. Exact changed files and purposes are in the file inventory. Version0.13.1; repository `paras-lehana/local-coding-lab`, branch `experiment/flint-precision-20261024`; implementation/report commit `cbbfd01` is pushed.
 
 Validation:282public tests pass,6file-export checks and3waiter checks pass; ledger valid,1,047relative file links resolve,3PowerShell files parse, public audit680files/0findings. The historical-CSV test was corrected to verify preserved bytes plus complete current pages. Profile authorization hashes are now enforced when supplied. No editor test or production promotion.
 
@@ -2977,7 +2977,7 @@ Hindi strict checks score4/6, with one ambiguous punctuation miss in the frozen 
 | Remaining model/engine trials |Pending|Exact availability, runtime, disk and current-memory gates remain in the checklist|
 | Final ranking/editor use |Pending|Need complete behavior/context coverage and integration checks|
 
-The next coding run has a two-hour admission waiter: collect once if admitted, stop for new events/another engine, then retain outputs for source review. Your apps stay open.
+The next coding run has a two-hour admission waiter, confirmed running at07:27IST: collect once if admitted, stop for new events/another engine, then retain outputs for source review. Your apps stay open. Its initial snapshot is10.46GiB free RAM/3.95GiB available commit, so it is waiting for the5GiB commit gate.
 
 **F. Recommendation**
 
