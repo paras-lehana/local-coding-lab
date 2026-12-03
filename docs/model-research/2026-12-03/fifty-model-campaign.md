@@ -1,5 +1,12 @@
 # Fifty-model autonomous campaign
 
+**Later3December continuation:** Qwen3.5-4B Q6 now returns actual responses;
+[measured report](../../tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md).
+The observed count advances to18, leaving32untried roster targets;0expanded
+checklists complete. The identity/roster catalogs are updated only during a
+stopped-engine reporting window. Older17/33counts below describe the initial
+audit. Neither a report checkpoint nor a capacity rejection closes coverage.
+
 3 December2026 checkpoint. This extends the
 [living campaign](../../tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md).
 It is an ordered research and execution plan, not a scheduler, a50-model result

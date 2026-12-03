@@ -6,6 +6,7 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
+|2026-12-03|Qwen3.5-4B Q6 compact control|Hi3.406/3.438s; actual files6/6, facts7/9, grounded pairs6/8; Indic4/6strict,JSON6/8,isolated codefix7/9. Coding/context/GPU/editor coverage incomplete; no promotion|[Model record](2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md)|
 |2026-12-03|Qwen3.5-9B Q4 small-memory qualification|Hi3.953/4.250s; actual files6/6, facts9/9,citations7/8; Indic4/6(strict punctuation caveat),codefix9/9isolated. Common coding admission-rejected; larger-context/thinking/Q5 pending; no promotion|[Model record](2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md)|
 |2026-12-03|Dhir5B MoE Q4 CPU diagnostics|Indic2/6,code8/9; file1/6reads and1/9facts;16K/f16 inline ladder passes through8K input; q8KV saves525MiB but8Kcold deadlines after eight completed variants; common3failures/1screened; no promotion|[Model record](2026-12-03-dhir5/2026-12-03-dhir5-v0.13.0.md)|
 |2026-12-02|Expanded research, evolving matrix and model rotation|Active; historical reconciliation and retirement done; new Dhir trials underway|[Living campaign](2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md)|

@@ -71,7 +71,7 @@ does not create an equivalent amount of available RAM or system commit.
 | D03 | Review five new article inputs including HotRod | Research done; proposed trials pending | [Article review](../../../research/reviews/2026-12-02-articles.md) and articles.md distinguish claims, corrections and local evidence |
 | D04 | Code evolving metrics and model/configuration coverage ledger | Implemented and validated | JSON ledger and Markdown/CSV exports;155 offline tests passed at the published7722439 checkpoint. Subsequent evidence updates receive their own validation |
 | D05 | Grade existing Flint delivered answers; preserve incomplete router/CSV | Delivered-answer review done; coverage incomplete | Native72K TS6/6, SQL6/6, history8/8;10 passing completed coding implementations,11 completed/12 attempted; router/CSV incomplete, no full composite |
-| D06 | Reconcile all historical runs into coverage table | Done for current Qwen9 snapshot | All80 historical IDs mapped once;271 configuration rows,92 groups,105 metrics,159 sealed attempt snapshots and32 dimensions. Five full179-column pages preserve all prior155seals and historical CSV. Qwen greeting, file, Indic and coding-admission rows are separate; missing metrics are not zero |
+| D06 | Reconcile all historical runs into coverage table | Qwen9 native-results snapshot imported;4B results next | All80 historical references preserved;297configuration rows,93groups,137metrics,182sealed attempt snapshots and32dimensions/211columns.4B file/Indic/greeting exports are reviewed; incremental import follows native stop. Missing metrics stay not-tried, never zero |
 | D07 | Retire completed or explicitly deferred weight artifacts | Done for three recorded files | Receipt:47,605,385,760bytes retired; reports/runtime/pins remain; unfinished tests require re-download |
 | D08 | New small-model qualification and common benchmark | Dhir2B Q4/Q8 common four-case screen collected and graded | Both complete4/4 but pass0/4whole tasks. Q4/Q8 interval checks11/105 vs39/105; TTL4/34 each; pool9/11 vs6/11; merge3/8 vs2/8. Format/actual checks remain separate; no fullcoding/12 or composite. See [standalone comparison](../2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md) |
 | D09 | Higher quant and runtime/settings comparisons while candidate is installed | Dhir2B Q4/Q8 CPU and GPU controls reported; Dhir5B matched16K f16/q8 reported with partial q8 coverage; Qwen9B first arm underway | Dhir2B higher precision is not a uniform win; GPU Q8 is resource-stopped. Dhir5B CPU KV falls1120→595MiB with q8, but4Kcold grows76.781→189.922s and8Kcold reaches600s unfinished. Qwen9B thinking, larger-context and higher-weight-quant controls remain separate pending rows |
@@ -79,6 +79,17 @@ does not create an equivalent amount of available RAM or system commit.
 | D11 | Large-model/dense/Indian-model rotation and Nov10 pending coverage | Pending prior gates | Every candidate tested or specific reproducible rejection |
 | D12 | Finalists: seeds, held-out coding, context occupancy and lifecycle | Pending useful candidate | Three seeds, source-aware tasks, memory data, actual integration gate |
 | D13 | Per-model reports, summary, article ledger and durable handoff | Continuous | Same-session updates; no undocumented deletion or silent skipped row |
+
+3December06:52UTC execution update:18distinct inference-observed identities,
+0completed expanded checklists.4B Q6 has a standalone report, actual6/6file
+reads but7/9facts, Indic4/6strict and7/9codefix. Common coding grades
+intervals72/105,TTL5/34,merge4/8, with truncated pool unscored. Keep this
+artifact until remaining planned coverage/dispositions are recorded.9B's
+normal production Continue GUI renders READY in31.797s, then its file task
+is interrupted by Windows commit pressure; no completed source/edit/freshness
+pass. Current root-owned9B CPU16K thinking trial compares a512-per-block
+reasoning cap within4096total output on TTL+merge. Source-only1024/unrestricted,
+4B16K/GPU and full12 controls remain individually pending, not assumed tested.
 
 ## Team and ownership
 

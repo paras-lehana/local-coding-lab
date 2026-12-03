@@ -2,6 +2,22 @@
 
 ## 0.13.2 - 2026-12-03 (campaign in progress)
 
+- Independently verify physical-E Qwen3.5-4B Q6 weights and collect CPU4K
+  qualification, actual-file, Indic and common coding screens. Greetings
+  complete3.406/3.438s;6/6file reads yield7/9facts and6/8grounded pairs.
+  Common intervals72/105,TTL5/34,merge4/8 fail; output-limited pool stays null.
+  Identity catalogs now record18observed checkpoints,0complete checklists.
+- Preserve separate native-final and Windows CRLF storage identities in the
+  reviewed file export. No output text, strict format or scores are repaired.
+- Add the separately source-reviewed full12 grader and explicit false review
+  template. Actual isolated TypeScript5.9.3 controls pass26/26positive and
+  25/26strict-negative, failing TS7006only. Public334tests pass32.767s;
+  compiler controls do not count as model results.
+- Record normal packaged Continue greeting31.797s/550input and its later
+  source-task resource interruption at0.395GiB available commit, with I03/I04
+  unrun. Native guard stop, observer timeout and normal GUI close stay distinct.
+  Subsequent dated entries supersede prepared-only wording below.
+
 - Preserve exact JSON/CSV evidence bytes in Git, including255historical
   newline-only repairs. Staged audit verifies499files/zero mismatches;
   measured working artifacts, recorded hashes and scores remain unchanged.

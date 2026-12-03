@@ -1,5 +1,14 @@
 # Current model comparison
 
+**Latest4B continuation:** [Qwen3.5-4B Q6](tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md)
+actually answers CPU4K hi in3.406/3.438s. File reads6/6coexist with wrong
+timeout precedence and Hindi literal:7/9facts,7/8source-path matches,
+6/8correct grounded fact/citation pairs. Indic4/6strict,JSON6/8, isolated
+codefix7/9. Common coding: intervals72/105, TTL5/34 and merge4/8; pool is
+output-limited/unscored. Full12/editor coverage remains open. This adds one observed trained
+identity (18total), with0expanded checklists complete. The canonical ledger
+totals below are the retained pre-4B-import checkpoint.
+
 **3 December2026:** see the [evolving configuration matrix](experiment-matrix.md)
 for actual settings, evidence and explicit missing coverage. No new production
 winner is selected. Larger parameter count, higher precision and more allocated
@@ -8,11 +17,13 @@ The published ledger currently has93candidate groups,297configurations,
 182sealed attempts,137metrics and32dimensions across211table columns, including
 the native-on greeting/coding reports below. It preserves176prior seals,
 290prior configuration/cell records,80historical references and the frozen CSV.
-The earlier176-seal checkpoint remains historical. The campaign still has17distinct
+The earlier176-seal checkpoint remains historical. The campaign now has18distinct
 inference-observed trained identities and0completed expanded checklists.
 
 | Model / latest measured configuration | Useful evidence | Defects / limits / decision |
 |---|---|---|
+| Qwen3.5-4B Q6, CPU0/4K f16KV/no-repack/native-off | Greeting3.406/3.438s; actual files6/6reads,7/9facts,6/8grounded pairs; Indic4/6strict,JSON6/8, codefix7/9 | Common intervals72/105,TTL5/34,merge4/8: three observed whole-task failures. Pool length2048 remains null. CPU/GPU/context/thinking and live editor controls pending; no recommendation for autonomous repository work |
+| Qwen3.5-9B Q4, separate normal production Continue GUI/CPU16K | Rendered READY31.797s after550input tokens; Plan selects and returns AGENTS in the later source task | Resource guard stops native service at0.395GiB available commit before a final source answer. Automatic retries refused; I03/I04unrun. Different client prefix from older1088-token cohort; no full editor pass or GPU cause established |
 | Qwen3.5-9B Q4, ngl2/CPU4K f16KV/no-repack, thinking disabled | Physical-E verified; hi3.953/4.250s. Actual files6/6reads,9/9facts,7/8citations in346.110s; honest inventory/absent key. Indic4/6strict,JSON7/8; code fix9/9isolated, translation6/6AI | Wrong deletion-rule citation; null-default and JSON-delivery defects; one frozen command-copy miss has ambiguous prompt punctuation. Append-only tool prefix reuse works although standalone repeat has0cached tokens. Common coding, CPU16first1K and native-on diagnostics reported separately below; coding-a and GPU16 N01 rejections retained. Q5/broader completed coding/larger actual inputs and full editor workflow pending; no promotion |
 | Qwen3.5-9B Q4, sameGPU2/CPU4K f16KV, diagnostic common-four questions |3/4answers complete; unchanged TTL passes34/34isolated checks. Load11.360s. Whole request TTL216.453s/pool308.391s/merge279.266s | Merge4/8failure; intervals2048output limit at818.360s; frozen pool exits0without grade JSON and staysnull. TTL source-only format fails. Separate pool diagnostic confirms sync/async defects.2/4behavior-graded; no subset/full12/composite total |
 | Qwen3.5-9B Q4, separateCPU0/16K f16KV, first1K inline context | All4variants complete; three source cases strictJSON/schema,7/7facts,6/6source mappings; correct middle edit and UNKNOWN. Cold/repeat/edit109.704/107.796/112.766s | Actual1029input tokens,57on omission; no file-read credit or16K retention proof. Repeat/edit0cached tokens. CPUKV512MiB+state50.25MiB are reservations, physical occupied growthnull. Sampled private peak1.368GiB/RSS5.5GiB; larger inputs/thinking-context/quant/fullIDEpending |

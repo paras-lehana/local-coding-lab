@@ -1,5 +1,14 @@
 # Local Coding Lab
 
+**Latest compact control:** [Qwen3.5-4B Q6](docs/tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md)
+answers CPU4K hi in3.406/3.438s. Its actual-file task reads6/6sources but returns
+7/9facts and6/8grounded fact/citation pairs; Indic4/6strict,JSON6/8, isolated
+codefix7/9. This is18observed trained identities, with0expanded checklists
+complete. Its common screen grades intervals72/105, TTL5/34 and merge4/8;
+pool is output-limited and unscored. Larger-context/GPU/full12/editor coverage remains open. Older counts
+and prepared-only wording below describe prior checkpoints; the new ledger
+import follows a stopped-engine reporting window.
+
 **3 December 2026: expanded campaign in progress.** Start with the
 [living plan and checklist](docs/tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md),
 [configuration matrix](docs/experiment-matrix.md), and [article review](research/reviews/2026-12-02-articles.md).
@@ -31,13 +40,20 @@ Q5 is verified on physical E:; matched precision and resident-cap tests follow
 fresh resource admission. No new model is promoted by these partial results.
 
 The [fifty-model campaign](docs/model-research/2026-12-03/fifty-model-campaign.md)
+now also has a measured [Qwen9 reasoning-cap continuation](reports/2026-12-03-qwen35-9b-q4-cpu16-cap512-ttlmerge.json):
+nativeON/512per-block/4096total returns TTL in442.656s, passing34/34checks;
+merge389.782s still fails4/8. Both finish normally, unlike olderON2048
+no-final cases. The larger total allowance is a changed factor; matched1024
+and unrestricted arms follow. No full coding or editor recommendation follows.
+
+The campaign
 tracks distinct trained checkpoints separately from quantization and tuning rows.
-Its initial roster has17identities with actual inference evidence and50pinned
-targets; it does not claim17complete expanded checklists. Reports must retain
+Its current roster has18identities with actual inference evidence and50pinned
+targets; it does not claim18complete expanded checklists. Reports must retain
 failed, incomplete, unsupported and untried cells before exact-file retirement.
 The next compact candidate, [Qwen3.5-4B Q6](docs/model-research/2026-12-03/qwen35-4b-q6-plan.md),
-has an independently reviewed source graph; weights and native tests remain
-pending. This is a4B Qwen3.5 checkpoint, not a local Qwen4 release.
+has an independently reviewed source graph and verified physical-E weights;
+its first native results are above. This is a4B Qwen3.5 checkpoint, not a local Qwen4 release.
 The [Dhir2B Q4/Q8 report](docs/tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md)
 records fast CPU greetings but limited accuracy: Q4/Q8 pass2/6 and3/6 strict Indic
 contracts, both code fixes pass5/9 independent vectors, and strict JSON falls

@@ -1,0 +1,261 @@
+{
+  "schema": "reviewed-live-ide-production-v1",
+  "control_only": false,
+  "complete_model_score": null,
+  "model": {
+    "family": "Qwen3.5-9B",
+    "quantization": "Q4_K_M",
+    "artifact_repo": "unsloth/Qwen3.5-9B-GGUF",
+    "artifact_revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+    "recorded_artifact_sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+    "artifact_rehashed_by_exporter": false,
+    "profile_sha256": "48dea2d0652fee875c410190cb33b0be3e23101d91a66833b65d56de102d8651"
+  },
+  "configuration": {
+    "backend": "llama.cpp",
+    "gpu_layers": 0,
+    "threads": 4,
+    "batch_size": 64,
+    "microbatch_size": 64,
+    "mapped_weights": true,
+    "repack": false,
+    "kv_location": "cpu",
+    "kv_key_type": "f16",
+    "kv_value_type": "f16",
+    "server_context": 16384,
+    "client_context_envelope": 12288,
+    "client_max_output": 2048,
+    "thinking": false,
+    "temperature": 0,
+    "seed": 73,
+    "vscode_version": "1.149.0",
+    "continue_version": "2.0.0",
+    "extension_mode": "production"
+  },
+  "scenarios": {
+    "I01": {
+      "status": "rendered-greeting-confirmed",
+      "quality_score": null
+    },
+    "I02": {
+      "status": "unscored-resource-interrupted-whitespace-variant",
+      "quality_score": null,
+      "frozen_chars": 1411,
+      "dom_chars": 1436,
+      "wire_chars": 1407,
+      "frozen_text_sha256": "b0808da48d70ff9328a32f32e76f443e94a3646e8e928aa8b772e0736245ee0d",
+      "dom_text_sha256": "7aa5a746c12929815f029605b82908de85da2d41224b9a9994b9f6b55b30e369",
+      "wire_text_sha256": "928370e020b14e97364583add8538f2ba04fd82b661fab4974842b2d3d1e4cf1",
+      "nonwhitespace_identical": true,
+      "client_instruction_entry_read_returned": true,
+      "tool_result_processed_to_completion_by_model": false,
+      "final_answer_completed": false
+    },
+    "I03": {
+      "status": "not-run",
+      "quality_score": null
+    },
+    "I04": {
+      "status": "not-run",
+      "quality_score": null
+    }
+  },
+  "wire": [
+    {
+      "sequence": 1,
+      "role": "greeting",
+      "status": "forwarded-complete",
+      "wall_seconds": 31.797,
+      "response_bytes": 1322,
+      "max_output_tokens": 2048,
+      "request_sha256": "aaf19cd17d2345ef5cbc5e8796e9cd26bac637ba16357626b772f8cbdf6d988f",
+      "response_sha256": "7e9fa3d59c6a6406c59a33a9bb6745c470f7bd22c60e13c4e9423934177d604b",
+      "input_tokens": 550,
+      "output_tokens": 2,
+      "cached_tokens": 0,
+      "finish": "stop",
+      "first_response_body_seconds": 30.203
+    },
+    {
+      "sequence": 2,
+      "role": "automatic-title",
+      "status": "forwarded-complete",
+      "wall_seconds": 4.797,
+      "response_bytes": 2062,
+      "max_output_tokens": 16,
+      "request_sha256": "46074a7b8e1691cd6ee67b8cf13f898ad13636bbcfa747b4b1954bb0298ec012",
+      "response_sha256": "4f3d0c0a9ce38645776104dd6235be760ca4b0962d42b82feb6c2ae3a6f24e8e",
+      "input_tokens": 78,
+      "output_tokens": 5,
+      "cached_tokens": 0,
+      "finish": "stop",
+      "first_response_body_seconds": 3.61
+    },
+    {
+      "sequence": 3,
+      "role": "instruction-entry-tool-selection",
+      "status": "forwarded-complete",
+      "wall_seconds": 102.047,
+      "response_bytes": 3206,
+      "max_output_tokens": 2048,
+      "request_sha256": "6783732f011ee741f5a30926edd814e5344da99c26b807474b6fd40313dc854c",
+      "response_sha256": "1a2e2afe456023cd039ec6015905f6a3ad722399a29ded9569db7961e79f591b",
+      "input_tokens": 1463,
+      "output_tokens": 28,
+      "cached_tokens": 0,
+      "finish": "tool_calls",
+      "first_response_body_seconds": 30.266
+    },
+    {
+      "sequence": 4,
+      "role": "instruction-tool-result-followup",
+      "status": "forwarding-incomplete",
+      "wall_seconds": 6.532,
+      "response_bytes": 0,
+      "max_output_tokens": 2048,
+      "request_sha256": "1cdfc34e8228de1f61ad69441b9f25eef879bdb05229521244fc02985ff954f8",
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "sequence": 5,
+      "role": "automatic-retry",
+      "status": "proxy-rejected",
+      "wall_seconds": 2.031,
+      "response_bytes": 0,
+      "max_output_tokens": 2048,
+      "request_sha256": "1cdfc34e8228de1f61ad69441b9f25eef879bdb05229521244fc02985ff954f8",
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "sequence": 6,
+      "role": "automatic-retry",
+      "status": "proxy-rejected",
+      "wall_seconds": 2.046,
+      "response_bytes": 0,
+      "max_output_tokens": 2048,
+      "request_sha256": "1cdfc34e8228de1f61ad69441b9f25eef879bdb05229521244fc02985ff954f8",
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "lifecycle": {
+    "native_stop": "available-commit-resource-guard",
+    "native_stop_was_normal": false,
+    "controller_status": "cleanup-required-recorded",
+    "controller_cleanup_expectation": "normal-stop-not-observed",
+    "gui_observer": "inventory-timeout-separate",
+    "gui_closed_normally": true,
+    "incorrect_close_permit_field_preserved": true,
+    "terminology_correction_preserved": true,
+    "new_monitored_hardware_event": false,
+    "hardware_stability_proven": false
+  },
+  "memory": {
+    "available_commit_floor_gib": 1,
+    "available_commit_min_gib": 0.395485,
+    "i02_private_min_gib": 1.365242,
+    "i02_private_max_gib": 1.368038,
+    "i02_samples": 20,
+    "external_pressure_cause": "not-attributed"
+  },
+  "pins": {
+    "native_components": {
+      "llama-server.exe": "342205d726c0d897c6f8f968f3ef10dabf430b14e674c6418287b59ac7feec3d",
+      "cublas64_12.dll": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c",
+      "cublasLt64_12.dll": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+      "cudart64_12.dll": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc",
+      "ggml-base.dll": "83118add5514f7783bd58d49e05e9a6ac6387c44035445fd56c887b08b67e586",
+      "ggml-cpu-alderlake.dll": "c35ef7550b3d1c8f0ea0fcfeb1fd03ebe982f91fb979fa55ebdb2fc0ee8d66d7",
+      "ggml-cpu-cannonlake.dll": "1b46b95e52fe8ac006e80e9ff77e077b04418ce5b4f002f945c5e922fc6345f6",
+      "ggml-cpu-cascadelake.dll": "030898f59aaf773ec79ad77e60f26f254a763692e2c549ce17dd0a0accb0d0d2",
+      "ggml-cpu-cooperlake.dll": "605772b0ebffaaa699161df4541dc62474460d30acb82550c0afc16010b60ca6",
+      "ggml-cpu-haswell.dll": "fc8bd2dc36c47d12d929fa29a6c4c721a5323dfa22d80ff9e44a32d23a3231fc",
+      "ggml-cpu-icelake.dll": "1d9fe795917be49fc1831f3892cadbe82c64dd7ee20c2855dfeee385a4dfb945",
+      "ggml-cpu-ivybridge.dll": "0e35bec153581be1dedd04fe6ec72ba25941cab52f36d2f5cff27a75e652ac9e",
+      "ggml-cpu-piledriver.dll": "af5863190ed43e19dd47e890d9e13f22eaa693f5ab12fc7fc8354027f84b23e1",
+      "ggml-cpu-sandybridge.dll": "906ff0368813580ce31c236813f2663bbc6bf8607e1537f57ceee2804db793c4",
+      "ggml-cpu-sapphirerapids.dll": "c55031a8f3923f6894c088f9a1fe50fb50e2ea70f7277aa1fb865f28fb47a792",
+      "ggml-cpu-skylakex.dll": "a905a137d3b8edd7f4f02297504b6abc722a8742392a8128e78fc3d4df0d6061",
+      "ggml-cpu-sse42.dll": "5b90725f323e8beb589ebea3c2eea19c5d44b84f88d8a3239e9182e63c17708a",
+      "ggml-cpu-x64.dll": "9bd69dea6d503a625930ee1df6057859fe5eb44be14cc87dc271c6ac3cef55db",
+      "ggml-cpu-zen4.dll": "e4f48c52ddceb132e68732a7889aaa9b5d7f82ec000a7faac92437fe88b16038",
+      "ggml-cuda.dll": "2a236ec493a338827e09bc9960a0f2659a8d26a7f6df5ee3bddcc5537dac39c0",
+      "ggml-rpc.dll": "a56dcf6b394b03ede72076bb454897b4828600008a33b45a998519da77f89e21",
+      "ggml.dll": "fc1770d5b736a9c8c5b8f4285740a2f4b2d1bbcb4c95f3a36dbacb5a450c2d60",
+      "libomp.dll": "a12116ba72d1d6820407cf30be23da04ce79d6bb8a71a5ee71759c5a1faa6f1c",
+      "llama-batched-bench-impl.dll": "45e6fc3a1aeb7097a0b10e4d5d2287e4cb4817b604dd0a5f728b7cc2d4bf392a",
+      "llama-bench-impl.dll": "e861cd44526c746538f05a2b955fbadcc13a544dcd3b6788e3bb65975e298cb3",
+      "llama-cli-impl.dll": "8b1474e8fef6f7841c26f77e6ddfcbea51b739add3808e788222a2086988522c",
+      "llama-common.dll": "47b6c70c48826864d42395af19957b6c37d141ce3bcf807b924ffa6dc49723b4",
+      "llama-completion-impl.dll": "d2d79f2f6f6fee0d07c02488160b6abbe3ae711760a80a546298d83b9d11ef4e",
+      "llama-fit-params-impl.dll": "97bec3b7e91b71823d072e6ac1fab7ed2c96b12b49140d541bd953b8b91d84a7",
+      "llama-perplexity-impl.dll": "86c1197fb8fc076fa3067d1ab8b4c00148fda80f95e16e8c5a0ed712fb636346",
+      "llama-quantize-impl.dll": "88d9761b9fe8c2563bf9d318c949a14d7d261de7dd5fb2b883c04efc866ce965",
+      "llama-server-impl.dll": "d0966b37e2042a6a5ab94cb9fa13e500c0ce404668dd5ec318ac93d937c07358",
+      "llama.dll": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",
+      "llama.stock.dll": "2fadbe0fee0b91e79ed01adf132b50d42b5e9ccd3fb6e3e1600770d8b2af5652",
+      "mtmd.dll": "43415ed750982827b264c513f118ecf4f0039cd8598577dd7aceae3e52c357bb"
+    },
+    "controller_sources": {
+      "owned_editor16k_prepared.py": "b6bc3a5e2dc918520867568e1969b243a7ba2966a9baf20ca3349734db3dedae",
+      "editor_loopback_recorder_prepared.py": "e72e1c22bb6b0690acd6e5021fdec79fc51780ce12465c1f14dedf4edd6ca626",
+      "run_indic_candidate.py": "981edfaf6ddd986b7f464e5456fc940d8d93f397fe99b695061011b6470b3791",
+      "run_context_ladder_candidate.py": "2fe9a749d65ad5f59888802bbcd34da59ccd31303b37e0ea9057405a0b905b02",
+      "run_coding_candidate.py": "1aceb26b9fbe98a8955692ef9b6270f62d2c5db6548dd5bfc6a7fbfc01ad4a04",
+      "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648"
+    },
+    "catalogs": {
+      "models.json": "59a94a2cae96bee8b338b36f4e4a286d20f3ba39616a3107630043916f9f40b3",
+      "runtime.json": "90bfdff0d3813772d77ffe43a8051c047d9544dc5375067406fccbb0b68afb73"
+    },
+    "isolated_client_config_sha256": "9c1e168fbfca509bf9fce9e6d2adaf3fb2910fe5450a111d6b148b47ae5a3769",
+    "frontend": {
+      "commit": "fd90a6deb021003d28f232fd2199a70348aa3d28",
+      "archive_sha256": "91bf0866248dbcfef83a948e41e5c35b9e3c22b2b94563ec5af8b8fa6fcb47db",
+      "recorded_files": {
+        "Code.exe": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "code.cmd": "b5a1d54b2f7db8fdb8de206751d70095886c400fee8f0b3ad64e59423ae7b260",
+        "cli.js": "8a9df584aefc5d2e146481fd2da7ad486f679977ff60844ea88d2845b700cee7",
+        "main.js": "3b47517f5bc8b608e345d1dda2bc751800169b38b9899bbb5f5a8f177243222a",
+        "mainImpl.js": "8e9a26e46b58abddb21f2f8742eadf360c3b28a00915a5cead271ac03d96166e",
+        "package.json": "4963153283946bfca9ea72179f0beae409b4aad9f6af6335bd2298c1f6acc63d",
+        "product.json": "f6a42276da3242a8ea1c6c9e038047d7a7f2232bf723a563fadf2ea23f3def98"
+      },
+      "extension_inventory_sha256": "0d842c3b9ae11be89c431da739e5022cc94cadbe810ff7e583fbd92d1d8a709c",
+      "extension_files": 398,
+      "extension_bytes": 240915669,
+      "extension_gallery_authentication": "not-reverified-folder-copy-provenance"
+    },
+    "model_metadata": {
+      "chat_template_sha256": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67",
+      "metadata_snapshot_sha256": "135d1ce12387ba587dcffeef8543ace8ec85ef82bd59d083d81e91a6addf1e3a",
+      "reviewed_header_json_sha256": "ed90584a53124282515834bd446095edbbcda39ad4ed994f0de9d9b30438839d"
+    },
+    "native_template_probe": {
+      "generation_suffix_sha256": "55a4de9d8289b8701d87f2fd4a613affa911915e3330051fbf93191148387821",
+      "rendered_prompt_sha256": "9f81e9d717249bef5fc543518009ba0e427864fbe56fe8c3e43db5a5a1fb8092"
+    },
+    "private_evidence_manifest_sha256": "b825d38c8f90958c1332ea4062040775e450f940b7178aca71e607c4756fc95c",
+    "reviewed_gui_evidence_ids": [
+      "E057",
+      "E051"
+    ],
+    "semantic_review_scope": {
+      "manual_semantic_review": [
+        "selected-greeting-tool-and-failure-GUI-evidence",
+        "serialized-requests-and-returned-instruction-entry",
+        "native-stop-memory-and-GUI-closure-correction"
+      ],
+      "artifact_byte_verification_count": 188,
+      "all_pinned_artifacts_manually_read_claimed": false
+    }
+  },
+  "limitations": [
+    "partial-workflow",
+    "no-I02-quality-score",
+    "no-coding-or-freshness-result",
+    "template-budget-native-errors-preserved",
+    "no-gpu-or-assertion-cause-inferred",
+    "observer-timeout-is-not-native-stop",
+    "raw-evidence-remains-private"
+  ]
+}

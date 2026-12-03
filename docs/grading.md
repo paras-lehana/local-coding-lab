@@ -1,5 +1,13 @@
 # Verify code in isolation
 
+3December2026: the new full12 TypeScript lane now has actual stopped-engine
+[positive and strict-negative control evidence](../reports/2026-12-03-full12-typescript-controls.json).
+Pinned Linux Node and the125-file TypeScript5.9.3closure pass namespace/version
+checks. Positive code passes26/26; unchanged runtime behavior plus an unused
+implicit-any parameter passes25/26 and fails only strict compilation withTS7006.
+These are maintainer-authored harness controls, not model scores. Preserve the
+different historical compiler version and existing resource limits in comparisons.
+
 The collector never executes model output. Review an answer first, then place
 its implementation in `candidate.py` and its proposed tests in `model_tests.py`
 inside a new ignored local-data grading directory. Preserve the original code;

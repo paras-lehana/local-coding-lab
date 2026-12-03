@@ -2,6 +2,115 @@
 
 > Last updated:2026-12-03. Latest dated receipts supersede older active queues.
 
+07:19UTC: cap1024 fresh authorization passes14.184GiB RAM/4.235GiB available
+commit/5464MiB freeVRAM. Unchanged4096total/1200s CPU16K/WS5.5 nativeON trial
+starts in qwen9-q4-cpu16-cap1024-ttlmerge-a, root exec17782. It is collecting,
+not graded; no validation/downloads/catalog mutations beside it. Checkpoint
+staged-byte audit509files/zero; publicaudit762/zero,1,147filelinks/zero. Sealed
+CRLF JSON keeps exact bytes; default staged whitespace check flags CR endings,
+while explicit core.whitespace=cr-at-eol passes with real whitespace checks
+intact. No sealed file is normalized for lint. Commit/push follows autonomously.
+
+07:15UTC checkpoint: Qwen9 cap512/4096 arm finishes normally07:06:35/no new
+monitored event. Both whole sources are root-reviewed before fresh sequential
+WSL/bubblewrap grading: TTL34/34 in442.656s; merge4/8 in389.782s. Both namespace
+probes pass. Subset1/2only; no full12/composite. Log verifies two512cap activations,
+exhaustions and forced closures. OldON2048 differs in both cap and total output,
+so no cap-only causal claim.269samples: native private peak1.368GiB,WS5.5GiB,
+minimum freeRAM6.502/commit2.624GiB/freeVRAM5251MiB. Report87abe500… published.
+Normal production IDE reportca4cfa86… and opaque188file pinsf8098389… published;
+relevant GUI/wire/tool/stop semantics reviewed without a manual-read-all188claim.
+
+4B common report3e02ea75… is now actually exported/published. Original exporter
+first rejects collection baseURL versus request/v1 mismatch; exact v2 fixes only
+the baseURL predicate, then scanner rejects its own fixed 'task-or-' phrase.
+Root v3 renames only that literal; scanner/evidence/grades stay unchanged.
+All failed exports produce no preview/public changes. The55evidence pins verify.
+This metadata correction is not a model-output repair or a new score.
+
+Ledger v2 offline19tests23.546s catch an extra top-level composite insertion.
+Immutable v3 adds exact keyset preservation;20tests pass23.721s. Actual staging
+then fails before any output/public write because its generic metadata reader
+incorrectly uses the JSON-only part-path helper for campaign.py. Canonical
+8c58ledger/182seals remain unchanged. Source-only v4 with narrow non-JSON metadata
+paths and positive-path regressions is being prepared; no tests overlap inference.
+Publication audit762files/0 and1,147inline file links/0; git diff --check passes.
+Public334test evidence remains applicable (no later public runtime-code change).
+Next fresh native arm: cap1024, same4096total/1200s; no owner approval loop.
+
+06:52UTC continuation: common-b4B collection finishes normally06:37:31/no new
+monitored event. Root reads all three complete sources, records their exact
+selection approvals, then sequential WSL/bubblewrap grading finds intervals
+72/105, TTL5/34 and merge4/8; all three whole tasks fail. Pool length2048 is
+unapproved/unexecuted and behavior-null. No full12/subset composite. Full public
+334tests pass32.767s after adding the reviewed full12 workflow;22focused
+full12 tests pass0.094s. Actual isolated TS5.9.3 positive26/26 and strict-negative
+25/26(TS7006only) are published as harness controls, with no model score.
+
+The exact4B file export now preserves native911B/b568ddae… and Windows-stored
+941B/5adfebf0… separately. Root reviews the narrow derivative,8pure tests pass
+0.003s, and exact LF→CRLF binding verifies; no answer repair or score change.
+Reviewed public file/Indic reports are published with SHA20186841…/e299acfa….
+Identity/roster now actually record18observed checkpoints/0complete checklists;
+ledger import remains pending, its old182seals unchanged. Artifact retained.
+
+Qwen9 cap-report safeguards pass10offline tests2.994s. Freshcap512 authorization
+records12.246GiB RAM/4.371GiB commit/5458MiB freeVRAM. Root-owned CPU16K/WS5.5
+nativeON TTL+merge arm starts06:49:59UTC under exec8173:512reasoning tokens per
+thinking block,4096total output,1200s each, unchanged uncapped1024 greeting.
+Actual collection is active/ungraded; no concurrent grader/test/download or
+catalog mutation. Existing baseline and resource floors are preserved.
+
+06:19UTC continuation:4B Q6 CPU4K greeting report is source-reviewed and exported:
+3.406/3.438s, first final0.688/0.750s,0cached tokens,128MiB CPU attentionKV
+plus50.25MiB recurrent capacity;13samples, private peak0.973GiB. Ten pure
+exporter checks pass0.007s. Full file/Indic collections stop normally/no event:
+file6/6reads,7/9facts,7/8expectedpath matches but6/8correct grounded pairs;
+Indic4/6strict,6/8JSON, codefix7/9inside existing WSL/bubblewrap. All8finals
+and code/frozenvectors read; translation6/6AI meaning criteria,humanpending.
+Standalone4B report/checklist added.18trained identities have actual responses;
+no expanded checklist is complete. Canonical ledger/catalog import follows
+after native stop, without changing historical seals.
+
+Common-coding attempt a is rejected before load at8.747RAM/2.966commit against
+unchanged8/3.25gates. A later fresh snapshot10.906RAM/4.305commit admits
+attempt b under identical settings; root-owned collection is active. No
+graders/tests/downloads/full-weight hashes beside this inference. A stopped-
+engine compiler admission immediately before it succeeds: TypeScript5.9.3,
+125-file closure, positive26/26 and strict-negative25/26withTS7006 only.
+This is harness qualification, not a model score.73trackedPython sources have
+identical working/GitHEADbytes; no extra source byte repair needed.
+
+Actual production-install Continue I01 delivers renderedREADY in31.797s with
+550input/2output. Separate I02Plan whitespace-variant sends six read-only tools
+and reads AGENTS, then loses native service when systemcommit drops to0.395GiB
+despite stable sampled private1.365GiB. It is an unscored resource-guard stop,
+not a native normal stop or observed GPU crash. Source of global commit draw
+unestablished. Automatic retries refused; I03/I04unrun. Only owned GUI normally
+closed after freshengineabsence. Private close-permit terminology correction
+preserves the original false normal-stop label and explicitguard note. The
+separate GUI observer ends on a15sCIMtimeout; no normal-observer claim.
+
+05:40UTC continuation: checkpoint302a553 is published. Staged evidence audit
+verifies499files/zero mismatches after preserving original JSON/CSV bytes;
+255historical Git changes are newline-only. Q4 WS7 qualification attempt
+`qwen9-ws7-q4-off-hi-a` is rejected before loading at10.484GiB free RAM,
+below10.5; commit5.831GiB and free VRAM5455MiB. No native quality result.
+The normal isolated Continue installation matches398source files/240,915,669B,
+and its official portable editor survives64.406s. Actual packaged GUI renders;
+Agent base policy is six read/search tools Automatic, nine others Excluded,
+no MCP. Chat mode/model are inspected; no model prompt is sent in this new
+client cohort yet. Moving its view requires the actual qualified option label;
+the original strict-label failure is preserved.
+
+The compact4B Q6 artifact is now fully downloaded to physical E: and independently
+verified against its pinned3,525,956,768bytes/SHA. Actual header passes the
+426-tensor contract. Initial CPU4K authorization passes at9.107GiB RAM,
+4.035GiB commit and5395MiB free VRAM. Native qualification follows. This is
+capacity-driven interleaving: Qwen9's incomplete checklist/artifacts remain,
+without retirement or a claim of complete coverage. No prepared/downloaded
+candidate increments the distinct inference-tested count.
+
 ## Session: 2026-12-03 — continuous execution and live IDE coverage
 
 | Task | Status | Next action |
@@ -9,9 +118,9 @@
 | Continue without phase-closeout approval loops | Active | Published checkpoints do not end plan execution |
 | Finish Qwen9 common coding | Two distinct controls reviewed | GPU2/4K: TTL34/34,merge4/8,pool grader-output null,intervals length-limited. Matched CPU0/16K off subset: TTL4/34,merge4/8; preserve both without a placement-causality claim |
 | Qualify context with apps open | First CPU16K/1K control done | N01 GPU16K rejected at4.391GiB available commit; distinct CPU0/16K completes all four1K variants,7/7facts and6/6source mappings on supplied-source cases, correct edit and UNKNOWN |
-| Real VSCode coding/files/freshness | Greeting observed; remaining checks pending | Earlier I01 READY in62.437s. New real-DOM ZIP frontend qualifies, but development-mode Continue requests absent localhost5173 assets. Zero editor requests; normal production-mode extension setup follows |
+| Real VSCode coding/files/freshness | Production-mode greeting and instruction handoff observed; source task interrupted | Earlier I01 READY62.437s/1088input remains separate. Normal packaged GUI later returns READY31.797s/550input; I02returns AGENTS then native resource guard stops at0.395GiB available commit. No I02final/code-edit/freshness pass; no owner windows touched |
 | Report checklist, retirement and next model | Active policy | Preserve all incomplete/unsupported cells and exact hashes before deleting an artifact |
-| Fifty distinct tested models |17inference-observed identities;0expanded checklists complete | Roster separates trained identities from quant/settings/research-only groups; continue actual coverage before count increments |
+| Fifty distinct tested models |18inference-observed identities;0expanded checklists complete | Roster separates trained identities from quant/settings/research-only groups; continue actual coverage before count increments |
 
 **3 December thinking-pair result:** The ON1024-qualification TTL and merge
 cases each use all2048 output tokens without any delivered final source, in

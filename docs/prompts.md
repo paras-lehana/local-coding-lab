@@ -3533,3 +3533,244 @@ Additional file inventory:
 - `reports/2026-12-03-experiment-tables/page-0002.csv`: Byte-only Git representation repair; existing working evidence retained.
 - `reports/2026-12-03-experiment-tables/page-0003.csv`: Byte-only Git representation repair; existing working evidence retained.
 - `research/reviews/2026-10-15-excluded-artifacts.json`: Byte-only Git representation repair; existing working evidence retained.
+
+### 3 December2026,07:02UTC — active experiment continuation
+
+This is an intermediate research checkpoint, not a campaign closeout. The
+owner's live VS Code/report-checklist/fifty-model instructions remain active;
+no request for approval or for another continue message is issued.
+
+#### A. Business Summary
+
+Done: the compact4B model has measured greeting, actual-file, Hindi and coding
+results in its own report. Its speed does not imply reliable code. Three
+completed coding tasks fail their contract checks; a fourth is unfinished.
+Partially done:18distinct trained checkpoints have returned responses, with
+zero complete expanded checklists. Live editor greeting works, but the later
+file workflow is interrupted and editing/freshness coverage remains pending.
+
+#### B. Technical Summary
+
+Root re-read project/shared routing, logging and Python guidance, experiment
+workflow, current task/model reports and relevant grader contracts. File/Indic
+public exports preserve7/9facts,6/8grounded pairs,4/6strict Indic,6/8JSON and
+7/9code vectors. A separately reviewed exporter accepts only byte identity or
+exact Windows LF→CRLF storage expansion; native911B and stored941B hashes stay
+distinct. Eight regressions pass0.003s; no model output is repaired.
+
+Common4B Q6 CPU4K collection stops normally/no new monitored event. Root reads
+all three complete implementations before sequential WSL/bubblewrap execution:
+intervals72/105,TTL5/34,merge4/8. Pool length2048 remains unapproved/unexecuted
+and null. Initial commit-capacity rejection remains separate. Public full12
+workflow and false review template are adopted;22focused tests pass0.094s and
+all334public tests pass32.767s. Actual isolated TypeScript5.9.3 controls are
+26/26positive,25/26strict-negative(TS7006only), not model results.
+
+Root visually inspects the actual packaged Continue READY and error screens,
+serialized AGENTS tool return, native stop and normal owned GUI-close receipts.
+The31.797s/550input greeting differs from the older62.437s/1088input cohort.
+The later resource stop at0.395GiB available commit is not a normal native
+stop or established GPU failure. No completed file/edit/freshness pass follows.
+
+The separate cap-report safeguards pass10tests2.994s. Fresh9B authorization
+admits12.246GiB available RAM/4.371GiB commit. Native CPU16K/WS5.5 cap512
+collection starts06:49:59UTC; log confirms activation and forced close of the
+512-token thinking block. TTL delivers complete final code in442.656s with
+1198output tokens, ungraded while merge runs. Total output4096 differs from
+older2048 trials; isolate the later512/1024/unrestricted arms before attributing
+quality to the cap. No graders, tests, downloads or catalog edits overlap it.
+
+Public changes at this checkpoint: standalone4B report and indexes; actual
+file/Indic/greeting and TS-control exports; eighteen-identity catalog/roster;
+full12 grader, manifest, compiler closure and22tests; model/article/campaign
+summaries and task/prompt/changelog updates. Exact final staged file inventory,
+ledger adoption, publication audits and commit/push follow the owned stop.
+No dependency install, paid API, owner-app closure, hardware change, retirement
+or production promotion occurs in this continuation.
+
+#### C. User Pointer Status Table
+
+| # | Pointer Task | Original Pointer Text | Status | What Was Done |
+|---|---|---|---|---|
+|1|Continuous work|dont wait for me|DONE|Active root-owned trial continues after reporting checkpoints; no approval loop|
+|2|Live coding checks|normal coding and other stuff on live vs code|PARTIALLY DONE|Actual GUI greeting and instruction-tool handoff observed; resource-interrupted source task, edits/freshness pending|
+|3|Reports before rotation|once reports are made (confirm the checklist) and then continue to next model|PARTIALLY DONE|4B standalone checklist records observed failures and missing controls; unfinished artifact retained|
+|4|Fifty distinct models|Dont ever ask again unless you have tried at least50models|PARTIALLY DONE|18inference-observed identities; settings/quants/research and rejected loads do not increase this count|
+
+#### D. Additional Findings & Unrequested Work
+
+Strict file-grounding distinguishes matching a citation path from supporting
+the asserted value. Exact CRLF storage identity is separate from native final
+identity. Compiler positive/negative controls qualify the grader independently
+of model quality. The GUI evidence export is revised to describe the actual
+semantic review scope, without claiming all188debug artifacts were manually read.
+
+#### E. Pending & Deferred Items
+
+| Item | Status | Reason / next evidence |
+|---|---|---|
+|4B ledger/common and GUI exports|Prepared, not adopted yet|Root finishes review; serialize metadata publication after native stop|
+|9B cap512 behavior|Collecting|Merge pending; no generated code execution beside inference|
+|9B cap1024/unrestricted,Q5/KV/context|Not tried|Separate fresh admissions and unchanged source/setting contracts|
+|4B16K/GPU/thinking/full12/live edit|Not tried|Qualify profiles and combined client/native memory before useful suite|
+|50model target and final ranking|Incomplete|18observed,0complete checklists; no universal winner claimed|
+
+#### F. Agent Suggestions
+
+Use actual useful-code completion and grounded-source checks to choose tuning
+arms. Measure WDDM/host-commit cost on a small GPU placement before assigning
+larger GPU gates; nominal GPU tensor bytes alone do not establish host cost.
+Keep deep full-suite work for qualified settings and record every deferred arm.
+This partial active campaign is not ready for a promotional claim.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — model comparison continues,3December2026
+
+What's done
+- The compact candidate has its own measured report, including file-reference errors and coding defects.
+- Three completed coding tasks were checked independently; an unfinished answer remains unscored.
+- The editor returned a real greeting, but its subsequent file task was interrupted by memory pressure.
+- Eighteen distinct models have returned responses. The fifty-model comparison remains incomplete.
+
+Suggested next steps
+- Finish the bounded-reasoning comparison and grade the delivered code.
+- Qualify useful memory and graphics-card settings before larger coding and editor checks.
+- Keep each model's evidence and missing tests visible before rotating its files.
+```
+
+### 3December07:15UTC checkpoint addendum — execution remains active
+
+#### A. Business Summary
+
+Done: bounded thinking delivers two complete9B coding answers, with the cache
+implementation passing all34checks and merge still failing half its checks.
+The4B and actual-editor results now have reviewed public evidence. Remaining
+coding/context/editor and fifty-model coverage are incomplete; no winner or
+retirement is declared. The next reasoning setting follows autonomously.
+
+#### B. Technical Summary
+
+Cap512/4096 ends normally07:06:35UTC/no new monitored event. Root reads whole
+TTL and merge sources, then fresh sequential restricted grading passes34/34
+and4/8respectively; namespace proofs pass. Separate1/2subset, no full12 or
+weighted total. Two512cap activations/exhaustions/forced closures are logged.
+The earlier2048-output arm has two changed factors and cannot isolate cap effect.
+The source review689202a0…, grade3e3a2d56…, evidence freeze52272282… and public
+export87abe500… bind actual settings and unchanged source. Peak private1.368GiB,
+WS5.5GiB and512MiB CPU attention capacity are distinct from physical KV growth.
+
+The normal IDE reportca4cfa86…/188opaque pinsf8098389… preserves rendered READY,
+actual AGENTS handoff, resource interruption, unrun edits/freshness and honest
+scoped semantic review. Common4B report3e02ea75… preserves three graded failures,
+pool null and separate pre-load rejection. A collection-baseURL predicate and
+scanner's false match on a fixed limitation literal required narrow immutable
+export revisions; failed originals are retained, no model answer repaired.
+
+Metadata tests expose real importer gaps before publication: v2 permits an extra
+top-level composite; v3 fixes exact keys and20tests pass23.721s. Its actual
+positive staging then exposes misuse of the JSON-only resolver for Python
+metadata. No staging/public output is written;182oldseals stay unchanged.
+The new positive-path fix is source-only pending. Public334tests previously pass
+32.767s; final audit762files/0, filelinks1,147/0 and diff check pass.
+
+Changed public files and purposes since302a553:
+
+| File | Change |
+|---|---|
+|CHANGELOG.md|Actual4B, compiler and normal IDE checkpoint|
+|README.md|Measured4B/cap512, corrected18identity count and pending coverage|
+|articles.md|Source-grounding, precision and bounded-thinking evidence/corrections|
+|catalog/candidate-roster-50.json|Only M29 advances to response-observed;49other records preserved|
+|catalog/model-identities.json|Append exact4B checkpoint, retain17old records;18observed/0complete|
+|docs/grading.md|Actual positive/strict-negative compiler controls|
+|docs/model-comparison.md|4B and normal-IDE rows, honest partial coverage|
+|docs/model-research/2026-12-03/fifty-model-campaign.md|Current observed count and measured4B continuation|
+|docs/model-research/2026-12-03/qwen35-4b-q6-plan.md|Measured first screens, revised2/8/16/28GPU ladder and live-edit plan|
+|docs/models.md|4B record and measured coding limits|
+|docs/prompts.md|This continuing prompt and A–G evidence checkpoints|
+|docs/tasks.md|Timestamped actual execution, failures, checks and next arms|
+|docs/tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md|Living checklist/current evidence and pending controls|
+|docs/tasks/2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md|Normal GUI interruption and actual cap512 source/behavior results|
+|docs/tasks/README.md|Standalone4B index|
+|docs/tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md|New single model report with settings, bugs, checklist and pending arms|
+|experiments/coding/README.md|Link full12 reviewed workflow|
+|experiments/coding/FULL12.md|Full12 exact review/compilation/isolation/coverage instructions|
+|experiments/coding/full12-review-manifest.example.json|False-default source-approval template|
+|experiments/coding/grade_full12_reviewed.py|Reviewed public derivative of frozen full12 grader|
+|experiments/coding/typescript-5.9.3-files.json|Exact125-file compiler closure|
+|tests/test_full12_coding_reviewed.py|22meaningful full12 contract/isolation regressions|
+|reports/2026-12-03-full12-typescript-controls.json|Actual compiler positive/strict-negative harness receipts|
+|reports/2026-12-03-qwen35-4b-q6-cpu4k-greetings.json|Cold/repeat delivery/timing/memory, no semantic score|
+|reports/2026-12-03-qwen35-4b-q6-file.json|Actual source reads, typed facts, grounded pairs and dual storage/native hashes|
+|reports/2026-12-03-qwen35-4b-q6-indic.json|Strict Indic, separate code behavior and AI translation review|
+|reports/2026-12-03-qwen35-4b-q6-common-coding.json|Three observed task failures, incomplete pool and capacity rejection|
+|reports/2026-12-03-qwen35-9b-q4-cpu16-cap512-ttlmerge.json|Actual cap enforcement, complete reviewed finals, isolated behavior and memory|
+|reports/2026-12-03-qwen35-9b-live-ide-production.json|Normal frontend greeting/source handoff and resource interruption|
+|reports/2026-12-03-qwen35-9b-live-ide-production-pins.json|Opaque188evidence byte hashes without raw paths/text|
+
+No dependency, hardware, owner-app, paid-API or production change. No model file
+is deleted. Native controls/collectors remain byte-identical for the matched
+1024/unrestricted follow-ups. Git branch experiment/flint-precision-20261024,
+repository paras-lehana/local-coding-lab; the checkpoint commit follows staged
+byte verification, without ending continuous execution.
+
+#### C. User Pointer Status Table
+
+|#|Pointer Task|Original Pointer Text|Status|What Was Done|
+|---|---|---|---|---|
+|1|Continuous work|dont wait for me|DONE|Native collection, grading and reporting continue without a phase approval|
+|2|Live VS Code|normal coding and other stuff on live vs code|PARTIALLY DONE|Actual greeting/source handoff evidenced; resource interruption, code edit/freshness still pending|
+|3|Report then rotate|reports are made (confirm the checklist)|PARTIALLY DONE|Per-model reports/checklists and public evidence updated; incomplete weights retained|
+|4|Fifty models|at least50models|PARTIALLY DONE|18distinct response-observed checkpoints,0expanded checklists complete; no settings double count|
+
+#### D. Additional Findings & Unrequested Work
+
+Both code quality and evidence machinery get independent checks. The importer
+never publishes after a failed regression or source/path check. GPU tensor spans
+are independently recomputed, but host-commit gates remain unset pending actual
+GPU measurements; no invented capacity rejection or guaranteed fit is claimed.
+
+#### E. Pending & Deferred Items
+
+|Item|Status|Reason/next action|
+|---|---|---|
+|1024/unrestricted matched reasoning|Next|Fresh admission, unchanged4096total/1200s profile/source controls|
+|Incremental4B ledger import|Unpublished|Fix positive non-JSON metadata resolver; revalidate old182seals|
+|4B16K/GPU/thinking/live edit/full12|Pending|Exact qualified contracts and actual memory first|
+|9BQ5/KV/larger input/full workflow|Pending|Separate measured settings, no score inheritance|
+|Final fifty-model comparison|Incomplete|18observed identities; preserve remaining candidates and missing cells|
+
+#### F. Agent Suggestions
+
+Keep the useful TTL pass while exposing the merge defects. Compare equal total
+output allowances before crediting a reasoning ceiling. Use GPU placement to
+shorten validated work, then qualify actual editor source and edit behavior.
+This partial checkpoint is not a complete-model promotional result.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — bounded reasoning delivers useful code,3December2026
+
+What's done
+- Two coding answers completed within the comparison time limit.
+- The cache implementation passed all independent checks; the merge implementation retained significant bugs.
+- Per-model reports now include the compact candidate's failures and the actual editor's interrupted file task.
+- Eighteen distinct models have returned responses; the broader comparison remains incomplete.
+
+Suggested next steps
+- Compare the next reasoning limits under the same output allowance.
+- Measure useful graphics-card settings and finish real editor coding checks.
+- Preserve verified reports and missing tests before rotating model files.
+```
+
+07:19UTC publication/continuation evidence:509staged evidence files match exact
+working bytes; publicaudit762/0 and1,147inline filelinks/0. Default staged
+whitespace check flags preserved CRLF JSON as trailing CR; the explicit
+`git -c core.whitespace=cr-at-eol diff --cached --check` passes. No sealed
+evidence is rewritten for lint. Freshcap1024 authorization14.184GiB RAM/
+4.235GiB commit/5464MiB freeVRAM admits the unchanged matched4096total/1200s
+trial, root exec17782. No grader/test/download or catalog mutation overlaps it.
+The checkpoint publication does not end the active experiment plan.

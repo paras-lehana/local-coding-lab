@@ -1,0 +1,75 @@
+{
+  "schema": "full12-typescript-controls-reviewed-v1",
+  "date": "2026-12-03",
+  "reviewer": "Codex source review",
+  "status": "controls-met",
+  "control_only": true,
+  "model_score": null,
+  "adapter_sha256": "f49ad5ef6c51de3325556e81c8293039b1c145eb351d6d11c91a2622848661c9",
+  "node_sha256": "67ca5783febb8bf85736c79fcdd92c8d6d465a0eb2a082672bcdfa76a506751c",
+  "typescript_closure": {
+    "version": "5.9.3",
+    "files": 125,
+    "bytes": 23568832,
+    "manifest_sha256": "f5eb91b10013e4f96b6a9d740d366f3ddf0820a96045babb81083a52875b357b"
+  },
+  "typescript_manifest_sha256": "a150ef7268b54a6573beceedb3ad65d52c3d8e375e3202ee56eda51ecc7ccc78",
+  "evaluator_sha256": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+  "isolation_sha256": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9",
+  "limits": {
+    "address_space_mib": 8192,
+    "cpu_seconds": 60,
+    "wall_seconds": 90
+  },
+  "cases": [
+    {
+      "case": "positive.ts",
+      "status": "graded",
+      "task_pass": true,
+      "checks_passed": 26,
+      "checks_run": 26,
+      "source_sha256": "61ea2b03ed84bd67c085abef4cc8578cabad870a0afb1f960b6270e16d96098f",
+      "selected_json_sha256": "e789406da861d4bebb9a6735ea0e7a72736064ffcb7787201649ee204e7406f0",
+      "all_frozen_checks_reached": true,
+      "isolated_status": "exited",
+      "isolated_returncode": 0,
+      "outcome_sha256": "0eb1e3066e8cad12b7233fd72b4fd834f708d5add992830f4f9dba981bd9e21c",
+      "expected_control_met": true
+    },
+    {
+      "case": "strict-negative.ts",
+      "status": "graded",
+      "task_pass": false,
+      "checks_passed": 25,
+      "checks_run": 26,
+      "source_sha256": "356af639f672a55ac98e2e928de7e4db355478137f85d4a9a46db02c782248e9",
+      "selected_json_sha256": "95dcb4566d833c4fe6aec1f9eb373ae66dba575f7b08ba19b4981a46a81c7728",
+      "all_frozen_checks_reached": true,
+      "isolated_status": "exited",
+      "isolated_returncode": 0,
+      "outcome_sha256": "b91a4cda07ff482f32270a58f2e00ee670ff264b3e3cc26a67d0ec51617e4a18",
+      "expected_control_met": true
+    }
+  ],
+  "all_controls_met": true,
+  "provenance": {
+    "results-a/control-results.json": "aea24fe6bee5ee82d44c1804436bbcd7675165d082cadc2183bb8e0f504fcf30",
+    "run_ts_controls_prepared.py": "ba89b313e9a77cd49f7653e6b7855cb9e61c07275a67c9fc4d147f9c22239111",
+    "positive.ts": "61ea2b03ed84bd67c085abef4cc8578cabad870a0afb1f960b6270e16d96098f",
+    "strict-negative.ts": "356af639f672a55ac98e2e928de7e4db355478137f85d4a9a46db02c782248e9",
+    "typescript-files.prepared.json": "a150ef7268b54a6573beceedb3ad65d52c3d8e375e3202ee56eda51ecc7ccc78",
+    "results-a/positive/probe.json": "b866f13cb5b412ec2e8d413fa3901a712a09374c52767d371f57e34226593cf6",
+    "results-a/positive/compiler-probe.json": "eacc13afa59796978b4215cf099c63cefbec3c4cf882e45fbda98a26703833b8",
+    "results-a/positive/outcome.json": "0eb1e3066e8cad12b7233fd72b4fd834f708d5add992830f4f9dba981bd9e21c",
+    "results-a/strict-negative/probe.json": "b866f13cb5b412ec2e8d413fa3901a712a09374c52767d371f57e34226593cf6",
+    "results-a/strict-negative/compiler-probe.json": "eacc13afa59796978b4215cf099c63cefbec3c4cf882e45fbda98a26703833b8",
+    "results-a/strict-negative/outcome.json": "b91a4cda07ff482f32270a58f2e00ee670ff264b3e3cc26a67d0ec51617e4a18"
+  },
+  "limitations": [
+    "Fixed maintainer-authored infrastructure controls, not model answers or scores.",
+    "Existing WSL bubblewrap only, selected inputs and compiler/runtime read-only, private writable temporary output, network namespace isolated.",
+    "TypeScript5.9.3 compiler is distinct from historical Windows7.0.2; preserve comparator version.",
+    "8192MiB address-space ceiling is virtual, not measured physical allocation; controls do not establish compiler correctness for all inputs.",
+    "No compile-cache error observed in these two controls; prospective cache concerns remain hypotheses."
+  ]
+}

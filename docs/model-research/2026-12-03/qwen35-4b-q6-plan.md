@@ -1,7 +1,20 @@
 # Qwen3.5-4B Q6: independently qualified source and control plan
 
-3 December2026. **Reviewed source adopted and offline tests pass; no full weights, native load,
-quality score or editor result.** This is the small4B Qwen3.5 checkpoint,
+**Latest native evidence,3December:** see the
+[standalone measured report](../../tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md).
+Q6 CPU4K cold/repeat hi completes3.406/3.438s. Actual files:6/6reads,
+7/9facts,6/8correct grounded fact/citation pairs; Indic4/6strict,JSON6/8,
+isolated codefix7/9. An initial common-coding attempt is rejected before loading
+at2.966GiB available commit; a later fresh attempt finishes normally. Its
+isolated common results are intervals72/105, TTL5/34 and merge4/8; pool reaches
+the output limit and remains unscored. All three graded whole tasks fail.
+All earlier "pending" descriptions below are the retained source-plan snapshot,
+not a claim that these completed native collections remain unrun. Larger-context,
+GPU and remaining quality/editor controls are still open; checklist incomplete.
+
+3 December2026. **Reviewed source adopted, offline tests pass and full Q6 weights
+are now independently verified on physical E:. Native load, quality and editor
+results remain pending.** This is the small4B Qwen3.5 checkpoint,
 not a claimed local Qwen4 release. It follows useful completion/reporting of
 the current Qwen9 candidate in the
 [fifty-model campaign](fifty-model-campaign.md).
@@ -135,16 +148,16 @@ separate requirements.
 | ID | Work/change | Fresh gate proposal | Required exit evidence |
 |---|---|---|---|
 | B00 | Done: adopt reviewed contract/catalog/profile/dispatcher and source fixtures | Engine stopped; offline validation window |14graph/dispatch tests pass; full312public suite passes33.619s; actual-profile/source pins reviewed |
-| B01 | Download exact Q6 to physical E model target; full hash | Engine stopped; sufficient disk for exact file and receipts |Full3,525,956,768bytes and expectedSHA; no junction; compare actual full-file header to reviewed426/template/scalars |
-| B02 | CPU4K cold/repeated bare hi |8RAM/3.25commit/1024VRAM |≤600s per greeting; native allocations, no repack, EOS/template/token calibration, normal owned stop/no event |
-| B03 | Same profile file-probe and Indic | Same gate, recompute from B02 pressure |Actual reads/facts/citations/JSON/defaults and exact paths; no whole score for incomplete output |
-| B04 | Same profile four frozen common coding tasks | Same gate; request2048out/1200s |Complete source review, then stopped-engine isolated grading; screened tasks remain unscored |
+| B01 | Done: exact Q6 downloaded and independently full-hash verified on physical E: | Engines stopped; initial authorization passes9.107RAM/4.035commit/5395VRAM |Full3,525,956,768bytes and expectedSHA; actual426-tensor/header/template/scalars match; private qwen4-authorization-a/authorization.json |
+| B02 | Done: CPU4K cold/repeated bare hi |8RAM/3.25commit/1024VRAM |3.406/3.438s; actual128MiB attention/50.25MiB recurrent; normal owned stop/no event |
+| B03 | Done: same profile file-probe and Indic | Same unchanged gate |6/6reads,7/9facts,6/8grounded pairs; Indic4/6strict,6/8JSON,7/9codefix; human translation pending |
+| B04 | Collected/graded: same profile four frozen common coding tasks | Same gate; request2048out/1200s |Intervals72/105,TTL5/34,merge4/8: observed failures. Pool output-limited/unscored; first pre-load rejection preserved |
 | B05 | CPU4K actual1K-input context cold/repeat/edit/omitted variants | Same gate |Actual rendered/native token counts, reuse and correct changed facts/UNKNOWN; no actual file-read credit for inline delivery |
 | B06 | CPU0 context4K→16K only |8.5RAM/4commit/1024VRAM, provisional |Greet then1K/4K/8K/12K targets with unchanged fixture budgets and no context shift; measure512MiB attentionKV and state |
 | B07 | Native thinkingfalse→true at matched16K | B06 after actual pressure reviewed |Extend template/CLI contract first; equal requests/budgets, separate reasoning/final timing and incomplete output |
 | B08 | Q6 CPU0→GPU2 at4K |8RAM/4.5commit/2048VRAM, provisional |Expected581.428MiB selected stored spans incl GPU tied-output embedding; verify native buffers, WDDM commit, same useful answers |
-| B09 | Conditional GPU2→6 at4K |8RAM/5commit/2560VRAM, provisional |Expected938.281MiB spans; benefit and headroom justify progression; no inherited quality grade |
-| B10 | Conditional GPU6→30, then33 |8RAM/7commit/5120VRAM; then7.5commit, provisional |Actual device/commit margins first. Source spans3079.404/3352.154MiB. These4B layer limits differ from original80B estimates; no automatic full-GPU load |
+| B09 | Conditional GPU2→8 at4K |8RAM/3328MiB VRAM provisional; new commit gate TBD from actualGPU2 telemetry |1120.115MiB selected tensor spans; same frozen greetings/TTL/merge; no inherited quality grade |
+| B10 | Conditional GPU8→16→28 at4K |8RAM; provisional4096/5120MiB VRAM; new commit gates TBD after lower arms |1833.823/2904.384MiB spans incl tied-output duplication. Maximum28; native buffers and measured WDDM/host cost required before admission |
 | B11 | Q6→Q8 at same chosen placement/context |Recalculate; Q8 adds956,446,720B |Independent header/type/template review and full file hash; same fixtures/controls; report improvements and regressions |
 | B12 |16K f16→q8 KV only; then useful32K/64K/128K |New cache/source/native gates, not preapproved |Measure actual allocation, occupied tokens, prefix reuse, beginning/middle/end and changed-source accuracy; preserve CPU latency costs |
 | B13 | Native supported image understanding |Separate projector/runtime/image budget |One synthetic document/UI image first; OCR/fields/evidence/abstention separate from text-code scores |
@@ -153,6 +166,27 @@ separate requirements.
 
 These are staged controls rather than an exhaustive Cartesian product. Stop
 deep tuning if quality is clearly unsuitable and record every deferred arm.
+The revised GPU ladder supersedes the earlier6/30/33-layer proposal; no old
+measured result or frozen profile is changed. Root independently recomputes
+2/8/16/28 selected spans from the pinned426-tensor header. This runtime counts
+the output as an offloaded layer:28 selects blocks5–31 plus output, while the
+input embedding stays CPU. Output needs a separate497.314MiB tied embedding
+copy on CUDA. These source-derived spans are not actual backend allocations
+or host-commit charges. Keep CPU KV fixed; measure GPU2 private/system commit,
+native buffers and whole-device memory before creating the larger contracts.
+Do not automatically charge all GPU bytes as private host RAM, or subtract them
+from CPU commit. Actual driver/workspace costs and desktop changes remain.
+
+Run the full12 suite on a useful qualified placement rather than every ladder
+step. Its separate16K clone must pass greeting and actual context/edit/omission
+checks before live VS Code. Reuse the owned normal portable frontend with a
+fresh4B configuration/workspace so the sealed9B client evidence stays intact.
+Read tools may be Automatic; editing requires root inspection and the normal
+Ask approval for only expected synthetic paths. Terminal execution remains
+excluded. Record I01 greeting, I02 instruction chain, I03 source/tests edit and
+I04 changed-file/history behavior separately, including actual request budgets.
+The observed9B commit drop cannot be assigned solely to VS Code; paired-client
+memory planning is an estimate, not an adopted new gate or a measured culprit.
 Do not bypass a coding capability filter or repair an answer before frozen
 grading. Longer accurate diagnostics must be separately labelled; retain the
 original1200second comparison and600second bare-greeting limits.

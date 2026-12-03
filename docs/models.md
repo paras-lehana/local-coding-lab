@@ -1,5 +1,15 @@
 # Models: results, configurations and individual records
 
+The new [Qwen3.5-4B Q6 record](tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md)
+contains actual CPU4K results: hi3.406/3.438s;6/6file reads but7/9facts,
+6/8grounded fact/citation pairs; Indic4/6strict,6/8JSON, codefix7/9isolated.
+Timeout precedence, exact Hindi literal and missing/None defaults fail. This is
+the18th observed trained checkpoint, not a completed expanded checklist.
+Its common screen subsequently grades intervals72/105, TTL5/34 and merge4/8;
+all three completed tasks fail. Pool is truncated and unscored. Full12 and
+live editor coverage remain open, so the artifact is retained.
+Current canonical ledger counts below precede its pending incremental import.
+
 **3 December update:** [expanded campaign](tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md)
 adds evolving metric/configuration coverage, Indic/device candidates and article
 verification. Flint's saved native72K answers are now graded: TS6/6,SQL6/6,

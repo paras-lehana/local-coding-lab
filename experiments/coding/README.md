@@ -148,3 +148,10 @@ python -m unittest discover -s tests -p test_common_coding_reviewed.py
 These contract tests use synthetic receipts and mocked process execution.
 They do not run candidate code, load a model, invoke WSL or replace live
 namespace verification. The separate owned-controller tests cover collection.
+
+For the separately reviewed **full twelve-task** workflow, see
+[FULL12.md](FULL12.md). It requires the exact ordered twelve-task collection,
+whole-final-source approvals and the verified TypeScript5.9.3 closure.
+Every task must have a valid isolated grade for a full12 subtotal; partial
+attempts remain null. The four-task workflow and historical scores remain
+unchanged.
