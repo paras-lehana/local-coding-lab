@@ -1,5 +1,25 @@
 # Models: results, configurations and individual records
 
+**Latest4B continuation:** full-GPU33/CPU4K Q6 now passes TTL34/34 in14.640s,
+but intervals67/105 and merge4/8 fail; pool is output-limited/unscored. A new
+full12 now records one pass/nine failures/two output-limit nulls. Normal Continue greeting connectivity is observed;
+two source-routing workflows loop and are cancelled without finals. Literal
+and forced-tool path controls pass, so the loop's cause remains unisolated.
+Editing and changed-file recovery are not tried after that failed prerequisite.
+The [model record](tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md)
+keeps every configuration separate. Ledger361configs/239seals;18identities,
+0expanded-complete. No production replacement is promoted.
+
+**Latest nativeON continuation:** own Qwen3.5-4B Q6 CPU4K/request512 now completes
+both selected tasks: TTL13/34 and merge3/8,0/2whole-task passes. Uncapped TTL
+returns13/34; its merge has no final at2048output and remainsnull. Both owners
+stop normally/no new monitored event. These measured arms supersede the earlier
+pre-load rejection without deleting it. [512](../reports/2026-12-03-qwen35-4b-q6-cpu4-thinking-cap512-ttlmerge.json)
+and [uncapped](../reports/2026-12-03-qwen35-4b-q6-cpu4-thinking-uncapped-ttlmerge.json)
+retain exact controls, cap traces and separate memory windows. All three complete
+sources are reviewed then isolated; a fresh short CPU16K qualification precedes
+actual IDE tests.18trained identities/0expanded-complete remain unchanged.
+
 **Latest measured continuation:** the[4B Q6 CPU16K context attempt](../reports/2026-12-03-qwen35-4b-q6-cpu16-context.json)
 stops normally after nine complete cases, an8K-repeat deadline and six unrun
 cases. Seven JSON answers each preserve7/7facts but0/6exact source mappings

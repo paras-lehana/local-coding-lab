@@ -2,6 +2,24 @@
 
 ## 0.13.3 - 2026-12-04 (campaign in progress)
 
+- Add exact original Qwen3-1.7B Q6 dense16K GPU/CPU source contracts and minimal
+  collector dispatch. Nine prepared and six public controls protect model
+  identity, dense KV geometry, native template and admission before hashing.
+  Initial rejected trials stay recorded; actual inference qualification pending.
+
+- Preserve actual normal Continue greeting, two interrupted file-navigation
+  loops and three passing short path controls without claiming an editor edit
+  or complete checklist. Record the full-GPU4B screen's TTL34/34 pass alongside
+  interval/merge failures and unscored output-limited pool. Full12 continuing.
+- Append15reviewed GPU2/native-ON ledger rows after8offline checks and explicit
+  staging/dry/application review:361configs/239seals; all224old seals and346
+  prior configuration objects unchanged. Model count remains18, not361.
+
+- Record actual Qwen3.5-4B nativeON/request512 and uncapped selected coding:
+  capped13/34TTL and3/8merge,0/2whole tasks; uncapped13/34TTL and output-limited
+  merge with no final/null quality. Preserve per-block native cap traces,
+  independent greeting budgets and separate memory windows. No editor promotion.
+
 - Preserve the stopped4B Q6 CPU16K context ladder: nine complete cases, one
   repeat deadline and six unrun. Facts, exact citation format and cache reuse
   remain independent; no complete long-context or live editor qualification.

@@ -1,5 +1,15 @@
 # Qwen3 trained-checkpoint and capacity controls
 
+4DecemberIST continuation: the exact original1.7B Q6 finite16K graph, GPU29
+f16KV and separately authorized CPU0 f16KV profiles are adopted after root
+whole-source/header/profile review. Minimal edits route the existing context,
+file and Indic collectors; coding already accepts all12frozen tasks.9prepared
+controls pass0.040s and6public dense identity/placement regressions pass0.033s.
+Fresh23-source consent/history review is written; actual native admission is
+next. This supersedes the earlier initial2K-only queue, not its rejected runs.
+No model response or observed-count increment yet. See the
+[single model record](../../tasks/2026-12-03-qwen3-dense/qwen3-17b-q6.md).
+
 **10:01UTC CPU-subset follow-up:** actual static25binary hashes/PE/manifest
 pass; a separate2K/q8CPU profile and9focused mocked tests pass source review.
 Fresh admission rejects1.961208GiB availablecommit against2.25required. The

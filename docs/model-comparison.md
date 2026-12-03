@@ -1,5 +1,39 @@
 # Current model comparison
 
+**Latest stopped full-GPU screen:** Qwen3.5-4B Q6, GPU33/CPU f16KV4K,
+native thinking OFF: intervals19.610s/67of105checks; TTL14.640s/34of34
+(whole-task pass); merge12.250s/4of8; pool71.094s/length2048/unscored.
+Decode for the complete tasks is32.27–33.43tokens/s. GPU placement changes
+the numerical execution path as well as speed; this is an observed result,
+not proof of equal outputs or universally better accuracy. The separate
+[full12](../reports/2026-12-03-qwen35-4b-q6-gpu33-cpu4-full12.json) now has
+one complete pass, nine failures and two output-limit nulls; no full score.
+
+Actual normal Continue CPU0/16K/OFF returns READY (wire17.719s, separate API
+2.547s). Both realistic file/preparation workflows repeatedly generate `.clau`
+and are root-cancelled early. Successful returns include AGENTS and the Copilot
+root instructions; no final plan, edit or freshness result follows. Short
+same-instance literal-copy and forced-read controls preserve full paths. This
+rules out a universal copying failure, not the observed workflow failure.
+All incomplete qualities stay null. See the [standalone record](tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md),
+[live evidence](../reports/2026-12-03-qwen35-4b-q6-cpu16-live-ide.json)
+and [GPU screen](../reports/2026-12-03-qwen35-4b-q6-gpu33-cpu4-qualification-coding.json).
+
+**Latest stopped native-thinking comparison:** Qwen3.5-4B Q6 CPU4K ON/request512
+completes TTL201.328s/13of34checks and merge182.234s/3of8,0of2whole-task passes.
+Uncapped completes TTL258.500s/13of34; merge451.734s reaches2048output without
+final text and remains unscored, with null subset total. Both retain the same
+2048total/1200s task limits. The two independent greetings are uncapped1024
+controls83.391/86.297s, not matched to historical OFF64-output greetings.
+[512 evidence](../reports/2026-12-03-qwen35-4b-q6-cpu4-thinking-cap512-ttlmerge.json),
+[uncapped evidence](../reports/2026-12-03-qwen35-4b-q6-cpu4-thinking-uncapped-ttlmerge.json).
+The stopped log verifies two512 activations/exhaustions/forced endings, not a
+trained ultra-effort level or measured per-task reasoning count. All three
+complete unchanged implementations receive isolated checks after full source
+review; no hidden reasoning or incomplete answer executes. No broad ranking,
+expanded checklist or editor pass follows. Current-source CPU16K target1024-only
+qualification is collecting before the actual dedicated VS Code workflow.
+
 **Latest stopped context continuation:** [Qwen3.5-4B Q6 CPU16K](../reports/2026-12-03-qwen35-4b-q6-cpu16-context.json)
 completes nine cases;8Krepeat reaches600s and six later variants remain unrun.
 Seven JSON answers each return7/7typed facts but0/6exact citations due to

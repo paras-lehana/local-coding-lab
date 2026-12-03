@@ -2,6 +2,127 @@
 
 > Last updated:2026-12-04IST. Times below are explicitly UTC. Latest receipts supersede older active queues.
 
+21:00UTC source checkpoint: after sealing current4B evidence, root adopts the
+exact1.7B dense graph/header and two finite16K profiles plus three minimal
+dispatcher changes. Old source bytes and actual before/after hashes retained.
+9prepared controls pass0.040s,6new public identity/geometry regressions pass
+0.033s; full public suite362passes29.294s. Link check1309/0, public audit924/0,
+five PowerShell files parse without errors. Fresh23-source single-profile
+review retains the17:39 baseline and both historical/recent event ranges;
+unchanged7GiB GPU commit admission is being evaluated. No new trained response
+yet, no automatic fallback or reduction of any admission/stop floor. Publication
+is a checkpoint during continuous work, not a request for owner continuation.
+
+Fresh1.7B GPU16K authorization now passes after complete artifact/header/runtime
+verification:12.575954GiB availableRAM,8.043247GiB availablecommit,6536MiB free
+VRAM. All23reviewed sources remain exact; no engine starts in authorization.
+Staged byte validation confirms662hash-sensitive Git blobs exactly match their
+working evidence, and CR-aware whitespace validation passes. Native qualification
+is next; no quality score is borrowed from the4B model.
+
+20:50–20:57UTC full-GPU full12 stops normally/no new event. Ten complete source
+answers are whole-read then isolated: TTL34/34pass; nine other completed tasks
+fail; CSV/pool length2048 remain unscored. All10namespace probes and strict
+compiler probe pass. Initial compiler-parent directory is rejected before any
+candidate executes; unchanged source reruns with the reviewed lib directory.
+Full12 numeric exportb75d9937..., GPU screen5c150ad6... and actual normal
+Continue59b3c5c7... are reviewed and copied byte-exact into reports. The UI
+export checks actual returned UTF8 source against the fixture files, native
+stop/normal frontend close,135source hashes and ten unchanged files. Exact UI
+latency/unfinished workflow quality/physical KV growth stay null. Documentation
+checklist is reviewed; experimental checklist remains incomplete, no retirement.
+Next distinct1.7B dense baseline can proceed after current source freezing.
+
+20:27–20:52UTC continuation: the owned normal Continue/native session stops
+normally, no new monitored event. READY is visible, but I02 and I03P repeat
+invalid `.clau` read/list calls and are cancelled early (not1200s deadlines).
+No final answer or editor-produced patch; edit/freshness remains unrun. All ten
+workspace files remain unchanged. Same-loaded-instance short literal-copy and
+forced native tool controls preserve full paths; no universal copying defect
+or isolated cause is established. UI wire serialization differs from the frozen
+I02 question only in blank-line/terminal-newline handling; no frozen score.
+
+The fresh unchanged7GiB-commit GPU33/4K admission succeeds after normal frontend
+close. Its short context controls preserve7/7facts but0/6exact citation paths;
+observed slot4096 is capacity, not tested4K retention. Its common-four attempt
+stops normally: intervals67/105,TTL34/34pass,merge4/8; pool length2048/null.
+Root reads all three complete sources before existing isolated WSL grading;
+all namespace probes succeed. Full12 under the same profile is now collecting
+in fresh root-k-a. One first command uses an invalid task identifier and is
+rejected before creating output/loading; corrected frozen ID is ts_validation.
+
+The15row GPU2/ON ledger append passes8tests in10.391s, fresh staged review,
+dry admission and explicit application. Indexad834069..., datadfa2d9c4...;
+96groups/361configs/239seals/153metrics/32dimensions/227columns. All224prior
+seals,346whole configurations,96headers,80legacy references and frozen CSV
+remain exact. Initial test output's completion was not captured; its completed
+process was checked before the logged rerun. No other public test suite has
+yet run for this checkpoint.18trained identities/0expanded-complete persist.
+
+20:04–20:11UTC actual4B live Continue progress. The fresh CPU16K/current-source
+qualifier finished normally at19:38UTC: all four1K controls complete, correct
+facts/edit/UNKNOWN, exact citation-prefix defects retained; this qualifies the
+observed16K slot, not16K retention. Two combined-editor admissions were below
+the unchanged5.25GiB spare-commit gate (one early snapshot was not saved).
+Root preserves a stale preparation-manifest pin failure, verifies all ten
+fixture files and corrects only the private preparer's pin/unique claim.
+The dedicated normal VS Code/Continue window is root-owned; no owner drafts or
+credentials are copied. Built-in Copilot is disabled only in this disposable
+profile; memory savings from that setting alone are not established.
+
+Owner-authorized safe cleanup reviews the signed, hidden EA client and five
+renderers, their exact births/paths/parents and unchanged sampled I/O. Only the
+client PID7844 is stopped; all five renderers exit with it. The background
+service remains untouched. Available commit subsequently measures5.837GiB;
+fresh paired admission passes5.922GiB, with native recheck6.076GiB.
+No browsers, editors, other agents, clocks or system settings are changed.
+
+Actual normal Continue Chat now visibly returns READY: its own wire request
+takes17.719s/550input/2output, distinct from bare API2.547s/13input/10output.
+The separate automatic title request takes2.796s and is not greeting time.
+Root corrects the Move View selector through observed DOM controls, retaining
+the failed action. Actual settings confirm only read tools Automatic, editing/
+terminal/network tools Excluded and no MCP servers. The I02 fill check stops
+on CSS paragraph-spacing differences; root preserves the draft, verifies exact
+paragraph text and submits once. Continue's actual wire removes blank lines
+and the terminal newline, so this is a recorded UI-serialization variant,
+not an exact-byte frozen-quality run. File-reference collection is in progress;
+no file/edit/freshness score or completed checklist is claimed.18identities/0complete.
+
+19:27–19:34UTC own4B thinking pair stops normally/no new monitored event.
+Root reads every complete final and pinned budget source/actual stopped trace,
+then authorizes only three delivered implementations for existing isolated WSL
+checks. All probes pass: capped TTL13/34,merge3/8,0/2whole tasks; uncappedTTL
+13/34,merge2048output/no final451.734s unscored. Original report16tests has one
+synthetic FileExistsError (15pass,2.748s); separate four-line per-arm fixture
+derivative preserves the original and passes16/16in2.582s. Production modules
+unchanged.38-source root lock60ff9ccd...; reviewed numeric exports0f4f37dc.../
+1e38299f... are copied byte-exact into reports. Raw reasoning never executes.
+
+Fresh CPU16K current7e authorization passes11.704GiB RAM/6.685780GiB commit/
+6377MiB freeVRAM, after20source review and both old/recent event ranges initially
+and finally. New target1024-only qualifier collecting under owned exec40139;
+does not borrow the partial ladder. Fourteen exact source/scope/policy tests
+pass0.060s. The finalized116-row prospective IDE inventory36f68b88... keeps
+the107parent inventory immutable and permits only module/test substitutions;
+actual source/IDE admissions and frontend still pending. No model retired.
+
+19:04–19:13UTC actual own4B nativeON cap512 completes both frozen selected
+questions, then stops normally (launcher0/no new monitored event). Load9.735s;
+uncapped bare-hi83.391s, first final79.266s. TTL201.328s/916output and
+merge182.234s/835output both deliver final source. Root reads both whole finals;
+TTL can exceed capacity, merge mishandles null/arrays/cloning. These are source
+observations, with isolated scores pending. Installed runtime budget semantics
+and stopped log reviewed: two512 activations, two exhaustion/forced-completion
+events. Aggregate trace is not a measured per-task reasoning-token count.
+Root starts the separately owned uncapped2048-total arm at19:13UTC; load8.703s,
+bare-hi86.297s, first final82.922s,381output. Coding is still collecting.
+No tests, generated-code execution, downloads or source hashing overlap it.
+Agents prepare only small source derivatives for stopped-run export, current
+CPU16K live VS Code binding and the next dense candidate. Root identifies a
+stale public-test pin in the prospective IDE binding before admission; exact
+two-source replacement review remains due. Model18/checklists0 unchanged.
+
 18:45–19:02UTC actual GPU2 follow-up: both selected answers complete and root
 reads whole TTL fence0/JS final before existing WSL grading. Both namespace
 probes pass; TTL14/34/merge4/8,0/2whole-task passes. Whole times205.218/70.891s.

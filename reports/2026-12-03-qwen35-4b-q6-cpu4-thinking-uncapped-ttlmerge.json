@@ -1,0 +1,494 @@
+{
+  "schema": "qwen35-4b-thinking-ttlmerge-reviewed-v3",
+  "reviewed_utc": "2026-12-03T19:30:56.682149+00:00",
+  "run_id": "qwen4-q6-cpu4-thinking-uncapped-root-i-a",
+  "fixture_id": "frozen-coding-v1-ttlmerge",
+  "cohort": "qwen35-4b-q6-cpu4k-native-thinking-ttlmerge-v1",
+  "run_arm": "uncapped",
+  "raw_parent_cohort": "qwen35-4b-q6-cpu4k-native-thinking-ttlmerge-v1",
+  "raw_child_cohort": "qwen35-4b-q6-cpu4k-native-thinking-ttlmerge-v1",
+  "identity": {
+    "model": {
+      "repo": "unsloth/Qwen3.5-4B-GGUF",
+      "revision": "e87f176479d0855a907a41277aca2f8ee7a09523",
+      "filename": "Qwen3.5-4B-Q6_K.gguf",
+      "bytes": 3525956768,
+      "sha256": "fdedd781c9ce676ab66b018ca247ff78e8a33c98098a822c1e2d5075e7718f66"
+    },
+    "profile": "qwen35-4b-q6-cpu0-cpukv4k-thinking-no-repack",
+    "profile_sha256": "33051c5233945c5975cf9e87fa8ecf02fe97abf7eaa8f92ab93f1fa77c640f97",
+    "configured_context_tokens": 4096,
+    "native_context_tokens": 262144,
+    "template_kwargs": {
+      "enable_thinking": true
+    },
+    "reasoning_effort": null,
+    "runtime_source_commit": "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
+    "runtime_manifest_sha256": "ae877df158060a1ff29f0696c152201667b14d5a3add3ecf05e89f7a8189e0e3",
+    "runtime_binary_sha256": {
+      "cublas64_12.dll": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c",
+      "cublasLt64_12.dll": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+      "cudart64_12.dll": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc",
+      "ggml-base.dll": "83118add5514f7783bd58d49e05e9a6ac6387c44035445fd56c887b08b67e586",
+      "ggml-cpu-alderlake.dll": "c35ef7550b3d1c8f0ea0fcfeb1fd03ebe982f91fb979fa55ebdb2fc0ee8d66d7",
+      "ggml-cpu-cannonlake.dll": "1b46b95e52fe8ac006e80e9ff77e077b04418ce5b4f002f945c5e922fc6345f6",
+      "ggml-cpu-cascadelake.dll": "030898f59aaf773ec79ad77e60f26f254a763692e2c549ce17dd0a0accb0d0d2",
+      "ggml-cpu-cooperlake.dll": "605772b0ebffaaa699161df4541dc62474460d30acb82550c0afc16010b60ca6",
+      "ggml-cpu-haswell.dll": "fc8bd2dc36c47d12d929fa29a6c4c721a5323dfa22d80ff9e44a32d23a3231fc",
+      "ggml-cpu-icelake.dll": "1d9fe795917be49fc1831f3892cadbe82c64dd7ee20c2855dfeee385a4dfb945",
+      "ggml-cpu-ivybridge.dll": "0e35bec153581be1dedd04fe6ec72ba25941cab52f36d2f5cff27a75e652ac9e",
+      "ggml-cpu-piledriver.dll": "af5863190ed43e19dd47e890d9e13f22eaa693f5ab12fc7fc8354027f84b23e1",
+      "ggml-cpu-sandybridge.dll": "906ff0368813580ce31c236813f2663bbc6bf8607e1537f57ceee2804db793c4",
+      "ggml-cpu-sapphirerapids.dll": "c55031a8f3923f6894c088f9a1fe50fb50e2ea70f7277aa1fb865f28fb47a792",
+      "ggml-cpu-skylakex.dll": "a905a137d3b8edd7f4f02297504b6abc722a8742392a8128e78fc3d4df0d6061",
+      "ggml-cpu-sse42.dll": "5b90725f323e8beb589ebea3c2eea19c5d44b84f88d8a3239e9182e63c17708a",
+      "ggml-cpu-x64.dll": "9bd69dea6d503a625930ee1df6057859fe5eb44be14cc87dc271c6ac3cef55db",
+      "ggml-cpu-zen4.dll": "e4f48c52ddceb132e68732a7889aaa9b5d7f82ec000a7faac92437fe88b16038",
+      "ggml-cuda.dll": "2a236ec493a338827e09bc9960a0f2659a8d26a7f6df5ee3bddcc5537dac39c0",
+      "ggml-rpc.dll": "a56dcf6b394b03ede72076bb454897b4828600008a33b45a998519da77f89e21",
+      "ggml.dll": "fc1770d5b736a9c8c5b8f4285740a2f4b2d1bbcb4c95f3a36dbacb5a450c2d60",
+      "libomp.dll": "a12116ba72d1d6820407cf30be23da04ce79d6bb8a71a5ee71759c5a1faa6f1c",
+      "llama-batched-bench-impl.dll": "45e6fc3a1aeb7097a0b10e4d5d2287e4cb4817b604dd0a5f728b7cc2d4bf392a",
+      "llama-bench-impl.dll": "e861cd44526c746538f05a2b955fbadcc13a544dcd3b6788e3bb65975e298cb3",
+      "llama-cli-impl.dll": "8b1474e8fef6f7841c26f77e6ddfcbea51b739add3808e788222a2086988522c",
+      "llama-common.dll": "47b6c70c48826864d42395af19957b6c37d141ce3bcf807b924ffa6dc49723b4",
+      "llama-completion-impl.dll": "d2d79f2f6f6fee0d07c02488160b6abbe3ae711760a80a546298d83b9d11ef4e",
+      "llama-fit-params-impl.dll": "97bec3b7e91b71823d072e6ac1fab7ed2c96b12b49140d541bd953b8b91d84a7",
+      "llama-perplexity-impl.dll": "86c1197fb8fc076fa3067d1ab8b4c00148fda80f95e16e8c5a0ed712fb636346",
+      "llama-quantize-impl.dll": "88d9761b9fe8c2563bf9d318c949a14d7d261de7dd5fb2b883c04efc866ce965",
+      "llama-server-impl.dll": "d0966b37e2042a6a5ab94cb9fa13e500c0ce404668dd5ec318ac93d937c07358",
+      "llama-server.exe": "342205d726c0d897c6f8f968f3ef10dabf430b14e674c6418287b59ac7feec3d",
+      "mtmd.dll": "43415ed750982827b264c513f118ecf4f0039cd8598577dd7aceae3e52c357bb",
+      "llama.dll": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",
+      "llama.stock.dll": "2fadbe0fee0b91e79ed01adf132b50d42b5e9ccd3fb6e3e1600770d8b2af5652"
+    },
+    "server_args": [
+      "--gpu-layers",
+      "0",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "32",
+      "--ubatch-size",
+      "32",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "f16",
+      "--cache-type-v",
+      "f16",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--reasoning",
+      "on",
+      "--reasoning-format",
+      "deepseek",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "header_sha256": "0106d7cc0d78176b2b729b5a69b48c207896708e23a6c585f362f1016d2f4f53",
+    "chat_template_sha256": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67",
+    "controller_code_hashes": {
+      "local-data\\2026-12-03-autonomous\\qwen4-thinking-freshness-prepared-v3\\run_qwen4_thinking_candidate.py": "c70bf44b6303bdcaefd0a9e68930e982d58b253ca85d58cad296336f8b38ba7f",
+      "scripts\\run_indic_candidate.py": "4cf09217d40dca117c6897c113c6dfa6bd6c663a729ce52dae1663c0ce1c76e2",
+      "scripts\\run_context_ladder_candidate.py": "437e55c893c2d8c2eb1d555439b4af92ddbb80c127d2eb5656de19252a0da161",
+      "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+      "local-data\\2026-12-03-autonomous\\qwen4-thinking-freshness-prepared-v3\\collect_qwen4_thinking.py": "ab96f47343d723028432f95072cd6efb056ef2ce4956edf16f7fd7816ad2ea09",
+      "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+      "scripts\\gguf_metadata.py": "d957833c7043a756821a1df7585663f4d2f6c9b8a9cccebcb97bb2e7efecf8cf",
+      "local-data\\2026-12-03-autonomous\\qwen4-thinking-freshness-prepared-v3\\qwen4_thinking_prepared.py": "3cb55b039c925fc78fec64abcb48f209b2df73d8a8b57cc2a8e61d7b19c31605",
+      "scripts\\qwen35_4b_graph_contract.py": "6836ce19292848ab99db8f2816ec7f3f23b8f5a944c6678f06f419c858ec9a01",
+      "local-data\\2026-12-03-autonomous\\qwen4-thinking-freshness-prepared-v3\\profile.proposed.json": "33051c5233945c5975cf9e87fa8ecf02fe97abf7eaa8f92ab93f1fa77c640f97",
+      "scripts\\run_coding_candidate.py": "8b20fd34109c29d4657bb7e93d250cedf149344a0208f0575774cb37f254c2c0"
+    },
+    "controller_code_hash_verification": {
+      "normalized": {
+        "local-data/2026-12-03-autonomous/qwen4-thinking-freshness-prepared-v3/run_qwen4_thinking_candidate.py": "c70bf44b6303bdcaefd0a9e68930e982d58b253ca85d58cad296336f8b38ba7f",
+        "scripts/run_indic_candidate.py": "4cf09217d40dca117c6897c113c6dfa6bd6c663a729ce52dae1663c0ce1c76e2",
+        "scripts/run_context_ladder_candidate.py": "437e55c893c2d8c2eb1d555439b4af92ddbb80c127d2eb5656de19252a0da161",
+        "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+        "local-data/2026-12-03-autonomous/qwen4-thinking-freshness-prepared-v3/collect_qwen4_thinking.py": "ab96f47343d723028432f95072cd6efb056ef2ce4956edf16f7fd7816ad2ea09",
+        "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+        "scripts/gguf_metadata.py": "d957833c7043a756821a1df7585663f4d2f6c9b8a9cccebcb97bb2e7efecf8cf",
+        "local-data/2026-12-03-autonomous/qwen4-thinking-freshness-prepared-v3/qwen4_thinking_prepared.py": "3cb55b039c925fc78fec64abcb48f209b2df73d8a8b57cc2a8e61d7b19c31605",
+        "scripts/qwen35_4b_graph_contract.py": "6836ce19292848ab99db8f2816ec7f3f23b8f5a944c6678f06f419c858ec9a01",
+        "local-data/2026-12-03-autonomous/qwen4-thinking-freshness-prepared-v3/profile.proposed.json": "33051c5233945c5975cf9e87fa8ecf02fe97abf7eaa8f92ab93f1fa77c640f97",
+        "scripts/run_coding_candidate.py": "8b20fd34109c29d4657bb7e93d250cedf149344a0208f0575774cb37f254c2c0"
+      },
+      "raw_key_style_preserved": true,
+      "scope": "Exact key/value set; only Windows separators normalized"
+    },
+    "resident_set": {
+      "requested_maximum_gib": 4.5,
+      "maximum_bytes": 4831838208,
+      "flags": 6,
+      "reserve_gib": 3.5
+    },
+    "qualification": {
+      "completed": true,
+      "output_cap_tokens": 1024,
+      "reasoning_budget_override": null,
+      "whole_case_seconds": 86.29699999999139,
+      "input_tokens": 11,
+      "output_tokens": 381
+    },
+    "actual_props_sha256": "ed58c112b09fa3e542f7f0625fdf79bb582eb0eda1710a59a2886b61b0beb04d",
+    "native_probe_sha256": "412fc5a309805d0cba8aea9e974c4c43af5a949ea4632235f3a6f06f9034b3ea",
+    "own4b_native_rendering_proof": {
+      "model_catalog_id": "qwen35-4b-q6",
+      "control_id": "cpu4k-native-on",
+      "enable_thinking": true,
+      "effort_level": null,
+      "embedded_template_sha256": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67",
+      "generation_suffix_sha256": "77e86abe5a0e443dec1a1c5764625e3ea156e97126b4328dd26c1c6f384365b5",
+      "rendered_prompt_sha256": "cf3fd97abdad0aabd815bbf4d516e553666ab8578ab8ab85ffcf17fd9803fab5",
+      "scope": "Actual own4B native /apply-template rendering; no trained high/xhigh or quality claim"
+    },
+    "native_collection_source_review_sha256": "c4db68873d8ffc5b38c38f6ff0d2c836ea97eb7d72ded55b4a5d03b0848c97e0",
+    "authorization_sha256": "a34e42a74234ac3c28a23dab8e127517cc78722f3b7afb7504343fb0375b144c",
+    "consent_history_review_sha256": "eaede37b471fe9d9a75da1ee0df83e364f49d9a35eb81da0788ba6959e330757",
+    "historical_event_baseline": "2026-12-02T15:45:00+00:00",
+    "reviewed_event_baseline": "2026-12-03T17:39:54.113627+00:00"
+  },
+  "stop": {
+    "normal_stop_verified": true,
+    "controller_status": "collection-incomplete",
+    "guard_status": "requested_stop",
+    "new_monitored_hardware_event": false,
+    "stop_sha256": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+    "hardware_stability_claim": false
+  },
+  "controls": {
+    "tasks": [
+      "ttl_lru",
+      "js_merge"
+    ],
+    "output_tokens": 2048,
+    "whole_case_deadline_seconds": 1200.0,
+    "reasoning_budget_tokens": null,
+    "reasoning_cap_semantics": "Per thinking block; not an aggregate agent budget",
+    "greeting_output_tokens": 1024,
+    "greeting_reasoning_budget_override": null,
+    "greeting_deadline_seconds": 600,
+    "temperature": 0.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0,
+    "seed": 73,
+    "cache_prompt": false,
+    "enable_thinking": true
+  },
+  "completion": {
+    "requested": 2,
+    "completed": 1
+  },
+  "behavior_grading_coverage": {
+    "requested": 2,
+    "graded": 1
+  },
+  "subset_task_passes": null,
+  "overall_twelve_task_score": null,
+  "weighted_campaign_score": null,
+  "promoted": false,
+  "load_seconds": 8.703000000008615,
+  "memory": {
+    "sample_count": 237,
+    "counters": {
+      "process_working_set_gib": {
+        "minimum": 0.06137847900390625,
+        "maximum": 3.8332290649414062
+      },
+      "process_private_gib": {
+        "minimum": 0.12115097045898438,
+        "maximum": 0.9806251525878906
+      },
+      "process_peak_working_set_gib": {
+        "minimum": 0.06137847900390625,
+        "maximum": 3.8332290649414062
+      },
+      "ram_free_gib": {
+        "minimum": 7.741355895996094,
+        "maximum": 11.86642074584961
+      },
+      "commit_available_gib": {
+        "minimum": 5.2183685302734375,
+        "maximum": 6.405307769775391
+      },
+      "vram_free_mib": {
+        "minimum": 6101.0,
+        "maximum": 6325.0
+      },
+      "gpu_c": {
+        "minimum": 31.5,
+        "maximum": 36.0
+      }
+    },
+    "literal_buffer_rows": [
+      {
+        "line": 155,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 3352.15
+      },
+      {
+        "line": 176,
+        "device": "CPU",
+        "kind": "output",
+        "reported_mib": 0.95
+      },
+      {
+        "line": 177,
+        "device": "CPU",
+        "kind": "KV",
+        "reported_mib": 128.0
+      },
+      {
+        "line": 188,
+        "device": "CUDA_Host",
+        "kind": "compute",
+        "reported_mib": 8.41
+      }
+    ],
+    "buffer_rows_summed": false,
+    "physical_kv_growth_bytes": null,
+    "note": "Allocated buffers, private commit, resident working set and whole-device/system counters are distinct. Samples can miss peaks; desktop deltas include other applications."
+  },
+  "tasks": [
+    {
+      "task": "ttl_lru",
+      "completion": "complete",
+      "format": {
+        "only_source_observed": false,
+        "source_selection": {
+          "kind": "fence",
+          "index": 0
+        }
+      },
+      "behavior": {
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 13,
+        "checks_run": 34,
+        "all_frozen_checks_reached": true,
+        "expected_frozen_checks": 34
+      },
+      "request_sha256": "738cee127717b3df906694204e6a60d62937a48b85cd6930a9bbb53441b57378",
+      "finish_reason": "stop",
+      "timing": {
+        "wall_seconds": 258.5,
+        "first_event_seconds": 4.875,
+        "first_content_seconds": 171.01499999998487
+      },
+      "usage": {
+        "completion_tokens": 1144,
+        "prompt_tokens": 162,
+        "total_tokens": 1306
+      },
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 162,
+        "prompt_ms": 4833.819,
+        "prompt_per_token_ms": 29.83838888888889,
+        "prompt_per_second": 33.513873812817565,
+        "predicted_n": 1144,
+        "predicted_ms": 253625.097,
+        "predicted_per_token_ms": 221.89422309711287,
+        "predicted_per_second": 4.506651800314541
+      },
+      "collector_timing": {
+        "wall_seconds": 258.5,
+        "first_event_seconds": 4.875,
+        "first_content_seconds": 171.01499999998487,
+        "decode_tok_s": 4.506651800314541
+      },
+      "collection_error_present": false,
+      "response_sha256": "4a60f1983649877ada8d29a031d6b016d501dd92902d35cae506e6fc56924cf2",
+      "delivered_final_text_present": true,
+      "reasoning_present": true,
+      "stream_phase_times": {
+        "first_reasoning_seconds": 4.875,
+        "first_final_seconds": 171.01499999998487,
+        "last_recorded_event_seconds": 258.5,
+        "actual_reasoning_tokens": null
+      },
+      "source_sha256": "dbe3af357eab0974527f54b79b026680225e9f94b29023d0d22cc0977796d02c",
+      "delivered_final_sha256": "d9c7fa0690710445b9363973002b10121c257deeb912d3743edcf6e04fff81e4",
+      "selected_message_field": "content",
+      "namespace_probe_passed": true,
+      "isolation_outcome_sha256": "075d1a2e29723fc041959bc2b327d23923b766d33649e4f8ea903abcbec4d536"
+    },
+    {
+      "task": "js_merge",
+      "completion": "incomplete",
+      "format": null,
+      "behavior": {
+        "status": "unscored",
+        "task_pass": null,
+        "checks_passed": null,
+        "checks_run": null,
+        "expected_frozen_checks": 8
+      },
+      "request_sha256": "936b681130e5eebbc0f02bff6fc0a22968cfdfacb349778b6f9eb6fdf623a178",
+      "finish_reason": "length",
+      "timing": {
+        "wall_seconds": 451.73399999999674,
+        "first_event_seconds": 3.4689999999827705
+      },
+      "usage": {
+        "completion_tokens": 2048,
+        "prompt_tokens": 128,
+        "total_tokens": 2176
+      },
+      "server_timings": {
+        "cache_n": 0,
+        "prompt_n": 128,
+        "prompt_ms": 3426.948,
+        "prompt_per_token_ms": 26.77303125,
+        "prompt_per_second": 37.351019040849174,
+        "predicted_n": 2048,
+        "predicted_ms": 448270.101,
+        "predicted_per_token_ms": 218.9888133854421,
+        "predicted_per_second": 4.5664433015576025
+      },
+      "collector_timing": {
+        "wall_seconds": 451.73399999999674,
+        "first_event_seconds": 3.4689999999827705,
+        "decode_tok_s": 4.5664433015576025
+      },
+      "collection_error_present": false,
+      "response_sha256": "6837a363ec1d300c01374f3efc1767ad06b7db265099b376cadb969189eb083f",
+      "delivered_final_text_present": false,
+      "reasoning_present": true,
+      "stream_phase_times": {
+        "first_reasoning_seconds": 3.4689999999827705,
+        "first_final_seconds": null,
+        "last_recorded_event_seconds": 451.73399999999674,
+        "actual_reasoning_tokens": null
+      },
+      "reason": "incomplete-or-failed-transport"
+    }
+  ],
+  "reasoning_cap_trace": {
+    "line_numbers": {
+      "activation": [],
+      "rearm": [],
+      "exhausted": [],
+      "utf8_wait": [],
+      "forced_done": [],
+      "natural_end": []
+    },
+    "native_observation": {
+      "activation_budget_values": [],
+      "requested_budget_activation_observed": null,
+      "exhaustion_trace_observed": false,
+      "forced_sequence_done_trace_observed": false,
+      "effective_per_task_reasoning_cap_verified": null,
+      "scope": "Native run-level aggregate; greeting is uncapped. Activation, exhaustion and forced-end categories do not identify a task or measure its reasoning tokens. Request-field presence is not enforcement proof."
+    },
+    "server_log_sha256": "f3cb2c77a71559b74eb475894848a812b5b34ae358d47efb4059a2c6875a501a",
+    "scope": "Run-level aggregate only. No automatic per-task attribution, reasoning token count or answer-quality inference.",
+    "actual_reasoning_token_count": null
+  },
+  "provenance": {
+    "review_sha256": "346ece5d43c2fdb553e26ef80798bbd2605e345a6fbbff83aee590755275b52f",
+    "files_sha256": {
+      "owned-coding.json": "9878326b88dc430a432c0b8e815d256a65b5f95cd52014423e1518acdae32bca",
+      "coding/collect.json": "c8650c0d7ab1bb6c9c9239b221c359d4a39967f467af1e8e612b3e17238798b2",
+      "frozen-suite.py": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+      "props.json": "ed58c112b09fa3e542f7f0625fdf79bb582eb0eda1710a59a2886b61b0beb04d",
+      "default-template-probe.json": "412fc5a309805d0cba8aea9e974c4c43af5a949ea4632235f3a6f06f9034b3ea",
+      "reviewed-qwen4-thinking-selection.json": "d68173d5241704a966399250ef457fadf21a94baf3e8a6e2f5f822e602255849",
+      "grading-qwen4-thinking-a/reviewed-grades.json": "6b0e6b5d075a34c9ed926b7a82c7971ee234b4b9745b2f20a12051b9c06efa0d",
+      "reviewed-runtime-manifest.json": "ae877df158060a1ff29f0696c152201667b14d5a3add3ecf05e89f7a8189e0e3",
+      "native-collection-source-review.json": "c4db68873d8ffc5b38c38f6ff0d2c836ea97eb7d72ded55b4a5d03b0848c97e0",
+      "native-authorization.json": "a34e42a74234ac3c28a23dab8e127517cc78722f3b7afb7504343fb0375b144c",
+      "owner-consent-history.json": "eaede37b471fe9d9a75da1ee0df83e364f49d9a35eb81da0788ba6959e330757",
+      "ttl_lru-input.json": "30289f3e25a4ba1c10a615c014df9f7e5755bf97af943eccb40c39161b3e5ce5",
+      "js_merge-input.json": "56ce4da253d60eaf6101f08c53bdf45ee27539f5c9b34a0a4a5131c494231132",
+      "coding/requests/ttl_lru.json": "738cee127717b3df906694204e6a60d62937a48b85cd6930a9bbb53441b57378",
+      "coding/responses/ttl_lru.json": "4a60f1983649877ada8d29a031d6b016d501dd92902d35cae506e6fc56924cf2",
+      "coding/requests/ttl_lru.events.jsonl": "07a4ae26c912f905c3c793ef26c121bb15c515c75a9043e6e1d268eee5b3167e",
+      "coding/requests/js_merge.json": "936b681130e5eebbc0f02bff6fc0a22968cfdfacb349778b6f9eb6fdf623a178",
+      "coding/responses/js_merge.json": "6837a363ec1d300c01374f3efc1767ad06b7db265099b376cadb969189eb083f",
+      "coding/requests/js_merge.events.jsonl": "13d50832e6cb10402c96ef2405556a797621f37acc99d6f500d25343561f13a7",
+      "grading-qwen4-thinking-a/ttl_lru/selected-response.json": "ea243592c873256cce432a907f7693e951ac6731b69be6a61395f2c563947638",
+      "grading-qwen4-thinking-a/ttl_lru/outcome.json": "075d1a2e29723fc041959bc2b327d23923b766d33649e4f8ea903abcbec4d536",
+      "grading-qwen4-thinking-a/ttl_lru/probe.json": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "server/runs/server-20261204-004332/stop.json": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+      "server/runs/server-20261204-004332/server.log": "f3cb2c77a71559b74eb475894848a812b5b34ae358d47efb4059a2c6875a501a",
+      "server/runs/server-20261204-004332/memory.jsonl": "dd05a9d13ffeac0c0a09283b7ba8ffeb5ef664e6b89746f14827cafa84310e86",
+      "server/runs/server-20261204-004332/launch.json": "5f3bd8e0115a5558bdb0d8038b938beee4872360755c1c79a3f5844033e1a1b3",
+      "server/runs/server-20261204-004332/process.json": "c3b57cefef45b1c2addb497753f36c3b80f84a1e6b0783a4b50db3e8077470ba",
+      "server/runs/server-20261204-004332/working-set-limit.json": "9073aec9d29e9c05420a05db144b24c0044b3779c1c0a39989004c7241a017c8",
+      "hi-cold-request.json": "54f9dd24a0363e85ba9c11f9f48bb872863f27b9e646f823595fdd4714a2782a",
+      "hi-cold-response.json": "ecb5bb824984e8f9108cae101a5a9166a4b1a1b9e25c155b0724122a66737b5e",
+      "hi-cold-classification.json": "1a4b3e71b8f3e4b54ad5d37fd4af18bf262930f81d739749dcd8717e5356d0f9",
+      "greeting-input.json": "022e9756fa77117c39850774e89ccfe921ca2e11811828adb30566d5ed74bafc"
+    },
+    "adapter_sha256": "5f8b0ffd0c839a1afa148dce4de59725a65fc4c72efdc7e96941c7a458fed614",
+    "frozen_generic_helper_sha256": "396458ceae2354357464342547d266d4ca5afff50517a4d6b6f05098ea29bfc1",
+    "exporter_sha256": "3f5b8cdc4e90edab6978f7094af528707ba3aa47b408ea1f0fd335377364a239",
+    "source_lock_sha256": "60ff9ccd4ade8611504d5196fb5a67ba4d34e62af7b22743e46a397fdc5f52a7",
+    "native_collection_source_review_sha256": "c4db68873d8ffc5b38c38f6ff0d2c836ea97eb7d72ded55b4a5d03b0848c97e0",
+    "node_sha256": "67ca5783febb8bf85736c79fcdd92c8d6d465a0eb2a082672bcdfa76a506751c",
+    "grader_pins": {
+      "suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+      "python": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+      "javascript": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+      "isolation": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9"
+    }
+  },
+  "limitations": [
+    "Own4B nativeON is fixed. cap512 versus uncapped coding requests differ only in the canonical budget field, retaining2048 total output/1200 seconds. OriginalOFF answers remain unchanged historical controls.",
+    "Reasoning and forced delimiters share total2048 output with final source. Cap re-arms per block and may wait for UTF-8 completion; it is not a trained high/max effort setting.",
+    "Greeting qualification uses uncapped1024 output, differing from originalOFF greeting. Do not label whole-workflow timing as a pure mode comparison. This unreplicated two-task subset is not a broad ranking.",
+    "Two selected frozen development questions, not the four/12-task suite.",
+    "Only reviewed complete final source is graded; reasoning stays private.",
+    "Root separately reviews pinned runtime cap semantics and the stopped native trace; aggregate activation/exhaustion events are not an automatic per-task enforcement or reasoning-token measurement.",
+    "Missing, partial, screened and infrastructure outcomes remain unscored.",
+    "Own426 metadata and actual open-think rendering are verified separately from generic public readiness. No9B427 native attestation is borrowed.",
+    "No general coding, full4K retention, expanded checklist, editor pass or promotion follows."
+  ]
+}

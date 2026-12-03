@@ -1,5 +1,31 @@
 # Local Coding Lab
 
+**Latest GPU/editor findings (4 December IST):** full-GPU Qwen3.5-4B Q6
+finishes the selected TTL implementation in14.640s and passes34/34 isolated
+checks. Intervals67/105 and merge4/8 still fail; the worker pool reaches its
+2048-token output limit and stays unscored. The [fresh full12](reports/2026-12-03-qwen35-4b-q6-gpu33-cpu4-full12.json)
+now finishes: one complete task passes, nine fail, two remain unscored.
+Normal Continue delivers READY, but both file-navigation workflows loop on
+`.clau` and are cancelled early without final answers. Short literal-copy and
+forced-tool controls preserve complete paths; the cause is not isolated.
+Actual editing/freshness remains unrun because source discovery did not finish.
+See the [model record](docs/tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md),
+[live editor evidence](reports/2026-12-03-qwen35-4b-q6-cpu16-live-ide.json)
+and [GPU screen](reports/2026-12-03-qwen35-4b-q6-gpu33-cpu4-qualification-coding.json).
+The coverage ledger now has96groups/361configurations/239sealed attempts,
+153metrics/227columns;18trained identities and0expanded-complete. No promotion.
+
+**Latest thinking comparison:** Qwen3.5-4B Q6 CPU4K nativeON/request512
+delivers both selected answers but fails both whole tasks (TTL13/34checks,
+merge3/8). Uncapped delivers TTL13/34 in258.500s; merge consumes2048output
+without final text in451.734s and remains unscored. The actual stopped native
+log shows512-budget activation/exhaustion; more thinking did not repair these
+implementations. [512 receipt](reports/2026-12-03-qwen35-4b-q6-cpu4-thinking-cap512-ttlmerge.json),
+[uncapped receipt](reports/2026-12-03-qwen35-4b-q6-cpu4-thinking-uncapped-ttlmerge.json).
+Actual normal Continue now visibly returns READY on4B/16K/OFF (own wire17.719s,
+550input/2output). File workflows are interrupted; edit/freshness checks remain pending; no model promotion
+or completed checklist is claimed.
+
 **Latest compact control:** [Qwen3.5-4B Q6](docs/tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md)
 answers CPU4K hi in3.406/3.438s. Its actual-file task reads6/6sources but returns
 7/9facts and6/8grounded fact/citation pairs; Indic4/6strict,JSON6/8, isolated
@@ -14,8 +40,8 @@ citation mappings because they prefix paths with `File: `. Both tested edits
 and omitted-history honesty pass.8Kcold takes592.453s; all cache counters are0.
 The separately stopped GPU2/4K greeting takes6.547/5.235s, slower than CPU4K;
 its selected coding comparison now fails both whole tasks (TTL14/34checks,
-merge4/8). Fuller GPU placement and real
-VS Code coding remain pending. Older counts and prepared-only
+merge4/8). The newer full-GPU and real VS Code observations are above.
+Older counts and prepared-only
 wording below describe prior checkpoints. The latest published coverage ledger
 records96groups/346configurations/224sealed attempts/153metrics across227columns,
 preserving all213prior seals and329prior configuration dictionaries.

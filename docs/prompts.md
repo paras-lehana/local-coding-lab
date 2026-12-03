@@ -2,6 +2,65 @@
 
 > Last updated: 2026-12-03. See the expanded campaign and dated continuations.
 
+Ongoing29 source checkpoint,4DecemberIST: owner scope is unchanged: continue
+normal live VS Code coding and confirmed model records, then next model,
+without approval questions before50distinct observed identities. Current4B
+GPU33 full12 yields one completed pass/nine failures/two unscored limits;
+three sanitized exports are sealed.15ledger rows are adopted without old-data
+drift. Next original1.7B dense16K source/dispatch integration passes9prepared,
+6focused public and362full public tests;1309links,924audited files and5PS parses
+have zero findings. Fresh23-source authority is evaluating current memory;
+no model response counted yet. Actual editor code edit/freshness and bigger
+4B precision/KV arms remain explicitly unrun, with unfinished weights retained.
+
+Ongoing29 continuation,4DecemberIST: latest owner says normal coding must be
+tested in live VS Code, report/checklist confirmed, then continue autonomously
+without further approval before50distinct trained models. Actual normal
+Continue returns READY but both source workflows loop and are cancelled early;
+quality stays null, edits/freshness unrun. Short path-copy/forced-tool controls
+pass on the same instance, narrowing a universal failure claim. Full-GPU4B
+selected coding improves TTL to34/34 while interval/merge defects and the
+output-limited pool remain. A fresh full12 is collecting. Ledger15row append
+is actually adopted after8tests/staging/dry/application,361configs/239seals;
+18trained identities/0expanded-complete. Standalone record is updated before
+any retirement; next dense profile is source-reviewed in preparation only.
+
+Ongoing29 live-editor continuation,3December20:11UTC: latest owner request
+requires normal coding in actual VS Code and checklist/report before moving
+models, without another continuation question. The owned normal Continue
+greeting visibly returns READY (wire17.719s/550input/2output; separate title
+2.796s). API-only2.547s remains separate. Reviewed idle EA client cleanup frees
+capacity; exact client PID closes its five renderers, with service and owner
+editors/browsers/agents preserved. The combined5.25GiB gate remains unchanged.
+I02 is sent once after preserving CSS-innerText validation failure and exact
+DOM paragraph proof. Wire strips blank lines/final newline: explicitly a UI
+transport variant, not identical frozen-quality bytes. Actual file reference/
+edit/freshness remains collecting; model18/checklists0 and autonomous goal unchanged.
+
+Ongoing29 stopped-result continuation,3December19:34UTC: actual nativeON512
+scores13/34TTL,3/8merge,0/2whole tasks; uncappedTTL13/34 and merge length2048
+without final/null quality. Both normal stops/no new monitored event. Root reads
+complete finals and actual cap semantics/traces before approving three sources;
+all fresh namespace probes pass. Corrected synthetic report tests16PASS2.582s
+preserve the original15pass/onefixtureerror2.748s; no model source repair.
+Numeric reports0f4f37dc.../1e38299f... are exported/preserved. Current CPU16K
+authorization passes with6.686GiB sparecommit; new target1024-only qualification
+collects before real VS Code. Fourteen narrow source/scope/policy controls pass.
+No downloaded/admission-only artifact is counted, no checklist is declared done,
+and the goal continues autonomously without another approval question.
+
+Ongoing29 continuation,3December19:13UTC: own4B nativeON cap512 now delivers
+both selected answers and stops normally/no new monitored event. Whole times
+TTL201.328s/merge182.234s; root reads both unchanged complete finals before any
+execution. Cache-capacity and merge null/clone defects are source observations,
+not yet isolated scores. Actual stopped log confirms two512-budget activations
+and forced endings, with per-task reasoning-token counts unmeasured. The
+matched uncapped2048-total arm is now collecting under a separate owned run.
+Both greetings are independently uncapped1024-output controls,83.391/86.297s;
+they must not be called matched to the earlier OFF64-output greeting. No
+tests/graders/downloads/hashes beside inference. Actual18identities/0expanded
+complete; live VS Code and report/checklist remain mandatory before rotation.
+
 Ongoing28 publication checks:354public testsPASS30.957s,853publicfiles/0,
 1,236inline filelinks/0, fivePowerShell parser checks/0,593staged evidence-byte
 matches/0 and staged CR-aware whitespace/0. This is an intermediate continuous

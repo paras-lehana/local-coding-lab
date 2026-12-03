@@ -11,6 +11,11 @@ the large-model throughput claims in the articles.
 
 ### 3 December: measured speed, memory and accuracy
 
+| Learning source | Claim or question | Local evidence | Correction/limit | Next useful check |
+|---|---|---|---|---|
+| Stopped4B Q6 GPU33 screen | Can more GPU use improve this apps-open profile? | TTL34/34 in14.640s; intervals67/105,merge4/8; pool length2048. Complete-task decode32.27–33.43tokens/s | Throughput and one passing implementation do not establish overall coding quality. Different placement also changes numerical execution | Fresh full12 collecting; preserve original CPU and GPU2 scores |
+| Stopped normal Continue4B workflow | Does a working endpoint imply instruction-file reliability? | READY works; two source workflows loop on `.clau`; short literal/forced-tool controls preserve full paths | Early cancellation is unscored; no universal parser, Q6 or KV cause established. Logical prefix reuse occurs in appended tool history | Bounded explicit-path recovery, then actual edit/freshness if source grounding succeeds |
+
 Availability refresh10:42UTC: the bounded official Qwen4 listing is still empty,
 while Qwen3.8 lists six repositories including FP8 variants. The publisher
 describes hosted Qwen4-Max and forthcoming smaller open releases. Community
@@ -21,6 +26,7 @@ No weights, hosted comparison, new model response or quality score follows.
 
 | Related claim | Local evidence | Interpretation / next control |
 |---|---|---|
+| Higher thinking or high-precision weights necessarily repair coding |4B Q6 CPU4K ON/request512 delivers TTL13/34 and merge3/8,0/2whole-task passes. Uncapped gives the same13/34TTL and no final merge after451.734s/2048output; [512](reports/2026-12-03-qwen35-4b-q6-cpu4-thinking-cap512-ttlmerge.json),[uncapped](reports/2026-12-03-qwen35-4b-q6-cpu4-thinking-uncapped-ttlmerge.json) | Actual stopped log shows512 activations/exhaustion/forced endings. This per-block budget improves delivery on this pair, not whole-task correctness. Uncapped missing final remains unscored; neither mode is a trained high/ultra effort setting. Independent1024-output greetings are not matched to oldOFF64-output hi |
 | An identical request necessarily reuses hybrid KV, or slow repeats prove forgotten facts | [4B Q6 CPU16K](reports/2026-12-03-qwen35-4b-q6-cpu16-context.json): nine complete cases,8Krepeat deadline, six unrun. Seven JSON finals each7/7facts but0/6exact citations (`File: `prefix). All cached0; actual log explicitly forces hybrid/recurrent full reprocessing with checkpoints disabled | Retention, exact citation format and cache reuse are separate.8Kcold592.453s includes526.325s prefill. Test checkpoint0→2 separately: source predicts about100.5MiB recurrent payload for two snapshots, not another512MiB attention cache. No checkpoint experiment or physical KV-growth result yet |
 | Any partial GPU offload accelerates an otherwise identical request |4B Q6 GPU2/4K cold/repeat hi6.547/5.235s versus CPU4K3.406/3.438s; actual offload is one repeating block plus output,581.43MiB CUDA weights | One serial short pair, not a general GPU conclusion. Intermediate transfers and placement matter; collect coding and fuller GPU placement separately. A universal28-layer limit from another model is invalid |
 | A capped thinking block necessarily makes code worse, or a larger output cap is itself reasoning effort | Qwen9 nativeON cap512/4096 completes TTL34/34 in442.656s and merge4/8 in389.782s; cap1024/4096 returns34/34 and5/8 in560.750/543.016s. Unrestricted4096 TTL reaches1200.031s without final code; merge unrun | Both capped selected-two subtotals are1/2. More thinking has not established a reliable gain;1024 timing has an incidental desktop CPU confound. OldON2048 changes total allowance too. Matched OFF4096 remains pending; no trained ultra-effort scale |

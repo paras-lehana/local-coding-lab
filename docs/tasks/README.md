@@ -7,7 +7,7 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 | Date | Task | Status | Report |
 |---|---|---|---|
 |2026-12-03|Qwen3-0.6B Q8 capacity control|Artifact/header/source and static CPU subset verified; CUDA/CPU/private hard384 admissions reject before inference; expanded checklist open|[Model record](2026-12-03-qwen3-dense/qwen3-06b-q8.md)|
-|2026-12-03|Qwen3-1.7B Q6 capacity control|Artifact/header/source verified; initial commit gate rejected before inference; no quality score|[Model record](2026-12-03-qwen3-dense/qwen3-17b-q6.md)|
+|2026-12-03|Qwen3-1.7B Q6 dense control|Initial rejections preserved; new exact GPU/CPU16K source/dispatch baselines adopted; native qualification pending|[Model record](2026-12-03-qwen3-dense/qwen3-17b-q6.md)|
 |2026-12-03|Qwen3-4B Instruct2507 Q6|Distinct trained nonthinking checkpoint; full artifact verified; initial commit gate rejected before inference|[Model record](2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)|
 |2026-12-03|Qwen3.5-4B Q6 compact control|Hi3.406/3.438s; actual files6/6, facts7/9, grounded pairs6/8; Indic4/6strict,JSON6/8,isolated codefix7/9. Coding/context/GPU/editor coverage incomplete; no promotion|[Model record](2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md)|
 |2026-12-03|Qwen3.5-9B Q4 small-memory qualification|Hi3.953/4.250s; actual files6/6, facts9/9,citations7/8; Indic4/6(strict punctuation caveat),codefix9/9isolated. Common coding admission-rejected; larger-context/thinking/Q5 pending; no promotion|[Model record](2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md)|
