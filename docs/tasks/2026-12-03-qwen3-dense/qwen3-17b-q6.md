@@ -1,4 +1,120 @@
-# Qwen3-1.7B Q6: next dense control
+# Qwen3-1.7B Q6: fast dense control, weak thinking-off coding
+
+4December2026IST, actual stopped baseline. This checkpoint now establishes the
+19th inference-observed trained identity, not a completed expanded checklist.
+All12 frozen coding answers complete but pass0/12 whole tasks after whole-source
+review and isolated checks. ThinkingON and normal VS Code are next, so the
+thinkingOFF result is not this checkpoint's final quality decision.
+
+**Subsequent measured controls:** nativeON greetings finish0.578/0.547s, with
+visible final content at0.531/0.500s and actual separate reasoning channels.
+The complete uncapped nativeON full12 attempt then delivers **no final code in
+all12cases**: every response reaches2048output in8.156–8.422s. These are12
+unscored output limits, not12wrong implementations or a zero correctness score.
+Actual normal VS Code opens/settles, but the combined load rejects6.182GiB
+availablecommit against7GiB before any model/prompt; the exact owned frontend
+closes normally. No editor quality result follows. Request512 reasoning-block
+cap is the next useful control; weight precision and placement stay fixed.
+
+| Newly sealed evidence | Scope |
+|---|---|
+| [ThinkingON greetings](../../../reports/2026-12-03-qwen3-17b-q6-gpu16k-nativeon-greetings.json) |Own plain-prefix native proof, two complete greeting responses;1024qualification cap differs from OFF64 |
+| [ThinkingON uncapped full12](../../../reports/2026-12-03-qwen3-17b-q6-gpu16k-nativeon-full12-uncapped.json) |All12attempted,0complete/0graded; qualitynull, normal stop;101memory samples, maximum63.84C |
+| [Normal VS Code capacity rejection](../../../reports/2026-12-03-qwen3-17b-q6-gpu16k-live-ide-capacity.json) |Official1.149.0/normal Continue2.0.0 frontend qualified64.719s; no native load or sent prompt |
+| [OFF full12](../../../reports/2026-12-03-qwen3-17b-q6-gpu16k-full12.json) |12complete/12isolated,0whole passes; every frozen check reached |
+| [OFF actual file reads](../../../reports/2026-12-03-qwen3-17b-q6-gpu16k-file.json) |17calls/6sources;4/9facts,1/8grounded; raw CRLF transport kept separate |
+| [OFF Indic](../../../reports/2026-12-03-qwen3-17b-q6-gpu16k-indic.json) |Original strict outcomes preserved, separate8/9isolated codefix and6/6AI translation diagnostic |
+
+Root's source review catches a missing qualification collector pin in the
+prospective133-file UI binding. One explicit immutable collector row gives134;
+eight focused controls pass0.030s, including the real parent-inventory regression.
+The rejected133admission is retained; no model/editor launches under it. This
+source correction does not reduce the resource gate. Only later own nativeON
+graph/profile is adopted, preserving both OFF profile bytes and metadata results;
+eight private mode controls, nine public dense regressions and the complete
+367-test suite pass (29.622s full suite). Optional cap sources are not yet adopted.
+
+| Actual GPU29/16K/f16/OFF result | Observation |
+|---|---|
+| Admission and load |12.576GiB availableRAM,8.043GiB availablecommit,6536MiB freeVRAM; load7.016s in the1K qualification |
+| Bare hi |0.109s stream/0.547s controller, first final content0.062s;13input/12output; separate from real editor latency |
+|1K supplied context |All3JSON answers7/7typed facts; exact citation mappings6/6cold,6/6repeat,0/6middle edit; edit and omitted-history UNKNOWN correct |
+|12K supplied context |12302actual input; all3JSON answers7/7facts, citations0/6cold,0/6repeat,6/6edit; edit and UNKNOWN correct |
+| Actual cache reuse |1Krepeat1021cached;12Krepeat12301cached; edits retain415/6055prefix tokens respectively |
+|12K cold/repeat/edit time |6.328/0.953/3.750s worker stream;7.047/1.531/4.547s controller |
+| Actual six-file tool workflow |17successful read calls,6/6required sources, AGENTS first;4/9typed facts,2/8lexical citation paths,1/8grounded fact+source pair; honest but unsorted inventory |
+| Hindi/strict output |8/8complete;0/6strict deterministic task passes. Several answers use Markdown or prose; do not equate format failures with uniformly wrong meaning |
+| Hindi semantic defects |Incorrectly authorizes backup deletion before checksum verification, leaves null instead of required default, and misses explicit false precedence |
+| Hindi codefix |Original delivered Python fence instead of JSON; unchanged two-line source passes8/9isolated behavior vectors, fails explicitNone fallback; its explanation incorrectly claims that fallback works |
+| Translation |AI reviewer checks all6frozen meaning/literal criteria as passing; required JSON format fails. One short example, no multilingual rank |
+| All12 frozen code tasks |12complete/12isolated,0whole-task passes; no repaired code and no partial/output-limit nulls in this run |
+| Stop/events |Every current baseline run ends with owned normal stop and no new monitored event; this is not a hardware stability certificate |
+
+The [1K qualification](../../../reports/2026-12-03-qwen3-17b-q6-gpu16k-qualification.json)
+and [12K context report](../../../reports/2026-12-03-qwen3-17b-q6-gpu16k-context12.json)
+bind exact profile, own artifact/runtime, request/token/source pins and reviewed
+finals. Each is independently graded using the frozen rubric. Four negative
+admission controls per run reject unapproved reviews, wrong model, unreviewed
+finals and traversal. No filesystem-read credit is awarded for inline context.
+File/Indic/full12 numeric exports are being finalized; raw stopped receipts
+remain under ignored `local-data/2026-12-03-autonomous/`, with exact run suffix
+`root-l-a`. The codefix review/result use `root-m-a`.
+
+| Frozen task | Passed checks | Whole-task outcome |
+|---|---:|---|
+| Interval subtraction |26/105|Fail; gaps and tuple output mishandled |
+| TTL cache |0/34|Fail; expiry/validation contract missed |
+| Dependency order |7/64|Fail; edge/in-degree handling |
+| CSV stream |4/120|Fail; record/stream contract |
+| Weighted scheduling |17/61|Fail; predecessor/optimization behavior |
+| Inventory |3/10|Fail; quantity/type behavior |
+| Multi-file Python |0/15|Fail; Decimal/rounding integration |
+| SQL report |0/20|Fail; schema/column mismatch |
+| SQL islands |0/20|Fail; incomplete interval handling |
+| Strict TypeScript |19/26|Fail; coercion/limit behavior |
+| JavaScript pool |4/11|Fail; work starts before concurrency permits |
+| JavaScript merge |1/8|Fail; object/null/merge behavior |
+
+All12 namespace probes and the pinned strict compiler closure pass. The first
+grading invocation rejects decimal1.7 in the adapter's profile-name regex before
+candidate execution. A narrow safe-name fix plus traversal regressions passes
+24focused tests; the unchanged reviewed sources then reach every frozen check.
+Selected grade adapter SHA`8f4d78b0c2005620473f143ff486451eb8a0b813fa12219720a754e0c041562a`;
+full12 review SHA`24eb2213f2b71d2016552e41a4a06743e1df993c297a65410895538ea2b5b49d`.
+
+Actual native logs report1346.40MiB CUDA model and243.43MiB CPU-mapped model
+buffers independently; tied/output mappings must not be added into an invented
+physical weight total. Dense attention KV is1792MiB onCUDA0, no recurrent state.
+Across the12K run, sampled process working set peaks1.738GiB/private3.719GiB;
+system availableRAM reaches10.884GiB, availablecommit4.109GiB, freeVRAM3147MiB,
+maximum48.75C. These are whole-run samples, not unique model attribution.
+The cache allocation is fixed for the16K slot while logical token occupancy
+changes; physical occupied KV growth remains unmeasured. Configured16K is not
+proved full16K retention, and omitted-history UNKNOWN is not durable memory.
+
+**Current take:** useful fast runtime/context control and simple literal fact
+retrieval. It is presently unsuitable for autonomous instruction-heavy coding:
+all files can be returned yet precedence, citations and executable behavior
+still fail. Q6 precision does not guarantee correct syntax or reasoning.
+Its GPU KV/normal operator placement also differs from the preceding4B CPU-KV
+controls, so speed differences do not isolate architecture or parameter count.
+NativeON must be measured before model rejection; trained high/ultra effort is
+not an established control. Keep weights while those and live-editor checks
+remain pending. No production model is promoted or silently left running.
+
+| Required checklist | Latest disposition |
+|---|---|
+| Identity/provenance |Done full artifact/runtime/header/source verification |
+| Short request/native slot |Done OFF greeting and ON cold/repeat greetings/one16K slot; UI remains capacity-rejected |
+| Instructions/files |Done baseline collection; precedence/citation failures; changed-file actual editor pending |
+| Executable coding |Done all12 baseline collection/review/isolation;0/12passes |
+| Context/memory |Done1K+12K cold/reuse/edit/omission; full16K/native32K, physical occupied-cache growth not tried |
+| Precision/useful tuning |Q6/GPU/f16/OFF and nativeON uncapped measured; request512 next; CPUfallback/KVquant/higherquant not tried |
+| Hindi/USP/modalities |Done8baseline completions, strict and semantic results separated; selected text model has no qualified vision/native image generation |
+| Normal VS Code |Actual frontend opens; native capacity rejection before prompt. File/code/freshness quality untried |
+| Decision/report/rotation |Partial numeric export/checklist; no retirement, no expanded-complete claim |
+
+## Historical preparation checkpoint
 
 Prepared4December2026IST; source integration adopted, native inference pending.
 It does not yet add to18observed trained identities. No production promotion.

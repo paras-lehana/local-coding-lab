@@ -1,5 +1,14 @@
 # Models: results, configurations and individual records
 
+**Latest original1.7B:** [own Q6 record](tasks/2026-12-03-qwen3-dense/qwen3-17b-q6.md)
+records all12complete coding answers/0whole passes,6/6actual instruction sources
+but4/9facts/1of8grounded citations, and complete1K/12Kcontext controls. Hindi
+8complete/0of6strict; separate unchanged codefix8/9isolated vectors and short
+translation meaning6/6AI-reviewed criteria do not repair format failures.
+GPU29/f16KV16K/OFF is measured; ON now has12output limits/no final, while normal
+VSCode native admission rejects before prompt. Request512cap is next.19identities,
+0expanded-complete;51roster candidates. Newer rows are not yet in361/239ledger.
+
 **Latest4B continuation:** full-GPU33/CPU4K Q6 now passes TTL34/34 in14.640s,
 but intervals67/105 and merge4/8 fail; pool is output-limited/unscored. A new
 full12 now records one pass/nine failures/two output-limit nulls. Normal Continue greeting connectivity is observed;

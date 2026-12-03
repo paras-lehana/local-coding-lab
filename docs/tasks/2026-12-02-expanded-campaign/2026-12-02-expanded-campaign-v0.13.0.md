@@ -1,5 +1,15 @@
 # 2 December 2026 expanded model campaign
 
+4DecemberIST update: original1.7B Q6 adds observed identity19. OFF all12code
+answers complete/0whole passes; ONuncapped all12use2048output without final
+code and stay unscored.1K/12Kcontext facts pass but exact citations vary; actual
+six-file workflow4/9facts/1of8grounded. Normal VS Code frontend opens then native
+admission rejects6.182GiBcommit<7 before prompt; exact owned frontend closes.
+Eight reports and the [model record](../2026-12-03-qwen3-dense/qwen3-17b-q6.md)
+retain limitations.19identities/0expanded-complete,51roster targets,361configs/
+239ledgerseals pending newer rows. Request512cap is next before model rotation;
+followed by independently source-qualified Qwen3-4B-Instruct-2507 Q6/q8KV16K.
+
 Status: matched Dhir Q4/Q8 CPU Indic and actual-file-tool diagnostics are reported.
 Q4 completed with incorrect source use; Q8 exhausted4K context without a complete
 answer. The earlier commit admission rejection remains separate. The corrected

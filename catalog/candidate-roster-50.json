@@ -3,7 +3,7 @@
   "review_date": "2026-12-03",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "18 observed trained lineages and32 untried targets. Blocked targets require real replacements before50 tested identities can be claimed. This roster is not a scheduler or launch authorization.",
+  "counting_note": "19 observed trained lineages and32 untried targets in51source-pinned candidates; original1.7B added as an independently source-qualified small capacity control. Target remains at least50distinct inference-tested identities. Blocked targets still require replacements; this roster is not launch authorization.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -2435,6 +2435,54 @@
       },
       "model_report": null,
       "evidence_reference": null
+    },
+    {
+      "roster_id": "M51",
+      "trained_checkpoint_id": "Qwen/Qwen3-1.7B",
+      "name": "Qwen3-1.7B Q6_K GPU29/16K thinking-off; expanded checklist incomplete",
+      "status": "observed-inference",
+      "stage": "response_observed",
+      "source": {
+        "repo": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "url": "https://huggingface.co/Qwen/Qwen3-1.7B/tree/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "license": "apache-2.0",
+        "architecture": "qwen3",
+        "scope": "Previously reviewed pinned publisher metadata; not proof of exact training revision used by quantizer."
+      },
+      "artifact": {
+        "repo": "unsloth/Qwen3-1.7B-GGUF",
+        "revision": "d7f544eead698dbd1f15126ef60b45a1e1933222",
+        "url": "https://huggingface.co/unsloth/Qwen3-1.7B-GGUF/tree/d7f544eead698dbd1f15126ef60b45a1e1933222",
+        "files": [
+          {
+            "filename": "Qwen3-1.7B-Q6_K.gguf",
+            "bytes": 1417755200,
+            "expected_sha256": "6a9cadec4883df6f3efcf337103479dcc6a3efa9f5f8cc64a904dba57808207a"
+          }
+        ],
+        "total_bytes": 1417755200,
+        "scope": "Exact artifact fully verified in own actual native authorization."
+      },
+      "fit_tier": "measured-small-capacity-control",
+      "runtime_gate": "Own GPU16K qualification and complete source/runtime/artifact verification recorded",
+      "test_question": "Can a fully GPU small dense checkpoint follow actual instructions and improve with native thinking?",
+      "checklist": {
+        "status": "incomplete",
+        "artifact_identity": "recorded",
+        "native_response": "observed-see-report",
+        "actual_file_grounding": "baseline-failed-see-report",
+        "common_coding": "full12-baseline0passes",
+        "long_context": "1K-and12K-supplied-context-tested",
+        "useful_precision_and_settings": "nativeON-and-liveIDE-pending",
+        "model_specific_usp": "Hindi-baseline-tested",
+        "live_vscode_latest": "not-tried",
+        "seeds_and_held_out": "not-tried",
+        "report_retirement_review": "pending-for-current-campaign",
+        "full_checklist_complete": false
+      },
+      "model_report": "docs/tasks/2026-12-03-qwen3-dense/qwen3-17b-q6.md",
+      "evidence_reference": "reports/2026-12-03-qwen3-17b-q6-gpu16k-qualification.json"
     }
   ]
 }

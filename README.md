@@ -1,5 +1,16 @@
 # Local Coding Lab
 
+**Latest dense control (4 December IST):** [original Qwen3-1.7B Q6](docs/tasks/2026-12-03-qwen3-dense/qwen3-17b-q6.md)
+completes all12frozen coding answers but passes0whole tasks after isolation with
+thinkingOFF. It reads6/6instruction sources yet returns4/9facts and1/8grounded
+citations. All seven supplied facts survive12302input tokens; exact citations
+remain inconsistent. Native thinking now uses all2048tokens without final code
+on every one of12tasks; all stay unscored. Normal VS Code opens but native load
+fails the unchanged commit gate before any prompt. Request512cap is next. Counts:
+19observed trained identities,0expanded-complete,51source-pinned candidates.
+The configuration ledger remains361configs/239seals pending newer dense/editor
+row append. No promotion. Older checkpoint counts below are historical.
+
 **Latest GPU/editor findings (4 December IST):** full-GPU Qwen3.5-4B Q6
 finishes the selected TTL implementation in14.640s and passes34/34 isolated
 checks. Intervals67/105 and merge4/8 still fail; the worker pool reaches its

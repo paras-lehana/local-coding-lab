@@ -199,6 +199,33 @@ class ReviewAdmissionContracts(unittest.TestCase):
             self.assertEqual(len(rows), 12)
             self.assertTrue(all(row["reason"] == "not-run" and row["task_pass"] is None for row in rows))
 
+    def test_decimal_model_profile_reaches_reviewed_run_plan(self):
+        with tempfile.TemporaryDirectory() as temp:
+            run = Path(temp)
+            state, collected, review, questions, sources = self.fixture(run)
+            profile = sources.pop(D.ROOT / "profiles/synthetic-profile.json")
+            state["profile_name"] = "qwen3-1.7b-q6-gpuall16k-f16-off-no-repack"
+            review["recorded_controls"]["profile_name"] = state["profile_name"]
+            sources[D.ROOT / "profiles" / (state["profile_name"] + ".json")] = profile
+            with patch.object(D, "read", side_effect=lambda path: sources[path]), \
+                    patch.object(D, "digest", return_value="a" * 64), \
+                    patch.object(D, "frozen_questions", return_value=questions):
+                _, rows = D.review_plan(run, review)
+            self.assertEqual(len(rows), 12)
+            self.assertTrue(all(row["reason"] == "not-run" for row in rows))
+
+    def test_decimal_profile_support_does_not_allow_path_traversal(self):
+        for name in ("../qwen3-1.7b", "qwen3..1.7b", "qwen3/1.7b"):
+            with self.subTest(profile=name), tempfile.TemporaryDirectory() as temp:
+                run = Path(temp)
+                state, collected, review, questions, sources = self.fixture(run)
+                state["profile_name"] = name
+                review["recorded_controls"]["profile_name"] = name
+                with patch.object(D, "read", side_effect=lambda path: sources[path]), \
+                        patch.object(D, "digest", return_value="a" * 64):
+                    with self.assertRaisesRegex(ValueError, "Exact reviewed profile differs"):
+                        D.review_plan(run, review)
+
     def test_no_global_approval_or_hardware_event_fails_before_grading(self):
         for field, value in (("approved_for_isolated_grading", False), ("new_hardware_event", True)):
             with tempfile.TemporaryDirectory() as temp:

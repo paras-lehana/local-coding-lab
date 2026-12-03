@@ -1,0 +1,140 @@
+{
+  "schema": "root-reviewed-stopped-indic-v1",
+  "identity": {
+    "model_id": "qwen3-1.7b-q6",
+    "profile_name": "qwen3-1.7b-q6-gpuall16k-f16-off-no-repack",
+    "profile_sha256": "a7ce596d48331c316b08a2d228858d631d1100b1d371b55a101f554eb2d1ddd5",
+    "artifact": {
+      "repo": "unsloth/Qwen3-1.7B-GGUF",
+      "revision": "d7f544eead698dbd1f15126ef60b45a1e1933222",
+      "filename": "Qwen3-1.7B-Q6_K.gguf",
+      "bytes": 1417755200,
+      "sha256": "6a9cadec4883df6f3efcf337103479dcc6a3efa9f5f8cc64a904dba57808207a"
+    },
+    "runtime_variant": {
+      "id": "b11838-noprefetch-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "runtime_manifest_sha256": "ae877df158060a1ff29f0696c152201667b14d5a3add3ecf05e89f7a8189e0e3",
+    "runtime_source_commit": "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
+    "enable_thinking": false,
+    "configured_context_tokens": 16384,
+    "reasoning_effort": null
+  },
+  "frozen_deterministic_summary": {
+    "cases_total": 8,
+    "completed": 8,
+    "deterministic_total": 6,
+    "deterministic_evaluated": 6,
+    "deterministic_passed": 0,
+    "deterministic_failed": 6,
+    "deterministic_unscored": 0,
+    "all_eight_pass_fraction": null,
+    "pending_capabilities": [
+      "reviewed isolated code behavior",
+      "human translation rubric"
+    ]
+  },
+  "cases": [
+    {
+      "id": "INDIC-01-numerals",
+      "collection_status": "complete",
+      "json_format_pass": false,
+      "schema_pass": null,
+      "semantic_status": "ungraded",
+      "case_pass": false
+    },
+    {
+      "id": "INDIC-02-negation",
+      "collection_status": "complete",
+      "json_format_pass": false,
+      "schema_pass": null,
+      "semantic_status": "ungraded",
+      "case_pass": false
+    },
+    {
+      "id": "INDIC-03-exact-identifiers",
+      "collection_status": "complete",
+      "json_format_pass": false,
+      "schema_pass": null,
+      "semantic_status": "ungraded",
+      "case_pass": false
+    },
+    {
+      "id": "INDIC-04-false-zero",
+      "collection_status": "complete",
+      "json_format_pass": false,
+      "schema_pass": null,
+      "semantic_status": "ungraded",
+      "case_pass": false
+    },
+    {
+      "id": "INDIC-05-absent-fact",
+      "collection_status": "complete",
+      "json_format_pass": false,
+      "schema_pass": null,
+      "semantic_status": "ungraded",
+      "case_pass": false
+    },
+    {
+      "id": "INDIC-06-bilingual-codefix",
+      "collection_status": "complete",
+      "json_format_pass": false,
+      "schema_pass": null,
+      "semantic_status": "pending_isolated_execution",
+      "case_pass": null
+    },
+    {
+      "id": "INDIC-07-inline-precedence-refresh",
+      "collection_status": "complete",
+      "json_format_pass": true,
+      "schema_pass": true,
+      "semantic_status": "failed",
+      "case_pass": false
+    },
+    {
+      "id": "INDIC-08-translation",
+      "collection_status": "complete",
+      "json_format_pass": false,
+      "schema_pass": null,
+      "semantic_status": "pending_human_review",
+      "case_pass": null
+    }
+  ],
+  "diagnostics": {
+    "unchanged_codefix_behavior": {
+      "passed": 8,
+      "total": 9,
+      "none_fallback_pass": false,
+      "original_json_format_pass": false,
+      "model_written_tests_delivered": false,
+      "original_implementation_sha256": "8fc6a692c7116cce0968367fafcb39b72000aea2dcb06f811d97417e101a9c02",
+      "frozen_vectors_helper_sha256": "34172ca37e6ceb90fd19b95f9d51d2778c041b99a7ccda51791b354af14df6fd",
+      "review_sha256": "bf73b47adcd3739582b7f81a5ed255f51557a71ec3d3ec722f7111617b487deb",
+      "isolation_result_sha256": "d6f0015ed30f2f25b2c1fa819089c8cd83df9e6683b2e2bc3030b109d410acc7"
+    },
+    "translation": {
+      "reviewer": "root AI reviewer",
+      "T1": true,
+      "T2": true,
+      "T3": true,
+      "T4": true,
+      "T5": true,
+      "T6": true,
+      "original_json_format_pass": false
+    }
+  },
+  "strict_grader_result_sha256": "b687b73ef9df55d1266a162e785d710708196d15e077ffe0c6ebc52a0116fe52",
+  "answers_sha256": "1f08452d35c5f7f3598e2942bb5df332b532da31798678f1523e134cfc6cc9c4",
+  "checks_sha256": "587be32a20350fcb768a4880109596a25675e5104dc3160ee5f9f5615506d620",
+  "stop": {
+    "normal_stop_verified": true,
+    "new_monitored_hardware_event": false,
+    "hardware_stability_claim": false,
+    "state_sha256": "2b51aaa6264fc6bb90730e74e18a218d78436cf3e48506d496add5c1573ccd92",
+    "authorization_sha256": "a78ace1f8fe4fe2f636c7723d458b53b888135fcfe0038f7a3910578aa9710d2"
+  },
+  "overall_indic_score": null,
+  "expanded_checklist_complete": false,
+  "note": "Codefix and translation are separately labelled diagnostics after full visible-answer review; strict JSON failures remain unchanged. No general Hindi ranking."
+}

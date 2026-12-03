@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.13.4 - 2026-12-04 (campaign in progress)
+
+- Record original Qwen3-1.7B Q6 as the19th actual inference identity, with eight
+  separate context/file/Indic/code/native-thinking/editor-capacity reports.
+  OFF all12complete/0whole passes; uncappedON all12output-limited/no final;
+  no promotion or expanded-complete claim. Add independently qualified model
+  M51to the roster while retaining the original50candidates.
+- Add exact nativeON graph/profile and own plain-prefix validation, preserve
+  both OFF profile fingerprints, and fix safe decimal profile names in the
+  reviewed full12 grader.367public tests pass; prospective512cap is separate.
+- Preserve normal VS Code frontend qualification and native commit rejection
+  before prompt, with exact owned normal close and no owner app changes.
+
 ## 0.13.3 - 2026-12-04 (campaign in progress)
 
 - Add exact original Qwen3-1.7B Q6 dense16K GPU/CPU source contracts and minimal

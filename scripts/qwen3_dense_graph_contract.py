@@ -1,7 +1,7 @@
 """Prepared exact original-Qwen3-1.7B Q6, GPU/CPU16K f16 controls; UNRUN.
 
-Derived from the reviewed original dense geometry/header contract. Two explicit
-profiles only; complete profile fingerprints remain unset for root review.
+Derived from the reviewed original dense geometry/header contract. Preserve
+both OFF profiles; the one new nativeON fingerprint is unset for root review.
 No native, download, source approval, fallback or generated-code execution.
 """
 from __future__ import annotations
@@ -30,6 +30,7 @@ MODELS = {MODEL_ID: {
 }}
 GPU_PROFILE = "qwen3-1.7b-q6-gpuall16k-f16-off-no-repack"
 CPU_PROFILE = "qwen3-1.7b-q6-cpu0-cpukv16k-f16-off-no-repack"
+ON_PROFILE = "qwen3-1.7b-q6-gpuall16k-f16-on-no-repack"
 CONTROLS = {
     "gpu16k-f16-off": {"profile": GPU_PROFILE,
         "alias": "qwen3-1.7b-q6-gpu16k-lab", "gpu_layers": 29,
@@ -39,14 +40,26 @@ CONTROLS = {
         "alias": "qwen3-1.7b-q6-cpu16k-lab", "gpu_layers": 0,
         "load_min_ram_free_gib": 8.5, "load_min_commit_available_gib": 5.25,
         "load_min_vram_free_mib": 1024},
+    "gpu16k-f16-on": {"profile": ON_PROFILE,
+        "alias": "qwen3-1.7b-q6-gpu16k-thinking-lab", "gpu_layers": 29,
+        "load_min_ram_free_gib": 8, "load_min_commit_available_gib": 7,
+        "load_min_vram_free_mib": 5120},
 }
-# Root computes each complete canonical fingerprint after reading the exact
-# profile/source/resource rationale. Neither arm can pass before that review.
+# Retain both reviewed OFF canonical fingerprints. Root computes the new ON
+# fingerprint only after reading its exact profile/source/resource rationale.
 PROFILE_FINGERPRINTS = {'qwen3-1.7b-q6-cpu0-cpukv16k-f16-off-no-repack': 'f3020b345cee31f879f783a95bc2991bdd37426968a77848c7d88de01f8dc726', 'qwen3-1.7b-q6-gpuall16k-f16-off-no-repack': 'c336b651bb00a30bd4445e406992eed7406da506f30cd2e42e8346bd767f572a'}
+PROFILE_FINGERPRINTS[ON_PROFILE] = '0afd2ce0281708042f40b3881e384e96164ec77eb61da7c21ad30acff40cbbdd'  # Root fills only after actual source/profile review.
 HEADER_SHA256 = "c0c47659fc1a98b49f8483a84194593ebc5b00abaf3743d8b79b39f23fdef717"
 ARTIFACT_FIELDS = ("repo", "revision", "filename", "bytes", "sha256")
 USER_PREFIX = "<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n"
 CLOSED_THINK = "<think>\n\n</think>\n\n"
+ON_EVIDENCE = (
+    " NativeON is a distinct source-only arm: reasoningon and enable_thinkingtrue, "
+    "same GPU29/16K/f16 placement, gates and output cap. Own embedded template "
+    "renders assistant prefix only when true; model-generated think blocks and "
+    "actual budget activation/forced close must be observed separately. "
+    "No trained high/xhigh/ultra effort or reasoning-quality guarantee."
+)
 EVIDENCE = (
     "Prepared original Qwen3-1.7B Q6 finite16K f16 baseline; no native fit, quality or IDE claim. "
     "GPU29 includes28 repeating layers plus tied output; CPU embedding remains mapped. "
@@ -79,7 +92,7 @@ def model_contract(model_id: str) -> dict:
 
 def control_contract(control_id: str) -> dict:
     require(type(control_id) is str and control_id in CONTROLS,
-            "Only the two exact16K f16 controls are accepted")
+            "Only the three exact16K f16 controls are accepted")
     return dict(CONTROLS[control_id])
 
 
@@ -93,7 +106,7 @@ def expected_args(control_id: str) -> list[str]:
     if control_id == "cpu16k-f16-off":
         flags += ["--no-kv-offload", "--no-op-offload"]
     return flags + ["--no-host", "--load-mode", "mmap", "--no-repack",
-        "--no-warmup", "--jinja", "--reasoning", "off", "--reasoning-format",
+        "--no-warmup", "--jinja", "--reasoning", "on" if control_id == "gpu16k-f16-on" else "off", "--reasoning-format",
         "deepseek", "--predict", "2048", "--temp", "0", "--top-p", "1",
         "--top-k", "0", "--min-p", "0", "--repeat-penalty", "1",
         "--cache-ram", "0", "--ctx-checkpoints", "0", "--fit", "off",
@@ -103,15 +116,16 @@ def expected_args(control_id: str) -> list[str]:
 
 def profile_skeleton(control_id: str) -> dict:
     rule = control_contract(control_id)
+    thinking = control_id == "gpu16k-f16-on"
     return {"model": MODEL_ID, "alias": rule["alias"], "locally_tested": False,
-        "validation_status": "prepared-dense16k-not-native-qualified", "evidence": EVIDENCE,
+        "validation_status": "prepared-dense16k-not-native-qualified", "evidence": EVIDENCE + (ON_EVIDENCE if thinking else ""),
         **{key: rule[key] for key in ("load_min_ram_free_gib",
             "load_min_commit_available_gib", "load_min_vram_free_mib")},
         "working_set_limit_gib": 4.5, "working_set_reserve_gib": 3.5,
         "stop_min_ram_free_gib": 2.5, "stop_min_commit_available_gib": 1,
         "stop_min_vram_free_mib": 400, "stop_gpu_c": 84,
-        "runtime_variant": dict(RUNTIME), "template_kwargs": {"enable_thinking": False},
-        "template_probe": {"contains": [USER_PREFIX + CLOSED_THINK], "excludes": []},
+        "runtime_variant": dict(RUNTIME), "template_kwargs": {"enable_thinking": thinking},
+        "template_probe": {"contains": [USER_PREFIX + ("" if thinking else CLOSED_THINK)], "excludes": []},
         "args": expected_args(control_id), "qwen3_dense_control": control_id}
 
 
@@ -244,10 +258,13 @@ def inspect_profile_model(path: Path, profile: dict, spec: dict) -> dict:
 
 def validate_native_probe(profile: dict, rendered: dict) -> dict:
     profile_context(profile)
-    expected = USER_PREFIX + CLOSED_THINK
+    thinking = profile["qwen3_dense_control"] == "gpu16k-f16-on"
+    # Own embedded Jinja emits no open think tag in true mode. Never borrow
+    # Qwen3.5's different suffix or treat this renderer proof as generated CoT.
+    expected = USER_PREFIX + ("" if thinking else CLOSED_THINK)
     require(type(rendered) is dict and type(rendered.get("prompt")) is str
         and rendered["prompt"] == expected, "Exact actual own1.7B native hi rendering differs")
     return {"status": "exact-native-render-matched", "model_catalog_id": MODEL_ID,
         "rendered_prompt_sha256": hashlib.sha256(expected.encode("utf-8")).hexdigest(),
-        "enable_thinking": False, "reasoning_effort": None,
+        "enable_thinking": thinking, "reasoning_effort": None,
         "scope": "Actual own-model /apply-template hi; no high/ultra, quality or IDE claim"}

@@ -1,5 +1,13 @@
 # Fifty-model autonomous campaign
 
+21:32UTC continuation: original1.7B Q6 now establishes identity19; source-pinned
+roster addsM51without replacing any original50target (32remainuntried). Complete
+1K/12Kcontext controls coexist with weak actual-file precedence4/9facts and
+1/8grounded citations, full12coding0passes thinkingOFF. Hindi baseline is
+collected; own normal VSCode and nativeON are next before rotation decision.
+All0expanded-complete/361configs/239ledgerseals remain distinct counters;
+newer dense/editor/fullGPU rows still require explicit append. No promotion.
+
 21:00UTC continuation:4B Q6 fullGPU full12 and actual normal Continue reports
 are sealed. One complete task passes, nine fail, two output-limit nulls;
 source-navigation loops prevent a complete editor workflow. Ledger361configs/

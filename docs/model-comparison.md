@@ -1,5 +1,16 @@
 # Current model comparison
 
+**Latest dense control:** original[Qwen3-1.7B Q6](tasks/2026-12-03-qwen3-dense/qwen3-17b-q6.md)
+GPU29/16K/f16/thinkingOFF completes all12frozen tasks in seconds each, but
+passes0whole tasks after unchanged-source isolation. It reads every required
+file yet misses precedence and most citations:4/9facts,1/8grounded pairs. Seven
+inline facts survive12302input tokens; exact citations vary by cold/repeat/edit.
+Native thinking now reaches2048output without any final code in all12tasks,
+qualitynull; normal VSCode native admission rejects6.182GiBcommit<7 before
+prompt. Request512cap is next before final rejection. Its operator/GPU-KV placement
+differs from prior4B controls; speed is not an architecture-only comparison.
+19observed identities/0expanded-complete. No promotion.
+
 **Latest stopped full-GPU screen:** Qwen3.5-4B Q6, GPU33/CPU f16KV4K,
 native thinking OFF: intervals19.610s/67of105checks; TTL14.640s/34of34
 (whole-task pass); merge12.250s/4of8; pool71.094s/length2048/unscored.

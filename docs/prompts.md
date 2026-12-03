@@ -2,6 +2,26 @@
 
 > Last updated: 2026-12-03. See the expanded campaign and dated continuations.
 
+Ongoing29 nativeON/UI continuation,4DecemberIST: actual owned normal VS Code
+frontend opens, native admission rejects6.182GiBcommit<7before any model/prompt;
+exact owned window closes normally.134source closure corrects one missing
+frozen collector, with rejected133proof retained and8passing controls. NativeON
+own greetings finish0.578/0.547s; full12uncapped attemptsall12but2048output
+consumed without final code. Qualitynull, no reasoning executes.367public tests
+pass29.622s. Eight new dense numeric reports retain every baseline, context,
+Indic, file, code and failedUI/mode condition. Request512cap is next; goal
+continues19identities/0expanded-complete with no retirement or approval ask.
+
+Ongoing29 continuation,4DecemberIST: owner requires normal live VS Code coding,
+report/checklist review then autonomous rotation, no questions before50distinct
+tested identities. Original1.7B now establishes identity19: complete1K/12K
+context, full12coding0passes, actual6/6files but4/9facts/1of8grounded. Hindi
+strict0/6, isolated codefix8/9, translation meaning6/6AI-reviewed/formatfails.
+Fixed1792MiB GPU KV capacity is separate from occupancy/reuse/physical growth.
+Narrow decimal-profile and CRLF metadata fixes preserve original answers and
+failed attempts.19identities/0expanded-complete; nativeON and own actual VSCode
+remain next. No retirement/promotion; continue without phase-ending approval.
+
 Ongoing29 source checkpoint,4DecemberIST: owner scope is unchanged: continue
 normal live VS Code coding and confirmed model records, then next model,
 without approval questions before50distinct observed identities. Current4B

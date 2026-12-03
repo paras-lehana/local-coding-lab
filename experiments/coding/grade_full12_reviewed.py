@@ -216,7 +216,7 @@ def review_plan(run, review):
             and read(stopped[0]) == stop["receipt"], "Actual owned stop receipt differs")
     require(state.get("suite_sha256") == collected.get("suite_sha256") == PINS["suite"], "Suite pin differs")
     profile = ROOT / "profiles" / (state["profile_name"] + ".json")
-    require(re.fullmatch(r"[a-z0-9-]+", state["profile_name"])
+    require(re.fullmatch(r"[a-z0-9]+(?:[.-][a-z0-9]+)*", state["profile_name"])
             and digest(profile) == state["profile_sha256"] == review.get("profile_sha256")
             and fingerprint(read(profile)) == fingerprint(state["profile"]), "Exact reviewed profile differs")
     require(fingerprint(review.get("recorded_controls")) == fingerprint({key: state.get(key) for key in (

@@ -2,6 +2,54 @@
 
 > Last updated:2026-12-04IST. Times below are explicitly UTC. Latest receipts supersede older active queues.
 
+21:49UTC publication checks for dense checkpoint: public audit933files/0findings,
+1321inline Markdown file links/0missing, five PowerShell parses/0errors. Latest
+public suite367PASS29.622s; numeric reports are byte-exact copies of whole-read
+private previews. No current native engine or owned frontend remains. Request512
+source integration is prospective; checkpoint publication does not end the goal.
+Final staged check verifies671hash-sensitive blobs byte-exact; CR-aware
+whitespace check passes. The eight dense reports/checkpoint are ready to publish.
+
+21:37–21:46UTC own normal VSCode/Continue frontend qualifies64.719s. Its native
+start rejects availablecommit6.182163GiB<7before launcher/model, with10.818GiB
+RAM/6543MiBfreeVRAM. Exact owned normal close completes; owner apps preserved.
+Initial133source overlay misses frozen collector demanded by eight-source
+qualification; root adds only that immutable row,134total. Initial new test is
+misplaced and raisesNameError; corrected8controls pass0.030s, actual fixed
+admissions pass. Both rejected metadata receipts remain. No UIprompt/score.
+
+Root then adopts only finiteONgraph213c9fae.../profile9d7a4b08...; bothOFFprofile
+fingerprints/whole metadata results unchanged.8private mode controls0.029s,
+9public dense tests0.025s and full367suite29.622s pass. Fresh23-source ONauthority
+passes11.749GiBRAM/7.557739commit/6539GPUafter full artifact/runtime and both old/
+recent event ranges. ONgreetings0.578/0.547s deliver actual reasoning+final.
+Own native render plainprefixb257d9a2... matches; no borrowed4Bthinkprefix.
+UncappedONfull12 then attemptsall12, eachlength2048/emptyfinal in8.156–8.422s,
+0complete/0graded/nullquality, normal stop/no new event. All final strings read;
+no reasoning executes. Four additional numeric reports sealed; exact full12
+OFF75066df8.../file660dd67f... also published. Full12 exporter initialcode_hashes
+KeyError preserves proofa/no output; exact recordedcode_sha256 fix yieldsb.
+367suite remains latest public gate; current next arm is explicitrequest512,
+requiring prospective controller/collector/source/rubric review. No retirement.
+
+21:03–21:32UTC original1.7B GPU29/16K/f16/OFF completes separate1Kqualification,
+12Kcontext,17-call six-file workflow,8Indic cases and all12coding tasks, with
+normal owned stops and no new monitored event. Full12 whole-source review
+24eb2213... precedes isolation; all probes/strict compiler pass,0/12tasks pass.
+Initial adapter rejects decimal1.7 before execution; narrow safe-name regex and
+traversal regressions pass24tests0.110s before unchanged-source grading. Frozen
+context reports7f810d57.../167bc52c... show7/7facts each; citations1K6,6,0of6 and
+12K0,0,6of6; edit and UNKNOWN correct. Reuse1021/12301cached, edits415/6055.
+Actual1792MiB GPU KV capacity is fixed; physical occupied growth null. Four
+negative controls perrun pass. File adapter CRLF comparison initially rejects
+before output; minimal metadata-only transport fix retains raw bytes/literal
+mismatch.5tests0.002s, actual4/9facts,2/8lexical,1/8grounded. Hindi0/6strict,
+8/9isolated codefix(Nonefails), translation6/6AI-reviewed meaning/formatfails.
+Catalog19/0complete; roster51preserves original50rows. First identity CLI rejects
+missing1.7B in roster; explicitM51 fixes it and CLI passes. Initial doc batch
+with a nonexistent anchor is rejected without edits, then corrected. UI/OFF
+source review and nativeON preparation continue, no retirement/gate changes.
+
 21:00UTC source checkpoint: after sealing current4B evidence, root adopts the
 exact1.7B dense graph/header and two finite16K profiles plus three minimal
 dispatcher changes. Old source bytes and actual before/after hashes retained.
