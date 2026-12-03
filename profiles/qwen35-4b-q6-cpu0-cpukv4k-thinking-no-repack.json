@@ -1,0 +1,38 @@
+{
+  "model": "qwen35-4b-q6",
+  "alias": "qwen35-4b-q6-lab",
+  "locally_tested": false,
+  "validation_status": "prepared-source-only-cpu4k-native-thinking-not-qualified",
+  "evidence": "Distinct native-thinking contrast against original4B Q6 CPU4K: only inference changes are embedded enable_thinking=true and CLI --reasoning on. Same426-tensor tied4B model/template, CPU0,ctx4096,f16CPU KV,no-repack/no-prefetch,t4/b32/u32,WS4.5/reserve3.5 and all original admission/stops. No trained high/xhigh setting. Fresh actual open-think rendering and uncapped hi1024/600 qualification required. TTL+merge remain2048total/1200s; cap512 is a separately recorded request-only arm. Capacity and correctness are untested.",
+  "load_min_ram_free_gib": 8,
+  "load_min_commit_available_gib": 3.25,
+  "load_min_vram_free_mib": 1024,
+  "stop_min_ram_free_gib": 2.5,
+  "stop_min_commit_available_gib": 1,
+  "stop_min_vram_free_mib": 400,
+  "stop_gpu_c": 84,
+  "working_set_limit_gib": 4.5,
+  "working_set_reserve_gib": 3.5,
+  "runtime_variant": {
+    "id": "b11838-noprefetch-v1",
+    "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+  },
+  "template_kwargs": {"enable_thinking": true},
+  "template_probe": {"contains": ["<|im_start|>assistant\n<think>\n"], "excludes": []},
+  "qwen35_4b_thinking_control": "cpu4k-native-on",
+  "args": [
+    "--gpu-layers", "0", "--ctx-size", "4096",
+    "--threads", "4", "--threads-batch", "4",
+    "--cpu-mask", "0x5554", "--cpu-strict", "1",
+    "--cpu-mask-batch", "0x5554", "--cpu-strict-batch", "1",
+    "--batch-size", "32", "--ubatch-size", "32",
+    "--flash-attn", "on", "--cache-type-k", "f16", "--cache-type-v", "f16",
+    "--no-kv-offload", "--no-op-offload", "--no-host",
+    "--load-mode", "mmap", "--no-repack", "--no-warmup",
+    "--jinja", "--reasoning", "on", "--reasoning-format", "deepseek",
+    "--predict", "1024", "--temp", "0", "--top-p", "1", "--top-k", "0",
+    "--min-p", "0", "--repeat-penalty", "1", "--cache-ram", "0",
+    "--ctx-checkpoints", "0", "--fit", "off", "--timeout", "1200",
+    "--metrics", "--no-context-shift", "--offline", "--no-ui", "--verbosity", "4"
+  ]
+}

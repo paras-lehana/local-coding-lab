@@ -3796,3 +3796,101 @@ check passes without normalizing sealed bytes. No new model promotion, retiremen
 owner app closure or hardware setting change. The current count remains18actual
 trained identities/0expanded-complete checklists. Continue the predeclared
 unrestricted reasoning arm, then qualified actual context/GPU/editor work.
+
+### 3 December2026,08:22UTC — continued without a checkpoint approval
+
+Owner instructions remain: perform normal coding in live VS Code, review the
+per-model checklist before retirement, and continue through at least50distinct
+inference-tested checkpoints without approval questions. The active branch is
+experiment/flint-precision-20261024. Current actual count18, expanded-complete0.
+
+The unrestricted9B4096 arm stops normally08:13:20UTC/no new monitored event.
+TTL hits1200.031s with no delivered final; mergeunrun. Root approves no source,
+executes no partial reasoning, and retains metadata-only null grades. Public
+receiptc5534518..., selectiona30723d0..., frozen evidencedf08b0b0.... Compared
+with capped TTL34/34 at512and1024, unlimited reasoning fails delivery in this
+unreplicated development case. No trained effort level or broad ranking follows.
+
+Root adopts7exact4B expansion sources fromf9e89016..., archives14old sources
+unchanged, and validates354publictests31.421s,8authorization0.149s and
+15full12wrapper0.473s. CPU16K rejects11.678GiB RAM/3.382GiB commit/5444MiB
+freeVRAM; GPU2/4K rejects11.586/3.336/5443, below4.0/4.5GiB commit gates.
+Both reject before full artifact/header/runtime work, not native OOM. New
+source controls and test passes do not count as model inference or quality.
+
+A fresh originalCPU4K authorization passes12.204GiB RAM/3.663GiB commit/
+5421MiB freeVRAM after complete Q6 verification. All12original frozen coding
+questions now collect under exec84061 in qwen4-q6-cpu4-full12-a; wrapper sibling
+pins539d0119... and root source reviewe5f7d860.... Output2048/deadline1200.0,
+T0.0/seed73/cachefalse. No scores borrowed from common4. No tests, grades,
+downloads, full hashes or catalog mutations beside inference. Actual live
+VS Code4B coverage stays pending, with separate source-reviewed preparations.
+No owner apps, hardware settings, production endpoint or weights are changed.
+Both model reports, comparison and living finite packet record these outcomes.
+Continue actual admitted work; no owner answer is needed.
+
+### 3 December2026,09:19UTC — original-order coding grades and continued rotation
+
+The owner again requests normal coding in live VS Code, per-model checklist
+review before rotation, and no further approval questions before at least50
+distinct models. Current18observed/0expanded-complete remain unchanged; source
+research, extra configuration rows and rejected admissions do not count.
+
+The original4B full12 native run stops normally09:01:26UTC without a new
+monitored event. Root reads all ten completed final sources and leaves the two
+length2048answers unapproved. Existing WSL isolation grades all ten completed
+answers as whole-task failures:72/105,5/34,1/64,39/61,9/10,0/1JSONload,
+0/20,0/20,23/26,4/8. CSV/pool remainnull; no pooled check percentage or0/12
+full-suite claim. All10namespace proofs and actualTypeScript5.9.3 probe pass.
+Source review3973c37a..., gradef2c30231..., publicreport5d5deb76... preserve
+exact source/request/response/runtime controls. Export approval9f6299c9...
+binds114small sources/evidence. Seventeen exporter tests pass0.010s after
+fixing the actual .cjs admission failure; earlier16pass missed that positive
+path. No model answer or frozen evaluator is changed. One attempted inline
+metadata read fails PowerShell quoting before any work; the corrected native
+PowerShell read succeeds. Failures are not silently credited as validation.
+
+Native load10.453s, barehi3.813s;524samples peakWS3.833698/private0.978855GiB,
+minimumavailableRAM6.633186/commit1.665871GiB/freeVRAM5214MiB,maxGPU49.44C.
+Separate two-GET sidecar establishes909to969logical retained tokens and
+740to800decoded within the existing capacity; physicalKVbytes/growthnull.
+Sampled near-flat RAM does not isolate physical KV growth. The source-read
+sidecar is published separately, not falsely folded into the full12export.
+
+Root reads the private4B native-on graph/profile/parent/collector/tests and
+derivation; ten offline controls pass0.041s. Only true/on inference flags differ
+fromCPU4KOFF. Fresh admission rejects before weight work at10.887GiB RAM/
+3.013840GiB commit/5520MiB freeVRAM versus unchanged3.25commit gate. Both
+cap512/uncapped arms remainunrun. No owner apps closed, clocks changed, partial
+reasoning executed, production endpoint promoted or unfinished weights deleted.
+
+The eight-row metadata increment passes24tests11.492s, fresh staging and dry
+adoption, then explicit publication: index7e6320c9...,data19a1a54b...,
+93groups/309configs/194seals/148metrics/32dimensions/222columns. All186old
+seals,301full config/cell dictionaries,80refs and frozen CSV remain exact.
+Five trusted-edit negative and two positive controls pass0.006/0.019s; these
+are harness tests, not actual live4B IDE work. Wrong initial test filename
+discovers0tests and is not a pass. Native GUI remains capacity-pending.
+
+The planned Qwen3-4B-Instruct-2507 Q6 download starts through existing bounded
+verified HTTP I/O into physicalE. It does not change public catalogs or count
+as inference. Thinking2507 and sub2B capacity controls retain source/fit/header
+prerequisites. Continue autonomously; no question or phase-ending response.
+
+Publication checks in this stopped-engine window:354public tests pass33.942s;
+817public files audit0findings;1,185inline filelinks0failures; all five public
+PowerShell sources parse0errors. These verify the harness/publication, not model
+quality. The next4B Instruct2507 Q6 download then completes09:22:34UTC with its
+full expected SHA verified,3,306,261,600bytes; actual metadata parser observes
+398tensors. Template/tensor review and native admission remainpending. The
+0.6BQ8 source-planned download starts next, with no new inference/modelcount.
+
+Final checkpoint validation after adding the next-control source plan:
+818public files/0audit findings,1,186filelinks/0,562staged evidence blobs match
+working bytes, and CR-aware staged whitespace check passes. Qwen3-0.6BQ8
+download finishes09:24:52UTC, full639,447,744bytes/e150ed54... verified; metadata
+parser returns310tensors and root reads the entire embedded switchable template.
+No native result or additional trained identity is inferred. The new tiny
+conservative commit proposal2.875GiB supersedes its unqualified2.25estimate;
+existing4B/9B gates remain unchanged. Continue actual admissions when current
+conditions satisfy the declared profile; no phase-ending approval request.

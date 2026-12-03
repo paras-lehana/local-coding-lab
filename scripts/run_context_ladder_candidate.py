@@ -29,6 +29,7 @@ from scripts import run_indic_candidate as owner  # noqa: E402
 from scripts import dhir_graph_contract as dhir_graph  # noqa: E402
 from scripts import qwen35_graph_contract as qwen_graph  # noqa: E402
 from scripts import qwen35_4b_graph_contract as qwen4_graph  # noqa: E402
+from scripts import qwen35_4b_expansion_contract as qwen4_controls  # noqa: E402
 
 FIXTURE = ROOT / "benchmarks/fixtures/context-ladder-v1"
 CHECKS = ROOT / "benchmarks/checks/context-ladder-v1.json"
@@ -146,6 +147,9 @@ def fit_input(target: int, build: Callable[[int], tuple[str, dict]],
 def graph_contract(profile: dict) -> Any:
     """Dispatch exact catalog IDs; never infer support from a model prefix."""
     model = profile.get("model")
+    if qwen4_controls.has_control_marker(profile):
+        qwen4_controls.profile_context(profile)
+        return qwen4_controls
     if isinstance(model, str) and model in dhir_graph.MODELS:
         return dhir_graph
     if isinstance(model, str) and model in qwen_graph.MODELS:
@@ -607,6 +611,9 @@ def execute(args: argparse.Namespace) -> int:
             ROOT / "lab.py", ROOT / "benchmark.py", owner.WORKER,
             Path(graph.__file__), Path(graph.gguf_metadata.__file__))},
     }
+    if qwen4_controls.has_control_marker(profile):
+        base_source = Path(qwen4_graph.__file__)
+        state["code_hashes"][str(base_source.relative_to(ROOT))] = lab.digest(base_source)
     owner.save_json(record, state)
     launcher = None
     # Reserve the existing guard's45s normal-stop allowance plus telemetry.

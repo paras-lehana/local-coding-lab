@@ -1,5 +1,17 @@
 # Current model comparison
 
+**Latest stopped4B full12 attempt:** the
+[reviewed original-order report](../reports/2026-12-03-qwen35-4b-q6-cpu4-full12.json)
+contains10complete, isolated whole-task failures and two2048-output limits
+(CSV/pool). No full12/weighted score. Checks: intervals72/105,TTL5/34,DAG1/64,
+schedule39/61,inventory9/10,multi-file0/1JSONload,SQLreport0/20,islands0/20,
+strictTS23/26,merge4/8. These are not pooled. Barehi3.813s, WS peak3.834GiB,
+private0.979GiB, minimumcommit1.666GiB; normal stop/no new monitored event.
+The new native-on CPU4K admission rejects before loading at3.014GiB available
+commit versus3.25required. Its10harness tests pass; model-mode quality unrun.
+Current recommendation: supervised short assistance only; no autonomous coding
+promotion. Expanded checklist remains incomplete; unfinished weights retained.
+
 **Latest4B continuation:** [Qwen3.5-4B Q6](tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md)
 actually answers CPU4K hi in3.406/3.438s. File reads6/6coexist with wrong
 timeout precedence and Hindi literal:7/9facts,7/8source-path matches,
@@ -14,14 +26,25 @@ in its standalone receipt pending a later ledger increment.
 for actual settings, evidence and explicit missing coverage. No new production
 winner is selected. Larger parameter count, higher precision and more allocated
 KV are hypotheses to test, not guarantees of better file-grounded code.
-The published ledger currently has93candidate groups,301configurations,
-186sealed attempts,143metrics and32dimensions across217table columns. It
-preserves182prior seals,297prior configuration/cell records,80historical
-references and the frozen CSV. Earlier182/176-seal checkpoints remain historical.
+The published ledger currently has93candidate groups,309configurations,
+194sealed attempts,148metrics and32dimensions across222table columns. Its
+latest increment preserves186prior seals,301prior configuration/cell records,
+80historical references and the frozen CSV. Earlier seal counts remain historical.
 The separate Qwen9 reasoning-cap reports show512:TTL34/34,merge4/8 and
 1024:TTL34/34,merge5/8. Both selected-two whole-task subtotals are1/2;
 the1024 arm takes longer, with a documented incidental desktop CPU confound.
-These reports are not yet included in the186-seal ledger increment.
+These cap reports and the earlier4B common-four tasks are now included in the
+194-seal ledger. The later9B unrestricted report,4B full12 attempt and separate
+logical-sequence sidecar remain standalone evidence pending another increment.
+The matched unrestricted4096 arm now reaches the TTL1200.031s deadline with no
+delivered implementation; merge remains unrun and all behavior totals null.
+Its [reviewed receipt](../reports/2026-12-03-qwen35-9b-q4-cpu16-unrestricted4096-ttlmerge.json)
+preserves normal owned stop/no new monitored event. Bounded thinking recovers
+useful TTL code in this development sample; no general optimal-effort claim.
+For4B, fresh CPU16K/GPU2 controls reject before load at3.382/3.336GiB available
+commit versus4.0/4.5required. A separately admitted CPU4K full12 collection is
+now stopped and isolated-graded as described above; no live-editor success or
+completed expanded checklist is claimed.
 The campaign now has18distinct
 inference-observed trained identities and0completed expanded checklists.
 

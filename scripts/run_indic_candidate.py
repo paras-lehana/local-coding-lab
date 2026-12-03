@@ -29,6 +29,7 @@ import lab  # noqa: E402
 import trial  # noqa: E402
 from scripts import collect_indic_v1 as indic  # noqa: E402
 from scripts import qwen35_graph_contract as qwen_graph  # noqa: E402
+from scripts import qwen35_4b_expansion_contract as qwen4_controls  # noqa: E402
 
 ENDPOINT = "http://127.0.0.1:8081/v1"
 PORT = 8081
@@ -312,6 +313,9 @@ def record_template_probe(output: Path, profile: dict, rendered: dict,
     if isinstance(model, str) and model in qwen_graph.MODELS:
         state["native_template_probe"] = qwen_graph.validate_native_probe(
             profile, rendered)
+    elif qwen4_controls.has_control_marker(profile):
+        state["native_template_probe"] = qwen4_controls.validate_native_probe(
+            profile, rendered)
     else:
         state["native_template_probe"] = {
             "status": "profile-probe-matched", "qwen_native_mode": None}
@@ -412,6 +416,9 @@ def execute(args: argparse.Namespace) -> int:
     spec = lab.model_spec(profile["model"])
     for artifact, _ in lab.model_artifact_paths(model, spec):
         physical_path(artifact)
+    graph_metadata = None
+    if qwen4_controls.has_control_marker(profile):
+        graph_metadata = qwen4_controls.inspect_profile_model(model, profile, spec)
     output.mkdir(parents=True, exist_ok=False)
     record = output / "owned-indic.json"
     state: Dict[str, Any] = {
@@ -436,6 +443,11 @@ def execute(args: argparse.Namespace) -> int:
                                   COLLECTOR, ROOT / "benchmark.py",
                                   Path(qwen_graph.__file__))},
     }
+    if graph_metadata is not None:
+        state["graph_metadata_validation"] = graph_metadata
+        for module in (qwen4_controls, qwen4_controls.base):
+            source = Path(module.__file__)
+            state["code_hashes"][str(source.relative_to(ROOT))] = lab.digest(source)
     save_json(record, state)
     launcher = None
     try:

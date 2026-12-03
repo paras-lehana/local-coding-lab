@@ -2,6 +2,92 @@
 
 > Last updated:2026-12-03. Latest dated receipts supersede older active queues.
 
+09:25UTC next-control artifacts: Qwen3-0.6BQ8 completes639,447,744bytes/full
+e150ed54... verification, actual310-tensor metadata available. Root reads entire
+embedded template/scalars and actual pinned qwen3.cpp. Complete tensor contract,
+profile/fresh authorization/native tests remainpending. New conservative tiny
+commit proposal2.875GiB is explicitly recorded; no known gate reduced. Final
+checkpoint audit818files/0,1,186filelinks/0,562staged evidence-byte matches/0
+and CR-aware staged whitespace/0. Continue without another owner checkpoint.
+
+09:23UTC checkpoint checks:354publictestsPASS33.942s, publicaudit817files/0,
+1,185inline filelinks/0 and fivePowerShell parsers/0. Qwen3-Instruct2507 Q6
+download completes09:22:34UTC,3,306,261,600bytes, fullcd7b21b3... verified.
+Actual GGUF metadata parser returns398tensors; complete tensor/template/native
+qualification pending. Root next downloads source-planned0.6BQ8 capacitycontrol;
+18trained identities remain unchanged. A fresh snapshot shows2.255GiBcommit,
+not enough for the conservative new tiny forecast; no known gate is reduced.
+
+09:19UTC reporting/download window:24coding-ledger controls pass11.492s;
+fresh staging, independent dry review and explicit adoption succeed. Canonical
+index7e6320c9..., data19a1a54b...:93groups/309configs/194seals/148metrics/
+32dimensions/222columns. All186old seals,301full config/cell dictionaries,
+80references, old parts/pages and frozen CSV unchanged. Increment covers4B
+common4 and9Bcap512/1024TTLmerge only, not later unrestricted/full12/IDE.
+Five trusted-edit negative controls pass0.006s and two positive controls pass
+0.019s; the initial wrong discovery filename ran0tests and is not a pass.
+No actual4B GUI result. A separate reviewed logical-growth sidecar is now public.
+
+Qwen3-4B-Instruct-2507 Q6 verified HTTP download is running into physical E:
+through the existing bounded downloader. Exact remote artifact is3,306,261,600B,
+SHAcd7b21b3...; no native response/localhash credit until finished. No public
+catalog mutation. The distinctThinking2507 checkpoint remains planned. Root
+also prepares source-qualified sub2B capacity fallbacks; no known gate lowering.
+
+09:01UTC full12 native completion, later offline review: Qwen3.5-4B Q6 attempts
+all12original questions,10complete finals fail observed isolated whole-task
+checks; CSV/pool each length2048 and remainnull. Full12/weighted subtotalnull.
+Normal owned stop09:01:26UTC, no new monitored event. All10namespace proofs and
+the actualTS5.9.3 probe pass. Root reads whole sources before unchanged isolated
+execution. Sealed public report5d5deb76..., review3973c37a..., gradef2c30231...,
+export review9f6299c9... binds114small evidence files. Exporter17testsPASS;
+the initial16tests missed .cjs metadata admission, now fixed with a real pinned
+checker positive read. No model output or grading policy changed.
+
+524samples: native WS peak3.833698GiB/private0.978855GiB; minimumRAM6.633186GiB,
+commit1.665871GiB/freeVRAM5214MiB, maximumGPU49.44C. Barehi3.813s. Static CPU
+attentionKV128MiB and recurrent50.25MiB remain capacities; separately captured
+logical909to969tokens do not measure physical KV growth.
+
+New own4B CPU4K thinking source packet passes10offline controls0.041s after
+root whole-source review. Exact native-on profile33051c52... is adopted; no
+shared-controller mutation. Fresh admission rejects before weights/native at
+10.887GiB availableRAM/3.013840GiB availablecommit/5520MiB freeVRAM versus
+unchanged3.25GiB commit gate. Both cap512 and uncapped coding arms remainunrun.
+No owner apps closed or memory floor lowered. Continue research/compact models,
+not an approval checkpoint.18observed trained identities/0expanded-complete.
+
+08:22UTC continuation: uncapped Qwen9 TTL reaches1200.031s without delivered
+final code; mergeunrun. Normal owned stop08:13:20UTC, no new monitored event.
+Root source approval remainsfalse for both; fresh offline metadata-only grade
+keeps behavior/subset/full12/composite null. Reviewed reportc5534518... is
+published, frozen evidencedf08b0b0..., selectiona30723d0.... No hidden reasoning
+or generated code executes.337samples: private peak1.368GiB, WS5.5GiB,
+minimumRAM6.243GiB/commit1.911GiB/freeVRAM5220MiB; occupied KV growthnull.
+
+Root adopts exact7-file4B expansion, manifestf9e89016..., archives14old sources
+unchanged.354publictestsPASS31.421s;8authorizationPASS0.149s;
+15full12wrapperPASS0.473s. CPU16K admission rejects before weight/header/runtime
+work at11.678GiB RAM/3.382GiB commit/5444MiB freeVRAM; GPU2/4K independently
+rejects11.586/3.336/5443. Gates4.0/4.5GiB remain unchanged. No owner app closure,
+hardware change or weight retirement. Native VS Code4B coverage stays pending.
+
+Fresh originalCPU4K full12 authorization then passes12.204GiB RAM/3.663GiB
+commit/5421MiB freeVRAM after full model/header verification. All12original
+questions now collecting in qwen4-q6-cpu4-full12-a, root exec84061; sibling
+wrapper-a binds539d0119... and manualreviewe5f7d860....2048output/1200.0s,
+T0.0/seed73/cachefalse, no splice from common4. No tests/graders/downloads/full
+hashes/catalog mutations beside inference. Actual18trained identities and
+0expanded-complete checklists remain. Continue useful work without asking.
+
+07:52UTC continuation: checkpointbd8103f is pushed. Fresh authorization for the
+unchanged unrestricted4096/1200s arm passes12.378GiB RAM/3.629GiB available
+commit/5467MiB freeVRAM. New run qwen9-q4-cpu16-unrestricted4096-ttlmerge-a
+starts07:50:44UTC under root exec13724; currently loading/qualifying, unscored.
+Root fully reads the prepared4B full12 wrapper and15tests; those tests remain
+unrun, with no source approval or adoption during inference. All18identity/
+0expanded-checklist accounting remains unchanged.
+
 07:49UTC reporting window: cap1024 native run finishes normally07:40:38UTC,
 no new monitored event. Root reads both delivered sources before fresh isolated
 checks: TTL34/34, merge5/8; namespace probes pass. Whole times560.750/543.016s;

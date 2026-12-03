@@ -2,11 +2,31 @@
 
 ## Finite next execution packet
 
+Latest execution: the4B original-order full12 run stops normally09:01:26UTC.
+Ten complete answers fail whole-task checks; CSV/pool output-limited, null.
+The sealed report and standalone model checklist preserve all12rows without
+inventing a full12score. Fresh native-on CPU4K admission rejects before load
+at3.013840GiB commit versus3.25required. Ten offline mode-contract tests pass,
+but both native-on arms remainunrun. CPU16K/GPU2 and live VS Code coverage are
+still pending capacity. No gate reduction, apps closed or unfinished deletion.
+When that lane cannot run, source-qualify compact distinct checkpoints rather
+than count a configuration as a model. Qwen3-4B2507pair remains the next compact
+planned comparison; sub2B controls are a temporary capacity fallback, never an
+intelligence recommendation. Actual18observed/0expanded-complete unchanged.
+
 The3December source audit narrows the next work without waiving any checklist
 row. Complete the already planned9B512/1024/unrestricted comparison, then choose
 one useful mode. Both measured capped arms pass TTL34/34; merge is4/8 and5/8,
 so increasing the ceiling is not yet a dependable improvement. A matchedOFF4096
 control is required before attributing any gain specifically to thinking.
+
+08:22UTC execution update: the unrestricted arm is now preserved as a TTL
+deadline1200.031s/no final, mergeunrun; no behavior subtotal. The4B CPU16K and
+GPU2 gates reject at3.382/3.336GiB availablecommit. A fresh unchangedCPU4K
+authorization passes3.663GiB commit and starts one original-order full12 run.
+This progresses useful admitted work without lowering the rejected gates or
+closing owner apps. Native/UI prerequisites remain explicit; reports are not
+complete merely because a capacity reason is written down.
 
 Next qualify4B CPU16K actual1K then4K cold/reuse/edit/omission and the separately
 admitted GPU2/4K placement control. Finish a real dedicated VS Code source/read/

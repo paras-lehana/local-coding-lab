@@ -1,0 +1,390 @@
+{
+  "schema": "qwen9-reasoningcap-reviewed-v1",
+  "reviewed_utc": "2026-12-03T08:18:15.615770+00:00",
+  "run_id": "qwen9-q4-cpu16-unrestricted4096-ttlmerge-a",
+  "fixture_id": "frozen-coding-v1-ttlmerge",
+  "cohort": "qwen9-cpu16-ws55-reasoningcap-ttlmerge-v1",
+  "run_arm": "unrestricted",
+  "raw_parent_cohort": "qwen9-cpu16-ws55-reasoningcap-ttlmerge-v1",
+  "raw_child_cohort": "qwen9-cpu16-ws55-reasoningcap-ttlmerge-v1",
+  "identity": {
+    "model": {
+      "repo": "unsloth/Qwen3.5-9B-GGUF",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "filename": "Qwen3.5-9B-Q4_K_M.gguf",
+      "bytes": 5680522464,
+      "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+    },
+    "profile": "qwen35-9b-q4-cpu0-cpukv16k-thinking-no-repack",
+    "profile_sha256": "bfcf22a96c742e7da33ded29e3a35dc1ee6c4c9919ae6e763e5dca5bcaf0928c",
+    "configured_context_tokens": 16384,
+    "native_context_tokens": 262144,
+    "template_kwargs": {
+      "enable_thinking": true
+    },
+    "reasoning_effort": null,
+    "runtime_source_commit": "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
+    "runtime_manifest_sha256": "ae877df158060a1ff29f0696c152201667b14d5a3add3ecf05e89f7a8189e0e3",
+    "runtime_binary_sha256": {
+      "cublas64_12.dll": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c",
+      "cublasLt64_12.dll": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+      "cudart64_12.dll": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc",
+      "ggml-base.dll": "83118add5514f7783bd58d49e05e9a6ac6387c44035445fd56c887b08b67e586",
+      "ggml-cpu-alderlake.dll": "c35ef7550b3d1c8f0ea0fcfeb1fd03ebe982f91fb979fa55ebdb2fc0ee8d66d7",
+      "ggml-cpu-cannonlake.dll": "1b46b95e52fe8ac006e80e9ff77e077b04418ce5b4f002f945c5e922fc6345f6",
+      "ggml-cpu-cascadelake.dll": "030898f59aaf773ec79ad77e60f26f254a763692e2c549ce17dd0a0accb0d0d2",
+      "ggml-cpu-cooperlake.dll": "605772b0ebffaaa699161df4541dc62474460d30acb82550c0afc16010b60ca6",
+      "ggml-cpu-haswell.dll": "fc8bd2dc36c47d12d929fa29a6c4c721a5323dfa22d80ff9e44a32d23a3231fc",
+      "ggml-cpu-icelake.dll": "1d9fe795917be49fc1831f3892cadbe82c64dd7ee20c2855dfeee385a4dfb945",
+      "ggml-cpu-ivybridge.dll": "0e35bec153581be1dedd04fe6ec72ba25941cab52f36d2f5cff27a75e652ac9e",
+      "ggml-cpu-piledriver.dll": "af5863190ed43e19dd47e890d9e13f22eaa693f5ab12fc7fc8354027f84b23e1",
+      "ggml-cpu-sandybridge.dll": "906ff0368813580ce31c236813f2663bbc6bf8607e1537f57ceee2804db793c4",
+      "ggml-cpu-sapphirerapids.dll": "c55031a8f3923f6894c088f9a1fe50fb50e2ea70f7277aa1fb865f28fb47a792",
+      "ggml-cpu-skylakex.dll": "a905a137d3b8edd7f4f02297504b6abc722a8742392a8128e78fc3d4df0d6061",
+      "ggml-cpu-sse42.dll": "5b90725f323e8beb589ebea3c2eea19c5d44b84f88d8a3239e9182e63c17708a",
+      "ggml-cpu-x64.dll": "9bd69dea6d503a625930ee1df6057859fe5eb44be14cc87dc271c6ac3cef55db",
+      "ggml-cpu-zen4.dll": "e4f48c52ddceb132e68732a7889aaa9b5d7f82ec000a7faac92437fe88b16038",
+      "ggml-cuda.dll": "2a236ec493a338827e09bc9960a0f2659a8d26a7f6df5ee3bddcc5537dac39c0",
+      "ggml-rpc.dll": "a56dcf6b394b03ede72076bb454897b4828600008a33b45a998519da77f89e21",
+      "ggml.dll": "fc1770d5b736a9c8c5b8f4285740a2f4b2d1bbcb4c95f3a36dbacb5a450c2d60",
+      "libomp.dll": "a12116ba72d1d6820407cf30be23da04ce79d6bb8a71a5ee71759c5a1faa6f1c",
+      "llama-batched-bench-impl.dll": "45e6fc3a1aeb7097a0b10e4d5d2287e4cb4817b604dd0a5f728b7cc2d4bf392a",
+      "llama-bench-impl.dll": "e861cd44526c746538f05a2b955fbadcc13a544dcd3b6788e3bb65975e298cb3",
+      "llama-cli-impl.dll": "8b1474e8fef6f7841c26f77e6ddfcbea51b739add3808e788222a2086988522c",
+      "llama-common.dll": "47b6c70c48826864d42395af19957b6c37d141ce3bcf807b924ffa6dc49723b4",
+      "llama-completion-impl.dll": "d2d79f2f6f6fee0d07c02488160b6abbe3ae711760a80a546298d83b9d11ef4e",
+      "llama-fit-params-impl.dll": "97bec3b7e91b71823d072e6ac1fab7ed2c96b12b49140d541bd953b8b91d84a7",
+      "llama-perplexity-impl.dll": "86c1197fb8fc076fa3067d1ab8b4c00148fda80f95e16e8c5a0ed712fb636346",
+      "llama-quantize-impl.dll": "88d9761b9fe8c2563bf9d318c949a14d7d261de7dd5fb2b883c04efc866ce965",
+      "llama-server-impl.dll": "d0966b37e2042a6a5ab94cb9fa13e500c0ce404668dd5ec318ac93d937c07358",
+      "llama-server.exe": "342205d726c0d897c6f8f968f3ef10dabf430b14e674c6418287b59ac7feec3d",
+      "mtmd.dll": "43415ed750982827b264c513f118ecf4f0039cd8598577dd7aceae3e52c357bb",
+      "llama.dll": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",
+      "llama.stock.dll": "2fadbe0fee0b91e79ed01adf132b50d42b5e9ccd3fb6e3e1600770d8b2af5652"
+    },
+    "server_args": [
+      "--gpu-layers",
+      "0",
+      "--ctx-size",
+      "16384",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "64",
+      "--ubatch-size",
+      "64",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "f16",
+      "--cache-type-v",
+      "f16",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--reasoning",
+      "on",
+      "--reasoning-format",
+      "deepseek",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "header_sha256": "ed90584a53124282515834bd446095edbbcda39ad4ed994f0de9d9b30438839d",
+    "chat_template_sha256": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67",
+    "controller_code_hashes": {
+      "local-data\\2026-12-03-autonomous\\qwen9-reasoning-budget-prepared\\run_reasoning_budget_candidate.py": "401d9ea80cb1b87d6a8a66ebb7f029bc3650c527bf946928b42d763a5c1b0b24",
+      "scripts\\run_indic_candidate.py": "981edfaf6ddd986b7f464e5456fc940d8d93f397fe99b695061011b6470b3791",
+      "scripts\\run_context_ladder_candidate.py": "2fe9a749d65ad5f59888802bbcd34da59ccd31303b37e0ea9057405a0b905b02",
+      "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+      "local-data\\2026-12-03-autonomous\\qwen9-reasoning-budget-prepared\\collect_reasoning_budget.py": "79d53283120fed429e4b2329e1ebe6ee97ea0a7a4df5dc2162d58b0c234a0c7d",
+      "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+      "scripts\\gguf_metadata.py": "d957833c7043a756821a1df7585663f4d2f6c9b8a9cccebcb97bb2e7efecf8cf",
+      "scripts\\qwen35_graph_contract.py": "e30695655d36929627c43afc0ecb1c1656f96620da3e1d799137aad9be54f10f",
+      "local-data\\2026-12-03-autonomous\\qwen9-reasoning-budget-prepared\\reasoning_budget_contract.py": "d65a7b5ede0fd69c5c3b0ba398c4a09cd1fa3e4c155b0805164fe6c931291ff0",
+      "scripts\\run_coding_candidate.py": "1aceb26b9fbe98a8955692ef9b6270f62d2c5db6548dd5bfc6a7fbfc01ad4a04"
+    },
+    "controller_code_hash_verification": {
+      "normalized": {
+        "local-data/2026-12-03-autonomous/qwen9-reasoning-budget-prepared/run_reasoning_budget_candidate.py": "401d9ea80cb1b87d6a8a66ebb7f029bc3650c527bf946928b42d763a5c1b0b24",
+        "scripts/run_indic_candidate.py": "981edfaf6ddd986b7f464e5456fc940d8d93f397fe99b695061011b6470b3791",
+        "scripts/run_context_ladder_candidate.py": "2fe9a749d65ad5f59888802bbcd34da59ccd31303b37e0ea9057405a0b905b02",
+        "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+        "local-data/2026-12-03-autonomous/qwen9-reasoning-budget-prepared/collect_reasoning_budget.py": "79d53283120fed429e4b2329e1ebe6ee97ea0a7a4df5dc2162d58b0c234a0c7d",
+        "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+        "scripts/gguf_metadata.py": "d957833c7043a756821a1df7585663f4d2f6c9b8a9cccebcb97bb2e7efecf8cf",
+        "scripts/qwen35_graph_contract.py": "e30695655d36929627c43afc0ecb1c1656f96620da3e1d799137aad9be54f10f",
+        "local-data/2026-12-03-autonomous/qwen9-reasoning-budget-prepared/reasoning_budget_contract.py": "d65a7b5ede0fd69c5c3b0ba398c4a09cd1fa3e4c155b0805164fe6c931291ff0",
+        "scripts/run_coding_candidate.py": "1aceb26b9fbe98a8955692ef9b6270f62d2c5db6548dd5bfc6a7fbfc01ad4a04"
+      },
+      "raw_key_style_preserved": true,
+      "scope": "Exact key/value set; only Windows separators normalized"
+    },
+    "resident_set": {
+      "requested_maximum_gib": 5.5,
+      "maximum_bytes": 5905580032,
+      "flags": 6,
+      "reserve_gib": 3.5
+    },
+    "qualification": {
+      "completed": true,
+      "output_cap_tokens": 1024,
+      "reasoning_budget_override": null,
+      "whole_case_seconds": 130.84400000001187,
+      "input_tokens": 11,
+      "output_tokens": 369
+    },
+    "actual_props_sha256": "5da8ee6a1c18a98d0fae67081391b95952279a7048492c5493c2e216e0f4a6e3",
+    "native_probe_sha256": "412fc5a309805d0cba8aea9e974c4c43af5a949ea4632235f3a6f06f9034b3ea"
+  },
+  "stop": {
+    "normal_stop_verified": true,
+    "controller_status": "collection-incomplete",
+    "guard_status": "requested_stop",
+    "new_monitored_hardware_event": false,
+    "stop_sha256": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+    "hardware_stability_claim": false
+  },
+  "controls": {
+    "tasks": [
+      "ttl_lru",
+      "js_merge"
+    ],
+    "output_tokens": 4096,
+    "whole_case_deadline_seconds": 1200.0,
+    "reasoning_budget_tokens": -1,
+    "reasoning_cap_semantics": "Per thinking block; not an aggregate agent budget",
+    "greeting_output_tokens": 1024,
+    "greeting_reasoning_budget_override": null,
+    "greeting_deadline_seconds": 600,
+    "temperature": 0.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0,
+    "seed": 73,
+    "cache_prompt": false,
+    "enable_thinking": true
+  },
+  "completion": {
+    "requested": 2,
+    "completed": 0
+  },
+  "behavior_grading_coverage": {
+    "requested": 2,
+    "graded": 0
+  },
+  "subset_task_passes": null,
+  "overall_twelve_task_score": null,
+  "weighted_campaign_score": null,
+  "promoted": false,
+  "load_seconds": 11.828000000008615,
+  "memory": {
+    "sample_count": 337,
+    "counters": {
+      "process_working_set_gib": {
+        "minimum": 0.0462493896484375,
+        "maximum": 5.5
+      },
+      "process_private_gib": {
+        "minimum": 0.12113571166992188,
+        "maximum": 1.3683395385742188
+      },
+      "process_peak_working_set_gib": {
+        "minimum": 0.0462493896484375,
+        "maximum": 5.500022888183594
+      },
+      "ram_free_gib": {
+        "minimum": 6.2433624267578125,
+        "maximum": 12.608100891113281
+      },
+      "commit_available_gib": {
+        "minimum": 1.9111289978027344,
+        "maximum": 3.7331275939941406
+      },
+      "vram_free_mib": {
+        "minimum": 5220.0,
+        "maximum": 5438.0
+      },
+      "gpu_c": {
+        "minimum": 48.16,
+        "maximum": 49.09
+      }
+    },
+    "literal_buffer_rows": [
+      {
+        "line": 157,
+        "device": "CPU_Mapped",
+        "kind": "model",
+        "reported_mib": 5406.91
+      },
+      {
+        "line": 178,
+        "device": "CPU",
+        "kind": "output",
+        "reported_mib": 0.95
+      },
+      {
+        "line": 179,
+        "device": "CPU",
+        "kind": "KV",
+        "reported_mib": 512.0
+      },
+      {
+        "line": 190,
+        "device": "CUDA_Host",
+        "kind": "compute",
+        "reported_mib": 16.1
+      }
+    ],
+    "buffer_rows_summed": false,
+    "physical_kv_growth_bytes": null,
+    "note": "Allocated buffers, private commit, resident working set and whole-device/system counters are distinct. Samples can miss peaks; desktop deltas include other applications."
+  },
+  "tasks": [
+    {
+      "task": "ttl_lru",
+      "completion": "incomplete",
+      "format": null,
+      "behavior": {
+        "status": "unscored",
+        "task_pass": null,
+        "checks_passed": null,
+        "checks_run": null,
+        "expected_frozen_checks": 34
+      },
+      "request_sha256": "2aaf4eb2523f732dbc3c331a1c573d2526719e6635905d38b2e81794239e70e7",
+      "finish_reason": null,
+      "timing": {
+        "wall_seconds": 1200.0309999999881
+      },
+      "usage": {},
+      "server_timings": {},
+      "collector_timing": {
+        "wall_seconds": 1200.0309999999881
+      },
+      "collection_error_present": true,
+      "response_sha256": "fc503f2a6ae34f0c26e9339200c5e851ff145aff9f075f0349d0d48481407165",
+      "delivered_final_text_present": false,
+      "reasoning_present": false,
+      "stream_phase_times": {
+        "first_reasoning_seconds": 7.719000000011874,
+        "first_final_seconds": null,
+        "last_recorded_event_seconds": 1199.625,
+        "actual_reasoning_tokens": null
+      },
+      "reason": "incomplete-or-failed-transport"
+    },
+    {
+      "task": "js_merge",
+      "completion": "not-run",
+      "format": null,
+      "behavior": {
+        "status": "unscored",
+        "task_pass": null,
+        "checks_passed": null,
+        "checks_run": null,
+        "expected_frozen_checks": 8
+      },
+      "reason": "not-run"
+    }
+  ],
+  "reasoning_cap_trace": {
+    "line_numbers": {
+      "activation": [],
+      "rearm": [],
+      "exhausted": [],
+      "utf8_wait": [],
+      "forced_done": [],
+      "natural_end": []
+    },
+    "server_log_sha256": "7e6067e52488b3d3dc5493d70fe8d2f878fc15fe4df22b4da13fcd3c8038f805",
+    "scope": "Run-level aggregate only. No automatic per-task attribution, reasoning token count or answer-quality inference.",
+    "actual_reasoning_token_count": null
+  },
+  "provenance": {
+    "review_sha256": "df08b0b0cf9e3c6108f8d7cdbb36b3b5d1ffa6b1c39ad44f7918fd0cf3b2aac8",
+    "files_sha256": {
+      "owned-coding.json": "f304d424784fbdb97f06dcc04e110bcf81c6fcd6c2bc69567e31640740badf6b",
+      "coding/collect.json": "951d139fbfc402a7e3ac8150f0b847a7bc8ab8fd5a5b4d0bc949e9a793846a5f",
+      "frozen-suite.py": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+      "props.json": "5da8ee6a1c18a98d0fae67081391b95952279a7048492c5493c2e216e0f4a6e3",
+      "default-template-probe.json": "412fc5a309805d0cba8aea9e974c4c43af5a949ea4632235f3a6f06f9034b3ea",
+      "reviewed-reasoningcap-selection.json": "a30723d0ba3fe7c6fd267bacdacaab4d3ae80b43e1dcffb05e876217da2f9e4c",
+      "grading-reasoningcap-a/reviewed-grades.json": "fef5b6a25c276651605f301749636195d4dbb0f7de412d4110cb49c77322d8c4",
+      "reviewed-runtime-manifest.json": "ae877df158060a1ff29f0696c152201667b14d5a3add3ecf05e89f7a8189e0e3",
+      "coding/requests/ttl_lru.json": "2aaf4eb2523f732dbc3c331a1c573d2526719e6635905d38b2e81794239e70e7",
+      "coding/responses/ttl_lru.json": "fc503f2a6ae34f0c26e9339200c5e851ff145aff9f075f0349d0d48481407165",
+      "coding/requests/ttl_lru.events.jsonl": "3276bf818b2522252bdf6acd06c8456253f9748b26172607cb0bbc975391877b",
+      "ttl_lru-input.json": "30289f3e25a4ba1c10a615c014df9f7e5755bf97af943eccb40c39161b3e5ce5",
+      "server/runs/server-20261203-132057/stop.json": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+      "server/runs/server-20261203-132057/server.log": "7e6067e52488b3d3dc5493d70fe8d2f878fc15fe4df22b4da13fcd3c8038f805",
+      "server/runs/server-20261203-132057/memory.jsonl": "59cfc89d7740b91e056ff00c2d9e6d6bf2f3c1fa14ad4cf1f671c4cea123240e",
+      "server/runs/server-20261203-132057/launch.json": "764a9494d2fecbb48a9f8fd089d3725e6661f47ea738a8cca0e55c47475b4cc9",
+      "server/runs/server-20261203-132057/process.json": "44f419435a5163b0856c60984f342c15b8dcabd45a9622ebc39b6bc5c584e10b",
+      "server/runs/server-20261203-132057/working-set-limit.json": "711027c344d4a5b776ef2855296b04fb4a3223c9e6b423ca1dd94bf36b8564ba",
+      "hi-cold-request.json": "fcef79868f98267526ef88200f0af9ea05cd3f6b0ff01072c1ab1b661a6ab3c1",
+      "hi-cold-response.json": "6be1328e5f3d8365290c24e15786af785885bb856f235871f42b660c829e2f90",
+      "hi-cold-classification.json": "6d6353b3b5edef9b7a3a81473cd6347ddadc53a56659742bb874d00031da6264",
+      "greeting-input.json": "022e9756fa77117c39850774e89ccfe921ca2e11811828adb30566d5ed74bafc"
+    },
+    "adapter_sha256": "8f29a55a4d8308497b6f5afb87fea8dd27052adc6b9998047eaddd663aa9c7ba",
+    "frozen_generic_helper_sha256": "396458ceae2354357464342547d266d4ca5afff50517a4d6b6f05098ea29bfc1",
+    "exporter_sha256": "48840dde84d90bb6c237fe4a7166d649a171b4a6c4accbe0da75e937f4fdaf94",
+    "source_lock_sha256": "624a2e9e9e488f971f103599da8fcf830e1dff60d73fa1606b42a80450ff07d3",
+    "sealed_inference_inventory_sha256": "28110d7ac61c48d10ebacee1461416ef3d887ff121a6f8e69a3f18023102b5fc",
+    "node_sha256": "67ca5783febb8bf85736c79fcdd92c8d6d465a0eb2a082672bcdfa76a506751c",
+    "grader_pins": {
+      "suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+      "python": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+      "javascript": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+      "isolation": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9"
+    }
+  },
+  "limitations": [
+    "NativeON is fixed. New512/1024/unrestricted4096 requests differ only in the budget field within matched time cohorts; oldON2048 remains a separate historical configuration.",
+    "Reasoning and forced delimiters share total4096 output with final source. Cap re-arms per block and may wait for UTF-8 completion; it is not a trained high/max effort setting.",
+    "Extended2400 completions must not enter1200 scores. This unreplicated development subset is not a broad ranking.",
+    "Two selected frozen development questions, not the four/12-task suite.",
+    "Only reviewed complete final source is graded; reasoning stays private.",
+    "Missing, partial, screened and infrastructure outcomes remain unscored.",
+    "No general coding, full16K retention, editor pass or promotion follows."
+  ]
+}

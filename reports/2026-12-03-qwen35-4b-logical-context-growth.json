@@ -1,0 +1,52 @@
+{
+  "schema": "reviewed-logical-slot-observation-v1",
+  "run_id": "qwen4-q6-cpu4-full12-a",
+  "profile_sha256": "3c9d13b8390406f2e985d9f7021dbba3be47371a0202a253b1c7128fd31655b1",
+  "runtime_source_commit": "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
+  "method": "Two read-only GET /slots observations during one active task, approximately fifteen seconds apart; no new generation or cache mutation",
+  "same_active_task": true,
+  "configured_context_tokens": 4096,
+  "logical_retained_tokens": [909, 969],
+  "decoded_tokens": [740, 800],
+  "processed_prompt_tokens": [169, 169],
+  "cached_prompt_tokens": [0, 0],
+  "logical_sequence_delta": 60,
+  "decoded_delta": 60,
+  "physical_kv_used_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "snapshots": [
+    {
+      "started_utc": "2026-12-03T08:35:19.785824+00:00",
+      "finished_utc": "2026-12-03T08:35:19.859984+00:00",
+      "read_seconds": 0.07800000000861473,
+      "nearest_sample_working_set_gib": 3.8331336975097656,
+      "nearest_sample_private_gib": 0.9781761169433594
+    },
+    {
+      "started_utc": "2026-12-03T08:35:34.880033+00:00",
+      "finished_utc": "2026-12-03T08:35:34.933449+00:00",
+      "read_seconds": 0.062000000005355105,
+      "nearest_sample_working_set_gib": 3.8331527709960938,
+      "nearest_sample_private_gib": 0.9781837463378906
+    }
+  ],
+  "interpretation": "Retained logical tokens grow within existing capacity. Nearly flat sampled residency does not identify occupied physical KV bytes, and earlier tasks already touched buffers.",
+  "source_review": "Actual server-context.cpp slot serialization, generated-token retention and GET handler; common.h slots default. n_prompt_tokens includes retained generated tokens. No current physical KV occupancy gauge established.",
+  "limitations": [
+    "Two snapshots during one task, not an input-length ladder",
+    "Memory samples are nearest existing periodic observations, not simultaneous isolated KV measurements",
+    "GET slot queries enqueue small high-priority read-only tasks and may affect scheduling",
+    "No general RAM-growth slope, long-context retention, cache persistence after unload or quality claim",
+    "Separate sidecar; original full12 exporter does not integrate it"
+  ],
+  "provenance": {
+    "capture_sha256": "d87accf3a603a9344f6fd514b7b11269465724f15acfd6547f7b06d2758242d1",
+    "capture_helper_sha256": "29d7c5506fe2dce429194d1ab627ef727c459f4454db85251930ff0d49b13e35",
+    "server_context_source_sha256": "9cb9672bdd296b0f2629db19e390e4ead6864e8bdb5e44a1f2469ea389d8f1b3",
+    "common_header_source_sha256": "dd6ec3fd36c98e147da73573462e5c923424fb7e4250b31d8f2ab8e345b0d160",
+    "whole_run_memory_sha256": "b82d295b7b239b3f1827523eb8fc3296430c4fd95d29ca4cf12978400197e812",
+    "independent_system_counter_capture_sha256": "763d0ae58fc538ae9134bd418cf477e4f5df47215ff9c9d38fd667b707e387b1"
+  },
+  "model_score": null,
+  "expanded_checklist_complete": false
+}

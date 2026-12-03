@@ -292,6 +292,9 @@ def execute(args: argparse.Namespace) -> int:
             ROOT / "benchmark.py", Path(gguf_metadata.__file__),
             Path(graph.__file__))},
     }
+    if context_tools.qwen4_controls.has_control_marker(profile):
+        base_source = Path(context_tools.qwen4_graph.__file__)
+        state["code_sha256"][str(base_source.relative_to(ROOT))] = lab.digest(base_source)
     owner.save_json(record, state)
     launcher = None
     try:

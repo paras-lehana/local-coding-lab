@@ -6,10 +6,14 @@ contains actual CPU4K results: hi3.406/3.438s;6/6file reads but7/9facts,
 Timeout precedence, exact Hindi literal and missing/None defaults fail. This is
 the18th observed trained checkpoint, not a completed expanded checklist.
 Its common screen subsequently grades intervals72/105, TTL5/34 and merge4/8;
-all three completed tasks fail. Pool is truncated and unscored. Full12 and
-live editor coverage remain open, so the artifact is retained.
-Current canonical ledger counts include its first greeting/file/Indic rows;
-the separate common-coding receipt awaits a later increment.
+all three completed tasks fail. The separate original-order
+[full12 attempt](../reports/2026-12-03-qwen35-4b-q6-cpu4-full12.json) attempts all
+twelve: ten complete answers fail isolated whole-task checks, CSV/pool reach
+2048output and remainnull. Full12 subtotalnull. The new native-thinking control
+rejects before load at3.014GiB commit versus3.25required; live editor coverage
+remains open, so the artifact is retained. The canonical ledger now includes
+common4 and9B512/1024cap task rows:309configs/194seals/148metrics/222columns.
+Later full12 and logical-context evidence remain separately linked reports.
 
 **3 December update:** [expanded campaign](tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md)
 adds evolving metric/configuration coverage, Indic/device candidates and article
