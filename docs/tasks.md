@@ -2,6 +2,30 @@
 
 > Last updated:2026-12-03. Latest dated receipts supersede older active queues.
 
+09:50UTC resumed source/runtime control: all inference engines are off. The
+same-commit CPU-only subset b11838-noprefetch-cpu-v1 is physically installed,
+but its preserved installation receipt says installed-not-native-qualified.
+Root reads its exact inventory/PE policy and lab dispatch; a separate private
+Qwen3-0.6B qualification wrapper with owned loaded-module proof is being
+prepared. This is a new backend condition, not a reduced CUDA-profile gate.
+The proposed2.25GiB commit admission is a forecast, not an observed fit;
+unchanged1GiB runtime stop and all other resource/event/ownership rules remain.
+No runtime-native result, new trained identity, live-editor pass or checklist
+completion is credited. Owner apps remain open; no pagefile/hardware changes.
+
+09:45UTC dense admissions recorded: Qwen3-0.6BQ8, Qwen3-1.7BQ6 and the distinct
+Qwen3-4B-Instruct-2507Q6 are fully downloaded and SHA256 verified. Root reads
+their actual scalar/template contracts, independent tied-weight tensor
+inventories and the pinned qwen3.cpp;12private contract tests pass0.157s.
+Three exact public CPU0/2K/q8KV/no-repack profiles and model entries are adopted
+without changing45previous model dictionaries. Fresh CUDA-runtime admission
+rejects all three before model load: available commit2.135/2.403/2.195GiB
+versus gates2.875/3.125/3.5GiB respectively. These are not native OOMs or
+quality tests. Report ea727c2f... and three model-wise records preserve null
+answers/scores, exact sources, profiles and pending checklists. Public suite
+354tests passes33.935s after adoption. Actual18trained identities and
+0expanded-complete checklists remain unchanged; continuous work proceeds.
+
 09:25UTC next-control artifacts: Qwen3-0.6BQ8 completes639,447,744bytes/full
 e150ed54... verification, actual310-tensor metadata available. Root reads entire
 embedded template/scalars and actual pinned qwen3.cpp. Complete tensor contract,

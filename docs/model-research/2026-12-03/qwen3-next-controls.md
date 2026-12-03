@@ -1,5 +1,16 @@
 # Qwen3 trained-checkpoint and capacity controls
 
+**09:39UTC disposition:** All three selected artifacts are now fully verified
+on physicalE, with independently bound310/310/398-tensor headers/templates.
+Twelve source/guard controls pass0.157s. The initial2K profiles are adopted,
+but fresh0.6/1.7/Instruct admissions all reject before loading at2.135/2.403/
+2.195GiB available commit versus2.875/3.125/3.5required. Native inference,
+quality, long context and actual VS Code work remainunrun. The
+[sealed numerical record](../../../reports/2026-12-03-qwen3-dense-admissions.json)
+does not add to the18observed identities. No app closed, gate lowered, old
+source rewritten or baseline reset. The initial tiny reserve correction and
+larger footprint forecasts below are explicit proposals, not measured fit.
+
 3December2026 continuation. Source/installation plan, not a model ranking.
 Current campaign remains18inference-observed trained identities and0completed
 expanded checklists. No candidate on this page has returned local inference yet.
@@ -17,7 +28,7 @@ small weights or to count extra quantizations as models.
 | Planned next: Qwen3-4B-Instruct-2507 |[Q6_K](https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/tree/a06e946bb6b655725eafa393f4a9745d460374c9),3,306,261,600B,SHA256`cd7b21b38b3e71400587c184b6a9b04d3beb4d13fdae6464d4075dee4f1bc5ad`| Download completed09:22:34UTC; full hash verified; actual header398tensors. Complete graph/template/profile/native qualification pending |
 | Later trained pair: Qwen3-4B-Thinking-2507 |[Q6_K](https://huggingface.co/unsloth/Qwen3-4B-Thinking-2507-GGUF/tree/f40adb104d4d44aee52f398b60597c5866a973a3),3,306,261,632B,SHA256`1e849aece19183640fb2a0401e14e28cab540e67f28d495879b04ad5a94a2b16`| Remote metadata verified; not downloaded or native-tested |
 | Temporary constrained-host control: Qwen3-0.6B |[Q8_0](https://huggingface.co/unsloth/Qwen3-0.6B-GGUF/tree/50968a4468ef4233ed78cd7c3de230dd1d61a56b),639,447,744B,SHA256`e150ed544dfe6016930c026a93913a5e3184181ebfe6ab2223ae01dd0491784c`| Download completed09:24:52UTC, full hash verified; actual header310tensors. Native qualification unrun |
-| Next small coding control: Qwen3-1.7B |[Q6_K](https://huggingface.co/unsloth/Qwen3-1.7B-GGUF/tree/d7f544eead698dbd1f15126ef60b45a1e1933222),1,417,755,200B,SHA256`6a9cadec4883df6f3efcf337103479dcc6a3efa9f5f8cc64a904dba57808207a`| Source-only; separately justified footprint/admission required |
+| Next small coding control: Qwen3-1.7B |[Q6_K](https://huggingface.co/unsloth/Qwen3-1.7B-GGUF/tree/d7f544eead698dbd1f15126ef60b45a1e1933222),1,417,755,200B,SHA256`6a9cadec4883df6f3efcf337103479dcc6a3efa9f5f8cc64a904dba57808207a`| Downloaded09:30:58UTC/full hash verified;310-tensor header reviewed; fresh admission rejected before native |
 
 Publisher source pins do not establish which exact training-source revision the
 quantizer used. Remote LFS hashes become local verification only after complete
@@ -60,12 +71,14 @@ Qwen3.5 hybrid's128MiB+50.25MiB state arithmetic to these dense models.
    event baseline and one-engine ownership checks. No source-only pass counts
    as a native qualification.
 3. Source-plan0.6BQ8 atCPU0/2K/q8CPU KV,no-repack/no-prefetch,t4/b16/u16,
-   thinkingOFF. Use conservative **new** commit admission2.875GiB, RAM4GiB,
-   WS1.75/reserve2.25GiB; stops remain RAM2.5GiB/commit1GiB/VRAM400MiB/84C.
+   thinkingOFF. Use conservative **new** commit admission2.875GiB, RAM4.25GiB,
+   WS1.75/reserve2.5GiB; stops remain RAM2.5GiB/commit1GiB/VRAM400MiB/84C.
    The earlier2.25GiB estimate used an unqualified0.6GiB runtime forecast and
    is not adopted. The larger forecast allows the measured4B residual analogy
    plus uncertainty; it is still not a proven bound. A2.255GiB snapshot cannot
    authorize this candidate. No old model gate is changed.
+   The initial reserve2.25/RAM4 proposal is also superseded before any adoption:
+   the existing shared guard requires RAM reserve at least the2.5GiB stop floor.
 4. Qualify actual props, generation prefix, rendered/tokenized input, cold/
    repeated bare greeting, exact buffers and sampled private/resident/system
    counters. Record normal/resource/event stops and preserve every failed arm.

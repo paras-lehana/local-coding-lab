@@ -1,0 +1,189 @@
+{
+  "schema": "qwen3-dense-admission-dispositions-v1",
+  "trained_models_added_to_observed_count": 0,
+  "observed_campaign_identity_count": 18,
+  "expanded_complete_count": 0,
+  "source_contract_tests": {
+    "passed": 12,
+    "seconds": 0.157,
+    "scope": "offline-harness-only"
+  },
+  "catalog_before_sha256": "59a94a2cae96bee8b338b36f4e4a286d20f3ba39616a3107630043916f9f40b3",
+  "catalog_after_sha256": "c1861399a06f121106979b4ab15f4127ece503a4686c60c6c90821459260d3ef",
+  "prior_model_dictionaries_preserved": 45,
+  "source_review_sha256": "a0406d6b033373a765618e731c8b33304167d71ce13055e56b3c339a2aa13add",
+  "models": [
+    {
+      "model_id": "qwen3-0.6b-q8",
+      "artifact": {
+        "repo": "unsloth/Qwen3-0.6B-GGUF",
+        "revision": "50968a4468ef4233ed78cd7c3de230dd1d61a56b",
+        "filename": "Qwen3-0.6B-Q8_0.gguf",
+        "bytes": 639447744,
+        "sha256": "e150ed544dfe6016930c026a93913a5e3184181ebfe6ab2223ae01dd0491784c"
+      },
+      "download_finished_utc": "2026-12-03T09:24:52.072309+00:00",
+      "full_local_hash_verified": true,
+      "parsed_tensor_count": 310,
+      "source_context_metadata_tokens": 40960,
+      "profile": "qwen3-0.6b-q8-cpu0-cpukv2k-off-no-repack",
+      "profile_sha256": "78f98c5aaf204a8a7d9967eef02e2b1caf50dad146f00a5db3dec7779bd175a6",
+      "proposed_context_tokens": 2048,
+      "actual_native_context_tokens": null,
+      "proposed_gpu_layers": 0,
+      "proposed_kv_location": "cpu",
+      "proposed_cache_type": "q8_0",
+      "proposed_thinking": false,
+      "status": "capacity-rejected-before-weight-reverification-and-native-load",
+      "rejected_utc": "2026-12-03T09:38:32.602090+00:00",
+      "blocking_resource": "available-windows-commit",
+      "admission_required": {
+        "load_min_ram_free_gib": 4.25,
+        "load_min_commit_available_gib": 2.875,
+        "load_min_vram_free_mib": 1024
+      },
+      "observed": {
+        "time": 1796290712.5214117,
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 9.739818572998047,
+        "commit_limit_gib": 93.92618560791016,
+        "commit_available_gib": 2.1345138549804688,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 5507.0,
+        "gpu_c": 48.5
+      },
+      "native_model_loaded": false,
+      "local_response_observed": false,
+      "decode_tokens_per_second": null,
+      "coding_score": null,
+      "file_grounding_score": null,
+      "live_ide_pass": null,
+      "expanded_checklist_complete": false,
+      "provenance": {
+        "failure_sha256": "b8cefda9dfc464b3530fd6e0cc3a57614895349cb998b3b8a2665bb9c0253a25",
+        "memory_sha256": "eadc6a3df1bd5bbfabfeddf0f65d6513f44b273f4975b1983ecafa79968f9d7e",
+        "engine_inventory_sha256": "5b661c7f5d285e948b3734ba08d14e75c6955e9f1f734f43b9c8b2cadcc1039d",
+        "ollama_inventory_sha256": "c8cdda2058dfad73596cb9baef30bb2a825485859ad54c8d9cf5a10a457b0c8c",
+        "download_receipt_sha256": "6f0f90c1fee3e280af61bf249d575d494e64306051a94da202b92a69c0791b3b",
+        "header_sha256": "1334b9597962a8955461860a31803bbd8e31b8b79a3c965bcfa3b5be1ad4ec8f"
+      }
+    },
+    {
+      "model_id": "qwen3-1.7b-q6",
+      "artifact": {
+        "repo": "unsloth/Qwen3-1.7B-GGUF",
+        "revision": "d7f544eead698dbd1f15126ef60b45a1e1933222",
+        "filename": "Qwen3-1.7B-Q6_K.gguf",
+        "bytes": 1417755200,
+        "sha256": "6a9cadec4883df6f3efcf337103479dcc6a3efa9f5f8cc64a904dba57808207a"
+      },
+      "download_finished_utc": "2026-12-03T09:30:58.331108+00:00",
+      "full_local_hash_verified": true,
+      "parsed_tensor_count": 310,
+      "source_context_metadata_tokens": 40960,
+      "profile": "qwen3-1.7b-q6-cpu0-cpukv2k-off-no-repack",
+      "profile_sha256": "ea86c7fb03b79ce0d9d00af65b67337da81ec9b1071772ee97398d4a6817699d",
+      "proposed_context_tokens": 2048,
+      "actual_native_context_tokens": null,
+      "proposed_gpu_layers": 0,
+      "proposed_kv_location": "cpu",
+      "proposed_cache_type": "q8_0",
+      "proposed_thinking": false,
+      "status": "capacity-rejected-before-weight-reverification-and-native-load",
+      "rejected_utc": "2026-12-03T09:38:57.143996+00:00",
+      "blocking_resource": "available-windows-commit",
+      "admission_required": {
+        "load_min_ram_free_gib": 6.5,
+        "load_min_commit_available_gib": 3.125,
+        "load_min_vram_free_mib": 1024
+      },
+      "observed": {
+        "time": 1796290737.0709991,
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 9.940757751464844,
+        "commit_limit_gib": 93.92618560791016,
+        "commit_available_gib": 2.4034881591796875,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 5508.0,
+        "gpu_c": 48.47
+      },
+      "native_model_loaded": false,
+      "local_response_observed": false,
+      "decode_tokens_per_second": null,
+      "coding_score": null,
+      "file_grounding_score": null,
+      "live_ide_pass": null,
+      "expanded_checklist_complete": false,
+      "provenance": {
+        "failure_sha256": "7d19716f3f0e42a983aba01bd60e644136fd063c5146dccd4f41c35293db5872",
+        "memory_sha256": "fee375c29c8e580ca3be1a879685efebc3dd2175e31626af24016675d4e813d4",
+        "engine_inventory_sha256": "5b661c7f5d285e948b3734ba08d14e75c6955e9f1f734f43b9c8b2cadcc1039d",
+        "ollama_inventory_sha256": "c8cdda2058dfad73596cb9baef30bb2a825485859ad54c8d9cf5a10a457b0c8c",
+        "download_receipt_sha256": "abf5fe72ba81dede298d74250a005135699904814ff9a28357d17b577abac8b1",
+        "header_sha256": "c0c47659fc1a98b49f8483a84194593ebc5b00abaf3743d8b79b39f23fdef717"
+      }
+    },
+    {
+      "model_id": "qwen3-4b-instruct2507-q6",
+      "artifact": {
+        "repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "filename": "Qwen3-4B-Instruct-2507-Q6_K.gguf",
+        "bytes": 3306261600,
+        "sha256": "cd7b21b38b3e71400587c184b6a9b04d3beb4d13fdae6464d4075dee4f1bc5ad"
+      },
+      "download_finished_utc": "2026-12-03T09:22:34.385444+00:00",
+      "full_local_hash_verified": true,
+      "parsed_tensor_count": 398,
+      "source_context_metadata_tokens": 262144,
+      "profile": "qwen3-4b-instruct2507-q6-cpu0-cpukv2k-off-no-repack",
+      "profile_sha256": "e66be52aa8fb968d6cf68e37a38617a3760cb4b7a86c215bad192bfca6b5d08a",
+      "proposed_context_tokens": 2048,
+      "actual_native_context_tokens": null,
+      "proposed_gpu_layers": 0,
+      "proposed_kv_location": "cpu",
+      "proposed_cache_type": "q8_0",
+      "proposed_thinking": false,
+      "status": "capacity-rejected-before-weight-reverification-and-native-load",
+      "rejected_utc": "2026-12-03T09:39:45.755958+00:00",
+      "blocking_resource": "available-windows-commit",
+      "admission_required": {
+        "load_min_ram_free_gib": 8,
+        "load_min_commit_available_gib": 3.5,
+        "load_min_vram_free_mib": 1024
+      },
+      "observed": {
+        "time": 1796290785.6828783,
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 9.786548614501953,
+        "commit_limit_gib": 93.92618560791016,
+        "commit_available_gib": 2.195171356201172,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 5508.0,
+        "gpu_c": 48.5
+      },
+      "native_model_loaded": false,
+      "local_response_observed": false,
+      "decode_tokens_per_second": null,
+      "coding_score": null,
+      "file_grounding_score": null,
+      "live_ide_pass": null,
+      "expanded_checklist_complete": false,
+      "provenance": {
+        "failure_sha256": "c1ad1947cb3925f90a3062cd2d6444acc3a0151671cc43c3c6fb1db460d405ee",
+        "memory_sha256": "1041afbb19125fac669bdd1497d1584c2aff6fbb55b6df9ef3947212c93f3fe3",
+        "engine_inventory_sha256": "5b661c7f5d285e948b3734ba08d14e75c6955e9f1f734f43b9c8b2cadcc1039d",
+        "ollama_inventory_sha256": "c8cdda2058dfad73596cb9baef30bb2a825485859ad54c8d9cf5a10a457b0c8c",
+        "download_receipt_sha256": "9d16d085eb496d8b27e046a65432e4dec8a471c51990bf997938a8a1b73083e3",
+        "header_sha256": "3830403840ff1b9af368e7b5c3e219b9382900cb4c4a9e51b88ada523a0872a1"
+      }
+    }
+  ],
+  "limitations": [
+    "No native OOM or quality failure inferred from admission",
+    "Configured context is not actual observed native capacity",
+    "Artifact size is not private or resident memory",
+    "No owner application closure or old-model gate reduction",
+    "Source forecasts remain unqualified until native memory measurements"
+  ]
+}

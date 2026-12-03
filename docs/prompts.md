@@ -2,6 +2,19 @@
 
 > Last updated: 2026-12-03. See the expanded campaign and dated continuations.
 
+Ongoing28 continuation,3December09:50UTC: three Qwen3 dense artifacts are now
+full-hash verified and their exact contracts/profiles adopted. Twelve private
+contract tests pass0.157s;354public tests pass33.935s. All three initial native
+admissions reject before loading on available Windows commit; these produce no
+new model-quality evidence or tested-identity credit. Their public admission
+report ea727c2f... and individual records retain missing cells explicitly.
+The installed same-source CPU-only runtime is not yet native-qualified; root
+is reviewing a separate minimal-memory control with actual loaded-module proof.
+Old CUDA gates remain frozen, owner apps open, baseline/event and runtime stop
+limits unchanged. Reports/checklists and actual owned-window VS Code coding
+remain required before model retirement. This is an active progress entry,
+not a final closeout or an owner approval checkpoint.
+
 | # | Date | Time (IST) | Topic | Type | Status | Link |
 |---|---|---|---|---|---|---|
 |28|2026-12-03|Ongoing|Continuous execution, live VS Code and fifty distinct models|Research / Implementation / Experiment|Active; no phase-ending approval loop|[Entry](#2026-12-03-continuous-live-ide-campaign)|

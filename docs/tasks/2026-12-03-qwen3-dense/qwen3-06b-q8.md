@@ -1,0 +1,52 @@
+# Qwen3-0.6B Q8: capacity control, no inference yet
+
+3December2026. This is a separately trained original Qwen3 checkpoint, not a
+quantization of Qwen3.5-4B. It adds no inference-observed identity yet.
+
+The model tests the smallest practical source-qualified dense path while the
+owner keeps applications open. It is a runtime/capacity control, not the proposed
+intelligence winner. Q8 avoids adding a very-low-bit weight confound to that
+first question. No local answer, coding bug or model-quality claim is available.
+
+| Item | Verified artifact or proposed condition |
+|---|---|
+| Publisher |[Qwen/Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B/tree/c1899de289a04d12100db370d81485cdf75e47ca), Apache2 |
+| Quantizer |[unsloth pinned revision](https://huggingface.co/unsloth/Qwen3-0.6B-GGUF/tree/50968a4468ef4233ed78cd7c3de230dd1d61a56b) |
+| Artifact |Qwen3-0.6B-Q8_0.gguf;639,447,744B; SHA256`e150ed544dfe6016930c026a93913a5e3184181ebfe6ab2223ae01dd0491784c` |
+| Local verification |Physical E, full expected file hash verified09:24:52UTC; actual310-tensor tied header, Q8weights/F32norms reviewed |
+| Graph |28dense attention layers,hidden1024/FFN3072,16query/8KVheads,head128; source context metadata40960 |
+| Initial profile |[CPU2K q8KV OFF/no-repack](../../../profiles/qwen3-0.6b-q8-cpu0-cpukv2k-off-no-repack.json), SHA78f98c5a... |
+| Proposed execution |CPU0,mmap/no-prefetch/no-repack,t4/b16/u16,CPUq8K/V,one2Kslot,thinkingfalse/off; WS1.75GiB/reserve2.5GiB |
+| Runtime |Existing isolatedb11838-noprefetch-v1, source4231b23dc2c46661d01157aac5245bdcf03ce4b1; no new build |
+| Required admission |AvailableRAM4.25GiB/commit2.875GiB/freeVRAM1024MiB; unchanged live stops2.5GiB/1GiB/400MiB/84C |
+| Actual admission |09:38:32UTC rejects before load: RAM9.739819GiB,commit2.134514GiB,freeVRAM5507MiB |
+
+The [sealed admission record](../../../reports/2026-12-03-qwen3-dense-admissions.json)
+keeps artifact verification separate from this failed fresh admission. No native
+model allocation or OOM occurs. Ollama has no loaded models; no other inference
+engine is observed at the check. Memory forecasts remain unqualified. The earlier
+reserve2.25GiB proposal is corrected before adoption because it violated the
+existing RAM-stop invariant; neither known gates nor live stops are lowered.
+
+Source-supported advantages are small weights, native tools/think switch and a
+same-family comparison with1.7B. Limitations are unmeasured coding/file accuracy,
+unqualified cache/kernel behavior, and the same KV geometry as1.7B despite much
+smaller weights.2Kq8 KV is estimated119MiB, not an observed allocation. The exact
+embedded template differs from the current publisher's template; its bytes are
+bound independently. Tokenizer metadata does not qualify128K or vision.
+
+| Checklist | Status |
+|---|---|
+| Artifact/header/source contract |Done;12offline three-model contract tests pass, not native quality tests |
+| Native load/greetings |Capacity-rejected; no answer/tok/s |
+| Instructions and actual files |Not tried |
+| Coding/syntax/behavior |Not tried; no score |
+| Context growth/reuse/edit/omission |Not tried |
+| Thinking/precision/GPU tuning |Not tried |
+| Hindi, advertised strengths, supported modalities |Not tried; no vision/projector qualified; no native image generation claim |
+| Live VS Code normal coding |Not tried; separate source/edit/freshness workflow required |
+| Report/retirement |Initial disposition recorded; expanded checklist false, weights retained |
+
+Continue the [finite family plan](../../model-research/2026-12-03/qwen3-next-controls.md)
+when the exact fresh gate admits.2K greetings do not qualify2048-output frozen
+coding or long-context work; those need later separately admitted profiles.

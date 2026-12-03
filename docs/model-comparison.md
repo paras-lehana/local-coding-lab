@@ -1,5 +1,12 @@
 # Current model comparison
 
+**New candidate admission only:** Qwen3-0.6BQ8,1.7BQ6 and4B-Instruct2507Q6
+are downloaded/full-hash-verified and separately source-qualified, but all
+reject before native load on Windows commit. Observed2.135/2.403/2.195GiB
+versus respective gates2.875/3.125/3.5GiB. These are unscored candidates,
+not three additional inference-tested models. See their
+[initial records](models.md) and [sealed preflight table](../reports/2026-12-03-qwen3-dense-admissions.json).
+
 **Latest stopped4B full12 attempt:** the
 [reviewed original-order report](../reports/2026-12-03-qwen35-4b-q6-cpu4-full12.json)
 contains10complete, isolated whole-task failures and two2048-output limits
@@ -19,8 +26,8 @@ timeout precedence and Hindi literal:7/9facts,7/8source-path matches,
 codefix7/9. Common coding: intervals72/105, TTL5/34 and merge4/8; pool is
 output-limited/unscored. Full12/editor coverage remains open. This adds one observed trained
 identity (18total), with0expanded checklists complete. The canonical ledger
-totals now include its first greeting/file/Indic rows. Common coding is retained
-in its standalone receipt pending a later ledger increment.
+totals now include its greeting/file/Indic and common-four rows. The later
+original-order full12 attempt remains separate standalone evidence.
 
 **3 December2026:** see the [evolving configuration matrix](experiment-matrix.md)
 for actual settings, evidence and explicit missing coverage. No new production

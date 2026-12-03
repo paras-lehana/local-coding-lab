@@ -1,5 +1,16 @@
 # Models: results, configurations and individual records
 
+**Latest source-qualified candidates, still without inference:**
+[Qwen3-0.6B Q8](tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md),
+[Qwen3-1.7B Q6](tasks/2026-12-03-qwen3-dense/qwen3-17b-q6.md) and
+[Qwen3-4B-Instruct-2507 Q6](tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
+have complete physical-E artifact hashes and independent310/310/398-tensor
+contracts. All three fresh admissions reject before load on available Windows
+commit2.135/2.403/2.195GiB versus2.875/3.125/3.5required. Their
+[sealed disposition](../reports/2026-12-03-qwen3-dense-admissions.json) has null
+timings/quality. Downloaded models and source tests do not increase the actual
+18-model count; all expanded checklists remain incomplete.
+
 The new [Qwen3.5-4B Q6 record](tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md)
 contains actual CPU4K results: hi3.406/3.438s;6/6file reads but7/9facts,
 6/8grounded fact/citation pairs; Indic4/6strict,6/8JSON, codefix7/9isolated.

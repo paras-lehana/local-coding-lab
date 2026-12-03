@@ -2,6 +2,17 @@
 
 ## Finite next execution packet
 
+09:39UTC dense-control update: Qwen3-0.6BQ8,1.7BQ6 and4B-Instruct2507Q6
+artifacts are now full-hash-verified and metadata-qualified independently.
+Twelve contract/guard controls pass0.157s; three2K greeting profiles are adopted
+without changing public dispatch. Actual fresh admissions reject on commit:
+2.135<2.875,2.403<3.125,2.195<3.5GiB respectively. No model loads or outputs,
+so18observed/0expanded-complete remains unchanged. Each candidate now has an
+individual report/checklist linked from docs/models.md. Keep blocked arms
+pending; do not delete unfinished weights or count catalog/profile additions.
+Continue independent preparation while resources are unavailable, and admit
+one fresh owned run only after changed conditions satisfy its reviewed gate.
+
 Latest execution: the4B original-order full12 run stops normally09:01:26UTC.
 Ten complete answers fail whole-task checks; CSV/pool output-limited, null.
 The sealed report and standalone model checklist preserve all12rows without

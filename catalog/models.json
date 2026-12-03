@@ -546,6 +546,45 @@
       "reviewed_header_json_sha256": "0106d7cc0d78176b2b729b5a69b48c207896708e23a6c585f362f1016d2f4f53",
       "modalities": "Publisherfamily accepts images/video and emits text; this candidate scope is text-only with no projector. No native image generation claim.",
       "source_review": "Officialconfiguration is32blocks,hidden2560,FFN9216,tiedembeddings,fullattentioneveryfourth,1optionalMTP inpublisherconfig. ActualGGUFhas426trunk-only tensors with nooutput.weight/noMTP. qwen35.cpp explicitly recognizes32blocks/hidden2560 as4B and falls backto tokenembedding foroutput. These source facts do not prove native kernels/tokenization or numericalequivalence."
+    },
+    "qwen3-0.6b-q8": {
+      "name": "Qwen3-0.6B-Q8_0",
+      "repo": "unsloth/Qwen3-0.6B-GGUF",
+      "revision": "50968a4468ef4233ed78cd7c3de230dd1d61a56b",
+      "filename": "Qwen3-0.6B-Q8_0.gguf",
+      "bytes": 639447744,
+      "sha256": "e150ed544dfe6016930c026a93913a5e3184181ebfe6ab2223ae01dd0491784c",
+      "upstream": "https://huggingface.co/Qwen/Qwen3-0.6B",
+      "license": "apache-2.0",
+      "architecture": "qwen3",
+      "status": "3Dec2026 physical-E full-hash-verified artifact and parsed-header source review; native admission/inference/coding/IDE unrun. Catalog presence is not a model response.",
+      "thinking": "Original switchable checkpoint; initial native false/off only"
+    },
+    "qwen3-4b-instruct2507-q6": {
+      "name": "Qwen3-4B-Instruct-2507-Q6_K",
+      "repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+      "revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+      "filename": "Qwen3-4B-Instruct-2507-Q6_K.gguf",
+      "bytes": 3306261600,
+      "sha256": "cd7b21b38b3e71400587c184b6a9b04d3beb4d13fdae6464d4075dee4f1bc5ad",
+      "upstream": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507",
+      "license": "apache-2.0",
+      "architecture": "qwen3",
+      "status": "3Dec2026 physical-E full-hash-verified artifact and parsed-header source review; native admission/inference/coding/IDE unrun. Catalog presence is not a model response.",
+      "thinking": "Distinct non-thinking Instruct2507 checkpoint; no trained high/ultra effort control"
+    },
+    "qwen3-1.7b-q6": {
+      "name": "Qwen3-1.7B-Q6_K",
+      "repo": "unsloth/Qwen3-1.7B-GGUF",
+      "revision": "d7f544eead698dbd1f15126ef60b45a1e1933222",
+      "filename": "Qwen3-1.7B-Q6_K.gguf",
+      "bytes": 1417755200,
+      "sha256": "6a9cadec4883df6f3efcf337103479dcc6a3efa9f5f8cc64a904dba57808207a",
+      "upstream": "https://huggingface.co/Qwen/Qwen3-1.7B",
+      "license": "apache-2.0",
+      "architecture": "qwen3",
+      "status": "3Dec2026 physical-E full-hash-verified artifact and parsed-header source review; native admission/inference/coding/IDE unrun. Catalog presence is not a model response.",
+      "thinking": "Original switchable checkpoint; initial native false/off only"
     }
   }
 }
