@@ -34,6 +34,30 @@ DEFAULT_SUITE = ROOT / "benchmarks/checks/coding-v1/suite.py"
 SUITE_SHA256 = "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5"
 DEFAULT_TASKS = "intervals,ttl_lru,js_pool,js_merge"
 MARGIN = 128
+BUDGET_FULL12 = frozenset({"intervals", "ttl_lru", "dag", "csv_stream", "schedule",
+    "inventory_fix", "multi_file", "sql_report", "sql_islands", "ts_validation", "js_pool", "js_merge"})
+
+
+def reasoning_budget_option(args: argparse.Namespace, profile: dict | None = None):
+    """One finite original1.7B ON512 diagnostic; no default wire/source changes."""
+    value = getattr(args, "reasoning_budget_tokens", None)
+    if value is None:
+        return None
+    selected = args.tasks.split(",")
+    allowed = (frozenset({"ttl_lru", "js_merge"}), BUDGET_FULL12)
+    if (type(value) is not int or value != 512 or type(args.max_tokens) is not int
+            or args.max_tokens != 2048 or type(args.seed) is not int or args.seed != 73
+            or type(args.temperature) not in (int, float) or args.temperature != 0
+            or type(args.deadline) not in (int, float) or args.deadline != 1200
+            or args.extended_diagnostic or len(selected) != len(set(selected))
+            or frozenset(selected) not in allowed
+            or getattr(args, "greeting_max_tokens", 64) != 1024):
+        raise ValueError("Prepared512 cap requires TTL+merge or all12,2048output/1200s,T0/seed73 and uncapped1024 hi")
+    if profile is not None and (profile.get("model") != "qwen3-1.7b-q6"
+            or profile.get("qwen3_dense_control") != "gpu16k-f16-on"
+            or profile.get("template_kwargs", {}).get("enable_thinking") is not True):
+        raise ValueError("Prepared512 request override requires exact own1.7B GPU16K nativeON profile")
+    return value
 
 
 def frozen_tasks(source: Path, selection: str) -> List[dict]:
@@ -75,6 +99,7 @@ def validate_options(args: argparse.Namespace) -> None:
     """Require explicit finite budgets; longer diagnostics are opt-in."""
     maximum = 21600 if args.extended_diagnostic else 1200
     owner.greeting_token_cap(getattr(args, "greeting_max_tokens", 64))
+    reasoning_budget_option(args)
     if (not math.isfinite(args.deadline)
             or not 0 < args.deadline <= maximum
             or not math.isfinite(args.temperature)
@@ -122,6 +147,8 @@ def collector_command(args: argparse.Namespace, output: Path, alias: str,
                "--deadline", str(args.deadline)]
     if args.extended_diagnostic:
         command.append("--extended-diagnostic")
+    if reasoning_budget_option(args) is not None:
+        command += ["--reasoning-budget-tokens", "512"]
     return command
 
 
@@ -135,6 +162,11 @@ def collection_status(run: Path, tasks: List[dict], counts: Dict[str, int],
                 "requested": len(tasks), "reason": "missing collector receipt",
                 "scored": False, "returncode": returncode}
     receipt = lab.read_json(path)
+    reasoning_budget = reasoning_budget_option(args)
+    if reasoning_budget is not None and (type(receipt.get("reasoning_budget_tokens")) is not int
+            or receipt["reasoning_budget_tokens"] != reasoning_budget
+            or receipt.get("cohort") != "diagnostic-reasoning-budget512"):
+        raise ValueError("Collector explicit512 reasoning-budget receipt differs")
     expected = [task["id"] for task in tasks]
     prompts = {task["id"]: task["prompt"] for task in tasks}
     rows = receipt.get("tasks", [])
@@ -162,6 +194,12 @@ def collection_status(run: Path, tasks: List[dict], counts: Dict[str, int],
             "top_p": 0.95, "top_k": 20, "min_p": 0,
             "seed": args.seed, "cache_prompt": False,
             "messages": [{"role": "user", "content": prompts[task_id]}]}
+        if reasoning_budget is not None:
+            payload["reasoning_budget_tokens"] = reasoning_budget
+            payload["temperature"] = float(args.temperature)
+            if json.dumps(request.get("payload"), sort_keys=True, separators=(",", ":"), allow_nan=False) != json.dumps(
+                    payload, sort_keys=True, separators=(",", ":"), allow_nan=False):
+                raise ValueError("Exact typed512 payload differs")
         if (request.get("endpoint") != owner.ENDPOINT
                 or request.get("deadline") != args.deadline
                 or request.get("payload") != payload
@@ -194,7 +232,8 @@ def collection_status(run: Path, tasks: List[dict], counts: Dict[str, int],
             "not_run": expected[len(ids):], "scored": False,
             "returncode": returncode, "receipt_sha256": lab.digest(path),
             "raw_child_cohort": receipt.get("cohort"),
-            "parent_cohort": "extended-diagnostic" if args.extended_diagnostic
+            "parent_cohort": "diagnostic-frozen-coding-questions-reasoning-budget512" if reasoning_budget is not None
+            else "extended-diagnostic" if args.extended_diagnostic
             else "diagnostic-frozen-coding-questions",
             "note": "Question subset and output cap are explicit; no full12 total "
                     "or accuracy score is inferred from completion. Use parent "
@@ -227,6 +266,7 @@ def execute(args: argparse.Namespace) -> int:
         getattr(args, "greeting_max_tokens", 64))
     profile_path = ROOT / "profiles" / (args.profile + ".json")
     profile = lab.read_json(profile_path)
+    reasoning_budget = reasoning_budget_option(args, profile)
     authorization_path = owner.physical_path(args.authorization)
     authorization = lab.read_json(authorization_path)
     baseline = owner.validate_authorization(authorization, args.profile)
@@ -261,8 +301,8 @@ def execute(args: argparse.Namespace) -> int:
     record = output / "owned-coding.json"
     state: Dict[str, Any] = {
         "status": "preflight", "started_utc": datetime.now(timezone.utc).isoformat(),
-        "cohort": "extended-diagnostic" if args.extended_diagnostic
-        else "diagnostic-frozen-coding-questions",
+        "cohort": ("diagnostic-frozen-coding-questions-reasoning-budget512" if reasoning_budget is not None
+                   else "extended-diagnostic" if args.extended_diagnostic else "diagnostic-frozen-coding-questions"),
         "profile_name": args.profile, "profile": profile,
         "profile_sha256": lab.digest(profile_path),
         "authorization": authorization,
@@ -276,7 +316,7 @@ def execute(args: argparse.Namespace) -> int:
         "temperature": args.temperature,
         "request_sampling": {"temperature": args.temperature, "top_p": 0.95,
                              "top_k": 20, "min_p": 0, "seed": args.seed},
-        "reasoning_budget_request_override": None,
+        "reasoning_budget_request_override": reasoning_budget,
         "greeting_max_tokens": greeting_cap, "greeting_deadline_seconds": 600,
         "greeting_cap_cohort": "default64" if greeting_cap == 64
             else "explicit-capped-diagnostic",
@@ -395,6 +435,8 @@ def main(argv: List[str] | None = None) -> int:
     parser.add_argument("--extended-diagnostic", action="store_true")
     parser.add_argument("--max-tokens", type=int, default=2048)
     parser.add_argument("--greeting-max-tokens", type=int, default=64)
+    parser.add_argument("--reasoning-budget-tokens", type=int,
+                        help="Finite own1.7B nativeON512 per-block diagnostic; no field when absent")
     parser.add_argument("--temperature", type=float, default=0)
     parser.add_argument("--seed", type=int, default=73)
     try:

@@ -1,12 +1,25 @@
 # Local Coding Lab
 
+**Latest measured model (4December IST):** [Qwen3-4B-Instruct-2507 Q6](docs/tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
+is the20th actual inference identity. GPU37/q8KV16K answers hi in0.188s stream,
+retrieves7/7facts and6/6citations across1K/12K cold/reuse/edit controls, but reads
+only3/6required files and passes0/12whole coding tasks after isolated grading.
+Near-passes include DAG63/64 and strictTS25/26; do not treat them as correct code.
+Five reports/checklist retain bugs and unrun arms; actual VS Code is next.
+20observed/0expanded-complete/51roster targets; ledger385configs/263seals now
+includes the1.7B OFF baseline; newerON/editor/4B rows remain pending. No promotion.
+
 **Latest dense control (4 December IST):** [original Qwen3-1.7B Q6](docs/tasks/2026-12-03-qwen3-dense/qwen3-17b-q6.md)
 completes all12frozen coding answers but passes0whole tasks after isolation with
 thinkingOFF. It reads6/6instruction sources yet returns4/9facts and1/8grounded
 citations. All seven supplied facts survive12302input tokens; exact citations
 remain inconsistent. Native thinking now uses all2048tokens without final code
 on every one of12tasks; all stay unscored. Normal VS Code opens but native load
-fails the unchanged commit gate before any prompt. Request512cap is next. Counts:
+fails the unchanged commit gate before any prompt. Request512cap now delivers
+10complete answers:9numeric isolated failures,2output limits and1missing grader
+output keep the full12score null. [Cap report](reports/2026-12-03-qwen3-17b-q6-gpu16k-nativeon-cap512-full12.json).
+Next4B-Instruct2507 GPU16K admission rejects7.439GiBcommit<7.5 before load;
+a separate smaller-cache diagnostic is under review. Counts:
 19observed trained identities,0expanded-complete,51source-pinned candidates.
 The configuration ledger remains361configs/239seals pending newer dense/editor
 row append. No promotion. Older checkpoint counts below are historical.

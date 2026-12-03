@@ -1,7 +1,7 @@
-"""Prepared exact original-Qwen3-1.7B Q6, GPU/CPU16K f16 controls; UNRUN.
+"""Finite original1.7B controls plus distinct4B-Instruct2507 GPU16K q8KV.
 
-Derived from the reviewed original dense geometry/header contract. Preserve
-both OFF profiles; the one new nativeON fingerprint is unset for root review.
+Preserve every existing1.7B profile/metadata result. Only the new4B profile
+fingerprint remains unset pending root review; no new native result is claimed.
 No native, download, source approval, fallback or generated-code execution.
 """
 from __future__ import annotations
@@ -18,6 +18,7 @@ SOURCE_COMMIT = "4231b23dc2c46661d01157aac5245bdcf03ce4b1"
 RUNTIME = {"id": "b11838-noprefetch-v1", "llama_sha256":
     "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"}
 MODEL_ID = "qwen3-1.7b-q6"
+INSTRUCT_ID = "qwen3-4b-instruct2507-q6"
 MODELS = {MODEL_ID: {
     "repo": "unsloth/Qwen3-1.7B-GGUF",
     "revision": "d7f544eead698dbd1f15126ef60b45a1e1933222",
@@ -27,10 +28,21 @@ MODELS = {MODEL_ID: {
     "layers": 28, "hidden": 2048, "ffn": 6144, "query_heads": 16,
     "native_context": 40960, "rope_theta": 1000000.0,
     "weight_type": 14, "file_type": 18, "tensor_count": 310,
+}, INSTRUCT_ID: {
+    "repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+    "revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+    "filename": "Qwen3-4B-Instruct-2507-Q6_K.gguf", "bytes": 3306261600,
+    "sha256": "cd7b21b38b3e71400587c184b6a9b04d3beb4d13fdae6464d4075dee4f1bc5ad",
+    "header": "catalog/qwen3-dense-headers/qwen3-4b-instruct2507-q6.json",
+    "layers": 36, "hidden": 2560, "ffn": 9728, "query_heads": 32,
+    "native_context": 262144, "rope_theta": 5000000.0,
+    "weight_type": 14, "file_type": 18, "tensor_count": 398,
 }}
 GPU_PROFILE = "qwen3-1.7b-q6-gpuall16k-f16-off-no-repack"
 CPU_PROFILE = "qwen3-1.7b-q6-cpu0-cpukv16k-f16-off-no-repack"
 ON_PROFILE = "qwen3-1.7b-q6-gpuall16k-f16-on-no-repack"
+INSTRUCT_PROFILE = "qwen3-4b-instruct2507-q6-gpuall16k-q8-off-no-repack"
+INSTRUCT_CONTROL = "instruct2507-gpu16k-q8-off"
 CONTROLS = {
     "gpu16k-f16-off": {"profile": GPU_PROFILE,
         "alias": "qwen3-1.7b-q6-gpu16k-lab", "gpu_layers": 29,
@@ -44,12 +56,18 @@ CONTROLS = {
         "alias": "qwen3-1.7b-q6-gpu16k-thinking-lab", "gpu_layers": 29,
         "load_min_ram_free_gib": 8, "load_min_commit_available_gib": 7,
         "load_min_vram_free_mib": 5120},
+    INSTRUCT_CONTROL: {"profile": INSTRUCT_PROFILE,
+        "alias": "qwen3-4b-instruct2507-q6-gpu16k-q8-lab", "gpu_layers": 37,
+        "load_min_ram_free_gib": 8, "load_min_commit_available_gib": 7.5,
+        "load_min_vram_free_mib": 5760},
 }
 # Retain both reviewed OFF canonical fingerprints. Root computes the new ON
 # fingerprint only after reading its exact profile/source/resource rationale.
 PROFILE_FINGERPRINTS = {'qwen3-1.7b-q6-cpu0-cpukv16k-f16-off-no-repack': 'f3020b345cee31f879f783a95bc2991bdd37426968a77848c7d88de01f8dc726', 'qwen3-1.7b-q6-gpuall16k-f16-off-no-repack': 'c336b651bb00a30bd4445e406992eed7406da506f30cd2e42e8346bd767f572a'}
 PROFILE_FINGERPRINTS[ON_PROFILE] = '0afd2ce0281708042f40b3881e384e96164ec77eb61da7c21ad30acff40cbbdd'  # Root fills only after actual source/profile review.
+PROFILE_FINGERPRINTS[INSTRUCT_PROFILE] = 'fbb98b674a760d4d2078554054627c70f88a7ffd3c695ef9925f84e209214542'  # Root review; never auto-filled.
 HEADER_SHA256 = "c0c47659fc1a98b49f8483a84194593ebc5b00abaf3743d8b79b39f23fdef717"
+INSTRUCT_HEADER_SHA256 = "3830403840ff1b9af368e7b5c3e219b9382900cb4c4a9e51b88ada523a0872a1"
 ARTIFACT_FIELDS = ("repo", "revision", "filename", "bytes", "sha256")
 USER_PREFIX = "<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n"
 CLOSED_THINK = "<think>\n\n</think>\n\n"
@@ -67,6 +85,17 @@ EVIDENCE = (
     "Dense f16 attention KV capacity is1792MiB at16K, with no hybrid recurrent state. "
     "Provisional root-directed admission budgets include uncertainty and require fresh actual admission; "
     "whole-profile fingerprint and source review remain mandatory."
+)
+INSTRUCT_EVIDENCE = (
+    "Prepared distinct Qwen3-4B-Instruct-2507 Q6 GPU37/16K q8_0 K/V arm; "
+    "no native fit, quality or IDE claim. Own398-tensor dense graph has36 layers "
+    "plus tied GPU output while input embedding remains CPU mapped. Source tensor "
+    "spans3147.416MiB plus q8 attention KV1224MiB are capacity forecasts, not "
+    "observed allocation/residency/host commit. Non-thinking-only checkpoint; "
+    "no enable_thinking switch, no trained high/ultra effort. Separate7.5GiB "
+    "commit/5760MiB VRAM gates include provisional driver/host/workspace reserves; "
+    "fresh admission and native allocation evidence remain mandatory. Different "
+    "KV precision from1.7B f16 prevents an unqualified model-only comparison."
 )
 
 
@@ -86,14 +115,20 @@ def same(actual: object, expected: object) -> bool:
 
 def model_contract(model_id: str) -> dict:
     require(type(model_id) is str and model_id in MODELS,
-            "Only original Qwen3-1.7B Q6 is accepted")
+            "Only exact original1.7B Q6 or4B-Instruct2507 Q6 is accepted")
     return dict(MODELS[model_id])
 
 
 def control_contract(control_id: str) -> dict:
     require(type(control_id) is str and control_id in CONTROLS,
-            "Only the three exact16K f16 controls are accepted")
+            "Only the four exact model/mode/16K controls are accepted")
     return dict(CONTROLS[control_id])
+
+
+def control_model(control_id: str) -> str:
+    """Bind the new control to its own trained identity, never a family wildcard."""
+    control_contract(control_id)
+    return INSTRUCT_ID if control_id == INSTRUCT_CONTROL else MODEL_ID
 
 
 def expected_args(control_id: str) -> list[str]:
@@ -102,7 +137,8 @@ def expected_args(control_id: str) -> list[str]:
         "--threads-batch", "4", "--cpu-mask", "0x5554", "--cpu-strict", "1",
         "--cpu-mask-batch", "0x5554", "--cpu-strict-batch", "1",
         "--batch-size", "16", "--ubatch-size", "16", "--flash-attn", "on",
-        "--cache-type-k", "f16", "--cache-type-v", "f16"]
+        "--cache-type-k", "q8_0" if control_id == INSTRUCT_CONTROL else "f16",
+        "--cache-type-v", "q8_0" if control_id == INSTRUCT_CONTROL else "f16"]
     if control_id == "cpu16k-f16-off":
         flags += ["--no-kv-offload", "--no-op-offload"]
     return flags + ["--no-host", "--load-mode", "mmap", "--no-repack",
@@ -117,22 +153,27 @@ def expected_args(control_id: str) -> list[str]:
 def profile_skeleton(control_id: str) -> dict:
     rule = control_contract(control_id)
     thinking = control_id == "gpu16k-f16-on"
-    return {"model": MODEL_ID, "alias": rule["alias"], "locally_tested": False,
-        "validation_status": "prepared-dense16k-not-native-qualified", "evidence": EVIDENCE + (ON_EVIDENCE if thinking else ""),
+    instruct = control_id == INSTRUCT_CONTROL
+    return {"model": control_model(control_id), "alias": rule["alias"], "locally_tested": False,
+        "validation_status": "prepared-dense16k-not-native-qualified",
+        "evidence": INSTRUCT_EVIDENCE if instruct else EVIDENCE + (ON_EVIDENCE if thinking else ""),
         **{key: rule[key] for key in ("load_min_ram_free_gib",
             "load_min_commit_available_gib", "load_min_vram_free_mib")},
         "working_set_limit_gib": 4.5, "working_set_reserve_gib": 3.5,
         "stop_min_ram_free_gib": 2.5, "stop_min_commit_available_gib": 1,
         "stop_min_vram_free_mib": 400, "stop_gpu_c": 84,
-        "runtime_variant": dict(RUNTIME), "template_kwargs": {"enable_thinking": thinking},
-        "template_probe": {"contains": [USER_PREFIX + ("" if thinking else CLOSED_THINK)], "excludes": []},
+        "runtime_variant": dict(RUNTIME), "template_kwargs": {} if instruct else {"enable_thinking": thinking},
+        "template_probe": {"contains": [USER_PREFIX + ("" if thinking or instruct else CLOSED_THINK)], "excludes": []},
         "args": expected_args(control_id), "qwen3_dense_control": control_id}
 
 
 def profile_name(profile: dict) -> str:
-    require(type(profile) is dict and profile.get("model") == MODEL_ID,
+    require(type(profile) is dict and type(profile.get("model")) is str
+        and profile["model"] in MODELS,
             "Exact own-model profile required")
-    return control_contract(profile.get("qwen3_dense_control"))["profile"]
+    control = profile.get("qwen3_dense_control")
+    require(profile["model"] == control_model(control), "Control belongs to a different trained identity")
+    return control_contract(control)["profile"]
 
 
 def profile_context(profile: dict) -> int:
@@ -153,7 +194,8 @@ def reviewed_header(model_id: str) -> dict:
         or not getattr(node.lstat(), "st_file_attributes", 0) & 0x400)
         for node in (path, *path.parents)), "Redirected dense header refused")
     raw = path.read_bytes()
-    require(hashlib.sha256(raw).hexdigest() == HEADER_SHA256,
+    expected_pin = INSTRUCT_HEADER_SHA256 if model_id == INSTRUCT_ID else HEADER_SHA256
+    require(hashlib.sha256(raw).hexdigest() == expected_pin,
             "Exact complete dense header bytes changed")
     return json.loads(raw.decode("utf-8-sig"))
 
@@ -227,7 +269,8 @@ def validate_metadata(metadata: dict, profile: dict) -> dict:
         "model_catalog_id": profile["model"], "source_commit": SOURCE_COMMIT,
         "native_context_tokens": rule["native_context"], "requested_context_tokens": context,
         "requested_gpu_layers": control["gpu_layers"],
-        "source_expected_attention_kv_capacity_bytes": 1879048192,
+        "source_expected_attention_kv_capacity_bytes":
+            1283457024 if profile["model"] == INSTRUCT_ID else 1879048192,
         "source_expected_attention_kv_backend": "CUDA0" if control["gpu_layers"] else "CPU",
         "source_expected_recurrent_capacity_bytes": 0,
         "placement_predictions_are_native_measurements": False,
@@ -236,6 +279,13 @@ def validate_metadata(metadata: dict, profile: dict) -> dict:
         "tensor_review": {"count": rule["tensor_count"], "tied_embedding_output": True,
             "mtp_tensors": 0, "status": "source-shape-type-correspondence"},
         "tokenizer_scalar_observations": tokenizer,
+        **({"source_expected_attention_kv_type_k": "q8_0",
+            "source_expected_attention_kv_type_v": "q8_0",
+            "source_tensor_storage_span_bytes": 3300304384,
+            "source_cpu_input_embedding_span_bytes": 319065600,
+            "source_kv_block_bytes": 34, "source_kv_block_elements": 32,
+            "trained_thinking_switch_supported": False}
+           if profile["model"] == INSTRUCT_ID else {}),
         "limitations": "Metadata and source geometry only; actual buffers/residency, admission, "
             "full artifact/runtime verification, native rendering, quality and IDE remain separate."}
 
@@ -259,12 +309,13 @@ def inspect_profile_model(path: Path, profile: dict, spec: dict) -> dict:
 def validate_native_probe(profile: dict, rendered: dict) -> dict:
     profile_context(profile)
     thinking = profile["qwen3_dense_control"] == "gpu16k-f16-on"
+    instruct = profile["model"] == INSTRUCT_ID
     # Own embedded Jinja emits no open think tag in true mode. Never borrow
     # Qwen3.5's different suffix or treat this renderer proof as generated CoT.
-    expected = USER_PREFIX + ("" if thinking else CLOSED_THINK)
+    expected = USER_PREFIX + ("" if thinking or instruct else CLOSED_THINK)
     require(type(rendered) is dict and type(rendered.get("prompt")) is str
-        and rendered["prompt"] == expected, "Exact actual own1.7B native hi rendering differs")
-    return {"status": "exact-native-render-matched", "model_catalog_id": MODEL_ID,
+        and rendered["prompt"] == expected, "Exact actual own-model native hi rendering differs")
+    return {"status": "exact-native-render-matched", "model_catalog_id": profile["model"],
         "rendered_prompt_sha256": hashlib.sha256(expected.encode("utf-8")).hexdigest(),
-        "enable_thinking": thinking, "reasoning_effort": None,
+        "enable_thinking": None if instruct else thinking, "reasoning_effort": None,
         "scope": "Actual own-model /apply-template hi; no high/ultra, quality or IDE claim"}

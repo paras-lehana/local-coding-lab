@@ -2,6 +2,64 @@
 
 > Last updated:2026-12-04IST. Times below are explicitly UTC. Latest receipts supersede older active queues.
 
+22:34-22:40UTC resumed checkpoint: all716hash-sensitive staged blobs equal
+working bytes; staged whitespace check passes. Post-ledger public audit974/0,
+Markdownlinks1351/0 and five PowerShell parses/0errors. New own4BUI source
+inventory149paths seals four explicit inherited substitutions, two new public
+paths and thirteen consumers. Actual source/IDE admissions pass against own
+normally stopped16K qualification; paired7.5GiB commit remains prospective
+after frontend settles. Source readiness is not a UI/model-quality result.
+
+22:25-22:28UTC canonical matrix append is applied after root whole-source review,
+10offline preservation controls25.007s, actual stage/dry/adopt and independent
+reconstruction. Adds24original1.7BOFFcase/run-summary seals only; now96groups/
+385configs/263seals/153metrics/32dimensions/227columns. All239oldseals,361whole
+configs,80historical refs,oldparts/pages/CSV and candidateheaders remain exact.
+Initial test detects unregisteredcache_promptdimension before public stage;
+exact boolean retained in source_record and existingprefix_state dimension,
+regression added. New20identitycounter is external catalog count, not24models.
+See reports/2026-12-04-qwen3-17b-off-baseline-ledger.json. Matrix caption explicitly
+identifies historical candidate metadata; newerON/UI/4B rows remain pending.
+Latest381public tests30.421s, audit943/0, links1333/0 before matrix publication.
+Own4BUI root review catches one more existing test-source drift; four explicit
+source substitutions preserve149paths, nine controls0.059s pass. No GUI launched yet.
+
+22:10-22:21UTC after independent report/audit work, availablecommit naturally
+recovers7.642GiB; fresh unchanged16Kadmission root-q-b passes7.626GiB after full
+artifact/runtime/source+both-event checks. Prior7.439rejection retained;4Kpacket
+stays private/unadopted. All five4B-Instruct2507 GPU37/q8KV16K jobs complete and
+stop normally/no new event. Hi0.188s;1K/12K all7/7facts+6/6citations/edit+UNKNOWN.
+Actual files3/6reads,4/9facts,1/8grounded. All12coding complete/12isolated/0whole
+passes; frozen records98,5,63,4,19,8,5,0,0,25,4,3 respectively. Indic3/6strict,
+JSON7/8; unchanged originalfalsey bug5/9isolated; AItranslation6/6criteria.
+Five sanitized reports adopted and model/roster counts20observed/0expanded-
+complete. Exact no-thinking/null-mode context-export guard4PASS plus4actual
+negative controls per context run; old boolean exporter/receipts unchanged.
+Root reviewed every complete final before isolation; no source repairs. Normal
+VS Code source overlay being prepared; no new UI result or promotion. No engine
+running. Canonical ledger append24olderOFFrows prepared but not applied.
+
+22:07UTC next4B-Instruct2507 GPU37/q8KV16K is source-adopted (graph38bc8783...,
+profile28169470..., header38304038..., canonicalfbb98b67...). Ten private source
+controls0.080s,12public dense0.046s and full381tests29.602s pass. Root-q-a fresh
+admission rejects commit7.438614GiB<7.5 before full hashing/native load, RAM11.611/
+freeGPU6559MiB. No new response/identity or OOM. Ownerapps retained; exact16Kgate
+unchanged. Prepare separate4K/q8 cache306MiB diagnostic and its independent
+source-justified admission budget; this cannot qualify long-context retention.
+
+22:00-22:05UTC request512 control completes: exact1.7BQ6/GPU29/16K/f16/ON,
+same2048whole output/T0/seed73/1200s. All12 native budget activations/exhaustions/
+forced closes observed;10complete finals,2length. Root reads all complete final
+source, no repairs, then pinned WSL isolation:9numeric failures, pool exits0
+without grader output and staysnull; full12totalnull. Nine-report model record
+now confirms done/pending checklist before rotation. No expanded-complete claim
+or retirement; retain1.42GB artifact for useful missing arms. Requestcap changes
+pass378public tests30.067s and12successor-export controls0.013s. Exact public
+capreport085ba56e... is byte-copied from whole-read private preview. Initial
+memory-helper relative-path rejection precedes output; corrected absolute path
+reads59samples, mincommit3.495GiB/max60.41C, normalstop/no newevent. Next distinct
+4B-Instruct2507 GPU37/q8KV16K source review underway, no new native result yet.
+
 21:49UTC publication checks for dense checkpoint: public audit933files/0findings,
 1321inline Markdown file links/0missing, five PowerShell parses/0errors. Latest
 public suite367PASS29.622s; numeric reports are byte-exact copies of whole-read

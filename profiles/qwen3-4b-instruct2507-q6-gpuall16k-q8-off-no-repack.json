@@ -1,0 +1,41 @@
+{
+  "model": "qwen3-4b-instruct2507-q6",
+  "alias": "qwen3-4b-instruct2507-q6-gpu16k-q8-lab",
+  "locally_tested": false,
+  "validation_status": "prepared-dense16k-not-native-qualified",
+  "evidence": "Prepared distinct Qwen3-4B-Instruct-2507 Q6 GPU37/16K q8_0 K/V arm; no native fit, quality or IDE claim. Own398-tensor dense graph has36 layers plus tied GPU output while input embedding remains CPU mapped. Source tensor spans3147.416MiB plus q8 attention KV1224MiB are capacity forecasts, not observed allocation/residency/host commit. Non-thinking-only checkpoint; no enable_thinking switch, no trained high/ultra effort. Separate7.5GiB commit/5760MiB VRAM gates include provisional driver/host/workspace reserves; fresh admission and native allocation evidence remain mandatory. Different KV precision from1.7B f16 prevents an unqualified model-only comparison.",
+  "load_min_ram_free_gib": 8,
+  "load_min_commit_available_gib": 7.5,
+  "load_min_vram_free_mib": 5760,
+  "working_set_limit_gib": 4.5,
+  "working_set_reserve_gib": 3.5,
+  "stop_min_ram_free_gib": 2.5,
+  "stop_min_commit_available_gib": 1,
+  "stop_min_vram_free_mib": 400,
+  "stop_gpu_c": 84,
+  "runtime_variant": {
+    "id": "b11838-noprefetch-v1",
+    "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+  },
+  "template_kwargs": {},
+  "template_probe": {
+    "contains": ["<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n"],
+    "excludes": []
+  },
+  "args": [
+    "--gpu-layers", "37", "--ctx-size", "16384",
+    "--threads", "4", "--threads-batch", "4",
+    "--cpu-mask", "0x5554", "--cpu-strict", "1",
+    "--cpu-mask-batch", "0x5554", "--cpu-strict-batch", "1",
+    "--batch-size", "16", "--ubatch-size", "16", "--flash-attn", "on",
+    "--cache-type-k", "q8_0", "--cache-type-v", "q8_0",
+    "--no-host", "--load-mode", "mmap", "--no-repack", "--no-warmup",
+    "--jinja", "--reasoning", "off", "--reasoning-format", "deepseek",
+    "--predict", "2048", "--temp", "0", "--top-p", "1",
+    "--top-k", "0", "--min-p", "0", "--repeat-penalty", "1",
+    "--cache-ram", "0", "--ctx-checkpoints", "0", "--fit", "off",
+    "--timeout", "1200", "--metrics", "--no-context-shift",
+    "--offline", "--no-ui", "--verbosity", "4"
+  ],
+  "qwen3_dense_control": "instruct2507-gpu16k-q8-off"
+}

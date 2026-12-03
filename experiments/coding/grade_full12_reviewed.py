@@ -196,6 +196,70 @@ def verify_typescript(directory, manifest):
             "manifest_sha256": fingerprint(manifest)}
 
 
+def reviewed_reasoning_cap(state, collected):
+    """Permit only the separately recorded original1.7B GPU16K ON512 arm.
+
+    This is a per-thinking-block request cap, never a new trained effort level.
+    Missing/None override retains the original uncapped payload and control shape.
+    """
+    cap = state.get("reasoning_budget_request_override")
+    parent = "diagnostic-frozen-coding-questions-reasoning-budget512"
+    child = "diagnostic-reasoning-budget512"
+    if cap is None:
+        require("reasoning_budget_tokens" not in collected
+                and state.get("cohort") != parent and collected.get("cohort") != child,
+                "Mixed uncapped/capped collector provenance")
+        return None
+    profile = state.get("profile") or {}
+    flags = profile.get("args")
+    require(type(cap) is int and cap == 512
+            and type(collected.get("reasoning_budget_tokens")) is int
+            and collected["reasoning_budget_tokens"] == cap
+            and state.get("cohort") == parent and collected.get("cohort") == child
+            and state.get("collection", {}).get("raw_child_cohort") == child
+            and state.get("collection", {}).get("parent_cohort") == parent,
+            "Only exact typed512 state/collector cohort binding is supported")
+    require(state.get("profile_name") == "qwen3-1.7b-q6-gpuall16k-f16-on-no-repack"
+            and profile.get("model") == "qwen3-1.7b-q6"
+            and profile.get("alias") == collected.get("model") == "qwen3-1.7b-q6-gpu16k-thinking-lab"
+            and profile.get("qwen3_dense_control") == "gpu16k-f16-on"
+            and fingerprint(profile.get("template_kwargs")) == fingerprint({"enable_thinking": True})
+            and type(flags) is list and all(type(flag) is str for flag in flags),
+            "Own original1.7B ON profile/template required for512")
+    artifact = state.get("expected_model_spec") or {}
+    require(fingerprint({key: artifact.get(key) for key in ("repo", "revision", "filename", "bytes", "sha256")})
+            == fingerprint({"repo": "unsloth/Qwen3-1.7B-GGUF", "revision": "d7f544eead698dbd1f15126ef60b45a1e1933222",
+                "filename": "Qwen3-1.7B-Q6_K.gguf", "bytes": 1417755200,
+                "sha256": "6a9cadec4883df6f3efcf337103479dcc6a3efa9f5f8cc64a904dba57808207a"}),
+            "Exact own1.7B Q6 artifact identity required for512")
+    for name, expected in (("--gpu-layers", "29"), ("--ctx-size", "16384"),
+                           ("--reasoning", "on"), ("--predict", "2048"),
+                           ("--cache-type-k", "f16"), ("--cache-type-v", "f16")):
+        require(flags.count(name) == 1 and flags.index(name) + 1 < len(flags)
+                and flags[flags.index(name) + 1] == expected, "Own512 CLI mode/context differs")
+    require(not any(flag in flags for flag in ("--reasoning-budget", "--reasoning-budget-tokens",
+            "--no-kv-offload")), "Request512 cannot borrow a native cap or CPU cache arm")
+    require(type(state.get("effective_context_tokens")) is int and state["effective_context_tokens"] == 16384
+            and type(state.get("native_context_tokens")) is int and state["native_context_tokens"] == 40960
+            and type(state.get("max_tokens")) is int and state["max_tokens"] == 2048
+            and type(collected.get("max_tokens")) is int and collected["max_tokens"] == 2048
+            and type(collected.get("temperature")) is float and collected["temperature"] == 0.0
+            and type(collected.get("seed")) is int and collected["seed"] == 73
+            and type(collected.get("deadline")) in (int, float) and collected["deadline"] == 1200
+            and type(state.get("deadline_seconds_per_case")) in (int, float)
+            and state["deadline_seconds_per_case"] == 1200
+            and type(state.get("greeting_max_tokens")) is int and state["greeting_max_tokens"] == 1024,
+            "Exact512 full12 context/sampling/output/deadline controls required")
+    probe = state.get("native_template_probe") or {}
+    prefix = "<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n"
+    require(probe.get("status") == "exact-native-render-matched"
+            and probe.get("model_catalog_id") == profile["model"]
+            and probe.get("enable_thinking") is True and probe.get("reasoning_effort") is None
+            and probe.get("rendered_prompt_sha256") == hashlib.sha256(prefix.encode()).hexdigest(),
+            "Own original1.7B true native renderer receipt required")
+    return cap
+
+
 def review_plan(run, review):
     """Bind a finished full12 run and explicit whole-final-source approvals."""
     state_path, collect_path = run / "owned-coding.json", run / "coding/collect.json"
@@ -219,9 +283,14 @@ def review_plan(run, review):
     require(re.fullmatch(r"[a-z0-9]+(?:[.-][a-z0-9]+)*", state["profile_name"])
             and digest(profile) == state["profile_sha256"] == review.get("profile_sha256")
             and fingerprint(read(profile)) == fingerprint(state["profile"]), "Exact reviewed profile differs")
-    require(fingerprint(review.get("recorded_controls")) == fingerprint({key: state.get(key) for key in (
+    reasoning_cap = reviewed_reasoning_cap(state, collected)
+    controls = {key: state.get(key) for key in (
         "profile_name", "cohort", "max_tokens", "deadline_seconds_per_case", "request_sampling",
-        "effective_context_tokens", "native_context_tokens")}), "Reviewed collector controls differ")
+        "effective_context_tokens", "native_context_tokens")}
+    if reasoning_cap is not None:
+        controls["reasoning_budget_request_override"] = reasoning_cap
+    require(fingerprint(review.get("recorded_controls")) == fingerprint(controls),
+            "Reviewed collector controls differ")
     questions = frozen_questions(run / "frozen-suite.py")
     require(collected.get("questions") == questions, "Selected full12 prompts differ")
     deadline = collected.get("deadline")
@@ -251,6 +320,8 @@ def review_plan(run, review):
                     "max_tokens": collected["max_tokens"], "temperature": collected["temperature"], "top_p": 0.95,
                     "top_k": 20, "min_p": 0, "seed": collected["seed"], "cache_prompt": False,
                     "messages": [{"role": "user", "content": questions[index]["prompt"]}]}
+        if reasoning_cap is not None:
+            expected["reasoning_budget_tokens"] = reasoning_cap
         require(request.get("endpoint") == "http://127.0.0.1:8081/v1" and request.get("deadline") == deadline
                 and fingerprint(request.get("payload")) == fingerprint(expected), "Exact frozen request differs")
         row["request_sha256"] = digest(request_path)

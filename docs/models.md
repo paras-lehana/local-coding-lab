@@ -1,5 +1,13 @@
 # Models: results, configurations and individual records
 
+**Latest20th identity:** [Qwen3-4B-Instruct-2507 Q6](tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
+GPU37/q8KV16K completes hi,1K/12K, files, Indic and full12. Inline controls each
+7/7facts+6/6citations; actual tool workflow3/6reads,4/9facts,1/8grounded; coding
+12complete/0whole passes. Indic3/6strict,codefix5/9. Actual normal-editor test is
+next, no promotion/expanded completion. Original1.7B cap512 also now reports
+10complete/9numericfailures/3nulloutcomes. Counts20observed/0expanded-complete;
+51targets and361configs/239ledgerseals are separate historical counters.
+
 **Latest original1.7B:** [own Q6 record](tasks/2026-12-03-qwen3-dense/qwen3-17b-q6.md)
 records all12complete coding answers/0whole passes,6/6actual instruction sources
 but4/9facts/1of8grounded citations, and complete1K/12Kcontext controls. Hindi

@@ -1,5 +1,13 @@
 # Fifty-model autonomous campaign
 
+22:21UTC continuation:4B-Instruct2507 supplies actual identity20 (M31), with
+all five native baseline jobs reported. Inline1K/12Kfacts/citations pass;
+actualfile3/6reads/4of9facts/1of8grounded, full12allcomplete/0whole passes.
+31of51roster targets remain without observed inference;0expanded-complete.
+Actual normal VS Code qualification is next; source preparation is not a UI
+pass. Original1.7B cap512 also reported with9numericfailures/3nulloutcomes.
+Retain exact artifacts for explicit pending arms; continue without owner approval.
+
 21:32UTC continuation: original1.7B Q6 now establishes identity19; source-pinned
 roster addsM51without replacing any original50target (32remainuntried). Complete
 1K/12Kcontext controls coexist with weak actual-file precedence4/9facts and

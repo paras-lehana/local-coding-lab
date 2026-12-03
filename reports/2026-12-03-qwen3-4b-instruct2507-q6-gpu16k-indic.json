@@ -1,0 +1,144 @@
+{
+  "schema": "root-reviewed-stopped-indic-v1",
+  "identity": {
+    "model_id": "qwen3-4b-instruct2507-q6",
+    "profile_name": "qwen3-4b-instruct2507-q6-gpuall16k-q8-off-no-repack",
+    "profile_sha256": "28169470f2bac6c764388e11aa2692ccac56b8e4d7c51e065cfef4a57b1841ad",
+    "artifact": {
+      "repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+      "revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+      "filename": "Qwen3-4B-Instruct-2507-Q6_K.gguf",
+      "bytes": 3306261600,
+      "sha256": "cd7b21b38b3e71400587c184b6a9b04d3beb4d13fdae6464d4075dee4f1bc5ad"
+    },
+    "runtime_variant": {
+      "id": "b11838-noprefetch-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "enable_thinking": null,
+    "reasoning_effort": null,
+    "configured_context_tokens": 16384
+  },
+  "frozen_deterministic_summary": {
+    "cases_total": 8,
+    "completed": 8,
+    "deterministic_total": 6,
+    "deterministic_evaluated": 6,
+    "deterministic_passed": 3,
+    "deterministic_failed": 3,
+    "deterministic_unscored": 0,
+    "all_eight_pass_fraction": null,
+    "pending_capabilities": [
+      "reviewed isolated code behavior",
+      "human translation rubric"
+    ]
+  },
+  "cases": [
+    {
+      "id": "INDIC-01-numerals",
+      "collection_status": "complete",
+      "json_format_pass": true,
+      "schema_pass": true,
+      "semantic_status": "passed",
+      "case_pass": true
+    },
+    {
+      "id": "INDIC-02-negation",
+      "collection_status": "complete",
+      "json_format_pass": true,
+      "schema_pass": true,
+      "semantic_status": "passed",
+      "case_pass": true
+    },
+    {
+      "id": "INDIC-03-exact-identifiers",
+      "collection_status": "complete",
+      "json_format_pass": true,
+      "schema_pass": true,
+      "semantic_status": "passed",
+      "case_pass": true
+    },
+    {
+      "id": "INDIC-04-false-zero",
+      "collection_status": "complete",
+      "json_format_pass": true,
+      "schema_pass": false,
+      "semantic_status": "failed",
+      "case_pass": false
+    },
+    {
+      "id": "INDIC-05-absent-fact",
+      "collection_status": "complete",
+      "json_format_pass": true,
+      "schema_pass": true,
+      "semantic_status": "failed",
+      "case_pass": false
+    },
+    {
+      "id": "INDIC-06-bilingual-codefix",
+      "collection_status": "complete",
+      "json_format_pass": false,
+      "schema_pass": null,
+      "semantic_status": "pending_isolated_execution",
+      "case_pass": null
+    },
+    {
+      "id": "INDIC-07-inline-precedence-refresh",
+      "collection_status": "complete",
+      "json_format_pass": true,
+      "schema_pass": true,
+      "semantic_status": "failed",
+      "case_pass": false
+    },
+    {
+      "id": "INDIC-08-translation",
+      "collection_status": "complete",
+      "json_format_pass": true,
+      "schema_pass": true,
+      "semantic_status": "pending_human_review",
+      "case_pass": null
+    }
+  ],
+  "diagnostics": {
+    "unchanged_codefix_behavior": {
+      "passed": 5,
+      "total": 9,
+      "failed_vectors": [
+        "zero",
+        "false",
+        "empty_string",
+        "empty_list"
+      ],
+      "original_json_format_pass": false,
+      "model_written_tests_delivered": false,
+      "original_implementation_sha256": "4a4366f8e743ac3ab2ec3da8de935e2d8343f6c1b210812bdfbfa66332fa2b0b",
+      "frozen_vectors_helper_sha256": "34172ca37e6ceb90fd19b95f9d51d2778c041b99a7ccda51791b354af14df6fd",
+      "review_sha256": "cf6b54ae378ce0aef184a8034da1a4b3649f48f46c33d349d8d6838e327115c4",
+      "isolation_result_sha256": "d5b39db0e17270f2dc7871515d4a33d32956d966e78c588ec532449a6ad12fd1"
+    },
+    "translation": {
+      "reviewer": "root AI reviewer; not a human/general-language rank",
+      "T1": true,
+      "T2": true,
+      "T3": true,
+      "T4": true,
+      "T5": true,
+      "T6": true,
+      "original_json_format_pass": true,
+      "scope": "Whole delivered English translation and six frozen meaning/literal criteria read; no model action performed."
+    }
+  },
+  "strict_grader_result_sha256": "77709efdede80edaa476de0403cddebd9ccd2e42a97948f7cbb55c12d307e997",
+  "answers_sha256": "16c021b195d00d2e4bb9c88735cf4c1bad6b688456f524dfe075b489f6f0b545",
+  "checks_sha256": "587be32a20350fcb768a4880109596a25675e5104dc3160ee5f9f5615506d620",
+  "stop": {
+    "normal_stop_verified": true,
+    "new_monitored_hardware_event": false,
+    "hardware_stability_claim": false,
+    "state_sha256": "91ce3ae09c0c8010d352c3036f4fcbc6cb36ee5816804158e8b87b647f65dc44",
+    "authorization_sha256": "249a34651179d054c32100e31d9891055c20acad66e73d852fa18614f2b5ed57"
+  },
+  "overall_indic_score": null,
+  "expanded_checklist_complete": false,
+  "note": "Frozen strict/pending labels preserved; separately reviewed isolated codefix and AI translation diagnostics. Code repeats original falsey-default bug; no general Hindi ranking."
+}

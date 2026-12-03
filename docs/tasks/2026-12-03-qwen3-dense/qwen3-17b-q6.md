@@ -2,9 +2,68 @@
 
 4December2026IST, actual stopped baseline. This checkpoint now establishes the
 19th inference-observed trained identity, not a completed expanded checklist.
-All12 frozen coding answers complete but pass0/12 whole tasks after whole-source
-review and isolated checks. ThinkingON and normal VS Code are next, so the
-thinkingOFF result is not this checkpoint's final quality decision.
+The thinkingOFF baseline completes all12 tasks and passes0/12. NativeON,
+uncapped/capped reasoning and actual normal VS Code admission are now measured
+separately below. No configuration qualifies this model for autonomous coding.
+
+## Latest: cap512 finishes answers but does not establish correct code
+
+The [separately sealed cap512 full12 report](../../../reports/2026-12-03-qwen3-17b-q6-gpu16k-nativeon-cap512-full12.json)
+retains the exact ON profile/Q6 weights/GPU29/16K/f16KV and changes only the
+request reasoning budget to512. Total output stays2048; T0/seed73 and1200s
+whole-case deadline stay fixed. The pinned native source counts each recognized
+thinking block separately, including UTF-8 completion and a forced closing
+sequence; it can re-arm on a later block. This is not a trained effort level.
+Actual logs contain12 activations,12 budget exhaustions and12 completed forced
+closes. Ten final answers complete; intervals and multi-file reach output length.
+
+| Frozen task | OFF baseline checks | ON/request512 checks | Cap outcome |
+|---|---:|---:|---|
+| Intervals |26/105|Unscored|2048 output limit |
+| TTL cache |0/34|0/34|Fail |
+| Dependency order |7/64|53/64|Fail; missing prerequisite nodes and unheapified initial queue |
+| CSV stream |4/120|4/120|Fail |
+| Weighted scheduling |17/61|15/61|Fail; mutates jobs and mishandles touching intervals |
+| Inventory |3/10|1/10|Fail; accepts bool and adds stock instead of atomic subtraction |
+| Multi-file money |0/15|Unscored|2048 output limit |
+| SQL report |0/20|0/20|Fail; nonexistent columns and incomplete customer coverage |
+| SQL islands |0/20|0/20|Fail; returns first row rather than interval union |
+| TypeScript validation |19/26|1/26|Fail; strict TS2322, coercion and union errors |
+| JavaScript pool |4/11|Unscored|Isolated process exits0 with empty stdout; missing grader output |
+| JavaScript merge |1/8|2/8|Fail; array/null and merge semantics |
+
+All ten complete final answers were read whole and approved unchanged before
+isolated execution. Nine yield numeric outcomes, all nine fail; pool remains
+null under the frozen classifier. The source visibly creates a never-resolved
+outer promise, but that observation is not substituted for a missing numeric
+receipt. Both output limits and the pool result keep the full12 total null.
+No hidden reasoning or repaired source is graded. The completed dependency
+answer improves one finite check count; the other results do not justify a
+general reasoning-quality improvement. No campaign composite exists.
+
+Cap load7.328s; task stream times2.438-8.281s, first final content2.047-2.125s.
+Sampled59point maxima: process working set1.737GiB, private3.774GiB and60.41C;
+minima: availableRAM9.607GiB, availablecommit3.495GiB, freeVRAM3163MiB.
+These are whole-run extrema, not uniquely attributed model memory or cache
+occupancy. Normal owned stop and no new monitored event are verified.
+Grader SHA`f5b7946693cec8b143c8f00a99aa20b55765b469360d71bf2538911ce932d52d`;
+root review SHA`efcc7e47ffeb9e36b83d40c745483c3a61bab4c296e17baf16dc81883d05ff76`;
+public report SHA`085ba56e56093f3e02a2e8a7671fc7c98a6276134bd43d5329c1e882abeecb7e`.
+The finite successor export passes12 mocked controls; public suite378 passes
+30.067s after optional cap/controller/grader integration. Historical baseline
+reports and their older grader/source pins remain unchanged.
+
+**Checklist disposition before rotation:** provenance/load, supplied-context
+1K/12K, file workflow, Hindi, OFF full12 and ON greetings/uncapped/cap512 coding
+are reported. Actual normal VS Code is capacity-rejected before native load;
+editor code edits/freshness remain untried. Full16K/native32K, physical occupied
+cache growth, CPU fallback, q8 cache, higher weight precision and longer-output
+reasoning remain pending. This is an honest completed baseline/control report,
+not an expanded-complete model. Retain the1.42GB artifact for those useful arms.
+Proceed to the distinct4B-Instruct-2507 candidate: its non-thinking instruction
+tuning is a practical next test of source/contract compliance. This choice is
+a hypothesis, not a claim that parameter count, quantization or turning thinking
+off fixes coding. Its own new GPU37/q8KV16K arm requires fresh admission.
 
 **Subsequent measured controls:** nativeON greetings finish0.578/0.547s, with
 visible final content at0.531/0.500s and actual separate reasoning channels.

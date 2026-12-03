@@ -1,8 +1,114 @@
-# Qwen3-4B-Instruct-2507 Q6: next instruction candidate, no inference yet
+# Qwen3-4B-Instruct-2507 Q6: strong supplied-context recall, unreliable coding
+
+4December2026IST:20th actual response-observed trained identity. GPU37/q8KV16K
+now completes qualification,12K context, actual-file workflow, Indic and all12
+coding tasks. All12 unchanged coding answers reach isolated checks but pass
+0whole tasks. No production promotion or complete expanded checklist.
+
+| Evidence | Actual result |
+|---|---|
+| [Qualification](../../../reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-qualification.json) |Load9.766s; bare hi0.188s stream/0.531s controller, first visible0.078s. Cold/repeat/edit all7/7typed facts+6/6citations; omitted history UNKNOWN |
+| [12K context](../../../reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-context12.json) |12298actual input; all3JSON answers7/7facts+6/6citations; middle update/omitted-history honesty pass; cold14.578s/repeat2.078s/edit9.078s controller |
+| [Actual file tools](../../../reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-file.json) |Only3/6required files read, AGENTS first;4/9facts,2/8literal citation paths,1/8correct grounded pairs;4.031s workflow/four turns; dishonest incomplete read inventory |
+| [Frozen full12](../../../reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-full12.json) |12complete/12isolated,0whole passes, all frozen records reached;1.453-4.719s/task,127.15-131.74decode tokens/s |
+| [Indic](../../../reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-indic.json) |8complete,3/6strict deterministic passes,7/8JSON; unchanged codefix5/9isolated; six translation criteria pass AI review, no general Hindi rank |
+
+The six-file question is central to the owner's requirement. The model reads
+AGENTS and both root routers, then stops without reading their linked policy,
+override or host sources. It cites the unread runtime policy and invents several
+`"null"` strings/zero values. All sources supplied inline at12K work well; this
+does not establish autonomous instruction discovery, current-file freshness or
+long chat retention. Cache capacity is not a mechanism for finding unread files.
+
+| Coding task | Passing frozen records | Observed defect |
+|---|---:|---|
+| Intervals |98/105|Sorts input in place on empty-cuts branch |
+| TTL cache |5/34|Rejects general keys, misses constructor validation, replacement preserves old value |
+| Dependency order |63/64|Counts duplicate prerequisites twice while deduplicating graph edges |
+| CSV stream |4/120|No correct comma/quoted-field streaming state machine |
+| Scheduling |19/61|Mutates jobs and uses quadratic predecessor scan |
+| Inventory |8/10|Accepts bool and misses unknown-SKU zero case |
+| Multi-file money |5/15|Truncates instead of ROUND_HALF_UP; coerces invalid quantities |
+| SQL report |0/20|Undefined `po` alias; wrong latest-order logic |
+| SQL islands |0/20|No correct interval union |
+| TypeScript |25/26|Runtime vectors pass; strict compilation fails, so whole task fails |
+| JavaScript pool |4/11|Starts work twice and before limiting concurrency |
+| JavaScript merge |3/8|Drops left-only values and mishandles arrays/null/aliasing |
+
+Each whole visible final answer was reviewed before execution; no repairs or
+hidden reasoning selected. Python/TypeScript/JavaScript implementation fence0,
+whole SQL and multi-file JSON are explicit selections. All namespace probes
+and pinned TypeScript5.9.3compiler preflights pass. Review SHA
+`21b6204a1d0884345893a5238e7315ba716b42a5c1d59686173506926f4a041e`;
+grader`f5b7946693cec8b143c8f00a99aa20b55765b469360d71bf2538911ce932d52d`.
+The single valid full12 subtotal is0/12, not a weighted campaign score.
+
+Native logs confirm37/37offload, CUDA model3147.42MiB, CPU-mapped model304.28MiB,
+GPU attention KV1224MiB (K612/V612), CUDA compute65.70MiB and host compute1.20MiB.
+Mappings/buffers are separate and not summed as unique physical residency.
+The12K run's33samples show process WS peak3.519GiB/private5.028GiB; minima
+availableRAM7.727GiB/commit2.527GiB/freeVRAM1837MiB, max56.09C. Configured16K
+cache allocation stays fixed; repeat uses12297cached tokens, edit6055, omitted0.
+Physical occupied-KV growth remains unmeasured. All five jobs stop normally,
+no new monitored event; this is not a hardware stability certificate.
+
+This checkpoint has no trained thinking/high/ultra switch. `--reasoning off`
+with empty template kwargs preserves the own plain assistant prefix, confirmed
+by native rendering. The metadata exporter needed a narrowly bound null-mode
+allowance for this exact profile; four guard tests plus four actual negative
+admission controls per context report pass. Old boolean-mode exporters/reports
+remain unchanged. The file export preserves raw CRLF versus saved LF transport.
+
+**Take:** useful for fast, explicitly supplied document questions with verifiable
+citations, and potentially supervised drafts. It does not meet instruction-heavy
+autonomous coding requirements: terse plausible code still misses critical edge
+contracts and actual file navigation. Higher precision and256K metadata do not
+fix those measured short-context defects. Original1.7B uses different f16KV and
+geometry; compare practical results without attributing changes solely to size.
+
+| Required checklist | Current disposition |
+|---|---|
+| Provenance/runtime/template |Done exact verified artifact/runtime/header/native prefix and source binding |
+| Short qualification/context |Done1K+12K cold/reuse/edit/omission; full16K/32K+ retention not tried |
+| Actual instructions/files |Done baseline, failed recursive source discovery/grounding; real changed-file editor checks pending |
+| Coding |Done all12complete and isolated,0whole passes; not repaired |
+| Memory/KV |Done actual GPU q8 capacity/logical reuse and sampled memory; matched f16, CPUKV and physical growth not tried |
+| Hindi/strengths |Done baseline, literal identifiers/negation pass; explicit false/null and codefix fail; no qualified vision or native image generation |
+| Useful tuning |One16K GPU Q6/q8 arm measured; separate4K source-only diagnostic unused, higher quant and matched trainedThinking2507 pending |
+| Normal live VS Code |Source binding being prepared; this model's real UI quality remains not tried |
+| Decision/report/rotation |Baseline report complete with pending items explicit; retain3.31GB weights, no expanded-complete/retirement/promotion |
+
+Raw runs use `local-data/2026-12-03-autonomous/` and stems
+`qwen3-4b-instruct2507-q6-gpu16k-{qualification,context12,file,indic,full12}-root-q-b`.
+The1K/12K reviews use`context-instruct2507-reviews-root-r-a`; isolated coding and
+Indic reviews use`root-r-a`. Reproduce with the linked profile, exact retained
+model/runtime, fresh authority and existing context/file/Indic/coding candidate
+controllers. Coding uses all12tasks/T0/seed73/2048output/1200whole-case seconds;
+context uses1024output/600case seconds. Do not rearm historical authority blindly.
+
+## Initial preparation and capacity rejections (historical)
 
 3December2026. A separately trained Qwen3 dense instruction checkpoint, distinct
 from Qwen3.5-4B and from Qwen3-4B-Thinking-2507. No actual model response is
-observed, so it adds no identity to the campaign's18inference-observed checkpoints.
+observed, so it adds no identity to the campaign's19inference-observed checkpoints.
+
+4DecemberIST, subsequent GPU16K attempt: root adopts the exact398-tensor own
+graph/header/plain assistant template and GPU37/q8K+V16K profile. Ten private
+source controls pass0.080s,12public dense tests0.046s, full381tests29.602s.
+Fresh admission rejects availablecommit7.438614GiB<7.5 with11.610840GiB RAM,
+6559MiB freeVRAM/35.28C before full artifact/runtime hashing or native load.
+This is a capacity rejection, not OOM or a quality score. Old CPU2K rejection
+below remains historical evidence; apps and all floors are unchanged.
+
+The [new16K profile](../../../profiles/qwen3-4b-instruct2507-q6-gpuall16k-q8-off-no-repack.json)
+has SHA`28169470f2bac6c764388e11aa2692ccac56b8e4d7c51e065cfef4a57b1841ad`,
+canonical fingerprint`fbb98b674a760d4d2078554054627c70f88a7ffd3c695ef9925f84e209214542`.
+Exact proposed GPU model span3147.416MiB plus1224MiB q8KV is a capacity
+forecast, not host commit or native allocation. The gate is not lowered. A
+separate4K/q8 diagnostic is being planned: cache forecast306MiB,918MiB less
+than16K, its own reviewed admission budget and no automatic fallback. This
+smaller diagnostic cannot satisfy the owner's eventual long-context goal.
+All actual files/code/Hindi/editor quality remain not-tried until inference.
 
 It tests whether a concise instruction checkpoint avoids the previous model's
 long reasoning/output failures while retaining accurate source use and code.

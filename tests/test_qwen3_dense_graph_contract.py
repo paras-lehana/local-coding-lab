@@ -76,6 +76,32 @@ class DenseGraphTests(unittest.TestCase):
         self.assertEqual(graph.fingerprint(graph.profile_skeleton('cpu16k-f16-off')),
                          'f3020b345cee31f879f783a95bc2991bdd37426968a77848c7d88de01f8dc726')
 
+    def test_distinct_instruct_header_and_q8_cache_are_bound(self):
+        profile = graph.profile_skeleton(graph.INSTRUCT_CONTROL)
+        header = graph.reviewed_header(graph.INSTRUCT_ID)
+        result = graph.validate_metadata(header, profile)
+        self.assertEqual(result['tensor_review']['count'], 398)
+        self.assertEqual(result['source_expected_attention_kv_capacity_bytes'], 1224*1024**2)
+        self.assertFalse(result['trained_thinking_switch_supported'])
+        self.assertIs(context.graph_contract(profile), graph)
+        self.assertEqual(graph.profile_context(profile), 16384)
+
+    def test_instruct_has_own_plain_renderer_and_no_effort_switch(self):
+        profile = graph.profile_skeleton(graph.INSTRUCT_CONTROL)
+        result = graph.validate_native_probe(profile, {'prompt': graph.USER_PREFIX})
+        self.assertIsNone(result['enable_thinking'])
+        self.assertIsNone(result['reasoning_effort'])
+        with self.assertRaises(ValueError):
+            graph.validate_native_probe(profile, {'prompt': graph.USER_PREFIX + graph.CLOSED_THINK})
+
+    def test_instruct_and_original_model_headers_cannot_be_exchanged(self):
+        profile = graph.profile_skeleton(graph.INSTRUCT_CONTROL)
+        with self.assertRaises(ValueError):
+            graph.validate_metadata(graph.reviewed_header(graph.MODEL_ID), profile)
+        profile['template_kwargs'] = {'enable_thinking': True}
+        with self.assertRaises(ValueError):
+            graph.profile_context(profile)
+
 
 if __name__ == '__main__':
     unittest.main()

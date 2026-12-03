@@ -1,5 +1,22 @@
 # Current model comparison
 
+**Latest instruction candidate:** [4B-Instruct2507 Q6](tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
+adds observed identity20. GPU37/q8KV16K gives7/7facts+6/6exact citations at1K/12K,
+including edited middle, but actual source discovery stops at3/6files:4/9facts,
+1/8grounded. All12code answers complete, all12fail whole contracts; DAG63/64,
+intervals98/105 andTS25/26 still fail. Indic3/6strict, unchangedcodefix5/9.
+Useful for verifiable supplied-document questions, not autonomous coding on
+present evidence. Actual normal VS Code pending;20observed/0expanded-complete.
+
+**Latest cap diagnostic:** original1.7B/Q6/GPU29/f16/16K/ON with request512
+delivers10complete final answers;9numeric isolated tasks allfail. Intervals and
+multi-file length-limit, pool missing grader output remainnull. Native traces
+verify all12 forced block closures; no trained high/ultra effort claim or full12
+score. [Exact report](../reports/2026-12-03-qwen3-17b-q6-gpu16k-nativeon-cap512-full12.json).
+The model's baseline/control checklist is reported with explicit remaining arms;
+it is unsuitable for autonomous coding on present evidence. Next distinct test
+is4B-Instruct2507 with its own GPU37/q8KV16K contract, subject to fresh capacity.
+
 **Latest dense control:** original[Qwen3-1.7B Q6](tasks/2026-12-03-qwen3-dense/qwen3-17b-q6.md)
 GPU29/16K/f16/thinkingOFF completes all12frozen tasks in seconds each, but
 passes0whole tasks after unchanged-source isolation. It reads every required

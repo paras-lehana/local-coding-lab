@@ -1,5 +1,20 @@
 # 2 December 2026 expanded model campaign
 
+4December22:21UTC:20th actual model is4B-Instruct2507 Q6/GPU37/q8KV16K. Five
+jobs stopped normally:1K/12K all7/7facts+6/6citations, but file3/6reads/4of9facts/
+1of8grounded; full12allcomplete/0whole passes; Indic3/6strict/codefix5/9. Five
+numeric reports and per-model checklist adopted; actual normal VSCode next.
+Keep0expanded-complete/51targets/361configs239ledgerseals distinct. Original
+1.7B cap512 reported; neither checkpoint promoted. Retain artifacts for pending
+useful quant/context arms; no deletion merely because a report exists.
+
+4December22:05UTC continuation:1.7B ON/request512 full12 is now reported:
+10complete/9numericfailures/2lengthnulls/1missing-grader-outputnull; native512
+enforcement observed12/12. No complete full12total. The model record confirms
+each completed/pending checklist item before rotation;0expanded-complete and
+19observed identities remain. Artifact retained. Next4B-Instruct2507's own
+GPU37/q8KV16K preparation is under root source review, not counted as inference.
+
 4DecemberIST update: original1.7B Q6 adds observed identity19. OFF all12code
 answers complete/0whole passes; ONuncapped all12use2048output without final
 code and stay unscored.1K/12Kcontext facts pass but exact citations vary; actual

@@ -2,6 +2,36 @@
 
 > Last updated: 2026-12-03. See the expanded campaign and dated continuations.
 
+Ongoing29 checkpoint continuation,4DecemberIST: staged716hash-sensitive blobs
+match exactly; post-ledger audit974/0,links1351/0 and five PowerShell parses/0.
+Actual own4B source149-path and IDE admissions now seal all four inherited
+substitutions and own normally stopped qualification. Real frontend/native
+paired admission and normal coding follow; no approval pause or UI pass claimed.
+
+Ongoing29 table continuation:24actualoriginal1.7BOFFcase/run rows appended after
+10preservation tests and stage/dry/adopt;385configs/263seals,20observed models,
+0expanded-complete. Alloldobjects retained. NewerON/editor/4Brows stillpending.
+Actualunknown-dimension validation failure fixed without newdimension or lost
+cache flag; exact provenance preserved. Normal4Beditor source-only9controls
+pass after fourth explicit inherited test-source pin, no UIclaim yet.
+
+Ongoing29 next-model continuation,4DecemberIST: completed five actual4B-Instruct
+GPU16K jobs after independent fresh admission on recovered memory; original
+pre-load rejection preserved. All inline1K/12Kfacts/citations pass but actual
+file reads3/6 and full12coding0passes. Hindi strict3/6,unchangedcodefix5/9; no
+repairs, no hidden reasoning executed. Five model reports and checklist update
+establish20observed identities/0expanded-complete. Actual normal VS Code is
+being source-bound next; continue autonomously, no retirement or approval ask.
+
+Ongoing29 request512 continuation,4DecemberIST: all12 capped reasoning blocks
+actually enforce512;10finals complete,9numeric isolated outcomes allfail,
+2length and1missing grader-output remainnull. All complete source reviewed
+unchanged; no invented full12/campaign score.378public tests30.067s and12export
+controls0.013s pass. Per-model checklist confirms reported arms and explicit
+pending normal-editor quality, full context/cache/quant arms before rotation;
+retain artifact, no expanded-complete claim. Proceed independently to distinct
+4B-Instruct2507 preparation,19observed identities. No approval question or stop.
+
 Ongoing29 nativeON/UI continuation,4DecemberIST: actual owned normal VS Code
 frontend opens, native admission rejects6.182GiBcommit<7before any model/prompt;
 exact owned window closes normally.134source closure corrects one missing

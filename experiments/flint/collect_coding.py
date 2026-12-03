@@ -21,6 +21,19 @@ import benchmark  # noqa: E402
 import lab  # noqa: E402
 
 
+def reasoning_budget_value(value):
+    """One explicit opt-in request cap; default serialized payload is unchanged."""
+    if value is not None and (type(value) is not int or value != 512):
+        raise ValueError("Only an explicit integer512 reasoning-block cap is prepared")
+    return value
+
+
+def apply_reasoning_budget(payload: dict, value) -> dict:
+    """Preserve the caller payload; add exactly one field only when selected."""
+    cap = reasoning_budget_value(value)
+    return dict(payload) if cap is None else dict(payload, reasoning_budget_tokens=cap)
+
+
 def worker(request_file: Path) -> int:
     """Stream one frozen request; only the parent enforces the wall deadline."""
     spec = lab.read_json(request_file)
@@ -53,6 +66,7 @@ def worker(request_file: Path) -> int:
 def collect(args: argparse.Namespace) -> int:
     """Freeze trusted tasks and stop collection after a timeout/transport error."""
     endpoint = benchmark.validate_endpoint(args.endpoint)
+    reasoning_budget = reasoning_budget_value(getattr(args, "reasoning_budget_tokens", None))
     # Longer owner-authorized diagnostics must not silently enter the scorecard.
     extended = args.extended_diagnostic
     maximum = 21600 if extended else 1200
@@ -79,6 +93,9 @@ def collect(args: argparse.Namespace) -> int:
                "collector_sha256": lab.digest(Path(__file__)),
                "suite_sha256": lab.digest(args.suite_file), "tasks": [],
                "questions": tasks, "grading": "Requires source review and isolated execution"}
+    if reasoning_budget is not None:
+        summary["reasoning_budget_tokens"] = reasoning_budget
+        summary["cohort"] = "diagnostic-reasoning-budget512"
     lab.save_json(run / "collect.json", summary)
     for task in tasks:
         task_id = task["id"]
@@ -90,6 +107,7 @@ def collect(args: argparse.Namespace) -> int:
                    "top_p": 0.95, "top_k": 20, "min_p": 0,
                    "seed": args.seed, "cache_prompt": False,
                    "messages": [{"role": "user", "content": task["prompt"]}]}
+        payload = apply_reasoning_budget(payload, reasoning_budget)
         response_file = run / "responses" / (task_id + ".json")
         request_file = run / "requests" / (task_id + ".json")
         lab.save_json(request_file, {"endpoint": endpoint, "payload": payload,
@@ -150,6 +168,8 @@ def main() -> int:
                         help="Allow up to six hours, outside the frozen scorecard")
     parser.add_argument("--seed", type=int, default=73)
     parser.add_argument("--tasks", help="Explicit comma-separated subset; recorded in the manifest")
+    parser.add_argument("--reasoning-budget-tokens", type=int,
+                        help="Explicit512 per-thinking-block diagnostic; absent means no request override")
     args = parser.parse_args()
     if args.worker:
         return worker(args.worker)

@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 19,
+  "declared_observed_identity_count": 20,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -697,6 +697,42 @@
         "scope": "Exact artifact fully verified in own actual native authorization."
       },
       "model_report": "docs/tasks/2026-12-03-qwen3-dense/qwen3-17b-q6.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "Qwen/Qwen3-4B-Instruct-2507",
+      "display_name": "Qwen3-4B-Instruct-2507 Q6_K GPU37/16K q8KV; expanded checklist incomplete",
+      "stage": "response_observed",
+      "artifact_sha256": "cd7b21b38b3e71400587c184b6a9b04d3beb4d13fdae6464d4075dee4f1bc5ad",
+      "evidence_reference": "reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-qualification.json",
+      "evidence_sha256": "e7773c16f70a79a7e5843df0cdc75b1c0ba828525598744f6aed9392d90b0b2b",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Own native complete context-control responses, with source/runtime/artifact and final-review provenance. Not a full-checklist or quality-pass claim.",
+      "source": {
+        "repo": "Qwen/Qwen3-4B-Instruct-2507",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554",
+        "license": "apache-2.0",
+        "architecture": "qwen3",
+        "scope": "Previously reviewed pinned publisher metadata; not proof of exact training revision used by quantizer."
+      },
+      "tested_artifact": {
+        "repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "url": "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/tree/a06e946bb6b655725eafa393f4a9745d460374c9",
+        "files": [
+          {
+            "filename": "Qwen3-4B-Instruct-2507-Q6_K.gguf",
+            "bytes": 3306261600,
+            "expected_sha256": "cd7b21b38b3e71400587c184b6a9b04d3beb4d13fdae6464d4075dee4f1bc5ad"
+          }
+        ],
+        "total_bytes": 3306261600,
+        "scope": "Exact artifact fully verified in own actual native authorization."
+      },
+      "model_report": "docs/tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md",
       "checklist_complete": false,
       "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
       "checklist_status": "incomplete"

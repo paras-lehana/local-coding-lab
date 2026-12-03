@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.13.5 - 2026-12-04 (campaign in progress)
+
+- Record original1.7B request512 with actual native enforcement:10complete
+  answers,9numeric failures,2output limits and1missing grader-output null.
+  Preserve the uncapped/OFF cohorts and all historical sealed reports.
+- Add distinct Qwen3-4B-Instruct-2507 GPU37/q8KV16K contract; preserve every
+  original1.7B profile/metadata result. Complete five native baseline jobs and
+  reviewed isolated coding/Indic diagnostics;20observed identities,0expanded
+  checklists. Good supplied-context recall does not fix source discovery or code.
+- Keep normal-editor checks and additional context/precision arms explicit;
+  no production promotion or artifact retirement.381public tests pass.
+- Append24reviewed original1.7B OFF case/run-summary rows, preserving every old
+  configuration, seal and historical reference; matrix385configs/263seals.
+
 ## 0.13.4 - 2026-12-04 (campaign in progress)
 
 - Record original Qwen3-1.7B Q6 as the19th actual inference identity, with eight
