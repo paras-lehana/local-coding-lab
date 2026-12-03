@@ -7,17 +7,22 @@ timeout precedence and Hindi literal:7/9facts,7/8source-path matches,
 codefix7/9. Common coding: intervals72/105, TTL5/34 and merge4/8; pool is
 output-limited/unscored. Full12/editor coverage remains open. This adds one observed trained
 identity (18total), with0expanded checklists complete. The canonical ledger
-totals below are the retained pre-4B-import checkpoint.
+totals now include its first greeting/file/Indic rows. Common coding is retained
+in its standalone receipt pending a later ledger increment.
 
 **3 December2026:** see the [evolving configuration matrix](experiment-matrix.md)
 for actual settings, evidence and explicit missing coverage. No new production
 winner is selected. Larger parameter count, higher precision and more allocated
 KV are hypotheses to test, not guarantees of better file-grounded code.
-The published ledger currently has93candidate groups,297configurations,
-182sealed attempts,137metrics and32dimensions across211table columns, including
-the native-on greeting/coding reports below. It preserves176prior seals,
-290prior configuration/cell records,80historical references and the frozen CSV.
-The earlier176-seal checkpoint remains historical. The campaign now has18distinct
+The published ledger currently has93candidate groups,301configurations,
+186sealed attempts,143metrics and32dimensions across217table columns. It
+preserves182prior seals,297prior configuration/cell records,80historical
+references and the frozen CSV. Earlier182/176-seal checkpoints remain historical.
+The separate Qwen9 reasoning-cap reports show512:TTL34/34,merge4/8 and
+1024:TTL34/34,merge5/8. Both selected-two whole-task subtotals are1/2;
+the1024 arm takes longer, with a documented incidental desktop CPU confound.
+These reports are not yet included in the186-seal ledger increment.
+The campaign now has18distinct
 inference-observed trained identities and0completed expanded checklists.
 
 | Model / latest measured configuration | Useful evidence | Defects / limits / decision |

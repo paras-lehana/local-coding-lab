@@ -6,8 +6,9 @@ answers CPU4K hi in3.406/3.438s. Its actual-file task reads6/6sources but return
 codefix7/9. This is18observed trained identities, with0expanded checklists
 complete. Its common screen grades intervals72/105, TTL5/34 and merge4/8;
 pool is output-limited and unscored. Larger-context/GPU/full12/editor coverage remains open. Older counts
-and prepared-only wording below describe prior checkpoints; the new ledger
-import follows a stopped-engine reporting window.
+and prepared-only wording below describe prior checkpoints. The stopped-engine
+ledger import now records301configurations/186sealed attempts/143metrics across
+217columns, preserving all182prior seals and297prior configuration dictionaries.
 
 **3 December 2026: expanded campaign in progress.** Start with the
 [living plan and checklist](docs/tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md),
@@ -43,8 +44,12 @@ The [fifty-model campaign](docs/model-research/2026-12-03/fifty-model-campaign.m
 now also has a measured [Qwen9 reasoning-cap continuation](reports/2026-12-03-qwen35-9b-q4-cpu16-cap512-ttlmerge.json):
 nativeON/512per-block/4096total returns TTL in442.656s, passing34/34checks;
 merge389.782s still fails4/8. Both finish normally, unlike olderON2048
-no-final cases. The larger total allowance is a changed factor; matched1024
-and unrestricted arms follow. No full coding or editor recommendation follows.
+no-final cases. The larger total allowance is a changed factor; the matched
+unrestricted arm follows. The matched1024 arm now passesTTL34/34 and fails
+merge5/8 in560.750/543.016s, versus512's442.656/389.782s; both selected-two
+whole-task subtotals are1/2. See the [1024-cap receipt](reports/2026-12-03-qwen35-9b-q4-cpu16-cap1024-ttlmerge.json)
+and the model report's desktop-load confound. No full coding or editor
+recommendation follows.
 
 The campaign
 tracks distinct trained checkpoints separately from quantization and tuning rows.
@@ -104,12 +109,13 @@ tokenizer-only repositories do not count as downloadable local models. HotRod's
 I/O improvements and approximate expert substitution get separate test arms.
 
 To inspect or extend the portable coverage ledger, use [this guide](docs/experiment-ledger.md).
-Its bounded, hash-verified parts record297configuration rows,182sealed attempts,
-137metrics and32setting dimensions at this checkpoint, alongside artifact lifecycle.
-The [current tables](reports/2026-12-03-experiment-tables-qwen9-native-results-v1/index.md)
-retain all211columns in bounded Markdown/CSV pages; earlier views remain historical.
-Native-ON greeting/coding diagnostics are now imported with incomplete behavior
-scores kept null. All176prior attempts and80historical references are preserved.
+Its bounded, hash-verified parts record301configuration rows,186sealed attempts,
+143metrics and32setting dimensions at this checkpoint, alongside artifact lifecycle.
+The [current tables](reports/2026-12-03-experiment-tables-qwen4-first-results-v1/index.md)
+retain all217columns in bounded Markdown/CSV pages; earlier views remain historical.
+The compact candidate's first greeting/file/Indic rows are imported with
+incomplete behavior scores kept null. All182prior attempts,297configuration
+dictionaries and80historical references are preserved.
 It does not silently launch engines, delete weights or invent scores.
 
 **10 November14:40IST: completed Gemma12 QAT72K/native-off profile:**

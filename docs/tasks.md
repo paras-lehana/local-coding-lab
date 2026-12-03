@@ -2,6 +2,35 @@
 
 > Last updated:2026-12-03. Latest dated receipts supersede older active queues.
 
+07:49UTC reporting window: cap1024 native run finishes normally07:40:38UTC,
+no new monitored event. Root reads both delivered sources before fresh isolated
+checks: TTL34/34, merge5/8; namespace probes pass. Whole times560.750/543.016s;
+selected-two1/2, no full12/composite. Source selection7f0c48ff..., frozen
+evidenced99bd6ff..., public reportfdf93e62.... The source-read CPU confound
+remains explicit. No generated code executes on Windows.
+
+The repaired4B metadata importer passes24tests23.740s; fresh staging, independent
+dry adoption and explicit publication all succeed. Canonical index8661c6a7...,
+datad25af307..., view5fc6b237...:93groups/301configs/186seals/143metrics/32dims/
+217columns. All182old seals,297full old configuration dictionaries,80refs and
+the historical CSV remain exact; old parts/pages retained. V3 positive-path
+failure remains private history, not a rewritten pass. The next common/cap
+increment is source preparation only. Public suite334PASS31.332s, public
+audit785files/0 and1,162local inline filelinks/0. Three scriptsPowerShell files
+parse with0errors. These validate the harness/publication, not model quality.
+Final staging check:532evidence files match exact working bytes; explicit
+CR-aware staged whitespace check passes. All five publicPowerShell sources
+parse with0errors. Next is unrestricted4096/1200s with fresh admission;
+no owner approval loop or experimental-checklist completion claim.
+
+07:33UTC continuation: checkpoint0ecd8b3 is pushed to the experiment branch;
+the root continues without an owner approval checkpoint. Cap1024 TTL returns
+complete Python source in560.750s, but behavior remains ungraded while merge
+is still collecting. A source-preparation metadata read unintentionally used
+CPU for about a minute from07:29UTC; timing comparisons retain that desktop
+confound. No model or hardware defect is inferred. Separate4B live-editor and
+full12 source preparations continue; neither is an executed model result.
+
 07:19UTC: cap1024 fresh authorization passes14.184GiB RAM/4.235GiB available
 commit/5464MiB freeVRAM. Unchanged4096total/1200s CPU16K/WS5.5 nativeON trial
 starts in qwen9-q4-cpu16-cap1024-ttlmerge-a, root exec17782. It is collecting,

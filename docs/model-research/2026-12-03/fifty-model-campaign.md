@@ -1,5 +1,32 @@
 # Fifty-model autonomous campaign
 
+## Finite next execution packet
+
+The3December source audit narrows the next work without waiving any checklist
+row. Complete the already planned9B512/1024/unrestricted comparison, then choose
+one useful mode. Both measured capped arms pass TTL34/34; merge is4/8 and5/8,
+so increasing the ceiling is not yet a dependable improvement. A matchedOFF4096
+control is required before attributing any gain specifically to thinking.
+
+Next qualify4B CPU16K actual1K then4K cold/reuse/edit/omission and the separately
+admitted GPU2/4K placement control. Finish a real dedicated VS Code source/read/
+edit/freshness chain; a returned AGENTS read followed by a resource stop is
+incomplete. Native Continue edit-policy bypasses must be documented honestly.
+Give a useful coherent setting the existing full12 suite, rather than every
+quant/cap/batch combination. Q5 and a source-qualified4B thinking contrast remain
+explicitly pending, with no inherited fit or quality. Keep human language review
+and unqualified vision separate from completed text/Hindi checks.
+
+The next compact trained pair in the pinned roster is Qwen3-4B Thinking2507 and
+Instruct2507 Q6: distinct trained checkpoints on the same size, useful for an
+actual reasoning-versus-concise-instruction comparison. Then diversify with
+Granite4H-Tiny, Phi4-mini, Qwen2.5-Coder7B and Gemma3-4B QAT when source and fit
+qualify. Larger/capacity-rejected/runtime-blocked targets retain their pending
+rows. No additional model is counted by this plan;18observed/0expanded-complete
+remains the actual status. Failed useful screens can justify stopping optional
+tuning, but do not turn unrun tests into completed coverage or authorize deleting
+unfinished artifacts.
+
 **Later3December continuation:** Qwen3.5-4B Q6 now returns actual responses;
 [measured report](../../tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md).
 The observed count advances to18, leaving32untried roster targets;0expanded

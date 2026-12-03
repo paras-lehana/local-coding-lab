@@ -13,7 +13,7 @@ the large-model throughput claims in the articles.
 
 | Related claim | Local evidence | Interpretation / next control |
 |---|---|---|
-| A capped thinking block necessarily makes code worse, or a larger output cap is itself reasoning effort | Qwen9 nativeON cap512 within4096total output completes TTL34/34 in442.656s and merge4/8 in389.782s; actual log verifies both forced block closures | Useful final delivery can recover, but bugs remain. This differs from oldON2048 in both cap and total allowance; finish matched1024/unrestricted4096 controls before a cap-only claim. A runtime ceiling is not a trained ultra-effort setting |
+| A capped thinking block necessarily makes code worse, or a larger output cap is itself reasoning effort | Qwen9 nativeON cap512/4096 completes TTL34/34 in442.656s and merge4/8 in389.782s; cap1024/4096 returns34/34 and5/8 in560.750/543.016s. Logs verify forced block closures | Both selected-two whole-task subtotals are1/2. More thinking has not established a reliable gain;1024 timing has an incidental desktop CPU confound. OldON2048 changes total allowance too. Finish unrestricted4096; no trained ultra-effort scale |
 | A responsive high-precision small model is ready for autonomous coding |4B Q6 CPU4K common coding returns three complete implementations, but intervals72/105,TTL5/34,merge4/8 all fail their whole-task contracts; pool is output-limited/unscored | Keep delivery, format and behavior separate. Complete useful placement/context/thinking controls and live source/edit checks; neither3-second hi nor Q6 guarantees correct code |
 | A high-precision compact model guarantees exact source use or correct defaults | Qwen3.5-4B Q6 reads6/6files but gets7/9facts and6/8correct grounded fact/citation pairs. Its two-line code fix passes7/9isolated vectors, missing required missing/None defaults | Quantization alone does not certify code or retrieval. These are separate4B/9B checkpoints and placements, not a matched precision experiment. Keep short-input errors separate from context exhaustion; [4B measured record](docs/tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md) |
 | More GPU use or higher weight precision fixes coding | Dhir2B GPU Q4 greetings0.109/0.078s, but common coding0/4whole tasks. CPU Q4/Q8 also0/4, with different defects | Speed and precision are separate from correct source-grounded behavior. No universal minimum-bit guarantee follows |
@@ -52,11 +52,11 @@ Q5 copy verification is complete, but no native Q5 result is claimed.
 The [native-on coding-pair report](reports/2026-12-03-qwen35-9b-q4-cpu16-on-ttlmerge.json)
 now records both incomplete finals and a metadata-only no-source grading receipt;
 no generated code was executed. Current canonical coverage is93candidate groups,
-297configurations,182sealed attempts,137metrics and32dimensions across211table
-columns, preserving176prior seals/290prior configuration-cell records/
-80historical reference rows/frozen CSV. These counts now include the native-on
-greeting/coding reports; the earlier176-seal checkpoint remains historical. Candidate
-groups are not trained model identities:17are inference-observed and0expanded
+301configurations,186sealed attempts,143metrics and32dimensions across217table
+columns, preserving182prior seals/297prior configuration-cell records/
+80historical reference rows/frozen CSV. These counts now include the first4B
+greeting/file/Indic rows; earlier checkpoints remain historical. Candidate
+groups are not trained model identities:18are inference-observed and0expanded
 model checklists are complete.
 
 ### 3 December: Flint 1.1 allocation source follow-up

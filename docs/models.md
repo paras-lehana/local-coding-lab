@@ -8,7 +8,8 @@ the18th observed trained checkpoint, not a completed expanded checklist.
 Its common screen subsequently grades intervals72/105, TTL5/34 and merge4/8;
 all three completed tasks fail. Pool is truncated and unscored. Full12 and
 live editor coverage remain open, so the artifact is retained.
-Current canonical ledger counts below precede its pending incremental import.
+Current canonical ledger counts include its first greeting/file/Indic rows;
+the separate common-coding receipt awaits a later increment.
 
 **3 December update:** [expanded campaign](tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md)
 adds evolving metric/configuration coverage, Indic/device candidates and article
@@ -78,11 +79,11 @@ differ; no general mode-only latency or intelligence conclusion follows.
 minimum RAM5.034500GiB/commit3.382656GiB/freeVRAM4648MiB. The owned run stops
 normally with no new monitored hardware event; this is not stability proof.
 Q5 has a fully verified physical-E copy, with no native Q5 result yet.
-The campaign remains17distinct inference-observed trained identities and
+The campaign now has18distinct inference-observed trained identities and
 0completed expanded model checklists; these are partial experiment records.
-The published ledger now contains93candidate groups,297configurations,
-182sealed attempts,137metrics and32dimensions across211table columns, including
-the native-on greeting/coding reports. All176previous seals,290prior
+The published ledger now contains93candidate groups,301configurations,
+186sealed attempts,143metrics and32dimensions across217table columns, including
+the first4B greeting/file/Indic rows. All182previous seals,297prior
 configuration/cell records,80historical reference rows and the frozen CSV survive.
 The earlier176-seal/290-configuration checkpoint remains historical; its parts
 and pages are retained. These coverage counts do not imply complete model tests.

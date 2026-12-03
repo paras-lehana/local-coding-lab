@@ -3774,3 +3774,25 @@ evidence is rewritten for lint. Freshcap1024 authorization14.184GiB RAM/
 4.235GiB commit/5464MiB freeVRAM admits the unchanged matched4096total/1200s
 trial, root exec17782. No grader/test/download or catalog mutation overlaps it.
 The checkpoint publication does not end the active experiment plan.
+
+07:49UTC continuation: cap1024 finishes normally07:40:38UTC/no new monitored
+event. Full root source review precedes fresh WSL/bubblewrap checks: TTL34/34,
+merge5/8; both namespace probes pass. Whole times560.750/543.016s; one passing
+whole task among two, no full12/weighted score. Source selection7f0c48ff...,
+frozen evidenced99bd6ff..., public receiptfdf93e62.... Incidental metadata-read
+CPU contention from07:29UTC remains a timing limitation. Raw reasoning is
+private and not a delivered-code substitute. No host generated-code execution.
+
+The4B v4 metadata-only importer passes24tests23.740s, then actual fresh staging,
+dry adoption and explicit publication succeed. Canonical index8661c6a7...,
+datad25af307..., view5fc6b237...;93groups/301configs/186sealed attempts/143metrics/
+32dimensions/217columns. All182old seals,297full old configuration dictionaries,
+80historical references and frozen CSV survive. Earlier helper failures remain
+unchanged. Current common/cap reports await a separate source-reviewed increment.
+Public334testsPASS31.332s; public audit785files/0;1,162inline local filelinks/0;
+three scriptsPowerShell sources parse0errors; later all five publicPowerShell
+sources parse0errors. Staged audit532evidence files/0; CR-aware whitespace
+check passes without normalizing sealed bytes. No new model promotion, retirement,
+owner app closure or hardware setting change. The current count remains18actual
+trained identities/0expanded-complete checklists. Continue the predeclared
+unrestricted reasoning arm, then qualified actual context/GPU/editor work.
