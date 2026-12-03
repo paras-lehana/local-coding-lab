@@ -17,6 +17,15 @@ loading at1.961208GiB availablecommit. See the
 [CPU-subset preflight record](../reports/2026-12-03-qwen3-cpu-subset-preflight.json).
 This is not a native CPU-only qualification or a measured memory reduction.
 
+The further [private384MiB bounded-control preflight](../reports/2026-12-03-qwen3-hard384-preflight.json)
+also rejects before native load:1.736881GiB availablecommit versus1.875required.
+The process/job cap is requested policy, not observed enforcement or a memory
+peak. No public low-gate profile is created. Current count remains18/complete0.
+
+[Granite4.0-H-Tiny research](model-research/2026-12-03/granite4-h-tiny-plan.md)
+adds a conditional hybrid architecture candidate and its model-specific cache,
+template, context and tool checks. This is source research, not another tested model.
+
 The new [Qwen3.5-4B Q6 record](tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md)
 contains actual CPU4K results: hi3.406/3.438s;6/6file reads but7/9facts,
 6/8grounded fact/citation pairs; Indic4/6strict,6/8JSON, codefix7/9isolated.
@@ -29,8 +38,9 @@ twelve: ten complete answers fail isolated whole-task checks, CSV/pool reach
 2048output and remainnull. Full12 subtotalnull. The new native-thinking control
 rejects before load at3.014GiB commit versus3.25required; live editor coverage
 remains open, so the artifact is retained. The canonical ledger now includes
-common4 and9B512/1024cap task rows:309configs/194seals/148metrics/222columns.
-Later full12 and logical-context evidence remain separately linked reports.
+common4,9B512/1024/unrestricted, full12, logical-context and admission rows:
+329configs/213snapshots/153metrics/227columns. The separately linked reports
+retain their distinct completion, grade and memory meanings.
 
 **3 December update:** [expanded campaign](tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md)
 adds evolving metric/configuration coverage, Indic/device candidates and article
@@ -102,11 +112,12 @@ normally with no new monitored hardware event; this is not stability proof.
 Q5 has a fully verified physical-E copy, with no native Q5 result yet.
 The campaign now has18distinct inference-observed trained identities and
 0completed expanded model checklists; these are partial experiment records.
-The published ledger now contains93candidate groups,309configurations,
-194sealed attempts,148metrics and32dimensions across222table columns, including
-the first4B greeting/file/Indic/common rows and9B512/1024coding controls.
-All186previous seals,301prior configuration/cell records,80historical
-reference rows and the frozen CSV survive this latest increment.
+The published ledger now contains96candidate groups,329configurations,
+213sealed snapshots,153metrics and32dimensions across227table columns, including
+the later full12/logical/unrestricted records and admission-only groups.
+All194previous seals,309prior configuration/cell records,93candidate headers,
+80historical reference rows and the frozen CSV survive this latest increment.
+Rejected preflights and read-only observations are not additional model runs.
 The earlier176-seal/290-configuration checkpoint remains historical; its parts
 and pages are retained. These coverage counts do not imply complete model tests.
 

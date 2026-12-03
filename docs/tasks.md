@@ -2,6 +2,55 @@
 
 > Last updated:2026-12-03. Latest dated receipts supersede older active queues.
 
+Coverage publication validation:354public offline testsPASS30.957s;853public
+files/0findings,1,236inline file targets/0, fivePowerShell parsers/0errors,
+593staged evidence byte comparisons/0 and CR-aware staged whitespace/0 pass.
+These are tooling/data checks, not new model tests. All native and live VS Code
+work remains conditional on actual resource admission; the campaign continues.
+
+10:37UTC reporting continuation: root reads all three final coverage-import
+sources;23focused metadata testsPASS26.398s. Fresh preview, independent split
+byte/old-object/new-metric inspection, dry adoption and explicit application
+pass. Initial root inspection helper had two schema assumptions fail before
+any mutation; corrected metadata/data and empty configuration headers, then
+the complete independent comparison passes. Canonical index65f62dc5... and
+data697cb9a4... now contain96groups/329configs/213snapshots/153metrics/
+32dimensions/227columns. All194prior seals,309configuration dictionaries,
+93headers and80references survive; new groups remain admission-only. Full12
+ten failures/two nulls, logical909to969 with physical growthnull, unrestricted
+TTL deadline/no merge and CPU preflights retain their separate meanings.
+Actual18inference-observed/0expanded-complete unchanged. No engine runs.
+
+Root also reads the new pinned Granite config/template, relevant publisher
+card sections and full existing granite-hybrid.cpp plus converter/recurrent/
+hybrid allocation/hparam excerpts. The public conditional research plan has
+Q4/Q6remote pins, model-specific checks and cache forecasts; no Granite payload,
+native result or count credit. Root reads the independent closing-checklist
+audit:4BQ6is closest, but counted context and actual VS Code source/edit/
+freshness remain mandatory. Current summaries/indexes are reconciled instead
+of rewriting historical evidence. An explicit report disposition never means
+expanded=true. The Ask-versus-later-trusted-automatic edit policy must be
+selected prospectively and reported honestly before any live edit.
+
+Read-only host checks: engines/Ollama loaded list empty, no retained lab
+downloader found; owner apps untouched. Spare commit trends1.51to roughly
+1.35GiB despite no engine; no leak/process attribution or crash cause claimed.
+No gate lowered, resource retry, generated-code execution or UI test in this
+continuation. The same1.875GiB hard384 gate must actually admit before launch.
+
+10:16UTC hard384 source qualification: root reads the full private controller,
+contract, profile and13tests (PASS0.128s), catches a stale final module-proof
+acceptance gap, then reviews immutablev2delta and15testsPASS0.107s. Exact
+reviewf6561fb1... binds private sources, frozen dense graph,17public sources,
+three Job sources, current catalogs/header and all four actual harmless native
+Job validations. Policy remains private because the public launcher does not
+enforce this cap. Fresh admission rejects1.736881GiB commit versus1.875required
+before full weights/native; no new response, OOM, CPU-saving or count credit.
+Separate sealed preflight and model record preserve null results. No engine
+runs, app closed, old gate lowered or runtime stop changed. ec329e9 is pushed;
+827public files/0,1,212filelinks/0 and568staged evidence bytes/0 pass. Continue
+ledger reconciliation and source research while this lane lacks capacity.
+
 10:01UTC new CPU-subset control: actual static25binary/PE/manifest validation
 passes09:56:29UTC; nine root-run focused testsPASS0.123s. New exact profile
 262e9524... and root reviewfd7b1ae4... are adopted;354public testsPASS31.001s.

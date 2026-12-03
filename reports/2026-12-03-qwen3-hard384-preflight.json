@@ -1,0 +1,92 @@
+{
+  "schema": "local-coding-lab-private-hard384-preflight-v1",
+  "reviewed_utc": "2026-12-03T10:16:41.870423+00:00",
+  "status": "resource-rejected-before-native-load",
+  "model_catalog_id": "qwen3-0.6b-q8",
+  "artifact_sha256": "e150ed544dfe6016930c026a93913a5e3184181ebfe6ab2223ae01dd0491784c",
+  "runtime_variant": "b11838-noprefetch-cpu-v1",
+  "private_control": {
+    "name": "private-qwen3-0.6b-q8-cpu-subset2k-hard384-off-v1",
+    "private_profile_sha256": "fd4adc0730f03f578eac12d4d73a8de3186495dd5aef16c81c630bff3c527d92",
+    "public_profile_created": false,
+    "reason_private": "Only the private direct Windows Job controller enforces this cap; the ordinary public launcher must not acquire its lower admission policy.",
+    "required_process_commit_cap_bytes": 402653184,
+    "required_job_commit_cap_bytes": 402653184,
+    "observed_enforced_limits": null,
+    "requested_context_tokens": 2048,
+    "kv_k": "q8_0",
+    "kv_v": "q8_0",
+    "kv_placement": "CPU",
+    "gpu_layers": 0,
+    "reasoning": "off",
+    "greeting_max_tokens": 64,
+    "greeting_deadline_seconds": 120,
+    "native_deadline_seconds": 480,
+    "cohort": "private-hard384-native480s-one-hi120s-max64-not-scored-v1",
+    "resident_working_set_cap_applied": false
+  },
+  "admission": {
+    "phase": "initial-idle-events-admission",
+    "available_ram_gib": 8.851726531982422,
+    "available_commit_gib": 1.7368812561035156,
+    "free_vram_mib": 5476.0,
+    "gpu_temperature_c": 48.41,
+    "required_ram_gib": 4.25,
+    "required_commit_gib": 1.875,
+    "required_vram_mib": 1024,
+    "commit_budget_arithmetic": "0.375GiB native hard ceiling + unchanged1GiB running stop +0.5GiB desktop allowance",
+    "unchanged_running_stops": {
+      "ram_gib": 2.5,
+      "commit_gib": 1,
+      "free_vram_mib": 400,
+      "gpu_temperature_c": 84
+    },
+    "observed_inference_engines": 0,
+    "observed_loaded_ollama_models": 0,
+    "new_monitored_hardware_event": false,
+    "native_invoked": false,
+    "full_model_payload_reverified_this_attempt": false,
+    "automatic_retry": false,
+    "owner_apps_closed": false,
+    "old_public_gates_changed": false
+  },
+  "review": {
+    "contract_sha256": "14a3f270fb4e4958d0ff6b5ff4e1071789dca09b2223181a13d021b16451b2d5",
+    "controller_v2_sha256": "5bda88d290a9e0693c7e31fcc5df7c18ec71cf4e5ed2d5789b0e06630365bd28",
+    "focused_tests_v2_sha256": "21cfa70c1f4dd45675d4e92af1ce840ae8d0279103bebf0e7e193da9056df6ca",
+    "root_source_review_sha256": "f6561fb1efa8b41d4c6f3e0f190987f803b36e3e346a74afa994be4009b53a34",
+    "root_whole_v1_source_and_exact_v2_delta_read": true,
+    "v1_focused_tests_passed": 13,
+    "v1_focused_tests_seconds": 0.128,
+    "v2_focused_tests_passed": 15,
+    "v2_focused_tests_seconds": 0.107,
+    "pre_native_review_finding": "A failed final module read could reuse an older proof; immutable v2 requires a successful current callback proof before accepting HTTP completion. Neither version ran natively.",
+    "job_helper_sha256": "f85a6f10a88b823fc93617149bbf2ce1656bb114bef122ade90eb34e2d04da36",
+    "existing_harmless_native_helper_validation": "reports/2026-12-03-windows-job-validation.json",
+    "helper_validation_scope": "Four fixed harmless native probes; not this model, cap size or runtime qualification."
+  },
+  "results": {
+    "native_status": null,
+    "greeting": null,
+    "load_seconds": null,
+    "tokens_per_second": null,
+    "peak_native_commit_bytes": null,
+    "observed_kv_allocation_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "quality_score": null,
+    "live_vscode_pass": null,
+    "additional_observed_trained_models": 0,
+    "expanded_checklist_complete": false
+  },
+  "private_evidence": {
+    "review": "local-data/2026-12-03-autonomous/qwen3-hard384-review-root-g/reviewed-native-sources.json",
+    "failure_sha256": "7c4cc1fd8e67784fa1c6090a803bf581a367324405aa2f1903c7a77e870d7bf7",
+    "memory_snapshot_sha256": "995ccbe87f63d36643abdc8c7770b5af6ad78979c85d494a48bab9b01b9d0443"
+  },
+  "limitations": [
+    "No model response, native OOM or measured CPU memory saving occurred.",
+    "A private commit cap does not cap mapped/resident pages, kernel/driver allocations, controllers, the network worker or other apps.",
+    "The prepared success path expects intentional owned Job termination and confirmed cleanup, not a normal llama exit0.",
+    "Current two-kil-token qualification cannot establish instruction-heavy editor fit or long-context accuracy."
+  ]
+}

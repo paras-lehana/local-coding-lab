@@ -2,6 +2,30 @@
 
 ## Finite next execution packet
 
+Latest source/reporting continuation: the private384MiB process/job policy's
+v2passes15focused tests after fixing a stale final module-proof gap. Fresh
+initial admission rejects1.736881GiB availablecommit versus1.875required
+before native load. Actual cap enforcement, response and peak remainnull;
+[sealed preflight](../../../reports/2026-12-03-qwen3-hard384-preflight.json).
+No existing gate is reduced or model counted. Engine inventory/Ollama loaded
+inventory are empty; no retained lab downloader was found to clean. Owner apps
+remain open. Later spare commit is approximately1.3–1.6GiB, so no fresh native
+authorization is justified. Continue source/reporting work; retry only on an
+observed resource change satisfying the same reviewed condition.
+
+The root-reviewed table append passes23metadata tests and dry/application
+verification:96groups/329configs/213snapshots/153metrics/227columns, preserving
+all194old seals/309old configuration dictionaries/93headers/80references.
+It covers full12, logical909→969, unrestricted TTL/no merge, three dense
+admissions and the two CPU preflights. No physical KV growth, native/static
+equivalence, new trained identity or checklist completion is inferred.
+
+Next independent architecture research is now [Granite4H-Tiny](granite4-h-tiny-plan.md).
+Its16Kf16 attention+single recurrent row is forecast183.37MiB; no native or IDE
+fit is established. Exact Q4/Q6 pins, NoPE1M-versus128K metadata caveat, template/
+tool contract and ordered tests are recorded. It remains not-tried, with no
+download or inherited Qwen approval. Current18observed/0expanded-complete stays.
+
 10:01UTC CPU-only control: the same-commit installed subset passes root's
 actual25binary/PE/manifest check;9focused tests pass0.123s and354public tests
 pass31.001s. Its separately adopted2K/q8CPU profile still rejects before model
@@ -138,7 +162,7 @@ hosted evaluation as local response evidence.
 |---|---|---|---|
 | Q01 | Finish current Qwen3.5-9B useful controls and live VS Code | Already verified; actual-file task reads6/6sources and returns9/9facts, with a citation defect | Complete/report the baseline, context, thinking and useful precision/GPU arms; preserve every rejected or unrun cell |
 | Q02 | Flint1.1 Q4_K_M | New tool/instruction post-training targets original Flint's weaknesses | Use reviewed `a7ce8c4` artifact pin and fresh allocation gates; if not admitted, record rejection and progress Q03 |
-| Q03 | Qwen3.5-4B Q6_K |3.526GB weights and hybrid attention make a relevant compact precision/reasoning hypothesis | Verify full bytes, header, tied embeddings, exported template and graph before short CPU qualification |
+| Q03 | Qwen3.5-4B Q6_K |Measured compact high-precision control: full12 ten completed whole-task failures/two nulls | Finish16K context, useful supported tuning/capabilities and real VS Code source/edit/freshness; identity/header and initial qualification already done |
 | Q04 | Qwen3-4B Thinking2507 Q6_K |3.306GB, separately trained thinking checkpoint | Start small context; substantially larger full-attention KV than Qwen3.5-4B |
 | Q05 | Qwen3-4B Instruct2507 Q6_K | Same-size nonthinking trained control | Match tasks/precision; this is not a bool-toggle arm of the thinking checkpoint |
 | Q06 | Phi4-mini Q6; Granite4H-Tiny Q4; Coder2.5-7B Q4; Gemma3-4B QAT | Compact architecture, code-specialist and multilingual diversity | Qualify native tool parsers and memory independently; no transferred scores |

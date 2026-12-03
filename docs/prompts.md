@@ -2,6 +2,35 @@
 
 > Last updated: 2026-12-03. See the expanded campaign and dated continuations.
 
+Ongoing28 publication checks:354public testsPASS30.957s,853publicfiles/0,
+1,236inline filelinks/0, fivePowerShell parser checks/0,593staged evidence-byte
+matches/0 and staged CR-aware whitespace/0. This is an intermediate continuous
+campaign checkpoint, not a completion claim or request for owner input.
+
+Ongoing28 continuation,3December10:37UTC: normal live VS Code remains in the
+mandatory checklist, with owner drafts/apps preserved. Root reads/reviews the
+sealed coverage importer/adopter/tests;23focused testsPASS26.398s, independent
+preview checks, dry and apply succeed. Canonical96groups/329configs/213snapshots/
+153metrics/227columns preserve all194prior seals/309configuration dictionaries/
+93headers/80references. No downloaded/admission-only artifact is counted as a
+response. Actual18models/0expanded-complete unchanged. CPU hard384 preflight
+remains rejected before native; later spare commit approximately1.35GiB.
+Primary Granite research and independent closure audit are read; current
+models/comparison/plan/articles/indexes now reflect the latest scoped evidence.
+No Granite download, live editor, new native inference, app closure, gate
+reduction, paid API or retirement is claimed. Root continues autonomously;
+publication checkpoints do not ask the owner to continue.
+
+Ongoing28 continuation,3December10:16UTC: immutable hard384v2 private control
+passes15focused root tests0.107s after whole source review and a caught/fixed
+stale final-module proof gap. Its separate1.875GiB admission rejects at
+1.736881GiB availablecommit before native/full weights. Public model/initial
+preflight reports keep all results null; actual trained count18/complete0.
+The normal live VS Code lane is still unqualified; its source feasibility note
+shows2K cannot inherit the old12288/2048 client envelope or full file workflow.
+Root continues table reconciliation and primary Granite hybrid research.
+Checkpointec329e9 is pushed; no question/approval requested and no phase closeout.
+
 Ongoing28 continuation,3December10:01UTC: checkpoint5e4105d is pushed after
 825-file public audit/0,1,207file links/0,566staged evidence-byte matches/0 and
 fivePowerShell parsers/0. The separate CPU-only subset passes fresh static

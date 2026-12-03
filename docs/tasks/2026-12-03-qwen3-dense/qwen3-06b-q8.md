@@ -28,7 +28,7 @@ engine is observed at the check. Memory forecasts remain unqualified. The earlie
 reserve2.25GiB proposal is corrected before adoption because it violated the
 existing RAM-stop invariant; neither known gates nor live stops are lowered.
 
-Source-supported advantages are small weights, native tools/think switch and a
+Template/publisher-supported advantages are small weights, tools/think switch and a
 same-family comparison with1.7B. Limitations are unmeasured coding/file accuracy,
 unqualified cache/kernel behavior, and the same KV geometry as1.7B despite much
 smaller weights.2Kq8 KV is estimated119MiB, not an observed allocation. The exact
@@ -54,7 +54,7 @@ coding or long-context work; those need later separately admitted profiles.
 ## Separate same-source CPU-only runtime control
 
 The installed CPU-only subset retains the exact4231b23 source and10331e86
-llama.dll but excludes CUDA/backend libraries and uses a minimal native child
+llama.dll but excludes CUDA and other accelerator backend libraries and uses a minimal native child
 environment. Root's actual static check09:56:29UTC passes all25binary hashes,
 normal/delay PE closure and the exactc8287c5a... manifest. This does not qualify
 native execution. The private parent requires actual owned PID/parent/FILETIME,
@@ -71,5 +71,29 @@ Actual admission10:01:17UTC rejects before weights/native at9.265903GiB RAM,
 model is observed. See the [sealed preflight report](../../../reports/2026-12-03-qwen3-cpu-subset-preflight.json).
 All native timings, model scores and added tested identities remain null/zero;
 this is a separately recorded resource rejection, not an OOM or a memory-saving
-measurement. A hard-commit-bounded diagnostic is being prepared separately;
-its outcome and the live VS Code checklist remain pending.
+measurement. The separate hard-commit-bounded diagnostic's admission is also
+rejected as recorded below; native execution and live VS Code remain pending.
+
+## Hard384 diagnostic: source reviewed, admission rejected
+
+A separate private-only Windows Job controller requires384MiB process and
+whole-job commit ceilings before resuming its owned native child. Its proposed
+1.875GiB load gate is0.375GiB cap plus the unchanged1GiB running stop and0.5GiB
+desktop allowance. This policy is deliberately absent from public profiles:
+the ordinary launcher does not enforce that Job cap. Earlier2.25/2.875GiB
+conditions remain unchanged. Resident/mapped pages and the frontend are not
+bounded by this private-commit ceiling.
+
+Root's13tests pass0.128s, then source review finds stale final module proof
+could be accepted after a transient read failure. Immutable v2 fixes that before
+execution;15tests pass0.107s. Original-handle identity, current CPU module proof,
+token calibration, exact limits/peaks and owned cleanup are required. The finite
+cohort is one64-token hi,120s request inside480s native allowance; successful
+cleanup would use an intentional owned Job stop, not normal llama exit0.
+
+Actual admission10:16:41UTC rejects at8.851727GiB availableRAM,
+**1.736881GiB availablecommit**,5476MiB freeVRAM and48.41C. Neither version starts
+a native child or re-verifies the full weights in this failed admission.
+The [sealed hard384 preflight](../../../reports/2026-12-03-qwen3-hard384-preflight.json)
+retains all native timings, allocation, quality and editor results as null.
+Only a fresh changed-capacity admission can execute this prepared condition.

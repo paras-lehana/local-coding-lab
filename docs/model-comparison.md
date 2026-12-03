@@ -27,22 +27,25 @@ codefix7/9. Common coding: intervals72/105, TTL5/34 and merge4/8; pool is
 output-limited/unscored. Full12/editor coverage remains open. This adds one observed trained
 identity (18total), with0expanded checklists complete. The canonical ledger
 totals now include its greeting/file/Indic and common-four rows. The later
-original-order full12 attempt remains separate standalone evidence.
+original-order full12 attempt retains its distinct cohort within the ledger.
 
 **3 December2026:** see the [evolving configuration matrix](experiment-matrix.md)
 for actual settings, evidence and explicit missing coverage. No new production
 winner is selected. Larger parameter count, higher precision and more allocated
 KV are hypotheses to test, not guarantees of better file-grounded code.
-The published ledger currently has93candidate groups,309configurations,
-194sealed attempts,148metrics and32dimensions across222table columns. Its
-latest increment preserves186prior seals,301prior configuration/cell records,
-80historical references and the frozen CSV. Earlier seal counts remain historical.
+The published ledger currently has96candidate groups,329configurations,
+213sealed snapshots,153metrics and32dimensions across227table columns. Its
+latest increment preserves194prior seals,309prior configuration/cell records,
+93prior candidate headers,80historical references and the frozen CSV. Snapshots
+include read-only observations and rejected admissions, not just native runs.
+The three added groups have no local response and add no tested identities.
+Earlier counts remain historical.
 The separate Qwen9 reasoning-cap reports show512:TTL34/34,merge4/8 and
 1024:TTL34/34,merge5/8. Both selected-two whole-task subtotals are1/2;
 the1024 arm takes longer, with a documented incidental desktop CPU confound.
 These cap reports and the earlier4B common-four tasks are now included in the
-194-seal ledger. The later9B unrestricted report,4B full12 attempt and separate
-logical-sequence sidecar remain standalone evidence pending another increment.
+ledger. The later9B unrestricted report,4B full12 attempt and separate
+logical-sequence sidecar are now included, preserving their separate scope/nulls.
 The matched unrestricted4096 arm now reaches the TTL1200.031s deadline with no
 delivered implementation; merge remains unrun and all behavior totals null.
 Its [reviewed receipt](../reports/2026-12-03-qwen35-9b-q4-cpu16-unrestricted4096-ttlmerge.json)
@@ -54,6 +57,13 @@ now stopped and isolated-graded as described above; no live-editor success or
 completed expanded checklist is claimed.
 The campaign now has18distinct
 inference-observed trained identities and0completed expanded checklists.
+
+**Further CPU admission and next research:** the private384MiB process/job
+control rejects before load at1.736881GiB commit versus1.875required;
+[report](../reports/2026-12-03-qwen3-hard384-preflight.json). Neither enforcement
+nor an OOM/model answer is observed. [Granite4H-Tiny](model-research/2026-12-03/granite4-h-tiny-plan.md)
+is source-researched for its smaller hybrid attention cache and instruction/tool
+focus; local fit, coding quality and actual VS Code workflow remain untried.
 
 | Model / latest measured configuration | Useful evidence | Defects / limits / decision |
 |---|---|---|
