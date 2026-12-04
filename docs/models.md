@@ -1,12 +1,56 @@
 # Models: results, configurations and individual records
 
-Latest [Coder7 Q4 record](tasks/2026-12-04-qwen25-coder7/2026-12-04-qwen25-coder7-v0.13.7.md)
+Previous [Coder7 Q4 record](tasks/2026-12-04-qwen25-coder7/2026-12-04-qwen25-coder7-v0.13.7.md)
 establishes identity22. Own16KCPUq8KV476MiB/GPU5: hi2.781s, inline1K facts
-correct inside unwanted fences, actual-file0reads/fabricatedinventory, Indic0/6
-strict. Code/FIM/larger-context/editor/tuning remain incomplete; no promotion.
-Current463configs/334seals/51targets/0expanded-complete are separate counters.
+correct inside unwanted fences;
+[actual-file0reads/fabricatedinventory](../reports/2026-12-04-qwen25-coder7-q4-gpu5-cpukv16k-file.json).
+[Full12coding](../reports/2026-12-04-qwen25-coder7-q4-gpu5-cpukv16k-full12.json)
+has12/12complete and graded,0/12whole-task passes; bothSQL0/20 andTS0/26 with
+successful isolation/compiler preflights. [Indic](../reports/2026-12-04-qwen25-coder7-q4-gpu5-cpukv16k-indic.json)
+is0/6strict,JSON1/8; codefix/translation scores remain null. Normal frontend
+configuration is verified, but native paired start rejects RAM8.490509<8.5GiB;
+the initial FIM-a rejects8.06744<8.5, both before launcher/no prompts
+([disposition](../reports/2026-12-04-qwen25-coder7-ui-fim-capacity.json)).
+Later4December [FIM-b](../reports/2026-12-04-qwen25-coder7-fim.json) proves native
+raw PSM under31source pins:83in/36out,12.516s controller, valid syntax/import,
+6/11isolated behavior groups, whole task failed because set membership rejects
+required lists/dictionaries. No actual editor completion is demonstrated.
+The [later02:51UTC required-tool diagnostic](../reports/2026-12-04-qwen25-coder7-required-tool-capacity.json)
+refuses RAM7.938961<8.5 before load,
+with routing/quality null. Larger-context/GPU16/Q6 remain unrun; checklist remains
+incomplete, no promotion or retirement. Rejections are not quality zeros; the
+separate FIM behavior result does not change full12coding0/12 or identity22.
+Current98groups/503configs/370seals/51targets/0expanded-complete are separate counters.
 
-**Current editor follow-up:** [Instruct2507 Q6](tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
+**M28sealed API evidence, partial editor result:** the [Qwen3.5-2B Q6 record](tasks/2026-12-04-qwen35-2b/2026-12-04-qwen35-2b-v0.13.8.md)
+is response-observed identity23;0expanded checklists complete. Its
+[own16K/OFF qualifier](../reports/2026-12-04-qwen35-2b-q6-gpu25-cpukv16k-qualification.json)
+returns barehi0.266s stream/1.047s controller; three1Kvariants retain7/7typedfacts
+but0/6exact citations each. Changed-middle/UNKNOWN pass; allcache0. Native
+CPUKV102MiB/RS19.27MiB are capacities, not physical growth. The
+[API file workflow](../reports/2026-12-04-qwen35-2b-q6-file.json)
+reads6/6sources in10.953s but returns fences,7/9inner facts and0/8per-field
+citations; inventory is honest but unsorted. The
+[sealed normal GUI](../reports/2026-12-04-qwen35-2b-q6-gpu25-normal-live-ide.json)
+returns READY(wire1.5s,not exact UIrender latency), then48toolcalls/41host repeats
+deliver only4/6required source bodies and native500/no final. Outgoing user
+counts2,1,0,0,0 near the error are observed, cause unknown; no physicalKVforgetting
+proof. FreshI03Poutside-workspace permission is not granted/no returned source
+(no Reject click); no edit/freshness result. Native stops03:39:46.305454UTC,
+frontend03:40:28.256438UTC separately.
+[Full12](../reports/2026-12-04-qwen35-2b-q6-full12.json) has12attempted/11complete,
+ten numeric task failures/zero whole passes, TTLdisallowed-import screening null
+and moneylength null; no full12 total. [Indic evidence](../reports/2026-12-04-qwen35-2b-q6-indic-evidence.json)
+and [strict rubric](../reports/2026-12-04-qwen35-2b-q6-indic-strict.json)
+record8complete,1/6deterministic contracts and3/8literal JSON objects; code
+behavior/human translation remain pending, no all8score. The
+[12Kcontrol](../reports/2026-12-04-qwen35-2b-q6-gpu25-cpukv16k-context12.json)
+measures12256input: three7/7fact/0of6citation JSONs, correct edit/UNKNOWN,
+25.078/23.578/23.063s controller, allcache0. Append-only file turns separately
+cache658/927/1301tokens. ON/Q8/vision/conditionalcache arms remain pending.
+Gates remain RAM7.5/commit6/freeGPU4096; no promotion or retirement.
+
+**Previous editor follow-up:** [Instruct2507 Q6](tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
 GPU10/CPU q8KV 16K now reaches actual Continue. Greeting READY 19.657s;
 six successful file reads/final 229.628s, nine reviewed facts correct but
 inventory ordering fails. The coding plan finishes 202.823s with only two of

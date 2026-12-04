@@ -2,6 +2,106 @@
 
 > Last updated:2026-12-04IST. Times below are explicitly UTC. Latest receipts supersede older active queues.
 
+v0.13.8 checkpoint: seven M28reports now public, including normal GUIb00a94a0
+and12Kceacb5da.12Kactual12256input/facts7of7/literalpaths0of6/cache0, normal
+stop03:50:18.809615;74samples/no new event. UI54wires/251evidencefiles preserve
+I01READY,48I02calls/41hostrepeats/four returned sources, outgoing user counts
+2,1,0,0,0 before identical500retries. I03Pread neither accepted nor rejected;
+no returned source, edits/freshness unrun. GUI close03:40:28.256438 follows native
+stop03:39:46.305454. Private exporter metadata-pointer failure was corrected
+before publication; raw runs unchanged. Current422publictests PASS32.575s,
+PS5parsePASS, audit1158files/0findings, inline1514links/0failures. Coder7baseline
+publication receipt retains its historical22identity count; current registry23.
+Full expanded coverage remains0, finiteON/Q8/vision/cache arms still pending.
+Publish a recoverable checkpoint and continue the existing goal immediately.
+
+03:52UTC M28Qwen3.5-2BQ6 now has five sealed reports and is registered as
+observed identity23; all22prior identity objects/50other roster rows preserved.
+Qualifier1K7/7facts but0/6literal paths in each of3variants; file6actual reads,
+7/9inner facts/0/8citations with fenced JSON/honest-unsorted inventory. Full12
+isolated grading finishes: ten numeric whole-task failures, TTL disallowed-import
+screen/null and money length2048/null; no full12/composite. Indic strict1/6,
+JSONobjects3/8, code behavior/translation review pending. Root whole-read original
+completed sources; no generated code executed on Windows. File8controls PASS;
+full12wrapper4PASS; Indic initial1metadata error corrected without changing raw
+evidence, then8PASS. Actual normal Continue I01READY/wire1.5s, I02repeated reads
+then native500/no user query, I03Poutside-workspace read not accepted. Edits and
+freshness unrun after failed source prerequisite; no cancellation credited.
+Native normalstop03:39:46, dedicated GUI later closes normally.12K/OFF run
+normalstop03:50:18/all4complete/no new event; finals reviewed, seal pending.
+ON/Q8/vision/optional contrasts remain pending;0expanded-complete. Keep apps
+open, unchanged event ranges/floors, one engine and no tests beside inference.
+Continue sealing/finite controls and nextM27; no checkpoint-only final.
+
+03:09UTC root reports M28own21-source qualification started under fresh
+root-x-a authority. Initial1Kcollection is active/unsealed; publish no interim
+metrics or observed-count increment before stopped whole-source review/export.
+Engine/catalog/profile bytes stay frozen. Coder7six-source baseline ledger is
+now98groups/503configs/370seals, preserving97whole prior candidate objects,
+463rows/334seals/80refs; later FIM/tool append remains pending. Sanitized
+required-tool refusal83624587 now public after7controls PASS0.009s: no native
+launch/request/read/routing score. Current reports/indexes link it and preserve
+M35full12at0/12/FIM6of11; published22identities/0expanded-complete/51targets.
+Documentation/source-only work continues; no child tests/hash/native/output reads.
+
+03:04UTC M28preparation checkpoint: Qwen3.5-2BQ6 download/full hash verified
+02:45:12; own320tensors/73ee8355header, tied embeddings/noMTP. Independent
+public graph/catalog/profile and three collector-dispatch changes adopted;
+root reports14private controls0.105s,14portable0.143s,4actualdispatch0.267s and
+public422tests33.375s PASS. These validate source/guards, not native fit/quality.
+Initial16K/OFF/GPU25/CPUq8KV gatesRAM7.5/commit6/freeGPU4096,WS4/reserve3.5;
+stops unchanged. Sourceattention102MiB andoneRSrow19.265625MiB are capacities,
+not measured physical growth. Own publisher/GGUFtemplate/EOS/MTP differences
+retained; native calibration/authority still pending. Separate visionprojector
+668227264B pinned, notdownloaded/headerqualified; textubatch16notblindlyreused.
+New v0.13.8model skeleton/index/campaign logs keep all9checklist items open:
+hi/files/full12/Indic/context/normalVSCode/finiteON/Q8/vision pending. No native
+response, score or identity23;22observed/0complete/51targets. M35 remains latest
+measured; no VERSION/code/catalog/profile/ledger changes in this doc step.
+
+02:51UTC later M35 continuation: separately admitted FIM-b now sealed in
+reports/2026-12-04-qwen25-coder7-fim.json. Exact31source closure/nativePSMroles,
+83input/36output,11.875s worker/12.516s controller; syntax/import and namespace
+proof pass, unchanged insertion6/11behavior groups/whole task fails. A set
+rejects required unhashable lists/dictionaries; no syntax-causality claim.
+Own18memory samples/normal stop/no new monitored event; no UI completion proof.
+Later forced-single-tool owner stops02:51:34 before load: RAM7.938961<8.5,
+commit7.036320/freeGPU6753 do not waive the floor; no request/dispatch/quality.
+Historical UI/FIM-a refusals and full12coding0/12 remain unchanged. Seven report/
+index/log docs updated from actual public FIM and stopped private tool receipt;
+no tests/imports/inference/public code or catalog edits in this documentation
+step.22observed/0expanded-complete; M28ownQ6source review continues, weights
+retained and required unrun editor/tuning/context areas stay incomplete.
+
+02:43UTC Coder7 checklist disposition reviewed before the next download.
+Full12 normal-stop02:19:20, all12 unchanged-source isolated grades observed,
+0/12whole passes; all namespace probes and TS5.9.3 preflight pass. Separate
+file/Indic/full12 reports sealed40c20019/3c6d4323/df5e6f90. File-export v1
+incorrectly omitted the collector's available-path suffix; rejection retained,
+separate v2 verifies exact original1459-character wire,10controls PASS0.006s.
+Indic8controls PASS0.168s; strict0/6/JSON1/8, code/translation semanticsnull.
+Normal Continue/197sources/15tool registry verified, then RAM8.490509<8.5
+refuses before native launch. Seven settled samples remain8.154–8.384;
+owned GUI closes02:36:48, no owner apps closed. FIM8protocol controls pass,
+reference11/11 and negatives discriminate; actual FIM launch independently
+refusesRAM8.06744<8.5. Capacity reportde920e04 retains both null quality lanes.
+12K/tool/GPU16/Q6 remain explicitly unrun; no gate lowering or repeat load.
+M35 report remains partial, weights retained,22observed/0expanded-complete.
+Proceed with M28Qwen3.5-2B Q6 own immutable download/header/budget; then default
+OFF/finiteON, actual files/full12/Indic/context/normal VSCode and matched Q8
+as admitted. Source plan precedes download; no fit or new identity inferred.
+
+02:05UTC checkpoint7088103pushed (60files):408tests30.734s, five PowerShell
+parsers0, audit1101/0, links1444/0, staged832evidence/table files and5changed
+Python files byte-equal/whitespaceclean. Own Coder7 full12native collector now
+runs original order under unchangedGPU5/CPUq8KV16K,2048output/1200s percase,
+T0/p0.95/k20/minp0/seed73,64output greeting, fresh `qwen25-coder7-q4-gpu5-
+cpukv16k-full12-root-v-a`. Delivery is not grading; no full12score until normal
+stop, whole source review and existing isolated checks. No tests/graders/builds/
+downloads/source mutation beside inference. New FIM/native-tool-route/normal
+Continue/GPU16 packets are source-only; do not launch them concurrently or
+adopt a new graph before the old197-source GUI closure is disposed/refreshed.
+
 02:03UTC stopped checkpoint: Coder7 qualifier exporter8controls PASS0.003s,
 root whole-final/source and complete-byte metadata review produces public
 009dfef320...report/125samples. WSmax4.961GiB/private2.207/minRAM4.413/

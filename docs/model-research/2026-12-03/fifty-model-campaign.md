@@ -1,5 +1,41 @@
 # Fifty-model autonomous campaign
 
+4December03:52UTC: M28Qwen3.5-2BQ6 is actual response-observed identity23,
+with all51targets retained and28still unobserved. Five public reports bind
+qualifier/file/full12/Indic evidence;0expanded checklists complete. Small supplied
+facts are good, exact citations fail; six actual file reads do not establish a
+correct answer. Ten graded coding tasks fail whole contracts; screened TTL and
+truncated money remain null. Indic strict1/6. Normal Continue greeting succeeds,
+file repetition ends native500 after outgoing history loses every user role;
+fresh coding prelude requests an unaccepted home-relative source. I03/I04unrun
+after failed prerequisite. Dedicated native/UI close normally. Same-profile12K
+now stops normally with all4complete/no event, awaiting separate seal. Finish
+finite nativeON/Q8/USP dispositions, per-model checklist/report and ledger, then
+nextM27; no pause/approval prompt.503configs/370seals/98groups is still the
+Coder7baseline matrix; newer M28 and later M35FIM/tool appends remain pending.
+
+4December03:09UTC: M28initial1Kqualification now collects under fresh own21-
+source authority. No stopped sealed model result/metric or published identity
+increment yet; current registry22/0complete. Source/catalog/profile remain
+frozen during native. Actual Coder7baseline append now98groups503configs370seals
+preserves prior97whole candidate objects/463rows/334seals/80refs; FIM/tool follow-
+up append pending. Its new public required-tool capacity report records no
+native launch/request or routing score. Finish stopped M28review before scores;
+the v0.13.8report keeps all required untried/active conditions explicit.
+
+4December03:04UTC: [M28Qwen3.5-2BQ6](../../tasks/2026-12-04-qwen35-2b/2026-12-04-qwen35-2b-v0.13.8.md)
+is prepared, not response-observed: full hash/own320-tensor header and independent
+16K/OFF/GPU25/CPUq8KV graph/profile/dispatch adopted. Root source checks422PASS;
+fresh authority/native hi still pending. New gatesRAM7.5/commit6/freeGPU4096
+retain unchanged stop floors;102MiBattentionKV/19.265625MiBsingleRSrow are source
+capacities, not physical growth. Actual files/full12/Indic/context/normalVSCode,
+finiteON/Q8 and separate vision accessory remain not-tried/dependency-pending.
+All9checklist items stay open; no new count:22observed/0expanded-complete and
+all51targets retained. M35remains latest measured: full12coding0/12 and later
+rawFIM-b6/11behavior groups, independent of earlierUI/FIM-a and later tool RAM
+refusals. Report disposition is not completed coverage or exact retirement.
+M27follows its own header/budget; no approval pause or old gate reduction.
+
 4December02:03UTC: own Coder7 Q4 first qualifier is sealed and registered as
 response-observed identity22, leaving29of51targets unobserved.125samples/hi2.781s/
 four complete1Kcontrols retained: three fenced JSON finals fail strictformat

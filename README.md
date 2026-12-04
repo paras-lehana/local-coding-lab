@@ -1,27 +1,44 @@
 # Local Coding Lab
 
-**Current candidate:** [Qwen2.5-Coder-7B Q4](docs/tasks/2026-12-04-qwen25-coder7/2026-12-04-qwen25-coder7-v0.13.7.md)
-is response-observed identity22. Bare hi takes2.781s; small supplied-context facts
-are correct inside forbidden JSON fences. The actual-file probe makes zero reads
-and claims unread files. All8Indic questions complete, but strict deterministic
-score is0/6. Full coding, FIM, longer-context, real editor and useful tuning checks
-continue; no promotion. These failures do not establish a Q4-specific cause.
+**Current candidate:** [Qwen3.5-2B Q6](docs/tasks/2026-12-04-qwen35-2b/2026-12-04-qwen35-2b-v0.13.8.md)
+is response-observed identity23. Bare hi takes0.266s; supplied1K facts pass,
+but literal citations fail. The actual-file run reads6/6sources, with7/9facts
+and0/8per-field citations. Coding delivers11of12answers: ten scored tasks fail
+their whole contracts, one import-screened source and one truncated answer stay
+null. There is no full12score. Indic strict contracts pass1/6. This compact
+apps-open configuration is not an intelligence upgrade or production selection.
 
-**Latest live editor check (4 December):** [Qwen3-4B-Instruct-2507 Q6](docs/tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
+Actual normal Continue displays READY. Its file turn repeatedly reads one host
+file, then outgoing requests lose every user message and native Jinja returns500.
+A fresh coding prelude asks for a home-relative path outside the synthetic
+workspace; that read is not accepted, so edits/freshness remain unrun. Dedicated
+native/frontend stop normally. The separate12K supplied-context report is sealed:
+all7facts survive, exact citations fail and repeated prompts reprocess the input.
+NativeON, Q8 and vision remain pending. CPUq8KV102MiB
+and one recurrent row19.265625MiB are capacities, not measured physical growth.
+
+The preceding [Coder7 record](docs/tasks/2026-12-04-qwen25-coder7/2026-12-04-qwen25-coder7-v0.13.7.md)
+retains0/12whole coding passes, separate FIM6/11behavior groups and its genuine
+RAM admission refusals. Its failed/unrun configurations remain visible.
+
+**Earlier live editor check (4 December):** [Qwen3-4B-Instruct-2507 Q6](docs/tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
 now runs in normal Continue using a separately admitted partial-GPU/CPU-KV
 profile. It answers the six-file question correctly in 229.628s but misses the
 required list order. Its coding plan skips the linked instruction sources,
 so actual editing and changed-file recovery remain untried after the failed
 prerequisite. The native server and dedicated editor stop normally; no new
 monitored event. This is evidence of integration and specific limitations,
-not a production recommendation. Next: coding-trained Qwen2.5-Coder-7B.
+not a production recommendation. That check preceded Coder7 and Qwen3.5-2B.
 
-The [configuration matrix](docs/experiment-matrix.md) now records 463
-configurations and 334 sealed attempts across 97 artifact/configuration groups;
-22 distinct trained identities have published response evidence, and zero expanded
+The [configuration matrix](docs/experiment-matrix.md) now records 503
+configurations and 370 sealed attempts across 98 artifact/configuration groups;
+23 distinct trained identities have published response evidence, and zero expanded
 model checklists are complete. Older dated counts below are historical. The
-[newest append](reports/2026-12-04-qwen3-gpu10-ui-ledger.json) includes the partial-GPU
-Instruct qualifier and actual editor rows; two untried editor checks have no seals.
+[newest baseline append](reports/2026-12-04-experiment-tables-coder7-baseline-v1/index.md)
+adds Coder7's six-source report bundle while preserving prior candidate objects,
+rows,seals and80references. Its later FIM/tool rows are pending a separate append;
+untried checks have no measured seals. M28's newer reports still need their own
+finite ledger append; registry counts and configuration coverage are separate.
 
 **Current checkpoint (4December IST):** [Thinking2507 Q6](docs/tasks/2026-12-04-qwen3-thinking2507/2026-12-04-qwen3-thinking2507-v0.13.6.md)
 is observed identity21. Hi completes2.375s, but uncapped2048/8192 coding has no

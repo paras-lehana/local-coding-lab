@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.13.8 - 2026-12-04 (campaign in progress)
+
+- Register distinct Qwen3.5-2B Q6 as observed identity23 with its own320-tensor
+  contract/GPU25/CPUq8KV16K/OFF profile. Seal1K/12K supplied-context, actual-file,
+  full12coding, Indic and real normalContinue records. Supplied7/7facts coexist
+  with0/6literal citation paths. Actualfile6reads/7of9facts/0of8citations.
+- Preserve ten whole coding failures, import-screened TTL/null and truncated
+  money/null; no full12total. Indic1/6strict. GUI greeting works, but repeated
+  file reads and outgoing user-role removal end native500; fresh coding plan's
+  home-relative read is not accepted, leaving edits/freshness unrun. No causal
+  KV-forgetting, precision-specific defect or production recommendation claimed.
+- Complete Coder7's twelve coding grades0/12 and separate FIM6/11behavior
+  groups; retain genuine UI/FIM/tool RAM refusals. Append its six-source baseline
+  ledger without changing prior97candidate objects/463rows/334seals/80references:
+  current503configs/370seals/98groups. Newer follow-up/M28 rows remain pending.
+- Public422tests pass32.575s. Separate stopped-source controls and exact native/
+  frontend closures remain recorded; no new monitored event is not stability
+  proof. NativeON/Q8/vision/conditional tuning and later models continue, with
+  zero expanded-complete checklists and no retirement in this checkpoint.
+
 ## 0.13.7 - 2026-12-04 (campaign in progress)
 
 - Qualify distinct Qwen2.5-Coder7B Q4 with its own339-tensor Qwen2 contract,

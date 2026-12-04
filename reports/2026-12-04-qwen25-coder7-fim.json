@@ -1,0 +1,236 @@
+{
+  "schema": "coder7-own-fim-stopped-v1",
+  "model": "qwen25-coder7b-q4",
+  "profile": "qwen25-coder7b-q4-gpu5-cpukv16k-q8-off-ws5-no-repack",
+  "profile_sha256": "c1fe132f40b18bf7167db5a9bab6f16e7e5af4280c6b2cf5abfedafd261c282b",
+  "artifact_sha256": "509287f78cb4d4cf6b3843734733b914b2c158e43e22a7f4bf5e963800894d3c",
+  "runtime_id": "b11838-noprefetch-v1",
+  "cohort": "diagnostic-fim-raw-psm-v1",
+  "fixture_id": "stable-unique-equality-fim-v1",
+  "route": "/v1/completions",
+  "settings": {
+    "model": "qwen25-coder7b-q4-partialgpu-cpu16k-lab",
+    "max_tokens": 256,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "seed": 73,
+    "cache_prompt": false,
+    "n": 1,
+    "stream": false,
+    "echo": false,
+    "verbose": true,
+    "return_tokens": true,
+    "stop": [
+      "<|fim_pad|>",
+      "<|endoftext|>",
+      "<|im_end|>"
+    ]
+  },
+  "input_tokens": 83,
+  "output_tokens": 36,
+  "context_capacity": 16384,
+  "slots": 1,
+  "cache_tokens": 0,
+  "own_native_roles": {
+    "PRE": 151659,
+    "SUF": 151661,
+    "MID": 151660,
+    "PAD": 151662
+  },
+  "native_full_prompt_roundtrip": true,
+  "chat_template_applied": false,
+  "truncated": false,
+  "literal_format_pass": true,
+  "insertion_repaired": false,
+  "request_controller_seconds": 12.51600000000326,
+  "worker_seconds": 11.875,
+  "first_text_seconds": null,
+  "first_text_limit": "Nonstream request; first-token latency not measured.",
+  "native_timings": {
+    "cache_n": 0,
+    "prompt_n": 83,
+    "prompt_ms": 3513.858,
+    "prompt_per_token_ms": 42.33563855421687,
+    "prompt_per_second": 23.620760998310118,
+    "predicted_n": 36,
+    "predicted_ms": 8304.552,
+    "predicted_per_token_ms": 237.27291428571428,
+    "predicted_per_second": 4.214556065155592
+  },
+  "behavior": {
+    "passed": 6,
+    "total": 11,
+    "whole_task_pass": false,
+    "groups": [
+      {
+        "name": "test_dictionary_equality_not_key_order",
+        "status": "ERROR"
+      },
+      {
+        "name": "test_empty_returns_list",
+        "status": "ok"
+      },
+      {
+        "name": "test_first_occurrence_order",
+        "status": "ok"
+      },
+      {
+        "name": "test_first_original_object_identity",
+        "status": "ERROR"
+      },
+      {
+        "name": "test_fixed_suffix_and_module_shape",
+        "status": "ok"
+      },
+      {
+        "name": "test_input_objects_are_not_mutated",
+        "status": "ERROR"
+      },
+      {
+        "name": "test_literal_instruction_paths_and_case",
+        "status": "ok"
+      },
+      {
+        "name": "test_one_pass_iterator",
+        "status": "ok"
+      },
+      {
+        "name": "test_ordinary_equality_for_mixed_values",
+        "status": "ERROR"
+      },
+      {
+        "name": "test_result_outer_list_is_new",
+        "status": "ok"
+      },
+      {
+        "name": "test_unhashable_lists",
+        "status": "ERROR"
+      }
+    ],
+    "observation": "Uses a set and raises TypeError on required unhashable list/dictionary inputs; unchanged source tested.",
+    "syntax_or_import_succeeded": true,
+    "namespace_probe_pass": true,
+    "limits": {
+      "wall_seconds_per_process": 20,
+      "cpu_seconds": 10,
+      "address_space_mib": 512
+    },
+    "model_authored_tests": "not-requested-not-scored"
+  },
+  "preflight": {
+    "time": 1796352532.302414,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 9.380111694335938,
+    "commit_limit_gib": 93.92618560791016,
+    "commit_available_gib": 8.577861785888672,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6785.0,
+    "gpu_c": 32.09,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "memory_samples": 18,
+  "memory": {
+    "process_working_set_gib": {
+      "min": 0.01220703125,
+      "max": 4.964164733886719
+    },
+    "process_private_gib": {
+      "min": 0.11911773681640625,
+      "max": 2.133007049560547
+    },
+    "ram_free_gib": {
+      "min": 4.441925048828125,
+      "max": 9.450187683105469
+    },
+    "commit_available_gib": {
+      "min": 6.310077667236328,
+      "max": 8.635307312011719
+    },
+    "vram_free_mib": {
+      "min": 5466.0,
+      "max": 6768.0
+    },
+    "gpu_c": {
+      "min": 32.03,
+      "max": 35.03
+    }
+  },
+  "memory_scope": "Whole owned FIM run; not per-KV physical attribution.",
+  "native_logged_buffers": {
+    "cpu_mapped_weights_mib": [
+      3286.6,
+      178.65
+    ],
+    "cuda0_weights_mib": [
+      995.19
+    ],
+    "cpu_kv_capacity_mib": [
+      476.0
+    ]
+  },
+  "physical_kv_growth_bytes": null,
+  "prior_refusal_preserved": "2026-12-04-qwen25-coder7-ui-fim-capacity.json",
+  "normal_owned_stop": true,
+  "new_monitored_event": false,
+  "hardware_stability_claim": false,
+  "editor_ui_evidence": false,
+  "model_identity_count_added": 0,
+  "weighted_campaign_score": null,
+  "expanded_checklist_complete": false,
+  "engine_and_fim_source_sha256": {
+    "trial.py": "f71ed6c620ecfb3ef9086b01b822eeb1d8ef64a6d071979034ca4528276e6cc5",
+    "scripts/run_context_ladder_candidate.py": "2f9f14a62015350899168266fbea2788cb1a68e1dfb96a2d5ba05f9c66d9737e",
+    "scripts/gguf_metadata.py": "d957833c7043a756821a1df7585663f4d2f6c9b8a9cccebcb97bb2e7efecf8cf",
+    "catalog/models.json": "263b8bae65b5345a1827fea77f98f6402e49ae2f0c3fb37efdee919469af18f5",
+    "scripts/run_indic_candidate.py": "547a9eedf84e34f8c5f11ac3b937c45d6c6b3d1731d9ff6c3c2a90a48b98135d",
+    "scripts/qwen35_4b_graph_contract.py": "6836ce19292848ab99db8f2816ec7f3f23b8f5a944c6678f06f419c858ec9a01",
+    "scripts/qwen35_graph_contract.py": "e30695655d36929627c43afc0ecb1c1656f96620da3e1d799137aad9be54f10f",
+    "scripts/qwen3_dense_graph_contract.py": "16df1cc01d2c91fb4389589f15a430f4493db95dbafdbd19869b1ac9def33d2f",
+    "catalog/runtime.json": "90bfdff0d3813772d77ffe43a8051c047d9544dc5375067406fccbb0b68afb73",
+    "scripts/run_file_probe_candidate.py": "47b55afc00710f02045c4295f735a46f2890e14758b963208c4e747e3564214f",
+    "scripts/qwen35_4b_expansion_contract.py": "7e620d58cc9d9ede17f4b092177491ab851fa45972a0c19c86b1b1b6fcc39b70",
+    "scripts/dhir_graph_contract.py": "73997dbc64d8c80200809304bad32e87506a389489c5afa588db763f2533149c",
+    "scripts/run_coding_candidate.py": "d093f012a0651c1e4e6b2de5512174d724dc314ca73c33ffaf2b51be4fc1e5cf",
+    "cpu_runtime.py": "e77d572cc7a1af5c560ae5e409a4bb88ba00fad1503ecbf8116eff32b267e2d6",
+    "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+    "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+    "catalog/qwen25-coder-headers/qwen25-coder7-q4.json": "25b7b75053d47c0b65b9478089250e951a2716381a49a563136f870663b52447",
+    "scripts/qwen25_coder7_graph_contract.py": "32bf5e2cd22188ead6d03d1583415a91095e4a58118bc824c126b1201a9bcf2c",
+    "scripts/collect_indic_v1.py": "2e66d035ef2003251c95442b35c1ea33b870a808b1c2d6bace620b94085e2704",
+    "experiments/flint/collect_coding.py": "45dc6a53fd243693d360c95100317856da778283327db9b263b115da6eb331ce",
+    "local-data/2026-12-03-autonomous/qwen25-coder7-fim-execution-prepared-v1/fim_contract.py": "a3c3a2bfec038017845ac297c9c279c9879083bcc6631d0f8d7babb4f171b3f8",
+    "local-data/2026-12-03-autonomous/qwen25-coder7-fim-execution-prepared-v1/collect_fim_raw.py": "51deb7e515739360a81f2b0b652e306a4be526df0b01e6d4308574d7fc0bb711",
+    "local-data/2026-12-03-autonomous/qwen25-coder7-fim-execution-prepared-v1/run_owned_fim.py": "2d17c425f1f42f13fb18b20f40d25b38c7f8d5f2e0d9aea326062feccd50c748",
+    "local-data/2026-12-03-autonomous/qwen25-coder7-fim-execution-prepared-v1/assemble_reviewed_fim.py": "7bc89080640eb09d149a4ecdda94d506fca95dcdd3e7585297638b2153007069",
+    "local-data/2026-12-03-autonomous/qwen25-coder7-fim-prepared-v1/task.json": "93f27d9550029fc97e97e83b9606df4726ec6b0d426bf394c3f47d0a1ab656e4",
+    "local-data/2026-12-03-autonomous/qwen25-coder7-fim-prepared-v1/checkspec.json": "173bf05ef67e5456f34340f231fe06ca3511a1b75a1b9b418dd82023cd787fe0",
+    "local-data/2026-12-03-autonomous/qwen25-coder7-fim-prepared-v1/reference_gap.txt": "d6aab47942bc068a426b1e17fe413f0d44f7c9f35c6762808db69c8b9c6e63c5",
+    "local-data/2026-12-03-autonomous/qwen25-coder7-fim-prepared-v1/behavior_checks.py": "4c8835846d632e20696b7719390fa0e900ab4f9c72309e786e9677799e9f592d",
+    "local-data/2026-12-03-autonomous/qwen25-coder7-fim-prepared-v1/model_tests.py": "fbbcaa8fe287a53838fa460507aee7c2b464e36da24f7cfee3958cdf250506f4",
+    "local-data/2026-12-03-autonomous/qwen25-coder7-fim-prepared-v1/root-review-required.json": "235e0700d5f409fcafb3d309c7145ca19db0d6194e70581bb4af973354be1f91",
+    "profiles/qwen25-coder7b-q4-gpu5-cpukv16k-q8-off-ws5-no-repack.json": "c1fe132f40b18bf7167db5a9bab6f16e7e5af4280c6b2cf5abfedafd261c282b"
+  },
+  "evidence_sha256": {
+    "state": "5dd4937de358fa1417a73552e7b9e0529667c5e417e0e9b79163ab4730dcc07b",
+    "request": "cef2badcd8cd8022b4360e695d5a1ba182d2b084dc2badd632fea8820d82097b",
+    "http-body": "7cc8ae4d63b9e8e2cf685109ed57568fa76f6c235bcee88ca4022aeac74cfaee",
+    "response": "750fce7eb59a4591727a1028d8d1fdd41d24dd70ec2c335894988b6bc128d30f",
+    "insertion": "907daabd37eb3c61f71b8da4fa0537cf9fdeb5afcac3a298892267f8f79126f3",
+    "worker": "e756ff430b7d0dde28cdf6098bb97926d6d54f590b1f71c79f8ffd6e7f9413e0",
+    "support": "c94edab7c6c70aebff7848e31042576b756246feb416f7feb7a41febecaff38a",
+    "source-review": "46f52e1ddb8ee11ac2c5d5fd74e21794971b05e211b6cfbe0e9118b6b61a12e6",
+    "isolated-source-review": "d83a026e062f32d9d8a9c713ae03d7b694ec149b7a6d292635ac0a1da3530fef",
+    "assembly": "0a7df8990a091abbecb6e7eadae2c4e30f96e08b069f8c4a0534e13b6052648e",
+    "isolation": "daa9f340b729e29af8956e6c3312d0f3c9d930ef14caaadc4103be05b274ad04",
+    "memory": "65b148e66a75c13c96f34ccb26190322b4bd955c396840a796bd3cb1f9cd09c6",
+    "log": "361e288da765682dbfeb2677b164aed3d7ebe5c18db436c57d519e171176f15c",
+    "stop": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4"
+  },
+  "review_basis": "Root whole-read native support/verbose final and entire unchanged source assembly, then actual isolated11groups. Complete-byte memory/log metadata parsing; no manual-every-repeated-sample claim.",
+  "limitations": "One raw native FIM insertion, distinct from chat full12, autonomous file discovery and normal editor edits. Earlier RAM refusal remains independent;6/11 is no whole-task pass or precision-causality claim."
+}

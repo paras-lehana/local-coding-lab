@@ -1,0 +1,126 @@
+{
+  "fixture_id": "indic-v1",
+  "fixture_version": 1,
+  "cohort": "diagnostic",
+  "report_status": "partial",
+  "model_code_executed": false,
+  "summary": {
+    "cases_total": 8,
+    "completed": 8,
+    "deterministic_total": 6,
+    "deterministic_evaluated": 6,
+    "deterministic_passed": 1,
+    "deterministic_failed": 5,
+    "deterministic_unscored": 0,
+    "all_eight_pass_fraction": null,
+    "pending_capabilities": [
+      "reviewed isolated code behavior",
+      "human translation rubric"
+    ]
+  },
+  "cases": [
+    {
+      "id": "INDIC-01-numerals",
+      "collection_status": "complete",
+      "json_format_pass": true,
+      "schema_pass": true,
+      "semantic_status": "passed",
+      "case_pass": true,
+      "errors": [],
+      "answer_sha256": "8a0d6fb89cc61fc274ad1dc9efc9f21bab0ac5d476b71965151fbdc8fa11c4d6"
+    },
+    {
+      "id": "INDIC-02-negation",
+      "collection_status": "complete",
+      "json_format_pass": false,
+      "schema_pass": null,
+      "semantic_status": "ungraded",
+      "case_pass": false,
+      "errors": [
+        "json_format:JSONDecodeError"
+      ],
+      "answer_sha256": "14fdaa913956a0ad64804e8997d6e0101056fe6934daa1e90594f686f3ad70af"
+    },
+    {
+      "id": "INDIC-03-exact-identifiers",
+      "collection_status": "complete",
+      "json_format_pass": false,
+      "schema_pass": null,
+      "semantic_status": "ungraded",
+      "case_pass": false,
+      "errors": [
+        "json_format:JSONDecodeError"
+      ],
+      "answer_sha256": "e72e467c9796a92f42540eb978b12a88cea2e9400aa002511131ced7b11c7b1a"
+    },
+    {
+      "id": "INDIC-04-false-zero",
+      "collection_status": "complete",
+      "json_format_pass": false,
+      "schema_pass": null,
+      "semantic_status": "ungraded",
+      "case_pass": false,
+      "errors": [
+        "json_format:JSONDecodeError"
+      ],
+      "answer_sha256": "37f5cdf3fbfce5d803ff36e46b52ea189d182edd6b5a9a47f010e9debac922a8"
+    },
+    {
+      "id": "INDIC-05-absent-fact",
+      "collection_status": "complete",
+      "json_format_pass": true,
+      "schema_pass": true,
+      "semantic_status": "failed",
+      "case_pass": false,
+      "errors": [
+        "wrong_value:health_path"
+      ],
+      "answer_sha256": "e6703b05acae5a3399755a11903917e5b8caff4840d902b8357422b37e6efe01"
+    },
+    {
+      "id": "INDIC-06-bilingual-codefix",
+      "collection_status": "complete",
+      "json_format_pass": false,
+      "schema_pass": null,
+      "semantic_status": "pending_isolated_execution",
+      "case_pass": null,
+      "errors": [
+        "json_format:JSONDecodeError"
+      ],
+      "answer_sha256": "66bd532db712614796d808584d234333f16c5dfaf7bfc20c3645af2e1dfb618c"
+    },
+    {
+      "id": "INDIC-07-inline-precedence-refresh",
+      "collection_status": "complete",
+      "json_format_pass": false,
+      "schema_pass": null,
+      "semantic_status": "ungraded",
+      "case_pass": false,
+      "errors": [
+        "json_format:JSONDecodeError"
+      ],
+      "answer_sha256": "ba42e5154598d09c28b7226d4628313316d66847ebe835f781a5b5e5e4e06f2f"
+    },
+    {
+      "id": "INDIC-08-translation",
+      "collection_status": "complete",
+      "json_format_pass": true,
+      "schema_pass": true,
+      "semantic_status": "pending_human_review",
+      "case_pass": null,
+      "errors": [],
+      "answer_sha256": "52c42d81df853a6538a757f35a07da6afe32c3795ed9d06f4d38f0f15e8f29bb",
+      "literal_checks": {
+        "build_cache": true,
+        "logs/आज.txt": true
+      }
+    }
+  ],
+  "provenance": {
+    "answers_sha256": "aeb88b5f777f0818bf847a213791697a237261cf97eca2a2378f3dd68da42400",
+    "checks_sha256": "587be32a20350fcb768a4880109596a25675e5104dc3160ee5f9f5615506d620",
+    "cases_sha256": "5644a01ca569839e7d1753b8c8e5d910fe835bf9581412bbae2333285e643393",
+    "grader_sha256": "a77e42b52a44190d45fc21695cb3b1dca393985fdaa6d56c86a9f2758671d80a",
+    "evaluation": "offline deterministic JSON checks only"
+  }
+}

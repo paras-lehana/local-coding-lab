@@ -1,0 +1,912 @@
+{
+  "schema": "qwen35-2b-gpu25-stopped-indic-evidence-v1",
+  "fixture_id": "indic-v1",
+  "cohort": "diagnostic",
+  "model_id": "qwen35-2b-q6",
+  "profile": "qwen35-2b-q6-gpu25-cpukv16k-q8-off-no-repack",
+  "profile_sha256": "aeea16789542d36bf55826a7c6ae574556207e345f3784675c71947a55da1f76",
+  "artifact": {
+    "repo": "unsloth/Qwen3.5-2B-GGUF",
+    "revision": "f6d5376be1edb4d416d56da11e5397a961aca8ae",
+    "filename": "Qwen3.5-2B-Q6_K.gguf",
+    "bytes": 1574961408,
+    "sha256": "fc90339420b4298887aafb307a4291c55440b730133bbffe6ba9630503dcb548"
+  },
+  "runtime_binary_sha256": {
+    "llama-server.exe": "342205d726c0d897c6f8f968f3ef10dabf430b14e674c6418287b59ac7feec3d",
+    "cublas64_12.dll": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c",
+    "cublasLt64_12.dll": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+    "cudart64_12.dll": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc",
+    "ggml-base.dll": "83118add5514f7783bd58d49e05e9a6ac6387c44035445fd56c887b08b67e586",
+    "ggml-cpu-alderlake.dll": "c35ef7550b3d1c8f0ea0fcfeb1fd03ebe982f91fb979fa55ebdb2fc0ee8d66d7",
+    "ggml-cpu-cannonlake.dll": "1b46b95e52fe8ac006e80e9ff77e077b04418ce5b4f002f945c5e922fc6345f6",
+    "ggml-cpu-cascadelake.dll": "030898f59aaf773ec79ad77e60f26f254a763692e2c549ce17dd0a0accb0d0d2",
+    "ggml-cpu-cooperlake.dll": "605772b0ebffaaa699161df4541dc62474460d30acb82550c0afc16010b60ca6",
+    "ggml-cpu-haswell.dll": "fc8bd2dc36c47d12d929fa29a6c4c721a5323dfa22d80ff9e44a32d23a3231fc",
+    "ggml-cpu-icelake.dll": "1d9fe795917be49fc1831f3892cadbe82c64dd7ee20c2855dfeee385a4dfb945",
+    "ggml-cpu-ivybridge.dll": "0e35bec153581be1dedd04fe6ec72ba25941cab52f36d2f5cff27a75e652ac9e",
+    "ggml-cpu-piledriver.dll": "af5863190ed43e19dd47e890d9e13f22eaa693f5ab12fc7fc8354027f84b23e1",
+    "ggml-cpu-sandybridge.dll": "906ff0368813580ce31c236813f2663bbc6bf8607e1537f57ceee2804db793c4",
+    "ggml-cpu-sapphirerapids.dll": "c55031a8f3923f6894c088f9a1fe50fb50e2ea70f7277aa1fb865f28fb47a792",
+    "ggml-cpu-skylakex.dll": "a905a137d3b8edd7f4f02297504b6abc722a8742392a8128e78fc3d4df0d6061",
+    "ggml-cpu-sse42.dll": "5b90725f323e8beb589ebea3c2eea19c5d44b84f88d8a3239e9182e63c17708a",
+    "ggml-cpu-x64.dll": "9bd69dea6d503a625930ee1df6057859fe5eb44be14cc87dc271c6ac3cef55db",
+    "ggml-cpu-zen4.dll": "e4f48c52ddceb132e68732a7889aaa9b5d7f82ec000a7faac92437fe88b16038",
+    "ggml-cuda.dll": "2a236ec493a338827e09bc9960a0f2659a8d26a7f6df5ee3bddcc5537dac39c0",
+    "ggml-rpc.dll": "a56dcf6b394b03ede72076bb454897b4828600008a33b45a998519da77f89e21",
+    "ggml.dll": "fc1770d5b736a9c8c5b8f4285740a2f4b2d1bbcb4c95f3a36dbacb5a450c2d60",
+    "libomp.dll": "a12116ba72d1d6820407cf30be23da04ce79d6bb8a71a5ee71759c5a1faa6f1c",
+    "llama-batched-bench-impl.dll": "45e6fc3a1aeb7097a0b10e4d5d2287e4cb4817b604dd0a5f728b7cc2d4bf392a",
+    "llama-bench-impl.dll": "e861cd44526c746538f05a2b955fbadcc13a544dcd3b6788e3bb65975e298cb3",
+    "llama-cli-impl.dll": "8b1474e8fef6f7841c26f77e6ddfcbea51b739add3808e788222a2086988522c",
+    "llama-common.dll": "47b6c70c48826864d42395af19957b6c37d141ce3bcf807b924ffa6dc49723b4",
+    "llama-completion-impl.dll": "d2d79f2f6f6fee0d07c02488160b6abbe3ae711760a80a546298d83b9d11ef4e",
+    "llama-fit-params-impl.dll": "97bec3b7e91b71823d072e6ac1fab7ed2c96b12b49140d541bd953b8b91d84a7",
+    "llama-perplexity-impl.dll": "86c1197fb8fc076fa3067d1ab8b4c00148fda80f95e16e8c5a0ed712fb636346",
+    "llama-quantize-impl.dll": "88d9761b9fe8c2563bf9d318c949a14d7d261de7dd5fb2b883c04efc866ce965",
+    "llama-server-impl.dll": "d0966b37e2042a6a5ab94cb9fa13e500c0ce404668dd5ec318ac93d937c07358",
+    "llama.dll": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",
+    "llama.stock.dll": "2fadbe0fee0b91e79ed01adf132b50d42b5e9ccd3fb6e3e1600770d8b2af5652",
+    "mtmd.dll": "43415ed750982827b264c513f118ecf4f0039cd8598577dd7aceae3e52c357bb"
+  },
+  "engine_source_sha256": {
+    "scripts/run_indic_candidate.py": "26253757b57f40af0c9e8bd7654af3d8ebb6cdb160c2474f82824221afa3edc6",
+    "trial.py": "f71ed6c620ecfb3ef9086b01b822eeb1d8ef64a6d071979034ca4528276e6cc5",
+    "cpu_runtime.py": "e77d572cc7a1af5c560ae5e409a4bb88ba00fad1503ecbf8116eff32b267e2d6",
+    "catalog/runtime.json": "90bfdff0d3813772d77ffe43a8051c047d9544dc5375067406fccbb0b68afb73",
+    "scripts/run_coding_candidate.py": "d093f012a0651c1e4e6b2de5512174d724dc314ca73c33ffaf2b51be4fc1e5cf",
+    "scripts/gguf_metadata.py": "d957833c7043a756821a1df7585663f4d2f6c9b8a9cccebcb97bb2e7efecf8cf",
+    "experiments/flint/collect_coding.py": "45dc6a53fd243693d360c95100317856da778283327db9b263b115da6eb331ce",
+    "scripts/qwen25_coder7_graph_contract.py": "32bf5e2cd22188ead6d03d1583415a91095e4a58118bc824c126b1201a9bcf2c",
+    "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+    "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+    "catalog/qwen35-2b-headers/qwen35-2b-q6.json": "73ee8355c69e0cba09bcbc5b46fc163fd33ae2a1437903d6dfcd26400f432d63",
+    "scripts/run_context_ladder_candidate.py": "259e970150cff3c5c1bc5fbdb2b38a1d1fba6ade259b5710c02eb5e43d1f01b7",
+    "scripts/collect_indic_v1.py": "2e66d035ef2003251c95442b35c1ea33b870a808b1c2d6bace620b94085e2704",
+    "scripts/run_file_probe_candidate.py": "a298ae8ee0c3e8024e2898564f4ab9ca3cf2faba6d7276b37ddfcccc566976c6",
+    "scripts/qwen35_graph_contract.py": "e30695655d36929627c43afc0ecb1c1656f96620da3e1d799137aad9be54f10f",
+    "scripts/qwen3_dense_graph_contract.py": "16df1cc01d2c91fb4389589f15a430f4493db95dbafdbd19869b1ac9def33d2f",
+    "scripts/qwen35_4b_graph_contract.py": "6836ce19292848ab99db8f2816ec7f3f23b8f5a944c6678f06f419c858ec9a01",
+    "scripts/qwen35_2b_graph_contract.py": "fba58ad8cb1e82108eacd79a7dfd858a20a4fb3080b9db3a312e883c0e0b281e",
+    "scripts/qwen35_4b_expansion_contract.py": "7e620d58cc9d9ede17f4b092177491ab851fa45972a0c19c86b1b1b6fcc39b70",
+    "catalog/models.json": "d4787fb82ccfb12ca434dce4045dd74fe4cd33c471f18ae99b5036b48a95e74b",
+    "scripts/dhir_graph_contract.py": "73997dbc64d8c80200809304bad32e87506a389489c5afa588db763f2533149c"
+  },
+  "collected_source_sha256_normalized": {
+    "scripts/run_indic_candidate.py": "26253757b57f40af0c9e8bd7654af3d8ebb6cdb160c2474f82824221afa3edc6",
+    "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+    "experiments/flint/collect_coding.py": "45dc6a53fd243693d360c95100317856da778283327db9b263b115da6eb331ce",
+    "scripts/collect_indic_v1.py": "2e66d035ef2003251c95442b35c1ea33b870a808b1c2d6bace620b94085e2704",
+    "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+    "scripts/qwen35_graph_contract.py": "e30695655d36929627c43afc0ecb1c1656f96620da3e1d799137aad9be54f10f",
+    "scripts/qwen35_2b_graph_contract.py": "fba58ad8cb1e82108eacd79a7dfd858a20a4fb3080b9db3a312e883c0e0b281e"
+  },
+  "native_template_probe": {
+    "enable_thinking": false,
+    "effort_level": null,
+    "generation_suffix_sha256": "55a4de9d8289b8701d87f2fd4a613affa911915e3330051fbf93191148387821",
+    "rendered_prompt_sha256": "9f81e9d717249bef5fc543518009ba0e427864fbe56fe8c3e43db5a5a1fb8092",
+    "scope": "Native simple-hi rendering only; not tool/numerical/quality proof"
+  },
+  "graph_header_source_review": {
+    "contract_version": 1,
+    "source_commit": "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
+    "model_catalog_id": "qwen35-2b-q6",
+    "native_context_tokens": 262144,
+    "requested_context_tokens": 16384,
+    "checked_scalars": {
+      "general.architecture": "qwen35",
+      "general.file_type": 18,
+      "general.quantization_version": 2,
+      "qwen35.block_count": 24,
+      "qwen35.context_length": 262144,
+      "qwen35.embedding_length": 2048,
+      "qwen35.feed_forward_length": 6144,
+      "qwen35.attention.head_count": 8,
+      "qwen35.attention.head_count_kv": 2,
+      "qwen35.attention.key_length": 256,
+      "qwen35.attention.value_length": 256,
+      "qwen35.ssm.conv_kernel": 4,
+      "qwen35.ssm.state_size": 128,
+      "qwen35.ssm.group_count": 16,
+      "qwen35.ssm.time_step_rank": 16,
+      "qwen35.ssm.inner_size": 2048,
+      "qwen35.full_attention_interval": 4,
+      "qwen35.rope.dimension_count": 64,
+      "qwen35.rope.freq_base": 10000000.0,
+      "qwen35.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+      "qwen35.rope.dimension_sections": [
+        11,
+        11,
+        10,
+        0
+      ]
+    },
+    "chat_template_sha256": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67",
+    "tokenizer_scalar_observations": {
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.pre": "qwen35",
+      "tokenizer.ggml.eos_token_id": 248046,
+      "tokenizer.ggml.padding_token_id": 248055
+    },
+    "tokenizer_absence_note": "No BOS/add-BOS/add-EOS scalar observed; native tokenizer calibration remains required.",
+    "requested_template_kwargs": {
+      "enable_thinking": false
+    },
+    "reviewed_header_json_sha256": "73ee8355c69e0cba09bcbc5b46fc163fd33ae2a1437903d6dfcd26400f432d63",
+    "metadata_snapshot_sha256": "74f04e3fe80609c9cd518027cce31d8c70d273670e5dc90e71c1528db69463a8",
+    "tensor_review": {
+      "count": 320,
+      "tied_embedding_output": true,
+      "mtp_tensors": 0,
+      "stored_tensor_span_bytes": 1563999488,
+      "cpu_input_embedding_span_bytes": 417177600,
+      "gpu_tied_output_duplicate_span_bytes": 417177600,
+      "gpu_all24_blocks_plus_output_span_bytes": 1563999488,
+      "combined_cpu_embedding_and_gpu_tensor_spans_bytes": 1981177088,
+      "status": "source-shape-type-storage-correspondence",
+      "runtime_allocations_or_unique_physical_bytes": false
+    },
+    "source_expected_cpu_attention_q8_kv_capacity_bytes": 106954752,
+    "source_expected_one_f32_recurrent_row_bytes": 20201472,
+    "source_expected_kv_recurrent_backend": "CPU",
+    "requested_op_offload": false,
+    "requested_context_checkpoints": 0,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "status": "header-contract-matched",
+    "limitations": "Own source/header correspondence only; guarded full artifact/runtime verification, actual backend buffers/kernel/tokenizer/template proof, memory fit, quality and editor checks remain separate. No Q8, nativeON, vision, larger context or high/ultra effort admitted.",
+    "expected_artifact": {
+      "repo": "unsloth/Qwen3.5-2B-GGUF",
+      "revision": "f6d5376be1edb4d416d56da11e5397a961aca8ae",
+      "filename": "Qwen3.5-2B-Q6_K.gguf",
+      "bytes": 1574961408,
+      "sha256": "fc90339420b4298887aafb307a4291c55440b730133bbffe6ba9630503dcb548"
+    },
+    "observed_file_bytes": 1574961408,
+    "environment_check": {
+      "status": "no-inherited-cli-or-allocation-overrides",
+      "checked_names": [
+        "CUDA_DEVICE_ORDER",
+        "CUDA_VISIBLE_DEVICES",
+        "GGML_CUDA_DISABLE_GRAPHS",
+        "GGML_CUDA_ENABLE_UNIFIED_MEMORY",
+        "GGML_CUDA_FORCE_CUBLAS",
+        "GGML_CUDA_FORCE_MMQ",
+        "GGML_CUDA_NO_PINNED",
+        "GGML_CUDA_PEER_MAX_BATCH_SIZE",
+        "GGML_CUDA_REGISTER_HOST"
+      ],
+      "checked_prefixes": [
+        "LLAMA_ARG_"
+      ],
+      "environment_values_recorded": false
+    },
+    "full_model_sha256_checked_here": false,
+    "artifact_verification": "Owned launcher must verify full artifact/runtime SHA256 before load; a provisional/header-prefix read is not full verification."
+  },
+  "context_tokens": 16384,
+  "slots": 1,
+  "gpu_layers": 25,
+  "kv_backend": "CPU",
+  "kv_k": "q8_0",
+  "kv_v": "q8_0",
+  "enable_thinking": false,
+  "reasoning_effort": null,
+  "source_attention_kv_capacity_bytes": 106954752,
+  "source_one_f32_recurrent_row_bytes": 20201472,
+  "recurrent_backend": "CPU",
+  "recurrent_type": "f32",
+  "request_controls": {
+    "max_tokens": 1024,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0,
+    "seed": 73,
+    "cache_prompt": false,
+    "independent_user_prompts": true,
+    "deadline_seconds": 600.0
+  },
+  "greetings": [
+    {
+      "id": "hi-cold",
+      "status": "complete",
+      "settings": {
+        "model": "qwen35-2b-q6-gpu25-cpukv16k-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 64,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 13,
+        "total_tokens": 23,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 13,
+        "prompt_ms": 43.677,
+        "prompt_per_token_ms": 3.359769230769231,
+        "prompt_per_second": 297.639489891705,
+        "predicted_n": 10,
+        "predicted_ms": 136.851,
+        "predicted_per_token_ms": 15.205666666666666,
+        "predicted_per_second": 65.76495604708771
+      },
+      "stream_benchmark": {
+        "wall_seconds": 0.21899999998277053,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.09399999998277053,
+        "first_content_seconds": 0.09399999998277053,
+        "error": null
+      },
+      "request_sha256": "fb7de10db25fe9532c0ac1bd9b8fbb2580ce070209deff83de2dbe78271bc78b",
+      "response_sha256": "52e3fa7f0c802d953c5ef55d489f3671d6c747c3f0b1ef3d290eb51319a5ea09",
+      "quality_score": null
+    },
+    {
+      "id": "hi-repeat",
+      "status": "complete",
+      "settings": {
+        "model": "qwen35-2b-q6-gpu25-cpukv16k-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 64,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": true
+      },
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 13,
+        "total_tokens": 23,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 13,
+        "prompt_ms": 30.763,
+        "prompt_per_token_ms": 2.3663846153846153,
+        "prompt_per_second": 422.5855735786497,
+        "predicted_n": 10,
+        "predicted_ms": 151.043,
+        "predicted_per_token_ms": 16.782555555555557,
+        "predicted_per_second": 59.58568089881689
+      },
+      "stream_benchmark": {
+        "wall_seconds": 0.21799999999348074,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.062000000034458935,
+        "first_content_seconds": 0.062000000034458935,
+        "error": null
+      },
+      "request_sha256": "628262f2e4cb3bba494c340a0981be3acc1181df97b4d515ec1dfebcf841aad1",
+      "response_sha256": "b4832629b122fec40d4312764851a03b5d1ff4a4d6bcb6b3f3e27bc66552f474",
+      "quality_score": null
+    }
+  ],
+  "load_seconds": 6.889999999955762,
+  "cases": [
+    {
+      "id": "INDIC-01-numerals",
+      "collection_status": "complete",
+      "finish_reason": "stop",
+      "settings": {
+        "model": "qwen35-2b-q6-gpu25-cpukv16k-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 1024,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "strict_json_syntax_observed": true,
+      "strict_json_object_observed": true,
+      "outer_markdown_json_fence": false,
+      "raw_final_repaired_or_replaced": false,
+      "semantic_status": "ungraded",
+      "schema_pass": null,
+      "case_pass": null,
+      "literal_checks": null,
+      "answer_sha256": "8a0d6fb89cc61fc274ad1dc9efc9f21bab0ac5d476b71965151fbdc8fa11c4d6",
+      "request_sha256": "4f3f9da783b024c2dd60f4adc1bb4d63b123265fd0e31620c898481370de2c46",
+      "response_sha256": "623fbbab229d37f4a05c3fd0a4db3743ff6dc288b7dfc2c0d9b0a2dfd30f126e",
+      "payload_sha256": "fe2f63e15daa982ddde30110d1b86924d525826c6734fa0986f3be771e52b317",
+      "request_seconds": 0.7970000000204891,
+      "controller_seconds_including_preflight": 0.8290000000270084,
+      "stream_benchmark": {
+        "wall_seconds": 0.5310000000172295,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.18800000002374873,
+        "first_content_seconds": 0.18800000002374873,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 25,
+        "prompt_tokens": 119,
+        "total_tokens": 144,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 119,
+        "prompt_ms": 152.289,
+        "prompt_per_token_ms": 1.2797394957983192,
+        "prompt_per_second": 781.4090315124533,
+        "predicted_n": 25,
+        "predicted_ms": 346.291,
+        "predicted_per_token_ms": 14.428791666666667,
+        "predicted_per_second": 69.30587280639693
+      }
+    },
+    {
+      "id": "INDIC-02-negation",
+      "collection_status": "complete",
+      "finish_reason": "stop",
+      "settings": {
+        "model": "qwen35-2b-q6-gpu25-cpukv16k-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 1024,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "strict_json_syntax_observed": false,
+      "strict_json_object_observed": false,
+      "outer_markdown_json_fence": true,
+      "raw_final_repaired_or_replaced": false,
+      "semantic_status": "ungraded",
+      "schema_pass": null,
+      "case_pass": null,
+      "literal_checks": null,
+      "answer_sha256": "14fdaa913956a0ad64804e8997d6e0101056fe6934daa1e90594f686f3ad70af",
+      "request_sha256": "7a16d78590978918aaba4ccde24237c017972d2ca4e5da8b6b86d634ba830c4d",
+      "response_sha256": "76b63d530144dc570f33a788081cfa6a68a82c674249fc462c830e63b2ed1f65",
+      "payload_sha256": "ed430e3d22d4ef28a1017be156701e51d90061566774f302ca65c91dbc620ab0",
+      "request_seconds": 0.8600000000442378,
+      "controller_seconds_including_preflight": 0.9059999999590218,
+      "stream_benchmark": {
+        "wall_seconds": 0.625,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.21899999998277053,
+        "first_content_seconds": 0.21899999998277053,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 31,
+        "prompt_tokens": 115,
+        "total_tokens": 146,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 115,
+        "prompt_ms": 149.509,
+        "prompt_per_token_ms": 1.3000782608695651,
+        "prompt_per_second": 769.1844638115432,
+        "predicted_n": 31,
+        "predicted_ms": 408.27,
+        "predicted_per_token_ms": 13.609,
+        "predicted_per_second": 73.4807847747814
+      }
+    },
+    {
+      "id": "INDIC-03-exact-identifiers",
+      "collection_status": "complete",
+      "finish_reason": "stop",
+      "settings": {
+        "model": "qwen35-2b-q6-gpu25-cpukv16k-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 1024,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "strict_json_syntax_observed": false,
+      "strict_json_object_observed": false,
+      "outer_markdown_json_fence": true,
+      "raw_final_repaired_or_replaced": false,
+      "semantic_status": "ungraded",
+      "schema_pass": null,
+      "case_pass": null,
+      "literal_checks": null,
+      "answer_sha256": "e72e467c9796a92f42540eb978b12a88cea2e9400aa002511131ced7b11c7b1a",
+      "request_sha256": "e2da4498d5e45946fe33169537b8e156382640de4dbd5ec6ff7e41d85ed294e9",
+      "response_sha256": "2f71e8bacbe448723843208d6942b149cae6863f630cc25123afb7033125c403",
+      "payload_sha256": "13b9f70330a49ddfd6ee92b7fab629a3a0e54998a8befca30c56b7a051813344",
+      "request_seconds": 1.0630000000237487,
+      "controller_seconds_including_preflight": 1.1089999999967404,
+      "stream_benchmark": {
+        "wall_seconds": 0.8120000000344589,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.15600000001722947,
+        "first_content_seconds": 0.15600000001722947,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 111,
+        "total_tokens": 158,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 111,
+        "prompt_ms": 123.637,
+        "prompt_per_token_ms": 1.1138468468468468,
+        "prompt_per_second": 897.7894966717084,
+        "predicted_n": 47,
+        "predicted_ms": 648.619,
+        "predicted_per_token_ms": 14.10041304347826,
+        "predicted_per_second": 70.91990829747509
+      }
+    },
+    {
+      "id": "INDIC-04-false-zero",
+      "collection_status": "complete",
+      "finish_reason": "stop",
+      "settings": {
+        "model": "qwen35-2b-q6-gpu25-cpukv16k-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 1024,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "strict_json_syntax_observed": false,
+      "strict_json_object_observed": false,
+      "outer_markdown_json_fence": true,
+      "raw_final_repaired_or_replaced": false,
+      "semantic_status": "ungraded",
+      "schema_pass": null,
+      "case_pass": null,
+      "literal_checks": null,
+      "answer_sha256": "37f5cdf3fbfce5d803ff36e46b52ea189d182edd6b5a9a47f010e9debac922a8",
+      "request_sha256": "6438a5045fecec5a8c76e478ccc4d581b288522667f1f9bf4e5e97a2c5f47560",
+      "response_sha256": "54bf04e921b01ba3f048e5e63819fddb2bc2545c9d39345d0c0f7bed4e6513ab",
+      "payload_sha256": "5e9c68fbeed0f06654e231eba469b8a24f4c374bcbf19dde9343e35d60c1857b",
+      "request_seconds": 1.3589999999967404,
+      "controller_seconds_including_preflight": 1.4060000000172295,
+      "stream_benchmark": {
+        "wall_seconds": 1.0939999999827705,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.1720000000204891,
+        "first_content_seconds": 0.1720000000204891,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 41,
+        "prompt_tokens": 122,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 122,
+        "prompt_ms": 142.856,
+        "prompt_per_token_ms": 1.170950819672131,
+        "prompt_per_second": 854.0068320546565,
+        "predicted_n": 41,
+        "predicted_ms": 913.785,
+        "predicted_per_token_ms": 22.844625,
+        "predicted_per_second": 43.77397308995004
+      }
+    },
+    {
+      "id": "INDIC-05-absent-fact",
+      "collection_status": "complete",
+      "finish_reason": "stop",
+      "settings": {
+        "model": "qwen35-2b-q6-gpu25-cpukv16k-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 1024,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "strict_json_syntax_observed": true,
+      "strict_json_object_observed": true,
+      "outer_markdown_json_fence": false,
+      "raw_final_repaired_or_replaced": false,
+      "semantic_status": "ungraded",
+      "schema_pass": null,
+      "case_pass": null,
+      "literal_checks": null,
+      "answer_sha256": "e6703b05acae5a3399755a11903917e5b8caff4840d902b8357422b37e6efe01",
+      "request_sha256": "57131b086e02498ff9debe61e1ca4e92868512138d6c6a3a250587c6b6e4d18c",
+      "response_sha256": "84f758816ea8adf720500584f7704f83cf9b1094070b2afe13dab552abe5c097",
+      "payload_sha256": "b6d86dd9102d524e7b8bcb093d13a1844961c8b0ba188b02f5fcf9050520f017",
+      "request_seconds": 1.375,
+      "controller_seconds_including_preflight": 1.4060000000172295,
+      "stream_benchmark": {
+        "wall_seconds": 1.1099999999860302,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.21899999998277053,
+        "first_content_seconds": 0.21899999998277053,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 38,
+        "prompt_tokens": 108,
+        "total_tokens": 146,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 108,
+        "prompt_ms": 167.083,
+        "prompt_per_token_ms": 1.5470648148148147,
+        "prompt_per_second": 646.3853294470413,
+        "predicted_n": 38,
+        "predicted_ms": 886.443,
+        "predicted_per_token_ms": 23.957918918918917,
+        "predicted_per_second": 41.73985242141909
+      }
+    },
+    {
+      "id": "INDIC-06-bilingual-codefix",
+      "collection_status": "complete",
+      "finish_reason": "stop",
+      "settings": {
+        "model": "qwen35-2b-q6-gpu25-cpukv16k-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 1024,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "strict_json_syntax_observed": false,
+      "strict_json_object_observed": false,
+      "outer_markdown_json_fence": false,
+      "raw_final_repaired_or_replaced": false,
+      "semantic_status": "ungraded",
+      "schema_pass": null,
+      "case_pass": null,
+      "literal_checks": null,
+      "answer_sha256": "66bd532db712614796d808584d234333f16c5dfaf7bfc20c3645af2e1dfb618c",
+      "request_sha256": "e244bd61bacfab8bed6a00c23bcd8876e97edbfb841f5eb58edf9a263ba270b6",
+      "response_sha256": "8fbe21d2606e110c396c5c9915099180264ece060d74c6c7d26a2b8de6804466",
+      "payload_sha256": "25994d729548d547ee112eea3b8599e1ae39d174156cb778adb559bcfc82e1ed",
+      "request_seconds": 1.327999999979511,
+      "controller_seconds_including_preflight": 1.3589999999967404,
+      "stream_benchmark": {
+        "wall_seconds": 1.047000000020489,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.26600000000325963,
+        "first_content_seconds": 0.26600000000325963,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 40,
+        "prompt_tokens": 121,
+        "total_tokens": 161,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 121,
+        "prompt_ms": 225.715,
+        "prompt_per_token_ms": 1.8654132231404958,
+        "prompt_per_second": 536.0742529295793,
+        "predicted_n": 40,
+        "predicted_ms": 773.833,
+        "predicted_per_token_ms": 19.841871794871793,
+        "predicted_per_second": 50.39847098792634
+      }
+    },
+    {
+      "id": "INDIC-07-inline-precedence-refresh",
+      "collection_status": "complete",
+      "finish_reason": "stop",
+      "settings": {
+        "model": "qwen35-2b-q6-gpu25-cpukv16k-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 1024,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "strict_json_syntax_observed": false,
+      "strict_json_object_observed": false,
+      "outer_markdown_json_fence": true,
+      "raw_final_repaired_or_replaced": false,
+      "semantic_status": "ungraded",
+      "schema_pass": null,
+      "case_pass": null,
+      "literal_checks": null,
+      "answer_sha256": "ba42e5154598d09c28b7226d4628313316d66847ebe835f781a5b5e5e4e06f2f",
+      "request_sha256": "3c7025bb12c02e1ca33d03f73ed3eeddf698a5653a3486e3b0aae89fe8ba96be",
+      "response_sha256": "6836c92402ca8660931eb6e73d1335f5b5e78ddd3c3f7ef8eeb40ddfdca57d63",
+      "payload_sha256": "8664017fe9b36ea992a1632840f13898eee3f650b00deccf698306ffdc958a8b",
+      "request_seconds": 1.4369999999762513,
+      "controller_seconds_including_preflight": 1.5,
+      "stream_benchmark": {
+        "wall_seconds": 1.1560000000172295,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.3119999999762513,
+        "first_content_seconds": 0.3119999999762513,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 57,
+        "prompt_tokens": 196,
+        "total_tokens": 253,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 196,
+        "prompt_ms": 283.257,
+        "prompt_per_token_ms": 1.4451887755102042,
+        "prompt_per_second": 691.9511256562062,
+        "predicted_n": 57,
+        "predicted_ms": 843.26,
+        "predicted_per_token_ms": 15.058214285714286,
+        "predicted_per_second": 66.40893674548775
+      }
+    },
+    {
+      "id": "INDIC-08-translation",
+      "collection_status": "complete",
+      "finish_reason": "stop",
+      "settings": {
+        "model": "qwen35-2b-q6-gpu25-cpukv16k-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 1024,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "strict_json_syntax_observed": true,
+      "strict_json_object_observed": true,
+      "outer_markdown_json_fence": false,
+      "raw_final_repaired_or_replaced": false,
+      "semantic_status": "ungraded",
+      "schema_pass": null,
+      "case_pass": null,
+      "literal_checks": null,
+      "answer_sha256": "52c42d81df853a6538a757f35a07da6afe32c3795ed9d06f4d38f0f15e8f29bb",
+      "request_sha256": "d4f328cc1abc220b570a77e61db01918f08ef7d45da6e68693fe82f881ea8c8c",
+      "response_sha256": "7cebb5870757a6edfca86f8f516009986406c77b959fda214d139c0d04b746d6",
+      "payload_sha256": "7921da443f1ca4c0376dc3c98c01dc546f8dab0d48dd75fb64f8f8488293f8cd",
+      "request_seconds": 0.9369999999762513,
+      "controller_seconds_including_preflight": 1.0,
+      "stream_benchmark": {
+        "wall_seconds": 0.6869999999762513,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.1720000000204891,
+        "first_content_seconds": 0.1720000000204891,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 37,
+        "prompt_tokens": 119,
+        "total_tokens": 156,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 119,
+        "prompt_ms": 133.912,
+        "prompt_per_token_ms": 1.125310924369748,
+        "prompt_per_second": 888.6432881295178,
+        "predicted_n": 37,
+        "predicted_ms": 512.44,
+        "predicted_per_token_ms": 14.234444444444446,
+        "predicted_per_second": 70.25212707829209
+      }
+    }
+  ],
+  "strict_summary": null,
+  "strict_json_objects_observed": 3,
+  "outer_markdown_fenced_finals_observed": 4,
+  "inner_fence_facts_promoted": false,
+  "model_code_executed": false,
+  "diagnostics": {
+    "codefix": {
+      "status": "ungraded-no-code-execution",
+      "isolated_behavior_score": null
+    },
+    "translation": {
+      "status": "ungraded-human-review-pending",
+      "semantic_score": null,
+      "human_score": null
+    }
+  },
+  "native_logged_buffers": {
+    "cpu_mapped_weights_mib": [
+      397.85
+    ],
+    "cuda0_weights_mib": [
+      1491.55
+    ],
+    "cpu_kv_capacity_mib": [
+      102.0
+    ],
+    "cpu_recurrent_state_capacity_mib": [
+      19.27
+    ]
+  },
+  "memory_samples": 14,
+  "memory": {
+    "process_working_set_gib": {
+      "min": 0.060138702392578125,
+      "max": 2.0627670288085938
+    },
+    "process_private_gib": {
+      "min": 0.12116622924804688,
+      "max": 2.5537185668945312
+    },
+    "ram_free_gib": {
+      "min": 7.062831878662109,
+      "max": 9.190864562988281
+    },
+    "commit_available_gib": {
+      "min": 5.780994415283203,
+      "max": 8.474246978759766
+    },
+    "vram_free_mib": {
+      "min": 4910.0,
+      "max": 6696.0
+    },
+    "gpu_c": {
+      "min": 41.38,
+      "max": 47.25
+    }
+  },
+  "memory_scope": "Whole owned Indic run including loading, greetings and inter-case periods; no per-case peaks or KV residency attribution.",
+  "physical_kv_used_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "normal_owned_stop": true,
+  "new_monitored_event": false,
+  "hardware_stability_claim": false,
+  "editor_ui_evidence": false,
+  "overall_indic_score": null,
+  "weighted_campaign_score": null,
+  "expanded_checklist_complete": false,
+  "evidence_sha256": {
+    "exporter": "fc63e2fb6ac9d49d9946ca8ca55929a1ac4ee8e9ada0108795a63c629305fcf2",
+    "common-helper": "8e455b5758355ceedf4fa6c5ce66de05eb83e203a59ba1a1077caa19c7665b24",
+    "state": "b864830b3a8212ffc0568d402ed228b632c7218380ceaa97c4997f537d8d476c",
+    "answers": "aeb88b5f777f0818bf847a213791697a237261cf97eca2a2378f3dd68da42400",
+    "collection": "8adfba8fd1a3ac32e3b99f573f91a71a2fbe553cb2f11013a165fc99e0a820b5",
+    "memory": "c020b28828cc0b236e3b8d7a55ef58dbdeb1ba0cf52b64bba7ea796830d7f778",
+    "server-log": "ee5c7db0f1d2554b57dd9bd034f1a45fd755ffb8621b855c9f23cd2baa836f03",
+    "stop": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+    "process": "08829315f7add545bcbcd98fc85b1bf6dec5f6b5a801b5d6e4428d3064e6ad3a",
+    "props": "b451fc1e34496673892b551bc72a1972a01970d85db99ee052cbcd264ae68a5f",
+    "native-probe": "a37e1e60f82db3c81a05df44b4ee9a8c1ef5db8c059ebca719ac010add56f8b0",
+    "header": "73ee8355c69e0cba09bcbc5b46fc163fd33ae2a1437903d6dfcd26400f432d63",
+    "profile": "aeea16789542d36bf55826a7c6ae574556207e345f3784675c71947a55da1f76",
+    "authority": "88f3109f2fa1dfb51f895c23fc5fb7c6e035b99566af956e672ec355c75286e0",
+    "source-review": "5fc3ac278db9eb7edcea221ecb05c84f1e3a95c0d8759d4c2d650c239196a1ba",
+    "consent-review": "0fe56330f574e0c47d2d7c0eb4fa3652d2a6446661624df50fb627574cac68d2",
+    "questions": "5644a01ca569839e7d1753b8c8e5d910fe835bf9581412bbae2333285e643393",
+    "hi-cold:request": "fb7de10db25fe9532c0ac1bd9b8fbb2580ce070209deff83de2dbe78271bc78b",
+    "hi-cold:response": "52e3fa7f0c802d953c5ef55d489f3671d6c747c3f0b1ef3d290eb51319a5ea09",
+    "hi-repeat:request": "628262f2e4cb3bba494c340a0981be3acc1181df97b4d515ec1dfebcf841aad1",
+    "hi-repeat:response": "b4832629b122fec40d4312764851a03b5d1ff4a4d6bcb6b3f3e27bc66552f474",
+    "INDIC-01-numerals:request": "4f3f9da783b024c2dd60f4adc1bb4d63b123265fd0e31620c898481370de2c46",
+    "INDIC-01-numerals:response": "623fbbab229d37f4a05c3fd0a4db3743ff6dc288b7dfc2c0d9b0a2dfd30f126e",
+    "INDIC-01-numerals:events": "904921a8d1373a3b39d54308c7b2405ef805a08689d0566c06ec91398244cb9d",
+    "INDIC-02-negation:request": "7a16d78590978918aaba4ccde24237c017972d2ca4e5da8b6b86d634ba830c4d",
+    "INDIC-02-negation:response": "76b63d530144dc570f33a788081cfa6a68a82c674249fc462c830e63b2ed1f65",
+    "INDIC-02-negation:events": "8c59a0ee76be9be38856a617d914cd4d9891b2540793bd7af45d6af26213741b",
+    "INDIC-03-exact-identifiers:request": "e2da4498d5e45946fe33169537b8e156382640de4dbd5ec6ff7e41d85ed294e9",
+    "INDIC-03-exact-identifiers:response": "2f71e8bacbe448723843208d6942b149cae6863f630cc25123afb7033125c403",
+    "INDIC-03-exact-identifiers:events": "5f028e64bd93c1a222767282a0d7154aff6f31b55ec15136eed96e401fc5c4fb",
+    "INDIC-04-false-zero:request": "6438a5045fecec5a8c76e478ccc4d581b288522667f1f9bf4e5e97a2c5f47560",
+    "INDIC-04-false-zero:response": "54bf04e921b01ba3f048e5e63819fddb2bc2545c9d39345d0c0f7bed4e6513ab",
+    "INDIC-04-false-zero:events": "472051de1c1480e0c91ae6a632a696914cde8ae232dc729f4bc2a93d45737fa2",
+    "INDIC-05-absent-fact:request": "57131b086e02498ff9debe61e1ca4e92868512138d6c6a3a250587c6b6e4d18c",
+    "INDIC-05-absent-fact:response": "84f758816ea8adf720500584f7704f83cf9b1094070b2afe13dab552abe5c097",
+    "INDIC-05-absent-fact:events": "56e0dd6286faba19999db68c49af20a3560d93de094d29f4fb8087807da58d4b",
+    "INDIC-06-bilingual-codefix:request": "e244bd61bacfab8bed6a00c23bcd8876e97edbfb841f5eb58edf9a263ba270b6",
+    "INDIC-06-bilingual-codefix:response": "8fbe21d2606e110c396c5c9915099180264ece060d74c6c7d26a2b8de6804466",
+    "INDIC-06-bilingual-codefix:events": "838e9224a6156cedca85359314ef55a3392ba02bd65087859a77a15a020bdfdd",
+    "INDIC-07-inline-precedence-refresh:request": "3c7025bb12c02e1ca33d03f73ed3eeddf698a5653a3486e3b0aae89fe8ba96be",
+    "INDIC-07-inline-precedence-refresh:response": "6836c92402ca8660931eb6e73d1335f5b5e78ddd3c3f7ef8eeb40ddfdca57d63",
+    "INDIC-07-inline-precedence-refresh:events": "6f83a28421fa13b475a4728dee43557165d1bd3add7b2aaee9ebf214be427bb1",
+    "INDIC-08-translation:request": "d4f328cc1abc220b570a77e61db01918f08ef7d45da6e68693fe82f881ea8c8c",
+    "INDIC-08-translation:response": "7cebb5870757a6edfca86f8f516009986406c77b959fda214d139c0d04b746d6",
+    "INDIC-08-translation:events": "2486db92f12b7b053d8ff5dcf4f224281f91b8b568771f83176e02979ec5c9d4"
+  },
+  "root_review_sha256": "20cc5eaaacfe03a43258798223ad1a7007398e029008a6a09e25e7d0f1df4646",
+  "raw_prompts_finals_or_reasoning_exported": false,
+  "semantic_grades_imported": false,
+  "semantic_scores_enabled": false,
+  "admission_and_stop_policy": {
+    "load_min_ram_free_gib": 7.5,
+    "load_min_commit_available_gib": 6,
+    "load_min_vram_free_mib": 4096,
+    "working_set_limit_gib": 4,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "limitations": "Eight completed literal Indic finals, not semantic/schema/behavior grades. JSON syntax/object and outer-fence observations use original text only; no fence stripping or raw answer repair. No code executed or human translation score. Deterministic rubric grading must be independently source-reviewed, bind these unchanged finals, and enter a separate report revision. CPU102MiB attention KV/19.27MiB recurrent row are distinct capacities; physical growth is not measured. No file/IDE/full coding or general Hindi model ranking."
+}

@@ -1,13 +1,67 @@
 # Current model comparison
 
-**Newest distinct candidate:** [Coder7 Q4](tasks/2026-12-04-qwen25-coder7/2026-12-04-qwen25-coder7-v0.13.7.md)
+**Previous distinct candidate:** [Coder7 Q4](tasks/2026-12-04-qwen25-coder7/2026-12-04-qwen25-coder7-v0.13.7.md)
 is identity22. GPU5/CPUq8KV16K hi2.781s; inline retrieval preserves facts/citations
 inside forbidden fences, but actual-file probe performs zero reads and invents
-values/read inventory. Indic strict0/6,JSON1/8. Full12/FIM/normalVSCode/useful
-tuning remain pending. No evidence yet that precision causes these defects.
-Current463configs/334seals,51targets and0expanded-complete remain distinct.
+values/read inventory ([file evidence](../reports/2026-12-04-qwen25-coder7-q4-gpu5-cpukv16k-file.json)).
+[Full12](../reports/2026-12-04-qwen25-coder7-q4-gpu5-cpukv16k-full12.json)
+now completes and grades all12unchanged answers:0/12whole passes; DAG49/64,
+intervals24/105,TTL7/34,SQL0/20each andTS0/26. Namespace/compiler probes pass;
+candidate TS2339/TS2322/runtime errors remain failures. The
+[Indic record](../reports/2026-12-04-qwen25-coder7-q4-gpu5-cpukv16k-indic.json)
+keeps strict0/6,JSON1/8 without stripping seven fences; codefix/human translation
+stay unscored. Normal Continue opens65.031s with the own model/client/tool setup,
+but paired native admission rejects RAM8.490509GiB<8.5 before launch; no prompt.
+The initial FIM-a rejects8.06744GiB<8.5 before launch
+([capacity record](../reports/2026-12-04-qwen25-coder7-ui-fim-capacity.json)).
+Later4December [raw native FIM-b](../reports/2026-12-04-qwen25-coder7-fim.json)
+proves PSM special-token roles and full-prompt round-trip under its31-source
+closure. One unchanged insertion imports/has valid literal format but passes
+6/11isolated behavior groups: a set rejects required unhashable list/dictionary
+inputs.83in/36out,11.875s worker/12.516s controller; nonstream first-token time
+unmeasured. This is a behavior defect, not syntax or an editor completion pass.
+The [02:51UTC forced-single-tool follow-up](../reports/2026-12-04-qwen25-coder7-required-tool-capacity.json)
+then refuses RAM7.938961GiB<8.5 before
+load; no request/read/result, routing and quality null rather than unsupported.
+Larger context/useful GPU16/Q6 arms remain unrun;
+no floors are lowered. No precision-cause, promotion, retirement,
+expanded-completion or campaign composite claim follows.
+Current98groups/503configs/370seals,51targets and0expanded-complete remain distinct.
 
-**Latest live VS Code result:** the [Instruct2507 Q6 record](tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
+**Newest M28, partial measured result:** [Qwen3.5-2B Q6](tasks/2026-12-04-qwen35-2b/2026-12-04-qwen35-2b-v0.13.8.md)
+is response-observed identity23,0expanded-complete. The
+[sealed qualifier](../reports/2026-12-04-qwen35-2b-q6-gpu25-cpukv16k-qualification.json)
+uses16K/OFF/GPU25/CPUq8KV: hi0.266s stream/1.047s controller; three supplied1K
+variants7/7facts but0/6literal citations each; edit/UNKNOWN pass,cache0.
+NativeCPUKV102MiB/RS19.27MiB are fixed capacities; qualifierWS/private peaks
+2.062/2.532GiB and minimumfreeVRAM4919MiB do not measure physical KVgrowth.
+The [API file attempt](../reports/2026-12-04-qwen35-2b-q6-file.json)
+reads all6sources in10.953s but fails strict format/schema: forbidden fences,
+7/9inner facts,0/8positive/grounded citations, honest unsorted inventory.
+The [sealed normal GUI](../reports/2026-12-04-qwen35-2b-q6-gpu25-normal-live-ide.json)
+is separate: READY(wire1.5s/UTC1.506135s,not exact UIlatency);48toolcalls,
+41same-host repeats,only4/6required distinct returned bodies, missing `.github`/
+`.claude`, then native500/no final. Wires49–53user counts2,1,0,0,0 precede
+identical errors51–53; cause unresolved, not physicalKVforgetting proof.
+FreshI03Poutside-workspace permission is not granted/no returned tool source
+(no Reject click). Native stops03:39:46.305454UTC,frontend03:40:28.256438UTC;
+no I02cancellation/edit/freshness pass. [Full12](../reports/2026-12-04-qwen35-2b-q6-full12.json) seals ten numeric
+whole-task failures/zero passes from12attempted/11complete: DAG53/64,
+inventory9/10,TS20/26(including strict compiler failure),SQL0/20each.
+TTLsource screening and moneylength stay null; full12 total is null.
+[Indic](../reports/2026-12-04-qwen35-2b-q6-indic-strict.json) is1/6strict and
+3/8literal JSON objects; [unchanged response evidence](../reports/2026-12-04-qwen35-2b-q6-indic-evidence.json)
+shows0.797–1.437s independent API requests, not IDE latency. Four JSONfences and
+one Pythonfence remain literal-format violations; code behavior/human translation pending,
+no all8score. [12Kcontext](../reports/2026-12-04-qwen35-2b-q6-gpu25-cpukv16k-context12.json)
+measures12256input,7/7facts and0/6literal citations on all3JSONvariants, correct
+edit/UNKNOWN;25.078/23.578/23.063s controller,allcache0/two full reprocess logs.
+Append-only API file turns separately reuse658/927/1301tokens. Fixed102MiBCPUKV/
+19.27MiBRS do not prove physical growth. ON/Q8/vision/conditionalcache controls
+remain pending. Fresh gates stay RAM7.5/commit6/freeGPU4096;
+no recommendation, precision-cause claim or completed model checklist. All51targets retained.
+
+**Earlier live VS Code result:** the [Instruct2507 Q6 record](tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
 now includes a separately admitted GPU10/CPU q8KV 16K profile. Actual Continue
 returns READY in 19.657 seconds, then answers the six-file question in 229.628
 seconds: root reviews nine correct typed facts and eight supporting paths, but

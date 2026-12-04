@@ -6,7 +6,8 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
-|2026-12-04|Qwen2.5-Coder7B Q4|22nd observed identity; hi2.781s,1Kfacts/citations inside forbidden fences; actual file0reads/invented inventory,Indic0/6strict. Full12/FIM/editor/tuning continue|[Model record](2026-12-04-qwen25-coder7/2026-12-04-qwen25-coder7-v0.13.7.md)|
+|2026-12-04|Qwen3.5-2B Q6|23rd observed identity; sealed1K/12K/file/coding/Indic/normalContinue reports. File6reads but7/9facts/0citations; ten coding failures/two nulls; Indic1/6strict. GUI greeting works, file loops/native500 and unaccepted source-plan boundary block edits/freshness. NativeON/Q8/vision pending; no promotion or complete expanded checklist|[Model record](2026-12-04-qwen35-2b/2026-12-04-qwen35-2b-v0.13.8.md)|
+|2026-12-04|Qwen2.5-Coder7B Q4|22nd observed identity; file0reads/Indic0of6strict/full12coding0of12. Later rawFIM6of11behavior groups, valid syntax but unhashable-value defect; normalUI and tool diagnostic capacity refusals retained, tuning pending|[Model record](2026-12-04-qwen25-coder7/2026-12-04-qwen25-coder7-v0.13.7.md)|
 |2026-12-04|Qwen3-4B Thinking2507 Q6|21st observed identity; cap512 TTL4/34,merge5/8 both fail; uncapped2048/8192 no finals; context/sampler/files/editor gaps explicit|[Model record](2026-12-04-qwen3-thinking2507/2026-12-04-qwen3-thinking2507-v0.13.6.md)|
 |2026-12-03|Qwen3-0.6B Q8 capacity control|Artifact/header/source and static CPU subset verified; CUDA/CPU/private hard384 admissions reject before inference; expanded checklist open|[Model record](2026-12-03-qwen3-dense/qwen3-06b-q8.md)|
 |2026-12-03|Qwen3-1.7B Q6 dense control|OFF full12complete/0passes; ONuncapped0finals; cap5129numericfailures/3nulls. Normal VSCode pre-load capacity rejection; checklist gaps explicit|[Model record](2026-12-03-qwen3-dense/qwen3-17b-q6.md)|

@@ -2,6 +2,70 @@
 
 > Last updated: 2026-12-04 IST. See the expanded campaign and dated continuations.
 
+Ongoing29,v0.13.8checkpoint: preserve all seven stopped M28reports and exact
+identity23 without claiming complete coverage. Record actual UI/source failures,
+12K12256-token facts/citation/cache results and unknown history-removal cause;
+maintain separate physical-memory nulls.422publictests/PS5/audit1158/links1514
+pass. Publish this checkpoint, then continue finite nativeON contrast and next
+planned arms/models under the original active goal; do not ask the owner to
+continue, close apps, lower gates or turn unrun items into tested results.
+
+Ongoing29,4December03:52UTC: continue the owner's autonomous at-least50distinct
+model campaign and actual normal VSCode checks without another approval prompt.
+M28 now has sealed qualification/file/full12/Indic evidence and real response
+identity23;0expanded-complete. Preserve ten measured code failures separately
+from screened TTL/truncated money nulls, strict Indic1/6 and pending codefix/
+translation. Actual GUI greeting works, file tool repetition ends native500 with
+no outgoing user role, fresh coding plan requests unaccepted outside-workspace
+read. No edit/freshness pass inferred. Root normal-stops dedicated engine/UI,
+then12K/OFF completes; seal that evidence before nativeON/Q8/USP controls. Report
+all unrun conditions honestly and continue next model after checklist disposition;
+no owner app closure, broad cleanup, gate lowering or hardware changes.
+
+Ongoing29,4December03:09UTC: root starts own M28qualification. Keep active1K
+results unsealed until normal owned stop/review/export; no interim latency or
+identity23publication. Continue only document/source preparation beside it.
+Current Coder7baseline matrix98groups503configs370seals preserves old objects;
+link new sanitized required-tool prelaunch refusal with null quality, no claim
+unsupported. Nine-item M28record and finite ON/Q8/vision/actual-editor obligations
+stay open;22published observed/0expanded-complete/51targets, no VERSION change.
+
+Ongoing29,4December03:04UTC: continue the owner's autonomous instruction-heavy
+coding campaign with M28Qwen3.5-2BQ6, then separatelyM27. Actual artifact/header
+and own OFF16Ksource/profile/dispatch are adopted; native remains pending.
+Create forwardable v0.13.8model record/nine-item checklist and current indexes/
+campaign logs without changing VERSION, observed22 or complete0. Smaller budget
+is not an intelligence claim. Preserve CPUq8KV102MiB/RS19.265625MiB as capacities,
+own token/template/MTP differences, independent resource gates and real normal
+VSCode/file/edit/history requirements. ON/Q8 and image USP need separate own
+controls; no high/ultra knob or text-only vision unsupported label. Root runs
+actual authority/native/tests; this doc continuation runs none and asks no pause.
+
+Ongoing29,4December02:51UTC: continue the existing model campaign; preserve
+earlier Coder7 UI/FIM-a RAM refusals while recording separately admittedFIM-b.
+Sealed rawPSM proves native marker roles/full-prompt round-trip and valid syntax,
+but unchanged insertion passes6/11isolated groups: set membership raises on
+required unhashable lists/dictionaries. Later forced-tool diagnostic refuses
+RAM7.938961<8.5 before load; routing/quality null. Update model/report/index/
+articles/checklist, retain full12at0/12 and22observed/0expanded-complete.
+Continue M28own2BQ6 source/header/budget review, then M27; no count or completion
+credit from preparation, capacity refusal or this same-model FIM condition.
+
+Ongoing29,4December02:43UTC: continue autonomously under existing all-model goal,
+normal live VSCode requirement and no approval before50distinct identities.
+Coder7 first full12 now12graded/0wholepasses; file/Indic/grade seals adopted,
+normal frontend and separate FIM reject currentRAM before native. Root confirms
+each report checklist row's honest disposition; remaining arms are unrun, not
+complete. Preserve weights/evidence and proceed M28Qwen3.5-2B Q6 own primary
+pins/download/header/geometry/gates, rather than repeating inadmissible8.5GiB
+loads. M27follows, no counts for downloads, no checkpoint-only final.
+
+Ongoing29,4December02:05UTC: checkpoint7088103pushed afterfull408/PS5/audit/
+links/staged832+5byte checks. Continue existing goal immediately: own Coder7
+original-order full12is collecting under fresh exact owned run, no grader or
+second engine. Future FIM/12K/actualContinue/usefulGPU16+KV/Q6 comparisons
+remain pending;22observed/0expanded-complete, no approval/rotation/final yet.
+
 Ongoing29,4December02:03UTC: own Coder7 qualifier sealed009dfef320 and registry
 updated22observed/0expanded-complete, preserving21old identity objects. Four1K
 controls complete/JSONfencesfail;125samples/CPUq8KV476MiB not physical growth.

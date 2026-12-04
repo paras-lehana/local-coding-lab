@@ -1,5 +1,63 @@
 # 2 December 2026 expanded model campaign
 
+4December checkpoint: M28Qwen3.5-2BQ6 now has seven public stopped reports,
+including actual normalContinue and12Ksupplied-context evidence. Registered
+identity23/0expanded-complete; all51targets retained. Supplied facts pass but
+exact citations fail; actualfile6reads/7of9facts/0of8citations. Full12has ten
+numeric whole failures, one import-screened TTL/null and one truncated money/
+null, so no total. Indic strict1/6. GUIREADY1.5s wire, then repeated source reads
+and native500after outgoing history has no user role; cause remains unproved,
+not physicalKVforgetting. Fresh plan's outside-workspace read is not accepted;
+no edits/freshness score. Both owned lifecycle closures normal/no new event.
+12Kactual12256input retains7facts and changed-middle value in23-25s but0literal
+citations/cache0; CPUKV102MiB and f32RS19.27MiB remain capacities. Current
+source suite422PASS32.575s. Continue separate nativeON/Q8/vision/conditional
+cache contrasts and report/checklist disposition before nextM27, without asking
+for continue. Matrix503/370/98 still describes Coder7baseline; laterM35 and M28
+appends remain pending. No model promoted or retired in this checkpoint.
+
+4December03:09UTC: M28native1Kqualification starts with fresh own21-source
+authority; results remain active/unsealed, no interim metrics/count promotion.
+Maintain frozen engine/catalog/profile bytes and source-only independent work.
+Public registry22/0expanded-complete/51targets; Coder7baseline ledger now98groups/
+503configs/370seals preserves all prior candidate objects/rows/seals/80refs.
+New sanitized required-tool refusal remains null quality/no native request;
+FIM/tool follow-up ledger append pending. Stop/review/seal the model before
+publishing qualification metrics; real files/full12/Indic/normalGUI/ON/Q8/vision
+remain required pending arms, not reasons to call the checklist complete.
+
+4December03:04UTC: the [M28Qwen3.5-2BQ6 record](../2026-12-04-qwen35-2b/2026-12-04-qwen35-2b-v0.13.8.md)
+now binds verified artifact/own320tensors, adopted graph/profile and exact
+16K/OFF/GPU25/CPUq8KV serving controls. Native/full-runtime authority/hi are still
+pending; root source checks14private/14portable/4dispatch and public422PASS do
+not count as model inference. IndependentRAM7.5/commit6/freeGPU4096 gates and
+old stops stay fixed; sourceKV102MiB/oneRSrow19.265625MiB are not RSS growth.
+Nine-item checklist remains open for actual source chain/full12/Indic/context/
+normalContinue/finiteON/Q8/vision. Projector668227264B is pinned only; own header/
+image profile/backend/batch/resource proof needed, not textubatch16 copied.
+Observed22/expanded-complete0/all51targets unchanged; VERSION unchanged. M35's
+later rawFIM-b now has6/11isolated groups with valid syntax but set/unhashable
+behavior defect; its full12stays0/12 and UI/tool refusals remain null. No model
+promotion/retirement or intelligence-upgrade claim. Continue freshM28admission,
+then separateM27 while retaining unfinished prior artifacts and controls.
+
+4December02:46UTC: own Coder7 Q4 full12 now all graded,0/12 whole-task
+passes; observed complete coding failure, not output/infra failure. Separate
+file/Indic/full12/memory reports preserve exact per-task results, strict0/6
+Indic/seven fences and fabricated zero-read file answer. Normal Continue is
+configured/owned197-source closure verified, but RAM8.490509<8.5 rejects
+paired native before any UI prompt. Separate FIM attempt rejects8.06744<8.5;
+protocol controls pass, model FIM quality remains null. Report checklist rows
+reviewed with concrete missing/capacity dispositions; expanded-complete stays0,
+published response identities22. No weight retirement or model promotion.
+Own old20-source closure is archived before new dispatch changes. M28Qwen3.5-2B
+Q6 immutable1,574,961,408B download/full SHA verified02:45:12UTC; own320-tensor
+header matches provisional byte-for-byte, no MTP, tied embedding/output. This
+is preparation, not identity23. Next: independently budget/review/test own
+graph/profile/authority, initial OFF16KCPUq8KV qualification, then actual files,
+full12/Indic/context/normal VSCode and finite ON/Q8 contrasts as admitted.
+All prior51 roster targets and unfinished larger-model arms remain explicit.
+
 4December01:51UTC: finite latest-table append published after12metadata tests
 PASS35.450s, independent review and dry/explicit adoption. Current97groups/
 463configs/334seals retain all440prior rows/313seals/97headers/80refs/frozenCSV.

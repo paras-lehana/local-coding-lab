@@ -1,0 +1,203 @@
+{
+  "schema": "coder7-stopped-ui-fim-capacity-v1",
+  "model": "qwen25-coder7b-q4",
+  "profile": "qwen25-coder7b-q4-gpu5-cpukv16k-q8-off-ws5-no-repack",
+  "profile_sha256": "c1fe132f40b18bf7167db5a9bab6f16e7e5af4280c6b2cf5abfedafd261c282b",
+  "source_set_paths": 197,
+  "model_identity_count_added": 0,
+  "ui": {
+    "status": "capacity-rejected-before-native-launch",
+    "frontend": "official-VSCode1.149.0-normal-Continue2.0.0",
+    "frontend_survived_seconds": 65.03099999995902,
+    "client_context_envelope": 12288,
+    "server_intended_context": 16384,
+    "client_max_output_tokens": 2048,
+    "actual_tool_registry": {
+      "read_file": "Automatic",
+      "create_new_file": "Excluded",
+      "run_terminal_command": "Excluded",
+      "file_glob_search": "Automatic",
+      "view_diff": "Automatic",
+      "read_currently_open_file": "Automatic",
+      "ls": "Automatic",
+      "create_rule_block": "Excluded",
+      "fetch_url_content": "Excluded",
+      "request_rule": "Excluded",
+      "read_skill": "Excluded",
+      "search_web": "Excluded",
+      "edit_existing_file": "Excluded",
+      "single_find_and_replace": "Excluded",
+      "grep_search": "Automatic"
+    },
+    "no_mcp_servers": true,
+    "preflight": {
+      "time": 1796351679.4913461,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 8.490509033203125,
+      "commit_limit_gib": 93.92618560791016,
+      "commit_available_gib": 7.095119476318359,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6655.0,
+      "gpu_c": 32.34,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.01"
+    },
+    "load_min_ram_free_gib": 8.5,
+    "model_prompt_count": 0,
+    "native_process_started": false,
+    "i01": null,
+    "i02": null,
+    "i03p": null,
+    "i03_code_edit": null,
+    "i04_freshness": null,
+    "settled_memory_samples": 7,
+    "settled_ram_free_gib": {
+      "min": 8.154193878173828,
+      "max": 8.384246826171875
+    },
+    "normal_owned_gui_closed": true,
+    "owner_apps_closed": false
+  },
+  "fim": {
+    "status": "capacity-rejected-before-native-launch",
+    "preflight": {
+      "time": 1796351893.5368726,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 8.067440032958984,
+      "commit_limit_gib": 93.92618560791016,
+      "commit_available_gib": 6.734169006347656,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6711.0,
+      "gpu_c": 32.41,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.01"
+    },
+    "intended_route": "/v1/completions",
+    "native_process_started": false,
+    "native_role_proof": null,
+    "model_insertion": null,
+    "model_quality_score": null,
+    "harness_controls": [
+      {
+        "case": "reference",
+        "is_model_result": false,
+        "assembly_sha256": "aab02fce1fa800a1a6b12ce6afced39a295ed17750256ecb56fd12526bc6f3cb",
+        "literal_format_pass": true,
+        "isolated_checks_passed": 11,
+        "isolated_checks_total": 11,
+        "status": "isolated-control-reviewed",
+        "isolation_sha256": "15427ecc3cb36b332ab1316068d9e385fb967cc440b73d23fe452fc7aaadbcdd",
+        "namespace_probe_pass": true,
+        "limits": {
+          "wall_seconds_per_process": 20,
+          "cpu_seconds": 10,
+          "address_space_mib": 512
+        }
+      },
+      {
+        "case": "set",
+        "is_model_result": false,
+        "assembly_sha256": "4b258360ac9ca44e2c830a64c6f9db664a0eac3fe1475e376c45393b11133480",
+        "literal_format_pass": true,
+        "isolated_checks_passed": 3,
+        "isolated_checks_total": 11,
+        "status": "isolated-control-reviewed",
+        "isolation_sha256": "96b428569cf5baffb4dffb6485f8585affaa934fc1527d76554e52f44f1d5240",
+        "namespace_probe_pass": true,
+        "limits": {
+          "wall_seconds_per_process": 20,
+          "cpu_seconds": 10,
+          "address_space_mib": 512
+        }
+      },
+      {
+        "case": "copy",
+        "is_model_result": false,
+        "assembly_sha256": "3d753523878710ae6fd07c45c4ae76db050c1ddd3c3f8203a7b20f173684f754",
+        "literal_format_pass": true,
+        "isolated_checks_passed": 4,
+        "isolated_checks_total": 11,
+        "status": "isolated-control-reviewed",
+        "isolation_sha256": "40a266c0684b5bf497bea67db879a10ad8721a719129131f4985e1fc39686c92",
+        "namespace_probe_pass": true,
+        "limits": {
+          "wall_seconds_per_process": 20,
+          "cpu_seconds": 10,
+          "address_space_mib": 512
+        }
+      },
+      {
+        "case": "sorted",
+        "is_model_result": false,
+        "assembly_sha256": "f9e6013113537505237b42b3de5b6e914275f3bcf086e7370c159c3e167066a2",
+        "literal_format_pass": true,
+        "isolated_checks_passed": 3,
+        "isolated_checks_total": 11,
+        "status": "isolated-control-reviewed",
+        "isolation_sha256": "229e445de86828928110cc90da1543eb59ecf3fa5acbc29e3fe21f271e48842e",
+        "namespace_probe_pass": true,
+        "limits": {
+          "wall_seconds_per_process": 20,
+          "cpu_seconds": 10,
+          "address_space_mib": 512
+        }
+      },
+      {
+        "case": "fenced",
+        "is_model_result": false,
+        "assembly_sha256": "318e4aa4690336e043c04ebd498dc2cb961999ef562eba92e369c8240abc1f55",
+        "literal_format_pass": false,
+        "isolated_checks_passed": null,
+        "isolated_checks_total": null,
+        "status": "format-rejected-no-grader-inputs"
+      }
+    ],
+    "protocol_controls": {
+      "tests": 8,
+      "passed": 8,
+      "elapsed_seconds": 0.007,
+      "attribution": "root-observed unittest output, not model inference"
+    }
+  },
+  "deferred_arms": [
+    {
+      "arm": "GPU5-12K-context",
+      "status": "not-tried",
+      "reason": "Same8.5GiB initial RAM gate unavailable in the latest preflight; no repeated load."
+    },
+    {
+      "arm": "GPU5-required-tool256",
+      "status": "not-tried",
+      "reason": "Same8.5GiB initial RAM gate unavailable; source-only diagnostic preserved."
+    },
+    {
+      "arm": "GPU16-CPUq8KV16K",
+      "status": "not-tried",
+      "reason": "Independent source forecast9GiB RAM/7GiB commit/4352MiB GPU; current8.067GiB RAM and6.734GiB commit below forecast. No adoption/native attempt."
+    },
+    {
+      "arm": "Coder7-Q6",
+      "status": "not-tried",
+      "reason": "Own header/placement budget still unqualified; do not borrow Q4 gates or assume fit. Not downloaded."
+    }
+  ],
+  "new_monitored_event": false,
+  "hardware_stability_claim": false,
+  "expanded_checklist_complete": false,
+  "editor_quality_score": null,
+  "weighted_campaign_score": null,
+  "evidence_sha256": {
+    "ui-refusal": "ac4b00353eaf167b0c04e4a99ed26b8ec56ca437f9e05acb95a02e5865a410fb",
+    "fim-refusal": "d81fa17012ab903f48b46ba0176511b222c3b0042b12032a141a0ec87880f13f",
+    "gui-launch": "4762657f170e2475b318a588c5841ac4257632af72751afa819dd16ce519443d",
+    "gui-close": "e5b9e7f5f64f45bda6cabbcf0476e2aca0ddd12bbf844010f2d52a04242bef6c",
+    "tool-policy": "8945af6c0598d9681e234997029b84ddf12d94df3df23bf64dbf33510966fe2e",
+    "settled-memory": "a88ba262207aebe7e57bac93f19687cf3d8501af7a8c11ea9008f87f76dac9a5",
+    "inventory": "3de35fb23dfba730bdf9af9e3d392f7180ec0d17e40a77cd6937f8beda81912c",
+    "source-admission": "7a1a282ce68eafe99f34dc8650807f0aaca37447bc0f81e0ae6fbcd9145c772d",
+    "ide-admission": "3bb7f1d61993e3d20416b1a62d6dbd7a8f6ebc1cbc42f24ec4e928c4947beb5e"
+  },
+  "limitations": "Actual source/UI setup and two resource refusals are evidence, not model quality failures or successful editor use. FIM controls are maintainer-authored. Weight/runtime identities remain in own qualification report. No lowered gates, broad cleanup, owner-app closure or hardware changes."
+}

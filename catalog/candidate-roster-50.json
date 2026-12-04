@@ -3,7 +3,7 @@
   "review_date": "2026-12-04",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "22 observed trained identities and29 unobserved targets in51 source-pinned candidates; quants/configs/downloads/admission rejections do not add identities. Target remains at least50 distinct inference-tested identities.0expanded checklists complete; this roster is not launch authorization.",
+  "counting_note": "23 observed trained identities and28 unobserved targets in51 source-pinned candidates; quants/configs/downloads/admission rejections do not add identities. Target remains at least50 distinct inference-tested identities.0expanded checklists complete; this roster is not launch authorization.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -1336,8 +1336,8 @@
       "roster_id": "M28",
       "trained_checkpoint_id": "Qwen/Qwen3.5-2B",
       "name": "Qwen3.5-2B",
-      "status": "not-tried",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "Qwen/Qwen3.5-2B",
         "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
@@ -1377,8 +1377,8 @@
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/tasks/2026-12-04-qwen35-2b/2026-12-04-qwen35-2b-v0.13.8.md",
+      "evidence_reference": "reports/2026-12-04-qwen35-2b-q6-gpu25-cpukv16k-qualification.json"
     },
     {
       "roster_id": "M29",
