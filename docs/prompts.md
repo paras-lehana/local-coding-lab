@@ -1,5 +1,21 @@
 # Prompt log — Local Coding Lab
 
+Ongoing29,4December continuation: user says "i told you you always continue
+your plan, dont wait for me" and requires actual normal liveVSCode checks,
+report/checklist review before rotation and no further approval before50
+distinct response-observed trained identities. OFF ledger now602configs/467seals/
+99groups; registry23/0complete remains unchanged. All finite M28conditions are
+reported/rejected for promotion, with explicit pending coverage. Next M27
+begins with independently verified existing Q8 instead of another Q6 download;
+no inference or extra identity claimed yet. Continue public checkpoint then
+minimal own integration and live tests under unchanged ownership/event/stops.
+
+4December continuation: root completes finite M28ON/CP2/Q8 comparisons and
+actual isolated-code checks, preserving strict failures, absent sources and
+remaining checklist gaps. Normal VSCode evidence remains part of each model;
+API results never substitute. Current23distinct response-observed identities,
+not a50-model completion. No further approval or continue request is made.
+
 Continuation: maintain autonomous plan and actual normal VSCode checks;
 owner requires report/checklist disposition before rotation and50distinct
 response-observed identities before further approval questions. Root seals

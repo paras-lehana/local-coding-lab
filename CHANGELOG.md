@@ -2,11 +2,24 @@
 
 ## 0.13.8 - 2026-12-04 (campaign in progress)
 
+- Publish M28 OFF baseline ledger:99 groups/602 configurations/467 seals,
+  preserving all506 prior rows/373 seals,80 references and historical CSV.
+  Two untried editor rows have no measured seals. ON/CP2/Q8 append remains
+  separate; all finite reports/checklist areas are reviewed without claiming
+  complete expanded coverage. Next M27 uses its independently verified existing
+  Q8 artifact before conditional Q6, avoiding another model download.
+
+- Qualify own Q8_0 artifact/header/22-source lifecycle under independent memory
+  gates, preserving Q6OFF/ON/CP2. Hi0.203s and supplied facts retained, but file
+  answer falsely claims6reads after0calls. Selected unchanged TTL0/34 and
+  merge3/8 fail whole contracts.26-source root review,28focused controls and
+ 426public tests PASS32.184s; first-three stopped export binds69small inputs.
+  No full12score, quality promotion or extra trained identity.
 - Measure the separate Q6/OFF two-checkpoint control at1K/12K input. Native
   restores1025/12252tokens on identical repeats; middle edits need full replay.
   Actual19.266MiB snapshots match the source forecast; physical KVgrowth stays
   null. Facts remain7/7 and literal citations0/6.28focused/426public tests pass;
-  stopped sanitized export/ledger append pending, no promotion.
+  stopped sanitized exports sealed; ledger append pending, no promotion.
 - Register distinct Qwen3.5-2B Q6 as observed identity23 with its own320-tensor
   contract/GPU25/CPUq8KV16K/OFF profile. Seal1K/12K supplied-context, actual-file,
   full12coding, Indic and real normalContinue records. Supplied7/7facts coexist
@@ -19,7 +32,8 @@
 - Complete Coder7's twelve coding grades0/12 and separate FIM6/11behavior
   groups; retain genuine UI/FIM/tool RAM refusals. Append its six-source baseline
   ledger without changing prior97candidate objects/463rows/334seals/80references:
-  later FIM/memory/tool-refusal append now506configs/373seals/98groups. M28 rows remain pending.
+  later FIM/memory/tool-refusal append reaches506configs/373seals/98groups
+  before the newer M28 baseline append above.
 - Add nativeON profile preserving original OFF bytes/whole proofs. Hi and file
   contrast retain file defects; TTL0/34, JS empty at T0/2048,T0.6/2048 and8192.
   Preserve the separate prelaunch RAM refusal and null incomplete quality. Q8

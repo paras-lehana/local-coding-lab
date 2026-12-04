@@ -17,15 +17,20 @@ all7facts survive, exact citations fail and repeated prompts reprocess the input
 The separate nativeON contrast now preserves the same file-fact/citation defects
 in50.141s versus10.953s with thinking off. Its reviewed TTL code passes0/34checks;
 merge remains output-limited without final code, including a separate8192-output
-diagnostic. These incomplete answers stay unscored. Q8 is fully downloaded and
-hash-verified; native precision/cache/vision checks remain pending. CPUq8KV102MiB
+diagnostic. These incomplete answers stay unscored. The separate
+[Q8 screen](reports/2026-12-04-qwen35-2b-q8-hi-context1k-file.json) loads and
+answers hi in0.203s, but reads0files while claiming6. Its selected unchanged
+coding answers pass0/34TTL and3/8merge checks; no whole pass or full12score.
+Q8 retains supplied1K/12K facts but still fails literal citations. Vision and
+further optional placements remain untried. CPUq8KV102MiB
 and one recurrent row19.265625MiB are capacities, not measured physical growth.
 
 The separate two-checkpoint control now restores identical1K/12K inputs:
 1025/12252tokens reused. At12K, native prefill is17.91s cold and43ms on repeat;
 middle edits still reprocess and literal citations remain wrong. Native logs
 report19.266MiB per saved recurrent state. This helps reuse, without increasing
-context capacity or proving physical KVgrowth. Its sealed export is pending.
+context capacity or proving physical KVgrowth. Its [1K](reports/2026-12-04-qwen35-2b-q6-cp2-context1k.json) and
+[12K](reports/2026-12-04-qwen35-2b-q6-cp2-context12k.json) exports are sealed.
 
 The preceding [Coder7 record](docs/tasks/2026-12-04-qwen25-coder7/2026-12-04-qwen25-coder7-v0.13.7.md)
 retains0/12whole coding passes, separate FIM6/11behavior groups and its genuine
@@ -40,15 +45,16 @@ prerequisite. The native server and dedicated editor stop normally; no new
 monitored event. This is evidence of integration and specific limitations,
 not a production recommendation. That check preceded Coder7 and Qwen3.5-2B.
 
-The [configuration matrix](docs/experiment-matrix.md) now records 506
-configurations and 373 sealed attempts across 98 artifact/configuration groups;
+The [configuration matrix](docs/experiment-matrix.md) now records 602
+configurations and 467 sealed attempts across 99 artifact/configuration groups;
 23 distinct trained identities have published response evidence, and zero expanded
 model checklists are complete. Older dated counts below are historical. The
-[newest later Coder7 append](reports/2026-12-04-experiment-tables-coder7-later-v1/index.md)
-adds the later FIM memory/insertion and distinct tool-refusal rows while preserving
-all503previous configurations,370seals,candidate headers and80references;
-untried checks have no measured seals. M28's newer reports still need their own
-finite ledger append; registry counts and configuration coverage are separate.
+[M28 baseline append](reports/2026-12-04-experiment-tables-m28-off-v1/index.md)
+adds96 configurations/94 seals while preserving all506 previous configurations,
+373 seals, candidate headers and80 references. Two untried editor checks have
+no measured seals. Separate ON/CP2/Q8 ledger rows remain pending; their sealed
+reports and full condition table are linked in the model record. Registry
+counts and configuration coverage are separate.
 
 **Earlier checkpoint (4December IST):** [Thinking2507 Q6](docs/tasks/2026-12-04-qwen3-thinking2507/2026-12-04-qwen3-thinking2507-v0.13.6.md)
 is observed identity21. Hi completes2.375s, but uncapped2048/8192 coding has no

@@ -1,5 +1,19 @@
 # Models: results, configurations and individual records
 
+Current ledger: [99groups/602configurations/467sealed attempts](experiment-matrix.md),
+23 response-observed trained identities and0complete expanded checklists.
+The M28OFF append preserves every prior506row/373seal and80references;
+separate ON/CP2/Q8 matrix append remains pending despite sealed model reports.
+Earlier dated counts below are retained historical snapshots.
+
+4December finite M28 follow-up: [Q8 hi/1K/file](../reports/2026-12-04-qwen35-2b-q8-hi-context1k-file.json)
+is natively observed, not a new trained identity. Actual file reads0/claimed6;
+selected isolatedTTL0/34 andmerge3/8, supplied1K/12K facts7/7 but paths0/6.
+No precision benefit or promotion. Separate [Q6CP2 12K](../reports/2026-12-04-qwen35-2b-q6-cp2-context12k.json)
+really restores12252prefix tokens on identical replay; middle edits reprocess.
+NativeON also tested, including8192-output empty final. Vision/editor edits
+and broader expanded coverage stay incomplete; no pending arm is counted done.
+
 Previous [Coder7 Q4 record](tasks/2026-12-04-qwen25-coder7/2026-12-04-qwen25-coder7-v0.13.7.md)
 establishes identity22. Own16KCPUq8KV476MiB/GPU5: hi2.781s, inline1K facts
 correct inside unwanted fences;
@@ -55,8 +69,8 @@ behavior/human translation remain pending, no all8score. The
 [12Kcontrol](../reports/2026-12-04-qwen35-2b-q6-gpu25-cpukv16k-context12.json)
 measures12256input: three7/7fact/0of6citation JSONs, correct edit/UNKNOWN,
 25.078/23.578/23.063s controller, allcache0. Append-only file turns separately
-cache658/927/1301tokens. Q8 is downloaded/full-hash verified but not loaded;
-its quality, vision and conditionalcache arms remain pending. The nativeON API
+cache658/927/1301tokens. Q8 and CP2 are now measured in the finite follow-up
+above; vision and further placements remain pending. The nativeON API
 contrast does not fix or replace the earlier failed normal GUI workflow.
 Gates remain RAM7.5/commit6/freeGPU4096; no promotion or retirement.
 

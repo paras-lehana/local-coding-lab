@@ -11,6 +11,15 @@ the large-model throughput claims in the articles.
 
 ### 3 December: measured speed, memory and accuracy
 
+4December follow-up: the earlier Q8 acquisition-only and checkpoint-pending
+notes below describe their dated state. The following stopped measurements
+supersede those statuses without changing the original article claims.
+
+| Learning source | Claim or question | Local evidence | Correction/limit | Next useful check |
+|---|---|---|---|---|
+| Qwen3.5-2B own Q8 precision screen | Does higher weight precision repair syntax, file grounding or coding? | [Own Q8 file screen](reports/2026-12-04-qwen35-2b-q8-hi-context1k-file.json): hi0.203s, supplied facts7/7 but literal paths0/6; actual-file0reads while claiming6. [Unchanged isolated code](reports/2026-12-04-qwen35-2b-q8-context12-coding-pair.json): TTL0/34, merge3/8; neither whole task passes | Exact seed/condition only; Q6 OFF actually read6files. Q8 is no guarantee of correct code, source use or absent-fact verification. No extra trained identity or full12 score | Reject this finite2B candidate for promotion; preserve vision/editor/context gaps and proceed to an independently qualified candidate |
+| Qwen3.5-2B Q6 recurrent checkpoints | Can RAM state snapshots reduce repeated prefill while preserving supplied facts? | [CP2 12K](reports/2026-12-04-qwen35-2b-q6-cp2-context12k.json):12252of12256 input tokens reused, native prefill17.908830s cold/0.043340s repeat. One serialized state19.266MiB; facts7/7, paths0/6. Middle edit reprocesses | Logical cached tokens and serialized state bytes do not measure physical KV growth. Default snapshots are too late for this changed prefix. State reuse does not deliver missing files, extend16K or survive shutdown | Keep earlier Dhir/4B geometry-specific findings distinct; test useful checkpoint placement on stronger candidates instead of assuming larger cache fixes reasoning |
+
 | Learning source | Claim or question | Local evidence | Correction/limit | Next useful check |
 |---|---|---|---|---|
 | Qwen3.5-2B Q6 nativeON actual-file contrast | Does enabling native thinking repair instruction-file facts or citations? | Same16K/GPU25/CPUq8KV: [OFF](reports/2026-12-04-qwen35-2b-q6-file.json)6reads/4turns/10.953s versus [nativeON](reports/2026-12-04-qwen35-2b-q6-nativeon-hi-file.json)7reads/5turns/50.141s. Both retain7/9inner facts,0/8per-field citations, forbidden fences, wrong cache/Hindi and an honest unsorted inventory. ON hi4.969/2.281s,109output each/cache0 | NativeON has its own open suffix but no trained high/ultra effort.2048output is per request/tool turn;600seconds covers the whole file workflow. Longer reasoning did not repair these file defects. No ON coding aggregate or normal-GUI fix follows;102MiBKV/19.27MiBRS remain capacities | Q8 is verified-download only; measure its own matched quality before making a precision claim. Keep earlier GUI failure and remaining vision/cache/editor gaps visible; no model promotion or completed checklist |

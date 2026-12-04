@@ -1,5 +1,39 @@
 # Task log — Local Coding Lab
 
+05:27UTC continuation: OFF ledger adoption succeeds with99groups/602configs/
+467seals; all506prior rows/373seals,80references and historical CSV retained.
+Q8 follow-up f2af41 binds61inputs/eight controlsPASS.003s and literal TTL0/34,
+merge3/8 unchanged isolated outcomes. All nine finite M28report areas reviewed;
+reject promotion, retain expanded-complete:false and all untried coverage.
+ON/CP2/Q8 additive ledger source is preparing separately. M27own Q8 exists:
+811843840B/fullSHA0ad885ff verified05:15:24UTC, immutable publisher/quant/source
+snapshots captured. All320own header rows reviewed:24blocks/18recurrent6attention,
+hidden1024/FFN3584,133F32/187Q8_0,tied output/noMTP. Existing artifact reuse changes
+planned Q6-first to Q8-first; Q6conditional/not-tried. No M27native response or
+identity24 yet. Complete Q8checkpoint first, then own graph/dispatch/fresh
+authority/native and normal VSCode. No engine or retirement; apps remain open.
+
+Stopped checkpoint validation:426offline tests PASS35.582s after baseline
+ledger publication; five PowerShell scripts parse. Public audit1251files/0findings;
+inline Markdown1588local targets/0failures. Prior Q8graph/private28controls,
+CP2/Q8stopped-export8each and OFFmapper12controls remain recorded separately.
+Publication will additionally verify staged sealed bytes and changed Python;
+these checks are not native quality or hardware-stability evidence.
+
+05:09UTC recovery progress: CP2 final exports47708a/cd3532 published with
+35inputs/18native checkpoint events each, final labelnominal_context_target
+separate from actual1029/12256. Q8ownsource adopted after retained pre-mutation
+missing-test-snapshot refusal; freshb binds old test to9df4cef.28privatePASS.166s,
+426publicPASS32.184s, own26-review/22-engine authority. All5native Q8runs now
+normal-stopped/no new event:hi/1K/file/TTLmerge/12K. First-three exportff9ead36
+sealed after8controlsPASS.005s/69inputs: actual file0reads/false6claims, not
+source-backed null absence. Rootwhole-read both original coding finals and
+all34+8isolated outcomes:TTL0/34missingclockconstructor,merge3/8clone/filter
+failures. TTLtime/typing imports accepted here, earlier screen suspicion
+corrected. No full12/pairtotal.12Kfacts7/7/cites0/6/cache0, edit/UNKNOWN pass;
+coding/12Ksanitized export preparing. OFFledger12controls PASS181.325s; fresh
+96row/94seal stager active, canonical remains506/373/98. No native or retirement.
+
 04:52UTC CP2 follow-up: fresh authority admits8.801510GiBfreeRAM/8.157158commit
 and6774MiBfreeGPU, original history retained.1K and12K both normal-stopped/no
 new event, all final answers reviewed. Actual19.266MiB checkpoint restores

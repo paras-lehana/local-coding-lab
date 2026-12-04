@@ -148,7 +148,9 @@ class OwnTwoBGraphTests(unittest.TestCase):
 
     def test_only_exact_model_identity_is_supported(self):
         self.assertEqual(contract.model_contract("qwen35-2b-q6")["bytes"], 1574961408)
-        for name in (None, True, [], "qwen35-2b", "qwen35-2b-q8", "qwen35-4b-q6"):
+        self.assertEqual(contract.model_contract("qwen35-2b-q8")["bytes"], 2012012800)
+        self.assertEqual(contract.model_contract("qwen35-2b-q8")["reviewed_header_json_sha256"], contract.Q8_HEADER_JSON_SHA256)
+        for name in (None, True, [], "qwen35-2b", "qwen35-2b-q8-on", "qwen35-4b-q6"):
             with self.subTest(name=name), self.assertRaises(ValueError):
                 contract.model_contract(name)
 

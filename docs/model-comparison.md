@@ -1,5 +1,20 @@
 # Current model comparison
 
+**4December finite tuning follow-up:** own M28
+[Q8](../reports/2026-12-04-qwen35-2b-q8-hi-context1k-file.json) uses the same
+Q6OFF/CP0 inference arguments, independent larger-weight gates and22-source
+authority. Hi0.203s; supplied1K/12K facts7/7 but literal citations0/6. Actual
+file query reads0sources while falsely claiming all6; onlyapi_key=null matches
+the fixed rubric, which is no proof of source absence. Selected unchanged
+TTL0/34 and merge3/8 both fail whole contracts in isolation; no full12score.
+No useful precision improvement or production promotion is observed.
+[Q6CP2 at12K](../reports/2026-12-04-qwen35-2b-q6-cp2-context12k.json) restores
+12252of12256input tokens on repeat; native prefill17.91s cold/43ms repeat.
+Middle edits reprocess and citations remain wrong.19.266MiB checkpoint logs
+are serialized states, not physical KVgrowth. Earlier nativeON retains file
+defects and fails to deliver merge even at8192output. These are distinct
+configurations of the same identity23, with zero expanded-complete checklists.
+
 **Previous distinct candidate:** [Coder7 Q4](tasks/2026-12-04-qwen25-coder7/2026-12-04-qwen25-coder7-v0.13.7.md)
 is identity22. GPU5/CPUq8KV16K hi2.781s; inline retrieval preserves facts/citations
 inside forbidden fences, but actual-file probe performs zero reads and invents
@@ -26,7 +41,7 @@ load; no request/read/result, routing and quality null rather than unsupported.
 Larger context/useful GPU16/Q6 arms remain unrun;
 no floors are lowered. No precision-cause, promotion, retirement,
 expanded-completion or campaign composite claim follows.
-The later three-row FIM/refusal append now has98groups/506configs/373seals;
+That historical three-row FIM/refusal append has98groups/506configs/373seals;
 51targets and0expanded-complete remain distinct. All503previous rows and
 370previous seals remain unchanged.
 
@@ -72,9 +87,9 @@ no all8score. [12Kcontext](../reports/2026-12-04-qwen35-2b-q6-gpu25-cpukv16k-con
 measures12256input,7/7facts and0/6literal citations on all3JSONvariants, correct
 edit/UNKNOWN;25.078/23.578/23.063s controller,allcache0/two full reprocess logs.
 Append-only API file turns separately reuse658/927/1301tokens. Fixed102MiBCPUKV/
-19.27MiBRS do not prove physical growth. Q8 is downloaded/full-hash verified,
-not loaded or quality-tested. Vision/conditionalcache controls and further ON
-coverage remain pending; nativeON does not fix the observed GUI failure.
+19.27MiBRS do not prove physical growth. Q8 and the two-checkpoint replay
+control are now measured in the finite follow-up above; neither fixes quality.
+Vision/further placements remain pending; nativeON does not fix the GUI failure.
 Fresh gates stay RAM7.5/commit6/freeGPU4096;
 no recommendation, precision-cause claim or completed model checklist. All51targets retained.
 

@@ -1,5 +1,14 @@
 # 2 December 2026 expanded model campaign
 
+4December finite continuation: M28Q6 nativeON, Q6CP2 and Q8screens now run.
+ON retains file defects and gives no merge final even at8192output. CP2 logs
+19.266MiB states and restores identical1K/12K prefixes, but middle edits replay
+and citations fail. Q8file falsely claims6reads after0calls; selected isolated
+TTL0/34 andmerge3/8 fail whole contracts. No useful quality gain/promotion.
+Q8/CP2source/tests and first stopped reports are reviewed; finite remaining
+exports/ledger append/checklist disposition precede nextM27. Registry23/0,
+all51targets retained. Historical progress notes below are dated snapshots.
+
 4December checkpoint: M28Qwen3.5-2BQ6 now has seven public stopped reports,
 including actual normalContinue and12Ksupplied-context evidence. Registered
 identity23/0expanded-complete; all51targets retained. Supplied facts pass but
