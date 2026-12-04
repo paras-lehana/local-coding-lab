@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 20,
+  "declared_observed_identity_count": 21,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -733,6 +733,42 @@
         "scope": "Exact artifact fully verified in own actual native authorization."
       },
       "model_report": "docs/tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "Qwen/Qwen3-4B-Thinking-2507",
+      "display_name": "Qwen3-4B-Thinking-2507 Q6_K",
+      "stage": "response_observed",
+      "artifact_sha256": "1e849aece19183640fb2a0401e14e28cab540e67f28d495879b04ad5a94a2b16",
+      "evidence_reference": "reports/2026-12-04-qwen3-thinking2507-q6-gpu16k-cap512-ttlmerge.json",
+      "evidence_sha256": "66b035d0ea11f442d50991ef32b85638d798bd094fd263dd530a02ca0cdde624",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Two complete selected coding answers reviewed and isolated; both fail whole contracts. Actual response is not a full checklist or quality pass.",
+      "source": {
+        "repo": "Qwen/Qwen3-4B-Thinking-2507",
+        "revision": "768f209d9ea81521153ed38c47d515654e938aea",
+        "url": "https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/tree/768f209d9ea81521153ed38c47d515654e938aea",
+        "license": "apache-2.0",
+        "architecture": "qwen3",
+        "scope": "Reviewed publisher snapshot; not proof of exact conversion-input training revision."
+      },
+      "tested_artifact": {
+        "repo": "unsloth/Qwen3-4B-Thinking-2507-GGUF",
+        "revision": "f40adb104d4d44aee52f398b60597c5866a973a3",
+        "url": "https://huggingface.co/unsloth/Qwen3-4B-Thinking-2507-GGUF/tree/f40adb104d4d44aee52f398b60597c5866a973a3",
+        "files": [
+          {
+            "filename": "Qwen3-4B-Thinking-2507-Q6_K.gguf",
+            "bytes": 3306261632,
+            "expected_sha256": "1e849aece19183640fb2a0401e14e28cab540e67f28d495879b04ad5a94a2b16"
+          }
+        ],
+        "total_bytes": 3306261632,
+        "scope": "Full artifact hash verified in own normally stopped native-run authority."
+      },
+      "model_report": "docs/tasks/2026-12-04-qwen3-thinking2507/2026-12-04-qwen3-thinking2507-v0.13.6.md",
       "checklist_complete": false,
       "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
       "checklist_status": "incomplete"

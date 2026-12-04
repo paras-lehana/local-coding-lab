@@ -1,9 +1,30 @@
 # 2 December 2026 expanded model campaign
 
+4 December 01:24 UTC: the normal Instruct2507 GPU10/CPUq8KV 16K editor run
+has stopped and its dedicated window closed normally. I01 READY 19.657s;
+I02 six actual reads/final 229.628s with nine reviewed facts correct but
+unsorted required inventory. I03P finishes 202.823s, reads only implementation
+and probe and skips the linked instruction sources; its falsy-value prose and
+tests contradict. I03 saved edit and I04 freshness remain not-tried after that
+failed prerequisite. No new monitored event, owner app closure or promotion.
+The [model record](../2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
+now reviews all nine checklist items with explicit gaps before rotation. Its
+separate stopped GPU10 qualifier is sealed, four correct 1K controls, 120 memory
+samples and fixed 1,224 MiB CPU KV capacity. Physical occupied-KV growth remains
+unmeasured. The table now contains 97 groups/440 configurations/313 seals,
+preserving all prior 412 rows/290 seals and 80 references. Five not-run follow-up
+rows have no measured seal. Counts remain 21 observed identities/zero complete
+expanded checklists/51 roster targets. Next distinct candidate is independently
+budgeted Qwen2.5-Coder-7B-Instruct Q4, with conditional Q6/FIM/placement tests;
+download and header verification do not count as its response yet.
+
 4December22:21UTC:20th actual model is4B-Instruct2507 Q6/GPU37/q8KV16K. Five
 jobs stopped normally:1K/12K all7/7facts+6/6citations, but file3/6reads/4of9facts/
 1of8grounded; full12allcomplete/0whole passes; Indic3/6strict/codefix5/9. Five
-numeric reports and per-model checklist adopted; actual normal VSCode next.
+numeric reports and per-model checklist adopted. Actual normal VSCode opens
+64.750s, but paired native admission rejects6.192GiBcommit<7.5 beforeprompt;
+sixth report records nullquality/normal ownedclose. Next distinctThinking2507
+Q6 is downloading under exactpins; no new observed identity fromdownload.
 Keep0expanded-complete/51targets/361configs239ledgerseals distinct. Original
 1.7B cap512 reported; neither checkpoint promoted. Retain artifacts for pending
 useful quant/context arms; no deletion merely because a report exists.

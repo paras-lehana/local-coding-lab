@@ -1,10 +1,23 @@
 # Fifty-model autonomous campaign
 
+4DecemberIST,23:32UTC continuation: Thinking2507 is actual observed identity21
+(M30), not another quant of Instruct2507. Cap512 delivers two whole-task failures
+(TTL4/34,merge5/8); uncapped2048/8192 length/empty finals remain null. Original1K
+qualification output-limits; full12/files/Indic/real editor still incomplete.
+Separate Instruct CPU16K qualifies four1K controls; normal editor opens63.531s
+but RAM8.857GiB<9.25 rejects before load. Normal owned close retained, no owner
+apps closed.21observed/0expanded-complete/51targets;30targets still unobserved.
+Matrix412configs/290seals, newer thinking/editor rows pending. Independently
+budgeted GPU10/CPUq8KV16K source packet and next Coder7 plan prepared, unrun.
+Review each report checklist before rotation; gaps stay open and no retired
+artifact is called experimentally complete merely because it is documented.
+
 22:21UTC continuation:4B-Instruct2507 supplies actual identity20 (M31), with
 all five native baseline jobs reported. Inline1K/12Kfacts/citations pass;
 actualfile3/6reads/4of9facts/1of8grounded, full12allcomplete/0whole passes.
 31of51roster targets remain without observed inference;0expanded-complete.
-Actual normal VS Code qualification is next; source preparation is not a UI
+Actual normal VS Code opens64.750s; paired native admission rejects6.192GiB
+commit<7.5 before any prompt. No UIqualityscore; source preparation is not a UI
 pass. Original1.7B cap512 also reported with9numericfailures/3nulloutcomes.
 Retain exact artifacts for explicit pending arms; continue without owner approval.
 

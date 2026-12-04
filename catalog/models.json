@@ -585,6 +585,19 @@
       "architecture": "qwen3",
       "status": "3Dec2026 physical-E full-hash-verified artifact and parsed-header source review; native admission/inference/coding/IDE unrun. Catalog presence is not a model response.",
       "thinking": "Original switchable checkpoint; initial native false/off only"
+    },
+    "qwen3-4b-thinking2507-q6": {
+      "name": "Qwen3-4B-Thinking-2507-Q6_K",
+      "repo": "unsloth/Qwen3-4B-Thinking-2507-GGUF",
+      "revision": "f40adb104d4d44aee52f398b60597c5866a973a3",
+      "filename": "Qwen3-4B-Thinking-2507-Q6_K.gguf",
+      "bytes": 3306261632,
+      "sha256": "1e849aece19183640fb2a0401e14e28cab540e67f28d495879b04ad5a94a2b16",
+      "upstream": "https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/tree/768f209d9ea81521153ed38c47d515654e938aea",
+      "license": "apache-2.0",
+      "architecture": "qwen3",
+      "status": "Exact Q6 artifact downloaded/full-hash verified4DecemberIST; own398-tensor/header/template reviewed. Native admission, response, quality and editor validation remain untried.",
+      "thinking": "Separately trained thinking-only2507 checkpoint; own open-think template and empty kwargs, no off/high/ultra switch"
     }
   }
 }

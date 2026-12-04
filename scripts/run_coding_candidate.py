@@ -39,7 +39,7 @@ BUDGET_FULL12 = frozenset({"intervals", "ttl_lru", "dag", "csv_stream", "schedul
 
 
 def reasoning_budget_option(args: argparse.Namespace, profile: dict | None = None):
-    """One finite original1.7B ON512 diagnostic; no default wire/source changes."""
+    """Finite own1.7B/new4B-Thinking ON512 arms; default wire is unchanged."""
     value = getattr(args, "reasoning_budget_tokens", None)
     if value is None:
         return None
@@ -53,6 +53,11 @@ def reasoning_budget_option(args: argparse.Namespace, profile: dict | None = Non
             or frozenset(selected) not in allowed
             or getattr(args, "greeting_max_tokens", 64) != 1024):
         raise ValueError("Prepared512 cap requires TTL+merge or all12,2048output/1200s,T0/seed73 and uncapped1024 hi")
+    if profile is not None and profile.get("model") == "qwen3-4b-thinking2507-q6":
+        if (profile.get("qwen3_dense_control") != "thinking2507-gpu16k-q8-on"
+                or profile.get("template_kwargs") != {}):
+            raise ValueError("Prepared512 override requires own4B-Thinking2507 GPU16K always-thinking profile")
+        return value
     if profile is not None and (profile.get("model") != "qwen3-1.7b-q6"
             or profile.get("qwen3_dense_control") != "gpu16k-f16-on"
             or profile.get("template_kwargs", {}).get("enable_thinking") is not True):
@@ -436,7 +441,7 @@ def main(argv: List[str] | None = None) -> int:
     parser.add_argument("--max-tokens", type=int, default=2048)
     parser.add_argument("--greeting-max-tokens", type=int, default=64)
     parser.add_argument("--reasoning-budget-tokens", type=int,
-                        help="Finite own1.7B nativeON512 per-block diagnostic; no field when absent")
+                        help="Finite own1.7B/new4B-Thinking nativeON512 per-block diagnostic; no field when absent")
     parser.add_argument("--temperature", type=float, default=0)
     parser.add_argument("--seed", type=int, default=73)
     try:

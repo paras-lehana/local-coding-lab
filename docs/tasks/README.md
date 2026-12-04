@@ -6,6 +6,7 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
+|2026-12-04|Qwen3-4B Thinking2507 Q6|21st observed identity; cap512 TTL4/34,merge5/8 both fail; uncapped2048/8192 no finals; context/sampler/files/editor gaps explicit|[Model record](2026-12-04-qwen3-thinking2507/2026-12-04-qwen3-thinking2507-v0.13.6.md)|
 |2026-12-03|Qwen3-0.6B Q8 capacity control|Artifact/header/source and static CPU subset verified; CUDA/CPU/private hard384 admissions reject before inference; expanded checklist open|[Model record](2026-12-03-qwen3-dense/qwen3-06b-q8.md)|
 |2026-12-03|Qwen3-1.7B Q6 dense control|OFF full12complete/0passes; ONuncapped0finals; cap5129numericfailures/3nulls. Normal VSCode pre-load capacity rejection; checklist gaps explicit|[Model record](2026-12-03-qwen3-dense/qwen3-17b-q6.md)|
 |2026-12-03|Qwen3-4B Instruct2507 Q6|20th observed identity; GPU37/q8KV16K1K/12Kfacts/citations pass, file3/6reads/4of9facts; all12codecomplete/0passes, Indic3/6; actualeditorpending|[Model record](2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)|

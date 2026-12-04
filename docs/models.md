@@ -1,12 +1,34 @@
 # Models: results, configurations and individual records
 
+**Current editor follow-up:** [Instruct2507 Q6](tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
+GPU10/CPU q8KV 16K now reaches actual Continue. Greeting READY 19.657s;
+six successful file reads/final 229.628s, nine reviewed facts correct but
+inventory ordering fails. The coding plan finishes 202.823s with only two of
+seven required tool-read sources; skips the router and contradicts its tests.
+Actual saved edit and changed-file recovery are not tried after the failed
+prerequisite. Native/editor stop normally, no new monitored event; no promotion
+or trained-identity increment. The standalone record reviews all nine checklist
+items honestly before transition to coding-trained Qwen2.5-Coder-7B.
+
+**Current21st identity:** [Thinking2507 Q6](tasks/2026-12-04-qwen3-thinking2507/2026-12-04-qwen3-thinking2507-v0.13.6.md)
+has a2.375s API greeting, but uncapped2048/8192 selected code has no final;
+512block cap delivers TTL4/34 and merge5/8, both failed whole contracts.
+Original1Kcontext is output-limited. LaterGPU10/CPUq8KV with publisher sampling
+finishes cold1K in288.813s but repeat deadlines601.906s; edit/omission unrun,
+normal stop/no new monitored event. Its own UI prerequisite fails; no editor
+prompt. ActualCPU KV1224MiB, GPU weights1015.07MiB; physical KV growth unmeasured.
+Separate Instruct CPU16K qualifies four1K controls with1224MiB
+q8KV, but settled normal editor fails9.25GiB RAM admission at8.857GiB, no prompt.
+21observed/0expanded-complete;51targets,440configs/313seals remain separate.
+
 **Latest20th identity:** [Qwen3-4B-Instruct-2507 Q6](tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
 GPU37/q8KV16K completes hi,1K/12K, files, Indic and full12. Inline controls each
 7/7facts+6/6citations; actual tool workflow3/6reads,4/9facts,1/8grounded; coding
-12complete/0whole passes. Indic3/6strict,codefix5/9. Actual normal-editor test is
-next, no promotion/expanded completion. Original1.7B cap512 also now reports
+12complete/0whole passes. Indic3/6strict,codefix5/9. Actual normal editor opens;
+paired native admission rejects6.192GiBcommit<7.5 before any prompt, no score.
+No promotion/expanded completion. Original1.7B cap512 also now reports
 10complete/9numericfailures/3nulloutcomes. Counts20observed/0expanded-complete;
-51targets and361configs/239ledgerseals are separate historical counters.
+51targets and412configs/290ledgerseals are separate counters.
 
 **Latest original1.7B:** [own Q6 record](tasks/2026-12-03-qwen3-dense/qwen3-17b-q6.md)
 records all12complete coding answers/0whole passes,6/6actual instruction sources

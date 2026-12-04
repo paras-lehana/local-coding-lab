@@ -332,6 +332,52 @@ class ContextLadderTests(unittest.TestCase):
             self.assertTrue(args.extended_diagnostic)
             self.assertEqual((args.deadline, args.job_seconds), (3600, 18000))
 
+    def test_thinking_publisher_recipe_preserves_real_output_reserve(self):
+        """A larger answer allowance reduces input capacity; it creates no context."""
+        for marker in (controller.qwen3_dense_graph.THINK_CONTROL,
+                       controller.qwen3_dense_graph.THINK_PARTIAL_CONTROL):
+            profile = controller.qwen3_dense_graph.profile_skeleton(marker)
+            self.assertEqual(controller.validate_capacity(
+                profile, self.props(), [1024, 4096], 8192), 16384)
+            for target in (8192, 12288):
+                with self.subTest(marker=marker, target=target), self.assertRaises(ValueError):
+                    controller.validate_capacity(profile, self.props(), [target], 8192)
+        with self.assertRaises(ValueError):
+            controller.context_output_budget(8192, self.profile())
+
+    def test_publisher_sampling_is_explicit_and_cannot_change_default_cohort(self):
+        """Existing clients retain T0 and their original labels without opt-in."""
+        self.assertIsNone(controller.context_sampling_recipe())
+        self.assertEqual(controller.context_output_cohort(False), "diagnostic")
+        self.assertEqual(controller.context_output_cohort(True), "extended-diagnostic")
+        recipe = controller.context_sampling_recipe("publisher", 8192)
+        self.assertEqual(recipe, {"temperature": 0.6, "top_p": 0.95,
+                                  "top_k": 20, "min_p": 0, "seed": 73})
+        self.assertEqual(controller.context_output_cohort(False, 8192, "publisher"),
+                         "diagnostic-context-output8192-publisher-sampling")
+        for output in (None, 1024, 3072, True, 8192.0):
+            with self.subTest(output=output), self.assertRaises(ValueError):
+                controller.context_sampling_recipe("publisher", output)
+        self.assertFalse(controller.exact_sampling_recipe(
+            recipe | {"top_k": 20.0}, recipe))
+
+    def test_sampled_context_cannot_relabel_greeting_or_send_oversize_input(self):
+        """Reject before allocating a case folder or worker for either misuse."""
+        for name, count in (("greeting", 32), ("1024-cold", 10000)):
+            with tempfile.TemporaryDirectory() as directory:
+                session = Mock(output=Path(directory))
+                with patch.object(controller, "snapshot") as snapshot, \
+                        patch.object(controller.owner, "collect_child") as worker:
+                    with self.assertRaises(ValueError):
+                        controller.collect_case(session, 123, name, "source",
+                            {"count": count}, "fixture", 16384, 600, False,
+                            output_tokens=8192,
+                            cohort="diagnostic-context-output8192-publisher-sampling",
+                            sampling_override="publisher")
+                snapshot.assert_not_called()
+                worker.assert_not_called()
+                self.assertFalse((Path(directory) / "cases").exists())
+
     def test_cpu_quantized_kv_pair_preserves_other_execution_flags(self):
         """The separately budgeted q8 cache arm does not alter the f16 control."""
         for quant, ram in (("q4", 6.25), ("q8", 7.25)):

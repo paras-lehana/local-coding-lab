@@ -1,12 +1,42 @@
 # Current model comparison
 
+**Latest live VS Code result:** the [Instruct2507 Q6 record](tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
+now includes a separately admitted GPU10/CPU q8KV 16K profile. Actual Continue
+returns READY in 19.657 seconds, then answers the six-file question in 229.628
+seconds: root reviews nine correct typed facts and eight supporting paths, but
+the required sorted inventory is unsorted. The [stopped editor report](../reports/2026-12-04-qwen3-instruct2507-q6-gpu10-live-ide.json)
+verifies 6/6 exact returned source bodies and 8/8 grounded pairs. Its 202.823-second coding plan reads
+only implementation/probe, skips the linked router/rules/host/contract and
+contradicts itself on falsy overrides. Saved edits and changed-file follow-up
+remain not-tried after that failed prerequisite, not successful coding results.
+The owner and dedicated editor stop normally; no new monitored event. The
+[separate stopped qualifier](../reports/2026-12-04-qwen3-instruct2507-q6-gpu10-cpukv16k-qualification.json)
+records all four 1K inline controls and fixed 1,224 MiB CPU KV capacity. Physical
+occupied-KV growth is unmeasured. No promotion; 21 observed identities and zero
+complete expanded checklists. Next distinct candidate is coding-trained
+Qwen2.5-Coder-7B-Instruct, with its own memory budget and native qualification.
+
+**Current thinking comparison:** [Qwen3-4B-Thinking-2507 Q6](tasks/2026-12-04-qwen3-thinking2507/2026-12-04-qwen3-thinking2507-v0.13.6.md)
+adds observed identity21, with no promotion. Same-size trained thinking does not
+repair the measured code: capped TTL4/34 and merge5/8 both fail; uncapped2048 and
+8192 provide no final implementation and stay unscored. FullGPU T0.6 is
+capacity-rejected. A separateGPU10/CPUq8KV publisher-recipe context run completes
+one cold1K supplied-source answer in288.813s, then repeat deadlines601.906s;
+edit/omission unrun, own UI prerequisite rejected. No coding-recipe score,
+complete context qualification or physical KV growth claim follows. The separate Instruct CPU16K run
+correctly handles supplied1K facts/citations/reuse/edit/omission with1224MiB CPUKV;
+actual normal editor settles but native admission rejects8.857GiB RAM<9.25.
+API results are not live coding evidence. Counts21observed/0expanded-complete.
+
 **Latest instruction candidate:** [4B-Instruct2507 Q6](tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
 adds observed identity20. GPU37/q8KV16K gives7/7facts+6/6exact citations at1K/12K,
 including edited middle, but actual source discovery stops at3/6files:4/9facts,
 1/8grounded. All12code answers complete, all12fail whole contracts; DAG63/64,
 intervals98/105 andTS25/26 still fail. Indic3/6strict, unchangedcodefix5/9.
 Useful for verifiable supplied-document questions, not autonomous coding on
-present evidence. Actual normal VS Code pending;20observed/0expanded-complete.
+present evidence. Actual normal VS Code opens and settles64.750s, then native
+start rejects6.192GiBcommit<7.5 before any prompt; no UIqualityscore.
+20observed/0expanded-complete.
 
 **Latest cap diagnostic:** original1.7B/Q6/GPU29/f16/16K/ON with request512
 delivers10complete final answers;9numeric isolated tasks allfail. Intervals and

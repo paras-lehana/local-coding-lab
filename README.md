@@ -1,13 +1,43 @@
 # Local Coding Lab
 
+**Latest live editor check (4 December):** [Qwen3-4B-Instruct-2507 Q6](docs/tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
+now runs in normal Continue using a separately admitted partial-GPU/CPU-KV
+profile. It answers the six-file question correctly in 229.628s but misses the
+required list order. Its coding plan skips the linked instruction sources,
+so actual editing and changed-file recovery remain untried after the failed
+prerequisite. The native server and dedicated editor stop normally; no new
+monitored event. This is evidence of integration and specific limitations,
+not a production recommendation. Next: coding-trained Qwen2.5-Coder-7B.
+
+The [configuration matrix](docs/experiment-matrix.md) now records 440
+configurations and 313 sealed attempts across 97 artifact/configuration groups;
+21 distinct trained identities have responded, and zero expanded model
+checklists are complete. Older dated counts below are historical. Newest
+partial-GPU Instruct editor rows are still awaiting their separate table append.
+
+**Current checkpoint (4December IST):** [Thinking2507 Q6](docs/tasks/2026-12-04-qwen3-thinking2507/2026-12-04-qwen3-thinking2507-v0.13.6.md)
+is observed identity21. Hi completes2.375s, but uncapped2048/8192 coding has no
+final; a512reasoning-block cap returns TTL4/34 and merge5/8, both whole failures.
+LaterGPU10/CPU-KV with publisher sampling finishes a cold1K answer in288.813s,
+but repeat deadlines601.906s; edit/omission unrun, own editor prerequisite fails.
+Measured GPU weights1015.07MiB/CPU q8KV1224MiB; no promotion or physical-KV-growth claim.
+The [Instruct CPU/RAM16K control](reports/2026-12-04-qwen3-instruct2507-q6-cpu16k-qualification.json)
+correctly handles all four1K context variants; q8KV allocation1224MiB stays
+separate from cached tokens and process memory. Normal VS Code settles, then
+CPU admission rejects8.857GiB RAM<9.25 before any prompt.21observed identities,
+0expanded-complete,51targets;440configs/313ledgerseals after the finite follow-up
+append. Newest InstructGPU10/UI rows remain pending. No promotion; earlier dated counts below are history.
+
 **Latest measured model (4December IST):** [Qwen3-4B-Instruct-2507 Q6](docs/tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
 is the20th actual inference identity. GPU37/q8KV16K answers hi in0.188s stream,
 retrieves7/7facts and6/6citations across1K/12K cold/reuse/edit controls, but reads
 only3/6required files and passes0/12whole coding tasks after isolated grading.
 Near-passes include DAG63/64 and strictTS25/26; do not treat them as correct code.
-Five reports/checklist retain bugs and unrun arms; actual VS Code is next.
-20observed/0expanded-complete/51roster targets; ledger385configs/263seals now
-includes the1.7B OFF baseline; newerON/editor/4B rows remain pending. No promotion.
+Six reports/checklist retain bugs and unrun arms; actual normal VS Code opens,
+but paired native start rejects6.192GiBcommit<7.5 before any prompt. No UI score.
+20observed/0expanded-complete/51roster targets; ledger412configs/290seals now
+includes the1.7B OFF and4B-Instruct baselines; newerON/editor rows remain pending.
+No promotion.
 
 **Latest dense control (4 December IST):** [original Qwen3-1.7B Q6](docs/tasks/2026-12-03-qwen3-dense/qwen3-17b-q6.md)
 completes all12frozen coding answers but passes0whole tasks after isolation with

@@ -1,6 +1,68 @@
 # Prompt log — Local Coding Lab
 
-> Last updated: 2026-12-03. See the expanded campaign and dated continuations.
+> Last updated: 2026-12-04 IST. See the expanded campaign and dated continuations.
+
+Ongoing29,4December01:32UTC: actual normal Continue results sealed separately:
+READY19.657s; I02exact6/6source bytes,9/9facts8/8grounded but unsortedinventory
+strictfail,229.628s/GUIserializationvariant; I03P202.823s/2of7sources, skips
+router and contradicts falsy tests. Edit/freshness not-tried/null after failed
+prerequisite. Normal native/editor stop/no new monitored event. Model's9item
+checklist disposition reviewed before distinct Coder7; no promotion/expanded
+completion. Stopped source suite391PASS30.421s,GUI8PASS0.005s,qualifier5PASS,
+registry8PASS,ledger13PASS andM35authority18PASS0.113s.97groups440configs313seals
+preservealloldobjects/80refs/frozenCSV. Latest2reports' rows pending separate
+append. Continue checkpoint commit then M35 admission/load without owner pause.
+
+Ongoing29,4December01:08UTC: actual normal Continue greeting READY19.657s,
+then I02 six successful repository reads/final229.628s. Root whole-visible
+review finds9/9typed facts and8/8supporting paths, but unsorted read_files
+breaks the strict whole contract. Preserve GUI1411->1407byte paragraph
+serialization separately. Same owned editor now opens merge fixture, new
+session/read policies observed; I03P/edit/freshness still pending. Preserve
+automation import failure and explicit support-path correction. Continue
+checklist/report/next distinct model autonomously; no count or promotion change.
+
+Ongoing29,4December00:38UTC: complete own InstructGPU10/CPUq8KV16K qualifier
+and root whole-final review precede actual normal Continue checks. Native UI
+owner is ready, bare hi2.078s, correct selected model visible. GUI prompts are
+still unsubmitted while compact-mode/menu selector and root permit Windows
+escape issues are resolved. Preserve these as automation evidence, not model
+scores. New stopped-run factual exporter and28configuration/23seal ledger
+increment are prepared only. Continue live checks, report/checklist and M35
+without a checkpoint-only final or approval question.
+
+Ongoing29,4December00:08UTC: GPU10/CPUq8KV Thinking publisher context arm
+finishes one correct cold supplied-source JSON in288.813s, repeat deadlines
+601.906s, two later controls unrun. Normal own stop/no new monitored event.
+Fifth per-model factual reportbd5b7efa/271samples preserves null quality fields,
+actualGPU1015.07MiB/CPU KV1224MiB; own UI prerequisite fails despite11source
+tests passing. No live coding claim, promotion or count change. Coder7Q4 verified
+download/header plus17offline controls are preparation, not identity22. Continue
+Instruct lower-memory live lane and distinct coder without an approval pause.
+
+Ongoing29,4DecemberIST23:33UTC: latest owner requires normal live VSCode coding,
+report/checklist before rotation and no further approval before50distinctmodels.
+Thinking2507 is identity21: hi2.375s,uncapped2048/8192no final; reviewed cap512
+TTL4/34,merge5/8,bothwholefail. Four separate reports/modelrecord/identityentry;
+0expanded-complete. Instruct CPU16K1Kfact/citation/reuse/edit/omission controls
+pass, nativeq8KV1224MiB; normal frontend opens but RAM8.857<9.25 rejects before
+load/prompt. Exactnormalclose/no ownerappsclosed. Actual-parent source test catches
+catalog-topology error beforeadmission; corrected9pass. Version0.13.6 prepared,
+full385tests alreadypass; further code/checkpoint publication follows. No final
+campaign completion, model promotion or quality score for admission rejections.
+
+Ongoing29 new4B matrix continuation:27separately identified baseline/Indic rows
+append after13tests34.124s and actualstage/dry/apply;412configs/290seals,allold
+263seals/385wholeconfigs/80refs/candidateheaders preserved. No extra models or
+complete checklist. Thinking2507exactQ6 downloads/fullhashes22:48:44UTC, actual
+398tensor/open-think header parsed; source review precedes any native response.
+
+Ongoing29 actual normal4B UI continuation: official editor/normal Continue opens
+and settles64.750s, then native start rejects6.191536GiBcommit<7.5 beforeload.
+No UIprompt or quality credit; normal owned close/no newevent. Missing-parent
+workspace failure and unchanged-source successful retry preserved. Sixth public
+report90a6843c... records nulls and complete admission disposition.20observed,
+0expanded-complete. Published98d1b3b; proceed next distinct trainedThinking2507.
 
 Ongoing29 checkpoint continuation,4DecemberIST: staged716hash-sensitive blobs
 match exactly; post-ledger audit974/0,links1351/0 and five PowerShell parses/0.

@@ -45,6 +45,19 @@ class CodingReasoningBudgetTests(unittest.TestCase):
             with self.subTest(tasks=tasks), self.assertRaises(ValueError):
                 controller.reasoning_budget_option(self.options(tasks=tasks))
 
+    def test_trained_thinking_cap_cannot_be_used_for_instruct_or_wrong_mode(self):
+        """The additional request arm is bound to the exact trained model."""
+        profile = graph.profile_skeleton(graph.THINK_CONTROL)
+        self.assertEqual(controller.reasoning_budget_option(self.options(), profile), 512)
+        self.assertIsNone(controller.reasoning_budget_option(
+            self.options(reasoning_budget_tokens=None), profile))
+        for altered in (dict(profile, template_kwargs={'enable_thinking': True}),
+                        dict(profile, qwen3_dense_control='gpu16k-f16-on'),
+                        graph.profile_skeleton(graph.INSTRUCT_CONTROL),
+                        graph.profile_skeleton(graph.INSTRUCT_CPU_CONTROL)):
+            with self.assertRaises(ValueError):
+                controller.reasoning_budget_option(self.options(), altered)
+
 
 if __name__=='__main__':
     unittest.main()

@@ -1,5 +1,133 @@
 # Qwen3-4B-Instruct-2507 Q6: strong supplied-context recall, unreliable coding
 
+## GPU10, CPU KV and actual Continue,4December
+
+**Decision: do not promote this model for autonomous coding.** The live
+file-question workflow improves substantially, but the coding plan ignores
+the linked instruction files. Finish this report disposition, retain the
+explicit gaps, and test the distinct coding-trained Qwen2.5-Coder-7B next.
+No weight retirement has occurred and no expanded checklist is complete.
+
+A separately budgeted GPU10/CPUq8KV16K profile now completes its own four1K
+context controls. Load9.187s; bare greeting2.219s stream; cold/repeat/edit/omission
+controller71.640/33.562/56.094/2.031s. Root whole-final review finds all seven
+typed facts and six supplied-source citations in the first three, updated
+region on edit, and literal UNKNOWN on omission. Repeat reuses1017tokens,
+edit415. These are inline-source controls, not successful filesystem discovery.
+The [stopped qualification report](../../../reports/2026-12-04-qwen3-instruct2507-q6-gpu10-cpukv16k-qualification.json)
+is now sealed as SHA`05134ad6e2618cae78a77d9ff0ee5b66361e8892330d53262cc44254281d4487`.
+Its 120 samples show WS peak 4.5 GiB, private peak 3.014 GiB, minimum available
+RAM 5.806 GiB/commit 4.181 GiB/free VRAM 5,180 MiB, maximum 35.97 C.
+These are whole-qualifier ranges, separate from the later editor load.
+
+The current normal Continue test has genuinely reached the local model. I01
+returns exactly READY with normal stop/DONE:521input/2output,19.657s wire wall,
+19.5s first body. The separately measured bare API greeting is2.078s in this
+UI-owned load. Actual selected model, normal official VSCode/Continue, single16K
+slot and12288input-envelope/2048output client are verified. Six read policies
+are Automatic, other nine built-ins Excluded, no MCP servers. I02 now completes
+all six actual file reads and final JSON in229.628s across seven model turns.
+Root whole-reads the final in the actual UI and recorded stream: nine typed
+facts and eight supporting paths are correct, including zero/false overrides,
+exact Hindi and an absent API key as null. The successful read inventory is
+unique and honest but unsorted, violating the explicit whole contract. The
+[sealed live editor report](../../../reports/2026-12-04-qwen3-instruct2507-q6-gpu10-live-ide.json)
+now independently verifies all six returned raw UTF8 source hashes and records
+9/9 facts, 8/8 exact paths and 8/8 grounded pairs. Strict whole contract fails;
+the GUI variant has no unchanged frozen-API score.
+
+The existing multiline draft was preserved after the DOM exact-text mismatch.
+Its22simple paragraph texts reproduce the frozen1411UTF8bytes exactly; the
+normal installed editor serializer sends1407bytes after removing blank/trailing
+linefeeds. This GUI serialization variant is disclosed rather than called
+byte-identical API input. The normal dedicated window then opens the synthetic
+merge fixture, with the same main process and fresh reviewed ownership. I03P
+finishes in 202.823 seconds across two model turns. It successfully reads only
+`src/config_loader.py` and `probe-state.json`; their actual returned bytes match
+the pristine baseline. AGENTS is automatically injected, which is recorded
+separately from a tool read. It never reads the `.claude` router, current Python
+rules, host facts or merge contract. Its prose says to preserve defaults for
+falsy overrides while its own assertions replace those values. It proposes no
+tests for nested mutable independence and supplies no actual source ranges.
+The final is complete with stop/DONE, so these are observed instruction and
+planning failures, rather than an output-limit null.
+
+The planned I03 saved-edit prerequisite consequently fails. I03 and its I04
+changed-file follow-up are not tried; their code/freshness scores remain null.
+The workspace capture confirms no changed paths. No test from the proposed
+answer is executed. The separately prepared three-edit-tool registry amendment
+passes eight offline guard controls after stop, but is not adopted to bypass
+the failed plan. Five qualifier-export controls also pass after stop.
+
+The native UI owner stops normally at 01:16:24 UTC with 11 recorded requests,
+no cleanup error and no new monitored event. One auto-title request is excluded
+from benchmark timing. The dedicated editor then closes normally; owner apps
+remain open. The stopped UI report SHA is
+`0f05e972a785bd8998d6d54de3e42ce38e658f169423e0f3a2d0133b725a652a`.
+Its 645 whole-run samples show WS peak 4.5 GiB/private 2.948 GiB, minimum
+available RAM 4.062 GiB/commit 2.213 GiB/free VRAM 4,381 MiB, maximum 39.94 C.
+These are whole-UI-run ranges, not per-case peaks or uniquely occupied model
+RAM. Eight stopped GUI-export controls pass in 0.005s.
+
+Automation failures are preserved separately: compact sidebar hid its mode
+label; View Move option accessibility includes a description; a new root permit
+writer needed raw Python strings and exact physical relative-output resolution.
+The corrected layout/readiness route leaves the pinned178 sources unchanged.
+None of these pre-submission failures is evidence of a model coding defect.
+
+The live00:43:19UTC sample shows model process WS4.5GiB/private2.942GiB,
+availableRAM5.486GiB/commit3.576GiB/freeVRAM5377MiB. CPU q8KV capacity is1224MiB;
+CPU-mapped2436.63MiB and CUDA weights1015.07MiB are native allocation rows,
+not summed unique physical memory. Physical KV occupancy/growth is unmeasured.
+This profile changes placement to admit the actual editor with apps open; it
+does not repair the baseline's0/12whole coding result or establish a new winner.
+
+### Current nine-item checklist review before the next candidate
+
+| Item | Disposition and remaining gap |
+|---|---|
+| Identity/provenance | done: own full Q6 hash, header, runtime/source closure and native template recorded |
+| Short qualification | done for tested profiles: actual greetings and normal stops; warm/placement results remain separate |
+| Instructions/actual files | failed overall: current GUI I02 has correct reviewed facts, but list order fails; I03P skips five required source reads; changed-file recovery not tried |
+| Executable coding | failed: all 12 baseline answers delivered and isolated, zero whole-task passes; actual GUI edit not tried after failed plan |
+| Context/memory | incomplete: 1K/12K inline recall/reuse/edit/omission and CPU KV measured; physical occupied-KV growth and larger contexts unmeasured |
+| Precision/useful tuning | incomplete: Q6 GPU/CPU/partial placement tested; matched other weight quants and f16/q8 quality comparison not tried; no high/ultra control exists |
+| Advertised strengths | incomplete: matched Indic recorded; text-only checkpoint has no qualified vision/audio/native image generation; general Hindi ranking unsupported |
+| Live VS Code | incomplete: actual greeting, six-file question and failed source-grounded plan observed; saved edit and same-chat changed-file test not tried |
+| Decision/reproducibility | report disposition done: standalone qualifier/UI evidence sealed, comparison/index/logs updated, exact raw/source archive retained; newest ledger append remains pending; weights retained, promotion false |
+
+The useful distinction is between extracting facts from delivered sources and
+independently discovering the right instructions before coding. This model can
+do the former in these fixtures and still fail the latter. Larger KV capacity
+cannot repair a file it never reads. Q6 also does not guarantee correct code.
+
+## CPU/RAM and normal-editor follow-up,4December
+
+The [CPU16K qualification](../../../reports/2026-12-04-qwen3-instruct2507-q6-cpu16k-qualification.json)
+now completes all four1K controls: cold/repeat/edit each7/7typed facts and6/6exact
+citations; omission returns UNKNOWN. Actual1018input tokens, cached0/1017/415;
+load10.047s, bare greeting2.922s stream, cold79.656s/repeat32.593s/edit61.109s
+controller. CPUq8KV is1224MiB, same precision/capacity as GPU baseline; placement
+changes.122samples show WSpeak4.5GiB/private1.749GiB; minima availableRAM6.025GiB,
+commit5.318GiB/freeVRAM6262MiB, max41.47C. An unintended delegated discovery read
+lasted10.2s at unknownUTC; overlap is unknown, so timing is not claimed free of
+that potential confound. All final texts were whole-read, no code executed.
+
+The [actual CPU normal VS Code attempt](../../../reports/2026-12-04-qwen3-instruct2507-q6-cpu16k-live-ide-capacity.json)
+settles63.531s with normal Continue2.0.0, then rejects8.856773GiB RAM<9.25
+before model/runtime hashing, native launch or prompt. Commit5.646896GiB passes
+4.625 and freeVRAM6507MiB passes1024. Normal owned close completes; owner apps
+remain open. Source164 and own stopped qualification admissions pass after an
+actual-parent test catches catalog being a new path: initial8pass/1error, then
+corrected9pass. No UI greeting/file/edit/freshness score follows from this rejection.
+
+CPU KV, supplied-context reuse/edit/omission and the editor admission are now
+measured dispositions. Matched f16/q8 quality, physical per-KV residency, full
+CPU12K and actual editor coding remain incomplete. Both placement-specific
+editor rejections stay separate; no gate is lowered and no model is promoted.
+The nine-item baseline checklist below is historical at its GPU checkpoint;
+these CPU reports supersede only its previously untried CPU-KV/admission cells.
+
 4December2026IST:20th actual response-observed trained identity. GPU37/q8KV16K
 now completes qualification,12K context, actual-file workflow, Indic and all12
 coding tasks. All12 unchanged coding answers reach isolated checks but pass
@@ -12,6 +140,7 @@ coding tasks. All12 unchanged coding answers reach isolated checks but pass
 | [Actual file tools](../../../reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-file.json) |Only3/6required files read, AGENTS first;4/9facts,2/8literal citation paths,1/8correct grounded pairs;4.031s workflow/four turns; dishonest incomplete read inventory |
 | [Frozen full12](../../../reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-full12.json) |12complete/12isolated,0whole passes, all frozen records reached;1.453-4.719s/task,127.15-131.74decode tokens/s |
 | [Indic](../../../reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-indic.json) |8complete,3/6strict deterministic passes,7/8JSON; unchanged codefix5/9isolated; six translation criteria pass AI review, no general Hindi rank |
+| [Normal VS Code admission](../../../reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-live-ide-capacity.json) |Official1.149.0/normal Continue2.0.0 settles64.750s; native start rejects6.191536GiB availablecommit<7.5 before launch; no prompt/quality score, normal owned close |
 
 The six-file question is central to the owner's requirement. The model reads
 AGENTS and both root routers, then stops without reading their linked policy,
@@ -75,7 +204,7 @@ geometry; compare practical results without attributing changes solely to size.
 | Memory/KV |Done actual GPU q8 capacity/logical reuse and sampled memory; matched f16, CPUKV and physical growth not tried |
 | Hindi/strengths |Done baseline, literal identifiers/negation pass; explicit false/null and codefix fail; no qualified vision or native image generation |
 | Useful tuning |One16K GPU Q6/q8 arm measured; separate4K source-only diagnostic unused, higher quant and matched trainedThinking2507 pending |
-| Normal live VS Code |Source binding being prepared; this model's real UI quality remains not tried |
+| Normal live VS Code |Actual149-path source/own qualification admission passes; normal frontend opens, combined native capacity rejects before load. Greeting/files/edit/freshness quality unrun, no score |
 | Decision/report/rotation |Baseline report complete with pending items explicit; retain3.31GB weights, no expanded-complete/retirement/promotion |
 
 Raw runs use `local-data/2026-12-03-autonomous/` and stems
@@ -85,6 +214,16 @@ Indic reviews use`root-r-a`. Reproduce with the linked profile, exact retained
 model/runtime, fresh authority and existing context/file/Indic/coding candidate
 controllers. Coding uses all12tasks/T0/seed73/2048output/1200whole-case seconds;
 context uses1024output/600case seconds. Do not rearm historical authority blindly.
+
+The actual UI attempt is under`qwen3-instruct2507-16k-live-ide-prepared-v1/run-a`.
+Only the dedicated official window opens; a missing parent initially rejects
+workspace materialization before files are copied. That failed permit/claim is
+preserved and exact unchanged source succeeds once the parent exists. No owner
+apps are closed. After frontend settles, availableRAM10.188GiB/freeVRAM6565MiB
+pass their gates, but availablecommit6.192GiB fails7.5. No native process or
+recorder starts. Normal WM_CLOSE ends the owned window; no new monitored event.
+The unused4K diagnostic's6.625GiB proposed gate also exceeds this snapshot; it
+is not substituted or mislabeled as a16K/editor qualification.
 
 ## Initial preparation and capacity rejections (historical)
 

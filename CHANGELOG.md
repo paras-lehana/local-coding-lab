@@ -1,5 +1,36 @@
 # Changelog
 
+## 0.13.6 - 2026-12-04 (campaign in progress)
+
+- Complete normal Continue Instruct GPU10 checks: READY 19.657s; six-file answer
+  229.628s with correct reviewed facts/paths but unsorted inventory. Coding plan
+  202.823s skips five required source reads and contradicts its own proposed
+  tests. Preserve unrun saved-edit/freshness nulls, unchanged workspace and
+  normal server/editor stop; no promotion.
+- Seal the separate partial-GPU/CPU q8KV qualification, including 120 memory
+  samples and four correct 1K source/reuse/edit/omission controls. Keep fixed
+  1,224 MiB capacity distinct from physical occupied-KV growth (unmeasured).
+- Append 28 follow-up configurations/23 seals, preserving every prior object
+  and the frozen CSV: 440 configurations/313 seals, 21 observed identities,
+  zero complete expanded checklists. Thirteen metadata controls pass; five
+  qualifier-export and eight actual-tool-registry controls also pass offline.
+
+- Record Qwen3-4B-Thinking-2507 Q6 as observed identity21: uncapped2048/8192
+  selected coding answers have no final; request512 delivers TTL4/34 and merge5/8,
+  both whole-task failures. Publish separate stopped qualification and pair reports.
+- Qualify Instruct2507 CPU16K/q8 cache reuse, edit recovery and omitted-history
+  honesty at1K input; distinguish1224MiB fixed allocation from logical tokens.
+  Real normal VS Code opens, but CPU native admission rejects availableRAM8.857GiB
+  below9.25 before hashing/loading; preserve normal owned close and null UI scores.
+- Append27reviewed Instruct baseline/Indic ledger rows;412configs/290seals,
+  all prior objects/evidence retained.21identities,0expanded-complete; no promotion.
+- Add independent Thinking GPU16K and Instruct CPU16K graph/profile controls,
+  preserving old contracts; updated390public tests pass. Separate Thinking
+  GPU10/CPUKV publisher context run completes cold1K in288.813s but repeat
+  deadlines601.906s; edit/omission unrun and actual normal-IDE prerequisite
+  refuses incomplete qualification. Native CPUKV1224MiB/GPU weights1015.07MiB,
+ 271memory samples; no old gate weakened or physical KV growth inferred.
+
 ## 0.13.5 - 2026-12-04 (campaign in progress)
 
 - Record original1.7B request512 with actual native enforcement:10complete

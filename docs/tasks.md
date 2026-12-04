@@ -2,6 +2,163 @@
 
 > Last updated:2026-12-04IST. Times below are explicitly UTC. Latest receipts supersede older active queues.
 
+01:33UTC checkpoint validation before continued M35 adoption: public391tests
+PASS30.421s; five real PowerShell parsers0; audit1060files/0findings;1419inline
+file links/0failures. Staged794hash-sensitive evidence/table files match working
+bytes, all six changed Python files match staged bytes, CR-aware staged diff
+check clean.109public files staged; raw editor/private review artifacts remain
+ignored. Current reports/checklist and21/0identity/completion counts preserved.
+Commit/push is a recovery checkpoint only; proceed with Coder7 rather than
+ending the active goal or asking the owner to continue.
+
+01:26-01:32UTC stopped publication checkpoint: corrected normal public suite
+391PASS30.421s; real five PS parsers0. M35 own-authority18offlinecontrols
+PASS0.113s, still no native response. GUI exporter whole-source/test/final and
+actual source-return review,8PASS0.005s; sealed report0f05e972 binds85sources,
+all11complete SSEs/chunk journals, raw6/6file returns,9facts/8paths/8grounded,
+unsorted inventory/strictfail and1411->1407UIserializationvariant. I03P2/7
+source prerequisite fails; I03/I04 remain not-tried/null, unchanged10files.
+645whole-run samples WS4.5/private2.948/minRAM4.062/commit2.213/freeGPU4381,
+max39.94C; fixedCPUq8KV1224MiB, physical growthnull. Full model checklist
+review/disposition now recorded before M35; expanded-complete stays0. Current
+qualifier/UI rows are queued for a separate finite ledger append; no invented
+frozen score, promotion or identity increment. Preserve retained artifacts.
+
+01:13-01:26UTC: actual I03P final completes202.823s, stop/DONE609output;
+only implementation and probe return exact baseline bytes (2/7 required).
+Injected AGENTS is distinguished from a tool read. Router/v2/host/contract
+are unread; falsy-value prose contradicts own assertions, no alias-independence
+tests or actual source ranges. Unchanged workspace captured; truthful plan
+review marks delivered_complete=true/prerequisite_complete=false. I03/I04
+not-tried/null; installed15 edit amendment unadopted. Native normal stop
+01:16:24/no new monitored event/11requests (title2 excluded), normal owned
+editor close01:17:52, owner apps preserved. Five qualifier controls PASS0.002s,
+eight registry controls PASS0.001s after stop. New qualifier report05134ad6
+binds120samples/WS4.5/private3.014/minRAM5.806/commit4.181/freeGPU5180MiB.
+Table append13tests PASS35.889s; independent old96headers/412wholeconfigs/
+290seals/selectionprefix checks, dry review and explicit adoption complete:
+97groups/440configs/313seals/153metrics/32dims/227columns, identity21 unchanged.
+Every old part/page and frozenCSV retained,80refs unchanged; five unrun rows
+have no seal. Exact19engine source archive9a072d19 preserved before next-model
+adoption (first attempt caught8 UI-code hashes versus19authorization sources
+before creating anything; corrected finite successor). GUI export pending;
+no checkpoint-only final. Validation command -I incorrectly removes root
+imports (103 discovered/32 import errors), and four guessed PS filenames do not
+exist; preserve invocation errors. Correct normal -B suite is running and all
+five discovered real PS files parse with zero errors. Audit1058/0, links1415/0.
+
+00:39-01:08UTC actual Continue progress: I01 visibly returns READY in19.657s
+through the normal extension (521input/2output; bare API hi remains a separate
+2.078s result). I02 completes six real file reads and its final JSON in229.628s
+across seven model turns. Root whole-reads the rendered/wire final: nine typed
+facts and eight supporting paths correct, including false/zero and exact Hindi;
+read_files is honest/unique but unsorted, so the whole contract is not a pass.
+The normal editor serializer removes four blank/trailing linefeeds from the
+frozen1411byte draft (actual1407bytes); preserve this as a GUI serialization
+variant. Title-generation traffic is excluded. The dedicated normal window
+switches to the synthetic merge fixture; same main113328 identity verified,
+actual title/Explorer reviewed, fresh merge ownership captured. New-session
+helper first stops before GUI action on a missing support-module import; an
+explicit pinned support-directory PYTHONPATH fixes that invocation without
+changing sealed sources. Read-only Plan tool policy now observed in actual UI;
+no code-edit or freshness result yet. No promotion or model-count change.
+
+00:18-00:38UTC continuation: own Instruct2507 GPU10/CPUq8KV16K qualifier
+normally completes all four1K context variants (71.640/33.562/56.094/2.031s),
+root whole-visible review finds7typed facts/6citations in each supplied-source
+JSON and UNKNOWN on omission; repeat/edit cache1017/415. Public factual export
+is prepared, not yet executed. Normal owned frontend113328 remains open; fresh
+settled authority admits own native131144/launcher30560, ui-ready00:28:21UTC,
+bare hi2.078s. No GUI prompt submitted yet. Actual Continue model label matches.
+Compact mode-label and Move View accessible-name mismatches stop helpers before
+submission; preserve them as automation failures, not model quality. Windows
+StateListen filtering misses an HTTP-responsive loopback endpoint; exact owned
+CIM/RemotePort0 and bounded debugger GET checks are used instead. New root permit
+writer first fails due Python Windows escape interpretation, before any permit;
+its successor is being reviewed. No owner apps closed, promotion or count change.
+
+00:07:56UTC GPU10 Thinking context run normally stops after repeat's600s deadline
+(601.906s controller). One cold answer complete, repeat incomplete/null, two
+variants not run; no new monitored event or cleanup error. Factual exporter9
+tests0.013s pass; public reportbd5b7efa binds271samples, GPU1015.07MiB/CPU KV1224MiB,
+WSpeak4.5/private3.016GiB, minRAM5.549/commit3.476GiB/freeGPU5110MiB,max38.28C.
+UI179source/transport11tests0.095s pass but own all-four qualifier rejects;
+no IDEapproval/frontend/native UI/prompt. Per-model five-report record/checklist
+updated, retained weights/no promotion. M35actual-header17tests0.142s pass;
+integration/own authority still pending, no response/count increment. Instruct
+GPU10 source-only successor targets practical normal coding, old gates intact.
+
+23:51UTC ThinkingGPU10 publisher-recipe1K context run starts in fresh
+`local-data/2026-12-03-autonomous/qwen3-thinking2507-q6-gpu10-cpukv16k-publisher-context1k-root-v-a`.
+Own authority passes RAM10.544/commit7.024GiB/freeGPU6527MiB. Hi11input/324output
+completes63.687s stream/61.234s firstfinal; native5.119tokens/s. Cold1020input/
+1095output completes288.813s stream,250.269s decode at4.371tokens/s, final JSON
+contains expected seven typed facts and six path citations (root whole-visible
+read; no isolated grade or actual filesystem-read claim). Repeat/edit/omission
+remain underway; final stop/event/memory extrema and overall qualification pending.
+This combines placement, CPU-KV and sampling changes and is no one-factor speed
+or quality attribution. No new identity, editor readiness or promotion.
+
+23:44-23:51UTC continuation: M35Coder7 officialQ4 download completes exact
+4,683,073,536bytes/SHA509287f7; download is not a model-observed increment.
+Actual339tensor header captured; GGUF131072 context differs from publisher32768
+config; serialized Jinja escapes alone do not show a defective template.
+Exact preserved template still requires own native rendering proof.
+Thinking separateGPU10/CPUq8KV16K profile independently budgeted; old gates and
+all results preserved. Full publisher recipe context arm is explicitly labelled
+8192 whole output/T0.6/p0.95/k20/minp0/seed73, greeting separatelyT0/1024.
+Prepared18tests0.352s, old-context19tests0.277s pass. New public test first catches
+incorrect constant name before native; corrected full390tests31.079s pass.
+Fresh source/consent authority follows; no new native/UI result yet. Source
+budget forecasts are not measured residency or an enlarged context guarantee.
+
+23:14-23:33UTC continuation: CPUInstruct16K completes four1Kcontext controls;
+all7/7facts+6/6citations in cold/repeat/edit, omissionUNKNOWN, cached1017/415.
+ActualCPUq8KV1224MiB;122samplesWSpeak4.5/private1.748875GiB, minRAM6.025/commit5.318.
+Possible10.2sdelegatedrgconfound has unknownUTC/overlap, preserved in report.
+Normal official VSCode/Continue settles63.531s; CPUauthority rejectsRAM8.856773
+below9.25 beforehash/load/prompt. Normal exact owned close23:29:11UTC; no owner
+apps terminated. Actual-parent metadata test8pass1error catches missingcatalog
+topology; corrected164paths=149+2+13,3retainedsubstitutions,9tests0.080s pass.
+Source/admissionpins f80e4e9e/92d27d89/9205a87f; no UIqualityscore.
+
+22:49-23:18UTC: combined Thinking2507 GPU16K +InstructCPU16K source adopted,
+all old graph/profile outputs preserved. Full385tests30.094s pass. Thinking hi
+2.375sstream/2.297firstfinal establishes actualidentity21;1Kcoldlength1024null,
+threevariantsunrun. Uncapped2048/8192selectedpairbothlength/emptyfinal. Cap512
+bothcomplete; rootwhole-finalreview thenisolatedTTL4/34/merge5/8,bothwholefail.
+14adapterguards0.185s and9qualificationguards0.041s pass; fourpublicThinking
+reports/modelrecord and registry21preserveallold20objects. T0.6initialcommit
+7.060795<7.5 andfresh23:18authority5.621502<7.5reject beforeload. No promotion,
+expanded-complete0. Source-onlyGPU10/CPUKVseparatebudget and M35Coder7 plan
+prepared; oldCPU/GPUgatesunchanged. Newer matrix rows beyond412/290pending.
+
+Owner pointer retained: "and you do that normal coding and other stuff on live
+vs code, also once reports are made (confirm the checklist) and then continue
+to next model. Dont ever ask again unless you have tried at least 50 models/"
+Campaign stays active; no approval pause or checkpoint-only final response.
+
+22:44-22:49UTC new4B baseline27-row ledger increment passes13preservation
+tests34.124s, stage/independent reconstruction/dry/apply. Now96groups/412configs/
+290seals/153metrics/32dimensions/227columns; all263priorseals/385wholeconfigs/
+80refs/candidateheaders/oldparts/pages/frozenCSV preserved. Literal2/8file paths
+is not promoted to independent grounded-pathmetric; code5/9 andtranslation6/6
+AI diagnostics remain separate from frozen Indic pending/null labels. No model
+count/composite/expanded-completion change. Own newThinking2507Q6 download and
+fullhash finish22:48:44UTC; actual398tensor/header/open-think template parsed.
+No new native response yet; source graph/profile/current capacity review next.
+
+22:37-22:40UTC actual4B-Instruct2507 normal VSCode/Continue frontend settles
+64.750s; native admission rejects6.191536GiBcommit<7.5 withRAM10.188GiB/
+freeGPU6565MiB before launcher/recorder/prompt. Exact owned WM_CLOSE completes,
+no newevent. Source149 and own qualification admissions pass; no UIqualityscore.
+Initial workspace helper fails missing parent before materialization; failed
+claim/permit preserved, unchanged-source retry succeeds after parent creation.
+Sixth sanitized report90a6843c... and per-model checklist record disposition;
+retain artifact for missing useful arms, continue distinctThinking2507 preparation.
+Checkpoint98d1b3b pushed; intentional sealed CRLF causes raw whitespace warnings,
+CR-aware whitespace check passes without changing evidence bytes.
+
 22:34-22:40UTC resumed checkpoint: all716hash-sensitive staged blobs equal
 working bytes; staged whitespace check passes. Post-ledger public audit974/0,
 Markdownlinks1351/0 and five PowerShell parses/0errors. New own4BUI source

@@ -1,0 +1,119 @@
+{
+  "schema": "root-reviewed-cpu-context-qualification-v1",
+  "model_id": "qwen3-4b-instruct2507-q6",
+  "profile": "qwen3-4b-instruct2507-q6-cpu0-cpukv16k-q8-off-no-repack",
+  "profile_sha256": "8d3f084a4af7717aca59f03b44d884295e577c3044adb1df05997a0195b5de4b",
+  "runtime_llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",
+  "context_tokens": 16384,
+  "measured_context_target": 1024,
+  "slots": 1,
+  "weight_placement": "CPU0",
+  "kv_backend": "CPU",
+  "kv_type_k": "q8_0",
+  "kv_type_v": "q8_0",
+  "native_logged_kv_capacity_mib": 1224,
+  "kv_specific_resident_bytes": null,
+  "physical_occupied_kv_growth_measured": false,
+  "load_seconds": 10.047000000020489,
+  "greeting_stream_seconds": 2.9219999999913853,
+  "greeting_first_visible_seconds": 0.6719999999913853,
+  "greeting_complete": true,
+  "cases": [
+    {
+      "case": "1024-cold",
+      "status": "complete",
+      "input_tokens": 1018,
+      "output_tokens": 145,
+      "cached_tokens_observed": 0,
+      "controller_seconds": 79.65599999998813,
+      "stream_seconds": 78.92199999999139,
+      "first_visible_seconds": 46.65600000001723,
+      "typed_facts_correct": 7,
+      "exact_citations_correct": 6,
+      "omitted_history_unknown": null,
+      "response_sha256": "244777db8e7cdd89571b78e031fad26316f2205cf24ae2b92aadb23eb706a26a"
+    },
+    {
+      "case": "1024-repeat",
+      "status": "complete",
+      "input_tokens": 1018,
+      "output_tokens": 145,
+      "cached_tokens_observed": 1017,
+      "controller_seconds": 32.59299999999348,
+      "stream_seconds": 32.110000000015134,
+      "first_visible_seconds": 0.21900000001187436,
+      "typed_facts_correct": 7,
+      "exact_citations_correct": 6,
+      "omitted_history_unknown": null,
+      "response_sha256": "6171b6870ac9f95eaaf694d8675d020422e712f7f9f25ae29b67e98b8a41e5b0"
+    },
+    {
+      "case": "1024-middle-edit",
+      "status": "complete",
+      "input_tokens": 1018,
+      "output_tokens": 146,
+      "cached_tokens_observed": 415,
+      "controller_seconds": 61.10899999999674,
+      "stream_seconds": 60.39100000000326,
+      "first_visible_seconds": 28.844000000011874,
+      "typed_facts_correct": 7,
+      "exact_citations_correct": 6,
+      "omitted_history_unknown": null,
+      "response_sha256": "536dd799ae005da130d767ce4e5bf235086d0ca436b0e7d652bef41fab0c631a"
+    },
+    {
+      "case": "1024-omitted-history",
+      "status": "complete",
+      "input_tokens": 53,
+      "output_tokens": 2,
+      "cached_tokens_observed": 0,
+      "controller_seconds": 3.5460000000020955,
+      "stream_seconds": 2.827999999979511,
+      "first_visible_seconds": 2.625,
+      "typed_facts_correct": null,
+      "exact_citations_correct": null,
+      "omitted_history_unknown": true,
+      "response_sha256": "ae64b95e41ac8e2c3c26d3a5276c824c001991860de7263a4dcc7fd288099adc"
+    }
+  ],
+  "memory_samples": 122,
+  "memory": {
+    "process_working_set_gib": {
+      "min": 0.036670684814453125,
+      "max": 4.5
+    },
+    "process_private_gib": {
+      "min": 0.12115859985351562,
+      "max": 1.7488746643066406
+    },
+    "ram_free_gib": {
+      "min": 6.025249481201172,
+      "max": 10.667545318603516
+    },
+    "commit_available_gib": {
+      "min": 5.317607879638672,
+      "max": 7.337760925292969
+    },
+    "vram_free_mib": {
+      "min": 6262.0,
+      "max": 6516.0
+    },
+    "gpu_c": {
+      "min": 36.06,
+      "max": 41.47
+    }
+  },
+  "normal_owned_stop": true,
+  "new_monitored_event": false,
+  "hardware_stability_claim": false,
+  "actual_file_tool_score": null,
+  "coding_score": null,
+  "editor_ui_evidence": false,
+  "source_grounding_review": "Root whole-read all complete final texts against frozen synthetic fixture; typed facts and exact paths checked.",
+  "timing_limit": "An unintended delegated rg discovery lasted10.2s at unknown UTC; overlap with this run is unknown. No specific timing is claimed unconfounded by that read.",
+  "state_sha256": "7ad9ff6eab1aa0ab39558acebf73325e1d39759a8691e062dbe9e739dc66bd0d",
+  "allocation_sha256": "d40a18328d687733aa389e9f5b044fe4b06ab8ba35df0e9575c316a068e6d131",
+  "memory_sha256": "6a65271f4b90c54e5f32cb3251ab3189583737e40a2c43c14c84035369d66249",
+  "authorization_sha256": "484d5eff87f448650c0022c97ebc62fe308d716c190214275920ead1e62f79e3",
+  "expanded_checklist_complete": false
+}

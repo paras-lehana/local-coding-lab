@@ -1,0 +1,42 @@
+{
+  "model": "qwen3-4b-thinking2507-q6",
+  "alias": "qwen3-4b-thinking2507-q6-gpu10-cpukv16k-q8-lab",
+  "locally_tested": false,
+  "validation_status": "prepared-dense16k-not-native-qualified",
+  "evidence": "Prepared separate own Qwen3-4B-Thinking-2507 Q6 GPU10/16K CPUq8KV control; no native fit, speed, quality, context or IDE claim. Pinned loader counts output: 9 repeating blocks27-35 plus tied output/norm predict1015.075MiB GPU tensors; input embedding remains CPU mapped. CPUq8KV predicts1224MiB, no recurrent state. CPU16K Instruct measured1.748875GiB process private is same-geometry calibration, not Thinking admission proof or CUDA host accounting. Adding0.991284GiB GPU spans,1GiB CUDA/staging uncertainty,1GiB live floor and0.5GiB desktop gives5.240159GiB; provisional commit5.5GiB rounds up, RAM8.0GiB equals WS4.5 plus reserve3.5. CPU stored spans2.379517GiB plus CPUq8KV1.195313GiB leave0.925170GiB inside WS4.5 before compute/runtime/other residency; mmap totals are not private commit. FreeVRAM3072MiB retains provisional compute/driver reserves. Original fullGPU7.5GiB and CPU9.25GiB RAM gates are unchanged. GPU10 and CPU KV/op placement both differ from fullGPU; this is a capacity diagnostic, not a one-factor model comparison. Keep WS4.5/reserve3.5 and all stops; exact own open-think/null-toggle rendering and fresh source/history/admission/full-artifact/runtime proof remain mandatory.",
+  "load_min_ram_free_gib": 8.0,
+  "load_min_commit_available_gib": 5.5,
+  "load_min_vram_free_mib": 3072,
+  "working_set_limit_gib": 4.5,
+  "working_set_reserve_gib": 3.5,
+  "stop_min_ram_free_gib": 2.5,
+  "stop_min_commit_available_gib": 1,
+  "stop_min_vram_free_mib": 400,
+  "stop_gpu_c": 84,
+  "runtime_variant": {
+    "id": "b11838-noprefetch-v1",
+    "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+  },
+  "template_kwargs": {},
+  "template_probe": {
+    "contains": ["<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n<think>\n"],
+    "excludes": []
+  },
+  "args": [
+    "--gpu-layers", "10", "--ctx-size", "16384",
+    "--threads", "4", "--threads-batch", "4",
+    "--cpu-mask", "0x5554", "--cpu-strict", "1",
+    "--cpu-mask-batch", "0x5554", "--cpu-strict-batch", "1",
+    "--batch-size", "16", "--ubatch-size", "16", "--flash-attn", "on",
+    "--cache-type-k", "q8_0", "--cache-type-v", "q8_0",
+    "--no-kv-offload", "--no-op-offload",
+    "--no-host", "--load-mode", "mmap", "--no-repack", "--no-warmup",
+    "--jinja", "--reasoning", "on", "--reasoning-format", "deepseek",
+    "--predict", "2048", "--temp", "0", "--top-p", "1",
+    "--top-k", "0", "--min-p", "0", "--repeat-penalty", "1",
+    "--cache-ram", "0", "--ctx-checkpoints", "0", "--fit", "off",
+    "--timeout", "1200", "--metrics", "--no-context-shift",
+    "--offline", "--no-ui", "--verbosity", "4"
+  ],
+  "qwen3_dense_control": "thinking2507-gpu10-cpukv16k-q8-on"
+}

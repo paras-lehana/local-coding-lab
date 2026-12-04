@@ -37,6 +37,15 @@ CHECKS = ROOT / "benchmarks/checks/context-ladder-v1.json"
 TARGETS = (1024, 4096, 8192, 12288)
 VARIANTS = ("cold", "repeat", "middle-edit", "omitted-history")
 OUTPUT_TOKENS = 1024
+THINKING_OUTPUT_OPTIONS = (3072, 8192)
+THINKING_CONTEXT_PROFILES = {
+    "thinking2507-gpu16k-q8-on": "qwen3-4b-thinking2507-q6-gpuall16k-q8-on-no-repack",
+    "thinking2507-gpu10-cpukv16k-q8-on": "qwen3-4b-thinking2507-q6-gpu10-cpukv16k-q8-on-no-repack",
+}
+PUBLISHER_CONTEXT_SAMPLING = {"temperature": 0.6, "top_p": 0.95,
+    "top_k": 20, "min_p": 0, "seed": 73}
+DEFAULT_CONTEXT_SAMPLING = {"temperature": 0, "top_p": 1.0,
+    "top_k": 0, "min_p": 0, "seed": 73}
 MARGIN_TOKENS = 128
 MAX_TOKENIZER_IDS = 65536  # Defensive response bound, not model context.
 TOLERANCE = 32
@@ -162,11 +171,58 @@ def graph_contract(profile: dict) -> Any:
     raise ValueError("No reviewed graph contract for this model ID")
 
 
+def context_output_budget(value: object = None, profile: Optional[dict] = None) -> int:
+    """Opt in only to two ownThinking16K whole-output diagnostic allowances."""
+    if value is None:
+        return OUTPUT_TOKENS
+    if type(value) is not int or value not in THINKING_OUTPUT_OPTIONS:
+        raise ValueError("Context output override must be strict integer3072 or8192")
+    if profile is not None:
+        if (profile.get("model") != "qwen3-4b-thinking2507-q6"
+                or profile.get("qwen3_dense_control") not in THINKING_CONTEXT_PROFILES
+                or profile.get("template_kwargs") != {}
+                or qwen3_dense_graph.profile_name(profile)
+                    != THINKING_CONTEXT_PROFILES[profile["qwen3_dense_control"]]
+                or qwen3_dense_graph.profile_context(profile) != 16384):
+            raise ValueError("Context output override requires exact ownThinking2507 fullGPU or GPU10/CPUKV16K profile")
+    return value
+
+
+def context_sampling_recipe(value: object = None, output_override: object = None,
+                             profile: Optional[dict] = None) -> Optional[dict]:
+    """One explicit publisher recipe plus8192 whole-output on two own profiles."""
+    if value is None:
+        return None
+    if (type(value) is not str or value != "publisher"
+            or type(output_override) is not int or output_override != 8192):
+        raise ValueError("Context sampling override must be explicit publisher with8192 total output")
+    context_output_budget(output_override, profile)
+    return dict(PUBLISHER_CONTEXT_SAMPLING)
+
+
+def exact_sampling_recipe(actual: object, expected: dict) -> bool:
+    """Prevent int/float/bool substitutions in saved effective sampling policy."""
+    return (type(actual) is dict and set(actual) == set(expected)
+        and all(type(actual[key]) is type(value) and actual[key] == value for key, value in expected.items()))
+
+
+def context_output_cohort(extended: bool, override: object = None,
+                          sampling: object = None) -> str:
+    """Keep both old cohort strings exact unless the new allowance is explicit."""
+    base = "extended-diagnostic" if extended else "diagnostic"
+    sampled = context_sampling_recipe(sampling, override)
+    if override is None:
+        return base
+    return (base + "-context-output" + str(context_output_budget(override))
+            + ("-publisher-sampling" if sampled is not None else ""))
+
+
 def validate_capacity(profile: dict, props: dict,
-                      targets: list[int]) -> int:
+                      targets: list[int], output_override: object = None) -> int:
     """Require the selected graph's native bound and real one-slot capacity."""
     args = profile["args"]
     context = graph_contract(profile).profile_context(profile)
+    output_tokens = context_output_budget(output_override, profile)
     actual = props.get("default_generation_settings", {}).get("n_ctx")
     if (type(actual) is not int or actual != context
             or type(props.get("total_slots")) is not int
@@ -178,7 +234,7 @@ def validate_capacity(profile: dict, props: dict,
             or not targets or targets != sorted(set(targets))
             or any(t not in TARGETS for t in targets)):
         raise ValueError("Native graph one-slot telemetry contract differs")
-    if any(t + TOLERANCE + OUTPUT_TOKENS + MARGIN_TOKENS > actual
+    if any(t + TOLERANCE + output_tokens + MARGIN_TOKENS > actual
            for t in targets):
         raise ValueError("Input target plus output reserve exceeds real slot")
     return actual
@@ -353,15 +409,23 @@ def collect_case(session: LiveSession, native_pid: int, name: str,
                  text: str, measured: dict, alias: str, context: int,
                  deadline: float, cache: bool,
                  output_tokens: int = OUTPUT_TOKENS,
-                 cohort: str = "diagnostic") -> dict:
+                 cohort: str = "diagnostic",
+                 sampling_override: Optional[str] = None) -> dict:
     """Freeze and bound a whole streamed request; partial work stays unscored."""
     if measured["count"] + output_tokens + MARGIN_TOKENS > context:
         raise ValueError("Actual rendered input plus reserve exceeds slot")
+    recipe = context_sampling_recipe(sampling_override, output_tokens)
+    if recipe is not None and (name == "greeting"
+            or cohort not in {context_output_cohort(False, output_tokens, sampling_override),
+                              context_output_cohort(True, output_tokens, sampling_override)}):
+        raise ValueError("Sampled context requires its own labelled cohort; greeting stays T0")
     case = session.output / "cases" / name
     case.mkdir(parents=True, exist_ok=False)
     owner.save_json(case / "tokens.json", measured)
     payload = owner.indic.make_payload(text, alias, max_tokens=output_tokens)
     payload["cache_prompt"] = cache
+    if recipe is not None:
+        payload.update(recipe)
     seconds = session.live(deadline)
     request = case / "request.json"
     response = case / "response.json"
@@ -378,6 +442,10 @@ def collect_case(session: LiveSession, native_pid: int, name: str,
                "cache_requested": cache, "max_output_tokens": output_tokens,
                "declared_case_deadline_seconds": deadline,
                "worker_socket_timeout_seconds": seconds}
+    if recipe is not None:
+        receipt.update(context_sampling_override=sampling_override, context_sampling_recipe=dict(recipe),
+            context_sampling_schema="thinking-context-sampling-v1",
+            context_sampling_scope="Publisher recipe on context request only; separate greeting keeps default T0 recipe")
     owner.save_json(case / "collection.json", receipt)
     try:
         outer_cap = session.live(deadline)
@@ -448,6 +516,23 @@ def ladder(session: LiveSession, state: dict, facts: dict, question: str,
            checkpoint: Callable[[], None]) -> None:
     """Run cold/repeat/edit/omission sequentially, checkpointing each outcome."""
     pid, alias = state["native_process"]["pid"], state["profile"]["alias"]
+    output_tokens = state.get("output_tokens", OUTPUT_TOKENS)
+    if type(output_tokens) is not int:
+        raise ValueError("Context output receipt must retain an integer allowance")
+    sampling = state.get("context_sampling_override")
+    recipe = context_sampling_recipe(sampling,
+        output_tokens if output_tokens != OUTPUT_TOKENS else None, state["profile"])
+    if output_tokens != OUTPUT_TOKENS:
+        context_output_budget(output_tokens, state["profile"])
+        if state.get("cohort") != context_output_cohort(
+                state.get("extended_diagnostic", False), output_tokens, sampling):
+            raise ValueError("Context output diagnostic cohort does not match its allowance")
+    if recipe is not None and (type(state.get("requested_temperature")) is not float
+            or state["requested_temperature"] != recipe["temperature"]
+            or not exact_sampling_recipe(state.get("context_sampling_recipe"), recipe)
+            or not exact_sampling_recipe(state.get("greeting_sampling_recipe"), DEFAULT_CONTEXT_SAMPLING)
+            or state.get("context_sampling_schema") != "thinking-context-sampling-v1"):
+        raise ValueError("Context sampling provenance must match actual effective recipes")
     state["planned_cases"] = [f"{t}-{v}" for t in targets for v in VARIANTS]
     state["cases"] = []
     state["not_run"] = list(state["planned_cases"])
@@ -507,11 +592,27 @@ def ladder(session: LiveSession, state: dict, facts: dict, question: str,
                 if variant == "omitted-history" else (text, measured))
             state["current_case"] = name
             checkpoint()
+            if output_tokens != OUTPUT_TOKENS:
+                measured_count = selected_measure.get("count")
+                if type(measured_count) is not int or measured_count < 0:
+                    raise ValueError("Actual rendered diagnostic token count is invalid")
+                if measured_count + output_tokens + MARGIN_TOKENS > context:
+                    state.update(status="input-reserve-rejected", input_reserve_rejection={
+                        "id": name, "input_tokens_measured": measured_count,
+                        "max_output_tokens": output_tokens, "context_margin": MARGIN_TOKENS,
+                        "actual_context_tokens": context, "request_sent": False,
+                        "scored": False,
+                        "note": "No request/case receipt created; this and later cases stay not_run"})
+                    checkpoint()
+                    return
             try:
+                options = {"output_tokens": output_tokens, "cohort": state["cohort"]}
+                if recipe is not None:
+                    options["sampling_override"] = sampling
                 result = collect_case(
                     session, pid, name, selected_text, selected_measure, alias,
                     context, deadline, variant in {"repeat", "middle-edit"},
-                    cohort=state["cohort"])
+                    **options)
             except BaseException:
                 receipt = session.output / "cases" / name / "collection.json"
                 if receipt.exists():
@@ -534,6 +635,11 @@ def validate_options(args: argparse.Namespace) -> None:
     maximum_case = 3600 if args.extended_diagnostic else 600
     maximum_job = 21600 if args.extended_diagnostic else 10800
     owner.greeting_token_cap(getattr(args, "greeting_max_tokens", 64))
+    context_output_budget(getattr(args, "context_output_tokens", None))
+    sampled = context_sampling_recipe(getattr(args, "context_sampling", None),
+        getattr(args, "context_output_tokens", None))
+    if sampled is not None and getattr(args, "greeting_max_tokens", 64) != 1024:
+        raise ValueError("Sampled Thinking context requires a separate T0/1024 greeting")
     if (not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_.-]*", args.profile)
             or not math.isfinite(args.deadline)
             or not 0 < args.deadline <= maximum_case
@@ -553,11 +659,16 @@ def execute(args: argparse.Namespace) -> int:
         getattr(args, "greeting_max_tokens", 64))
     profile_path = ROOT / "profiles" / (args.profile + ".json")
     profile = lab.read_json(profile_path)
+    output_override = getattr(args, "context_output_tokens", None)
+    output_tokens = context_output_budget(output_override, profile)
+    sampling_override = getattr(args, "context_sampling", None)
+    sampling_recipe = context_sampling_recipe(sampling_override,
+        output_override, profile)
     requested_ctx = int(profile["args"][
         profile["args"].index("--ctx-size") + 1])
     # The same validation repeats with real /props after load.
     validate_capacity(profile, {"default_generation_settings": {
-        "n_ctx": requested_ctx}, "total_slots": 1}, args.targets)
+        "n_ctx": requested_ctx}, "total_slots": 1}, args.targets, output_override)
     auth_path = owner.physical_path(args.authorization)
     authorization = lab.read_json(auth_path)
     baseline = owner.validate_authorization(authorization, args.profile)
@@ -585,8 +696,7 @@ def execute(args: argparse.Namespace) -> int:
     state = {
         "status": "preflight", "started_utc": datetime.now(
             timezone.utc).isoformat(), "fixture_id": "context-ladder-v1",
-        "cohort": ("extended-diagnostic" if args.extended_diagnostic
-                   else "diagnostic"),
+        "cohort": context_output_cohort(args.extended_diagnostic, output_override, sampling_override),
         "extended_diagnostic": args.extended_diagnostic,
         "greeting_deadline_seconds": 600,
         "greeting_max_output_tokens": greeting_cap,
@@ -601,7 +711,7 @@ def execute(args: argparse.Namespace) -> int:
         "graph_metadata_validation": graph_metadata,
         "job_seconds": args.job_seconds, "targets": args.targets,
         "normal_stop_reserve_seconds": 90,
-        "output_tokens": OUTPUT_TOKENS, "context_margin": MARGIN_TOKENS,
+        "output_tokens": output_tokens, "context_margin": MARGIN_TOKENS,
         "requested_seed": 73, "requested_temperature": 0,
         "reasoning_budget": None, "grading": "not performed",
         "planned_cases": [f"{t}-{v}" for t in args.targets for v in VARIANTS],
@@ -614,6 +724,16 @@ def execute(args: argparse.Namespace) -> int:
             ROOT / "lab.py", ROOT / "benchmark.py", owner.WORKER,
             Path(graph.__file__), Path(graph.gguf_metadata.__file__))},
     }
+    if output_override is not None:
+        state.update(context_output_override_tokens=output_override,
+            context_output_scope="Whole sampled context answer: reasoning plus final; greeting cap unchanged",
+            context_output_diagnostic=True)
+    if sampling_recipe is not None:
+        state.update(requested_temperature=sampling_recipe["temperature"],
+            context_sampling_override=sampling_override, context_sampling_recipe=dict(sampling_recipe),
+            greeting_sampling_recipe=dict(DEFAULT_CONTEXT_SAMPLING),
+            context_sampling_schema="thinking-context-sampling-v1",
+            context_sampling_scope="Context requests only; whole sampled answer includes reasoning plus final, greeting keeps default T0 recipe")
     if qwen4_controls.has_control_marker(profile):
         base_source = Path(qwen4_graph.__file__)
         state["code_hashes"][str(base_source.relative_to(ROOT))] = lab.digest(base_source)
@@ -662,7 +782,7 @@ def execute(args: argparse.Namespace) -> int:
         session = LiveSession(output, launcher, baseline, job_end)
         wait_ready(session, profile, state)
         context = validate_capacity(profile, lab.read_json(
-            output / "props.json"), args.targets)
+            output / "props.json"), args.targets, output_override)
         session.live()
         snapshot(session, state["native_process"]["pid"],
                  output / "loaded-empty.json")
@@ -719,6 +839,10 @@ def main(argv: Optional[list[str]] = None) -> int:
     parser.add_argument("--targets", type=int, nargs="+", default=list(TARGETS))
     parser.add_argument("--deadline", type=float, default=600)
     parser.add_argument("--greeting-max-tokens", type=int, default=64)
+    parser.add_argument("--context-output-tokens", type=int, choices=THINKING_OUTPUT_OPTIONS,
+                        help="OwnThinking2507 fullGPU/GPU10 CPUKV16K whole-output3072/8192; default1024 unchanged")
+    parser.add_argument("--context-sampling", choices=("publisher",),
+                        help="Explicit context-only publisher T0.6/p0.95/k20/minp0/seed73, only with8192 output; greeting/default T0 unchanged")
     parser.add_argument("--extended-diagnostic", action="store_true",
                         help="Label a fresh arm; allow case<=3600s and "
                              "job<=21600s. Greeting remains600s with its own cap.")

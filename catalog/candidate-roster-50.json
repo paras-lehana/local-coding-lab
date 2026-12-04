@@ -3,7 +3,7 @@
   "review_date": "2026-12-03",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "19 observed trained lineages and32 untried targets in51source-pinned candidates; original1.7B added as an independently source-qualified small capacity control. Target remains at least50distinct inference-tested identities. Blocked targets still require replacements; this roster is not launch authorization.",
+  "counting_note": "21 observed trained identities and30 unobserved targets in51 source-pinned candidates; quants/configs/downloads/admission rejections do not add identities. Target remains at least50 distinct inference-tested identities.0expanded checklists complete; this roster is not launch authorization.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -1432,8 +1432,8 @@
       "roster_id": "M30",
       "trained_checkpoint_id": "Qwen/Qwen3-4B-Thinking-2507",
       "name": "Qwen3-4B-Thinking-2507",
-      "status": "not-tried",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "Qwen/Qwen3-4B-Thinking-2507",
         "revision": "768f209d9ea81521153ed38c47d515654e938aea",
@@ -1461,20 +1461,20 @@
       "test_question": "Compare same-size trained thinking and instruct checkpoints on citations and code defects",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
-        "native_response": "not-tried",
-        "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
-        "model_specific_usp": "partial-or-not-tried",
+        "artifact_identity": "full-hash-and-own-header-native-verified",
+        "native_response": "observed-greeting-and-two-complete-capped-coding-finals",
+        "actual_file_grounding": "not-tried",
+        "common_coding": "selected-pair-cap512-TTL4of34-merge5of8-both-whole-fail;uncapped2048and8192-length-empty-final-null",
+        "long_context": "1Kcold-output-limited;repeat-edit-omission-not-run;16Kallocation-is-not-retention",
+        "useful_precision_and_settings": "Q6-GPU37-q8KV-T0-cap512-uncapped2048-8192-measured;T06-capacity-rejected;GPU10-source-adopted-not-native",
+        "model_specific_usp": "trained-thinking-only-native-proved;broader-reasoning-Hindi-tools-not-tried",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "pending-for-current-campaign",
+        "report_retirement_review": "report-disposition-recorded;weights-retained-for-missing-useful-controls",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/tasks/2026-12-04-qwen3-thinking2507/2026-12-04-qwen3-thinking2507-v0.13.6.md",
+      "evidence_reference": "reports/2026-12-04-qwen3-thinking2507-q6-gpu16k-cap512-ttlmerge.json"
     },
     {
       "roster_id": "M31",
@@ -1516,7 +1516,7 @@
         "long_context": "1K-and12K-supplied-context-tested",
         "useful_precision_and_settings": "Q6-GPU37-q8KV16K-tested; other-arms-pending",
         "model_specific_usp": "Hindi-baseline-tested",
-        "live_vscode_latest": "not-tried",
+        "live_vscode_latest": "normal-GPU-frontend-ready-native-commit-rejected6.192of7.5;normal-CPU-frontend-ready63.531s-RAM-rejected8.857of9.25-beforeload;no-prompt-or-qualityscore;normal-owned-close",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "baseline-report-checklist-reviewed; weights-retained",
         "full_checklist_complete": false
