@@ -1,5 +1,12 @@
 # Local Coding Lab
 
+**Current candidate:** [Qwen2.5-Coder-7B Q4](docs/tasks/2026-12-04-qwen25-coder7/2026-12-04-qwen25-coder7-v0.13.7.md)
+is response-observed identity22. Bare hi takes2.781s; small supplied-context facts
+are correct inside forbidden JSON fences. The actual-file probe makes zero reads
+and claims unread files. All8Indic questions complete, but strict deterministic
+score is0/6. Full coding, FIM, longer-context, real editor and useful tuning checks
+continue; no promotion. These failures do not establish a Q4-specific cause.
+
 **Latest live editor check (4 December):** [Qwen3-4B-Instruct-2507 Q6](docs/tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
 now runs in normal Continue using a separately admitted partial-GPU/CPU-KV
 profile. It answers the six-file question correctly in 229.628s but misses the
@@ -9,11 +16,12 @@ prerequisite. The native server and dedicated editor stop normally; no new
 monitored event. This is evidence of integration and specific limitations,
 not a production recommendation. Next: coding-trained Qwen2.5-Coder-7B.
 
-The [configuration matrix](docs/experiment-matrix.md) now records 440
-configurations and 313 sealed attempts across 97 artifact/configuration groups;
-21 distinct trained identities have responded, and zero expanded model
-checklists are complete. Older dated counts below are historical. Newest
-partial-GPU Instruct editor rows are still awaiting their separate table append.
+The [configuration matrix](docs/experiment-matrix.md) now records 463
+configurations and 334 sealed attempts across 97 artifact/configuration groups;
+22 distinct trained identities have published response evidence, and zero expanded
+model checklists are complete. Older dated counts below are historical. The
+[newest append](reports/2026-12-04-qwen3-gpu10-ui-ledger.json) includes the partial-GPU
+Instruct qualifier and actual editor rows; two untried editor checks have no seals.
 
 **Current checkpoint (4December IST):** [Thinking2507 Q6](docs/tasks/2026-12-04-qwen3-thinking2507/2026-12-04-qwen3-thinking2507-v0.13.6.md)
 is observed identity21. Hi completes2.375s, but uncapped2048/8192 coding has no

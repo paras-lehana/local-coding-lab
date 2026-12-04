@@ -1,0 +1,41 @@
+{
+  "model": "qwen25-coder7b-q4",
+  "alias": "qwen25-coder7b-q4-partialgpu-cpu16k-lab",
+  "locally_tested": false,
+  "validation_status": "prepared-qwen2-coder-not-native-qualified",
+  "evidence": "Prepared own Qwen2.5-Coder-7B-Instruct Q4_K_M GPU5/16K CPUq8KV control from actual339-tensor header. Untied output/norm plus blocks24-27 store1043533824B (995.191MiB), below1GiB; CPU stored3633586176B plus 499122176B CPUKV predicts3.848885GiB, leaving1.151115GiB within WS5. GGUF context131072 differs from publisher config32768; initial request stays16384 without rope override or128K retention claim. Own decoded Jinja has54LF and32backslash-n sequences; serialized escapes alone do not prove broken rendering. Native own template proof is required. GPU host-charge.972+KV.465+runtime1+workspace.5+uncertainty.75+stop1+desktop.5 predicts5.187GiB, rounded to a separate5.5GiB commit gate. RAM8.5 equals WS5+reserve3.5; freeGPU3072MiB and all stops preserved. These are new source forecasts, not measured fit or old gate reductions. Explicit no-op-offload bounds remaining host operations; a default-op contrast requires separate review. No native response, quality, high/ultra effort or normal IDE claim.",
+  "load_min_ram_free_gib": 8.5,
+  "load_min_commit_available_gib": 5.5,
+  "load_min_vram_free_mib": 3072,
+  "working_set_limit_gib": 5,
+  "working_set_reserve_gib": 3.5,
+  "stop_min_ram_free_gib": 2.5,
+  "stop_min_commit_available_gib": 1,
+  "stop_min_vram_free_mib": 400,
+  "stop_gpu_c": 84,
+  "runtime_variant": {
+    "id": "b11838-noprefetch-v1",
+    "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+  },
+  "template_kwargs": {},
+  "template_probe": {
+    "contains": ["<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n"],
+    "excludes": []
+  },
+  "args": [
+    "--gpu-layers", "5",
+    "--ctx-size", "16384", "--threads", "4", "--threads-batch", "4",
+    "--cpu-mask", "0x5554", "--cpu-strict", "1",
+    "--cpu-mask-batch", "0x5554", "--cpu-strict-batch", "1",
+    "--batch-size", "16", "--ubatch-size", "16", "--flash-attn", "on",
+    "--cache-type-k", "q8_0", "--cache-type-v", "q8_0",
+    "--no-kv-offload", "--no-op-offload", "--no-host", "--load-mode", "mmap", "--no-repack",
+    "--no-warmup", "--jinja", "--reasoning", "off",
+    "--reasoning-format", "deepseek", "--predict", "2048", "--temp", "0",
+    "--top-p", "1", "--top-k", "0", "--min-p", "0",
+    "--repeat-penalty", "1", "--cache-ram", "0", "--ctx-checkpoints", "0",
+    "--fit", "off", "--timeout", "1200", "--metrics",
+    "--no-context-shift", "--offline", "--no-ui", "--verbosity", "4"
+  ],
+  "qwen25_coder_control": "coder7-q4-gpu5-cpukv16k-q8-off-ws5"
+}

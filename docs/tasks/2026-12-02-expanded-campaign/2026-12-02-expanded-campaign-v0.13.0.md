@@ -1,5 +1,17 @@
 # 2 December 2026 expanded model campaign
 
+4December01:51UTC: finite latest-table append published after12metadata tests
+PASS35.450s, independent review and dry/explicit adoption. Current97groups/
+463configs/334seals retain all440prior rows/313seals/97headers/80refs/frozenCSV.
+Own M35Coder7 first native qualifier stops normally with hi2.781s and all four
+1Kvariants complete; seven facts/six citations appear correctly inside unwanted
+JSONfences, omissionUNKNOWN. Actual file probe then makes zero reads, fabricates
+placeholder values and claims two unread paths. Supplied-context retrieval is
+not file navigation. Native tool-capable template/request are recorded. Indic
+and repeat-hi now run; full12/FIM/12K/actual normalContinue/useful tuning pending.
+This is response-observed identity22 awaiting stopped sealed report/registry;
+published registry remains21/0expanded-complete. No promotion/retirement.
+
 4 December 01:24 UTC: the normal Instruct2507 GPU10/CPUq8KV 16K editor run
 has stopped and its dedicated window closed normally. I01 READY 19.657s;
 I02 six actual reads/final 229.628s with nine reviewed facts correct but
@@ -11,7 +23,7 @@ The [model record](../2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
 now reviews all nine checklist items with explicit gaps before rotation. Its
 separate stopped GPU10 qualifier is sealed, four correct 1K controls, 120 memory
 samples and fixed 1,224 MiB CPU KV capacity. Physical occupied-KV growth remains
-unmeasured. The table now contains 97 groups/440 configurations/313 seals,
+unmeasured. The then-current table contains 97 groups/440 configurations/313 seals,
 preserving all prior 412 rows/290 seals and 80 references. Five not-run follow-up
 rows have no measured seal. Counts remain 21 observed identities/zero complete
 expanded checklists/51 roster targets. Next distinct candidate is independently

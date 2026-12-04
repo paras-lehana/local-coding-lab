@@ -1,5 +1,11 @@
 # Models: results, configurations and individual records
 
+Latest [Coder7 Q4 record](tasks/2026-12-04-qwen25-coder7/2026-12-04-qwen25-coder7-v0.13.7.md)
+establishes identity22. Own16KCPUq8KV476MiB/GPU5: hi2.781s, inline1K facts
+correct inside unwanted fences, actual-file0reads/fabricatedinventory, Indic0/6
+strict. Code/FIM/larger-context/editor/tuning remain incomplete; no promotion.
+Current463configs/334seals/51targets/0expanded-complete are separate counters.
+
 **Current editor follow-up:** [Instruct2507 Q6](tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
 GPU10/CPU q8KV 16K now reaches actual Continue. Greeting READY 19.657s;
 six successful file reads/final 229.628s, nine reviewed facts correct but
@@ -19,7 +25,7 @@ normal stop/no new monitored event. Its own UI prerequisite fails; no editor
 prompt. ActualCPU KV1224MiB, GPU weights1015.07MiB; physical KV growth unmeasured.
 Separate Instruct CPU16K qualifies four1K controls with1224MiB
 q8KV, but settled normal editor fails9.25GiB RAM admission at8.857GiB, no prompt.
-21observed/0expanded-complete;51targets,440configs/313seals remain separate.
+21published observed/0expanded-complete;51targets,463configs/334seals remain separate.
 
 **Latest20th identity:** [Qwen3-4B-Instruct-2507 Q6](tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
 GPU37/q8KV16K completes hi,1K/12K, files, Indic and full12. Inline controls each

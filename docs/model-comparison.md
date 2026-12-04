@@ -1,5 +1,12 @@
 # Current model comparison
 
+**Newest distinct candidate:** [Coder7 Q4](tasks/2026-12-04-qwen25-coder7/2026-12-04-qwen25-coder7-v0.13.7.md)
+is identity22. GPU5/CPUq8KV16K hi2.781s; inline retrieval preserves facts/citations
+inside forbidden fences, but actual-file probe performs zero reads and invents
+values/read inventory. Indic strict0/6,JSON1/8. Full12/FIM/normalVSCode/useful
+tuning remain pending. No evidence yet that precision causes these defects.
+Current463configs/334seals,51targets and0expanded-complete remain distinct.
+
 **Latest live VS Code result:** the [Instruct2507 Q6 record](tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)
 now includes a separately admitted GPU10/CPU q8KV 16K profile. Actual Continue
 returns READY in 19.657 seconds, then answers the six-file question in 229.628

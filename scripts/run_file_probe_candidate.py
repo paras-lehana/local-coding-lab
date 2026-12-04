@@ -252,6 +252,8 @@ def execute(args: argparse.Namespace) -> int:
     graph_metadata = None
     if profile.get("model") in owner.qwen3_dense_graph.MODELS:
         graph_metadata = owner.qwen3_dense_graph.inspect_profile_model(model, profile, spec)
+    elif profile.get("model") in owner.coder7_graph.MODELS:
+        graph_metadata = owner.coder7_graph.inspect_profile_model(model, profile, spec)
     output.mkdir(parents=True, exist_ok=False)
     frozen = freeze_probe(output / "probe", profile["alias"], args.deadline,
                           args.max_tokens)
@@ -278,7 +280,9 @@ def execute(args: argparse.Namespace) -> int:
     }
     if graph_metadata is not None:
         state["graph_metadata_validation"] = graph_metadata
-        source = Path(owner.qwen3_dense_graph.__file__)
+        selected = (owner.coder7_graph if profile.get("model")
+                    in owner.coder7_graph.MODELS else owner.qwen3_dense_graph)
+        source = Path(selected.__file__)
         state["code_hashes"][str(source.relative_to(ROOT))] = lab.digest(source)
     owner.save_json(record, state)
     launcher = None

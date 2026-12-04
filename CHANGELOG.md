@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.13.7 - 2026-12-04 (campaign in progress)
+
+- Qualify distinct Qwen2.5-Coder7B Q4 with its own339-tensor Qwen2 contract,
+  default-system template proof,20-source authority and partial-GPU/CPUq8KV16K
+  profile. Hi2.781s; four1Kcontrols complete, three fenced JSON finals fail strict
+  format despite correct inner facts/citations. Seal125own memory samples;
+  fixed476MiB KV capacity is not physical occupied-KV growth.
+- Preserve the separate zero-read file answer with fabricated values/inventory;
+  Indic8complete, strict0/6 andJSON1/8. Full12/FIM/longer context/normalContinue
+  and finite placement/precision comparisons remain in progress. No promotion.
+- Append23configurations/21seals for earlier GPU10qualifier/editor/refusal;
+  retain all440prior configurations/313seals/80references/frozenCSV/oldpages.
+  Current463configs/334seals and22response-observed identities remain distinct;
+  zero expanded checklists complete.
+
 ## 0.13.6 - 2026-12-04 (campaign in progress)
 
 - Complete normal Continue Instruct GPU10 checks: READY 19.657s; six-file answer

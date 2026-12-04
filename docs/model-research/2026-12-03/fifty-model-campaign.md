@@ -1,5 +1,17 @@
 # Fifty-model autonomous campaign
 
+4December02:03UTC: own Coder7 Q4 first qualifier is sealed and registered as
+response-observed identity22, leaving29of51targets unobserved.125samples/hi2.781s/
+four complete1Kcontrols retained: three fenced JSON finals fail strictformat
+despite correct inner facts/paths; omissionUNKNOWN. Separate actualfile0reads/
+fabricated inventory,Indic8complete/strict0of6/JSON1of8. Full12/FIM/12K/normal
+Continue/finite GPU16+KV+Q6 comparisons remain pending;0expanded-complete.
+Newest prior-model ledger append is463configs334seals after12tests35.450s,
+independent review/dry/explicit adoption; all old objects retained. Full408tests
+PASS30.734s, audit1101/0, inline links1444/0. Checkpoint then continue native
+coding; no owner pause, promotion or retirement. Current Coder7 rows still need
+their separate finite matrix append after stopped reports, not borrowed scores.
+
 4DecemberIST,23:32UTC continuation: Thinking2507 is actual observed identity21
 (M30), not another quant of Instruct2507. Cap512 delivers two whole-task failures
 (TTL4/34,merge5/8); uncapped2048/8192 length/empty finals remain null. Original1K
@@ -416,13 +428,13 @@ checklist is incomplete. The machine-readable roster retains complete pins.
 | M26 | [Inkling2Mini26.4B-A3.4B](https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9) | 17.628 | not-tried / large-runtime-blocked |
 | M27 | [Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B/tree/2fc06364715b967f1860aea9cf38778875588b17) | 0.639 | not-tried / small |
 | M28 | [Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B/tree/15852e8c16360a2fea060d615a32b45270f8a8fc) | 1.575 | not-tried / small |
-| M29 | [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a) | 3.526 | not-tried / small-priority |
-| M30 | [Qwen3-4B-Thinking-2507](https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/tree/768f209d9ea81521153ed38c47d515654e938aea) | 3.306 | not-tried / small-priority |
-| M31 | [Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554) | 3.306 | not-tried / small-priority |
+| M29 | [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a) | 3.526 | observed-inference / expanded checklist incomplete |
+| M30 | [Qwen3-4B-Thinking-2507](https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/tree/768f209d9ea81521153ed38c47d515654e938aea) | 3.306 | observed-inference / expanded checklist incomplete |
+| M31 | [Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554) | 3.306 | observed-inference / expanded checklist incomplete |
 | M32 | [Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B/tree/b968826d9c46dd6066d109eabc6255188de91218) | 5.028 | not-tried / medium |
 | M33 | [Qwen3-14B](https://huggingface.co/Qwen/Qwen3-14B/tree/40c069824f4251a91eefaf281ebe4c544efd3e18) | 9.002 | not-tried / medium-conditional |
 | M34 | [Qwen3-32B](https://huggingface.co/Qwen/Qwen3-32B/tree/9216db5781bf21249d130ec9da846c4624c16137) | 19.762 | not-tried / large-conditional |
-| M35 | [Qwen2.5-Coder7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/tree/c03e6d358207e414f1eca0bb1891e29f1db0e242) | 4.683 | not-tried / small-priority |
+| M35 | [Qwen2.5-Coder7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/tree/c03e6d358207e414f1eca0bb1891e29f1db0e242) | 4.683 | observed-inference / expanded checklist incomplete |
 | M36 | [Qwen2.5-Coder14B-Instruct](https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct/tree/aedcc2d42b622764e023cf882b6652e646b95671) | 8.988 | not-tried / medium-conditional |
 | M37 | [Qwen2.5-Coder32B-Instruct](https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct/tree/381fc969f78efac66bc87ff7ddeadb7e73c218a7) | 19.851 | not-tried / large-conditional |
 | M38 | [Devstral-Small-2507 24B](https://huggingface.co/mistralai/Devstral-Small-2507/tree/bd165ab26cebbcc2eea2c4ecbfc07f3ac42b3c39) | 14.334 | not-tried / medium-conditional |

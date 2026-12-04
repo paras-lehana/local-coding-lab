@@ -2,6 +2,51 @@
 
 > Last updated:2026-12-04IST. Times below are explicitly UTC. Latest receipts supersede older active queues.
 
+02:03UTC stopped checkpoint: Coder7 qualifier exporter8controls PASS0.003s,
+root whole-final/source and complete-byte metadata review produces public
+009dfef320...report/125samples. WSmax4.961GiB/private2.207/minRAM4.413/
+commit4.647/freeGPU5247MiB/max35.06C; fixedCPUq8KV476MiB/physicalgrowthnull.
+Registry22identities preserves21old objects; roster29unobserved/51targets;
+0expanded-complete. Indic normally stops01:53:32UTC:8complete; exact strict
+metadata0/6deterministic,JSON1/8 (seven fences), codebehaviornull/translation
+not human-scored. Separate cold/repeat hi3.015/2.250s with0/29cache. New own
+normal-editor source13controls PASS0.130s;197source topology/pins being reviewed,
+no frontend/UI started. GPU16sourceforecast private only, not adopted or fit.
+Public408tests PASS30.734s/audit1101files0findings/1444filelinks0failures;
+M35code/results publication continues before full12native, no checkpoint final.
+
+01:46-01:51UTC while native stopped: newest finite GPU10qualifier/actualUI/
+Thinking prerequisite append12metadata tests PASS35.450s, staged preview and
+independent whole-old-object/null/integrity review pass; dry then explicit
+adoption publishes97groups/463configs/334seals,153metrics/227columns.
+All440old configurations/313seals/97headers/80refs/frozenCSV/oldparts/pages
+preserved. Ten non-title wire requests1,3..11 retained; title2excluded;
+I03P2/7uses variable-denominator source coverage, two unrun edit/history rows
+have no seals/effective settings. Public receipt linked separately; identity
+count remains21published pending M35own seal. Own actual-file attempt normal
+stop01:45:57UTC/74.578s worker: zero reads, invented placeholder values and
+two claimed unread paths, JSONfences; successful inline1Kretention did not
+translate into file navigation. Native template advertises tools and actual
+request supplies read_file; no unsupported claim. Fresh Indic8+repeat-hi run
+now underway with the same exact own profile/authority; no generated code runs.
+
+01:37-01:44UTC M35Coder7 continuation: own20engine/24review-source authority
+passes exact artifact/runtime and initial/final event/resource checks, preserving
+both Dec2 and Dec3ranges. Narrow own Qwen2graph/profile/header/catalog dispatch
+adopted;17focused controls PASS0.223s/full408PASS31.322s before inference.
+Own qualifier normally stops01:42:20UTC/no new monitored event: load9.532s,
+bare hi2.781s stream/1.219s firstfinal,3.531s controller. All four1Kvariants
+complete; root whole-final review finds correct7typed facts/6literal citations
+in cold/repeat/edit, but fenced JSON fails strict formatting; omissionUNKNOWN.
+CPUq8KV476MiB is allocated capacity, physical occupancy/growth remains null.
+This is the22nd response-observed identity, pending stopped sealed report and
+registry update; public count remains21/0expanded-complete. Fresh actual-file
+probe now runs under the same own authority; no code/IDE result claimed.
+Prepared latest InstructGPU10qual/UI and Thinking refusal ledger append has
+23configs/21seals, still unrun; root will review/test/adopt while native stopped.
+Continue through files/Indic/full12/FIM/context/normalVSCode/tuning/report/rotation
+without owner approval or checkpoint-only closeout. Owner apps stay open.
+
 01:33UTC checkpoint validation before continued M35 adoption: public391tests
 PASS30.421s; five real PowerShell parsers0; audit1060files/0findings;1419inline
 file links/0failures. Staged794hash-sensitive evidence/table files match working
