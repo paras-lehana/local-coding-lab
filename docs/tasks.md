@@ -1,5 +1,178 @@
 # Task log — Local Coding Lab
 
+4December publication gate for this checkpoint: public audit1849files/0findings,
+1984Markdown file links/0missing targets, five PowerShell parsers/0errors and
+1568staged sealed-evidence files exactly match working bytes. CR-aware staged
+whitespace check passes; the ordinary check flags retained CRLF in sealed JSON,
+so no evidence bytes are normalized. No changed public Python is staged; the
+438test regression result and focused12+7ledger controls cover this checkpoint.
+Identity recount27observed/52targets/25unobserved/0expanded; all-roster-testedfalse.
+Commit/push this report/data checkpoint, then continue Phi's own-header/native
+qualification. Raw outputs, host settings, weights and credentials stay ignored.
+
+4December10:32UTC checkpoint within the active campaign: both exact ledger
+appends dry-reconstruct then explicitly apply. Canonical103groups/752configs/
+617seals/153metrics/32dimensions/227columns; indexff36b20d/data0c2482a8,
+view0ac78fa1. Prior702/567objects survive48rows, then all750/615survive the two
+frontend rows. All103wholeheaders/80refs/history/frozenCSV retained; no new
+candidate/model identity/composite. Frontend point has only four system metrics;
+qualification failure effective/metrics{} and all UI quality null. Seven controls
+PASS/10.365s;48-row controls12PASS/134.701s. All50newscalar rows root reviewed.
+
+Phi acquisition completes10:25:09UTC,3155622880B/fullSHA72b8446a/atomic rename,
+Efree16134967296B. Root ownheadercapture10125198,196tensors/67F32+129Q6,
+3147371904stored bytes plus8250976header/alignment reaches EOF. Selected native
+role markers read from actual vocabulary; GGUF EOS200020/PAD200029 differ from
+publisher config199999. Complete template46bcd040 read; tools/native compatibility
+pending. PreparedCPU4K/hard2g11controlsPASS/.110s; ownheader successor under
+source review, no Phi native request yet. No new response identity:27/52/0expanded.
+Five PowerShell files parse with0errors; public audit1794/0 and links1955/0
+precede the final two-row adoption, so final publication checks remain pending.
+Work continues to Phi qualification; this checkpoint is not a task closeout.
+
+4December10:22UTC ongoing continuation: sealed LFM remaining-ten070994ff,
+context replaydc5aeb76 and Indic-six08727058. All original twelve coding
+questions have complete separately bounded answers; every whole contract fails,
+without a joined full12 score. Replay7/7facts/4of6mappings, correct edit/UNKNOWN,
+native cache0 underTTTF; Hindi strict0/6 with five format failures keeping
+schema=null/semantic ungraded. Model report and nine-area dispositions updated;
+expanded experimental completeness remainsfalse.
+
+Actual normal official VSCode1.149/Continue2.0 frontend qualifies63.766s;
+root verifies LFM selection, Chat empty input and15policies (six read Automatic,
+nine Excluded/noMCP). Backend resumes under original1GiB process+Job/600s, then
+callback ValueError interrupts before module/HTTP worker/hi; exact predicate
+unknown because original Job exports exception type only. Preserve as unscored
+infrastructure, not model/OOM/driver failure. Native1.938s/Job peak263954432B,
+empty Job/exited process/no cleanup error/no new monitored event. Normal owned
+WM_CLOSE succeeds; owner apps untouched. Public failure reportd11f35b3; no UI
+model prompt, source read, edit or freshness score. Source-only exact-error
+observer proposal retained, six controls unrun, no unjustified relaxed guard.
+
+438 public testsPASS/34.578s after corrected explicit-root bootstrap; the first
+-I discovery fails23imports/224tests and is retained, not hidden. New finite
+48-row metadata append passes12controls/134.701s; all48scalar rows root-reviewed,
+preview29d2c9ba/datafe76e068 preserves old702rows/567seals/103headers/80refs.
+Dry adoption currently running;750/615 is not canonical until explicit apply.
+Phi4-mini Q6 acquisition started after root-reviewed primary metadata/helper,
+existing13acquisition controls and LFM nine-area disposition. No Phi response or
+quality score yet; current trained coverage remains27/52/25unobserved/0expanded.
+Continue through the plan without approval questions or checkpoint closeout.
+
+4December09:42UTC ongoing continuation: all ten remaining LFM frozen coding
+answers complete, root whole-reads every original final including fence0 JS pool,
+then the unchanged WSL namespace graders finish with ten whole-task failures.
+Checks: intervals8/105, DAG49/64, CSV0/120, schedule12/61, inventory6/10,
+multi-file0/1JSON-load check of15expected (remaining behavior not reached),
+SQL report0/20, SQL islands0/20, TypeScript0/26, JS pool6/11. All other frozen
+check sets reached; namespace and TypeScript5.9.3 probes pass. Reviewe8d49af7,
+adapter8dda9ad6, no source repair/host execution/full12 or composite total.
+Standalone sanitized export is pending. Existing separate TTL4/34 and JSmerge0/8
+remain separate diagnostics, not silently joined into a matched full12 cohort.
+
+Context replay's first launch refuses before native creation because root's
+review writer left runtime_manifest_sha256 null. Original files remain;
+metadata-only successor fills the exact existing manifest pin. Fresh review
+11fc146e/authority8ce17e6a now runs four context variants under unchanged
+1GiB process+Job/600s whole/one300s action/1024output with cacheTTTF. No result
+or physical KV growth is claimed yet. Indic source whole-reviewed, four ancestor
+copies exact,8offline controlsPASS/.094s; native six-question action pending.
+GPU17 source feasibility is reviewed but native remains not-tried: separate
+CUDA module/Job proof is unimplemented and current coding/file results do not
+justify delaying rotation for a new controller. No arbitrary GPU28-layer load,
+memory intervention or event reset. Normal bounded VSCode packet remains under
+source preparation. Counts remain27response-observed/52targets/0expanded done;
+continue without checkpoint closeout or approval questions.
+
+4December09:20UTC continuation: publisherV2's exact final-LF control passes
+9tests/.056s, native history/caps/argument/BOS/initial wire proofs pass, then
+actual unforced file answer still makes0calls/reads in15.625s and falsely claims
+AGENTS. Root seals both V1zero-generation harness failure and V2 separately as
+03ad1b36 after12export controls/.021s and66sourcepins; no quality transfer.
+Baseline actions report6aeae455 seals original file1/9facts/0grounded, TTL4/34,
+JS0/8 after8controls/.503s/94pins. Rootwhole original code review precedes
+unchanged isolated grading. No model repair, host execution or full12 aggregate.
+
+All12 finite selector successor passes16controls/.469s. New separately bounded
+intervals,dag,CSV,schedule answers are complete/source-read, not yet graded;
+inventory fix is collecting. Each has a fresh task-specific authority and same
+600s Job/300s action/2048output; no queue, retries or new model count. A root
+postflight display first used a missing optional error key; corrected .get
+check passes, then5offline stop-boundary controls pass. Native's independent
+fresh engine/event/resource admission remains unchanged.
+
+Eleven-row baseline-actions/frontend ledger append passes11controls/117.600s,
+root all-row/source/view review, dry reconstruction then explicit apply.
+Canonical103groups/702configs/567seals; index7806a5dd/dataeca24ca5. Every691old
+row/556seal/103wholeheaders/80refs/history/frozenCSV is retained. Frontend refusal
+has empty effective/metrics, separate two-snapshot memory observation only.
+Registry27/52/25unobserved/0expanded remains. Phi exact acquisition helper and
+primary metadata pass13mocked controls/.134s; root source copy retained, no
+weights downloaded. Its own header/budget/native qualification remain pending.
+Normal bounded LFM UI and finite context reuse packets are in source preparation;
+current work continues without approval questions or checkpoint closeout.
+
+4December08:52UTC continuation: normal original0.6B frontend qualifies67.047s,
+then unchanged native admission refuses settled commit1.584221GiB<3.5 despite
+RAM9.515629/freeGPU6363.13owned processes sum1,504,935,936private bytes and
+1,818,992,640WS bytes; concurrent commit delta0.965778GiB is confounded.
+Workbench-only CDP inspection/normal owned close complete; no model request,
+selection/edit/freshness result. Publicb6212bc5 after8export controlsPASS.399s;
+source247 review/9UI+5pin controls pass. Pin attempta failed before writes on
+one retained dense-test pin; exact nonoperative exception fixes it,247/25engine
+unchanged. Initial -I import bootstrap failure/empty run preserved; explicit
+root+packet runpy bootstrap succeeds without changing sealed source.
+
+LFM embedded baseline separate file/TTL/JS Jobs all stop intentionally/empty/
+dead/cleanup[]/no new event. File13.953s/1turn/0calls falsely claimsAGENTS;
+sources is an array, no actual grounded citations. Root whole-reads both code
+finals, unchanged isolated WSL grading yieldsTTL4/34 andJS0/8, both whole fail;
+two namespace probes pass, source4921fda7/78cdbec5, review41972a98. No host
+execution/repair/full12score. Action12controlsPASS.244s. Publisher-only arm
+8controlsPASS.135s stops08:51:48UTC before any generation: props exposes5486B
+template while pinned raw5487B has one trailingLF. All tool/object caps true;
+source lexer strips oneLF and ctor retains lexer source. This is a harness
+representation-check failure, not a tool/model failure; narrow successor pending.
+
+Canonical ledger now103groups/691configs/556seals after separately reviewed
+CPUcoding4rows andM46protocol4rows, drythenapply. Index645f0787/data7203ea2c;
+all oldrows/wholeheaders/seals/80refs/history/frozenCSV preserved. Metadata
+controls9PASS.014/10PASS.025. Registry27/52/25unobserved/0expanded remains.
+Exact untestedQwen9Q5-only retirement completes08:48:50UTC,6,577,841,376B;
+publicba93bad4, report'snine Q5 areas explicitly deferred. Q4/evidence/C-stage
+untouched; no new quality result. PhiM47 immutable primary metadata captured/
+whole-read, own plan added; weight not downloaded. All12LFM selector successor
+source-prepared only. Continue without questions/checkpoint closeout.
+
+4 December continuation: LFM's corrected V2 stops at08:09:50.545580UTC,
+intentional Job stop0xE0000001/empty/dead/cleanup[]/no new event. Root reads
+literal finals, own BOS calibration and native history. Hi10in/10out0.797s;
+context1001in/142out22.187s. Native CPU mapped915.96/KV192/RS.16MiB;
+42samples private.247246GiB/WS1.128567GiB, minimumRAM8.634193/commit2.976620.
+No physical KV growth measured. Protocol9d21bdd5 and separate unchanged
+rubric/helper reviewec6cf157 publish7/7facts,4/6paths/schemafalse; two citation
+values are0/false. Synthetic history drops structured assistant call/argument;
+returned synthetic body is not actual file-read credit. Standalone nine-area
+record added; registry27/52/25unobserved/0complete, prior26objects retained.
+
+Preserved harness failures: V2original36controls35pass/one missing graph mock;
+root exact one-field test successor36PASS.271s, operative sources unchanged.
+First metadata exporter fails on non-UTF8 native token log; new metadata-only
+successor replaces undecodable log text while raw bytes/hash remain untouched,
+5controlsPASS.187s. First publisher writes reviewed reports then rejects a
+root-guessed lowercased roster identity; separate exact-case registry finisher
+binds actualLiquidAI source and leaves all earlier model objects unchanged.
+No failure is graded as model quality or hidden. New actual-file bounded
+projection is in preparation; existing600s Job cap is not widened to1200.
+
+Original0.6B coding pair export10controlsPASS.146s; exactpublic5ae57d0d and
+model record link added, no full12score. Normal Continue own247source/13consumer
+packet8controlsPASS.031s; identity/owner/README/config sources under root review.
+GUI/nativeUI/frontend calibration not run yet. Desktop and webapp-testing
+skills read; authorization for owned normal editor tests already exists.
+Prior checkpointb3c0a2a pushed onexperiment/flint-precision-20261024 after
+438tests/5PSparses/audit1572/links1798/staged1293sealed+6Python byte checks.
+
 4 December, stopped-engine publication check: 438 public tests pass in 34.313s;
 five PowerShell sources parse with zero errors, content audit 1,572 files has
 zero findings, and 1,798 inline file targets resolve. Scope is local links only,

@@ -1,0 +1,94 @@
+{
+  "schema": "stopped-normal-editor-capacity-v1",
+  "model_id": "qwen3-0.6b-q8",
+  "profile": "qwen3-0.6b-q8-cpu-subset-cpukv16k-off-no-repack",
+  "profile_sha256": "900a7371000d8fbbb124904db19308025e9f92545fa364fde788cfe2e7354523",
+  "status": "frontend-qualified-native-capacity-rejected",
+  "source_inventory_sha256": "4ec98017856bcdc4a569353ce75459b901e17064d437290268fb527293178499",
+  "source_inventory_rows": 247,
+  "prior_qualification_state_sha256": "7ddcd41505469dd5179ca98031be5edea1f3a15144a2a200441b17f470620d55",
+  "profile_context_capacity_tokens": 16384,
+  "native_started": false,
+  "native_actual_context_tokens": null,
+  "native_allocations": null,
+  "native_ui_authority_granted": false,
+  "ide_admission_approved": false,
+  "frontend": {
+    "client": "official VS Code 1.149.0 / normal Continue 2.0.0",
+    "survived_seconds": 67.04700000002049,
+    "normally_closed": true,
+    "force_kill": false,
+    "owner_apps_terminated": false,
+    "workbench_inspected": true,
+    "continue_model_selection_rendered": null
+  },
+  "native_gate": {
+    "status": "capacity-rejected-before-launch",
+    "required_commit_gib": 3.5,
+    "required_ram_gib": 5.25,
+    "required_free_vram_mib": 1024,
+    "settled_commit_shortfall_gib": 1.9157791137695312
+  },
+  "memory": {
+    "before_frontend": {
+      "ram_free_gib": 10.62186050415039,
+      "commit_limit_gib": 94.94080352783203,
+      "commit_available_gib": 2.549999237060547,
+      "vram_free_mib": 6071.0,
+      "gpu_c": 48.97
+    },
+    "settled_frontend": {
+      "ram_free_gib": 9.515628814697266,
+      "commit_limit_gib": 94.94080352783203,
+      "commit_available_gib": 1.5842208862304688,
+      "vram_free_mib": 6363.0,
+      "gpu_c": 49.0
+    },
+    "owned_process_count": 13,
+    "owned_private_bytes_sum": 1504935936,
+    "owned_working_set_bytes_sum": 1818992640,
+    "system_commit_increase_gib": 0.9657783508300781,
+    "scope": "Observed whole frontend tree and concurrent system counters; no causal or unique physical attribution",
+    "physical_model_or_kv_growth": null
+  },
+  "infrastructure": {
+    "ui_controls_passed": 9,
+    "pin_controls_passed": 5,
+    "dense_test_pin_exception": "b617ad47abb5c42d0f023349de0884892d9eb346975e1451833dbff82e0a7992",
+    "operative_source_replacements": 4,
+    "nonoperative_retained_test_replacements": 1,
+    "external_test_added_to_inventory": false,
+    "initial_import_bootstrap_failure": "preserved-root-reviewed-infrastructure-failure",
+    "recovery": "explicit-checkout-and-packet-import-paths-no-source-mutation",
+    "failed_pin_pass_before_writes_preserved": true
+  },
+  "not_run": [
+    "I01-model-greeting",
+    "I02-actual-file-reads",
+    "I03P-plan",
+    "I03-code-edit",
+    "I04-freshness-history"
+  ],
+  "model_quality": null,
+  "latency_to_model_answer": null,
+  "coding_score": null,
+  "expanded_checklist_complete": false,
+  "new_trained_identities": 0,
+  "evidence_sha256": {
+    "before": "8ab42db3393ecf8d08362ef6bfcbbe8298f087637891b2ce79f49e25341aa128",
+    "settled": "3303d9cef02ac8ae9d7f84d75485d7b24a47821c95aa0b93facb98635af03126",
+    "launch": "65e7d6379fdcc4e7bb47d0aff9845ed6cfbd76c6c5580635779ce685f9890358",
+    "close": "1a4424a4731f67689879520c0bb6541666dda2e57a372e7c345f9fbd00741354",
+    "observer_exit": "8e6db25adb6c5a27d58b89b76c05984e54668b9b211df2e4322583f7f810903c",
+    "root_review": "656a48f6d7a6ebe1a599ed7b38d38409d4cd970c3b5c8fc5050f20099adb6b67",
+    "source_inventory": "4ec98017856bcdc4a569353ce75459b901e17064d437290268fb527293178499",
+    "ide_admission": "b2b6015356d8fcfb70498f48dd857cdec3db8f855bfaaf76e1e9828f1e1f69a8",
+    "source_admission": "987ff02189a8fcf345acc02747aa80325d790c44f5780cb19464bb769fa126c0",
+    "inspect_receipt": "e007514c4f4e20ee3028149a65c994ff03864bfac4e356549cdcb966d59a674b",
+    "inspect_snapshot": "44071d661ce4915700b928178d280522dd488f9fdc89c646386d121b6771f85f",
+    "bootstrap_recovery": "6f125164c4cad9d3703477a8b1f847d8ce6bd3fa75e07764828c6d436a354bac",
+    "failed_pin_pass": "d1ba9249cc147d15031018af2afb26ae2f47d0c7f8037f8a20c9edbfeb6bd78f",
+    "profile": "900a7371000d8fbbb124904db19308025e9f92545fa364fde788cfe2e7354523"
+  },
+  "root_review_sha256": "ffd18b632171463a6dc574d5046dcff1e560e873ee9e1349897e774f214d80f9"
+}

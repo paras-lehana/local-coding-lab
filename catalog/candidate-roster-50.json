@@ -3,7 +3,7 @@
   "review_date": "2026-12-04",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "26distinct response-observed trained identities/52source-pinned targets/26unobserved/0expanded complete. Original51targets plus laterM52 retained; quants,downloads and rejected loads do not count.",
+  "counting_note": "27 distinct response-observed identities /52 source-pinned targets /25 unobserved /0 expanded-complete. Original51 plus M52 retained; quant/configuration rows do not add identities.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -2200,8 +2200,8 @@
       "roster_id": "M46",
       "trained_checkpoint_id": "LiquidAI/LFM2.5-1.2B-Instruct",
       "name": "LFM2.5-1.2B-Instruct",
-      "status": "not-tried",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "LiquidAI/LFM2.5-1.2B-Instruct",
         "revision": "b9d816ab510f9a28dca37cb182e9da8b0226e13c",
@@ -2230,19 +2230,19 @@
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "recorded",
-        "native_response": "not-tried",
-        "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
-        "model_specific_usp": "partial-or-not-tried",
-        "live_vscode_latest": "not-tried",
+        "native_response": "observed-see-report",
+        "actual_file_grounding": "failed-zero-reads-both-templates-false-read-claim",
+        "common_coding": "twelve-separate-diagnostic-questions-all-whole-contracts-fail-not-matched-full12",
+        "long_context": "four-1k-variants-partial-citations-cache0-longer-and-physical-growth-not-tried",
+        "useful_precision_and_settings": "Q6-CPU-f16-publisher-template-tested-GPU-q8-KV-other-quants-not-tried",
+        "model_specific_usp": "inline-facts7of7-file-agent-fails-exploratory-Hindi-strict0of6",
+        "live_vscode_latest": "normal-selection-tools-verified-backend-qualification-fails-before-model-prompt-unscored",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "pending-for-current-campaign",
+        "report_retirement_review": "nine-area-dispositions-reviewed-expanded-incomplete-weights-retained",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/tasks/2026-12-04-lfm25-12b/2026-12-04-lfm25-12b-v0.13.11.md",
+      "evidence_reference": "reports/2026-12-04-lfm25-12b-q6-hard1g-protocol.json"
     },
     {
       "roster_id": "M47",

@@ -1,0 +1,197 @@
+{
+  "schema": "lfm-m46-normal-frontend-stopped-qualification-v1",
+  "model_id": "lfm25-12b-instruct-q6",
+  "trained_identity": "LiquidAI/LFM2.5-1.2B-Instruct",
+  "artifact": {
+    "repo": "LiquidAI/LFM2.5-1.2B-Instruct-GGUF",
+    "revision": "8ed288026e23958ad9dfa92d53ed773a8eee7125",
+    "filename": "LFM2.5-1.2B-Instruct-Q6_K.gguf",
+    "bytes": 962843456,
+    "sha256": "c5e895c191a066f6b26a8f09f10e94cdb799e579216f87df61a7e27beacd9a2b",
+    "file_type": 18,
+    "architecture": "lfm2 (LFM2.5-1.2B-Instruct:16 blocks,6 GQA and10 shortconv; own148 tensors)"
+  },
+  "status": "unscored-infrastructure-failure-before-editor-prompt",
+  "native_started_utc": "2026-12-04T10:07:13.577321+00:00",
+  "native_finished_utc": "2026-12-04T10:07:28.729426+00:00",
+  "frontend": {
+    "kind": "normal-official-vscode-normal-installed-continue",
+    "vscode_version": "1.149.0",
+    "continue_version": "2.0.0",
+    "selected_model_label": "LFM2.5 1.2B Q6 - CPU Job 1GiB - CPU KV - 16K server",
+    "selected_mode_before_backend": "Chat",
+    "api_base": "http://127.0.0.1:8082/v1/",
+    "native_port": 8081,
+    "client_input_context": 12288,
+    "client_max_output": 2048,
+    "native_configured_context": 16384,
+    "tool_policies": {
+      "read_file": "Automatic",
+      "create_new_file": "Excluded",
+      "run_terminal_command": "Excluded",
+      "file_glob_search": "Automatic",
+      "view_diff": "Automatic",
+      "read_currently_open_file": "Automatic",
+      "ls": "Automatic",
+      "create_rule_block": "Excluded",
+      "fetch_url_content": "Excluded",
+      "request_rule": "Excluded",
+      "read_skill": "Excluded",
+      "search_web": "Excluded",
+      "edit_existing_file": "Excluded",
+      "single_find_and_replace": "Excluded",
+      "grep_search": "Automatic"
+    },
+    "no_mcp_servers_rendered": true,
+    "normal_close": "owned-main-ended-after-normal-close",
+    "forced_close": false,
+    "owner_apps_terminated": false
+  },
+  "effective_native_condition": {
+    "runtime_id": "b11838-noprefetch-cpu-v1",
+    "runtime_manifest_sha256": "c8287c5a2b3ce93697b833e387729a8e41d25f780d1e407090501af3278edf89",
+    "gpu_layers": 0,
+    "cpu_threads": 4,
+    "batch": 16,
+    "ubatch": 16,
+    "context_tokens": 16384,
+    "kv_k": "f16",
+    "kv_v": "f16",
+    "kv_placement": "CPU",
+    "process_and_job_commit_cap_bytes_each": 1073741824,
+    "working_set_cap_bytes": 2684354560,
+    "whole_native_cap_seconds": 600,
+    "template_kwargs": {},
+    "thinking_effort": null
+  },
+  "settled_frontend_observation": {
+    "observed_utc": "2026-12-04T10:05:18.923270+00:00",
+    "system": {
+      "time": 1796378718.9257722,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 10.578868865966797,
+      "commit_limit_gib": 94.94080352783203,
+      "commit_available_gib": 4.669727325439453,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6240.0,
+      "gpu_c": 49.12,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.01"
+    }
+  },
+  "native_lifecycle": {
+    "status": "failed",
+    "resumed": true,
+    "error": {
+      "type": "ValueError",
+      "winerror": null,
+      "errno": null
+    },
+    "exit_code": 3758096385,
+    "wall_seconds_including_cleanup": 1.9380000000237487,
+    "limits_at_cleanup": {
+      "flags": 8968,
+      "process_bytes": 1073741824,
+      "job_bytes": 1073741824,
+      "active_process_limit": 1,
+      "peak_process_bytes": 262782976,
+      "peak_job_bytes": 263954432
+    },
+    "job_termination_requested": true,
+    "owned_job_empty": true,
+    "owned_process_exited": true,
+    "cleanup_errors": []
+  },
+  "native_error": {
+    "type": "ValueError",
+    "reason": "Finite HTTP qualification failed: None"
+  },
+  "new_monitored_event": false,
+  "before_native_system": {
+    "time": 1796378845.1557744,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 10.815147399902344,
+    "commit_limit_gib": 94.94080352783203,
+    "commit_available_gib": 4.626552581787109,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6127.0,
+    "gpu_c": 49.09,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "after_native_system": {
+    "time": 1796378848.6694498,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 10.741992950439453,
+    "commit_limit_gib": 94.94080352783203,
+    "commit_available_gib": 4.5216064453125,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6128.0,
+    "gpu_c": 49.12,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "allocator_capacities": [
+    {
+      "line": 66,
+      "text": "0.00.167.140 I print_info: no_alloc              = 0"
+    },
+    {
+      "line": 121,
+      "text": "0.00.170.057 I load_tensors:   CPU_Mapped model buffer size =   915.96 MiB"
+    },
+    {
+      "line": 139,
+      "text": "0.00.171.859 I llama_context:        CPU  output buffer size =     0.25 MiB"
+    },
+    {
+      "line": 140,
+      "text": "0.00.172.160 I llama_kv_cache:        CPU KV buffer size =   192.00 MiB"
+    },
+    {
+      "line": 144,
+      "text": "0.00.197.846 I llama_memory_recurrent:        CPU RS buffer size =     0.16 MiB"
+    },
+    {
+      "line": 145,
+      "text": "0.00.197.853 I llama_memory_recurrent: size =    0.16 MiB (     1 cells,  16 layers,  1 seqs  0 rs_seq), R (f32):    0.16 MiB, S (f32):    0.00 MiB, P (f32):    0.00 MiB"
+    },
+    {
+      "line": 151,
+      "text": "0.00.200.064 I sched_reserve:        CPU compute buffer size =     2.63 MiB"
+    }
+  ],
+  "model_ui_prompt_count": 0,
+  "model_ui_greeting": null,
+  "file_read_result": null,
+  "code_edit_result": null,
+  "freshness_result": null,
+  "quality_score": null,
+  "expanded_checklist_complete": false,
+  "additional_observed_trained_models": 0,
+  "interpretation": [
+    "Normal frontend selection and six Automatic read policies were actually inspected; no model prompt reached this client.",
+    "ValueError occurs after resume, before module observations/HTTP worker; original Job receipt omits exception text.",
+    "Exact failed predicate is undetermined: do not label this a model-quality failure, OOM, driver fault or stability proof.",
+    "Peak Job commit is below the cap and no allocator OOM appears in the reviewed log; this alone does not diagnose the exception.",
+    "Greeting, file reads, code edits and freshness remain not tried in normal VSCode because backend qualification failed.",
+    "Later native/UI retry is deferred after independently observed coding and actual-file failures; rotation does not complete expanded coverage."
+  ],
+  "source_evidence_sha256": {
+    "native": "bb73584e04bede44319b74953a6e7f36f73492a5e9e1cfcd6c2a0c52efa480cd",
+    "native_receipt": "9d7e5e235551c59663c140233d80a65f7a788cf9bcdecf045375db1824c41572",
+    "launch": "2d34662da3935a200d72da6a81c8b051e80f22cebc31a9c1d8f2c6217e13bd96",
+    "ownership": "127f38f86cfd8ac181a730564a9bafa8999c16187f16da38abae8ac32d29e0bc",
+    "settled": "94052f34d7b8d67102a5abfef26faf5915db9e9343465eca0512895bd22e1a31",
+    "tools": "8945af6c0598d9681e234997029b84ddf12d94df3df23bf64dbf33510966fe2e",
+    "chat_snapshot": "3aa8136583475e120a9375b57a8a33802caa2c20bec16773007c8c75b70c39cc",
+    "close": "6d7e7ca3d4cb25482331d8a44dc2e8989ad613bd0d7213feba6aef0a858665fd",
+    "source_inventory": "db3c57c8c385e971a58c6bbbab1fd7f24967aa65697b3e06153105ddef42340f",
+    "final_review": "58e5450f3bbb5a97f291b788fe0dc54cbf2aebcf851953ef3cbf009cb4440dd2",
+    "exporter": "d79981eab8696dc310a37172378b892c6edca6bccca0bbf63119685042b62c44"
+  },
+  "public_export_policy": "Reviewed measurements only; raw editor snapshots, ownership and commands stay private."
+}

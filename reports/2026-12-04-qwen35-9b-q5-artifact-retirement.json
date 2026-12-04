@@ -1,0 +1,36 @@
+{
+  "schema": "qwen35-9b-q5-exact-storage-retirement-v1",
+  "status": "retired",
+  "finished_utc": "2026-12-04T08:48:50.7249790Z",
+  "exact_files_retired": 1,
+  "retired_bytes": 6577841376,
+  "free_bytes_before": 12827156480,
+  "free_bytes_after": 19404992512,
+  "model_report": "docs/tasks/2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md",
+  "decision_working_report_sha256": "ee4dce0efe2af601dde7f6c5a66d6a9a1c82f118cbbb5516550e8c5637bf1600",
+  "receipt_sha256": "6f7160e0d532b49216944197597bd891d47102a95e2c6cd93c62285264ce8756",
+  "plan_sha256": "c2b59f0b39a52665c0106e16ddbb230eac905ed45d08f15359630a50cf6771e2",
+  "items": [
+    {
+      "id": "qwen35-9b-q5",
+      "bytes": 6577841376,
+      "sha256": "dc2a39aef291f91a9116ad214058da0d86eb648743a124bd8c333787c4b9c91c",
+      "repo": "unsloth/Qwen3.5-9B-GGUF",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "filename": "Qwen3.5-9B-Q5_K_M.gguf",
+      "deleted": true,
+      "verified_utc": "2026-12-04T08:48:47.3532197Z"
+    }
+  ],
+  "report_checklist_areas_reviewed": 9,
+  "expanded_checklist_complete": false,
+  "q5_native_response_observed": false,
+  "q5_precision_comparison": "not-tried-deferred-for-storage",
+  "tested_q4_retained": true,
+  "c_staged_source_untouched": true,
+  "raw_evidence_profiles_headers_runtime_sources_preserved": true,
+  "pending_tests_completed_by_retirement": false,
+  "owner_apps_terminated": false,
+  "inference_processes_stopped_by_this_action": false,
+  "reason": "Storage-only retirement of exact full-hash-verified Q5 duplicate. All nine areas reviewed in report; Q5 native/coding/file/context/precision/IDE remain not tried and deferred. Q4/evidence/C-staged source retained; no model failure or coverage credit."
+}

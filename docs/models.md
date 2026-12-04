@@ -1,6 +1,31 @@
 # Models: results, configurations and individual records
 
-**4December latest:**26distinct response-observed models /52source-pinned
+**Latest addition:** [LFM2.5-1.2B Instruct Q6](tasks/2026-12-04-lfm25-12b/2026-12-04-lfm25-12b-v0.13.11.md)
+brings coverage to **27 response-observed /52 targets /25 unobserved /0 expanded
+complete**. Its own bounded CPU protocol completes hi in 0.797s and one inline
+context case in 22.187s. Facts are 7/7, exact citations 4/6 and schema fails.
+Native embedded history drops prior structured tool calls. The separate
+[baseline-actions report](../reports/2026-12-04-lfm25-12b-q6-hard1g-baseline-actions.json)
+now records zero file reads/false read claim, TTL4/34 and JS merge0/8, both whole
+tasks failing unchanged isolated checks. Publisher-template history now works,
+but the unchanged file question still makes zero reads; its
+[two-arm report](../reports/2026-12-04-lfm25-12b-q6-publisher-template-file.json)
+retains the original harness failure.
+The [remaining ten coding questions](../reports/2026-12-04-lfm25-12b-q6-remaining-ten-coding.json)
+are graded whole-task failures; together with the separate TTL/merge diagnostics
+they cover twelve questions without a matched full12 score. The
+[replay](../reports/2026-12-04-lfm25-12b-q6-context1k-replay.json) retains7/7facts,
+4/6citations and correct middle-edit/UNKNOWN, but all four native cache counts
+are0 despite requestedTTTF. [Hindi](../reports/2026-12-04-lfm25-12b-q6-indic-six.json)
+strict contracts pass0/6; five format failures retain ungraded/null semantics.
+The [normal VS Code attempt](../reports/2026-12-04-lfm25-12b-q6-normal-frontend-failure.json)
+fails backend qualification before a model prompt; later reads/edit/freshness
+remain untried, quality null. The dedicated editor closes normally.
+Reports are sealed for these tested arms; the expanded checklist stays incomplete.
+Phi4-mini Q6 is the next coding hypothesis; acquisition has started, with no
+native response or quality result.
+
+**Earlier4December protocol checkpoint:**26distinct response-observed models /52source-pinned
 targets /26unobserved /0expanded-complete. [Granite H-Tiny Q4](tasks/2026-12-04-granite/2026-12-04-granite-h-tiny-v0.13.10.md)
 completes its bounded CPU protocol and supplied1K diagnostic: hi1.453s,
 1K36.375s,7facts/4literalcitations. No file/code/editor qualification or
@@ -10,15 +35,18 @@ screen now fails: TTL0/1definition/load check, full34not reached; JS0/8behavior
 checks, all call-stack overflow. Both original sources are graded unchanged in
 isolation; no pair/full12score. All older dated notes retain their original scope.
 
-The [canonical matrix](experiment-matrix.md) is102groups/683configurations/
-548sealed attempts after M44's three protocol rows and original0.6B's six
-CPU16K observations. Every earlier row/seal/header and80legacy references is
+The [canonical matrix](experiment-matrix.md) is103groups/752configurations/
+617sealed attempts after the CPU16K coding pair, LFM protocol, actions/frontend,
+48-row M46 follow-up and two-row normal-frontend appends.
+Every earlier row/seal/header and80legacy references is
 preserved; configuration rows do not add trained identities. M27's
 [exact Q8 retirement](../reports/2026-12-04-qwen35-0p8b-artifact-retirement.json)
 follows its finite report/checklist disposition; unrun coverage remains explicit.
 The [next small-family plan](model-research/2026-12-04/lfm25-12b-plan.md) retains
 the publisher's warning against using LFM2.5-1.2B for programming. Its downloaded
-Q6 is not inference evidence; Phi4-mini is the stronger pending coding hypothesis.
+Q6 acquisition alone was not inference evidence; its later stopped protocol is
+reported above. [Phi4-mini](model-research/2026-12-04/phi4-mini-instruct-plan.md)
+is the next independent coding hypothesis, not a locally measured improvement.
 
 Earlier4December07:04UTC checkpoint: response-observed count was25 after the extra original
 [Qwen3-0.6B CPU-only2K control](tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md).
@@ -47,7 +75,7 @@ then tests Granite H-Tiny, Phi-4-mini and Gemma3-4B for architecture/training
 diversity, with independent headers/budgets/live-file/editor proof. Availability
 and cache forecasts are not a quality ranking or additional tested identities.
 
-Current ledger: [101groups/649configurations/514sealed attempts](experiment-matrix.md),
+Earlier4December ledger snapshot: [101groups/649configurations/514sealed attempts](experiment-matrix.md),
 24 response-observed trained identities and0complete expanded checklists.
 The M28OFF append preserves every prior506row/373seal and80references;
 separate ON/CP2/Q8 append now adds46 rows/seals while preserving that whole

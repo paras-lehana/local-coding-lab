@@ -23,7 +23,13 @@ the sole compile/load check with `NameError: capacity`; the remaining34-check
 contract is not reached. This is a definition-time name error, not an observed
 parser syntax error. JS fails0/8checks with call-stack overflow from recursion
 on unchanged operands. No source repair, host execution, pair/full12score or
-quality transfer is performed. The separately sealed coding report is pending.
+quality transfer is performed. The [separate coding report](../../../reports/2026-12-04-qwen3-06b-q8-cpu-subset16k-coding-pair.json)
+is sealed as `5ae57d0d0a8c171fc88cd5f14d54a4a9df91174e2188d41ec737281abfc5819f`.
+The two whole native lifetimes have 42 and 39 memory samples respectively;
+sampled private peaks are 1.043587 and 1.043217 GiB, with working-set peaks
+1.594223 and 1.593815 GiB. These are process counters, not isolated KV usage.
+Each run has its own four CPU module observations and normal stop. The earlier
+1K context run and its seven observations remain a separate condition.
 
 |Updated nine-area checklist|Disposition|
 |---|---|
@@ -34,13 +40,42 @@ quality transfer is performed. The separately sealed coding report is pending.
 |5Context/memory|16K capacity/four1K reuse/edit/omission observed; longer retrieval and physical KV growth not-tried|
 |6Precision/useful tuning|Q8 CPU-only/OFF;2K and16K are distinct profiles; trained nativeON/GPU alternatives not qualified|
 |7Advertised strengths|Tools/Hindi/identifiers not-tried; text checkpoint lacks vision/native image generation|
-|8Normal liveVSCode|Source route under preparation; actual greeting/file/edit/freshness not-tried|
+|8Normal liveVSCode|Official normal frontend qualified/closed; native commit admission refused; model greeting/files/edit/freshness not-run|
 |9Decision/reproducibility|Retain weights for pending integration; no recommendation or expanded completion|
 
 **Current assessment:** useful for low-memory integration diagnostics, unsuitable
 as the intelligence-first coding upgrade based on these two observed failures.
 These results do not increase distinct-model coverage beyond its earlier M52
 response observation. Older dated sections below remain historical evidence.
+
+## 4December normal frontend trial: commit capacity refusal
+
+The separately owned official VS Code1.149.0 window with normal Continue2.0.0
+qualified for67.047s, then closed normally at08:34:05.644496UTC. It did not start
+the native model or send a model prompt. The actual inspection captured the
+workbench only; it does not establish that Continue selected or used this model.
+The [frontend capacity report](../../../reports/2026-12-04-qwen3-06b-q8-cpu-subset16k-frontend-capacity.json)
+keeps this disposition separate from the earlier native1K/coding runs.
+
+|Frontend-only observation|Result and limit|
+|---|---|
+|Settled system memory|Available RAM9.515629GiB, available commit1.584221GiB, freeGPU6363MiB|
+|Unchanged native load gates|RAM5.25GiB/commit3.5GiB/freeGPU1024MiB; commit fails before native launch|
+|Owned13-process tree|Private-byte sum1,504,935,936B, working-set sum1,818,992,640B; sums are not unique physical residency|
+|Concurrent system change|Available commit decreases0.965778GiB from the sampled prefrontend counter; owner desktop activity confounds attribution|
+|Source/controls|Exact247-source review, four operative substitutions plus one exact nonoperative dense-test pin; nine UI/five pin infrastructure controls pass|
+|Infrastructure recovery|Initial isolated import-path bootstrap failure and empty claim/run retained; explicit checkout+packet paths succeed without changing sealed sources|
+|Actual model UI|I01/I02/I03P/edit/I04 remain unrun; quality/answer latency/physical KV growth remain null; false IDE admission retained|
+
+Free physical RAM alone does not describe the available Windows commit budget.
+Here the native commit floor was the blocking condition despite adequate RAM and
+free VRAM. The measured frontend tree belongs in end-to-end resource planning;
+its private-byte sum and the simultaneous system delta cannot be used as a
+precise causal charge or added twice after the frontend already runs. No gate
+was lowered and no owner apps were closed. The existing coding failures remain
+unchanged; this capacity refusal adds no model-quality failure or trained-model
+credit. Expanded checklist completion remains false, with actual file tools,
+normal code edits and changed-file/history checks still pending.
 
 ## Earlier CPU2K greeting checkpoint
 

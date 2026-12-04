@@ -1,0 +1,25 @@
+{
+  "schema": "lfm-m46-first-protocol-check-failure-v1",
+  "model_id": "lfm25-12b-instruct-q6",
+  "finished_utc": "2026-12-04T08:00:04.497381+00:00",
+  "outcome": "unscored-before-generation",
+  "inner_error": {
+    "type": "ValueError",
+    "reason": "Own LFM native BOS/role/end/bare-assistant protocol differs"
+  },
+  "outer_error": {
+    "type": "ValueError",
+    "reason": "Intentional owned Job stop/cleanup not proved"
+  },
+  "native_stop_reason": "http-qualification-failed",
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "cleanup_errors": [],
+  "new_monitored_event": false,
+  "response_count": 0,
+  "quality_score": null,
+  "source_hypothesis_corrected": "Native rendering removes leading textual BOS; tokenizer separately inserts BOS1. Original run/source preserved.",
+  "qualification_sha256": "ce7819ac950b167766a6b301c8d021fd8a9fa18158e5410f16e75f262a6db1c8",
+  "receipt_sha256": "88a46dd655375691820f60a12c7fb9723bdd0f94e63cc5028c301f5c380572f0",
+  "expanded_checklist_complete": false
+}

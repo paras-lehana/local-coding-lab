@@ -1,14 +1,44 @@
 # Local Coding Lab
 
-**Current coverage:**26distinct models have produced responses out of52planned
+**Latest measured candidate:** [LFM2.5-1.2B Instruct Q6](docs/tasks/2026-12-04-lfm25-12b/2026-12-04-lfm25-12b-v0.13.11.md)
+is response-observed identity **27 of 52** (25 unobserved; no expanded checklist
+complete). CPU greeting takes 0.797s; a 1,001-token inline question returns all
+seven facts but only four of six exact citations, with two citation-type errors.
+The [actual-file and coding screens](reports/2026-12-04-lfm25-12b-q6-hard1g-baseline-actions.json)
+now show zero file reads with a false read claim, TTL 4/34 checks and JavaScript
+merge 0/8. The publisher template fixes structured history rendering but its
+unchanged file question still makes no reads; the
+[separate template report](reports/2026-12-04-lfm25-12b-q6-publisher-template-file.json)
+preserves both attempts.
+The [remaining ten coding questions](reports/2026-12-04-lfm25-12b-q6-remaining-ten-coding.json)
+all fail their whole contracts; malformed two-file JSON reaches only1of15checks.
+The [context replay](reports/2026-12-04-lfm25-12b-q6-context1k-replay.json)
+retains supplied facts and the middle edit but reuses0tokens and fails citations.
+[Strict Hindi checks](reports/2026-12-04-lfm25-12b-q6-indic-six.json) pass0/6;
+five format failures retain ungraded/null semantics. These twelve separately
+bounded coding answers are not a matched full12 score. The [normal editor attempt](reports/2026-12-04-lfm25-12b-q6-normal-frontend-failure.json)
+verifies selection and read-tool settings, then fails backend qualification before
+a model prompt; greeting, code edit and freshness remain untried, quality null.
+Its publisher advises
+against programming, so this is an architecture control, not a recommendation.
+The earlier checkpoint below records its original counts.
+
+**Earlier protocol checkpoint:**26distinct models had produced responses out of52planned
 identities;26remain unobserved and0expanded checklists are complete.
 [Granite H-Tiny Q4](docs/tasks/2026-12-04-granite/2026-12-04-granite-h-tiny-v0.13.10.md)
 completes a bounded CPU greeting/1K protocol, with7/7facts and4/6source mappings.
 Coding, actual files and live VSCode remain unqualified. The original0.6B
 CPU16K context control demonstrates prefix reuse but has format/citation defects;
 its separate TTL/merge screen fails (definition-time NameError and0/8merge
-checks). No new production recommendation. The matrix records683configurations/
-548sealed attempts across102groups, with older evidence kept.
+checks). No new production recommendation. The current matrix records752configurations/
+617sealed attempts across103groups after the separate coding/protocol/actions,
+48-row M46 follow-up and two-row normal-frontend appends,
+with every older row and seal kept. Distinct-model coverage remains27/52.
+
+The original0.6B normal VS Code frontend was opened, inspected and closed normally.
+Its [settled capacity check](reports/2026-12-04-qwen3-06b-q8-cpu-subset16k-frontend-capacity.json)
+refused native loading at1.584GiB available Windows commit versus3.5GiB required.
+No editor model request, code edit or freshness pass is claimed from that run.
 
 **Earlier measured model:** [Qwen3.5-0.8B Q8](docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md)
 is response-observed identity24. Its separate CPU0/16K/CPUq8KV profile answers

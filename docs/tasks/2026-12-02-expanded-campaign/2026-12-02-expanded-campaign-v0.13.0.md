@@ -1,6 +1,28 @@
 # 2 December 2026 expanded model campaign
 
-**4December latest:**26distinct response-observed models /52source-pinned
+4 December: M46 LFM2.5-1.2B Q6 is now response-observed identity27 of52;
+25 remain unobserved and no expanded checklist is complete. Its own corrected
+CPU protocol is [reported](../2026-12-04-lfm25-12b/2026-12-04-lfm25-12b-v0.13.11.md):
+hi0.797s, supplied1K22.187s, seven facts/four citations, schema failure and
+embedded tool-history omission. The first BOS-check failure is preserved,
+unscored. Baseline actual-file testing makes zero reads with a false claim;
+isolated TTL4/34 and JSmerge0/8 both fail. The publisher-template contrast now
+preserves history but still makes zero reads; both attempts are sealed in the
+model report. The remaining ten separately bounded coding answers now have
+unchanged isolated whole-task failures, completing diagnostic question coverage
+without a matched full12 score. Four1Kreplay variants retain7/7facts/4of6citations,
+correct edit/UNKNOWN and0observed cached tokens under requestedTTTF. Strict
+Hindi contracts pass0/6; five format failures retain ungraded/null semantics.
+These stopped arm reports are sealed. Normal VS Code selection/tool settings
+are inspected, but backend qualification fails before a prompt, leaving later
+editing/freshness untried. The owned window closes normally; expanded completion
+stays false. Phi4-mini acquisition has started; no native qualification or quality.
+Original0.6B normal frontend opens/inspects/closes normally, but settled commit
+1.584GiB fails the unchanged3.5GiB native floor; no modelUI request/edit/freshness.
+The live editor failure and nine-area report dispositions are recorded. Retain all
+untried tuning/longer-context/Indic06+08 gaps, then rotate under the living plan.
+
+**Earlier4December protocol checkpoint:**26distinct response-observed models /52source-pinned
 targets /26unobserved /0expanded-complete. [Granite H-Tiny Q4](../2026-12-04-granite/2026-12-04-granite-h-tiny-v0.13.10.md)
 completes its bounded CPU protocol and supplied1K diagnostic: hi1.453s,
 1K36.375s,7facts/4literalcitations. No file/code/editor qualification or
@@ -9,8 +31,9 @@ reuse, but fenced JSON/citation defects persist. Separate stopped TTL/JS coding
 fails: TTL0/1definition/load check, expected34not reached; JS0/8behavior checks.
 Both unchanged isolated grades retain no pair/full12score. Older notes are dated.
 
-The [canonical matrix](../../experiment-matrix.md) is102groups/683configurations/
-548sealed attempts after M44's three rows and CPU16K's six rows. Every previous
+The [canonical matrix](../../experiment-matrix.md) is103groups/752configurations/
+617sealed attempts after the CPU coding, LFM protocol, actions/frontend,
+48-row M46 follow-up and two-row normal-frontend appends. Every previous
 row/seal/header and80legacy references remains unchanged. M27's
 [exact Q8 retirement](../../../reports/2026-12-04-qwen35-0p8b-artifact-retirement.json)
 follows its finite report/checklist disposition; unrun coverage remains explicit.

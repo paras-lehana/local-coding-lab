@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 26,
+  "declared_observed_identity_count": 27,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -952,7 +952,43 @@
       "checklist_complete": false,
       "checklist_reference": "docs/tasks/2026-12-04-granite/2026-12-04-granite-h-tiny-v0.13.10.md",
       "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "LiquidAI/LFM2.5-1.2B-Instruct",
+      "display_name": "LFM2.5-1.2B Instruct Q6 bounded CPU protocol; expanded incomplete",
+      "stage": "response_observed",
+      "artifact_sha256": "c5e895c191a066f6b26a8f09f10e94cdb799e579216f87df61a7e27beacd9a2b",
+      "evidence_reference": "reports/2026-12-04-lfm25-12b-q6-hard1g-protocol.json",
+      "evidence_sha256": "9d21bdd597ba2a348c93fa9d8a6882ede0cf19103c0d37ea1eecaec518154c6f",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Two complete native responses, own BOS/token/CPU/Job proof and intentional owned stop; one inline context review, not file/coding/IDE qualification.",
+      "source": {
+        "repo": "LiquidAI/LFM2.5-1.2B-Instruct",
+        "revision": "b9d816ab510f9a28dca37cb182e9da8b0226e13c",
+        "url": "https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct/tree/b9d816ab510f9a28dca37cb182e9da8b0226e13c",
+        "license": "other",
+        "architecture": "lfm2",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "LiquidAI/LFM2.5-1.2B-Instruct-GGUF",
+        "revision": "8ed288026e23958ad9dfa92d53ed773a8eee7125",
+        "url": "https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct-GGUF/tree/8ed288026e23958ad9dfa92d53ed773a8eee7125",
+        "files": [
+          {
+            "filename": "LFM2.5-1.2B-Instruct-Q6_K.gguf",
+            "bytes": 962843456,
+            "expected_sha256": "c5e895c191a066f6b26a8f09f10e94cdb799e579216f87df61a7e27beacd9a2b"
+          }
+        ],
+        "total_bytes": 962843456,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-12-04-lfm25-12b/2026-12-04-lfm25-12b-v0.13.11.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/tasks/2026-12-04-lfm25-12b/2026-12-04-lfm25-12b-v0.13.11.md",
+      "checklist_status": "incomplete"
     }
   ],
-  "public_report_pins_reviewed_utc": "2026-12-04T07:38:51.359955+00:00"
+  "public_report_pins_reviewed_utc": "2026-12-04T08:16:12.702551+00:00"
 }

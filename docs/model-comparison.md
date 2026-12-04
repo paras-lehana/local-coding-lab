@@ -1,6 +1,31 @@
 # Current model comparison
 
-**4December latest:**26distinct response-observed models /52source-pinned
+**Latest addition:** [LFM2.5-1.2B Instruct Q6](tasks/2026-12-04-lfm25-12b/2026-12-04-lfm25-12b-v0.13.11.md)
+is identity 27/52, with 25 targets still unobserved and no complete expanded
+checklist. Its CPU hi/context delivery is 0.797/22.187s; inline facts 7/7,
+exact citations 4/6, invalid citation value types. The native embedded template
+also omits prior structured tool calls. Its separate
+[baseline actions](../reports/2026-12-04-lfm25-12b-q6-hard1g-baseline-actions.json)
+make zero file reads while claiming one, with1/9typed facts/0grounded citations.
+Unchanged isolated TTL4/34 and JS merge0/8 both fail the whole contract.
+A publisher-template-only contrast restores history but still makes zero reads;
+its [two-arm report](../reports/2026-12-04-lfm25-12b-q6-publisher-template-file.json)
+keeps the pre-generation harness failure separate. The
+[remaining-ten report](../reports/2026-12-04-lfm25-12b-q6-remaining-ten-coding.json)
+grades intervals8/105, DAG49/64, CSV0/120, schedule12/61, inventory6/10,
+two-file0/1load check of15expected, SQLreport0/20, SQLislands0/20, TS0/26 and
+JSpool6/11. Every whole task fails; the two-file load never reaches14 remaining
+checks. These and earlier TTL/merge are separate diagnostics, not a matched
+full12 score. The [replay](../reports/2026-12-04-lfm25-12b-q6-context1k-replay.json)
+retains7/7facts/4of6citations and correct edit/UNKNOWN, but all four observed
+cache counts are0 underTTTF. [Strict Hindi](../reports/2026-12-04-lfm25-12b-q6-indic-six.json)
+passes0/6; five format failures have ungraded/null semantics, not semantic zeros.
+The [normal editor attempt](../reports/2026-12-04-lfm25-12b-q6-normal-frontend-failure.json)
+fails backend qualification before a model prompt; edit/freshness stay untried.
+The owned window closes normally. This publisher-discouraged coding control is not
+selected; report readiness for tested arms is not expanded checklist completion.
+
+**Earlier4December protocol checkpoint:**26distinct response-observed models /52source-pinned
 targets /26unobserved /0expanded-complete. [Granite H-Tiny Q4](tasks/2026-12-04-granite/2026-12-04-granite-h-tiny-v0.13.10.md)
 completes its bounded CPU protocol and supplied1K diagnostic: hi1.453s,
 1K36.375s,7facts/4literalcitations. No file/code/editor qualification or
@@ -9,14 +34,17 @@ reuse, but fenced JSON/citation defects persist. Separate stopped TTL/JS coding
 fails: TTL0/1definition/load check, expected34not reached; JS0/8behavior checks,
 all stack overflow. No pair/full12score. Older dated notes retain their scope.
 
-The [canonical matrix](experiment-matrix.md) is102groups/683configurations/
-548sealed attempts after M44's three rows and CPU16K's six rows. Every previous
+The [canonical matrix](experiment-matrix.md) is103groups/752configurations/
+617sealed attempts after the CPU coding, LFM protocol, actions/frontend,
+48-row M46 follow-up and two-row normal-frontend appends. Every previous
 row/seal/header and80legacy references remains unchanged. M27's
 [exact Q8 retirement](../reports/2026-12-04-qwen35-0p8b-artifact-retirement.json)
 follows its finite report/checklist disposition; unrun coverage remains explicit.
 The [next small-family plan](model-research/2026-12-04/lfm25-12b-plan.md) retains
 the publisher's warning against using LFM2.5-1.2B for programming. Its downloaded
-Q6 is not inference evidence; Phi4-mini is the stronger pending coding hypothesis.
+Q6 acquisition alone was not inference evidence; its later stopped protocol is
+reported above. [Phi4-mini](model-research/2026-12-04/phi4-mini-instruct-plan.md)
+remains a pending independent coding hypothesis.
 
 **4December07:01UTC:** extra [originalQwen3-0.6B](tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md)
 is response-observed identity25,with2bare CPU-only greetings,not a coding/file/

@@ -1,5 +1,77 @@
 # Prompt log — Local Coding Lab
 
+4December prepublication continuation: actual checks1849public files/0findings,
+1984filelinks/0missing,5PowerShell parsers/0errors,1568staged sealed files exact,
+CR-aware cached whitespace passes. No publicPython change;438regression tests
+and12+7targeted ledger controls pass. No final closeout/approval question: the
+checkpoint is being published while Phi source preparation continues.
+
+4December10:32UTC same autonomous owner instruction remains active. Root confirms
+all nine LFM report dispositions, preserves expanded gaps and actual normal
+editor pre-prompt infrastructure failure separately. Ledger appends now adopted
+103/752/617, no model or score inflation. Phi4-mini Q6 download/fullhash/own196
+tensor header verified; actualEOS/template distinctions retained, source-controls
+11PASS, native qualification pending. No question or checkpoint final response;
+continue with source-bound Phi execution and real editor prerequisites.
+
+4December10:22UTC owner direction unchanged: autonomous continuous model tests,
+normal liveVSCode coding/file/freshness, report/checklist review before exact
+rotation, no asks before50distinct response-observed trained identities. Root
+seals LFM ten-task/context/Indic reports; all12question diagnostics delivered,
+allwholefail, no matchedfull12 total. Actual normal frontend selection/tool
+settings verified, backend callback ValueError preHTTP/hi preserved unscored;
+normally closes owned window, no model UI credit. Nine dispositions recorded,
+expanded incomplete.48-row ledger controlsPASS, dry adoption pending; Phi Q6
+exact pinned download active with apps open and baseline Q4 retained. Offline
+438testsPASS following retained import-bootstrap failure. No new identity or
+production promotion; continue autonomously through the next model.
+
+4December09:42UTC owner direction unchanged: autonomous continuous model tests,
+normal liveVSCode, confirmed report checklist before rotation, no asks before
+50distinct response-observed trained identities. Root completes all ten remaining
+LFM original coding answers and isolated grades: all whole tasks fail; malformed
+multi-file JSON reaches only1load check, not15behavior checks. Exact review
+e8d49af7 and all stopped native/code/probe evidence retained; no model repair or
+full12/composite. Four-context native replay is now active after a retained
+pre-native harness refusal on a null runtime-manifest review field. Corrected
+metadata only, existing lifecycle/gates unchanged. Indic8offline controls pass,
+native pending; GPU17 source-feasible/native-not-tried and normal bounded editor
+source work pending. Report/ledger updates continue; no next-model download or
+new observed identity is claimed, current27/52/0expanded remains.
+
+4December09:20UTC ongoing owner direction unchanged: execute normal VSCode
+coding/file/freshness, report/checklist before artifact rotation, no asks before
+50distinct observed identities. Root seals LFM baseline6aeae455 and publisher
+contrast03ad1b36: compatibility improves but zero real reads/false claim remain;
+TTL4/34 and JS0/8 independently fail. Four additional frozen questions delivered
+and whole-read, grading pending; inventory fix collecting with unchanged bounds.
+Ledger now103/702/567 after11tested/preservation-reviewed rows,27/52 observed
+and0expanded complete. Phi13offline acquisition controls pass, no download or
+inference yet. Actual normal bounded editor/context-reuse source work continues.
+
+4December08:52UTC same owner direction: continue autonomously, actual normal
+VSCode coding/file/freshness, explicit report/checklist before exact rotation,
+and no approval question before50distinct response-observed trained identities.
+Root performs normal owned frontend calibration/inspection/close; settled
+Windowscommit1.584<3.5refuses native, unrun model UI remainsnull. LFM actualfile
+fabricates one read after0calls; unchanged reviewed TTL4/34 andJS0/8 both fail.
+Publisher-template control exposes native trailing-newline normalization before
+generation; allcaps true, first failed assertion preserved and correction under
+review. Ledger103/691/556, registry27/52/25/0complete. UntestedQ5duplicate exact
+storage retirement follows nine-area disposition; Q4/evidence retained. Phi
+primary metadata/loader read and source plan prepared, no weight/response credit.
+
+Ongoing29 continuation: root completes corrected LFM short native protocol and
+seals its report/checklist with concrete gaps, then continues file/IDE work.
+Registry now27response-observed/52targets/25unobserved/0expanded complete;
+no additional approvals requested. LFM hi0.797s, inline1001tokens22.187s,
+7facts/4citations/schemafalse; own history-template omission and memory counters
+recorded without claiming actual reads or physical KV growth. Prior BOS failure,
+test-mock error, native-log decoder error and root roster-case error remain
+preserved. Original0.6B coding pair is separately sealed5ae57d0d. Its normal
+Continue derivative passes8controls but actual normal GUI checks remain pending.
+Checkpointb3c0a2a published; work continues rather than ending at publication.
+
 Stopped-engine validation: 438 public tests pass (34.313s), five PowerShell
 parses pass, content audit 1,572/0 and inline file targets 1,798/0. First LFM
 native attempt loads but stops before generation on the BOS-render check;
