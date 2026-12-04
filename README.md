@@ -21,6 +21,12 @@ diagnostic. These incomplete answers stay unscored. Q8 is fully downloaded and
 hash-verified; native precision/cache/vision checks remain pending. CPUq8KV102MiB
 and one recurrent row19.265625MiB are capacities, not measured physical growth.
 
+The separate two-checkpoint control now restores identical1K/12K inputs:
+1025/12252tokens reused. At12K, native prefill is17.91s cold and43ms on repeat;
+middle edits still reprocess and literal citations remain wrong. Native logs
+report19.266MiB per saved recurrent state. This helps reuse, without increasing
+context capacity or proving physical KVgrowth. Its sealed export is pending.
+
 The preceding [Coder7 record](docs/tasks/2026-12-04-qwen25-coder7/2026-12-04-qwen25-coder7-v0.13.7.md)
 retains0/12whole coding passes, separate FIM6/11behavior groups and its genuine
 RAM admission refusals. Its failed/unrun configurations remain visible.

@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+04:52UTC CP2 follow-up: fresh authority admits8.801510GiBfreeRAM/8.157158commit
+and6774MiBfreeGPU, original history retained.1K and12K both normal-stopped/no
+new event, all final answers reviewed. Actual19.266MiB checkpoint restores
+repeat1025/12252cached tokens; middle editcache0/facts7of7/literalpaths0of6,
+omittedUNKNOWN.12Kcoldprefill17.908830s versusrepeat0.043340s, stream22.75/5.687s;
+no randomized causal timing/physicalgrowth claim.28focusedPASS0.129s,
+426publicPASS31.002s. Preserve CP2 source revision before Q8adoption; stopped
+export in preparation. Q8private28controls PASS0.166s against prepared own graph;
+own native Q8 is not yet tried. Registry23/0 unchanged. Continue same goal.
+
 04:40UTC recovery checkpoint: all native engines stopped; Ollama serve exists
 but no llama/Strata engine. ON hi/file, T0TTL+JS/refusal and separate T0.6-b/8192
 reports sealed. TTL unchanged isolated0/34; all three merge finals empty/length,

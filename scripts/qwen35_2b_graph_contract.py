@@ -27,6 +27,8 @@ PROFILE_NAME = "qwen35-2b-q6-gpu25-cpukv16k-q8-off-no-repack"
 PROFILE = PROFILE_NAME
 ON_CONTROL = "gpu25-cpukv16k-q8-on"
 ON_PROFILE_NAME = "qwen35-2b-q6-gpu25-cpukv16k-q8-on-no-repack"
+CHECKPOINT_CONTROL = "gpu25-cpukv16k-q8-off-checkpoints2"
+CHECKPOINT_PROFILE_NAME = "qwen35-2b-q6-gpu25-cpukv16k-q8-off-checkpoints2-no-repack"
 RUNTIME_VARIANT = {
     "id": "b11838-noprefetch-v1",
     "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",
@@ -137,6 +139,21 @@ def expected_on_profile() -> dict:
     return result
 
 
+def expected_checkpoint_profile() -> dict:
+    """One OFF checkpoint-count control with64MiB extra admission allowance."""
+    result = expected_profile()
+    result.update(alias="qwen35-2b-q6-gpu25-cpukv16k-cp2-lab",
+        validation_status="prepared-source-only-own2b-checkpoints2-not-qualified",
+        evidence="Separate own2B Q6 OFF checkpoints2 proposal, not measured. Only inference argument change from OFF is ctx-checkpoints0 to2; min-step remains native default8192, cache-ram0, GPU25/CPUq8KV16K/no-op-offload and sampling unchanged. Source one-row recurrent tensor payload19.265625MiB; two38.53125MiB plus metadata/allocator uncertainty receive64MiB additional RAM and commit admission allowance. Native serialized sizes/positions/restoration must be observed; no physical occupied KV or latency improvement claim.",
+        load_min_ram_free_gib=7.5625, load_min_commit_available_gib=6.0625)
+    result[CONTROL_KEY] = CHECKPOINT_CONTROL
+    args = result["args"]
+    if args.count("--ctx-checkpoints") != 1 or args[args.index("--ctx-checkpoints") + 1] != "0":
+        raise ValueError("Own2B immutable OFF checkpoint flag differs")
+    args[args.index("--ctx-checkpoints") + 1] = "2"
+    return result
+
+
 def _same(actual: Any, expected: Any) -> bool:
     """Distinguish nested bool/int/float and all field/list identities."""
     if type(actual) is not type(expected):
@@ -178,12 +195,14 @@ def profile_context(profile: dict) -> int:
 
 
 def profile_mode(profile: dict) -> bool:
-    """Accept only the two whole exact profiles, preserving strict bool types."""
+    """Accept three finite whole profiles, retaining both old mode identities."""
     if _same(profile, expected_profile()):
         return False
     if _same(profile, expected_on_profile()):
         return True
-    raise ValueError("Own2B profile differs from the two exact mode controls")
+    if _same(profile, expected_checkpoint_profile()):
+        return False
+    raise ValueError("Own2B profile differs from the three finite exact controls")
 
 
 def validate_environment(environ: Mapping[str, str]) -> dict:
@@ -280,6 +299,7 @@ def validate_metadata(metadata: dict, profile: dict) -> dict:
     _review_pins()
     context = profile_context(profile)
     thinking = profile_mode(profile)
+    checkpoint2 = _same(profile, expected_checkpoint_profile())
     if type(metadata) is not dict:
         raise ValueError("Own2B metadata must be an object")
     expected = {"general.architecture": "qwen35", "general.file_type": 18,
@@ -320,6 +340,12 @@ def validate_metadata(metadata: dict, profile: dict) -> dict:
     if thinking:
         result.update(contract_version=2,
             limitations="Own source/header correspondence for the separate exact nativeON control only. Guarded full artifact/runtime verification and actual native open-think/rendered kwargs, memory fit, final-answer quality and editor checks remain separate. No Q8, vision, larger context, request reasoning budget or trained high/ultra effort admitted.")
+    if checkpoint2:
+        result.update(contract_version=3, requested_context_checkpoints=2,
+            source_expected_checkpoint_recurrent_tensor_payload_bytes=20201472,
+            source_expected_two_checkpoint_recurrent_tensor_payload_bytes=40402944,
+            provisional_additional_checkpoint_admission_bytes=67108864,
+            limitations="Separate OFF checkpoints2 source/header contract only. PARTIAL_ONLY is expected to save one current recurrent row per checkpoint and omit non-SWA attention KV; no draft/PLE/multisequence state is admitted. Native serialized sizes/positions/restoration, cache counters, timing, fit and final correctness require observation. The extra64MiB RAM/commit admission allowance is provisional; physical occupied KV/growth is not measured. All old modes remain separate; no Q8, vision, changed spacing, larger context or trained effort admitted.")
     return result
 
 

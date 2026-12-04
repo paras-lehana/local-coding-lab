@@ -2,6 +2,11 @@
 
 ## 0.13.8 - 2026-12-04 (campaign in progress)
 
+- Measure the separate Q6/OFF two-checkpoint control at1K/12K input. Native
+  restores1025/12252tokens on identical repeats; middle edits need full replay.
+  Actual19.266MiB snapshots match the source forecast; physical KVgrowth stays
+  null. Facts remain7/7 and literal citations0/6.28focused/426public tests pass;
+  stopped sanitized export/ledger append pending, no promotion.
 - Register distinct Qwen3.5-2B Q6 as observed identity23 with its own320-tensor
   contract/GPU25/CPUq8KV16K/OFF profile. Seal1K/12K supplied-context, actual-file,
   full12coding, Indic and real normalContinue records. Supplied7/7facts coexist

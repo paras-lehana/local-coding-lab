@@ -1,0 +1,31 @@
+{
+  "model":"qwen35-2b-q6",
+  "alias":"qwen35-2b-q6-gpu25-cpukv16k-cp2-lab",
+  "locally_tested":false,
+  "validation_status":"prepared-source-only-own2b-checkpoints2-not-qualified",
+  "evidence":"Separate own2B Q6 OFF checkpoints2 proposal, not measured. Only inference argument change from OFF is ctx-checkpoints0 to2; min-step remains native default8192, cache-ram0, GPU25/CPUq8KV16K/no-op-offload and sampling unchanged. Source one-row recurrent tensor payload19.265625MiB; two38.53125MiB plus metadata/allocator uncertainty receive64MiB additional RAM and commit admission allowance. Native serialized sizes/positions/restoration must be observed; no physical occupied KV or latency improvement claim.",
+  "qwen35_2b_control":"gpu25-cpukv16k-q8-off-checkpoints2",
+  "load_min_ram_free_gib":7.5625,
+  "load_min_commit_available_gib":6.0625,
+  "load_min_vram_free_mib":4096,
+  "stop_min_ram_free_gib":2.5,
+  "stop_min_commit_available_gib":1,
+  "stop_min_vram_free_mib":400,
+  "stop_gpu_c":84,
+  "working_set_limit_gib":4,
+  "working_set_reserve_gib":3.5,
+  "runtime_variant":{"id":"b11838-noprefetch-v1","llama_sha256":"10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"},
+  "template_kwargs":{"enable_thinking":false},
+  "template_probe":{"contains":["<|im_start|>assistant\n<think>\n\n</think>"],"excludes":[]},
+  "args":[
+    "--gpu-layers","25","--ctx-size","16384",
+    "--threads","4","--threads-batch","4",
+    "--cpu-mask","0x5554","--cpu-strict","1","--cpu-mask-batch","0x5554","--cpu-strict-batch","1",
+    "--batch-size","16","--ubatch-size","16","--flash-attn","on",
+    "--cache-type-k","q8_0","--cache-type-v","q8_0",
+    "--no-kv-offload","--no-op-offload","--no-host","--load-mode","mmap","--no-repack","--no-warmup",
+    "--jinja","--reasoning","off","--reasoning-format","deepseek",
+    "--predict","1024","--temp","0","--top-p","1","--top-k","0","--min-p","0","--repeat-penalty","1",
+    "--cache-ram","0","--ctx-checkpoints","2","--fit","off","--timeout","1200","--metrics","--no-context-shift","--offline","--no-ui","--verbosity","4"
+  ]
+}
