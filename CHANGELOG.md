@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.13.9 - 2026-12-04 (campaign in progress)
+
+- Publish all46 finite M28 nativeON/checkpoint/Q8 rows:100 artifact groups,
+  648 configurations/513 seals,153 metrics/227 columns. Preserve the whole
+  602-row/467-seal baseline,99 candidate headers,80references and historical
+  CSV. New rows retain exact incomplete/refused/null/whole-run-memory scopes;
+  eleven metadata controls pass116.453s. No extra trained identity or composite.
+
+- Add independent Qwen3.5-0.8B Q8 graph/header/profile and three finite collector
+  dispatch branches, retaining all prior catalog objects and model evidence.
+  Reuse the existing811843840-byte fully verified artifact before conditional Q6.
+  Private30controls/public436tests pass; actual first preflight refuses before
+  model/runtime hash/load at2.404587GiBfreeRAM/2.190025GiBcommit versus6.5/5.5.
+  No response, quality, throughput, editor pass or additional identity claimed.
+  Add the standalone report with nine explicit coverage statuses and normal
+  liveVSCode follow-up plan. Owner applications and all old stops stay unchanged.
+
 ## 0.13.8 - 2026-12-04 (campaign in progress)
 
 - Publish M28 OFF baseline ledger:99 groups/602 configurations/467 seals,

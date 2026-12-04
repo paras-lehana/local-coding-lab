@@ -33,6 +33,7 @@ from scripts import qwen35_4b_expansion_contract as qwen4_controls
 from scripts import qwen3_dense_graph_contract as qwen3_dense_graph  # noqa: E402
 from scripts import qwen25_coder7_graph_contract as coder7_graph  # noqa: E402
 from scripts import qwen35_2b_graph_contract as qwen2b_graph  # noqa: E402
+from scripts import qwen35_0p8b_graph_contract as qwen0p8b_graph  # noqa: E402
 
 ENDPOINT = "http://127.0.0.1:8081/v1"
 PORT = 8081
@@ -328,6 +329,9 @@ def record_template_probe(output: Path, profile: dict, rendered: dict,
     elif isinstance(model, str) and model in qwen2b_graph.MODELS:
         state["native_template_probe"] = qwen2b_graph.validate_native_probe(
             profile, rendered)
+    elif isinstance(model, str) and model in qwen0p8b_graph.MODELS:
+        state["native_template_probe"] = qwen0p8b_graph.validate_native_probe(
+            profile, rendered)
     else:
         state["native_template_probe"] = {
             "status": "profile-probe-matched", "qwen_native_mode": None}
@@ -437,6 +441,8 @@ def execute(args: argparse.Namespace) -> int:
         graph_metadata = coder7_graph.inspect_profile_model(model, profile, spec)
     elif profile.get("model") in qwen2b_graph.MODELS:
         graph_metadata = qwen2b_graph.inspect_profile_model(model, profile, spec)
+    elif profile.get("model") in qwen0p8b_graph.MODELS:
+        graph_metadata = qwen0p8b_graph.inspect_profile_model(model, profile, spec)
     output.mkdir(parents=True, exist_ok=False)
     record = output / "owned-indic.json"
     state: Dict[str, Any] = {
@@ -463,11 +469,14 @@ def execute(args: argparse.Namespace) -> int:
     }
     if graph_metadata is not None:
         state["graph_metadata_validation"] = graph_metadata
-        modules = ((qwen4_controls, qwen4_controls.base)
-                   if qwen4_controls.has_control_marker(profile) else
-                   ((qwen2b_graph,) if profile.get("model") in qwen2b_graph.MODELS
-                    else ((coder7_graph,) if profile.get("model") in coder7_graph.MODELS
-                          else (qwen3_dense_graph,))))
+        if profile.get("model") in qwen0p8b_graph.MODELS:
+            modules = (qwen0p8b_graph,)
+        else:
+            modules = ((qwen4_controls, qwen4_controls.base)
+                       if qwen4_controls.has_control_marker(profile) else
+                       ((qwen2b_graph,) if profile.get("model") in qwen2b_graph.MODELS
+                        else ((coder7_graph,) if profile.get("model") in coder7_graph.MODELS
+                              else (qwen3_dense_graph,))))
         for module in modules:
             source = Path(module.__file__)
             state["code_hashes"][str(source.relative_to(ROOT))] = lab.digest(source)

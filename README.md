@@ -1,5 +1,9 @@
 # Local Coding Lab
 
+**Next model:** [Qwen3.5-0.8B Q8](docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md)
+is source-ready, but the first load preflight refuses system RAM/commit before
+inference. Your apps remain open; it has no model-quality or editor result yet.
+
 **Current candidate:** [Qwen3.5-2B Q6](docs/tasks/2026-12-04-qwen35-2b/2026-12-04-qwen35-2b-v0.13.8.md)
 is response-observed identity23. Bare hi takes0.266s; supplied1K facts pass,
 but literal citations fail. The actual-file run reads6/6sources, with7/9facts
@@ -45,16 +49,18 @@ prerequisite. The native server and dedicated editor stop normally; no new
 monitored event. This is evidence of integration and specific limitations,
 not a production recommendation. That check preceded Coder7 and Qwen3.5-2B.
 
-The [configuration matrix](docs/experiment-matrix.md) now records 602
-configurations and 467 sealed attempts across 99 artifact/configuration groups;
+The [configuration matrix](docs/experiment-matrix.md) now records 648
+configurations and 513 sealed attempts across 100 artifact/configuration groups;
 23 distinct trained identities have published response evidence, and zero expanded
 model checklists are complete. Older dated counts below are historical. The
 [M28 baseline append](reports/2026-12-04-experiment-tables-m28-off-v1/index.md)
 adds96 configurations/94 seals while preserving all506 previous configurations,
 373 seals, candidate headers and80 references. Two untried editor checks have
-no measured seals. Separate ON/CP2/Q8 ledger rows remain pending; their sealed
-reports and full condition table are linked in the model record. Registry
-counts and configuration coverage are separate.
+no measured seals. The [later ON/CP2/Q8 append](reports/2026-12-04-experiment-tables-m28-tuning-v1/index.md)
+adds46 rows/seals, preserving every earlier602 row/467 seal and all99 candidate
+headers. These precision/settings rows add no trained identities. Registry
+counts and configuration coverage are separate; M27's initial refusal append
+is pending and supplies no response credit.
 
 **Earlier checkpoint (4December IST):** [Thinking2507 Q6](docs/tasks/2026-12-04-qwen3-thinking2507/2026-12-04-qwen3-thinking2507-v0.13.6.md)
 is observed identity21. Hi completes2.375s, but uncapped2048/8192 coding has no

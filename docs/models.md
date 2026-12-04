@@ -1,9 +1,20 @@
 # Models: results, configurations and individual records
 
-Current ledger: [99groups/602configurations/467sealed attempts](experiment-matrix.md),
+Next candidate [Qwen3.5-0.8B Q8](tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md)
+has independent source integration, but its first fresh preflight refuses
+2.404587GiBfreeRAM/2.190025GiBcommit before load. Existing verified Q8 reuse
+avoids another download; no new response identity, code score or UI result.
+
+The [conditional next-three plan](../research/reviews/2026-12-04-next-candidates.md)
+then tests Granite H-Tiny, Phi-4-mini and Gemma3-4B for architecture/training
+diversity, with independent headers/budgets/live-file/editor proof. Availability
+and cache forecasts are not a quality ranking or additional tested identities.
+
+Current ledger: [100groups/648configurations/513sealed attempts](experiment-matrix.md),
 23 response-observed trained identities and0complete expanded checklists.
 The M28OFF append preserves every prior506row/373seal and80references;
-separate ON/CP2/Q8 matrix append remains pending despite sealed model reports.
+separate ON/CP2/Q8 append now adds46 rows/seals while preserving that whole
+602-row/467-seal baseline. M27's initial refusal append remains pending.
 Earlier dated counts below are retained historical snapshots.
 
 4December finite M28 follow-up: [Q8 hi/1K/file](../reports/2026-12-04-qwen35-2b-q8-hi-context1k-file.json)

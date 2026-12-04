@@ -633,6 +633,17 @@
       "upstream": "https://huggingface.co/Qwen/Qwen3.5-2B",
       "architecture": "qwen35 (2B dense hybrid:24blocks,18Gated DeltaNet recurrent and6full attention; hidden2048,FFN6144,8Q/2KVheads,head256; linear16K/16Vheads of128,inner2048; tied embedding/output;320GGUFtensors,noMTP; native262144; source4231b23dc2c4)",
       "license": "apache-2.0"
+    },
+    "qwen35-0p8b-q8": {
+      "name": "Qwen3.5-0.8B-Q8_0",
+      "repo": "unsloth/Qwen3.5-0.8B-GGUF",
+      "revision": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+      "filename": "Qwen3.5-0.8B-Q8_0.gguf",
+      "bytes": 811843840,
+      "sha256": "0ad885ffd4bb022fc4f0d33a3308fa108ef8613159d3b3a67e23abca056b7a6c",
+      "upstream": "https://huggingface.co/Qwen/Qwen3.5-0.8B",
+      "architecture": "qwen35 (0.8B dense hybrid:24blocks,18Gated DeltaNet recurrent and6full attention; hidden1024,FFN3584,8Q/2KVheads,head256; linear16K/16Vheads of128,inner2048; tied embedding/output;320GGUFtensors,noMTP; native262144; source4231b23dc2c4)",
+      "license": "apache-2.0"
     }
   }
 }

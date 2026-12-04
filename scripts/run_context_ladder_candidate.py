@@ -33,6 +33,7 @@ from scripts import qwen35_4b_expansion_contract as qwen4_controls
 from scripts import qwen3_dense_graph_contract as qwen3_dense_graph  # noqa: E402
 from scripts import qwen25_coder7_graph_contract as coder7_graph  # noqa: E402
 from scripts import qwen35_2b_graph_contract as qwen2b_graph  # noqa: E402
+from scripts import qwen35_0p8b_graph_contract as qwen0p8b_graph  # noqa: E402
 
 FIXTURE = ROOT / "benchmarks/fixtures/context-ladder-v1"
 CHECKS = ROOT / "benchmarks/checks/context-ladder-v1.json"
@@ -174,6 +175,8 @@ def graph_contract(profile: dict) -> Any:
         return coder7_graph
     if isinstance(model, str) and model in qwen2b_graph.MODELS:
         return qwen2b_graph
+    if isinstance(model, str) and model in qwen0p8b_graph.MODELS:
+        return qwen0p8b_graph
     raise ValueError("No reviewed graph contract for this model ID")
 
 

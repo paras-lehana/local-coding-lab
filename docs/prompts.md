@@ -1,5 +1,22 @@
 # Prompt log — Local Coding Lab
 
+Current finite publication: M28tuning canonical100groups/648configurations/
+513seals after root whole46-row preview and dry/apply checks. Preserve all602
+prior rows/467seals/99headers/80references/historicalCSV; trained identities23,
+expanded-complete0. M27Q8source/header/profile and five-control sealed capacity
+report are ready for reproducible publication; no second native attempt while
+availablecommit remains under5.5GiB. Conditional next-three research is
+Granite/Phi-mini/Gemma3-4B, with independent geometry/USP/gates and original51
+targets retained. Continue actual qualification/normaleditor when admitted.
+
+Ongoing29,v0.13.9: continue autonomously without another approval; normal
+VSCode/report checklist remains mandatory. Own M27Q8source integration is
+reviewed/tested, but first fresh preflight refuses systemRAM/commit before
+load. Sealed refusal5bb59fd6 retains null quality/effective{} and zero response
+credit. Apps stay open; no lower floor or blind retry. Complete M28tuning table
+append and fresh M27 qualification only when naturally admissible. Registry23
+observed/0expanded-complete, all51targets retained; no checkpoint-only final.
+
 Ongoing29,4December continuation: user says "i told you you always continue
 your plan, dont wait for me" and requires actual normal liveVSCode checks,
 report/checklist review before rotation and no further approval before50

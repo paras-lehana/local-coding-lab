@@ -1,5 +1,26 @@
 # Task log — Local Coding Lab
 
+05:43UTC M28tuning apply succeeds:canonical100groups/648configs/513seals,
+index4c5a1ffc/dataee6711a5; all602priorrows/467seals/99headers/80refs/historyCSV
+preserved.46root-reviewed rows splitQ625/Q821. Separate M27admission table
+append preparing. Passive05:41:56RAM10.046143GiB/commit5.089367/freeGPU6442:
+more availableRAM still does not satisfy5.5commitgate; no second authorizer or
+native retry. Current436public tests pass, phase source/metadata only; no new
+model response or retirement. Continue checkpoint and own qualifier whenfit.
+
+05:38UTC M27 own source integration:30private controls PASS0.216s,436public
+PASS34.223s,audit1255/0. Root review28/engine24 preserves original ranges;
+first authorizer root-aa-a refuses05:30:08UTC before header/fullhash/runtime/
+native:RAM2.404586792/commit2.190025330GiB/freeGPU6611. No identity24 or quality.
+Seal admission report5bb59fd6 after five controlsPASS.011s/nine metadata inputs.
+Root creates standalone v0.13.9 with all nine checklist statuses and normal
+VSCode plan; actual230-source UI integration unadopted/unrun. Later passive
+snapshot05:36:24UTC improves naturally toRAM7.154457/commit5.308502/freeGPU6393,
+still below5.5commitgate; no retry/load/apps closed or causal memory diagnosis.
+M28tuning11controlsPASS116.453s,46rows/46seals staged and individually reviewed:
+Q625/Q821,all602previousrows/467seals/99headers exact. Dryadopter running,
+canonical still602/467/99 until explicit apply succeeds. Continue same goal.
+
 05:27UTC continuation: OFF ledger adoption succeeds with99groups/602configs/
 467seals; all506prior rows/373seals,80references and historical CSV retained.
 Q8 follow-up f2af41 binds61inputs/eight controlsPASS.003s and literal TTL0/34,

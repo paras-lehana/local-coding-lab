@@ -1,5 +1,16 @@
 # 2 December 2026 expanded model campaign
 
+4December05:38UTC: M28 finite report/checklist review and Q8source/evidence
+checkpoint654b82a published. OFF ledger602configs/467seals/99groups; later46
+tuning rows are staged/reviewed, dryadopter active, not yet canonical. Next
+[M27Qwen3.5-0.8BQ8](../2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md)
+reuses its full-hash-verified existing artifact before conditional Q6. Own
+graph/profile/three collectors pass30private/436public controls. First fresh
+load preflight refusesRAM2.405/commit2.190GiB before native; no response count
+or quality. Later passivecommit5.309still fails5.5gate; apps unchanged. Continue
+offline reporting/source work and fresh admission when independently possible.
+Normal own VSCode remains planned, not API-substituted. Registry23/0complete.
+
 4December finite continuation: M28Q6 nativeON, Q6CP2 and Q8screens now run.
 ON retains file defects and gives no merge final even at8192output. CP2 logs
 19.266MiB states and restores identical1K/12K prefixes, but middle edits replay
