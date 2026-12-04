@@ -1,5 +1,12 @@
 # Local Coding Lab
 
+**Current coverage:**25distinct models have produced responses; zero expanded
+checklists are complete. The latest [CPU-onlyQwen3-0.6B control](docs/tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md)
+answers two greetings below1second,with measured low private memory. It is an
+extra checkpoint outside the original51-model roster,whose27remaining targets
+are unchanged. Greetings do not establish coding quality. The matrix now has
+671configurations/536sealed attempts,including22M27CPU observations.
+
 **Latest measured model:** [Qwen3.5-0.8B Q8](docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md)
 is response-observed identity24. Its separate CPU0/16K/CPUq8KV profile answers
 hi in0.719s and retains7/7inline facts, but the actual-file probe makes0reads

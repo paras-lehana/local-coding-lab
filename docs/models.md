@@ -1,5 +1,14 @@
 # Models: results, configurations and individual records
 
+Latest response-observed count is25 after the extra original
+[Qwen3-0.6B CPU-only2K control](tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md).
+Two greetings complete in0.594/0.438s with three actual owned CPU-only module
+proofs and normal stop; privatepeak0.225887GiB/WS0.778091GiB. This is not a
+coding recommendation. All51original targets remain,27still unobserved and
+0expanded-complete. Current ledger101groups/671configs/536seals adds22M27CPU
+observations while preserving every prior649row/514seal; extra0.6B ledger
+append remains pending. Dated earlier counts below retain their original scope.
+
 Storage rotation: [M28Q6/Q8 exact retirement](../reports/2026-12-04-qwen35-2b-artifact-retirement.json)
 removes only the two tested weight files after finite rejection/report review,
 3,586,974,208bytes. Source/evidence/settings remain; untried coverage is not

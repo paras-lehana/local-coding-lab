@@ -1,5 +1,13 @@
 # Current model comparison
 
+**4December07:01UTC:** extra [originalQwen3-0.6B](tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md)
+is response-observed identity25,with2bare CPU-only greetings,not a coding/file/
+editor recommendation. Stream0.594/0.438s; privatepeak0.225887GiB versus
+WS0.778091GiB across22samples. OwnCPUq8KV119MiB at2K and12cached repeat
+tokens do not prove long-context retention or a causal CUDA saving. Original
+51targets/27unobserved and0expanded-complete remain. M27's22CPU rows are now
+canonical101groups/671configs/536seals,all prior rows and evidence retained.
+
 **4December M27CPU follow-up:** [Qwen3.5-0.8B Q8](tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md)
 establishes identity24 through the [own CPU0 qualifier](../reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json),
 not an intelligence upgrade. Bare hi0.719s;1Kfacts7/7,exactpaths2/6,edit/UNKNOWN

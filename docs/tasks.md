@@ -1,5 +1,29 @@
 # Task log — Local Coding Lab
 
+4December07:04UTC: strict CPU-only originalQwen3-0.6B2K cold/repeat hi
+completes normally06:49:25UTC,threeownedHaswellmodule snapshots/noCUDA,
+13input10output each,.594/.438s,repeat12cached+1new.22samples show
+private.225887GiB/WS.778091,CPUq8KV119MiB,mapped604.15MiB,compute1.03.
+Eight stopped-export controlsPASS.003s; report1511cfa8 sealed. Root registry
+adds identity25. First metadata publisher refusesunplannedidentity BEFOREany
+write; preservedsource/trace retained. Corrected by adding M52 to the roster,
+preservingall51oldwholeobjects/all24oldidentityobjects. Actual coverageCLI:
+25observed/52targets/27unobserved/0expandedcomplete. No code/file/editor score.
+Separate16Kbudget3.5commit/5.25RAM proposal derives actualprivatepeak plus
+.813477GiBextraKV/workspace/uncertainty/stop margins; original2.25gate exact.
+
+M27CPU ledger12controlsPASS.056s; root reviewsall22rows, drythenexplicitapply
+succeeds101groups/671configs/536seals. Prior649rows/514seals/101headers/80refs/
+historyCSV exact. Indexfccd2b39/data6b08026f; no new quality/composite from
+unscoredanswers/UIrefusal. Publiccheckpoint988b297 preservesfourM27reports
+andM28exactretirement; audit1360/0,inline1665/0,fivePSparse,1083stagedsealed
+blobs+changedPythonbyte-exact. Granite16metadata controlsPASS.169s,no native.
+OwnGranite private Job-bound1GiB/3.25commit or2GiB/4.25proposal preserves
+all oldprofiles,gates and currentauthorities; no load yet. Stagingduplicates
+are an E:-named junction toC:,so no deletion or E:spaceclaim was made.
+Fresh436publictestsPASS34.072s,audit1411files/0findings,inline1701/0.
+Continue plan,normalVSCode remainsrequired; no asks/finalcheckpoint.
+
 4December M27CPU results: sealed qualifierf39a519f establishes identity24
 with13input/12output hi0.719s stream,seven supplied facts/twoexactpaths and
 correct changed/UNKNOWN/cache0.76samples:WS1.239590/private0.841869GiB peaks,

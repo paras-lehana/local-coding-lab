@@ -2,6 +2,12 @@
 
 ## 0.13.9 - 2026-12-04 (campaign in progress)
 
+- Observe originalQwen3-0.6B Q8 CPU-only2K cold/repeat greetings with three
+  actual CPU module proofs; sealed1511cfa8,identity25. AppendM52 while retaining
+  all51original roster objects/27unobserved targets; coding/IDE remain untried.
+  Add22M27CPU ledger rows to101groups/671configs/536seals, preserving every
+  prior649row/514seal and all null/whole-run memory boundaries.
+
 - Observe M27Q8 CPU0/16K/OFF as the24th trained identity: hi0.719s,
   supplied facts7/7/exactpaths2/6,cache0. Actualfile0reads/false6claims;
   full12 eight graded whole failures,three length/null,one isolatedheap/null.

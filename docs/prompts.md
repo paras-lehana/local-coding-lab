@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+Ongoing29,4December07:04UTC: owner continues autonomous plan and normal
+ownedVSCode/file/coding checks,no furtherapproval before50actual identities.
+Actual originalQwen3-0.6B CPU-only2K twohi normalstop now sealed1511cfa8;
+13in10out,.594/.438s,threeCPUmoduleproofs,privatepeak.225887/WS.778091GiB.
+No file/code/editor/16K claim. Rootrecords identity25 by appending M52,
+preservingall51originalrosterobjects/all24prioridentityobjects. The first
+publisher refusedunplannedidentitybeforewrites; source/tracepreserved,
+correctedcoverageCLI25observed/52targets/27unobserved/0expandedcomplete.
+M27fourreportssealed and22ledgerrowsapplied101/671/536,all649/514prior
+evidence unchanged. New16KCPUbudget/Graniteboundedmemory plans are source
+only; appsopen,originalstops/events/ownershipkept. Continuewithoutfinal.
+
 Ongoing29 measured continuation: M27CPUqualifierf39a519f and full12numeric
 38c05c4c are sealed; registry24actualtrainedidentities/0expanded-complete,
 all51targets/27untried. Hi.719s,1Kfacts7of7/paths2of6/cache0; actualfile0reads/

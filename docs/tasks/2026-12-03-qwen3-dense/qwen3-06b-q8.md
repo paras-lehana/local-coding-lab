@@ -1,7 +1,63 @@
-# Qwen3-0.6B Q8: capacity control, no inference yet
+# Qwen3-0.6B Q8: CPU-only greetings observed, coding unqualified
+
+**4December continuation:** the unchanged CPU-only2K profile now completes
+two greetings and stops normally at06:49:25.927346UTC. This is an extra trained
+checkpoint outside the original51-target roster; it must not erase an untried
+roster target. Its [stopped report](../../../reports/2026-12-04-qwen3-06b-q8-cpu-subset-hi.json)
+is sealed as`1511cfa81aadf87222b7afcb959528802cdbe531a2e451e457c263e86f063ec7`;
+root now records response-observed identity25,with all24prior records and the
+whole51-target roster preserved. No instruction/file/coding/editor score exists.
+
+The new source renewal preserves the original2.25GiB commit/4.25GiB RAM/
+WS1.75GiB/reserve2.5GiB/freeGPU1024MiB admission and every stop floor.
+It pins36review files/24engine sources, exact own310-tensor header, original
+CPU manifest and unchanged two event histories. Fifteen focused controls
+pass0.155s; fresh final authorization has11.184895GiB availableRAM,
+3.661739GiB availablecommit and6241MiB freeGPU. Apps stay open.
+
+|Measured CPU-only2K control|Observation|
+|---|---|
+|Load|7.063s|
+|Cold hi /repeat|0.594s /0.438s stream;first text0.141s /0.078s|
+|Actual native input/output|13input/10output tokens each;both final answers complete|
+|Cold/repeat reuse|0cached /12cached;repeat evaluates1new prompt token|
+|Native decode|20.468 /25.508tok/s;not a randomized causal performance comparison|
+|Actual backend|Three owned PID/parent/FILETIME/module observations show CPU-only,ggml-cpu-haswell.dll;no accelerator modules observed at those points|
+|Native buffer capacities|CPU mapped604.15MiB,CPUq8KV119MiB,CPUcompute1.03MiB;no CUDA buffer logged|
+|22sample process peaks|WS0.778091GiB/private0.225887GiB;not model-only physical occupancy|
+|Whole-run minima|AvailableRAM10.066330GiB/commit3.134365GiB/freeGPU6193MiB;max48.16C|
+|Lifecycle|Owned native35212/launcher127420,requestedstop/exit0,no new monitored event;not a hardware-stability certification|
+
+The actual embedded OFF template and13-token rendering are calibrated against
+generation usage. CPU-only observations are bounded snapshots, not proof of
+all possible future DLL loads. Dense q8KV is119MiB at2K and a source forecast
+of952MiB at16K: this dense0.6B model has more KV capacity per token than the
+hybrid0.8B. Weight size alone cannot select the long-context winner. A repeat
+with12cached tokens does not establish persistent chat memory or12K retention.
+
+|Current nine-item checklist|Disposition|
+|---|---|
+|1Identity/provenance|Own artifact/runtime/310-tensor header/OFF render/token calibration done;conversion-input provenance remains limited|
+|2Short requests|Cold/repeat greetings complete with actual CPU module proof and normal stop|
+|3Instructions/actual files|not-tried;no source-grounded result|
+|4Executable coding|not-tried;2K/two64-token greeting budget does not qualify2048-output frozen coding|
+|5Context/memory|2K capacity and greeting reuse observed;larger retrieval/edit/omission/physical KV growth not-tried|
+|6Precision/useful tuning|Q8/CPU-only/OFF observed;older CUDA and hard384 capacity refusals remain;16K is a separate calibrated proposal,not tried|
+|7Advertised strengths|Tools/think switch/Hindi and literal identifiers not-tried;vision/native image generation unsupported for this text checkpoint|
+|8Normal liveVSCode|not-tried;no API substitute for files,edits,freshness|
+|9Decision/reproducibility|Partial measured report;do not promote or retire;retain exact weights and unfinished controls|
+
+**Assessment:** useful as a small capacity/runtime control, with fast observed
+greetings and a modest CPU footprint. No appropriate coding workload or coding
+bug can yet be established. It is not the recommendation for intelligence and
+many instruction files. Expanded checklist and all composite scores remain
+incomplete/null. A separately budgeted16K/2048-output CPU condition must retain
+the old2K profile and obtain its own source,admission and native qualification.
+
+## Historical3December capacity attempts (unchanged evidence)
 
 3December2026. This is a separately trained original Qwen3 checkpoint, not a
-quantization of Qwen3.5-4B. It adds no inference-observed identity yet.
+quantization of Qwen3.5-4B. At that historical point it had no observed response.
 
 The model tests the smallest practical source-qualified dense path while the
 owner keeps applications open. It is a runtime/capacity control, not the proposed

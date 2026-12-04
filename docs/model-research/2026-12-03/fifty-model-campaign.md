@@ -1,5 +1,17 @@
 # Fifty-model autonomous campaign
 
+4December07:04UTC: observedidentities25;source-pinnedroster52 now includes
+M52originalQwen3-0.6B CPU-only2K,while all51original targetobjects remain
+unchanged and27ofthose remainunobserved. No expandedchecklist complete.
+Its [stopped twohi report](../../../reports/2026-12-04-qwen3-06b-q8-cpu-subset-hi.json)
+has exactCPUmoduleproofs,normalstop/.594-.438s responses; file/code/editor
+and16Kpending. The original-roster-only validator initially refused the
+metadata append beforewrites; rosterextension fixes the actualplan invariant
+without lowering any test threshold or counting a newquant. M27CPU22rows
+are now canonical671configs/536seals/101groups,allolddata preserved. Next
+independent16KCPUcondition and ownGranite boundedJob/protocol preparation
+continue; neither sourcepreparation nor capacityrejection adds a modelcount.
+
 4December continuation: M27ownQ8 CPU0 qualifier is sealed as identity24;
 all51original targets retained/27unobserved/0expanded-complete. Short supplied
 facts pass7/7 but actualfile0reads/false6inventory; full12eightgradedwhole
@@ -474,7 +486,7 @@ checklist is incomplete. The machine-readable roster retains complete pins.
 | M25 | [Param2-17B-A2.4B-Thinking](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking/tree/a49618234cc317129db8c77778973d3b2bb0d6d1) | 10.544 | not-tried / medium-provenance-gated |
 | M26 | [Inkling2Mini26.4B-A3.4B](https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9) | 17.628 | not-tried / large-runtime-blocked |
 | M27 | [Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B/tree/2fc06364715b967f1860aea9cf38778875588b17) | 0.812 Q8 observed;0.639 Q6 planned | CPU response observed;file/coding failures;expanded partial |
-| M28 | [Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B/tree/15852e8c16360a2fea060d615a32b45270f8a8fc) | 1.575 | not-tried / small |
+| M28 | [Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B/tree/15852e8c16360a2fea060d615a32b45270f8a8fc) | 1.575 Q6;2.012 Q8 | observed-inference / finite rejection;weights retired;expanded partial |
 | M29 | [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a) | 3.526 | observed-inference / expanded checklist incomplete |
 | M30 | [Qwen3-4B-Thinking-2507](https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/tree/768f209d9ea81521153ed38c47d515654e938aea) | 3.306 | observed-inference / expanded checklist incomplete |
 | M31 | [Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554) | 3.306 | observed-inference / expanded checklist incomplete |
@@ -490,10 +502,12 @@ checklist is incomplete. The machine-readable roster retains complete pins.
 | M41 | [DeepSeekR1-Distill-Qwen14B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/tree/1df8507178afcc1bef68cd8c393f61a886323761) | 8.988 | not-tried / medium-conditional |
 | M42 | [DeepSeekR1-Distill-Qwen32B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B/tree/711ad2ea6aa40cfca18895e8aca02ab92df1a746) | 19.851 | not-tried / large-conditional |
 | M43 | [gpt-oss20B](https://huggingface.co/openai/gpt-oss-20b/tree/6cee5e81ee83917806bbde320786a8fb61efebee) | 12.110 | not-tried / medium-conditional |
-| M44 | [Granite4.0-h-tiny7B-A1B](https://huggingface.co/ibm-granite/granite-4.0-h-tiny/tree/791e0d3d28c86e106c9b6e0b4cecdee0375b6124) | 4.231 | not-tried / small-priority |
+| M44 | [Granite4.0-h-tiny7B-A1B](https://huggingface.co/ibm-granite/granite-4.0-h-tiny/tree/791e0d3d28c86e106c9b6e0b4cecdee0375b6124) | 4.231 | downloaded/header reviewed only;native not-tried |
 | M45 | [Granite4.0-h-small32B-A9B](https://huggingface.co/ibm-granite/granite-4.0-h-small/tree/b8c0982bab7fde4eb48110f5a069527c008fab39) | 19.477 | not-tried / large-conditional |
 | M46 | [LFM2.5-1.2B-Instruct](https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct/tree/b9d816ab510f9a28dca37cb182e9da8b0226e13c) | 0.963 | not-tried / small |
 | M47 | [Phi4-mini-instruct3.8B](https://huggingface.co/microsoft/Phi-4-mini-instruct/tree/cfbefacb99257ffa30c83adab238a50856ac3083) | 3.156 | not-tried / small-priority |
 | M48 | [Olmo3-7B-Think](https://huggingface.co/allenai/Olmo-3-7B-Think/tree/d97e442d7cc678210054dbcc9b440894d62c89a4) | 4.472 | not-tried / small |
 | M49 | [Gemma3-12B-it](https://huggingface.co/google/gemma-3-12b-it/tree/96b6f1eccf38110c56df3a15bffe176da04bfd80) | 8.074 | not-tried / medium |
 | M50 | [Gemma3-4B-it](https://huggingface.co/google/gemma-3-4b-it/tree/093f9f388b31de276ce2de164bdc2081324b9767) | 3.155 | not-tried / small-priority |
+| M51 | [Qwen3-1.7B Q6](https://huggingface.co/Qwen/Qwen3-1.7B/tree/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e) | 1.418 | observed-inference / expanded partial;see own model report |
+| M52 (appended) | [OriginalQwen3-0.6B Q8](https://huggingface.co/Qwen/Qwen3-0.6B/tree/c1899de289a04d12100db370d81485cdf75e47ca) | 0.639 | two CPU-only greetings observed;file/code/context/editor not-tried |
