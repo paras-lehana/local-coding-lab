@@ -1,5 +1,30 @@
 # Prompt log — Local Coding Lab
 
+Ongoing29 measured continuation: M27CPUqualifierf39a519f and full12numeric
+38c05c4c are sealed; registry24actualtrainedidentities/0expanded-complete,
+all51targets/27untried. Hi.719s,1Kfacts7of7/paths2of6/cache0; actualfile0reads/
+false6inventory. Full12eightgradedfailures,threelengthnulls,oneNodeheapnull,
+no total. Root reviews all original delivered code; no hostcandidateexecution
+or repair. Own230source UIroute passes20controls after a test-mock fix but
+initialcommit preflight refuses4.75 beforefrontend; laterpassive3.964commit
+with11.467RAM is not the same failedpoint. Preserve nullactualIDEclaims.
+Current436public tests PASS33.229s,12qualifier/8full12export controls pass;
+file/UIexports now sealed3a2145a5/27d0a240 after8controlsPASS.023s; currentresults
+ledger append remains pending. Existing CPUrenewal15controlsPASS.155s. Continue the
+existingCPU-only0.6B2.25commit lane with freshsource/event/runtime authority;
+neverlower oldgates. No asks,checkpoint-onlyfinal or50-modelcompletion claim.
+
+Ongoing29 continuation06:03UTC: owner requires autonomous execution, normal
+liveVSCode coding/files, model-wise reports/checklist disposition and50actual
+response-observed trained identities before more approval. Current one-row
+admission append is applied101groups/649configs/514seals with all prior data
+preserved; refusal is null quality/no new identity. Root retires only exact
+reported M28Q6/Q8 weights,3586974208B; GraniteQ4 next-asset download verifies
+its pin, without inference credit. A separately budgeted CPU0M27 profile is
+reviewed/adopted and28private/436public controls pass; fresh own authority
+admits,1K/greeting collection is active. GPU profile/gates/event baselines/apps
+stay unchanged. No checkpoint-only final, approval question or completion claim.
+
 Current finite publication: M28tuning canonical100groups/648configurations/
 513seals after root whole46-row preview and dry/apply checks. Preserve all602
 prior rows/467seals/99headers/80references/historicalCSV; trained identities23,

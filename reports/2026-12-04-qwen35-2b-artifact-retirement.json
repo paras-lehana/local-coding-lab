@@ -1,0 +1,47 @@
+{
+  "schema": "qwen35-2b-exact-artifact-retirement-v1",
+  "status": "retired",
+  "finished_utc": "2026-12-04T05:45:51.8763111Z",
+  "exact_files_retired": 2,
+  "retired_bytes": 3586974208,
+  "free_bytes_before": 13892227072,
+  "free_bytes_after": 17479159808,
+  "model_report": "docs/tasks/2026-12-04-qwen35-2b/2026-12-04-qwen35-2b-v0.13.8.md",
+  "decision_report_git_commit": "ce3a5ea",
+  "decision_working_report_sha256": "60890225adf56040f97f59ab2ce41b1b6b0f56c575afd1e126b105ae5d53b8d3",
+  "decision_git_report_sha256": "60890225adf56040f97f59ab2ce41b1b6b0f56c575afd1e126b105ae5d53b8d3",
+  "decision_report_text_equal_after_eol_normalization": true,
+  "decision_report_raw_bytes_preserved_privately": true,
+  "receipt_sha256": "6205a97f493883aae5a49c020d34eaa44c38588c35924e90b134790ade985ee2",
+  "plan_sha256": "2d48b09bb92f7c2eb2807b8ddbf6ef5e967c8d590a19f5a3dac709871f6b924b",
+  "items": [
+    {
+      "id": "qwen35-2b-q6",
+      "bytes": 1574961408,
+      "sha256": "fc90339420b4298887aafb307a4291c55440b730133bbffe6ba9630503dcb548",
+      "repo": "unsloth/Qwen3.5-2B-GGUF",
+      "revision": "f6d5376be1edb4d416d56da11e5397a961aca8ae",
+      "filename": "Qwen3.5-2B-Q6_K.gguf",
+      "deleted": true,
+      "verified_utc": "2026-12-04T05:45:43.8930318Z"
+    },
+    {
+      "id": "qwen35-2b-q8",
+      "bytes": 2012012800,
+      "sha256": "1b04acba824817554f4ce23639bc8495ff70453b8fcb047900c731521021f2c1",
+      "repo": "unsloth/Qwen3.5-2B-GGUF",
+      "revision": "f6d5376be1edb4d416d56da11e5397a961aca8ae",
+      "filename": "Qwen3.5-2B-Q8_0.gguf",
+      "deleted": true,
+      "verified_utc": "2026-12-04T05:45:47.9913046Z"
+    }
+  ],
+  "report_checklist_areas_reviewed": 9,
+  "expanded_checklist_complete": false,
+  "raw_evidence_profiles_headers_runtime_sources_preserved": true,
+  "untried_vision_editor_context_and_semantic_checks_completed_by_retirement": false,
+  "inference_processes_stopped_by_this_action": false,
+  "owner_apps_terminated": false,
+  "resource_or_hardware_change": false,
+  "reason": "Finite-rejected2B precision/mode/checkpoint/editor evidence published before exact-file storage rotation. Keep12GiB E:reserve for subsequent artifacts; retirement provides no quality/completeness/memory-release claim."
+}

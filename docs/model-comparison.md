@@ -1,5 +1,18 @@
 # Current model comparison
 
+**4December M27CPU follow-up:** [Qwen3.5-0.8B Q8](tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md)
+establishes identity24 through the [own CPU0 qualifier](../reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json),
+not an intelligence upgrade. Bare hi0.719s;1Kfacts7/7,exactpaths2/6,edit/UNKNOWN
+correct,cache0. NativeCPU weights763.78MiB/KV102/RS19.27/CUDA_Hostcompute4.09
+and processWS1.240/private0.842GiB peaks are different quantities,not physical
+KVgrowth. Separate actual-file answer fabricates6reads after0calls. Full12
+has8graded whole failures,3length/null and1isolatedheap/null; qualifier,
+full12,file and UI-refusal reports are sealed,full12/composite null.
+Normal editor preflight refuses commit4.75
+before frontend; no actual prompt/edit/history pass. Registry24/0expanded;
+matrix649configs/514seals includes only its earlier GPU admission so far.
+GraniteH-Tiny Q4 is downloaded/hash-verified only. No promotion.
+
 **4December finite tuning follow-up:** own M28
 [Q8](../reports/2026-12-04-qwen35-2b-q8-hi-context1k-file.json) uses the same
 Q6OFF/CP0 inference arguments, independent larger-weight gates and22-source

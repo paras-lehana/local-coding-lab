@@ -3,7 +3,7 @@
   "review_date": "2026-12-04",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "23 observed trained identities and28 unobserved targets in51 source-pinned candidates; quants/configs/downloads/admission rejections do not add identities. Target remains at least50 distinct inference-tested identities.0expanded checklists complete; this roster is not launch authorization.",
+  "counting_note": "24distinct response-observed trained identities;27of51original source-pinned targets still untried. Quants/configs/downloads/admission refusals do not count; expandedcomplete0. This roster is not a scheduler or launch authorization.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -1288,8 +1288,8 @@
       "roster_id": "M27",
       "trained_checkpoint_id": "Qwen/Qwen3.5-0.8B",
       "name": "Qwen3.5-0.8B",
-      "status": "not-tried",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "Qwen/Qwen3.5-0.8B",
         "revision": "2fc06364715b967f1860aea9cf38778875588b17",
@@ -1313,12 +1313,12 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "small",
-      "runtime_gate": "qwen35 source exists; verify smaller graph metadata and explicit thinking template",
+      "runtime_gate": "OwnQ8 CPU0/16K/CPUq8KV/OFF greeting and1K qualifiers observed; originalGPU25 refusal preserved. Actualfile/code/editor and expandedcoverage are separate; originalprospectiveQ6 remains untried.",
       "test_question": "Tiny standalone control and optional later draft; draft speed and standalone quality separate",
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "recorded",
-        "native_response": "not-tried",
+        "native_response": "observed-see-report",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "partial-or-not-tried",
@@ -1329,8 +1329,8 @@
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md",
+      "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json"
     },
     {
       "roster_id": "M28",

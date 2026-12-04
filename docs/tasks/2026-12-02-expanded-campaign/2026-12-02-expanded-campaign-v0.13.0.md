@@ -1,5 +1,23 @@
 # 2 December 2026 expanded model campaign
 
+4December06:44UTC: M27CPU0 qualifier/file/full12 and pre-frontend editor
+refusal are sealed; registry24response-observed/0expanded-complete/all51targets.
+Actual file0reads/fabricated6; eight graded coding failures,three output-limit
+nulls and one isolated heap/null,full12 total null. The normal editor remains
+untried after pairedcommit refusal,not an API-derived pass. Existing0.6B
+CPU-only2K lane keeps its original2.25commit gate;15renewal controls PASS.155s,
+fresh authority/native still pending. M44header/source integration is prepared
+only; no inference or downloaded-artifact count credit. Continue autonomously.
+
+4December06:03UTC: canonical ledger101groups/649configs/514seals after
+M27admission-only append; original648rows/513seals/100headers retained.
+M28Q6/Q8 exact weights retired after finite report disposition; untried
+coverage remains incomplete. GraniteH-Tiny Q4 full-hash verified, own666-tensor
+metadata extracted, not inference. M27's independent CPU0/Q8/CPUq8KV16K/OFF
+qualifier now runs after28private/436public checks and fresh source/runtime/
+artifact/event admission. GPU profile/gates are unchanged; apps stay open.
+Registry23/0expanded-complete until stopped response evidence is reviewed.
+
 4December05:38UTC: M28 finite report/checklist review and Q8source/evidence
 checkpoint654b82a published. OFF ledger602configs/467seals/99groups; later46
 tuning rows are staged/reviewed, dryadopter active, not yet canonical. Next

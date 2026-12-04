@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 23,
+  "declared_observed_identity_count": 24,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -844,7 +844,43 @@
       "checklist_complete": false,
       "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
       "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "Qwen/Qwen3.5-0.8B",
+      "display_name": "Qwen3.5-0.8B Q8 CPU0/CPUq8KV16K; expanded checklist incomplete",
+      "stage": "response_observed",
+      "artifact_sha256": "0ad885ffd4bb022fc4f0d33a3308fa108ef8613159d3b3a67e23abca056b7a6c",
+      "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
+      "evidence_sha256": "f39a519f56c884618991085b1495b6b5452574a9bc7c6351deecdbcc0bd8e537",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Own normally stopped greeting and four supplied-context responses, seven typedfacts/two exactpaths; actual-file/code/editor/full-checklist quality is separate. CPU placement is one new trained checkpoint, not an extra quant/config identity.",
+      "source": {
+        "repo": "Qwen/Qwen3.5-0.8B",
+        "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+        "url": "https://huggingface.co/Qwen/Qwen3.5-0.8B/tree/2fc06364715b967f1860aea9cf38778875588b17",
+        "license": "apache-2.0",
+        "architecture": "qwen3_5",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "unsloth/Qwen3.5-0.8B-GGUF",
+        "revision": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+        "url": "https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF/tree/6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+        "files": [
+          {
+            "filename": "Qwen3.5-0.8B-Q8_0.gguf",
+            "bytes": 811843840,
+            "expected_sha256": "0ad885ffd4bb022fc4f0d33a3308fa108ef8613159d3b3a67e23abca056b7a6c"
+          }
+        ],
+        "total_bytes": 811843840,
+        "scope": "ExistingQ8 exactfullhash reuse; ownCPU0 normally stopped response evidence. Original prospectiveQ6 roster artifact remains unmodified; Q6 itself is untried."
+      },
+      "model_report": "docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
     }
   ],
-  "public_report_pins_reviewed_utc": "2026-12-04T03:43:52.866375+00:00"
+  "public_report_pins_reviewed_utc": "2026-12-04T06:26:37.240538+00:00"
 }

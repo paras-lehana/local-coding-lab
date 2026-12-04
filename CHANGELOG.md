@@ -2,6 +2,17 @@
 
 ## 0.13.9 - 2026-12-04 (campaign in progress)
 
+- Observe M27Q8 CPU0/16K/OFF as the24th trained identity: hi0.719s,
+  supplied facts7/7/exactpaths2/6,cache0. Actualfile0reads/false6claims;
+  full12 eight graded whole failures,three length/null,one isolatedheap/null.
+  Keep full12/composite null. IndependentCPU budgets preserve GPU gates;
+  28private/436public controls pass; normal editor preflight refuses commit.
+  Append initialGPUrefusal ledger row to101groups/649configs/514seals,
+  preserving all648priorrows/513seals. Exact M28Q6/Q8 retirement reclaims
+  3586974208B after finite report review; original untried coverage retained.
+  GraniteH-Tiny Q4 downloaded/full-hash verified only, own666-tensor metadata
+  under review; no inference credit,12GiB disk reserve preserved.
+
 - Publish all46 finite M28 nativeON/checkpoint/Q8 rows:100 artifact groups,
   648 configurations/513 seals,153 metrics/227 columns. Preserve the whole
   602-row/467-seal baseline,99 candidate headers,80references and historical

@@ -1,16 +1,24 @@
 # Local Coding Lab
 
-**Next model:** [Qwen3.5-0.8B Q8](docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md)
-is source-ready, but the first load preflight refuses system RAM/commit before
-inference. Your apps remain open; it has no model-quality or editor result yet.
+**Latest measured model:** [Qwen3.5-0.8B Q8](docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md)
+is response-observed identity24. Its separate CPU0/16K/CPUq8KV profile answers
+hi in0.719s and retains7/7inline facts, but the actual-file probe makes0reads
+while claiming6. Full12 yields8graded whole failures,3truncated/null answers
+and1sandbox-heap/null outcome; no full12 total or promotion. CPU qualifier
+peaks are1.240GiB working set/0.842GiB private,not uniquely occupied model/KV
+memory. GPU admission and later editor preflight refusals remain separate.
+Your apps stay open. Granite H-Tiny Q4 is downloaded/verified only,not tested.
 
-**Current candidate:** [Qwen3.5-2B Q6](docs/tasks/2026-12-04-qwen35-2b/2026-12-04-qwen35-2b-v0.13.8.md)
+**Previous response-observed candidate:** [Qwen3.5-2B Q6](docs/tasks/2026-12-04-qwen35-2b/2026-12-04-qwen35-2b-v0.13.8.md)
 is response-observed identity23. Bare hi takes0.266s; supplied1K facts pass,
 but literal citations fail. The actual-file run reads6/6sources, with7/9facts
 and0/8per-field citations. Coding delivers11of12answers: ten scored tasks fail
 their whole contracts, one import-screened source and one truncated answer stay
 null. There is no full12score. Indic strict contracts pass1/6. This compact
 apps-open configuration is not an intelligence upgrade or production selection.
+Both tested2B weights are now [exact-file retired](reports/2026-12-04-qwen35-2b-artifact-retirement.json)
+after the finite report/checklist review; incomplete coverage and all evidence
+remain recorded. It is not a currently running endpoint.
 
 Actual normal Continue displays READY. Its file turn repeatedly reads one host
 file, then outgoing requests lose every user message and native Jinja returns500.
@@ -49,9 +57,9 @@ prerequisite. The native server and dedicated editor stop normally; no new
 monitored event. This is evidence of integration and specific limitations,
 not a production recommendation. That check preceded Coder7 and Qwen3.5-2B.
 
-The [configuration matrix](docs/experiment-matrix.md) now records 648
-configurations and 513 sealed attempts across 100 artifact/configuration groups;
-23 distinct trained identities have published response evidence, and zero expanded
+The [configuration matrix](docs/experiment-matrix.md) now records 649
+configurations and 514 sealed attempts across 101 artifact/configuration groups;
+24 distinct trained identities have published response evidence, and zero expanded
 model checklists are complete. Older dated counts below are historical. The
 [M28 baseline append](reports/2026-12-04-experiment-tables-m28-off-v1/index.md)
 adds96 configurations/94 seals while preserving all506 previous configurations,

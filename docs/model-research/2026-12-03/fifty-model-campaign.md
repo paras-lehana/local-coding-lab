@@ -1,5 +1,16 @@
 # Fifty-model autonomous campaign
 
+4December continuation: M27ownQ8 CPU0 qualifier is sealed as identity24;
+all51original targets retained/27unobserved/0expanded-complete. Short supplied
+facts pass7/7 but actualfile0reads/false6inventory; full12eightgradedwhole
+failures,3length/null,1sandboxheap/null,no total or promotion. Normal230source
+editor path is reviewed but current commit refuses beforefrontend; actual
+I01/I02/coding/edit/freshness remain untried. Remaining M27ON/Q6/Indic/12K/
+vision arms stay explicit,not experimentally complete. GraniteH-TinyQ4 is
+verified-download/header-reviewed only. While M27's unchanged4.75commit gate
+cannot admit, renew the existing0.6B CPU-only2.25gate reference lane,then return
+to pending work when admitted. No floors lowered/appsclosed/approval question.
+
 4December03:52UTC: M28Qwen3.5-2BQ6 is actual response-observed identity23,
 with all51targets retained and28still unobserved. Five public reports bind
 qualifier/file/full12/Indic evidence;0expanded checklists complete. Small supplied
@@ -462,7 +473,7 @@ checklist is incomplete. The machine-readable roster retains complete pins.
 | M24 | [SarvamM24B](https://huggingface.co/sarvamai/sarvam-m/tree/01534a53c46f2788e392dbb3d994e0fa8f04d3fd) | 25.055 | not-tried / large-conditional |
 | M25 | [Param2-17B-A2.4B-Thinking](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking/tree/a49618234cc317129db8c77778973d3b2bb0d6d1) | 10.544 | not-tried / medium-provenance-gated |
 | M26 | [Inkling2Mini26.4B-A3.4B](https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9) | 17.628 | not-tried / large-runtime-blocked |
-| M27 | [Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B/tree/2fc06364715b967f1860aea9cf38778875588b17) | 0.639 | not-tried / small |
+| M27 | [Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B/tree/2fc06364715b967f1860aea9cf38778875588b17) | 0.812 Q8 observed;0.639 Q6 planned | CPU response observed;file/coding failures;expanded partial |
 | M28 | [Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B/tree/15852e8c16360a2fea060d615a32b45270f8a8fc) | 1.575 | not-tried / small |
 | M29 | [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a) | 3.526 | observed-inference / expanded checklist incomplete |
 | M30 | [Qwen3-4B-Thinking-2507](https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/tree/768f209d9ea81521153ed38c47d515654e938aea) | 3.306 | observed-inference / expanded checklist incomplete |

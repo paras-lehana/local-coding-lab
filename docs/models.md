@@ -1,21 +1,37 @@
 # Models: results, configurations and individual records
 
-Next candidate [Qwen3.5-0.8B Q8](tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md)
-has independent source integration, but its first fresh preflight refuses
-2.404587GiBfreeRAM/2.190025GiBcommit before load. Existing verified Q8 reuse
-avoids another download; no new response identity, code score or UI result.
+Storage rotation: [M28Q6/Q8 exact retirement](../reports/2026-12-04-qwen35-2b-artifact-retirement.json)
+removes only the two tested weight files after finite rejection/report review,
+3,586,974,208bytes. Source/evidence/settings remain; untried coverage is not
+completed and earlier ledger installed-state snapshots retain their dates.
+
+Latest candidate [Qwen3.5-0.8B Q8](tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md)
+is response-observed identity24 via its separate CPU0/16K/OFF qualifier:
+hi0.719s,7/7supplied facts/2of6literalpaths,correct edit/UNKNOWN/cache0.
+Actual-file probe makes0reads/false6-file claim. Full12 has8graded whole
+failures,3length/null and1sandboxheap/null; all four stopped/refusal exports
+are sealed in its report,no total. Result-ledger append remains pending.
+Original GPU preflight and later editor commit refusals remain distinct.
 
 The [conditional next-three plan](../research/reviews/2026-12-04-next-candidates.md)
 then tests Granite H-Tiny, Phi-4-mini and Gemma3-4B for architecture/training
 diversity, with independent headers/budgets/live-file/editor proof. Availability
 and cache forecasts are not a quality ranking or additional tested identities.
 
-Current ledger: [100groups/648configurations/513sealed attempts](experiment-matrix.md),
-23 response-observed trained identities and0complete expanded checklists.
+Current ledger: [101groups/649configurations/514sealed attempts](experiment-matrix.md),
+24 response-observed trained identities and0complete expanded checklists.
 The M28OFF append preserves every prior506row/373seal and80references;
 separate ON/CP2/Q8 append now adds46 rows/seals while preserving that whole
-602-row/467-seal baseline. M27's initial refusal append remains pending.
+602-row/467-seal baseline. M27's initial refusal is now one appended row/seal,
+with all648previous rows/513seals and100candidate objects preserved.
 Earlier dated counts below are retained historical snapshots.
+
+M27 now also has an independent CPU0/CPUq8KV16K/OFF profile: RAM6/commit4.75/
+WS2.5/freeGPU2048, with old stop floors and unchanged GPU25 profile. Fresh
+artifact/runtime/source/event admission and normally stopped greeting/1K collection
+succeeded. The [own CPU report](../reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json)
+is sealed; normal editor refuses availablecommit before frontend launch. Granite H-Tiny Q4 is
+downloaded/full-hash verified only; its own666-tensor header is under review.
 
 4December finite M28 follow-up: [Q8 hi/1K/file](../reports/2026-12-04-qwen35-2b-q8-hi-context1k-file.json)
 is natively observed, not a new trained identity. Actual file reads0/claimed6;

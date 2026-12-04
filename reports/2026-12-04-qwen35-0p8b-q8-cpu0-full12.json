@@ -1,0 +1,595 @@
+{
+  "schema": "llm-lab-m27-cpu-stopped-full12-numeric-v1",
+  "cohort": "diagnostic-frozen-coding-questions",
+  "identity": {
+    "model": "qwen35-0p8b-q8",
+    "profile": "qwen35-0p8b-q8-cpu0-cpukv16k-q8-off-no-repack",
+    "profile_sha256": "9010bc9541de687f4f474ff6b1acda960418a4411a4990d1d939c632a76ee900",
+    "artifact_repo": "unsloth/Qwen3.5-0.8B-GGUF",
+    "artifact_file": "Qwen3.5-0.8B-Q8_0.gguf",
+    "artifact_revision": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+    "artifact_sha256": "0ad885ffd4bb022fc4f0d33a3308fa108ef8613159d3b3a67e23abca056b7a6c",
+    "artifact_bytes": 811843840,
+    "runtime_id": "b11838-noprefetch-v1",
+    "runtime_llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",
+    "observed_context_tokens": 16384,
+    "enable_thinking": false,
+    "reasoning_effort": null
+  },
+  "load_seconds": 6.780999999959022,
+  "deadline_seconds_per_case": 1200.0,
+  "output_cap_tokens": 2048,
+  "sampling": {
+    "temperature": 0.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0,
+    "seed": 73
+  },
+  "tasks": [
+    {
+      "task": "intervals",
+      "language": "python",
+      "status": "graded",
+      "task_pass": false,
+      "checks_passed": 42,
+      "checks_run": 105,
+      "expected_frozen_checks": 105,
+      "request_sha256": "bcabaed561b0a5557dea930f5fb33081ebd1eb0c9f25a650d6bf8daffbed6db8",
+      "response_sha256": "d614177d3c78093b019dc7a37aea33f88eed89f50812fc89d96084251101e2be",
+      "source_sha256": "31c04e0f425f97d4a8a81c5b408dcee9af80799688b1a3450fbc410a72cf36da",
+      "all_frozen_checks_reached": true,
+      "outcome_sha256": "0d8a97b597bb39898bcd85c794c6453232654eb7729ddce66e317fd8bbb655f8",
+      "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_status": "exited",
+      "isolated_returncode": 0,
+      "limits": {
+        "address_space_mib": 768,
+        "cpu_seconds": 20,
+        "wall_seconds": 40
+      },
+      "wall_seconds": 41.29700000002049,
+      "first_event_seconds": 0.7970000000204891,
+      "first_content_seconds": 0.7970000000204891,
+      "decode_tok_s": 12.470707111565194,
+      "finish_reason": "stop"
+    },
+    {
+      "task": "ttl_lru",
+      "language": "python",
+      "status": "graded",
+      "task_pass": false,
+      "checks_passed": 0,
+      "checks_run": 34,
+      "expected_frozen_checks": 34,
+      "request_sha256": "fec8a1333fa569b3121c988f1a555cfa2ccd21770b877f49b02a8d1263fd58f7",
+      "response_sha256": "3c59b9584a384db1960123adbfc11f90a51edf2b43b9f0c7f5b6396cd66d4c21",
+      "source_sha256": "51cab4c5b64c1257a08e8458202617defe4303821cffe5377c168a0504bec83a",
+      "all_frozen_checks_reached": true,
+      "outcome_sha256": "b029fc05ffc0d1433bea6e937e58cfc4525318af73cec3ec785f504658e82045",
+      "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_status": "exited",
+      "isolated_returncode": 0,
+      "limits": {
+        "address_space_mib": 768,
+        "cpu_seconds": 20,
+        "wall_seconds": 40
+      },
+      "wall_seconds": 65.57800000003772,
+      "first_event_seconds": 1.7030000000377186,
+      "first_content_seconds": 1.7030000000377186,
+      "decode_tok_s": 13.682958707805176,
+      "finish_reason": "stop"
+    },
+    {
+      "task": "dag",
+      "language": "python",
+      "status": "graded",
+      "task_pass": false,
+      "checks_passed": 0,
+      "checks_run": 64,
+      "expected_frozen_checks": 64,
+      "request_sha256": "c3db9bb5a94bf77ac88f9a0d31d2a601932e4ed661db0f6638193b376e268521",
+      "response_sha256": "6441a3828daf250723b19c4f3fd6145b60449abc48b0361333edbf087e8732ce",
+      "source_sha256": "2178ecefc77feae6582e1756f514f165f0c1b7e669b838036b818b7173177316",
+      "all_frozen_checks_reached": true,
+      "outcome_sha256": "436615969b37434977415f08f71797771c35b488e1af996e8708c38299eebc64",
+      "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_status": "exited",
+      "isolated_returncode": 0,
+      "limits": {
+        "address_space_mib": 768,
+        "cpu_seconds": 20,
+        "wall_seconds": 40
+      },
+      "wall_seconds": 48.45299999997951,
+      "first_event_seconds": 1.297000000020489,
+      "first_content_seconds": 1.297000000020489,
+      "decode_tok_s": 9.521961481651138,
+      "finish_reason": "stop"
+    },
+    {
+      "task": "csv_stream",
+      "language": "python",
+      "status": "unscored",
+      "task_pass": null,
+      "checks_passed": null,
+      "checks_run": null,
+      "expected_frozen_checks": 120,
+      "request_sha256": "20c0184ac79eaccbd72b0454b6e89231783bb85aea6c34f0f2dc03881b9bdd68",
+      "response_sha256": "8fc030a7249ba08b50f80aad4514a04cce628e9947722c5c061757a079a82747",
+      "reason": "incomplete-or-failed-transport",
+      "wall_seconds": 154.18699999997625,
+      "first_event_seconds": 1.4059999999590218,
+      "first_content_seconds": 1.4059999999590218,
+      "decode_tok_s": 13.398875807482726,
+      "finish_reason": "length"
+    },
+    {
+      "task": "schedule",
+      "language": "python",
+      "status": "graded",
+      "task_pass": false,
+      "checks_passed": 7,
+      "checks_run": 61,
+      "expected_frozen_checks": 61,
+      "request_sha256": "80b6baf0aa32a915a024deaa9b80c476aa479faeaed056f4376dcb13ae4ef803",
+      "response_sha256": "a3adf5b602df48aa01004e29b68c5d74deaa5c749c33f1225b2e7d0dcae55a33",
+      "source_sha256": "a13dd1126bb61aa6afef194f12da82df2f0e1150a6cc768241c902c257241237",
+      "all_frozen_checks_reached": true,
+      "outcome_sha256": "3b6f882c8e44c0b85bbbd6eca50808c32827fd15446ae6cb010d08e4320b3a36",
+      "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_status": "exited",
+      "isolated_returncode": 0,
+      "limits": {
+        "address_space_mib": 768,
+        "cpu_seconds": 20,
+        "wall_seconds": 40
+      },
+      "wall_seconds": 19.29599999997299,
+      "first_event_seconds": 1.6089999999967404,
+      "first_content_seconds": 1.6089999999967404,
+      "decode_tok_s": 17.406373490590497,
+      "finish_reason": "stop"
+    },
+    {
+      "task": "inventory_fix",
+      "language": "python",
+      "status": "graded",
+      "task_pass": false,
+      "checks_passed": 4,
+      "checks_run": 10,
+      "expected_frozen_checks": 10,
+      "request_sha256": "f81afc6256c2c48e8c8a9b5eaf06acb0d666523f714c3d7a33672e38d6a16db5",
+      "response_sha256": "fbcc0b968dfa3fd3a174ff75d51df45c1aa438244d87399e8708d3e81ca90d14",
+      "source_sha256": "bc0fc67d3dec237440ea22dfe0fded75bea70f36b295dbe9af0a39f130da6dcc",
+      "all_frozen_checks_reached": true,
+      "outcome_sha256": "366f3112ffaa339cf62e5f8773138c02976c8ed437432ed14e9b97a4714df2ad",
+      "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_status": "exited",
+      "isolated_returncode": 0,
+      "limits": {
+        "address_space_mib": 768,
+        "cpu_seconds": 20,
+        "wall_seconds": 40
+      },
+      "wall_seconds": 22.014999999955762,
+      "first_event_seconds": 1.125,
+      "first_content_seconds": 1.125,
+      "decode_tok_s": 17.2416105196813,
+      "finish_reason": "stop"
+    },
+    {
+      "task": "multi_file",
+      "language": "multifile",
+      "status": "unscored",
+      "task_pass": null,
+      "checks_passed": null,
+      "checks_run": null,
+      "expected_frozen_checks": 15,
+      "request_sha256": "5fa0c9fea029daa6bde98e2deb2b96862d7e151068eb79631533832882304025",
+      "response_sha256": "0cd5137c224ea6d422636a4fb6c601e6830ecde4f396ea94708a7252bfce9cd7",
+      "reason": "incomplete-or-failed-transport",
+      "wall_seconds": 122.32799999997951,
+      "first_event_seconds": 1.7959999999729916,
+      "first_content_seconds": 1.7959999999729916,
+      "decode_tok_s": 16.98333563082659,
+      "finish_reason": "length"
+    },
+    {
+      "task": "sql_report",
+      "language": "sql",
+      "status": "graded",
+      "task_pass": false,
+      "checks_passed": 0,
+      "checks_run": 20,
+      "expected_frozen_checks": 20,
+      "request_sha256": "a6277e063797a797b1c8c3dae9308ca080071c6e7c557458e6faa2f30bb8e0e6",
+      "response_sha256": "b42d511cba8a87901cddf4685bbc5b32bfba33695db1ad23f596e60ef201939e",
+      "source_sha256": "63f5f23a002ccb500045c0a6c80e90f41614973fefb44c76c877e50caae5e92b",
+      "all_frozen_checks_reached": true,
+      "outcome_sha256": "51eac017dbadba25c65caf513001e866d187fdb6e6d2a1695d74ddf4cb1fed8d",
+      "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_status": "exited",
+      "isolated_returncode": 0,
+      "limits": {
+        "address_space_mib": 768,
+        "cpu_seconds": 20,
+        "wall_seconds": 40
+      },
+      "wall_seconds": 10.5,
+      "first_event_seconds": 1.3599999999860302,
+      "first_content_seconds": 1.3599999999860302,
+      "decode_tok_s": 17.412055976146142,
+      "finish_reason": "stop"
+    },
+    {
+      "task": "sql_islands",
+      "language": "sql",
+      "status": "graded",
+      "task_pass": false,
+      "checks_passed": 0,
+      "checks_run": 20,
+      "expected_frozen_checks": 20,
+      "request_sha256": "6817c43d19aa81cbf19f02b6bd266601fa3bf10153964c3dd0c95e03fd770393",
+      "response_sha256": "ba39d84ec7f59b68d6f431df951d7cd3979e96fa515dbb3f4394275c471213b4",
+      "source_sha256": "29dd63bdb3720e050aa41b57b985719c6c7b8eee151ba26c62fcd3380e489c7c",
+      "all_frozen_checks_reached": true,
+      "outcome_sha256": "ae9b1affa288aa32a522de13fc3803b42597591ffe8355bd1059c2e429144828",
+      "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_status": "exited",
+      "isolated_returncode": 0,
+      "limits": {
+        "address_space_mib": 768,
+        "cpu_seconds": 20,
+        "wall_seconds": 40
+      },
+      "wall_seconds": 5.39000000001397,
+      "first_event_seconds": 0.9220000000204891,
+      "first_content_seconds": 0.9220000000204891,
+      "decode_tok_s": 14.798066924033451,
+      "finish_reason": "stop"
+    },
+    {
+      "task": "ts_validation",
+      "language": "typescript",
+      "status": "graded",
+      "task_pass": false,
+      "checks_passed": 0,
+      "checks_run": 26,
+      "expected_frozen_checks": 26,
+      "request_sha256": "3e131410ddeb761d4ccd70eb8461712632ff24ee848388eea0a1a0840996dd3c",
+      "response_sha256": "497319cdbc02e35a3a3b7645425df9fea3231d5c23d6a9fbcc3aa341fffd512b",
+      "source_sha256": "e2babe5b8a9f31668cef87b03d28892b2663a7b202562c85a9c19aaaa2e1793a",
+      "all_frozen_checks_reached": true,
+      "outcome_sha256": "45591dffb83b581f1da5e90c600d1107b9164e5fbe0c8907bbade4dfce2bbbb7",
+      "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_status": "exited",
+      "isolated_returncode": 0,
+      "limits": {
+        "address_space_mib": 8192,
+        "cpu_seconds": 60,
+        "wall_seconds": 90
+      },
+      "compiler_probe_sha256": "c8683cf47802c99163b026777a2cb669998cb665b6e921942c03ec502e896e14",
+      "wall_seconds": 25.06200000003446,
+      "first_event_seconds": 1.562000000034459,
+      "first_content_seconds": 1.562000000034459,
+      "decode_tok_s": 12.640791604675714,
+      "finish_reason": "stop"
+    },
+    {
+      "task": "js_pool",
+      "language": "javascript",
+      "status": "unscored-infrastructure",
+      "task_pass": null,
+      "checks_passed": null,
+      "checks_run": null,
+      "expected_frozen_checks": 11,
+      "request_sha256": "a4bdc03f24a7680c071752f61ac3fb6bc4ce113cbf7d9986f2ef3afa51456801",
+      "response_sha256": "47789086cf5ddf60f61a4b55146df690a367c02ffad200745ecae805e3d4719a",
+      "source_sha256": "4ac11a6c7cd771391bcd242c4c73bef98541c80f90f3a2a1a2060abc97dbed55",
+      "outcome_sha256": "d305427a0ddd51fe1f71df01c6365ebf007b806114cf9f0dc5a3e9d1c4200824",
+      "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_status": "exited",
+      "isolated_returncode": 134,
+      "limits": {
+        "address_space_mib": 8192,
+        "cpu_seconds": 60,
+        "wall_seconds": 90
+      },
+      "wall_seconds": 31.625,
+      "first_event_seconds": 1.1089999999967404,
+      "first_content_seconds": 1.1089999999967404,
+      "decode_tok_s": 16.451296150760466,
+      "finish_reason": "stop"
+    },
+    {
+      "task": "js_merge",
+      "language": "javascript",
+      "status": "unscored",
+      "task_pass": null,
+      "checks_passed": null,
+      "checks_run": null,
+      "expected_frozen_checks": 8,
+      "request_sha256": "c2e5bed75ba550031be828a37534d8004ba43b6010dbcfcf22aaea2b55e063db",
+      "response_sha256": "82b1d21cf59ebc4bc783a9240baf768d18140b7a3001e95ac1d2437e053e11fd",
+      "reason": "incomplete-or-failed-transport",
+      "wall_seconds": 127.01499999995576,
+      "first_event_seconds": 0.9369999999762513,
+      "first_content_seconds": 0.9369999999762513,
+      "decode_tok_s": 16.236492806507922,
+      "finish_reason": "length"
+    }
+  ],
+  "graded_task_count": 8,
+  "overall_twelve_task_score": null,
+  "weighted_campaign_score": null,
+  "grading_status": "finished-reviewed-full12-attempt",
+  "compiler": {
+    "version": "5.9.3",
+    "files": 125,
+    "bytes": 23568832,
+    "manifest_sha256": "f5eb91b10013e4f96b6a9d740d366f3ddf0820a96045babb81083a52875b357b"
+  },
+  "normal_stop_verified": true,
+  "new_monitored_event": false,
+  "hardware_stability_claim": false,
+  "editor_ui_evidence": false,
+  "campaign_score": null,
+  "partial_policy": "Incomplete, interrupted, compiler, screening and infrastructure results stay null; full12 task count requires all twelve graded outcomes; no campaign composite",
+  "provenance": {
+    "proof_sha256": "e7823f314c4f3e2f234a79cbd82297ce10e3d2b29b79f6e4a9b57015487a1625",
+    "file_sha256": {
+      "state": "655fc8f7c3ef7befcdc1238bdf6567f5e905b58859ed12f5bce535175b602b14",
+      "props": "13931ec85a97aaf10c921fd4b7e1484c8bc5d653736029928efeeec40d094454",
+      "collect": "b5a4c5b30ff73014dbe7daf990f82e1ba79f111b6b827f46e38f1656ff1e7a9f",
+      "review": "23124a0d235eba88f80102686a92e239edb1344a3bcf194754650825c4dc1746",
+      "grades": "783e7be103e15df7e7f077d2abf2b5772dfaca7df81f25a3a4111959483b57e7"
+    },
+    "adapter_sha256": "f5b7946693cec8b143c8f00a99aa20b55765b469360d71bf2538911ce932d52d",
+    "grader_pins": {
+      "suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+      "python": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+      "javascript": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+      "isolation": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9"
+    },
+    "node_sha256": "67ca5783febb8bf85736c79fcdd92c8d6d465a0eb2a082672bcdfa76a506751c",
+    "authorization_sha256": "ba3aa297558bb77a83e970dd02281026aac1474fd4404def7a275686577f11d3",
+    "collector_source_sha256": "45dc6a53fd243693d360c95100317856da778283327db9b263b115da6eb331ce",
+    "controller_source_sha256_values": [
+      "23b1c82e58bfa5b08c9bd791f54671c54e5e6a286886d8d8324e312635918731",
+      "3c9684d9714dfc3584df60fe8b641d48f306ebc92d934fbde99240ec8e143c39",
+      "45dc6a53fd243693d360c95100317856da778283327db9b263b115da6eb331ce",
+      "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+      "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+      "a08ee36c540c860a170cfe99999b43c15f14c64ab7022b31ef9fa2aad71c53bf",
+      "d093f012a0651c1e4e6b2de5512174d724dc314ca73c33ffaf2b51be4fc1e5cf",
+      "d957833c7043a756821a1df7585663f4d2f6c9b8a9cccebcb97bb2e7efecf8cf"
+    ],
+    "runtime_binary_sha256": {
+      "llama-server.exe": "342205d726c0d897c6f8f968f3ef10dabf430b14e674c6418287b59ac7feec3d",
+      "cublas64_12.dll": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c",
+      "cublasLt64_12.dll": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+      "cudart64_12.dll": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc",
+      "ggml-base.dll": "83118add5514f7783bd58d49e05e9a6ac6387c44035445fd56c887b08b67e586",
+      "ggml-cpu-alderlake.dll": "c35ef7550b3d1c8f0ea0fcfeb1fd03ebe982f91fb979fa55ebdb2fc0ee8d66d7",
+      "ggml-cpu-cannonlake.dll": "1b46b95e52fe8ac006e80e9ff77e077b04418ce5b4f002f945c5e922fc6345f6",
+      "ggml-cpu-cascadelake.dll": "030898f59aaf773ec79ad77e60f26f254a763692e2c549ce17dd0a0accb0d0d2",
+      "ggml-cpu-cooperlake.dll": "605772b0ebffaaa699161df4541dc62474460d30acb82550c0afc16010b60ca6",
+      "ggml-cpu-haswell.dll": "fc8bd2dc36c47d12d929fa29a6c4c721a5323dfa22d80ff9e44a32d23a3231fc",
+      "ggml-cpu-icelake.dll": "1d9fe795917be49fc1831f3892cadbe82c64dd7ee20c2855dfeee385a4dfb945",
+      "ggml-cpu-ivybridge.dll": "0e35bec153581be1dedd04fe6ec72ba25941cab52f36d2f5cff27a75e652ac9e",
+      "ggml-cpu-piledriver.dll": "af5863190ed43e19dd47e890d9e13f22eaa693f5ab12fc7fc8354027f84b23e1",
+      "ggml-cpu-sandybridge.dll": "906ff0368813580ce31c236813f2663bbc6bf8607e1537f57ceee2804db793c4",
+      "ggml-cpu-sapphirerapids.dll": "c55031a8f3923f6894c088f9a1fe50fb50e2ea70f7277aa1fb865f28fb47a792",
+      "ggml-cpu-skylakex.dll": "a905a137d3b8edd7f4f02297504b6abc722a8742392a8128e78fc3d4df0d6061",
+      "ggml-cpu-sse42.dll": "5b90725f323e8beb589ebea3c2eea19c5d44b84f88d8a3239e9182e63c17708a",
+      "ggml-cpu-x64.dll": "9bd69dea6d503a625930ee1df6057859fe5eb44be14cc87dc271c6ac3cef55db",
+      "ggml-cpu-zen4.dll": "e4f48c52ddceb132e68732a7889aaa9b5d7f82ec000a7faac92437fe88b16038",
+      "ggml-cuda.dll": "2a236ec493a338827e09bc9960a0f2659a8d26a7f6df5ee3bddcc5537dac39c0",
+      "ggml-rpc.dll": "a56dcf6b394b03ede72076bb454897b4828600008a33b45a998519da77f89e21",
+      "ggml.dll": "fc1770d5b736a9c8c5b8f4285740a2f4b2d1bbcb4c95f3a36dbacb5a450c2d60",
+      "libomp.dll": "a12116ba72d1d6820407cf30be23da04ce79d6bb8a71a5ee71759c5a1faa6f1c",
+      "llama-batched-bench-impl.dll": "45e6fc3a1aeb7097a0b10e4d5d2287e4cb4817b604dd0a5f728b7cc2d4bf392a",
+      "llama-bench-impl.dll": "e861cd44526c746538f05a2b955fbadcc13a544dcd3b6788e3bb65975e298cb3",
+      "llama-cli-impl.dll": "8b1474e8fef6f7841c26f77e6ddfcbea51b739add3808e788222a2086988522c",
+      "llama-common.dll": "47b6c70c48826864d42395af19957b6c37d141ce3bcf807b924ffa6dc49723b4",
+      "llama-completion-impl.dll": "d2d79f2f6f6fee0d07c02488160b6abbe3ae711760a80a546298d83b9d11ef4e",
+      "llama-fit-params-impl.dll": "97bec3b7e91b71823d072e6ac1fab7ed2c96b12b49140d541bd953b8b91d84a7",
+      "llama-perplexity-impl.dll": "86c1197fb8fc076fa3067d1ab8b4c00148fda80f95e16e8c5a0ed712fb636346",
+      "llama-quantize-impl.dll": "88d9761b9fe8c2563bf9d318c949a14d7d261de7dd5fb2b883c04efc866ce965",
+      "llama-server-impl.dll": "d0966b37e2042a6a5ab94cb9fa13e500c0ce404668dd5ec318ac93d937c07358",
+      "llama.dll": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",
+      "llama.stock.dll": "2fadbe0fee0b91e79ed01adf132b50d42b5e9ccd3fb6e3e1600770d8b2af5652",
+      "mtmd.dll": "43415ed750982827b264c513f118ecf4f0039cd8598577dd7aceae3e52c357bb"
+    },
+    "wrapper_sha256": "923ac75b2f6877a01a8c24be061f01a5f35a5dcd36fdd6839d65953f52a2a98b",
+    "generic_preview_sha256": "90f983afce86cbc06c3a70abf26f2b86e1dcc71a47fe08af0be371faa974f552",
+    "own_authorized_source_sha256": {
+      "cpu_runtime.py": "e77d572cc7a1af5c560ae5e409a4bb88ba00fad1503ecbf8116eff32b267e2d6",
+      "scripts/dhir_graph_contract.py": "73997dbc64d8c80200809304bad32e87506a389489c5afa588db763f2533149c",
+      "scripts/run_coding_candidate.py": "d093f012a0651c1e4e6b2de5512174d724dc314ca73c33ffaf2b51be4fc1e5cf",
+      "scripts/run_file_probe_candidate.py": "b0e7abeba8660df775e6d700658fb92585d00d818ad8b2c3ccb833c45150eb6e",
+      "scripts/qwen25_coder7_graph_contract.py": "32bf5e2cd22188ead6d03d1583415a91095e4a58118bc824c126b1201a9bcf2c",
+      "catalog/qwen35-2b-headers/qwen35-2b-q6.json": "73ee8355c69e0cba09bcbc5b46fc163fd33ae2a1437903d6dfcd26400f432d63",
+      "scripts/run_context_ladder_candidate.py": "23b1c82e58bfa5b08c9bd791f54671c54e5e6a286886d8d8324e312635918731",
+      "scripts/qwen35_0p8b_graph_contract.py": "a08ee36c540c860a170cfe99999b43c15f14c64ab7022b31ef9fa2aad71c53bf",
+      "scripts/run_indic_candidate.py": "3c9684d9714dfc3584df60fe8b641d48f306ebc92d934fbde99240ec8e143c39",
+      "scripts/qwen3_dense_graph_contract.py": "16df1cc01d2c91fb4389589f15a430f4493db95dbafdbd19869b1ac9def33d2f",
+      "experiments/flint/collect_coding.py": "45dc6a53fd243693d360c95100317856da778283327db9b263b115da6eb331ce",
+      "scripts/qwen35_2b_graph_contract.py": "02ef04874ae32544ede7e35123b9896d669b13c78780ab30cd87fc654d19d0e0",
+      "scripts/qwen35_4b_graph_contract.py": "6836ce19292848ab99db8f2816ec7f3f23b8f5a944c6678f06f419c858ec9a01",
+      "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+      "trial.py": "f71ed6c620ecfb3ef9086b01b822eeb1d8ef64a6d071979034ca4528276e6cc5",
+      "scripts/collect_indic_v1.py": "2e66d035ef2003251c95442b35c1ea33b870a808b1c2d6bace620b94085e2704",
+      "catalog/runtime.json": "90bfdff0d3813772d77ffe43a8051c047d9544dc5375067406fccbb0b68afb73",
+      "scripts/gguf_metadata.py": "d957833c7043a756821a1df7585663f4d2f6c9b8a9cccebcb97bb2e7efecf8cf",
+      "scripts/qwen35_4b_expansion_contract.py": "7e620d58cc9d9ede17f4b092177491ab851fa45972a0c19c86b1b1b6fcc39b70",
+      "catalog/qwen35-0p8b-headers/qwen35-0p8b-q8.json": "130ed1ed729c218527a58639b5d246b5f659693f69b73899bde5b8a8757004a6",
+      "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+      "catalog/qwen35-2b-headers/qwen35-2b-q8.json": "d15504602c04269f1ec3d81f36201c982e3b5820b1e487db411b1fc222275f1d",
+      "catalog/models.json": "879e6baa267be5f39bc4f609553fc4c8536eb5acf5412459336b5f8d04bbd6a8",
+      "scripts/qwen35_graph_contract.py": "e30695655d36929627c43afc0ecb1c1656f96620da3e1d799137aad9be54f10f"
+    },
+    "own_coding_source_sha256": {
+      "scripts/run_coding_candidate.py": "d093f012a0651c1e4e6b2de5512174d724dc314ca73c33ffaf2b51be4fc1e5cf",
+      "scripts/run_indic_candidate.py": "3c9684d9714dfc3584df60fe8b641d48f306ebc92d934fbde99240ec8e143c39",
+      "scripts/run_context_ladder_candidate.py": "23b1c82e58bfa5b08c9bd791f54671c54e5e6a286886d8d8324e312635918731",
+      "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+      "experiments/flint/collect_coding.py": "45dc6a53fd243693d360c95100317856da778283327db9b263b115da6eb331ce",
+      "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+      "scripts/gguf_metadata.py": "d957833c7043a756821a1df7585663f4d2f6c9b8a9cccebcb97bb2e7efecf8cf",
+      "scripts/qwen35_0p8b_graph_contract.py": "a08ee36c540c860a170cfe99999b43c15f14c64ab7022b31ef9fa2aad71c53bf"
+    },
+    "own_evidence_sha256": {
+      "state": "655fc8f7c3ef7befcdc1238bdf6567f5e905b58859ed12f5bce535175b602b14",
+      "props": "13931ec85a97aaf10c921fd4b7e1484c8bc5d653736029928efeeec40d094454",
+      "collect": "b5a4c5b30ff73014dbe7daf990f82e1ba79f111b6b827f46e38f1656ff1e7a9f",
+      "review": "23124a0d235eba88f80102686a92e239edb1344a3bcf194754650825c4dc1746",
+      "grades": "783e7be103e15df7e7f077d2abf2b5772dfaca7df81f25a3a4111959483b57e7",
+      "authorization": "ba3aa297558bb77a83e970dd02281026aac1474fd4404def7a275686577f11d3",
+      "server_log": "1442034d4a8fda162d1a5b32f7a1d84eb201d9f79a6888c9740cfe482cde80f8",
+      "memory": "805a7cbd94b1c2ca0b71867519cb0e34d3408b34add946bafe2a30ee0adcb036",
+      "stop": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+      "working_set": "6953818cdc5e829262549dbc92ff3096cc481945aa5b2c7239739889ed2c48d0",
+      "launch": "b50a33b481ca71288585f77f0a37c0589c20853f9666f8881f34a99055c6ca2d"
+    },
+    "root_admission_sha256": "f68b99537206607efc1bb424365979c0e2274451d34915a02d5b13e558b6a2b0"
+  },
+  "delivery": {
+    "attempted": 12,
+    "complete": 9,
+    "incomplete": [
+      "csv_stream",
+      "multi_file",
+      "js_merge"
+    ],
+    "not_run": [],
+    "rows": [
+      {
+        "task": "intervals",
+        "finish_reason": "stop",
+        "delivered_complete": true
+      },
+      {
+        "task": "ttl_lru",
+        "finish_reason": "stop",
+        "delivered_complete": true
+      },
+      {
+        "task": "dag",
+        "finish_reason": "stop",
+        "delivered_complete": true
+      },
+      {
+        "task": "csv_stream",
+        "finish_reason": "length",
+        "delivered_complete": false
+      },
+      {
+        "task": "schedule",
+        "finish_reason": "stop",
+        "delivered_complete": true
+      },
+      {
+        "task": "inventory_fix",
+        "finish_reason": "stop",
+        "delivered_complete": true
+      },
+      {
+        "task": "multi_file",
+        "finish_reason": "length",
+        "delivered_complete": false
+      },
+      {
+        "task": "sql_report",
+        "finish_reason": "stop",
+        "delivered_complete": true
+      },
+      {
+        "task": "sql_islands",
+        "finish_reason": "stop",
+        "delivered_complete": true
+      },
+      {
+        "task": "ts_validation",
+        "finish_reason": "stop",
+        "delivered_complete": true
+      },
+      {
+        "task": "js_pool",
+        "finish_reason": "stop",
+        "delivered_complete": true
+      },
+      {
+        "task": "js_merge",
+        "finish_reason": "length",
+        "delivered_complete": false
+      }
+    ]
+  },
+  "observed_outcomes": {
+    "graded_tasks": 8,
+    "graded_failures": 8,
+    "graded_passes": 0,
+    "incomplete_ungraded": [
+      "csv_stream",
+      "multi_file",
+      "js_merge"
+    ],
+    "infrastructure_ungraded": [
+      "js_pool"
+    ],
+    "overall_twelve_task_score": null,
+    "expanded_complete": false
+  },
+  "pool_resource_observation": {
+    "status": "unscored-infrastructure",
+    "isolated_returncode": 134,
+    "node_heap_limit_mib": 384,
+    "heap_limit_signature_observed": true,
+    "behavioral_task_pass": null,
+    "windows_host_oom_established": false,
+    "note": "Isolated Node heap limit; no task score, memory-limit relaxation or automatic retry"
+  },
+  "own_graph_allocation_appendix": {
+    "native_logged_buffers": {
+      "cpu_mapped_weights_mib": [
+        763.78
+      ],
+      "cuda0_weights_mib": [],
+      "cpu_kv_capacity_mib": [
+        102.0
+      ],
+      "cpu_recurrent_capacity_mib": [
+        19.27
+      ],
+      "cuda_host_compute_mib": [
+        4.09
+      ]
+    },
+    "source_attention_kv_capacity_bytes": 106954752,
+    "source_one_f32_recurrent_row_bytes": 20201472,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "scope": "same native run capacities; CPU0 uses the retained CUDA runtime, not an attested CPU-only module set"
+  },
+  "whole_native_run_memory": {
+    "sample_count": 214,
+    "scope": "whole stopped owned native run; not per-case, unique resident bytes or physical KV",
+    "max_process_private_gib": 0.8430252075195312,
+    "process_private_gib_observations": 214,
+    "max_process_working_set_gib": 1.2411346435546875,
+    "process_working_set_gib_observations": 214,
+    "min_ram_free_gib": 9.456771850585938,
+    "ram_free_gib_observations": 214,
+    "min_commit_available_gib": 2.6359596252441406,
+    "commit_available_gib_observations": 214,
+    "min_vram_free_mib": 5892.0,
+    "vram_free_mib_observations": 214,
+    "max_gpu_c": 48.97,
+    "gpu_c_observations": 214
+  },
+  "native_effort_level": null
+}

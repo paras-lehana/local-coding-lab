@@ -1,5 +1,46 @@
 # Task log — Local Coding Lab
 
+4December M27CPU results: sealed qualifierf39a519f establishes identity24
+with13input/12output hi0.719s stream,seven supplied facts/twoexactpaths and
+correct changed/UNKNOWN/cache0.76samples:WS1.239590/private0.841869GiB peaks,
+CPUMapped763.78MiB/KV102/RS19.27/CUDA_Hostcompute4.09. Full12 finishes normally
+06:17:57UTC;9stop/3length. Root whole-reviews all9original complete code finals;
+unchanged isolated grader observes8whole failures,JSNode134/384MiBheap null,
+CSV/money/merge length null. Eight exporter controls PASS.029s; sealed numeric
+38c05c4c,full12/composite null. Qualifier12controls PASS.005s; registry preserves
+all23olderrecords/all51targets,24observed/27untried/0expanded-complete.
+
+Actualfile finishes31.016s/1turn,0calls yetfalse6-read inventory; source review
+finds only2of9inner facts match,the fencedfinalfailsstrictformat; file report
+sealed3a2145a5 and UIrefusal27d0a240 after8controlsPASS.023s. NormalCPU230source
+inventory reviewed,20controls PASS.045s
+after fixing shared mutable mock; first failedlog retained. Source approval
+succeeds, initial pairedcommit check refuses<4.75 beforefrontend. Failedpoint
+was not persisted; laterpassive06:24:11 RAM11.466957/commit3.964230/freeGPU6258
+is separate. IDEapproval staysfalse,no actualprompt/edit/freshness. No floors
+lowered/appsclosed. Existing0.6B CPU-only2.25commitgate lane now being source-
+renewed as independent work; original profile/runtime/requirements retained.
+Fresh436public tests PASS33.229s; earlieraudit1357/0,inline1660/0. Continue goal.
+
+4December06:03UTC continuation: M27 own CPU0/Q8/CPUq8KV16K/OFF qualifier
+has started after fresh source/artifact/runtime/ownership/event admission;
+no response result or new identity is published while it runs. Independent
+RAM6/commit4.75/WS2.5/freeGPU2048 budgets change placement only; GPU25's
+RAM6.5/commit5.5/WS3 gates remain exact. Root reads the complete finite diff,
+profile/authorizer/28controls;28private PASS0.135s and436public PASS34.961s.
+Fresh final preflight RAM11.924698/commit5.749237GiB/freeGPU6387. Original
+Dec2/Dec3 event intervals remain unchanged. Apps stay open; no memory cleanup.
+
+M27admission append is now actually applied:101groups/649configurations/
+514seals; all648old rows/513seals/100candidate objects/80references/historyCSV
+preserved. The one new row is a refused GPU preflight with effective{} and
+quality null, not identity24. M28's exact two Q6/Q8 artifacts were retired
+after report review at05:45:51UTC,3586974208B reclaimed, evidence preserved.
+Next M44GraniteH-Tiny Q4 downloads/full-hash verifies05:59:49UTC;666-tensor
+header extracted, no load/quality/count credit. E: free13217468416B retains
+12GiB reserve. Current registry23observed/0expanded-complete/all51targets;
+continue own normalVSCode and full per-model checklist dispositions.
+
 05:43UTC M28tuning apply succeeds:canonical100groups/648configs/513seals,
 index4c5a1ffc/dataee6711a5; all602priorrows/467seals/99headers/80refs/historyCSV
 preserved.46root-reviewed rows splitQ625/Q821. Separate M27admission table

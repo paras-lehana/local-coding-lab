@@ -25,6 +25,19 @@ CONTROL = "gpu25-cpukv16k-q8-off"
 MODEL_ID = "qwen35-0p8b-q8"
 PROFILE_NAME = "qwen35-0p8b-q8-gpu25-cpukv16k-q8-off-no-repack"
 PROFILE = PROFILE_NAME
+CPU_PROFILE_NAME = "qwen35-0p8b-q8-cpu0-cpukv16k-q8-off-no-repack"
+CPU_CONTROL = "cpu0-cpukv16k-q8-off"
+CPU_EVIDENCE = (
+    "Independent source-only own0.8B Q8_0 CPU0/CPUq8KV16K/OFF control. "
+    "Same artifact/header/template, no GPU weight assignment requested; "
+    "the unchanged CUDA runtime still initializes. One whole artifact box "
+    "plus KV/recurrent/runtime/workspace/uncertainty/stop margins forecasts "
+    "4.6245GiB commit; own gate4.75GiB is provisional, not a fit claim. "
+    "RAM6.0=WS2.5+reserve3.5; freeVRAM2048MiB. All original stop floors "
+    "remain. CPU mapped/backend buffers, tied reuse, private commit and "
+    "native tokenizer/render/quality require own guarded measurements. "
+    "No GPU profile gate, authority or historical evidence is replaced."
+)
 RUNTIME_VARIANT = {
     "id": "b11838-noprefetch-v1",
     "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",
@@ -121,6 +134,18 @@ def expected_profile() -> dict:
     }
 
 
+def expected_cpu_profile() -> dict:
+    """One independently budgeted CPU placement, not a relaxed GPU profile."""
+    result = expected_profile()
+    args = list(ARGS)
+    args[args.index("--gpu-layers") + 1] = "0"
+    result.update(alias="qwen35-0p8b-q8-cpu0-cpukv16k-lab",
+        evidence=CPU_EVIDENCE, load_min_ram_free_gib=6.0,
+        load_min_commit_available_gib=4.75, load_min_vram_free_mib=2048,
+        working_set_limit_gib=2.5, args=args)
+    result[CONTROL_KEY] = CPU_CONTROL
+    return result
+
 def _same(actual: Any, expected: Any) -> bool:
     """Distinguish nested bool/int/float and all field/list identities."""
     if type(actual) is not type(expected):
@@ -156,9 +181,10 @@ def model_contract(model_id: str) -> dict:
 
 
 def profile_context(profile: dict) -> int:
-    """Reject all unreviewed quants, modes, gates, placements and flags."""
-    if not _same(profile, expected_profile()):
-        raise ValueError("Own0p8B profile differs from the sole exact control")
+    """Reject every whole profile except the frozen GPU or own CPU control."""
+    if not (_same(profile, expected_profile())
+            or _same(profile, expected_cpu_profile())):
+        raise ValueError("Own0p8B profile differs from the two exact controls")
     return 16384
 
 
@@ -259,6 +285,18 @@ def validate_tensors(metadata: dict) -> dict:
         "runtime_allocations_or_unique_physical_bytes": False}
 
 
+def cpu_tensor_assignment_review(metadata: dict) -> dict:
+    """Keep exact storage validation; do not report GPU placement for CPU0."""
+    review = validate_tensors(metadata)
+    omitted = {"gpu_tied_output_duplicate_span_bytes",
+        "gpu_all24_blocks_plus_output_span_bytes",
+        "combined_cpu_embedding_and_gpu_tensor_spans_bytes"}
+    return {key: value for key, value in review.items() if key not in omitted} | {
+        "source_requested_weight_backend": "CPU",
+        "cpu_all_stored_tensor_span_bytes": 800881920,
+        "cpu_tied_embedding_output_same_buffer_reuse_expected": True,
+        "actual_backend_buffers_or_private_commit_verified": False}
+
 def validate_metadata(metadata: dict, profile: dict) -> dict:
     """Bind own320 tensors/scalars/tokenizer and final root-reviewed template."""
     _review_pins()
@@ -292,7 +330,8 @@ def validate_metadata(metadata: dict, profile: dict) -> dict:
         "requested_template_kwargs": {"enable_thinking": False},
         "reviewed_header_json_sha256": HEADER_JSON_SHA256,
         "metadata_snapshot_sha256": fingerprint(metadata),
-        "tensor_review": validate_tensors(metadata),
+        "tensor_review": (cpu_tensor_assignment_review(metadata)
+            if profile[CONTROL_KEY] == CPU_CONTROL else validate_tensors(metadata)),
         "source_expected_cpu_attention_q8_kv_capacity_bytes": 106954752,
         "source_expected_one_f32_recurrent_row_bytes": 20201472,
         "source_expected_kv_recurrent_backend": "CPU",
