@@ -1,5 +1,77 @@
 # Prompt log — Local Coding Lab
 
+Stopped-engine validation: 438 public tests pass (34.313s), five PowerShell
+parses pass, content audit 1,572/0 and inline file targets 1,798/0. First LFM
+native attempt loads but stops before generation on the BOS-render check;
+no quality/identity credit. Exact source/run and successful owned cleanup remain
+preserved. Root continues source correction, normal VS Code preparation and
+separate reviewed coding-report export without asking the owner to continue.
+
+4December08:02UTC ongoing29 owner direction retained: keep running plan, actual
+normalVSCode coding/file/freshness checks, report/checklist disposition before
+rotation and no further approval asks before50distinct response-observed models.
+Root recovers AGENTS/sharedguide/platform/router/logging/experiments and current
+project sources. Separate stoppedCPU16Kcoding deliversTTL16.547s/JS11.047s:
+whole-original-source review then unchanged isolated grading yieldsTTL0/1load
+NameError (not parser syntax, full34notreached), JS0/8RangeError. No full12score.
+CPU16Kcontextpublicf1529621 and updated standalone9area report preserve format/
+citation defects, logical1021/415prefixreuse, allocated952MiB vsunknownphysical
+KVgrowth. NormalVSCode remains required; source-only route is not a pass.
+M44appendthenCPU16Kappend dry/apply produce102groups/683configs/548seals,
+oldrows/headers/seals/80refs preserved. Registry remains26/52/26/0complete.
+M46's33mocked controls pass; root exact source/native preparation is separate,
+first1GiBJob shortprotocol launched after own source review. No model quality
+or addedidentity claimed before actual stopped evidence. Root-preparer failed
+anchor attempt preserved before corrected freshad-b. Apps stay open; no stops
+or historical event intervals lowered/reset; no tests/grades/downloads alongside
+native inference. All work continues without a final checkpoint response.
+
+Ongoing29, latest owner request: "normal coding and other stuff on live vs code";
+"once reports are made (confirm the checklist) and then continue to next model";
+"Dont ever ask again unless you have tried at least50models."
+
+4December07:40UTC ongoing continuation: M44Granite H-Tiny Q4 now has two
+reviewed responses under an independently enforced1GiB native Job cap, stopped
+07:25:01UTC. Sealed protocoldb5493a5 and separate1Kreview7d23b385: hi1.453s,
+1K1039in/142out36.375s,7/7facts/4of6citations.35samples showWS4.016426GiB
+versus private.344463GiB; CPUf16KV128MiB and recurrent55.37MiB are capacities,
+not occupied growth. Registry26response-observed/52targets/26unobserved/
+0expanded-complete. Own protocol/standalone nine-area report published locally;
+code/files/Indic/normalVSCode/long-context/precision remain untried,not complete.
+
+Original0.6B CPU-only16K context qualifier stops normally07:27:58UTC. Hi.438s
+stream; four1Kcontrols complete. Actual1022total input repeats1021cached+1new,
+edited415cached+607new; omitted57tokens/UNKNOWN. Outer fences and missing/wrong
+citations remain; seven module snapshots/952MiB nativeCPUq8KV,not physicalKV
+growth. Ten adapter,seven coding,ten stopped-export controls pass. First fresh
+16K admission3.428commit<3.5 refusesbeforehash/native; later independent
+capacity permits ad-b. Source/profile remain unchanged; original2K gates exact.
+First coding authorizer stops on a missing optional review field before any
+model read; corrected source/failed receipt preserved. New30-source scope
+authorizes one TTL/JS task per owned lifetime,2048output/1200,T0/seed73. TTL
+is currently collecting; no code executed/score claimed. NormalVSCode route
+remains required,separately in preparation. No approval questions or final.
+
+CPU2Khi ledger9controlsPASS.012s; root dry then explicitly applies3rows:
+101groups/674configs/539seals,all671oldrows/536seals/101wholeheaders/80refs and
+historyCSV retained. Newindex7a5cf62a/data995ded47. M27Q8finite nine-area
+report disposition reviewed; exact811843840B fullhash/dry/apply retirement
+finishes07:30:53UTC,public retirement receipt retained. Optional Q6/thinking/
+longer/Indic/vision/actualediting remain untried; retirement earns no completion.
+
+LFM2.5-1.2B officialQ6 fullhash verified after its primary metadata/plan review,
+own148tensor header extracted0f1a6f32; no inference/count. Root retains explicit
+publisher warning against programming,Hindi outside advertised languages,
+card32K versus config/GGUF128000,older GGUF tool-history template and LFM1.0
+license. This is a capacity/file-use architecture control,not smartest-coder
+promotion. Phi4-mini remains stronger coding hypothesis pending own budget/space.
+M27only retirement enables this download while12GiBreserve remains; no broad
+deletion,app closure,clock/driver/pagefile/cache change. Shared experiment guide
+updated once; routers/adapters unchanged. Own four-file commit87a1a2f push
+rejects remote advancement,then clean isolated cherry-pick339a55c pushes
+successfully; unrelated dirty prompt/task hunks remain intact. Own clean
+publication worktree removed after path/clean verification. Continue plan.
+
 Ongoing29,4December07:04UTC: owner continues autonomous plan and normal
 ownedVSCode/file/coding checks,no furtherapproval before50actual identities.
 Actual originalQwen3-0.6B CPU-only2K twohi normalstop now sealed1511cfa8;

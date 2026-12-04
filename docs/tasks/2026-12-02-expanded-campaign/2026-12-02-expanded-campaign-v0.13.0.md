@@ -1,5 +1,23 @@
 # 2 December 2026 expanded model campaign
 
+**4December latest:**26distinct response-observed models /52source-pinned
+targets /26unobserved /0expanded-complete. [Granite H-Tiny Q4](../2026-12-04-granite/2026-12-04-granite-h-tiny-v0.13.10.md)
+completes its bounded CPU protocol and supplied1K diagnostic: hi1.453s,
+1K36.375s,7facts/4literalcitations. No file/code/editor qualification or
+promotion. Original0.6B CPU16K now completes four1Kcontrols with actual prefix
+reuse, but fenced JSON/citation defects persist. Separate stopped TTL/JS coding
+fails: TTL0/1definition/load check, expected34not reached; JS0/8behavior checks.
+Both unchanged isolated grades retain no pair/full12score. Older notes are dated.
+
+The [canonical matrix](../../experiment-matrix.md) is102groups/683configurations/
+548sealed attempts after M44's three rows and CPU16K's six rows. Every previous
+row/seal/header and80legacy references remains unchanged. M27's
+[exact Q8 retirement](../../../reports/2026-12-04-qwen35-0p8b-artifact-retirement.json)
+follows its finite report/checklist disposition; unrun coverage remains explicit.
+The [next small-family plan](../../model-research/2026-12-04/lfm25-12b-plan.md) retains
+the publisher's warning against using LFM2.5-1.2B for programming. Its downloaded
+Q6 is not inference evidence; Phi4-mini is the stronger pending coding hypothesis.
+
 4December06:44UTC: M27CPU0 qualifier/file/full12 and pre-frontend editor
 refusal are sealed; registry24response-observed/0expanded-complete/all51targets.
 Actual file0reads/fabricated6; eight graded coding failures,three output-limit

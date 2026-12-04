@@ -1,0 +1,209 @@
+{
+  "schema": "granite-hard1g-engine-protocol-reviewed-v1",
+  "model_id": "granite4-h-tiny-q4",
+  "campaign_candidate": "M44",
+  "status": "engine-protocol-complete-intentional-owned-job-stop",
+  "started_utc": "2026-12-04T07:23:23.832710+00:00",
+  "finished_utc": "2026-12-04T07:25:01.067092+00:00",
+  "artifact": {
+    "repo": "ibm-granite/granite-4.0-h-tiny-GGUF",
+    "revision": "240a43d5efe7bdcfa4205b0019bb95e4cc6e5315",
+    "filename": "granite-4.0-h-tiny-Q4_K_M.gguf",
+    "bytes": 4230976352,
+    "sha256": "5a38b08c441ae1adbafb1d2b8a7167e0d48734d83af68b268cefea1eec553dcd"
+  },
+  "runtime": {
+    "variant": {
+      "id": "b11838-noprefetch-cpu-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "manifest_sha256": "c8287c5a2b3ce93697b833e387729a8e41d25f780d1e407090501af3278edf89",
+    "source_commit": "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
+    "actual_cpu_module_proof": true,
+    "observed_cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ]
+  },
+  "protocol": {
+    "template_sha256": "9524df67b77a7b25a2dfee898f75b316a157eb9d855b51e32aeac79d7c8a83ce",
+    "header_sha256": "2f1ff2ec4b42fa6182dde84fcf7983ee0c5e0c5635dd22eabe2baebcb66a19c5",
+    "own_default_system_roles_and_endmarkers_proved": true,
+    "template_kwargs": {},
+    "trained_thinking_mode": null,
+    "effort_level": null
+  },
+  "controls": {
+    "policy": "hard1g",
+    "process_commit_cap_bytes": 1073741824,
+    "job_commit_cap_bytes": 1073741824,
+    "working_set_cap_bytes": 5905580032,
+    "working_set_readback_flags": 6,
+    "configured_context_tokens": 16384,
+    "single_slot": true,
+    "cpu_weight_layers": 40,
+    "gpu_layers": 0,
+    "attention_kv_type": "f16",
+    "kv_backend": "CPU",
+    "source_kv_capacity_bytes": 134217728,
+    "source_one_f32_recurrent_row_bytes": 58060800,
+    "sampling": {
+      "temperature": 0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0,
+      "seed": 73
+    },
+    "mmap": true,
+    "prefetch": false,
+    "repack": false,
+    "checkpoint_count": 0,
+    "cache_ram": 0,
+    "whole_native_deadline_seconds": 600,
+    "normal_launcher_profile": false
+  },
+  "cases": [
+    {
+      "id": "hi-cold",
+      "status": "complete",
+      "parsed_event_count": 12,
+      "parsed_sse_reassembly_verified": true,
+      "raw_done_sentinel_evidence": null,
+      "input_tokens": 31,
+      "output_tokens": 10,
+      "cached_tokens": 0,
+      "max_output_tokens": 64,
+      "nominal_phase_cap_seconds": 120,
+      "serialized_remaining_sse_deadline_seconds": 114.53200000000652,
+      "sse_wall_seconds": 1.4530000000377186,
+      "first_content_seconds": 0.875,
+      "controller_seconds": 3.7820000000065193,
+      "native_prefill_seconds": 0.825178,
+      "native_decode_seconds": 0.5888369999999999,
+      "native_decode_tokens_per_second": 15.284365622404843,
+      "native_prefill_tokens_per_second": 37.56765207022,
+      "finish_reason": "stop",
+      "native_usage_calibrated": true,
+      "tokenizer_roundtrip_exact": true,
+      "quality_score": null
+    },
+    {
+      "id": "context-1024-cold",
+      "status": "complete",
+      "parsed_event_count": 144,
+      "parsed_sse_reassembly_verified": true,
+      "raw_done_sentinel_evidence": null,
+      "input_tokens": 1039,
+      "output_tokens": 142,
+      "cached_tokens": 0,
+      "max_output_tokens": 1024,
+      "nominal_phase_cap_seconds": 300,
+      "serialized_remaining_sse_deadline_seconds": 277.204000000027,
+      "sse_wall_seconds": 36.375,
+      "first_content_seconds": 20.43699999997625,
+      "controller_seconds": 38.57900000002701,
+      "native_prefill_seconds": 20.380855,
+      "native_decode_seconds": 15.934315,
+      "native_decode_tokens_per_second": 8.84882720091827,
+      "native_prefill_tokens_per_second": 50.97921554321446,
+      "finish_reason": "stop",
+      "native_usage_calibrated": true,
+      "tokenizer_roundtrip_exact": true,
+      "quality_score": null
+    }
+  ],
+  "context_nominal_input_tokens": 1024,
+  "context_actual_input_tokens": 1039,
+  "http_readiness_seconds": 3.030999999959022,
+  "whole_http_seconds": 77.75,
+  "job": {
+    "status": "observer-stop",
+    "stop_reason": "qualification-complete",
+    "intentional_owner_exit_code": 3758096385,
+    "native_normal_exit_zero": false,
+    "owned_job_empty": true,
+    "owned_process_exited": true,
+    "whole_native_seconds_including_cleanup": 80.67199999996228,
+    "peak_process_committed_bytes": 369872896,
+    "peak_job_committed_bytes": 371044352,
+    "memory_limit_hit": "not-inferred-without-limit-notification"
+  },
+  "preflight": {
+    "initial": {
+      "ram_free_gib": 11.973045349121094,
+      "commit_available_gib": 3.8215904235839844,
+      "vram_free_mib": 6246.0,
+      "gpu_c": 48.41
+    },
+    "final": {
+      "ram_free_gib": 12.004337310791016,
+      "commit_available_gib": 3.7972183227539062,
+      "vram_free_mib": 6227.0,
+      "gpu_c": 48.41
+    }
+  },
+  "memory": {
+    "sample_count": 35,
+    "process_peak_sampled_ws_gib": 4.016426086425781,
+    "process_peak_sampled_private_gib": 0.3444633483886719,
+    "process_reported_peak_ws_gib": 4.016426086425781,
+    "system_min_free_ram_gib": 8.15042495727539,
+    "system_min_available_commit_gib": 3.0826263427734375,
+    "device_min_free_vram_mib": 6165.0,
+    "device_max_gpu_c": 48.47,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "interpretation": "Whole-native samples include desktop activity; WS/private/system commit/Job peaks and mapped buffers are distinct counters."
+  },
+  "native_buffer_capacities": {
+    "cpu_mapped_model_mib": 4031.55,
+    "cpu_output_mib": 0.38,
+    "cpu_attention_kv_mib": 128.0,
+    "cpu_recurrent_state_mib": 55.37,
+    "cpu_compute_mib": 3.53,
+    "interpretation": "Literal rounded native buffer capacities; no unique physical/RSS/occupancy inference or summation."
+  },
+  "quality_score": null,
+  "full_context_ladder_complete": false,
+  "expanded_checklist_complete": false,
+  "new_hardware_event": false,
+  "cleanup_error": null,
+  "limits": [
+    "Only engine/protocol hi plus one supplied1K cold case; no file tools/coding/Indic/live IDE quality claim.",
+    "16K configured slot and GGUF1M/publisher128K metadata are not retained-context validation.",
+    "Mapped weight bytes, RSS/private/system commitment, Job peaks and cache capacities are not interchangeable.",
+    "A passing short run under1GiB commit cap does not qualify longer workloads or prove hardware stability."
+  ],
+  "provenance": {
+    "root_review_sha256": "a14be2c7b2bab8ebcea8226609679da22bb851289ef2e707a9ae5a0232defa47",
+    "source_sha256": {
+      "qualification.json": "0f7e5ee2008a577c9fdc8c051812334e2ce6cc6c8516dfd966055bb881c62d13",
+      "native/receipt.json": "9fb62c018b85ba9d8bc29068274b1ad689a55bc3747b04e07e1b686c026b02d0",
+      "working-set-applied.json": "0df784daee59a6a2e5c4365ac9028c4ef1b16e0254ab2a18424ca07b9a95b3f3",
+      "default-template-probe.json": "32cdb92845588f8ce10cd3b7fa4d145b6e50dc5ef63b89ac6fdc32bece192d37",
+      "props.json": "d8c6c27abcfb81a15155de9ed49a738c9fd9e70214d31390711a4abf83d04ed3",
+      "memory.jsonl": "971621bb8fa6c3ecb2d9e374a5c22e92ac2064def180ac9133d9862ec9f74e06",
+      "module-observations.jsonl": "01f6fd97bc13264b5e10925563c2a2ed15b4c253455652ffe83160723c9bf35b",
+      "native/process.log": "9d5df2dd985c6a8e474f53f385c7576f22b93a9a791ceaf130130298e30c6232",
+      "context-fit.json": "703b5d05705ad479d51c59617fe53734978cff29255e012fea701533a8bc554a",
+      "initial-engine-preflight/engine-inventory.json": "5b661c7f5d285e948b3734ba08d14e75c6955e9f1f734f43b9c8b2cadcc1039d",
+      "initial-engine-preflight/ollama-inventory.json": "c8cdda2058dfad73596cb9baef30bb2a825485859ad54c8d9cf5a10a457b0c8c",
+      "final-engine-preflight/engine-inventory.json": "5b661c7f5d285e948b3734ba08d14e75c6955e9f1f734f43b9c8b2cadcc1039d",
+      "final-engine-preflight/ollama-inventory.json": "c8cdda2058dfad73596cb9baef30bb2a825485859ad54c8d9cf5a10a457b0c8c",
+      "hi-cold.request.json": "9d88f97ac4e80f84baa1ef204d8c3b1a274e1cb48de088586b940f80133517e4",
+      "hi-cold.input.json": "24aeb6fc357d5cb6847316d66493a730e0c85a4b150d76cfd8869dfda36661c4",
+      "hi-cold.response.json": "eac02afe0492d55783ceccf7d113736d3cf7073187bf1cf50b49e00f5113be50",
+      "hi-cold.delivery.json": "c4741ad06b8dc7a227c255c4beff841cccbe74ebf063500a498dd454096a7a52",
+      "hi-cold.request.events.jsonl": "89916d2aac11e8583e03b729277c8a03c54ce41c8087008c741c25116ada2f3c",
+      "context-1024-cold.request.json": "28b784f28e3365d835be7fc919a9f4a993ef5f1ed352e54b130b0664512f83ce",
+      "context-1024-cold.input.json": "7be7b3e8756ac659e52160ec81fe84f3149b26b36c3a639ae76a7d4a80cc536c",
+      "context-1024-cold.response.json": "d06299a81c60ef5407dfe73fe6f44653dd4a034a00a54adefaa5425f3a3aae3d",
+      "context-1024-cold.delivery.json": "6b4c925247d55430be62c3f18d89993bddd4987b9ebf21c4d42d20ac8757669a",
+      "context-1024-cold.request.events.jsonl": "ee6738264da8ab096b295921d29c74e538db8d6fece1310af716af91523e7349",
+      "granite_private_contract.py": "7c3a15c70f766e9c3c1d6541a86a3a2c23ac60f567a5391d7a20ff54cc833e9d",
+      "run_granite_private_job.py": "f6c889dbe0093bf4c0235306fc46b76e6179a49718be314e5ac39cc919fe4b13",
+      "policies.private.json": "2bf30eccd58f00f31ac71969a42baab1e9e516bdbac63decbebbddbc53c29ef2",
+      "granite_m44_graph_contract.py": "ccc33c8129fc40bcbc5a44f1c47936360ab46be04d1b71b4b46ea5496f08ad70",
+      "gguf_metadata.py": "d957833c7043a756821a1df7585663f4d2f6c9b8a9cccebcb97bb2e7efecf8cf"
+    }
+  }
+}

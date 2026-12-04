@@ -1,0 +1,32 @@
+{
+  "schema": "qwen35-0p8b-exact-artifact-retirement-v1",
+  "status": "retired",
+  "finished_utc": "2026-12-04T07:30:53.6278091Z",
+  "exact_files_retired": 1,
+  "retired_bytes": 811843840,
+  "free_bytes_before": 13123010560,
+  "free_bytes_after": 13934850048,
+  "model_report": "docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md",
+  "decision_working_report_sha256": "0c461cc6b339f95cdb450bd418c0e21e5962b8a069349477b9d492db6c100f36",
+  "receipt_sha256": "8d796d29baaefcb8e4a234d1f953ebfe65ed0729f500de8aeccaeb6bc38b4e85",
+  "plan_sha256": "32d41a5d2b459c116954951987bbd2f7df02d1d25fa4f63c844dd31235aaa059",
+  "items": [
+    {
+      "id": "qwen35-0p8b-q8",
+      "bytes": 811843840,
+      "sha256": "0ad885ffd4bb022fc4f0d33a3308fa108ef8613159d3b3a67e23abca056b7a6c",
+      "repo": "unsloth/Qwen3.5-0.8B-GGUF",
+      "revision": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+      "filename": "Qwen3.5-0.8B-Q8_0.gguf",
+      "deleted": true,
+      "verified_utc": "2026-12-04T07:30:50.9677615Z"
+    }
+  ],
+  "report_checklist_areas_reviewed": 9,
+  "expanded_checklist_complete": false,
+  "raw_evidence_profiles_headers_runtime_sources_preserved": true,
+  "pending_tests_completed_by_retirement": false,
+  "owner_apps_terminated": false,
+  "inference_processes_stopped_by_this_action": false,
+  "reason": "Finite high-precision CPU baseline rejected for coding/file use; exact-file rotation for a different source-pinned architecture. Optional tuning/Indic/vision/editor/long-context gaps remain untested."
+}

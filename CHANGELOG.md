@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.13.10 - 2026-12-04 (campaign in progress)
+
+- Record Granite H-Tiny Q4 as the 26th response-observed identity. Its bounded
+  CPU protocol returns seven inline facts and four of six exact citations;
+  actual files, executable code and normal VS Code remain untested.
+- Add a separately budgeted original Qwen3-0.6B CPU-only 16K profile without
+  changing its earlier 2K gate. Four actual 1K controls show prefix reuse and
+  JSON/citation failures. Separate unchanged isolated coding checks expose a
+  TTL definition-time NameError and eight merge failures; no full score.
+- Preserve all earlier evidence while extending the ledger to 102 groups,
+  683 configurations and 548 sealed observations. Retire only M27's exact
+  Q8 weight after its finite report review; unfinished coverage stays visible.
+- Prepare LFM2.5-1.2B Q6 from its own graph and publisher sources. Its first
+  native attempt stops before generation on a BOS-rendering check mismatch,
+  with clean owned cleanup and no new monitored event. No response credit.
+- Validate 438 public tests, five PowerShell scripts, publication content and
+  inline file links. Continue the autonomous plan; no replacement is promoted.
+
 ## 0.13.9 - 2026-12-04 (campaign in progress)
 
 - Observe originalQwen3-0.6B Q8 CPU-only2K cold/repeat greetings with three

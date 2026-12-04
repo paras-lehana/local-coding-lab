@@ -1,4 +1,4 @@
-"""Finite own Instruct2507 GPU10/CPUq8KV16K addition; UNRUN.
+"""Finite own original0.6B CPU-subset16K addition; SOURCE ONLY/UNRUN.
 
 Preserve the seven adopted controls/profiles/metadata outputs. Only the new whole
 profile fingerprint awaits root review; no load, fallback or automatic approval.
@@ -19,6 +19,7 @@ RUNTIME = {"id": "b11838-noprefetch-v1", "llama_sha256":
 MODEL_ID = "qwen3-1.7b-q6"
 INSTRUCT_ID = "qwen3-4b-instruct2507-q6"
 THINK_ID = "qwen3-4b-thinking2507-q6"
+TINY_ID = "qwen3-0.6b-q8"
 MODELS = {MODEL_ID: {
     "repo": "unsloth/Qwen3-1.7B-GGUF",
     "revision": "d7f544eead698dbd1f15126ef60b45a1e1933222",
@@ -46,7 +47,21 @@ MODELS = {MODEL_ID: {
     "layers": 36, "hidden": 2560, "ffn": 9728, "query_heads": 32,
     "native_context": 262144, "rope_theta": 5000000.0,
     "weight_type": 14, "file_type": 18, "tensor_count": 398,
+}, TINY_ID: {
+    "repo": "unsloth/Qwen3-0.6B-GGUF",
+    "revision": "50968a4468ef4233ed78cd7c3de230dd1d61a56b",
+    "filename": "Qwen3-0.6B-Q8_0.gguf", "bytes": 639447744,
+    "sha256": "e150ed544dfe6016930c026a93913a5e3184181ebfe6ab2223ae01dd0491784c",
+    "header": "catalog/qwen3-dense-headers/qwen3-0.6b-q8.json",
+    "layers": 28, "hidden": 1024, "ffn": 3072, "query_heads": 16,
+    "native_context": 40960, "rope_theta": 1000000.0,
+    "weight_type": 8, "file_type": 7, "tensor_count": 310,
 }}
+TINY_CPU_PROFILE = "qwen3-0.6b-q8-cpu-subset-cpukv16k-off-no-repack"
+TINY_CPU_CONTROL = "original06b-cpu-subset16k-q8-off"
+TINY_RUNTIME = {"id": "b11838-noprefetch-cpu-v1",
+    "llama_sha256": RUNTIME["llama_sha256"]}
+TINY_HEADER_SHA256 = "1334b9597962a8955461860a31803bbd8e31b8b79a3c965bcfa3b5be1ad4ec8f"
 GPU_PROFILE = "qwen3-1.7b-q6-gpuall16k-f16-off-no-repack"
 CPU_PROFILE = "qwen3-1.7b-q6-cpu0-cpukv16k-f16-off-no-repack"
 ON_PROFILE = "qwen3-1.7b-q6-gpuall16k-f16-on-no-repack"
@@ -61,6 +76,11 @@ THINK_CONTROL = "thinking2507-gpu16k-q8-on"
 THINK_PARTIAL_PROFILE = "qwen3-4b-thinking2507-q6-gpu10-cpukv16k-q8-on-no-repack"
 THINK_PARTIAL_CONTROL = "thinking2507-gpu10-cpukv16k-q8-on"
 CONTROLS = {
+    TINY_CPU_CONTROL: {"profile": TINY_CPU_PROFILE,
+        "alias": "qwen3-0.6b-q8-cpu-subset16k-lab", "gpu_layers": 0,
+        "load_min_ram_free_gib": 5.25,
+        "load_min_commit_available_gib": 3.5,
+        "load_min_vram_free_mib": 1024},
     "gpu16k-f16-off": {"profile": GPU_PROFILE,
         "alias": "qwen3-1.7b-q6-gpu16k-lab", "gpu_layers": 29,
         "load_min_ram_free_gib": 8, "load_min_commit_available_gib": 7,
@@ -103,6 +123,7 @@ PROFILE_FINGERPRINTS[THINK_PROFILE] = '28fdc7c4232226927628867cd96c3bd776071871a
 PROFILE_FINGERPRINTS[INSTRUCT_CPU_PROFILE] = '9ebc0661c430f210dad386a8b3d5012a441e5dc2c170760583825102ec2d2904'  # Separate CPU source/profile review.
 PROFILE_FINGERPRINTS[THINK_PARTIAL_PROFILE] = '4ee1fcdf5c0d465234f2c7d7fb0ac422af9c4461357b360743c4840c2acf220e'  # Root fills after actual whole-source/profile review.
 PROFILE_FINGERPRINTS[INSTRUCT_PARTIAL_PROFILE] = 'e62af121c839e4987df1caef3dcee62b2a5b1b968b66f1df8777ec09407104a8'  # Root fills after whole-source/profile/resource review.
+PROFILE_FINGERPRINTS[TINY_CPU_PROFILE] = 'ef0c87979900e77a39b76706098c2328b54833ee1dcc0b9cd0d1aa36ee65304a'  # Root whole-profile/source/resource review.
 HEADER_SHA256 = "c0c47659fc1a98b49f8483a84194593ebc5b00abaf3743d8b79b39f23fdef717"
 INSTRUCT_HEADER_SHA256 = "3830403840ff1b9af368e7b5c3e219b9382900cb4c4a9e51b88ada523a0872a1"
 # No copied Instruct header, invented GGUF tokenizer IDs or guessed own pin.
@@ -195,6 +216,23 @@ INSTRUCT_PARTIAL_EVIDENCE = (
     "actual9-token hi/native probe, fresh admission/source/history/full artifact/runtime "
     "and all original stop floors remain mandatory. No fallback or promotion."
 )
+TINY_CPU_EVIDENCE = (
+    "Prepared separate original Qwen3-0.6B Q8 CPU-subset16K/q8KV/OFF control. "
+    "Same artifact/runtime/t4/b16 placement as the measured2K greeting control; "
+    "context, output allowance and independently budgeted gates change. "
+    "Actual2K whole-run private peak0.2258872985839844GiB is calibration only. "
+    "Source16K q8KV952MiB minus2K119MiB adds0.8134765625GiB; adding0.25GiB "
+    "output/workspace,0.5GiB uncertainty,1GiB live commit floor and0.5GiB desktop "
+    "gives3.2893638610839844GiB, rounded up to3.5GiB. WS2.75 plus reserve2.5 "
+    "sets RAM5.25GiB; freeGPU1024MiB and every stop floor remain. These are "
+    "provisional admission allowances, not a measured16K fit or causal memory "
+    "saving. Existing2K2.25GiB and CUDA2.875GiB gates are unchanged. "
+    "CPU-only25-file closure/staticPE/native environment and actual owned loaded "
+    "modules at readiness and after requests remain mandatory. Fresh own13-token "
+    "OFF render/calibration,16K single-slot props,2048output and12K-input reserve "
+    "checks must precede claims. No quality transfer, trained effort tier, "
+    "automatic fallback, coding pass, long-context retention or IDE claim."
+)
 
 
 def require(value: bool, message: str) -> None:
@@ -226,6 +264,8 @@ def control_contract(control_id: str) -> dict:
 def control_model(control_id: str) -> str:
     """Bind the new control to its own trained identity, never a family wildcard."""
     control_contract(control_id)
+    if control_id == TINY_CPU_CONTROL:
+        return TINY_ID
     if control_id in (THINK_CONTROL, THINK_PARTIAL_CONTROL):
         return THINK_ID
     return INSTRUCT_ID if control_id in (INSTRUCT_CONTROL, INSTRUCT_CPU_CONTROL, INSTRUCT_PARTIAL_CONTROL) else MODEL_ID
@@ -233,6 +273,21 @@ def control_model(control_id: str) -> str:
 
 def expected_args(control_id: str) -> list[str]:
     rule = control_contract(control_id)
+    if control_id == TINY_CPU_CONTROL:
+        # Keep the old2K CPU profile untouched; this is a separate finite arm.
+        return ["--device", "none", "--gpu-layers", "0", "--ctx-size", "16384",
+            "--threads", "4", "--threads-batch", "4", "--cpu-mask", "0x5554",
+            "--cpu-strict", "1", "--cpu-mask-batch", "0x5554",
+            "--cpu-strict-batch", "1", "--batch-size", "16", "--ubatch-size", "16",
+            "--flash-attn", "on", "--cache-type-k", "q8_0",
+            "--cache-type-v", "q8_0", "--no-kv-offload", "--no-op-offload",
+            "--no-host", "--load-mode", "mmap", "--no-repack", "--no-warmup",
+            "--jinja", "--reasoning", "off", "--reasoning-format", "deepseek",
+            "--predict", "2048", "--temp", "0", "--top-p", "1", "--top-k", "0",
+            "--min-p", "0", "--repeat-penalty", "1", "--cache-ram", "0",
+            "--ctx-checkpoints", "0", "--fit", "off", "--timeout", "1200",
+            "--metrics", "--no-context-shift", "--offline", "--no-ui",
+            "--verbosity", "4"]
     flags = ["--gpu-layers", str(rule["gpu_layers"]), "--ctx-size", "16384", "--threads", "4",
         "--threads-batch", "4", "--cpu-mask", "0x5554", "--cpu-strict", "1",
         "--cpu-mask-batch", "0x5554", "--cpu-strict-batch", "1",
@@ -252,6 +307,21 @@ def expected_args(control_id: str) -> list[str]:
 
 def profile_skeleton(control_id: str) -> dict:
     rule = control_contract(control_id)
+    if control_id == TINY_CPU_CONTROL:
+        return {"model": TINY_ID, "alias": rule["alias"],
+            "locally_tested": False,
+            "validation_status": "prepared-cpu-subset16k-not-native-qualified",
+            "evidence": TINY_CPU_EVIDENCE,
+            **{key: rule[key] for key in ("load_min_ram_free_gib",
+                "load_min_commit_available_gib", "load_min_vram_free_mib")},
+            "working_set_limit_gib": 2.75, "working_set_reserve_gib": 2.5,
+            "stop_min_ram_free_gib": 2.5, "stop_min_commit_available_gib": 1,
+            "stop_min_vram_free_mib": 400, "stop_gpu_c": 84,
+            "runtime_variant": dict(TINY_RUNTIME),
+            "template_kwargs": {"enable_thinking": False},
+            "template_probe": {"contains": [USER_PREFIX + CLOSED_THINK],
+                "excludes": []}, "args": expected_args(control_id),
+            "qwen3_dense_control": TINY_CPU_CONTROL}
     thinking = control_id == "gpu16k-f16-on"
     instruct = control_id in (INSTRUCT_CONTROL, INSTRUCT_CPU_CONTROL, INSTRUCT_PARTIAL_CONTROL)
     thinking_only = control_id in (THINK_CONTROL, THINK_PARTIAL_CONTROL)
@@ -278,6 +348,19 @@ def profile_name(profile: dict) -> str:
     return control_contract(control)["profile"]
 
 
+def accepts_profile(profile: dict) -> bool:
+    """Preserve legacy0.6B2K routing; only its declared16K marker opts in.
+
+    This is a dispatcher selector, not approval. profile_context still requires
+    the exact complete root-pinned profile. Historical private2K profiles have
+    no qwen3_dense_control marker and retain their previous owner fallback.
+    """
+    return (type(profile) is dict and type(profile.get("model")) is str
+        and profile["model"] in MODELS
+        and (profile["model"] != TINY_ID
+             or "qwen3_dense_control" in profile))
+
+
 def profile_context(profile: dict) -> int:
     name = profile_name(profile)
     pin = PROFILE_FINGERPRINTS[name]
@@ -296,8 +379,10 @@ def reviewed_header(model_id: str) -> dict:
         or not getattr(node.lstat(), "st_file_attributes", 0) & 0x400)
         for node in (path, *path.parents)), "Redirected dense header refused")
     raw = path.read_bytes()
-    expected_pin = THINK_HEADER_SHA256 if model_id == THINK_ID else (
+    expected_pin = TINY_HEADER_SHA256 if model_id == TINY_ID else (
+        THINK_HEADER_SHA256 if model_id == THINK_ID else (
         INSTRUCT_HEADER_SHA256 if model_id == INSTRUCT_ID else HEADER_SHA256)
+        )
     require(type(expected_pin) is str and re.fullmatch(r"[a-f0-9]{64}", expected_pin),
             "Own root-reviewed header pin unset or malformed")
     require(hashlib.sha256(raw).hexdigest() == expected_pin,
@@ -395,7 +480,8 @@ def validate_metadata(metadata: dict, profile: dict) -> dict:
         "native_context_tokens": rule["native_context"], "requested_context_tokens": context,
         "requested_gpu_layers": control["gpu_layers"],
         "source_expected_attention_kv_capacity_bytes":
-            1283457024 if profile["model"] in (INSTRUCT_ID, THINK_ID) else 1879048192,
+            998244352 if profile["model"] == TINY_ID else (
+                1283457024 if profile["model"] in (INSTRUCT_ID, THINK_ID) else 1879048192),
         "source_expected_attention_kv_backend": "CPU" if profile["qwen3_dense_control"] in (THINK_PARTIAL_CONTROL, INSTRUCT_PARTIAL_CONTROL) else ("CUDA0" if control["gpu_layers"] else "CPU"),
         "source_expected_recurrent_capacity_bytes": 0,
         "placement_predictions_are_native_measurements": False,
@@ -413,6 +499,14 @@ def validate_metadata(metadata: dict, profile: dict) -> dict:
            if profile["model"] in (INSTRUCT_ID, THINK_ID) else {}),
         **({"trained_thinking_mode": "thinking-only", "requested_reasoning_cli": "on"}
            if profile["model"] == THINK_ID else {}),
+        **({"source_expected_attention_kv_type_k": "q8_0",
+            "source_expected_attention_kv_type_v": "q8_0",
+            "source_kv_block_bytes": 34, "source_kv_block_elements": 32,
+            "source_cpu_only_runtime": dict(TINY_RUNTIME),
+            "cpu_runtime_native_qualification":
+                "separate-actual-owned-module-observation-required",
+            "trained_thinking_switch_supported": True}
+           if profile["model"] == TINY_ID else {}),
         **({"source_expected_gpu_tensor_storage_bytes": 1064382976,
             "source_expected_cpu_tensor_storage_bytes": 2554987008,
             "source_expected_gpu_repeating_blocks": list(range(27, 36)),

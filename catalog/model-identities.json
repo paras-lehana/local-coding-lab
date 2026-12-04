@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 25,
+  "declared_observed_identity_count": 26,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -916,7 +916,43 @@
       "checklist_complete": false,
       "checklist_reference": "docs/tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md",
       "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "ibm-granite/granite-4.0-h-tiny",
+      "display_name": "Granite4.0-H-Tiny Q4 bounded CPU protocol; expanded incomplete",
+      "stage": "response_observed",
+      "artifact_sha256": "5a38b08c441ae1adbafb1d2b8a7167e0d48734d83af68b268cefea1eec553dcd",
+      "evidence_reference": "reports/2026-12-04-granite4-h-tiny-q4-hard1g-protocol.json",
+      "evidence_sha256": "db5493a59686db6d7d7be2e6bce605339b122fa2be6c909ed1a6bb6effbc7a0e",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Two complete actual responses under enforced1GiB native process/Job cap, own protocol/token/module proofs and intentional owned Job stop; no code/file/IDE quality credit.",
+      "source": {
+        "repo": "ibm-granite/granite-4.0-h-tiny",
+        "revision": "791e0d3d28c86e106c9b6e0b4cecdee0375b6124",
+        "url": "https://huggingface.co/ibm-granite/granite-4.0-h-tiny/tree/791e0d3d28c86e106c9b6e0b4cecdee0375b6124",
+        "license": "apache-2.0",
+        "architecture": "granitemoehybrid",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "ibm-granite/granite-4.0-h-tiny-GGUF",
+        "revision": "240a43d5efe7bdcfa4205b0019bb95e4cc6e5315",
+        "url": "https://huggingface.co/ibm-granite/granite-4.0-h-tiny-GGUF/tree/240a43d5efe7bdcfa4205b0019bb95e4cc6e5315",
+        "files": [
+          {
+            "filename": "granite-4.0-h-tiny-Q4_K_M.gguf",
+            "bytes": 4230976352,
+            "expected_sha256": "5a38b08c441ae1adbafb1d2b8a7167e0d48734d83af68b268cefea1eec553dcd"
+          }
+        ],
+        "total_bytes": 4230976352,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-12-04-granite/2026-12-04-granite-h-tiny-v0.13.10.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/tasks/2026-12-04-granite/2026-12-04-granite-h-tiny-v0.13.10.md",
+      "checklist_status": "incomplete"
     }
   ],
-  "public_report_pins_reviewed_utc": "2026-12-04T07:02:55.441620+00:00"
+  "public_report_pins_reviewed_utc": "2026-12-04T07:38:51.359955+00:00"
 }

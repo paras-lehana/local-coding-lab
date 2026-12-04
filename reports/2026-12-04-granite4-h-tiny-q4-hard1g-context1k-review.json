@@ -1,0 +1,42 @@
+{
+  "schema": "granite-one-cold-context-rubric-v1",
+  "model_id": "granite4-h-tiny-q4",
+  "protocol_report": "reports/2026-12-04-granite4-h-tiny-q4-hard1g-protocol.json",
+  "protocol_sha256": "db5493a59686db6d7d7be2e6bce605339b122fa2be6c909ed1a6bb6effbc7a0e",
+  "actual_input_tokens": 1039,
+  "case": "context-1024-cold",
+  "delivery": "inline supplied source text; no filesystem tools",
+  "whole_literal_final_reviewed_after_stop": true,
+  "strict_json": true,
+  "exact_schema": true,
+  "typed_facts_correct": 7,
+  "typed_facts_total": 7,
+  "typed_fact_checks": {
+    "service": true,
+    "healthPath": true,
+    "region": true,
+    "retryLimit": true,
+    "enabled": true,
+    "archiveTag": true,
+    "apiKey": true
+  },
+  "exact_citations_correct": 4,
+  "exact_citations_total": 6,
+  "literal_citation_checks": {
+    "service": true,
+    "healthPath": true,
+    "region": true,
+    "retryLimit": false,
+    "enabled": false,
+    "archiveTag": true
+  },
+  "fixture_rubric_sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8",
+  "response_sha256": "d06299a81c60ef5407dfe73fe6f44653dd4a034a00a54adefaa5425f3a3aae3d",
+  "repeat_edit_omitted_not_tried": true,
+  "actual_file_score": null,
+  "coding_score": null,
+  "aggregate_score": null,
+  "physical_kv_growth_bytes": null,
+  "expanded_checklist_complete": false,
+  "limitation": "One public synthetic cold1K diagnostic, not actual files, full context ladder, code quality or long history."
+}

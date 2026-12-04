@@ -1,0 +1,40 @@
+{
+  "model": "qwen3-0.6b-q8",
+  "alias": "qwen3-0.6b-q8-cpu-subset16k-lab",
+  "locally_tested": false,
+  "validation_status": "prepared-cpu-subset16k-not-native-qualified",
+  "evidence": "Prepared separate original Qwen3-0.6B Q8 CPU-subset16K/q8KV/OFF control. Same artifact/runtime/t4/b16 placement as the measured2K greeting control; context, output allowance and independently budgeted gates change. Actual2K whole-run private peak0.2258872985839844GiB is calibration only. Source16K q8KV952MiB minus2K119MiB adds0.8134765625GiB; adding0.25GiB output/workspace,0.5GiB uncertainty,1GiB live commit floor and0.5GiB desktop gives3.2893638610839844GiB, rounded up to3.5GiB. WS2.75 plus reserve2.5 sets RAM5.25GiB; freeGPU1024MiB and every stop floor remain. These are provisional admission allowances, not a measured16K fit or causal memory saving. Existing2K2.25GiB and CUDA2.875GiB gates are unchanged. CPU-only25-file closure/staticPE/native environment and actual owned loaded modules at readiness and after requests remain mandatory. Fresh own13-token OFF render/calibration,16K single-slot props,2048output and12K-input reserve checks must precede claims. No quality transfer, trained effort tier, automatic fallback, coding pass, long-context retention or IDE claim.",
+  "load_min_ram_free_gib": 5.25,
+  "load_min_commit_available_gib": 3.5,
+  "load_min_vram_free_mib": 1024,
+  "working_set_limit_gib": 2.75,
+  "working_set_reserve_gib": 2.5,
+  "stop_min_ram_free_gib": 2.5,
+  "stop_min_commit_available_gib": 1,
+  "stop_min_vram_free_mib": 400,
+  "stop_gpu_c": 84,
+  "runtime_variant": {
+    "id": "b11838-noprefetch-cpu-v1",
+    "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+  },
+  "template_kwargs": {"enable_thinking": false},
+  "template_probe": {
+    "contains": ["<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"],
+    "excludes": []
+  },
+  "args": [
+    "--device", "none", "--gpu-layers", "0", "--ctx-size", "16384",
+    "--threads", "4", "--threads-batch", "4", "--cpu-mask", "0x5554",
+    "--cpu-strict", "1", "--cpu-mask-batch", "0x5554",
+    "--cpu-strict-batch", "1", "--batch-size", "16", "--ubatch-size", "16",
+    "--flash-attn", "on", "--cache-type-k", "q8_0", "--cache-type-v", "q8_0",
+    "--no-kv-offload", "--no-op-offload", "--no-host", "--load-mode", "mmap",
+    "--no-repack", "--no-warmup", "--jinja", "--reasoning", "off",
+    "--reasoning-format", "deepseek", "--predict", "2048", "--temp", "0",
+    "--top-p", "1", "--top-k", "0", "--min-p", "0", "--repeat-penalty", "1",
+    "--cache-ram", "0", "--ctx-checkpoints", "0", "--fit", "off",
+    "--timeout", "1200", "--metrics", "--no-context-shift", "--offline",
+    "--no-ui", "--verbosity", "4"
+  ],
+  "qwen3_dense_control": "original06b-cpu-subset16k-q8-off"
+}

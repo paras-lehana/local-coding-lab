@@ -1,20 +1,23 @@
 # Local Coding Lab
 
-**Current coverage:**25distinct models have produced responses; zero expanded
-checklists are complete. The latest [CPU-onlyQwen3-0.6B control](docs/tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md)
-answers two greetings below1second,with measured low private memory. It is an
-extra checkpoint outside the original51-model roster,whose27remaining targets
-are unchanged. Greetings do not establish coding quality. The matrix now has
-671configurations/536sealed attempts,including22M27CPU observations.
+**Current coverage:**26distinct models have produced responses out of52planned
+identities;26remain unobserved and0expanded checklists are complete.
+[Granite H-Tiny Q4](docs/tasks/2026-12-04-granite/2026-12-04-granite-h-tiny-v0.13.10.md)
+completes a bounded CPU greeting/1K protocol, with7/7facts and4/6source mappings.
+Coding, actual files and live VSCode remain unqualified. The original0.6B
+CPU16K context control demonstrates prefix reuse but has format/citation defects;
+its separate TTL/merge screen fails (definition-time NameError and0/8merge
+checks). No new production recommendation. The matrix records683configurations/
+548sealed attempts across102groups, with older evidence kept.
 
-**Latest measured model:** [Qwen3.5-0.8B Q8](docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md)
+**Earlier measured model:** [Qwen3.5-0.8B Q8](docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md)
 is response-observed identity24. Its separate CPU0/16K/CPUq8KV profile answers
 hi in0.719s and retains7/7inline facts, but the actual-file probe makes0reads
 while claiming6. Full12 yields8graded whole failures,3truncated/null answers
 and1sandbox-heap/null outcome; no full12 total or promotion. CPU qualifier
 peaks are1.240GiB working set/0.842GiB private,not uniquely occupied model/KV
 memory. GPU admission and later editor preflight refusals remain separate.
-Your apps stay open. Granite H-Tiny Q4 is downloaded/verified only,not tested.
+Your apps stay open. That dated M27 comparison precedes the Granite result above.
 
 **Previous response-observed candidate:** [Qwen3.5-2B Q6](docs/tasks/2026-12-04-qwen35-2b/2026-12-04-qwen35-2b-v0.13.8.md)
 is response-observed identity23. Bare hi takes0.266s; supplied1K facts pass,

@@ -169,7 +169,7 @@ def graph_contract(profile: dict) -> Any:
         return qwen_graph
     if isinstance(model, str) and model in qwen4_graph.MODELS:
         return qwen4_graph
-    if isinstance(model, str) and model in qwen3_dense_graph.MODELS:
+    if qwen3_dense_graph.accepts_profile(profile):
         return qwen3_dense_graph
     if isinstance(model, str) and model in coder7_graph.MODELS:
         return coder7_graph

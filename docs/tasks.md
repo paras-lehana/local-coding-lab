@@ -1,5 +1,82 @@
 # Task log — Local Coding Lab
 
+4 December, stopped-engine publication check: 438 public tests pass in 34.313s;
+five PowerShell sources parse with zero errors, content audit 1,572 files has
+zero findings, and 1,798 inline file targets resolve. Scope is local links only,
+not URL/anchor validation. LFM's first native attempt stopped at 08:00:04 UTC
+before any generation: expected leading BOS differs from native /apply-template.
+Its inner HTTP error and clean Job stop are retained separately from the outer
+successful-protocol assertion failure. No added identity, model score or new
+hardware event. Source correction/token calibration is under review; no retry
+of the unchanged check. The native run was stopped before these validations.
+
+4December08:02UTC ongoing29: root resumes the same autonomous plan after
+instruction/log recovery; no approval question/final. CPU16KJS stops normally
+07:51:05UTC, TTL earlier07:41:25UTC. Root whole literal source/requests reviewed,
+then unchanged isolated WSL grades: TTL0/1compile/load (`NameError: capacity`),
+expected34not reached; JS0/8allRangeError stack overflow. Both namespace probes
+pass, original fence0 sources unchanged, no host execution/pair/full12score.
+Reviewafc34983, sourcec100dd04/6e37b430. Fresh JS authority8c706846 binds new
+review560d95de; original event intervals and full runtime/model/admissions checked.
+CPU16Kqualifier exact publicf1529621 adopted and model's nine-area record updated.
+
+M44ledger9controlsPASS.013s then dry/apply:102groups/677rows/542seals,
+index003dd567/dataed27257b, all674rows/539seals/101wholeheaders/80refs retained.
+CPU16Kledger9controlsPASS.018s then separate dry/apply:102/683/548,
+index192e15ac/datad05084c9, all677oldrows/542seals/102headers unchanged. Strict
+fenced facts/citations stay unmeasured; inner diagnostics remain source notes.
+Registry26observed/52targets/26unobserved/0expanded-complete remains independent.
+
+M46LFM33private controlsPASS.212s; own148tensor contract/template/header and
+seven-only mechanical delegate changes reviewed. Root's first source-preparer
+fails before native on combinedBASE_FILE/BASE_SHA anchor; preservead-a/failed
+source. Corrected freshad-b binds reviewe3b9163f/authdbaeb938, ownWS2.5/Job1GiB,
+RAM6/commit3.25/freeGPU2048 and existing stops/events. First finite native trial
+is launched in its own run; outcome not yet read or scored at this log entry.
+Dedicated normalCPU16KContinue route remains in source preparation, not GUI proof.
+
+4December07:40UTC ongoing continuation: M44Granite H-Tiny Q4 now has two
+reviewed responses under an independently enforced1GiB native Job cap, stopped
+07:25:01UTC. Sealed protocoldb5493a5 and separate1Kreview7d23b385: hi1.453s,
+1K1039in/142out36.375s,7/7facts/4of6citations.35samples showWS4.016426GiB
+versus private.344463GiB; CPUf16KV128MiB and recurrent55.37MiB are capacities,
+not occupied growth. Registry26response-observed/52targets/26unobserved/
+0expanded-complete. Own protocol/standalone nine-area report published locally;
+code/files/Indic/normalVSCode/long-context/precision remain untried,not complete.
+
+Original0.6B CPU-only16K context qualifier stops normally07:27:58UTC. Hi.438s
+stream; four1Kcontrols complete. Actual1022total input repeats1021cached+1new,
+edited415cached+607new; omitted57tokens/UNKNOWN. Outer fences and missing/wrong
+citations remain; seven module snapshots/952MiB nativeCPUq8KV,not physicalKV
+growth. Ten adapter,seven coding,ten stopped-export controls pass. First fresh
+16K admission3.428commit<3.5 refusesbeforehash/native; later independent
+capacity permits ad-b. Source/profile remain unchanged; original2K gates exact.
+First coding authorizer stops on a missing optional review field before any
+model read; corrected source/failed receipt preserved. New30-source scope
+authorizes one TTL/JS task per owned lifetime,2048output/1200,T0/seed73. TTL
+is currently collecting; no code executed/score claimed. NormalVSCode route
+remains required,separately in preparation. No approval questions or final.
+
+CPU2Khi ledger9controlsPASS.012s; root dry then explicitly applies3rows:
+101groups/674configs/539seals,all671oldrows/536seals/101wholeheaders/80refs and
+historyCSV retained. Newindex7a5cf62a/data995ded47. M27Q8finite nine-area
+report disposition reviewed; exact811843840B fullhash/dry/apply retirement
+finishes07:30:53UTC,public retirement receipt retained. Optional Q6/thinking/
+longer/Indic/vision/actualediting remain untried; retirement earns no completion.
+
+LFM2.5-1.2B officialQ6 fullhash verified after its primary metadata/plan review,
+own148tensor header extracted0f1a6f32; no inference/count. Root retains explicit
+publisher warning against programming,Hindi outside advertised languages,
+card32K versus config/GGUF128000,older GGUF tool-history template and LFM1.0
+license. This is a capacity/file-use architecture control,not smartest-coder
+promotion. Phi4-mini remains stronger coding hypothesis pending own budget/space.
+M27only retirement enables this download while12GiBreserve remains; no broad
+deletion,app closure,clock/driver/pagefile/cache change. Shared experiment guide
+updated once; routers/adapters unchanged. Own four-file commit87a1a2f push
+rejects remote advancement,then clean isolated cherry-pick339a55c pushes
+successfully; unrelated dirty prompt/task hunks remain intact. Own clean
+publication worktree removed after path/clean verification. Continue plan.
+
 4December07:04UTC: strict CPU-only originalQwen3-0.6B2K cold/repeat hi
 completes normally06:49:25UTC,threeownedHaswellmodule snapshots/noCUDA,
 13input10output each,.594/.438s,repeat12cached+1new.22samples show

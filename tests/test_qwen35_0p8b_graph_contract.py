@@ -122,7 +122,7 @@ class Own0p8BControls(unittest.TestCase):
                 G.validate_metadata(self.header,self.profile)
 
     def test_context_dispatch_own_identity_preserves_old_graphs_and_draft_rejection(self):
-        empty=SimpleNamespace(MODELS={})
+        empty=SimpleNamespace(MODELS={}, accepts_profile=lambda _profile: False)
         old=SimpleNamespace(MODELS={"qwen35-2b-q6":{},"qwen35-2b-q8":{}})
         names={"Any":object,"qwen4_controls":SimpleNamespace(has_control_marker=lambda _p:False),
             "dhir_graph":empty,"qwen_graph":empty,"qwen4_graph":empty,
@@ -134,7 +134,7 @@ class Own0p8BControls(unittest.TestCase):
             with self.assertRaises(ValueError): dispatch({"model":model})
 
     def test_owner_enforces_own_native_proof_and_keeps_other_models_in_old_branch(self):
-        empty=SimpleNamespace(MODELS={})
+        empty=SimpleNamespace(MODELS={}, accepts_profile=lambda _profile: False)
         saved=[]
         names={"Path":Path,"qwen_graph":empty,"qwen4_controls":SimpleNamespace(has_control_marker=lambda _p:False),
             "qwen3_dense_graph":empty,"coder7_graph":empty,"qwen2b_graph":empty,"qwen0p8b_graph":G,

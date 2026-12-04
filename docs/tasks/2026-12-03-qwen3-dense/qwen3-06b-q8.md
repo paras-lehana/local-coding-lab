@@ -1,4 +1,49 @@
-# Qwen3-0.6B Q8: CPU-only greetings observed, coding unqualified
+# Qwen3-0.6B Q8: fast CPU control, observed coding failures
+
+**Latest4December continuation:** the separately admitted CPU-only16K condition
+now has a [sealed four-way1K qualifier](../../../reports/2026-12-04-qwen3-06b-q8-cpu-subset16k-context1k.json),
+SHA`f15296212c9c6404371c0d490e725fc3474e89b3cdd067a400908b02c707c890`.
+It stops normally at07:27:58.490494UTC with no new monitored event. Its16K slot
+is allocated capacity; actual long input is1022tokens, not16K retention.
+
+|CPU16K observed control|Result and limitation|
+|---|---|
+|Cold/repeat/middle edit|Controller18.063/8.062/18.062s; cached0/1021/415tokens; newly evaluated1022/1/607|
+|Omitted history|57input/2output,1.047s controller; literal UNKNOWN; no persistent hidden chat-memory claim|
+|Literal context quality|All three supplied-source finals have outer JSON fences; strict JSON/schema fail. Separate unchanged inner-body diagnostics recover7/7facts each, literal paths3/6,3/6,5/6; no repaired strict score|
+|CPU allocations|Mapped weights604.15MiB, q8K+V952MiB, compute1.45MiB; capacity differs from physical KV occupancy|
+|Whole-run memory|87samples; WS peak1.594681GiB/private1.043987GiB, minimum available RAM9.618664GiB/commit2.676357GiB; physical KV growth remains unknown|
+|Own runtime proof|Seven owned Haswell CPU module snapshots, no accelerator observed; bounded observations, not continuous proof|
+|Independent admission|RAM5.25/commit3.5/WS2.75/reserve2.5/freeGPU1024; every live stop retained. Earlier3.428GiB commit refusal remains evidence|
+
+Separate frozen-question coding diagnostics complete in separately admitted
+lifetimes: TTL164in/299out in16.547s; JS130in/164out in11.047s. Root whole-reads
+both delivered fence0 sources before unchanged isolated WSL grading. TTL fails
+the sole compile/load check with `NameError: capacity`; the remaining34-check
+contract is not reached. This is a definition-time name error, not an observed
+parser syntax error. JS fails0/8checks with call-stack overflow from recursion
+on unchanged operands. No source repair, host execution, pair/full12score or
+quality transfer is performed. The separately sealed coding report is pending.
+
+|Updated nine-area checklist|Disposition|
+|---|---|
+|1Identity/provenance|Own artifact/header/CPU runtime/OFF calibration observed; prior provenance limits retained|
+|2Short requests|2K and16K bare greetings complete; actual native/module/stop evidence retained|
+|3Instructions/actual files|Inline1K facts diagnostic only; actual file tools not-tried|
+|4Executable coding|TTL definition/load failure and JS0/8 observed; other ten tasks not-tried|
+|5Context/memory|16K capacity/four1K reuse/edit/omission observed; longer retrieval and physical KV growth not-tried|
+|6Precision/useful tuning|Q8 CPU-only/OFF;2K and16K are distinct profiles; trained nativeON/GPU alternatives not qualified|
+|7Advertised strengths|Tools/Hindi/identifiers not-tried; text checkpoint lacks vision/native image generation|
+|8Normal liveVSCode|Source route under preparation; actual greeting/file/edit/freshness not-tried|
+|9Decision/reproducibility|Retain weights for pending integration; no recommendation or expanded completion|
+
+**Current assessment:** useful for low-memory integration diagnostics, unsuitable
+as the intelligence-first coding upgrade based on these two observed failures.
+These results do not increase distinct-model coverage beyond its earlier M52
+response observation. Older dated sections below remain historical evidence.
+
+## Earlier CPU2K greeting checkpoint
+
 
 **4December continuation:** the unchanged CPU-only2K profile now completes
 two greetings and stops normally at06:49:25.927346UTC. This is an extra trained

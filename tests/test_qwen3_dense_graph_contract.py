@@ -1,5 +1,6 @@
 """Dense model identity/placement regressions; no native or model execution."""
 from copy import deepcopy
+import json
 import unittest
 
 from scripts import qwen3_dense_graph_contract as graph
@@ -7,6 +8,34 @@ from scripts import run_context_ladder_candidate as context
 
 
 class DenseGraphTests(unittest.TestCase):
+    def test_original06b_16k_binds_own_header_and_calibrated_cpu_budget(self):
+        """The larger cache arm must not borrow the hybrid model's geometry."""
+        profile = graph.profile_skeleton(graph.TINY_CPU_CONTROL)
+        result = graph.validate_metadata(graph.reviewed_header(graph.TINY_ID), profile)
+        self.assertIs(context.graph_contract(profile), graph)
+        self.assertEqual(graph.profile_context(profile), 16384)
+        self.assertEqual(result['source_expected_attention_kv_capacity_bytes'], 952*1024**2)
+        self.assertEqual(result['source_expected_attention_kv_backend'], 'CPU')
+        self.assertEqual(result['source_expected_recurrent_capacity_bytes'], 0)
+        self.assertEqual(profile['load_min_commit_available_gib'], 3.5)
+        self.assertEqual(profile['load_min_ram_free_gib'], 5.25)
+        self.assertEqual(profile['runtime_variant']['id'], 'b11838-noprefetch-cpu-v1')
+        graph.validate_native_probe(profile, {'prompt': graph.USER_PREFIX + graph.CLOSED_THINK})
+        with self.assertRaises(ValueError):
+            graph.validate_metadata(graph.reviewed_header(graph.MODEL_ID), profile)
+
+    def test_original06b_legacy_2k_dispatch_and_budget_stay_independent(self):
+        """Adding the identity must not silently reroute the old 2K experiment."""
+        path = graph.ROOT / 'profiles/qwen3-0.6b-q8-cpu-subset-cpukv2k-off-no-repack.json'
+        legacy = json.loads(path.read_text(encoding='utf-8-sig'))
+        self.assertFalse(graph.accepts_profile(legacy))
+        with self.assertRaisesRegex(ValueError, 'No reviewed graph contract'):
+            context.graph_contract(legacy)
+        self.assertEqual(legacy['load_min_commit_available_gib'], 2.25)
+        self.assertEqual(legacy['working_set_limit_gib'], 1.75)
+        with self.assertRaises(ValueError):
+            graph.profile_context(legacy)
+
     def test_native_dense_header_has_own_geometry_and_capacity(self):
         for control, device in (('gpu16k-f16-off', 'CUDA0'), ('cpu16k-f16-off', 'CPU')):
             profile = graph.profile_skeleton(control)

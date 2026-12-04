@@ -250,7 +250,7 @@ def execute(args: argparse.Namespace) -> int:
     for artifact, _ in lab.model_artifact_paths(model, spec):
         owner.physical_path(artifact)
     graph_metadata = None
-    if profile.get("model") in owner.qwen3_dense_graph.MODELS:
+    if owner.qwen3_dense_graph.accepts_profile(profile):
         graph_metadata = owner.qwen3_dense_graph.inspect_profile_model(model, profile, spec)
     elif profile.get("model") in owner.coder7_graph.MODELS:
         graph_metadata = owner.coder7_graph.inspect_profile_model(model, profile, spec)

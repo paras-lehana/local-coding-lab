@@ -1,6 +1,26 @@
 # Models: results, configurations and individual records
 
-Latest response-observed count is25 after the extra original
+**4December latest:**26distinct response-observed models /52source-pinned
+targets /26unobserved /0expanded-complete. [Granite H-Tiny Q4](tasks/2026-12-04-granite/2026-12-04-granite-h-tiny-v0.13.10.md)
+completes its bounded CPU protocol and supplied1K diagnostic: hi1.453s,
+1K36.375s,7facts/4literalcitations. No file/code/editor qualification or
+promotion. Original0.6B CPU16K now completes four1Kcontrols with actual prefix
+reuse, but fenced JSON/citation defects persist. Its separately stopped coding
+screen now fails: TTL0/1definition/load check, full34not reached; JS0/8behavior
+checks, all call-stack overflow. Both original sources are graded unchanged in
+isolation; no pair/full12score. All older dated notes retain their original scope.
+
+The [canonical matrix](experiment-matrix.md) is102groups/683configurations/
+548sealed attempts after M44's three protocol rows and original0.6B's six
+CPU16K observations. Every earlier row/seal/header and80legacy references is
+preserved; configuration rows do not add trained identities. M27's
+[exact Q8 retirement](../reports/2026-12-04-qwen35-0p8b-artifact-retirement.json)
+follows its finite report/checklist disposition; unrun coverage remains explicit.
+The [next small-family plan](model-research/2026-12-04/lfm25-12b-plan.md) retains
+the publisher's warning against using LFM2.5-1.2B for programming. Its downloaded
+Q6 is not inference evidence; Phi4-mini is the stronger pending coding hypothesis.
+
+Earlier4December07:04UTC checkpoint: response-observed count was25 after the extra original
 [Qwen3-0.6B CPU-only2K control](tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md).
 Two greetings complete in0.594/0.438s with three actual owned CPU-only module
 proofs and normal stop; privatepeak0.225887GiB/WS0.778091GiB. This is not a
@@ -345,8 +365,8 @@ graded failures and one screened/unscored task; a separate unchanged-source
 compile-only check finds a non-async `await` SyntaxError. That does not fill
 the missing behavior grade. No four-task score or promotion; Q8 weights/GPU
 remain pending. A separate matched4K greeting control removes the
-1771.88MiB CPU_REPACK buffer; sampled private peak2.134→0.399GiB and resident
-peak4.753→2.086GiB accompany unchanged eight-token replies. This does not prove
+1771.88MiB CPU_REPACK buffer; sampled private peak2.134â†’0.399GiB and resident
+peak4.753â†’2.086GiB accompany unchanged eight-token replies. This does not prove
 coding parity or a general speedup. The separate
 [16K/f16 no-repack ladder](../reports/2026-12-03-dhir5-q4-context16k-f16-no-repack.json)
 now completes all12 variants at1056/4089/8199input tokens: nine JSON answers
@@ -448,10 +468,10 @@ changes outputs; it has not been enabled for the72K quality audit.
 | [Qwen3.6 35B-A3B](tasks/2026-10-24-qwen-coverage/2026-10-24-qwen36-v0.9.0.md) | Q4/Q5/Q6 XL/plain Q6/IQ3_S/IQ4_XS; mapped64 GPU q8 reference, separate production128K CPU q8; several CPU-expert/cache/cap variants | Reference Q4 private31/36, public52/60. Still the retained reference on instruction evidence | Exact reference coding missing. Different native Q4: 9 task passes, 2 failures, 1 output limit; JS edge defects. No higher-quant improvement established |
 | [Qwen3-Coder 30B-A3B](tasks/2026-11-09-qwen3-coder30/2026-11-09-qwen3-coder30-v0.11.0.md) | UD-Q4_K_XL, b11562, public32K/CPU39/q8; private64K; non-thinking | Public workflows complete | Merge/history/SQL failures, private deadline. MoE, not dense; retired |
 | [Qwen3-Coder-Next 80B](tasks/2026-11-09-qwen3-coder-next80/2026-11-09-qwen3-coder-next80-v0.11.0.md) | Q4_K_M, stock mmap failure then b11562 prefetch-opt-out64K | Python6/6; separate recovered history pass | Private tool limit, 15 failed reads, TS/SQL errors. Tested and retired, not skipped |
-| [Qwen3.8 dense27B](tasks/2026-10-26-qwen38-dense/2026-10-26-qwen38-dense-v0.10.0.md) | Historical Q6 and Q8 partial offload; TQ3_4S via separate fork, draft controls | Legacy short boundary fix 16/16 and source question 5/5 at all three Q6 efforts; Q8 also passes. Six TQ probes measured 1.49–2.09 tok/s | Long coding incomplete/restart; short checks are a different scale. Q4/IQ4 unrun; proposed Q6 is the same historically tested artifact with new placement still pending. Higher effort did not improve already-perfect short scores |
+| [Qwen3.8 dense27B](tasks/2026-10-26-qwen38-dense/2026-10-26-qwen38-dense-v0.10.0.md) | Historical Q6 and Q8 partial offload; TQ3_4S via separate fork, draft controls | Legacy short boundary fix 16/16 and source question 5/5 at all three Q6 efforts; Q8 also passes. Six TQ probes measured 1.49â€“2.09 tok/s | Long coding incomplete/restart; short checks are a different scale. Q4/IQ4 unrun; proposed Q6 is the same historically tested artifact with new placement still pending. Higher effort did not improve already-perfect short scores |
 | [Qwen3.8 Flash-Next](tasks/2026-10-26-flash-next/2026-10-26-flash-next-v0.10.0.md) | GSQ-RCO IQ3_XXS / Strata0.1.45, no-draft/MTP,32K and128K/int8 host KV; new Q2 on0.1.50/512cache/static32K with isolated frontend ACL fix | New Q2 greetings31.813/9.437s; RSS4GiB, dedicatedGPU5.243GiB. Earlier128K/32K-resident allocated1.55GiB hostKV; separate replays recovered6facts | Historical coding deadlines/empty history final remain. New Q2 has no quality score;64K native growth ended in0x116 during33K prefill; no score or shrink result. Lower precision and changed engine are distinct variables |
 | [GLM-4.7-Flash](tasks/2026-11-09-glm47-flash/2026-11-09-glm47-flash-v0.11.0.md) | Q4 XL/Q5/Q6 XL; q8 versus f16 MLA KV; native/capped reasoning; 32K public/64K private | Q4/f16 private27/36 in942s, all15sources read | Higher quant not consistently better. Unread citations, TS and SQL data-loss defects; retired |
-| [Gemma4 dense12B](tasks/2026-11-10-gemma12/2026-11-10-gemma12-v0.12.0.md) | Official QAT Q4_0,b12069;32K off/on/budget4096 controls plus complete72K CPU-KV/off/topK20 profile |32K public47/60off versus49/60capped.72K completes public42/60,private13/36,coding5/12;47.39%descriptive extended composite. Hi1.547–2.235s;CPU KV824.5MiB | No promotion. Private no file tools/false read claims; nested merge,SQL,TypeScript,async failures. CSV frozen pass plus3new edge failures. Native-on32K router output-limited45.4min. Q6/dynamic-QAT pinned,unrun |
+| [Gemma4 dense12B](tasks/2026-11-10-gemma12/2026-11-10-gemma12-v0.12.0.md) | Official QAT Q4_0,b12069;32K off/on/budget4096 controls plus complete72K CPU-KV/off/topK20 profile |32K public47/60off versus49/60capped.72K completes public42/60,private13/36,coding5/12;47.39%descriptive extended composite. Hi1.547â€“2.235s;CPU KV824.5MiB | No promotion. Private no file tools/false read claims; nested merge,SQL,TypeScript,async failures. CSV frozen pass plus3new edge failures. Native-on32K router output-limited45.4min. Q6/dynamic-QAT pinned,unrun |
 | [Gemma4 26B-A4B](tasks/2026-10-24-gemma26-coverage/2026-10-24-gemma26-v0.9.0.md) | QAT Q4_0; CPU28/26, resident4/6/8, GPUq8; separate128K history | Later public57/60; private23/36 on different sampler. Extended resident6 coding10/12, all12complete | Instruction ownership/citations weaker than reference; CSV/TS/TTL/worker defects.128K commit stop. Retired; scores not one composite |
 | [Gemma4 dense31B](tasks/2026-11-09-gemma4-31b/2026-11-09-gemma4-31b-v0.11.0.md) | QAT Q4_0, mapped64K CPUq8, FFN/layer/GPU-KV placement controls | Private26/36; correct frozen Python behavior; history completion on smaller input | Private7234s; TS and SQL errors; some GPU placements stopped. Longer wait did not establish superiority; retired |
 | [Kimi-Linear48B](tasks/2026-11-09-kimi-linear-48b/2026-11-09-kimi-linear-48b-v0.11.0.md) | Q4_K_M, b11562/CPU23/32K f16; q8 combinations unsupported; private64K rejected | Real public inference; one seed Python6/6 | Malformed tool/history/SQL problems; private memory gate. Do not describe the whole model as never run; retired |
@@ -486,7 +506,7 @@ Template keywords, runtime controls and demonstrated answer quality are separate
 |---|---|---|
 | Qwen3.6 / Groot | Boolean thinking and preserved thinking history; no native xhigh | Qwen settings were tested; Groot never finished its scored workflow |
 | Dense Qwen3.8 / Flash-Next | low, medium, xhigh in the reviewed templates | Dense short effort probes exist; full coding comparison incomplete. Flash frontend `high` may alias xhigh; do not invent a distinct level |
-| Bonsai2 PQ2 / PTQ1 | low, medium, xhigh, default xhigh; **high rejected** | Both archived server templates rechecked9Nov; SHA c3cf9e34… . Previous catalog medium/high/xhigh wording corrected. Only xhigh was run |
+| Bonsai2 PQ2 / PTQ1 | low, medium, xhigh, default xhigh; **high rejected** | Both archived server templates rechecked9Nov; SHA c3cf9e34â€¦ . Previous catalog medium/high/xhigh wording corrected. Only xhigh was run |
 | Flint | Native reasoning plus engine token ceiling; no validated low/high scale | Router caps1024/8192 produced38/40 and37/40 in separate extended runs. Q3XL private cap1024 gives25/36 in2h53m; tuned native gives31/36 in1h46m with several controls changed. The cap can rearm per reasoning block, not a whole-workflow ceiling |
 | LFM2.5 | Native thinking without an effort scale | Private reasoning loop reached deadline despite strong public components |
 | Original Next80 Instruct / Coder30 / Coder-Next80 | Non-thinking checkpoints | An ultra/xhigh UI label cannot add a native reasoning mode |

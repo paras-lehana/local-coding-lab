@@ -3,7 +3,7 @@
   "review_date": "2026-12-04",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "25distinct response-observed trained identities;52source-pinned targets now comprise all51original objects plus addedM52originalQwen3-0.6B. Original27unobserved targets remain. Expandedcomplete0; quants/downloads/admission refusals do not count.",
+  "counting_note": "26distinct response-observed trained identities/52source-pinned targets/26unobserved/0expanded complete. Original51targets plus laterM52 retained; quants,downloads and rejected loads do not count.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -2104,8 +2104,8 @@
       "roster_id": "M44",
       "trained_checkpoint_id": "ibm-granite/granite-4.0-h-tiny",
       "name": "Granite4.0-h-tiny7B-A1B",
-      "status": "not-tried",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "ibm-granite/granite-4.0-h-tiny",
         "revision": "791e0d3d28c86e106c9b6e0b4cecdee0375b6124",
@@ -2134,7 +2134,7 @@
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "recorded",
-        "native_response": "not-tried",
+        "native_response": "observed-see-report",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "partial-or-not-tried",
@@ -2142,11 +2142,11 @@
         "model_specific_usp": "partial-or-not-tried",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "pending-for-current-campaign",
+        "report_retirement_review": "partial-weights-retained",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/tasks/2026-12-04-granite/2026-12-04-granite-h-tiny-v0.13.10.md",
+      "evidence_reference": "reports/2026-12-04-granite4-h-tiny-q4-hard1g-protocol.json"
     },
     {
       "roster_id": "M45",

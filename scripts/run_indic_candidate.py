@@ -320,7 +320,7 @@ def record_template_probe(output: Path, profile: dict, rendered: dict,
     elif qwen4_controls.has_control_marker(profile):
         state["native_template_probe"] = qwen4_controls.validate_native_probe(
             profile, rendered)
-    elif isinstance(model, str) and model in qwen3_dense_graph.MODELS:
+    elif qwen3_dense_graph.accepts_profile(profile):
         state["native_template_probe"] = qwen3_dense_graph.validate_native_probe(
             profile, rendered)
     elif isinstance(model, str) and model in coder7_graph.MODELS:
@@ -435,7 +435,7 @@ def execute(args: argparse.Namespace) -> int:
     graph_metadata = None
     if qwen4_controls.has_control_marker(profile):
         graph_metadata = qwen4_controls.inspect_profile_model(model, profile, spec)
-    elif profile.get("model") in qwen3_dense_graph.MODELS:
+    elif qwen3_dense_graph.accepts_profile(profile):
         graph_metadata = qwen3_dense_graph.inspect_profile_model(model, profile, spec)
     elif profile.get("model") in coder7_graph.MODELS:
         graph_metadata = coder7_graph.inspect_profile_model(model, profile, spec)
