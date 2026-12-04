@@ -1,5 +1,47 @@
 # 2 December 2026 expanded model campaign
 
+**4December19:40UTC checkpoint, work continues:** the
+[current matrix](../../experiment-matrix.md) now has104groups/804configurations/
+669sealed attempts,153metrics/32dimensions/227columns. All old rows/seals,
+candidate headers and80legacy references remain. This includes Phi's nine
+additional coding results; all12questions have separate diagnostics, no matched
+full12/composite. [Six greeting controls](../../../reports/2026-12-04-phi4-mini-instruct-q6-cpu4k-six-greeting-controls.json)
+finish12normal replies around1.6–2.3s; CPU4K f16/q8/q4 allocation512/272/144MiB
+is measured, long-context accuracy is not.
+[Remaining Indic06/08](../../../reports/2026-12-04-phi4-mini-instruct-q6-indic-remaining.json)
+both fail JSON format; optional unchanged code8/9failsNone, inner translation
+6/6Codex-review only. Their matrix rows and the six controls' rows remain pending.
+[Q4 artifact/header](../../../reports/2026-12-04-phi4-mini-instruct-q4-artifact-and-header.json)
+is full-hash verified, but native Q4 quality remains untried. Q8 remains researched,
+not downloaded. [Inactive LFM weight](../../../reports/2026-12-04-lfm25-12b-q6-artifact-retirement.json)
+is exactly retired for storage; incomplete LFM arms remain on the plan.
+Phi Q6 stays installed. Fixed16K/1K–12K input-replay source/Job controls pass;
+native collection is next. Normal model prompts/edit/freshness in VS Code,
+weight precision and further selected interactions remain active. Nothing here
+promotes a model, restores a production endpoint or proves hardware stability.
+Coverage remains28observed/52targets/24unobserved/0expanded-complete.
+
+**4 December18:56UTC continuation:** Phi's
+[remaining-nine report](../../../reports/2026-12-04-phi4-mini-instruct-q6-remaining-nine-coding.json)
+now records unchanged isolated results: intervals38/105, CSV16/120,
+schedule12/61, inventory9/10, multi-file0/1load screen (15expected checks;
+remaining behavior not reached), SQLreport0/20, SQLislands0/20,
+TypeScript21/26including a failed strict compile, JS pool4/11. All nine whole
+tasks fail. All12coding questions now have original responses and separately
+reviewed diagnostics when combined with the earlier TTL/merge/DAG records;
+these are different pre/postincident runs, not a matched full12 score.
+Current Q6 CPU4K/q8/t4/b16/u16 responses take22.719–62.406s with
+5.578–6.125decode tok/s; timings are not a causal comparison across the reboot.
+Original11provider records/5known stops persist and no added classified stop
+is observed during these runs. This is not a hardware-stability/GPU clearance
+claim. The owner reopens all declared useful arms before rotation: repeated
+greeting, precision/KV/thread/batch/context, remaining Hindi and compatible
+normal-editor file/edit/freshness tests continue. No Phi retirement or M32
+weight download. Coverage stays28observed/52targets/24unobserved/0expanded
+complete; canonical ledger remains104groups/763configurations/628seals until
+the separately reviewed additive append. Earlier checkpoint dispositions below
+are historical, not current completion or an instruction to skip these arms.
+
 4December12:09UTC latest: Phi28/52observed,0expanded-complete. Three checked
 coding tasks fail, actualfile0reads/falseclaim, V3SSE500/no final stays unscored.
 Replay cache1/1011/412/0 and omissionUNKNOWN measured; three strictformatfailures,

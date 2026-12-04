@@ -1,0 +1,241 @@
+{
+  "schema": "phi47-two-remaining-indic-diagnostics-v1",
+  "model_id": "phi4-mini-instruct-q6",
+  "artifact_sha256": "72b8446a3db55617950bef48d296659050867cca41bd7a7be4622010c9589400",
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "source_review_sha256": "fe2ca75f593443154692ab8a40dbaa6f5e546ea7d889b2b312c970ab9150beb2",
+  "authorization_sha256": "f57c51b2639a410668b8e2b8aad2fdd8609c100b4cae4d9585b3608b22a4fb2e",
+  "configured_context_tokens": 4096,
+  "cpu_q8_kv_allocated_bytes": 285212672,
+  "threads": 4,
+  "threads_batch": 4,
+  "batch": 16,
+  "ubatch": 16,
+  "working_set_cap_gib": 4.5,
+  "process_and_job_commit_cap_bytes": 2147483648,
+  "whole_native_seconds": 600,
+  "action_phase_seconds": 300,
+  "sampling": {
+    "temperature": 0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0,
+    "seed": 73,
+    "cache_prompt": false
+  },
+  "rows": [
+    {
+      "id": "INDIC-06-bilingual-codefix",
+      "max_tokens": 512,
+      "complete": true,
+      "usage": {
+        "completion_tokens": 20,
+        "prompt_tokens": 106,
+        "total_tokens": 126,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 106,
+        "prompt_ms": 2951.298,
+        "prompt_per_token_ms": 27.84243396226415,
+        "prompt_per_second": 35.91640017375406,
+        "predicted_n": 20,
+        "predicted_ms": 2883.716,
+        "predicted_per_token_ms": 151.77452631578947,
+        "predicted_per_second": 6.5887209420067725
+      },
+      "benchmark": {
+        "wall_seconds": 5.875,
+        "finish_reason": "stop",
+        "first_event_seconds": 3.0,
+        "first_content_seconds": 3.0,
+        "error": null
+      },
+      "strict_format": {
+        "id": "INDIC-06-bilingual-codefix",
+        "collection_status": "complete",
+        "json_format_pass": false,
+        "schema_pass": null,
+        "semantic_status": "pending_isolated_execution",
+        "case_pass": null,
+        "errors": [
+          "json_format:JSONDecodeError"
+        ],
+        "answer_sha256": "0fc605b8cdfa336eb82b10283b62388106ebfd36dda66498c4721da5379d103e"
+      },
+      "canonical_semantic_score": null
+    },
+    {
+      "id": "INDIC-08-translation",
+      "max_tokens": 256,
+      "complete": true,
+      "usage": {
+        "completion_tokens": 39,
+        "prompt_tokens": 96,
+        "total_tokens": 135,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 96,
+        "prompt_ms": 2557.101,
+        "prompt_per_token_ms": 26.636468750000002,
+        "prompt_per_second": 37.54251396405539,
+        "predicted_n": 39,
+        "predicted_ms": 5910.19,
+        "predicted_per_token_ms": 155.53131578947367,
+        "predicted_per_second": 6.429573330129827
+      },
+      "benchmark": {
+        "wall_seconds": 8.5,
+        "finish_reason": "stop",
+        "first_event_seconds": 2.5940000000009604,
+        "first_content_seconds": 2.5940000000009604,
+        "error": null
+      },
+      "strict_format": {
+        "id": "INDIC-08-translation",
+        "collection_status": "complete",
+        "json_format_pass": false,
+        "schema_pass": null,
+        "semantic_status": "pending_human_review",
+        "case_pass": null,
+        "errors": [
+          "json_format:JSONDecodeError"
+        ],
+        "answer_sha256": "cbeef0fa6c8457442741bf8afeed9b8a6bfa873895affde3b4b0bd6abb6a7d87"
+      },
+      "canonical_semantic_score": null
+    }
+  ],
+  "strict_json_passes": 0,
+  "selected_case_count": 2,
+  "full8_score": null,
+  "optional_inner_code_diagnostic": {
+    "selection": "explicit Python fence0, byte-unchanged; separate from failed JSON contract",
+    "checks": {
+      "passed": 8,
+      "total": 9,
+      "checks": [
+        {
+          "vector": 0,
+          "passed": true
+        },
+        {
+          "vector": 1,
+          "passed": false,
+          "error": "AssertionError: wrong exact Python type"
+        },
+        {
+          "vector": 2,
+          "passed": true
+        },
+        {
+          "vector": 3,
+          "passed": true
+        },
+        {
+          "vector": 4,
+          "passed": true
+        },
+        {
+          "vector": 5,
+          "passed": true
+        },
+        {
+          "vector": 6,
+          "passed": true
+        },
+        {
+          "vector": 7,
+          "passed": true
+        },
+        {
+          "vector": 8,
+          "passed": true
+        }
+      ]
+    },
+    "whole_behavior_pass": false,
+    "bug": "limit=None returns None instead of integer5",
+    "isolated_namespace_probe_passed": true,
+    "limits": {
+      "address_space_mib": 768,
+      "cpu_seconds": 20,
+      "wall_seconds": 40
+    },
+    "candidate_repaired": false
+  },
+  "optional_inner_translation_review": {
+    "reviewer": "Codex root; no independent human review",
+    "method": "whole literal final/source Hindi read; inner English considered only as separately labelled diagnostic",
+    "rubric_ids": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6"
+    ],
+    "passed": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "literal_names_preserved": true,
+    "scope": "one short instruction; no general Hindi/coding/language rank",
+    "canonical_semantic_score": null
+  },
+  "native_lifetime_seconds": 72.43799999999828,
+  "memory": {
+    "samples": 32,
+    "peak_working_set_gib": 3.2848777770996094,
+    "peak_private_gib": 0.3796272277832031,
+    "min_available_ram_gib": 9.64133071899414,
+    "min_available_commit_gib": 20.948974609375,
+    "min_free_gpu_mib": 5967.0
+  },
+  "owned_cleanup_verified": true,
+  "new_monitored_stop": false,
+  "original_provider_records": 11,
+  "known_reviewed_stops": 5,
+  "fixed_prospective_since": "2026-12-04T18:17:36.083031+00:00",
+  "incident_fixed": false,
+  "gpu_testing_authorized": false,
+  "expanded_checklist_complete": false,
+  "candidate_repaired": false,
+  "live_ide_pass_claimed": false,
+  "setup_failure": "Grading preparationA lacked its inventory subdirectory; failed before candidate execution. FreshB creates it; unchanged source/checks.",
+  "evidence_sha256": {
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-run-root-al-a/INDIC-06-bilingual-codefix.response.json": "c3109ff8569b3ee550314d6674e46bd475a34f989f30deb83065339d4a2d7ea7",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-run-root-al-a/INDIC-06-bilingual-codefix.delivery.json": "e1844f1eb20d5673f8b8df561671516323c286b7681ec4c5e6f572f1b41ef91d",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-run-root-al-a/INDIC-06-bilingual-codefix.request.json": "c8c9f4d365040b72177f7c6a3b45f814e5a0900626ad5d00ac255487312a990b",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-run-root-al-a/INDIC-08-translation.response.json": "55391dcf0183878bdee277083fc75c01b4147f60045ceb4c6ff9e786c800bd2a",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-run-root-al-a/INDIC-08-translation.delivery.json": "5596d98f6549fba3d6b9efcb3e2aad708f7631c31fe65502eb0c5e5108bd43d8",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-run-root-al-a/INDIC-08-translation.request.json": "98fc60ff486d385bdf3a36a34890cf0df1fde6f73fcb725128e9e5e067e91e62",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-run-root-al-a/qualification.json": "0f894b2ad720d80b6652433b5a7f59a2cdfa8b393cef92d40d006ae9750d4aff",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-run-root-al-a/native/receipt.json": "7603b706c2677a5c428058fc44d47a974f9ce9697f52aa39ae254193617a30dc",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-run-root-al-a/fixed-action.json": "0e0a8434dd85819b0bb2f3296abc7e06092c7d7b118c5bbd6ea235e6c3fbbbb0",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-run-root-al-a/memory.jsonl": "5e63ca5c20518577083ca55c13d2b4a1106b9c3ea21298c6b44944216a68ddea",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-review-root-al-b/strict-format.json": "d80842c56846f661caa0a504c5d92bf179103c80d2e13505cc98420989fb5c84",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-review-root-al-b/whole-source-review.json": "227eea7cc2c1da7853e12f3881e18900f3f5b400cdc84eae9279a58fbd4ea0ee",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-review-root-al-b/namespace-probe.json": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-review-root-al-b/isolated-inner-code-outcome.json": "daf9aec661d232e906e3a27bb5423aeee749496430d1d0ae5758f895f27bfbba",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-review-root-al-b/selected.py": "6fa420d08937ee3f2599c95d9ae9505d513eedd5fda925189f70a6a0af91f5d4",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-review-root-al-b/driver.py": "9a4cace30c33512da59d09f4fad5b8bbc03adabd4404c33f9510c314ebf6b5ff",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-run-root-al-a-history/check-000-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-run-root-al-a-history/check-001-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-run-root-al-a-history/check-002-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-run-root-al-a-history/check-003-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-run-root-al-a-history/check-004-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-indic-remaining-run-root-al-a-history/check-005-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437"
+  }
+}

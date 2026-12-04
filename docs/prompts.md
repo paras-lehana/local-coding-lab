@@ -1,5 +1,105 @@
 # Prompt log — Local Coding Lab
 
+4December19:41UTC checkpoint:2138filelinks0missing/1753stagedsealedfilesexact/
+cachedwhitespacePASS. Publish129own files, then continue actual longinput and
+precision/editor work. No approval request or expanded-checklist completion.
+
+4December19:40UTC publication gate before long native:438regression tests
+PASS35.692s, publicaudit2035files0findings,2123Markdown filelinks0missing,
+all5PowerShell parsers0errors. No public Python changed. Nine-coding18rowappend
+explicitly adopted104/804/669; olddata retained. Sealed6controls/remainingIndic/
+Q4metadata/LFMretirement reports reviewed, no freshGPU or actualeditor-pass claim.
+This is an ongoing checkpoint; native longinput has not started and goal stays
+active. Source18/helper3 with fourmatching actualJobvalidations passes fresh
+authority, memory12.630RAM/21.197availablecommit/6063MiBfreeGPU. Complete staged
+byte verification and commit/push, then run fixed16K7request diagnostic and
+continue ownQ4/Q8 precision and normal live editor before nexttrainedidentity.
+
+4December19:38UTC actual continuing checkpoint: all Phi12coding and8Indic
+questions have separate diagnostic responses. New06/08finish5.875/8.500s,
+bothstrictJSONfail/canonicalsemanticsnull; optionalunchangedinnercode8/9whole
+failure(None), innertranslationT1–T6review6/6notindependenthumanvalidation.
+The six CPU4Kgreeting controls are sealed (12normalgreetings, f16/q8/q4 KV
+512/272/144MiB). Second nine-coding mapper first12controls had2history errors:
+actualcampaign selects oncepermetric, notperrow; preservedv1, correctedv2
+14controlsPASS82.809s, own18rowpreview/dry/apply all succeed. Canonicalnow
+104groups/804configs/669seals/153metrics/32dimensions/227columns,80legacyrefs;
+old786rows651seals preserved. Indicsix+tuning follow-on rows still pending.
+ExactreportedLFM962843456-byteweightretired19:26UTCafterdry/apply; report/raw/
+runtime/pins and incompletearms retained; PhiQ6notretired. Q4 maintaineddownload
+fullhashverified, own196tensorheader mixed67F32/80Q4K/32Q5K/17Q6K, matching
+template/67F32payloads; nativeQ4nottried. Q8filenameDOT/pinscaptured/notdownloaded.
+Long16Kfixedcapacity7request1K/4K/8K/12Kreplay source whole-reviewed,10controls
+.065sPASS plus fourfreshprivateJobhelper nativevalidationsallobservedexpected.
+Explicit1800Job/1600phase/256output is extended diagnostic, memorycapsunchanged;
+fresh18source/3helperauthority ready but no longnative started yet. GPU lane not
+approved, old11provider/5stops preserved. Appsnotclosed/headroomsufficient.
+No next-model jump, owner approval request or expanded-complete claim. Registry
+still28observed/52targets/24unobserved/0expandedcomplete; continue the full goal.
+
+4December19:18UTC actual six-arm Phi greeting controls are sealed:12normal
+greetings across CPUdecode2/4/6, logicalbatch64, f16/q8/q4KV. All nativeJobs
+clean/CPU-only/noaddedstop. Actual4KKV512/272/144MiB; private peaksapproximately
+0.612/0.377/0.251GiB. This is allocation evidence, not physicaloccupiedKVgrowth
+or long-contextaccuracy. One pair per arm gives no performance winner;4-token
+batching has no usefullongprefill conclusion. Originalrequests/sources unchanged;
+unlauncheddraftApolicyshape/exportrequestenvelope corrections retained. Noapps
+closed/weightretired/GPUclearance. Indic06/08 is collecting underfresh17-source
+review/auth; original600Job300phase unchanged. Longerinput and actual editor
+work remains active. Matrix786rows651seals; ninecoding+sixcontrols await further
+finite appends. Registry28/52/24/0. Continue goal, no approval request.
+
+4December19:12UTC continued autonomously: adopted Phi9grading report and23row
+preserving append (14controlsPASS95.263s); canonical786configs651seals/28observed.
+Three actual same-lifetime greeting pairs now complete (baseline1.672/1.593s,
+t2 1.625/1.688s, t6 2.250/1.610s), no clear thread improvement claim and no added
+monitored stop. Batch64 collecting; f16/q4 next. Both tuning and remainingIndic
+source projections pass8controls each; Indic is materialized/not yet run.
+Source-only current upstream parser comparison does not establish an upgrade
+fix. No retirement or approval request; finish declared useful arms then next
+model per owner instruction, live normal editor remains mandatory and pending.
+
+4December18:56UTC actual continuation, ongoing: all nine remaining Phi frozen
+coding answers complete, whole original sources reviewed, unchanged isolated
+grading completed: intervals38/105, CSV16/120, schedule12/61, inventory9/10,
+multi-file0/1loadscreen/15expectedunreached, SQLreport0/20, SQLislands0/20,
+TypeScript21/26includingstrictcompilefailure, JS pool4/11. No whole task passes.
+All12questions have separate original answer/diagnostic coverage across the
+pre/postincident conditions; no matched full12 score. Native9runs retain the
+full11record/5knownstop history and fixed prospective cutoff, no added stop,
+originalCPUJob/limits. Actual sealed report and model/comparison/index updated.
+GraderAwrongtoolspath failure retained before candidate execution; Bcompleted
+using pinned E:/llm/tools/grading, answers/checks unchanged. No app closed,
+model retired, GPU approved or next weight downloaded. Root prepares repeatedhi,
+KV/threads/batching/context/precision and remaining Indic/editor arms, continues
+without owner approval. Registry28/52/24/0; ledger still763rows628seals.
+
+4December18:26UTC real progress under latest all-combinations instruction:
+intervals and streamingCSV complete under new explicitly reviewed CPU-only
+incident condition; whole original answers read, behavior grading pending.
+Schedule now collecting with unchanged frozen question. Preserve full original
+history/known5stoprecords, fixed18:17:36.083031UTC prospective cutoff and original
+Job/source/resource gates; no GPU approval/event reset/model retirement. No
+application closed because actual recovered commit suffices. Continue all
+declared useful arms and exact modelwise reporting; no owner approval request.
+
+4December18:13UTC prepared owner prompt, active goal unchanged in scope:
+> see to test you can clear safely the RAM, what ever application can be safely
+> removed, but in any case, we still need to test all combinations. Anyways try
+> things before getting to next model and PLEASE get to the next model without
+> waiting for me. I want you to keep running until plan is complete following all
+> checklist for all models
+
+Continue Phi's remaining actual experiments rather than treating report-ready
+as experimental completion. Safe app cleanup authorized; none performed because
+postrestart RAM14.108/commit21.163GiB suffices for bounded CPU candidates.
+Recorded0x116restart/driver153 and exact5stoprecords; nativePhi had ended11:40,
+ownededitor12:01:49, drivererror12:10:43, reboot12:15:44. No modelcausality or
+hardwarefix claim. GPU diagnosis remains otheragents' work; fresh CPU-only
+review must preserve oldhistory and stop on added errors, not move baseline to
+bypass incident. Currentreportcheckpoint0a3cc35pushed; no weightretirement or
+M32download. Nextcandidate primarymetadata captured/pinned only; count stays28.
+
 4December12:16UTC ongoing publication: actual438regression tests35.133sPASS,
 1916publicfiles0findings/2046filelinks0missing/5PSparsers0errors/1634staged
 evidencefilesexact/CR-awarecachedwhitespacePASS. PublicPython unchanged; source

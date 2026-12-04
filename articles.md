@@ -1,5 +1,21 @@
 # Article ledger: claims, evidence and experiments
 
+| 4December local follow-up | What was measured | What it supports | What remains unproved |
+|---|---|---|---|
+| KV quantization in RAM | [Same4K Phi conditions](reports/2026-12-04-phi4-mini-instruct-q6-cpu4k-six-greeting-controls.json): f16/q8/q4 allocation512/272/144MiB, private peaks0.612/0.377/0.251GiB | Native allocated cache capacity already exists for tiny hi; lower cache precision reduces this allocation pressure | Physical occupied KV growth, long-context accuracy and an automatic extension of history. Fixed16K/increasing actual input is next |
+| High weight precision guarantees correct code | [Nine additional Q6 cases](reports/2026-12-04-phi4-mini-instruct-q6-remaining-nine-coding.json) all fail whole tasks; strict TypeScript compile fails | Precision alone is insufficient; architecture/training, semantics/types, tools and actual inputs matter | A universal quant threshold or a pure causal Q4/Q6 comparison |
+| Hindi instruction/code reliability | [Remaining06/08](reports/2026-12-04-phi4-mini-instruct-q6-indic-remaining.json): strict format fails both; unchanged inner code8/9 failsNone; inner translation6/6review | A useful translation can coexist with response-format and coding-contract defects | Independent human validation or a general Hindi ranking; diagnostics do not repair canonical failures |
+| Q4_K_M is one four-bit tensor format | [Own Q4 header](reports/2026-12-04-phi4-mini-instruct-q4-artifact-and-header.json):80Q4_K/32Q5_K/17Q6_K/67F32 | Read actual artifacts and tensor layout before placement/precision assumptions | No native Q4 fit or quality result yet;67matching F32 payloads do not prove full conversion equivalence |
+
+**4December continuation learning:** [Phi's remaining nine coding checks](reports/2026-12-04-phi4-mini-instruct-q6-remaining-nine-coding.json)
+all fail whole tasks despite Q6 weights and approximately6tok/s CPU delivery.
+TypeScript strict compilation fails and multi-file code cannot load; SQL has
+aggregation/dialect defects. High weight precision alone does not guarantee
+syntax, types, correct algorithms or real instruction-file reads. These are
+local observations for one artifact/request cohort, not a universal quant rule.
+KV precision, longer inputs and actual editor tools still need separate tests;
+do not attribute pre/postreboot timing differences to model settings.
+
 **Current 2 December checkpoint:** use the [new article review](research/reviews/2026-12-02-articles.md)
 and [model comparison](docs/model-comparison.md) for current dispositions.
 The older dated notes below preserve what was known then. Flint's collected

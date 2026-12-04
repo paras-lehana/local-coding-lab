@@ -1,0 +1,63 @@
+{
+  "schema": "phi47-q4-artifact-and-own-header-v1",
+  "artifact": {
+    "repo": "unsloth/Phi-4-mini-instruct-GGUF",
+    "revision": "78eb92a46fc37e6b524df991ed9aca9bc6aa7b80",
+    "filename": "Phi-4-mini-instruct-Q4_K_M.gguf",
+    "bytes": 2491874272,
+    "sha256": "88c00229914083cd112853aab84ed51b87bdf6b9ce42f532d8c85c7c63b1730a"
+  },
+  "acquisition_started_utc": "2026-12-04T19:27:12.871263+00:00",
+  "acquisition_finished_utc": "2026-12-04T19:31:17.692578+00:00",
+  "full_artifact_hash_verified": true,
+  "source_publisher": "microsoft/Phi-4-mini-instruct",
+  "publisher_revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+  "license": "MIT",
+  "header_sha256": "c38bb9bf9582cadbeb752957dfdc56cbb5af483950545b26933c5af2c6c9dc43",
+  "template_sha256": "46bcd040271c497ee454c7ff577615abf2853ba2971b472e417468ac2bf47f52",
+  "embedded_template_same_as_q6": true,
+  "tensor_count": 196,
+  "gguf_file_type": 15,
+  "tensor_type_counts": {
+    "F32": 67,
+    "Q4_K": 80,
+    "Q5_K": 32,
+    "Q6_K": 17
+  },
+  "architecture": "phi3",
+  "blocks": 32,
+  "embedding_length": 3072,
+  "kv_heads": 8,
+  "query_heads": 24,
+  "declared_context": 131072,
+  "original_rope_context": 4096,
+  "automatic_bos": false,
+  "common_unquantized_payload_control": {
+    "tensors": 67,
+    "matching": 67,
+    "bytes_per_artifact": 799104,
+    "complete_quantized_weight_equivalence_proved": false,
+    "conversion_input_revision_verified": false
+  },
+  "free_disk_bytes_after": 14381977600,
+  "native_inference": false,
+  "new_observed_trained_models": 0,
+  "native_load_qualified": false,
+  "quality_score": null,
+  "expanded_checklist_complete": false,
+  "q8_research": {
+    "repo": "unsloth/Phi-4-mini-instruct-GGUF",
+    "revision": "78eb92a46fc37e6b524df991ed9aca9bc6aa7b80",
+    "filename": "Phi-4-mini-instruct.Q8_0.gguf",
+    "bytes": 4084611040,
+    "sha256": "26188c6050d525376a88b04514c236c5e28a36730f1e936f2a00314212b7ba42",
+    "downloaded": false,
+    "own_header_qualified": false
+  },
+  "evidence_sha256": {
+    "local-data/2026-12-03-autonomous/phi47-q4_k_m-acquisition-root-al-a/receipt.json": "6195021a067286a58e2dc4f646811ff97ecb7debad8f65e17b8a3ce2c5ca4e6e",
+    "local-data/2026-12-03-autonomous/phi47-q4-header-root-am-a/header.json": "c38bb9bf9582cadbeb752957dfdc56cbb5af483950545b26933c5af2c6c9dc43",
+    "local-data/2026-12-03-autonomous/phi47-q4-q6-unquantized-comparison-root-am-a.json": "1185dfc7d39e028613bb014542c13772d3a674563b52ca0a3c2ea1b52186bdde",
+    "local-data/2026-12-03-autonomous/phi47-other-quants-metadata-root-al-a/model-api.json": "aa4d5b33b932496e652978a1196197554fb68e3b3e5036b5564ba31a501021e0"
+  }
+}
