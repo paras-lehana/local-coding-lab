@@ -1,6 +1,23 @@
 # Prompt log — Local Coding Lab
 
+Continuation: maintain autonomous plan and actual normal VSCode checks;
+owner requires report/checklist disposition before rotation and50distinct
+response-observed identities before further approval questions. Root seals
+finite ON diagnostic outcomes, preserves failed/nulls, then proceeds CP2/Q8.
+
 > Last updated: 2026-12-04 IST. See the expanded campaign and dated continuations.
+
+Ongoing29,4December04:17UTC: user continuation and normal live-VSCode/report/
+checklist-before-rotation authorization remain active without further approval
+before50 response-observed trained identities. Checkpoint3d6bc1a published;
+continue immediately. Root separately reviews/adopts exact M28nativeON arm,
+retains old OFF bytes/results and original event baselines,29focused controls/
+422public tests pass. ONhi completes, then original file workflow completes
+with the same wrong facts/citation format despite6distinct actual reads and
+longer reasoning. Raw new runs await stopped sealed exports; matched TTL/merge
+collector active, no code execution or inferred quality. Continue finite ON/
+precision/cache controls and next M27own immutable-source packet; keep unrun
+items and counts explicit, preserve owner apps and resource/ownership gates.
 
 Ongoing29,v0.13.8checkpoint: preserve all seven stopped M28reports and exact
 identity23 without claiming complete coverage. Record actual UI/source failures,

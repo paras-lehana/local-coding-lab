@@ -30,7 +30,15 @@ but0/6exact citations each. Changed-middle/UNKNOWN pass; allcache0. Native
 CPUKV102MiB/RS19.27MiB are capacities, not physical growth. The
 [API file workflow](../reports/2026-12-04-qwen35-2b-q6-file.json)
 reads6/6sources in10.953s but returns fences,7/9inner facts and0/8per-field
-citations; inventory is honest but unsorted. The
+citations; inventory is honest but unsorted. The separate
+[sealed nativeON contrast](../reports/2026-12-04-qwen35-2b-q6-nativeon-hi-file.json)
+keeps16K/GPU25/CPUq8KV and verifies its own open-thinking template, with no
+trained high/ultra effort. Cold/repeat hi takes4.969/2.281s,109output tokens each
+and0cached tokens. Its file workflow takes50.141s across5turns/7reads/6sources,
+versus OFF10.953s. It retains7/9inner facts, wrong cache/Hindi (`active`),
+list-shaped citations0/8, fences and an honest unsorted inventory. The2048token
+cap applies per request/tool turn;600seconds covers the whole file workflow.
+No nativeON coding aggregate is sealed in this report. The
 [sealed normal GUI](../reports/2026-12-04-qwen35-2b-q6-gpu25-normal-live-ide.json)
 returns READY(wire1.5s,not exact UIrender latency), then48toolcalls/41host repeats
 deliver only4/6required source bodies and native500/no final. Outgoing user
@@ -47,7 +55,9 @@ behavior/human translation remain pending, no all8score. The
 [12Kcontrol](../reports/2026-12-04-qwen35-2b-q6-gpu25-cpukv16k-context12.json)
 measures12256input: three7/7fact/0of6citation JSONs, correct edit/UNKNOWN,
 25.078/23.578/23.063s controller, allcache0. Append-only file turns separately
-cache658/927/1301tokens. ON/Q8/vision/conditionalcache arms remain pending.
+cache658/927/1301tokens. Q8 is downloaded/full-hash verified but not loaded;
+its quality, vision and conditionalcache arms remain pending. The nativeON API
+contrast does not fix or replace the earlier failed normal GUI workflow.
 Gates remain RAM7.5/commit6/freeGPU4096; no promotion or retirement.
 
 **Previous editor follow-up:** [Instruct2507 Q6](tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)

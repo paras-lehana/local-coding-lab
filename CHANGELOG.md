@@ -14,10 +14,14 @@
 - Complete Coder7's twelve coding grades0/12 and separate FIM6/11behavior
   groups; retain genuine UI/FIM/tool RAM refusals. Append its six-source baseline
   ledger without changing prior97candidate objects/463rows/334seals/80references:
-  current503configs/370seals/98groups. Newer follow-up/M28 rows remain pending.
-- Public422tests pass32.575s. Separate stopped-source controls and exact native/
+  later FIM/memory/tool-refusal append now506configs/373seals/98groups. M28 rows remain pending.
+- Add nativeON profile preserving original OFF bytes/whole proofs. Hi and file
+  contrast retain file defects; TTL0/34, JS empty at T0/2048,T0.6/2048 and8192.
+  Preserve the separate prelaunch RAM refusal and null incomplete quality. Q8
+  artifact/own320-tensor header verified, native fit/precision benefit untested.
+- Public426tests pass31.255s; five PowerShell parses pass. Separate stopped-source controls and exact native/
   frontend closures remain recorded; no new monitored event is not stability
-  proof. NativeON/Q8/vision/conditional tuning and later models continue, with
+  proof. Q8/vision/checkpoint tuning and later models continue, with
   zero expanded-complete checklists and no retirement in this checkpoint.
 
 ## 0.13.7 - 2026-12-04 (campaign in progress)

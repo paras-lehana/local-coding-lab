@@ -25,6 +25,8 @@ CONTROL = "gpu25-cpukv16k-q8-off"
 MODEL_ID = "qwen35-2b-q6"
 PROFILE_NAME = "qwen35-2b-q6-gpu25-cpukv16k-q8-off-no-repack"
 PROFILE = PROFILE_NAME
+ON_CONTROL = "gpu25-cpukv16k-q8-on"
+ON_PROFILE_NAME = "qwen35-2b-q6-gpu25-cpukv16k-q8-on-no-repack"
 RUNTIME_VARIANT = {
     "id": "b11838-noprefetch-v1",
     "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",
@@ -119,6 +121,22 @@ def expected_profile() -> dict:
     }
 
 
+def expected_on_profile() -> dict:
+    """Add one exact nativeON arm; every non-mode inference flag stays fixed."""
+    result = expected_profile()
+    result.update(alias="qwen35-2b-q6-gpu25-cpukv16k-on-lab",
+        validation_status="prepared-source-only-own2b-nativeon-not-qualified",
+        evidence="Separate own2B Q6 nativeON proposal, not measured. Same exact artifact/header, GPU25/CPUq8KV16K/no-op-offload/cache0/checkpoints0/resource gates as OFF; native open terminal suffix and final completion must be independently established. No trained high/ultra effort or request reasoning budget admitted. Source capacities do not measure physical occupancy.",
+        template_kwargs={"enable_thinking": True},
+        template_probe={"contains": ["<|im_start|>assistant\n<think>\n"], "excludes": []})
+    result[CONTROL_KEY] = ON_CONTROL
+    args = result["args"]
+    if args.count("--reasoning") != 1 or args[args.index("--reasoning") + 1] != "off":
+        raise ValueError("Own2B immutable OFF reasoning flag differs")
+    args[args.index("--reasoning") + 1] = "on"
+    return result
+
+
 def _same(actual: Any, expected: Any) -> bool:
     """Distinguish nested bool/int/float and all field/list identities."""
     if type(actual) is not type(expected):
@@ -155,9 +173,17 @@ def model_contract(model_id: str) -> dict:
 
 def profile_context(profile: dict) -> int:
     """Reject all unreviewed quants, modes, gates, placements and flags."""
-    if not _same(profile, expected_profile()):
-        raise ValueError("Own2B profile differs from the sole exact control")
+    profile_mode(profile)
     return 16384
+
+
+def profile_mode(profile: dict) -> bool:
+    """Accept only the two whole exact profiles, preserving strict bool types."""
+    if _same(profile, expected_profile()):
+        return False
+    if _same(profile, expected_on_profile()):
+        return True
+    raise ValueError("Own2B profile differs from the two exact mode controls")
 
 
 def validate_environment(environ: Mapping[str, str]) -> dict:
@@ -253,6 +279,7 @@ def validate_metadata(metadata: dict, profile: dict) -> dict:
     """Bind own320 tensors/scalars/tokenizer and final root-reviewed template."""
     _review_pins()
     context = profile_context(profile)
+    thinking = profile_mode(profile)
     if type(metadata) is not dict:
         raise ValueError("Own2B metadata must be an object")
     expected = {"general.architecture": "qwen35", "general.file_type": 18,
@@ -272,14 +299,14 @@ def validate_metadata(metadata: dict, profile: dict) -> dict:
     if type(template) is not str or hashlib.sha256(
             template.encode("utf-8")).hexdigest() != TEMPLATE_SHA256:
         raise ValueError("Actual own2B embedded template differs")
-    return {"contract_version": CONTRACT_VERSION, "source_commit": SOURCE_COMMIT,
+    result = {"contract_version": CONTRACT_VERSION, "source_commit": SOURCE_COMMIT,
         "model_catalog_id": profile["model"],
         "native_context_tokens": NATIVE_CONTEXT,
         "requested_context_tokens": context, "checked_scalars": expected,
         "chat_template_sha256": TEMPLATE_SHA256,
         "tokenizer_scalar_observations": tokenizer,
         "tokenizer_absence_note": "No BOS/add-BOS/add-EOS scalar observed; native tokenizer calibration remains required.",
-        "requested_template_kwargs": {"enable_thinking": False},
+        "requested_template_kwargs": {"enable_thinking": thinking},
         "reviewed_header_json_sha256": HEADER_JSON_SHA256,
         "metadata_snapshot_sha256": fingerprint(metadata),
         "tensor_review": validate_tensors(metadata),
@@ -290,6 +317,10 @@ def validate_metadata(metadata: dict, profile: dict) -> dict:
         "physical_kv_occupied_bytes": None, "physical_kv_growth_bytes": None,
         "status": "header-contract-matched",
         "limitations": "Own source/header correspondence only; guarded full artifact/runtime verification, actual backend buffers/kernel/tokenizer/template proof, memory fit, quality and editor checks remain separate. No Q8, nativeON, vision, larger context or high/ultra effort admitted."}
+    if thinking:
+        result.update(contract_version=2,
+            limitations="Own source/header correspondence for the separate exact nativeON control only. Guarded full artifact/runtime verification and actual native open-think/rendered kwargs, memory fit, final-answer quality and editor checks remain separate. No Q8, vision, larger context, request reasoning budget or trained high/ultra effort admitted.")
+    return result
 
 
 def inspect_profile_model(path: Path, profile: dict, spec: dict) -> dict:
@@ -314,14 +345,16 @@ def inspect_profile_model(path: Path, profile: dict, spec: dict) -> dict:
 
 
 def validate_native_probe(profile: dict, rendered: dict) -> dict:
-    """Require the actual OFF rendering, separately from an embedded hash."""
+    """Require this profile's terminal native suffix, not an earlier substring."""
     _review_pins()
     profile_context(profile)
+    thinking = profile_mode(profile)
     prompt = rendered.get("prompt") if type(rendered) is dict else None
-    suffix = "<|im_start|>assistant\n<think>\n\n</think>\n\n"
+    suffix = ("<|im_start|>assistant\n<think>\n" if thinking else
+        "<|im_start|>assistant\n<think>\n\n</think>\n\n")
     if type(prompt) is not str or not prompt.endswith(suffix):
-        raise ValueError("Actual own2B native OFF suffix differs")
-    return {"enable_thinking": False, "effort_level": None,
+        raise ValueError("Actual own2B native selected mode suffix differs")
+    return {"enable_thinking": thinking, "effort_level": None,
         "generation_suffix_sha256": hashlib.sha256(suffix.encode()).hexdigest(),
         "rendered_prompt_sha256": hashlib.sha256(prompt.encode()).hexdigest(),
         "scope": "Native simple-hi rendering only; not tool/numerical/quality proof"}

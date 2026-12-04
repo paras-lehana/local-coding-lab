@@ -1,0 +1,408 @@
+{
+  "schema": "m28-nativeon-js-temperature-output-subset-v1",
+  "model_id": "qwen35-2b-q6",
+  "artifact_sha256": "fc90339420b4298887aafb307a4291c55440b730133bbffe6ba9630503dcb548",
+  "profile": "qwen35-2b-q6-gpu25-cpukv16k-q8-on-no-repack",
+  "profile_sha256": "42aae30a5a5c7cf83f0e31787b8d1696939f8eed1605187b64b00ef7e3e1fbf1",
+  "runtime_llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",
+  "cohort": "separate-nativeON-JS-temperature-output-cap-diagnostic-not-frozen-full12",
+  "native_enable_thinking": true,
+  "reasoning_effort": null,
+  "arms": [
+    {
+      "arm": "T0-reference",
+      "role": "previously-reviewed-T0-context-only",
+      "task": "js_merge",
+      "status": "output-limited-empty-final",
+      "sampling": {
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0,
+        "seed": 73
+      },
+      "output_cap_tokens": 2048,
+      "deadline_seconds": 1200,
+      "context_tokens": 16384,
+      "slots": 1,
+      "usage": {
+        "completion_tokens": 2048,
+        "prompt_tokens": 128,
+        "total_tokens": 2176,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 128,
+        "prompt_ms": 162.969,
+        "prompt_per_token_ms": 1.2731953125,
+        "prompt_per_second": 785.4254490117753,
+        "predicted_n": 2048,
+        "predicted_ms": 38029.925,
+        "predicted_per_token_ms": 18.578370786516857,
+        "predicted_per_second": 53.82603305160344
+      },
+      "stream_seconds": 38.23399999999674,
+      "first_event_seconds": 0.2029999999795109,
+      "first_final_seconds": null,
+      "final_characters": 0,
+      "reasoning_characters": 6829,
+      "completion_tokens_include_reasoning_and_final": true,
+      "reasoning_token_count": null,
+      "quality": null,
+      "code_selected_or_executed": false,
+      "started_utc": "2026-12-04T04:15:25.519916+00:00",
+      "finished_utc": "2026-12-04T04:16:50.094250+00:00",
+      "load_seconds": 8.375,
+      "memory": {
+        "scope": "whole-owned-TTL-and-JS-reference-run-not-JS-local",
+        "samples": 67,
+        "counters": {
+          "process_working_set_gib": {
+            "min": 0.04041290283203125,
+            "max": 2.0579681396484375
+          },
+          "process_private_gib": {
+            "min": 0.12116622924804688,
+            "max": 2.530139923095703
+          },
+          "ram_free_gib": {
+            "min": 6.352714538574219,
+            "max": 8.515472412109375
+          },
+          "commit_available_gib": {
+            "min": 5.165500640869141,
+            "max": 7.834384918212891
+          },
+          "vram_free_mib": {
+            "min": 4967.0,
+            "max": 6769.0
+          },
+          "gpu_c": {
+            "min": 38.0,
+            "max": 50.0
+          }
+        }
+      },
+      "native_logged_buffer_capacities": [
+        {
+          "backend": "CPU_Mapped",
+          "kind": "model",
+          "reported_mib": 397.85
+        },
+        {
+          "backend": "CUDA0",
+          "kind": "model",
+          "reported_mib": 1491.55
+        },
+        {
+          "backend": "CPU",
+          "kind": "KV",
+          "reported_mib": 102.0
+        },
+        {
+          "backend": "CPU",
+          "kind": "RS",
+          "reported_mib": 19.27
+        }
+      ],
+      "physical_KV_used_bytes": null,
+      "physical_KV_growth_bytes": null,
+      "normal_owned_stop": true,
+      "new_monitored_event": false,
+      "authorization_sha256": "1e389610c745e4bc249f639212ac4c3298afbe4493bbc91ddf4e1eaa161968ec",
+      "source_closure_sha256": {
+        "scripts/run_coding_candidate.py": "d093f012a0651c1e4e6b2de5512174d724dc314ca73c33ffaf2b51be4fc1e5cf",
+        "scripts/run_indic_candidate.py": "26253757b57f40af0c9e8bd7654af3d8ebb6cdb160c2474f82824221afa3edc6",
+        "scripts/run_context_ladder_candidate.py": "259e970150cff3c5c1bc5fbdb2b38a1d1fba6ade259b5710c02eb5e43d1f01b7",
+        "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+        "experiments/flint/collect_coding.py": "45dc6a53fd243693d360c95100317856da778283327db9b263b115da6eb331ce",
+        "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+        "scripts/gguf_metadata.py": "d957833c7043a756821a1df7585663f4d2f6c9b8a9cccebcb97bb2e7efecf8cf",
+        "scripts/qwen35_2b_graph_contract.py": "efc84bb954b0abbac396773897c4a446cc8c6ac621655bf2ffba737c5fee7a36"
+      },
+      "parent_cohort": "diagnostic-frozen-coding-questions",
+      "raw_child_cohort": "frozen-1200s"
+    },
+    {
+      "arm": "T06-2048-b",
+      "role": "new-stopped-diagnostic",
+      "task": "js_merge",
+      "status": "output-limited-empty-final",
+      "sampling": {
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0,
+        "seed": 73
+      },
+      "output_cap_tokens": 2048,
+      "deadline_seconds": 1200,
+      "context_tokens": 16384,
+      "slots": 1,
+      "usage": {
+        "completion_tokens": 2048,
+        "prompt_tokens": 128,
+        "total_tokens": 2176,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 128,
+        "prompt_ms": 186.477,
+        "prompt_per_token_ms": 1.4568515625,
+        "prompt_per_second": 686.4117290604203,
+        "predicted_n": 2048,
+        "predicted_ms": 33081.674,
+        "predicted_per_token_ms": 16.161052271617,
+        "predicted_per_second": 61.877158936999386
+      },
+      "stream_seconds": 33.31199999997625,
+      "first_event_seconds": 0.21899999998277053,
+      "first_final_seconds": null,
+      "final_characters": 0,
+      "reasoning_characters": 7487,
+      "completion_tokens_include_reasoning_and_final": true,
+      "reasoning_token_count": null,
+      "quality": null,
+      "code_selected_or_executed": false,
+      "started_utc": "2026-12-04T04:30:15.495422+00:00",
+      "finished_utc": "2026-12-04T04:31:07.343463+00:00",
+      "load_seconds": 8.10899999999674,
+      "memory": {
+        "scope": "whole-owned-single-JS-run-including-load-and-greeting-not-token-attribution",
+        "samples": 38,
+        "counters": {
+          "process_working_set_gib": {
+            "min": 0.045597076416015625,
+            "max": 2.0569725036621094
+          },
+          "process_private_gib": {
+            "min": 0.1211700439453125,
+            "max": 2.529895782470703
+          },
+          "ram_free_gib": {
+            "min": 6.471981048583984,
+            "max": 8.653160095214844
+          },
+          "commit_available_gib": {
+            "min": 5.424030303955078,
+            "max": 8.129375457763672
+          },
+          "vram_free_mib": {
+            "min": 5007.0,
+            "max": 6791.0
+          },
+          "gpu_c": {
+            "min": 32.5,
+            "max": 44.12
+          }
+        }
+      },
+      "native_logged_buffer_capacities": [
+        {
+          "backend": "CPU_Mapped",
+          "kind": "model",
+          "reported_mib": 397.85
+        },
+        {
+          "backend": "CUDA0",
+          "kind": "model",
+          "reported_mib": 1491.55
+        },
+        {
+          "backend": "CPU",
+          "kind": "KV",
+          "reported_mib": 102.0
+        },
+        {
+          "backend": "CPU",
+          "kind": "RS",
+          "reported_mib": 19.27
+        }
+      ],
+      "physical_KV_used_bytes": null,
+      "physical_KV_growth_bytes": null,
+      "normal_owned_stop": true,
+      "new_monitored_event": false,
+      "authorization_sha256": "1e389610c745e4bc249f639212ac4c3298afbe4493bbc91ddf4e1eaa161968ec",
+      "source_closure_sha256": {
+        "scripts/run_coding_candidate.py": "d093f012a0651c1e4e6b2de5512174d724dc314ca73c33ffaf2b51be4fc1e5cf",
+        "scripts/run_indic_candidate.py": "26253757b57f40af0c9e8bd7654af3d8ebb6cdb160c2474f82824221afa3edc6",
+        "scripts/run_context_ladder_candidate.py": "259e970150cff3c5c1bc5fbdb2b38a1d1fba6ade259b5710c02eb5e43d1f01b7",
+        "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+        "experiments/flint/collect_coding.py": "45dc6a53fd243693d360c95100317856da778283327db9b263b115da6eb331ce",
+        "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+        "scripts/gguf_metadata.py": "d957833c7043a756821a1df7585663f4d2f6c9b8a9cccebcb97bb2e7efecf8cf",
+        "scripts/qwen35_2b_graph_contract.py": "efc84bb954b0abbac396773897c4a446cc8c6ac621655bf2ffba737c5fee7a36"
+      },
+      "parent_cohort": "diagnostic-frozen-coding-questions",
+      "raw_child_cohort": "frozen-1200s"
+    },
+    {
+      "arm": "T06-8192",
+      "role": "new-stopped-diagnostic",
+      "task": "js_merge",
+      "status": "output-limited-empty-final",
+      "sampling": {
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0,
+        "seed": 73
+      },
+      "output_cap_tokens": 8192,
+      "deadline_seconds": 1200,
+      "context_tokens": 16384,
+      "slots": 1,
+      "usage": {
+        "completion_tokens": 8192,
+        "prompt_tokens": 128,
+        "total_tokens": 8320,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 128,
+        "prompt_ms": 201.263,
+        "prompt_per_token_ms": 1.5723671875,
+        "prompt_per_second": 635.9837625395627,
+        "predicted_n": 8192,
+        "predicted_ms": 164023.333,
+        "predicted_per_token_ms": 20.024823953119277,
+        "predicted_per_second": 49.93801705029369
+      },
+      "stream_seconds": 164.26600000000326,
+      "first_event_seconds": 0.23499999998603016,
+      "first_final_seconds": null,
+      "final_characters": 0,
+      "reasoning_characters": 28935,
+      "completion_tokens_include_reasoning_and_final": true,
+      "reasoning_token_count": null,
+      "quality": null,
+      "code_selected_or_executed": false,
+      "started_utc": "2026-12-04T04:32:42.179328+00:00",
+      "finished_utc": "2026-12-04T04:35:45.424187+00:00",
+      "load_seconds": 8.061999999976251,
+      "memory": {
+        "scope": "whole-owned-single-JS-run-including-load-and-greeting-not-token-attribution",
+        "samples": 119,
+        "counters": {
+          "process_working_set_gib": {
+            "min": 0.0356292724609375,
+            "max": 2.058788299560547
+          },
+          "process_private_gib": {
+            "min": 0.12115478515625,
+            "max": 2.5289344787597656
+          },
+          "ram_free_gib": {
+            "min": 6.400604248046875,
+            "max": 8.574783325195312
+          },
+          "commit_available_gib": {
+            "min": 5.267337799072266,
+            "max": 7.991580963134766
+          },
+          "vram_free_mib": {
+            "min": 4991.0,
+            "max": 6815.0
+          },
+          "gpu_c": {
+            "min": 35.81,
+            "max": 54.72
+          }
+        }
+      },
+      "native_logged_buffer_capacities": [
+        {
+          "backend": "CPU_Mapped",
+          "kind": "model",
+          "reported_mib": 397.85
+        },
+        {
+          "backend": "CUDA0",
+          "kind": "model",
+          "reported_mib": 1491.55
+        },
+        {
+          "backend": "CPU",
+          "kind": "KV",
+          "reported_mib": 102.0
+        },
+        {
+          "backend": "CPU",
+          "kind": "RS",
+          "reported_mib": 19.27
+        }
+      ],
+      "physical_KV_used_bytes": null,
+      "physical_KV_growth_bytes": null,
+      "normal_owned_stop": true,
+      "new_monitored_event": false,
+      "authorization_sha256": "1e389610c745e4bc249f639212ac4c3298afbe4493bbc91ddf4e1eaa161968ec",
+      "source_closure_sha256": {
+        "scripts/run_coding_candidate.py": "d093f012a0651c1e4e6b2de5512174d724dc314ca73c33ffaf2b51be4fc1e5cf",
+        "scripts/run_indic_candidate.py": "26253757b57f40af0c9e8bd7654af3d8ebb6cdb160c2474f82824221afa3edc6",
+        "scripts/run_context_ladder_candidate.py": "259e970150cff3c5c1bc5fbdb2b38a1d1fba6ade259b5710c02eb5e43d1f01b7",
+        "lab.py": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+        "experiments/flint/collect_coding.py": "45dc6a53fd243693d360c95100317856da778283327db9b263b115da6eb331ce",
+        "benchmark.py": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+        "scripts/gguf_metadata.py": "d957833c7043a756821a1df7585663f4d2f6c9b8a9cccebcb97bb2e7efecf8cf",
+        "scripts/qwen35_2b_graph_contract.py": "efc84bb954b0abbac396773897c4a446cc8c6ac621655bf2ffba737c5fee7a36"
+      },
+      "parent_cohort": "diagnostic-frozen-coding-questions",
+      "raw_child_cohort": "frozen-1200s"
+    }
+  ],
+  "same_question_messages_sha256": "1241a0d9161df35a875a280a922944f6538e5c39f51f894fcac3d0f21b61c9fe",
+  "all_other_payload_fields_identical": true,
+  "sampling06_prior_a_refusal_preserved_separately": true,
+  "attention_KV_capacity_bytes": 106954752,
+  "one_f32_recurrent_row_source_capacity_bytes": 20201472,
+  "overall_twelve_task_score": null,
+  "pair_quality_score": null,
+  "weighted_campaign_score": null,
+  "expanded_checklist_complete": false,
+  "current_observed_identity_count": 23,
+  "model_identity_count_added": 0,
+  "hardware_stability_claim": false,
+  "limitations": "Same trusted question, separate actual runs. Both new arms reach output limits without code/final; quality remains null.8192changes total output budget and is outside frozen2048coding. No causal accuracy or general temperature-quality claim; memory ranges are whole run and not physical KV attribution. Earlier refused a remains independent.",
+  "provenance": {
+    "root_export_review_sha256": "ff9b5f028c151a7953b6db7b857d6c5dfe61a1185c43ec67be1172e5cdaa683e",
+    "trusted_metadata_helper_sha256": "cfe8ffec35000ea10bf9c266546d3d31a49241c371e39b3cbd4ec1ddb2c7e123",
+    "source_sha256": {
+      "trusted-helper": "cfe8ffec35000ea10bf9c266546d3d31a49241c371e39b3cbd4ec1ddb2c7e123",
+      "trusted-T0-review": "b6f1510894735ae37034e7f4e50325fd28cccd919aa6eb575df3482a5372b175",
+      "frozen-T0-suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+      "profile": "42aae30a5a5c7cf83f0e31787b8d1696939f8eed1605187b64b00ef7e3e1fbf1",
+      "T0-reference:state": "34728dd6ab38e4f11f3f6fc4bb2cb80ceb142ab47da15bc508f2905dca9991f0",
+      "T0-reference:props": "f410bd8e4147fbfd9bd1dec3ca3592b5f7a48f73fdaa7462023eb48b2ac96032",
+      "T0-reference:request": "c2d7f398d2384ab6b804f9345b128194e660fcc7cb26eabb32da914166eaf1d9",
+      "T0-reference:response": "f2e3de9829ffd6d27b81fa6f9599ba6cf2f8f59e9d2ea9c432737e533219d9cb",
+      "T0-reference:memory": "119b793159096dbcb87ef5be6a90771ad8dd77640b46f9f8e663c3b3bafd3a89",
+      "T0-reference:log": "3c380462df8e1a6efe3fa02613a6da7dc5579c7a723f43b963e6f4bfd979be12",
+      "T0-reference:stop": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+      "T06-2048-b:state": "cb4e37a0d600af45ae7ee5b909ea4e9cb6fb25a160d27a9ad3e05f134784a1f5",
+      "T06-2048-b:props": "d29f5eccf1ca4706a7fb1e0c9f04c3ddce5cfeee8d09d46b6a363b0d8f05136f",
+      "T06-2048-b:request": "5a0105ff5de7e5e8e78fbc5b98ff616ac8e2e3e20474126499b340fa5ba73260",
+      "T06-2048-b:response": "09aec740f6c9f9db0c786b23a3a6ffe260812c54c5e323f0508e08cc835b17ba",
+      "T06-2048-b:memory": "1f6852f00a28f37809e70f17ab02e36dedfefc3dc41dc2f9aaf193621462bac7",
+      "T06-2048-b:log": "4d9052cc68a5c6cd532f44b138a9833fcdefd033b79beede753f42634fa5eb71",
+      "T06-2048-b:stop": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+      "T06-8192:state": "ec70de91888c116c1bf54bc110a8df1c1b97d155884cb146379e6fede00de10b",
+      "T06-8192:props": "b86de2230ec08c2cf7834e2c40f14fc6b460a6077da69ce63f1c9d80e4b76bdf",
+      "T06-8192:request": "a2e7a946614289ae004dc0e07b9d642dd7037830e829ed671dbf21b86c3e10d5",
+      "T06-8192:response": "dc2c76c0ee3f33313d3d9eb98a688ebe88157797e422c33234821eb7a8e9509f",
+      "T06-8192:memory": "3c516108b5938a9832725a085ec0290e32c199275772e1962d6d2e27c2fe2ed1",
+      "T06-8192:log": "f947df1294933bbf778523f71eee3dd3a8bafa4b115ec8f9fe4ec2f16ad53ef8",
+      "T06-8192:stop": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4"
+    }
+  }
+}

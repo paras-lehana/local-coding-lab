@@ -26,7 +26,9 @@ load; no request/read/result, routing and quality null rather than unsupported.
 Larger context/useful GPU16/Q6 arms remain unrun;
 no floors are lowered. No precision-cause, promotion, retirement,
 expanded-completion or campaign composite claim follows.
-Current98groups/503configs/370seals,51targets and0expanded-complete remain distinct.
+The later three-row FIM/refusal append now has98groups/506configs/373seals;
+51targets and0expanded-complete remain distinct. All503previous rows and
+370previous seals remain unchanged.
 
 **Newest M28, partial measured result:** [Qwen3.5-2B Q6](tasks/2026-12-04-qwen35-2b/2026-12-04-qwen35-2b-v0.13.8.md)
 is response-observed identity23,0expanded-complete. The
@@ -38,6 +40,19 @@ NativeCPUKV102MiB/RS19.27MiB are fixed capacities; qualifierWS/private peaks
 The [API file attempt](../reports/2026-12-04-qwen35-2b-q6-file.json)
 reads all6sources in10.953s but fails strict format/schema: forbidden fences,
 7/9inner facts,0/8positive/grounded citations, honest unsorted inventory.
+The [sealed nativeON hi/file contrast](../reports/2026-12-04-qwen35-2b-q6-nativeon-hi-file.json)
+uses the same16K/GPU25/CPUq8KV placement and its own verified open-thinking
+suffix; no trained high/ultra effort exists in this control. Cold/repeat hi
+takes4.969/2.281s with109output tokens each/cache0. File results remain separate:
+
+|Own2B Q6 mode|Actual file delivery|Whole file time|Literal answer and inner diagnostics|
+|---|---|---:|---|
+|OFF|4turns/6read calls/6distinct sources|10.953s|Forbidden fence;7/9facts,0/8citations; wrong cache/Hindi, honest unsorted inventory|
+|NativeON|5turns/7read calls/6distinct sources|50.141s|Same7/9facts and0/8citations; cache wrong, Hindi `active`, forbidden fence/list-shaped sources/honest unsorted inventory|
+
+The2048token limit is per request/tool turn;600seconds covers the whole file
+workflow. More thinking did not repair these measured file defects. This is
+not an ON coding aggregate or an intervention in the earlier normal GUI run.
 The [sealed normal GUI](../reports/2026-12-04-qwen35-2b-q6-gpu25-normal-live-ide.json)
 is separate: READY(wire1.5s/UTC1.506135s,not exact UIlatency);48toolcalls,
 41same-host repeats,only4/6required distinct returned bodies, missing `.github`/
@@ -57,8 +72,10 @@ no all8score. [12Kcontext](../reports/2026-12-04-qwen35-2b-q6-gpu25-cpukv16k-con
 measures12256input,7/7facts and0/6literal citations on all3JSONvariants, correct
 edit/UNKNOWN;25.078/23.578/23.063s controller,allcache0/two full reprocess logs.
 Append-only API file turns separately reuse658/927/1301tokens. Fixed102MiBCPUKV/
-19.27MiBRS do not prove physical growth. ON/Q8/vision/conditionalcache controls
-remain pending. Fresh gates stay RAM7.5/commit6/freeGPU4096;
+19.27MiBRS do not prove physical growth. Q8 is downloaded/full-hash verified,
+not loaded or quality-tested. Vision/conditionalcache controls and further ON
+coverage remain pending; nativeON does not fix the observed GUI failure.
+Fresh gates stay RAM7.5/commit6/freeGPU4096;
 no recommendation, precision-cause claim or completed model checklist. All51targets retained.
 
 **Earlier live VS Code result:** the [Instruct2507 Q6 record](tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md)

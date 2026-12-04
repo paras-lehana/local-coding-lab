@@ -1,6 +1,42 @@
 # Task log — Local Coding Lab
 
+04:40UTC recovery checkpoint: all native engines stopped; Ollama serve exists
+but no llama/Strata engine. ON hi/file, T0TTL+JS/refusal and separate T0.6-b/8192
+reports sealed. TTL unchanged isolated0/34; all three merge finals empty/length,
+no quality totals. Ten new metadata controls PASS0.127s; public426PASS31.255s,
+five PS parses PASS. Later Coder7 ledger is506configs/373seals/98groups; M28
+append remains pending. Publish ON source revision before adopting CP2 so
+historical authority stays reproducible; then same-model checkpoint/Q8 trials
+and next M27. Registry23observed/0expanded-complete; no retirement/promotion.
+
 > Last updated:2026-12-04IST. Times below are explicitly UTC. Latest receipts supersede older active queues.
+
+04:31UTC finite extension decided before launch: fresh T0.6-b admission passes
+after observed RAM recovers8.741695GiB/commit8.162697 with no owner intervention.
+It normally stops04:31:07; JS2048length/empty final,33.312s/cache0, no new event.
+Retain separate earlier6.941738GiB prelaunch refusal. One new same-temperature
+8192-output JS-only diagnostic changes only output allowance, keeping question,
+seed/sampler/runtime/profile/16K/1200s fixed; no request reasoning budget or
+trained effort invented. Its result remains separate from the2048 cohort.
+After this finite arm, seal stopped outputs before checkpoint2/Q8 source changes.
+
+04:17UTC continuation: checkpoint3d6bc1a pushed with all77reviewed files;
+886staged evidence blobs and5changed Python sources match working bytes.
+CR-at-EOL-aware staged whitespace check passes; the plain check reports retained
+CRLF in sealed evidence and must not normalize those files. NativeON narrow
+graph/new profile adopted after owned-engine absence; original OFF bytes and
+whole metadata/native-proof results preserved.29focused controls PASS0.121s,
+422public PASS31.610s, audit1159/0. Fresh25source/21engine authority retains
+both original event ranges and all memory floors. Bare ONhi cold/repeat complete
+4.969/2.281s stream,109output each/cache0, normal stop. Original file question
+completes5turns/7read calls/6distinct sources in50.141s worker; root reviewed
+the whole literal final/turns: wrong cache and Hindi, fenced JSON/list-valued
+citations/unsorted honest inventory persist. These new raw runs are not yet
+sealed public quality reports. Matched TTL+JSmerge native collection now runs
+in fresh `qwen35-2b-q6-nativeon-ttlmerge-root-z-a`; no generated code executed
+or quality score claimed. No tests/graders/downloads beside inference. Continue
+stopped review/export and finite controls, then next model after disposition;
+registry remains23observed/0expanded-complete, no retirement or promotion.
 
 v0.13.8 checkpoint: seven M28reports now public, including normal GUIb00a94a0
 and12Kceacb5da.12Kactual12256input/facts7of7/literalpaths0of6/cache0, normal
