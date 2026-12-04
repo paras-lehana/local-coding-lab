@@ -1,0 +1,36 @@
+{
+  "schema": "phi47-cpu16k-file-capacity-rejection-v1",
+  "model_id": "phi4-mini-instruct-q6",
+  "status": "pre-load-rejected",
+  "finished_utc": "2026-12-04T10:55:21.443515+00:00",
+  "stage": "initial-resource-admission",
+  "error": {
+    "type": "ValueError",
+    "reason": "commit_available_gib below 4.5 or unavailable"
+  },
+  "configured_context_tokens": 16384,
+  "source_cpu_q8_kv_capacity_bytes": 1140850688,
+  "native_process_commit_cap_bytes": 2147483648,
+  "native_job_commit_cap_bytes": 2147483648,
+  "loading_floors": {
+    "ram_free_gib": 9,
+    "commit_available_gib": 4.5,
+    "vram_free_mib": 2048
+  },
+  "initial_preflight": {
+    "ram_free_gib": 9.100353240966797,
+    "commit_available_gib": 4.038997650146484,
+    "vram_free_mib": 6212.0,
+    "gpu_c": 48.94
+  },
+  "native_created": false,
+  "model_requests": 0,
+  "quality_score": null,
+  "actual_file_reads": null,
+  "cleanup_error": null,
+  "new_hardware_event": false,
+  "source_qualification_sha256": "169c246e306105875d4857d7ac675d7c87dbf75e53a7303e02cd5af4d8644597",
+  "source_review_sha256": "bb85150fb27f3848a4cbbeec3d4a3fa4e8cbb4395b1cab4078c633d2a53498ae",
+  "authorization_sha256": "4e495b1777ccf6d1c16a65bdd96426d4fb0def51fc0379cca3550a1599f75c02",
+  "note": "Independent16K control refused before native creation. No OOM or model-quality failure inferred; original4K result retained."
+}

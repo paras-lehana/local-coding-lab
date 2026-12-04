@@ -1,5 +1,68 @@
 # Task log — Local Coding Lab
 
+4December12:16UTC publication checks: current438regression testsPASS/35.133s,
+public-content audit1916files/0findings,2046inlineMarkdownfilelinks/0missing,
+all5PowerShellparsers/0errors,1634staged sealed files byte-exact, CR-aware cached
+whitespacePASS. No publicPython changed. Two unsealed registry indexes retain
+their originalCRLF style; values unchanged. Source-helper article-anchor assertion
+retained after earlier edits, then finite remaining docs applied explicitly.
+Publishing this report checkpoint does not stop the active50identity campaign.
+
+4December12:09UTC ongoing owner continuation: normal coding/file/freshness in live
+VSCode remains required; no further approval/continue question before50distinct
+response-observed trained identities. Phi stays28/52observed,24unobserved,
+0expanded-complete. Current firstPhi ledger104groups/763configs/628seals preserves
+all old752/617/80legacyrefs; metadata stagerA rejected invalidoutcome, B staged but
+wrong16KWS4.5; correctedC WS5.5 passes10controls/.053s, dry adoption and exact apply.
+Separate codinge16f/file809c/DAG437d/Indiccd4/replay4a7c/servingfailured4ac/editor24ce
+reports now adopted. Replay9controlsPASS/.001s; failure8controls/.001s and5delta
+controls/.002s pass. Actual missing CPU-summary field causes exporterA refusal;
+freshB preserves absent summary and validates original owned modules,11controls
+PASS/.001s. Original outputs/failed exports preserved, no repair or semantic
+score after fenced output. Source-only preparation is not another model tested.
+
+Actual isolated normal VSCode1.149/Continue2.0 qualifies63.656s, exact Phi label,
+6automaticreads/9excludedtools/noMCP verified; settledRAM10.525898/commit4.457523/
+freeGPU6230 refuses native4.5commitfloor. No nativeUIauthority or modelprompt;
+I01/I02/I03P/I03/I04 null. Owned GUI closes normally; ownerapps unchanged. CLI-I
+siblingimport and expired unclaimedpermit failures retained; explicit bootstrap
+and fresh one-shot DOM permit resolve setup only. All nine model-report areas
+reviewed; Phi not selected, remaining9codingcases/GPU/quant/long-input remain
+incomplete with rationale before exact retirement. M32 own-header4K densecontrol
+is next; no download or new modelcredit yet. This is ongoing work, no closeout.
+
+4December11:00UTC ongoing owner continuation: Phi own CPU4K/hard2g protocol
+stops cleanly, both original finals read; numeric report92f78c0f and strict
+context reviewafa9e9e8 adopted after10controls/.019s. StrictJSONfalse and
+strictsemanticnull; inner-only diagnostics7/7facts/6of6paths. Coverage now
+28response-observed/52targets/24unobserved/0expanded-complete; all27older
+registry records and51other roster rows unchanged. Ten identity controlsPASS/.001s
+after retained-I missingROOT import failure; publicPython unchanged.
+
+TTL156in/460out/103.343s completes under sameCPU4K2GiBJob. Whole source
+review71d87a11 precedes unchanged isolation: frozen0/1load check fails because
+restrictedbuiltins excludeprint; all34behaviorchecks unreached. Separate print-capable
+diagnostic preserves source946641fc and34checks,passes4/34/wholefail with
+emptyLRUIndexError/expiredvalues. Do not call screening failure modelsyntax
+or merge diagnostic into frozen score. Source never runs onWindows.
+
+Independent16K file first refuses at initial admission, commit4.039<4.5,
+RAM9.100; zero native creation/modelrequests/quality. Reportec6f6e79 adopted.
+Prepared12controlsPASS/.037s; floors unchanged. Later memory naturally
+recovers RAM10.589/commit5.901; fresh reviewb594bd0c/authority starts same16K
+file in newignoredroot-ah-b. Actual1088MiBq8KV/CPUproof complete; hi1.687s,
+file49.25s/345in203out/zero reads despite falseAGENTSreadclaim; fencedJSON.
+CPU4K evidence preserved; beyond4096 may changeRoPEfactors, no cache-only
+causal claim. No staleengine/owned benchmarkVSCode to reclaim; apps untouched.
+No model retirement/promotion or checkpoint closeout.
+
+CUDA source adapter whole-reviewed; first17controls6pass/11errors on exact
+mixed-case manifest filename policy. V1 retained; minimalV2 source proposal
+whole-reviewed and20controlsPASS/.682s; native not admitted. NormalVSCode minimal16K bindings and
+M32/M50/M48 source plan prepared only. Continue file/coding/normalIDE/tuning
+and reporting before rotation, no owner question. Additiveledger pending.
+
+
 4December publication gate for this checkpoint: public audit1849files/0findings,
 1984Markdown file links/0missing targets, five PowerShell parsers/0errors and
 1568staged sealed-evidence files exactly match working bytes. CR-aware staged

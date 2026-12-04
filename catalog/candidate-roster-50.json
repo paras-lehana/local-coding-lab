@@ -3,7 +3,7 @@
   "review_date": "2026-12-04",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "27 distinct response-observed identities /52 source-pinned targets /25 unobserved /0 expanded-complete. Original51 plus M52 retained; quant/configuration rows do not add identities.",
+  "counting_note": "28 distinct response-observed identities /52 source-pinned targets /24 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -2248,8 +2248,8 @@
       "roster_id": "M47",
       "trained_checkpoint_id": "microsoft/Phi-4-mini-instruct",
       "name": "Phi4-mini-instruct3.8B",
-      "status": "not-tried",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "microsoft/Phi-4-mini-instruct",
         "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
@@ -2277,20 +2277,20 @@
       "test_question": "Small dense reasoning/coding comparison without large-model paging",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
-        "native_response": "not-tried",
-        "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
+        "artifact_identity": "own-full-hash-header-runtime-template-verified",
+        "native_response": "observed-cpu4k-greeting-and1k",
+        "actual_file_grounding": "baseline-zero-reads-falseclaim-v3-serving-failure-unscored",
+        "common_coding": "ttl-diagnostic4of34-jsmerge4of8-dag1of64-wholefail-nine-untried",
+        "long_context": "1k-replay-cache1-1011-412-0-format-fail-omission-pass-longer-untried",
         "useful_precision_and_settings": "partial-or-not-tried",
-        "model_specific_usp": "partial-or-not-tried",
-        "live_vscode_latest": "not-tried",
+        "model_specific_usp": "indic-six1of6strict-tool-generation-unresolved-text-only",
+        "live_vscode_latest": "normal-frontend-selected-policy-verified-native-capacity-rejected-zero-prompts",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "pending-for-current-campaign",
+        "report_retirement_review": "nine-report-dispositions-reviewed-expanded-incomplete-rotation-after-publication",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/tasks/2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md",
+      "evidence_reference": "reports/2026-12-04-phi4-mini-instruct-q6-cpu4k-hard2g-protocol.json"
     },
     {
       "roster_id": "M48",

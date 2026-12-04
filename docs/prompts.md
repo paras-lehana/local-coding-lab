@@ -1,5 +1,48 @@
 # Prompt log — Local Coding Lab
 
+4December12:16UTC ongoing publication: actual438regression tests35.133sPASS,
+1916publicfiles0findings/2046filelinks0missing/5PSparsers0errors/1634staged
+evidencefilesexact/CR-awarecachedwhitespacePASS. PublicPython unchanged; source
+copies remain private. This is a publishable Phi evidence checkpoint, not final
+completion or an approval request. Next append/rotation/M32 work continues.
+
+4December12:09UTC ongoing owner continuation: normal coding/file/freshness in live
+VSCode remains required; no further approval/continue question before50distinct
+response-observed trained identities. Phi stays28/52observed,24unobserved,
+0expanded-complete. Current firstPhi ledger104groups/763configs/628seals preserves
+all old752/617/80legacyrefs; metadata stagerA rejected invalidoutcome, B staged but
+wrong16KWS4.5; correctedC WS5.5 passes10controls/.053s, dry adoption and exact apply.
+Separate codinge16f/file809c/DAG437d/Indiccd4/replay4a7c/servingfailured4ac/editor24ce
+reports now adopted. Replay9controlsPASS/.001s; failure8controls/.001s and5delta
+controls/.002s pass. Actual missing CPU-summary field causes exporterA refusal;
+freshB preserves absent summary and validates original owned modules,11controls
+PASS/.001s. Original outputs/failed exports preserved, no repair or semantic
+score after fenced output. Source-only preparation is not another model tested.
+
+Actual isolated normal VSCode1.149/Continue2.0 qualifies63.656s, exact Phi label,
+6automaticreads/9excludedtools/noMCP verified; settledRAM10.525898/commit4.457523/
+freeGPU6230 refuses native4.5commitfloor. No nativeUIauthority or modelprompt;
+I01/I02/I03P/I03/I04 null. Owned GUI closes normally; ownerapps unchanged. CLI-I
+siblingimport and expired unclaimedpermit failures retained; explicit bootstrap
+and fresh one-shot DOM permit resolve setup only. All nine model-report areas
+reviewed; Phi not selected, remaining9codingcases/GPU/quant/long-input remain
+incomplete with rationale before exact retirement. M32 own-header4K densecontrol
+is next; no download or new modelcredit yet. This is ongoing work, no closeout.
+
+4December11:00UTC same owner instruction remains active: normal coding and
+file/freshness checks in liveVSCode, model report/checklist before exact
+retirement, autonomous progress without asks before50distinct responses.
+Phi4-mini now28/52observed,24unobserved/0expanded, based on stopped ownCPU4K
+protocol, not download. Sealed numeric/strictcontext/capacity reports
+92f78c0f/afa9e9e8/ec6f6e79 and standalone living model record preserve correct
+diagnostic inner facts alongside strictJSONfailure. TTL frozen0/1printrestriction
+and separate unchanged-source4/34behavior failure stay distinct. First16K file
+rejection is retained; fresh unchanged-condition trial starts after natural
+headroom recovery. Apps open, floors unchanged. NormalVSCode/GPU/remaining
+coding and additiveledger pending; no closeout/fullscore/permission request.
+Protocol10/16K12/identity10controls pass; importbootstrap failure retained.
+
+
 4December prepublication continuation: actual checks1849public files/0findings,
 1984filelinks/0missing,5PowerShell parsers/0errors,1568staged sealed files exact,
 CR-aware cached whitespace passes. No publicPython change;438regression tests

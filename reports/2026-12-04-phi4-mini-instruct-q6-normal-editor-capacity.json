@@ -1,0 +1,88 @@
+{
+  "schema": "phi47-normal-editor-capacity-v1",
+  "campaign_candidate": "M47",
+  "model_id": "phi4-mini-instruct-q6",
+  "status": "normal-frontend-qualified-native-admission-refused",
+  "editor": {
+    "name": "Visual Studio Code",
+    "version": "1.149.0",
+    "extension": "Continue.continue",
+    "extension_version": "2.0.0",
+    "normal_installed_extension": true,
+    "qualified_seconds": 63.65600000001723,
+    "selected_model_label": "Phi4 mini Q6 - CPU Job 2GiB - CPU q8 KV - 16K server - tools bridge V3",
+    "client_context_tokens": 12288,
+    "server_context_tokens": 16384,
+    "max_output_tokens": 2048,
+    "synthetic_workspace": true
+  },
+  "tools": {
+    "base_tool_policies": {
+      "read_file": "Automatic",
+      "create_new_file": "Excluded",
+      "run_terminal_command": "Excluded",
+      "file_glob_search": "Automatic",
+      "view_diff": "Automatic",
+      "read_currently_open_file": "Automatic",
+      "ls": "Automatic",
+      "create_rule_block": "Excluded",
+      "fetch_url_content": "Excluded",
+      "request_rule": "Excluded",
+      "read_skill": "Excluded",
+      "search_web": "Excluded",
+      "edit_existing_file": "Excluded",
+      "single_find_and_replace": "Excluded",
+      "grep_search": "Automatic"
+    },
+    "no_mcp_servers_rendered": true,
+    "actual_rendered_policy_reviewed": true
+  },
+  "resource_admission": {
+    "actual": {
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 10.525897979736328,
+      "commit_limit_gib": 94.94080352783203,
+      "commit_available_gib": 4.457523345947266,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6230.0,
+      "gpu_c": 48.62,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.01"
+    },
+    "required": {
+      "ram_free_gib": 9,
+      "commit_available_gib": 4.5,
+      "vram_free_mib": 2048
+    },
+    "passed": false,
+    "reason": "Available Windows commit below unchanged 4.5 GiB floor after settled frontend."
+  },
+  "native_started": false,
+  "model_ui_prompts_sent": 0,
+  "greeting": null,
+  "source_reads": null,
+  "coding_edit": null,
+  "changed_file_freshness": null,
+  "editor_quality_score": null,
+  "cleanup": {
+    "owned_main_ended": true,
+    "normal_close": true,
+    "force_kill": false,
+    "owner_apps_terminated": false
+  },
+  "expanded_checklist_complete": false,
+  "limits": [
+    "Configuration and resource admission are actual live editor observations; no model UI prompt was sent and no editor quality credit follows.",
+    "No memory floor was lowered or owner application closed. API results cannot stand in for I01/I02/I03P/I03/I04."
+  ],
+  "provenance": {
+    "source_inventory_sha256": "616f8e6883ad4567c29a8c3598e7ce976f859f31ccdf54bdf3e002fddc5fe85a",
+    "frontend_launch_sha256": "376b933b1f2714dca2838cdc18f33fc0bba7e11506717d9d080fb791e09099a2",
+    "settled_memory_sha256": "25eb0819ebd11ee13a6e34a33ad860ece0687d558c6322112d5f311be80ec329",
+    "capacity_refusal_sha256": "8a6c09a21f01714cf876dcd547bebe92d3a287d48f2778ca730d1c066444abd6",
+    "actual_tool_policy_sha256": "8945af6c0598d9681e234997029b84ddf12d94df3df23bf64dbf33510966fe2e",
+    "normal_close_sha256": "0e0ba307a94fa5ed42227532944dd44bdf96e307606f9b3a9c11ef3e2126ba50",
+    "raw_gui_drafts_hostpaths_tokens_or_pids_exported": false
+  }
+}

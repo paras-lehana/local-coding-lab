@@ -1,6 +1,27 @@
 # Current model comparison
 
-**Latest addition:** [LFM2.5-1.2B Instruct Q6](tasks/2026-12-04-lfm25-12b/2026-12-04-lfm25-12b-v0.13.11.md)
+**4 December Phi report review:** [Phi-4-mini Instruct Q6](tasks/2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md)
+is response-observed identity28/52,24unobserved/0expanded-complete. It is not
+selected: separate [TTL/JS](../reports/2026-12-04-phi4-mini-instruct-q6-cpu4k-coding-diagnostics.json)
+and [DAG](../reports/2026-12-04-phi4-mini-instruct-q6-cpu4k-dag.json) checks fail
+whole tasks; the [16K actual-file baseline](../reports/2026-12-04-phi4-mini-instruct-q6-cpu16k-baseline-file.json)
+makes0reads and falsely claims access. The [V3 compatibility attempt](../reports/2026-12-04-phi4-mini-instruct-q6-toolsbridge-v3-file-failure.json)
+passes native render probes then returns SSEerror500/no final; HTTPstatusunknown,
+qualitynull. [Cache replay](../reports/2026-12-04-phi4-mini-instruct-q6-cpu4k-context-replay.json)
+observes1/1011/412/0cachedtokens; three fenced outputs fail strict format,
+omissionUNKNOWN passes. [Hindi](../reports/2026-12-04-phi4-mini-instruct-q6-indic-six.json)
+passes1/6strict, five semantic gradesnull. [Actual normal VS Code](../reports/2026-12-04-phi4-mini-instruct-q6-normal-editor-capacity.json)
+qualifies63.656s, selects Phi and verifies6readtools, but settled commit4.457523<4.5
+refuses native;0modelUIprompts, no editing/freshness score. The owned window closes
+normally. All nine report areas have explicit dispositions; remaining coding,
+GPU/quant/long-context arms stay untried. The first additive ledger is adopted:
+104groups/763configurations/628sealed attempts,153metrics/32dimensions/227columns;
+all prior752rows/617seals/80legacyrefs retained. Later Phi arms are sealed reports
+pending their separate append. Next experimental candidate M32Qwen3-8B Q4 is an
+own-header/boolean-thinking dense comparison, not a quality ranking. No promotion;
+exact weight rotation follows publication/checklist verification.
+
+**Earlier addition:** [LFM2.5-1.2B Instruct Q6](tasks/2026-12-04-lfm25-12b/2026-12-04-lfm25-12b-v0.13.11.md)
 is identity 27/52, with 25 targets still unobserved and no complete expanded
 checklist. Its CPU hi/context delivery is 0.797/22.187s; inline facts 7/7,
 exact citations 4/6, invalid citation value types. The native embedded template

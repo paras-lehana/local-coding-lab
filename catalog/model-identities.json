@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 27,
+  "declared_observed_identity_count": 28,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -988,7 +988,43 @@
       "checklist_complete": false,
       "checklist_reference": "docs/tasks/2026-12-04-lfm25-12b/2026-12-04-lfm25-12b-v0.13.11.md",
       "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "microsoft/Phi-4-mini-instruct",
+      "display_name": "Phi4-mini Instruct Q6 CPU4K bounded protocol; expanded incomplete",
+      "stage": "response_observed",
+      "artifact_sha256": "72b8446a3db55617950bef48d296659050867cca41bd7a7be4622010c9589400",
+      "evidence_reference": "reports/2026-12-04-phi4-mini-instruct-q6-cpu4k-hard2g-protocol.json",
+      "evidence_sha256": "92f78c0fdbfed044fcb6f7765301c65f4d7a55bb3d9613bc42530726dbf61d3a",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Two completed original native replies under own2GiB process/Job caps, CPU module/role/no-BOS/cache proofs and intentional stop; strict context format fails, no file/code/IDE pass inferred.",
+      "source": {
+        "repo": "microsoft/Phi-4-mini-instruct",
+        "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+        "url": "https://huggingface.co/microsoft/Phi-4-mini-instruct/tree/cfbefacb99257ffa30c83adab238a50856ac3083",
+        "license": "mit",
+        "architecture": "phi3",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "unsloth/Phi-4-mini-instruct-GGUF",
+        "revision": "78eb92a46fc37e6b524df991ed9aca9bc6aa7b80",
+        "url": "https://huggingface.co/unsloth/Phi-4-mini-instruct-GGUF/tree/78eb92a46fc37e6b524df991ed9aca9bc6aa7b80",
+        "files": [
+          {
+            "filename": "Phi-4-mini-instruct-Q6_K.gguf",
+            "bytes": 3155622880,
+            "expected_sha256": "72b8446a3db55617950bef48d296659050867cca41bd7a7be4622010c9589400"
+          }
+        ],
+        "total_bytes": 3155622880,
+        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+      },
+      "model_report": "docs/tasks/2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/tasks/2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md",
+      "checklist_status": "incomplete"
     }
   ],
-  "public_report_pins_reviewed_utc": "2026-12-04T08:16:12.702551+00:00"
+  "public_report_pins_reviewed_utc": "2026-12-04T10:58:27.106944+00:00"
 }

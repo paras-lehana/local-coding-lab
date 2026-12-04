@@ -1,5 +1,32 @@
 # 2 December 2026 expanded model campaign
 
+4December12:09UTC latest: Phi28/52observed,0expanded-complete. Three checked
+coding tasks fail, actualfile0reads/falseclaim, V3SSE500/no final stays unscored.
+Replay cache1/1011/412/0 and omissionUNKNOWN measured; three strictformatfailures,
+Hindi1/6strict. Actual normal VSCode qualifies/selectedmodel/tools verified, but
+commit4.457523<4.5 refuses native before any modelUIprompt; ownedwindow normally
+closed. All9report dispositions reviewed in [Phi record](../2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md),
+with unrun coding/GPU/quant/long-context explicit. FirstPhi additive ledger adopted
+104groups/763configs/628seals,153metrics/32dimensions/227columns; earlier data
+retained. Later sealedPhiarms await a separate append. Verify/publish reports,
+exact-file retire rejected candidates as useful for space, then M32 own-header
+Qwen3-8B Q4/4K control. No approval question or checkpoint closeout. Older notes
+retain their dated scope and do not describe current process liveness.
+
+4December11:05UTC continuing checkpoint: [Phi4-mini Q6](../2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md)
+is observed identity28/52,24unobserved/0expanded complete. Own CPU4K/q8RAMKV
+hi2.094s and1K76.625s are sealed; strict format fails despite correct inner
+diagnostic facts/paths. TTL complete103.343s; frozen print-exclusion0/1load
+screen remains distinct from unchanged-source print-capable4/34behavior failure.
+First16K file admission refuses commit4.039<4.5; later same condition completes
+49.25s/345in203out with0calls/reads and falseAGENTSclaim. ActualCPUq8KV1088MiB,
+WS/private peaks4.081/1.177GiB; physicalKVgrowth unknown. Missing rendered tool
+block triggers publisher/native template source review, not an invented intrinsic
+function-calling verdict. JSmerge collecting; other coding/normalVSCode/GPU,
+reuse/long-input/Indic and additiveledger pending. Continue all required report
+dispositions and useful controls before exact retirement; no owner question or
+checkpoint closeout. Older dated statuses below retain their historical scope.
+
 4 December: M46 LFM2.5-1.2B Q6 is now response-observed identity27 of52;
 25 remain unobserved and no expanded checklist is complete. Its own corrected
 CPU protocol is [reported](../2026-12-04-lfm25-12b/2026-12-04-lfm25-12b-v0.13.11.md):
