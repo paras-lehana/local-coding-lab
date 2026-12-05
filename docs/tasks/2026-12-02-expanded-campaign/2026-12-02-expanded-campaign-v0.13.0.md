@@ -1,5 +1,7 @@
 # 2 December 2026 expanded model campaign
 
+**5 December · current scheduling override.** Planning is complete for [Qwen4-35B-A3B versus Flash-Next](../2026-12-05-qwen4-35b-plan/plan.md) and [Bonsai 2.5](../2026-12-05-qwen4-35b-plan/bonsai-2.5.md). Pause execution for the owner's model switch. Qwen4 is the first new candidate, with the exact unfinished Gemma two-file grading cursor saved in the handoff. Keep prior roster counts and scores at their dated cutoffs.
+
 M50 sealed CPU4K checkpoint —5December09:16UTC.
 
 [Own stopped report](../../../reports/2026-12-05-gemma3-4b-qat-cpu4k-hi-and-context.json) binds greeting4.125s and1030input/177output

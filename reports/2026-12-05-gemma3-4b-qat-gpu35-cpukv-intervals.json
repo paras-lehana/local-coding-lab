@@ -1,0 +1,768 @@
+{
+  "schema": "gemma3-4b-qat-own-gpu35-cpuq8-one-remaining-coding-v1",
+  "roster_id": "M50",
+  "task": "intervals",
+  "model_id": "gemma3-4b-it-qat-q4_0-community",
+  "artifact": {
+    "repo": "bartowski/google_gemma-3-4b-it-qat-GGUF",
+    "revision": "0e3202d4c2315e5d2796d83c476e0961e4680513",
+    "filename": "google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "bytes": 2370065824,
+    "sha256": "0231e2cba887f4c7834c39b34251e26b2eebbb71dfac0f7e6e2b2c2531c1a583"
+  },
+  "artifact_full_hash_verified": true,
+  "header_sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209",
+  "template_sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4",
+  "status": "engine-protocol-complete-intentional-owned-job-stop",
+  "disposition": "completed-reviewed",
+  "incomplete_reason": null,
+  "export_source_observations": "Rootwhole-read all610token originalPythonfence. Function appends overlap intervals instead of removing them, later appends remainingcuts and can return cut regions outside base. Emptycuts sorts without normalizing/merging base. No code edits, independent ownGPU Jobclosed clean; frozenPythonextractor originalwrapper only.",
+  "started_utc": "2026-12-05T10:44:56.844525+00:00",
+  "finished_utc": "2026-12-05T10:46:20.428515+00:00",
+  "profile": {
+    "model": "gemma3-4b-it-qat-q4_0-community",
+    "alias": "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+    "locally_tested": false,
+    "validation_status": "source-only-own-gemma-fullgpu-cpukv-proposal-not-admitted",
+    "gemma_private_policy": "m50-cuda35-cpuq8-hard7g",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 6.5,
+    "load_min_commit_available_gib": 7.0,
+    "load_min_vram_free_mib": 4608,
+    "working_set_limit_gib": 3,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {},
+    "args": [
+      "--device",
+      "CUDA0",
+      "--gpu-layers",
+      "35",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "Existing reviewed Windows Job owner;7GiB processANDJob/600seconds/active1; fresh own Gemma GPU source/incident/native authority required.",
+      "process_commit_limit_bytes": 7516192768,
+      "job_commit_limit_bytes": 7516192768,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Provisional own GPU35 weights/CPUq8 compact-SWA4K placement. Same own model/template/default render/BOS calibration/context/sampler.7GiB cap is a different safety condition from CPU2GiB; no fit/performance/native-GPU claim."
+  },
+  "cohort": "private-m50-gpu35-cpuq8-4k-job600-hi64-intervals-phase300-out2048-ws3-hard7g-v1",
+  "command": [
+    "E:\\llm\\runtimes\\b11838-noprefetch-v1\\llama-server.exe",
+    "-m",
+    "E:\\llm\\models\\google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+    "--parallel",
+    "1",
+    "--device",
+    "CUDA0",
+    "--gpu-layers",
+    "35",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--cpu-mask",
+    "0x5554",
+    "--cpu-strict",
+    "1",
+    "--cpu-mask-batch",
+    "0x5554",
+    "--cpu-strict-batch",
+    "1",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--predict",
+    "1024",
+    "--temp",
+    "0",
+    "--top-p",
+    "1",
+    "--top-k",
+    "0",
+    "--min-p",
+    "0",
+    "--repeat-penalty",
+    "1",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--timeout",
+    "1200",
+    "--metrics",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "native_condition": {
+    "schema": "private-m50-gpu35-cpuq8-one-frozen-coding-action-v1",
+    "cohort": "private-m50-gpu35-cpuq8-4k-job600-hi64-intervals-phase300-out2048-ws3-hard7g-v1",
+    "policy": "m50-cuda35-cpuq8-hard7g",
+    "process_and_job_commit_cap_bytes_each": 7516192768,
+    "working_set_limit_gib": 3,
+    "whole_native_deadline_seconds": 600,
+    "action_phase_seconds": 300,
+    "max_tokens_per_request": 2048,
+    "gpu_layers": 35,
+    "kv_location": "CPU",
+    "literal_cpu_q8_arenas_mib": [
+      42.5,
+      77.03
+    ],
+    "source_cache_geometry": {
+      "global_cells": 4096,
+      "local_cells": 1280,
+      "global_layers": 5,
+      "local_layers": 29,
+      "global_q8_bytes": 44564480,
+      "local_q8_bytes": 80773120
+    },
+    "native_placement": {
+      "status": "own-gemma35-weights-with-cpuq8-4k-placement-observed",
+      "offloaded_layers": 35,
+      "native_offload_total_layers": 35,
+      "literal_repeating_layer_log_counts": [
+        "33"
+      ],
+      "repeating_count_caveat": "Pinned INFO counter is not a per-layer inventory; model.cpp assignments and35/35/output plus buffers are checked.",
+      "model_buffers": [
+        {
+          "device": "CPU_Mapped",
+          "literal_mib": 525.13
+        },
+        {
+          "device": "CUDA0",
+          "literal_mib": 2254.03
+        }
+      ],
+      "source_cpu_embedding_bytes": 550636800,
+      "source_gpu_tensor_span_forecast_bytes": 2363524352,
+      "source_combined_tensor_spans_bytes": 2914161152,
+      "source_output_tied": true,
+      "source_gpu_output_duplicate_bytes": 550636800,
+      "runtime_buffers_equal_source_payload_claimed": false,
+      "unique_physical_weight_residency_bytes": null
+    },
+    "own_m50_gpu_qualification": {
+      "path": "reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-hi-and-context.json",
+      "sha256": "0f01b254abdb546119e7c62b497a87f3c64c3893da7068666fd1d8cc3b751082"
+    },
+    "baseline_qualification_cohort": "private-m50-gemma3-gpu35-cpuq8-job600-hi120-max64-one1k300-max1024-ws3-hard7g-default-v1"
+  },
+  "hi": {
+    "id": "hi-cold",
+    "usage": {
+      "completion_tokens": 32,
+      "prompt_tokens": 10,
+      "total_tokens": 42,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 10,
+      "prompt_ms": 148.533,
+      "prompt_per_token_ms": 14.853299999999999,
+      "prompt_per_second": 67.32510620535504,
+      "predicted_n": 32,
+      "predicted_ms": 525.506,
+      "predicted_per_token_ms": 16.951806451612903,
+      "predicted_per_second": 58.99076318824143
+    },
+    "wire": {
+      "wall_seconds": 0.7039999999979045,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.17199999999138527,
+      "first_content_seconds": 0.17199999999138527,
+      "error": null
+    },
+    "actual_request": {
+      "model": "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 64,
+      "temperature": 0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "messages": [
+        {
+          "role": "user",
+          "content": "hi"
+        }
+      ]
+    },
+    "actual_request_deadline_seconds": 111.09399999999732,
+    "literal_final": "Hi there! How's your day going so far? Is there anything you'd like to chat about, or were you just saying hello? 😊",
+    "native_auto_bos_count": 1,
+    "native_auto_bos_id": 2,
+    "native_input_tokens": 10,
+    "ordinary_token_count": 9,
+    "tokenizer_roundtrip_exact": true,
+    "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+    "reasoning_characters": 0,
+    "reasoning_sha256": null
+  },
+  "selected": {
+    "id": "intervals",
+    "usage": {
+      "completion_tokens": 610,
+      "prompt_tokens": 98,
+      "total_tokens": 708,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 98,
+      "prompt_ms": 550.95,
+      "prompt_per_token_ms": 5.621938775510205,
+      "prompt_per_second": 177.87458027044195,
+      "predicted_n": 610,
+      "predicted_ms": 11159.906,
+      "predicted_per_token_ms": 18.32496880131363,
+      "predicted_per_second": 54.57035211586907
+    },
+    "wire": {
+      "wall_seconds": 11.75,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.5939999999973224,
+      "first_content_seconds": 0.5939999999973224,
+      "error": null
+    },
+    "actual_request": {
+      "model": "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 2048,
+      "temperature": 0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Implement subtract_intervals(base, cuts) in Python. Inputs are lists of [start,end] integer half-open intervals. Ignore intervals with start >= end. Compute the union of base minus the union of cuts. Return a sorted list of disjoint [start,end] intervals, merging touching output intervals. Do not mutate either input. Handle unsorted, overlapping, nested, negative, empty and touching intervals. Return only Python source."
+        }
+      ]
+    },
+    "actual_request_deadline_seconds": 291.2340000000113,
+    "literal_final": "```python\ndef subtract_intervals(base, cuts):\n    \"\"\"\n    Subtracts the union of cuts from the union of base.\n\n    Args:\n        base: A list of [start, end] integer half-open intervals.\n        cuts: A list of [start, end] integer half-open intervals.\n\n    Returns:\n        A sorted list of disjoint [start, end] intervals, merging touching output intervals.\n    \"\"\"\n\n    if not base:\n        return []\n\n    if not cuts:\n        return sorted(base)\n\n    base = sorted(base)\n    cuts = sorted(cuts)\n\n    result = []\n    i = 0\n    j = 0\n\n    while i < len(base) and j < len(cuts):\n        base_start = base[i][0]\n        base_end = base[i][1]\n        cut_start = cuts[j][0]\n        cut_end = cuts[j][1]\n\n        if cut_start >= cut_end:\n            j += 1\n            continue\n\n        if base_end <= cut_start:\n            result.append([base_start, base_end])\n            i += 1\n            continue\n\n        overlap_start = max(base_start, cut_start)\n        overlap_end = min(base_end, cut_end)\n\n        if overlap_start < overlap_end:\n            result.append([overlap_start, overlap_end])\n\n        if base_end < cut_end:\n            i += 1\n        else:\n            j += 1\n\n    while i < len(base):\n        base_start = base[i][0]\n        base_end = base[i][1]\n        result.append([base_start, base_end])\n        i += 1\n\n    while j < len(cuts):\n        cut_start = cuts[j][0]\n        cut_end = cuts[j][1]\n        if cut_start >= cut_end:\n            j += 1\n            continue\n        if not result or result[-1][1] < cut_start:\n            result.append([cut_start, cut_end])\n            j += 1\n        else:\n            result[-1][1] = max(result[-1][1], cut_end)\n            j += 1\n\n    merged_result = []\n    for interval in result:\n        if not merged_result or merged_result[-1][1] < interval[0]:\n            merged_result.append(interval)\n        else:\n            merged_result[-1][1] = max(merged_result[-1][1], interval[1])\n\n    return merged_result\n```",
+    "native_auto_bos_count": 1,
+    "native_auto_bos_id": 2,
+    "native_input_tokens": 98,
+    "ordinary_token_count": 97,
+    "tokenizer_roundtrip_exact": true,
+    "rendered_prompt_sha256": "56c841ead7c407b8b7f423e235c993859228b99898750bdb8ebea4a43793ff18",
+    "reasoning_characters": 0,
+    "reasoning_sha256": null
+  },
+  "isolated_grade": {
+    "grade": {
+      "status": "graded",
+      "task_pass": false,
+      "checks_passed": 22,
+      "checks_run": 105,
+      "all_frozen_checks_reached": true
+    },
+    "language": "python",
+    "expected_frozen_checks": 105,
+    "raw_source_only_format_pass": false,
+    "literal_fence_observed": true,
+    "source_observations": "Rootwhole-read all610token originalPythonfence. Function appends overlap intervals instead of removing them, later appends remainingcuts and can return cut regions outside base. Emptycuts sorts without normalizing/merging base. No code edits, independent ownGPU Jobclosed clean; frozenPythonextractor originalwrapper only.",
+    "frozen_extracted_source_sha256": "f7d33a2d5446f9b2174a4186ade36504d047ae3b920f7813828f888d654c0333",
+    "namespace_probe_pass": true,
+    "isolation_limits": {
+      "address_space_mib": 768,
+      "cpu_seconds": 20,
+      "wall_seconds": 40
+    },
+    "typescript_closure": null,
+    "typescript_manifest_byte_sha256": null,
+    "compiler_version_probe_pass": null
+  },
+  "expected_frozen_checks": 105,
+  "native_protocol": {
+    "status": "own-m50-gpu35-cpuq8-marker-bos-eog-arenas-placement-proved",
+    "markers": [
+      {
+        "text": "<pad>",
+        "id": 0
+      },
+      {
+        "text": "<eos>",
+        "id": 1
+      },
+      {
+        "text": "<bos>",
+        "id": 2
+      },
+      {
+        "text": "<start_of_turn>",
+        "id": 105
+      },
+      {
+        "text": "<end_of_turn>",
+        "id": 106
+      },
+      {
+        "text": "</s>",
+        "id": 212
+      },
+      {
+        "text": "<start_of_image>",
+        "id": 255999
+      }
+    ],
+    "native_bos_policy": "measured separately per request; actual generation usage must match",
+    "native_eog_tokens": [
+      {
+        "id": 1,
+        "text": "<eos>"
+      },
+      {
+        "id": 106,
+        "text": "<end_of_turn>"
+      },
+      {
+        "id": 212,
+        "text": "</s>"
+      }
+    ],
+    "source_cache_geometry": {
+      "global_cells": 4096,
+      "local_cells": 1280,
+      "global_layers": 5,
+      "local_layers": 29,
+      "global_q8_bytes": 44564480,
+      "local_q8_bytes": 80773120
+    },
+    "literal_cpu_kv_buffer_mib": [
+      42.5,
+      77.03
+    ],
+    "tools_proved": false,
+    "vision_proved": false,
+    "reasoning_effort": null,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "cuda_placement": {
+      "status": "own-gemma35-weights-with-cpuq8-4k-placement-observed",
+      "offloaded_layers": 35,
+      "native_offload_total_layers": 35,
+      "literal_repeating_layer_log_counts": [
+        "33"
+      ],
+      "repeating_count_caveat": "Pinned INFO counter is not a per-layer inventory; model.cpp assignments and35/35/output plus buffers are checked.",
+      "model_buffers": [
+        {
+          "device": "CPU_Mapped",
+          "literal_mib": 525.13
+        },
+        {
+          "device": "CUDA0",
+          "literal_mib": 2254.03
+        }
+      ],
+      "source_cpu_embedding_bytes": 550636800,
+      "source_gpu_tensor_span_forecast_bytes": 2363524352,
+      "source_combined_tensor_spans_bytes": 2914161152,
+      "source_output_tied": true,
+      "source_gpu_output_duplicate_bytes": 550636800,
+      "runtime_buffers_equal_source_payload_claimed": false,
+      "unique_physical_weight_residency_bytes": null
+    }
+  },
+  "native_render": {
+    "status": "own-m50-default-render-matched",
+    "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+    "reasoning_effort": null,
+    "trained_high_or_ultra_proved": false,
+    "actual_file_read": false
+  },
+  "actual_cuda_module_proof": {
+    "status": "observed-cuda",
+    "runtime_modules": [
+      "cublas64_12.dll",
+      "cublasLt64_12.dll",
+      "cudart64_12.dll",
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml-cuda.dll",
+      "ggml-rpc.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcrypt.dll",
+      "bcryptprimitives.dll",
+      "cfgmgr32.dll",
+      "combase.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "cryptnet.dll",
+      "cryptsp.dll",
+      "devobj.dll",
+      "drvstore.dll",
+      "dxcore.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "gpapi.dll",
+      "imagehlp.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msasn1.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "nvapi64.dll",
+      "nvapi64_impl.dll",
+      "nvcuda.dll",
+      "nvcuda64.dll",
+      "nvdiagclt64.dll",
+      "nvdxgdmal64.dll",
+      "nvmessagebus.dll",
+      "nvobjectloader64.dll",
+      "ole32.dll",
+      "oleaut32.dll",
+      "profapi.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "rsaenh.dll",
+      "sechost.dll",
+      "setupapi.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "shlwapi.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "version.dll",
+      "win32u.dll",
+      "windows.storage.dll",
+      "winmm.dll",
+      "wintrust.dll",
+      "wldp.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "cuda_backends": [
+      "ggml-cuda.dll"
+    ],
+    "local_rpc_registration_module_observed": true,
+    "remote_device_use_proved_from_module_inventory": false,
+    "limit": "One owned-process observation; CPU kernels and pinned local RPC registration can coexist with CUDA. CLI/device placement checked separately."
+  },
+  "http_server_module_proof": null,
+  "native_source_review_sha256": "2d81bd868005fb934a6a65975514edb9ac5f9780b09f186181970f675fee1e33",
+  "native_authorization_sha256": "e5473e6445b4402e1e9d35732aa7362691c69f8199010f4002fd617d3386a491",
+  "metadata_export_review_sha256": "f629b6c476d4fd03dbbd9a72d89ac66b6df12e3a14a6289089de18d25e03a62f",
+  "cn_grader_source_sha256": "b5d551247357da8c11ee4db0da58416d1b9a2d08d306c607b037079715e82449",
+  "ca_row_helper_sha256": "8949bdf18da0f1df28bd9cb5b0b01d6ca940a5c508868e3fb8c22acc783fb75b",
+  "history": {
+    "historical_event_baseline": "2026-12-02T15:45:00+00:00",
+    "reviewed_baseline_since": "2026-12-04T18:17:36.083031+00:00",
+    "history_bindings": {
+      "incident_review_sha256": "e1e8efa3612fb6b5f6adf8e4e7396dbcda8e064bd8c30e527c9dab848070e434",
+      "capture_json_sha256": "f2ce0f162a63bf07796f616bc331995c0164a6f073dd1ca7523a180b11000d8c",
+      "full_provider_records_sha256": "494af2e7dc7f27585e3cc7701497d170406d2b8d3ae5f76456ba2253232a4517",
+      "stopping_records_sha256": "674b36697a7490b968a172b7e951f678c9153c610292b5bea03573ed09733fd5",
+      "crashmonitor_report_sha256": "0e84f7e908a45d0aa6381a382dd978a73b388f70e0112c043e3f5d5bc1116255",
+      "lab_source_sha256": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+      "owner_source_sha256": "4be6d25b6696e3f1cb6304df4d9ba13ae8dab2e376e4609a4331be3dccf0c712",
+      "post_review_since": "2026-12-04T18:17:36.083031+00:00"
+    },
+    "gpu_scope_review": {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-intervals-native-review-root-cr-a/gpu-decision.root-cr-a.json",
+      "sha256": "5da82811030a7a545f79d4d5bb14e599c4768ea33c913dd359faef8c7c3daa4e"
+    }
+  },
+  "preload_gates": {
+    "load_min_ram_free_gib": 6.5,
+    "load_min_commit_available_gib": 7.0,
+    "load_min_vram_free_mib": 4608
+  },
+  "stop_gates": {
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "native_process_and_job_commit_limit_bytes_each": 7516192768,
+  "working_set_limit_gib": 3,
+  "whole_native_deadline_seconds": 600,
+  "configured_action_phase_seconds": 300,
+  "native_wall_seconds_including_cleanup": 70.53199999999197,
+  "native_peak_process_bytes": 3304562688,
+  "native_peak_job_bytes": 3305738240,
+  "native_stop_status": "observer-stop",
+  "native_stop_reason": "qualification-complete",
+  "memory": {
+    "samples": 31,
+    "working_set_peak_gib": 2.763946533203125,
+    "private_commit_peak_gib": 3.077606201171875,
+    "free_ram_min_gib": 7.555141448974609,
+    "available_commit_min_gib": 13.554759979248047,
+    "free_device_vram_min_mib": 4568.0,
+    "gpu_temperature_max_c": 51.47
+  },
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "cleanup_errors": [],
+  "new_monitored_hardware_event": false,
+  "historical_incident_claimed_fixed": false,
+  "first_gpu_qualification": {
+    "path": "reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-hi-and-context.json",
+    "sha256": "0f01b254abdb546119e7c62b497a87f3c64c3893da7068666fd1d8cc3b751082"
+  },
+  "additional_trained_identities": 0,
+  "whole_twelve_score": null,
+  "weighted_score": null,
+  "expanded_checklist_complete": false,
+  "production_promoted": false,
+  "actual_file_read_credit": false,
+  "actual_editor_credit": false,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "effort_level": null,
+  "limitations": [
+    "One independently bounded selected task; no pooled score across native lifetimes.",
+    "Canonical original format and frozen behavior remain separate; no code repair or host execution.",
+    "Incomplete/selected-unrun quality stays null; missing proof stays absent/null.",
+    "Cache arena capacity, logical reuse and physical resident memory are different measures.",
+    "Actual current history is source-bound; no new event query, hardware fix or inherited GPU authority claimed."
+  ],
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-intervals-root-cr-a/default-template-probe.json",
+      "sha256": "4a50bcec0d07b6b67f9b694a4a7e9498fb79745589215a885eaa2bc7cc5d26ea"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-intervals-root-cr-a/fixed-action.json",
+      "sha256": "7b60a5fd74c250cb1eba5a8ed0947d8eea592549f8e92db1ab15db89bcc3ef42"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-intervals-root-cr-a/hi-cold.delivery.json",
+      "sha256": "69ce1be34454079103a91b4bbe173813247bbe68d4a0205688fc5d9e8ffcbce1"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-intervals-root-cr-a/hi-cold.input.json",
+      "sha256": "5541b5cfb339aacb3612829658152777655a92e78564b8bfb29b82dba168c005"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-intervals-root-cr-a/hi-cold.request.json",
+      "sha256": "044b7c8fc8a7193b4bbd30e154295e1339d893ebc2d87fa34cf83f8b3cec1962"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-intervals-root-cr-a/hi-cold.response.json",
+      "sha256": "7e951a1dffb1e1fb0112fc797610af67729e8e33f77828c4a2e02ba320292aa7"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-intervals-root-cr-a/intervals.delivery.json",
+      "sha256": "9adbd8fb66e124aef93e653155c56bb115b1bf80a1766a93f55417b4fcaffca7"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-intervals-root-cr-a/intervals.input.json",
+      "sha256": "4ce1946affa52017114455b295de07c134ed8e9c312550d44d7f3361483db9a4"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-intervals-root-cr-a/intervals.request.json",
+      "sha256": "b77e11fcf8f5f5d47ca812632c6577d034b633bde6dc37a3716bf19b6a6ebc47"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-intervals-root-cr-a/intervals.response.json",
+      "sha256": "90e021a98e96878362337d184d9881c471b1debec191516189e51d0a214fe742"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-intervals-root-cr-a/memory.jsonl",
+      "sha256": "190a5402cf2513a44f94d140339957b98981c4c5eb4f2b3bd649d83b0ac5da6f"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-intervals-root-cr-a/module-observations.jsonl",
+      "sha256": "53d8905d04f2f53266ca92d98b9288473f0ea737af04e7d1f1c33ba36913c739"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-intervals-root-cr-a/native/events.jsonl",
+      "sha256": "95293ada3335f4c6d5a5fbeb7b7e293dc9dbbebf175009346e8abc5d5ef93855"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-intervals-root-cr-a/native/process.log",
+      "sha256": "5877604def1ca4dd2262eda6d91d33bf1f5b418be24c8197059d0f8271db4f33"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-intervals-root-cr-a/native/receipt.json",
+      "sha256": "a50aa17662642683959665c49bd16afb6f21617d2da2b58c79db68bf04470d00"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-intervals-root-cr-a/props.json",
+      "sha256": "9cb2ef91256f818f4d3a9546f0e548e171839b446d3e48500015d6b91b92e543"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-intervals-root-cr-a/qualification.json",
+      "sha256": "5086d52a904eda29c8284a89435af10f426b842f4a1b252c274670dcaa274357"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-intervals-root-cr-a/working-set-applied.json",
+      "sha256": "b4fead0c3a8f46eba9eb5c2a3ae0f00870c3ca2e1eea2231ae2c8691d8a7faf7"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-intervals-isolated-grade-root-cr-a/grade.json",
+      "sha256": "a15c90f15ae1c73816dd8636a38308ff8894d3e611ff8443560e082533a8d72e"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-intervals-grade-review-root-cr-a/review.json",
+      "sha256": "b6951fc39f20bf922c52103926972577be400b4dfabdedea57dfa928a03e90d1"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-intervals-isolated-grade-root-cr-a/probe.json",
+      "sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-intervals-isolated-grade-root-cr-a/outcome.json",
+      "sha256": "600c1b1cc3cfdc94e6abaa84be663c944eb134605f9c4460b3b1d71eae7aa269"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-remaining-nine-grade-prepared-root-cn-a/grade_gpu_remaining.py",
+      "sha256": "b5d551247357da8c11ee4db0da58416d1b9a2d08d306c607b037079715e82449"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-one-selected-export-prepared-root-ca-a/export_selected_cpu.py",
+      "sha256": "8949bdf18da0f1df28bd9cb5b0b01d6ca940a5c508868e3fb8c22acc783fb75b"
+    },
+    {
+      "path": "benchmarks/checks/coding-v1/suite.py",
+      "sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-qat-own-header-root-br-a/header.json",
+      "sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-qat-own-header-root-br-a/embedded-template.jinja",
+      "sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-intervals-native-review-root-cr-a/gpu-decision.root-cr-a.json",
+      "sha256": "5da82811030a7a545f79d4d5bb14e599c4768ea33c913dd359faef8c7c3daa4e"
+    }
+  ]
+}

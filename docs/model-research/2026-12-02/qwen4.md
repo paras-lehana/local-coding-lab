@@ -1,4 +1,6 @@
-# Qwen4: hosted release verified, local weights unverified
+# Qwen4 release research · hosted Max and open 35B-A3B
+
+**5 December correction for the new 35B-A3B release.** Qwen now publishes [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) with open Apache-2.0 weights. Three ggml-org Q4_K_M shards were verified by remote metadata, totaling 32,897,838,496 bytes. The earlier empty searches below describe their stated timestamps. The [local trial plan](../../tasks/2026-12-05-qwen4-35b-plan/plan.md) gives the new evidence and next steps. Local execution is pending.
 
 Verified 2 December 2026. This is a **research record, not an inference report**. No new load, latency, coding score, memory peak or editor result is claimed. Follow the [living campaign plan](../../tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md) for admission, fixtures, execution and retirement.
 

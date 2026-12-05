@@ -1,0 +1,768 @@
+{
+  "schema": "gemma3-4b-qat-own-gpu35-cpuq8-one-remaining-coding-v1",
+  "roster_id": "M50",
+  "task": "csv_stream",
+  "model_id": "gemma3-4b-it-qat-q4_0-community",
+  "artifact": {
+    "repo": "bartowski/google_gemma-3-4b-it-qat-GGUF",
+    "revision": "0e3202d4c2315e5d2796d83c476e0961e4680513",
+    "filename": "google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "bytes": 2370065824,
+    "sha256": "0231e2cba887f4c7834c39b34251e26b2eebbb71dfac0f7e6e2b2c2531c1a583"
+  },
+  "artifact_full_hash_verified": true,
+  "header_sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209",
+  "template_sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4",
+  "status": "engine-protocol-complete-intentional-owned-job-stop",
+  "disposition": "completed-reviewed",
+  "incomplete_reason": null,
+  "export_source_observations": "Rootwhole-read entire362token originalPythonfence. current_record stores individual characters rather than fields, commas append whole partialrecords, quoted chunks append lastchar again, literal backslash-n/CRLF comparisons cannot match individual newline chars, no malformed-quote validation. Preserve code unchanged; source-only fencefails separately. OwnJobclosed clean before actual namespace grading.",
+  "started_utc": "2026-12-05T10:54:24.046443+00:00",
+  "finished_utc": "2026-12-05T10:55:43.874198+00:00",
+  "profile": {
+    "model": "gemma3-4b-it-qat-q4_0-community",
+    "alias": "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+    "locally_tested": false,
+    "validation_status": "source-only-own-gemma-fullgpu-cpukv-proposal-not-admitted",
+    "gemma_private_policy": "m50-cuda35-cpuq8-hard7g",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 6.5,
+    "load_min_commit_available_gib": 7.0,
+    "load_min_vram_free_mib": 4608,
+    "working_set_limit_gib": 3,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {},
+    "args": [
+      "--device",
+      "CUDA0",
+      "--gpu-layers",
+      "35",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "Existing reviewed Windows Job owner;7GiB processANDJob/600seconds/active1; fresh own Gemma GPU source/incident/native authority required.",
+      "process_commit_limit_bytes": 7516192768,
+      "job_commit_limit_bytes": 7516192768,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Provisional own GPU35 weights/CPUq8 compact-SWA4K placement. Same own model/template/default render/BOS calibration/context/sampler.7GiB cap is a different safety condition from CPU2GiB; no fit/performance/native-GPU claim."
+  },
+  "cohort": "private-m50-gpu35-cpuq8-4k-job600-hi64-csv_stream-phase300-out2048-ws3-hard7g-v1",
+  "command": [
+    "E:\\llm\\runtimes\\b11838-noprefetch-v1\\llama-server.exe",
+    "-m",
+    "E:\\llm\\models\\google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+    "--parallel",
+    "1",
+    "--device",
+    "CUDA0",
+    "--gpu-layers",
+    "35",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--cpu-mask",
+    "0x5554",
+    "--cpu-strict",
+    "1",
+    "--cpu-mask-batch",
+    "0x5554",
+    "--cpu-strict-batch",
+    "1",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--predict",
+    "1024",
+    "--temp",
+    "0",
+    "--top-p",
+    "1",
+    "--top-k",
+    "0",
+    "--min-p",
+    "0",
+    "--repeat-penalty",
+    "1",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--timeout",
+    "1200",
+    "--metrics",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "native_condition": {
+    "schema": "private-m50-gpu35-cpuq8-one-frozen-coding-action-v1",
+    "cohort": "private-m50-gpu35-cpuq8-4k-job600-hi64-csv_stream-phase300-out2048-ws3-hard7g-v1",
+    "policy": "m50-cuda35-cpuq8-hard7g",
+    "process_and_job_commit_cap_bytes_each": 7516192768,
+    "working_set_limit_gib": 3,
+    "whole_native_deadline_seconds": 600,
+    "action_phase_seconds": 300,
+    "max_tokens_per_request": 2048,
+    "gpu_layers": 35,
+    "kv_location": "CPU",
+    "literal_cpu_q8_arenas_mib": [
+      42.5,
+      77.03
+    ],
+    "source_cache_geometry": {
+      "global_cells": 4096,
+      "local_cells": 1280,
+      "global_layers": 5,
+      "local_layers": 29,
+      "global_q8_bytes": 44564480,
+      "local_q8_bytes": 80773120
+    },
+    "native_placement": {
+      "status": "own-gemma35-weights-with-cpuq8-4k-placement-observed",
+      "offloaded_layers": 35,
+      "native_offload_total_layers": 35,
+      "literal_repeating_layer_log_counts": [
+        "33"
+      ],
+      "repeating_count_caveat": "Pinned INFO counter is not a per-layer inventory; model.cpp assignments and35/35/output plus buffers are checked.",
+      "model_buffers": [
+        {
+          "device": "CPU_Mapped",
+          "literal_mib": 525.13
+        },
+        {
+          "device": "CUDA0",
+          "literal_mib": 2254.03
+        }
+      ],
+      "source_cpu_embedding_bytes": 550636800,
+      "source_gpu_tensor_span_forecast_bytes": 2363524352,
+      "source_combined_tensor_spans_bytes": 2914161152,
+      "source_output_tied": true,
+      "source_gpu_output_duplicate_bytes": 550636800,
+      "runtime_buffers_equal_source_payload_claimed": false,
+      "unique_physical_weight_residency_bytes": null
+    },
+    "own_m50_gpu_qualification": {
+      "path": "reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-hi-and-context.json",
+      "sha256": "0f01b254abdb546119e7c62b497a87f3c64c3893da7068666fd1d8cc3b751082"
+    },
+    "baseline_qualification_cohort": "private-m50-gemma3-gpu35-cpuq8-job600-hi120-max64-one1k300-max1024-ws3-hard7g-default-v1"
+  },
+  "hi": {
+    "id": "hi-cold",
+    "usage": {
+      "completion_tokens": 32,
+      "prompt_tokens": 10,
+      "total_tokens": 42,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 10,
+      "prompt_ms": 193.129,
+      "prompt_per_token_ms": 19.3129,
+      "prompt_per_second": 51.77886283261447,
+      "predicted_n": 32,
+      "predicted_ms": 438.933,
+      "predicted_per_token_ms": 14.159129032258065,
+      "predicted_per_second": 70.6258130511946
+    },
+    "wire": {
+      "wall_seconds": 0.6719999999913853,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.23399999999674037,
+      "first_content_seconds": 0.23399999999674037,
+      "error": null
+    },
+    "actual_request": {
+      "model": "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 64,
+      "temperature": 0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "messages": [
+        {
+          "role": "user",
+          "content": "hi"
+        }
+      ]
+    },
+    "actual_request_deadline_seconds": 110.92200000000594,
+    "literal_final": "Hi there! How's your day going so far? Is there anything you'd like to chat about, or were you just saying hello? 😊",
+    "native_auto_bos_count": 1,
+    "native_auto_bos_id": 2,
+    "native_input_tokens": 10,
+    "ordinary_token_count": 9,
+    "tokenizer_roundtrip_exact": true,
+    "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+    "reasoning_characters": 0,
+    "reasoning_sha256": null
+  },
+  "selected": {
+    "id": "csv_stream",
+    "usage": {
+      "completion_tokens": 362,
+      "prompt_tokens": 172,
+      "total_tokens": 534,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 172,
+      "prompt_ms": 238.937,
+      "prompt_per_token_ms": 1.3891686046511629,
+      "prompt_per_second": 719.8550245462193,
+      "predicted_n": 362,
+      "predicted_ms": 6215.954,
+      "predicted_per_token_ms": 17.21870914127424,
+      "predicted_per_second": 58.07636285596708
+    },
+    "wire": {
+      "wall_seconds": 6.514999999999418,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.2960000000020955,
+      "first_content_seconds": 0.2960000000020955,
+      "error": null
+    },
+    "actual_request": {
+      "model": "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 2048,
+      "temperature": 0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Implement parse_csv_chunks(chunks) in Python without importing csv or joining all chunks into one full input string. chunks is an iterable of text chunks, possibly empty chunks or one character each. Parse valid CSV: comma separators, double-quoted fields, doubled quotes inside quoted fields, LF or CRLF record endings, and embedded CR/LF inside quoted fields. Chunks can split CRLF or a doubled quote. Return list[list[str]]. Empty input returns []; a blank record returns [\"\"]; trailing record terminator does not add another record; a trailing delimiter adds an empty final field. Preserve embedded quoted newlines exactly. Assume quotes only begin at field start and quoted fields are properly closed; malformed-input behavior is not tested. A final record may lack a terminator. Return only Python source."
+        }
+      ]
+    },
+    "actual_request_deadline_seconds": 290.8429999999935,
+    "literal_final": "```python\ndef parse_csv_chunks(chunks):\n    \"\"\"\n    Parses CSV data from chunks without joining them into a single string.\n\n    Args:\n        chunks: An iterable of text chunks, possibly empty chunks or one character each.\n\n    Returns:\n        A list of lists of strings, representing the parsed CSV data.\n    \"\"\"\n    result = []\n    current_record = []\n    in_quotes = False\n    quote_char = None\n\n    for chunk in chunks:\n        for char in chunk:\n            if in_quotes:\n                if char == quote_char and (char == '\"' or char == '\\\\'):\n                    if char == '\"':\n                        in_quotes = False\n                    else:\n                        if len(current_record) > 0 and current_record[-1] == '':\n                            current_record.pop()\n                        current_record.append(current_record[-1] + char)\n                else:\n                    current_record.append(char)\n            else:\n                if char == ',':\n                    result.append(current_record)\n                    current_record = []\n                elif char == '\"':\n                    in_quotes = True\n                    quote_char = char\n                elif char == '\\n' or char == '\\r\\n' or char == '\\r':\n                    result.append(current_record)\n                    current_record = []\n                else:\n                    current_record.append(char)\n\n        if in_quotes:\n            current_record.append(char)\n\n    if current_record:\n        result.append(current_record)\n\n    return result\n```",
+    "native_auto_bos_count": 1,
+    "native_auto_bos_id": 2,
+    "native_input_tokens": 172,
+    "ordinary_token_count": 171,
+    "tokenizer_roundtrip_exact": true,
+    "rendered_prompt_sha256": "dffce51dbbeb9cae8b36fafffc40859e1867996ccecf8d5cc23db471328a2e10",
+    "reasoning_characters": 0,
+    "reasoning_sha256": null
+  },
+  "isolated_grade": {
+    "grade": {
+      "status": "graded",
+      "task_pass": false,
+      "checks_passed": 4,
+      "checks_run": 120,
+      "all_frozen_checks_reached": true
+    },
+    "language": "python",
+    "expected_frozen_checks": 120,
+    "raw_source_only_format_pass": false,
+    "literal_fence_observed": true,
+    "source_observations": "Rootwhole-read entire362token originalPythonfence. current_record stores individual characters rather than fields, commas append whole partialrecords, quoted chunks append lastchar again, literal backslash-n/CRLF comparisons cannot match individual newline chars, no malformed-quote validation. Preserve code unchanged; source-only fencefails separately. OwnJobclosed clean before actual namespace grading.",
+    "frozen_extracted_source_sha256": "b2e2b6758c21bb49edf513fedf4e8144c8c7abdba61f7761e2cfccfaeb64b506",
+    "namespace_probe_pass": true,
+    "isolation_limits": {
+      "address_space_mib": 768,
+      "cpu_seconds": 20,
+      "wall_seconds": 40
+    },
+    "typescript_closure": null,
+    "typescript_manifest_byte_sha256": null,
+    "compiler_version_probe_pass": null
+  },
+  "expected_frozen_checks": 120,
+  "native_protocol": {
+    "status": "own-m50-gpu35-cpuq8-marker-bos-eog-arenas-placement-proved",
+    "markers": [
+      {
+        "text": "<pad>",
+        "id": 0
+      },
+      {
+        "text": "<eos>",
+        "id": 1
+      },
+      {
+        "text": "<bos>",
+        "id": 2
+      },
+      {
+        "text": "<start_of_turn>",
+        "id": 105
+      },
+      {
+        "text": "<end_of_turn>",
+        "id": 106
+      },
+      {
+        "text": "</s>",
+        "id": 212
+      },
+      {
+        "text": "<start_of_image>",
+        "id": 255999
+      }
+    ],
+    "native_bos_policy": "measured separately per request; actual generation usage must match",
+    "native_eog_tokens": [
+      {
+        "id": 1,
+        "text": "<eos>"
+      },
+      {
+        "id": 106,
+        "text": "<end_of_turn>"
+      },
+      {
+        "id": 212,
+        "text": "</s>"
+      }
+    ],
+    "source_cache_geometry": {
+      "global_cells": 4096,
+      "local_cells": 1280,
+      "global_layers": 5,
+      "local_layers": 29,
+      "global_q8_bytes": 44564480,
+      "local_q8_bytes": 80773120
+    },
+    "literal_cpu_kv_buffer_mib": [
+      42.5,
+      77.03
+    ],
+    "tools_proved": false,
+    "vision_proved": false,
+    "reasoning_effort": null,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "cuda_placement": {
+      "status": "own-gemma35-weights-with-cpuq8-4k-placement-observed",
+      "offloaded_layers": 35,
+      "native_offload_total_layers": 35,
+      "literal_repeating_layer_log_counts": [
+        "33"
+      ],
+      "repeating_count_caveat": "Pinned INFO counter is not a per-layer inventory; model.cpp assignments and35/35/output plus buffers are checked.",
+      "model_buffers": [
+        {
+          "device": "CPU_Mapped",
+          "literal_mib": 525.13
+        },
+        {
+          "device": "CUDA0",
+          "literal_mib": 2254.03
+        }
+      ],
+      "source_cpu_embedding_bytes": 550636800,
+      "source_gpu_tensor_span_forecast_bytes": 2363524352,
+      "source_combined_tensor_spans_bytes": 2914161152,
+      "source_output_tied": true,
+      "source_gpu_output_duplicate_bytes": 550636800,
+      "runtime_buffers_equal_source_payload_claimed": false,
+      "unique_physical_weight_residency_bytes": null
+    }
+  },
+  "native_render": {
+    "status": "own-m50-default-render-matched",
+    "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+    "reasoning_effort": null,
+    "trained_high_or_ultra_proved": false,
+    "actual_file_read": false
+  },
+  "actual_cuda_module_proof": {
+    "status": "observed-cuda",
+    "runtime_modules": [
+      "cublas64_12.dll",
+      "cublasLt64_12.dll",
+      "cudart64_12.dll",
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml-cuda.dll",
+      "ggml-rpc.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcrypt.dll",
+      "bcryptprimitives.dll",
+      "cfgmgr32.dll",
+      "combase.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "cryptnet.dll",
+      "cryptsp.dll",
+      "devobj.dll",
+      "drvstore.dll",
+      "dxcore.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "gpapi.dll",
+      "imagehlp.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msasn1.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "nvapi64.dll",
+      "nvapi64_impl.dll",
+      "nvcuda.dll",
+      "nvcuda64.dll",
+      "nvdiagclt64.dll",
+      "nvdxgdmal64.dll",
+      "nvmessagebus.dll",
+      "nvobjectloader64.dll",
+      "ole32.dll",
+      "oleaut32.dll",
+      "profapi.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "rsaenh.dll",
+      "sechost.dll",
+      "setupapi.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "shlwapi.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "version.dll",
+      "win32u.dll",
+      "windows.storage.dll",
+      "winmm.dll",
+      "wintrust.dll",
+      "wldp.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "cuda_backends": [
+      "ggml-cuda.dll"
+    ],
+    "local_rpc_registration_module_observed": true,
+    "remote_device_use_proved_from_module_inventory": false,
+    "limit": "One owned-process observation; CPU kernels and pinned local RPC registration can coexist with CUDA. CLI/device placement checked separately."
+  },
+  "http_server_module_proof": null,
+  "native_source_review_sha256": "9e3c2e1487cc843cc868a6f6c949446d0c351c298c56a226c3b0a34bab37028d",
+  "native_authorization_sha256": "e8908c7c2ab70b743cfb3519b751963927f39bb5910806d711a5beac2dd79b95",
+  "metadata_export_review_sha256": "6b3e995d21c588f4ed895307e68aacb7e35d5636b03a980c1b9ba1ecd946cb60",
+  "cn_grader_source_sha256": "b5d551247357da8c11ee4db0da58416d1b9a2d08d306c607b037079715e82449",
+  "ca_row_helper_sha256": "8949bdf18da0f1df28bd9cb5b0b01d6ca940a5c508868e3fb8c22acc783fb75b",
+  "history": {
+    "historical_event_baseline": "2026-12-02T15:45:00+00:00",
+    "reviewed_baseline_since": "2026-12-04T18:17:36.083031+00:00",
+    "history_bindings": {
+      "incident_review_sha256": "e1e8efa3612fb6b5f6adf8e4e7396dbcda8e064bd8c30e527c9dab848070e434",
+      "capture_json_sha256": "f2ce0f162a63bf07796f616bc331995c0164a6f073dd1ca7523a180b11000d8c",
+      "full_provider_records_sha256": "494af2e7dc7f27585e3cc7701497d170406d2b8d3ae5f76456ba2253232a4517",
+      "stopping_records_sha256": "674b36697a7490b968a172b7e951f678c9153c610292b5bea03573ed09733fd5",
+      "crashmonitor_report_sha256": "0e84f7e908a45d0aa6381a382dd978a73b388f70e0112c043e3f5d5bc1116255",
+      "lab_source_sha256": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+      "owner_source_sha256": "4be6d25b6696e3f1cb6304df4d9ba13ae8dab2e376e4609a4331be3dccf0c712",
+      "post_review_since": "2026-12-04T18:17:36.083031+00:00"
+    },
+    "gpu_scope_review": {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-csv_stream-native-review-root-ct-a/gpu-decision.root-ct-a.json",
+      "sha256": "de5a24bee30d39b28164d9ea2b1c58176a7148cc0ef034aecd6dd3390e406530"
+    }
+  },
+  "preload_gates": {
+    "load_min_ram_free_gib": 6.5,
+    "load_min_commit_available_gib": 7.0,
+    "load_min_vram_free_mib": 4608
+  },
+  "stop_gates": {
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "native_process_and_job_commit_limit_bytes_each": 7516192768,
+  "working_set_limit_gib": 3,
+  "whole_native_deadline_seconds": 600,
+  "configured_action_phase_seconds": 300,
+  "native_wall_seconds_including_cleanup": 67.04699999999139,
+  "native_peak_process_bytes": 3304906752,
+  "native_peak_job_bytes": 3306074112,
+  "native_stop_status": "observer-stop",
+  "native_stop_reason": "qualification-complete",
+  "memory": {
+    "samples": 29,
+    "working_set_peak_gib": 2.7635498046875,
+    "private_commit_peak_gib": 3.0779266357421875,
+    "free_ram_min_gib": 8.629741668701172,
+    "available_commit_min_gib": 14.932945251464844,
+    "free_device_vram_min_mib": 4535.0,
+    "gpu_temperature_max_c": 49.56
+  },
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "cleanup_errors": [],
+  "new_monitored_hardware_event": false,
+  "historical_incident_claimed_fixed": false,
+  "first_gpu_qualification": {
+    "path": "reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-hi-and-context.json",
+    "sha256": "0f01b254abdb546119e7c62b497a87f3c64c3893da7068666fd1d8cc3b751082"
+  },
+  "additional_trained_identities": 0,
+  "whole_twelve_score": null,
+  "weighted_score": null,
+  "expanded_checklist_complete": false,
+  "production_promoted": false,
+  "actual_file_read_credit": false,
+  "actual_editor_credit": false,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "effort_level": null,
+  "limitations": [
+    "One independently bounded selected task; no pooled score across native lifetimes.",
+    "Canonical original format and frozen behavior remain separate; no code repair or host execution.",
+    "Incomplete/selected-unrun quality stays null; missing proof stays absent/null.",
+    "Cache arena capacity, logical reuse and physical resident memory are different measures.",
+    "Actual current history is source-bound; no new event query, hardware fix or inherited GPU authority claimed."
+  ],
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-csv_stream-root-ct-a/csv_stream.delivery.json",
+      "sha256": "f2d7286d8f28ead8a0940375d3eca23410ebdb6e0b50498f96945592800477f3"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-csv_stream-root-ct-a/csv_stream.input.json",
+      "sha256": "18f5db9bfcfb53c52375e1ce705a878fe1082bfc35bb1af5c8cd427b2734ca57"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-csv_stream-root-ct-a/csv_stream.request.json",
+      "sha256": "333fc3b429f0fe1608e788e551d4ee76a064052b3b9b4a22272fb56e01bbe290"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-csv_stream-root-ct-a/csv_stream.response.json",
+      "sha256": "b31bab61a6cbb653085d356bbf11a2ef77e761b8caa73c554ee127b497c184c9"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-csv_stream-root-ct-a/default-template-probe.json",
+      "sha256": "4a50bcec0d07b6b67f9b694a4a7e9498fb79745589215a885eaa2bc7cc5d26ea"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-csv_stream-root-ct-a/fixed-action.json",
+      "sha256": "35c868b2e733b06538ac17bded424b580e917baa0fe2875c62b34460d1738171"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-csv_stream-root-ct-a/hi-cold.delivery.json",
+      "sha256": "34f580936a0ef8bc93202a09bf554fd8a8b9965467aa3ce3781fc4059c77bca1"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-csv_stream-root-ct-a/hi-cold.input.json",
+      "sha256": "5541b5cfb339aacb3612829658152777655a92e78564b8bfb29b82dba168c005"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-csv_stream-root-ct-a/hi-cold.request.json",
+      "sha256": "f98af0a1c6e7884893b369618213c4b34a26b1b0cd37cfc9b365acbcaa5be974"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-csv_stream-root-ct-a/hi-cold.response.json",
+      "sha256": "33a56a1bc3fc6a4465bedca27d4438f100e6a551292c6b910f62f0d3cea44d14"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-csv_stream-root-ct-a/memory.jsonl",
+      "sha256": "87dca14811085874d821b397832e9d0cca3d2855c3f44000c283e50520d71ec6"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-csv_stream-root-ct-a/module-observations.jsonl",
+      "sha256": "cc81f641829973780f17ea9e52cd4f5e7a758156a4bbe4870c6b168d11850217"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-csv_stream-root-ct-a/native/events.jsonl",
+      "sha256": "283e275464753d00dcc71e83c5e9c403efb52eee1ff8bebe74f3c20d4e4d13d3"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-csv_stream-root-ct-a/native/process.log",
+      "sha256": "e8bc549c3d8fd399fe8ef45a2c540b1aff55384339a23a605f14e66ac5cb80ca"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-csv_stream-root-ct-a/native/receipt.json",
+      "sha256": "5ed903e706d8bab02eadb2ff89c8d36abf10f483119c30723c0f91044374c156"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-csv_stream-root-ct-a/props.json",
+      "sha256": "731f71f57053e1cb82250c915fe3f9e2bb4e5eb3ef341e2c95f9003ab89ca0ea"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-csv_stream-root-ct-a/qualification.json",
+      "sha256": "224bd0535ce1ef4e9327b72a088cae148d6b67c8ec7a96a4d0f80b0d60f08d2f"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-csv_stream-root-ct-a/working-set-applied.json",
+      "sha256": "258bc1e5010ae8dcaf38cfb6cf2b2a46f5ab4a801ca6560e179d4f52f709281a"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-csv_stream-isolated-grade-root-ct-a/grade.json",
+      "sha256": "35de76732611eeb09541ad443aeb4b1b87d20ce09964b581d8fd98227491b27c"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-csv_stream-grade-review-root-ct-a/review.json",
+      "sha256": "a0b5c613cf6b7f521f078cb42ffc8b7162642023b13a052379eca7d928870071"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-csv_stream-isolated-grade-root-ct-a/probe.json",
+      "sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-csv_stream-isolated-grade-root-ct-a/outcome.json",
+      "sha256": "7c4b44d98eea3cbdf6f918ff5eb2d1663062edc514ca190d7fa918c10b3ff8c5"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-remaining-nine-grade-prepared-root-cn-a/grade_gpu_remaining.py",
+      "sha256": "b5d551247357da8c11ee4db0da58416d1b9a2d08d306c607b037079715e82449"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-one-selected-export-prepared-root-ca-a/export_selected_cpu.py",
+      "sha256": "8949bdf18da0f1df28bd9cb5b0b01d6ca940a5c508868e3fb8c22acc783fb75b"
+    },
+    {
+      "path": "benchmarks/checks/coding-v1/suite.py",
+      "sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-qat-own-header-root-br-a/header.json",
+      "sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-qat-own-header-root-br-a/embedded-template.jinja",
+      "sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-csv_stream-native-review-root-ct-a/gpu-decision.root-ct-a.json",
+      "sha256": "de5a24bee30d39b28164d9ea2b1c58176a7148cc0ef034aecd6dd3390e406530"
+    }
+  ]
+}

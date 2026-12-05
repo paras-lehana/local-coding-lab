@@ -1,5 +1,7 @@
 # Current model comparison
 
+The [5 December comparison plan](tasks/2026-12-05-qwen4-35b-plan/plan.md) distinguishes Flash-Next’s measured strengths from Qwen3.6 Q4’s reference scores and sets the conditions for a Qwen4 head-to-head. Qwen4-35B-A3B and Bonsai 2.5 currently have no local quality score.
+
 Latest [Gemma QAT GPU35 selected coding](tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md):
 [TTL4/34 in7.844s](../reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-ttl.json),
 [JSmerge4/8 in4.594s](../reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-js-merge.json),

@@ -1,5 +1,7 @@
 # Local Coding Lab
 
+**Next experiment, 5 December:** [Qwen4 comparison plan](docs/tasks/2026-12-05-qwen4-35b-plan/plan.md). The exact 32.90 GB Q4 release is verified and queued for the Windows RTX 3080. The plan includes the Flash-Next comparison, a Bonsai 2.5 follow-up and the exact Gemma stopping point. Execution is paused for the owner's model switch.
+
 Latest finite cache result: [Qwen3-8B GPUq4/29K replay](reports/2026-12-05-qwen3-8b-q4-ws4p5-gpuq4kv-context29k-replay.json)
 passes exact supplied facts/citations, middle update and omission checks.
 Cold/repeat46.406/3.343s versus CPUq8 469.890/56.469s; both cache precision and

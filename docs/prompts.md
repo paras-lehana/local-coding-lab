@@ -1,5 +1,33 @@
 # Prompt log — Local Coding Lab
 
+## 5 December 2026 · Qwen4 release and two article plans
+
+Owner requested that the current run be bookmarked, the just-released Qwen4-35B-A3B get first priority, and the supplied Bonsai 2.5 and hardware-guide articles inform a plan before switching agents. [Runbook and Gemma bookmark](tasks/2026-12-05-qwen4-35b-plan/plan.md) · [Bonsai trial](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md) · [article table](../articles.md)
+
+| Pointer | Planning result | Execution state |
+|---|---|---|
+| Mark where to continue | Located the stopped Gemma two-file answer, original delivery, outstanding grades/exports and three unstarted tasks. | Handoff saved. Two Gemma weights retained. |
+| Verify Qwen4 and compare it with Flash-Next | Confirmed the publisher, processor, quantizer artifacts, upstream architecture support and CUDA release. Historical Flash replays, deadlines and hardware stops remain distinct from the Qwen3.6 quality reference. | Qwen4 first on resumption. |
+| Read both articles and figures | Documented ternary agent training, measured end-to-end file use, actual context, prefix reuse, placement and backend differences. | Bonsai queued as a compact challenger. |
+| Wait for the operator switch | Verified local storage headroom, prior receipts and pinned remote file metadata. | New acquisitions and model experiments paused at the owner's request. |
+
+Read the project and shared guidance, current methodology and logs, both articles, model records, frozen router and file probes, the Gemma delivery and isolated grades, and primary model/runtime documentation. Updated the living plan and its November entry point, model index, comparison, Qwen4 availability record, Gemma record, README, article ledger and task log. Three previously exported Gemma JSON reports were included to preserve the handoff. The metadata check matched four immutable revisions and all fifteen selected files. No model was run or retired by this planning update.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — next model comparison planned for the RTX 3080, 5 December 2026
+
+What's done
+- The existing experiment has a precise stopping point. Its last two-file coding answer is saved and ready for grading.
+- Alibaba’s new Qwen4 is the first candidate. Its downloadable weights and a compatible Windows runtime have been identified.
+- Two supplied articles informed a second trial of Bonsai 2.5, with particular attention to successful file reads and recovery after mistakes.
+
+Suggested next steps
+- After the operator switch, verify available disk space, then test Qwen4 on the same instruction, coding and editor tasks as the references.
+- Compare correct saved edits, citations and recovery of changed instructions before considering speed. Publish the first context length where fidelity breaks as well as the highest length that passes.
+```
+
 5December root checkpoint validation: full438 offline tests PASS33.976s;
 public audit2370files/0findings,2541inline Markdown file targets/0missing,
 and all5tracked PowerShell files parse without errors. Initial maintainer
