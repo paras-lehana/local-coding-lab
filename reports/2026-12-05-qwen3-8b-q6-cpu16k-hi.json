@@ -1,0 +1,316 @@
+{
+  "schema": "qwen3-8b-own-q6-cpu16k-hi-v1",
+  "model_id": "qwen3-8b-q6",
+  "trained_checkpoint": "Qwen/Qwen3-8B",
+  "status": "engine-protocol-complete-intentional-owned-job-stop",
+  "artifact": {
+    "repo": "Qwen/Qwen3-8B-GGUF",
+    "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+    "filename": "Qwen3-8B-Q6_K.gguf",
+    "bytes": 6725899040,
+    "sha256": "cb042ccd76795a8830d6be6bd4165245847cc68e41797b13bd61aed4c2cfbce6",
+    "architecture": "qwen3"
+  },
+  "artifact_full_hash_verified": true,
+  "header_sha256": "45e8cea30786be494547230db756015a2d6563c0f62b9c2701fb4486bbfc2624",
+  "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361",
+  "started_utc": "2026-12-05T02:59:22.412954+00:00",
+  "finished_utc": "2026-12-05T03:01:15.694714+00:00",
+  "profile": {
+    "model": "qwen3-8b-q6",
+    "alias": "qwen3-8b-q6-cpu16k-hard2g-off-lab",
+    "locally_tested": false,
+    "validation_status": "source-only-header-and-root-authority-pending",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-cpu-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 9,
+    "load_min_commit_available_gib": 4.5,
+    "load_min_vram_free_mib": 2048,
+    "working_set_limit_gib": 5.5,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {
+      "enable_thinking": false
+    },
+    "template_probe": {
+      "contains": [
+        "<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+      ],
+      "excludes": []
+    },
+    "args": [
+      "--device",
+      "none",
+      "--gpu-layers",
+      "0",
+      "--ctx-size",
+      "16384",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--reasoning",
+      "off",
+      "--reasoning-format",
+      "deepseek",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "existing reviewed Windows Job owner; no public lab.run cap claim",
+      "process_commit_limit_bytes": 2147483648,
+      "job_commit_limit_bytes": 2147483648,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Unadopted private diagnostic proposal. RAM9=WS5.5+reserve3.5; not a lowered old profile. Public lab.run does not enforce2GiB Job/private cap. Own template/native/calibration/source proof remains absent."
+  },
+  "native_source_review_sha256": "fe249437bbd6c79181a7233cdca14d26c34252eb72073768272ab13c0d481b4e",
+  "native_authorization_sha256": "ec7e05f43d746caaee032d26d078a5df8dd514f3ab97fe271a41fe5810283cbf",
+  "native_protocol": {
+    "status": "own-m32-native-markers-and-cache-capacity-proved",
+    "markers": [
+      {
+        "name": "endoftext",
+        "text": "<|endoftext|>",
+        "id": 151643
+      },
+      {
+        "name": "im_start",
+        "text": "<|im_start|>",
+        "id": 151644
+      },
+      {
+        "name": "im_end",
+        "text": "<|im_end|>",
+        "id": 151645
+      },
+      {
+        "name": "think_open",
+        "text": "<think>",
+        "id": 151667
+      },
+      {
+        "name": "think_close",
+        "text": "</think>",
+        "id": 151668
+      }
+    ],
+    "source_kv_capacity_bytes": 1283457024,
+    "literal_cpu_q8_kv_mib": "1224.00",
+    "native_tool_history_probed": false,
+    "actual_file_read": false,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null
+  },
+  "actual_cpu_module_proof": {
+    "status": "observed-cpu-only",
+    "runtime_modules": [
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcryptprimitives.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "sechost.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "win32u.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "limit": "One owned-process observation, not proof of all future DLL loads."
+  },
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "new_monitored_hardware_event": false,
+  "thinking_enabled": false,
+  "trained_effort_tier": null,
+  "native_process_and_job_commit_limit_bytes": 2147483648,
+  "working_set_limit_gib": 5.5,
+  "whole_native_deadline_seconds": 600,
+  "models_added_to_observed_count": 0,
+  "expanded_checklist_complete": false,
+  "full12_score": null,
+  "weighted_score": null,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "memory": {
+    "samples": 43,
+    "scope": "whole native lifetime; not unique per-buffer physical residency",
+    "working_set_peak_gib": 5.5000152587890625,
+    "private_commit_peak_gib": 1.3383941650390625,
+    "free_ram_min_gib": 4.106609344482422,
+    "available_commit_min_gib": 16.58637237548828,
+    "free_device_vram_min_mib": 6512.0,
+    "gpu_temperature_max_c": 32.91
+  },
+  "hi": {
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 13,
+      "total_tokens": 25,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "benchmark": {
+      "wall_seconds": 57.5,
+      "finish_reason": "stop",
+      "first_event_seconds": 9.81199999999808,
+      "first_content_seconds": 9.81199999999808,
+      "error": null
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 13,
+      "prompt_ms": 9747.986,
+      "prompt_per_token_ms": 749.8450769230769,
+      "prompt_per_second": 1.3336088090401441,
+      "predicted_n": 12,
+      "predicted_ms": 47676.498,
+      "predicted_per_token_ms": 4334.227090909091,
+      "predicted_per_second": 0.2307216440267907
+    },
+    "original_response": {
+      "path": "local-data/2026-12-03-autonomous/m32-q6-cpu16k-hi-root-ay-a/hi-cold.response.json",
+      "sha256": "12c4827d8d320089f4b26be37a4a8f50f910a1a0d0edb636aca2348a26e0f03a"
+    },
+    "final_content_characters": 36,
+    "reasoning_characters": 0
+  },
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-q6-cpu16k-hi-root-ay-a/qualification.json",
+      "sha256": "4e3ab87569dc056c9069782a86a40c69ef0996927270f6fca3023d61acf55880"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-q6-cpu16k-hi-root-ay-a/native/receipt.json",
+      "sha256": "c799ed597b758fc33be84ae54632b89a47f66036efe40b9254365d12d7a24fa6"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-q6-cpu16k-hi-root-ay-a/memory.jsonl",
+      "sha256": "a0a08823b7c2bb0864303f1c4cf6ee1e731fd20ba9326fbbb6af4cc8749ded0c"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-q6-cpu16k-hi-root-ay-a/module-observations.jsonl",
+      "sha256": "53706645989c21e4a82751a44af027202e6845039a7ff908fb8a945dc17f3fb0"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-q6-cpu16k-hi-root-ay-a/working-set-applied.json",
+      "sha256": "7df443b7b1c0e4c8c034cde62704cd49eedaea619f9fd7ba95ddf5cb78f90f9b"
+    }
+  ],
+  "quantization": "Q6_K",
+  "own_tensor_count": 399,
+  "own_type_counts": {
+    "F32": 145,
+    "Q6_K": 254
+  },
+  "own_header_review": {
+    "path": "local-data/2026-12-03-autonomous/m32-q6-final-header-root-ay-a/source-review.root-ay-a.json",
+    "sha256": "0e8081d2fe5bcdaee1ce1edba304257a203f7beba7cafdd24cbcf2d4ec2232e4"
+  },
+  "own_vocabulary_marker_review": {
+    "path": "local-data/2026-12-03-autonomous/m32-q6-final-header-root-ay-a/marker-metadata.root-ay-a.json",
+    "sha256": "7ca2a1b956be29da6e6e0d29c385b3c082b7561973d21844147180d93e14ddb4"
+  },
+  "coding_score": null,
+  "file_grounding_score": null,
+  "pure_precision_causality_established": false,
+  "own_q6_template_equal_q4": true,
+  "exact_quantizer_conversion_input_revision_verified": false,
+  "stored_weights_plus_kv_forecast_gib": 7.459294110536575,
+  "full_residency_proved": false,
+  "paging_or_storage_read_bytes_measured": false,
+  "limitations": [
+    "Bare greeting only; no new trained identity or coding-quality credit.",
+    "6.264GiB file plus1.195GiB KV exceeds the enforced5.5GiB working set. Incomplete residency motivates a separate larger-WS control.",
+    "Page faults do not measure SSD reads; Q4/Q6 conversion-input parity remains unverified."
+  ]
+}

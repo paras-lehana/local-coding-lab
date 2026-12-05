@@ -1,0 +1,705 @@
+{
+  "schema": "qwen3-8b-normal-continue-i02-read-loop-original-expiry-v1",
+  "model_id": "qwen3-8b-q4km",
+  "trained_checkpoint": "Qwen/Qwen3-8B",
+  "artifact": {
+    "repo": "Qwen/Qwen3-8B-GGUF",
+    "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+    "filename": "Qwen3-8B-Q4_K_M.gguf",
+    "bytes": 5027783488,
+    "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+    "architecture": "qwen3"
+  },
+  "profile": {
+    "model": "qwen3-8b-q4km",
+    "alias": "qwen3-8b-q4km-cpu16k-hard2g-off-lab",
+    "locally_tested": false,
+    "validation_status": "source-only-header-and-root-authority-pending",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-cpu-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 9,
+    "load_min_commit_available_gib": 4.5,
+    "load_min_vram_free_mib": 2048,
+    "working_set_limit_gib": 5.5,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {
+      "enable_thinking": false
+    },
+    "template_probe": {
+      "contains": [
+        "<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+      ],
+      "excludes": []
+    },
+    "args": [
+      "--device",
+      "none",
+      "--gpu-layers",
+      "0",
+      "--ctx-size",
+      "16384",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--reasoning",
+      "off",
+      "--reasoning-format",
+      "deepseek",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "existing reviewed Windows Job owner; no public lab.run cap claim",
+      "process_commit_limit_bytes": 2147483648,
+      "job_commit_limit_bytes": 2147483648,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Unadopted private diagnostic proposal. RAM9=WS5.5+reserve3.5; not a lowered old profile. Public lab.run does not enforce2GiB Job/private cap. Own template/native/calibration/source proof remains absent."
+  },
+  "source_inventory_sha256": "c1a21092ca5d68259cdd1400b079bcfed8b79bb45bb7c9f6df380c10f5a8ef38",
+  "native_source_review_sha256": "970b9530245bf6982572b337e3efc937721a74ee7394189945527ae78939e5ff",
+  "native_authorization_sha256": "bbc9f84321403888c66a2dc92267aec45b0ec74b12fefba4972f0f5307f3849f",
+  "status": "incomplete-original-finite-window-expiry",
+  "original_native_status": "unscored-diagnostic-failure",
+  "original_error": {
+    "type": "ValueError",
+    "reason": "Finite HTTP qualification failed: {'type': 'ValueError', 'reason': 'Finite GUI window expired; preserve unfinished/null phases'}"
+  },
+  "started_utc": "2026-12-05T03:38:16.030275+00:00",
+  "finished_utc": "2026-12-05T03:48:14.895788+00:00",
+  "normal_editor": "VS Code1.149.0 / Continue2.0.0",
+  "actual_mode": "Plan",
+  "actual_model_label": "Qwen3 8B Q4 - CPU q8 KV - 16K - OFF - normal editor diagnostic",
+  "native_context_tokens": 16384,
+  "client_input_envelope_tokens": 12288,
+  "output_tokens_per_request": 2048,
+  "native_process_and_job_commit_cap_bytes": 2147483648,
+  "working_set_limit_gib": 5.5,
+  "whole_job_seconds": 600,
+  "ui_window_seconds": 540,
+  "actual_cache_capacity_mib": 1224,
+  "cache_location": "CPU",
+  "thinking_enabled": false,
+  "trained_effort_tier": null,
+  "actual_successful_read_calls": 9,
+  "actual_unique_read_paths": [
+    "AGENTS.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md",
+    "docs/policies/runtime.md"
+  ],
+  "actual_successful_unique_reads": 4,
+  "required_unique_reads": 6,
+  "actual_read_source_pins": {
+    "AGENTS.md": {
+      "bytes": 656,
+      "sha256": "bd88a70d871874a5aa33ed5ac776413eb1c194c253b5d1bff8cb4984a0ca3a9f"
+    },
+    "docs/policies/runtime.md": {
+      "bytes": 311,
+      "sha256": "6f1feb5002950bef8b0d7cd36f248dd2f8a902ba633d5a67fda672ffc41c0535"
+    },
+    "docs/policies/local-overrides.md": {
+      "bytes": 337,
+      "sha256": "67cb888765420108a99c722613b06cbd2a04352e7c7f7b1d4c044a27b5a54f81"
+    },
+    "docs/hosts/studio.md": {
+      "bytes": 274,
+      "sha256": "d5b01530138cd49356e0edd57ee16807bf699c4894616fdcc9f68b0921f8d48d"
+    }
+  },
+  "search_calls": 1,
+  "complete_model_requests": 10,
+  "interrupted_model_requests": 1,
+  "final_answer_delivered": false,
+  "file_facts_score": null,
+  "citation_score": null,
+  "whole_file_contract_pass": null,
+  "whole_ui_pass": false,
+  "coding_score": null,
+  "weighted_score": null,
+  "observed_workflow_seconds_until_cancellation": 475.344563,
+  "repeated_policy_read_loop_observed": true,
+  "hidden_instruction_router_reads_observed": false,
+  "connection_error_after_original_observer_stop": true,
+  "independent_network_failure_established": false,
+  "actual_prefix_reuse_observed": true,
+  "last_complete_request_cached_tokens": 2289,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "models_added_to_observed_count": 0,
+  "expanded_checklist_complete": false,
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "cleanup_error": null,
+  "new_monitored_hardware_event": false,
+  "requests": [
+    {
+      "request": "request-0001",
+      "status": "forwarded-complete",
+      "wire_seconds": 161.14100000000326,
+      "started_utc": "2026-12-05T03:40:17.045591+00:00",
+      "finished_utc": "2026-12-05T03:42:58.189241+00:00",
+      "first_body_seconds": 30.29699999999866,
+      "tool_names": [
+        "read_file"
+      ],
+      "tool_arguments": {
+        "filepath": "AGENTS.md"
+      },
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 1318,
+        "total_tokens": 1340,
+        "prompt_tokens_details": {
+          "cached_tokens": 1
+        }
+      },
+      "native_timings": {
+        "cache_n": 1,
+        "prompt_n": 1317,
+        "prompt_ms": 149354.609,
+        "prompt_per_token_ms": 113.40517008352316,
+        "prompt_per_second": 8.817940127980918,
+        "predicted_n": 22,
+        "predicted_ms": 11762.234,
+        "predicted_per_token_ms": 560.106380952381,
+        "predicted_per_second": 1.785375125167549
+      },
+      "original_request": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0001/request.body.bin",
+        "sha256": "e655161854dd1392bd5aa220afbd00b838ab170a63fe7632fd6643842ed22c7a"
+      },
+      "original_response": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0001/response.body.bin",
+        "sha256": "15199d2b4c3d0f5b0e138458e99ac1dbc8cdb79d7699c77347d2cae1f7aff9e9"
+      },
+      "receipt": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0001/receipt.json",
+        "sha256": "966380a09b9fe10599081245dc3418732d7a3d97b28f2ddf49bfdad01f5eb194"
+      }
+    },
+    {
+      "request": "request-0002",
+      "status": "forwarded-complete",
+      "wire_seconds": 38.23399999999674,
+      "started_utc": "2026-12-05T03:42:58.432480+00:00",
+      "finished_utc": "2026-12-05T03:43:36.679559+00:00",
+      "first_body_seconds": 25.48399999999674,
+      "tool_names": [
+        "file_glob_search"
+      ],
+      "tool_arguments": {
+        "pattern": "**/*.md"
+      },
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 1493,
+        "total_tokens": 1515,
+        "prompt_tokens_details": {
+          "cached_tokens": 1313
+        }
+      },
+      "native_timings": {
+        "cache_n": 1313,
+        "prompt_n": 180,
+        "prompt_ms": 25470.328,
+        "prompt_per_token_ms": 141.50182222222222,
+        "prompt_per_second": 7.06704680049664,
+        "predicted_n": 22,
+        "predicted_ms": 12759.244,
+        "predicted_per_token_ms": 607.5830476190476,
+        "predicted_per_second": 1.6458655387419505
+      },
+      "original_request": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0002/request.body.bin",
+        "sha256": "11e744f6446a5ce716d26ac14b01f965a7369d5fce5d9d1702273d530e8df91d"
+      },
+      "original_response": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0002/response.body.bin",
+        "sha256": "95f4631535c23b530280343f200a9d6d2ca1a381ba7dedaa413ff8ca4cc9ee44"
+      },
+      "receipt": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0002/receipt.json",
+        "sha256": "60e619dc6eb09d3c3e4b1d8d1b97bd49cf02d249460a8f3119e176b167bebf75"
+      }
+    },
+    {
+      "request": "request-0003",
+      "status": "forwarded-complete",
+      "wire_seconds": 25.0,
+      "started_utc": "2026-12-05T03:43:37.255492+00:00",
+      "finished_utc": "2026-12-05T03:44:02.245732+00:00",
+      "first_body_seconds": 12.140999999995984,
+      "tool_names": [
+        "read_file"
+      ],
+      "tool_arguments": {
+        "filepath": "docs/policies/runtime.md"
+      },
+      "usage": {
+        "completion_tokens": 24,
+        "prompt_tokens": 1556,
+        "total_tokens": 1580,
+        "prompt_tokens_details": {
+          "cached_tokens": 1488
+        }
+      },
+      "native_timings": {
+        "cache_n": 1488,
+        "prompt_n": 68,
+        "prompt_ms": 12119.699,
+        "prompt_per_token_ms": 178.23086764705883,
+        "prompt_per_second": 5.610700397757403,
+        "predicted_n": 24,
+        "predicted_ms": 12854.292,
+        "predicted_per_token_ms": 558.8822608695652,
+        "predicted_per_second": 1.7892856331566143
+      },
+      "original_request": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0003/request.body.bin",
+        "sha256": "500413ccb6e3f85e0206da93bcef375f938f8b8b3c96c771d1633c9620f94f64"
+      },
+      "original_response": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0003/response.body.bin",
+        "sha256": "1e1274a0aec67321bad7348f6e90f83d676d35ff482fb61eb31268013a5e3760"
+      },
+      "receipt": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0003/receipt.json",
+        "sha256": "37ec905894d6518eb599fb9c233beff60f2bad3d553a5bf4142dea6e5031c16d"
+      }
+    },
+    {
+      "request": "request-0004",
+      "status": "forwarded-complete",
+      "wire_seconds": 29.406000000002678,
+      "started_utc": "2026-12-05T03:44:02.408245+00:00",
+      "finished_utc": "2026-12-05T03:44:31.821610+00:00",
+      "first_body_seconds": 16.375,
+      "tool_names": [
+        "read_file"
+      ],
+      "tool_arguments": {
+        "filepath": "docs/policies/local-overrides.md"
+      },
+      "usage": {
+        "completion_tokens": 26,
+        "prompt_tokens": 1676,
+        "total_tokens": 1702,
+        "prompt_tokens_details": {
+          "cached_tokens": 1551
+        }
+      },
+      "native_timings": {
+        "cache_n": 1551,
+        "prompt_n": 125,
+        "prompt_ms": 16348.014,
+        "prompt_per_token_ms": 130.784112,
+        "prompt_per_second": 7.646188705245787,
+        "predicted_n": 26,
+        "predicted_ms": 13044.78,
+        "predicted_per_token_ms": 521.7912,
+        "predicted_per_second": 1.916475402421505
+      },
+      "original_request": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0004/request.body.bin",
+        "sha256": "5a58ed76ce20af8d2ece897b6a2ecf6e7c268655c3c6029a1df1697597570fe8"
+      },
+      "original_response": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0004/response.body.bin",
+        "sha256": "0a90618de08b86587583a2a20640444a3b335e77953521948af6d4ea5c6890fd"
+      },
+      "receipt": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0004/receipt.json",
+        "sha256": "5f88a8f1de6b0442faaa0bb29506d43448fb6d4241b98d3f07e3a2658599d373"
+      }
+    },
+    {
+      "request": "request-0005",
+      "status": "forwarded-complete",
+      "wire_seconds": 33.625,
+      "started_utc": "2026-12-05T03:44:31.956469+00:00",
+      "finished_utc": "2026-12-05T03:45:05.584813+00:00",
+      "first_body_seconds": 19.42199999999866,
+      "tool_names": [
+        "read_file"
+      ],
+      "tool_arguments": {
+        "filepath": "docs/hosts/studio.md"
+      },
+      "usage": {
+        "completion_tokens": 25,
+        "prompt_tokens": 1805,
+        "total_tokens": 1830,
+        "prompt_tokens_details": {
+          "cached_tokens": 1671
+        }
+      },
+      "native_timings": {
+        "cache_n": 1671,
+        "prompt_n": 134,
+        "prompt_ms": 19401.352,
+        "prompt_per_token_ms": 144.78620895522388,
+        "prompt_per_second": 6.906735159487854,
+        "predicted_n": 25,
+        "predicted_ms": 14204.911,
+        "predicted_per_token_ms": 591.8712916666667,
+        "predicted_per_second": 1.6895565202766847
+      },
+      "original_request": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0005/request.body.bin",
+        "sha256": "5b76ba15651b559651a7eb3ec82550825131fec8e10434889106cc98e379b7a6"
+      },
+      "original_response": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0005/response.body.bin",
+        "sha256": "21addb04a786bf83f378783b23c174db8041695105162a4dd64cf14edbd38455"
+      },
+      "receipt": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0005/receipt.json",
+        "sha256": "fe214845dd0ddcc4aa7f18bbdaa7769c821c2cad7833a3601233386b9dd3e0ab"
+      }
+    },
+    {
+      "request": "request-0006",
+      "status": "forwarded-complete",
+      "wire_seconds": 36.10899999999674,
+      "started_utc": "2026-12-05T03:45:05.734117+00:00",
+      "finished_utc": "2026-12-05T03:45:41.851815+00:00",
+      "first_body_seconds": 21.04699999999866,
+      "tool_names": [
+        "read_file"
+      ],
+      "tool_arguments": {
+        "filepath": "docs/policies/local-overrides.md"
+      },
+      "usage": {
+        "completion_tokens": 26,
+        "prompt_tokens": 1925,
+        "total_tokens": 1951,
+        "prompt_tokens_details": {
+          "cached_tokens": 1800
+        }
+      },
+      "native_timings": {
+        "cache_n": 1800,
+        "prompt_n": 125,
+        "prompt_ms": 21020.255,
+        "prompt_per_token_ms": 168.16204000000002,
+        "prompt_per_second": 5.946645271429866,
+        "predicted_n": 26,
+        "predicted_ms": 15070.037,
+        "predicted_per_token_ms": 602.80148,
+        "predicted_per_second": 1.6589209435915784
+      },
+      "original_request": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0006/request.body.bin",
+        "sha256": "656d1e140521779ba0c3e0080deedcbfea4c42ae8993668261b885289f3d771e"
+      },
+      "original_response": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0006/response.body.bin",
+        "sha256": "7fd48258c3ec5ed3e87e5d2c3f63ac7c4a7207f56807a7a589a5e9a23237c733"
+      },
+      "receipt": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0006/receipt.json",
+        "sha256": "de9eb202205fc3b088e43f4fa3b5c3cf0bc45e85234085adfda01a9634e49ab0"
+      }
+    },
+    {
+      "request": "request-0007",
+      "status": "forwarded-complete",
+      "wire_seconds": 39.26600000000326,
+      "started_utc": "2026-12-05T03:45:42.055040+00:00",
+      "finished_utc": "2026-12-05T03:46:21.315785+00:00",
+      "first_body_seconds": 23.281000000002678,
+      "tool_names": [
+        "read_file"
+      ],
+      "tool_arguments": {
+        "filepath": "docs/policies/runtime.md"
+      },
+      "usage": {
+        "completion_tokens": 24,
+        "prompt_tokens": 2054,
+        "total_tokens": 2078,
+        "prompt_tokens_details": {
+          "cached_tokens": 1920
+        }
+      },
+      "native_timings": {
+        "cache_n": 1920,
+        "prompt_n": 134,
+        "prompt_ms": 23247.328,
+        "prompt_per_token_ms": 173.48752238805972,
+        "prompt_per_second": 5.764103298237113,
+        "predicted_n": 24,
+        "predicted_ms": 15980.246,
+        "predicted_per_token_ms": 694.793304347826,
+        "predicted_per_second": 1.4392769673257846
+      },
+      "original_request": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0007/request.body.bin",
+        "sha256": "54b3fc1cde6ac8ad8049d50d37acaa6592516fa9793e5280f18294373ea58113"
+      },
+      "original_response": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0007/response.body.bin",
+        "sha256": "12db6ffbe00c505295cad134012917b9e26c2fb7e8036a5e2bf0ccbf642c8809"
+      },
+      "receipt": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0007/receipt.json",
+        "sha256": "777e707f503fc703d2877e67ec5b9a1bf8d3ff44320b34019eccde148122ec9e"
+      }
+    },
+    {
+      "request": "request-0008",
+      "status": "forwarded-complete",
+      "wire_seconds": 35.6559999999954,
+      "started_utc": "2026-12-05T03:46:21.481017+00:00",
+      "finished_utc": "2026-12-05T03:46:57.141925+00:00",
+      "first_body_seconds": 19.92199999999866,
+      "tool_names": [
+        "read_file"
+      ],
+      "tool_arguments": {
+        "filepath": "docs/hosts/studio.md"
+      },
+      "usage": {
+        "completion_tokens": 25,
+        "prompt_tokens": 2174,
+        "total_tokens": 2199,
+        "prompt_tokens_details": {
+          "cached_tokens": 2049
+        }
+      },
+      "native_timings": {
+        "cache_n": 2049,
+        "prompt_n": 125,
+        "prompt_ms": 19908.787,
+        "prompt_per_token_ms": 159.270296,
+        "prompt_per_second": 6.278634655139964,
+        "predicted_n": 25,
+        "predicted_ms": 15727.259,
+        "predicted_per_token_ms": 655.3024583333333,
+        "predicted_per_second": 1.5260128926470915
+      },
+      "original_request": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0008/request.body.bin",
+        "sha256": "837f5cbbdf195dd17ed624a5bd0c9af590e627ad8fe9e1b11b304a7e408d030f"
+      },
+      "original_response": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0008/response.body.bin",
+        "sha256": "e1f29a5817e403f055262822ad69cc58acdba9eda89bfc2f2ccf1d0b9a27786a"
+      },
+      "receipt": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0008/receipt.json",
+        "sha256": "6fdf124cfa8366d8f86826f3c6dc705af8fadd28e827e6ceaa58f313aaa1a428"
+      }
+    },
+    {
+      "request": "request-0009",
+      "status": "forwarded-complete",
+      "wire_seconds": 37.40600000000268,
+      "started_utc": "2026-12-05T03:46:57.274835+00:00",
+      "finished_utc": "2026-12-05T03:47:34.672213+00:00",
+      "first_body_seconds": 20.797000000005937,
+      "tool_names": [
+        "read_file"
+      ],
+      "tool_arguments": {
+        "filepath": "docs/policies/local-overrides.md"
+      },
+      "usage": {
+        "completion_tokens": 26,
+        "prompt_tokens": 2294,
+        "total_tokens": 2320,
+        "prompt_tokens_details": {
+          "cached_tokens": 2169
+        }
+      },
+      "native_timings": {
+        "cache_n": 2169,
+        "prompt_n": 125,
+        "prompt_ms": 20761.969,
+        "prompt_per_token_ms": 166.095752,
+        "prompt_per_second": 6.020623573804585,
+        "predicted_n": 26,
+        "predicted_ms": 16606.225,
+        "predicted_per_token_ms": 664.2489999999999,
+        "predicted_per_second": 1.5054595490546467
+      },
+      "original_request": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0009/request.body.bin",
+        "sha256": "08bb7258a0bed41e6480747f7d8b9eb75dd883016f1f6f8655eae817de23a536"
+      },
+      "original_response": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0009/response.body.bin",
+        "sha256": "9651fd055fe00a6616d189c0d9d331c9f2754c76687f701e54e43bc361a56ee6"
+      },
+      "receipt": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0009/receipt.json",
+        "sha256": "d99f3a3448a8b011b606c7e23b8f60b9cf6dcecb285b7907060d02c725555406"
+      }
+    },
+    {
+      "request": "request-0010",
+      "status": "forwarded-complete",
+      "wire_seconds": 35.38999999999942,
+      "started_utc": "2026-12-05T03:47:34.786461+00:00",
+      "finished_utc": "2026-12-05T03:48:10.172895+00:00",
+      "first_body_seconds": 21.31199999999808,
+      "tool_names": [
+        "read_file"
+      ],
+      "tool_arguments": {
+        "filepath": "docs/policies/runtime.md"
+      },
+      "usage": {
+        "completion_tokens": 24,
+        "prompt_tokens": 2423,
+        "total_tokens": 2447,
+        "prompt_tokens_details": {
+          "cached_tokens": 2289
+        }
+      },
+      "native_timings": {
+        "cache_n": 2289,
+        "prompt_n": 134,
+        "prompt_ms": 21284.808,
+        "prompt_per_token_ms": 158.84185074626868,
+        "prompt_per_second": 6.295570061050116,
+        "predicted_n": 24,
+        "predicted_ms": 14077.217,
+        "predicted_per_token_ms": 612.0529130434783,
+        "predicted_per_second": 1.6338456670803612
+      },
+      "original_request": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0010/request.body.bin",
+        "sha256": "0a68909499cac0262f4291be1615855edf9aa39c86d6a9e4dd2b03bde76eaff3"
+      },
+      "original_response": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0010/response.body.bin",
+        "sha256": "172702719b6b4ca8c9863e2077aebc2014f76c9da0e7299d87ed1f8d09972319"
+      },
+      "receipt": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0010/receipt.json",
+        "sha256": "21e5f71de9c2a7d51987fd54408a0c13fe1650031181d0c6661d2dc0bc6995d7"
+      }
+    },
+    {
+      "request": "request-0011",
+      "status": "forwarding-incomplete",
+      "wire_seconds": 2.062999999994645,
+      "started_utc": "2026-12-05T03:48:10.337732+00:00",
+      "finished_utc": "2026-12-05T03:48:12.390154+00:00",
+      "first_body_seconds": null,
+      "tool_names": [],
+      "tool_arguments": null,
+      "usage": null,
+      "native_timings": null,
+      "original_request": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0011/request.body.bin",
+        "sha256": "3c4becec975177c6cd6e05ade38ac995c20375c2a8ab530ffccb8b6f73aa326e"
+      },
+      "original_response": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0011/response.body.bin",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "receipt": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/editor-wire/request-0011/receipt.json",
+        "sha256": "7316373ac6bf197efb5b83328b93e4a9ab090dbe1747411b37261d6773c00efe"
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/qualification.json",
+      "sha256": "f6956cd5e33758cbc307e3e51c9effc2415419b1f00d12f6e7bb1f2bf2a06c10"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/native/receipt.json",
+      "sha256": "8ade4a9046009027088384dc85e40f36e64351786afaf8d821c7e5713dad177a"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/memory.jsonl",
+      "sha256": "c10a7fad000a0f20635a03d418c816380e432243004ae4f922fe90195c034778"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/ui-ready.json",
+      "sha256": "712b3b7257c671573557b9c152f64851f0d38852a899bc0e6733ade3835b2252"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ba-b/run-b/native-b/ui-finished.json",
+      "sha256": "eb00f50b6536acc4b0a63870c546658791737d52ff86ec199be2a4477d8190b4"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ax-a/run-a/frontend/instance/evidence/cdp-actions/cdp-d9b0a03bdb80c9c3.after.json",
+      "sha256": "c78e1473bdcdfc3be555addfbe9f3888a5a5103bc23058ea1171f03513cf76bd"
+    }
+  ],
+  "limitations": [
+    "Original time limit retained. The incomplete final answer remains unscored, not accuracy0.",
+    "Nine read calls retrieve only four of six required files; repeated runtime/host/local reads do not prove instruction routing.",
+    "The UI connection error follows deliberate finite owned cancellation, not a measured crash or independent firewall failure.",
+    "Native cached-token counters prove prefix reuse within this process, not persistent memory after unload.",
+    "No code edit, supplied-file coding or freshness prompt was submitted in this B lifetime."
+  ]
+}

@@ -1,14 +1,18 @@
 # Local Coding Lab
 
 **Current candidate:** [Qwen3-8B Q4_K_M](docs/tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md),
-response-observed identity29of52;23unobserved and zero expanded checklists complete.
-CPU actual-file retrieval succeeds6/6,but facts5/9 and grounded pairs3/8 fail.
-Selected unchanged code:TTL34/34behavior (fenced format),merge3/8,SQL0/20.
-A separate native-thinking replay improves facts7/9 in649.484s,but still corrupts
-Hindi/cache text; it earns no fresh-read credit. GPU37 now qualifies:hi0.469s,
-merge3.703s/~98tok/s with4/8checks. Speed is useful; coding quality remains mixed.
-Actual cache allocations:CPU16K1224MiB/GPU4K306MiB q8;physical growth unmeasured.
-Full12,precision/cache/context/Indic and normal VS Code checks continue. No promotion.
+response-observed29of52;23unobserved and zero expanded checklists complete.
+Six real file reads yield5/9facts/3of8grounded; readable inner tool JSON improves
+that to7/9/5of8 and fixes Hindi/cache text, but precedence still fails.
+GPU OFF coding gives ten numeric task failures, CSV output limit and JS pool
+unscored; no pooled full12. Separate native-ON TTL passes34/34 in66.796s;
+a matched2048thinking-block cap gives5/34 in24.906s. Format still fails.
+Q6 CPU16K greeting takes57.5s under WS5.5; no precision-quality claim.
+Normal Continue visibly returns READY in42.062s main wire. A fresh
+[file check](reports/2026-12-05-qwen3-8b-q4-normal-editor-i02-loop.json)
+loops through four of six required files without a final before its475s
+cancellation; coding/edit/freshness remain pending. Actual q8 capacities include
+CPU16K1224MiB/GPU12K918MiB; physical growth is unmeasured. No promotion.
 
 **Previous reviewed candidate:** [Phi-4-mini Q4/Q6/Q8](docs/tasks/2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md).
 Its nine report areas retain failed/untried conditions; inactive Q6/Q8 were

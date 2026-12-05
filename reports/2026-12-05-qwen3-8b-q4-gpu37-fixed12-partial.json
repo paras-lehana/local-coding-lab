@@ -1,0 +1,1207 @@
+{
+  "schema": "qwen3-8b-gpu37-fixed12-partial-v1",
+  "trained_checkpoint": "Qwen/Qwen3-8B",
+  "roster_id": "M32",
+  "status": "three-prefix-cases-graded-csv-output-limited-eight-unrun",
+  "native_status": "unscored-diagnostic-failure",
+  "started_utc": "2026-12-05T02:03:20.174113+00:00",
+  "finished_utc": "2026-12-05T02:05:28.840826+00:00",
+  "artifact": {
+    "repo": "Qwen/Qwen3-8B-GGUF",
+    "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+    "filename": "Qwen3-8B-Q4_K_M.gguf",
+    "bytes": 5027783488,
+    "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+    "architecture": "qwen3"
+  },
+  "artifact_full_hash_verified": true,
+  "profile": {
+    "model": "qwen3-8b-q4km",
+    "alias": "qwen3-8b-q4km-gpu37-gpukv4k-hard7g-off-lab",
+    "locally_tested": false,
+    "validation_status": "private-prepared-m32-gpu37-no-native-result",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 9,
+    "load_min_commit_available_gib": 10.0,
+    "load_min_vram_free_mib": 6000,
+    "working_set_limit_gib": 5.5,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {
+      "enable_thinking": false
+    },
+    "template_probe": {
+      "contains": [
+        "<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+      ],
+      "excludes": []
+    },
+    "args": [
+      "--device",
+      "CUDA0",
+      "--gpu-layers",
+      "37",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--reasoning",
+      "off",
+      "--reasoning-format",
+      "deepseek",
+      "--predict",
+      "64",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "5"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "existing reviewed Windows Job owner; no public lab.run cap claim",
+      "process_commit_limit_bytes": 7516192768,
+      "job_commit_limit_bytes": 7516192768,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Independent proposed7GiB native cap/10GiB commit; no fit or quality claim.",
+    "m32_private_policy": "m32-cuda37-gpuq8-hard7g"
+  },
+  "command": [
+    "E:\\llm\\runtimes\\b11838-noprefetch-v1\\llama-server.exe",
+    "-m",
+    "E:\\llm\\models\\Qwen3-8B-Q4_K_M.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "qwen3-8b-q4km-gpu37-gpukv4k-hard7g-off-lab",
+    "--parallel",
+    "1",
+    "--device",
+    "CUDA0",
+    "--gpu-layers",
+    "37",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--cpu-mask",
+    "0x5554",
+    "--cpu-strict",
+    "1",
+    "--cpu-mask-batch",
+    "0x5554",
+    "--cpu-strict-batch",
+    "1",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--reasoning",
+    "off",
+    "--reasoning-format",
+    "deepseek",
+    "--predict",
+    "64",
+    "--temp",
+    "0",
+    "--top-p",
+    "1",
+    "--top-k",
+    "0",
+    "--min-p",
+    "0",
+    "--repeat-penalty",
+    "1",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--timeout",
+    "1200",
+    "--metrics",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "5"
+  ],
+  "cohort": "private-m32-cuda37-gpu4kq8-hard7g-off-job600-hi64-full12x2048-phase300-v1",
+  "native_protocol": {
+    "status": "own-m32-native-markers-and-cache-capacity-proved",
+    "markers": [
+      {
+        "name": "endoftext",
+        "text": "<|endoftext|>",
+        "id": 151643
+      },
+      {
+        "name": "im_start",
+        "text": "<|im_start|>",
+        "id": 151644
+      },
+      {
+        "name": "im_end",
+        "text": "<|im_end|>",
+        "id": 151645
+      },
+      {
+        "name": "think_open",
+        "text": "<think>",
+        "id": 151667
+      },
+      {
+        "name": "think_close",
+        "text": "</think>",
+        "id": 151668
+      }
+    ],
+    "source_kv_capacity_bytes": 320864256,
+    "literal_cuda_q8_kv_mib": "306.00",
+    "native_tool_history_probed": false,
+    "actual_file_read": false,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "cuda_placement": {
+      "status": "own-m32-cuda37-gpu4kq8-placement-observed",
+      "cuda_assigned_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "literal_cuda_model_buffer_mib": [
+        "4455.34"
+      ],
+      "literal_cpu_model_buffer_mib": [
+        "333.84"
+      ],
+      "literal_cuda_q8_kv_mib": [
+        "306.00"
+      ],
+      "source_gpu_weight_span_bytes": 4671766528,
+      "source_cpu_embedding_span_bytes": 350060544,
+      "source_output_tied": false,
+      "all_attention_compute_on_gpu_proved": false,
+      "physical_kv_occupied_bytes": null,
+      "physical_kv_growth_bytes": null
+    }
+  },
+  "actual_module_proof": {
+    "status": "observed-cuda",
+    "runtime_modules": [
+      "cublas64_12.dll",
+      "cublasLt64_12.dll",
+      "cudart64_12.dll",
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml-cuda.dll",
+      "ggml-rpc.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcrypt.dll",
+      "bcryptprimitives.dll",
+      "cfgmgr32.dll",
+      "combase.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "cryptnet.dll",
+      "cryptsp.dll",
+      "devobj.dll",
+      "drvstore.dll",
+      "dxcore.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "gpapi.dll",
+      "imagehlp.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msasn1.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "nvapi64.dll",
+      "nvapi64_impl.dll",
+      "nvcuda.dll",
+      "nvcuda64.dll",
+      "nvdiagclt64.dll",
+      "nvdxgdmal64.dll",
+      "nvmessagebus.dll",
+      "nvobjectloader64.dll",
+      "ole32.dll",
+      "oleaut32.dll",
+      "profapi.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "rsaenh.dll",
+      "sechost.dll",
+      "setupapi.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "shlwapi.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "version.dll",
+      "win32u.dll",
+      "windows.storage.dll",
+      "winmm.dll",
+      "wintrust.dll",
+      "wldp.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "cuda_backends": [
+      "ggml-cuda.dll"
+    ],
+    "local_rpc_registration_module_observed": true,
+    "remote_device_use_proved_from_module_inventory": false,
+    "limit": "One owned-process observation; CPU kernels and pinned local RPC registration can coexist with CUDA. CLI/device placement checked separately."
+  },
+  "native_job_receipt": {
+    "schema": "windows-job-stage-v1",
+    "status": "observer-stop",
+    "started_utc": "2026-12-05T02:03:32.756852+00:00",
+    "executable": "E:\\llm\\runtimes\\b11838-noprefetch-v1\\llama-server.exe",
+    "argv_sha256": "4967b511a3b557943b6360258a3102af6a68fa9ade92402fe39cf9315bbcb4ed",
+    "environment_sha256": "b82498062dd72e6275d71c7ef209589be0812e776a9f0e675b2a83b38612ec51",
+    "limits_requested": {
+      "flags": 8968,
+      "process_bytes": 7516192768,
+      "job_bytes": 7516192768,
+      "active_process_limit": 1
+    },
+    "deadline_seconds": 600,
+    "cleanup_deadline_seconds": 15,
+    "resumed": true,
+    "memory_limit_hit": "not-inferred-without-limit-notification",
+    "runtime_or_model_hash_verified_here": false,
+    "global_resource_admission_checked_here": false,
+    "cleanup_errors": [],
+    "limits_before_create": {
+      "flags": 8968,
+      "process_bytes": 7516192768,
+      "job_bytes": 7516192768,
+      "active_process_limit": 1,
+      "peak_process_bytes": 0,
+      "peak_job_bytes": 0
+    },
+    "created_pid": 36400,
+    "identity": {
+      "pid": 36400,
+      "tid": 73228,
+      "creation_filetime_100ns": 134409098127610788,
+      "image_path": "E:\\llm\\runtimes\\b11838-noprefetch-v1\\llama-server.exe",
+      "in_owned_job": true
+    },
+    "limits_before_resume": {
+      "flags": 8968,
+      "process_bytes": 7516192768,
+      "job_bytes": 7516192768,
+      "active_process_limit": 1,
+      "peak_process_bytes": 385024,
+      "peak_job_bytes": 385024
+    },
+    "resume_requested": true,
+    "resume_previous_suspend_count": 1,
+    "stop_reason": "http-qualification-failed",
+    "limits_at_cleanup": {
+      "flags": 8968,
+      "process_bytes": 7516192768,
+      "job_bytes": 7516192768,
+      "active_process_limit": 1,
+      "peak_process_bytes": 5758906368,
+      "peak_job_bytes": 5760073728
+    },
+    "job_termination_requested": true,
+    "owned_job_empty": true,
+    "owned_process_exited": true,
+    "exit_code": 3758096385,
+    "wall_seconds_including_cleanup": 114.26599999999598
+  },
+  "collection": {
+    "schema": "m32-gpu-fixed12-collection-v1",
+    "condition_id": "m32-gpu37-off-fixed-full12-job600-v1",
+    "status": "collection-stopped",
+    "ordered_task_ids": [
+      "intervals",
+      "ttl_lru",
+      "dag",
+      "csv_stream",
+      "schedule",
+      "inventory_fix",
+      "multi_file",
+      "sql_report",
+      "sql_islands",
+      "ts_validation",
+      "js_pool",
+      "js_merge"
+    ],
+    "request_sampling": {
+      "temperature": 0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false
+    },
+    "max_tokens_per_request": 2048,
+    "per_case_phase_seconds": 300,
+    "whole_native_job_seconds": 600,
+    "native_end_not_extended": true,
+    "memory_scope": "Whole native lifetime only;no inherited per-case peaks",
+    "quality_score": null,
+    "full12_score": null,
+    "expanded_checklist_complete": false,
+    "rows": [
+      {
+        "id": "intervals",
+        "order": 1,
+        "directory": "coding/01-intervals",
+        "status": "complete",
+        "reason": null,
+        "quality_score": null,
+        "started_monotonic": 49707.265,
+        "delivery_complete": true,
+        "action_metadata": {
+          "id": "intervals",
+          "configured_phase_seconds": 300,
+          "actual_initial_phase_seconds": 300,
+          "max_tokens_per_request": 2048,
+          "whole_native_job_seconds": 600,
+          "cohort": "private-job600-action-phase300-diagnostic-frozen-questions",
+          "quality_score": null,
+          "full12_score": null,
+          "expanded_checklist_complete": false,
+          "task": "intervals",
+          "suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+          "request_sampling": {
+            "temperature": 0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0,
+            "seed": 73,
+            "cache_prompt": false
+          }
+        },
+        "collection_records": [
+          {
+            "id": "intervals",
+            "max_tokens": 2048,
+            "request_deadline_seconds": 291.3439999999973,
+            "input_tokens": 96,
+            "worker_pid": 41840,
+            "status": "complete",
+            "quality_score": null,
+            "actual_usage": {
+              "completion_tokens": 317,
+              "prompt_tokens": 96,
+              "total_tokens": 413,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "actual_timings": {
+              "cache_n": 0,
+              "prompt_n": 96,
+              "prompt_ms": 362.034,
+              "prompt_per_token_ms": 3.7711875,
+              "prompt_per_second": 265.16846484031885,
+              "predicted_n": 317,
+              "predicted_ms": 3016.094,
+              "predicted_per_token_ms": 9.544601265822784,
+              "predicted_per_second": 104.77127039144005
+            },
+            "benchmark": {
+              "wall_seconds": 3.4059999999954016,
+              "finish_reason": "stop",
+              "first_event_seconds": 0.3899999999994179,
+              "first_content_seconds": 0.3899999999994179,
+              "error": null
+            },
+            "controller_seconds": 5.375,
+            "classification": {
+              "status": "complete",
+              "answer": "```python\ndef subtract_intervals(base, cuts):\n    def normalize(intervals):\n        return [i for i in intervals if i[0] < i[1]]\n\n    base = normalize(base)\n    cuts = normalize(cuts)\n\n    if not base or not cuts:\n        return base\n\n    base.sort()\n    cuts.sort()\n\n    result = []\n    base_ptr = 0\n    cut_ptr = 0\n\n    while base_ptr < len(base) and cut_ptr < len(cuts):\n        b_start, b_end = base[base_ptr]\n        c_start, c_end = cuts[cut_ptr]\n\n        if b_end <= c_start:\n            result.append([b_start, b_end])\n            base_ptr += 1\n        elif c_end <= b_start:\n            cut_ptr += 1\n        else:\n            if b_start < c_start:\n                result.append([b_start, c_start])\n            if c_end < b_end:\n                result.append([c_end, b_end])\n            base_ptr += 1\n            cut_ptr += 1\n\n    while base_ptr < len(base):\n        result.append([base[base_ptr][0], base[base_ptr][1]])\n        base_ptr += 1\n\n    # Merge touching intervals\n    merged = []\n    for interval in result:\n        if not merged or merged[-1][1] < interval[0]:\n            merged.append(interval)\n        else:\n            merged[-1][1] = max(merged[-1][1], interval[1])\n\n    return merged\n```",
+              "finish_reason": "stop",
+              "error": null
+            }
+          }
+        ],
+        "finished_monotonic": 49721.296,
+        "root_output_restored": true
+      },
+      {
+        "id": "ttl_lru",
+        "order": 2,
+        "directory": "coding/02-ttl_lru",
+        "status": "complete",
+        "reason": null,
+        "quality_score": null,
+        "started_monotonic": 49721.296,
+        "delivery_complete": true,
+        "action_metadata": {
+          "id": "ttl_lru",
+          "configured_phase_seconds": 300,
+          "actual_initial_phase_seconds": 300,
+          "max_tokens_per_request": 2048,
+          "whole_native_job_seconds": 600,
+          "cohort": "private-job600-action-phase300-diagnostic-frozen-questions",
+          "quality_score": null,
+          "full12_score": null,
+          "expanded_checklist_complete": false,
+          "task": "ttl_lru",
+          "suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+          "request_sampling": {
+            "temperature": 0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0,
+            "seed": 73,
+            "cache_prompt": false
+          }
+        },
+        "collection_records": [
+          {
+            "id": "ttl_lru",
+            "max_tokens": 2048,
+            "request_deadline_seconds": 291.2960000000021,
+            "input_tokens": 164,
+            "worker_pid": 66144,
+            "status": "complete",
+            "quality_score": null,
+            "actual_usage": {
+              "completion_tokens": 385,
+              "prompt_tokens": 164,
+              "total_tokens": 549,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "actual_timings": {
+              "cache_n": 0,
+              "prompt_n": 164,
+              "prompt_ms": 492.236,
+              "prompt_per_token_ms": 3.001439024390244,
+              "prompt_per_second": 333.1735183936161,
+              "predicted_n": 385,
+              "predicted_ms": 3749.987,
+              "predicted_per_token_ms": 9.765591145833334,
+              "predicted_per_second": 102.40035498789729
+            },
+            "benchmark": {
+              "wall_seconds": 4.296999999998661,
+              "finish_reason": "stop",
+              "first_event_seconds": 0.5469999999986612,
+              "first_content_seconds": 0.5469999999986612,
+              "error": null
+            },
+            "controller_seconds": 6.25,
+            "classification": {
+              "status": "complete",
+              "answer": "```python\nimport time\n\nclass TTLCache:\n    def __init__(self, capacity, ttl, clock):\n        if not isinstance(capacity, int) or capacity <= 0:\n            raise ValueError(\"capacity must be a positive integer\")\n        if not isinstance(ttl, (int, float)) or ttl <= 0:\n            raise ValueError(\"ttl must be a positive number\")\n        if not callable(clock):\n            raise ValueError(\"clock must be a callable\")\n        \n        self.capacity = capacity\n        self.ttl = ttl\n        self.clock = clock\n        self.cache = {}\n        self.order = []\n\n    def _purge_expired(self):\n        now = self.clock()\n        expired_keys = [key for key in self.cache if now >= self.cache[key]['expires']]\n        for key in expired_keys:\n            if key in self.cache:\n                del self.cache[key]\n                self.order.remove(key)\n\n    def put(self, key, value):\n        if not isinstance(key, str):\n            raise ValueError(\"key must be a string\")\n        \n        now = self.clock()\n        self._purge_expired()\n        \n        if len(self.cache) >= self.capacity:\n            if self.order:\n                lru_key = self.order[0]\n                del self.cache[lru_key]\n                self.order.pop(0)\n        \n        self.cache[key] = {\n            'value': value,\n            'expires': now + self.ttl\n        }\n        self.order.append(key)\n        while len(self.order) > self.capacity:\n            self.order.pop(0)\n\n    def get(self, key, default=None):\n        if not isinstance(key, str):\n            raise ValueError(\"key must be a string\")\n        \n        self._purge_expired()\n        \n        if key in self.cache:\n            self.order.remove(key)\n            self.order.append(key)\n            return self.cache[key]['value']\n        return default\n```",
+              "finish_reason": "stop",
+              "error": null
+            }
+          }
+        ],
+        "finished_monotonic": 49736.265,
+        "root_output_restored": true
+      },
+      {
+        "id": "dag",
+        "order": 3,
+        "directory": "coding/03-dag",
+        "status": "complete",
+        "reason": null,
+        "quality_score": null,
+        "started_monotonic": 49736.265,
+        "delivery_complete": true,
+        "action_metadata": {
+          "id": "dag",
+          "configured_phase_seconds": 300,
+          "actual_initial_phase_seconds": 300,
+          "max_tokens_per_request": 2048,
+          "whole_native_job_seconds": 600,
+          "cohort": "private-job600-action-phase300-diagnostic-frozen-questions",
+          "quality_score": null,
+          "full12_score": null,
+          "expanded_checklist_complete": false,
+          "task": "dag",
+          "suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+          "request_sampling": {
+            "temperature": 0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0,
+            "seed": 73,
+            "cache_prompt": false
+          }
+        },
+        "collection_records": [
+          {
+            "id": "dag",
+            "max_tokens": 2048,
+            "request_deadline_seconds": 291.35899999999674,
+            "input_tokens": 98,
+            "worker_pid": 68952,
+            "status": "complete",
+            "quality_score": null,
+            "actual_usage": {
+              "completion_tokens": 273,
+              "prompt_tokens": 98,
+              "total_tokens": 371,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "actual_timings": {
+              "cache_n": 0,
+              "prompt_n": 98,
+              "prompt_ms": 390.26,
+              "prompt_per_token_ms": 3.9822448979591836,
+              "prompt_per_second": 251.11464152103727,
+              "predicted_n": 273,
+              "predicted_ms": 2601.056,
+              "predicted_per_token_ms": 9.562705882352942,
+              "predicted_per_second": 104.57291192500277
+            },
+            "benchmark": {
+              "wall_seconds": 3.0310000000026776,
+              "finish_reason": "stop",
+              "first_event_seconds": 0.4210000000020955,
+              "first_content_seconds": 0.4210000000020955,
+              "error": null
+            },
+            "controller_seconds": 5.014999999999418,
+            "classification": {
+              "status": "complete",
+              "answer": "```python\nfrom collections import defaultdict, deque\n\ndef build_order(deps):\n    # Build the graph and in-degree map\n    graph = defaultdict(list)\n    in_degree = defaultdict(int)\n    \n    # Initialize in_degree and graph\n    for task, prereqs in deps.items():\n        for prereq in prereqs:\n            graph[prereq].append(task)\n            in_degree[task] += 1\n        # Add tasks with no prerequisites\n        if task not in in_degree:\n            in_degree[task] = 0\n    \n    # Initialize the queue with all tasks with in_degree 0\n    queue = deque()\n    for task in in_degree:\n        if in_degree[task] == 0:\n            queue.append(task)\n    \n    # Sort the queue to ensure lexicographical order\n    queue = sorted(queue)\n    \n    result = []\n    while queue:\n        current = queue.popleft()\n        result.append(current)\n        for neighbor in graph[current]:\n            in_degree[neighbor] -= 1\n            if in_degree[neighbor] == 0:\n                queue.append(neighbor)\n                # Maintain sorted order\n                queue = sorted(queue)\n    \n    # Check for cycles\n    if len(result) != len(in_degree):\n        raise ValueError(\"Cycle detected in dependencies\")\n    \n    return result\n```",
+              "finish_reason": "stop",
+              "error": null
+            }
+          }
+        ],
+        "finished_monotonic": 49749.921,
+        "root_output_restored": true
+      },
+      {
+        "id": "csv_stream",
+        "order": 4,
+        "directory": "coding/04-csv_stream",
+        "status": "collection-failed",
+        "reason": null,
+        "quality_score": null,
+        "started_monotonic": 49749.921,
+        "delivery_complete": false,
+        "error": {
+          "type": "ValueError",
+          "reason": "No completed final response"
+        },
+        "action_metadata": {
+          "id": "csv_stream",
+          "configured_phase_seconds": 300,
+          "actual_initial_phase_seconds": 300,
+          "max_tokens_per_request": 2048,
+          "whole_native_job_seconds": 600,
+          "cohort": "private-job600-action-phase300-diagnostic-frozen-questions",
+          "quality_score": null,
+          "full12_score": null,
+          "expanded_checklist_complete": false,
+          "task": "csv_stream",
+          "suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+          "request_sampling": {
+            "temperature": 0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0,
+            "seed": 73,
+            "cache_prompt": false
+          }
+        },
+        "collection_records": [
+          {
+            "id": "csv_stream",
+            "max_tokens": 2048,
+            "request_deadline_seconds": 290.95300000000134,
+            "input_tokens": 169,
+            "worker_pid": 72612,
+            "status": "collecting",
+            "quality_score": null
+          }
+        ],
+        "finished_monotonic": 49779.968,
+        "root_output_restored": true
+      },
+      {
+        "id": "schedule",
+        "order": 5,
+        "directory": "coding/05-schedule",
+        "status": "not-run",
+        "reason": "earlier-collection-stop",
+        "quality_score": null
+      },
+      {
+        "id": "inventory_fix",
+        "order": 6,
+        "directory": "coding/06-inventory_fix",
+        "status": "not-run",
+        "reason": "earlier-collection-stop",
+        "quality_score": null
+      },
+      {
+        "id": "multi_file",
+        "order": 7,
+        "directory": "coding/07-multi_file",
+        "status": "not-run",
+        "reason": "earlier-collection-stop",
+        "quality_score": null
+      },
+      {
+        "id": "sql_report",
+        "order": 8,
+        "directory": "coding/08-sql_report",
+        "status": "not-run",
+        "reason": "earlier-collection-stop",
+        "quality_score": null
+      },
+      {
+        "id": "sql_islands",
+        "order": 9,
+        "directory": "coding/09-sql_islands",
+        "status": "not-run",
+        "reason": "earlier-collection-stop",
+        "quality_score": null
+      },
+      {
+        "id": "ts_validation",
+        "order": 10,
+        "directory": "coding/10-ts_validation",
+        "status": "not-run",
+        "reason": "earlier-collection-stop",
+        "quality_score": null
+      },
+      {
+        "id": "js_pool",
+        "order": 11,
+        "directory": "coding/11-js_pool",
+        "status": "not-run",
+        "reason": "earlier-collection-stop",
+        "quality_score": null
+      },
+      {
+        "id": "js_merge",
+        "order": 12,
+        "directory": "coding/12-js_merge",
+        "status": "not-run",
+        "reason": "earlier-collection-stop",
+        "quality_score": null
+      }
+    ],
+    "all_cases_delivered": false,
+    "delivery_completed": 3,
+    "error": {
+      "type": "ValueError",
+      "reason": "No completed final response"
+    }
+  },
+  "tasks": [
+    {
+      "task": "intervals",
+      "language": "python",
+      "expected_frozen_checks": 105,
+      "task_pass": false,
+      "checks_passed": 57,
+      "checks_run": 105,
+      "collection_status": "complete",
+      "directory": "coding/01-intervals",
+      "status": "graded",
+      "source_sha256": "0975ac86bcc94343865c84f68ff29eec8373c27cbe0d453fbd8a9d5966810575",
+      "selection": {
+        "kind": "fence",
+        "index": 0
+      },
+      "evidence_sha256": {
+        "fixed-action.json": "9716c9334715cc854948682847e7debe1b8b2b149ef064f0a2c6016d0abc1805",
+        "frozen-suite.py": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+        "intervals.input.json": "d8bf66351aebedb0b00ae5f396665dc67b19f575765a93d444b8b85548d2e62a",
+        "intervals.request.json": "5469c8c2a5df596e6db59580a061301da6d088aebbf7536e882d3831f504e540",
+        "intervals.response.json": "a0e2a882509d14c4a86d58455e11697c01f96a3442fdd9240da3f997bd4c0b21",
+        "intervals.delivery.json": "03e77cfbe6109517a4f5c7a7c6661d1b2d46c98563b3f1ce09a209808dfe4384",
+        "intervals.request.events.jsonl": "e5c88825a82e8c1bc9021ef7ef00fb9ab8d303b3e47be599006786224bf07bb5",
+        "intervals.request.worker.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "original_finish_reason": "stop",
+      "all_frozen_checks_reached": true,
+      "isolated_status": "exited",
+      "isolated_returncode": 0,
+      "actual_limits": {
+        "address_space_mib": 768,
+        "cpu_seconds": 20,
+        "wall_seconds": 40
+      },
+      "outcome_sha256": "28f4663121c22e75900c28f918afb3ceb9361b70b0170316cfcc773eda161492",
+      "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "actual_usage": {
+        "completion_tokens": 317,
+        "prompt_tokens": 96,
+        "total_tokens": 413,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 96,
+        "prompt_ms": 362.034,
+        "prompt_per_token_ms": 3.7711875,
+        "prompt_per_second": 265.16846484031885,
+        "predicted_n": 317,
+        "predicted_ms": 3016.094,
+        "predicted_per_token_ms": 9.544601265822784,
+        "predicted_per_second": 104.77127039144005
+      },
+      "wire": {
+        "wall_seconds": 3.4059999999954016,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.3899999999994179,
+        "first_content_seconds": 0.3899999999994179,
+        "error": null
+      }
+    },
+    {
+      "task": "ttl_lru",
+      "language": "python",
+      "expected_frozen_checks": 34,
+      "task_pass": false,
+      "checks_passed": 4,
+      "checks_run": 34,
+      "collection_status": "complete",
+      "directory": "coding/02-ttl_lru",
+      "status": "graded",
+      "source_sha256": "2d58f84719a26f46e89923ebb0f52bf6063efd17e680ea2bd8da5f7fc0e776c7",
+      "selection": {
+        "kind": "fence",
+        "index": 0
+      },
+      "evidence_sha256": {
+        "fixed-action.json": "dbe756831e90412c4911f7d57e9c5ea23e078fa19e543a79d30de6576e16ace7",
+        "frozen-suite.py": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+        "ttl_lru.input.json": "04c64f3c5fce69e887201fa2a01868c92123b541874e9800a18590dded14c147",
+        "ttl_lru.request.json": "692312d36910cc5c8145afe27fa3a02f46f94bc10630741d092df97dd828ec15",
+        "ttl_lru.response.json": "33f3e1cb871d18dabb2a0258556460ae5d3733ca7c97c2459153be0b6adc6a08",
+        "ttl_lru.delivery.json": "6bb91256185753a3af7cb4f13b960e53533a348458442e3d8d344c59f8d32072",
+        "ttl_lru.request.events.jsonl": "c145fd392188ab28e715927431d537068be948981331754d00690232e09a8399",
+        "ttl_lru.request.worker.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "original_finish_reason": "stop",
+      "all_frozen_checks_reached": true,
+      "isolated_status": "exited",
+      "isolated_returncode": 0,
+      "actual_limits": {
+        "address_space_mib": 768,
+        "cpu_seconds": 20,
+        "wall_seconds": 40
+      },
+      "outcome_sha256": "02f940351921b6ab2299734fd5ac393bb6adb222332143288e7f953e55d34c0f",
+      "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "actual_usage": {
+        "completion_tokens": 385,
+        "prompt_tokens": 164,
+        "total_tokens": 549,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 164,
+        "prompt_ms": 492.236,
+        "prompt_per_token_ms": 3.001439024390244,
+        "prompt_per_second": 333.1735183936161,
+        "predicted_n": 385,
+        "predicted_ms": 3749.987,
+        "predicted_per_token_ms": 9.765591145833334,
+        "predicted_per_second": 102.40035498789729
+      },
+      "wire": {
+        "wall_seconds": 4.296999999998661,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.5469999999986612,
+        "first_content_seconds": 0.5469999999986612,
+        "error": null
+      }
+    },
+    {
+      "task": "dag",
+      "language": "python",
+      "expected_frozen_checks": 64,
+      "task_pass": false,
+      "checks_passed": 12,
+      "checks_run": 64,
+      "collection_status": "complete",
+      "directory": "coding/03-dag",
+      "status": "graded",
+      "source_sha256": "8fe0e2c8460f2ea7e35e4f3b3c4d30727e8934420add004ac3bf5a093b002929",
+      "selection": {
+        "kind": "fence",
+        "index": 0
+      },
+      "evidence_sha256": {
+        "fixed-action.json": "9bb297079a6a7024c93a343e5b1fd8e33b51ca4b94fd1582e19dde09578be6e9",
+        "frozen-suite.py": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+        "dag.input.json": "fbfd5a1804217a362f53fb6218d76c3211759ceff0ba999428810ff73ddcbcc7",
+        "dag.request.json": "449b971fc411e2fc588b3e495cc776cad1b8be25eb0aead8bfb66020b127b4be",
+        "dag.response.json": "f3b18e61f3b758f6973e329689dd0493e8226226176b1895928e2cdb0c5cd65e",
+        "dag.delivery.json": "e2eecc6ba1478d6be0dd9769e66c9379ec47b8034696601800290f2d82439739",
+        "dag.request.events.jsonl": "63f5bb61f9e1a207ab9271b572e266faa50d53ec8784f394ac705ad775d9238c",
+        "dag.request.worker.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "original_finish_reason": "stop",
+      "all_frozen_checks_reached": true,
+      "isolated_status": "exited",
+      "isolated_returncode": 0,
+      "actual_limits": {
+        "address_space_mib": 768,
+        "cpu_seconds": 20,
+        "wall_seconds": 40
+      },
+      "outcome_sha256": "57512d7ed19c7beaa4d266793eb6e1a73d004749f0cf626bff8fc41a0ad0ff05",
+      "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "actual_usage": {
+        "completion_tokens": 273,
+        "prompt_tokens": 98,
+        "total_tokens": 371,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 98,
+        "prompt_ms": 390.26,
+        "prompt_per_token_ms": 3.9822448979591836,
+        "prompt_per_second": 251.11464152103727,
+        "predicted_n": 273,
+        "predicted_ms": 2601.056,
+        "predicted_per_token_ms": 9.562705882352942,
+        "predicted_per_second": 104.57291192500277
+      },
+      "wire": {
+        "wall_seconds": 3.0310000000026776,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.4210000000020955,
+        "first_content_seconds": 0.4210000000020955,
+        "error": null
+      }
+    },
+    {
+      "task": "csv_stream",
+      "language": "python",
+      "expected_frozen_checks": 120,
+      "task_pass": null,
+      "checks_passed": null,
+      "checks_run": null,
+      "collection_status": "collection-failed",
+      "directory": "coding/04-csv_stream",
+      "status": "unscored-output-limit",
+      "evidence_sha256": {
+        "fixed-action.json": "ef7adaf2c5a4fab41a3a71299e22c3de51668874d481ff05667f58b285162293",
+        "frozen-suite.py": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+        "csv_stream.input.json": "6fb0539358041020e7003f5a8ed5beb056f06e05015083eefa6d123915d11404",
+        "csv_stream.request.json": "e1b953a20d42ee1821d5517d5a26dbf5bda8a4b01bf9f58ceecd3c908d18d270",
+        "csv_stream.response.json": "74076ce3d10257f243756fbe1929d52751c95fab2622b45861be0777e025ebf2",
+        "csv_stream.request.events.jsonl": "2bf26698a54546a0f1e9e63efc2490ce2c6916e53c9203ccd3da8fa5c4f9d79f",
+        "csv_stream.request.worker.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "actual_usage": {
+        "completion_tokens": 2048,
+        "prompt_tokens": 169,
+        "total_tokens": 2217,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 169,
+        "prompt_ms": 352.36,
+        "prompt_per_token_ms": 2.0849704142011833,
+        "prompt_per_second": 479.6231127256215,
+        "predicted_n": 2048,
+        "predicted_ms": 20275.695,
+        "predicted_per_token_ms": 9.905078163165609,
+        "predicted_per_second": 100.95831486910807
+      },
+      "wire": {
+        "wall_seconds": 20.67199999999866,
+        "finish_reason": "length",
+        "first_event_seconds": 0.39099999999598367,
+        "first_content_seconds": 0.39099999999598367,
+        "error": null
+      }
+    },
+    {
+      "task": "schedule",
+      "language": "python",
+      "expected_frozen_checks": 61,
+      "task_pass": null,
+      "checks_passed": null,
+      "checks_run": null,
+      "collection_status": "not-run",
+      "directory": "coding/05-schedule",
+      "status": "not-collected",
+      "evidence_sha256": {}
+    },
+    {
+      "task": "inventory_fix",
+      "language": "python",
+      "expected_frozen_checks": 10,
+      "task_pass": null,
+      "checks_passed": null,
+      "checks_run": null,
+      "collection_status": "not-run",
+      "directory": "coding/06-inventory_fix",
+      "status": "not-collected",
+      "evidence_sha256": {}
+    },
+    {
+      "task": "multi_file",
+      "language": "multifile",
+      "expected_frozen_checks": 15,
+      "task_pass": null,
+      "checks_passed": null,
+      "checks_run": null,
+      "collection_status": "not-run",
+      "directory": "coding/07-multi_file",
+      "status": "not-collected",
+      "evidence_sha256": {}
+    },
+    {
+      "task": "sql_report",
+      "language": "sql",
+      "expected_frozen_checks": 20,
+      "task_pass": null,
+      "checks_passed": null,
+      "checks_run": null,
+      "collection_status": "not-run",
+      "directory": "coding/08-sql_report",
+      "status": "not-collected",
+      "evidence_sha256": {}
+    },
+    {
+      "task": "sql_islands",
+      "language": "sql",
+      "expected_frozen_checks": 20,
+      "task_pass": null,
+      "checks_passed": null,
+      "checks_run": null,
+      "collection_status": "not-run",
+      "directory": "coding/09-sql_islands",
+      "status": "not-collected",
+      "evidence_sha256": {}
+    },
+    {
+      "task": "ts_validation",
+      "language": "typescript",
+      "expected_frozen_checks": 26,
+      "task_pass": null,
+      "checks_passed": null,
+      "checks_run": null,
+      "collection_status": "not-run",
+      "directory": "coding/10-ts_validation",
+      "status": "not-collected",
+      "evidence_sha256": {}
+    },
+    {
+      "task": "js_pool",
+      "language": "javascript",
+      "expected_frozen_checks": 11,
+      "task_pass": null,
+      "checks_passed": null,
+      "checks_run": null,
+      "collection_status": "not-run",
+      "directory": "coding/11-js_pool",
+      "status": "not-collected",
+      "evidence_sha256": {}
+    },
+    {
+      "task": "js_merge",
+      "language": "javascript",
+      "expected_frozen_checks": 8,
+      "task_pass": null,
+      "checks_passed": null,
+      "checks_run": null,
+      "collection_status": "not-run",
+      "directory": "coding/12-js_merge",
+      "status": "not-collected",
+      "evidence_sha256": {}
+    }
+  ],
+  "native_source_review_sha256": "e13c7c2351c83befa8c8767d52614b0517f6f8e703cc99aac42f1318c85c51c3",
+  "native_authorization_sha256": "208d78eed821765c9081d892d901f2aaa3c2b878d7f8a42288e40e7ff5f1632c",
+  "grader_review_sha256": "2b9f25dabc2833f3b8a2ae38253bc81f3fcb0d25e0b6ffb85c4640936ce416a7",
+  "isolated_grade_report_sha256": "781eea67d74039bb0ea32c2a8f6b4f119a311363fade6dc5f8e5a5c1640631cc",
+  "ttl_payload_matches_cpu_excluding_model_alias": true,
+  "generated_ttl_source_matches_cpu": false,
+  "comparison_is_pure_kv": false,
+  "memory": {
+    "scope": "Whole native lifetime only; no per-case peak inference",
+    "samples": 49,
+    "peak_working_set_gib": 4.802013397216797,
+    "peak_private_gib": 5.363399505615234,
+    "minimum_ram_free_gib": 6.814174652099609,
+    "minimum_commit_available_gib": 14.774433135986328,
+    "minimum_vram_free_mib": 1363.0,
+    "maximum_gpu_c": 55.28,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null
+  },
+  "additional_trained_identities": 0,
+  "full_twelve_score": null,
+  "weighted_campaign_score": null,
+  "expanded_checklist_complete": false,
+  "production_promoted": false,
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "new_monitored_hardware_event": false,
+  "evidence_sha256": {
+    "qualification.json": "98cc0267fc6fc605421ff7ce5c73bad6a86a13b9442bb3bc3a3532214a0fb1ba",
+    "native/receipt.json": "c1d950b4a56459c3ccbb6051257e3befcf323573bec1415b730c9782d36242e7",
+    "full12-collection.json": "9d2125626972c1a2960bc026a296868076e2af48de625b15eab1ff70c2c40b22",
+    "module-observations.jsonl": "db1571671ada72e1698add22ec10d2ae54845ef5450ad36e296c85c9003f7bc3",
+    "memory.jsonl": "33a808bf509a373ae124539aae46f487b70bc6960ce1ce8e52f9431a5c7517bd",
+    "native/process.log": "418861bd20502b2b2bc774a2fdc9bd1d58e4dbb7df6d5b516704323a2b4f0bdd"
+  },
+  "exporter_sha256": "e54c9f207681692e36c76b7d2d635b37ac0bff4e92d2d897a4f3fe7cd82f9864",
+  "limitations": [
+    "Three complete originals graded unchanged; no candidate repair or host execution.",
+    "CSV has a length-limited response, not a scored syntax/logic failure.",
+    "Eight untouched questions require a separately reviewed tail condition.",
+    "CPU/GPU TTL payloads agree except alias, but runtime, placement, context and generated programs differ.",
+    "Earlier CPU TTL34/34 and first GPU merge4/8 stay separate; no pooled full12 score."
+  ]
+}

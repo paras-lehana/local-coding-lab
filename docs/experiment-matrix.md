@@ -1,12 +1,27 @@
 # Experiment coverage index
 
+Further03:48UTC: [normal Continue I02](../reports/2026-12-05-qwen3-8b-q4-normal-editor-i02-loop.json)
+actually performs nine successful reads/four unique paths, cycles policy files
+and skips hidden routers. No final before original cancellation475.345s; score
+null. Last complete input2423/cached2289 is below16K, so this does not prove
+context exhaustion. Clean empty/exited Job/no new event. Coding/freshness pending.
+
 5December current M32 checkpoint: [Qwen3-8B report](tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md).
-Observed29/52,23unobserved,0expanded-complete. Actual files6/6 but facts5/9 and
-grounded pairs3/8;TTL34/34behavior (separate fence violation),merge3/8,SQL0/20.
-Separate native-ON supplied-history facts7/9/paths8/8/grounded6/8 in649.484s;
-no new discovery. GPU37 actual4455.34MiB weights/306MiB q8 cache,hi0.469s and
-merge3.703s at98.37tok/s,4/8checks. CPU16K cache1224MiB. Full12 and other
-model/checklist work continue; no selection or aggregate coding score.
+Observed29/52,23unobserved,0expanded-complete. Six real file reads originally
+yield5/9facts/3of8grounded; [readable inner-tool JSON](../reports/2026-12-05-qwen3-8b-q4-readable-tool-file.json)
+gives7/9/5of8, exact Hindi/cache text, but precedence/citation rules still fail.
+[OFF GPU partial12](../reports/2026-12-05-qwen3-8b-q4-gpu37-fixed12-partial.json)
+and [tail8](../reports/2026-12-05-qwen3-8b-q4-gpu37-tail8.json) retain10numeric
+task failures, CSV length and JS pool unscored; no combined full12 score.
+[ON12K TTL](../reports/2026-12-05-qwen3-8b-q4-gpu37-12k-native-on-ttl.json)
+passes34/34 in66.796s; [matched thinking cap2048](../reports/2026-12-05-qwen3-8b-q4-thinking-budget2048-ttl.json)
+gives5/34 in24.906s. Both retain format failure; no high/ultra tier.
+[Q6 CPU16K hi](../reports/2026-12-05-qwen3-8b-q6-cpu16k-hi.json) is57.5s under
+WS5.5, not code-quality evidence. [Normal Continue I01](../reports/2026-12-05-qwen3-8b-q4-normal-editor-i01.json)
+visibly returns READY in42.062s main wire, separate title4.5s; window expires,
+I02 unsubmitted/null. Source/code/edit/freshness, Q6 largerWS, long context and
+Indic remain pending. CUDAq8 allocations306MiB4K/918MiB12K are capacities,
+not measured physical growth. No production selection or complete model score.
 New M32 rows await a separate canonical ledger import;863configs/728seals
 are the existing Phi-final table snapshot, not a count of these new results.
 

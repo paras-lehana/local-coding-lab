@@ -1,0 +1,473 @@
+{
+  "schema": "qwen3-8b-gpu12k-nativeon-budget2048-ttl-v1",
+  "model_id": "qwen3-8b-q4km",
+  "status": "engine-protocol-complete-intentional-owned-job-stop",
+  "artifact": {
+    "repo": "Qwen/Qwen3-8B-GGUF",
+    "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+    "filename": "Qwen3-8B-Q4_K_M.gguf",
+    "bytes": 5027783488,
+    "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+    "architecture": "qwen3"
+  },
+  "header_sha256": "3b02eb6bc6dab1c0b89352af6139057b111a7fc49e469b885fa11b95f310db6c",
+  "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361",
+  "artifact_full_hash_verified": true,
+  "started_utc": "2026-12-05T03:04:52.190192+00:00",
+  "finished_utc": "2026-12-05T03:06:24.465871+00:00",
+  "profile": {
+    "model": "qwen3-8b-q4km",
+    "alias": "qwen3-8b-q4km-gpu37-gpukv12k-hard7g-on-ttl-lab",
+    "locally_tested": false,
+    "validation_status": "private-prepared-m32-gpu37-no-native-result",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 9,
+    "load_min_commit_available_gib": 10.0,
+    "load_min_vram_free_mib": 6100,
+    "working_set_limit_gib": 5.5,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {
+      "enable_thinking": true
+    },
+    "template_probe": {
+      "contains": [
+        "<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n"
+      ],
+      "excludes": []
+    },
+    "args": [
+      "--device",
+      "CUDA0",
+      "--gpu-layers",
+      "37",
+      "--ctx-size",
+      "12288",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--reasoning",
+      "on",
+      "--reasoning-format",
+      "deepseek",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "5"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "existing reviewed Windows Job owner; no public lab.run cap claim",
+      "process_commit_limit_bytes": 7516192768,
+      "job_commit_limit_bytes": 7516192768,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 1024,
+      "one_context_max_tokens": 8192,
+      "root_approved": false
+    },
+    "note": "Independent proposed7GiB native cap/10GiB commit; no fit or quality claim.",
+    "m32_private_policy": "m32-cuda37-gpuq8-12k-on-hard7g"
+  },
+  "cohort": "private-m32-gpu37-12k-nativeon-budget2048-publisher-job600-hi1024-ttl8192-phase300-v1",
+  "native_protocol": {
+    "status": "own-m32-native-markers-and-cache-capacity-proved",
+    "markers": [
+      {
+        "name": "endoftext",
+        "text": "<|endoftext|>",
+        "id": 151643
+      },
+      {
+        "name": "im_start",
+        "text": "<|im_start|>",
+        "id": 151644
+      },
+      {
+        "name": "im_end",
+        "text": "<|im_end|>",
+        "id": 151645
+      },
+      {
+        "name": "think_open",
+        "text": "<think>",
+        "id": 151667
+      },
+      {
+        "name": "think_close",
+        "text": "</think>",
+        "id": 151668
+      }
+    ],
+    "source_kv_capacity_bytes": 962592768,
+    "literal_cuda_q8_kv_mib": "918.00",
+    "native_tool_history_probed": false,
+    "actual_file_read": false,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "cuda_placement": {
+      "status": "own-m32-cuda37-gpu12kq8-placement-observed",
+      "cuda_assigned_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "literal_cuda_model_buffer_mib": [
+        "4455.34"
+      ],
+      "literal_cpu_model_buffer_mib": [
+        "333.84"
+      ],
+      "literal_cuda_q8_kv_mib": [
+        "918.00"
+      ],
+      "source_gpu_weight_span_bytes": 4671766528,
+      "source_cpu_embedding_span_bytes": 350060544,
+      "source_output_tied": false,
+      "all_attention_compute_on_gpu_proved": false,
+      "physical_kv_occupied_bytes": null,
+      "physical_kv_growth_bytes": null
+    }
+  },
+  "actual_cuda_module_proof": {
+    "status": "observed-cuda",
+    "runtime_modules": [
+      "cublas64_12.dll",
+      "cublasLt64_12.dll",
+      "cudart64_12.dll",
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml-cuda.dll",
+      "ggml-rpc.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcrypt.dll",
+      "bcryptprimitives.dll",
+      "cfgmgr32.dll",
+      "combase.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "cryptnet.dll",
+      "cryptsp.dll",
+      "devobj.dll",
+      "drvstore.dll",
+      "dxcore.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "gpapi.dll",
+      "imagehlp.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msasn1.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "nvapi64.dll",
+      "nvapi64_impl.dll",
+      "nvcuda.dll",
+      "nvcuda64.dll",
+      "nvdiagclt64.dll",
+      "nvdxgdmal64.dll",
+      "nvmessagebus.dll",
+      "nvobjectloader64.dll",
+      "ole32.dll",
+      "oleaut32.dll",
+      "profapi.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "rsaenh.dll",
+      "sechost.dll",
+      "setupapi.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "shlwapi.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "version.dll",
+      "win32u.dll",
+      "windows.storage.dll",
+      "winmm.dll",
+      "wintrust.dll",
+      "wldp.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "cuda_backends": [
+      "ggml-cuda.dll"
+    ],
+    "local_rpc_registration_module_observed": true,
+    "remote_device_use_proved_from_module_inventory": false,
+    "limit": "One owned-process observation; CPU kernels and pinned local RPC registration can coexist with CUDA. CLI/device placement checked separately."
+  },
+  "native_process_and_job_commit_limit_bytes": 7516192768,
+  "working_set_limit_gib": 5.5,
+  "whole_native_deadline_seconds": 600,
+  "action_phase_seconds": 300,
+  "native_source_review_sha256": "8836459bc38a4b03b6c821b016e3e5c155d0115ac86e6c5c4d9d9b80d06daf27",
+  "native_authorization_sha256": "3ae9718dbdf61a35d05052450cec581fbd21c45b9288a52b7f5bc97f41399f80",
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "new_monitored_hardware_event": false,
+  "historical_incident_claimed_fixed": false,
+  "candidate_executed_on_windows": false,
+  "frozen_full12_score": null,
+  "weighted_score": null,
+  "expanded_checklist_complete": false,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "memory": {
+    "scope": "whole native lifetime; system VRAM includes other applications",
+    "samples": 34,
+    "working_set_peak_gib": 4.7989959716796875,
+    "private_commit_peak_gib": 6.031501770019531,
+    "free_ram_min_gib": 4.616489410400391,
+    "available_commit_min_gib": 11.863494873046875,
+    "free_device_vram_min_mib": 1080.0,
+    "gpu_temperature_max_c": 53.91
+  },
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu12k-on-ttl-budget2048-run-root-ay-a/qualification.json",
+      "sha256": "b58145025c14597f662a0b60d2d7e501959e3ad4556d0dea27322aac93fa47de"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu12k-on-ttl-budget2048-run-root-ay-a/native/receipt.json",
+      "sha256": "ca8a926cda7b795c1c3be98cfb4620035d2bee5e3d24ff43705a9d505c020c94"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu12k-on-ttl-budget2048-run-root-ay-a/memory.jsonl",
+      "sha256": "7e168aa918a4743cf9fee91bf9c922607be68faa565b34052cb29995f7e073e3"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu12k-on-ttl-budget2048-run-root-ay-a/module-observations.jsonl",
+      "sha256": "1cc55c3123a36527d0d84f11e08b4673b1acb457d08de79fe0a210b50e829c99"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu12k-on-ttl-budget2048-run-root-ay-a/working-set-applied.json",
+      "sha256": "afc287b9525dc134a4026da8f7c7019e0ee5e531a93dbe029f09064f7b26462f"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu12k-on-ttl-budget2048-grade-root-ay-a/grade.json",
+      "sha256": "d0e27be5d650b7ec45dafeea718be49ca7208a5d2057ce3208301ffb05973141"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu12k-on-ttl-budget2048-grade-root-ay-a/probe.json",
+      "sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu12k-on-ttl-budget2048-grade-root-ay-a/outcome.json",
+      "sha256": "82fd32d9b08ab7482a33ff584c20158bf3478c8720622e4c3ba8117eda573213"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu12k-on-ttl-budget2048-grade-root-ay-a/whole-source-review.json",
+      "sha256": "8e84edc4d40206fc0233d7cc139c92b4615cf1d5c1f58c526354762108185c7f"
+    }
+  ],
+  "condition_id": "m32-gpu12k-nativeon-reasoning-budget2048-ttl-v1",
+  "thinking_enabled": true,
+  "trained_effort_tier": null,
+  "reasoning_budget_tokens": 2048,
+  "max_tokens_per_request": 8192,
+  "actual_hi_and_ttl_payloads_equal_parent_except_budget": true,
+  "native_budget_exhaustion_observed": true,
+  "native_budget_enforcement_trace": [
+    {
+      "line": 51253,
+      "text": "1.09.855.505 I cmn  common_reaso: budget exhausted, forcing end sequence"
+    },
+    {
+      "line": 51278,
+      "text": "1.09.866.141 I cmn  common_reaso: forced sequence complete, done"
+    }
+  ],
+  "native_budget_scope": "per thinking block; UTF8/end-tag overhead and rearming possible",
+  "hi": {
+    "usage": {
+      "completion_tokens": 108,
+      "prompt_tokens": 9,
+      "total_tokens": 117,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "benchmark": {
+      "wall_seconds": 1.3590000000040163,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.31300000000192085,
+      "first_content_seconds": 1.25,
+      "error": null
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 9,
+      "prompt_ms": 277.531,
+      "prompt_per_token_ms": 30.83677777777778,
+      "prompt_per_second": 32.42880975458597,
+      "predicted_n": 108,
+      "predicted_ms": 1039.505,
+      "predicted_per_token_ms": 9.715000000000002,
+      "predicted_per_second": 102.93360782295417
+    },
+    "original_response": {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu12k-on-ttl-budget2048-run-root-ay-a/hi-cold.response.json",
+      "sha256": "d291bca36d5b6dda932c08792329cdaf7dc5779a52193bccac692469dfdb4f34"
+    },
+    "final_content_characters": 36,
+    "reasoning_characters": 400
+  },
+  "ttl": {
+    "usage": {
+      "completion_tokens": 2459,
+      "prompt_tokens": 160,
+      "total_tokens": 2619,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "benchmark": {
+      "wall_seconds": 24.906000000002678,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.375,
+      "first_content_seconds": 20.656000000002678,
+      "error": null
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 160,
+      "prompt_ms": 330.501,
+      "prompt_per_token_ms": 2.06563125,
+      "prompt_per_second": 484.1135125158472,
+      "predicted_n": 2459,
+      "predicted_ms": 24529.603,
+      "predicted_per_token_ms": 9.979496745321399,
+      "predicted_per_second": 100.20545379393218
+    },
+    "original_response": {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu12k-on-ttl-budget2048-run-root-ay-a/ttl_lru.response.json",
+      "sha256": "dc1b3e0c2dafe0d449b54bbddbec578b345f59d51628b38505cde1eb7c97bcc3"
+    },
+    "final_content_characters": 1940,
+    "reasoning_characters": 9065
+  },
+  "isolated_grade": {
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 5,
+    "checks_run": 34,
+    "all_frozen_checks_reached": true
+  },
+  "namespace_probe_pass": true,
+  "candidate_repaired": false,
+  "output_format_pass": false,
+  "matched_unbounded_parent_report": "reports/2026-12-05-qwen3-8b-q4-gpu37-12k-native-on-ttl.json",
+  "parent_ttl_wire_seconds": 66.796,
+  "parent_ttl_frozen_checks_passed": 34,
+  "finding": "Shorter forced-thinking response loses existing-key value updates and fails29frozen behavior checks.",
+  "limitations": [
+    "One seeded finite pair; no universal model ranking or trained high/ultra effort scale.",
+    "Faster output is not a quality improvement; raw reasoning remains private."
+  ]
+}

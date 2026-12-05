@@ -2,6 +2,31 @@
 
 ## 5 December: Qwen3-8B measured corrections
 
+Further03:48UTC: [normal Continue I02](reports/2026-12-05-qwen3-8b-q4-normal-editor-i02-loop.json)
+performs nine successful reads but only four unique required paths, repeatedly
+cycling runtime/host/local policy and skipping the hidden instruction routers.
+Ten model requests finish; the next is interrupted at the original finite
+window,475.345s after workflow start. There is no final answer or numeric
+accuracy score. The last complete input is2423tokens in a16K server, with2289
+cached tokens: this is observed routing failure despite prefix reuse, not
+evidence that context capacity is full. The displayed connection error follows
+the owned timed cancellation. No new monitored event; clean empty/exited Job.
+
+Later03:28UTC checkpoint; earlier rows below preserve their original cutoff.
+
+| Claim / question | New sealed evidence | What matters / limitation | Next |
+|---|---|---|---|
+| A fast complete answer proves correct coding | [GPU partial12](reports/2026-12-05-qwen3-8b-q4-gpu37-fixed12-partial.json) and [fresh tail8](reports/2026-12-05-qwen3-8b-q4-gpu37-tail8.json):10numeric whole-task failures; CSV length; pool unscored | Pool exits0 without grading JSON; source never resolves its empty promise. TS3/26 includes TS2322/TS2339. Preserve nulls and no merged full12 score | Reviewed finite code/precision controls; no automatic promotion |
+| Shorter thinking keeps the same accuracy | [Uncapped ON TTL](reports/2026-12-05-qwen3-8b-q4-gpu37-12k-native-on-ttl.json)34/34 in66.796s versus [matched2048-block cap](reports/2026-12-05-qwen3-8b-q4-thinking-budget2048-ttl.json)5/34 in24.906s | Actual payloads differ only by budget; native forced-end observed. One seeded pair, not a universal trained effort scale. Both fail raw-source format | Retain both outcomes; real instruction-heavy checks still needed |
+| Unicode escaping explains every instruction error | [Readable inner tool JSON](reports/2026-12-05-qwen3-8b-q4-readable-tool-file.json):same six decoded files, facts7/9 and grounded5/8; Hindi/cache become exact | Original5/9/3of8 stays immutable. Zero/false precedence, service/absence citation and sorted inventory still fail | More source-grounded reasoning and actual editor file checks |
+| Higher precision is automatically a useful upgrade | [Own Q6 CPU16K hi](reports/2026-12-05-qwen3-8b-q6-cpu16k-hi.json):57.5s, WS5.5,1224MiB CPUq8 | File plus KV exceeds imposed WS forecast; SSD traffic/full residency unproved. No Q6 coding score or new trained identity | Separate larger-WS/precision conditions; no quality promise |
+| Editor greeting passes the whole integration | [Normal Continue I01](reports/2026-12-05-qwen3-8b-q4-normal-editor-i01.json):visible READY,525in/2out,42.062s main wire; separate4.5s title | Automatic rule makes it non-bare-hi. Original window expires; I02 unsubmitted/null, code/edit/freshness untested | Fresh normal UI2 with source prerequisites and unchanged owner drafts |
+
+Native12K CUDAq8 allocation918MiB with160-token TTL input is capacity evidence,
+not12K retention or physical growth. Exact report hashes live in the
+[M32 model record](docs/tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md).
+These are local evidence updates, not new externally supplied articles.
+
 | Claim to test | Actual local evidence | Interpretation / limitation | Next |
 |---|---|---|---|
 | Q4 coding is inherently unusable, or more bits guarantee correctness | [CPU file/coding](reports/2026-12-05-qwen3-8b-q4-cpu16k-file-and-selected-coding.json): TTL34/34 frozen behavior, merge3/8, SQL0/20 | Q4 can pass a finite behavior contract while other tasks fail; TTL also violates raw-source-only format. No full12 or universal precision conclusion | Matched higher-quant cases, full12 and held-out tests |

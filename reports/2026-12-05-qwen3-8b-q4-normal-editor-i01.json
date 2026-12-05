@@ -1,0 +1,186 @@
+{
+  "schema": "qwen3-8b-normal-continue-i01-original-expiry-v1",
+  "model_id": "qwen3-8b-q4km",
+  "trained_checkpoint": "Qwen/Qwen3-8B",
+  "artifact": {
+    "repo": "Qwen/Qwen3-8B-GGUF",
+    "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+    "filename": "Qwen3-8B-Q4_K_M.gguf",
+    "bytes": 5027783488,
+    "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+    "architecture": "qwen3"
+  },
+  "header_sha256": "3b02eb6bc6dab1c0b89352af6139057b111a7fc49e469b885fa11b95f310db6c",
+  "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361",
+  "started_utc": "2026-12-05T03:18:06.685912+00:00",
+  "finished_utc": "2026-12-05T03:28:04.395305+00:00",
+  "status": "I01-observed-complete; original-finite-window-expired; I02-unsubmitted",
+  "original_native_status": "unscored-diagnostic-failure",
+  "original_error": {
+    "type": "ValueError",
+    "reason": "Finite HTTP qualification failed: {'type': 'ValueError', 'reason': 'Finite GUI window expired; preserve unfinished/null phases'}"
+  },
+  "normal_editor": "VS Code1.149.0 / Continue2.0.0",
+  "editor_profile": "dedicated-owned-normal-profile",
+  "actual_rendered_model_label": "Qwen3 8B Q4 - CPU q8 KV - 16K - OFF - normal editor diagnostic",
+  "actual_ui_answer_verified": true,
+  "backend_smoke_counted_as_ui": false,
+  "editor_system_includes_automatic_workspace_rule": true,
+  "bare_greeting": false,
+  "selected_api_base": "http://127.0.0.1:8082/v1/",
+  "native_api_base": "http://127.0.0.1:8081/v1/",
+  "native_context_tokens": 16384,
+  "client_input_envelope_tokens": 12288,
+  "max_output_tokens": 2048,
+  "thinking_enabled": false,
+  "actual_cache_capacity_mib": 1224,
+  "cache_k": "q8_0",
+  "cache_v": "q8_0",
+  "cache_location": "CPU",
+  "native_process_and_job_commit_cap_bytes": 2147483648,
+  "working_set_limit_gib": 5.5,
+  "original_whole_job_seconds": 600,
+  "finite_ui_window_seconds": 540,
+  "requests": [
+    {
+      "role": "actual-ui-greeting",
+      "wire_seconds": 42.06199999999808,
+      "first_body_seconds": 30.281000000002678,
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 525,
+        "total_tokens": 527,
+        "prompt_tokens_details": {
+          "cached_tokens": 1
+        }
+      },
+      "native_timings": {
+        "cache_n": 1,
+        "prompt_n": 524,
+        "prompt_ms": 41692.055,
+        "prompt_per_token_ms": 79.56499045801527,
+        "prompt_per_second": 12.56834185793912,
+        "predicted_n": 2,
+        "predicted_ms": 354.079,
+        "predicted_per_token_ms": 354.079,
+        "predicted_per_second": 2.8242284913818665
+      },
+      "final": "READY",
+      "finish_reason": "stop",
+      "request": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ax-a/run-a/native-a/editor-wire/request-0001/request.body.bin",
+        "sha256": "13a308b0e2987c8a827bc458c839355e5ca389a9fcff92cbf423304736ba7295"
+      },
+      "response": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ax-a/run-a/native-a/editor-wire/request-0001/response.body.bin",
+        "sha256": "00aa1fbb3da74fb64308f2a0081f3727ca6d19eaa2a59cd4f64ac7e7e9a3168e"
+      },
+      "receipt": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ax-a/run-a/native-a/editor-wire/request-0001/receipt.json",
+        "sha256": "c9cc46712e07c37d8f4062e67f56ac951b97bfc51495d2de7d088d0b1aa21da5"
+      }
+    },
+    {
+      "role": "automatic-client-title",
+      "wire_seconds": 4.5,
+      "first_body_seconds": 3.7189999999973224,
+      "usage": {
+        "completion_tokens": 4,
+        "prompt_tokens": 77,
+        "total_tokens": 81,
+        "prompt_tokens_details": {
+          "cached_tokens": 1
+        }
+      },
+      "native_timings": {
+        "cache_n": 1,
+        "prompt_n": 76,
+        "prompt_ms": 3705.21,
+        "prompt_per_token_ms": 48.75276315789474,
+        "prompt_per_second": 20.51165790872852,
+        "predicted_n": 4,
+        "predicted_ms": 782.512,
+        "predicted_per_token_ms": 260.83733333333333,
+        "predicted_per_second": 3.8338070214897666
+      },
+      "final": "Ready to Begin",
+      "finish_reason": "stop",
+      "request": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ax-a/run-a/native-a/editor-wire/request-0002/request.body.bin",
+        "sha256": "826f7e5412c07574201f2d67dadc8234cea6e12a917e9fb961c4a68c829c5953"
+      },
+      "response": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ax-a/run-a/native-a/editor-wire/request-0002/response.body.bin",
+        "sha256": "6cb7b90be5369c97a309609256acee81cc3653e4a5a3a1da7052a0bff07ef016"
+      },
+      "receipt": {
+        "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ax-a/run-a/native-a/editor-wire/request-0002/receipt.json",
+        "sha256": "865c713c32b4ecae99d3720f666a1af6b3b0dde4c3b6c7dba89547da0c5b39a4"
+      }
+    }
+  ],
+  "I02": {
+    "status": "not-submitted-before-original-window-expiry",
+    "score": null
+  },
+  "coding_score": null,
+  "file_grounding_score": null,
+  "weighted_score": null,
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "new_monitored_hardware_event": false,
+  "cleanup_error": null,
+  "models_added_to_observed_count": 0,
+  "expanded_checklist_complete": false,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "memory": {
+    "scope": "whole original native lifetime",
+    "samples": 259,
+    "working_set_peak_gib": 5.500011444091797,
+    "private_commit_peak_gib": 1.3368301391601562,
+    "free_ram_min_gib": 3.821441650390625,
+    "available_commit_min_gib": 16.259090423583984,
+    "free_device_vram_min_mib": 6604.0
+  },
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ax-a/run-a/native-a/qualification.json",
+      "sha256": "a606d07148eccad4028bed7dc9a209c0f56df8fe315342d6adf41f6d37b0cb6d"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ax-a/run-a/native-a/native/receipt.json",
+      "sha256": "a89c7c126523132ecdeb13e982a53c41bdc47b8de147de0676ecd98b059d1613"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ax-a/run-a/native-a/memory.jsonl",
+      "sha256": "088c34226f669aaf8c97446629457c8782298650c009171e3f0e8ea7e09fde18"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ax-a/run-a/native-a/ui-ready.json",
+      "sha256": "c5db348d4bf940bc6b2c7a02209c4863528cd902cd5168fc480f55504b28a3f7"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ax-a/run-a/native-a/ui-finished.json",
+      "sha256": "1da415638752ce301d9b26fdba930bc473aeda42601a09487166aacb64ff26dc"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ax-a/run-a/frontend/instance/evidence/cdp-actions/cdp-a174fabaf20f1868.after.json",
+      "sha256": "412557fd33c325f49805aa25953063d1fb41948ae64a0bdfbe331f45be1743af"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ax-a/run-a/frontend/software-webgl2-capability-m32-v2.json",
+      "sha256": "d1be6420582209b97ec90cf3e9407a70f6943dafb88bdd40cf383ace704bb428"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-normal-editor-root-ax-a/run-a/frontend/software-renderer-proof-m32-v2.json",
+      "sha256": "bb3daa7c2409b71143cb2257cdd71bcc0c399eecfcfb1cd9dea0efc715a8d686"
+    }
+  ],
+  "limitations": [
+    "I01 completion survives a later window-expiry failure; no whole-session pass.",
+    "I02/file reads, coding/manual save and freshness were not submitted in this original window.",
+    "Automatic workspace instructions increased greeting input to525tokens; this is not the bare-hi latency.",
+    "Client-generated title is a separate actual inference request, not part of the42.062s greeting."
+  ]
+}

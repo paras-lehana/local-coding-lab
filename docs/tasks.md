@@ -1,5 +1,61 @@
 # Task log — Local Coding Lab
 
+Staged whitespace initially flags the sealed CRLF partial12 JSON; its exact
+bytes are preserved. Per-command cr-at-eol checking is used for that Windows
+evidence instead of rewriting its hash-bound line endings.
+
+5December03:50UTC checkpoint validation: public audit2189files/0findings;
+2337inline Markdown file/image targets/0failures after correctly resolving
+renderer /E:/ absolute Windows paths (URLs/anchors not checked). The first
+ad-hoc link checker falsely rejected three old /E:/ links; corrected resolver
+finds their actual files, with no document change required. Identity validator
+29observed/52targets/23unobserved/0expanded-complete; catalog/roster Git diffs
+empty. Whitespace passes. Public Python/PowerShell unchanged, so prior438
+regressions remain applicable; no version bump. Eight new sealed report staged
+blob hashes are checked against exact working bytes before commit. Continued
+C/precision/context/Indic work follows this checkpoint, not goal completion.
+
+5December03:48UTC continued execution: B normal Continue I02 now actually
+performs9reads/4unique paths and one glob, then cycles three policy documents
+without following .github/.claude routers or delivering a final.10complete
+requests and one interruption; original540UI/600Job retained. Workflow475.345s;
+final quality null. Native input2423/cached2289 is far below16K, so capacity
+exhaustion is not established. Observed client connection error follows the
+owned finite cancellation; native Job empty/exited, cleanup empty/no new event.
+Source-only B projection first refused an incorrect3-reference anchor (actual2);
+root correction precedes8controlsPASS.050s/materialization/authority. Original
+A433retained, B453scope separately reviewed; no model result transferred.
+Root Q6WS7.5/RAM11source materializes with fresh hi review and3negative profile
+controls; native unrun until owned GUI closes/current gates permit. C extended
+normal-code/freshness source, GPU context1K/reuse/edit/omission and Indic8 hooks
+are preparing; no new model/expanded completion or owner question. Public
+Python/PowerShell unchanged. Report8is sealed030c81dc..., canonical863/728 and
+identity29/52/0unchanged. Checkpoint publication and further execution follow.
+
+5December03:28UTC evidence checkpoint, documentation adoption only: M32 single
+model record and README/models/comparison/matrix/articles/expanded checklist
+updated from six sealed API reports plus normal Continue I01. Exact report
+hashes are in the model record; seven small JSONs were read, six newly requested
+API hashes independently checked. No code, profiles, canonical ledger, identity,
+roster or model files changed; no tests/imports/engine/download/commit performed.
+
+OFF GPU partial12 delivers intervals57/105,TTL4/34,DAG12/64, then CSV length2048
+unscored; fresh tail8 gives schedule17/61,inventory9/10,multifile7/15,SQL0/20
+each,TS3/26(strict compile fail),merge4/8,JS pool unscored-grader-output. Ten
+numeric task failures plus CSV/pool null do not produce a merged full12 score.
+ON12K TTL34/34behavior/66.796s versus matched2048-thinking-block cap5/34/24.906s;
+native forcing observed, raw-source fences fail. Readable inner-tool JSON gives
+7/9facts/5of8grounded, exact Hindi/cache but wrong zero/false precedence after
+six honest reads. Q6 own CPU16K hi57.5s under WS5.5; no coding-quality credit.
+
+Actual normal Continue I01 visibly returns READY:525in/2out/1cached,42.062s
+main wire/41.692s native prefill; separate automatic title4.5s. Original540UI/
+600Job expires03:28:04UTC, wrapper failure preserved/I02unsubmitted/null;
+whole UI/code/files/edit/freshness not passed. Larger Q6WS, renewed UI2,
+meaningful actual-input context and Indic remain pending.29observed/52targets/
+0expanded-complete; canonical863configs/728seals preserved. Root publication
+audit/link review/commit are pending, and autonomous experiments continue.
+
 5December checkpoint validation: public audit2181files/0findings;2276inline Markdown file targets/0failures (URLs/anchors not validated). Identity validator29observed/52targets/23unobserved/0expanded-complete; original28identity records and other51roster rows retain exact type/value equality. Public Python/PowerShell unchanged, so prior438regressions remain applicable; no artificial version bump. Staged sealed-byte checks precede publication; execution continues after checkpoint.
 
 

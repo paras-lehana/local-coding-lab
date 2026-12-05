@@ -1,5 +1,73 @@
 # Prompt log — Local Coding Lab
 
+Staged whitespace initially flags the sealed CRLF partial12 JSON; its exact
+bytes are preserved. Per-command cr-at-eol checking is used for that Windows
+evidence instead of rewriting its hash-bound line endings.
+
+5December03:50UTC checkpoint validation: public audit2189files/0findings;
+2337inline Markdown file/image targets/0failures after correctly resolving
+renderer /E:/ absolute Windows paths (URLs/anchors not checked). The first
+ad-hoc link checker falsely rejected three old /E:/ links; corrected resolver
+finds their actual files, with no document change required. Identity validator
+29observed/52targets/23unobserved/0expanded-complete; catalog/roster Git diffs
+empty. Whitespace passes. Public Python/PowerShell unchanged, so prior438
+regressions remain applicable; no version bump. Eight new sealed report staged
+blob hashes are checked against exact working bytes before commit. Continued
+C/precision/context/Indic work follows this checkpoint, not goal completion.
+
+5December03:48UTC continued execution: B normal Continue I02 now actually
+performs9reads/4unique paths and one glob, then cycles three policy documents
+without following .github/.claude routers or delivering a final.10complete
+requests and one interruption; original540UI/600Job retained. Workflow475.345s;
+final quality null. Native input2423/cached2289 is far below16K, so capacity
+exhaustion is not established. Observed client connection error follows the
+owned finite cancellation; native Job empty/exited, cleanup empty/no new event.
+Source-only B projection first refused an incorrect3-reference anchor (actual2);
+root correction precedes8controlsPASS.050s/materialization/authority. Original
+A433retained, B453scope separately reviewed; no model result transferred.
+Root Q6WS7.5/RAM11source materializes with fresh hi review and3negative profile
+controls; native unrun until owned GUI closes/current gates permit. C extended
+normal-code/freshness source, GPU context1K/reuse/edit/omission and Indic8 hooks
+are preparing; no new model/expanded completion or owner question. Public
+Python/PowerShell unchanged. Report8is sealed030c81dc..., canonical863/728 and
+identity29/52/0unchanged. Checkpoint publication and further execution follow.
+
+## 5December03:28UTC evidence checkpoint — M32 public documentation adoption
+
+Request: adopt six new sealed M32 reports into the model report, current indexes,
+README/articles/tasks/prompts and expanded checklist; preserve863/728 and29/52/
+0complete, no model/code/canonical changes. Root additionally supplied sealed
+normal Continue I01 and required honest expiry/I02-null status.
+
+**A. Business:** DONE—current reports explain usable GPU speed, weak OFF coding,
+the useful uncapped TTL result, the failed shorter-thinking contrast, improved
+Hindi/cache delivery and limited Q6/normal-editor greeting evidence. PARTIAL—
+the campaign itself; no production recommendation or full editor workflow.
+
+**B. Technical:** nine Markdown documents updated. Six exact small API JSON
+SHA256 values verified; seventh GUI pin supplied by root and its report read.
+Frozen code/evaluators/raw outcomes unchanged, no test/import/native/download/
+commit. Previous audits remain historical; root owns fresh audit/publication.
+
+| Pointer | Status | Result |
+|---|---|---|
+| Adopt six report findings and exact links/pins | DONE | Standalone report plus indexes/articles/logs; separate conditions and nulls retained |
+| Record actual normal UI greeting only | DONE | Visible READY42.062s; automatic title4.5s; original expiry/I02unsubmitted/null |
+| Preserve counters and evidence boundaries | DONE |863configs/728seals;29observed/52targets/0expanded-complete; no canonical/code/model changes |
+| Complete broader model requirements | PARTIAL | Q6 largerWS, file/code precision, normal UI2/source/edit/freshness, context and Indic remain pending |
+
+**D. Findings:** pool exits0 with no grade JSON and never resolves its first
+empty promise; keep null. TS2322/TS2339 reflect invalid narrowed-union mutation.
+Matched reasoning cap5/34 is faster but worse than uncapped34/34. Q6's57.5s
+greeting under WS5.5 is not an accuracy result or measured SSD attribution.
+
+**E. Pending:** root audit/link validation/commit; continued experiments above.
+**F. Next:** use fresh bounded authority for largerWS/normal UI2 and retain
+matched payload/representation/cap differences; avoid invented high/ultra tiers.
+**G. Manager copy:** The documentation now separates measured coding results,
+improved file-text handling and limited editor readiness. Further precision,
+source-grounded editing and long-context checks are still required.
+
 5December checkpoint validation: public audit2181files/0findings;2276inline Markdown file targets/0failures (URLs/anchors not validated). Identity validator29observed/52targets/23unobserved/0expanded-complete; original28identity records and other51roster rows retain exact type/value equality. Public Python/PowerShell unchanged, so prior438regressions remain applicable; no artificial version bump. Staged sealed-byte checks precede publication; execution continues after checkpoint.
 
 

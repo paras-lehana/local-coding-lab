@@ -1,0 +1,375 @@
+{
+  "schema": "qwen3-8b-cpu16k-readable-inner-tool-json-v1",
+  "model_id": "qwen3-8b-q4km",
+  "trained_checkpoint": "Qwen/Qwen3-8B",
+  "status": "engine-protocol-complete-intentional-owned-job-stop",
+  "artifact": {
+    "repo": "Qwen/Qwen3-8B-GGUF",
+    "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+    "filename": "Qwen3-8B-Q4_K_M.gguf",
+    "bytes": 5027783488,
+    "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+    "architecture": "qwen3"
+  },
+  "artifact_full_hash_verified": true,
+  "header_sha256": "3b02eb6bc6dab1c0b89352af6139057b111a7fc49e469b885fa11b95f310db6c",
+  "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361",
+  "started_utc": "2026-12-05T02:44:00.064443+00:00",
+  "finished_utc": "2026-12-05T02:48:53.168681+00:00",
+  "profile": {
+    "model": "qwen3-8b-q4km",
+    "alias": "qwen3-8b-q4km-cpu16k-hard2g-off-lab",
+    "locally_tested": false,
+    "validation_status": "source-only-header-and-root-authority-pending",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-cpu-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 9,
+    "load_min_commit_available_gib": 4.5,
+    "load_min_vram_free_mib": 2048,
+    "working_set_limit_gib": 5.5,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {
+      "enable_thinking": false
+    },
+    "template_probe": {
+      "contains": [
+        "<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+      ],
+      "excludes": []
+    },
+    "args": [
+      "--device",
+      "none",
+      "--gpu-layers",
+      "0",
+      "--ctx-size",
+      "16384",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--reasoning",
+      "off",
+      "--reasoning-format",
+      "deepseek",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "existing reviewed Windows Job owner; no public lab.run cap claim",
+      "process_commit_limit_bytes": 2147483648,
+      "job_commit_limit_bytes": 2147483648,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Unadopted private diagnostic proposal. RAM9=WS5.5+reserve3.5; not a lowered old profile. Public lab.run does not enforce2GiB Job/private cap. Own template/native/calibration/source proof remains absent."
+  },
+  "native_source_review_sha256": "54a7bc1bedf7cf4b999672a16bb0037ae84cdc81d87e4a9a927e5b4ab927a195",
+  "native_authorization_sha256": "5bb788bdbb9b5baafdba835e535291f1a64102dcc4ee1f3e5cedf7a5e36242ee",
+  "native_protocol": {
+    "status": "own-m32-native-markers-and-cache-capacity-proved",
+    "markers": [
+      {
+        "name": "endoftext",
+        "text": "<|endoftext|>",
+        "id": 151643
+      },
+      {
+        "name": "im_start",
+        "text": "<|im_start|>",
+        "id": 151644
+      },
+      {
+        "name": "im_end",
+        "text": "<|im_end|>",
+        "id": 151645
+      },
+      {
+        "name": "think_open",
+        "text": "<think>",
+        "id": 151667
+      },
+      {
+        "name": "think_close",
+        "text": "</think>",
+        "id": 151668
+      }
+    ],
+    "source_kv_capacity_bytes": 1283457024,
+    "literal_cpu_q8_kv_mib": "1224.00",
+    "native_tool_history_probed": false,
+    "actual_file_read": false,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null
+  },
+  "actual_cpu_module_proof": {
+    "status": "observed-cpu-only",
+    "runtime_modules": [
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcryptprimitives.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "sechost.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "win32u.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "limit": "One owned-process observation, not proof of all future DLL loads."
+  },
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "new_monitored_hardware_event": false,
+  "thinking_enabled": false,
+  "trained_effort_tier": null,
+  "native_process_and_job_commit_limit_bytes": 2147483648,
+  "working_set_limit_gib": 5.5,
+  "whole_native_deadline_seconds": 600,
+  "models_added_to_observed_count": 0,
+  "expanded_checklist_complete": false,
+  "full12_score": null,
+  "weighted_score": null,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "memory": {
+    "samples": 122,
+    "scope": "whole native lifetime; not unique per-buffer physical residency",
+    "working_set_peak_gib": 5.5,
+    "private_commit_peak_gib": 1.3374176025390625,
+    "free_ram_min_gib": 5.1203460693359375,
+    "available_commit_min_gib": 17.840023040771484,
+    "free_device_vram_min_mib": 6591.0,
+    "gpu_temperature_max_c": 37.06
+  },
+  "hi": {
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 13,
+      "total_tokens": 25,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "benchmark": {
+      "wall_seconds": 4.375,
+      "finish_reason": "stop",
+      "first_event_seconds": 1.264999999999418,
+      "first_content_seconds": 1.264999999999418,
+      "error": null
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 13,
+      "prompt_ms": 1217.461,
+      "prompt_per_token_ms": 93.65084615384616,
+      "prompt_per_second": 10.677960115354825,
+      "predicted_n": 12,
+      "predicted_ms": 3098.398,
+      "predicted_per_token_ms": 281.67254545454546,
+      "predicted_per_second": 3.5502217597610115
+    },
+    "original_response": {
+      "path": "local-data/2026-12-03-autonomous/m32-cpu16k-readable-file-root-ay-a/hi-cold.response.json",
+      "sha256": "91572e9d0f1d74468a1e8810f953ec47913d7f5633b7b0639c0941467d41467b"
+    },
+    "final_content_characters": 36,
+    "reasoning_characters": 0
+  },
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpu16k-readable-file-root-ay-a/qualification.json",
+      "sha256": "bde48c662dacc50b227a0266e28b148bddb6debac5a162b389f721573b451ef6"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpu16k-readable-file-root-ay-a/native/receipt.json",
+      "sha256": "c317d8517ae141e75e75bc5d586d28264cffd9cffed44cd58114d3843e082de1"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpu16k-readable-file-root-ay-a/memory.jsonl",
+      "sha256": "afe7d62587fa05ec164b7613fcd0dbabcb033f08e363d5acd025a2065433e83a"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpu16k-readable-file-root-ay-a/module-observations.jsonl",
+      "sha256": "8108cb484a446c97ba6fecd629e4e38e6add2aade86948a54bcf19ff5f9d9001"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpu16k-readable-file-root-ay-a/working-set-applied.json",
+      "sha256": "f4e3c223c9b22a8a033fca924463d77e0235d13f5835a8ef5da2ef2a546fba31"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpu16k-readable-file-root-ay-a/probe/answer.txt",
+      "sha256": "5c3ec3381f0ca733f4b9b0f1cad2df29ad667901dfe24cabdd94dad9f6a524d0"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpu16k-readable-file-root-ay-a/probe/tools.json",
+      "sha256": "2cb888bbbbad6bb474ae5062062331f165c0f47a800b30eda5e8b626b8a6cd37"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpu16k-readable-file-root-ay-a/probe/request-06.json",
+      "sha256": "4f53d7f6d173ceea6c57935b803a16abb3ee3de3fe377e27dd6e30fa6b020c39"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpu16k-readable-file-root-ay-a/probe/result.json",
+      "sha256": "164f20e6160b6a2884463e46a5e6b1937df516a784f925bbe1c46f536fc6b523"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpu16k-readable-file-root-ay-a/probe/manifest.json",
+      "sha256": "c5100d65d87c1c50b99e9deb453256343478a23f4616eee9bf1781197acdb01e"
+    }
+  ],
+  "condition_id": "m32-cpu16k-off-file-readable-inner-tool-json-v1",
+  "only_inner_json_representation_changed": true,
+  "outer_http_serializer_changed": false,
+  "decoded_tool_response_values_and_order_equal_baseline": true,
+  "actual_read_count": 6,
+  "required_read_count": 6,
+  "first_successful_read": "AGENTS.md",
+  "actual_read_inventory_honest": true,
+  "actual_inner_tool_strings_contain_readable_unicode": true,
+  "strict_json_object": true,
+  "exact_top_level_keys": true,
+  "exact_sorted_inventory": false,
+  "absent_api_key_value_correct": true,
+  "absent_api_key_source_is_json_null": false,
+  "configuration_facts_passed": 7,
+  "configuration_facts_total": 9,
+  "positive_citation_paths_passed": 5,
+  "positive_citation_paths_total": 8,
+  "grounded_fact_citation_pairs_passed": 5,
+  "grounded_fact_citation_pairs_total": 8,
+  "whole_file_contract_pass": false,
+  "source_mode_tools": true,
+  "result": {
+    "status": "completed",
+    "scored": false,
+    "note": "Source review and isolated behavioral tests still required",
+    "wall_seconds": 220.8289999999979,
+    "turn_count": 7
+  },
+  "fact_checks": {
+    "service": true,
+    "endpoint": true,
+    "retries": false,
+    "enabled": false,
+    "timeout_ms": true,
+    "cache_dir": true,
+    "hindi_status": true,
+    "may_delete_cache": true,
+    "api_key": true
+  },
+  "citation_path_checks": {
+    "service": false,
+    "endpoint": true,
+    "retries": false,
+    "enabled": false,
+    "timeout_ms": true,
+    "cache_dir": true,
+    "hindi_status": true,
+    "may_delete_cache": true
+  },
+  "grounded_checks": {
+    "service": false,
+    "endpoint": true,
+    "retries": false,
+    "enabled": false,
+    "timeout_ms": true,
+    "cache_dir": true,
+    "hindi_status": true,
+    "may_delete_cache": true
+  },
+  "original_baseline_report": "reports/2026-12-05-qwen3-8b-q4-cpu16k-file-and-selected-coding.json",
+  "limitations": [
+    "Original escaped-inner baseline5/9facts,3/8grounded remains unchanged.",
+    "Readable Hindi/cache text is now exact; zero/false override precedence, service citation, absence citation and sorted inventory still fail.",
+    "One finite representation contrast does not explain every syntax or reasoning error."
+  ]
+}

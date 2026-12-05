@@ -1,5 +1,49 @@
 # 2 December 2026 expanded model campaign
 
+5December03:48UTC continued execution: B normal Continue I02 now actually
+performs9reads/4unique paths and one glob, then cycles three policy documents
+without following .github/.claude routers or delivering a final.10complete
+requests and one interruption; original540UI/600Job retained. Workflow475.345s;
+final quality null. Native input2423/cached2289 is far below16K, so capacity
+exhaustion is not established. Observed client connection error follows the
+owned finite cancellation; native Job empty/exited, cleanup empty/no new event.
+Source-only B projection first refused an incorrect3-reference anchor (actual2);
+root correction precedes8controlsPASS.050s/materialization/authority. Original
+A433retained, B453scope separately reviewed; no model result transferred.
+Root Q6WS7.5/RAM11source materializes with fresh hi review and3negative profile
+controls; native unrun until owned GUI closes/current gates permit. C extended
+normal-code/freshness source, GPU context1K/reuse/edit/omission and Indic8 hooks
+are preparing; no new model/expanded completion or owner question. Public
+Python/PowerShell unchanged. Report8is sealed030c81dc..., canonical863/728 and
+identity29/52/0unchanged. Checkpoint publication and further execution follow.
+
+**5 December03:28UTC M32 checkpoint; continue the campaign:** the
+[single Qwen3-8B Q4/Q6 record](../2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md)
+now links six new API reports and the separately sealed normal-editor greeting,
+with exact hashes. [OFF GPU partial12](../../../reports/2026-12-05-qwen3-8b-q4-gpu37-fixed12-partial.json)
+and [fresh untouched tail8](../../../reports/2026-12-05-qwen3-8b-q4-gpu37-tail8.json)
+attempt all12 questions across two lifetimes:10numeric whole-task failures,
+CSV output limit and JS pool missing-grader-output/null. No combined full12.
+[ON12K TTL](../../../reports/2026-12-05-qwen3-8b-q4-gpu37-12k-native-on-ttl.json)
+passes34/34 behavior in66.796s; [matched2048 thinking-block cap](../../../reports/2026-12-05-qwen3-8b-q4-thinking-budget2048-ttl.json)
+gives5/34 in24.906s, native forced-end observed. Format fails in both; this is
+one seeded pair with no native high/ultra tier. [Readable tool JSON](../../../reports/2026-12-05-qwen3-8b-q4-readable-tool-file.json)
+improves facts7/9/grounded5/8 and fixes Hindi/cache literals after six real reads,
+but zero/false precedence/citations/inventory still fail. [Q6 native greeting](../../../reports/2026-12-05-qwen3-8b-q6-cpu16k-hi.json)
+is57.5s under WS5.5; larger-WS and code/file precision remain pending, with no
+new trained identity. [Normal I01](../../../reports/2026-12-05-qwen3-8b-q4-normal-editor-i01.json)
+visibly returns READY in42.062s main wire, separate4.5s automatic title; original
+window expires03:28:04UTC before I02. Whole UI pass false, file/code/edit/
+freshness unscored; renewed UI2 not yet validated. Actual-input long-context,
+physical KV growth and Indic remain incomplete. Keep29observed/52targets/
+23unobserved/0expanded-complete and canonical863configs/728seals unchanged;
+new evidence ingestion is separate. No promotion/retirement/completion claim.
+
+Owner apps, original gates/history and frozen outcomes remain preserved.
+Next: Q6 larger-WS qualifier and useful matched precision tasks, renewed normal
+editor source/code/edit/freshness, actual context ladder and Indic. Documentation
+checkpoint is not campaign completion and does not require a new owner prompt.
+
 **5 December Phi finite disposition; full campaign continues:** the
 [single Phi report](../2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md)
 reviews all9areas without declaring expanded completion. [Same print checker](../../../reports/2026-12-05-phi4-mini-instruct-matched-print-ttl-diagnostics.json)
