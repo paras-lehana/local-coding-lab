@@ -1,5 +1,55 @@
 # Task log — Local Coding Lab
 
+5December root checkpoint validation: full438 offline tests PASS33.976s;
+public audit2370files/0findings,2541inline Markdown file targets/0missing,
+and all5tracked PowerShell files parse without errors. Initial maintainer
+invocation mistakenly used Python -I, hiding project imports (224discovered,
+23import errors); the documented command without -I passes unchanged sources.
+This invocation failure is retained separately, not a model or code defect.
+Fresh selected-source/remaining-grader/GPU-export controls8/7/8 PASS, and Q6GPU
+source controls10PASS. First3 GPU reports plus own Q6CPU result are sealed;
+staged exact-byte/whitespace checks precede checkpoint push. Actual remaining
+coding continues; no new identity, canonical-ledger ingestion, retirement or
+expanded completion follows. Q6GPU source staging/materialization and QATGPUKV
+source controls7PASS remain preparation only, no native permission transfer.
+A first ASCII PowerShell-pipe header assertion refused before edits; escaped
+Unicode in the corrected metadata command preserves the actual UTF8 headings.
+
+5December QAT GPU selected-coding documentation checkpoint: root seals the
+three independent public reports bddce08b…/9b865fb5…/091ba212… after whole
+original source/outcome review. TTL4/34/7.844s, JS4/8/4.594s and SQL0/20/3.828s;
+all raw-source formats fail. GPU SQL's wrapper errors remain distinct from
+ungraded alias observations and the earlier different CPU SQL inner diagnostic.
+Native lifetimes68.407/63.656/63.094s end clean/no new monitored event under
+7GiB process AND Job/WS3/600, actual CUDA35/model2254.03MiB/CPUembedding525.13MiB
+and CPUq8 cache119.53125MiB. Same3task types as CPU, different answers despite
+T0/seed73; backend/cap differences preclude an isolated quality cause. No
+full12/composite, promotion, new identity or expanded completion;30/52/22/0,
+canonical1009configs/861seals unchanged. Model/checklist/nine-area/comparison/
+README/article lessons updated. Remaining coding is collecting; no unsealed
+numeric results inserted. Documentation-only child work: no active output,
+tests/hash/native/download/JSON/ledger/stage/commit actions. Root's eight
+exporter controls previously pass0.029s and actual three metadata exports pass;
+those are root checks, not validations rerun by this documentation update.
+
+5December10:25:48UTC Q6 native checkpoint: sealed report131beb1e… records own
+PTQ Gemma3-4B Q6 CPU4K hi6.671s/first0.500s and1030input/177output context
+67.390s/first35.172s/native decode5.461tok/s. Original JSON fence fails canonical
+parse/schema; facts/maps remainnull there, with unchanged-inner7/7facts6/6maps
+only in a separate diagnostic. Own oneBOS2/token roundtrips/CPU9module proof
+and bothCPUq8arenas42.50+77.03MiB/119.53125MiB are measured independently.
+Job166.328s,2GiB process AND Job/WS4/600s ends empty/exited/clean, no new
+monitored event.74samples WSpeak3.15979/private0.25646GiB, minimum RAM8.95006/
+commit17.83550GiB. Physical KV growth remainsnull; no file/editor/coding credit.
+QAT/PTQ training/converter/quant/vocabulary262208versus262144 and WS3/4 differ;
+no pure precision causal ranking,0newidentities/full12null/no promotion.
+README/model/checklist/comparison current native-pending claims updated;
+historical dated cutoffs retained. Root reports QAT GPU TTL collecting in its
+independent condition; no active output inspected, tests/hashes/build/download/
+stage/commit/ledger or public JSON changes in this documentation interval.
+Campaign remains ongoing; Q6 coding, remaining QAT tasks/context/Indic/editor/
+vision and final report/rotation remain explicit.
+
 5December publication checks after GPU/tool/Q6/SQL-inner metadata: audit2366files
 0findings and2527inline filetargets0missing; reader3PASS0.023s and identity
 10PASS0.002s. Earlier full438PASS33.605s remains the complete regression run;

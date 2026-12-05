@@ -1,19 +1,36 @@
 # Current model comparison
 
+Latest [Gemma QAT GPU35 selected coding](tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md):
+[TTL4/34 in7.844s](../reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-ttl.json),
+[JSmerge4/8 in4.594s](../reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-js-merge.json),
+[SQL0/20 in3.828s](../reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-sql-report.json).
+All raw-source formats fail; SQL is a wrapper/extractor failure, with inner
+alias bugs only ungraded observations for this answer. Actual CUDA35/CPUq8,
+7GiB process AND Job/WS3/600s, clean stops/no new monitored event. Same three
+frozen task types as CPU; generated code differs despite T0/seed73. Backend,
+placement and2versus7GiB cap differ, so no isolated quality cause or pooled
+full12 score. Cache119.53125MiB is capacity. Coverage30/52/22/0 unchanged;
+Q6 coding, remaining tasks, actual files/editor/context/Indic/vision remain open.
+
 Latest [GPU35 with RAM q8 KV](../reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-hi-and-context.json)
 gives Gemma QAT hi0.828s/supplied1K6.422s, versus CPU4.125/70.672s, same actual
 payloads exceptalias and same fenced answer. The [default tool interface](../reports/2026-12-05-gemma3-4b-qat-default-tools-render-only.json)
 omits definitions and rejects tool history400; no actual-read quality score.
 Separate [unchanged SQL inner query](../reports/2026-12-05-gemma3-4b-qat-sql-inner-diagnostic.json)
 fails all20semantic fixtures while canonical wrapper0/20 remains unchanged.
-[PTQ Q6 acquisition](../reports/2026-12-05-gemma3-4b-ptq-q6-acquisition.json)
-is verified with its own262144vocabulary versus QAT262208; native quality remains
-untried. No quantization, speed, coding or intelligence promotion follows.
+[PTQ Q6 CPU4K](../reports/2026-12-05-gemma3-4b-ptq-q6-cpu4k-hi-and-context.json)
+now measures hi6.671s and1030input/177output context67.390s/first35.172s.
+Its JSON fence still fails canonical format; unchanged inner7facts/6maps is a
+separate diagnostic. Own119.53125MiB RAM q8 cache/2GiB process AND Job/WS4,
+166.328s clean stopped/no new event. PTQ vocabulary262144 versus QAT262208,
+training/conversion/quantization and WS3/4 budgets differ; no pure bit-depth
+cause or quality upgrade. Q6 coding/editor remain untried;0extra identities,
+full12null and no promotion. Report131beb1e… .
 
 Latest [Gemma3-4B QATQ4_0 CPU4K coding](tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md):
 TTL4/34 in80.594s, JSmerge3/8 in26.125s, SQL0/20 in48.516s. The unchanged
-sqlite fence causes all20SQL syntax errors in the frozen extractor; inner-query
-semantics are not separately scored. Raw source-only format fails all3. Clean
+sqlite fence causes all20SQL syntax errors in the frozen extractor; the separate
+unchanged-inner diagnostic also fails0/20semantic fixtures. Raw source-only format fails all3. Clean
 native stops and isolated grading; no combined full12 or model promotion.
 
 **Latest5December disposition:** Qwen3-8B's [28-report finite record](../reports/2026-12-05-qwen3-8b-final-disposition.json)

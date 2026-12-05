@@ -15,8 +15,17 @@ now also has a [GPU/RAM-KV comparison](reports/2026-12-05-gemma3-4b-qat-gpu35-cp
 the same supplied1K answer drops70.672→6.422s, with the same formatting failure.
 Default file tools are [unsupported in its tested template](reports/2026-12-05-gemma3-4b-qat-default-tools-render-only.json).
 CPU coding fails whole contracts: TTL4/34, JS3/8, SQL0/20; the separate unchanged
-inner SQL also fails0/20. [PTQ Q6 is acquired/header-verified](reports/2026-12-05-gemma3-4b-ptq-q6-acquisition.json),
-with native results pending. No replacement is promoted. The earlier first
+inner SQL also fails0/20. The separately generated
+[GPU coding subset](docs/tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)
+gives TTL4/34 in7.844s, JS4/8 in4.594s and SQL0/20wrapper errors in3.828s;
+all raw formats fail. Backend and cap2versus7GiB differ, and coding answers
+are not identical despite T0/seed73. No pooled full12 or quality promotion.
+[PTQ Q6 CPU4K now delivers](reports/2026-12-05-gemma3-4b-ptq-q6-cpu4k-hi-and-context.json)
+hi6.671s and the1030-token answer67.390s; its JSON fence still fails canonical
+format, with7facts/6maps only in the separate unchanged-inner diagnostic.
+Own119.53125MiB RAM cache/WS4/2GiB process AND Job are measured; QAT/PTQ
+lineage, vocabulary and WS budgets differ, so this is no pure quant upgrade.
+Q6 coding/editor checks remain pending and add0identities. No replacement is promoted. The earlier first
 protocol checkpoint below retains its narrower cutoff.
 
 Gemma's first protocol

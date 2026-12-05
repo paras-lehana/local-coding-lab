@@ -1,5 +1,16 @@
 # Article ledger: claims, evidence and experiments
 
+5December Gemma placement lesson, now with selected coding: GPU35/RAMq8
+[TTL4/34 in7.844s](reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-ttl.json),
+[JS4/8 in4.594s](reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-js-merge.json) and
+[SQL0/20wrapper errors in3.828s](reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-sql-report.json)
+remain whole-task failures. These coding answers differ from CPU outputs even
+at T0/seed73; backend/placement and2versus7GiB cap also differ. Faster serving
+does not establish correct code, QAT superiority or an isolated quality cause.
+All raw formats fail; GPU SQL alias issues are ungraded source observations,
+not the earlier CPU inner-query grade. Separate lifetimes/grades, no full12 or
+new article/model identity. Earlier acquisition rows below retain their cutoff.
+
 Follow-up to the SQLite-wrapper caveat: the [separate unchanged inner query](reports/2026-12-05-gemma3-4b-qat-sql-inner-diagnostic.json)
 also gives0/20 wrong-result fixtures. Wrapper formatting and actual query logic
 both fail, under distinct recorded selections. No repaired answer or additional
@@ -43,6 +54,7 @@ Older dated statuses and original planning tables retain their cutoff.
 
 | Claim / question | Actual evidence | Interpretation / correction | Next |
 |---|---|---|---|
+| Moving model weights to GPU guarantees better code | [Own QAT GPU subset](docs/tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md):TTL4/34, JS4/8, SQL0/20wrapper, much shorter wire times than CPU; all raw formats fail | Same questions/T0/seed do not guarantee identical code across backends. Outputs/cap differ; no pure quality cause, semantic SQL score or pooled full12 follows | Remaining frozen tasks, Q6 coding, real source use/normal editor and context/Indic/vision; preserve both conditions |
 | Filename quant means every tensor uses that precision | [Own acquired Gemma3-4B QAT](reports/2026-12-05-gemma3-4b-qat-acquisition.json):234Q4_0 matrices, fourQ4_1 FFN-down matrices, oneQ6_K embedding and205F32 norms | A quant label can describe mixed tensor storage. Own size/typed tensor inventory matters; no syntax or accuracy guarantee follows | Same frozen file/code tasks and matched PTQ/Q6 contrasts, preserving training/converter differences |
 | Local/global attention changes long-context memory needs | Own34-layer header/window1024 and pinned runtime period6 default derive29local/5global; declared131072context | Two cache arenas require architecture-specific accounting. Their forecast119.53125MiB q8 at4K is not a native allocation or a retention score. Full-SWA does not turn local attention global | First actual native buffers/BOS/EOG/usage, then cold/reuse/early-edit tests |
 

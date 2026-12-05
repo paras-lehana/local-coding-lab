@@ -1,0 +1,771 @@
+{
+  "schema": "gemma3-4b-qat-own-gpu35-cpukv4k-selected-coding-v1",
+  "roster_id": "M50",
+  "task": "sql_report",
+  "model_id": "gemma3-4b-it-qat-q4_0-community",
+  "artifact": {
+    "repo": "bartowski/google_gemma-3-4b-it-qat-GGUF",
+    "revision": "0e3202d4c2315e5d2796d83c476e0961e4680513",
+    "filename": "google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "bytes": 2370065824,
+    "sha256": "0231e2cba887f4c7834c39b34251e26b2eebbb71dfac0f7e6e2b2c2531c1a583"
+  },
+  "artifact_full_hash_verified": true,
+  "status": "engine-protocol-complete-intentional-owned-job-stop",
+  "started_utc": "2026-12-05T10:41:45.650432+00:00",
+  "finished_utc": "2026-12-05T10:43:01.741846+00:00",
+  "header_sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209",
+  "template_sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4",
+  "configured_context_tokens": 4096,
+  "source_context_tokens": 131072,
+  "profile": {
+    "model": "gemma3-4b-it-qat-q4_0-community",
+    "alias": "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+    "locally_tested": false,
+    "validation_status": "source-only-own-gemma-fullgpu-cpukv-proposal-not-admitted",
+    "gemma_private_policy": "m50-cuda35-cpuq8-hard7g",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 6.5,
+    "load_min_commit_available_gib": 7.0,
+    "load_min_vram_free_mib": 4608,
+    "working_set_limit_gib": 3,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {},
+    "args": [
+      "--device",
+      "CUDA0",
+      "--gpu-layers",
+      "35",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "Existing reviewed Windows Job owner;7GiB processANDJob/600seconds/active1; fresh own Gemma GPU source/incident/native authority required.",
+      "process_commit_limit_bytes": 7516192768,
+      "job_commit_limit_bytes": 7516192768,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Provisional own GPU35 weights/CPUq8 compact-SWA4K placement. Same own model/template/default render/BOS calibration/context/sampler.7GiB cap is a different safety condition from CPU2GiB; no fit/performance/native-GPU claim."
+  },
+  "cohort": "private-m50-gpu35-cpuq8-4k-job600-hi64-sql_report-phase300-out2048-ws3-hard7g-v1",
+  "command": [
+    "E:\\llm\\runtimes\\b11838-noprefetch-v1\\llama-server.exe",
+    "-m",
+    "E:\\llm\\models\\google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+    "--parallel",
+    "1",
+    "--device",
+    "CUDA0",
+    "--gpu-layers",
+    "35",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--cpu-mask",
+    "0x5554",
+    "--cpu-strict",
+    "1",
+    "--cpu-mask-batch",
+    "0x5554",
+    "--cpu-strict-batch",
+    "1",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--predict",
+    "1024",
+    "--temp",
+    "0",
+    "--top-p",
+    "1",
+    "--top-k",
+    "0",
+    "--min-p",
+    "0",
+    "--repeat-penalty",
+    "1",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--timeout",
+    "1200",
+    "--metrics",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "hi": {
+    "id": "hi-cold",
+    "usage": {
+      "completion_tokens": 32,
+      "prompt_tokens": 10,
+      "total_tokens": 42,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 10,
+      "prompt_ms": 160.25,
+      "prompt_per_token_ms": 16.025,
+      "prompt_per_second": 62.402496099843994,
+      "predicted_n": 32,
+      "predicted_ms": 637.087,
+      "predicted_per_token_ms": 20.551193548387097,
+      "predicted_per_second": 48.65897436299909
+    },
+    "wire": {
+      "wall_seconds": 0.8440000000118744,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.20300000000861473,
+      "first_content_seconds": 0.20300000000861473,
+      "error": null
+    },
+    "actual_request": {
+      "model": "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 64,
+      "temperature": 0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "messages": [
+        {
+          "role": "user",
+          "content": "hi"
+        }
+      ]
+    },
+    "actual_request_deadline_seconds": 110.875,
+    "literal_final": "Hi there! How's your day going so far? Is there anything you'd like to chat about, or were you just saying hello? 😊",
+    "native_auto_bos_count": 1,
+    "native_auto_bos_id": 2,
+    "native_input_tokens": 10,
+    "ordinary_token_count": 9,
+    "tokenizer_roundtrip_exact": true,
+    "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+    "reasoning_characters": 0,
+    "reasoning_sha256": null
+  },
+  "selected": {
+    "id": "sql_report",
+    "usage": {
+      "completion_tokens": 204,
+      "prompt_tokens": 215,
+      "total_tokens": 419,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 215,
+      "prompt_ms": 547.331,
+      "prompt_per_token_ms": 2.5457255813953488,
+      "prompt_per_second": 392.8153165086575,
+      "predicted_n": 204,
+      "predicted_ms": 3248.616,
+      "predicted_per_token_ms": 16.003034482758622,
+      "predicted_per_second": 62.48814879936564
+    },
+    "wire": {
+      "wall_seconds": 3.827999999994063,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.5939999999973224,
+      "first_content_seconds": 0.5939999999973224,
+      "error": null
+    },
+    "actual_request": {
+      "model": "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 2048,
+      "temperature": 0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Write one SQLite SELECT query (WITH CTEs allowed), no explanation.\nSchema: customers(id INTEGER PRIMARY KEY, name TEXT); orders(id INTEGER PRIMARY KEY, customer_id INTEGER, status TEXT, created_at TEXT); order_items(order_id INTEGER, quantity INTEGER, unit_cents INTEGER); refunds(order_id INTEGER, cents INTEGER).\nFor EVERY customer, return columns customer_id, paid_order_count, net_cents, latest_paid_order_id. Only status='paid' orders count. Gross is SUM(quantity*unit_cents) per order (0 if none), net subtracts ALL refunds for that order (0 if none). Avoid multiplying item/refund rows. Customers with no paid orders have count=0, net=0, latest=NULL. The latest paid order uses greatest created_at (ISO strings), then greatest id to break ties. Count a paid order even with no items and allow negative net. Order result by customer_id."
+        }
+      ]
+    },
+    "actual_request_deadline_seconds": 291.18799999999464,
+    "literal_final": "```sqlite\nWITH OrderedCustomers AS (\n  SELECT\n    c.id AS customer_id,\n    COUNT(o.id) AS paid_order_count,\n    SUM(oi.quantity * oi.unit_cents) AS gross_cents,\n    SUM(CASE WHEN r.cents IS NOT NULL THEN -r.cents ELSE 0 END) AS net_cents,\n    MAX(o.id) AS latest_paid_order_id\n  FROM customers AS c\n  JOIN orders AS o\n    ON c.id = o.customer_id\n  WHERE\n    o.status = 'paid'\n  GROUP BY\n    c.id\n)\nSELECT\n  oc.customer_id,\n  oc.paid_order_count,\n  oc.net_cents,\n  oc.latest_paid_order_id\nFROM OrderedCustomers AS oc\nORDER BY\n  oc.customer_id;\n```",
+    "native_auto_bos_count": 1,
+    "native_auto_bos_id": 2,
+    "native_input_tokens": 215,
+    "ordinary_token_count": 214,
+    "tokenizer_roundtrip_exact": true,
+    "rendered_prompt_sha256": "1bdac631d0b804227aae7f792134a6764b3c25ebf51298f30bb9703ebd78ef01",
+    "reasoning_characters": 0,
+    "reasoning_sha256": null
+  },
+  "native_source_review_sha256": "99f68bb0cd957212ef2f69884e66f19dfcdd11a34735b01daf86f20074a10c01",
+  "native_authorization_sha256": "2db421ff221c1d02920180e3c4a00e5ecd822e7046827f2deb4a9d0c6df4bc61",
+  "metadata_export_review_sha256": "fca0dee51f594ae470bcadadd3f13122e174cd08b059117f6db4d0eabf0579a2",
+  "native_protocol": {
+    "status": "own-m50-gpu35-cpuq8-marker-bos-eog-arenas-placement-proved",
+    "markers": [
+      {
+        "text": "<pad>",
+        "id": 0
+      },
+      {
+        "text": "<eos>",
+        "id": 1
+      },
+      {
+        "text": "<bos>",
+        "id": 2
+      },
+      {
+        "text": "<start_of_turn>",
+        "id": 105
+      },
+      {
+        "text": "<end_of_turn>",
+        "id": 106
+      },
+      {
+        "text": "</s>",
+        "id": 212
+      },
+      {
+        "text": "<start_of_image>",
+        "id": 255999
+      }
+    ],
+    "native_bos_policy": "measured separately per request; actual generation usage must match",
+    "native_eog_tokens": [
+      {
+        "id": 1,
+        "text": "<eos>"
+      },
+      {
+        "id": 106,
+        "text": "<end_of_turn>"
+      },
+      {
+        "id": 212,
+        "text": "</s>"
+      }
+    ],
+    "source_cache_geometry": {
+      "global_cells": 4096,
+      "local_cells": 1280,
+      "global_layers": 5,
+      "local_layers": 29,
+      "global_q8_bytes": 44564480,
+      "local_q8_bytes": 80773120
+    },
+    "literal_cpu_kv_buffer_mib": [
+      42.5,
+      77.03
+    ],
+    "tools_proved": false,
+    "vision_proved": false,
+    "reasoning_effort": null,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "cuda_placement": {
+      "status": "own-gemma35-weights-with-cpuq8-4k-placement-observed",
+      "offloaded_layers": 35,
+      "native_offload_total_layers": 35,
+      "literal_repeating_layer_log_counts": [
+        "33"
+      ],
+      "repeating_count_caveat": "Pinned INFO counter is not a per-layer inventory; model.cpp assignments and35/35/output plus buffers are checked.",
+      "model_buffers": [
+        {
+          "device": "CPU_Mapped",
+          "literal_mib": 525.13
+        },
+        {
+          "device": "CUDA0",
+          "literal_mib": 2254.03
+        }
+      ],
+      "source_cpu_embedding_bytes": 550636800,
+      "source_gpu_tensor_span_forecast_bytes": 2363524352,
+      "source_combined_tensor_spans_bytes": 2914161152,
+      "source_output_tied": true,
+      "source_gpu_output_duplicate_bytes": 550636800,
+      "runtime_buffers_equal_source_payload_claimed": false,
+      "unique_physical_weight_residency_bytes": null
+    }
+  },
+  "native_render": {
+    "status": "own-m50-default-render-matched",
+    "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+    "reasoning_effort": null,
+    "trained_high_or_ultra_proved": false,
+    "actual_file_read": false
+  },
+  "native_cuda_placement": {
+    "status": "own-gemma35-weights-with-cpuq8-4k-placement-observed",
+    "offloaded_layers": 35,
+    "native_offload_total_layers": 35,
+    "literal_repeating_layer_log_counts": [
+      "33"
+    ],
+    "repeating_count_caveat": "Pinned INFO counter is not a per-layer inventory; model.cpp assignments and35/35/output plus buffers are checked.",
+    "model_buffers": [
+      {
+        "device": "CPU_Mapped",
+        "literal_mib": 525.13
+      },
+      {
+        "device": "CUDA0",
+        "literal_mib": 2254.03
+      }
+    ],
+    "source_cpu_embedding_bytes": 550636800,
+    "source_gpu_tensor_span_forecast_bytes": 2363524352,
+    "source_combined_tensor_spans_bytes": 2914161152,
+    "source_output_tied": true,
+    "source_gpu_output_duplicate_bytes": 550636800,
+    "runtime_buffers_equal_source_payload_claimed": false,
+    "unique_physical_weight_residency_bytes": null
+  },
+  "isolated_native_condition": {
+    "schema": "private-m50-gpu35-cpuq8-one-frozen-coding-action-v1",
+    "cohort": "private-m50-gpu35-cpuq8-4k-job600-hi64-sql_report-phase300-out2048-ws3-hard7g-v1",
+    "policy": "m50-cuda35-cpuq8-hard7g",
+    "process_and_job_commit_cap_bytes_each": 7516192768,
+    "working_set_limit_gib": 3,
+    "whole_native_deadline_seconds": 600,
+    "gpu_layers": 35,
+    "kv_location": "CPU",
+    "literal_cpu_q8_arenas_mib": [
+      42.5,
+      77.03
+    ],
+    "native_placement": {
+      "status": "own-gemma35-weights-with-cpuq8-4k-placement-observed",
+      "offloaded_layers": 35,
+      "native_offload_total_layers": 35,
+      "literal_repeating_layer_log_counts": [
+        "33"
+      ],
+      "repeating_count_caveat": "Pinned INFO counter is not a per-layer inventory; model.cpp assignments and35/35/output plus buffers are checked.",
+      "model_buffers": [
+        {
+          "device": "CPU_Mapped",
+          "literal_mib": 525.13
+        },
+        {
+          "device": "CUDA0",
+          "literal_mib": 2254.03
+        }
+      ],
+      "source_cpu_embedding_bytes": 550636800,
+      "source_gpu_tensor_span_forecast_bytes": 2363524352,
+      "source_combined_tensor_spans_bytes": 2914161152,
+      "source_output_tied": true,
+      "source_gpu_output_duplicate_bytes": 550636800,
+      "runtime_buffers_equal_source_payload_claimed": false,
+      "unique_physical_weight_residency_bytes": null
+    }
+  },
+  "evaluator_pins": {
+    "suite": [
+      "benchmarks/checks/coding-v1/suite.py",
+      "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5"
+    ],
+    "python": [
+      "benchmarks/checks/coding-v1/evaluate.py",
+      "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c"
+    ],
+    "javascript": [
+      "benchmarks/checks/coding-v1/evaluate_js.cjs",
+      "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2"
+    ],
+    "isolation": [
+      "scripts/run_isolated.py",
+      "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9"
+    ],
+    "classification_reference": [
+      "experiments/coding/grade_reviewed.py",
+      "396458ceae2354357464342547d266d4ca5afff50517a4d6b6f05098ea29bfc1"
+    ]
+  },
+  "node_sha256": null,
+  "exporter_parent": {
+    "path": "local-data/2026-12-03-autonomous/m50-one-selected-export-prepared-root-ca-a/export_selected_cpu.py",
+    "sha256": "8949bdf18da0f1df28bd9cb5b0b01d6ca940a5c508868e3fb8c22acc783fb75b"
+  },
+  "condition_validator_source": {
+    "path": "local-data/2026-12-03-autonomous/m50-gpu-selected-grade-prepared-root-ck-a/grade_gpu_selected.py",
+    "sha256": "046924f2137a2cee96bc47a48c9c7ba0e2f0406906c5c3556a3c5286e2bc9d7d"
+  },
+  "actual_cuda_module_proof": {
+    "status": "observed-cuda",
+    "runtime_modules": [
+      "cublas64_12.dll",
+      "cublasLt64_12.dll",
+      "cudart64_12.dll",
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml-cuda.dll",
+      "ggml-rpc.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcrypt.dll",
+      "bcryptprimitives.dll",
+      "cfgmgr32.dll",
+      "combase.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "cryptnet.dll",
+      "cryptsp.dll",
+      "devobj.dll",
+      "drvstore.dll",
+      "dxcore.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "gpapi.dll",
+      "imagehlp.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msasn1.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "nvapi64.dll",
+      "nvapi64_impl.dll",
+      "nvcuda.dll",
+      "nvcuda64.dll",
+      "nvdiagclt64.dll",
+      "nvdxgdmal64.dll",
+      "nvmessagebus.dll",
+      "nvobjectloader64.dll",
+      "ole32.dll",
+      "oleaut32.dll",
+      "profapi.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "rsaenh.dll",
+      "sechost.dll",
+      "setupapi.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "shlwapi.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "version.dll",
+      "win32u.dll",
+      "windows.storage.dll",
+      "winmm.dll",
+      "wintrust.dll",
+      "wldp.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "cuda_backends": [
+      "ggml-cuda.dll"
+    ],
+    "local_rpc_registration_module_observed": true,
+    "remote_device_use_proved_from_module_inventory": false,
+    "limit": "One owned-process observation; CPU kernels and pinned local RPC registration can coexist with CUDA. CLI/device placement checked separately."
+  },
+  "http_server_module_proof": null,
+  "isolated_grade": {
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 0,
+    "checks_run": 20,
+    "all_frozen_checks_reached": true
+  },
+  "expected_frozen_checks": 20,
+  "raw_source_only_format_pass": false,
+  "literal_fence_observed": true,
+  "source_observations": "Root whole-read original204token sqlite fence. Frozenextractor does not strip sqlite; canonical syntax errors cannot prove semantic cases. Inner source also references oi/r aliases without joins, has no zero-paid customers, and MAXid lacks created_at tie order. These are literal observations, no repaired/inner substituted candidate. OwnJob closed clean before WSL.",
+  "candidate_repaired": false,
+  "original_response_mounted_unchanged": true,
+  "frozen_extracted_source_sha256": "9c4e5ec010e0ce96eea9ae6afeec0ec8a0b15cdce72dfb4d16efeb14fcfbc95f",
+  "namespace_probe_pass": true,
+  "isolation_limits": {
+    "address_space_mib": 768,
+    "cpu_seconds": 20,
+    "wall_seconds": 40
+  },
+  "earlier_grader_entry_refusal": null,
+  "native_allocated_cpu_q8_arenas": {
+    "literal_mib": [
+      42.5,
+      77.03
+    ],
+    "global_bytes": 44564480,
+    "local_bytes": 80773120,
+    "total_bytes": 125337600
+  },
+  "memory": {
+    "scope": "Whole owned native lifetime; system GPU counters include other applications; actual offload is proved separately by owned modules/native weight buffers.",
+    "samples": 28,
+    "working_set_peak_gib": 2.7675628662109375,
+    "private_commit_peak_gib": 3.0791168212890625,
+    "free_ram_min_gib": 8.962432861328125,
+    "available_commit_min_gib": 14.979515075683594,
+    "free_device_vram_min_mib": 4510.0,
+    "gpu_temperature_max_c": 49.94
+  },
+  "native_process_and_job_commit_limit_bytes_each": 7516192768,
+  "working_set_limit_gib": 3,
+  "whole_native_deadline_seconds": 600,
+  "configured_action_phase_seconds": 300,
+  "native_wall_seconds_including_cleanup": 63.09399999999732,
+  "native_peak_process_bytes": 3306184704,
+  "native_peak_job_bytes": 3307352064,
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "cleanup_errors": [],
+  "new_monitored_hardware_event": false,
+  "historical_incident_claimed_fixed": false,
+  "first_protocol_reference": {
+    "path": "reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-hi-and-context.json",
+    "sha256": "0f01b254abdb546119e7c62b497a87f3c64c3893da7068666fd1d8cc3b751082"
+  },
+  "additional_trained_identities": 0,
+  "whole_twelve_score": null,
+  "weighted_score": null,
+  "expanded_checklist_complete": false,
+  "production_promoted": false,
+  "actual_file_read_credit": false,
+  "actual_editor_credit": false,
+  "effort_level": null,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "limitations": [
+    "One selected frozen task, original source and isolated behavior; raw output format is a separate verdict.",
+    "A fenced behavior result is not a raw-source-only format pass; code was never repaired or executed on Windows.",
+    "Actual request/token/BOS and remaining deadline are preserved; configured300phase is not the per-request allowance.",
+    "Both fixed cache arenas are capacities, not uniquely occupied physical pages or131Kcontext proof.",
+    "Missing module proof stays null; a present proof retains its original one-owned-observation scope.",
+    "This adds no trained identity, full12 score, production/editor claim or expanded completion."
+  ],
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-sql-root-cq-a/qualification.json",
+      "sha256": "2d38af7cc0bec27feb221c4e102f559e14b53d912c51fd53a7c8b7c31461869f"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-sql-root-cq-a/native/receipt.json",
+      "sha256": "4845855bc35c663cff6021c5da8e9a1ab56fabf457242343509c8c1eb64fd578"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-sql-root-cq-a/native/events.jsonl",
+      "sha256": "1ce9eeb217f8391941242709d4a7c17986786a99557af0d0e3287f71d58a407d"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-sql-root-cq-a/native/process.log",
+      "sha256": "f82f663dda4afa7bebfbabfd5c78620097894484bef8f3b0f3900a91135fdc2a"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-sql-root-cq-a/memory.jsonl",
+      "sha256": "d57ba7bd3e869543d90dec6d94f55958e668eec14ecc61341e5234e563eb58eb"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-sql-root-cq-a/module-observations.jsonl",
+      "sha256": "bf1b9d19f51ac66d7d7170470714bf99bcccfa5131b206fea7e9d948cd71da1a"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-sql-root-cq-a/working-set-applied.json",
+      "sha256": "d96b6c93cfe1bae77a4a3c88ad16310bf3ddce821cb6cf6150ec6b23507a5517"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-sql-root-cq-a/fixed-action.json",
+      "sha256": "d4899fdb5ffffaeb0bca61cd4a554e311978d20e0be85f9fe5a6c631abda41be"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-sql-root-cq-a/default-template-probe.json",
+      "sha256": "4a50bcec0d07b6b67f9b694a4a7e9498fb79745589215a885eaa2bc7cc5d26ea"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-sql-root-cq-a/props.json",
+      "sha256": "38addf84cf67fde17ceb9e83df7a55ce936e3ab28b14c5e051448c24f06f0598"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-sql-root-cq-a/hi-cold.request.json",
+      "sha256": "1040f99b35bac982a1a8164cb1a69533c86ca2e41ab7eb1561e4d1f7be2b3d46"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-sql-root-cq-a/hi-cold.response.json",
+      "sha256": "c2fb3ccdbd8c4e5aba317a9361fbf85413c1e6a41b31eb88b0562d36460fdbb1"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-sql-root-cq-a/hi-cold.input.json",
+      "sha256": "5541b5cfb339aacb3612829658152777655a92e78564b8bfb29b82dba168c005"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-sql-root-cq-a/hi-cold.delivery.json",
+      "sha256": "b008b6697ab0e7310def3c4c21183a658d0a585ae9e27201f9aa611d79c53326"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-sql-root-cq-a/sql_report.request.json",
+      "sha256": "df335f3077cce292d90015a1a0dfd04ec3362e611474ae6449d75c2f637d98bd"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-sql-root-cq-a/sql_report.response.json",
+      "sha256": "db134bf6f4a890ad2cf293ad0820c303e1ea10b521ad2bef8f23b4b4acd77878"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-sql-root-cq-a/sql_report.input.json",
+      "sha256": "ae1917ed519d08cb127a71d66af794ef400a828d7128d2ffff7fd0cb645849b7"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-sql-root-cq-a/sql_report.delivery.json",
+      "sha256": "8cdcb7aff8b86ead62c4aeabfac9fdd6e18a9ab319434debc87be2f29fb0f375"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-sql-isolated-grade-root-cq-a/grade.json",
+      "sha256": "89cc50cc167395ba3940449871b6dd846f64367cd4064000b22fbb9670cfcd5b"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-sql-isolated-grade-root-cq-a/probe.json",
+      "sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-sql-isolated-grade-root-cq-a/outcome.json",
+      "sha256": "a67874170d2c5471c2262dfb335135999265bf5fd7a27f71f97b1915bbaf3912"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-sql-grade-review-root-cq-a/review.json",
+      "sha256": "081bf5f9c16e1b3ff3a87446d7686b31a374d4c3a233281df293ee5179c705c2"
+    },
+    {
+      "path": "benchmarks/checks/coding-v1/suite.py",
+      "sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-qat-own-header-root-br-a/header.json",
+      "sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-qat-own-header-root-br-a/embedded-template.jinja",
+      "sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4"
+    }
+  ]
+}

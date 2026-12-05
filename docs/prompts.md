@@ -1,5 +1,56 @@
 # Prompt log — Local Coding Lab
 
+5December root checkpoint validation: full438 offline tests PASS33.976s;
+public audit2370files/0findings,2541inline Markdown file targets/0missing,
+and all5tracked PowerShell files parse without errors. Initial maintainer
+invocation mistakenly used Python -I, hiding project imports (224discovered,
+23import errors); the documented command without -I passes unchanged sources.
+This invocation failure is retained separately, not a model or code defect.
+Fresh selected-source/remaining-grader/GPU-export controls8/7/8 PASS, and Q6GPU
+source controls10PASS. First3 GPU reports plus own Q6CPU result are sealed;
+staged exact-byte/whitespace checks precede checkpoint push. Actual remaining
+coding continues; no new identity, canonical-ledger ingestion, retirement or
+expanded completion follows. Q6GPU source staging/materialization and QATGPUKV
+source controls7PASS remain preparation only, no native permission transfer.
+A first ASCII PowerShell-pipe header assertion refused before edits; escaped
+Unicode in the corrected metadata command preserves the actual UTF8 headings.
+
+## 5December QAT GPU first-three coding documentation checkpoint
+
+Continue the autonomous campaign and update only the current Gemma report,
+comparison, README, article lessons and these ongoing logs from three newly
+sealed GPU reports. Root independently whole-read the original answers and
+isolated outcomes: TTL4/34 in7.844s, JS4/8 in4.594s, SQL0/20wrapper errors in3.828s.
+All raw-source formats fail. Each actual7GiB process AND Job/WS3/600s lifetime
+stops clean/no new monitored event, with CUDA35 weights2254.03MiB/CPUembedding
+525.13MiB and CPUq8 cache119.53125MiB. Same task questions/T0/seed73 yield
+different CPU/GPU coding answers; runtime/backend/placement/caps differ, with
+no isolated quality or arithmetic claim. Preserve separate CPU SQL inner-query
+grade, GPU alias observations ungraded, null full12/composite and all unfinished
+file/editor/context/Indic/vision/precision controls. Coverage30/52/22/0 and
+canonical1009/861 remain unchanged. No active DAG/other run output inspected,
+tests/hash/native/download/public JSON/ledger/stage/commit action by this child.
+Root's prior eight exporter controls pass0.029s and three exact exports pass;
+publication audit is root-owned and pending this document checkpoint. Work
+continues; this is not model retirement or campaign completion.
+
+## 5December Q6 measured protocol/context documentation checkpoint
+
+Continue the autonomous campaign while root runs the independently bounded QAT
+GPU coding condition. Whole-read sealed PTQ Q6 report131beb1e… and update five
+maintained Markdown files only. Actual CPU4K hi6.671s/context67.390s retain the
+JSON-fence canonical failure; unchanged-inner7facts/6maps is a separate
+diagnostic. Own CPU/BOS/usage and twoCPUq8arenas,119.53125MiB total, are proved;
+166.328s Job ends clean/no new monitored event,2GiB both/WS4/600. Mapped WS,
+private commit and allocated KV are distinct; physical growth remainsnull.
+QAT/PTQ lineage/converter/quant/vocabulary262208versus262144 and WS3/4 differ,
+so this is no pure bit-depth or intelligence gain. Q6 coding/editor and full12
+remain pending/null,0new identities. Current summaries now cite actual native
+results; historical pre-run labels/cutoffs remain intact. No active outputs,
+tests, hashes, native actions, JSON edits, ledger reconstruction or staging/
+commit by this documentation subtask. Ongoing checkpoint, no final closeout or
+model promotion; the full campaign/report checklist continues.
+
 5December checkpoint validation: latest audit2366/0 and filelinks2527/0;
 reader3PASS0.023s, identity10PASS0.002s; earlier complete438PASS33.605s.
 No public Python/PowerShell changes. Exact staged evidence verification and
