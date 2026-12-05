@@ -1,0 +1,137 @@
+{
+  "schema": "gemma3-4b-ptq-q6-acquisition-and-own-header-v1",
+  "status": "verified-artifact-and-own-header-not-native-qualified",
+  "roster_id": "M50",
+  "artifact": {
+    "repo": "bartowski/google_gemma-3-4b-it-GGUF",
+    "revision": "71506238f970075ca85125cd749c28b1b0eee84e",
+    "filename": "google_gemma-3-4b-it-Q6_K.gguf",
+    "bytes": 3190604192,
+    "sha256": "ee175bbd0c5ab8b3fdc9b707c98df2d0086d5b22e4d79e4dbeec927385b8c659"
+  },
+  "license": "gemma",
+  "source_route": "google/gemma-3-4b-it",
+  "started_utc": "2026-12-05T09:58:03.582180+00:00",
+  "finished_utc": "2026-12-05T10:04:43.226915+00:00",
+  "full_size_and_sha256_verified": true,
+  "free_bytes_after_transfer": 14972891136,
+  "own_header": {
+    "path": "catalog/gemma3-headers/gemma3-4b-it-ptq-q6.json",
+    "sha256": "ca891e4a067a4f5cf372f9b1f6253d5d1691107ffabdfa6b7431f732361db7d4"
+  },
+  "source_header_review": {
+    "path": "catalog/gemma3-headers/gemma3-4b-it-ptq-q6-source-review.json",
+    "sha256": "f087fe7659572394f00828c44c8e247b0750ff159b67b1389d5a5dba6fb0244f"
+  },
+  "selected_token_markers": {
+    "path": "catalog/gemma3-headers/gemma3-4b-it-ptq-q6-selected-token-markers.json",
+    "sha256": "14306e53cef9ffd381f3f80cc3046376b87892a8563ff26450ba7967bfe1d7a4"
+  },
+  "template_sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4",
+  "source_geometry_and_storage": {
+    "status": "own-header-loader-shape-type-storage-reviewed-not-native",
+    "observed_geometry": {
+      "layers": 34,
+      "hidden": 2560,
+      "ffn": 10240,
+      "query_heads": 8,
+      "kv_heads": 4,
+      "key_head_dimension": 256,
+      "value_head_dimension": 256,
+      "context_length": 131072,
+      "vocabulary": 262144
+    },
+    "tensor_count": 444,
+    "tensor_type_counts": {
+      "0": 205,
+      "14": 239
+    },
+    "total_parameters": 3880099328,
+    "tensor_data_start": 6539680,
+    "tensor_payload_bytes": 3184064512,
+    "tensor_storage_span_bytes": 3184064512,
+    "physical_eof_bytes": 3190604192,
+    "output_tensor_present": false,
+    "source_output_tied": true,
+    "runtime_output_duplication_allocation": null,
+    "observed_swa_window": 1024,
+    "observed_swa_pattern_metadata": null,
+    "swa_mask_source": "runtime-default-period6",
+    "source_expanded_swa_mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    "local_layers": 29,
+    "global_layers": 5,
+    "source_default_pattern_29local_5global_matches": true,
+    "native_context": null,
+    "native_render": null,
+    "native_modules": null,
+    "native_cache_arenas": null,
+    "native_bos_policy": null,
+    "native_eog_ids": null,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "native_inference": false,
+    "models_added_to_observed_count": 0
+  },
+  "acquisition_receipt": {
+    "path": "local-data/2026-12-03-autonomous/m50-ptq6-acquisition-root-ch-a/receipt.json",
+    "sha256": "7454a6fbcd4355235bb472f5fbbb6818e675b260ac162c6412a669d72731a1c6"
+  },
+  "capture_helper": {
+    "path": "local-data/2026-12-03-autonomous/m50-ptq6-source-root-ch-a/capture_ptq6_header.py",
+    "sha256": "b31ad5348c40b18dc85970929569be697aad767f3024aa6519c18ad23b80ffb1"
+  },
+  "independent_actual_tensor_review_replay_passed": true,
+  "native_inference": false,
+  "new_observed_identities": 0,
+  "quality_score": null,
+  "expanded_checklist_complete": false,
+  "production_promoted": false,
+  "comparison_with_qat": {
+    "same_template_bytes": true,
+    "qat_vocabulary": 262208,
+    "ptq_vocabulary": 262144,
+    "full_tokenizer_equivalence_proved": false,
+    "numeric_equivalence_proved": false,
+    "pure_quantization_causal_comparison": false
+  },
+  "limitations": [
+    "Same conservative Gemma3family; quantization/download/header alone adds no responding identity or quality result.",
+    "QAT/PTQ training lineage, conversion version, quantization and vocabulary differ; this is not isolated bit-depth causality.",
+    "Own GGUF context/SWA/tied-output geometry is source metadata; actual native token/BOS/EOG/cache/module and runtime allocation proof remain pending."
+  ]
+}

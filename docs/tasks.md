@@ -1,5 +1,50 @@
 # Task log — Local Coding Lab
 
+5December publication checks after GPU/tool/Q6/SQL-inner metadata: audit2366files
+0findings and2527inline filetargets0missing; reader3PASS0.023s and identity
+10PASS0.002s. Earlier full438PASS33.605s remains the complete regression run;
+public executable source remains unchanged. New GGUF header/tensor review was
+actually replayed independently. Staged-byte/whitespace checks and checkpoint
+push precede the next native load; this is not a campaign closeout.
+
+5December SQL inner diagnostic actually runs in the existing WSL namespace:
+source-only helper whole-read, exact sole-fence inner bytes selected at10:740
+without SQL edits; namespaceprobe passes. Same frozen20database fixtures now
+execute the query but all0/20return wrong results. Separate public exact copy
+950ddf32… preserves canonical7dc88a6a…/oldgradef346ac9c… before/after, zero
+extra model requests/ranking credit. Q6 acquisition/header public reporta56dc596…
+and three exact metadata copies now exist; independent actual tensor-review
+replay passes. Actual own PTQQ6 supplemental metadata lookup of </s> yields212
+in262144vocabulary (ca25cddd…), without changing template or claiming native
+proof. No engine is running. Next GPUcoding/Q6protocol sources preparing.
+
+5December10:05UTC continued native results: default-tools CPUcd-a stops clean
+56.579s. Actual all3capsfalse;402-token initialrender is exactly systemfolded
+question/paths without definition/schema, while manually constructed exact
+numbered AGENTS toolhistory returns400/rolesmustalternate. read_file presence
+in question earns no support credit;0probe completions/reads/qualitynull.
+Reporteb8b419e… sealed. Independently scoped GPU35/RAMq8 qualification8controls
+PASS0.040s; actual11-part/profile integration and full-history admission pass.
+Native37200 closes clean100.375s with CUDA14module/35of35 proof, CPU525.13/
+CUDA2254.03MiB model buffers and same CPU42.50+77.03MiB cache. Same payloads
+exceptalias; hi0.828s/context6.422s, same JSON fence/canonicalfail/inner7facts6maps.
+Report0f01b254… sealed, actual memory/resource/cleanup limits retained; no GPU
+incident fix or long-context claim. Source/root budget7GiBANDJob differs from
+CPU2GiB; original kernel/monitor/helper ceilings unchanged.
+
+Q6 four source controls PASS0.028s; reviewed original/generated downloader/
+capture diffs precede actual94633download09:58:03→10:04:43UTC/fullsizeSHA.
+Receipt7454a6fb… leaves14,972,891,136bytes free. Own streaming metadata capture
+reviewf087fe76…/headerca891e4a… verifies444tensors/205F32/239Q6_K, actual
+262144vocabulary/3,880,099,328params versus QAT262208/3,880,263,168; same
+template7de1c58e… does not imply tokenizer/numeric equivalence. No Q6 native yet.
+Download/header add0identities. Engine-off WSL snapshot has~1.6GiB resident,
+~0.44GiB guest file cache; no abandoned loaded model/large cache established.
+Owner apps stay open; no broad process termination or kernel/cache tuning.
+Next QAT GPUcoding, SQL inner diagnostic, Q6 own protocol, context/Indic/editor/
+vision. Completed-agent follow-on work must use followup_task; queued messages
+alone do not start another agent turn. Goal remains active without owner asks.
+
 5December checkpoint checks: full438offline tests PASS33.605s; public audit
 2359files0findings,2513inline filelinks0missing and all5tracked PowerShell files
 parse. Identity/docs5controlsPASS0.179s and actual counter30/52/22/0. Public

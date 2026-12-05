@@ -1,5 +1,22 @@
 # Article ledger: claims, evidence and experiments
 
+Follow-up to the SQLite-wrapper caveat: the [separate unchanged inner query](reports/2026-12-05-gemma3-4b-qat-sql-inner-diagnostic.json)
+also gives0/20 wrong-result fixtures. Wrapper formatting and actual query logic
+both fail, under distinct recorded selections. No repaired answer or additional
+model generation was used, and the canonical0/20 remains exactly preserved.
+
+5December cache/placement and interface correction:
+[same-input Gemma GPU weights with RAM KV](reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-hi-and-context.json)
+reduces the supplied1K wire70.672→6.422s and greeting4.125→0.828s, with the
+same answer/format failure. Both RAM cache arenas stay119.53125MiB; placement,
+runtime/backend and process cap differ. Memory placement can improve serving
+without repairing model output or proving long-context growth/retention.
+[Actual tool render](reports/2026-12-05-gemma3-4b-qat-default-tools-render-only.json)
+omits the tool definition and rejects history400; more RAM or a larger context
+does not fix that tested template interface. PTQQ6 now has its own verified
+artifact/header with a smaller vocabulary than QAT, so a later comparison must
+also retain training/converter/tokenizer confounds rather than claiming pure bits.
+
 5December precision lesson: community QATQ4_0 does not guarantee correct code.
 [Selected Gemma CPU tests](docs/tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)
 give TTL4/34 and JS3/8. SQL0/20 is dominated by an unrecognized sqlite fence;

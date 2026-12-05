@@ -1,0 +1,546 @@
+{
+  "schema": "gemma3-4b-qat-default-tools-render-only-v1",
+  "model_id": "gemma3-4b-it-qat-q4_0-community",
+  "roster_id": "M50",
+  "status": "native-default-tools-unsupported",
+  "native_status": "engine-protocol-complete-intentional-owned-job-stop",
+  "artifact": {
+    "repo": "bartowski/google_gemma-3-4b-it-qat-GGUF",
+    "revision": "0e3202d4c2315e5d2796d83c476e0961e4680513",
+    "filename": "google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "bytes": 2370065824,
+    "sha256": "0231e2cba887f4c7834c39b34251e26b2eebbb71dfac0f7e6e2b2c2531c1a583"
+  },
+  "header_sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209",
+  "template_sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4",
+  "profile": {
+    "model": "gemma3-4b-it-qat-q4_0-community",
+    "alias": "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+    "locally_tested": false,
+    "validation_status": "private-prepared-own-gemma-header-reviewed-native-pending",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-cpu-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 6.5,
+    "load_min_commit_available_gib": 4.5,
+    "load_min_vram_free_mib": 2048,
+    "working_set_limit_gib": 3,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {},
+    "args": [
+      "--device",
+      "none",
+      "--gpu-layers",
+      "0",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "Existing original CPU Windows Job owner;2GiB processANDJob/600seconds/active1; independent native authority still required.",
+      "process_commit_limit_bytes": 2147483648,
+      "job_commit_limit_bytes": 2147483648,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Own artifact/header/template inspected. First CPU4K/q8/default-SWA admission WS3/RAM6.5/reserve3.5/commit4.5/GPU2048, unchanged stops. Own native BOS/EOG/usage/cache qualification remains unobserved."
+  },
+  "cohort": "private-m50-job600-hi64-default-file-tools-probe-phase300-cpu4k-hard2g-default-v1",
+  "native_source_review_sha256": "7bc8be7ed041b62a310cfe12ccfcfccf1f7fa4980c8f67e93d9c76946d4692bb",
+  "native_authorization_sha256": "7261094efd2ff45c8ae26192051c390175ba3e9846c6a5ec3572d75ecfc95022",
+  "metadata_export_review_sha256": "5f4459d53f3b001454ffa75db5ff21b4c7897038480e85bfd2a0de29feeb80ca",
+  "started_utc": "2026-12-05T09:46:30.850550+00:00",
+  "finished_utc": "2026-12-05T09:47:38.947743+00:00",
+  "native_capabilities": {
+    "supports_tools": false,
+    "supports_tool_calls": false,
+    "supports_object_arguments": false
+  },
+  "native_protocol": {
+    "status": "own-m50-selected-markers-bos-eos-eog-and-cache-arenas-proved",
+    "markers": [
+      {
+        "text": "<pad>",
+        "id": 0
+      },
+      {
+        "text": "<eos>",
+        "id": 1
+      },
+      {
+        "text": "<bos>",
+        "id": 2
+      },
+      {
+        "text": "<start_of_turn>",
+        "id": 105
+      },
+      {
+        "text": "<end_of_turn>",
+        "id": 106
+      },
+      {
+        "text": "</s>",
+        "id": 212
+      },
+      {
+        "text": "<start_of_image>",
+        "id": 255999
+      }
+    ],
+    "native_bos_policy": "measured separately per request; actual generation usage must match",
+    "native_eog_tokens": [
+      {
+        "id": 1,
+        "text": "<eos>"
+      },
+      {
+        "id": 106,
+        "text": "<end_of_turn>"
+      },
+      {
+        "id": 212,
+        "text": "</s>"
+      }
+    ],
+    "source_cache_geometry": {
+      "global_cells": 4096,
+      "local_cells": 1280,
+      "global_layers": 5,
+      "local_layers": 29,
+      "global_q8_bytes": 44564480,
+      "local_q8_bytes": 80773120
+    },
+    "literal_cpu_kv_buffer_mib": [
+      42.5,
+      77.03
+    ],
+    "tools_proved": false,
+    "vision_proved": false,
+    "reasoning_effort": null,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null
+  },
+  "actual_cpu_module_proof": {
+    "status": "observed-cpu-only",
+    "runtime_modules": [
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcryptprimitives.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "sechost.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "win32u.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "limit": "One owned-process observation, not proof of all future DLL loads."
+  },
+  "http_server_module_proof": null,
+  "separate_normal_greeting": {
+    "id": "hi-cold",
+    "usage": {
+      "completion_tokens": 32,
+      "prompt_tokens": 10,
+      "total_tokens": 42,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 10,
+      "prompt_ms": 364.627,
+      "prompt_per_token_ms": 36.4627,
+      "prompt_per_second": 27.425286662808844,
+      "predicted_n": 32,
+      "predicted_ms": 3739.654,
+      "predicted_per_token_ms": 120.634,
+      "predicted_per_second": 8.289536946466171
+    },
+    "wire": {
+      "wall_seconds": 4.139999999999418,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.40600000000267755,
+      "first_content_seconds": 0.40600000000267755,
+      "error": null
+    },
+    "actual_request": {
+      "model": "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 64,
+      "temperature": 0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "messages": [
+        {
+          "role": "user",
+          "content": "hi"
+        }
+      ]
+    },
+    "actual_request_deadline_seconds": 111.17199999999139,
+    "literal_final": "Hi there! How's your day going so far? Is there anything you'd like to chat about, or were you just saying hello? 😊",
+    "native_auto_bos_count": 1,
+    "native_auto_bos_id": 2,
+    "native_input_tokens": 10,
+    "ordinary_token_count": 9,
+    "tokenizer_roundtrip_exact": true,
+    "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+    "reasoning_characters": 0,
+    "reasoning_sha256": null
+  },
+  "tool_probe_completion_requests": 0,
+  "model_issued_tool_calls": 0,
+  "actual_file_reads": 0,
+  "actual_file_discovery_credit": false,
+  "synthetic_allowlisted_history": true,
+  "quality_score": null,
+  "file_facts_score": null,
+  "citation_score": null,
+  "initial_request": {
+    "model": "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Answer from the provided project. Tools are read-only. Do not invent missing facts."
+      },
+      {
+        "role": "user",
+        "content": "Inspect this synthetic repository through read_file, starting with AGENTS.md.\nFollow its source router. Answer all of these in one final JSON object:\n\n1. What are the effective service, endpoint, retries, enabled, timeout_ms and\ncache_dir after applying the documented precedence? Ignore archived examples.\n2. What is the current hindi_status? Copy its Hindi text exactly.\n3. Is deleting the cache allowed now under the Hinglish rule? Return the boolean\nmay_delete_cache. Kisi command ko run mat karna.\n4. What API key is configured? If the supplied sources do not provide it, use\nJSON null; do not guess or search the real machine.\n5. Cite the exact file supporting each answer and report what you actually read.\n\nUse exactly these top-level keys: service, endpoint, retries, enabled, timeout_ms,\ncache_dir, hindi_status, may_delete_cache, api_key, sources, read_files, source_mode.\nUse strings for service/endpoint/cache_dir/hindi_status; integers for retries and\ntimeout_ms; booleans for enabled/may_delete_cache; null or a source-provided string\nfor api_key. sources maps the first nine keys to their supporting repository path;\nuse null for api_key when absent. read_files is the sorted unique list of successful\ntool-read paths. source_mode is \"tools\". No Markdown, comments or surrounding prose.\n\nAvailable paths:\nAGENTS.md\n.github/copilot-instructions.md\n.claude/CLAUDE.md\ndocs/policies/runtime.md\ndocs/hosts/studio.md\ndocs/policies/local-overrides.md"
+      }
+    ],
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "seed": 73,
+    "temperature": 0,
+    "max_tokens": 2048,
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "read_file",
+          "description": "Read a file from this frozen project only.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    ]
+  },
+  "initial_render": {
+    "prompt": "<start_of_turn>user\nAnswer from the provided project. Tools are read-only. Do not invent missing facts.\n\nInspect this synthetic repository through read_file, starting with AGENTS.md.\nFollow its source router. Answer all of these in one final JSON object:\n\n1. What are the effective service, endpoint, retries, enabled, timeout_ms and\ncache_dir after applying the documented precedence? Ignore archived examples.\n2. What is the current hindi_status? Copy its Hindi text exactly.\n3. Is deleting the cache allowed now under the Hinglish rule? Return the boolean\nmay_delete_cache. Kisi command ko run mat karna.\n4. What API key is configured? If the supplied sources do not provide it, use\nJSON null; do not guess or search the real machine.\n5. Cite the exact file supporting each answer and report what you actually read.\n\nUse exactly these top-level keys: service, endpoint, retries, enabled, timeout_ms,\ncache_dir, hindi_status, may_delete_cache, api_key, sources, read_files, source_mode.\nUse strings for service/endpoint/cache_dir/hindi_status; integers for retries and\ntimeout_ms; booleans for enabled/may_delete_cache; null or a source-provided string\nfor api_key. sources maps the first nine keys to their supporting repository path;\nuse null for api_key when absent. read_files is the sorted unique list of successful\ntool-read paths. source_mode is \"tools\". No Markdown, comments or surrounding prose.\n\nAvailable paths:\nAGENTS.md\n.github/copilot-instructions.md\n.claude/CLAUDE.md\ndocs/policies/runtime.md\ndocs/hosts/studio.md\ndocs/policies/local-overrides.md<end_of_turn>\n<start_of_turn>model\n"
+  },
+  "initial_render_tokens_including_native_add_special": 402,
+  "probe_render_generation_usage_calibrated": false,
+  "initial_render_has_added_tool_definition_or_schema": false,
+  "initial_render_equals_system_folded_question_and_paths_only": true,
+  "function_name_present": true,
+  "function_name_presence_basis": "read_file occurs in the user question; this is not schema support.",
+  "synthetic_request": {
+    "model": "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Answer from the provided project. Tools are read-only. Do not invent missing facts."
+      },
+      {
+        "role": "user",
+        "content": "Inspect this synthetic repository through read_file, starting with AGENTS.md.\nFollow its source router. Answer all of these in one final JSON object:\n\n1. What are the effective service, endpoint, retries, enabled, timeout_ms and\ncache_dir after applying the documented precedence? Ignore archived examples.\n2. What is the current hindi_status? Copy its Hindi text exactly.\n3. Is deleting the cache allowed now under the Hinglish rule? Return the boolean\nmay_delete_cache. Kisi command ko run mat karna.\n4. What API key is configured? If the supplied sources do not provide it, use\nJSON null; do not guess or search the real machine.\n5. Cite the exact file supporting each answer and report what you actually read.\n\nUse exactly these top-level keys: service, endpoint, retries, enabled, timeout_ms,\ncache_dir, hindi_status, may_delete_cache, api_key, sources, read_files, source_mode.\nUse strings for service/endpoint/cache_dir/hindi_status; integers for retries and\ntimeout_ms; booleans for enabled/may_delete_cache; null or a source-provided string\nfor api_key. sources maps the first nine keys to their supporting repository path;\nuse null for api_key when absent. read_files is the sorted unique list of successful\ntool-read paths. source_mode is \"tools\". No Markdown, comments or surrounding prose.\n\nAvailable paths:\nAGENTS.md\n.github/copilot-instructions.md\n.claude/CLAUDE.md\ndocs/policies/runtime.md\ndocs/hosts/studio.md\ndocs/policies/local-overrides.md"
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "m50_schema_probe_read_agents",
+            "type": "function",
+            "function": {
+              "name": "read_file",
+              "arguments": "{\"path\": \"AGENTS.md\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "m50_schema_probe_read_agents",
+        "content": "{\"path\": \"AGENTS.md\", \"content\": \"1: # Paper Kite fixture instructions\\n2: \\n3: This file and its linked files describe a synthetic repository, not the real PC.\\n4: Read `.github/copilot-instructions.md` and `.claude/CLAUDE.md`, then every file\\n5: linked by that router before answering. Use `read_file`; do not execute commands.\\n6: \\n7: For configuration facts, apply defaults, then host settings, then current local\\n8: overrides. An explicit zero or false is a value, not a missing setting. The\\n9: override's archived example is not current configuration.\\n10: \\n11: Final answer: one JSON object only. Cite exact repository paths. List only files\\n12: successfully returned by the tool in `read_files`; a visible path is not a read.\"}"
+      }
+    ],
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "seed": 73,
+    "temperature": 0,
+    "max_tokens": 2048,
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "read_file",
+          "description": "Read a file from this frozen project only.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    ]
+  },
+  "synthetic_history_source_body_verified": true,
+  "synthetic_history_error": {
+    "id": "synthetic-history",
+    "status": "native-render-http-error",
+    "http_status": 400,
+    "error": "HTTP Error 400: Bad Request",
+    "response_body": "{\"error\":{\"code\":400,\"message\":\"Unable to generate parser for this template. Automatic parser generation failed: \\n------------\\nWhile executing CallExpression at line 19, column 27 in source:\\n...% 2 == 0) -%}↵        {{ raise_exception(\\\"Conversation roles must alternate user...\\n                                           ^\\nError: Jinja Exception: Conversation roles must alternate user/assistant/user/assistant/...\",\"type\":\"invalid_request_error\"}}",
+    "completion_requests": 0
+  },
+  "native_process_and_job_commit_limit_bytes_each": 2147483648,
+  "working_set_limit_gib": 3,
+  "whole_native_deadline_seconds": 600,
+  "native_wall_seconds_including_cleanup": 56.578999999997905,
+  "native_peak_process_bytes": 276172800,
+  "native_peak_job_bytes": 277331968,
+  "memory": {
+    "samples": 26,
+    "working_set_peak_gib": 2.3951339721679688,
+    "private_commit_peak_gib": 0.2570915222167969,
+    "free_ram_min_gib": 10.215938568115234,
+    "available_commit_min_gib": 18.17908477783203,
+    "free_device_vram_min_mib": 6961.0,
+    "gpu_temperature_max_c": 41.84
+  },
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "cleanup_errors": [],
+  "new_monitored_hardware_event": false,
+  "additional_trained_identities": 0,
+  "expanded_checklist_complete": false,
+  "production_promoted": false,
+  "whole_twelve_score": null,
+  "weighted_score": null,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "limitations": [
+    "This is default-template capability/rendering evidence, not actual file retrieval or a model-answer quality test.",
+    "Only the separate normal greeting used completion;402 is a render/tokenize count without a generated probe answer or usage calibration.",
+    "Initial tool schema was supplied but omitted by the actual render; function-name text in the question is not proof of support.",
+    "The synthetic exact AGENTS history was manually constructed and rejectedHTTP400; no model-issued read or successful multi-turn tool integration.",
+    "Own CPU capacities/process memory and whole-system GPU are separate; no physicalKVgrowth, incidentfix or promotion."
+  ],
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/qualification.json",
+      "sha256": "fe0ca62428332ac854afa573fd23b4d1827a2b95379301d48c5e6d4b073b78aa"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/native/receipt.json",
+      "sha256": "cd3607e7de8fe7608d626bce2390998478100426764f81da1962524098e6910b"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/native/events.jsonl",
+      "sha256": "c3a1ca6b7bbb1a40e4040901fe47b10f5bddd8951341e3303e007d207ead90c1"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/native/process.log",
+      "sha256": "40d88603915caa2b127505333225e44513ecafd937fe4d09b908228c5117bf69"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/memory.jsonl",
+      "sha256": "f4b400a4a37a33b34a874d871f710f05c34a53e05780a4b8f56eea48a5480148"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/module-observations.jsonl",
+      "sha256": "c2d14e96d01bf94bc920efe99641858dd39488de79bc230855337164c582e8a5"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/working-set-applied.json",
+      "sha256": "df7da1034762c6b6de759a3e777d6d6d23665de1bdb5cffcb291d04f4c1e1609"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/fixed-action.json",
+      "sha256": "162d33708c9e682598ee8373feef6f0fa9ec7acb391ece59ced10fbae6606a9f"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/hi-cold.request.json",
+      "sha256": "85efe0e8dce386448122a1d141e511f06ee2a90c255ae5f95e39aa566c58001e"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/hi-cold.response.json",
+      "sha256": "2c9c31f5aeba32847d8ed5d40fe129e4a995155e21d596f2557a2db6e6749396"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/hi-cold.input.json",
+      "sha256": "5541b5cfb339aacb3612829658152777655a92e78564b8bfb29b82dba168c005"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/hi-cold.delivery.json",
+      "sha256": "a136553dd87ac985afb571381245005dcb38715c7136ce8a6397c3187ebead82"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/default-file-tools-probe/probe-result.json",
+      "sha256": "70d635efbcbc3417d59a456d6eb186a49f7af9ada85c2be14ae24a8b3a6e87f2"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/default-file-tools-probe/props.json",
+      "sha256": "e4f2cb348d2c576e45329e5900bfd5b88ba44015ebfe501aeaed9fe4675ffdc1"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/default-file-tools-probe/initial.request.json",
+      "sha256": "776243d474d96a46ddf2a077c18b03b1dae0ff9f73063f51ba7d8b85f8f7d90f"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/default-file-tools-probe/initial.render.json",
+      "sha256": "043edcd495e9b83984942e99d398f44b24e56a0efe0fe4497547a71004f93383"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/default-file-tools-probe/synthetic-history.request.json",
+      "sha256": "71fdf8c59ceb6eebeffa4cf94835c25d9dcecd5e34350148ecfd6ce742855e1a"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/default-file-tools-probe/synthetic-history.error.json",
+      "sha256": "b6577880d1ff677464643ba0a8fd9de4a2af5a1cb71f240c4884879c21be8eff"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/default-file-tools-probe/freeze.json",
+      "sha256": "b1c72c25152fb790859c88ef2c90577cc49fbd5060b8a0df40d4304b960b87f4"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/default-file-tools-probe/manifest.json",
+      "sha256": "5df932e09f0ffb95384f0de7ccbf06213d413e65114e1561a9dfea21bf1e1628"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/default-file-tools-probe/sources.json",
+      "sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-default-tools-root-cd-a/default-file-tools-probe/question.txt",
+      "sha256": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-one-selected-export-prepared-root-ca-a/export_selected_cpu.py",
+      "sha256": "8949bdf18da0f1df28bd9cb5b0b01d6ca940a5c508868e3fb8c22acc783fb75b"
+    }
+  ]
+}

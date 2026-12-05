@@ -1,0 +1,62 @@
+{
+  "schema": "m50-sql-unchanged-inner-sqlite-fence-diagnostic-v1",
+  "grade": {
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 0,
+    "checks_run": 20,
+    "all_frozen_checks_reached": true
+  },
+  "canonical_report": {
+    "path": "reports/2026-12-05-gemma3-4b-qat-cpu4k-sql-report.json",
+    "sha256": "7dc88a6a3e80048b6e4b23b8cc587d4c5bb359cdb059d8892eb36252f5f1646d"
+  },
+  "canonical_grade_sha256": "f346ac9c68d3eef95f6b35e85a6561d4b64ee49614c8115deb4a2593dbcad1fb",
+  "canonical_checks_passed": 0,
+  "canonical_checks_run": 20,
+  "canonical_format_pass": false,
+  "canonical_or_ranking_credit": false,
+  "extra_model_requests": 0,
+  "original_response_sha256": "621e49d92a12ba120d786e3184a4a14392f0e57bd03d1c9648c157b90eade712",
+  "selected_inner_source_sha256": "72656f0757257d81afa4da45b94453d7964f6d64f1706ea311e46ada3bc4317d",
+  "selection": {
+    "kind": "sole-sqlite-fence-inner",
+    "character_offsets": [
+      10,
+      740
+    ]
+  },
+  "source_repaired": false,
+  "original_response_envelope_replaced_for_selection_only": true,
+  "selected_inner_source_mounted_without_code_edits": true,
+  "candidate_executed_on_windows": false,
+  "source_observations": "Root whole-read sole sqlite fence and exact inner selection. Direct item/refund join can multiply rows, net is refund SUM not gross minus refunds, customer amount not aggregated, latest ignorescreated_at, paidorders withoutitems lost. Selection removes only surrounding fence into a separate diagnostic envelope; no SQLcode edit or canonical/ranking credit. Actual unchanged frozen20checks determine independent inner result.",
+  "namespace_probe_pass": true,
+  "isolation_limits": {
+    "address_space_mib": 768,
+    "cpu_seconds": 20,
+    "wall_seconds": 40
+  },
+  "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+  "outcome_sha256": "5c5c8985d076cbf03e0ddcd09c1de3548663bf07ba74a7ff876487d784ee5b53",
+  "root_review_sha256": "5ef9ef49c861cd7eab62fcb2e6459cf15d320bedfe5af855bbd770af8c623b14",
+  "grading_helper_sha256": "17172fe716d4df8742654792275ea1bf8f61da509cc43b530b8516345edec4cf",
+  "evaluator_pins": {
+    "suite": [
+      "benchmarks/checks/coding-v1/suite.py",
+      "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5"
+    ],
+    "python": [
+      "benchmarks/checks/coding-v1/evaluate.py",
+      "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c"
+    ],
+    "isolation": [
+      "scripts/run_isolated.py",
+      "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9"
+    ]
+  },
+  "additional_trained_identities": 0,
+  "full_twelve_score": null,
+  "weighted_score": null,
+  "expanded_checklist_complete": false
+}

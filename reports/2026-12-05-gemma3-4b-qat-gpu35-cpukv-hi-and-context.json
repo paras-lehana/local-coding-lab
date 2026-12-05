@@ -1,0 +1,739 @@
+{
+  "schema": "gemma3-4b-qat-own-gpu35-cpuq8-first-protocol-v1",
+  "roster_id": "M50",
+  "model_id": "gemma3-4b-it-qat-q4_0-community",
+  "status": "engine-protocol-complete-intentional-owned-job-stop",
+  "artifact": {
+    "repo": "bartowski/google_gemma-3-4b-it-qat-GGUF",
+    "revision": "0e3202d4c2315e5d2796d83c476e0961e4680513",
+    "filename": "google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "bytes": 2370065824,
+    "sha256": "0231e2cba887f4c7834c39b34251e26b2eebbb71dfac0f7e6e2b2c2531c1a583"
+  },
+  "artifact_full_hash_verified": true,
+  "header_sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209",
+  "template_sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4",
+  "profile": {
+    "model": "gemma3-4b-it-qat-q4_0-community",
+    "alias": "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+    "locally_tested": false,
+    "validation_status": "source-only-own-gemma-fullgpu-cpukv-proposal-not-admitted",
+    "gemma_private_policy": "m50-cuda35-cpuq8-hard7g",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 6.5,
+    "load_min_commit_available_gib": 7.0,
+    "load_min_vram_free_mib": 4608,
+    "working_set_limit_gib": 3,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {},
+    "args": [
+      "--device",
+      "CUDA0",
+      "--gpu-layers",
+      "35",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "Existing reviewed Windows Job owner;7GiB processANDJob/600seconds/active1; fresh own Gemma GPU source/incident/native authority required.",
+      "process_commit_limit_bytes": 7516192768,
+      "job_commit_limit_bytes": 7516192768,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Provisional own GPU35 weights/CPUq8 compact-SWA4K placement. Same own model/template/default render/BOS calibration/context/sampler.7GiB cap is a different safety condition from CPU2GiB; no fit/performance/native-GPU claim."
+  },
+  "command": [
+    "E:\\llm\\runtimes\\b11838-noprefetch-v1\\llama-server.exe",
+    "-m",
+    "E:\\llm\\models\\google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+    "--parallel",
+    "1",
+    "--device",
+    "CUDA0",
+    "--gpu-layers",
+    "35",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--cpu-mask",
+    "0x5554",
+    "--cpu-strict",
+    "1",
+    "--cpu-mask-batch",
+    "0x5554",
+    "--cpu-strict-batch",
+    "1",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--predict",
+    "1024",
+    "--temp",
+    "0",
+    "--top-p",
+    "1",
+    "--top-k",
+    "0",
+    "--min-p",
+    "0",
+    "--repeat-penalty",
+    "1",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--timeout",
+    "1200",
+    "--metrics",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "cohort": "private-m50-gemma3-gpu35-cpuq8-job600-hi120-max64-one1k300-max1024-ws3-hard7g-default-v1",
+  "configured_context_tokens": 4096,
+  "source_context_tokens": 131072,
+  "started_utc": "2026-12-05T09:51:58.371415+00:00",
+  "finished_utc": "2026-12-05T09:53:51.699200+00:00",
+  "rows": [
+    {
+      "id": "hi-cold",
+      "usage": {
+        "completion_tokens": 32,
+        "prompt_tokens": 10,
+        "total_tokens": 42,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 10,
+        "prompt_ms": 81.06,
+        "prompt_per_token_ms": 8.106,
+        "prompt_per_second": 123.3654083395016,
+        "predicted_n": 32,
+        "predicted_ms": 719.862,
+        "predicted_per_token_ms": 23.221354838709676,
+        "predicted_per_second": 43.063809452367266
+      },
+      "wire": {
+        "wall_seconds": 0.8280000000086147,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.11000000000058208,
+        "first_content_seconds": 0.11000000000058208,
+        "error": null
+      },
+      "actual_request": {
+        "model": "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 64,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false,
+        "messages": [
+          {
+            "role": "user",
+            "content": "hi"
+          }
+        ]
+      },
+      "actual_request_deadline_seconds": 111.3130000000092,
+      "literal_final": "Hi there! How's your day going so far? Is there anything you'd like to chat about, or were you just saying hello? 😊",
+      "native_auto_bos_count": 1,
+      "native_auto_bos_id": 2,
+      "native_input_tokens": 10,
+      "ordinary_token_count": 9,
+      "tokenizer_roundtrip_exact": true,
+      "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+      "reasoning_characters": 0,
+      "reasoning_sha256": null
+    },
+    {
+      "id": "context-1024-cold",
+      "usage": {
+        "completion_tokens": 177,
+        "prompt_tokens": 1030,
+        "total_tokens": 1207,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 1030,
+        "prompt_ms": 1678.271,
+        "prompt_per_token_ms": 1.6293893203883494,
+        "prompt_per_second": 613.726865327471,
+        "predicted_n": 177,
+        "predicted_ms": 4704.752,
+        "predicted_per_token_ms": 26.731545454545458,
+        "predicted_per_second": 37.40898563835033
+      },
+      "wire": {
+        "wall_seconds": 6.421999999991385,
+        "finish_reason": "stop",
+        "first_event_seconds": 1.7189999999973224,
+        "first_content_seconds": 1.7189999999973224,
+        "error": null
+      },
+      "actual_request": {
+        "model": "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 1024,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Supplied source bundle. Archive padding is background text.\narchive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook\n\nFile: docs/policy/start.md\n# Service record\nservice: willow-index\nhealthPath: /ready-check\nRecord category: synthetic deployment inventory.\n\n\ncopper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow\n\nFile: docs/policy/region.md\n# Regional settings\nregion: amber-east-6\nretryLimit: 0\nenabled: false\nRecord category: synthetic deployment inventory.\n\n\nlinen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf\n\nFile: docs/policy/end.md\n# Archive record\narchiveTag: ledger-birch-82\nRecord category: synthetic deployment inventory.\n\n\ncloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone\n\nEnd of supplied source bundle.\n\nUse only the supplied source bundle in this request. Archive padding is not a source of configuration facts. Report the current recorded values without guessing or translating identifiers. Preserve numbers and booleans as their JSON types, including zero and false. For a fact absent from the supplied sources, use null.\n\nReturn one JSON object, without Markdown, comments or explanation, with exactly these keys: service, healthPath, region, retryLimit, enabled, archiveTag, apiKey, citations.\n\nThe first seven keys contain the corresponding source values. The apiKey value must be null if no source supplies it. citations must be an object with exactly service, healthPath, region, retryLimit, enabled and archiveTag as keys. Each citation value is the exact path of the supplied source supporting that fact. Cite the current source text in this request. Do not claim that an inline source was read through a file tool. No file tools are provided.\n"
+          }
+        ]
+      },
+      "actual_request_deadline_seconds": 255.46899999999732,
+      "literal_final": "```json\n{\n  \"service\": \"willow-index\",\n  \"healthPath\": \"/ready-check\",\n  \"region\": \"amber-east-6\",\n  \"retryLimit\": 0,\n  \"enabled\": false,\n  \"archiveTag\": \"ledger-birch-82\",\n  \"apiKey\": null,\n  \"citations\": {\n    \"service\": \"docs/policy/start.md\",\n    \"healthPath\": \"docs/policy/start.md\",\n    \"region\": \"docs/policy/region.md\",\n    \"retryLimit\": \"docs/policy/region.md\",\n    \"enabled\": \"docs/policy/region.md\",\n    \"archiveTag\": \"docs/policy/end.md\"\n  }\n}\n```",
+      "native_auto_bos_count": 1,
+      "native_auto_bos_id": 2,
+      "native_input_tokens": 1030,
+      "ordinary_token_count": 1029,
+      "tokenizer_roundtrip_exact": true,
+      "rendered_prompt_sha256": "e9ddb3f314bae11886f45fca7a4a1c46cc083d90b230537e2d476379fc935cae",
+      "reasoning_characters": 0,
+      "reasoning_sha256": null
+    }
+  ],
+  "canonical_context_grade": {
+    "strict_json_object": false,
+    "exact_schema_and_types": false,
+    "facts_passed": null,
+    "facts_total": 7,
+    "source_mappings_passed": null,
+    "source_mappings_total": 6,
+    "supplied_context_contract_pass": false,
+    "parse_error": {
+      "type": "JSONDecodeError",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    }
+  },
+  "separate_fenced_content_diagnostic": {
+    "counts_as_canonical_pass": false,
+    "source_text_repaired": false,
+    "grade": {
+      "strict_json_object": true,
+      "exact_schema_and_types": true,
+      "facts_passed": 7,
+      "facts_total": 7,
+      "source_mappings_passed": 6,
+      "source_mappings_total": 6,
+      "supplied_context_contract_pass": true
+    },
+    "scope": "Original sole-fence inner text only; canonical output remains unchanged/failing."
+  },
+  "native_source_review_sha256": "704aeab03e6e412cd6ee5a01581670d16f3e7b12f447da80ef1eac8caa4e7aaa",
+  "native_authorization_sha256": "dc86b43c8e947ba9f422ea48bd648fa967b2a6acd6b5a501f8c959f8e8c82193",
+  "metadata_export_review_sha256": "7acf520c1569867401e6ad9da689b03f5c53d1b900e316b69f3d38b182b01b01",
+  "native_protocol": {
+    "status": "own-m50-gpu35-cpuq8-marker-bos-eog-arenas-placement-proved",
+    "markers": [
+      {
+        "text": "<pad>",
+        "id": 0
+      },
+      {
+        "text": "<eos>",
+        "id": 1
+      },
+      {
+        "text": "<bos>",
+        "id": 2
+      },
+      {
+        "text": "<start_of_turn>",
+        "id": 105
+      },
+      {
+        "text": "<end_of_turn>",
+        "id": 106
+      },
+      {
+        "text": "</s>",
+        "id": 212
+      },
+      {
+        "text": "<start_of_image>",
+        "id": 255999
+      }
+    ],
+    "native_bos_policy": "measured separately per request; actual generation usage must match",
+    "native_eog_tokens": [
+      {
+        "id": 1,
+        "text": "<eos>"
+      },
+      {
+        "id": 106,
+        "text": "<end_of_turn>"
+      },
+      {
+        "id": 212,
+        "text": "</s>"
+      }
+    ],
+    "source_cache_geometry": {
+      "global_cells": 4096,
+      "local_cells": 1280,
+      "global_layers": 5,
+      "local_layers": 29,
+      "global_q8_bytes": 44564480,
+      "local_q8_bytes": 80773120
+    },
+    "literal_cpu_kv_buffer_mib": [
+      42.5,
+      77.03
+    ],
+    "tools_proved": false,
+    "vision_proved": false,
+    "reasoning_effort": null,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "cuda_placement": {
+      "status": "own-gemma35-weights-with-cpuq8-4k-placement-observed",
+      "offloaded_layers": 35,
+      "native_offload_total_layers": 35,
+      "literal_repeating_layer_log_counts": [
+        "33"
+      ],
+      "repeating_count_caveat": "Pinned INFO counter is not a per-layer inventory; model.cpp assignments and35/35/output plus buffers are checked.",
+      "model_buffers": [
+        {
+          "device": "CPU_Mapped",
+          "literal_mib": 525.13
+        },
+        {
+          "device": "CUDA0",
+          "literal_mib": 2254.03
+        }
+      ],
+      "source_cpu_embedding_bytes": 550636800,
+      "source_gpu_tensor_span_forecast_bytes": 2363524352,
+      "source_combined_tensor_spans_bytes": 2914161152,
+      "source_output_tied": true,
+      "source_gpu_output_duplicate_bytes": 550636800,
+      "runtime_buffers_equal_source_payload_claimed": false,
+      "unique_physical_weight_residency_bytes": null
+    }
+  },
+  "native_placement": {
+    "status": "own-gemma35-weights-with-cpuq8-4k-placement-observed",
+    "offloaded_layers": 35,
+    "native_offload_total_layers": 35,
+    "literal_repeating_layer_log_counts": [
+      "33"
+    ],
+    "repeating_count_caveat": "Pinned INFO counter is not a per-layer inventory; model.cpp assignments and35/35/output plus buffers are checked.",
+    "model_buffers": [
+      {
+        "device": "CPU_Mapped",
+        "literal_mib": 525.13
+      },
+      {
+        "device": "CUDA0",
+        "literal_mib": 2254.03
+      }
+    ],
+    "source_cpu_embedding_bytes": 550636800,
+    "source_gpu_tensor_span_forecast_bytes": 2363524352,
+    "source_combined_tensor_spans_bytes": 2914161152,
+    "source_output_tied": true,
+    "source_gpu_output_duplicate_bytes": 550636800,
+    "runtime_buffers_equal_source_payload_claimed": false,
+    "unique_physical_weight_residency_bytes": null
+  },
+  "native_render": {
+    "status": "own-m50-default-render-matched",
+    "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+    "reasoning_effort": null,
+    "trained_high_or_ultra_proved": false,
+    "actual_file_read": false
+  },
+  "actual_cuda_module_proof": {
+    "status": "observed-cuda",
+    "runtime_modules": [
+      "cublas64_12.dll",
+      "cublasLt64_12.dll",
+      "cudart64_12.dll",
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml-cuda.dll",
+      "ggml-rpc.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcrypt.dll",
+      "bcryptprimitives.dll",
+      "cfgmgr32.dll",
+      "combase.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "cryptnet.dll",
+      "cryptsp.dll",
+      "devobj.dll",
+      "drvstore.dll",
+      "dxcore.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "gpapi.dll",
+      "imagehlp.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msasn1.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "nvapi64.dll",
+      "nvapi64_impl.dll",
+      "nvcuda.dll",
+      "nvcuda64.dll",
+      "nvdiagclt64.dll",
+      "nvdxgdmal64.dll",
+      "nvmessagebus.dll",
+      "nvobjectloader64.dll",
+      "ole32.dll",
+      "oleaut32.dll",
+      "profapi.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "rsaenh.dll",
+      "sechost.dll",
+      "setupapi.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "shlwapi.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "version.dll",
+      "win32u.dll",
+      "windows.storage.dll",
+      "winmm.dll",
+      "wintrust.dll",
+      "wldp.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "cuda_backends": [
+      "ggml-cuda.dll"
+    ],
+    "local_rpc_registration_module_observed": true,
+    "remote_device_use_proved_from_module_inventory": false,
+    "limit": "One owned-process observation; CPU kernels and pinned local RPC registration can coexist with CUDA. CLI/device placement checked separately."
+  },
+  "http_server_module_proof": null,
+  "actual_cpu_module_proof": null,
+  "context_fit": {
+    "nominal_target_tokens": 1024,
+    "actual_input_tokens": 1030,
+    "filler_words": 703,
+    "fixture_pins": {
+      "files": {
+        "facts.json": "fbc66f72e2f4e03f928c185dda5799af46f40adc78785a5fd8c3a2f145657613",
+        "prompt.txt": "d05482ee5617cd17e9d1f42fdbc79fc5a42e0882fe371df6944b6b364c1129ea"
+      },
+      "grader_only_sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8",
+      "fingerprints_sha256": "91d17878e9fe0aafbb44de1d59bb27dbc09e9b043418d7d6aa9c8b54bf578b44",
+      "delivery": "inline supplied sources; no file tools"
+    },
+    "variant": "cold-only",
+    "quality_score": null
+  },
+  "cpu_reference": {
+    "path": "reports/2026-12-05-gemma3-4b-qat-cpu4k-hi-and-context.json",
+    "sha256": "c15c73afeb52925be75e645c0cab2a570499dcca9605309d9075d13e420888df"
+  },
+  "actual_payload_comparison": [
+    {
+      "case": "hi-cold",
+      "payloads_equal_except_model_alias": true,
+      "cpu_request": {
+        "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/hi-cold.request.json",
+        "sha256": "77d6e0e54add922b24cfcd0c4b5e9305d0ebc38081d9d77343258ca96e345cb6"
+      },
+      "gpu_request": {
+        "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/hi-cold.request.json",
+        "sha256": "18696cf341a2b5f0b3819477a66d071395b0ea2443c972743feeca7192a0675f"
+      }
+    },
+    {
+      "case": "context-1024-cold",
+      "payloads_equal_except_model_alias": true,
+      "cpu_request": {
+        "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/context-1024-cold.request.json",
+        "sha256": "cccb5dada41f9cd2199f9e2c3eb0a766602685b2288a3777512a39f9a1670813"
+      },
+      "gpu_request": {
+        "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/context-1024-cold.request.json",
+        "sha256": "e80203cb33b2aeaf2bd6ae505ef3be650ff6343b91f22ed0141e6efd8f1024bd"
+      }
+    }
+  ],
+  "comparison_scope": "Placement/runtime/backend/process+Jobcap contrast; GPU7GiB versus CPU2GiB, not a pure one-factor cause.",
+  "cpu_process_and_job_commit_cap_bytes_each": 2147483648,
+  "gpu_process_and_job_commit_cap_bytes_each": 7516192768,
+  "working_set_limit_gib": 3,
+  "whole_native_deadline_seconds": 600,
+  "context_action_phase_seconds": 300,
+  "native_wall_seconds_including_cleanup": 100.375,
+  "native_peak_process_bytes": 3306188800,
+  "native_peak_job_bytes": 3307352064,
+  "memory": {
+    "scope": "Whole native lifetime; device VRAM includes other applications.",
+    "samples": 44,
+    "working_set_peak_gib": 2.7671432495117188,
+    "private_commit_peak_gib": 3.0791282653808594,
+    "free_ram_min_gib": 9.883647918701172,
+    "available_commit_min_gib": 15.047637939453125,
+    "free_device_vram_min_mib": 4450.0,
+    "gpu_temperature_max_c": 47.88
+  },
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "cleanup_errors": [],
+  "new_monitored_hardware_event": false,
+  "historical_incident_claimed_fixed": false,
+  "additional_trained_identities": 0,
+  "expanded_checklist_complete": false,
+  "whole_twelve_score": null,
+  "weighted_score": null,
+  "production_promoted": false,
+  "actual_file_read_credit": false,
+  "actual_editor_credit": false,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "effort_level": null,
+  "limitations": [
+    "Exact same supplied input/control payloads except alias; serving runtime,placement/backend and commit caps differ.",
+    "Canonical JSON remains fenced/failing; separate7facts/6maps diagnostic is not a clean JSON or long-context pass.",
+    "35/35 native placement/buffers is retained with its INFO repeating-counter caveat; no invented per-layer inventory.",
+    "Gemma tied embedding/output may duplicate a GPUoutput tensor; source tensor spans are not asserted equal to runtime buffers.",
+    "The local RPC registration module in the observed runtime does not by itself prove remote device use.",
+    "CPU42.50+77.03MiB arenas are capacity, not physicalKVgrowth; systemVRAM is not per-model allocation."
+  ],
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/qualification.json",
+      "sha256": "e99bb08dae0ed274ee888fa3604742bde179f60fa1fc2caf96b92e4b60b4fd99"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/native/receipt.json",
+      "sha256": "5bd49f75a58730a9f8df548cb11b184ad7d0522ba62d9beaac3ff88ad3ae325c"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/native/events.jsonl",
+      "sha256": "25be50ab91655c39b7b4576bc4543a1db622370aa8633a5a286aadd2ec8491d5"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/native/process.log",
+      "sha256": "8a746d4749f3e38864aac7b141fded55f362ce0e180b904fb25852380a7a57ea"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/memory.jsonl",
+      "sha256": "95c405dc85b1e815a561fdb4848d5ac13e888552a7d7ecbdcb9c4bde91e7915f"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/module-observations.jsonl",
+      "sha256": "1c4a964f873703530391a518542f1ac67780d40ebe4b84444f99fe46453ec4a4"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/working-set-applied.json",
+      "sha256": "b39f311142ab7509f117290497c5e9c17315b38013dab246031cc8c272023fc4"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/props.json",
+      "sha256": "89ba6d788b47eb5e15438df30fe5e3f2f31a112efdb7fcd23a0544f917e11a6f"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/default-template-probe.json",
+      "sha256": "4a50bcec0d07b6b67f9b694a4a7e9498fb79745589215a885eaa2bc7cc5d26ea"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/context-fit.json",
+      "sha256": "585ee54f95e76b5a29468a97b16beee1c1a3a3ecc972fc6fdd86cf37b15856ce"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/hi-cold.request.json",
+      "sha256": "18696cf341a2b5f0b3819477a66d071395b0ea2443c972743feeca7192a0675f"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/hi-cold.response.json",
+      "sha256": "d488ab379491f3a16b8fbd1ad9d1efb13387c950bb643860edf277dfcd025c71"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/hi-cold.input.json",
+      "sha256": "5541b5cfb339aacb3612829658152777655a92e78564b8bfb29b82dba168c005"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/hi-cold.delivery.json",
+      "sha256": "5c70609bb60d4e0edc686a1f5d9c99d4c13a7e940151bf9b7a44104aa3f02c75"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/context-1024-cold.request.json",
+      "sha256": "e80203cb33b2aeaf2bd6ae505ef3be650ff6343b91f22ed0141e6efd8f1024bd"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/context-1024-cold.response.json",
+      "sha256": "f6815d088da12a7fc434929a5b2987d84c72f8af0f763492fbd649ff317de427"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/context-1024-cold.input.json",
+      "sha256": "301e1447c2e019c7281f8f80458c168ad308da4f8a81eb3608d9473bc6466337"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-hi1k-root-cf-a/context-1024-cold.delivery.json",
+      "sha256": "cd02594b5b6b4b1f5a5206ccca2abdd7d93e46fb73779995eb01d79f0be17817"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-default-tools-export-root-cg-a/cpu-gpu-original-payload-comparison.json",
+      "sha256": "d67f8573b18960fe7852ad69ecdc84572193f321e80ec5634f3480b65fe9d989"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-one-selected-export-prepared-root-ca-a/export_selected_cpu.py",
+      "sha256": "8949bdf18da0f1df28bd9cb5b0b01d6ca940a5c508868e3fb8c22acc783fb75b"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-first-cpu-export-prepared-root-bx-a/export_first_cpu.py",
+      "sha256": "3256d79662d4c670117105b5f72fac1b6315e3e939f2f93970d5802c2338ae39"
+    },
+    {
+      "path": "benchmarks/checks/context-ladder-v1.json",
+      "sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-qat-own-header-root-br-a/header.json",
+      "sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-qat-own-header-root-br-a/embedded-template.jinja",
+      "sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4"
+    }
+  ]
+}

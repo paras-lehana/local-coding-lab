@@ -1,5 +1,43 @@
 # Prompt log — Local Coding Lab
 
+5December checkpoint validation: latest audit2366/0 and filelinks2527/0;
+reader3PASS0.023s, identity10PASS0.002s; earlier complete438PASS33.605s.
+No public Python/PowerShell changes. Exact staged evidence verification and
+publication follow while root reviews the next finite Q6/GPUcoding sources.
+Keep continuous execution and all remaining checklists active.
+
+5December further source-grounded checkpoint: Q6 public acquisitiona56dc596…
+binds exact3.190GB/fullSHA/own header and independent full tensor-review replay;
+three publicmetadata files preserve exact original bytes. Supplemental own
+lookupca25cddd… finds </s>=212 without native proof/template change. SQLinner
+diagnostic950ddf32… independently executes the unchanged selected query in the
+existing namespace and fails all20wrong-result fixtures; canonical wrapper
+report7dc88a6a…/gradef346ac9c… remain unchanged before/after. No new model request
+or ranking credit. README/comparison/model/article pointers reflect actual GPU/
+default-tool/Q6/source-selection evidence; current model remains unpromoted.
+Next actual QAT GPUcoding and Q6 own protocol are preparing in explicit agent
+follow-on turns; complete-model/checklist and50family goal are still pending.
+
+## 5December10:05UTC GPU/RAM-KV evidence, default-tool failure and Q6
+
+Autonomous plan continues after commit418f759. New default-interface report
+eb8b419e… proves absent tool schema/allfalsecaps/history400, with0probe
+generations/model-issued reads and qualitynull. New GPU/RAMq8 report0f01b254…
+proves35/35 and both unchanged RAM arenas; same request payloads exceptalias,
+hi0.828s/context6.422s versus CPU4.125/70.672, same fenced answer/canonicalfail.
+Scope includes different runtime/backend/placement and cap2→7GiB, clean stopped
+Job/no new monitored event, no pure causal/physicalKV/long-context/quality repair.
+
+Q6 verified download94633/receipt7454a6fb… completes10:04:43UTC. Actual own
+headerca891e4a…/reviewf087fe76… has262144vocab/205F32+239Q6_K versus QAT262208/
+mixedmatrix types; exact template matches, fulltokenizer/numericparity unproved.
+Q6 native remains pending,0extraidentities. Model checklist/article lessons now
+include these results; quantization alone has not earned recommendation. RAM
+inspection finds no loaded old engine and only small WSLguestcache, so active
+owner apps preserved. Source-only GPUcoding/Q6protocol/vision/ledger preparation
+continues; explicit followup resumes completed agents rather than message-only
+dispatch. Current counter30/52/22/0 and canonical1009/861 remain distinct.
+
 5December checkpoint verification:438offline tests PASS33.605s, audit2359/0,
 inline links2513/0 and PowerShell5files/0errors. Metadata controls5PASS0.179s,
 independent actual counter30/52/22/0. Projectmethodology now routes own actual

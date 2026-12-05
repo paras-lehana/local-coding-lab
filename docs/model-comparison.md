@@ -1,5 +1,15 @@
 # Current model comparison
 
+Latest [GPU35 with RAM q8 KV](../reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-hi-and-context.json)
+gives Gemma QAT hi0.828s/supplied1K6.422s, versus CPU4.125/70.672s, same actual
+payloads exceptalias and same fenced answer. The [default tool interface](../reports/2026-12-05-gemma3-4b-qat-default-tools-render-only.json)
+omits definitions and rejects tool history400; no actual-read quality score.
+Separate [unchanged SQL inner query](../reports/2026-12-05-gemma3-4b-qat-sql-inner-diagnostic.json)
+fails all20semantic fixtures while canonical wrapper0/20 remains unchanged.
+[PTQ Q6 acquisition](../reports/2026-12-05-gemma3-4b-ptq-q6-acquisition.json)
+is verified with its own262144vocabulary versus QAT262208; native quality remains
+untried. No quantization, speed, coding or intelligence promotion follows.
+
 Latest [Gemma3-4B QATQ4_0 CPU4K coding](tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md):
 TTL4/34 in80.594s, JSmerge3/8 in26.125s, SQL0/20 in48.516s. The unchanged
 sqlite fence causes all20SQL syntax errors in the frozen extractor; inner-query

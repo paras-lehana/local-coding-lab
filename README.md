@@ -11,6 +11,15 @@ binds28condition reports; both Q4/Q6 weights are now
 The canonical ledger has1009configurations/861seals/228columns.
 
 **Current candidate:** [Gemma3-4B QAT Q4_0](docs/tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)
+now also has a [GPU/RAM-KV comparison](reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-hi-and-context.json):
+the same supplied1K answer drops70.672→6.422s, with the same formatting failure.
+Default file tools are [unsupported in its tested template](reports/2026-12-05-gemma3-4b-qat-default-tools-render-only.json).
+CPU coding fails whole contracts: TTL4/34, JS3/8, SQL0/20; the separate unchanged
+inner SQL also fails0/20. [PTQ Q6 is acquired/header-verified](reports/2026-12-05-gemma3-4b-ptq-q6-acquisition.json),
+with native results pending. No replacement is promoted. The earlier first
+protocol checkpoint below retains its narrower cutoff.
+
+Gemma's first protocol
 has a [sealed own CPU4K result](reports/2026-12-05-gemma3-4b-qat-cpu4k-hi-and-context.json): hi4.125s;1030token
 supplied answer70.672s. Fenced JSON fails strict format; unchanged inner
 diagnostic7/7facts6/6maps is separate. Positive CPU9module proof,
