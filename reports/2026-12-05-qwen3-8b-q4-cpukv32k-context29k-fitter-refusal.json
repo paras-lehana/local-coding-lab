@@ -1,0 +1,543 @@
+{
+  "schema": "qwen3-8b-own-cpukv32k-context29k-fitter-refusal-v1",
+  "model_id": "qwen3-8b-q4km",
+  "status": "unscored-diagnostic-failure",
+  "stage": "bounded-owned-server",
+  "specific_outcome": "greeting-completed-then-unsupported-target-fitter-refusal-before-context-POST",
+  "original_error": {
+    "type": "ValueError",
+    "reason": "Finite HTTP qualification failed: {'type': 'ValueError', 'reason': 'Only the four predeclared input targets are allowed'}"
+  },
+  "original_http_status": "unscored-http-diagnostic-failure",
+  "original_http_error": {
+    "type": "ValueError",
+    "reason": "Only the four predeclared input targets are allowed"
+  },
+  "artifact": {
+    "repo": "Qwen/Qwen3-8B-GGUF",
+    "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+    "filename": "Qwen3-8B-Q4_K_M.gguf",
+    "bytes": 5027783488,
+    "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+    "architecture": "qwen3"
+  },
+  "artifact_full_hash_verified": true,
+  "header_sha256": "3b02eb6bc6dab1c0b89352af6139057b111a7fc49e469b885fa11b95f310db6c",
+  "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361",
+  "started_utc": "2026-12-05T07:26:03.742742+00:00",
+  "finished_utc": "2026-12-05T07:27:02.254043+00:00",
+  "cohort": "private-m32-gpu37-cpukv-off32k-ws4p5-context29k-job1800-hi64-phase1500-out2048-v1",
+  "profile": {
+    "model": "qwen3-8b-q4km",
+    "alias": "qwen3-8b-q4km-gpu37-cpukv32k-ws4p5-hard8g-off-lab",
+    "locally_tested": false,
+    "validation_status": "private-prepared-m32-gpu37-no-native-result",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 8.0,
+    "load_min_commit_available_gib": 12.5,
+    "load_min_vram_free_mib": 6000,
+    "working_set_limit_gib": 4.5,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {
+      "enable_thinking": false
+    },
+    "template_probe": {
+      "contains": [
+        "<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+      ],
+      "excludes": []
+    },
+    "args": [
+      "--device",
+      "CUDA0",
+      "--gpu-layers",
+      "37",
+      "--ctx-size",
+      "32768",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--reasoning",
+      "off",
+      "--reasoning-format",
+      "deepseek",
+      "--predict",
+      "64",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "5"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "existing reviewed Windows Job owner; no public lab.run cap claim",
+      "process_commit_limit_bytes": 8589934592,
+      "job_commit_limit_bytes": 8589934592,
+      "whole_job_seconds": 1800,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Independent8GiB cap/12.5GiB available commit forecast; native32K CPU cache; no fit/physical-growth claim.",
+    "m32_private_policy": "m32-cuda37-cpuq8-32k-ws4p5-hard8g"
+  },
+  "configured_context_tokens": 32768,
+  "nominal_planned_context_question_tokens": 29696,
+  "fitter_allowed_targets": [
+    1024,
+    4096,
+    8192,
+    12288
+  ],
+  "actual_context_question_input_tokens": null,
+  "actual_context_posts": 0,
+  "context_cases": [],
+  "context_cases_not_run": [
+    "context-29696-cold",
+    "context-29696-repeat",
+    "context-29696-middle-edit",
+    "context-29696-omitted-history"
+  ],
+  "planned_action_as_recorded": {
+    "id": "context29k",
+    "status": "collection-incomplete",
+    "configured_phase_seconds": 1500,
+    "actual_initial_phase_seconds": 1500,
+    "max_tokens_per_request": 2048,
+    "whole_native_job_seconds": 1800,
+    "cohort": "private-m32-gpu37-cpukv-off32k-ws4p5-job1800-context29k-originalmiddle-four-phase1500-max2048-cacheTTTF-v1",
+    "planned_cases": [
+      "context-29696-cold",
+      "context-29696-repeat",
+      "context-29696-middle-edit",
+      "context-29696-omitted-history"
+    ],
+    "cases": [],
+    "not_run": [
+      "context-29696-cold",
+      "context-29696-repeat",
+      "context-29696-middle-edit",
+      "context-29696-omitted-history"
+    ],
+    "context_cache_plan": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "cache_scope": "cold/repeat/middle-edit each true; omitted false; all independent user-only wire requests",
+    "cold_scope": "First supplied-bundle request after retained greeting/probes, not a forced-empty KV assertion; inspect actual counters",
+    "changed_condition": "Original single cold used cache_prompt:false; this new cold explicitly true. No matched prior-cold speed comparison.",
+    "quality_score": null,
+    "full12_score": null,
+    "expanded_checklist_complete": false,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "error": {
+      "type": "ValueError",
+      "reason": "Only the four predeclared input targets are allowed"
+    }
+  },
+  "source_bundle_delivered": false,
+  "question_fidelity_proved": null,
+  "quality_score": null,
+  "behavior_grade": null,
+  "full_context_ladder_complete": false,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "greeting": {
+    "request_sampler": {
+      "max_tokens": 64,
+      "temperature": 0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "hi"
+      }
+    ],
+    "response_text": "Hello! How can I assist you today? 😊",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 13,
+      "total_tokens": 25,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 13,
+      "prompt_ms": 228.171,
+      "prompt_per_token_ms": 17.551615384615385,
+      "prompt_per_second": 56.974812750086556,
+      "predicted_n": 12,
+      "predicted_ms": 269.182,
+      "predicted_per_token_ms": 24.47109090909091,
+      "predicted_per_second": 40.86454517761217
+    },
+    "benchmark": {
+      "wall_seconds": 0.5310000000026776,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.2649999999994179,
+      "first_content_seconds": 0.2649999999994179,
+      "error": null
+    },
+    "rendered_prompt_sha256": "9f81e9d717249bef5fc543518009ba0e427864fbe56fe8c3e43db5a5a1fb8092",
+    "input_token_count": 13,
+    "native_auto_bos_count": 0,
+    "tokenizer_roundtrip_exact": true,
+    "quality_score": null
+  },
+  "readiness_observed": true,
+  "native_template_probe": {
+    "status": "own-m32-exact-off-render-matched",
+    "enable_thinking": false,
+    "reasoning_effort": null,
+    "scope": "render only; actual token IDs/usage/modules/buffers remain separate",
+    "template_kwargs": {
+      "enable_thinking": false
+    },
+    "trained_thinking_mode": false,
+    "effort_level": null,
+    "rendered_prompt_sha256": "9f81e9d717249bef5fc543518009ba0e427864fbe56fe8c3e43db5a5a1fb8092",
+    "actual_file_read": false
+  },
+  "native_family_history_probe": {
+    "status": "own-m32-native-markers-and-cache-capacity-proved",
+    "markers": [
+      {
+        "name": "endoftext",
+        "text": "<|endoftext|>",
+        "id": 151643
+      },
+      {
+        "name": "im_start",
+        "text": "<|im_start|>",
+        "id": 151644
+      },
+      {
+        "name": "im_end",
+        "text": "<|im_end|>",
+        "id": 151645
+      },
+      {
+        "name": "think_open",
+        "text": "<think>",
+        "id": 151667
+      },
+      {
+        "name": "think_close",
+        "text": "</think>",
+        "id": 151668
+      }
+    ],
+    "source_kv_capacity_bytes": 2566914048,
+    "literal_cpu_q8_kv_mib": "2448.00",
+    "native_tool_history_probed": false,
+    "actual_file_read": false,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "cuda_placement": {
+      "status": "own-m32-cuda37-cpu32kq8-placement-observed",
+      "cuda_assigned_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "literal_cuda_model_buffer_mib": [
+        "4455.34"
+      ],
+      "literal_cpu_model_buffer_mib": [
+        "333.84"
+      ],
+      "literal_cpu_q8_kv_mib": [
+        "2448.00"
+      ],
+      "native_cuda_kv_buffer_reported": false,
+      "source_gpu_weight_span_bytes": 4671766528,
+      "source_cpu_embedding_span_bytes": 350060544,
+      "source_output_tied": false,
+      "all_attention_compute_on_gpu_proved": false,
+      "physical_kv_occupied_bytes": null,
+      "physical_kv_growth_bytes": null
+    }
+  },
+  "actual_cuda_module_proof": null,
+  "reported_native_allocations": [
+    {
+      "line": 1237,
+      "text": "0.00.455.154 I load_tensors:   CPU_Mapped model buffer size =   333.84 MiB"
+    },
+    {
+      "line": 1238,
+      "text": "0.00.455.155 I load_tensors:        CUDA0 model buffer size =  4455.34 MiB"
+    },
+    {
+      "line": 1298,
+      "text": "0.03.071.823 I llama_kv_cache:        CPU KV buffer size =  2448.00 MiB"
+    },
+    {
+      "line": 3298,
+      "text": "0.04.715.682 I sched_reserve:      CUDA0 compute buffer size =   198.33 MiB"
+    },
+    {
+      "line": 3299,
+      "text": "0.04.715.684 I sched_reserve:  CUDA_Host compute buffer size =     2.08 MiB"
+    }
+  ],
+  "reported_cpu_q8_kv_capacity_bytes": 2566914048,
+  "native_status": "observer-stop",
+  "native_stop_reason": "http-qualification-failed",
+  "native_exit_code": 3758096385,
+  "native_wall_seconds_including_cleanup": 44.03199999999197,
+  "process_commit_limit_bytes": 8589934592,
+  "job_commit_limit_bytes": 8589934592,
+  "active_process_limit": 1,
+  "whole_native_deadline_seconds": 1800,
+  "action_phase_seconds": 1500,
+  "working_set_limit_gib": 4.5,
+  "native_job_peaks": {
+    "peak_process_bytes": 8244883456,
+    "peak_job_bytes": 8244883456
+  },
+  "memory_limit_notification_observed": false,
+  "memory_limit_hit_as_recorded": "not-inferred-without-limit-notification",
+  "memory_limit_actually_hit_proved": null,
+  "memory": {
+    "scope": "Sampled whole native lifetime; device VRAM includes other applications",
+    "samples": 20,
+    "working_set_peak_gib": 4.5,
+    "private_commit_peak_gib": 7.678646087646484,
+    "free_ram_min_gib": 4.939979553222656,
+    "available_commit_min_gib": 11.687549591064453,
+    "free_device_vram_min_mib": 1797.0,
+    "gpu_temperature_max_c": 37.41
+  },
+  "initial_preflight": {
+    "time": 1796455567.4233732,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 9.47287368774414,
+    "commit_limit_gib": 94.26077651977539,
+    "commit_available_gib": 19.383094787597656,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6682.0,
+    "gpu_c": 33.97,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "final_preflight": {
+    "time": 1796455576.5541484,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 9.563140869140625,
+    "commit_limit_gib": 94.26077651977539,
+    "commit_available_gib": 19.492198944091797,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6682.0,
+    "gpu_c": 33.97,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "postflight": {
+    "time": 1796455622.1781707,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 9.92953109741211,
+    "commit_limit_gib": 94.26077651977539,
+    "commit_available_gib": 19.554912567138672,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6656.0,
+    "gpu_c": 36.28,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "source_review": {
+    "reviewer": "root",
+    "whole_source_reviewed": true,
+    "approved_for_native_collection": true,
+    "historical_event_baseline": "2026-12-02T15:45:00+00:00",
+    "reviewed_baseline_since": "2026-12-04T18:17:36.083031+00:00"
+  },
+  "source_review_sha256": "ce90124abfcbeb6b467550ba3876cb90c25934d484f723f38677bfe72b1dbd74",
+  "authorization_sha256": "ed6f1c0df00039dd3f27b79567c4b99a134de4e5a3b2bade816705d912646d62",
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "cleanup_errors": [],
+  "new_monitored_hardware_event": false,
+  "historical_incident_claimed_fixed": false,
+  "model_promoted": false,
+  "expanded_checklist_complete": false,
+  "limitations": [
+    "The model loaded, passed own native protocol/allocation qualification and answered hi; the action then failed in the source-pinned target allowlist.",
+    "29696 is not among the fitter's original four targets; no context bundle was fitted, measured or posted, and all four planned context cases remain not_run.",
+    "This is a helper refusal, not a context-memory, retention or model-quality failure; no numerical quality0 follows.",
+    "CPU2448MiB is allocated cache capacity, not observed occupied/resident physical KV or proof of growth with tokens.",
+    "The failure path did not aggregate a top-level CUDA module proof; null remains null while the native protocol and observed module log are retained.",
+    "The greeting uses its actual temperature0/top_p1/top_k0/max64 request; proposed context requests were never sent.",
+    "The original status, observer stop, exit code, memory observations and no-new-event result remain; no stability or hardware-fix claim follows."
+  ],
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-run-root-bl-a/qualification.json",
+      "sha256": "78e1bc16936d2f32d7144a0b361e1b064cde90862cc0738e9abf800aaaa2b862"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-run-root-bl-a/fixed-action.json",
+      "sha256": "c7775fdafcc95669b8c34718691b735c57b0f6a23620ea63306b1623c5a0b37b"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-run-root-bl-a/native/receipt.json",
+      "sha256": "d70f95f218ae67451c1dc62bdb1a33c200b981e4529617b2b3379f0d85c5badd"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-run-root-bl-a/native/events.jsonl",
+      "sha256": "10326c34d3c8d9fb77fac950fb4a147decaf1b09ffcb93f319058b0ca08b2bec"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-run-root-bl-a/native/process.log",
+      "sha256": "6ed4ec68bb61c2acc7a18d721ac96c5812edec809472d8e57afb6b876b52cbe9"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-run-root-bl-a/memory.jsonl",
+      "sha256": "4700490ddf91700b3e6a25c410591eb6538f31d31fe3ac0079ebb5f8f436297c"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-run-root-bl-a/module-observations.jsonl",
+      "sha256": "125f945b0a9ca6dd3853f5aa70485a4961496f65fd83c5b32ee0afc1d603e992"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-run-root-bl-a/working-set-applied.json",
+      "sha256": "2e95faf4302422c38d31fd65fd2639f30814610009b4c94ea8af046058e68851"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-run-root-bl-a/hi-cold.request.json",
+      "sha256": "b44182b97888fb465176ae847473a7c9a1e151adb4b0b5fae632554963586248"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-run-root-bl-a/hi-cold.response.json",
+      "sha256": "5f6764cd5c7639d797b2bab3cca9fb729073986f1c833b0954a48f282d5a0450"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-run-root-bl-a/hi-cold.input.json",
+      "sha256": "46631a32cfab34796e6b98298de28305c95c9125962114afe2bb66bc4d61a307"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-run-root-bl-a/hi-cold.delivery.json",
+      "sha256": "9113e9cb30060b7714ca4fa281829a6a378aa5a64d84f571faa4b5f757cbebc6"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-run-root-bl-a/hi-cold.request.events.jsonl",
+      "sha256": "dde9315dd55f8f7d04d583502f2ec1ce25ae7e4a65df23d3afcd03948e8c5516"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-run-root-bl-a/props.json",
+      "sha256": "9c3b88715ca97f3f3c19f1592c4bac9b654f94d7e49f21699aae7c53942149b1"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-run-root-bl-a/native-marker-probes.json",
+      "sha256": "1d76e1caf1a348425446dd64f5b579b8936a58a551332d580c858661bbbeeffb"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-run-root-bl-a/default-template-probe.json",
+      "sha256": "a37e1e60f82db3c81a05df44b4ee9a8c1ef5db8c059ebca719ac010add56f8b0"
+    },
+    {
+      "path": "scripts/run_context_ladder_candidate.py",
+      "sha256": "a2be6650fb5bc87f32a9d0be311bbf307cd5cb350a7e6109bb7840f4ca98da83"
+    }
+  ]
+}

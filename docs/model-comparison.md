@@ -1,5 +1,45 @@
 # Current model comparison
 
+**Latest5December disposition:** Qwen3-8B's [28-report finite record](../reports/2026-12-05-qwen3-8b-final-disposition.json)
+is sealed; its Q4/Q6 [weights are retired](../reports/2026-12-05-qwen3-8b-retirement.json).
+Canonical1009configs/861seals/154metrics/228columns now includes the combined
+follow-up. [Gemma3-4B QAT](tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)
+acquisition/header checks pass; no native result or intelligence ranking yet. Coverage
+29/52/0 stays unchanged. Earlier dated paragraphs retain their cutoffs.
+
+**5December08:18UTC final M32 cache result:** [GPUq4/29K](../reports/2026-12-05-qwen3-8b-q4-ws4p5-gpuq4kv-context29k-replay.json)
+passes all three strict7/7facts6/6maps answers, middle update and omissionUNKNOWN.
+Same29666-token question: cold46.406s/repeat3.343s/edit28.797s versus RAMq8
+469.890/56.469/334.218s. CUDAq4 cache1296MiB; private peak6.4605GiB/WS4.5GiB,
+whole-device freeVRAM minimum937MiB. Device AND precision change, so these are
+separate diagnostic conditions. Fixed allocation, logical tokens and physical
+KV pages remain different measures; no128K or file-discovery claim. Actual-file
+and coding defects below remain. No more new M32 arms before report/retirement
+and M50; current canonical baseline105/942/798 awaits one combined append.
+
+**5December07:17UTC continuation:** [Q6 ON TTL](../reports/2026-12-05-qwen3-8b-q6-gpu28-native-on-ttl.json)
+passes34/34 in782.953s but violates raw-source-only format with a Python fence.
+Q4ON's66.796s/34checks and Q6OFF's36.687s/4checks retain their own conditions;
+this does not establish a pure quantization ranking or a complete coding score.
+The matched q8KV placements preserve finite facts/maps, while RAM4K increases
+cold/repeat from GPU6.063/1.860s to22.765/9.938s. Both allocate918MiB capacity;
+reuse/live tokens are not unique resident-memory measurements. Read the current
+[model report](tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md)
+for the three sealed cache controls, actual-file/JS/SQL failures and the running
+larger-context diagnostic. New report/ledger/checklist adoption precedes exact
+rotation to M50; no promotion or expanded-complete claim.
+
+**5December06:09UTC continuation:** [Q6GPU28/OFF](../reports/2026-12-05-qwen3-8b-q6-gpu28-hi-and-ttl.json)
+hi1.563s, TTL36.687s/4of34checks: stored values are discarded and expiry is
+returned instead. Actual GPU/CPU weights4563.05/1845.58MiB, q8KV229.5/76.5MiB.
+No matched quant ranking or full12score. [GPU actual4K replay](../reports/2026-12-05-qwen3-8b-q4-gpu-context4k-replay.json)
+passes strict7/7facts6/6maps cold/repeat/middle edit, cache3/4117/1963;
+omission returns UNKNOWN. [Normal Continue D](../reports/2026-12-05-qwen3-8b-q4-normal-editor-d-code-and-freshness.json)
+records manual verbatim save and correct supplied probe/history recovery;
+input Python indentation was stripped before transmission, so its1/6code
+diagnostic cannot rank clean-source model accuracy. Finite ON/cache/file
+controls remain in progress; no promotion or expanded-complete claim.
+
 **5December04:06UTC M32 update:** [GPU supplied1K replay](../reports/2026-12-05-qwen3-8b-q4-gpu-context1k-replay.json)
 has strict7/7facts6/6maps on cold/repeat/edited input, correct middle refresh
 and omissionUNKNOWN. Cold/repeat2.641/1.688s and cache3/1021/14/0 demonstrate

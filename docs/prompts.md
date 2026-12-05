@@ -1,5 +1,188 @@
 # Prompt log — Local Coding Lab
 
+## 5December checkpoint validation and continued native work
+
+Repository after exact retirement and M50 verified own-header: audit2354/0,
+filelinks2498/0; updated-data campaign59PASS9.885s, reader3PASS0.015s,
+identity10PASS0.001s. Earlier complete438PASS34.885s and final source mapper
+20PASS220.022s remain distinct runs. Staged2069sealed evidence files exactly
+match working bytes; CRLF-aware whitespace check passes. No public executable
+code changed. Commit/push this report/data checkpoint and continue directly to
+M50's source-reviewed bounded native greeting/protocol/1K condition. The
+standing owner authorization, at-least50identity threshold and all remaining
+checklists persist; this checkpoint is not goal completion or a request to
+continue. All adapters already route the maintained project sources.
+
+## 5December08:54UTC report, exact retirement and next-model continuation
+
+Followed owner's autonomous test/report/checklist/retire/next request. Combined
+ledger apply67293 publishes105/1009/861/154/32/228 with all old objects and
+four explicit unsent plans retained. M32 immutable28-report/nine-area JSON
+8f55ff77… supplies both exact retirement pins and M50 acquisition dependency;
+actual dry/apply removes only the two full-hash-verified Q4/Q6files, public
+receipt d9e2b18d… . Reports/source/raw evidence/runtime remain. No expanded
+completion or production recommendation claimed; concrete later source-faithful
+editor/8K-versus16K ONmerge budget revisit stays untried in living plan.
+
+M50download starts immediately without owner input and completes08:49:10UTC:
+2,370,065,824bytes/fullSHA0231e2cb… verified; own header/template/selected-token/
+444tensor/type/shape/EOF review actually executed, capture07e220cb… . Model
+source is dense3.880B/34layers/Q8KV4/head256/own262208vocab/declared131072;
+SWAwindow1024+sourceperiod6default gives29local5global. Mixed quant inventory
+and tied-output source are recorded without native allocation or accuracy
+claims. Model-wise report, public source metadata and all indices updated.
+Counter stays29observed/52targets/0complete; first native Gemma qualification
+is next after source review and current gates. Required repository audits and
+Git staged-byte seal/push continue; this remains active goal progress.
+
+## 5December08:39UTC combined ledger and stable retirement dependencies
+
+Continuing owner's standing autonomous request. Stable final disposition
+8f55ff77… binds all28public condition hashes and nine explicit dispositions;
+retirement/M50 share this JSON pin, avoiding mutable Markdown/self-hash cycles.
+Exact Q4/Q6 retirement dry verification passes, no files removed yet. Corrected
+20mapper controls PASS220.022s; actual first import exposes private-vs-public
+reader mismatch. Fresh six-file source-reader delta plus actual positive and
+wrong-hash integration checks preserve the refusal/original sources. New br-a
+preview0a029bda… and assembled375f04df… give105/1009/861/154/32/228 with
+942old configs/798old seals/80refs unchanged; four unsent plans add no attempts.
+Root read all63new metric rows/receipt/pages identities and successful dry
+result. Explicit apply67293 running; no premature canonical count/retirement/
+M50 inference claim. Kept this integration lesson in project methodology;
+reviewed shared Codex/Claude routes and agent-context-maintenance, adapters
+unchanged. M50 own-header capture source is whole-read but not executed; own
+Gemma/token/cache/native facts remain unobserved until acquisition/qualification.
+
+## 5December08:18UTC final GPU cache evidence and validation
+
+Completed standing autonomous final M32 cache experiment; all four original
+finals and clean Job/native receipt reviewed. Exact source-reviewed exporter
+preview was checked and copied byte-exact as sealed public7f844600… . Actual
+29K supplied context passes strict schema/facts/maps/middle/UNKNOWN; GPUq4
+46.406/3.343/28.797s versus CPUq8469.890/56.469/334.218s. Both cache device
+and precision change, no general accuracy or one-factor speed guarantee.
+Updated model/comparison/index/article/living-plan records with allocation,
+logical context, memory/latency and explicit remaining file/coding/UI failures.
+Engine-off438regressions PASS34.885s; publicaudit2273/0, filelinks2433/0,
+PowerShell5/0 and identity29/52/0. Later ledger publication/edits require fresh
+audits. One combined additive ledger is source-preparing; no more M32 arms,
+then stable disposition/dry+exact retirement/M50. Goal remains active.
+
+## 5December08:12UTC autonomous final cache control and rotation preparation
+
+Owner's standing request: keep testing useful combinations, include normal
+VSCode coding/file checks, confirm reports/checklists and continue to the next
+model without more approval questions before50responding trained identities.
+Recovered project/shared instructions and actual source/log receipts. CPU29K
+is now sealed86516c3d… with exact supplied-fact/citation/middle/omission passes;
+allocation2448MiB stays fixed while logical token list grows. GPUq4/32K/29K
+source8controls pass0.101s, materialized whole executable deltas reviewed and
+fresh independent gates pass. One native Job14227 active; greeting0.453s,
+long context not yet graded. Relative CLI source-path refusal is preserved;
+corrected absolute arguments launch exact authorized condition. First combined
+logging patch failed its prompts.md anchor verification with no file edits;
+this fresh patch uses actual read headings. Source-only agents prepare one
+combined ledger append and final disposition; no parallel inference/grading/
+downloads/tests. Canonical105/942/798 stays until actual new adoption. No more
+M32 tuning arms after this amendment; stable report/retire/M50 remains next.
+This is intermediate goal progress, with no expanded-completion claim.
+
+## 5December07:29UTC finite ON screens and RAM-cache continuation
+
+Standing request remains autonomous test/report/checklist/retire/next-model;
+no request for approval or phase closeout. Actual ON-file, JS length and SQL
+reports are sealed75fe3485…/874cc1e0…/7c8e10ac…:0reads/1of9facts/3false read
+claims, empty final at8192output, and0of20SQLfixtures respectively. SQL source
+is unchanged; root interprets its successful saved isolated output after the
+Python-only classifier KeyError. File saved-output CRLF conversion and missing
+failure-path aggregate module field caused preserved exporter refusals; fresh
+projections disclose the conversion/null field and retain original evidence.
+
+Native36K/RAMKV startup has CUDAOOM, near8GiB caps, no readiness or quality;
+sealed9ea0b004… keeps cause uncertainty/no hardware-fix claim. Smaller native32K
+actually loads2448MiB CPUq8 cache and answers hi0.531s, then refuses the29K
+target before context POST because the real fitter admits only1K/4K/8K/12K.
+The stubbed prepare control missed that integration constraint. Root updates
+methodology and requires an actual-function private target-adapter test before
+another separately scoped run. Owner apps/public fitter/global state unchanged.
+
+Old79row/70seal ledger dry passes; explicit apply91341is running metadata-only.
+Canonical863/728 stays until publication receipt. New37row/fidelity-column
+operators are prepared/unbound and root-reviewed by complete deltas/mapper/
+14control source; execution pending adopted942/798base. Further newest rows
+require their own append. Current29observed/52targets/0expanded-complete is
+unchanged. No M32 retirement, M50 acquisition or new model response yet.
+
+## 5December07:10UTC continued autonomous finite controls
+
+Standing owner objective: safely reclaim owned resources when useful, complete
+useful combinations and actual VSCode/file/coding checks, confirm model-wise
+reports/checklists and rotate without waiting for another prompt before50models.
+ProjectAGENTS/sharedCodexguide/platform/logging/router/Windows adapter and
+current README/tasks/methodology/prompts were re-read after compaction. Current
+branch remains experiment/flint-precision-20261024; all evidence/model work is
+under E:/llm. Native inference, grading, downloads and heavy ledger work remain
+sequential. Owner apps and existing hardware settings are untouched.
+
+New stopped results: matched GPU/RAMq8 controls preserve facts/maps/UNKNOWN,
+with RAMKV slower; Q6ON TTL34/34 in782.953s but fenced-source format fails.
+Fresh ON actual-file answer fabricates configuration/read claims with0calls;
+independent JS action now runs. New36K RAMKV source diagnostic is pending root
+controls; disabled40K/9GiB forecast remains blocked by actual8GiB helper ceiling.
+Canonical863configs/728seals and29observed/52targets/0expanded-complete remain
+unchanged. Further tests/report append, exact retirement and M50 acquisition
+are required; this is no completion or final A–G closeout.
+
+## 5December06:20UTC autonomous execution and reporting
+
+Standing owner direction: keep useful combinations, live VSCode/file/coding
+checks and model-wise reports/checklists moving autonomously; rotate exact
+weights after reporting, without asking before at least50distinct models.
+
+New sealed findings: Q6GPU28/OFF TTL4/34, hi1.563s/TTL36.687s with measured
+split weight/cache placement; GPU4118token replay strict7/7facts6/6maps and
+omissionUNKNOWN; normalD code1/6under actual stripped-input indentation,
+correct supplied probe/history and manual verbatim save, no clean ranking.
+D corrected14controlsPASS0.007s/export complete. Q6ON8source controlsPASS0.159s;
+GPU/RAM cache adapter6regressionsPASS0.070s after a preserved pre-native policy
+failure. Corrected ONfile6controlsPASS0.050s, followed by actual RAM9pre-load
+refusal. Root sequencing/placeholder/path refusals are logged without model
+credit. GPU4K distinct WS4.5/RAM8 actual trial is running; no other engine.
+
+M32 old14-report ledger preview passes15execution controls217.033s and proposes
+105/942/798; it remains private until reviewed dry/apply. Current canonical
+104/863/728 and29of52/0expanded-complete stay. Source deltas, actual stopped
+outputs, code review and unchanged isolated grading remain separate. No owner
+app closure, hardware changes, model deletion/download or paid API this cutoff.
+Reports/indexes/article table now distinguish clean API failures from D delivery
+confound. Finite remaining controls and next-model rotation continue; this is
+an intermediate checkpoint, not goal completion or final A–G closeout.
+
+## 5December continuation: actual editor, source preservation and larger context
+
+Owner standing request: continue autonomously, safely reclaim owned resources,
+test useful combinations and normal VSCode coding, confirm report checklists,
+then rotate models without waiting for another prompt before50identities.
+
+ActualD normal Chat/code/manual save and current/earlier-probe checks complete;
+the unchanged delivered code has1/6isolated behavior groups, but backend-wire
+review finds its input Python indentation stripped. Preserve that run as an
+input-confounded diagnostic; clean model comparison stays null. Root read all
+actual source diffs and sealed fidelity c7ceb5c7…; original export fails before
+publication. Corrected exporter pending. Model output/disk bytes remain exact,
+with no repair or autonomous-edit credit. Freshness/current-history values are
+correct, actual file retrieval is not proved. Normal ownedCode closes; no owner
+apps close. Agent-context-maintenance applied to projectAGENTS/methodology;
+shared adapters remain unchanged. The updated rule checks transmitted sources,
+including indentation, rather than treating the DOM draft as delivery proof.
+
+GPU actual4K replay completes7/7facts6/6maps in three variants plusUNKNOWN,
+with measured cache reuse and native918MiB capacity. CPUQ6 admission and8K
+pre-load capacity refusals remain explicit. Q6GPU28 new10source controls pass;
+its native result is pending. Continue already planned controls and next model.
+Coverage remains29/52identities, no expanded checklist completion; canonical
+863/728unchanged. No new model download/deletion, hardware change or paid API.
+
 ## 5December04:06UTC M32 supplied-context reuse and Indic continuation
 
 Request: incorporate sealed GPU context9732743d… and Indic02f55e79… into the

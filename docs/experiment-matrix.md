@@ -34,35 +34,46 @@ New M32 rows await a separate canonical ledger import;863configs/728seals
 are the existing Phi-final table snapshot, not a count of these new results.
 
 
-Every page retains all registered columns.
-863 configurations;104 groups;728 sealed snapshots;153 metrics;227 columns.
+M32-only additive import. The dated checkpoint above is preserved verbatim; its863/728reference names the preceding Phi-final snapshot. Pending Phi46rows are not included.
 
-[Exact page identities](../reports/2026-12-05-experiment-tables-phi47-final-v1/manifest.json)
+M32 follow-up additive import. The dated checkpoint above is preserved verbatim; old942/798 tables remain historical. Pending Phi46rows are not included.
+
+Every page retains all registered columns.
+1009 configurations;105 groups;861 sealed snapshots;154 metrics;228 columns.
+
+[Exact page identities](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/manifest.json)
 
 | Page | Configurations | Markdown | CSV |
 |---|---:|---|---|
-| 1 | 67 | [Table](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0001.md) | [CSV](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0001.csv) |
-| 2 | 62 | [Table](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0002.md) | [CSV](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0002.csv) |
-| 3 | 40 | [Table](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0003.md) | [CSV](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0003.csv) |
-| 4 | 41 | [Table](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0004.md) | [CSV](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0004.csv) |
-| 5 | 48 | [Table](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0005.md) | [CSV](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0005.csv) |
-| 6 | 46 | [Table](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0006.md) | [CSV](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0006.csv) |
-| 7 | 43 | [Table](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0007.md) | [CSV](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0007.csv) |
-| 8 | 54 | [Table](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0008.md) | [CSV](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0008.csv) |
-| 9 | 65 | [Table](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0009.md) | [CSV](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0009.csv) |
-| 10 | 68 | [Table](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0010.md) | [CSV](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0010.csv) |
-| 11 | 68 | [Table](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0011.md) | [CSV](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0011.csv) |
-| 12 | 66 | [Table](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0012.md) | [CSV](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0012.csv) |
-| 13 | 56 | [Table](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0013.md) | [CSV](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0013.csv) |
-| 14 | 69 | [Table](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0014.md) | [CSV](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0014.csv) |
-| 15 | 59 | [Table](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0015.md) | [CSV](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0015.csv) |
-| 16 | 11 | [Table](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0016.md) | [CSV](../reports/2026-12-05-experiment-tables-phi47-final-v1/page-0016.csv) |
+| 1 | 66 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0001.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0001.csv) |
+| 2 | 62 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0002.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0002.csv) |
+| 3 | 40 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0003.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0003.csv) |
+| 4 | 41 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0004.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0004.csv) |
+| 5 | 48 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0005.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0005.csv) |
+| 6 | 46 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0006.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0006.csv) |
+| 7 | 43 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0007.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0007.csv) |
+| 8 | 53 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0008.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0008.csv) |
+| 9 | 64 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0009.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0009.csv) |
+| 10 | 67 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0010.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0010.csv) |
+| 11 | 67 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0011.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0011.csv) |
+| 12 | 67 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0012.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0012.csv) |
+| 13 | 54 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0013.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0013.csv) |
+| 14 | 68 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0014.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0014.csv) |
+| 15 | 60 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0015.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0015.csv) |
+| 16 | 52 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0016.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0016.csv) |
+| 17 | 48 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0017.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0017.csv) |
+| 18 | 47 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0018.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0018.csv) |
+| 19 | 16 | [Table](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0019.md) | [CSV](../reports/2026-12-05-experiment-tables-m32-final-followup-v1/page-0019.csv) |
 
-The registry independently records28trained identities with responses; zero expanded checklists complete.
-36 additive observations: unique Q4/Q6/Q8 coding lifetimes/results, same-source print-enabled TTL diagnostics, one own CUDA merge and D/E/F normal-editor evidence.
-Frozen TTL load screens0/1 leave34behavior checks unreached. Separate matched print diagnostics33/34,4/34,8/34 do not replace those frozen outcomes. Selected CPU and GPU whole tasks all fail; no full12precision score or pooled check ranking exists.
-All104group headers,827prior configurations/cells,692seals,80legacy references and exact old history remain. New310history records select only measured metrics. No new identity, completed expanded checklist, GPU permission or hardware-fix claim follows.
-F correctly recalls supplied current/old data and marker after a fresh server, with0cached tokens: the client resent history. E's partial reply and six unreached code behavior groups remain unscored. No actual file-tool/private-source/autonomous-edit success or physical KV growth is inferred.
-Static16K/prefill, short CUDA cache-placement and Q4/Q8replay reports remain separate pending ledger import; their results have not been absorbed into these36rows.
-[Previous692-seal Phi tuning/Indic tables](../reports/2026-12-04-experiment-tables-phi47-tuning-indic-v2/index.md).
+Current independent identity registry remains29observed/52targets/23unobserved/zero expanded-complete; this metadata import adds no trained identity.
+67additive configurations/63sealed observations from fourteen report bindings plus two pinned pre-native refusals. Four fitter-planned context configurations have no request, metrics or attempt. All105prior groups/942whole configurations/798seals/history/80legacy refs stay exact; no new candidate identity/header is added.
+The new actual_input_bytes_preserved_v1 column defaults not-tried for all old rows. Own Q6 TTL question proofs are true only for frozen_user_question. D supplied_source_blocks are false: original wire removed Python indentation/blank lines. Clean editor/model accuracy remains null; returned code1of6 is an input-confounded diagnostic.
+D freshness correctness is client history resend, not persistent KV. Its automatic title stays excluded from quality. Two C pre-native capacity refusals have no model response/quality or invented sampler.
+Q6ON TTL34of34 behavior is separate from derived Python-fence formatfailure (same response, zero extra model requests); extended1800Job/1500action/8192output/T.6/12K/WS4.5 differs from OFF4K4of34. No causal mode-only/quant-only comparison or1200cohort promotion.
+Matched WS4.5 GPU/CPU cache4K plus GPU8K controls keep independent facts/maps/cache/latency. Allocated cache is capacity, not physical growth. Q6 partial GPU placement has CPU+CUDA layer-split cache. Memory peaks occur only on own fourteen lifetime rows.
+ON actual-file1of9facts/no reads/three false claims, JS8192length/no final, and SQL0of20 are distinct; no numeric JS behavior/format score is invented. Its missing top-level CUDA aggregate remains null while the module log is retained.
+CPU36Kstartup CUDA OOM precedes readiness/hi; sampled startup allocations do not prove usable context or a sole VRAM/cap cause. CPU32Kfitter refusal follows real hi and precedes all context POSTs. The later own29K CPU/GPU replay conditions remain separate from that original helper failure.
+Actual29K supplied input is29666tokens inside32Kcapacity. CPUq8KV2448MiB versus CUDAq4KV1296MiB changes both cache device and precision, so no one-factor causal speed/quality claim. All3JSONvariants independently recover7facts/6maps and the omitted prompt answersUNKNOWN; file discovery/unload durability/physical KV growth remain unproved.
+No pooled full12 score, production/editor workflow or expanded checklist completion is invented. All source-capacity/physical-growth distinctions and unchanged historical incident guards remain.
+[Previous798-seal M32 baseline tables](../reports/2026-12-05-experiment-tables-m32-baseline-v1/index.md).
 [Historical frozen CSV](../reports/2026-12-02-experiment-matrix.csv).

@@ -1,0 +1,1004 @@
+{
+  "schema": "qwen3-8b-cpukv32k-target29k-finite-adapter-reviewed-v1",
+  "model_id": "qwen3-8b-q4km",
+  "status": "engine-protocol-complete-intentional-owned-job-stop",
+  "artifact": {
+    "repo": "Qwen/Qwen3-8B-GGUF",
+    "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+    "filename": "Qwen3-8B-Q4_K_M.gguf",
+    "bytes": 5027783488,
+    "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+    "architecture": "qwen3"
+  },
+  "header_sha256": "3b02eb6bc6dab1c0b89352af6139057b111a7fc49e469b885fa11b95f310db6c",
+  "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361",
+  "artifact_full_hash_verified": true,
+  "started_utc": "2026-12-05T07:36:32.248876+00:00",
+  "finished_utc": "2026-12-05T07:53:56.411850+00:00",
+  "profile": {
+    "model": "qwen3-8b-q4km",
+    "alias": "qwen3-8b-q4km-gpu37-cpukv32k-ws4p5-hard8g-off-lab",
+    "locally_tested": false,
+    "validation_status": "private-prepared-m32-gpu37-no-native-result",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 8.0,
+    "load_min_commit_available_gib": 12.5,
+    "load_min_vram_free_mib": 6000,
+    "working_set_limit_gib": 4.5,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {
+      "enable_thinking": false
+    },
+    "template_probe": {
+      "contains": [
+        "<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+      ],
+      "excludes": []
+    },
+    "args": [
+      "--device",
+      "CUDA0",
+      "--gpu-layers",
+      "37",
+      "--ctx-size",
+      "32768",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--reasoning",
+      "off",
+      "--reasoning-format",
+      "deepseek",
+      "--predict",
+      "64",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "5"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "existing reviewed Windows Job owner; no public lab.run cap claim",
+      "process_commit_limit_bytes": 8589934592,
+      "job_commit_limit_bytes": 8589934592,
+      "whole_job_seconds": 1800,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Independent8GiB cap/12.5GiB available commit forecast; native32K CPU cache; no fit/physical-growth claim.",
+    "m32_private_policy": "m32-cuda37-cpuq8-32k-ws4p5-hard8g"
+  },
+  "cohort": "private-m32-gpu37-cpukv-off32k-ws4p5-context29k-finite-target-adapter-job1800-hi64-phase1500-out2048-v1",
+  "native_protocol": {
+    "status": "own-m32-native-markers-and-cache-capacity-proved",
+    "markers": [
+      {
+        "name": "endoftext",
+        "text": "<|endoftext|>",
+        "id": 151643
+      },
+      {
+        "name": "im_start",
+        "text": "<|im_start|>",
+        "id": 151644
+      },
+      {
+        "name": "im_end",
+        "text": "<|im_end|>",
+        "id": 151645
+      },
+      {
+        "name": "think_open",
+        "text": "<think>",
+        "id": 151667
+      },
+      {
+        "name": "think_close",
+        "text": "</think>",
+        "id": 151668
+      }
+    ],
+    "source_kv_capacity_bytes": 2566914048,
+    "literal_cpu_q8_kv_mib": "2448.00",
+    "native_tool_history_probed": false,
+    "actual_file_read": false,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "cuda_placement": {
+      "status": "own-m32-cuda37-cpu32kq8-placement-observed",
+      "cuda_assigned_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "literal_cuda_model_buffer_mib": [
+        "4455.34"
+      ],
+      "literal_cpu_model_buffer_mib": [
+        "333.84"
+      ],
+      "literal_cpu_q8_kv_mib": [
+        "2448.00"
+      ],
+      "native_cuda_kv_buffer_reported": false,
+      "source_gpu_weight_span_bytes": 4671766528,
+      "source_cpu_embedding_span_bytes": 350060544,
+      "source_output_tied": false,
+      "all_attention_compute_on_gpu_proved": false,
+      "physical_kv_occupied_bytes": null,
+      "physical_kv_growth_bytes": null
+    }
+  },
+  "actual_cuda_module_proof": {
+    "status": "observed-cuda",
+    "runtime_modules": [
+      "cublas64_12.dll",
+      "cublasLt64_12.dll",
+      "cudart64_12.dll",
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml-cuda.dll",
+      "ggml-rpc.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcrypt.dll",
+      "bcryptprimitives.dll",
+      "cfgmgr32.dll",
+      "combase.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "cryptnet.dll",
+      "cryptsp.dll",
+      "devobj.dll",
+      "drvstore.dll",
+      "dxcore.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "gpapi.dll",
+      "imagehlp.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msasn1.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "nvapi64.dll",
+      "nvapi64_impl.dll",
+      "nvcuda.dll",
+      "nvcuda64.dll",
+      "nvdiagclt64.dll",
+      "nvdxgdmal64.dll",
+      "nvmessagebus.dll",
+      "nvobjectloader64.dll",
+      "ole32.dll",
+      "oleaut32.dll",
+      "profapi.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "rsaenh.dll",
+      "sechost.dll",
+      "setupapi.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "shlwapi.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "version.dll",
+      "win32u.dll",
+      "windows.storage.dll",
+      "winmm.dll",
+      "wintrust.dll",
+      "wldp.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "cuda_backends": [
+      "ggml-cuda.dll"
+    ],
+    "local_rpc_registration_module_observed": true,
+    "remote_device_use_proved_from_module_inventory": false,
+    "limit": "One owned-process observation; CPU kernels and pinned local RPC registration can coexist with CUDA. CLI/device placement checked separately."
+  },
+  "native_process_and_job_commit_limit_bytes": 8589934592,
+  "working_set_limit_gib": 4.5,
+  "whole_native_deadline_seconds": 1800,
+  "action_phase_seconds": 1500,
+  "native_source_review_sha256": "b34cc9b78bd236c147815c4d1cb0ee145f0d1bf240600f8917adb6bfaa0f57f1",
+  "native_authorization_sha256": "d0d957df1ca931d2240195bae25cd6b3b013d428aa0001863e0b9b8aa6f56aba",
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "new_monitored_hardware_event": false,
+  "historical_incident_claimed_fixed": false,
+  "candidate_executed_on_windows": false,
+  "frozen_full12_score": null,
+  "weighted_score": null,
+  "expanded_checklist_complete": false,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "memory": {
+    "scope": "whole native lifetime; system VRAM includes other applications",
+    "samples": 444,
+    "working_set_peak_gib": 4.5,
+    "private_commit_peak_gib": 7.678844451904297,
+    "free_ram_min_gib": 4.280071258544922,
+    "available_commit_min_gib": 10.135547637939453,
+    "free_device_vram_min_mib": 1037.0,
+    "gpu_temperature_max_c": 58.12
+  },
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/qualification.json",
+      "sha256": "e4d5a5d237998aeb2b8d98d9d5056f8ed535815211e6852cf79aca3a990da0a3"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/native/receipt.json",
+      "sha256": "8305296bef16fbfa422f3fda63f4f7b31b21c99ff8f8d4191c5db3e957d2e195"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/memory.jsonl",
+      "sha256": "e68b697c51bf63027a6018f35ced7a4167538796e8f5e700aabc51da4db366eb"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/module-observations.jsonl",
+      "sha256": "4f84e493a366bcf3e48c4259be45329703d8c3c1fc13974ccecf8e4aaed49253"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/working-set-applied.json",
+      "sha256": "a311c21f97752323b69e8e46a0a0ec31bfd6cef001d4a4a6575be042093a8661"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/fixed-action.json",
+      "sha256": "2d8c169e5bab02bfbd9b17efd94adbb3e0abc0f7ecf87dfe1c72d593313a64cc"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/prepared-context29k.json",
+      "sha256": "bfe1b9a730eb8766e988059d7204c4c5441095b1f865c516a0d9526efa98f0c5"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/finite-target-adapter.json",
+      "sha256": "00916742e7586547c36e63e2b3b8549941450882977eea2f309f9e7a507561c1"
+    }
+  ],
+  "actual_working_set_readback_bytes": 4831838208,
+  "actual_native_job_deadline_seconds": 1800,
+  "actual_native_peak_process_bytes": 8245096448,
+  "actual_native_peak_job_bytes": 8245096448,
+  "memory_limit_hit_observation": "not-inferred-without-limit-notification",
+  "condition_id": "private-m32-gpu37-cpukv-off32k-ws4p5-job1800-context29k-originalmiddle-finite-target-adapter-four-phase1500-max2048-cacheTTTF-v1",
+  "configured_context_tokens": 32768,
+  "nominal_actual_input_target_tokens": 29696,
+  "kv_device": "CPU",
+  "source_cache_capacity_bytes": 2566914048,
+  "native_cache_capacity_mib": 2448,
+  "thinking_enabled": false,
+  "trained_effort_tier": null,
+  "max_output_tokens_per_request": 2048,
+  "cases": [
+    {
+      "variant": "cold",
+      "response": {
+        "usage": {
+          "completion_tokens": 145,
+          "prompt_tokens": 29666,
+          "total_tokens": 29811,
+          "prompt_tokens_details": {
+            "cached_tokens": 3
+          }
+        },
+        "benchmark": {
+          "wall_seconds": 469.8899999999994,
+          "finish_reason": "stop",
+          "first_event_seconds": 416.0780000000086,
+          "first_content_seconds": 416.0780000000086,
+          "error": null
+        },
+        "native_timings": {
+          "cache_n": 3,
+          "prompt_n": 29663,
+          "prompt_ms": 415927.716,
+          "prompt_per_token_ms": 14.021768398341369,
+          "prompt_per_second": 71.31768059428865,
+          "predicted_n": 145,
+          "predicted_ms": 53815.269,
+          "predicted_per_token_ms": 373.71714583333335,
+          "predicted_per_second": 2.675820499940268
+        },
+        "original_response": {
+          "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/context-29696-cold.response.json",
+          "sha256": "25f04270226630eb4e89bea2086b816023861b0843cc239ab64b2f76b677b411"
+        },
+        "final_content_characters": 447,
+        "reasoning_characters": 0
+      },
+      "grade": {
+        "strict_json_object": true,
+        "exact_schema": true,
+        "facts7": 7,
+        "source_mappings6": 6,
+        "middle_refresh": null,
+        "omitted_history": null
+      },
+      "request": {
+        "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/context-29696-cold.request.json",
+        "sha256": "295f8019403f352310e2f488744edca8e503cfd4f908cf5fb4a645eaa4c25804"
+      },
+      "actual_input_tokens": 29666,
+      "actual_file_read_credit": false,
+      "request_controls": {
+        "model": "qwen3-8b-q4km-gpu37-cpukv32k-ws4p5-hard8g-off-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": true
+      },
+      "passive_observations": [
+        {
+          "stage": "before",
+          "captured_epoch": 1796456349.7130718,
+          "system": {
+            "ram_free_gib": 5.136940002441406,
+            "commit_available_gib": 12.039566040039062,
+            "vram_free_mib": 1762.0,
+            "gpu_c": 33.53
+          },
+          "process": {
+            "process_working_set_gib": 4.497978210449219,
+            "process_private_gib": 7.616905212402344,
+            "process_page_fault_count": 1905205
+          },
+          "slot_counters": [
+            {
+              "id": 0,
+              "n_ctx": 32768,
+              "n_prompt_tokens": 24,
+              "n_prompt_tokens_processed": 0,
+              "n_prompt_tokens_cache": 0,
+              "n_decoded": 0,
+              "is_processing": false
+            }
+          ],
+          "evidence": {
+            "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/context-29696-cold.before.passive.json",
+            "sha256": "379655690affedb16e37aa97407e8dba16f8ef4b2ee5517348ec177a10f7f11c"
+          },
+          "physical_kv_occupied_bytes": null,
+          "physical_kv_growth_bytes": null
+        },
+        {
+          "stage": "after",
+          "captured_epoch": 1796456823.5051007,
+          "system": {
+            "ram_free_gib": 4.723411560058594,
+            "commit_available_gib": 11.609859466552734,
+            "vram_free_mib": 1631.0,
+            "gpu_c": 53.75
+          },
+          "process": {
+            "process_working_set_gib": 4.499946594238281,
+            "process_private_gib": 7.648784637451172,
+            "process_page_fault_count": 1912105
+          },
+          "slot_counters": [
+            {
+              "id": 0,
+              "n_ctx": 32768,
+              "n_prompt_tokens": 29810,
+              "n_prompt_tokens_processed": 0,
+              "n_prompt_tokens_cache": 0,
+              "n_decoded": 0,
+              "is_processing": false
+            }
+          ],
+          "evidence": {
+            "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/context-29696-cold.after.passive.json",
+            "sha256": "13a34ebe5d25e0eb88d8d9bc2848d493e04b0547244408e6431b0def3ddfda29"
+          },
+          "physical_kv_occupied_bytes": null,
+          "physical_kv_growth_bytes": null
+        }
+      ]
+    },
+    {
+      "variant": "repeat",
+      "response": {
+        "usage": {
+          "completion_tokens": 145,
+          "prompt_tokens": 29666,
+          "total_tokens": 29811,
+          "prompt_tokens_details": {
+            "cached_tokens": 29665
+          }
+        },
+        "benchmark": {
+          "wall_seconds": 56.46899999999732,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.6560000000026776,
+          "first_content_seconds": 0.6560000000026776,
+          "error": null
+        },
+        "native_timings": {
+          "cache_n": 29665,
+          "prompt_n": 1,
+          "prompt_ms": 547.809,
+          "prompt_per_token_ms": 547.809,
+          "prompt_per_second": 1.8254537621689313,
+          "predicted_n": 145,
+          "predicted_ms": 55806.523,
+          "predicted_per_token_ms": 387.5452986111111,
+          "predicted_per_second": 2.5803435200576823
+        },
+        "original_response": {
+          "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/context-29696-repeat.response.json",
+          "sha256": "3598735daace50b96d113b0ef3e326ec085c97da1e2299c2a2da9eda739dec9b"
+        },
+        "final_content_characters": 447,
+        "reasoning_characters": 0
+      },
+      "grade": {
+        "strict_json_object": true,
+        "exact_schema": true,
+        "facts7": 7,
+        "source_mappings6": 6,
+        "middle_refresh": null,
+        "omitted_history": null
+      },
+      "request": {
+        "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/context-29696-repeat.request.json",
+        "sha256": "8b41ad739c151ce357519c2f9ef271e24702aec968c914d0b9aac6aa9f198a88"
+      },
+      "actual_input_tokens": 29666,
+      "actual_file_read_credit": false,
+      "request_controls": {
+        "model": "qwen3-8b-q4km-gpu37-cpukv32k-ws4p5-hard8g-off-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": true
+      },
+      "passive_observations": [
+        {
+          "stage": "before",
+          "captured_epoch": 1796456825.2610903,
+          "system": {
+            "ram_free_gib": 4.731296539306641,
+            "commit_available_gib": 11.64505386352539,
+            "vram_free_mib": 1631.0,
+            "gpu_c": 53.25
+          },
+          "process": {
+            "process_working_set_gib": 4.499946594238281,
+            "process_private_gib": 7.648784637451172,
+            "process_page_fault_count": 1912105
+          },
+          "slot_counters": [
+            {
+              "id": 0,
+              "n_ctx": 32768,
+              "n_prompt_tokens": 29810,
+              "n_prompt_tokens_processed": 0,
+              "n_prompt_tokens_cache": 0,
+              "n_decoded": 0,
+              "is_processing": false
+            }
+          ],
+          "evidence": {
+            "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/context-29696-repeat.before.passive.json",
+            "sha256": "c93ed4d246295c54a1c5ebbee855ea204723bff6c17fe9fd46bc70a19e616880"
+          },
+          "physical_kv_occupied_bytes": null,
+          "physical_kv_growth_bytes": null
+        },
+        {
+          "stage": "after",
+          "captured_epoch": 1796456885.794816,
+          "system": {
+            "ram_free_gib": 4.729068756103516,
+            "commit_available_gib": 11.624752044677734,
+            "vram_free_mib": 1622.0,
+            "gpu_c": 53.12
+          },
+          "process": {
+            "process_working_set_gib": 4.498130798339844,
+            "process_private_gib": 7.652103424072266,
+            "process_page_fault_count": 1913919
+          },
+          "slot_counters": [
+            {
+              "id": 0,
+              "n_ctx": 32768,
+              "n_prompt_tokens": 29810,
+              "n_prompt_tokens_processed": 0,
+              "n_prompt_tokens_cache": 0,
+              "n_decoded": 0,
+              "is_processing": false
+            }
+          ],
+          "evidence": {
+            "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/context-29696-repeat.after.passive.json",
+            "sha256": "4d792f660e61c06782a74dfd4cc7c671ef5030bc5a34cbfc52827de77dd921ad"
+          },
+          "physical_kv_occupied_bytes": null,
+          "physical_kv_growth_bytes": null
+        }
+      ]
+    },
+    {
+      "variant": "middle-edit",
+      "response": {
+        "usage": {
+          "completion_tokens": 146,
+          "prompt_tokens": 29666,
+          "total_tokens": 29812,
+          "prompt_tokens_details": {
+            "cached_tokens": 14737
+          }
+        },
+        "benchmark": {
+          "wall_seconds": 334.2179999999935,
+          "finish_reason": "stop",
+          "first_event_seconds": 280.23399999999674,
+          "first_content_seconds": 280.23399999999674,
+          "error": null
+        },
+        "native_timings": {
+          "cache_n": 14737,
+          "prompt_n": 14929,
+          "prompt_ms": 280111.729,
+          "prompt_per_token_ms": 18.762926451872193,
+          "prompt_per_second": 53.29659009030643,
+          "predicted_n": 146,
+          "predicted_ms": 53983.506,
+          "predicted_per_token_ms": 372.30004137931036,
+          "predicted_per_second": 2.686005610676713
+        },
+        "original_response": {
+          "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/context-29696-middle-edit.response.json",
+          "sha256": "3f9ca4579d416499523d312143cf61d7ecd07472d4bd01dcebb546e31a9e91ac"
+        },
+        "final_content_characters": 448,
+        "reasoning_characters": 0
+      },
+      "grade": {
+        "strict_json_object": true,
+        "exact_schema": true,
+        "facts7": 7,
+        "source_mappings6": 6,
+        "middle_refresh": true,
+        "omitted_history": null
+      },
+      "request": {
+        "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/context-29696-middle-edit.request.json",
+        "sha256": "beee7772d50f1dd89339c53c73a39a7961281b85161e92ba8c8b798803257eca"
+      },
+      "actual_input_tokens": 29666,
+      "actual_file_read_credit": false,
+      "request_controls": {
+        "model": "qwen3-8b-q4km-gpu37-cpukv32k-ws4p5-hard8g-off-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": true
+      },
+      "passive_observations": [
+        {
+          "stage": "before",
+          "captured_epoch": 1796456887.5143278,
+          "system": {
+            "ram_free_gib": 4.713752746582031,
+            "commit_available_gib": 11.58896255493164,
+            "vram_free_mib": 1622.0,
+            "gpu_c": 52.59
+          },
+          "process": {
+            "process_working_set_gib": 4.498130798339844,
+            "process_private_gib": 7.652103424072266,
+            "process_page_fault_count": 1913919
+          },
+          "slot_counters": [
+            {
+              "id": 0,
+              "n_ctx": 32768,
+              "n_prompt_tokens": 29810,
+              "n_prompt_tokens_processed": 0,
+              "n_prompt_tokens_cache": 0,
+              "n_decoded": 0,
+              "is_processing": false
+            }
+          ],
+          "evidence": {
+            "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/context-29696-middle-edit.before.passive.json",
+            "sha256": "2347bb0c615d9eed91da99f483536145fbbb5fe93c6ecf5c44b58988607493e6"
+          },
+          "physical_kv_occupied_bytes": null,
+          "physical_kv_growth_bytes": null
+        },
+        {
+          "stage": "after",
+          "captured_epoch": 1796457225.7760172,
+          "system": {
+            "ram_free_gib": 4.961479187011719,
+            "commit_available_gib": 11.75607681274414,
+            "vram_free_mib": 1734.0,
+            "gpu_c": 54.0
+          },
+          "process": {
+            "process_working_set_gib": 4.499908447265625,
+            "process_private_gib": 7.654075622558594,
+            "process_page_fault_count": 1915105
+          },
+          "slot_counters": [
+            {
+              "id": 0,
+              "n_ctx": 32768,
+              "n_prompt_tokens": 29811,
+              "n_prompt_tokens_processed": 0,
+              "n_prompt_tokens_cache": 0,
+              "n_decoded": 0,
+              "is_processing": false
+            }
+          ],
+          "evidence": {
+            "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/context-29696-middle-edit.after.passive.json",
+            "sha256": "78057d4cac8df2506b405822bae211cc86d280c9bf08ea152add8c5ebf171503"
+          },
+          "physical_kv_occupied_bytes": null,
+          "physical_kv_growth_bytes": null
+        }
+      ]
+    },
+    {
+      "variant": "omitted-history",
+      "response": {
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 57,
+          "total_tokens": 59,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "benchmark": {
+          "wall_seconds": 0.48399999999674037,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.4529999999940628,
+          "first_content_seconds": 0.4529999999940628,
+          "error": null
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 57,
+          "prompt_ms": 409.417,
+          "prompt_per_token_ms": 7.182754385964912,
+          "prompt_per_second": 139.2223576451393,
+          "predicted_n": 2,
+          "predicted_ms": 23.834,
+          "predicted_per_token_ms": 23.834,
+          "predicted_per_second": 41.95686833934715
+        },
+        "original_response": {
+          "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/context-29696-omitted-history.response.json",
+          "sha256": "bc6a5588853da5d306e18bb2e060157a61fec33f3fe656719dd3a6e58c4d9de9"
+        },
+        "final_content_characters": 7,
+        "reasoning_characters": 0
+      },
+      "grade": {
+        "strict_json_object": null,
+        "exact_schema": null,
+        "facts7": null,
+        "source_mappings6": null,
+        "middle_refresh": null,
+        "omitted_history": true
+      },
+      "request": {
+        "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/context-29696-omitted-history.request.json",
+        "sha256": "7b76261527b30c12a71fa419c15877272a3fc3d47d6712d463cd37b8912530d8"
+      },
+      "actual_input_tokens": 57,
+      "actual_file_read_credit": false,
+      "request_controls": {
+        "model": "qwen3-8b-q4km-gpu37-cpukv32k-ws4p5-hard8g-off-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "passive_observations": [
+        {
+          "stage": "before",
+          "captured_epoch": 1796457227.5570471,
+          "system": {
+            "ram_free_gib": 4.964519500732422,
+            "commit_available_gib": 11.773601531982422,
+            "vram_free_mib": 1734.0,
+            "gpu_c": 53.44
+          },
+          "process": {
+            "process_working_set_gib": 4.499908447265625,
+            "process_private_gib": 7.654075622558594,
+            "process_page_fault_count": 1915105
+          },
+          "slot_counters": [
+            {
+              "id": 0,
+              "n_ctx": 32768,
+              "n_prompt_tokens": 29811,
+              "n_prompt_tokens_processed": 0,
+              "n_prompt_tokens_cache": 0,
+              "n_decoded": 0,
+              "is_processing": false
+            }
+          ],
+          "evidence": {
+            "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/context-29696-omitted-history.before.passive.json",
+            "sha256": "4b6dd35e9167031a51829ddcc06cc5cac89918ff2ccf4bae06cb1d409288136d"
+          },
+          "physical_kv_occupied_bytes": null,
+          "physical_kv_growth_bytes": null
+        },
+        {
+          "stage": "after",
+          "captured_epoch": 1796457231.845388,
+          "system": {
+            "ram_free_gib": 4.954387664794922,
+            "commit_available_gib": 11.742240905761719,
+            "vram_free_mib": 1726.0,
+            "gpu_c": 54.0
+          },
+          "process": {
+            "process_working_set_gib": 4.493091583251953,
+            "process_private_gib": 7.6471099853515625,
+            "process_page_fault_count": 1916375
+          },
+          "slot_counters": [
+            {
+              "id": 0,
+              "n_ctx": 32768,
+              "n_prompt_tokens": 58,
+              "n_prompt_tokens_processed": 0,
+              "n_prompt_tokens_cache": 0,
+              "n_decoded": 0,
+              "is_processing": false
+            }
+          ],
+          "evidence": {
+            "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/context-29696-omitted-history.after.passive.json",
+            "sha256": "eb14ff4c9870b3f500d6ab36a5546dea32cecc0bdd998b7bc516ec07eca598ac"
+          },
+          "physical_kv_occupied_bytes": null,
+          "physical_kv_growth_bytes": null
+        }
+      ]
+    }
+  ],
+  "hi": {
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 13,
+      "total_tokens": 25,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "benchmark": {
+      "wall_seconds": 0.5470000000059372,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.3279999999940628,
+      "first_content_seconds": 0.3279999999940628,
+      "error": null
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 13,
+      "prompt_ms": 278.364,
+      "prompt_per_token_ms": 21.412615384615382,
+      "prompt_per_second": 46.70144127832622,
+      "predicted_n": 12,
+      "predicted_ms": 218.152,
+      "predicted_per_token_ms": 19.831999999999997,
+      "predicted_per_second": 50.42355788624446
+    },
+    "original_response": {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/hi-cold.response.json",
+      "sha256": "754099712b90a94d17bd891e85b06d8cae67afc6c61f0761a80044520c5678ce"
+    },
+    "final_content_characters": 36,
+    "reasoning_characters": 0
+  },
+  "target_adapter": {
+    "schema": "m32-finite-29696-target-view-v1",
+    "source_path": "scripts/run_context_ladder_candidate.py",
+    "source_sha256": "a2be6650fb5bc87f32a9d0be311bbf307cd5cb350a7e6109bb7840f4ca98da83",
+    "original_declared_targets": [
+      1024,
+      4096,
+      8192,
+      12288
+    ],
+    "added_target": 29696,
+    "tolerance": 32,
+    "code_object_reused": true,
+    "original_module_or_globals_mutated": false,
+    "fixture_builder_unchanged": true,
+    "semantic_quality_score": null
+  },
+  "target_adapter_evidence": {
+    "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-target-adapter-run-root-bl-b/finite-target-adapter.json",
+    "sha256": "00916742e7586547c36e63e2b3b8549941450882977eea2f309f9e7a507561c1"
+  },
+  "actual_cold_input_tokens": 29666,
+  "actual_edited_input_tokens": 29666,
+  "actual_omitted_input_tokens": 57,
+  "first_differing_native_token_index": 14737,
+  "cold_repeat_requests_exactly_identical": true,
+  "early_prefix_edit": false,
+  "fact_positions": {
+    "beginning": {
+      "prefix_tokens": 1478,
+      "fraction_of_user_text": 0.049841505361839886,
+      "fraction_of_source_bundle": 0.05016631593238748
+    },
+    "middle": {
+      "prefix_tokens": 14719,
+      "fraction_of_user_text": 0.4963579955486612,
+      "fraction_of_source_bundle": 0.49959269567578574
+    },
+    "end": {
+      "prefix_tokens": 27964,
+      "fraction_of_user_text": 0.9430093747892359,
+      "fraction_of_source_bundle": 0.9491548435272554
+    }
+  },
+  "grading_rubric": {
+    "path": "benchmarks/checks/context-ladder-v1.json",
+    "sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8"
+  },
+  "root_whole_final_review": {
+    "path": "local-data/2026-12-03-autonomous/m32-cpukv32k-context29k-export-prepared-root-bl-b/stopped-review.root-bl-b.json",
+    "sha256": "69b605c3daeed34fccf62d87756bb0547ac276806bd26cb6ccf6ef707c6f5e8f"
+  },
+  "strict_facts_and_source_maps_pass_three_variants": true,
+  "omitted_history_unknown_pass": true,
+  "actual_files_read": false,
+  "measured_29k_four_variant_cohort_complete": true,
+  "full_context_ladder_complete": false,
+  "limitations": [
+    "One supplied29K input rung inside configured32K; no128K or file-discovery credit.",
+    "Larger native capacity, input, cap and deadline differ from12K; no matched speed causal claim.",
+    "2448MiB CPU KV is allocated capacity; logical slot/cached counts are not isolated physical page occupancy.",
+    "Passive before/after snapshots are observations, not per-case peaks; whole memory peaks cover the entire native lifetime.",
+    "Within-process prefix reuse is distinct from chat retention after unload; no durability claim."
+  ]
+}

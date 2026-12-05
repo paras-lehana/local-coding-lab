@@ -31,6 +31,37 @@ has provisional Codex-assessed scores and isolated code checks; it is not a lead
 
 ## Freeze inputs before asking the model
 
+For a new actual-input rung, exercise the maintained tokenizer-backed fitter's
+real target-admission and bounded search before loading weights. A mock that
+simply returns the requested token count cannot establish that the real fitter
+accepts that target. Exercise the actual document builder too: its filler-size
+bound can reject a larger rung before tokenizer fitting begins. The maintained
+public fitter currently declares1K/4K/8K/12K and its document builder caps filler
+at32768words; neither implies a working actual64K/128K input experiment.
+The5December29K preparation passed a stubbed reserve test,
+then the actual fitter rejected29696before any context POST. Preserve that
+harness failure separately from model quality. A separately reviewed private
+target adapter must keep the original search/tolerance and global module state
+unchanged, validate actual rendered counts and enforce input/output reserve.
+
+Exercise metadata I/O at the actual integration boundary too. On5December,
+all20pure mapping/preservation controls passed, but the real importer refused
+six private capacity JSONs through its public-only metadata reader. Preserve
+that failed entrypoint and unchanged canonical state. A fresh importer uses
+the existing bounded physical source reader for only those six exact pinned
+files; the public resolver stays unchanged. Check actual successful reads and
+rejection of a changed evidence hash before reconstructing/publishing a ledger.
+Pure row tests alone do not establish that an importer's real I/O route works.
+
+Cache measurements must distinguish allocation from used context. The5December
+matched Qwen3-8B trials allocate918MiB q8KV at a12Kcapacity for both actual4118
+and8201token inputs. Repeat reuse reaches4117and8200tokens respectively without
+changing that capacity. Moving the same4Ktest to CPU KV preserves its finite
+facts/maps but increases latency. Record actual arena placement and both native
+and system/process counters; a fixed WS ceiling or total VRAM cannot identify
+unique physical KV growth. Client history delivery, actual file retrieval and
+successful use of supplied facts are separate measurements.
+
 ```powershell
 python benchmark.py --model qwen36-lab --mode tools --prepare-only
 ```
@@ -52,6 +83,16 @@ The tools mode advertises exact fixture paths and offers only `read_file`.
 It serves immutable allowlisted text, not arbitrary local paths. The inline
 mode supplies all source contents directly. Do not infer retrieval success from
 inline answers or compare totals without reporting delivery differences.
+
+For editor input, also compare the actual transmitted source blocks with their
+frozen files, including leading whitespace and newlines. The5December normal
+Chat diagnostic passed its DOM draft check, but its serialized Python source
+lost indentation. Preserve the intended and delivered hashes separately. Keep
+the returned code's observed behavior as a diagnostic with altered input; its
+clean source comparison remains null. Fix and verify the input method in a new
+condition before ranking models. For JSON-encoded source, verify the decoded
+values as well as the actual request. Never normalize the old input or repair
+the model answer to turn the original run into a clean benchmark.
 
 ## Evidence and grading
 

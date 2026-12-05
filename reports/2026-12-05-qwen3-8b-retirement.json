@@ -1,0 +1,56 @@
+{
+  "schema": "qwen3-8b-exact-retirement-v1",
+  "status": "retired-two-exact-reported-weights",
+  "started_utc": "2026-12-05T08:44:13.5298810Z",
+  "finished_utc": "2026-12-05T08:44:16.6907891Z",
+  "disposition": {
+    "path": "reports/2026-12-05-qwen3-8b-final-disposition.json",
+    "sha256": "8f55ff7755a8346b2100a820efc70cdae0b67a6cf9ce244b8a29fdca9731d3b5"
+  },
+  "retired": [
+    {
+      "id": "m32-qwen3-8b-q4km",
+      "path": "E:\\llm\\models\\Qwen3-8B-Q4_K_M.gguf",
+      "bytes": 5027783488,
+      "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+      "repo": "Qwen/Qwen3-8B-GGUF",
+      "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+      "filename": "Qwen3-8B-Q4_K_M.gguf",
+      "deleted": true,
+      "verified_utc": "2026-12-05T08:43:58.2802475Z"
+    },
+    {
+      "id": "m32-qwen3-8b-q6",
+      "path": "E:\\llm\\models\\Qwen3-8B-Q6_K.gguf",
+      "bytes": 6725899040,
+      "sha256": "cb042ccd76795a8830d6be6bd4165245847cc68e41797b13bd61aed4c2cfbce6",
+      "repo": "Qwen/Qwen3-8B-GGUF",
+      "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+      "filename": "Qwen3-8B-Q6_K.gguf",
+      "deleted": true,
+      "verified_utc": "2026-12-05T08:44:13.5298810Z"
+    }
+  ],
+  "logical_weight_bytes_removed": 11753682528,
+  "free_bytes_before": 8747134976,
+  "free_bytes_after": 20500819968,
+  "observed_volume_free_change_bytes": 11753684992,
+  "volume_change_scope": "Whole E: counter, potentially including concurrent filesystem activity; not forced to equal logical weights.",
+  "maintained_retirement_script": "scripts/retire-model-files.ps1",
+  "script_sha256": "fd6d5069ea824df211322bcb5c23af7ee5263007a759d4ee95b758116b37a67f",
+  "source_receipt": {
+    "path": "local-data/2026-12-03-autonomous/m32-final-disposition-root-bq-a/retirement-apply-root-br-a.json",
+    "sha256": "38a7428b1da14614c99c97e1835d0c5f8fd17778a253129d4248cc39c090a088"
+  },
+  "exact_paths_absent_after_apply": true,
+  "recursive_deletion": false,
+  "observed_identity_count_unchanged": 29,
+  "expanded_checklist_complete": false,
+  "model_promoted": false,
+  "next_roster_id": "M50",
+  "limitations": [
+    "Storage rotation follows the documented finite phase and preserves explicit untried coverage.",
+    "Raw evidence, source/metadata/runtime identities and all public reports are retained; the two artifacts can be re-downloaded from exact revisions.",
+    "Retirement contributes no new inference identity or quality score."
+  ]
+}

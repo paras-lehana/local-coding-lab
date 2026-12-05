@@ -1,17 +1,45 @@
 # Local Coding Lab
 
-**Current candidate:** [Qwen3-8B Q4_K_M](docs/tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md),
+Latest finite cache result: [Qwen3-8B GPUq4/29K replay](reports/2026-12-05-qwen3-8b-q4-ws4p5-gpuq4kv-context29k-replay.json)
+passes exact supplied facts/citations, middle update and omission checks.
+Cold/repeat46.406/3.343s versus CPUq8 469.890/56.469s; both cache precision and
+placement differ. Native cache1296MiB GPU, private peak6.4605GiB, WS4.5GiB;
+this does not resolve actual-file/coding failures or prove128K retention.
+The [finite disposition](reports/2026-12-05-qwen3-8b-final-disposition.json)
+binds28condition reports; both Q4/Q6 weights are now
+[exact-file retired](reports/2026-12-05-qwen3-8b-retirement.json).
+The canonical ledger has1009configurations/861seals/228columns.
+
+**Current candidate:** [Gemma3-4B QAT Q4_0](docs/tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)
+has passed exact download and own-header checks; native/file/code/editor tests
+remain pending.
+Coverage stays29observed/52targets/0expanded-complete. No model is promoted.
+
+**Previous finite candidate:** [Qwen3-8B Q4_K_M](docs/tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md),
 response-observed29of52;23unobserved and zero expanded checklists complete.
 Six real file reads yield5/9facts/3of8grounded; readable inner tool JSON improves
 that to7/9/5of8 and fixes Hindi/cache text, but precedence still fails.
 GPU OFF coding gives ten numeric task failures, CSV output limit and JS pool
 unscored; no pooled full12. Separate native-ON TTL passes34/34 in66.796s;
 a matched2048thinking-block cap gives5/34 in24.906s. Format still fails.
-Q6 CPU16K greeting takes57.5s under WS5.5; no precision-quality claim.
+Q6 CPU16K greeting takes57.5s under WS5.5. The later
+[Q6 GPU28/OFF test](reports/2026-12-05-qwen3-8b-q6-gpu28-hi-and-ttl.json)
+answers hi in1.563s but its unchanged TTL cache passes only4/34checks in36.687s;
+it discards stored values and returns expiry timestamps. Higher precision alone
+does not guarantee correct code. The separate [Q6 native-ON followup](reports/2026-12-05-qwen3-8b-q6-gpu28-native-on-ttl.json)
+passes34/34 in782.953s, with fenced-source format failure. Q4ON passes the same
+checks in66.796s; these are different placements/profiles, not a causal quant ranking.
+The matrix now contains1009configurations/861seals across105groups;
+the combined finite follow-up is adopted. Distinct coverage
+remains29observed/52targets/0expanded-complete.
 Normal Continue visibly returns READY in42.062s main wire. A fresh
 [file check](reports/2026-12-05-qwen3-8b-q4-normal-editor-i02-loop.json)
 loops through four of six required files without a final before its475s
-cancellation; coding/edit/freshness remain pending. Actual q8 capacities include
+cancellation. The later [normal Chat/code/save/probe diagnostic](reports/2026-12-05-qwen3-8b-q4-normal-editor-d-code-and-freshness.json)
+saves the exact returned code and recovers current/earlier probe values, but
+the client's actual request loses Python indentation. Its1/6code result is
+input-confounded, with no clean model ranking or autonomous-edit credit.
+Actual q8 capacities include
 CPU16K1224MiB/GPU12K918MiB; physical growth is unmeasured. No promotion.
 
 New [GPU1K replay](reports/2026-12-05-qwen3-8b-q4-gpu-context1k-replay.json)
@@ -20,7 +48,11 @@ when history is omitted. Cached tokens3/1021/14/0 demonstrate process-local
 reuse, not long-context or persistent memory. [Indic8](reports/2026-12-05-qwen3-8b-q4-gpu-indic8.json)
 delivers8answers:3/6strict contracts,5/8JSON; separate decoded code9/9 and
 Codex translation6/6do not supply an all-eight score. Actual editor file routing
-still fails. Canonical863configurations/728seals and29/52/0remain unchanged.
+still fails. [Actual4118token GPU replay](reports/2026-12-05-qwen3-8b-q4-gpu-context4k-replay.json)
+also passes three strict7/7facts6/6maps variants, with cached4117tokens on
+repeat and1963before the middle edit. Allocated918MiB KV is distinct from
+physical occupancy. The canonical ledger now has1009configurations/861seals;
+the combined follow-up is adopted. Coverage stays29/52/0.
 
 **Previous reviewed candidate:** [Phi-4-mini Q4/Q6/Q8](docs/tasks/2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md).
 Its nine report areas retain failed/untried conditions; inactive Q6/Q8 were

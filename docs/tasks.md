@@ -1,5 +1,227 @@
 # Task log — Local Coding Lab
 
+5December checkpoint validation after rotation/acquisition/header: public audit
+2354files0findings;2498inline Markdown targets0missing. Updated-ledger campaign
+regression59PASS9.885s, GGUF-reader3PASS0.015s, identity10PASS0.001s; earlier
+full438PASS34.885s is retained. All five tracked PowerShell files parse. Git
+staged-byte check2069evidence objects0mismatches and CRLF-aware whitespace
+check pass. Final M32 mapper20PASS220.022s plus actual six-file private-I/O/
+wrong-pin integration checks precede staged/dry/explicit publication. Shared
+adapters stay unchanged; project metadata-I/O/input-fidelity lessons are routed
+by existing project guidance. Saving this checkpoint, then reviewing the actual
+Gemma CPU integration packet; no M50 native response yet, goal remains active.
+
+5December08:54UTC rotation completed and next model acquired: actual combined
+publication gives105/1009/861/154/32/228; canonicalindex41d1118d…/data375f04df…,
+all old942whole configs/798seals/history/80refs and prior parts/pages retained.
+Immutable M32 disposition8f55ff77… binds28reports/nine-area partial/failing/
+untried dispositions. Exact Q4/Q6 dry then apply2648 verifies both full hashes
+and removes11,753,682,528logical bytes; public retirementd9e2b18d… records E:
+free8,747,134,976→20,500,819,968. No directory or unrelated app deletion.
+
+M50 exact community Gemma3-4B QATQ4_0 transfer32520 completes08:49:10UTC,
+artifact2370065824/SHA0231e2cb…, freeE18,129,653,760, no inference. Retained
+acquisitionreceiptb78f8385…; public acquisition/header reportfa983ea3… . Root
+whole-source/reader/relevant loader review precedes actual header capture:
+header8fe6b0af…/template7de1c58e…/review07e220cb…,444tensors/3,880,263,168params/
+34layers/2560hidden/10240FFN/Q8KV4/head256/vocab262208/declared131072context.
+Source default6 with window1024 derives29local/5global; native arenas/BOS/EOG/
+usage/module proof still unobserved. Actual mixed types205F32/234Q4_0/fourQ4_1/
+oneQ6_Kembedding, output absent/tied source; runtime duplication unknown. Public
+metadata copied byte-exact, no raw vocabulary or model weights in Git.
+
+New single model report and task/model/comparison/article/README/living-plan
+indices updated. Identity29/52/0 unchanged; download/header adds0. Fresh audit
+2350files0findings and2493filelinks0missing precede latest four metadata/report
+files and require final rerun. Source-only agent prepares minimal original
+2GiB CPUJob/600/active1 first Gemma qualification with own protocol calibration;
+no further M32 arms or owner approval requests. Git validation/publish pending.
+
+5December08:39UTC final publication phase: GPUq4 last condition remains sealed
+7f844600…; immutable28-report/nine-area disposition8f55ff77… now exists with
+separately frozen model-MD snapshot73527345… . Exact2-file retirement dry run
+passes full Q4/Q6 hashes, appliesfalse; actual deletion awaits ledger publication.
+Final corrected mapper20controls PASS220.022s (earlier copy20PASS220.716s is
+retained separately). First import bq-a refuses six private capacity JSONs at
+the unchanged public-only resolver before creating a bundle or public writes.
+Fresh br-a importer changes only capacity_snapshot to the existing physical
+source reader for those six exact pins. Actual six reads/empty engine evidence
+and changed-hash rejection pass; mapper and its20controls remain byte-exact.
+Preview0a029bda… has105/1009/861/154/32/228; root separately loads/digests it
+375f04df…, reads all63new metric rows and four unsealed not-run plans, complete
+receipt and table identities. Actual dry49368 passes with no public writes.
+Explicit apply67293 is now active, metadata-only. Canonical942/798 remains
+until publication receipt; no deletion/download/new identity/completion claim.
+Methodology now requires actual metadata-I/O integration evidence alongside
+pure mapping controls. Project source updated; shared Codex/Claude adapters
+already route projectAGENTS/methodology and remain unchanged.
+
+5December08:18UTC final M32 GPUq4 replay stopped/sealed7f844600…: all three
+strict7facts/6maps/schema and changed-middle pass; omissionUNKNOWN. Actual
+29666/29666/29666/57input, cold46.406/repeat3.343/edit28.797/omit.360s,
+cache3/29665/14737/0. NativeCUDAq41296MiB/FAenabled versus CPUq82448MiB;
+both cache precision and device change. WholeJob253.359s,8GiBboth peak
+6937784320B, WS4.5/private6.4605GiB/minRAM6.4348/mincommit12.6739/minGPU937/
+max64.88C, clean empty/exited/no new monitored event. No further M32 arms.
+Engine-off checks:438unit tests PASS34.885s, publicaudit2273files0findings,
+2433inline Markdown targets0missing, five tracked PowerShell files0parseerrors;
+identity29observed/52targets/0expanded-complete unchanged. After teardown current
+passive freeRAM13.110GiB/freeGPU7019MiB, no llama/Strata process. Do not infer a
+leak from old file-cache or whole-system counters. Final combined append and
+immutable disposition/retirement/M50 remain required; no final closeout.
+
+5December08:12UTC autonomous continuation: corrected CPU29K replay is stopped
+and sealed86516c3d…: actual29666input tokens, strict7facts/6maps on cold,
+repeat and original middle edit, omissionUNKNOWN. Cold469.890s/repeat56.469s/
+edit334.218s; fixed2448MiB CPUq8 allocation versus logical slot24→29810,
+not measured physical KV growth. Owned Job1029.250s, no new monitored event.
+One final separately scoped GPUq4/32K/actual29K condition passes8offline
+controls0.101s and fresh6500MiB GPU/12.5GiB commit/8GiB RAM admission.
+Native14227 is active; greeting0.453s and own CUDAq4 allocation/protocol qualify,
+long-input fitter/replay collecting. Initial relative-path CLI refused before
+native; corrected absolute paths retain the exact source/authority scope.
+No tests/grades/downloads/heavy ledger reconstruction run beside inference.
+Agents prepare source-only combined append and final nine-area disposition;
+finish this finite amendment, report, exact-file retirement and M50 next.
+No other M32 arms queued, no owner apps closed, no completion/promotion claim.
+
+5December baseline adoption and subsequent context update: explicit apply publishes exact
+index7853f9e9…/data2f5de39b…,105groups/942configs/798seals/153metrics/32dimensions/
+227columns. Publication receipt preserves all old104headers/863whole configs/
+728seals/history/80legacy references and frozen CSV. Identity29/52/23/0 stays.
+Do not apply the intermediate37-row follow-up separately: prepare ONE combined
+successor after the newest file/JS/SQL,36Kstartup,32Kfitter-refusal and corrected
+29Kcontext reports are sealed. Frozen37row/14control/operator packets remain
+reviewed source references, not actual adoption. This avoids duplicate rows or
+multiple expensive reconstruction passes. Root still owes final audits/staged
+byte pins/commit/push and all later finite dispositions, retirement andM50.
+
+The corrected finite29696target adapter passes12source controls0.186s; original
+actual fit_input code/defaults/closure are reused with a private TARGETSglobals
+copy, actualfourtargets+29696, originalcontext restored on success/error.
+Whole generated executable deltas/delegate/hook were reviewed. New separately
+scoped native67302is active at m32-cpukv32k-context29k-target-adapter-run-root-bl-b;
+source/preparation/decision/admission are independently pinned. No other engine
+or tests/grades/downloads/ledger reconstruction run alongside it. Actual fitted
+input29666/edit29666/omission57, firstchanged token14737; fact positions~5/50/94%
+of user text. Cold is now collecting; no final/grade yet. CPUq8KV2448MiB and
+slot capacity32768 are allocations, not actual29K retention until completion.
+
+5December07:29UTC continuation: new nativeON/WS4.5 reports are sealed:
+actual-file75fe3485… (0/6reads,1/9facts,0/8paths/grounded,3false read claims),
+JS874cc1e0… (8192reasoning output cap/91.188s/empty final, unscored),
+SQL7c8e10ac… (52.375s, unchanged isolated0/20, raw SQL format passes).
+SQL evaluator/probe succeed; copied Python-only post-classifier raises KeyError
+for sql_report. Root interprets its saved20boolean results, no rerun/repair.
+First file export refuses saved-answer CRLF versus original-turn LF; fresh
+export discloses exact23newline conversion and grades the original final.
+JS common exporter then refuses absent top-level CUDA aggregate on its failure
+path; fresh AST-only optional field leaves that aggregate null and retains its
+actual module-observation log. Original failures/helper sources are preserved.
+
+Native36K/actual32K planned RAMKV fails initialization with CUDAOOM/exitC0000409,
+actual8GiB processANDJob peak8589742080 (192512B below cap), no readiness/hi/
+context answer. No new monitored event; owned tree clean. Sealed failure9ea0b004…
+does not infer a limit notification or sole VRAM cause. A new native32K/actual29K
+fallback passes9controls0.115s and loads CPUq8KV2448MiB/weightsCUDA4455.34MiB,
+hi0.531s, then the actual fitter refuses target29696before context POST. Its
+44.032s Job stops cleanly, peak8244883456/no new event. Preserve as harness
+failure with no context-quality score. New private target adapter is source-
+preparing and must exercise the actual pinned fitter, whose TARGETS are
+1024/4096/8192/12288; root's earlier inferred16K/32Ktuple was wrong and corrected
+before source preparation. Public fitter/global state remains unchanged.
+
+Old79row/70seal ledger dry validation now passes105/942/798 counts without
+public writes; explicit apply91341is running metadata-only. Native paused while
+that reconstruction runs. Follow-up37row/new-fidelity-metric operators remain
+source-only/unbound; newest file/code/failure rows still need their own append.
+Canonical counts remain863/728 until actual publication receipt. No weight
+retirement/M50download/new identity or completion claim; autonomous work continues.
+
+5December07:10UTC autonomous continuation: actual matched WS4.5/RAM8 cache
+controls are stopped/sealed: GPU4K6.063/1.860/4.125s, GPU8K10.938/2.016/6.922s,
+CPU4K22.765/9.938/18.141s (cold/repeat/middle-edit). Each passes strict7/7facts,
+6/6maps and omissionUNKNOWN. Native918MiB remains fixed capacity; physical
+KV growth stays null. Three new seals f25e628a…/321ca7f5…/ae5b1790… preserve
+actual placement, usage, source boundaries and clean owned Job/no new events.
+
+Q6 GPU28 nativeON finishes its distinct1800Job/1500action condition: hi12.782s,
+TTL782.953s/5843output, first final718.485s; unchanged isolated34/34checks pass.
+Raw-source-only format fails because of a Python fence. Report39fe1806… is
+sealed; OFF4/34 and Q4ON34/34in66.796s remain separate conditions. No higher
+precision guarantee, mode-only causal comparison or full12 score follows.
+
+Fresh Q4ON real-file/WS4.5 completes10.625s/496input998output with zero tool
+calls, invented values and three falsely claimed reads. Its prePOST reserve and
+native usage agree; no retrieval credit. Root read its whole final and native
+stop receipt; report export pending. Separate JS native action is running.
+New source-only RAMKV36K/actual32K/8GiB diagnostic is prepared, controls unrun;
+original40K/9GiB proposal is preserved as blocked by the retained8GiB helper
+ceiling. No helper/kernel ceiling changes or automatic fallback. Root also
+preserves a second placeholder-decision-pin refusal before authority/output;
+the later exact SHA admission succeeds. No owner apps closed, weights retired,
+new model downloaded, canonical ledger changed or hardware-fixed claim.
+Finish finite file/JS/SQL/cache evidence and nine-area dispositions, then exact
+retirement and M50 autonomously. Intermediate continuation, no goal closeout.
+
+5December06:20UTC autonomous continuation: three new sealed reports include
+actual GPU4K context46f6cd96…, Q6GPU28 TTL4/34b4d758ad… and input-confounded
+normal editor D f017f5e5…. Corrected D14controlsPASS0.007s/export/read/adoption
+complete; original strict export refusal retained. Q6ON source control's first
+0-test setup error finds a duplicated mode anchor; fresh unique-anchor version
+passes8controls0.159s and materializes a separate1800/1500s condition, unrun.
+GPU/RAM-cache WS4.5 pair first refuses before native because its adapter names
+the old policy. Fresh exact-literal revision passes6real-facade mock controls
+0.070s; GPU4K is now in its owned native run. Earlier7budget controls retain
+the brittle wrapper-word assertion failure and corrected7PASS0.047s separately.
+Original ON-file source6controls have3passes/2errors/1failure0.054s; source
+preparation also refuses before output. Root records that sequencing mistake;
+corrected parser anchor/inner-tool AST assertion passes6/6in0.050s. A placeholder
+decision SHA and underscore output name each refuse before authority/source
+creation; corrected exact values/names are separately recorded. ActualONfile
+then refuses RAM<9before load. New independently reviewed residency source is
+preparing; no thresholds on old runs are edited or owner apps closed.
+
+M32 ledger execution15controlsPASS217.033s; exact14-report import preview
+bdaf7c6f… proposes105groups/942configs/798seals,153metrics/32dimensions/227columns,
+with all old104groups/863rows/728seals and80legacy references preserved. It is
+staged privately, not adopted; canonical counts and29/52/0coverage stay unchanged.
+Further finite inference proceeds before expensive dry/apply reconstruction;
+no import/grade/download/full hashes run beside inference. New reports need a
+separate append and actual-input-fidelity metric, old rows default not-tried.
+Final finite reports/nine-area dispositions, immutable report pin and exact-file
+retirement precede M50. No retirement/download/new identity/hardware fix claimed.
+
+5December continued execution: [GPU12K / actual4K replay](../reports/2026-12-05-qwen3-8b-q4-gpu-context4k-replay.json)
+46f6cd96… completes three strict7/7facts6/6maps and omissionUNKNOWN;
+actual4118input, cold/repeat/edit6.109/1.860/4.079s, cache3/4117/1963/0.
+918MiB CUDAq8 capacity, clean148.062s owned Job/no new event. Physical KV
+growth remains unmeasured. The subsequent8K condition is pre-load refused
+RAM<9 despite earlier admission; preserve it without quality or native credit.
+Separate CPU4K Q6/WS6.75 admission likewise refuses at9.532GiB versus10.25.
+Q6GPU28 source/placement controls10PASS0.062s; its fresh collection has no
+reviewed result yet. Old profiles/floors/refusals remain unchanged.
+
+Normal Continue D ends cleanly after1750.047s under its1800s bound; actual
+code answer377.219s/1429input357output, manual save matches e0d3ecf1… exactly.
+Isolated unchanged source passes1/6behavior groups. Actual transmitted input
+then reveals Python indentation stripped by ordinary Chat serialization;
+the DOM draft check was insufficient. This is an input-confounded diagnostic,
+with clean model accuracy/ranking null. Freshness301.282s correctly returns
+current13/earlier3/revisions2/1/source/marker; vague limitations stay explicit.
+The intervening17.922s title and next1cached token are observed; no matched
+title-disable experiment. Dedicated ownedCode58636 closes normally, ownerapps
+remain open; available RAM fluctuates and is not wholly attributed to closure.
+Original exporter refuses the lost input bytes before public output; corrected
+export is pending. Input-fidelity receipt c7ceb5c7… preserves expected/actual
+hashes and original requests. ProjectAGENTS/methodology now require transmitted
+source proof; shared adapters already route these sources and remain unchanged.
+New context controls7PASS0.030s after preserving a lexical-quote test failure;
+CPU metadata controls2PASS0.026s and D exporter controls10PASS0.006s.
+Canonical863configs/728seals and29observed/52targets/0expanded-complete remain.
+Continue finite remaining cache/context/Q6/ON controls, report all dispositions,
+then exact retirement andM50; no permission question or completion claim.
+
 5December04:06UTC sealed M32 context/Indic documentation continuation:
 [GPU1K replay](../reports/2026-12-05-qwen3-8b-q4-gpu-context1k-replay.json)
 9732743d… records three strict7/7facts6/6maps, correct changed-middle/UNKNOWN,

@@ -1,5 +1,32 @@
 # 2 December 2026 expanded model campaign
 
+**5December continued execution, latest state:** canonical now105groups/
+1009configurations/861seals/154metrics/228columns, preserving all older rows/
+history/80legacy references. Qwen3-8B exact Q4/Q6 weights are retired after its
+28report/nine-area finite disposition. M50 community Gemma3-4B QAT has passed
+exact acquisition and own-header checks; first bounded native qualification is next.
+Distinct coverage remains29observed/52targets/23unobserved/0expanded-complete.
+The [Qwen3-8B single-model record](../2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md)
+contains its current nine-area checklist and exact sealed results. Continue
+autonomously through the following order; old dated notes below are history.
+
+| Order / status | Work | Exit / next |
+|---|---|---|
+| Measured | Q4 supplied4K/8K and matched GPU/RAMq8 replay; Q6OFF4/34 and ON34/34TTL; ON real-file0reads/3falseclaims, JS empty-final cap, SQL0/20; normal D input-confounded code/save/probe | Preserve every distinct condition, nulls and format failures; no model promotion or pooled full12 |
+| Measured and sealed | Native32K/CPUq82448MiB/actual29666input original-middle cold/repeat/edit/omission | Strict7facts/6maps, middle update andUNKNOWN pass;469.890/56.469/334.218/.484s. Fixed arena and logical slot separate;12actual-function target-adapter controls, public fitter unchanged |
+| Final finite M32 cache arm completed | Native32K GPUq4_0 K+V/1296MiB, same actual29666input/questions/weights | Strict three7facts/6maps and middle/UNKNOWN pass;46.406/3.343/28.797/.360s, greeting.453s. WholeJob253.359s,8GiBboth/WS4.5; clean/no new event. Cache precision AND device change. No further M32 arms queued before rotation |
+| Completed finite M32 rotation | Long-context outcomes/failures sealed; combined67config/63seal follow-up published after actual20controls/integration/preview/dry; nine dispositions and stable JSON recorded | Exact Q4/Q6 dry/apply complete,11,753,682,528logical bytes removed. Reports/raw evidence/runtime preserved; repository audit/staged-byte verification/publication remain maintenance checks |
+| M50 artifact/header verified; native next | Accessible community Gemma3-4B QATQ4_0, then matched PTQQ4_0 and Q6_K controls | Exact size/SHA and444-tensor/selected-token/template/EOF checks pass. Own BOS/EOG/usage, modules, global/local native cache arenas and greeting next; then source/code/editor/Indic/SWA/context/vision checklist. No presumed intelligence upgrade |
+| Still pending | Remaining23unobserved identities and explicitly untried expanded arms for prior models | Not completed by reports, downloads, admission refusals or quant variants. Keep the roster/ledger/checklists and model-wise reports current, rotate storage and continue without owner approval prompts |
+| Prior-model revisit after roster sweep | Qwen3-8B clean normal-editor delivery and nativeON merge output-budget contrast | Preserve the current finite disposition/retirement. On later re-acquisition, use an exact verified source attachment/tool return rather than rich-text paste. The now-qualified32K GPUq4 cache suggests a separately admitted matched8K-versus16K-output ON merge test may resolve the original empty-final limit; both conditions need their own reserve/current capacity/source/history qualification. This remains untried, adds no present score and does not delay current M50 rotation |
+
+New article/benchmark lesson: verify the actual fitter target admission AND
+document builder limits before loading. The maintained public fitter has only
+1K/4K/8K/12K targets; a stubbed reserve test missed the29K rejection. Native36K
+initialization separately logs CUDAOOM near its8GiB process cap, with no actual
+limit notification or sole-VRAM cause established. These are different outcomes.
+No owner app closures, clock/driver/BIOS edits or automatic failed-profile retry.
+
 **5December04:06UTC M32 continued measured coverage:** [GPU1K replay](../../../reports/2026-12-05-qwen3-8b-q4-gpu-context1k-replay.json)
 records three strict7/7facts6/6maps, correct changed-middle recovery and
 omissionUNKNOWN; cache3/1021/14/0 and cold/repeat2.641/1.688s demonstrate

@@ -1,5 +1,50 @@
 # Models: results, configurations and individual records
 
+**Latest5December:** [M50 Gemma3-4B QAT](tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)
+has a verified artifact and own header, with native quality still unobserved. Qwen3-8B's
+[28-report disposition](../reports/2026-12-05-qwen3-8b-final-disposition.json)
+and [exact Q4/Q6 retirement](../reports/2026-12-05-qwen3-8b-retirement.json)
+are complete for its finite round; expanded gaps remain. The canonical matrix
+now has105groups/1009configurations/861seals/154metrics/228columns, preserving
+old rows and adding four unsent fitter plans without seals or scores. Coverage
+remains29observed/52targets/0expanded-complete.
+
+**5December08:18UTC latest M32 cutoff:** [CPUq8/29K](../reports/2026-12-05-qwen3-8b-q4-ws4p5-cpukv-context29k-replay.json)
+and [GPUq4/29K](../reports/2026-12-05-qwen3-8b-q4-ws4p5-gpuq4kv-context29k-replay.json)
+are both stopped/sealed, with strict7facts/6maps, middle update and omission
+passing. GPUq4 cold/repeat/edit46.406/3.343/28.797s versus CPUq8
+469.890/56.469/334.218s. Own caches1296MiB CUDAq4 versus2448MiB CPUq8;
+both precision and location change. Fixed cache capacity differs from logical
+token growth and physical pages. ON actual-file/JS/SQL reports and original
+36K startup/32K fitter failures are also sealed. Finish one combined ledger
+append, nine-area final disposition and exact Q4/Q6 retirement; nextM50
+Gemma3-4B QATQ4_0 with matched PTQ/Q6 controls. No model promotion or new identity.
+Older dated paragraphs below preserve their original cutoff.
+
+**5December07:17UTC continuation:** [Q6 nativeON](../reports/2026-12-05-qwen3-8b-q6-gpu28-native-on-ttl.json)
+passes unchanged TTL34/34 in782.953s; fenced source fails its format instruction.
+Q4ON achieves34/34 in66.796s; different placements/settings prevent a causal
+precision ranking. [Matched GPU4K](../reports/2026-12-05-qwen3-8b-q4-ws4p5-gpukv-context4k-replay.json),
+[GPU8K](../reports/2026-12-05-qwen3-8b-q4-ws4p5-gpukv-context8k-replay.json) and
+[RAM4K](../reports/2026-12-05-qwen3-8b-q4-ws4p5-cpukv-context4k-replay.json)
+all pass strict7/7facts6/6maps across cold/repeat/middle-edit plus omissionUNKNOWN.
+RAM4K is slower22.765/9.938s cold/repeat versus GPU6.063/1.860s; native918MiB
+capacity and physical growth remain distinct. Later ON actual-file/JS/SQL
+results await sealed export; new36Kcapacity/actual32K RAMKV trial is running.
+That cutoff preceded the actual baseline-ledger adoption: current counts are
+105groups/942configurations/798seals. Newer controls await one combined append;
+29observed/52targets/0expanded-complete remains unchanged.
+
+**5December06:09UTC continuation:** [Q6GPU28/OFF TTL](../reports/2026-12-05-qwen3-8b-q6-gpu28-hi-and-ttl.json)
+passes4/34checks in36.687s; hi1.563s, actual GPU/CPU weight4563.05/1845.58MiB
+and split q8KV229.5/76.5MiB. [Actual4K replay](../reports/2026-12-05-qwen3-8b-q4-gpu-context4k-replay.json)
+passes7/7facts6/6maps across cold/repeat/middle edit plus omissionUNKNOWN.
+[Normal Continue D](../reports/2026-12-05-qwen3-8b-q4-normal-editor-d-code-and-freshness.json)
+preserves actual input indentation loss, manual verbatim save and correct
+supplied probe/history recovery. Its1/6code diagnostic has no clean-source
+model ranking. Read the single model report for remaining ON/cache/tool
+conditions and capacity refusals; no promotion or new trained identity.
+
 **5December04:06UTC M32 update:** [GPU supplied1K replay](../reports/2026-12-05-qwen3-8b-q4-gpu-context1k-replay.json)
 has three strict7/7facts6/6maps passes, correct middle refresh and omissionUNKNOWN;
 cached tokens3/1021/14/0 prove process-local reuse, not long retention/physical

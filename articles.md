@@ -1,5 +1,40 @@
 # Article ledger: claims, evidence and experiments
 
+## 5 December: new Gemma QAT source evidence
+
+| Claim / question | Actual evidence | Interpretation / correction | Next |
+|---|---|---|---|
+| Filename quant means every tensor uses that precision | [Own acquired Gemma3-4B QAT](reports/2026-12-05-gemma3-4b-qat-acquisition.json):234Q4_0 matrices, fourQ4_1 FFN-down matrices, oneQ6_K embedding and205F32 norms | A quant label can describe mixed tensor storage. Own size/typed tensor inventory matters; no syntax or accuracy guarantee follows | Same frozen file/code tasks and matched PTQ/Q6 contrasts, preserving training/converter differences |
+| Local/global attention changes long-context memory needs | Own34-layer header/window1024 and pinned runtime period6 default derive29local/5global; declared131072context | Two cache arenas require architecture-specific accounting. Their forecast119.53125MiB q8 at4K is not a native allocation or a retention score. Full-SWA does not turn local attention global | First actual native buffers/BOS/EOG/usage, then cold/reuse/early-edit tests |
+
+## 5 December: final GPUq4 versus RAMq8 long-context diagnostic
+
+| Article claim / question | Actual local evidence | Interpretation / correction | Next |
+|---|---|---|---|
+| RAM cache is always the right way to use64GB | [GPUq4/29K](reports/2026-12-05-qwen3-8b-q4-ws4p5-gpuq4kv-context29k-replay.json):1296MiB CUDA cache,46.406s cold/3.343s repeat/28.797s edit versus CPUq8 2448MiB and469.890/56.469/334.218s | Both pass strict7facts/6maps, middle update and omission. RAM expands storage options but the GPU condition is much faster here. Cache precision AND placement change; no isolated causal result | Record Gemma's own global/local cache geometry and compare useful admitted settings |
+| Lower KV precision necessarily forgets the middle | GPUq4 supplies the correct changed middle fact and all exact maps at actual29666input tokens | No loss observed on this finite deterministic fixture; no guarantee for long code, arbitrary instructions or all cache precisions. Weight quantization is a separate setting | Preserve actual-file/coding checks and broaden across models rather than treating a context fixture as code accuracy |
+| Free RAM/VRAM or slot counters directly measure KV pages | GPU whole-process private peak6.4605GiB/WS4.5GiB; minimum system RAM6.4348GiB/commit12.6739GiB/device freeVRAM937MiB; fixed1296MiB arena and logical24→29810→29810→29811→58 | Other applications and buffers affect totals; reserved arena, logical token list, cached-prefix reuse and unique resident pages differ. No isolated physical KV-growth measurement | Keep these counters separate in every report; no claim of durable history after stop |
+
+## 5 December: actual29K RAM-cache experiment
+
+| Article claim / question | Actual local evidence | Interpretation / correction | Next |
+|---|---|---|---|
+| KV allocation must grow for every message | [29K replay](reports/2026-12-05-qwen3-8b-q4-ws4p5-cpukv-context29k-replay.json): fixed2448MiB CPUq8 arena; logical slot24→29810→29810→29811→58; actual29666input | Used logical context grows/shrinks inside a fixed arena. Slot prompt list can include output; private7.617→7.649GiB is whole process, not isolated KV. No unique physical-page growth claim | Keep allocation, actual input, reuse, logical slot and process/system counters separate |
+| RAM cache necessarily loses middle-file facts | Same run: cold/repeat/middle-edit each strict7/7facts6/6maps; omissionUNKNOWN; cached3/29665/14737/0 | Finite supplied29K retention and source mapping pass, including middle update. No actual file discovery or general coding/instruction reliability follows | Final conditional GPUq4-cache contrast, then model rotation |
+| Cached history makes every answer instant | Cold469.890s vs repeat56.469s; prefill415.928s vs.548s, decode~2.6tok/s on both | Prefix reuse removes most repeat prefill, while RAM-attention decoding still costs~54–56s for145tokens. Large context capacity does not imply fast full replies | A1296MiB GPUq4 cache may fit; support/fit/quality must be measured and cannot be promised |
+
+
+## 5 December: additional precision and input-delivery evidence
+
+These are local measurements, not additional external articles.
+
+| Claim / question | Sealed evidence | Finding | Remaining |
+|---|---|---|---|
+| Higher weight precision guarantees correct coding | [Own Q6GPU28/OFF TTL](reports/2026-12-05-qwen3-8b-q6-gpu28-hi-and-ttl.json):4/34checks in36.687s; values discarded and expiry returned. Separate [Q6ON](reports/2026-12-05-qwen3-8b-q6-gpu28-native-on-ttl.json):34/34in782.953s with fenced-source format failure | More bits alone did not repair the OFF contract; native thinking changes this task outcome. Placement, sampler, context, budget and unverified converter parity prevent a causal quant ranking | No full12precision result or general correctness guarantee; Q4ON passes the same34checks in66.796s |
+| A large context setting proves equally long retained history | [Actual4118token replay](reports/2026-12-05-qwen3-8b-q4-gpu-context4k-replay.json): three strict7/7facts6/6maps, cache3/4117/1963; UNKNOWN without history. New [actual8201token run](reports/2026-12-05-qwen3-8b-q4-ws4p5-gpukv-context8k-replay.json) also passes, repeat8200cached | Useful supplied retention and prefix reuse.12K slot/918MiB allocated cache is not12Kretention or physical KV growth | Larger actual input under independently bounded profiles; no128K inference from these results |
+| Moving KV to RAM preserves accuracy and frees GPU capacity | Matched [GPU4K](reports/2026-12-05-qwen3-8b-q4-ws4p5-gpukv-context4k-replay.json) and [RAM4K](reports/2026-12-05-qwen3-8b-q4-ws4p5-cpukv-context4k-replay.json): same strict7/7facts6/6maps/UNKNOWN; cold6.063vs22.765s, repeat1.860vs9.938s | Native918MiB moves from CUDA to CPU; weights stayCUDA4455.34MiB/CPU333.84MiB. Quality holds on this finite fixture while latency increases. Cache location can also affect attention compute; no all-attention-GPU claim | Measure actual larger inputs, split capacity/live tokens/WS/private/system counters; no fixed percent slowdown or unique physical KV claim |
+| A correct editor draft proves code reached the model intact | [Normal Continue D](reports/2026-12-05-qwen3-8b-q4-normal-editor-d-code-and-freshness.json): Python input378to299bytes, indentation lost despite exact draft; unchanged returned code1/6groups | Compare actual serialized requests/tool returns with frozen files. Preserve this altered-input diagnostic and null clean-source accuracy | New verified delivery method; no retroactive input/output repair |
+
 ## 5 December: Qwen3-8B measured corrections
 
 04:06UTC local evidence update; these are measured controls, not new external articles.

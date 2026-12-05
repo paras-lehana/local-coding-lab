@@ -1,0 +1,301 @@
+{
+  "schema": "qwen3-8b-own-cpukv36k-startup-failure-v1",
+  "model_id": "qwen3-8b-q4km",
+  "status": "unscored-diagnostic-failure",
+  "stage": "bounded-owned-server",
+  "specific_outcome": "native-startup-CUDA-OOM-before-readiness",
+  "original_error": {
+    "type": "ValueError",
+    "reason": "Finite HTTP qualification failed: None"
+  },
+  "original_http_status": "unscored-http-diagnostic-failure",
+  "original_http_error": {
+    "type": "ValueError",
+    "reason": "HTTP cancellation requested"
+  },
+  "artifact": {
+    "repo": "Qwen/Qwen3-8B-GGUF",
+    "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+    "filename": "Qwen3-8B-Q4_K_M.gguf",
+    "bytes": 5027783488,
+    "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+    "architecture": "qwen3"
+  },
+  "artifact_full_hash_verified": true,
+  "header_sha256": "3b02eb6bc6dab1c0b89352af6139057b111a7fc49e469b885fa11b95f310db6c",
+  "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361",
+  "started_utc": "2026-12-05T07:15:50.924516+00:00",
+  "finished_utc": "2026-12-05T07:16:56.633408+00:00",
+  "profile": {
+    "model": "qwen3-8b-q4km",
+    "alias": "qwen3-8b-q4km-gpu37-cpukv36k-ws4p5-hard8g-off-lab",
+    "locally_tested": false,
+    "validation_status": "private-prepared-m32-gpu37-no-native-result",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 8.0,
+    "load_min_commit_available_gib": 12.5,
+    "load_min_vram_free_mib": 6000,
+    "working_set_limit_gib": 4.5,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {
+      "enable_thinking": false
+    },
+    "template_probe": {
+      "contains": [
+        "<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+      ],
+      "excludes": []
+    },
+    "args": [
+      "--device",
+      "CUDA0",
+      "--gpu-layers",
+      "37",
+      "--ctx-size",
+      "36864",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--reasoning",
+      "off",
+      "--reasoning-format",
+      "deepseek",
+      "--predict",
+      "64",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "5"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "existing reviewed Windows Job owner; no public lab.run cap claim",
+      "process_commit_limit_bytes": 8589934592,
+      "job_commit_limit_bytes": 8589934592,
+      "whole_job_seconds": 1800,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Independent8GiB cap/12.5GiB available commit forecast; native36K CPU cache; no fit/physical-growth claim.",
+    "m32_private_policy": "m32-cuda37-cpuq8-36k-ws4p5-hard8g"
+  },
+  "cohort": "private-m32-gpu37-cpukv-off36k-ws4p5-context32k-job1800-hi64-phase1500-out2048-v1",
+  "configured_context_tokens": 36864,
+  "nominal_planned_context_question_tokens": 32768,
+  "actual_context_question_input_tokens": null,
+  "hi": null,
+  "http_cases": [],
+  "readiness_observed": false,
+  "actual_cuda_module_proof": null,
+  "native_full_protocol_qualified": false,
+  "quality_score": null,
+  "behavior_grade": null,
+  "token_throughput": null,
+  "full_context_ladder_complete": false,
+  "native_exit_code": 3221226505,
+  "native_exit_hex": "0xC0000409",
+  "native_status": "exited",
+  "native_wall_seconds_including_cleanup": 49.125,
+  "process_commit_limit_bytes": 8589934592,
+  "job_commit_limit_bytes": 8589934592,
+  "active_process_limit": 1,
+  "whole_native_deadline_seconds": 1800,
+  "working_set_limit_gib": 4.5,
+  "native_job_peaks": {
+    "peak_process_bytes": 8589742080,
+    "peak_job_bytes": 8589742080
+  },
+  "peak_headroom_below_cap_bytes": 192512,
+  "memory_limit_notification_observed": false,
+  "memory_limit_hit_as_recorded": "not-inferred-without-limit-notification",
+  "memory_limit_actually_hit_proved": null,
+  "sole_vram_cause_proved": null,
+  "allocations_reported_before_readiness": [
+    {
+      "line": 1237,
+      "text": "0.00.423.113 I load_tensors:   CPU_Mapped model buffer size =   333.84 MiB"
+    },
+    {
+      "line": 1238,
+      "text": "0.00.423.114 I load_tensors:        CUDA0 model buffer size =  4455.34 MiB"
+    },
+    {
+      "line": 1298,
+      "text": "0.02.983.620 I llama_kv_cache:        CPU KV buffer size =  2754.00 MiB"
+    },
+    {
+      "line": 3298,
+      "text": "0.05.063.066 I sched_reserve:      CUDA0 compute buffer size =   222.95 MiB"
+    },
+    {
+      "line": 3299,
+      "text": "0.05.063.068 I sched_reserve:  CUDA_Host compute buffer size =     2.20 MiB"
+    },
+    {
+      "line": 3306,
+      "text": "0.05.305.801 E D:\\a\\llama.cpp\\llama.cpp\\ggml\\src\\ggml-cuda\\ggml-cuda.cu:110: CUDA error"
+    },
+    {
+      "line": 3307,
+      "text": "CUDA error: out of memory"
+    },
+    {
+      "line": 3308,
+      "text": "0.05.305.809 E   current device: 0, in function ggml_cuda_kernel_can_use_pdl at D:\\a\\llama.cpp\\llama.cpp\\ggml\\src\\ggml-cuda\\common.cuh:1679"
+    }
+  ],
+  "configured_source_cpu_q8_capacity_bytes": 2887778304,
+  "actual_native_protocol_or_context_quality_proved": false,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "memory": {
+    "scope": "Sampled whole native startup lifetime; device VRAM includes other applications",
+    "samples": 17,
+    "working_set_peak_gib": 4.499988555908203,
+    "private_commit_peak_gib": 7.999820709228516,
+    "free_ram_min_gib": 3.828521728515625,
+    "available_commit_min_gib": 9.681358337402344,
+    "free_device_vram_min_mib": 1738.0,
+    "gpu_temperature_max_c": 42.19
+  },
+  "initial_preflight": {
+    "time": 1796454954.6969001,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 8.242538452148438,
+    "commit_limit_gib": 94.26077651977539,
+    "commit_available_gib": 17.320907592773438,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6695.0,
+    "gpu_c": 39.16,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "final_preflight": {
+    "time": 1796454963.981907,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 8.226097106933594,
+    "commit_limit_gib": 94.26077651977539,
+    "commit_available_gib": 17.229366302490234,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6695.0,
+    "gpu_c": 39.0,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "postflight": {
+    "time": 1796455016.5776768,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 9.462783813476562,
+    "commit_limit_gib": 94.3075942993164,
+    "commit_available_gib": 19.042449951171875,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6693.0,
+    "gpu_c": 38.75,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.01"
+  },
+  "source_review_sha256": "4dc6c7e6c7299509b7f8a2d97693b877182044744934bfcda69296616d4fd6e7",
+  "authorization_sha256": "6ba850456f158d81acfcdf2640eb69e2082ab3dcbcac01c013069438d56dd532",
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "cleanup_errors": [],
+  "new_monitored_hardware_event": false,
+  "historical_incident_claimed_fixed": false,
+  "automatic_rearm": false,
+  "model_promoted": false,
+  "expanded_checklist_complete": false,
+  "limitations": [
+    "Native startup logs CUDA out of memory and exits0xC0000409 before any HTTP readiness, hi or context answer.",
+    "Both actual committed-byte peaks are192512bytes below the8GiB caps; proximity is evidence, not a confirmed limit notification or exclusive cause.",
+    "No memory-limit notification is recorded; device VRAM samples and CUDA error do not establish a solely VRAM-caused failure.",
+    "Pre-readiness CPU2754MiB KV and other allocation lines are reported allocations, not usable context/physical KV growth or successful native protocol proof.",
+    "No quality grade, throughput, context-retention pass or hardware-fix claim follows; unchanged failed profile is not rearmed."
+  ],
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv36k-context32k-run-root-bk-c/qualification.json",
+      "sha256": "ae4bab8dd88e032c36fbdee7c91c4db0583cc864e13df33bef22beeb8ceb6b1a"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv36k-context32k-run-root-bk-c/native/receipt.json",
+      "sha256": "8981cf7d6076054eab790a5ab6004eca4a743ed874573c08d7d8318a7f705abc"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv36k-context32k-run-root-bk-c/native/events.jsonl",
+      "sha256": "69dadf5080e9cc75fae9077bdd73f69e42b08d6b1d086fd33e2d94f6eaaf26f4"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv36k-context32k-run-root-bk-c/native/process.log",
+      "sha256": "3caabfc80fdb8cde31fe93660936eaf61a2c47b97211dbcaebf29710f8ed76b8"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv36k-context32k-run-root-bk-c/memory.jsonl",
+      "sha256": "f17f7f4226b57fd56395fb7abf7583f6f90022ba131707f3897c9e427d60a637"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv36k-context32k-run-root-bk-c/module-observations.jsonl",
+      "sha256": "ecc89a64399f96f6a37f503680db1b5c7224815f5eb5f8d57500a905c8348e7b"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-cpukv36k-context32k-run-root-bk-c/working-set-applied.json",
+      "sha256": "c518defbe9f3b767a9db634ac7049766017dee83317162fba15fd3f8431e7f9a"
+    }
+  ]
+}

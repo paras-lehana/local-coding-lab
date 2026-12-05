@@ -1,0 +1,420 @@
+{
+  "schema": "qwen3-8b-own-nativeon-ws4p5-js-length-v1",
+  "model_id": "qwen3-8b-q4km",
+  "status": "unscored-diagnostic-failure",
+  "artifact": {
+    "repo": "Qwen/Qwen3-8B-GGUF",
+    "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+    "filename": "Qwen3-8B-Q4_K_M.gguf",
+    "bytes": 5027783488,
+    "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+    "architecture": "qwen3"
+  },
+  "header_sha256": "3b02eb6bc6dab1c0b89352af6139057b111a7fc49e469b885fa11b95f310db6c",
+  "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361",
+  "artifact_full_hash_verified": true,
+  "started_utc": "2026-12-05T07:05:38.917015+00:00",
+  "finished_utc": "2026-12-05T07:08:19.163831+00:00",
+  "profile": {
+    "model": "qwen3-8b-q4km",
+    "alias": "qwen3-8b-q4km-gpu37-gpukv12k-ws4p5-hard7g-on-actions-lab",
+    "locally_tested": false,
+    "validation_status": "private-prepared-m32-gpu37-no-native-result",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 8.0,
+    "load_min_commit_available_gib": 10.0,
+    "load_min_vram_free_mib": 6100,
+    "working_set_limit_gib": 4.5,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {
+      "enable_thinking": true
+    },
+    "template_probe": {
+      "contains": [
+        "<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n"
+      ],
+      "excludes": []
+    },
+    "args": [
+      "--device",
+      "CUDA0",
+      "--gpu-layers",
+      "37",
+      "--ctx-size",
+      "12288",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--reasoning",
+      "on",
+      "--reasoning-format",
+      "deepseek",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "5"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "existing reviewed Windows Job owner; no public lab.run cap claim",
+      "process_commit_limit_bytes": 7516192768,
+      "job_commit_limit_bytes": 7516192768,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 1024,
+      "one_context_max_tokens": 8192,
+      "root_approved": false
+    },
+    "note": "Independent proposed7GiB native cap/10GiB commit; no fit or quality claim.",
+    "m32_private_policy": "m32-cuda37-gpuq8-12k-on-ws4p5-hard7g"
+  },
+  "cohort": "private-m32-gpu37-12k-nativeon-ws4p5-publisher-job600-hi1024-one-file-code8192-phase300-v1",
+  "native_protocol": {
+    "status": "own-m32-native-markers-and-cache-capacity-proved",
+    "markers": [
+      {
+        "name": "endoftext",
+        "text": "<|endoftext|>",
+        "id": 151643
+      },
+      {
+        "name": "im_start",
+        "text": "<|im_start|>",
+        "id": 151644
+      },
+      {
+        "name": "im_end",
+        "text": "<|im_end|>",
+        "id": 151645
+      },
+      {
+        "name": "think_open",
+        "text": "<think>",
+        "id": 151667
+      },
+      {
+        "name": "think_close",
+        "text": "</think>",
+        "id": 151668
+      }
+    ],
+    "source_kv_capacity_bytes": 962592768,
+    "literal_cuda_q8_kv_mib": "918.00",
+    "native_tool_history_probed": false,
+    "actual_file_read": false,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "cuda_placement": {
+      "status": "own-m32-cuda37-gpu12kq8-placement-observed",
+      "cuda_assigned_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "literal_cuda_model_buffer_mib": [
+        "4455.34"
+      ],
+      "literal_cpu_model_buffer_mib": [
+        "333.84"
+      ],
+      "literal_cuda_q8_kv_mib": [
+        "918.00"
+      ],
+      "source_gpu_weight_span_bytes": 4671766528,
+      "source_cpu_embedding_span_bytes": 350060544,
+      "source_output_tied": false,
+      "all_attention_compute_on_gpu_proved": false,
+      "physical_kv_occupied_bytes": null,
+      "physical_kv_growth_bytes": null
+    }
+  },
+  "actual_cuda_module_proof": null,
+  "native_process_and_job_commit_limit_bytes": 7516192768,
+  "working_set_limit_gib": 4.5,
+  "whole_native_deadline_seconds": 600,
+  "action_phase_seconds": 300,
+  "native_source_review_sha256": "11eaf4d0effe4cc1ee343b7d9b1961bbd4be9bed8cc6e3f50fb8e85114162950",
+  "native_authorization_sha256": "07e564295e24fba1c9736e75fa9c79967e5dafb1787fc38c3466de9d374e626f",
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "new_monitored_hardware_event": false,
+  "historical_incident_claimed_fixed": false,
+  "candidate_executed_on_windows": false,
+  "frozen_full12_score": null,
+  "weighted_score": null,
+  "expanded_checklist_complete": false,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "memory": {
+    "scope": "whole native lifetime; system VRAM includes other applications",
+    "samples": 64,
+    "working_set_peak_gib": 4.5,
+    "private_commit_peak_gib": 6.032131195068359,
+    "free_ram_min_gib": 3.8906822204589844,
+    "available_commit_min_gib": 11.082138061523438,
+    "free_device_vram_min_mib": 1050.0,
+    "gpu_temperature_max_c": 64.84
+  },
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-on12k-ws4p5-js-merge-run-root-bk-a/qualification.json",
+      "sha256": "f59768a063d99e82d0cc6c61364c84e8755c8c25dedc3a9665f2c9951f81eb22"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-on12k-ws4p5-js-merge-run-root-bk-a/native/receipt.json",
+      "sha256": "c8a0ae8cbede883df12d8a6e763ccc5655a21158afa1a46700a9e58618d65068"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-on12k-ws4p5-js-merge-run-root-bk-a/memory.jsonl",
+      "sha256": "b89e791abd19dea9ba9a04bf8ddd933d4344055c1c2b054acd8faea45b4af67a"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-on12k-ws4p5-js-merge-run-root-bk-a/module-observations.jsonl",
+      "sha256": "c922b86c9d5666339760a98983c6b122ad15bb5f796c414abe16f46a4e48ef01"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-on12k-ws4p5-js-merge-run-root-bk-a/working-set-applied.json",
+      "sha256": "d5dee04e5f76fc7008c6b8027df94b2b20e4fd7de3c912ac7a92875989244f8f"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-on12k-ws4p5-js-merge-run-root-bk-a/fixed-action.json",
+      "sha256": "4694f7a2b79011e64d3dd7c5ec40ab5ee3ee90728c989a6f6996e549015090c7"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-on12k-ws4p5-js-merge-run-root-bk-a/frozen-suite.py",
+      "sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-on12k-ws4p5-js-merge-run-root-bk-a/js_merge.request.json",
+      "sha256": "f4f8b391dea2f7a5dd438b61ef99099c52829090bde38166846593f3258d728d"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-on12k-ws4p5-js-merge-run-root-bk-a/js_merge.input.json",
+      "sha256": "ac55bef069ab8e8a096bec3f28454d277dfd0b01d5a2ab6e36173d9e67b5afb0"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-on12k-ws4p5-js-merge-run-root-bk-a/js_merge.response.json",
+      "sha256": "f07d821766fbc63c49050f6afaf23831dfbf873d34cab0aafe6cf9e8a07f37e2"
+    }
+  ],
+  "native_collection_status": "unscored-diagnostic-failure",
+  "collection_error": {
+    "type": "ValueError",
+    "reason": "Finite HTTP qualification failed: {'type': 'ValueError', 'reason': 'No completed final response'}"
+  },
+  "http_error": {
+    "type": "ValueError",
+    "reason": "No completed final response"
+  },
+  "actual_cuda_module_proof_top_level_missing": true,
+  "module_observation_log_retained": true,
+  "specific_outcome": "output-limit-no-final",
+  "native_job_stop_reason": "http-qualification-failed",
+  "actual_native_job_peak_process_bytes": 6476959744,
+  "actual_native_job_peak_job_bytes": 6478118912,
+  "thinking_enabled": true,
+  "trained_effort_tier": null,
+  "max_tokens_per_request": 8192,
+  "sampler": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0,
+    "seed": 73,
+    "cache_prompt": false
+  },
+  "hi": {
+    "usage": {
+      "completion_tokens": 108,
+      "prompt_tokens": 9,
+      "total_tokens": 117,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "benchmark": {
+      "wall_seconds": 1.4529999999940628,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.34399999999732245,
+      "first_content_seconds": 1.3439999999973224,
+      "error": null
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 9,
+      "prompt_ms": 314.036,
+      "prompt_per_token_ms": 34.89288888888889,
+      "prompt_per_second": 28.65913462150836,
+      "predicted_n": 108,
+      "predicted_ms": 1096.181,
+      "predicted_per_token_ms": 10.244682242990654,
+      "predicted_per_second": 97.61161705959144
+    },
+    "original_response": {
+      "path": "local-data/2026-12-03-autonomous/m32-on12k-ws4p5-js-merge-run-root-bk-a/hi-cold.response.json",
+      "sha256": "fa71cd6079df4efe842acb1ab4596885b9f430511b17f9103b8377773a3360f9"
+    },
+    "final_content_characters": 36,
+    "reasoning_characters": 400
+  },
+  "js": {
+    "task": "js_merge",
+    "finish_reason": "length",
+    "usage": {
+      "completion_tokens": 8192,
+      "prompt_tokens": 126,
+      "total_tokens": 8318,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "benchmark": {
+      "wall_seconds": 91.1880000000092,
+      "finish_reason": "length",
+      "first_event_seconds": 0.5160000000032596,
+      "first_content_seconds": null,
+      "error": null
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 126,
+      "prompt_ms": 463.887,
+      "prompt_per_token_ms": 3.681642857142857,
+      "prompt_per_second": 271.6178724560076,
+      "predicted_n": 8192,
+      "predicted_ms": 90674.025,
+      "predicted_per_token_ms": 11.069957880600658,
+      "predicted_per_second": 90.33458038286048
+    },
+    "final_content_characters": 0,
+    "reasoning_characters": 36045,
+    "reasoning_sha256": "173cffaa236b4f8b80fd9bd651ccf932a881756ae291a9c2f5d77e01e9144cc8",
+    "actual_rendered_input_tokens": 126,
+    "input_usage_matches_native_render": true,
+    "requested_input_plus_output_plus_reserve_fits": true,
+    "original_request_payload": {
+      "model": "qwen3-8b-q4km-gpu37-gpukv12k-ws4p5-hard7g-on-actions-lab",
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 8192,
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Return only JavaScript source defining function deepMerge(left,right). Inputs are plain JSON objects without cycles. Recursively merge object/object pairs; every other right-side value replaces the left-side value (including null and arrays). Arrays are replaced, never concatenated. Return a fully deep-cloned result: mutating ANY nested object/array in the result must not mutate either input, including left-only branches. At every depth, discard keys \"__proto__\", \"constructor\", and \"prototype\", including inside objects nested in replacement arrays. Never change global prototypes. Do not mutate inputs. No imports or filesystem/network access."
+        }
+      ]
+    },
+    "frozen_question": "Return only JavaScript source defining function deepMerge(left,right). Inputs are plain JSON objects without cycles. Recursively merge object/object pairs; every other right-side value replaces the left-side value (including null and arrays). Arrays are replaced, never concatenated. Return a fully deep-cloned result: mutating ANY nested object/array in the result must not mutate either input, including left-only branches. At every depth, discard keys \"__proto__\", \"constructor\", and \"prototype\", including inside objects nested in replacement arrays. Never change global prototypes. Do not mutate inputs. No imports or filesystem/network access.",
+    "frozen_question_sha256": "3ec7405508c31e78f319c1847192d412fe7bb6ca1225f8c054abb35254c6543a",
+    "frozen_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "task_pass": null,
+    "checks_passed": null,
+    "checks_run": null,
+    "behavior_grade": null,
+    "output_format_pass": null
+  },
+  "legacy_common_working_set_constant_explicitly_overridden": true,
+  "limitations": [
+    "Original native collection status remains unscored-diagnostic-failure; clean Job teardown does not turn it into a completed answer.",
+    "8192 output tokens are spent with zero final content; no source candidate exists to grade and no numerical behavior zero is assigned.",
+    "Full original synthetic prompt/payload and raw evidence are pinned; raw reasoning remains private.",
+    "Exact native input usage126 and fitting12K reserve do not establish long-context retention or physical KV growth.",
+    "No merged full12/composite score or same-condition causal claim."
+  ]
+}

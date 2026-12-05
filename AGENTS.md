@@ -5,6 +5,17 @@ attributes disable newline conversion for those formats. Before publishing new
 sealed reports/parts/tables, verify the staged blob hashes as well as working
 files; a successful working-tree audit alone cannot detect Git filter changes.
 
+5 December2026 source preservation correction: for live editor benchmarks,
+verify the actual serialized model request or successful tool-return bytes
+against the frozen sources. An exact DOM draft does not establish delivery:
+the D ordinary Chat test stripped indentation and blank lines from pasted
+Python before transmission. Preserve both manifests and the original request;
+record its observed behavior as a diagnostic with altered input, with no clean
+source comparison or ranking credit. Repair the input method in a new condition,
+then verify whitespace, indentation, paths and decoded JSON values before using
+the answer for a model comparison. Never repair the returned candidate or
+retroactively relabel the original run.
+
 3 December2026 owner continuation: execute the living plan continuously; do not
 end a turn merely because a phase checkpoint/report is published or ask the owner
 to say continue. The owner now explicitly authorizes normal coding/file-reference

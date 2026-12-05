@@ -1,0 +1,868 @@
+{
+  "schema": "qwen3-8b-finite-campaign-disposition-v1",
+  "status": "finite-experiment-phase-disposed-not-promoted-coverage-incomplete",
+  "intended_public_path": "reports/2026-12-05-qwen3-8b-final-disposition.json",
+  "finalized_utc": "2026-12-05T08:25:08.202500+00:00",
+  "root_reviewed": true,
+  "all_finite_condition_dispositions_recorded": true,
+  "trained_identity": "Qwen/Qwen3-8B",
+  "roster_id": "M32",
+  "same_identity_for_both_quants": true,
+  "models_added_by_this_disposition": 0,
+  "observed_trained_identities_at_draft_cutoff": 29,
+  "roster_targets_at_draft_cutoff": 52,
+  "expanded_checklist_complete": false,
+  "production_promoted": false,
+  "whole_twelve_coding_score": null,
+  "weighted_campaign_score": null,
+  "pure_precision_causality_established": false,
+  "exact_quantizer_conversion_input_revision_verified": false,
+  "public_report_manifest_state": "All28 exact public report bytes and SHA256 verified by root at finalization; no raw reasoning or secret files added.",
+  "public_report_counts": {
+    "baseline": 14,
+    "later": 14,
+    "total_bound_paths": 28,
+    "final_gpu_q4_report_bound": true
+  },
+  "public_reports": [
+    {
+      "id": "B01",
+      "group": "baseline",
+      "path": "reports/2026-12-05-qwen3-8b-q4-cpu4k-hi-and-context.json",
+      "bytes": 19924,
+      "sha256": "2fbe8b3c05e0292a306bdadab61f589aecf17a29b078ea35d25293472ead6b27"
+    },
+    {
+      "id": "B02",
+      "group": "baseline",
+      "path": "reports/2026-12-05-qwen3-8b-q4-cpu16k-file-and-selected-coding.json",
+      "bytes": 79064,
+      "sha256": "a9cb7ee4f42fed3e38507e2cd4118f4a5d63bf37804fbc4fba50f3f67d4656bd"
+    },
+    {
+      "id": "B03",
+      "group": "baseline",
+      "path": "reports/2026-12-05-qwen3-8b-q4-native-on-final-history.json",
+      "bytes": 18554,
+      "sha256": "c3f354cef70d60f35d25d8ec0e8b8b234753e317a6e28bb306c90b111cd1b1fb"
+    },
+    {
+      "id": "B04",
+      "group": "baseline",
+      "path": "reports/2026-12-05-qwen3-8b-q4-gpu37-hi-and-jsmerge.json",
+      "bytes": 20109,
+      "sha256": "4945ee0364bd2f66e1b78590ab613b97291dddab1d8746c3ca7329acedb04396"
+    },
+    {
+      "id": "B05",
+      "group": "baseline",
+      "path": "reports/2026-12-05-qwen3-8b-q4-gpu37-fixed12-partial.json",
+      "bytes": 43016,
+      "sha256": "dc465953bc3508a6d24f6cd17f2556b8a731a9129efbae4d1d138a514f93cd64"
+    },
+    {
+      "id": "B06",
+      "group": "baseline",
+      "path": "reports/2026-12-05-qwen3-8b-q4-gpu37-tail8.json",
+      "bytes": 25876,
+      "sha256": "b46395f3143b2576a5179ae010ba0b1606f4e675b35f6c2d67e810afca3f82d1"
+    },
+    {
+      "id": "B07",
+      "group": "baseline",
+      "path": "reports/2026-12-05-qwen3-8b-q4-gpu37-12k-native-on-ttl.json",
+      "bytes": 13313,
+      "sha256": "193eaa1f695c914e8ec683a101f6246a0275d1f71c5ad2d157beac53a173dde5"
+    },
+    {
+      "id": "B08",
+      "group": "baseline",
+      "path": "reports/2026-12-05-qwen3-8b-q4-readable-tool-file.json",
+      "bytes": 11724,
+      "sha256": "60bce49b79ea8944a1c40b62a02d7c4c8c6ce0239be36e9126d771caaaa71ded"
+    },
+    {
+      "id": "B09",
+      "group": "baseline",
+      "path": "reports/2026-12-05-qwen3-8b-q6-cpu16k-hi.json",
+      "bytes": 9685,
+      "sha256": "1c9d58d29a77fec0db8dce347c7989aa466c3db2ddb27ed7bd7b35a7ae01f633"
+    },
+    {
+      "id": "B10",
+      "group": "baseline",
+      "path": "reports/2026-12-05-qwen3-8b-q4-thinking-budget2048-ttl.json",
+      "bytes": 13916,
+      "sha256": "fee1fadc9057b366ecd78ab80d20c518ebe6386928e34f0ebd12f83aa91f61c7"
+    },
+    {
+      "id": "B11",
+      "group": "baseline",
+      "path": "reports/2026-12-05-qwen3-8b-q4-normal-editor-i01.json",
+      "bytes": 7888,
+      "sha256": "7f572cfcd370eda1fbca9248fb1676d555ac6970951074446c3456a7bb113d58"
+    },
+    {
+      "id": "B12",
+      "group": "baseline",
+      "path": "reports/2026-12-05-qwen3-8b-q4-normal-editor-i02-loop.json",
+      "bytes": 26762,
+      "sha256": "030c81dc86458a2ea9dbe938d43ab9898ed6ff871f7d73a599d96da6a7719403"
+    },
+    {
+      "id": "B13",
+      "group": "baseline",
+      "path": "reports/2026-12-05-qwen3-8b-q4-gpu-context1k-replay.json",
+      "bytes": 20818,
+      "sha256": "9732743db69d974851defbc0b1374b03c89e9f176cd5d058c3c3f91e843908a7"
+    },
+    {
+      "id": "B14",
+      "group": "baseline",
+      "path": "reports/2026-12-05-qwen3-8b-q4-gpu-indic8.json",
+      "bytes": 29077,
+      "sha256": "02f55e794248d33094a5c733fe6ca9ab37a5e4984881e35bdb1a6b08e58f8a0b"
+    },
+    {
+      "id": "L01",
+      "group": "later",
+      "path": "reports/2026-12-05-qwen3-8b-q4-gpu-context4k-replay.json",
+      "bytes": 21055,
+      "sha256": "46f6cd96ab3dd90cbe002f6b0aa08c39047921f0d0f6383ee94e9c0042fa1c53"
+    },
+    {
+      "id": "L02",
+      "group": "later",
+      "path": "reports/2026-12-05-qwen3-8b-q4-normal-editor-d-code-and-freshness.json",
+      "bytes": 35794,
+      "sha256": "f017f5e57bbfea49b162119c18bbc7e403f384c8d3c1243be393f620221c802a"
+    },
+    {
+      "id": "L03",
+      "group": "later",
+      "path": "reports/2026-12-05-qwen3-8b-q6-gpu28-hi-and-ttl.json",
+      "bytes": 17075,
+      "sha256": "b4d758adb9d23096028b6a70e20307cc94d631d8d376ef35de508f8384009476"
+    },
+    {
+      "id": "L04",
+      "group": "later",
+      "path": "reports/2026-12-05-qwen3-8b-q6-gpu28-native-on-ttl.json",
+      "bytes": 18269,
+      "sha256": "39fe18067d9fa7bf24df33310dfe72259eb57ee3cc4f88cd7ff8a4289ab1f606"
+    },
+    {
+      "id": "L05",
+      "group": "later",
+      "path": "reports/2026-12-05-qwen3-8b-q4-ws4p5-gpukv-context4k-replay.json",
+      "bytes": 21311,
+      "sha256": "f25e628a72cba13ff5a6100974751803bf6b35fc1de518fc384f1ac4661fdb7e"
+    },
+    {
+      "id": "L06",
+      "group": "later",
+      "path": "reports/2026-12-05-qwen3-8b-q4-ws4p5-gpukv-context8k-replay.json",
+      "bytes": 21270,
+      "sha256": "321ca7f544c5aec02f32d3343d5ecd3dcfce3e05fca6d0db17c153fb465b8b92"
+    },
+    {
+      "id": "L07",
+      "group": "later",
+      "path": "reports/2026-12-05-qwen3-8b-q4-ws4p5-cpukv-context4k-replay.json",
+      "bytes": 21377,
+      "sha256": "ae5b1790552e84864064c5cd673563eb8d9ac665d602aa79a0b274971fb56861"
+    },
+    {
+      "id": "L08",
+      "group": "later",
+      "path": "reports/2026-12-05-qwen3-8b-q4-native-on-ws4p5-file.json",
+      "bytes": 22438,
+      "sha256": "75fe3485ebb75be3ffe5e10ed8db491df128a08a2fd5f9ed9d22231c2d46ffcc"
+    },
+    {
+      "id": "L09",
+      "group": "later",
+      "path": "reports/2026-12-05-qwen3-8b-q4-native-on-ws4p5-js-length.json",
+      "bytes": 14342,
+      "sha256": "874cc1e0cf843718d59f7b03b03fa86ed312edfd26154a74fd7941d93dee3b08"
+    },
+    {
+      "id": "L10",
+      "group": "later",
+      "path": "reports/2026-12-05-qwen3-8b-q4-native-on-ws4p5-sql-report.json",
+      "bytes": 17474,
+      "sha256": "7c8e10ac7a59bd56e51080669a625693dbe7b1b5dd3bed1dd043002e7b73b49b"
+    },
+    {
+      "id": "L11",
+      "group": "later",
+      "path": "reports/2026-12-05-qwen3-8b-q4-cpukv36k-startup-failure.json",
+      "bytes": 10420,
+      "sha256": "9ea0b004c68094d7600b94a4873cbace3fc43bcb1ede05211c4204510b8929f6"
+    },
+    {
+      "id": "L12",
+      "group": "later",
+      "path": "reports/2026-12-05-qwen3-8b-q4-cpukv32k-context29k-fitter-refusal.json",
+      "bytes": 18040,
+      "sha256": "ad2129d4aeaaf526c0ee0faa7658fa3d139e2278be0bef3edd8a951a3fe86c6e"
+    },
+    {
+      "id": "L13",
+      "group": "later",
+      "path": "reports/2026-12-05-qwen3-8b-q4-ws4p5-cpukv-context29k-replay.json",
+      "bytes": 33231,
+      "sha256": "86516c3d33ffd2904f57f0f58f888d57a0578268fc9bae9d1087e050d89b0081"
+    },
+    {
+      "id": "L14",
+      "group": "later",
+      "path": "reports/2026-12-05-qwen3-8b-q4-ws4p5-gpuq4kv-context29k-replay.json",
+      "bytes": 32895,
+      "sha256": "7f84460075623ec3cf2887a128b65394665c5b8bb069eae51f7c934d21712240"
+    }
+  ],
+  "final_finite_condition": {
+    "id": "Q4-GPUq4-32K-actual29K",
+    "status": "engine-protocol-complete-intentional-owned-job-stop",
+    "owned_run": "local-data/2026-12-03-autonomous/m32-gpukv-q4-context29k-run-root-bm-a",
+    "public_report": "reports/2026-12-05-qwen3-8b-q4-ws4p5-gpuq4kv-context29k-replay.json",
+    "public_report_sha256": "7f84460075623ec3cf2887a128b65394665c5b8bb069eae51f7c934d21712240",
+    "actual_input_tokens": 29666,
+    "omitted_input_tokens": 57,
+    "strict_schema_facts7_sources6_pass_all_three_variants": true,
+    "middle_update_pass": true,
+    "omitted_history_UNKNOWN_pass": true,
+    "wire_seconds": {
+      "cold": 46.406,
+      "repeat": 3.343,
+      "middle_edit": 28.797,
+      "omitted_history": 0.36
+    },
+    "cached_input_tokens": [
+      3,
+      29665,
+      14737,
+      0
+    ],
+    "native_cache_capacity_mib": 1296,
+    "native_cache_device": "CUDA0",
+    "native_cache_type_k": "q4_0",
+    "native_cache_type_v": "q4_0",
+    "native_job_wall_seconds": 253.359,
+    "native_peak_process_and_job_bytes_each": 6937784320,
+    "memory": {
+      "samples": 110,
+      "working_set_peak_gib": 4.5,
+      "private_commit_peak_gib": 6.460498809814453,
+      "free_ram_min_gib": 6.434833526611328,
+      "available_commit_min_gib": 12.673851013183594,
+      "free_device_vram_min_mib": 937,
+      "gpu_temperature_max_c": 64.88
+    },
+    "native_cleanup": {
+      "owned_job_empty": true,
+      "owned_process_exited": true,
+      "new_monitored_hardware_event": false
+    },
+    "bound_after_actual_stopped_report_only": true,
+    "note": "Last finite new M32 arm is measured. Device AND cache precision differ from CPUq8; no one-factor causal gain,128K retention,actual-file or long-code credit. No further M32 tuning is proposed."
+  },
+  "artifact_manifest": [
+    {
+      "quant": "Q4_K_M",
+      "repo": "Qwen/Qwen3-8B-GGUF",
+      "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+      "filename": "Qwen3-8B-Q4_K_M.gguf",
+      "path": "E:\\llm\\models\\Qwen3-8B-Q4_K_M.gguf",
+      "bytes": 5027783488,
+      "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+      "header_sha256": "3b02eb6bc6dab1c0b89352af6139057b111a7fc49e469b885fa11b95f310db6c"
+    },
+    {
+      "quant": "Q6_K",
+      "repo": "Qwen/Qwen3-8B-GGUF",
+      "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+      "filename": "Qwen3-8B-Q6_K.gguf",
+      "path": "E:\\llm\\models\\Qwen3-8B-Q6_K.gguf",
+      "bytes": 6725899040,
+      "sha256": "cb042ccd76795a8830d6be6bd4165245847cc68e41797b13bd61aed4c2cfbce6",
+      "header_sha256": "45e8cea30786be494547230db756015a2d6563c0f62b9c2701fb4486bbfc2624"
+    }
+  ],
+  "shared_template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361",
+  "runtime_source_revision": "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
+  "geometry": {
+    "architecture": "qwen3",
+    "blocks": 36,
+    "hidden": 4096,
+    "ffn": 12288,
+    "query_heads": 32,
+    "kv_heads": 8,
+    "head_dimension": 128,
+    "vocabulary": 151936,
+    "tied_output": false,
+    "tensors": 399
+  },
+  "configuration_findings": [
+    {
+      "condition": "Q4 CPU4K/OFF",
+      "context_tokens": 4096,
+      "gpu_layers": 0,
+      "kv": "CPU q8_0 K+V306MiB",
+      "ws_gib": 5.5,
+      "process_and_job_commit_cap_gib_each": 2,
+      "job_seconds": 600,
+      "result": "hi3.110s; actual1022input facts7/7 maps6/6 in94.515s; supplied-source evidence only",
+      "reports": [
+        "B01"
+      ]
+    },
+    {
+      "condition": "Q4 CPU16K/OFF actual tools and selected code",
+      "context_tokens": 16384,
+      "gpu_layers": 0,
+      "kv": "CPU q8_0 K+V1224MiB",
+      "ws_gib": 5.5,
+      "process_and_job_commit_cap_gib_each": 2,
+      "job_seconds": 600,
+      "result": "six real reads, facts5/9 paths5/8 grounded3/8; TTL34/34 with fence violation; JS3/8; SQL0/20",
+      "reports": [
+        "B02"
+      ]
+    },
+    {
+      "condition": "Q4 CPU16K/nativeON supplied history",
+      "context_tokens": 16384,
+      "kv": "CPU q8_0 K+V1224MiB",
+      "result": "supplied captured six-file history; zero new reads;7/9facts8/8paths6/8grounded in649.484s; no mode-only causal attribution",
+      "reports": [
+        "B03"
+      ]
+    },
+    {
+      "condition": "Q4 GPU37/OFF4K",
+      "context_tokens": 4096,
+      "gpu_layers": 37,
+      "kv": "CUDA q8_0 K+V306MiB",
+      "model_buffers_mib": {
+        "CUDA": 4455.34,
+        "CPU": 333.84
+      },
+      "ws_gib": 5.5,
+      "process_and_job_commit_cap_gib_each": 7,
+      "job_seconds": 600,
+      "result": "hi0.469s; JS4/8. All12OFF questions attempted across distinct prefix/tail Jobs:10numeric whole-task failures, CSV output limit and pool unscored; no pooled full12 score",
+      "reports": [
+        "B04",
+        "B05",
+        "B06"
+      ]
+    },
+    {
+      "condition": "Q4 GPU37/nativeON12K TTL",
+      "context_tokens": 12288,
+      "gpu_layers": 37,
+      "kv": "CUDA q8_0 K+V918MiB",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "max_tokens": 8192,
+      "result": "34/34 behavior in66.796s; first final62.906s; raw-source-only fence failure",
+      "reports": [
+        "B07"
+      ]
+    },
+    {
+      "condition": "Matched Q4 nativeON thinking budget2048",
+      "context_tokens": 12288,
+      "reasoning_budget_tokens": 2048,
+      "max_tokens": 8192,
+      "result": "native enforced thinking-block cap; hi andTTL differ only by budget key;5/34behavior in24.906s; not a trained high/ultra effort or total-output cap",
+      "reports": [
+        "B10"
+      ]
+    },
+    {
+      "condition": "Q4 CPU16K/OFF readable inner tool JSON",
+      "only_inner_json_representation_changed": true,
+      "decoded_values_and_order_equal": true,
+      "result": "six actual reads;7/9facts5/8paths5/8grounded in220.829s; override precedence and citations still fail",
+      "reports": [
+        "B08"
+      ]
+    },
+    {
+      "condition": "Q6 CPU16K/OFF restricted residency",
+      "context_tokens": 16384,
+      "gpu_layers": 0,
+      "kv": "CPU q8_0 K+V1224MiB",
+      "ws_gib": 5.5,
+      "result": "hi57.5s; weights plus KV exceed WS ceiling; full residency/storage traffic unproved; no coding credit",
+      "reports": [
+        "B09"
+      ]
+    },
+    {
+      "condition": "Q6 GPU28/OFF4K",
+      "context_tokens": 4096,
+      "gpu_layers": 28,
+      "stock_offload_semantics": "CPUblocks0..8; CUDAblocks9..35 plus output;27repeating+output, not28repeating/outputCPU",
+      "model_buffers_mib": {
+        "CUDA": 4563.05,
+        "CPU": 1845.58
+      },
+      "kv_mib": {
+        "CUDA": 229.5,
+        "CPU": 76.5
+      },
+      "ws_gib": 5.5,
+      "process_and_job_commit_cap_gib_each": 7,
+      "job_seconds": 600,
+      "temperature": 0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "max_tokens": 2048,
+      "result": "hi1.563s;TTL4/34in36.687s; storesdeadline instead of value and missesrecency; fencefailure",
+      "reports": [
+        "L03"
+      ]
+    },
+    {
+      "condition": "Q6 GPU28/nativeON12K extended",
+      "context_tokens": 12288,
+      "gpu_layers": 28,
+      "kv_mib": {
+        "CUDA": 688.5,
+        "CPU": 229.5
+      },
+      "ws_gib": 4.5,
+      "load_ram_floor_gib": 8,
+      "process_and_job_commit_cap_gib_each": 7,
+      "job_seconds": 1800,
+      "action_seconds": 1500,
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "max_tokens": 8192,
+      "result": "hi12.782s;TTL34/34in782.953s; firstfinal718.485s; fencefailure; changed placement/budget versus Q4, not pure quant effect",
+      "reports": [
+        "L04"
+      ]
+    },
+    {
+      "condition": "Q4 GPU37/OFF replay controls",
+      "kv": "CUDAq8_0;306MiB at4Kslot,918MiB at12Kslot",
+      "result": "actual1K/4K/8K supplied-source cold/repeat/edit strict7/7facts6/6maps; omittedhistoryUNKNOWN; original1Kearlyfiller+middleedit is separate from latermiddle-only edits",
+      "reports": [
+        "B13",
+        "L01",
+        "L05",
+        "L06"
+      ]
+    },
+    {
+      "condition": "Matched Q4 WS4.5/GPU37/OFF12K cache placement",
+      "context_tokens": 12288,
+      "ws_gib": 4.5,
+      "load_ram_floor_gib": 8,
+      "cache_capacity_mib": 918,
+      "actual_cold_input_tokens": 4118,
+      "result": "GPUq8 cold/repeat/edit6.063/1.860/4.125s versus CPUq8 22.765/9.938/18.141s; both strictpass; RAM placement saves GPU demand but slower here; no physical-KV attribution",
+      "reports": [
+        "L05",
+        "L07"
+      ]
+    },
+    {
+      "condition": "Q4 GPU37/nativeON12K/WS4.5 file and code",
+      "context_tokens": 12288,
+      "kv": "CUDAq8_0 K+V918MiB",
+      "ws_gib": 4.5,
+      "load_ram_floor_gib": 8,
+      "process_and_job_commit_cap_gib_each": 7,
+      "job_seconds": 600,
+      "action_seconds": 300,
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "max_tokens": 8192,
+      "result": "file0reads/1of9facts/0of8paths/0of8grounded with3false readclaims;JS8192output without final unscored;SQL0/20 missingCOALESCE",
+      "reports": [
+        "L08",
+        "L09",
+        "L10"
+      ]
+    },
+    {
+      "condition": "Q4 GPU37/CPUq8_0 36K startup",
+      "context_tokens": 36864,
+      "kv_capacity_mib_reported": 2754,
+      "ws_gib": 4.5,
+      "process_and_job_commit_cap_gib_each": 8,
+      "job_seconds": 1800,
+      "result": "CUDA OOM before readiness;0xC0000409; noHTTPcases/hi/quality; nearcap not confirmed memory-limit notification or soleVRAMcause",
+      "reports": [
+        "L11"
+      ]
+    },
+    {
+      "condition": "Original Q4 GPU37/CPUq8_0 32K/29K helper refusal",
+      "context_tokens": 32768,
+      "kv_capacity_mib_reported": 2448,
+      "result": "hi0.531s then source fitter refuses29696; no context POST; four not_run; distinct helperfailure, noquality0",
+      "reports": [
+        "L12"
+      ]
+    },
+    {
+      "condition": "Corrected finite Q4 GPU37/CPUq8_0 32K/29K replay",
+      "context_tokens": 32768,
+      "actual_cold_input_tokens": 29666,
+      "kv_capacity_mib_reported": 2448,
+      "ws_gib": 4.5,
+      "load_ram_floor_gib": 8,
+      "load_commit_floor_gib": 12.5,
+      "process_and_job_commit_cap_gib_each": 8,
+      "job_seconds": 1800,
+      "action_seconds": 1500,
+      "max_tokens": 2048,
+      "result": "strict7/7facts6/6maps on cold/repeat/middleedit; omissionUNKNOWN. Cold469.890s/repeat56.469s/edit334.218s/omission0.484s; cached3/29665/14737/0; fixedarena2448MiB",
+      "reports": [
+        "L13"
+      ]
+    },
+    {
+      "condition": "Final finite Q4 GPU37/CUDAq4_0 32K/29K replay",
+      "context_tokens": 32768,
+      "actual_cold_input_tokens": 29666,
+      "kv_capacity_mib_reported": 1296,
+      "ws_gib": 4.5,
+      "load_ram_floor_gib": 8,
+      "load_commit_floor_gib": 12.5,
+      "process_and_job_commit_cap_gib_each": 8,
+      "job_seconds": 1800,
+      "action_seconds": 1500,
+      "max_tokens": 2048,
+      "temperature": 0,
+      "top_p": 1,
+      "top_k": 0,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt_per_variant": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "result": "strict7/7facts6/6maps on cold/repeat/middleedit; omissionUNKNOWN. Cold46.406s/repeat3.343s/edit28.797s/omission0.360s; same cached3/29665/14737/0. KVprecision ANDdevice change,so servingcontrast notpurecachequantcause. No newtuningafterthisarm.",
+      "reports": [
+        "L14"
+      ]
+    }
+  ],
+  "nine_area_disposition": [
+    {
+      "area": 1,
+      "name": "identity-provenance-install",
+      "status": "recorded-with-conversion-parity-gap",
+      "finding": "Own Q4 and Q6 exact artifacts/headers/templates,36blocks/head128/399tensors/untied output and CPU/CUDA qualification are recorded. Same trained identity, not Qwen3.8. Exact conversion-input publisher revision/parity remains unverified.",
+      "reports": [
+        "B01",
+        "B09",
+        "L03",
+        "L04"
+      ]
+    },
+    {
+      "area": 2,
+      "name": "basic-latency-delivery",
+      "status": "measured-finite",
+      "finding": "Barehi is usable on admitted Q4GPU; CPU/Q6 residency and native thinking can add latency. Greeting success/API health does not establish editor/file/coding success.",
+      "reports": [
+        "B01",
+        "B04",
+        "B09",
+        "B11",
+        "L03",
+        "L04",
+        "L12"
+      ]
+    },
+    {
+      "area": 3,
+      "name": "instructions-actual-files-docs",
+      "status": "partial-with-failures",
+      "finding": "API OFF6actual reads still yields5/9facts and3/8grounded; readableJSON7/9and5/8. OFF normaleditor I02 makes9successful calls but only4of6unique required paths, loops and nofinal. NativeON freshfile makes0reads and3falseclaims,1/9facts/0of8paths/grounded. Supplied ONhistory7/9/6of8grounded is not retrieval.",
+      "reports": [
+        "B02",
+        "B03",
+        "B08",
+        "B12",
+        "L08"
+      ]
+    },
+    {
+      "area": 4,
+      "name": "coding-bugs-syntax-format",
+      "status": "partial-mixed-no-composite",
+      "finding": "All12OFF questions attempted across separateJobs;10numeric taskfailures,CSVlength/poolnull. CPUQ4OFF/Q4GPUON/Q6GPUON TTL each34/34behavior butfenceformatfails;GPUQ4OFF/Q6OFF4/34. ONJS nofinal andONSQL0/20 remain separate. No clean full12/privateaudit/weightedscore.",
+      "reports": [
+        "B02",
+        "B05",
+        "B06",
+        "B07",
+        "B10",
+        "L03",
+        "L04",
+        "L09",
+        "L10"
+      ]
+    },
+    {
+      "area": 5,
+      "name": "context-history-cache-memory",
+      "status": "partial-29k-supplied-fixture-measured-both-cache-conditions",
+      "finding": "Actual1K/4K/8K/29666token suppliedbundle strictfacts/maps pass withrepeat/edit andomission. CPU29K cold469.890/repeat56.469s versusCUDAq4 46.406/3.343s;device ANDprecision differ. Logicalreuseobserved withfixed2448CPUq8/1296CUDAq4MiB arenas,not physicallygrowingallocation. UniqueKVoccupancy/growth andunloadpersistence null; no128K/longcodeclaim.",
+      "reports": [
+        "B13",
+        "L01",
+        "L05",
+        "L06",
+        "L07",
+        "L11",
+        "L12",
+        "L13",
+        "L14"
+      ]
+    },
+    {
+      "area": 6,
+      "name": "quant-runtime-tuning-reasoning",
+      "status": "useful-contrasts-measured-broad-search-untried",
+      "finding": "Q4/Q6/nativeON/OFF,CPU/GPUcache,WS/resourceconditions andmatched2048thinkingbudget are distinct. Morebits didnot establish bettercoding; cap2048 reducedTTL34/34to5/34. No trainedhigh/ultralevel;Q8/seeds/Q6full12files andpureprecisionisolation untried.",
+      "reports": [
+        "B07",
+        "B09",
+        "B10",
+        "L03",
+        "L04",
+        "L05",
+        "L07"
+      ]
+    },
+    {
+      "area": 7,
+      "name": "Indic-modalities-USP",
+      "status": "partial-text-only",
+      "finding": "EightIndicresponses delivered;3/6strictdeterministic,5/8literalJSON; separatelydecodedcode9/9vectors andtranslation6/6Codexcriteria do not replace canonicalfailures or independenthuman/full8grade. Thischeckpoint has no nativevision/audio/imagegeneration.",
+      "reports": [
+        "B14"
+      ]
+    },
+    {
+      "area": 8,
+      "name": "normal-editor-lifecycle",
+      "status": "partial-failing-input-confound-preserved",
+      "finding": "ContinueREADYobserved;I02partialreadloop/no final. Dsource was378Bintended/299Bdelivered withPythonindentationlost. Returnedcode1/6 is diagnostic;cleanaccuracy null. Suppliedcurrent13/old3/marker recovered,not actualchangedfileread orpersistentKV. No autonomousedit/fullworkflowpass.",
+      "reports": [
+        "B11",
+        "B12",
+        "L02"
+      ]
+    },
+    {
+      "area": 9,
+      "name": "recommendation-reproducibility-storage",
+      "status": "recorded-unpromoted-exact-storage-rotation-approved-subject-to-retirement-gates",
+      "finding": "All28 sealed condition reports and nine report areas reviewed. Exact Q4/Q6 storage rotation to M50 is approved subject to separate live empty-engine/path/full-artifact-hash gates and actual retirement receipt. Expanded coverage remains incomplete; no production promotion.",
+      "reports": [
+        "L14"
+      ]
+    }
+  ],
+  "pros": [
+    "Admitted full Q4 offload uses the3080 and gives subsecond bare greetings plus fast short generation; CPU-only inference is not mandatory.",
+    "Own native thinking is real; Q4ON/Q6ON without an explicit thinking-block cap TTL passes34frozen behavior checks, while source format still needs checking.",
+    "Supplied beginning/middle/end facts, exact source maps, changed-middle recovery and same-process prefix reuse work through actual29666input tokens in the RAM-cache arm.",
+    "Final CUDAq4 cache arm preserves those29Kstrict results with46.406s cold and3.343s repeat; it is substantially more usable than the measured CPUq8 arm on this fixture, with both cache type and device changed.",
+    "Readable inner tool JSON improves particular Unicode/literal facts without changing decoded source values.",
+    "Exact artifacts, source requests, original answers, isolated grades, native placement/cache and cleanup receipts are reproducible."
+  ],
+  "cons": [
+    "Actual file retrieval and instruction precedence remain unreliable; nativeON can invent configuration and claim files it never read.",
+    "Fast OFF coding has many semantic/type defects; nativeON can spend its entire output allowance thinking without returning code.",
+    "Q6 is slower in partial-offload/residency conditions and has no demonstrated general accuracy advantage over Q4; mode and placement confound comparisons.",
+    "RAM-cache29K is accurate on the finite supplied-source fixture but slow, and does not prove instruction-heavy repository coding or128Kretention.",
+    "The live editor did not complete a clean full workflow; actual serialized indentation loss invalidates clean D coding comparison.",
+    "One seeded finite result is not robustness, guaranteed syntax, general model quality or long-run hardware stability."
+  ],
+  "explicit_remaining_coverage": [
+    {
+      "item": "full clean12-task score and private/public weighted audit",
+      "state": "not-complete",
+      "reason": "Original12OFF attempts are split and include nulls; nativeON/Q6 selectedtasks do not fill missing whole components."
+    },
+    {
+      "item": "Q6 actual-file/full12/context/Indic/liveeditor coverage",
+      "state": "not-tried-beyond-recorded-hi-and-TTL",
+      "reason": "Finite precision screen measured residency andOFF/ONTTL; storage rotation is proposed rather than extending weak evidence into a broad search."
+    },
+    {
+      "item": "Q8 and all quant/placement/thread/batch/cache Cartesian combinations",
+      "state": "not-tried",
+      "reason": "No Q8 acquisition or useful measured arm; exhaustive combinations are not claimed by the finite campaign disposition."
+    },
+    {
+      "item": "repeat-seed/heldout robustness and clean nativeON/OFF causality",
+      "state": "not-tried",
+      "reason": "Selected sampler/context/placement/budget differences and unknown conversion parity prevent a pure causal ranking."
+    },
+    {
+      "item": "128K/YaRN actual retention or complex long-code tasks",
+      "state": "not-tried",
+      "reason": "Largest actual scoredinput29666 in configured32768; card/config/GGUF claims are not local proof. No speculative context promotion."
+    },
+    {
+      "item": "unique physical KV occupancy/growth,SSD paging attribution,unload/restart persistence",
+      "state": "unmeasured",
+      "reason": "Native fixedcapacity/logicaltokens/cacheusage/processanddevicecounters have different scopes; no uniquephysicalattribution instrumentation or persistence test."
+    },
+    {
+      "item": "clean normal editor source/code/edit/freshness whole episode",
+      "state": "not-passed",
+      "reason": "B loops;Dserializedinput indentationconfound andmanualsave;freshnessvalues supplied/resend,notactualchangedfileread."
+    },
+    {
+      "item": "independent human Hindi/all-eight aggregate",
+      "state": "not-complete",
+      "reason": "Finite deterministic andCodex diagnostic reviews are recorded separately; nohumanvalidation orcompositeinvented."
+    },
+    {
+      "item": "native vision/audio/image generation",
+      "state": "not-applicable-to-this-text-only-checkpoint",
+      "reason": "Do not substitute SVG/textoutput for a native modality."
+    }
+  ],
+  "memory_interpretation": {
+    "allocated_kv_arena_can_be_fixed_while_logical_tokens_grow": true,
+    "native_cpu_q8_32k_capacity_mib": 2448,
+    "cpu29k_cold_repeat_edit_omission_logical_slot_tokens": [
+      [
+        24,
+        29810
+      ],
+      [
+        29810,
+        29810
+      ],
+      [
+        29810,
+        29811
+      ],
+      [
+        29811,
+        58
+      ]
+    ],
+    "cpu29k_cached_input_tokens": [
+      3,
+      29665,
+      14737,
+      0
+    ],
+    "cpu29k_private_commit_gib_cold_before_after": [
+      7.617,
+      7.649
+    ],
+    "cpu29k_private_commit_gib_after_omission": 7.647,
+    "cpu29k_whole_lifetime": {
+      "job_seconds": 1029.25,
+      "samples": 444,
+      "working_set_peak_gib": 4.5,
+      "private_commit_peak_gib": 7.678844451904297,
+      "free_ram_min_gib": 4.280071258544922,
+      "available_commit_min_gib": 10.135547637939453,
+      "free_device_vram_min_mib": 1037,
+      "gpu_temperature_max_c": 58.12
+    },
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "durable_memory_after_unload_proved": false,
+    "scope": "Whole-process private/WS and system VRAM include different buffers/otherapplications; no unique KV byte attribution follows. Omission removed client history; allocated cache did not need to shrink."
+  },
+  "historical_incident_claimed_fixed": false,
+  "new_monitored_hardware_event_in_final_arm": false,
+  "owner_applications_closed_by_this_preparer": false,
+  "model_report_snapshot": {
+    "maintained_path": "docs/tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md",
+    "snapshot_path": "local-data/2026-12-03-autonomous/m32-final-disposition-root-bq-a/model-report-snapshot.md",
+    "snapshot_sha256": "73527345dde38366ace8e93600572f7a71358df9ed14399f13f16b1ff19008a7",
+    "note": "Root saves separately frozen reviewed MD bytes after result updates. The MD may link this JSON path without embedding its final hash. Final JSON pins that frozen snapshot, not a future mutable MD; no self-hash/circular dependency."
+  },
+  "storage_disposition": {
+    "state": "exact-two-file-retirement-approved-not-yet-executed",
+    "approved_for_exact_retirement": true,
+    "expected_logical_bytes_released": 11753682528,
+    "stable_report_for_both_items": "reports/2026-12-05-qwen3-8b-final-disposition.json",
+    "stable_report_sha256_for_external_retirement_plan": null,
+    "reason": "Finite phase is documented with all28 source-bound reports and explicit remaining gaps. Owner authorizes exact-file storage rotation to continue M50. Actual empty-engine/physical-E/full-hash/dry+apply gates still required; no completeness or capability-exhaustion claim.",
+    "actual_retirement_receipt": null,
+    "preserve": "All raw/source/request/grade/control/header/template/runtime/report history, all unrelated files and ownerapplications. No recursive deletion."
+  },
+  "next_candidate": {
+    "roster_id": "M50",
+    "trained_identity": "Gemma3-4B-it family; community QAT lineage retained separately",
+    "repo": "bartowski/google_gemma-3-4b-it-qat-GGUF",
+    "revision": "0e3202d4c2315e5d2796d83c476e0961e4680513",
+    "filename": "google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "bytes": 2370065824,
+    "sha256": "0231e2cba887f4c7834c39b34251e26b2eebbb71dfac0f7e6e2b2c2531c1a583",
+    "official_route_state": "401unavailable; no accountterms/auth changes",
+    "rationale": "Different smaller dense instruction checkpoint, target-QAT route and architecture-specific local/global cache; useful hypothesis for precision/context/multilingual workloads, not a proven upgrade.",
+    "download_approved": false,
+    "acquisition_review_m32_disposition_path": "reports/2026-12-05-qwen3-8b-final-disposition.json",
+    "acquisition_review_m32_disposition_sha256": null,
+    "own_header_and_native_compatibility": "unobserved",
+    "vision_projector": "separate deferred acquisition after text disposition"
+  },
+  "preparation_state": {
+    "source_only": false,
+    "root_all28_report_hashes_verified": true,
+    "root_nine_area_dispositions_reviewed": true,
+    "root_whole_original_finals_reviewed_in_condition_reports": true,
+    "retirement_or_M50_download_executed_by_finalization": false,
+    "approval_flags_are_not_executable_authority": true
+  },
+  "root_validation": {
+    "offline_unittest": {
+      "passed": 438,
+      "seconds": 34.885
+    },
+    "powershell_parse": {
+      "files": 5,
+      "errors": 0
+    },
+    "public_content_audit_prior_to_final_json": {
+      "files": 2273,
+      "findings": 0
+    },
+    "markdown_links_prior_to_final_json": {
+      "checked": 2433,
+      "missing": 0
+    },
+    "new_public_files_require_fresh_audit": true
+  }
+}
