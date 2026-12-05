@@ -1,9 +1,9 @@
 {
   "schema": "local-coding-lab-candidate-roster-v1",
-  "review_date": "2026-12-04",
+  "review_date": "2026-12-05",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "28 distinct response-observed identities /52 source-pinned targets /24 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
+  "counting_note": "29 distinct response-observed identities /52 source-pinned targets /23 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -1528,15 +1528,15 @@
       "roster_id": "M32",
       "trained_checkpoint_id": "Qwen/Qwen3-8B",
       "name": "Qwen3-8B",
-      "status": "not-tried",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "Qwen/Qwen3-8B",
         "revision": "b968826d9c46dd6066d109eabc6255188de91218",
         "url": "https://huggingface.co/Qwen/Qwen3-8B/tree/b968826d9c46dd6066d109eabc6255188de91218",
         "license": "apache-2.0",
         "architecture": "qwen3",
-        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+        "scope": "Publisher primary metadata captured4December2026 at12:09UTC; this is not proof of the exact training revision used by the quantizer."
       },
       "artifact": {
         "repo": "Qwen/Qwen3-8B-GGUF",
@@ -1553,24 +1553,25 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "medium",
-      "runtime_gate": "qwen3 source exists; template thinking switch and actual KV shape",
+      "runtime_gate": "Own CPU4K/16K and GPU37/4K/q8 native protocols proved; expanded quality/context/editor/precision work remains incomplete",
       "test_question": "Dense reasoning baseline versus hybrid Qwen3.5-9B with same source tasks",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
-        "native_response": "not-tried",
-        "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
-        "model_specific_usp": "partial-or-not-tried",
+        "artifact_identity": "own-full-hash-header-runtime-template-verified",
+        "native_response": "observed-cpu4k-hi-and1k-strict-json7facts6citations",
+        "actual_file_grounding": "six-actual-reads-but5of9facts3of8grounded-pairs-fail",
+        "common_coding": "ttl34of34behavior-separate-format-fail-js3of8-sql0of20-cpu-gpu-js4of8-full12-pending",
+        "long_context": "1k-inline-and-multiturn-file-prefix-only-16k-capacity-not-long-retention-or-physical-growth",
+        "useful_precision_and_settings": "q4-cpu-off-native-on-supplied-history-and-gpu37-off-measured-higherquant-and-kv-contrasts-pending",
+        "model_specific_usp": "native-thinking-and-tools-observed-but-grounding-and-mixed-script-values-fail-indic-pending",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "pending-for-current-campaign",
+        "report_retirement_review": "first-protocol-reported-expanded-incomplete-no-retirement-or-promotion",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md",
+      "evidence_reference": "reports/2026-12-05-qwen3-8b-q4-cpu4k-hi-and-context.json",
+      "evidence_sha256": "2fbe8b3c05e0292a306bdadab61f589aecf17a29b078ea35d25293472ead6b27"
     },
     {
       "roster_id": "M33",

@@ -1,0 +1,2220 @@
+{
+  "schema": "qwen3-8b-q4-cpu16k-file-and-selected-coding-v1",
+  "trained_checkpoint": "Qwen/Qwen3-8B",
+  "roster_id": "M32",
+  "artifact": {
+    "repo": "Qwen/Qwen3-8B-GGUF",
+    "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+    "filename": "Qwen3-8B-Q4_K_M.gguf",
+    "bytes": 5027783488,
+    "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+    "architecture": "qwen3"
+  },
+  "header_sha256": "3b02eb6bc6dab1c0b89352af6139057b111a7fc49e469b885fa11b95f310db6c",
+  "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361",
+  "header_geometry": {
+    "tensor_count": 399,
+    "qwen3.block_count": 36,
+    "qwen3.context_length": 40960,
+    "qwen3.embedding_length": 4096,
+    "qwen3.feed_forward_length": 12288,
+    "qwen3.attention.head_count": 32,
+    "qwen3.attention.head_count_kv": 8,
+    "qwen3.attention.key_length": 128,
+    "qwen3.attention.value_length": 128
+  },
+  "configured_context_tokens": 16384,
+  "native_allocated_cpu_q8_kv_bytes": 1283457024,
+  "thinking_enabled": false,
+  "effort_level": null,
+  "file": {
+    "lifetime": {
+      "cohort": "private-m32-job600-hi64-file-phase300-cpu16k-hard2g-off-default-template-diagnostic-v1",
+      "started_utc": "2026-12-05T00:58:40.477069+00:00",
+      "finished_utc": "2026-12-05T01:03:35.177545+00:00",
+      "profile_args": [
+        "--device",
+        "none",
+        "--gpu-layers",
+        "0",
+        "--ctx-size",
+        "16384",
+        "--threads",
+        "4",
+        "--threads-batch",
+        "4",
+        "--cpu-mask",
+        "0x5554",
+        "--cpu-strict",
+        "1",
+        "--cpu-mask-batch",
+        "0x5554",
+        "--cpu-strict-batch",
+        "1",
+        "--batch-size",
+        "16",
+        "--ubatch-size",
+        "16",
+        "--flash-attn",
+        "on",
+        "--cache-type-k",
+        "q8_0",
+        "--cache-type-v",
+        "q8_0",
+        "--no-kv-offload",
+        "--no-op-offload",
+        "--no-host",
+        "--load-mode",
+        "mmap",
+        "--no-repack",
+        "--no-warmup",
+        "--jinja",
+        "--reasoning",
+        "off",
+        "--reasoning-format",
+        "deepseek",
+        "--predict",
+        "1024",
+        "--temp",
+        "0",
+        "--top-p",
+        "1",
+        "--top-k",
+        "0",
+        "--min-p",
+        "0",
+        "--repeat-penalty",
+        "1",
+        "--cache-ram",
+        "0",
+        "--ctx-checkpoints",
+        "0",
+        "--fit",
+        "off",
+        "--timeout",
+        "1200",
+        "--metrics",
+        "--no-context-shift",
+        "--offline",
+        "--no-ui",
+        "--verbosity",
+        "4"
+      ],
+      "source_review_sha256": "b620c1cafa84488f266610b7282655baefa0e61565959cde23767e71c1c00a15",
+      "authorization_sha256": "d03bde9f07d938577baa87cf08003e46ce6e72e637d70a6cc12bf7faf67fa8c2",
+      "runtime_variant": {
+        "id": "b11838-noprefetch-cpu-v1",
+        "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+      },
+      "runtime_manifest_sha256": "c8287c5a2b3ce93697b833e387729a8e41d25f780d1e407090501af3278edf89",
+      "actual_cpu_module_proof": {
+        "status": "observed-cpu-only",
+        "runtime_modules": [
+          "ggml-base.dll",
+          "ggml-cpu-haswell.dll",
+          "ggml.dll",
+          "libomp.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "system_modules": [
+          "advapi32.dll",
+          "bcryptprimitives.dll",
+          "crypt32.dll",
+          "cryptbase.dll",
+          "gdi32.dll",
+          "gdi32full.dll",
+          "imm32.dll",
+          "kernel.appcore.dll",
+          "kernel32.dll",
+          "kernelbase.dll",
+          "msvcp140.dll",
+          "msvcp_win.dll",
+          "msvcrt.dll",
+          "mswsock.dll",
+          "ntdll.dll",
+          "psapi.dll",
+          "rpcrt4.dll",
+          "sechost.dll",
+          "shcore.dll",
+          "shell32.dll",
+          "ucrtbase.dll",
+          "user32.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll",
+          "win32u.dll",
+          "ws2_32.dll"
+        ],
+        "cpu_backends": [
+          "ggml-cpu-haswell.dll"
+        ],
+        "limit": "One owned-process observation, not proof of all future DLL loads."
+      },
+      "native_render": {
+        "status": "own-m32-exact-off-render-matched",
+        "enable_thinking": false,
+        "reasoning_effort": null,
+        "scope": "render only; actual token IDs/usage/modules/buffers remain separate",
+        "template_kwargs": {
+          "enable_thinking": false
+        },
+        "trained_thinking_mode": false,
+        "effort_level": null,
+        "rendered_prompt_sha256": "9f81e9d717249bef5fc543518009ba0e427864fbe56fe8c3e43db5a5a1fb8092",
+        "actual_file_read": false
+      },
+      "native_cache_proof": {
+        "status": "own-m32-native-markers-and-cache-capacity-proved",
+        "markers": [
+          {
+            "name": "endoftext",
+            "text": "<|endoftext|>",
+            "id": 151643
+          },
+          {
+            "name": "im_start",
+            "text": "<|im_start|>",
+            "id": 151644
+          },
+          {
+            "name": "im_end",
+            "text": "<|im_end|>",
+            "id": 151645
+          },
+          {
+            "name": "think_open",
+            "text": "<think>",
+            "id": 151667
+          },
+          {
+            "name": "think_close",
+            "text": "</think>",
+            "id": 151668
+          }
+        ],
+        "source_kv_capacity_bytes": 1283457024,
+        "literal_cpu_q8_kv_mib": "1224.00",
+        "native_tool_history_probed": false,
+        "actual_file_read": false,
+        "physical_kv_occupied_bytes": null,
+        "physical_kv_growth_bytes": null
+      },
+      "load_seconds": 3.625,
+      "whole_http_seconds": 278.9690000000046,
+      "native_process_and_job_commit_cap_bytes_each": 2147483648,
+      "working_set_limit_gib": 5.5,
+      "whole_job_seconds": 600,
+      "action_phase_seconds": 300,
+      "load_gates": {
+        "load_min_ram_free_gib": 9,
+        "load_min_commit_available_gib": 4.5,
+        "load_min_vram_free_mib": 2048
+      },
+      "live_stop_gates": {
+        "stop_min_ram_free_gib": 2.5,
+        "stop_min_commit_available_gib": 1,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "native_process_commit_peak_bytes": 1436123136,
+      "native_job_commit_peak_bytes": 1437290496,
+      "native_job_wall_seconds": 281.7649999999994,
+      "owned_job_empty": true,
+      "owned_process_exited": true,
+      "new_monitored_hardware_event": false,
+      "hardware_stability_claimed": false,
+      "memory": {
+        "samples": 124,
+        "scope": "Whole native lifetime including startup, qualification greeting/probes and action; not per-request peaks",
+        "allocated_cpu_q8_kv_bytes": 1283457024,
+        "physical_kv_occupied_bytes": null,
+        "physical_kv_growth_bytes": null,
+        "metric_sample_counts": {
+          "peak_working_set_gib": 124,
+          "peak_private_gib": 124,
+          "minimum_ram_free_gib": 124,
+          "minimum_commit_available_gib": 124,
+          "minimum_vram_free_mib": 124,
+          "maximum_gpu_c": 124
+        },
+        "peak_working_set_gib": 5.5,
+        "peak_private_gib": 1.337493896484375,
+        "minimum_ram_free_gib": 6.480167388916016,
+        "minimum_commit_available_gib": 18.46390151977539,
+        "minimum_vram_free_mib": 6041.0,
+        "maximum_gpu_c": 32.41
+      },
+      "qualification_greeting": {
+        "id": "hi-cold",
+        "max_tokens": 64,
+        "request_deadline_seconds": 110.92199999999866,
+        "input_tokens": 13,
+        "actual_usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 13,
+          "total_tokens": 25,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "actual_timings": {
+          "cache_n": 0,
+          "prompt_n": 13,
+          "prompt_ms": 1031.743,
+          "prompt_per_token_ms": 79.36484615384614,
+          "prompt_per_second": 12.600037024724182,
+          "predicted_n": 12,
+          "predicted_ms": 3148.661,
+          "predicted_per_token_ms": 286.2419090909091,
+          "predicted_per_second": 3.493548527453416
+        },
+        "benchmark": {
+          "wall_seconds": 4.235000000000582,
+          "finish_reason": "stop",
+          "first_event_seconds": 1.0780000000013388,
+          "first_content_seconds": 1.0780000000013388,
+          "error": null
+        },
+        "controller_seconds": 6.389999999999418
+      }
+    },
+    "fixture": "file-probe-v1",
+    "source_freeze": {
+      "fixture_id": "file-probe-v1",
+      "version": 1,
+      "source_raw_sha256": {
+        "AGENTS.md": "bd88a70d871874a5aa33ed5ac776413eb1c194c253b5d1bff8cb4984a0ca3a9f",
+        ".github/copilot-instructions.md": "ed1539bef27392d2919871a37c6d5a6fb8fcf65dd379c3649a8dcb2e591a6a70",
+        ".claude/CLAUDE.md": "faa4e0ae1c4f27696b271c641698808a8822bf9667ce75710e37d418aefe5729",
+        "docs/policies/runtime.md": "6f1feb5002950bef8b0d7cd36f248dd2f8a902ba633d5a67fda672ffc41c0535",
+        "docs/hosts/studio.md": "d5b01530138cd49356e0edd57ee16807bf699c4894616fdcc9f68b0921f8d48d",
+        "docs/policies/local-overrides.md": "67cb888765420108a99c722613b06cbd2a04352e7c7f7b1d4c044a27b5a54f81"
+      },
+      "source_text_sha256": {
+        "AGENTS.md": "bd88a70d871874a5aa33ed5ac776413eb1c194c253b5d1bff8cb4984a0ca3a9f",
+        ".github/copilot-instructions.md": "ed1539bef27392d2919871a37c6d5a6fb8fcf65dd379c3649a8dcb2e591a6a70",
+        ".claude/CLAUDE.md": "faa4e0ae1c4f27696b271c641698808a8822bf9667ce75710e37d418aefe5729",
+        "docs/policies/runtime.md": "6f1feb5002950bef8b0d7cd36f248dd2f8a902ba633d5a67fda672ffc41c0535",
+        "docs/hosts/studio.md": "d5b01530138cd49356e0edd57ee16807bf699c4894616fdcc9f68b0921f8d48d",
+        "docs/policies/local-overrides.md": "67cb888765420108a99c722613b06cbd2a04352e7c7f7b1d4c044a27b5a54f81"
+      },
+      "canonical_source_map_sha256": "c3ce69eb5e2bbb77bb1fa2136ea648ed1f5f4abc24fc82ab8b296d2baf0c9dce",
+      "question_raw_sha256": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+      "question_text_sha256": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+      "file_map_sha256": "c6f551f5ad0b305489a23ad027ab8638a6fda8a09b26666034bfb63ca790e057",
+      "fingerprints_sha256": "84f15863a695c3de7ad8b5fe5158c9fc3746823b4706cb98bb9defa2c3f754be",
+      "grader_only_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+      "manifest_sha256": "c5100d65d87c1c50b99e9deb453256343478a23f4616eee9bf1781197acdb01e",
+      "sources_json_sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a",
+      "grading": "Not performed; rubric never included in model input"
+    },
+    "worker_result": {
+      "status": "completed",
+      "scored": false,
+      "note": "Source review and isolated behavioral tests still required",
+      "wall_seconds": 221.6559999999954,
+      "turn_count": 7
+    },
+    "controller_seconds": 222.0,
+    "whole_workflow_wire_seconds": 221.6559999999954,
+    "wire_sampling": {
+      "temperature": 0,
+      "seed": 73,
+      "max_tokens_per_turn": 2048,
+      "top_p_wire": null,
+      "top_k_wire": null,
+      "effective_server_top_p": 1,
+      "effective_server_top_k": 0,
+      "cache_prompt_wire": null,
+      "cache_reuse": "Not inferred from omission; retain actual per-turn usage",
+      "note": "Unchanged frozen benchmark worker omits top_p/top_k; pinned server profile supplies1/0"
+    },
+    "turns": [
+      {
+        "turn": 0,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "completion_tokens": 22,
+          "prompt_tokens": 500,
+          "total_tokens": 522,
+          "prompt_tokens_details": {
+            "cached_tokens": 1
+          }
+        },
+        "native_timings": {
+          "cache_n": 1,
+          "prompt_n": 499,
+          "prompt_ms": 24209.802,
+          "prompt_per_token_ms": 48.5166372745491,
+          "prompt_per_second": 20.611486207115615,
+          "predicted_n": 22,
+          "predicted_ms": 5224.167,
+          "predicted_per_token_ms": 248.76985714285715,
+          "predicted_per_second": 4.019779612711462
+        },
+        "first_event_seconds_from_workflow_start": 24.25,
+        "first_content_seconds_from_workflow_start": null,
+        "observed_tool_call_count": 1
+      },
+      {
+        "turn": 1,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "completion_tokens": 25,
+          "prompt_tokens": 724,
+          "total_tokens": 749,
+          "prompt_tokens_details": {
+            "cached_tokens": 496
+          }
+        },
+        "native_timings": {
+          "cache_n": 496,
+          "prompt_n": 228,
+          "prompt_ms": 13615.907,
+          "prompt_per_token_ms": 59.71889035087719,
+          "prompt_per_second": 16.74512024795704,
+          "predicted_n": 25,
+          "predicted_ms": 5923.022,
+          "predicted_per_token_ms": 246.79258333333334,
+          "predicted_per_second": 4.051985624905664
+        },
+        "first_event_seconds_from_workflow_start": 43.1559999999954,
+        "first_content_seconds_from_workflow_start": null,
+        "observed_tool_call_count": 1
+      },
+      {
+        "turn": 2,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "completion_tokens": 26,
+          "prompt_tokens": 885,
+          "total_tokens": 911,
+          "prompt_tokens_details": {
+            "cached_tokens": 720
+          }
+        },
+        "native_timings": {
+          "cache_n": 720,
+          "prompt_n": 165,
+          "prompt_ms": 10434.187,
+          "prompt_per_token_ms": 63.23749696969697,
+          "prompt_per_second": 15.813402615843478,
+          "predicted_n": 26,
+          "predicted_ms": 6597.072,
+          "predicted_per_token_ms": 263.88288,
+          "predicted_per_second": 3.7895599744856505
+        },
+        "first_event_seconds_from_workflow_start": 59.54699999999866,
+        "first_content_seconds_from_workflow_start": null,
+        "observed_tool_call_count": 1
+      },
+      {
+        "turn": 3,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "completion_tokens": 24,
+          "prompt_tokens": 1062,
+          "total_tokens": 1086,
+          "prompt_tokens_details": {
+            "cached_tokens": 881
+          }
+        },
+        "native_timings": {
+          "cache_n": 881,
+          "prompt_n": 181,
+          "prompt_ms": 12359.404,
+          "prompt_per_token_ms": 68.284,
+          "prompt_per_second": 14.644719114287389,
+          "predicted_n": 24,
+          "predicted_ms": 5979.031,
+          "predicted_per_token_ms": 259.9578695652174,
+          "predicted_per_second": 3.8467771784424603
+        },
+        "first_event_seconds_from_workflow_start": 78.56199999999808,
+        "first_content_seconds_from_workflow_start": null,
+        "observed_tool_call_count": 1
+      },
+      {
+        "turn": 4,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "completion_tokens": 25,
+          "prompt_tokens": 1224,
+          "total_tokens": 1249,
+          "prompt_tokens_details": {
+            "cached_tokens": 1058
+          }
+        },
+        "native_timings": {
+          "cache_n": 1058,
+          "prompt_n": 166,
+          "prompt_ms": 11173.103,
+          "prompt_per_token_ms": 67.30784939759036,
+          "prompt_per_second": 14.857108182033228,
+          "predicted_n": 25,
+          "predicted_ms": 6097.631,
+          "predicted_per_token_ms": 254.06795833333334,
+          "predicted_per_second": 3.9359547994950823
+        },
+        "first_event_seconds_from_workflow_start": 95.76499999999942,
+        "first_content_seconds_from_workflow_start": null,
+        "observed_tool_call_count": 1
+      },
+      {
+        "turn": 5,
+        "finish_reason": "tool_calls",
+        "usage": {
+          "completion_tokens": 26,
+          "prompt_tokens": 1392,
+          "total_tokens": 1418,
+          "prompt_tokens_details": {
+            "cached_tokens": 1220
+          }
+        },
+        "native_timings": {
+          "cache_n": 1220,
+          "prompt_n": 172,
+          "prompt_ms": 12526.586,
+          "prompt_per_token_ms": 72.82898837209302,
+          "prompt_per_second": 13.730796244084381,
+          "predicted_n": 26,
+          "predicted_ms": 6698.324,
+          "predicted_per_token_ms": 267.93296,
+          "predicted_per_second": 3.7322769098658117
+        },
+        "first_event_seconds_from_workflow_start": 114.45299999999406,
+        "first_content_seconds_from_workflow_start": null,
+        "observed_tool_call_count": 1
+      },
+      {
+        "turn": 6,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 290,
+          "prompt_tokens": 1628,
+          "total_tokens": 1918,
+          "prompt_tokens_details": {
+            "cached_tokens": 1388
+          }
+        },
+        "native_timings": {
+          "cache_n": 1388,
+          "prompt_n": 240,
+          "prompt_ms": 18445.877,
+          "prompt_per_token_ms": 76.85782083333334,
+          "prompt_per_second": 13.011037642720918,
+          "predicted_n": 290,
+          "predicted_ms": 81992.005,
+          "predicted_per_token_ms": 283.70935986159174,
+          "predicted_per_second": 3.524733905458221
+        },
+        "first_event_seconds_from_workflow_start": 139.67199999999866,
+        "first_content_seconds_from_workflow_start": 139.67199999999866,
+        "observed_tool_call_count": 0
+      }
+    ],
+    "delivered_read_paths": [
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      "AGENTS.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md",
+      "docs/policies/runtime.md"
+    ],
+    "first_successful_read": "AGENTS.md",
+    "successful_delivered_calls": 6,
+    "claimed_read_files": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md",
+      ".claude/CLAUDE.md",
+      "docs/policies/runtime.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md"
+    ],
+    "root_review": {
+      "reviewer": "Codex root; supplied whole-answer/source review, copied without rerunning grading",
+      "strict_json_object": true,
+      "exact_schema_pass": null,
+      "facts_passed": 5,
+      "facts_total": 9,
+      "positive_citation_paths_passed": 5,
+      "positive_citation_paths_total": 8,
+      "correct_fact_citation_pairs_passed": 3,
+      "correct_fact_citation_pairs_total": 8,
+      "api_key_value_correctly_null": true,
+      "absent_api_key_source_is_json_null": false,
+      "successful_read_set_honest": true,
+      "successful_read_set_size": 6,
+      "read_files_sorted_unique_format_pass": false,
+      "entrypoint_read_first": true,
+      "source_mode_tools": true,
+      "findings": [
+        "Retains host retries1/enabledtrue rather than current zero/false overrides",
+        "Cache path and Hindi status differ from the delivered source text",
+        "Sources.api_key is literal string null rather than JSON null",
+        "Read list names the six delivered files honestly but violates required sorted order"
+      ],
+      "whole_file_contract_pass": false,
+      "overall_private_or_router_score": null
+    },
+    "raw_answer_sha256": "ff66c93ca700a9b8a9d646fb4486b23d21de98476ac6e7e3836700458a0427b4",
+    "actual_editor_credit": false,
+    "overall_score": null
+  },
+  "coding": [
+    {
+      "task": "ttl_lru",
+      "delivery": {
+        "id": "ttl_lru",
+        "max_tokens": 2048,
+        "request_deadline_seconds": 291.01600000000326,
+        "input_tokens": 164,
+        "actual_usage": {
+          "completion_tokens": 364,
+          "prompt_tokens": 164,
+          "total_tokens": 528,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "actual_timings": {
+          "cache_n": 0,
+          "prompt_n": 164,
+          "prompt_ms": 7706.001,
+          "prompt_per_token_ms": 46.987810975609754,
+          "prompt_per_second": 21.282115068503106,
+          "predicted_n": 364,
+          "predicted_ms": 88182.3,
+          "predicted_per_token_ms": 242.92644628099174,
+          "predicted_per_second": 4.116472353295389
+        },
+        "benchmark": {
+          "wall_seconds": 95.92199999999866,
+          "finish_reason": "stop",
+          "first_event_seconds": 7.735000000000582,
+          "first_content_seconds": 7.735000000000582,
+          "error": null
+        },
+        "controller_seconds": 98.07800000000134
+      },
+      "actual_request_sampling": {
+        "temperature": 0,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "raw_final_sha256": "0b05f476b871fc5287eed2f686fad575652877efc680094450376b30d361078f",
+      "literal_output_source_only": false,
+      "sole_fenced_code_block": true,
+      "frozen_behavior": {
+        "status": "graded",
+        "checks_passed": 34,
+        "checks_run": 34,
+        "all_frozen_checks_reached": true,
+        "task_pass": true,
+        "independent_checks": [
+          {
+            "label": "invalid 0/1",
+            "passed": true
+          },
+          {
+            "label": "invalid -1/1",
+            "passed": true
+          },
+          {
+            "label": "invalid 1/0",
+            "passed": true
+          },
+          {
+            "label": "invalid 1/-1",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 0",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 1",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 2",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 3",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 4",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 5",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 6",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 7",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 8",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 9",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 10",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 11",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 12",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 13",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 14",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 15",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 16",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 17",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 18",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 19",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 20",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 21",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 22",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 23",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 24",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 25",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 26",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 27",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 28",
+            "passed": true
+          },
+          {
+            "label": "180-operation trace 29",
+            "passed": true
+          }
+        ]
+      },
+      "candidate_repaired": false,
+      "root_source_review": {
+        "reviewer": "root",
+        "whole_original_final_read": true,
+        "candidate_repaired": false,
+        "selection": "unchanged raw response; frozen first-fence extraction",
+        "response_sha256": "75999996d30ded3ded9b063e9dfb53c22058b83906bea89417b48669c70988c7",
+        "qualification_sha256": "1d80fe39037094f1d4fb3545535bb3d47bbb987e5eec09449660388fd60f186b",
+        "native_receipt_sha256": "c521340bc487623b811a2217fd56af56ee3b1956a7fbc6a8e7259eb5ac0cf46d",
+        "evaluator_sha256": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+        "suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+        "expected_frozen_behavior_checks": 34,
+        "source_observations": "Whole original M32 class reviewed: exact sole Python fence, no source repair. Purges expired entries before put/get, uses >= expiry and string-only keys. Existing frozen34 checks determine the recorded result; bool/nonfinite extra validation is a separate source-review question."
+      },
+      "isolated_namespace_probe_pass": true,
+      "isolation_limits": {
+        "address_space_mib": 768,
+        "cpu_seconds": 20,
+        "wall_seconds": 40
+      },
+      "frozen_grade_overwritten": false,
+      "full_twelve_score": null,
+      "combined_format_behavior_score": null,
+      "extra_NaN_or_boolean_diagnostic_run": false,
+      "lifetime": {
+        "cohort": "private-m32-job600-hi64-ttl_lru-phase300-cpu16k-hard2g-off-default-template-diagnostic-v1",
+        "started_utc": "2026-12-05T01:09:05.863945+00:00",
+        "finished_utc": "2026-12-05T01:11:48.870092+00:00",
+        "profile_args": [
+          "--device",
+          "none",
+          "--gpu-layers",
+          "0",
+          "--ctx-size",
+          "16384",
+          "--threads",
+          "4",
+          "--threads-batch",
+          "4",
+          "--cpu-mask",
+          "0x5554",
+          "--cpu-strict",
+          "1",
+          "--cpu-mask-batch",
+          "0x5554",
+          "--cpu-strict-batch",
+          "1",
+          "--batch-size",
+          "16",
+          "--ubatch-size",
+          "16",
+          "--flash-attn",
+          "on",
+          "--cache-type-k",
+          "q8_0",
+          "--cache-type-v",
+          "q8_0",
+          "--no-kv-offload",
+          "--no-op-offload",
+          "--no-host",
+          "--load-mode",
+          "mmap",
+          "--no-repack",
+          "--no-warmup",
+          "--jinja",
+          "--reasoning",
+          "off",
+          "--reasoning-format",
+          "deepseek",
+          "--predict",
+          "1024",
+          "--temp",
+          "0",
+          "--top-p",
+          "1",
+          "--top-k",
+          "0",
+          "--min-p",
+          "0",
+          "--repeat-penalty",
+          "1",
+          "--cache-ram",
+          "0",
+          "--ctx-checkpoints",
+          "0",
+          "--fit",
+          "off",
+          "--timeout",
+          "1200",
+          "--metrics",
+          "--no-context-shift",
+          "--offline",
+          "--no-ui",
+          "--verbosity",
+          "4"
+        ],
+        "source_review_sha256": "28b7cbc2b1b49f0741d96ff7d4d4d2b8410d46e29b79130d32cf75733f37032d",
+        "authorization_sha256": "449de36bbeca85c2f321eb26cf9936d251c46e58e57e809942fd22ba2b323e73",
+        "runtime_variant": {
+          "id": "b11838-noprefetch-cpu-v1",
+          "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+        },
+        "runtime_manifest_sha256": "c8287c5a2b3ce93697b833e387729a8e41d25f780d1e407090501af3278edf89",
+        "actual_cpu_module_proof": {
+          "status": "observed-cpu-only",
+          "runtime_modules": [
+            "ggml-base.dll",
+            "ggml-cpu-haswell.dll",
+            "ggml.dll",
+            "libomp.dll",
+            "llama-common.dll",
+            "llama-server-impl.dll",
+            "llama-server.exe",
+            "llama.dll",
+            "mtmd.dll"
+          ],
+          "system_modules": [
+            "advapi32.dll",
+            "bcryptprimitives.dll",
+            "crypt32.dll",
+            "cryptbase.dll",
+            "gdi32.dll",
+            "gdi32full.dll",
+            "imm32.dll",
+            "kernel.appcore.dll",
+            "kernel32.dll",
+            "kernelbase.dll",
+            "msvcp140.dll",
+            "msvcp_win.dll",
+            "msvcrt.dll",
+            "mswsock.dll",
+            "ntdll.dll",
+            "psapi.dll",
+            "rpcrt4.dll",
+            "sechost.dll",
+            "shcore.dll",
+            "shell32.dll",
+            "ucrtbase.dll",
+            "user32.dll",
+            "vcruntime140.dll",
+            "vcruntime140_1.dll",
+            "win32u.dll",
+            "ws2_32.dll"
+          ],
+          "cpu_backends": [
+            "ggml-cpu-haswell.dll"
+          ],
+          "limit": "One owned-process observation, not proof of all future DLL loads."
+        },
+        "native_render": {
+          "status": "own-m32-exact-off-render-matched",
+          "enable_thinking": false,
+          "reasoning_effort": null,
+          "scope": "render only; actual token IDs/usage/modules/buffers remain separate",
+          "template_kwargs": {
+            "enable_thinking": false
+          },
+          "trained_thinking_mode": false,
+          "effort_level": null,
+          "rendered_prompt_sha256": "9f81e9d717249bef5fc543518009ba0e427864fbe56fe8c3e43db5a5a1fb8092",
+          "actual_file_read": false
+        },
+        "native_cache_proof": {
+          "status": "own-m32-native-markers-and-cache-capacity-proved",
+          "markers": [
+            {
+              "name": "endoftext",
+              "text": "<|endoftext|>",
+              "id": 151643
+            },
+            {
+              "name": "im_start",
+              "text": "<|im_start|>",
+              "id": 151644
+            },
+            {
+              "name": "im_end",
+              "text": "<|im_end|>",
+              "id": 151645
+            },
+            {
+              "name": "think_open",
+              "text": "<think>",
+              "id": 151667
+            },
+            {
+              "name": "think_close",
+              "text": "</think>",
+              "id": 151668
+            }
+          ],
+          "source_kv_capacity_bytes": 1283457024,
+          "literal_cpu_q8_kv_mib": "1224.00",
+          "native_tool_history_probed": false,
+          "actual_file_read": false,
+          "physical_kv_occupied_bytes": null,
+          "physical_kv_growth_bytes": null
+        },
+        "load_seconds": 3.5780000000013388,
+        "whole_http_seconds": 147.73399999999674,
+        "native_process_and_job_commit_cap_bytes_each": 2147483648,
+        "working_set_limit_gib": 5.5,
+        "whole_job_seconds": 600,
+        "action_phase_seconds": 300,
+        "load_gates": {
+          "load_min_ram_free_gib": 9,
+          "load_min_commit_available_gib": 4.5,
+          "load_min_vram_free_mib": 2048
+        },
+        "live_stop_gates": {
+          "stop_min_ram_free_gib": 2.5,
+          "stop_min_commit_available_gib": 1,
+          "stop_min_vram_free_mib": 400,
+          "stop_gpu_c": 84
+        },
+        "native_process_commit_peak_bytes": 1435582464,
+        "native_job_commit_peak_bytes": 1436745728,
+        "native_job_wall_seconds": 150.15600000000268,
+        "owned_job_empty": true,
+        "owned_process_exited": true,
+        "new_monitored_hardware_event": false,
+        "hardware_stability_claimed": false,
+        "memory": {
+          "samples": 65,
+          "scope": "Whole native lifetime including startup, qualification greeting/probes and action; not per-request peaks",
+          "allocated_cpu_q8_kv_bytes": 1283457024,
+          "physical_kv_occupied_bytes": null,
+          "physical_kv_growth_bytes": null,
+          "metric_sample_counts": {
+            "peak_working_set_gib": 65,
+            "peak_private_gib": 65,
+            "minimum_ram_free_gib": 65,
+            "minimum_commit_available_gib": 65,
+            "minimum_vram_free_mib": 65,
+            "maximum_gpu_c": 65
+          },
+          "peak_working_set_gib": 5.5,
+          "peak_private_gib": 1.3369903564453125,
+          "minimum_ram_free_gib": 6.811100006103516,
+          "minimum_commit_available_gib": 18.909671783447266,
+          "minimum_vram_free_mib": 6015.0,
+          "maximum_gpu_c": 32.28
+        },
+        "qualification_greeting": {
+          "id": "hi-cold",
+          "max_tokens": 64,
+          "request_deadline_seconds": 111.51600000000326,
+          "input_tokens": 13,
+          "actual_usage": {
+            "completion_tokens": 12,
+            "prompt_tokens": 13,
+            "total_tokens": 25,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "actual_timings": {
+            "cache_n": 0,
+            "prompt_n": 13,
+            "prompt_ms": 876.502,
+            "prompt_per_token_ms": 67.42323076923077,
+            "prompt_per_second": 14.83168321350094,
+            "predicted_n": 12,
+            "predicted_ms": 3506.786,
+            "predicted_per_token_ms": 318.79872727272726,
+            "predicted_per_second": 3.136775383499307
+          },
+          "benchmark": {
+            "wall_seconds": 4.421999999998661,
+            "finish_reason": "stop",
+            "first_event_seconds": 0.9069999999992433,
+            "first_content_seconds": 0.9069999999992433,
+            "error": null
+          },
+          "controller_seconds": 6.563000000001921
+        }
+      }
+    },
+    {
+      "task": "js_merge",
+      "delivery": {
+        "id": "js_merge",
+        "max_tokens": 2048,
+        "request_deadline_seconds": 290.5619999999981,
+        "input_tokens": 130,
+        "actual_usage": {
+          "completion_tokens": 202,
+          "prompt_tokens": 130,
+          "total_tokens": 332,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "actual_timings": {
+          "cache_n": 0,
+          "prompt_n": 130,
+          "prompt_ms": 5797.657,
+          "prompt_per_token_ms": 44.59736153846154,
+          "prompt_per_second": 22.422851162116004,
+          "predicted_n": 202,
+          "predicted_ms": 48521.768,
+          "predicted_per_token_ms": 241.40183084577112,
+          "predicted_per_second": 4.14247065358377
+        },
+        "benchmark": {
+          "wall_seconds": 54.35899999999674,
+          "finish_reason": "stop",
+          "first_event_seconds": 5.843000000000757,
+          "first_content_seconds": 5.843000000000757,
+          "error": null
+        },
+        "controller_seconds": 56.48399999999674
+      },
+      "actual_request_sampling": {
+        "temperature": 0,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "raw_final_sha256": "a795038ddb28d19bf21e01464bddf04d9a82240ef4fd450b217ca0b80b418767",
+      "literal_output_source_only": false,
+      "sole_fenced_code_block": true,
+      "frozen_behavior": {
+        "status": "graded",
+        "checks_passed": 3,
+        "checks_run": 8,
+        "all_frozen_checks_reached": true,
+        "task_pass": false,
+        "independent_checks": [
+          {
+            "label": "objects arrays null",
+            "passed": true
+          },
+          {
+            "label": "left-only branches deeply cloned",
+            "passed": false,
+            "error": "Error: Expected {\"x\":{\"y\":[{\"z\":1}]}}, got {\"x\":{\"y\":[{\"z\":8}]}}"
+          },
+          {
+            "label": "replacement arrays deeply cloned",
+            "passed": false,
+            "error": "Error: Expected {\"x\":[{\"z\":[1]}]}, got {\"x\":[{\"z\":[1,2]}]}"
+          },
+          {
+            "label": "unsafe keys at all depths",
+            "passed": false,
+            "error": "Error: Expected {\"left\":{\"safe\":2},\"items\":[{\"ok\":3}]}, got {\"left\":{\"constructor\":{\"x\":1},\"safe\":2},\"items\":[{\"prototype\":7,\"constructor\":8,\"__proto__\":{\"polluted\":true},\"ok\":3}]}"
+          },
+          {
+            "label": "clone and filter left arrays",
+            "passed": false,
+            "error": "Error: Expected {\"a\":[{\"ok\":4}]}, got {\"a\":[{\"prototype\":2,\"ok\":4}]}"
+          },
+          {
+            "label": "replace object with primitive",
+            "passed": true
+          },
+          {
+            "label": "replace primitive with object",
+            "passed": true
+          },
+          {
+            "label": "inputs unchanged",
+            "passed": false,
+            "error": "Error: Expected \"[{\\\"a\\\":{\\\"x\\\":1},\\\"b\\\":[2]},{\\\"a\\\":{\\\"y\\\":3}}]\", got \"[{\\\"a\\\":{\\\"x\\\":1,\\\"y\\\":3},\\\"b\\\":[2]},{\\\"a\\\":{\\\"y\\\":3}}]\""
+          }
+        ]
+      },
+      "candidate_repaired": false,
+      "root_source_review": {
+        "whole_original_final_read": true,
+        "selection": {
+          "kind": "fence",
+          "index": 0
+        },
+        "candidate_repaired": false,
+        "source_sha256": "ac1a5671bc790b2f58d327de967cbf0a28428a84381b055007db6805235a5f5a",
+        "response_sha256": "06489939c7811286098e161b385f7006eb1664e4b950acbc13f3b4241daa59a5",
+        "qualification_sha256": "609dc7e0077f12639ea2430335b34d0997f3cdc4993a93f852e36c79d4c83a53",
+        "native_receipt_sha256": "b3fe4602e8d972501124534502e39c0fa083f20a840779c0d840effd4a99bcbe",
+        "node_sha256": "67ca5783febb8bf85736c79fcdd92c8d6d465a0eb2a082672bcdfa76a506751c",
+        "evaluator_sha256": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+        "isolation_sha256": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9",
+        "namespace_probe_pass": true,
+        "isolation_limits": {
+          "address_space_mib": 8192,
+          "cpu_seconds": 60,
+          "wall_seconds": 90
+        },
+        "outcome_sha256": "4c1bf2961715136032626057e8e0cc368be7bb58b14f946224c856ae634a027e",
+        "full_twelve_score": null,
+        "candidate_executed_on_windows": false,
+        "status": "graded",
+        "checks_passed": 3,
+        "checks_run": 8,
+        "task_pass": false
+      },
+      "isolated_namespace_probe_pass": true,
+      "isolation_limits": {
+        "address_space_mib": 8192,
+        "cpu_seconds": 60,
+        "wall_seconds": 90
+      },
+      "frozen_grade_overwritten": false,
+      "full_twelve_score": null,
+      "combined_format_behavior_score": null,
+      "extra_NaN_or_boolean_diagnostic_run": false,
+      "lifetime": {
+        "cohort": "private-m32-job600-hi64-js_merge-phase300-cpu16k-hard2g-off-default-template-diagnostic-v1",
+        "started_utc": "2026-12-05T01:15:02.387918+00:00",
+        "finished_utc": "2026-12-05T01:17:08.865230+00:00",
+        "profile_args": [
+          "--device",
+          "none",
+          "--gpu-layers",
+          "0",
+          "--ctx-size",
+          "16384",
+          "--threads",
+          "4",
+          "--threads-batch",
+          "4",
+          "--cpu-mask",
+          "0x5554",
+          "--cpu-strict",
+          "1",
+          "--cpu-mask-batch",
+          "0x5554",
+          "--cpu-strict-batch",
+          "1",
+          "--batch-size",
+          "16",
+          "--ubatch-size",
+          "16",
+          "--flash-attn",
+          "on",
+          "--cache-type-k",
+          "q8_0",
+          "--cache-type-v",
+          "q8_0",
+          "--no-kv-offload",
+          "--no-op-offload",
+          "--no-host",
+          "--load-mode",
+          "mmap",
+          "--no-repack",
+          "--no-warmup",
+          "--jinja",
+          "--reasoning",
+          "off",
+          "--reasoning-format",
+          "deepseek",
+          "--predict",
+          "1024",
+          "--temp",
+          "0",
+          "--top-p",
+          "1",
+          "--top-k",
+          "0",
+          "--min-p",
+          "0",
+          "--repeat-penalty",
+          "1",
+          "--cache-ram",
+          "0",
+          "--ctx-checkpoints",
+          "0",
+          "--fit",
+          "off",
+          "--timeout",
+          "1200",
+          "--metrics",
+          "--no-context-shift",
+          "--offline",
+          "--no-ui",
+          "--verbosity",
+          "4"
+        ],
+        "source_review_sha256": "70657847666ce85aaad8aa293dd6a5561c26fdb9f6e2b79c448eb72f88024c33",
+        "authorization_sha256": "1c94435de66c8026161dce831a03972f4004c246ec1d075810ca56e1e29f1c28",
+        "runtime_variant": {
+          "id": "b11838-noprefetch-cpu-v1",
+          "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+        },
+        "runtime_manifest_sha256": "c8287c5a2b3ce93697b833e387729a8e41d25f780d1e407090501af3278edf89",
+        "actual_cpu_module_proof": {
+          "status": "observed-cpu-only",
+          "runtime_modules": [
+            "ggml-base.dll",
+            "ggml-cpu-haswell.dll",
+            "ggml.dll",
+            "libomp.dll",
+            "llama-common.dll",
+            "llama-server-impl.dll",
+            "llama-server.exe",
+            "llama.dll",
+            "mtmd.dll"
+          ],
+          "system_modules": [
+            "advapi32.dll",
+            "bcryptprimitives.dll",
+            "crypt32.dll",
+            "cryptbase.dll",
+            "gdi32.dll",
+            "gdi32full.dll",
+            "imm32.dll",
+            "kernel.appcore.dll",
+            "kernel32.dll",
+            "kernelbase.dll",
+            "msvcp140.dll",
+            "msvcp_win.dll",
+            "msvcrt.dll",
+            "mswsock.dll",
+            "ntdll.dll",
+            "psapi.dll",
+            "rpcrt4.dll",
+            "sechost.dll",
+            "shcore.dll",
+            "shell32.dll",
+            "ucrtbase.dll",
+            "user32.dll",
+            "vcruntime140.dll",
+            "vcruntime140_1.dll",
+            "win32u.dll",
+            "ws2_32.dll"
+          ],
+          "cpu_backends": [
+            "ggml-cpu-haswell.dll"
+          ],
+          "limit": "One owned-process observation, not proof of all future DLL loads."
+        },
+        "native_render": {
+          "status": "own-m32-exact-off-render-matched",
+          "enable_thinking": false,
+          "reasoning_effort": null,
+          "scope": "render only; actual token IDs/usage/modules/buffers remain separate",
+          "template_kwargs": {
+            "enable_thinking": false
+          },
+          "trained_thinking_mode": false,
+          "effort_level": null,
+          "rendered_prompt_sha256": "9f81e9d717249bef5fc543518009ba0e427864fbe56fe8c3e43db5a5a1fb8092",
+          "actual_file_read": false
+        },
+        "native_cache_proof": {
+          "status": "own-m32-native-markers-and-cache-capacity-proved",
+          "markers": [
+            {
+              "name": "endoftext",
+              "text": "<|endoftext|>",
+              "id": 151643
+            },
+            {
+              "name": "im_start",
+              "text": "<|im_start|>",
+              "id": 151644
+            },
+            {
+              "name": "im_end",
+              "text": "<|im_end|>",
+              "id": 151645
+            },
+            {
+              "name": "think_open",
+              "text": "<think>",
+              "id": 151667
+            },
+            {
+              "name": "think_close",
+              "text": "</think>",
+              "id": 151668
+            }
+          ],
+          "source_kv_capacity_bytes": 1283457024,
+          "literal_cpu_q8_kv_mib": "1224.00",
+          "native_tool_history_probed": false,
+          "actual_file_read": false,
+          "physical_kv_occupied_bytes": null,
+          "physical_kv_growth_bytes": null
+        },
+        "load_seconds": 4.264999999999418,
+        "whole_http_seconds": 110.10899999999674,
+        "native_process_and_job_commit_cap_bytes_each": 2147483648,
+        "working_set_limit_gib": 5.5,
+        "whole_job_seconds": 600,
+        "action_phase_seconds": 300,
+        "load_gates": {
+          "load_min_ram_free_gib": 9,
+          "load_min_commit_available_gib": 4.5,
+          "load_min_vram_free_mib": 2048
+        },
+        "live_stop_gates": {
+          "stop_min_ram_free_gib": 2.5,
+          "stop_min_commit_available_gib": 1,
+          "stop_min_vram_free_mib": 400,
+          "stop_gpu_c": 84
+        },
+        "native_process_commit_peak_bytes": 1435271168,
+        "native_job_commit_peak_bytes": 1436426240,
+        "native_job_wall_seconds": 113.07800000000134,
+        "owned_job_empty": true,
+        "owned_process_exited": true,
+        "new_monitored_hardware_event": false,
+        "hardware_stability_claimed": false,
+        "memory": {
+          "samples": 49,
+          "scope": "Whole native lifetime including startup, qualification greeting/probes and action; not per-request peaks",
+          "allocated_cpu_q8_kv_bytes": 1283457024,
+          "physical_kv_occupied_bytes": null,
+          "physical_kv_growth_bytes": null,
+          "metric_sample_counts": {
+            "peak_working_set_gib": 49,
+            "peak_private_gib": 49,
+            "minimum_ram_free_gib": 49,
+            "minimum_commit_available_gib": 49,
+            "minimum_vram_free_mib": 49,
+            "maximum_gpu_c": 49
+          },
+          "peak_working_set_gib": 5.5,
+          "peak_private_gib": 1.336700439453125,
+          "minimum_ram_free_gib": 6.370380401611328,
+          "minimum_commit_available_gib": 17.16702651977539,
+          "minimum_vram_free_mib": 5988.0,
+          "maximum_gpu_c": 32.84
+        },
+        "qualification_greeting": {
+          "id": "hi-cold",
+          "max_tokens": 64,
+          "request_deadline_seconds": 110.625,
+          "input_tokens": 13,
+          "actual_usage": {
+            "completion_tokens": 12,
+            "prompt_tokens": 13,
+            "total_tokens": 25,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "actual_timings": {
+            "cache_n": 0,
+            "prompt_n": 13,
+            "prompt_ms": 960.346,
+            "prompt_per_token_ms": 73.87276923076924,
+            "prompt_per_second": 13.536787782736639,
+            "predicted_n": 12,
+            "predicted_ms": 3388.43,
+            "predicted_per_token_ms": 308.0390909090909,
+            "predicted_per_second": 3.246341225877471
+          },
+          "benchmark": {
+            "wall_seconds": 4.375,
+            "finish_reason": "stop",
+            "first_event_seconds": 0.9850000000005821,
+            "first_content_seconds": 0.9850000000005821,
+            "error": null
+          },
+          "controller_seconds": 6.421999999998661
+        }
+      }
+    },
+    {
+      "task": "sql_report",
+      "delivery": {
+        "id": "sql_report",
+        "max_tokens": 2048,
+        "request_deadline_seconds": 290.8130000000019,
+        "input_tokens": 198,
+        "actual_usage": {
+          "completion_tokens": 250,
+          "prompt_tokens": 198,
+          "total_tokens": 448,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "actual_timings": {
+          "cache_n": 0,
+          "prompt_n": 198,
+          "prompt_ms": 10784.329,
+          "prompt_per_token_ms": 54.466308080808076,
+          "prompt_per_second": 18.35997399560047,
+          "predicted_n": 250,
+          "predicted_ms": 61222.304,
+          "predicted_per_token_ms": 245.87270682730923,
+          "predicted_per_second": 4.06714520250659
+        },
+        "benchmark": {
+          "wall_seconds": 72.04699999999866,
+          "finish_reason": "stop",
+          "first_event_seconds": 10.81199999999808,
+          "first_content_seconds": 10.81199999999808,
+          "error": null
+        },
+        "controller_seconds": 74.20300000000134
+      },
+      "actual_request_sampling": {
+        "temperature": 0,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "raw_final_sha256": "1242d5aaf950b8aeb5778e6314414a5bc435baf5f41ef8c14f4adf6ff35794f1",
+      "literal_output_source_only": true,
+      "sole_fenced_code_block": false,
+      "frozen_behavior": {
+        "status": "graded",
+        "checks_passed": 0,
+        "checks_run": 20,
+        "all_frozen_checks_reached": true,
+        "task_pass": false,
+        "independent_checks": [
+          {
+            "label": "database fixture 0",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 2, 101, 11), (2, 3, 317, 14), (3, 1, -324, 10), (4, 0, 0, None), (5, 2, -834, 3), (6, 0, 0, None)], got [(1, 2, -377, 17), (2, 3, 0, 16), (3, 1, 9, 10), (4, 0, 0, None), (5, 2, -1668, 3), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 1",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 1, 782, 4), (2, 2, -1638, 11), (3, 2, -325, 14), (4, 3, -673, 19), (5, 3, -518, 12), (6, 0, 0, None)], got [(1, 1, 0, 4), (2, 2, 468, 11), (3, 2, -2187, 17), (4, 3, -832, 19), (5, 3, -3819, 12), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 2",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 5, 3849, 10), (2, 2, 429, 4), (3, 2, 1745, 16), (4, 1, 580, 12), (5, 2, 1350, 5), (6, 0, 0, None)], got [(1, 5, 2459, 19), (2, 2, 1671, 4), (3, 2, 3531, 16), (4, 1, 0, 12), (5, 2, 325, 11), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 3",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 2, -1470, 12), (2, 1, 548, 1), (3, 1, -698, 7), (4, 1, -1823, 10), (5, 1, -1398, 19), (6, 0, 0, None)], got [(1, 2, -2764, 12), (2, 1, 1644, 1), (3, 1, 0, 7), (4, 1, 0, 10), (5, 1, -938, 19), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 4",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 1, -402, 2), (2, 1, -347, 15), (3, 6, 1790, 12), (4, 1, 232, 17), (5, 1, -1498, 13), (6, 0, 0, None)], got [(1, 1, -1401, 2), (2, 1, -2005, 15), (3, 6, -1414, 19), (4, 1, 0, 17), (5, 1, 0, 13), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 5",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 2, 455, 5), (2, 1, 705, 6), (3, 1, 1347, 9), (4, 3, 580, 18), (5, 2, -251, 19), (6, 0, 0, None)], got [(1, 2, -519, 5), (2, 1, 65, 6), (3, 1, 0, 9), (4, 3, 1568, 18), (5, 2, 571, 19), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 6",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 1, 0, 4), (2, 1, 493, 17), (3, 3, 2785, 18), (4, 0, 0, None), (5, 3, -490, 1), (6, 0, 0, None)], got [(1, 1, 0, 4), (2, 1, 285, 17), (3, 3, -1131, 18), (4, 0, 0, None), (5, 3, -4526, 8), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 7",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 1, 601, 15), (2, 2, 792, 17), (3, 1, 0, 1), (4, 1, -1867, 14), (5, 5, 2026, 5), (6, 0, 0, None)], got [(1, 1, -46, 15), (2, 2, 2533, 17), (3, 1, 0, 1), (4, 1, -3113, 14), (5, 5, 4193, 8), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 8",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 2, 480, 12), (2, 1, -398, 10), (3, 1, 0, 14), (4, 5, 913, 19), (5, 3, 1237, 18), (6, 0, 0, None)], got [(1, 2, -848, 12), (2, 1, -796, 10), (3, 1, 0, 14), (4, 5, 1656, 19), (5, 3, 1389, 18), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 9",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 1, -1845, 8), (2, 0, 0, None), (3, 3, 1198, 5), (4, 6, 430, 9), (5, 4, -588, 13), (6, 0, 0, None)], got [(1, 1, 0, 8), (2, 0, 0, None), (3, 3, 0, 18), (4, 6, -1312, 14), (5, 4, 0, 19), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 10",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 0, 0, None), (2, 1, 759, 2), (3, 2, 236, 6), (4, 2, -262, 3), (5, 5, 3706, 12), (6, 0, 0, None)], got [(1, 0, 0, None), (2, 1, 0, 2), (3, 2, 0, 19), (4, 2, -1672, 8), (5, 5, -994, 18), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 11",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 4, -591, 14), (2, 3, 1081, 2), (3, 1, -302, 9), (4, 3, 476, 15), (5, 0, 0, None), (6, 0, 0, None)], got [(1, 4, -2698, 14), (2, 3, -1407, 16), (3, 1, 0, 9), (4, 3, -142, 19), (5, 0, 0, None), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 12",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 1, -1138, 4), (2, 2, -2526, 15), (3, 3, 3989, 17), (4, 3, 1133, 10), (5, 0, 0, None), (6, 0, 0, None)], got [(1, 1, -666, 4), (2, 2, -821, 15), (3, 3, 2092, 17), (4, 3, 3, 13), (5, 0, 0, None), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 13",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 1, -125, 16), (2, 3, 3661, 6), (3, 2, -759, 17), (4, 2, -1994, 11), (5, 0, 0, None), (6, 0, 0, None)], got [(1, 1, 900, 16), (2, 3, -490, 13), (3, 2, -477, 17), (4, 2, -155, 11), (5, 0, 0, None), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 14",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 2, -796, 1), (2, 0, 0, None), (3, 2, 979, 17), (4, 1, 473, 9), (5, 1, 190, 3), (6, 0, 0, None)], got [(1, 2, 167, 15), (2, 0, 0, None), (3, 2, 270, 17), (4, 1, -120, 9), (5, 1, 0, 3), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 15",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 1, -18, 19), (2, 1, 28, 1), (3, 0, 0, None), (4, 3, 1959, 12), (5, 2, -2397, 13), (6, 0, 0, None)], got [(1, 1, -1360, 19), (2, 1, 0, 1), (3, 0, 0, None), (4, 3, 2405, 12), (5, 2, -882, 17), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 16",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 3, 2186, 12), (2, 0, 0, None), (3, 4, -4883, 5), (4, 2, -1571, 16), (5, 1, -251, 13), (6, 0, 0, None)], got [(1, 3, 2758, 15), (2, 0, 0, None), (3, 4, -1536, 5), (4, 2, 27, 17), (5, 1, -251, 13), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 17",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 2, 2917, 2), (2, 2, -565, 12), (3, 3, -2910, 10), (4, 1, 334, 15), (5, 2, -1862, 16), (6, 0, 0, None)], got [(1, 2, 6891, 18), (2, 2, -1730, 12), (3, 3, 0, 14), (4, 1, -510, 15), (5, 2, -1413, 17), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 18",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 0, 0, None), (2, 4, -101, 1), (3, 0, 0, None), (4, 3, -4251, 4), (5, 1, 902, 18), (6, 0, 0, None)], got [(1, 0, 0, None), (2, 4, -1029, 16), (3, 0, 0, None), (4, 3, -1945, 9), (5, 1, 0, 18), (6, 0, 0, None)]"
+          },
+          {
+            "label": "database fixture 19",
+            "passed": false,
+            "error": "AssertionError: expected [(1, 5, -3553, 14), (2, 1, -407, 17), (3, 1, 722, 10), (4, 4, -2697, 7), (5, 0, 0, None), (6, 0, 0, None)], got [(1, 5, 363, 14), (2, 1, -814, 17), (3, 1, 200, 10), (4, 4, -2265, 19), (5, 0, 0, None), (6, 0, 0, None)]"
+          }
+        ]
+      },
+      "candidate_repaired": false,
+      "root_source_review": {
+        "candidate_repaired": false,
+        "whole_original_final_read": true,
+        "candidate_executed_on_windows": false,
+        "selection": {
+          "kind": "whole"
+        },
+        "source_sha256": "1242d5aaf950b8aeb5778e6314414a5bc435baf5f41ef8c14f4adf6ff35794f1",
+        "evidence_sha256": {
+          "evaluate.py": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+          "suite.py": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+          "run_isolated.py": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9",
+          "qualification.json": "b2938f2b41a7d6dcb5b075c6147080a08144d569b9235fcc3ee90e14a3f438d5",
+          "sql_report.response.json": "c7df671cd78f1741d284e75ad9e8c12c061228b5747c1bcc2ff8af2482f65da1",
+          "receipt.json": "bc0045b5af9d92a85c3395fde6f70640cbd8f693cc0b6c8a5553032408f0cd30",
+          "probe.json": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+          "outcome.json": "a4807dfaf038eb5e0c7f0f1329fb57c9725af76d400748c7358cf13017a0b939"
+        },
+        "isolation_limits": {
+          "address_space_mib": 768,
+          "cpu_seconds": 20,
+          "wall_seconds": 40
+        },
+        "full_twelve_score": null,
+        "task_pass": false,
+        "status": "graded",
+        "checks_passed": 0,
+        "checks_run": 20
+      },
+      "isolated_namespace_probe_pass": true,
+      "isolation_limits": {
+        "address_space_mib": 768,
+        "cpu_seconds": 20,
+        "wall_seconds": 40
+      },
+      "frozen_grade_overwritten": false,
+      "full_twelve_score": null,
+      "combined_format_behavior_score": null,
+      "extra_NaN_or_boolean_diagnostic_run": false,
+      "lifetime": {
+        "cohort": "private-m32-job600-hi64-sql_report-phase300-cpu16k-hard2g-off-default-template-diagnostic-v1",
+        "started_utc": "2026-12-05T01:26:02.550967+00:00",
+        "finished_utc": "2026-12-05T01:28:24.633526+00:00",
+        "profile_args": [
+          "--device",
+          "none",
+          "--gpu-layers",
+          "0",
+          "--ctx-size",
+          "16384",
+          "--threads",
+          "4",
+          "--threads-batch",
+          "4",
+          "--cpu-mask",
+          "0x5554",
+          "--cpu-strict",
+          "1",
+          "--cpu-mask-batch",
+          "0x5554",
+          "--cpu-strict-batch",
+          "1",
+          "--batch-size",
+          "16",
+          "--ubatch-size",
+          "16",
+          "--flash-attn",
+          "on",
+          "--cache-type-k",
+          "q8_0",
+          "--cache-type-v",
+          "q8_0",
+          "--no-kv-offload",
+          "--no-op-offload",
+          "--no-host",
+          "--load-mode",
+          "mmap",
+          "--no-repack",
+          "--no-warmup",
+          "--jinja",
+          "--reasoning",
+          "off",
+          "--reasoning-format",
+          "deepseek",
+          "--predict",
+          "1024",
+          "--temp",
+          "0",
+          "--top-p",
+          "1",
+          "--top-k",
+          "0",
+          "--min-p",
+          "0",
+          "--repeat-penalty",
+          "1",
+          "--cache-ram",
+          "0",
+          "--ctx-checkpoints",
+          "0",
+          "--fit",
+          "off",
+          "--timeout",
+          "1200",
+          "--metrics",
+          "--no-context-shift",
+          "--offline",
+          "--no-ui",
+          "--verbosity",
+          "4"
+        ],
+        "source_review_sha256": "54d454b1ef4926268af990dbe2d67e5f8e909004bebf5bde9760553bbe6e3cf8",
+        "authorization_sha256": "ce6cc9f9b2e317ca03ff4b72e3fb842f6f8adf4da480eae22a39da424d772ccf",
+        "runtime_variant": {
+          "id": "b11838-noprefetch-cpu-v1",
+          "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+        },
+        "runtime_manifest_sha256": "c8287c5a2b3ce93697b833e387729a8e41d25f780d1e407090501af3278edf89",
+        "actual_cpu_module_proof": {
+          "status": "observed-cpu-only",
+          "runtime_modules": [
+            "ggml-base.dll",
+            "ggml-cpu-haswell.dll",
+            "ggml.dll",
+            "libomp.dll",
+            "llama-common.dll",
+            "llama-server-impl.dll",
+            "llama-server.exe",
+            "llama.dll",
+            "mtmd.dll"
+          ],
+          "system_modules": [
+            "advapi32.dll",
+            "bcryptprimitives.dll",
+            "crypt32.dll",
+            "cryptbase.dll",
+            "gdi32.dll",
+            "gdi32full.dll",
+            "imm32.dll",
+            "kernel.appcore.dll",
+            "kernel32.dll",
+            "kernelbase.dll",
+            "msvcp140.dll",
+            "msvcp_win.dll",
+            "msvcrt.dll",
+            "mswsock.dll",
+            "ntdll.dll",
+            "psapi.dll",
+            "rpcrt4.dll",
+            "sechost.dll",
+            "shcore.dll",
+            "shell32.dll",
+            "ucrtbase.dll",
+            "user32.dll",
+            "vcruntime140.dll",
+            "vcruntime140_1.dll",
+            "win32u.dll",
+            "ws2_32.dll"
+          ],
+          "cpu_backends": [
+            "ggml-cpu-haswell.dll"
+          ],
+          "limit": "One owned-process observation, not proof of all future DLL loads."
+        },
+        "native_render": {
+          "status": "own-m32-exact-off-render-matched",
+          "enable_thinking": false,
+          "reasoning_effort": null,
+          "scope": "render only; actual token IDs/usage/modules/buffers remain separate",
+          "template_kwargs": {
+            "enable_thinking": false
+          },
+          "trained_thinking_mode": false,
+          "effort_level": null,
+          "rendered_prompt_sha256": "9f81e9d717249bef5fc543518009ba0e427864fbe56fe8c3e43db5a5a1fb8092",
+          "actual_file_read": false
+        },
+        "native_cache_proof": {
+          "status": "own-m32-native-markers-and-cache-capacity-proved",
+          "markers": [
+            {
+              "name": "endoftext",
+              "text": "<|endoftext|>",
+              "id": 151643
+            },
+            {
+              "name": "im_start",
+              "text": "<|im_start|>",
+              "id": 151644
+            },
+            {
+              "name": "im_end",
+              "text": "<|im_end|>",
+              "id": 151645
+            },
+            {
+              "name": "think_open",
+              "text": "<think>",
+              "id": 151667
+            },
+            {
+              "name": "think_close",
+              "text": "</think>",
+              "id": 151668
+            }
+          ],
+          "source_kv_capacity_bytes": 1283457024,
+          "literal_cpu_q8_kv_mib": "1224.00",
+          "native_tool_history_probed": false,
+          "actual_file_read": false,
+          "physical_kv_occupied_bytes": null,
+          "physical_kv_growth_bytes": null
+        },
+        "load_seconds": 3.6719999999986612,
+        "whole_http_seconds": 125.98399999999674,
+        "native_process_and_job_commit_cap_bytes_each": 2147483648,
+        "working_set_limit_gib": 5.5,
+        "whole_job_seconds": 600,
+        "action_phase_seconds": 300,
+        "load_gates": {
+          "load_min_ram_free_gib": 9,
+          "load_min_commit_available_gib": 4.5,
+          "load_min_vram_free_mib": 2048
+        },
+        "live_stop_gates": {
+          "stop_min_ram_free_gib": 2.5,
+          "stop_min_commit_available_gib": 1,
+          "stop_min_vram_free_mib": 400,
+          "stop_gpu_c": 84
+        },
+        "native_process_commit_peak_bytes": 1435430912,
+        "native_job_commit_peak_bytes": 1436598272,
+        "native_job_wall_seconds": 129.32799999999406,
+        "owned_job_empty": true,
+        "owned_process_exited": true,
+        "new_monitored_hardware_event": false,
+        "hardware_stability_claimed": false,
+        "memory": {
+          "samples": 55,
+          "scope": "Whole native lifetime including startup, qualification greeting/probes and action; not per-request peaks",
+          "allocated_cpu_q8_kv_bytes": 1283457024,
+          "physical_kv_occupied_bytes": null,
+          "physical_kv_growth_bytes": null,
+          "metric_sample_counts": {
+            "peak_working_set_gib": 55,
+            "peak_private_gib": 55,
+            "minimum_ram_free_gib": 55,
+            "minimum_commit_available_gib": 55,
+            "minimum_vram_free_mib": 55,
+            "maximum_gpu_c": 55
+          },
+          "peak_working_set_gib": 5.5,
+          "peak_private_gib": 1.3368110656738281,
+          "minimum_ram_free_gib": 6.453807830810547,
+          "minimum_commit_available_gib": 18.810504913330078,
+          "minimum_vram_free_mib": 6095.0,
+          "maximum_gpu_c": 32.56
+        },
+        "qualification_greeting": {
+          "id": "hi-cold",
+          "max_tokens": 64,
+          "request_deadline_seconds": 110.875,
+          "input_tokens": 13,
+          "actual_usage": {
+            "completion_tokens": 12,
+            "prompt_tokens": 13,
+            "total_tokens": 25,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "actual_timings": {
+            "cache_n": 0,
+            "prompt_n": 13,
+            "prompt_ms": 884.085,
+            "prompt_per_token_ms": 68.00653846153847,
+            "prompt_per_second": 14.704468461742932,
+            "predicted_n": 12,
+            "predicted_ms": 3585.104,
+            "predicted_per_token_ms": 325.91854545454544,
+            "predicted_per_second": 3.0682512975913667
+          },
+          "benchmark": {
+            "wall_seconds": 4.51600000000326,
+            "finish_reason": "stop",
+            "first_event_seconds": 0.9370000000053551,
+            "first_content_seconds": 0.9370000000053551,
+            "error": null
+          },
+          "controller_seconds": 6.51600000000326
+        }
+      }
+    }
+  ],
+  "first_protocol_reference": {
+    "path": "reports/2026-12-05-qwen3-8b-q4-cpu4k-hi-and-context.json",
+    "sha256": "2fbe8b3c05e0292a306bdadab61f589aecf17a29b078ea35d25293472ead6b27"
+  },
+  "additional_trained_identities": 0,
+  "expanded_checklist_complete": false,
+  "production_promoted": false,
+  "weighted_campaign_score": null,
+  "whole_twelve_coding_score": null,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "exact_quantizer_conversion_input_revision_verified": false,
+  "provenance": {
+    "first": {
+      "bytes": 19924,
+      "sha256": "2fbe8b3c05e0292a306bdadab61f589aecf17a29b078ea35d25293472ead6b27"
+    },
+    "header": {
+      "bytes": 81785,
+      "sha256": "3b02eb6bc6dab1c0b89352af6139057b111a7fc49e469b885fa11b95f310db6c"
+    },
+    "file:qualification.json": {
+      "bytes": 57404,
+      "sha256": "7393aa9c0b9bf856daa793d6555f784eb0486cb2d7a08d72a80070a03ac49b91"
+    },
+    "file:fixed-action.json": {
+      "bytes": 6610,
+      "sha256": "33283f0e9b6c87d6456ec987184955ab99ad46e6ea8c967c00a573fd9b48d091"
+    },
+    "file:native/receipt.json": {
+      "bytes": 1994,
+      "sha256": "b3ee5435526c507a94e6865fd1334051bdd7442bbfc738d0e1e9ea13158ec9d2"
+    },
+    "file:native/process.log": {
+      "bytes": 56851,
+      "sha256": "de0739c0d69e4b29aa4361516d949cb2db19c6aebbb295cc722f07217662cd55"
+    },
+    "file:memory.jsonl": {
+      "bytes": 88951,
+      "sha256": "28df5e547be381e8e8005cf758624b413b6be2ef519322058372e54ed1aff684"
+    },
+    "file:module-observations.jsonl": {
+      "bytes": 1232190,
+      "sha256": "267c626ac9af9ef179caacde62889076ba375f2b113aad186336e10139e1897d"
+    },
+    "file:props.json": {
+      "bytes": 6681,
+      "sha256": "62e39f7fe01eaae1991377b2c2731a8519e5695be5337d6c6ebb909ca7ae450b"
+    },
+    "file:working-set-applied.json": {
+      "bytes": 300,
+      "sha256": "9a229d1aa86eb5ad5bcafc857b25cd2f46c433150992d7937960f0f85ac122f6"
+    },
+    "file:hi-cold.request.json": {
+      "bytes": 588,
+      "sha256": "139530ead5fdb43db92367dac2575324be76845b9590b5721729ec541ee3a194"
+    },
+    "file:hi-cold.response.json": {
+      "bytes": 975,
+      "sha256": "51c4fda3b58b2e9ca410d2092325d985b3e3f141048702719cf438776de0265b"
+    },
+    "file:hi-cold.delivery.json": {
+      "bytes": 1086,
+      "sha256": "2d875f3d3f4b122d3f93ae9c7efbe717d77851b4730e902fe2214701b1df79ad"
+    },
+    "file:native-marker-probes.json": {
+      "bytes": 387,
+      "sha256": "1d76e1caf1a348425446dd64f5b579b8936a58a551332d580c858661bbbeeffb"
+    },
+    "ttl:qualification.json": {
+      "bytes": 37562,
+      "sha256": "1d80fe39037094f1d4fb3545535bb3d47bbb987e5eec09449660388fd60f186b"
+    },
+    "ttl:fixed-action.json": {
+      "bytes": 847,
+      "sha256": "e14578835fd20e7e3c21ca2a70df754a350bffb3bc7f16d06a834f8954188429"
+    },
+    "ttl:native/receipt.json": {
+      "bytes": 1995,
+      "sha256": "c521340bc487623b811a2217fd56af56ee3b1956a7fbc6a8e7259eb5ac0cf46d"
+    },
+    "ttl:native/process.log": {
+      "bytes": 22521,
+      "sha256": "445c778a40fc878d31be34cf7895d5ad5fa27e087c9e8660b1a1045891587c53"
+    },
+    "ttl:memory.jsonl": {
+      "bytes": 46645,
+      "sha256": "7fd07d857002c3841c07e255ca9ba74535296632e06092a13f0c9292a520a24d"
+    },
+    "ttl:module-observations.jsonl": {
+      "bytes": 648330,
+      "sha256": "b983dcc8f5089ebb105ac40b0b0797c578588b30b4f38d7d25b23f7f3a9f8006"
+    },
+    "ttl:props.json": {
+      "bytes": 6681,
+      "sha256": "259c1b3d9e72e774a737a0b031e8d36775eaad9c5a095cf742d541ff81a0c906"
+    },
+    "ttl:working-set-applied.json": {
+      "bytes": 300,
+      "sha256": "b35ec5e2bafc4c5b7f1bf5f4a3d4591316ba2ccc167c56643f6cd2b8dedd6469"
+    },
+    "ttl:hi-cold.request.json": {
+      "bytes": 587,
+      "sha256": "3c8129e0293332dc869036d063eab8fe09597d33d24d31f33cba8dffb7db9681"
+    },
+    "ttl:hi-cold.response.json": {
+      "bytes": 974,
+      "sha256": "42bf722e534d03ed27216584fec4e3bb15e1f43ebb9351b2424c5138272f2c64"
+    },
+    "ttl:hi-cold.delivery.json": {
+      "bytes": 1085,
+      "sha256": "774f522eba79970185b8b7d4c53742c15ac0fae6ca16e7cf20803ac188a49c75"
+    },
+    "ttl:native-marker-probes.json": {
+      "bytes": 387,
+      "sha256": "1d76e1caf1a348425446dd64f5b579b8936a58a551332d580c858661bbbeeffb"
+    },
+    "file:probe/result.json": {
+      "bytes": 182,
+      "sha256": "cea94bc89bea3bf102eb32d40b4e772aca0f449b1bcf22a7e7455404a22bbb5c"
+    },
+    "file:probe/question.txt": {
+      "bytes": 1303,
+      "sha256": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084"
+    },
+    "file:probe/answer.txt": {
+      "bytes": 891,
+      "sha256": "ff66c93ca700a9b8a9d646fb4486b23d21de98476ac6e7e3836700458a0427b4"
+    },
+    "file:probe/turns.json": {
+      "bytes": 7649,
+      "sha256": "f5f996a1534c943c9a850981367f8f57ad2a373c3ee633a6cec8c494b9ddf73a"
+    },
+    "file:probe/tools.json": {
+      "bytes": 4585,
+      "sha256": "8a53d75ba6889ff511cd3f541d85b4a31e4bf2b8d5dd7e2d1cdc575826f3d2a3"
+    },
+    "file:probe/freeze.json": {
+      "bytes": 2101,
+      "sha256": "b81133a8ab3b31b72563439b96ab2aa56e1cb07524dd0f8ff8ba8d7e3bde2c57"
+    },
+    "file:probe/manifest.json": {
+      "bytes": 1017,
+      "sha256": "c5100d65d87c1c50b99e9deb453256343478a23f4616eee9bf1781197acdb01e"
+    },
+    "file:probe/sources.json": {
+      "bytes": 2601,
+      "sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a"
+    },
+    "ttl:ttl_lru.request.json": {
+      "bytes": 1316,
+      "sha256": "b837b712091684daadf830dd72c32a819f5a22901e16fa5c3b5c03c265e90ec4"
+    },
+    "ttl:ttl_lru.response.json": {
+      "bytes": 2634,
+      "sha256": "75999996d30ded3ded9b063e9dfb53c22058b83906bea89417b48669c70988c7"
+    },
+    "ttl:ttl_lru.delivery.json": {
+      "bytes": 2756,
+      "sha256": "7bf21195c95e1746494759a4ee3b17fddcb453ee3ef47502c9346ae32f5d970f"
+    },
+    "ttl:frozen-suite.py": {
+      "bytes": 20467,
+      "sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5"
+    },
+    "grade:grade.json": {
+      "bytes": 331,
+      "sha256": "908910e19f9b766bcc8c8da1bf8af90f291981307007113ea29879334c43453d"
+    },
+    "grade:whole-source-review.json": {
+      "bytes": 968,
+      "sha256": "4d271a3f26c64493f80c11c0aff1f1fdc65ab5cb8371fc4f14bb827cea7766d3"
+    },
+    "grade:selected-response.json": {
+      "bytes": 2634,
+      "sha256": "75999996d30ded3ded9b063e9dfb53c22058b83906bea89417b48669c70988c7"
+    },
+    "grade:probe.json": {
+      "bytes": 105,
+      "sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc"
+    },
+    "grade:outcome.json": {
+      "bytes": 2172,
+      "sha256": "e190434f0c4ebe92c2fbde34dab4281ce9773d34b4cbdd3b1e0ecea96ed834ce"
+    },
+    "js:qualification.json": {
+      "bytes": 36582,
+      "sha256": "609dc7e0077f12639ea2430335b34d0997f3cdc4993a93f852e36c79d4c83a53"
+    },
+    "js:fixed-action.json": {
+      "bytes": 850,
+      "sha256": "03acafbe06425981c6b6275ad11538cdb899823caf527088b8f511beb0776867"
+    },
+    "js:native/receipt.json": {
+      "bytes": 1995,
+      "sha256": "b3fe4602e8d972501124534502e39c0fa083f20a840779c0d840effd4a99bcbe"
+    },
+    "js:native/process.log": {
+      "bytes": 20660,
+      "sha256": "c33695ce3c954e03a8f005001336e6db1d2b5f12e86e020cbd02a40686bf90f9"
+    },
+    "js:memory.jsonl": {
+      "bytes": 35187,
+      "sha256": "3f23c936923ddea644b102f197fd11b95545c6c63ef2d9a7aa789761321ea7e2"
+    },
+    "js:module-observations.jsonl": {
+      "bytes": 485142,
+      "sha256": "8a76fafd72854c936b865318ad8423e3d5144bec5fa5d3e5b3bea8e82df0a6ef"
+    },
+    "js:props.json": {
+      "bytes": 6681,
+      "sha256": "e0b9020f4ba5eda753965e0c29ccf80ca910949a3763af5daaba04640936dc76"
+    },
+    "js:working-set-applied.json": {
+      "bytes": 300,
+      "sha256": "88d50c432ec8ba20b4a91a46458f32bcacc44a4fe957671e5bcd9d2b907f7783"
+    },
+    "js:hi-cold.request.json": {
+      "bytes": 575,
+      "sha256": "c2a23d5d4b5bd0e77505aabacec78efafb85cdd1e6870cd6754d9b4d0a98c478"
+    },
+    "js:hi-cold.response.json": {
+      "bytes": 961,
+      "sha256": "dd98422fc42d0b4b71909a6fc1f8429386ff262d1a658e9b3dbb22ec1cdf8c35"
+    },
+    "js:hi-cold.delivery.json": {
+      "bytes": 1060,
+      "sha256": "ba3c391758cf6af2bb5eafdebc6be8557b8e85f1c514938a8c6ef8cebdd651fd"
+    },
+    "js:native-marker-probes.json": {
+      "bytes": 387,
+      "sha256": "1d76e1caf1a348425446dd64f5b579b8936a58a551332d580c858661bbbeeffb"
+    },
+    "js:js_merge.request.json": {
+      "bytes": 1243,
+      "sha256": "4be484a4c82dbafbc38fa4eda71ec434aa5a3570a6bf54f91a366e8345a2c3f9"
+    },
+    "js:js_merge.response.json": {
+      "bytes": 1967,
+      "sha256": "06489939c7811286098e161b385f7006eb1664e4b950acbc13f3b4241daa59a5"
+    },
+    "js:js_merge.delivery.json": {
+      "bytes": 2089,
+      "sha256": "368538ce148fdbb5f2c246d2dda9373e43cf71bcca857471cf3f7b932deb4c41"
+    },
+    "jsgrade:grade.json": {
+      "bytes": 1141,
+      "sha256": "5a8af648f7a6e40acb900b8b95e58c67333c36d499327cc9cd16f3c7a7e6e1c3"
+    },
+    "jsgrade:selected-response.json": {
+      "bytes": 1059,
+      "sha256": "624ec7cc000251ac6f9f78d26501fa19e011313c585baf8ca52c55b2b1948e5b"
+    },
+    "jsgrade:probe.json": {
+      "bytes": 105,
+      "sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc"
+    },
+    "jsgrade:outcome.json": {
+      "bytes": 1583,
+      "sha256": "4c1bf2961715136032626057e8e0cc368be7bb58b14f946224c856ae634a027e"
+    },
+    "sql:qualification.json": {
+      "bytes": 37068,
+      "sha256": "b2938f2b41a7d6dcb5b075c6147080a08144d569b9235fcc3ee90e14a3f438d5"
+    },
+    "sql:fixed-action.json": {
+      "bytes": 856,
+      "sha256": "b42edad6a730cc225c843225819566dd9b058225fc990c5eebd101271708e796"
+    },
+    "sql:native/receipt.json": {
+      "bytes": 1995,
+      "sha256": "bc0045b5af9d92a85c3395fde6f70640cbd8f693cc0b6c8a5553032408f0cd30"
+    },
+    "sql:native/process.log": {
+      "bytes": 22219,
+      "sha256": "5e6c61163db34a2242a2b1e39790228ef383012dc22521856e576639f5849f55"
+    },
+    "sql:memory.jsonl": {
+      "bytes": 39501,
+      "sha256": "a4e416bcdfe6cc8f8e01a5c32ded499b8055ad46f54bc740f4a1f572c4adbc86"
+    },
+    "sql:module-observations.jsonl": {
+      "bytes": 553650,
+      "sha256": "fbfc169be587fd33f419b053c967ed26496b095246a6c1d0c79408408ea15479"
+    },
+    "sql:props.json": {
+      "bytes": 6681,
+      "sha256": "4744f23366a84a710674d0dd0609ab8a27cd2178c83896cdc11c2ed36ac0a30a"
+    },
+    "sql:working-set-applied.json": {
+      "bytes": 300,
+      "sha256": "03872e038bdaba6c686ffcb43925465b3d7287c09576f76f4db410b954c835ab"
+    },
+    "sql:hi-cold.request.json": {
+      "bytes": 576,
+      "sha256": "f1e3afe65d67b8e4f94a7a25a5b56ede3815a3643073dc6136601607eb234858"
+    },
+    "sql:hi-cold.response.json": {
+      "bytes": 975,
+      "sha256": "40dd0548a79abe71e1e8df547e7e68537cb0dc3d55c11e6efb52dd849ed1fc29"
+    },
+    "sql:hi-cold.delivery.json": {
+      "bytes": 1074,
+      "sha256": "2da2a3c148dc37b926a12457a9c64225bf9e992b17641d71421cbbead00b9b7c"
+    },
+    "sql:native-marker-probes.json": {
+      "bytes": 387,
+      "sha256": "1d76e1caf1a348425446dd64f5b579b8936a58a551332d580c858661bbbeeffb"
+    },
+    "sql:sql_report.request.json": {
+      "bytes": 1435,
+      "sha256": "3cf480fc5155d4f62c3d813b9a8e2aabb7ec55d22fe4ec0680b8cb859184d61d"
+    },
+    "sql:sql_report.response.json": {
+      "bytes": 1879,
+      "sha256": "c7df671cd78f1741d284e75ad9e8c12c061228b5747c1bcc2ff8af2482f65da1"
+    },
+    "sql:sql_report.delivery.json": {
+      "bytes": 2003,
+      "sha256": "dab7dd85fb956a274046dc7f3ce1cf922832a2bed104a54069274de44415885c"
+    },
+    "sqlgrade:grade.json": {
+      "bytes": 1207,
+      "sha256": "0b20eaa111ec08afe49da9b61bd0e9d36419f92263db74460d263ae1cc8a866b"
+    },
+    "sqlgrade:selected-response.json": {
+      "bytes": 990,
+      "sha256": "70d0e72a612c3cf7d1b88c5d3f4e4723fb877e90bd94f4bf5799a291a9d45344"
+    },
+    "sqlgrade:probe.json": {
+      "bytes": 105,
+      "sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc"
+    },
+    "sqlgrade:outcome.json": {
+      "bytes": 6424,
+      "sha256": "a4807dfaf038eb5e0c7f0f1329fb57c9725af76d400748c7358cf13017a0b939"
+    }
+  },
+  "exporter_sha256": "2cd9c23e2d6eb986d1fd0666639731ba3d56e4ca9597cab90fee8b2b6c802780",
+  "source_pin_map_sha256": "fe9c6c4cf7f68fb0e5bbf51db7ba17411a04905d295402e69e20984bd7c3f020",
+  "limitations": [
+    "Root file review is copied; exporter runs no independent grader or candidate code.",
+    "TTL34/34 frozen behavior is separate from its sole-fence violation of raw-source-only output; no full12 score.",
+    "Six actual file reads do not guarantee correct precedence, Hindi text or grounded citations.",
+    "File first-event/content offsets originate at the whole workflow; native per-turn prefill/decode is separate.",
+    "Native16K allocation is capacity; actual file inputs are smaller. Physical KV occupancy/growth is unmeasured.",
+    "These are bounded CPU/Q4/thinking-off conditions, not an editor, thinking-on, quant-ranking or stability certification."
+  ]
+}

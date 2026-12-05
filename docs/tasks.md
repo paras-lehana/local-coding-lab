@@ -1,5 +1,25 @@
 # Task log — Local Coding Lab
 
+5December checkpoint validation: public audit2181files/0findings;2276inline Markdown file targets/0failures (URLs/anchors not validated). Identity validator29observed/52targets/23unobserved/0expanded-complete; original28identity records and other51roster rows retain exact type/value equality. Public Python/PowerShell unchanged, so prior438regressions remain applicable; no artificial version bump. Staged sealed-byte checks precede publication; execution continues after checkpoint.
+
+
+05 December01:54UTC ongoing M32 execution: public four-action report a9cb7ee4…,
+native-ON replay c3f354ce… and GPU37 report4945ee03… adopted after root review
+and actual isolated namespace/checker runs. TTL34/34 behavior,CPUmerge3/8,
+SQL0/20;FILE5/9facts/5of8paths/3of8grounded with six real reads. ON supplied
+history7/9facts/8of8paths/6of8grounded in649.484s,wrong Hindi/cache,unsorted list.
+No new discovery credit or mode-only causal claim. Actual ON1800Job stops empty
+and exited,no event. GPU37/306MiB cache/4455.34MiB weights qualified;hi.469s,
+merge3.703s/98.37tok/s and4/8checks. Whole GPU57.390s Job empty/exited/noevent.
+Fourteen GPU controlsPASS.075s and nine full12-hook controlsPASS.156s. One
+PowerShell stderr-capture error and a placeholder decision-pin refusal were
+corrected before native activity; Unicode terminal reads corrected to UTF8.
+No candidate or native score changed by those setup issues. Registry29/52,
+0expanded-complete; canonical matrix863/728 unchanged and M32 imports pending.
+Owner apps untouched. Next fixed12GPU,actual editor,meaningful cache/context/
+Indic/precision and M50 alternative-artifact plan. Continue goal,no approval.
+
+
 5 December00:36UTC continuing: canonical Phi final append adopted after9controls
 PASS133.437s, root review of all36new rows, dry and apply. Counts104groups/
 863configs/728sealed attempts/153metrics/32dimensions/227columns; old827rows,

@@ -1,6 +1,6 @@
 {
   "schema": "local-coding-lab-model-identities-v1",
-  "review_date": "2026-12-04",
+  "review_date": "2026-12-05",
   "scope": "Conservative trained-checkpoint identity audit; configuration counts and full benchmark completion are separate.",
   "policy": [
     "Quantization cache type placement runtime engine and effort variations never add a trained model identity.",
@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 28,
+  "declared_observed_identity_count": 29,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1024,7 +1024,43 @@
       "checklist_complete": false,
       "checklist_reference": "docs/tasks/2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md",
       "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "Qwen/Qwen3-8B",
+      "display_name": "Qwen3-8B Q4_K_M CPU4K bounded protocol; expanded incomplete",
+      "stage": "response_observed",
+      "artifact_sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+      "evidence_reference": "reports/2026-12-05-qwen3-8b-q4-cpu4k-hi-and-context.json",
+      "evidence_sha256": "2fbe8b3c05e0292a306bdadab61f589aecf17a29b078ea35d25293472ead6b27",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Two completed root-reviewed native CPU4K replies with own artifact/header/template/module/Job/cache proofs and intentional owned stop. Supplied1K strict JSON has7of7facts and6of6citations; actual repository files, coding, long context and IDE workflow remain unqualified.",
+      "source": {
+        "repo": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+        "url": "https://huggingface.co/Qwen/Qwen3-8B/tree/b968826d9c46dd6066d109eabc6255188de91218",
+        "license": "apache-2.0",
+        "architecture": "qwen3",
+        "scope": "Immutable publisher metadata captured4December2026; exact quantizer conversion-input revision remains unverified."
+      },
+      "tested_artifact": {
+        "repo": "Qwen/Qwen3-8B-GGUF",
+        "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+        "url": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/tree/7c41481f57cb95916b40956ab2f0b139b296d974",
+        "files": [
+          {
+            "filename": "Qwen3-8B-Q4_K_M.gguf",
+            "bytes": 5027783488,
+            "expected_sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785"
+          }
+        ],
+        "total_bytes": 5027783488,
+        "scope": "Own local full artifact hash/header/native response are sealed in the linked report; exact quantizer conversion input revision remains unverified."
+      },
+      "model_report": "docs/tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md",
+      "checklist_status": "incomplete"
     }
   ],
-  "public_report_pins_reviewed_utc": "2026-12-04T10:58:27.106944+00:00"
+  "public_report_pins_reviewed_utc": "2026-12-05T00:50:35.785222+00:00"
 }

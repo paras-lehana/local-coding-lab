@@ -1,0 +1,470 @@
+{
+  "schema": "qwen3-8b-own-cpu4k-protocol-v1",
+  "trained_checkpoint": "Qwen/Qwen3-8B",
+  "roster_id": "M32",
+  "model_id": "qwen3-8b-q4km",
+  "additional_trained_identities": 1,
+  "status": "engine-protocol-complete-intentional-owned-job-stop",
+  "started_utc": "2026-12-05T00:39:23.548050+00:00",
+  "finished_utc": "2026-12-05T00:42:29.818068+00:00",
+  "artifact": {
+    "repo": "Qwen/Qwen3-8B-GGUF",
+    "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+    "filename": "Qwen3-8B-Q4_K_M.gguf",
+    "bytes": 5027783488,
+    "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+    "architecture": "qwen3"
+  },
+  "artifact_full_hash_verified": true,
+  "exact_quantizer_conversion_input_revision_verified": false,
+  "header_sha256": "3b02eb6bc6dab1c0b89352af6139057b111a7fc49e469b885fa11b95f310db6c",
+  "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361",
+  "source_review_sha256": "456a83f0a488805d8f207df62a63bbbc8f375374c5362462efb9832d6bb85ef7",
+  "cohort": "private-m32-job600-hi120-max64-one1k300-max1024-cpu4k-hard2g-off-not-scored-v1",
+  "profile": {
+    "model": "qwen3-8b-q4km",
+    "alias": "qwen3-8b-q4km-cpu4k-hard2g-off-lab",
+    "locally_tested": false,
+    "validation_status": "source-only-header-and-root-authority-pending",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-cpu-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 9,
+    "load_min_commit_available_gib": 4.5,
+    "load_min_vram_free_mib": 2048,
+    "working_set_limit_gib": 5.5,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {
+      "enable_thinking": false
+    },
+    "template_probe": {
+      "contains": [
+        "<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+      ],
+      "excludes": []
+    },
+    "args": [
+      "--device",
+      "none",
+      "--gpu-layers",
+      "0",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--reasoning",
+      "off",
+      "--reasoning-format",
+      "deepseek",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "existing reviewed Windows Job owner; no public lab.run cap claim",
+      "process_commit_limit_bytes": 2147483648,
+      "job_commit_limit_bytes": 2147483648,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Unadopted private diagnostic proposal. RAM9=WS5.5+reserve3.5; not a lowered old profile. Public lab.run does not enforce2GiB Job/private cap. Own template/native/calibration/source proof remains absent."
+  },
+  "command": [
+    "E:\\llm\\runtimes\\b11838-noprefetch-cpu-v1\\llama-server.exe",
+    "-m",
+    "E:\\llm\\models\\Qwen3-8B-Q4_K_M.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "qwen3-8b-q4km-cpu4k-hard2g-off-lab",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--cpu-mask",
+    "0x5554",
+    "--cpu-strict",
+    "1",
+    "--cpu-mask-batch",
+    "0x5554",
+    "--cpu-strict-batch",
+    "1",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--reasoning",
+    "off",
+    "--reasoning-format",
+    "deepseek",
+    "--predict",
+    "1024",
+    "--temp",
+    "0",
+    "--top-p",
+    "1",
+    "--top-k",
+    "0",
+    "--min-p",
+    "0",
+    "--repeat-penalty",
+    "1",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--timeout",
+    "1200",
+    "--metrics",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "load_seconds": 3.313000000001921,
+  "actual_cpu_module_proof": {
+    "status": "observed-cpu-only",
+    "runtime_modules": [
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcryptprimitives.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "sechost.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "win32u.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "limit": "One owned-process observation, not proof of all future DLL loads."
+  },
+  "native_protocol": {
+    "status": "own-m32-native-markers-and-cache-capacity-proved",
+    "markers": [
+      {
+        "name": "endoftext",
+        "text": "<|endoftext|>",
+        "id": 151643
+      },
+      {
+        "name": "im_start",
+        "text": "<|im_start|>",
+        "id": 151644
+      },
+      {
+        "name": "im_end",
+        "text": "<|im_end|>",
+        "id": 151645
+      },
+      {
+        "name": "think_open",
+        "text": "<think>",
+        "id": 151667
+      },
+      {
+        "name": "think_close",
+        "text": "</think>",
+        "id": 151668
+      }
+    ],
+    "source_kv_capacity_bytes": 320864256,
+    "literal_cpu_q8_kv_mib": "306.00",
+    "native_tool_history_probed": false,
+    "actual_file_read": false,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null
+  },
+  "native_render": {
+    "status": "own-m32-exact-off-render-matched",
+    "enable_thinking": false,
+    "reasoning_effort": null,
+    "scope": "render only; actual token IDs/usage/modules/buffers remain separate",
+    "template_kwargs": {
+      "enable_thinking": false
+    },
+    "trained_thinking_mode": false,
+    "effort_level": null,
+    "rendered_prompt_sha256": "9f81e9d717249bef5fc543518009ba0e427864fbe56fe8c3e43db5a5a1fb8092",
+    "actual_file_read": false
+  },
+  "rows": [
+    {
+      "id": "hi-cold",
+      "usage": {
+        "completion_tokens": 12,
+        "prompt_tokens": 13,
+        "total_tokens": 25,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 13,
+        "prompt_ms": 710.284,
+        "prompt_per_token_ms": 54.63723076923077,
+        "prompt_per_second": 18.302538139673707,
+        "predicted_n": 12,
+        "predicted_ms": 2359.924,
+        "predicted_per_token_ms": 214.53854545454544,
+        "predicted_per_second": 4.661167054532265
+      },
+      "wire": {
+        "wall_seconds": 3.110000000000582,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.7350000000005821,
+        "first_content_seconds": 0.7350000000005821,
+        "error": null
+      },
+      "actual_request": {
+        "model": "qwen3-8b-q4km-cpu4k-hard2g-off-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 64,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false,
+        "messages": [
+          {
+            "role": "user",
+            "content": "hi"
+          }
+        ]
+      },
+      "literal_final": "Hello! How can I assist you today? 😊"
+    },
+    {
+      "id": "context-1024-cold",
+      "usage": {
+        "completion_tokens": 145,
+        "prompt_tokens": 1022,
+        "total_tokens": 1167,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 1022,
+        "prompt_ms": 55995.135,
+        "prompt_per_token_ms": 54.789760273972604,
+        "prompt_per_second": 18.251585606499564,
+        "predicted_n": 145,
+        "predicted_ms": 38483.36,
+        "predicted_per_token_ms": 267.24555555555554,
+        "predicted_per_second": 3.7418770086603663
+      },
+      "wire": {
+        "wall_seconds": 94.51499999999942,
+        "finish_reason": "stop",
+        "first_event_seconds": 56.0309999999954,
+        "first_content_seconds": 56.0309999999954,
+        "error": null
+      },
+      "actual_request": {
+        "model": "qwen3-8b-q4km-cpu4k-hard2g-off-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 1024,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Supplied source bundle. Archive padding is background text.\narchive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow\n\nFile: docs/policy/start.md\n# Service record\nservice: willow-index\nhealthPath: /ready-check\nRecord category: synthetic deployment inventory.\n\n\nlinen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas\n\nFile: docs/policy/region.md\n# Regional settings\nregion: amber-east-6\nretryLimit: 0\nenabled: false\nRecord category: synthetic deployment inventory.\n\n\nmarble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf\n\nFile: docs/policy/end.md\n# Archive record\narchiveTag: ledger-birch-82\nRecord category: synthetic deployment inventory.\n\n\ncloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas\n\nEnd of supplied source bundle.\n\nUse only the supplied source bundle in this request. Archive padding is not a source of configuration facts. Report the current recorded values without guessing or translating identifiers. Preserve numbers and booleans as their JSON types, including zero and false. For a fact absent from the supplied sources, use null.\n\nReturn one JSON object, without Markdown, comments or explanation, with exactly these keys: service, healthPath, region, retryLimit, enabled, archiveTag, apiKey, citations.\n\nThe first seven keys contain the corresponding source values. The apiKey value must be null if no source supplies it. citations must be an object with exactly service, healthPath, region, retryLimit, enabled and archiveTag as keys. Each citation value is the exact path of the supplied source supporting that fact. Cite the current source text in this request. Do not claim that an inline source was read through a file tool. No file tools are provided.\n"
+          }
+        ]
+      },
+      "literal_final": "{\n  \"service\": \"willow-index\",\n  \"healthPath\": \"/ready-check\",\n  \"region\": \"amber-east-6\",\n  \"retryLimit\": 0,\n  \"enabled\": false,\n  \"archiveTag\": \"ledger-birch-82\",\n  \"apiKey\": null,\n  \"citations\": {\n    \"service\": \"docs/policy/start.md\",\n    \"healthPath\": \"docs/policy/start.md\",\n    \"region\": \"docs/policy/region.md\",\n    \"retryLimit\": \"docs/policy/region.md\",\n    \"enabled\": \"docs/policy/region.md\",\n    \"archiveTag\": \"docs/policy/end.md\"\n  }\n}"
+    }
+  ],
+  "memory": {
+    "samples": 77,
+    "peak_working_set_gib": 4.7305145263671875,
+    "peak_private_gib": 0.4377326965332031,
+    "minimum_ram_free_gib": 7.245201110839844,
+    "minimum_commit_available_gib": 19.069869995117188,
+    "minimum_vram_free_mib": 6025.0,
+    "maximum_gpu_c": 32.38,
+    "allocated_cpu_q8_kv_bytes": 320864256,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null
+  },
+  "source_only_context_grade": {
+    "strict_json_object": true,
+    "exact_schema_and_types": true,
+    "facts_passed": 7,
+    "facts_total": 7,
+    "source_mappings_passed": 6,
+    "source_mappings_total": 6,
+    "supplied_context_contract_pass": true,
+    "actual_files_read": false,
+    "grader_sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8"
+  },
+  "native_process_and_job_commit_cap_bytes_each": 2147483648,
+  "actual_native_process_commit_peak_bytes": 470032384,
+  "actual_native_job_commit_peak_bytes": 471191552,
+  "whole_native_deadline_seconds": 600,
+  "job_wall_seconds": 173.26600000000326,
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "new_monitored_hardware_event": false,
+  "thinking_enabled": false,
+  "effort_level": null,
+  "actual_file_tool_credit": false,
+  "actual_editor_credit": false,
+  "whole_coding_score": null,
+  "weighted_campaign_score": null,
+  "expanded_checklist_complete": false,
+  "pending": [
+    "actual-files",
+    "all12-coding",
+    "native-thinking-on",
+    "publisher-sampling",
+    "replay-edit-omitted",
+    "larger-context",
+    "Hindi",
+    "GPU",
+    "normal-owned-VS-Code"
+  ],
+  "evidence_sha256": {
+    "qualification.json": "8abac9500e4a5f166e1ab8c82854a5ceb7b3c294b7ef4ef2e28ad4a37ef63b8e",
+    "native/receipt.json": "b5a119055f3aaf302ef2de1d68292ec9a42d3c6743b828b9dccbd4ff11ccf6f0",
+    "native/process.log": "b49617fc29617441e4105de8712b4a25cf5bafb15add85e48a4f28450cdcc004",
+    "hi-cold.request.json": "b1ec35205ac95933af656ec9ab1da46a0488ce12c6c18be74651e2494d749c17",
+    "hi-cold.response.json": "0bab9dc3f2a01de8b48d3d0c3ab709cbe3749a0a6b00001d8a6f7705490fc96b",
+    "context-1024-cold.request.json": "84bc97e7eba9896a8c13ac2b6459f43a0d03c0976133998e4c473efeaa6666fb",
+    "context-1024-cold.response.json": "81858a4888a20b3504768285b78b98b0932850b2c2050453365288d512d0c897",
+    "native-marker-probes.json": "1d76e1caf1a348425446dd64f5b579b8936a58a551332d580c858661bbbeeffb",
+    "props.json": "fbaaa070ede747b90a8838e135cb7c3afb40de7d5009260595e53eb1f7dc939e",
+    "working-set-applied.json": "ca90a670a726beb870b12c578ecffe641f1a9e44d1c1688680fd29602f88ab2b",
+    "module-observations.jsonl": "ff5a002ceaeaf73c4696aeb132d4b35b853329e2875c1b78d0d2611767745532",
+    "memory.jsonl": "3d88f0dc4ab42491d620406c9b5053f305d56f7d28a08152092ffae35a38f836"
+  }
+}

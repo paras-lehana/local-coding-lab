@@ -1,5 +1,16 @@
 # Experiment coverage index
 
+5December current M32 checkpoint: [Qwen3-8B report](tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md).
+Observed29/52,23unobserved,0expanded-complete. Actual files6/6 but facts5/9 and
+grounded pairs3/8;TTL34/34behavior (separate fence violation),merge3/8,SQL0/20.
+Separate native-ON supplied-history facts7/9/paths8/8/grounded6/8 in649.484s;
+no new discovery. GPU37 actual4455.34MiB weights/306MiB q8 cache,hi0.469s and
+merge3.703s at98.37tok/s,4/8checks. CPU16K cache1224MiB. Full12 and other
+model/checklist work continue; no selection or aggregate coding score.
+New M32 rows await a separate canonical ledger import;863configs/728seals
+are the existing Phi-final table snapshot, not a count of these new results.
+
+
 Every page retains all registered columns.
 863 configurations;104 groups;728 sealed snapshots;153 metrics;227 columns.
 

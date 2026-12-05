@@ -1,5 +1,20 @@
 # Article ledger: claims, evidence and experiments
 
+## 5 December: Qwen3-8B measured corrections
+
+| Claim to test | Actual local evidence | Interpretation / limitation | Next |
+|---|---|---|---|
+| Q4 coding is inherently unusable, or more bits guarantee correctness | [CPU file/coding](reports/2026-12-05-qwen3-8b-q4-cpu16k-file-and-selected-coding.json): TTL34/34 frozen behavior, merge3/8, SQL0/20 | Q4 can pass a finite behavior contract while other tasks fail; TTL also violates raw-source-only format. No full12 or universal precision conclusion | Matched higher-quant cases, full12 and held-out tests |
+| Reading every instruction guarantees using it correctly | Same report: six real reads, AGENTS first, facts5/9 and grounded fact/path pairs3/8 | Retrieval completion and source-grounded decisions are separate. Zero/false overrides, Hindi/cache literals and absence citations matter | Native ON, readable inner tool JSON and actual editor freshness |
+| Maximum thinking always resolves instruction errors | [Native ON replay](reports/2026-12-05-qwen3-8b-q4-native-on-final-history.json): facts7/9, paths8/8, grounded6/8 in649.484s; Hindi/cache still wrong | Native boolean ON has no high/ultra effort ladder. Sampling, allowance and supplied cold history also changed; no new discovery credit or mode-only causal claim | Meaningful GPU reasoning and representation controls |
+| Cache in RAM must allocate more bytes with every message | Native CPUq8 allocates306MiB at4K and1224MiB at16K; logical file-history prefix reuse is observed | Fixed allocation capacity, tokens stored, resident pages and private commitment are different. Physical KV growth remains unmeasured | Longer actual-input replay/edit/omission and separately budgeted placement |
+| The3080 is unused or fast answers prove good code | [GPU37](reports/2026-12-05-qwen3-8b-q4-gpu37-hi-and-jsmerge.json):37/37CUDA,4455.34MiB weights,306MiB cache;hi0.469s,merge3.703s/~98tok/s but4/8checks | Real GPU use substantially improves this serving configuration's timing; code still fails. Whole-system freeVRAM minimum1256MiB includes desktop/apps, not a model-only counter | Fixed12 GPU collection, accuracy/precision/cache/editor checks |
+
+Earlier tables retain their original dated cutoffs. These new observations are
+reported separately and do not revise old frozen scores or import themselves
+into the canonical configuration ledger.
+
+
 ### 5 December: Phi precision, real GPU coding and client history
 
 | Claim / question | Sealed local evidence | What changed in our analysis | Limits / disposition |
