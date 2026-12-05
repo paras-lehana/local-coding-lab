@@ -1,5 +1,40 @@
 # Article ledger: claims, evidence and experiments
 
+### 5 December: Phi precision, real GPU coding and client history
+
+| Claim / question | Sealed local evidence | What changed in our analysis | Limits / disposition |
+|---|---|---|---|
+| Higher quant reliably fixes coding | [Identical print checker](reports/2026-12-05-phi4-mini-instruct-matched-print-ttl-diagnostics.json): Q4/Q6/Q8=33/34,4/34,8/34. [Q4 selected code](reports/2026-12-05-phi4-mini-instruct-q4-selected-coding.json) JS7/8,SQL0/20,TS9/26strict compile pass; [Q8](reports/2026-12-05-phi4-mini-instruct-q8-selected-coding.json)1/8,0/20,20/26strict compile fail | Remove the evaluator's print/stdout confound without repairing original source. Different task outcomes defeat a simple precision-ranking claim | Original Q4/Q6 frozen0/1 screens and Q8frozen8/34 remain separate; all whole tasks fail. Q4 expiry uses correct `>=`; trace12root cause is not isolated. No pooled score or conversion-input parity. |
+| Using VRAM should improve usable coding | [Actual Q4 CUDA33/GPUq8 merge](reports/2026-12-05-phi4-mini-instruct-gpu-cpu-js-merge.json):2.187s wire/.328s first content,168.724native tok/s,7/8checks | GPU execution is real and fast on this small example, while primitive-array handling still fails | CPU/GPU runtime, placement/cache and generated source differ. Not a pure KV or general causal speed/accuracy comparison; no long-session stability claim. |
+| A model remembered the prior session, so KV survived | [Normal editor F](reports/2026-12-05-phi4-mini-instruct-normal-editor-and-freshness.json): correct current revision2/retries0, earlier1/3 and marker absent from newest prompt;1843in81out,0cached,181.734s wire after native restart | Client saved and resent older messages. Useful chat continuity does not require KV surviving model unload | No actual tool reads or physical KV growth measured. I02invents access; E's verbatim code raises NameError before6groups and its partial episode stays unscored. F did not request JSON-only format. |
+
+All8Phi Indic questions have diagnostic coverage across recorded conditions,
+not a canonical matched full8 or independent human validation. All9report areas
+are reviewed; expanded testing and a complete source-grounded editor workflow
+remain incomplete. Wider Cartesian tuning is deferred because measured semantic
+and file-use prerequisites fail;131K is not inferred while native SWA/RoPE and
+12Ksuccess remain unvalidated. [Q6/Q8 exact retirement](reports/2026-12-05-phi4-mini-q6-q8-storage-retirement.json)
+released7.24GB after report review; keep inactive Q4. Next is official Qwen3-8B,
+now full-hash verified but not yet response-qualified: a new thinking/tool-template hypothesis,
+not a universal quant upgrade or a proven winner. Earlier tables below retain
+their dated research state.
+
+| New precision / placement finding | Actual local evidence | Interpretation | Limits / next |
+|---|---|---|---|
+|Higher weight precision automatically fixes coding/contracts|[Matched Q4/Q8 replay](reports/2026-12-05-phi4-mini-instruct-q4-q8-cpu4k-context-replay.json) has identical four finals and the same three fenced-format failures. Q8 TTL passes8/34 frozen checks, still whole-task fail|Precision and task intelligence are separate; higher quant is not a guarantee of correct syntax, contracts or repository reasoning|One synthetic replay and finite coding checks, no broad causal accuracy claim. Keep restricted-loader failures separate from behavior scores |
+|All available VRAM should be filled|[Own Q4 CUDA33](reports/2026-12-05-phi4-mini-instruct-q4-cuda33-cpuq8-hi.json) proves2368.57MiBGPUweight buffer,33/33layers and0.703shi; desktop-inclusive freeVRAM minimum3434MiB|This small model can fully offload without consuming the entire card. Extra capacity is useful for KV/compute/desktop, not an intelligence control|One ten-token greeting, no coding/long-context/IDE result. Current separate CPU-versus-GPU KV trial changes only cache placement |
+|Model file size equals private RAM usage|Same CPU replay: Q4/Q8 sampled WS2.665/4.146GiB, private0.377/0.378GiB, both static272MiBq8KV|Mapped weights can be resident without becoming equivalent private commitment. Cache allocation/token reuse/physical occupancy are different measures|System minimum available RAM also depends on other apps; unique physical model/KV bytes remain unmeasured |
+
+| New local tuning evidence | Measured result | What it means | Limits / next |
+|---|---|---|---|
+| Physical prompt microbatch, beyond a larger logical batch flag | [Matched Phi16K replay](reports/2026-12-04-phi4-mini-instruct-q6-matched-prefill-batches.json): actual16/16→64/64→128/128;1K58.813→50.359→47.766s,4K275.781→225.953→208.359s; source bodies and outputs unchanged | Larger microbatches improve observed CPU prefill here without fixing output-format or citation defects | One ordered pair per arm; no randomized causal/general claim. Same1088MiB CPUq8 capacity/2GiBJob. KV occupancy and code/IDE quality remain separate |
+
+| 4December later local follow-up | Local evidence | Interpretation | Next experiment |
+|---|---|---|---|
+| RAM KV should grow with context | [Phi static16K diagnostic](reports/2026-12-04-phi4-mini-instruct-q6-static16k-partial-long-input.json): fixed1088MiB allocation; actual1012/4085/8182input; processWS about4.08GiB/private1.18GiB during cases | These measurements do not establish physical occupied KV growth. Reserved capacity, token use, residency and Windows private commitment differ | Preserve physical-growth null; measure cache counters and repeated/changed/omitted inputs separately |
+| More allocated context guarantees instruction retention | Same report: inner facts7/7each, literal source paths5/6,6/6,0/6; all strict JSON responses fail; nominal12Kdeadline | Supplied facts can survive while exact citations and format fail. This is not actual repository access or a full context score | Exact saved1K/4K prefill-batch comparisons, then useful longer-input/cache and live editor checks |
+| CPU long-context speed | First content34.421/226.312/692.843s; whole wire60.656/263.625/739s; later12K shares1600s action budget | Increasing input and sequential cache state confound causal comparisons. Concurrent source reads have unknown case alignment; no universal CPU/GPU speed claim | New matched b16/u16 versus64/64and128/128 replay cohort with actual native readback; keep memory caps and accuracy grading |
+
 | 4December local follow-up | What was measured | What it supports | What remains unproved |
 |---|---|---|---|
 | KV quantization in RAM | [Same4K Phi conditions](reports/2026-12-04-phi4-mini-instruct-q6-cpu4k-six-greeting-controls.json): f16/q8/q4 allocation512/272/144MiB, private peaks0.612/0.377/0.251GiB | Native allocated cache capacity already exists for tiny hi; lower cache precision reduces this allocation pressure | Physical occupied KV growth, long-context accuracy and an automatic extension of history. Fixed16K/increasing actual input is next |

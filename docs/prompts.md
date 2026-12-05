@@ -1,5 +1,102 @@
 # Prompt log — Local Coding Lab
 
+5 December00:36UTC ongoing execution: Phi36new observations adopted after9pure
+controlsPASS133.437s and root source/cell/prefix review, staged dry/apply checks.
+Canonical now863configs/728seals, preserving827prior rows and692priorseals;
+28response-observed identities and0expanded-complete unchanged. Public audit
+2176files0findings and2263filelinks0failures. New M32 standalone report documents
+verified5.028GB artifact/final399-tensor header, actual57f1fd… template differing
+publishera55ee…, native OFF/ON/tool/Hindi/GPU hypotheses and explicit missing
+measurements. Own source controls pass6family+5materializer and actual metadata
+positive/sevennegative cases; source review456a83f0… approved. No native response
+or quality/fit credit yet. Root metadata preparation recovered an import-path
+error before source materialization; a shell-quoting error occurred only in a
+header-review command. Both corrected without any model run or score impact.
+Continue to fresh bounded native protocol and full useful checklist; no pause.
+
+
+5 December00:15UTC ongoing execution: adopted and read the nine-area Phi
+disposition, retained all explicit gaps, then verified and exact-file retired
+inactive Q6/Q8 through maintained dry/apply checks. Actual released logical
+bytes7,240,233,920; inactive Q4/evidence/runtimes retained, owner apps untouched.
+Public retirement and reconstructable pre-report snapshot are sealed. Root
+reviewed all M32 primary card/config/generation/tokenizer/license/LFS-pointer
+bytes and the finite download adapter, corrected its missing immutable transfer
+URL before execution, and started the existing verified downloader. Official
+Qwen3-8B Q4_K_M is next; no inference/fit/quality credit from acquisition.
+Canonical new-result append preparation proceeds separately; no approval asked.
+
+
+5 December 2026 ongoing continuation, not a task closeout. Active owner request:
+"and you do that normal coding and other stuff on live vs code, also once
+reports are made (confirm the checklist) and then continue to next model. Dont
+ever ask again unless you have tried at least 50 models/". This supplements the
+external goal to execute all useful combinations and move between candidates
+autonomously. Read project AGENTS, shared Codex guide, platform/router/logging,
+experiments skill and Python route. Branch remains
+experiment/flint-precision-20261024. Phi finite trials are stopped: report/checklist
+adoption and exact inactive Q6/Q8 storage rotation precede M32 Qwen3-8B, a
+distinct trained identity with native boolean thinking and tool template.
+F's correct181.734s follow-up used resent history and0cached tokens after
+server restart. E's unchanged source raises NameError before six groups;
+greeting/context recall does not qualify repository coding. Owned Code closed
+normally, no owner apps closed. Current count remains28response-observed/52
+targets/0expanded-complete. Continue executing; no final completion claim.
+
+
+5 December ongoing checkpoint (4 December 23:09 UTC): continued the same
+owner-authorized autonomous campaign without an approval question. Actual Phi
+normal Continue I01 returns READY (512 input/2 output;27.359s wire). I02 finishes
+126.218s with669 input/176 output, no tool calls, invented configuration and an
+unsupported AGENTS.md read claim; greeting success does not pass file grounding.
+D's one-line detached creation condition retains strict active1 and original
+2GiB process/Job caps, after four harmless native validations and11pure controls
+PASS0.021s; A/B/C refusals remain preserved. D finishes by an intentional owned
+stop23:06:47UTC with no new monitored event, empty Job/exited process.
+
+Q8 unchanged isolated selected code: JSmerge1/8,SQLreport0/20(circular reference),
+TSvalidation20/26 including strict compilation failure; all whole tasks fail.
+All three namespace probes and compiler5.9.3probe pass. Eight adapter controls
+PASS0.043s. Q4 matching merge collecting; SQL/TS, separate normal-GUI supplied
+coding/manual save/freshness, sanitized exports and transition remain pending.
+Ledger827configs/692seals and28/52response-observed identities unchanged; no
+expanded-complete model or new production promotion is claimed. Continue the
+finite useful comparisons/report dispositions, exact retirement and M32 next.
+
+5December continued the existing explicit owner instruction to complete useful
+model combinations, perform actual owned live VS Code coding/file checks,
+report checklist dispositions and advance autonomously without approval
+questions before50distinct response-observed trained identities. No new user
+question, goal closeout or completion claim. Published23tuning/Indic rows to
+827configs/692seals; identity count remains28/52.
+
+Measured PhiQ4GPU33/CPUq8 greeting0.703s and20.077native tok/s after separately
+preserved setup failures and a debug-log visibility correction. Q6 matched
+TTL/DAG/merge fail isolated whole tasks; print-capable TTL diagnostic4/34 stays
+separate. Actual normal software editor was configured and qualified; native
+Job accounting mismatch stops before HTTP, so no model UI credit. Retired only
+the exact inactive Dhir5Q4 file after nine-area report/dry/apply verification;
+unrun work remains incomplete. PhiQ8 downloaded/own-header verified and CPU
+replay collecting. Report/checklist/next-model work continues.
+
+4December20:27UTC ongoing owner request: "and you do that normal coding and
+other stuff on live vs code, also once reports are made (confirm the checklist)
+and then continue to next model. Dont ever ask again unless you have tried at
+least 50 models/" The preceding instruction authorizes safeRAMcleanup and
+continuous usefulcombinations/fullplan. No newapprovalquestion or taskcloseout.
+
+Recovered/sealedPhi static16K partialreport:3of7planned cases deliver; strict
+formatfailures preserved, innerfacts7each/citations5,6,0, later12Kdeadline/null
+and3unrun. RawCPUmoduleproof2786observations/twoinventories substitutesno invented
+summaryfield; noaddedstop/cleanownedtermination. Fixed1088MiBKV is notphysical
+growth. Source-readcontentioncaveat retained. Newmatchedprefill8controls/.134s
+PASS, firstCPU16K b16/u16nativeactuallycollecting underfreshauthority/old600Job.
+Softwarefrontend6purecontrols/.007sPASS butactualmodelUIchecksremainpending.
+TuningIndicmapper15controls/103.152sPASS, notyetadopted. Reports/index/comparison/
+articles updated; no appsclosed/newweightretired/nextmodelresponseclaim.
+Canonical804configs/669seals,28observedidentities/52targets/0expandedcomplete.
+ContinueQ4/Q8/selectedplacement/normalGUIchecks thennextmodelwithoutwaiting.
+
 4December19:41UTC checkpoint:2138filelinks0missing/1753stagedsealedfilesexact/
 cachedwhitespacePASS. Publish129own files, then continue actual longinput and
 precision/editor work. No approval request or expanded-checklist completion.

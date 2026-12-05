@@ -1,5 +1,50 @@
 # Models: results, configurations and individual records
 
+**5 December Phi disposition:** [the single model record](tasks/2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md)
+now reviews all9areas; expanded completion remains0 and Phi is not promoted.
+[Matched print TTL](../reports/2026-12-05-phi4-mini-instruct-matched-print-ttl-diagnostics.json)
+is Q4/Q6/Q8=33/4/8of34, separate from unchanged frozen Q4/Q6 load screens0/1
+and Q8frozen8/34. [Q4 selected code](../reports/2026-12-05-phi4-mini-instruct-q4-selected-coding.json)
+is JS7/8,SQL0/20,TS9/26(strict compile pass);
+[Q8](../reports/2026-12-05-phi4-mini-instruct-q8-selected-coding.json)
+is1/8,0/20,20/26(strict compile fail); all whole tasks fail.
+[Q4 GPU merge](../reports/2026-12-05-phi4-mini-instruct-gpu-cpu-js-merge.json)
+actually runs in2.187s/168.724native tok/s but still fails one of8checks.
+[Normal editor](../reports/2026-12-05-phi4-mini-instruct-normal-editor-and-freshness.json)
+delivers READY, then invents file access; unchanged pasted E code raises NameError
+before six groups. F correctly recalls updated and earlier supplied facts after
+client history resend/server restart, not persistent KV or file-tool use.
+Full12precision, successful12K+, physical KV growth and a complete live coding
+workflow remain gaps. Broader Cartesian arms are explicitly deferred by these
+failed prerequisites. [Q6/Q8 were exact-file retired](../reports/2026-12-05-phi4-mini-q6-q8-storage-retirement.json)
+after report review, releasing7,240,233,920logical bytes; keep Q4 inactive.
+Next [M32 official Qwen3-8B Q4](tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md), not Qwen3.8: its5,027,783,488-byte download
+and full SHA verification are complete; own native fit/quality remain unproved.
+The separate36-observation ingestion is now adopted:863configurations/728sealed
+attempts. Earlier static16K/prefill/KV replay reports still await their own finite
+append; no missing measurements are inferred from documentation updates.
+
+**Earlier5December checkpoint (superseded above):** canonical coverage is104groups/827configs/
+692sealed attempts after the reviewed23-row tuning/Indic append. Trained
+identities stay28/52,24unobserved,0expanded-complete. New standalone
+[Q4/Q8 context](../reports/2026-12-05-phi4-mini-instruct-q4-q8-cpu4k-context-replay.json)
+and [Q4 CUDA short](../reports/2026-12-05-phi4-mini-instruct-q4-cuda33-cpuq8-hi.json)
+records are sealed; their additional matrix ingestion remains pending. Quant
+artifacts/configurations never count as another trained model. Dhir5Q4 alone is
+exact-file retired after its nine-area dispositions and verified dry/apply;
+its incomplete Q8/CUDA/editor/full-suite work remains reproducible, not complete.
+PhiQ4/Q6/Q8 remain installed for ongoing precision, placement and real editor
+checks, then the pinned M32Qwen3-8B candidate follows without an approval pause.
+
+**4December20:27UTC:** [Phi's partial static16K report](../reports/2026-12-04-phi4-mini-instruct-q6-static16k-partial-long-input.json)
+now records3delivered inputs1012/4085/8182tokens, strict-format failures and
+separate inner fact/citation diagnostics. Later12Kdeadline leaves3follow-ups
+unrun. WholeWS4.085GiB/private1.181GiB and1088MiB cache allocation do not prove
+physical KV growth. Matched saved-input prefill controls are collecting before
+Q4/Q8, selected placement and actual software-rendered normal editor checks.
+No model rotation/completion is claimed; counts remain28observed/52targets,
+24unobserved/0expanded-complete and804configs/669sealed attempts.
+
 **4December19:40UTC checkpoint, work continues:** the
 [current matrix](experiment-matrix.md) now has104groups/804configurations/
 669sealed attempts,153metrics/32dimensions/227columns. All old rows/seals,

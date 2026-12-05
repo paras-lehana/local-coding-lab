@@ -1,5 +1,67 @@
 # 2 December 2026 expanded model campaign
 
+**5 December Phi finite disposition; full campaign continues:** the
+[single Phi report](../2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md)
+reviews all9areas without declaring expanded completion. [Same print checker](../../../reports/2026-12-05-phi4-mini-instruct-matched-print-ttl-diagnostics.json)
+gives Q4/Q6/Q8=33/4/8of34, keeping frozen0/1screens and Q8frozen8/34 unchanged.
+[Q4](../../../reports/2026-12-05-phi4-mini-instruct-q4-selected-coding.json) versus
+[Q8 selected code](../../../reports/2026-12-05-phi4-mini-instruct-q8-selected-coding.json)
+has JS7/8vs1/8,SQL0/20both,TS9/26strict compilepass vs20/26strict compilefail;
+all whole tasks fail. [Actual Q4 GPU merge](../../../reports/2026-12-05-phi4-mini-instruct-gpu-cpu-js-merge.json)
+delivers2.187s wire/168.724native tok/s but7/8checks, not a semantic repair.
+
+[Normal Continue E/F](../../../reports/2026-12-05-phi4-mini-instruct-normal-editor-and-freshness.json)
+now contains actual model prompts and verbatim pasted code. I02makes zero tool
+reads and invents access; unchanged E code raises NameError before six groups,
+and E's interrupted episode remains unscored. Separate F completes correctly:
+current revision2/retries0, earlier1/3 and old marker,1843in81out/0cached,
+181.734s wire/143.522s prefill after native restart. The earlier history was
+resent by the client, not retained KV; no actual file-tool or autonomous-edit
+credit. Owned GUI closes normally23:54:22UTC, owner apps untouched.
+
+All8Indic questions have split-condition diagnostic coverage; no matched full8
+or independent human validation. Full12precision, successful12K+/long native
+history, physical KV growth and complete live source-grounded code/edit/freshness
+remain incomplete. Wider Cartesian trials are explicitly deferred/not-tried
+because semantic/source prerequisites fail and native SWA/RoPE beyond4K lacks
+validated retention, not simply because tests take time. No promotion, hidden
+completion or new identity follows. [Q6/Q8 exact-file retirement](../../../reports/2026-12-05-phi4-mini-q6-q8-storage-retirement.json)
+is complete after reviewed report/pins and dry/apply checks; keep Q4 inactive.
+Next M32 is official Qwen3-8B Q4_K_M, not Qwen3.8: its acquisition/full SHA and
+own399-tensor header review are complete; admission/native qualification
+are still required before fit/intelligence claims. Continue without permission
+questions. Current canonical table counts are unchanged by these new report
+links; their additive ingestion is a separate step.
+
+**Earlier5December checkpoint (superseded above):** reviewed tuning/Indic append is adopted:
+104groups/827configs/692seals,153metrics/32dimensions; prior804configs/669seals/
+80refs preserved. Identity count remains28/52 and expanded completion0.
+Sealed own Q4/Q8 replay proves identical requests minus model and identical four
+finals: both strict-fence failures, extracted facts7/7/maps6/6, omissionUNKNOWN;
+Q8 slower in this ordered sample. Q8TTL8/34 remains a whole-task failure.
+Own Q4CUDA33/CPUq8 short qualifies0.703shi/20.077tok/s with clean stop/no new
+monitored event; GPU KV is a separate active single-factor trial. Normal actual
+software editor config is verified, native-a/b stop before HTTP on a second
+Job PID; source diagnostics continue without false UI credit. Exact inactive
+Dhir5Q4 storage rotation preserves nine-area report and all incomplete items.
+Complete useful Phi precision/placement/editor/report dispositions, then M32
+and remaining targets without permission prompts; checkpoint publication is
+not task or goal completion.
+
+**4December20:27UTC active continuation:** [Phi's fixed16K diagnostic](../../../reports/2026-12-04-phi4-mini-instruct-q6-static16k-partial-long-input.json)
+retains3complete actual1012/4085/8182token answers, strictfencefailures and
+separate7/7facts with5/6,6/6,0/6sourcepaths. Nominal12Kdeadline,threefollow-ups
+unrun. CPUq8KV1088MiB andwholeWS4.085/private1.181GiB are allocation/residency/
+commitment observations, notphysicalKVgrowth. Source-readcontentioniscaveated;
+raw2786CPUmoduleobservationsvalidate, noaddedstop/cleanownedtermination.
+Freshmatchedsaved-input b16/u16baselineiscollecting,64/64and128/128followonly
+underseparatefreshauthority. EightprefillcontrolsPASS.134s,sixsoftwarefrontend
+controlsPASS.007s,15tuningIndicmappercontrolsPASS103.152s; mapperadoptionpending.
+Reportreadinessandexpandedcoverage remainseparate. NoPhiweightretired,nextmodel
+download,normalUImodelpass,newGPUapprovalorownerquestion. Ledger804/669,
+identity28observed/52targets/24unobserved/0expandedcomplete. Continuealluseful
+Phiarms/checklist/reportthenM32andtheremainingplan; thisisnotgoalcloseout.
+
 **4December19:40UTC checkpoint, work continues:** the
 [current matrix](../../experiment-matrix.md) now has104groups/804configurations/
 669sealed attempts,153metrics/32dimensions/227columns. All old rows/seals,

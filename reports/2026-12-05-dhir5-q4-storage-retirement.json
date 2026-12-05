@@ -1,0 +1,47 @@
+{
+  "schema": "exact-inactive-weight-storage-retirement-v1",
+  "trained_identity": "zenteiq-ai/Dhir-5B-A1.7B",
+  "artifact": {
+    "id": "dhir-5b-q4",
+    "repo": "zenteiq-ai/Dhir-5B-A1.7B-GGUF",
+    "revision": "b5381fa9c861244b0295dbbfe6b444a430626ede",
+    "filename": "Dhir-5B-A1.7B-Q4_K_M.gguf",
+    "bytes": 3361673024,
+    "sha256": "6e137eb3d1713419c73c9a4cad1ea6e851f6f9aa9c361c4715492c62cda5e1c9"
+  },
+  "status": "retired",
+  "exact_weight_deleted": true,
+  "logical_bytes_released": 3361673024,
+  "started_utc": "2026-12-04T21:41:55.8518464Z",
+  "finished_utc": "2026-12-04T21:41:57.4771381Z",
+  "free_drive_bytes_before": 14269632512,
+  "free_drive_bytes_after": 17631301632,
+  "observed_drive_free_delta_bytes": 3361669120,
+  "report_before_retirement_sha256": "a94161daf447d5b524d354d67138ccc9cfa2a3229520a0cbd6c29e0b37a45cac",
+  "reviewed_report_snapshot": {
+    "path": "reports/2026-12-05-dhir5-pre-retirement-review.json",
+    "sha256": "dec88ab84b4bf7af8d60564c0e66e12ec611043979eb935e8d35733425253243"
+  },
+  "private_evidence_sha256": {
+    "plan.json": "9247423ed52c6d584aae044985bc43e4580291a6a202aec326759f8cd29e78f0",
+    "dry.json": "303544ccc51b4f821cceaa549a3a6a9133df6b80dabfae8f3e43a979a4c6cc97",
+    "apply.json": "a52d2542567e62408ad125deb6113811c40f39b5ff825ff17519c29e7f5f3c07"
+  },
+  "maintained_retirement_script_sha256": "fd6d5069ea824df211322bcb5c23af7ee5263007a759d4ee95b758116b37a67f",
+  "reason": "Inactive nonselected Dhir5 Q4: actual linked-file probe1/6sources1/9facts0/8groundedcitations, three frozen whole coding failures plus screened pool, despite useful inline context through8K. Exact storage rotation releases3361673024logical bytes for Phi precision trials. All source/runtime/raw/public evidence and immutable redownload pins retained. Q8weights/CUDA/editor/full12/remaining context and parity controls stay incomplete; expanded checklist not complete.",
+  "expanded_checklist_complete": false,
+  "pending": [
+    "Q8 weights",
+    "CUDA",
+    "actual editor workflows",
+    "full twelve coding cases",
+    "remaining context and tuning parity"
+  ],
+  "runtime_source_raw_and_public_evidence_preserved": true,
+  "additional_trained_identities": 0,
+  "notes": [
+    "Only this exact inactive weight file was retired, after full hash/report/dry/apply verification.",
+    "Drive free delta is contemporaneous, not guaranteed equal to logical file bytes.",
+    "Pending work remains incomplete and redownloadable; retirement grants no quality or completion credit."
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "schema": "phi47-q4-cpu-cuda-jsmerge-v1",
+  "trained_checkpoint": "microsoft/Phi-4-mini-instruct",
+  "artifact": {
+    "repo": "unsloth/Phi-4-mini-instruct-GGUF",
+    "revision": "78eb92a46fc37e6b524df991ed9aca9bc6aa7b80",
+    "filename": "Phi-4-mini-instruct-Q4_K_M.gguf",
+    "bytes": 2491874272,
+    "sha256": "88c00229914083cd112853aab84ed51b87bdf6b9ce42f532d8c85c7c63b1730a",
+    "file_type": 15,
+    "architecture": "phi3 (Phi-4-mini-instruct: own196-tensor mixed Q4_K_M header; pending root source admission)"
+  },
+  "gpu": {
+    "context_tokens": 4096,
+    "profile_args": [
+      "--device",
+      "CUDA0",
+      "--gpu-layers",
+      "33",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--predict",
+      "64",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "5"
+    ],
+    "runtime_id": "b11838-noprefetch-v1",
+    "source_review_sha256": "94f0e5fd6e445c45a146f3cd1cd33b6292fc83f7bf8d76521ead3f073ff311dd",
+    "authorization_sha256": "0cbe66a00e48bd07fd843e9eaabe0e1a9c706ccbab660bb7bbf78800f8837cf8",
+    "native_process_and_job_commit_cap_bytes_each": 4294967296,
+    "native_process_commit_peak_bytes": 3543715840,
+    "native_job_commit_peak_bytes": 3544883200,
+    "actual_cuda_module_proof": {
+      "status": "observed-cuda",
+      "runtime_modules": [
+        "cublas64_12.dll",
+        "cublasLt64_12.dll",
+        "cudart64_12.dll",
+        "ggml-base.dll",
+        "ggml-cpu-haswell.dll",
+        "ggml-cuda.dll",
+        "ggml-rpc.dll",
+        "ggml.dll",
+        "libomp.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ]
+    },
+    "usage": {
+      "completion_tokens": 315,
+      "prompt_tokens": 124,
+      "total_tokens": 439,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 124,
+      "prompt_ms": 286.89,
+      "prompt_per_token_ms": 2.3136290322580644,
+      "prompt_per_second": 432.2214089023668,
+      "predicted_n": 315,
+      "predicted_ms": 1861.026,
+      "predicted_per_token_ms": 5.926834394904459,
+      "predicted_per_second": 168.72413389173497
+    },
+    "wire": {
+      "wall_seconds": 2.186999999998079,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.3280000000013388,
+      "first_content_seconds": 0.3280000000013388,
+      "error": null
+    },
+    "source_sha256": "fc96557f30c60c2d078b3b2200cba371c2484d1403b340454eb2d1efebc1fd4a",
+    "checks_passed": 7,
+    "checks_reached": 8,
+    "task_pass": false,
+    "independent_checks": [
+      {
+        "label": "objects arrays null",
+        "passed": false,
+        "error": "Error: Expected {\"a\":{\"x\":1,\"y\":9},\"b\":[3],\"c\":null}, got {\"a\":{\"x\":1,\"y\":9},\"b\":[{}],\"c\":null}"
+      },
+      {
+        "label": "left-only branches deeply cloned",
+        "passed": true
+      },
+      {
+        "label": "replacement arrays deeply cloned",
+        "passed": true
+      },
+      {
+        "label": "unsafe keys at all depths",
+        "passed": true
+      },
+      {
+        "label": "clone and filter left arrays",
+        "passed": true
+      },
+      {
+        "label": "replace object with primitive",
+        "passed": true
+      },
+      {
+        "label": "replace primitive with object",
+        "passed": true
+      },
+      {
+        "label": "inputs unchanged",
+        "passed": true
+      }
+    ],
+    "isolation_limits": {
+      "address_space_mib": 8192,
+      "cpu_seconds": 60,
+      "wall_seconds": 90
+    },
+    "memory": {
+      "samples": 22,
+      "scope": "whole owned native lifetime, including startup/probes/UI or code",
+      "physical_kv_occupied_bytes": null,
+      "physical_kv_growth_bytes": null,
+      "peak_working_set_gib": 2.7695770263671875,
+      "peak_private_gib": 3.300334930419922,
+      "minimum_ram_free_gib": 8.573661804199219,
+      "minimum_commit_available_gib": 15.605472564697266,
+      "minimum_vram_free_mib": 3255.0,
+      "maximum_gpu_c": 39.81
+    }
+  },
+  "cpu_reference": {
+    "public_report": "reports/2026-12-05-phi4-mini-instruct-q4-selected-coding.json",
+    "sha256": "9f99310c2f1131b3b7a101a48cc6e4797d7a26bb7676ff142c65645508d6aa9b",
+    "wire": {
+      "wall_seconds": 44.92199999999866,
+      "finish_reason": "stop",
+      "first_event_seconds": 3.1719999999986612,
+      "first_content_seconds": 3.1719999999986612,
+      "error": null
+    },
+    "checks_passed": 7,
+    "checks_reached": 8,
+    "task_pass": false,
+    "source_sha256": "c35095edb41a0a386980f90bcdd5a19951425b95da58ada6888294b4c67c9e44"
+  },
+  "original_requests_match_excluding_model": null,
+  "identical_generated_source": false,
+  "additional_trained_identities": 0,
+  "expanded_checklist_complete": false,
+  "full_twelve_score": null,
+  "new_monitored_hardware_event": false,
+  "owned_cleanup_verified": true,
+  "source_evidence_sha256": {
+    "qualification": "84c4aced1e518c04c8e1a34c45423ad7d46e20a959c583331d042e75a854c359",
+    "response": "22f85197cf80674369a9af8f42a218738fbc40cac0ddb0d2d9dec319e38e20b9",
+    "job": "ff141a2d094d035d00c841cab2440d45a5281ef72a3c72be0bbeb8e360667729",
+    "grade": "402375cc72994f35b80f9c9d220daa2200d2d1221f07918f720ee39d891819f6",
+    "outcome": "cbe351fec4175cf9dd7c33a59ecaac37f7874c76b5627cb121789c4bbe33d4a9",
+    "probe": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc"
+  },
+  "limitations": [
+    "One serial serving-configuration contrast; CUDA/CPU runtime, placement and cache differ.",
+    "Answers differ and both fail primitive-array handling; this is not a pure KV or precision experiment.",
+    "Short throughput and clean stop do not establish long-session or hardware stability."
+  ]
+}

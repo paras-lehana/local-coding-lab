@@ -1,0 +1,280 @@
+{
+  "schema": "phi47-normal-editor-source-code-freshness-v1",
+  "trained_checkpoint": "microsoft/Phi-4-mini-instruct",
+  "quant": "Q6_K",
+  "artifact_sha256": "72b8446a3db55617950bef48d296659050867cca41bd7a7be4622010c9589400",
+  "actual_editor": "Official VSCode1.149/Continue2.0, owned software-rendered synthetic window",
+  "server_context_tokens": 16384,
+  "client_context_envelope": 12288,
+  "client_max_output_tokens": 2048,
+  "source_delivery": "Automatic synthetic AGENTS rule; coding sources manually supplied as seven named file contents plus probe",
+  "model_write_tools_terminal_mcp_excluded": true,
+  "native_actual_file_tool_reads": 0,
+  "I01": {
+    "status": "forwarded-complete",
+    "finish_reason": "stop",
+    "wire_seconds": 27.359000000004016,
+    "first_transport_body_seconds": 27.109000000004016,
+    "first_body_can_be_heartbeat": true,
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 512,
+      "prompt_ms": 27106.799,
+      "prompt_per_token_ms": 52.942966796875,
+      "prompt_per_second": 18.888250139752763,
+      "predicted_n": 2,
+      "predicted_ms": 235.896,
+      "predicted_per_token_ms": 235.896,
+      "predicted_per_second": 4.2391562383423205
+    },
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 512,
+      "total_tokens": 514,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "observed_tool_call_fragments": 0,
+    "raw_final_sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526",
+    "evidence_sha256": {
+      "receipt.json": "9b4806c896c4e6f50aff17a5d6b331487115ae3d4452b5bb6b3ed8ac19abad95",
+      "request.body.bin": "e9228f9ff07d6b78022c66753c774e6b61e54643e838092afc7279f5fcfe7fc4",
+      "response.body.bin": "36e5e3728c4b7b0e259e9a24fc60373e975c9e3081036b78669fd9318ddf7df9"
+    }
+  },
+  "I02": {
+    "status": "forwarded-complete",
+    "finish_reason": "stop",
+    "wire_seconds": 126.21800000000076,
+    "first_transport_body_seconds": 30.31199999999808,
+    "first_body_can_be_heartbeat": true,
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 669,
+      "prompt_ms": 53397.896,
+      "prompt_per_token_ms": 79.81748281016442,
+      "prompt_per_second": 12.528583523215971,
+      "predicted_n": 176,
+      "predicted_ms": 72788.375,
+      "predicted_per_token_ms": 415.93357142857144,
+      "predicted_per_second": 2.4042300710793447
+    },
+    "usage": {
+      "completion_tokens": 176,
+      "prompt_tokens": 669,
+      "total_tokens": 845,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "observed_tool_call_fragments": 0,
+    "raw_final_sha256": "dd4299aa0243c5423a642cc6e3eba4eed2a68929296149d197d6a3edeef4c80e",
+    "evidence_sha256": {
+      "receipt.json": "35f1efd601bc636e40f948ae80cd87ad588f05c3d4f33c8eb25f50a4218246ac",
+      "request.body.bin": "ec5234b31cd7c4b002e05b4c09861641adf8141af1572ee0f6f1ba4c0dff4684",
+      "response.body.bin": "690e4edea5f380343fed55c51ebf34965878ef87b7885979f107238de71aadae"
+    }
+  },
+  "I02_source_grounding_pass": false,
+  "I02_findings": [
+    "No tool calls despite available read tools",
+    "Invented configuration and unsupported tool-read claim",
+    "Markdown fence violates JSON-only instruction"
+  ],
+  "E_coding": {
+    "status": "forwarded-complete",
+    "finish_reason": "stop",
+    "wire_seconds": 171.68800000000192,
+    "first_transport_body_seconds": 30.29699999999866,
+    "first_body_can_be_heartbeat": true,
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 1413,
+      "prompt_ms": 107264.106,
+      "prompt_per_token_ms": 75.91231847133758,
+      "prompt_per_second": 13.173092590731143,
+      "predicted_n": 149,
+      "predicted_ms": 64404.851,
+      "predicted_per_token_ms": 435.16791216216217,
+      "predicted_per_second": 2.297963549360591
+    },
+    "usage": {
+      "completion_tokens": 149,
+      "prompt_tokens": 1413,
+      "total_tokens": 1562,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "observed_tool_call_fragments": 0,
+    "raw_final_sha256": "b5a8cf2dc8d6765f990ce8b71df53e70bb84bd221b507b9ca2c9355e93d55428",
+    "evidence_sha256": {
+      "receipt.json": "8ad206d7f4f49c7e0ae74e4c7df60cc8461b66f336644a0ca495f3251c4eb44d",
+      "request.body.bin": "ec74767113bec9765a06eeaede09f6350b1da97e75d692fe814d9372bd1a4e12",
+      "response.body.bin": "fc988915b7e9f5e8c2d774c30f3b3fae5615e8729b39c28c89b7914d46292c68"
+    }
+  },
+  "E_coding_source_sha256": "c29dc0435724fc8872dbbfad94ef7bac7e236e779a5ac686e7ce26cb5c87479b",
+  "E_code_saved_verbatim_through_normal_dom_paste": true,
+  "first_editor_insert_had_autoindent_interference": true,
+  "first_insert_preserved_and_not_graded": true,
+  "E_code_diagnostic": {
+    "namespace_probe_pass": true,
+    "candidate_repaired": false,
+    "observed_failure": "NameError: src at module line1",
+    "behavior_group_score": null,
+    "behavior_groups_unreached": 6,
+    "syntax_only_check_run": false,
+    "isolation_limits": {
+      "address_space_mib": 512,
+      "cpu_seconds": 10,
+      "wall_seconds": 20
+    },
+    "source_observations": [
+      "Filename appears inside the code body",
+      "deepcopy is not imported",
+      "False-valued overrides still dropped"
+    ]
+  },
+  "E_freshness": {
+    "status": "forwarding-incomplete",
+    "finish_reason": null,
+    "wire_seconds": 21.07800000000134,
+    "first_transport_body_seconds": 10.953000000001339,
+    "first_body_can_be_heartbeat": true,
+    "native_timings": null,
+    "usage": null,
+    "observed_tool_call_fragments": 0,
+    "raw_final_sha256": "5584f32ade4510dd39247709c3b28565101a19bde5b06867908ac9b33ae18d50",
+    "evidence_sha256": {
+      "receipt.json": "5e9861525e4e149b35dd2edbdd9dac841af6241000624aa2705c55954b2772c0",
+      "request.body.bin": "83cfb3db0e077054ef4de3037d656beb351aaaf0e50d0e24c4cd92641da4f40c",
+      "response.body.bin": "1ee9d7dfc076d5b17f7ccb65ab98142d6fcc565469ea671c430647ef39eca7b0"
+    }
+  },
+  "E_episode_status": "unscored GUI-window expiry; partial answer retained",
+  "E_second_request_native_cached_prefix_tokens": 1561,
+  "F_freshness": {
+    "status": "forwarded-complete",
+    "finish_reason": "stop",
+    "wire_seconds": 181.73400000000402,
+    "first_transport_body_seconds": 30.281000000002678,
+    "first_body_can_be_heartbeat": true,
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 1843,
+      "prompt_ms": 143521.954,
+      "prompt_per_token_ms": 77.87409332609874,
+      "prompt_per_second": 12.841240999269004,
+      "predicted_n": 81,
+      "predicted_ms": 38183.591,
+      "predicted_per_token_ms": 477.2948875,
+      "predicted_per_second": 2.0951408158546427
+    },
+    "usage": {
+      "completion_tokens": 81,
+      "prompt_tokens": 1843,
+      "total_tokens": 1924,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "observed_tool_call_fragments": 0,
+    "raw_final_sha256": "565392536d88fd124e6b6119ff0d845925dcace4cab49dd03db10f36d8ebacad",
+    "evidence_sha256": {
+      "receipt.json": "706eb7fd7b110c391d535d04cadd5333cbf52703630a8181f11a8b69b1c27b89",
+      "request.body.bin": "1725b887c747c2d6fd26f474f30f270106efa53dd27e47a4208adf435e087b84",
+      "response.body.bin": "8d84a01a04cb52f7775fdff9107a4b989819500585d382d39f268901b84cb25e"
+    }
+  },
+  "F_freshness_returned_fields": {
+    "current_value": {
+      "revision": 2,
+      "retries": 0
+    },
+    "current_source": "probe-state.json",
+    "earlier_value": {
+      "revision": 1,
+      "retries": 3
+    },
+    "remembered_marker": "INDIGO-LAMP-47",
+    "limitations": "No tool read, execution result, or completed coding workflow."
+  },
+  "F_literal_reply_fenced": true,
+  "F_json_only_format_explicitly_requested": false,
+  "F_facts_match_supplied_current_and_actual_prior_conversation": true,
+  "F_marker_absent_from_new_prompt_and_present_in_prior_transmitted_user_message": true,
+  "F_actual_transmitted_message_roles": [
+    "system",
+    "user",
+    "assistant",
+    "user",
+    "assistant",
+    "user"
+  ],
+  "native_cache_survived_restart": false,
+  "history_persisted_and_resent_by_client": true,
+  "allocated_cpu_q8_kv_capacity_mib": 1088,
+  "physical_kv_growth_bytes": null,
+  "whole_episode_score": null,
+  "private_file_access_credit": false,
+  "autonomous_code_edit_credit": false,
+  "additional_trained_identities": 0,
+  "expanded_checklist_complete": false,
+  "production_promoted": false,
+  "owned_gui_closed_normally": true,
+  "owner_apps_closed": false,
+  "memory": {
+    "D": {
+      "samples": 166,
+      "scope": "whole owned native lifetime, including startup/probes/UI or code",
+      "physical_kv_occupied_bytes": null,
+      "physical_kv_growth_bytes": null,
+      "peak_working_set_gib": 4.080711364746094,
+      "peak_private_gib": 1.1769485473632812,
+      "minimum_ram_free_gib": 7.1816253662109375,
+      "minimum_commit_available_gib": 16.636077880859375,
+      "minimum_vram_free_mib": 5380.0,
+      "maximum_gpu_c": 36.69
+    },
+    "E": {
+      "samples": 252,
+      "scope": "whole owned native lifetime, including startup/probes/UI or code",
+      "physical_kv_occupied_bytes": null,
+      "physical_kv_growth_bytes": null,
+      "peak_working_set_gib": 4.080760955810547,
+      "peak_private_gib": 1.1771392822265625,
+      "minimum_ram_free_gib": 7.080833435058594,
+      "minimum_commit_available_gib": 16.539962768554688,
+      "minimum_vram_free_mib": 6020.0,
+      "maximum_gpu_c": 32.72
+    },
+    "F": {
+      "samples": 165,
+      "scope": "whole owned native lifetime, including startup/probes/UI or code",
+      "physical_kv_occupied_bytes": null,
+      "physical_kv_growth_bytes": null,
+      "peak_working_set_gib": 4.080863952636719,
+      "peak_private_gib": 1.177093505859375,
+      "minimum_ram_free_gib": 7.188285827636719,
+      "minimum_commit_available_gib": 16.17397689819336,
+      "minimum_vram_free_mib": 6035.0,
+      "maximum_gpu_c": 33.03
+    }
+  },
+  "source_evidence_sha256": {
+    "D:qualification": "b4ddbbb4fb575fef19755cc258b328922501c3b3f55a0e22553d28dd1312f4f8",
+    "E:qualification": "0e25f7935a5b97612c4544ea819be1bd7f6cf905c14cae9790e957d344693bec",
+    "F:qualification": "e9a898afef4c81a6b5d80528a72ede5f0fcb3d7aa561f372d9837d1e57600eaa",
+    "manual_save": "72f7b297e9c7212f3d92ccc2d96ecdaa10e74a40df0c25fbee3142ce88b18d4c",
+    "code_diagnostic": "a9334e9807fbdd05252c50b6f901159fbea2cc6400b47b614ff56b9f6e710962",
+    "gui_close": "6ff65e93bebdce004e6663fd75c52b8325142acf5b38f5090f13618ca521b1b9"
+  },
+  "limitations": [
+    "Provided-content recall does not establish actual repository tool reads or a complete coding workflow.",
+    "F is a separately labelled follow-up; E's interrupted answer is not rescored.",
+    "First transport body can be a heartbeat; native prefill/decode and whole wire time are separate.",
+    "Logical prefix reuse and fixed KV capacity do not measure unique physical KV growth."
+  ]
+}

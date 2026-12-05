@@ -1,0 +1,189 @@
+{
+  "schema": "phi47-q4-ttl-unchanged-source-print-diagnostic-v1",
+  "trained_checkpoint": "microsoft/Phi-4-mini-instruct",
+  "quant": "Q4_K_M",
+  "artifact_sha256": "88c00229914083cd112853aab84ed51b87bdf6b9ce42f532d8c85c7c63b1730a",
+  "canonical_frozen_result": false,
+  "candidate_repaired": false,
+  "frozen_grade_overwritten": false,
+  "frozen_original_grade": {
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 0,
+    "checks_run": 1,
+    "all_frozen_checks_reached": false
+  },
+  "frozen_original_behavior_checks_unreached": 34,
+  "diagnostic_grade": {
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 33,
+    "checks_run": 34,
+    "all_frozen_checks_reached": true
+  },
+  "diagnostic_checks": [
+    {
+      "label": "invalid 0/1",
+      "passed": true
+    },
+    {
+      "label": "invalid -1/1",
+      "passed": true
+    },
+    {
+      "label": "invalid 1/0",
+      "passed": true
+    },
+    {
+      "label": "invalid 1/-1",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 0",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 1",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 2",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 3",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 4",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 5",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 6",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 7",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 8",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 9",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 10",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 11",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 12",
+      "passed": false,
+      "error": "AssertionError: expected 7, got 'MISSING'"
+    },
+    {
+      "label": "180-operation trace 13",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 14",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 15",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 16",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 17",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 18",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 19",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 20",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 21",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 22",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 23",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 24",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 25",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 26",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 27",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 28",
+      "passed": true
+    },
+    {
+      "label": "180-operation trace 29",
+      "passed": true
+    }
+  ],
+  "namespace_probe_pass": true,
+  "isolation_limits": {
+    "address_space_mib": 768,
+    "cpu_seconds": 20,
+    "wall_seconds": 40
+  },
+  "original_source_sha256": "b77bce0967593aaf4bfbb9934d19339e0c1fc7872056bed4f5a3b7936fb18617",
+  "original_evaluator_sha256": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+  "diagnostic_evaluator_sha256": "67869222e87f0b6e42048bc6fe44e005d83a13bfd24a96b1a57a677747c6c7cf",
+  "source_evidence_sha256": {
+    "diagnostic-grade.json": "8c45e7baa932ca171e49798e0065267e245484faf315c3139961bbf54889817e",
+    "outcome.json": "d87eaef22e1d63b4fe5192c8565b85b9290dfc5b965371b7a78035b11ec0d5b5",
+    "probe.json": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+    "diagnostic-review.json": "1be86db4451823e4f2941e83fbd54f91b49863e0aedf368d46f8d1f89acef7a6",
+    "selected-response.json": "9015d454eb026aa4755b5ff92de47d19a02463bd0c3c92612118998e7df2d13a",
+    "evaluate_phi_print.py": "67869222e87f0b6e42048bc6fe44e005d83a13bfd24a96b1a57a677747c6c7cf"
+  },
+  "intervention": "Same print builtin and redirected stdout evaluator as Q6 separate diagnostic; exact model code/examples/sleep retained",
+  "additional_trained_identities": 0,
+  "expanded_checklist_complete": false,
+  "weighted_campaign_score": null,
+  "limitations": [
+    "Post-review evaluator diagnostic; original restricted loader result remains0/1 with34behaviorchecks unreached.",
+    "Only33of34frozen diagnostic checks pass; whole task fails.",
+    "Single serial model response; no universal precision or correctness claim."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "phi47-exact-storage-retirement-v1",
+  "status": "retired",
+  "finished_utc": "2026-12-05T00:15:15.1502563Z",
+  "logical_bytes_deleted": 7240233920,
+  "free_bytes_before": 13474902016,
+  "free_bytes_after": 20715098112,
+  "report_before_retirement": "docs/tasks/2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md",
+  "reconstructable_report": "reports/2026-12-05-phi4-mini-pre-retirement-review.json",
+  "dry_run_sha256": "d7f6bb45d6799fdf719664dc5f0735fbd246e54a3feb761b436cf70119ebe885",
+  "apply_sha256": "506b34833e5f292ff25c0a9f0f619dd716a1031608d5ee7f72ec4542fd49bd80",
+  "plan_sha256": "60ba6af82a682ad605f14c2ff2ff7f3b1c7e13ac85e5c6cad3856802008addbe",
+  "exact_files": [
+    {
+      "id": "phi4-mini-q6",
+      "filename": "Phi-4-mini-instruct-Q6_K.gguf",
+      "bytes": 3155622880,
+      "sha256": "72b8446a3db55617950bef48d296659050867cca41bd7a7be4622010c9589400",
+      "repo": "unsloth/Phi-4-mini-instruct-GGUF",
+      "revision": "78eb92a46fc37e6b524df991ed9aca9bc6aa7b80",
+      "report": "docs/tasks/2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md",
+      "report_sha256": "5ba51cccddb396e0fc9336ff0d30418bb2b02c112e0277be954676915c8956f5",
+      "deleted": true
+    },
+    {
+      "id": "phi4-mini-q8",
+      "filename": "Phi-4-mini-instruct.Q8_0.gguf",
+      "bytes": 4084611040,
+      "sha256": "26188c6050d525376a88b04514c236c5e28a36730f1e936f2a00314212b7ba42",
+      "repo": "unsloth/Phi-4-mini-instruct-GGUF",
+      "revision": "78eb92a46fc37e6b524df991ed9aca9bc6aa7b80",
+      "report": "docs/tasks/2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md",
+      "report_sha256": "5ba51cccddb396e0fc9336ff0d30418bb2b02c112e0277be954676915c8956f5",
+      "deleted": true
+    }
+  ],
+  "retained_inactive": "Phi-4-mini-instruct-Q4_K_M.gguf",
+  "original_evidence_and_runtimes_retained": true,
+  "owner_apps_terminated": false,
+  "expanded_checklist_complete": false,
+  "missing_experiments_remain_incomplete": true
+}

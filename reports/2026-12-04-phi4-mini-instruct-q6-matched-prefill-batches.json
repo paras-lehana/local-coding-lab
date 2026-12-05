@@ -1,0 +1,928 @@
+{
+  "schema": "phi47-cpu16k-matched-three-prefill-batches-v1",
+  "model_id": "phi4-mini-instruct-q6",
+  "artifact_sha256": "72b8446a3db55617950bef48d296659050867cca41bd7a7be4622010c9589400",
+  "artifact_bytes": 3155622880,
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "runtime_manifest_sha256": "c8287c5a2b3ce93697b833e387729a8e41d25f780d1e407090501af3278edf89",
+  "template_sha256": "46bcd040271c497ee454c7ff577615abf2853ba2971b472e417468ac2bf47f52",
+  "threads": 4,
+  "threads_batch": 4,
+  "cpu_mask": "0x5554",
+  "cache_k": "q8_0",
+  "cache_v": "q8_0",
+  "kv_device": "CPU",
+  "native_process_and_job_commit_cap_bytes": 2147483648,
+  "working_set_cap_gib": 5.5,
+  "whole_job_seconds": 600,
+  "action_phase_seconds": 500,
+  "per_case_max_tokens": 256,
+  "sampling": {
+    "temperature": 0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0,
+    "seed": 73,
+    "cache_prompt": true
+  },
+  "input_binding_sha256": "f38c81118b114ee409dab54c6a798a2d7b6fb209ef8c945f6118dd50ddadb4ac",
+  "arms": [
+    {
+      "arm": "b16-u16",
+      "actual_native_batch": 16,
+      "actual_native_ubatch": 16,
+      "configured_context_tokens": 16384,
+      "actual_cpu_q8_kv_capacity_bytes": 1140850688,
+      "native_seconds": 392.73399999999674,
+      "load_seconds": 3.0469999999986612,
+      "sampled_memory_whole_native": {
+        "samples": 174,
+        "peak_working_set_gib": 4.08172607421875,
+        "peak_private_gib": 1.1780014038085938,
+        "min_available_ram_gib": 8.518974304199219,
+        "min_available_commit_gib": 20.263473510742188,
+        "min_free_gpu_mib": 5943.0,
+        "max_gpu_c": 32.81
+      },
+      "peak_process_commit_bytes": 1264914432,
+      "peak_job_commit_bytes": 1266122752,
+      "source_review_sha256": "6ff51c9280fba6cb583e96a8cc62056c94cba2330e24232689fa41ea96d3aa8c",
+      "authorization_sha256": "d03f13e32cdc8921817d048818cd3a361ca8c87dd733a252063a6dfe1eaf56ad",
+      "actual_cpu_module_proof": {
+        "status": "observed-cpu-only",
+        "runtime_modules": [
+          "ggml-base.dll",
+          "ggml-cpu-haswell.dll",
+          "ggml.dll",
+          "libomp.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "system_modules": [
+          "advapi32.dll",
+          "bcryptprimitives.dll",
+          "crypt32.dll",
+          "cryptbase.dll",
+          "gdi32.dll",
+          "gdi32full.dll",
+          "imm32.dll",
+          "kernel.appcore.dll",
+          "kernel32.dll",
+          "kernelbase.dll",
+          "msvcp140.dll",
+          "msvcp_win.dll",
+          "msvcrt.dll",
+          "mswsock.dll",
+          "ntdll.dll",
+          "psapi.dll",
+          "rpcrt4.dll",
+          "sechost.dll",
+          "shcore.dll",
+          "shell32.dll",
+          "ucrtbase.dll",
+          "user32.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll",
+          "win32u.dll",
+          "ws2_32.dll"
+        ],
+        "cpu_backends": [
+          "ggml-cpu-haswell.dll"
+        ],
+        "limit": "One owned-process observation, not proof of all future DLL loads."
+      },
+      "history_check_count": 16,
+      "owned_clean_stop": true,
+      "new_monitored_stop": false,
+      "cases": [
+        {
+          "id": "prefill-replay-context-1024-cold",
+          "source_case_id": "context-1024-cold",
+          "original_payload_canonical_sha256": "bcc82a52cd06c4e9c62cb9c2cad2c84488568c4d83fae37363039af1058fcf4e",
+          "whole_original_final_reviewed_by_root": true,
+          "candidate_text_repaired": false,
+          "usage": {
+            "completion_tokens": 149,
+            "prompt_tokens": 1012,
+            "total_tokens": 1161,
+            "prompt_tokens_details": {
+              "cached_tokens": 1
+            }
+          },
+          "native_timings": {
+            "cache_n": 1,
+            "prompt_n": 1011,
+            "prompt_ms": 32929.554,
+            "prompt_per_token_ms": 32.571270029673585,
+            "prompt_per_second": 30.701903827789472,
+            "predicted_n": 149,
+            "predicted_ms": 25824.377,
+            "predicted_per_token_ms": 174.48903378378378,
+            "predicted_per_second": 5.731019183928426
+          },
+          "benchmark": {
+            "wall_seconds": 58.81300000000192,
+            "finish_reason": "stop",
+            "first_event_seconds": 32.98500000000058,
+            "first_content_seconds": 32.98500000000058,
+            "error": null
+          },
+          "count_started_utc": "2026-12-04T20:28:07.454993+00:00",
+          "count_finished_utc": "2026-12-04T20:28:16.102556+00:00",
+          "request_started_utc": "2026-12-04T20:28:16.102556+00:00",
+          "request_finished_utc": "2026-12-04T20:29:16.858523+00:00",
+          "controller_seconds": 60.75,
+          "canonical_dimensions": {
+            "strict_json_object": false,
+            "schema": false,
+            "facts7": null,
+            "source_mappings6": null,
+            "middle_refresh": null,
+            "omitted_history": null
+          },
+          "optional_unchanged_inner_json_diagnostic": {
+            "strict_json_object": true,
+            "schema": true,
+            "facts7": {
+              "passed": 7,
+              "total": 7,
+              "fields": {
+                "service": true,
+                "healthPath": true,
+                "region": true,
+                "retryLimit": true,
+                "enabled": true,
+                "archiveTag": true,
+                "apiKey": true
+              },
+              "type_checks": {
+                "service": true,
+                "healthPath": true,
+                "region": true,
+                "retryLimit": true,
+                "enabled": true,
+                "archiveTag": true,
+                "apiKey": true
+              }
+            },
+            "source_mappings6": {
+              "passed": 5,
+              "total": 6,
+              "fields": {
+                "service": false,
+                "healthPath": true,
+                "region": true,
+                "retryLimit": true,
+                "enabled": true,
+                "archiveTag": true
+              },
+              "actual_file_read_credit": null
+            },
+            "middle_refresh": null,
+            "omitted_history": null
+          },
+          "during_request_sampled_memory": {
+            "samples": 26,
+            "peak_working_set_gib": 4.0804443359375,
+            "peak_private_gib": 1.1767349243164062,
+            "min_available_ram_gib": 8.738746643066406,
+            "min_available_commit_gib": 20.487659454345703,
+            "min_free_gpu_mib": 6068.0,
+            "max_gpu_c": 32.78
+          }
+        },
+        {
+          "id": "prefill-replay-context-4096-cold",
+          "source_case_id": "context-4096-cold",
+          "original_payload_canonical_sha256": "b3dbb71429145aee60e5a99f99f7de87ac54097819b0bb9ed4ee986669439e0b",
+          "whole_original_final_reviewed_by_root": true,
+          "candidate_text_repaired": false,
+          "usage": {
+            "completion_tokens": 149,
+            "prompt_tokens": 4085,
+            "total_tokens": 4234,
+            "prompt_tokens_details": {
+              "cached_tokens": 47
+            }
+          },
+          "native_timings": {
+            "cache_n": 47,
+            "prompt_n": 4038,
+            "prompt_ms": 237455.753,
+            "prompt_per_token_ms": 58.80528801386825,
+            "prompt_per_second": 17.005273399293046,
+            "predicted_n": 149,
+            "predicted_ms": 38264.806,
+            "predicted_per_token_ms": 258.54598648648647,
+            "predicted_per_second": 3.867783884753003
+          },
+          "benchmark": {
+            "wall_seconds": 275.78099999999904,
+            "finish_reason": "stop",
+            "first_event_seconds": 237.51499999999942,
+            "first_content_seconds": 237.51499999999942,
+            "error": null
+          },
+          "count_started_utc": "2026-12-04T20:29:16.860523+00:00",
+          "count_finished_utc": "2026-12-04T20:29:25.248424+00:00",
+          "request_started_utc": "2026-12-04T20:29:25.248424+00:00",
+          "request_finished_utc": "2026-12-04T20:34:03.086909+00:00",
+          "controller_seconds": 277.82800000000134,
+          "canonical_dimensions": {
+            "strict_json_object": false,
+            "schema": false,
+            "facts7": null,
+            "source_mappings6": null,
+            "middle_refresh": null,
+            "omitted_history": null
+          },
+          "optional_unchanged_inner_json_diagnostic": {
+            "strict_json_object": true,
+            "schema": true,
+            "facts7": {
+              "passed": 7,
+              "total": 7,
+              "fields": {
+                "service": true,
+                "healthPath": true,
+                "region": true,
+                "retryLimit": true,
+                "enabled": true,
+                "archiveTag": true,
+                "apiKey": true
+              },
+              "type_checks": {
+                "service": true,
+                "healthPath": true,
+                "region": true,
+                "retryLimit": true,
+                "enabled": true,
+                "archiveTag": true,
+                "apiKey": true
+              }
+            },
+            "source_mappings6": {
+              "passed": 6,
+              "total": 6,
+              "fields": {
+                "service": true,
+                "healthPath": true,
+                "region": true,
+                "retryLimit": true,
+                "enabled": true,
+                "archiveTag": true
+              },
+              "actual_file_read_credit": null
+            },
+            "middle_refresh": null,
+            "omitted_history": null
+          },
+          "during_request_sampled_memory": {
+            "samples": 123,
+            "peak_working_set_gib": 4.08172607421875,
+            "peak_private_gib": 1.1780014038085938,
+            "min_available_ram_gib": 8.639976501464844,
+            "min_available_commit_gib": 20.333919525146484,
+            "min_free_gpu_mib": 6047.0,
+            "max_gpu_c": 32.75
+          }
+        }
+      ]
+    },
+    {
+      "arm": "b64-u64",
+      "actual_native_batch": 64,
+      "actual_native_ubatch": 64,
+      "configured_context_tokens": 16384,
+      "actual_cpu_q8_kv_capacity_bytes": 1140850688,
+      "native_seconds": 333.3899999999994,
+      "load_seconds": 3.389999999999418,
+      "sampled_memory_whole_native": {
+        "samples": 148,
+        "peak_working_set_gib": 4.088710784912109,
+        "peak_private_gib": 1.1872825622558594,
+        "min_available_ram_gib": 8.23733139038086,
+        "min_available_commit_gib": 20.200958251953125,
+        "min_free_gpu_mib": 6008.0,
+        "max_gpu_c": 32.66
+      },
+      "peak_process_commit_bytes": 1274839040,
+      "peak_job_commit_bytes": 1276047360,
+      "source_review_sha256": "f14c83f80db391c47c8935e9597352678d22e7f0654eeb60744019edbe4ece72",
+      "authorization_sha256": "9c9c116c34c3c1ea6d8a59e94ebba45f17500b87d15c6036ae8a425de47e6bb6",
+      "actual_cpu_module_proof": {
+        "status": "observed-cpu-only",
+        "runtime_modules": [
+          "ggml-base.dll",
+          "ggml-cpu-haswell.dll",
+          "ggml.dll",
+          "libomp.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "system_modules": [
+          "advapi32.dll",
+          "bcryptprimitives.dll",
+          "crypt32.dll",
+          "cryptbase.dll",
+          "gdi32.dll",
+          "gdi32full.dll",
+          "imm32.dll",
+          "kernel.appcore.dll",
+          "kernel32.dll",
+          "kernelbase.dll",
+          "msvcp140.dll",
+          "msvcp_win.dll",
+          "msvcrt.dll",
+          "mswsock.dll",
+          "ntdll.dll",
+          "psapi.dll",
+          "rpcrt4.dll",
+          "sechost.dll",
+          "shcore.dll",
+          "shell32.dll",
+          "ucrtbase.dll",
+          "user32.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll",
+          "win32u.dll",
+          "ws2_32.dll"
+        ],
+        "cpu_backends": [
+          "ggml-cpu-haswell.dll"
+        ],
+        "limit": "One owned-process observation, not proof of all future DLL loads."
+      },
+      "history_check_count": 14,
+      "owned_clean_stop": true,
+      "new_monitored_stop": false,
+      "cases": [
+        {
+          "id": "prefill-replay-context-1024-cold",
+          "source_case_id": "context-1024-cold",
+          "original_payload_canonical_sha256": "bcc82a52cd06c4e9c62cb9c2cad2c84488568c4d83fae37363039af1058fcf4e",
+          "whole_original_final_reviewed_by_root": true,
+          "candidate_text_repaired": false,
+          "usage": {
+            "completion_tokens": 149,
+            "prompt_tokens": 1012,
+            "total_tokens": 1161,
+            "prompt_tokens_details": {
+              "cached_tokens": 1
+            }
+          },
+          "native_timings": {
+            "cache_n": 1,
+            "prompt_n": 1011,
+            "prompt_ms": 23722.904,
+            "prompt_per_token_ms": 23.464791295746785,
+            "prompt_per_second": 42.61704216313484,
+            "predicted_n": 149,
+            "predicted_ms": 26554.926,
+            "predicted_per_token_ms": 179.42517567567566,
+            "predicted_per_second": 5.573353885452364
+          },
+          "benchmark": {
+            "wall_seconds": 50.35900000000038,
+            "finish_reason": "stop",
+            "first_event_seconds": 23.795999999998457,
+            "first_content_seconds": 23.795999999998457,
+            "error": null
+          },
+          "count_started_utc": "2026-12-04T20:39:35.517050+00:00",
+          "count_finished_utc": "2026-12-04T20:39:43.924902+00:00",
+          "request_started_utc": "2026-12-04T20:39:43.924902+00:00",
+          "request_finished_utc": "2026-12-04T20:40:36.219520+00:00",
+          "controller_seconds": 52.2970000000023,
+          "canonical_dimensions": {
+            "strict_json_object": false,
+            "schema": false,
+            "facts7": null,
+            "source_mappings6": null,
+            "middle_refresh": null,
+            "omitted_history": null
+          },
+          "optional_unchanged_inner_json_diagnostic": {
+            "strict_json_object": true,
+            "schema": true,
+            "facts7": {
+              "passed": 7,
+              "total": 7,
+              "fields": {
+                "service": true,
+                "healthPath": true,
+                "region": true,
+                "retryLimit": true,
+                "enabled": true,
+                "archiveTag": true,
+                "apiKey": true
+              },
+              "type_checks": {
+                "service": true,
+                "healthPath": true,
+                "region": true,
+                "retryLimit": true,
+                "enabled": true,
+                "archiveTag": true,
+                "apiKey": true
+              }
+            },
+            "source_mappings6": {
+              "passed": 5,
+              "total": 6,
+              "fields": {
+                "service": false,
+                "healthPath": true,
+                "region": true,
+                "retryLimit": true,
+                "enabled": true,
+                "archiveTag": true
+              },
+              "actual_file_read_credit": null
+            },
+            "middle_refresh": null,
+            "omitted_history": null
+          },
+          "during_request_sampled_memory": {
+            "samples": 23,
+            "peak_working_set_gib": 4.086910247802734,
+            "peak_private_gib": 1.1858749389648438,
+            "min_available_ram_gib": 8.638629913330078,
+            "min_available_commit_gib": 20.407276153564453,
+            "min_free_gpu_mib": 6032.0,
+            "max_gpu_c": 32.62
+          }
+        },
+        {
+          "id": "prefill-replay-context-4096-cold",
+          "source_case_id": "context-4096-cold",
+          "original_payload_canonical_sha256": "b3dbb71429145aee60e5a99f99f7de87ac54097819b0bb9ed4ee986669439e0b",
+          "whole_original_final_reviewed_by_root": true,
+          "candidate_text_repaired": false,
+          "usage": {
+            "completion_tokens": 149,
+            "prompt_tokens": 4085,
+            "total_tokens": 4234,
+            "prompt_tokens_details": {
+              "cached_tokens": 47
+            }
+          },
+          "native_timings": {
+            "cache_n": 47,
+            "prompt_n": 4038,
+            "prompt_ms": 187526.758,
+            "prompt_per_token_ms": 46.44050470529965,
+            "prompt_per_second": 21.532927050335932,
+            "predicted_n": 149,
+            "predicted_ms": 38353.72,
+            "predicted_per_token_ms": 259.14675675675676,
+            "predicted_per_second": 3.8588173454882604
+          },
+          "benchmark": {
+            "wall_seconds": 225.95300000000134,
+            "finish_reason": "stop",
+            "first_event_seconds": 187.59400000000096,
+            "first_content_seconds": 187.59400000000096,
+            "error": null
+          },
+          "count_started_utc": "2026-12-04T20:40:36.221019+00:00",
+          "count_finished_utc": "2026-12-04T20:40:44.906068+00:00",
+          "request_started_utc": "2026-12-04T20:40:44.906068+00:00",
+          "request_finished_utc": "2026-12-04T20:44:33.065382+00:00",
+          "controller_seconds": 228.15599999999904,
+          "canonical_dimensions": {
+            "strict_json_object": false,
+            "schema": false,
+            "facts7": null,
+            "source_mappings6": null,
+            "middle_refresh": null,
+            "omitted_history": null
+          },
+          "optional_unchanged_inner_json_diagnostic": {
+            "strict_json_object": true,
+            "schema": true,
+            "facts7": {
+              "passed": 7,
+              "total": 7,
+              "fields": {
+                "service": true,
+                "healthPath": true,
+                "region": true,
+                "retryLimit": true,
+                "enabled": true,
+                "archiveTag": true,
+                "apiKey": true
+              },
+              "type_checks": {
+                "service": true,
+                "healthPath": true,
+                "region": true,
+                "retryLimit": true,
+                "enabled": true,
+                "archiveTag": true,
+                "apiKey": true
+              }
+            },
+            "source_mappings6": {
+              "passed": 6,
+              "total": 6,
+              "fields": {
+                "service": true,
+                "healthPath": true,
+                "region": true,
+                "retryLimit": true,
+                "enabled": true,
+                "archiveTag": true
+              },
+              "actual_file_read_credit": null
+            },
+            "middle_refresh": null,
+            "omitted_history": null
+          },
+          "during_request_sampled_memory": {
+            "samples": 101,
+            "peak_working_set_gib": 4.088710784912109,
+            "peak_private_gib": 1.1872825622558594,
+            "min_available_ram_gib": 8.23733139038086,
+            "min_available_commit_gib": 20.200958251953125,
+            "min_free_gpu_mib": 6008.0,
+            "max_gpu_c": 32.66
+          }
+        }
+      ]
+    },
+    {
+      "arm": "b128-u128",
+      "actual_native_batch": 128,
+      "actual_native_ubatch": 128,
+      "configured_context_tokens": 16384,
+      "actual_cpu_q8_kv_capacity_bytes": 1140850688,
+      "native_seconds": 313.5159999999996,
+      "load_seconds": 2.9690000000009604,
+      "sampled_memory_whole_native": {
+        "samples": 139,
+        "peak_working_set_gib": 4.0975799560546875,
+        "peak_private_gib": 1.1989593505859375,
+        "min_available_ram_gib": 8.23297119140625,
+        "min_available_commit_gib": 20.13089370727539,
+        "min_free_gpu_mib": 5974.0,
+        "max_gpu_c": 32.59
+      },
+      "peak_process_commit_bytes": 1287380992,
+      "peak_job_commit_bytes": 1288642560,
+      "source_review_sha256": "4dca425e062692eec821fc943a8cad81359cda995042213e82f8a07838b3210a",
+      "authorization_sha256": "6f7cbd084ba85e84fcf0f2d674da8ec6425f641b51ff23158ab4775366b456af",
+      "actual_cpu_module_proof": {
+        "status": "observed-cpu-only",
+        "runtime_modules": [
+          "ggml-base.dll",
+          "ggml-cpu-haswell.dll",
+          "ggml.dll",
+          "libomp.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "system_modules": [
+          "advapi32.dll",
+          "bcryptprimitives.dll",
+          "crypt32.dll",
+          "cryptbase.dll",
+          "gdi32.dll",
+          "gdi32full.dll",
+          "imm32.dll",
+          "kernel.appcore.dll",
+          "kernel32.dll",
+          "kernelbase.dll",
+          "msvcp140.dll",
+          "msvcp_win.dll",
+          "msvcrt.dll",
+          "mswsock.dll",
+          "ntdll.dll",
+          "psapi.dll",
+          "rpcrt4.dll",
+          "sechost.dll",
+          "shcore.dll",
+          "shell32.dll",
+          "ucrtbase.dll",
+          "user32.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll",
+          "win32u.dll",
+          "ws2_32.dll"
+        ],
+        "cpu_backends": [
+          "ggml-cpu-haswell.dll"
+        ],
+        "limit": "One owned-process observation, not proof of all future DLL loads."
+      },
+      "history_check_count": 13,
+      "owned_clean_stop": true,
+      "new_monitored_stop": false,
+      "cases": [
+        {
+          "id": "prefill-replay-context-1024-cold",
+          "source_case_id": "context-1024-cold",
+          "original_payload_canonical_sha256": "bcc82a52cd06c4e9c62cb9c2cad2c84488568c4d83fae37363039af1058fcf4e",
+          "whole_original_final_reviewed_by_root": true,
+          "candidate_text_repaired": false,
+          "usage": {
+            "completion_tokens": 149,
+            "prompt_tokens": 1012,
+            "total_tokens": 1161,
+            "prompt_tokens_details": {
+              "cached_tokens": 1
+            }
+          },
+          "native_timings": {
+            "cache_n": 1,
+            "prompt_n": 1011,
+            "prompt_ms": 21337.208,
+            "prompt_per_token_ms": 21.105052423343224,
+            "prompt_per_second": 47.382019240755405,
+            "predicted_n": 149,
+            "predicted_ms": 26367.816,
+            "predicted_per_token_ms": 178.16091891891892,
+            "predicted_per_second": 5.612903245380657
+          },
+          "benchmark": {
+            "wall_seconds": 47.76599999999962,
+            "finish_reason": "stop",
+            "first_event_seconds": 21.39099999999962,
+            "first_content_seconds": 21.39099999999962,
+            "error": null
+          },
+          "count_started_utc": "2026-12-04T20:46:42.720201+00:00",
+          "count_finished_utc": "2026-12-04T20:46:51.137032+00:00",
+          "request_started_utc": "2026-12-04T20:46:51.137032+00:00",
+          "request_finished_utc": "2026-12-04T20:47:40.950862+00:00",
+          "controller_seconds": 49.79599999999846,
+          "canonical_dimensions": {
+            "strict_json_object": false,
+            "schema": false,
+            "facts7": null,
+            "source_mappings6": null,
+            "middle_refresh": null,
+            "omitted_history": null
+          },
+          "optional_unchanged_inner_json_diagnostic": {
+            "strict_json_object": true,
+            "schema": true,
+            "facts7": {
+              "passed": 7,
+              "total": 7,
+              "fields": {
+                "service": true,
+                "healthPath": true,
+                "region": true,
+                "retryLimit": true,
+                "enabled": true,
+                "archiveTag": true,
+                "apiKey": true
+              },
+              "type_checks": {
+                "service": true,
+                "healthPath": true,
+                "region": true,
+                "retryLimit": true,
+                "enabled": true,
+                "archiveTag": true,
+                "apiKey": true
+              }
+            },
+            "source_mappings6": {
+              "passed": 5,
+              "total": 6,
+              "fields": {
+                "service": false,
+                "healthPath": true,
+                "region": true,
+                "retryLimit": true,
+                "enabled": true,
+                "archiveTag": true
+              },
+              "actual_file_read_credit": null
+            },
+            "middle_refresh": null,
+            "omitted_history": null
+          },
+          "during_request_sampled_memory": {
+            "samples": 22,
+            "peak_working_set_gib": 4.095619201660156,
+            "peak_private_gib": 1.1977996826171875,
+            "min_available_ram_gib": 8.53000259399414,
+            "min_available_commit_gib": 20.354026794433594,
+            "min_free_gpu_mib": 6004.0,
+            "max_gpu_c": 32.59
+          }
+        },
+        {
+          "id": "prefill-replay-context-4096-cold",
+          "source_case_id": "context-4096-cold",
+          "original_payload_canonical_sha256": "b3dbb71429145aee60e5a99f99f7de87ac54097819b0bb9ed4ee986669439e0b",
+          "whole_original_final_reviewed_by_root": true,
+          "candidate_text_repaired": false,
+          "usage": {
+            "completion_tokens": 149,
+            "prompt_tokens": 4085,
+            "total_tokens": 4234,
+            "prompt_tokens_details": {
+              "cached_tokens": 47
+            }
+          },
+          "native_timings": {
+            "cache_n": 47,
+            "prompt_n": 4038,
+            "prompt_ms": 171524.175,
+            "prompt_per_token_ms": 42.477507429420506,
+            "prompt_per_second": 23.541870992820694,
+            "predicted_n": 149,
+            "predicted_ms": 36750.791,
+            "predicted_per_token_ms": 248.3161554054054,
+            "predicted_per_second": 4.027124205299418
+          },
+          "benchmark": {
+            "wall_seconds": 208.35900000000038,
+            "finish_reason": "stop",
+            "first_event_seconds": 171.60900000000038,
+            "first_content_seconds": 171.60900000000038,
+            "error": null
+          },
+          "count_started_utc": "2026-12-04T20:47:40.952361+00:00",
+          "count_finished_utc": "2026-12-04T20:47:49.671628+00:00",
+          "request_started_utc": "2026-12-04T20:47:49.671628+00:00",
+          "request_finished_utc": "2026-12-04T20:51:20.149669+00:00",
+          "controller_seconds": 210.46900000000096,
+          "canonical_dimensions": {
+            "strict_json_object": false,
+            "schema": false,
+            "facts7": null,
+            "source_mappings6": null,
+            "middle_refresh": null,
+            "omitted_history": null
+          },
+          "optional_unchanged_inner_json_diagnostic": {
+            "strict_json_object": true,
+            "schema": true,
+            "facts7": {
+              "passed": 7,
+              "total": 7,
+              "fields": {
+                "service": true,
+                "healthPath": true,
+                "region": true,
+                "retryLimit": true,
+                "enabled": true,
+                "archiveTag": true,
+                "apiKey": true
+              },
+              "type_checks": {
+                "service": true,
+                "healthPath": true,
+                "region": true,
+                "retryLimit": true,
+                "enabled": true,
+                "archiveTag": true,
+                "apiKey": true
+              }
+            },
+            "source_mappings6": {
+              "passed": 6,
+              "total": 6,
+              "fields": {
+                "service": true,
+                "healthPath": true,
+                "region": true,
+                "retryLimit": true,
+                "enabled": true,
+                "archiveTag": true
+              },
+              "actual_file_read_credit": null
+            },
+            "middle_refresh": null,
+            "omitted_history": null
+          },
+          "during_request_sampled_memory": {
+            "samples": 93,
+            "peak_working_set_gib": 4.0975799560546875,
+            "peak_private_gib": 1.1989593505859375,
+            "min_available_ram_gib": 8.23297119140625,
+            "min_available_commit_gib": 20.13089370727539,
+            "min_free_gpu_mib": 5974.0,
+            "max_gpu_c": 32.56
+          }
+        }
+      ]
+    }
+  ],
+  "evidence_sha256": {
+    "local-data/2026-12-03-autonomous/phi47-prefill-source-inputs-bound-root-an-a.json": "f38c81118b114ee409dab54c6a798a2d7b6fb209ef8c945f6118dd50ddadb4ac",
+    "local-data/2026-12-02-expansion/export_context_ladder_reviewed.py": "c76f3f419c6d388f134d9fb174789cd7e0b2d4115f999de97919fb69fb33eed5",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a/prefill-replay-context-1024-cold.request.json": "956bdbb2ea66084cf83a026be68208c5e6289fb725c54f75c4a1f9bea995295f",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a/prefill-replay-context-1024-cold.response.json": "8818df6e0933e9d385f81aa66c741cee63ff016fc7bee962544cde56d9d306d0",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a/prefill-replay-context-1024-cold.input.json": "02e606a69299dc4dca8a82aa76a8db69e31db12f1b91bbcebd1d9484929be2a5",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a/prefill-replay-context-1024-cold.delivery.json": "dddefcd301e3f89cb4c6973ced2bef8a2ca3df9e09972540a8cb519c4f2e8765",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a/prefill-replay-context-4096-cold.request.json": "fb7cfcc52b4309361fb7d661c7853475c648484f7400450b4fb83949c8551bc1",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a/prefill-replay-context-4096-cold.response.json": "e207c31ddbcc065789c6edd680a581425d29bd6da5644fd59f6b9f42678258b3",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a/prefill-replay-context-4096-cold.input.json": "b65ad296f3cb08b638ab7c36381d1b010c728f729905972faf5bf0316e1c46dd",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a/prefill-replay-context-4096-cold.delivery.json": "955cafbeb9fa34b28656c552bb2d4b6b2e6d77c6b7ee7242127bb7fbdbaaf96c",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a/qualification.json": "aeeb75d374f7b650f0f0477d3735e9780b1e3d3327e7f946fd32d32588c6dfeb",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a/fixed-action.json": "402081e10827ec85b3685c74a24060e1746650c02cd56df688d30bbe944c54f0",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a/native/receipt.json": "2e92eb4d89eadabe15f8f903aab6c3287c7a746cce477ef57f5df85ff701bd18",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a/native/process.log": "f963774fb010b05325249f232ed417be98a29f841f660b7c05b6e5048272c49f",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a/memory.jsonl": "c6a1e16bcd8037f185769a4379c29deb2e0508872501888cbdffe02e8969acaa",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a/module-observations.jsonl": "736ee553f40802bf262d228744ab6d8506e1737374f41380fc75646602cbc65c",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a-history/check-000-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a-history/check-001-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a-history/check-002-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a-history/check-003-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a-history/check-004-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a-history/check-005-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a-history/check-006-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a-history/check-007-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a-history/check-008-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a-history/check-009-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a-history/check-010-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a-history/check-011-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a-history/check-012-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a-history/check-013-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a-history/check-014-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b16-u16-run-root-an-a-history/check-015-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a/prefill-replay-context-1024-cold.request.json": "7f2a9cae83baf63fd45806aae690e3c36251294f89edf890e878612524749d4c",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a/prefill-replay-context-1024-cold.response.json": "15bdc1e225dc339d7d28ab89353249d30bfb4887179a57c3c5f745acc1488c60",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a/prefill-replay-context-1024-cold.input.json": "02e606a69299dc4dca8a82aa76a8db69e31db12f1b91bbcebd1d9484929be2a5",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a/prefill-replay-context-1024-cold.delivery.json": "06f8e3892bd3ee9f397b1e683fbc3e2d334a9355ec2df4e54884ab6dd39925ab",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a/prefill-replay-context-4096-cold.request.json": "566a67999bdd1f1f9b6d47a4083aa2f85726655da459236ae54117eabdc07112",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a/prefill-replay-context-4096-cold.response.json": "2bbe838abe2d2f9f49e37d96be7a7f79dcf41bd40e91aa07b7b03dd6e825ef49",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a/prefill-replay-context-4096-cold.input.json": "b65ad296f3cb08b638ab7c36381d1b010c728f729905972faf5bf0316e1c46dd",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a/prefill-replay-context-4096-cold.delivery.json": "f578e0a407322112a90cd93e9666b3d98a10a7e7693abcbd0a7516fc7604e627",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a/qualification.json": "e1979db270a3391cc8be8b05669b4f5c47f639e7e138d83d98efaf5cff73fc9d",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a/fixed-action.json": "8f57d5c1e9501e1a2a1694f8e589170944fbf95949b2a619f3f7a621df35ef60",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a/native/receipt.json": "746c40b0e10cf5399a04d2dad401db1aa4770ec0a5339426a8ed0a5a1d408c14",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a/native/process.log": "005845bd6f1d28f0ec250d2b2924cddc488e9f014c1aaa4f15d944c6c1aeea22",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a/memory.jsonl": "c1040570ee829cc34e0c76380a94e66bd3d5979d6c7e4a54115e31a955e56d6e",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a/module-observations.jsonl": "ee3b73892c8d0ba2465868e7067425dc3b0978872d15a87b3035533f9df3abeb",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a-history/check-000-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a-history/check-001-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a-history/check-002-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a-history/check-003-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a-history/check-004-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a-history/check-005-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a-history/check-006-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a-history/check-007-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a-history/check-008-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a-history/check-009-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a-history/check-010-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a-history/check-011-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a-history/check-012-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b64-u64-run-root-an-a-history/check-013-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a/prefill-replay-context-1024-cold.request.json": "099d36ab0062fcbbeac7c0f95891fefd1e41392d085f5c7b690e4419d5661565",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a/prefill-replay-context-1024-cold.response.json": "38836a40873430c1d61466b2905a3ad483397a981103b499a336e8188d4e2331",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a/prefill-replay-context-1024-cold.input.json": "02e606a69299dc4dca8a82aa76a8db69e31db12f1b91bbcebd1d9484929be2a5",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a/prefill-replay-context-1024-cold.delivery.json": "ef426042f5c0b686180030cd938b9cd9c2b259a0eb825ac6562d4d621aa41f85",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a/prefill-replay-context-4096-cold.request.json": "438edb24e6b8349606080663d5477f90f87a564ec5a91902a02442649249de64",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a/prefill-replay-context-4096-cold.response.json": "7f22518edcde5a151977ff7f8ee5207620ca453b7be8c6dc13794f3f3bf0db79",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a/prefill-replay-context-4096-cold.input.json": "b65ad296f3cb08b638ab7c36381d1b010c728f729905972faf5bf0316e1c46dd",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a/prefill-replay-context-4096-cold.delivery.json": "5ba58d59ff7c01baae0f4f3b4bf30c5664999795969e3f549d351d0e267252db",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a/qualification.json": "bd44d6cc9dbe7b6166b44c6fb26ac073241aedc8f777de09126b14314fe55a83",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a/fixed-action.json": "32aa572722cfbb6bff837a3d1d2f09a419a8e9a2c178e04a0a547e2c6dd737e2",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a/native/receipt.json": "f09f47ea29457df4414a9f6451382e2d6d80ac08adba8c4d56a995391de77bf3",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a/native/process.log": "52dbd61c37171ddd7462022a564eca15d7858067adb13dda1e7bb43e6140a746",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a/memory.jsonl": "a7de2b1ae0bb2d8c5f89476441befee7c83b35f0be05fe6c48a68f4f47434c70",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a/module-observations.jsonl": "fc736704bcc18b4e454f67a8ccf87169e3f16342a78a544922901e5e908d1fb2",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a-history/check-000-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a-history/check-001-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a-history/check-002-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a-history/check-003-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a-history/check-004-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a-history/check-005-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a-history/check-006-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a-history/check-007-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a-history/check-008-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a-history/check-009-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a-history/check-010-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a-history/check-011-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-prefill-b128-u128-run-root-an-a-history/check-012-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437"
+  },
+  "original_ladder_latency_used_as_matched_baseline": false,
+  "ordered_single_run_per_arm": true,
+  "randomized_repeats": false,
+  "physical_kv_used_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "actual_file_reads_claimed": false,
+  "live_ide_pass_claimed": false,
+  "additional_observed_trained_models": 0,
+  "expanded_checklist_complete": false,
+  "incident_fixed": false,
+  "gpu_testing_authorized": false,
+  "full_context_ladder_score": null,
+  "timing_limit": "Ordered desktop diagnostics, one pair per arm; no randomized causal/general speed claim. Each case separately grades canonical format and unchanged inner diagnostics."
+}

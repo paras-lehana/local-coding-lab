@@ -1,6 +1,18 @@
 # Local Coding Lab
 
-**Latest measured candidate:** [LFM2.5-1.2B Instruct Q6](docs/tasks/2026-12-04-lfm25-12b/2026-12-04-lfm25-12b-v0.13.11.md)
+**Latest reviewed candidate:** [Phi-4-mini Q4/Q6/Q8](docs/tasks/2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md),
+response-observed identity28of52;24unobserved and zero expanded checklists complete.
+GPU execution delivers one merge answer in2.187s but still fails one of8checks;
+normal editor file discovery and unchanged code fail. A later correct supplied-
+history reply uses client resend after restart, not surviving KV. Precision
+diagnostics stay separate from frozen results. Nine report areas are reviewed;
+inactive Q6/Q8 are exact-file retired, with Q4/evidence/runtime pins preserved.
+**Next candidate:** [official Qwen3-8B Q4_K_M](docs/tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md)
+is downloaded/full-hash verified with its own399-tensor header. Native
+qualification, actual instruction files, coding, context and editor checks
+remain pending; the acquisition adds no response-observed identity.
+
+**Earlier candidate checkpoint:** [LFM2.5-1.2B Instruct Q6](docs/tasks/2026-12-04-lfm25-12b/2026-12-04-lfm25-12b-v0.13.11.md)
 is response-observed identity **27 of 52** (25 unobserved; no expanded checklist
 complete). CPU greeting takes 0.797s; a 1,001-token inline question returns all
 seven facts but only four of six exact citations, with two citation-type errors.

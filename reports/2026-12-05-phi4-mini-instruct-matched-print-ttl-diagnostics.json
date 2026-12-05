@@ -1,0 +1,145 @@
+{
+  "schema": "phi47-matched-print-ttl-diagnostics-v1",
+  "trained_checkpoint": "microsoft/Phi-4-mini-instruct",
+  "rows": [
+    {
+      "quant": "q4",
+      "artifact": {
+        "repo": "unsloth/Phi-4-mini-instruct-GGUF",
+        "revision": "78eb92a46fc37e6b524df991ed9aca9bc6aa7b80",
+        "filename": "Phi-4-mini-instruct-Q4_K_M.gguf",
+        "bytes": 2491874272,
+        "sha256": "88c00229914083cd112853aab84ed51b87bdf6b9ce42f532d8c85c7c63b1730a"
+      },
+      "source_sha256": "b77bce0967593aaf4bfbb9934d19339e0c1fc7872056bed4f5a3b7936fb18617",
+      "frozen_original": {
+        "checks_passed": 0,
+        "checks_reached": 1,
+        "expected_behavior_checks": 34,
+        "task_pass": false,
+        "all_frozen_checks_reached": false,
+        "result_kind": "compile-load-screen",
+        "unreached_behavior_checks": 34
+      },
+      "matched_print_diagnostic": {
+        "status": "measured",
+        "canonical_frozen_grade": false,
+        "candidate_repaired": false,
+        "frozen_grade_overwritten": false,
+        "namespace_probe_pass": true,
+        "grade": {
+          "checks_passed": 33,
+          "checks_reached": 34,
+          "expected_behavior_checks": 34,
+          "task_pass": false,
+          "all_frozen_checks_reached": true,
+          "result_kind": "matched-print-behavior-checks"
+        }
+      }
+    },
+    {
+      "quant": "q6",
+      "artifact": {
+        "repo": "unsloth/Phi-4-mini-instruct-GGUF",
+        "revision": "78eb92a46fc37e6b524df991ed9aca9bc6aa7b80",
+        "filename": "Phi-4-mini-instruct-Q6_K.gguf",
+        "bytes": 3155622880,
+        "sha256": "72b8446a3db55617950bef48d296659050867cca41bd7a7be4622010c9589400"
+      },
+      "source_sha256": "946641fc56280aae85936b69d55199df2924964e081ca4132de910104a50a06d",
+      "frozen_original": {
+        "checks_passed": 0,
+        "checks_reached": 1,
+        "expected_behavior_checks": 34,
+        "task_pass": false,
+        "all_frozen_checks_reached": false,
+        "result_kind": "compile-load-screen",
+        "unreached_behavior_checks": 34
+      },
+      "matched_print_diagnostic": {
+        "status": "measured",
+        "canonical_frozen_grade": false,
+        "candidate_repaired": false,
+        "frozen_grade_overwritten": false,
+        "namespace_probe_pass": true,
+        "grade": {
+          "checks_passed": 4,
+          "checks_reached": 34,
+          "expected_behavior_checks": 34,
+          "task_pass": false,
+          "all_frozen_checks_reached": true,
+          "result_kind": "matched-print-behavior-checks"
+        }
+      }
+    },
+    {
+      "quant": "q8",
+      "artifact": {
+        "repo": "unsloth/Phi-4-mini-instruct-GGUF",
+        "revision": "78eb92a46fc37e6b524df991ed9aca9bc6aa7b80",
+        "filename": "Phi-4-mini-instruct.Q8_0.gguf",
+        "bytes": 4084611040,
+        "sha256": "26188c6050d525376a88b04514c236c5e28a36730f1e936f2a00314212b7ba42"
+      },
+      "source_sha256": "9370f2ecd53cb353a747e49c1ed7eb13aa545c348447900c964e258997ad4470",
+      "frozen_original": {
+        "checks_passed": 8,
+        "checks_reached": 34,
+        "expected_behavior_checks": 34,
+        "task_pass": false,
+        "all_frozen_checks_reached": true,
+        "result_kind": "frozen-behavior-checks",
+        "unreached_behavior_checks": 0
+      },
+      "matched_print_diagnostic": {
+        "status": "measured",
+        "canonical_frozen_grade": false,
+        "candidate_repaired": false,
+        "frozen_grade_overwritten": false,
+        "namespace_probe_pass": true,
+        "grade": {
+          "checks_passed": 8,
+          "checks_reached": 34,
+          "expected_behavior_checks": 34,
+          "task_pass": false,
+          "all_frozen_checks_reached": true,
+          "result_kind": "matched-print-behavior-checks"
+        }
+      }
+    }
+  ],
+  "original_evaluator_sha256": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+  "matched_diagnostic_evaluator_sha256": "67869222e87f0b6e42048bc6fe44e005d83a13bfd24a96b1a57a677747c6c7cf",
+  "unchanged_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "isolation_limits": {
+    "address_space_mib": 768,
+    "cpu_seconds": 20,
+    "wall_seconds": 40
+  },
+  "native_request_equal_excluding_model": true,
+  "ttl_question_body_sha256": "98d1325e8afb49640d624f9495aa91e7df3859b578e84e8aaf6a234af9c21348",
+  "source_evidence_sha256": {
+    "native_ttl_precision": "06463d5959c4f801c6f1155fda590866889bd9eda1a46370a8278bce8a1e7ee1",
+    "q4_print": "6260c2cb08d15653f09928dc955bbd7fb1b7add34da5af8a6da1c1a296849861",
+    "q8:diagnostic-grade.json": "bdc0de9035377adb668eb1e8127e4a2d57f0fa04cc1dc8e3851fab75b38b3213",
+    "q8:diagnostic-review.json": "d83aa8d7c7e2193174a4afe6ece2119b3ed32930ca179e4a2f4aef131b4481bd",
+    "q8:outcome.json": "eb728a06ad7d79bf262d4f87fbe76674b35e0d9254115d99fb2b4bf1ce01d1f1",
+    "q8:probe.json": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+    "q8:evaluate_phi_print.py": "67869222e87f0b6e42048bc6fe44e005d83a13bfd24a96b1a57a677747c6c7cf",
+    "q8:selected-response.json": "29ab8c788e341ce01955d557f782e4e7aedc9990ac69823751d3741987729483"
+  },
+  "additional_trained_identities": 0,
+  "expanded_checklist_complete": false,
+  "overall_twelve_task_score": null,
+  "pooled_check_score": null,
+  "weighted_campaign_score": null,
+  "quantizer_input_numerical_parity_verified": false,
+  "precision_quality_gain_proved": false,
+  "limitations": [
+    "Separate post-review print/stdout evaluator control; frozen results remain unchanged.",
+    "Compile/load screen counts are not execution of the 34 unreached behavior checks.",
+    "Serial single responses and one task do not establish a general quant ranking.",
+    "Q4 uses correct >= expiry comparison; trace12 expected7 but got MISSING. Source also retains expired entries; this report does not isolate the trace root cause."
+  ],
+  "export_review_sha256": "02950a3c40f981ccd755b589d9a7c3931c02c0b6249848d7ae6fcad04635523e"
+}

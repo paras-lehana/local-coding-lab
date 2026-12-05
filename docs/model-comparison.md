@@ -1,5 +1,68 @@
 # Current model comparison
 
+**5 December: Phi final measured disposition; no promotion.** All9report areas
+are reviewed in the [model record](tasks/2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md),
+with expanded coverage incomplete. Quantizations/settings remain one identity.
+
+| Phi observation | Measured result | Limit |
+|---|---|---|
+| [Same print-enabled TTL evaluator](../reports/2026-12-05-phi4-mini-instruct-matched-print-ttl-diagnostics.json) | Q4/Q6/Q8=33/34,4/34,8/34; all whole tasks fail | Frozen Q4/Q6 load screens0/1 leave34behavior checks unreached; Q8frozen8/34 stays unchanged. Q4 `>=` is correct; trace12cause is not isolated. |
+| [Q4 selected CPU code](../reports/2026-12-05-phi4-mini-instruct-q4-selected-coding.json) versus [Q8](../reports/2026-12-05-phi4-mini-instruct-q8-selected-coding.json) | JS7/8vs1/8; SQL0/20both; TS9/26strict compile pass vs20/26strict compile fail | All whole tasks fail; no monotonic quant winner or matched full12score. |
+| [Q4 CUDA merge](../reports/2026-12-05-phi4-mini-instruct-gpu-cpu-js-merge.json) | 2.187s wire/.328s first content,124in315out,168.724native tok/s;7/8checks | Primitive-array bug persists. CPU/GPU source texts and serving conditions differ; this is not a pure KV comparison. |
+| [Actual normal Continue/code/freshness](../reports/2026-12-05-phi4-mini-instruct-normal-editor-and-freshness.json) | READY delivered; I02zero tools/invented access. E exact code raises NameError before6groups. F correctly returns current2/0, old1/3 and earlier marker | E episode incomplete/unscored. F181.734s/1843in81out/0cached after restart proves resent client history, not surviving KV or actual file reads. |
+
+Q4/Q8 supplied-context finals match; fixed CPU272MiB/GPU272MiB q8 cache and
+CPU16K1088MiB are allocations, not occupied KV growth. The longer Q6 trial
+delivers actual1K/4K/8K but nominal12Kdeadlines; later variants remain unrun.
+All8Indic questions have split-condition diagnostic coverage; no matched full8
+or independent human validation. Reliable source-use, full12precision, successful
+12K+, physical KV growth and a complete live edit/freshness workflow remain gaps.
+Wider Cartesian arms are deferred/not-tried for these semantic/source/native
+context prerequisites, not marked complete. [Exact Q6/Q8 retirement](../reports/2026-12-05-phi4-mini-q6-q8-storage-retirement.json)
+is complete; keep Q4 inactive. [Official M32 Qwen3-8B](tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md) is downloaded/full-hash
+verified for a distinct8B dense native thinking/tool-template comparison;
+actual inference, fit and better coding remain unproved at this cutoff.
+
+**Earlier5December checkpoint (superseded above):** [Phi Q4/Q8 CPU4K replay](../reports/2026-12-05-phi4-mini-instruct-q4-q8-cpu4k-context-replay.json)
+uses identical requests except model identity and produces identical final text
+for all four variants. Cold/repeat/edit wire times are51.109/22.328/40.469s for
+Q4 and69.187/33.531/56.750s for Q8; omission1.140/1.563s. Both fail strict JSON
+on the three fenced answers; separate extracted facts7/7 and mappings6/6 remain
+diagnostics. Both answer UNKNOWN to the isolated omission. Higher precision
+shows no gain on this small probe; serial desktop timings are not randomized.
+Q8's frozen TTL8/34 still fails the task. Other coding precision work continues.
+
+[Q4 CUDA33 with CPU KV](../reports/2026-12-05-phi4-mini-instruct-q4-cuda33-cpuq8-hi.json)
+now qualifies:2368.57MiBGPUweights,480.81MiBCPUembedding,272MiBCPUq8KV, one hi
+0.703swire/20.077native tok/s. This is not code quality or general throughput.
+Clean owned stop/no new monitored event; preceding infrastructure failures are
+preserved. Actual owned software editor qualifies, but two native attempts stop
+before HTTP on an unexpected second Job PID. No live model UI pass is claimed.
+CPU/GPU KV comparison and diagnosis continue; no Phi promotion or new identity.
+
+**4December20:52UTC:** [Matched Phi prefill comparison](../reports/2026-12-04-phi4-mini-instruct-q6-matched-prefill-batches.json)
+completes all three native batch/microbatch arms16/16,64/64and128/128 with
+identical1K/4K request bodies. Whole wire times are58.813/275.781s,
+50.359/225.953s and47.766/208.359s respectively. Final texts are unchanged:
+strict JSON fails every answer; optional inner facts7/7, paths5/6and6/6.
+This is a useful ordered timing diagnostic, not an accuracy gain or randomized
+performance claim. All own stops are clean with no new monitored stop. Q6
+matched baseline coding, Q4/Q8 precision and normal GUI checks remain active;
+no extra trained identity, expanded-complete model or GPU qualification.
+
+**4December20:27UTC continuation:** [Phi static16K RAM-KV](../reports/2026-12-04-phi4-mini-instruct-q6-static16k-partial-long-input.json)
+delivers1012/4085/8182input-token answers in60.656/263.625/739s. All fail the
+strict JSON contract; optional unchanged inner diagnostics retain7/7facts
+with5/6,6/6,0/6literal source paths. Nominal12Kreaches the shared action/request
+deadline; repeat/edit/omitted remain unrun. CPUq8KV1088MiB is fixed allocation,
+not measured physical growth. Source-read contention is documented without
+inventing case alignment or causal slowdown. Raw owned CPU-module observations
+validate despite an absent summary field; owned cleanup is proved, no new stop.
+Matched exact-input batch16/64/128prefill controls are next; first baseline
+is collecting. Canonical ledger remains804configs/669seals; the23row tuning/Indic
+mapper passes15controls103.152s but is not adopted. No new trained identity,
+expanded-complete model, GPU qualification or normal-editor model pass.
+
 **4December19:40UTC checkpoint, work continues:** the
 [current matrix](experiment-matrix.md) now has104groups/804configurations/
 669sealed attempts,153metrics/32dimensions/227columns. All old rows/seals,

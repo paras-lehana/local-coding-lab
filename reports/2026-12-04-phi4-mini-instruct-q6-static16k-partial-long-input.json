@@ -1,0 +1,484 @@
+{
+  "schema": "phi47-static16k-partial-long-input-v1",
+  "model_id": "phi4-mini-instruct-q6",
+  "configured_context_tokens": 16384,
+  "actual_cpu_q8_kv_capacity_bytes": 1140850688,
+  "weights_device": "CPU",
+  "kv_device": "CPU",
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "threads": 4,
+  "threads_batch": 4,
+  "batch": 16,
+  "ubatch": 16,
+  "working_set_cap_gib": 5.5,
+  "native_process_and_job_commit_cap_bytes": 2147483648,
+  "whole_job_seconds": 1800,
+  "action_phase_seconds": 1600,
+  "per_request_ceiling_seconds": 1200,
+  "max_output_tokens": 256,
+  "request_cache_flags": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+  ],
+  "overall_status": "incomplete-deadline",
+  "completed_case_count": 3,
+  "planned_case_count": 7,
+  "rows": [
+    {
+      "id": "context-1024-cold",
+      "complete": true,
+      "input_tokens": 1012,
+      "output_tokens": 149,
+      "native_timings": {
+        "cache_n": 1,
+        "prompt_n": 1011,
+        "prompt_ms": 34378.32,
+        "prompt_per_token_ms": 34.00427299703264,
+        "prompt_per_second": 29.408068806154578,
+        "predicted_n": 149,
+        "predicted_ms": 26230.552,
+        "predicted_per_token_ms": 177.23345945945945,
+        "predicted_per_second": 5.642275465647844
+      },
+      "benchmark": {
+        "wall_seconds": 60.65599999999904,
+        "finish_reason": "stop",
+        "first_event_seconds": 34.42099999999846,
+        "first_content_seconds": 34.42099999999846,
+        "error": null
+      },
+      "prepare_seconds": 70.79699999999866,
+      "controller_case_seconds": 62.81200000000172,
+      "strict_frozen_dimensions": {
+        "strict_json_object": false,
+        "schema": false,
+        "facts7": null,
+        "source_mappings6": null,
+        "middle_refresh": null,
+        "omitted_history": null
+      },
+      "optional_inner_fence_diagnostic": {
+        "root_whole_original_final_reviewed": true,
+        "candidate_text_repaired": false,
+        "extraction": "explicit full JSON fence0; canonical failure retained",
+        "dimensions": {
+          "strict_json_object": true,
+          "schema": true,
+          "facts7": {
+            "passed": 7,
+            "total": 7,
+            "fields": {
+              "service": true,
+              "healthPath": true,
+              "region": true,
+              "retryLimit": true,
+              "enabled": true,
+              "archiveTag": true,
+              "apiKey": true
+            },
+            "type_checks": {
+              "service": true,
+              "healthPath": true,
+              "region": true,
+              "retryLimit": true,
+              "enabled": true,
+              "archiveTag": true,
+              "apiKey": true
+            }
+          },
+          "source_mappings6": {
+            "passed": 5,
+            "total": 6,
+            "fields": {
+              "service": false,
+              "healthPath": true,
+              "region": true,
+              "retryLimit": true,
+              "enabled": true,
+              "archiveTag": true
+            },
+            "actual_file_read_credit": null
+          },
+          "middle_refresh": null,
+          "omitted_history": null
+        }
+      },
+      "during_case_memory": {
+        "samples": 28,
+        "peak_working_set_gib": 4.0804595947265625,
+        "peak_private_gib": 1.1769027709960938,
+        "min_available_ram_gib": 8.629112243652344,
+        "min_available_commit_gib": 20.11794662475586,
+        "min_free_gpu_mib": 6022.0,
+        "max_gpu_c": 32.94
+      }
+    },
+    {
+      "id": "context-4096-cold",
+      "complete": true,
+      "input_tokens": 4085,
+      "output_tokens": 149,
+      "native_timings": {
+        "cache_n": 47,
+        "prompt_n": 4038,
+        "prompt_ms": 226187.817,
+        "prompt_per_token_ms": 56.01481352154532,
+        "prompt_per_second": 17.852420406886903,
+        "predicted_n": 149,
+        "predicted_ms": 37307.843,
+        "predicted_per_token_ms": 252.08002027027027,
+        "predicted_per_second": 3.9669942858931835
+      },
+      "benchmark": {
+        "wall_seconds": 263.625,
+        "finish_reason": "stop",
+        "first_event_seconds": 226.31200000000172,
+        "first_content_seconds": 226.31200000000172,
+        "error": null
+      },
+      "prepare_seconds": 88.79699999999866,
+      "controller_case_seconds": 265.65599999999904,
+      "strict_frozen_dimensions": {
+        "strict_json_object": false,
+        "schema": false,
+        "facts7": null,
+        "source_mappings6": null,
+        "middle_refresh": null,
+        "omitted_history": null
+      },
+      "optional_inner_fence_diagnostic": {
+        "root_whole_original_final_reviewed": true,
+        "candidate_text_repaired": false,
+        "extraction": "explicit full JSON fence0; canonical failure retained",
+        "dimensions": {
+          "strict_json_object": true,
+          "schema": true,
+          "facts7": {
+            "passed": 7,
+            "total": 7,
+            "fields": {
+              "service": true,
+              "healthPath": true,
+              "region": true,
+              "retryLimit": true,
+              "enabled": true,
+              "archiveTag": true,
+              "apiKey": true
+            },
+            "type_checks": {
+              "service": true,
+              "healthPath": true,
+              "region": true,
+              "retryLimit": true,
+              "enabled": true,
+              "archiveTag": true,
+              "apiKey": true
+            }
+          },
+          "source_mappings6": {
+            "passed": 6,
+            "total": 6,
+            "fields": {
+              "service": true,
+              "healthPath": true,
+              "region": true,
+              "retryLimit": true,
+              "enabled": true,
+              "archiveTag": true
+            },
+            "actual_file_read_credit": null
+          },
+          "middle_refresh": null,
+          "omitted_history": null
+        }
+      },
+      "during_case_memory": {
+        "samples": 117,
+        "peak_working_set_gib": 4.081836700439453,
+        "peak_private_gib": 1.1780624389648438,
+        "min_available_ram_gib": 8.912578582763672,
+        "min_available_commit_gib": 20.51456069946289,
+        "min_free_gpu_mib": 5996.0,
+        "max_gpu_c": 32.84
+      }
+    },
+    {
+      "id": "context-8192-cold",
+      "complete": true,
+      "input_tokens": 8182,
+      "output_tokens": 134,
+      "native_timings": {
+        "cache_n": 200,
+        "prompt_n": 7982,
+        "prompt_ms": 692761.118,
+        "prompt_per_token_ms": 86.7904181909296,
+        "prompt_per_second": 11.52200923608995,
+        "predicted_n": 134,
+        "predicted_ms": 46147.479,
+        "predicted_per_token_ms": 346.97352631578946,
+        "predicted_per_second": 2.8820642618419092
+      },
+      "benchmark": {
+        "wall_seconds": 739.0,
+        "finish_reason": "stop",
+        "first_event_seconds": 692.8430000000008,
+        "first_content_seconds": 692.8430000000008,
+        "error": null
+      },
+      "prepare_seconds": 96.20400000000154,
+      "controller_case_seconds": 741.0,
+      "strict_frozen_dimensions": {
+        "strict_json_object": false,
+        "schema": false,
+        "facts7": null,
+        "source_mappings6": null,
+        "middle_refresh": null,
+        "omitted_history": null
+      },
+      "optional_inner_fence_diagnostic": {
+        "root_whole_original_final_reviewed": true,
+        "candidate_text_repaired": false,
+        "extraction": "explicit full JSON fence0; canonical failure retained",
+        "dimensions": {
+          "strict_json_object": true,
+          "schema": false,
+          "facts7": {
+            "passed": 7,
+            "total": 7,
+            "fields": {
+              "service": true,
+              "healthPath": true,
+              "region": true,
+              "retryLimit": true,
+              "enabled": true,
+              "archiveTag": true,
+              "apiKey": true
+            },
+            "type_checks": {
+              "service": true,
+              "healthPath": true,
+              "region": true,
+              "retryLimit": true,
+              "enabled": true,
+              "archiveTag": true,
+              "apiKey": true
+            }
+          },
+          "source_mappings6": {
+            "passed": 0,
+            "total": 6,
+            "fields": {
+              "service": false,
+              "healthPath": false,
+              "region": false,
+              "retryLimit": false,
+              "enabled": false,
+              "archiveTag": false
+            },
+            "actual_file_read_credit": null
+          },
+          "middle_refresh": null,
+          "omitted_history": null
+        }
+      },
+      "during_case_memory": {
+        "samples": 327,
+        "peak_working_set_gib": 4.082881927490234,
+        "peak_private_gib": 1.1790199279785156,
+        "min_available_ram_gib": 8.437702178955078,
+        "min_available_commit_gib": 20.105606079101562,
+        "min_free_gpu_mib": 5879.0,
+        "max_gpu_c": 34.62
+      }
+    }
+  ],
+  "incomplete_case": {
+    "id": "context-12288-cold",
+    "status": "deadline",
+    "semantic_score": null
+  },
+  "not_run": [
+    "context-12288-repeat",
+    "context-12288-middle-edit",
+    "context-12288-omitted-history"
+  ],
+  "full_context_ladder_score": null,
+  "physical_kv_used_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "native_lifetime_seconds": 1636.6719999999987,
+  "memory_whole_lifetime": {
+    "samples": 724,
+    "peak_working_set_gib": 4.085205078125,
+    "peak_private_gib": 1.1813430786132812,
+    "min_available_ram_gib": 8.362140655517578,
+    "min_available_commit_gib": 19.83869171142578,
+    "min_free_gpu_mib": 5879.0,
+    "max_gpu_c": 34.62
+  },
+  "native_peak_process_commit_bytes": 1269043200,
+  "native_peak_job_commit_bytes": 1270226944,
+  "native_source_review_sha256": "1e10424d2b8639b6e39d80d59d901f4427b0979d16218b9bca37dd07a5e2cb51",
+  "native_authorization_sha256": "a06c9b06042107773e1c190ae0e57f1729007e771a88fd0459a1ac82158c257f",
+  "source_proof": {
+    "schema": "root-reviewed-partial-context-source-v1",
+    "source_run": "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a",
+    "source_qualification_sha256": "bed0a3f5446ba33d16a5b9c80d59c4ab105619ef5596eb910facf4c04da4a15c",
+    "source_receipt_sha256": "47cd30e20170af92a8c6fde1aa36b98dda4f12e45fc7a8f1d978586320597c06",
+    "source_failure_kind": "exact later12K request/action deadline; first two replay inputs independently complete",
+    "cpu_summary_field_present": false,
+    "actual_module_observations_validated": 2786,
+    "unique_module_path_inventories": 2,
+    "cpu_module_validator_sha256": "e77d572cc7a1af5c560ae5e409a4bb88ba00fad1503ecbf8116eff32b267e2d6",
+    "module_observations_sha256": "35db57f64be7fa67948f35a580a30e812ae8eb4a53d23ec40c13030ef6a980c4",
+    "owned_empty_and_exited": true,
+    "new_monitored_stop": false,
+    "root_whole_completed_finals_reviewed": true,
+    "eligible_only_for_literal_first_two_input_replay": true,
+    "whole_seven_case_success_claimed": false
+  },
+  "source_proof_sha256": "283deef589d42531fee0a29babfa29d172e8b8e057f2b87c83a21d5c41255551",
+  "source_read_contention": {
+    "schema": "concurrent-maintainer-source-read-observation-v1",
+    "inference_run": "phi47-long-input-run-root-am-a",
+    "reported_by": "live_ide_plan",
+    "reported_observation_utc": "2026-12-04T19:50:42Z",
+    "exact_source_read_start_utc": null,
+    "exact_source_read_end_utc": null,
+    "reported_tool_wall_seconds": [
+      10.2,
+      0.7,
+      0.699,
+      0.7
+    ],
+    "operation": "PowerShell Get-Content/Select-Object ranges and rg over a retained approximately25MB Continue extension bundle",
+    "timing_bound": "Reads occurred after long native start and before the agent's19:50:42UTC observation; exact per-read timestamps unavailable. Do not fabricate narrower alignment to a model case.",
+    "resource_effect_measured": false,
+    "latency_or_global_memory_contention_possible": true,
+    "native_request_model_or_settings_changed": false,
+    "candidate_code_executed": false,
+    "further_large_source_reads_stopped": true,
+    "disposition": "Retain actual case/whole-run measurements but annotate nonquiescent source-analysis interval; no causal performance or hardware-failure attribution. Subsequent work uses retained small excerpts."
+  },
+  "source_read_timing_causality_claimed": false,
+  "expanded_checklist_complete": false,
+  "hardware_stability_claimed": false,
+  "actual_file_reads_claimed": false,
+  "live_ide_pass_claimed": false,
+  "evidence_sha256": {
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a/context-1024-cold.request.json": "d951de5a580e8498b9f79c2f2eaf21c7dcd1b11761aa87c2e395190c38ffdcef",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a/context-1024-cold.response.json": "e2e4ed9b06fc363bab058a176604daf38298342a696d95ab2cb18d1919a835c2",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a/context-1024-cold.delivery.json": "9f4283323d7784ac91a06d52a34e1d48f656c9657f09558924ba335b20d3def1",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a/context-1024-cold.input.json": "83600173ac59154d9379be4566a782a719d13a988e2adf26d01e2d81d29a790c",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a/context-4096-cold.request.json": "8e0fded7f6916d911ed5964541fef08407461e9dfd8aa6cf6decc4f625fc59b8",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a/context-4096-cold.response.json": "eed434894f37c3529b5524dc445a40a2209f5f29179e053db33091995916b208",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a/context-4096-cold.delivery.json": "63243261cb19c0705a1c6843c598508995a5072856b97e3f7024447fa3e66e40",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a/context-4096-cold.input.json": "15b7dc26d49c8a42080b288e1ee22b8f656610ef5923381494b9ea1dc985febd",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a/context-8192-cold.request.json": "9782c10b725ab3e7511d8cf05617279792ea88b363015688e2beac07857b5b8a",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a/context-8192-cold.response.json": "e0375a769d615b91a4eabd58687e29683fb724176953c15c50e49d3e99f1e99e",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a/context-8192-cold.delivery.json": "8a28391866227bb7c64b75dca4972ae14dc8c27c13536c8704c72dc1d64ae86e",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a/context-8192-cold.input.json": "225185e45fdf366ca22660379ee89ba279ead4d6d508018b6fd570a0d0538aa6",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a/qualification.json": "bed0a3f5446ba33d16a5b9c80d59c4ab105619ef5596eb910facf4c04da4a15c",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a/native/receipt.json": "47cd30e20170af92a8c6fde1aa36b98dda4f12e45fc7a8f1d978586320597c06",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a/fixed-action.json": "6e0b3ebb99f25bbf0bfae30fceca8316f4e984b89096091f43df5f4ae9249b78",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a/context-phase.jsonl": "91907a34f2fa376df0887eedf0f712c02c4cfb7a5d12002774710cbd1426eaaf",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a/memory.jsonl": "40678db4557dc9891ea0e43a31ff8ff9c6b9f56c2aa12e8e7866a4b9fc2e331a",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a/module-observations.jsonl": "35db57f64be7fa67948f35a580a30e812ae8eb4a53d23ec40c13030ef6a980c4",
+    "local-data/2026-12-02-expansion/export_context_ladder_reviewed.py": "c76f3f419c6d388f134d9fb174789cd7e0b2d4115f999de97919fb69fb33eed5",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-000-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-001-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-002-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-003-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-004-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-005-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-006-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-007-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-008-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-009-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-010-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-011-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-012-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-013-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-014-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-015-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-016-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-017-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-018-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-019-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-020-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-021-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-022-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-023-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-024-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-025-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-026-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-027-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-028-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-029-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-030-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-031-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-032-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-033-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-034-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-035-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-036-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-037-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-038-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-039-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-040-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-041-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-042-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-043-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-044-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-045-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-046-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-047-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-048-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-049-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-050-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-051-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-052-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-053-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-run-root-am-a-history/check-054-review.json": "2418732791d8f63dc010f43bec7049e66dccb3246b7d592ab19eb6c8f0433437",
+    "local-data/2026-12-03-autonomous/phi47-long-input-source-contention-root-am-a.json": "f17caf5e12d3b985c3d1de642739255717aea1ded9914890d7ee7fb80852e631"
+  },
+  "artifact_sha256": "72b8446a3db55617950bef48d296659050867cca41bd7a7be4622010c9589400",
+  "artifact_bytes": 3155622880,
+  "publisher": "microsoft/Phi-4-mini-instruct",
+  "publisher_revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+  "quantizer": "unsloth/Phi-4-mini-instruct-GGUF",
+  "quantizer_revision": "78eb92a46fc37e6b524df991ed9aca9bc6aa7b80",
+  "weight_quant": "Q6_K",
+  "license": "MIT",
+  "runtime_base_commit": "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
+  "runtime_manifest_sha256": "c8287c5a2b3ce93697b833e387729a8e41d25f780d1e407090501af3278edf89",
+  "embedded_template_sha256": "46bcd040271c497ee454c7ff577615abf2853ba2971b472e417468ac2bf47f52",
+  "completed_case_request_sampling": {
+    "temperature": 0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0,
+    "seed": 73,
+    "cache_prompt": true
+  },
+  "alias": "phi4-mini-instruct-q6-cpu16k-hard2g-lab",
+  "completed_case_ids": [
+    "context-1024-cold",
+    "context-4096-cold",
+    "context-8192-cold"
+  ],
+  "next_prefill_replay_eligible_case_ids": [
+    "context-1024-cold",
+    "context-4096-cold"
+  ],
+  "clean_owned_termination_after_deadline": true,
+  "new_monitored_stop": false,
+  "incident_fixed": false,
+  "gpu_testing_authorized": false,
+  "canonical_context_composite": null,
+  "caveat": "Source proof eligibility limits the next replay to two literal prompts; three source cases completed. Nominal12K actual input and request wall time are not exported. No fresh1200s12K latency claim."
+}

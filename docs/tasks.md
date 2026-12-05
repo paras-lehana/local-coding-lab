@@ -1,5 +1,162 @@
 # Task log — Local Coding Lab
 
+5 December00:36UTC continuing: canonical Phi final append adopted after9controls
+PASS133.437s, root review of all36new rows, dry and apply. Counts104groups/
+863configs/728sealed attempts/153metrics/32dimensions/227columns; old827rows,
+692seals/80legacy references preserved. Index220827d4…/data8a809d01… . No new
+identity or complete expanded checklist follows. Public audit2176files0findings,
+2263Markdown file targets0failures; earlier438regressionsPASS35.692s and five
+PowerShell parse checks remain valid because public Python/PowerShell unchanged.
+
+M32 verified acquisition ended00:24UTC, exact5,027,783,488bytes/d98cdcbd… . Own
+final header3b02eb6b… matches provisional metadata; independently reviewed all399
+source geometry/types/storage spans/EOF and8,190,735,360parameters. Embedded
+template57f1fd… differs publishera55ee…; actual GGUF baseline retained and exact
+quantizer conversion input remains unverified. Six private-family controls
+PASS0.001s, five materializer controlsPASS0.011s; one actual positive and seven
+negative own-metadata gates pass. Root approved source bindings456a83f0…;
+native authority/run remain pending fresh history/resources. Normal owner apps
+stay open; no model-response credit yet. Standalone M32 report and indexes added.
+Next first native protocol, then actual files/coding/context/Indic/live IDE and
+independently budgeted GPU/thinking arms. No approval question or goal completion.
+
+
+5 December00:15UTC: Phi's nine-area report/index dispositions adopted and
+root-read. Exact Q6/Q8 full hashes, physical paths, sizes and report pin pass
+maintained dry-run and fresh apply; both retired00:15:15UTC, releasing
+7,240,233,920logical bytes. Q4 remains inactive; no owner app terminated.
+Pre-retirement report bytes are preserved in a public sealed snapshot.
+Current E: free20,715,098,112bytes at receipt. M32 official Qwen3-8B Q4_K_M
+acquisition started in a fresh engine-off window, with full primary metadata
+and25source pins. Source review caught a missing immutable URL before transfer;
+the private adapter now supplies that URL to the unchanged maintained downloader.
+Download is not model-response credit. Expanded checklists remain incomplete.
+
+
+5 December 2026 continuing execution: the owner again requires autonomous
+completion of the living plan, useful configuration coverage, actual owned
+VS Code coding checks and report/checklist review before model rotation.
+Phi's finite Q4/Q6/Q8 precision, selected coding, GPU merge and normal-editor
+diagnostics are stopped and sealed. F returns the current probe, previous value
+and earlier marker correctly in181.734s after a fresh server; actual cached
+tokens are0, so this is client history resend, not surviving server KV.
+E's unchanged saved code fails isolated loading with NameError before six
+behavior groups. The owned Code window closed normally; owner apps were not
+terminated. Nine Phi reporting areas are under final adoption; expanded
+completion remains false. Next actions: exact Q6/Q8 retirement, verified M32
+Qwen3-8B acquisition/own header and bounded native qualification, then its
+source-grounded coding/context/editor checks. No approval question or pause.
+
+
+5 December ongoing checkpoint (4 December 23:09 UTC): continued the same
+owner-authorized autonomous campaign without an approval question. Actual Phi
+normal Continue I01 returns READY (512 input/2 output;27.359s wire). I02 finishes
+126.218s with669 input/176 output, no tool calls, invented configuration and an
+unsupported AGENTS.md read claim; greeting success does not pass file grounding.
+D's one-line detached creation condition retains strict active1 and original
+2GiB process/Job caps, after four harmless native validations and11pure controls
+PASS0.021s; A/B/C refusals remain preserved. D finishes by an intentional owned
+stop23:06:47UTC with no new monitored event, empty Job/exited process.
+
+Q8 unchanged isolated selected code: JSmerge1/8,SQLreport0/20(circular reference),
+TSvalidation20/26 including strict compilation failure; all whole tasks fail.
+All three namespace probes and compiler5.9.3probe pass. Eight adapter controls
+PASS0.043s. Q4 matching merge collecting; SQL/TS, separate normal-GUI supplied
+coding/manual save/freshness, sanitized exports and transition remain pending.
+Ledger827configs/692seals and28/52response-observed identities unchanged; no
+expanded-complete model or new production promotion is claimed. Continue the
+finite useful comparisons/report dispositions, exact retirement and M32 next.
+
+5December ongoing autonomous work (UTC4December21:30 onward): adopted the
+reviewed23-row Phi tuning/Indic append. Canonical ledger now104groups,
+827configurations/692sealed attempts,153metrics/32dimensions; all804prior
+configurations/669attempts/80legacyrefs remain unchanged. Trained identities
+remain28/52 and expanded checklists remain incomplete.
+
+Q6 remaining TTL/DAG/merge now delivered under the matched postincident CPU4K
+conditions and were whole-read/isolated: TTL restricted loader0/1 with34checks
+unreached (print builtin absent), DAG1/64, merge4/8. Separate unchanged TTL
+print-capable diagnostic reaches34checks and passes4, preserving the frozen
+loader result. Q4CPU1K replay completes cold/repeat/edit/omission; strict fenced
+format and optional inner content are separate. Formal public export pending.
+
+Q4GPU attempts preserve two V1 infrastructure failures and the V2 per-layer
+log-visibility refusal. V3 changes only verbosity4→5;17controls pass0.068s.
+Actual33/33CUDA assignment,2368.57MiBGPUweights,480.81MiBCPUembedding and272MiB
+CPUq8KV are proved; one hi4input/10output completes0.703swire/.250sfirstcontent,
+native20.077tok/s. Sampled process WS2.999/private3.310GiB, system freeVRAM minimum
+3434MiB (desktop included), maximum35.59C. Normal owned stop/no new monitored
+event; no code/long-context/editor or GPU-cache accuracy credit.
+
+Normal software-rendered Code1.149/Continue2.0 window qualifies63.047s, actual
+model label/Chat/empty draft and sixAutomatic reads/nineExcluded/noMCP observed.
+Original346source union retained. Actual status omits webgl2, so V1 metadata
+refuses; explicit two-surface DOM probe shows WebGL2 available on Microsoft Basic
+Render Driver. Eight V2 metadata controls pass0.001s and separate source-pinned
+amendment preserves absence rather than inventing disabled status. Fresh CPU
+native attempt stops at callback2 before HTTP: original Job caps/identity match,
+accounting active2 conflicts with limit1. Diagnostic retained, no OOM/event or
+model UI prompt/score. Investigating accounting/PID-list evidence while other
+model tests continue; no owner window/draft/configuration changed.
+
+Inactive Dhir5Q4 nine-area dispositions adopted; exact3,361,673,024-byte weight
+hash/report/dry/apply verified and retired21:41:57UTC. Pending Q8/CUDA/editor/
+full-suite controls remain incomplete/redownloadable. Verified Phi DOT-filename
+Q8 acquired4,084,611,040bytes at pinned revision; own196tensor header73547eb4…,
+67F32/129Q8_0, source10controls pass0.094s. Fresh CPU4K/q8KV/2GiB/WS4.5 replay
+currently collecting; not scored or counted as another trained identity.
+Finish useful precision/placement/editor checks and reports, then M32 without
+waiting for approval. No general app cleanup or hardware settings changed.
+
+4 December20:52UTC: matched Phi prefill comparison is sealed as6261bb36… .
+Three clean CPU16K/q8 lifetimes prove actual batch/microbatch16/16,64/64,
+128/128. Exact saved1K/4K bodies produce the same final text per length.
+Wire seconds58.813/275.781,50.359/225.953,47.766/208.359; strict fences fail
+all six, optional inner facts7/7 and paths5/6at1K,6/6at4K. Fixed1088MiBKV,
+2GiB process/Job, WS5.5 and original600Job stay unchanged. No new monitored
+stop, actual CPU summaries and clean owned termination. Single ordered runs
+do not establish a universal speedup or coding gain. GPU14source controls pass
+0.040s; no GPU native approval yet. Current fresh postincident Q6TTL collection
+uses2048output under the same conditions as the nine postincident coding cases;
+DAG/merge follow to obtain matched baseline coverage if complete and graded.
+Q4CPU source/own196tensor/header authority is ready, native still unrun.
+Tuning/Indic23rows are staged827/692 with receipt8e346763… but not adopted;
+canonical remains804/669. Actual normal software editor binding is prepared,
+unrun; all model writes excluded, separate explicit-context/manual-save coding
+diagnostic planned. No app closed, weight deleted, next-model download or user
+approval question. Continue the full goal; this is an ongoing checkpoint.
+
+4December20:27UTC continuous execution: recovered the stopped Phi16K ladder,
+independently validated2786rawCPUmodule observations/two inventories and sealed
+the partial report cf7bc08e… . Three delivered actual1012/4085/8182inputs take
+60.656/263.625/739s; allstrictformatfail, optionalinnerfacts7/7each/citations5/6,
+6/6,0/6. Laternominal12Kdeadline/null,3follow-upsunrun; nofresh1200s12Kclaim.
+Whole724sampleWS4.085/private1.181GiB versus1088MiBfixedCPUq8KV; physicalgrowthnull.
+Retained concurrent19:50source-read caveat withoutcasealignment/causalclaim.
+Noaddedstop, ownedJobempty/exited afterdeadline, CPUsummaryfieldabsent explained
+byindependentrawproof. Originalrequests/answers unchanged; noGPUclearance.
+
+Prefill8purecontrolsPASS.134s; actualsourcebindingf38c8111… preservesfirsttwo
+completeoriginalrequestbodies. Fresh19private/25publicauthority6ff51c92… binds
+CPU16K/Q6/t4/prefill4/b16/u16/q8,original600Job/500phase/2GiB/WS5.5 andfull11/5
+history/fixed18:17cutoff. Baseline nativeactuallyrunning underowned session54630;
+not a completed result. Pre-authorityRAM12.897/commit21.727/freeGPU5965MiB.
+OriginalJobhelper/nativevalidations retained; extended1800helpernotborrowed.
+SixsoftwarefrontendpurecontrolsPASS.007s; realUIbindingworkstillpending.
+TuningIndic23rowmapper15controlsPASS103.152s; canonicaladoptionnotrun whileengine
+active. Ledger104/804/669/153/32/227,identity28/52/24/0unchanged. Noappclosed,
+weightretired,newmodeldownloadorownerquestion. ContinueusefulPhiarms,report/
+checklistthenindependentlyqualifyM32; goalremainsactive,publicationisnotcloseout.
+
+4December19:50UTC long-input caveat: concurrent source-only agent reports a
+10.2second Get-Content/Select-Object and three~.7second rg reads of retained
+~25MB Continue bundle. ExactUTCstarts/ends not recorded;19:50:42UTC is only an
+observed upper bound. Root stops furtherlargefile reads and preserves ignored
+phi47-long-input-source-contention-root-am-a.json. Keep actualtimings/global
+memory minima with nonquiescent-source-analysis caveat; no invented alignment,
+causal slowdown or hardware/model failure. Requests/weights/settings unchanged.
+Root continues bounded small-source preparation and monitors the owned run.
+
 4December19:41UTC final checkpoint verification:2138file links0missing,
 1753staged evidence files byte-exact, CR-aware cached whitespace clean.
 129own changedfiles, publicPython unchanged. Commit/push is an ongoing evidence
