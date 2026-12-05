@@ -1,0 +1,607 @@
+{
+  "schema": "gemma3-4b-qat-own-cpu4k-selected-coding-v1",
+  "roster_id": "M50",
+  "task": "js_merge",
+  "model_id": "gemma3-4b-it-qat-q4_0-community",
+  "artifact": {
+    "repo": "bartowski/google_gemma-3-4b-it-qat-GGUF",
+    "revision": "0e3202d4c2315e5d2796d83c476e0961e4680513",
+    "filename": "google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "bytes": 2370065824,
+    "sha256": "0231e2cba887f4c7834c39b34251e26b2eebbb71dfac0f7e6e2b2c2531c1a583"
+  },
+  "artifact_full_hash_verified": true,
+  "status": "engine-protocol-complete-intentional-owned-job-stop",
+  "started_utc": "2026-12-05T09:33:31.538409+00:00",
+  "finished_utc": "2026-12-05T09:35:09.993350+00:00",
+  "header_sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209",
+  "template_sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4",
+  "configured_context_tokens": 4096,
+  "source_context_tokens": 131072,
+  "profile": {
+    "model": "gemma3-4b-it-qat-q4_0-community",
+    "alias": "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+    "locally_tested": false,
+    "validation_status": "private-prepared-own-gemma-header-reviewed-native-pending",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-cpu-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 6.5,
+    "load_min_commit_available_gib": 4.5,
+    "load_min_vram_free_mib": 2048,
+    "working_set_limit_gib": 3,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {},
+    "args": [
+      "--device",
+      "none",
+      "--gpu-layers",
+      "0",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "Existing original CPU Windows Job owner;2GiB processANDJob/600seconds/active1; independent native authority still required.",
+      "process_commit_limit_bytes": 2147483648,
+      "job_commit_limit_bytes": 2147483648,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Own artifact/header/template inspected. First CPU4K/q8/default-SWA admission WS3/RAM6.5/reserve3.5/commit4.5/GPU2048, unchanged stops. Own native BOS/EOG/usage/cache qualification remains unobserved."
+  },
+  "cohort": "private-m50-job600-hi64-js_merge-phase300-cpu4k-hard2g-default-v1",
+  "command": [
+    "E:\\llm\\runtimes\\b11838-noprefetch-cpu-v1\\llama-server.exe",
+    "-m",
+    "E:\\llm\\models\\google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--cpu-mask",
+    "0x5554",
+    "--cpu-strict",
+    "1",
+    "--cpu-mask-batch",
+    "0x5554",
+    "--cpu-strict-batch",
+    "1",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--predict",
+    "1024",
+    "--temp",
+    "0",
+    "--top-p",
+    "1",
+    "--top-k",
+    "0",
+    "--min-p",
+    "0",
+    "--repeat-penalty",
+    "1",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--timeout",
+    "1200",
+    "--metrics",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "hi": {
+    "id": "hi-cold",
+    "usage": {
+      "completion_tokens": 32,
+      "prompt_tokens": 10,
+      "total_tokens": 42,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 10,
+      "prompt_ms": 375.986,
+      "prompt_per_token_ms": 37.5986,
+      "prompt_per_second": 26.596734984813267,
+      "predicted_n": 32,
+      "predicted_ms": 3695.738,
+      "predicted_per_token_ms": 119.21735483870967,
+      "predicted_per_second": 8.388040494212524
+    },
+    "wire": {
+      "wall_seconds": 4.10899999999674,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.4220000000059372,
+      "first_content_seconds": 0.4220000000059372,
+      "error": null
+    },
+    "actual_request": {
+      "model": "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 64,
+      "temperature": 0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "messages": [
+        {
+          "role": "user",
+          "content": "hi"
+        }
+      ]
+    },
+    "actual_request_deadline_seconds": 111.125,
+    "literal_final": "Hi there! How's your day going so far? Is there anything you'd like to chat about, or were you just saying hello? 😊",
+    "native_auto_bos_count": 1,
+    "native_auto_bos_id": 2,
+    "native_input_tokens": 10,
+    "ordinary_token_count": 9,
+    "tokenizer_roundtrip_exact": true,
+    "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+    "reasoning_characters": 0,
+    "reasoning_sha256": null
+  },
+  "selected": {
+    "id": "js_merge",
+    "usage": {
+      "completion_tokens": 164,
+      "prompt_tokens": 136,
+      "total_tokens": 300,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 136,
+      "prompt_ms": 4814.721,
+      "prompt_per_token_ms": 35.40236029411764,
+      "prompt_per_second": 28.246704222321505,
+      "predicted_n": 164,
+      "predicted_ms": 21260.536,
+      "predicted_per_token_ms": 130.432736196319,
+      "predicted_per_second": 7.66678695212576
+    },
+    "wire": {
+      "wall_seconds": 26.125,
+      "finish_reason": "stop",
+      "first_event_seconds": 4.85899999999674,
+      "first_content_seconds": 4.85899999999674,
+      "error": null
+    },
+    "actual_request": {
+      "model": "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 2048,
+      "temperature": 0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Return only JavaScript source defining function deepMerge(left,right). Inputs are plain JSON objects without cycles. Recursively merge object/object pairs; every other right-side value replaces the left-side value (including null and arrays). Arrays are replaced, never concatenated. Return a fully deep-cloned result: mutating ANY nested object/array in the result must not mutate either input, including left-only branches. At every depth, discard keys \"__proto__\", \"constructor\", and \"prototype\", including inside objects nested in replacement arrays. Never change global prototypes. Do not mutate inputs. No imports or filesystem/network access."
+        }
+      ]
+    },
+    "actual_request_deadline_seconds": 291.2659999999887,
+    "literal_final": "```javascript\nfunction deepMerge(left, right) {\n  const result = { ...left };\n\n  for (const key in right) {\n    if (right.hasOwnProperty(key)) {\n      if (left.hasOwnProperty(key)) {\n        if (typeof left[key] === 'object' && left[key] !== null && typeof right[key] === 'object' && right[key] !== null) {\n          result[key] = deepMerge(left[key], right[key]);\n        } else {\n          result[key] = right[key];\n        }\n      } else {\n        result[key] = right[key];\n      }\n    }\n  }\n\n  return result;\n}\n```",
+    "native_auto_bos_count": 1,
+    "native_auto_bos_id": 2,
+    "native_input_tokens": 136,
+    "ordinary_token_count": 135,
+    "tokenizer_roundtrip_exact": true,
+    "rendered_prompt_sha256": "838c1aba2e1158869772c59d152d63895a68426efc2eea17e6ce082b1aac224b",
+    "reasoning_characters": 0,
+    "reasoning_sha256": null
+  },
+  "native_source_review_sha256": "2f6fcacad543c6e3b416aa8fdcaa5ddf88bbb782c43e7352ff084895ad1c6583",
+  "native_authorization_sha256": "673d89e206146674b831eabf2fac88c73930b2546fc520ca1d49f919be158a8f",
+  "metadata_export_review_sha256": "f5507f15c277d98fe99523064eba320b1f458c4ca9c1d42ac2a346aef160ece0",
+  "native_protocol": {
+    "status": "own-m50-selected-markers-bos-eos-eog-and-cache-arenas-proved",
+    "markers": [
+      {
+        "text": "<pad>",
+        "id": 0
+      },
+      {
+        "text": "<eos>",
+        "id": 1
+      },
+      {
+        "text": "<bos>",
+        "id": 2
+      },
+      {
+        "text": "<start_of_turn>",
+        "id": 105
+      },
+      {
+        "text": "<end_of_turn>",
+        "id": 106
+      },
+      {
+        "text": "</s>",
+        "id": 212
+      },
+      {
+        "text": "<start_of_image>",
+        "id": 255999
+      }
+    ],
+    "native_bos_policy": "measured separately per request; actual generation usage must match",
+    "native_eog_tokens": [
+      {
+        "id": 1,
+        "text": "<eos>"
+      },
+      {
+        "id": 106,
+        "text": "<end_of_turn>"
+      },
+      {
+        "id": 212,
+        "text": "</s>"
+      }
+    ],
+    "source_cache_geometry": {
+      "global_cells": 4096,
+      "local_cells": 1280,
+      "global_layers": 5,
+      "local_layers": 29,
+      "global_q8_bytes": 44564480,
+      "local_q8_bytes": 80773120
+    },
+    "literal_cpu_kv_buffer_mib": [
+      42.5,
+      77.03
+    ],
+    "tools_proved": false,
+    "vision_proved": false,
+    "reasoning_effort": null,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null
+  },
+  "native_render": {
+    "status": "own-m50-default-render-matched",
+    "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+    "reasoning_effort": null,
+    "trained_high_or_ultra_proved": false,
+    "actual_file_read": false
+  },
+  "actual_cpu_module_proof": {
+    "status": "observed-cpu-only",
+    "runtime_modules": [
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcryptprimitives.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "sechost.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "win32u.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "limit": "One owned-process observation, not proof of all future DLL loads."
+  },
+  "http_server_module_proof": null,
+  "isolated_grade": {
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 3,
+    "checks_run": 8,
+    "all_frozen_checks_reached": true
+  },
+  "expected_frozen_checks": 8,
+  "raw_source_only_format_pass": false,
+  "literal_fence_observed": true,
+  "source_observations": "Root whole-read sole JavaScript fence: shallow-spreads left, recurses arrays as objects, aliases replacement objects/arrays, no unsafe-key filtering, direct hasOwnProperty calls. No imports/dynamic/host capability. Preserve unchanged original/frozen8 checks; no repair.",
+  "candidate_repaired": false,
+  "original_response_mounted_unchanged": true,
+  "frozen_extracted_source_sha256": "7aaeb99af9b4cbadd05a275e9d27810d4582c8fb5b762ec1ae0e9afbe53c5fde",
+  "namespace_probe_pass": true,
+  "isolation_limits": {
+    "address_space_mib": 8192,
+    "cpu_seconds": 60,
+    "wall_seconds": 90
+  },
+  "earlier_grader_entry_refusal": null,
+  "native_allocated_cpu_q8_arenas": {
+    "literal_mib": [
+      42.5,
+      77.03
+    ],
+    "global_bytes": 44564480,
+    "local_bytes": 80773120,
+    "total_bytes": 125337600
+  },
+  "memory": {
+    "scope": "Whole native lifetime; system GPU includes other applications, not model offload.",
+    "samples": 39,
+    "working_set_peak_gib": 2.39727783203125,
+    "private_commit_peak_gib": 0.2583427429199219,
+    "free_ram_min_gib": 9.249523162841797,
+    "available_commit_min_gib": 16.60552978515625,
+    "free_device_vram_min_mib": 7029.0,
+    "gpu_temperature_max_c": 41.5
+  },
+  "native_process_and_job_commit_limit_bytes_each": 2147483648,
+  "working_set_limit_gib": 3,
+  "whole_native_deadline_seconds": 600,
+  "configured_action_phase_seconds": 300,
+  "native_wall_seconds_including_cleanup": 86.90599999998813,
+  "native_peak_process_bytes": 277393408,
+  "native_peak_job_bytes": 278577152,
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "cleanup_errors": [],
+  "new_monitored_hardware_event": false,
+  "historical_incident_claimed_fixed": false,
+  "first_protocol_reference": {
+    "path": "reports/2026-12-05-gemma3-4b-qat-cpu4k-hi-and-context.json",
+    "sha256": "c15c73afeb52925be75e645c0cab2a570499dcca9605309d9075d13e420888df"
+  },
+  "additional_trained_identities": 0,
+  "whole_twelve_score": null,
+  "weighted_score": null,
+  "expanded_checklist_complete": false,
+  "production_promoted": false,
+  "actual_file_read_credit": false,
+  "actual_editor_credit": false,
+  "effort_level": null,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "limitations": [
+    "One selected frozen task, original source and isolated behavior; raw output format is a separate verdict.",
+    "A fenced behavior result is not a raw-source-only format pass; code was never repaired or executed on Windows.",
+    "Actual request/token/BOS and remaining deadline are preserved; configured300phase is not the per-request allowance.",
+    "Both fixed cache arenas are capacities, not uniquely occupied physical pages or131Kcontext proof.",
+    "Missing module proof stays null; a present proof retains its original one-owned-observation scope.",
+    "This adds no trained identity, full12 score, production/editor claim or expanded completion."
+  ],
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-js-root-bz-a/qualification.json",
+      "sha256": "2b4b6f9605a25cf3fbed02b6d51d566737380d8692c53dd7075a89a339159d0d"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-js-root-bz-a/native/receipt.json",
+      "sha256": "7eef3dc505508c8bbc2f326b93347d029b76ce6794ee36cf5b4450b053ab44f5"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-js-root-bz-a/native/events.jsonl",
+      "sha256": "b549dfdd2d8bcdd4fb5afa6aa29c0ef4184290173bcba3c2851b5d57cd537f0c"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-js-root-bz-a/native/process.log",
+      "sha256": "ffd2af56906da24cd4b1a8e6a81aadc38181f47207980a5188c3426a66a776f4"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-js-root-bz-a/memory.jsonl",
+      "sha256": "929d79fb14d2ea6fd050abb2603062fd3cc86a4300c94590bd5febad5ebbf19a"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-js-root-bz-a/module-observations.jsonl",
+      "sha256": "fb7dc3bfdf5a473b177bacf2465d5883cbe4811e1fecc1fe9513813d8c326992"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-js-root-bz-a/working-set-applied.json",
+      "sha256": "930fe239321397607be6e31811e0dcf307e3f459e7e7ec3f352cf3b5f91ccc94"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-js-root-bz-a/fixed-action.json",
+      "sha256": "68baef9ec8a70edd3ce7f4a5e15de4f675f0df11889a1e67b0bc05ec823dca19"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-js-root-bz-a/default-template-probe.json",
+      "sha256": "4a50bcec0d07b6b67f9b694a4a7e9498fb79745589215a885eaa2bc7cc5d26ea"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-js-root-bz-a/props.json",
+      "sha256": "ada6463133748356038c3749177688d87cb0cb8b30ad0f7f305d82d7e15d0bbf"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-js-root-bz-a/hi-cold.request.json",
+      "sha256": "fe0ed48cfbe9e6c9e548fee6011342ef166fe245a32ee3122778ff72fdbfe7c7"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-js-root-bz-a/hi-cold.response.json",
+      "sha256": "001a504d4baf95fb468af1decc0b298b02280796626d1b2be30bdf791431d000"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-js-root-bz-a/hi-cold.input.json",
+      "sha256": "5541b5cfb339aacb3612829658152777655a92e78564b8bfb29b82dba168c005"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-js-root-bz-a/hi-cold.delivery.json",
+      "sha256": "b0d38c1cb50370f39e601e70b530ecf4d89ca031616b602c55affdffcce31fe4"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-js-root-bz-a/js_merge.request.json",
+      "sha256": "4c5443d1d93e6697f2efc6cbe2229a63c83ac281ca0d6014edab6af75dd1437d"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-js-root-bz-a/js_merge.response.json",
+      "sha256": "811b47e19ee3c5aad881a556fa6ddaa55f00673d5137afc6c61385f98090ae49"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-js-root-bz-a/js_merge.input.json",
+      "sha256": "56fd1dbc232303d23cdc65726ac97820c8e5f6e054dfb912c6cee3cd768c6586"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-js-root-bz-a/js_merge.delivery.json",
+      "sha256": "1a6f2a93609afbcdf721b75c8dde6707d001ec5faee9e6a9d9be6b505cfb1f97"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-js-isolated-grade-root-ca-a/grade.json",
+      "sha256": "1f9e9d76ed6706f1e14e81a845e09d67af4f1316a693de4b698c7fbc6304a86e"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-js-isolated-grade-root-ca-a/probe.json",
+      "sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-js-isolated-grade-root-ca-a/outcome.json",
+      "sha256": "4f5931047c0c077fb3ed641cdb95e1b6ea5f015bf4a8b69bdecdf8c77a2db49e"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-js-grade-review-root-ca-a/review.json",
+      "sha256": "ae5a52c8a3bb87b0414cb11dac965fe326c9b4bc8d596bb8486fef8b80fe6772"
+    },
+    {
+      "path": "benchmarks/checks/coding-v1/suite.py",
+      "sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-qat-own-header-root-br-a/header.json",
+      "sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-qat-own-header-root-br-a/embedded-template.jinja",
+      "sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4"
+    }
+  ]
+}

@@ -1,11 +1,19 @@
 # Current model comparison
 
+Latest [Gemma3-4B QATQ4_0 CPU4K coding](tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md):
+TTL4/34 in80.594s, JSmerge3/8 in26.125s, SQL0/20 in48.516s. The unchanged
+sqlite fence causes all20SQL syntax errors in the frozen extractor; inner-query
+semantics are not separately scored. Raw source-only format fails all3. Clean
+native stops and isolated grading; no combined full12 or model promotion.
+
 **Latest5December disposition:** Qwen3-8B's [28-report finite record](../reports/2026-12-05-qwen3-8b-final-disposition.json)
 is sealed; its Q4/Q6 [weights are retired](../reports/2026-12-05-qwen3-8b-retirement.json).
 Canonical1009configs/861seals/154metrics/228columns now includes the combined
 follow-up. [Gemma3-4B QAT](tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)
-acquisition/header checks pass; no native result or intelligence ranking yet. Coverage
-29/52/0 stays unchanged. Earlier dated paragraphs retain their cutoffs.
+has a [sealed CPU4K result](../reports/2026-12-05-gemma3-4b-qat-cpu4k-hi-and-context.json): hi4.125s and
+1030input70.672s. Strict JSON fence failure remains; inner7/7facts6/6maps
+is a separate diagnostic. Positive CPU9module proof/HTTPnull, no actual
+file/code/editor or intelligence-ranking claim. Coverage30/52/22/0. Earlier dated paragraphs retain their cutoffs.
 
 **5December08:18UTC final M32 cache result:** [GPUq4/29K](../reports/2026-12-05-qwen3-8b-q4-ws4p5-gpuq4kv-context29k-replay.json)
 passes all three strict7/7facts6/6maps answers, middle update and omissionUNKNOWN.

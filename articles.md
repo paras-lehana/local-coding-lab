@@ -1,5 +1,27 @@
 # Article ledger: claims, evidence and experiments
 
+5December precision lesson: community QATQ4_0 does not guarantee correct code.
+[Selected Gemma CPU tests](docs/tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)
+give TTL4/34 and JS3/8. SQL0/20 is dominated by an unrecognized sqlite fence;
+preserve that format/extractor effect before separately grading the inner query.
+This does not establish QAT versus PTQ superiority or predict Q6 performance;
+matched comparisons remain planned. Allocated119.53125MiB global/local KV also
+does not establish growing physical memory.
+
+M50 sealed CPU4K checkpoint —5December09:16UTC.
+
+[Own stopped report](reports/2026-12-05-gemma3-4b-qat-cpu4k-hi-and-context.json) binds greeting4.125s and1030input/177output
+70.672s. Canonical fenced JSON fails;7/7facts6/6maps are a separate
+unchanged-inner-text diagnostic. Positive top CPU9module proof and
+separate HTTPnull coexist. Allocated compact/local+global q8cache
+119.53125MiB is not physical growth. Earlier default-render failure
+remains unscored; actual files/code/Indic/long-context/normalIDE/
+vision/tuning remain pending. One conservative Gemma3family counts,
+not each QAT/PTQ/quant. Current30observed/52targets/22unobserved/
+0expanded-complete; canonical105groups1009configs861seals154metrics/
+32dimensions228columns unchanged until a separate M50 append.
+Older dated statuses and original planning tables retain their cutoff.
+
 ## 5 December: new Gemma QAT source evidence
 
 | Claim / question | Actual evidence | Interpretation / correction | Next |

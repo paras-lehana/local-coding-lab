@@ -1,5 +1,61 @@
 # Task log — Local Coding Lab
 
+5December checkpoint checks: full438offline tests PASS33.605s; public audit
+2359files0findings,2513inline filelinks0missing and all5tracked PowerShell files
+parse. Identity/docs5controlsPASS0.179s and actual counter30/52/22/0. Public
+Python/PowerShell remains unchanged. Model-specific native BOS/EOG calibration
+and canonical-wrapper-versus-inner-query lessons added to projectmethodology;
+shared Codex/Claude adapters already route projectAGENTS/methodology and remain
+unchanged. Source reads/report/source pins preserve original unscored failures.
+Staged-byte checks/publication follow, then live default-tool/GPU work continues.
+
+5December selected Gemma CPU reports sealed: TTL270ac802… gives4/34 in80.594s,
+JS81b4c691… gives3/8 in26.125s, SQL7dc88a6a… gives0/20 in48.516s. Raw-source
+format fails all3; SQL's sqlite fence reaches the frozen evaluator and causes
+all20wrapper syntax errors. Inner SQL semantics stay ungraded. Root whole-read
+originals before actual namespace probes/unchanged isolated grading; no repairs
+or Windows candidate execution. Initial TTL grader invocation mistakenly used
+a placeholder review pin and refused before output/execution; corrected actual
+7abab397… pin grades unchanged input. Native lifetimes142.844/86.906/113.766s
+end empty/exited/clean with no new monitored event.
+
+Five identity/docs controls PASS0.179s. Independently reviewed dry/preview/apply
+adopts30observed/52targets/22unobserved/0expanded-complete, retaining every old29
+identity and51other roster row plus original official M50source/artifact. Actual
+community QAT artifact/lineage is separate. Catalog pins1b99e673…/d8c80f06… .
+Nine targeted docs were applied; current coding table/analysis then added to the
+model record, comparison and articles. Canonical1009configs/861seals unchanged
+until separate M50 ingestion. An earlier draft source read lacked the final
+aggregate pin guard; no failed test or admission defect was demonstrated. Root
+reviewed final frozen guard and explicit selected-pin refinement before tests.
+Next default-tool probe/GPU/cache/context/precision/Hindi/normalVSCode/vision;
+goal active, no approval request or expanded-completion/promotion claim.
+
+5December09:28UTC Gemma native work continues. Original BU run stopped before
+generation because the harness expected a literal template BOS; its separate
+failure report9918841a… remains unscored. Source inspection establishes that
+common/chat strips the template BOS and actual generation adds one. Fresh BV
+binding/supplement leaves weights/template/profile/resource/history unchanged.
+Calibrated BW Job1688 closes cleanly after165.484s: greeting4.125s, actual
+1030-token supplied context70.672s. Both actual usage/token roundtrips prove
+one BOS2; selected EOGs include1/106/212. Positive top-level CPU-only module
+proof has nine runtime modules; the nullable HTTP proof is a separate field.
+Native CPU q8 allocations42.50+77.03MiB match119.53125MiB capacity. Sampled
+peak WS2.39751GiB/private0.25858GiB/min available RAM9.94881GiB; unique
+physical KV growth remains unmeasured. Public reportc15c73af… preserves the
+original JSON fence as strict/schema failure; only its separately decoded,
+unchanged inner-content diagnostic gives7/7facts6/6source maps. No retrieval,
+coding, editor,131K retention or expanded completion credit.
+
+Root whole-reviewed the seven selected-action preparation files and original
+source lineage. Six pure/source controls pass0.017s; exact materialization
+preserves original graph/profile/policies and changes only action dispatch
+plus the retained coding hook's16K→4K reserve. Actual offline11-part source
+integration passes. Fresh TTL-only authority passes complete history/resource/
+ownership admission; native session59245 now runs the separately bounded
+CPU4K/2GiB processANDJob/WS3/600s TTL action. No grader/download/other engine
+runs beside it. Identity adoption and report indices remain pending; goal active.
+
 5December checkpoint validation after rotation/acquisition/header: public audit
 2354files0findings;2498inline Markdown targets0missing. Updated-ledger campaign
 regression59PASS9.885s, GGUF-reader3PASS0.015s, identity10PASS0.001s; earlier

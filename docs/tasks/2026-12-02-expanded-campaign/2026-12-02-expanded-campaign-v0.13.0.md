@@ -1,5 +1,19 @@
 # 2 December 2026 expanded model campaign
 
+M50 sealed CPU4K checkpoint —5December09:16UTC.
+
+[Own stopped report](../../../reports/2026-12-05-gemma3-4b-qat-cpu4k-hi-and-context.json) binds greeting4.125s and1030input/177output
+70.672s. Canonical fenced JSON fails;7/7facts6/6maps are a separate
+unchanged-inner-text diagnostic. Positive top CPU9module proof and
+separate HTTPnull coexist. Allocated compact/local+global q8cache
+119.53125MiB is not physical growth. Earlier default-render failure
+remains unscored; actual files/code/Indic/long-context/normalIDE/
+vision/tuning remain pending. One conservative Gemma3family counts,
+not each QAT/PTQ/quant. Current30observed/52targets/22unobserved/
+0expanded-complete; canonical105groups1009configs861seals154metrics/
+32dimensions228columns unchanged until a separate M50 append.
+Older dated statuses and original planning tables retain their cutoff.
+
 **5December continued execution, latest state:** canonical now105groups/
 1009configurations/861seals/154metrics/228columns, preserving all older rows/
 history/80legacy references. Qwen3-8B exact Q4/Q6 weights are retired after its

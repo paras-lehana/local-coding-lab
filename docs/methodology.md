@@ -31,6 +31,18 @@ has provisional Codex-assessed scores and isolated code checks; it is not a lead
 
 ## Freeze inputs before asking the model
 
+Calibrate each family's actual server-rendered prompt, special-token policy
+and generation usage. A literal BOS in embedded Jinja does not establish an
+extra BOS in the rendered request: Gemma's first source-derived expectation
+failed before generation, while its unchanged-template calibrated condition
+proves one automatically added BOS through native tokenization and real usage.
+Native EOG discovery can also include literal tokens beyond configured EOS.
+Keep the initial harness failure and subsequent calibration in separate reports;
+never label a before-generation assertion as incorrect model reasoning. Preserve
+canonical output-format failures alongside separately named inner-fence content
+diagnostics; an extractor that misses a sqlite label cannot establish the inner
+query's semantic accuracy from its wrapper syntax errors.
+
 For a new actual-input rung, exercise the maintained tokenizer-backed fitter's
 real target-admission and bounded search before loading weights. A mock that
 simply returns the requested token count cannot establish that the real fitter

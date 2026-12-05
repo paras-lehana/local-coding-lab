@@ -11,9 +11,12 @@ binds28condition reports; both Q4/Q6 weights are now
 The canonical ledger has1009configurations/861seals/228columns.
 
 **Current candidate:** [Gemma3-4B QAT Q4_0](docs/tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)
-has passed exact download and own-header checks; native/file/code/editor tests
-remain pending.
-Coverage stays29observed/52targets/0expanded-complete. No model is promoted.
+has a [sealed own CPU4K result](reports/2026-12-05-gemma3-4b-qat-cpu4k-hi-and-context.json): hi4.125s;1030token
+supplied answer70.672s. Fenced JSON fails strict format; unchanged inner
+diagnostic7/7facts6/6maps is separate. Positive CPU9module proof,
+119.53125MiB allocated cache; no actual-file/code/editor/long-context
+credit. Coverage30observed/52targets/22unobserved/0expanded-complete;
+canonical ledger1009configs/861seals remains unchanged. No promotion.
 
 **Previous finite candidate:** [Qwen3-8B Q4_K_M](docs/tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md),
 response-observed29of52;23unobserved and zero expanded checklists complete.

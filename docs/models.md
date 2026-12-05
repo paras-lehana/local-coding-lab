@@ -1,13 +1,15 @@
 # Models: results, configurations and individual records
 
 **Latest5December:** [M50 Gemma3-4B QAT](tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)
-has a verified artifact and own header, with native quality still unobserved. Qwen3-8B's
+now has a [sealed own CPU4K response](../reports/2026-12-05-gemma3-4b-qat-cpu4k-hi-and-context.json): hi4.125s,
+1030input70.672s; strict JSON fence failure versus separate7facts/6maps
+inner diagnostic. Positive CPU9module proof; no real-file/code/editor credit. Qwen3-8B's
 [28-report disposition](../reports/2026-12-05-qwen3-8b-final-disposition.json)
 and [exact Q4/Q6 retirement](../reports/2026-12-05-qwen3-8b-retirement.json)
 are complete for its finite round; expanded gaps remain. The canonical matrix
 now has105groups/1009configurations/861seals/154metrics/228columns, preserving
 old rows and adding four unsent fitter plans without seals or scores. Coverage
-remains29observed/52targets/0expanded-complete.
+is30observed/52targets/22unobserved/0expanded-complete.
 
 **5December08:18UTC latest M32 cutoff:** [CPUq8/29K](../reports/2026-12-05-qwen3-8b-q4-ws4p5-cpukv-context29k-replay.json)
 and [GPUq4/29K](../reports/2026-12-05-qwen3-8b-q4-ws4p5-gpuq4kv-context29k-replay.json)

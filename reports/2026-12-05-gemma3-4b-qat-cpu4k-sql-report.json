@@ -1,0 +1,607 @@
+{
+  "schema": "gemma3-4b-qat-own-cpu4k-selected-coding-v1",
+  "roster_id": "M50",
+  "task": "sql_report",
+  "model_id": "gemma3-4b-it-qat-q4_0-community",
+  "artifact": {
+    "repo": "bartowski/google_gemma-3-4b-it-qat-GGUF",
+    "revision": "0e3202d4c2315e5d2796d83c476e0961e4680513",
+    "filename": "google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "bytes": 2370065824,
+    "sha256": "0231e2cba887f4c7834c39b34251e26b2eebbb71dfac0f7e6e2b2c2531c1a583"
+  },
+  "artifact_full_hash_verified": true,
+  "status": "engine-protocol-complete-intentional-owned-job-stop",
+  "started_utc": "2026-12-05T09:36:42.345700+00:00",
+  "finished_utc": "2026-12-05T09:38:47.990816+00:00",
+  "header_sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209",
+  "template_sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4",
+  "configured_context_tokens": 4096,
+  "source_context_tokens": 131072,
+  "profile": {
+    "model": "gemma3-4b-it-qat-q4_0-community",
+    "alias": "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+    "locally_tested": false,
+    "validation_status": "private-prepared-own-gemma-header-reviewed-native-pending",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-cpu-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 6.5,
+    "load_min_commit_available_gib": 4.5,
+    "load_min_vram_free_mib": 2048,
+    "working_set_limit_gib": 3,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {},
+    "args": [
+      "--device",
+      "none",
+      "--gpu-layers",
+      "0",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "Existing original CPU Windows Job owner;2GiB processANDJob/600seconds/active1; independent native authority still required.",
+      "process_commit_limit_bytes": 2147483648,
+      "job_commit_limit_bytes": 2147483648,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Own artifact/header/template inspected. First CPU4K/q8/default-SWA admission WS3/RAM6.5/reserve3.5/commit4.5/GPU2048, unchanged stops. Own native BOS/EOG/usage/cache qualification remains unobserved."
+  },
+  "cohort": "private-m50-job600-hi64-sql_report-phase300-cpu4k-hard2g-default-v1",
+  "command": [
+    "E:\\llm\\runtimes\\b11838-noprefetch-cpu-v1\\llama-server.exe",
+    "-m",
+    "E:\\llm\\models\\google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--cpu-mask",
+    "0x5554",
+    "--cpu-strict",
+    "1",
+    "--cpu-mask-batch",
+    "0x5554",
+    "--cpu-strict-batch",
+    "1",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--predict",
+    "1024",
+    "--temp",
+    "0",
+    "--top-p",
+    "1",
+    "--top-k",
+    "0",
+    "--min-p",
+    "0",
+    "--repeat-penalty",
+    "1",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--timeout",
+    "1200",
+    "--metrics",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "hi": {
+    "id": "hi-cold",
+    "usage": {
+      "completion_tokens": 32,
+      "prompt_tokens": 10,
+      "total_tokens": 42,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 10,
+      "prompt_ms": 448.289,
+      "prompt_per_token_ms": 44.8289,
+      "prompt_per_second": 22.307038539870486,
+      "predicted_n": 32,
+      "predicted_ms": 3811.878,
+      "predicted_per_token_ms": 122.96380645161291,
+      "predicted_per_second": 8.132474334173338
+    },
+    "wire": {
+      "wall_seconds": 4.297000000005937,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.4850000000005821,
+      "first_content_seconds": 0.4850000000005821,
+      "error": null
+    },
+    "actual_request": {
+      "model": "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 64,
+      "temperature": 0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "messages": [
+        {
+          "role": "user",
+          "content": "hi"
+        }
+      ]
+    },
+    "actual_request_deadline_seconds": 110.92200000000594,
+    "literal_final": "Hi there! How's your day going so far? Is there anything you'd like to chat about, or were you just saying hello? 😊",
+    "native_auto_bos_count": 1,
+    "native_auto_bos_id": 2,
+    "native_input_tokens": 10,
+    "ordinary_token_count": 9,
+    "tokenizer_roundtrip_exact": true,
+    "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+    "reasoning_characters": 0,
+    "reasoning_sha256": null
+  },
+  "selected": {
+    "id": "sql_report",
+    "usage": {
+      "completion_tokens": 284,
+      "prompt_tokens": 215,
+      "total_tokens": 499,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 215,
+      "prompt_ms": 9017.776,
+      "prompt_per_token_ms": 41.94314418604651,
+      "prompt_per_second": 23.841798687392547,
+      "predicted_n": 284,
+      "predicted_ms": 39460.193,
+      "predicted_per_token_ms": 139.4353109540636,
+      "predicted_per_second": 7.171784486710443
+    },
+    "wire": {
+      "wall_seconds": 48.51600000000326,
+      "finish_reason": "stop",
+      "first_event_seconds": 9.062999999994645,
+      "first_content_seconds": 9.062999999994645,
+      "error": null
+    },
+    "actual_request": {
+      "model": "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 2048,
+      "temperature": 0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Write one SQLite SELECT query (WITH CTEs allowed), no explanation.\nSchema: customers(id INTEGER PRIMARY KEY, name TEXT); orders(id INTEGER PRIMARY KEY, customer_id INTEGER, status TEXT, created_at TEXT); order_items(order_id INTEGER, quantity INTEGER, unit_cents INTEGER); refunds(order_id INTEGER, cents INTEGER).\nFor EVERY customer, return columns customer_id, paid_order_count, net_cents, latest_paid_order_id. Only status='paid' orders count. Gross is SUM(quantity*unit_cents) per order (0 if none), net subtracts ALL refunds for that order (0 if none). Avoid multiplying item/refund rows. Customers with no paid orders have count=0, net=0, latest=NULL. The latest paid order uses greatest created_at (ISO strings), then greatest id to break ties. Count a paid order even with no items and allow negative net. Order result by customer_id."
+        }
+      ]
+    },
+    "actual_request_deadline_seconds": 290.57799999999406,
+    "literal_final": "```sqlite\nWITH PaidOrders AS (\n  SELECT\n    o.id,\n    o.customer_id,\n    SUM(oi.quantity * oi.unit_cents) AS gross,\n    SUM(r.cents) AS net\n  FROM orders AS o\n  JOIN order_items AS oi\n    ON o.id = oi.order_id\n  LEFT JOIN refunds AS r\n    ON o.id = r.order_id\n  WHERE\n    o.status = 'paid'\n  GROUP BY\n    o.id,\n    o.customer_id\n), CustomerPaidOrders AS (\n  SELECT\n    c.id AS customer_id,\n    COUNT(po.id) AS paid_order_count,\n    po.net AS net_cents,\n    MAX(po.id) AS latest_paid_order_id\n  FROM customers AS c\n  LEFT JOIN PaidOrders AS po\n    ON c.id = po.customer_id\n  GROUP BY\n    c.id\n)\nSELECT\n  co.customer_id,\n  co.paid_order_count,\n  co.net_cents,\n  co.latest_paid_order_id\nFROM CustomerPaidOrders AS co\nORDER BY\n  co.customer_id;\n```",
+    "native_auto_bos_count": 1,
+    "native_auto_bos_id": 2,
+    "native_input_tokens": 215,
+    "ordinary_token_count": 214,
+    "tokenizer_roundtrip_exact": true,
+    "rendered_prompt_sha256": "1bdac631d0b804227aae7f792134a6764b3c25ebf51298f30bb9703ebd78ef01",
+    "reasoning_characters": 0,
+    "reasoning_sha256": null
+  },
+  "native_source_review_sha256": "03602ff50784de76d194a0dc45fb3381192cb16c4b19e17df7b44ecc9cb5ae01",
+  "native_authorization_sha256": "75afa756e3585a6e5934f7b2e15a15eb6db1fee900d1089d0014e0dfc0c8f2f9",
+  "metadata_export_review_sha256": "b340623d0dd18e2e6833c8d0543f1ed590b094845c7179e7da8ea9732e8a79b0",
+  "native_protocol": {
+    "status": "own-m50-selected-markers-bos-eos-eog-and-cache-arenas-proved",
+    "markers": [
+      {
+        "text": "<pad>",
+        "id": 0
+      },
+      {
+        "text": "<eos>",
+        "id": 1
+      },
+      {
+        "text": "<bos>",
+        "id": 2
+      },
+      {
+        "text": "<start_of_turn>",
+        "id": 105
+      },
+      {
+        "text": "<end_of_turn>",
+        "id": 106
+      },
+      {
+        "text": "</s>",
+        "id": 212
+      },
+      {
+        "text": "<start_of_image>",
+        "id": 255999
+      }
+    ],
+    "native_bos_policy": "measured separately per request; actual generation usage must match",
+    "native_eog_tokens": [
+      {
+        "id": 1,
+        "text": "<eos>"
+      },
+      {
+        "id": 106,
+        "text": "<end_of_turn>"
+      },
+      {
+        "id": 212,
+        "text": "</s>"
+      }
+    ],
+    "source_cache_geometry": {
+      "global_cells": 4096,
+      "local_cells": 1280,
+      "global_layers": 5,
+      "local_layers": 29,
+      "global_q8_bytes": 44564480,
+      "local_q8_bytes": 80773120
+    },
+    "literal_cpu_kv_buffer_mib": [
+      42.5,
+      77.03
+    ],
+    "tools_proved": false,
+    "vision_proved": false,
+    "reasoning_effort": null,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null
+  },
+  "native_render": {
+    "status": "own-m50-default-render-matched",
+    "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+    "reasoning_effort": null,
+    "trained_high_or_ultra_proved": false,
+    "actual_file_read": false
+  },
+  "actual_cpu_module_proof": {
+    "status": "observed-cpu-only",
+    "runtime_modules": [
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcryptprimitives.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "sechost.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "win32u.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "limit": "One owned-process observation, not proof of all future DLL loads."
+  },
+  "http_server_module_proof": null,
+  "isolated_grade": {
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 0,
+    "checks_run": 20,
+    "all_frozen_checks_reached": true
+  },
+  "expected_frozen_checks": 20,
+  "raw_source_only_format_pass": false,
+  "literal_fence_observed": true,
+  "source_observations": "Root whole-read original sole sqlite fence. Frozen extraction does not recognize sqlite label, so canonical isolated grade will include unchanged fence; preserve that integration/format effect separately from inner SQL semantics. Inner query joins items/refunds directly, uses refund sum as net, does not aggregate customer net or select latest created_at, and loses itemless paid orders. No repair or canonical fence removal.",
+  "candidate_repaired": false,
+  "original_response_mounted_unchanged": true,
+  "frozen_extracted_source_sha256": "64c140058b9f7a431b72b99897d89fc489f1321493f65523d604a37eee28234a",
+  "namespace_probe_pass": true,
+  "isolation_limits": {
+    "address_space_mib": 768,
+    "cpu_seconds": 20,
+    "wall_seconds": 40
+  },
+  "earlier_grader_entry_refusal": null,
+  "native_allocated_cpu_q8_arenas": {
+    "literal_mib": [
+      42.5,
+      77.03
+    ],
+    "global_bytes": 44564480,
+    "local_bytes": 80773120,
+    "total_bytes": 125337600
+  },
+  "memory": {
+    "scope": "Whole native lifetime; system GPU includes other applications, not model offload.",
+    "samples": 50,
+    "working_set_peak_gib": 2.3974571228027344,
+    "private_commit_peak_gib": 0.25852203369140625,
+    "free_ram_min_gib": 8.777191162109375,
+    "available_commit_min_gib": 16.182479858398438,
+    "free_device_vram_min_mib": 6800.0,
+    "gpu_temperature_max_c": 44.34
+  },
+  "native_process_and_job_commit_limit_bytes_each": 2147483648,
+  "working_set_limit_gib": 3,
+  "whole_native_deadline_seconds": 600,
+  "configured_action_phase_seconds": 300,
+  "native_wall_seconds_including_cleanup": 113.76599999998871,
+  "native_peak_process_bytes": 277585920,
+  "native_peak_job_bytes": 278740992,
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "cleanup_errors": [],
+  "new_monitored_hardware_event": false,
+  "historical_incident_claimed_fixed": false,
+  "first_protocol_reference": {
+    "path": "reports/2026-12-05-gemma3-4b-qat-cpu4k-hi-and-context.json",
+    "sha256": "c15c73afeb52925be75e645c0cab2a570499dcca9605309d9075d13e420888df"
+  },
+  "additional_trained_identities": 0,
+  "whole_twelve_score": null,
+  "weighted_score": null,
+  "expanded_checklist_complete": false,
+  "production_promoted": false,
+  "actual_file_read_credit": false,
+  "actual_editor_credit": false,
+  "effort_level": null,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "limitations": [
+    "One selected frozen task, original source and isolated behavior; raw output format is a separate verdict.",
+    "A fenced behavior result is not a raw-source-only format pass; code was never repaired or executed on Windows.",
+    "Actual request/token/BOS and remaining deadline are preserved; configured300phase is not the per-request allowance.",
+    "Both fixed cache arenas are capacities, not uniquely occupied physical pages or131Kcontext proof.",
+    "Missing module proof stays null; a present proof retains its original one-owned-observation scope.",
+    "This adds no trained identity, full12 score, production/editor claim or expanded completion."
+  ],
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-sql-root-ca-a/qualification.json",
+      "sha256": "345b7ec02533ab93764041458b7e40fc7a2e9b3b3babd280b173165dcb35f8e6"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-sql-root-ca-a/native/receipt.json",
+      "sha256": "f9a01f9be5f7fb4e74b67a7bab56e1e64544bdd92c9e694c8fa88c31324d3cd8"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-sql-root-ca-a/native/events.jsonl",
+      "sha256": "7cd940599dd0c3205794cd0c71eda2c7d7d17980f265dbd597304c5899fb6201"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-sql-root-ca-a/native/process.log",
+      "sha256": "d66419e6204f249cfe99fc8d6cc87fcb435bb87d1f6584739daae74585fba91f"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-sql-root-ca-a/memory.jsonl",
+      "sha256": "2b48a79f0ed7ead1040b984bd28d5ef0fbdeb46a653ed1e1a5c9a862ef096518"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-sql-root-ca-a/module-observations.jsonl",
+      "sha256": "ebc69b9bb2537f435aa45e1ab2b7f9890b56b94b2a983ac0cfee58e5c194e649"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-sql-root-ca-a/working-set-applied.json",
+      "sha256": "285d4d0b63b63dc80cad399bb16924c43292756a88bdf57b11b5660b12fab598"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-sql-root-ca-a/fixed-action.json",
+      "sha256": "bf6549fd43975615ba1c66a2e20f0c7fe47c27d7b19e9b55bd55939c25f80f94"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-sql-root-ca-a/default-template-probe.json",
+      "sha256": "4a50bcec0d07b6b67f9b694a4a7e9498fb79745589215a885eaa2bc7cc5d26ea"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-sql-root-ca-a/props.json",
+      "sha256": "4233e98b3bdaf89981f4ec700baa39d471cfc56b049072d933e385e7edb64be9"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-sql-root-ca-a/hi-cold.request.json",
+      "sha256": "d5e28b20f6fc2b19ea3d8e9ad9110a45b18c60e641e730c39ee67a0af9381d0b"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-sql-root-ca-a/hi-cold.response.json",
+      "sha256": "76f5ef93d9e319906c3899c2d5b59cd067ecc8b13427dea3327b015fdca35d32"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-sql-root-ca-a/hi-cold.input.json",
+      "sha256": "5541b5cfb339aacb3612829658152777655a92e78564b8bfb29b82dba168c005"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-sql-root-ca-a/hi-cold.delivery.json",
+      "sha256": "f6905bd322c697c21d129666e134ee0a3b9f3a8003c13b1e2cdec379832b470d"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-sql-root-ca-a/sql_report.request.json",
+      "sha256": "31d5e63e1cf17fd97adbd24a1494641a3e34d09cca1b0cb84eaa32d9dd16efa5"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-sql-root-ca-a/sql_report.response.json",
+      "sha256": "621e49d92a12ba120d786e3184a4a14392f0e57bd03d1c9648c157b90eade712"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-sql-root-ca-a/sql_report.input.json",
+      "sha256": "ae1917ed519d08cb127a71d66af794ef400a828d7128d2ffff7fd0cb645849b7"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-sql-root-ca-a/sql_report.delivery.json",
+      "sha256": "86ecf082affc4863d25940e299e4105f8928146ffd3e8fc639d99aec90cc7efe"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-sql-isolated-grade-root-cb-a/grade.json",
+      "sha256": "f346ac9c68d3eef95f6b35e85a6561d4b64ee49614c8115deb4a2593dbcad1fb"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-sql-isolated-grade-root-cb-a/probe.json",
+      "sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-sql-isolated-grade-root-cb-a/outcome.json",
+      "sha256": "3889433c0355d7fde12e1dbd4f79d183e4a29205e3c2db34a94906b751441494"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-sql-grade-review-root-cb-a/review.json",
+      "sha256": "8b248a0bcf543a38eeb194da437a7df76b7ed802c37d3c52c1e4cf80c977c3bc"
+    },
+    {
+      "path": "benchmarks/checks/coding-v1/suite.py",
+      "sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-qat-own-header-root-br-a/header.json",
+      "sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-qat-own-header-root-br-a/embedded-template.jinja",
+      "sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4"
+    }
+  ]
+}

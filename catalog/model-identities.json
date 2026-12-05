@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 29,
+  "declared_observed_identity_count": 30,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1059,6 +1059,54 @@
       "model_report": "docs/tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md",
       "checklist_complete": false,
       "checklist_reference": "docs/tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "google/gemma-3-4b-it",
+      "display_name": "Gemma3-4B-it community QAT Q4_0; first CPU qualification only, expanded checklist incomplete",
+      "stage": "response_observed",
+      "artifact_sha256": "0231e2cba887f4c7834c39b34251e26b2eebbb71dfac0f7e6e2b2c2531c1a583",
+      "evidence_reference": "reports/2026-12-05-gemma3-4b-qat-cpu4k-hi-and-context.json",
+      "evidence_sha256": "c15c73afeb52925be75e645c0cab2a570499dcca9605309d9075d13e420888df",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Actual response only after the pinned public first report is sealed and reviewed. A greeting or supplied1K control is not actual-file grounding, coding quality, long-context retention, vision, live IDE or complete-checklist proof.",
+      "source": {
+        "repo": "google/gemma-3-4b-it",
+        "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+        "url": "https://huggingface.co/google/gemma-3-4b-it/tree/093f9f388b31de276ce2de164bdc2081324b9767",
+        "license": "gemma",
+        "architecture": "gemma3",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "bartowski/google_gemma-3-4b-it-qat-GGUF",
+        "revision": "0e3202d4c2315e5d2796d83c476e0961e4680513",
+        "url": "https://huggingface.co/bartowski/google_gemma-3-4b-it-qat-GGUF/tree/0e3202d4c2315e5d2796d83c476e0961e4680513",
+        "files": [
+          {
+            "filename": "google_gemma-3-4b-it-qat-Q4_0.gguf",
+            "bytes": 2370065824,
+            "expected_sha256": "0231e2cba887f4c7834c39b34251e26b2eebbb71dfac0f7e6e2b2c2531c1a583"
+          }
+        ],
+        "total_bytes": 2370065824,
+        "scope": "Exact independently acquired community QAT rendition; root verified full artifact. Public response evidence pin remains a prerequisite for observation/count adoption. It is not the original planned3155051328byte officialGoogleGGUF."
+      },
+      "lineage": {
+        "conservative_counted_family": "google/gemma-3-4b-it",
+        "runtime_model_id": "gemma3-4b-it-qat-q4_0-community",
+        "reported_trained_lineage": "google/gemma-3-4b-it-qat-q4_0-unquantized",
+        "tested_artifact_declared_qat_rendition": true,
+        "exact_qat_training_checkpoint_revision_verified": false,
+        "exact_publisher_base_revision_used_for_quantization_verified": false,
+        "numeric_parity_with_original_planned_google_gguf_verified": false,
+        "qat_equated_to_plain_post_training_quantization": false,
+        "additional_identity_for_qat_or_quantizer_claimed": false,
+        "original_M50_roster_source_and_artifact_preserved": true
+      },
+      "model_report": "docs/tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
       "checklist_status": "incomplete"
     }
   ],

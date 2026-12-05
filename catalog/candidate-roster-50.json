@@ -3,7 +3,7 @@
   "review_date": "2026-12-05",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "29 distinct response-observed identities /52 source-pinned targets /23 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
+  "counting_note": "30 distinct response-observed identities /52 source-pinned targets /22 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -2392,9 +2392,9 @@
     {
       "roster_id": "M50",
       "trained_checkpoint_id": "google/gemma-3-4b-it",
-      "name": "Gemma3-4B-it",
-      "status": "not-tried",
-      "stage": "announced",
+      "name": "Gemma3-4B-it community QAT Q4_0; first CPU qualification only, expanded checklist incomplete",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "google/gemma-3-4b-it",
         "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
@@ -2418,12 +2418,12 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "small-priority",
-      "runtime_gate": "gemma3 source exists; official QAT hash and projector separately verified",
+      "runtime_gate": "Own community-QAT CPU4K report sealed; original official artifact/projector and actual files/coding/long-context/IDE/vision remain separately untried.",
       "test_question": "Small multilingual instruction/code and document-vision control after text baseline",
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "recorded",
-        "native_response": "not-tried",
+        "native_response": "observed-see-report",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "partial-or-not-tried",
@@ -2434,8 +2434,36 @@
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md",
+      "evidence_reference": "reports/2026-12-05-gemma3-4b-qat-cpu4k-hi-and-context.json",
+      "evidence_sha256": "c15c73afeb52925be75e645c0cab2a570499dcca9605309d9075d13e420888df",
+      "artifact_sha256": "0231e2cba887f4c7834c39b34251e26b2eebbb71dfac0f7e6e2b2c2531c1a583",
+      "tested_artifact": {
+        "repo": "bartowski/google_gemma-3-4b-it-qat-GGUF",
+        "revision": "0e3202d4c2315e5d2796d83c476e0961e4680513",
+        "url": "https://huggingface.co/bartowski/google_gemma-3-4b-it-qat-GGUF/tree/0e3202d4c2315e5d2796d83c476e0961e4680513",
+        "files": [
+          {
+            "filename": "google_gemma-3-4b-it-qat-Q4_0.gguf",
+            "bytes": 2370065824,
+            "expected_sha256": "0231e2cba887f4c7834c39b34251e26b2eebbb71dfac0f7e6e2b2c2531c1a583"
+          }
+        ],
+        "total_bytes": 2370065824,
+        "scope": "Exact independently acquired community QAT rendition; root verified full artifact. Public response evidence pin remains a prerequisite for observation/count adoption. It is not the original planned3155051328byte officialGoogleGGUF."
+      },
+      "lineage": {
+        "conservative_counted_family": "google/gemma-3-4b-it",
+        "runtime_model_id": "gemma3-4b-it-qat-q4_0-community",
+        "reported_trained_lineage": "google/gemma-3-4b-it-qat-q4_0-unquantized",
+        "tested_artifact_declared_qat_rendition": true,
+        "exact_qat_training_checkpoint_revision_verified": false,
+        "exact_publisher_base_revision_used_for_quantization_verified": false,
+        "numeric_parity_with_original_planned_google_gguf_verified": false,
+        "qat_equated_to_plain_post_training_quantization": false,
+        "additional_identity_for_qat_or_quantizer_claimed": false,
+        "original_M50_roster_source_and_artifact_preserved": true
+      }
     },
     {
       "roster_id": "M51",

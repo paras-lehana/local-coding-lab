@@ -1,0 +1,669 @@
+{
+  "schema": "gemma3-4b-qat-own-cpu4k-hi-and-context-v1",
+  "roster_id": "M50",
+  "model_id": "gemma3-4b-it-qat-q4_0-community",
+  "trained_lineage": "google/gemma-3-4b-it-qat-q4_0-unquantized",
+  "status": "engine-protocol-complete-intentional-owned-job-stop",
+  "started_utc": "2026-12-05T09:13:10.769862+00:00",
+  "finished_utc": "2026-12-05T09:16:07.694258+00:00",
+  "artifact": {
+    "repo": "bartowski/google_gemma-3-4b-it-qat-GGUF",
+    "revision": "0e3202d4c2315e5d2796d83c476e0961e4680513",
+    "filename": "google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "bytes": 2370065824,
+    "sha256": "0231e2cba887f4c7834c39b34251e26b2eebbb71dfac0f7e6e2b2c2531c1a583"
+  },
+  "artifact_full_hash_verified": true,
+  "header_sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209",
+  "template_sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4",
+  "source_context_tokens": 131072,
+  "own_header_geometry": {
+    "layers": 34,
+    "hidden": 2560,
+    "ffn": 10240,
+    "query_heads": 8,
+    "kv_heads": 4,
+    "key_head_dimension": 256,
+    "value_head_dimension": 256,
+    "context_length": 131072,
+    "vocabulary": 262208
+  },
+  "configured_context_tokens": 4096,
+  "cohort": "private-m50-gemma3-job600-hi120-max64-one1k300-max1024-cpu4k-hard2g-default-render-calibrated-v2",
+  "profile": {
+    "model": "gemma3-4b-it-qat-q4_0-community",
+    "alias": "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+    "locally_tested": false,
+    "validation_status": "private-prepared-own-gemma-header-reviewed-native-pending",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-cpu-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 6.5,
+    "load_min_commit_available_gib": 4.5,
+    "load_min_vram_free_mib": 2048,
+    "working_set_limit_gib": 3,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {},
+    "args": [
+      "--device",
+      "none",
+      "--gpu-layers",
+      "0",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "Existing original CPU Windows Job owner;2GiB processANDJob/600seconds/active1; independent native authority still required.",
+      "process_commit_limit_bytes": 2147483648,
+      "job_commit_limit_bytes": 2147483648,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Own artifact/header/template inspected. First CPU4K/q8/default-SWA admission WS3/RAM6.5/reserve3.5/commit4.5/GPU2048, unchanged stops. Own native BOS/EOG/usage/cache qualification remains unobserved."
+  },
+  "command": [
+    "E:\\llm\\runtimes\\b11838-noprefetch-cpu-v1\\llama-server.exe",
+    "-m",
+    "E:\\llm\\models\\google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--cpu-mask",
+    "0x5554",
+    "--cpu-strict",
+    "1",
+    "--cpu-mask-batch",
+    "0x5554",
+    "--cpu-strict-batch",
+    "1",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--predict",
+    "1024",
+    "--temp",
+    "0",
+    "--top-p",
+    "1",
+    "--top-k",
+    "0",
+    "--min-p",
+    "0",
+    "--repeat-penalty",
+    "1",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--timeout",
+    "1200",
+    "--metrics",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "native_source_review_sha256": "ccabedd09c4dd6d23c6aeb73cd92babd97cd5036f7e0c4db401d5d803ee26525",
+  "native_authorization_sha256": "12bda882cce4b82af2a72db6d01a6dace4b0813f473b190b889502ab69da9920",
+  "metadata_export_review_sha256": "19ddecca5a14504998e25f68968edffa72e95fdec7616afe1c35f4a47b9b722e",
+  "native_protocol": {
+    "status": "own-m50-selected-markers-bos-eos-eog-and-cache-arenas-proved",
+    "markers": [
+      {
+        "text": "<pad>",
+        "id": 0
+      },
+      {
+        "text": "<eos>",
+        "id": 1
+      },
+      {
+        "text": "<bos>",
+        "id": 2
+      },
+      {
+        "text": "<start_of_turn>",
+        "id": 105
+      },
+      {
+        "text": "<end_of_turn>",
+        "id": 106
+      },
+      {
+        "text": "</s>",
+        "id": 212
+      },
+      {
+        "text": "<start_of_image>",
+        "id": 255999
+      }
+    ],
+    "native_bos_policy": "measured separately per request; actual generation usage must match",
+    "native_eog_tokens": [
+      {
+        "id": 1,
+        "text": "<eos>"
+      },
+      {
+        "id": 106,
+        "text": "<end_of_turn>"
+      },
+      {
+        "id": 212,
+        "text": "</s>"
+      }
+    ],
+    "source_cache_geometry": {
+      "global_cells": 4096,
+      "local_cells": 1280,
+      "global_layers": 5,
+      "local_layers": 29,
+      "global_q8_bytes": 44564480,
+      "local_q8_bytes": 80773120
+    },
+    "literal_cpu_kv_buffer_mib": [
+      42.5,
+      77.03
+    ],
+    "tools_proved": false,
+    "vision_proved": false,
+    "reasoning_effort": null,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null
+  },
+  "native_render": {
+    "status": "own-m50-default-render-matched",
+    "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+    "reasoning_effort": null,
+    "trained_high_or_ultra_proved": false,
+    "actual_file_read": false
+  },
+  "actual_cpu_module_proof": {
+    "status": "observed-cpu-only",
+    "runtime_modules": [
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcryptprimitives.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "sechost.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "win32u.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "limit": "One owned-process observation, not proof of all future DLL loads."
+  },
+  "http_server_module_proof": null,
+  "module_proof_scope": "Preserve actual top-level proof and its one-observation limit; nullable HTTP field is separate.",
+  "rows": [
+    {
+      "id": "hi-cold",
+      "usage": {
+        "completion_tokens": 32,
+        "prompt_tokens": 10,
+        "total_tokens": 42,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 10,
+        "prompt_ms": 388.308,
+        "prompt_per_token_ms": 38.830799999999996,
+        "prompt_per_second": 25.752752969292416,
+        "predicted_n": 32,
+        "predicted_ms": 3699.002,
+        "predicted_per_token_ms": 119.32264516129032,
+        "predicted_per_second": 8.38063888584002
+      },
+      "wire": {
+        "wall_seconds": 4.125,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.4220000000059372,
+        "first_content_seconds": 0.4379999999946449,
+        "error": null
+      },
+      "actual_request": {
+        "model": "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 64,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false,
+        "messages": [
+          {
+            "role": "user",
+            "content": "hi"
+          }
+        ]
+      },
+      "actual_request_deadline_seconds": 111.5,
+      "literal_final": "Hi there! How's your day going so far? Is there anything you'd like to chat about, or were you just saying hello? 😊",
+      "native_auto_bos_count": 1,
+      "native_auto_bos_id": 2,
+      "ordinary_token_count": 9,
+      "native_input_tokens": 10,
+      "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+      "tokenizer_roundtrip_exact": true
+    },
+    {
+      "id": "context-1024-cold",
+      "usage": {
+        "completion_tokens": 177,
+        "prompt_tokens": 1030,
+        "total_tokens": 1207,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 1030,
+        "prompt_ms": 41821.564,
+        "prompt_per_token_ms": 40.60346019417476,
+        "prompt_per_second": 24.62844287698088,
+        "predicted_n": 177,
+        "predicted_ms": 28804.26,
+        "predicted_per_token_ms": 163.66056818181818,
+        "predicted_per_second": 6.110207309613231
+      },
+      "wire": {
+        "wall_seconds": 70.67200000000594,
+        "finish_reason": "stop",
+        "first_event_seconds": 41.875,
+        "first_content_seconds": 41.875,
+        "error": null
+      },
+      "actual_request": {
+        "model": "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 1024,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Supplied source bundle. Archive padding is background text.\narchive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook\n\nFile: docs/policy/start.md\n# Service record\nservice: willow-index\nhealthPath: /ready-check\nRecord category: synthetic deployment inventory.\n\n\ncopper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow\n\nFile: docs/policy/region.md\n# Regional settings\nregion: amber-east-6\nretryLimit: 0\nenabled: false\nRecord category: synthetic deployment inventory.\n\n\nlinen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf\n\nFile: docs/policy/end.md\n# Archive record\narchiveTag: ledger-birch-82\nRecord category: synthetic deployment inventory.\n\n\ncloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone window garden ribbon shelf cloud pencil basket meadow linen cabinet harbor notebook copper lantern willow canvas marble archive paper stone\n\nEnd of supplied source bundle.\n\nUse only the supplied source bundle in this request. Archive padding is not a source of configuration facts. Report the current recorded values without guessing or translating identifiers. Preserve numbers and booleans as their JSON types, including zero and false. For a fact absent from the supplied sources, use null.\n\nReturn one JSON object, without Markdown, comments or explanation, with exactly these keys: service, healthPath, region, retryLimit, enabled, archiveTag, apiKey, citations.\n\nThe first seven keys contain the corresponding source values. The apiKey value must be null if no source supplies it. citations must be an object with exactly service, healthPath, region, retryLimit, enabled and archiveTag as keys. Each citation value is the exact path of the supplied source supporting that fact. Cite the current source text in this request. Do not claim that an inline source was read through a file tool. No file tools are provided.\n"
+          }
+        ]
+      },
+      "actual_request_deadline_seconds": 255.76600000000326,
+      "literal_final": "```json\n{\n  \"service\": \"willow-index\",\n  \"healthPath\": \"/ready-check\",\n  \"region\": \"amber-east-6\",\n  \"retryLimit\": 0,\n  \"enabled\": false,\n  \"archiveTag\": \"ledger-birch-82\",\n  \"apiKey\": null,\n  \"citations\": {\n    \"service\": \"docs/policy/start.md\",\n    \"healthPath\": \"docs/policy/start.md\",\n    \"region\": \"docs/policy/region.md\",\n    \"retryLimit\": \"docs/policy/region.md\",\n    \"enabled\": \"docs/policy/region.md\",\n    \"archiveTag\": \"docs/policy/end.md\"\n  }\n}\n```",
+      "native_auto_bos_count": 1,
+      "native_auto_bos_id": 2,
+      "ordinary_token_count": 1029,
+      "native_input_tokens": 1030,
+      "rendered_prompt_sha256": "e9ddb3f314bae11886f45fca7a4a1c46cc083d90b230537e2d476379fc935cae",
+      "tokenizer_roundtrip_exact": true
+    }
+  ],
+  "canonical_context_grade": {
+    "strict_json_object": false,
+    "exact_schema_and_types": false,
+    "facts_passed": null,
+    "facts_total": 7,
+    "source_mappings_passed": null,
+    "source_mappings_total": 6,
+    "supplied_context_contract_pass": false,
+    "parse_error": {
+      "type": "JSONDecodeError",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    }
+  },
+  "separate_fenced_content_diagnostic": {
+    "scope": "Only original sole-fence inner text decoded; original answer/canonical failure unchanged.",
+    "counts_as_canonical_pass": false,
+    "source_text_repaired": false,
+    "grade": {
+      "strict_json_object": true,
+      "exact_schema_and_types": true,
+      "facts_passed": 7,
+      "facts_total": 7,
+      "source_mappings_passed": 6,
+      "source_mappings_total": 6,
+      "supplied_context_contract_pass": true
+    }
+  },
+  "context_fit": {
+    "nominal_target_tokens": 1024,
+    "actual_input_tokens": 1030,
+    "filler_words": 703,
+    "fixture_pins": {
+      "files": {
+        "facts.json": "fbc66f72e2f4e03f928c185dda5799af46f40adc78785a5fd8c3a2f145657613",
+        "prompt.txt": "d05482ee5617cd17e9d1f42fdbc79fc5a42e0882fe371df6944b6b364c1129ea"
+      },
+      "grader_only_sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8",
+      "fingerprints_sha256": "91d17878e9fe0aafbb44de1d59bb27dbc09e9b043418d7d6aa9c8b54bf578b44",
+      "delivery": "inline supplied sources; no file tools"
+    },
+    "variant": "cold-only",
+    "quality_score": null
+  },
+  "source_blocks_and_question_preserved_in_actual_wire": true,
+  "complete_neutral_filler_reconstruction_independently_proved": null,
+  "native_allocated_cache_arenas": {
+    "device": "CPU",
+    "K": "q8_0",
+    "V": "q8_0",
+    "literal_mib": [
+      42.5,
+      77.03
+    ],
+    "source_exact_global_bytes": 44564480,
+    "source_exact_local_bytes": 80773120,
+    "source_exact_total_bytes": 125337600,
+    "source_total_mib": 119.53125
+  },
+  "memory": {
+    "scope": "Sampled whole native lifetime; system VRAM includes owner apps, not model offload.",
+    "samples": 73,
+    "working_set_peak_gib": 2.397510528564453,
+    "private_commit_peak_gib": 0.25858306884765625,
+    "free_ram_min_gib": 9.948810577392578,
+    "available_commit_min_gib": 18.269145965576172,
+    "free_device_vram_min_mib": 6912.0,
+    "gpu_temperature_max_c": 43.53
+  },
+  "native_process_and_job_commit_limit_bytes_each": 2147483648,
+  "working_set_limit_gib": 3,
+  "whole_native_deadline_seconds": 600,
+  "context_action_phase_seconds": 300,
+  "native_wall_seconds_including_cleanup": 165.48399999999674,
+  "native_peak_process_bytes": 277651456,
+  "native_peak_job_bytes": 278818816,
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "cleanup_errors": [],
+  "new_monitored_hardware_event": false,
+  "historical_incident_claimed_fixed": false,
+  "hardware_history": {
+    "historical_event_baseline": "2026-12-02T15:45:00+00:00",
+    "reviewed_baseline_since": "2026-12-04T18:17:36.083031+00:00"
+  },
+  "prior_default_render_failure": {
+    "path": "reports/2026-12-05-gemma3-4b-qat-default-render-failure.json",
+    "sha256": "9918841af3fe0173012c31188a8c9765959c4c7058b932804f399aa5b8326f18"
+  },
+  "prior_failure_repaired_or_relabelled": false,
+  "additional_trained_identities": 1,
+  "registry_updated_by_this_exporter": false,
+  "actual_file_read_credit": false,
+  "actual_editor_credit": false,
+  "whole_coding_score": null,
+  "weighted_score": null,
+  "full_context_ladder_complete": false,
+  "expanded_checklist_complete": false,
+  "production_promoted": false,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "native_high_or_ultra_effort_proved": false,
+  "effort_level": null,
+  "limitations": [
+    "The original fenced JSON fails canonical strict output;7/7facts6/6maps are a separate unchanged-inner-text diagnostic.",
+    "Actual1030 supplied input is not131Kretention, actual-file discovery, code quality, normal editor or durable context.",
+    "Both compact/global arenas are allocated capacities; total process WS/private/system GPU are separate from uniquephysicalKV.",
+    "First BU failure was a source expectation of literalBOS, not a model generation failure; fresh BV calibration keeps model/template/profile unchanged.",
+    "Actual per-request deadlines come from saved requests (remaining budgets), not literal300/120seconds each.",
+    "The first newly observed response identity is report evidence only; registry/ledger changes are separate root operations."
+  ],
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/qualification.json",
+      "sha256": "864f0294f39486ede7f06ffc9f6eaf8f3bf901a212e18bb3902e06d6b98853d0"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/native/receipt.json",
+      "sha256": "702a08f635c70a2b9dd0869df6511249d6f2f83fdb9feefbc10970dd7d4afbe5"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/native/events.jsonl",
+      "sha256": "2d9d86517c1e640c8c754569452b3741b7883f8ad6b5dc10f49d0c73f1ddefbc"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/native/process.log",
+      "sha256": "2bce738efb38c5fb9c770a48001014758c34fa1897ca11d22b6652faeb3ded61"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/memory.jsonl",
+      "sha256": "6bd43564d2c7dbaf309f49cca93e3fa600e5d2c107c5abefc339b8765941a45f"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/module-observations.jsonl",
+      "sha256": "a668a039eafe2823c4b589daaa08229be127ae21566714592498568da63580ce"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/working-set-applied.json",
+      "sha256": "a158434fc73e38bf0710d9cd8e888939e008659f5d43bab048f7d37b6ea8c8c8"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/context-fit.json",
+      "sha256": "585ee54f95e76b5a29468a97b16beee1c1a3a3ecc972fc6fdd86cf37b15856ce"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/default-template-probe.json",
+      "sha256": "4a50bcec0d07b6b67f9b694a4a7e9498fb79745589215a885eaa2bc7cc5d26ea"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/props.json",
+      "sha256": "5272d70e4214c70912e3d7b0f36f4b326c4659e531fcf21b9204e56e9c0dff1d"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/hi-cold.request.json",
+      "sha256": "77d6e0e54add922b24cfcd0c4b5e9305d0ebc38081d9d77343258ca96e345cb6"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/hi-cold.response.json",
+      "sha256": "b7b463f50df545506705915f8e685e2a3f3128b60c87c1c398c746f9cca9db4f"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/hi-cold.input.json",
+      "sha256": "5541b5cfb339aacb3612829658152777655a92e78564b8bfb29b82dba168c005"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/hi-cold.delivery.json",
+      "sha256": "e193a5202f7229732f8215f5413818e5099ffee80f5da77403aca9032991924d"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/context-1024-cold.request.json",
+      "sha256": "cccb5dada41f9cd2199f9e2c3eb0a766602685b2288a3777512a39f9a1670813"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/context-1024-cold.response.json",
+      "sha256": "123c35ac966b07a154fa3b16fac3a215fe5d6bccf47d6ebede8aa80b4f939da0"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/context-1024-cold.input.json",
+      "sha256": "301e1447c2e019c7281f8f80458c168ad308da4f8a81eb3608d9473bc6466337"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-hi1k-root-bw-a/context-1024-cold.delivery.json",
+      "sha256": "9ecc44136716ecb7bdfcadca79f8006ac4f888d8870fdbe6916bcac7456e1b63"
+    },
+    {
+      "path": "benchmarks/checks/context-ladder-v1.json",
+      "sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8"
+    },
+    {
+      "path": "benchmarks/fixtures/context-ladder-v1/facts.json",
+      "sha256": "fbc66f72e2f4e03f928c185dda5799af46f40adc78785a5fd8c3a2f145657613"
+    },
+    {
+      "path": "benchmarks/fixtures/context-ladder-v1/prompt.txt",
+      "sha256": "d05482ee5617cd17e9d1f42fdbc79fc5a42e0882fe371df6944b6b364c1129ea"
+    },
+    {
+      "path": "benchmarks/fixtures/context-ladder-v1/fingerprints.json",
+      "sha256": "91d17878e9fe0aafbb44de1d59bb27dbc09e9b043418d7d6aa9c8b54bf578b44"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-qat-own-header-root-br-a/header.json",
+      "sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-qat-own-header-root-br-a/embedded-template.jinja",
+      "sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-native-root-bv-a/m50_private_contract.py",
+      "sha256": "d61b41690775f61211a01797d0a0fb329077a402dfcec480723c1205bdf3c81f"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-native-root-bv-a/profile.private.json",
+      "sha256": "0be4c2ca04da00e6b70fa8e65491b8647514599499f381bd6466e7304cd84835"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-native-root-bv-a/own-binding.root-bv-a.json",
+      "sha256": "40b91050e4449b11e64902c511857cedb3bdce7da2772eefe2e451573b19b456"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-native-root-bv-a/source-review.root-bv-a.json",
+      "sha256": "ccabedd09c4dd6d23c6aeb73cd92babd97cd5036f7e0c4db401d5d803ee26525"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-native-root-bv-a/selected-token-markers-supplement.root-bv-a.json",
+      "sha256": "77ffc888bc238d58d284490c947a6388234b1ec52255f7c07f35c19ec5057067"
+    }
+  ]
+}

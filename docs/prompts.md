@@ -1,5 +1,56 @@
 # Prompt log — Local Coding Lab
 
+5December checkpoint verification:438offline tests PASS33.605s, audit2359/0,
+inline links2513/0 and PowerShell5files/0errors. Metadata controls5PASS0.179s,
+independent actual counter30/52/22/0. Projectmethodology now routes own actual
+server BOS/EOG/token-usage calibration and separate canonical SQLite-wrapper
+errors; shared adapters unchanged because their projectinstruction routing
+already applies. Public executable code unchanged; staged evidence verification
+and commit precede the next owned live load. Ongoing goal remains active.
+
+## 5December Gemma code reports and30th responding family
+
+Continue owner's useful combinations, normalVSCode checks, report/checklist and
+rotation without approval prompts before50distinct models. Three separately
+bounded CPU responses now have source-reviewed sealed reports: TTL4/34/80.594s,
+JS3/8/26.125s, SQL0/20/48.516s. Fenced-source format fails all3; SQL's unchanged
+sqlite wrapper dominates the frozen errors, inner semantics still ungraded.
+Actual namespace/unchanged grading follows clean native stop; no code repaired
+or executed on Windows. A root placeholder-pin invocation refused before grade
+output/candidate execution; corrected exact pin then graded unchanged TTL.
+
+Metadata5controls PASS0.179s, separate previews/apply retain29oldidentities/
+51other roster rows and original official artifact/source, adding one
+conservative Gemma family from sealed responsec15c73af… . Count30/52/22/0;
+QAT/PTQ/quant variants add no identities. Nine docs updated, then selected
+coding table/analysis added to model/comparison/articles. Earlier draft source
+read versus final frozen pin guard was resolved before execution; no invented
+test failure. Canonical1009/861 stays unchanged pending separate M50 ingestion.
+Full12, tools, GPU/cache/context/precision/Indic/normal editor/vision and the
+remaining roster continue. This is a progress checkpoint, not goal completion.
+
+## 5December09:28UTC autonomous Gemma protocol and selected coding continuation
+
+Standing owner request: test useful combinations and normal VSCode tasks,
+report/checklist each model, rotate without asking before at least50distinct
+responding identities. This is an intermediate progress entry, not closeout.
+Root reread projectAGENTS/sharedCodex/logging/router/context-maintenance and
+project task/methodology/current Gemma plan after recovery. BU's before-answer
+literal-BOS forecast failure is retained separately; calibrated BW protocol
+returns greeting4.125s and actual1030-token context70.672s, clean owned Job.
+Public protocol reportc15c73af… records canonical JSON-fence failure and only
+separate inner-content7/7facts6/6maps. Both CPU cache arenas total119.53125MiB;
+WS/private/available RAM are separate counters, physical KV growth null.
+
+Root six selected-action source controls pass0.017s; actual immutable-source
+materialization and11-part integration pass. Fresh authority then session59245
+starts exactly one frozen TTL CPU4K action with unchanged2GiB processANDJob,
+WS3/600s/full event history. No owner app cleanup, clocks/drivers, production
+settings or secret spending. Subsequent JS/SQL/default-tool rendering, GPU/
+cache/context/precision/Hindi/vision/normal editor and full report remain in
+the ordered Gemma checklist. Count remains29registered until separate actual
+protocol-evidence adoption; no expanded-complete checklist or promotion.
+
 ## 5December checkpoint validation and continued native work
 
 Repository after exact retirement and M50 verified own-header: audit2354/0,

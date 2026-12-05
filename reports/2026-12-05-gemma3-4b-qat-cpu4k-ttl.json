@@ -1,0 +1,607 @@
+{
+  "schema": "gemma3-4b-qat-own-cpu4k-selected-coding-v1",
+  "roster_id": "M50",
+  "task": "ttl_lru",
+  "model_id": "gemma3-4b-it-qat-q4_0-community",
+  "artifact": {
+    "repo": "bartowski/google_gemma-3-4b-it-qat-GGUF",
+    "revision": "0e3202d4c2315e5d2796d83c476e0961e4680513",
+    "filename": "google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "bytes": 2370065824,
+    "sha256": "0231e2cba887f4c7834c39b34251e26b2eebbb71dfac0f7e6e2b2c2531c1a583"
+  },
+  "artifact_full_hash_verified": true,
+  "status": "engine-protocol-complete-intentional-owned-job-stop",
+  "started_utc": "2026-12-05T09:27:29.303533+00:00",
+  "finished_utc": "2026-12-05T09:30:03.684093+00:00",
+  "header_sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209",
+  "template_sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4",
+  "configured_context_tokens": 4096,
+  "source_context_tokens": 131072,
+  "profile": {
+    "model": "gemma3-4b-it-qat-q4_0-community",
+    "alias": "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+    "locally_tested": false,
+    "validation_status": "private-prepared-own-gemma-header-reviewed-native-pending",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-cpu-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 6.5,
+    "load_min_commit_available_gib": 4.5,
+    "load_min_vram_free_mib": 2048,
+    "working_set_limit_gib": 3,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {},
+    "args": [
+      "--device",
+      "none",
+      "--gpu-layers",
+      "0",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "Existing original CPU Windows Job owner;2GiB processANDJob/600seconds/active1; independent native authority still required.",
+      "process_commit_limit_bytes": 2147483648,
+      "job_commit_limit_bytes": 2147483648,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Own artifact/header/template inspected. First CPU4K/q8/default-SWA admission WS3/RAM6.5/reserve3.5/commit4.5/GPU2048, unchanged stops. Own native BOS/EOG/usage/cache qualification remains unobserved."
+  },
+  "cohort": "private-m50-job600-hi64-ttl_lru-phase300-cpu4k-hard2g-default-v1",
+  "command": [
+    "E:\\llm\\runtimes\\b11838-noprefetch-cpu-v1\\llama-server.exe",
+    "-m",
+    "E:\\llm\\models\\google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--cpu-mask",
+    "0x5554",
+    "--cpu-strict",
+    "1",
+    "--cpu-mask-batch",
+    "0x5554",
+    "--cpu-strict-batch",
+    "1",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--predict",
+    "1024",
+    "--temp",
+    "0",
+    "--top-p",
+    "1",
+    "--top-k",
+    "0",
+    "--min-p",
+    "0",
+    "--repeat-penalty",
+    "1",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--timeout",
+    "1200",
+    "--metrics",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "hi": {
+    "id": "hi-cold",
+    "usage": {
+      "completion_tokens": 32,
+      "prompt_tokens": 10,
+      "total_tokens": 42,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 10,
+      "prompt_ms": 419.024,
+      "prompt_per_token_ms": 41.9024,
+      "prompt_per_second": 23.864981480774368,
+      "predicted_n": 32,
+      "predicted_ms": 3750.017,
+      "predicted_per_token_ms": 120.96829032258064,
+      "predicted_per_second": 8.266629191281
+    },
+    "wire": {
+      "wall_seconds": 4.203000000008615,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.45300000000861473,
+      "first_content_seconds": 0.45300000000861473,
+      "error": null
+    },
+    "actual_request": {
+      "model": "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 64,
+      "temperature": 0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "messages": [
+        {
+          "role": "user",
+          "content": "hi"
+        }
+      ]
+    },
+    "actual_request_deadline_seconds": 110.95300000000861,
+    "literal_final": "Hi there! How's your day going so far? Is there anything you'd like to chat about, or were you just saying hello? 😊",
+    "native_auto_bos_count": 1,
+    "native_auto_bos_id": 2,
+    "native_input_tokens": 10,
+    "ordinary_token_count": 9,
+    "tokenizer_roundtrip_exact": true,
+    "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+    "reasoning_characters": 0,
+    "reasoning_sha256": null
+  },
+  "selected": {
+    "id": "ttl_lru",
+    "usage": {
+      "completion_tokens": 522,
+      "prompt_tokens": 165,
+      "total_tokens": 687,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 165,
+      "prompt_ms": 6182.733,
+      "prompt_per_token_ms": 37.47110909090909,
+      "prompt_per_second": 26.68722715342875,
+      "predicted_n": 522,
+      "predicted_ms": 74365.678,
+      "predicted_per_token_ms": 142.73642610364683,
+      "predicted_per_second": 7.005920123527953
+    },
+    "wire": {
+      "wall_seconds": 80.59399999999732,
+      "finish_reason": "stop",
+      "first_event_seconds": 6.23399999999674,
+      "first_content_seconds": 6.23399999999674,
+      "error": null
+    },
+    "actual_request": {
+      "model": "gemma3-4b-it-qat-q4_0-cpu4k-hard2g-lab",
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 2048,
+      "temperature": 0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Implement class TTLCache(capacity, ttl, clock) in Python. capacity is a positive integer and ttl a positive number; otherwise raise ValueError. clock() returns a monotonic number. put(key,value) inserts or replaces, resets expiry to clock()+ttl, and makes the key most recently used. get(key, default=None) returns default when absent/expired; a hit makes the key most recently used but does NOT refresh its expiry. Expiry is inclusive: now >= expires means expired. Before put evicts, purge all expired entries, including ones that are not least recently used. At most capacity live entries are stored; evict least recently used live entry if required. Values may be None or false. Keys are strings. Return only Python source."
+        }
+      ]
+    },
+    "actual_request_deadline_seconds": 291.04700000000594,
+    "literal_final": "```python\nimport heapq\n\nclass TTLCache:\n    def __init__(self, capacity, ttl, clock):\n        if not isinstance(capacity, int) or capacity <= 0:\n            raise ValueError(\"Capacity must be a positive integer.\")\n        if not isinstance(ttl, (int, float)) or ttl <= 0:\n            raise ValueError(\"TTL must be a positive number.\")\n        if not callable(clock):\n            raise TypeError(\"Clock must be a callable function.\")\n\n        self.capacity = capacity\n        self.ttl = ttl\n        self.clock = clock\n        self.cache = {}\n        self.heap = []  # Use a heap to store entries based on expiry\n        self.size = 0\n\n    def put(self, key, value):\n        if key in self.cache:\n            self.cache[key] = value\n            self.remove_expired()\n            heapq.heappush(self.heap, (self.clock() + self.ttl, key))\n            self.size += 1\n            return\n\n        if self.size == self.capacity:\n            # Evict least recently used\n            least_recent_key = heapq.heappop(self.heap)[1]\n            del self.cache[least_recent_key]\n            self.size -= 1\n\n        self.cache[key] = value\n        self.remove_expired()\n        heapq.heappush(self.heap, (self.clock() + self.ttl, key))\n        self.size += 1\n\n    def get(self, key, default=None):\n        if key in self.cache:\n            value = self.cache[key]\n            if value is not None:\n                self.remove_expired()\n                heapq.heappush(self.heap, (self.clock() + self.ttl, key))\n                return value\n            else:\n                return default\n        else:\n            return default\n\n    def remove_expired(self):\n        now = self.clock()\n        while self.heap and self.heap[0][0] <= now:\n            expired_key = heapq.heappop(self.heap)[1]\n            if expired_key in self.cache:\n                del self.cache[expired_key]\n                self.size -= 1\n```",
+    "native_auto_bos_count": 1,
+    "native_auto_bos_id": 2,
+    "native_input_tokens": 165,
+    "ordinary_token_count": 164,
+    "tokenizer_roundtrip_exact": true,
+    "rendered_prompt_sha256": "ea9ad5ea8ba0f3189468364399d3e455c4b9b2d0314a02e296c43a880210cce2",
+    "reasoning_characters": 0,
+    "reasoning_sha256": null
+  },
+  "native_source_review_sha256": "2a02fb50ebc8188d72e931cd695f92355cfecc567f11a6f8267fa6cb3132669a",
+  "native_authorization_sha256": "ffcf2a87f1af75d4392f03ba597d4b69816d51ae83ea6f94c6a61f78fe514aea",
+  "metadata_export_review_sha256": "90fbbf09df6b6e12bc880ac94f8bbc4cb14f3661e767ddaf9a1534fdd87d2ee4",
+  "native_protocol": {
+    "status": "own-m50-selected-markers-bos-eos-eog-and-cache-arenas-proved",
+    "markers": [
+      {
+        "text": "<pad>",
+        "id": 0
+      },
+      {
+        "text": "<eos>",
+        "id": 1
+      },
+      {
+        "text": "<bos>",
+        "id": 2
+      },
+      {
+        "text": "<start_of_turn>",
+        "id": 105
+      },
+      {
+        "text": "<end_of_turn>",
+        "id": 106
+      },
+      {
+        "text": "</s>",
+        "id": 212
+      },
+      {
+        "text": "<start_of_image>",
+        "id": 255999
+      }
+    ],
+    "native_bos_policy": "measured separately per request; actual generation usage must match",
+    "native_eog_tokens": [
+      {
+        "id": 1,
+        "text": "<eos>"
+      },
+      {
+        "id": 106,
+        "text": "<end_of_turn>"
+      },
+      {
+        "id": 212,
+        "text": "</s>"
+      }
+    ],
+    "source_cache_geometry": {
+      "global_cells": 4096,
+      "local_cells": 1280,
+      "global_layers": 5,
+      "local_layers": 29,
+      "global_q8_bytes": 44564480,
+      "local_q8_bytes": 80773120
+    },
+    "literal_cpu_kv_buffer_mib": [
+      42.5,
+      77.03
+    ],
+    "tools_proved": false,
+    "vision_proved": false,
+    "reasoning_effort": null,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null
+  },
+  "native_render": {
+    "status": "own-m50-default-render-matched",
+    "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+    "reasoning_effort": null,
+    "trained_high_or_ultra_proved": false,
+    "actual_file_read": false
+  },
+  "actual_cpu_module_proof": {
+    "status": "observed-cpu-only",
+    "runtime_modules": [
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcryptprimitives.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "sechost.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "win32u.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "limit": "One owned-process observation, not proof of all future DLL loads."
+  },
+  "http_server_module_proof": null,
+  "isolated_grade": {
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 4,
+    "checks_run": 34,
+    "all_frozen_checks_reached": true
+  },
+  "expected_frozen_checks": 34,
+  "raw_source_only_format_pass": false,
+  "literal_fence_observed": true,
+  "source_observations": "Root whole-read original sole Python fence: uses expiry heap for eviction instead of LRU, put replacement increments size and leaves stale heap entries, None handling loses stored value, get can use value after expired purge. Imports heapq only; no source repair. Actual unchanged frozen34 checks determine outcome.",
+  "candidate_repaired": false,
+  "original_response_mounted_unchanged": true,
+  "frozen_extracted_source_sha256": "86801616d1b9cf6a742980f002dba4cbafd0401b14ec80c7e0572940cba93352",
+  "namespace_probe_pass": true,
+  "isolation_limits": {
+    "address_space_mib": 768,
+    "cpu_seconds": 20,
+    "wall_seconds": 40
+  },
+  "earlier_grader_entry_refusal": null,
+  "native_allocated_cpu_q8_arenas": {
+    "literal_mib": [
+      42.5,
+      77.03
+    ],
+    "global_bytes": 44564480,
+    "local_bytes": 80773120,
+    "total_bytes": 125337600
+  },
+  "memory": {
+    "scope": "Whole native lifetime; system GPU includes other applications, not model offload.",
+    "samples": 63,
+    "working_set_peak_gib": 2.3979644775390625,
+    "private_commit_peak_gib": 0.2590522766113281,
+    "free_ram_min_gib": 10.511489868164062,
+    "available_commit_min_gib": 18.159835815429688,
+    "free_device_vram_min_mib": 7037.0,
+    "gpu_temperature_max_c": 43.66
+  },
+  "native_process_and_job_commit_limit_bytes_each": 2147483648,
+  "working_set_limit_gib": 3,
+  "whole_native_deadline_seconds": 600,
+  "configured_action_phase_seconds": 300,
+  "native_wall_seconds_including_cleanup": 142.84399999999732,
+  "native_peak_process_bytes": 278155264,
+  "native_peak_job_bytes": 279326720,
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "cleanup_errors": [],
+  "new_monitored_hardware_event": false,
+  "historical_incident_claimed_fixed": false,
+  "first_protocol_reference": {
+    "path": "reports/2026-12-05-gemma3-4b-qat-cpu4k-hi-and-context.json",
+    "sha256": "c15c73afeb52925be75e645c0cab2a570499dcca9605309d9075d13e420888df"
+  },
+  "additional_trained_identities": 0,
+  "whole_twelve_score": null,
+  "weighted_score": null,
+  "expanded_checklist_complete": false,
+  "production_promoted": false,
+  "actual_file_read_credit": false,
+  "actual_editor_credit": false,
+  "effort_level": null,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "limitations": [
+    "One selected frozen task, original source and isolated behavior; raw output format is a separate verdict.",
+    "A fenced behavior result is not a raw-source-only format pass; code was never repaired or executed on Windows.",
+    "Actual request/token/BOS and remaining deadline are preserved; configured300phase is not the per-request allowance.",
+    "Both fixed cache arenas are capacities, not uniquely occupied physical pages or131Kcontext proof.",
+    "Missing module proof stays null; a present proof retains its original one-owned-observation scope.",
+    "This adds no trained identity, full12 score, production/editor claim or expanded completion."
+  ],
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-ttl-root-by-a/qualification.json",
+      "sha256": "56aaa2d8bccc2be848e37e35e1c9e9b730e7a1c5d89ea84a4e493cd63d8876ba"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-ttl-root-by-a/native/receipt.json",
+      "sha256": "9b741c1b605c866425a55b30ae231ed86ebce5a16974f578d7e7b7f6975d51ef"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-ttl-root-by-a/native/events.jsonl",
+      "sha256": "d43086b53240da06454788278e8e4dc4f3837df6f58cacd29f2e1d84ef4c5d94"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-ttl-root-by-a/native/process.log",
+      "sha256": "8ff3d210e94e264b97c875d6ca8a7fade5187b827be3496b89f213c8d3cc5326"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-ttl-root-by-a/memory.jsonl",
+      "sha256": "a8e53c28ba3a69efab88104a69abac01b389f2ceaf2cc9b450d5dd1afd4dc804"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-ttl-root-by-a/module-observations.jsonl",
+      "sha256": "60ab0647783b8e1f133dc10fc1d5af4830cec4be014bdbc559d34b762771ec80"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-ttl-root-by-a/working-set-applied.json",
+      "sha256": "330a81441a6166d7e345169572229789cb6ec13e1ff5d0336bd5ca323cf9935f"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-ttl-root-by-a/fixed-action.json",
+      "sha256": "87f650c8869a358fc9e7187cf270e9fed34a304d0a7a5ff7a44cf766a253bc9c"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-ttl-root-by-a/default-template-probe.json",
+      "sha256": "4a50bcec0d07b6b67f9b694a4a7e9498fb79745589215a885eaa2bc7cc5d26ea"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-ttl-root-by-a/props.json",
+      "sha256": "b5278c2957c7b4c60fb524bc83574696ca02f21171a76b94d28a78d8da48c2cb"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-ttl-root-by-a/hi-cold.request.json",
+      "sha256": "7583739d46d6fa0a1aa9556d10bb0a678615f5c23c05648d86676a60a6ce02e8"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-ttl-root-by-a/hi-cold.response.json",
+      "sha256": "08650b744fbb47fcda5d701689001852d9924c2e9b544d1bef6e43819d25c67d"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-ttl-root-by-a/hi-cold.input.json",
+      "sha256": "5541b5cfb339aacb3612829658152777655a92e78564b8bfb29b82dba168c005"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-ttl-root-by-a/hi-cold.delivery.json",
+      "sha256": "d9961441d5f32043d07a937bacf18587f0b2b7fa01954e09dc99324a9c49eae3"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-ttl-root-by-a/ttl_lru.request.json",
+      "sha256": "bf5876b0066481d8076eb726f755873d76869c0857c6f8b9c7f0477380d493ce"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-ttl-root-by-a/ttl_lru.response.json",
+      "sha256": "9f9209891e88ec3b6cdfa9ef06369c4e3d4160d527102dd678b87f9e0260d328"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-ttl-root-by-a/ttl_lru.input.json",
+      "sha256": "0c0c8602855995465cf28eb0173c92566153ef29c056103be9e7bd60abcd3f4d"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-cpu4k-hard2g-ttl-root-by-a/ttl_lru.delivery.json",
+      "sha256": "b37a41ab7bcf4a9d6c7bc87c781ec14d9884e16dbcf24ca8d32cfc07ceb8b219"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-ttl-isolated-grade-root-bz-a/grade.json",
+      "sha256": "320e091a544fdc96a53e3270737b2c80fb867bdc0fe76bd16ab6a8284599608a"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-ttl-isolated-grade-root-bz-a/probe.json",
+      "sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-ttl-isolated-grade-root-bz-a/outcome.json",
+      "sha256": "8eab961ec7a09c1eabb01a97b4341106ddeb8acbe8c9cba0656266b36cac613a"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-ttl-grade-review-root-bz-a/review.json",
+      "sha256": "7abab39756ed8bcde60241dca12bd3cbebc0e8fd9ac50577e733c94272ef977d"
+    },
+    {
+      "path": "benchmarks/checks/coding-v1/suite.py",
+      "sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-qat-own-header-root-br-a/header.json",
+      "sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-qat-own-header-root-br-a/embedded-template.jinja",
+      "sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4"
+    }
+  ]
+}
