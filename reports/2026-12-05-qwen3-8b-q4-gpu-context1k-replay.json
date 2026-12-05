@@ -1,0 +1,685 @@
+{
+  "schema": "qwen3-8b-gpu4k-context1k-four-variant-replay-v1",
+  "model_id": "qwen3-8b-q4km",
+  "status": "engine-protocol-complete-intentional-owned-job-stop",
+  "artifact": {
+    "repo": "Qwen/Qwen3-8B-GGUF",
+    "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+    "filename": "Qwen3-8B-Q4_K_M.gguf",
+    "bytes": 5027783488,
+    "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+    "architecture": "qwen3"
+  },
+  "header_sha256": "3b02eb6bc6dab1c0b89352af6139057b111a7fc49e469b885fa11b95f310db6c",
+  "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361",
+  "artifact_full_hash_verified": true,
+  "started_utc": "2026-12-05T03:59:38.659483+00:00",
+  "finished_utc": "2026-12-05T04:01:54.188153+00:00",
+  "profile": {
+    "model": "qwen3-8b-q4km",
+    "alias": "qwen3-8b-q4km-gpu37-gpukv4k-hard7g-off-lab",
+    "locally_tested": false,
+    "validation_status": "private-prepared-m32-gpu37-no-native-result",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 9,
+    "load_min_commit_available_gib": 10.0,
+    "load_min_vram_free_mib": 6000,
+    "working_set_limit_gib": 5.5,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {
+      "enable_thinking": false
+    },
+    "template_probe": {
+      "contains": [
+        "<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+      ],
+      "excludes": []
+    },
+    "args": [
+      "--device",
+      "CUDA0",
+      "--gpu-layers",
+      "37",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--reasoning",
+      "off",
+      "--reasoning-format",
+      "deepseek",
+      "--predict",
+      "64",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "5"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "existing reviewed Windows Job owner; no public lab.run cap claim",
+      "process_commit_limit_bytes": 7516192768,
+      "job_commit_limit_bytes": 7516192768,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Independent proposed7GiB native cap/10GiB commit; no fit or quality claim.",
+    "m32_private_policy": "m32-cuda37-gpuq8-hard7g"
+  },
+  "cohort": "private-m32-gpu37-off4k-semantic-job600-hi64-phase300-out2048-v1",
+  "native_protocol": {
+    "status": "own-m32-native-markers-and-cache-capacity-proved",
+    "markers": [
+      {
+        "name": "endoftext",
+        "text": "<|endoftext|>",
+        "id": 151643
+      },
+      {
+        "name": "im_start",
+        "text": "<|im_start|>",
+        "id": 151644
+      },
+      {
+        "name": "im_end",
+        "text": "<|im_end|>",
+        "id": 151645
+      },
+      {
+        "name": "think_open",
+        "text": "<think>",
+        "id": 151667
+      },
+      {
+        "name": "think_close",
+        "text": "</think>",
+        "id": 151668
+      }
+    ],
+    "source_kv_capacity_bytes": 320864256,
+    "literal_cuda_q8_kv_mib": "306.00",
+    "native_tool_history_probed": false,
+    "actual_file_read": false,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "cuda_placement": {
+      "status": "own-m32-cuda37-gpu4kq8-placement-observed",
+      "cuda_assigned_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "literal_cuda_model_buffer_mib": [
+        "4455.34"
+      ],
+      "literal_cpu_model_buffer_mib": [
+        "333.84"
+      ],
+      "literal_cuda_q8_kv_mib": [
+        "306.00"
+      ],
+      "source_gpu_weight_span_bytes": 4671766528,
+      "source_cpu_embedding_span_bytes": 350060544,
+      "source_output_tied": false,
+      "all_attention_compute_on_gpu_proved": false,
+      "physical_kv_occupied_bytes": null,
+      "physical_kv_growth_bytes": null
+    }
+  },
+  "actual_cuda_module_proof": {
+    "status": "observed-cuda",
+    "runtime_modules": [
+      "cublas64_12.dll",
+      "cublasLt64_12.dll",
+      "cudart64_12.dll",
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml-cuda.dll",
+      "ggml-rpc.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcrypt.dll",
+      "bcryptprimitives.dll",
+      "cfgmgr32.dll",
+      "combase.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "cryptnet.dll",
+      "cryptsp.dll",
+      "devobj.dll",
+      "drvstore.dll",
+      "dxcore.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "gpapi.dll",
+      "imagehlp.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msasn1.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "nvapi64.dll",
+      "nvapi64_impl.dll",
+      "nvcuda.dll",
+      "nvcuda64.dll",
+      "nvdiagclt64.dll",
+      "nvdxgdmal64.dll",
+      "nvmessagebus.dll",
+      "nvobjectloader64.dll",
+      "ole32.dll",
+      "oleaut32.dll",
+      "profapi.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "rsaenh.dll",
+      "sechost.dll",
+      "setupapi.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "shlwapi.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "version.dll",
+      "win32u.dll",
+      "windows.storage.dll",
+      "winmm.dll",
+      "wintrust.dll",
+      "wldp.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "cuda_backends": [
+      "ggml-cuda.dll"
+    ],
+    "local_rpc_registration_module_observed": true,
+    "remote_device_use_proved_from_module_inventory": false,
+    "limit": "One owned-process observation; CPU kernels and pinned local RPC registration can coexist with CUDA. CLI/device placement checked separately."
+  },
+  "native_process_and_job_commit_limit_bytes": 7516192768,
+  "working_set_limit_gib": 5.5,
+  "whole_native_deadline_seconds": 600,
+  "action_phase_seconds": 300,
+  "native_source_review_sha256": "7a1776c09b646cd93fe65f78760f036f75bd21ef625d961e5065be7211fc43c4",
+  "native_authorization_sha256": "3e76591693475832583da3a80e443287e2dac312974ec1a35fa59e4f1a9752c4",
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "new_monitored_hardware_event": false,
+  "historical_incident_claimed_fixed": false,
+  "candidate_executed_on_windows": false,
+  "frozen_full12_score": null,
+  "weighted_score": null,
+  "expanded_checklist_complete": false,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "memory": {
+    "scope": "whole native lifetime; system VRAM includes other applications",
+    "samples": 55,
+    "working_set_peak_gib": 4.796821594238281,
+    "private_commit_peak_gib": 5.399593353271484,
+    "free_ram_min_gib": 4.296119689941406,
+    "available_commit_min_gib": 11.727317810058594,
+    "free_device_vram_min_mib": 1425.0,
+    "gpu_temperature_max_c": 46.66
+  },
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-context1k-run-root-bb-c/qualification.json",
+      "sha256": "7cc1a122c83e3481dcab5359e0de3b01830977a988412b2961a6d1c8ca27626c"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-context1k-run-root-bb-c/native/receipt.json",
+      "sha256": "d2fa5e17a230889eb19259a5b130f39f9c6b3af48fb2f26d09b0fb67e9b2da0b"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-context1k-run-root-bb-c/memory.jsonl",
+      "sha256": "02cf6801336c7f76dcb25b04b7518bae1ac4cd968f7dd6b919a8b931d149c101"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-context1k-run-root-bb-c/module-observations.jsonl",
+      "sha256": "3802cbee2cc043ab0324112ded9a4f2c6cab5a1341ae71524d4170af4da51a21"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-context1k-run-root-bb-c/working-set-applied.json",
+      "sha256": "24bf454295df380355777b2184478bab20436c5173e9091560ef65fa6438d2af"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-context1k-run-root-bb-c/fixed-action.json",
+      "sha256": "a0c82554126b8a51bda8679d8ada1e7331e6f4525ac33b4e46183e742fee452e"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-context1k-run-root-bb-c/prepared-context1k.json",
+      "sha256": "2366ac1687d76aa60771c9e18fee5371d41a5844bdd59f542849fd32df03cbd1"
+    }
+  ],
+  "condition_id": "m32-gpu37-off4k-context1k-job600-out2048-v1",
+  "thinking_enabled": false,
+  "trained_effort_tier": null,
+  "cases": [
+    {
+      "variant": "cold",
+      "request_controls": {
+        "model": "qwen3-8b-q4km-gpu37-gpukv4k-hard7g-off-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": true
+      },
+      "response": {
+        "usage": {
+          "completion_tokens": 145,
+          "prompt_tokens": 1022,
+          "total_tokens": 1167,
+          "prompt_tokens_details": {
+            "cached_tokens": 3
+          }
+        },
+        "benchmark": {
+          "wall_seconds": 2.6409999999959837,
+          "finish_reason": "stop",
+          "first_event_seconds": 1.1880000000019209,
+          "first_content_seconds": 1.1880000000019209,
+          "error": null
+        },
+        "native_timings": {
+          "cache_n": 3,
+          "prompt_n": 1019,
+          "prompt_ms": 1133.946,
+          "prompt_per_token_ms": 1.1128027477919529,
+          "prompt_per_second": 898.6318572489344,
+          "predicted_n": 145,
+          "predicted_ms": 1461.562,
+          "predicted_per_token_ms": 10.14973611111111,
+          "predicted_per_second": 98.52472902278522
+        },
+        "original_response": {
+          "path": "local-data/2026-12-03-autonomous/m32-gpu4k-context1k-run-root-bb-c/context-1024-cold.response.json",
+          "sha256": "7776dfe0342f92f0cb661afded501dae802e72e69908db84fc78b3d573196c86"
+        },
+        "final_content_characters": 447,
+        "reasoning_characters": 0
+      },
+      "grade": {
+        "strict_json_object": true,
+        "exact_schema": true,
+        "facts7": 7,
+        "source_mappings6": 6,
+        "middle_refresh": null,
+        "omitted_history": null
+      },
+      "actual_file_read_credit": false,
+      "request": {
+        "path": "local-data/2026-12-03-autonomous/m32-gpu4k-context1k-run-root-bb-c/context-1024-cold.request.json",
+        "sha256": "76890aa6292ccf021d98364ef2ef6cdce49c9aef40819e82538d9cef3539d5db"
+      }
+    },
+    {
+      "variant": "repeat",
+      "request_controls": {
+        "model": "qwen3-8b-q4km-gpu37-gpukv4k-hard7g-off-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": true
+      },
+      "response": {
+        "usage": {
+          "completion_tokens": 145,
+          "prompt_tokens": 1022,
+          "total_tokens": 1167,
+          "prompt_tokens_details": {
+            "cached_tokens": 1021
+          }
+        },
+        "benchmark": {
+          "wall_seconds": 1.6880000000019209,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.07800000000133878,
+          "first_content_seconds": 0.07800000000133878,
+          "error": null
+        },
+        "native_timings": {
+          "cache_n": 1021,
+          "prompt_n": 1,
+          "prompt_ms": 32.69,
+          "prompt_per_token_ms": 32.69,
+          "prompt_per_second": 30.59039461609055,
+          "predicted_n": 145,
+          "predicted_ms": 1598.897,
+          "predicted_per_token_ms": 11.103451388888889,
+          "predicted_per_second": 90.06208655091604
+        },
+        "original_response": {
+          "path": "local-data/2026-12-03-autonomous/m32-gpu4k-context1k-run-root-bb-c/context-1024-repeat.response.json",
+          "sha256": "a11314e6dbadd1af13f362df58bd87ac6909cda7f55cdc468b3d1f70c2812931"
+        },
+        "final_content_characters": 447,
+        "reasoning_characters": 0
+      },
+      "grade": {
+        "strict_json_object": true,
+        "exact_schema": true,
+        "facts7": 7,
+        "source_mappings6": 6,
+        "middle_refresh": null,
+        "omitted_history": null
+      },
+      "actual_file_read_credit": false,
+      "request": {
+        "path": "local-data/2026-12-03-autonomous/m32-gpu4k-context1k-run-root-bb-c/context-1024-repeat.request.json",
+        "sha256": "542d2a435f9d0f04346dd6cbaf0604d26c7cb676a95a4e54bbe603e5ec1f8649"
+      }
+    },
+    {
+      "variant": "middle-edit",
+      "request_controls": {
+        "model": "qwen3-8b-q4km-gpu37-gpukv4k-hard7g-off-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": true
+      },
+      "response": {
+        "usage": {
+          "completion_tokens": 146,
+          "prompt_tokens": 1023,
+          "total_tokens": 1169,
+          "prompt_tokens_details": {
+            "cached_tokens": 14
+          }
+        },
+        "benchmark": {
+          "wall_seconds": 2.6719999999986612,
+          "finish_reason": "stop",
+          "first_event_seconds": 1.187999999994645,
+          "first_content_seconds": 1.187999999994645,
+          "error": null
+        },
+        "native_timings": {
+          "cache_n": 14,
+          "prompt_n": 1009,
+          "prompt_ms": 1149.911,
+          "prompt_per_token_ms": 1.1396541129831517,
+          "prompt_per_second": 877.4592120607595,
+          "predicted_n": 146,
+          "predicted_ms": 1484.535,
+          "predicted_per_token_ms": 10.238172413793103,
+          "predicted_per_second": 97.67368233150447
+        },
+        "original_response": {
+          "path": "local-data/2026-12-03-autonomous/m32-gpu4k-context1k-run-root-bb-c/context-1024-middle-edit.response.json",
+          "sha256": "b8780a6811b78f0e249fec61b903f88ba315ea34b43b8615449bcf7bfdde609b"
+        },
+        "final_content_characters": 448,
+        "reasoning_characters": 0
+      },
+      "grade": {
+        "strict_json_object": true,
+        "exact_schema": true,
+        "facts7": 7,
+        "source_mappings6": 6,
+        "middle_refresh": true,
+        "omitted_history": null
+      },
+      "actual_file_read_credit": false,
+      "request": {
+        "path": "local-data/2026-12-03-autonomous/m32-gpu4k-context1k-run-root-bb-c/context-1024-middle-edit.request.json",
+        "sha256": "e65e40af0286090477d5c974adafb4938647b3db2fc5db0794a96debed507c28"
+      }
+    },
+    {
+      "variant": "omitted-history",
+      "request_controls": {
+        "model": "qwen3-8b-q4km-gpu37-gpukv4k-hard7g-off-lab",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "response": {
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 57,
+          "total_tokens": 59,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "benchmark": {
+          "wall_seconds": 0.25,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.23399999999674037,
+          "first_content_seconds": 0.23399999999674037,
+          "error": null
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 57,
+          "prompt_ms": 189.347,
+          "prompt_per_token_ms": 3.3218771929824564,
+          "prompt_per_second": 301.03460841735017,
+          "predicted_n": 2,
+          "predicted_ms": 23.794,
+          "predicted_per_token_ms": 23.794,
+          "predicted_per_second": 42.02740186601664
+        },
+        "original_response": {
+          "path": "local-data/2026-12-03-autonomous/m32-gpu4k-context1k-run-root-bb-c/context-1024-omitted-history.response.json",
+          "sha256": "ce5031e0b6bccc4d971c2d255e1b490639fa5bb1168a3da0c34f350ae4b2e714"
+        },
+        "final_content_characters": 7,
+        "reasoning_characters": 0
+      },
+      "grade": {
+        "strict_json_object": null,
+        "exact_schema": null,
+        "facts7": null,
+        "source_mappings6": null,
+        "middle_refresh": null,
+        "omitted_history": true
+      },
+      "actual_file_read_credit": false,
+      "request": {
+        "path": "local-data/2026-12-03-autonomous/m32-gpu4k-context1k-run-root-bb-c/context-1024-omitted-history.request.json",
+        "sha256": "c0186aa871e6e67eed66d5d2d9a00d3e9335bf1c313f1eef8771a1db5785ee23"
+      }
+    }
+  ],
+  "hi": {
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 13,
+      "total_tokens": 25,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "benchmark": {
+      "wall_seconds": 0.48399999999674037,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.34399999999732245,
+      "first_content_seconds": 0.34399999999732245,
+      "error": null
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 13,
+      "prompt_ms": 295.767,
+      "prompt_per_token_ms": 22.75130769230769,
+      "prompt_per_second": 43.95351746476111,
+      "predicted_n": 12,
+      "predicted_ms": 143.719,
+      "predicted_per_token_ms": 13.065363636363635,
+      "predicted_per_second": 76.53824476930677
+    },
+    "original_response": {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-context1k-run-root-bb-c/hi-cold.response.json",
+      "sha256": "a69237ae9856be8b85b9d499d1bcc35a9b12f17a08354f1d8bc358234ca5f104"
+    },
+    "final_content_characters": 36,
+    "reasoning_characters": 0
+  },
+  "configured_context_tokens": 4096,
+  "actual_cold_input_tokens": 1022,
+  "actual_edited_input_tokens": 1023,
+  "actual_omitted_input_tokens": 57,
+  "cold_repeat_requests_exactly_identical": true,
+  "early_prefix_edit": {
+    "old": "archive",
+    "new": "ARCHIVE",
+    "character_index": 60,
+    "filler_only": true,
+    "semantic_edit": "unchanged frozen middle_edit region change"
+  },
+  "first_differing_native_token_index": 14,
+  "graded_frozen_middle_edit_also_present": true,
+  "grading_rubric": {
+    "path": "benchmarks/checks/context-ladder-v1.json",
+    "sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8"
+  },
+  "strict_facts_and_source_maps_pass_three_variants": true,
+  "omitted_history_unknown_pass": true,
+  "own_cpu_baseline": "reports/2026-12-05-qwen3-8b-q4-cpu4k-hi-and-context.json",
+  "full_context_ladder_complete": false,
+  "actual_files_read": false,
+  "limitations": [
+    "Actual1K synthetic supplied input, not4K retention or128K/long-session evidence.",
+    "Early filler change plus frozen middle fact change is a named new contrast, not byte-matched old middle-only replay.",
+    "Cached tokens and faster repeated prefill prove reuse within this process, not durable history after unload.",
+    "GPU306MiB allocation is capacity; unique physical KV occupancy/growth remain unmeasured."
+  ]
+}

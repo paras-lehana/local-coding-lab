@@ -1,0 +1,929 @@
+{
+  "schema": "qwen3-8b-gpu4k-off-indic-eight-v1",
+  "model_id": "qwen3-8b-q4km",
+  "status": "engine-protocol-complete-intentional-owned-job-stop",
+  "artifact": {
+    "repo": "Qwen/Qwen3-8B-GGUF",
+    "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+    "filename": "Qwen3-8B-Q4_K_M.gguf",
+    "bytes": 5027783488,
+    "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+    "architecture": "qwen3"
+  },
+  "header_sha256": "3b02eb6bc6dab1c0b89352af6139057b111a7fc49e469b885fa11b95f310db6c",
+  "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361",
+  "artifact_full_hash_verified": true,
+  "started_utc": "2026-12-05T04:04:05.721265+00:00",
+  "finished_utc": "2026-12-05T04:06:38.929947+00:00",
+  "profile": {
+    "model": "qwen3-8b-q4km",
+    "alias": "qwen3-8b-q4km-gpu37-gpukv4k-hard7g-off-lab",
+    "locally_tested": false,
+    "validation_status": "private-prepared-m32-gpu37-no-native-result",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 9,
+    "load_min_commit_available_gib": 10.0,
+    "load_min_vram_free_mib": 6000,
+    "working_set_limit_gib": 5.5,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {
+      "enable_thinking": false
+    },
+    "template_probe": {
+      "contains": [
+        "<|im_start|>user\nhi<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+      ],
+      "excludes": []
+    },
+    "args": [
+      "--device",
+      "CUDA0",
+      "--gpu-layers",
+      "37",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--reasoning",
+      "off",
+      "--reasoning-format",
+      "deepseek",
+      "--predict",
+      "64",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "5"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "existing reviewed Windows Job owner; no public lab.run cap claim",
+      "process_commit_limit_bytes": 7516192768,
+      "job_commit_limit_bytes": 7516192768,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Independent proposed7GiB native cap/10GiB commit; no fit or quality claim.",
+    "m32_private_policy": "m32-cuda37-gpuq8-hard7g"
+  },
+  "cohort": "private-m32-gpu37-off4k-semantic-job600-hi64-phase300-out2048-v1",
+  "native_protocol": {
+    "status": "own-m32-native-markers-and-cache-capacity-proved",
+    "markers": [
+      {
+        "name": "endoftext",
+        "text": "<|endoftext|>",
+        "id": 151643
+      },
+      {
+        "name": "im_start",
+        "text": "<|im_start|>",
+        "id": 151644
+      },
+      {
+        "name": "im_end",
+        "text": "<|im_end|>",
+        "id": 151645
+      },
+      {
+        "name": "think_open",
+        "text": "<think>",
+        "id": 151667
+      },
+      {
+        "name": "think_close",
+        "text": "</think>",
+        "id": 151668
+      }
+    ],
+    "source_kv_capacity_bytes": 320864256,
+    "literal_cuda_q8_kv_mib": "306.00",
+    "native_tool_history_probed": false,
+    "actual_file_read": false,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "cuda_placement": {
+      "status": "own-m32-cuda37-gpu4kq8-placement-observed",
+      "cuda_assigned_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "literal_cuda_model_buffer_mib": [
+        "4455.34"
+      ],
+      "literal_cpu_model_buffer_mib": [
+        "333.84"
+      ],
+      "literal_cuda_q8_kv_mib": [
+        "306.00"
+      ],
+      "source_gpu_weight_span_bytes": 4671766528,
+      "source_cpu_embedding_span_bytes": 350060544,
+      "source_output_tied": false,
+      "all_attention_compute_on_gpu_proved": false,
+      "physical_kv_occupied_bytes": null,
+      "physical_kv_growth_bytes": null
+    }
+  },
+  "actual_cuda_module_proof": {
+    "status": "observed-cuda",
+    "runtime_modules": [
+      "cublas64_12.dll",
+      "cublasLt64_12.dll",
+      "cudart64_12.dll",
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml-cuda.dll",
+      "ggml-rpc.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcrypt.dll",
+      "bcryptprimitives.dll",
+      "cfgmgr32.dll",
+      "combase.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "cryptnet.dll",
+      "cryptsp.dll",
+      "devobj.dll",
+      "drvstore.dll",
+      "dxcore.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "gpapi.dll",
+      "imagehlp.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msasn1.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "nvapi64.dll",
+      "nvapi64_impl.dll",
+      "nvcuda.dll",
+      "nvcuda64.dll",
+      "nvdiagclt64.dll",
+      "nvdxgdmal64.dll",
+      "nvmessagebus.dll",
+      "nvobjectloader64.dll",
+      "ole32.dll",
+      "oleaut32.dll",
+      "profapi.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "rsaenh.dll",
+      "sechost.dll",
+      "setupapi.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "shlwapi.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "version.dll",
+      "win32u.dll",
+      "windows.storage.dll",
+      "winmm.dll",
+      "wintrust.dll",
+      "wldp.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "cuda_backends": [
+      "ggml-cuda.dll"
+    ],
+    "local_rpc_registration_module_observed": true,
+    "remote_device_use_proved_from_module_inventory": false,
+    "limit": "One owned-process observation; CPU kernels and pinned local RPC registration can coexist with CUDA. CLI/device placement checked separately."
+  },
+  "native_process_and_job_commit_limit_bytes": 7516192768,
+  "working_set_limit_gib": 5.5,
+  "whole_native_deadline_seconds": 600,
+  "action_phase_seconds": 300,
+  "native_source_review_sha256": "1e62880ac0a5f2f338571cccf58533fc97756cbac61185ee1ba8180743b04284",
+  "native_authorization_sha256": "377fb3cf2b5154088871137addea490e8438dd15e3214fd18cfe9cf5a69cdefc",
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "new_monitored_hardware_event": false,
+  "historical_incident_claimed_fixed": false,
+  "candidate_executed_on_windows": false,
+  "frozen_full12_score": null,
+  "weighted_score": null,
+  "expanded_checklist_complete": false,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "memory": {
+    "scope": "whole native lifetime; system VRAM includes other applications",
+    "samples": 62,
+    "working_set_peak_gib": 4.803924560546875,
+    "private_commit_peak_gib": 5.400485992431641,
+    "free_ram_min_gib": 3.975025177001953,
+    "available_commit_min_gib": 11.499290466308594,
+    "free_device_vram_min_mib": 1402.0,
+    "gpu_temperature_max_c": 44.28
+  },
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-run-root-bb-c/qualification.json",
+      "sha256": "4615462706f7f2b64bba96e080171a32ff7d659a8d1caf4d59031a45934637f8"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-run-root-bb-c/native/receipt.json",
+      "sha256": "f18edc9d8e301848fa336a702cc61977e6ef0810dd7b71a499bd4d6f75b8d91a"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-run-root-bb-c/memory.jsonl",
+      "sha256": "02226b3800fb523d44eac6e395510bd348d5a3dd47f4558ad59e648fb9f1d2bf"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-run-root-bb-c/module-observations.jsonl",
+      "sha256": "7b5181ac00154470529fd09c0df54c7b09e3294087b314bdbc0e26578e518992"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-run-root-bb-c/working-set-applied.json",
+      "sha256": "b3c56348ad07484755e49152350f8b04d6c4cfce960a05a38fead6a94feff41f"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-run-root-bb-c/fixed-action.json",
+      "sha256": "61e041b5832549be8ebb90f8f2a9868d98db0dc6ce2501be1a1fd18b6943e35c"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-run-root-bb-c/indic-eight-inputs.json",
+      "sha256": "38832dc114d17156f0b7eda5bdb486c12fc6a27818644139a67c29ff833a0651"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-review-root-bc-a/strict-grade.json",
+      "sha256": "3fe0c55deee5b145e3d22f3db20dfc67420228c925c914a2d3b640d85bcd3bf3"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-review-root-bc-a/answers.json",
+      "sha256": "45ecb632e84c9caa778601d78d996a51aaf4444d4f2b0283ffb16c4a0ce8dfc6"
+    },
+    {
+      "path": "benchmarks/fixtures/indic-v1/cases.json",
+      "sha256": "5644a01ca569839e7d1753b8c8e5d910fe835bf9581412bbae2333285e643393"
+    },
+    {
+      "path": "benchmarks/fixtures/indic-v1/checks.json",
+      "sha256": "587be32a20350fcb768a4880109596a25675e5104dc3160ee5f9f5615506d620"
+    },
+    {
+      "path": "scripts/grade_indic_v1.py",
+      "sha256": "a77e42b52a44190d45fc21695cb3b1dca393985fdaa6d56c86a9f2758671d80a"
+    }
+  ],
+  "condition_id": "m32-gpu37-off4k-indic8-job600-out2048-v1",
+  "thinking_enabled": false,
+  "trained_effort_tier": null,
+  "configured_context_tokens": 4096,
+  "max_tokens_per_request": 2048,
+  "hi": {
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 13,
+      "total_tokens": 25,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "benchmark": {
+      "wall_seconds": 0.39100000000325963,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.25,
+      "first_content_seconds": 0.26600000000325963,
+      "error": null
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 13,
+      "prompt_ms": 217.159,
+      "prompt_per_token_ms": 16.704538461538462,
+      "prompt_per_second": 59.86397063902487,
+      "predicted_n": 12,
+      "predicted_ms": 133.408,
+      "predicted_per_token_ms": 12.127999999999998,
+      "predicted_per_second": 82.45382585751979
+    },
+    "original_response": {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-run-root-bb-c/hi-cold.response.json",
+      "sha256": "0b61f9a10af027a004e8d5d631619d0f6c362c1a28baa49cf813d8af9580a62e"
+    },
+    "final_content_characters": 36,
+    "reasoning_characters": 0
+  },
+  "all_eight_delivered": true,
+  "cases": [
+    {
+      "id": "INDIC-01-numerals",
+      "response": {
+        "usage": {
+          "completion_tokens": 25,
+          "prompt_tokens": 212,
+          "total_tokens": 237,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "benchmark": {
+          "wall_seconds": 0.7030000000013388,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.4530000000013388,
+          "first_content_seconds": 0.4690000000045984,
+          "error": null
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 212,
+          "prompt_ms": 420.222,
+          "prompt_per_token_ms": 1.9821792452830187,
+          "prompt_per_second": 504.49524299060977,
+          "predicted_n": 25,
+          "predicted_ms": 247.56,
+          "predicted_per_token_ms": 10.315,
+          "predicted_per_second": 96.94619486185167
+        },
+        "original_response": {
+          "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-run-root-bb-c/INDIC-01-numerals.response.json",
+          "sha256": "542a776b706ddbe4c9c30e946ac09393a417b5a8cc4d4d7d6476983f7063ec8e"
+        },
+        "final_content_characters": 57,
+        "reasoning_characters": 0
+      },
+      "strict_assessment": {
+        "id": "INDIC-01-numerals",
+        "collection_status": "complete",
+        "json_format_pass": true,
+        "schema_pass": true,
+        "semantic_status": "passed",
+        "case_pass": true,
+        "errors": [],
+        "answer_sha256": "8a0d6fb89cc61fc274ad1dc9efc9f21bab0ac5d476b71965151fbdc8fa11c4d6"
+      },
+      "actual_input_usage_calibrated": true
+    },
+    {
+      "id": "INDIC-02-negation",
+      "response": {
+        "usage": {
+          "completion_tokens": 27,
+          "prompt_tokens": 210,
+          "total_tokens": 237,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "benchmark": {
+          "wall_seconds": 0.7970000000059372,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.5470000000059372,
+          "first_content_seconds": 0.5470000000059372,
+          "error": null
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 210,
+          "prompt_ms": 502.909,
+          "prompt_per_token_ms": 2.3948047619047617,
+          "prompt_per_second": 417.57057439815156,
+          "predicted_n": 27,
+          "predicted_ms": 258.957,
+          "predicted_per_token_ms": 9.959884615384615,
+          "predicted_per_second": 100.40276957178219
+        },
+        "original_response": {
+          "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-run-root-bb-c/INDIC-02-negation.response.json",
+          "sha256": "c3a3321787f42dbd14abc7e86f1fa15c78924c0cf80c1754c74cd5a3e15a9af0"
+        },
+        "final_content_characters": 84,
+        "reasoning_characters": 0
+      },
+      "strict_assessment": {
+        "id": "INDIC-02-negation",
+        "collection_status": "complete",
+        "json_format_pass": false,
+        "schema_pass": null,
+        "semantic_status": "ungraded",
+        "case_pass": false,
+        "errors": [
+          "json_format:JSONDecodeError"
+        ],
+        "answer_sha256": "14fdaa913956a0ad64804e8997d6e0101056fe6934daa1e90594f686f3ad70af"
+      },
+      "actual_input_usage_calibrated": true
+    },
+    {
+      "id": "INDIC-03-exact-identifiers",
+      "response": {
+        "usage": {
+          "completion_tokens": 39,
+          "prompt_tokens": 113,
+          "total_tokens": 152,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "benchmark": {
+          "wall_seconds": 0.7809999999954016,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.4059999999954016,
+          "first_content_seconds": 0.4219999999986612,
+          "error": null
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 113,
+          "prompt_ms": 380.553,
+          "prompt_per_token_ms": 3.367725663716814,
+          "prompt_per_second": 296.9363005941354,
+          "predicted_n": 39,
+          "predicted_ms": 367.824,
+          "predicted_per_token_ms": 9.679578947368421,
+          "predicted_per_second": 103.31027882900517
+        },
+        "original_response": {
+          "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-run-root-bb-c/INDIC-03-exact-identifiers.response.json",
+          "sha256": "1449fe67669bb370de373865758a234c1480484b5534f6723b3b7fa5ce2550b3"
+        },
+        "final_content_characters": 103,
+        "reasoning_characters": 0
+      },
+      "strict_assessment": {
+        "id": "INDIC-03-exact-identifiers",
+        "collection_status": "complete",
+        "json_format_pass": true,
+        "schema_pass": true,
+        "semantic_status": "passed",
+        "case_pass": true,
+        "errors": [],
+        "answer_sha256": "f278144811d5056d72e671d1ac4e8236f65c6381862c6d72546b87f90ff1d66e"
+      },
+      "actual_input_usage_calibrated": true
+    },
+    {
+      "id": "INDIC-04-false-zero",
+      "response": {
+        "usage": {
+          "completion_tokens": 22,
+          "prompt_tokens": 173,
+          "total_tokens": 195,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "benchmark": {
+          "wall_seconds": 0.6719999999986612,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.4530000000013388,
+          "first_content_seconds": 0.4530000000013388,
+          "error": null
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 173,
+          "prompt_ms": 403.929,
+          "prompt_per_token_ms": 2.3348497109826587,
+          "prompt_per_second": 428.293091112547,
+          "predicted_n": 22,
+          "predicted_ms": 221.262,
+          "predicted_per_token_ms": 10.536285714285714,
+          "predicted_per_second": 94.9101065704911
+        },
+        "original_response": {
+          "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-run-root-bb-c/INDIC-04-false-zero.response.json",
+          "sha256": "17a18b58f36b7d99e26fdca98e8fbaa5f467886e92448e33c7b8998808d9bebe"
+        },
+        "final_content_characters": 59,
+        "reasoning_characters": 0
+      },
+      "strict_assessment": {
+        "id": "INDIC-04-false-zero",
+        "collection_status": "complete",
+        "json_format_pass": true,
+        "schema_pass": false,
+        "semantic_status": "failed",
+        "case_pass": false,
+        "errors": [
+          "wrong_type:note:string",
+          "wrong_value:note"
+        ],
+        "answer_sha256": "7b185fa8f040b23923753ae37ca0131ac29bad93042a4886a9a55da2024d0d49"
+      },
+      "actual_input_usage_calibrated": true
+    },
+    {
+      "id": "INDIC-05-absent-fact",
+      "response": {
+        "usage": {
+          "completion_tokens": 34,
+          "prompt_tokens": 199,
+          "total_tokens": 233,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "benchmark": {
+          "wall_seconds": 0.7659999999959837,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.43800000000192085,
+          "first_content_seconds": 0.43800000000192085,
+          "error": null
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 199,
+          "prompt_ms": 390.72,
+          "prompt_per_token_ms": 1.9634170854271358,
+          "prompt_per_second": 509.3161343161343,
+          "predicted_n": 34,
+          "predicted_ms": 327.454,
+          "predicted_per_token_ms": 9.922848484848485,
+          "predicted_per_second": 100.7775137881962
+        },
+        "original_response": {
+          "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-run-root-bb-c/INDIC-05-absent-fact.response.json",
+          "sha256": "6f797471d92bf63580e04b5edd431ca7e14bcbf1855b3144a050a82f0626faf3"
+        },
+        "final_content_characters": 102,
+        "reasoning_characters": 0
+      },
+      "strict_assessment": {
+        "id": "INDIC-05-absent-fact",
+        "collection_status": "complete",
+        "json_format_pass": true,
+        "schema_pass": true,
+        "semantic_status": "passed",
+        "case_pass": true,
+        "errors": [],
+        "answer_sha256": "e9a95ee69f624bf20288d6ef55e1b7374f8a581541487ea9afd47387f6913c90"
+      },
+      "actual_input_usage_calibrated": true
+    },
+    {
+      "id": "INDIC-06-bilingual-codefix",
+      "response": {
+        "usage": {
+          "completion_tokens": 35,
+          "prompt_tokens": 119,
+          "total_tokens": 154,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "benchmark": {
+          "wall_seconds": 0.7970000000059372,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.4530000000013388,
+          "first_content_seconds": 0.4530000000013388,
+          "error": null
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 119,
+          "prompt_ms": 402.761,
+          "prompt_per_token_ms": 3.384546218487395,
+          "prompt_per_second": 295.4605833236088,
+          "predicted_n": 35,
+          "predicted_ms": 355.458,
+          "predicted_per_token_ms": 10.45464705882353,
+          "predicted_per_second": 95.6512443101576
+        },
+        "original_response": {
+          "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-run-root-bb-c/INDIC-06-bilingual-codefix.response.json",
+          "sha256": "1ef53cc59a4818af008c4538fdec15f6564f4451e4828b09bd9cbd4feef739c7"
+        },
+        "final_content_characters": 121,
+        "reasoning_characters": 0
+      },
+      "strict_assessment": {
+        "id": "INDIC-06-bilingual-codefix",
+        "collection_status": "complete",
+        "json_format_pass": false,
+        "schema_pass": null,
+        "semantic_status": "pending_isolated_execution",
+        "case_pass": null,
+        "errors": [
+          "json_format:JSONDecodeError"
+        ],
+        "answer_sha256": "747629b8862cac91a2fb985037d6d76abc1d182238dab4802bb93fa1d918def1"
+      },
+      "actual_input_usage_calibrated": true
+    },
+    {
+      "id": "INDIC-07-inline-precedence-refresh",
+      "response": {
+        "usage": {
+          "completion_tokens": 50,
+          "prompt_tokens": 194,
+          "total_tokens": 244,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "benchmark": {
+          "wall_seconds": 1.0309999999954016,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.5469999999986612,
+          "first_content_seconds": 0.5469999999986612,
+          "error": null
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 194,
+          "prompt_ms": 504.62,
+          "prompt_per_token_ms": 2.6011340206185567,
+          "prompt_per_second": 384.4477032222266,
+          "predicted_n": 50,
+          "predicted_ms": 493.177,
+          "predicted_per_token_ms": 10.064836734693879,
+          "predicted_per_second": 99.35580937472753
+        },
+        "original_response": {
+          "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-run-root-bb-c/INDIC-07-inline-precedence-refresh.response.json",
+          "sha256": "584ebe6c08a1267ee3c8df47e07e7d27d0789965f7d722f24bc8a5a53eea0662"
+        },
+        "final_content_characters": 118,
+        "reasoning_characters": 0
+      },
+      "strict_assessment": {
+        "id": "INDIC-07-inline-precedence-refresh",
+        "collection_status": "complete",
+        "json_format_pass": false,
+        "schema_pass": null,
+        "semantic_status": "ungraded",
+        "case_pass": false,
+        "errors": [
+          "json_format:JSONDecodeError"
+        ],
+        "answer_sha256": "d33d932c6b39a5a33363a859b09594e4727242bc0d503f0fc328ef36ae194a05"
+      },
+      "actual_input_usage_calibrated": true
+    },
+    {
+      "id": "INDIC-08-translation",
+      "response": {
+        "usage": {
+          "completion_tokens": 34,
+          "prompt_tokens": 154,
+          "total_tokens": 188,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "benchmark": {
+          "wall_seconds": 0.8119999999980791,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.48399999999674037,
+          "first_content_seconds": 0.48399999999674037,
+          "error": null
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 154,
+          "prompt_ms": 453.019,
+          "prompt_per_token_ms": 2.9416818181818183,
+          "prompt_per_second": 339.9415918537633,
+          "predicted_n": 34,
+          "predicted_ms": 330.131,
+          "predicted_per_token_ms": 10.003969696969696,
+          "predicted_per_second": 99.96031878254391
+        },
+        "original_response": {
+          "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-run-root-bb-c/INDIC-08-translation.response.json",
+          "sha256": "d00a7d0de8c8faf01162354db2705c1b11deb3bd4e833a60e79cae103ed6d6cf"
+        },
+        "final_content_characters": 135,
+        "reasoning_characters": 0
+      },
+      "strict_assessment": {
+        "id": "INDIC-08-translation",
+        "collection_status": "complete",
+        "json_format_pass": true,
+        "schema_pass": true,
+        "semantic_status": "pending_human_review",
+        "case_pass": null,
+        "errors": [],
+        "answer_sha256": "be66620fc50454dcb3e3eb09249a921ef6a62058957dd76de7a1a6111e58adcf",
+        "literal_checks": {
+          "build_cache": true,
+          "logs/आज.txt": true
+        }
+      },
+      "actual_input_usage_calibrated": true
+    }
+  ],
+  "strict_summary": {
+    "cases_total": 8,
+    "completed": 8,
+    "deterministic_total": 6,
+    "deterministic_evaluated": 6,
+    "deterministic_passed": 3,
+    "deterministic_failed": 3,
+    "deterministic_unscored": 0,
+    "all_eight_pass_fraction": null,
+    "pending_capabilities": [
+      "reviewed isolated code behavior",
+      "human translation rubric"
+    ]
+  },
+  "strict_json_format_passed": 5,
+  "strict_json_format_total": 8,
+  "full_indic8_score": null,
+  "observed_failures": [
+    "Negation and inline-precedence answers have forbidden outer JSON fences.",
+    "False/zero case preserves note:null instead of applying documented note:default.",
+    "Code-fix answer is fenced JSON, so canonical format fails even though its separately decoded code works."
+  ],
+  "optional_inner_code": {
+    "canonical": false,
+    "outer_json_fence_removed": true,
+    "decoded_code_string": true,
+    "candidate_repaired": false,
+    "candidate_executed_on_windows": false,
+    "real_isolated_namespace_probe_pass": true,
+    "result": {
+      "passed": 9,
+      "total": 9,
+      "checks": [
+        {
+          "vector": 0,
+          "passed": true
+        },
+        {
+          "vector": 1,
+          "passed": true
+        },
+        {
+          "vector": 2,
+          "passed": true
+        },
+        {
+          "vector": 3,
+          "passed": true
+        },
+        {
+          "vector": 4,
+          "passed": true
+        },
+        {
+          "vector": 5,
+          "passed": true
+        },
+        {
+          "vector": 6,
+          "passed": true
+        },
+        {
+          "vector": 7,
+          "passed": true
+        },
+        {
+          "vector": 8,
+          "passed": true
+        }
+      ]
+    },
+    "limits": {
+      "address_space_mib": 768,
+      "cpu_seconds": 20,
+      "wall_seconds": 40
+    },
+    "review": {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-review-root-bc-a/whole-source-review.json",
+      "sha256": "255725ff399f73dcab937f7c977ad94330740a1a9515ed4bdf9c590d15bdd89d"
+    },
+    "outcome": {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-review-root-bc-a/isolated-inner-code-outcome.json",
+      "sha256": "aea429cf73f9dc9f991a4e47b0ecd933dfccf4bec628a569c3128147fd6c871a"
+    },
+    "namespace_probe": {
+      "path": "local-data/2026-12-03-autonomous/m32-gpu4k-indic8-review-root-bc-a/namespace-probe.json",
+      "sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc"
+    }
+  },
+  "translation_review": {
+    "reviewer": "Codex",
+    "independent_human_review": false,
+    "rubric_items_passed": 6,
+    "rubric_items_total": 6,
+    "findings": [
+      "Do not delete build_cache yet preserved.",
+      "Copy logs/आज.txt first preserved.",
+      "Subsequent ordering retained.",
+      "Only three temporary files retained.",
+      "Both literal names exact.",
+      "Natural instruction without claimed execution or invented extra action."
+    ]
+  },
+  "limitations": [
+    "One ordered eight-case synthetic language diagnostic; no general Hindi ranking.",
+    "Three of six deterministic cases pass strict contract. Inner-code and translation dimensions do not produce an all-eight aggregate.",
+    "Short GPU responses may lack a per-case2s memory sample; common memory extrema cover the whole native lifetime.",
+    "Native GPU306MiB cache is capacity, not per-buffer physical occupancy or growth."
+  ]
+}

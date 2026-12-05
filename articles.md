@@ -2,6 +2,16 @@
 
 ## 5 December: Qwen3-8B measured corrections
 
+04:06UTC local evidence update; these are measured controls, not new external articles.
+
+| Claim / question | Sealed evidence | Interpretation / limitation | Next |
+|---|---|---|---|
+| Prefix reuse means durable or unlimited memory | [GPU1K replay](reports/2026-12-05-qwen3-8b-q4-gpu-context1k-replay.json): three strict7/7facts6/6maps; omissionUNKNOWN; cache3/1021/14/0, cold/repeat2.641/1.688s | Cache14 agrees with deliberately changed early native token14. Useful process-local reuse, not actual-file access, long retention, surviving unload or physical KV growth | Longer actual-input and editor freshness remain required |
+| Fast Hindi answers or working extracted code pass the full contract | [GPU Indic8](reports/2026-12-05-qwen3-8b-q4-gpu-indic8.json):8delivered in0.672–1.031s, strict3/6/JSON5/8; separately decoded fenced code9/9isolated and translation6/6Codex criteria | Fences fail negation/precedence/code format; false/zero mishandles note:null/default. Diagnostic code behavior does not repair canonical format. Translation has no independent human/all-eight score | Preserve finite outcomes; reliable source/code/editor workflow remains incomplete |
+
+Current canonical863configs/728seals,29observed/52targets/0expanded-complete
+remain unchanged; the original editor read loop and Q6 quality gaps remain.
+
 Further03:48UTC: [normal Continue I02](reports/2026-12-05-qwen3-8b-q4-normal-editor-i02-loop.json)
 performs nine successful reads but only four unique required paths, repeatedly
 cycling runtime/host/local policy and skipping the hidden instruction routers.

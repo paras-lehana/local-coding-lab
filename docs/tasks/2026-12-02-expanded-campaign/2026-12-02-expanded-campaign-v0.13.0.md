@@ -1,5 +1,19 @@
 # 2 December 2026 expanded model campaign
 
+**5December04:06UTC M32 continued measured coverage:** [GPU1K replay](../../../reports/2026-12-05-qwen3-8b-q4-gpu-context1k-replay.json)
+records three strict7/7facts6/6maps, correct changed-middle recovery and
+omissionUNKNOWN; cache3/1021/14/0 and cold/repeat2.641/1.688s demonstrate
+process-local reuse. [Indic8](../../../reports/2026-12-05-qwen3-8b-q4-gpu-indic8.json)
+completes8answers:3/6strict deterministic/5of8literal JSON, separate decoded
+code9/9isolated vectors and6/6Codex translation criteria. Canonical format
+failures remain, independent human/all-eight quality null. Own native Jobs
+stop cleanly/no new event. These short API controls do not fix original I02
+router/read loop or establish long retention/physical KV growth. Q6 code/file,
+full normal source/code/edit/freshness and expanded checklist remain incomplete.
+Keep canonical863configs/728seals and29observed/52targets/23unobserved/0complete;
+new source-only ledger revision is separate, not adopted. Continue without
+permission questions or a completion/promotion claim.
+
 5December03:48UTC continued execution: B normal Continue I02 now actually
 performs9reads/4unique paths and one glob, then cycles three policy documents
 without following .github/.claude routers or delivering a final.10complete

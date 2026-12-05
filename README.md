@@ -14,6 +14,14 @@ loops through four of six required files without a final before its475s
 cancellation; coding/edit/freshness remain pending. Actual q8 capacities include
 CPU16K1224MiB/GPU12K918MiB; physical growth is unmeasured. No promotion.
 
+New [GPU1K replay](reports/2026-12-05-qwen3-8b-q4-gpu-context1k-replay.json)
+passes strict7/7facts6/6maps on cold/repeat/edited input and answers UNKNOWN
+when history is omitted. Cached tokens3/1021/14/0 demonstrate process-local
+reuse, not long-context or persistent memory. [Indic8](reports/2026-12-05-qwen3-8b-q4-gpu-indic8.json)
+delivers8answers:3/6strict contracts,5/8JSON; separate decoded code9/9 and
+Codex translation6/6do not supply an all-eight score. Actual editor file routing
+still fails. Canonical863configurations/728seals and29/52/0remain unchanged.
+
 **Previous reviewed candidate:** [Phi-4-mini Q4/Q6/Q8](docs/tasks/2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md).
 Its nine report areas retain failed/untried conditions; inactive Q6/Q8 were
 exact-file retired. Q4 reference,evidence and runtime pins remain preserved.

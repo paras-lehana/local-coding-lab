@@ -1,5 +1,25 @@
 # Prompt log — Local Coding Lab
 
+## 5December04:06UTC M32 supplied-context reuse and Indic continuation
+
+Request: incorporate sealed GPU context9732743d… and Indic02f55e79… into the
+model report/indexes/logs, preserve canonical863/728/29of52/0complete and old
+I02loop/Q6 gaps; prepare a separate source-only ledger revision.
+
+Done: [GPU replay](../reports/2026-12-05-qwen3-8b-q4-gpu-context1k-replay.json)
+records strict7/7facts6/6maps for cold/repeat/edited input, changed-middle true,
+omissionUNKNOWN and cache3/1021/14/0. [Indic8](../reports/2026-12-05-qwen3-8b-q4-gpu-indic8.json)
+records8answers, strict3/6/JSON5/8, decoded-code9/9isolated vectors and6/6Codex
+translation criteria, no human/all-eight score. Public Markdown only updates
+the report/nine-area checklist, README, model/comparison/matrix indexes,
+articles, tasks/prompts and expanded campaign. No code, ledger, artifact,
+authority or source maps changed. No tests/imports/staging/native executed by
+this documentation pass; root will audit/commit separately. Incomplete:
+normal source/code/edit/freshness, longer actual-input retention, physical KV
+growth, Q6 coding/file quality and expanded coverage. No promotion or new
+trained identity; the original editor read loop remains an actual unresolved
+result. Continue the campaign after this reporting checkpoint.
+
 Staged whitespace initially flags the sealed CRLF partial12 JSON; its exact
 bytes are preserved. Per-command cr-at-eol checking is used for that Windows
 evidence instead of rewriting its hash-bound line endings.

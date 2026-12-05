@@ -1,5 +1,19 @@
 # Task log — Local Coding Lab
 
+5December04:06UTC sealed M32 context/Indic documentation continuation:
+[GPU1K replay](../reports/2026-12-05-qwen3-8b-q4-gpu-context1k-replay.json)
+9732743d… records three strict7/7facts6/6maps, correct changed-middle/UNKNOWN,
+cache3/1021/14/0 and cold/repeat2.641/1.688s. [Indic8](../reports/2026-12-05-qwen3-8b-q4-gpu-indic8.json)
+02f55e79… records8delivered, strict3/6/JSON5/8, separate unchanged decoded-code
+9/9isolated vectors and6/6Codex translation criteria; human/all-eight remains
+null. Both original owned Jobs stop cleanly/no new event. No live editor fix,
+long-context retention, physical KV growth or Q6 quality follows. Standalone
+report/nine-area checklist, current indexes/README/article ledger/campaign
+updated from these sealed reports; previous cutoffs retained. Canonical863/728
+and29/52/0unchanged. Source-only additive ledger revision prepared separately;
+no tests, helper imports, staging/adoption, models or public code changed by
+this documentation pass. Root owns later audit/commit and continued execution.
+
 Staged whitespace initially flags the sealed CRLF partial12 JSON; its exact
 bytes are preserved. Per-command cr-at-eol checking is used for that Windows
 evidence instead of rewriting its hash-bound line endings.

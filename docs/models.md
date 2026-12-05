@@ -1,5 +1,15 @@
 # Models: results, configurations and individual records
 
+**5December04:06UTC M32 update:** [GPU supplied1K replay](../reports/2026-12-05-qwen3-8b-q4-gpu-context1k-replay.json)
+has three strict7/7facts6/6maps passes, correct middle refresh and omissionUNKNOWN;
+cached tokens3/1021/14/0 prove process-local reuse, not long retention/physical
+growth. [Eight Indic answers](../reports/2026-12-05-qwen3-8b-q4-gpu-indic8.json)
+give3/6strict deterministic contracts,5/8literal JSON. Fenced code's separately
+decoded9/9isolated vectors and6/6Codex translation criteria are diagnostics;
+human/all-eight quality stays null. The original editor read loop remains
+unresolved, Q6 coding/file quality pending, expanded coverage incomplete.
+Canonical863configs/728seals and29observed/52targets/0complete remain unchanged.
+
 Further03:48UTC: [normal Continue I02](../reports/2026-12-05-qwen3-8b-q4-normal-editor-i02-loop.json)
 actually performs nine successful reads/four unique paths, cycles policy files
 and skips hidden routers. No final before original cancellation475.345s; score
@@ -20,7 +30,7 @@ gives5/34 in24.906s. Both retain format failure; no high/ultra tier.
 WS5.5, not code-quality evidence. [Normal Continue I01](../reports/2026-12-05-qwen3-8b-q4-normal-editor-i01.json)
 visibly returns READY in42.062s main wire, separate title4.5s; window expires,
 I02 unsubmitted/null. Source/code/edit/freshness, Q6 largerWS, long context and
-Indic remain pending. CUDAq8 allocations306MiB4K/918MiB12K are capacities,
+full Indic aggregate/human validation remain pending; short Indic is measured above. CUDAq8 allocations306MiB4K/918MiB12K are capacities,
 not measured physical growth. No production selection or complete model score.
 New M32 rows await a separate canonical ledger import;863configs/728seals
 are the existing Phi-final table snapshot, not a count of these new results.
