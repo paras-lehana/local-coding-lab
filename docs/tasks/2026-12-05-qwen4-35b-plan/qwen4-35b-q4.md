@@ -62,7 +62,11 @@ Each condition produced both exact replies with the same 29 prompt and 27 comple
 
 Four layers also delivered all **six exact files**. The first three native prefills totalled **211.594 s**, versus **241.524 s** with CPU experts. Their decode took 92.449 s versus 124.489 s as output varied from 292 to 275 tokens. The fourth request reached 1,765 tokens and began reasoning about 392 s into the workflow. Neither configuration delivered a visible final by 450 s. Four made tangible progress on the same input, with no scored gain in correctness yet. At the lowest sample it left 6.57 GiB of system RAM and 3,930 MiB of VRAM free. [Matched file-probe record](../../../reports/2026-12-06-qwen4-35b-q4-experts4-file-probe.json)
 
-The next case is the frozen TTL/LRU coding question with the same four-layer condition, a 1,200 s whole-question limit and a 2,048-token cap. The separate 1,200 s file diagnostic follows if the coding Job closes as intended. It preserves the 450 s file failures in their original cohort. The executable and context experiments can reveal whether the bottleneck extends beyond the tool workflow.
+## First executable coding question
+
+The frozen TTL/LRU case used the same four-layer condition, default high effort, 174 actual input tokens, a 1,200 s deadline and a 2,048 completion-token cap. The first visible code arrived after **453.219 s**. The stream hit the output cap after **647.969 s** at **3.39 tok/s** native decode. Prefill took **44.679 s**. Its Python fence was unclosed and the last line was a bare `if`. This is an interrupted answer due to its output budget, so there is no syntax or behavior score. The Job closed its process and the checked event inventory was unchanged. It left at least 5.20 GiB system RAM and 3,685 MiB GPU memory free in the capture. [TTL/LRU output limit record](../../../reports/2026-12-06-qwen4-35b-q4-experts4-ttl2048.json)
+
+The separate 1,200 s file diagnostic is running. It retains the shorter 450 s file outcomes in their original cohort. It is followed by an otherwise matched TTL/LRU request at **3,072 output tokens**. That fits within the 4K slot with the measured 174-token prompt and 128-token allowance. The longer budget tests whether incomplete delivery masks a correct implementation. The same-profile 1K replay is also queued after the coding retry. It uses cold, repeated, middle-edited and omitted inputs with actual native token counts, one fixed 4K allocation and before/after slot and process samples. Follow with same-input RAM versus GPU KV, f16 versus q8 at a fixed placement, then larger measured input rungs. Compare effort settings with the same questions and cap. A whole task remains incomplete until its original answer and isolated behavior checks can be reviewed.
 
 ## Checklist before rotation
 
@@ -71,7 +75,7 @@ The next case is the frozen TTL/LRU coding question with the same four-layer con
 | Identity and provenance | done | Verified all shards, embedded template, native build and six compatibility controls. |
 | Short-request qualification | done | Both exact finals, accepted timing, resource samples and owned closure. |
 | Instructions and actual files | incomplete | Both placements delivered six exact reads. Each reached the 450 s deadline without a final. The four-layer run reached reasoning for the last request. Correctness and citations are unscored. |
-| Executable coding | not-tried | The first frozen TTL/LRU case follows at four GPU expert layers. The full twelve and isolated unchanged-source grades are pending. |
+| Executable coding | not-tried | The TTL/LRU case hit 2,048 output tokens mid-statement. The 3,072-token retry, full twelve cases and all isolated grades remain pending. |
 | Context and memory | incomplete | Native 4K allocation and small prefix reuse measured. Run actual token rungs with repeat, middle edit and omitted history. |
 | Precision and useful tuning | incomplete | Default high and CPU f16 KV observed; the 0/4/8 GPU expert placement screen is done. Larger contexts, other quants, cache dtypes and high/xhigh still need comparisons. |
 | Advertised strengths | not-tried | Indic and vision/video pending supported runtime. This model serves text; no native image generation credit. |

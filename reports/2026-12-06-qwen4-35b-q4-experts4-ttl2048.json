@@ -1,0 +1,100 @@
+{
+  "schema": "qwen4-35b-q4-experts4-ttl-output-limit-v1",
+  "roster_id": "M53",
+  "task": "ttl_lru",
+  "status": "output-limit-incomplete",
+  "profile": {
+    "runtime": "b13016 opt-in mmap loader",
+    "gpu_layers": 30,
+    "cpu_moe_layers": 36,
+    "kv": "CPU f16 K and V",
+    "slot_context": 4096,
+    "effective_reasoning_effort": "high (default)",
+    "working_set_cap_gib": 4.5
+  },
+  "references": {
+    "reports\\2026-12-06-qwen4-35b-q4-expert-placement.json": "61d031accc1affe4beb2d59de5e24ff8c7585d85eaaf1ab408823af872ee5857",
+    "reports\\2026-12-06-qwen4-35b-q4-experts4-file-probe.json": "f2c8635dd41db45609440a167816e4ac44204a0cb14c6104e59b6f64bb4e6a32"
+  },
+  "controlled_sampling": {
+    "temperature": 0.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0,
+    "seed": 73,
+    "cache_prompt": false
+  },
+  "deadline_seconds": 1200,
+  "max_completion_tokens": 2048,
+  "rendered_prompt_tokens": 174,
+  "collected": {
+    "completion_tokens": 2048,
+    "prompt_tokens": 174,
+    "total_tokens": 2222,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timing": {
+    "wall_seconds": 647.9690000000119,
+    "finish_reason": "length",
+    "first_event_seconds": 44.73499999998603,
+    "first_content_seconds": 453.2190000000119,
+    "error": null
+  },
+  "native_timing": {
+    "cache_n": 0,
+    "prompt_n": 174,
+    "prompt_ms": 44679.223,
+    "prompt_per_token_ms": 256.7771436781609,
+    "prompt_per_second": 3.894427617955666,
+    "predicted_n": 2048,
+    "predicted_ms": 603224.813,
+    "predicted_per_token_ms": 294.68725598436737,
+    "predicted_per_second": 3.3934280485242576
+  },
+  "stream_pieces": {
+    "reasoning": 1228,
+    "visible_content": 761,
+    "scope": "Count nonempty SSE deltas. This does not separately tokenize the reasoning and answer."
+  },
+  "original_visible_output": {
+    "starts_with_python_fence": true,
+    "python_fence_closed": false,
+    "last_line_stripped": "if",
+    "complete_source_delivered": false
+  },
+  "source_only_contract_pass": null,
+  "syntax_grade": null,
+  "behavior_checks_passed": null,
+  "isolated_execution_attempted": false,
+  "scope": "Truncation at the explicit cap ended an incomplete answer. No coding accuracy score.",
+  "minimum_free": {
+    "ram_gib": 5.200630187988281,
+    "commit_gib": 5.676811218261719,
+    "vram_mib": 3685.0
+  },
+  "maximum_observed": {
+    "process_private_gib": 5.867694854736328,
+    "process_working_set_gib": 4.500022888183594,
+    "gpu_c": 49.38
+  },
+  "closure": {
+    "owned_job_empty": true,
+    "owned_process_exited": true,
+    "same_checked_event_inventory": true,
+    "job_wall_seconds": 663.2660000000033,
+    "job_limit_seconds": 1800,
+    "cleanup_errors": []
+  },
+  "evidence_sha256": {
+    "suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "request": "8a9fbc62b3cd8a7575108b7e26504c6ec2bccc5af59c51a67a7ebeff312418c5",
+    "response": "06d205a5e5e1b237e2054a9b979a671aec72c66c233d40174523bbe16e8976b6",
+    "stream": "4ef7c75820dace4a169475144b2cff69fa48380c65ae819258385ef3c7e7b2d3",
+    "receipt": "766175ebdb55f56b61183d35ffde039521e61481fde65fccbbfc5bc09b16bb4b",
+    "wire_status": "5f9a04a692e3c5a5364b856a7d8a4290bc424876e87b09763dca1037bfb6d8bc",
+    "runtime_helper": "623186c62ee30b863d02ea68778c3e6bb5808f67381400348141ce9a794ef6d7",
+    "writer": "45dc6a53fd243693d360c95100317856da778283327db9b263b115da6eb331ce"
+  }
+}
