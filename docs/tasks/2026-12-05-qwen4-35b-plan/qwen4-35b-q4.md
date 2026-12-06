@@ -100,6 +100,10 @@ The same high-effort 4K profile hit its **3,072-token output limit** after **692
 
 Qwen4 returned one complete query in **200.094 s**, with first visible SQL at **124.953 s**. It separately aggregated items and refunds before joining orders, retained customers without paid orders and broke timestamp ties by order ID. The original Markdown fence failed the SQL-only format check. The unchanged query is queued for all 20 read-only SQLite fixtures. [SQL reporting evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-sql_report3072.json)
 
+## Frozen SQL interval merging
+
+The second complete query arrived in **280.656 s**, with first visible SQL at **230.906 s**. It compares each interval's start with the largest end among preceding intervals. This is the intended way to preserve nested intervals and merge touching endpoints. The answer used a Markdown fence again. The unchanged query has 20 separate read-only fixtures queued. [SQL interval evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-sql_islands3072.json)
+
 ## 1K context replay on CPU f16 cache
 
 All four cases completed in the same 4K slot. The first three delivered strict JSON with **7/7 typed facts and 6/6 exact source mappings** each. The middle edit returned the new value. With prior input omitted, the model returned exactly `UNKNOWN`.

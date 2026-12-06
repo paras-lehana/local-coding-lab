@@ -1,0 +1,71 @@
+{
+  "schema": "qwen4-35b-q4-sql_islands-delivery-v1",
+  "roster_id": "M53",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "task_id": "sql_islands",
+  "cohort": "diagnostic-frozen-coding-questions",
+  "outcome": "complete-review-pending",
+  "normal_owned_stop": true,
+  "checked_system_events_unchanged": true,
+  "resources": {
+    "minimum_free_ram_gib": 8.734790802001953,
+    "minimum_commit_available_gib": 6.107074737548828,
+    "minimum_free_vram_mib": 3754.0
+  },
+  "evidence_sha256": {
+    "delivery_result": "4f69285a7e4020a06b69b7a93d45c98cb2c6263ad9696fddffdf8728c93761e9",
+    "native_receipt": "99c286abf02765b9814db078d93ee6c38fa1720849f3c12cf0c6dedb59d8da88",
+    "frozen_suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "request": "34197705fc385f22314b5f2e03062973dcc3697b78e1c421e6885a35583e0ef2",
+    "response": "93acacb3ff24d4daaba1a0f40e8290691f733c53e976eed1e13dd23f1f4e6a49"
+  },
+  "profile": {
+    "gpu_expert_layers": 4,
+    "cache": "CPU f16 K/V",
+    "context_tokens": 4096,
+    "working_set_gib": 4.5,
+    "effort": "high (default)",
+    "temperature": 0,
+    "seed": 73,
+    "request_cap": 3072,
+    "deadline_seconds": 1200
+  },
+  "delivery": {
+    "wall_seconds": 280.6559999999881,
+    "finish_reason": "stop",
+    "first_event_seconds": 23.921999999991385,
+    "first_content_seconds": 230.90599999998813,
+    "error": null
+  },
+  "actual_usage": {
+    "completion_tokens": 1297,
+    "prompt_tokens": 120,
+    "total_tokens": 1417,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "native_timings": {
+    "cache_n": 0,
+    "prompt_n": 120,
+    "prompt_ms": 23873.506,
+    "prompt_per_token_ms": 198.94588333333334,
+    "prompt_per_second": 5.026492547847811,
+    "predicted_n": 1297,
+    "predicted_ms": 256725.577,
+    "predicted_per_token_ms": 198.09072299382714,
+    "predicted_per_second": 5.048191984392735
+  },
+  "visible_final_bytes": 807,
+  "raw_source_only_format_pass": false,
+  "raw_format_failure": "Markdown fence",
+  "whole_candidate_reviewed": true,
+  "reviewed_imports": [],
+  "reviewed_approach": "Filter invalid rows and deduplicate intervals. Compare each start with the running maximum end of earlier intervals, mark only strict gaps, sum those marks and aggregate each island.",
+  "isolated_behavior": {
+    "status": "pending",
+    "expected_checks": 20,
+    "checks_passed": null
+  },
+  "embedded_tests_present": false
+}
