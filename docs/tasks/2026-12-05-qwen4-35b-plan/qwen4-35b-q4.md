@@ -129,6 +129,8 @@ The native 4K attention KV allocation fell from 80.00 to **42.50 MiB** and spars
 
 The measured 4K KV arenas imply roughly **800 MiB f16 or 425 MiB q8_0 at 32K** if the same allocation scales linearly, excluding recurrent state, checkpoints and workspace. This estimate is specific to Qwen4's architecture and is distinct from the actual long-prompt test. The next capacity experiment changes the configured slot to 8K while holding the 1K request fixed, then increases occupied input within that slot.
 
+All 29 verified settings and outcomes are available at the model's coverage page. [Configuration table](../../../reports/2026-12-06-qwen4-35b-coverage/README.md)
+
 ## Checklist before rotation
 
 | Item | Status | Evidence or next step |
