@@ -1,5 +1,13 @@
 # Article ledger: claims, evidence and experiments
 
+## 6 December · what the supplied articles change
+
+| Input | Measured finding or correction | Next comparison |
+|---|---|---|
+| **Bonsai 2.5 article** | The largest reported training gains concern tool use and coding. PrismML reports 54.2 compared with 60.5 for FP16 on its three-benchmark average. This 3080 has a verified Prism runtime and exact headers. Full Bonsai 2.5 weights still need acquisition and a native measurement. [PrismML card](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) | Start with the 5.994 GB PTQ1_0 and one 4K slot. Test a failed-file recovery, changed file, correct save and frozen isolated tests. Separate matched drafting and cache-placement controls from the initial quality result. [Bonsai trial](docs/tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md) |
+| **Hardware guide and charts** | The first Agent turn in real Continue prefills **3,422 tokens in 502.444 s**. The next tool turn reuses **3,963 of 4,056 tokens**, with **12.496 s** of prefill. At constant 8K capacity the Qwen4 f16 KV reserve stayed **200 MiB** when actual input rose from ~1K to ~2K. These measurements substantiate testing prefill, cache reuse and placement separately from decode. [Editor and cache results](docs/tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md) | Measure actual 4K/6K in the 8K slot before going to higher slot capacities. Cache stable instructions where supported and verify freshness on edited rules. Treat QAT, a larger quant, GPU residency and a frequency penalty as separate hypotheses. [Next-phase runbook](docs/tasks/2026-12-05-qwen4-35b-plan/2026-12-06-next-phase.md) |
+| **Alibaba release and new quant files** | Qwen's official chronology lists open weights on 4 December. The 35B/3B label leaves the separate n-gram and MTP components outside its main count. The installed Q4 total is 32.90 GB. Strata's 11.49 GB Compact listing needs an additional 11.52 GB or 21.76 GB table. ISTA low-bit weights likewise need a separate table. [Qwen architecture](https://huggingface.co/Qwen/Qwen4-35B-A3B) · [Strata pack](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata) · [ISTA files](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/tree/main) | Finish the existing Q4 and use the identical linked-rules-plus-edit workflow against Flash-Next. Compare a higher quant on fixed settings where fit permits. Record the actual runtime and table. [Full weight and space table](docs/tasks/2026-12-05-qwen4-35b-plan/2026-12-06-next-phase.md#weight-and-engine-choices) |
+
 ## 5 December · two supplied articles and the Qwen4 release
 
 | Source and claim | What we learned or corrected | Local evidence so far | Planned experiment |

@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**6 December 21:20 IST · Qwen4 owner-switch checkpoint.** Verified both normal Continue Agent tool responses and the original source bytes. The model read the correct file and proposed an edit. Closed the owned editor and backend before accepting it. The original source hash and Windows event snapshot matched after closure. Parked the pending queue, read both new attachments and verified current HF component sizes. The next execution starts with the installed Qwen4 Q4 prefill batch sweep, then the remaining code, context and editor gates. The saved Gemma packets, Bonsai card and matched Flash comparison follow in the runbook. E had 14.26 GiB free on the checkpoint snapshot. [New handoff](tasks/2026-12-05-qwen4-35b-plan/2026-12-06-next-phase.md) · [Agent results](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md#normal-vs-code-and-continue)
+
 **6 December. Qwen4 two-file answer hit its output limit.** The high-effort response stopped after 692.859 s and 3,072 output tokens with no visible files. SQL reporting is live. The unchanged question now has a matched 512-token reasoning-ceiling retry queued. [Two-file result](../reports/2026-12-06-qwen4-35b-q4-experts4-multi_file3072.json)
 
 **6 December. Qwen4 inventory reservation delivered.** The complete fenced reply stopped at 580.250 s with 1,821 output tokens. The original candidate is queued for ten frozen tests covering validation and atomicity. The two-file fix is live. [Inventory evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-inventory_fix3072.json)
