@@ -1,5 +1,7 @@
 # Current model comparison
 
+**6 December. Qwen4 inventory reservation.** The fifth complete coding answer under the current profile arrived in 580.250 s and used a Markdown fence. Its ten behavior checks remain open. [Inventory delivery](../reports/2026-12-06-qwen4-35b-q4-experts4-inventory_fix3072.json)
+
 **6 December. Qwen4 weighted scheduling.** The model delivered the full dynamic-programming candidate in 335.610 s. Its generated self-test expects 17 where the mathematical optimum is 13. The raw source-format failure, wrong embedded expectation and pending imported-function grade are separate results. [Scheduling review](../reports/2026-12-06-qwen4-35b-q4-experts4-schedule3072.json)
 
 **6 December. Qwen4 streaming CSV.** The same high-effort coding profile produced 3,072 tokens without visible code and reached its output cap in 767.266 s. The dependency-order task had already finished under the same allowance. The matched CSV retry changes only the reasoning ceiling. [CSV outcome](../reports/2026-12-06-qwen4-35b-q4-experts4-csv_stream3072.json)

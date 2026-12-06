@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**6 December. Qwen4 inventory reservation delivered.** The complete fenced reply stopped at 580.250 s with 1,821 output tokens. The original candidate is queued for ten frozen tests covering validation and atomicity. The two-file fix is live. [Inventory evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-inventory_fix3072.json)
+
 **6 December. Qwen4 weighted scheduling completed.** The complete fenced answer arrived in 335.610 s. The model asserted 17 for a standalone example whose independently enumerated optimum is 13. The original function's 61 isolated checks remain queued. Inventory reservation is live. [Scheduling evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-schedule3072.json)
 
 **6 December. Qwen4 streaming CSV reached its output cap.** The original high-effort response stopped at 3,072 generated tokens after 767.266 s, with zero visible code bytes. Its behavior remains unscored. Scheduling is live and the matched CSV reasoning512 control is queued after isolated grading. [CSV delivery evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-csv_stream3072.json)

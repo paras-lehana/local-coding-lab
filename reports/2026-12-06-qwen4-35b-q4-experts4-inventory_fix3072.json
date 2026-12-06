@@ -1,0 +1,71 @@
+{
+  "schema": "qwen4-35b-q4-inventory_fix-delivery-v1",
+  "roster_id": "M53",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "task_id": "inventory_fix",
+  "cohort": "diagnostic-frozen-coding-questions",
+  "outcome": "complete-review-pending",
+  "normal_owned_stop": true,
+  "checked_system_events_unchanged": true,
+  "resources": {
+    "minimum_free_ram_gib": 6.845340728759766,
+    "minimum_commit_available_gib": 3.5908737182617188,
+    "minimum_free_vram_mib": 3779.0
+  },
+  "evidence_sha256": {
+    "delivery_result": "b9943d59329a077a386642cbc15185c1ea7d9088ea8223f5ffad4d4e533845b4",
+    "native_receipt": "3a20d1909459ceb931fb573114736eb78381e90b476c8a8f7438e75a7aa64a2e",
+    "frozen_suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "request": "d5e3e08f5f10f9faf9850cbe539acde1a97ec9470ff42fb9105dc072385812cc",
+    "response": "a8f6b36c09827984bab49938e9b6950cb9e52f52ac3dae0125490aac55b5d176"
+  },
+  "profile": {
+    "gpu_expert_layers": 4,
+    "cache": "CPU f16 K/V",
+    "context_tokens": 4096,
+    "working_set_gib": 4.5,
+    "effort": "high (default)",
+    "temperature": 0,
+    "seed": 73,
+    "request_cap": 3072,
+    "deadline_seconds": 1200
+  },
+  "delivery": {
+    "wall_seconds": 580.25,
+    "finish_reason": "stop",
+    "first_event_seconds": 42.171999999991385,
+    "first_content_seconds": 474.6559999999881,
+    "error": null
+  },
+  "actual_usage": {
+    "completion_tokens": 1821,
+    "prompt_tokens": 177,
+    "total_tokens": 1998,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "native_timings": {
+    "cache_n": 0,
+    "prompt_n": 177,
+    "prompt_ms": 42123.18,
+    "prompt_per_token_ms": 237.98406779661016,
+    "prompt_per_second": 4.201961960136913,
+    "predicted_n": 1821,
+    "predicted_ms": 538072.806,
+    "predicted_per_token_ms": 295.6443989010989,
+    "predicted_per_second": 3.382441892073617
+  },
+  "visible_final_bytes": 1847,
+  "raw_source_only_format_pass": false,
+  "raw_format_failure": "Markdown fence",
+  "whole_candidate_reviewed": true,
+  "reviewed_imports": [],
+  "reviewed_approach": "Validate every quantity before mutation, aggregate repeated SKUs, check stock, then apply the reservations.",
+  "isolated_behavior": {
+    "status": "pending",
+    "expected_checks": 10,
+    "checks_passed": null
+  },
+  "embedded_tests_present": false
+}
