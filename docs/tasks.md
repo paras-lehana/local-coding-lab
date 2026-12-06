@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**6 December. Qwen4 dependency ordering completed.** The model delivered the full 717-token response in 216.625 s. Its fence failed source-only format. All 64 behavior checks are queued on the reviewed original bytes. Streaming CSV is next under the fixed coding profile. [Dependency ordering result](../reports/2026-12-06-qwen4-35b-q4-experts4-dag3072.json)
+
 **6 December. Qwen4 interval subtraction completed.** Default-high Qwen4 finished in 649.734 s after 2,295 output tokens. The first visible Python appeared at 402.703 s. Its raw Markdown fence fails the requested source-only form. The unchanged answer awaits the 105 frozen behavior checks after the native queue. The next live task is dependency ordering. [Interval record](../reports/2026-12-06-qwen4-35b-q4-experts4-intervals3072.json)
 
 **6 December. Qwen4 working-set pair complete.** Extending the ceiling to 5.5 GiB gave the same four answer bodies and a 179.781 s cold request. The 4.5 GiB baseline took 299.954 s. The verified native Job closed and the eleven-task coding queue began with interval subtraction. [Matched working-set record](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16-ws55.json)

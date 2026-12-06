@@ -1,0 +1,70 @@
+{
+  "schema": "qwen4-35b-q4-dag3072-delivery-v1",
+  "roster_id": "M53",
+  "task_id": "dag",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "cohort": "diagnostic-frozen-coding-questions",
+  "profile": {
+    "gpu_expert_layers": 4,
+    "cache": "CPU f16 K/V",
+    "context_tokens": 4096,
+    "working_set_gib": 4.5,
+    "effort": "high (default)",
+    "temperature": 0,
+    "seed": 73,
+    "request_cap": 3072,
+    "deadline_seconds": 1200
+  },
+  "delivery": {
+    "wall_seconds": 216.625,
+    "finish_reason": "stop",
+    "first_event_seconds": 20.28200000000652,
+    "first_content_seconds": 101.03200000000652,
+    "error": null
+  },
+  "actual_usage": {
+    "completion_tokens": 717,
+    "prompt_tokens": 108,
+    "total_tokens": 825,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "native_timings": {
+    "cache_n": 0,
+    "prompt_n": 108,
+    "prompt_ms": 20228.428,
+    "prompt_per_token_ms": 187.30025925925926,
+    "prompt_per_second": 5.339020906617163,
+    "predicted_n": 717,
+    "predicted_ms": 196337.364,
+    "predicted_per_token_ms": 274.2141955307263,
+    "predicted_per_second": 3.6467842157644537
+  },
+  "normal_owned_stop": true,
+  "checked_system_events_unchanged": true,
+  "raw_source_only_format_pass": false,
+  "raw_format_failure": "Markdown fence",
+  "whole_candidate_reviewed": true,
+  "reviewed_imports": [
+    "heapq"
+  ],
+  "reviewed_approach": "Kahn topological ordering with a min-heap, duplicate dependency elimination, missing-key registration and cycle detection.",
+  "isolated_behavior": {
+    "status": "pending",
+    "expected_checks": 64,
+    "checks_passed": null
+  },
+  "resources": {
+    "minimum_free_ram_gib": 9.321891784667969,
+    "minimum_commit_available_gib": 7.095966339111328,
+    "minimum_free_vram_mib": 3886.0
+  },
+  "evidence_sha256": {
+    "response": "ce58b7c0ae60237b0b33d0793e758377a421665721c8d35afb0a5c0ff5577588",
+    "delivery_result": "d3ac9285c72c97b8d6c4ab4331f88bcb57e20e036d917f293d4535c1de0e33d4",
+    "request": "9364835cd23ba87b0596036e1fefe398592d001594df631b64297ea2722e9139",
+    "native_receipt": "f036cbfff975a7d3b5b12c9a89772ea74f700d0e24631188192cfed0ba91dfc9",
+    "frozen_suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5"
+  }
+}

@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**6 December. Reviewed dependency-ordering delivery.** Verified the terminal response, request length, exact profile, unchanged event inventory and owned closure. Added the whole candidate and its isolated evaluator to the deferred grade manifest. The native queue advanced to streaming CSV and the exact greeting effort comparison is armed after tuning. [Dependency ordering evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-dag3072.json)
+
 **6 December. Reviewed interval-subtraction delivery.** Verified the original stop, actual input and output, complete response bytes, unchanged event inventory and owned closure. Read the full candidate and pinned it for the original isolated evaluator. The next question is collecting under the same Qwen4 profile. [Interval evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-intervals3072.json)
 
 **6 December. Reviewed Qwen4 working-set control.** Confirmed the 5.5 GiB effective cap, unchanged CPU f16 cache allocation and identical request/answer bytes, then compared per-process page faults and host memory. The live single-engine sequence advanced to the first frozen coding task. [Sealed working-set evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16-ws55.json)

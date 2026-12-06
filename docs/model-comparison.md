@@ -1,5 +1,7 @@
 # Current model comparison
 
+**6 December. Qwen4 dependency ordering.** Complete answer in 216.625 s, compared with 649.734 s for the interval task in the same profile. Both use Markdown fences, as did TTL/LRU. The tasks have separate frozen behavior checks and those two behavior grades remain queued. [DAG delivery evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-dag3072.json)
+
 **6 December. Qwen4 interval coding.** The second completed frozen code answer also used a Python fence. The 3,072-token high-effort condition delivered the full response at 649.734 s. This establishes a second source-only format failure. Its 105 isolated behaviors remain pending. [Interval evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-intervals3072.json)
 
 ## Linked instruction files across local models
