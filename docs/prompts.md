@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**6 December · resume Qwen4 and check RAM.** Verified empty Ollama inventory, measured current RAM, commit and VRAM, and checked the Windows restart log. Isolated grades from the exact capped Qwen4 answers are TTL/LRU 34/34 and CSV 75/120. The first matched batch arm was refused before load by the VRAM gate. [Qwen4 report](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md#prompt-batch-admission-after-the-owner-switch)
+
 **6 December · Prepare the operator switch and put Qwen4 first.** Read both user-supplied articles and quant/runtime references. Marked the Qwen4 Continue tool proposal, the exact pending Q4 batch, isolated coding checks and editor save, and the three postponed Gemma packets. Verified Qwen4, Bonsai, Strata and ISTA component sizes. Captured the storage floors and planned comparisons for linked instructions, saved code, reasoning settings and occupied context. The owned model engine and queued workers are stopped. [Next-phase plan](tasks/2026-12-05-qwen4-35b-plan/2026-12-06-next-phase.md) · [Article ledger](../articles.md)
 
 **6 December. Verified the two-file output limit.** Preserved the exact original request and response and checked zero visible code bytes. Armed the matched reasoning512 retry, prepared verified image-present and omission envelopes, and staged the isolated 8K Continue profile for later wire testing. [Two-file evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-multi_file3072.json)
