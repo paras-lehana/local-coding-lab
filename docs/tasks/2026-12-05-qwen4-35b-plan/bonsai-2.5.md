@@ -1,5 +1,23 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+## First executable coding result
+
+The 30-layer profile completed the frozen Python TTL/LRU question in **367.188 s**, with first visible code at **237.922 s** and native decode of **2.51 tok/s**. The original answer failed the source-only instruction because it included a Markdown fence. The unchanged inner Python reached **34/34** checks in Bubblewrap, including all thirty 180-operation traces. It purges expired entries before eviction and keeps each hit's original expiry. The frozen constructor checks cover zero or negative capacity and TTL. The implementation's `ttl <= 0` check also merits a separate NaN test because NaN passes that validation. [Frozen grader result](../../../reports/2026-12-07-bonsai-2p5-ptq1-gpu30-ttl_lru512.json)
+
+The request matched Qwen4's capped TTL/LRU wire payload except for the alias. Both reached 34/34 for this isolated task and failed raw source-only formatting. Qwen4 completed in **355.125 s** and began visible code at **144.640 s**. Bonsai generated 876 total completion tokens versus Qwen4's 1,505. Native implementations and placement differ. The remaining coding cases and normal IDE persistence each need their own result. [Qwen4 collection](../../../reports/2026-12-06-qwen4-35b-q4-experts4-ttl_lru3072-reasoning512.json) · [Qwen4 model report](qwen4-35b-q4.md#isolated-coding-results)
+
+## Moving ten more layers onto the RTX 3080
+
+The same three greeting prompts produced the same exact finals, render hashes and input/output counts. Moving from 30 to 40 GPU layers added **810.71 MiB** of measured CUDA weights. The newest load left a minimum of **2,476 MiB free VRAM** and **6.91 GiB available RAM**. CPU-mapped weights fell from 3,098.52 to 2,287.80 MiB. CPU attention and recurrent allocation stayed at **256.00 and 149.62 MiB**. Both Jobs stopped cleanly with the checked Windows events unchanged. [Paired native report](../../../reports/2026-12-07-bonsai-2p5-ptq1-gpu30-gpu40-qualification-pair.json)
+
+| Effort | 30-layer final | 40-layer final | 30-layer decode | 40-layer decode |
+|---|---:|---:|---:|---:|
+| Thinking disabled | 6.890 s | 4.187 s | 2.66 tok/s | 3.55 tok/s |
+| Medium | 18.579 s | 12.156 s | 2.27 tok/s | 3.67 tok/s |
+| Default xhigh | 30.000 s | 18.312 s | 2.51 tok/s | 4.10 tok/s |
+
+This is one observation per setting. Forty GPU layers are the current tested speed choice for this artifact. The next 4K replay holds 40 layers fixed and uses the same beginning, changed-middle and end facts, exact repetition and omission. Add the CPU q8_0 match after the f16 result, then measure configured capacity and occupied input separately.
+
 ## Linked instructions and exact file values
 
 The 30-layer PTQ1_0 profile completed the frozen three-turn tool workflow in **765.468 s**, with its first visible answer text at **566.297 s**. The server confirmed the 512-token reasoning ceiling on all three turns. The model read `AGENTS.md` first, opened all six exact sources and made a seventh call to reread the local overrides. The answer was strict JSON, reported its reads accurately and returned null for the absent API key. [Verified tool and final-answer evidence](../../../reports/2026-12-07-bonsai-2p5-ptq1-gpu30-linked-files.json)

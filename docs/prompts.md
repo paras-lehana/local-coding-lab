@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**7 December · score Bonsai code and test a larger GPU share.** Kept the original fenced TTL/LRU response, verified the isolated sandbox and ran the frozen 34 checks. Matched the 30- and 40-layer greetings with unchanged render hashes and token counts. Started a four-turn actual-input replay with CPU f16 KV on the 40-layer setting. [Bonsai test record](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md)
+
 **7 December · compare exact linked rules and start Bonsai coding.** Verified every serialized file response against the frozen source and graded the raw final. Keep the Unicode path error with the original answer. Started the frozen TTL/LRU request on the same launch with a 512-token reasoning ceiling and a 3,072-token completion allowance. [Bonsai result](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md#linked-instructions-and-exact-file-values)
 
 **7 December · start native Bonsai and its file test.** Qualified the pinned PTQ1_0 pack with thinking disabled, medium and default xhigh on the same one-slot GPU30 profile. Verified actual text, layer and KV placement, native output and clean stop. Started the frozen file test on the same exact runtime arguments. [Bonsai standing report](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md)

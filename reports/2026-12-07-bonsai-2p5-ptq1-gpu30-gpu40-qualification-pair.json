@@ -1,0 +1,329 @@
+{
+  "schema": "bonsai-2p5-ptq1-gpu-placement-pair-v1",
+  "roster_id": "M54",
+  "context_tokens": 4096,
+  "cache": "CPU f16",
+  "runtime": "prism-b12303-ba8becb-cuda124",
+  "matching": "Exact payload except model alias, with the same rendered prompt hashes and token counts. Same native argv except model alias and GPU layer count.",
+  "limitation": "Each setting has one observed request per effort. Host file cache and desktop VRAM usage can vary.",
+  "arms": [
+    {
+      "gpu_layers": 30,
+      "ready_seconds": 12.061999999999898,
+      "admission": {
+        "measured": {
+          "time": 1796582970.36426,
+          "platform": "win32",
+          "ram_total_gib": 63.909725189208984,
+          "ram_free_gib": 11.137992858886719,
+          "commit_limit_gib": 101.90972518920898,
+          "commit_available_gib": 22.319400787353516,
+          "vram_total_mib": 10240.0,
+          "vram_free_mib": 6582.0,
+          "gpu_c": 41.56,
+          "gpu": "NVIDIA GeForce RTX 3080",
+          "driver": "621.47"
+        },
+        "thresholds": {
+          "load_min_ram_free_gib": 8.0,
+          "load_min_commit_available_gib": 10.0,
+          "load_min_vram_free_mib": 5632,
+          "stop_min_ram_free_gib": 2.5,
+          "stop_min_commit_available_gib": 1.0,
+          "stop_min_vram_free_mib": 400,
+          "stop_gpu_c": 84
+        }
+      },
+      "allocations_mib": {
+        "cuda_model": 2607.05,
+        "cpu_mapped_model": 3098.52,
+        "cpu_attention_kv": 256.0,
+        "cpu_recurrent_state": 149.62
+      },
+      "memory": {
+        "available_ram_min_gib": 6.323596954345703,
+        "available_commit_min_gib": 16.14737319946289,
+        "free_vram_min_mib": 3305.0,
+        "private_commit_peak_gib": 5.132534027099609,
+        "working_set_peak_gib": 4.5
+      },
+      "cases": {
+        "thinking-disabled": {
+          "worker_code": 0,
+          "finish_reason": "stop",
+          "exact_ready": true,
+          "visible_text_returned": true,
+          "wire": {
+            "wall_seconds": 6.889999999999418,
+            "finish_reason": "stop",
+            "first_event_seconds": 6.514999999999418,
+            "first_content_seconds": 6.514999999999418,
+            "error": null
+          },
+          "usage": {
+            "completion_tokens": 2,
+            "prompt_tokens": 19,
+            "total_tokens": 21,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "reasoning_characters": 0,
+          "render_sha256": "0c746eebc83bac9fa57656e8802436bee9db26be767c7079d86bea6440e7ab09",
+          "response_sha256": "1e7905d4590144fd8688460658999b37199e00f6972b9be64fc35209434700a3",
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 19,
+            "prompt_ms": 6445.605,
+            "prompt_per_token_ms": 339.2423684210526,
+            "prompt_per_second": 2.9477450138505232,
+            "predicted_n": 2,
+            "predicted_ms": 375.311,
+            "predicted_per_token_ms": 375.311,
+            "predicted_per_second": 2.6644569437080183
+          },
+          "request_sha256": "625c90ed5422d3588c9670e657e82cfc08fd1df9eb80143449d1829ceb364dec"
+        },
+        "medium": {
+          "worker_code": 0,
+          "finish_reason": "stop",
+          "exact_ready": true,
+          "visible_text_returned": true,
+          "wire": {
+            "wall_seconds": 18.578999999999724,
+            "finish_reason": "stop",
+            "first_event_seconds": 3.5939999999991414,
+            "first_content_seconds": 18.281999999999243,
+            "error": null
+          },
+          "usage": {
+            "completion_tokens": 35,
+            "prompt_tokens": 17,
+            "total_tokens": 52,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "reasoning_characters": 137,
+          "render_sha256": "3ad2f6f579ea9e8a3e8c0976a58b2a96a25c1c6149f50b9685980040010ae49e",
+          "response_sha256": "e682ba8548849f56c4c2a543a694133c448e5fe127d3811100dd0649d6dca582",
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 17,
+            "prompt_ms": 3533.922,
+            "prompt_per_token_ms": 207.87776470588236,
+            "prompt_per_second": 4.810519304048024,
+            "predicted_n": 35,
+            "predicted_ms": 14983.044,
+            "predicted_per_token_ms": 440.67776470588234,
+            "predicted_per_second": 2.2692318063005086
+          },
+          "request_sha256": "cce058509861e9b606fdc3dfee8f2d132c2766d7327cc6b9d7a0e6003f71bab0"
+        },
+        "default-xhigh": {
+          "worker_code": 0,
+          "finish_reason": "stop",
+          "exact_ready": true,
+          "visible_text_returned": true,
+          "wire": {
+            "wall_seconds": 30.0,
+            "finish_reason": "stop",
+            "first_event_seconds": 14.031999999999243,
+            "first_content_seconds": 29.625,
+            "error": null
+          },
+          "usage": {
+            "completion_tokens": 41,
+            "prompt_tokens": 59,
+            "total_tokens": 100,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "reasoning_characters": 171,
+          "render_sha256": "66cd72dd1725e1b5f386ad84d3a21b1202be4614fed398c4855677c03b2a8470",
+          "response_sha256": "3af8e0710a3e86b753b6bdf63b1a96b7bbdcedb34dbb408dc1e159a76fdea2e6",
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 59,
+            "prompt_ms": 13733.25,
+            "prompt_per_token_ms": 232.76694915254237,
+            "prompt_per_second": 4.296142573680665,
+            "predicted_n": 41,
+            "predicted_ms": 15956.129,
+            "predicted_per_token_ms": 398.903225,
+            "predicted_per_second": 2.506873690981064
+          },
+          "request_sha256": "ab3de979bc95b4b8c5d138937875993792194d0890ff8d3e20548ab91eddb0e3"
+        }
+      },
+      "clean_owned_stop": true,
+      "windows_events_unchanged": true,
+      "evidence_sha256": {
+        "trace": "693905fac46861b96146df86f49f69f1fed1c705bb40f7010909e2f066ee8b07",
+        "result": "fc00d364ce2e9b52a0f55c6338271908b9b19757d09c5514f67ed6e57a699287",
+        "native_receipt": "7ce5a531f80183c4c4f372b822136af532d209340d2506e15e751486bf9524b9",
+        "events": "472b87739b216ccdd9a5ef984d38da84460df650bc043e4a84b91f6cd7e76374"
+      }
+    },
+    {
+      "gpu_layers": 40,
+      "ready_seconds": 12.625,
+      "admission": {
+        "measured": {
+          "time": 1796584347.5288122,
+          "platform": "win32",
+          "ram_total_gib": 63.909725189208984,
+          "ram_free_gib": 11.234203338623047,
+          "commit_limit_gib": 101.90972518920898,
+          "commit_available_gib": 18.317947387695312,
+          "vram_total_mib": 10240.0,
+          "vram_free_mib": 6197.0,
+          "gpu_c": 39.78,
+          "gpu": "NVIDIA GeForce RTX 3080",
+          "driver": "621.47"
+        },
+        "thresholds": {
+          "load_min_ram_free_gib": 8.0,
+          "load_min_commit_available_gib": 10.0,
+          "load_min_vram_free_mib": 6144,
+          "stop_min_ram_free_gib": 2.5,
+          "stop_min_commit_available_gib": 1.0,
+          "stop_min_vram_free_mib": 400,
+          "stop_gpu_c": 84
+        }
+      },
+      "allocations_mib": {
+        "cuda_model": 3417.76,
+        "cpu_mapped_model": 2287.8,
+        "cpu_attention_kv": 256.0,
+        "cpu_recurrent_state": 149.62
+      },
+      "memory": {
+        "available_ram_min_gib": 6.907875061035156,
+        "available_commit_min_gib": 12.563743591308594,
+        "free_vram_min_mib": 2476.0,
+        "private_commit_peak_gib": 5.928428649902344,
+        "working_set_peak_gib": 4.500003814697266
+      },
+      "cases": {
+        "thinking-disabled": {
+          "worker_code": 0,
+          "finish_reason": "stop",
+          "exact_ready": true,
+          "visible_text_returned": true,
+          "wire": {
+            "wall_seconds": 4.186999999999898,
+            "finish_reason": "stop",
+            "first_event_seconds": 3.9060000000008586,
+            "first_content_seconds": 3.9060000000008586,
+            "error": null
+          },
+          "usage": {
+            "completion_tokens": 2,
+            "prompt_tokens": 19,
+            "total_tokens": 21,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "reasoning_characters": 0,
+          "render_sha256": "0c746eebc83bac9fa57656e8802436bee9db26be767c7079d86bea6440e7ab09",
+          "response_sha256": "0ff0457c4e1a59d601b5f660fb3e52545d59adb30052aba54a2f7f38d7134e94",
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 19,
+            "prompt_ms": 3839.634,
+            "prompt_per_token_ms": 202.086,
+            "prompt_per_second": 4.948388309927457,
+            "predicted_n": 2,
+            "predicted_ms": 281.579,
+            "predicted_per_token_ms": 281.579,
+            "predicted_per_second": 3.551401205345569
+          },
+          "request_sha256": "11185f2c6cd1a1afae46e58baec61e7de9f6ecfd32dc86dd977db8bee0923e9d"
+        },
+        "medium": {
+          "worker_code": 0,
+          "finish_reason": "stop",
+          "exact_ready": true,
+          "visible_text_returned": true,
+          "wire": {
+            "wall_seconds": 12.156000000000859,
+            "finish_reason": "stop",
+            "first_event_seconds": 2.890000000001237,
+            "first_content_seconds": 11.936999999999898,
+            "error": null
+          },
+          "usage": {
+            "completion_tokens": 35,
+            "prompt_tokens": 17,
+            "total_tokens": 52,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "reasoning_characters": 137,
+          "render_sha256": "3ad2f6f579ea9e8a3e8c0976a58b2a96a25c1c6149f50b9685980040010ae49e",
+          "response_sha256": "4b605f113018eb34c2945b264acf2fb3b89a55cbc06e504b1df6075dde268d97",
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 17,
+            "prompt_ms": 2827.422,
+            "prompt_per_token_ms": 166.3189411764706,
+            "prompt_per_second": 6.012544289462273,
+            "predicted_n": 35,
+            "predicted_ms": 9260.072,
+            "predicted_per_token_ms": 272.3550588235294,
+            "predicted_per_second": 3.671677714816904
+          },
+          "request_sha256": "90b6b294541bfc3efa6d7206a70dbd0c6e527452f434bb52cf7876bb3aaff252"
+        },
+        "default-xhigh": {
+          "worker_code": 0,
+          "finish_reason": "stop",
+          "exact_ready": true,
+          "visible_text_returned": true,
+          "wire": {
+            "wall_seconds": 18.311999999999898,
+            "finish_reason": "stop",
+            "first_event_seconds": 8.54700000000048,
+            "first_content_seconds": 18.09399999999914,
+            "error": null
+          },
+          "usage": {
+            "completion_tokens": 41,
+            "prompt_tokens": 59,
+            "total_tokens": 100,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "reasoning_characters": 171,
+          "render_sha256": "66cd72dd1725e1b5f386ad84d3a21b1202be4614fed398c4855677c03b2a8470",
+          "response_sha256": "7ca76403f108c5e62c1d8e218f7fe730909216670dc004197d2f5476b9d836c8",
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 59,
+            "prompt_ms": 8308.706,
+            "prompt_per_token_ms": 140.8255254237288,
+            "prompt_per_second": 7.100985400133306,
+            "predicted_n": 41,
+            "predicted_ms": 9754.978,
+            "predicted_per_token_ms": 243.87444999999997,
+            "predicted_per_second": 4.100470549497908
+          },
+          "request_sha256": "52946359d5bd8f4d31d24945facb06857efbffc233dae880b86f0507aada3d9c"
+        }
+      },
+      "clean_owned_stop": true,
+      "windows_events_unchanged": true,
+      "evidence_sha256": {
+        "trace": "4eb14a67cc08161903027563ffda925f08d8d81f903376f0930028a0d049b17b",
+        "result": "1525d9e01655e1a9de97abc0ac3e1bfdc23419fc58f7220c100c62a155f831a6",
+        "native_receipt": "82c3982044959f1e1c2b5b04ab56594911f86c644aa9db320d68bf5e907e97bf",
+        "events": "472b87739b216ccdd9a5ef984d38da84460df650bc043e4a84b91f6cd7e76374"
+      }
+    }
+  ]
+}

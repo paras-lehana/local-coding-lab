@@ -1,0 +1,73 @@
+{
+  "schema": "bonsai-2p5-ptq1-gpu30-frozen-ttl-lru-diagnostic-v1",
+  "roster_id": "M54",
+  "profile": {
+    "gpu_layers": 30,
+    "context_tokens": 4096,
+    "kv": "CPU f16",
+    "runtime": "prism-b12303-ba8becb-cuda124",
+    "effort": "default xhigh",
+    "reasoning_budget_tokens": 512,
+    "max_output_tokens": 3072,
+    "deadline_seconds": 1200
+  },
+  "case": "ttl_lru",
+  "payload_matches_qwen4_except_model_alias": true,
+  "completed": true,
+  "raw_source_only": false,
+  "fenced_inner_python_syntax": true,
+  "behavior": {
+    "status": "graded",
+    "task_pass": true,
+    "checks_passed": 34,
+    "checks_run": 34,
+    "all_frozen_checks_reached": true,
+    "candidate_repaired": false
+  },
+  "timing": {
+    "wall_seconds": 367.1880000000001,
+    "finish_reason": "stop",
+    "first_event_seconds": 18.46900000000096,
+    "first_content_seconds": 237.92200000000048,
+    "error": null
+  },
+  "native_timing": {
+    "cache_n": 0,
+    "prompt_n": 204,
+    "prompt_ms": 18408.327,
+    "prompt_per_token_ms": 90.23689705882353,
+    "prompt_per_second": 11.081941341002905,
+    "predicted_n": 876,
+    "predicted_ms": 348726.765,
+    "predicted_per_token_ms": 398.5448742857143,
+    "predicted_per_second": 2.5091277407399457
+  },
+  "usage": {
+    "completion_tokens": 876,
+    "prompt_tokens": 204,
+    "total_tokens": 1080,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "memory": {
+    "free_ram_min_gib": 6.843376159667969,
+    "free_vram_min_mib": 3079.0,
+    "available_commit_min_gib": 14.146705627441406,
+    "private_commit_peak_gib": 4.929618835449219,
+    "working_set_peak_gib": 4.500022888183594
+  },
+  "clean_owned_stop": true,
+  "events_unchanged": true,
+  "grade_scope": "One frozen task. No overall coding score.",
+  "evidence_sha256": {
+    "request": "a05627ec17cd7c72d5d49b4352efad753f6700f2cefadac718249cb147528aa8",
+    "response": "3e464ab6102ecbf13189069138c552797b3fc379c164daf6e8b21262705fe51a",
+    "native": "8d29c79289dbe93e277c46232dde7de502bcd086bad1b3d116bda338e6ac05be",
+    "result": "8630c500a9abf5fcf6beb86ef624f1db5f4581a1f7427a82b30c07b9c7a74e1a",
+    "trace": "942d975db527e3d9cc50ef5f031d3430b9b1c393855fca4885f51a592bcfc7a8",
+    "grader_result": "d921634d607afa65abd706612dedb5b12e70000cdbdc708b5e877a647881120e",
+    "sandbox_proof": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+    "grader_outcome": "e190434f0c4ebe92c2fbde34dab4281ce9773d34b4cbdd3b1e0ecea96ed834ce"
+  }
+}

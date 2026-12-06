@@ -8,7 +8,7 @@ The next execution starts with the installed **Qwen4-35B-A3B Q4_K_M** on the RTX
 
 ## Saved position
 
-**7 December 00:35 IST · Bonsai 2.5 active lane.** The linked-file workflow has closed. The fixed TTL/LRU task is in progress on the same 30-layer launch. Preserve its original output for isolated grading when the engine stops. Then run the admitted 40-layer qualification or the 4K CPU f16 inline replay. Pair CPU f16 with CPU q8_0, add the offloaded comparison if there is sufficient VRAM, and compare a larger allocation with the same occupied prompt before increasing actual input. Geometry and capacity are separate from file correctness. [Bonsai scores and per-condition checks](bonsai-2.5.md)
+**7 December 00:45 IST · Bonsai 2.5 active lane.** The linked workflow and first isolated code grade have closed. All three 40-layer greetings are verified and the 4K CPU f16 inline replay is in progress. Pair CPU f16 with CPU q8_0 on that placement. Attempt offloaded cache if the fresh VRAM gate qualifies. Compare a larger allocation with the same occupied prompt before increasing actual input. The 40-layer result also qualifies its separate coding lane. [Bonsai scores and per-condition checks](bonsai-2.5.md)
 
 | Lane | Verified at the checkpoint | Resume from here |
 |---|---|---|

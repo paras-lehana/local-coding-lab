@@ -1,5 +1,7 @@
 # Models: results, configurations and individual records
 
+**Bonsai 2.5 coding and placement.** The first isolated TTL/LRU implementation passed **34/34** after its separate source-only formatting failure. Forty GPU layers reduced the measured default-xhigh greeting from 30.000 to 18.312 s with the same prompt and token counts. The 4K cache comparison has started. [Code and placement evidence](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md)
+
 **7 December Bonsai 2.5.** The agentic checkpoint served three exact greetings and a linked-file answer on the RTX 3080. It opened all six sources and scored **8/9 typed facts and 7/8 grounded citations**. A copied Unicode path caused both misses. The roster is **32 of 54 response-observed**, with 22 unobserved and zero expanded-complete checklists. The canonical ledger predates the Bonsai measurements. [Bonsai 2.5 results](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md) · [Identity catalog](../catalog/model-identities.json)
 
 **7 December canonical coverage.** The [model ledger](../catalog/experiment-ledger.json) has **107 groups, 1,106 configurations and 958 sealed attempts**, including 81 Qwen4 rows and 16 Gemma GPU rows. All 861 previously published attempt seals were verified unchanged. The Gemma worker-pool numeric diagnostic has its own row alongside the unscored frozen run. The snapshot was published before Bonsai qualification. [Qwen4 table](../reports/2026-12-06-qwen4-35b-coverage/README.md) · [Gemma results](tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)

@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 00:45 IST · Bonsai code, more GPU layers and cache baseline.** Ran the original TTL/LRU response in the isolated frozen grader. The inner Python passed 34/34 and the raw Markdown fence failed the source-only request. A separate 40-layer qualification returned all three exact greetings and used 3,417.76 MiB CUDA weights. The 4K CPU f16 four-turn context replay is running at 40 layers. [Coding outcome](../reports/2026-12-07-bonsai-2p5-ptq1-gpu30-ttl_lru512.json) · [Placement pair](../reports/2026-12-07-bonsai-2p5-ptq1-gpu30-gpu40-qualification-pair.json)
+
 **7 December 00:35 IST · Bonsai 2.5 linked instructions.** The clean stopped run read all six exact sources, scored 8/9 typed facts and 7/8 grounded citations, and closed in 765.468 s. The only wrong value was the Unicode cache-directory literal. The fixed TTL/LRU collection started on its exact qualified launch. [File result](../reports/2026-12-07-bonsai-2p5-ptq1-gpu30-linked-files.json) · [Next experiments](tasks/2026-12-05-qwen4-35b-plan/2026-12-06-next-phase.md)
 
 **7 December 00:23 IST · Bonsai 2.5 response observed.** Verified the 5,993,834,848-byte PTQ1_0 file. Corrected a prelaunch Job timeout setting and completed all three exact greetings on a 30-layer profile. The closed Job left 3,305 MiB free VRAM and 6.32 GiB available RAM at its minima. The matched file workflow is running. Distinct response coverage is 32/54. [Bonsai qualification](../reports/2026-12-07-bonsai-2p5-ptq1-gpu30-qualification.json)
