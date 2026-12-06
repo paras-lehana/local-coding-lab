@@ -1,5 +1,7 @@
 # Current model comparison
 
+**6 December. Qwen4 SQL reporting.** The high-effort profile emitted a complete query after 200.094 s. The fence failed the raw format check, while its preaggregation and join logic await 20 read-only SQLite fixtures. [SQL reporting result](../reports/2026-12-06-qwen4-35b-q4-experts4-sql_report3072.json)
+
 **6 December. Qwen4 two-file coding.** The high-effort profile used the 3,072-token allowance without emitting either file, reaching the limit in 692.859 s. Its source and behavior grades are unavailable. The paired reasoning512 follow-up keeps the original prompt, seed, slot and output allowance. [Two-file result](../reports/2026-12-06-qwen4-35b-q4-experts4-multi_file3072.json)
 
 **6 December. Qwen4 inventory reservation.** The fifth complete coding answer under the current profile arrived in 580.250 s and used a Markdown fence. Its ten behavior checks remain open. [Inventory delivery](../reports/2026-12-06-qwen4-35b-q4-experts4-inventory_fix3072.json)

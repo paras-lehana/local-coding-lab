@@ -100,6 +100,20 @@ The 4K CPU-f16 baseline is complete. Its 1,040-token replay passed the strict fa
 
 The coding queue covers intervals, dependencies, CSV, scheduling, inventory, two-file editing, both SQL cases, TypeScript validation, the JavaScript worker pool and deep merge. Together with TTL/LRU this exercises every frozen question. This 3,072-token diagnostic condition retains its own cohort. A completed response earns an executable score only after isolated review. Other lanes stay open, including larger context, editor delivery, reasoning-effort levels and the remaining precision/runtime candidates. [Frozen question set](../../../benchmarks/checks/coding-v1/suite.py) · [Model checklist](qwen4-35b-q4.md)
 
+## Return to the saved Gemma checkpoint after Qwen4
+
+Gemma3-4B QAT can resume without another model download. The 2,370,065,824-byte QAT file and the 3,190,604,192-byte Q6 alternative are still on E. Nine QAT GPU coding cases already have individual grades. The remaining QAT questions are SQL islands, TypeScript validation and the JavaScript async pool. Finish this three-case comparison before choosing Q6 settings or starting Bonsai 2.5. [Gemma model report](../2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)
+
+The three local source packets were checked against their own materialization hashes. After Qwen4 closes, use the private packets below with a fresh resource/event review, selected source review and the existing task-specific authority script. Keep the actual GPU35/CPU q8, 4K, 3 GiB working-set and 7 GiB Job settings. Each task keeps the same 2,048-token output allowance and 300 s action window used by the nine completed comparisons.
+
+| Order | Frozen question | Verified source packet suffix |
+|---|---|---|
+| 1 | SQL islands | `source-sql_islands-root-cx-a` |
+| 2 | TypeScript validation | `source-ts_validation-root-cy-a` |
+| 3 | JavaScript async pool | `source-js_pool-root-cz-a` |
+
+Use fresh run namespaces, retain actual serialized prompts and review each original answer before isolated grading. The three source hashes verify preparation. New inference and correctness still require their own receipts. Record any generated example separately from function behavior, then update the standalone report and coverage table. The compact Bonsai trial remains next after the saved Gemma work. [Bonsai 2.5 plan](bonsai-2.5.md)
+
 ## Strata Qwen4 trial at 10 GB
 
 The public Strata 0.2.28 app still points Windows NVIDIA to q4-lite engine 0.1.74. Its Qwen4 packages include a Windows CUDA 12.9 build and a CUDA 13.0 build. The release names both the native Strata model tiers and the supported Unsloth GGUF path. Strata's own 36-prompt checks include the RTX 3060 and 3090. The RTX 3080 10 GB experiment needs local qualification and its own measurements. [Current app release](https://github.com/Niko1221/Strata/releases/tag/v0.2.28) · [Engine release](https://github.com/Niko1221/Strata/releases/tag/v0.2.26)

@@ -1,0 +1,71 @@
+{
+  "schema": "qwen4-35b-q4-sql_report-delivery-v1",
+  "roster_id": "M53",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "task_id": "sql_report",
+  "cohort": "diagnostic-frozen-coding-questions",
+  "outcome": "complete-review-pending",
+  "normal_owned_stop": true,
+  "checked_system_events_unchanged": true,
+  "resources": {
+    "minimum_free_ram_gib": 8.912452697753906,
+    "minimum_commit_available_gib": 6.3696136474609375,
+    "minimum_free_vram_mib": 3756.0
+  },
+  "evidence_sha256": {
+    "delivery_result": "e001d4ecf0a3a49dfc9fc35c0d98df20bc7ca11eed3e146443f53c507426010e",
+    "native_receipt": "a297610af07ff6c72d8f4ff85d5facccd8297a320060c9658796f6ee043765d9",
+    "frozen_suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "request": "25dd81644a90e32b2b2f9940a2405e8289ae5e531f132a0dac5a06d94e0412b8",
+    "response": "b0b1377ee8e9423eca266668371f943d6f7dac2d5d795b82eaf72ca67e721ebc"
+  },
+  "profile": {
+    "gpu_expert_layers": 4,
+    "cache": "CPU f16 K/V",
+    "context_tokens": 4096,
+    "working_set_gib": 4.5,
+    "effort": "high (default)",
+    "temperature": 0,
+    "seed": 73,
+    "request_cap": 3072,
+    "deadline_seconds": 1200
+  },
+  "delivery": {
+    "wall_seconds": 200.09400000001187,
+    "finish_reason": "stop",
+    "first_event_seconds": 40.125,
+    "first_content_seconds": 124.95300000000861,
+    "error": null
+  },
+  "actual_usage": {
+    "completion_tokens": 792,
+    "prompt_tokens": 210,
+    "total_tokens": 1002,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "native_timings": {
+    "cache_n": 0,
+    "prompt_n": 210,
+    "prompt_ms": 40078.892,
+    "prompt_per_token_ms": 190.85186666666667,
+    "prompt_per_second": 5.2396658071286,
+    "predicted_n": 792,
+    "predicted_ms": 159964.87,
+    "predicted_per_token_ms": 202.23118836915296,
+    "predicted_per_second": 4.944835700488489
+  },
+  "visible_final_bytes": 1261,
+  "raw_source_only_format_pass": false,
+  "raw_format_failure": "Markdown fence",
+  "whole_candidate_reviewed": true,
+  "reviewed_imports": [],
+  "reviewed_approach": "Aggregate items and refunds separately by order before joining paid orders. Left join the result to all customers and rank paid orders by timestamp and ID. The statement is a read-only WITH/SELECT query.",
+  "isolated_behavior": {
+    "status": "pending",
+    "expected_checks": 20,
+    "checks_passed": null
+  },
+  "embedded_tests_present": false
+}
