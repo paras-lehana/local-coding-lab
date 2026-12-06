@@ -1,6 +1,6 @@
 # Qwen4-35B-A3B coverage
 
-The CSV contains 36 measured or dispositioned configurations across 228 columns. Use the configuration and benchmark IDs to trace each row to the model report and its exact evidence. The inner-code TTL/LRU diagnostic has a separate row. Empty coverage remains marked as not-tried.
+The CSV contains 37 measured or dispositioned configurations across 229 columns. Use the configuration and benchmark IDs to trace each row to the model report and its exact evidence. The inner-code TTL/LRU diagnostic has a separate row. Embedded test expectations have their own column. Earlier configurations keep not-tried until independently reviewed.
 
 [CSV table](page-0001.csv) [Markdown view](page-0001.md) [Manifest and file hashes](manifest.json)
 

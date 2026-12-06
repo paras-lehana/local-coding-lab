@@ -1,0 +1,124 @@
+{
+  "schema": "qwen4-35b-q4-schedule-delivery-v1",
+  "roster_id": "M53",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "task_id": "schedule",
+  "cohort": "diagnostic-frozen-coding-questions",
+  "outcome": "complete-review-pending",
+  "normal_owned_stop": true,
+  "checked_system_events_unchanged": true,
+  "resources": {
+    "minimum_free_ram_gib": 9.263935089111328,
+    "minimum_commit_available_gib": 6.305633544921875,
+    "minimum_free_vram_mib": 3780.0
+  },
+  "evidence_sha256": {
+    "delivery_result": "e57619a154004833ddbe3bc3f9115fc4066faf3612a1577b93a40fdd50e6d7b9",
+    "native_receipt": "dd855e071b7b53b2068b209b1e8817e3e96c5d9acc258c1b8a126cd00ef3a9d2",
+    "frozen_suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "request": "7731f685e2e82c9c9e7b38abbe51a0b7d59b63a468e2204d89a49f8209780ea5",
+    "response": "568a6f22344195e3b7a7af2ef0a1ae8d084b9f2bb1693566e7a64d12816549df"
+  },
+  "profile": {
+    "gpu_expert_layers": 4,
+    "cache": "CPU f16 K/V",
+    "context_tokens": 4096,
+    "working_set_gib": 4.5,
+    "effort": "high (default)",
+    "temperature": 0,
+    "seed": 73,
+    "request_cap": 3072,
+    "deadline_seconds": 1200
+  },
+  "delivery": {
+    "wall_seconds": 335.61000000001513,
+    "finish_reason": "stop",
+    "first_event_seconds": 28.54700000002049,
+    "first_content_seconds": 161.5,
+    "error": null
+  },
+  "actual_usage": {
+    "completion_tokens": 1241,
+    "prompt_tokens": 118,
+    "total_tokens": 1359,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "native_timings": {
+    "cache_n": 0,
+    "prompt_n": 118,
+    "prompt_ms": 28467.192,
+    "prompt_per_token_ms": 241.24738983050847,
+    "prompt_per_second": 4.145122567761513,
+    "predicted_n": 1241,
+    "predicted_ms": 307060.038,
+    "predicted_per_token_ms": 247.62906290322582,
+    "predicted_per_second": 4.038298204079555
+  },
+  "visible_final_bytes": 2125,
+  "raw_source_only_format_pass": false,
+  "raw_format_failure": "Markdown fence",
+  "whole_candidate_reviewed": true,
+  "reviewed_imports": [
+    "bisect",
+    "typing"
+  ],
+  "reviewed_approach": "Sort by job end time, find compatible prior jobs with bisect_right, and apply dynamic programming.",
+  "isolated_behavior": {
+    "status": "pending",
+    "expected_checks": 61,
+    "checks_passed": null
+  },
+  "self_test_diagnostic": {
+    "jobs": [
+      [
+        3,
+        5,
+        4
+      ],
+      [
+        1,
+        3,
+        1
+      ],
+      [
+        2,
+        5,
+        10
+      ],
+      [
+        4,
+        7,
+        7
+      ],
+      [
+        6,
+        9,
+        3
+      ],
+      [
+        3,
+        5,
+        4
+      ]
+    ],
+    "asserted_maximum": 17,
+    "independent_optimum": 13,
+    "one_optimal_subset": [
+      [
+        2,
+        5,
+        10
+      ],
+      [
+        6,
+        9,
+        3
+      ]
+    ],
+    "feasible_subsets_enumerated": 16,
+    "candidate_executed": false,
+    "standalone_assertion_correct": false
+  }
+}

@@ -1,5 +1,7 @@
 # Current model comparison
 
+**6 December. Qwen4 weighted scheduling.** The model delivered the full dynamic-programming candidate in 335.610 s. Its generated self-test expects 17 where the mathematical optimum is 13. The raw source-format failure, wrong embedded expectation and pending imported-function grade are separate results. [Scheduling review](../reports/2026-12-06-qwen4-35b-q4-experts4-schedule3072.json)
+
 **6 December. Qwen4 streaming CSV.** The same high-effort coding profile produced 3,072 tokens without visible code and reached its output cap in 767.266 s. The dependency-order task had already finished under the same allowance. The matched CSV retry changes only the reasoning ceiling. [CSV outcome](../reports/2026-12-06-qwen4-35b-q4-experts4-csv_stream3072.json)
 
 ## TTL/LRU across local models
