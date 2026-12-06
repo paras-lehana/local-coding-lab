@@ -196,9 +196,37 @@ Increasing the owned llama.cpp working-set ceiling from **4.5 to 5.5 GiB** with 
 
 The 5.5 GiB arm started with 13.20 GiB available RAM and observed a 6.53 GiB minimum. The process reached 5.50 GiB resident working set and 6.46 GiB private commit. GPU memory left at the lowest sample was 3,823 MiB. The cache and state arenas stayed at 163.09 MiB on CPU. Cold-request process page faults fell from about 40.15 million to 22.95 million. That counter includes soft and hard faults. An SSD timing attribution would need a separate I/O trace.
 
-The higher resident ceiling had the largest cold benefit among these 4K runs. Mixed q8_0 at 4.5 GiB remained faster on the exact repeat. Pair mixed q8_0 with the 5.5 GiB ceiling after the already armed coding and capacity checks. Keep the lower-ceiling condition for matched coding comparisons until the combined setting has measured quality and RAM headroom.
+Mixed q8_0 also improved when the owned working-set limit rose from 4.5 to 5.5 GiB. Cold, exact repeat, middle edit and omission took **136.672 / 34.859 / 124.406 / 10.485 s**, compared with **205.640 / 44.141 / 190.438 / 16.422 s**. It returned all four exact reference bodies and retained the 53.12 MiB KV plus sparse-index allocation. Available RAM started at 13.88 GiB and reached a 7.21 GiB minimum. The process peaked at 5.50 GiB resident and 6.41 GiB private commit. The cold process page-fault count fell from 38.61 million to 21.76 million. This is the fastest of the measured 4K inline replays on this host. Coding and the live editor still require their own matched runs. [Mixed q8 working-set comparison](../../../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-q8-ws55.json)
 
-The standalone coverage table records 39 verified settings and outcomes. Its new embedded-test column records the scheduling assertion failure and leaves earlier cases as not-tried. [Configuration table](../../../reports/2026-12-06-qwen4-35b-coverage/README.md)
+## Isolated coding results
+
+The frozen evaluator extracted each complete answer's original fenced code and ran it without repair. The seven completed answers passed **306 of 306 behavior checks**. Each still failed the original source-only format requirement. The scheduling answer also contains a wrong standalone assertion that the imported-function grader does not run.
+
+| Frozen question | Isolated pass | Evidence |
+|---|---:|---|
+| Interval subtraction | 105/105 | [Original candidate grade](../../../reports/2026-12-06-qwen4-35b-q4-experts4-intervals3072-isolated-grade.json) |
+| Dependency order | 64/64 | [Original candidate grade](../../../reports/2026-12-06-qwen4-35b-q4-experts4-dag3072-isolated-grade.json) |
+| Weighted scheduling | 61/61 | [Imported-function grade](../../../reports/2026-12-06-qwen4-35b-q4-experts4-schedule3072-isolated-grade.json) |
+| Inventory reservation | 10/10 | [Original candidate grade](../../../reports/2026-12-06-qwen4-35b-q4-experts4-inventory_fix3072-isolated-grade.json) |
+| SQL reporting | 20/20 | [Read-only SQLite grade](../../../reports/2026-12-06-qwen4-35b-q4-experts4-sql_report3072-isolated-grade.json) |
+| SQL interval merging | 20/20 | [Read-only SQLite grade](../../../reports/2026-12-06-qwen4-35b-q4-experts4-sql_islands3072-isolated-grade.json) |
+| TypeScript validation | 26/26 | [Strict compilation and behavior](../../../reports/2026-12-06-qwen4-35b-q4-experts4-ts_validation3072-isolated-grade.json) |
+
+Four of the eleven original questions lacked complete code. The totals apply only to the seven delivered, checked programs. The separately tested capped TTL/LRU implementation awaits its own isolated result. [Configuration table](../../../reports/2026-12-06-qwen4-35b-coverage/README.md)
+
+## Native reasoning-effort settings
+
+The pinned runtime rendered the requested `reasoning_effort` values `low`, `off` and `xhigh`. The default and repeat both rendered `high`. Each request used the same short prompt with cache reuse disabled and produced `READY`. With effort off, the reasoning field was empty. [Native effort screen](../../../reports/2026-12-06-qwen4-35b-q4-experts4-effort-greetings.json)
+
+| Effort | First visible final | Total | Completion tokens |
+|---|---:|---:|---:|
+| Default high | 12.750 s | 12.968 s | 27 |
+| Low | 8.875 s | 9.094 s | 29 |
+| Off | 3.235 s | 3.500 s | 2 |
+| Xhigh | 8.250 s | 8.469 s | 24 |
+| Default high repeat | 7.922 s | 8.063 s | 27 |
+
+This establishes that the server accepts and renders the settings. The planned dependency-ordering pair and linked-file replay address whether xhigh makes better coding and instruction decisions.
 
 ## Checklist before rotation
 
@@ -207,7 +235,7 @@ The standalone coverage table records 39 verified settings and outcomes. Its new
 | Identity and provenance | done | Verified all shards, embedded template, native build and six compatibility controls. |
 | Short-request qualification | done | Both exact finals, accepted timing, resource samples and owned closure. |
 | Instructions and actual files | incomplete | The two 450 s controls timed out and the uncapped 1,200 s control clipped. The matched 512 reasoning-token run passed 9/9 facts and 8/8 citations with all six required files. Changed-file tool recovery and editor delivery stay open. |
-| Executable coding | incomplete | The TTL/LRU case hit 2,048 output tokens mid-statement. The matched 3,072-token retry delivered the whole Python block and failed the source-only format. The original frozen grader screened the import. The explicitly modified inner-code grader passed 34/34. The interval response also finished and failed source-only formatting. Its isolated behavior checks are queued. Dependency ordering also finished with the same formatting failure and has 64 queued behavior checks. Streaming CSV hit its output limit with no visible code. Scheduling delivered complete code with an incorrect standalone assertion. The isolated function grade is queued. Inventory reservation finished with a fence and has ten queued behavior checks. The two-file fix reached its output cap before any visible source. The matched reasoning-ceiling retry is queued. SQL reporting returned a complete fenced query and has 20 SQLite checks queued. |
+| Executable coding | incomplete | Seven of the eleven diagnostic answers completed and passed 306/306 isolated checks. The seven failed raw source-only formatting and one included a wrong standalone assertion. Four output-limited answers require matched retries. The original TTL/LRU import screen, modified 34/34 diagnostic and capped answer are separate. |
 | Context and memory | incomplete | 4K and 8K capacity measured at the same 1,040-token input. The corrected 2,024-token replay matched every final while leaving the 8K allocation unchanged. Two 4K q8_0 placement controls retained all four finals and reduced cache allocation. Actual 4K and larger inputs and editor-session retention remain open. |
 | Precision and useful tuning | incomplete | Default high and CPU f16 KV observed; the 0/4/8 GPU expert placement screen is done. Larger contexts, other quants, cache dtypes and high/xhigh still need comparisons. |
 | Advertised strengths | not-tried | Indic and vision/video pending supported runtime. This model serves text; no native image generation credit. |

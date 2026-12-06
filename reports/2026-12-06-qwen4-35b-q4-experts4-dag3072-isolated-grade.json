@@ -1,0 +1,48 @@
+{
+  "schema": "qwen4-35b-q4-frozen-isolated-grade-v1",
+  "roster_id": "M53",
+  "task_id": "dag",
+  "original_delivery": {
+    "path": "reports/2026-12-06-qwen4-35b-q4-experts4-dag3072.json",
+    "sha256": "223424dd826d662abbe70de367084afb62be4b8a990e2f9d465687374f104e45"
+  },
+  "profile": {
+    "gpu_expert_layers": 4,
+    "cache": "CPU f16 K/V",
+    "context_tokens": 4096,
+    "working_set_gib": 4.5,
+    "effort": "high (default)",
+    "temperature": 0,
+    "seed": 73,
+    "request_cap": 3072,
+    "deadline_seconds": 1200
+  },
+  "response_bytes_unchanged": true,
+  "original_raw_source_only_pass": false,
+  "fenced_source_extracted_by_frozen_evaluator": true,
+  "expected_checks": 64,
+  "isolated_behavior": {
+    "status": "graded",
+    "task_pass": true,
+    "checks_passed": 64,
+    "checks_run": 64,
+    "all_frozen_checks_reached": true
+  },
+  "isolated_execution": {
+    "namespace_probe_passed": true,
+    "status": "exited",
+    "returncode": 0,
+    "resource_limits": {
+      "address_space_mib": 768,
+      "cpu_seconds": 20,
+      "wall_seconds": 40
+    }
+  },
+  "evidence_sha256": {
+    "grade": "e38136f05a33eef07ce9518459e102dc01fdc160a1c567c1c7a640f3e8427517",
+    "probe": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+    "outcome": "7c6a7834a6b1c5a2ea92c44866806c55bf9c2dcdc3c50fa069a8ccf9f2294fbf",
+    "source_review": "be86219c379f7f910770920e63d773f87fe94f92f626d6afaa9b13d4df732871",
+    "original": "ce58b7c0ae60237b0b33d0793e758377a421665721c8d35afb0a5c0ff5577588"
+  }
+}

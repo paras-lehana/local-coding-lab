@@ -1,5 +1,11 @@
 # Current model comparison
 
+**6 December. Qwen4 isolated coding.** Seven of eleven diagnostic questions delivered complete source. The unchanged fenced implementations passed 306 of 306 isolated checks across Python, SQL and strict TypeScript. All seven replies failed the source-only format. Scheduling's standalone assertion remains incorrect, and four questions exhausted the output allowance. [Scores and individual evidence](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md#isolated-coding-results)
+
+**6 December. Qwen4 reasoning effort.** Native low, off and xhigh rendered and all returned the expected greeting. Off delivered in 3.500 s and emitted no reasoning. Xhigh took 8.469 s. This screen measured settings and delivery. Coding quality at those effort levels remains open. [Native effort screen](../reports/2026-12-06-qwen4-35b-q4-experts4-effort-greetings.json)
+
+**6 December. Qwen4 mixed q8 residency.** The 5.5 GiB working-set condition preserved all four final answers and reduced cold time from 205.640 to 136.672 s. The same 4K allocation remained in use. [Measured pair](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-q8-ws55.json)
+
 **6 December. Qwen4 2,024-token occupied input.** All four finals matched the earlier 1,040-token replay in the same 8K slot. The exact repeat reused 2,020 tokens and finished in 42.312 s. The middle edit restored 13, took 247.031 s and returned the changed value. Native cache reservation stayed at 200 MiB. [2K input result](../reports/2026-12-06-qwen4-35b-q4-experts4-8k-slot-2k-input.json)
 
 **6 December. Qwen4 capped TTL/LRU.** Matching the original 3,072-token request except for its 512-token reasoning ceiling reduced wall time from 1,012.422 to 355.125 s. Both replies contain complete fenced code. The capped version uses imports supported by the frozen grader and still needs all 34 checks. [Capped TTL/LRU result](../reports/2026-12-06-qwen4-35b-q4-experts4-ttl_lru3072-reasoning512.json)
