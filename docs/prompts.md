@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**6 December. Verified isolated TTL/LRU and ledger preview.** Reviewed the canonical import-screen outcome and the separate exact-code pass after allowing one standard-library import. Verified the 28-row preview reproduced its ledger and retained all earlier attempt seals. The next native lane is the 5.5 GiB working-set condition. [Isolated report](../reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072-isolated.json)
+
+**6 December. Reviewed the fourth cache condition.** Verified forced-CPU q8_0 native placement, actual rendered prompt tokens, matching f16 replies and normal Job closure. Prepared all 28 Qwen4 configurations with pinned public evidence. The comparison now covers four cache settings and four replay cases for each. [Final cache arm](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuq8.json)
+
 **6 December. Continued cache precision and capacity.** Reviewed the stopped mixed q8_0 answers, native buffer dtypes, real token counts and unchanged prompt hashes. Verified the same final bytes as f16. Armed two 8K slot runs after the coding collection, so input occupancy and configured capacity can be measured independently. [Reviewed q8_0 arm](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-q8.json)
 
 **6 December. Cache placement review.** Reviewed all four stopped f16 offload requests against the original calibrated input and final text. Verified native mixed CPU/CUDA allocation, exact changed fact and omission, and the owned stop. The matched TTL/LRU reasoning512 request was prepared with the same 3,072-token output cap as the completed control. Its native run remains pending. [f16 cache evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-f16.json)

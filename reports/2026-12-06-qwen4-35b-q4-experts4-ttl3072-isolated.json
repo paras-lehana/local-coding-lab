@@ -1,0 +1,40 @@
+{
+  "schema": "qwen4-35b-q4-ttl3072-isolated-review-v1",
+  "roster_id": "M53",
+  "case": "ttl_lru",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "inference_reference": {
+    "path": "reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072.json",
+    "sha256": "57f37a8ac9de05de512c94d45385549cf4aac9bde39818bee747a60c445f1649"
+  },
+  "original_answer": {
+    "delivered": true,
+    "syntax_parse_pass": true,
+    "source_only_raw_format_pass": false,
+    "source_only_failure": "Markdown fence",
+    "raw_response_sha256": "f14c0d6162c6377329bd589ddd339d0ff8ba252104e5a90a5cc31b4669e9db8e"
+  },
+  "unchanged_frozen_grade": {
+    "task_pass": null,
+    "checks_passed": null,
+    "checks_run": null,
+    "status": "screening-review-required",
+    "screening_reason": "ValueError: disallowed import",
+    "import_at_issue": "numbers",
+    "sha256": "47c48b03a07df3df0068aa7f2b86577951afbbcdc6976b3f1981c31696ef42cb",
+    "source_review_sha256": "e5465bd87f98d85253afb4764af5df111e63e3a8b504b21839da20b4a293cbad"
+  },
+  "narrow_inner_code_diagnostic": {
+    "status": "graded",
+    "task_pass": true,
+    "checks_passed": 34,
+    "checks_run": 34,
+    "all_frozen_checks_reached": true,
+    "candidate_source_changed": false,
+    "grader_change": "Permitted only the reviewed Python standard-library numbers import as an additional allowed import.",
+    "sha256": "cc1646bac731ec38b4c40ad522ae4b03c75201820abced29bc3253c2dc501dd8",
+    "evaluator_sha256": "2e41f8d0bf995fe7d5a3817759e5dc90fe44687656fd15c7c15a8221e23e9c44"
+  },
+  "isolated_grade_scope": "The behavior result came from a bounded WSL/Bubblewrap run after the native engine stopped. The original source-only failure and frozen grading screen are retained.",
+  "model_wide_grade": null
+}

@@ -1,6 +1,10 @@
 # Task log — Local Coding Lab
 
-**6 December. Qwen4 mixed q8_0 replay completed.** All four finals match mixed f16. The forced-CPU q8_0 arm is next. An 8K slot test is armed after the coding queue, with separate calibrated 1K and 2K input conditions. [Measured q8_0 arm](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-q8.json)
+**6 December. Qwen4 TTL/LRU isolated review complete.** The 3,072-token response failed raw format. Its original inner code passed 34/34 individual behaviors after the isolated evaluator's explicit `numbers` import allowance. The canonical screen status stays unchanged. The 28-row append preview rendered 1,037 rows at 228 columns with 889 intact attempt seals. The 5.5 GiB residency test has taken the next slot. [Isolated result](../reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072-isolated.json)
+
+**6 December. Qwen4 cache matrix complete.** Both q8_0 placements preserved the four exact f16 answers. Forced-CPU q8_0 finished cold/repeat/edit in 262.969/62.172/241.312 s. The matrix closed all owned Jobs and released the slot for the saved TTL/LRU answer's isolated grade. [Final cache arm](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuq8.json)
+
+**6 December. Qwen4 mixed q8_0 replay completed.** All four finals match mixed f16. The forced-CPU q8_0 arm followed. An 8K slot test is armed after the coding queue, with separate calibrated 1K and 2K input conditions. [Measured q8_0 arm](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-q8.json)
 
 **6 December. Qwen4 f16 cache placement passed.** The four original final bodies matched, including the edited fact and omission. Offload-requested cold/repeat times were 233.031/48.437 s, versus 299.954/72.172 s with forced CPU. Verified actual mixed CPU/CUDA buffers. The mixed q8_0 pair followed this f16 control. [Matched cache result](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-f16.json)
 

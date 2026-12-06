@@ -70,7 +70,7 @@ The separate 1,200 s file diagnostic used the same 4K settings and byte-identica
 
 ## TTL/LRU output allowance comparison
 
-Raising the cap from 2,048 to **3,072** was the only change in the serialized request. The model again processed **174 prompt tokens**, reproduced all earlier reasoning and all **3,290 bytes** of the clipped code, then closed the Python block. It reached a natural stop at **2,252 completion tokens**. First code appeared at **546.969 s** and the full answer took **1,012.422 s**, with **2.32 tok/s** native decode. Windows kept at least **5.58 GiB RAM**, **4.21 GiB available commit** and **3,886 MiB VRAM** free. The owned Job closed cleanly and checked events were unchanged. The fenced response fails the source-only format. The full original code has been reviewed for isolation and its frozen behavioral grade is queued after the cache sequence. [Matched 3,072-token result](../../../reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072.json)
+Raising the cap from 2,048 to **3,072** was the only change in the serialized request. The model again processed **174 prompt tokens**, reproduced all earlier reasoning and all **3,290 bytes** of the clipped code, then closed the Python block. It reached a natural stop at **2,252 completion tokens**. First code appeared at **546.969 s** and the full answer took **1,012.422 s**, with **2.32 tok/s** native decode. Windows kept at least **5.58 GiB RAM**, **4.21 GiB available commit** and **3,886 MiB VRAM** free. The owned Job closed cleanly and checked events were unchanged. The fenced response fails the source-only format. The original source parsed as Python. The unchanged frozen tester screened out its standard-library `numbers` import. A separate isolated diagnostic allowed that import and ran the identical code through all **34/34 behavior checks**. The raw response still failed the source-only contract. [Isolated review](../../../reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072-isolated.json) [Matched 3,072-token result](../../../reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072.json)
 
 ## 1K context replay on CPU f16 cache
 
@@ -85,7 +85,7 @@ All four cases completed in the same 4K slot. The first three delivered strict J
 
 The cold and repeat finals were byte-identical. The edited prompt shared **430 native tokens** with the original, but the server restored the earlier **13-token recurrent checkpoint** and recomputed 1,027 tokens. In the identical repeat it restored the 1,036-token checkpoint. The active allocation was 80 MiB attention KV, 20 MiB sparse-index KV and 63.09 MiB recurrent state on CPU. The restored state records showed 63.094 MiB per checkpoint. Minimum available RAM was **5.42 GiB**, commit **3.87 GiB** and VRAM **3,847 MiB**. The process peaked at **6.45 GiB private commit** with the 4.5 GiB working-set ceiling. These are measured request and process counters. They do not establish physical page residency per buffer or accuracy in a larger window. [Calibrated context result](../../../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16.json)
 
-The matched mixed-placement f16 replay has finished. The mixed q8_0 pair has also finished. The forced-CPU q8_0 trial follows. Compare forced CPU and offload-requested placement with f16 and q8_0. Measure actual placement for attention, sparse-index and recurrent buffers separately, since offloading can leave some layers on CPU. Larger measured input rungs follow. The separate 512-token file workflow finished before the cache matrix. It kept default high, the 1,200 s workflow deadline and the 1,024-token output budget. Low and xhigh effort settings still need matched trials. A whole task remains incomplete until its original answer and isolated behavior checks can be reviewed.
+The matched mixed-placement f16 replay has finished. Both q8_0 placement arms have also finished. Compare forced CPU and offload-requested placement with f16 and q8_0. Measure actual placement for attention, sparse-index and recurrent buffers separately, since offloading can leave some layers on CPU. Larger measured input rungs follow. The separate 512-token file workflow finished before the cache matrix. It kept default high, the 1,200 s workflow deadline and the 1,024-token output budget. Low and xhigh effort settings still need matched trials. A whole task remains incomplete until its original answer and isolated behavior checks can be reviewed.
 
 ## Reasoning ceiling and the linked instruction files
 
@@ -104,13 +104,6 @@ For this task, the lower ceiling left enough output for a usable answer and brou
 
 Switching from forced CPU cache to offload-requested f16 preserved **all four exact final answer bodies**. The model again returned 7/7 facts and 6/6 source mappings in each populated request, refreshed the edited value, and returned `UNKNOWN` when history was omitted. Every compared request matched the original payload and rendered token IDs. [Reviewed f16 placement pair](../../../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-f16.json)
 
-| Fixture case | Reused tokens in both profiles | CPU f16 | Offload-requested f16 |
-|---|---:|---:|---:|
-| Cold | 0 | 299.954 s | 233.031 s |
-| Exact repeat | 1,036 | 72.172 s | 48.437 s |
-| Middle edit | 13 | 239.204 s | 218.547 s |
-| Omitted history | 0 | 16.140 s | 17.203 s |
-
 | Native arena at 4K | CPU-only placement | CPU with offload | CUDA0 with offload |
 |---|---:|---:|---:|
 | Attention KV, f16 | 80.00 MiB | 16.00 MiB | 64.00 MiB |
@@ -123,12 +116,14 @@ The offload condition left at least **7.77 GiB available RAM**, **6.03 GiB avail
 
 With placement still offload-requested, q8_0 preserved **all four original f16 answers byte for byte**. The same 1,040-token cold, repeat and edit cases passed 7/7 typed facts and 6/6 source mappings. The edit selected the new value, the omission returned `UNKNOWN`, and reused tokens stayed at 0, 1,036, 13 and 0. In this one pair, q8_0 also took less time on all four requests. [Matched precision evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-q8.json)
 
-| Case | Mixed f16 | Mixed q8_0 |
-|---|---:|---:|
-| Cold | 233.031 s | 205.640 s |
-| Exact repeat | 48.437 s | 44.141 s |
-| Middle edit | 218.547 s | 190.438 s |
-| Omitted history | 17.203 s | 16.422 s |
+The forced-CPU q8_0 condition also preserved the four final bodies exactly. This completes the **four-way 4K cache matrix** on the same calibrated inputs. Every condition reused 1,036 tokens on the identical repeat and 13 after the middle edit. [Forced-CPU q8_0 result](../../../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuq8.json)
+
+| Actual case | CPU f16 | Mixed f16 | CPU q8_0 | Mixed q8_0 |
+|---|---:|---:|---:|---:|
+| Cold, 1,040 input tokens | 299.954 s | 233.031 s | 262.969 s | **205.640 s** |
+| Exact repeat, 1,040 input tokens | 72.172 s | 48.437 s | 62.172 s | **44.141 s** |
+| Middle edit, 1,040 input tokens | 239.204 s | 218.547 s | 241.312 s | **190.438 s** |
+| Omitted history, 67 input tokens | **16.140 s** | 17.203 s | 19.063 s | 16.422 s |
 
 The native 4K attention KV allocation fell from 80.00 to **42.50 MiB** and sparse-index K from 20.00 to **10.62 MiB**. Recurrent state remained **63.09 MiB f32**. Combined allocated KV and state fell from 163.09 to **116.21 MiB**. CUDA's share was 34.00 MiB attention, 8.50 MiB sparse index and 43.97 MiB recurrent state. The q8_0 capture left at least 8.29 GiB available RAM, 6.14 GiB available commit and 3,714 MiB VRAM free under the same working-set ceiling. These host minima include other workloads.
 
@@ -141,8 +136,8 @@ The measured 4K KV arenas imply roughly **800 MiB f16 or 425 MiB q8_0 at 32K** i
 | Identity and provenance | done | Verified all shards, embedded template, native build and six compatibility controls. |
 | Short-request qualification | done | Both exact finals, accepted timing, resource samples and owned closure. |
 | Instructions and actual files | incomplete | The two 450 s controls timed out and the uncapped 1,200 s control clipped. The matched 512 reasoning-token run passed 9/9 facts and 8/8 citations with all six required files. Changed-file tool recovery and editor delivery stay open. |
-| Executable coding | incomplete | The TTL/LRU case hit 2,048 output tokens mid-statement. The matched 3,072-token retry delivered the whole Python block and failed the source-only format. Its isolated grade is queued. The other eleven frozen coding questions are scheduled as separate, bounded requests after the cache and residency runs. |
-| Context and memory | incomplete | 4K allocation and all four 1K replay cases measured, with strict typed retrieval, edited value and omission passing. Mixed CPU/CUDA f16 retained four exact final bodies. Mixed q8_0 preserved those same finals with lower cache allocation. The CPU q8_0 and larger input trials remain open. |
+| Executable coding | incomplete | The TTL/LRU case hit 2,048 output tokens mid-statement. The matched 3,072-token retry delivered the whole Python block and failed the source-only format. The original frozen grader screened the import. The explicitly modified inner-code grader passed 34/34. The other eleven questions are queued after the residency run. |
+| Context and memory | incomplete | 4K allocation and all four 1K replay cases measured, with strict typed retrieval, edited value and omission passing. Mixed CPU/CUDA f16 retained four exact final bodies. Mixed q8_0 preserved those same finals with lower cache allocation. Forced-CPU q8_0 also preserved all four finals. Larger input and capacity trials remain open. |
 | Precision and useful tuning | incomplete | Default high and CPU f16 KV observed; the 0/4/8 GPU expert placement screen is done. Larger contexts, other quants, cache dtypes and high/xhigh still need comparisons. |
 | Advertised strengths | not-tried | Indic and vision/video pending supported runtime. This model serves text; no native image generation credit. |
 | Live VS Code | not-tried | Owned synthetic workspace is staged. Verify serialized source, file selection, real edits and freshness in normal editor flows. |
