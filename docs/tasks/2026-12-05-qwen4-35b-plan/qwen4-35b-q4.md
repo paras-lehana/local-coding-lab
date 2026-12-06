@@ -100,6 +100,8 @@ Qwen4 finished the atomic reservation candidate in **580.250 s**, with first vis
 
 The same high-effort 4K profile hit its **3,072-token output limit** after **692.859 s**. It processed 252 actual input tokens and emitted zero visible code bytes. This is the second reasoning-only output limit in the frozen coding queue. The benchmark records no delivered file pair or behavior score. A matched 512-token reasoning-ceiling retry is armed after the guarded vision lane. [Two-file output-limit evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-multi_file3072.json)
 
+The matched retry finished in **501.125 s** and returned both expected file names in a strict JSON object. The shared conversion helper has a rounding bug. It multiplies by 100, quantizes to hundredths and casts to an integer. An independent Decimal calculation reproduces **100 and −100** for the half-cent ties where the contract requires **101 and −101**. The validation follows the shown arithmetic without running generated code. The complete two-file response remains available for the frozen isolated grader. [Two-file retry and rounding evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-multi_file3072-reasoning512.json)
+
 ## Frozen SQL reporting task
 
 Qwen4 returned one complete query in **200.094 s**, with first visible SQL at **124.953 s**. It separately aggregated items and refunds before joining orders, retained customers without paid orders and broke timestamp ties by order ID. The original Markdown fence failed the SQL-only format check. The unchanged query is queued for all 20 read-only SQLite fixtures. [SQL reporting evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-sql_report3072.json)

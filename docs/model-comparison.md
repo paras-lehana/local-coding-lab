@@ -1,5 +1,7 @@
 # Current model comparison
 
+**6 December. Qwen4 capped two-file fix.** The original prompt exhausted its output allowance. The matched 512-token ceiling delivered both files as strict JSON in 501.125 s. The implementation mishandles both positive and negative half-cent ties. [Two-file retry and arithmetic traces](../reports/2026-12-06-qwen4-35b-q4-experts4-multi_file3072-reasoning512.json)
+
 **6 December. Qwen4 screenshot diagnostics.** The verified projector test read all 12 fields and returned null for the redacted commit. The image-omission control correctly noticed the missing attachment and answered in prose, failing the JSON requirement. [Vision pair](../reports/2026-12-06-qwen4-35b-q4-vision-diagnostics.json)
 
 **6 December. Qwen4 Hindi and Hinglish.** It passed 8/8 strict JSON formats and 6/6 deterministic instruction checks. The translation met six reviewed criteria. Its bilingual Python fix passed 9/9 isolated behavior vectors. [Indic screen](../reports/2026-12-06-qwen4-35b-q4-experts4-indic-eight.json) · [Code grade](../reports/2026-12-06-qwen4-35b-q4-experts4-indic-code-grade.json)

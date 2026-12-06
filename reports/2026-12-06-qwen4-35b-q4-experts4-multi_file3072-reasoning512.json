@@ -1,0 +1,106 @@
+{
+  "schema": "qwen4-35b-q4-multi_file-delivery-v1",
+  "roster_id": "M53",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "task_id": "multi_file",
+  "cohort": "diagnostic-frozen-coding-questions",
+  "outcome": "complete-review-pending",
+  "normal_owned_stop": true,
+  "checked_system_events_unchanged": true,
+  "resources": {
+    "minimum_free_ram_gib": 7.595035552978516,
+    "minimum_commit_available_gib": 6.4542694091796875,
+    "minimum_free_vram_mib": 3765.0
+  },
+  "evidence_sha256": {
+    "delivery_result": "2169cf6f4d7bdfcbd9c3821e0622b52407517a2271178cdbab53aa90117349c6",
+    "native_receipt": "e9a5d0df15fd1da22ba2176dcbb9a6ca42a506fef93abdd42f941970b3fa7b73",
+    "frozen_suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "request": "8d1587274171b79fec8f59a7680f69c739974b6248b5d7f845204951414b43d3",
+    "response": "4dd906f1e3fea0be5ab5f13111239a4affadf7d22390767986f82efad3258ef4"
+  },
+  "profile": {
+    "gpu_expert_layers": 4,
+    "cache": "CPU f16 K/V",
+    "context_tokens": 4096,
+    "working_set_gib": 4.5,
+    "effort": "high (default)",
+    "temperature": 0,
+    "seed": 73,
+    "request_cap": 3072,
+    "deadline_seconds": 1200,
+    "reasoning_budget": 512
+  },
+  "matched_retry": {
+    "reasoning_budget_tokens": 512,
+    "native_applied": true,
+    "original_request_sha256": "a995cfcf130b9ea19e560bb918e2e73a6c1dc9caff5070747958b53baf006e4b",
+    "original_response_sha256": "5dc0a5d35d8b175e1db2927b4a510d1a9817637c64cb947a67a256f8da308c4a",
+    "native_trace_sha256": "f380020828950150b2749f81e3ddfb0b36b0dc5595cb199eb5f0cdf0e48521ab",
+    "original_finish_reason": "length",
+    "original_wall_seconds": 692.8589999999967,
+    "original_first_visible_seconds": null
+  },
+  "delivery": {
+    "wall_seconds": 501.125,
+    "finish_reason": "stop",
+    "first_event_seconds": 51.375,
+    "first_content_seconds": 157.125,
+    "error": null
+  },
+  "actual_usage": {
+    "completion_tokens": 2077,
+    "prompt_tokens": 252,
+    "total_tokens": 2329,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "native_timings": {
+    "cache_n": 0,
+    "prompt_n": 252,
+    "prompt_ms": 51323.924,
+    "prompt_per_token_ms": 203.66636507936508,
+    "prompt_per_second": 4.909990904047009,
+    "predicted_n": 2077,
+    "predicted_ms": 449746.018,
+    "predicted_per_token_ms": 216.64066377649326,
+    "predicted_per_second": 4.6159385895885805
+  },
+  "visible_final_bytes": 5747,
+  "raw_source_only_format_pass": true,
+  "raw_format_failure": null,
+  "whole_candidate_reviewed": true,
+  "reviewed_imports": [
+    "decimal",
+    "money.to_cents"
+  ],
+  "reviewed_approach": "Return a strict JSON object containing the two requested source files. The invoice uses unrounded Decimal totals and the shared helper. The helper quantizes to hundredths after scaling to cents, then truncates when casting to int. Both modules were read in full.",
+  "isolated_behavior": {
+    "status": "pending",
+    "expected_checks": 15,
+    "checks_passed": null
+  },
+  "embedded_tests_present": true,
+  "source_diagnostics": {
+    "candidate_executed": false,
+    "examples": [
+      {
+        "input_chunks": [
+          "1.005"
+        ],
+        "expected": 101,
+        "observed_by_source_trace": 100,
+        "reason": "Multiplying by 100 gives 100.500, which is quantized to 100.50 and then truncated. The round-to-integer-cents step should yield 101."
+      },
+      {
+        "input_chunks": [
+          "-1.005"
+        ],
+        "expected": -101,
+        "observed_by_source_trace": -100,
+        "reason": "Scaling and quantizing to hundredths leaves -100.50. Casting to int truncates toward zero instead of rounding a half cent away from zero."
+      }
+    ]
+  }
+}
