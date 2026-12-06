@@ -1,5 +1,7 @@
 # Current model comparison
 
+**6 December. Qwen4 JavaScript deep merge.** The output limit stopped it inside the function after 629.953 s. The 11-question delivery pass closed with seven complete fenced answers and four output limits. Three limits occurred before any code was emitted. Isolated behavior grades remain separate. [Deep-merge result](../reports/2026-12-06-qwen4-35b-q4-experts4-js_merge3072.json)
+
 **6 December. Qwen4 JavaScript worker pool.** At default high effort it reached the 3,072-token output cap after 618.656 s with no visible code. The matched retry keeps the original prompt and total output budget and adds a 512-token reasoning ceiling. [Worker-pool result](../reports/2026-12-06-qwen4-35b-q4-experts4-js_pool3072.json)
 
 **6 December. Qwen4 TypeScript validation.** It delivered complete fenced source in 458.594 s. Strict compilation and runtime behavior are still pending under the pinned TypeScript 5.9.3 checker. [TypeScript result](../reports/2026-12-06-qwen4-35b-q4-experts4-ts_validation3072.json)

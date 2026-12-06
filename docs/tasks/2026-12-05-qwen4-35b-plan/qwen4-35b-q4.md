@@ -112,6 +112,10 @@ Qwen4 finished the complete TypeScript answer in **458.594 s**, with first visib
 
 The high-effort response reached the **3,072-token output limit** in **618.656 s** after processing 144 input tokens. It emitted no visible JavaScript, leaving format and all 11 behavior checks unscored. This joins CSV and the two-file task as a reasoning-only output limit. The next matched condition keeps the original request and adds only a 512-token reasoning ceiling. [Worker-pool evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-js_pool3072.json)
 
+## Frozen JavaScript deep merge
+
+Deep merge began emitting code at **566.500 s**, then reached the **3,072-token output limit** at **629.953 s**. The original response started a recursive clone that filters unsafe keys. It stopped just after the first conditional inside the merge function, before the merge body, closing braces or closing fence. The interrupted program is unscored. The overall queue finished with **seven complete answers and four output limits**. Three limited answers emitted no code. The original 2,048- and 3,072-token TTL/LRU trials are a separate pair. [Deep-merge evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-js_merge3072.json)
+
 ## 1K context replay on CPU f16 cache
 
 All four cases completed in the same 4K slot. The first three delivered strict JSON with **7/7 typed facts and 6/6 exact source mappings** each. The middle edit returned the new value. With prior input omitted, the model returned exactly `UNKNOWN`.
