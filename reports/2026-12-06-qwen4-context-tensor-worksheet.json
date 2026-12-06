@@ -1,0 +1,179 @@
+{
+  "schema": "qwen4-35b-context-tensor-worksheet-v1",
+  "source_commit": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "source_files": {
+    "src/models/qwen4exp.cpp": "5a7b41cc694ac1f5af1798f91f363c53f60e5a2d68e00552b107f19257a4a2a9",
+    "src/llama-model.cpp": "4da2fb28bbbeb50520e6f49aa9614c20534303899beb5a0633a7c12d1ffc01fb",
+    "src/llama-memory-hybrid-idx.cpp": "63b37b894ec173e64b53b49a1d8e70dd777aa35ca5de381da392c249c8fcccab",
+    "src/llama-kv-cache.cpp": "1292a850e943ed13c74e98f98591148c899be2cfce5c9563aacd3ac312997c57",
+    "src/llama-hparams.cpp": "3a43ddd1103479f2f1f06a3c53a0725183f97dfbbae75e4ad563bb7824a245f5",
+    "src/llama-memory-recurrent.cpp": "1d09ad79b257cd8e3f4de9fc82d518fa45181aca68b55900f3124dc0499f5611"
+  },
+  "header_sha256": "0d4ddce86d6afaff103e1b0d2095ed44bacef38747d32efca5cf2a68a4f86f21",
+  "assumptions": {
+    "slots": 1,
+    "n_stream": 1,
+    "mtp": false,
+    "recurrent_rollback_rows": 0,
+    "capacity_equals_actual_cells": true,
+    "attention_blocks": 10,
+    "recurrent_blocks": 30,
+    "kv_shape": [
+      512,
+      512
+    ],
+    "indexer_k_only_width": 256,
+    "recurrent_f32_widths": [
+      24576,
+      524288
+    ],
+    "ple_f32_width": 73728
+  },
+  "rungs": [
+    {
+      "configured_tokens": 4096,
+      "type_k": "f16",
+      "type_v": "f16",
+      "attention_kv_bytes": 83886080,
+      "indexer_k_bytes": 20971520,
+      "recurrent_and_ple_bytes": 66158592,
+      "total_tensor_bytes": 171016192
+    },
+    {
+      "configured_tokens": 4096,
+      "type_k": "q8_0",
+      "type_v": "q8_0",
+      "attention_kv_bytes": 44564480,
+      "indexer_k_bytes": 11141120,
+      "recurrent_and_ple_bytes": 66158592,
+      "total_tensor_bytes": 121864192
+    },
+    {
+      "configured_tokens": 8192,
+      "type_k": "f16",
+      "type_v": "f16",
+      "attention_kv_bytes": 167772160,
+      "indexer_k_bytes": 41943040,
+      "recurrent_and_ple_bytes": 66158592,
+      "total_tensor_bytes": 275873792
+    },
+    {
+      "configured_tokens": 8192,
+      "type_k": "q8_0",
+      "type_v": "q8_0",
+      "attention_kv_bytes": 89128960,
+      "indexer_k_bytes": 22282240,
+      "recurrent_and_ple_bytes": 66158592,
+      "total_tensor_bytes": 177569792
+    },
+    {
+      "configured_tokens": 16384,
+      "type_k": "f16",
+      "type_v": "f16",
+      "attention_kv_bytes": 335544320,
+      "indexer_k_bytes": 83886080,
+      "recurrent_and_ple_bytes": 66158592,
+      "total_tensor_bytes": 485588992
+    },
+    {
+      "configured_tokens": 16384,
+      "type_k": "q8_0",
+      "type_v": "q8_0",
+      "attention_kv_bytes": 178257920,
+      "indexer_k_bytes": 44564480,
+      "recurrent_and_ple_bytes": 66158592,
+      "total_tensor_bytes": 288980992
+    },
+    {
+      "configured_tokens": 32768,
+      "type_k": "f16",
+      "type_v": "f16",
+      "attention_kv_bytes": 671088640,
+      "indexer_k_bytes": 167772160,
+      "recurrent_and_ple_bytes": 66158592,
+      "total_tensor_bytes": 905019392
+    },
+    {
+      "configured_tokens": 32768,
+      "type_k": "q8_0",
+      "type_v": "q8_0",
+      "attention_kv_bytes": 356515840,
+      "indexer_k_bytes": 89128960,
+      "recurrent_and_ple_bytes": 66158592,
+      "total_tensor_bytes": 511803392
+    },
+    {
+      "configured_tokens": 65536,
+      "type_k": "f16",
+      "type_v": "f16",
+      "attention_kv_bytes": 1342177280,
+      "indexer_k_bytes": 335544320,
+      "recurrent_and_ple_bytes": 66158592,
+      "total_tensor_bytes": 1743880192
+    },
+    {
+      "configured_tokens": 65536,
+      "type_k": "q8_0",
+      "type_v": "q8_0",
+      "attention_kv_bytes": 713031680,
+      "indexer_k_bytes": 178257920,
+      "recurrent_and_ple_bytes": 66158592,
+      "total_tensor_bytes": 957448192
+    },
+    {
+      "configured_tokens": 131072,
+      "type_k": "f16",
+      "type_v": "f16",
+      "attention_kv_bytes": 2684354560,
+      "indexer_k_bytes": 671088640,
+      "recurrent_and_ple_bytes": 66158592,
+      "total_tensor_bytes": 3421601792
+    },
+    {
+      "configured_tokens": 131072,
+      "type_k": "q8_0",
+      "type_v": "q8_0",
+      "attention_kv_bytes": 1426063360,
+      "indexer_k_bytes": 356515840,
+      "recurrent_and_ple_bytes": 66158592,
+      "total_tensor_bytes": 1848737792
+    },
+    {
+      "configured_tokens": 262144,
+      "type_k": "f16",
+      "type_v": "f16",
+      "attention_kv_bytes": 5368709120,
+      "indexer_k_bytes": 1342177280,
+      "recurrent_and_ple_bytes": 66158592,
+      "total_tensor_bytes": 6777044992
+    },
+    {
+      "configured_tokens": 262144,
+      "type_k": "q8_0",
+      "type_v": "q8_0",
+      "attention_kv_bytes": 2852126720,
+      "indexer_k_bytes": 713031680,
+      "recurrent_and_ple_bytes": 66158592,
+      "total_tensor_bytes": 3631316992
+    },
+    {
+      "configured_tokens": 1048576,
+      "type_k": "f16",
+      "type_v": "f16",
+      "attention_kv_bytes": 21474836480,
+      "indexer_k_bytes": 5368709120,
+      "recurrent_and_ple_bytes": 66158592,
+      "total_tensor_bytes": 26909704192
+    },
+    {
+      "configured_tokens": 1048576,
+      "type_k": "q8_0",
+      "type_v": "q8_0",
+      "attention_kv_bytes": 11408506880,
+      "indexer_k_bytes": 2852126720,
+      "recurrent_and_ple_bytes": 66158592,
+      "total_tensor_bytes": 14326792192
+    }
+  ],
+  "evidence": "Mathematical tensor-byte projections only. Excludes workspace, metadata, padding, weights, WDDM and physical residency. No run qualifies a rung."
+}

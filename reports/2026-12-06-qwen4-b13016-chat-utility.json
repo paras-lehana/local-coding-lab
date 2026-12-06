@@ -1,0 +1,26 @@
+{
+  "schema": "qwen4-35b-stock-b13016-chat-utility-contrast-v1",
+  "date": "2026-12-06",
+  "gguf_shard_sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+  "runtime_commit": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "common_dll_sha256": "412d2edcbe5dde351fcd2c29fc364e21f7c27afea8fedf216c0ae34ff4f5df72",
+  "probe_binary_sha256": "ffe40e69d371b076c678850f914bf29faf045cfd798505b514da7fce31df5f43",
+  "probe_source_sha256": "48fc1b7fe05f71b74e0009c8e8deb5112882f5fc6dd65a9eb0e7b3173f0a697d",
+  "template_sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+  "fixture_sha256": "bd88a70d871874a5aa33ed5ac776413eb1c194c253b5d1bff8cb4984a0ca3a9f",
+  "returned_prompt_sha256": "fa3d1b782b87c0c941b998ab3f71323379cef27e9ca40b8c63722b4362121935",
+  "checks": [
+    "default high",
+    "explicit xhigh",
+    "thinking off",
+    "3-byte fragment tool-call parsing",
+    "serialized tool arguments on the next turn",
+    "unchanged decoded fixture text"
+  ],
+  "first_invocation": "Compiled successfully; unqualified CMD program name returned 9009. Absolute executable invocation passed all checks.",
+  "native_model_load": false,
+  "inference_tokens": 0,
+  "caps_verified_in_http": false,
+  "actual_editor_delivery": false,
+  "source_grounded_model_quality": null
+}
