@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+## 6 December 2026 · autonomous storage and test resumption
+
+Owner requested freeing exact re-downloadable weights, checking whether safe RAM recovery was possible, then resuming the full model checklist. The rotation recovered 35.04 GiB and the first Qwen4 shard verified. Ollama held no model and the active desktop workloads had user state. Read the repo instructions and prior evidence, confirmed Windows CUDA device discovery with both runtime builds, and exported stopped Gemma grades for scheduling and inventory. [Measured checkpoint](tasks/2026-12-05-qwen4-35b-plan/2026-12-06-resume.md)
+
 ## 5 December 2026 · Qwen4 release and two article plans
 
 Owner requested that the current run be bookmarked, the just-released Qwen4-35B-A3B get first priority, and the supplied Bonsai 2.5 and hardware-guide articles inform a plan before switching agents. [Runbook and Gemma bookmark](tasks/2026-12-05-qwen4-35b-plan/plan.md) · [Bonsai trial](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md) · [article table](../articles.md)

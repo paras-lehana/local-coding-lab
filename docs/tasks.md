@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**6 December · execution resumed.** The [experiment checkpoint](tasks/2026-12-05-qwen4-35b-plan/2026-12-06-resume.md) records the retired 37.62 GB Flash shard, successful Windows CUDA device discovery on the isolated b13016 runtimes, the current Qwen4 download and two Gemma grade exports.
+
 **5 December 2026 · owner-directed planning pause.** The previous Gemma GPU job completed its two-file response in 4.563 s and stopped its owned process. It is awaiting its first isolated grade. The [dated handoff](tasks/2026-12-05-qwen4-35b-plan/plan.md) lists the eight graded answers, pending reports, three unstarted coding cases and outstanding Gemma lanes. First new execution priority is Qwen4-35B-A3B Q4_K_M after the owner switches models. Bonsai 2.5 has a separate trial card. Planning checked local state and remote metadata only. The earlier queue resumes at the positions in the handoff.
 
 5December root checkpoint validation: full438 offline tests PASS33.976s;

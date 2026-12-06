@@ -1,5 +1,7 @@
 # 5 December 2026 experiment plan · Qwen4-35B-A3B versus Flash-Next
 
+**6 December execution resumed.** The [storage, RAM and runtime checkpoint](2026-12-06-resume.md) records the exact Flash retirement and ongoing Qwen4 acquisition.
+
 **Next model on resumption: Qwen4-35B-A3B, ggml-org Q4_K_M, text only, one slot, no draft.** This plan supersedes the Olmo-first queue for the next new identity. The owner requested a handoff before execution. This update verified sources and saved the Gemma cursor. Acquisition, load, grading and editor trials for the two new candidates begin only after the owner says to continue.
 
 ## Where the previous run stopped
