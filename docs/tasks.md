@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**6 December · Gemma two-file grading complete.** Graded the stopped original answer using the existing bounded WSL namespace while the Qwen4 transfer continued and no inference engine was active. The [report](../reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-multi-file.json) records 8/15 and the separate strict-format failure. Native collection was unchanged. Three cases remain before all twelve independent GPU coding tasks have been attempted.
+
 **6 December · Qwen4 template preflight.** The [first verified shard's offline render](../reports/2026-12-06-qwen4-offline-template-preflight.json) passed 11 cases, including default high, xhigh, exact synthetic tool-return text and retention of previous reasoning. The transfer and dependent native coordinator are live. Added two planned models to the roster, which now tracks 30 observed and 24 unobserved targets.
 
 **6 December · execution resumed.** The [experiment checkpoint](tasks/2026-12-05-qwen4-35b-plan/2026-12-06-resume.md) records the retired 37.62 GB Flash shard, successful Windows CUDA device discovery on the isolated b13016 runtimes, the current Qwen4 download and two Gemma grade exports.
