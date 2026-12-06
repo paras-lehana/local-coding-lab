@@ -1,0 +1,63 @@
+{
+  "schema": "qwen4-35b-q4-js_pool-delivery-v1",
+  "roster_id": "M53",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "task_id": "js_pool",
+  "cohort": "diagnostic-frozen-coding-questions",
+  "outcome": "output-limit-unscored",
+  "normal_owned_stop": true,
+  "checked_system_events_unchanged": true,
+  "resources": {
+    "minimum_free_ram_gib": 8.602375030517578,
+    "minimum_commit_available_gib": 6.185863494873047,
+    "minimum_free_vram_mib": 3749.0
+  },
+  "evidence_sha256": {
+    "delivery_result": "c70d78622039a686a5f2eb5b9d675d995a5ead1f467f16770756a7464c34fd23",
+    "native_receipt": "c7c1c7799ca7ae7ec8e2ec786ee761d017f5e9055e8211b4d5eee80b2db14597",
+    "frozen_suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "request": "7c2369d37ded89e74e1700c998626d374c9c79ac84b568c32d92c0d73a80865c",
+    "response": "b3efd5b93eb49fa346d30ed058067cb1526052bdf80d329e5c99063b9df1b172"
+  },
+  "profile": {
+    "gpu_expert_layers": 4,
+    "cache": "CPU f16 K/V",
+    "context_tokens": 4096,
+    "working_set_gib": 4.5,
+    "effort": "high (default)",
+    "temperature": 0,
+    "seed": 73,
+    "request_cap": 3072,
+    "deadline_seconds": 1200
+  },
+  "delivery": {
+    "wall_seconds": 618.6559999999881,
+    "finish_reason": "length",
+    "first_event_seconds": 26.85899999999674,
+    "first_content_seconds": null,
+    "error": null
+  },
+  "actual_usage": {
+    "completion_tokens": 3072,
+    "prompt_tokens": 144,
+    "total_tokens": 3216,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "native_timings": {
+    "cache_n": 0,
+    "prompt_n": 144,
+    "prompt_ms": 26811.02,
+    "prompt_per_token_ms": 186.1876388888889,
+    "prompt_per_second": 5.37092583571979,
+    "predicted_n": 3072,
+    "predicted_ms": 591791.088,
+    "predicted_per_token_ms": 192.70305698469554,
+    "predicted_per_second": 5.189331272930558
+  },
+  "visible_final_bytes": 0,
+  "isolated_behavior": {
+    "status": "unscored-incomplete"
+  }
+}

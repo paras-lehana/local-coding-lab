@@ -108,6 +108,10 @@ The second complete query arrived in **280.656 s**, with first visible SQL at **
 
 Qwen4 finished the complete TypeScript answer in **458.594 s**, with first visible code at **316.484 s**. The candidate uses a discriminated union, checks ASCII decimal strings and safe positive integers, and defaults only missing values. It used a Markdown fence despite the source-only instruction. The unchanged answer is queued for strict TypeScript 5.9.3 compilation and 25 additional isolated checks. [TypeScript evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-ts_validation3072.json)
 
+## Frozen JavaScript worker pool
+
+The high-effort response reached the **3,072-token output limit** in **618.656 s** after processing 144 input tokens. It emitted no visible JavaScript, leaving format and all 11 behavior checks unscored. This joins CSV and the two-file task as a reasoning-only output limit. The next matched condition keeps the original request and adds only a 512-token reasoning ceiling. [Worker-pool evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-js_pool3072.json)
+
 ## 1K context replay on CPU f16 cache
 
 All four cases completed in the same 4K slot. The first three delivered strict JSON with **7/7 typed facts and 6/6 exact source mappings** each. The middle edit returned the new value. With prior input omitted, the model returned exactly `UNKNOWN`.
