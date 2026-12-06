@@ -1,5 +1,7 @@
 # Current model comparison
 
+**6 December. Qwen4 capped TTL/LRU.** Matching the original 3,072-token request except for its 512-token reasoning ceiling reduced wall time from 1,012.422 to 355.125 s. Both replies contain complete fenced code. The capped version uses imports supported by the frozen grader and still needs all 34 checks. [Capped TTL/LRU result](../reports/2026-12-06-qwen4-35b-q4-experts4-ttl_lru3072-reasoning512.json)
+
 **6 December. Qwen4 actual 2K harness stop.** The 8K loader qualified. The fitter rejected 2,048 before generating a request. The same bounded calibration now has an explicit local 2K target for the queued retry. [Harness-stop result](../reports/2026-12-06-qwen4-35b-q4-experts4-8k-slot-2k-input-harness-stop.json)
 
 **6 December. Qwen4 launched capacity versus input length.** A native 8K slot doubled the mixed f16 KV and sparse-index allocation from 100.00 to 200.00 MiB. With the same actual 1,040-token input, all four finals matched the 4K control. The edit returned the new value and reused 13 tokens. [8K capacity comparison](../reports/2026-12-06-qwen4-35b-q4-experts4-8k-slot-1k-input.json)

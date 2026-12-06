@@ -1,0 +1,85 @@
+{
+  "schema": "qwen4-35b-q4-ttl_lru-delivery-v1",
+  "roster_id": "M53",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "task_id": "ttl_lru",
+  "cohort": "diagnostic-frozen-coding-questions",
+  "outcome": "complete-review-pending",
+  "normal_owned_stop": true,
+  "checked_system_events_unchanged": true,
+  "resources": {
+    "minimum_free_ram_gib": 8.493602752685547,
+    "minimum_commit_available_gib": 6.266761779785156,
+    "minimum_free_vram_mib": 3749.0
+  },
+  "evidence_sha256": {
+    "delivery_result": "9c14cf8612abe1eda76b166bc56ec23bb8db57688ce45af982b8283a21f3f392",
+    "native_receipt": "b593d02250f9181054087c3bea0cee640dc49f6c67da317749d3f976174c4c85",
+    "frozen_suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "request": "6148a684e32d3e95018bda6217e824dc58be025c571975a4a3614cf1cbe0e59d",
+    "response": "0b46e36a1e54a5a626f561ca4e69c4b7fcdf1f302bc656a06203cabda39d3b06"
+  },
+  "profile": {
+    "gpu_expert_layers": 4,
+    "cache": "CPU f16 K/V",
+    "context_tokens": 4096,
+    "working_set_gib": 4.5,
+    "effort": "high (default)",
+    "temperature": 0,
+    "seed": 73,
+    "request_cap": 3072,
+    "deadline_seconds": 1200,
+    "reasoning_budget": 512
+  },
+  "matched_retry": {
+    "reasoning_budget_tokens": 512,
+    "native_applied": true,
+    "original_request_sha256": "d410fa37b6960f237f46ae18b4ae205bf2b9e281bb93a7e1b6704822385368b9",
+    "original_response_sha256": "f14c0d6162c6377329bd589ddd339d0ff8ba252104e5a90a5cc31b4669e9db8e",
+    "native_trace_sha256": "4fde101c8a0cff892ed8514da89bced7db661f4685df3d8062dfe306cb64ba24",
+    "original_finish_reason": "stop",
+    "original_wall_seconds": 1012.4220000000205,
+    "original_first_visible_seconds": 546.9690000000119
+  },
+  "delivery": {
+    "wall_seconds": 355.125,
+    "finish_reason": "stop",
+    "first_event_seconds": 38.562000000005355,
+    "first_content_seconds": 144.63999999998487,
+    "error": null
+  },
+  "actual_usage": {
+    "completion_tokens": 1505,
+    "prompt_tokens": 174,
+    "total_tokens": 1679,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "native_timings": {
+    "cache_n": 0,
+    "prompt_n": 174,
+    "prompt_ms": 38509.661,
+    "prompt_per_token_ms": 221.3198908045977,
+    "prompt_per_second": 4.518346707855985,
+    "predicted_n": 1505,
+    "predicted_ms": 316560.247,
+    "predicted_per_token_ms": 210.4788876329787,
+    "predicted_per_second": 4.751070338910875
+  },
+  "visible_final_bytes": 4109,
+  "raw_source_only_format_pass": false,
+  "raw_format_failure": "Markdown fence",
+  "whole_candidate_reviewed": true,
+  "reviewed_imports": [
+    "math",
+    "collections.OrderedDict"
+  ],
+  "reviewed_approach": "Use OrderedDict to track recency. Purge all expired entries before insertion; refresh position on a successful read while retaining the expiry. Use inclusive expiry. The whole original response contains no embedded assertions or examples.",
+  "isolated_behavior": {
+    "status": "pending",
+    "expected_checks": 34,
+    "checks_passed": null
+  },
+  "embedded_tests_present": false
+}
