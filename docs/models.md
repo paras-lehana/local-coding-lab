@@ -1,8 +1,8 @@
 # Models: results, configurations and individual records
 
-**6 December roster update.** The [candidate roster](../catalog/candidate-roster-50.json) now has **54 planned targets**, including Qwen4-35B-A3B and Bonsai 2.5. There are **30 response-observed identities**, 24 unobserved targets and zero complete checklists. Bonsai 2.5 has a separate experiment entry. Review its training lineage before assigning it a new observed identity.
+**6 December roster update.** The [candidate roster](../catalog/candidate-roster-50.json) now has **54 planned targets**, including Qwen4-35B-A3B and Bonsai 2.5. There are **31 response-observed identities**, 23 unobserved targets and zero complete checklists. Bonsai 2.5 has a separate experiment entry. Review its training lineage before assigning it a new observed identity.
 
-**5 December planning additions.** [Qwen4-35B-A3B Q4 versus Flash-Next](tasks/2026-12-05-qwen4-35b-plan/plan.md) is the next new candidate. [PrismML Bonsai 2.5 27B](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md) is the compact agent challenger. Both have pinned downloadable artifacts and pending local evaluation.
+**5 December planning additions.** [Qwen4-35B-A3B Q4 versus Flash-Next](tasks/2026-12-05-qwen4-35b-plan/plan.md) is the next new candidate. [PrismML Bonsai 2.5 27B](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md) is the compact agent challenger. Qwen4 has [two measured native replies](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md). Bonsai has a staged runtime, while its weight acquisition and inference remain pending.
 
 **Latest5December:** [M50 Gemma3-4B QAT](tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)
 now has a [sealed own CPU4K response](../reports/2026-12-05-gemma3-4b-qat-cpu4k-hi-and-context.json): hi4.125s,

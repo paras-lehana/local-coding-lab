@@ -1,0 +1,134 @@
+{
+  "schema": "qwen4-35b-q4-first-file-probe-v1",
+  "roster_id": "M53",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "baseline_report": "reports/2026-12-06-qwen4-35b-q4-first-qualification.json",
+  "baseline_report_sha256": "0e75eecaef74d14105120b75abdf4dfd5e5a6820936598ff3c722612c2704929",
+  "same_config_as_first_qualification": true,
+  "effective_context": 4096,
+  "effective_reasoning_effort": "high (default)",
+  "input_mode": "synthetic tool-only repository",
+  "whole_workflow_deadline_seconds": 450,
+  "max_completion_tokens_per_turn": 1024,
+  "status": "tool-reads-complete-final-request-deadline",
+  "successful_read_paths_in_order": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md",
+    ".claude/CLAUDE.md",
+    "docs/policies/runtime.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md"
+  ],
+  "final_serialized_request_verified_exact_all_six_decoded_tool_results": true,
+  "final_request_native_tokens": 1782,
+  "final_request_sse_evidence_bytes": 0,
+  "final_response_delivered": false,
+  "strict_format": null,
+  "semantic_facts": null,
+  "grounded_citations": null,
+  "inventory_honesty": null,
+  "editor_test": false,
+  "completed_turns": [
+    {
+      "turn": 0,
+      "finish_reason": "tool_calls",
+      "usage": {
+        "completion_tokens": 39,
+        "prompt_tokens": 532,
+        "total_tokens": 571,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 532,
+        "prompt_ms": 121089.142,
+        "prompt_per_token_ms": 227.61116917293234,
+        "prompt_per_second": 4.393457507527801,
+        "predicted_n": 39,
+        "predicted_ms": 15140.662,
+        "predicted_per_token_ms": 398.4384736842105,
+        "predicted_per_second": 2.5097977882340943
+      }
+    },
+    {
+      "turn": 1,
+      "finish_reason": "tool_calls",
+      "usage": {
+        "completion_tokens": 101,
+        "prompt_tokens": 772,
+        "total_tokens": 873,
+        "prompt_tokens_details": {
+          "cached_tokens": 570
+        }
+      },
+      "native_timing": {
+        "cache_n": 570,
+        "prompt_n": 202,
+        "prompt_ms": 48877.494,
+        "prompt_per_token_ms": 241.96779207920792,
+        "prompt_per_second": 4.132781439244819,
+        "predicted_n": 101,
+        "predicted_ms": 43656.962,
+        "predicted_per_token_ms": 436.56962,
+        "predicted_per_second": 2.2905854053701673
+      }
+    },
+    {
+      "turn": 2,
+      "finish_reason": "tool_calls",
+      "usage": {
+        "completion_tokens": 152,
+        "prompt_tokens": 1152,
+        "total_tokens": 1304,
+        "prompt_tokens_details": {
+          "cached_tokens": 872
+        }
+      },
+      "native_timing": {
+        "cache_n": 872,
+        "prompt_n": 280,
+        "prompt_ms": 71557.241,
+        "prompt_per_token_ms": 255.56157499999998,
+        "prompt_per_second": 3.912951311244658,
+        "predicted_n": 152,
+        "predicted_ms": 65691.286,
+        "predicted_per_token_ms": 435.0416291390728,
+        "predicted_per_second": 2.298630597671661
+      }
+    }
+  ],
+  "timing": {
+    "native_job_wall_including_cleanup_seconds": 464.7190000000119,
+    "first_prompt_eval_seconds": 121.08914200000001
+  },
+  "capture_samples": 340,
+  "minimum_free": {
+    "ram_gib": 6.519969940185547,
+    "commit_gib": 7.676265716552734,
+    "vram_mib": 5855.0
+  },
+  "peak": {
+    "process_private_gib": 4.566062927246094,
+    "process_working_set_gib": 4.500022888183594,
+    "gpu_c": 48.94
+  },
+  "stop": {
+    "owned_job_empty": true,
+    "owned_process_exited": true,
+    "cleanup_errors": [],
+    "checked_system_event_inventory_same": true,
+    "raw_receipt_sha256": "4e0a8e43b89eb80cbab35212a3b9e8258d997bd1da16a4e7b2c799be9cb85f09"
+  },
+  "evidence_sha256": {
+    "frozen_fixture_and_manifest": "1c555e071ccf53989d2c60dc085b8144f1a224c3121ef23357b0813ef4816460",
+    "exact_tool_returns": "1d495dbdfa7f188dea77212fef51bd9d6d68b451b4965bec74c7b79ca273fda4",
+    "final_serialized_request": "3a0e12cd7a18a9f8b5ba66c329cdd11ae58556624b305b1481a05e7bec155ce1",
+    "turns": "09c1f49fb8d6f0253b4938a4c6022f68d731ac36b2b71b0c2fc0500598988bf7",
+    "final_request_stream": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native_log": "fbf8afa8802b4f4e4d0f302111c83c421864052090ab6b27530cae73fbda7c56",
+    "rubric": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+    "unchanged_launcher_command": "7310c97e8f7bdf054d5f7f4a2189e50a95cdc1b2422860d7e8a0938552af2305"
+  }
+}

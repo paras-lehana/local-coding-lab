@@ -1,5 +1,6 @@
 # 2 December 2026 expanded model campaign
 
+**6 December ? active queue.** [Qwen4 Q4_K_M](../2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md) passed its initial 4K greeting with both replies. The campaign now has 31 observed identities among 54 targets and zero complete expanded checklists. Continue the file, tuning, coding and context lanes. The Gemma cursor and Bonsai follow-up remain in the [execution plan](../2026-12-05-qwen4-35b-plan/plan.md).
 **5 December · current scheduling override.** Planning is complete for [Qwen4-35B-A3B versus Flash-Next](../2026-12-05-qwen4-35b-plan/plan.md) and [Bonsai 2.5](../2026-12-05-qwen4-35b-plan/bonsai-2.5.md). Pause execution for the owner's model switch. Qwen4 is the first new candidate, with the exact unfinished Gemma two-file grading cursor saved in the handoff. Keep prior roster counts and scores at their dated cutoffs.
 
 M50 sealed CPU4K checkpoint —5December09:16UTC.

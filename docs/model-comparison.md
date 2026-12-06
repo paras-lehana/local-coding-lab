@@ -1,5 +1,6 @@
 # Current model comparison
 
+**6 December ? Qwen4 initial result.** The [Q4_K_M trial](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md) produced both 4K greetings. Request-to-visible-final was 17.44 s cold and 8.03 s on repeat, with 2.60 and 3.35 generated tokens/s. Earlier Flash 31.813/9.437 s timings are a different runtime, prompt profile and timing cohort. Qwen4 now has a viable short-request condition. Its first file probe verified six reads and pinned the fourth 1,782-token request, but the 450 s limit left no final to grade. Four GPU-routed layers also delivered six exact reads and reached reasoning for the final request before the same deadline. The source-grounded and coding comparison remains open.
 The [5 December comparison plan](tasks/2026-12-05-qwen4-35b-plan/plan.md) distinguishes Flash-Next’s measured strengths from Qwen3.6 Q4’s reference scores and sets the conditions for a Qwen4 head-to-head. Qwen4-35B-A3B and Bonsai 2.5 currently have no local quality score.
 
 Latest [Gemma QAT GPU35 selected coding](tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md):

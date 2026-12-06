@@ -1,0 +1,79 @@
+# Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
+
+**6 December 2026.** Qwen4 delivered an exact cold and repeated greeting on this PC. This establishes native inference for the 31st distinct observed checkpoint. The main question is whether it can follow linked repository instructions and deliver correct code within the complete workflow's budget. The first short prompt has no coding or long-context score. [Measurement summary](../../../reports/2026-12-06-qwen4-35b-q4-first-qualification.json)
+
+Qwen4 is the first challenger because its 35B/3B-active hybrid MoE is a smaller test of the publisher's Qwen3.8-Flash-Next parity claim. The model's n-gram table and sparse-index buffers have separate storage and placement costs. Correct citations, the saved code, and fresh instruction values after an edit will decide whether it fits this workflow. [Publisher card](https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/849378c8db0d4537b7c6731738147378729d8920) · [Matched workflow plan](plan.md)
+
+## Exact starting condition
+
+- Verified all three ggml-org Q4_K_M shards, **32,897,838,496 bytes**, at revision `d41263c4956a3c8eaec6b6f3b7139b0f82fb7f2e`. The first shard is only 10.95 MB and the other two are both required. E had 16,205,045,760 bytes free after the transfer. No additional models were removed during acquisition. [Artifact manifest](artifacts.json)
+- Windows x64 llama.cpp **b13016** CUDA 12.4, commit `fac2b1567e5ad734819fb2d30287d7e64721255d`, with the separately built opt-in mmap loader DLL. Six tiny server requests matched 16 greedy token IDs and exact text within each three-case CPU and GPU group. The disable marker appeared only when opted in. The first CLI attempt failed on timestamp parsing, the second exited with a partial async log, and the first HTTP control kept the marker hidden at verbosity 3. The accepted control captured the JSON response and used native verbosity 4. [Loader patch](../../../experiments/llama-mmap-prefetch/README.md) · [b13016 log implementation](https://github.com/ggml-org/llama.cpp/blob/fac2b1567e5ad734819fb2d30287d7e64721255d/common/log.cpp#L464-L475)
+- One 4,096-token slot, 30 of 41 layers reported offloaded, routed experts on CPU, f16 K/V on CPU, batch and microbatch 32, six inference and six batch threads, mmap, lazy auto, no repack, automatic flash attention, text only and no draft. The actual embedded template rendered default **high**. The stopped greeting used an 8 GiB commit ceiling each for the native process and its Windows Job, plus an approximately 4.5 GiB working-set cap. The launch arguments and per-request settings are in the measurement summary.
+- Server ready in **11.016 s** from the launcher's timer, excluding checksum verification. The Job closed cleanly after both replies, and the checked System event inventory was unchanged across the run. This is a bounded trial on the current host state.
+
+| Request | Prompt tokens / reused | First stream event | First visible final | Full reply | Native decode |
+|---|---:|---:|---:|---:|---:|
+| Initial, cold slot | 29 / 0 | 8.015 s | 17.437 s | 18.000 s | 2.60 tok/s |
+| Identical repeat | 29 / 25 | 0.640 s | 8.031 s | 8.406 s | 3.35 tok/s |
+
+Both requests used temperature 0 and a 96-token cap. Each emitted 27 completion tokens including reasoning and stopped with visible `READY`. The repeat reprocessed four prompt tokens. Measured prefill went from 7.962 s cold to 0.588 s on the repeat. The full Windows page cache was uncontrolled, so cold here means a new server slot.
+
+## RAM and VRAM at 4K
+
+Native buffers reported **1,996.77 MiB** of CUDA model weights and **163.09 MiB** of CPU cache and state. CPU allocation comprised 80 MiB attention KV, 20 MiB sparse-index K and 63.09 MiB recurrent state. The 4,096 cells were allocated during context initialization, and the repeat used 25 cached tokens. A larger occupied prefix and a larger configured allocation are different measurements. This short test establishes the 4K starting allocation and small-prefix reuse. Context growth, edited-file replay and physical page residency still need the actual-input ladder. [Tensor worksheet](../../../reports/2026-12-06-qwen4-context-tensor-worksheet.json)
+
+| System measure | Admission | Worst sampled during greeting |
+|---|---:|---:|
+| Windows physical RAM available | 13.34 GiB | 8.51 GiB |
+| Available commit | 13.72 GiB | 9.63 GiB |
+| Free whole-device VRAM | 8,323 MiB | 5,914 MiB |
+| Owned process working set / private commit | Before launch | 4.50 / 4.03 GiB |
+
+The system reads include the desktop and other applications. The model's mapped size, process private commit and device-wide VRAM change measure different things. Windows includes reclaimable standby pages in available memory. Existing apps stayed open. [Storage and memory baseline](2026-12-06-resume.md)
+
+## Actual files and first workflow limit
+
+The same 4K profile made six successful read calls across three assistant tool turns. It began with AGENTS.md, then read the Copilot and Claude routers, runtime defaults, host settings and local overrides. All six decoded tool replies in the fourth serialized request matched the frozen files, including the original indentation and blank lines. Native prompt occupancy reached **1,782 tokens** without changing the configured 4K capacity.
+
+| Turn | Native prompt | Reused | Prefill | Decode | Result |
+|---|---:|---:|---:|---:|---|
+| 1 | 532 | 0 | 121.089 s | 15.141 s | AGENTS.md |
+| 2 | 772 | 570 | 48.877 s | 43.657 s | Copilot and Claude routers |
+| 3 | 1,152 | 872 | 71.557 s | 65.691 s | Runtime, host and local overrides |
+| 4 | 1,782 | Unclosed | Unclosed | Unclosed | 450 s workflow deadline before the first event for this request |
+
+There was no final response to grade for facts, citations, format or honest inventory. The three completed turns establish actual source delivery. The Job closed its owned process and the checked System history was unchanged. Minimum Windows available RAM was **6.52 GiB**, minimum available commit **7.68 GiB**, and minimum GPU free memory **5,855 MiB**. The process peaked at 4.50 GiB working set and 4.57 GiB sampled private commit. This is an API fixture. [Closed file-probe results](../../../reports/2026-12-06-qwen4-35b-q4-first-file-probe.json)
+
+## What the evidence supports
+
+This profile answers brief queries and has VRAM headroom for a matched expert-placement trial. Qwen's CPU residency and small batch keep the first load inside the measured footprint. Cold prefill was only 3.64 tok/s in this 29-token request and native decode was 2.60 tok/s. Repository work has more input, turns and output, so its actual wall time is the next decision point. A fast repeat mainly shows reuse of the identical prefix.
+
+The frozen file probe used 241.524 s of native prefill across its three completed turns and 124.489 s of decode. A short paired placement screen kept the GGUF, slot, CPU f16 cache, default high and sampling fixed. The extra weights added **432 MiB per routed layer** as projected. [Placement measurements](../../../reports/2026-12-06-qwen4-35b-q4-expert-placement.json)
+
+| Routed layers on GPU | Native CUDA weight buffer | Minimum free VRAM | Cold first visible | Repeat first visible | Cold / repeat decode |
+|---|---:|---:|---:|---:|---:|
+| 0 | 1,996.77 MiB | 5,914 MiB | 17.437 s | 8.031 s | 2.60 / 3.35 tok/s |
+| 4 | 3,724.77 MiB | 4,188 MiB | 13.984 s | 5.672 s | 3.43 / 4.84 tok/s |
+| 8 | 5,452.77 MiB | 2,386 MiB | 16.390 s | 10.359 s | 2.84 / 2.63 tok/s |
+
+Each condition produced both exact replies with the same 29 prompt and 27 completion tokens. Four GPU-routed layers had the quickest short finals in this pass. Eight used more VRAM and decoded more slowly. The matched file run then used four. The initial serialized requests were identical except for alias. Later model-generated tool turns differed, so their timing includes different token sequences. Cache placement and precision each need an independent control. Compare high with xhigh on the same frozen inputs and deadline after the baseline. The advertised 1M capacity, weight-precision alternatives and other runtimes remain separate tests.
+
+## Matched file workflow with four GPU expert layers
+
+Four layers also delivered all **six exact files**. The first three native prefills totalled **211.594 s**, versus **241.524 s** with CPU experts. Their decode took 92.449 s versus 124.489 s as output varied from 292 to 275 tokens. The fourth request reached 1,765 tokens and began reasoning about 392 s into the workflow. Neither configuration delivered a visible final by 450 s. Four made tangible progress on the same input, with no scored gain in correctness yet. At the lowest sample it left 6.57 GiB of system RAM and 3,930 MiB of VRAM free. [Matched file-probe record](../../../reports/2026-12-06-qwen4-35b-q4-experts4-file-probe.json)
+
+The next case is the frozen TTL/LRU coding question with the same four-layer condition, a 1,200 s whole-question limit and a 2,048-token cap. The separate 1,200 s file diagnostic follows if the coding Job closes as intended. It preserves the 450 s file failures in their original cohort. The executable and context experiments can reveal whether the bottleneck extends beyond the tool workflow.
+
+## Checklist before rotation
+
+| Item | Status | Evidence or next step |
+|---|---|---|
+| Identity and provenance | done | Verified all shards, embedded template, native build and six compatibility controls. |
+| Short-request qualification | done | Both exact finals, accepted timing, resource samples and owned closure. |
+| Instructions and actual files | incomplete | Both placements delivered six exact reads. Each reached the 450 s deadline without a final. The four-layer run reached reasoning for the last request. Correctness and citations are unscored. |
+| Executable coding | not-tried | The first frozen TTL/LRU case follows at four GPU expert layers. The full twelve and isolated unchanged-source grades are pending. |
+| Context and memory | incomplete | Native 4K allocation and small prefix reuse measured. Run actual token rungs with repeat, middle edit and omitted history. |
+| Precision and useful tuning | incomplete | Default high and CPU f16 KV observed; the 0/4/8 GPU expert placement screen is done. Larger contexts, other quants, cache dtypes and high/xhigh still need comparisons. |
+| Advertised strengths | not-tried | Indic and vision/video pending supported runtime. This model serves text; no native image generation credit. |
+| Live VS Code | not-tried | Owned synthetic workspace is staged. Verify serialized source, file selection, real edits and freshness in normal editor flows. |
+| Decision and reproducibility | incomplete | Provisional footprint and short reply only. Final decision follows matched source-grounded and executable work. The Q4 shards are retained. |

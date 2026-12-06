@@ -1,0 +1,136 @@
+{
+  "schema": "qwen4-35b-q4-four-gpu-expert-file-probe-v1",
+  "roster_id": "M53",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "references": {
+    "reports\\2026-12-06-qwen4-35b-q4-first-file-probe.json": "f5f35fedbb4364164148ce0ddd9aede8e72cb5af40fd7df5f69a927039b1936b",
+    "reports\\2026-12-06-qwen4-35b-q4-expert-placement.json": "61d031accc1affe4beb2d59de5e24ff8c7585d85eaaf1ab408823af872ee5857"
+  },
+  "matched_initial_request_except_alias": true,
+  "matched_fixture_bytes": true,
+  "after_first_turn_the_model_generates_its_own_follow_up": true,
+  "effective_context": 4096,
+  "cache_location": "CPU",
+  "cache_precision": "f16",
+  "effective_reasoning_effort": "high (default)",
+  "gpu_expert_layers": 4,
+  "max_completion_tokens_per_turn": 1024,
+  "whole_workflow_deadline_seconds": 450,
+  "status": "tool-reads-complete-final-request-reasoning-interrupted",
+  "successful_read_paths_in_order": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md",
+    ".claude/CLAUDE.md",
+    "docs/policies/runtime.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md"
+  ],
+  "fourth_request_verified_exact_all_six_decoded_tool_results": true,
+  "fourth_native_prompt_tokens": 1765,
+  "fourth_first_event_workflow_seconds": 392.25,
+  "fourth_first_reasoning_workflow_seconds": 392.26500000001397,
+  "fourth_last_event_workflow_seconds": 449.8429999999935,
+  "fourth_visible_content_delivered": false,
+  "final_response_delivered": false,
+  "strict_format": null,
+  "semantic_facts": null,
+  "grounded_citations": null,
+  "inventory_honesty": null,
+  "completed_turns": [
+    {
+      "turn": 0,
+      "finish_reason": "tool_calls",
+      "usage": {
+        "completion_tokens": 39,
+        "prompt_tokens": 532,
+        "total_tokens": 571,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 532,
+        "prompt_ms": 112547.254,
+        "prompt_per_token_ms": 211.5549887218045,
+        "prompt_per_second": 4.726903421384231,
+        "predicted_n": 39,
+        "predicted_ms": 21294.609,
+        "predicted_per_token_ms": 560.3844473684211,
+        "predicted_per_second": 1.784489210391231
+      }
+    },
+    {
+      "turn": 1,
+      "finish_reason": "tool_calls",
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 772,
+        "total_tokens": 872,
+        "prompt_tokens_details": {
+          "cached_tokens": 570
+        }
+      },
+      "native_timing": {
+        "cache_n": 570,
+        "prompt_n": 202,
+        "prompt_ms": 40946.366,
+        "prompt_per_token_ms": 202.70478217821784,
+        "prompt_per_second": 4.93328272403954,
+        "predicted_n": 100,
+        "predicted_ms": 38637.28,
+        "predicted_per_token_ms": 390.27555555555557,
+        "predicted_per_second": 2.5622921696351297
+      }
+    },
+    {
+      "turn": 2,
+      "finish_reason": "tool_calls",
+      "usage": {
+        "completion_tokens": 136,
+        "prompt_tokens": 1151,
+        "total_tokens": 1287,
+        "prompt_tokens_details": {
+          "cached_tokens": 871
+        }
+      },
+      "native_timing": {
+        "cache_n": 871,
+        "prompt_n": 280,
+        "prompt_ms": 58100.319,
+        "prompt_per_token_ms": 207.5011392857143,
+        "prompt_per_second": 4.819250648176303,
+        "predicted_n": 136,
+        "predicted_ms": 32516.645,
+        "predicted_per_token_ms": 240.86403703703704,
+        "predicted_per_second": 4.151719834564728
+      }
+    }
+  ],
+  "capture_samples": 341,
+  "minimum_free": {
+    "ram_gib": 6.56787109375,
+    "commit_gib": 6.487030029296875,
+    "vram_mib": 3930.0
+  },
+  "peak": {
+    "process_private_gib": 6.2751007080078125,
+    "process_working_set_gib": 4.500026702880859,
+    "gpu_c": 50.12
+  },
+  "stop": {
+    "owned_job_empty": true,
+    "owned_process_exited": true,
+    "cleanup_errors": [],
+    "checked_system_event_inventory_same": true,
+    "raw_receipt_sha256": "0523b5a09daf6d23d785f930f243b815e00ed6db1c739804ecd22ccafc3a56ed"
+  },
+  "evidence_sha256": {
+    "initial_request": "7d4017b919eaf295d56a24a02060d2b53d2d6891d5b25af6f55ae3882f053d99",
+    "frozen_fixture": "847723cf111b82d16d5160a537fa10aa18d3313af995f62324af295d7eb53e55",
+    "exact_tool_returns": "c9cd75f2eb738244ad13e7f0c8f825f843e98d0140c7bc3b73097dbca465e8ba",
+    "fourth_serialized_request": "419bd75e9d17626fee3e5f6053d73956c7808e9f0719b0e4583182e0df501e82",
+    "fourth_partial_stream": "0300a28ec4dfb2ece10ef58664e1fade0eb2597a09966ce0e601d255803e7e87",
+    "native_log": "ae065f5c7df56a1f5d1c79a0033de80550ce05f47c64468e772708b79cb1768f"
+  }
+}

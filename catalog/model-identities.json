@@ -1,6 +1,6 @@
 {
   "schema": "local-coding-lab-model-identities-v1",
-  "review_date": "2026-12-05",
+  "review_date": "2026-12-06",
   "scope": "Conservative trained-checkpoint identity audit; configuration counts and full benchmark completion are separate.",
   "policy": [
     "Quantization cache type placement runtime engine and effort variations never add a trained model identity.",
@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 30,
+  "declared_observed_identity_count": 31,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1107,6 +1107,52 @@
       "model_report": "docs/tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md",
       "checklist_complete": false,
       "checklist_reference": "docs/model-research/2026-12-03/fifty-model-campaign.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "Qwen/Qwen4-35B-A3B",
+      "display_name": "Qwen4-35B-A3B Q4_K_M; first 4K qualification",
+      "stage": "response_observed",
+      "artifact_sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+      "evidence_reference": "reports/2026-12-06-qwen4-35b-q4-first-qualification.json",
+      "evidence_sha256": "0e75eecaef74d14105120b75abdf4dfd5e5a6820936598ff3c722612c2704929",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Two completed native greetings from the full three-shard pinned set. The single artifact hash anchors the entry; all shard hashes appear in tested_artifact.",
+      "source": {
+        "repo": "Qwen/Qwen4-35B-A3B",
+        "revision": "849378c8db0d4537b7c6731738147378729d8920",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/849378c8db0d4537b7c6731738147378729d8920",
+        "license": "apache-2.0",
+        "architecture": "qwen4exp (GGUF); qwen4_moe (publisher)",
+        "scope": "Pinned publisher metadata; local response from the independently verified GGUF set."
+      },
+      "tested_artifact": {
+        "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+        "revision": "d41263c4956a3c8eaec6b6f3b7139b0f82fb7f2e",
+        "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF/tree/d41263c4956a3c8eaec6b6f3b7139b0f82fb7f2e",
+        "files": [
+          {
+            "filename": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+            "bytes": 10948032,
+            "expected_sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c"
+          },
+          {
+            "filename": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+            "bytes": 27989660224,
+            "expected_sha256": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634"
+          },
+          {
+            "filename": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+            "bytes": 4897230240,
+            "expected_sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7"
+          }
+        ],
+        "total_bytes": 32897838496,
+        "scope": "All three Q4_K_M shards fully verified and used for observed inference."
+      },
+      "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md",
       "checklist_status": "incomplete"
     }
   ],

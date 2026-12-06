@@ -1,0 +1,298 @@
+{
+  "schema": "qwen4-35b-q4-initial-qualification-v1",
+  "scope": "First two synthetic greetings with the same single 4K slot. No coding or long-context score.",
+  "roster_id": "M53",
+  "trained_checkpoint_id": "Qwen/Qwen4-35B-A3B",
+  "publisher_revision": "849378c8db0d4537b7c6731738147378729d8920",
+  "artifact": {
+    "id": "ggml-org/Qwen4-35B-A3B-GGUF",
+    "revision": "d41263c4956a3c8eaec6b6f3b7139b0f82fb7f2e",
+    "files": [
+      {
+        "filename": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+        "bytes": 10948032,
+        "sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c"
+      },
+      {
+        "filename": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+        "bytes": 27989660224,
+        "sha256": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634"
+      },
+      {
+        "filename": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+        "bytes": 4897230240,
+        "sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7"
+      }
+    ]
+  },
+  "transfer": {
+    "total_bytes": 32897838496,
+    "verification_completed_utc": "2026-12-06T10:13:29.052235+00:00",
+    "free_on_e_bytes_at_completion": 16205045760,
+    "full_receipt_sha256": "3ba32840370411a54406178a01b7dd51683e9d44a270ce0eba4277b61d65ebef"
+  },
+  "runtime": {
+    "tag": "b13016",
+    "source": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+    "build": "Windows x64 CUDA 12.4 opt-in DLL",
+    "variant_dll_sha256": "1e0a094d41dd4a166622545f4f67d68b836e688de1338928831c988b914eec16",
+    "complete_file_manifest_sha256": "1a99f68a0d56a33dec03c5a14bd90d53c366e07571be69d50ec461160b525733",
+    "opt_in": {
+      "LLAMA_LAB_NO_MMAP_PREFETCH": "1"
+    },
+    "tiny_control_summary_sha256": "baca08f0700b815860f46b711ac5049c25e6ac8f5aa986d67ec12818704fd7a7",
+    "tiny_controls": [
+      {
+        "case": "cpu-stock",
+        "native_cuda_device_logged": false,
+        "prefetch_disabled_marker": false,
+        "output_tokens": 16,
+        "token_vector_sha256": "d4e788d3ef485c3c1fc9d71c2edf85deb4aa361c3b8f43120febaef8ccc52065",
+        "content_sha256": "c6c0c9e256c6abcab91a8046283fc675661319a981004d26daa2ff1cf54c6c7c",
+        "response_sha256": "37db71209f4962936460ddbb4826e9ae120a709003ba09663a1225a4c15d2174",
+        "receipt_sha256": "9a9a844c74c35780f0cc1996ef330c775c660eddf85a8ec0b010995612f1b84b",
+        "native_log_sha256": "df55ecddac9880a20afc68ded82c0ad4d7aaebc930ab49052df8426e1892e486"
+      },
+      {
+        "case": "cpu-variant_default",
+        "native_cuda_device_logged": false,
+        "prefetch_disabled_marker": false,
+        "output_tokens": 16,
+        "token_vector_sha256": "d4e788d3ef485c3c1fc9d71c2edf85deb4aa361c3b8f43120febaef8ccc52065",
+        "content_sha256": "c6c0c9e256c6abcab91a8046283fc675661319a981004d26daa2ff1cf54c6c7c",
+        "response_sha256": "27de9237e5fec62a913179b51477416db97d2bb8212b81e14591abdc80bb8855",
+        "receipt_sha256": "8b1605f7c4cb0446bd4512da9f8999515bb37a85c2cff4cd9882cb212d0f96e9",
+        "native_log_sha256": "f2d19202372ed4bf781b06cc4bf9a7d7cb647f153b5869797331e807bffb2a98"
+      },
+      {
+        "case": "cpu-variant_optin",
+        "native_cuda_device_logged": false,
+        "prefetch_disabled_marker": true,
+        "output_tokens": 16,
+        "token_vector_sha256": "d4e788d3ef485c3c1fc9d71c2edf85deb4aa361c3b8f43120febaef8ccc52065",
+        "content_sha256": "c6c0c9e256c6abcab91a8046283fc675661319a981004d26daa2ff1cf54c6c7c",
+        "response_sha256": "80bd836be4c25f90b04bc36a343c35d6ef3f009403514e484869bede6c4e30ce",
+        "receipt_sha256": "2cc29605afe8f5575ac9707344eeacf8ee8de838e2cf9d203cfc252262f6cba7",
+        "native_log_sha256": "daaecb06d80d3093b5ce4c3f011e23f8bb06be1b53576f9708932fb95c2ecaea"
+      },
+      {
+        "case": "gpu-stock",
+        "native_cuda_device_logged": true,
+        "prefetch_disabled_marker": false,
+        "output_tokens": 16,
+        "token_vector_sha256": "d4e788d3ef485c3c1fc9d71c2edf85deb4aa361c3b8f43120febaef8ccc52065",
+        "content_sha256": "c6c0c9e256c6abcab91a8046283fc675661319a981004d26daa2ff1cf54c6c7c",
+        "response_sha256": "c759fcd30f0ccdd8a68a27f1e5e20b6fbadef1ff69a37ac2fd9d2847420e0eb3",
+        "receipt_sha256": "93d009006471ed65f092af756b63f0cb76abc097c3262d1157925e85552f39c3",
+        "native_log_sha256": "2365b00f87ddf7f7343983804ba3d035ef90fa3bb1f574be622f9959cd7d689f"
+      },
+      {
+        "case": "gpu-variant_default",
+        "native_cuda_device_logged": true,
+        "prefetch_disabled_marker": false,
+        "output_tokens": 16,
+        "token_vector_sha256": "d4e788d3ef485c3c1fc9d71c2edf85deb4aa361c3b8f43120febaef8ccc52065",
+        "content_sha256": "c6c0c9e256c6abcab91a8046283fc675661319a981004d26daa2ff1cf54c6c7c",
+        "response_sha256": "4d37add1b5bf218a5f293bdb94907e9138ac1166c58cdb2d7f78d0cd3660af1a",
+        "receipt_sha256": "f219dd5e21dca41e3febfb95ca1713a4513c7aaa9842f9d559b1c1920e62ec59",
+        "native_log_sha256": "91ace0b89d9928b0ba82ec3d33a9f64839c4e52bdce8ee78571f62d511c383bc"
+      },
+      {
+        "case": "gpu-variant_optin",
+        "native_cuda_device_logged": true,
+        "prefetch_disabled_marker": true,
+        "output_tokens": 16,
+        "token_vector_sha256": "d4e788d3ef485c3c1fc9d71c2edf85deb4aa361c3b8f43120febaef8ccc52065",
+        "content_sha256": "c6c0c9e256c6abcab91a8046283fc675661319a981004d26daa2ff1cf54c6c7c",
+        "response_sha256": "3f4c6f77740515bbecc0bec7bc3e7f63067e2ef4e003b03976b363e39b336029",
+        "receipt_sha256": "6b7b16857bc49a2442aba450663e924336b55544c391ba521183b7e59aa9eb29",
+        "native_log_sha256": "52a6ceff3250b5578f526dbed432c82d668a19fe95db2ae4bdcbc0837e896ba1"
+      }
+    ],
+    "prior_attempts": [
+      {
+        "outcome": "Bare-marker extractor rejected a valid timestamped completion",
+        "native_log_sha256": "bde0196d45fa7b626dbc7e6abaa1f45f53a3150699266463757b10987a1cb292"
+      },
+      {
+        "outcome": "Second fast CLI process exited with a partial asynchronous log",
+        "native_log_sha256": "210f97b635ad3db0b906aaed6cc3392b4391ac70ebb79515d1bdf2582bcdea6d"
+      },
+      {
+        "outcome": "Three CPU HTTP completions were recorded; verbosity 3 hid the opt-in loader marker",
+        "native_log_sha256": "b25bb4823594ef7d672d55218210df40c7b7aee8011ae6e3e304f90c3b180ee0"
+      }
+    ]
+  },
+  "effective_launch_arguments": [
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-qwen4-35b-ggml-q4km-4k",
+    "--device",
+    "CUDA0",
+    "--gpu-layers",
+    "30",
+    "--cpu-moe",
+    "--ctx-size",
+    "4096",
+    "--parallel",
+    "1",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--threads",
+    "6",
+    "--threads-batch",
+    "6",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-kv-offload",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--flash-attn",
+    "auto",
+    "--spec-type",
+    "none",
+    "--no-mmproj",
+    "--jinja",
+    "--verbose"
+  ],
+  "template_sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+  "effective_reasoning_effort": "high (template default, live verified)",
+  "prompt": "Hi. Reply with exactly READY.",
+  "sampling_and_limits": {
+    "cache_prompt": true,
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "max_tokens": 96,
+    "temperature": 0.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0,
+    "seed": 73
+  },
+  "health_seconds_from_launcher_timer": 11.01600000000326,
+  "qualification": {
+    "cold": {
+      "final": "READY",
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 29,
+        "total_tokens": 56,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "wall_seconds": 18.0,
+        "finish_reason": "stop",
+        "first_event_seconds": 8.01500000001397,
+        "first_content_seconds": 17.437000000005355,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 29,
+        "prompt_ms": 7962.197,
+        "prompt_per_token_ms": 274.5585172413793,
+        "prompt_per_second": 3.6422108119153545,
+        "predicted_n": 27,
+        "predicted_ms": 9983.417,
+        "predicted_per_token_ms": 383.9775769230769,
+        "predicted_per_second": 2.604318741769476
+      },
+      "response_sha256": "e3e1c77a5fc84c6cf135a0ae0cb85d3a24ab71b75ed0b04cfa8a3690183290a3"
+    },
+    "repeat": {
+      "final": "READY",
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 29,
+        "total_tokens": 56,
+        "prompt_tokens_details": {
+          "cached_tokens": 25
+        }
+      },
+      "timing": {
+        "wall_seconds": 8.405999999988126,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.639999999984866,
+        "first_content_seconds": 8.030999999988126,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 25,
+        "prompt_n": 4,
+        "prompt_ms": 587.659,
+        "prompt_per_token_ms": 146.91475,
+        "prompt_per_second": 6.806668493122713,
+        "predicted_n": 27,
+        "predicted_ms": 7761.301,
+        "predicted_per_token_ms": 298.5115769230769,
+        "predicted_per_second": 3.349953828617135
+      },
+      "response_sha256": "8f3c6abe33c7dbb9427206643d60df2440c5cfd3640241cf93f8a7093b2403dc"
+    }
+  },
+  "buffers_mib": {
+    "cuda0_model": 1996.77,
+    "cpu_attention_kv": 80.0,
+    "cpu_sparse_index_k_only": 20.0,
+    "cpu_recurrent": 63.09,
+    "reported_cache_and_state_total": 163.09
+  },
+  "admission_snapshot": {
+    "time": 1796552483.1594634,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 13.344776153564453,
+    "commit_limit_gib": 94.26077651977539,
+    "commit_available_gib": 13.721160888671875,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 8323.0,
+    "gpu_c": 43.09,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "working_set_limit_gib": 4.5,
+  "sampled_minimum": {
+    "ram_free_gib": 8.509658813476562,
+    "commit_available_gib": 9.626956939697266,
+    "vram_free_mib": 5914.0
+  },
+  "sampled_maximum": {
+    "gpu_c": 45.88,
+    "process_working_set_gib": 4.500022888183594,
+    "process_private_gib": 4.0323333740234375
+  },
+  "capture_samples": 29,
+  "closure": {
+    "stop_reason": "qualification-complete",
+    "declared_job_seconds": 600,
+    "process_and_job_commit_limits_bytes": {
+      "flags": 8968,
+      "process_bytes": 8589934592,
+      "job_bytes": 8589934592,
+      "active_process_limit": 1
+    },
+    "owned_process_exited": true,
+    "owned_job_empty": true,
+    "cleanup_errors": [],
+    "retained_event_inventory_same_before_after": true,
+    "event_query_after_sha256": "bf5cfe9c98c4c66258eb50a50e2c99063056cc4b8d0c568943119f25de9fc17c",
+    "receipt_sha256": "9f3ede8198abae7fa33cf110783548694cbbca73a4071720eeab3f82b4a884d3",
+    "native_log_sha256": "483749e7ebed48408a806ff1e82d6b2f59113fb120322c2c45c1bdd712079187",
+    "source_sha256": "d15a0f2f86b8b6cb9cfadeeab7d76693f0a61f46c7ce341cbe3c6b0e977fafd0"
+  }
+}

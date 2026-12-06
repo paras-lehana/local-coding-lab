@@ -1,8 +1,8 @@
 # Local Coding Lab
 
-**6 December:** Qwen4 acquisition has started after freeing 35.04 GiB on E. The [resumed experiment](docs/tasks/2026-12-05-qwen4-35b-plan/2026-12-06-resume.md) records the Flash shard retirement, memory baseline and separate CUDA runtime checks.
+**6 December:** [Qwen4-35B-A3B Q4_K_M](docs/tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md) verified all 32.90 GB and answered both requests. First visible text took 17.44 s in a cold slot and 8.03 s on repeat, after an 11.02 s startup. CPU cache and state allocated 163.09 MiB at 4K. The first file workflow read all six files but reached its deadline before a final. Coding and the context ladder are pending. Coverage is 31 observed identities of 54 targets.
 
-**Next experiment, 5 December:** [Qwen4 comparison plan](docs/tasks/2026-12-05-qwen4-35b-plan/plan.md). The exact 32.90 GB Q4 release is verified and queued for the Windows RTX 3080. The plan includes the Flash-Next comparison, a Bonsai 2.5 follow-up and the exact Gemma stopping point. Execution is paused for the owner's model switch.
+**Next experiment, 5 December:** [Qwen4 comparison plan](docs/tasks/2026-12-05-qwen4-35b-plan/plan.md). The exact 32.90 GB Q4 release is verified and queued for the Windows RTX 3080. The plan includes the Flash-Next comparison, a Bonsai 2.5 follow-up and the exact Gemma stopping point. This preserves the planning-stage schedule. Execution resumed on 6 December.
 
 Latest finite cache result: [Qwen3-8B GPUq4/29K replay](reports/2026-12-05-qwen3-8b-q4-ws4p5-gpuq4kv-context29k-replay.json)
 passes exact supplied facts/citations, middle update and omission checks.
