@@ -1,5 +1,17 @@
 # Current model comparison
 
+## Linked instruction files across local models
+
+These completed runs used identical frozen questions, source fingerprints and the same nine-fact/eight-citation rubric. They represent separately tuned local deployments with different templates, runtimes and controls.
+
+| Deployment | Required files read | Typed facts | Grounded citations | Strict schema | Whole workflow |
+|---|---:|---:|---:|---|---:|
+| [Qwen4-35B-A3B Q4, high with 512 reasoning tokens](../reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json) | 6/6 | 9/9 | 8/8 | Pass | 832.016 s |
+| [Qwen3.5-9B Q4, reasoning off](../reports/2026-12-03-qwen35-9b-q4-file-probe.json) | 6/6 | 9/9 | 7/8 | Pass | 346.110 s |
+| [Dhir-5B-A1.7B Q4, CPU](../reports/2026-12-03-dhir5-q4-file-probe.json) | 1/6 | 1/9 | 0/8 | Fail | 19.968 s |
+
+Qwen3.5-9B got every fact right and was more than twice as fast. It missed the supporting citation for the cache-deletion permission, which matters when relying on repository instructions to justify a file operation. Qwen4 is the strongest source-grounding result in this comparison. Keep Qwen3.5-9B available as a smaller quality reference while evaluating Qwen4. Flash-Next still needs this exact tool-delivered fixture for a head-to-head score. [Flash-Next model record](tasks/2026-10-26-flash-next/2026-10-26-flash-next-v0.10.0.md)
+
 **6 December. Qwen4 Windows working set.** At the same 4K CPU f16 and four GPU expert layers, 5.5 GiB resident ceiling improved cold/repeat/edit to 179.781/52.766/188.234 s. The answers matched the 4.5 GiB condition byte for byte. This case shows a benefit from the larger process working set alongside the separate cache results. [Working-set comparison](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16-ws55.json)
 
 **6 December. Qwen4 isolated TTL/LRU behavior.** The complete Python answer failed the source-only contract because of a Markdown fence. The unchanged evaluator stopped at the `numbers` import safety screen. A separate isolated diagnostic allowed that one standard-library import and passed all 34 behavior checks with the original inner code. The remaining eleven tasks and wider coding comparison stay open. [Isolated result](../reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072-isolated.json)
