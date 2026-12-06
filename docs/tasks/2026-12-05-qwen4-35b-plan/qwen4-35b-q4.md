@@ -85,7 +85,7 @@ All four cases completed in the same 4K slot. The first three delivered strict J
 
 The cold and repeat finals were byte-identical. The edited prompt shared **430 native tokens** with the original, but the server restored the earlier **13-token recurrent checkpoint** and recomputed 1,027 tokens. In the identical repeat it restored the 1,036-token checkpoint. The active allocation was 80 MiB attention KV, 20 MiB sparse-index KV and 63.09 MiB recurrent state on CPU. The restored state records showed 63.094 MiB per checkpoint. Minimum available RAM was **5.42 GiB**, commit **3.87 GiB** and VRAM **3,847 MiB**. The process peaked at **6.45 GiB private commit** with the 4.5 GiB working-set ceiling. These are measured request and process counters. They do not establish physical page residency per buffer or accuracy in a larger window. [Calibrated context result](../../../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16.json)
 
-The remaining matched 1K cache conditions are queued after the file reasoning test. Compare forced CPU and offload-requested placement with f16 and q8_0. Measure actual placement for attention, sparse-index and recurrent buffers separately, since offloading can leave some layers on CPU. Larger measured input rungs follow. The separate 512-token file workflow finished before the cache matrix. It kept default high, the 1,200 s workflow deadline and the 1,024-token output budget. Low and xhigh effort settings still need matched trials. A whole task remains incomplete until its original answer and isolated behavior checks can be reviewed.
+The matched mixed-placement f16 replay has finished. The remaining q8_0 arms follow. Compare forced CPU and offload-requested placement with f16 and q8_0. Measure actual placement for attention, sparse-index and recurrent buffers separately, since offloading can leave some layers on CPU. Larger measured input rungs follow. The separate 512-token file workflow finished before the cache matrix. It kept default high, the 1,200 s workflow deadline and the 1,024-token output budget. Low and xhigh effort settings still need matched trials. A whole task remains incomplete until its original answer and isolated behavior checks can be reviewed.
 
 ## Reasoning ceiling and the linked instruction files
 
@@ -100,6 +100,25 @@ Both trials used the same four GPU expert layers, CPU f16 KV, 4K single slot, de
 
 For this task, the lower ceiling left enough output for a usable answer and brought visible text forward by **178.125 s**. It is the current Qwen4 setting to use for the next matched file test. The first visible text still took **12 min 40 s** on this instruction-heavy request. Changed-file recovery across tool turns, executable coding comparisons, larger context and editor delivery determine whether the setting is suitable for regular work.
 
+## Matched cache placement at f16
+
+Switching from forced CPU cache to offload-requested f16 preserved **all four exact final answer bodies**. The model again returned 7/7 facts and 6/6 source mappings in each populated request, refreshed the edited value, and returned `UNKNOWN` when history was omitted. Every compared request matched the original payload and rendered token IDs. [Reviewed f16 placement pair](../../../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-f16.json)
+
+| Fixture case | Reused tokens in both profiles | CPU f16 | Offload-requested f16 |
+|---|---:|---:|---:|
+| Cold | 0 | 299.954 s | 233.031 s |
+| Exact repeat | 1,036 | 72.172 s | 48.437 s |
+| Middle edit | 13 | 239.204 s | 218.547 s |
+| Omitted history | 0 | 16.140 s | 17.203 s |
+
+| Native arena at 4K | CPU-only placement | CPU with offload | CUDA0 with offload |
+|---|---:|---:|---:|
+| Attention KV, f16 | 80.00 MiB | 16.00 MiB | 64.00 MiB |
+| Sparse-index K, f16 | 20.00 MiB | 4.00 MiB | 16.00 MiB |
+| Recurrent state, f32 | 63.09 MiB | 19.12 MiB | 43.97 MiB |
+
+The offload condition left at least **7.77 GiB available RAM**, **6.03 GiB available commit** and **3,707 MiB VRAM** free. The owned process peaked at **6.45 GiB private commit** with the same **4.5 GiB working-set ceiling** and closed normally. Host memory before launch differed between runs. The arena totals measure allocation, while the available-RAM counters also reflect other applications and reclaimable pages. The next comparisons keep the prompt and 4K slot fixed and change q8_0 support or placement. A larger *occupied* prompt inside the same slot and a larger *configured* slot are separate memory measurements.
+
 ## Checklist before rotation
 
 | Item | Status | Evidence or next step |
@@ -108,7 +127,7 @@ For this task, the lower ceiling left enough output for a usable answer and brou
 | Short-request qualification | done | Both exact finals, accepted timing, resource samples and owned closure. |
 | Instructions and actual files | incomplete | The two 450 s controls timed out and the uncapped 1,200 s control clipped. The matched 512 reasoning-token run passed 9/9 facts and 8/8 citations with all six required files. Changed-file tool recovery and editor delivery stay open. |
 | Executable coding | incomplete | The TTL/LRU case hit 2,048 output tokens mid-statement. The matched 3,072-token retry delivered the whole Python block and failed the source-only format. Its isolated grade is queued. The other eleven frozen coding questions are scheduled as separate, bounded requests after the cache and residency runs. |
-| Context and memory | incomplete | 4K allocation and all four 1K replay cases measured, with strict typed retrieval, edited value and omission passing. Larger input rungs and the cache-placement comparison remain pending. |
+| Context and memory | incomplete | 4K allocation and all four 1K replay cases measured, with strict typed retrieval, edited value and omission passing. Mixed CPU/CUDA f16 retained four exact final bodies. Larger input rungs and both q8_0 cache conditions remain open. |
 | Precision and useful tuning | incomplete | Default high and CPU f16 KV observed; the 0/4/8 GPU expert placement screen is done. Larger contexts, other quants, cache dtypes and high/xhigh still need comparisons. |
 | Advertised strengths | not-tried | Indic and vision/video pending supported runtime. This model serves text; no native image generation credit. |
 | Live VS Code | not-tried | Owned synthetic workspace is staged. Verify serialized source, file selection, real edits and freshness in normal editor flows. |

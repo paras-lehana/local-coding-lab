@@ -84,12 +84,12 @@ The Q4 transfer left approximately 15.09 GiB on E. Under the existing 12.5 GiB r
 
 ## Resume order after the 1K replay
 
-The 4K CPU-f16 baseline is complete. Its 1,040-token replay passed the strict facts, citations and changed-value checks. The matched file diagnostic with a 512-token reasoning ceiling then passed strict JSON, 9/9 facts and 8/8 grounded citations. The offload-requested f16 arm has taken the next native slot. [Matched file result](../../../reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json) and [Measured replay](../../../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16.json)
+The 4K CPU-f16 baseline is complete. Its 1,040-token replay passed the strict facts, citations and changed-value checks. The matched file diagnostic with a 512-token reasoning ceiling then passed strict JSON, 9/9 facts and 8/8 grounded citations. The f16 placement pair then preserved all four original final answers. The offload-requested q8_0 arm follows. [f16 placement](../../../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-f16.json) [Matched file result](../../../reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json) and [Measured replay](../../../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16.json)
 
 | Order | Condition | Completion and next decision |
 |---|---|---|
 | 1 | Linked files, default high, reasoning ceiling 512, output cap 1,024 per turn, 1,200 s workflow | Complete. One extra runtime-policy read, six required files, exact inventory, 9/9 facts and 8/8 citations. First visible at 760.359 s, natural stop at 832.016 s. |
-| 2 | Same 1K payloads, offload-requested f16, offload-requested q8, forced-CPU q8 | Record actual native buffers, placement, calibrated counts, changed fact and cited paths. Stop on a new resource or hardware failure and preserve completed arms. |
+| 2 | Same 1K payloads, offload-requested f16, offload-requested q8, forced-CPU q8 | f16 placement complete with exact answers and measured CPU/CUDA allocation. The q8 arms retain the same checks and record any rejected dtype or placement. |
 | 3 | Already collected TTL/LRU source and canonical ledger preview | Apply the original isolated grade. Keep any narrowly authorized inner-code diagnostic in a separate row. Verify the ledger preview preserves existing attempts before adoption. |
 | 4 | Original CPU f16 condition with a 5.5 GiB working-set ceiling and fresh 10 GiB available-RAM gate | Compare with 4.5 GiB using the same one-slot inputs. Save measured host RAM, commit and VRAM along with prefill and answers. |
 | 5 | Other eleven frozen coding tasks, one fresh native Job each | Keep high, 4K CPU f16, four GPU-routed layers, temperature 0, seed 73, 3,072 output tokens and 1,200 s per case. Record exact prompt-fit rejections, output limits and deadlines without a score. Review complete candidates before isolated execution. |

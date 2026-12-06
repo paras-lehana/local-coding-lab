@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**6 December. Cache placement review.** Reviewed all four stopped f16 offload requests against the original calibrated input and final text. Verified native mixed CPU/CUDA allocation, exact changed fact and omission, and the owned stop. The matched TTL/LRU reasoning512 request was prepared with the same 3,072-token output cap as the completed control. Its native run remains pending. [f16 cache evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-f16.json)
+
 **6 December. Reviewed the complete capped Qwen4 file answer.** Verified exact initial HTTP bytes after removing the single budget field, all seven serialized tool deliveries, native budget logging, final SSE, strict rubric scores and deliberate owned process closure. The raw answer and tool logs remain in ignored local data. [Reviewed file evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json)
 
 **6 December. Continued the remaining coding coverage.** Checked the file diagnostic's serialized first request against the uncapped run and confirmed the native server logged the 512-token ceiling. Verified the frozen question list and armed a single-engine queue for the other eleven coding tasks after the cache and residency controls. Each task has the same output and wall limits as the complete TTL/LRU retry. Request completion and isolated correctness remain separate. [Resume order](tasks/2026-12-05-qwen4-35b-plan/plan.md#resume-order-after-the-1k-replay)
