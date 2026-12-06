@@ -1,5 +1,18 @@
 # Current model comparison
 
+## TTL/LRU across local models
+
+All rows use the frozen TTL/LRU task and its 34 behavior checks. The documented runtime, placement, effort and output limits differ by deployment.
+
+| Deployment | Isolated behavior checks | Raw source-only format | Whole request |
+|---|---:|---|---:|
+| [Qwen3.5-4B Q6, GPU33 and thinking off](../reports/2026-12-03-qwen35-4b-q6-gpu33-cpu4-full12.json) | 34/34 on extracted code | Fence | 18.250 s |
+| [Qwen3-8B Q4, native thinking on](../reports/2026-12-05-qwen3-8b-q4-gpu37-12k-native-on-ttl.json) | 34/34 | Fence | 66.796 s |
+| [Qwen3-8B Q4, same deployment with a 2,048 thinking-token ceiling](../reports/2026-12-05-qwen3-8b-q4-thinking-budget2048-ttl.json) | 5/34 | Fence | 24.906 s |
+| [Qwen4-35B-A3B Q4, high with 3,072 total output tokens](../reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072-isolated.json) | 34/34 in the separate one-import diagnostic | Fence | 1,012.422 s |
+
+A compact model can solve this isolated backend task correctly. The matched Qwen3-8B pair lost behavior checks when thinking was capped. Qwen4's 512-token ceiling helped the linked-file workflow. Its own capped TTL/LRU replay is queued to test the effect on code directly.
+
 **6 December. Qwen4 dependency ordering.** Complete answer in 216.625 s, compared with 649.734 s for the interval task in the same profile. Both use Markdown fences, as did TTL/LRU. The tasks have separate frozen behavior checks and those two behavior grades remain queued. [DAG delivery evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-dag3072.json)
 
 **6 December. Qwen4 interval coding.** The second completed frozen code answer also used a Python fence. The 3,072-token high-effort condition delivered the full response at 649.734 s. This establishes a second source-only format failure. Its 105 isolated behaviors remain pending. [Interval evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-intervals3072.json)
