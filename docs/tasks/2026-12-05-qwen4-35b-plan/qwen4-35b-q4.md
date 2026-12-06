@@ -78,6 +78,10 @@ The first case in the eleven-question queue reached a natural stop with **2,295 
 
 Dependency ordering reached a natural stop at **216.625 s** with 108 actual input tokens and 717 output tokens. Visible code began at **101.032 s**. The full candidate uses a min-heap with topological sorting and a cycle check. Its Markdown fence makes this the third raw source-only formatting failure. The isolated run retains the original candidate for all 64 behavior checks. [Dependency ordering evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-dag3072.json)
 
+## Frozen streaming CSV
+
+At default high, the streaming parser question hit the **3,072-token output limit** after **767.266 s**. The prompt occupied 179 tokens. The collected response contained **zero visible code bytes**, so syntax, formatting and behavior remain unscored. The owned process closed normally and the checked event inventory matched. A separate 512-token reasoning-ceiling retry with the same 4K slot, output allowance and deadline is armed after isolated grading. [CSV output-limit evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-csv_stream3072.json)
+
 ## 1K context replay on CPU f16 cache
 
 All four cases completed in the same 4K slot. The first three delivered strict JSON with **7/7 typed facts and 6/6 exact source mappings** each. The middle edit returned the new value. With prior input omitted, the model returned exactly `UNKNOWN`.
@@ -150,7 +154,7 @@ The 5.5 GiB arm started with 13.20 GiB available RAM and observed a 6.53 GiB min
 
 The higher resident ceiling had the largest cold benefit among these 4K runs. Mixed q8_0 at 4.5 GiB remained faster on the exact repeat. Pair mixed q8_0 with the 5.5 GiB ceiling after the already armed coding and capacity checks. Keep the lower-ceiling condition for matched coding comparisons until the combined setting has measured quality and RAM headroom.
 
-The standalone coverage table records the first 29 verified settings and outcomes. This new working-set pair is sealed above. [Configuration table](../../../reports/2026-12-06-qwen4-35b-coverage/README.md)
+The standalone coverage table records 36 verified settings and outcomes, including both working-set arms and the unscored CSV output limit. [Configuration table](../../../reports/2026-12-06-qwen4-35b-coverage/README.md)
 
 ## Checklist before rotation
 
@@ -159,7 +163,7 @@ The standalone coverage table records the first 29 verified settings and outcome
 | Identity and provenance | done | Verified all shards, embedded template, native build and six compatibility controls. |
 | Short-request qualification | done | Both exact finals, accepted timing, resource samples and owned closure. |
 | Instructions and actual files | incomplete | The two 450 s controls timed out and the uncapped 1,200 s control clipped. The matched 512 reasoning-token run passed 9/9 facts and 8/8 citations with all six required files. Changed-file tool recovery and editor delivery stay open. |
-| Executable coding | incomplete | The TTL/LRU case hit 2,048 output tokens mid-statement. The matched 3,072-token retry delivered the whole Python block and failed the source-only format. The original frozen grader screened the import. The explicitly modified inner-code grader passed 34/34. The interval response also finished and failed source-only formatting. Its isolated behavior checks are queued. Dependency ordering also finished with the same formatting failure and has 64 queued behavior checks. Streaming CSV is the next question. |
+| Executable coding | incomplete | The TTL/LRU case hit 2,048 output tokens mid-statement. The matched 3,072-token retry delivered the whole Python block and failed the source-only format. The original frozen grader screened the import. The explicitly modified inner-code grader passed 34/34. The interval response also finished and failed source-only formatting. Its isolated behavior checks are queued. Dependency ordering also finished with the same formatting failure and has 64 queued behavior checks. Streaming CSV hit its output limit with no visible code. Scheduling is the next question. |
 | Context and memory | incomplete | 4K allocation and all four 1K replay cases measured, with strict typed retrieval, edited value and omission passing. Mixed CPU/CUDA f16 retained four exact final bodies. Mixed q8_0 preserved those same finals with lower cache allocation. Forced-CPU q8_0 also preserved all four finals. Larger input and capacity trials remain open. |
 | Precision and useful tuning | incomplete | Default high and CPU f16 KV observed; the 0/4/8 GPU expert placement screen is done. Larger contexts, other quants, cache dtypes and high/xhigh still need comparisons. |
 | Advertised strengths | not-tried | Indic and vision/video pending supported runtime. This model serves text; no native image generation credit. |

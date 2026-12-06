@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**6 December. Qwen4 streaming CSV reached its output cap.** The original high-effort response stopped at 3,072 generated tokens after 767.266 s, with zero visible code bytes. Its behavior remains unscored. Scheduling is live and the matched CSV reasoning512 control is queued after isolated grading. [CSV delivery evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-csv_stream3072.json)
+
 **6 December. Qwen4 dependency ordering completed.** The model delivered the full 717-token response in 216.625 s. Its fence failed source-only format. All 64 behavior checks are queued on the reviewed original bytes. Streaming CSV is next under the fixed coding profile. [Dependency ordering result](../reports/2026-12-06-qwen4-35b-q4-experts4-dag3072.json)
 
 **6 December. Qwen4 interval subtraction completed.** Default-high Qwen4 finished in 649.734 s after 2,295 output tokens. The first visible Python appeared at 402.703 s. Its raw Markdown fence fails the requested source-only form. The unchanged answer awaits the 105 frozen behavior checks after the native queue. The next live task is dependency ordering. [Interval record](../reports/2026-12-06-qwen4-35b-q4-experts4-intervals3072.json)

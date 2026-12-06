@@ -1,5 +1,7 @@
 # Current model comparison
 
+**6 December. Qwen4 streaming CSV.** The same high-effort coding profile produced 3,072 tokens without visible code and reached its output cap in 767.266 s. The dependency-order task had already finished under the same allowance. The matched CSV retry changes only the reasoning ceiling. [CSV outcome](../reports/2026-12-06-qwen4-35b-q4-experts4-csv_stream3072.json)
+
 ## TTL/LRU across local models
 
 All rows use the frozen TTL/LRU task and its 34 behavior checks. The documented runtime, placement, effort and output limits differ by deployment.

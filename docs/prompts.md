@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**6 December. Recorded the reason-only CSV result.** Verified the frozen request, native output-limit stop and empty visible code. Armed the matched reasoning512 retry, then refreshed the standalone coverage table with seven additions and all 29 previous CSV rows preserved. [CSV evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-csv_stream3072.json)
+
 **6 December. Reviewed dependency-ordering delivery.** Verified the terminal response, request length, exact profile, unchanged event inventory and owned closure. Added the whole candidate and its isolated evaluator to the deferred grade manifest. The native queue advanced to streaming CSV and the exact greeting effort comparison is armed after tuning. [Dependency ordering evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-dag3072.json)
 
 **6 December. Reviewed interval-subtraction delivery.** Verified the original stop, actual input and output, complete response bytes, unchanged event inventory and owned closure. Read the full candidate and pinned it for the original isolated evaluator. The next question is collecting under the same Qwen4 profile. [Interval evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-intervals3072.json)
