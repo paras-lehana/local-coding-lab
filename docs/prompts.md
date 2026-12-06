@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**6 December. Reviewed Qwen4 working-set control.** Confirmed the 5.5 GiB effective cap, unchanged CPU f16 cache allocation and identical request/answer bytes, then compared per-process page faults and host memory. The live single-engine sequence advanced to the first frozen coding task. [Sealed working-set evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16-ws55.json)
+
 **6 December. Verified isolated TTL/LRU and ledger preview.** Reviewed the canonical import-screen outcome and the separate exact-code pass after allowing one standard-library import. Verified the 28-row preview reproduced its ledger and retained all earlier attempt seals. The next native lane is the 5.5 GiB working-set condition. [Isolated report](../reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072-isolated.json)
 
 **6 December. Reviewed the fourth cache condition.** Verified forced-CPU q8_0 native placement, actual rendered prompt tokens, matching f16 replies and normal Job closure. Prepared all 28 Qwen4 configurations with pinned public evidence. The comparison now covers four cache settings and four replay cases for each. [Final cache arm](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuq8.json)

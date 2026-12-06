@@ -129,7 +129,22 @@ The native 4K attention KV allocation fell from 80.00 to **42.50 MiB** and spars
 
 The measured 4K KV arenas imply roughly **800 MiB f16 or 425 MiB q8_0 at 32K** if the same allocation scales linearly, excluding recurrent state, checkpoints and workspace. This estimate is specific to Qwen4's architecture and is distinct from the actual long-prompt test. The next capacity experiment changes the configured slot to 8K while holding the 1K request fixed, then increases occupied input within that slot.
 
-All 29 verified settings and outcomes are available at the model's coverage page. [Configuration table](../../../reports/2026-12-06-qwen4-35b-coverage/README.md)
+## Working-set comparison on 64 GiB Windows RAM
+
+Increasing the owned llama.cpp working-set ceiling from **4.5 to 5.5 GiB** with the same CPU f16 cache, four GPU expert layers and 4K slot preserved all four final answers byte for byte. The colder 1,040-token request ran **120.173 s faster**, from 299.954 to 179.781 s. Native prefill alone fell from 212.816 to 128.133 s. [Matched working-set evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16-ws55.json)
+
+| Case | With 4.5 GiB ceiling | With 5.5 GiB ceiling |
+|---|---:|---:|
+| Cold | 299.954 s | 179.781 s |
+| Exact repeat | 72.172 s | 52.766 s |
+| Middle edit | 239.204 s | 188.234 s |
+| Omitted history | 16.140 s | 22.687 s |
+
+The 5.5 GiB arm started with 13.20 GiB available RAM and observed a 6.53 GiB minimum. The process reached 5.50 GiB resident working set and 6.46 GiB private commit. GPU memory left at the lowest sample was 3,823 MiB. The cache and state arenas stayed at 163.09 MiB on CPU. Cold-request process page faults fell from about 40.15 million to 22.95 million. That counter includes soft and hard faults. An SSD timing attribution would need a separate I/O trace.
+
+The higher resident ceiling had the largest cold benefit among these 4K runs. Mixed q8_0 at 4.5 GiB remained faster on the exact repeat. Pair mixed q8_0 with the 5.5 GiB ceiling after the already armed coding and capacity checks. Keep the lower-ceiling condition for matched coding comparisons until the combined setting has measured quality and RAM headroom.
+
+The standalone coverage table records the first 29 verified settings and outcomes. This new working-set pair is sealed above. [Configuration table](../../../reports/2026-12-06-qwen4-35b-coverage/README.md)
 
 ## Checklist before rotation
 
@@ -138,7 +153,7 @@ All 29 verified settings and outcomes are available at the model's coverage page
 | Identity and provenance | done | Verified all shards, embedded template, native build and six compatibility controls. |
 | Short-request qualification | done | Both exact finals, accepted timing, resource samples and owned closure. |
 | Instructions and actual files | incomplete | The two 450 s controls timed out and the uncapped 1,200 s control clipped. The matched 512 reasoning-token run passed 9/9 facts and 8/8 citations with all six required files. Changed-file tool recovery and editor delivery stay open. |
-| Executable coding | incomplete | The TTL/LRU case hit 2,048 output tokens mid-statement. The matched 3,072-token retry delivered the whole Python block and failed the source-only format. The original frozen grader screened the import. The explicitly modified inner-code grader passed 34/34. The other eleven questions are queued after the residency run. |
+| Executable coding | incomplete | The TTL/LRU case hit 2,048 output tokens mid-statement. The matched 3,072-token retry delivered the whole Python block and failed the source-only format. The original frozen grader screened the import. The explicitly modified inner-code grader passed 34/34. The eleven remaining questions are now collecting in a serial queue. The first is interval subtraction. |
 | Context and memory | incomplete | 4K allocation and all four 1K replay cases measured, with strict typed retrieval, edited value and omission passing. Mixed CPU/CUDA f16 retained four exact final bodies. Mixed q8_0 preserved those same finals with lower cache allocation. Forced-CPU q8_0 also preserved all four finals. Larger input and capacity trials remain open. |
 | Precision and useful tuning | incomplete | Default high and CPU f16 KV observed; the 0/4/8 GPU expert placement screen is done. Larger contexts, other quants, cache dtypes and high/xhigh still need comparisons. |
 | Advertised strengths | not-tried | Indic and vision/video pending supported runtime. This model serves text; no native image generation credit. |

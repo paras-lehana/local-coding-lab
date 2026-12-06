@@ -1,5 +1,7 @@
 # Current model comparison
 
+**6 December. Qwen4 Windows working set.** At the same 4K CPU f16 and four GPU expert layers, 5.5 GiB resident ceiling improved cold/repeat/edit to 179.781/52.766/188.234 s. The answers matched the 4.5 GiB condition byte for byte. This case shows a benefit from the larger process working set alongside the separate cache results. [Working-set comparison](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16-ws55.json)
+
 **6 December. Qwen4 isolated TTL/LRU behavior.** The complete Python answer failed the source-only contract because of a Markdown fence. The unchanged evaluator stopped at the `numbers` import safety screen. A separate isolated diagnostic allowed that one standard-library import and passed all 34 behavior checks with the original inner code. The remaining eleven tasks and wider coding comparison stay open. [Isolated result](../reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072-isolated.json)
 
 **6 December. Qwen4 four-way cache matrix complete.** Forced-CPU q8_0 matched all four f16 final bodies, as did both mixed-placement arms. Mixed q8_0 was quickest on the cold, repeated and edited 1K requests. The shortest omission took 16.140 s on CPU f16 versus 16.422 s on mixed q8_0. The 8K slot and 2K actual-input arms are queued independently. [Forced-CPU q8_0 evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuq8.json)

@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**6 December. Qwen4 working-set pair complete.** Extending the ceiling to 5.5 GiB gave the same four answer bodies and a 179.781 s cold request. The 4.5 GiB baseline took 299.954 s. The verified native Job closed and the eleven-task coding queue began with interval subtraction. [Matched working-set record](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16-ws55.json)
+
 **6 December. Qwen4 TTL/LRU isolated review complete.** The 3,072-token response failed raw format. Its original inner code passed 34/34 individual behaviors after the isolated evaluator's explicit `numbers` import allowance. The canonical screen status stays unchanged. The 28-row append preview rendered 1,037 rows at 228 columns with 889 intact attempt seals. The 5.5 GiB residency test has taken the next slot. [Isolated result](../reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072-isolated.json)
 
 **6 December. Qwen4 cache matrix complete.** Both q8_0 placements preserved the four exact f16 answers. Forced-CPU q8_0 finished cold/repeat/edit in 262.969/62.172/241.312 s. The matrix closed all owned Jobs and released the slot for the saved TTL/LRU answer's isolated grade. [Final cache arm](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuq8.json)
