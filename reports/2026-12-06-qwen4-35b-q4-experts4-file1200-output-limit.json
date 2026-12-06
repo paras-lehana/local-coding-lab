@@ -1,0 +1,83 @@
+{
+  "schema": "qwen4-35b-q4-experts4-file1200-output-limit-v1",
+  "roster_id": "M53",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "cohort": "extended-file-diagnostic",
+  "baseline": {
+    "report": "reports/2026-12-06-qwen4-35b-q4-experts4-file-probe.json",
+    "sha256": "f2c8635dd41db45609440a167816e4ac44204a0cb14c6104e59b6f64bb4e6a32"
+  },
+  "same_initial_serialized_request_bytes": true,
+  "same_native_argv": true,
+  "controlled_difference": "Whole workflow deadline increased from 450 to 1200 seconds. Per-turn output cap stays 1024.",
+  "effective_context": 4096,
+  "cache_type": "CPU f16 K/V",
+  "gpu_expert_layers": 4,
+  "effort": "high (default)",
+  "workflow_limit_seconds": 1200,
+  "actual_workflow_seconds": 986.6399999999849,
+  "status": "output-limit-incomplete",
+  "max_output_tokens_per_turn": 1024,
+  "first_successful_read": "AGENTS.md",
+  "successful_read_paths_in_order": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md",
+    ".claude/CLAUDE.md",
+    "docs/policies/runtime.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md"
+  ],
+  "exact_serialized_tool_replies_verified": 6,
+  "first_visible_final_attempt_workflow_seconds": 938.4839999999967,
+  "fourth_prompt_and_output": {
+    "completion_tokens": 1024,
+    "prompt_tokens": 1765,
+    "total_tokens": 2789,
+    "prompt_tokens_details": {
+      "cached_tokens": 1286
+    }
+  },
+  "fourth_native_timing": {
+    "cache_n": 1286,
+    "prompt_n": 479,
+    "prompt_ms": 107801.931,
+    "prompt_per_token_ms": 225.0562233820459,
+    "prompt_per_second": 4.443334136565699,
+    "predicted_n": 1024,
+    "predicted_ms": 553235.195,
+    "predicted_per_token_ms": 540.7968670576735,
+    "predicted_per_second": 1.8491231383064848
+  },
+  "sampled_fourth_stream_chunks": {
+    "nonempty_reasoning": 819,
+    "nonempty_visible": 152
+  },
+  "fourth_result": "Visible partial JSON cut inside an enabled source path string.",
+  "final_delivered": false,
+  "raw_strict_json": null,
+  "facts": null,
+  "grounded_citations": null,
+  "inventory_honesty": null,
+  "grading": "Incomplete workflow. Preserve original partial bytes and do not assign a quality score.",
+  "minimum_free": {
+    "ram_gib": 4.719959259033203,
+    "commit_gib": 3.670909881591797,
+    "vram_mib": 3885.0
+  },
+  "peak": {
+    "process_private_gib": 6.269550323486328,
+    "process_working_set_gib": 4.500030517578125,
+    "gpu_c": 48.22
+  },
+  "stopped_own_job": true,
+  "checked_event_inventory_unchanged": true,
+  "evidence_sha256": {
+    "first_request": "7d4017b919eaf295d56a24a02060d2b53d2d6891d5b25af6f55ae3882f053d99",
+    "fourth_request": "8fc1fb2d883e9d505664730c446b48a28865c5984e0224fa02692c6be19e8cc4",
+    "all_exact_tool_returns": "4e444a680b604d17d92e56129b08662e9eb463783efacb0cd170b8af0cb7e042",
+    "turns": "5d55d5498c70b02678666fd21267cc8b22db2f8a91b6d453f6b07a3ffed139fe",
+    "fourth_stream": "f6b173984d33ee2cabfe93a349f2420d510f0c2f70d0848ce1ab36193b02621e",
+    "result": "ae9cb3819f3d1c436610419d97854d2556401758b2a579eb7aeec55c22b9cd99",
+    "native_receipt": "23eeb08e52d52840baacdfacc3c2acc56ac13a0294e8ecf834eda228eb8c8445"
+  }
+}
