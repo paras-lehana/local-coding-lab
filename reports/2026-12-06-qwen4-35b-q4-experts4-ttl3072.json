@@ -1,0 +1,67 @@
+{
+  "schema": "qwen4-35b-q4-experts4-ttl-cap-control-v1",
+  "profile": "4K, 4 GPU-routed expert layers, CPU f16 cache, default high effort",
+  "previous_report_path": "reports/2026-12-06-qwen4-35b-q4-experts4-ttl2048.json",
+  "previous_report_sha256": "2b2e4900cba27cf4be812d7608d6a2246cfefcd6edb1af34c03fc499f2648869",
+  "identical_launch_and_payload_except_output_cap": true,
+  "actual_prompt_tokens": 174,
+  "request_cap_before": 2048,
+  "request_cap_after": 3072,
+  "request_deadline_seconds": 1200,
+  "original_finish_reason": "length",
+  "retry_finish_reason": "stop",
+  "same_reasoning_text": true,
+  "entire_prior_visible_text_is_prefix": true,
+  "previous_visible_utf8_bytes": 3290,
+  "retry_visible_utf8_bytes": 4089,
+  "usage": {
+    "completion_tokens": 2252,
+    "prompt_tokens": 174,
+    "total_tokens": 2426,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timing": {
+    "wall_seconds": 1012.4220000000205,
+    "finish_reason": "stop",
+    "first_event_seconds": 40.51600000000326,
+    "first_content_seconds": 546.9690000000119,
+    "error": null
+  },
+  "native_timing": {
+    "cache_n": 0,
+    "prompt_n": 174,
+    "prompt_ms": 40458.645,
+    "prompt_per_token_ms": 232.52094827586205,
+    "prompt_per_second": 4.300687776370168,
+    "predicted_n": 2252,
+    "predicted_ms": 971894.824,
+    "predicted_per_token_ms": 431.7613611728121,
+    "predicted_per_second": 2.31609423613928
+  },
+  "terminal_delivery": "complete",
+  "visible_code_fence_begins": true,
+  "visible_code_fence_closes": true,
+  "initial_source_only_observation": "Markdown fence present",
+  "behavior_score": null,
+  "syntax_grade": null,
+  "minimum_free": {
+    "ram_gib": 5.577243804931641,
+    "commit_gib": 4.2131195068359375,
+    "vram_mib": 3886.0
+  },
+  "maximum_observed": {
+    "working_set_gib": 4.500022888183594,
+    "private_commit_gib": 5.8814849853515625
+  },
+  "owned_job_closed": true,
+  "checked_events_unchanged": true,
+  "evidence_sha256": {
+    "request": "d410fa37b6960f237f46ae18b4ae205bf2b9e281bb93a7e1b6704822385368b9",
+    "response": "f14c0d6162c6377329bd589ddd339d0ff8ba252104e5a90a5cc31b4669e9db8e",
+    "stream": "f08362419e7348fb244d12e9d40579c554771ceda49c24fe2b8c1b7ca855c2b1",
+    "native_receipt": "9a3460188fcfec41a6db3802581daa1aaa00f3467d98640d20cde97fce2a8745",
+    "collector_result": "cc9b45ae8f58bf478ed3486e9dc8de44410a66b4e8a89d98a18ec4218cd5aa1d"
+  }
+}

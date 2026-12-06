@@ -1,6 +1,6 @@
 # Local Coding Lab
 
-**6 December:** [Qwen4-35B-A3B Q4_K_M](docs/tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md) verified all 32.90 GB and answered both requests. First visible text took 17.44 s in a cold slot and 8.03 s on repeat, after an 11.02 s startup. CPU cache and state allocated 163.09 MiB at 4K. The first file workflow read all six files but reached its deadline before a final. Coding and the context ladder are pending. Coverage is 31 observed identities of 54 targets.
+**6 December:** [Qwen4-35B-A3B Q4_K_M](docs/tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md) verified all 32.90 GB and answered both requests. First visible text took 17.44 s in a cold slot and 8.03 s on repeat, after an 11.02 s startup. CPU cache and state allocated 163.09 MiB at 4K. The model read all six files. The extended workflow clipped its visible JSON after 986.64 s, and the first coding answer clipped inside a Python statement after 647.97 s. The matched coding retry finished with a larger output cap. The fenced answer is awaiting isolated behavior checks, and the context replay is active. Coverage is 31 observed identities of 54 targets.
 
 **Next experiment, 5 December:** [Qwen4 comparison plan](docs/tasks/2026-12-05-qwen4-35b-plan/plan.md). The exact 32.90 GB Q4 release is verified and queued for the Windows RTX 3080. The plan includes the Flash-Next comparison, a Bonsai 2.5 follow-up and the exact Gemma stopping point. This preserves the planning-stage schedule. Execution resumed on 6 December.
 
@@ -14,7 +14,7 @@ binds28condition reports; both Q4/Q6 weights are now
 [exact-file retired](reports/2026-12-05-qwen3-8b-retirement.json).
 The canonical ledger has1009configurations/861seals/228columns.
 
-**Current candidate:** [Gemma3-4B QAT Q4_0](docs/tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)
+**Gemma return point:** [Gemma3-4B QAT Q4_0](docs/tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)
 now also has a [GPU/RAM-KV comparison](reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-hi-and-context.json):
 the same supplied1K answer drops70.672→6.422s, with the same formatting failure.
 Default file tools are [unsupported in its tested template](reports/2026-12-05-gemma3-4b-qat-default-tools-render-only.json).
