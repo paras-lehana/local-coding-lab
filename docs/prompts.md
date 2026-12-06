@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**7 December · start native Bonsai and its file test.** Qualified the pinned PTQ1_0 pack with thinking disabled, medium and default xhigh on the same one-slot GPU30 profile. Verified actual text, layer and KV placement, native output and clean stop. Started the frozen file test on the same exact runtime arguments. [Bonsai standing report](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md)
+
 **7 December · qualify Gemma Q6 and acquire Bonsai.** The pinned Q6 GPU profile served a greeting and the original calibrated 1K question. All seven inner facts were correct, and the answer supplied no valid file mappings. Its owned Job exited cleanly. Started the single Bonsai 2.5 acquisition from the publisher's pinned revision using the space recovered from the duplicate. [Q6 result](../reports/2026-12-07-gemma3-4b-ptq-q6-gpu35-cpuq8-qualification.json) · [Bonsai plan](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md)
 
 **7 December · resume Gemma and make room for Bonsai.** Preserved the fixed event interval when renewing the three individual Gemma QAT lanes. All three closed normally. Reviewed and isolated the exact returned code, including a separate worker-pool timeout diagnostic. Matched both copies of the tested Qwen3.5-9B Q4 digest and removed its E duplicate. Verified the retained staging copy and measured the new disk space. [Gemma report](tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)

@@ -1,0 +1,193 @@
+{
+  "schema": "bonsai-2p5-prism-ptq1-own-gpu30-v1",
+  "roster_id": "M54",
+  "artifact": {
+    "repo": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "revision": "28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+    "filename": "Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+    "bytes": 5993834848,
+    "sha256": "929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe",
+    "method": "bounded four-connection HTTP ranges and full SHA256",
+    "started": 1796582189.6790798,
+    "finished": 1796582798.8769164,
+    "free_disk_before": 20967485440,
+    "free_disk_after": 14915227648,
+    "inference_started": false
+  },
+  "verified_runtime_manifest_sha256": "549f738c02a0f084ea182d691f9bb261bb39ca0635e30c180376de430686cfae",
+  "runtime": "prism-b12303-ba8becb-cuda124",
+  "profile": {
+    "configured_context_tokens": 4096,
+    "gpu_layers": 30,
+    "total_gpu_layer_slots": 65,
+    "kv_device": "CPU",
+    "kv_k": "f16",
+    "kv_v": "f16",
+    "parallel": 1,
+    "batch": 32,
+    "microbatch": 32,
+    "threads": 6,
+    "working_set_ceiling_gib": 4.5,
+    "process_and_job_cap_gib_each": 8,
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 73,
+    "prefix_reuse": false,
+    "mmap": true,
+    "repack": false,
+    "drafting": false
+  },
+  "admission": {
+    "measured": {
+      "time": 1796582970.36426,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 11.137992858886719,
+      "commit_limit_gib": 101.90972518920898,
+      "commit_available_gib": 22.319400787353516,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6582.0,
+      "gpu_c": 41.56,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47"
+    },
+    "thresholds": {
+      "load_min_ram_free_gib": 8.0,
+      "load_min_commit_available_gib": 10.0,
+      "load_min_vram_free_mib": 5632,
+      "stop_min_ram_free_gib": 2.5,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    }
+  },
+  "previous_setup_refusal": {
+    "stage": "before-native",
+    "reason": "The short Job helper caps a run at 600 seconds. The first request mistakenly proposed 720 seconds. The corrected trial uses the existing 600-second guard.",
+    "model_loaded": false,
+    "admission_sha256": "e1589b1e4a7293b4a09f208a9191e89fca72891cec85c618d3a1ba8254f17c4b"
+  },
+  "cases": {
+    "thinking-disabled": {
+      "worker_code": 0,
+      "finish_reason": "stop",
+      "exact_ready": true,
+      "visible_text_returned": true,
+      "wire": {
+        "wall_seconds": 6.889999999999418,
+        "finish_reason": "stop",
+        "first_event_seconds": 6.514999999999418,
+        "first_content_seconds": 6.514999999999418,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 19,
+        "total_tokens": 21,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoning_characters": 0,
+      "render_sha256": "0c746eebc83bac9fa57656e8802436bee9db26be767c7079d86bea6440e7ab09",
+      "response_sha256": "1e7905d4590144fd8688460658999b37199e00f6972b9be64fc35209434700a3",
+      "native": {
+        "prefill_ms": 6445.6,
+        "decode_ms": 375.31,
+        "prefill_tps": 2.95,
+        "decode_tps": 2.66
+      },
+      "request_sha256": "625c90ed5422d3588c9670e657e82cfc08fd1df9eb80143449d1829ceb364dec"
+    },
+    "medium": {
+      "worker_code": 0,
+      "finish_reason": "stop",
+      "exact_ready": true,
+      "visible_text_returned": true,
+      "wire": {
+        "wall_seconds": 18.578999999999724,
+        "finish_reason": "stop",
+        "first_event_seconds": 3.5939999999991414,
+        "first_content_seconds": 18.281999999999243,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 35,
+        "prompt_tokens": 17,
+        "total_tokens": 52,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoning_characters": 137,
+      "render_sha256": "3ad2f6f579ea9e8a3e8c0976a58b2a96a25c1c6149f50b9685980040010ae49e",
+      "response_sha256": "e682ba8548849f56c4c2a543a694133c448e5fe127d3811100dd0649d6dca582",
+      "native": {
+        "prefill_ms": 3533.92,
+        "decode_ms": 14983.04,
+        "prefill_tps": 4.81,
+        "decode_tps": 2.27
+      },
+      "request_sha256": "cce058509861e9b606fdc3dfee8f2d132c2766d7327cc6b9d7a0e6003f71bab0"
+    },
+    "default-xhigh": {
+      "worker_code": 0,
+      "finish_reason": "stop",
+      "exact_ready": true,
+      "visible_text_returned": true,
+      "wire": {
+        "wall_seconds": 30.0,
+        "finish_reason": "stop",
+        "first_event_seconds": 14.031999999999243,
+        "first_content_seconds": 29.625,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 41,
+        "prompt_tokens": 59,
+        "total_tokens": 100,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoning_characters": 171,
+      "render_sha256": "66cd72dd1725e1b5f386ad84d3a21b1202be4614fed398c4855677c03b2a8470",
+      "response_sha256": "3af8e0710a3e86b753b6bdf63b1a96b7bbdcedb34dbb408dc1e159a76fdea2e6",
+      "native": {
+        "prefill_ms": 13733.25,
+        "decode_ms": 15956.13,
+        "prefill_tps": 4.3,
+        "decode_tps": 2.51
+      },
+      "request_sha256": "ab3de979bc95b4b8c5d138937875993792194d0890ff8d3e20548ab91eddb0e3"
+    }
+  },
+  "ready_seconds": 12.061999999999898,
+  "memory": {
+    "samples": 44,
+    "free_ram_min_gib": 6.323596954345703,
+    "free_vram_min_mib": 3305.0,
+    "available_commit_min_gib": 16.14737319946289,
+    "private_commit_peak_gib": 5.132534027099609,
+    "working_set_peak_gib": 4.5,
+    "temperature_max_c": 45.0,
+    "native_allocated_buffers_mib": {
+      "cpu_mapped_weights": 3098.52,
+      "cuda_weights": 2607.05,
+      "cpu_attention_kv": 256.0,
+      "cpu_recurrent": 149.62
+    }
+  },
+  "event_inventory_unchanged": true,
+  "clean_owned_stop": true,
+  "physical_cache_growth_bytes": null,
+  "scope": "Three exact bare greetings. Linked file grounding, executable code, long-context retention, vision and real VS Code require their own receipts.",
+  "evidence_sha256": {
+    "acquisition": "e95a2893047071fa69a3a9e8be17a99af804f9b6589dbf8210b01653972902ce",
+    "result": "fc00d364ce2e9b52a0f55c6338271908b9b19757d09c5514f67ed6e57a699287",
+    "native_receipt": "7ce5a531f80183c4c4f372b822136af532d209340d2506e15e751486bf9524b9",
+    "trace": "693905fac46861b96146df86f49f69f1fed1c705bb40f7010909e2f066ee8b07",
+    "memory": "f241f2081fc422d0f4a4b224a95b56d8066ee83bd0d2932c800a30e600758cb1",
+    "events": "472b87739b216ccdd9a5ef984d38da84460df650bc043e4a84b91f6cd7e76374"
+  }
+}

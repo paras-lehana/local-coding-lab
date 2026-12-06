@@ -1,5 +1,15 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**7 December first qualification.** The fully verified PTQ1_0 artifact served all three short requests in the isolated Prism CUDA runtime. The GPU30/CPU f16 4K load used **2,607.05 MiB CUDA weights**, **3,098.52 MiB mapped CPU weights**, **256 MiB CPU attention KV** and **149.62 MiB CPU recurrent state**. The process peaked at **5.13 GiB private commit** and a **4.50 GiB working set**. It left at least **3,305 MiB free VRAM** and **6.32 GiB available RAM**. [Exact configuration and full measurements](../../../reports/2026-12-07-bonsai-2p5-ptq1-gpu30-qualification.json)
+
+| Greeting condition | Native input / output tokens | First visible text | Final wall time | Native decode |
+|---|---:|---:|---:|---:|
+| Thinking disabled | 19 / 2 | 6.515 s | 6.890 s | 2.66 tok/s |
+| Medium | 17 / 35 | 18.282 s | 18.579 s | 2.27 tok/s |
+| Default xhigh | 59 / 41 | 29.625 s | 30.000 s | 2.51 tok/s |
+
+Every request returned `READY`, with prefix reuse disabled. The longer xhigh render added a system instruction and 42 more input tokens than the medium render. The first setup attempt supplied a 720 s lifetime to the short Job helper. It refused before creating a process. The corrected 600 s qualification shut down cleanly. The linked actual-file workflow is running with a 512-token reasoning ceiling and the same native placement. The three greeting timings establish basic use on the 3080. Coding accuracy, long history and IDE behavior still need their own trials. [Publisher lineage and capability claims](https://prismml.com/news/bonsai-2-5-27b)
+
 **7 December acquisition and fit update.** Retiring one verified duplicate increased E free space to 19.52 GiB. The exact PTQ1_0 file is downloading with an E-local range journal and no duplicate cache. The header's trailing 30 blocks span **2,423.71 MiB**. Trailing 48 span **3,881.30 MiB**, and 64 plus output span **5,440.33 MiB** before cache and compute buffers. The current desktop has recently left roughly 6 GiB free on the device. Start at 30 GPU layers, one 4K slot, CPU f16 KV, batch and microbatch 32, mmap, and no draft. Verify actual placement and three identical short requests with thinking disabled, medium, and native default xhigh. Reserve 5,632 MiB free VRAM for the first condition. Try 48 with at least 6,656 MiB and full offload with at least 8,192 MiB in separate fresh qualifications. The actual CUDA and host buffers will determine whether the candidate fits those conditions. [Duplicate retirement](../../../reports/2026-12-07-qwen35-9b-q4-duplicate-retirement.json)
 
 **6 December runtime staged.** The [verified Prism build](../../../reports/2026-12-06-bonsai-2p5-prism-runtime-staging.json) reports build 12303 and detects the RTX 3080 as CUDA0. All 75 files matched their installed inventory and three CUDA DLLs share the same physical files as the Qwen4 runtime. After this staging, the remaining Qwen4 shard leaves about 15.09 GiB on E at the measured snapshot. The Bonsai weight download still needs about 18.08 GiB free under the lab's reserve. Recheck after the Qwen4 run and rotate an exact documented artifact when needed.

@@ -1,6 +1,6 @@
 {
   "schema": "local-coding-lab-model-identities-v1",
-  "review_date": "2026-12-06",
+  "review_date": "2026-12-07",
   "scope": "Conservative trained-checkpoint identity audit; configuration counts and full benchmark completion are separate.",
   "policy": [
     "Quantization cache type placement runtime engine and effort variations never add a trained model identity.",
@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 31,
+  "declared_observed_identity_count": 32,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1153,6 +1153,43 @@
       "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md",
       "checklist_complete": false,
       "checklist_reference": "docs/tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "display_name": "PrismML Ternary Bonsai 2.5 27B PTQ1_0",
+      "stage": "response_observed",
+      "artifact_sha256": "929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe",
+      "evidence_reference": "reports/2026-12-07-bonsai-2p5-ptq1-gpu30-qualification.json",
+      "evidence_sha256": "413a7b342fedb884210430c1632b6695132c5e4b1a345b7d301e263abf342873",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Three exact READY responses from the pinned PTQ1_0 release on the owned Windows Prism runtime. No quality or expanded-checklist credit from greetings.",
+      "source": {
+        "repo": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "revision": "28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/tree/28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+        "license": "apache-2.0",
+        "architecture": "Qwen3.8-27B hybrid attention, ternary g128 basis",
+        "scope": "Separate publisher agentic 2.5 release derived from the Qwen3.8-27B family. Training recipe is unpublished.",
+        "announcement": "https://prismml.com/news/bonsai-2-5-27b"
+      },
+      "tested_artifact": {
+        "repo": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "revision": "28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/tree/28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+        "files": [
+          {
+            "filename": "Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+            "bytes": 5993834848,
+            "expected_sha256": "929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe"
+          }
+        ],
+        "total_bytes": 5993834848,
+        "scope": "Exact publisher PTQ1_0 was downloaded, hashed and used for observed inference."
+      },
+      "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md",
       "checklist_status": "incomplete"
     }
   ],

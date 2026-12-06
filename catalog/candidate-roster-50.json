@@ -1,9 +1,9 @@
 {
   "schema": "local-coding-lab-candidate-roster-v1",
-  "review_date": "2026-12-06",
+  "review_date": "2026-12-07",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "31 distinct response-observed identities /54 source-pinned targets /23 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
+  "counting_note": "32 distinct response-observed identities /54 source-pinned targets /22 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -2625,15 +2625,15 @@
       "roster_id": "M54",
       "trained_checkpoint_id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "name": "PrismML Ternary Bonsai 2.5 27B PTQ1_0",
-      "status": "planned-artifact-pinned",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "revision": "28a7093cc25bc151cc2b284c5570f12ce343fdcf",
         "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/tree/28a7093cc25bc151cc2b284c5570f12ce343fdcf",
         "license": "apache-2.0",
         "architecture": "Qwen3.8-27B hybrid attention, ternary g128 basis",
-        "scope": "Exact publisher release; local response pending.",
+        "scope": "Separate publisher agentic 2.5 release derived from the Qwen3.8-27B family. Training recipe is unpublished.",
         "announcement": "https://prismml.com/news/bonsai-2-5-27b"
       },
       "artifact": {
@@ -2648,27 +2648,28 @@
           }
         ],
         "total_bytes": 5993834848,
-        "scope": "Pinned release file; no local download or response."
+        "scope": "Exact publisher PTQ1_0 was downloaded, hashed and used for observed inference."
       },
       "fit_tier": "compact-gpu-first-challenger",
-      "runtime_gate": "Stage the pinned Prism runtime and verify its native PTQ1_0 loader. Qualify 4K without the MTP variant first.",
+      "runtime_gate": "Pinned Windows Prism CUDA build served three completed 4K greetings at 30 GPU layers and CPU f16 KV. Higher placement remains conditional on measured VRAM.",
       "test_question": "Does the 2.5 agent release recover from an invalid tool call, reread changed instructions and land a more reliable edit?",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "remote metadata verified; local acquisition pending",
-        "native_response": "not-tried",
+        "artifact_identity": "fully locally verified",
+        "native_response": "three exact native greetings",
         "actual_file_grounding": "not-tried",
         "common_coding": "not-tried",
         "long_context": "not-tried",
-        "useful_precision_and_settings": "not-tried",
+        "useful_precision_and_settings": "three greeting effort controls; coding and placement comparison pending",
         "model_specific_usp": "not-tried",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "not-tried",
-        "report_retirement_review": "not-tried",
+        "report_retirement_review": "initial evidence published; weights retained",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md",
-      "lineage_review": "Separate candidate for the vendor's agentic 2.5 release. Review the changed training lineage before adopting an additional response-observed identity. The earlier Bonsai 2 row remains attributed to the reviewed Qwen3.8-27B lineage."
+      "lineage_review": "Count the vendor-released agentic 2.5 checkpoint once. It shares the Qwen3.8 parent and Bonsai 2 ternary format. PTQ1_0, Q2_0, PQ2_0 and MTP are configuration variants of this release.",
+      "evidence_reference": "reports/2026-12-07-bonsai-2p5-ptq1-gpu30-qualification.json"
     }
   ]
 }
