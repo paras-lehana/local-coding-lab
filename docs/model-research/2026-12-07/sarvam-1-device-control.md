@@ -20,4 +20,4 @@ The IQ4, IQ3 and Q4 records are from the converter's revision `3bcf10bf1d019a55a
 | 5 · separate capabilities | Record native system instructions, tool calls, selectable thinking effort and IDE agent editing as unsupported by this base-model evaluation. Test code continuation independently if a clean text prefix can establish an objective reference. Do not publicly rank its base scores against chat-agent answers. |
 | 6 · report and continue | Publish exact configuration, original completion outcome, scripts supported, Hindi errors, token efficiency and remaining tests. Seal artifact disposition before any deletion. Add configuration rows and advance to the next eligible model. |
 
-Status is **researched, not acquired or run**.
+The initial IQ4_XS acquisition and 2K/4K/8K startup allocation comparison have closed. The current results and unfinished conditions are in the [standalone Sarvam-1 report](../../tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md).

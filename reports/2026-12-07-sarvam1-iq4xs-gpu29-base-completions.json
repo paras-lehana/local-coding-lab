@@ -1,0 +1,477 @@
+{
+  "schema": "sarvam1-iq4xs-native-gpu29-base-completion-v1",
+  "roster_id": "M23",
+  "trained_checkpoint": "sarvamai/sarvam-1",
+  "runtime": "prism-b12303-ba8becb-cuda124",
+  "artifact": {
+    "repo": "bartowski/sarvam-1-GGUF",
+    "revision": "3bcf10bf1d019a55a8824cb648eb1b990a05ed41",
+    "filename": "sarvam-1-IQ4_XS.gguf",
+    "bytes": 1384249184,
+    "sha256": "1d630290e6ea3b82de0812a0a5b8f3e05a7d5c8b418f5d5d7de60c1dffb6771e"
+  },
+  "gpu_layers": 29,
+  "cache": "CUDA f16",
+  "batch": 32,
+  "task_scope": "Raw completion, no chat formatting. Four short cases. No full language or coding score.",
+  "same_exact_payloads_across_contexts": true,
+  "physical_cache_growth_bytes": null,
+  "arms": [
+    {
+      "configured_context_tokens": 2048,
+      "ready_seconds": 7.390999999999622,
+      "native_geometry": {
+        "general.architecture": "llama",
+        "llama.block_count": 28,
+        "llama.context_length": 8192,
+        "llama.attention.head_count_kv": 8,
+        "tokenizer.ggml.bos_token_id": 1,
+        "tokenizer.ggml.eos_token_id": 2,
+        "tokenizer.ggml.add_bos_token": true,
+        "tensor_count": 255
+      },
+      "admission": {
+        "measured": {
+          "time": 1796585383.637162,
+          "platform": "win32",
+          "ram_total_gib": 63.909725189208984,
+          "ram_free_gib": 15.12332534790039,
+          "commit_limit_gib": 101.90972518920898,
+          "commit_available_gib": 26.4451904296875,
+          "vram_total_mib": 10240.0,
+          "vram_free_mib": 6142.0,
+          "gpu_c": 37.41,
+          "gpu": "NVIDIA GeForce RTX 3080",
+          "driver": "621.47"
+        },
+        "thresholds": {
+          "load_min_ram_free_gib": 8.0,
+          "load_min_commit_available_gib": 10.0,
+          "load_min_vram_free_mib": 4096,
+          "stop_min_ram_free_gib": 2.5,
+          "stop_min_commit_available_gib": 1.0,
+          "stop_min_vram_free_mib": 400,
+          "stop_gpu_c": 84
+        }
+      },
+      "native_buffer_mib": {
+        "cuda_weights": 1247.49,
+        "mapped_cpu_weights": 70.66,
+        "cuda_attention_kv": 224.0
+      },
+      "memory": {
+        "free_ram_min_gib": 13.439441680908203,
+        "available_commit_min_gib": 24.176029205322266,
+        "free_vram_min_mib": 4443.0,
+        "private_commit_peak_gib": 2.124267578125
+      },
+      "windows_events_unchanged": true,
+      "clean_owned_stop": true,
+      "cases": [
+        {
+          "wall_seconds": 0.10900000000037835,
+          "tokens_excluding_special": 5,
+          "output_reported": true,
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 6,
+            "prompt_ms": 32.985,
+            "prompt_per_token_ms": 5.4975,
+            "prompt_per_second": 181.90086402910413,
+            "predicted_n": 4,
+            "predicted_ms": 21.794,
+            "predicted_per_token_ms": 7.264666666666667,
+            "predicted_per_second": 137.65256492612644
+          },
+          "stop_type": "word",
+          "response_sha256": "1aa247bb8eec3274d8975975a908240a39f5c992ac53c24807f82ae6714a0879",
+          "id": "hindi-karnataka",
+          "exact_input": "कर्नाटक की राजधानी है:",
+          "original_visible_completion": " बैंगलोर",
+          "example_expected_answer_matched": true,
+          "request_sha256": "d4e753709b26f59c5078792b5f0f71f2444d5e58305b4f033f40c52b2164ce21"
+        },
+        {
+          "wall_seconds": 0.09400000000096043,
+          "tokens_excluding_special": 9,
+          "output_reported": true,
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 10,
+            "prompt_ms": 28.664,
+            "prompt_per_token_ms": 2.8664,
+            "prompt_per_second": 348.86966229416686,
+            "predicted_n": 5,
+            "predicted_ms": 16.319,
+            "predicted_per_token_ms": 4.07975,
+            "predicted_per_second": 245.11305839818618
+          },
+          "stop_type": "word",
+          "response_sha256": "5674ed76c08926f55661916290a4767907fe4f269b69a5987a54a6d50c4ff8b7",
+          "id": "english-karnataka",
+          "exact_input": "The capital of Karnataka is:",
+          "original_visible_completion": " Bangalore.",
+          "example_expected_answer_matched": true,
+          "request_sha256": "170c19e0c0000058d52b2ba11a75ef011ab979ef1898b4f5635171ecd50cf164"
+        },
+        {
+          "wall_seconds": 0.09399999999914144,
+          "tokens_excluding_special": 16,
+          "output_reported": true,
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 17,
+            "prompt_ms": 17.408,
+            "prompt_per_token_ms": 1.024,
+            "prompt_per_second": 976.5624999999999,
+            "predicted_n": 12,
+            "predicted_ms": 39.571,
+            "predicted_per_token_ms": 3.597363636363636,
+            "predicted_per_second": 277.98134997851963
+          },
+          "stop_type": "word",
+          "response_sha256": "ff832a8f563baa985e28e604ff7ec86e93d3aa0a1cf2d63987517fa3c62f2fe4",
+          "id": "hindi-literal-path",
+          "exact_input": "लॉग फ़ाइल का पथ logs/आज.txt है। पथ: ",
+          "original_visible_completion": "../../logs/today.txt.",
+          "example_expected_answer_matched": false,
+          "request_sha256": "caefaa0addcb302368df14bc63a0daf2010e479d22c1c0ff04112299776c2678"
+        },
+        {
+          "wall_seconds": 0.06300000000010186,
+          "tokens_excluding_special": 15,
+          "output_reported": true,
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 16,
+            "prompt_ms": 13.594,
+            "prompt_per_token_ms": 0.849625,
+            "prompt_per_second": 1176.9898484625571,
+            "predicted_n": 2,
+            "predicted_ms": 4.236,
+            "predicted_per_token_ms": 4.236,
+            "predicted_per_second": 236.07176581680832
+          },
+          "stop_type": "word",
+          "response_sha256": "b7549d02ec3b2faa3bbec805201bceacf901ba2c127119792b73c0b71dab7872",
+          "id": "english-literal-path",
+          "exact_input": "The log file path is logs/आज.txt. Path: ",
+          "original_visible_completion": "[/INST]",
+          "example_expected_answer_matched": false,
+          "request_sha256": "c3c77d7207706ba0f8887289562f85817669408e7c25def4d350407188025c8a"
+        }
+      ],
+      "evidence_sha256": {
+        "result": "4ec0ac6e78925e0818d06110dfac601b700d65333e766d557226a28a09a96c5d",
+        "trace": "2ca0b8262e87638f1ec16a8d2aadcb068ad1e01a2e0fc994bd0f7dae83deb0ac",
+        "header": "94b4b9042a7c7e5e3dd5a1b365a401923ca86ac9e2c4d72f611f981d4fb66fcc",
+        "native_receipt": "f5ea8ad64bc1336230c01cca8f0f37c141f59632425d2b3c8bc11969e14d7f4c"
+      },
+      "outputs_identical_to_2k": true
+    },
+    {
+      "configured_context_tokens": 4096,
+      "ready_seconds": 7.5,
+      "native_geometry": {
+        "general.architecture": "llama",
+        "llama.block_count": 28,
+        "llama.context_length": 8192,
+        "llama.attention.head_count_kv": 8,
+        "tokenizer.ggml.bos_token_id": 1,
+        "tokenizer.ggml.eos_token_id": 2,
+        "tokenizer.ggml.add_bos_token": true,
+        "tensor_count": 255
+      },
+      "admission": {
+        "measured": {
+          "time": 1796585455.7891195,
+          "platform": "win32",
+          "ram_total_gib": 63.909725189208984,
+          "ram_free_gib": 15.323280334472656,
+          "commit_limit_gib": 101.90972518920898,
+          "commit_available_gib": 26.354549407958984,
+          "vram_total_mib": 10240.0,
+          "vram_free_mib": 6104.0,
+          "gpu_c": 37.25,
+          "gpu": "NVIDIA GeForce RTX 3080",
+          "driver": "621.47"
+        },
+        "thresholds": {
+          "load_min_ram_free_gib": 8.0,
+          "load_min_commit_available_gib": 10.0,
+          "load_min_vram_free_mib": 4096,
+          "stop_min_ram_free_gib": 2.5,
+          "stop_min_commit_available_gib": 1.0,
+          "stop_min_vram_free_mib": 400,
+          "stop_gpu_c": 84
+        }
+      },
+      "native_buffer_mib": {
+        "cuda_weights": 1247.49,
+        "mapped_cpu_weights": 70.66,
+        "cuda_attention_kv": 448.0
+      },
+      "memory": {
+        "free_ram_min_gib": 13.624618530273438,
+        "available_commit_min_gib": 23.864761352539062,
+        "free_vram_min_mib": 4182.0,
+        "private_commit_peak_gib": 2.3439064025878906
+      },
+      "windows_events_unchanged": true,
+      "clean_owned_stop": true,
+      "cases": [
+        {
+          "wall_seconds": 0.07799999999951979,
+          "tokens_excluding_special": 5,
+          "output_reported": true,
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 6,
+            "prompt_ms": 14.515,
+            "prompt_per_token_ms": 2.419166666666667,
+            "prompt_per_second": 413.3654839820874,
+            "predicted_n": 4,
+            "predicted_ms": 19.306,
+            "predicted_per_token_ms": 6.435333333333333,
+            "predicted_per_second": 155.39210608101106
+          },
+          "stop_type": "word",
+          "response_sha256": "d8de6371d2e01493a4803c895271d738bff206c88a392f397b9fadd1f7160f4a",
+          "id": "hindi-karnataka",
+          "exact_input": "कर्नाटक की राजधानी है:",
+          "original_visible_completion": " बैंगलोर",
+          "example_expected_answer_matched": true,
+          "request_sha256": "d4e753709b26f59c5078792b5f0f71f2444d5e58305b4f033f40c52b2164ce21"
+        },
+        {
+          "wall_seconds": 0.07799999999951979,
+          "tokens_excluding_special": 9,
+          "output_reported": true,
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 10,
+            "prompt_ms": 18.667,
+            "prompt_per_token_ms": 1.8667000000000002,
+            "prompt_per_second": 535.7047195585792,
+            "predicted_n": 5,
+            "predicted_ms": 14.574,
+            "predicted_per_token_ms": 3.6435,
+            "predicted_per_second": 274.4613695622341
+          },
+          "stop_type": "word",
+          "response_sha256": "3d430be626fe939c4f84f548912a716fa37d29bb86a90a24ef970132f036bb46",
+          "id": "english-karnataka",
+          "exact_input": "The capital of Karnataka is:",
+          "original_visible_completion": " Bangalore.",
+          "example_expected_answer_matched": true,
+          "request_sha256": "170c19e0c0000058d52b2ba11a75ef011ab979ef1898b4f5635171ecd50cf164"
+        },
+        {
+          "wall_seconds": 0.10900000000037835,
+          "tokens_excluding_special": 16,
+          "output_reported": true,
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 17,
+            "prompt_ms": 17.413,
+            "prompt_per_token_ms": 1.0242941176470588,
+            "prompt_per_second": 976.2820880951012,
+            "predicted_n": 12,
+            "predicted_ms": 42.042,
+            "predicted_per_token_ms": 3.822,
+            "predicted_per_second": 261.64311878597596
+          },
+          "stop_type": "word",
+          "response_sha256": "d02d5beb10bba122a7cc69e6cc997f260e45b1b5c3e4b7cf5387e0673e9a179a",
+          "id": "hindi-literal-path",
+          "exact_input": "लॉग फ़ाइल का पथ logs/आज.txt है। पथ: ",
+          "original_visible_completion": "../../logs/today.txt.",
+          "example_expected_answer_matched": false,
+          "request_sha256": "caefaa0addcb302368df14bc63a0daf2010e479d22c1c0ff04112299776c2678"
+        },
+        {
+          "wall_seconds": 0.046999999998661224,
+          "tokens_excluding_special": 15,
+          "output_reported": true,
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 16,
+            "prompt_ms": 11.253,
+            "prompt_per_token_ms": 0.7033125,
+            "prompt_per_second": 1421.8430640718032,
+            "predicted_n": 2,
+            "predicted_ms": 4.164,
+            "predicted_per_token_ms": 4.164,
+            "predicted_per_second": 240.15369836695487
+          },
+          "stop_type": "word",
+          "response_sha256": "7fc4a1538ba97430c629f8940f9f06cbfe7a6cc6603ae9b955c6a2a3202a741f",
+          "id": "english-literal-path",
+          "exact_input": "The log file path is logs/आज.txt. Path: ",
+          "original_visible_completion": "[/INST]",
+          "example_expected_answer_matched": false,
+          "request_sha256": "c3c77d7207706ba0f8887289562f85817669408e7c25def4d350407188025c8a"
+        }
+      ],
+      "evidence_sha256": {
+        "result": "e5042a0777e85750a3450cdb3986ef1539c6699ebaafaed0ab6d3fb219eb982c",
+        "trace": "e1ceaaa00d8f875a77a5592774afde6d9f73f54d51047d47a735e0e62652d80f",
+        "header": "94b4b9042a7c7e5e3dd5a1b365a401923ca86ac9e2c4d72f611f981d4fb66fcc",
+        "native_receipt": "d3efc5d5339ab07a8d7aa09ee11990bc6287310d9ea53d60badce5bdd64f001a"
+      },
+      "outputs_identical_to_2k": true
+    },
+    {
+      "configured_context_tokens": 8192,
+      "ready_seconds": 7.3289999999997235,
+      "native_geometry": {
+        "general.architecture": "llama",
+        "llama.block_count": 28,
+        "llama.context_length": 8192,
+        "llama.attention.head_count_kv": 8,
+        "tokenizer.ggml.bos_token_id": 1,
+        "tokenizer.ggml.eos_token_id": 2,
+        "tokenizer.ggml.add_bos_token": true,
+        "tensor_count": 255
+      },
+      "admission": {
+        "measured": {
+          "time": 1796585480.6319513,
+          "platform": "win32",
+          "ram_total_gib": 63.909725189208984,
+          "ram_free_gib": 15.213569641113281,
+          "commit_limit_gib": 101.90972518920898,
+          "commit_available_gib": 26.19351577758789,
+          "vram_total_mib": 10240.0,
+          "vram_free_mib": 6105.0,
+          "gpu_c": 37.72,
+          "gpu": "NVIDIA GeForce RTX 3080",
+          "driver": "621.47"
+        },
+        "thresholds": {
+          "load_min_ram_free_gib": 8.0,
+          "load_min_commit_available_gib": 10.0,
+          "load_min_vram_free_mib": 4096,
+          "stop_min_ram_free_gib": 2.5,
+          "stop_min_commit_available_gib": 1.0,
+          "stop_min_vram_free_mib": 400,
+          "stop_gpu_c": 84
+        }
+      },
+      "native_buffer_mib": {
+        "cuda_weights": 1247.49,
+        "mapped_cpu_weights": 70.66,
+        "cuda_attention_kv": 896.0
+      },
+      "memory": {
+        "free_ram_min_gib": 13.530738830566406,
+        "available_commit_min_gib": 23.378215789794922,
+        "free_vram_min_mib": 3736.0,
+        "private_commit_peak_gib": 2.781940460205078
+      },
+      "windows_events_unchanged": true,
+      "clean_owned_stop": true,
+      "cases": [
+        {
+          "wall_seconds": 0.09399999999914144,
+          "tokens_excluding_special": 5,
+          "output_reported": true,
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 6,
+            "prompt_ms": 14.329,
+            "prompt_per_token_ms": 2.3881666666666668,
+            "prompt_per_second": 418.7312443296811,
+            "predicted_n": 4,
+            "predicted_ms": 26.262,
+            "predicted_per_token_ms": 8.754,
+            "predicted_per_second": 114.2334932602239
+          },
+          "stop_type": "word",
+          "response_sha256": "d7035802f94096e536f9826e2b91ea0615caa0950e7936357ba14e9365cce30f",
+          "id": "hindi-karnataka",
+          "exact_input": "कर्नाटक की राजधानी है:",
+          "original_visible_completion": " बैंगलोर",
+          "example_expected_answer_matched": true,
+          "request_sha256": "d4e753709b26f59c5078792b5f0f71f2444d5e58305b4f033f40c52b2164ce21"
+        },
+        {
+          "wall_seconds": 0.06300000000010186,
+          "tokens_excluding_special": 9,
+          "output_reported": true,
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 10,
+            "prompt_ms": 19.2,
+            "prompt_per_token_ms": 1.92,
+            "prompt_per_second": 520.8333333333334,
+            "predicted_n": 5,
+            "predicted_ms": 14.929,
+            "predicted_per_token_ms": 3.73225,
+            "predicted_per_second": 267.9348918212874
+          },
+          "stop_type": "word",
+          "response_sha256": "83aca804c4cba976459527fc77ddac95a6f72d971bf0815144065f0e176d5a76",
+          "id": "english-karnataka",
+          "exact_input": "The capital of Karnataka is:",
+          "original_visible_completion": " Bangalore.",
+          "example_expected_answer_matched": true,
+          "request_sha256": "170c19e0c0000058d52b2ba11a75ef011ab979ef1898b4f5635171ecd50cf164"
+        },
+        {
+          "wall_seconds": 0.10900000000037835,
+          "tokens_excluding_special": 16,
+          "output_reported": true,
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 17,
+            "prompt_ms": 31.226,
+            "prompt_per_token_ms": 1.8368235294117647,
+            "prompt_per_second": 544.4181131108692,
+            "predicted_n": 12,
+            "predicted_ms": 40.056,
+            "predicted_per_token_ms": 3.641454545454545,
+            "predicted_per_second": 274.615538246455
+          },
+          "stop_type": "word",
+          "response_sha256": "bf09d4b6292b8c39752faa812e894834c6c8e26f3114da9a15dc7d2eb4d90751",
+          "id": "hindi-literal-path",
+          "exact_input": "लॉग फ़ाइल का पथ logs/आज.txt है। पथ: ",
+          "original_visible_completion": "../../logs/today.txt.",
+          "example_expected_answer_matched": false,
+          "request_sha256": "caefaa0addcb302368df14bc63a0daf2010e479d22c1c0ff04112299776c2678"
+        },
+        {
+          "wall_seconds": 0.06300000000010186,
+          "tokens_excluding_special": 15,
+          "output_reported": true,
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 16,
+            "prompt_ms": 17.411,
+            "prompt_per_token_ms": 1.0881875,
+            "prompt_per_second": 918.9592786169662,
+            "predicted_n": 2,
+            "predicted_ms": 4.099,
+            "predicted_per_token_ms": 4.099,
+            "predicted_per_second": 243.96194193705782
+          },
+          "stop_type": "word",
+          "response_sha256": "46d6043a074c286c5059d44f220ce3b77135e1f6e92116ec28484bfe386efad2",
+          "id": "english-literal-path",
+          "exact_input": "The log file path is logs/आज.txt. Path: ",
+          "original_visible_completion": "[/INST]",
+          "example_expected_answer_matched": false,
+          "request_sha256": "c3c77d7207706ba0f8887289562f85817669408e7c25def4d350407188025c8a"
+        }
+      ],
+      "evidence_sha256": {
+        "result": "ecb543afed7c42cb4a59eeef96e05f81db904390d7f0015733a3787d1695231d",
+        "trace": "7867dee4eb741900ad27c326b1daa3722fb0b6f93f36c93e71236fc5e67ab854",
+        "header": "94b4b9042a7c7e5e3dd5a1b365a401923ca86ac9e2c4d72f611f981d4fb66fcc",
+        "native_receipt": "094166ed322b4fd053c07ccf99bfbdbdc8d35f5edcbb70b1ec485def6a290eb3"
+      },
+      "outputs_identical_to_2k": true
+    }
+  ]
+}

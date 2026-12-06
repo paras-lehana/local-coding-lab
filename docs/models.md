@@ -1,6 +1,8 @@
 # Models: results, configurations and individual records
 
-**Bonsai 2.5 coding and placement.** The first isolated TTL/LRU implementation passed **34/34** after its separate source-only formatting failure. Forty GPU layers reduced the measured default-xhigh greeting from 30.000 to 18.312 s with the same prompt and token counts. The 4K cache comparison has started. [Code and placement evidence](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md)
+**7 December Sarvam-1.** The compact base model delivered all twelve short continuations. It answered the capital of Karnataka correctly in Hindi and English and failed both exact Unicode-path controls. The roster now contains **33 of 54 response-observed** identities, 21 unobserved and zero expanded-complete checklists. [Sarvam-1 report](tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md) · [Identity catalog](../catalog/model-identities.json)
+
+**Bonsai 2.5 coding and placement.** The first isolated TTL/LRU implementation passed **34/34** after its separate source-only formatting failure. Forty GPU layers reduced the measured default-xhigh greeting from 30.000 to 18.312 s with the same prompt and token counts. The f16 4K replay passed. The matched q8_0 arm remains pending after an admission refusal. [Code and placement evidence](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md)
 
 **7 December Bonsai 2.5.** The agentic checkpoint served three exact greetings and a linked-file answer on the RTX 3080. It opened all six sources and scored **8/9 typed facts and 7/8 grounded citations**. A copied Unicode path caused both misses. The roster is **32 of 54 response-observed**, with 22 unobserved and zero expanded-complete checklists. The canonical ledger predates the Bonsai measurements. [Bonsai 2.5 results](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md) · [Identity catalog](../catalog/model-identities.json)
 

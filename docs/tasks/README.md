@@ -6,6 +6,8 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
+| 2026-12-07 | Sarvam-1 base IQ4_XS M23 | 33rd observed identity. Two language-matched city completions pass and two Unicode-path copies fail. The same outputs repeat with 2K, 4K and 8K reserved slots. | [Model record](2026-12-07-sarvam1/sarvam1-iq4xs.md) |
+| 2026-12-07 | Bonsai 2.5 27B PTQ1_0 M54 | 32nd observed identity. Six actual files, 8/9 facts and 7/8 citations. Isolated TTL/LRU 34/34 with a separate confirmed NaN defect. Forty GPU layers qualified and the CPU f16 replay passed. Further cache, coding, Indic, vision and normal editor tests are open. | [Model record](2026-12-05-qwen4-35b-plan/bonsai-2.5.md) |
 |2026-12-06|Qwen4-35B-A3B Q4_K_M M53|31st observed identity. Native greetings 17.437/8.031 s to first text. Linked-file reasoning512 passed 9/9 facts and 8/8 citations. Mixed f16 preserved all four 1K finals. Wider coding, context and editor coverage pending.|[Model record](2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md)|
 |2026-12-05|Gemma3-4B QAT M50|30th response-observed family; own CPU4K hi4.125s/1030input70.672s. Canonical fencedJSON failure; separate inner7facts/6maps. CPU9module proof,119.53125MiB allocated arenas; file/code/Indic/long-context/editor/vision pending,0expanded-complete|[Model record](2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)|
 |2026-12-05|Qwen3-8B Q4/Q6 M32|28reports/nine finite dispositions sealed; exact Q4/Q6 weights retired. Supplied29K CPUq8 and GPUq4 strict7facts/6maps/middle/UNKNOWN pass; actual file/coding/editor defects and untried expanded coverage remain. Unpromoted, identity29/52|[Model record](2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md)|

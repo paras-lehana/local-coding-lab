@@ -3,7 +3,7 @@
   "review_date": "2026-12-07",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "32 distinct response-observed identities /54 source-pinned targets /22 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
+  "counting_note": "33 distinct response-observed identities /54 source-pinned targets /21 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -1095,50 +1095,50 @@
     {
       "roster_id": "M23",
       "trained_checkpoint_id": "sarvamai/sarvam-1",
-      "name": "Sarvam1 base2B",
-      "status": "not-tried",
-      "stage": "announced",
+      "name": "Sarvam-1 base IQ4_XS",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "sarvamai/sarvam-1",
         "revision": "e9607337286ddf496d4a2562b194e489dcf3feea",
         "url": "https://huggingface.co/sarvamai/sarvam-1/tree/e9607337286ddf496d4a2562b194e489dcf3feea",
-        "license": null,
+        "license": "Sarvam noncommercial",
         "architecture": "llama",
-        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+        "scope": "Base text completion model optimized for Indic languages."
       },
       "artifact": {
-        "repo": "RichardErkhov/sarvamai_-_sarvam-1-gguf",
-        "revision": "a906fc534595f18deb69801385952ea9cf014a25",
-        "url": "https://huggingface.co/RichardErkhov/sarvamai_-_sarvam-1-gguf/tree/a906fc534595f18deb69801385952ea9cf014a25",
+        "repo": "bartowski/sarvam-1-GGUF",
+        "revision": "3bcf10bf1d019a55a8824cb648eb1b990a05ed41",
+        "url": "https://huggingface.co/bartowski/sarvam-1-GGUF/tree/3bcf10bf1d019a55a8824cb648eb1b990a05ed41",
         "files": [
           {
-            "filename": "sarvam-1.Q6_K.gguf",
-            "bytes": 2073810528,
-            "expected_sha256": "6a28d7e5461dac25917ba5cf56bf2f697ed8823e4a239b148f74c49271e47b2d"
+            "filename": "sarvam-1-IQ4_XS.gguf",
+            "bytes": 1384249184,
+            "expected_sha256": "1d630290e6ea3b82de0812a0a5b8f3e05a7d5c8b418f5d5d7de60c1dffb6771e"
           }
         ],
-        "total_bytes": 2073810528,
-        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+        "total_bytes": 1384249184,
+        "scope": "Verified local IQ4_XS file. The separate Q6 acquisition pin remains in the model plan."
       },
       "fit_tier": "small-base-control",
       "runtime_gate": "llama graph; base completion not instructed chat; noncommercial license",
       "test_question": "Base Hindi completion and token preservation; no claimed agent-code capability",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
-        "native_response": "not-tried",
-        "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
-        "model_specific_usp": "partial-or-not-tried",
-        "live_vscode_latest": "not-tried",
+        "artifact_identity": "verified-exact-iq4xs",
+        "native_response": "observed-raw-continuations",
+        "actual_file_grounding": "unsupported-base-workflow",
+        "common_coding": "raw-code-completion-not-tried",
+        "long_context": "configured-allocations-measured-actual-long-input-not-tried",
+        "useful_precision_and_settings": "2k-4k-8k-allocated-f16-slots-measured",
+        "model_specific_usp": "two-bilingual-city-completions-correct-two-path-copies-failed",
+        "live_vscode_latest": "unsupported-base-agent-workflow",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md",
+      "evidence_reference": "reports/2026-12-07-sarvam1-iq4xs-gpu29-base-completions.json"
     },
     {
       "roster_id": "M24",

@@ -80,3 +80,31 @@ Caspar's 26 November article makes a testable claim: training for handling tool 
 | 6. Disposition | Save one model report and list each condition, original source, supported/unsupported effort settings, real bugs, incomplete work and storage decision. | Compare against Qwen4 and archived Bonsai 2 on common completed evidence. Report long agent tasks separately from frozen 1,200 s scores. |
 
 A single slot removes concurrency as a variable. Temperature affects sampling. Neither setting proves a particular VRAM footprint. To test whether the newer training helps this user's workflow, the decisive outcome is whether the model opens the right files, incorporates feedback and lands a correct saved change in the real editor. [Selection rules and full procedure](plan.md) · [quant files and expected hashes](artifacts.json)
+
+## Reporting checklist and disposition
+
+| Area | Verified coverage and next missing evidence |
+|---|---|
+| Identity and provenance | **Done for PTQ1_0.** Publisher model and quant revision, file size and SHA256, pinned Prism CUDA release, reviewed template and the measured launch. Continue matching the same release identity across format variants. |
+| Short requests | **Done for 30 and 40 GPU layers.** Disabled, medium and native xhigh each returned `READY`; each request disabled prompt-cache reuse. Low live and a same-mode warm control remain untried. |
+| Instructions and actual files | **Partial.** Read all six exact files with honest inventory and one Unicode value error. Tool failure recovery and actual reread after an edited file remain untried. |
+| Executable coding | **Partial.** TTL/LRU passed 34/34 frozen checks and failed source-only formatting. The separate NaN input revealed a bug. The other eleven frozen questions need collection and review. |
+| Context and memory | **Partial.** One 4K slot, 997 actual populated tokens and four passing replay controls. CPU q8_0 refused admission once. Larger allocated and occupied cases and resident-page measurement are still open. |
+| Precision and tuning | **Partial.** Matched 30/40 layer greeting pair. Forty layers is the fastest tested phase for greetings. Q2, 48/full placement, matched KV controls and MTP remain untried. |
+| Advertised strengths | **Partial.** Six-file workflow and one exact Hindi status. Full Indic and multimodal fixtures are untried. Native image generation is outside the text/image-understanding artifact's capabilities. |
+| Normal VS Code | **Prepared.** The owned synthetic project is staged. Live greeting, file grounding, saved patch and freshness await the measured 8K cache run. |
+| Decision and reproducibility | **Retained for follow-up.** First evidence supports short questions and bounded Python stateful tasks with review. The Unicode and NaN defects are material for exact edits. No promotion or production availability claim. [Comparison](../../model-comparison.md) · [Task index](../README.md) |
+
+The 40-layer f16 control used this argv after replacing `$LabRoot` with the chosen installation directory. Run comparisons with one slot and a separate fresh owned process per measured condition. Capture the original request and answer, native timing, available RAM/commit/VRAM, exact version and final process stop.
+
+```powershell
+$runtime = Join-Path $LabRoot 'runtimes/prism-b12303-ba8becb-cuda124'
+$weights = Join-Path $LabRoot 'models/bonsai-2p5-27b-ptq1-prism-28a7093/Ternary-Bonsai-2.5-27B-PTQ1_0.gguf'
+& (Join-Path $runtime 'llama-server.exe') --model $weights --host 127.0.0.1 --port 8081 `
+  --alias lab-bonsai-2p5-ptq1-4k-gpu40 --device CUDA0 --gpu-layers 40 --ctx-size 4096 `
+  --parallel 1 --batch-size 32 --ubatch-size 32 --threads 6 --threads-batch 6 `
+  --load-mode mmap --no-repack --no-warmup --no-kv-offload --cache-type-k f16 --cache-type-v f16 `
+  --flash-attn on --spec-type none --no-mmproj --jinja --offline --verbose
+```
+
+The evidence used a Windows Job with an 8 GiB limit per process and per Job, a 4.5 GiB working-set ceiling and the prelaunch resource checks documented in the allocation report. The invocation above supplies native arguments. It does not apply the Windows ownership guard.
