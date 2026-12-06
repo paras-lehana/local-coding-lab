@@ -1,0 +1,125 @@
+{
+  "schema": "qwen4-35b-q4-csv_stream-delivery-v1",
+  "roster_id": "M53",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "task_id": "csv_stream",
+  "cohort": "diagnostic-frozen-coding-questions",
+  "outcome": "complete-review-pending",
+  "normal_owned_stop": true,
+  "checked_system_events_unchanged": true,
+  "resources": {
+    "minimum_free_ram_gib": 7.271419525146484,
+    "minimum_commit_available_gib": 5.355567932128906,
+    "minimum_free_vram_mib": 3759.0
+  },
+  "evidence_sha256": {
+    "delivery_result": "492d2f427d058c242d9acab240835206faae9d4f98cb008480e65f58cd90d8aa",
+    "native_receipt": "8c71b54c3c134250c3f6ee7ac9c320a4b432a5be4b03bbed9514f38fc5c01a5c",
+    "frozen_suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "request": "e187b47e7af37793246b67d255b90929e87bd101a9c5afcc36379ec763c9d7b6",
+    "response": "69bcf84703ed11759acd8737807d732cf68088a595f07628dfdf1e4ad3fe1d9c"
+  },
+  "profile": {
+    "gpu_expert_layers": 4,
+    "cache": "CPU f16 K/V",
+    "context_tokens": 4096,
+    "working_set_gib": 4.5,
+    "effort": "high (default)",
+    "temperature": 0,
+    "seed": 73,
+    "request_cap": 3072,
+    "deadline_seconds": 1200,
+    "reasoning_budget": 512
+  },
+  "matched_retry": {
+    "reasoning_budget_tokens": 512,
+    "native_applied": true,
+    "original_request_sha256": "6c136a636b19a2c9d0e3915ad58eac3d60686480099e83f9c7a3f52c5894d55e",
+    "original_response_sha256": "fa76e0cb6b2b342e4d7eba385556fc48c0fce555d5bafee14a356f7f6daae9a1",
+    "native_trace_sha256": "54ada152d08efbfc7181e28cc5d7e2be7a9e9458868728757a0e76e8fb102079",
+    "original_finish_reason": "length",
+    "original_wall_seconds": 767.2660000000033,
+    "original_first_visible_seconds": null
+  },
+  "delivery": {
+    "wall_seconds": 302.43700000000536,
+    "finish_reason": "stop",
+    "first_event_seconds": 34.89000000001397,
+    "first_content_seconds": 131.23399999999674,
+    "error": null
+  },
+  "actual_usage": {
+    "completion_tokens": 1389,
+    "prompt_tokens": 179,
+    "total_tokens": 1568,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "native_timings": {
+    "cache_n": 0,
+    "prompt_n": 179,
+    "prompt_ms": 34846.68,
+    "prompt_per_token_ms": 194.67418994413407,
+    "prompt_per_second": 5.136787780069723,
+    "predicted_n": 1389,
+    "predicted_ms": 267546.225,
+    "predicted_per_token_ms": 192.7566462536023,
+    "predicted_per_second": 5.187888560191795
+  },
+  "visible_final_bytes": 4053,
+  "raw_source_only_format_pass": false,
+  "raw_format_failure": "Markdown fence",
+  "whole_candidate_reviewed": true,
+  "reviewed_imports": [],
+  "reviewed_approach": "A state machine tracks unquoted, quoted and post-quote fields across chunks. CRLF and trailing terminator handling contain two concrete defects in static traces.",
+  "isolated_behavior": {
+    "status": "pending",
+    "expected_checks": 120,
+    "checks_passed": null
+  },
+  "embedded_tests_present": false,
+  "source_diagnostics": {
+    "candidate_executed": false,
+    "examples": [
+      {
+        "input_chunks": [
+          "a\r\nb"
+        ],
+        "expected": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ]
+        ],
+        "observed_by_source_trace": [
+          [
+            "ab"
+          ]
+        ],
+        "reason": "The pending CR branch consumes LF without ending the row and leaves the unquoted field buffer open."
+      },
+      {
+        "input_chunks": [
+          "a\n"
+        ],
+        "expected": [
+          [
+            "a"
+          ]
+        ],
+        "observed_by_source_trace": [
+          [
+            "a"
+          ],
+          [
+            ""
+          ]
+        ],
+        "reason": "After the LF closes the record, record_open remains true and end of input appends an extra empty row."
+      }
+    ]
+  }
+}

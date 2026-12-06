@@ -1,5 +1,7 @@
 # Current model comparison
 
+**6 December. Qwen4 capped CSV.** The 512-token reasoning ceiling produced a complete parser in 302.437 s after the default-high request ran out of output without producing code. Reviewing the capped implementation exposed a missing CRLF boundary and an extra row after a trailing line break. [Capped CSV and static traces](../reports/2026-12-06-qwen4-35b-q4-experts4-csv_stream3072-reasoning512.json)
+
 **6 December. Qwen4 isolated coding.** Seven of eleven diagnostic questions delivered complete source. The unchanged fenced implementations passed 306 of 306 isolated checks across Python, SQL and strict TypeScript. All seven replies failed the source-only format. Scheduling's standalone assertion remains incorrect, and four questions exhausted the output allowance. [Scores and individual evidence](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md#isolated-coding-results)
 
 **6 December. Qwen4 reasoning effort.** Native low, off and xhigh rendered and all returned the expected greeting. Off delivered in 3.500 s and emitted no reasoning. Xhigh took 8.469 s. This screen measured settings and delivery. Coding quality at those effort levels remains open. [Native effort screen](../reports/2026-12-06-qwen4-35b-q4-experts4-effort-greetings.json)

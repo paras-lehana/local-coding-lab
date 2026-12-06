@@ -84,6 +84,8 @@ Dependency ordering reached a natural stop at **216.625 s** with 108 actual inpu
 
 At default high, the streaming parser question hit the **3,072-token output limit** after **767.266 s**. The prompt occupied 179 tokens. The collected response contained **zero visible code bytes**, so syntax, formatting and behavior remain unscored. The owned process closed normally and the checked event inventory matched. A separate 512-token reasoning-ceiling retry with the same 4K slot, output allowance and deadline is armed after isolated grading. [CSV output-limit evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-csv_stream3072.json)
 
+The matched 512-token ceiling delivered a complete fenced parser at **302.437 s**, with first visible code at **131.234 s**. The saved response contains two specific bugs. Static tracing of `a\r\nb` predicted a single `ab` field because the CRLF branch never ends the record. Tracing `a\n` predicted an extra blank record because `record_open` stays true after the final line break. The 120-fixture isolated grade is queued on the original code. [Capped CSV and bug traces](../../../reports/2026-12-06-qwen4-35b-q4-experts4-csv_stream3072-reasoning512.json)
+
 ## Frozen weighted scheduling
 
 The model returned a fenced dynamic-programming solution with 118 actual input tokens and 1,241 output tokens. The first visible source arrived in 161.500 s and the answer finished in **335.610 s**. The raw response failed source-only formatting again. [Scheduling evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-schedule3072.json)
