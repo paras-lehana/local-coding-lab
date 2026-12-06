@@ -67,6 +67,21 @@ For the first acquisition, point the lab's downloader at `ggml-org/Qwen4-35B-A3B
 
 **Division of work once execution resumes.** One operator owns the engine and storage mutations. A reviewer verifies frozen sources and isolated grades after stop. An editor tester owns the disposable window during the scheduled IDE lane. Documentation uses stopped evidence and records planned / measured / resource-blocked / unsupported / interrupted separately. On a one-agent run, perform these roles sequentially. [Bonsai 2.5 follow-up](bonsai-2.5.md) · [article findings](../../../articles.md)
 
+## After the first live results
+
+The [measured Q4 report](qwen4-35b-q4.md) now supplies the control for subsequent changes. Use matched prompts and preserve separate limits. The Windows CUDA server runs at most one slot and one engine throughout.
+
+| Next comparison | Fixed and changed settings | Decision evidence |
+|---|---|---|
+| Delivery ceiling | Four routed layers on GPU, 4K CPU f16 KV, default high. TTL/LRU 2,048 versus 3,072 output tokens at the same 1,200 s limit. | A whole response and isolated correctness. Keep the first unclosed fence and clipped statement. |
+| Actual context replay | Same 4K/f16 profile. Fit actual 1K input tokens and run cold, exact repeat, middle edit and omitted history. | Slot capacity, measured arrival and reuse, source positions, changed value, omitted fact and individual strict/raw output checks. |
+| KV placement | Repeat the same 1K fixture and f16 precision. Let the runtime offload KV/KQV and check both CPU and GPU native buffers. | Request latency, reuse, identical supplied source, behavior and allocation. Placement can also change attention execution, so report what the native runtime actually does. |
+| KV precision | Keep the qualified placement, compare f16 with q8_0 for K and V at the same context and input. Verify actual supported sparse-index and recurrent arenas. | Do the answers and exact file path strings survive while the cache gets smaller. Grow actual inputs and configured capacity as separate measurements. |
+| Thinking effort | Keep the frozen TTL, file and history settings. Separately render and check low and xhigh for the exact model template, then compare to default high. | Time to first text, completion, format, code checks and citation quality. The 2,048-token reply already spends long enough reasoning to cut into the executable answer. |
+| RAM residency and expert cache | Start from the same four-layer profile and change the working-set cap from 4.5 to 5.5 GiB if fresh RAM permits. Separately try a 1,024 MiB MoE expert cache, checking actual GPU allocations and hit counters. | Matched prefill and decode under fixed input. Compare observed RAM and commit minima to the launch floors. Page faults alone cannot identify SSD reads. |
+
+The Q4 transfer left approximately 15.09 GiB on E. Under the existing 12.5 GiB reserve, the Bonsai PTQ1_0 file needs another **2.99 GiB**. The matched Unsloth UD-Q4_K_M set needs **45.27 GiB** free and the UD-Q6_K set **59.95 GiB** before runtime setup. Recovering just the fully measured ggml-org Q4 files would leave about 45.73 GiB at that snapshot. The Q6 acquisition would still be about **14.22 GiB short**. Recheck physical free space, exact retained plans and duplicate archive/cache usage before rotation. Publish and preserve the earlier measurements before removing any model component. [Per-file size and SHA-256 manifest](artifacts.json)
+
 ## Strata Qwen4 trial at 10 GB
 
 The public Strata 0.2.28 app still points Windows NVIDIA to q4-lite engine 0.1.74. Its Qwen4 packages include a Windows CUDA 12.9 build and a CUDA 13.0 build. The release names both the native Strata model tiers and the supported Unsloth GGUF path. Strata's own 36-prompt checks include the RTX 3060 and 3090. The RTX 3080 10 GB experiment needs local qualification and its own measurements. [Current app release](https://github.com/Niko1221/Strata/releases/tag/v0.2.28) · [Engine release](https://github.com/Niko1221/Strata/releases/tag/v0.2.26)
