@@ -1,5 +1,7 @@
 # Fifty-model autonomous campaign
 
+**6 December roster update.** Added M53 Qwen4-35B-A3B and M54 Bonsai 2.5 27B to the [candidate roster](../../../catalog/candidate-roster-50.json). The count is 30 response-observed identities across 54 planned targets, with 24 unobserved and zero expanded checklists complete. The new Bonsai release has a separate experiment entry pending confirmation of its training lineage for observed-identity counting.
+
 M50 sealed CPU4K checkpoint —5December09:16UTC.
 
 [Own stopped report](../../../reports/2026-12-05-gemma3-4b-qat-cpu4k-hi-and-context.json) binds greeting4.125s and1030input/177output

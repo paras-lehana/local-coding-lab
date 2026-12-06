@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**6 December · acquisition follow-through.** Confirmed the download process and its dependent coordinator were live. While the transfer continued, rendered 11 cases from the actual Qwen4 GGUF template and checked its effort, tool-result text and history settings. Initial unextended Jinja refused the custom generation tag. The repeated offline check preserved template bytes and added a generation passthrough. Appended the two pinned candidates to the roster and verified that response coverage stays at 30. [Template evidence](../reports/2026-12-06-qwen4-offline-template-preflight.json)
+
 ## 6 December 2026 · autonomous storage and test resumption
 
 Owner requested freeing exact re-downloadable weights, checking whether safe RAM recovery was possible, then resuming the full model checklist. The rotation recovered 35.04 GiB and the first Qwen4 shard verified. Ollama held no model and the active desktop workloads had user state. Read the repo instructions and prior evidence, confirmed Windows CUDA device discovery with both runtime builds, and exported stopped Gemma grades for scheduling and inventory. [Measured checkpoint](tasks/2026-12-05-qwen4-35b-plan/2026-12-06-resume.md)

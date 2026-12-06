@@ -1,9 +1,9 @@
 {
   "schema": "local-coding-lab-candidate-roster-v1",
-  "review_date": "2026-12-05",
+  "review_date": "2026-12-06",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "30 distinct response-observed identities /52 source-pinned targets /22 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
+  "counting_note": "30 distinct response-observed identities /54 source-pinned targets /24 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -2561,6 +2561,112 @@
       "model_report": "docs/tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md",
       "evidence_reference": "reports/2026-12-04-qwen3-06b-q8-cpu-subset-hi.json",
       "roster_extension_scope": "Added52nd source-pinned identity; original51 whole objects preserved. Does not reduce their27unobserved targets."
+    },
+    {
+      "roster_id": "M53",
+      "trained_checkpoint_id": "Qwen/Qwen4-35B-A3B",
+      "name": "Qwen4-35B-A3B ggml-org Q4_K_M",
+      "status": "planned-artifact-pinned",
+      "stage": "announced",
+      "source": {
+        "repo": "Qwen/Qwen4-35B-A3B",
+        "revision": "849378c8db0d4537b7c6731738147378729d8920",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/849378c8db0d4537b7c6731738147378729d8920",
+        "license": "apache-2.0",
+        "architecture": "qwen4exp (GGUF); qwen4_moe (publisher)",
+        "scope": "Exact publisher release; local response pending."
+      },
+      "artifact": {
+        "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+        "revision": "d41263c4956a3c8eaec6b6f3b7139b0f82fb7f2e",
+        "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF/tree/d41263c4956a3c8eaec6b6f3b7139b0f82fb7f2e",
+        "files": [
+          {
+            "filename": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+            "bytes": 10948032,
+            "expected_sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c"
+          },
+          {
+            "filename": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+            "bytes": 27989660224,
+            "expected_sha256": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634"
+          },
+          {
+            "filename": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+            "bytes": 4897230240,
+            "expected_sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7"
+          }
+        ],
+        "total_bytes": 32897838496,
+        "scope": "Pinned three-shard LFS metadata. Shard one verified locally; two and three still acquiring."
+      },
+      "fit_tier": "split-memory-and-disk-backed-n-gram-weights",
+      "runtime_gate": "Verify three shards and existing b13016 loader controls. Admit own 4K single-slot CPU f16 KV and CPU experts. Test precision, context and placement after qualification.",
+      "test_question": "Does the 35B hybrid MoE produce more correct, source-grounded edits and working long conversations than the local references?",
+      "checklist": {
+        "status": "incomplete",
+        "artifact_identity": "first shard verified locally; full set pending",
+        "native_response": "not-tried",
+        "actual_file_grounding": "not-tried",
+        "common_coding": "not-tried",
+        "long_context": "not-tried",
+        "useful_precision_and_settings": "not-tried",
+        "model_specific_usp": "not-tried",
+        "live_vscode_latest": "not-tried",
+        "seeds_and_held_out": "not-tried",
+        "report_retirement_review": "not-tried",
+        "full_checklist_complete": false
+      },
+      "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/plan.md"
+    },
+    {
+      "roster_id": "M54",
+      "trained_checkpoint_id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "name": "PrismML Ternary Bonsai 2.5 27B PTQ1_0",
+      "status": "planned-artifact-pinned",
+      "stage": "announced",
+      "source": {
+        "repo": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "revision": "28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/tree/28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+        "license": "apache-2.0",
+        "architecture": "Qwen3.8-27B hybrid attention, ternary g128 basis",
+        "scope": "Exact publisher release; local response pending.",
+        "announcement": "https://prismml.com/news/bonsai-2-5-27b"
+      },
+      "artifact": {
+        "repo": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "revision": "28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/tree/28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+        "files": [
+          {
+            "filename": "Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+            "bytes": 5993834848,
+            "expected_sha256": "929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe"
+          }
+        ],
+        "total_bytes": 5993834848,
+        "scope": "Pinned release file; no local download or response."
+      },
+      "fit_tier": "compact-gpu-first-challenger",
+      "runtime_gate": "Stage the pinned Prism runtime and verify its native PTQ1_0 loader. Qualify 4K without the MTP variant first.",
+      "test_question": "Does the 2.5 agent release recover from an invalid tool call, reread changed instructions and land a more reliable edit?",
+      "checklist": {
+        "status": "incomplete",
+        "artifact_identity": "remote metadata verified; local acquisition pending",
+        "native_response": "not-tried",
+        "actual_file_grounding": "not-tried",
+        "common_coding": "not-tried",
+        "long_context": "not-tried",
+        "useful_precision_and_settings": "not-tried",
+        "model_specific_usp": "not-tried",
+        "live_vscode_latest": "not-tried",
+        "seeds_and_held_out": "not-tried",
+        "report_retirement_review": "not-tried",
+        "full_checklist_complete": false
+      },
+      "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md",
+      "lineage_review": "Separate candidate for the vendor's agentic 2.5 release. Review the changed training lineage before adopting an additional response-observed identity. The earlier Bonsai 2 row remains attributed to the reviewed Qwen3.8-27B lineage."
     }
   ]
 }
