@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**7 December · compare exact linked rules and start Bonsai coding.** Verified every serialized file response against the frozen source and graded the raw final. Keep the Unicode path error with the original answer. Started the frozen TTL/LRU request on the same launch with a 512-token reasoning ceiling and a 3,072-token completion allowance. [Bonsai result](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md#linked-instructions-and-exact-file-values)
+
 **7 December · start native Bonsai and its file test.** Qualified the pinned PTQ1_0 pack with thinking disabled, medium and default xhigh on the same one-slot GPU30 profile. Verified actual text, layer and KV placement, native output and clean stop. Started the frozen file test on the same exact runtime arguments. [Bonsai standing report](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md)
 
 **7 December · qualify Gemma Q6 and acquire Bonsai.** The pinned Q6 GPU profile served a greeting and the original calibrated 1K question. All seven inner facts were correct, and the answer supplied no valid file mappings. Its owned Job exited cleanly. Started the single Bonsai 2.5 acquisition from the publisher's pinned revision using the space recovered from the duplicate. [Q6 result](../reports/2026-12-07-gemma3-4b-ptq-q6-gpu35-cpuq8-qualification.json) · [Bonsai plan](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md)

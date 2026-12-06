@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 00:35 IST · Bonsai 2.5 linked instructions.** The clean stopped run read all six exact sources, scored 8/9 typed facts and 7/8 grounded citations, and closed in 765.468 s. The only wrong value was the Unicode cache-directory literal. The fixed TTL/LRU collection started on its exact qualified launch. [File result](../reports/2026-12-07-bonsai-2p5-ptq1-gpu30-linked-files.json) · [Next experiments](tasks/2026-12-05-qwen4-35b-plan/2026-12-06-next-phase.md)
+
 **7 December 00:23 IST · Bonsai 2.5 response observed.** Verified the 5,993,834,848-byte PTQ1_0 file. Corrected a prelaunch Job timeout setting and completed all three exact greetings on a 30-layer profile. The closed Job left 3,305 MiB free VRAM and 6.32 GiB available RAM at its minima. The matched file workflow is running. Distinct response coverage is 32/54. [Bonsai qualification](../reports/2026-12-07-bonsai-2p5-ptq1-gpu30-qualification.json)
 
 **7 December 00:14 IST · coverage adoption.** Reloaded and checked the combined canonical index after adding 81 Qwen4 rows and 16 Gemma GPU rows. It contains 107 groups, 1,106 configurations and 958 attempt seals. All 861 original attempt records match. Reused eleven existing immutable parts and wrote only the additional or changed parts. [Coverage index](experiment-matrix.md)

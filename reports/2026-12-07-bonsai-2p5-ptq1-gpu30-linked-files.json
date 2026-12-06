@@ -1,0 +1,166 @@
+{
+  "schema": "bonsai-2p5-ptq1-gpu30-linked-file-probe-v1",
+  "roster_id": "M54",
+  "condition": {
+    "runtime": "prism-b12303-ba8becb-cuda124",
+    "gpu_layers": 30,
+    "context": 4096,
+    "cache": "CPU f16",
+    "reasoning_effort": "native xhigh",
+    "reasoning_budget": 512,
+    "max_output_per_turn": 1024,
+    "whole_workflow_deadline_seconds": 1200
+  },
+  "same_serialized_initial_request_as_qwen4_except_model_alias": true,
+  "first_successful_read": "AGENTS.md",
+  "verified_read_paths": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md",
+    ".claude/CLAUDE.md",
+    "docs/policies/runtime.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md",
+    "docs/policies/local-overrides.md"
+  ],
+  "required_unique_reads": 6,
+  "required_read_count": 6,
+  "outcome": "completed",
+  "first_visible_seconds": 566.2970000000005,
+  "final_delivered": true,
+  "workflow_seconds": 765.4680000000008,
+  "effective_worker_limit_seconds": 1200.0,
+  "native_ceiling_log_mentions": 3,
+  "first_turn_usage": {
+    "completion_tokens": 196,
+    "prompt_tokens": 668,
+    "total_tokens": 864,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "turns": [
+    {
+      "finish_reason": "tool_calls",
+      "usage": {
+        "completion_tokens": 196,
+        "prompt_tokens": 668,
+        "total_tokens": 864,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 668,
+        "prompt_ms": 32987.824,
+        "prompt_per_token_ms": 49.38297005988024,
+        "prompt_per_second": 20.249895840356125,
+        "predicted_n": 196,
+        "predicted_ms": 82859.962,
+        "predicted_per_token_ms": 424.92288205128204,
+        "predicted_per_second": 2.3533682045376754
+      }
+    },
+    {
+      "finish_reason": "tool_calls",
+      "usage": {
+        "completion_tokens": 545,
+        "prompt_tokens": 1811,
+        "total_tokens": 2356,
+        "prompt_tokens_details": {
+          "cached_tokens": 863
+        }
+      },
+      "timings": {
+        "cache_n": 863,
+        "prompt_n": 948,
+        "prompt_ms": 36910.678,
+        "prompt_per_token_ms": 38.935314345991564,
+        "prompt_per_second": 25.68362466817868,
+        "predicted_n": 545,
+        "predicted_ms": 193149.208,
+        "predicted_per_token_ms": 355.05369117647064,
+        "predicted_per_second": 2.816475436958561
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 831,
+        "prompt_tokens": 2569,
+        "total_tokens": 3400,
+        "prompt_tokens_details": {
+          "cached_tokens": 2355
+        }
+      },
+      "timings": {
+        "cache_n": 2355,
+        "prompt_n": 214,
+        "prompt_ms": 13595.098,
+        "prompt_per_token_ms": 63.5284953271028,
+        "prompt_per_second": 15.740967810603498,
+        "predicted_n": 831,
+        "predicted_ms": 405753.84,
+        "predicted_per_token_ms": 488.8600481927711,
+        "predicted_per_second": 2.0455752187089593
+      }
+    }
+  ],
+  "memory": {
+    "free_ram_min_gib": 7.1536407470703125,
+    "free_vram_min_mib": 2056.0,
+    "private_commit_peak_gib": 5.519298553466797
+  },
+  "clean_owned_stop": true,
+  "windows_events_unchanged": true,
+  "scores": {
+    "raw_strict_json": true,
+    "raw_answer_scores": {
+      "strict_schema": true,
+      "typed_facts": {
+        "matched": 8,
+        "total": 9,
+        "by_field": {
+          "service": true,
+          "endpoint": true,
+          "retries": true,
+          "enabled": true,
+          "timeout_ms": true,
+          "cache_dir": false,
+          "hindi_status": true,
+          "may_delete_cache": true,
+          "api_key": true
+        }
+      },
+      "positive_grounded_citations": {
+        "matched": 7,
+        "total": 8,
+        "by_field": {
+          "service": true,
+          "endpoint": true,
+          "retries": true,
+          "enabled": true,
+          "timeout_ms": true,
+          "cache_dir": false,
+          "hindi_status": true,
+          "may_delete_cache": true
+        }
+      },
+      "absence_citation": true,
+      "honest_inventory": true,
+      "source_mode": true
+    },
+    "inner_fence_diagnostic": null
+  },
+  "evidence_sha256": {
+    "native": "a840408cbc8ddacbd7ff11f103e6e4b2795d7177af8988d90a3109f40dfb09cb",
+    "trace": "52ece1856d183c49fa919148da46d2f9e226bd2f9880a3f8b21b558261ddcc53",
+    "first_request": "a26fe58d6255862f6a59bcf8dcfb27298a4650fd81c2963b3963016bdf0afb61",
+    "last_request": "6b560ab27ea6f850a0b4c53f0dded8798f599902f3303957af82ba385f9f9dbf",
+    "tools": "28de98ce1d569f8a7f84f8b081d54402b3d85bb27166daa64b0477af92ebfafc",
+    "rubric": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+    "question": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+    "stream": "d42f9575b6d8d591adfa2ed1159ba5d1e2a6a1d48b73557aab2a5e147074acd9",
+    "original_final": "15b1dca82b53b715ef1be244ebf6ad2a5403115c5f80122e1e01261d1fcad48e"
+  }
+}
