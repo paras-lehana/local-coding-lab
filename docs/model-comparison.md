@@ -1,5 +1,7 @@
 # Current model comparison
 
+**6 December. Qwen4 2,024-token occupied input.** All four finals matched the earlier 1,040-token replay in the same 8K slot. The exact repeat reused 2,020 tokens and finished in 42.312 s. The middle edit restored 13, took 247.031 s and returned the changed value. Native cache reservation stayed at 200 MiB. [2K input result](../reports/2026-12-06-qwen4-35b-q4-experts4-8k-slot-2k-input.json)
+
 **6 December. Qwen4 capped TTL/LRU.** Matching the original 3,072-token request except for its 512-token reasoning ceiling reduced wall time from 1,012.422 to 355.125 s. Both replies contain complete fenced code. The capped version uses imports supported by the frozen grader and still needs all 34 checks. [Capped TTL/LRU result](../reports/2026-12-06-qwen4-35b-q4-experts4-ttl_lru3072-reasoning512.json)
 
 **6 December. Qwen4 actual 2K harness stop.** The 8K loader qualified. The fitter rejected 2,048 before generating a request. The same bounded calibration now has an explicit local 2K target for the queued retry. [Harness-stop result](../reports/2026-12-06-qwen4-35b-q4-experts4-8k-slot-2k-input-harness-stop.json)
