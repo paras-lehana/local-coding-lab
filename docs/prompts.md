@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**6 December. Continued cache precision and capacity.** Reviewed the stopped mixed q8_0 answers, native buffer dtypes, real token counts and unchanged prompt hashes. Verified the same final bytes as f16. Armed two 8K slot runs after the coding collection, so input occupancy and configured capacity can be measured independently. [Reviewed q8_0 arm](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-q8.json)
+
 **6 December. Cache placement review.** Reviewed all four stopped f16 offload requests against the original calibrated input and final text. Verified native mixed CPU/CUDA allocation, exact changed fact and omission, and the owned stop. The matched TTL/LRU reasoning512 request was prepared with the same 3,072-token output cap as the completed control. Its native run remains pending. [f16 cache evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-f16.json)
 
 **6 December. Reviewed the complete capped Qwen4 file answer.** Verified exact initial HTTP bytes after removing the single budget field, all seven serialized tool deliveries, native budget logging, final SSE, strict rubric scores and deliberate owned process closure. The raw answer and tool logs remain in ignored local data. [Reviewed file evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json)

@@ -1,6 +1,8 @@
 # Task log — Local Coding Lab
 
-**6 December. Qwen4 f16 cache placement passed.** The four original final bodies matched, including the edited fact and omission. Offload-requested cold/repeat times were 233.031/48.437 s, versus 299.954/72.172 s with forced CPU. Verified actual mixed CPU/CUDA buffers. The offload-requested q8_0 arm has taken the next slot. [Matched cache result](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-f16.json)
+**6 December. Qwen4 mixed q8_0 replay completed.** All four finals match mixed f16. The forced-CPU q8_0 arm is next. An 8K slot test is armed after the coding queue, with separate calibrated 1K and 2K input conditions. [Measured q8_0 arm](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-q8.json)
+
+**6 December. Qwen4 f16 cache placement passed.** The four original final bodies matched, including the edited fact and omission. Offload-requested cold/repeat times were 233.031/48.437 s, versus 299.954/72.172 s with forced CPU. Verified actual mixed CPU/CUDA buffers. The mixed q8_0 pair followed this f16 control. [Matched cache result](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-f16.json)
 
 **6 December. Qwen4 passed the linked-file fixture.** The 512-token reasoning ceiling delivered strict JSON in 832.016 s, with 9/9 typed facts, 8/8 grounded citations and a correct null for the absent key. Seven successful serialized calls covered all six sources. The f16 placement pair followed this fixture. The remaining eleven separately bounded coding requests follow the cache matrix, isolated TTL/LRU review and residency arm. [Exact file evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json)
 
