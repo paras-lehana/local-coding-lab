@@ -1,5 +1,7 @@
 # Current model comparison
 
+**6 December. Qwen4 in normal Continue.** The owned VS Code greeting displayed `READY` after a 111.181 s wire exchange. A second request delivered four byte-exact attachments through the UI. The answer correctly identified the local policy and three bugs, with first visible text at 128.422 s. The separate edit trial is active. [Live Continue evidence](../reports/2026-12-06-qwen4-35b-q4-normal-continue-references.json)
+
 **6 December. Qwen4 capped two-file fix.** The original prompt exhausted its output allowance. The matched 512-token ceiling delivered both files as strict JSON in 501.125 s. The implementation mishandles both positive and negative half-cent ties. [Two-file retry and arithmetic traces](../reports/2026-12-06-qwen4-35b-q4-experts4-multi_file3072-reasoning512.json)
 
 **6 December. Qwen4 screenshot diagnostics.** The verified projector test read all 12 fields and returned null for the redacted commit. The image-omission control correctly noticed the missing attachment and answered in prose, failing the JSON requirement. [Vision pair](../reports/2026-12-06-qwen4-35b-q4-vision-diagnostics.json)

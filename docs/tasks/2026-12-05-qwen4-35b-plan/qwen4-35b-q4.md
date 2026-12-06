@@ -240,6 +240,12 @@ On the 4K mixed q8_0 profile, Qwen4 delivered **all eight answers in strict JSON
 
 The verified 614,194,208-byte Q8 projector let the same Q4 model read a synthetic diagnostics screenshot. It returned strict JSON with **12/12 exact fields** and `null` for the redacted build commit. The request occupied 968 input tokens and finished in **215.468 s**. The text-only control finished in **88.453 s** and correctly described the missing attachment, then gave a prose explanation and an example instead of the requested single JSON object. Both requests used the 4K slot, mixed q8_0 and a 512-token reasoning ceiling. The projector condition left a minimum of 2,786 MiB VRAM free and reached 7.29 GiB process private commit. This served profile generates text from image inputs. [Screenshot and omission evidence](../../../reports/2026-12-06-qwen4-35b-q4-vision-diagnostics.json)
 
+## Normal VS Code and Continue
+
+VS Code **1.149.0** and Continue **2.0.0** used a dedicated profile. The captured requests selected Qwen4, sent the **512-token reasoning ceiling**, and used an actual native 8K slot with a 6,000-token client context setting. The visible greeting returned `READY`. It took **111.181 s** on the wire. Native prefill consumed **86.978 s** across **501 input tokens**, including the automatic workspace rule and editor prompt. The bare API greeting used 29 input tokens.
+
+The follow-up used Continue's normal file picker. Its request contained all four reference files byte for byte, including source indentation. The model correctly named the active and superseded Python rules, explained the falsy-value, unknown-key and nested-mutation defects, and called for assertions on values and mutation isolation. It identified references it had received and acknowledged unread files. The 1,133-token request reused 637 tokens. First visible text came at **128.422 s** and the full reply at **193.326 s**. The separate Agent edit request is still running. Copilot remains a separate client test. [Live Continue evidence](../../../reports/2026-12-06-qwen4-35b-q4-normal-continue-references.json)
+
 ## Checklist before rotation
 
 | Item | Status | Evidence or next step |

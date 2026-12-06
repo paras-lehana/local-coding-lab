@@ -1,0 +1,143 @@
+{
+  "schema": "qwen4-35b-q4-normal-continue-reference-v1",
+  "roster_id": "M53",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "profile": {
+    "editor": "VS Code 1.149.0",
+    "extension": "Continue 2.0.0",
+    "mode": "Chat",
+    "client_context_limit": 6000,
+    "native_context_tokens": 8192,
+    "working_set_gib": 4.5,
+    "reasoning_budget_tokens": 512,
+    "max_output_tokens": 1024,
+    "cache": "mixed f16"
+  },
+  "requests": [
+    {
+      "request_index": 1,
+      "endpoint": "owned loopback recorder",
+      "model": "lab-qwen4-35b-ggml-q4km-4k-experts4",
+      "max_output_tokens": 1024,
+      "reasoning_budget_tokens": 512,
+      "request_roles": [
+        "system",
+        "user"
+      ],
+      "request_body_bytes": 2508,
+      "request_sha256": "f3e989cdab69710445a798a3618223ab559d745ababd48c493eea4d7ea1d7911",
+      "response_sha256": "000855f231f57cd9277a6208e1f1e4f0ef189728e81d5ec21d1b9296bbb55b45",
+      "recorder_receipt_sha256": "5f3157df42104c6c614703a69e73c1691fc3cc64abe82aa871fa2738f1fac824",
+      "wire_seconds": 111.180506,
+      "first_visible_sse_seconds": 110.96799999999348,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 137,
+        "prompt_tokens": 501,
+        "total_tokens": 638,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 501,
+        "prompt_ms": 86977.549,
+        "prompt_per_token_ms": 173.60788223552893,
+        "prompt_per_second": 5.760107128334923,
+        "predicted_n": 137,
+        "predicted_ms": 24177.449,
+        "predicted_per_token_ms": 177.77536029411766,
+        "predicted_per_second": 5.625076491734095
+      },
+      "visible_final": "READY"
+    },
+    {
+      "request_index": 2,
+      "endpoint": "owned loopback recorder",
+      "model": "lab-qwen4-35b-ggml-q4km-4k-experts4",
+      "max_output_tokens": 1024,
+      "reasoning_budget_tokens": 512,
+      "request_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "request_body_bytes": 5452,
+      "request_sha256": "ee34cb38d8366c37192ae5b32e825ba16a868e9405895b8beee3c5d287b3e528",
+      "response_sha256": "5ddfb6e99352fbb57a24a9d366f8595a92fce949562be911311b3fd2448eccb0",
+      "recorder_receipt_sha256": "bcd33179f695bf5596b041b49bdbdacfd481df325c2f30e94f842d7669651986",
+      "wire_seconds": 193.325752,
+      "first_visible_sse_seconds": 128.42199999999139,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 675,
+        "prompt_tokens": 1133,
+        "total_tokens": 1808,
+        "prompt_tokens_details": {
+          "cached_tokens": 637
+        }
+      },
+      "native_timing": {
+        "cache_n": 637,
+        "prompt_n": 496,
+        "prompt_ms": 81452.973,
+        "prompt_per_token_ms": 164.21970362903227,
+        "prompt_per_second": 6.0894032683128705,
+        "predicted_n": 675,
+        "predicted_ms": 111786.949,
+        "predicted_per_token_ms": 165.8560074183976,
+        "predicted_per_second": 6.029326375120945
+      },
+      "reviewed_answer": {
+        "exact_attached_paths_in_final": [
+          "src/config_loader.py",
+          ".claude/CLAUDE.md",
+          ".github/instructions/v2/python.md",
+          "docs/config-contract.md"
+        ],
+        "correct_active_and_superseded_rule": true,
+        "correct_falsy_override_bug": true,
+        "correct_unknown_override_bug": true,
+        "correct_nested_mutation_and_ownership_bug": true,
+        "appropriate_mutation_and_behavior_tests": true,
+        "no_edit_claim": true,
+        "unread_references_acknowledged": [
+          ".github/instructions/python-v1.md",
+          "docs/host.md"
+        ]
+      }
+    }
+  ],
+  "automatic_rule_visible": "workspace/AGENTS.md",
+  "wire_attachment_verification": {
+    "src/config_loader.py": {
+      "expected_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+      "method": "exact-user-attachment",
+      "exact": true
+    },
+    ".claude/CLAUDE.md": {
+      "expected_sha256": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+      "method": "exact-user-attachment",
+      "exact": true
+    },
+    ".github/instructions/v2/python.md": {
+      "expected_sha256": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+      "method": "exact-user-attachment",
+      "exact": true
+    },
+    "docs/config-contract.md": {
+      "expected_sha256": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235",
+      "method": "exact-user-attachment",
+      "exact": true
+    }
+  },
+  "timing_scope": "Loopback response timing and a separate real UI display check.",
+  "visible_ui_snapshot_sha256": {
+    "greeting": "91be3f915960962db53f91a232a8f4654c956c0d3674116fdd4718a1612d32ab",
+    "file_answer": "91be3f915960962db53f91a232a8f4654c956c0d3674116fdd4718a1612d32ab"
+  },
+  "backend_ready_sha256": "9063fed7ebd79874f540c63a381fbd25d0b4a59dbe6e5bffac99ce5ad750a5d0",
+  "fixture_scope": "Dedicated owned synthetic workspace; read-only normal Continue chat conditions."
+}
