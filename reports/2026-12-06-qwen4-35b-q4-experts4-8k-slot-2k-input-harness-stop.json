@@ -1,0 +1,126 @@
+{
+  "schema": "qwen4-35b-q4-8k-slot-2k-input-v1",
+  "roster_id": "M53",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "comparison": "The 8K slot loaded. The harness refused the 2K calibration target before any inference request.",
+  "reference_4k": {
+    "path": "reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-f16.json",
+    "sha256": "71ff799716f59afa0f3e9d05204478df644e97ad61fd4f205167a91b0963b905"
+  },
+  "reference_replay_result_sha256": "aaffc6e576b449197ed259d2e44fe9b9f402afbda70262f84e840d971a79d529",
+  "actual_context_tokens": 8192,
+  "occupied_input_target_excluding_tolerance": 2048,
+  "request_deadline_seconds": 650,
+  "working_set_gib": 4.5,
+  "placement_and_dtype_requested": [
+    "--kv-offload",
+    "f16"
+  ],
+  "active_allocator_arenas": {
+    "attention_kv": {
+      "native_total_mib": 160.0,
+      "by_device_mib": {
+        "CPU": 32.0,
+        "CUDA0": 128.0
+      },
+      "typed": {
+        "K": {
+          "dtype": "f16",
+          "mib": 80.0
+        },
+        "V": {
+          "dtype": "f16",
+          "mib": 80.0
+        }
+      }
+    },
+    "recurrent_state": {
+      "native_total_mib": 63.09,
+      "by_device_mib": {
+        "CPU": 19.12,
+        "CUDA0": 43.97
+      },
+      "typed": {
+        "R": {
+          "dtype": "f32",
+          "mib": 2.81
+        },
+        "S": {
+          "dtype": "f32",
+          "mib": 60.0
+        },
+        "P": {
+          "dtype": "f32",
+          "mib": 0.28
+        }
+      }
+    },
+    "sparse_index_kv": {
+      "native_total_mib": 40.0,
+      "by_device_mib": {
+        "CPU": 8.0,
+        "CUDA0": 32.0
+      },
+      "typed": {
+        "K": {
+          "dtype": "f16",
+          "mib": 40.0
+        },
+        "V": {
+          "dtype": "f16",
+          "mib": 0.0
+        }
+      }
+    }
+  },
+  "kv_plus_sparse_by_capacity_and_device_mib": {
+    "4K": {
+      "CPU": 20.0,
+      "CUDA0": 80.0
+    },
+    "8K": {
+      "CPU": 40.0,
+      "CUDA0": 160.0
+    }
+  },
+  "allocation_scope": "Reserved arena bytes include unoccupied cells. These totals exclude recurrent state, weights, compute workspace and physical process residency.",
+  "same_final_content_count": 0,
+  "resource_extrema": {
+    "ram_free_gib": 9.462562561035156,
+    "commit_available_gib": 7.1759796142578125,
+    "vram_free_mib": 3639.0,
+    "process_private_gib": 5.498020172119141,
+    "process_working_set_gib": 4.499977111816406
+  },
+  "resource_samples_sha256": "4a4d229cfbd145afd6cbe2943fee7270eb4ac9893c5ac1c71154c5f78e387c6e",
+  "native_trace_sha256": "cee754a9c9475d88f8a693d3f99dee61a6346ee3800bb5e06ec72e314694c14e",
+  "props_sha256": "62f8d89744bda908fe3ae108e7cf230c7136b890cc064b199c345c8efd1a3c0e",
+  "profile": "8k-slot-2k-input",
+  "terminal_phase": "context-incomplete",
+  "collection_error": "ValueError: Only the four predeclared input targets are allowed",
+  "scope": "Inline synthetic fixture. Full source paths, content and case outputs stay private.",
+  "fixture_and_rubric_sha256": {
+    "fixture": "256918928b83a5fdec8106540d545db6efa55c37e37420bc7c38ae8f4b72e36b",
+    "rubric": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8"
+  },
+  "engine_closed": true,
+  "native_receipt_sha256": "878cb741948c34224278c5f73a1618e4f9b6593336f0e42a86faa0d938773193",
+  "cases": [
+    {
+      "case": "cold",
+      "status": "not-tried"
+    },
+    {
+      "case": "repeat",
+      "status": "not-tried"
+    },
+    {
+      "case": "middle-edit",
+      "status": "not-tried"
+    },
+    {
+      "case": "omitted-history",
+      "status": "not-tried"
+    }
+  ]
+}

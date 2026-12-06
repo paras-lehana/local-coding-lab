@@ -1,5 +1,7 @@
 # Current model comparison
 
+**6 December. Qwen4 actual 2K harness stop.** The 8K loader qualified. The fitter rejected 2,048 before generating a request. The same bounded calibration now has an explicit local 2K target for the queued retry. [Harness-stop result](../reports/2026-12-06-qwen4-35b-q4-experts4-8k-slot-2k-input-harness-stop.json)
+
 **6 December. Qwen4 launched capacity versus input length.** A native 8K slot doubled the mixed f16 KV and sparse-index allocation from 100.00 to 200.00 MiB. With the same actual 1,040-token input, all four finals matched the 4K control. The edit returned the new value and reused 13 tokens. [8K capacity comparison](../reports/2026-12-06-qwen4-35b-q4-experts4-8k-slot-1k-input.json)
 
 **6 December. Qwen4 JavaScript deep merge.** The output limit stopped it inside the function after 629.953 s. The 11-question delivery pass closed with seven complete fenced answers and four output limits. Three limits occurred before any code was emitted. Isolated behavior grades remain separate. [Deep-merge result](../reports/2026-12-06-qwen4-35b-q4-experts4-js_merge3072.json)
