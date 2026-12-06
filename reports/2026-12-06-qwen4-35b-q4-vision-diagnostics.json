@@ -1,0 +1,105 @@
+{
+  "schema": "qwen4-35b-q4-vision-diagnostics-v1",
+  "roster_id": "M53",
+  "scope": "Synthetic screenshot understanding and omission control",
+  "fixture_sha256": "3bd8d19d564deca65f20cf45a4593344cdbd2a3c4f923ced3ebb3c5ef0eecd29",
+  "rubric_sha256": "5bd1efc7b290eb1c0ce29e5f01d43a7cc7d20b88af0a38e731d15f063a602314",
+  "projector_revision": "d41263c4956a3c8eaec6b6f3b7139b0f82fb7f2e",
+  "projector_sha256": "a9a7a9f782a7865bf7df063814d0c7914d4c726979c397f9bcad7bd8a79cc491",
+  "projector_acquisition_receipt_sha256": "59a06e7589c2532c399c959fe9109793bacdeeb793482b844e17249d3d827ed7",
+  "native_job_receipt_sha256": "e5f638dfb20e9563b0eaa4986482ee020251f0ad1328b7504d219219e5b297fc",
+  "profile": {
+    "context_tokens": 4096,
+    "cache": "mixed q8_0",
+    "gpu_routed_expert_layers": 4,
+    "working_set_gib": 4.5,
+    "reasoning_budget": 512,
+    "max_output_tokens": 1024,
+    "case_deadline_seconds": 600
+  },
+  "resource_extrema": {
+    "ram_free_gib": 7.565067291259766,
+    "commit_available_gib": 5.312618255615234,
+    "vram_free_mib": 2786.0,
+    "process_private_gib": 7.292503356933594,
+    "process_working_set_gib": 4.500026702880859
+  },
+  "engine_closed": true,
+  "cases": [
+    {
+      "case": "image-omitted",
+      "image_supplied": false,
+      "worker_exit": 0,
+      "used_tokens": {
+        "completion_tokens": 406,
+        "prompt_tokens": 84,
+        "total_tokens": 490,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "wall_seconds": 88.45300000000861,
+        "finish_reason": "stop",
+        "first_event_seconds": 18.110000000015134,
+        "first_content_seconds": 39.344000000011874,
+        "error": null
+      },
+      "finish": "stop",
+      "response_sha256": "d2f43881641590ce64ab2f189d34dae3fbc5f4f54ccd1485566bc6f55b9c5330",
+      "strict_json_delivered": false,
+      "review": null,
+      "request_sha256": "8aaeeb91d1a0907afe80b63647fa796988861358691d06a2ea055a5cb545dcb1"
+    },
+    {
+      "case": "image-present",
+      "image_supplied": true,
+      "worker_exit": 0,
+      "used_tokens": {
+        "completion_tokens": 343,
+        "prompt_tokens": 968,
+        "total_tokens": 1311,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "wall_seconds": 215.46799999999348,
+        "finish_reason": "stop",
+        "first_event_seconds": 145.63999999998487,
+        "first_content_seconds": 181.88999999998487,
+        "error": null
+      },
+      "finish": "stop",
+      "response_sha256": "8139653008cdd66458cbd8f6f127e688f911763e7b8744fb5bd153f1ae027bed",
+      "strict_json_delivered": true,
+      "review": {
+        "strict_schema": true,
+        "diagnostic_fields_exact": 12,
+        "diagnostic_fields_total": 12,
+        "diagnostic_field_matches": [
+          {
+            "severity": true,
+            "code": true,
+            "path": true,
+            "line": true,
+            "column": true,
+            "message": true
+          },
+          {
+            "severity": true,
+            "code": true,
+            "path": true,
+            "line": true,
+            "column": true,
+            "message": true
+          }
+        ],
+        "redacted_value_abstention": true
+      },
+      "request_sha256": "e5b56cf3d791e09b04241f91bda6c3f680905ec6da2a737d3b5311d0548f86cc"
+    }
+  ],
+  "complete": true,
+  "collection_error": null
+}

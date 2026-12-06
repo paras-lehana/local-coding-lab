@@ -234,6 +234,10 @@ This establishes that the server accepts and renders the settings. The planned d
 
 On the 4K mixed q8_0 profile, Qwen4 delivered **all eight answers in strict JSON**, with **6/6 deterministic cases** passing. It preserved numbers, negation, exact identifiers, false and zero, absent facts, and changed instruction precedence. The short English translation met all six Codex-reviewed criteria, including the original Devanagari filename and the required action order. The bilingual Python fix passed **9/9 isolated behavior vectors**. The eight requests took **29.969–90.094 s** each. This covers the eight frozen work prompts. [Indic screen](../../../reports/2026-12-06-qwen4-35b-q4-experts4-indic-eight.json) · [Isolated code grade](../../../reports/2026-12-06-qwen4-35b-q4-experts4-indic-code-grade.json)
 
+## Screenshot diagnostics
+
+The verified 614,194,208-byte Q8 projector let the same Q4 model read a synthetic diagnostics screenshot. It returned strict JSON with **12/12 exact fields** and `null` for the redacted build commit. The request occupied 968 input tokens and finished in **215.468 s**. The text-only control finished in **88.453 s** and correctly described the missing attachment, then gave a prose explanation and an example instead of the requested single JSON object. Both requests used the 4K slot, mixed q8_0 and a 512-token reasoning ceiling. The projector condition left a minimum of 2,786 MiB VRAM free and reached 7.29 GiB process private commit. This served profile generates text from image inputs. [Screenshot and omission evidence](../../../reports/2026-12-06-qwen4-35b-q4-vision-diagnostics.json)
+
 ## Checklist before rotation
 
 | Item | Status | Evidence or next step |
