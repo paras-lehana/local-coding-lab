@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**6 December · Qwen4 context replay completed.** Strict 7/7 facts and 6/6 citations for cold, repeat and edit; omission returned UNKNOWN. Both long forms used 1,040 input tokens. Repeat restored 1,036 tokens, while a middle edit with 430 shared tokens restored only 13. The file reasoning case has taken the next native slot. [Context evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16.json)
+
 **6 December · Qwen4 coding output-cap comparison.** Matched TTL/LRU retry finished at 2,252 generated tokens in 1,012.422 s. Its reasoning and old visible code prefix matched exactly. The fenced final fails source-only format. Isolated behavior checks are queued after the active 1K replay, file reasoning test and f16/q8_0 placement matrix. [Measured retry](../reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072.json)
 
 **6 December · Qwen4 extended file cap.** Same initial file request and four GPU expert layers. Six exact reads, 1,286 reused tokens on the final request, visible JSON at 938.484 s, and output limit at 986.640 s mid-citation. The 3,072-token TTL retry is live. The 1K cache replay and matched 512-token reasoning ceiling are queued. [Extended record](../reports/2026-12-06-qwen4-35b-q4-experts4-file1200-output-limit.json)

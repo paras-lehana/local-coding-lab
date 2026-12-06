@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**6 December · Context replay review between engines.** Read the original calibrated 1K answers and checked all frozen fields, typed zero/false, exact citations, the edited value and omitted history. The result identifies the native 13-token checkpoint behind the smaller edit reuse. The 512-token file case and the queued cache matrix retain independent results. [Reviewed replay](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16.json)
+
 **6 December · Continued autonomous comparison.** Collected the matched 3,072-token Qwen4 retry and reviewed its complete Python body for later isolated grading. Verified the old clipped response is preserved. Prepared three one-variable cache arms, checked their exact flags and source hashes, and verified eleven measurements for the canonical ledger append. The native replay proceeds with one engine at a time. [Coding evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072.json)
 
 **6 December · extended file answer.** Verified the unchanged initial request, first six exact tool replies and deliberate native closure. With 1,200 s available, visible JSON still hit the original 1,024-token cap. Current work preserves the raw output and continues with higher coding allowance, same-window replay, and one separate reasoning-ceiling control. All model scores and pending editor work keep the checklist open. [Closed file evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-file1200-output-limit.json)

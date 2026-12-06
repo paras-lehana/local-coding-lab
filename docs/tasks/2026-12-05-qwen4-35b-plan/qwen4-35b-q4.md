@@ -71,7 +71,20 @@ The separate 1,200 s file diagnostic used the same 4K settings and byte-identica
 ## TTL/LRU output allowance comparison
 
 Raising the cap from 2,048 to **3,072** was the only change in the serialized request. The model again processed **174 prompt tokens**, reproduced all earlier reasoning and all **3,290 bytes** of the clipped code, then closed the Python block. It reached a natural stop at **2,252 completion tokens**. First code appeared at **546.969 s** and the full answer took **1,012.422 s**, with **2.32 tok/s** native decode. Windows kept at least **5.58 GiB RAM**, **4.21 GiB available commit** and **3,886 MiB VRAM** free. The owned Job closed cleanly and checked events were unchanged. The fenced response fails the source-only format. The full original code has been reviewed for isolation and its frozen behavioral grade is queued after the cache sequence. [Matched 3,072-token result](../../../reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072.json)
- The same-profile 1K replay is collecting its first case. It uses cold, repeated, middle-edited and omitted inputs with actual native token counts, one fixed 4K allocation and before/after slot and process samples. The remaining matched 1K cache conditions are queued after the file reasoning test. Compare forced CPU and offload-requested placement with f16 and q8_0. Measure actual placement for attention, sparse-index and recurrent buffers separately, since offloading can leave some layers on CPU. Larger measured input rungs follow. A separate file request with a 512-token reasoning ceiling is queued after the replay. It keeps default high, the 1,200 s workflow deadline and the 1,024-token output budget, changing only the reasoning ceiling. Low and xhigh effort settings still need matched trials. A whole task remains incomplete until its original answer and isolated behavior checks can be reviewed.
+ ## 1K context replay on CPU f16 cache
+
+All four cases completed in the same 4K slot. The first three delivered strict JSON with **7/7 typed facts and 6/6 exact source mappings** each. The middle edit returned the new value. With prior input omitted, the model returned exactly `UNKNOWN`.
+
+| Case | Actual input | Reused | Native prefill | Complete request |
+|---|---:|---:|---:|---:|
+| Cold | 1,040 | 0 | 212.816 s | 299.954 s |
+| Identical repeat | 1,040 | 1,036 | 1.137 s | 72.172 s |
+| Middle edit | 1,040 | 13 | 177.604 s | 239.204 s |
+| Omitted history | 67 | 0 | 8.099 s | 16.140 s |
+
+The cold and repeat finals were byte-identical. The edited prompt shared **430 native tokens** with the original, but the server restored the earlier **13-token recurrent checkpoint** and recomputed 1,027 tokens. In the identical repeat it restored the 1,036-token checkpoint. The active allocation was 80 MiB attention KV, 20 MiB sparse-index KV and 63.09 MiB recurrent state on CPU. The restored state records showed 63.094 MiB per checkpoint. Minimum available RAM was **5.42 GiB**, commit **3.87 GiB** and VRAM **3,847 MiB**. The process peaked at **6.45 GiB private commit** with the 4.5 GiB working-set ceiling. These are measured request and process counters. They do not establish physical page residency per buffer or accuracy in a larger window. [Calibrated context result](../../../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16.json)
+
+ The remaining matched 1K cache conditions are queued after the file reasoning test. Compare forced CPU and offload-requested placement with f16 and q8_0. Measure actual placement for attention, sparse-index and recurrent buffers separately, since offloading can leave some layers on CPU. Larger measured input rungs follow. A separate file workflow with a 512-token reasoning ceiling is running after the replay. It keeps default high, the 1,200 s workflow deadline and the 1,024-token output budget, changing only the reasoning ceiling. Low and xhigh effort settings still need matched trials. A whole task remains incomplete until its original answer and isolated behavior checks can be reviewed.
 
 ## Checklist before rotation
 
@@ -81,7 +94,7 @@ Raising the cap from 2,048 to **3,072** was the only change in the serialized re
 | Short-request qualification | done | Both exact finals, accepted timing, resource samples and owned closure. |
 | Instructions and actual files | incomplete | Both placements delivered six exact reads but reached the 450 s deadline. At 1,200 s and the same output cap, the four-layer run clipped visible JSON at 986.640 s. The fixed reasoning-ceiling control is queued. Correctness and citations are unscored. |
 | Executable coding | incomplete | The TTL/LRU case hit 2,048 output tokens mid-statement. The matched 3,072-token retry delivered the whole Python block and failed the source-only format. Its isolated behavior checks and the other eleven coding cases remain pending. |
-| Context and memory | incomplete | Native 4K allocation and small prefix reuse measured. Run actual token rungs with repeat, middle edit and omitted history. |
+| Context and memory | incomplete | 4K allocation and all four 1K replay cases measured, with strict typed retrieval, edited value and omission passing. Larger input rungs and the cache-placement comparison remain pending. |
 | Precision and useful tuning | incomplete | Default high and CPU f16 KV observed; the 0/4/8 GPU expert placement screen is done. Larger contexts, other quants, cache dtypes and high/xhigh still need comparisons. |
 | Advertised strengths | not-tried | Indic and vision/video pending supported runtime. This model serves text; no native image generation credit. |
 | Live VS Code | not-tried | Owned synthetic workspace is staged. Verify serialized source, file selection, real edits and freshness in normal editor flows. |
