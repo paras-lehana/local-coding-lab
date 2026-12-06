@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 01:10 IST · actual Sarvam context and a lower-footprint Bonsai arm.** Closed all four Sarvam cache placements and precisions on 7,642 actual tokens. q8_0 used 476 MiB versus 896 MiB f16. Source-path output failed the long test across all arms. The two short examples copied the path, and isolated raw code passed only 1/6 behaviors. The separate Bonsai CPU q8_0 trial started with 30 layers while the existing 40-layer condition awaits its VRAM floor. [Sarvam cache matrix](../reports/2026-12-07-sarvam1-iq4xs-occupied-cache-and-demos.json)
+
 **7 December 01:03 IST · Sarvam-1 base inference observed.** Verified the exact IQ4_XS file and closed three GPU29 Jobs. The same four raw completions replay across 2K, 4K and 8K allocation. Both city answers were correct and both literal path copies failed. Coverage moves to 33/54 identities. [Sarvam-1 evidence](../reports/2026-12-07-sarvam1-iq4xs-gpu29-base-completions.json)
 
 **7 December 00:56 IST · Bonsai context and next fit.** The 40-layer CPU f16 replay passed all four controls at 997 actual populated input tokens. The isolated NaN check exposed a missing TTL validation outside the frozen score. The matched q8_0 arm was refused before native load at 5,921 MiB free against 6,144 MiB required. The pinned 1.384 GB Sarvam-1 IQ4_XS transfer began under its independently checked E-drive reserve. [Bonsai retention](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md#retention-and-freshness-in-the-4k-slot) · [Sarvam plan](model-research/2026-12-07/sarvam-1-device-control.md)

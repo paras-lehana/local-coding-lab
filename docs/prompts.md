@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**7 December · separate Sarvam retention, speed and syntax.** Matched GPU/RAM f16/q8_0 cache settings at one configuration and 7,642 actual tokens. The long fixture exposed literal transliteration in every arm despite correct prefix reuse. The short copy examples succeeded. The reviewed, unchanged Python completions passed one of six isolated behavioral checks. [Sarvam report](tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md)
+
 **7 December · test the small Indic base model on exact completion prompts.** Verified the published IQ4_XS SHA and kept the model out of the instruction-agent cohort. Collected the same four raw requests in three context allocations, with complete native timing and original outputs. [Sarvam-1 report](tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md)
 
 **7 December · complete the first Bonsai cache replay.** Preserved the cold, exact-repeat, changed-middle and omitted-context responses and their actual token counts. All four passed their exact answer checks. The first matched 40-layer q8_0 launch was refused at admission, and the separate Sarvam-1 fit lane started from its pinned low-storage plan. [Replay and admission](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md#retention-and-freshness-in-the-4k-slot)
