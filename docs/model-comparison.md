@@ -1,5 +1,7 @@
 # Current model comparison
 
+**6 December. Qwen4 TypeScript validation.** It delivered complete fenced source in 458.594 s. Strict compilation and runtime behavior are still pending under the pinned TypeScript 5.9.3 checker. [TypeScript result](../reports/2026-12-06-qwen4-35b-q4-experts4-ts_validation3072.json)
+
 **6 December. Qwen4 SQL interval merging.** It returned a fenced query using a running prior maximum in 280.656 s. The format check failed and the 20 SQLite behavior checks are queued. [SQL interval result](../reports/2026-12-06-qwen4-35b-q4-experts4-sql_islands3072.json)
 
 **6 December. Qwen4 SQL reporting.** The high-effort profile emitted a complete query after 200.094 s. The fence failed the raw format check, while its preaggregation and join logic await 20 read-only SQLite fixtures. [SQL reporting result](../reports/2026-12-06-qwen4-35b-q4-experts4-sql_report3072.json)

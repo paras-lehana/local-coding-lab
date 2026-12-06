@@ -104,6 +104,10 @@ Qwen4 returned one complete query in **200.094 s**, with first visible SQL at **
 
 The second complete query arrived in **280.656 s**, with first visible SQL at **230.906 s**. It compares each interval's start with the largest end among preceding intervals. This is the intended way to preserve nested intervals and merge touching endpoints. The answer used a Markdown fence again. The unchanged query has 20 separate read-only fixtures queued. [SQL interval evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-sql_islands3072.json)
 
+## Frozen TypeScript pagination validation
+
+Qwen4 finished the complete TypeScript answer in **458.594 s**, with first visible code at **316.484 s**. The candidate uses a discriminated union, checks ASCII decimal strings and safe positive integers, and defaults only missing values. It used a Markdown fence despite the source-only instruction. The unchanged answer is queued for strict TypeScript 5.9.3 compilation and 25 additional isolated checks. [TypeScript evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-ts_validation3072.json)
+
 ## 1K context replay on CPU f16 cache
 
 All four cases completed in the same 4K slot. The first three delivered strict JSON with **7/7 typed facts and 6/6 exact source mappings** each. The middle edit returned the new value. With prior input omitted, the model returned exactly `UNKNOWN`.

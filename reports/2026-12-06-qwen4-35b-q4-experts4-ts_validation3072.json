@@ -1,0 +1,71 @@
+{
+  "schema": "qwen4-35b-q4-ts_validation-delivery-v1",
+  "roster_id": "M53",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "task_id": "ts_validation",
+  "cohort": "diagnostic-frozen-coding-questions",
+  "outcome": "complete-review-pending",
+  "normal_owned_stop": true,
+  "checked_system_events_unchanged": true,
+  "resources": {
+    "minimum_free_ram_gib": 8.649429321289062,
+    "minimum_commit_available_gib": 6.116859436035156,
+    "minimum_free_vram_mib": 3759.0
+  },
+  "evidence_sha256": {
+    "delivery_result": "07e1f0a0416477260c48b21c3a1ce3e6409737824715263465ba4bc4d05e5946",
+    "native_receipt": "80d3656ad52a6bc4ea723b146e4940a5ab8185ee67765e682e5fb0a04a25483c",
+    "frozen_suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "request": "36927f6c59829b8e950f5ff07e140bb478dab6eb23cdb3485262b2ea52b94646",
+    "response": "fc145fe43c7cc994ee48cff3d4658d790ffcb285bb8ca6b43b65aa1b95c4f1e7"
+  },
+  "profile": {
+    "gpu_expert_layers": 4,
+    "cache": "CPU f16 K/V",
+    "context_tokens": 4096,
+    "working_set_gib": 4.5,
+    "effort": "high (default)",
+    "temperature": 0,
+    "seed": 73,
+    "request_cap": 3072,
+    "deadline_seconds": 1200
+  },
+  "delivery": {
+    "wall_seconds": 458.59399999998277,
+    "finish_reason": "stop",
+    "first_event_seconds": 36.64100000000326,
+    "first_content_seconds": 316.48399999999674,
+    "error": null
+  },
+  "actual_usage": {
+    "completion_tokens": 2013,
+    "prompt_tokens": 198,
+    "total_tokens": 2211,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "native_timings": {
+    "cache_n": 0,
+    "prompt_n": 198,
+    "prompt_ms": 36597.418,
+    "prompt_per_token_ms": 184.83544444444442,
+    "prompt_per_second": 5.410217737218511,
+    "predicted_n": 2013,
+    "predicted_ms": 421955.469,
+    "predicted_per_token_ms": 209.7194179920477,
+    "predicted_per_second": 4.768275677924677
+  },
+  "visible_final_bytes": 2289,
+  "raw_source_only_format_pass": false,
+  "raw_format_failure": "Markdown fence",
+  "whole_candidate_reviewed": true,
+  "reviewed_imports": [],
+  "reviewed_approach": "Use a discriminated result union, an ASCII digit regex and Number.isSafeInteger to validate independently. Default only missing values and report errors in page then pageSize order.",
+  "isolated_behavior": {
+    "status": "pending",
+    "expected_checks": 26,
+    "checks_passed": null
+  },
+  "embedded_tests_present": false
+}
