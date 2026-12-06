@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**7 December · qualify Gemma Q6 and acquire Bonsai.** The pinned Q6 GPU profile served a greeting and the original calibrated 1K question. All seven inner facts were correct, and the answer supplied no valid file mappings. Its owned Job exited cleanly. Started the single Bonsai 2.5 acquisition from the publisher's pinned revision using the space recovered from the duplicate. [Q6 result](../reports/2026-12-07-gemma3-4b-ptq-q6-gpu35-cpuq8-qualification.json) · [Bonsai plan](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md)
+
 **7 December · resume Gemma and make room for Bonsai.** Preserved the fixed event interval when renewing the three individual Gemma QAT lanes. All three closed normally. Reviewed and isolated the exact returned code, including a separate worker-pool timeout diagnostic. Matched both copies of the tested Qwen3.5-9B Q4 digest and removed its E duplicate. Verified the retained staging copy and measured the new disk space. [Gemma report](tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)
 
 **6 December · grade the saved Qwen4 two-file answer.** The original frozen evaluator rejected the diagnostic attribute before reaching the checks. Ran the unchanged source through the same 15 checks with the exact type-name allowance inside the separate networkless sandbox. The result was 8/15, including five bad half-cent conversions and two incorrect invoicing totals. [Original screen and diagnostic](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md#isolated-coding-results)

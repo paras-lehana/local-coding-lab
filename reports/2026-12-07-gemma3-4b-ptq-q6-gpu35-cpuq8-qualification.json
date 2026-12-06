@@ -1,0 +1,131 @@
+{
+  "schema": "gemma3-4b-ptq-q6-own-gpu35-cpuq8-qualification-v1",
+  "roster_id": "M50",
+  "model": "gemma3-4b-it-ptq-q6_k-community",
+  "artifact": {
+    "repo": "bartowski/google_gemma-3-4b-it-GGUF",
+    "revision": "71506238f970075ca85125cd749c28b1b0eee84e",
+    "filename": "google_gemma-3-4b-it-Q6_K.gguf",
+    "bytes": 3190604192,
+    "sha256": "ee175bbd0c5ab8b3fdc9b707c98df2d0086d5b22e4d79e4dbeec927385b8c659"
+  },
+  "runtime": "b11838-noprefetch-v1",
+  "gpu_layers": 35,
+  "configured_context_tokens": 4096,
+  "cpu_kv_dtype": "q8_0",
+  "cpu_kv_buffer_mib": [
+    42.5,
+    77.03
+  ],
+  "cuda_model_mib": 3036.56,
+  "cpu_mapped_model_mib": 525.0,
+  "working_set_limit_gib": 4,
+  "job_and_process_commit_limit_bytes_each": 7516192768,
+  "job_stop_reason": "qualification-complete",
+  "job_wall_seconds": 200.07799999999952,
+  "clean_owned_stop": true,
+  "monitored_events_unchanged": true,
+  "cases": {
+    "hi-cold": {
+      "wire": {
+        "wall_seconds": 1.125,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.34399999999914144,
+        "first_content_seconds": 0.34399999999914144,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 34,
+        "prompt_tokens": 10,
+        "total_tokens": 44,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 10,
+        "prompt_ms": 282.324,
+        "prompt_per_token_ms": 28.232400000000002,
+        "prompt_per_second": 35.4202972471345,
+        "predicted_n": 34,
+        "predicted_ms": 778.011,
+        "predicted_per_token_ms": 23.576090909090908,
+        "predicted_per_second": 42.415852732159316
+      },
+      "input_sha256": "5541b5cfb339aacb3612829658152777655a92e78564b8bfb29b82dba168c005",
+      "request_sha256": "c19773036e7115eb652bfd89494816a08d4c957aea9f054379bd8f9b8e30d0e0",
+      "response_sha256": "9ff9a09745aa55fd87ff25c40d5b47ccf89bd3ab50bb8537cdcbac2ba14ff865"
+    },
+    "context-1024-cold": {
+      "wire": {
+        "wall_seconds": 11.906000000000859,
+        "finish_reason": "stop",
+        "first_event_seconds": 3.2190000000009604,
+        "first_content_seconds": 3.2190000000009604,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 155,
+        "prompt_tokens": 1030,
+        "total_tokens": 1185,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 1030,
+        "prompt_ms": 3171.97,
+        "prompt_per_token_ms": 3.0795825242718444,
+        "prompt_per_second": 324.71933845528173,
+        "predicted_n": 155,
+        "predicted_ms": 8689.072,
+        "predicted_per_token_ms": 56.42254545454546,
+        "predicted_per_second": 17.72341166007141
+      },
+      "input_sha256": "301e1447c2e019c7281f8f80458c168ad308da4f8a81eb3608d9473bc6466337",
+      "request_sha256": "133b94c3534ae98e549d9e08ea5f0ec2ddd089c70b27af309686f8fe9b72424b",
+      "response_sha256": "343cd4ac7479053a48dd80a6ae97582488ff371f9aa6ff43945b4b57d2314d19"
+    }
+  },
+  "context_grading": {
+    "strict_json_pass": false,
+    "frozen_fact_score": null,
+    "frozen_source_mapping_score": null,
+    "same_unmodified_inner_object_diagnostic": {
+      "facts": [
+        7,
+        7
+      ],
+      "source_mappings": [
+        0,
+        6
+      ]
+    },
+    "observed_error": "The citations dictionary repeats answer values instead of providing the required file paths."
+  },
+  "memory": {
+    "samples": 76,
+    "peak_working_set_gib": 3.521526336669922,
+    "peak_private_commit_gib": 3.8416290283203125,
+    "available_ram_min_gib": 6.9488525390625,
+    "available_commit_min_gib": 17.155052185058594,
+    "free_device_vram_min_mib": 2567.0,
+    "peak_gpu_c": 50.97
+  },
+  "physical_kv_occupancy_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "evidence_sha256": {
+    "native_receipt": "85004586d4953bf9d60172dc0d313060ec74dbd6ea3a40972a7c2e91f7e165ab",
+    "qualification": "3db352bdc95365783c8c70e458030f5371a65399b945835e6625423ba11a1c4a",
+    "fixture": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8",
+    "memory": "0a66f2f5010d1346b8e4e4c22befd6fd8b026ec3202130e9acdbb8eddad4cc60",
+    "native_trace": "d3365974d9947e99e8b364dd7e1a8c2d7ca629990184ac5310239a174f9bf46b"
+  },
+  "scoped_to": [
+    "bare greeting",
+    "one inline 1030-token cold response"
+  ],
+  "additional_trained_identities": 0
+}

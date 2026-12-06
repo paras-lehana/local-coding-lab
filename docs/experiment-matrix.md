@@ -1,5 +1,7 @@
 # Experiment coverage index
 
+**7 December current ledger.** The canonical split index covers **1,106 configurations across 107 groups** with **958 sealed attempts**. It includes the 81-row Qwen4 analysis and the 16 Gemma GPU rows. Qwen4's coding, context, cache and editor delivery remain separate observations. Gemma's frozen and diagnostic verdicts keep their own rows. The additional effective context-input metric is unset for earlier configs where it was unmeasured. [Canonical machine-readable index](../catalog/experiment-ledger.json) · [All configurations and CSV pages](../reports/2026-12-07-experiment-tables-qwen4-gemma-gpu-v1/README.md) · [Page manifest](../reports/2026-12-07-experiment-tables-qwen4-gemma-gpu-v1/manifest.json)
+
 M50 sealed CPU4K checkpoint —5December09:16UTC.
 
 [Own stopped report](../reports/2026-12-05-gemma3-4b-qat-cpu4k-hi-and-context.json) binds greeting4.125s and1030input/177output
