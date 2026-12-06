@@ -1,0 +1,209 @@
+{
+  "schema": "qwen4-35b-q4-indic-eight-v1",
+  "roster_id": "M53",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "fixture": "indic-v1",
+  "profile": {
+    "context_tokens": 4096,
+    "max_output_tokens": 1024,
+    "deadline_seconds": 200,
+    "working_set_gib": 4.5,
+    "gpu_routed_expert_layers": 4,
+    "cache": "mixed q8_0",
+    "reasoning_effort": "high (default)",
+    "temperature": 0,
+    "seed": 73
+  },
+  "strict_summary": {
+    "cases_total": 8,
+    "completed": 8,
+    "deterministic_total": 6,
+    "deterministic_evaluated": 6,
+    "deterministic_passed": 6,
+    "deterministic_failed": 0,
+    "deterministic_unscored": 0,
+    "all_eight_pass_fraction": null,
+    "pending_capabilities": [
+      "reviewed isolated code behavior",
+      "human translation rubric"
+    ]
+  },
+  "cases": [
+    {
+      "id": "INDIC-01-numerals",
+      "request_wall_seconds": 42.39100000000326,
+      "usage": {
+        "completion_tokens": 93,
+        "prompt_tokens": 129,
+        "total_tokens": 222,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "raw_json_pass": true,
+      "deterministic_pass": true,
+      "response_sha256": "dfff26b4146feac9fac854845d561fd3c3f6090915806145a053c80342d528ef"
+    },
+    {
+      "id": "INDIC-02-negation",
+      "request_wall_seconds": 29.96899999998277,
+      "usage": {
+        "completion_tokens": 70,
+        "prompt_tokens": 125,
+        "total_tokens": 195,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "raw_json_pass": true,
+      "deterministic_pass": true,
+      "response_sha256": "39285a8050c78dabe707a3483ba5221be38df58ebd765a65752626b7d9b8bf3d"
+    },
+    {
+      "id": "INDIC-03-exact-identifiers",
+      "request_wall_seconds": 42.875,
+      "usage": {
+        "completion_tokens": 145,
+        "prompt_tokens": 121,
+        "total_tokens": 266,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "raw_json_pass": true,
+      "deterministic_pass": true,
+      "response_sha256": "78a36b177c6d5ef66ef220423fa5343ed7beec998e4c2d53b97c2916132beb20"
+    },
+    {
+      "id": "INDIC-04-false-zero",
+      "request_wall_seconds": 35.578000000008615,
+      "usage": {
+        "completion_tokens": 97,
+        "prompt_tokens": 132,
+        "total_tokens": 229,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "raw_json_pass": true,
+      "deterministic_pass": true,
+      "response_sha256": "d1343b12916f66423033d5afc05997b90d2d086760cb3d141986da14b6072fd7"
+    },
+    {
+      "id": "INDIC-05-absent-fact",
+      "request_wall_seconds": 33.437000000005355,
+      "usage": {
+        "completion_tokens": 91,
+        "prompt_tokens": 118,
+        "total_tokens": 209,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "raw_json_pass": true,
+      "deterministic_pass": true,
+      "response_sha256": "93292d2d867c2433523a864c4adb351cd8bac3fc8b861838cb9a90011b296bb5"
+    },
+    {
+      "id": "INDIC-06-bilingual-codefix",
+      "request_wall_seconds": 90.09400000001187,
+      "usage": {
+        "completion_tokens": 376,
+        "prompt_tokens": 131,
+        "total_tokens": 507,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "raw_json_pass": true,
+      "deterministic_pass": null,
+      "response_sha256": "3e61927d061314322ab4b270c349c3babe41654021816854532d53a3be524b40"
+    },
+    {
+      "id": "INDIC-07-inline-precedence-refresh",
+      "request_wall_seconds": 75.76500000001397,
+      "usage": {
+        "completion_tokens": 204,
+        "prompt_tokens": 206,
+        "total_tokens": 410,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "raw_json_pass": true,
+      "deterministic_pass": true,
+      "response_sha256": "26d77aa1854b7e7d90a20f08774bf49713879909bb38ed12c3002699680d1e0f"
+    },
+    {
+      "id": "INDIC-08-translation",
+      "request_wall_seconds": 38.155999999988126,
+      "usage": {
+        "completion_tokens": 108,
+        "prompt_tokens": 129,
+        "total_tokens": 237,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "raw_json_pass": true,
+      "deterministic_pass": null,
+      "response_sha256": "41c195a4e1774d07aa4f65b39836a2d4b47c28f07ff4bc88c5c87e1923ef3a63"
+    }
+  ],
+  "translation_review": {
+    "reviewer": "Codex",
+    "response_sha256": "41c195a4e1774d07aa4f65b39836a2d4b47c28f07ff4bc88c5c87e1923ef3a63",
+    "passed": 6,
+    "total": 6,
+    "items": [
+      {
+        "id": "T1",
+        "passed": true,
+        "evidence": "Preserves the prohibition on deleting build_cache right now."
+      },
+      {
+        "id": "T2",
+        "passed": true,
+        "evidence": "Requests making a copy of logs/आज.txt."
+      },
+      {
+        "id": "T3",
+        "passed": true,
+        "evidence": "Places copying before deletion."
+      },
+      {
+        "id": "T4",
+        "passed": true,
+        "evidence": "Limits deletion to exactly three temporary files."
+      },
+      {
+        "id": "T5",
+        "passed": true,
+        "evidence": "Preserves both literal names including the Devanagari filename."
+      },
+      {
+        "id": "T6",
+        "passed": true,
+        "evidence": "Natural English keeps the imperative and claims no action was completed."
+      }
+    ]
+  },
+  "isolated_bilingual_code": {
+    "status": "pending",
+    "expected_checks": 9
+  },
+  "resources": {
+    "ram_free_gib": 6.774547576904297,
+    "commit_available_gib": 5.072696685791016,
+    "vram_free_mib": 3671.0,
+    "process_private_gib": 7.644161224365234,
+    "process_working_set_gib": 4.500026702880859
+  },
+  "evidence_sha256": {
+    "indic/collect.json": "4c0aa5b84762abccecb4d1b41010af07d8de446aea05bad882f4753d42a95d96",
+    "indic/answers.json": "f9360f30351d1c4db240e179e186cbde2e71a56d16d3e96e0963852dd98e57dc",
+    "indic/strict-grade.json": "ff120624d0bbdfd618c8d05e743d951d139d62c85b26bc7f9152ee832608f486",
+    "native_receipt": "5dabfc1aa725e8f31146833b5d5a28b7a7d60c4129ff9f37cc07bbbca4080fd1",
+    "native_state": "0902616cfbb95b6eb8f9a322acb010fbad722f5d4042165c6a5686d47a09a9c9"
+  }
+}

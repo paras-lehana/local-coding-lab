@@ -230,6 +230,10 @@ The pinned runtime rendered the requested `reasoning_effort` values `low`, `off`
 
 This establishes that the server accepts and renders the settings. The planned dependency-ordering pair and linked-file replay address whether xhigh makes better coding and instruction decisions.
 
+## Hindi and Hinglish instruction checks
+
+On the 4K mixed q8_0 profile, Qwen4 delivered **all eight answers in strict JSON**, with **6/6 deterministic cases** passing. It preserved numbers, negation, exact identifiers, false and zero, absent facts, and changed instruction precedence. The short English translation met all six Codex-reviewed criteria, including the original Devanagari filename and the required action order. The bilingual Python fix passed **9/9 isolated behavior vectors**. The eight requests took **29.969–90.094 s** each. This covers the eight frozen work prompts. [Indic screen](../../../reports/2026-12-06-qwen4-35b-q4-experts4-indic-eight.json) · [Isolated code grade](../../../reports/2026-12-06-qwen4-35b-q4-experts4-indic-code-grade.json)
+
 ## Checklist before rotation
 
 | Item | Status | Evidence or next step |

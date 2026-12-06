@@ -1,0 +1,23 @@
+{
+  "schema": "qwen4-35b-q4-frozen-indic-code-grade-v1",
+  "roster_id": "M53",
+  "task_id": "INDIC-06-bilingual-codefix",
+  "original": {
+    "path": "reports/2026-12-06-qwen4-35b-q4-experts4-indic-eight.json",
+    "sha256": "98ffd4e34d2d0375b24973762d7b2e905da8b5678959c8b0bfb7f98f64e36402"
+  },
+  "raw_json_pass": true,
+  "isolated_grade": {
+    "response_sha256": "3e61927d061314322ab4b270c349c3babe41654021816854532d53a3be524b40",
+    "code_bytes_unchanged": true,
+    "expected_checks": 9,
+    "checks_passed": 9,
+    "all_checks_reached": true,
+    "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+    "outcome_sha256": "2d1a43aae43506f7f78f85c7cfdb9630bda0f7d3243c4820732c1c111dcc6f49"
+  },
+  "namespace_probe_passed": true,
+  "candidate_repaired": false,
+  "execution_scope": "Unchanged decoded code string, original nine frozen behavioral vectors in Linux isolation.",
+  "review_sha256": "22b3dfe20d2583317701e05a20f02c1e269e14440f5d06764137c4ab043309e9"
+}
