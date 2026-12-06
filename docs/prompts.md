@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**7 December · resume Gemma and make room for Bonsai.** Preserved the fixed event interval when renewing the three individual Gemma QAT lanes. All three closed normally. Reviewed and isolated the exact returned code, including a separate worker-pool timeout diagnostic. Matched both copies of the tested Qwen3.5-9B Q4 digest and removed its E duplicate. Verified the retained staging copy and measured the new disk space. [Gemma report](tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md)
+
 **6 December · grade the saved Qwen4 two-file answer.** The original frozen evaluator rejected the diagnostic attribute before reaching the checks. Ran the unchanged source through the same 15 checks with the exact type-name allowance inside the separate networkless sandbox. The result was 8/15, including five bad half-cent conversions and two incorrect invoicing totals. [Original screen and diagnostic](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md#isolated-coding-results)
 
 **6 December · resume Qwen4 and check RAM.** Verified empty Ollama inventory, measured current RAM, commit and VRAM, and checked the Windows restart log. Isolated grades from the exact capped Qwen4 answers are TTL/LRU 34/34 and CSV 75/120. The first matched batch arm was refused before load by the VRAM gate. [Qwen4 report](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md#prompt-batch-admission-after-the-owner-switch)

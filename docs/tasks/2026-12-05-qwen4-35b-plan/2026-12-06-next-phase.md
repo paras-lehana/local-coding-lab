@@ -4,6 +4,8 @@ The next execution starts with the installed **Qwen4-35B-A3B Q4_K_M** on the RTX
 
 **6 December 23:37 IST, resumption.** The owner switched models and resumed the campaign. The isolated TTL/LRU and CSV grades are published. The first Qwen4 batch arm was refused at 6,381 MiB free VRAM versus its 7,000 MiB floor. Return to that matched batch arm when the gate qualifies. The committed Q4 files and all prior evidence are available. In the interim use the saved two-file grader and the independently qualified Gemma lanes when their gates pass. [Current results](qwen4-35b-q4.md#prompt-batch-admission-after-the-owner-switch)
 
+**7 December execution update.** The saved Qwen4 two-file answer passed 8/15 under a separate narrower screen. Gemma QAT delivered the last three coding cases. Its separate report has their two frozen scores and the worker-pool liveness diagnostic. The verified duplicate Qwen3.5-9B Q4 copy reclaimed 5.29 GiB on E, bringing measured free space to 19.52 GiB before acquiring Bonsai. The retained staging copy can restore the lab path. Finish the bounded Gemma Q6 GPU qualification before beginning the one-file Bonsai transfer. [Gemma report](../2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md) · [Bonsai trial](bonsai-2.5.md)
+
 ## Saved position
 
 | Lane | Verified at the checkpoint | Resume from here |

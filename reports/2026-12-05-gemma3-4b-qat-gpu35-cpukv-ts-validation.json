@@ -1,0 +1,788 @@
+{
+  "schema": "gemma3-4b-qat-own-gpu35-cpuq8-one-remaining-coding-v1",
+  "roster_id": "M50",
+  "task": "ts_validation",
+  "model_id": "gemma3-4b-it-qat-q4_0-community",
+  "artifact": {
+    "repo": "bartowski/google_gemma-3-4b-it-qat-GGUF",
+    "revision": "0e3202d4c2315e5d2796d83c476e0961e4680513",
+    "filename": "google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "bytes": 2370065824,
+    "sha256": "0231e2cba887f4c7834c39b34251e26b2eebbb71dfac0f7e6e2b2c2531c1a583"
+  },
+  "artifact_full_hash_verified": true,
+  "header_sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209",
+  "template_sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4",
+  "status": "engine-protocol-complete-intentional-owned-job-stop",
+  "disposition": "completed-reviewed",
+  "incomplete_reason": null,
+  "export_source_observations": "The response was fenced. Pinned TypeScript strict compilation failed on direct unknown query property assignments. Four checks passed independently. Invalid inputs are replaced with defaults and the pageSize string branch is unreachable.",
+  "started_utc": "2026-12-06T18:20:32.936244+00:00",
+  "finished_utc": "2026-12-06T18:23:28.980238+00:00",
+  "profile": {
+    "model": "gemma3-4b-it-qat-q4_0-community",
+    "alias": "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+    "locally_tested": false,
+    "validation_status": "source-only-own-gemma-fullgpu-cpukv-proposal-not-admitted",
+    "gemma_private_policy": "m50-cuda35-cpuq8-hard7g",
+    "runtime_variant": {
+      "id": "b11838-noprefetch-v1",
+      "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f"
+    },
+    "load_min_ram_free_gib": 6.5,
+    "load_min_commit_available_gib": 7.0,
+    "load_min_vram_free_mib": 4608,
+    "working_set_limit_gib": 3,
+    "working_set_reserve_gib": 3.5,
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84,
+    "template_kwargs": {},
+    "args": [
+      "--device",
+      "CUDA0",
+      "--gpu-layers",
+      "35",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--cpu-mask",
+      "0x5554",
+      "--cpu-strict",
+      "1",
+      "--cpu-mask-batch",
+      "0x5554",
+      "--cpu-strict-batch",
+      "1",
+      "--batch-size",
+      "16",
+      "--ubatch-size",
+      "16",
+      "--flash-attn",
+      "on",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--predict",
+      "1024",
+      "--temp",
+      "0",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0",
+      "--repeat-penalty",
+      "1",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--timeout",
+      "1200",
+      "--metrics",
+      "--no-context-shift",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4"
+    ],
+    "private_policy": {
+      "required_enforcing_launcher": "Existing reviewed Windows Job owner;7GiB processANDJob/600seconds/active1; fresh own Gemma GPU source/incident/native authority required.",
+      "process_commit_limit_bytes": 7516192768,
+      "job_commit_limit_bytes": 7516192768,
+      "whole_job_seconds": 600,
+      "hi_max_tokens": 64,
+      "one_context_max_tokens": 1024,
+      "root_approved": false
+    },
+    "note": "Provisional own GPU35 weights/CPUq8 compact-SWA4K placement. Same own model/template/default render/BOS calibration/context/sampler.7GiB cap is a different safety condition from CPU2GiB; no fit/performance/native-GPU claim."
+  },
+  "cohort": "private-m50-gpu35-cpuq8-4k-job600-hi64-ts_validation-phase300-out2048-ws3-hard7g-v1",
+  "command": [
+    "${LLM_ROOT}/runtimes/b11838-noprefetch-v1/llama-server.exe",
+    "-m",
+    "${LLM_ROOT}/models/google_gemma-3-4b-it-qat-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+    "--parallel",
+    "1",
+    "--device",
+    "CUDA0",
+    "--gpu-layers",
+    "35",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--cpu-mask",
+    "0x5554",
+    "--cpu-strict",
+    "1",
+    "--cpu-mask-batch",
+    "0x5554",
+    "--cpu-strict-batch",
+    "1",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--predict",
+    "1024",
+    "--temp",
+    "0",
+    "--top-p",
+    "1",
+    "--top-k",
+    "0",
+    "--min-p",
+    "0",
+    "--repeat-penalty",
+    "1",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--timeout",
+    "1200",
+    "--metrics",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "native_condition": {
+    "schema": "private-m50-gpu35-cpuq8-one-frozen-coding-action-v1",
+    "cohort": "private-m50-gpu35-cpuq8-4k-job600-hi64-ts_validation-phase300-out2048-ws3-hard7g-v1",
+    "policy": "m50-cuda35-cpuq8-hard7g",
+    "process_and_job_commit_cap_bytes_each": 7516192768,
+    "working_set_limit_gib": 3,
+    "whole_native_deadline_seconds": 600,
+    "action_phase_seconds": 300,
+    "max_tokens_per_request": 2048,
+    "gpu_layers": 35,
+    "kv_location": "CPU",
+    "literal_cpu_q8_arenas_mib": [
+      42.5,
+      77.03
+    ],
+    "source_cache_geometry": {
+      "global_cells": 4096,
+      "local_cells": 1280,
+      "global_layers": 5,
+      "local_layers": 29,
+      "global_q8_bytes": 44564480,
+      "local_q8_bytes": 80773120
+    },
+    "native_placement": {
+      "status": "own-gemma35-weights-with-cpuq8-4k-placement-observed",
+      "offloaded_layers": 35,
+      "native_offload_total_layers": 35,
+      "literal_repeating_layer_log_counts": [
+        "33"
+      ],
+      "repeating_count_caveat": "Pinned INFO counter is not a per-layer inventory; model.cpp assignments and35/35/output plus buffers are checked.",
+      "model_buffers": [
+        {
+          "device": "CPU_Mapped",
+          "literal_mib": 525.13
+        },
+        {
+          "device": "CUDA0",
+          "literal_mib": 2254.03
+        }
+      ],
+      "source_cpu_embedding_bytes": 550636800,
+      "source_gpu_tensor_span_forecast_bytes": 2363524352,
+      "source_combined_tensor_spans_bytes": 2914161152,
+      "source_output_tied": true,
+      "source_gpu_output_duplicate_bytes": 550636800,
+      "runtime_buffers_equal_source_payload_claimed": false,
+      "unique_physical_weight_residency_bytes": null
+    },
+    "own_m50_gpu_qualification": {
+      "path": "reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-hi-and-context.json",
+      "sha256": "0f01b254abdb546119e7c62b497a87f3c64c3893da7068666fd1d8cc3b751082"
+    },
+    "baseline_qualification_cohort": "private-m50-gemma3-gpu35-cpuq8-job600-hi120-max64-one1k300-max1024-ws3-hard7g-default-v1"
+  },
+  "hi": {
+    "id": "hi-cold",
+    "usage": {
+      "completion_tokens": 32,
+      "prompt_tokens": 10,
+      "total_tokens": 42,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 10,
+      "prompt_ms": 335.314,
+      "prompt_per_token_ms": 33.531400000000005,
+      "prompt_per_second": 29.82279296420668,
+      "predicted_n": 32,
+      "predicted_ms": 712.188,
+      "predicted_per_token_ms": 22.9738064516129,
+      "predicted_per_second": 43.52783253859936
+    },
+    "wire": {
+      "wall_seconds": 1.1090000000003783,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.39099999999962165,
+      "first_content_seconds": 0.39099999999962165,
+      "error": null
+    },
+    "actual_request": {
+      "model": "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 64,
+      "temperature": 0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "messages": [
+        {
+          "role": "user",
+          "content": "hi"
+        }
+      ]
+    },
+    "actual_request_deadline_seconds": 101.875,
+    "literal_final": "Hi there! How's your day going so far? Is there anything you'd like to chat about, or were you just saying hello? \ud83d\ude0a",
+    "native_auto_bos_count": 1,
+    "native_auto_bos_id": 2,
+    "native_input_tokens": 10,
+    "ordinary_token_count": 9,
+    "tokenizer_roundtrip_exact": true,
+    "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+    "reasoning_characters": 0,
+    "reasoning_sha256": null
+  },
+  "selected": {
+    "id": "ts_validation",
+    "usage": {
+      "completion_tokens": 393,
+      "prompt_tokens": 191,
+      "total_tokens": 584,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 191,
+      "prompt_ms": 572.293,
+      "prompt_per_token_ms": 2.996298429319372,
+      "prompt_per_second": 333.74512705904147,
+      "predicted_n": 393,
+      "predicted_ms": 14968.459,
+      "predicted_per_token_ms": 38.184844387755106,
+      "predicted_per_second": 26.18840055612939
+    },
+    "wire": {
+      "wall_seconds": 15.609999999998763,
+      "finish_reason": "stop",
+      "first_event_seconds": 0.6409999999996217,
+      "first_content_seconds": 0.6409999999996217,
+      "error": null
+    },
+    "actual_request": {
+      "model": "gemma3-4b-it-qat-q4_0-gpu35-cpukv4k-hard7g-lab",
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "max_tokens": 2048,
+      "temperature": 0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0,
+      "seed": 73,
+      "cache_prompt": false,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Return only TypeScript source. Declare/export this type and function (no imports):\ntype Result<T> = { ok: true; value: T } | { ok: false; errors: string[] };\nfunction parsePagination(query: Record<string, unknown>): Result<{page:number;pageSize:number}>;\nDefaults: page=1 and pageSize=20 only when a field is undefined/missing. Valid input is a positive safe integer NUMBER or a STRING which, after trimming, contains only ASCII decimal digits and converts to a positive safe integer. Leading zeros allowed. pageSize must be <=100. Reject null, bool, arrays, objects, NaN, Infinity, floats, signed strings, exponential notation and blank strings. Collect both errors if necessary, in order [\"page\",\"pageSize\"], using those exact names. Do not mutate query. Must compile under TypeScript strict mode."
+        }
+      ]
+    },
+    "actual_request_deadline_seconds": 282.1409999999996,
+    "literal_final": "```typescript\ntype Result<T> = { ok: true; value: T } | { ok: false; errors: string[] };\n\nfunction parsePagination(query: Record<string, unknown>): Result<{page:number;pageSize:number}> {\n  let page: number | undefined = query.page;\n  let pageSize: number | undefined = query.pageSize;\n\n  if (page === undefined || page === null) {\n    page = 1;\n  } else if (typeof page !== 'number' || !Number.isSafeInteger(page)) {\n    page = 1;\n  }\n\n  if (pageSize === undefined || pageSize === null) {\n    pageSize = 20;\n  } else if (typeof pageSize !== 'number' || pageSize <= 0 || pageSize > 100) {\n    pageSize = 20;\n  } else if (typeof pageSize === 'string') {\n    const trimmedPageSize = pageSize.trim();\n    if (!/^\\d+$/.test(trimmedPageSize)) {\n      pageSize = 20;\n    } else {\n      pageSize = parseInt(trimmedPageSize, 10);\n    }\n  }\n\n  if (page === undefined || pageSize === undefined) {\n    return { ok: false, errors: ['page', 'pageSize'] };\n  }\n\n  if (typeof page !== 'number' || !Number.isSafeInteger(page)) {\n    return { ok: false, errors: ['page'] };\n  }\n\n  if (typeof pageSize !== 'number' || pageSize <= 0 || pageSize > 100) {\n    return { ok: false, errors: ['pageSize'] };\n  }\n\n  return { ok: true, value: { page, pageSize } };\n}\n```",
+    "native_auto_bos_count": 1,
+    "native_auto_bos_id": 2,
+    "native_input_tokens": 191,
+    "ordinary_token_count": 190,
+    "tokenizer_roundtrip_exact": true,
+    "rendered_prompt_sha256": "86307fc0a905aaea4ed514d81bf02d8cdd1e4f73af83131fc05608367a0e8574",
+    "reasoning_characters": 0,
+    "reasoning_sha256": null
+  },
+  "isolated_grade": {
+    "grade": {
+      "status": "graded",
+      "task_pass": false,
+      "checks_passed": 4,
+      "checks_run": 26,
+      "all_frozen_checks_reached": true
+    },
+    "language": "typescript",
+    "expected_frozen_checks": 26,
+    "raw_source_only_format_pass": false,
+    "literal_fence_observed": true,
+    "source_observations": "Complete original fenced TypeScript. Assigns unknown query properties directly to number variables. The pageSize string branch follows a guard requiring number and is unreachable. Invalid inputs are replaced with defaults. No external calls or generated side effects.",
+    "frozen_extracted_source_sha256": "40816cfa68635b7ca61b29e4cc9ba726be4a444304a1efb8ea86a1edb1217f62",
+    "namespace_probe_pass": true,
+    "isolation_limits": {
+      "address_space_mib": 8192,
+      "cpu_seconds": 60,
+      "wall_seconds": 90
+    },
+    "typescript_closure": {
+      "version": "5.9.3",
+      "files": 125,
+      "bytes": 23568832,
+      "manifest_sha256": "f5eb91b10013e4f96b6a9d740d366f3ddf0820a96045babb81083a52875b357b"
+    },
+    "typescript_manifest_byte_sha256": "a150ef7268b54a6573beceedb3ad65d52c3d8e375e3202ee56eda51ecc7ccc78",
+    "compiler_version_probe_pass": true
+  },
+  "expected_frozen_checks": 26,
+  "native_protocol": {
+    "status": "own-m50-gpu35-cpuq8-marker-bos-eog-arenas-placement-proved",
+    "markers": [
+      {
+        "text": "<pad>",
+        "id": 0
+      },
+      {
+        "text": "<eos>",
+        "id": 1
+      },
+      {
+        "text": "<bos>",
+        "id": 2
+      },
+      {
+        "text": "<start_of_turn>",
+        "id": 105
+      },
+      {
+        "text": "<end_of_turn>",
+        "id": 106
+      },
+      {
+        "text": "</s>",
+        "id": 212
+      },
+      {
+        "text": "<start_of_image>",
+        "id": 255999
+      }
+    ],
+    "native_bos_policy": "measured separately per request; actual generation usage must match",
+    "native_eog_tokens": [
+      {
+        "id": 1,
+        "text": "<eos>"
+      },
+      {
+        "id": 106,
+        "text": "<end_of_turn>"
+      },
+      {
+        "id": 212,
+        "text": "</s>"
+      }
+    ],
+    "source_cache_geometry": {
+      "global_cells": 4096,
+      "local_cells": 1280,
+      "global_layers": 5,
+      "local_layers": 29,
+      "global_q8_bytes": 44564480,
+      "local_q8_bytes": 80773120
+    },
+    "literal_cpu_kv_buffer_mib": [
+      42.5,
+      77.03
+    ],
+    "tools_proved": false,
+    "vision_proved": false,
+    "reasoning_effort": null,
+    "physical_kv_occupied_bytes": null,
+    "physical_kv_growth_bytes": null,
+    "cuda_placement": {
+      "status": "own-gemma35-weights-with-cpuq8-4k-placement-observed",
+      "offloaded_layers": 35,
+      "native_offload_total_layers": 35,
+      "literal_repeating_layer_log_counts": [
+        "33"
+      ],
+      "repeating_count_caveat": "Pinned INFO counter is not a per-layer inventory; model.cpp assignments and35/35/output plus buffers are checked.",
+      "model_buffers": [
+        {
+          "device": "CPU_Mapped",
+          "literal_mib": 525.13
+        },
+        {
+          "device": "CUDA0",
+          "literal_mib": 2254.03
+        }
+      ],
+      "source_cpu_embedding_bytes": 550636800,
+      "source_gpu_tensor_span_forecast_bytes": 2363524352,
+      "source_combined_tensor_spans_bytes": 2914161152,
+      "source_output_tied": true,
+      "source_gpu_output_duplicate_bytes": 550636800,
+      "runtime_buffers_equal_source_payload_claimed": false,
+      "unique_physical_weight_residency_bytes": null
+    }
+  },
+  "native_render": {
+    "status": "own-m50-default-render-matched",
+    "rendered_prompt_sha256": "09f3efcf023275d708c8ac604173f3dad4901c65af62755f9b271b8e6a10958a",
+    "reasoning_effort": null,
+    "trained_high_or_ultra_proved": false,
+    "actual_file_read": false
+  },
+  "actual_cuda_module_proof": {
+    "status": "observed-cuda",
+    "runtime_modules": [
+      "cublas64_12.dll",
+      "cublasLt64_12.dll",
+      "cudart64_12.dll",
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml-cuda.dll",
+      "ggml-rpc.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcrypt.dll",
+      "bcryptprimitives.dll",
+      "cfgmgr32.dll",
+      "combase.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "cryptnet.dll",
+      "cryptsp.dll",
+      "devobj.dll",
+      "drvstore.dll",
+      "dxcore.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "gpapi.dll",
+      "imagehlp.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msasn1.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "nvapi64.dll",
+      "nvapi64_impl.dll",
+      "nvcuda.dll",
+      "nvcuda64.dll",
+      "nvdiagclt64.dll",
+      "nvdxgdmal64.dll",
+      "nvmessagebus.dll",
+      "nvobjectloader64.dll",
+      "ole32.dll",
+      "oleaut32.dll",
+      "profapi.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "rsaenh.dll",
+      "sechost.dll",
+      "setupapi.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "shlwapi.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "version.dll",
+      "win32u.dll",
+      "windows.storage.dll",
+      "winmm.dll",
+      "wintrust.dll",
+      "wldp.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "cuda_backends": [
+      "ggml-cuda.dll"
+    ],
+    "local_rpc_registration_module_observed": true,
+    "remote_device_use_proved_from_module_inventory": false,
+    "limit": "One owned-process observation; CPU kernels and pinned local RPC registration can coexist with CUDA. CLI/device placement checked separately."
+  },
+  "http_server_module_proof": null,
+  "native_source_review_sha256": "2e1bd38b532f2b1b6b0fdc1a5c2e4b6d630aec05bcff4c53a33c66c7a40262d9",
+  "native_authorization_sha256": "c695caf2acd3c72d7874ce70df746968487fe3e84888619c3cb9a59130062613",
+  "metadata_export_review_sha256": "4f4581c6fe162c280241bf6d32dad2a6be7e9bf7e14bd655ad9ef111dcb2bf87",
+  "cn_grader_source_sha256": "b5d551247357da8c11ee4db0da58416d1b9a2d08d306c607b037079715e82449",
+  "ca_row_helper_sha256": "8949bdf18da0f1df28bd9cb5b0b01d6ca940a5c508868e3fb8c22acc783fb75b",
+  "history": {
+    "historical_event_baseline": "2026-12-02T15:45:00+00:00",
+    "reviewed_baseline_since": "2026-12-06T18:20:05.470770+00:00",
+    "history_bindings": {
+      "incident_review_sha256": "e1e8efa3612fb6b5f6adf8e4e7396dbcda8e064bd8c30e527c9dab848070e434",
+      "capture_json_sha256": "f2ce0f162a63bf07796f616bc331995c0164a6f073dd1ca7523a180b11000d8c",
+      "full_provider_records_sha256": "494af2e7dc7f27585e3cc7701497d170406d2b8d3ae5f76456ba2253232a4517",
+      "stopping_records_sha256": "674b36697a7490b968a172b7e951f678c9153c610292b5bea03573ed09733fd5",
+      "crashmonitor_report_sha256": "0e84f7e908a45d0aa6381a382dd978a73b388f70e0112c043e3f5d5bc1116255",
+      "lab_source_sha256": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+      "owner_source_sha256": "4be6d25b6696e3f1cb6304df4d9ba13ae8dab2e376e4609a4331be3dccf0c712",
+      "post_review_since": "2026-12-04T18:17:36.083031+00:00"
+    },
+    "gpu_scope_review": {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-ts_validation-native-review-renewed-20261206-c/gpu-decision.json",
+      "sha256": "c90f8a4119777140b77b735af1c626fe7ac1be2a17a0bce42ec74b2906a6e676"
+    }
+  },
+  "renewal_proof_sha256": [
+    "6a9396e3e36bd459470abb366e0f0509637fb85f631846f26698bc2abc1b913e",
+    "6a9396e3e36bd459470abb366e0f0509637fb85f631846f26698bc2abc1b913e",
+    "6a9396e3e36bd459470abb366e0f0509637fb85f631846f26698bc2abc1b913e",
+    "6a9396e3e36bd459470abb366e0f0509637fb85f631846f26698bc2abc1b913e",
+    "6a9396e3e36bd459470abb366e0f0509637fb85f631846f26698bc2abc1b913e",
+    "6a9396e3e36bd459470abb366e0f0509637fb85f631846f26698bc2abc1b913e",
+    "6a9396e3e36bd459470abb366e0f0509637fb85f631846f26698bc2abc1b913e"
+  ],
+  "preload_gates": {
+    "load_min_ram_free_gib": 6.5,
+    "load_min_commit_available_gib": 7.0,
+    "load_min_vram_free_mib": 4608
+  },
+  "stop_gates": {
+    "stop_min_ram_free_gib": 2.5,
+    "stop_min_commit_available_gib": 1,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "native_process_and_job_commit_limit_bytes_each": 7516192768,
+  "working_set_limit_gib": 3,
+  "whole_native_deadline_seconds": 600,
+  "configured_action_phase_seconds": 300,
+  "native_wall_seconds_including_cleanup": 138.9369999999999,
+  "native_peak_process_bytes": 3306074112,
+  "native_peak_job_bytes": 3307241472,
+  "native_stop_status": "observer-stop",
+  "native_stop_reason": "qualification-complete",
+  "memory": {
+    "samples": 53,
+    "working_set_peak_gib": 2.763702392578125,
+    "private_commit_peak_gib": 3.0790138244628906,
+    "free_ram_min_gib": 7.8276824951171875,
+    "available_commit_min_gib": 19.564510345458984,
+    "free_device_vram_min_mib": 3741.0,
+    "gpu_temperature_max_c": 50.25
+  },
+  "owned_job_empty": true,
+  "owned_process_exited": true,
+  "cleanup_errors": [],
+  "new_monitored_hardware_event": false,
+  "historical_incident_claimed_fixed": false,
+  "first_gpu_qualification": {
+    "path": "reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-hi-and-context.json",
+    "sha256": "0f01b254abdb546119e7c62b497a87f3c64c3893da7068666fd1d8cc3b751082"
+  },
+  "additional_trained_identities": 0,
+  "whole_twelve_score": null,
+  "weighted_score": null,
+  "expanded_checklist_complete": false,
+  "production_promoted": false,
+  "actual_file_read_credit": false,
+  "actual_editor_credit": false,
+  "physical_kv_occupied_bytes": null,
+  "physical_kv_growth_bytes": null,
+  "effort_level": null,
+  "limitations": [
+    "One independently bounded selected task; no pooled score across native lifetimes.",
+    "Canonical original format and frozen behavior remain separate; no code repair or host execution.",
+    "Incomplete/selected-unrun quality stays null; missing proof stays absent/null.",
+    "Cache arena capacity, logical reuse and physical resident memory are different measures.",
+    "Actual current history is source-bound; no new event query, hardware fix or inherited GPU authority claimed."
+  ],
+  "evidence": [
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-ts_validation-root-cy-20261206-c/default-template-probe.json",
+      "sha256": "4a50bcec0d07b6b67f9b694a4a7e9498fb79745589215a885eaa2bc7cc5d26ea"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-ts_validation-root-cy-20261206-c/fixed-action.json",
+      "sha256": "584e589da698530ec28ea1e64634f23ad9772d2b225b422647d6abaecc55a853"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-ts_validation-root-cy-20261206-c/hi-cold.delivery.json",
+      "sha256": "ba3645752261d612624341e7ceed521c8574027dbaf7f73d944ccda9a87b23a8"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-ts_validation-root-cy-20261206-c/hi-cold.input.json",
+      "sha256": "5541b5cfb339aacb3612829658152777655a92e78564b8bfb29b82dba168c005"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-ts_validation-root-cy-20261206-c/hi-cold.request.json",
+      "sha256": "76091e53e31d83ad0993408a64719d607adf9d968798df18f6e60e58cfedf613"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-ts_validation-root-cy-20261206-c/hi-cold.response.json",
+      "sha256": "53814324b0aa9ffd970336423d2de29866434bc1b29c34e6bb29f3ef9b0b4f6d"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-ts_validation-root-cy-20261206-c/memory.jsonl",
+      "sha256": "f88bc2f6884086ae2eb2ffdf4675c8070378326c7db47a39e1c52e45cfbcdf8b"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-ts_validation-root-cy-20261206-c/module-observations.jsonl",
+      "sha256": "0fcd44253b9ae4d51ab33298486b149a709e1f96d26d70d55f3b864f458711a1"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-ts_validation-root-cy-20261206-c/native/events.jsonl",
+      "sha256": "265b88316f18feeb5aad20425d62d22f69d041fead4ea87acbccaa6b4e5991eb"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-ts_validation-root-cy-20261206-c/native/process.log",
+      "sha256": "0acb174c89c44540fe1db46691dbb65d4d0d8774604aebbcc8e8492c8a1eff36"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-ts_validation-root-cy-20261206-c/native/receipt.json",
+      "sha256": "7df9b9be953f3bbec14f9d096e23e4629f9c5d5f29681c6390a4f68c2e36de7e"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-ts_validation-root-cy-20261206-c/props.json",
+      "sha256": "5188f2fb6a38f2a6151fb79a46482202722fab60d382bffdce32e52fd14a1ce9"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-ts_validation-root-cy-20261206-c/qualification.json",
+      "sha256": "702dcc5a6ed5c87fa27141463d69844f82925e838467e4e0b81e1838aabb3b19"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-ts_validation-root-cy-20261206-c/ts_validation.delivery.json",
+      "sha256": "56fc54ada08e246efeec4075d2c03543af7368fd7a9cdcce8634e1bc35dfbef0"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-ts_validation-root-cy-20261206-c/ts_validation.input.json",
+      "sha256": "0d47f0a450ff647e2974570bc275cea9d86316bae7f328d2aa5c9914bb8d0cf8"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-ts_validation-root-cy-20261206-c/ts_validation.request.json",
+      "sha256": "04277dcb7eb27827865a53fb7b13271a5731293e87608873ed4604a3d1ab97a9"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-ts_validation-root-cy-20261206-c/ts_validation.response.json",
+      "sha256": "ca01ca0e3c3d9763ebe5240c24c73f43dcac53b9818898e377b0b84287714eeb"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu35-cpukv-ts_validation-root-cy-20261206-c/working-set-applied.json",
+      "sha256": "de2f45fe05122497d21bf12d09cc6ec02e9c3e0330e5466e1f00bb6decc22929"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-ts_validation-isolated-grade-20261206-c/compiler-probe.json",
+      "sha256": "c8683cf47802c99163b026777a2cb669998cb665b6e921942c03ec502e896e14"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-ts_validation-isolated-grade-20261206-c/grade.json",
+      "sha256": "c7bfc355a5f2d0a42a48acdebc7545535859f75451dc03a8d23dcbf68a0631fc"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-ts_validation-grade-review-20261206-c.json",
+      "sha256": "d722dd5d8f9a8139964eb5ba2163a7f846f31cc11bd8bf40ddb8692dc30af0a5"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-ts_validation-isolated-grade-20261206-c/probe.json",
+      "sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-ts_validation-isolated-grade-20261206-c/outcome.json",
+      "sha256": "c51dff92ad82adac18478026b2d59bd250f59f1139cd5861d9e5dda2f5f6bcbd"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-remaining-nine-grade-prepared-root-cn-a/grade_gpu_remaining.py",
+      "sha256": "b5d551247357da8c11ee4db0da58416d1b9a2d08d306c607b037079715e82449"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-one-selected-export-prepared-root-ca-a/export_selected_cpu.py",
+      "sha256": "8949bdf18da0f1df28bd9cb5b0b01d6ca940a5c508868e3fb8c22acc783fb75b"
+    },
+    {
+      "path": "benchmarks/checks/coding-v1/suite.py",
+      "sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-qat-own-header-root-br-a/header.json",
+      "sha256": "8fe6b0afde0946cbe463524355a30e62a5e24c4c559ab926aeea96484202e209"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-qat-own-header-root-br-a/embedded-template.jinja",
+      "sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4"
+    },
+    {
+      "path": "local-data/2026-12-03-autonomous/m50-gpu-ts_validation-native-review-renewed-20261206-c/gpu-decision.json",
+      "sha256": "c90f8a4119777140b77b735af1c626fe7ac1be2a17a0bce42ec74b2906a6e676"
+    }
+  ],
+  "command_path_variable": "${LLM_ROOT} is the lab installation directory.",
+  "native_argv_sha256": "476940d51b11cee36b5d78f1d8bd8c04620f0b8d5de11e445bae2708a7486f20"
+}

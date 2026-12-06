@@ -1,0 +1,106 @@
+{
+  "schema": "gemma-qat-worker-pool-liveness-diagnostic-v1",
+  "roster_id": "M50",
+  "task": "js_pool",
+  "raw_source_only_format_pass": false,
+  "response_bytes_unchanged": true,
+  "wire": {
+    "wall_seconds": 20.125,
+    "finish_reason": "stop",
+    "first_event_seconds": 0.8600000000005821,
+    "first_content_seconds": 0.875,
+    "error": null
+  },
+  "usage": {
+    "completion_tokens": 440,
+    "prompt_tokens": 137,
+    "total_tokens": 577,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "native_timing": {
+    "cache_n": 0,
+    "prompt_n": 137,
+    "prompt_ms": 779.195,
+    "prompt_per_token_ms": 5.687554744525547,
+    "prompt_per_second": 175.82248346049445,
+    "predicted_n": 440,
+    "predicted_ms": 19257.057,
+    "predicted_per_token_ms": 43.86573348519362,
+    "predicted_per_second": 22.796837543763825
+  },
+  "original_frozen_grade": {
+    "task_pass": null,
+    "checks_passed": null,
+    "checks_run": null,
+    "status": "unscored-grader-output"
+  },
+  "frozen_worker_exit_without_grade": true,
+  "isolated_diagnostic": {
+    "same_test_cases": true,
+    "per_check_timeout_ms": 300,
+    "score_scope": "diagnostic with a bounded wait for each Promise",
+    "passed": 8,
+    "total": 11,
+    "checks": [
+      {
+        "label": "empty",
+        "passed": true
+      },
+      {
+        "label": "invalid 0",
+        "passed": true
+      },
+      {
+        "label": "invalid -1",
+        "passed": true
+      },
+      {
+        "label": "invalid 1.5",
+        "passed": true
+      },
+      {
+        "label": "invalid NaN",
+        "passed": true
+      },
+      {
+        "label": "invalid Infinity",
+        "passed": true
+      },
+      {
+        "label": "order and bounded parallelism",
+        "passed": false,
+        "error": "Error: Check did not settle within 300 ms"
+      },
+      {
+        "label": "synchronous results",
+        "passed": false,
+        "error": "Error: Check did not settle within 300 ms"
+      },
+      {
+        "label": "sync throw preserved",
+        "passed": true
+      },
+      {
+        "label": "no task starts after observed failure",
+        "passed": false,
+        "error": "Error: Expected [0,1], got [0,1,1,2,2,3,3,4]"
+      },
+      {
+        "label": "no unhandled rejections",
+        "passed": true
+      }
+    ]
+  },
+  "evidence_sha256": {
+    "original_response": "fc26e6faf48c5c54f9f23005654a288f315be99c870fbcdb41a6d20aff9b1ae7",
+    "native_receipt": "e02316f1fe6700fd470d2acadd493327df056319fa7e081e67466d0d76727ace",
+    "delivery": "46078af3021552bae2aace95bd88878bba0587f73c403de27b78fb1d0c4834ce",
+    "original_grade": "dd94c75ca2823a777c2e5d584c1acfaa1e4df5b22a156216ec71928c0667120d",
+    "original_evaluator_outcome": "0f1446d593124ae534d03dc3d2a2d450a01b0cbcc2bf9a344f1f61e3e160bcda",
+    "namespace_probe": "1bf10f4dfd2bd47dc95b8aa754bfac1b7fb44e76136a086a73ddce422e715ce2",
+    "scoped_evaluator": "bc241e50a892f6cd47d7f9a5bb972eb35dc660ac7e3240ddb6313c3ccc5d352f",
+    "diagnostic_outcome": "fa7cd83265e16a0a26df0bc06a21cf625ace8168088b268298529e169b624b28"
+  }
+}
