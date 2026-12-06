@@ -1,0 +1,63 @@
+{
+  "schema": "qwen4-35b-q4-multi_file-delivery-v1",
+  "roster_id": "M53",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "task_id": "multi_file",
+  "cohort": "diagnostic-frozen-coding-questions",
+  "outcome": "output-limit-unscored",
+  "normal_owned_stop": true,
+  "checked_system_events_unchanged": true,
+  "resources": {
+    "minimum_free_ram_gib": 8.585521697998047,
+    "minimum_commit_available_gib": 5.996620178222656,
+    "minimum_free_vram_mib": 3772.0
+  },
+  "evidence_sha256": {
+    "delivery_result": "b3f43e71415d531aa11614082629729c134fc572f05565c55d8a6942f0569bbc",
+    "native_receipt": "d9a540f424768d97b1ec3fa07977674cf197a54c203a45c9855c2a79e62f7eda",
+    "frozen_suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "request": "a995cfcf130b9ea19e560bb918e2e73a6c1dc9caff5070747958b53baf006e4b",
+    "response": "5dc0a5d35d8b175e1db2927b4a510d1a9817637c64cb947a67a256f8da308c4a"
+  },
+  "profile": {
+    "gpu_expert_layers": 4,
+    "cache": "CPU f16 K/V",
+    "context_tokens": 4096,
+    "working_set_gib": 4.5,
+    "effort": "high (default)",
+    "temperature": 0,
+    "seed": 73,
+    "request_cap": 3072,
+    "deadline_seconds": 1200
+  },
+  "delivery": {
+    "wall_seconds": 692.8589999999967,
+    "finish_reason": "length",
+    "first_event_seconds": 50.328000000008615,
+    "first_content_seconds": null,
+    "error": null
+  },
+  "actual_usage": {
+    "completion_tokens": 3072,
+    "prompt_tokens": 252,
+    "total_tokens": 3324,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "native_timings": {
+    "cache_n": 0,
+    "prompt_n": 252,
+    "prompt_ms": 50266.675,
+    "prompt_per_token_ms": 199.47093253968256,
+    "prompt_per_second": 5.01326176835846,
+    "predicted_n": 3072,
+    "predicted_ms": 642536.555,
+    "predicted_per_token_ms": 209.22714262455227,
+    "predicted_per_second": 4.779494607898222
+  },
+  "visible_final_bytes": 0,
+  "isolated_behavior": {
+    "status": "unscored-incomplete"
+  }
+}

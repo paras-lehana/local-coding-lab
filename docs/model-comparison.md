@@ -1,5 +1,7 @@
 # Current model comparison
 
+**6 December. Qwen4 two-file coding.** The high-effort profile used the 3,072-token allowance without emitting either file, reaching the limit in 692.859 s. Its source and behavior grades are unavailable. The paired reasoning512 follow-up keeps the original prompt, seed, slot and output allowance. [Two-file result](../reports/2026-12-06-qwen4-35b-q4-experts4-multi_file3072.json)
+
 **6 December. Qwen4 inventory reservation.** The fifth complete coding answer under the current profile arrived in 580.250 s and used a Markdown fence. Its ten behavior checks remain open. [Inventory delivery](../reports/2026-12-06-qwen4-35b-q4-experts4-inventory_fix3072.json)
 
 **6 December. Qwen4 weighted scheduling.** The model delivered the full dynamic-programming candidate in 335.610 s. Its generated self-test expects 17 where the mathematical optimum is 13. The raw source-format failure, wrong embedded expectation and pending imported-function grade are separate results. [Scheduling review](../reports/2026-12-06-qwen4-35b-q4-experts4-schedule3072.json)

@@ -92,6 +92,10 @@ One supplied standalone assertion expects a profit of **17** for six jobs, inclu
 
 Qwen4 finished the atomic reservation candidate in **580.250 s**, with first visible code at **474.656 s**, 177 actual input tokens and 1,821 output tokens. The original program validates quantities, aggregates duplicate requests and checks stock before applying reservations. It returned a Markdown fence again. Ten behavior checks for validation and atomicity are queued on the unchanged source. The embedded-test metric is inapplicable because the answer contains only the function definition. [Inventory evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-inventory_fix3072.json)
 
+## Frozen two-file money and invoice task
+
+The same high-effort 4K profile hit its **3,072-token output limit** after **692.859 s**. It processed 252 actual input tokens and emitted zero visible code bytes. This is the second reasoning-only output limit in the frozen coding queue. The benchmark records no delivered file pair or behavior score. A matched 512-token reasoning-ceiling retry is armed after the guarded vision lane. [Two-file output-limit evidence](../../../reports/2026-12-06-qwen4-35b-q4-experts4-multi_file3072.json)
+
 ## 1K context replay on CPU f16 cache
 
 All four cases completed in the same 4K slot. The first three delivered strict JSON with **7/7 typed facts and 6/6 exact source mappings** each. The middle edit returned the new value. With prior input omitted, the model returned exactly `UNKNOWN`.
@@ -164,7 +168,7 @@ The 5.5 GiB arm started with 13.20 GiB available RAM and observed a 6.53 GiB min
 
 The higher resident ceiling had the largest cold benefit among these 4K runs. Mixed q8_0 at 4.5 GiB remained faster on the exact repeat. Pair mixed q8_0 with the 5.5 GiB ceiling after the already armed coding and capacity checks. Keep the lower-ceiling condition for matched coding comparisons until the combined setting has measured quality and RAM headroom.
 
-The standalone coverage table records 38 verified settings and outcomes. Its new embedded-test column records the scheduling assertion failure and leaves earlier cases as not-tried. [Configuration table](../../../reports/2026-12-06-qwen4-35b-coverage/README.md)
+The standalone coverage table records 39 verified settings and outcomes. Its new embedded-test column records the scheduling assertion failure and leaves earlier cases as not-tried. [Configuration table](../../../reports/2026-12-06-qwen4-35b-coverage/README.md)
 
 ## Checklist before rotation
 
@@ -173,7 +177,7 @@ The standalone coverage table records 38 verified settings and outcomes. Its new
 | Identity and provenance | done | Verified all shards, embedded template, native build and six compatibility controls. |
 | Short-request qualification | done | Both exact finals, accepted timing, resource samples and owned closure. |
 | Instructions and actual files | incomplete | The two 450 s controls timed out and the uncapped 1,200 s control clipped. The matched 512 reasoning-token run passed 9/9 facts and 8/8 citations with all six required files. Changed-file tool recovery and editor delivery stay open. |
-| Executable coding | incomplete | The TTL/LRU case hit 2,048 output tokens mid-statement. The matched 3,072-token retry delivered the whole Python block and failed the source-only format. The original frozen grader screened the import. The explicitly modified inner-code grader passed 34/34. The interval response also finished and failed source-only formatting. Its isolated behavior checks are queued. Dependency ordering also finished with the same formatting failure and has 64 queued behavior checks. Streaming CSV hit its output limit with no visible code. Scheduling delivered complete code with an incorrect standalone assertion. The isolated function grade is queued. Inventory reservation finished with a fence and has ten queued behavior checks. The two-file fix is live. |
+| Executable coding | incomplete | The TTL/LRU case hit 2,048 output tokens mid-statement. The matched 3,072-token retry delivered the whole Python block and failed the source-only format. The original frozen grader screened the import. The explicitly modified inner-code grader passed 34/34. The interval response also finished and failed source-only formatting. Its isolated behavior checks are queued. Dependency ordering also finished with the same formatting failure and has 64 queued behavior checks. Streaming CSV hit its output limit with no visible code. Scheduling delivered complete code with an incorrect standalone assertion. The isolated function grade is queued. Inventory reservation finished with a fence and has ten queued behavior checks. The two-file fix reached its output cap before any visible source. The matched reasoning-ceiling retry is queued, and SQL reporting is now collecting. |
 | Context and memory | incomplete | 4K allocation and all four 1K replay cases measured, with strict typed retrieval, edited value and omission passing. Mixed CPU/CUDA f16 retained four exact final bodies. Mixed q8_0 preserved those same finals with lower cache allocation. Forced-CPU q8_0 also preserved all four finals. Larger input and capacity trials remain open. |
 | Precision and useful tuning | incomplete | Default high and CPU f16 KV observed; the 0/4/8 GPU expert placement screen is done. Larger contexts, other quants, cache dtypes and high/xhigh still need comparisons. |
 | Advertised strengths | not-tried | Indic and vision/video pending supported runtime. This model serves text; no native image generation credit. |

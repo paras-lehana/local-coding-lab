@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**6 December. Qwen4 two-file answer hit its output limit.** The high-effort response stopped after 692.859 s and 3,072 output tokens with no visible files. SQL reporting is live. The unchanged question now has a matched 512-token reasoning-ceiling retry queued. [Two-file result](../reports/2026-12-06-qwen4-35b-q4-experts4-multi_file3072.json)
+
 **6 December. Qwen4 inventory reservation delivered.** The complete fenced reply stopped at 580.250 s with 1,821 output tokens. The original candidate is queued for ten frozen tests covering validation and atomicity. The two-file fix is live. [Inventory evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-inventory_fix3072.json)
 
 **6 December. Qwen4 weighted scheduling completed.** The complete fenced answer arrived in 335.610 s. The model asserted 17 for a standalone example whose independently enumerated optimum is 13. The original function's 61 isolated checks remain queued. Inventory reservation is live. [Scheduling evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-schedule3072.json)

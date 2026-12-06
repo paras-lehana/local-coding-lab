@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**6 December. Verified the two-file output limit.** Preserved the exact original request and response and checked zero visible code bytes. Armed the matched reasoning512 retry, prepared verified image-present and omission envelopes, and staged the isolated 8K Continue profile for later wire testing. [Two-file evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-multi_file3072.json)
+
 **6 December. Reviewed inventory reservation and the vision fixture.** Verified the original finished reply and queued its exact bytes for the frozen isolated evaluator. Created and inspected a versioned synthetic screenshot for diagnostics transcription and an unreadable field. The pinned E-drive projector is staged as a queued Hugging Face CLI acquisition after the Indic run. [Inventory record](../reports/2026-12-06-qwen4-35b-q4-experts4-inventory_fix3072.json)
 
 **6 December. Verified a wrong generated test expectation.** Read the whole scheduling candidate and enumerated its sample with an independent oracle. The claimed 17 exceeds the optimum of 13. Recorded the separate embedded-test metric and armed the eight-question Indic lane after the capped CSV control. [Scheduling evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-schedule3072.json)
