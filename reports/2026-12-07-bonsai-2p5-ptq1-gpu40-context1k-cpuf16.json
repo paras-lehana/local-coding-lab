@@ -1,0 +1,296 @@
+{
+  "schema": "bonsai-2p5-ptq1-gpu40-context-replay-v1",
+  "roster_id": "M54",
+  "context_allocated_tokens": 4096,
+  "kv_type": "f16",
+  "cache_offload_requested": false,
+  "native_buffer_mib": {
+    "KV": {
+      "CPU": 256.0
+    },
+    "RS": {
+      "CPU": 149.62
+    }
+  },
+  "case_collection_passed": true,
+  "collection_error": null,
+  "stop_reason": "bonsai-qualification-complete",
+  "cases": [
+    {
+      "case": "cold",
+      "status": "completed",
+      "delivery": {
+        "id": "cold",
+        "completed": true,
+        "calibrated": true,
+        "cache_requested": false,
+        "cached_tokens": 0,
+        "usage": {
+          "completion_tokens": 627,
+          "prompt_tokens": 997,
+          "total_tokens": 1624,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timing": {
+          "wall_seconds": 195.21900000000096,
+          "finish_reason": "stop",
+          "first_event_seconds": 26.96900000000096,
+          "first_content_seconds": 153.01600000000144,
+          "error": null
+        },
+        "native_timing": {
+          "cache_n": 0,
+          "prompt_n": 997,
+          "prompt_ms": 26910.545,
+          "prompt_per_token_ms": 26.991519558676025,
+          "prompt_per_second": 37.048673670488654,
+          "predicted_n": 627,
+          "predicted_ms": 168249.57,
+          "predicted_per_token_ms": 268.76928115015977,
+          "predicted_per_second": 3.7206632979804937
+        },
+        "response_sha256": "296b02aa62ac9d0fc238500630421cf7167d1df8afad6d62d02baafe89652266",
+        "scored": false
+      },
+      "scores": {
+        "strict_json": true,
+        "strict_schema": true,
+        "facts7": 7,
+        "facts_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "source_mappings6": 6,
+        "source_mappings_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true
+        },
+        "middle_refresh": null
+      },
+      "original_inner_fence_diagnostic": null,
+      "source_prefix_tokens": {
+        "beginning": 43,
+        "middle": 363,
+        "end": 687
+      },
+      "final_matches_f16_reference": null,
+      "request_sha256": "9ce8744c0bf689afce0b0d76815e0d594b47a05454a92590ab1d96bfc07e11eb",
+      "token_proof_sha256": "09b6d93126c8888356ff17bbcd0fd7e2c50a7c6196ad3f8ba8051dc6a53e3ede"
+    },
+    {
+      "case": "repeat",
+      "status": "completed",
+      "delivery": {
+        "id": "repeat",
+        "completed": true,
+        "calibrated": true,
+        "cache_requested": true,
+        "cached_tokens": 993,
+        "usage": {
+          "completion_tokens": 627,
+          "prompt_tokens": 997,
+          "total_tokens": 1624,
+          "prompt_tokens_details": {
+            "cached_tokens": 993
+          }
+        },
+        "timing": {
+          "wall_seconds": 175.6880000000001,
+          "finish_reason": "stop",
+          "first_event_seconds": 0.75,
+          "first_content_seconds": 126.42199999999866,
+          "error": null
+        },
+        "native_timing": {
+          "cache_n": 993,
+          "prompt_n": 4,
+          "prompt_ms": 680.555,
+          "prompt_per_token_ms": 170.13875,
+          "prompt_per_second": 5.8775558184129135,
+          "predicted_n": 627,
+          "predicted_ms": 174946.232,
+          "predicted_per_token_ms": 279.46682428115014,
+          "predicted_per_second": 3.578242256740917
+        },
+        "response_sha256": "05897a6ef5c0032edf1b623c2da767f3603a1c4c5a55c3447024cb7a92503297",
+        "scored": false
+      },
+      "scores": {
+        "strict_json": true,
+        "strict_schema": true,
+        "facts7": 7,
+        "facts_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "source_mappings6": 6,
+        "source_mappings_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true
+        },
+        "middle_refresh": null
+      },
+      "original_inner_fence_diagnostic": null,
+      "source_prefix_tokens": {
+        "beginning": 43,
+        "middle": 363,
+        "end": 687
+      },
+      "final_matches_f16_reference": null,
+      "request_sha256": "b09ff4ef62e3c08803016b8df5fa052082776fd55c0b0737436f890d99fc5b1c",
+      "token_proof_sha256": "09b6d93126c8888356ff17bbcd0fd7e2c50a7c6196ad3f8ba8051dc6a53e3ede"
+    },
+    {
+      "case": "middle-edit",
+      "status": "completed",
+      "delivery": {
+        "id": "middle-edit",
+        "completed": true,
+        "calibrated": true,
+        "cache_requested": true,
+        "cached_tokens": 42,
+        "usage": {
+          "completion_tokens": 629,
+          "prompt_tokens": 997,
+          "total_tokens": 1626,
+          "prompt_tokens_details": {
+            "cached_tokens": 42
+          }
+        },
+        "timing": {
+          "wall_seconds": 213.54600000000028,
+          "finish_reason": "stop",
+          "first_event_seconds": 25.60900000000038,
+          "first_content_seconds": 165.98400000000038,
+          "error": null
+        },
+        "native_timing": {
+          "cache_n": 42,
+          "prompt_n": 955,
+          "prompt_ms": 25059.697,
+          "prompt_per_token_ms": 26.240520418848167,
+          "prompt_per_second": 38.10900028041042,
+          "predicted_n": 629,
+          "predicted_ms": 187931.927,
+          "predicted_per_token_ms": 299.25466082802546,
+          "predicted_per_second": 3.3416355061372838
+        },
+        "response_sha256": "177a98df3e8c4a7c460b357c98903c3b54fa593dc6b878cc9a8991a2a33d147a",
+        "scored": false
+      },
+      "scores": {
+        "strict_json": true,
+        "strict_schema": true,
+        "facts7": 7,
+        "facts_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "source_mappings6": 6,
+        "source_mappings_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true
+        },
+        "middle_refresh": true
+      },
+      "original_inner_fence_diagnostic": null,
+      "source_prefix_tokens": null,
+      "final_matches_f16_reference": null,
+      "request_sha256": "c3017c1b86c12c3150216104512e263a39c9d6e5283eadc50d630c1f5ac61642",
+      "token_proof_sha256": "68d0a29d7f9f258c0fa6d5148b881dea5efde3980f10f18fb94be5426630662a"
+    },
+    {
+      "case": "omitted-history",
+      "status": "completed",
+      "delivery": {
+        "id": "omitted-history",
+        "completed": true,
+        "calibrated": true,
+        "cache_requested": false,
+        "cached_tokens": 0,
+        "usage": {
+          "completion_tokens": 96,
+          "prompt_tokens": 97,
+          "total_tokens": 193,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timing": {
+          "wall_seconds": 38.625,
+          "finish_reason": "stop",
+          "first_event_seconds": 10.406000000000859,
+          "first_content_seconds": 38.40600000000086,
+          "error": null
+        },
+        "native_timing": {
+          "cache_n": 0,
+          "prompt_n": 97,
+          "prompt_ms": 9816.792,
+          "prompt_per_token_ms": 101.2040412371134,
+          "prompt_per_second": 9.881028344086339,
+          "predicted_n": 96,
+          "predicted_ms": 28214.955,
+          "predicted_per_token_ms": 296.99952631578947,
+          "predicted_per_second": 3.36700873703325
+        },
+        "response_sha256": "30fa6b3904dfe87ca11e6fa49b8953913392bc37b06a5bea4ad78d2cdcc040d1",
+        "scored": false
+      },
+      "scores": {
+        "omitted_unknown_exact": true
+      },
+      "original_inner_fence_diagnostic": null,
+      "source_prefix_tokens": null,
+      "final_matches_f16_reference": null,
+      "request_sha256": "d4abd2194e1cd94ca999d552925eec700821053067a45772f2af58674308f1e2",
+      "token_proof_sha256": "158a3d246ac10fbadda34462099f76b96dee7e3f49ebef2636a04d0a7f080f89"
+    }
+  ],
+  "memory": {
+    "free_ram_min_gib": 8.522457122802734,
+    "available_commit_min_gib": 14.865345001220703,
+    "free_vram_min_mib": 1831.0,
+    "working_set_peak_gib": 4.500003814697266,
+    "private_commit_peak_gib": 7.078922271728516
+  },
+  "physical_cache_growth_bytes": null,
+  "clean_owned_stop": true,
+  "events_unchanged": true,
+  "evidence_sha256": {
+    "fixture": "256918928b83a5fdec8106540d545db6efa55c37e37420bc7c38ae8f4b72e36b",
+    "rubric": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8",
+    "trace": "a7a2844f702ee0cd0223ab333de55cf25c0a18fb5f81a05c6c369236248890ec",
+    "native_receipt": "dd81575929cf1b16fbb107a6326211d7663317368c51694cb244407fb2ce79d2",
+    "result": "f147610659095632d2d9cc11a6b36b914d46005c9d1915bec89897ef790907f0"
+  }
+}

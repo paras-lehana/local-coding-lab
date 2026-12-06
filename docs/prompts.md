@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**7 December · complete the first Bonsai cache replay.** Preserved the cold, exact-repeat, changed-middle and omitted-context responses and their actual token counts. All four passed their exact answer checks. The first matched 40-layer q8_0 launch was refused at admission, and the separate Sarvam-1 fit lane started from its pinned low-storage plan. [Replay and admission](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md#retention-and-freshness-in-the-4k-slot)
+
 **7 December · score Bonsai code and test a larger GPU share.** Kept the original fenced TTL/LRU response, verified the isolated sandbox and ran the frozen 34 checks. Matched the 30- and 40-layer greetings with unchanged render hashes and token counts. Started a four-turn actual-input replay with CPU f16 KV on the 40-layer setting. [Bonsai test record](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md)
 
 **7 December · compare exact linked rules and start Bonsai coding.** Verified every serialized file response against the frozen source and graded the raw final. Keep the Unicode path error with the original answer. Started the frozen TTL/LRU request on the same launch with a 512-token reasoning ceiling and a 3,072-token completion allowance. [Bonsai result](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md#linked-instructions-and-exact-file-values)

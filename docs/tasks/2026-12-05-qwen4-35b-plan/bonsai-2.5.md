@@ -2,7 +2,7 @@
 
 ## First executable coding result
 
-The 30-layer profile completed the frozen Python TTL/LRU question in **367.188 s**, with first visible code at **237.922 s** and native decode of **2.51 tok/s**. The original answer failed the source-only instruction because it included a Markdown fence. The unchanged inner Python reached **34/34** checks in Bubblewrap, including all thirty 180-operation traces. It purges expired entries before eviction and keeps each hit's original expiry. The frozen constructor checks cover zero or negative capacity and TTL. The implementation's `ttl <= 0` check also merits a separate NaN test because NaN passes that validation. [Frozen grader result](../../../reports/2026-12-07-bonsai-2p5-ptq1-gpu30-ttl_lru512.json)
+The 30-layer profile completed the frozen Python TTL/LRU question in **367.188 s**, with first visible code at **237.922 s** and native decode of **2.51 tok/s**. The original answer failed the source-only instruction because it included a Markdown fence. The unchanged inner Python reached **34/34** checks in Bubblewrap, including all thirty 180-operation traces. It purges expired entries before eviction and keeps each hit's original expiry. The frozen constructor checks cover zero or negative capacity and TTL. An additional isolated test confirmed that the constructor accepted NaN as a TTL and the resulting entry remained available after advancing the injected clock to 1,000,000. [Frozen grader result](../../../reports/2026-12-07-bonsai-2p5-ptq1-gpu30-ttl_lru512.json) · [NaN diagnostic](../../../reports/2026-12-07-bonsai-2p5-gpu30-ttl-nan-diagnostic.json)
 
 The request matched Qwen4's capped TTL/LRU wire payload except for the alias. Both reached 34/34 for this isolated task and failed raw source-only formatting. Qwen4 completed in **355.125 s** and began visible code at **144.640 s**. Bonsai generated 876 total completion tokens versus Qwen4's 1,505. Native implementations and placement differ. The remaining coding cases and normal IDE persistence each need their own result. [Qwen4 collection](../../../reports/2026-12-06-qwen4-35b-q4-experts4-ttl_lru3072-reasoning512.json) · [Qwen4 model report](qwen4-35b-q4.md#isolated-coding-results)
 
@@ -16,7 +16,20 @@ The same three greeting prompts produced the same exact finals, render hashes an
 | Medium | 18.579 s | 12.156 s | 2.27 tok/s | 3.67 tok/s |
 | Default xhigh | 30.000 s | 18.312 s | 2.51 tok/s | 4.10 tok/s |
 
-This is one observation per setting. Forty GPU layers are the current tested speed choice for this artifact. The next 4K replay holds 40 layers fixed and uses the same beginning, changed-middle and end facts, exact repetition and omission. Add the CPU q8_0 match after the f16 result, then measure configured capacity and occupied input separately.
+This is one observation per setting. Forty GPU layers are the current tested speed choice for this artifact.
+
+## Retention and freshness in the 4K slot
+
+The 40-layer CPU f16 profile answered all seven facts and all six source mappings correctly on the cold, repeat and middle-edit inputs. The original finals were strict JSON. It returned the new middle value after the edit and exactly `UNKNOWN` with the source bundle omitted. The three populated requests each occupied **997 tokens**. The omission control occupied 97. [Native replay, fixture proof and grade](../../../reports/2026-12-07-bonsai-2p5-ptq1-gpu40-context1k-cpuf16.json)
+
+| Case | Cached tokens | Native prefill | First visible | Whole request |
+|---|---:|---:|---:|---:|
+| Cold | 0 | 26.911 s | 153.016 s | 195.219 s |
+| Exact repeat | 993 | 0.681 s | 126.422 s | 175.688 s |
+| Middle edit | 42 | 25.060 s | 165.984 s | 213.546 s |
+| Source omitted | 0 | 9.817 s | 38.406 s | 38.625 s |
+
+The native process reported **256.00 MiB** of CPU attention KV and **149.62 MiB** of CPU recurrent state for the configured slot. Peak process private commit reached 7.08 GiB, with a 4.50 GiB working-set ceiling. The capture left at least 8.52 GiB available RAM and 1,831 MiB free VRAM. No cache-page resident-byte counter was collected. The first matched CPU q8_0 trial stopped before creating a native process at **5,921 MiB free VRAM** against its **6,144 MiB** floor. Repeat this exact arm when admission qualifies. [q8_0 admission receipt](../../../reports/2026-12-07-bonsai-2p5-gpu40-cpuq8-admission-refused.json)
 
 ## Linked instructions and exact file values
 

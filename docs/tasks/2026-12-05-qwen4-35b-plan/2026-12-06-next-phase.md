@@ -8,7 +8,7 @@ The next execution starts with the installed **Qwen4-35B-A3B Q4_K_M** on the RTX
 
 ## Saved position
 
-**7 December 00:45 IST · Bonsai 2.5 active lane.** The linked workflow and first isolated code grade have closed. All three 40-layer greetings are verified and the 4K CPU f16 inline replay is in progress. Pair CPU f16 with CPU q8_0 on that placement. Attempt offloaded cache if the fresh VRAM gate qualifies. Compare a larger allocation with the same occupied prompt before increasing actual input. The 40-layer result also qualifies its separate coding lane. [Bonsai scores and per-condition checks](bonsai-2.5.md)
+**7 December 00:56 IST · Bonsai 2.5 cursor.** The first isolated code grade, 40-layer comparison and CPU f16 four-case replay have closed. Retry the paired CPU q8_0 at 40 layers when free VRAM qualifies. The first attempt stopped at the gate before native load. After the matched control, attempt offloaded cache if its own gate qualifies. Compare a larger allocation with the same occupied prompt before increasing actual input. The normal Continue fixture is prepared and requires its measured 8K cache qualification before launch. [Bonsai scores and per-condition checks](bonsai-2.5.md)
 
 **Small next candidate.** The pinned [Sarvam-1 base completion plan](../../model-research/2026-12-07/sarvam-1-device-control.md) has a verified 1.384 GB alternative to the roster's Q6 file. It gives the Indic/device request its own lane when the Bonsai run closes and the current disk budget passes. Review the budget at acquisition because the margin is small.
 
