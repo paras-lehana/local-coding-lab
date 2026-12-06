@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**6 December · grade the saved Qwen4 two-file answer.** The original frozen evaluator rejected the diagnostic attribute before reaching the checks. Ran the unchanged source through the same 15 checks with the exact type-name allowance inside the separate networkless sandbox. The result was 8/15, including five bad half-cent conversions and two incorrect invoicing totals. [Original screen and diagnostic](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md#isolated-coding-results)
+
 **6 December · resume Qwen4 and check RAM.** Verified empty Ollama inventory, measured current RAM, commit and VRAM, and checked the Windows restart log. Isolated grades from the exact capped Qwen4 answers are TTL/LRU 34/34 and CSV 75/120. The first matched batch arm was refused before load by the VRAM gate. [Qwen4 report](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md#prompt-batch-admission-after-the-owner-switch)
 
 **6 December · Prepare the operator switch and put Qwen4 first.** Read both user-supplied articles and quant/runtime references. Marked the Qwen4 Continue tool proposal, the exact pending Q4 batch, isolated coding checks and editor save, and the three postponed Gemma packets. Verified Qwen4, Bonsai, Strata and ISTA component sizes. Captured the storage floors and planned comparisons for linked instructions, saved code, reasoning settings and occupied context. The owned model engine and queued workers are stopped. [Next-phase plan](tasks/2026-12-05-qwen4-35b-plan/2026-12-06-next-phase.md) · [Article ledger](../articles.md)

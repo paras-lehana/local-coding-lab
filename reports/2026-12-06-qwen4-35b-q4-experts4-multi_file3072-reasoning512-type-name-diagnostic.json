@@ -1,0 +1,54 @@
+{
+  "schema": "qwen4-35b-q4-frozen-isolated-grade-v1",
+  "roster_id": "M53",
+  "task_id": "multi_file",
+  "original_delivery": {
+    "path": "reports/2026-12-06-qwen4-35b-q4-experts4-multi_file3072-reasoning512.json",
+    "sha256": "d27ccdbb7f912321f83a71727b2d8902d503be164dbbc7078fb4f0ee4d3f23b8"
+  },
+  "profile": {
+    "gpu_expert_layers": 4,
+    "cache": "CPU f16 K/V",
+    "context_tokens": 4096,
+    "working_set_gib": 4.5,
+    "effort": "high (default)",
+    "temperature": 0,
+    "seed": 73,
+    "request_cap": 3072,
+    "deadline_seconds": 1200,
+    "reasoning_budget": 512
+  },
+  "response_bytes_unchanged": true,
+  "original_raw_source_only_pass": true,
+  "fenced_source_extracted_by_frozen_evaluator": false,
+  "expected_checks": 15,
+  "isolated_behavior": {
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 8,
+    "checks_run": 15,
+    "all_frozen_checks_reached": true
+  },
+  "isolated_execution": {
+    "namespace_probe_passed": true,
+    "status": "exited",
+    "returncode": 0,
+    "resource_limits": {
+      "address_space_mib": 768,
+      "cpu_seconds": 20,
+      "wall_seconds": 40
+    }
+  },
+  "evidence_sha256": {
+    "grade": "d20c94c699b19e3df8282d3f5b36b4a53afcea189353bb1ba954b8aedd2d4bd1",
+    "probe": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+    "outcome": "6c8ea11c2733d6a16be91a8840efc34a4a7fc47517fe43a10343a9d1052c5290",
+    "source_review": "5d51661506e0d9502bfa98fe364dcdad40ebed4be4185738f00d19e353613fbd",
+    "original": "4dd906f1e3fea0be5ab5f13111239a4affadf7d22390767986f82efad3258ef4"
+  },
+  "diagnostic": {
+    "frozen_score": false,
+    "scoped_evaluator_sha256": "f4cbed10838e7c1da3bbe45124ac22ef90339d595ac645dd2e0653bb05004daa",
+    "change": "Allowed only type(value or qty).__name__ in the original two modules"
+  }
+}
