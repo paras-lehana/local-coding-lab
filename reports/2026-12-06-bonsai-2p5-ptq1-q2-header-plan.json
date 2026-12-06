@@ -1,0 +1,170 @@
+{
+  "scope": "Bounded remote bytes from two files at one pinned revision, with no full-file hash or runtime load",
+  "repository": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "revision": "28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+  "files": [
+    {
+      "filename": "Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+      "bytes": 5993834848,
+      "sha256": "929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe",
+      "range_bytes": 16777216,
+      "prefix_sha256": "6ed54f3674ae7cc93fb892497983dd349db9a500464d0f0ff3a8a0f8af3a6d17",
+      "header_sha256": "7c6a3b178c6ebef0d391895e09a38b4b737a9212b8eef26db5599446d490232a",
+      "template_sha256": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
+      "architecture": "qwen35",
+      "tensors": 851,
+      "tensor_payload_span_bytes": 5982713856,
+      "tensor_type_histogram": {
+        "0": 449,
+        "143": 402
+      },
+      "config": {
+        "qwen35.block_count": 64,
+        "qwen35.context_length": 262144,
+        "qwen35.attention.head_count": 24,
+        "qwen35.attention.head_count_kv": 4,
+        "qwen35.attention.key_length": 256,
+        "qwen35.attention.value_length": 256,
+        "qwen35.ssm.conv_kernel": 4,
+        "qwen35.ssm.state_size": 128,
+        "qwen35.ssm.group_count": 16,
+        "qwen35.ssm.inner_size": 6144,
+        "qwen35.full_attention_interval": 4
+      },
+      "template_choices": [
+        "{%- set resolved_reasoning_effort = reasoning_effort|default('xhigh') %}",
+        "{%- if resolved_reasoning_effort not in ('xhigh', 'medium', 'low') %}",
+        "{{- raise_exception('Unexpected reasoning effort ' ~ reasoning_effort ~ '. Supported types are xhigh (default), medium, and low.') }}"
+      ]
+    },
+    {
+      "filename": "Ternary-Bonsai-2.5-27B-Q2_0.gguf",
+      "bytes": 7673194848,
+      "sha256": "84496171ca79d4d33fb45612a2afd8303ec494baf916281023b7dc9cb3b3b9fa",
+      "range_bytes": 16777216,
+      "prefix_sha256": "53481e30632ffa760de48105e3a29b5eea5d490d6e0738b2db72da9b7b61fe12",
+      "header_sha256": "273daeda2657728aebb3e47993ade3e6eef35ea9a06d8b690a7d266b5d8f36e6",
+      "template_sha256": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
+      "architecture": "qwen35",
+      "tensors": 851,
+      "tensor_payload_span_bytes": 7662073856,
+      "tensor_type_histogram": {
+        "0": 449,
+        "42": 402
+      },
+      "config": {
+        "qwen35.block_count": 64,
+        "qwen35.context_length": 262144,
+        "qwen35.attention.head_count": 24,
+        "qwen35.attention.head_count_kv": 4,
+        "qwen35.attention.key_length": 256,
+        "qwen35.attention.value_length": 256,
+        "qwen35.ssm.conv_kernel": 4,
+        "qwen35.ssm.state_size": 128,
+        "qwen35.ssm.group_count": 16,
+        "qwen35.ssm.inner_size": 6144,
+        "qwen35.full_attention_interval": 4
+      },
+      "template_choices": [
+        "{%- set resolved_reasoning_effort = reasoning_effort|default('xhigh') %}",
+        "{%- if resolved_reasoning_effort not in ('xhigh', 'medium', 'low') %}",
+        "{{- raise_exception('Unexpected reasoning effort ' ~ reasoning_effort ~ '. Supported types are xhigh (default), medium, and low.') }}"
+      ]
+    }
+  ],
+  "template_controls": {
+    "default": {
+      "sha256": "dbcb08f311a9a731d13739e7f4ae6ef41fd4ab825aba7e073114a86ba89eaf90",
+      "length": 312,
+      "shows_reasoning_marker": true,
+      "default_think_open": true,
+      "explicit_empty_think": false
+    },
+    "xhigh": {
+      "sha256": "dbcb08f311a9a731d13739e7f4ae6ef41fd4ab825aba7e073114a86ba89eaf90",
+      "length": 312,
+      "shows_reasoning_marker": true,
+      "default_think_open": true,
+      "explicit_empty_think": false
+    },
+    "medium": {
+      "sha256": "5a809a53914e276c560b878e77ccab801d55ff3a001cb1187163817c0d3161d5",
+      "length": 75,
+      "shows_reasoning_marker": false,
+      "default_think_open": true,
+      "explicit_empty_think": false
+    },
+    "low": {
+      "sha256": "d2e2cd849c6862c0681fd3dd008fc0f822255088a7190907c83d2754baa0870f",
+      "length": 241,
+      "shows_reasoning_marker": true,
+      "default_think_open": true,
+      "explicit_empty_think": false
+    },
+    "thinking_disabled": {
+      "sha256": "f99d78c4011a796860b49fb3de840c707c3e741dd20cec00b2f0396541474583",
+      "length": 86,
+      "shows_reasoning_marker": false,
+      "default_think_open": false,
+      "explicit_empty_think": true
+    },
+    "high": {
+      "rejected_as_effort": true
+    },
+    "off": {
+      "rejected_as_effort": true
+    }
+  },
+  "cache_worksheet": {
+    "attention_layers": 16,
+    "recurrent_layers": 48,
+    "slots": 1,
+    "mtp": false,
+    "rollback_rows": 0,
+    "rungs": [
+      {
+        "capacity_tokens": 4096,
+        "f16_arena_bytes": 268435456,
+        "q8_0_arena_bytes": 142606336,
+        "recurrent_f32_bytes": 156893184
+      },
+      {
+        "capacity_tokens": 8192,
+        "f16_arena_bytes": 536870912,
+        "q8_0_arena_bytes": 285212672,
+        "recurrent_f32_bytes": 156893184
+      },
+      {
+        "capacity_tokens": 16384,
+        "f16_arena_bytes": 1073741824,
+        "q8_0_arena_bytes": 570425344,
+        "recurrent_f32_bytes": 156893184
+      },
+      {
+        "capacity_tokens": 32768,
+        "f16_arena_bytes": 2147483648,
+        "q8_0_arena_bytes": 1140850688,
+        "recurrent_f32_bytes": 156893184
+      },
+      {
+        "capacity_tokens": 65536,
+        "f16_arena_bytes": 4294967296,
+        "q8_0_arena_bytes": 2281701376,
+        "recurrent_f32_bytes": 156893184
+      },
+      {
+        "capacity_tokens": 131072,
+        "f16_arena_bytes": 8589934592,
+        "q8_0_arena_bytes": 4563402752,
+        "recurrent_f32_bytes": 156893184
+      },
+      {
+        "capacity_tokens": 262144,
+        "f16_arena_bytes": 17179869184,
+        "q8_0_arena_bytes": 9126805504,
+        "recurrent_f32_bytes": 156893184
+      }
+    ],
+    "scope": "Estimated tensor bytes from GGUF dimensions. Excludes weights, native alignment and workspaces."
+  }
+}

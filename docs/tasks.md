@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**6 December · next candidate staging.** Verified both pinned Bonsai 2.5 GGUF prefixes and the separate Prism CUDA runtime, which detects the RTX 3080. A single 4K slot is projected to use 256 MiB f16 attention KV or 136 MiB q8, plus 149.625 MiB of recurrent state. Weight acquisition and native testing still need a separate capacity check after Qwen4. [Bonsai model card and local procedure](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md)
+
+**6 December · closed-output review during Qwen4 acquisition.** The [Gemma GPU inner SQL diagnostic](../reports/2026-12-06-gemma3-4b-qat-gpu35-sql-inner-diagnostic.json) reached all twenty isolated SQLite fixtures and failed on `oi.quantity`. The [Phi 4 Mini precision diagnostic](../reports/2026-12-06-phi4-mini-context-inner-json-precision-diagnostic.json) compared original Q4, Q6 and Q8 fenced JSON bodies on the same 1K inputs. All recovered 7/7 facts. Q4 and Q8 kept every exact citation, and Q6 returned 0/6, 0/6 and 4/6 mappings. No new inference, identity, strict score or promotion follows from the diagnostic grades.
+
 **6 December · Qwen4 follow-through armed.** The [runbook](tasks/2026-12-05-qwen4-35b-plan/2026-12-06-resume.md) records the exact-file fixture check, the real HTTP worker against a local stub, the verified fresh-editor fixture, and the follow-up coordinator attached to the 4K greeting condition. Both model actions remain pending the current full-shard transfer.
 
 **6 December · Gemma two-file grading complete.** Graded the stopped original answer using the existing bounded WSL namespace while the Qwen4 transfer continued and no inference engine was active. The [report](../reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-multi-file.json) records 8/15 and the separate strict-format failure. Native collection was unchanged. Three cases remain before all twelve independent GPU coding tasks have been attempted.

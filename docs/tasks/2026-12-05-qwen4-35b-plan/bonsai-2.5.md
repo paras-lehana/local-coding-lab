@@ -1,5 +1,11 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**6 December runtime staged.** The [verified Prism build](../../../reports/2026-12-06-bonsai-2p5-prism-runtime-staging.json) reports build 12303 and detects the RTX 3080 as CUDA0. All 75 files matched their installed inventory and three CUDA DLLs share the same physical files as the Qwen4 runtime. After this staging, the remaining Qwen4 shard leaves about 15.09 GiB on E at the measured snapshot. The Bonsai weight download still needs about 18.08 GiB free under the lab's reserve. Recheck after the Qwen4 run and rotate an exact documented artifact when needed.
+
+**6 December header check.** The [two exact GGUF prefixes](../../../reports/2026-12-06-bonsai-2p5-ptq1-q2-header-plan.json) contain the same 851 tensor entries, native 262,144-token length and template. PTQ1_0 uses type 143 on 402 tensors. Q2_0 uses type 42 for those tensors. The latter requires about 1.56 GiB more weight storage. The observed template renders default `xhigh`, `medium` and `low`. It rejects `high` and `off` as effort values. The separate switch `enable_thinking=false` renders an empty thinking block.
+
+The [cache projection](../../../reports/2026-12-06-bonsai-2p5-ptq1-q2-header-plan.json) has 16 attention layers and 48 recurrent layers. With one 4K slot and no MTP, projected attention KV is 256 MiB in f16 or 136 MiB in q8, plus about 149.63 MiB of fixed f32 state. Keep the full 4K f16 baseline and actual GPU memory check first. Try the q8 and CPU-KV alternatives at the same context before raising it. At 32K, the projection is 2,048 MiB f16 or 1,088 MiB q8 for attention plus the same recurrent state. Workspace and runtime buffers still need to be measured.
+
 **Status on 5 December 2026: researched and queued.** This is PrismML's agent-post-trained release derived from Qwen3.8-27B. The October Bonsai 2 runs belong to a different checkpoint. A 10 GB card could hold most or all of the new model and devote system RAM to context. A file fitting the card establishes neither the runtime allocation nor the reliability of multi-turn work. [PrismML model card](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/tree/28a7093cc25bc151cc2b284c5570f12ce343fdcf) · [October 3080 evidence](../2026-10-20-bonsai2/2026-10-20-ternary-bonsai2-27b-pq2-ptq1-v0.10.0.md)
 
 ## What the article contributes

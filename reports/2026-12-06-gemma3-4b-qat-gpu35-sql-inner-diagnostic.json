@@ -1,0 +1,62 @@
+{
+  "schema": "m50-sql-unchanged-inner-sqlite-fence-diagnostic-v1",
+  "grade": {
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 0,
+    "checks_run": 20,
+    "all_frozen_checks_reached": true
+  },
+  "canonical_report": {
+    "path": "reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-sql-report.json",
+    "sha256": "091ba212e54d079865aead0ba2be17128adb710812d0d04a660e12e29b33f951"
+  },
+  "canonical_grade_sha256": "89cc50cc167395ba3940449871b6dd846f64367cd4064000b22fbb9670cfcd5b",
+  "canonical_checks_passed": 0,
+  "canonical_checks_run": 20,
+  "canonical_format_pass": false,
+  "canonical_or_ranking_credit": false,
+  "extra_model_requests": 0,
+  "original_response_sha256": "db134bf6f4a890ad2cf293ad0820c303e1ea10b521ad2bef8f23b4b4acd77878",
+  "selected_inner_source_sha256": "397df87adf53ca5fb8f13a61ea2ba2be9bbe7d536f4ee50c9935c074deb5a960",
+  "selection": {
+    "kind": "sole-sqlite-fence-inner",
+    "character_offsets": [
+      10,
+      542
+    ]
+  },
+  "source_repaired": false,
+  "original_response_envelope_replaced_for_selection_only": true,
+  "selected_inner_source_mounted_without_code_edits": true,
+  "candidate_executed_on_windows": false,
+  "source_observations": "The whole original GPU SQL answer is a single sqlite fence. The query references oi.quantity, oi.unit_cents and r.cents, but joins only customers and orders. It also computes latest by maximum order ID and counts only customers with paid orders. The diagnostic strips only the enclosing fence. Original SQL text, canonical answer and canonical grade are unchanged.",
+  "namespace_probe_pass": true,
+  "isolation_limits": {
+    "address_space_mib": 768,
+    "cpu_seconds": 20,
+    "wall_seconds": 40
+  },
+  "probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+  "outcome_sha256": "d03ade6da417786ec4f4c4fc16d6fc470e82ecafd9e9c4be213514d5f9de76f4",
+  "root_review_sha256": "3b7d2083197ecc56cee18981bb7bfd422dbcbfbe9011a2eb856d7307de6b197d",
+  "grading_helper_sha256": "17172fe716d4df8742654792275ea1bf8f61da509cc43b530b8516345edec4cf",
+  "evaluator_pins": {
+    "suite": [
+      "benchmarks/checks/coding-v1/suite.py",
+      "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5"
+    ],
+    "python": [
+      "benchmarks/checks/coding-v1/evaluate.py",
+      "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c"
+    ],
+    "isolation": [
+      "scripts/run_isolated.py",
+      "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9"
+    ]
+  },
+  "additional_trained_identities": 0,
+  "full_twelve_score": null,
+  "weighted_score": null,
+  "expanded_checklist_complete": false
+}

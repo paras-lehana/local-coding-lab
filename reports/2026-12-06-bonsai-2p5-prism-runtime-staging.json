@@ -1,0 +1,30 @@
+{
+  "schema": "bonsai-2p5-prism-cuda-runtime-staging-v1",
+  "utc": "2026-12-06T09:50:47.070540+00:00",
+  "artifact": {
+    "filename": "llama-prism-b12303-ba8becb-bin-win-cuda-12.4-x64.zip",
+    "bytes": 354978850,
+    "sha256": "bdb165beaef64b4361acf64e52e68c5f1d642e20d101aa49a88fcce57fa13151",
+    "url": "https://github.com/PrismML-Eng/llama.cpp/releases/download/prism-b12303-ba8becb/llama-prism-b12303-ba8becb-bin-win-cuda-12.4-x64.zip"
+  },
+  "cuda_archive_sha256": "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6",
+  "verified_file_count": 75,
+  "shared_cuda_link_count": 3,
+  "installed_binary_sha256": "aca8314734a5f46089a8dda7133366b1d1e08fa065f7a182094789b63f4d3a1d",
+  "runtime_installation_manifest_sha256": "549f738c02a0f084ea182d691f9bb261bb39ca0635e30c180376de430686cfae",
+  "checks": [
+    {
+      "argument": "--version",
+      "stdout": "",
+      "stderr": "version: 0.7.0-dev (build 12303, commit ba8becbe8)\nbuilt with MSVC 19.44.35230.0 for Windows AMD64\n"
+    },
+    {
+      "argument": "--list-devices",
+      "stdout": "Available devices:\n  CUDA0: NVIDIA GeForce RTX 3080 (10239 MiB, 9097 MiB free)\n",
+      "stderr": ""
+    }
+  ],
+  "new_monitored_hardware_stop": false,
+  "native_model_loaded": false,
+  "free_bytes_after": 21103046656
+}

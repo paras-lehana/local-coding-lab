@@ -6,8 +6,11 @@ Latest [Gemma QAT GPU35 selected coding](tasks/2026-12-05-gemma3-4b/2026-12-05-g
 [TTL4/34 in7.844s](../reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-ttl.json),
 [JSmerge4/8 in4.594s](../reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-js-merge.json),
 [SQL0/20 in3.828s](../reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-sql-report.json).
-All raw-source formats fail; SQL is a wrapper/extractor failure, with inner
-alias bugs only ungraded observations for this answer. Actual CUDA35/CPUq8,
+All raw-source formats fail. SQL initially failed at the wrapper. Removing
+only the wrapper leaves an undefined column error on all twenty fixtures.
+[Inner SQL diagnostic](../reports/2026-12-06-gemma3-4b-qat-gpu35-sql-inner-diagnostic.json)
+
+Actual CUDA35/CPUq8,
 7GiB process AND Job/WS3/600s, clean stops/no new monitored event. Same three
 frozen task types as CPU; generated code differs despite T0/seed73. Backend,
 placement and2versus7GiB cap differ, so no isolated quality cause or pooled
