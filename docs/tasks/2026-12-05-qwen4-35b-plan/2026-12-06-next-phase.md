@@ -10,6 +10,8 @@ The next execution starts with the installed **Qwen4-35B-A3B Q4_K_M** on the RTX
 
 **7 December 00:45 IST · Bonsai 2.5 active lane.** The linked workflow and first isolated code grade have closed. All three 40-layer greetings are verified and the 4K CPU f16 inline replay is in progress. Pair CPU f16 with CPU q8_0 on that placement. Attempt offloaded cache if the fresh VRAM gate qualifies. Compare a larger allocation with the same occupied prompt before increasing actual input. The 40-layer result also qualifies its separate coding lane. [Bonsai scores and per-condition checks](bonsai-2.5.md)
 
+**Small next candidate.** The pinned [Sarvam-1 base completion plan](../../model-research/2026-12-07/sarvam-1-device-control.md) has a verified 1.384 GB alternative to the roster's Q6 file. It gives the Indic/device request its own lane when the Bonsai run closes and the current disk budget passes. Review the budget at acquisition because the margin is small.
+
 | Lane | Verified at the checkpoint | Resume from here |
 |---|---|---|
 | Qwen4 Q4 text and files | All three GGUFs, the pinned CUDA runtime and 78 previously published configuration rows. The linked-source workflow scored 9/9 facts and 8/8 citations in 832.016 s. Seven completed coding responses passed 306/306 isolated behavior checks with raw-format failures. | Keep the exact Q4 weights, source fixtures and sampler. Close the coding gaps already identified before deciding whether to promote or rotate. [Model report](qwen4-35b-q4.md) · [Configuration table](../../../reports/2026-12-06-qwen4-35b-coverage/README.md) |
