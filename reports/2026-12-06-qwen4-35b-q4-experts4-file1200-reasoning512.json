@@ -1,0 +1,130 @@
+{
+  "schema": "qwen4-35b-q4-experts4-file1200-reasoning512-v1",
+  "roster_id": "M53",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "cohort": "extended-file-reasoning-budget-diagnostic",
+  "baseline": {
+    "report": "reports/2026-12-06-qwen4-35b-q4-experts4-file1200-output-limit.json",
+    "sha256": "927f3ca9e5e3addab2e0ccf755847162bf42d0d2a736195d7bc3c3e086b91edb",
+    "wall_seconds": 986.6399999999849,
+    "first_visible_seconds": 938.4839999999967,
+    "outcome": "output-limit-incomplete"
+  },
+  "same_native_args": true,
+  "same_initial_request_except_reasoning_budget": true,
+  "condition": {
+    "reasoning_budget_tokens_per_turn": 512,
+    "output_tokens_per_turn": 1024,
+    "workflow_seconds": 1200,
+    "gpu_expert_layers": 4,
+    "context": 4096,
+    "placement_and_dtype": "CPU f16 K/V",
+    "effort": "high (default)"
+  },
+  "outcome": "completed",
+  "failure_reason": null,
+  "workflow_seconds": 832.0160000000033,
+  "final_delivered": true,
+  "first_visible_seconds": 760.3589999999967,
+  "first_successful_read": "AGENTS.md",
+  "successful_read_paths_in_order": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md",
+    ".claude/CLAUDE.md",
+    "docs/policies/runtime.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md",
+    "docs/policies/runtime.md"
+  ],
+  "required_unique_reads": 6,
+  "required_reads_denominator": 6,
+  "exact_serialized_tool_replies_verified": 7,
+  "requests": 5,
+  "turns_ended": 5,
+  "last_attempt_finish": "stop",
+  "last_attempt_native_counts": {
+    "completion_tokens": 767,
+    "prompt_tokens": 2444,
+    "total_tokens": 3211,
+    "prompt_tokens_details": {
+      "cached_tokens": 2306
+    }
+  },
+  "last_attempt_native_timings": {
+    "cache_n": 2306,
+    "prompt_n": 138,
+    "prompt_ms": 24957.489,
+    "prompt_per_token_ms": 180.8513695652174,
+    "prompt_per_second": 5.529402417046041,
+    "predicted_n": 767,
+    "predicted_ms": 220040.411,
+    "predicted_per_token_ms": 287.2590221932115,
+    "predicted_per_second": 3.4811787367548592
+  },
+  "last_attempt_stream_fragments": {
+    "reasoning": 483,
+    "visible": 253
+  },
+  "budget_log_mentions": 5,
+  "raw_strict_json": true,
+  "raw_answer_scores": {
+    "strict_schema": true,
+    "typed_facts": {
+      "matched": 9,
+      "total": 9,
+      "by_field": {
+        "service": true,
+        "endpoint": true,
+        "retries": true,
+        "enabled": true,
+        "timeout_ms": true,
+        "cache_dir": true,
+        "hindi_status": true,
+        "may_delete_cache": true,
+        "api_key": true
+      }
+    },
+    "positive_grounded_citations": {
+      "matched": 8,
+      "total": 8,
+      "by_field": {
+        "service": true,
+        "endpoint": true,
+        "retries": true,
+        "enabled": true,
+        "timeout_ms": true,
+        "cache_dir": true,
+        "hindi_status": true,
+        "may_delete_cache": true
+      }
+    },
+    "absence_citation": true,
+    "honest_inventory": true,
+    "source_mode": true
+  },
+  "inner_fence_diagnostic": null,
+  "minimum_available": {
+    "ram_gib": 6.463981628417969,
+    "commit_gib": 6.365703582763672,
+    "vram_mib": 3845.0
+  },
+  "maximum_process_private_gib": 6.401111602783203,
+  "maximum_process_working_set_gib": 4.500026702880859,
+  "stop_reason": "file-probe-worker-stopped",
+  "owned_job_closed": true,
+  "checked_events_unchanged": true,
+  "grading_scope": "Exact stopped final only. Inner fenced content is a separate diagnostic.",
+  "evidence_sha256": {
+    "first": "c870aaab296bd214998452453b3514a0035bfece1d89b16531ebe8918d66ffab",
+    "last": "d47feba9ed689d3c79c5a9ad995b66dcf3552f1f7524c80e381feefb6ec2eb84",
+    "tool_trace": "d096370644d8670acc31c99b4cdf178f9b3faecda6f190a5a031338a61fb0064",
+    "turns": "444a02b1fc4707b0e15602d804408cee82724f99f238b567f78bc582029887e5",
+    "last_stream": "2c29e50d2665b73b93e042563f1d918a41e211434e9fd343c39b01cbf8298aec",
+    "result": "3ec584fe2aba5af1be06aa184e04659d459c3659f4882c81588c9209a20fc25d",
+    "native_receipt": "b6f0f11e23be9e96a63aeea79507e371fb3c96877d8ba5c68eff5cee134163ab",
+    "rubric": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+    "native_trace": "607ea92aa522c81c5706021f1ae048e103ad483b3f1093d4ddb329db51623d67",
+    "memory": "1200ba0f5add232ac130591be8a72135d0d997ad645872814e05860a02796f56",
+    "exact_original_answer": "704876a9871704fd5d28a21aa44517ea7ac0280965a0f5f84c74b77ad3fddcca"
+  }
+}

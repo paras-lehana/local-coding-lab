@@ -1,6 +1,8 @@
 # Task log — Local Coding Lab
 
-**6 December · Qwen4 context replay completed.** Strict 7/7 facts and 6/6 citations for cold, repeat and edit; omission returned UNKNOWN. Both long forms used 1,040 input tokens. Repeat restored 1,036 tokens, while a middle edit with 430 shared tokens restored only 13. The file reasoning case has taken the next native slot. [Context evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16.json)
+**6 December. Qwen4 passed the linked-file fixture.** The 512-token reasoning ceiling delivered strict JSON in 832.016 s, with 9/9 typed facts, 8/8 grounded citations and a correct null for the absent key. Seven successful serialized calls covered all six sources. The offload-requested f16 arm is now live. The remaining eleven separately bounded coding requests follow the cache matrix, isolated TTL/LRU review and residency arm. [Exact file evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json)
+
+**6 December · Qwen4 context replay completed.** Strict 7/7 facts and 6/6 citations for cold, repeat and edit; omission returned UNKNOWN. Both long forms used 1,040 input tokens. Repeat restored 1,036 tokens, while a middle edit with 430 shared tokens restored only 13. The independent file reasoning case followed this replay. [Context evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16.json)
 
 **6 December · Qwen4 coding output-cap comparison.** Matched TTL/LRU retry finished at 2,252 generated tokens in 1,012.422 s. Its reasoning and old visible code prefix matched exactly. The fenced final fails source-only format. Isolated behavior checks are queued after the active 1K replay, file reasoning test and f16/q8_0 placement matrix. [Measured retry](../reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072.json)
 

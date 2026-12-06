@@ -1,6 +1,6 @@
 # Models: results, configurations and individual records
 
-**Qwen4 configuration coverage.** The [model report](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md) contains measured 0/4/8 GPU-expert placement, two file deadlines, an extended file output limit and the two coding output allowances. Fifteen verified rows, including the four completed 1K context cases, are prepared for the canonical ledger append after the active benchmark sequence. The official count of expanded-complete identities is still zero.
+**Qwen4 configuration coverage.** The [model report](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md) contains measured 0/4/8 GPU-expert placement, an exact linked-file pass with the 512-token reasoning ceiling, a four-case 1K replay and two coding output allowances. Sixteen verified rows, including the four completed 1K context cases and the scored linked-file run, are prepared for the canonical ledger append after the active benchmark sequence. The official count of expanded-complete identities is still zero.
 
 **6 December roster update.** The [candidate roster](../catalog/candidate-roster-50.json) now has **54 planned targets**, including Qwen4-35B-A3B and Bonsai 2.5. There are **31 response-observed identities**, 23 unobserved targets and zero complete checklists. Bonsai 2.5 has a separate experiment entry. Review its training lineage before assigning it a new observed identity.
 

@@ -82,6 +82,20 @@ The [measured Q4 report](qwen4-35b-q4.md) now supplies the control for subsequen
 
 The Q4 transfer left approximately 15.09 GiB on E. Under the existing 12.5 GiB reserve, the Bonsai PTQ1_0 file needs another **2.99 GiB**. The matched Unsloth UD-Q4_K_M set needs **45.27 GiB** free and the UD-Q6_K set **59.95 GiB** before runtime setup. Recovering just the fully measured ggml-org Q4 files would leave about 45.73 GiB at that snapshot. The Q6 acquisition would still be about **14.22 GiB short**. Recheck physical free space, exact retained plans and duplicate archive/cache usage before rotation. Publish and preserve the earlier measurements before removing any model component. [Per-file size and SHA-256 manifest](artifacts.json)
 
+## Resume order after the 1K replay
+
+The 4K CPU-f16 baseline is complete. Its 1,040-token replay passed the strict facts, citations and changed-value checks. The matched file diagnostic with a 512-token reasoning ceiling then passed strict JSON, 9/9 facts and 8/8 grounded citations. The offload-requested f16 arm has taken the next native slot. [Matched file result](../../../reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json) and [Measured replay](../../../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16.json)
+
+| Order | Condition | Completion and next decision |
+|---|---|---|
+| 1 | Linked files, default high, reasoning ceiling 512, output cap 1,024 per turn, 1,200 s workflow | Complete. One extra runtime-policy read, six required files, exact inventory, 9/9 facts and 8/8 citations. First visible at 760.359 s, natural stop at 832.016 s. |
+| 2 | Same 1K payloads, offload-requested f16, offload-requested q8, forced-CPU q8 | Record actual native buffers, placement, calibrated counts, changed fact and cited paths. Stop on a new resource or hardware failure and preserve completed arms. |
+| 3 | Already collected TTL/LRU source and canonical ledger preview | Apply the original isolated grade. Keep any narrowly authorized inner-code diagnostic in a separate row. Verify the ledger preview preserves existing attempts before adoption. |
+| 4 | Original CPU f16 condition with a 5.5 GiB working-set ceiling and fresh 10 GiB available-RAM gate | Compare with 4.5 GiB using the same one-slot inputs. Save measured host RAM, commit and VRAM along with prefill and answers. |
+| 5 | Other eleven frozen coding tasks, one fresh native Job each | Keep high, 4K CPU f16, four GPU-routed layers, temperature 0, seed 73, 3,072 output tokens and 1,200 s per case. Record exact prompt-fit rejections, output limits and deadlines without a score. Review complete candidates before isolated execution. |
+
+The coding queue covers intervals, dependencies, CSV, scheduling, inventory, two-file editing, both SQL cases, TypeScript validation, the JavaScript worker pool and deep merge. Together with TTL/LRU this exercises every frozen question. This 3,072-token diagnostic condition retains its own cohort. A completed response earns an executable score only after isolated review. Other lanes stay open, including larger context, editor delivery, reasoning-effort levels and the remaining precision/runtime candidates. [Frozen question set](../../../benchmarks/checks/coding-v1/suite.py) · [Model checklist](qwen4-35b-q4.md)
+
 ## Strata Qwen4 trial at 10 GB
 
 The public Strata 0.2.28 app still points Windows NVIDIA to q4-lite engine 0.1.74. Its Qwen4 packages include a Windows CUDA 12.9 build and a CUDA 13.0 build. The release names both the native Strata model tiers and the supported Unsloth GGUF path. Strata's own 36-prompt checks include the RTX 3060 and 3090. The RTX 3080 10 GB experiment needs local qualification and its own measurements. [Current app release](https://github.com/Niko1221/Strata/releases/tag/v0.2.28) · [Engine release](https://github.com/Niko1221/Strata/releases/tag/v0.2.26)

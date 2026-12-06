@@ -1,11 +1,13 @@
 # Current model comparison
 
+**6 December. Qwen4 linked instruction files.** Four GPU-routed layers with a 512-token reasoning ceiling and the same 1,024-token output cap delivered a strict answer in 832.016 s. Qwen4 returned 9/9 facts with 8/8 positive citations, distinguished the missing key, and reported all six unique files honestly. The uncapped run began visible JSON later and clipped mid-citation. This one matched API fixture supports testing the capped profile in the editor and on coding. [Full matched measurement](../reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json)
+
 **6 December · Qwen4 one-window context baseline.** The [1K CPU f16 replay](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16.json) passes all required facts and citations in cold, repeat and edit, with UNKNOWN for omission. Whole-request times were 299.954, 72.172 and 239.204 s for the 1,040-token cases. The middle edit caused a 13-token checkpoint restore despite 430 shared tokens. This establishes the short inline-context comparison point.
 
 **6 December · Matched Qwen4 coding output allowance.** The same high-effort TTL/LRU prompt clipped at 2,048 output tokens and finished at 2,252 tokens when allowed 3,072. Both raw replies use Markdown fences. The full retry took 1,012.422 s with 2.32 tok/s native decode. Its isolated behavior grade is pending, so this is a delivery comparison. [Matched evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072.json)
 
 **6 December ? Qwen4 initial result.** The [Q4_K_M trial](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md) produced both 4K greetings. Request-to-visible-final was 17.44 s cold and 8.03 s on repeat, with 2.60 and 3.35 generated tokens/s. Earlier Flash 31.813/9.437 s timings are a different runtime, prompt profile and timing cohort. Qwen4 now has a viable short-request condition. Its first file probe verified six reads and pinned the fourth 1,782-token request, but the 450 s limit left no final to grade. Four GPU-routed layers also delivered six exact reads and reached reasoning for the final request before the same deadline. The source-grounded and coding comparison remains open.
-The [5 December comparison plan](tasks/2026-12-05-qwen4-35b-plan/plan.md) distinguishes Flash-Next’s measured strengths from Qwen3.6 Q4’s reference scores and sets the conditions for a Qwen4 head-to-head. Qwen4-35B-A3B and Bonsai 2.5 currently have no local quality score.
+The [5 December comparison plan](tasks/2026-12-05-qwen4-35b-plan/plan.md) distinguishes Flash-Next’s measured strengths from Qwen3.6 Q4’s reference scores and sets the conditions for a Qwen4 head-to-head. The Qwen4 matched file score is recorded above. Bonsai 2.5 has a staged runtime and no local scored response yet.
 
 Latest [Gemma QAT GPU35 selected coding](tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md):
 [TTL4/34 in7.844s](../reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-ttl.json),

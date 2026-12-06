@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**6 December. Reviewed the complete capped Qwen4 file answer.** Verified exact initial HTTP bytes after removing the single budget field, all seven serialized tool deliveries, native budget logging, final SSE, strict rubric scores and deliberate owned process closure. The raw answer and tool logs remain in ignored local data. [Reviewed file evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json)
+
+**6 December. Continued the remaining coding coverage.** Checked the file diagnostic's serialized first request against the uncapped run and confirmed the native server logged the 512-token ceiling. Verified the frozen question list and armed a single-engine queue for the other eleven coding tasks after the cache and residency controls. Each task has the same output and wall limits as the complete TTL/LRU retry. Request completion and isolated correctness remain separate. [Resume order](tasks/2026-12-05-qwen4-35b-plan/plan.md#resume-order-after-the-1k-replay)
+
 **6 December · Context replay review between engines.** Read the original calibrated 1K answers and checked all frozen fields, typed zero/false, exact citations, the edited value and omitted history. The result identifies the native 13-token checkpoint behind the smaller edit reuse. The 512-token file case and the queued cache matrix retain independent results. [Reviewed replay](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16.json)
 
 **6 December · Continued autonomous comparison.** Collected the matched 3,072-token Qwen4 retry and reviewed its complete Python body for later isolated grading. Verified the old clipped response is preserved. Prepared three one-variable cache arms, checked their exact flags and source hashes, and verified eleven measurements for the canonical ledger append. The native replay proceeds with one engine at a time. [Coding evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072.json)
