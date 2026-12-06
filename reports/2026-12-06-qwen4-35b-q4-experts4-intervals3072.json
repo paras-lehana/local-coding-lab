@@ -1,0 +1,70 @@
+{
+  "schema": "qwen4-35b-q4-intervals3072-delivery-v1",
+  "roster_id": "M53",
+  "task_id": "intervals",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "cohort": "diagnostic-frozen-coding-questions",
+  "profile": {
+    "gpu_expert_layers": 4,
+    "cache": "CPU f16 K/V",
+    "context_tokens": 4096,
+    "working_set_gib": 4.5,
+    "effort": "high (default)",
+    "temperature": 0,
+    "seed": 73,
+    "request_cap": 3072,
+    "deadline_seconds": 1200
+  },
+  "delivery": {
+    "wall_seconds": 649.7340000000258,
+    "finish_reason": "stop",
+    "first_event_seconds": 23.562000000005355,
+    "first_content_seconds": 402.7030000000086,
+    "error": null
+  },
+  "actual_usage": {
+    "completion_tokens": 2295,
+    "prompt_tokens": 106,
+    "total_tokens": 2401,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "native_timings": {
+    "cache_n": 0,
+    "prompt_n": 106,
+    "prompt_ms": 23487.743,
+    "prompt_per_token_ms": 221.58248113207546,
+    "prompt_per_second": 4.51299215935733,
+    "predicted_n": 2295,
+    "predicted_ms": 626165.598,
+    "predicted_per_token_ms": 272.9579764603313,
+    "predicted_per_second": 3.663567604683386
+  },
+  "normal_owned_stop": true,
+  "checked_system_events_unchanged": true,
+  "raw_source_only_format_pass": false,
+  "raw_format_failure": "Markdown fence",
+  "whole_candidate_reviewed": true,
+  "reviewed_imports": [
+    "typing"
+  ],
+  "reviewed_approach": "Normalize base and cuts into unions, scan overlapping cuts against each base interval, and merge adjacent output pieces.",
+  "isolated_behavior": {
+    "status": "pending",
+    "expected_checks": 105,
+    "checks_passed": null
+  },
+  "resources": {
+    "minimum_free_ram_gib": 8.616256713867188,
+    "minimum_commit_available_gib": 6.741569519042969,
+    "minimum_free_vram_mib": 3889.0
+  },
+  "evidence_sha256": {
+    "response": "ce34f1bfcb19eba5dd78a72445a85745b18540d3a824a826b916740abe1709c6",
+    "delivery_result": "a0f8699e5894e97e9bba8466bc619a08f5b7073051ea267eb5305fed1503b8f4",
+    "request": "338aac6dab8de75365233deb2f34c4dc3f8ae6dd5c9d09c4784f28bd26c0bc23",
+    "native_receipt": "317a0312f92138a8e87881162fa27896b5979a2c1bcb857609c019b7256051f8",
+    "frozen_suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5"
+  }
+}

@@ -1,5 +1,7 @@
 # Current model comparison
 
+**6 December. Qwen4 interval coding.** The second completed frozen code answer also used a Python fence. The 3,072-token high-effort condition delivered the full response at 649.734 s. This establishes a second source-only format failure. Its 105 isolated behaviors remain pending. [Interval evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-intervals3072.json)
+
 ## Linked instruction files across local models
 
 These completed runs used identical frozen questions, source fingerprints and the same nine-fact/eight-citation rubric. They represent separately tuned local deployments with different templates, runtimes and controls.

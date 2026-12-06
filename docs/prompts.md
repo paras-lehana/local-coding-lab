@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**6 December. Reviewed interval-subtraction delivery.** Verified the original stop, actual input and output, complete response bytes, unchanged event inventory and owned closure. Read the full candidate and pinned it for the original isolated evaluator. The next question is collecting under the same Qwen4 profile. [Interval evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-intervals3072.json)
+
 **6 December. Reviewed Qwen4 working-set control.** Confirmed the 5.5 GiB effective cap, unchanged CPU f16 cache allocation and identical request/answer bytes, then compared per-process page faults and host memory. The live single-engine sequence advanced to the first frozen coding task. [Sealed working-set evidence](../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-cpuf16-ws55.json)
 
 **6 December. Verified isolated TTL/LRU and ledger preview.** Reviewed the canonical import-screen outcome and the separate exact-code pass after allowing one standard-library import. Verified the 28-row preview reproduced its ledger and retained all earlier attempt seals. The next native lane is the 5.5 GiB working-set condition. [Isolated report](../reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072-isolated.json)
