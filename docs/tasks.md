@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**7 December 13:33 IST · full SWA recovers repeat reuse.** The exact Olmo repeat reuses 1,014 input tokens and the middle edit reuses 443. The freshly edited typed value is correct inside the fenced output. Process residency and native allocation stayed at approximately 4.58 GiB and 1,024 MiB at 2K. The two-checkpoint comparison started under the original f16 recipe. [SWA replay](../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-1k-context-swa-full.json)
+
+**7 December 13:28 IST · Olmo cache reuse and exact citations.** Cold and middle-edit passed seven typed facts inside a fence and failed exact citation paths. The identical repeat reprocessed its input and timed out. The omission control returned `UNKNOWN`. Full SWA now runs with the same prompt, f16 allocation policy and case deadlines. [Baseline replay and cache events](../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-1k-context.json)
+
 **7 December 13:21 IST · grade the finished Olmo program.** The 1,680-token cap gave a natural stop after 1,553 output tokens. All 34 isolated checks reached the same missing-clock constructor error. The first occupied-context scheduling attempt was refused before launch at a 635-second Job window. Its fresh reviewed retry uses 565 seconds with the same model and fixture. [Frozen coding grade](../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-ttl-preclosed1680-graded.json)
 
 **7 December 13:12 IST · increase the Olmo coding output allowance.** The matched empty-thought replay started `TTLCache` and hit its 1,024-token limit before closing the code fence. A 1,792-token cap was refused by the reserve check before submission. The 1,680-token replay qualified with the same 2K slot, template and frozen question. The occupied-context and alternate file-adapter scopes are prepared separately. [Matched alternate cutoff](../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-ttl-preclosed1024.json)

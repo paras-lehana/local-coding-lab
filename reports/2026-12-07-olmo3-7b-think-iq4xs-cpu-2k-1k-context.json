@@ -1,0 +1,224 @@
+{
+  "schema": "olmo3-think-iq4xs-cpu2k-inline1k-preclosed-v1",
+  "roster_id": "M48",
+  "model": "lab-olmo3-7b-think-iq4-xs-cpu-2k",
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "context_slot": 2048,
+  "actual_input_target": 1024,
+  "output_cap": 256,
+  "working_set_ceiling_gib": 5.5,
+  "kv_device": "CPU",
+  "delivery": "inline supplied context",
+  "arm": "baseline",
+  "cache_type_k": "f16",
+  "cache_type_v": "f16",
+  "flash_attention": "off",
+  "swa_full": false,
+  "context_checkpoints": 0,
+  "prompt_reprocessing_events": 2,
+  "peak_working_set_gib": 4.58245849609375,
+  "peak_private_gib": 1.1147384643554688,
+  "minimum_host_ram_gib": 8.76104736328125,
+  "cache_allocations": [
+    {
+      "type": "non-SWA",
+      "cells": 2048,
+      "mib": 256.0
+    },
+    {
+      "type": "SWA",
+      "cells": 2048,
+      "mib": 768.0
+    }
+  ],
+  "native_receipt_sha256": "0868db700f3da5209c3ece1f5897dd3aa31f865d25ff3110280c2cc5f72fbefb",
+  "rubric_sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8",
+  "calibration_sha256": "a58f30dbe89681b6604c1f7f7d915e0ce8552013a7e824a599e3be6bd5d77fb0",
+  "owned_job_closed": true,
+  "proof_scope": "Logical occupied and reused tokens; physical KV page residency not isolated.",
+  "cases": [
+    {
+      "case": "cold",
+      "status": "body-received",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 160,
+        "prompt_tokens": 1015,
+        "total_tokens": 1175,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1015,
+        "prompt_ms": 96003.194,
+        "prompt_per_token_ms": 94.5844275862069,
+        "prompt_per_second": 10.572564908621686,
+        "predicted_n": 160,
+        "predicted_ms": 43451.346,
+        "predicted_per_token_ms": 273.27890566037735,
+        "predicted_per_second": 3.6592652388720017
+      },
+      "wire": {
+        "wall_seconds": 139.51600000000326,
+        "finish_reason": "stop",
+        "first_event_seconds": 96.06300000000192,
+        "first_content_seconds": 96.06300000000192,
+        "error": null
+      },
+      "response_sha256": "9bddc1954391440cdd8653cd597bfad2b679351aaa0965b33bbdc38b807cf98a",
+      "request_sha256": "e467a377e247d2e7ec4201a61238fbd7f54a4754d0e59d006547631e546e5f91",
+      "input_tokens_preflight": 1015,
+      "strict_grade": {
+        "strict_json": false,
+        "strict_schema": null,
+        "facts7": null,
+        "source_mappings6": null,
+        "middle_refresh": null
+      },
+      "fenced_diagnostic": {
+        "rule": "Only the exact inner JSON was parsed. No value or citation was repaired.",
+        "grade": {
+          "strict_json": true,
+          "strict_schema": true,
+          "facts7": 7,
+          "facts_by_key": {
+            "service": true,
+            "healthPath": true,
+            "region": true,
+            "retryLimit": true,
+            "enabled": true,
+            "archiveTag": true,
+            "apiKey": true
+          },
+          "source_mappings6": 0,
+          "source_mappings_by_key": {
+            "service": false,
+            "healthPath": false,
+            "region": false,
+            "retryLimit": false,
+            "enabled": false,
+            "archiveTag": false
+          },
+          "middle_refresh": null
+        },
+        "counts_toward_raw_grade": false
+      }
+    },
+    {
+      "case": "repeat",
+      "status": "deadline-or-observer-stop",
+      "input_tokens_preflight": 1015,
+      "strict_grade": null,
+      "fenced_diagnostic": null
+    },
+    {
+      "case": "middle-edit",
+      "status": "body-received",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 161,
+        "prompt_tokens": 1015,
+        "total_tokens": 1176,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1015,
+        "prompt_ms": 93509.273,
+        "prompt_per_token_ms": 92.12736256157636,
+        "prompt_per_second": 10.854538458447859,
+        "predicted_n": 161,
+        "predicted_ms": 43052.797,
+        "predicted_per_token_ms": 269.07998125,
+        "predicted_per_second": 3.716367138701813
+      },
+      "wire": {
+        "wall_seconds": 136.60900000000402,
+        "finish_reason": "stop",
+        "first_event_seconds": 93.56300000000192,
+        "first_content_seconds": 93.56300000000192,
+        "error": null
+      },
+      "response_sha256": "762b16331eaa431a14472f7eead4328aed799b450aad40e91afbcc7a96d77de3",
+      "request_sha256": "8764edf9e587b491f4c1f4e0ba56516333fabefe0579ac628046b7d0d9d88656",
+      "input_tokens_preflight": 1015,
+      "strict_grade": {
+        "strict_json": false,
+        "strict_schema": null,
+        "facts7": null,
+        "source_mappings6": null,
+        "middle_refresh": null
+      },
+      "fenced_diagnostic": {
+        "rule": "Only the exact inner JSON was parsed. No value or citation was repaired.",
+        "grade": {
+          "strict_json": true,
+          "strict_schema": true,
+          "facts7": 7,
+          "facts_by_key": {
+            "service": true,
+            "healthPath": true,
+            "region": true,
+            "retryLimit": true,
+            "enabled": true,
+            "archiveTag": true,
+            "apiKey": true
+          },
+          "source_mappings6": 0,
+          "source_mappings_by_key": {
+            "service": false,
+            "healthPath": false,
+            "region": false,
+            "retryLimit": false,
+            "enabled": false,
+            "archiveTag": false
+          },
+          "middle_refresh": true
+        },
+        "counts_toward_raw_grade": false
+      }
+    },
+    {
+      "case": "omitted-history",
+      "status": "body-received",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 123,
+        "total_tokens": 125,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 123,
+        "prompt_ms": 11384.608,
+        "prompt_per_token_ms": 92.55778861788617,
+        "prompt_per_second": 10.80406106209366,
+        "predicted_n": 2,
+        "predicted_ms": 230.094,
+        "predicted_per_token_ms": 230.094,
+        "predicted_per_second": 4.346049875268369
+      },
+      "wire": {
+        "wall_seconds": 11.671999999998661,
+        "finish_reason": "stop",
+        "first_event_seconds": 11.43699999999808,
+        "first_content_seconds": 11.43699999999808,
+        "error": null
+      },
+      "response_sha256": "b0660d9f3343278e98c13cd569a26c16a0a60588e70ea8468157bc9066ad04d7",
+      "request_sha256": "2bcb4a9fb5e8923adfb54f84f11019e1b3c02114fe3a1f8a9e9057d104724008",
+      "input_tokens_preflight": 123,
+      "strict_grade": {
+        "omitted_unknown_exact": true
+      },
+      "fenced_diagnostic": null
+    }
+  ]
+}

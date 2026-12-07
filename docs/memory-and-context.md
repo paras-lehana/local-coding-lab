@@ -4,6 +4,8 @@
 
 Olmo's measured process residency was **4.58 GiB** with the 5.5 GiB ceiling. At 3 GiB the process reached its working-set limit and timed out on both short requests. The larger ceiling yielded about **4 tok/s** with the same f16 allocation and the same prompts. The process working set includes mapped weights, buffers and other pages. The host still reported at least **7.64 GiB** available in the larger-residency trial. [Exact residency pair](../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-first-pair.json)
 
+**Olmo reuse depends on the sliding-window cache state.** With the same 2K slot, prompt and f16 type, adding `--swa-full` changed the exact repeat from full prefill and timeout to **1,014 reused tokens out of 1,015** and first visible content in **0.375 s**. A middle edit reused 443 tokens and retained the fresh value inside the fenced answer. Both jobs reserved **1,024 MiB** of KV and peaked at about **4.58 GiB** process residency. The result is specific to this slot and graph. [Baseline](../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-1k-context.json) · [Full SWA](../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-1k-context-swa-full.json)
+
 **3 December matched Dhir5B CPU cache comparison:** the same Q4 weights,
 16K capacity and no-repack controls allocate1120MiB f16 versus595MiB q8 KV.
 The f16 arm completes all12 cold/repeat/edit/omitted variants through8199

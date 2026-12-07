@@ -37,6 +37,14 @@ The attempted **1,792** output allowance failed preflight because 230 rendered i
 
 All 34 checks failed at construction because the class omitted the required injected clock. The code uses `time.time()`, never invokes its expiry purge, reinserts linked nodes without detaching them, and reads the eviction key after changing the tail pointer. The isolated traces could not reach those later defects. On the same frozen task, Param-1 Q4 passed 4/34 and Qwen4 Q4 and Bonsai PTQ1_0 passed 34/34 on their separate profiles. [Param-1 report](../2026-12-07-param1-instruct/param1-q4.md#python-ttllru) · [Qwen4 and Bonsai comparison](../../model-comparison.md#7-december--compact-agent-versus-qwen4)
 
+## Supplied-context replay at 1,015 actual tokens
+
+The preclosed template saw the same three-section fixture at **1,015 tokens** for cold, exact repeat and a changed middle value. The cold and edited replies each preserved **7/7** typed values inside a JSON fence, including zero, `false` and the changed region. Both failed the whole-response JSON contract. They prefixed every citation path with `File: `, so the separate fenced diagnosis still matched **0/6** exact citations. The 123-token omission control returned exactly `UNKNOWN`. [Cold, repeat, edit and omission results](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-1k-context.json)
+
+The cold response took **139.516 s**. The exact repeat reprocessed its entire prompt and exceeded its **90 s** request allowance. The edited prompt used **zero** cached tokens and finished in **136.609 s**. Native logs attributed both reprocessing events to unavailable sliding-window or recurrent cache state. The configured f16 KV stayed at **1,024 MiB** with condition peak residency at **4.58 GiB**. [Native and rubric receipts](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-1k-context.json) · [llama.cpp SWA design](https://github.com/ggml-org/llama.cpp/pull/13194) · [Checkpoint design](https://github.com/ggml-org/llama.cpp/pull/15293)
+
+Adding only `--swa-full` retained **1,014/1,015** tokens for the exact repeat and **443/1,015** for the changed middle. The repeat delivered first text in **0.375 s** and finished in **44.500 s**. The middle-edit response finished in **95.109 s** and copied the updated region. Cold, repeat and edit each passed seven values inside fences and failed the exact citation syntax. Omission still returned `UNKNOWN`. Native KV and measured peak process residency stayed at **1,024 MiB** and **4.58 GiB** at this 2K slot. Measure allocation again at larger slot sizes. The two-checkpoint comparison is underway. [Full-SWA replay receipt](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-1k-context-swa-full.json)
+
 ## Checklist
 
 | Area | State |
@@ -45,7 +53,7 @@ All 34 checks failed at construction because the class omitted the required inje
 | Short requests | **Measured.** The stock template hit a deadline or cap. The empty-thought variation passed `READY` and failed the exact Hindi path. |
 | Real instructions and file tools | **Template probe failed standard schema delivery.** Matched native and alternative tool workflows still open. |
 | Executable code | **Measured for TTL/LRU.** Two 1,024-token cutoffs kept unscored. The complete 1,680-cap replay scored 0/34 and failed source-only output. Other code checks remain open. |
-| Context and cache | **Partial.** Observed native 2K size, global/SWA split and memory with the short prompts. Larger occupied contexts, cache quant and physical page measurement remain open. |
+| Context and cache | **Partial.** Measured native 2K global/SWA split, three-section recall at 1,015 input tokens, full repeat reprocessing and successful history omission. Full SWA, checkpoints and cache quant remain separate controls. |
 | Quantization and tuning | **Partial.** Matched 3 to 5.5 GiB CPU working-set pair and two native reasoning request controls. The alternate profile, higher quant, more threads and CUDA remain open. |
 | Advertised strengths | **Partial.** Thinking template delivered deliberation. Reasoning quality, code and exact Hindi final remain open. This checkpoint processes text. |
 | Normal VS Code | **Open.** Still needs frozen attachments and saved code. |
