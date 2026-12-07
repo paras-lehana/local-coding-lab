@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**7 December · keep testing, record failures and move to the next model without waiting.** Completed Olmo's paired f16/q8_0 cache, six-file read, frozen Python and ordinary Continue checks. Preserved separate grades for raw output, observed source reads and isolated code. The 40-row addition retains all prior ledger seals. Rotated the reported inactive Olmo weight and built the pinned Dory Windows CPU runtime with two compiler jobs. [Olmo results](tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md) · [Full experiment ledger](experiment-matrix.md) · [Dory plan](model-research/2026-12-07/dory-4b-source-plan.md)
+
 **7 December · check Olmo 3 IQ4_XS on CPU.** Produced first native streams under 3 and 5.5 GiB working-set ceilings with the same prompt and sampler. Measured separate global and sliding KV reservations. The 5.5 GiB output reached its cap while deliberating and the default tool prompt dropped the schema. [Olmo result](tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md)
 
 **7 December · replay the VS Code greeting and four-attachment code question.** The normal Continue renderer showed the greeting and a capped answer. Verified each attached source byte for byte in the actual request. The answer misattributed the contract. The model's separate matched Q6 tool run reads one of six real files. [Editor](../reports/2026-12-07-param1-2p9b-q4-normal-continue.json) · [Q6 files](../reports/2026-12-07-param1-2p9b-q6-cpu-2k-linked-files.json)

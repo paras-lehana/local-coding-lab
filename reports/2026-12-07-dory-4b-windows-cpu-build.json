@@ -1,0 +1,113 @@
+{
+  "schema": "dory-windows-amd64-static-cpu-runtime-v1",
+  "roster_id": "M19",
+  "runtime": "dory-98a74c9-cpu-static-v1",
+  "source": {
+    "git_commit": "98a74c97ea09ac72f6ceda1559808fc0a2f447ce",
+    "git_tree": "6658d6a34cfe6c98b514bae6682769b936be4f54",
+    "repository": "https://github.com/brianchmielNV/llama.cpp.git",
+    "review_file_sha256": {
+      "CMakeLists.txt": "94d646f48594469909522d2a539aad943705309686646fd8a69cc15c43029e69",
+      "ggml/CMakeLists.txt": "c1d1d55416664981ea61e33b28a0dfdd36064659f15661d3a500b0de98d59ce4",
+      "tools/CMakeLists.txt": "07d5aaee1a0a77109f4e7d1aededb9c276e286263e9ec6cb52ab6a19034aa36d",
+      "tools/server/CMakeLists.txt": "553ce6725d470274a6bb2b120da87b5328497a1a6c760ae8a5510c7277e05180",
+      "tools/ui/CMakeLists.txt": "51b6c585fab1dcb59a44aad2bf81b927fa3e62a6ac33308a82f93b604ff6bf72",
+      "scripts/ui-assets.cmake": "d3abf3ced6aa329a000b6c0df9c19fabfa83581d95f90b1cdd686007edb5fa8e",
+      "src/models/dory.cpp": "f84847b137d1e96c337e188f1287f2d2eaa784a810553c3f6701d04ee9fcf5f9",
+      "conversion/dory.py": "1d1a0d3cf4fcf3eaf6e4428cbfb1ee45946c5e2b0af45ed550c1f429c9e28051",
+      "src/llama-model.cpp": "08fba4d80f53ef930c77f9d12fbdbf60647f574c436a6e10ccfccc1bde8b7262",
+      "src/llama-mmap.cpp": "ed859abec87282d5dd13a08b03b93b4ff3efb3f852f289d5347904b0c1cc017d",
+      "src/llama-context.cpp": "63163ff144504253fdd54e1bb1132d39a142bf144037e418fa933940c5262cf7",
+      "src/llama-kv-cache.cpp": "bd05e42dcc41eac442cfc565052fa1d78e2bbbeac576cdf2042239b715ccb1c4"
+    }
+  },
+  "native_version_lines": [
+    "version: 0.6.0-dev (build 1, commit 98a74c9)",
+    "built with MSVC 19.50.35725.0 for Windows AMD64"
+  ],
+  "executable_sha256": "ced90791105e4b7031ec5c42fb8408c097a9c1e7f464fdd9c3915501fce0d68a",
+  "executable_bytes": 9836544,
+  "manifest_sha256": "1b97e03bfd8c41ac287e1ec68d7cfaaacba5e1ccbaf8c2bfaa9c479cecf97c17",
+  "system_imports": [
+    "advapi32.dll",
+    "kernel32.dll",
+    "shell32.dll",
+    "ws2_32.dll"
+  ],
+  "accelerator_inventory_cli": [
+    "Available devices:",
+    "  (none)"
+  ],
+  "cpu_closure": {
+    "imports": {
+      "llama-server.exe": {
+        "normal": [
+          "advapi32.dll",
+          "kernel32.dll",
+          "shell32.dll",
+          "ws2_32.dll"
+        ],
+        "delay": []
+      }
+    },
+    "system_imports": [
+      "advapi32.dll",
+      "kernel32.dll",
+      "shell32.dll",
+      "ws2_32.dll"
+    ],
+    "dynamic_cpu_roots": [],
+    "method": "bounded AMD64 PE normal/delay plus fixed CPU roots"
+  },
+  "build_targets": [
+    "llama-server"
+  ],
+  "generator": "Ninja",
+  "parallel_jobs": 2,
+  "cmake_options": {
+    "BUILD_SHARED_LIBS": "OFF",
+    "CMAKE_BUILD_TYPE": "Release",
+    "CMAKE_MSVC_RUNTIME_LIBRARY": "MultiThreaded",
+    "FETCHCONTENT_FULLY_DISCONNECTED": "ON",
+    "GGML_BACKEND_DL": "OFF",
+    "GGML_OPENMP": "OFF",
+    "GGML_LTO": "OFF",
+    "GGML_CCACHE": "OFF",
+    "GGML_BLAS": "OFF",
+    "GGML_NATIVE": "OFF",
+    "GGML_SSE42": "ON",
+    "GGML_AVX": "ON",
+    "GGML_AVX2": "ON",
+    "GGML_BMI2": "ON",
+    "GGML_CPU_REPACK": "OFF",
+    "GGML_CUDA": "OFF",
+    "GGML_VULKAN": "OFF",
+    "GGML_RPC": "OFF",
+    "GGML_SYCL": "OFF",
+    "GGML_HIP": "OFF",
+    "LLAMA_BUILD_COMMON": "ON",
+    "LLAMA_BUILD_SERVER": "ON",
+    "LLAMA_BUILD_TOOLS": "ON",
+    "LLAMA_BUILD_TESTS": "OFF",
+    "LLAMA_BUILD_EXAMPLES": "OFF",
+    "LLAMA_BUILD_APP": "OFF",
+    "LLAMA_BUILD_UI": "OFF",
+    "LLAMA_USE_PREBUILT_UI": "OFF",
+    "LLAMA_OPENSSL": "OFF",
+    "LLAMA_SUBPROCESS": "OFF"
+  },
+  "source_status": "pristine publisher-pinned Git checkout",
+  "model_loaded": false,
+  "actual_inference_observed": false,
+  "build_clean_output": "Cleaning... 212 files.",
+  "disk_free_before_build_clean": 16707817472,
+  "disk_free_after_build_clean": 17134682112,
+  "evidence_sha256": {
+    "configure.log": "b590478c879a25fbd44db28ee7172bc0d937bc8d0e05dfcc77b7634c5426c68d",
+    "build.log": "f902555e7ce82b2a0669850a1189e317f9e669ea73f71d5f6448ce5f50b79515",
+    "runtime.json": "5819919c87ad9cef6fdcc912c2e9adbbfd8985c1e468259a6301dcc77f6ecfbf",
+    "help.log": "72e61ec559ca8f5f99e704b7bbe0b18d5d819371405308649dd6eba354282e3b",
+    "devices.log": "1ee656e48e272fceb5124f234d036df59f4702c6fcbc6d3ee708320d3647aa58",
+    "clean-build-receipt.json": "ddf5748b55e6bb377d2115c69929dbffa717b2bda27316be1dbf6fa53d2745fd"
+  }
+}
