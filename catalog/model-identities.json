@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 36,
+  "declared_observed_identity_count": 38,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1370,6 +1370,42 @@
       "model_report": "docs/tasks/2026-12-07-gemma3-12b/gemma3-12b-qat.md",
       "checklist_complete": false,
       "checklist_reference": "docs/tasks/2026-12-07-gemma3-12b/gemma3-12b-qat.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "display_name": "Qwen2.5-Coder 14B Instruct official Q4_K_M",
+      "stage": "response_observed",
+      "artifact_sha256": "c1e659736d89ac1065fb495330fb824d94001974a4bfa78e7270e43476a8d940",
+      "evidence_reference": "reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-first-qualification.json",
+      "evidence_sha256": "2ccc0b329abdb23341624cfc87bead0051659c89020eee49914899b07f9e55ba",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Exact English and Hindi literals returned through the owned 4K CPU native profile. Six-file, code and editor evaluation continues.",
+      "source": {
+        "repo": "Qwen/Qwen2.5-Coder-14B-Instruct",
+        "revision": "aedcc2d42b622764e023cf882b6652e646b95671",
+        "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct/tree/aedcc2d42b622764e023cf882b6652e646b95671",
+        "license": "apache-2.0",
+        "architecture": "qwen2",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "Qwen/Qwen2.5-Coder-14B-Instruct-GGUF",
+        "revision": "d0a692ef765eefbf2fabb130b3cb2e8917e3d225",
+        "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct-GGUF/tree/d0a692ef765eefbf2fabb130b3cb2e8917e3d225",
+        "files": [
+          {
+            "filename": "qwen2.5-coder-14b-instruct-q4_k_m.gguf",
+            "bytes": 8988110272,
+            "expected_sha256": "c1e659736d89ac1065fb495330fb824d94001974a4bfa78e7270e43476a8d940"
+          }
+        ],
+        "total_bytes": 8988110272,
+        "scope": "Official pinned Q4_K_M monolith verified by full local SHA and used for the original Windows CPU responses."
+      },
+      "model_report": "docs/tasks/2026-12-07-qwen25-coder14/qwen25-coder-14b-q4.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/tasks/2026-12-07-qwen25-coder14/qwen25-coder-14b-q4.md",
       "checklist_status": "incomplete"
     }
   ],

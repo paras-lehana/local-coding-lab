@@ -1721,8 +1721,8 @@
       "roster_id": "M36",
       "trained_checkpoint_id": "Qwen/Qwen2.5-Coder-14B-Instruct",
       "name": "Qwen2.5-Coder14B-Instruct",
-      "status": "not-tried",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "Qwen/Qwen2.5-Coder-14B-Instruct",
         "revision": "aedcc2d42b622764e023cf882b6652e646b95671",
@@ -1743,17 +1743,17 @@
           }
         ],
         "total_bytes": 8988110272,
-        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+        "scope": "Official pinned Q4_K_M monolith verified by full local SHA and used for the original Windows CPU responses."
       },
       "fit_tier": "medium-conditional",
       "runtime_gate": "qwen2 source exists; avoid duplicate monolith plus split-shard downloads",
       "test_question": "Code-specialist dense14B and Q6 follow-up if Q4 useful",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
-        "native_response": "not-tried",
+        "artifact_identity": "verified-full-local-sha",
+        "native_response": "complete-exact-English-and-Hindi-literals-on-CPU",
         "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
+        "common_coding": "frozen-ttl-lru-in-progress",
         "long_context": "partial-or-not-tried",
         "useful_precision_and_settings": "partial-or-not-tried",
         "model_specific_usp": "partial-or-not-tried",
@@ -1762,8 +1762,8 @@
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/tasks/2026-12-07-qwen25-coder14/qwen25-coder-14b-q4.md",
+      "evidence_reference": "reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-first-qualification.json"
     },
     {
       "roster_id": "M37",
@@ -2376,12 +2376,12 @@
         "status": "incomplete",
         "artifact_identity": "verified-full-local-sha",
         "native_response": "complete-exact-English-and-Hindi-literals-on-CPU",
-        "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
-        "model_specific_usp": "partial-or-not-tried",
-        "live_vscode_latest": "not-tried",
+        "actual_file_grounding": "all-six-prefilled-with-full-swa-final-deadline",
+        "common_coding": "frozen-ttl-lru-4-of-34",
+        "long_context": "4k-f16-q8-actual-1k-pair-extended-cold-and-edit-pending",
+        "useful_precision_and_settings": "three-residency-conditions-and-default-full-swa-pair",
+        "model_specific_usp": "frozen-image-present-and-omitted-graded",
+        "live_vscode_latest": "normal-chat-four-exact-attachments-partial-answer-saved-edit-pending",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false

@@ -1,0 +1,27 @@
+# Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
+
+**38th observed checkpoint.** The official Q4 produced exact `READY` in **6.141 s** and exact `logs/आज.txt` in **18.390 s** on Windows CPU. The short results establish that the installed model serves coherent text. File grounding, code quality and editor integration have separate checks. [Native qualification](../../../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-first-qualification.json) · [Dense 14B plan](../../model-research/2026-12-07/dense14b-coding-and-reasoning-plan.md)
+
+## Exact file and runtime
+
+`qwen2.5-coder-14b-instruct-q4_k_m.gguf` is **8,988,110,272 bytes** at Qwen revision `d0a692ef765eefbf2fabb130b3cb2e8917e3d225`. SHA256 is `c1e659736d89ac1065fb495330fb824d94001974a4bfa78e7270e43476a8d940`. The full-file hash passed after the bounded range transfer. The GGUF records **48 blocks**, **eight K/V heads**, **579 tensors**, RoPE base **1,000,000** and a header context length of **131,072**. Qwen's GGUF documentation describes a 32,768-token full context and a separate route for larger settings. Only the measured 4K server slot is qualified here. [Exact GGUF files](https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct-GGUF/tree/d0a692ef765eefbf2fabb130b3cb2e8917e3d225) · [Publisher context guidance](https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct-GGUF/blob/d0a692ef765eefbf2fabb130b3cb2e8917e3d225/README.md#introduction)
+
+| First 4K CPU qualification | Measured result |
+|---|---|
+| Runtime and placement | `b11838-noprefetch-cpu-v1`, mmap, two compute and batch threads, 16/16 batch, one 4K f16 CPU slot and no CUDA weights or KV. Exact native arguments are in the linked report. |
+| Memory | **768 MiB** native CPU KV, **8.79 GiB** process working set and **0.93 GiB** private commit at sampled peak. At least **5.21 GiB** of host RAM remained available during sampling. |
+| Startup and greeting | Ready in **6.453 s**. Exact `READY` at **6.141 s** after its request, with 36 input tokens. |
+| Hindi path | Exact `logs/आज.txt` at **18.390 s**, with 104 input tokens and **2.34 tok/s** native decode. |
+| Tools and effort | The template serializes the test `read_file` schema. Baseline, `none`, `high` and `xhigh` yield identical prompt hashes. The tested settings expose no native high-effort control in this template. Tool availability needs a real file request and return. |
+| Closure | The owned Windows Job exited and the monitored event history matched before and after. |
+
+## Checklist and next comparisons
+
+| Area | Status |
+|---|---|
+| Provenance and smoke | **Verified.** Full Q4 SHA, native CPU module inventory, short English and Hindi literals and closed Job. |
+| Coding accuracy | **Running.** The frozen TTL/LRU prompt uses the same 4K recipe. Follow with the other Python, TypeScript, SQL and two-file tasks under comparable settings. |
+| Linked instructions and IDE | **Queued.** Freeze the same six sources as Qwen4 and the compact candidates. Verify real `read_file` returns, exact citations, missing-data abstention and inventory. Test normal Continue and saved edit independently. |
+| Context and precision | **Queued.** Start with actual 1K input, matched f16 and q8_0, then grow occupied input. Q6_K and mixed placement each need their own storage and runtime qualification. |
+| Coding specialization | **Queued.** Replay the 7B FIM insertion with the exact verified marker format and unchanged isolated grader. |
+| Current decision | **Measurement only.** Qwen4 stays ahead on published instruction-heavy and coding results. This 14B control must demonstrate better grounded or executable output before changing the selection. |

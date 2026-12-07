@@ -1,5 +1,7 @@
 # Models: results, configurations and individual records
 
+**7 December Qwen2.5-Coder-14B.** Official Q4_K_M returns exact English and Hindi literals on Windows CPU. Coverage reaches **38 of 55 observed identities**, with 17 unobserved and zero expanded checklists complete. The 4K file-tool schema renders, and `high` and `xhigh` leave the prompt unchanged. Frozen coding is in progress. [14B model record](tasks/2026-12-07-qwen25-coder14/qwen25-coder-14b-q4.md) · [Identity catalog](../catalog/model-identities.json)
+
 **7 December Gemma 3 12B.** At the 8.5 GiB residency ceiling the verified QAT-derived Q4_0 returned `READY` in **3.516 s** and the exact Hindi path in **8.985 s** on CPU. The frozen Python passes **4/34**, and normal Continue verifies four attachments before the partial response reaches the run deadline. Both text and projector remain installed. Coverage is **37 of 55 observed identities**, with 18 unobserved and zero expanded checklists complete. [Gemma 12B model record](tasks/2026-12-07-gemma3-12b/gemma3-12b-qat.md)
 
 **7 December NVIDIA Dory 4B.** The official Q5_K_M on Windows CPU returns exact `READY` in **25.407 s** at one loop and 2K. The Hindi request reaches its output cap before visible text. Native f16 cache allocation is **207 MiB**. Coverage advances to **36 of 55 observed identities**, 19 unobserved and zero complete expanded checklists. [Dory report](tasks/2026-12-07-dory-4b/dory-4b-q5.md) · [Identity catalog](../catalog/model-identities.json)

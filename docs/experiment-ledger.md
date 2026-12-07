@@ -13,7 +13,7 @@ existing file. Review the new version before adopting it as the next ledger.
 
 The maintained public dataset is [catalog/experiment-ledger.json](../catalog/experiment-ledger.json),
 with a [current matrix index](experiment-matrix.md) and complete paired
-[Markdown/CSV pages](../reports/2026-12-03-experiment-tables-qwen9/index.md). Its frozen
+[Markdown/CSV pages](../reports/2026-12-07-experiment-tables-gemma3-12b-v1/index.md). Its frozen
 [December2 historical snapshot](../reports/2026-12-02-legacy-scorecard.json)
 accounts for all80maintained scorecard records. Imported evidence is not new
 inference; original statuses, cohorts, incomplete counts and addenda remain.

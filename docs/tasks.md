@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 17:57 IST · observe the 38th checkpoint.** The official Qwen2.5-Coder-14B Q4 produces `READY` in 6.141 s and the exact Hindi path in 18.390 s. The tool schema renders, and all tested effort labels render like the default. The full pinned SHA and clean native Job passed. Start the frozen TTL/LRU on the same CPU settings, then run the original linked-file task. [14B first result](tasks/2026-12-07-qwen25-coder14/qwen25-coder-14b-q4.md)
+
 **7 December 17:55 IST · complete full-SWA source discovery and load Qwen2.5-Coder.** Gemma requests all six approved files and the rendered questionnaire reuses 1,181 of 1,739 tokens. CPU q8_0 grows from 348.5 to 816 MiB in the matched full-window arm. The final turn reaches its 220 s deadline after 183 sampled output tokens. The official Qwen2.5-Coder 14B Q4 transfer and full SHA passed. Its separately reviewed CPU qualification is active. [Full-window source evidence](../reports/2026-12-07-gemma3-12b-qat-cpu-4k-manual-files-staged-full-swa.json)
 
 **7 December 17:45 IST · stage linked reads and compare full-window cache.** Gemma's shorter 51-token first turn requested `AGENTS.md` in 19.765 s. Its four approved returns all appear in verified prefill. The fourth return has no complete subsequent response, and the questionnaire was held back. The matched full-SWA retry is running while the dense 14B transfer advances. [Staged read evidence](../reports/2026-12-07-gemma3-12b-qat-cpu-4k-manual-files-staged.json)
