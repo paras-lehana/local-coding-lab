@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 12:41 IST · publish the full Param-1 configuration coverage.** Appended 13 exact conditions and retained all 1,009 previous attempt seals. The new columns distinguish literal output, behavior checks, repeated lines, partial timing and verified editor attachments. The canonical table includes the verified Sarvam retirement and retains its historical scores. [Registry and pages](experiment-matrix.md)
+
 **7 December 12:34 IST · exact rotation for Olmo.** After checking seven deployment projections, rotated only Param-1 Q6_K and Sarvam-1 IQ4_XS. The two absent weights free approximately 3.48 GiB, and the pinned Olmo IQ4_XS transfer started. Reports and re-download pins are in the public repo. [Storage receipt](../reports/2026-12-07-param1-q6-sarvam-iq4xs-olmo-storage-rotation.json) · [Olmo plan](model-research/2026-12-07/olmo3-7b-think-plan.md)
 
 **7 December 12:29 IST · live Param-1 and matched Q6 tools.** Normal Continue received four exact attachments and displayed the capped answer. The response misattributed the merge contract and omitted the requested code analysis before its 192-token cap. The matched direct Q6 tool run also read only `AGENTS.md`. The exact owned editor and CPU backend closed. [Normal editor evidence](../reports/2026-12-07-param1-2p9b-q4-normal-continue.json) · [Matched model record](tasks/2026-12-07-param1-instruct/param1-q4.md)

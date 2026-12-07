@@ -1,6 +1,6 @@
 # Experiment coverage index
 
-**7 December current ledger.** The canonical split index covers **1,157 configurations across 109 groups**, **1,009 sealed attempts** and **234 columns**. It retains all 958 earlier attempts and adds 51 Bonsai and Sarvam rows, including the separate q8 hardware stop and the exact Coder7 storage disposition. The four added base-completion and TTL metrics remain unset on earlier runs. [Canonical machine-readable index](../catalog/experiment-ledger.json) · [All configurations and CSV pages](../reports/2026-12-07-experiment-tables-bonsai-sarvam-v2/index.md) · [Page manifest](../reports/2026-12-07-experiment-tables-bonsai-sarvam-v2/manifest.json)
+**7 December current ledger.** The canonical split index covers **1,170 configurations across 110 groups**, **1,022 sealed attempts** and **241 columns**. It preserves all 1,009 earlier attempts and adds 13 Param-1 rows for short literals, coding, linked files, repetition and normal Continue. The new score columns distinguish exact literal fidelity, executable Python, repeated source lines and exact editor attachments. Sarvam's artifact is marked retired and its prior evidence stays in the table. [Canonical machine-readable index](../catalog/experiment-ledger.json) · [All configurations and CSV pages](../reports/2026-12-07-experiment-tables-param1-v1/index.md) · [Page manifest](../reports/2026-12-07-experiment-tables-param1-v1/manifest.json)
 
 M50 sealed CPU4K checkpoint —5December09:16UTC.
 
