@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**7 December · recover the interrupted Bonsai q8_0 run.** Matched the actual run stop to the captured Windows boot and fatal Memory machine check. Retained earlier complete responses and the empty middle-edit capture in their original location. Continue with standalone report and registry checks and prepare the next pinned candidate. [Hardware-stop evidence](../reports/2026-12-07-bonsai-ptq1-gpu30-cpuq8-whea124-stop.json)
+
 **7 December · separate Sarvam retention, speed and syntax.** Matched GPU/RAM f16/q8_0 cache settings at one configuration and 7,642 actual tokens. The long fixture exposed literal transliteration in every arm despite correct prefix reuse. The short copy examples succeeded. The reviewed, unchanged Python completions passed one of six isolated behavioral checks. [Sarvam report](tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md)
 
 **7 December · test the small Indic base model on exact completion prompts.** Verified the published IQ4_XS SHA and kept the model out of the instruction-agent cohort. Collected the same four raw requests in three context allocations, with complete native timing and original outputs. [Sarvam-1 report](tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md)

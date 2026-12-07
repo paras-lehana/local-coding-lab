@@ -1,5 +1,14 @@
 # Local Coding Lab
 
+7 December 2026 hardware stop. Windows rebooted at about 01:19:55 IST
+during the Bonsai 2.5 PTQ1_0 GPU30, 4K, CPU q8_0 middle-edit request.
+Event 41 records 0x124 and WHEA Event 46 identifies a Memory machine check.
+Preserve the interrupted Job and its two earlier completed responses. Leave
+that exact configuration and any pending native inference queue stopped until
+fresh reviewed hardware recovery. Preserve the new event within the historical
+guard interval. Continue offline reports, inventory and exact artifact
+preparation. See reports/2026-12-07-bonsai-ptq1-gpu30-cpuq8-whea124-stop.json.
+
 Hash-sealed JSON/CSV evidence must retain its exact bytes in Git. The repository
 attributes disable newline conversion for those formats. Before publishing new
 sealed reports/parts/tables, verify the staged blob hashes as well as working

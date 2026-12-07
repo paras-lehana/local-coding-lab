@@ -1,0 +1,37 @@
+{
+  "schema": "local-coding-lab-reviewed-storage-disposition-v1",
+  "roster_id": "M35",
+  "scope": "Review of prior measured results and pending conditions before one exact inactive artifact rotation.",
+  "artifact": {
+    "repo": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+    "revision": "13fb94bfda8c8cf22497dc57b78f391a9acb426a",
+    "filename": "qwen2.5-coder-7b-instruct-q4_k_m.gguf",
+    "bytes": 4683073536,
+    "expected_sha256": "509287f78cb4d4cf6b3843734733b914b2c158e43e22a7f4bf5e963800894d3c"
+  },
+  "frozen_coding": {
+    "graded_tasks": 12,
+    "whole_task_passes": 0,
+    "report_sha256": "df5e6f90a6f152845008e805e83b9b63e1a54fa7b4e75df664d9fae8375fb8a0"
+  },
+  "native_fim": {
+    "behavior_checks_passed": 6,
+    "behavior_groups": 11,
+    "report_sha256": "b5232e38af0e78bb78398b5dabc41dee7911bfd343b84f7d1dbd85370c2aaa34"
+  },
+  "latest_editor": {
+    "status": "capacity-rejected-before-inference",
+    "report_sha256": "de920e04845b857ff7b7fc8b152dfeca7b8de7ebb92e3fbc78b2cb36b589ef95"
+  },
+  "reason": "The artifact's measured coding and raw completion results have a standing report. Rotating the inactive Q4 file creates room for the pinned Param-1 Instruct Hindi comparison.",
+  "pending": [
+    "Exact file rules, precedence, citations and changed-file recovery",
+    "GPU5 12K actual-input and required-tool controls",
+    "GPU16, Q6 and higher-precision tuning",
+    "Indic isolated code behavior and held-out tests",
+    "Native normal VS Code prompts, saved edit and freshness"
+  ],
+  "checklist_complete": false,
+  "intent": "Verify exact file bytes, controlled engine absence and documented reacquisition before removing the one file.",
+  "file_retired_at_review": false
+}

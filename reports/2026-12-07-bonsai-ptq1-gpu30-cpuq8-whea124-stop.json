@@ -1,0 +1,126 @@
+{
+  "schema": "bonsai-2p5-ptq1-whea124-interrupted-context-v1",
+  "roster_id": "M54",
+  "condition": {
+    "gpu_layers": 30,
+    "slot_context_tokens": 4096,
+    "cache_location": "CPU",
+    "cache_type": "q8_0",
+    "attention_kv_mib": 136,
+    "recurrent_state_mib": 149.62,
+    "runtime": "prism-b12303-ba8becb-cuda124"
+  },
+  "outcome": "interrupted-by-windows-restart",
+  "full_workflow_grade": null,
+  "clean_stop_receipt_written": false,
+  "availability_after_resumption": "Owned session and native process missing",
+  "completed_before_restart": [
+    {
+      "id": "cold",
+      "completed": true,
+      "calibrated": true,
+      "cache_requested": false,
+      "cached_tokens": 0,
+      "usage": {
+        "completion_tokens": 687,
+        "prompt_tokens": 997,
+        "total_tokens": 1684,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "wall_seconds": 273.90600000000086,
+        "finish_reason": "stop",
+        "first_event_seconds": 37.04700000000048,
+        "first_content_seconds": 216.46800000000076,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 997,
+        "prompt_ms": 36988.069,
+        "prompt_per_token_ms": 37.09936710130391,
+        "prompt_per_second": 26.9546377238563,
+        "predicted_n": 687,
+        "predicted_ms": 236852.031,
+        "predicted_per_token_ms": 345.26535131195334,
+        "predicted_per_second": 2.896323063406621
+      },
+      "response_sha256": "ef293229e3063a1587f4c8eb87e7cad15f57f545a7bfb19a0a71a30dc1a9bf2c",
+      "scored": false
+    },
+    {
+      "id": "repeat",
+      "completed": true,
+      "calibrated": true,
+      "cache_requested": true,
+      "cached_tokens": 993,
+      "usage": {
+        "completion_tokens": 687,
+        "prompt_tokens": 997,
+        "total_tokens": 1684,
+        "prompt_tokens_details": {
+          "cached_tokens": 993
+        }
+      },
+      "timing": {
+        "wall_seconds": 250.21899999999914,
+        "finish_reason": "stop",
+        "first_event_seconds": 1.1720000000004802,
+        "first_content_seconds": 189.76599999999962,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 993,
+        "prompt_n": 4,
+        "prompt_ms": 1116.467,
+        "prompt_per_token_ms": 279.11675,
+        "prompt_per_second": 3.5827301657818813,
+        "predicted_n": 687,
+        "predicted_ms": 249039.495,
+        "predicted_per_token_ms": 363.031333819242,
+        "predicted_per_second": 2.754583163606238
+      },
+      "response_sha256": "2737517bf54f467e2770473c57254f0a1b42639728c736c1c40c319b5705b750",
+      "scored": false
+    }
+  ],
+  "started_without_final": [
+    "middle-edit"
+  ],
+  "untried": [
+    "omitted-history"
+  ],
+  "windows": {
+    "boot_utc": "2026-12-06T19:49:55.5000000Z",
+    "bugcheck": "0x124",
+    "efi_reported": true,
+    "machine_check_parameter": "0x0",
+    "kernel_power_record": 85819,
+    "fatal_whea_record": 85948,
+    "decoded_component": "Memory",
+    "error_source": "Machine Check Exception",
+    "dump_creation_failure_record": 85812,
+    "last_event_utc": "2026-12-06T19:50:12.4467647Z",
+    "nvidia_display_errors_in_capture": []
+  },
+  "last_lab_sample_utc": "2026-12-06T19:49:40.344220+00:00",
+  "last_lab_sample": {
+    "ram_free_gib": 9.235790252685547,
+    "commit_available_gib": 20.12917709350586,
+    "vram_free_mib": 3081.0,
+    "gpu_c": 48.62,
+    "process_private_gib": 5.165683746337891
+  },
+  "same_exact_profile_retry": "held-for-reviewed-hardware-recovery",
+  "root_cause_part": null,
+  "evidence_sha256": {
+    "event_xml_capture": "4b0074d8877a597e7b5ea5f492465499b333ed510154b354628b07a69e7c2e9a",
+    "crash_monitor_report": "adbda63638a6d2c2fa75cc1ee3b79bc97f166788bce554f75a42dd94e9a59f1b",
+    "trace": "f735f9b10fed511ff342f32aeaf859ca4451c7a501c548600581a7acdb831641",
+    "captured_progress": "bc7abc7837a8950aaa295d996829843dacaa7d179cd046d0245b535c6c0ee6ec",
+    "last_prompt": "0903ccab7969c309bd35ec030ce862a119d43b41d3190952ac2d104ffc74ea6a",
+    "telemetry": "2be0cbc61703c72fe4e91d724a9dcb5bd06f096e1b5d6131b42182e1d5eb74a5"
+  }
+}
