@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 17:55 IST · complete full-SWA source discovery and load Qwen2.5-Coder.** Gemma requests all six approved files and the rendered questionnaire reuses 1,181 of 1,739 tokens. CPU q8_0 grows from 348.5 to 816 MiB in the matched full-window arm. The final turn reaches its 220 s deadline after 183 sampled output tokens. The official Qwen2.5-Coder 14B Q4 transfer and full SHA passed. Its separately reviewed CPU qualification is active. [Full-window source evidence](../reports/2026-12-07-gemma3-12b-qat-cpu-4k-manual-files-staged-full-swa.json)
+
 **7 December 17:45 IST · stage linked reads and compare full-window cache.** Gemma's shorter 51-token first turn requested `AGENTS.md` in 19.765 s. Its four approved returns all appear in verified prefill. The fourth return has no complete subsequent response, and the questionnaire was held back. The matched full-SWA retry is running while the dense 14B transfer advances. [Staged read evidence](../reports/2026-12-07-gemma3-12b-qat-cpu-4k-manual-files-staged.json)
 
 **7 December 17:30 IST · verified rotation and Qwen2.5-Coder transfer.** Retired exactly three documented inactive weights after checking nine deployment projections and the published reports. Free space rose from 12.49 to 22.48 GiB. The pinned 8.37 GiB Qwen2.5-Coder Q4 transfer started. Both Gemma 12B assets remain available. [Exact storage receipt](../reports/2026-12-07-dense14b-exact-storage-rotation.json)

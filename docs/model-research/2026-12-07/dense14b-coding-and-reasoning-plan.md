@@ -36,6 +36,10 @@ The primary decision is whether either 14B model improves the exact instruction 
 
 Qwen's pinned GGUF documentation lists **32,768 tokens** for the Qwen2.5-Coder-14B file and describes longer configurations separately. Count the real tokenized request before increasing native capacity. Record the in-file RoPE metadata and a separate long-input control for any stretched profile. [Qwen GGUF context guidance](https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct-GGUF/blob/d0a692ef765eefbf2fabb130b3cb2e8917e3d225/README.md#introduction)
 
+The first completed download range advertises 48 blocks, eight KV heads and a 128-dimensional head. If the full verified header matches and the runtime uses conventional f16 K and V throughout, the projection is **768 MiB at 4K**, **6 GiB at 32K** and **24 GiB at 128K**. The `q8_0` block overhead projects about **408 MiB**, **3.19 GiB** and **12.75 GiB** respectively. Weights, compute, Windows residency and client context still need their own measurement. A 128K capacity offer in a client cannot establish 128K recall.
+
+After the common cases, verify Qwen2.5-Coder's in-file FIM token IDs and run the same raw prefix/suffix insertion as the 7B. Retain the untouched insertion and all 11 behavior checks, including unhashable nested inputs. Treat chat patches and completion-mode insertions as different model behaviors. [7B FIM reference](../../tasks/2026-12-04-qwen25-coder7/2026-12-04-qwen25-coder7-v0.13.7.md#4december-later-native-fim-b-and-single-tool-refusal)
+
 ## Follow-on identities
 
 Use the following order after the two 14B Q4 trials. All entries below remain unrun. These sizes and hashes come from the named repository's file metadata. Full-file verification, a distinct runtime admission and an original reply are still required.

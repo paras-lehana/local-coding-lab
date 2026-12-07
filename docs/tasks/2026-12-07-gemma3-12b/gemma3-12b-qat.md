@@ -46,7 +46,19 @@ The unchanged f16 repeat's inner object scores **7/7 facts and 6/6 source mappin
 
 The first prompt used **457 tokens** and asked Gemma to start at `AGENTS.md` by returning a JSON array of read requests. A separate read-only adapter would have returned the original bytes for approved paths. The first nonstreaming turn reached its **220.031 s** deadline after the native log reached **289 generated tokens** at **2.16 tok/s**. No complete request or final reply reached the adapter, so zero source files were delivered and there is no fact or citation score. The exact Windows Job closed with no change in the monitored events. [Original deadline and prompt size](../../../reports/2026-12-07-gemma3-12b-qat-cpu-4k-manual-files.json)
 
-The staged retry held back the final questionnaire and sent a **51-token** instruction to request the entry point. Gemma returned its first file request in **19.765 s** and requested four files in order. All four returns are verified inside fully prefilled prompts. Three then have a complete following response. After receiving the runtime policy at 938 input tokens, the fourth following turn reaches its adjusted **197.344 s** deadline. All four requests arrive inside JSON fences. Each growing turn reprocesses its entire prefix and there is no final fact or citation score. The full sliding-window variant retains the same staged prompts, deadlines and 8.5 GiB process ceiling. [Staged source evidence](../../../reports/2026-12-07-gemma3-12b-qat-cpu-4k-manual-files-staged.json)
+The staged retry held back the final questionnaire and sent a **51-token** instruction to request the entry point. Gemma returned its first file request in **19.765 s** and requested four files in order. All four returns are verified inside fully prefilled prompts. Three then have a complete following response. After receiving the runtime policy at 938 input tokens, the fourth following turn reaches its adjusted **197.344 s** deadline. All four requests arrive inside JSON fences. Each growing turn reprocesses its entire prefix and there is no final fact or citation score. [Staged source evidence](../../../reports/2026-12-07-gemma3-12b-qat-cpu-4k-manual-files-staged.json)
+
+The full sliding-window variant keeps the same prompts, deadline and 8.5 GiB process ceiling. It requests **all six** paths in order. Each verified file body reaches a fully prefilled prompt, and five have a complete following response. The last return and original questionnaire use **1,739 input tokens**, with **1,181 reused** in the native trace. The final turn reaches **220.046 s** after the native counter reaches 183 output tokens. Both full-answer grades remain open. [Full-SWA read evidence](../../../reports/2026-12-07-gemma3-12b-qat-cpu-4k-manual-files-staged-full-swa.json)
+
+| Same staged workflow | Default SWA | Full SWA |
+|---|---:|---:|
+| CPU q8_0 KV reservation | 348.5 MiB | 816 MiB |
+| Peak sampled process residency | 7.95 GiB | 8.40 GiB |
+| Third turn reused from 511 tokens | 0 | 344 |
+| Fourth turn reused from 729 tokens | 0 | 539 |
+| Exact source returns fully prefilled | 4/6 | 6/6 |
+
+Use the archived 1,739-token request for a longer final-only control, and keep its result separate from a complete autonomous file workflow. The full-window setting traded 467.5 MiB of fixed allocation for substantially less repeated prefill on this fixture. The runs overlapped the pinned Qwen2.5-Coder download, so compare the native cache counts for the cleanest signal.
 
 ## Screenshot diagnostics
 
@@ -65,7 +77,7 @@ Continue sends `src/config_loader.py`, `.claude/CLAUDE.md`, `.github/instruction
 | Area | Status |
 |---|---|
 | Provenance and short smoke | **Verified.** Exact local text SHA, complete English and Hindi literals, CPU-only native closure and unchanged Windows stopping events. |
-| Files and code | **Partial.** Frozen TTL/LRU passes 4/34. The first manual file turn delivers zero sources. The staged retry prefilled four exact sources. Its full-window control, complete final and additional code remain open. The stock template omits `read_file`. |
+| Files and code | **Partial.** Frozen TTL/LRU passes 4/34. Staged file discovery prefilled four exact sources with default SWA and all six with full SWA. The final answer reached its deadline. Longer final-only evaluation and additional code remain queued. The stock template omits `read_file`. |
 | Context and tuning | **Partial.** Three matched working sets and the actual f16/q8_0 1K pair are measured. Both omit the missing data correctly. The f16 repeat's inner JSON passes, and both edits and cold prompts hit their cutoffs. Longer cold and full-SWA edit comparisons remain open. |
 | Image and editor | **Partial.** Inner screenshot gives 10/12 with two extra entries. Omission invents five entries. Normal Continue verifies all four attachment bodies. The analysis turn ends during generation. A saved code change remains open. |
 | Decision | **Keep as a CPU vision and memory control.** The exact literals, screenshot and 4K cache measurements are useful. On the same tasks Qwen4 produces 12/12 screenshot fields in strict JSON and passes all 34 frozen TTL/LRU checks. Keep both Gemma assets for queued controls while advancing to the pinned dense 14B trial. |
