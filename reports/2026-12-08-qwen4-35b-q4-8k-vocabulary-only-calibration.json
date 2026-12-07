@@ -1,0 +1,295 @@
+{
+  "schema": "qwen4-8k-vocabulary-only-calibration-v1",
+  "source_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "tokenizer_executable_sha256": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+  "model_first_shard_sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+  "cpu_only_dependency_set": {
+    "ggml-cpu-x64.dll": {
+      "sha256": "4fe46649484769843f1d740e7766d81d212c16c695398c40e24c117f3afcfa7c",
+      "imports": {
+        "normal": [
+          "advapi32.dll",
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "ggml-base.dll",
+          "kernel32.dll",
+          "libomp.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll"
+        ],
+        "delay": []
+      }
+    },
+    "libomp.dll": {
+      "sha256": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+      "imports": {
+        "normal": [
+          "kernel32.dll",
+          "psapi.dll"
+        ],
+        "delay": []
+      }
+    },
+    "ggml-base.dll": {
+      "sha256": "865aa914198cfffed600e6273498152a450552c367cd1d75e8f8a98b68070f04",
+      "imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "api-ms-win-crt-time-l1-1-0.dll",
+          "api-ms-win-crt-utility-l1-1-0.dll",
+          "kernel32.dll",
+          "libomp.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll"
+        ],
+        "delay": []
+      }
+    },
+    "llama-tokenize.exe": {
+      "sha256": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+      "imports": {
+        "normal": [
+          "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "ggml-base.dll",
+          "kernel32.dll",
+          "llama-common.dll",
+          "llama.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll"
+        ],
+        "delay": []
+      }
+    },
+    "llama.dll": {
+      "sha256": "1e0a094d41dd4a166622545f4f67d68b836e688de1338928831c988b914eec16",
+      "imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "ggml-base.dll",
+          "ggml.dll",
+          "kernel32.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll"
+        ],
+        "delay": []
+      }
+    },
+    "ggml.dll": {
+      "sha256": "644c15f1fbad3a5991984a07f94617b1c4263d36894da7fc3fbfd8a5f63b675f",
+      "imports": {
+        "normal": [
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "ggml-base.dll",
+          "kernel32.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll"
+        ],
+        "delay": []
+      }
+    },
+    "llama-common.dll": {
+      "sha256": "412d2edcbe5dde351fcd2c29fc364e21f7c27afea8fedf216c0ae34ff4f5df72",
+      "imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "api-ms-win-crt-time-l1-1-0.dll",
+          "api-ms-win-crt-utility-l1-1-0.dll",
+          "crypt32.dll",
+          "ggml-base.dll",
+          "ggml.dll",
+          "kernel32.dll",
+          "llama.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll",
+          "ws2_32.dll"
+        ],
+        "delay": []
+      }
+    }
+  },
+  "inference_loaded_or_served": false,
+  "generation_or_context_occupancy_measured": false,
+  "actual_editor_test": false,
+  "envelope_scope": "Exact prior default-high no-tool single-user render",
+  "slot_capacity": 8192,
+  "reserved_output_tokens": 1024,
+  "margin_tokens": 128,
+  "archived_controls": [
+    {
+      "original_input_scope": "8k-slot-1k-input",
+      "case": "cold",
+      "tokens": 1040,
+      "native_token_receipt_sha256": "36ae3684efeb973489745b447a3fff81d097135f900f5515195fadd7232aaf2f",
+      "all_token_ids_equal": true
+    },
+    {
+      "original_input_scope": "8k-slot-1k-input",
+      "case": "repeat",
+      "tokens": 1040,
+      "native_token_receipt_sha256": "36ae3684efeb973489745b447a3fff81d097135f900f5515195fadd7232aaf2f",
+      "all_token_ids_equal": true
+    },
+    {
+      "original_input_scope": "8k-slot-1k-input",
+      "case": "middle-edit",
+      "tokens": 1040,
+      "native_token_receipt_sha256": "cb348f972d1220f5ae12b70ea7d9dd66a6eda32e43e8fe5f42ceea562f0882d5",
+      "all_token_ids_equal": true
+    },
+    {
+      "original_input_scope": "8k-slot-1k-input",
+      "case": "omitted-history",
+      "tokens": 67,
+      "native_token_receipt_sha256": "39f33195b59b5f02329e409f25fdf2bb283bc8dd814f56b1f83c593baf41e6ea",
+      "all_token_ids_equal": true
+    },
+    {
+      "original_input_scope": "8k-slot-2k-input",
+      "case": "cold",
+      "tokens": 2024,
+      "native_token_receipt_sha256": "c07a1500f6db7fbf13e5133f824458775879b35d92ef398639d5156d25d56d06",
+      "all_token_ids_equal": true
+    },
+    {
+      "original_input_scope": "8k-slot-2k-input",
+      "case": "repeat",
+      "tokens": 2024,
+      "native_token_receipt_sha256": "c07a1500f6db7fbf13e5133f824458775879b35d92ef398639d5156d25d56d06",
+      "all_token_ids_equal": true
+    },
+    {
+      "original_input_scope": "8k-slot-2k-input",
+      "case": "middle-edit",
+      "tokens": 2024,
+      "native_token_receipt_sha256": "c349d1bebd87cf04a11a61d0a16811565b5fd6ba386baec83ab463ea86b0e5aa",
+      "all_token_ids_equal": true
+    },
+    {
+      "original_input_scope": "8k-slot-2k-input",
+      "case": "omitted-history",
+      "tokens": 67,
+      "native_token_receipt_sha256": "39f33195b59b5f02329e409f25fdf2bb283bc8dd814f56b1f83c593baf41e6ea",
+      "all_token_ids_equal": true
+    }
+  ],
+  "planned_arms": [
+    {
+      "target_tokens": 4096,
+      "filler_words": 3391,
+      "cases": {
+        "cold": {
+          "input_tokens": 4066,
+          "source_text_sha256": "e8c0b01c85ce1679946dfe48eea462b4f64d02dc7b15592d60b1a5fc87865d09",
+          "render_sha256": "a306aa5b145493bd29a68ec641d9d8c8bdca885cb60eb44a0591cbafee7b78b0",
+          "unallocated_prompt_room_tokens": 2974
+        },
+        "repeat": {
+          "input_tokens": 4066,
+          "source_text_sha256": "e8c0b01c85ce1679946dfe48eea462b4f64d02dc7b15592d60b1a5fc87865d09",
+          "render_sha256": "a306aa5b145493bd29a68ec641d9d8c8bdca885cb60eb44a0591cbafee7b78b0",
+          "unallocated_prompt_room_tokens": 2974
+        },
+        "middle-edit": {
+          "input_tokens": 4066,
+          "source_text_sha256": "677b13507bb996e279c860cb9bf9b239bb49bc6d32bd0fc899bb68ef09902c5b",
+          "render_sha256": "a0a4949ca85e3d62320fb578ca62887665d7bafa70fc8f1a758dc58bc78b8468",
+          "unallocated_prompt_room_tokens": 2974
+        },
+        "omitted-history": {
+          "input_tokens": 67,
+          "source_text_sha256": "37c2c71b1d7c6b4c60bee8c380252a980dc56d4383f7f926c2b3a4488da5f156",
+          "render_sha256": "cacefb87390ed815f32000b691c1a036ce70e06b8407d402c2649da22a01e99c",
+          "unallocated_prompt_room_tokens": 6973
+        }
+      },
+      "source_prefix_tokens": {
+        "beginning": 198,
+        "middle": 1911,
+        "end": 3630
+      }
+    },
+    {
+      "target_tokens": 6144,
+      "filler_words": 5279,
+      "cases": {
+        "cold": {
+          "input_tokens": 6144,
+          "source_text_sha256": "0900b590356342d9a87ec17fe282c4326d07fd29676dcd62f2651f04eafe3365",
+          "render_sha256": "b7e31dba385b4f37ff2eec71a6024bc6da80020153ee046b46d575b3a6988580",
+          "unallocated_prompt_room_tokens": 896
+        },
+        "repeat": {
+          "input_tokens": 6144,
+          "source_text_sha256": "0900b590356342d9a87ec17fe282c4326d07fd29676dcd62f2651f04eafe3365",
+          "render_sha256": "b7e31dba385b4f37ff2eec71a6024bc6da80020153ee046b46d575b3a6988580",
+          "unallocated_prompt_room_tokens": 896
+        },
+        "middle-edit": {
+          "input_tokens": 6144,
+          "source_text_sha256": "d68c4d368c5c0d4947d19389cc047aa7a168fefdb2fdde2d489d253725bbea52",
+          "render_sha256": "ee8c4b1507d45832973b2db246062fae616cbf26e539615897a4d46ecce8d8f1",
+          "unallocated_prompt_room_tokens": 896
+        },
+        "omitted-history": {
+          "input_tokens": 67,
+          "source_text_sha256": "37c2c71b1d7c6b4c60bee8c380252a980dc56d4383f7f926c2b3a4488da5f156",
+          "render_sha256": "cacefb87390ed815f32000b691c1a036ce70e06b8407d402c2649da22a01e99c",
+          "unallocated_prompt_room_tokens": 6973
+        }
+      },
+      "source_prefix_tokens": {
+        "beginning": 302,
+        "middle": 2950,
+        "end": 5603
+      }
+    }
+  ],
+  "frozen_fixture": {
+    "files": {
+      "facts.json": "fbc66f72e2f4e03f928c185dda5799af46f40adc78785a5fd8c3a2f145657613",
+      "prompt.txt": "d05482ee5617cd17e9d1f42fdbc79fc5a42e0882fe371df6944b6b364c1129ea"
+    },
+    "grader_only_sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8",
+    "fingerprints_sha256": "91d17878e9fe0aafbb44de1d59bb27dbc09e9b043418d7d6aa9c8b54bf578b44",
+    "delivery": "inline supplied sources; no file tools"
+  }
+}

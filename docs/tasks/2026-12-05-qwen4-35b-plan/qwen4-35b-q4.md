@@ -248,6 +248,17 @@ On the 4K mixed q8_0 profile, Qwen4 delivered **all eight answers in strict JSON
 
 The verified 614,194,208-byte Q8 projector let the same Q4 model read a synthetic diagnostics screenshot. It returned strict JSON with **12/12 exact fields** and `null` for the redacted build commit. The request occupied 968 input tokens and finished in **215.468 s**. The text-only control finished in **88.453 s** and correctly described the missing attachment, then gave a prose explanation and an example instead of the requested single JSON object. Both requests used the 4K slot, mixed q8_0 and a 512-token reasoning ceiling. The projector condition left a minimum of 2,786 MiB VRAM free and reached 7.29 GiB process private commit. This served profile generates text from image inputs. [Screenshot and omission evidence](../../../reports/2026-12-06-qwen4-35b-q4-vision-diagnostics.json)
 
+## 8 December native tokenizer calibration
+
+The pinned b13016 tokenizer read Qwen4's vocabulary in a separate CPU-only directory and skipped the weight tensors. Every token ID matched the archived server output for all eight 1K and 2K cold, repeat, edit and omitted-history controls. The exact default-high single-user render had the same prefix and suffix in all eight requests. The first inspection needed verbose logging to expose the vocabulary-only marker. [Calibration and artifact hashes](../../../reports/2026-12-08-qwen4-35b-q4-8k-vocabulary-only-calibration.json)
+
+| Proposed 8K input | Cold, repeat and changed prompt | Source token offsets in the supplied document | Room after 1,024 output and 128 margin |
+|---|---:|---|---:|
+| 4K rung | 4,066 tokens each | 198, 1,911, 3,630 | 2,974 tokens |
+| 6K rung | 6,144 tokens each | 302, 2,950, 5,603 | 896 tokens |
+
+The omission control is 67 tokens. The prepared raw prompts and rendered prompt hashes are frozen for the next live replay. These counts concern the single-user API fixture. Continue's 6,000-token client setting and its added messages and tools require independent wire verification. The new 4K and 6K inputs have no generation, live cache, retrieval or editor score yet. [8K replay instructions](2026-12-06-next-phase.md#next-execution-order)
+
 ## Normal VS Code and Continue
 
 VS Code **1.149.0** and Continue **2.0.0** used a dedicated profile. The captured requests selected Qwen4, sent the **512-token reasoning ceiling**, and used an actual native 8K slot with a 6,000-token client context setting. The visible greeting returned `READY`. It took **111.181 s** on the wire. Native prefill consumed **86.978 s** across **501 input tokens**, including the automatic workspace rule and editor prompt. The bare API greeting used 29 input tokens.

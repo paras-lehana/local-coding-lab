@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**8 December · calibrate the upcoming Qwen4 long prompts with vocabulary only.** The pinned CPU tokenizer matches eight archived server vectors. Saved 4,066- and 6,144-token rendered prompts plus the changed and omitted controls with exact hashes. No new model response was collected. [Calibration and limits](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md#8-december-native-tokenizer-calibration)
+
 **7 December · merge recent stopped and measured conditions into the campaign ledger.** Regenerated the configuration table from exact published evidence for DeepSeek's reasoning arms, the observed CPU cache pages and Qwen4's two archived code diagnostics. Runtime-specific data, logical occupancy and physical residency have separate columns. The first live replay still has its recorded admission and operator-model switch requirements. [Updated matrix](experiment-matrix.md)
 
 **7 December · finish two queued Qwen4 offline grades at the switch checkpoint.** Tested only the unchanged archived Continue proposal and TTL/LRU answer inside the verified Linux namespace. The proposed code passes 12/12 points and the TTL implementation rejects NaN. The actual editor save and changed-source read remain the next live evidence. [Qwen4 report](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md#normal-vs-code-and-continue)
