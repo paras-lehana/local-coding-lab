@@ -1,6 +1,23 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
-**Latest4December continuation:** the separately admitted CPU-only16K condition
+## 7 December physical CPU KV measurement
+
+The verified 4K q8_0 runtime allocates **249,561,088 bytes** for CPU KV. Windows reports all **60,929** overlapping 4 KiB pages resident before any prompt. The range includes one boundary page beyond the arena's byte count. The process working set starts at **0.893 GiB** and reaches **0.900 GiB** in these snapshots. Windows sees **63.91 GiB** of total physical RAM, with **14.14 GiB** available at readiness and **13.92 GiB** available after the 3K prompt. These host and process counters include memory outside the cache. [Original trace and page measurements](../../../reports/2026-12-07-qwen3-06b-kv-residency-4096-q8-0-trace-extended.json)
+
+| Scope | Actual input | Reused input | Resident cache-overlapping pages |
+|---|---:|---:|---:|
+| Ready, before any input | 0 | 0 | 60,929 |
+| Cold 1K | 1,024 | 0 | 60,929 |
+| Exact repeat | 1,024 | 1,023 | 60,929 |
+| Middle edit | 1,025 | 513 | 60,929 |
+| Cold 3K | 3,072 | 0 | 60,929 |
+| Omitted previous prompt | 10 | 0 | 60,929 |
+
+On this build and profile, the allocated and resident cache stays fixed as valid token occupancy changes. Resending an exact prefix recovers it for the repeat. Omitting earlier input gives zero reuse even with the same physical pages resident. The original uninstrumented control times out immediately after the native 3K prefill. The longer control uses an 80-second 3K allowance and completes all five requests. Its five request bodies and server arguments match the traced run, with a separate executable path for the original runtime. The two runs record identical occupied and reused token counts. The uninstrumented server reports no page-level counters. Larger allocations and f16 are separate comparisons. [Original shorter control](../../../reports/2026-12-07-qwen3-06b-kv-residency-4096-q8-0-control.json) · [Matched uninstrumented control](../../../reports/2026-12-07-qwen3-06b-kv-residency-4096-q8-0-control-extended.json) · [Windows working set API](https://learn.microsoft.com/en-us/windows/win32/api/psapi/nf-psapi-queryworkingsetex)
+
+## 4 December 16K continuation
+
+The separately admitted CPU-only16K condition
 now has a [sealed four-way1K qualifier](../../../reports/2026-12-04-qwen3-06b-q8-cpu-subset16k-context1k.json),
 SHA`f15296212c9c6404371c0d490e725fc3474e89b3cdd067a400908b02c707c890`.
 It stops normally at07:27:58.490494UTC with no new monitored event. Its16K slot
@@ -37,7 +54,7 @@ Each run has its own four CPU module observations and normal stop. The earlier
 |2Short requests|2K and16K bare greetings complete; actual native/module/stop evidence retained|
 |3Instructions/actual files|Inline1K facts diagnostic only; actual file tools not-tried|
 |4Executable coding|TTL definition/load failure and JS0/8 observed; other ten tasks not-tried|
-|5Context/memory|16K capacity/four1K reuse/edit/omission observed; longer retrieval and physical KV growth not-tried|
+|5Context/memory|16K capacity/four1K reuse/edit/omission observed. Separate 4K q8 physical snapshots at 0, 1K and 3K input are measured above. Longer retrieval and other measured physical capacities remain open.|
 |6Precision/useful tuning|Q8 CPU-only/OFF;2K and16K are distinct profiles; trained nativeON/GPU alternatives not qualified|
 |7Advertised strengths|Tools/Hindi/identifiers not-tried; text checkpoint lacks vision/native image generation|
 |8Normal liveVSCode|Official normal frontend qualified/closed; native commit admission refused; model greeting/files/edit/freshness not-run|

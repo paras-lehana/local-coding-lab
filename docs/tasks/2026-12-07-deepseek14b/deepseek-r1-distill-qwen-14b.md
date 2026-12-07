@@ -20,6 +20,8 @@ The Unsloth GGUF is **8,988,109,984 bytes** at revision `7b05b58b41f623e66fc74cd
 
 The matched greeting changes only the requested **16-token reasoning budget**. The native sampler activates that budget, forces the end of thinking and completes the forced sequence. Visible text starts at **13.843 s**. It continues with meta-analysis of the prompt in the answer channel, and reaches the same 192-token total in **105.593 s** with no exact `READY` final. The setting changes channel allocation. This trial shows no practical greeting improvement. DeepSeek's publisher recommends a separate user-only, temperature 0.6 arm with an explicit thinking start. [Native cap evidence](../../../reports/2026-12-07-deepseek-14b-q4-greeting-native-cap-16-ws8p5-s73.json) · [Publisher sampling guidance](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B#usage-recommendations)
 
+Both stock assistant-continuation modes parse but add extra thinking tags to the served greeting. The reviewed harness stops before inference for that condition. A separate pinned Jinja override changes only the final generation branch, so its rendered prompt can be checked against the original user bytes plus a single `<think>` start. [Stock renderer control](../../../reports/2026-12-07-deepseek-14b-q4-greeting-publisher-ws8p5-s73.json)
+
 ## Checklist
 
 | Area | Status |

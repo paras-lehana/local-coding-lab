@@ -17,6 +17,8 @@ The separate CPU build uses pinned source `4231b23dc2c46661d01157aac5245bdcf03ce
 
 The same approach applies to a recurrent or sliding-window runtime only after identifying each separate buffer and checking that its native counters describe that range. Do not combine logical state snapshots, CPU resident pages and GPU allocations into one growth figure.
 
+The first traced Qwen3 0.6B 4K q8_0 arm completes all five original request cases. It measures **60,929 resident pages** before the first request and at every following snapshot, from 10 to 3,072 actual input tokens. The allocation is **249,561,088 bytes**. Logical reuse is **1,023** tokens on repeat, **513** after a middle edit and zero when the earlier prefix is omitted. This observation applies to the measured Windows CPU runtime and memory format. The 4K f16 and larger capacity measurements remain open. [Live trace and scope](../../reports/2026-12-07-qwen3-06b-kv-residency-4096-q8-0-trace-extended.json)
+
 **Harmless validation completed, 3 December2026; no model stage has run.**
 It is intended for short tokenizer/metadata and dry-allocation commands before
 a separate CPU model qualification.

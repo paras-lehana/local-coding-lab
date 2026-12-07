@@ -1,0 +1,103 @@
+{
+  "schema": "deepseek14b-cpu-reasoning-request-v1",
+  "roster_id": "M41",
+  "case": "greeting",
+  "arm": "publisher",
+  "requested_reasoning_budget": null,
+  "working_set_cap_gib": 8.5,
+  "total_output_cap": 192,
+  "native_arguments": [
+    "${LLM_ROOT}/runtimes/b11838-noprefetch-cpu-v1/llama-server.exe",
+    "--model",
+    "${LLM_ROOT}/models/deepseek-r1-distill-qwen14b-7b05b58/DeepSeek-R1-Distill-Qwen-14B-Q4_K_M.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-deepseek-r1-distill-14b-q4-k-m-cpu",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "2",
+    "--threads-batch",
+    "2",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "publisher_template_sha256": null,
+  "template_preflight": {
+    "baseline": "<\uff5cUser\uff5c>Hi. Reply with exactly READY.<\uff5cAssistant\uff5c>",
+    "required_generation_start": "<\uff5cUser\uff5c>Hi. Reply with exactly READY.<\uff5cAssistant\uff5c><think>\n",
+    "candidates": {
+      "content": {
+        "exact_original_prefix_and_start": false,
+        "prompt": "<\uff5cUser\uff5c>Hi. Reply with exactly READY.<\uff5cAssistant\uff5c><think></think><think>\n"
+      },
+      "reasoning_content": {
+        "exact_original_prefix_and_start": false,
+        "prompt": "<\uff5cUser\uff5c>Hi. Reply with exactly READY.<\uff5cAssistant\uff5c><think><think>\n"
+      }
+    },
+    "selected": null
+  },
+  "seed": 73,
+  "reasoning_sampler_log_seen": false,
+  "native_reasoning_sampler_activated_budgets": [],
+  "native_forced_closure_completed": false,
+  "matches_original_greeting_except_budget": null,
+  "actual_wire_measurement": null,
+  "visible_exact_ready": null,
+  "stream_counts_not_token_counts": {
+    "reasoning_deltas": 0,
+    "visible_text_deltas": 0
+  },
+  "controller_error": "ValueError: The built-in chat renderer cannot preserve the exact prefix with the publisher's thinking start",
+  "resources": {
+    "min_available_ram_gib": 6.355926513671875,
+    "peak_process_working_set_gib": 8.499984741210938
+  },
+  "owned_job_closed": true,
+  "windows_event_history_unchanged": true,
+  "evidence": {
+    "sha256": "67a7933cf2ad596a393c8e13b30bc4da2d50b283e250b78554aed18817eca31c",
+    "native_job_sha256": "dbae6fea697dd19608c94cd1e1fcfa1b6576c9b4f0d651ca03dc67fe2813db2e",
+    "original_native_short_receipt_sha256": "9ddd4d2675f9e654d278c3065c1fb0509ae44e5c302067093bdd0089a6798189",
+    "response_stream_sha256": null,
+    "native_log_sha256": "2e37c92fd276fa4f22a441b73ddb53f5eb02814a11307b1ded6712a4cd3d18cf",
+    "request_sha256": null
+  }
+}
