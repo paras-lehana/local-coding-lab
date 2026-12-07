@@ -31,7 +31,11 @@ An alternate template closes an empty thought before decoding. The greeting then
 
 ## Frozen Python TTL/LRU
 
-The stock template reached its **1,024-token output limit** in **307.781 s** on the unchanged TTL/LRU coding question. Native prefill used **227 tokens** and decode averaged **3.56 tok/s**. There were source-like snippets in the incomplete stream, with no standalone `TTLCache` class header or closed thought. The empty-thought template began a fenced implementation, then reached the same cap in **296.235 s** with the fence still open. Both are output-limited and unscored. The current replay raises the output allowance to **1,792** with the same 2K slot, template, prompt and sampler. [Stock cutoff](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-ttl-stock.json) · [Empty-thought cutoff](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-ttl-preclosed1024.json)
+The stock template reached its **1,024-token output limit** in **307.781 s** on the unchanged TTL/LRU coding question. Native prefill used **227 tokens** and decode averaged **3.56 tok/s**. There were source-like snippets in the incomplete stream, with no standalone `TTLCache` class header or closed thought. The empty-thought template began a fenced implementation, then reached the same cap in **296.235 s** with the fence still open. Both are output-limited and unscored. [Stock cutoff](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-ttl-stock.json) · [Empty-thought cutoff](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-ttl-preclosed1024.json)
+
+The attempted **1,792** output allowance failed preflight because 230 rendered input tokens plus the 128-token reserve gave a total of 2,150. A separate verified **1,680** allowance fit in the same 2K slot with the same prompt and sampler. The final used **1,553** output tokens and finished in **421.515 s**. It contained one syntactically valid Python fence surrounded by prose and failed the source-only requirement. The unchanged implementation passed **0/34** isolated checks. [Extended coding, reserve and grade evidence](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-ttl-preclosed1680-graded.json)
+
+All 34 checks failed at construction because the class omitted the required injected clock. The code uses `time.time()`, never invokes its expiry purge, reinserts linked nodes without detaching them, and reads the eviction key after changing the tail pointer. The isolated traces could not reach those later defects. On the same frozen task, Param-1 Q4 passed 4/34 and Qwen4 Q4 and Bonsai PTQ1_0 passed 34/34 on their separate profiles. [Param-1 report](../2026-12-07-param1-instruct/param1-q4.md#python-ttllru) · [Qwen4 and Bonsai comparison](../../model-comparison.md#7-december--compact-agent-versus-qwen4)
 
 ## Checklist
 
@@ -40,9 +44,9 @@ The stock template reached its **1,024-token output limit** in **307.781 s** on 
 | Provenance | **Verified.** Exact IQ4_XS bytes, source geometry and embedded template. |
 | Short requests | **Measured.** The stock template hit a deadline or cap. The empty-thought variation passed `READY` and failed the exact Hindi path. |
 | Real instructions and file tools | **Template probe failed standard schema delivery.** Matched native and alternative tool workflows still open. |
-| Executable code | **Partial.** Stock and alternate 1,024-token TTL/LRU arms reached their caps and lack executable scores. Larger-cap replay underway. |
+| Executable code | **Measured for TTL/LRU.** Two 1,024-token cutoffs kept unscored. The complete 1,680-cap replay scored 0/34 and failed source-only output. Other code checks remain open. |
 | Context and cache | **Partial.** Observed native 2K size, global/SWA split and memory with the short prompts. Larger occupied contexts, cache quant and physical page measurement remain open. |
 | Quantization and tuning | **Partial.** Matched 3 to 5.5 GiB CPU working-set pair and two native reasoning request controls. The alternate profile, higher quant, more threads and CUDA remain open. |
 | Advertised strengths | **Partial.** Thinking template delivered deliberation. Reasoning quality, code and exact Hindi final remain open. This checkpoint processes text. |
 | Normal VS Code | **Open.** Still needs frozen attachments and saved code. |
-| Decision and reproduction | **Keep for matched follow-up.** This is a new actual-response identity. Quality ranking remains unscored. [Exact artifact and run plan](../../model-research/2026-12-07/olmo3-7b-think-plan.md) |
+| Decision and reproduction | **Comparator only so far.** The short English greeting is usable with the alternate template. The first measured coding result is weak and the default tool schema is absent. Complete the planned retention and file probes before storage rotation. [Exact artifact and run plan](../../model-research/2026-12-07/olmo3-7b-think-plan.md) |

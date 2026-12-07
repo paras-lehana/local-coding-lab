@@ -1,0 +1,83 @@
+{
+  "schema": "olmo3-think-iq4xs-preclosed1680-frozen-ttl-lru-graded-v1",
+  "roster_id": "M48",
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "configured_context_tokens": 2048,
+  "working_set_ceiling_gib": 5.5,
+  "cache": "RAM f16",
+  "max_output_tokens": 1680,
+  "request_deadline_seconds": 550,
+  "prior_reserve_refusal": {
+    "attempted_output": 1792,
+    "rendered_prompt_tokens": 230,
+    "extra_reserve": 128,
+    "completion_submitted": false,
+    "receipt_sha256": "1297c222dcc8e89a2e34a09e13a41bb5fbceebe473d1c782eb1ede068821549c"
+  },
+  "result": {
+    "done": true,
+    "format_requires_static_review": true,
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 1553,
+      "prompt_tokens": 230,
+      "total_tokens": 1783,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timing": {
+      "wall_seconds": 421.5149999999994,
+      "finish_reason": "stop",
+      "first_event_seconds": 20.702999999994063,
+      "first_content_seconds": 20.702999999994063,
+      "error": null
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 230,
+      "prompt_ms": 20657.696,
+      "prompt_per_token_ms": 89.81606956521739,
+      "prompt_per_second": 11.13386507382043,
+      "predicted_n": 1553,
+      "predicted_ms": 400811.005,
+      "predicted_per_token_ms": 258.25451353092785,
+      "predicted_per_second": 3.872149169157668
+    },
+    "response_sha256": "03eb2f141b4e99fe6dbf767cfaefa3a5ff2994627954da1a112b80e00d918889",
+    "request_sha256": "c301941bcc9d42f05d558ea0ad0b8e75708f646fd3450508bb855fdbb2a2117a"
+  },
+  "matches_entire_lower_cap_prefix": true,
+  "strict_python_only": false,
+  "inner_source_syntax_valid": true,
+  "frozen_behavior": {
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 0,
+    "checks_run": 34,
+    "all_frozen_checks_reached": true,
+    "candidate_repaired": false,
+    "source_sha256": "03eb2f141b4e99fe6dbf767cfaefa3a5ff2994627954da1a112b80e00d918889"
+  },
+  "observed_failures": [
+    {
+      "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given",
+      "matching_checks": 34
+    }
+  ],
+  "additional_static_defects": [
+    "Uses wall-clock time.time in place of the injected monotonic clock",
+    "The defined expiry purge is never called",
+    "Recency updates can relink an attached node without detaching it",
+    "Eviction reads the tail key after changing the tail pointer"
+  ],
+  "code_repaired": false,
+  "owned_job_closed": true,
+  "windows_event_inventory_unchanged": true,
+  "evidence_sha256": {
+    "native": "82a4d0ddf1bb28eb799cdc5c76bc434ebefba950b9bcff8fb736f2360fe238f2",
+    "grading": "620cf358f313c215fa91e084840888cc2fe219509c0d0e5450173b2511c13984",
+    "isolation": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+    "before": "3d2fbe7eb253bfea517c04b673e83caed6dbbedd10517d4fc84c3420b84acffb"
+  }
+}
