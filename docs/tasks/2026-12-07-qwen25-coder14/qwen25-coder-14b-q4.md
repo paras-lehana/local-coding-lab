@@ -15,6 +15,10 @@
 | Tools and effort | The template serializes the test `read_file` schema. Baseline, `none`, `high` and `xhigh` yield identical prompt hashes. The tested settings expose no native high-effort control in this template. Tool availability needs a real file request and return. |
 | Closure | The owned Windows Job exited and the monitored event history matched before and after. |
 
+## Reduced-memory 4K profile
+
+Available RAM after isolated grading briefly fell below the original six-file profile's **13.5 GiB** admission requirement. A separate profile uses CPU q8_0 K and V, verified CPU Flash Attention and an 8.5 GiB process ceiling. Both literals remain exact, at **6.094 s** and **18.640 s**. Native CPU KV falls from **768 to 408 MiB**, and peak process working set falls from **8.79 to 8.43 GiB**. The smaller profile requires **12.5 GiB** available before load. Cache precision, Flash Attention and the ceiling changed together, and both runs sampled their actual placement. The native six-file test uses this smaller profile. [Reduced-memory qualification](../../../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-q8-0-ws8p5-qualification.json)
+
 ## Frozen Python result
 
 The untreated TTL/LRU question uses **181 input tokens**. Qwen emits **312 output tokens** in **174.594 s**, averaging **2.13 tok/s** in native decode. Its Python fence fails the requested raw-source format. The unchanged body parses and passes **4/34** isolated checks. It stores expiry in a plain `dict`, then tries `popitem(last=False)` on that dictionary after evicting from the value store. This raises `TypeError` and can leave a stale expiry record. Replacing an existing key can also evict an unrelated entry or preserve the key's old recency. [Original output and frozen grade](../../../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-ttl-lru.json)
@@ -25,7 +29,7 @@ The untreated TTL/LRU question uses **181 input tokens**. Qwen emits **312 outpu
 |---|---|
 | Provenance and smoke | **Verified.** Full Q4 SHA, native CPU module inventory, short English and Hindi literals and closed Job. |
 | Coding accuracy | **Partial.** Frozen TTL/LRU passes 4/34. Follow with the other Python, TypeScript, SQL and two-file tasks under comparable settings. |
-| Linked instructions and IDE | **Queued.** Freeze the same six sources as Qwen4 and the compact candidates. Verify real `read_file` returns, exact citations, missing-data abstention and inventory. Test normal Continue and saved edit independently. |
+| Linked instructions and IDE | **Running.** The q8_0 six-file run uses the same synthetic sources as Qwen4 and the compact candidates. Verify real `read_file` returns, exact citations, missing-data abstention and inventory. Test normal Continue and saved edit independently. |
 | Context and precision | **Queued.** Start with actual 1K input, matched f16 and q8_0, then grow occupied input. Q6_K and mixed placement each need their own storage and runtime qualification. |
 | Coding specialization | **Queued.** Replay the 7B FIM insertion with the exact verified marker format and unchanged isolated grader. |
 | Current decision | **Measurement only.** Qwen4 stays ahead on published instruction-heavy and coding results. This 14B control must demonstrate better grounded or executable output before changing the selection. |

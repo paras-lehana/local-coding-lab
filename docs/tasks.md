@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 18:06 IST · fit Qwen 14B native tools with apps open.** The independently reviewed 4K CPU q8_0 profile reserves 408 MiB instead of 768 MiB f16 KV. It retains both exact short replies under an 8.5 GiB working-set ceiling and uses verified CPU Flash Attention. Its owned six-file workflow is active. [Smaller-memory qualification](../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-q8-0-ws8p5-qualification.json)
+
 **7 December 18:03 IST · grade Qwen2.5-Coder's frozen Python.** The unchanged response parses inside its fence but fails the raw-source request and passes four of 34 isolated behaviors. The full-capacity branch calls `popitem(last=False)` on a plain dictionary. The native six-file scope is reviewed. Fresh available RAM was 11.74 GiB against its 13.5 GiB requirement, so it has not loaded. [Frozen grade](../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-ttl-lru.json)
 
 **7 December 17:57 IST · observe the 38th checkpoint.** The official Qwen2.5-Coder-14B Q4 produces `READY` in 6.141 s and the exact Hindi path in 18.390 s. The tool schema renders, and all tested effort labels render like the default. The full pinned SHA and clean native Job passed. Start the frozen TTL/LRU on the same CPU settings, then run the original linked-file task. [14B first result](tasks/2026-12-07-qwen25-coder14/qwen25-coder-14b-q4.md)
