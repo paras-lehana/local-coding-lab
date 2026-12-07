@@ -1,0 +1,35 @@
+# DeepSeek-R1-Distill-Qwen-14B Q4_K_M on Windows
+
+The first CPU trial uses an **8.5 GiB** process-residency ceiling and a single **4K** slot. The two original requests reach their **192-token** allowances entirely in the reasoning channel. A short response suitable for ordinary chat remains open. [Original short qualification](../../../reports/2026-12-07-deepseek-r1-distill-14b-q4-k-m-cpu-4k-first-qualification.json)
+
+## Why this model
+
+The exact DeepSeek and Qwen2.5-Coder 14B Q4 files differ by **288 bytes**. Both use the Qwen2 graph with **48 blocks** and **eight KV heads**. This gives us a close storage and CPU comparison between a reasoning-distilled checkpoint and a coding-instruction checkpoint. Training, quantizer and chat template differ. Compare prompt delivery, final code and rule enforcement before choosing a default. [Dense 14B experiment plan](../../model-research/2026-12-07/dense14b-coding-and-reasoning-plan.md) · [DeepSeek publisher card](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B)
+
+## Exact artifact and first profile
+
+The Unsloth GGUF is **8,988,109,984 bytes** at revision `7b05b58b41f623e66fc74cd27b35475267b2f3e3`. Its verified full SHA256 is `67a7933cf2ad596a393c8e13b30bc4da2d50b283e250b78554aed18817eca31c`. The file has **579 tensors** and advertises **131,072 tokens** in its header. The trial qualifies one 4,096-token slot. It uses `b11838-noprefetch-cpu-v1`, two CPU compute and batch threads, a 16-token batch, mmap and f16 KV on CPU. No CUDA model or KV placement is used. [Pinned GGUF](https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-14B/tree/7b05b58b41f623e66fc74cd27b35475267b2f3e3)
+
+| First profile observation | Result |
+|---|---|
+| Startup | Ready in **6.938 s**. The owned Job closes with the same reviewed Windows events. |
+| Greeting | **10 input tokens**, 192 generated, **97.172 s**, **2.03 tok/s** native decode. It reaches the output cap before sending any answer text. |
+| Hindi path | **78 input tokens**, 192 generated, **114.063 s**, **1.88 tok/s**. It also reaches the output cap in reasoning. |
+| RAM | **768 MiB** native CPU KV, **8.50 GiB** observed peak residency, **0.93 GiB** peak process private commit and at least **3.71 GiB** sampled available host RAM. |
+| Effort and tools | The default, `none`, `high`, `xhigh` and tested tool variants render the same bytes. The effective prompt ends at the native assistant marker, and the test `read_file` schema is absent. The server still parses generated thinking into its own channel. |
+
+The matched greeting changes only the requested **16-token reasoning budget**. The native sampler activates that budget, forces the end of thinking and completes the forced sequence. Visible text starts at **13.843 s**. It continues with meta-analysis of the prompt in the answer channel, and reaches the same 192-token total in **105.593 s** with no exact `READY` final. The setting changes channel allocation. This trial shows no practical greeting improvement. DeepSeek's publisher recommends a separate user-only, temperature 0.6 arm with an explicit thinking start. [Native cap evidence](../../../reports/2026-12-07-deepseek-14b-q4-greeting-native-cap-16-ws8p5-s73.json) · [Publisher sampling guidance](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B#usage-recommendations)
+
+## Checklist
+
+| Area | Status |
+|---|---|
+| Identity and provenance | **Done for Q4.** Publisher card, exact artifact, full SHA, complete header, template render, native arguments and loaded CPU module proof are recorded. |
+| Short-request qualification | **Partial.** Two default replies reach their output caps with reasoning only. The 16-token budget forces tag closure and still produces no exact reply. Publisher sampling and exact warm repeat remain open. |
+| Instructions and actual files | **Pending.** The tested native prompt omits the file tool schema. Test allowlisted source returns and ordinary VS Code attachments under a separate profile. |
+| Executable coding | **Pending.** Collect original TTL/LRU, TypeScript, SQL and multi-file answers before isolated grading. Keep response deadlines and behavioral errors distinct. |
+| Context and memory | **Partial.** A measured 4K f16 allocation and host sample exist. Larger actual inputs, explicit reuse/edit/omission and a q8_0 comparison remain open. |
+| Precision and reasoning | **Partial.** The tried effort labels yield identical prompts. The native 16-token cap is verified and shifts reasoning-like prose into the visible response. Verify explicit thinking start and publisher sampling, then compare code outcomes and Q6 under matched inputs. |
+| Advertised strengths | **Partial.** Hindi reasoning is visible, with no final path. Measure multilingual fidelity, long reasoning and final answer correctness. This is a text checkpoint. |
+| Live VS Code | **Pending.** Use the owned synthetic workspace, exact bytes, normal analysis, a saved edit and freshness. |
+| Decision and reproducibility | **Keep as a comparison profile.** The first workload confirms service and reasoning delivery, while practical completion and coding quality remain open. Retain all original evidence. |
