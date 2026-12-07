@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 15:03 IST · Dory's first Python output cap.** The unchanged TTL/LRU reference consumed all 1,536 output tokens in reasoning, with zero visible code at 418.859 s. The matched two-loop control now adds a 256-token thinking cap while retaining the original prompt, sampler and total allowance. [Frozen reference receipt](../reports/2026-12-07-dory-4b-q5-cpu-4k-ttl-lru-reference.json)
+
 **7 December 14:55 IST · tuned Dory delivery and frozen Python.** Full SWA with the 128-token thinking cap keeps 6/6 distinct actual reads, avoids the earlier full-prompt replay and returns three duplicate reads. The next prompt renders at 4,134 tokens and hits the 4K capacity check before dispatch. The unchanged TTL/LRU coding prompt is now running independently. [Tuned six-file receipt](../reports/2026-12-07-dory-4b-q5-cpu-4k-loop2-linked-files-budget128-swa-full.json)
 
 **7 December 14:46 IST · verify six native Dory source deliveries.** Dory starts at `AGENTS.md`, reads all six paths and passes exact source delivery checks. The request reaches the 525 s whole-workflow deadline during its fourth turn. The separate 4K `--swa-full` and 128-token thinking-cap arm is now active. An isolated normal Continue fixture is also prepared for the later editor comparison. [Native six-file receipt](../reports/2026-12-07-dory-4b-q5-cpu-4k-loop2-linked-files.json)
