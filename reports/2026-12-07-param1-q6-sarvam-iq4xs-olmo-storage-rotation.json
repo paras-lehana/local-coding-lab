@@ -1,0 +1,43 @@
+{
+  "schema": "local-coding-lab-exact-storage-rotation-v1",
+  "rotation_for": "M48 Olmo 3 7B Think",
+  "source_review_commit": "c64a79009601bdddffe8e11dbba5b1b0e8601395",
+  "deployment_projections_verified": 7,
+  "artifacts": [
+    {
+      "id": "M55-Q6",
+      "bytes": 2353426304,
+      "sha256": "317a9a6bc35dba363b0067a3955c799385157a1f96c7a89673a8beb949b492ae",
+      "repo": "arunmcops/Param-1-2.9B-Instruct-GGUF",
+      "revision": "36bfaad11e8c494d982517f48e004de641def42f",
+      "filename": "Param-1-2.9B-Instruct-Q6_K.gguf",
+      "report": "reports/2026-12-07-param1-2p9b-q6-cpu-2k-precision-pair.json",
+      "report_sha256": "e4de4d88e44467f91a374f7067a3d54f42c806fe95dc02dacd5fe8c153c8a0f0",
+      "state": "retired",
+      "expanded_checklist_complete": false
+    },
+    {
+      "id": "M23-IQ4_XS",
+      "bytes": 1384249184,
+      "sha256": "1d630290e6ea3b82de0812a0a5b8f3e05a7d5c8b418f5d5d7de60c1dffb6771e",
+      "repo": "bartowski/sarvam-1-GGUF",
+      "revision": "3bcf10bf1d019a55a8824cb648eb1b990a05ed41",
+      "filename": "sarvam-1-IQ4_XS.gguf",
+      "report": "reports/2026-12-07-sarvam1-iq4xs-occupied-cache-and-demos.json",
+      "report_sha256": "90335a9ac8d72dea6a25aa3b88e68ca9ec4f59c9cc7ec32eeb8ecf7458338cec",
+      "state": "retired",
+      "expanded_checklist_complete": false
+    }
+  ],
+  "all_confirmed_absent": true,
+  "dry_run_verified": true,
+  "bytes_retired": 3737675488,
+  "free_bytes_before": 13805572096,
+  "free_bytes_after": 17543245824,
+  "evidence_sha256": {
+    "review.json": "da27c0049631c0f4beebbbe3ce433042f742c863cf59ab0289ac40cb6742995c",
+    "execution-plan.json": "24c4e7c37c02bb0d3c577de9be50e09f78e41f384cb60d91e1339c6be4c34840",
+    "execution-dry.json": "2cab48ea18e237d0449998163c5262596a36a683e0c64655d1893b834fe02c08",
+    "applied.json": "13fdcdcf2faa3dccc3b38c87d057c583c1a9dd760c3622373e8adb165b9f35aa"
+  }
+}

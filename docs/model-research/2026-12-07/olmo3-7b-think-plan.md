@@ -22,6 +22,8 @@ At f16, the unwindowed K/V calculation is **512 KiB per token across all layers*
 
 The combined old artifacts are **3,737,675,488 bytes**. Stage exact-file retirement after ensuring no inference engine or active deployment profile uses either candidate. Preserve their result files and quant pins before removing weights. At the last measured E free space of approximately 12.89 GiB, that yields roughly 16.37 GiB. IQ4_XS fits if the live check confirms the estimate. The Q4_K_M file requires another 0.30 GiB. [Exact retirement utility](../../../scripts/retire-model-files.ps1)
 
+The two exact-filename removals completed after the dry run and checks of seven active deployment projections. Free space reached **16.34 GiB** before acquisition. The pinned IQ4_XS transfer began with the reserve intact. [Executed rotation receipt](../../../reports/2026-12-07-param1-q6-sarvam-iq4xs-olmo-storage-rotation.json)
+
 | Exact old weight | Completed coverage used for this decision | Remaining work that can be resumed with the pinned source |
 |---|---|---|
 | `Param-1-2.9B-Instruct-Q6_K.gguf`, 2,353,426,304 bytes at revision `36bfaad11e8c494d982517f48e004de641def42f` | Exact Hindi copy, failed `READY`, two repetitive coding timeouts and 1/6 linked-file reads. The Q4 reference also has a retained editor test. | Longer occupied context, other code and new seeds. Keep the Q4 main reference on disk. [Weight provenance](https://huggingface.co/arunmcops/Param-1-2.9B-Instruct-GGUF/tree/36bfaad11e8c494d982517f48e004de641def42f) · [Per-condition report](../../tasks/2026-12-07-param1-instruct/param1-q4.md) |

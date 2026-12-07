@@ -58,4 +58,4 @@ Under a fresh owned launch, set `--ctx-size 2048`, `4096` or `8192` with `--gpu-
 | Precision and useful tuning | **Partial.** Only IQ4_XS weights loaded. f16 and q8_0 caches measured at both placements. The pinned Q6 file needs additional disk space. |
 | Advertised strengths | **Partial.** Hindi city name and exact-path checks run. Broader Indic script coverage and token density remain open. Text-only model. |
 | Normal VS Code | **Unsupported for the tested base workflow.** No instruction-agent or editing adapter claimed. |
-| Decision and reproduction | **Retain pending controlled follow-up and storage review.** Keep it separate from coding-agent rankings and production settings. |
+| Decision and reproduction | **Exact weight retired after test and report.** The pinned source can reproduce the base-completion controls. Remaining Indic and higher-precision cases are queued. [Storage receipt](../../../reports/2026-12-07-param1-q6-sarvam-iq4xs-olmo-storage-rotation.json) |

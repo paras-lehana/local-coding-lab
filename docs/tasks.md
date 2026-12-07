@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 12:34 IST · exact rotation for Olmo.** After checking seven deployment projections, rotated only Param-1 Q6_K and Sarvam-1 IQ4_XS. The two absent weights free approximately 3.48 GiB, and the pinned Olmo IQ4_XS transfer started. Reports and re-download pins are in the public repo. [Storage receipt](../reports/2026-12-07-param1-q6-sarvam-iq4xs-olmo-storage-rotation.json) · [Olmo plan](model-research/2026-12-07/olmo3-7b-think-plan.md)
+
 **7 December 12:29 IST · live Param-1 and matched Q6 tools.** Normal Continue received four exact attachments and displayed the capped answer. The response misattributed the merge contract and omitted the requested code analysis before its 192-token cap. The matched direct Q6 tool run also read only `AGENTS.md`. The exact owned editor and CPU backend closed. [Normal editor evidence](../reports/2026-12-07-param1-2p9b-q4-normal-continue.json) · [Matched model record](tasks/2026-12-07-param1-instruct/param1-q4.md)
 
 **7 December 12:21 IST · test weight precision, repetition and slot allocation.** The Param-1 Q6 short outputs matched Q4. Its two TTL/LRU streams timed out while repeating different patterns, including with frequency penalty 0.50. Both Q4 file-tool runs successfully read `AGENTS.md` and skipped the remaining five files. Their 2K and 4K slots used 256 and 512 MiB RAM KV respectively, with the same actual turns and byte-identical malformed final. [Model and linked receipts](tasks/2026-12-07-param1-instruct/param1-q4.md)
