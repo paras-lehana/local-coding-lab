@@ -1,0 +1,77 @@
+{
+  "schema": "param1-2p9b-q4-cpu-frozen-ttl-lru-diagnostic-v1",
+  "roster_id": "M55",
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "cache": "CPU f16",
+  "gpu_layers": 0,
+  "context_tokens": 2048,
+  "max_output_tokens": 1024,
+  "whole_request_deadline_seconds": 110,
+  "result": {
+    "done": true,
+    "format_requires_static_review": true,
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 439,
+      "prompt_tokens": 171,
+      "total_tokens": 610,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timing": {
+      "wall_seconds": 51.68699999999808,
+      "finish_reason": "stop",
+      "first_event_seconds": 5.125,
+      "first_content_seconds": 5.125,
+      "error": null
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 171,
+      "prompt_ms": 5080.355,
+      "prompt_per_token_ms": 29.709678362573097,
+      "prompt_per_second": 33.659065163753326,
+      "predicted_n": 439,
+      "predicted_ms": 46564.68,
+      "predicted_per_token_ms": 106.31205479452055,
+      "predicted_per_second": 9.406271019150138
+    },
+    "response_sha256": "ec8115be1d62a4a4c56edf5037d9af30eb1b1bfdb3e798156dcd611a0f8307c4",
+    "request_sha256": "f2c7cd021ba6820749e88e2dde9f26d636f2d9ff201e4ab8b4a1df0e5b040842"
+  },
+  "raw_source_only": false,
+  "inner_python_syntax_valid": true,
+  "behavior": {
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 4,
+    "checks_run": 34,
+    "all_frozen_checks_reached": true,
+    "candidate_repaired": false,
+    "source_sha256": "ec8115be1d62a4a4c56edf5037d9af30eb1b1bfdb3e798156dcd611a0f8307c4"
+  },
+  "passed_check_names": [
+    "invalid 0/1",
+    "invalid -1/1",
+    "invalid 1/0",
+    "invalid 1/-1"
+  ],
+  "reviewed_defects": [
+    "No expiry calculations or checks",
+    "No capacity or LRU eviction in put/get",
+    "get lacks the required default argument",
+    "Returns the stored tuple on a hit",
+    "least_recently_used references an undefined key"
+  ],
+  "independent_cpu_scope": true,
+  "clean_owned_stop": true,
+  "windows_events_unchanged": true,
+  "evidence_sha256": {
+    "native": "b547e29aa7371ee0ecab153d4921ee4e5f61d5fefbfe102ddb5edd4bf176e70f",
+    "grade": "65f94a46ba7416b7856a3ae12b4590350e1777796196602f1270035884ab6ca7",
+    "isolation": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+    "grader_original_output": "c9d7e516621a658ff4eadcb6186d7d8999e2715baf482796d643a07abb4382b3",
+    "trace": "872a37ed85691a5e40e581c142dff6c0bd81a3897cc9233df45a3b0e5ee492dc"
+  }
+}

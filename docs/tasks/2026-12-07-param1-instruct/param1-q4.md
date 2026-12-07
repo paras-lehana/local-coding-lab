@@ -9,6 +9,12 @@ BharatGen's bilingual instruction checkpoint is the **34th response-observed ide
 
 Both replies ended naturally. These are nonstreaming response times. The endpoints did not expose first-visible-token timing for this run. The exact value copy is a helpful contrast with the two failed direct Sarvam-1 completions. Param-1 received a different conversation protocol and request, and it has instruction tuning. A matched bilingual comparison still needs the same test statements. [Sarvam raw completion evidence](../2026-12-07-sarvam1/sarvam1-iq4xs.md)
 
+## Python TTL/LRU
+
+At the same 2K CPU-only placement, the fixed source question occupied **171 tokens** and generated **439**. Visible text began after **5.125 s** and the complete reply arrived in **51.687 s**, at **9.41 tok/s** native decode. The response contained prose and one Python fence. Its inner source parsed, and the unchanged implementation passed **4/34** frozen behavior checks. [Frozen task receipt](../../../reports/2026-12-07-param1-2p9b-q4-cpu-2k-ttl-lru.json)
+
+All four positive checks came from rejecting zero or negative constructor values. All thirty 180-operation traces hit a `TypeError` because `get` omitted the required default argument. Static review also found no expiry calculation, no capacity check, no LRU eviction, a tuple returned on hits and an undefined `key` in `least_recently_used`. The trace tests stopped at the earlier interface error. Qwen4 and Bonsai both passed all 34 checks under their previously reported profiles. [Bonsai coding](../2026-12-05-qwen4-35b-plan/bonsai-2.5.md#first-executable-coding-result) · [Qwen4 coding](../2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md#isolated-coding-results)
+
 ## Exact setup
 
 - Weight `Param-1-2.9B-Instruct-Q4_K_M.gguf`, **1,820,317,888 bytes**, SHA256 `11bbaa8d5c6d6d7c6ec64947f5a4b5bb29ecebe6642a10ecd42404039ece23c0`. The community conversion revision is `36bfaad11e8c494d982517f48e004de641def42f`. Publisher metadata is pinned at `50f1009ff96dd50a835c9123fbce07bb16bfe44c`. [Verified file and inherited template](../../../reports/2026-12-07-param1-2p9b-q4-static-artifact-review.json)
@@ -23,9 +29,9 @@ Both replies ended naturally. These are nonstreaming response times. The endpoin
 | Provenance | **Verified for Q4.** Exact bytes, publisher template match and actual owned CPU module proof. |
 | Short requests | **Measured.** Both sent and complete. Exact greeting failed, exact Hindi path passed. |
 | Instruction files and tools | **Prepared.** Publisher template rendered tool calls and responses offline. Real file access, precedence and citations need native trials within the 2K budget. |
-| Executable code | **Open.** The frozen TTL/LRU control is the next bounded test. |
+| Executable code | **Partial.** Frozen TTL/LRU graded at 4/34 with a source-only format failure. Other frozen coding tasks remain open. |
 | Context and cache | **Partial.** Actual 2K slot and CPU f16 reservation measured. The converter header says 8K. The publisher says 2K. Actual occupied-input and higher-slot claims need their own tests. |
-| Precision and useful tuning | **Partial.** Q4 on CPU measured. Other quants and GPU placement remain open. |
+| Precision and useful tuning | **Partial.** Q4 on CPU measured. The Q6 acquisition is in progress for a matched comparison. GPU placement remains open. |
 | Advertised strengths | **Partial.** Literal Hindi path passed once. Broader Hindi/Hinglish, typed escapes and actual tools remain open. The published checkpoint handles text. |
 | Normal VS Code | **Open.** The direct API answered. The default IDE profiles need separate tests. |
 | Decision | **Keep for further tests.** The exact reply defect and low native context constrain its suitability for long instruction-heavy work. [Candidate plan and exact alternate files](../../model-research/2026-12-07/param1-and-chariot.md) |

@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 12:05 IST · Param-1 executable code and Q6 contrast.** The 2K CPU-only Q4 condition delivered the frozen TTL/LRU answer in 51.687 s. The Markdown/prose response failed source-only formatting and the unchanged implementation passed 4/34 in isolation. All thirty behavior traces hit the missing default parameter. The separately pinned Q6 transfer is in progress. [Coding report](../reports/2026-12-07-param1-2p9b-q4-cpu-2k-ttl-lru.json)
+
 **7 December 11:58 IST · Param-1 response observed on CPU.** Reviewed all eight stopping records in the preserved Windows interval. The bounded CPU-only 2K trial returned an exact Unicode path and a greeting that missed the requested word. Verified the runtime modules, two mapped weight buffers, 256 MiB CPU KV and clean stop. Coverage advances to 34/55. [Native evidence](../reports/2026-12-07-param1-2p9b-q4-cpu-2k-first-responses.json)
 
 **7 December 11:50 IST · consolidate evidence and test the public Indic tokenizers.** Added 51 Bonsai/Sarvam conditions to the canonical ledger with 958 old attempts preserved. The two Indic Shift vocabularies passed all 20 exact and streaming fixture round trips. Param-1 Q4 is fully verified and its embedded template matches the publisher blob. The GGUF declares 8,192 tokens, and first native qualification retains the publisher's 2,048-token target. [Coverage tables](experiment-matrix.md) · [Static and tokenizer evidence](model-research/2026-12-07/param1-and-chariot.md)
