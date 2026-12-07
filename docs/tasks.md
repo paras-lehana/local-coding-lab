@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 14:09 IST · rotate the exact Olmo weight and start the Dory build.** The dry run and apply verified the same inactive 4,001,192,896-byte file. Seven current deployment projections had no references. Dory's publisher-pinned tree is now in a separate Windows CPU build directory at a clean detached revision. [Rotation receipt](../reports/2026-12-07-olmo-iq4xs-dory-storage-rotation.json) · [Dory source and build plan](model-research/2026-12-07/dory-4b-source-plan.md)
+
 **7 December 14:05 IST · close Olmo's six-file manual comparison.** The 95 s request timed out. The identical 175 s arm finalized after 101.062 s with no file reads, a false `AGENTS.md` claim, 2/9 facts and 0/8 grounded citations. Both Jobs closed under the same reviewed Windows event interval. The report records the actual editor and code evidence and the open checks before Dory storage rotation. [Six-file result](../reports/2026-12-07-olmo3-7b-think-iq4xs-six-file-adapter.json)
 
 **7 December 14:00 IST · complete Olmo's paired KV test.** With Flash Attention enabled, q8_0 saves 480 MiB of the 2K CPU KV allocation. It keeps the same reuse counts and seven typed values, and loses six exact citation paths on the middle-edit turn. Both Jobs shut down cleanly. The full six-file adapter is running under a separate reviewed scope. [Paired result](tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md#f16-and-q8_0-with-flash-attention-enabled)

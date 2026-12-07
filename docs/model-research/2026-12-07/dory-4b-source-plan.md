@@ -8,6 +8,10 @@ NVIDIA's detailed build instructions pin `98a74c97ea09ac72f6ceda1559808fc0a2f447
 
 The exact vendor GGUF is `NVIDIA-Nemotron-Labs-Dory1.0-4B-Q5_K_M.gguf` at revision `df53755cb8741843af8e019e088819fbef17e29b`, **3,673,288,864 bytes**, expected SHA256 `96080be49ffd67b916018b7bdef8c484762576fb52780e10ab98ac4978a660e0`. Download it after the Windows CPU build and storage checks. It needs about **15.92 GiB free** with the 12.50 GiB transfer reserve before allowing for build files. At the current space, finish the Olmo cohort and use report-backed storage rotation before building or downloading this variant. Measure size of source, compiler intermediates and the final runtime independently. [Pinned GGUF](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-GGUF/tree/df53755cb8741843af8e019e088819fbef17e29b)
 
+The exact inactive Olmo weight was verified and removed after the report. E reached **16.24 GiB** free. The pinned Dory Git tree resolved to `6658d6a34cfe6c98b514bae6682769b936be4f54` and left **16.03 GiB** free before compilation. The local static CPU build uses the existing MSVC toolchain, Ninja with two jobs and AVX2. CMake disables shared accelerator backends, embedded UI assets and optional package fetching. Record native imports and actual server options before downloading the weight. [Storage rotation receipt](../../../reports/2026-12-07-olmo-iq4xs-dory-storage-rotation.json)
+
+NVIDIA documents text input and output, English support, a trained capacity of up to 256K and OpenMDW 1.1. The publisher's example sets two loops and Flash Attention off at 4K, with temperature 1.0 and top-p 0.95. It also supplies `force_nonempty_content` for coding agents. Test that template option separately from loop count. A successful 2K Windows CPU qualification will establish local behavior under those exact settings. [NVIDIA model card and API examples](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-GGUF)
+
 ## Execution order
 
 | Step | Configuration | Advance when |
