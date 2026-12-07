@@ -1,0 +1,248 @@
+{
+  "schema": "dory-q5-windows-cpu-loop-arm-v1",
+  "roster_id": "M19",
+  "runtime": "dory-98a74c9-cpu-static-v1",
+  "weights_sha256": "96080be49ffd67b916018b7bdef8c484762576fb52780e10ab98ac4978a660e0",
+  "weight_bytes": 3673288864,
+  "geometry": {
+    "input_layers": 16,
+    "recurrent_layers": 40,
+    "output_layers": 16,
+    "pattern": "S-S-S-*-S-S-S-*-S-S-S-*-S-S-S-*-S-S-S-*-S-S-S-*-S-S-S-*-S-S-S-*-S-S-S-*-",
+    "native_context": 262144,
+    "default_loops": 4,
+    "default_cache_mode": "per_loop",
+    "n_kv_heads": 4,
+    "tokenizer_template_sha256": "82753bef5cedc4932c1ed509b5c9a12be680fd86d1adb65bc3f7398d11c8eebc"
+  },
+  "load_to_ready_seconds": 4.9060000000026776,
+  "arm_receipt_sha256": "1af4462caa99adf442d07c516bbd17be5aa30896534598ff9ceb3ea511857a0b",
+  "raw_native_log_sha256": "04eb4d16a8c744792a385901349e3a663227e69b0a255e8a9a3fc855e0ce493d",
+  "error": null,
+  "owned_clean_exit": true,
+  "retained_windows_events_unchanged": true,
+  "actual_inference_observed": true,
+  "full_checklist_complete": false,
+  "cpu_and_kv": {
+    "geometry": [
+      {
+        "arena": "non-SWA",
+        "cells": 2048,
+        "size_mib": 72.0,
+        "layers": 9
+      },
+      {
+        "arena": "SWA",
+        "cells": 1280,
+        "size_mib": 135.0,
+        "layers": 27
+      }
+    ],
+    "peak_residency_gib": 3.1011619567871094,
+    "peak_private_gib": 0.7987594604492188,
+    "minimum_available_gib": 11.218971252441406,
+    "minimum_commit_available_gib": 25.80841827392578,
+    "sampled_min_free_vram_mib": 7315.0,
+    "modules": {
+      "verified_native": "llama-server.exe",
+      "loaded_system_modules": [
+        "advapi32.dll",
+        "bcryptprimitives.dll",
+        "cryptbase.dll",
+        "gdi32.dll",
+        "gdi32full.dll",
+        "imm32.dll",
+        "kernel.appcore.dll",
+        "kernel32.dll",
+        "kernelbase.dll",
+        "msvcp_win.dll",
+        "msvcrt.dll",
+        "mswsock.dll",
+        "ntdll.dll",
+        "rpcrt4.dll",
+        "sechost.dll",
+        "shcore.dll",
+        "shell32.dll",
+        "ucrtbase.dll",
+        "user32.dll",
+        "win32u.dll",
+        "ws2_32.dll"
+      ],
+      "cuda_or_external_modules_seen": false
+    }
+  },
+  "render_only_template_preflight": {
+    "baseline": {
+      "sha256": "d51b904640ab2058a50af347ee84d4893bc624d89f3b3e4e5eee4b72f43e66fa",
+      "read_file_serialized": false
+    },
+    "none": {
+      "sha256": "d51b904640ab2058a50af347ee84d4893bc624d89f3b3e4e5eee4b72f43e66fa",
+      "read_file_serialized": false
+    },
+    "high": {
+      "sha256": "d51b904640ab2058a50af347ee84d4893bc624d89f3b3e4e5eee4b72f43e66fa",
+      "read_file_serialized": false
+    },
+    "xhigh": {
+      "sha256": "d51b904640ab2058a50af347ee84d4893bc624d89f3b3e4e5eee4b72f43e66fa",
+      "read_file_serialized": false
+    },
+    "with-tools": {
+      "sha256": "15cb9e6a14556082c274c4ee218eecc11d97251b5e7dc4edf669d2a4e3d58526",
+      "read_file_serialized": true
+    },
+    "publisher-tool-option": {
+      "sha256": "15cb9e6a14556082c274c4ee218eecc11d97251b5e7dc4edf669d2a4e3d58526",
+      "read_file_serialized": true
+    }
+  },
+  "options": [
+    "${LLM_ROOT}/runtimes/dory-98a74c9-cpu-static-v1/llama-server.exe",
+    "--model",
+    "${LLM_ROOT}/models/dory-4b-q5_k_m-nvidia-df53755/NVIDIA-Nemotron-Labs-Dory1.0-4B-Q5_K_M.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-dory-4b-q5-k-m-cpu",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "2048",
+    "--threads",
+    "2",
+    "--threads-batch",
+    "2",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4",
+    "--reasoning",
+    "on",
+    "--override-kv",
+    "dory.num_loops=int:4,dory.recurrent_kv_cache_mode=str:last_loop"
+  ],
+  "requests": {
+    "greeting": {
+      "status": "body-received",
+      "request_sha256": "7a6d75f0aba22a3398b2a2c49bedeb8f13c4e912bb3f20c9bcc80fe3bc0a4567",
+      "rendered_input_tokens": 24,
+      "stream_sha256": "23f5ca190c76b937c7805545722557c5a769423656f5dd570f65cf5047d2f1da",
+      "stream_bytes": 28704,
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 90,
+        "prompt_tokens": 24,
+        "total_tokens": 114,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "wall_seconds": 39.687999999994645,
+        "finish_reason": "stop",
+        "first_event_seconds": 4.515999999995984,
+        "first_content_seconds": 38.937999999994645,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 24,
+        "prompt_ms": 4460.718,
+        "prompt_per_token_ms": 185.86325,
+        "prompt_per_second": 5.380299763401318,
+        "predicted_n": 90,
+        "predicted_ms": 35168.284,
+        "predicted_per_token_ms": 395.1492584269663,
+        "predicted_per_second": 2.5306892994835914
+      },
+      "reasoning_chars": 383,
+      "response_sha256": "4740035545ee8f5d4d4d58724c2c6bac83aafb80cd97a7dd41e9968ce3505166",
+      "actual_response_observed": true,
+      "complete_final": true,
+      "first_content_event_seconds": 38.937999999994645,
+      "first_reasoning_event_seconds": 4.515999999995984,
+      "content_events": 2,
+      "reasoning_events": 86,
+      "tool_event_count": 0,
+      "expected_exact": true
+    },
+    "literal-hindi-path": {
+      "status": "body-received",
+      "request_sha256": "c8a346b0b08e77591c22721f12d73213f5dae5111c208fe9f7b0132a57750ac1",
+      "rendered_input_tokens": 64,
+      "stream_sha256": "bdbfb41889dcdd385911081ef89823a8f0d931d8736a77a79c9b17a146dc5e2f",
+      "stream_bytes": 61605,
+      "finish": "length",
+      "usage": {
+        "completion_tokens": 192,
+        "prompt_tokens": 64,
+        "total_tokens": 256,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "wall_seconds": 83.78199999999924,
+        "finish_reason": "length",
+        "first_event_seconds": 9.171999999998661,
+        "first_content_seconds": null,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 64,
+        "prompt_ms": 9103.879,
+        "prompt_per_token_ms": 142.248109375,
+        "prompt_per_second": 7.029970411513597,
+        "predicted_n": 192,
+        "predicted_ms": 74620.806,
+        "predicted_per_token_ms": 390.68484816753926,
+        "predicted_per_second": 2.5596078391326946
+      },
+      "reasoning_chars": 398,
+      "response_sha256": "3ef1df22e95e91223b5814c9b1448346df4a51e4243d8f3e43dea464a544fb6c",
+      "actual_response_observed": true,
+      "complete_final": false,
+      "first_content_event_seconds": null,
+      "first_reasoning_event_seconds": 9.171999999998661,
+      "content_events": 0,
+      "reasoning_events": 192,
+      "tool_event_count": 0,
+      "expected_exact": null
+    }
+  },
+  "max_output_tokens": 192,
+  "whole_request_deadline_seconds": 170
+}

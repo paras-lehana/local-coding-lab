@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 14:37 IST · complete Dory's measured short loop ladder.** One through four separate-cache passes and two shared-cache profiles delivered the English literal. The Hindi requests reached the output cap during reasoning. Four-loop `last_loop` saved 345 MiB and produced a shorter reply. The 4K six-file workflow now runs with the native tool format. Gemma 3 12B has an exact public QAT-derived GGUF fallback. [Dory loop results](tasks/2026-12-07-dory-4b/dory-4b-q5.md) · [Gemma acquisition plan](model-research/2026-12-07/gemma3-12b-qat-plan.md)
+
 **7 December 14:23 IST · Dory answers on Windows CPU.** The matched header, full GGUF SHA and isolated build qualify the new model's first observed response. One loop returned exact `READY`; the Hindi request hit its 192-token cap in reasoning. Native KV measured 72 MiB global and 135 MiB sliding. The two-loop per-loop arm is underway. [Dory results](tasks/2026-12-07-dory-4b/dory-4b-q5.md)
 
 **7 December 14:13 IST · append the Olmo ledger.** Forty rows cover the working-set pair, output limits, executable Python, cache settings, source calls, deadline control and ordinary editor delivery. The resulting 1,210-row matrix keeps all 1,022 earlier seals intact. [Olmo-inclusive matrix](experiment-matrix.md)

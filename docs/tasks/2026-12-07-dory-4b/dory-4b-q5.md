@@ -17,15 +17,20 @@ The static Windows build uses publisher commit `98a74c97ea09ac72f6ceda1559808fc0
 
 Native 2K allocation was **72 MiB** for nine global layers and **135 MiB** for 27 sliding layers. The sliding arena reserved **1,280 cells** under the tested batch and backend. Peak process residency was **3.08 GiB**, private commit **0.47 GiB** and minimum available host RAM **9.42 GiB**. Load to native readiness took **5.031 s**. The short trials establish these allocations. Occupied context and edited-source retention still require longer requests. [RAM, cache and request timings](../../../reports/2026-12-07-dory-4b-q5-cpu-2k-loop1-per-loop-f16.json)
 
-The request payloads matched byte for byte across the one- and two-loop profiles. The two-loop modes differ only in the cache override. All three Jobs closed with the Windows event inventory unchanged.
+The request payloads matched byte for byte across the loop profiles. The cache-mode pairs differ in their `recurrent_kv_cache_mode` value. All six Jobs closed with the Windows event inventory unchanged.
 
 | 2K CPU f16 condition | Global KV | Sliding KV | Peak private commit | Exact `READY` total | Hindi path |
 |---|---:|---:|---:|---:|---|
 | 1 loop, `per_loop` | 72 MiB | 135 MiB | 0.474 GiB | 25.407 s | Reasoning reached cap in 38.453 s |
 | 2 loops, `per_loop` | 112 MiB | 210 MiB | 0.695 GiB | 34.453 s | Reasoning reached cap in 51.938 s |
 | 2 loops, `last_loop` | 72 MiB | 135 MiB | 0.582 GiB | 37.203 s | Reasoning reached cap in 51.968 s |
+| 3 loops, `per_loop` | 152 MiB | 285 MiB | 0.917 GiB | 61.516 s | Reasoning reached cap in 69.219 s |
+| 4 loops, `per_loop` | 192 MiB | 360 MiB | 1.137 GiB | 64.453 s | Reasoning reached cap in 84.984 s |
+| 4 loops, `last_loop` | 72 MiB | 135 MiB | 0.799 GiB | 39.688 s | Reasoning reached cap in 83.782 s |
 
 `last_loop` saves **115 MiB** of KV versus `per_loop` at two passes. It keeps the same visible English literal and produces seven more output tokens. The raw response changed under the same request. The source confirms that recurrent layers overwrite their current chunk and retain prior tokens' final-loop KV. Use a matched longer file and code test before choosing this cache mode for work. [Two-loop per-loop receipt](../../../reports/2026-12-07-dory-4b-q5-cpu-2k-loop2-per-loop-f16.json) · [Two-loop last-loop receipt](../../../reports/2026-12-07-dory-4b-q5-cpu-2k-loop2-last-loop-f16.json) · [Pinned graph](https://github.com/brianchmielNV/llama.cpp/blob/98a74c97ea09ac72f6ceda1559808fc0a2f447ce/src/models/dory.cpp)
+
+Each added loop in `per_loop` increases native reservation by **115 MiB** in this fixture. Four loops with `last_loop` save **345 MiB** and return exact `READY` with **90** output tokens instead of **149**. Both four-loop arms decode at approximately **2.5 tok/s**. The smaller output explains most of the wall-time difference. All Hindi requests hit the reasoning cap. Use the source and coding cases to evaluate the effect of extra compute and changed attention history on correctness. [Three-loop receipt](../../../reports/2026-12-07-dory-4b-q5-cpu-2k-loop3-per-loop-f16.json) · [Four-loop per-loop receipt](../../../reports/2026-12-07-dory-4b-q5-cpu-2k-loop4-per-loop-f16.json) · [Four-loop last-loop receipt](../../../reports/2026-12-07-dory-4b-q5-cpu-2k-loop4-last-loop-f16.json)
 
 The shipped template serialized a `read_file` schema in the render probe. The default, `none`, `high` and `xhigh` request fields produced identical `/apply-template` bytes for the tested message. `force_nonempty_content` also made no difference in the two tool renders. Actual API behavior still needs separate requests. The shipped template source exposes `enable_thinking`, and the 192-token cap measured above is a total output cap. Recurrent loops and generated reasoning length are independent controls. [Rendered prompt fingerprints](../../../reports/2026-12-07-dory-4b-q5-cpu-2k-loop1-per-loop-f16.json)
 
@@ -34,10 +39,10 @@ The shipped template serialized a `read_file` schema in the render probe. The de
 | Area | State |
 |---|---|
 | Identity and runtime | **Verified.** Pinned publisher Q5_K_M, exact header, static binary and observed CPU modules. |
-| Short replies | **Measured at one and two loops.** English literal passed in all three profiles. The Hindi-path prompt reached the reasoning cutoff in each. |
+| Short replies | **Measured at one to four loops.** English literal passed across six profiles. The Hindi-path prompt reached the reasoning cutoff in each. |
 | Linked instruction files | **Partial.** Actual tool schema renders. Read calls and grounded final pending. |
 | Executable coding | **Pending.** Run unchanged TTL/LRU and higher-loop comparisons before assigning a score. |
 | Context and cache | **Partial.** Measured global and sliding K/V arenas at 2K and the 115 MiB `last_loop` saving. Occupied context, edits and q8_0 pending. |
-| Tuning and model strength | **Partial.** One- and two-pass profiles measured. Matched three- and four-pass comparisons are open. |
+| Tuning and model strength | **Partial.** One through four separate-cache passes measured, plus shared cache at two and four passes. The dedicated reasoning-off, budget, sampling and higher-loop coding controls are open. |
 | VS Code | **Pending.** Normal Continue, saved edit, freshness and Copilot each require actual source and response on the wire. |
 | Decision | **In evaluation.** The English reply and small CPU footprint justify continuing. The exact Hindi path and user coding goal remain open. |
