@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**7 December 13:48 IST · complete Olmo's owned editor exchange.** Continue displays exact `READY` and sends four byte-exact sources. Olmo names the active and superseded instruction paths and the nested mutation defect. The false/zero and new-key issues remain wrong or absent at the 192-token cap. Both owned resources closed. The f16 Flash Attention control started before changing the cache type. [Normal Continue evidence](../reports/2026-12-07-olmo3-7b-think-iq4xs-normal-continue.json)
+
+**7 December 13:43 IST · real Olmo instruction read and normal editor.** The manual adapter accepted the exact allowlisted `AGENTS.md` request inside one JSON fence and returned all source bytes. Olmo named both linked paths in object form and failed the array-of-strings requirement. The subsequent owned Continue session is collecting its live greeting and exact attachments. [Manual file probe](../reports/2026-12-07-olmo3-7b-think-iq4xs-manual-file-adapter.json)
+
 **7 December 13:39 IST · record Olmo checkpoint behavior.** The identical repeat restored 1,010 of 1,015 input tokens and first text arrived after 1.375 s. The middle edit reprocessed the prompt again. Peak resident memory was 5.32 GiB. The next separately scoped file adapter tests the publisher's manual function message format. [Checkpoint measurement](../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-1k-context-swa-checkpoints2.json)
 
 **7 December 13:33 IST · full SWA recovers repeat reuse.** The exact Olmo repeat reuses 1,014 input tokens and the middle edit reuses 443. The freshly edited typed value is correct inside the fenced output. Process residency and native allocation stayed at approximately 4.58 GiB and 1,024 MiB at 2K. The two-checkpoint comparison started under the original f16 recipe. [SWA replay](../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-1k-context-swa-full.json)

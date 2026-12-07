@@ -47,16 +47,26 @@ Adding only `--swa-full` retained **1,014/1,015** tokens for the exact repeat an
 
 Two checkpoints recovered **1,010/1,015** repeat tokens and finished in **42.828 s**, with first text at **1.375 s**. The middle edit lost the cached prefix and took **135.625 s**. Native process residency rose to **5.32 GiB** and the largest logged checkpoint was **379.137 MiB**. The cold fenced object had six exact paths. The repeat and edit both kept seven exact typed facts and added `File: ` to each path. All three still failed the whole-response JSON requirement. Prefer full SWA for this tested 2K edit profile. Checkpoint behavior can still be useful when repeat reuse matters and the full SWA cache at a larger slot exceeds the memory budget. [Two-checkpoint replay](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-1k-context-swa-checkpoints2.json)
 
+## Actual file return through the manual adapter
+
+The publisher template rendered the manually supplied function schema. The model requested `AGENTS.md` as a JSON array inside a Markdown fence. The exact tag-only parser refused the envelope. The same request produced byte-identical text after an alternate adapter allowed one exact JSON fence. That adapter verified the sole allowlisted file path and delivered the frozen contents. [Exact manual function-call and read receipts](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-manual-file-adapter.json)
+
+With the file returned, Olmo stated `.github/copilot-instructions.md` and `.claude/CLAUDE.md` exactly as object names. It failed the requested array of strings, even after extracting the unchanged fenced JSON. The first tool call took **20.843 s**, and the source answer took **42.907 s** from 357 input tokens. Only `AGENTS.md` was read. The experiment exercised a manual bridge and a single file. Its result leaves the standard six-file and native editor-tool scores open. [Shape and latency evidence](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-manual-file-adapter.json)
+
+## Normal VS Code and Continue
+
+The owned editor displayed exactly `READY` in **44.598 s** with an automatic workspace rule. The four-attachment question sent **961 actual input tokens**, including byte-exact Python code, Claude router, active Python instructions and the merge contract. Its response identified the active and superseded paths and recognized mutation of nested inputs. It misdiagnosed the false/zero branch and skipped the unknown-key defect. The source inventory was incomplete when the answer hit the **192-token** output cap after **141.351 s**. The source files retained their original hashes. [Actual wire, attachments and visible response](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-normal-continue.json)
+
 ## Checklist
 
 | Area | State |
 |---|---|
 | Provenance | **Verified.** Exact IQ4_XS bytes, source geometry and embedded template. |
 | Short requests | **Measured.** The stock template hit a deadline or cap. The empty-thought variation passed `READY` and failed the exact Hindi path. |
-| Real instructions and file tools | **Template probe failed standard schema delivery.** Matched native and alternative tool workflows still open. |
+| Real instructions and file tools | **Partial.** Shipped template omits the standard tool schema. A manual adapter delivered one exact `AGENTS.md` read. The two linked names were correct in an invalid final shape. |
 | Executable code | **Measured for TTL/LRU.** Two 1,024-token cutoffs kept unscored. The complete 1,680-cap replay scored 0/34 and failed source-only output. Other code checks remain open. |
 | Context and cache | **Partial.** Measured native 2K global/SWA split, three-section recall at 1,015 input tokens, full SWA, two checkpoints and successful history omission. Larger occupied inputs and cache quant remain open. |
 | Quantization and tuning | **Partial.** Matched 3 to 5.5 GiB CPU working-set pair and two native reasoning request controls. The alternate profile, higher quant, more threads and CUDA remain open. |
 | Advertised strengths | **Partial.** Thinking template delivered deliberation. Reasoning quality, code and exact Hindi final remain open. This checkpoint processes text. |
-| Normal VS Code | **Open.** Still needs frozen attachments and saved code. |
+| Normal VS Code | **Partial.** Delivered a correct greeting and four verified attachments. The capped response found nested mutation and missed two requested bugs. A saved edit, freshness and Copilot remain open. |
 | Decision and reproduction | **Comparator only so far.** The short English greeting is usable with the alternate template. The first measured coding result is weak and the default tool schema is absent. Complete the planned retention and file probes before storage rotation. [Exact artifact and run plan](../../model-research/2026-12-07/olmo3-7b-think-plan.md) |

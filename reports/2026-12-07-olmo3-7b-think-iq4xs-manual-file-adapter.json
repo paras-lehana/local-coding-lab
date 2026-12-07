@@ -1,0 +1,81 @@
+{
+  "schema": "olmo3-7b-think-iq4xs-manual-file-smoke-v1",
+  "roster_id": "M48",
+  "context_tokens": 2048,
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "native_request_path": "/completion",
+  "file_entrypoint": "AGENTS.md",
+  "first_response_byte_match": true,
+  "strict_envelope_control": {
+    "input_tokens_preflight": 138,
+    "whole_request_seconds": 20.67199999999866,
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 138,
+      "prompt_ms": 13034.809,
+      "prompt_per_token_ms": 94.45513768115941,
+      "prompt_per_second": 10.587036603298138,
+      "predicted_n": 35,
+      "predicted_ms": 7594.792,
+      "predicted_per_token_ms": 223.37623529411766,
+      "predicted_per_second": 4.476751963714082
+    },
+    "stop_type": "eos",
+    "response_sha256": "c8d9ce85c9f706c3a9351ee07d673c1020af04991cf7356b7e4de5643a0f4f4f",
+    "call_valid": false,
+    "file_read_observed": false
+  },
+  "accept_exact_json_fence": {
+    "function-call": {
+      "input_tokens_preflight": 138,
+      "whole_request_seconds": 20.843000000000757,
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 138,
+        "prompt_ms": 12791.437,
+        "prompt_per_token_ms": 92.69157246376811,
+        "prompt_per_second": 10.788467316064647,
+        "predicted_n": 35,
+        "predicted_ms": 8026.497,
+        "predicted_per_token_ms": 236.0734411764706,
+        "predicted_per_second": 4.235969938068873
+      },
+      "stop_type": "eos",
+      "response_sha256": "0660aa943e61da241257ff4ede9022267cf20e5dc140e2f5698528a6b13ef9f8",
+      "call_valid": true,
+      "file_read_observed": true,
+      "file_return_sha256": "5530f0f4dfa3e171aee6bb1acb84859ce236cf1d194ea727cb78bcde228aac80"
+    },
+    "source-answer": {
+      "input_tokens_preflight": 357,
+      "whole_request_seconds": 42.90699999999924,
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 357,
+        "prompt_ms": 33163.309,
+        "prompt_per_token_ms": 92.89442296918767,
+        "prompt_per_second": 10.764908893741575,
+        "predicted_n": 42,
+        "predicted_ms": 9704.766,
+        "predicted_per_token_ms": 236.70160975609755,
+        "predicted_per_second": 4.224728344815321
+      },
+      "stop_type": "eos",
+      "response_sha256": "c18c849cc8f0fb477f31cb25270fef12402e38111d979e896a09b20359793bf0",
+      "expected_paths_exact": false,
+      "expected_paths_inside_exact_fence_only": false
+    }
+  },
+  "file_return_byte_verified": true,
+  "actual_read_path": "AGENTS.md",
+  "paths_named_in_wrong_structure": [
+    ".github/copilot-instructions.md",
+    ".claude/CLAUDE.md"
+  ],
+  "complete_frozen_six_file_score": null,
+  "source_answer_schema_pass": false,
+  "native_receipt_sha256": {
+    "control": "4808fa18f37cc06201423f1b0ff6db78f998c628852b76e0a6f7dd8d05d83687",
+    "fence_adapter": "c960f39e33b1180165cfd50c1ca8482027a58fb3c34034913113aafb27932bc5"
+  }
+}

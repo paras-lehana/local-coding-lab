@@ -1,0 +1,129 @@
+{
+  "schema": "olmo3-iq4xs-owned-normal-continue-v1",
+  "roster_id": "M48",
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "editor": "VS Code 1.149.0",
+  "extension": "Continue 2.0.0",
+  "mode": "normal Chat on isolated profile",
+  "configured_slot": 2048,
+  "working_set_ceiling_gib": 5.5,
+  "gpu_layers": 0,
+  "cache": "CPU f16",
+  "greeting": {
+    "request_index": 1,
+    "endpoint": "owned loopback recorder",
+    "model": "lab-olmo3-7b-think-iq4-xs-cpu-2k",
+    "max_output_tokens": 192,
+    "reasoning_budget_tokens": null,
+    "request_roles": [
+      "system",
+      "user"
+    ],
+    "request_body_bytes": 2474,
+    "request_sha256": "c7de7718ff2780da122adf694690a226b886a8832189834956b37350598f7bc8",
+    "response_sha256": "e6055eaf788c699aed61cb16250f0693eef9768af73e8439965421a3e5066b7b",
+    "recorder_receipt_sha256": "fd07eaddfcf7ee92de8b1699667cdd3a0afe0d56dc6db15a51ab9700c98ab67b",
+    "wire_seconds": 44.597681,
+    "first_visible_sse_seconds": 44.359000000004016,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 482,
+      "total_tokens": 484,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 482,
+      "prompt_ms": 44252.485,
+      "prompt_per_token_ms": 91.81013485477179,
+      "prompt_per_second": 10.892043689749853,
+      "predicted_n": 2,
+      "predicted_ms": 232.625,
+      "predicted_per_token_ms": 232.625,
+      "predicted_per_second": 4.29876410531972
+    },
+    "final_text": "READY",
+    "expected_ready_exact": true
+  },
+  "auxiliary_client_request": {
+    "request_index": 2,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 143,
+      "total_tokens": 148,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "request_sha256": "746eacde766f318081234aa7d23b27905e8a146f566f7f055d5892ab00695270"
+  },
+  "source_analysis": {
+    "request_index": 3,
+    "endpoint": "owned loopback recorder",
+    "model": "lab-olmo3-7b-think-iq4-xs-cpu-2k",
+    "max_output_tokens": 192,
+    "reasoning_budget_tokens": null,
+    "request_roles": [
+      "system",
+      "user",
+      "assistant",
+      "user"
+    ],
+    "request_body_bytes": 4808,
+    "request_sha256": "9c215c6e9d3c94ad96ff4d1122cfcab19b80be7d6d20ecee899267bcc4877aee",
+    "response_sha256": "de03f349097876bd989051a1e5c69596597b9253023af861ad2d603f5b2859f5",
+    "recorder_receipt_sha256": "4778b7be5993a73aa4b13ecce98b492239d0a5e5d6abe317f3bd909977afca6c",
+    "wire_seconds": 141.351179,
+    "first_visible_sse_seconds": 89.06199999999808,
+    "finish_reason": "length",
+    "usage": {
+      "completion_tokens": 192,
+      "prompt_tokens": 961,
+      "total_tokens": 1153,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 961,
+      "prompt_ms": 88973.256,
+      "prompt_per_token_ms": 92.58403329864724,
+      "prompt_per_second": 10.800998448342725,
+      "predicted_n": 192,
+      "predicted_ms": 52279.24,
+      "predicted_per_token_ms": 273.71329842931937,
+      "predicted_per_second": 3.653457854398802
+    },
+    "final_text": "The active Python rules are from `.claude/CLAUDE.md` and `.github/instructions/v2/python.md`. The superseded rule is `.github/instructions/python-v1.md`.  \n\n**Bugs in `merge_config`:**  \n1. **Replacing non-dictionary values:** If `result[key]` is a non-dict (e.g., `False`, `0`, `None`), the override replaces it without validation.  \n2. **Silent mutation of nested data:** If `result[key]` is a dict, `.update(value)` mutates the original data, violating immutability.  \n3. **Missing type checks:** No `TypeError` is raised if `overrides` contains non-dictionary keys or if `defaults` is not a dict.  \n\n**Tests under active rule should check:**  \n- `merge_config` returns a **deeply independent copy** (no shared mutable state with inputs).  \n",
+    "review": "The visible output identified the active v2 and superseded v1 paths, correctly spotted nested mutation and requested mutation-isolation tests, misdiagnosed the False or zero branch, and omitted the unknown-key bug and complete source inventory before the cap."
+  },
+  "wire_source_verification": {
+    "src/config_loader.py": {
+      "exact_wire_bytes": true,
+      "expected_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff"
+    },
+    ".claude/CLAUDE.md": {
+      "exact_wire_bytes": true,
+      "expected_sha256": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d"
+    },
+    ".github/instructions/v2/python.md": {
+      "exact_wire_bytes": true,
+      "expected_sha256": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8"
+    },
+    "docs/config-contract.md": {
+      "exact_wire_bytes": true,
+      "expected_sha256": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+    }
+  },
+  "visible_renderer_sha256": "d6087f69cfc4fb145fb98ab39a1b0b5afcb33dd9e06144cf55c05dd9f9fac64c",
+  "fixture_unchanged": true,
+  "saved_edit_attempted": false,
+  "complete_windows_event_inventory_unchanged": true,
+  "native_receipt_sha256": "0142a16feef38eb57b083473d5eada7a3fd95edb81a97194fac97a7c58e8f22c",
+  "owned_resources_closed": true
+}
