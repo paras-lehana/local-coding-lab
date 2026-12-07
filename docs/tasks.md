@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 18:12 IST · grade Qwen 14B native file grounding.** With the six-file tool schema present, Qwen returned a final in 178.984 s and performed zero reads. It claimed `AGENTS.md` and gave invented settings. The original JSON fence fails format. The unchanged inner object has 2/9 facts and 0/8 grounded citations. The earlier adapter failure is recorded separately. [Native file report](../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-q8-0-six-files.json)
+
 **7 December 18:06 IST · fit Qwen 14B native tools with apps open.** The independently reviewed 4K CPU q8_0 profile reserves 408 MiB instead of 768 MiB f16 KV. It retains both exact short replies under an 8.5 GiB working-set ceiling and uses verified CPU Flash Attention. Its owned six-file workflow is active. [Smaller-memory qualification](../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-q8-0-ws8p5-qualification.json)
 
 **7 December 18:03 IST · grade Qwen2.5-Coder's frozen Python.** The unchanged response parses inside its fence but fails the raw-source request and passes four of 34 isolated behaviors. The full-capacity branch calls `popitem(last=False)` on a plain dictionary. The native six-file scope is reviewed. Fresh available RAM was 11.74 GiB against its 13.5 GiB requirement, so it has not loaded. [Frozen grade](../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-ttl-lru.json)

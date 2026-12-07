@@ -21,7 +21,11 @@ Available RAM after isolated grading briefly fell below the original six-file pr
 
 ## Frozen Python result
 
-The untreated TTL/LRU question uses **181 input tokens**. Qwen emits **312 output tokens** in **174.594 s**, averaging **2.13 tok/s** in native decode. Its Python fence fails the requested raw-source format. The unchanged body parses and passes **4/34** isolated checks. It stores expiry in a plain `dict`, then tries `popitem(last=False)` on that dictionary after evicting from the value store. This raises `TypeError` and can leave a stale expiry record. Replacing an existing key can also evict an unrelated entry or preserve the key's old recency. [Original output and frozen grade](../../../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-ttl-lru.json)
+The unchanged TTL/LRU question uses **181 input tokens**. Qwen emits **312 output tokens** in **174.594 s**, averaging **2.13 tok/s** in native decode. Its Python fence fails the requested raw-source format. The unchanged body parses and passes **4/34** isolated checks. It stores expiry in a plain `dict`, then tries `popitem(last=False)` on that dictionary after evicting from the value store. This raises `TypeError` and can leave a stale expiry record. Replacing an existing key can also evict an unrelated entry or preserve the key's old recency. [Original output and frozen grade](../../../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-ttl-lru.json)
+
+## Native linked-file result
+
+The 4K CPU q8_0 run offered `read_file` using the existing six-file benchmark. Qwen delivered one final in **178.984 s** from **496 input tokens**. It made zero calls and claimed to have read `AGENTS.md`. The original fence fails raw JSON. The unchanged inner object earns **2/9 facts and 0/8 grounded citations**. It gets the no-delete boolean and null API key right. It invents the service name, URL, settings and Hindi text. The first infrastructure attempt stopped before any inference request due to an adapter module-check signature mismatch. The corrected attempt kept the same native arguments and supplies the measured result. [Original delivery and graded response](../../../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-q8-0-six-files.json)
 
 ## Checklist and next comparisons
 
@@ -29,7 +33,7 @@ The untreated TTL/LRU question uses **181 input tokens**. Qwen emits **312 outpu
 |---|---|
 | Provenance and smoke | **Verified.** Full Q4 SHA, native CPU module inventory, short English and Hindi literals and closed Job. |
 | Coding accuracy | **Partial.** Frozen TTL/LRU passes 4/34. Follow with the other Python, TypeScript, SQL and two-file tasks under comparable settings. |
-| Linked instructions and IDE | **Running.** The q8_0 six-file run uses the same synthetic sources as Qwen4 and the compact candidates. Verify real `read_file` returns, exact citations, missing-data abstention and inventory. Test normal Continue and saved edit independently. |
+| Linked instructions and IDE | **Partial.** Native auto-tool use returned zero files and an ungrounded inventory. An explicit first-tool control and a normal Continue attachment and saved-edit test remain queued. |
 | Context and precision | **Queued.** Start with actual 1K input, matched f16 and q8_0, then grow occupied input. Q6_K and mixed placement each need their own storage and runtime qualification. |
 | Coding specialization | **Queued.** Replay the 7B FIM insertion with the exact verified marker format and unchanged isolated grader. |
 | Current decision | **Measurement only.** Qwen4 stays ahead on published instruction-heavy and coding results. This 14B control must demonstrate better grounded or executable output before changing the selection. |

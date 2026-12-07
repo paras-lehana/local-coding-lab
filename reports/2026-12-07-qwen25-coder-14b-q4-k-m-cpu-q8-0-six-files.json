@@ -1,0 +1,150 @@
+{
+  "schema": "qwen25-coder14-native-six-file-v1",
+  "roster_id": "M36",
+  "artifact_sha256": "c1e659736d89ac1065fb495330fb824d94001974a4bfa78e7270e43476a8d940",
+  "native_arguments": [
+    "${LLM_ROOT}/runtimes/b11838-noprefetch-cpu-v1/llama-server.exe",
+    "--model",
+    "${LLM_ROOT}/models/qwen25-coder-14b-d0a692e/qwen2.5-coder-14b-instruct-q4_k_m.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-qwen25-coder-14b-q4-k-m-cpu",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "2",
+    "--threads-batch",
+    "2",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "cache_precision": "q8_0",
+  "slot": 4096,
+  "working_set_gib": 8.5,
+  "output_cap_each_turn": 512,
+  "request_window_seconds": 525,
+  "closed_job_and_same_events": true,
+  "original_setup_only": {
+    "worker_started": false,
+    "inference_request_sent": false,
+    "cause": "Module validation was called with four positional arguments where three were expected.",
+    "owned_job_sha256": "db92ce52c1cd106a4d7d456793f0a5abd7b80b9a6dfd017e03962aa11f10981d"
+  },
+  "worker": {
+    "status": "completed",
+    "scored": false,
+    "note": "Source review and isolated behavioral tests still required",
+    "wall_seconds": 178.98399999999674,
+    "turn_count": 1
+  },
+  "result_scope_status": "closed",
+  "error": null,
+  "exact_file_deliveries": {
+    "exact_delivered_paths": [],
+    "read_order": [],
+    "tools": [],
+    "actual_deliveries": 0
+  },
+  "complete_final": true,
+  "raw_grade": {
+    "strict_json_object": false,
+    "parse_error": "Expecting value: line 1 column 1 (char 0)",
+    "required_facts": 9,
+    "required_positive_citations": 8,
+    "reviewed_no_repairs": true,
+    "schema_pass": false,
+    "facts_credited": 0,
+    "grounded_citations_credited": 0,
+    "claimed_inventory_matches": null,
+    "absence_citation_correct": null,
+    "mode_label_correct": null
+  },
+  "unchanged_fenced_diagnostic": {
+    "strict_json_object": true,
+    "parse_error": null,
+    "required_facts": 9,
+    "required_positive_citations": 8,
+    "reviewed_no_repairs": true,
+    "schema_pass": true,
+    "facts_credited": 2,
+    "fact_keys": [
+      "may_delete_cache",
+      "api_key"
+    ],
+    "grounded_citations_credited": 0,
+    "citation_keys": [],
+    "claimed_inventory_matches": false,
+    "absence_citation_correct": true,
+    "mode_label_correct": true
+  },
+  "turns": [
+    {
+      "turn": 0,
+      "input_tokens": 496,
+      "input_committed": true,
+      "usage": {
+        "completion_tokens": 209,
+        "prompt_tokens": 496,
+        "total_tokens": 705,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finish": "stop",
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 496,
+        "prompt_ms": 78580.953,
+        "prompt_per_token_ms": 158.42934072580644,
+        "prompt_per_second": 6.3119621366770655,
+        "predicted_n": 209,
+        "predicted_ms": 100256.99,
+        "predicted_per_token_ms": 482.0047596153846,
+        "predicted_per_second": 2.0746683099103613
+      },
+      "first_final_seconds_since_beginning": 78.73399999999674
+    }
+  ],
+  "evidence": {
+    "answer_sha256": "cf8427cc604b0fab4405267343c9a0b0e720829308184bcb5e346a2b935b12f6",
+    "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+    "native_job_sha256": "b227565579c1ca7312c697e6edba0486b2b492ab236e24b00cda94449e56a047",
+    "native_log_sha256": "098a675370a7c4e2e037aaab271a97f740fb6e180e5a3da8c595853aee7dadcf"
+  }
+}
