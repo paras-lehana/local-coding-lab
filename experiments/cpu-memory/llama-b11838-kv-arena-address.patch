@@ -1,0 +1,23 @@
+diff --git a/src/llama-kv-cache.cpp b/src/llama-kv-cache.cpp
+--- a/src/llama-kv-cache.cpp
++++ b/src/llama-kv-cache.cpp
+@@ -9,6 +9,7 @@
+ #include <cassert>
+ #include <cmath>
+ #include <cstring>
++#include <cstdlib>
+ #include <limits>
+ #include <map>
+ #include <stdexcept>
+@@ -293,3 +294,11 @@ llama_kv_cache::llama_kv_cache(
+         ggml_backend_buffer_clear(buf, 0);
++        const char * trace_kv = std::getenv("LLAMA_LAB_KV_RESIDENCY");
++        const size_t buffer_bytes = ggml_backend_buffer_get_size(buf);
++        if (trace_kv && std::strcmp(trace_kv, "1") == 0 && buffer_bytes > 0 && ggml_backend_buffer_is_host(buf)) {
++            LLAMA_LOG_INFO("lab_kv_residency: name=%s base=%p bytes=%zu\n",
++                    ggml_backend_buffer_name(buf),
++                    ggml_backend_buffer_get_base(buf),
++                    buffer_bytes);
++        }
+         ctxs_bufs.emplace_back(std::move(ctx), buf);
+     }

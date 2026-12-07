@@ -51,6 +51,10 @@ Both fresh Windows Jobs use the same 4K slot, 64-token batches, CPU Flash Attent
 
 The q8_0 representation saves **360 MiB**, or **46.9%** of the allocated cache. The f16 run is quicker on the cold and edited prompts in this pair. Larger input and repeated timing observations remain open.
 
+## Normal VS Code Continue
+
+VS Code 1.149.0 with Continue 2.0.0 sends **461 tokens** for the greeting and receives exact `READY` in **77.559 s**. The direct short request took **6.094 s** with 36 input tokens on the same q8_0 native settings. Continue then sends **943 tokens** with four exact attachments, including `.claude/CLAUDE.md` and `.github/instructions/v2/python.md`. Its first visible source text arrives at **171.469 s**. The owned recorder closes the request during generation at **393.281 s**, leaving the full answer and inventory unscored. The visible text identifies both instruction paths, the dropped unknown keys and the mutable nested data. It reverses what the `False` and `0` branch does and what the contract requires. The task requests analysis only and saves no edit. [VS Code wire evidence](../../../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-normal-continue.json)
+
 ## Checklist and next comparisons
 
 | Area | Status |
@@ -62,5 +66,5 @@ The q8_0 representation saves **360 MiB**, or **46.9%** of the allocated cache. 
 | Context and memory | **Partial.** 2K q8_0 shows actual 1K prefix reuse and exact `UNKNOWN`, with three incomplete source turns. At 4K and higher residency, q8_0 completes all four and preserves every fact and citation inside the original fences. Larger actual inputs remain open. |
 | Precision and useful tuning | **Partial.** Matched 4K f16 and q8_0 preserve the same graded values and citations at 1,039 occupied tokens. Tested effort labels render identically. Q6_K and mixed placement need their own qualification. |
 | Advertised strengths | **Partial.** The Hindi path and code specialization screen are measured. Native vision and image generation are unsupported by the text-only checkpoint. Replay the 7B FIM insertion with verified marker IDs and the unchanged isolated grader. |
-| Live VS Code | **Prepared.** The owned Continue profile and exact four-file fixture are ready. Editor greeting, attachments, authored edit and freshness remain open. |
+| Live VS Code | **Partial.** The owned Continue greeting and exact attachment delivery passed. Source analysis contains a falsy-value error and has no terminal response. Saved edit, freshness and Copilot remain open. |
 | Decision and reproducibility | **Measurement only.** Qwen4 stays ahead on published instruction-heavy and coding cases. The installed Q4 is a useful smaller comparison profile. Exact launch and runtime receipts are linked. |

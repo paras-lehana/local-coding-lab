@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 19:05 IST · verify Qwen 14B in ordinary Continue.** Exact `READY` in 77.559 s from 461 tokens. The 943-token question delivers four byte-exact attachments. Visible source text starts at 171.469 s. The recorder closes it at 393.281 s during the test discussion. Its reply names the rules but reverses the falsy contract. The reviewed raw fill-in-the-middle comparison is now armed. [Owned editor receipt](../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-normal-continue.json)
+
 **7 December 18:54 IST · close Qwen 14B's matched 4K cache comparison.** f16 and q8_0 recover the same facts, exact citations and edited value in their unchanged fenced replies. f16 reserves 768 MiB and q8_0 reserves 408 MiB. The f16 run completes the cold reply 30.000 s earlier and the edited reply 16.000 s earlier. The isolated VS Code session is opened for the next Qwen check. [Matched model comparison](tasks/2026-12-07-qwen25-coder14/qwen25-coder-14b-q4.md#matched-f16-and-q8_0-at-4k)
 
 **7 December 18:51 IST · verify supplied-source quality at 4K.** Qwen 14B q8_0 completes all three source answers and the omission case. The three original JSON fences fail the format requirement, while their unchanged bodies recover every fact and citation, including the edited field. The matched f16 run is active. Prepare the earlier 7B raw FIM insertion for the new weight and preserve the actual token-marker proof. [4K q8_0 results](../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4096-context1k-q8-0.json)

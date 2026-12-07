@@ -1,0 +1,224 @@
+{
+  "schema": "qwen25-coder14-normal-continue-v1",
+  "roster_id": "M36",
+  "editor": "VS Code 1.149.0 and Continue 2.0.0",
+  "native_options": [
+    "${LLM_ROOT}/runtimes/b11838-noprefetch-cpu-v1/llama-server.exe",
+    "--model",
+    "${LLM_ROOT}/models/qwen25-coder-14b-d0a692e/qwen2.5-coder-14b-instruct-q4_k_m.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-qwen25-coder-14b-q4-k-m-cpu",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "2",
+    "--threads-batch",
+    "2",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "weight_sha256": "c1e659736d89ac1065fb495330fb824d94001974a4bfa78e7270e43476a8d940",
+  "context": 4096,
+  "output_cap": 512,
+  "startup_to_ready_seconds": 6.0939999999973224,
+  "greeting": {
+    "complete_wire": true,
+    "wire_sampling": {
+      "temperature": 0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0,
+      "seed": 73
+    },
+    "request_index": 1,
+    "endpoint": "owned loopback recorder",
+    "model": "lab-qwen25-coder-14b-q4-k-m-cpu",
+    "max_output_tokens": 512,
+    "reasoning_budget_tokens": null,
+    "request_roles": [
+      "system",
+      "user"
+    ],
+    "request_body_bytes": 2473,
+    "request_sha256": "dc77600db46821e77a5fa4dafd8c6d2597812e77769ca1a481fba07d1d8243ec",
+    "response_sha256": "6cdc593eb76dec344cbab7a56ee2fabc1a4b38340336c01aae47e0b2d2919406",
+    "recorder_receipt_sha256": "fb9e18df3e9a30b236025ee99569ba0e443afd9a07010693f98f9cf8768fa7a2",
+    "wire_seconds": 77.558772,
+    "first_visible_sse_seconds": 77.07800000000134,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 461,
+      "total_tokens": 463,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 461,
+      "prompt_ms": 76970.797,
+      "prompt_per_token_ms": 166.96485249457703,
+      "prompt_per_second": 5.989284481489777,
+      "predicted_n": 2,
+      "predicted_ms": 483.115,
+      "predicted_per_token_ms": 483.115,
+      "predicted_per_second": 2.0699005412789915
+    },
+    "final_text": "READY",
+    "exact_ready": true
+  },
+  "source_turn": {
+    "request_index": 3,
+    "request_sha256": "96c6ab15260f22080487251858cf644b9f24d3b433de41c1662fc73db2a80351",
+    "http": 200,
+    "transport_status": "forwarding-incomplete",
+    "response_bytes": 95164,
+    "wire_seconds": 393.2809999999954,
+    "cancellation_reason": "owned-recorder-stop",
+    "complete_wire": false,
+    "finish_reason": null,
+    "wire_sampling": {
+      "temperature": 0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0,
+      "seed": 73
+    },
+    "visible_preview": "**Active and Superseded Rules:**\n\n- **Active Rule:** `.github/instructions/v2/python.md`\n- **Superseded Rule:** `.github/instructions/python-v1.md`\n\n**Bugs in `merge_config`:**\n\n1. **Handling of `False` and `0`:**\n   - **Issue:** The function currently replaces default values with `False` or `0` from overrides, which violates the contract that these values should not replace defaults.\n   - **Example:** If `defaults = {'key': 1}` and `overrides = {'key': 0}`, the result will be `{'key': 0}`, which is incorrect.\n\n2. **Unknown Override Keys:**\n   - **Issue:** The function does not preserve unknown override keys, which should survive according to the contract.\n   - **Example:** If `defaults = {}` and `overrides = {'new_key': 'value'}`, the result will be `{}`, which is incorrect.\n\n3. **Ownership of Nested Data:**\n   - **Issue:** The function does not ensure that the result shares no mutable dictionary or list with either argument, even under nested structures.\n   - **Example:** If `defaults = {'nested': {'key': 'value'}}` and `overrides = {'nested': {'new_key': 'new_value'}}`, the nested dictionary in the result may still reference the original dictionary, violating the contract.\n\n**Tests to Check Under the Active Rule:**\n\n- **Value Correctness:** Ensure that the merged configuration correctly reflects the intended behavior as per the contract.\n- **Mutation Isolation:** Verify that neither the default nor the override dictionaries are mutated during the merge process.\n- **Preservation of Unknown Keys:** Confirm that unknown keys in the overrides are",
+    "incomplete_response_sha256": "35e77963e4790356f2687f6c43f70d3084bf5d51137b5a1395e1c2a3d37830ff",
+    "first_visible_sse_seconds": 171.46899999999732,
+    "manual_review": {
+      "response_sha256": "35e77963e4790356f2687f6c43f70d3084bf5d51137b5a1395e1c2a3d37830ff",
+      "terminal_sse_received": false,
+      "completed_source_score": null,
+      "visible_partial_observations": {
+        "active_and_superseded_paths_exact": true,
+        "false_and_zero_contract_correct": false,
+        "existing_false_and_zero_code_behavior_correct": false,
+        "unknown_override_keys_should_survive": true,
+        "nested_result_must_be_independent": true,
+        "mentions_value_and_mutation_tests": true,
+        "complete_inventory_present": false
+      },
+      "review": "The reply identifies both rule paths and the loss of unknown keys. It notices shared nested dictionaries. It states that the current code replaces defaults with 0 and False, then says the contract forbids these replacements. The fixture's truthiness branch suppresses those replacements. The contract requires them. The question also asked for concrete test assertions and a received-source inventory. The stream stops during test recommendations, before an inventory. No edit was requested or saved."
+    }
+  },
+  "exact_attachments": {
+    "src/config_loader.py": {
+      "expected_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+      "exact_wire_bytes": true
+    },
+    ".claude/CLAUDE.md": {
+      "expected_sha256": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+      "exact_wire_bytes": true
+    },
+    ".github/instructions/v2/python.md": {
+      "expected_sha256": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+      "exact_wire_bytes": true
+    },
+    "docs/config-contract.md": {
+      "expected_sha256": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235",
+      "exact_wire_bytes": true
+    }
+  },
+  "transport": [
+    {
+      "request_index": 1,
+      "request_sha256": "dc77600db46821e77a5fa4dafd8c6d2597812e77769ca1a481fba07d1d8243ec",
+      "http": 200,
+      "transport_status": "forwarded-complete",
+      "response_bytes": 1398,
+      "wire_seconds": 77.56300000000192,
+      "cancellation_reason": null
+    },
+    {
+      "request_index": 2,
+      "request_sha256": "92f20cd5ff9d82d5bccecf85fa304c4da8b1f47ed12d4020ea0fba22b9cc933f",
+      "http": 200,
+      "transport_status": "forwarded-complete",
+      "response_bytes": 2997,
+      "wire_seconds": 17.89100000000326,
+      "cancellation_reason": null
+    },
+    {
+      "request_index": 3,
+      "request_sha256": "96c6ab15260f22080487251858cf644b9f24d3b433de41c1662fc73db2a80351",
+      "http": 200,
+      "transport_status": "forwarding-incomplete",
+      "response_bytes": 95164,
+      "wire_seconds": 393.2809999999954,
+      "cancellation_reason": "owned-recorder-stop"
+    }
+  ],
+  "admissions": [
+    {
+      "input_tokens": 461,
+      "output_cap": 512,
+      "capacity": 4096,
+      "allowed": true
+    },
+    {
+      "input_tokens": 94,
+      "output_cap": 16,
+      "capacity": 4096,
+      "allowed": true
+    },
+    {
+      "input_tokens": 943,
+      "output_cap": 512,
+      "capacity": 4096,
+      "allowed": true
+    }
+  ],
+  "resources": {
+    "minimum_available_ram_gib": 4.013496398925781,
+    "peak_process_working_set_gib": 8.437782287597656,
+    "working_set_cap_gib": 8.5,
+    "cpu_kv_mib": [
+      408.0
+    ]
+  },
+  "saved_file_differences": {},
+  "saved_edit_tested": false,
+  "owned_window_and_job_closed": true,
+  "windows_events_unchanged": true,
+  "native_receipt_sha256": "e4afe46673890dad26766e694ea747efc7ef18fe5082f87d314c69528e252bf4"
+}

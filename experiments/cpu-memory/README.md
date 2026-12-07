@@ -6,6 +6,17 @@
 
 For a model trial, pass the already verified process handle and the CPU KV ranges reported by a separately instrumented backend. Compare readiness, cold prompt, exact repeat, middle edit and omitted history. The sampled page total includes any adjacent allocations sharing a boundary page. Native KV allocation, active slot tokens, and full process working set remain separate counters. Keep virtual addresses and raw logs in local evidence. The control has no model measurements.
 
+### First live measurement
+
+Use a separate CPU build from the pinned source `4231b23dc2c46661d01157aac5245bdcf03ce4b1`. Keep the existing no-prefetch patch and apply the arena log patch. The opt-in environment `LLAMA_LAB_KV_RESIDENCY=1` emits a host buffer's base and exact size after `ggml_backend_buffer_clear`. Use the existing owned, dynamically verified CPU runtime as the uninstrumented control. Keep all edited binaries and raw addresses outside production and public artifacts. The patch passed an apply check against the pinned tree. The instrumented build and live test remain pending. [Patch](llama-b11838-kv-arena-address.patch) · [Pinned KV allocator](https://github.com/ggml-org/llama.cpp/blob/4231b23dc2c46661d01157aac5245bdcf03ce4b1/src/llama-kv-cache.cpp#L281-L304)
+
+1. Qualify the instrumentation first with a small installed text model and one 4K slot. Confirm loader identity, exact arena count and bytes, CPU-only placement and a healthy normal server response. Compare the original and instrumented reply, native token counts and effective launch settings.
+2. Query only the process already verified by the Windows Job. Sample named arenas when the server first becomes ready, then after distinct 1K and 3K occupied inputs at the same 4K capacity. Repeat an exact prefix, change one marker in the middle, and submit the omission control. Record sampled available RAM, process working set, private commit, allocated arena bytes, occupied and reused native tokens, and resident-page bytes separately.
+3. Add a capacity-only arm at 8K with the unchanged 1K request. Run f16 and q8_0 at the same placement and perform the same checks. Prefer separate cold starts, and retain misses against the current RAM admission floor. Do not trim another process's working set to force a result.
+4. Publish arena sizes, sampled page counts and hashes, without addresses. Report the ready-to-populated change and the occupancy-to-capacity difference separately. Treat page counts as snapshots. Initialization can touch the entire arena before any prompt, and Windows can evict pages while the model runs. Sampling adds work, so use the uninstrumented run for headline latency comparisons.
+
+The same approach applies to a recurrent or sliding-window runtime only after identifying each separate buffer and checking that its native counters describe that range. Do not combine logical state snapshots, CPU resident pages and GPU allocations into one growth figure.
+
 **Harmless validation completed, 3 December2026; no model stage has run.**
 It is intended for short tokenizer/metadata and dry-allocation commands before
 a separate CPU model qualification.
