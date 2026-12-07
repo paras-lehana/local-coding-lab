@@ -1,0 +1,355 @@
+{
+  "schema": "olmo3-think-iq4xs-cpu2k-inline1k-preclosed-v1",
+  "roster_id": "M48",
+  "model": "lab-olmo3-7b-think-iq4-xs-cpu-2k",
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "context_slot": 2048,
+  "actual_input_target": 1024,
+  "output_cap": 256,
+  "working_set_ceiling_gib": 5.5,
+  "kv_device": "CPU",
+  "delivery": "inline supplied context",
+  "arm": "swa-checkpoints2",
+  "cache_type_k": "f16",
+  "cache_type_v": "f16",
+  "flash_attention": "off",
+  "swa_full": false,
+  "context_checkpoints": 2,
+  "prompt_reprocessing_events": 1,
+  "checkpoint_restore_events": 1,
+  "recorded_checkpoint_creations": [
+    {
+      "pos_min": 0,
+      "pos_max": 63,
+      "tokens": 64,
+      "mib": 24.001
+    },
+    {
+      "pos_min": 0,
+      "pos_max": 998,
+      "tokens": 999,
+      "mib": 374.637
+    },
+    {
+      "pos_min": 0,
+      "pos_max": 1010,
+      "tokens": 1011,
+      "mib": 379.137
+    },
+    {
+      "pos_min": 0,
+      "pos_max": 1009,
+      "tokens": 1010,
+      "mib": 378.762
+    },
+    {
+      "pos_min": 0,
+      "pos_max": 1010,
+      "tokens": 1011,
+      "mib": 379.137
+    },
+    {
+      "pos_min": 0,
+      "pos_max": 63,
+      "tokens": 64,
+      "mib": 24.001
+    },
+    {
+      "pos_min": 0,
+      "pos_max": 998,
+      "tokens": 999,
+      "mib": 374.637
+    },
+    {
+      "pos_min": 0,
+      "pos_max": 1010,
+      "tokens": 1011,
+      "mib": 379.137
+    },
+    {
+      "pos_min": 0,
+      "pos_max": 63,
+      "tokens": 64,
+      "mib": 24.001
+    },
+    {
+      "pos_min": 0,
+      "pos_max": 106,
+      "tokens": 107,
+      "mib": 40.127
+    },
+    {
+      "pos_min": 0,
+      "pos_max": 118,
+      "tokens": 119,
+      "mib": 44.627
+    }
+  ],
+  "peak_working_set_gib": 5.322242736816406,
+  "peak_private_gib": 1.8562164306640625,
+  "minimum_host_ram_gib": 8.590824127197266,
+  "cache_allocations": [
+    {
+      "type": "non-SWA",
+      "cells": 2048,
+      "mib": 256.0
+    },
+    {
+      "type": "SWA",
+      "cells": 2048,
+      "mib": 768.0
+    }
+  ],
+  "native_receipt_sha256": "b845b748e55ca5e508fbf14a5cebe715046b934d8e81c13eb4ffe9c22e37308b",
+  "rubric_sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8",
+  "calibration_sha256": "a58f30dbe89681b6604c1f7f7d915e0ce8552013a7e824a599e3be6bd5d77fb0",
+  "owned_job_closed": true,
+  "proof_scope": "Logical occupied and reused tokens; physical KV page residency not isolated.",
+  "cases": [
+    {
+      "case": "cold",
+      "status": "body-received",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 148,
+        "prompt_tokens": 1015,
+        "total_tokens": 1163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1015,
+        "prompt_ms": 93812.704,
+        "prompt_per_token_ms": 92.42630935960591,
+        "prompt_per_second": 10.819430170139858,
+        "predicted_n": 148,
+        "predicted_ms": 38265.029,
+        "predicted_per_token_ms": 260.30631972789115,
+        "predicted_per_second": 3.8416278215809005
+      },
+      "wire": {
+        "wall_seconds": 132.125,
+        "finish_reason": "stop",
+        "first_event_seconds": 93.85900000000402,
+        "first_content_seconds": 93.85900000000402,
+        "error": null
+      },
+      "response_sha256": "3eff610955c1be48f3615e12434485de3cc83c5a21cf0cc1466a81bc8e89ec87",
+      "request_sha256": "779b250a3769e173af80e39168edda37f843d6a215ad6b6719b7f460db196e32",
+      "input_tokens_preflight": 1015,
+      "strict_grade": {
+        "strict_json": false,
+        "strict_schema": null,
+        "facts7": null,
+        "source_mappings6": null,
+        "middle_refresh": null
+      },
+      "fenced_diagnostic": {
+        "rule": "Only the exact inner JSON was parsed. No value or citation was repaired.",
+        "grade": {
+          "strict_json": true,
+          "strict_schema": true,
+          "facts7": 7,
+          "facts_by_key": {
+            "service": true,
+            "healthPath": true,
+            "region": true,
+            "retryLimit": true,
+            "enabled": true,
+            "archiveTag": true,
+            "apiKey": true
+          },
+          "source_mappings6": 6,
+          "source_mappings_by_key": {
+            "service": true,
+            "healthPath": true,
+            "region": true,
+            "retryLimit": true,
+            "enabled": true,
+            "archiveTag": true
+          },
+          "middle_refresh": null
+        },
+        "counts_toward_raw_grade": false
+      }
+    },
+    {
+      "case": "repeat",
+      "status": "body-received",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 160,
+        "prompt_tokens": 1015,
+        "total_tokens": 1175,
+        "prompt_tokens_details": {
+          "cached_tokens": 1010
+        }
+      },
+      "timings": {
+        "cache_n": 1010,
+        "prompt_n": 5,
+        "prompt_ms": 1301.914,
+        "prompt_per_token_ms": 260.3828,
+        "prompt_per_second": 3.8404994492723787,
+        "predicted_n": 160,
+        "predicted_ms": 41457.415,
+        "predicted_per_token_ms": 260.73845911949684,
+        "predicted_per_second": 3.835260833315343
+      },
+      "wire": {
+        "wall_seconds": 42.82800000000134,
+        "finish_reason": "stop",
+        "first_event_seconds": 1.3590000000040163,
+        "first_content_seconds": 1.375,
+        "error": null
+      },
+      "response_sha256": "b528794f687a4f1ac432b2ec64c7772fd44f8247bd8926fd54d1b2e17c3627be",
+      "request_sha256": "ec47187c1f34916cafb1ce2aff92a8bd4f78a5ae623311e9748c598e1258b82c",
+      "input_tokens_preflight": 1015,
+      "strict_grade": {
+        "strict_json": false,
+        "strict_schema": null,
+        "facts7": null,
+        "source_mappings6": null,
+        "middle_refresh": null
+      },
+      "fenced_diagnostic": {
+        "rule": "Only the exact inner JSON was parsed. No value or citation was repaired.",
+        "grade": {
+          "strict_json": true,
+          "strict_schema": true,
+          "facts7": 7,
+          "facts_by_key": {
+            "service": true,
+            "healthPath": true,
+            "region": true,
+            "retryLimit": true,
+            "enabled": true,
+            "archiveTag": true,
+            "apiKey": true
+          },
+          "source_mappings6": 0,
+          "source_mappings_by_key": {
+            "service": false,
+            "healthPath": false,
+            "region": false,
+            "retryLimit": false,
+            "enabled": false,
+            "archiveTag": false
+          },
+          "middle_refresh": null
+        },
+        "counts_toward_raw_grade": false
+      }
+    },
+    {
+      "case": "middle-edit",
+      "status": "body-received",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 161,
+        "prompt_tokens": 1015,
+        "total_tokens": 1176,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1015,
+        "prompt_ms": 93062.672,
+        "prompt_per_token_ms": 91.68736157635469,
+        "prompt_per_second": 10.90662859970322,
+        "predicted_n": 161,
+        "predicted_ms": 42521.708,
+        "predicted_per_token_ms": 265.760675,
+        "predicted_per_second": 3.7627839408520467
+      },
+      "wire": {
+        "wall_seconds": 135.625,
+        "finish_reason": "stop",
+        "first_event_seconds": 93.10900000000402,
+        "first_content_seconds": 93.10900000000402,
+        "error": null
+      },
+      "response_sha256": "3f7661606f5384151ca136e775467b229cf3f15f4e21a2b717642978dfb3fd9f",
+      "request_sha256": "9f92dfeaaf3b0d91a5c237af16df6d05f11354b6af735dd47226a30b71954701",
+      "input_tokens_preflight": 1015,
+      "strict_grade": {
+        "strict_json": false,
+        "strict_schema": null,
+        "facts7": null,
+        "source_mappings6": null,
+        "middle_refresh": null
+      },
+      "fenced_diagnostic": {
+        "rule": "Only the exact inner JSON was parsed. No value or citation was repaired.",
+        "grade": {
+          "strict_json": true,
+          "strict_schema": true,
+          "facts7": 7,
+          "facts_by_key": {
+            "service": true,
+            "healthPath": true,
+            "region": true,
+            "retryLimit": true,
+            "enabled": true,
+            "archiveTag": true,
+            "apiKey": true
+          },
+          "source_mappings6": 0,
+          "source_mappings_by_key": {
+            "service": false,
+            "healthPath": false,
+            "region": false,
+            "retryLimit": false,
+            "enabled": false,
+            "archiveTag": false
+          },
+          "middle_refresh": true
+        },
+        "counts_toward_raw_grade": false
+      }
+    },
+    {
+      "case": "omitted-history",
+      "status": "body-received",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 123,
+        "total_tokens": 125,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 123,
+        "prompt_ms": 12133.833,
+        "prompt_per_token_ms": 98.6490487804878,
+        "prompt_per_second": 10.136945184592534,
+        "predicted_n": 2,
+        "predicted_ms": 226.202,
+        "predicted_per_token_ms": 226.202,
+        "predicted_per_second": 4.4208274020565685
+      },
+      "wire": {
+        "wall_seconds": 12.421999999998661,
+        "finish_reason": "stop",
+        "first_event_seconds": 12.18699999999808,
+        "first_content_seconds": 12.18699999999808,
+        "error": null
+      },
+      "response_sha256": "88df8e1b96c55fd6d4bb2399384ec8de5bdadf200e7546d18d594453e050feee",
+      "request_sha256": "763363e8f6768613b39cd775a45facd85e23e39fe88f0b9df0ba64ebb30aec8f",
+      "input_tokens_preflight": 123,
+      "strict_grade": {
+        "omitted_unknown_exact": true
+      },
+      "fenced_diagnostic": null
+    }
+  ]
+}

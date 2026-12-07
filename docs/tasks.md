@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 13:39 IST · record Olmo checkpoint behavior.** The identical repeat restored 1,010 of 1,015 input tokens and first text arrived after 1.375 s. The middle edit reprocessed the prompt again. Peak resident memory was 5.32 GiB. The next separately scoped file adapter tests the publisher's manual function message format. [Checkpoint measurement](../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-1k-context-swa-checkpoints2.json)
+
 **7 December 13:33 IST · full SWA recovers repeat reuse.** The exact Olmo repeat reuses 1,014 input tokens and the middle edit reuses 443. The freshly edited typed value is correct inside the fenced output. Process residency and native allocation stayed at approximately 4.58 GiB and 1,024 MiB at 2K. The two-checkpoint comparison started under the original f16 recipe. [SWA replay](../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-1k-context-swa-full.json)
 
 **7 December 13:28 IST · Olmo cache reuse and exact citations.** Cold and middle-edit passed seven typed facts inside a fence and failed exact citation paths. The identical repeat reprocessed its input and timed out. The omission control returned `UNKNOWN`. Full SWA now runs with the same prompt, f16 allocation policy and case deadlines. [Baseline replay and cache events](../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-1k-context.json)
