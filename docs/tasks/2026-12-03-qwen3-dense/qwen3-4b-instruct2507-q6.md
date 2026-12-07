@@ -1,5 +1,7 @@
 # Qwen3-4B-Instruct-2507 Q6: strong supplied-context recall, unreliable coding
 
+**7 December storage disposition.** This exact inactive Q6 file was retired for the dense 14B trial. All original results and the verified reacquisition pin are retained. [Exact retirement](../../../reports/2026-12-07-dense14b-exact-storage-rotation.json)
+
 ## GPU10, CPU KV and actual Continue,4December
 
 **Decision: do not promote this model for autonomous coding.** The live

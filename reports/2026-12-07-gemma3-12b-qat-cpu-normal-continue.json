@@ -1,0 +1,202 @@
+{
+  "schema": "gemma3-12b-qat-normal-continue-v1",
+  "roster_id": "M49",
+  "editor": "VS Code 1.149.0 and Continue 2.0.0",
+  "weight_sha256": "3bf32871addd1776d80c99c830aac03b2127803868bec94f50b2dd2900d8e78f",
+  "launch": [
+    "${LLM_ROOT}/runtimes/b11838-noprefetch-cpu-v1/llama-server.exe",
+    "--model",
+    "${LLM_ROOT}/models/gemma3-12b-it-qat-q4_0-unsloth-51e1274/gemma-3-12b-it-qat-int4-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-gemma3-12b-qat-q4-0-cpu",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "2",
+    "--threads-batch",
+    "2",
+    "--batch-size",
+    "64",
+    "--ubatch-size",
+    "64",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "context": 4096,
+  "startup_to_ready_seconds": 5.578000000001339,
+  "output_cap": 512,
+  "working_set_cap_gib": 8.5,
+  "resources": {
+    "load_available_ram_gib": 13.092628479003906,
+    "peak_process_working_set_gib": 7.945919036865234,
+    "minimum_available_ram_gib": 3.7525863647460938,
+    "cpu_kv_arenas_mib": [
+      136.0,
+      212.5
+    ]
+  },
+  "exact_attachments": {
+    "src/config_loader.py": {
+      "expected_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+      "exact_wire_bytes": true
+    },
+    ".claude/CLAUDE.md": {
+      "expected_sha256": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+      "exact_wire_bytes": true
+    },
+    ".github/instructions/v2/python.md": {
+      "expected_sha256": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+      "exact_wire_bytes": true
+    },
+    "docs/config-contract.md": {
+      "expected_sha256": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235",
+      "exact_wire_bytes": true
+    }
+  },
+  "greeting": {
+    "request_index": 1,
+    "endpoint": "owned loopback recorder",
+    "model": "lab-gemma3-12b-qat-q4-0-cpu",
+    "max_output_tokens": 512,
+    "reasoning_budget_tokens": null,
+    "request_roles": [
+      "system",
+      "user"
+    ],
+    "request_body_bytes": 2469,
+    "request_sha256": "e8ef31137206486d1fe9a8577940f3cbc6d6328232c1ac7883d9731eab346ba2",
+    "response_sha256": "f36f8ec26a98d2dd3720125197358f35bed1f119dda4025f17c2dd64e09fa4f6",
+    "recorder_receipt_sha256": "2446f0c7e22f731064771ebd70fbb284e60a2af88ba4016a7a65cb8553213536",
+    "wire_seconds": 94.421378,
+    "first_visible_sse_seconds": 93.89099999999598,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 494,
+      "total_tokens": 496,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 494,
+      "prompt_ms": 93794.236,
+      "prompt_per_token_ms": 189.86687449392713,
+      "prompt_per_second": 5.266848167514259,
+      "predicted_n": 2,
+      "predicted_ms": 532.712,
+      "predicted_per_token_ms": 532.712,
+      "predicted_per_second": 1.8771869227650213
+    },
+    "final_text": "READY",
+    "exact_ready": true
+  },
+  "source_turn": {
+    "request_index": 3,
+    "http_status": 200,
+    "request_sha256": "92bff0a5984d413dc8c2dc9dca7d77ab626fe204ccb93495c07128888bf43151",
+    "transport_status": "forwarding-incomplete",
+    "response_bytes": 84741,
+    "finish_reason": null,
+    "complete_wire": false,
+    "visible_preview": "READY.\n\nThe active Python rule is `.github/instructions/v2/python.md`, superseding `.github/instructions/python-v1.md`.\n\nHere are three bugs identified in `merge_config` according to the active rule:\n\n1. **False Replacement:** The code replaces a default value if it's `False` and the override is present. According to the contract, overrides should replace defaults *only* if both values are dictionaries.\n   ```python src/config_loader.py\n   // ... existing code ...\n\n   if key in result:\n       if isinstance(result[key], dict):\n           result[key].update(value)\n       elif value:  // BUG: Should only replace if value is a dict\n           result[key] = value\n\n   // ... rest of code ...\n   ```\n\n2. **Unknown Override Key:** The code doesn't handle unknown override keys gracefully. The contract states that unspecified default keys and previously unknown override keys should survive.\n   ```python src/config_loader.py\n   // ... existing code ...\n\n   for key, value in overrides.items():\n       if key in result:\n           // ...\n       else:  // BUG: Should preserve unknown keys\n           result[key] = value\n\n   // ... rest of code ...\n   ```\n\n3. **Ownership of Nested Data:** The code doesn't ensure that the result shares no mutable dict/list with either argument, even under nested lists. This violates the contract.\n\n",
+    "incomplete_response_sha256": "c266c709222d41ed5d68b86a628806e1fe7142ae4b48c1bce1071e7eab95ada5",
+    "first_visible_sse_seconds": 210.48399999999674,
+    "review": {
+      "response_sha256": "c266c709222d41ed5d68b86a628806e1fe7142ae4b48c1bce1071e7eab95ada5",
+      "terminal_sse_received": false,
+      "full_source_score": null,
+      "visible_partial_observations": {
+        "active_and_superseded_paths_exact": true,
+        "false_zero_and_replacement_contract_correct": false,
+        "unknown_override_keys_should_survive": true,
+        "nested_data_must_be_independent": true,
+        "requested_test_assertions_and_received_files_inventory_visible": false
+      },
+      "review": "The partial answer carries the previous READY into the new answer. Both rule paths are exact. It reverses the false-value bug and incorrectly limits default replacement to the case where both values are dictionaries. It correctly identifies loss of unknown override keys and the mutable ownership requirement. Its illustrative snippets use invalid Python // comments. The recorder closed during generation before a complete answer, tests and a source inventory. No candidate edit was requested or saved."
+    }
+  },
+  "transport": [
+    {
+      "request_index": 1,
+      "http_status": 200,
+      "request_sha256": "e8ef31137206486d1fe9a8577940f3cbc6d6328232c1ac7883d9731eab346ba2",
+      "transport_status": "forwarded-complete",
+      "response_bytes": 1385
+    },
+    {
+      "request_index": 2,
+      "http_status": 200,
+      "request_sha256": "9608d66347e1b9a3a594429d024d7a5d50eb641847fd051347442a9addc3f5d3",
+      "transport_status": "forwarded-complete",
+      "response_bytes": 2178
+    },
+    {
+      "request_index": 3,
+      "http_status": 200,
+      "request_sha256": "92bff0a5984d413dc8c2dc9dca7d77ab626fe204ccb93495c07128888bf43151",
+      "transport_status": "forwarding-incomplete",
+      "response_bytes": 84741
+    }
+  ],
+  "native_receipt_sha256": "bec79ced9d65f9989b1a512a3773a506c3638ff146819e339c0f766d468ee1f9",
+  "approved_slot_admissions": [
+    {
+      "input_tokens": 494,
+      "output_cap": 512,
+      "capacity": 4096,
+      "allowed": true
+    },
+    {
+      "input_tokens": 76,
+      "output_cap": 16,
+      "capacity": 4096,
+      "allowed": true
+    },
+    {
+      "input_tokens": 1027,
+      "output_cap": 512,
+      "capacity": 4096,
+      "allowed": true
+    }
+  ],
+  "editor_inspect_sha256": "d329119c4359904004a519dfec5321b27f531160d0d6161ff551549827ca975b",
+  "saved_file_differences": {},
+  "saved_edit_tested": false,
+  "owned_editor_and_server_closed": true,
+  "windows_events_unchanged": true
+}

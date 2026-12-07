@@ -1,0 +1,57 @@
+{
+  "schema": "dense14b-storage-rotation-v1",
+  "purpose": "Make room for Qwen2.5-Coder-14B Q4 while retaining both Gemma 12B assets",
+  "exact_scope_plan_sha256": "f0c498fe78dc823ed399ea941be1aea12d8170e9f8a90d8c8723fa914c285141",
+  "public_scope_commit": "e2bc1c182f92ba4f58da0315fa9b98c9dcb15f52",
+  "public_scope": "docs/model-research/2026-12-07/dense14b-coding-and-reasoning-plan.md",
+  "public_scope_sha256": "434639ebb625813db472bf86a4d83fc05cc5c203257a9a1a5414b2989b4aae2e",
+  "dry_receipt_sha256": "0cbb9dceee38b948a43d7a82d5113c755710ee961c028c6f22287a2d8b2e02c5",
+  "applied_receipt_sha256": "5d415ea8f53fc601faa5ace63a44f6ecb349c87ec430997ee0bd8aa42083091c",
+  "deployment_projections_checked": 9,
+  "measured_physical_free_bytes_before": 13407494144,
+  "measured_physical_free_bytes_after": 24135335936,
+  "exact_artifact_bytes_retired": 10727842144,
+  "retired_artifacts": [
+    {
+      "id": "granite4-h-tiny-q4",
+      "repo": "ibm-granite/granite-4.0-h-tiny-GGUF",
+      "revision": "240a43d5efe7bdcfa4205b0019bb95e4cc6e5315",
+      "filename": "granite-4.0-h-tiny-Q4_K_M.gguf",
+      "bytes": 4230976352,
+      "sha256": "5a38b08c441ae1adbafb1d2b8a7167e0d48734d83af68b268cefea1eec553dcd",
+      "report": "reports/2026-12-04-granite4-h-tiny-q4-hard1g-context1k-review.json",
+      "report_sha256": "7d23b385f4c0ebc037a617968dbfeb69ecaa595242a983fa932d8d2e6c93398e",
+      "reason": "The measured occupied context evidence and exact reacquisition pins are public. Further coding and editor runs remain queued.",
+      "model_report": "docs/tasks/2026-12-04-granite/2026-12-04-granite-h-tiny-v0.13.10.md",
+      "verified_absent": true
+    },
+    {
+      "id": "qwen3-4b-instruct2507-q6",
+      "repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+      "revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+      "filename": "Qwen3-4B-Instruct-2507-Q6_K.gguf",
+      "bytes": 3306261600,
+      "sha256": "cd7b21b38b3e71400587c184b6a9b04d3beb4d13fdae6464d4075dee4f1bc5ad",
+      "report": "reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-full12.json",
+      "report_sha256": "da11f97f791a513a8a8fa80015683fa941e1ff3520adbd59ada1d3ba0e3093f9",
+      "reason": "Twelve completed frozen programs reached all isolated checks with no whole-task pass in the retained result.",
+      "model_report": "docs/tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md",
+      "verified_absent": true
+    },
+    {
+      "id": "gemma3-4b-ptq-q6",
+      "repo": "bartowski/google_gemma-3-4b-it-GGUF",
+      "revision": "71506238f970075ca85125cd749c28b1b0eee84e",
+      "filename": "google_gemma-3-4b-it-Q6_K.gguf",
+      "bytes": 3190604192,
+      "sha256": "ee175bbd0c5ab8b3fdc9b707c98df2d0086d5b22e4d79e4dbeec927385b8c659",
+      "report": "reports/2026-12-05-gemma3-4b-ptq-q6-cpu4k-hi-and-context.json",
+      "report_sha256": "131beb1e993c26a1c5f98694a3b0e3aea03dda86e9036a47a1e13b89e01b2fe0",
+      "reason": "The CPU higher precision evidence is published and Gemma 4B QAT stays available. The two Gemma 12B assets stay available for further controls.",
+      "model_report": "docs/tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md",
+      "verified_absent": true
+    }
+  ],
+  "next_qwen_q4_required_free_bytes": 22409883072,
+  "expanded_checklists_complete_due_to_retirement": 0
+}

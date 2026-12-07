@@ -52,6 +52,12 @@ The exact BF16 projector and the benchmark's original PNG reached the CPU runtim
 
 The omission arm receives **72 input tokens** and invents five diagnostics in **196.485 s**. Its 10 GiB resident ceiling allowed a sampled peak of **9.03 GiB**. The image-present arm uses the same native arguments and a separately reviewed 9.5 GiB ceiling after the 14 GiB RAM admission requirement was unavailable. It reaches **9.50 GiB** and leaves at least **3.51 GiB** available during sampling. Both owned Jobs close cleanly and the monitored event history is unchanged. The different ceilings are recorded for the runtime comparison.
 
+## Normal VS Code Continue
+
+The owned VS Code 1.149.0 window and Continue 2.0.0 send the ordinary Chat greeting with **494 input tokens**, versus **16** through the direct endpoint. The editor reply is exactly `READY` with first visible text at **93.891 s** and the complete response at **94.421 s**. The separate chat-title request adds another captured exchange.
+
+Continue sends `src/config_loader.py`, `.claude/CLAUDE.md`, `.github/instructions/v2/python.md` and `docs/config-contract.md` byte-for-byte. The analysis turn uses **1,027 input tokens** and shows its first text at **210.484 s**. The preserved partial identifies the current and superseded instruction paths and describes the unknown override key and nested ownership bugs. It reverses the false-value bug and gives an incorrect override rule. The recorder stops after **389.594 s** during generation. The native log reaches **319 generated tokens**, no terminal SSE record arrives, and the full source score stays open. The synthetic workspace has no saved changes. No edit was requested in this arm. [Wire, attachment and isolation proof](../../../reports/2026-12-07-gemma3-12b-qat-cpu-normal-continue.json)
+
 ## Remaining checks
 
 | Area | Status |
@@ -59,5 +65,5 @@ The omission arm receives **72 input tokens** and invents five diagnostics in **
 | Provenance and short smoke | **Verified.** Exact local text SHA, complete English and Hindi literals, CPU-only native closure and unchanged Windows stopping events. |
 | Files and code | **Partial.** Frozen TTL/LRU passes 4/34. The first manual file turn hits its deadline with zero sources delivered. Linked rules, a shorter streamed read probe and additional code remain open. The stock template omits `read_file`. |
 | Context and tuning | **Partial.** Three matched working sets and the actual f16/q8_0 1K pair are measured. Both omit the missing data correctly. The f16 repeat's inner JSON passes, and both edits and cold prompts hit their cutoffs. Longer cold and full-SWA edit comparisons remain open. |
-| Image and editor | **Partial.** Frozen screenshot and omission responses collected. Inner screenshot gives 10/12 and adds entries. Omission invents five entries. Normal VS Code attachment delivery is in progress. A saved code change remains open. |
-| Decision | **In evaluation.** The exact English and Hindi replies qualify text serving. Evidence for instruction-heavy coding and practical latency is still open. |
+| Image and editor | **Partial.** Inner screenshot gives 10/12 with two extra entries. Omission invents five entries. Normal Continue verifies all four attachment bodies. The analysis turn ends during generation. A saved code change remains open. |
+| Decision | **Keep as a CPU vision and memory control.** The exact literals, screenshot and 4K cache measurements are useful. On the same tasks Qwen4 produces 12/12 screenshot fields in strict JSON and passes all 34 frozen TTL/LRU checks. Keep both Gemma assets for queued controls while advancing to the pinned dense 14B trial. |

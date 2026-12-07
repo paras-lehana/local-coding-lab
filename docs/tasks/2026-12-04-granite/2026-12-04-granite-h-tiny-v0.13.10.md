@@ -1,5 +1,7 @@
 # Granite4.0-H-Tiny Q4 on the RTX3080 host: bounded CPU protocol works
 
+**7 December storage disposition.** The inactive Q4_K_M file was retired to make room for Qwen2.5-Coder-14B. The hashed measurements and pinned publisher download remain available. Coding, editor and higher-context checks stay queued. [Exact retirement](../../../reports/2026-12-07-dense14b-exact-storage-rotation.json)
+
 **v0.13.10,4December2026; expanded experiments incomplete.**
 
 [Stopped numeric protocol](../../../reports/2026-12-04-granite4-h-tiny-q4-hard1g-protocol.json) is sealed as

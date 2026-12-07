@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**7 December 17:30 IST · verified rotation and Qwen2.5-Coder transfer.** Retired exactly three documented inactive weights after checking nine deployment projections and the published reports. Free space rose from 12.49 to 22.48 GiB. The pinned 8.37 GiB Qwen2.5-Coder Q4 transfer started. Both Gemma 12B assets remain available. [Exact storage receipt](../reports/2026-12-07-dense14b-exact-storage-rotation.json)
+
+**7 December 17:29 IST · close Gemma's regular VS Code test.** Exact `READY` in 94.421 s with 494 input tokens. The editor delivered four exact source files. The answer named the two rule paths but misstated the falsy override rule. The recorder closed during generation, with no terminal reply or saved edit. The pinned Qwen2.5-Coder-14B Q4 proceeds after verifying the exact inactive storage rotation. [Editor proof](../reports/2026-12-07-gemma3-12b-qat-cpu-normal-continue.json) · [Dense 14B sequence](model-research/2026-12-07/dense14b-coding-and-reasoning-plan.md)
+
 **7 December 17:19 IST · finish screenshot and start regular VS Code Chat.** Gemma's unchanged inner JSON scored 10/12 on the original screenshot and added two entries. Omitting the image caused five invented diagnostics. Both native Jobs closed. The owned Continue window sent the normal greeting to Gemma after the CPU backend's readiness receipt. [Frozen vision evidence](../reports/2026-12-07-gemma3-12b-qat-cpu-vision-pair.json)
 
 **7 December 17:12 IST · isolate Gemma file delivery and screenshot input.** The first manual file request used 457 tokens and hit its 220 s deadline. No source reached the model through the adapter. The CPU image trial uses a separately reviewed 9.5 GiB residency cap after the 10 GiB profile’s RAM requirement was unavailable. [File deadline](../reports/2026-12-07-gemma3-12b-qat-cpu-4k-manual-files.json) · [Model report](tasks/2026-12-07-gemma3-12b/gemma3-12b-qat.md)
