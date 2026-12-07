@@ -6,6 +6,8 @@ Dory is the campaign's **36th response-observed trained identity**. The pinned p
 
 The publisher Q5_K_M file is **3,673,288,864 bytes**, SHA256 `96080be49ffd67b916018b7bdef8c484762576fb52780e10ab98ac4978a660e0`, from revision `df53755cb8741843af8e019e088819fbef17e29b`. It embeds a **262,144** token trained context, **16 input, 40 recurrent and 16 output blocks**, four KV heads of dimension 256 and a **1,024** token sliding attention window. The artifact defaults to four per-loop passes. NVIDIA's example launches two. The first local comparison explicitly used one. The publisher identifies English text as its supported input and output. [NVIDIA GGUF and license](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-GGUF/tree/df53755cb8741843af8e019e088819fbef17e29b)
 
+Each pair of alternating attention and feed-forward sublayers corresponds to one layer in NVIDIA's 8/20/8 description. The native one-loop measurement confirms 36 attention-bearing layers, nine global and 27 sliding, and the pinned BF16 configuration lists 72 sublayers. [Publisher architecture](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-GGUF#model-summary) · [BF16 configuration](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16/blob/ee517dd388a9b348890ae1e00dacc5eb4d0c750d/config.json) · [Runtime Dory graph](https://github.com/brianchmielNV/llama.cpp/blob/98a74c97ea09ac72f6ceda1559808fc0a2f447ce/src/models/dory.cpp)
+
 The static Windows build uses publisher commit `98a74c97ea09ac72f6ceda1559808fc0a2f447ce`. Its server has SHA256 `ced90791105e4b7031ec5c42fb8408c097a9c1e7f464fdd9c3915501fce0d68a`. The loaded process showed only the reviewed executable and system modules. The first run uses the owned loopback endpoint, one 2K slot, two CPU threads, batch and microbatch 16, f16 CPU K/V, mmap and Flash Attention off. Prompts used temperature 0, seed 73, no prompt reuse and 192 output tokens. The exact WHEA history remained unchanged through owned shutdown. [Static build and imports](../../../reports/2026-12-07-dory-4b-windows-cpu-build.json) · [Exact launch options](../../../reports/2026-12-07-dory-4b-q5-cpu-2k-loop1-per-loop-f16.json)
 
 ## Matched loop and cache measurements
@@ -50,6 +52,19 @@ The capped arm returned plain Python after **80.328 s** to first visible text an
 
 The four-loop arm kept the same request and reasoning budget. CPU KV measured **744 MiB** at 4K. First visible text arrived at **134.281 s**. Capture stopped at **159.219 s** with a **208-character** code prefix and no terminal event. The native log's last counter was 309 generated tokens at 2.35 tok/s. Recovery found the same Windows boot and hardware-event history. The process was gone and the Job left no completion receipt. The cause is undetermined and the code is unscored. [Interrupted run evidence](../../../reports/2026-12-07-dory-4b-four-loop-coding-interruption.json)
 
+## Next weight precision comparison
+
+The official Q5_K_M keeps `token_embd.weight` and `output.weight` in BF16. The current parsed header measures **1,342,177,280 bytes** for those two tensors together. That explains why the Q6_K community file is smaller than the NVIDIA Q5_K_M. The community quantizer uses stock quantization recipes with importance calibration, and stores Dory's one-dimensional scales in F32. Its reported perplexity and CUDA speed results came from its own calibration and hardware. Compare the complete packages locally. [Quantizer's method and limitations](https://huggingface.co/cloudnathan5/Dory1.0-4B-GGUF#differences-from-nvidias-gguf)
+
+| Same-base community file at `9abcb0453c0382e6852fb57893102a7ed0fe17be` | Bytes | SHA256 |
+|---|---:|---|
+| `Dory1.0-4B-Q4_K_M.gguf` | 2,431,669,408 | `7c70b0d949722201a5af6bc42c1d2552a300901d93d194f13c3fe1fb1cea3cab` |
+| `Dory1.0-4B-Q5_K_M.gguf` | 2,839,303,328 | `fc7cb1b9235f31e4a666b493307cd85e5dea6b3b08d4e746ca0ade766bbe0545` |
+| `Dory1.0-4B-Q6_K.gguf` | 3,272,414,368 | `81308c5aeb89403c2f8fbd567788a243835f53e8ff30aa09427af7d040dc204d` |
+| `Dory1.0-4B-Q8_0.gguf` | 4,234,892,448 | `9344fa95375c74e433facd7692869cf2906de5b7f5174fa3953fc34f3c95d1b4` |
+
+Open with the matched two-loop CPU f16 recipe. Verify each GGUF's tensor shapes, effective template and loop/cache overrides before recording it. Compare community Q5 and Q6 at the same 256 reasoning-token budget, then Q4 and Q8 if storage permits. Replay TTL/LRU, NaN, the six linked rules and a separate TypeScript or SQLite task. Test actual retention at the same occupied prompt. A CUDA repeat needs its own approved hardware and memory scope. [Pinned quantizer files](https://huggingface.co/cloudnathan5/Dory1.0-4B-GGUF/tree/9abcb0453c0382e6852fb57893102a7ed0fe17be)
+
 ## Checklist
 
 | Area | State |
@@ -59,6 +74,6 @@ The four-loop arm kept the same request and reasoning budget. CPU KV measured **
 | Linked instruction files | **Partial.** Both profiles deliver 6/6 exact files, starting at `AGENTS.md`. The reference reached its deadline during reasoning. The tuned arm reread three sources and reached the capacity check. A final-only replay of the exact six received sources is prepared separately. |
 | Executable coding | **Partial.** Two loops and a 256-token cap yield strict Python and 34/34 frozen TTL/LRU checks. The separate NaN case fails. The uncapped arm hit 1,536 tokens in reasoning. The four-loop stream was interrupted before a final. Higher-loop grading and independent coding tasks remain open. |
 | Context and cache | **Partial.** Measured global and sliding K/V arenas at 2K and the 115 MiB `last_loop` saving. Occupied context, edits and q8_0 pending. |
-| Tuning and model strength | **Partial.** One through four separate-cache passes measured, plus shared cache at two and four passes. The dedicated reasoning-off, budget, sampling and higher-loop coding controls are open. |
+| Tuning and model strength | **Partial.** One through four separate-cache passes measured, plus shared cache at two and four passes. Verified effect of a 256-token reasoning ceiling on the frozen Python prompt. Dedicated reasoning-off sampling, higher-loop coding and community Q4 through Q8 remain open. |
 | VS Code | **Pending.** Normal Continue, saved edit, freshness and Copilot each require actual source and response on the wire. |
 | Decision | **In evaluation.** The English reply and small CPU footprint justify continuing. The exact Hindi path and user coding goal remain open. |
