@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 17:12 IST · isolate Gemma file delivery and screenshot input.** The first manual file request used 457 tokens and hit its 220 s deadline. No source reached the model through the adapter. The CPU image trial uses a separately reviewed 9.5 GiB residency cap after the 10 GiB profile’s RAM requirement was unavailable. [File deadline](../reports/2026-12-07-gemma3-12b-qat-cpu-4k-manual-files.json) · [Model report](tasks/2026-12-07-gemma3-12b/gemma3-12b-qat.md)
+
 **7 December 16:57 IST · start the exact Gemma vision transfer.** The text model remains installed. Reclaimed 66.4 MB from generated preview copies with byte-identical published originals, then started the pinned BF16 projector transfer. The CPU image and omission controls use the same frozen screenshot as the Qwen4 comparison. [Space receipt](../reports/2026-12-07-gemma3-12b-projector-preview-space.json) · [Vision plan](model-research/2026-12-07/gemma3-12b-qat-plan.md)
 
 **7 December 16:55 IST · finish Gemma's paired context and cache replay.** The same 4K slot reserves 656 MiB for f16 and 348.5 MiB for q8_0. Both omit missing history correctly. The f16 repeat reuses 1,029 tokens and scores 7/7 facts and 6/6 source mappings inside its fence. Both edited prompts force full prefill and reach their cutoffs. Prepare the exact projector and manual file adapter. [f16 replay](../reports/2026-12-07-gemma3-12b-qat-cpu-4k-context1k-f16.json) · [q8_0 replay](../reports/2026-12-07-gemma3-12b-qat-cpu-4k-context1k-q8-0.json)

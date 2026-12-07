@@ -42,12 +42,16 @@ Each arm used the same **1,030-token** source replay at a **4K** capacity, CPU F
 
 The unchanged f16 repeat's inner object scores **7/7 facts and 6/6 source mappings**. The raw JSON requirement fails because of its fence. q8_0 saves **307.5 MiB** of native allocation and leaves its full-answer quality open. A longer cold budget and a separate full-SWA middle edit test would isolate completion and cache retention. [f16 report](../../../reports/2026-12-07-gemma3-12b-qat-cpu-4k-context1k-f16.json) · [q8_0 report](../../../reports/2026-12-07-gemma3-12b-qat-cpu-4k-context1k-q8-0.json)
 
+## Read-only file adapter
+
+The first prompt used **457 tokens** and asked Gemma to start at `AGENTS.md` by returning a JSON array of read requests. A separate read-only adapter would have returned the original bytes for approved paths. The first nonstreaming turn reached its **220.031 s** deadline after the native log reached **289 generated tokens** at **2.16 tok/s**. No complete request or final reply reached the adapter, so zero source files were delivered and there is no fact or citation score. The exact Windows Job closed with no change in the monitored events. The next useful retry starts with a short single-file request and streams the intermediate response so a completed read request can be recognized before final prose. [Original deadline and prompt size](../../../reports/2026-12-07-gemma3-12b-qat-cpu-4k-manual-files.json)
+
 ## Remaining checks
 
 | Area | Status |
 |---|---|
 | Provenance and short smoke | **Verified.** Exact local text SHA, complete English and Hindi literals, CPU-only native closure and unchanged Windows stopping events. |
-| Files and code | **Partial.** Frozen TTL/LRU passes 4/34. Linked rules, additional code and the manual read adapter remain open because the stock template omits `read_file`. |
+| Files and code | **Partial.** Frozen TTL/LRU passes 4/34. The first manual file turn hits its deadline with zero sources delivered. Linked rules, a shorter streamed read probe and additional code remain open. The stock template omits `read_file`. |
 | Context and tuning | **Partial.** Three matched working sets and the actual f16/q8_0 1K pair are measured. Both omit the missing data correctly. The f16 repeat's inner JSON passes, and both edits and cold prompts hit their cutoffs. Longer cold and full-SWA edit comparisons remain open. |
 | Image and editor | **Pending.** Use the pinned projector and exact image/omission pair after a separate disk and runtime check. Test normal VS Code attachment delivery and saved changes independently. |
 | Decision | **In evaluation.** The exact English and Hindi replies qualify text serving. Evidence for instruction-heavy coding and practical latency is still open. |
