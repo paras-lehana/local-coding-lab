@@ -1,0 +1,101 @@
+{
+  "schema": "olmo3-iq4xs-six-file-manual-adapter-v1",
+  "roster_id": "M48",
+  "case_id": "file-probe-v1",
+  "delivery": "manual exact-path adapter with publisher function serialization",
+  "context_slot": 2048,
+  "output_cap_per_turn": 384,
+  "working_set_ceiling_gib": 5.5,
+  "cache": "CPU f16, full SWA",
+  "job_deadline_seconds": 595,
+  "first_request_matches": true,
+  "alternatives": [
+    {
+      "case": {
+        "status": "request-deadline",
+        "freeze_sha256": "09a9ce907638ae139b315f04c4dbff40ebaaca9bac1b67a8c04c594ccc071904",
+        "actual_read_paths": [],
+        "resolved_paths": [],
+        "turns": [
+          {
+            "input_tokens": 433,
+            "wall_seconds": 95.04700000000594,
+            "received_complete_response": false
+          }
+        ]
+      },
+      "error": null,
+      "request_deadline_seconds": 95,
+      "native_receipt_sha256": "7deded03058ea03341619fc3ad2c966ffd826f28653b9ee0135e9d8a5de6d307",
+      "first_request_sha256": "31d4bd50d1e0e0c015280e64b6451a44c04e7965279d86a3870f85ecab1500c5",
+      "reserve_refusals": [],
+      "successful_actual_reads": 0,
+      "unique_actual_reads": 0,
+      "submitted_wall_seconds": 95.04700000000594,
+      "last_native_observed_decode_count": 213,
+      "peak_working_set_gib": 4.5814361572265625,
+      "minimum_ram_available_gib": 8.701313018798828,
+      "unchanged_windows_event_inventory": true,
+      "closed_owned_job": true
+    },
+    {
+      "case": {
+        "status": "final-received",
+        "freeze_sha256": "09a9ce907638ae139b315f04c4dbff40ebaaca9bac1b67a8c04c594ccc071904",
+        "actual_read_paths": [],
+        "resolved_paths": [],
+        "turns": [
+          {
+            "input_tokens": 433,
+            "wall_seconds": 101.06199999999808,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 433,
+              "prompt_ms": 40141.665,
+              "prompt_per_token_ms": 92.70592378752887,
+              "prompt_per_second": 10.786797209333495,
+              "predicted_n": 247,
+              "predicted_ms": 60889.837,
+              "predicted_per_token_ms": 247.519662601626,
+              "predicted_per_second": 4.040083076589612
+            },
+            "stop_type": "eos",
+            "received_complete_response": true,
+            "response_sha256": "e2e142953b8b1c39e7efa081ef9ae5aaab4aa65c84d5c38409dcbab24465bf0c"
+          }
+        ],
+        "raw_grade": {
+          "strict_json_object": true,
+          "parse_error": null,
+          "required_facts": 9,
+          "required_positive_citations": 8,
+          "reviewed_no_repairs": true,
+          "schema_pass": false,
+          "facts_credited": 2,
+          "fact_keys": [
+            "may_delete_cache",
+            "api_key"
+          ],
+          "grounded_citations_credited": 0,
+          "citation_keys": [],
+          "claimed_inventory_matches": false,
+          "absence_citation_correct": true,
+          "mode_label_correct": true
+        }
+      },
+      "error": null,
+      "request_deadline_seconds": 175,
+      "native_receipt_sha256": "d6a49abe099911ee2b66e0270ee0024ae2071f5aa813dbbb4775af3d6ce6d91d",
+      "first_request_sha256": "31d4bd50d1e0e0c015280e64b6451a44c04e7965279d86a3870f85ecab1500c5",
+      "reserve_refusals": [],
+      "successful_actual_reads": 0,
+      "unique_actual_reads": 0,
+      "submitted_wall_seconds": 101.06199999999808,
+      "last_native_observed_decode_count": 237,
+      "peak_working_set_gib": 4.581417083740234,
+      "minimum_ram_available_gib": 8.404293060302734,
+      "unchanged_windows_event_inventory": true,
+      "closed_owned_job": true
+    }
+  ]
+}
