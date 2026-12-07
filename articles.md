@@ -2,6 +2,8 @@
 
 ## 6 December · what the supplied articles change
 
+The Olmo q8_0 replay adds a concrete limit to hardware-only recommendations. At a fixed 2K CPU slot the KV reserve fell from 1,024 to 544 MiB and the same prompt tokens were reused. All typed values survived inside the unchanged fences. On the middle edit, exact paths went from 6/6 in f16 to 0/6 in q8_0 after the model prefixed each path. A fitting profile still needs typed values, literal paths, strict output and executable tests. [Matched Olmo cache report](docs/tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md#f16-and-q8_0-with-flash-attention-enabled)
+
 | Input | Measured finding or correction | Next comparison |
 |---|---|---|
 | **Bonsai 2.5 article** | The largest reported training gains concern tool use and coding. PrismML reports 54.2 compared with 60.5 for FP16 on its three-benchmark average. The verified 5.994 GB PTQ1_0 ran in a 4K slot on the 3080. The model accessed all six exact files and made one repeat read. A single Devanagari substitution failed the value and grounded citation checks. [PrismML card](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) · [Local file evidence](reports/2026-12-07-bonsai-2p5-ptq1-gpu30-linked-files.json) | Test a failed-file recovery, changed file, correct save and frozen isolated tests. Compare the qualified 30-layer setting with higher admitted placement. Run matched drafting and cache-placement controls with fixed inputs. [Bonsai trial](docs/tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md) |

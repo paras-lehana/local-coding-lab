@@ -3,7 +3,7 @@
   "review_date": "2026-12-07",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "34 distinct response-observed identities /55 source-pinned targets /21 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
+  "counting_note": "35 distinct response-observed identities /55 source-pinned targets /20 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -904,7 +904,7 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "small-runtime-blocked",
-      "runtime_gate": "PR30306 looped graph not qualified in installed engine",
+      "runtime_gate": "Publisher-pinned Windows CPU static build passes import and parser checks. GGUF acquisition and looped graph response qualification remain separate.",
       "test_question": "Does iterative/looped computation improve code without multiplying latency beyond useful output?",
       "checklist": {
         "status": "incomplete",
@@ -2319,7 +2319,7 @@
           }
         ],
         "total_bytes": 4001192896,
-        "scope": "Exact IQ4_XS artifact verified and used in both native CPU conditions. Q4_K_M and Q6 remain in the candidate plan."
+        "scope": "Exact IQ4_XS verified, tested and retired after reports. Q4_K_M and Q6 remain in the candidate plan."
       },
       "fit_tier": "small",
       "runtime_gate": "Pinned b11838 CPU build loaded the Olmo2 converter graph and measured distinct full and sliding KV buffers",
@@ -2328,14 +2328,14 @@
         "status": "incomplete",
         "artifact_identity": "verified exact IQ4_XS with matching publisher template",
         "native_response": "stock output cap and exact READY with the alternate empty-thought template",
-        "actual_file_grounding": "stock tool schema absent; adapted call reads exact AGENTS.md and names both linked paths in the wrong structure",
+        "actual_file_grounding": "stock tool schema absent; one exact AGENTS.md in smoke; frozen six-file diagnostic 0/6 actual reads, 2/9 facts and 0/8 grounded citations",
         "common_coding": "frozen TTL/LRU complete at 1680 output allowance; 0/34 isolated and raw source-only failure",
-        "long_context": "actual 1015-token f16 replay with stock SWA, full SWA and two checkpoints; freshness and reuse measured",
-        "useful_precision_and_settings": "matched 3 and 5.5 GiB residency, stock native reasoning fields and three SWA modes",
+        "long_context": "actual 1015-token f16 and q8_0 replay, freshness and reuse measured. Larger slots and physical cache page growth remain open",
+        "useful_precision_and_settings": "matched 3 and 5.5 GiB residency, native reasoning fields, SWA, checkpoints and 1024 to 544 MiB f16/q8_0 pair",
         "model_specific_usp": "Think template consumes the short cap while deliberating; alternate preclosed template improves English greeting",
         "live_vscode_latest": "normal owned Continue READY and four exact attachments; active rule and nested mutation identified, two code defects missed; save and freshness open",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "first standalone model report; retain during controls",
+        "report_retirement_review": "published report and 40 ledger rows; exact inactive weight retired for Dory while expanded scope remains open",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md",

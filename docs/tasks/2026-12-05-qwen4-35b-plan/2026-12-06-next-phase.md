@@ -8,6 +8,15 @@ The next execution starts with the installed **Qwen4-35B-A3B Q4_K_M** on the RTX
 
 ## Saved position
 
+**7 December 14:18 IST · current run cursor.** Olmo's 40 configuration rows are published and its inactive IQ4_XS was retired. Dory's verified CPU build is ready and the pinned 3.67 GB Q5_K_M transfer is in progress. The first native comparison uses one and two loops at the same 2K/f16 settings, with a same-loop `last_loop` arm afterward. The live coverage count is 35/55 prior to any Dory response. [Olmo report](../2026-12-07-olmo3-7b/olmo3-7b-think.md) · [Dory build and loop plan](../../model-research/2026-12-07/dory-4b-source-plan.md)
+
+| Candidate or lane | Recorded work | Next open comparison |
+|---|---|---|
+| Qwen4 Q4 | Six actual files, 9/9 facts and 8/8 citations. TTL/LRU 34/34. Continue verified four attachments and proposed an edit. | Save and grade the edit, verify fresh reread and Copilot, and repeat the frozen file/code workload against Flash-Next. Retain the recorded CUDA gate and actual slot limits. [Qwen4 record](qwen4-35b-q4.md) |
+| Bonsai 2.5 PTQ1_0 | Six actual files, 8/9 facts and 7/8 citations. TTL/LRU 34/34 with a separately reproduced NaN defect. 40 GPU layers qualified in an earlier profile. | Exact q8 middle-edit arm remains stopped after WHEA 0x124. Larger context, normal coding, held-out rules and alternative weights remain open. [Bonsai record](bonsai-2.5.md) |
+| Olmo 3 IQ4_XS | Short, reasoning, code, exact-source, editor and five KV conditions recorded. The complete Python answer scores 0/34. The six-file run makes no reads. | Reacquire only for a distinct test such as higher weight precision or larger actual inputs after capacity review. [Quality, cache and retirement](../2026-12-07-olmo3-7b/olmo3-7b-think.md) |
+| Qwen4 higher precision and Flash-Next | Exact quant and auxiliary-file sizes are pinned. The close Qwen4/Bonsai work supplies the new frozen comparison. | Reclaim documented space or use a materially smaller reviewed variant, then verify the same tasks and safe runtime. [Exact file sizes](#weight-and-engine-choices) |
+
 **7 December 12:59 IST · record the next build candidate.** Olmo's explicit native parsing and reasoning budget matched its default output. The extended code task is underway, and its independently prepared alternate prompt closes an empty thought for the short requests. For the next unobserved native build, use NVIDIA's pinned Dory runtime and verify the Windows CPU closure and disk fit before acquiring its weights. [Olmo reasoning evidence](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-native-reasoning.json) · [Dory source and loop plan](../../model-research/2026-12-07/dory-4b-source-plan.md)
 
 **7 December 12:50 IST · Olmo native cursor.** The exact IQ4_XS file produced real CPU streams, raising distinct coverage to 35/55. At the useful 5.5 GiB working-set limit, the 2K 96-token requests reached their cap without a complete final. The major follow-ups are parser and reasoning budget, then the frozen code replay and a separate file-protocol diagnostic. [Olmo trial results and checklist](../2026-12-07-olmo3-7b/olmo3-7b-think.md)
