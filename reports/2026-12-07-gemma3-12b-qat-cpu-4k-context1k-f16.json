@@ -1,0 +1,208 @@
+{
+  "schema": "gemma3-12b-qat-occupied-context-v1",
+  "roster_id": "M49",
+  "weights_sha256": "3bf32871addd1776d80c99c830aac03b2127803868bec94f50b2dd2900d8e78f",
+  "native_args": [
+    "${LLM_ROOT}/runtimes/b11838-noprefetch-cpu-v1/llama-server.exe",
+    "--model",
+    "${LLM_ROOT}/models/gemma3-12b-it-qat-q4_0-unsloth-51e1274/gemma-3-12b-it-qat-int4-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-gemma3-12b-qat-q4-0-cpu",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "2",
+    "--threads-batch",
+    "2",
+    "--batch-size",
+    "64",
+    "--ubatch-size",
+    "64",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "configured_capacity": 4096,
+  "requested_occupied_tokens": 1024,
+  "case_deadlines_seconds": {
+    "cold": 185,
+    "repeat": 85,
+    "middle-edit": 185,
+    "omitted-history": 45
+  },
+  "cap": 192,
+  "cache": "f16",
+  "flash_attention_observed": true,
+  "cpu_kv_arenas_mib": [
+    256.0,
+    400.0
+  ],
+  "peak_process_residency_gib": 8.244865417480469,
+  "minimum_free_ram_gib": 4.958782196044922,
+  "cases": {
+    "cold": {
+      "status": "deadline-or-observer-stop",
+      "input_tokens_preflight": 1030,
+      "native_initial_cached_counter": 0,
+      "native_last_cached_counter": 1024,
+      "full_prompt_reprocessing_logged": false
+    },
+    "repeat": {
+      "status": "body-received",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 177,
+        "prompt_tokens": 1030,
+        "total_tokens": 1207,
+        "prompt_tokens_details": {
+          "cached_tokens": 1029
+        }
+      },
+      "timings": {
+        "cache_n": 1029,
+        "prompt_n": 1,
+        "prompt_ms": 489.521,
+        "prompt_per_token_ms": 489.521,
+        "prompt_per_second": 2.042813280737701,
+        "predicted_n": 177,
+        "predicted_ms": 84875.328,
+        "predicted_per_token_ms": 482.2461818181818,
+        "predicted_per_second": 2.073629688948006
+      },
+      "wire": {
+        "wall_seconds": 85.73400000000402,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.8590000000040163,
+        "first_content_seconds": 0.8590000000040163,
+        "error": null
+      },
+      "response_sha256": "d779407af9ca1943f1510416a602ae8b54f31e0e101fd08616ba63fb1a31c78d",
+      "request_sha256": "df9a767ab5f9eb33ee9e13edb951a60325cb6d9000c98acaafd9e095f10c1686",
+      "input_tokens_preflight": 1030,
+      "raw_grade": {
+        "strict_json": false,
+        "strict_schema": null,
+        "facts7": null,
+        "source_mappings6": null,
+        "middle_refresh": null
+      },
+      "unchanged_inner_json_diagnostic": {
+        "strict_json": true,
+        "strict_schema": true,
+        "facts7": 7,
+        "facts_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "source_mappings6": 6,
+        "source_mappings_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true
+        },
+        "middle_refresh": null
+      },
+      "collected_after_nominal_deadline": true,
+      "native_initial_cached_counter": 1029,
+      "native_last_cached_counter": 1029,
+      "full_prompt_reprocessing_logged": false
+    },
+    "middle-edit": {
+      "status": "deadline-or-observer-stop",
+      "input_tokens_preflight": 1030,
+      "native_initial_cached_counter": 0,
+      "native_last_cached_counter": 1024,
+      "full_prompt_reprocessing_logged": true
+    },
+    "omitted-history": {
+      "status": "body-received",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 55,
+        "total_tokens": 58,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 55,
+        "prompt_ms": 9900.36,
+        "prompt_per_token_ms": 180.00654545454546,
+        "prompt_per_second": 5.555353542699457,
+        "predicted_n": 3,
+        "predicted_ms": 899.368,
+        "predicted_per_token_ms": 449.684,
+        "predicted_per_second": 2.223783812632871
+      },
+      "wire": {
+        "wall_seconds": 11.172000000005937,
+        "finish_reason": "stop",
+        "first_event_seconds": 10.26600000000326,
+        "first_content_seconds": 10.26600000000326,
+        "error": null
+      },
+      "response_sha256": "4c91131d1b1530028366c2f79e623c49e1955e265995780044209f3d701751cb",
+      "request_sha256": "60aa07f366fe631368d5feaa1dac3985118763c8cf35788bd14a25ffc5e4a8fa",
+      "input_tokens_preflight": 55,
+      "raw_grade": {
+        "omitted_unknown_exact": true
+      },
+      "collected_after_nominal_deadline": false,
+      "native_initial_cached_counter": 0,
+      "native_last_cached_counter": 0,
+      "full_prompt_reprocessing_logged": false
+    }
+  },
+  "owned_job_closed": true,
+  "windows_events_unchanged": true,
+  "controller_error": null,
+  "evidence_sha256": {
+    "native_job": "49d4f91607fe94a32c27358d4ffcef050326a5cca58c5ab3657be3ca6835adcc",
+    "native_log": "3f8088a7eb7366fbf303166040ad1727dec91dfd11ab1357eafb0e8600a61996",
+    "rubric": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8",
+    "exact_fitted_inputs": "ddfa0f4829f2cdc2e7a4e608da978b4021ff1681a3d90747d08ed1baa3d46ad5"
+  }
+}

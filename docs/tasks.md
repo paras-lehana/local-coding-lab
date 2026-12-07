@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**7 December 16:57 IST · start the exact Gemma vision transfer.** The text model remains installed. Reclaimed 66.4 MB from generated preview copies with byte-identical published originals, then started the pinned BF16 projector transfer. The CPU image and omission controls use the same frozen screenshot as the Qwen4 comparison. [Space receipt](../reports/2026-12-07-gemma3-12b-projector-preview-space.json) · [Vision plan](model-research/2026-12-07/gemma3-12b-qat-plan.md)
+
+**7 December 16:55 IST · finish Gemma's paired context and cache replay.** The same 4K slot reserves 656 MiB for f16 and 348.5 MiB for q8_0. Both omit missing history correctly. The f16 repeat reuses 1,029 tokens and scores 7/7 facts and 6/6 source mappings inside its fence. Both edited prompts force full prefill and reach their cutoffs. Prepare the exact projector and manual file adapter. [f16 replay](../reports/2026-12-07-gemma3-12b-qat-cpu-4k-context1k-f16.json) · [q8_0 replay](../reports/2026-12-07-gemma3-12b-qat-cpu-4k-context1k-q8-0.json)
+
 **7 December 16:38 IST · grade the Gemma 12B Python answer and start occupied context.** The unchanged 4K TTL/LRU reply reached all 34 checks in the isolated grader and passed four. Its expiry bookkeeping fails after successful reads. The first real 1K f16 replay now uses the qualified 8.5 GiB working-set ceiling. [Isolated code](../reports/2026-12-07-gemma3-12b-qat-cpu-4k-ttl-lru.json)
 
 **7 December 16:32 IST · Gemma residency control advances to code.** The same exact Hindi reply rose from 0.254 to 2.121 tok/s when the resident ceiling increased from 5.5 to 8.5 GiB. All three profiles kept the same 528 MiB KV arenas and exact short responses. Start the frozen TTL/LRU at the 8.5 GiB ceiling in a fresh 4K slot. Coverage is 37/55 observed. [Matched hardware results](../reports/2026-12-07-gemma3-12b-qat-cpu-2k-working-set.json)

@@ -1,0 +1,147 @@
+{
+  "schema": "gemma3-12b-qat-occupied-context-v1",
+  "roster_id": "M49",
+  "weights_sha256": "3bf32871addd1776d80c99c830aac03b2127803868bec94f50b2dd2900d8e78f",
+  "native_args": [
+    "${LLM_ROOT}/runtimes/b11838-noprefetch-cpu-v1/llama-server.exe",
+    "--model",
+    "${LLM_ROOT}/models/gemma3-12b-it-qat-q4_0-unsloth-51e1274/gemma-3-12b-it-qat-int4-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-gemma3-12b-qat-q4-0-cpu",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "2",
+    "--threads-batch",
+    "2",
+    "--batch-size",
+    "64",
+    "--ubatch-size",
+    "64",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "configured_capacity": 4096,
+  "requested_occupied_tokens": 1024,
+  "case_deadlines_seconds": {
+    "cold": 185,
+    "repeat": 85,
+    "middle-edit": 185,
+    "omitted-history": 45
+  },
+  "cap": 192,
+  "cache": "q8_0",
+  "flash_attention_observed": true,
+  "cpu_kv_arenas_mib": [
+    136.0,
+    212.5
+  ],
+  "peak_process_residency_gib": 7.94610595703125,
+  "minimum_free_ram_gib": 6.27484130859375,
+  "cases": {
+    "cold": {
+      "status": "deadline-or-observer-stop",
+      "input_tokens_preflight": 1030,
+      "native_initial_cached_counter": 0,
+      "native_last_cached_counter": 960,
+      "full_prompt_reprocessing_logged": false
+    },
+    "repeat": {
+      "status": "deadline-or-observer-stop",
+      "input_tokens_preflight": 1030,
+      "native_initial_cached_counter": 1024,
+      "native_last_cached_counter": 1024,
+      "full_prompt_reprocessing_logged": false
+    },
+    "middle-edit": {
+      "status": "deadline-or-observer-stop",
+      "input_tokens_preflight": 1030,
+      "native_initial_cached_counter": 0,
+      "native_last_cached_counter": 960,
+      "full_prompt_reprocessing_logged": true
+    },
+    "omitted-history": {
+      "status": "body-received",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 55,
+        "total_tokens": 58,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 55,
+        "prompt_ms": 9889.051,
+        "prompt_per_token_ms": 179.80092727272725,
+        "prompt_per_second": 5.561706578315755,
+        "predicted_n": 3,
+        "predicted_ms": 834.755,
+        "predicted_per_token_ms": 417.3775,
+        "predicted_per_second": 2.3959125731502056
+      },
+      "wire": {
+        "wall_seconds": 21.031000000002678,
+        "finish_reason": "stop",
+        "first_event_seconds": 20.20300000000134,
+        "first_content_seconds": 20.20300000000134,
+        "error": null
+      },
+      "response_sha256": "668938fcee3f6009b9efa79f7e6dc4bfd84aa25b5068dea016795c543c2dc523",
+      "request_sha256": "85a53e6dc5d21246e26c4b3e5bb44fa33343085b066cfe4070327a2d9dd3d9bc",
+      "input_tokens_preflight": 55,
+      "raw_grade": {
+        "omitted_unknown_exact": true
+      },
+      "collected_after_nominal_deadline": false,
+      "native_initial_cached_counter": 0,
+      "native_last_cached_counter": 0,
+      "full_prompt_reprocessing_logged": false
+    }
+  },
+  "owned_job_closed": true,
+  "windows_events_unchanged": true,
+  "controller_error": null,
+  "evidence_sha256": {
+    "native_job": "0edccfeacc40da219f8ef78c72e4de96cfba001969c87ecb7fb90cfde7e34360",
+    "native_log": "db377d6cc5c18356365d4cb06b0784b2657e960c9d3df3d7ede468f5db13cec3",
+    "rubric": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8",
+    "exact_fitted_inputs": "ddfa0f4829f2cdc2e7a4e608da978b4021ff1681a3d90747d08ed1baa3d46ad5"
+  }
+}

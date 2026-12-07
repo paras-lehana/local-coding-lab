@@ -28,12 +28,26 @@ All three runs mapped **7,694.64 MiB** of weights and allocated **528 MiB** CPU 
 
 The unchanged TTL/LRU prompt used **165 input tokens**. Gemma returned 408 tokens in **213.344 s**. Its Python fence fails the requested raw-source format. The unchanged inner code parses and passes **4/34** isolated checks. It uses one dictionary for both expiry and recency, and a successful `get` overwrites the expiry with the current clock. The next read can thus expire a valid entry. Invalid TTL types can raise `TypeError` during comparison. The 4K slot reserved **656 MiB** of CPU f16 KV and peaked at **8.23 GiB** process residency. Its native Job closed with the Windows event history unchanged. [Original response evidence and isolated grade](../../../reports/2026-12-07-gemma3-12b-qat-cpu-4k-ttl-lru.json)
 
+## Actual context and cache precision
+
+Each arm used the same **1,030-token** source replay at a **4K** capacity, CPU Flash Attention and an 8.5 GiB ceiling. The separate omission request used 55 tokens.
+
+| Control | CPU f16 | CPU q8_0 |
+|---|---|---|
+| Native KV | **656 MiB**, peak process working set **8.24 GiB** | **348.5 MiB**, peak process working set **7.95 GiB** |
+| Cold | Reached the cutoff around completion of prefill, without a final | Reached the cutoff during prefill, without a final |
+| Exact repeat | **1,029** cached tokens, first visible text in **0.859 s**. Complete fence arrived in **85.734 s**, just beyond the nominal 85 s. | **1,024** initial cached tokens in the native log. No complete final within the repeat budget. |
+| Middle edit | Full prefill replay, cutoff before a final | Full prefill replay, cutoff before a final |
+| Omitted history | Exact `UNKNOWN` | Exact `UNKNOWN` |
+
+The unchanged f16 repeat's inner object scores **7/7 facts and 6/6 source mappings**. The raw JSON requirement fails because of its fence. q8_0 saves **307.5 MiB** of native allocation and leaves its full-answer quality open. A longer cold budget and a separate full-SWA middle edit test would isolate completion and cache retention. [f16 report](../../../reports/2026-12-07-gemma3-12b-qat-cpu-4k-context1k-f16.json) · [q8_0 report](../../../reports/2026-12-07-gemma3-12b-qat-cpu-4k-context1k-q8-0.json)
+
 ## Remaining checks
 
 | Area | Status |
 |---|---|
 | Provenance and short smoke | **Verified.** Exact local text SHA, complete English and Hindi literals, CPU-only native closure and unchanged Windows stopping events. |
 | Files and code | **Partial.** Frozen TTL/LRU passes 4/34. Linked rules, additional code and the manual read adapter remain open because the stock template omits `read_file`. |
-| Context and tuning | **In progress.** Three matched working sets measured. The 1K actual-input f16 replay is underway, including an exact repeat, source edit and omission. Pair q8_0 after the native Flash Attention condition is verified. |
+| Context and tuning | **Partial.** Three matched working sets and the actual f16/q8_0 1K pair are measured. Both omit the missing data correctly. The f16 repeat's inner JSON passes, and both edits and cold prompts hit their cutoffs. Longer cold and full-SWA edit comparisons remain open. |
 | Image and editor | **Pending.** Use the pinned projector and exact image/omission pair after a separate disk and runtime check. Test normal VS Code attachment delivery and saved changes independently. |
 | Decision | **In evaluation.** The exact English and Hindi replies qualify text serving. Evidence for instruction-heavy coding and practical latency is still open. |

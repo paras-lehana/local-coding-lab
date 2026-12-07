@@ -26,6 +26,8 @@ These three files total **8,995,986,272 bytes**. The projected free space is **2
 
 **Resume after Dory.** The first resume rejected the remaining HTTP ranges after charging space already allocated to the Windows download file. The corrected check measured all **8,074,966,720 bytes** allocated, with **0 bytes** of additional file allocation needed. It accepted the original 45-range journal with **13.30 GiB** available and kept the **12.5 GiB** reserve. The downloader still reads each unfinished range and checks the complete SHA at the end. [Windows allocated-size API](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-getcompressedfilesizew)
 
+**Projector runway.** After qualifying text, the BF16 projector needed about 55 MB more free disk. Reclaimed **66,408,448 bytes** by removing 144 duplicate generated previews whose exact counterparts remain in the published repository. The projector transfer now uses the original source pin and physical-E reserve. [Duplicate preview cleanup receipt](../../../reports/2026-12-07-gemma3-12b-projector-preview-space.json)
+
 ## Trial sequence
 
 | Step | Fixed question and model-specific change | Acceptance evidence |
