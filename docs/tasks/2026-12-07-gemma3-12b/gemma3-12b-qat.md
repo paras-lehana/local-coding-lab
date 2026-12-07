@@ -76,8 +76,12 @@ Continue sends `src/config_loader.py`, `.claude/CLAUDE.md`, `.github/instruction
 
 | Area | Status |
 |---|---|
-| Provenance and short smoke | **Verified.** Exact local text SHA, complete English and Hindi literals, CPU-only native closure and unchanged Windows stopping events. |
-| Files and code | **Partial.** Frozen TTL/LRU passes 4/34. Staged file discovery prefilled four exact sources with default SWA and all six with full SWA. The final answer reached its deadline. Longer final-only evaluation and additional code remain queued. The stock template omits `read_file`. |
-| Context and tuning | **Partial.** Three matched working sets and the actual f16/q8_0 1K pair are measured. Both omit the missing data correctly. The f16 repeat's inner JSON passes, and both edits and cold prompts hit their cutoffs. Longer cold and full-SWA edit comparisons remain open. |
-| Image and editor | **Partial.** Inner screenshot gives 10/12 with two extra entries. Omission invents five entries. Normal Continue verifies all four attachment bodies. The analysis turn ends during generation. A saved code change remains open. |
-| Decision | **Keep as a CPU vision and memory control.** The exact literals, screenshot and 4K cache measurements are useful. On the same tasks Qwen4 produces 12/12 screenshot fields in strict JSON and passes all 34 frozen TTL/LRU checks. Keep both Gemma assets for queued controls while advancing to the pinned dense 14B trial. |
+| Identity and provenance | **Done for QAT-derived Q4_0.** Exact text and BF16 projector SHA, CPU runtime closure, header/template and Gemma license are recorded. |
+| Short-request qualification | **Partial.** Exact English and Hindi literals at three CPU residency ceilings. Load, visibility, working-set effects and Job closure are recorded. Exact warm short repeat remains open. |
+| Instructions and actual files | **Partial.** Staged discovery prefills four sources with default SWA and all six with full SWA. The final answer reaches its deadline. The stock template omits `read_file`. The longer archived final-only control is prepared. |
+| Executable coding | **Partial.** Original frozen TTL/LRU passes 4/34. Additional Python, TypeScript, SQL and two-file cases remain open. |
+| Context and memory | **Partial.** Three matched residency ceilings and the actual f16/q8_0 1K pair are measured. The f16 repeat has 7/7 facts and 6/6 citations inside its fence. Both handle omission. Longer cold and full-SWA edit comparisons remain open. |
+| Precision and useful tuning | **Partial.** Full SWA adds 467.5 MiB of CPU q8_0 allocation and reduces repeated prefill in the staged workflow. Alternative weight precision and higher context remain open. |
+| Advertised strengths | **Partial.** Exact Hindi path. Inner screenshot gives 10/12 with two extras. Omission invents five entries. Image generation is unsupported by this image-understanding checkpoint. |
+| Live VS Code | **Partial.** Exact greeting and four verified attachment bodies. The source answer ends during generation. A saved code change and freshness test remain open. |
+| Decision and reproducibility | **Keep as a CPU vision and memory control.** Qwen4 produces 12/12 strict screenshot fields and passes all 34 frozen TTL/LRU checks. Keep both Gemma assets for queued controls while advancing the pinned dense 14B trial. |

@@ -9,3 +9,8 @@ Every model experiment needs a standalone evidence report and an entry in
 publishing results. Register each report in [the task index](docs/tasks/README.md)
 and resume from the active experiment in [the task log](docs/tasks.md). Trace
 future blog claims to the measured report and its exact configuration.
+
+For campaign work, open the [saved run cursor](docs/tasks/2026-12-05-qwen4-35b-plan/2026-12-06-next-phase.md#saved-position)
+and the [current matrix](docs/experiment-matrix.md). Verify the actual model
+request and tool returns for file and editor claims. Keep checkpoint coverage,
+quantization variants and unfinished requests distinct in each report.

@@ -37,9 +37,12 @@ The 2K CPU q8_0 slot reserves **204 MiB** of KV. The 8 GiB working-set ceiling i
 
 | Area | Status |
 |---|---|
-| Provenance and smoke | **Verified.** Full Q4 SHA, native CPU module inventory, short English and Hindi literals and closed Job. |
-| Coding accuracy | **Partial.** Frozen TTL/LRU passes 4/34. Follow with the other Python, TypeScript, SQL and two-file tasks under comparable settings. |
-| Linked instructions and IDE | **Partial.** Auto and required string each return zero tool calls. The named object defaults to auto. Normal Continue attachment and saved-edit tests remain open. |
-| Context and precision | **Partial.** 2K q8_0 shows actual 1K prefix reuse and exact `UNKNOWN`. The three source answers reach their deadlines. The f16 peer and higher-residency rerun remain queued. Q6_K and mixed placement need their own qualification. |
-| Coding specialization | **Queued.** Replay the 7B FIM insertion with the exact verified marker format and unchanged isolated grader. |
-| Current decision | **Measurement only.** Qwen4 stays ahead on published instruction-heavy and coding results. This 14B control must demonstrate better grounded or executable output before changing the selection. |
+| Identity and provenance | **Done for Q4.** Publisher checkpoint and official pinned Q4 GGUF, Apache 2.0, full SHA, header, owned CPU module proof and native template checks. Runtime source is `4231b23dc2c46661d01157aac5245bdcf03ce4b1`. |
+| Short-request qualification | **Partial.** Fresh f16 and q8_0 4K Jobs both deliver exact English and Hindi literals. Startup, first visible text and closure are in the JSON receipts. Exact warm repeats remain open. |
+| Instructions and actual files | **Failed in measured settings.** Auto and required string return zero tool calls. The named object defaults to auto. Actual tool-return grounding, source edits and mixed-language instructions beyond the frozen sources remain open. |
+| Executable coding | **Partial.** Frozen TTL/LRU passes 4/34. The other Python, TypeScript, SQL and two-file cases remain open. |
+| Context and memory | **Partial.** 2K q8_0 shows actual 1K prefix reuse and exact `UNKNOWN`. The three source answers reach their deadlines. Private commit, CPU KV and working set are measured separately. The higher-residency q8_0 run is active. |
+| Precision and useful tuning | **Partial.** Two 4K residency/KV settings qualify short replies. The higher-residency f16 peer is pending. Tested effort labels render identically. Q6_K and mixed placement need their own qualification. |
+| Advertised strengths | **Partial.** The Hindi path and code specialization screen are measured. Native vision and image generation are unsupported by the text-only checkpoint. Replay the 7B FIM insertion with verified marker IDs and the unchanged isolated grader. |
+| Live VS Code | **Prepared.** The owned Continue profile and exact four-file fixture are ready. Editor greeting, attachments, authored edit and freshness remain open. |
+| Decision and reproducibility | **Measurement only.** Qwen4 stays ahead on published instruction-heavy and coding cases. The installed Q4 is a useful smaller comparison profile. Exact launch and runtime receipts are linked. |
