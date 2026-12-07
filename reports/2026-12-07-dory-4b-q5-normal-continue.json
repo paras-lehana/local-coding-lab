@@ -1,0 +1,206 @@
+{
+  "schema": "dory-owned-normal-continue-v1",
+  "roster_id": "M19",
+  "editor": "VS Code 1.149.0 + Continue 2.0.0",
+  "model": "lab-dory-4b-q5-k-m-cpu",
+  "context": 4096,
+  "output_cap": 384,
+  "native_reasoning_budget": 96,
+  "exact_attach_evidence": {
+    "src/config_loader.py": {
+      "expected_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+      "exact_wire_bytes": true
+    },
+    ".claude/CLAUDE.md": {
+      "expected_sha256": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+      "exact_wire_bytes": true
+    },
+    ".github/instructions/v2/python.md": {
+      "expected_sha256": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+      "exact_wire_bytes": true
+    },
+    "docs/config-contract.md": {
+      "expected_sha256": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235",
+      "exact_wire_bytes": true
+    }
+  },
+  "resources": {
+    "load_available_ram_gib": 11.81234359741211,
+    "load_available_commit_gib": 22.402347564697266,
+    "peak_process_working_set_gib": 3.766368865966797,
+    "minimum_available_ram_gib": 6.450950622558594,
+    "cpu_kv_arenas_mib": [
+      224.0,
+      672.0
+    ],
+    "native_monitor_sha256": "d78159ee97863e323bcabe2d5cc778c81d667b620d2c2e67c939dc4d5683fcbf"
+  },
+  "greeting": {
+    "request_index": 1,
+    "endpoint": "owned loopback recorder",
+    "model": "lab-dory-4b-q5-k-m-cpu",
+    "max_output_tokens": 384,
+    "reasoning_budget_tokens": null,
+    "request_roles": [
+      "system",
+      "user"
+    ],
+    "request_body_bytes": 2464,
+    "request_sha256": "e036fa65155b93a538521e78ffef536908468a4096cdc213128c00bc3e9c6e8d",
+    "response_sha256": "a1e4687e0fb7dce31888f9968ab4447c7f1ffaeb2f665b8e8f112da4f9cedbad",
+    "recorder_receipt_sha256": "fd883b0eeeae9fb7df4d30f742a9adad810f8b3c3ddc13b78f18181c45bee6cf",
+    "wire_seconds": 85.579448,
+    "first_visible_sse_seconds": 84.70300000000134,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 86,
+      "prompt_tokens": 467,
+      "total_tokens": 553,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 467,
+      "prompt_ms": 53245.775,
+      "prompt_per_token_ms": 114.01664882226981,
+      "prompt_per_second": 8.770648938812517,
+      "predicted_n": 86,
+      "predicted_ms": 32212.055,
+      "predicted_per_token_ms": 378.9653529411765,
+      "predicted_per_second": 2.6387636554078897
+    },
+    "final_text": "READY",
+    "literal_ready_exact": true
+  },
+  "source_analysis": {
+    "request_index": 2,
+    "endpoint": "owned loopback recorder",
+    "model": "lab-dory-4b-q5-k-m-cpu",
+    "max_output_tokens": 384,
+    "reasoning_budget_tokens": null,
+    "request_roles": [
+      "system",
+      "user",
+      "assistant",
+      "user"
+    ],
+    "request_body_bytes": 5155,
+    "request_sha256": "c2ac3ea71593f0d12440629dfc04977879909d02376b332c7a38d53eaa974d02",
+    "response_sha256": "6e84584ced8d8fb5fcc723e6f733eb79d7ab3c80fee93b1931bf64d1495a18b3",
+    "recorder_receipt_sha256": "f61a61da8ab9533f8ddfbe10b9783d9546050e6338991a714f3e359a1cf26856",
+    "wire_seconds": 191.430806,
+    "first_visible_sse_seconds": 88.34399999999732,
+    "finish_reason": "length",
+    "usage": {
+      "completion_tokens": 384,
+      "prompt_tokens": 1037,
+      "total_tokens": 1421,
+      "prompt_tokens_details": {
+        "cached_tokens": 552
+      }
+    },
+    "native_timing": {
+      "cache_n": 552,
+      "prompt_n": 485,
+      "prompt_ms": 53278.194,
+      "prompt_per_token_ms": 109.85194639175258,
+      "prompt_per_second": 9.103161417220711,
+      "predicted_n": 384,
+      "predicted_ms": 138015.378,
+      "predicted_per_token_ms": 360.3534673629243,
+      "predicted_per_second": 2.7750530814037258
+    },
+    "final_text": "**Active and superseded rules**\n- Active: `.github/instructions/v2/python.md` (Python v2). It says to use only the Python standard library, preserve unknown local keys and nested defaults, return a deeply independent object on each call, add assertions for value correctness and mutation isolation, and cite the contract for intended merge behavior.\n- Superseded: `.github/instructions/python-v1.md` (historical guidance, explicitly marked as superseded in `.claude/CLAUDE.md`).\n\n**Three bugs in `merge_config`**\n\n1. **`False` / falsy values swallowed by `elif value:`**\n   The line `elif value:` treats `False`, `0`, `None`, and empty containers as \"no override.\" Per the contract, overrides must replace defaults even when the override is falsy (e.g., `False`, `0`, `\"\"`). The current code silently keeps the default when the override is `False`, violating the contract.\n\n2. **Unknown override keys dropped**\n   The loop only processes keys present in `overrides.items()`. If an override contains a key not in `defaults`, the code never adds it because the `if key in result:` guard skips it. The contract requires previously unknown override keys to survive, so they are lost.\n\n3. **Shared nested ownership / mutation leakage**\n   `result = defaults.copy()` is a shallow copy. When",
+    "review": "Correct active and superseded Python paths. Explains the false and zero override defect and unknown key loss. Identifies the shallow copy before the cutoff, without finishing the nested data explanation, requested tests or source inventory. The original answer reached the 384-token cap."
+  },
+  "captured_exchange_limits": [
+    {
+      "request_index": 1,
+      "request_sha256": "e036fa65155b93a538521e78ffef536908468a4096cdc213128c00bc3e9c6e8d",
+      "http": 200,
+      "transport_status": "forwarded-complete",
+      "received_wire_bytes": 23027
+    },
+    {
+      "request_index": 2,
+      "request_sha256": "c2ac3ea71593f0d12440629dfc04977879909d02376b332c7a38d53eaa974d02",
+      "http": 200,
+      "transport_status": "forwarded-complete",
+      "received_wire_bytes": 98384
+    },
+    {
+      "request_index": 3,
+      "request_sha256": "48405d24eb109e3bab631654a2ea7d761c48d94dcdf1499c3461d24ddd7ee8a6",
+      "http": 200,
+      "transport_status": "forwarding-incomplete",
+      "received_wire_bytes": 12
+    }
+  ],
+  "editor_snapshot_sha256": "9fb4d84b3e481ab30541f402250488f2791c4d793b2ef288314a8bd59dfdf4a5",
+  "patch_attempted": true,
+  "patch_wire": {
+    "request_index": 3,
+    "request_sha256": "48405d24eb109e3bab631654a2ea7d761c48d94dcdf1499c3461d24ddd7ee8a6",
+    "http": 200,
+    "transport_status": "forwarding-incomplete",
+    "received_wire_bytes": 12,
+    "tools_offered": [
+      "read_file",
+      "create_new_file",
+      "file_glob_search",
+      "view_diff",
+      "read_currently_open_file",
+      "ls",
+      "read_skill",
+      "edit_existing_file",
+      "single_find_and_replace",
+      "grep_search"
+    ],
+    "tool_return_messages_in_request": 0,
+    "completion_finish_reason": null,
+    "any_tool_call_delta": false,
+    "visible_text_received": false,
+    "native_last_prefill_tokens": 1515,
+    "native_input_tokens": 3212,
+    "prefill_counter_log_sha256": "e33b959c22918d6392e8c2ceff598c3b59d4dd3b2bec3f2c5d5fe17cd97e558c"
+  },
+  "tool_count_render_only": {
+    "source_body_sha256": "48405d24eb109e3bab631654a2ea7d761c48d94dcdf1499c3461d24ddd7ee8a6",
+    "arms": {
+      "complete": {
+        "input_tokens": 3212,
+        "tools": [
+          "read_file",
+          "create_new_file",
+          "file_glob_search",
+          "view_diff",
+          "read_currently_open_file",
+          "ls",
+          "read_skill",
+          "edit_existing_file",
+          "single_find_and_replace",
+          "grep_search"
+        ],
+        "render_sha256": "9628f5cc9f0edb10d1b00f5ef99850bd1aa01fca0f996ac7de3f7b47eb0ebf79"
+      },
+      "read-and-edit": {
+        "input_tokens": 2023,
+        "tools": [
+          "read_file",
+          "edit_existing_file"
+        ],
+        "render_sha256": "addd02048feef116e8a4d68cf1fa6b6e06f46047408ff15567fa4839969efd3e"
+      }
+    },
+    "no_completion_posted_by_diagnostic": true
+  },
+  "earlier_load_gate_refused_at_available_ram_gib": 10.644508361816406,
+  "saved_file_differences": {},
+  "created_files": [],
+  "asset_manifest_sha256": "1b97e03bfd8c41ac287e1ec68d7cfaaacba5e1ccbaf8c2bfaa9c479cecf97c17",
+  "native_receipt_sha256": "ac2c3882fac96237ec4cc74a20adcfc3176b0807805207502ef479accadead08",
+  "owned_editor_and_server_closed": true,
+  "windows_events_unchanged": true
+}

@@ -24,6 +24,8 @@ These three files total **8,995,986,272 bytes**. The projected free space is **2
 
 **Applied on 7 December.** A dry run and the final operation verified the same three full hashes. Nine current deployment projections contained none of the filenames. Measured available space increased from **12.49 to 20.86 GiB**. The pinned Gemma text transfer then started. It requires a full SHA match before header inspection and its separate 2K CPU test. [Exact-file retirement receipt](../../../reports/2026-12-07-gemma3-12b-exact-storage-rotation.json)
 
+**Resume after Dory.** The first resume rejected the remaining HTTP ranges after charging space already allocated to the Windows download file. The corrected check measured all **8,074,966,720 bytes** allocated, with **0 bytes** of additional file allocation needed. It accepted the original 45-range journal with **13.30 GiB** available and kept the **12.5 GiB** reserve. The downloader still reads each unfinished range and checks the complete SHA at the end. [Windows allocated-size API](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-getcompressedfilesizew)
+
 ## Trial sequence
 
 | Step | Fixed question and model-specific change | Acceptance evidence |

@@ -54,6 +54,17 @@ The capped arm returned plain Python after **80.328 s** to first visible text an
 
 The four-loop arm kept the same request and reasoning budget. CPU KV measured **744 MiB** at 4K. First visible text arrived at **134.281 s**. Capture stopped at **159.219 s** with a **208-character** code prefix and no terminal event. The native log's last counter was 309 generated tokens at 2.35 tok/s. Recovery found the same Windows boot and hardware-event history. The process was gone and the Job left no completion receipt. The cause is undetermined and the code is unscored. [Interrupted run evidence](../../../reports/2026-12-07-dory-4b-four-loop-coding-interruption.json)
 
+## Normal VS Code and Continue
+
+| Owned editor step | Actual wire result | Outcome |
+|---|---|---|
+| Greeting | **467 input tokens**, **85.579 s** wire | Continue displayed exact `READY`. The first load had been refused at 10.645 GiB of available RAM. The fresh admitted attempt had 11.812 GiB. |
+| Four attachments | **1,037 input tokens**, **552 reused**, **191.431 s** wire | All four source files arrived byte for byte. Dory identified both Python rule paths and explained false/zero and dropped unknown overrides. At the 384-token cap it stopped while explaining the shallow copy, before the complete mutation, test and source-inventory sections. |
+| Edit request | **3,212 input tokens**, 10 tools offered, **1,515** tokens processed before the test window closed | The native log shows cancellation during prefill. No tool call, generated answer or saved patch was collected. The isolated workspace remained byte-identical and both owned resources closed. |
+| Same edit request, render-only | **2,023 input tokens** with only `read_file` and `edit_existing_file` | The tool list accounts for **1,189 tokens** in this controlled rendering difference. The actual edit retry should start in a fresh job with that limited tool set. |
+
+The editor runtime used two passes, a 96-token native reasoning ceiling and a 4K slot. Full SWA allocated **896 MiB** of CPU f16 KV. Peak model process residency was **3.77 GiB**, with minimum host available RAM of **6.45 GiB** during the run. The attachment question is a normal Chat request and the edit attempt uses Agent mode. Code acceptance, isolated behavior, changed-file freshness and Copilot remain open. [Normal editor evidence and exact render comparison](../../../reports/2026-12-07-dory-4b-q5-normal-continue.json)
+
 ## Next weight precision comparison
 
 The official Q5_K_M keeps `token_embd.weight` and `output.weight` in BF16. The current parsed header measures **1,342,177,280 bytes** for those two tensors together. That explains why the Q6_K community file is smaller than the NVIDIA Q5_K_M. The community quantizer uses stock quantization recipes with importance calibration, and stores Dory's one-dimensional scales in F32. Its reported perplexity and CUDA speed results came from its own calibration and hardware. Compare the complete packages locally. [Quantizer's method and limitations](https://huggingface.co/cloudnathan5/Dory1.0-4B-GGUF#differences-from-nvidias-gguf)
@@ -67,6 +78,8 @@ The official Q5_K_M keeps `token_embd.weight` and `output.weight` in BF16. The c
 
 Open with the matched two-loop CPU f16 recipe. Verify each GGUF's tensor shapes, effective template and loop/cache overrides before recording it. Compare community Q5 and Q6 at the same 256 reasoning-token budget, then Q4 and Q8 if storage permits. Replay TTL/LRU, NaN, the six linked rules and a separate TypeScript or SQLite task. Test actual retention at the same occupied prompt. A CUDA repeat needs its own approved hardware and memory scope. [Pinned quantizer files](https://huggingface.co/cloudnathan5/Dory1.0-4B-GGUF/tree/9abcb0453c0382e6852fb57893102a7ed0fe17be)
 
+An exact 8 MiB Q6 header range matched all **507 tensor names and shapes**, the embedded chat template and the `dory.*` architecture fields. The community file uses Q6_K for the two large tables and F32 for the inspected output scale. The full weight and native replay still need separate verification. [Q6 header receipt](../../../reports/2026-12-07-dory-4b-community-q6-header.json)
+
 ## Checklist
 
 | Area | State |
@@ -77,5 +90,5 @@ Open with the matched two-loop CPU f16 recipe. Verify each GGUF's tensor shapes,
 | Executable coding | **Partial.** Two loops and a 256-token cap yield strict Python and 34/34 frozen TTL/LRU checks. The separate NaN case fails. The uncapped arm hit 1,536 tokens in reasoning. The four-loop stream was interrupted before a final. Higher-loop grading and independent coding tasks remain open. |
 | Context and cache | **Partial.** Measured global and sliding K/V arenas at 2K and the 115 MiB `last_loop` saving. Occupied context, edits and q8_0 pending. |
 | Tuning and model strength | **Partial.** One through four separate-cache passes measured, plus shared cache at two and four passes. Verified effect of a 256-token reasoning ceiling on the frozen Python prompt. Dedicated reasoning-off sampling, higher-loop coding and community Q4 through Q8 remain open. |
-| VS Code | **Pending.** Normal Continue, saved edit, freshness and Copilot each require actual source and response on the wire. |
+| VS Code | **Partial.** Continue displays `READY`, delivers four exact attachments and cuts off partway through the correct bug analysis. The Agent turn reached 1,515 of 3,212 input tokens and saved no change. Retry with the measured smaller tool list in a fresh session. Save, freshness and Copilot remain open. |
 | Decision | **In evaluation.** The English reply and small CPU footprint justify continuing. The exact Hindi path and user coding goal remain open. |
