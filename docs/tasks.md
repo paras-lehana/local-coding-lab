@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**7 December 22:33 IST · resume and inspect Gemma's archival replay.** The exact ordered six-file prompt finishes prefill at 1,739 tokens. The native log reaches 280 output tokens, with no complete nonstreaming body in 505 s. The Job closes cleanly. Record an independently reviewed faster prefill and streamed replay as a separate condition before exact storage rotation. [Original archived replay](../reports/2026-12-07-gemma3-12b-qat-cpu-4k-archived-final.json)
+
+**7 December 19:08 IST · measure raw insertion and replay Gemma's archived final.** Qwen 14B receives the same 83-token FIM prompt as 7B. The insertion is valid Python and reproduces all five unhashable-input errors, passing 6/11 isolated tests. Gemma now receives its exact final questionnaire with six original source returns and a longer bound. The two Gemma files remain installed until that outcome is published. [FIM evidence](../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-fim.json)
+
 **7 December 19:05 IST · verify Qwen 14B in ordinary Continue.** Exact `READY` in 77.559 s from 461 tokens. The 943-token question delivers four byte-exact attachments. Visible source text starts at 171.469 s. The recorder closes it at 393.281 s during the test discussion. Its reply names the rules but reverses the falsy contract. The reviewed raw fill-in-the-middle comparison is now armed. [Owned editor receipt](../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-normal-continue.json)
 
 **7 December 18:54 IST · close Qwen 14B's matched 4K cache comparison.** f16 and q8_0 recover the same facts, exact citations and edited value in their unchanged fenced replies. f16 reserves 768 MiB and q8_0 reserves 408 MiB. The f16 run completes the cold reply 30.000 s earlier and the edited reply 16.000 s earlier. The isolated VS Code session is opened for the next Qwen check. [Matched model comparison](tasks/2026-12-07-qwen25-coder14/qwen25-coder-14b-q4.md#matched-f16-and-q8_0-at-4k)

@@ -58,7 +58,7 @@ The full sliding-window variant keeps the same prompts, deadline and 8.5 GiB pro
 | Fourth turn reused from 729 tokens | 0 | 539 |
 | Exact source returns fully prefilled | 4/6 | 6/6 |
 
-Use the archived 1,739-token request for a longer final-only control, and keep its result separate from a complete autonomous file workflow. The full-window setting traded 467.5 MiB of fixed allocation for substantially less repeated prefill on this fixture. The runs overlapped the pinned Qwen2.5-Coder download, so compare the native cache counts for the cleanest signal.
+The full-window setting traded 467.5 MiB of fixed allocation for substantially less repeated prefill on this fixture. The staged workflow runs overlapped the pinned Qwen2.5-Coder download, so use the native cache counts for the cleanest comparison. A later cold final-only replay sends the exact archived **1,739-token** prompt, including all six returned bodies. It completes prefill and reaches **280 sampled generated tokens** before its **505 s** nonstreaming deadline. No response body or finished grade is available. The sampled peak working set is **8.40 GiB** and native KV remains **816 MiB**. The independent Windows Job closes. Test a four-thread prefill variant with streaming capture and the same total generation allowance before retiring the weight. [Archived final-only replay](../../../reports/2026-12-07-gemma3-12b-qat-cpu-4k-archived-final.json)
 
 ## Screenshot diagnostics
 
@@ -78,7 +78,7 @@ Continue sends `src/config_loader.py`, `.claude/CLAUDE.md`, `.github/instruction
 |---|---|
 | Identity and provenance | **Done for QAT-derived Q4_0.** Exact text and BF16 projector SHA, CPU runtime closure, header/template and Gemma license are recorded. |
 | Short-request qualification | **Partial.** Exact English and Hindi literals at three CPU residency ceilings. Load, visibility, working-set effects and Job closure are recorded. Exact warm short repeat remains open. |
-| Instructions and actual files | **Partial.** Staged discovery prefills four sources with default SWA and all six with full SWA. The final answer reaches its deadline. The stock template omits `read_file`. The longer archived final-only control is prepared. |
+| Instructions and actual files | **Partial.** Staged discovery prefills four sources with default SWA and all six with full SWA. Both the discovery final and cold archived replay reach their deadlines. The stock template omits `read_file`. A faster prefill diagnostic can verify whether the same six-source input yields a complete answer. |
 | Executable coding | **Partial.** Original frozen TTL/LRU passes 4/34. Additional Python, TypeScript, SQL and two-file cases remain open. |
 | Context and memory | **Partial.** Three matched residency ceilings and the actual f16/q8_0 1K pair are measured. The f16 repeat has 7/7 facts and 6/6 citations inside its fence. Both handle omission. Longer cold and full-SWA edit comparisons remain open. |
 | Precision and useful tuning | **Partial.** Full SWA adds 467.5 MiB of CPU q8_0 allocation and reduces repeated prefill in the staged workflow. Alternative weight precision and higher context remain open. |
