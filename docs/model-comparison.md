@@ -1,6 +1,6 @@
 # Current model comparison
 
-**7 December Param-1 Instruct.** Exact Hindi filename copied in 2.000 s on CPU. The 1.390 s greeting missed the exact `READY` instruction. Its TTL/LRU case finished in 51.687 s and passed **4/34** behavior checks. All thirty traces first hit a wrong `get` signature. The native 2K context and 256 MiB RAM KV limit this baseline to short probes. [Param-1 report](tasks/2026-12-07-param1-instruct/param1-q4.md)
+**7 December Param-1 Instruct.** Q4 and Q6 both copied the exact Hindi filename and missed the exact `READY` instruction. Q4 scored **4/34** on TTL/LRU. Q6 repeated itself at frequency penalties 0.00 and 0.50, and both runs timed out. Q4 read **1/6** files and produced the same malformed final at 2K and 4K. Available context was sufficient for both delivered turns. Qwen4 and Bonsai remain ahead on both linked-file and isolated code evidence. [Param-1 report](tasks/2026-12-07-param1-instruct/param1-q4.md)
 
 **7 December Sarvam-1 base control.** Both city examples passed. Both original path copies failed, and both short demonstrated copies passed. The two Python continuations parsed and passed 1/6 isolated behaviors. The 7,642-token context reused its prefix under all four cache combinations and failed exact long-path retrieval. GPU q8_0 used 476 MiB and answered cold in 2.468 s. CPU q8_0 allocated the same cache in RAM and answered cold in 14.531 s. [Sarvam-1 model report](tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md)
 

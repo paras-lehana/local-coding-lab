@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**7 December · replay the VS Code greeting and four-attachment code question.** The normal Continue renderer showed the greeting and a capped answer. Verified each attached source byte for byte in the actual request. The answer misattributed the contract. The model's separate matched Q6 tool run reads one of six real files. [Editor](../reports/2026-12-07-param1-2p9b-q4-normal-continue.json) · [Q6 files](../reports/2026-12-07-param1-2p9b-q6-cpu-2k-linked-files.json)
+
+**7 December · change only Param-1 weight precision.** Replayed the two exact short probes and the same frozen TTL/LRU task on Q6_K. The short replies matched Q4. A repetitive partial code stream was preserved when the request timed out. A separate retry tests whether a frequency penalty helps on that exact prompt. [Quant comparison](../reports/2026-12-07-param1-2p9b-q6-cpu-2k-precision-pair.json)
+
 **7 December · compare the small model on the unchanged frozen TTL/LRU prompt.** Reused the exact 2K CPU launch with a separate full-history review. The original response reached all 34 isolated checks. The four constructor checks passed and the operation traces all hit the incorrect interface. [TTL/LRU evidence](../reports/2026-12-07-param1-2p9b-q4-cpu-2k-ttl-lru.json)
 
 **7 December · qualify the small Hindi instruction model under a separate CPU scope.** The fully verified Param-1 Q4 served two short prompts under the reviewed complete event inventory. Recorded both original finals, exact output checks, CPU modules, slot capacity and a clean Windows Job stop. [Param-1 result](tasks/2026-12-07-param1-instruct/param1-q4.md)

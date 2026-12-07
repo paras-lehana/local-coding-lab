@@ -1,0 +1,130 @@
+{
+  "schema": "param1-2p9b-cpu-2k-q4-q6-precision-pair-v1",
+  "roster_id": "M55",
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "gpu_layers": 0,
+  "threads": 2,
+  "context_tokens": 2048,
+  "cache": "CPU f16",
+  "changed_native_fields": [
+    "--alias",
+    "--model"
+  ],
+  "model": {
+    "repo": "arunmcops/Param-1-2.9B-Instruct-GGUF",
+    "revision": "36bfaad11e8c494d982517f48e004de641def42f",
+    "filename": "Param-1-2.9B-Instruct-Q6_K.gguf",
+    "bytes": 2353426304,
+    "sha256": "317a9a6bc35dba363b0067a3955c799385157a1f96c7a89673a8beb949b492ae"
+  },
+  "verified_download_receipt_sha256": "07d2e1f2d62303baf95573fb533542f2c6e137b32f98cccd9e4a770b6b0d6b18",
+  "short_match": {
+    "greeting": {
+      "wall_seconds": 1.5630000000019209,
+      "visible_response": "Hello! How can I assist you today?",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 17,
+        "total_tokens": 27,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 17,
+        "prompt_ms": 554.577,
+        "prompt_per_token_ms": 32.622176470588236,
+        "prompt_per_second": 30.65399394493461,
+        "predicted_n": 10,
+        "predicted_ms": 962.425,
+        "predicted_per_token_ms": 106.9361111111111,
+        "predicted_per_second": 9.351378029456841
+      },
+      "response_sha256": "08c7d3f378a415fb8434453101e65569874e138ec5548e6b9ccb5567325011e0"
+    },
+    "literal-hindi-path": {
+      "wall_seconds": 2.0940000000045984,
+      "visible_response": "logs/\u0906\u091c.txt",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 41,
+        "total_tokens": 48,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 41,
+        "prompt_ms": 1368.989,
+        "prompt_per_token_ms": 33.3899756097561,
+        "prompt_per_second": 29.949108429651368,
+        "predicted_n": 7,
+        "predicted_ms": 693.455,
+        "predicted_per_token_ms": 115.57583333333334,
+        "predicted_per_second": 8.652327836701732
+      },
+      "response_sha256": "7a298f7ccc09e6e8112820d06b06ed5783e41ab4aab687b20bf5370b98dd19ca"
+    }
+  },
+  "short_resources": {
+    "reported_cpu_mapped_weight_buffers_mib": [
+      410.17,
+      410.18,
+      1418.0
+    ],
+    "reported_cpu_f16_kv_mib": 256.0,
+    "minimum_available_ram_gib": 9.142417907714844,
+    "minimum_available_commit_gib": 26.93799591064453,
+    "observed_cpu_modules": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "clean_owned_stop": true,
+    "windows_events_unchanged": true,
+    "native_receipt_sha256": "68e3f7267049b4625c4f2d1fc99318909fdf5c3ab9c6f3932a9c28bec37c218d",
+    "memory_sha256": "786b44c3507c54ed105370ec64011de4322848512e27c4e96e4530378b8da4fc"
+  },
+  "coding": {
+    "status": "deadline-with-repetitive-partial-stream",
+    "configured_request_deadline_seconds": 110,
+    "maximum_completion_tokens": 1024,
+    "prompt_tokens_preflight": 171,
+    "first_visible_seconds": 5.7189999999973224,
+    "last_stream_event_seconds": 113.43799999999464,
+    "sse_events": 878,
+    "exact_duplicate_assignment_lines": 30,
+    "raw_source_only": false,
+    "opening_constructor_compares_callable_clock_to_number": true,
+    "complete_final": false,
+    "finish_reason": null,
+    "completion_tokens": null,
+    "grade": null,
+    "request_sha256": "eb39037ae9257127474224d1c2da0d21fd793e37df136cdfe055da93ae265ac5",
+    "partial_stream_sha256": "218c641a768566549e4dc86a30fb59ed3306335b3123c45a3d3b4037e2b2f4a2",
+    "result_sha256": "870feb7736cc234e42cbfdc784514b9da3987c5e6ed75c2b62a392e155e8ce81",
+    "resources": {
+      "reported_cpu_mapped_weight_buffers_mib": [
+        410.17,
+        410.18,
+        1418.0
+      ],
+      "reported_cpu_f16_kv_mib": 256.0,
+      "minimum_available_ram_gib": 8.804939270019531,
+      "minimum_available_commit_gib": 26.648208618164062,
+      "observed_cpu_modules": [
+        "ggml-cpu-haswell.dll"
+      ],
+      "clean_owned_stop": true,
+      "windows_events_unchanged": true,
+      "native_receipt_sha256": "4d8dfef5e13a8ac2d650e45a7182a7f2a9ff8a91aea655c9053f1dc2a11dec01",
+      "memory_sha256": "0a18673bc66fa2b89099613f9a9bbae5477c11459542e11b176711eff963d493"
+    }
+  },
+  "q4_reference": [
+    "2026-12-07-param1-2p9b-q4-cpu-2k-first-responses.json",
+    "2026-12-07-param1-2p9b-q4-cpu-2k-ttl-lru.json"
+  ]
+}

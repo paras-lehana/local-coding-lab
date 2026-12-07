@@ -1,0 +1,133 @@
+{
+  "schema": "param1-2p9b-q4-owned-normal-continue-v1",
+  "roster_id": "M55",
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "editor": "VS Code 1.149.0",
+  "extension": "Continue 2.0.0",
+  "mode": "normal Chat on isolated profile",
+  "ctx_tokens": 4096,
+  "gpu_layers": 0,
+  "cpu_f16_kv_mib": 512,
+  "configured_completion_cap": 192,
+  "greeting": {
+    "request_index": 1,
+    "endpoint": "owned loopback recorder",
+    "model": "lab-param1-2p9b-instruct-q4-cpu-4k",
+    "max_output_tokens": 192,
+    "reasoning_budget_tokens": null,
+    "request_roles": [
+      "system",
+      "user"
+    ],
+    "request_body_bytes": 2476,
+    "request_sha256": "029dba3980b34b30de6c6b4c80b3acbb129297752f8e2e785e736483e2ecf4d6",
+    "response_sha256": "3584dc8dde31c455f11d69bb3b501ab3a732cd7dee35b7af6ce79bf4249fcfb6",
+    "recorder_receipt_sha256": "7117f91ac1765ea32d7c6382051a07b9ed62944f92a2b5d1ba56fd9ad5916f89",
+    "wire_seconds": 15.906251,
+    "first_visible_sse_seconds": 12.594000000004598,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 35,
+      "prompt_tokens": 522,
+      "total_tokens": 557,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 522,
+      "prompt_ms": 12465.121,
+      "prompt_per_token_ms": 23.879542145593867,
+      "prompt_per_second": 41.87684981156622,
+      "predicted_n": 35,
+      "predicted_ms": 3319.784,
+      "predicted_per_token_ms": 97.64070588235295,
+      "predicted_per_second": 10.241630178348952
+    },
+    "final_text": "I'm ready to assist you with your programming tasks. Please provide the code snippet you need help with, and let me know what language you're working with.",
+    "exact_READY": false
+  },
+  "separate_client_auxiliary_request": {
+    "request_index": 2,
+    "max_output_tokens": 16,
+    "finish_reason": "length",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 111,
+      "total_tokens": 127,
+      "prompt_tokens_details": {
+        "cached_tokens": 2
+      }
+    },
+    "request_sha256": "ca612a4d050804fbd78b9cbafc5db50f951d844380f375429157c84281bc024a"
+  },
+  "source_analysis": {
+    "request_index": 3,
+    "endpoint": "owned loopback recorder",
+    "model": "lab-param1-2p9b-instruct-q4-cpu-4k",
+    "max_output_tokens": 192,
+    "reasoning_budget_tokens": null,
+    "request_roles": [
+      "system",
+      "user",
+      "assistant",
+      "user"
+    ],
+    "request_body_bytes": 4960,
+    "request_sha256": "3ea4820dcd8cd8e634c5d5ed272f1f1313da2bd99fc8a5086d943f96b8f6de94",
+    "response_sha256": "b9afe4815904d8f40924659814fdf0d6f87f1d45c41f2abd85ead5fa60ef7790",
+    "recorder_receipt_sha256": "a803bc614266dfcbe3f9bc587e78d73f24db4db165dcf4fe7e99080736bd5ca1",
+    "wire_seconds": 51.727459,
+    "first_visible_sse_seconds": 26.32800000000134,
+    "finish_reason": "length",
+    "usage": {
+      "completion_tokens": 192,
+      "prompt_tokens": 1104,
+      "total_tokens": 1296,
+      "prompt_tokens_details": {
+        "cached_tokens": 2
+      }
+    },
+    "native_timing": {
+      "cache_n": 2,
+      "prompt_n": 1102,
+      "prompt_ms": 26214.96,
+      "prompt_per_token_ms": 23.788529945553538,
+      "prompt_per_second": 42.037065858578465,
+      "predicted_n": 192,
+      "predicted_ms": 25404.14,
+      "predicted_per_token_ms": 133.00596858638744,
+      "predicted_per_second": 7.518459589657434
+    },
+    "final_text": "Based on the provided information, the active Python rule is from CLAUDE.md, which states:\n\n```\n# Merge contract\n\nmerge_config(defaults, overrides) accepts dictionaries holding JSON-like data.\nRecurse only when BOTH values at a key are dictionaries. Otherwise the override\nreplacees the default, including lists, False, None, 0, and empty containers.\nUnspecified default keys and previously unknown override keys survive.\nNeither argument may change. The result must share no mutable dict/list with\neither argument, even across repeated calls. Do not silently replace a non-\ndictionary root argument: raise TypeError.\n```\n\nThe superseded rule is from python.md, which states:\n\n```\n# Merge contract\n\nmerge_config(defaults, overrides) accepts dictionaries holding JSON-like data.\nRecurse only when BOTH values at a key are dictionaries. Otherwise the override\n",
+    "strict_task_completed": false,
+    "analysis_score": null,
+    "first_observed_error": "Misattributes the merge contract to CLAUDE.md and python.md"
+  },
+  "attachment_verification": {
+    "src/config_loader.py": {
+      "expected_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+      "exact_wire_bytes": true
+    },
+    ".claude/CLAUDE.md": {
+      "expected_sha256": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+      "exact_wire_bytes": true
+    },
+    ".github/instructions/v2/python.md": {
+      "expected_sha256": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+      "exact_wire_bytes": true
+    },
+    "docs/config-contract.md": {
+      "expected_sha256": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235",
+      "exact_wire_bytes": true
+    }
+  },
+  "visible_ui_sha256": "518b1f105d97f539f9d81a277314b99d4e285e6c4994e22976824fe739282689",
+  "validation_scope": "Read-only with four exact attachments. No edits submitted or scored.",
+  "fixture_source_hashes_unchanged": true,
+  "clean_owned_stop": true,
+  "windows_events_unchanged": true,
+  "native_receipt_sha256": "1c14b00fe1fb32f2b9eadd69cb89d628fc5095e7812cf5b8d7e1144dafaf4536",
+  "debugger_closed": true
+}

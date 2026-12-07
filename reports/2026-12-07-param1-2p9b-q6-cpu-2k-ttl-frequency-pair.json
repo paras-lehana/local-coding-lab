@@ -1,0 +1,75 @@
+{
+  "schema": "param1-q6-cpu-ttl-frequency-pair-v1",
+  "roster_id": "M55",
+  "context": 2048,
+  "whole_request_deadline_seconds": 110,
+  "max_output_tokens": 1024,
+  "matched_request_except": [],
+  "control": {
+    "repeat_last_n": 64,
+    "repeat_penalty": 1.0,
+    "frequency_penalty": 0.0,
+    "presence_penalty": 0.0,
+    "observed_exact_assignment_repetitions": 30,
+    "observed_loop_branch_repetitions": 0,
+    "status": "deadline-with-repetitive-partial-stream",
+    "last_stream_event_seconds": 113.43799999999464,
+    "first_visible_seconds": 5.7189999999973224,
+    "sse_events": 878,
+    "completed_final": false,
+    "grade": null,
+    "partial_stream_sha256": "218c641a768566549e4dc86a30fb59ed3306335b3123c45a3d3b4037e2b2f4a2",
+    "native_process_log_sha256": "92b592cfc865d0dd2ef6d79a779c17a4c83356e1f89d6552cc1c6ba9cd6bd324",
+    "resources": {
+      "reported_cpu_mapped_weight_buffers_mib": [
+        410.17,
+        410.18,
+        1418.0
+      ],
+      "reported_cpu_f16_kv_mib": 256.0,
+      "minimum_available_ram_gib": 8.804939270019531,
+      "minimum_available_commit_gib": 26.648208618164062,
+      "observed_cpu_modules": [
+        "ggml-cpu-haswell.dll"
+      ],
+      "clean_owned_stop": true,
+      "windows_events_unchanged": true,
+      "native_receipt_sha256": "4d8dfef5e13a8ac2d650e45a7182a7f2a9ff8a91aea655c9053f1dc2a11dec01",
+      "memory_sha256": "0a18673bc66fa2b89099613f9a9bbae5477c11459542e11b176711eff963d493"
+    }
+  },
+  "frequency_0p50": {
+    "repeat_last_n": 64,
+    "repeat_penalty": 1.0,
+    "frequency_penalty": 0.5,
+    "presence_penalty": 0.0,
+    "observed_exact_assignment_repetitions": 0,
+    "observed_loop_branch_repetitions": 12,
+    "status": "deadline-with-repetitive-partial-stream",
+    "last_stream_event_seconds": 113.51600000000326,
+    "first_visible_seconds": 5.437000000005355,
+    "sse_events": 941,
+    "completed_final": false,
+    "grade": null,
+    "partial_stream_sha256": "5183e68a8c6b2594d41d1a6c729f25d4ca4b9561e6a1bf32ffc6625ffeb4dd57",
+    "native_process_log_sha256": "4acbcc8624368079557299c4f02c08531039b7ce8eaaa812f2aff6a85c3a5b29",
+    "resources": {
+      "reported_cpu_mapped_weight_buffers_mib": [
+        410.17,
+        410.18,
+        1418.0
+      ],
+      "reported_cpu_f16_kv_mib": 256.0,
+      "minimum_available_ram_gib": 9.853107452392578,
+      "minimum_available_commit_gib": 27.608989715576172,
+      "observed_cpu_modules": [
+        "ggml-cpu-haswell.dll"
+      ],
+      "clean_owned_stop": true,
+      "windows_events_unchanged": true,
+      "native_receipt_sha256": "e4612e12ba0347920c93f00bb4ea456d71047868681cf4022af376289d1ec786",
+      "memory_sha256": "4396a1788448aefd8c5e344d6b67d2a05b623bfc88935ee40a3c55f2d73adcdd"
+    }
+  },
+  "interpretation": "The setting changed which text repeated. Both deliveries timed out."
+}

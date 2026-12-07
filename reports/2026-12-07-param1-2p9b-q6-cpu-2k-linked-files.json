@@ -1,0 +1,78 @@
+{
+  "schema": "param1-2p9b-q6-cpu-file-probe-v1",
+  "roster_id": "M55",
+  "fixture": "file-probe-v1",
+  "context_tokens": 2048,
+  "publisher_context_tokens": 2048,
+  "converter_header_context_tokens": 8192,
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "gpu_layers": 0,
+  "threads": 2,
+  "cache": "CPU f16",
+  "cpu_kv_mib": 256.0,
+  "max_tokens_per_turn": 512,
+  "extra_reserved_tokens": 1,
+  "whole_workflow_limit_seconds": 135,
+  "startup_seconds": 3.7810000000026776,
+  "status": "collected",
+  "error": null,
+  "whole_workflow_seconds": 49.78100000000268,
+  "turns": [
+    {
+      "rendered_input_tokens": 573,
+      "completion_permitted": true,
+      "usage": {
+        "completion_tokens": 26,
+        "prompt_tokens": 573,
+        "total_tokens": 599,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finish": "tool_calls"
+    },
+    {
+      "rendered_input_tokens": 814,
+      "completion_permitted": true,
+      "usage": {
+        "completion_tokens": 147,
+        "prompt_tokens": 814,
+        "total_tokens": 961,
+        "prompt_tokens_details": {
+          "cached_tokens": 574
+        }
+      },
+      "finish": "stop"
+    }
+  ],
+  "file_coverage": {
+    "required": 6,
+    "exact_paths_read": [
+      "AGENTS.md"
+    ],
+    "entrypoint_first": true
+  },
+  "grade": {
+    "strict_json_object": false,
+    "parse_error": "Extra data: line 1 column 2 (char 1)",
+    "required_facts": 9,
+    "required_positive_citations": 8,
+    "reviewed_no_repairs": true,
+    "schema_pass": false,
+    "facts_credited": 0,
+    "grounded_citations_credited": 0,
+    "claimed_inventory_matches": null,
+    "absence_citation_correct": null,
+    "mode_label_correct": null
+  },
+  "clean_owned_stop": true,
+  "windows_events_unchanged": true,
+  "evidence_sha256": {
+    "answer": "b2b2f579c9cdd80b28852afac6f16303eb89102f990bb18ef335220075ed1707",
+    "result": "29c65e7fea926e12364a7700b3c958b8da562533f789474de649d6aef5954fe4",
+    "native": "f5a2865bfbd1084724278759ff9d233cfd3e7d08c417a85aae5c538f32c6e6e9",
+    "frozen_sources": "c3ce69eb5e2bbb77bb1fa2136ea648ed1f5f4abc24fc82ab8b296d2baf0c9dce",
+    "rubric": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+    "tools": "b7233e829717758241142b7ede185a99514e344d096994211ea1f6269190f28b"
+  }
+}

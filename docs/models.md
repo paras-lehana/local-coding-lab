@@ -1,6 +1,6 @@
 # Models: results, configurations and individual records
 
-**7 December Param-1 Instruct.** The pinned Q4 file produced two CPU-only replies. The exact Hindi filename passed, while `READY` became a general greeting. Coverage is now **34 of 55 observed identities**, 21 unobserved and zero complete expanded checklists. [Param-1 result](tasks/2026-12-07-param1-instruct/param1-q4.md) · [Identity catalog](../catalog/model-identities.json)
+**7 December Param-1 Instruct.** Q4 and Q6 copied the exact Hindi filename and both missed `READY`. Q4 passed 4/34 cache-code checks and only read the first of six files, with the same malformed final at 2K and 4K. Q6 coding timed out under two sampler settings. Coverage is **34 of 55 observed identities**, 21 unobserved and zero complete expanded checklists. [Param-1 result](tasks/2026-12-07-param1-instruct/param1-q4.md) · [Identity catalog](../catalog/model-identities.json)
 
 **7 December Sarvam-1.** The compact base model delivered all twelve short continuations and then completed the 7,642-token cache tests. It answered the capital of Karnataka correctly in Hindi and English and failed both exact Unicode-path controls. [Sarvam-1 report](tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md)
 

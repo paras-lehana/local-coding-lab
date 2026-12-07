@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**7 December 12:29 IST · live Param-1 and matched Q6 tools.** Normal Continue received four exact attachments and displayed the capped answer. The response misattributed the merge contract and omitted the requested code analysis before its 192-token cap. The matched direct Q6 tool run also read only `AGENTS.md`. The exact owned editor and CPU backend closed. [Normal editor evidence](../reports/2026-12-07-param1-2p9b-q4-normal-continue.json) · [Matched model record](tasks/2026-12-07-param1-instruct/param1-q4.md)
+
+**7 December 12:21 IST · test weight precision, repetition and slot allocation.** The Param-1 Q6 short outputs matched Q4. Its two TTL/LRU streams timed out while repeating different patterns, including with frequency penalty 0.50. Both Q4 file-tool runs successfully read `AGENTS.md` and skipped the remaining five files. Their 2K and 4K slots used 256 and 512 MiB RAM KV respectively, with the same actual turns and byte-identical malformed final. [Model and linked receipts](tasks/2026-12-07-param1-instruct/param1-q4.md)
+
 **7 December 12:05 IST · Param-1 executable code and Q6 contrast.** The 2K CPU-only Q4 condition delivered the frozen TTL/LRU answer in 51.687 s. The Markdown/prose response failed source-only formatting and the unchanged implementation passed 4/34 in isolation. All thirty behavior traces hit the missing default parameter. The separately pinned Q6 transfer is in progress. [Coding report](../reports/2026-12-07-param1-2p9b-q4-cpu-2k-ttl-lru.json)
 
 **7 December 11:58 IST · Param-1 response observed on CPU.** Reviewed all eight stopping records in the preserved Windows interval. The bounded CPU-only 2K trial returned an exact Unicode path and a greeting that missed the requested word. Verified the runtime modules, two mapped weight buffers, 256 MiB CPU KV and clean stop. Coverage advances to 34/55. [Native evidence](../reports/2026-12-07-param1-2p9b-q4-cpu-2k-first-responses.json)
