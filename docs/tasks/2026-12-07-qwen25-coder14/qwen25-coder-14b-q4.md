@@ -27,6 +27,10 @@ The unchanged TTL/LRU question uses **181 input tokens**. Qwen emits **312 outpu
 
 The 4K CPU q8_0 run offered `read_file` using the existing six-file benchmark. Qwen delivered one final in **178.984 s** from **496 input tokens**. It made zero calls and claimed to have read `AGENTS.md`. The original fence fails raw JSON. The unchanged inner object earns **2/9 facts and 0/8 grounded citations**. It gets the no-delete boolean and null API key right. It invents the service name, URL, settings and Hindi text. The first infrastructure attempt stopped before any inference request due to an adapter module-check signature mismatch. The corrected attempt kept the same native arguments and supplies the measured result. [Original delivery and graded response](../../../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-q8-0-six-files.json)
 
+## Supplied-source context at the lower RAM limit
+
+The 2K CPU q8_0 slot reserves **204 MiB** of KV. The 8 GiB working-set ceiling is reached, with at least **3.94 GiB** of sampled available RAM. The original cold prompt uses **1,039 actual tokens**. Its exact repeat has **1,038 cached tokens**, and its middle edit keeps **436**. All three reach their request deadlines before a complete answer. The separate 74-token omission prompt returns exact `UNKNOWN` in **11.765 s**. This shows reuse and abstention. Full retention and change-following accuracy remain open. The first attempted scope exceeded the runner's 600-second whole-job limit and stopped before starting the native process. [Actual 1K prompt and cache records](../../../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-2048-context1k-q8-0.json)
+
 ## Checklist and next comparisons
 
 | Area | Status |
@@ -34,6 +38,6 @@ The 4K CPU q8_0 run offered `read_file` using the existing six-file benchmark. Q
 | Provenance and smoke | **Verified.** Full Q4 SHA, native CPU module inventory, short English and Hindi literals and closed Job. |
 | Coding accuracy | **Partial.** Frozen TTL/LRU passes 4/34. Follow with the other Python, TypeScript, SQL and two-file tasks under comparable settings. |
 | Linked instructions and IDE | **Partial.** Native auto-tool use returned zero files and an ungrounded inventory. An explicit first-tool control and a normal Continue attachment and saved-edit test remain queued. |
-| Context and precision | **Queued.** Start with actual 1K input, matched f16 and q8_0, then grow occupied input. Q6_K and mixed placement each need their own storage and runtime qualification. |
+| Context and precision | **Partial.** 2K q8_0 shows actual 1K prefix reuse and exact `UNKNOWN`. The three source answers reach their deadlines. The f16 peer and higher-residency rerun remain queued. Q6_K and mixed placement need their own qualification. |
 | Coding specialization | **Queued.** Replay the 7B FIM insertion with the exact verified marker format and unchanged isolated grader. |
 | Current decision | **Measurement only.** Qwen4 stays ahead on published instruction-heavy and coding results. This 14B control must demonstrate better grounded or executable output before changing the selection. |

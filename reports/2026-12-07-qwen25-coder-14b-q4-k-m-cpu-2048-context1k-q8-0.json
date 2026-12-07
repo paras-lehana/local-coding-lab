@@ -1,0 +1,152 @@
+{
+  "schema": "qwen25-coder14-cpu-occupied-context-v1",
+  "roster_id": "M36",
+  "weight_sha256": "c1e659736d89ac1065fb495330fb824d94001974a4bfa78e7270e43476a8d940",
+  "cache": "q8_0",
+  "capacity": 2048,
+  "working_set_cap_gib": 8.0,
+  "native_options": [
+    "${LLM_ROOT}/runtimes/b11838-noprefetch-cpu-v1/llama-server.exe",
+    "--model",
+    "${LLM_ROOT}/models/qwen25-coder-14b-d0a692e/qwen2.5-coder-14b-instruct-q4_k_m.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-qwen25-coder-14b-q4-k-m-cpu",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "2048",
+    "--threads",
+    "2",
+    "--threads-batch",
+    "2",
+    "--batch-size",
+    "64",
+    "--ubatch-size",
+    "64",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "native_fa_verified": true,
+  "request_deadlines_seconds": {
+    "cold": 252,
+    "repeat": 88,
+    "middle-edit": 125,
+    "omitted-history": 40
+  },
+  "max_output_tokens": 192,
+  "cases": {
+    "cold": {
+      "status": "deadline-or-observer-stop",
+      "input_tokens_preflight": 1039,
+      "native_initial_cached_counter": 0,
+      "native_last_cached_counter": 1024,
+      "full_prompt_reprocessed": false
+    },
+    "repeat": {
+      "status": "deadline-or-observer-stop",
+      "input_tokens_preflight": 1039,
+      "native_initial_cached_counter": 1038,
+      "native_last_cached_counter": 1038,
+      "full_prompt_reprocessed": false
+    },
+    "middle-edit": {
+      "status": "deadline-or-observer-stop",
+      "input_tokens_preflight": 1039,
+      "native_initial_cached_counter": 436,
+      "native_last_cached_counter": 1012,
+      "full_prompt_reprocessed": false
+    },
+    "omitted-history": {
+      "status": "body-received",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 74,
+        "total_tokens": 76,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 74,
+        "prompt_ms": 9559.017,
+        "prompt_per_token_ms": 129.17590540540542,
+        "prompt_per_second": 7.741381775971316,
+        "predicted_n": 2,
+        "predicted_ms": 552.108,
+        "predicted_per_token_ms": 552.108,
+        "predicted_per_second": 1.8112398298883554
+      },
+      "wire": {
+        "wall_seconds": 11.764999999999418,
+        "finish_reason": "stop",
+        "first_event_seconds": 11.203000000001339,
+        "first_content_seconds": 11.203000000001339,
+        "error": null
+      },
+      "response_sha256": "0b2b9b84cd2873a86cd57fc5b64608a25f17bc2bbbb9182e672cbc46ab732187",
+      "request_sha256": "e7ab05d1eef3f0157b209fdc5fbee2aaa1861ab32ad231e7f18c5f902a4ca935",
+      "input_tokens_preflight": 74,
+      "raw_grade": {
+        "omitted_unknown_exact": true
+      },
+      "native_initial_cached_counter": 0,
+      "native_last_cached_counter": 64,
+      "full_prompt_reprocessed": false
+    }
+  },
+  "native_error": null,
+  "earlier_infrastructure_refusal": {
+    "admission_available_gib": 12.461929321289062,
+    "native_job_started": false,
+    "reviewed_seconds": 850,
+    "runner_limit_seconds": 600
+  },
+  "memory": {
+    "kv_cpu_mib": [
+      204.0
+    ],
+    "working_set_peak_gib": 8.000007629394531,
+    "minimum_available_ram_gib": 3.937427520751953
+  },
+  "owned_job_closed": true,
+  "events_unchanged": true,
+  "evidence": {
+    "native_job": "d97d6cdadd5be0dd7e383b7624989d7f1a4b4cb8950da7ac04e1fcef91f80b0f",
+    "native_log": "ac6ff2d3c35513af573e3e30f5b91baf98ea218a5ec3fb4baaadd84781015d37",
+    "token_calibration": "21f89936efad1f74773e447147efc32ee67c0f42947be8937481e47329390765",
+    "rubric": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8"
+  }
+}
