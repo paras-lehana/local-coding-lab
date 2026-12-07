@@ -1,0 +1,30 @@
+{
+  "schema": "windows-virtual-page-residency-control-v1",
+  "api": "K32QueryWorkingSetEx",
+  "owned_anonymous_demand_zero_bytes": 2097152,
+  "target": "same-process test allocation",
+  "overlapping_input_ranges_deduplicated": true,
+  "native_model_started": false,
+  "memory_contents_copied_by_sampler": false,
+  "observed": {
+    "demand_zero": {
+      "page_bytes": 4096,
+      "unique_virtual_pages_in_ranges": 512,
+      "resident_pages": 0,
+      "resident_page_bytes": 0
+    },
+    "half_touched": {
+      "page_bytes": 4096,
+      "unique_virtual_pages_in_ranges": 512,
+      "resident_pages": 256,
+      "resident_page_bytes": 1048576
+    },
+    "all_touched": {
+      "page_bytes": 4096,
+      "unique_virtual_pages_in_ranges": 512,
+      "resident_pages": 512,
+      "resident_page_bytes": 2097152
+    }
+  },
+  "source_sha256": "05590941abb0728eb975664e75cec378ad16b1efceefa65ca22edea29deec82b"
+}

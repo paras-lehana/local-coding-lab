@@ -1,5 +1,11 @@
 # Bounded Windows CPU preparation stages
 
+## CPU cache page residency control
+
+`kv_working_set.py` uses Windows `K32QueryWorkingSetEx` to count resident pages that overlap known buffer ranges. Run `python experiments/cpu-memory/kv_working_set.py` from the repo root to test a 2 MiB allocation in the sampler's own process. The observed counts were 0 pages at allocation, 256 after writing half and 512 after writing all 2 MiB. The same control passes with a duplicated overlapping range included in the query. [Control receipt](../../reports/2026-12-07-windows-kv-page-sampler-control.json) · [Microsoft API reference](https://learn.microsoft.com/en-us/windows/win32/api/psapi/nf-psapi-queryworkingsetex)
+
+For a model trial, pass the already verified process handle and the CPU KV ranges reported by a separately instrumented backend. Compare readiness, cold prompt, exact repeat, middle edit and omitted history. The sampled page total includes any adjacent allocations sharing a boundary page. Native KV allocation, active slot tokens, and full process working set remain separate counters. Keep virtual addresses and raw logs in local evidence. The control has no model measurements.
+
 **Harmless validation completed, 3 December2026; no model stage has run.**
 It is intended for short tokenizer/metadata and dry-allocation commands before
 a separate CPU model qualification.
