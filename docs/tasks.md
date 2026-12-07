@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December · grade the archived Qwen4 edit and TTL boundary.** The exact recorded Continue proposal passes all six frozen merge groups in the isolated runner. Its original editor file is unchanged. The separate, unchanged Qwen4 TTL answer rejects NaN where Bonsai accepted it. Both finish without a new inference run. The live accept/save and rule freshness benchmark is next. [Proposed edit grade](../reports/2026-12-07-qwen4-35b-q4-archived-continue-proposal-grade.json) · [NaN probe](../reports/2026-12-07-qwen4-35b-q4-ttl-nan-diagnostic.json)
+
 **7 December · owner-switch checkpoint.** Marked Qwen4 Q4 as the next live run. Start with a verified normal VS Code save and changed-source reread, then increase actual context and run the same task on Flash-Next. Preserved the completed but answerless DeepSeek publisher-prompt attempt, the dense queue and the three remaining CPU cache residency pairs. The new phase awaits the operator-model switch. [Exact resume order](tasks/2026-12-05-qwen4-35b-plan/2026-12-06-next-phase.md#owner-switch-checkpoint--7-december) · [Article takeaways](../articles.md)
 
 **7 December 23:30 IST · check the DeepSeek publisher prompt.** Both stock assistant-continuation modes add extra thinking tags. No inference request reaches that renderer control. A new exact runtime scope changes only the final Jinja generation branch and verifies the same visible user content plus one thinking start. [Stock continuation evidence](../reports/2026-12-07-deepseek-14b-q4-greeting-publisher-ws8p5-s73.json)

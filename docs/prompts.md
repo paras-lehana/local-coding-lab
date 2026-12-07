@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**7 December · finish two queued Qwen4 offline grades at the switch checkpoint.** Tested only the unchanged archived Continue proposal and TTL/LRU answer inside the verified Linux namespace. The proposed code passes 12/12 points and the TTL implementation rejects NaN. The actual editor save and changed-source read remain the next live evidence. [Qwen4 report](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md#normal-vs-code-and-continue)
+
 **7 December · bookmark the campaign and plan Qwen4 first.** Reviewed both supplied articles and the four charts. Updated the existing Qwen4 plan with the exact stopped position, a quality-first comparison against Flash-Next and Bonsai 2.5, verified GGUF and MTP options, and the long-context and editor scoring gates. The next live run starts after the owner switches the operator model. [Resume plan](tasks/2026-12-05-qwen4-35b-plan/2026-12-06-next-phase.md#owner-switch-checkpoint--7-december) · [Article ledger](../articles.md)
 
 **7 December · compare native and supplied sources on Qwen2.5-Coder-14B.** The frozen TTL/LRU source body passes 4/34. Tool discovery gets zero reads in both auto and required modes. In the 2K supplied-source run the exact repeat reuses 1,038 tokens, the middle edit retains 436, and the omitted-history question returns `UNKNOWN`. The higher-residency pair keeps cache precision separate from the memory ceilings used in the first qualification. [Qwen 14B experiments](tasks/2026-12-07-qwen25-coder14/qwen25-coder-14b-q4.md)

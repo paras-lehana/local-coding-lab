@@ -1,0 +1,36 @@
+{
+  "schema": "archived-editor-proposal-grade-v1",
+  "model_roster_id": "M53",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "channel": "normal Continue Agent",
+  "condition": "original completed edit tool proposal",
+  "scope": "src/config_loader.py",
+  "new_inference": false,
+  "editor_edit_accepted_and_saved": false,
+  "changed_file_freshness_observed": false,
+  "candidate_sha256": "ca52ffa017c05625c81bdd7ddd35700f66dd4693e6836d6ef97b19080db1f748",
+  "original_workspace_source_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+  "workspace_source_untouched": true,
+  "wire_request_sha256": "28a54d0d18aa77d5a192a777f6c8c104157a06e350f4b986c8c4c4f48a04a2c9",
+  "wire_response_sha256": "b18291b8cd66849676e208d5691b651af7145b8572428ab5da58551d93eec5ca",
+  "wire_original_file_proof_sha256": "3d478175e24f47fc0aff97733eaadbe1f89cfb261eb343f9a2df108a63e0f8fd",
+  "trusted_checks_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+  "trusted_isolation_runner_sha256": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9",
+  "review_sha256": "7c43a27d47968298ed987da4dbeba3813858fec2bc7d51e79714feb0db28241e",
+  "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+  "frozen_grade": {
+    "status": "graded",
+    "groups": {
+      "test_deep_mutable_isolation": true,
+      "test_dictionary_scalar_conflicts": true,
+      "test_false_and_empty_values": true,
+      "test_invalid_roots": true,
+      "test_nested_defaults_and_unknown_keys": true,
+      "test_repeated_calls": true
+    },
+    "passed": 6,
+    "total": 6,
+    "points": 12,
+    "possible": 12
+  }
+}

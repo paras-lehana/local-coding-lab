@@ -258,6 +258,10 @@ The separate normal Agent task reached an actual file read and a proposed edit. 
 
 The private captures are `qwen4-35b-owned-editor-run-20261206-a/backend/wire/request-0003` and `request-0004`. The exact fourth response SHA-256 is `b18291b8cd66849676e208d5691b651af7145b8572428ab5da58551d93eec5ca`. The source-delivery proof SHA-256 is `3d478175e24f47fc0aff97733eaadbe1f89cfb261eb343f9a2df108a63e0f8fd`. The original and post-close file SHA-256 is `9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff`. The owned Job was empty, the engine exited and before/after event snapshots matched. [Next edit and freshness test](2026-12-06-next-phase.md#execution-order)
 
+**7 December offline grading.** The unchanged replacement proposed by that real `edit_existing_file` call passes **6/6 isolated merge groups, 12/12 points**. It retains defaults and unknown keys, respects falsy values, replaces dictionary/scalar conflicts, isolates nested mutables, separates repeated calls, and rejects invalid roots. The original VS Code target remains byte-identical. Continue's acceptance, the saved edit, and the follow-up source read have separate pending checks. [Exact proposed code grade](../../../reports/2026-12-07-qwen4-35b-q4-archived-continue-proposal-grade.json)
+
+**Supplemental TTL comparison.** The same unchanged capped Qwen4 Python that passed 34/34 rejects a NaN TTL with `ValueError`. The same input on Bonsai 2.5 and Dory 4B left the item retrievable after advancing the clock. This is a separate diagnostic with the original frozen scores retained. [Qwen4 NaN](../../../reports/2026-12-07-qwen4-35b-q4-ttl-nan-diagnostic.json) · [Bonsai NaN](../../../reports/2026-12-07-bonsai-2p5-gpu30-ttl-nan-diagnostic.json)
+
 ## Checklist before rotation
 
 | Item | Status | Evidence or next step |
@@ -269,5 +273,5 @@ The private captures are `qwen4-35b-owned-editor-run-20261206-a/backend/wire/req
 | Context and memory | incomplete | 4K and 8K capacity measured at the same 1,040-token input. The corrected 2,024-token replay matched every final while leaving the 8K allocation unchanged. Two 4K q8_0 placement controls retained all four finals and reduced cache allocation. Actual 4K and larger inputs and editor-session retention remain open. |
 | Precision and useful tuning | incomplete | The four-way 4K cache comparison and 0/4/8 routed GPU expert placement screen are done. High/low/off/xhigh are verified on greetings. Larger inputs, batch sizing, other weight quants and high versus xhigh coding remain open. |
 | Advertised strengths | incomplete | Eight Indic prompts and screenshot diagnostics ran. Video support still needs a qualified path. The tested endpoint generates text from image inputs. |
-| Live VS Code | incomplete | Normal Continue greeting, four attachments, exact tool read and edit proposal verified. Accept/save/grade, changed-file memory and separate Copilot run are pending. |
+| Live VS Code | incomplete | Normal Continue greeting, four attachments, exact tool read and edit proposal verified. The archived proposal passes all six isolated merge groups. Accept/save/grade, changed-file memory and a separate Copilot run are pending. |
 | Decision and reproducibility | incomplete | Strong linked-file evidence, partial coding and real Continue results. Final selection follows the matched comparison. The Q4 shards are retained. |

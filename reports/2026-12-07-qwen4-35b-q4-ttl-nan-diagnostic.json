@@ -1,0 +1,19 @@
+{
+  "schema": "qwen4-35b-q4-nan-ttl-diagnostic-v1",
+  "model_roster_id": "M53",
+  "condition": "high effort, 512 thought tokens, 3072 total tokens",
+  "new_inference": false,
+  "source_repaired": false,
+  "frozen_grade_points": "34/34",
+  "changes_frozen_grade": false,
+  "diagnostic": {
+    "rejects_nan_ttl": true,
+    "retains_nan_value_after_elapsed_time": null
+  },
+  "evidence": {
+    "unchanged_response_sha256": "0b46e36a1e54a5a626f561ca4e69c4b7fcdf1f302bc656a06203cabda39d3b06",
+    "unchanged_frozen_grade_sha256": "14c764fe49d2365157f7e5aff64e2631272aa1eef28c57c261256b022d31f298",
+    "isolation_runner_sha256": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9",
+    "isolated_result_sha256": "8ec01348cfc961bac33139009b42bec00bf0ec7a5d659736dc845d2819d9456d"
+  }
+}
