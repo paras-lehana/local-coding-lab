@@ -1,0 +1,55 @@
+{
+  "schema": "local-coding-lab-exact-storage-rotation-v1",
+  "rotation_for": "M49 Gemma 3 12B QAT-derived text",
+  "source_review_commit": "eee9c14a27c443348398a791175544be71c338b6",
+  "deployment_projections_verified": 9,
+  "retired_artifacts": [
+    {
+      "id": "qwen35-4b-q6",
+      "repo": "unsloth/Qwen3.5-4B-GGUF",
+      "revision": "e87f176479d0855a907a41277aca2f8ee7a09523",
+      "filename": "Qwen3.5-4B-Q6_K.gguf",
+      "bytes": 3525956768,
+      "sha256": "fdedd781c9ce676ab66b018ca247ff78e8a33c98098a822c1e2d5075e7718f66",
+      "report": "reports/2026-12-03-qwen35-4b-q6-gpu33-cpu4-full12.json",
+      "report_sha256": "b75d9937ca6b0aee5b1a97dacce030f1ffc3189563cbf74f9eac363d9b040206",
+      "state": "retired",
+      "expanded_checklist_complete": false
+    },
+    {
+      "id": "qwen3-4b-thinking2507-q6",
+      "repo": "unsloth/Qwen3-4B-Thinking-2507-GGUF",
+      "revision": "f40adb104d4d44aee52f398b60597c5866a973a3",
+      "filename": "Qwen3-4B-Thinking-2507-Q6_K.gguf",
+      "bytes": 3306261632,
+      "sha256": "1e849aece19183640fb2a0401e14e28cab540e67f28d495879b04ad5a94a2b16",
+      "report": "reports/2026-12-04-qwen3-thinking2507-q6-gpu10-cpukv16k-publisher-context.json",
+      "report_sha256": "bd5b7efa7b81e07952072731de8f2247e644fcb15653fe1ac73eb8954798975c",
+      "state": "retired",
+      "expanded_checklist_complete": false
+    },
+    {
+      "id": "dhir-2b-q8",
+      "repo": "zenteiq-ai/Dhir-2B-GGUF",
+      "revision": "47ec37e770738564032c7216d0223a2d349ef792",
+      "filename": "Dhir-2B-Q8_0.gguf",
+      "bytes": 2163767872,
+      "sha256": "1576cf1d75a34af6c84349dd3fdbd9db1b7af313a19f323ab380b4233725c949",
+      "report": "reports/2026-12-02-dhir-q8-common-coding.json",
+      "report_sha256": "a166e78e22e643c4f0cc890416ee68b03ada4107d8a3aa8c05fed35262bc5e88",
+      "state": "retired",
+      "expanded_checklist_complete": false
+    }
+  ],
+  "all_confirmed_absent": true,
+  "dry_run_verified": true,
+  "free_bytes_before": 13406224384,
+  "free_bytes_after": 22402211840,
+  "inference_started_by_rotation": false,
+  "evidence_sha256": {
+    "review.json": "30fa12af54b0bc869fac12cf13e861f5c91f134bc9db4693c7bfc69fff461b39",
+    "execution-plan.json": "2a1e77837762394dd30f68d9b6d17dd55ab76e912e7ccb98cd78a433dac14ebf",
+    "dry.json": "1c6c18d15c912fb9e3f92a247105b5215cb4d99b966a907131c40ea23d396787",
+    "applied.json": "fd282985fef115a51af281ae048f4e29b6b77ee4c04dc6ad99244de2c9bcf901"
+  }
+}

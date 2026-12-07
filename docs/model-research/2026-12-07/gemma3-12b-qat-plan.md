@@ -22,6 +22,8 @@ The text-only transfer needs approximately **20.02 GiB** free with the existing 
 
 These three files total **8,995,986,272 bytes**. The projected free space is **20.91 GiB** at the reviewed snapshot. Recheck exact resolved paths, full hashes, current deployment references and physical free space before applying. Keep Dory for the outstanding replay, Qwen3-4B-Instruct-2507 for the successful linked-file comparison, and the Qwen4 and Bonsai reference weights. The older models retain their published reports, pinned source revisions and open checklist items. Verify text first. Stage the projector only after a measured text qualification and sufficient disk space.
 
+**Applied on 7 December.** A dry run and the final operation verified the same three full hashes. Nine current deployment projections contained none of the filenames. Measured available space increased from **12.49 to 20.86 GiB**. The pinned Gemma text transfer then started. It requires a full SHA match before header inspection and its separate 2K CPU test. [Exact-file retirement receipt](../../../reports/2026-12-07-gemma3-12b-exact-storage-rotation.json)
+
 ## Trial sequence
 
 | Step | Fixed question and model-specific change | Acceptance evidence |

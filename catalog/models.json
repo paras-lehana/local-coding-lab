@@ -496,7 +496,7 @@
       "sha256": "1576cf1d75a34af6c84349dd3fdbd9db1b7af313a19f323ab380b4233725c949",
       "upstream": "https://huggingface.co/zenteiq-ai/Dhir-2B",
       "license": "apache-2.0",
-      "status": "2Dec Q8 fully hash-verified; matched CPU4K Indic3/6 strict contracts,5/9 code vectors. File probe reads6/6 but fills4K context without a complete answer; final quality unscored. GPU/context controls pending; no promotion.",
+      "status": "7Dec exact Q8 weight retired after report and SHA verification. CPU4K Indic 3/6 strict contracts and 5/9 code vectors. Six real file reads fill 4K without a final. Q4 remains installed.",
       "architecture": "dhir",
       "thinking": "Native nothink template; no verified high/xhigh switch. Native16K context.",
       "required_runtime": "zenteiq-research/llama.cpp 4e70a3aa6f6f3511aff4985b4e45c1f88929651c"
@@ -540,7 +540,7 @@
       "upstream": "https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
       "license": "apache-2.0",
       "architecture": "qwen35 (4B dense hybrid:32blocks,24Gated DeltaNet recurrent and8full attention; hidden2560,FFN9216,16Q/4KVheads,head256; tied embedding/output; 426actualGGUFtensors,noMTP; native262144; source4231b23dc2c4)",
-      "status": "Prepared3December source-only CPU4K candidate. Twoadjacent8MiB HTTP206ranges provide completeGGUFheader; this is not completeweightdownload or localfullhash. Native load, allocation, tools, quality and editor tests unrun.",
+      "status": "7Dec exact weight retired after SHA verification. The full GPU coding attempt has one whole-task pass, and normal Continue repeats incorrect instruction paths. Original CPU and GPU reports retain other outcomes and open tests.",
       "thinking": "EmbeddedGGUFtemplate requires explicit enable_thinking boolean: trueopens<think>,falseorundefinedclosesit. Publishercurrenttemplate defaults thinking whenundefined and differs in tool argument handling. Initialprofile thinking=false; no native high/xhigh field verified.",
       "chat_template_sha256": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67",
       "reviewed_header_json_sha256": "0106d7cc0d78176b2b729b5a69b48c207896708e23a6c585f362f1016d2f4f53",
@@ -596,7 +596,7 @@
       "upstream": "https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/tree/768f209d9ea81521153ed38c47d515654e938aea",
       "license": "apache-2.0",
       "architecture": "qwen3",
-      "status": "Exact Q6 artifact downloaded/full-hash verified4DecemberIST; own398-tensor/header/template reviewed. Native admission, response, quality and editor validation remain untried.",
+      "status": "7Dec exact Q6 weight retired after report and SHA verification. Capped reasoning delivers TTL/LRU and merge with failed whole contracts. The lower-memory context repeat times out. Native responses and open editor tests remain in its report.",
       "thinking": "Separately trained thinking-only2507 checkpoint; own open-think template and empty kwargs, no off/high/ultra switch"
     },
     "qwen25-coder7b-q4": {
