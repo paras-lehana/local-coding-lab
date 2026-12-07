@@ -1,0 +1,48 @@
+{
+  "schema": "param1-2p9b-q4-static-artifact-review-v1",
+  "candidate": "bharatgenai/Param-1-2.9B-Instruct",
+  "publisher_revision": "50f1009ff96dd50a835c9123fbce07bb16bfe44c",
+  "artifact": {
+    "repo": "arunmcops/Param-1-2.9B-Instruct-GGUF",
+    "revision": "36bfaad11e8c494d982517f48e004de641def42f",
+    "filename": "Param-1-2.9B-Instruct-Q4_K_M.gguf",
+    "bytes": 1820317888,
+    "sha256": "11bbaa8d5c6d6d7c6ec64947f5a4b5bb29ecebe6642a10ecd42404039ece23c0",
+    "method": "bounded four-connection HTTP ranges and full SHA256",
+    "started": 1796624034.01364,
+    "finished": 1796624223.6333115,
+    "free_disk_before": 18108813312,
+    "free_disk_after": 16267018240,
+    "inference_started": false
+  },
+  "configured_metadata": {
+    "general.architecture": "llama",
+    "tensor_count": 291,
+    "llama.block_count": 32,
+    "llama.embedding_length": 2048,
+    "llama.attention.head_count": 16,
+    "llama.attention.head_count_kv": 8,
+    "llama.context_length": 8192,
+    "tokenizer.ggml.model": "llama",
+    "tokenizer.ggml.bos_token_id": 2,
+    "tokenizer.ggml.eos_token_id": 256001
+  },
+  "publisher_card_context_tokens": 2048,
+  "first_qualification_target_tokens": 2048,
+  "template": {
+    "source_git_blob_oid": "4dab82e31946ba5bd33cf51b993dfc61be37d38b",
+    "bytes": 3130,
+    "sha256": "9215cee970b5c8d15c7f9c6e257082068c1899a46634824ce3809ffd67f42cab",
+    "source_matches_publisher_blob": true,
+    "no_tools_static_sha256": "2b5161845c31f50baece36e80603729cef9a7fe6aafee33d9a54ecc12ec66836",
+    "tool_history_static_sha256": "4ec127bc69be6a440a7e5abd6fd7d0b428cbf25f9de98d9bf8a5f42db5a2fd5e",
+    "static_role_markers_observed": true,
+    "static_tool_markers_observed": true
+  },
+  "inference_started": false,
+  "scope": "Exact file and offline Jinja2 syntax/render review. Runtime parsing, inference and quality are unmeasured.",
+  "evidence_sha256": {
+    "header": "bb4b92dd1fa6c93c7796a39b2f2182dbbd45381536991cafae5943490b0205a6",
+    "verified_download": "8213d36cd69646354a7921716c721ea164cd23c52454fa0cefbc29a2686ca5f4"
+  }
+}

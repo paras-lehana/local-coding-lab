@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**7 December · use exact Hindi and code strings with the two published tokenizers.** Verified both locally installed wheels and tested corpus, code identifiers and streaming byte fidelity offline. Verified the acquired Param-1 header and its official template identity without loading the native model. [Chariot and Param-1 record](model-research/2026-12-07/param1-and-chariot.md)
+
 **7 December · recover the interrupted Bonsai q8_0 run.** Matched the actual run stop to the captured Windows boot and fatal Memory machine check. Retained earlier complete responses and the empty middle-edit capture in their original location. Continue with standalone report and registry checks and prepare the next pinned candidate. [Hardware-stop evidence](../reports/2026-12-07-bonsai-ptq1-gpu30-cpuq8-whea124-stop.json)
 
 **7 December · separate Sarvam retention, speed and syntax.** Matched GPU/RAM f16/q8_0 cache settings at one configuration and 7,642 actual tokens. The long fixture exposed literal transliteration in every arm despite correct prefix reuse. The short copy examples succeeded. The reviewed, unchanged Python completions passed one of six isolated behavioral checks. [Sarvam report](tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md)

@@ -1,0 +1,497 @@
+{
+  "schema": "chariot-indic-shift-1p0-offline-control-v1",
+  "chariot_llm_weights_loaded": false,
+  "model_identities_added": 0,
+  "source": {
+    "indic-shift": {
+      "version": "1.0.0",
+      "wheel_sha256": "f789239a51df5caceb822b7fe43f9e32e78ab4b8aa482866ab19f73013de5234"
+    },
+    "tokenizers": {
+      "version": "0.22.2",
+      "wheel_sha256": "c9ea31edff2968b44a88f97d784c2f16dc0729b8b143ed004699ebca91f05c48"
+    },
+    "sarvam_shared_wire_evidence_sha256": "898bc01be1089a60f33dcbdcd9d61f7f853bab28b34f550006023fa5b133b050"
+  },
+  "results": {
+    "131k": {
+      "vocabulary_size": 131072,
+      "offline_data_sha256": "4cd92628f979558311ced0f72b4bbb3f6a18974f4cd761403db6d64fa5566a7c",
+      "exact_full_count": 20,
+      "exact_stream_count": 20,
+      "fixture_count": 20,
+      "mean_tokens_on_predeclared_nonempty_core": 16
+    },
+    "262k": {
+      "vocabulary_size": 262144,
+      "offline_data_sha256": "d075a93f2cd1654d7938502136550f429ea2647f54dcd4895331dec75c3582bf",
+      "exact_full_count": 20,
+      "exact_stream_count": 20,
+      "fixture_count": 20,
+      "mean_tokens_on_predeclared_nonempty_core": 14.666666666666666
+    }
+  },
+  "cases": [
+    {
+      "fixture": "hindi-rule",
+      "tag": "hi",
+      "input_text": "स्थानीय निर्देश पहले पढ़ें और हर फ़ाइल का पथ ठीक वैसा ही लिखें।",
+      "utf8_bytes": 165,
+      "unicode_codepoints": 63,
+      "raw_text_sha256": "b06fe4e136ef1147707d1f905645bc3d9736af20a2106a33b7e1cd1a2b8f1761",
+      "sarvam_native_tokens_without_special": null,
+      "indic_shift": {
+        "131k": {
+          "tokens": 16,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "4bbb03f3acd5e68740cf547790f4ec381307a7ef2f9ed7ede9bf99420c1087b3"
+        },
+        "262k": {
+          "tokens": 14,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "634b317b9d779ee0000e512d0d0a514babe4861f9c1fae3145a332342312e206"
+        }
+      }
+    },
+    {
+      "fixture": "english-rule",
+      "tag": "en",
+      "input_text": "Read the local instructions first. Copy each file path exactly as written.",
+      "utf8_bytes": 74,
+      "unicode_codepoints": 74,
+      "raw_text_sha256": "99b5ec991a82a0fb206678699b4f06f7176d15abcd13b113cb124aab2d414c1b",
+      "sarvam_native_tokens_without_special": null,
+      "indic_shift": {
+        "131k": {
+          "tokens": 14,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "48f7e2f1e5f4c4978316d511d2b84092a5ca9a70260be037da142702d65cc51f"
+        },
+        "262k": {
+          "tokens": 14,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "48f7e2f1e5f4c4978316d511d2b84092a5ca9a70260be037da142702d65cc51f"
+        }
+      }
+    },
+    {
+      "fixture": "hinglish-draft",
+      "tag": "mixed",
+      "input_text": "Is function ki settings बदलो, लेकिन config/आज.json को exactly preserve करो।",
+      "utf8_bytes": 109,
+      "unicode_codepoints": 75,
+      "raw_text_sha256": "3c64d0ac825abc907b5b64401ca1c4a42bfa9a2f1ac183da92052dfeca1571a7",
+      "sarvam_native_tokens_without_special": null,
+      "indic_shift": {
+        "131k": {
+          "tokens": 16,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "59e9cbd9a054658e8be5f62946a2f56e557427f00e4f291e0cdd15d6a0a1e768"
+        },
+        "262k": {
+          "tokens": 16,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "59e9cbd9a054658e8be5f62946a2f56e557427f00e4f291e0cdd15d6a0a1e768"
+        }
+      }
+    },
+    {
+      "fixture": "bengali",
+      "tag": "bn",
+      "input_text": "নির্দেশ পড়ে আজকের লগটি ঠিক ফাইলপথে রাখুন।",
+      "utf8_bytes": 114,
+      "unicode_codepoints": 42,
+      "raw_text_sha256": "8f7c0824d8db6b9a8b56f21b353b821f8b6549149ff8740d71cd6aceba6482b6",
+      "sarvam_native_tokens_without_special": null,
+      "indic_shift": {
+        "131k": {
+          "tokens": 11,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "a7c082b079ee179e6ca5a7ea5b40f6ba58b793fdf223f8f1bc76c5526b43a976"
+        },
+        "262k": {
+          "tokens": 10,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "7514e3075348dff110ba27623c49e9adbd2e7bf881cd892e5c81a9b6f4412828"
+        }
+      }
+    },
+    {
+      "fixture": "punjabi",
+      "tag": "pa",
+      "input_text": "ਪਹਿਲਾਂ ਸਥਾਨਕ ਹਦਾਇਤਾਂ ਪੜ੍ਹੋ। ਫਾਈਲ ਦਾ ਨਾਮ ਨਾ ਬਦਲੋ।",
+      "utf8_bytes": 128,
+      "unicode_codepoints": 48,
+      "raw_text_sha256": "e03e002ec6d06a226a52aafb52602ceb1845ab827f49d635f3288371c8814a43",
+      "sarvam_native_tokens_without_special": null,
+      "indic_shift": {
+        "131k": {
+          "tokens": 14,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "71897ab3d2dd1946c9e5bf7714a7aefe91b428182b5dfc91059797b571e73926"
+        },
+        "262k": {
+          "tokens": 13,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "bfe022854caed9ed00f2635d7014876b33ea727da9819f736c5155728da61d17"
+        }
+      }
+    },
+    {
+      "fixture": "gujarati",
+      "tag": "gu",
+      "input_text": "ફાઇલનું નામ બદલો નહીં અને મૂળ ભાષા જાળવો.",
+      "utf8_bytes": 107,
+      "unicode_codepoints": 41,
+      "raw_text_sha256": "dbb8440ed3e1c63facc07850d644789afbdd4e3e59f44d332b0776cc8a4f4667",
+      "sarvam_native_tokens_without_special": null,
+      "indic_shift": {
+        "131k": {
+          "tokens": 13,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "e62323e5cb1fc074f4a44f0b82434cd79de95e4a110134c83bdfe28cbc417183"
+        },
+        "262k": {
+          "tokens": 12,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "444adbaa928618562865b6091c4808da569b54d2be92bcf0e5526e535ed30b0d"
+        }
+      }
+    },
+    {
+      "fixture": "tamil",
+      "tag": "ta",
+      "input_text": "உள்ளூர் வழிமுறைகளை முதலில் படித்து கோப்புப் பெயரை மாற்றாதீர்கள்.",
+      "utf8_bytes": 178,
+      "unicode_codepoints": 64,
+      "raw_text_sha256": "ef0f13ffecc919e96d32079f146f8918cb373a7e5c77452b01382d678db4a44a",
+      "sarvam_native_tokens_without_special": null,
+      "indic_shift": {
+        "131k": {
+          "tokens": 14,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "e19477fa7d296c4069060382954e7e63b9f17c858d549c3bb859425a6e7cdb43"
+        },
+        "262k": {
+          "tokens": 12,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "dcefb0f133550b57d60694d83b552b6869a4f992c97d99a41544b0b4af52380d"
+        }
+      }
+    },
+    {
+      "fixture": "telugu",
+      "tag": "te",
+      "input_text": "స్థానిక సూచనలను ముందుగా చదవండి. ఫైలు పేరును మార్చవద్దు.",
+      "utf8_bytes": 149,
+      "unicode_codepoints": 55,
+      "raw_text_sha256": "6f738a2d0a8cf5b1e3ad9e2552f25704c46d0ee8c582fc856846ae26a6a2bdc1",
+      "sarvam_native_tokens_without_special": null,
+      "indic_shift": {
+        "131k": {
+          "tokens": 16,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "cc8f1945409bd2f5b993b7f2543021f4b69b43fbf6d7f91c5892123512a0bfeb"
+        },
+        "262k": {
+          "tokens": 13,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "9699841f48006096e37ec53ff70f126ba39ae35787a4ad012f8f59b1aad74fb0"
+        }
+      }
+    },
+    {
+      "fixture": "kannada",
+      "tag": "kn",
+      "input_text": "ಸ್ಥಳೀಯ ಸೂಚನೆಗಳನ್ನು ಓದಿ. ಕಡತದ ಹೆಸರನ್ನು ಬದಲಿಸಬೇಡಿ.",
+      "utf8_bytes": 130,
+      "unicode_codepoints": 48,
+      "raw_text_sha256": "2627cb8c806c7cd1e16de842046b66df8f3cba1210667c686973de60efb6d69c",
+      "sarvam_native_tokens_without_special": null,
+      "indic_shift": {
+        "131k": {
+          "tokens": 15,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "4e5acff1fee6bf80a5e2cae0c271856dc4d869e5d621f2662388129f066494c5"
+        },
+        "262k": {
+          "tokens": 12,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "1ed8ded95efd821d2d480cf4ec8e98bd12e99bf0ce39627c461ac0641b9249cc"
+        }
+      }
+    },
+    {
+      "fixture": "malayalam",
+      "tag": "ml",
+      "input_text": "ആദ്യം പ്രാദേശിക നിർദ്ദേശങ്ങൾ വായിക്കുക. ഫയലിന്റെ പേര് മാറ്റരുത്.",
+      "utf8_bytes": 176,
+      "unicode_codepoints": 64,
+      "raw_text_sha256": "2839a4a1afda23fccbf6bccf5bd5913f9afe9374db8761cc1a514189796ef3ba",
+      "sarvam_native_tokens_without_special": null,
+      "indic_shift": {
+        "131k": {
+          "tokens": 15,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "c1e108802a39c640fc90bfed4fc2ca0e14bedc3dae1e3fbbbbf3ccd558e15939"
+        },
+        "262k": {
+          "tokens": 13,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "a80775459c50ee85fd43b2ec769664e7a83e244c4101d546c2032e88bef6ad7f"
+        }
+      }
+    },
+    {
+      "fixture": "odia",
+      "tag": "or",
+      "input_text": "ସ୍ଥାନୀୟ ନିର୍ଦ୍ଦେଶ ପଢ଼ନ୍ତୁ ଏବଂ ଫାଇଲ୍ ନାମ ବଦଳାନ୍ତୁ ନାହିଁ।",
+      "utf8_bytes": 151,
+      "unicode_codepoints": 55,
+      "raw_text_sha256": "9bafb0b4b00cc7247b88ca909c3eefbb458d761983974f4a34936c2b64f74a50",
+      "sarvam_native_tokens_without_special": null,
+      "indic_shift": {
+        "131k": {
+          "tokens": 12,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "1112bbcd3996d061d6f79da6e84ced6d115f9ea959b9c9d9bf0708277e0d0997"
+        },
+        "262k": {
+          "tokens": 10,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "f7d7314a636aa3f7aaa567f812453a50bfa5b830ddeec849fec3b48a4cf45064"
+        }
+      }
+    },
+    {
+      "fixture": "mixed-numerals",
+      "tag": "mixed",
+      "input_text": "0123 | १२३ | ১২৩ | ੧੨੩ | ૧૨૩ | ௧௨௩ | ౧౨౩ | ೧೨೩ | ൧൨൩",
+      "utf8_bytes": 100,
+      "unicode_codepoints": 52,
+      "raw_text_sha256": "25c38cb7578d5b6f53130b46b4a937e04ae5a2f02662f87c635799db991e506d",
+      "sarvam_native_tokens_without_special": null,
+      "indic_shift": {
+        "131k": {
+          "tokens": 29,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "a32b3f22319297d82b83dcb0272a855239c81bac9f68a87bac970cb7a8367612"
+        },
+        "262k": {
+          "tokens": 29,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "a32b3f22319297d82b83dcb0272a855239c81bac9f68a87bac970cb7a8367612"
+        }
+      }
+    },
+    {
+      "fixture": "code-and-literal",
+      "tag": "code",
+      "input_text": "def config_path():\r\n\treturn \"logs/आज.txt\"  # बिना बदलाव\r\n",
+      "utf8_bytes": 79,
+      "unicode_codepoints": 57,
+      "raw_text_sha256": "bb6a577470e2eb5af3eaa2c43ed3b80ad5a23c84d70a786f9662336c91f04d1c",
+      "sarvam_native_tokens_without_special": null,
+      "indic_shift": {
+        "131k": {
+          "tokens": 17,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "554e410cef1a8e263430ce399e8297825c578229a3ae7444d2817a9cfb6d40db"
+        },
+        "262k": {
+          "tokens": 17,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "554e410cef1a8e263430ce399e8297825c578229a3ae7444d2817a9cfb6d40db"
+        }
+      }
+    },
+    {
+      "fixture": "unicode-normalization-and-joiners",
+      "tag": "mixed",
+      "input_text": "café / café | क्‍ष / क्‌ष | 🧪",
+      "utf8_bytes": 51,
+      "unicode_codepoints": 30,
+      "raw_text_sha256": "18dcc60973613456abd41127a44d05ceb570552fbf9dcfc143beefc3a0cc64ee",
+      "sarvam_native_tokens_without_special": null,
+      "indic_shift": {
+        "131k": {
+          "tokens": 16,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "ecf29899281705981d80b73936e718e7ad57db64303d87271584f36ffa9bfd8c"
+        },
+        "262k": {
+          "tokens": 15,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "5f4d71dbe357cbcfe33161d99d215fa9ee750cb4ffcd0649348d813cd9ca2159"
+        }
+      }
+    },
+    {
+      "fixture": "tabs-and-instructions",
+      "tag": "code",
+      "input_text": ".github/instructions/v2/python.md\t.claude/CLAUDE.md\nAGENTS.md\n",
+      "utf8_bytes": 62,
+      "unicode_codepoints": 62,
+      "raw_text_sha256": "944389422616594ef9e03c898ac77a9df09cc2bf1254f10daf6336d87e9c4bb6",
+      "sarvam_native_tokens_without_special": null,
+      "indic_shift": {
+        "131k": {
+          "tokens": 22,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "b8c70e189c4f95d04cdd1794d9719e41c2edf35707ba355dedfae368339771e6"
+        },
+        "262k": {
+          "tokens": 20,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "40874756d573efb85195c81e61e17176b1511f97a2501ec486af6df436f843a0"
+        }
+      }
+    },
+    {
+      "fixture": "empty",
+      "tag": "empty",
+      "input_text": "",
+      "utf8_bytes": 0,
+      "unicode_codepoints": 0,
+      "raw_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sarvam_native_tokens_without_special": null,
+      "indic_shift": {
+        "131k": {
+          "tokens": 0,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "262k": {
+          "tokens": 0,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    },
+    {
+      "fixture": "sarvam-hindi-karnataka",
+      "tag": "shared-sarvam",
+      "input_text": "कर्नाटक की राजधानी है:",
+      "utf8_bytes": 58,
+      "unicode_codepoints": 22,
+      "raw_text_sha256": "e7194db4421ffff3ccff09dc50fb5866d8767a6bc9cda5e1917c19766405cbd8",
+      "sarvam_native_tokens_without_special": 5,
+      "indic_shift": {
+        "131k": {
+          "tokens": 4,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "179a324e43a192b678af4f68f8e76c2560fbee8d93b20476f795ad84bd721c90"
+        },
+        "262k": {
+          "tokens": 4,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "179a324e43a192b678af4f68f8e76c2560fbee8d93b20476f795ad84bd721c90"
+        }
+      }
+    },
+    {
+      "fixture": "sarvam-english-karnataka",
+      "tag": "shared-sarvam",
+      "input_text": "The capital of Karnataka is:",
+      "utf8_bytes": 28,
+      "unicode_codepoints": 28,
+      "raw_text_sha256": "1a9f7cc0b60d7498bf023ce38013e9ebb2735754877204618852cf03d13504c1",
+      "sarvam_native_tokens_without_special": 9,
+      "indic_shift": {
+        "131k": {
+          "tokens": 6,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "8d6d88622c12b37dc7990d98feba30afa3eb4a9a2e9f8beec310e0ddb12cc9d0"
+        },
+        "262k": {
+          "tokens": 6,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "8d6d88622c12b37dc7990d98feba30afa3eb4a9a2e9f8beec310e0ddb12cc9d0"
+        }
+      }
+    },
+    {
+      "fixture": "sarvam-hindi-literal-path",
+      "tag": "shared-sarvam",
+      "input_text": "लॉग फ़ाइल का पथ logs/आज.txt है। पथ: ",
+      "utf8_bytes": 74,
+      "unicode_codepoints": 36,
+      "raw_text_sha256": "6929892efac836dea22c70eb89e8546c3c2c91eccb6d2a17dac214cc116b6da6",
+      "sarvam_native_tokens_without_special": 16,
+      "indic_shift": {
+        "131k": {
+          "tokens": 14,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "7ce34d6d273ed71a556c80731a90efae9b17f8441cba857e4556ccb5b63b31b3"
+        },
+        "262k": {
+          "tokens": 13,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "f08e55d7769ddd94f45616fb23b78b3813a5e02db0af3b7b52a204842a9ec55e"
+        }
+      }
+    },
+    {
+      "fixture": "sarvam-english-literal-path",
+      "tag": "shared-sarvam",
+      "input_text": "The log file path is logs/आज.txt. Path: ",
+      "utf8_bytes": 44,
+      "unicode_codepoints": 40,
+      "raw_text_sha256": "20c87cb345460fdca12593aee9e3b5b35a36a4d554ebca82aecc005fa350a8a0",
+      "sarvam_native_tokens_without_special": 15,
+      "indic_shift": {
+        "131k": {
+          "tokens": 14,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "20b1c4b311e5db6c5120760ae733edd2c24d08db1b3f973fde87c78112bb7235"
+        },
+        "262k": {
+          "tokens": 14,
+          "full_roundtrip_exact_utf8": true,
+          "stream_roundtrip_exact_utf8": true,
+          "token_ids_sha256": "20b1c4b311e5db6c5120760ae733edd2c24d08db1b3f973fde87c78112bb7235"
+        }
+      }
+    }
+  ],
+  "scope": "Local tokenizer calls over frozen synthetic text. No model inference or coding score."
+}

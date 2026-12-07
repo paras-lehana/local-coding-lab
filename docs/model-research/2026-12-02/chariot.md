@@ -1,5 +1,7 @@
 # Chariot: announced model sizes, downloads not yet verified
 
+**7 December follow-up.** Both released Indic Shift tokenizers passed 20/20 full and streaming UTF-8 round trips. This includes the exact Hindi filename, tabs, code and Unicode joiners. The three announced LLM checkpoints still await verified downloadable weights. [Local tokenizer report](../../../reports/2026-12-07-chariot-indic-shift-tokenizer-control.json) · [Current availability and test plan](../2026-12-07/param1-and-chariot.md)
+
 Verified 2 December 2026. This is a **research record, not an inference report**. No new load, latency, coding score, memory peak or editor result is claimed. Follow the [living campaign plan](../../tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md) for admission, fixtures, execution and retirement.
 
 ## Identity and availability
