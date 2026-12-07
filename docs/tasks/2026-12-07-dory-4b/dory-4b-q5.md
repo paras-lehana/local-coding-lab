@@ -40,13 +40,15 @@ Dory opened `AGENTS.md` first, then the exact GitHub and Claude routers, then th
 
 The fourth request rendered at **2,208** input tokens and reached the **525 s** whole-workflow deadline before completing the final. Scores for typed facts and citations stay open for this condition. This two-loop f16 `per_loop` arm reserved **434 MiB** of KV and peaked at **3.32 GiB** process residency. The next arm caps thinking at 128 tokens per turn and enables full SWA while keeping the same 4K slot and original question. [Deadline and actual cache measurements](../../../reports/2026-12-07-dory-4b-q5-cpu-4k-loop2-linked-files.json)
 
+Full SWA plus the 128-token thinking cap reserved **896 MiB** of KV and avoided the logged full-prompt reprocessing. The four follow-ups reused **785, 1,183, 1,686 and 2,300 tokens**. Dory again received all six distinct files, then reread the last three. It requested further tool calls and the next render reached **4,134** input tokens. The capacity check refused that turn in **516.234 s** before dispatch. Fact and citation grades remain open. This pair measures the combined change. The rendered loop shows that a smaller thinking budget alone does not establish better tool decisions. [Exact nine deliveries and cache evidence](../../../reports/2026-12-07-dory-4b-q5-cpu-4k-loop2-linked-files-budget128-swa-full.json)
+
 ## Checklist
 
 | Area | State |
 |---|---|
 | Identity and runtime | **Verified.** Pinned publisher Q5_K_M, exact header, static binary and observed CPU modules. |
 | Short replies | **Measured at one to four loops.** English literal passed across six profiles. The Hindi-path prompt reached the reasoning cutoff in each. |
-| Linked instruction files | **Partial.** Native 6/6 exact reads, starting at `AGENTS.md`. The 525 s deadline elapsed before a complete final. Typed facts and citation scores await the paired profile. |
+| Linked instruction files | **Partial.** Both profiles deliver 6/6 exact files, starting at `AGENTS.md`. The reference reached its deadline during reasoning. The tuned arm reread three sources and reached the capacity check. A final-only replay of the exact six received sources is prepared separately. |
 | Executable coding | **Pending.** Run unchanged TTL/LRU and higher-loop comparisons before assigning a score. |
 | Context and cache | **Partial.** Measured global and sliding K/V arenas at 2K and the 115 MiB `last_loop` saving. Occupied context, edits and q8_0 pending. |
 | Tuning and model strength | **Partial.** One through four separate-cache passes measured, plus shared cache at two and four passes. The dedicated reasoning-off, budget, sampling and higher-loop coding controls are open. |

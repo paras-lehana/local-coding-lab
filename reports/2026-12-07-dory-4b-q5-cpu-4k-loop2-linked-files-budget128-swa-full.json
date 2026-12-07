@@ -1,0 +1,251 @@
+{
+  "schema": "dory-q5-4k-two-loop-native-file-v1",
+  "roster_id": "M19",
+  "fixture": "file-probe-v1",
+  "runtime": "dory-98a74c9-cpu-static-v1",
+  "mode": "native tool_calls",
+  "variant": "budget128-swa-full",
+  "cache": "CPU f16 per_loop",
+  "swa_full": true,
+  "native_prompt_reprocessing_events": 0,
+  "slot": 4096,
+  "per_turn_output_cap": 512,
+  "whole_workflow_limit_s": 525,
+  "status": "closed",
+  "error": null,
+  "complete_final": false,
+  "worker_result": {
+    "status": "incomplete",
+    "scored": false,
+    "reason": "context-reserve-refused",
+    "wall_seconds": 516.234000000004
+  },
+  "ready_seconds": 4.905999999995402,
+  "turns": [
+    {
+      "turn": 0,
+      "input_tokens_preflight": 630,
+      "actual_input_tokens": 630,
+      "matches_native_count": true,
+      "output_tokens": 156,
+      "finish": "tool_calls",
+      "reserved": true,
+      "cached_tokens": 0,
+      "first_final_seconds_from_workflow_start": null,
+      "timing": {
+        "cache_n": 0,
+        "prompt_n": 630,
+        "prompt_ms": 54630.534,
+        "prompt_per_token_ms": 86.71513333333333,
+        "prompt_per_second": 11.53201248225031,
+        "predicted_n": 156,
+        "predicted_ms": 41108.833,
+        "predicted_per_token_ms": 265.2182774193548,
+        "predicted_per_second": 3.7704792057706915
+      }
+    },
+    {
+      "turn": 1,
+      "input_tokens_preflight": 995,
+      "actual_input_tokens": 995,
+      "matches_native_count": true,
+      "output_tokens": 189,
+      "finish": "tool_calls",
+      "reserved": true,
+      "cached_tokens": 785,
+      "first_final_seconds_from_workflow_start": null,
+      "timing": {
+        "cache_n": 785,
+        "prompt_n": 210,
+        "prompt_ms": 18430.36,
+        "prompt_per_token_ms": 87.76361904761904,
+        "prompt_per_second": 11.394242977348245,
+        "predicted_n": 189,
+        "predicted_ms": 51352.285,
+        "predicted_per_token_ms": 273.1504521276596,
+        "predicted_per_second": 3.6609860690717073
+      }
+    },
+    {
+      "turn": 2,
+      "input_tokens_preflight": 1471,
+      "actual_input_tokens": 1471,
+      "matches_native_count": true,
+      "output_tokens": 216,
+      "finish": "tool_calls",
+      "reserved": true,
+      "cached_tokens": 1183,
+      "first_final_seconds_from_workflow_start": null,
+      "timing": {
+        "cache_n": 1183,
+        "prompt_n": 288,
+        "prompt_ms": 26075.636,
+        "prompt_per_token_ms": 90.54040277777777,
+        "prompt_per_second": 11.044792924705652,
+        "predicted_n": 216,
+        "predicted_ms": 61085.858,
+        "predicted_per_token_ms": 284.12026976744187,
+        "predicted_per_second": 3.5196362470672016
+      }
+    },
+    {
+      "turn": 3,
+      "input_tokens_preflight": 2174,
+      "actual_input_tokens": 2174,
+      "matches_native_count": true,
+      "output_tokens": 216,
+      "finish": "tool_calls",
+      "reserved": true,
+      "cached_tokens": 1686,
+      "first_final_seconds_from_workflow_start": null,
+      "timing": {
+        "cache_n": 1686,
+        "prompt_n": 488,
+        "prompt_ms": 47945.368,
+        "prompt_per_token_ms": 98.24870491803279,
+        "prompt_per_second": 10.178251212922174,
+        "predicted_n": 216,
+        "predicted_ms": 64223.472,
+        "predicted_per_token_ms": 298.71382325581396,
+        "predicted_per_second": 3.347685718392802
+      }
+    },
+    {
+      "turn": 4,
+      "input_tokens_preflight": 2876,
+      "actual_input_tokens": 2876,
+      "matches_native_count": true,
+      "output_tokens": 299,
+      "finish": "tool_calls",
+      "reserved": true,
+      "cached_tokens": 2300,
+      "first_final_seconds_from_workflow_start": null,
+      "timing": {
+        "cache_n": 2300,
+        "prompt_n": 576,
+        "prompt_ms": 58588.393,
+        "prompt_per_token_ms": 101.71596006944444,
+        "prompt_per_second": 9.83129883763837,
+        "predicted_n": 299,
+        "predicted_ms": 91945.014,
+        "predicted_per_token_ms": 308.5403154362416,
+        "predicted_per_second": 3.2410675362994668
+      }
+    },
+    {
+      "turn": 5,
+      "input_tokens_preflight": 4134,
+      "actual_input_tokens": null,
+      "matches_native_count": null,
+      "output_tokens": null,
+      "finish": "context-reserve-refused",
+      "reserved": false,
+      "cached_tokens": null,
+      "first_final_seconds_from_workflow_start": null,
+      "timing": null
+    }
+  ],
+  "file_deliveries": {
+    "exact_delivered_paths": [
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      "AGENTS.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md",
+      "docs/policies/runtime.md"
+    ],
+    "read_order": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md",
+      ".claude/CLAUDE.md",
+      "docs/policies/runtime.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md",
+      "docs/policies/runtime.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md"
+    ],
+    "tools": [
+      {
+        "path": "AGENTS.md",
+        "first_subsequent_turn": 1,
+        "tool_content_sha256": "54daf984b99136a2acb3edb053757857394eb61a00768a5707ff73d0d43fdc7b",
+        "request_sha256": "f50fe8dddb11bf9f8547cf4781bae7a98435286eebe4454cc35f6a3d8cce3658",
+        "render_sha256": "dedf0d2ac443417bf42de84f5a4d13b502de15515929a1d6fa3e496d6a481209"
+      },
+      {
+        "path": ".github/copilot-instructions.md",
+        "first_subsequent_turn": 2,
+        "tool_content_sha256": "0260ec0b4ff4077c768dd7503d79c6e89e498b9276e2cdc0bd402cfd459524fb",
+        "request_sha256": "002c9de04c31e8b7a05349b7628a382a202961aaa7cfddde0328312cecc9a301",
+        "render_sha256": "ba9e37181313f9337f00f3e3a76be63afe6978679f2d59fda8fec25ecd8f40ab"
+      },
+      {
+        "path": ".claude/CLAUDE.md",
+        "first_subsequent_turn": 2,
+        "tool_content_sha256": "6f7d0e099b1c9cd0749991d8d1eff3261455a1b9445ec9185ba1bc3a3d8f07f3",
+        "request_sha256": "002c9de04c31e8b7a05349b7628a382a202961aaa7cfddde0328312cecc9a301",
+        "render_sha256": "ba9e37181313f9337f00f3e3a76be63afe6978679f2d59fda8fec25ecd8f40ab"
+      },
+      {
+        "path": "docs/policies/runtime.md",
+        "first_subsequent_turn": 3,
+        "tool_content_sha256": "a5b07238e4cfb3c29d08c87b999e8e3f5da59e5d409bd6fbc8a472e3b8634a7d",
+        "request_sha256": "d609ab251c1a1fa3ae1b8c6a2a505d771a81de4d1f00c57925cee158998037ef",
+        "render_sha256": "466d2145fb11271ef69d9568fe774c55dfdcef39320c762057d971fb05cb7bd5"
+      },
+      {
+        "path": "docs/hosts/studio.md",
+        "first_subsequent_turn": 3,
+        "tool_content_sha256": "ee55cb70310fe65923e535cff4461ad046bd76f772b3580617c7de63f0f7ced8",
+        "request_sha256": "d609ab251c1a1fa3ae1b8c6a2a505d771a81de4d1f00c57925cee158998037ef",
+        "render_sha256": "466d2145fb11271ef69d9568fe774c55dfdcef39320c762057d971fb05cb7bd5"
+      },
+      {
+        "path": "docs/policies/local-overrides.md",
+        "first_subsequent_turn": 3,
+        "tool_content_sha256": "82402ba14743768eb3e01f2a1bed8ebaf57851aaf296f1361012fcf60f94a723",
+        "request_sha256": "d609ab251c1a1fa3ae1b8c6a2a505d771a81de4d1f00c57925cee158998037ef",
+        "render_sha256": "466d2145fb11271ef69d9568fe774c55dfdcef39320c762057d971fb05cb7bd5"
+      },
+      {
+        "path": "docs/policies/runtime.md",
+        "first_subsequent_turn": 4,
+        "tool_content_sha256": "a5b07238e4cfb3c29d08c87b999e8e3f5da59e5d409bd6fbc8a472e3b8634a7d",
+        "request_sha256": "4e9891b7ccd047a9cd6c35f1053bcefdfd27df0323f032d24dc00383baea4976",
+        "render_sha256": "089ff4014f60a6b1b3320a05e389f61f337a3607c7f4351a572ba3ff190a1c03"
+      },
+      {
+        "path": "docs/hosts/studio.md",
+        "first_subsequent_turn": 4,
+        "tool_content_sha256": "ee55cb70310fe65923e535cff4461ad046bd76f772b3580617c7de63f0f7ced8",
+        "request_sha256": "4e9891b7ccd047a9cd6c35f1053bcefdfd27df0323f032d24dc00383baea4976",
+        "render_sha256": "089ff4014f60a6b1b3320a05e389f61f337a3607c7f4351a572ba3ff190a1c03"
+      },
+      {
+        "path": "docs/policies/local-overrides.md",
+        "first_subsequent_turn": 4,
+        "tool_content_sha256": "82402ba14743768eb3e01f2a1bed8ebaf57851aaf296f1361012fcf60f94a723",
+        "request_sha256": "4e9891b7ccd047a9cd6c35f1053bcefdfd27df0323f032d24dc00383baea4976",
+        "render_sha256": "089ff4014f60a6b1b3320a05e389f61f337a3607c7f4351a572ba3ff190a1c03"
+      }
+    ],
+    "actual_deliveries": 9
+  },
+  "raw_grade": null,
+  "unchanged_fenced_diagnostic": null,
+  "cpu_kv_arenas_mib": [
+    224.0,
+    672.0
+  ],
+  "peak_residency_gib": 3.7682876586914062,
+  "minimum_available_ram_gib": 11.108203887939453,
+  "owned_job_closed": true,
+  "unchanged_windows_event_inventory": true,
+  "evidence_sha256": {
+    "answer": null,
+    "native": "796a2d23f55438ba2c86c9534d248874b9738cca1126d69196c6cdfb9a80e5ed",
+    "fixture_map": "c3ce69eb5e2bbb77bb1fa2136ea648ed1f5f4abc24fc82ab8b296d2baf0c9dce",
+    "rubric": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7"
+  }
+}
