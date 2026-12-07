@@ -1,5 +1,7 @@
 # Models: results, configurations and individual records
 
+**7 December Gemma 3 12B.** At the 8.5 GiB residency ceiling the verified QAT-derived Q4_0 returned `READY` in **3.516 s** and the exact Hindi path in **8.985 s** on CPU. This advances coverage to **37 of 55 observed identities**, with 18 unobserved and zero expanded checklists complete. File, code and vision results are separate tests. [Gemma 12B model record](tasks/2026-12-07-gemma3-12b/gemma3-12b-qat.md)
+
 **7 December NVIDIA Dory 4B.** The official Q5_K_M on Windows CPU returns exact `READY` in **25.407 s** at one loop and 2K. The Hindi request reaches its output cap before visible text. Native f16 cache allocation is **207 MiB**. Coverage advances to **36 of 55 observed identities**, 19 unobserved and zero complete expanded checklists. [Dory report](tasks/2026-12-07-dory-4b/dory-4b-q5.md) · [Identity catalog](../catalog/model-identities.json)
 
 **7 December Olmo 3 7B Think.** The pinned IQ4_XS reached about 4 tok/s at the 5.5 GiB ceiling. The alternate template delivered `READY` in 8.063 s and missed the exact Hindi path. The extended TTL/LRU response passed **0/34** isolated checks. The six-file final claims a read while all tool return counts are zero. The inactive model file was retired after review. [Olmo report](tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md)

@@ -3,7 +3,7 @@
   "review_date": "2026-12-07",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "36 distinct response-observed identities /55 source-pinned targets /19 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
+  "counting_note": "37 distinct response-observed identities /55 source-pinned targets /18 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -2345,8 +2345,8 @@
       "roster_id": "M49",
       "trained_checkpoint_id": "google/gemma-3-12b-it",
       "name": "Gemma3-12B-it",
-      "status": "not-tried",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "google/gemma-3-12b-it",
         "revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80",
@@ -2356,26 +2356,26 @@
         "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
       },
       "artifact": {
-        "repo": "google/gemma-3-12b-it-qat-q4_0-gguf",
-        "revision": "7929e34ac7c459bbfd1f38d7358e6839f204578b",
-        "url": "https://huggingface.co/google/gemma-3-12b-it-qat-q4_0-gguf/tree/7929e34ac7c459bbfd1f38d7358e6839f204578b",
+        "repo": "unsloth/gemma-3-12b-it-qat-int4-GGUF",
+        "revision": "51e127482ba2d204ff4eaad5ec1a95f852d8f5d4",
+        "url": "https://huggingface.co/unsloth/gemma-3-12b-it-qat-int4-GGUF/tree/51e127482ba2d204ff4eaad5ec1a95f852d8f5d4",
         "files": [
           {
-            "filename": "gemma-3-12b-it-q4_0.gguf",
-            "bytes": 8074473920,
-            "expected_sha256": "dd53172ff3a7b1b16c8fb3d944b87f42a6228ff2de3825b8813ae90d988434cd"
+            "filename": "gemma-3-12b-it-qat-int4-Q4_0.gguf",
+            "bytes": 8074966720,
+            "expected_sha256": "3bf32871addd1776d80c99c830aac03b2127803868bec94f50b2dd2900d8e78f"
           }
         ],
-        "total_bytes": 8074473920,
-        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+        "total_bytes": 8074966720,
+        "scope": "Exact public QAT-derived artifact verified and served on CPU. The separate Google distribution remains access-gated."
       },
       "fit_tier": "medium",
       "runtime_gate": "gemma3 source exists; official QAT recipe compared separately from PTQ",
       "test_question": "Older multimodal family control and multilingual file questions; projector separate",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
-        "native_response": "not-tried",
+        "artifact_identity": "verified-full-local-sha",
+        "native_response": "complete-exact-English-and-Hindi-literals-on-CPU",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "partial-or-not-tried",
@@ -2386,8 +2386,8 @@
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/tasks/2026-12-07-gemma3-12b/gemma3-12b-qat.md",
+      "evidence_reference": "reports/2026-12-07-gemma3-12b-qat-cpu-2k-short.json"
     },
     {
       "roster_id": "M50",

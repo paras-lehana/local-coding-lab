@@ -1,0 +1,39 @@
+# Gemma 3 12B QAT-derived Q4_0 on Windows
+
+Gemma 3 12B is the campaign's **37th response-observed identity**. The Windows CPU tests returned exact `READY` and copied `logs/आज.txt` at all three residency settings. The 8.5 GiB ceiling improved Hindi decode from **0.25 to 2.12 tok/s**, with the same native arguments and requests. [First native text result](../../../reports/2026-12-07-gemma3-12b-qat-cpu-2k-short.json) · [Storage and trial plan](../../model-research/2026-12-07/gemma3-12b-qat-plan.md)
+
+## Exact scope
+
+The verified Unsloth artifact is `gemma-3-12b-it-qat-int4-Q4_0.gguf` at revision `51e127482ba2d204ff4eaad5ec1a95f852d8f5d4`. Its size is **8,074,966,720 bytes** and SHA256 is `3bf32871addd1776d80c99c830aac03b2127803868bec94f50b2dd2900d8e78f`. The header contains **48 blocks**, **626 tensors**, **eight K/V heads**, a **1,024-token sliding window** and a model context limit of **131,072** tokens. The test uses the pinned `b11838-noprefetch-cpu-v1` runtime, one 2K slot, two threads, 16/16 batches, mmap and CPU f16 KV. No projector was loaded. [Pinned artifact](https://huggingface.co/unsloth/gemma-3-12b-it-qat-int4-GGUF/tree/51e127482ba2d204ff4eaad5ec1a95f852d8f5d4) · [Google model card](https://gemma.ai/models/gemma-3/)
+
+| CPU 5.5 GiB residency cap | Result |
+|---|---|
+| Load to readiness | **7.359 s**. Full Windows Job closure verified. |
+| Greeting | Exact `READY` in **9.359 s**, first visible text at **5.828 s**. |
+| Hindi path | Exact `logs/आज.txt` in **34.516 s**. The native decode average was **0.254 tok/s**. |
+| Native and host memory | **7,694.64 MiB** mapped model. CPU KV arenas are **128 + 400 MiB**. Sampled working set reached **5.50 GiB** with **0.70 GiB** private commit. Minimum host available RAM was **5.59 GiB**. |
+| Embedded template | `none`, `high`, `xhigh` and the request with `read_file` yield byte-identical prompts. The template drops the tested tool schema and exposes no verified thinking effort. |
+
+## Working-set comparison
+
+| Working-set ceiling | Sampled peak | Minimum host RAM available | Exact greeting | Exact Hindi path | Hindi decode |
+|---|---:|---:|---:|---:|---:|
+| 5.5 GiB | 5.50 GiB | 5.59 GiB | 9.359 s | 34.516 s | 0.254 tok/s |
+| 7.25 GiB | 7.25 GiB | 6.01 GiB | 7.156 s | 25.937 s | 0.293 tok/s |
+| 8.5 GiB | 8.11 GiB | 6.44 GiB | 3.516 s | 8.985 s | 2.121 tok/s |
+
+All three runs mapped **7,694.64 MiB** of weights and allocated **528 MiB** CPU f16 KV. The 5.5 and 7.25 GiB arms reached their ceilings. At 8.5 GiB, the whole-process fault counter reached 2.14 million at its sampled maximum, versus 19.43 million at 5.5 GiB. The counter includes soft and hard faults. The runs used separate startup windows and observed RAM levels. This comparison supports the 8.5 GiB ceiling for the next frozen code test. [Matched runtime, prompt and allocation measurements](../../../reports/2026-12-07-gemma3-12b-qat-cpu-2k-working-set.json)
+
+## First frozen code result
+
+The unchanged TTL/LRU prompt used **165 input tokens**. Gemma returned 408 tokens in **213.344 s**. Its Python fence fails the requested raw-source format. The unchanged inner code parses and passes **4/34** isolated checks. It uses one dictionary for both expiry and recency, and a successful `get` overwrites the expiry with the current clock. The next read can thus expire a valid entry. Invalid TTL types can raise `TypeError` during comparison. The 4K slot reserved **656 MiB** of CPU f16 KV and peaked at **8.23 GiB** process residency. Its native Job closed with the Windows event history unchanged. [Original response evidence and isolated grade](../../../reports/2026-12-07-gemma3-12b-qat-cpu-4k-ttl-lru.json)
+
+## Remaining checks
+
+| Area | Status |
+|---|---|
+| Provenance and short smoke | **Verified.** Exact local text SHA, complete English and Hindi literals, CPU-only native closure and unchanged Windows stopping events. |
+| Files and code | **Partial.** Frozen TTL/LRU passes 4/34. Linked rules, additional code and the manual read adapter remain open because the stock template omits `read_file`. |
+| Context and tuning | **In progress.** Three matched working sets measured. The 1K actual-input f16 replay is underway, including an exact repeat, source edit and omission. Pair q8_0 after the native Flash Attention condition is verified. |
+| Image and editor | **Pending.** Use the pinned projector and exact image/omission pair after a separate disk and runtime check. Test normal VS Code attachment delivery and saved changes independently. |
+| Decision | **In evaluation.** The exact English and Hindi replies qualify text serving. Evidence for instruction-heavy coding and practical latency is still open. |

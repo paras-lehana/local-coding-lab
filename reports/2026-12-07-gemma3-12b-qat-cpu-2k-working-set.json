@@ -1,0 +1,135 @@
+{
+  "schema": "gemma3-12b-qat-cpu-working-set-pair-v1",
+  "weight_sha256": "3bf32871addd1776d80c99c830aac03b2127803868bec94f50b2dd2900d8e78f",
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "native_launch_and_request_bodies_match": true,
+  "windows_event_inventory_unchanged": true,
+  "test": "Two exact literal requests at one 2K CPU slot",
+  "arms": [
+    {
+      "working_set_cap_gib": 5.5,
+      "startup_seconds": 7.35899999999674,
+      "requests": {
+        "greeting": {
+          "exact_final": "READY",
+          "prompt_tokens": 16,
+          "output_tokens": 2,
+          "wire_seconds": 9.359000000004016,
+          "first_content_seconds": 5.828000000001339,
+          "prefill_tps": 2.7675230478454576,
+          "decode_tps": 0.28271412343637886,
+          "response_sha256": "a1ca74838b870937b6a00cc8c21d6ba4da5ef1d44f3adfd05486d14b50828242",
+          "payload_sha256": "c1832ec456512ec2c32201fd712c67fc7d56e91bd6b37b7b136eccff13e77c36"
+        },
+        "literal-hindi-path": {
+          "exact_final": "logs/आज.txt",
+          "prompt_tokens": 34,
+          "output_tokens": 6,
+          "wire_seconds": 34.515999999995984,
+          "first_content_seconds": 14.843999999997322,
+          "prefill_tps": 2.2986443339397473,
+          "decode_tps": 0.2542139780064235,
+          "response_sha256": "e29d58b1745ab05648e1be1e182da3e2c11d9b24752af4cbe177691f46d2d2a9",
+          "payload_sha256": "597428e0e4f6080e3d780b4ae3a22c71762d37dac4276ad36b2c5eb14787eb45"
+        }
+      },
+      "initial_available_ram_gib": 11.408611297607422,
+      "available_ram_min_gib": 5.5932769775390625,
+      "peak_process_working_set_gib": 5.500007629394531,
+      "peak_private_commit_gib": 0.6981353759765625,
+      "maximum_total_process_page_faults_in_samples": 19431525,
+      "cpu_kv_arenas_mib": [
+        128.0,
+        400.0
+      ],
+      "mapped_model_mib": 7694.64,
+      "owned_job_sha256": "40a582ae4fbf67e149c8d610dab2ba7f8195688954add5e3e198c95e7c556363",
+      "monitor_sha256": "60fcdadfbad1e9608799a09e9bac0e4c36bd9d99bfa2720d008838e236a2a72f",
+      "native_log_sha256": "36fcdac336f3fa0f7e96f909aee4350d3ca6be29a7762a8868d9e08fc27acbb3"
+    },
+    {
+      "working_set_cap_gib": 7.25,
+      "startup_seconds": 5.985000000000582,
+      "requests": {
+        "greeting": {
+          "exact_final": "READY",
+          "prompt_tokens": 16,
+          "output_tokens": 2,
+          "wire_seconds": 7.155999999995402,
+          "first_content_seconds": 3.686999999998079,
+          "prefill_tps": 4.38754770087016,
+          "decode_tps": 0.2879771277046092,
+          "response_sha256": "bd05c34a5ec93641da17e73c36b78a4fe21a16b4a9fe0fb5712b064b14b481a3",
+          "payload_sha256": "c1832ec456512ec2c32201fd712c67fc7d56e91bd6b37b7b136eccff13e77c36"
+        },
+        "literal-hindi-path": {
+          "exact_final": "logs/आज.txt",
+          "prompt_tokens": 34,
+          "output_tokens": 6,
+          "wire_seconds": 25.93699999999808,
+          "first_content_seconds": 8.875,
+          "prefill_tps": 3.850888173378765,
+          "decode_tps": 0.29306629757506397,
+          "response_sha256": "347ac42667e41fe99b4b3b19ec214d266360199ef55d4fb5f5d9374d68a12261",
+          "payload_sha256": "597428e0e4f6080e3d780b4ae3a22c71762d37dac4276ad36b2c5eb14787eb45"
+        }
+      },
+      "initial_available_ram_gib": 13.256305694580078,
+      "available_ram_min_gib": 6.013767242431641,
+      "peak_process_working_set_gib": 7.250007629394531,
+      "peak_private_commit_gib": 0.6982917785644531,
+      "maximum_total_process_page_faults_in_samples": 13777800,
+      "cpu_kv_arenas_mib": [
+        128.0,
+        400.0
+      ],
+      "mapped_model_mib": 7694.64,
+      "owned_job_sha256": "92d8efa17ed1a724da11996f1703a72cb1ec94b5a28e3fd2651cf85f65e06425",
+      "monitor_sha256": "5f7bda34e74ccea9f7eefd673288fce455bb4ac0f08e16ea9c644d20e39ff308",
+      "native_log_sha256": "d21875bb1ff834060d09a1d19b1c7f87f712add625bd456a310fc8c407b4581a"
+    },
+    {
+      "working_set_cap_gib": 8.5,
+      "startup_seconds": 5.51600000000326,
+      "requests": {
+        "greeting": {
+          "exact_final": "READY",
+          "prompt_tokens": 16,
+          "output_tokens": 2,
+          "wire_seconds": 3.5160000000032596,
+          "first_content_seconds": 3.063000000001921,
+          "prefill_tps": 5.283549964385571,
+          "decode_tps": 2.271163267113783,
+          "response_sha256": "0b2190350c74bbd9501bf1a6f48c73bd97b95145de60ec9a9b5db4bcd5768b1a",
+          "payload_sha256": "c1832ec456512ec2c32201fd712c67fc7d56e91bd6b37b7b136eccff13e77c36"
+        },
+        "literal-hindi-path": {
+          "exact_final": "logs/आज.txt",
+          "prompt_tokens": 34,
+          "output_tokens": 6,
+          "wire_seconds": 8.985000000000582,
+          "first_content_seconds": 6.625,
+          "prefill_tps": 5.16832395054522,
+          "decode_tps": 2.121479299029296,
+          "response_sha256": "bd6c9d496d8dfaec920a9113708dffb2ef0aaa9bea831925fa90d879428ef4f3",
+          "payload_sha256": "597428e0e4f6080e3d780b4ae3a22c71762d37dac4276ad36b2c5eb14787eb45"
+        }
+      },
+      "initial_available_ram_gib": 14.707843780517578,
+      "available_ram_min_gib": 6.4367523193359375,
+      "peak_process_working_set_gib": 8.108722686767578,
+      "peak_private_commit_gib": 0.6982002258300781,
+      "maximum_total_process_page_faults_in_samples": 2138728,
+      "cpu_kv_arenas_mib": [
+        128.0,
+        400.0
+      ],
+      "mapped_model_mib": 7694.64,
+      "owned_job_sha256": "c3273ef979b8b3982942645659e25cfe2ed79f6a304eb524d11b081bb1a6ddc1",
+      "monitor_sha256": "93f12fe1d7c111bc967421be3d06e4248a5a164c2263bd23cd102071ea1ce620",
+      "native_log_sha256": "0ac8cd723f2bbb86270dcf4cceac9c5a0097abe48a1123f2d5ab9f8144ab4141"
+    }
+  ],
+  "allocation_matches": true,
+  "page_fault_metric_counts_soft_and_hard_faults": true
+}

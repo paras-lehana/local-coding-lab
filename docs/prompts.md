@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**7 December · qualify, tune and grade Gemma 3 12B.** Verified the QAT-derived text model. Exact English and Hindi literals held across all three working-set ceilings. The 8.5 GiB ceiling restored decode speed. The original Python passes 4/34 isolated behaviors and fails the raw-source wrapper. Continue the actual-input context and visual checks from the standalone model report. [Gemma report](tasks/2026-12-07-gemma3-12b/gemma3-12b-qat.md)
+
 **7 December · check Dory's linked files and normal editor before moving on.** The exact six-file replay scores 9/9 facts and 8/8 citations with an unsorted inventory. Continue sends the four original sources and shows the greeting. Its edit request stays in prefill until cutoff. Verified a smaller 2,023-token render with the same messages and two tools, and resumed the pinned Gemma transfer. [Dory model record](tasks/2026-12-07-dory-4b/dory-4b-q5.md)
 
 **7 December · test reasoning and recurrent passes independently.** On Dory, adding a 256-token reasoning ceiling yielded unedited Python that passed all 34 frozen checks. The same source failed the separate NaN input. The four-loop replay preserved the serialized question and emitted partial code before interruption. Final-only source replay, occupied cache tests and ordinary Continue remain on the current plan. [Dory checklist and evidence](tasks/2026-12-07-dory-4b/dory-4b-q5.md)
