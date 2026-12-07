@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 15:58 IST · Dory grounds all facts in supplied tool history.** The 2,208-token replay completed after 442.250 s. It scores 9/9 facts and 8/8 grounded citations. The read inventory fails its required order. The Job closed cleanly and ordinary Continue qualification started in the separate owned folder. [Final-only grade](../reports/2026-12-07-dory-4b-q5-cpu-4k-six-file-final-only.json)
+
 **7 December 15:50 IST · replay the six exact Dory files before proceeding.** Available RAM qualified the CPU load. Stopped the owned Gemma transfer at a verified journal with 45 of 121 ranges and kept both partial files. Replayed all six verified tool returns as one 2,208-token request with a 128-token reasoning ceiling. Check the original final and owned shutdown before grading. Resume the Gemma transfer from its journal after the active Dory work. [Dory report and precision alternatives](tasks/2026-12-07-dory-4b/dory-4b-q5.md)
 
 **7 December 15:41 IST · qualify Gemma 12B for acquisition.** Retired three tested inactive weights after an exact dry run and another check of all nine launcher and VS Code settings projections. E free space reached 20.86 GiB. The pinned Unsloth text transfer is underway. Dory stays on disk while its next CPU trial waits for sufficient available memory. [Retirement receipt](../reports/2026-12-07-gemma3-12b-exact-storage-rotation.json) · [Acquisition and text/vision checks](model-research/2026-12-07/gemma3-12b-qat-plan.md)

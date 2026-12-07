@@ -1,0 +1,97 @@
+{
+  "schema": "dory-six-files-final-only-v1",
+  "roster_id": "M19",
+  "proof": {
+    "same_messages": true,
+    "source_reads_in_original_turn": [
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      "AGENTS.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md",
+      "docs/policies/runtime.md"
+    ],
+    "request_sha256": "e64ac7fb30a37c30a8772da6711a8113d2897f2a94bca2f7d9ecfd4620cb72e7",
+    "changes": {
+      "max_tokens": 768,
+      "tool_choice": "none",
+      "reasoning_budget_tokens": 128,
+      "cache_prompt": false
+    }
+  },
+  "actual_new_file_calls": 0,
+  "original_sourced_transcript_replayed": true,
+  "complete_final": true,
+  "original_unconstrained_file_workflow_succeeded": false,
+  "native": {
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 463,
+      "prompt_tokens": 2208,
+      "total_tokens": 2671,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timing": {
+      "wall_seconds": 442.25,
+      "finish_reason": "stop",
+      "first_event_seconds": 264.70300000000134,
+      "first_content_seconds": 313.82800000000134,
+      "error": null
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 2208,
+      "prompt_ms": 264624.975,
+      "prompt_per_token_ms": 119.84826766304347,
+      "prompt_per_second": 8.343883641368318,
+      "predicted_n": 463,
+      "predicted_ms": 177543.806,
+      "predicted_per_token_ms": 384.2939523809524,
+      "predicted_per_second": 2.6021746993527892
+    },
+    "reasoning_chars": 551,
+    "visible_chars": 934
+  },
+  "raw_grade": {
+    "strict_json_object": true,
+    "parse_error": null,
+    "required_facts": 9,
+    "required_positive_citations": 8,
+    "reviewed_no_repairs": true,
+    "schema_pass": false,
+    "facts_credited": 9,
+    "fact_keys": [
+      "service",
+      "endpoint",
+      "retries",
+      "enabled",
+      "timeout_ms",
+      "cache_dir",
+      "hindi_status",
+      "may_delete_cache",
+      "api_key"
+    ],
+    "grounded_citations_credited": 8,
+    "citation_keys": [
+      "service",
+      "endpoint",
+      "retries",
+      "enabled",
+      "timeout_ms",
+      "cache_dir",
+      "hindi_status",
+      "may_delete_cache"
+    ],
+    "claimed_inventory_matches": false,
+    "absence_citation_correct": true,
+    "mode_label_correct": true
+  },
+  "unchanged_inner_diagnostic": null,
+  "error": null,
+  "status": "worker-stopped",
+  "native_receipt_sha256": "1ecd0289bdc9921e66cb784a8b8b4ca8ab60201f007bbe3a703026a51759f98b",
+  "owned_closed": true,
+  "windows_events_unchanged": true
+}
