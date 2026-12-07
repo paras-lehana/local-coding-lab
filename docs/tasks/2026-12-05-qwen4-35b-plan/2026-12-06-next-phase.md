@@ -8,6 +8,8 @@ The next execution starts with the installed **Qwen4-35B-A3B Q4_K_M** on the RTX
 
 ## Saved position
 
+**7 December 14:57 IST · current run cursor.** Dory is the **36th of 55** response-observed checkpoints. Six short loop/cache profiles and two full-path instruction workflows are published. The default file run received all six sources and reached its deadline. The tuned run kept all six and then reread three before reaching the 4K capacity check. The independent frozen Python TTL/LRU case is running. A final-only source diagnostic, occupied-context comparison and owned normal Continue fixture are prepared. Gemma 3 12B is the next pinned identity after Dory's report review. [Dory status](../2026-12-07-dory-4b/dory-4b-q5.md) · [Gemma follow-up](../../model-research/2026-12-07/gemma3-12b-qat-plan.md)
+
 **7 December 14:18 IST · current run cursor.** Olmo's 40 configuration rows are published and its inactive IQ4_XS was retired. Dory's verified CPU build is ready and the pinned 3.67 GB Q5_K_M transfer is in progress. The first native comparison uses one and two loops at the same 2K/f16 settings, with a same-loop `last_loop` arm afterward. The live coverage count is 35/55 prior to any Dory response. [Olmo report](../2026-12-07-olmo3-7b/olmo3-7b-think.md) · [Dory build and loop plan](../../model-research/2026-12-07/dory-4b-source-plan.md)
 
 | Candidate or lane | Recorded work | Next open comparison |
