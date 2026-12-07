@@ -35,6 +35,22 @@ The 2K CPU q8_0 slot reserves **204 MiB** of KV. The 8 GiB working-set ceiling i
 
 With a 4K slot and a 9.5 GiB working-set ceiling, CPU q8_0 completes the same supplied-source cases in **222.516 s** cold, **80.469 s** on exact repeat and **168.578 s** after the middle edit. Reuse remains **1,038** and **436** tokens. All three answers preserve **7/7 facts and 6/6 citations** inside their unchanged JSON fences, including the updated middle value. All three fail the raw JSON format requirement. Omission returns exact `UNKNOWN` in **9.500 s**. Native CPU KV is **408 MiB**, sampled process working set peaks at **8.45 GiB**, and at least **5.07 GiB** of host RAM remains available. The 2K and 4K trials differ in context capacity, residency ceiling, request deadlines and available memory. [4K q8_0 source replay](../../../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4096-context1k-q8-0.json)
 
+### Matched f16 and q8_0 at 4K
+
+Both fresh Windows Jobs use the same 4K slot, 64-token batches, CPU Flash Attention, 9.5 GiB residency ceiling and four serialized requests. Each recovers 7/7 facts and 6/6 citations in all three fenced answers, refreshes the edited value and returns exact `UNKNOWN` on omission. Their source responses all fail the raw JSON requirement. The exact repeat reuses 1,038 of 1,039 tokens and the edit reuses 436 with either representation. [Matched f16 replay](../../../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4096-context1k-f16.json)
+
+| Measurement | f16 | q8_0 |
+|---|---:|---:|
+| CPU KV reservation | 768 MiB | 408 MiB |
+| Sampled peak process working set | 8.80 GiB | 8.45 GiB |
+| Minimum sampled host RAM available | 4.75 GiB | 5.07 GiB |
+| Cold reply | 192.516 s | 222.516 s |
+| Exact repeat | 78.953 s | 80.469 s |
+| Middle edit | 152.578 s | 168.578 s |
+| Omission reply | 9.532 s | 9.500 s |
+
+The q8_0 representation saves **360 MiB**, or **46.9%** of the allocated cache. The f16 run is quicker on the cold and edited prompts in this pair. Larger input and repeated timing observations remain open.
+
 ## Checklist and next comparisons
 
 | Area | Status |
@@ -44,7 +60,7 @@ With a 4K slot and a 9.5 GiB working-set ceiling, CPU q8_0 completes the same su
 | Instructions and actual files | **Failed in measured settings.** Auto and required string return zero tool calls. The named object defaults to auto. Actual tool-return grounding, source edits and mixed-language instructions beyond the frozen sources remain open. |
 | Executable coding | **Partial.** Frozen TTL/LRU passes 4/34. The other Python, TypeScript, SQL and two-file cases remain open. |
 | Context and memory | **Partial.** 2K q8_0 shows actual 1K prefix reuse and exact `UNKNOWN`, with three incomplete source turns. At 4K and higher residency, q8_0 completes all four and preserves every fact and citation inside the original fences. Larger actual inputs remain open. |
-| Precision and useful tuning | **Partial.** Two 4K residency/KV settings qualify short replies. The higher-residency f16 peer is pending. Tested effort labels render identically. Q6_K and mixed placement need their own qualification. |
+| Precision and useful tuning | **Partial.** Matched 4K f16 and q8_0 preserve the same graded values and citations at 1,039 occupied tokens. Tested effort labels render identically. Q6_K and mixed placement need their own qualification. |
 | Advertised strengths | **Partial.** The Hindi path and code specialization screen are measured. Native vision and image generation are unsupported by the text-only checkpoint. Replay the 7B FIM insertion with verified marker IDs and the unchanged isolated grader. |
 | Live VS Code | **Prepared.** The owned Continue profile and exact four-file fixture are ready. Editor greeting, attachments, authored edit and freshness remain open. |
 | Decision and reproducibility | **Measurement only.** Qwen4 stays ahead on published instruction-heavy and coding cases. The installed Q4 is a useful smaller comparison profile. Exact launch and runtime receipts are linked. |
