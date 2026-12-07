@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 18:51 IST · verify supplied-source quality at 4K.** Qwen 14B q8_0 completes all three source answers and the omission case. The three original JSON fences fail the format requirement, while their unchanged bodies recover every fact and citation, including the edited field. The matched f16 run is active. Prepare the earlier 7B raw FIM insertion for the new weight and preserve the actual token-marker proof. [4K q8_0 results](../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4096-context1k-q8-0.json)
+
 **7 December 18:36 IST · close Qwen 14B tool selection controls.** The named object reverted to `auto` on this build and returned byte-identical visible content. The supported `required` string also emitted no tool call and hit its 512-token cap. Continue with the 4K actual-input replay at the higher 9.5 GiB residency ceiling. [Tool-choice comparison](../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-tool-choice.json) · [Model report](tasks/2026-12-07-qwen25-coder14/qwen25-coder-14b-q4.md)
 
 **7 December 18:25 IST · seal Qwen 14B cache and omitted-context results.** The 2K q8_0 arm reserves 204 MiB. Its 1,039-token repeat reuses 1,038, and its middle edit reuses 436. All three supplied-source cases hit their deadlines at the 8 GiB ceiling. Omitted history returns exact `UNKNOWN`. A separate forced-entry native tool diagnostic is active. [Actual cache and response evidence](../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-2048-context1k-q8-0.json)
