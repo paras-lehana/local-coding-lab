@@ -15,12 +15,16 @@
 | Tools and effort | The template serializes the test `read_file` schema. Baseline, `none`, `high` and `xhigh` yield identical prompt hashes. The tested settings expose no native high-effort control in this template. Tool availability needs a real file request and return. |
 | Closure | The owned Windows Job exited and the monitored event history matched before and after. |
 
+## Frozen Python result
+
+The untreated TTL/LRU question uses **181 input tokens**. Qwen emits **312 output tokens** in **174.594 s**, averaging **2.13 tok/s** in native decode. Its Python fence fails the requested raw-source format. The unchanged body parses and passes **4/34** isolated checks. It stores expiry in a plain `dict`, then tries `popitem(last=False)` on that dictionary after evicting from the value store. This raises `TypeError` and can leave a stale expiry record. Replacing an existing key can also evict an unrelated entry or preserve the key's old recency. [Original output and frozen grade](../../../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-ttl-lru.json)
+
 ## Checklist and next comparisons
 
 | Area | Status |
 |---|---|
 | Provenance and smoke | **Verified.** Full Q4 SHA, native CPU module inventory, short English and Hindi literals and closed Job. |
-| Coding accuracy | **Running.** The frozen TTL/LRU prompt uses the same 4K recipe. Follow with the other Python, TypeScript, SQL and two-file tasks under comparable settings. |
+| Coding accuracy | **Partial.** Frozen TTL/LRU passes 4/34. Follow with the other Python, TypeScript, SQL and two-file tasks under comparable settings. |
 | Linked instructions and IDE | **Queued.** Freeze the same six sources as Qwen4 and the compact candidates. Verify real `read_file` returns, exact citations, missing-data abstention and inventory. Test normal Continue and saved edit independently. |
 | Context and precision | **Queued.** Start with actual 1K input, matched f16 and q8_0, then grow occupied input. Q6_K and mixed placement each need their own storage and runtime qualification. |
 | Coding specialization | **Queued.** Replay the 7B FIM insertion with the exact verified marker format and unchanged isolated grader. |
