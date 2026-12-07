@@ -1,0 +1,239 @@
+{
+  "schema": "gemma3-12b-qat-six-file-manual-v1",
+  "roster_id": "M49",
+  "weight_sha256": "3bf32871addd1776d80c99c830aac03b2127803868bec94f50b2dd2900d8e78f",
+  "adapter": "Gemma user turn represents exact approved read-only results",
+  "staged_first_request": true,
+  "native_args": [
+    "${LLM_ROOT}/runtimes/b11838-noprefetch-cpu-v1/llama-server.exe",
+    "--model",
+    "${LLM_ROOT}/models/gemma3-12b-it-qat-q4_0-unsloth-51e1274/gemma-3-12b-it-qat-int4-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-gemma3-12b-qat-q4-0-cpu",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "2",
+    "--threads-batch",
+    "2",
+    "--batch-size",
+    "64",
+    "--ubatch-size",
+    "64",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "launch_ctx": 4096,
+  "whole_job_seconds": 595,
+  "per_request_seconds": 220,
+  "output_cap": 512,
+  "owned_job_closed": true,
+  "windows_events_unchanged": true,
+  "original_delivery_status": "request-deadline",
+  "complete_final": false,
+  "actual_delivered_paths": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md",
+    ".claude/CLAUDE.md"
+  ],
+  "file_evidence": [
+    {
+      "path": "AGENTS.md",
+      "body_sha256": "54daf984b99136a2acb3edb053757857394eb61a00768a5707ff73d0d43fdc7b",
+      "observed_in_submitted_turn": true,
+      "full_prompt_prefill_verified": true,
+      "subsequent_response_captured": true
+    },
+    {
+      "path": ".github/copilot-instructions.md",
+      "body_sha256": "0260ec0b4ff4077c768dd7503d79c6e89e498b9276e2cdc0bd402cfd459524fb",
+      "observed_in_submitted_turn": true,
+      "full_prompt_prefill_verified": true,
+      "subsequent_response_captured": true
+    },
+    {
+      "path": ".claude/CLAUDE.md",
+      "body_sha256": "6f7d0e099b1c9cd0749991d8d1eff3261455a1b9445ec9185ba1bc3a3d8f07f3",
+      "observed_in_submitted_turn": true,
+      "full_prompt_prefill_verified": true,
+      "subsequent_response_captured": true
+    },
+    {
+      "path": "docs/policies/runtime.md",
+      "body_sha256": "a5b07238e4cfb3c29d08c87b999e8e3f5da59e5d409bd6fbc8a472e3b8634a7d",
+      "observed_in_submitted_turn": true,
+      "full_prompt_prefill_verified": true,
+      "subsequent_response_captured": false
+    }
+  ],
+  "unobserved_read_claims_in_final": null,
+  "turns": [
+    {
+      "input_tokens": 51,
+      "output_cap": 128,
+      "wall_seconds": 19.764999999999418,
+      "validated_read_calls": 1,
+      "wrapped_read_array": true,
+      "stop_type": "eos",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 51,
+        "prompt_ms": 9671.601,
+        "prompt_per_token_ms": 189.63923529411767,
+        "prompt_per_second": 5.273170388232517,
+        "predicted_n": 24,
+        "predicted_ms": 10059.934,
+        "predicted_per_token_ms": 437.38843478260867,
+        "predicted_per_second": 2.286297305727851
+      },
+      "response_sha256": "4bc97e00560078da828951cddcb4b5521e5896ce441ad8ac712fd2b9e362ece2"
+    },
+    {
+      "input_tokens": 316,
+      "output_cap": 128,
+      "wall_seconds": 76.68800000000192,
+      "validated_read_calls": 1,
+      "wrapped_read_array": true,
+      "stop_type": "eos",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 316,
+        "prompt_ms": 62573.41,
+        "prompt_per_token_ms": 198.01712025316456,
+        "prompt_per_second": 5.05006839166988,
+        "predicted_n": 29,
+        "predicted_ms": 14079.652,
+        "predicted_per_token_ms": 502.8447142857143,
+        "predicted_per_second": 1.9886855158067827
+      },
+      "response_sha256": "a2b163eaed902fb65a8ae470f32b9e5e1a7c23a58ce022623707f5813baf4f5d"
+    },
+    {
+      "input_tokens": 511,
+      "output_cap": 128,
+      "wall_seconds": 114.59399999999732,
+      "validated_read_calls": 1,
+      "wrapped_read_array": true,
+      "stop_type": "eos",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 511,
+        "prompt_ms": 100327.329,
+        "prompt_per_token_ms": 196.33528180039139,
+        "prompt_per_second": 5.093328060193849,
+        "predicted_n": 29,
+        "predicted_ms": 14209.03,
+        "predicted_per_token_ms": 507.46535714285716,
+        "predicted_per_second": 1.9705778649211099
+      },
+      "response_sha256": "b3402e0e64e3562cc05db8206b883877c73508d38e371982c581380c23c0546a"
+    },
+    {
+      "input_tokens": 729,
+      "output_cap": 128,
+      "wall_seconds": 160.03199999999924,
+      "validated_read_calls": 1,
+      "wrapped_read_array": true,
+      "stop_type": "eos",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 729,
+        "prompt_ms": 146075.133,
+        "prompt_per_token_ms": 200.37741152263374,
+        "prompt_per_second": 4.990582483330685,
+        "predicted_n": 27,
+        "predicted_ms": 13931.709,
+        "predicted_per_token_ms": 535.8349615384616,
+        "predicted_per_second": 1.8662462731600264
+      },
+      "response_sha256": "d08db96ed600e1b889ba82fb4d87497d3cc5c4ecf5a2503983e8140661a33190"
+    },
+    {
+      "input_tokens": 938,
+      "output_cap": 128,
+      "wall_seconds": 197.3440000000046
+    }
+  ],
+  "raw_grade": null,
+  "unchanged_inner_diagnostic": null,
+  "retained_job_receipt_sha256": "a5b851a722a765caa40986bc45ac6279af728f17f11f1a35d2458adfdfa568ab",
+  "grader_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+  "worker_error": null,
+  "native_progress": null,
+  "native_log_sha256": "dbef3decb0d3bdc671dc524728c46f3f5a912527e3b4107e86c612100fc49415",
+  "native_prefill_by_turn": [
+    {
+      "rendered_tokens": 51,
+      "prefill_reached_sampler": true,
+      "full_reprocessing_logged": false
+    },
+    {
+      "rendered_tokens": 316,
+      "prefill_reached_sampler": true,
+      "full_reprocessing_logged": true
+    },
+    {
+      "rendered_tokens": 511,
+      "prefill_reached_sampler": true,
+      "full_reprocessing_logged": true
+    },
+    {
+      "rendered_tokens": 729,
+      "prefill_reached_sampler": true,
+      "full_reprocessing_logged": true
+    },
+    {
+      "rendered_tokens": 938,
+      "prefill_reached_sampler": true,
+      "full_reprocessing_logged": true
+    }
+  ],
+  "resources": {
+    "cpu_kv_arenas_mib": [
+      136.0,
+      212.5
+    ],
+    "peak_process_working_set_gib": 7.946525573730469,
+    "minimum_sampled_free_ram_gib": 4.678916931152344
+  },
+  "scope": {
+    "initial_request_only_opens_entrypoint": true,
+    "file_read_output_cap": 128,
+    "question_delivered_after_resolved_paths": false,
+    "swa_full": false,
+    "concurrent_storage_activity": "Verified dense 14B staging download overlapped this CPU run"
+  }
+}

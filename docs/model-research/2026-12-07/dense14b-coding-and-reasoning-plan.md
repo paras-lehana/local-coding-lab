@@ -34,6 +34,8 @@ The measured E: runway is about **12.5 GiB** after acquiring both Gemma 3 12B as
 
 The primary decision is whether either 14B model improves the exact instruction and code outcomes already measured on Qwen4, Bonsai or compact candidates. Record every blocked or untried condition in the model report and the ledger. A successful short reply advances observed identity coverage. Complete editorial and isolated test evidence before changing the selection.
 
+Qwen's pinned GGUF documentation lists **32,768 tokens** for the Qwen2.5-Coder-14B file and describes longer configurations separately. Count the real tokenized request before increasing native capacity. Record the in-file RoPE metadata and a separate long-input control for any stretched profile. [Qwen GGUF context guidance](https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct-GGUF/blob/d0a692ef765eefbf2fabb130b3cb2e8917e3d225/README.md#introduction)
+
 ## Follow-on identities
 
 Use the following order after the two 14B Q4 trials. All entries below remain unrun. These sizes and hashes come from the named repository's file metadata. Full-file verification, a distinct runtime admission and an original reply are still required.
