@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 14:23 IST · Dory answers on Windows CPU.** The matched header, full GGUF SHA and isolated build qualify the new model's first observed response. One loop returned exact `READY`; the Hindi request hit its 192-token cap in reasoning. Native KV measured 72 MiB global and 135 MiB sliding. The two-loop per-loop arm is underway. [Dory results](tasks/2026-12-07-dory-4b/dory-4b-q5.md)
+
 **7 December 14:13 IST · append the Olmo ledger.** Forty rows cover the working-set pair, output limits, executable Python, cache settings, source calls, deadline control and ordinary editor delivery. The resulting 1,210-row matrix keeps all 1,022 earlier seals intact. [Olmo-inclusive matrix](experiment-matrix.md)
 
 **7 December 14:09 IST · rotate the exact Olmo weight and start the Dory build.** The dry run and apply verified the same inactive 4,001,192,896-byte file. Seven current deployment projections had no references. Dory's publisher-pinned tree is now in a separate Windows CPU build directory at a clean detached revision. [Rotation receipt](../reports/2026-12-07-olmo-iq4xs-dory-storage-rotation.json) · [Dory source and build plan](model-research/2026-12-07/dory-4b-source-plan.md)

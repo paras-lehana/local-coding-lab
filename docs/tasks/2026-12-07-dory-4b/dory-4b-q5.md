@@ -1,0 +1,43 @@
+# NVIDIA Dory 4B Q5_K_M · Windows CPU comparison
+
+Dory is the campaign's **36th response-observed trained identity**. The pinned publisher weight and independent Windows CPU build give this host a way to compare one to four recurrent model passes with the same weights. The first condition returned exact `READY` in **25.407 s**. The linked-instruction and coding comparisons remain open. [First native receipt](../../../reports/2026-12-07-dory-4b-q5-cpu-2k-loop1-per-loop-f16.json) · [Source and test plan](../../model-research/2026-12-07/dory-4b-source-plan.md)
+
+## Exact model and runtime
+
+The publisher Q5_K_M file is **3,673,288,864 bytes**, SHA256 `96080be49ffd67b916018b7bdef8c484762576fb52780e10ab98ac4978a660e0`, from revision `df53755cb8741843af8e019e088819fbef17e29b`. It embeds a **262,144** token trained context, **16 input, 40 recurrent and 16 output blocks**, four KV heads of dimension 256 and a **1,024** token sliding attention window. The artifact defaults to four per-loop passes. NVIDIA's example launches two. The first local comparison explicitly used one. The publisher identifies English text as its supported input and output. [NVIDIA GGUF and license](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-GGUF/tree/df53755cb8741843af8e019e088819fbef17e29b)
+
+The static Windows build uses publisher commit `98a74c97ea09ac72f6ceda1559808fc0a2f447ce`. Its server has SHA256 `ced90791105e4b7031ec5c42fb8408c097a9c1e7f464fdd9c3915501fce0d68a`. The loaded process showed only the reviewed executable and system modules. The first run uses the owned loopback endpoint, one 2K slot, two CPU threads, batch and microbatch 16, f16 CPU K/V, mmap and Flash Attention off. Prompts used temperature 0, seed 73, no prompt reuse and 192 output tokens. The exact WHEA history remained unchanged through owned shutdown. [Static build and imports](../../../reports/2026-12-07-dory-4b-windows-cpu-build.json) · [Exact launch options](../../../reports/2026-12-07-dory-4b-q5-cpu-2k-loop1-per-loop-f16.json)
+
+## Matched loop and cache measurements
+
+| Case | Actual input | First reasoning | First visible final | Result |
+|---|---:|---:|---:|---|
+| Exact `READY` | 24 | 1.860 s | 25.032 s | Exact final in 25.407 s, 136 output tokens and 5.73 tok/s |
+| Exact Hindi path | 64 | 3.688 s | None | 192-token reasoning cutoff in 38.453 s, 5.49 tok/s and no final |
+
+Native 2K allocation was **72 MiB** for nine global layers and **135 MiB** for 27 sliding layers. The sliding arena reserved **1,280 cells** under the tested batch and backend. Peak process residency was **3.08 GiB**, private commit **0.47 GiB** and minimum available host RAM **9.42 GiB**. Load to native readiness took **5.031 s**. The short trials establish these allocations. Occupied context and edited-source retention still require longer requests. [RAM, cache and request timings](../../../reports/2026-12-07-dory-4b-q5-cpu-2k-loop1-per-loop-f16.json)
+
+The request payloads matched byte for byte across the one- and two-loop profiles. The two-loop modes differ only in the cache override. All three Jobs closed with the Windows event inventory unchanged.
+
+| 2K CPU f16 condition | Global KV | Sliding KV | Peak private commit | Exact `READY` total | Hindi path |
+|---|---:|---:|---:|---:|---|
+| 1 loop, `per_loop` | 72 MiB | 135 MiB | 0.474 GiB | 25.407 s | Reasoning reached cap in 38.453 s |
+| 2 loops, `per_loop` | 112 MiB | 210 MiB | 0.695 GiB | 34.453 s | Reasoning reached cap in 51.938 s |
+| 2 loops, `last_loop` | 72 MiB | 135 MiB | 0.582 GiB | 37.203 s | Reasoning reached cap in 51.968 s |
+
+`last_loop` saves **115 MiB** of KV versus `per_loop` at two passes. It keeps the same visible English literal and produces seven more output tokens. The raw response changed under the same request. The source confirms that recurrent layers overwrite their current chunk and retain prior tokens' final-loop KV. Use a matched longer file and code test before choosing this cache mode for work. [Two-loop per-loop receipt](../../../reports/2026-12-07-dory-4b-q5-cpu-2k-loop2-per-loop-f16.json) · [Two-loop last-loop receipt](../../../reports/2026-12-07-dory-4b-q5-cpu-2k-loop2-last-loop-f16.json) · [Pinned graph](https://github.com/brianchmielNV/llama.cpp/blob/98a74c97ea09ac72f6ceda1559808fc0a2f447ce/src/models/dory.cpp)
+
+The shipped template serialized a `read_file` schema in the render probe. The default, `none`, `high` and `xhigh` request fields produced identical `/apply-template` bytes for the tested message. `force_nonempty_content` also made no difference in the two tool renders. Actual API behavior still needs separate requests. The shipped template source exposes `enable_thinking`, and the 192-token cap measured above is a total output cap. Recurrent loops and generated reasoning length are independent controls. [Rendered prompt fingerprints](../../../reports/2026-12-07-dory-4b-q5-cpu-2k-loop1-per-loop-f16.json)
+
+## Checklist
+
+| Area | State |
+|---|---|
+| Identity and runtime | **Verified.** Pinned publisher Q5_K_M, exact header, static binary and observed CPU modules. |
+| Short replies | **Measured at one and two loops.** English literal passed in all three profiles. The Hindi-path prompt reached the reasoning cutoff in each. |
+| Linked instruction files | **Partial.** Actual tool schema renders. Read calls and grounded final pending. |
+| Executable coding | **Pending.** Run unchanged TTL/LRU and higher-loop comparisons before assigning a score. |
+| Context and cache | **Partial.** Measured global and sliding K/V arenas at 2K and the 115 MiB `last_loop` saving. Occupied context, edits and q8_0 pending. |
+| Tuning and model strength | **Partial.** One- and two-pass profiles measured. Matched three- and four-pass comparisons are open. |
+| VS Code | **Pending.** Normal Continue, saved edit, freshness and Copilot each require actual source and response on the wire. |
+| Decision | **In evaluation.** The English reply and small CPU footprint justify continuing. The exact Hindi path and user coding goal remain open. |

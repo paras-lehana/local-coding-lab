@@ -1,5 +1,7 @@
 # Current model comparison
 
+**7 December NVIDIA Dory 4B.** One recurrent pass on the pinned Windows CPU build returned exact `READY` in **25.407 s** with **207 MiB** f16 KV. It spent the whole 192-token output allowance reasoning about the literal Hindi path. The shipped template renders an actual file function schema. Dory's linked-file and executable code scores remain open. [Dory comparison](tasks/2026-12-07-dory-4b/dory-4b-q5.md)
+
 **7 December Olmo 3 7B Think.** The empty-thought template delivered `READY` in **8.063 s** and missed the Hindi path. The unchanged TTL/LRU question yielded a complete program in **421.515 s** and scored **0/34** because its constructor omitted the injected clock. The six-file manual adapter received a final in **101.062 s** with **0/6** actual reads, **2/9** facts and **0/8** grounded citations. Olmo retained all seven facts inside fences when sources were supplied inline. The model remains a CPU/context comparator. [Olmo matched report](tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md)
 
 **7 December Param-1 Instruct.** Q4 and Q6 both copied the exact Hindi filename and missed the exact `READY` instruction. Q4 scored **4/34** on TTL/LRU. Q6 repeated itself at frequency penalties 0.00 and 0.50, and both runs timed out. Q4 read **1/6** files and produced the same malformed final at 2K and 4K. Available context was sufficient for both delivered turns. Qwen4 and Bonsai remain ahead on both linked-file and isolated code evidence. [Param-1 report](tasks/2026-12-07-param1-instruct/param1-q4.md)

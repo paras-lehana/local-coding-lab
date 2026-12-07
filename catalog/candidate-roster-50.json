@@ -3,7 +3,7 @@
   "review_date": "2026-12-07",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "35 distinct response-observed identities /55 source-pinned targets /20 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
+  "counting_note": "36 distinct response-observed identities /55 source-pinned targets /19 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -879,8 +879,8 @@
       "roster_id": "M19",
       "trained_checkpoint_id": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16",
       "name": "Nemotron-Labs Dory1.0 4B",
-      "status": "not-tried",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16",
         "revision": "ee517dd388a9b348890ae1e00dacc5eb4d0c750d",
@@ -903,14 +903,14 @@
         "total_bytes": 3673288864,
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
-      "fit_tier": "small-runtime-blocked",
-      "runtime_gate": "Publisher-pinned Windows CPU static build passes import and parser checks. GGUF acquisition and looped graph response qualification remain separate.",
+      "fit_tier": "small",
+      "runtime_gate": "Publisher-pinned AMD64 CPU static build passes load and short generation. Alternate loop, cache and CUDA conditions remain separate.",
       "test_question": "Does iterative/looped computation improve code without multiplying latency beyond useful output?",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
-        "native_response": "not-tried",
-        "actual_file_grounding": "see-model-report-or-not-tried",
+        "artifact_identity": "publisher Q5_K_M verified byte for byte and inspected",
+        "native_response": "one-loop CPU 2K f16 exact READY in 25.407 s; Hindi path hit cap without a final",
+        "actual_file_grounding": "tool schema renders; no read call graded yet",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "partial-or-not-tried",
         "useful_precision_and_settings": "partial-or-not-tried",
@@ -920,8 +920,8 @@
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/tasks/2026-12-07-dory-4b/dory-4b-q5.md",
+      "evidence_reference": "reports/2026-12-07-dory-4b-q5-cpu-2k-loop1-per-loop-f16.json"
     },
     {
       "roster_id": "M20",

@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 35,
+  "declared_observed_identity_count": 36,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1298,6 +1298,42 @@
       "model_report": "docs/tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md",
       "checklist_complete": false,
       "checklist_reference": "docs/tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16",
+      "display_name": "NVIDIA Nemotron-Labs Dory1.0 4B Q5_K_M",
+      "stage": "response_observed",
+      "artifact_sha256": "96080be49ffd67b916018b7bdef8c484762576fb52780e10ab98ac4978a660e0",
+      "evidence_reference": "reports/2026-12-07-dory-4b-q5-cpu-2k-loop1-per-loop-f16.json",
+      "evidence_sha256": "1695c762a6738042a1a286fb32ee4e45a1390ac9fafdf4f1182e9d6990fff436",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Exact READY and an output-limited Hindi reasoning stream at one loop on the pinned Windows CPU build.",
+      "source": {
+        "repo": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16",
+        "revision": "ee517dd388a9b348890ae1e00dacc5eb4d0c750d",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16/tree/ee517dd388a9b348890ae1e00dacc5eb4d0c750d",
+        "license": "OpenMDW-1.1",
+        "architecture": "dory",
+        "scope": "Distinct publisher Dory recurrent checkpoint, with a separately pinned official quant."
+      },
+      "tested_artifact": {
+        "repo": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-GGUF",
+        "revision": "df53755cb8741843af8e019e088819fbef17e29b",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-GGUF/tree/df53755cb8741843af8e019e088819fbef17e29b",
+        "files": [
+          {
+            "filename": "NVIDIA-Nemotron-Labs-Dory1.0-4B-Q5_K_M.gguf",
+            "bytes": 3673288864,
+            "expected_sha256": "96080be49ffd67b916018b7bdef8c484762576fb52780e10ab98ac4978a660e0"
+          }
+        ],
+        "total_bytes": 3673288864,
+        "scope": "Exact vendor Q5_K_M file verified and used in the native 2K CPU result."
+      },
+      "model_report": "docs/tasks/2026-12-07-dory-4b/dory-4b-q5.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/tasks/2026-12-07-dory-4b/dory-4b-q5.md",
       "checklist_status": "incomplete"
     }
   ],

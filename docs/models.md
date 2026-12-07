@@ -1,6 +1,8 @@
 # Models: results, configurations and individual records
 
-**7 December Olmo 3 7B Think.** The pinned IQ4_XS reached about 4 tok/s at the 5.5 GiB ceiling. The alternate template delivered `READY` in 8.063 s and still missed the exact Hindi path. The extended TTL/LRU response passed **0/34** isolated checks. The shipped prompt omitted the standard `read_file` schema. Coverage advances to **35 of 55 observed identities**, 20 unobserved and zero complete expanded checklists. [Olmo report](tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md) · [Identity catalog](../catalog/model-identities.json)
+**7 December NVIDIA Dory 4B.** The official Q5_K_M on Windows CPU returns exact `READY` in **25.407 s** at one loop and 2K. The Hindi request reaches its output cap before visible text. Native f16 cache allocation is **207 MiB**. Coverage advances to **36 of 55 observed identities**, 19 unobserved and zero complete expanded checklists. [Dory report](tasks/2026-12-07-dory-4b/dory-4b-q5.md) · [Identity catalog](../catalog/model-identities.json)
+
+**7 December Olmo 3 7B Think.** The pinned IQ4_XS reached about 4 tok/s at the 5.5 GiB ceiling. The alternate template delivered `READY` in 8.063 s and missed the exact Hindi path. The extended TTL/LRU response passed **0/34** isolated checks. The six-file final claims a read while all tool return counts are zero. The inactive model file was retired after review. [Olmo report](tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md)
 
 **7 December Param-1 Instruct.** Q4 and Q6 copied the exact Hindi filename and both missed `READY`. Q4 passed 4/34 cache-code checks and only read the first of six files, with the same malformed final at 2K and 4K. Q6 coding timed out under two sampler settings. Coverage is **34 of 55 observed identities**, 21 unobserved and zero complete expanded checklists. [Param-1 result](tasks/2026-12-07-param1-instruct/param1-q4.md) · [Identity catalog](../catalog/model-identities.json)
 
