@@ -34,13 +34,19 @@ Each added loop in `per_loop` increases native reservation by **115 MiB** in thi
 
 The shipped template serialized a `read_file` schema in the render probe. The default, `none`, `high` and `xhigh` request fields produced identical `/apply-template` bytes for the tested message. `force_nonempty_content` also made no difference in the two tool renders. Actual API behavior still needs separate requests. The shipped template source exposes `enable_thinking`, and the 192-token cap measured above is a total output cap. Recurrent loops and generated reasoning length are independent controls. [Rendered prompt fingerprints](../../../reports/2026-12-07-dory-4b-q5-cpu-2k-loop1-per-loop-f16.json)
 
+## Frozen source workflow at 4K
+
+Dory opened `AGENTS.md` first, then the exact GitHub and Claude routers, then the runtime policy, host note and local override. This delivered **6/6 files** through real native tool calls. Each numbered source response was verified in a subsequent serialized request and backend prompt, with a model stream from that turn. The first three responses finished with tool calls at **630, 1,205 and 1,602** input tokens. Their cache reuse was **0, 0 and 1,314** tokens. The first follow-up explicitly reprocessed its prompt. [Frozen workflow and exact source delivery hashes](../../../reports/2026-12-07-dory-4b-q5-cpu-4k-loop2-linked-files.json)
+
+The fourth request rendered at **2,208** input tokens and reached the **525 s** whole-workflow deadline before completing the final. Scores for typed facts and citations stay open for this condition. This two-loop f16 `per_loop` arm reserved **434 MiB** of KV and peaked at **3.32 GiB** process residency. The next arm caps thinking at 128 tokens per turn and enables full SWA while keeping the same 4K slot and original question. [Deadline and actual cache measurements](../../../reports/2026-12-07-dory-4b-q5-cpu-4k-loop2-linked-files.json)
+
 ## Checklist
 
 | Area | State |
 |---|---|
 | Identity and runtime | **Verified.** Pinned publisher Q5_K_M, exact header, static binary and observed CPU modules. |
 | Short replies | **Measured at one to four loops.** English literal passed across six profiles. The Hindi-path prompt reached the reasoning cutoff in each. |
-| Linked instruction files | **Partial.** Actual tool schema renders. Read calls and grounded final pending. |
+| Linked instruction files | **Partial.** Native 6/6 exact reads, starting at `AGENTS.md`. The 525 s deadline elapsed before a complete final. Typed facts and citation scores await the paired profile. |
 | Executable coding | **Pending.** Run unchanged TTL/LRU and higher-loop comparisons before assigning a score. |
 | Context and cache | **Partial.** Measured global and sliding K/V arenas at 2K and the 115 MiB `last_loop` saving. Occupied context, edits and q8_0 pending. |
 | Tuning and model strength | **Partial.** One through four separate-cache passes measured, plus shared cache at two and four passes. The dedicated reasoning-off, budget, sampling and higher-loop coding controls are open. |

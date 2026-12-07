@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 14:46 IST · verify six native Dory source deliveries.** Dory starts at `AGENTS.md`, reads all six paths and passes exact source delivery checks. The request reaches the 525 s whole-workflow deadline during its fourth turn. The separate 4K `--swa-full` and 128-token thinking-cap arm is now active. An isolated normal Continue fixture is also prepared for the later editor comparison. [Native six-file receipt](../reports/2026-12-07-dory-4b-q5-cpu-4k-loop2-linked-files.json)
+
 **7 December 14:37 IST · complete Dory's measured short loop ladder.** One through four separate-cache passes and two shared-cache profiles delivered the English literal. The Hindi requests reached the output cap during reasoning. Four-loop `last_loop` saved 345 MiB and produced a shorter reply. The 4K six-file workflow now runs with the native tool format. Gemma 3 12B has an exact public QAT-derived GGUF fallback. [Dory loop results](tasks/2026-12-07-dory-4b/dory-4b-q5.md) · [Gemma acquisition plan](model-research/2026-12-07/gemma3-12b-qat-plan.md)
 
 **7 December 14:23 IST · Dory answers on Windows CPU.** The matched header, full GGUF SHA and isolated build qualify the new model's first observed response. One loop returned exact `READY`; the Hindi request hit its 192-token cap in reasoning. Native KV measured 72 MiB global and 135 MiB sliding. The two-loop per-loop arm is underway. [Dory results](tasks/2026-12-07-dory-4b/dory-4b-q5.md)
