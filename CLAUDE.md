@@ -14,3 +14,8 @@ For campaign work, open the [saved run cursor](docs/tasks/2026-12-05-qwen4-35b-p
 and the [current matrix](docs/experiment-matrix.md). Verify the actual model
 request and tool returns for file and editor claims. Keep checkpoint coverage,
 quantization variants and unfinished requests distinct in each report.
+
+For CPU context work, record native allocation, actual occupied tokens and
+sampled resident pages separately. Use the independently verified diagnostic
+build for the live allocation measurement and keep raw virtual addresses in
+local evidence. [CPU memory experiment](experiments/cpu-memory/README.md)

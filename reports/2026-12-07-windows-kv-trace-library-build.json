@@ -1,0 +1,20 @@
+{
+  "id": "b11838-noprefetch-cpu-kvtrace-v1",
+  "base_commit": "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
+  "backend_policy": "cpu-only",
+  "original_manifest_sha256": "c8287c5a2b3ce93697b833e387729a8e41d25f780d1e407090501af3278edf89",
+  "only_replaced_file": "llama.dll",
+  "llama_sha256": "2bdac11c90872b74240b25ae448dbf4b33b6bcd9b13bdc4a530369ef8ba962ff",
+  "source_patch_sha256": "55127c849b6c9864d8a8e74309e5e1eef4bbd3e4d24b6f19f09f6ab5ee709c96",
+  "prefetch_patch_sha256": "8d8b8a6177ce19d099e1373e22f3b09d9e389cf9c7343b13f66e3b9abce0aae1",
+  "build_script_sha256": "b0d68a68d8f46d2a7a89d7043ffe9ddf3cd4ab794542bdc6a3defed026d90055",
+  "executable_exports_match_count": 283,
+  "pe_imports_match": true,
+  "native_model_started": false,
+  "schema": "windows-cpu-kv-allocator-trace-build-v1",
+  "verified_runtime_manifest_sha256": "61d1fc482a54d2bcfb23432e9ec67bd7133dc80d06f3cc839fe06262f8396d95",
+  "unchanged_binary_count": 24,
+  "source_patch": "experiments/cpu-memory/llama-b11838-kv-arena-address.patch",
+  "owned_inference_qualified": false,
+  "physical_model_kv_residency_observed": false
+}
