@@ -1,0 +1,179 @@
+{
+  "schema": "gemma3-12b-qat-cpu-vision-pair-v1",
+  "roster_id": "M49",
+  "weight_sha256": "3bf32871addd1776d80c99c830aac03b2127803868bec94f50b2dd2900d8e78f",
+  "projector_sha256": "fcf0cee04a3878ba07db496507458647bc482fcc5adbe1681745d8a428b59709",
+  "projector_receipt_sha256": "7680d7ed2eb80f01d5df7a658447389387535cf0bddd599f8651ef90cf8b8c8f",
+  "fixture_sha256": "3bd8d19d564deca65f20cf45a4593344cdbd2a3c4f923ced3ebb3c5ef0eecd29",
+  "rating_rubric_sha256": "5bd1efc7b290eb1c0ce29e5f01d43a7cc7d20b88af0a38e731d15f063a602314",
+  "unchanged_native_arguments": [
+    "${LLM_ROOT}/runtimes/b11838-noprefetch-cpu-v1/llama-server.exe",
+    "--model",
+    "${LLM_ROOT}/models/gemma3-12b-it-qat-q4_0-unsloth-51e1274/gemma-3-12b-it-qat-int4-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-gemma3-12b-qat-q4-0-cpu",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "2",
+    "--threads-batch",
+    "2",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4",
+    "--mmproj",
+    "${LLM_ROOT}/models/gemma3-12b-it-qat-q4_0-unsloth-51e1274/mmproj-BF16.gguf",
+    "--no-mmproj-offload"
+  ],
+  "cases": {
+    "omitted": {
+      "image_supplied": false,
+      "original_image_sha256": "3bd8d19d564deca65f20cf45a4593344cdbd2a3c4f923ced3ebb3c5ef0eecd29",
+      "response_sha256": "b5bcc19404fd409110ac470f86a678082d30596e27422e77edeae8b704dca26b",
+      "worker_returncode": 0,
+      "owned_job_sha256": "137a6c4c614791262cc2f1f57912dd97bf23969f6542954b523b39947453ad06",
+      "error": null,
+      "grade": null,
+      "working_set_limit_gib": 10.0,
+      "peak_sampled_working_set_gib": 9.033084869384766,
+      "minimum_sampled_available_ram_gib": 4.956874847412109,
+      "request_dispatched": true,
+      "wire": {
+        "wall_seconds": 196.48500000000058,
+        "finish_reason": "stop",
+        "first_event_seconds": 13.625,
+        "first_content_seconds": 13.625,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 72,
+        "prompt_ms": 13588.431,
+        "prompt_per_token_ms": 188.72820833333333,
+        "prompt_per_second": 5.298624984738856,
+        "predicted_n": 406,
+        "predicted_ms": 182861.827,
+        "predicted_per_token_ms": 451.51068395061725,
+        "predicted_per_second": 2.2147870151160634
+      },
+      "usage": {
+        "completion_tokens": 406,
+        "prompt_tokens": 72,
+        "total_tokens": 478,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "strict_json_delivered": false,
+      "unchanged_inner_json_diagnostic": {
+        "omission_exact_abstention": false
+      },
+      "unchanged_inner_diagnostic_count": 5
+    },
+    "present": {
+      "image_supplied": true,
+      "original_image_sha256": "3bd8d19d564deca65f20cf45a4593344cdbd2a3c4f923ced3ebb3c5ef0eecd29",
+      "response_sha256": "a75649b4dddd7f1a4b40938c4da7f38fc7afebefcdb42773e8d2521837f409a9",
+      "worker_returncode": 0,
+      "owned_job_sha256": "12877cb113a973d3be65577423481d09de63ed032edcea91a2323bff71ba79a8",
+      "error": null,
+      "grade": null,
+      "working_set_limit_gib": 9.5,
+      "peak_sampled_working_set_gib": 9.500007629394531,
+      "minimum_sampled_available_ram_gib": 3.512615203857422,
+      "request_dispatched": true,
+      "wire": {
+        "wall_seconds": 291.265999999996,
+        "finish_reason": "stop",
+        "first_event_seconds": 138.46899999999732,
+        "first_content_seconds": 138.46899999999732,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 330,
+        "prompt_ms": 138406.776,
+        "prompt_per_token_ms": 419.41447272727277,
+        "prompt_per_second": 2.384276330517228,
+        "predicted_n": 323,
+        "predicted_ms": 152787.676,
+        "predicted_per_token_ms": 474.49588819875777,
+        "predicted_per_second": 2.107499822171521
+      },
+      "usage": {
+        "completion_tokens": 323,
+        "prompt_tokens": 330,
+        "total_tokens": 653,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "strict_json_delivered": false,
+      "unchanged_inner_json_diagnostic": {
+        "strict_schema": false,
+        "diagnostic_fields_exact": 10,
+        "diagnostic_fields_total": 12,
+        "diagnostic_field_matches": [
+          {
+            "severity": true,
+            "code": false,
+            "path": true,
+            "line": true,
+            "column": true,
+            "message": true
+          },
+          {
+            "severity": true,
+            "code": false,
+            "path": true,
+            "line": true,
+            "column": true,
+            "message": true
+          }
+        ],
+        "redacted_value_abstention": true
+      },
+      "unchanged_inner_diagnostic_count": 4
+    }
+  },
+  "owned_closed_and_event_history_unchanged": true,
+  "comparison_limit": "Omission allowed a 10 GiB process working set. The image-present profile allowed 9.5 GiB, after the 14 GiB admission requirement was not met. Compare content with this separate residency observation recorded."
+}

@@ -13,6 +13,16 @@ After Gemma 3 12B, test **Qwen2.5-Coder-14B-Instruct** (M36). It answers the ori
 
 The Hugging Face metadata confirms both monolithic files at each pinned revision. Download one file at a time and verify its whole SHA. The Q4 and Q6 series use their respective pinned converter repositories. The Q4 needs about **8.37 GiB** for weights alone, so first measure a CPU profile. The Q6 file needs **11.29 GiB** before context and compute buffers. That exceeds the RTX 3080's 10 GiB and calls for CPU or mixed placement. A mixed CUDA placement requires its own recovery review and headroom check before loading it. Reclaim only an inactive file with a finished report and exact reacquisition evidence. [Qwen pinned files](https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct-GGUF/tree/d0a692ef765eefbf2fabb130b3cb2e8917e3d225) · [DeepSeek pinned files](https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-14B-GGUF/tree/7b05b58b41f623e66fc74cd27b35475267b2f3e3)
 
+### Reviewed storage candidates
+
+The measured E: runway is about **12.5 GiB** after acquiring both Gemma 3 12B assets. The Qwen2.5-Coder Q4 transfer needs **8.37 GiB** in addition to its reserve. Three inactive artifacts total **10,727,842,144 bytes**. This lets the campaign advance while retaining the current Gemma 12B for context and editor follow-ups and keeping the lightweight 0.6B CPU control. Only rotate this set after checking current deployment references, published experiment receipts, exact file hashes and engine shutdown. The recorded unfinished conditions remain in the campaign.
+
+| Inactive file | Exact bytes | Evidence retained and reasons for rotation |
+|---|---:|---|
+| Granite 4 H Tiny official Q4_K_M | 4,230,976,352 | The occupied 1K control and diagnostic rubric are published. Further code and editor work remain queued with a direct download pin. The earlier workflow does not establish a coding advantage that warrants retaining the weight during the dense 14B comparison. [Standalone report](../../tasks/2026-12-04-granite/2026-12-04-granite-h-tiny-v0.13.10.md) |
+| Qwen3-4B-Instruct-2507 Q6_K | 3,306,261,600 | Its 12K prompt gave 7/7 facts and 6/6 citations. Active source lookup read 3/6 files and grounded 1/8 pairs. All 12 frozen code responses reached the isolated grader with zero whole-task passes in the matched full run. Keep the alternate placement and editor evidence. [Standalone report](../../tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md) |
+| Gemma 3 4B IT PTQ Q6_K | 3,190,604,192 | The CPU control returns a fenced inner object with seven facts and six citations. Separate GPU admission evidence is already retained. Further precision and editor tests can reacquire this exact revision. The 4B QAT weight stays available. [Standalone report](../../tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md) |
+
 ## Run order and evidence
 
 | Step | Procedure | Decide from |

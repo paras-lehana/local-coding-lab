@@ -46,6 +46,12 @@ The unchanged f16 repeat's inner object scores **7/7 facts and 6/6 source mappin
 
 The first prompt used **457 tokens** and asked Gemma to start at `AGENTS.md` by returning a JSON array of read requests. A separate read-only adapter would have returned the original bytes for approved paths. The first nonstreaming turn reached its **220.031 s** deadline after the native log reached **289 generated tokens** at **2.16 tok/s**. No complete request or final reply reached the adapter, so zero source files were delivered and there is no fact or citation score. The exact Windows Job closed with no change in the monitored events. The next useful retry starts with a short single-file request and streams the intermediate response so a completed read request can be recognized before final prose. [Original deadline and prompt size](../../../reports/2026-12-07-gemma3-12b-qat-cpu-4k-manual-files.json)
 
+## Screenshot diagnostics
+
+The exact BF16 projector and the benchmark's original PNG reached the CPU runtime. The 4K profile saw **330 input tokens** with the image, including **256 image tokens**. First visible text arrived at **138.469 s** and the complete reply at **291.266 s**. The answer fails raw JSON and the unchanged inner object gives **10/12 exact diagnostic fields**. It gets both diagnostic codes wrong, adds two entries, and correctly returns null for the redacted commit. On the same image rubric, Qwen4 returns strict JSON and **12/12** in **215.468 s** under its previously reported profile. [Gemma pair](../../../reports/2026-12-07-gemma3-12b-qat-cpu-vision-pair.json) · [Qwen4 control](../../../reports/2026-12-06-qwen4-35b-q4-vision-diagnostics.json)
+
+The omission arm receives **72 input tokens** and invents five diagnostics in **196.485 s**. Its 10 GiB resident ceiling allowed a sampled peak of **9.03 GiB**. The image-present arm uses the same native arguments and a separately reviewed 9.5 GiB ceiling after the 14 GiB RAM admission requirement was unavailable. It reaches **9.50 GiB** and leaves at least **3.51 GiB** available during sampling. Both owned Jobs close cleanly and the monitored event history is unchanged. The different ceilings are recorded for the runtime comparison.
+
 ## Remaining checks
 
 | Area | Status |
@@ -53,5 +59,5 @@ The first prompt used **457 tokens** and asked Gemma to start at `AGENTS.md` by 
 | Provenance and short smoke | **Verified.** Exact local text SHA, complete English and Hindi literals, CPU-only native closure and unchanged Windows stopping events. |
 | Files and code | **Partial.** Frozen TTL/LRU passes 4/34. The first manual file turn hits its deadline with zero sources delivered. Linked rules, a shorter streamed read probe and additional code remain open. The stock template omits `read_file`. |
 | Context and tuning | **Partial.** Three matched working sets and the actual f16/q8_0 1K pair are measured. Both omit the missing data correctly. The f16 repeat's inner JSON passes, and both edits and cold prompts hit their cutoffs. Longer cold and full-SWA edit comparisons remain open. |
-| Image and editor | **Pending.** Use the pinned projector and exact image/omission pair after a separate disk and runtime check. Test normal VS Code attachment delivery and saved changes independently. |
+| Image and editor | **Partial.** Frozen screenshot and omission responses collected. Inner screenshot gives 10/12 and adds entries. Omission invents five entries. Normal VS Code attachment delivery is in progress. A saved code change remains open. |
 | Decision | **In evaluation.** The exact English and Hindi replies qualify text serving. Evidence for instruction-heavy coding and practical latency is still open. |
