@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 18:36 IST · close Qwen 14B tool selection controls.** The named object reverted to `auto` on this build and returned byte-identical visible content. The supported `required` string also emitted no tool call and hit its 512-token cap. Continue with the 4K actual-input replay at the higher 9.5 GiB residency ceiling. [Tool-choice comparison](../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-tool-choice.json) · [Model report](tasks/2026-12-07-qwen25-coder14/qwen25-coder-14b-q4.md)
+
 **7 December 18:25 IST · seal Qwen 14B cache and omitted-context results.** The 2K q8_0 arm reserves 204 MiB. Its 1,039-token repeat reuses 1,038, and its middle edit reuses 436. All three supplied-source cases hit their deadlines at the 8 GiB ceiling. Omitted history returns exact `UNKNOWN`. A separate forced-entry native tool diagnostic is active. [Actual cache and response evidence](../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-2048-context1k-q8-0.json)
 
 **7 December 18:16 IST · separate supplied context from file discovery.** Qwen's 2K q8_0 fallback replays actual 1K sources, repeat, middle edit and omission. The original whole-job request exceeded 600 seconds and stopped before native launch. The revised profile stays under that limit and uses the 8.0 GiB residency ceiling while apps stay open. [Qwen checklist](tasks/2026-12-07-qwen25-coder14/qwen25-coder-14b-q4.md)
