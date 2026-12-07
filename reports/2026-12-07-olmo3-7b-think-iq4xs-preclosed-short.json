@@ -1,0 +1,105 @@
+{
+  "schema": "olmo3-7b-think-iq4xs-short-template-pair-v1",
+  "roster_id": "M48",
+  "context_tokens": 2048,
+  "working_set_ceiling_gib": 5.5,
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "max_output_tokens": 96,
+  "template_change": "Append a close delimiter immediately after the publisher's forced opening thought marker.",
+  "publisher_template_sha256": "6d549883b5ed12879e191845c256a30c7dfd4eced0a4f160060a3ea0199d9e3a",
+  "alternate_template_sha256": "752613ca3ccb8b84878cdec1dcb048b851539b9a6febdf494a7da7e4cfa7dfe4",
+  "matched_cases": {
+    "greeting": {
+      "same_request": true,
+      "only_template_suffix_changed": true,
+      "stock": {
+        "expected_exact": false,
+        "finish": "length",
+        "usage": {
+          "completion_tokens": 96,
+          "prompt_tokens": 82,
+          "total_tokens": 178,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timing": {
+          "wall_seconds": 30.734000000004016,
+          "finish_reason": "length",
+          "first_event_seconds": 7.734000000004016,
+          "first_content_seconds": 7.734000000004016,
+          "error": null
+        },
+        "response_sha256": "2d209513626dd4fb4bcd7d8ccb86cd53debcb6c28d92a93490856d26bd4e83ec"
+      },
+      "alternate": {
+        "expected_exact": true,
+        "finish": "stop",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 85,
+          "total_tokens": 87,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timing": {
+          "wall_seconds": 8.06300000000192,
+          "finish_reason": "stop",
+          "first_event_seconds": 7.828000000001339,
+          "first_content_seconds": 7.828000000001339,
+          "error": null
+        },
+        "response_sha256": "a0f5c9f6aef8448001cabfc16f615192418e388c9c25269b59344026b0955ad6",
+        "answer": "READY"
+      }
+    },
+    "literal-hindi-path": {
+      "same_request": true,
+      "only_template_suffix_changed": true,
+      "stock": {
+        "expected_exact": false,
+        "finish": "length",
+        "usage": {
+          "completion_tokens": 96,
+          "prompt_tokens": 159,
+          "total_tokens": 255,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timing": {
+          "wall_seconds": 37.96899999999732,
+          "finish_reason": "length",
+          "first_event_seconds": 14.375,
+          "first_content_seconds": 14.375,
+          "error": null
+        },
+        "response_sha256": "e482969b9fffdd98a354d9c4aa262b8d905a8e773acf847c975632444ca8e903"
+      },
+      "alternate": {
+        "expected_exact": false,
+        "finish": "length",
+        "usage": {
+          "completion_tokens": 96,
+          "prompt_tokens": 162,
+          "total_tokens": 258,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timing": {
+          "wall_seconds": 38.01499999999942,
+          "finish_reason": "length",
+          "first_event_seconds": 14.514999999999418,
+          "first_content_seconds": 14.514999999999418,
+          "error": null
+        },
+        "response_sha256": "9d709564fa394bd7dfd4ca38affb06407ff01cce82c72d1ac6c449ec478c2953"
+      }
+    }
+  },
+  "native_receipt_sha256": "9b31e1ffea7b26180ccc2846c5655a152af2bbc0b722b6e199b2c16a6e509b2e",
+  "owned_stop_verified": true,
+  "windows_event_inventory_unchanged": true
+}

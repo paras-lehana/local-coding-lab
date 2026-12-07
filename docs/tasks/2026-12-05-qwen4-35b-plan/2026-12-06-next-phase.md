@@ -8,6 +8,8 @@ The next execution starts with the installed **Qwen4-35B-A3B Q4_K_M** on the RTX
 
 ## Saved position
 
+**7 December 12:59 IST · record the next build candidate.** Olmo's explicit native parsing and reasoning budget matched its default output. The extended code task is underway, and its independently prepared alternate prompt closes an empty thought for the short requests. For the next unobserved native build, use NVIDIA's pinned Dory runtime and verify the Windows CPU closure and disk fit before acquiring its weights. [Olmo reasoning evidence](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-native-reasoning.json) · [Dory source and loop plan](../../model-research/2026-12-07/dory-4b-source-plan.md)
+
 **7 December 12:50 IST · Olmo native cursor.** The exact IQ4_XS file produced real CPU streams, raising distinct coverage to 35/55. At the useful 5.5 GiB working-set limit, the 2K 96-token requests reached their cap without a complete final. The major follow-ups are parser and reasoning budget, then the frozen code replay and a separate file-protocol diagnostic. [Olmo trial results and checklist](../2026-12-07-olmo3-7b/olmo3-7b-think.md)
 
 **7 December · next unobserved lane.** Param-1's Q4/Q6 precision, actual files and normal editor comparison have closed. Stage exact retirement of its Q6 and the measured Sarvam IQ4_XS after verifying inactive paths, then use the checked storage and CPU condition for Olmo 3 7B Think. [Olmo experiment and rotation review](../../model-research/2026-12-07/olmo3-7b-think-plan.md)

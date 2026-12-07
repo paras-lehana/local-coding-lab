@@ -1,0 +1,66 @@
+{
+  "schema": "olmo3-7b-think-iq4xs-2k-frozen-ttl-stock-v1",
+  "roster_id": "M48",
+  "case": "ttl_lru",
+  "status": "output-limited",
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "context_tokens": 2048,
+  "cache": "RAM f16",
+  "gpu_layers": 0,
+  "threads": 2,
+  "working_set_ceiling_gib": 5.5,
+  "max_output_tokens": 1024,
+  "whole_request_deadline_seconds": 350,
+  "original_delivery": {
+    "done": false,
+    "format_requires_static_review": true,
+    "finish": "length",
+    "usage": {
+      "completion_tokens": 1024,
+      "prompt_tokens": 227,
+      "total_tokens": 1251,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timing": {
+      "wall_seconds": 307.7810000000027,
+      "finish_reason": "length",
+      "first_event_seconds": 20.57800000000134,
+      "first_content_seconds": 20.57800000000134,
+      "error": null
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 227,
+      "prompt_ms": 20534.081,
+      "prompt_per_token_ms": 90.45850660792951,
+      "prompt_per_second": 11.054792274365726,
+      "predicted_n": 1024,
+      "predicted_ms": 287196.18,
+      "predicted_per_token_ms": 280.7391788856305,
+      "predicted_per_second": 3.5620250937878075
+    },
+    "response_sha256": "521904861f145cfaed6a3615bb7f0dedf970bc0f558632e7890a3e6583923ba2",
+    "request_sha256": "f5794f7beefbbb5dbdf0912796fb4c0b83261e5078985ac231464ad6414eea51"
+  },
+  "complete_final": false,
+  "isolated_behavior_checks": null,
+  "source_observations": {
+    "tool_calls_used": false,
+    "thinking_close_marker_present": false,
+    "fenced_source_present": false,
+    "standalone_class_header_present": false,
+    "source_like_function_lines": 5,
+    "visible_content_characters": 4612,
+    "separate_reasoning_chars": 0
+  },
+  "owned_stop_verified": true,
+  "system_event_inventory_unchanged": true,
+  "evidence_sha256": {
+    "native": "6081d7c2eb9cabc9c7c31e828a5cd3dfa1e929f7e503dda77ce06955cb9af53f",
+    "request": "f5794f7beefbbb5dbdf0912796fb4c0b83261e5078985ac231464ad6414eea51",
+    "response": "521904861f145cfaed6a3615bb7f0dedf970bc0f558632e7890a3e6583923ba2",
+    "sse": "fae15fc95942ba1e74cad42ef468b915e41cd8d4587aa06e9138cd23a869237b"
+  }
+}

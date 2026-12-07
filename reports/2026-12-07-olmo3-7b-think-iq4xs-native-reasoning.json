@@ -1,0 +1,89 @@
+{
+  "schema": "olmo3-think-iq4xs-native-reasoning-pair-v1",
+  "roster_id": "M48",
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "context_tokens": 2048,
+  "completion_cap": 96,
+  "working_set_ceiling_gib": 5.5,
+  "seed": 73,
+  "baseline": {
+    "finish": "length",
+    "usage": {
+      "completion_tokens": 96,
+      "prompt_tokens": 82,
+      "total_tokens": 178,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timing": {
+      "wall_seconds": 30.734000000004016,
+      "finish_reason": "length",
+      "first_event_seconds": 7.734000000004016,
+      "first_content_seconds": 7.734000000004016,
+      "error": null
+    },
+    "content_sha256": "048d978449074c53bdc4030379ae6c64a0495281dfb068183ac4d6e94dd74a61",
+    "response_sha256": "2d209513626dd4fb4bcd7d8ccb86cd53debcb6c28d92a93490856d26bd4e83ec"
+  },
+  "tested": {
+    "deepseek-format": {
+      "requested": {
+        "reasoning_format": "deepseek"
+      },
+      "full_render_match": true,
+      "content_match": true,
+      "reasoning_field_chars": 0,
+      "exact_final": false,
+      "finish": "length",
+      "usage": {
+        "completion_tokens": 96,
+        "prompt_tokens": 82,
+        "total_tokens": 178,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "wall_seconds": 30.343000000000757,
+        "finish_reason": "length",
+        "first_event_seconds": 7.828000000001339,
+        "first_content_seconds": 7.828000000001339,
+        "error": null
+      },
+      "request_sha256": "4f29265d7b9cbc3ea4c78764ee15cc554ac1981bc2b5d0d147d9a9c94f1a39b7",
+      "response_sha256": "be98a216d592439b2b66cc5fbcb735cece8bbb8e4e6276969735e0561c188f6f"
+    },
+    "deepseek-format-budget32": {
+      "requested": {
+        "reasoning_format": "deepseek",
+        "reasoning_budget_tokens": 32
+      },
+      "full_render_match": true,
+      "content_match": true,
+      "reasoning_field_chars": 0,
+      "exact_final": false,
+      "finish": "length",
+      "usage": {
+        "completion_tokens": 96,
+        "prompt_tokens": 82,
+        "total_tokens": 178,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "wall_seconds": 31.23399999999674,
+        "finish_reason": "length",
+        "first_event_seconds": 7.764999999999418,
+        "first_content_seconds": 7.764999999999418,
+        "error": null
+      },
+      "request_sha256": "73871b7dec0d48198fdbdde27f26f826544d84e560105bbd8bbe86abab43be7b",
+      "response_sha256": "7bb820064acd6ce4bd7991b6686a385045df31dd9203be9929f1d82cd7c0da1f"
+    }
+  },
+  "clean_owned_stop": true,
+  "complete_windows_event_inventory_unchanged": true,
+  "native_receipt_sha256": "bd64e83393036707481fe67de1dd8195c92d2e523c4ec06aa99c06d3b4381546"
+}

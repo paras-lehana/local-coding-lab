@@ -21,18 +21,28 @@ Both larger-residency streams used the normal `content` field for deliberation a
 
 IQ4_XS is **4,001,192,896 bytes** from quantizer revision `d5a1bf052bdb80f09cd79eee4d2037c3f8ced190` with SHA256 `8837762404945879ef3e7379d1f7a8bfc5c6935b581e8f8e31dbd9ac587dcaef`. The GGUF uses the `olmo2` loader for the Olmo 3 graph and embeds the byte-exact Ai2 template. It retains the configured **65,536-token** limit and pattern of **24 sliding and eight global attention layers**. Native logs show **3,812.44 MiB** mapped model buffers, **256 MiB** global and **768 MiB** sliding KV in RAM for the tested 2K slot. The observed reservation is **1 GiB** at 2K. The longer configured capacity, high-occupancy retention and physical cache-page growth still require measurement. [Model source](https://huggingface.co/allenai/Olmo-3-7B-Think) · [Verified local allocations](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-first-pair.json)
 
-The first Windows process inventory check exceeded its prelaunch timeout and started no server. The retry passed a fresh inventory and produced actual streams. The initial template probe rendered identical prompts with and without `read_file`. No actual file call was sent through that template. The next arms evaluate native reasoning parsing and budget support, then a publisher-format alternative if the native probe gives no tool schema. [CPU setup and tool-format evidence](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-first-pair.json)
+The first Windows process inventory check exceeded its prelaunch timeout and started no server. The retry passed a fresh inventory and produced actual streams. The initial template probe rendered identical prompts with and without `read_file`. No actual file call was sent through that template. [CPU setup and tool-format evidence](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-first-pair.json)
+
+## Native reasoning controls
+
+The same 82-token greeting rendered identically with the default format, explicit `reasoning_format: deepseek` and that format plus `reasoning_budget_tokens: 32`. All three delivered byte-identical `content`, zero separate reasoning characters and the same finish reason of `length` at 96 output tokens. The two explicit requests finished in **30.343** and **31.234 s**. Neither option changed handling by this build and shipped template. [Matched request and output hashes](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-native-reasoning.json)
+
+An alternate template closes an empty thought before decoding. The greeting then returned exactly `READY` in **8.063 s** with two output tokens. The Hindi-path request still failed after spending 96 output tokens in **38.015 s**. The only rendered difference added three tokens, and the original user prompts and sampling stayed identical. [Matched prompt suffix and short results](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-preclosed-short.json)
+
+## Frozen Python TTL/LRU
+
+The stock template reached its **1,024-token output limit** in **307.781 s** on the unchanged TTL/LRU coding question. Native prefill used **227 tokens** and decode averaged **3.56 tok/s**. There were source-like snippets in the incomplete stream, with no standalone `TTLCache` class header or closed thought. The empty-thought template began a fenced implementation, then reached the same cap in **296.235 s** with the fence still open. Both are output-limited and unscored. The current replay raises the output allowance to **1,792** with the same 2K slot, template, prompt and sampler. [Stock cutoff](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-ttl-stock.json) · [Empty-thought cutoff](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-ttl-preclosed1024.json)
 
 ## Checklist
 
 | Area | State |
 |---|---|
 | Provenance | **Verified.** Exact IQ4_XS bytes, source geometry and embedded template. |
-| Short requests | **Observed.** Both reached a deadline or cap depending on residency. No passing literal result yet. |
+| Short requests | **Measured.** The stock template hit a deadline or cap. The empty-thought variation passed `READY` and failed the exact Hindi path. |
 | Real instructions and file tools | **Template probe failed standard schema delivery.** Matched native and alternative tool workflows still open. |
-| Executable code | **Open.** Frozen TTL/LRU and independent code tasks are next after the reasoning check. |
+| Executable code | **Partial.** Stock and alternate 1,024-token TTL/LRU arms reached their caps and lack executable scores. Larger-cap replay underway. |
 | Context and cache | **Partial.** Observed native 2K size, global/SWA split and memory with the short prompts. Larger occupied contexts, cache quant and physical page measurement remain open. |
-| Quantization and tuning | **Partial.** Matched 3 to 5.5 GiB CPU working-set pair, same weights and prompt. Parser budget, higher quant, more threads and CUDA remain open. |
+| Quantization and tuning | **Partial.** Matched 3 to 5.5 GiB CPU working-set pair and two native reasoning request controls. The alternate profile, higher quant, more threads and CUDA remain open. |
 | Advertised strengths | **Partial.** Thinking template delivered deliberation. Reasoning quality, code and exact Hindi final remain open. This checkpoint processes text. |
 | Normal VS Code | **Open.** Still needs frozen attachments and saved code. |
 | Decision and reproduction | **Keep for matched follow-up.** This is a new actual-response identity. Quality ranking remains unscored. [Exact artifact and run plan](../../model-research/2026-12-07/olmo3-7b-think-plan.md) |

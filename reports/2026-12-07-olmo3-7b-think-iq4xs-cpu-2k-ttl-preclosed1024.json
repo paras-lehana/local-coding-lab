@@ -1,0 +1,59 @@
+{
+  "schema": "olmo3-7b-think-iq4xs-2k-ttl-preclosed-v1",
+  "roster_id": "M48",
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "frozen_case": "ttl_lru",
+  "context_tokens": 2048,
+  "output_tokens_cap": 1024,
+  "working_set_ceiling_gib": 5.5,
+  "whole_request_deadline_seconds": 350,
+  "stock_response_report_sha256": "15b88ad463cbb0a5dbd04bfb3d3ef80e67b0134573662b053de656a802988610",
+  "only_input_change": "Close the empty thought before decode",
+  "status": "output-limited",
+  "delivery": {
+    "done": false,
+    "format_requires_static_review": true,
+    "finish": "length",
+    "usage": {
+      "completion_tokens": 1024,
+      "prompt_tokens": 230,
+      "total_tokens": 1254,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timing": {
+      "wall_seconds": 296.2350000000006,
+      "finish_reason": "length",
+      "first_event_seconds": 22.57800000000134,
+      "first_content_seconds": 22.57800000000134,
+      "error": null
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 230,
+      "prompt_ms": 22528.424,
+      "prompt_per_token_ms": 97.94966956521739,
+      "prompt_per_second": 10.209324895518657,
+      "predicted_n": 1024,
+      "predicted_ms": 273657.27,
+      "predicted_per_token_ms": 267.50466275659824,
+      "predicted_per_second": 3.738252596030063
+    },
+    "response_sha256": "3d2fbe7eb253bfea517c04b673e83caed6dbbedd10517d4fc84c3420b84acffb",
+    "request_sha256": "fbbfdd4bfd8c8e7a3ebec20ae4735a354c14eb87fa244ebd80877a62d0642781"
+  },
+  "strict_python_only": false,
+  "has_start_of_class": true,
+  "has_closed_source_fence": false,
+  "complete_final": false,
+  "isolated_behavior_checks": null,
+  "owned_job_stopped_cleanly": true,
+  "full_windows_events_unchanged": true,
+  "evidence_sha256": {
+    "native": "40d900408e5c61656d09e99d26ff990e458423a5f6ce26376a5edc7bf7fc3e56",
+    "template": "752613ca3ccb8b84878cdec1dcb048b851539b9a6febdf494a7da7e4cfa7dfe4",
+    "request": "fbbfdd4bfd8c8e7a3ebec20ae4735a354c14eb87fa244ebd80877a62d0642781",
+    "response": "3d2fbe7eb253bfea517c04b673e83caed6dbbedd10517d4fc84c3420b84acffb"
+  }
+}

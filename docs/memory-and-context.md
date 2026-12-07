@@ -1,5 +1,9 @@
 # RAM, VRAM, quantization and context
 
+**7 December · identical slot capacity can carry very different KV reservations.** CPU f16 at 2K used **256 MiB** for Param-1 and **1,024 MiB** for Olmo 3 7B Think. Olmo split that total between **256 MiB global** and **768 MiB sliding**. Param-1's 4K slot reserved **512 MiB** with the same 573- and 814-token requests, the same 574 reused tokens on the second turn, and byte-identical answer text. Actual prompt occupancy, resident bytes and reserved KV capacity are three distinct measurements. [Param-1 2K and 4K](tasks/2026-12-07-param1-instruct/param1-q4.md#linked-github-and-claude-rules) · [Olmo native KV allocation](tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md#model-and-kv-details)
+
+Olmo's measured process residency was **4.58 GiB** with the 5.5 GiB ceiling. At 3 GiB the process reached its working-set limit and timed out on both short requests. The larger ceiling yielded about **4 tok/s** with the same f16 allocation and the same prompts. The process working set includes mapped weights, buffers and other pages. The host still reported at least **7.64 GiB** available in the larger-residency trial. [Exact residency pair](../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-first-pair.json)
+
 **3 December matched Dhir5B CPU cache comparison:** the same Q4 weights,
 16K capacity and no-repack controls allocate1120MiB f16 versus595MiB q8 KV.
 The f16 arm completes all12 cold/repeat/edit/omitted variants through8199

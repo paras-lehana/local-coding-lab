@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**7 December 13:08 IST · increase the Olmo coding output allowance.** The matched empty-thought replay started `TTLCache` and hit its 1,024-token limit before closing the code fence. The 1,792-token replay keeps the same 2K slot, template and frozen question. The short occupied-context condition is prepared separately. [Matched alternate cutoff](../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-ttl-preclosed1024.json)
+
+**7 December 13:02 IST · Olmo alternate template and stock coding cutoff.** Closing an empty thought before generation delivers the exact `READY` in 8.063 s. The Hindi literal still fails. The unmodified stock TTL/LRU request spent the full 1,024 output tokens and never returned a complete program. A matched alternate-template code replay is underway. [Short template pair](../reports/2026-12-07-olmo3-7b-think-iq4xs-preclosed-short.json) · [Stock TTL/LRU](../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-ttl-stock.json)
+
+**7 December · Olmo reasoning controls.** DeepSeek response parsing and the same setting with a 32-token reasoning budget returned byte-identical partial text to the default greeting. This build and template gave no separate reasoning channel. The unchanged frozen TTL/LRU task is running under a separately reviewed longer allowance. [Native reasoning evidence](../reports/2026-12-07-olmo3-7b-think-iq4xs-native-reasoning.json)
+
 **7 December 12:50 IST · Olmo's first streams and residency comparison.** 3 GiB caused two request deadlines. At 5.5 GiB both requests reached the 96-token cap with visible deliberation, still without a complete answer. The native 2K CPU f16 allocation was 256 MiB global and 768 MiB sliding. The default template omitted `read_file`. Both native Jobs closed cleanly. Coverage advances to 35/55. [Olmo report](tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md)
 
 **7 December 12:41 IST · publish the full Param-1 configuration coverage.** Appended 13 exact conditions and retained all 1,009 previous attempt seals. The new columns distinguish literal output, behavior checks, repeated lines, partial timing and verified editor attachments. The canonical table includes the verified Sarvam retirement and retains its historical scores. [Registry and pages](experiment-matrix.md)
