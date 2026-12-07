@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 14:13 IST · append the Olmo ledger.** Forty rows cover the working-set pair, output limits, executable Python, cache settings, source calls, deadline control and ordinary editor delivery. The resulting 1,210-row matrix keeps all 1,022 earlier seals intact. [Olmo-inclusive matrix](experiment-matrix.md)
+
 **7 December 14:09 IST · rotate the exact Olmo weight and start the Dory build.** The dry run and apply verified the same inactive 4,001,192,896-byte file. Seven current deployment projections had no references. Dory's publisher-pinned tree is now in a separate Windows CPU build directory at a clean detached revision. [Rotation receipt](../reports/2026-12-07-olmo-iq4xs-dory-storage-rotation.json) · [Dory source and build plan](model-research/2026-12-07/dory-4b-source-plan.md)
 
 **7 December 14:05 IST · close Olmo's six-file manual comparison.** The 95 s request timed out. The identical 175 s arm finalized after 101.062 s with no file reads, a false `AGENTS.md` claim, 2/9 facts and 0/8 grounded citations. Both Jobs closed under the same reviewed Windows event interval. The report records the actual editor and code evidence and the open checks before Dory storage rotation. [Six-file result](../reports/2026-12-07-olmo3-7b-think-iq4xs-six-file-adapter.json)
