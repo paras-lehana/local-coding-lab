@@ -10,7 +10,17 @@
 | Unsloth QAT-derived Q4_0 | `gemma-3-12b-it-qat-int4-Q4_0.gguf` at `51e127482ba2d204ff4eaad5ec1a95f852d8f5d4`, **8,074,966,720 bytes**, SHA256 `3bf32871addd1776d80c99c830aac03b2127803868bec94f50b2dd2900d8e78f`. [Unsloth pinned weight](https://huggingface.co/unsloth/gemma-3-12b-it-qat-int4-GGUF/tree/51e127482ba2d204ff4eaad5ec1a95f852d8f5d4) | Public weight HEAD returns 200. Use this separately recorded conversion when the official artifact is inaccessible. |
 | Unsloth BF16 projector | `mmproj-BF16.gguf` at the same pin, **854,201,056 bytes**, SHA256 `fcf0cee04a3878ba07db496507458647bc482fcc5adbe1681745d8a428b59709`. [Pinned projector](https://huggingface.co/unsloth/gemma-3-12b-it-qat-int4-GGUF/blob/51e127482ba2d204ff4eaad5ec1a95f852d8f5d4/mmproj-BF16.gguf) | Separate download after the text profile qualifies. Verify exact projector compatibility before awarding a visual score. |
 
-The text-only transfer needs approximately **20.02 GiB** free with the existing reserve. Text plus the BF16 projector needs about **20.82 GiB**. The current **12.53 GiB** excludes inactive weights that still occupy E. Recheck one exact rotation at a time. Reporting the current Dory evidence and adding the two inactive Qwen3 4B Q6 weights to an exact identity and deployment-reference review would recover about 9.58 GiB if all three files qualify. Preserve their reports, source pins and runtimes. The published Qwen3 Instruct and Thinking measurements provide a concrete reason to rotate them for a distinct candidate when needed. [Instruct coding record](../../tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md) · [Thinking coding record](../../tasks/2026-12-04-qwen3-thinking2507/2026-12-04-qwen3-thinking2507-v0.13.6.md)
+The text-only transfer needs approximately **20.02 GiB** free with the existing reserve. Text plus the BF16 projector needs about **20.82 GiB**. E had **12.53 GiB** available at the latest review. The following measured candidates provide a way to qualify the transfer while Dory awaits a new CPU admission window.
+
+## Storage rotation while Dory remains installed
+
+| Exact older variant | Recoverable bytes | Recorded outcome and rationale |
+|---|---:|---|
+| `Qwen3.5-4B-Q6_K.gguf` | 3,525,956,768 | Ten delivered full-GPU answers, one whole-task pass. The ordinary editor repeated invalid instruction paths. [Standalone model record](../../tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md) |
+| `Qwen3-4B-Thinking-2507-Q6_K.gguf` | 3,306,261,632 | A reasoning ceiling delivered TTL/LRU and merge implementations that failed their whole contracts. The lower-memory repeat reached its deadline. [Standalone model record](../../tasks/2026-12-04-qwen3-thinking2507/2026-12-04-qwen3-thinking2507-v0.13.6.md) |
+| `Dhir-2B-Q8_0.gguf` | 2,163,767,872 | The Q8 linked-file run filled its 4K slot after six real reads. Q4 remains available for the supported Hindi and file-workflow follow-ups. [Standalone model record](../../tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md) |
+
+These three files total **8,995,986,272 bytes**. The projected free space is **20.91 GiB** at the reviewed snapshot. Recheck exact resolved paths, full hashes, current deployment references and physical free space before applying. Keep Dory for the outstanding replay, Qwen3-4B-Instruct-2507 for the successful linked-file comparison, and the Qwen4 and Bonsai reference weights. The older models retain their published reports, pinned source revisions and open checklist items. Verify text first. Stage the projector only after a measured text qualification and sufficient disk space.
 
 ## Trial sequence
 
