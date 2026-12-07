@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**7 December · check Olmo 3 IQ4_XS on CPU.** Produced first native streams under 3 and 5.5 GiB working-set ceilings with the same prompt and sampler. Measured separate global and sliding KV reservations. The 5.5 GiB output reached its cap while deliberating and the default tool prompt dropped the schema. [Olmo result](tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md)
+
 **7 December · replay the VS Code greeting and four-attachment code question.** The normal Continue renderer showed the greeting and a capped answer. Verified each attached source byte for byte in the actual request. The answer misattributed the contract. The model's separate matched Q6 tool run reads one of six real files. [Editor](../reports/2026-12-07-param1-2p9b-q4-normal-continue.json) · [Q6 files](../reports/2026-12-07-param1-2p9b-q6-cpu-2k-linked-files.json)
 
 **7 December · change only Param-1 weight precision.** Replayed the two exact short probes and the same frozen TTL/LRU task on Q6_K. The short replies matched Q4. A repetitive partial code stream was preserved when the request timed out. A separate retry tests whether a frequency penalty helps on that exact prompt. [Quant comparison](../reports/2026-12-07-param1-2p9b-q6-cpu-2k-precision-pair.json)

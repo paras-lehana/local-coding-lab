@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 34,
+  "declared_observed_identity_count": 35,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1262,6 +1262,42 @@
       "model_report": "docs/tasks/2026-12-07-param1-instruct/param1-q4.md",
       "checklist_complete": false,
       "checklist_reference": "docs/tasks/2026-12-07-param1-instruct/param1-q4.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "allenai/Olmo-3-7B-Think",
+      "display_name": "Ai2 Olmo 3 7B Think IQ4_XS",
+      "stage": "response_observed",
+      "artifact_sha256": "8837762404945879ef3e7379d1f7a8bfc5c6935b581e8f8e31dbd9ac587dcaef",
+      "evidence_reference": "reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-first-pair.json",
+      "evidence_sha256": "0293682295ae885e865cc5489630f1838bd2d30eb2931bc9245d59724c970a4a",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Actual model token streams under two CPU working-set ceilings. No complete exact literal, coding or checklist credit.",
+      "source": {
+        "repo": "allenai/Olmo-3-7B-Think",
+        "revision": "d97e442d7cc678210054dbcc9b440894d62c89a4",
+        "url": "https://huggingface.co/allenai/Olmo-3-7B-Think/tree/d97e442d7cc678210054dbcc9b440894d62c89a4",
+        "license": "apache-2.0",
+        "architecture": "Olmo3 / olmo2-compatible GGUF with sliding attention",
+        "scope": "Ai2's distinct 7B Think checkpoint. Pinned upstream graph and template match the inspected GGUF fields."
+      },
+      "tested_artifact": {
+        "repo": "bartowski/allenai_Olmo-3-7B-Think-GGUF",
+        "revision": "d5a1bf052bdb80f09cd79eee4d2037c3f8ced190",
+        "url": "https://huggingface.co/bartowski/allenai_Olmo-3-7B-Think-GGUF/tree/d5a1bf052bdb80f09cd79eee4d2037c3f8ced190",
+        "files": [
+          {
+            "filename": "allenai_Olmo-3-7B-Think-IQ4_XS.gguf",
+            "bytes": 4001192896,
+            "expected_sha256": "8837762404945879ef3e7379d1f7a8bfc5c6935b581e8f8e31dbd9ac587dcaef"
+          }
+        ],
+        "total_bytes": 4001192896,
+        "scope": "Exact community IQ4_XS file verified and used in two bounded CPU Jobs."
+      },
+      "model_report": "docs/tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md",
       "checklist_status": "incomplete"
     }
   ],

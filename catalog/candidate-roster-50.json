@@ -2296,9 +2296,9 @@
     {
       "roster_id": "M48",
       "trained_checkpoint_id": "allenai/Olmo-3-7B-Think",
-      "name": "Olmo3-7B-Think",
-      "status": "not-tried",
-      "stage": "announced",
+      "name": "Olmo3-7B-Think IQ4_XS",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "allenai/Olmo-3-7B-Think",
         "revision": "d97e442d7cc678210054dbcc9b440894d62c89a4",
@@ -2313,33 +2313,33 @@
         "url": "https://huggingface.co/bartowski/allenai_Olmo-3-7B-Think-GGUF/tree/d5a1bf052bdb80f09cd79eee4d2037c3f8ced190",
         "files": [
           {
-            "filename": "allenai_Olmo-3-7B-Think-Q4_K_M.gguf",
-            "bytes": 4471600832,
-            "expected_sha256": "4a4a31e4dd68e6ad4fdd876605265fadabd72d6b1aeefbe04a01531dbc176126"
+            "filename": "allenai_Olmo-3-7B-Think-IQ4_XS.gguf",
+            "bytes": 4001192896,
+            "expected_sha256": "8837762404945879ef3e7379d1f7a8bfc5c6935b581e8f8e31dbd9ac587dcaef"
           }
         ],
-        "total_bytes": 4471600832,
-        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+        "total_bytes": 4001192896,
+        "scope": "Exact IQ4_XS artifact verified and used in both native CPU conditions. Q4_K_M and Q6 remain in the candidate plan."
       },
       "fit_tier": "small",
-      "runtime_gate": "Olmo3 converter maps OLMO2 with sliding layers; no literal olmo3 enum required",
+      "runtime_gate": "Pinned b11838 CPU build loaded the Olmo2 converter graph and measured distinct full and sliding KV buffers",
       "test_question": "Open reasoning checkpoint diversity and long-source instruction fidelity",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
-        "native_response": "not-tried",
-        "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
-        "model_specific_usp": "partial-or-not-tried",
+        "artifact_identity": "verified exact IQ4_XS with matching publisher template",
+        "native_response": "short stream at two CPU residency limits; neither tested prompt yet has an exact complete final",
+        "actual_file_grounding": "default template omits tool schema; live file reads pending",
+        "common_coding": "not-tried",
+        "long_context": "native 2K global and sliding cache measured; longer occupied input pending",
+        "useful_precision_and_settings": "matched 3 and 5.5 GiB residence cap; terminal cutoff and budget controls pending",
+        "model_specific_usp": "Think template produced deliberation; reasoning parsing and quality remain open",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "pending-for-current-campaign",
+        "report_retirement_review": "first standalone model report; retain during controls",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md",
+      "evidence_reference": "reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-first-pair.json"
     },
     {
       "roster_id": "M49",

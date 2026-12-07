@@ -8,6 +8,8 @@ The next execution starts with the installed **Qwen4-35B-A3B Q4_K_M** on the RTX
 
 ## Saved position
 
+**7 December 12:50 IST · Olmo native cursor.** The exact IQ4_XS file produced real CPU streams, raising distinct coverage to 35/55. At the useful 5.5 GiB working-set limit, the 2K 96-token requests reached their cap without a complete final. The major follow-ups are parser and reasoning budget, then the frozen code replay and a separate file-protocol diagnostic. [Olmo trial results and checklist](../2026-12-07-olmo3-7b/olmo3-7b-think.md)
+
 **7 December · next unobserved lane.** Param-1's Q4/Q6 precision, actual files and normal editor comparison have closed. Stage exact retirement of its Q6 and the measured Sarvam IQ4_XS after verifying inactive paths, then use the checked storage and CPU condition for Olmo 3 7B Think. [Olmo experiment and rotation review](../../model-research/2026-12-07/olmo3-7b-think-plan.md)
 
 **7 December 12:29 IST · Param-1 live editor.** The dedicated VS Code window received and displayed responses. All four attached source files retained exact bytes in the request. Q4 misattributed the contract in its output-capped reply. The Q6 replay of the six-file benchmark reads one of six files. Use the standalone model checklist for storage rotation and remaining cases. [Native and editor evidence](../2026-12-07-param1-instruct/param1-q4.md)

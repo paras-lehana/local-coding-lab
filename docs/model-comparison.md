@@ -1,5 +1,7 @@
 # Current model comparison
 
+**7 December Olmo 3 7B Think.** Raising the CPU working-set ceiling from 3 to 5.5 GiB cut first greeting text from 15.375 s to 7.734 s and allowed both prompts to reach their 96-token caps. The output was deliberation in the `content` channel, with no exact final. The supplied file-tool schema did not appear in the native rendered prompt. This is a performance and compatibility result. Coding quality stays pending. [Olmo matched report](tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md)
+
 **7 December Param-1 Instruct.** Q4 and Q6 both copied the exact Hindi filename and missed the exact `READY` instruction. Q4 scored **4/34** on TTL/LRU. Q6 repeated itself at frequency penalties 0.00 and 0.50, and both runs timed out. Q4 read **1/6** files and produced the same malformed final at 2K and 4K. Available context was sufficient for both delivered turns. Qwen4 and Bonsai remain ahead on both linked-file and isolated code evidence. [Param-1 report](tasks/2026-12-07-param1-instruct/param1-q4.md)
 
 **7 December Sarvam-1 base control.** Both city examples passed. Both original path copies failed, and both short demonstrated copies passed. The two Python continuations parsed and passed 1/6 isolated behaviors. The 7,642-token context reused its prefix under all four cache combinations and failed exact long-path retrieval. GPU q8_0 used 476 MiB and answered cold in 2.468 s. CPU q8_0 allocated the same cache in RAM and answered cold in 14.531 s. [Sarvam-1 model report](tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md)

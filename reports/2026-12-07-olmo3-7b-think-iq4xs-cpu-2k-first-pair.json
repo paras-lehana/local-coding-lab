@@ -1,0 +1,240 @@
+{
+  "schema": "olmo3-7b-think-iq4xs-owned-cpu-first-pair-v1",
+  "roster_id": "M48",
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "observed_checkpoint": "allenai/Olmo-3-7B-Think",
+  "artifact": {
+    "repo": "bartowski/allenai_Olmo-3-7B-Think-GGUF",
+    "revision": "d5a1bf052bdb80f09cd79eee4d2037c3f8ced190",
+    "filename": "allenai_Olmo-3-7B-Think-IQ4_XS.gguf",
+    "bytes": 4001192896,
+    "sha256": "8837762404945879ef3e7379d1f7a8bfc5c6935b581e8f8e31dbd9ac587dcaef"
+  },
+  "download_verified_sha256": "ea603afa5798a9f27d9b1320f464abe32878577ab21e51ab215e01930a728dcd",
+  "header_structure": {
+    "header_sha256": "46268dbe9c8393d611f9562a6a2d33190e854113220a2ce75a4647dae93470f0",
+    "pattern_serialized": true,
+    "embedded_matches_publisher_file": true,
+    "layers": 32,
+    "upstream_sliding_layers": 24,
+    "context": 65536
+  },
+  "direct_context_tokens": 2048,
+  "threads": 2,
+  "private_job_cap_gib": 4,
+  "max_per_prompt_output_tokens": 96,
+  "per_request_deadline_seconds": 55,
+  "first_inventory_attempt": {
+    "stage": "prelaunch",
+    "failure": "Windows process inventory timed out before launch",
+    "model_loaded": false
+  },
+  "matched_arm_3_gib": {
+    "working_set_ceiling_gib": 3.0,
+    "native_gpu_layers": 0,
+    "initial_ready_seconds": 5.905999999995402,
+    "measured_min_available_ram_gib": 7.86175537109375,
+    "measured_min_available_commit_gib": 24.58660888671875,
+    "measured_peak_process_resident_gib": 3.000011444091797,
+    "measured_peak_process_private_gib": 1.1143226623535156,
+    "peak_observed_process_page_fault_count": 47316492,
+    "cpu_mapped_buffers_mib": [
+      3812.44
+    ],
+    "cache_allocations": [
+      {
+        "type": "non-SWA",
+        "cells": 2048,
+        "mib": 256.0
+      },
+      {
+        "type": "SWA",
+        "cells": 2048,
+        "mib": 768.0
+      }
+    ],
+    "cpu_backend_dlls": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "default_tool_probe": {
+      "read_file_serialized": false,
+      "same_render_with_tools": true,
+      "execution_attempted": false,
+      "receipt_sha256": "94bc289994493e71e17afd7c9d937237711045b197944bf58718d2d345eaec6d"
+    },
+    "cases": {
+      "greeting": {
+        "status": "deadline",
+        "finish": null,
+        "complete_final": false,
+        "first_nonempty_content_seconds": 15.375,
+        "first_reasoning_event_seconds": null,
+        "last_sse_event_seconds": 58.187999999994645,
+        "content_events": 21,
+        "serialized_reasoning_events": 0,
+        "serialized_reasoning_chars": 0,
+        "total_sse_events": 22,
+        "raw_content_chars": 85,
+        "content_contains_think_close": false,
+        "literal_answer_exact_raw": null,
+        "literal_after_think_close_diagnostic": null,
+        "native_usage": null,
+        "native_timing": null,
+        "request_wall_seconds": null,
+        "input_tokens_preflight": 82,
+        "cap": 96,
+        "stream_sha256": "24e07c3e19d290df37e6cc5e47bc1f33ecc8d8606c441580feb99418e284936f",
+        "request_sha256": "b0be9290caace1507df00cbe9820c285b8c98629d4a9e06c77075830f05fb579"
+      },
+      "literal-hindi-path": {
+        "status": "deadline",
+        "finish": null,
+        "complete_final": false,
+        "first_nonempty_content_seconds": 29.375,
+        "first_reasoning_event_seconds": null,
+        "last_sse_event_seconds": 58.35899999999674,
+        "content_events": 15,
+        "serialized_reasoning_events": 0,
+        "serialized_reasoning_chars": 0,
+        "total_sse_events": 16,
+        "raw_content_chars": 67,
+        "content_contains_think_close": false,
+        "literal_answer_exact_raw": null,
+        "literal_after_think_close_diagnostic": null,
+        "native_usage": null,
+        "native_timing": null,
+        "request_wall_seconds": null,
+        "input_tokens_preflight": 159,
+        "cap": 96,
+        "stream_sha256": "01f1b531e1ebe3ed8bd7c9980bcddc345240e09065bd6594b97203f4ed15733a",
+        "request_sha256": "bc0673df8d0a1684484dd0df5f0136f45b318eeaf1b2a5c8808a0df2b16faa66"
+      }
+    },
+    "clean_owned_stop": true,
+    "windows_event_inventory_unchanged": true,
+    "native_receipt_sha256": "1afd4a574db86ea85948af3535a049c56a136a2ffc6a3db5215ebfc40d6ccac5",
+    "observed_memory_sha256": "00f129ef577e2df11c93c853271e18cb66bf4a67dab40c53712d74d1fc2f67db"
+  },
+  "matched_arm_5p5_gib": {
+    "working_set_ceiling_gib": 5.5,
+    "native_gpu_layers": 0,
+    "initial_ready_seconds": 5.23399999999674,
+    "measured_min_available_ram_gib": 7.641937255859375,
+    "measured_min_available_commit_gib": 24.711326599121094,
+    "measured_peak_process_resident_gib": 4.581066131591797,
+    "measured_peak_process_private_gib": 1.1142578125,
+    "peak_observed_process_page_fault_count": 1209623,
+    "cpu_mapped_buffers_mib": [
+      3812.44
+    ],
+    "cache_allocations": [
+      {
+        "type": "non-SWA",
+        "cells": 2048,
+        "mib": 256.0
+      },
+      {
+        "type": "SWA",
+        "cells": 2048,
+        "mib": 768.0
+      }
+    ],
+    "cpu_backend_dlls": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "default_tool_probe": {
+      "read_file_serialized": false,
+      "same_render_with_tools": true,
+      "execution_attempted": false,
+      "receipt_sha256": "94bc289994493e71e17afd7c9d937237711045b197944bf58718d2d345eaec6d"
+    },
+    "cases": {
+      "greeting": {
+        "status": "body-received",
+        "finish": "length",
+        "complete_final": false,
+        "first_nonempty_content_seconds": 7.734000000004016,
+        "first_reasoning_event_seconds": null,
+        "last_sse_event_seconds": 30.734000000004016,
+        "content_events": 96,
+        "serialized_reasoning_events": 0,
+        "serialized_reasoning_chars": 0,
+        "total_sse_events": 99,
+        "raw_content_chars": 436,
+        "content_contains_think_close": false,
+        "literal_answer_exact_raw": false,
+        "literal_after_think_close_diagnostic": null,
+        "native_usage": {
+          "completion_tokens": 96,
+          "prompt_tokens": 82,
+          "total_tokens": 178,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timing": {
+          "cache_n": 0,
+          "prompt_n": 82,
+          "prompt_ms": 7685.312,
+          "prompt_per_token_ms": 93.72331707317073,
+          "prompt_per_second": 10.669703455110215,
+          "predicted_n": 96,
+          "predicted_ms": 22997.058,
+          "predicted_per_token_ms": 242.07429473684212,
+          "predicted_per_second": 4.130963186682401
+        },
+        "request_wall_seconds": 30.734000000004016,
+        "input_tokens_preflight": 82,
+        "cap": 96,
+        "stream_sha256": "232b3d80eefb146bf617bc000f6a305b602db76934a1eb4b11cd62c1d26fc4d2",
+        "request_sha256": "64b171fdc186a6d6d0f587ab1213b70c5f39a42380d2658020ca9f5e56119e95"
+      },
+      "literal-hindi-path": {
+        "status": "body-received",
+        "finish": "length",
+        "complete_final": false,
+        "first_nonempty_content_seconds": 14.375,
+        "first_reasoning_event_seconds": null,
+        "last_sse_event_seconds": 37.96899999999732,
+        "content_events": 82,
+        "serialized_reasoning_events": 0,
+        "serialized_reasoning_chars": 0,
+        "total_sse_events": 85,
+        "raw_content_chars": 288,
+        "content_contains_think_close": false,
+        "literal_answer_exact_raw": false,
+        "literal_after_think_close_diagnostic": null,
+        "native_usage": {
+          "completion_tokens": 96,
+          "prompt_tokens": 159,
+          "total_tokens": 255,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timing": {
+          "cache_n": 0,
+          "prompt_n": 159,
+          "prompt_ms": 14319.555,
+          "prompt_per_token_ms": 90.06009433962264,
+          "prompt_per_second": 11.103697007344152,
+          "predicted_n": 96,
+          "predicted_ms": 23595.521,
+          "predicted_per_token_ms": 248.3739052631579,
+          "predicted_per_second": 4.026187851499444
+        },
+        "request_wall_seconds": 37.96899999999732,
+        "input_tokens_preflight": 159,
+        "cap": 96,
+        "stream_sha256": "78171a73f77b4ec5931cf979fc0ae1bbd51f53336d83381cdbdf4492179d0192",
+        "request_sha256": "a4e4bc2386cd253d954c0abfadd81951c88ea92d322efde98cc9889f33bac0f3"
+      }
+    },
+    "clean_owned_stop": true,
+    "windows_event_inventory_unchanged": true,
+    "native_receipt_sha256": "7980cee731fb704385b374a16e929406aa478d570d8f094cb84a0d4063714998",
+    "observed_memory_sha256": "d0f111bb6be8c92433f5902f035742525f8a809fd382d581a3c79f9ad03f154e"
+  },
+  "has_actual_response": true,
+  "full_checklist_complete": false
+}

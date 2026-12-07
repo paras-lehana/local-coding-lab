@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 12:50 IST · Olmo's first streams and residency comparison.** 3 GiB caused two request deadlines. At 5.5 GiB both requests reached the 96-token cap with visible deliberation, still without a complete answer. The native 2K CPU f16 allocation was 256 MiB global and 768 MiB sliding. The default template omitted `read_file`. Both native Jobs closed cleanly. Coverage advances to 35/55. [Olmo report](tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md)
+
 **7 December 12:41 IST · publish the full Param-1 configuration coverage.** Appended 13 exact conditions and retained all 1,009 previous attempt seals. The new columns distinguish literal output, behavior checks, repeated lines, partial timing and verified editor attachments. The canonical table includes the verified Sarvam retirement and retains its historical scores. [Registry and pages](experiment-matrix.md)
 
 **7 December 12:34 IST · exact rotation for Olmo.** After checking seven deployment projections, rotated only Param-1 Q6_K and Sarvam-1 IQ4_XS. The two absent weights free approximately 3.48 GiB, and the pinned Olmo IQ4_XS transfer started. Reports and re-download pins are in the public repo. [Storage receipt](../reports/2026-12-07-param1-q6-sarvam-iq4xs-olmo-storage-rotation.json) · [Olmo plan](model-research/2026-12-07/olmo3-7b-think-plan.md)
