@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 14:00 IST · complete Olmo's paired KV test.** With Flash Attention enabled, q8_0 saves 480 MiB of the 2K CPU KV allocation. It keeps the same reuse counts and seven typed values, and loses six exact citation paths on the middle-edit turn. Both Jobs shut down cleanly. The full six-file adapter is running under a separate reviewed scope. [Paired result](tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md#f16-and-q8_0-with-flash-attention-enabled)
+
 **7 December 13:48 IST · complete Olmo's owned editor exchange.** Continue displays exact `READY` and sends four byte-exact sources. Olmo names the active and superseded instruction paths and the nested mutation defect. The false/zero and new-key issues remain wrong or absent at the 192-token cap. Both owned resources closed. The f16 Flash Attention control started before changing the cache type. [Normal Continue evidence](../reports/2026-12-07-olmo3-7b-think-iq4xs-normal-continue.json)
 
 **7 December 13:43 IST · real Olmo instruction read and normal editor.** The manual adapter accepted the exact allowlisted `AGENTS.md` request inside one JSON fence and returned all source bytes. Olmo named both linked paths in object form and failed the array-of-strings requirement. The subsequent owned Continue session is collecting its live greeting and exact attachments. [Manual file probe](../reports/2026-12-07-olmo3-7b-think-iq4xs-manual-file-adapter.json)

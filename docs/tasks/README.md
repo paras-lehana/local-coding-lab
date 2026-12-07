@@ -6,7 +6,7 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
-| 2026-12-07 | Olmo 3 7B Think IQ4_XS M48 | 35th observed identity. Alternate template returns `READY` in 8.063 s. Frozen TTL/LRU scores 0/34. At 1,015 input tokens the edited value is correct inside a fence, exact citation paths fail and the exact repeat reprocesses its input. | [Model record](2026-12-07-olmo3-7b/olmo3-7b-think.md) |
+| 2026-12-07 | Olmo 3 7B Think IQ4_XS M48 | 35th observed identity. Alternate template returns `READY` in 8.063 s. Frozen TTL/LRU scores 0/34. Normal Continue supplied four exact files. Full SWA recovers 1,014/1,015 repeat tokens. With Flash Attention, q8_0 saves 480 MiB and loses six exact citations on the edit turn. | [Model record](2026-12-07-olmo3-7b/olmo3-7b-think.md) |
 | 2026-12-07 | NVIDIA Dory 4B M19 | Publisher-pinned Windows CPU build and four-loop comparison planned. Candidate remains unobserved. | [Source and loop plan](../model-research/2026-12-07/dory-4b-source-plan.md) |
 | 2026-12-07 | Param-1 2.9B Instruct Q4 and Q6 M55 | 34th observed identity. Both copied the Hindi filename. Q4 TTL/LRU passed 4/34 and Q6 coding timed out. Normal Continue received exact attachments. Q6 weight retired after the review. | [Model record](2026-12-07-param1-instruct/param1-q4.md) |
 | 2026-12-07 | Sarvam-1 base IQ4_XS M23 | 33rd observed identity. Two city completions pass and two exact Unicode paths fail. Native cache placements and types were measured at 7,642 actual tokens. The exact tested weight was retired after reporting. | [Model record](2026-12-07-sarvam1/sarvam1-iq4xs.md) |

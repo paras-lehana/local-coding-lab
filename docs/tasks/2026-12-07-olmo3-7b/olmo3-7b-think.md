@@ -47,6 +47,24 @@ Adding only `--swa-full` retained **1,014/1,015** tokens for the exact repeat an
 
 Two checkpoints recovered **1,010/1,015** repeat tokens and finished in **42.828 s**, with first text at **1.375 s**. The middle edit lost the cached prefix and took **135.625 s**. Native process residency rose to **5.32 GiB** and the largest logged checkpoint was **379.137 MiB**. The cold fenced object had six exact paths. The repeat and edit both kept seven exact typed facts and added `File: ` to each path. All three still failed the whole-response JSON requirement. Prefer full SWA for this tested 2K edit profile. Checkpoint behavior can still be useful when repeat reuse matters and the full SWA cache at a larger slot exceeds the memory budget. [Two-checkpoint replay](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-1k-context-swa-checkpoints2.json)
 
+### f16 and q8_0 with Flash Attention enabled
+
+The paired launches changed only K and V cache types. All four request payloads matched exactly across arms. Both used `--swa-full`, one 2K slot and CPU-only execution. Native logs confirmed Flash Attention enabled. Both owned Jobs closed with the full Windows event inventory unchanged.
+
+| Measurement | f16 K/V | q8_0 K/V |
+|---|---:|---:|
+| Global KV in RAM | 256 MiB | 136 MiB |
+| Sliding KV in RAM | 768 MiB | 408 MiB |
+| Peak resident process memory | 4.58 GiB | 4.11 GiB |
+| Peak private process commit | 1.11 GiB | 0.64 GiB |
+| Cold request | 146.172 s | 152.516 s |
+| Exact repeat | 44.297 s | 46.375 s |
+| Middle edit | 104.203 s | 109.313 s |
+| Exact repeat / middle edit reused tokens | 1,014 / 443 | 1,014 / 443 |
+| Middle edit exact citations inside the returned fence | 6/6 | 0/6 |
+
+Both arms delivered **7/7** typed facts inside all three fences, included the updated middle value and answered `UNKNOWN` when history was omitted. All six whole replies failed raw JSON. The q8_0 middle-edit reply added `File: ` to each citation path. At this precision and batch size, choose f16 for the measured edit shape when memory permits. The 480 MiB saving is a measured allocator difference. The two process peaks include weights and overhead, and the Windows sampler did not isolate KV pages as the prompt filled. [f16 receipt](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-1k-context-flash-f16.json) · [q8_0 receipt](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-1k-context-flash-q8-0.json)
+
 ## Actual file return through the manual adapter
 
 The publisher template rendered the manually supplied function schema. The model requested `AGENTS.md` as a JSON array inside a Markdown fence. The exact tag-only parser refused the envelope. The same request produced byte-identical text after an alternate adapter allowed one exact JSON fence. That adapter verified the sole allowlisted file path and delivered the frozen contents. [Exact manual function-call and read receipts](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-manual-file-adapter.json)
@@ -65,7 +83,7 @@ The owned editor displayed exactly `READY` in **44.598 s** with an automatic wor
 | Short requests | **Measured.** The stock template hit a deadline or cap. The empty-thought variation passed `READY` and failed the exact Hindi path. |
 | Real instructions and file tools | **Partial.** Shipped template omits the standard tool schema. A manual adapter delivered one exact `AGENTS.md` read. The two linked names were correct in an invalid final shape. |
 | Executable code | **Measured for TTL/LRU.** Two 1,024-token cutoffs kept unscored. The complete 1,680-cap replay scored 0/34 and failed source-only output. Other code checks remain open. |
-| Context and cache | **Partial.** Measured native 2K global/SWA split, three-section recall at 1,015 input tokens, full SWA, two checkpoints and successful history omission. Larger occupied inputs and cache quant remain open. |
+| Context and cache | **Partial.** Measured native 2K global/SWA split, 1,015-input recall, full SWA, two checkpoints and paired f16/q8_0 allocations and outcomes. Larger occupied inputs and physical KV growth remain open. |
 | Quantization and tuning | **Partial.** Matched 3 to 5.5 GiB CPU working-set pair and two native reasoning request controls. The alternate profile, higher quant, more threads and CUDA remain open. |
 | Advertised strengths | **Partial.** Thinking template delivered deliberation. Reasoning quality, code and exact Hindi final remain open. This checkpoint processes text. |
 | Normal VS Code | **Partial.** Delivered a correct greeting and four verified attachments. The capped response found nested mutation and missed two requested bugs. A saved edit, freshness and Copilot remain open. |
