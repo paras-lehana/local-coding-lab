@@ -1,0 +1,136 @@
+{
+  "schema": "deepseek14b-cpu-reasoning-request-v1",
+  "roster_id": "M41",
+  "case": "greeting",
+  "arm": "publisher",
+  "requested_reasoning_budget": null,
+  "working_set_cap_gib": 8.5,
+  "total_output_cap": 192,
+  "native_arguments": [
+    "${LLM_ROOT}/runtimes/b11838-noprefetch-cpu-v1/llama-server.exe",
+    "--model",
+    "${LLM_ROOT}/models/deepseek-r1-distill-qwen14b-7b05b58/DeepSeek-R1-Distill-Qwen-14B-Q4_K_M.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-deepseek-r1-distill-14b-q4-k-m-cpu",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "2",
+    "--threads-batch",
+    "2",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4",
+    "--chat-template-file",
+    "${REVIEWED_DEEPSEEK_TEMPLATE}"
+  ],
+  "publisher_template_sha256": "56a1447ad31926fdc21fb07e56e5642bd9c850c4f52d8c8af7bbe5f079a84f5f",
+  "template_preflight": {
+    "baseline": "<\uff5cUser\uff5c>Hi. Reply with exactly READY.<\uff5cAssistant\uff5c><think>\n",
+    "required_generation_start": "<\uff5cUser\uff5c>Hi. Reply with exactly READY.<\uff5cAssistant\uff5c><think>\n",
+    "selected": "pinned-template",
+    "candidates": {
+      "pinned-template": {
+        "exact_original_prefix_and_start": true,
+        "prompt": "<\uff5cUser\uff5c>Hi. Reply with exactly READY.<\uff5cAssistant\uff5c><think>\n"
+      }
+    }
+  },
+  "seed": 73,
+  "reasoning_sampler_log_seen": false,
+  "native_reasoning_sampler_activated_budgets": [],
+  "native_forced_closure_completed": false,
+  "matches_original_greeting_except_budget": null,
+  "actual_wire_measurement": {
+    "model": "lab-deepseek-r1-distill-14b-q4-k-m-cpu",
+    "actual_input_preflight_tokens": 12,
+    "request_sha256": "4244574c711bf8ec0bc33af9e2a11d8bca9cc59f7b43fb78ed6a695b135f137a",
+    "completed": false,
+    "finish_reason": "length",
+    "visible_text": "",
+    "reasoning_chars": 879,
+    "usage": {
+      "completion_tokens": 192,
+      "prompt_tokens": 12,
+      "total_tokens": 204,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 12,
+      "prompt_ms": 2881.487,
+      "prompt_per_token_ms": 240.12391666666667,
+      "prompt_per_second": 4.1645164458489665,
+      "predicted_n": 192,
+      "predicted_ms": 89064.849,
+      "predicted_per_token_ms": 466.30810994764397,
+      "predicted_per_second": 2.1445048427578874
+    },
+    "wire_timing": {
+      "wall_seconds": 92.0,
+      "finish_reason": "length",
+      "first_event_seconds": 2.9219999999986612,
+      "first_content_seconds": null,
+      "error": null
+    },
+    "response_sha256": "57110c7a8cc7c0ff870a5fb7db0c421886cb6289f4fb755270d9ad7f136cfe00"
+  },
+  "visible_exact_ready": false,
+  "stream_counts_not_token_counts": {
+    "reasoning_deltas": 192,
+    "visible_text_deltas": 0
+  },
+  "controller_error": null,
+  "resources": {
+    "min_available_ram_gib": 7.127613067626953,
+    "peak_process_working_set_gib": 8.500007629394531
+  },
+  "owned_job_closed": true,
+  "windows_event_history_unchanged": true,
+  "evidence": {
+    "sha256": "67a7933cf2ad596a393c8e13b30bc4da2d50b283e250b78554aed18817eca31c",
+    "native_job_sha256": "f335b59275559d3833ad3cb2a07749b20132e35009e27f8bb8fff3219b4a27f1",
+    "original_native_short_receipt_sha256": "9ddd4d2675f9e654d278c3065c1fb0509ae44e5c302067093bdd0089a6798189",
+    "response_stream_sha256": "44b1f11eeadc1961102dde85ef26d593b20f5be5ef6e4a25cf104a4dde1892ee",
+    "native_log_sha256": "01db07e8bd15820eafac4596670e893a797790dfed5503634a98e5fd5a6d8c51",
+    "request_sha256": "4244574c711bf8ec0bc33af9e2a11d8bca9cc59f7b43fb78ed6a695b135f137a"
+  }
+}

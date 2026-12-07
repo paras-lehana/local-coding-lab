@@ -22,16 +22,20 @@ The matched greeting changes only the requested **16-token reasoning budget**. T
 
 Both stock assistant-continuation modes parse but add extra thinking tags to the served greeting. The reviewed harness stops before inference for that condition. A separate pinned Jinja override changes only the final generation branch, so its rendered prompt can be checked against the original user bytes plus a single `<think>` start. [Stock renderer control](../../../reports/2026-12-07-deepseek-14b-q4-greeting-publisher-ws8p5-s73.json)
 
+### Publisher-prompt result
+
+The stock assistant-continuation variants inserted extra thinking tags, so neither sent a native request. A separately pinned template changes only the opening of the generated assistant turn. The preflight verified the original user text and exactly one thinking start. With temperature 0.6 and seed 73, the native request had 12 input tokens and used all 192 output tokens in **92.000 s**. It returned no visible final. The owned Job closed with the same Windows events, and sampled RAM stayed at or above **7.13 GiB available**. The fixed render verified prompt delivery. A bounded publisher-style arm and the frozen coding questions are still pending. [Stock render capture](../../../reports/2026-12-07-deepseek-14b-q4-greeting-publisher-ws8p5-s73.json) · [Pinned-template request](../../../reports/2026-12-07-deepseek-14b-q4-greeting-publisher-ws8p5-s73-template.json)
+
 ## Checklist
 
 | Area | Status |
 |---|---|
 | Identity and provenance | **Done for Q4.** Publisher card, exact artifact, full SHA, complete header, template render, native arguments and loaded CPU module proof are recorded. |
-| Short-request qualification | **Partial.** Two default replies reach their output caps with reasoning only. The 16-token budget forces tag closure and still produces no exact reply. Publisher sampling and exact warm repeat remain open. |
+| Short-request qualification | **Partial.** Both default replies and the exact publisher-style greeting reach their output caps with reasoning only. The native 16-token budget forces tag closure and still produces no exact reply. The bounded publisher-style and exact warm repeat remain open. |
 | Instructions and actual files | **Pending.** The tested native prompt omits the file tool schema. Test allowlisted source returns and ordinary VS Code attachments under a separate profile. |
 | Executable coding | **Pending.** Collect original TTL/LRU, TypeScript, SQL and multi-file answers before isolated grading. Keep response deadlines and behavioral errors distinct. |
 | Context and memory | **Partial.** A measured 4K f16 allocation and host sample exist. Larger actual inputs, explicit reuse/edit/omission and a q8_0 comparison remain open. |
-| Precision and reasoning | **Partial.** The tried effort labels yield identical prompts. The native 16-token cap is verified and shifts reasoning-like prose into the visible response. Verify explicit thinking start and publisher sampling, then compare code outcomes and Q6 under matched inputs. |
+| Precision and reasoning | **Partial.** The tried effort labels yield identical prompts. The native 16-token cap is verified and shifts reasoning-like prose into the visible response. The exact publisher prompt uses the 192-token budget entirely in reasoning. Compare bounded thinking, code outcomes and Q6 on matched inputs. |
 | Advertised strengths | **Partial.** Hindi reasoning is visible, with no final path. Measure multilingual fidelity, long reasoning and final answer correctness. This is a text checkpoint. |
 | Live VS Code | **Pending.** Use the owned synthetic workspace, exact bytes, normal analysis, a saved edit and freshness. |
 | Decision and reproducibility | **Keep as a comparison profile.** The first workload confirms service and reasoning delivery, while practical completion and coding quality remain open. Retain all original evidence. |
