@@ -1,0 +1,55 @@
+{
+  "schema": "windows-lab-incident-review-v1",
+  "date_local": "2026-12-07",
+  "time_zone": "Asia/Kolkata",
+  "boot_local": "2026-12-07T21:06:48+05:30",
+  "unexpected_shutdown_reported_local": "2026-12-07T20:40:10+05:30",
+  "last_crashmonitor_heartbeat_local": "2026-12-07T21:02:26+05:30",
+  "bugcheck": "0x00000133",
+  "parameter_one": 0,
+  "debugger_timeout_type": "SINGLE_DPC_TIMEOUT_EXCEEDED",
+  "debugger_process": "System",
+  "debugger_named_image": "tap0901.sys",
+  "debugger_failure_bucket": "0x133_DPC_tap0901!unknown_function",
+  "debugger_text_sha256": "bb5e713902aab2445f293af52e5ecf9352f5ea23a0c1a211583178273742d5d6",
+  "last_owned_lab_job": {
+    "condition": "Gemma 3 12B QAT-derived Q4_0, CPU, 4K, q8_0, full SWA, archived final only",
+    "postflight_completed_local": "2026-12-07T19:17:13+05:30",
+    "owned_job_empty": true,
+    "native_job_receipt_sha256": "3062b38deaa8518d39896d167352659ba64117b0cc6040f60b6ce3acd7b5b959",
+    "postflight_system_history_sha256": "53db1ca0405729e9b38998a64d18605f313e05af7bd191ea8275a4fcf3576cce",
+    "report": "reports/2026-12-07-gemma3-12b-qat-cpu-4k-archived-final.json"
+  },
+  "new_stopping_records": [
+    {
+      "time": "2026-12-07T15:14:06.8682139Z",
+      "provider": "nvlddmkm",
+      "id": 153,
+      "level": 2,
+      "record_id": 86418
+    },
+    {
+      "time": "2026-12-07T15:36:53.0206746Z",
+      "provider": "Microsoft-Windows-Kernel-Power",
+      "id": 41,
+      "level": 1,
+      "record_id": 86475
+    },
+    {
+      "time": "2026-12-07T15:37:19.1888890Z",
+      "provider": "EventLog",
+      "id": 6008,
+      "level": 2,
+      "record_id": 86447
+    },
+    {
+      "time": "2026-12-07T15:37:32.6881324Z",
+      "provider": "Microsoft-Windows-WER-SystemErrorReporting",
+      "id": 1001,
+      "level": 2,
+      "record_id": 86612
+    }
+  ],
+  "scope": "The prior owned inference Job ended before the separately recorded NVIDIA Event 153 and the restart. The debugger image identifies what Windows observed in the watchdog stack. The earlier inference and the relation between the NVIDIA record and watchdog remain unestablished. The maintained full-provider check refused the first prospective CPU review because the shorter event selection had omitted Event 153. It did not start inference. Retain all four new records, the eight old stops, and the exact prior 0x124 profile disposition. The fresh short qualification is CPU-only.",
+  "reference": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-0x133-dpc-watchdog-violation"
+}

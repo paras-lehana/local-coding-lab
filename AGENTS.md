@@ -1,5 +1,13 @@
 # Local Coding Lab
 
+7 December 2026 evening stop. Windows rebooted at 21:06:48 IST with bugcheck
+0x133, and the crash debugger names `tap0901.sys`. The last owned lab Job
+closed and wrote its postflight at 19:17:13 IST. Keep all four new Windows
+stopping records including the separate NVIDIA Event 153 and the complete earlier history. Leave old native scopes
+closed. A fresh CPU-only qualification requires separately reviewed incident
+evidence and a new exact launch scope. The earlier Bonsai 0x124 profile remains
+quarantined. [Evening incident](reports/2026-12-07-post-lab-watchdog-0x133.json)
+
 7 December 2026 hardware stop. Windows rebooted at about 01:19:55 IST
 during the Bonsai 2.5 PTQ1_0 GPU30, 4K, CPU q8_0 middle-edit request.
 Event 41 records 0x124 and WHEA Event 46 identifies a Memory machine check.
