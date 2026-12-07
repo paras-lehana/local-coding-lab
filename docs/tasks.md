@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 15:07 IST · Dory Python passes the frozen tests with a reasoning cap.** The capped two-loop profile returned plain Python in 211.672 s and scored 34/34 in the verified networkless namespace. The exact request and total generation allowance match the uncapped run. The Ubuntu instance started for grading was returned to its stopped state. Native four-loop coding is now running with the same 256-token cap. [Capped code and isolated result](../reports/2026-12-07-dory-4b-q5-cpu-4k-ttl-lru-budget256.json)
+
 **7 December 15:03 IST · Dory's first Python output cap.** The unchanged TTL/LRU reference consumed all 1,536 output tokens in reasoning, with zero visible code at 418.859 s. The matched two-loop control now adds a 256-token thinking cap while retaining the original prompt, sampler and total allowance. [Frozen reference receipt](../reports/2026-12-07-dory-4b-q5-cpu-4k-ttl-lru-reference.json)
 
 **7 December 14:55 IST · tuned Dory delivery and frozen Python.** Full SWA with the 128-token thinking cap keeps 6/6 distinct actual reads, avoids the earlier full-prompt replay and returns three duplicate reads. The next prompt renders at 4,134 tokens and hits the 4K capacity check before dispatch. The unchanged TTL/LRU coding prompt is now running independently. [Tuned six-file receipt](../reports/2026-12-07-dory-4b-q5-cpu-4k-loop2-linked-files-budget128-swa-full.json)

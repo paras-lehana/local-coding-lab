@@ -46,6 +46,8 @@ Full SWA plus the 128-token thinking cap reserved **896 MiB** of KV and avoided 
 
 The two-loop Q5_K_M reference saw the unchanged **178-token** question and spent all **1,536** generated tokens in the reasoning field. It reached the output cap after **418.859 s** at **3.80 tok/s** with zero visible code. The Job closed cleanly under the same event inventory. The separate retry uses the same input, model, context, total allowance and sampler with a **256-token reasoning cap**. Until a complete code answer arrives, the behavior score stays empty. [Exact Python reference receipt](../../../reports/2026-12-07-dory-4b-q5-cpu-4k-ttl-lru-reference.json)
 
+The capped arm returned plain Python after **80.328 s** to first visible text and **211.672 s** to final. It used **761** total output tokens and passed **34/34** unchanged isolated checks. The native commands differed by the reasoning-budget flag, and the two serialized request payloads matched exactly. Dory injected the clock, purged expired entries before eviction and returned false and `None` values correctly. The original implementation scans entries on insertion and moves keys in a list, which can make cache operations linear in the number of entries. The four-loop arm holds the 256-token budget fixed. [Exact capped code and isolated grade](../../../reports/2026-12-07-dory-4b-q5-cpu-4k-ttl-lru-budget256.json)
+
 ## Checklist
 
 | Area | State |
@@ -53,7 +55,7 @@ The two-loop Q5_K_M reference saw the unchanged **178-token** question and spent
 | Identity and runtime | **Verified.** Pinned publisher Q5_K_M, exact header, static binary and observed CPU modules. |
 | Short replies | **Measured at one to four loops.** English literal passed across six profiles. The Hindi-path prompt reached the reasoning cutoff in each. |
 | Linked instruction files | **Partial.** Both profiles deliver 6/6 exact files, starting at `AGENTS.md`. The reference reached its deadline during reasoning. The tuned arm reread three sources and reached the capacity check. A final-only replay of the exact six received sources is prepared separately. |
-| Executable coding | **Partial.** The unchanged TTL/LRU reference hit 1,536 tokens in reasoning. The 256-token reasoning-cap control is running. |
+| Executable coding | **Partial.** The 256-token cap yields strict Python and 34/34 frozen TTL/LRU checks. The uncapped arm hit 1,536 tokens in reasoning. Higher loop and independent coding tasks remain open. |
 | Context and cache | **Partial.** Measured global and sliding K/V arenas at 2K and the 115 MiB `last_loop` saving. Occupied context, edits and q8_0 pending. |
 | Tuning and model strength | **Partial.** One through four separate-cache passes measured, plus shared cache at two and four passes. The dedicated reasoning-off, budget, sampling and higher-loop coding controls are open. |
 | VS Code | **Pending.** Normal Continue, saved edit, freshness and Copilot each require actual source and response on the wire. |
