@@ -1,0 +1,40 @@
+{
+  "schema": "gemma3-12b-deepseek-exact-rotation-v1",
+  "prepared_model": "DeepSeek-R1-Distill-Qwen-14B Q4_K_M",
+  "retired_artifacts": [
+    {
+      "id": "gemma3-12b-qat-q4-0",
+      "repo": "unsloth/gemma-3-12b-it-qat-int4-GGUF",
+      "revision": "51e127482ba2d204ff4eaad5ec1a95f852d8f5d4",
+      "filename": "gemma-3-12b-it-qat-int4-Q4_0.gguf",
+      "bytes": 8074966720,
+      "sha256": "3bf32871addd1776d80c99c830aac03b2127803868bec94f50b2dd2900d8e78f",
+      "report": "reports/2026-12-07-gemma3-12b-qat-cpu-4k-archived-final-batchthreads4-stream.json",
+      "report_sha256": "d4c7754213686dd2c506d4fc7e898fd4c1062299e95f3532493a625ad5120c67",
+      "verified_absent": true
+    },
+    {
+      "id": "gemma3-12b-bf16-vision-projector",
+      "repo": "unsloth/gemma-3-12b-it-qat-int4-GGUF",
+      "revision": "51e127482ba2d204ff4eaad5ec1a95f852d8f5d4",
+      "filename": "mmproj-BF16.gguf",
+      "bytes": 854201056,
+      "sha256": "fcf0cee04a3878ba07db496507458647bc482fcc5adbe1681745d8a428b59709",
+      "report": "reports/2026-12-07-gemma3-12b-qat-cpu-vision-pair.json",
+      "report_sha256": "cb844bdaaffa10ebd016d16b3d62ab8afec83bd0bfcd405099f7c05ff15bfc90",
+      "verified_absent": true
+    }
+  ],
+  "plan_sha256": "937fac1f5d94545c200a7ca95f5fb6cddc1103a7f257aecd9cb03c429a924df6",
+  "dry_receipt_sha256": "f654fb33f161f45564175cff02f13a4793b7717a8004f01b051a85a591fa64fb",
+  "apply_receipt_sha256": "3b248e3308407b35c8e54cb01b783aac8fcc3c7e0047c77e257517b7c42e069a",
+  "published_checklist": "docs/tasks/2026-12-07-gemma3-12b/gemma3-12b-qat.md",
+  "published_plan": "docs/model-research/2026-12-07/dense14b-coding-and-reasoning-plan.md",
+  "public_evidence_commit": "0f0c7cc4d089faa187e0b9c9dd9db6501ea1d90a",
+  "deployment_projections_checked": 9,
+  "pending_experiments_retained": true,
+  "physical_free_before_bytes": 14988660736,
+  "physical_free_after_bytes": 23917830144,
+  "exact_artifact_bytes_retired": 8929167776,
+  "transfer_floor_bytes": 22409882784
+}
