@@ -6,6 +6,7 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
+| 2026-12-07 | Param-1 2.9B Instruct Q4 M55 | 34th observed identity. Exact Hindi filename passed and exact greeting failed on the independently reviewed 2K CPU-only profile. | [Model record](2026-12-07-param1-instruct/param1-q4.md) |
 | 2026-12-07 | Sarvam-1 base IQ4_XS M23 | 33rd observed identity. Two language-matched city completions pass and two Unicode-path copies fail. The same outputs repeat with 2K, 4K and 8K reserved slots. | [Model record](2026-12-07-sarvam1/sarvam1-iq4xs.md) |
 | 2026-12-07 | Bonsai 2.5 27B PTQ1_0 M54 | 32nd observed identity. Six actual files, 8/9 facts and 7/8 citations. Isolated TTL/LRU 34/34 with a separate confirmed NaN defect. Forty GPU layers qualified and the CPU f16 replay passed. Further cache, coding, Indic, vision and normal editor tests are open. | [Model record](2026-12-05-qwen4-35b-plan/bonsai-2.5.md) |
 |2026-12-06|Qwen4-35B-A3B Q4_K_M M53|31st observed identity. Native greetings 17.437/8.031 s to first text. Linked-file reasoning512 passed 9/9 facts and 8/8 citations. Mixed f16 preserved all four 1K finals. Wider coding, context and editor coverage pending.|[Model record](2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md)|

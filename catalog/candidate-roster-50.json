@@ -3,7 +3,7 @@
   "review_date": "2026-12-07",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "33 distinct response-observed identities /54 source-pinned targets /21 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
+  "counting_note": "34 distinct response-observed identities /55 source-pinned targets /21 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -2656,12 +2656,12 @@
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "fully locally verified",
-        "native_response": "three exact native greetings",
-        "actual_file_grounding": "not-tried",
-        "common_coding": "not-tried",
-        "long_context": "not-tried",
-        "useful_precision_and_settings": "three greeting effort controls; coding and placement comparison pending",
-        "model_specific_usp": "not-tried",
+        "native_response": "six exact native greetings across GPU30 and GPU40",
+        "actual_file_grounding": "six actual files; 8/9 typed facts and 7/8 grounded citations",
+        "common_coding": "isolated TTL/LRU 34/34, source-format and supplemental NaN failures",
+        "long_context": "997 actual tokens with all four f16 controls passed; CPU q8 replay interrupted",
+        "useful_precision_and_settings": "three effort conditions and two GPU placements; higher quant and long-context tuning pending",
+        "model_specific_usp": "three-turn actual linked-file workflow delivered with one literal path error",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "not-tried",
         "report_retirement_review": "initial evidence published; weights retained",
@@ -2670,6 +2670,55 @@
       "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md",
       "lineage_review": "Count the vendor-released agentic 2.5 checkpoint once. It shares the Qwen3.8 parent and Bonsai 2 ternary format. PTQ1_0, Q2_0, PQ2_0 and MTP are configuration variants of this release.",
       "evidence_reference": "reports/2026-12-07-bonsai-2p5-ptq1-gpu30-qualification.json"
+    },
+    {
+      "roster_id": "M55",
+      "trained_checkpoint_id": "bharatgenai/Param-1-2.9B-Instruct",
+      "name": "BharatGen Param-1 2.9B Instruct Q4_K_M",
+      "status": "observed-inference",
+      "stage": "response_observed",
+      "source": {
+        "repo": "bharatgenai/Param-1-2.9B-Instruct",
+        "revision": "50f1009ff96dd50a835c9123fbce07bb16bfe44c",
+        "url": "https://huggingface.co/bharatgenai/Param-1-2.9B-Instruct/tree/50f1009ff96dd50a835c9123fbce07bb16bfe44c",
+        "license": "apache-2.0",
+        "architecture": "Publisher ParamBharatGen; tested Llama-style GGUF conversion",
+        "scope": "English/Hindi supervised instruction checkpoint."
+      },
+      "artifact": {
+        "repo": "arunmcops/Param-1-2.9B-Instruct-GGUF",
+        "revision": "36bfaad11e8c494d982517f48e004de641def42f",
+        "url": "https://huggingface.co/arunmcops/Param-1-2.9B-Instruct-GGUF/tree/36bfaad11e8c494d982517f48e004de641def42f",
+        "files": [
+          {
+            "filename": "Param-1-2.9B-Instruct-Q4_K_M.gguf",
+            "bytes": 1820317888,
+            "expected_sha256": "11bbaa8d5c6d6d7c6ec64947f5a4b5bb29ecebe6642a10ecd42404039ece23c0"
+          }
+        ],
+        "total_bytes": 1820317888,
+        "scope": "Fully verified and loaded on an owned CPU-only variant."
+      },
+      "fit_tier": "small-bilingual-instruction-control",
+      "runtime_gate": "Owned b11838 CPU-only 2K slot delivered two replies, with the full event inventory checked.",
+      "test_question": "Can the small Hindi/English SFT follow exact literals and short rules and deliver working code?",
+      "checklist": {
+        "status": "incomplete",
+        "artifact_identity": "verified exact Q4 and publisher template",
+        "native_response": "two complete native replies",
+        "actual_file_grounding": "not-tried",
+        "common_coding": "not-tried",
+        "long_context": "2K reservation measured; long actual input pending",
+        "useful_precision_and_settings": "CPU-only Q4 baseline",
+        "model_specific_usp": "exact Hindi path reproduced once",
+        "live_vscode_latest": "not-tried",
+        "seeds_and_held_out": "not-tried",
+        "report_retirement_review": "initial standalone report; Q4 retained",
+        "full_checklist_complete": false
+      },
+      "model_report": "docs/tasks/2026-12-07-param1-instruct/param1-q4.md",
+      "lineage_review": "The independently trained Param-1 instruction checkpoint has distinct provenance from Param2. Its GGUF quants add no further identities.",
+      "evidence_reference": "reports/2026-12-07-param1-2p9b-q4-cpu-2k-first-responses.json"
     }
   ]
 }

@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**7 December 11:58 IST · Param-1 response observed on CPU.** Reviewed all eight stopping records in the preserved Windows interval. The bounded CPU-only 2K trial returned an exact Unicode path and a greeting that missed the requested word. Verified the runtime modules, two mapped weight buffers, 256 MiB CPU KV and clean stop. Coverage advances to 34/55. [Native evidence](../reports/2026-12-07-param1-2p9b-q4-cpu-2k-first-responses.json)
+
 **7 December 11:50 IST · consolidate evidence and test the public Indic tokenizers.** Added 51 Bonsai/Sarvam conditions to the canonical ledger with 958 old attempts preserved. The two Indic Shift vocabularies passed all 20 exact and streaming fixture round trips. Param-1 Q4 is fully verified and its embedded template matches the publisher blob. The GGUF declares 8,192 tokens, and first native qualification retains the publisher's 2,048-token target. [Coverage tables](experiment-matrix.md) · [Static and tokenizer evidence](model-research/2026-12-07/param1-and-chariot.md)
 
 **7 December 11:44 IST · make room for Param-1.** Verified and retired the inactive Qwen2.5-Coder 7B Q4 file after publishing its review. The report retains the outstanding controls, source revision and exact reacquisition digest. Free E space reached 16.87 GiB before the Param-1 Q4 transfer. [Retirement receipt](../reports/2026-12-07-qwen25-coder7-q4-storage-retirement.json) · [Param-1 plan](model-research/2026-12-07/param1-and-chariot.md)

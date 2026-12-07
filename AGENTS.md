@@ -8,6 +8,9 @@ that exact configuration and any pending native inference queue stopped until
 fresh reviewed hardware recovery. Preserve the new event within the historical
 guard interval. Continue offline reports, inventory and exact artifact
 preparation. See reports/2026-12-07-bonsai-ptq1-gpu30-cpuq8-whea124-stop.json.
+The independently reviewed Param-1 CPU-only short trial preserved all eight
+stopping records and closed cleanly. Apply a new exact scope and the full
+history check for any follow-up. Keep CUDA recovery separate.
 
 Hash-sealed JSON/CSV evidence must retain its exact bytes in Git. The repository
 attributes disable newline conversion for those formats. Before publishing new

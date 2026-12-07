@@ -1,6 +1,8 @@
 # Models: results, configurations and individual records
 
-**7 December Sarvam-1.** The compact base model delivered all twelve short continuations. It answered the capital of Karnataka correctly in Hindi and English and failed both exact Unicode-path controls. The roster now contains **33 of 54 response-observed** identities, 21 unobserved and zero expanded-complete checklists. [Sarvam-1 report](tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md) · [Identity catalog](../catalog/model-identities.json)
+**7 December Param-1 Instruct.** The pinned Q4 file produced two CPU-only replies. The exact Hindi filename passed, while `READY` became a general greeting. Coverage is now **34 of 55 observed identities**, 21 unobserved and zero complete expanded checklists. [Param-1 result](tasks/2026-12-07-param1-instruct/param1-q4.md) · [Identity catalog](../catalog/model-identities.json)
+
+**7 December Sarvam-1.** The compact base model delivered all twelve short continuations and then completed the 7,642-token cache tests. It answered the capital of Karnataka correctly in Hindi and English and failed both exact Unicode-path controls. [Sarvam-1 report](tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md)
 
 **Bonsai 2.5 coding and placement.** The first isolated TTL/LRU implementation passed **34/34** after its separate source-only formatting failure. Forty GPU layers reduced the measured default-xhigh greeting from 30.000 to 18.312 s with the same prompt and token counts. The f16 4K replay passed. The 40-layer q8_0 arm was refused at admission. The 30-layer CPU q8_0 arm reached two replies before the system restarted on its edit turn. [Code and placement evidence](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md) · [Hardware stop](../reports/2026-12-07-bonsai-ptq1-gpu30-cpuq8-whea124-stop.json)
 

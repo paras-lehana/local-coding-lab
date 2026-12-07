@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 33,
+  "declared_observed_identity_count": 34,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1226,6 +1226,42 @@
       "model_report": "docs/tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md",
       "checklist_complete": false,
       "checklist_reference": "docs/tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "bharatgenai/Param-1-2.9B-Instruct",
+      "display_name": "BharatGen Param-1 2.9B Instruct Q4_K_M",
+      "stage": "response_observed",
+      "artifact_sha256": "11bbaa8d5c6d6d7c6ec64947f5a4b5bb29ecebe6642a10ecd42404039ece23c0",
+      "evidence_reference": "reports/2026-12-07-param1-2p9b-q4-cpu-2k-first-responses.json",
+      "evidence_sha256": "df3176a18af051d8ff32ef2a9030ce6d4d4db73a0275705894b45fabf1428d52",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Two completed native CPU-only visible responses. Exact requested Hindi path passed, exact greeting failed.",
+      "source": {
+        "repo": "bharatgenai/Param-1-2.9B-Instruct",
+        "revision": "50f1009ff96dd50a835c9123fbce07bb16bfe44c",
+        "url": "https://huggingface.co/bharatgenai/Param-1-2.9B-Instruct/tree/50f1009ff96dd50a835c9123fbce07bb16bfe44c",
+        "license": "apache-2.0",
+        "architecture": "ParamBharatGen / tested Llama GGUF conversion",
+        "scope": "English-Hindi instruction-tuned checkpoint distinct from Param2."
+      },
+      "tested_artifact": {
+        "repo": "arunmcops/Param-1-2.9B-Instruct-GGUF",
+        "revision": "36bfaad11e8c494d982517f48e004de641def42f",
+        "url": "https://huggingface.co/arunmcops/Param-1-2.9B-Instruct-GGUF/tree/36bfaad11e8c494d982517f48e004de641def42f",
+        "files": [
+          {
+            "filename": "Param-1-2.9B-Instruct-Q4_K_M.gguf",
+            "bytes": 1820317888,
+            "expected_sha256": "11bbaa8d5c6d6d7c6ec64947f5a4b5bb29ecebe6642a10ecd42404039ece23c0"
+          }
+        ],
+        "total_bytes": 1820317888,
+        "scope": "Exact community conversion verified locally, embedded Jinja matches publisher bytes."
+      },
+      "model_report": "docs/tasks/2026-12-07-param1-instruct/param1-q4.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/tasks/2026-12-07-param1-instruct/param1-q4.md",
       "checklist_status": "incomplete"
     }
   ],

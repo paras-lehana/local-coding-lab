@@ -1,0 +1,161 @@
+{
+  "schema": "param1-2p9b-q4-cpu-2k-first-responses-v1",
+  "roster_id": "M55",
+  "observed_checkpoint": "bharatgenai/Param-1-2.9B-Instruct",
+  "first_observation": true,
+  "artifact_sha256": "11bbaa8d5c6d6d7c6ec64947f5a4b5bb29ecebe6642a10ecd42404039ece23c0",
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "runtime_manifest_sha256": "c8287c5a2b3ce93697b833e387729a8e41d25f780d1e407090501af3278edf89",
+  "gpu_layers": 0,
+  "native_context": 2048,
+  "threads": 2,
+  "batch": 16,
+  "cache_k_v": "CPU f16",
+  "native_allocations_mib": {
+    "CPU_Mapped model": [
+      410.17,
+      1319.77
+    ],
+    "CPU output": [
+      0.98
+    ],
+    "CPU KV": [
+      256.0
+    ],
+    "CPU compute": [
+      3.0
+    ]
+  },
+  "module_proof": {
+    "status": "observed-cpu-only",
+    "runtime_modules": [
+      "ggml-base.dll",
+      "ggml-cpu-haswell.dll",
+      "ggml.dll",
+      "libomp.dll",
+      "llama-common.dll",
+      "llama-server-impl.dll",
+      "llama-server.exe",
+      "llama.dll",
+      "mtmd.dll"
+    ],
+    "system_modules": [
+      "advapi32.dll",
+      "bcryptprimitives.dll",
+      "crypt32.dll",
+      "cryptbase.dll",
+      "gdi32.dll",
+      "gdi32full.dll",
+      "imm32.dll",
+      "kernel.appcore.dll",
+      "kernel32.dll",
+      "kernelbase.dll",
+      "msvcp140.dll",
+      "msvcp_win.dll",
+      "msvcrt.dll",
+      "mswsock.dll",
+      "ntdll.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "sechost.dll",
+      "shcore.dll",
+      "shell32.dll",
+      "ucrtbase.dll",
+      "user32.dll",
+      "vcruntime140.dll",
+      "vcruntime140_1.dll",
+      "win32u.dll",
+      "ws2_32.dll"
+    ],
+    "cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ],
+    "limit": "One owned-process observation, not proof of all future DLL loads."
+  },
+  "profile_admission": {
+    "time": 1796624818.7651427,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 9.875988006591797,
+    "commit_limit_gib": 99.46041488647461,
+    "commit_available_gib": 27.043960571289062,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 7192.0,
+    "gpu_c": 37.69,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "ready_seconds": 4.125,
+  "cases": {
+    "greeting": {
+      "wall_seconds": 1.389999999999418,
+      "visible_response": "Hello! How can I assist you today?",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 17,
+        "total_tokens": 27,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 17,
+        "prompt_ms": 483.586,
+        "prompt_per_token_ms": 28.44623529411765,
+        "prompt_per_second": 35.15403671735741,
+        "predicted_n": 10,
+        "predicted_ms": 856.533,
+        "predicted_per_token_ms": 95.17033333333333,
+        "predicted_per_second": 10.507476069223252
+      },
+      "response_sha256": "863a35c87da69222f3670049abe585be47906c634a448203fbd6cb9128b5adc4",
+      "request_sha256": "820cf2b4abd1fc9d9df84754dba1de4e9e83dbdc78c1240d3c829ef3b6d1f5c3",
+      "exact_requested_final": false
+    },
+    "literal-hindi-path": {
+      "wall_seconds": 2.0,
+      "visible_response": "logs/आज.txt",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 41,
+        "total_tokens": 48,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 41,
+        "prompt_ms": 1301.702,
+        "prompt_per_token_ms": 31.74882926829268,
+        "prompt_per_second": 31.4972244031276,
+        "predicted_n": 7,
+        "predicted_ms": 662.397,
+        "predicted_per_token_ms": 110.3995,
+        "predicted_per_second": 9.058012038097997
+      },
+      "response_sha256": "f278d753e226eca5afa61bd92df846e4fe3e43d656d597543c01ae6803732be9",
+      "request_sha256": "ac1db73dc112d09721f5cb3d2ff76320f9bc836085e5aa1fb056ef1999d58875",
+      "exact_requested_final": true
+    }
+  },
+  "minimum_available_ram_gib": 7.505714416503906,
+  "process_peak_private_gib": 0.3561859130859375,
+  "process_peak_working_set_gib": 1.733551025390625,
+  "clean_owned_stop": true,
+  "full_windows_history_unchanged": true,
+  "full_hardware_review_count": 8,
+  "gpu_recovery_assessed": false,
+  "expanded_checklist_complete": false,
+  "evidence_sha256": {
+    "review": "ea389db568c63ed41f9bd578e82bcebcf53fa95c845dd0bbfe0da251d31f9ec9",
+    "trace": "70d466b3d30167cce0b897213f17407530f3d7d74e928fef9720dedf83a80367",
+    "modules": "0597d8b6273065ffd97a85151c0f960f79ba64e95f73b9d50d3d4fc7fd014a2f",
+    "events": "d0149854a8b256879cffb2b09224316896ab43fc0bc70a21775e00f5d8c3bb7e",
+    "job": "7ed6cc227ae61b7fe50c95a455087aeeac14a5d51fb9120642e9713a2b4db3db",
+    "response_summary": "c911e1aa4be946c43c2baee337cebdba630360d7030ee17247ba8e983f545a23"
+  }
+}
