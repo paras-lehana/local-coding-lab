@@ -270,6 +270,12 @@ The vocabulary-only test also prepared the next four context rungs. It reproduce
 
 The longest input exceeds the shared harness's 65,536-ID response bound. Verify the server's rendered prompt hash, use the bounded vocabulary counter that already handled this exact text, and confirm the actual input count in native usage. The memory estimates and counts do not establish inference fit or retrieval quality.
 
+## Same Q4 weights on CPU
+
+The separate b13016 CPU-only package serves the same three verified GGUF shards with one 2K slot, q8_0 cache, four threads, mmap and a 6 GiB working-set ceiling. It becomes ready in **4.953 s**. Both exact greetings finish. Effort `off` returns `READY` in **3.563 s** with two output tokens. Default `high` returns `READY` in **9.171 s** with 24 output tokens including reasoning. The CPU-only process uses the Haswell backend and allocates 21.25 MiB for attention KV and 5.31 MiB for the sparse index. Its sampled working set peaks at **6.00 GiB**, private commit at **0.88 GiB**, and available system RAM stays at or above **12.92 GiB**. The full Windows event history is unchanged at shutdown. [CPU qualification and exact settings](../../../reports/2026-12-08-qwen4-35b-q4-cpu-only-2k-short.json)
+
+The first CPU startup rejected the nested `off` effort field during template rendering, before an inference request. The corrected retry uses the top-level `reasoning_effort` field for `off` and the engine default for `high`. Both renders and prompt counts match the prior GPU capture. The CPU test uses nonstreaming requests and a smaller slot. It qualifies a separate CPU option while the GPU load floor does not pass. Coding, context and normal editor performance for this profile are still separate tests.
+
 ## Normal VS Code and Continue
 
 VS Code **1.149.0** and Continue **2.0.0** used a dedicated profile. The captured requests selected Qwen4, sent the **512-token reasoning ceiling**, and used an actual native 8K slot with a 6,000-token client context setting. The visible greeting returned `READY`. It took **111.181 s** on the wire. Native prefill consumed **86.978 s** across **501 input tokens**, including the automatic workspace rule and editor prompt. The bare API greeting used 29 input tokens.

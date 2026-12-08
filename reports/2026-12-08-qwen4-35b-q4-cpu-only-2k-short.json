@@ -1,0 +1,148 @@
+{
+  "schema": "qwen4-35b-q4-cpu-only-short-v1",
+  "roster_id": "M53",
+  "new_identity_count": 0,
+  "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+  "native_args": [
+    "${LLM_ROOT}/runtimes/b13016-noprefetch-cpu-qwen4-v1/llama-server.exe",
+    "--model",
+    "${LLM_ROOT}/models/qwen4-35b-a3b-ggml-q4_k_m-d41263c/Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-qwen4-35b-q4km-cpu-2k",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "2048",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "context": 2048,
+  "slots": 1,
+  "ready_seconds": 4.952999999994063,
+  "requests": {
+    "off": {
+      "seconds": 3.563000000001921,
+      "visible_final": "READY",
+      "reasoning_present": false,
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 30,
+        "total_tokens": 32,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "cache_n": 0,
+        "prompt_n": 30,
+        "prompt_ms": 3250.437,
+        "prompt_per_token_ms": 108.3479,
+        "prompt_per_second": 9.229528214206274,
+        "predicted_n": 2,
+        "predicted_ms": 271.076,
+        "predicted_per_token_ms": 271.076,
+        "predicted_per_second": 3.6890023462054917
+      }
+    },
+    "high": {
+      "seconds": 9.171000000002095,
+      "visible_final": "READY",
+      "reasoning_present": true,
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 24,
+        "prompt_tokens": 29,
+        "total_tokens": 53,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "cache_n": 0,
+        "prompt_n": 29,
+        "prompt_ms": 2646.341,
+        "prompt_per_token_ms": 91.25313793103447,
+        "prompt_per_second": 10.958527264626895,
+        "predicted_n": 24,
+        "predicted_ms": 6483.62,
+        "predicted_per_token_ms": 281.89652173913043,
+        "predicted_per_second": 3.547400988953702
+      }
+    }
+  },
+  "first_renderer_refusal": {
+    "server_ready_seconds": 4.485000000000582,
+    "native_chat_requests_dispatched": 0,
+    "error": "The nested off setting conflicts with enable_thinking=true.",
+    "native_job_sha256": "eaaebe32ce08b2c99c897ef5d162a0c048ff61ee0beee510e3382b8dbfb8d23c"
+  },
+  "readiness_and_resources": {
+    "min_available_ram_gib": 12.917293548583984,
+    "min_available_commit_gib": 28.084583282470703,
+    "peak_process_working_set_gib": 6.0000152587890625,
+    "peak_process_private_commit_gib": 0.8771286010742188,
+    "attention_cpu_kv_mib": [
+      21.25,
+      5.31
+    ],
+    "observed_cpu_backends": [
+      "ggml-cpu-haswell.dll"
+    ]
+  },
+  "settings_match_archived_render_and_token_counts": true,
+  "owned_job_closed": true,
+  "windows_event_history_unchanged": true,
+  "client": "direct native API, nonstreaming",
+  "evidence": {
+    "scope_sha256": "3cd4045ab891947ed0bf89f3f01a3290fea333d17db72e949c203f8fdd6f3c54",
+    "manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+    "native_job_sha256": "3f4cc9ed09f69cc81eec2427f166796b5ffd8621cac41bf2a5652fdb494ebf4b",
+    "native_log_sha256": "e0d5678a69f0dff1e692938479f1acce11d66904d563317590a2edf8c921b9bd",
+    "postflight_events_sha256": "6514e5d29cb9b5899f93c72a3e94c6fc127060318a92341ffd553ef881e80ced",
+    "cpu_modules_sha256": "4eb83837f5630865fd57e44078c9cd15adaa542c400e23c39c337f52efbb3150"
+  }
+}
