@@ -19,6 +19,19 @@ On this build and profile, the allocated and resident cache stays fixed as valid
 
 A separate CPU-only scope after the second Windows watchdog qualified the same runtime and retained all 15 stopping records. The f16 trace allocates **448 MiB**, compared with **238 MiB** for the initial q8_0 trace at the same 4K capacity. Windows measures all **114,689** overlapping pages resident before input and after every case through the 3K prompt. Cold, repeat, edit, long and omission retain input occupancies of **1,024 / 1,024 / 1,025 / 3,072 / 10**, with **0 / 1,023 / 513 / 0 / 0** reused tokens. The tagged f16 cache allocation is unchanged as those counts vary. The original runtime completes the same five byte-identical requests and returns identical occupied and reused counts. Its native arguments differ only by executable. [4K f16 trace](../../../reports/2026-12-08-qwen3-06b-kv-residency-4096-f16-trace.json) · [Original-runtime control](../../../reports/2026-12-08-qwen3-06b-kv-residency-4096-f16-control.json) · [Fresh bounded CPU qualification](../../../reports/2026-12-08-param1-q4-post-second-watchdog-cpu-short.json)
 
+## Matched 4K and 8K cache matrix
+
+All four traced combinations have matching original-runtime peers. Each pair completes the same five byte-identical requests with identical occupied and reused token counts. The page counter samples readiness and each request's completion. [Four paired runs and exact report hashes](../../../reports/2026-12-08-qwen3-06b-cpu-kv-residency-matrix.json)
+
+| Configured capacity | Cache type | Allocated CPU KV | Overlapping pages resident from readiness | Peak sampled process working set |
+|---|---|---:|---:|---:|
+| 4K | f16 | 448 MiB | 114,689 | 1.105 GiB |
+| 4K | q8_0 | 238 MiB | 60,929 | 0.900 GiB |
+| 8K | f16 | 896 MiB | 229,377 | 1.542 GiB |
+| 8K | q8_0 | 476 MiB | 121,857 | 1.132 GiB |
+
+Doubling the configured capacity doubles the allocated arena. q8_0 reduces that allocation by **46.875%** at both capacities. Every overlapping page is already resident at readiness and stays resident through the measured occupancies up to 3,072 tokens. Sending fewer tokens or omitting history changes token use without releasing those pages. The allocated bytes describe the KV arena. The working set includes other process memory and has a separate accounting scope. The results cover this CPU runtime, one compact dense checkpoint and two configured capacities.
+
 ## 4 December 16K continuation
 
 The separately admitted CPU-only16K condition

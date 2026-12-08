@@ -1,0 +1,236 @@
+{
+  "schema": "windows-cpu-physical-kv-matched-matrix-v1",
+  "model": "Qwen3-0.6B Q8_0",
+  "same_model_identity": true,
+  "each_condition_measured": true,
+  "allocated_q8_0_bytes_saved_percent": 46.875,
+  "resident_pages_scope": "Only the named CPU arena's overlapping pages; a boundary page may contain adjacent bytes.",
+  "behavior_or_editor_quality_measured": false,
+  "runtime_scope": "Pinned b11838 CPU-only, one slot, no GPU or CPU-weight comparison.",
+  "conditions": [
+    {
+      "slot_capacity": 4096,
+      "kv_type": "f16",
+      "allocated_bytes": 469762048,
+      "native_reported_mib": 448.0,
+      "resident_equal_at_all_six_samples": true,
+      "resident_overlapping_pages_at_ready": 114689,
+      "resident_overlapping_bytes_at_ready": 469766144,
+      "peak_sampled_working_set_gib": 1.1047821044921875,
+      "peak_sampled_private_commit_gib": 0.55242919921875,
+      "min_available_ram_gib": 16.496978759765625,
+      "token_accounting_identical": true,
+      "request_bodies_byte_identical": true,
+      "cases": {
+        "cold-1k": {
+          "actual_prompt_tokens": 1024,
+          "processed": 1024,
+          "reused": 0,
+          "output": 1
+        },
+        "repeat-1k": {
+          "actual_prompt_tokens": 1024,
+          "processed": 1,
+          "reused": 1023,
+          "output": 1
+        },
+        "middle-edit-1k": {
+          "actual_prompt_tokens": 1025,
+          "processed": 512,
+          "reused": 513,
+          "output": 1
+        },
+        "cold-3k": {
+          "actual_prompt_tokens": 3072,
+          "processed": 3072,
+          "reused": 0,
+          "output": 1
+        },
+        "omit": {
+          "actual_prompt_tokens": 10,
+          "processed": 10,
+          "reused": 0,
+          "output": 1
+        }
+      },
+      "reports": [
+        {
+          "path": "reports/2026-12-08-qwen3-06b-kv-residency-4096-f16-trace.json",
+          "sha256": "3911dc5380745e8908bd6471759f1745f807a2560d98861b5b6a739d122ba8ab"
+        },
+        {
+          "path": "reports/2026-12-08-qwen3-06b-kv-residency-4096-f16-control.json",
+          "sha256": "764457211914390af287e51f25584eaeaa1c3f02af478f48b882e04369b4375e"
+        }
+      ]
+    },
+    {
+      "slot_capacity": 4096,
+      "kv_type": "q8_0",
+      "allocated_bytes": 249561088,
+      "native_reported_mib": 238.0,
+      "resident_equal_at_all_six_samples": true,
+      "resident_overlapping_pages_at_ready": 60929,
+      "resident_overlapping_bytes_at_ready": 249565184,
+      "peak_sampled_working_set_gib": 0.8997955322265625,
+      "peak_sampled_private_commit_gib": 0.347503662109375,
+      "min_available_ram_gib": 13.91937255859375,
+      "token_accounting_identical": true,
+      "request_bodies_byte_identical": true,
+      "cases": {
+        "cold-1k": {
+          "actual_prompt_tokens": 1024,
+          "processed": 1024,
+          "reused": 0,
+          "output": 1
+        },
+        "repeat-1k": {
+          "actual_prompt_tokens": 1024,
+          "processed": 1,
+          "reused": 1023,
+          "output": 1
+        },
+        "middle-edit-1k": {
+          "actual_prompt_tokens": 1025,
+          "processed": 512,
+          "reused": 513,
+          "output": 1
+        },
+        "cold-3k": {
+          "actual_prompt_tokens": 3072,
+          "processed": 3072,
+          "reused": 0,
+          "output": 1
+        },
+        "omit": {
+          "actual_prompt_tokens": 10,
+          "processed": 10,
+          "reused": 0,
+          "output": 1
+        }
+      },
+      "reports": [
+        {
+          "path": "reports/2026-12-07-qwen3-06b-kv-residency-4096-q8-0-trace-extended.json",
+          "sha256": "4f96e8ad2380793e3c31c7b5f870e640b0f6c754e0f69c8aa734d4147925a6c6"
+        },
+        {
+          "path": "reports/2026-12-07-qwen3-06b-kv-residency-4096-q8-0-control-extended.json",
+          "sha256": "940f73fd2f0b0fe082a3ab5e2689146f523ccd9fe944589e597d92501f6a5cb0"
+        }
+      ]
+    },
+    {
+      "slot_capacity": 8192,
+      "kv_type": "f16",
+      "allocated_bytes": 939524096,
+      "native_reported_mib": 896.0,
+      "resident_equal_at_all_six_samples": true,
+      "resident_overlapping_pages_at_ready": 229377,
+      "resident_overlapping_bytes_at_ready": 939528192,
+      "peak_sampled_working_set_gib": 1.5421791076660156,
+      "peak_sampled_private_commit_gib": 0.9919357299804688,
+      "min_available_ram_gib": 16.192066192626953,
+      "token_accounting_identical": true,
+      "request_bodies_byte_identical": true,
+      "cases": {
+        "cold-1k": {
+          "actual_prompt_tokens": 1024,
+          "processed": 1024,
+          "reused": 0,
+          "output": 1
+        },
+        "repeat-1k": {
+          "actual_prompt_tokens": 1024,
+          "processed": 1,
+          "reused": 1023,
+          "output": 1
+        },
+        "middle-edit-1k": {
+          "actual_prompt_tokens": 1025,
+          "processed": 512,
+          "reused": 513,
+          "output": 1
+        },
+        "cold-3k": {
+          "actual_prompt_tokens": 3072,
+          "processed": 3072,
+          "reused": 0,
+          "output": 1
+        },
+        "omit": {
+          "actual_prompt_tokens": 10,
+          "processed": 10,
+          "reused": 0,
+          "output": 1
+        }
+      },
+      "reports": [
+        {
+          "path": "reports/2026-12-08-qwen3-06b-kv-residency-8192-f16-trace.json",
+          "sha256": "f20c8d98bb6b7aea4a116bdd2e0786b3427b9ba9175799bd44b288133d72f6f3"
+        },
+        {
+          "path": "reports/2026-12-08-qwen3-06b-kv-residency-8192-f16-control.json",
+          "sha256": "d1647561d820e0e7b96ed93cb68c8aa24c4aca9efdb6a9fa11d9164703b2fb61"
+        }
+      ]
+    },
+    {
+      "slot_capacity": 8192,
+      "kv_type": "q8_0",
+      "allocated_bytes": 499122176,
+      "native_reported_mib": 476.0,
+      "resident_equal_at_all_six_samples": true,
+      "resident_overlapping_pages_at_ready": 121857,
+      "resident_overlapping_bytes_at_ready": 499126272,
+      "peak_sampled_working_set_gib": 1.1318244934082031,
+      "peak_sampled_private_commit_gib": 0.5810317993164062,
+      "min_available_ram_gib": 16.628734588623047,
+      "token_accounting_identical": true,
+      "request_bodies_byte_identical": true,
+      "cases": {
+        "cold-1k": {
+          "actual_prompt_tokens": 1024,
+          "processed": 1024,
+          "reused": 0,
+          "output": 1
+        },
+        "repeat-1k": {
+          "actual_prompt_tokens": 1024,
+          "processed": 1,
+          "reused": 1023,
+          "output": 1
+        },
+        "middle-edit-1k": {
+          "actual_prompt_tokens": 1025,
+          "processed": 512,
+          "reused": 513,
+          "output": 1
+        },
+        "cold-3k": {
+          "actual_prompt_tokens": 3072,
+          "processed": 3072,
+          "reused": 0,
+          "output": 1
+        },
+        "omit": {
+          "actual_prompt_tokens": 10,
+          "processed": 10,
+          "reused": 0,
+          "output": 1
+        }
+      },
+      "reports": [
+        {
+          "path": "reports/2026-12-08-qwen3-06b-kv-residency-8192-q8-0-trace.json",
+          "sha256": "5c23a0de50de6b56e71052cbd815bb1aa67632385fa667765e3f1ec4fc328ec3"
+        },
+        {
+          "path": "reports/2026-12-08-qwen3-06b-kv-residency-8192-q8-0-control.json",
+          "sha256": "d5c2e97e8612d27f1e372569bb44e8f441358fcb0ab98b94f1b5bfe2be38b3ea"
+        }
+      ]
+    }
+  ]
+}

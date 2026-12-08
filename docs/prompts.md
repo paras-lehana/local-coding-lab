@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**8 December · test the remaining CPU KV combinations.** Completed 4K f16 and both 8K precision pairs after the clean new CPU qualification. Verified exact requests and unchanged per-case token accounting across traced and original runtimes. The 4K/8K q8_0 allocations are 238/476 MiB and the f16 allocations are 448/896 MiB. The measured named pages are fully resident at readiness. [Matched allocation and residency matrix](../reports/2026-12-08-qwen3-06b-cpu-kv-residency-matrix.json)
+
 **8 December · continue the requested autonomous test plan.** Extended the native vocabulary-only calibration to 12,267–98,332 input tokens and preserved exact edited and omitted controls. The existing CPU trace guard then found a subsequent Windows watchdog restart. Preserved the latest incident and separately reviewed a bounded CPU-only continuation. No user applications were closed. [Qwen4 packet](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md#8-december-native-tokenizer-calibration) · [Later Windows event](../reports/2026-12-08-post-lab-watchdog-0x133.json)
 
 **8 December · calibrate the upcoming Qwen4 long prompts with vocabulary only.** The pinned CPU tokenizer matches eight archived server vectors. Saved 4,066- and 6,144-token rendered prompts plus the changed and omitted controls with exact hashes. No new model response was collected. [Calibration and limits](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md#8-december-native-tokenizer-calibration)
