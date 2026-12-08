@@ -1,0 +1,247 @@
+{
+  "schema": "qwen4-larger-context-vocabulary-only-v1",
+  "native_inference_started": false,
+  "editor_started": false,
+  "model_loaded_for_generation": false,
+  "retrieval_residency_or_runtime_fit_measured": false,
+  "scope": "Default-high, one user message and inline sources, without tools.",
+  "source_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "model_first_shard_sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+  "cpu_tokenizer_sha256": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+  "verified_cpu_closure_source_pin": "c6906e00a6552c44e3486abff2fd3773598baf1f22b683560e714d8b72f07240",
+  "original_fitter_sha256": "a2be6650fb5bc87f32a9d0be311bbf307cd5cb350a7e6109bb7840f4ca98da83",
+  "original_document_function_sha256": "53bf49ba0003823b1e23d5316429a52faf5276494d9ec5a25ee117c626d58033",
+  "larger_document_function_sha256": "8bd70a41177d9eff3e4acd8dee2bf0a722b7da9eedd5e0c66ffe59fe3255aacb",
+  "local_filler_word_cap": 196608,
+  "reserved_output_tokens": 1024,
+  "reserve_margin_tokens": 128,
+  "fit_tolerance_tokens": 32,
+  "max_tokenizer_ids_general_runner": 65536,
+  "evidence": [
+    {
+      "report": "2026-12-08-qwen4-35b-q4-8k-vocabulary-only-calibration.json",
+      "sha256": "c6906e00a6552c44e3486abff2fd3773598baf1f22b683560e714d8b72f07240"
+    },
+    {
+      "report": "2026-12-06-qwen4-35b-q4-experts4-8k-slot-1k-input.json",
+      "sha256": "941659c98b4e4333c27cfacb04bb03fa545cb668f0154190539053716263f4f5"
+    },
+    {
+      "report": "2026-12-06-qwen4-35b-q4-experts4-context1k-offload-q8.json",
+      "sha256": "0807c5029d188ccc99fef1f1211378666849c8c87df8420dbf5ce27a9ae50809"
+    }
+  ],
+  "fixture_pins": {
+    "files": {
+      "facts.json": "fbc66f72e2f4e03f928c185dda5799af46f40adc78785a5fd8c3a2f145657613",
+      "prompt.txt": "d05482ee5617cd17e9d1f42fdbc79fc5a42e0882fe371df6944b6b364c1129ea"
+    },
+    "grader_only_sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8",
+    "fingerprints_sha256": "91d17878e9fe0aafbb44de1d59bb27dbc09e9b043418d7d6aa9c8b54bf578b44",
+    "delivery": "inline supplied sources; no file tools"
+  },
+  "existing_controls": [
+    {
+      "target": 4096,
+      "case": "cold",
+      "actual_tokens": 4066,
+      "matches_original_source_and_render": true
+    },
+    {
+      "target": 4096,
+      "case": "middle-edit",
+      "actual_tokens": 4066,
+      "matches_original_source_and_render": true
+    },
+    {
+      "target": 6144,
+      "case": "cold",
+      "actual_tokens": 6144,
+      "matches_original_source_and_render": true
+    },
+    {
+      "target": 6144,
+      "case": "middle-edit",
+      "actual_tokens": 6144,
+      "matches_original_source_and_render": true
+    }
+  ],
+  "planned_rungs": [
+    {
+      "slot_capacity_tokens": 16384,
+      "input_goal_tokens": 12288,
+      "filler_words": 10847,
+      "source_prefix_tokens": {
+        "beginning": 609,
+        "middle": 6012,
+        "end": 11420
+      },
+      "cases": {
+        "cold": {
+          "input_tokens": 12267,
+          "source_bytes": 77385,
+          "source_text_sha256": "5cfcddb68afd6809c3d8b19295a9b1a24dccb07bc61148fb96e804432aa999e7",
+          "render_sha256": "d6b538265cb4fc1e6eac57ad57a18b59fedbe31824cc29aa3c95dc5405321b06",
+          "unallocated_prompt_room_tokens": 2965,
+          "exceeds_general_runner_tokenizer_list_bound": false
+        },
+        "repeat": {
+          "input_tokens": 12267,
+          "source_bytes": 77385,
+          "source_text_sha256": "5cfcddb68afd6809c3d8b19295a9b1a24dccb07bc61148fb96e804432aa999e7",
+          "render_sha256": "d6b538265cb4fc1e6eac57ad57a18b59fedbe31824cc29aa3c95dc5405321b06",
+          "unallocated_prompt_room_tokens": 2965,
+          "exceeds_general_runner_tokenizer_list_bound": false
+        },
+        "middle-edit": {
+          "input_tokens": 12267,
+          "source_bytes": 77386,
+          "source_text_sha256": "f287f33bd980899ae97daa820c3d63ba74320e5cdcabe5e3d0af36dc050baecc",
+          "render_sha256": "44eeda1917bdbf4f21eb5e00b5a9b8f08af2abd356a752fc9581739e8a552aec",
+          "unallocated_prompt_room_tokens": 2965,
+          "exceeds_general_runner_tokenizer_list_bound": false
+        },
+        "omitted-history": {
+          "input_tokens": 67,
+          "source_bytes": 247,
+          "source_text_sha256": "37c2c71b1d7c6b4c60bee8c380252a980dc56d4383f7f926c2b3a4488da5f156",
+          "render_sha256": "cacefb87390ed815f32000b691c1a036ce70e06b8407d402c2649da22a01e99c",
+          "unallocated_prompt_room_tokens": 15165,
+          "exceeds_general_runner_tokenizer_list_bound": false
+        }
+      }
+    },
+    {
+      "slot_capacity_tokens": 32768,
+      "input_goal_tokens": 24576,
+      "filler_words": 22031,
+      "source_prefix_tokens": {
+        "beginning": 1224,
+        "middle": 12163,
+        "end": 23108
+      },
+      "cases": {
+        "cold": {
+          "input_tokens": 24570,
+          "source_bytes": 155672,
+          "source_text_sha256": "98219144f9fe2c890dd5de85c5dd7e64e6edb33d0f5ee137206b74a1088d9ad4",
+          "render_sha256": "49c5f76c5258529cf29f5fbb0e6353b457d5e9863907672485314c902bacbf24",
+          "unallocated_prompt_room_tokens": 7046,
+          "exceeds_general_runner_tokenizer_list_bound": false
+        },
+        "repeat": {
+          "input_tokens": 24570,
+          "source_bytes": 155672,
+          "source_text_sha256": "98219144f9fe2c890dd5de85c5dd7e64e6edb33d0f5ee137206b74a1088d9ad4",
+          "render_sha256": "49c5f76c5258529cf29f5fbb0e6353b457d5e9863907672485314c902bacbf24",
+          "unallocated_prompt_room_tokens": 7046,
+          "exceeds_general_runner_tokenizer_list_bound": false
+        },
+        "middle-edit": {
+          "input_tokens": 24570,
+          "source_bytes": 155673,
+          "source_text_sha256": "86092b7da40781f0d32418ca6f2a0184a930e754c4018c0f5e68eb03399fc2c8",
+          "render_sha256": "d4669f53a9245e5a58baf5414b49462f2f7a962b32635a3c3768f6d67c31a4fa",
+          "unallocated_prompt_room_tokens": 7046,
+          "exceeds_general_runner_tokenizer_list_bound": false
+        },
+        "omitted-history": {
+          "input_tokens": 67,
+          "source_bytes": 247,
+          "source_text_sha256": "37c2c71b1d7c6b4c60bee8c380252a980dc56d4383f7f926c2b3a4488da5f156",
+          "render_sha256": "cacefb87390ed815f32000b691c1a036ce70e06b8407d402c2649da22a01e99c",
+          "unallocated_prompt_room_tokens": 31549,
+          "exceeds_general_runner_tokenizer_list_bound": false
+        }
+      }
+    },
+    {
+      "slot_capacity_tokens": 65536,
+      "input_goal_tokens": 49152,
+      "filler_words": 44351,
+      "source_prefix_tokens": {
+        "beginning": 2451,
+        "middle": 24439,
+        "end": 46433
+      },
+      "cases": {
+        "cold": {
+          "input_tokens": 49123,
+          "source_bytes": 311912,
+          "source_text_sha256": "7527cc9546d2f0f683f43b209c8615b8bfc54839ac1b2ec6376207e15a6fdb27",
+          "render_sha256": "fb6d7e08f1d1a6f07d94995ed2a9f4bb72f74184ed196bea364c734ee031b6b3",
+          "unallocated_prompt_room_tokens": 15261,
+          "exceeds_general_runner_tokenizer_list_bound": false
+        },
+        "repeat": {
+          "input_tokens": 49123,
+          "source_bytes": 311912,
+          "source_text_sha256": "7527cc9546d2f0f683f43b209c8615b8bfc54839ac1b2ec6376207e15a6fdb27",
+          "render_sha256": "fb6d7e08f1d1a6f07d94995ed2a9f4bb72f74184ed196bea364c734ee031b6b3",
+          "unallocated_prompt_room_tokens": 15261,
+          "exceeds_general_runner_tokenizer_list_bound": false
+        },
+        "middle-edit": {
+          "input_tokens": 49123,
+          "source_bytes": 311913,
+          "source_text_sha256": "bd88e75d3a58e3dfaf5b984f31ff51c274d26388f57454187f5e5e13f9e71dd4",
+          "render_sha256": "222c7071e21e8805c9dfe3199040d02ec397177a0b8bb62354d2599ad1d53539",
+          "unallocated_prompt_room_tokens": 15261,
+          "exceeds_general_runner_tokenizer_list_bound": false
+        },
+        "omitted-history": {
+          "input_tokens": 67,
+          "source_bytes": 247,
+          "source_text_sha256": "37c2c71b1d7c6b4c60bee8c380252a980dc56d4383f7f926c2b3a4488da5f156",
+          "render_sha256": "cacefb87390ed815f32000b691c1a036ce70e06b8407d402c2649da22a01e99c",
+          "unallocated_prompt_room_tokens": 64317,
+          "exceeds_general_runner_tokenizer_list_bound": false
+        }
+      }
+    },
+    {
+      "slot_capacity_tokens": 131072,
+      "input_goal_tokens": 98304,
+      "filler_words": 89087,
+      "source_prefix_tokens": {
+        "beginning": 4912,
+        "middle": 49045,
+        "end": 93182
+      },
+      "cases": {
+        "cold": {
+          "input_tokens": 98332,
+          "source_bytes": 625065,
+          "source_text_sha256": "d8a0bbb7ea4a7ecd87888d539cb115252bea9228ff1bb1ebae7000f257d8815c",
+          "render_sha256": "01d9c054f3ed7b44dc56cfac4ec51741f3e72913906a10378ba761f88faa01c2",
+          "unallocated_prompt_room_tokens": 31588,
+          "exceeds_general_runner_tokenizer_list_bound": true
+        },
+        "repeat": {
+          "input_tokens": 98332,
+          "source_bytes": 625065,
+          "source_text_sha256": "d8a0bbb7ea4a7ecd87888d539cb115252bea9228ff1bb1ebae7000f257d8815c",
+          "render_sha256": "01d9c054f3ed7b44dc56cfac4ec51741f3e72913906a10378ba761f88faa01c2",
+          "unallocated_prompt_room_tokens": 31588,
+          "exceeds_general_runner_tokenizer_list_bound": true
+        },
+        "middle-edit": {
+          "input_tokens": 98332,
+          "source_bytes": 625066,
+          "source_text_sha256": "953fdfad58719788687b22d030f7c21d63e6ab781dac1df67ce0f707b5b63ec2",
+          "render_sha256": "81bc5ea0b7e656fe4efafb50664ece38b3b052496e9a50332dd047a3598fa4c5",
+          "unallocated_prompt_room_tokens": 31588,
+          "exceeds_general_runner_tokenizer_list_bound": true
+        },
+        "omitted-history": {
+          "input_tokens": 67,
+          "source_bytes": 247,
+          "source_text_sha256": "37c2c71b1d7c6b4c60bee8c380252a980dc56d4383f7f926c2b3a4488da5f156",
+          "render_sha256": "cacefb87390ed815f32000b691c1a036ce70e06b8407d402c2649da22a01e99c",
+          "unallocated_prompt_room_tokens": 129853,
+          "exceeds_general_runner_tokenizer_list_bound": false
+        }
+      }
+    }
+  ]
+}

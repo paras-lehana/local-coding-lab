@@ -1,0 +1,53 @@
+{
+  "schema": "windows-lab-incident-review-v1",
+  "date_local": "2026-12-08",
+  "time_zone": "Asia/Kolkata",
+  "boot_local": "2026-12-08T02:56:42+05:30",
+  "unexpected_shutdown_reported_local": "2026-12-08T02:27:19+05:30",
+  "bugcheck": "0x00000133",
+  "parameter_one": 0,
+  "debugger_timeout_type": "SINGLE_DPC_TIMEOUT_EXCEEDED",
+  "debugger_process": "System",
+  "debugger_named_image": "tap0901.sys",
+  "debugger_failure_bucket": "0x133_DPC_tap0901!unknown_function",
+  "debugger_text_sha256": "9d3a3eca02fca131486b890ea775cbbd0faee2cd38a3ed91b8794d3ab2b261c9",
+  "last_owned_lab_job": {
+    "condition": "DeepSeek 14B Q4 CPU, exact publisher-style greeting",
+    "postflight_completed_local": "2026-12-07T23:32:24+05:30",
+    "owned_job_empty": true,
+    "native_job_receipt_sha256": "f335b59275559d3833ad3cb2a07749b20132e35009e27f8bb8fff3219b4a27f1",
+    "complete_system_history_sha256": "f6af84fa54a4662244dfbcfc92691c900ccf170bd2c73e0d11e2361b86e86176",
+    "report": "reports/2026-12-07-deepseek-14b-q4-greeting-publisher-ws8p5-s73-template.json"
+  },
+  "new_stopping_records": [
+    {
+      "time": "2026-12-07T21:27:07.7807508Z",
+      "provider": "EventLog",
+      "id": 6008,
+      "level": 2,
+      "record_id": 86995
+    },
+    {
+      "time": "2026-12-07T21:26:47.4046846Z",
+      "provider": "Microsoft-Windows-Kernel-Power",
+      "id": 41,
+      "level": 1,
+      "record_id": 87023
+    },
+    {
+      "time": "2026-12-07T21:27:24.7815867Z",
+      "provider": "Microsoft-Windows-WER-SystemErrorReporting",
+      "id": 1001,
+      "level": 2,
+      "record_id": 87159
+    }
+  ],
+  "same_failure_bucket_as_previous_watchdog": true,
+  "prior_stopping_records_retained": 12,
+  "reviewed_stopping_records_total": 15,
+  "first_resume_preflight": {
+    "native_started": false,
+    "reason": "The existing guard refused the three additional stopping records."
+  },
+  "scope": "The last recorded lab inference closed before the events. The debugger identifies a single DPC timeout in tap0901.sys. The upcoming separately reviewed scope allows only a bounded CPU qualification and retains all 15 stopping records."
+}

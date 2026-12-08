@@ -259,6 +259,17 @@ The pinned b13016 tokenizer read Qwen4's vocabulary in a separate CPU-only direc
 
 The omission control is 67 tokens. The prepared raw prompts and rendered prompt hashes are frozen for the next live replay. These counts concern the single-user API fixture. Continue's 6,000-token client setting and its added messages and tools require independent wire verification. The new 4K and 6K inputs have no generation, live cache, retrieval or editor score yet. [8K replay instructions](2026-12-06-next-phase.md#next-execution-order)
 
+The vocabulary-only test also prepared the next four context rungs. It reproduced the prior 4K and 6K inputs using the same document recipe, with a higher process-local filler bound for longer runs. Each rung preserves cold, repeat, changed-middle and omission inputs. The allocation estimates scale the measured mixed attention and sparse-index buffers. They exclude the 63.09 MiB recurrent state, model weights, workspace, checkpoints and runtime overhead. [Exact longer inputs](../../../reports/2026-12-08-qwen4-35b-q4-16k-to-128k-vocabulary-only.json) · [Measured 8K f16](../../../reports/2026-12-06-qwen4-35b-q4-experts4-8k-slot-1k-input.json) · [Measured 4K q8_0](../../../reports/2026-12-06-qwen4-35b-q4-experts4-context1k-offload-q8.json)
+
+| Slot | Verified input size | Room after output and margin | Estimated f16 KV and index | Estimated q8_0 KV and index |
+|---|---:|---:|---:|---:|
+| 16K | 12,267 tokens | 2,965 tokens | 400 MiB | 213 MiB |
+| 32K | 24,570 tokens | 7,046 tokens | 800 MiB | 425 MiB |
+| 64K | 49,123 tokens | 15,261 tokens | 1,600 MiB | 850 MiB |
+| 128K | 98,332 tokens | 31,588 tokens | 3,200 MiB | 1,700 MiB |
+
+The longest input exceeds the shared harness's 65,536-ID response bound. Verify the server's rendered prompt hash, use the bounded vocabulary counter that already handled this exact text, and confirm the actual input count in native usage. The memory estimates and counts do not establish inference fit or retrieval quality.
+
 ## Normal VS Code and Continue
 
 VS Code **1.149.0** and Continue **2.0.0** used a dedicated profile. The captured requests selected Qwen4, sent the **512-token reasoning ceiling**, and used an actual native 8K slot with a 6,000-token client context setting. The visible greeting returned `READY`. It took **111.181 s** on the wire. Native prefill consumed **86.978 s** across **501 input tokens**, including the automatic workspace rule and editor prompt. The bare API greeting used 29 input tokens.

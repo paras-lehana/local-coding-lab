@@ -1,0 +1,143 @@
+{
+  "schema": "post-second-watchdog-bounded-cpu-short-v1",
+  "model_roster_id": "M55",
+  "same_existing_checkpoint": true,
+  "new_trained_model_identity": false,
+  "model": "Param-1 2.9B Instruct Q4_K_M",
+  "weight_sha256": "11bbaa8d5c6d6d7c6ec64947f5a4b5bb29ecebe6642a10ecd42404039ece23c0",
+  "runtime_arguments": [
+    "${LLM_ROOT}/runtimes/b11838-noprefetch-cpu-v1/llama-server.exe",
+    "--model",
+    "${LLM_ROOT}/models/param1-2p9b-q4_k_m-arunmcops-36bfaad/Param-1-2.9B-Instruct-Q4_K_M.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-param1-2p9b-instruct-q4-cpu-2k",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "2048",
+    "--threads",
+    "2",
+    "--threads-batch",
+    "2",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "ready_seconds": 3.813000000001921,
+  "two_final_replies": {
+    "greeting": {
+      "wall_seconds": 1.3590000000040163,
+      "visible_response": "Hello! How can I assist you today?",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 17,
+        "total_tokens": 27,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 17,
+        "prompt_ms": 481.642,
+        "prompt_per_token_ms": 28.331882352941175,
+        "prompt_per_second": 35.29592518924844,
+        "predicted_n": 10,
+        "predicted_ms": 828.036,
+        "predicted_per_token_ms": 92.00399999999999,
+        "predicted_per_second": 10.869092648145733
+      },
+      "response_sha256": "20617da761205ea7dd19ad3daefe8cd4f7c0c190cd87f16934b6bac9ba292596"
+    },
+    "literal-hindi-path": {
+      "wall_seconds": 1.7339999999967404,
+      "visible_response": "logs/\u0906\u091c.txt",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 41,
+        "total_tokens": 48,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 41,
+        "prompt_ms": 1109.041,
+        "prompt_per_token_ms": 27.049780487804878,
+        "prompt_per_second": 36.96887671420624,
+        "predicted_n": 7,
+        "predicted_ms": 581.136,
+        "predicted_per_token_ms": 96.856,
+        "predicted_per_second": 10.324605600066079
+      },
+      "response_sha256": "a89a955dd44e16ae74c10dbe9184dc0a6897280c3cfd7376fde0176074ea26da"
+    }
+  },
+  "greeting_exact_ready": false,
+  "hindi_path_exact": true,
+  "owned_job_closed": true,
+  "existing_apps_closed": false,
+  "same_stopping_record_ids": [
+    82790,
+    82797,
+    82827,
+    82982,
+    82983,
+    85802,
+    85819,
+    85948,
+    86418,
+    86447,
+    86475,
+    86612,
+    86995,
+    87023,
+    87159
+  ],
+  "max_sampled_working_set_gib": 1.7331771850585938,
+  "min_available_ram_gib": 15.84261703491211,
+  "evidence": {
+    "second_watchdog_sha256": "41b9af5ae3f6960e4cd11f00b072077aa8b8ad4a9a46fc23eb351b5bc8f8bc42",
+    "native_job_sha256": "a10099f7660fae57e44952bf331f51944e0003eade3571cd49576e9fc3d87792",
+    "postflight_events_sha256": "6514e5d29cb9b5899f93c72a3e94c6fc127060318a92341ffd553ef881e80ced",
+    "exact_scope_sha256": "1fa450c75c1a41187567ccdd33365cadb3c2b8d9c3ab6cb1c89713ee68e957e1"
+  },
+  "scope": "A new bounded CPU-only witness on the same installed checkpoint. It does not qualify GPU inference."
+}
