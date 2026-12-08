@@ -1,0 +1,195 @@
+{
+  "schema": "qwen4-35b-q4-cpu8k-owned-continue-v1",
+  "roster_id": "M53",
+  "api_model": "lab-qwen4-35b-q4km-cpu-8k",
+  "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+  "native_context": 8192,
+  "client_context": 6000,
+  "working_set_limit_gib": 6,
+  "cache": "CPU q8_0 K/V",
+  "editor": "VS Code 1.149.0 / Continue 2.0.0",
+  "request_timings": [
+    {
+      "request_index": 1,
+      "endpoint": "owned loopback recorder",
+      "model": "lab-qwen4-35b-q4km-cpu-8k",
+      "max_output_tokens": 1024,
+      "reasoning_budget_tokens": 512,
+      "request_roles": [
+        "system",
+        "user"
+      ],
+      "request_body_bytes": 2551,
+      "request_sha256": "101abf527a703bf6f7cfd8d2105ed5d95170aa47af02417d892724ef2a5edb01",
+      "response_sha256": "8b4e1af212eee3e0fa28ed90c51e2c4097bf5bdac70de970a76576ca9f3058fb",
+      "recorder_receipt_sha256": "30d17a259583fdda24fa87126bb3b87a6fec22d0c0cbc28d6c3d9334aff787a1",
+      "wire_seconds": 100.572941,
+      "first_visible_sse_seconds": 100.31200000000536,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 143,
+        "prompt_tokens": 516,
+        "total_tokens": 659,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 516,
+        "prompt_ms": 57916.92,
+        "prompt_per_token_ms": 112.2420930232558,
+        "prompt_per_second": 8.909313547750815,
+        "predicted_n": 143,
+        "predicted_ms": 42621.539,
+        "predicted_per_token_ms": 300.15168309859155,
+        "predicted_per_second": 3.3316488172799206
+      },
+      "exact_ready": true,
+      "tool_names": [],
+      "tool_count": 0
+    },
+    {
+      "request_index": 2,
+      "endpoint": "owned loopback recorder",
+      "model": "lab-qwen4-35b-q4km-cpu-8k",
+      "max_output_tokens": 1024,
+      "reasoning_budget_tokens": 512,
+      "request_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "request_body_bytes": 5528,
+      "request_sha256": "7ff397706ef9f7b5b24c479614f522b6e9413596cb229d95a59f2376547266ee",
+      "response_sha256": "6d2e073f2e41a638c9a880f8d9b462f53dac1101cedafffabd3e96d90a3720f3",
+      "recorder_receipt_sha256": "aa48d6f53f8c0f9dd41b988016fe7eff18ffc1f6a74d25a3df05cf903ff0bf60",
+      "wire_seconds": 291.087858,
+      "first_visible_sse_seconds": 171.03100000000268,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 716,
+        "prompt_tokens": 1167,
+        "total_tokens": 1883,
+        "prompt_tokens_details": {
+          "cached_tokens": 658
+        }
+      },
+      "native_timing": {
+        "cache_n": 658,
+        "prompt_n": 509,
+        "prompt_ms": 55025.278,
+        "prompt_per_token_ms": 108.10467190569744,
+        "prompt_per_second": 9.250294019414131,
+        "predicted_n": 716,
+        "predicted_ms": 236010.775,
+        "predicted_per_token_ms": 330.085,
+        "predicted_per_second": 3.0295226986988197
+      },
+      "tool_names": [],
+      "tool_count": 0,
+      "exact_sources": {
+        "src/config_loader.py": {
+          "expected_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+          "method": "exact-user-attachment",
+          "exact": true
+        },
+        ".claude/CLAUDE.md": {
+          "expected_sha256": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+          "method": "exact-user-attachment",
+          "exact": true
+        },
+        ".github/instructions/v2/python.md": {
+          "expected_sha256": "7b4732b85c206d8e555ab329dd1f4b8b39fdaf5774c8126868739711dadf11f5",
+          "method": "exact-user-attachment",
+          "exact": true
+        },
+        "docs/config-contract.md": {
+          "expected_sha256": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235",
+          "method": "exact-user-attachment",
+          "exact": true
+        }
+      }
+    },
+    {
+      "request_index": 3,
+      "endpoint": "owned loopback recorder",
+      "model": "lab-qwen4-35b-q4km-cpu-8k",
+      "max_output_tokens": 1024,
+      "reasoning_budget_tokens": 512,
+      "request_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "request_body_bytes": 14932,
+      "request_sha256": "86573b4346c8620ae36cebbf803d9347f92d10164642e2b40bc4a614bddc9258",
+      "response_sha256": "7592e21269a386fe5d0edf846a212b6eec15a20d6eecb14e5ed6d971c571b811",
+      "recorder_receipt_sha256": "9b7cfa676595c2ee459528bf48ccef67e6dcfa8241c7fee8b88faf61d7c18d60",
+      "wire_seconds": 450.506074,
+      "first_visible_sse_seconds": null,
+      "finish_reason": "tool_calls",
+      "usage": {
+        "completion_tokens": 101,
+        "prompt_tokens": 3497,
+        "total_tokens": 3598,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 3497,
+        "prompt_ms": 417759.027,
+        "prompt_per_token_ms": 119.46211810122962,
+        "prompt_per_second": 8.370854425606463,
+        "predicted_n": 101,
+        "predicted_ms": 32623.632,
+        "predicted_per_token_ms": 326.23632000000003,
+        "predicted_per_second": 3.065262629249864
+      },
+      "tool_names": [
+        "read_file"
+      ],
+      "tool_count": 1
+    },
+    {
+      "request_index": 4,
+      "status": "forwarding-incomplete",
+      "cancellation_reason": "owned-stop-requested",
+      "upstream_status": 200,
+      "wire_seconds": 24.31300000000192,
+      "request_sha256": "ab586b8682977d1446e4fbb5e55a52f228b940c5b48328dd4c2c68c4580fdf43",
+      "response_sha256": "d5c1fc6d57e268cb1716d2bcf83eb296f0a9f238bc7bf211a2212c86ce4c19d1",
+      "recorder_receipt_sha256": "9ecacedf061fbbb3074646cf9a4b7177fe689007334b2a757ecf7b7d7e1b4c72",
+      "finish_reason": null,
+      "exact_sources": {
+        "src/config_loader.py": {
+          "expected_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+          "method": "exact-plain-tool-return-matched-to-read-file",
+          "exact": true
+        }
+      }
+    }
+  ],
+  "actual_accepted_edit": null,
+  "isolated_saved_source_grade": null,
+  "freshness": null,
+  "unchanged_fixture_files": 10,
+  "fixture_start_files": 10,
+  "ready_seconds": 5.530999999995402,
+  "owner_switch_stop": true,
+  "actual_copilot_test": false,
+  "only_owned_job_closed": true,
+  "windows_event_history_unchanged": true,
+  "source_and_trace_note": "The isolated project keeps its separate safe synthetic fixtures.",
+  "evidence": {
+    "review_sha256": "d3e94604d716c5cbdea64df3f7e780500d955ba0a8fe2b1d28f2936ea1cde3d9",
+    "windows_event_history_sha256": "6514e5d29cb9b5899f93c72a3e94c6fc127060318a92341ffd553ef881e80ced",
+    "native_receipt_sha256": "866c88a38bb797ea5c8e7080c8dbe48aa847c9d47ac5e59cd6075dca7e699874"
+  }
+}

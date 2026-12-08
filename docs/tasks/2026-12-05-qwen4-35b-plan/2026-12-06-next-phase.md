@@ -1,5 +1,7 @@
 # Qwen4 first · 6 December owner-switch checkpoint
 
+**8 December bookmark.** Follow the [new owner-switch plan](2026-12-08-owner-switch-plan.md) for the current stopping point and test order. The dated receipts below are the evidence for the earlier phases.
+
 The next execution starts with the installed **Qwen4-35B-A3B Q4_K_M** on the RTX 3080 10 GiB and 64 GiB Windows host. The owner requested a plan and pause for an operator-model switch. The lab is idle and the first pending runs are marked below. This page is the current entry point for the [Qwen4 comparison](plan.md) and the [Nov 10 campaign](../2026-11-10-plan/2026-11-10-plan-v0.12.1.md).
 
 **6 December 23:37 IST, resumption.** The owner switched models and resumed the campaign. The isolated TTL/LRU and CSV grades are published. The first Qwen4 batch arm was refused at 6,381 MiB free VRAM versus its 7,000 MiB floor. Return to that matched batch arm when the gate qualifies. The committed Q4 files and all prior evidence are available. In the interim use the saved two-file grader and the independently qualified Gemma lanes when their gates pass. [Current results](qwen4-35b-q4.md#prompt-batch-admission-after-the-owner-switch)
