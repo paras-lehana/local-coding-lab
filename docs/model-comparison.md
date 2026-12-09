@@ -1,5 +1,7 @@
 # Current model comparison
 
+**10 December · Qwen4 retains the changed rule at 12,267 actual tokens.** Cold, repeat and edited supplied-context answers score **7/7 facts and 6/6 source mappings**. The edited answer uses the new rule in **1,178.42 s**. Omission returns exact `UNKNOWN` in **33.09 s**. The full CPU cohort closes with unchanged monitored events. The two-checkpoint configuration is queued for the same input. [All four occupied 16K-slot cases](../reports/2026-12-10-qwen4-q4-cpu16k-occupied-closed.json)
+
 **10 December · zero-checkpoint repeat at 12,267 tokens.** The unchanged repeat used **zero retained tokens** and finished in **1,158.64 s**, against **1,161.26 s** cold. It returned the same strict JSON with **7/7 facts and 6/6 source mappings**. First visible text took **1,093.69 s**; native prefill accounted for **1,066.05 s**. Reusing a saved state is the next matched test at this occupied input size. [Exact pair](../reports/2026-12-10-qwen4-q4-cpu16k-occupied-repeat.json)
 
 **10 December · Qwen4 at 12,267 actual input tokens.** A 16K CPU q8_0 slot and 4 GiB process working-set ceiling produced strict JSON with **7/7 facts and 6/6 source mappings** in **1,161.26 s**. Cold prefill took **1,070.45 s** at **11.46 tok/s**. The slot reserved **212.50 MiB** for attention and index caches, twice the 8K allocation. The zero-checkpoint repeat and changed rule remain in progress. [Cold context evidence](../reports/2026-12-10-qwen4-q4-cpu16k-occupied-cold.json)

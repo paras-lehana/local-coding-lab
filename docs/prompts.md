@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · close the 12,267-token correctness controls.** Verified actual prompt bytes, exact updated rule, source mappings and omitted-source abstention. The original 1,200 s comparison window remains distinct from the 2,400 s diagnostic cutoff. All four responses finished inside both. [Closed native evidence](../reports/2026-12-10-qwen4-q4-cpu16k-occupied-closed.json)
+
 **10 December · check both sides of the remaining Flash shard decision.** Used the original pinned repository subpaths and existing full hashes. Compared retaining the single PLE shard with a later one-file rotation that would make room for a Strata Compact trial. Neither candidate was changed. [Exact storage evidence](../reports/2026-12-10-flash-q2-storage-rotation-scenarios.json)
 
 **10 December · select an actual matched MTP experiment.** Read all three local Qwen4 tensor directories and both external head prefixes. Compare the exact installed target with drafting off, then with the earlier and current external Q4_0 heads. Future configurations must confirm native head attachment and generation acceptance. [Local tensor checks and immutable heads](../reports/2026-12-10-qwen4-installed-q4-shard-and-mtp-layout.json)

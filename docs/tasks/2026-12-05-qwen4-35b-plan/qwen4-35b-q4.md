@@ -1,5 +1,14 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**10 December · all four occupied 16K-slot cases closed.** One CPU slot, q8_0 K/V and a 4 GiB working-set ceiling. The two long repeats reprocessed the full input. Cold and unchanged outputs matched byte for byte. The changed rule was applied and omitting its source returned exactly `UNKNOWN`. LFM3's six-file tool comparison followed the clean owned shutdown. [Exact request, memory and event receipts](../../../reports/2026-12-10-qwen4-q4-cpu16k-occupied-closed.json)
+
+| Input case | Actual input | Native prefill | Whole request | Correctness |
+|---|---:|---:|---:|---|
+| Cold | 12,267 | 1,070.45 s | 1,161.26 s | 7/7 facts and 6/6 source mappings |
+| Unchanged | 12,267 | 1,066.05 s | 1,158.64 s | Same exact final |
+| Changed rule | 12,267 | 1,088.82 s | 1,178.42 s | New value, 7/7 facts and 6/6 mappings |
+| Source omitted | 67 | 12.70 s | 33.09 s | Exact `UNKNOWN` |
+
 **10 December · Q4 trunk, lookup table and draft.** The installed ggml-org Q4 has **882** tensors across two data shards and a metadata-only first shard. Its **11.52 GB** IQ4_NL lookup table shares shard 2 with 117 other tensors. The base has 40 blocks and the co-published MTP head is an external file. The publisher has two **1.087 GB** Q4_0 head revisions with matching GGUF headers and different full hashes. The three target shard hashes match across those revisions. This gives a controlled earlier-versus-current head comparison after admission. [Exact shard and head inventory](../../../reports/2026-12-10-qwen4-installed-q4-shard-and-mtp-layout.json)
 
 **10 December · unchanged 16K-slot replay.** With zero checkpoints the second reply processed the same **12,267** tokens in **1,066.05 s** and returned the byte-identical correct final at **1,158.64 s**. Private commit moved from **1.06927 to 1.06964 GiB**, and the process stayed at its **4 GiB** working-set ceiling. Both the cold and repeat made the 1,200-second comparison window. [Matched result](../../../reports/2026-12-10-qwen4-q4-cpu16k-occupied-repeat.json)
