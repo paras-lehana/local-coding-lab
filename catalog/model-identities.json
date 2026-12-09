@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 39,
+  "declared_observed_identity_count": 40,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1442,6 +1442,42 @@
       "model_report": "docs/tasks/2026-12-07-deepseek14b/deepseek-r1-distill-qwen-14b.md",
       "checklist_complete": false,
       "checklist_reference": "docs/tasks/2026-12-07-deepseek14b/deepseek-r1-distill-qwen-14b.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "LiquidAI/LFM3-1.7B",
+      "display_name": "LFM3-1.7B Q4_K_M",
+      "stage": "response_observed",
+      "artifact_sha256": "3793e1e6e2266919d6e015287221b41100175a98eddaba92e111aed3b05c93c4",
+      "evidence_reference": "reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json",
+      "evidence_sha256": "4da62d15b5b94b5c46749cce4a46fa856c379f4717f7c18224d4f447bbc507e4",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Single-slot 2K CPU Q4 returned the same byte-exact READY with thinking off and on. All three responses and owned Job closure are verified. Native rendering has no live tool-completion credit.",
+      "source": {
+        "repo": "LiquidAI/LFM3-1.7B",
+        "revision": "f382538cba9c99c6706a608e91c567c7b530b751",
+        "url": "https://huggingface.co/LiquidAI/LFM3-1.7B/tree/f382538cba9c99c6706a608e91c567c7b530b751",
+        "license": "LFM Open License v1.0",
+        "architecture": "lfm3",
+        "scope": "Independent release lineage with short convolutions, sliding-window attention and global attention."
+      },
+      "tested_artifact": {
+        "repo": "LiquidAI/LFM3-1.7B-GGUF",
+        "revision": "cd0c74c575b5c416f3011b5b4c298077f26ca8c2",
+        "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/tree/cd0c74c575b5c416f3011b5b4c298077f26ca8c2",
+        "files": [
+          {
+            "filename": "LFM3-1.7B-Q4_K_M.gguf",
+            "bytes": 1099627808,
+            "expected_sha256": "3793e1e6e2266919d6e015287221b41100175a98eddaba92e111aed3b05c93c4"
+          }
+        ],
+        "total_bytes": 1099627808,
+        "scope": "The local Q4 file passed full size and SHA-256 verification and served the recorded CPU requests."
+      },
+      "model_report": "docs/model-research/2026-12-09/lfm3-17b.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-09/lfm3-17b.md",
       "checklist_status": "incomplete"
     }
   ],

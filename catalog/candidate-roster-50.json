@@ -3,7 +3,7 @@
   "review_date": "2026-12-10",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "39 distinct response-observed identities across 57 source-pinned targets. Eighteen targets await a qualifying reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
+  "counting_note": "40 distinct response-observed identities across 57 source-pinned targets. Seventeen targets await a qualifying reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -2723,9 +2723,9 @@
     {
       "roster_id": "M56",
       "trained_checkpoint_id": "LiquidAI/LFM3-1.7B",
-      "name": "LFM3-1.7B",
-      "status": "not-tried",
-      "stage": "pinned-primary-artifact",
+      "name": "LFM3-1.7B Q4_K_M",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "LiquidAI/LFM3-1.7B",
         "revision": "f382538cba9c99c6706a608e91c567c7b530b751",
@@ -2746,27 +2746,27 @@
           }
         ],
         "total_bytes": 1099627808,
-        "scope": "Publisher metadata observed 9 December. Whole local hash is pending transfer."
+        "scope": "The local Q4 file passed full size and SHA-256 verification and served the recorded CPU requests."
       },
       "fit_tier": "small-cpu-conditional",
-      "runtime_gate": "b13016 source registers the architecture. Confirm actual CPU loading and rendering.",
+      "runtime_gate": "Native text qualified on b13016 CPU at 2K; the longer slot and file tools remain under test.",
       "test_question": "Can a compact text model deliver exact Hindi paths, file grounding, valid tools and reliable task completion?",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "publisher and artifact pinned",
-        "native_response": "not-tried",
+        "artifact_identity": "Publisher artifact pinned and the full installed file verified",
+        "native_response": "Exact READY with thinking off/on: 0.406 and 4.297 seconds wire. Hindi literal reached the output limit.",
         "actual_file_grounding": "not-tried",
         "common_coding": "not-tried",
         "long_context": "not-tried",
-        "useful_precision_and_settings": "not-tried",
-        "model_specific_usp": "pinned embedded template, deferred schema rendering and exact vocabulary counts verified offline; live discovery and Hindi path pending",
+        "useful_precision_and_settings": "Q4 CPU f16 2K. Thinking off/on measured on identical greeting text. Other K/V types, QAD/Q6/Q8 and held-out coding pending.",
+        "model_specific_usp": "Native compact global and local K/V and recurrent allocation measured. Deferred reader framing verified on native renders. Live discovery pending.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "not-tried",
         "report_retirement_review": "pending",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-09/lfm3-17b.md",
-      "evidence_reference": "docs/model-research/2026-12-09/lfm3-17b.md"
+      "evidence_reference": "reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json"
     },
     {
       "roster_id": "M57",

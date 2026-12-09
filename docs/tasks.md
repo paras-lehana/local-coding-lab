@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · finish DeepSeek collection and observe LFM3 natively.** DeepSeek's 6 GiB multi-file request reached its deadline without either implementation. LFM3 followed automatically and returned exact `READY` twice from the verified CPU model. The idle handoff released all ten pinned ZIPs. [DeepSeek close](../reports/2026-12-10-deepseek-14b-multi-file-capped-closed.json) · [LFM3 qualification](../reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json) · [Archive cleanup](../reports/2026-12-10-bolt-download-cache-reclaim-executed.json)
+
 **10 December · apply the pinned Tandem source patch in isolation.** Restored 47 missing objects from the official base revision, verified each Git blob and applied the exact v0.5.3 patch in a separate index. All 59 changed paths match the publisher's postimage IDs. The Linux CUDA compiler and benchmark runs remain pending. [Patch application evidence](../reports/2026-12-10-tandem-isolated-patch-application.json)
 
 **10 December · sample the slow six-GiB CPU case.** Three brief Windows samples showed 433,091 to 492,067 process page faults per second with zero reported reads from the model's physical disk. About two logical CPU cores were busy. The sample supports investigating residency at the same prompt and does not establish SSD saturation. [Exact counter samples](../reports/2026-12-10-deepseek-14b-ws6-page-counter-samples.json)

@@ -1,0 +1,67 @@
+{
+  "schema": "local-coding-lab-deepseek-coding-closure-v1",
+  "model": "DeepSeek-R1-Distill-Qwen-14B Q4_K_M",
+  "model_sha256": "67a7933cf2ad596a393c8e13b30bc4da2d50b283e250b78554aed18817eca31c",
+  "runtime": "llama.cpp b11838-4231b23dc CPU no-prefetch build",
+  "exact_request_and_disposition": {
+    "case": "multi_file",
+    "language": "multifile",
+    "arm": "cap-256",
+    "request_sha256": "368c992e784aa72d258fe3a61ddff3f85478325f9f030939089e6f1d55b44f3f",
+    "response_sha256": null,
+    "render_sha256": "35673cf7e5fb12f0323825c56ced9cd90d97674ea16086635d0b93148b0a018d",
+    "native_receipt_sha256": "eedc81193819822775bb83ff3fd20db3b8072adfd33023eb5f53bcf3ba775e1e",
+    "event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703",
+    "native_command_sha256": "4fec80f568ed0613b9d07b0fdedffc1f404fc4b82365f369e26af7e72a169f84",
+    "collector_result_sha256": "4f2dfcac8180972fe753fb6673b50a3a81053a7aa74578406ec490cda7ff7113",
+    "working_set_cap_gib": 6.0,
+    "reasoning_cap": 256,
+    "output_cap": 3072,
+    "deadline_seconds": 1200,
+    "collector_status": "deadline-or-observer-stop",
+    "format_pass": null,
+    "completed_visible_stop": false,
+    "behavior_grade": null,
+    "partial_stream": {
+      "events_sha256": "fff96bd00e87a7bfe5a171474ac3032282a13b7070f96c255cf860183924cc66",
+      "valid_events": 285,
+      "malformed_lines": 0,
+      "visible_chars": 142,
+      "reasoning_chars": 1167,
+      "visible_prefix_sha256": "6654e5b3665d99ad7ddf7fef2a79d383c27691d294af9f234b6e4a1271f9e771",
+      "last_event_seconds": 1200.625,
+      "terminal_events": []
+    }
+  },
+  "native_input_tokens": 228,
+  "slot_tokens": 4096,
+  "forced_end_sequence_observed": true,
+  "first_visible_text_seconds": 1089.453999999998,
+  "benchmark_disposition": "The 1200-second benchmark deadline ended before the requested two-file JSON answer.",
+  "visible_prefix_review": "The stream briefly continues describing the task after thinking closes. Neither implementation arrived.",
+  "native_last_counter": {
+    "generated": 285,
+    "cumulative_decode_tokens_per_second": 0.25,
+    "recent_3s_tokens_per_second": 0.24
+  },
+  "resources": {
+    "admission_available_ram_gib": 12.373878479003906,
+    "admission_available_commit_gib": 14.350196838378906,
+    "cpu_kv_allocated_mib": 768,
+    "k_type": "f16",
+    "v_type": "f16",
+    "minimum_sampled_available_ram_gib": 5.216560363769531,
+    "sampled_peak_process_working_set_gib": 6.000019073486328,
+    "sampled_peak_process_private_gib": 0.9346771240234375,
+    "native_log_sha256": "fb381080b9313703ffe7f9bf0947ecc80837325d4bbac503eb2507b53da4e93e",
+    "memory_samples_sha256": "e741073336c159f87f6862ecc75acd582228b899a7ef1802aab5edbc992b44c6"
+  },
+  "owned_job_closed": {
+    "empty": true,
+    "process_exited": true,
+    "cleanup_errors": [],
+    "monitored_event_history_unchanged": true
+  },
+  "isolated_behavior": null,
+  "automatic_succession": "The DeepSeek controller finished with the verified LFM3 weight transfer recorded."
+}

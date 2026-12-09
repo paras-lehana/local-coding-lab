@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · verify rotation from DeepSeek to LFM3.** Sealed the last DeepSeek stream, verified the two completed LFM3 replies and matched the four native renders to the offline forms after the start marker. The roster reached 40 observed identities. [LFM3 native result](../reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json) · [Exact prefix comparison](../reports/2026-12-10-lfm3-native-render-prefix-diff.json)
+
 **10 December · advance the Tandem experiment during DeepSeek collection.** Verified the upstream Git tree and applied the exact Tandem patch in an isolated index and object store. [Tandem source evidence](../reports/2026-12-10-tandem-isolated-patch-application.json)
 
 **10 December · check the TypeScript response against the original contract.** Verified the exact fence, identified three source-level contract violations and queued strict compilation in the isolated grader. [TypeScript source review](../reports/2026-12-10-deepseek-14b-ws8p5-ts-capped-source-review.json)

@@ -2,7 +2,7 @@
 
 ## 9 December 2026 · eleven articles on local coding
 
-**Follow-up on the December recommendations.** LiquidAI's exact LFM3-1.7B Q4 is 1.10 GB. Its text checkpoint is a candidate for deferred tools, Hindi paths and instruction retrieval. NVIDIA's Bolt E4B text file is 6.18 GB and has a separately pinned projector. Test text tool use first and measure any image contribution with an omitted-image control. Both models now have source-pinned roster entries. [LFM3](docs/model-research/2026-12-09/lfm3-17b.md) · [Bolt E4B](docs/model-research/2026-12-09/nemotron-bolt-e4b.md)
+**Follow-up on the December recommendations.** LiquidAI's exact LFM3-1.7B Q4 is 1.10 GB. Its text checkpoint is a candidate for deferred tools, Hindi paths and instruction retrieval. NVIDIA's Bolt E4B text file is 6.18 GB and has a separately pinned projector. Test text tool use first and measure any image contribution with an omitted-image control. Both models have source-pinned roster entries. LFM3 Q4 returned exact `READY` with both thinking modes. The Hindi-path request reached the 512-token output limit. [Measured LFM3 baseline](reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json) [LFM3](docs/model-research/2026-12-09/lfm3-17b.md) · [Bolt E4B](docs/model-research/2026-12-09/nemotron-bolt-e4b.md)
 
 Read ten supplied articles in full and the Strata article supplied in the message. Numbers in the second column belong to the cited author or publisher. The third column records what we measured here or could verify from the implementation. The last column gives the test that could change a deployment decision. [Campaign status, ranking and run order](docs/tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)
 

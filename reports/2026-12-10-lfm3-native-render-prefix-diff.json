@@ -1,0 +1,41 @@
+{
+  "schema": "lfm3-offline-versus-server-render-byte-diff-v1",
+  "cases": [
+    {
+      "condition": "eager-initial",
+      "native_bytes": 2235,
+      "offline_bytes": 2220,
+      "native_sha256": "24cc032e8758d3fd502f9d64f883c0410bf67aaab27e552c547a74dd45faeb5b",
+      "offline_sha256": "511f4af5d8c7b21a764ca14f95674b7dd11d3b9731bfdf2d38aa83c9d1dc17dd",
+      "leading_utf8": "<|startoftext|>",
+      "remaining_bytes_equal": true
+    },
+    {
+      "condition": "deferred-initial",
+      "native_bytes": 1780,
+      "offline_bytes": 1765,
+      "native_sha256": "6a4672fd99170d4c4498d8a163e02068f84c7988ee4b35005a34dcf8ec544c63",
+      "offline_sha256": "34876cd8041838036cdd46a03fced69f8fbe8cbf764a89376f93ca8c4d94e92a",
+      "leading_utf8": "<|startoftext|>",
+      "remaining_bytes_equal": true
+    },
+    {
+      "condition": "deferred-reference",
+      "native_bytes": 2281,
+      "offline_bytes": 2266,
+      "native_sha256": "e68d955edbe6a9c979a145a9df4b9342867d75012d440a954586763fa466eeb0",
+      "offline_sha256": "16cde58f5c536a338645706a0e71fd7368fbb8474dd70e686cb375ac7dba1994",
+      "leading_utf8": "<|startoftext|>",
+      "remaining_bytes_equal": true
+    },
+    {
+      "condition": "deferred-text-only",
+      "native_bytes": 2015,
+      "offline_bytes": 2000,
+      "native_sha256": "b6e1316975d223747fd2c91975418ce79cd8047ea40dee5bd33539804f4376d5",
+      "offline_sha256": "aebe71f62f72774ee576aebb077b54e7b84a8cb18ce7c3253ddac6e838a31323",
+      "leading_utf8": "<|startoftext|>",
+      "remaining_bytes_equal": true
+    }
+  ]
+}

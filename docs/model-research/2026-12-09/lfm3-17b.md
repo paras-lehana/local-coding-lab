@@ -1,6 +1,6 @@
 # LiquidAI LFM3-1.7B
 
-**Disposition.** The Q4_K_M transfer is complete. The installer verified the **1,099,627,808-byte** file against its pinned SHA-256. Bounded range reads verified the embedded template and the declared 262,144-token capacity. The first native CPU trial waits for the running DeepSeek sequence. [Verified transfer](../../../reports/2026-12-10-lfm3-q4-transfer-verified.json) · [Publisher card](https://huggingface.co/LiquidAI/LFM3-1.7B/tree/f382538cba9c99c6706a608e91c567c7b530b751) · [Official GGUFs](https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/tree/cd0c74c575b5c416f3011b5b4c298077f26ca8c2)
+**Disposition.** The Q4_K_M transfer is complete. The installer verified the **1,099,627,808-byte** file against its pinned SHA-256. Bounded range reads verified the embedded template and the declared 262,144-token capacity. The first CPU trial completed with two exact greetings. The 8K file workflow remains queued. [Verified transfer](../../../reports/2026-12-10-lfm3-q4-transfer-verified.json) · [Publisher card](https://huggingface.co/LiquidAI/LFM3-1.7B/tree/f382538cba9c99c6706a608e91c567c7b530b751) · [Official GGUFs](https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/tree/cd0c74c575b5c416f3011b5b4c298077f26ca8c2)
 
 The 10 December disk check found a **53.48 MB** shortfall against the transfer size plus the existing 12.5 GiB reserve. Verified **122.50 MB** of private generated benchmark copies with unchanged counterparts in the published checkout. At the next idle transfer window the launcher can release only enough reviewed duplicates to pass the existing threshold. It rechecks capacity before touching the previously reviewed Dhir build cache. No files were removed in this check. [Exact duplicate review](../../../reports/2026-12-10-lfm3-published-preview-space-review.json)
 
@@ -20,6 +20,18 @@ LiquidAI documents 13 short-convolution layers, five local-attention layers and 
 | Q8_0 | 1,846,238,496 | `8f6b24182258205e9e01e21f1f24a1f208c1e8115578825d202ce39976af20b6` |
 
 The installed b13016 source includes the `lfm3` architecture. Test native loading and the actual chat template before drawing any compatibility conclusion. A separate NVFP4 file belongs to the publisher's NVFP4 variant. Ampere lacks the Blackwell FP4 path highlighted by the publisher, so Q4_K_M is the first comparison. The LFM Open License v1.0 governs the release. [Runtime source](https://github.com/ggml-org/llama.cpp/blob/fac2b1567e5ad734819fb2d30287d7e64721255d/src/llama-arch.cpp#L2424-L2428) · [Quantization notes](https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF#nvfp4-gguf)
+
+## First Windows CPU result
+
+The official Q4 model loaded in **4.27 s** on b13016 with four CPU threads, Flash Attention on and one 2K f16 CPU slot. Startup allocated **24 MiB global KV, 5 MiB sliding-window KV and 0.61 MiB recurrent state**. Peak working set was **1.16 GiB**, peak private commit was **0.18 GiB** and minimum sampled available RAM was **10.73 GiB**. The Job closed normally. [Native command and qualification](../../../reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json)
+
+| Request | Input/output tokens | Wire time | Result |
+|---|---:|---:|---|
+| Greeting, thinking off | 20/3 | 0.406 s | Exact `READY` with no parsed reasoning. |
+| Greeting, thinking on | 19/76 | 4.297 s | Exact `READY` after reasoning. |
+| Hindi path, publisher sampling and thinking off | 53/512 | 27.313 s | The path appeared inside a longer fenced reply that reached the output limit. |
+
+The native renderer saved **125** first-turn tokens with the three-tool deferred configuration. The deferred follow-up took **503** tokens after a typed tool reference. All four native renders exactly match their offline forms after the native `<|startoftext|>` marker. The extra search turn still has a cost, especially for small tool catalogs. Four queued 8K retrieval conditions will measure actual tool decisions and grounded answers. [Native render comparison](../../../reports/2026-12-10-lfm3-native-render-prefix-diff.json)
 
 ## KV allocation estimates
 
@@ -43,7 +55,7 @@ The size sweep added only unused synthetic schemas. At **16 tools**, the eager f
 
 The b13016 CPU tokenizer counted the same renders from the exact GGUF vocabulary, with no weight tensors loaded. At **3 tools**, eager used 523 initial tokens and the two deferred prompts used 900 tokens combined. At **8 tools**, eager used 903 tokens and the two deferred prompts still used 900. At **16 tools**, eager used 1,511 tokens, against 900 deferred. With six canned file returns, the final-turn prompts were 1,587 and 1,566 tokens for eager and deferred at three tools and 2,575 and 1,566 at 16 tools. All four reserved 1,024 output tokens within the planned 8K slot. The forced transcript established capacity and framing. Live search generation, long-turn cache reuse and accuracy still need measurement. [Exact token counts and request hashes](../../../reports/2026-12-09-lfm3-17b-deferred-tool-token-counts.json)
 
-The queued first CPU run measures the four prompts through the owned server's template and tokenization endpoints. For the model-choice comparison, hold the file fixture, tool catalog, sampling, native context and deadlines constant. Compare eager tools with deferred tools on real file retrieval. Score the final facts and exact read receipts, and measure the search turn cost, total input and cached tokens, first visible text and total completion time. The stable system prefix only creates an opportunity for caching. Native cached-token counts determine whether the server used it.
+The first CPU run measured the four prompts through the owned server's template and tokenization endpoints. For the model-choice comparison, hold the file fixture, tool catalog, sampling, native context and deadlines constant. Compare eager tools with deferred tools on real file retrieval. Score the final facts and exact read receipts, and measure the search turn cost, total input and cached tokens, first visible text and total completion time. The stable system prefix only creates an opportunity for caching. Native cached-token counts determine whether the server used it.
 
 Queued the four full retrieval arms behind the already-owned Qwen4 context jobs. Each arm has a 1,200-second ceiling, one 8K slot, seed 73 and the same output allowance and source fixture. The 3-tool pair starts eager and the 16-tool pair starts deferred. Only the catalog loading flags differ within a pair. A deferred read requires a successful tool search. The harness only reads exact frozen inputs, and unavailable paths or unsupported tools return errors as evidence. Mock transport tests verified request construction before queueing.
 
@@ -54,4 +66,4 @@ The offline grader waits for the closed retrieval Job. It requires the exact too
 3. Measure cold, unchanged, edited and omitted-history cases as actual input grows. Check native cache occupancy, resident working set and recurrent state. Compare the same task with ordinary eager tool schemas and with deferred tools if the installed template and client support both.
 4. Rotate through the verified QAD and higher quants with the same prompts and profiling after the baseline's report. A held-out user task and seeds 74 and 75 determine whether useful accuracy survives.
 
-Vision, audio and image output are inapplicable to this text checkpoint. The LFM3 family lists other checkpoints for those modalities. Native, file, coding, occupied-context, precision, editor and held-out trials here are pending.
+Vision, audio and image output are inapplicable to this text checkpoint. The LFM3 family lists other checkpoints for those modalities. The native short-response screen is complete. File, coding, occupied-context, higher-precision, editor and held-out trials remain pending.
