@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · close the bounded TypeScript request and advance to SQL.** The 6 GiB Qwen2.5-Coder-14B condition reached 1,200 s with no final. Preserved the original stream, reviewed the visible null-handling and validation errors, and sampled Windows memory counters during decoding. Prepared a matched 8.5 GiB replay of the completed two-file case. The owned slot released and started SQL. [TypeScript and residency evidence](../reports/2026-12-10-qwen25-coder14-ws6-typescript-cutoff-and-memory.json)
+
 **10 December · verify Bolt E4B architecture and template.** Checked the pinned text GGUF header, separate projector and bounded draft fields. Rendered both template controls and the read tool offline. The b13016 helper supplied thinking on, which makes explicit client settings important for the first native test. No model reply or media result was collected. [Bolt E4B preflight](../reports/2026-12-10-nemotron-bolt-e4b-gguf-preflight.json)
 
 **10 December · verify LFM3 transfer space recovery.** Compared 251 generated private copies to their exact published table and ledger counterparts. The pool totals 122.50 MB, against a measured shortfall of 53.48 MB. The idle transfer worker now prefers these copies and keeps the reviewed build-cache fallback. Six simulated acquisition branches and a PowerShell pin-refusal test passed. No deletion happened during inference. [Space review](../reports/2026-12-10-lfm3-published-preview-space-review.json)

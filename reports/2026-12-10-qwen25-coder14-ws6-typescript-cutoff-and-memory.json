@@ -1,0 +1,155 @@
+{
+  "schema": "qwen25-coder14-bounded-typescript-and-windows-memory-v1",
+  "model": "Qwen2.5-Coder-14B-Instruct Q4_K_M",
+  "case": "ts_validation",
+  "profile": {
+    "setup_report": "reports/2026-12-09-qwen25-coder14-q4-cpu-ws6-live-residency.json",
+    "sha256": "8dcd1a5ef55833c547694018499a25f794a299333a2f3926b38a5d0eb60676ed",
+    "cpu_working_set_ceiling_gib": 6,
+    "cpu_kv_precision": "q8_0",
+    "slot_context_tokens": 4096
+  },
+  "delivery": {
+    "status": "incomplete",
+    "finish": null,
+    "error": "whole_prompt_deadline",
+    "whole_seconds": 1200.015999999996,
+    "budget": 1200,
+    "render_tokens": 202,
+    "usage": {},
+    "native_timings": null,
+    "first_visible_seconds": null,
+    "wire_sha256": "7c5a21a4b280d56f20ecda92b44932754ab20a7da1a38306d2b82a78301db6c0",
+    "response_sha256": null,
+    "raw_code_grade": null
+  },
+  "render": {
+    "sha256": "1ffbfc39208c81ac2349748f1295d4952e08a1dd57cb4f721f11729b150122e8",
+    "detail": {
+      "tokens": 202,
+      "sha256": "3b59cbbedf36f2fb242afe7e6eff3ecd243750e09436c71ecc28e1c717976ebd"
+    }
+  },
+  "observed_partial": {
+    "event_receipt_sha256": "c445371d0a84a5fdf3cfc4809c67c1be3171a154ef556a136c01cdde727be95c",
+    "event_count": 281,
+    "content_fragments": 280,
+    "first_content_seconds": 63.81300000000192,
+    "last_content_seconds": 1199.0319999999992,
+    "visible_prefix_sha256": "c43b6e669c2ea1f23fd7dabc6696deb691f97a1a0a85e53716f5df707224f696",
+    "final_or_usage_event_received": false,
+    "native_task": 205,
+    "last_native_decode_count": 281,
+    "last_native_log_tokens_per_second": 0.25,
+    "native_release_seen": true,
+    "reviewed_findings": [
+      "The visible prefix starts with a Markdown fence despite the raw-source request.",
+      "The visible function treats null as a missing field, contrary to the task.",
+      "The caller fails to add errors for invalid fields returned by the helper. It only handles an excessive page size if both helper results are successful."
+    ],
+    "strict_compilation_run": false,
+    "behavior_grade": null
+  },
+  "memory_observations": {
+    "process_and_listener_ownership_checked": true,
+    "raw_sample_receipt_sha256": "64fc7f21ec0a61d534469f5c801f1f449956145d73cecedbdf02800c6200730a",
+    "samples": [
+      {
+        "before_utc": "2026-12-09T18:43:59.8710553+00:00",
+        "after_utc": "2026-12-09T18:44:03.5524443+00:00",
+        "pid": 56988,
+        "slot": 0,
+        "native_task": 205,
+        "processing": true,
+        "decoded": 252,
+        "process_working_set": 6442459136,
+        "process_private_working_set": 47935488,
+        "process_private_bytes": 617107456,
+        "process_page_faults_per_second": 513694,
+        "process_io_read_bytes_per_second": 0,
+        "system_available_bytes": 9405239296,
+        "system_page_reads_per_second": 607,
+        "system_pages_input_per_second": 14266,
+        "system_standby_normal": 7931289600,
+        "system_standby_reserve": 826380288,
+        "system_standby_core": 123912192,
+        "e_read_bytes_per_second": 0,
+        "e_reads_per_second": 0
+      },
+      {
+        "before_utc": "2026-12-09T18:44:18.5869086+00:00",
+        "after_utc": "2026-12-09T18:44:19.8670151+00:00",
+        "pid": 56988,
+        "slot": 0,
+        "native_task": 205,
+        "processing": true,
+        "decoded": 257,
+        "process_working_set": 6442348544,
+        "process_private_working_set": 52285440,
+        "process_private_bytes": 617111552,
+        "process_page_faults_per_second": 495268,
+        "process_io_read_bytes_per_second": 0,
+        "system_available_bytes": 8471674880,
+        "system_page_reads_per_second": 946,
+        "system_pages_input_per_second": 17239,
+        "system_standby_normal": 8121507840,
+        "system_standby_reserve": 201871360,
+        "system_standby_core": 124051456,
+        "e_read_bytes_per_second": 0,
+        "e_reads_per_second": 0
+      },
+      {
+        "before_utc": "2026-12-09T18:44:34.8784349+00:00",
+        "after_utc": "2026-12-09T18:44:36.1889729+00:00",
+        "pid": 56988,
+        "slot": 0,
+        "native_task": 205,
+        "processing": true,
+        "decoded": 261,
+        "process_working_set": 6442278912,
+        "process_private_working_set": 4562944,
+        "process_private_bytes": 617111552,
+        "process_page_faults_per_second": 484588,
+        "process_io_read_bytes_per_second": 0,
+        "system_available_bytes": 7836299264,
+        "system_page_reads_per_second": 1153,
+        "system_pages_input_per_second": 20094,
+        "system_standby_normal": 7702380544,
+        "system_standby_reserve": 0,
+        "system_standby_core": 124121088,
+        "e_read_bytes_per_second": 0,
+        "e_reads_per_second": 0
+      }
+    ],
+    "scope": "Three sequential Windows CIM process, host memory and E logical-volume samples during generation. The counters use different sampling windows.",
+    "interpretation": "The working set stayed near the job ceiling while the process reported about 485,000 to 514,000 page faults per second. The process counter includes faults resolved in memory. The host also reported disk-backed page-ins, and E registered zero sampled logical-volume reads. These observations do not attribute the host page-ins to this process or determine the cause of its decode rate.",
+    "working_set_reference": "https://learn.microsoft.com/en-us/windows/win32/memory/working-set",
+    "system_hard_fault_reference": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/how-to-determine-the-appropriate-page-file-size-for-64-bit-versions-of-windows"
+  },
+  "matched_follow_up": {
+    "baseline_report": "reports/2026-12-09-qwen25-coder14-q4-cpu-ws6-multi-file-source-review.json",
+    "baseline_report_sha256": "44873fe29b5723cc4b1bc0c43369f5de158b439446ce68a37a59ae2321ec64af",
+    "same_native_command": true,
+    "replay_cases": [
+      "greeting",
+      "multi_file"
+    ],
+    "requested_working_set_ceiling_gib": 8.5,
+    "existing_available_ram_floor_gib": 12.5,
+    "existing_commit_headroom_floor_gib": 12,
+    "receiver_checks": [
+      "exact payload and deadline",
+      "matching native render hash and token count"
+    ],
+    "private_runner_sha256": "3a140378209a4fe733855e83dfa9b75359d99a3bba2a66408a0d8af55450fc8b",
+    "five_local_placement_checks_passed": true,
+    "status": "prepared, not started"
+  },
+  "successor": {
+    "case": "sql_report",
+    "native_task": 512,
+    "prompt_tokens": 215,
+    "started_after_previous_slot_released": true,
+    "score": null
+  }
+}
