@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · verify the live coding request and prepare further controls.** Confirmed DeepSeek's active slot, pinned a native render comparison for the Hindi literal and verified exact binary duplicates without changing installed files. [Matched request preflight](../reports/2026-12-10-deepseek-hindi-budget-cue-preflight.json) · [Exact duplicate review](../reports/2026-12-10-bolt-e4b-runtime-duplicate-storage-review.json)
+
 **10 December · verify native model progress and the next handoff.** Reconciled DeepSeek's two greeting outcomes, added the newly observed identity, and checked that LFM3 can follow a terminal, cleanly closed prior Job. Preserved the Python coding attempt seals in the shared table. [First visible DeepSeek reply](../reports/2026-12-10-deepseek-14b-ws8p5-visible-greeting.json) · [Updated table](../reports/2026-12-10-experiment-tables-coder14-frozen-python-v1/index.md)
 
 **10 December · verify the last coding response and resume model rotation.** Reconciled the exact TTL/LRU answer and closed collection, checked why the owned Continue retry sent nothing, and queued a visibility-gated retry. Confirmed LFM3's exact transfer and the next live DeepSeek request. [Collection](../reports/2026-12-10-qwen25-coder14-ws8p5-python-b-and-full12-collection.json) · [Editor evidence](../reports/2026-12-10-qwen4-continue-frame-admission-stop.json)

@@ -1,0 +1,78 @@
+{
+  "schema": "bolt-e4b-verified-runtime-duplicate-capacity-v1",
+  "model": "NVIDIA Nemotron 3.5 Bolt E4B",
+  "volume": "E:",
+  "filesystem": "NTFS",
+  "inventory_sha256": "f952cb5ecb9387b96ef049dc4b0a8782a83e3657810844db1f75319bdd73543d",
+  "duplicate_groups": 9,
+  "logical_duplicate_bytes_upper_bound": 4023817440,
+  "free_bytes": 13661323264,
+  "weight_bytes": 6180446624,
+  "reserve_bytes": 13421772800,
+  "transfer_threshold_bytes": 19602219424,
+  "unmet_bytes_even_at_duplicate_upper_bound": 1917078720,
+  "verified_binaries": [
+    {
+      "filename": "cublas64_12.dll",
+      "file_bytes": 100033536,
+      "sha256": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c",
+      "copies": 5
+    },
+    {
+      "filename": "cublas64_13.dll",
+      "file_bytes": 51776624,
+      "sha256": "b5846446f2a151ca24b74b8113d4ca32c52105ad89d4c2f1bc56a4ccffa9ea61",
+      "copies": 2
+    },
+    {
+      "filename": "cublaslt64_12.dll",
+      "file_bytes": 473551360,
+      "sha256": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+      "copies": 5
+    },
+    {
+      "filename": "cublaslt64_13.dll",
+      "file_bytes": 478140016,
+      "sha256": "680561bdc5d8a8c921e9ae974e6b60a6608c9d9fca8c0fd125e9da08c5c33ff1",
+      "copies": 2
+    },
+    {
+      "filename": "ggml-cuda.dll",
+      "file_bytes": 572298240,
+      "sha256": "b4b6ca3820bad0f08eb67eb308e86b4f40acaf8e240c75e4336ade6ff57dd01e",
+      "copies": 2
+    },
+    {
+      "filename": "ggml-cuda.dll",
+      "file_bytes": 577741824,
+      "sha256": "2a236ec493a338827e09bc9960a0f2659a8d26a7f6df5ee3bddcc5537dac39c0",
+      "copies": 2
+    },
+    {
+      "filename": "llama-connect.exe",
+      "file_bytes": 11473920,
+      "sha256": "9f2bdd778f96971995a80add8d6b2478c156f799933337a19dbf80cdaad21b1d",
+      "copies": 2
+    },
+    {
+      "filename": "llama-server-impl.dll",
+      "file_bytes": 9231872,
+      "sha256": "17e98b38dd5ee5290af398d87c346cb9d49cca313ba919409ab32e6128b87ed7",
+      "copies": 2
+    },
+    {
+      "filename": "llama-server-impl.dll",
+      "file_bytes": 9605120,
+      "sha256": "d0966b37e2042a6a5ab94cb9fa13e500c0ce404668dd5ec318ac93d937c07358",
+      "copies": 4
+    }
+  ],
+  "ntfs_disposable_control": {
+    "hardlink_shared_file_id": true,
+    "in_place_write_changed_both_names": true,
+    "atomic_replacement_kept_prior_alias_bytes": true
+  },
+  "files_changed_outside_disposable_control": 0,
+  "installed_runtime_files_relinked": 0,
+  "weight_transfer_started": false
+}

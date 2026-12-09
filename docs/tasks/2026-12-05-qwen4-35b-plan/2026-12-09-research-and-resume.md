@@ -10,6 +10,8 @@ The 14B coder completed collection of **12** frozen prompts, with 10 visible ans
 
 ## Status and ranking
 
+DeepSeek's forced reasoning closure shifted deliberation into its visible Hindi answer. A matched follow-up keeps the same native prompt and tests a final-answer cue at the existing cap, at two lower caps and alongside an uncapped control. Bolt's text transfer still needs about 1.92 GB of additional free space even if the verified runtime duplicates could all be reclaimed. [DeepSeek preflight](../../../reports/2026-12-10-deepseek-hindi-budget-cue-preflight.json) · [Bolt storage evidence](../../../reports/2026-12-10-bolt-e4b-runtime-duplicate-storage-review.json)
+
 The latest append brings the ledger to **1,384 configuration rows and 1,236 sealed attempts**, preserving all 1,228 earlier seals. Eight additions record two closed Python groups, including six completed coding deliveries. The isolated grades and the earlier interrupted Continue Agent edit remain open. [Current table](../../../reports/2026-12-10-experiment-tables-coder14-frozen-python-v1/index.md)
 
 The roster now has **39 identities with observed model replies out of 57**, **18 awaiting a qualifying reply** and **zero with all nine expanded checklist areas complete**. DeepSeek-R1-Distill-Qwen-14B entered the observed set after its first visible greeting. LFM3-1.7B and Nemotron Bolt E4B have verified publisher artifact pins. Launcher plans, offline grading, replays and repeated replies add zero new identities. [Roster and configuration history](../../experiment-matrix.md) · [What counts as complete](../../model-reporting.md#3-december-owner-checklist-complete-the-record-then-rotate)

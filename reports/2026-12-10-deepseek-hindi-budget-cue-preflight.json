@@ -1,0 +1,59 @@
+{
+  "schema": "deepseek-native-reasoning-transition-matched-plan-v1",
+  "model": "DeepSeek-R1-Distill-Qwen-14B Q4_K_M",
+  "runtime_source_commit": "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
+  "original_hindi_attempt_report": "reports/2026-12-10-deepseek-14b-ws8p5-hindi-output-limited.json",
+  "original_hindi_attempt_sha256": "fc861d98e021a1f164d443bbb49df81ec42dabb1965004512d7ad10771d3cf49",
+  "same_command_prior_8p5_pin": "7e12957a73fec643e484798df52ab27f07e8d6b55509ec36c45be83b883074de",
+  "scope_runner_sha256": "7b7099881ab9757fa15eef0f9a982ab13ef611ccb910d57f7aeced5a87e9a402",
+  "cue": "\nI am done reasoning. I will now give only the answer in the exact form the user requested.\n",
+  "non_special_cue_tokens": 21,
+  "rendered_cases": {
+    "same-budget-with-cue": {
+      "modified_keys": [
+        "reasoning_budget_message"
+      ],
+      "requested_budget": 256,
+      "actual_prefix_sha256": "d392b677fbee2c506063b2b96763042812eed63b6f92a28fb40662e5b1946a68",
+      "actual_prefix_tokens": 80,
+      "native_completion_sent": false
+    },
+    "budget64-with-cue": {
+      "modified_keys": [
+        "reasoning_budget_message",
+        "reasoning_budget_tokens"
+      ],
+      "requested_budget": 64,
+      "actual_prefix_sha256": "d392b677fbee2c506063b2b96763042812eed63b6f92a28fb40662e5b1946a68",
+      "actual_prefix_tokens": 80,
+      "native_completion_sent": false
+    },
+    "budget0-with-cue": {
+      "modified_keys": [
+        "reasoning_budget_message",
+        "reasoning_budget_tokens"
+      ],
+      "requested_budget": 0,
+      "actual_prefix_sha256": "d392b677fbee2c506063b2b96763042812eed63b6f92a28fb40662e5b1946a68",
+      "actual_prefix_tokens": 80,
+      "native_completion_sent": false
+    },
+    "publisher-uncapped": {
+      "modified_keys": [
+        "reasoning_budget_tokens"
+      ],
+      "requested_budget": null,
+      "actual_prefix_sha256": "d392b677fbee2c506063b2b96763042812eed63b6f92a28fb40662e5b1946a68",
+      "actual_prefix_tokens": 80,
+      "native_completion_sent": false
+    }
+  },
+  "total_output_allowance": 640,
+  "deadline_seconds": 600,
+  "seed": 73,
+  "temperature": 0.6,
+  "required_working_set_gib": 8.5,
+  "queue_observation": "waiting-for-owned-editor-retry",
+  "independent_8p5_admission_refusal_tested": true,
+  "inference_from_these_arms_observed": false
+}

@@ -30,6 +30,8 @@ The stock assistant-continuation variants inserted extra thinking tags, so neith
 
 **10 December · Hindi literal.** At **8.5 GiB** the sampler exhausted the 256-token reasoning allowance and forced the transition into visible output. The visible text continued discussing alternatives and included the exact path within a longer passage. It exhausted the **640-token** total limit in **302.17 s** without a completed exact answer. The Job closed cleanly and the TTL/LRU case started. [Hindi output-limit receipt](../../../reports/2026-12-10-deepseek-14b-ws8p5-hindi-output-limited.json)
 
+The follow-up keeps the same **80-token** Hindi render, sampling, output allowance and **8.5 GiB** ceiling. Its first arm adds only a short cue to switch to the requested final-answer format when the reasoning budget is exhausted. Further arms try the same cue at 64 and zero reasoning tokens, plus the uncapped publisher control. The owned server rendered all four to the same initial tokens. The cue adds 21 tokens before the forced closing tag if the sampler invokes it. These are queued completion tests. [Wire and render preflight](../../../reports/2026-12-10-deepseek-hindi-budget-cue-preflight.json) · [Pinned runtime sampler schema](https://github.com/ggml-org/llama.cpp/blob/4231b23dc2c46661d01157aac5245bdcf03ce4b1/tools/server/server-schema.cpp#L367-L380)
+
 ## Checklist
 
 | Area | Status |

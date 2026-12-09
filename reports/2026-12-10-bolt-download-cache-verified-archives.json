@@ -1,0 +1,79 @@
+{
+  "schema": "bolt-pinned-archive-space-review-v1",
+  "archive_count": 10,
+  "reviewed_download_cache_logical_bytes": 1967340123,
+  "download_cache_manifest_sha256": "068eb2365af253c226e04021239cde325713fe73fd7af8295c5a15a59a1cd6c5",
+  "pins": [
+    {
+      "path": "cuda-13.5.0/cccl-windows-x86_64-13.3.5.0.6-archive.zip",
+      "bytes": 4220625,
+      "sha256": "33b31a28db58aff9bd0a60a53e8424086b65da0684dade8f3c81ff2ff6f6a563",
+      "url": "https://developer.download.nvidia.com/compute/cuda/redist/cccl/windows-x86_64/cccl-windows-x86_64-13.3.5.0.6-archive.zip"
+    },
+    {
+      "path": "cuda-13.5.0/cuda_crt-windows-x86_64-13.5.37-archive.zip",
+      "bytes": 176318,
+      "sha256": "acf9730a9731f08fab5719684ed3e64f16cb592571c700bfa342fe32d3ca2047",
+      "url": "https://developer.download.nvidia.com/compute/cuda/redist/cuda_crt/windows-x86_64/cuda_crt-windows-x86_64-13.5.37-archive.zip"
+    },
+    {
+      "path": "cuda-13.5.0/cuda_cudart-windows-x86_64-13.5.37-archive.zip",
+      "bytes": 2742330,
+      "sha256": "ef9747b13bd2c2c199a5f2756b56c94d0b5acf04556ce95ef4649122ee9b752a",
+      "url": "https://developer.download.nvidia.com/compute/cuda/redist/cuda_cudart/windows-x86_64/cuda_cudart-windows-x86_64-13.5.37-archive.zip"
+    },
+    {
+      "path": "cuda-13.5.0/cuda_nvcc-windows-x86_64-13.5.37-archive.zip",
+      "bytes": 34186683,
+      "sha256": "daf9ea2304917ea6426be5fbe0e86c34cccc07c4f593cbc9070da54a8f7f4b27",
+      "url": "https://developer.download.nvidia.com/compute/cuda/redist/cuda_nvcc/windows-x86_64/cuda_nvcc-windows-x86_64-13.5.37-archive.zip"
+    },
+    {
+      "path": "cuda-13.5.0/libcublas-windows-x86_64-13.10.0.20-archive.zip",
+      "bytes": 426404439,
+      "sha256": "468d90ff5680fd08fd9130e6e443c6e0c934f2f98b6ae4189960b9d9039e8969",
+      "url": "https://developer.download.nvidia.com/compute/cuda/redist/libcublas/windows-x86_64/libcublas-windows-x86_64-13.10.0.20-archive.zip"
+    },
+    {
+      "path": "cuda-13.5.0/libnvvm-windows-x86_64-13.5.37-archive.zip",
+      "bytes": 62714896,
+      "sha256": "0cb16fa041acd156b3654b66f182f65373a4ebfd4c2353ce7303f4d1b1eb88b2",
+      "url": "https://developer.download.nvidia.com/compute/cuda/redist/libnvvm/windows-x86_64/libnvvm-windows-x86_64-13.5.37-archive.zip"
+    },
+    {
+      "path": "b13016-cuda124-qwen4/llama-b13016-bin-win-cuda-12.4-x64.zip",
+      "bytes": 375832757,
+      "sha256": "3fb8b03b561a9d03d70d824d34d0931977c910a1dceeebd336b707d93f1d44de",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13016/llama-b13016-bin-win-cuda-12.4-x64.zip"
+    },
+    {
+      "path": "b13016-cuda124-qwen4/cudart-llama-bin-win-cuda-12.4-x64.zip",
+      "bytes": 391443627,
+      "sha256": "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13016/cudart-llama-bin-win-cuda-12.4-x64.zip"
+    },
+    {
+      "path": "prism-b12303-ba8becb-cuda124/llama-prism-b12303-ba8becb-bin-win-cuda-12.4-x64.zip",
+      "bytes": 354978850,
+      "sha256": "bdb165beaef64b4361acf64e52e68c5f1d642e20d101aa49a88fcce57fa13151",
+      "url": "https://github.com/PrismML-Eng/llama.cpp/releases/download/prism-b12303-ba8becb/llama-prism-b12303-ba8becb-bin-win-cuda-12.4-x64.zip"
+    },
+    {
+      "path": "llama-prism-b10787-73bfe6c-bin-win-cuda-12.4-x64.zip",
+      "bytes": 314639598,
+      "sha256": "64ca6810aae0e6bbb28d22f888bd009b9bdd0c24c5af8a6a7490b3eaf75ccd57",
+      "url": "https://github.com/PrismML-Eng/llama.cpp/releases/download/prism-b10787-73bfe6c/llama-prism-b10787-73bfe6c-bin-win-cuda-12.4-x64.zip"
+    }
+  ],
+  "current_free_bytes": 13667475456,
+  "bolt_text_transfer_threshold": 19602219424,
+  "unmet_bytes_if_only_archives_reclaimed": 3967403845,
+  "unchanged_runtime_duplicate_report": "reports/2026-12-10-bolt-e4b-runtime-duplicate-storage-review.json",
+  "theoretical_combined_logical_bytes": 5991157563,
+  "theoretical_combined_margin": 56413595,
+  "idle_archive_cleanup_prepared": true,
+  "idle_archive_cleanup_applied": false,
+  "temporary_control": "Exact synthetic ZIP candidates unlinked inside an isolated temporary folder. Wrong digest and path traversal both refused before any unlink.",
+  "runtime_dedup_applied": false,
+  "model_weight_transfer_started": false
+}
