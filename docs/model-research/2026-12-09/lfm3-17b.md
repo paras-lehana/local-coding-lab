@@ -4,6 +4,8 @@
 
 The 10 December disk check found a **53.48 MB** shortfall against the transfer size plus the existing 12.5 GiB reserve. Verified **122.50 MB** of private generated benchmark copies with unchanged counterparts in the published checkout. At the next idle transfer window the launcher can release only enough reviewed duplicates to pass the existing threshold. It rechecks capacity before touching the previously reviewed Dhir build cache. No files were removed in this check. [Exact duplicate review](../../../reports/2026-12-10-lfm3-published-preview-space-review.json)
 
+The next table publication added **41.40 MB** of exact private copies and increased the current transfer shortfall to **134.85 MB**. The expanded plan verifies **335 files totaling 163.90 MB** against their published versions. The launcher now uses the larger plan during the idle interval and remeasures free bytes before transfer. The plan was checked without removing files. [Expanded space review](../../../reports/2026-12-10-lfm3-expanded-preview-space-review.json)
+
 LiquidAI documents 13 short-convolution layers, five local-attention layers and six global-attention layers, and includes Hindi among 16 languages. This 256K text checkpoint targets tools and structured output. The publisher cautions against complex coding agents at this size. On this PC it earns a place only if it can reliably route to exact files, abstain on absent evidence and preserve paths. Use the same frozen coding and saved edit as a boundary check. [Model details and caveats](https://huggingface.co/LiquidAI/LFM3-1.7B#model-details)
 
 | Precision variant | Exact bytes | Expected SHA-256 |

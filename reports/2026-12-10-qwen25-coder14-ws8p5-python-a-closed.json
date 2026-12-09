@@ -1,0 +1,261 @@
+{
+  "schema": "qwen25-coder14-ws8p5-python-a-v1",
+  "model": "Qwen2.5-Coder-14B-Instruct Q4_K_M",
+  "working_set_cap_gib": 8.5,
+  "native_receipt_sha256": "4fad9466c48602fa1d472c485cc4505fb2173ddb578dc8403d512bd4f7e2dfe8",
+  "event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703",
+  "closed_job": true,
+  "command_sha256": "23ab8f9523b37fa3b4278ae412868fb7b2d9868f6f4d253e32bf1e31b0bf15a8",
+  "collector_result_sha256": "1cfc0b861eecd94487039d0f4474e3c536a949d66a7f7d217baa2c97fc5972ca",
+  "existing_case_reports": {
+    "dag": {
+      "path": "reports/2026-12-10-qwen25-coder14-ws8p5-dag-source-review.json",
+      "sha256": "d862685c3062bd4154632157ca5cc05937d2e68f766a0e68f26c5e4ffc042bff"
+    },
+    "schedule": {
+      "path": "reports/2026-12-10-qwen25-coder14-ws8p5-schedule-source-review.json",
+      "sha256": "1f2d8eeae4c2958f11f3e6c77dbed46d402041cb9ae0cc5cbac5aec4b1d03fbe"
+    }
+  },
+  "cases": {
+    "greeting": {
+      "delivery": {
+        "status": "complete",
+        "finish": "stop",
+        "error": null,
+        "whole_seconds": 6.422000000005937,
+        "budget": 120,
+        "render_tokens": 36,
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 36,
+          "total_tokens": 38,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 36,
+          "prompt_ms": 5589.129,
+          "prompt_per_token_ms": 155.25358333333332,
+          "prompt_per_second": 6.441075165736915,
+          "predicted_n": 2,
+          "predicted_ms": 475.297,
+          "predicted_per_token_ms": 475.297,
+          "predicted_per_second": 2.1039476369512116
+        },
+        "first_visible_seconds": 5.64100000000326,
+        "wire_sha256": "e13e0ae0a8d490e876292916dc4802b141eb2cab4a942d0da914f0c9d64a24f8",
+        "response_sha256": "ebf089acd96bdaad7c75f775ac379937c07f5b7b654aa39fb34e46c401a358c0",
+        "raw_code_grade": null,
+        "exact_ready": true
+      },
+      "render": {
+        "tokens": 36,
+        "sha256": "9e02c4f8646e69e4c44cb3022baf2001974b201da14280135bd083fab795e405"
+      },
+      "sampling": {
+        "seed": 73,
+        "temperature": 0,
+        "max_tokens": 96,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0,
+        "stream": true,
+        "cache_prompt": false
+      },
+      "visible_final_sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526",
+      "final_starts_with_markdown_fence": false,
+      "partial_stream": null,
+      "behavior_grade": null
+    },
+    "dag": {
+      "delivery": {
+        "status": "complete",
+        "finish": "stop",
+        "error": null,
+        "whole_seconds": 160.03100000000268,
+        "budget": 1200,
+        "render_tokens": 115,
+        "usage": {
+          "completion_tokens": 304,
+          "prompt_tokens": 115,
+          "total_tokens": 419,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 115,
+          "prompt_ms": 17444.149,
+          "prompt_per_token_ms": 151.68825217391304,
+          "prompt_per_second": 6.592468339957426,
+          "predicted_n": 304,
+          "predicted_ms": 142245.087,
+          "predicted_per_token_ms": 469.45573267326733,
+          "predicted_per_second": 2.130126293922545
+        },
+        "first_visible_seconds": 17.48399999999674,
+        "wire_sha256": "9cdcabe081957b88553c381a199c3916172bf2e701760d47a60b43122a68b2c6",
+        "response_sha256": "af180694da33b70727ac0c22d6316d8ec9888c8fd034c34a56a9e41e8b08964d",
+        "raw_code_grade": null
+      },
+      "render": {
+        "tokens": 115,
+        "sha256": "4e9b04ca1fc528413cb7715afe282504c9b53f484f2088030450d9cbf05c7b1a"
+      },
+      "sampling": {
+        "seed": 73,
+        "temperature": 0,
+        "max_tokens": 3072,
+        "top_k": 20,
+        "top_p": 0.95,
+        "min_p": 0,
+        "stream": true,
+        "cache_prompt": false
+      },
+      "visible_final_sha256": "8b92db08b04bc1c286d0d99c0d151ca22962adafafcab88ad83d57c1253c733b",
+      "final_starts_with_markdown_fence": true,
+      "partial_stream": null,
+      "behavior_grade": null,
+      "source_review": {
+        "raw_source_format_pass": false,
+        "source_sha256": "5742ffd8660035a16726958fb690caa265b9b4123d8034d06c14c346215bb385",
+        "selection": {
+          "kind": "fence",
+          "index": 0
+        },
+        "isolated_behavior_grade": null
+      }
+    },
+    "schedule": {
+      "delivery": {
+        "status": "complete",
+        "finish": "stop",
+        "error": null,
+        "whole_seconds": 138.26499999999942,
+        "budget": 1200,
+        "render_tokens": 125,
+        "usage": {
+          "completion_tokens": 261,
+          "prompt_tokens": 125,
+          "total_tokens": 386,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 125,
+          "prompt_ms": 18933.049,
+          "prompt_per_token_ms": 151.464392,
+          "prompt_per_second": 6.602211825469844,
+          "predicted_n": 261,
+          "predicted_ms": 118977.859,
+          "predicted_per_token_ms": 457.60715,
+          "predicted_per_second": 2.185280540306243
+        },
+        "first_visible_seconds": 18.98399999999674,
+        "wire_sha256": "ca266ce82fae416b016f54e4d34e8d83e09580ef67b88bd074cad049253544fc",
+        "response_sha256": "0bd9ee3da5e0f4ef2d62a79d5ac11ccfae60574b3021691d6c8b62fad90a9a15",
+        "raw_code_grade": null
+      },
+      "render": {
+        "tokens": 125,
+        "sha256": "0f585eb11a548c51cbb7a35337122c76ed22dfa9897778c6bb7504e022236525"
+      },
+      "sampling": {
+        "seed": 73,
+        "temperature": 0,
+        "max_tokens": 3072,
+        "top_k": 20,
+        "top_p": 0.95,
+        "min_p": 0,
+        "stream": true,
+        "cache_prompt": false
+      },
+      "visible_final_sha256": "48bdf3d621af4508c1a2658b78fe1e88f928e2cbfc17043cd4665615b7ec39b5",
+      "final_starts_with_markdown_fence": true,
+      "partial_stream": null,
+      "behavior_grade": null,
+      "source_review": {
+        "raw_source_format_pass": false,
+        "source_sha256": "7fa7c5664a592804de794aeff19772bb0e2325f7ea5959c0d34cdd7098fed47c",
+        "selection": {
+          "kind": "fence",
+          "index": 0
+        },
+        "isolated_behavior_grade": null
+      }
+    },
+    "intervals": {
+      "delivery": {
+        "status": "complete",
+        "finish": "stop",
+        "error": null,
+        "whole_seconds": 154.59300000000076,
+        "budget": 1200,
+        "render_tokens": 113,
+        "usage": {
+          "completion_tokens": 290,
+          "prompt_tokens": 113,
+          "total_tokens": 403,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 113,
+          "prompt_ms": 16673.719,
+          "prompt_per_token_ms": 147.5550353982301,
+          "prompt_per_second": 6.777132324228326,
+          "predicted_n": 290,
+          "predicted_ms": 137567.65,
+          "predicted_per_token_ms": 476.0126297577854,
+          "predicted_per_second": 2.10078459579705
+        },
+        "first_visible_seconds": 16.718999999997322,
+        "wire_sha256": "df019a5d091ef6388108089df13e22d3bee5e8eb33a3cf77e436ec9172b908dd",
+        "response_sha256": "76fef67356ac43d25ec8827969a4fba194abf158a02c8077372890c9eab128ae",
+        "raw_code_grade": null
+      },
+      "render": {
+        "tokens": 113,
+        "sha256": "39bd2e461a49c3af5b871f92784ea1975ac9531d0c4fbe0c95c44b0623cb7556"
+      },
+      "sampling": {
+        "seed": 73,
+        "temperature": 0,
+        "max_tokens": 3072,
+        "top_k": 20,
+        "top_p": 0.95,
+        "min_p": 0,
+        "stream": true,
+        "cache_prompt": false
+      },
+      "visible_final_sha256": "e3002f4d750efc1aa0ec128c6650123e660b2f81163aa07b7f5d912d483748ec",
+      "final_starts_with_markdown_fence": true,
+      "partial_stream": null,
+      "behavior_grade": null,
+      "source_review": {
+        "raw_source_format_pass": false,
+        "source_sha256": "8f06f1e5f186543e8a6d69ae8c8cec6f6fa912c055cb7831175fddb8f831a6fc",
+        "selection": {
+          "kind": "fence",
+          "index": 0
+        },
+        "findings": [
+          "The two original input lists are sorted in place.",
+          "An interior cut changes the base interval to the intersection with that cut. For base [0,10] and cut [3,7], the visible logic returns [3,7] instead of the two remaining fragments.",
+          "The cut index is advanced even if a cut extends beyond the current base island, so the same cut cannot apply to a later island.",
+          "There is no explicit filter for intervals whose start is equal to or greater than their end."
+        ],
+        "isolated_behavior_grade": null
+      }
+    }
+  },
+  "weighted_coding_score": null
+}

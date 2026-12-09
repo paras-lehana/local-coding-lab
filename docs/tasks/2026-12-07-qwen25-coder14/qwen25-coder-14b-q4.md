@@ -43,6 +43,12 @@ The next 8.5 GiB Python group delivered the topological-order answer in **160.03
 
 The scheduling answer took **138.26 s**. It sorts the caller's list in place and scans backward through earlier jobs for every new job. That makes the implementation quadratic on overlapping jobs and violates the no-mutation requirement. The intervals case started next. [Scheduling source review](../../../reports/2026-12-10-qwen25-coder14-ws8p5-schedule-source-review.json)
 
+Interval subtraction finished in **154.59 s**. The code sorts both original lists in place and keeps an interior cut rather than the two surviving fragments. It can consume a cut before reaching another interval that the cut also covers. The three original Python answers are queued for the frozen grader after a verified Job closure. [Closed Python group](../../../reports/2026-12-10-qwen25-coder14-ws8p5-python-a-closed.json)
+
+The next 8.5 GiB Python group delivered the inventory fix in **105.13 s**. Source review found the requested validation, aggregation and two-phase stock update, including the unknown-SKU zero case. The answer uses a fence and still awaits isolated behavior checks. CSV streaming started next. [Inventory review](../../../reports/2026-12-10-qwen25-coder14-ws8p5-inventory-source-review.json)
+
+CSV streaming finished in **160.64 s**. The parser resets quote state between chunks and consumes record terminators without returning them to its caller. It also loses blank records and trailing empty fields. The owned group dispatched its final TTL/LRU question. [CSV review](../../../reports/2026-12-10-qwen25-coder14-ws8p5-csv-source-review.json)
+
 The unchanged TTL/LRU question uses **181 input tokens**. Qwen emits **312 output tokens** in **174.594 s**, averaging **2.13 tok/s** in native decode. Its Python fence fails the requested raw-source format. The unchanged body parses and passes **4/34** isolated checks. It stores expiry in a plain `dict`, then tries `popitem(last=False)` on that dictionary after evicting from the value store. This raises `TypeError` and can leave a stale expiry record. Replacing an existing key can also evict an unrelated entry or preserve the key's old recency. [Original output and frozen grade](../../../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-ttl-lru.json)
 
 ### Fill-in-the-middle completion

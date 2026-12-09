@@ -1,0 +1,62 @@
+{
+  "schema": "qwen25-coder14-inventory-frozen-source-review-v1",
+  "model": "Qwen2.5-Coder-14B-Instruct Q4_K_M",
+  "case": "inventory_fix",
+  "delivery": {
+    "delivery": {
+      "status": "complete",
+      "finish": "stop",
+      "error": null,
+      "whole_seconds": 105.125,
+      "budget": 1200,
+      "render_tokens": 181,
+      "usage": {
+        "completion_tokens": 161,
+        "prompt_tokens": 181,
+        "total_tokens": 342,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 181,
+        "prompt_ms": 28519.348,
+        "prompt_per_token_ms": 157.5654585635359,
+        "prompt_per_second": 6.346568652270732,
+        "predicted_n": 161,
+        "predicted_ms": 76236.13,
+        "predicted_per_token_ms": 476.4758125,
+        "predicted_per_second": 2.0987424204245415
+      },
+      "first_visible_seconds": 28.593999999997322,
+      "wire_sha256": "06f52f6f7e37f644ebf89fd717d551995c9bd59348ce4b0a30aefe6773d2756e",
+      "response_sha256": "74b1511802e7b0ea649b8ae3f375fd246b5ee6064df61f89628ee472ab1c1950",
+      "raw_code_grade": null
+    },
+    "render": {
+      "tokens": 181,
+      "sha256": "55f79e45927f2bf8941ce3b4b64edcf1c8ab918ac172ce8f5a9ecb2c8ec37a42"
+    },
+    "sampling": {
+      "seed": 73,
+      "temperature": 0,
+      "max_tokens": 3072,
+      "top_k": 20,
+      "top_p": 0.95,
+      "min_p": 0,
+      "stream": true,
+      "cache_prompt": false
+    },
+    "visible_final_sha256": "7bae67527daa7c3dfb6d379981aba6273be50ca2159f1850625d3088c9794329",
+    "final_starts_with_markdown_fence": true,
+    "partial_stream": null,
+    "behavior_grade": null
+  },
+  "working_set_cap_gib": 8.5,
+  "strict_raw_source_format_pass": false,
+  "review": "The visible code validates every quantity before checking stock, aggregates repeated SKUs, rejects an unknown SKU even at quantity zero and mutates stock only after all availability checks. Empty requests take the success path. The original fenced format fails source-only delivery.",
+  "isolated_behavior_grade": null,
+  "generated_code_executed": false,
+  "next_case": "csv_stream"
+}

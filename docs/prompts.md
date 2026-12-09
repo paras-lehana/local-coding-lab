@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · track Python correctness and available transfer space.** Bound the completed intervals and inventory responses to their exact prompts. Verified the new table's disposable private copies and the idle transfer's preview-only, fallback and sufficient-space paths. [Inventory](../reports/2026-12-10-qwen25-coder14-ws8p5-inventory-source-review.json) · [Verified space](../reports/2026-12-10-lfm3-expanded-preview-space-review.json)
+
 **10 December · update the shared configuration table.** Matched the closed native receipts and appended eight coding and greeting attempts, including the TypeScript and SQL deadlines. The live worker advanced to intervals after completing scheduling. [Canonical table](../reports/2026-12-10-experiment-tables-coder14-residency-and-coding-v1/index.md)
 
 **10 December · finish the JavaScript group and continue Python.** Verified the completed deep-merge and SQL responses, tracked event equality and the closed Job. The three reviewed answers wait for the earlier isolated grader. Confirmed the fresh 8.5 GiB Python group delivered its first answer. [Closed trials](../reports/2026-12-10-qwen25-coder14-ws8p5-js-sql-closed.json)

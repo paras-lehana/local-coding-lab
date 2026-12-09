@@ -1,0 +1,64 @@
+{
+  "schema": "qwen25-coder14-ws8p5-frozen-csv-source-review-v1",
+  "model": "Qwen2.5-Coder-14B-Instruct Q4_K_M",
+  "case": {
+    "delivery": {
+      "status": "complete",
+      "finish": "stop",
+      "error": null,
+      "whole_seconds": 160.64100000000326,
+      "budget": 1200,
+      "render_tokens": 186,
+      "usage": {
+        "completion_tokens": 288,
+        "prompt_tokens": 186,
+        "total_tokens": 474,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 186,
+        "prompt_ms": 28670.298,
+        "prompt_per_token_ms": 154.1413870967742,
+        "prompt_per_second": 6.487550286362563,
+        "predicted_n": 288,
+        "predicted_ms": 131584.322,
+        "predicted_per_token_ms": 458.48195818815327,
+        "predicted_per_second": 2.1811109077265303
+      },
+      "first_visible_seconds": 28.702999999994063,
+      "wire_sha256": "202d028152fe7bff42dc8d98a2ee48d4efc8abd02f53ef8f3a8b59171e180737",
+      "response_sha256": "7d6813eca820b8aebfb36fca1690252d6e210b912cde1ede58f016362a3577bd",
+      "raw_code_grade": null
+    },
+    "render": {
+      "tokens": 186,
+      "sha256": "ad017621a5f1ee0899836fb2f3d777d2243a1ebaaddd9a8f85a7be0237796f96"
+    },
+    "sampling": {
+      "seed": 73,
+      "temperature": 0,
+      "max_tokens": 3072,
+      "top_k": 20,
+      "top_p": 0.95,
+      "min_p": 0,
+      "stream": true,
+      "cache_prompt": false
+    },
+    "visible_final_sha256": "4874589bb3c783e931b067d7351e2c9be8c472e69eb6b347c2cfa15907a4c61d",
+    "final_starts_with_markdown_fence": true,
+    "partial_stream": null,
+    "behavior_grade": null
+  },
+  "working_set_cap_gib": 8.5,
+  "source_only_format_pass": false,
+  "source_review": [
+    "The quote state is recreated inside parse_field. An exhausted chunk is treated as the end of a field, breaking splits inside quoted fields or escaped quote pairs.",
+    "parse_field consumes the record ending without telling the outer loop. As written, single-field records a and b in one input chunk become two fields of one record.",
+    "The blank-record rule and trailing empty fields are also lost."
+  ],
+  "generated_code_executed": false,
+  "owned_group_state": "The TTL/LRU fixture was dispatched next."
+}

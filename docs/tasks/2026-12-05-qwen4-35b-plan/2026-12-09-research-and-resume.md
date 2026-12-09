@@ -4,6 +4,8 @@
 
 **10 December · dense coding status.** Qwen2.5-Coder-14B's 6 GiB CPU TypeScript and SQLite requests reached their 1,200-second limits. The same greeting finished in 7.05 s at 8.5 GiB, down from 18.16 s. The 8.5 GiB group completed all three JavaScript and SQLite requests, with source-reviewed correctness defects in each. Both native Jobs closed cleanly. Isolated grading is queued and the Python group has begun. The exact 8.5 GiB invoice replay remains queued for a comparison on the same coding prompt. [Closed 6 GiB group](../../../reports/2026-12-10-qwen25-coder14-q4-cpu-ws6-cross-file-closed.json) · [Closed 8.5 GiB group](../../../reports/2026-12-10-qwen25-coder14-ws8p5-js-sql-closed.json) · [Matched greeting](../../../reports/2026-12-10-qwen25-coder14-matched-greeting-residency.json)
 
+The first 8.5 GiB Python Job delivered all three cases and closed, with source-reviewed correctness or complexity issues in each. The second Job delivered inventory and started CSV. LFM3's idle transfer now has **163.90 MB** of verified duplicate previews against a **134.85 MB** measured shortfall. [Python results](../../../reports/2026-12-10-qwen25-coder14-ws8p5-python-a-closed.json) · [Expanded cleanup plan](../../../reports/2026-12-10-lfm3-expanded-preview-space-review.json)
+
 ## Status and ranking
 
 The latest append brings the ledger to **1,376 configuration rows and 1,228 sealed attempts**, preserving all 1,220 earlier seals. Eight additions record the two closed 14B memory cohorts, including both deadline outcomes and four completed coding deliveries. The isolated grades and the earlier interrupted Continue Agent edit remain open. [Current table](../../../reports/2026-12-10-experiment-tables-coder14-residency-and-coding-v1/index.md)

@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**10 December · verify the CSV delivery and final frozen prompt dispatch.** Reviewed the original streaming parser and identified chunk-state and record-boundary errors. The same 8.5 GiB Job began the TTL/LRU case. [CSV source review](../reports/2026-12-10-qwen25-coder14-ws8p5-csv-source-review.json)
+
+**10 December · close the first Python group and expand the LFM3 space plan.** Verified closure and all three Python answers, queued isolated grading, then reviewed the next group's completed inventory answer. Confirmed 335 exact preview copies against published files and switched the idle transfer to the expanded plan. The check removed no files. [Python group](../reports/2026-12-10-qwen25-coder14-ws8p5-python-a-closed.json) · [Disk preflight](../reports/2026-12-10-lfm3-expanded-preview-space-review.json)
+
 **10 December · append the closed 14B memory cohorts.** Rechecked each wire response or partial stream against the two closed Jobs. Preserved all 1,220 earlier attempt seals and adopted eight new rows. The Python scheduling answer also arrived and the source review identified input mutation and a quadratic predecessor search. [Canonical table](../reports/2026-12-10-experiment-tables-coder14-residency-and-coding-v1/index.md) · [Scheduling review](../reports/2026-12-10-qwen25-coder14-ws8p5-schedule-source-review.json)
 
 **10 December · close the higher-residency JavaScript and SQL trials.** Deep merge finished in 98.09 s and SQLite intervals in 102.08 s. Reviewed their exact source and ran an authored SQLite built-in function control. Verified Job closure and queued the three original answers for sequential isolated grading. The following Python group delivered its first answer and started scheduling. [Closed 8.5 GiB record](../reports/2026-12-10-qwen25-coder14-ws8p5-js-sql-closed.json) · [Python source review](../reports/2026-12-10-qwen25-coder14-ws8p5-dag-source-review.json)
