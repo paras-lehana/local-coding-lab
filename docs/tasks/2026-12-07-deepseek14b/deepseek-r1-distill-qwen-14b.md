@@ -36,6 +36,8 @@ The follow-up keeps the same **80-token** Hindi render, sampling, output allowan
 
 **10 December · frozen SQLite.** The same CPU profile received **103 input tokens** and completed in **338.53 s** and **686 generated tokens**. The reply contains deliberation and a literal `</think>` before its query, so the original SQL-only format fails. The query's running minimum retains the first start across disjoint intervals, and it emits a row for each valid input. On two bookings `[1,2)` and `[3,4)` for the same resource, the source predicts `[1,2)` and `[1,4)`. This is a hand trace. The exact unchanged suffix is queued for the independent 20-check grade, and the TypeScript request is in progress. [Exact query selection and trace](../../../reports/2026-12-10-deepseek-14b-ws8p5-sql-capped-source-review.json)
 
+**RAM after closure.** At the TTL/LRU and SQLite handoffs the two owned processes had exited, and available RAM rose by **8.50** and **8.56 GiB** before the next launch. Both preceding process samples were **8.50 GiB** resident. Sample intervals were about 26 seconds. Windows file and standby caches and other activity contribute to the differences. [Handoff evidence](../../../reports/2026-12-10-deepseek-14b-ram-between-jobs.json)
+
 ## Checklist
 
 | Area | Status |

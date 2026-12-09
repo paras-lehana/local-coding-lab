@@ -1,0 +1,52 @@
+{
+  "schema": "local-coding-lab-deepseek-ram-between-owned-jobs-v1",
+  "model_continuity": "Same Q4 weights, b11838 CPU server and 8.5 GiB working-set ceilings",
+  "hand_offs": [
+    {
+      "earlier": "ttl-capped",
+      "later": "sql-capped",
+      "seconds_between_samples": 25.549232721328735,
+      "host_physical_total_gib": 63.909725189208984,
+      "last_earlier_sample_available_ram_gib": 4.307033538818359,
+      "earlier_process_working_set_gib": 8.499988555908203,
+      "earlier_process_private_commit_gib": 0.9362564086914062,
+      "next_prelaunch_sample_available_ram_gib": 12.806652069091797,
+      "observed_difference_available_ram_gib": 8.499618530273438,
+      "last_earlier_sample_available_commit_gib": 13.803943634033203,
+      "next_prelaunch_sample_available_commit_gib": 14.605857849121094,
+      "earlier_job_empty": true,
+      "earlier_process_exited": true,
+      "evidence_sha256": {
+        "earlier_memory_samples": "ed8ab880476e07b003c66b776f1d59d8f3ed62287a4c9c7644c878973c1748fd",
+        "earlier_job_closure": "da184f7f02692498f50913232911ff5ddcad60dfaa9db417e69faccbd465ddf1",
+        "next_admission": "8430629e707ea97d423d50ee95b5e5b2f0a14197e566a323b380ee8b3dda3969",
+        "monitored_events": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703"
+      }
+    },
+    {
+      "earlier": "sql-capped",
+      "later": "ts-capped",
+      "seconds_between_samples": 26.255133390426636,
+      "host_physical_total_gib": 63.909725189208984,
+      "last_earlier_sample_available_ram_gib": 4.181354522705078,
+      "earlier_process_working_set_gib": 8.499954223632812,
+      "earlier_process_private_commit_gib": 0.9346656799316406,
+      "next_prelaunch_sample_available_ram_gib": 12.73929214477539,
+      "observed_difference_available_ram_gib": 8.557937622070312,
+      "last_earlier_sample_available_commit_gib": 13.448722839355469,
+      "next_prelaunch_sample_available_commit_gib": 14.479537963867188,
+      "earlier_job_empty": true,
+      "earlier_process_exited": true,
+      "evidence_sha256": {
+        "earlier_memory_samples": "90a1ad64fdd0d3e13ca198fbf53c38733752f051acaaa2886bc13675bb578aa2",
+        "earlier_job_closure": "0dafba51ec3f3ad9412b5f45105be97260a52a4ea48ecf2abde9797ac6f8e792",
+        "next_admission": "537a875f0432a822f7780c1a758380f013c26bef0d87579570e6a86b5d13db66",
+        "monitored_events": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703"
+      }
+    }
+  ],
+  "native_cache_allocation_each_mib": 768,
+  "observation": "Each measured handoff recovered approximately 8.5 GiB of available host RAM before the next engine launch. Both earlier native Jobs had positively closed.",
+  "limits": "The snapshots are not simultaneous with exit. Other host activity, file-backed pages and Windows standby can affect the difference; this does not isolate KV pages or inventory all resident memory.",
+  "operations": "Windows released the owned Job at its normal handoff. No other application was closed and no OS cache purge was performed."
+}
