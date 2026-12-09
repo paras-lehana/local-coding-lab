@@ -2,6 +2,8 @@
 
 **Disposition.** The Q4_K_M transfer is queued. Source, weights and expected SHA-256 are pinned. Bounded range reads verified the embedded template and the declared 262,144-token capacity. The model has yet to return a lab reply. [Publisher card](https://huggingface.co/LiquidAI/LFM3-1.7B/tree/f382538cba9c99c6706a608e91c567c7b530b751) · [Official GGUFs](https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/tree/cd0c74c575b5c416f3011b5b4c298077f26ca8c2)
 
+The 10 December disk check found a **53.48 MB** shortfall against the transfer size plus the existing 12.5 GiB reserve. Verified **122.50 MB** of private generated benchmark copies with unchanged counterparts in the published checkout. At the next idle transfer window the launcher can release only enough reviewed duplicates to pass the existing threshold. It rechecks capacity before touching the previously reviewed Dhir build cache. No files were removed in this check. [Exact duplicate review](../../../reports/2026-12-10-lfm3-published-preview-space-review.json)
+
 LiquidAI documents 13 short-convolution layers, five local-attention layers and six global-attention layers, and includes Hindi among 16 languages. This 256K text checkpoint targets tools and structured output. The publisher cautions against complex coding agents at this size. On this PC it earns a place only if it can reliably route to exact files, abstain on absent evidence and preserve paths. Use the same frozen coding and saved edit as a boundary check. [Model details and caveats](https://huggingface.co/LiquidAI/LFM3-1.7B#model-details)
 
 | Precision variant | Exact bytes | Expected SHA-256 |
@@ -27,7 +29,7 @@ Queued the four full retrieval arms behind the already-owned Qwen4 context jobs.
 
 The offline grader waits for the closed retrieval Job. It requires the exact tool-return bytes in a subsequent request with matching native input accounting before awarding a file read or grounded citation. Six simulated cases checked delivery, altered and missing sources, duplicate JSON keys, strict boolean/integer types and incomplete output.
 
-1. Qualify a single 4K CPU slot with exact `READY`, an occupied Hindi path prompt and real memory samples. Verify the prompt render and first visible text with thinking enabled and disabled. Use seed 73 at temperature 0 for the matched control, then the publisher's temperature 0.1, top-k 50 and repeat penalty 1.1.
+1. Qualify a single 2K CPU slot with exact `READY`, an occupied Hindi path prompt and real memory samples. Verify the prompt render and first visible text with thinking enabled and disabled. Use seed 73 at temperature 0 for the matched control, then the publisher's temperature 0.1, top-k 50 and repeat penalty 1.1. The four queued file-retrieval arms use an 8K slot.
 2. Measure the existing six-file and 12-code suites, preserving source delivery, tool errors and unsupported controls. Test use of the exact active and changed rule, then normal Continue and an isolated grade of the saved source.
 3. Measure cold, unchanged, edited and omitted-history cases as actual input grows. Check native cache occupancy, resident working set and recurrent state. Compare the same task with ordinary eager tool schemas and with deferred tools if the installed template and client support both.
 4. Rotate through the verified QAD and higher quants with the same prompts and profiling after the baseline's report. A held-out user task and seeds 74 and 75 determine whether useful accuracy survives.

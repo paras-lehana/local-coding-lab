@@ -1,0 +1,35 @@
+{
+  "schema": "lfm3-published-preview-space-review-v1",
+  "published_commit": "88866d926c3186a19cef782a5c012b65a45dd262",
+  "review_plan_sha256": "07baf447d21e8b74a45fa128dabf4d9ec0265583ab69573e6a6670828422fb8c",
+  "reclaim_script_sha256": "58dfbf268452124cba8b2cc8375d0eb667d3fc88becc6ccb03083394ac292348",
+  "verified_copy_count": 251,
+  "verified_duplicate_logical_bytes": 122501731,
+  "verified_by_type": {
+    "table": {
+      "file_count": 96,
+      "logical_bytes": 45715741
+    },
+    "part": {
+      "file_count": 155,
+      "logical_bytes": 76785990
+    }
+  },
+  "free_bytes_snapshot": 14467919872,
+  "next_transfer_bytes": 1099627808,
+  "retained_physical_reserve_bytes": 13421772800,
+  "observed_shortfall_bytes": 53480736,
+  "copy_eligibility": "Only generated table pages and split-ledger parts with byte-identical published counterparts. The review checks actual copies, the authoritative adoption record and the committed tree.",
+  "queued_action": "During its verified idle transfer interval, remove reviewed private duplicate copies only until the existing transfer threshold is met. Recheck free capacity before falling back to reviewed rebuildable Dhir objects.",
+  "simulated_acquisition_cases": [
+    "already fits",
+    "only duplicate previews needed",
+    "combined preview and object fallback",
+    "preview refused and independent object fallback",
+    "still short after attempts",
+    "too short for the reviewed caches"
+  ],
+  "destructive_apply_tested": false,
+  "model_or_raw_evidence_removed": false,
+  "space_reclaimed_by_this_receipt_bytes": 0
+}

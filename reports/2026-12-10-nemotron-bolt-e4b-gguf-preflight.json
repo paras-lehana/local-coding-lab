@@ -1,0 +1,205 @@
+{
+  "schema": "nemotron-bolt-e4b-gguf-header-and-template-preflight-v1",
+  "text": {
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/resolve/f42033d1f1cbbb6c01610ee05d33644e7a611f49/Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
+    "published_file_bytes": 6180446624,
+    "prefix_bytes": 20971520,
+    "sha256": "3e69b44dd9edebcdcb48ba5ac31281031dbc8c09b2d7c99adb96370074729ef3",
+    "geometry": {
+      "gguf_version": 3,
+      "tensor_count": 720,
+      "general.architecture": "gemma4",
+      "gemma4.block_count": 42,
+      "gemma4.context_length": 65536,
+      "gemma4.embedding_length": 2560,
+      "gemma4.feed_forward_length": 10240,
+      "gemma4.attention.head_count": 8,
+      "gemma4.attention.head_count_kv": 2,
+      "gemma4.rope.freq_base": 1000000.0,
+      "gemma4.rope.freq_base_swa": 10000.0,
+      "gemma4.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+      "gemma4.attention.key_length": 512,
+      "gemma4.attention.value_length": 512,
+      "gemma4.final_logit_softcapping": 30.0,
+      "gemma4.attention.sliding_window": 512,
+      "gemma4.attention.shared_kv_layers": 18,
+      "gemma4.embedding_length_per_layer_input": 256,
+      "gemma4.attention.sliding_window_pattern": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "gemma4.attention.key_length_swa": 256,
+      "gemma4.attention.value_length_swa": 256,
+      "gemma4.rope.dimension_count": 512,
+      "gemma4.rope.dimension_count_swa": 256,
+      "tokenizer.ggml.bos_token_id": 2,
+      "tokenizer.ggml.eos_token_id": 1,
+      "general.file_type": 15,
+      "metadata_end_bytes": 15785227,
+      "tensor_data_start": 15828064
+    },
+    "template_sha256": "eb6e372b1e1dbdb3782d3c264a292afb446df162d3afaed6a8d7052c570fb571",
+    "template_bytes": 20555,
+    "template_controls": {
+      "enable_thinking": true,
+      "conversational_mode": true,
+      "reasoning_budget": false,
+      "tools": true
+    },
+    "publisher_pinned_full_artifact_sha256": "813360d24b7a366bd376f6ad479d4064d33c00568a9ca69eee514832f31f6514"
+  },
+  "projector": {
+    "general.architecture": "clip",
+    "general.file_type": 32,
+    "clip.has_vision_encoder": true,
+    "clip.has_audio_encoder": true,
+    "clip.vision.projector_type": "gemma4v",
+    "clip.vision.projection_dim": 2560,
+    "metadata_end_bytes": 1350,
+    "tensor_data_start": 84192,
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/resolve/f42033d1f1cbbb6c01610ee05d33644e7a611f49/Nemotron-3.5-Bolt-E4B-mmproj-BF16.gguf",
+    "prefix_sha256": "4a7b4ada9c3c84d504a7f5988a9a450552878f2b013a68f60f2235e281e9d143",
+    "prefix_bytes": 196608,
+    "publisher_pinned_full_artifact_sha256": "c63a6789192d19d8880b0a63c2d56cbda10a3e8f647ed3fd25deceb0bd00244b"
+  },
+  "drafter": {
+    "general.architecture": "dflash",
+    "dflash.block_count": 5,
+    "dflash.context_length": 131072,
+    "dflash.embedding_length": 2560,
+    "dflash.feed_forward_length": 5120,
+    "dflash.attention.head_count": 32,
+    "dflash.attention.head_count_kv": 8,
+    "dflash.rope.freq_base": 1000000.0,
+    "dflash.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+    "dflash.attention.key_length": 128,
+    "dflash.attention.value_length": 128,
+    "general.file_type": 32,
+    "dflash.block_size": 8,
+    "dflash.embedding_scale": 50.59644317626953,
+    "dflash.target_layers": [
+      6,
+      12,
+      18,
+      24,
+      36
+    ],
+    "dflash.attention.sliding_window": 1024,
+    "dflash.attention.sliding_window_pattern": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "dflash.attention.causal": false,
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-DFlash/resolve/0949a2eb7152ec6fda1a91ff9302aecbcd464fbf/Nemotron-3.5-Bolt-E4B-DFlash-BF16.gguf",
+    "tensor_count_declared": 58,
+    "prefix_sha256": "e89697a0257c9ffdb8982a0738510b828ef9ed20031cf1378e01d2c6546e4aa8",
+    "prefix_bytes": 262144,
+    "full_metadata_read": false,
+    "publisher_pinned_full_artifact_sha256": "8103aa42fd31fb661c3fbe8701d04d698ea2c5d09351dc3e8c9da639958de989"
+  },
+  "render_backend": "Offline Jinja2 over pinned GGUF template; runtime-specific control transport unverified",
+  "render_cases": {
+    "think-0-conversation-0": {
+      "sha256": "da91ad925b7027285995b68632ac7296493dc078f25a59eae8128271b90af506",
+      "bytes": 63,
+      "think_marker": false,
+      "spoken_instruction": false
+    },
+    "think-0-conversation-1": {
+      "sha256": "1727253e685a0b5a37f39843217657b8afd57bef1cc4a9699379c23a41cd5d9c",
+      "bytes": 213,
+      "think_marker": false,
+      "spoken_instruction": true
+    },
+    "think-1-conversation-0": {
+      "sha256": "f70c3979c21fcf190ca40cff8a690194b3971f80d0c0666bf98a3457f889c276",
+      "bytes": 95,
+      "think_marker": true,
+      "spoken_instruction": false
+    },
+    "think-1-conversation-1": {
+      "sha256": "e3e05eb8b589ca2823e9adaf916d8ff8301bd35d5a008a27b3a2b1073cef6241",
+      "bytes": 223,
+      "think_marker": true,
+      "spoken_instruction": true
+    },
+    "file-tool-schema": {
+      "sha256": "16f21fdf004ee03f738d74030b0e4bbd0a9e97d6a90f3eb6477a9a807b614d36",
+      "bytes": 266,
+      "serialized": true
+    }
+  },
+  "native_model_loaded": false,
+  "model_responses": 0,
+  "b13016_offline_render_control": {
+    "binary_sha256": "b79abcea2c96d911356c5264990205e65cd51f87bf5ac91d280a7dba7fdeb877",
+    "without_vocab_loaded": true,
+    "settings_scope": "default ChatSession arguments, not server request settings",
+    "cases": {
+      "default": {
+        "request_sha256": "5853b510ecb27dc2095358c589df9606499ba2446b0354ae8f4db4ccd9757a09",
+        "render_sha256": "dca73e1cacf3a432b9f61ca0da05a01d5b90572205467171424f9591fac3e145",
+        "template_evaluated": true,
+        "think_marker": true,
+        "serialized_file_tool": false
+      },
+      "tool": {
+        "request_sha256": "b375fc369bfd7e2a964c85f46f4314345a524fe98f9c0a569aabb5f40e4b0f9f",
+        "render_sha256": "93b13f64978d09443c8b63127493d13bbeaeaefd2d90bd978539c0dd1f014568",
+        "template_evaluated": true,
+        "think_marker": true,
+        "serialized_file_tool": true
+      }
+    }
+  },
+  "observed_scope": "Bounded, pinned GGUF metadata and offline template rendering only. The first smaller range did not contain all text metadata. The selected draft fields precede tokenizer arrays and the full draft graph has not been inspected.",
+  "publisher_card": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+  "next_live_controls": {
+    "text": "Verify explicit thinking off/on and explicit conversational mode off/on, installed client transport, actual prompt counts, two sampling controls, and frozen file/coding behavior.",
+    "vision_and_audio": "Projector advertises both encoders in the header. Prove each over a supported route using provided media and an omission control before claiming support.",
+    "draft": "Compare separately with the same target and outputs after GPU/runtime qualification."
+  }
+}

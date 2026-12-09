@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**10 December · verify Bolt E4B architecture and template.** Checked the pinned text GGUF header, separate projector and bounded draft fields. Rendered both template controls and the read tool offline. The b13016 helper supplied thinking on, which makes explicit client settings important for the first native test. No model reply or media result was collected. [Bolt E4B preflight](../reports/2026-12-10-nemotron-bolt-e4b-gguf-preflight.json)
+
+**10 December · verify LFM3 transfer space recovery.** Compared 251 generated private copies to their exact published table and ledger counterparts. The pool totals 122.50 MB, against a measured shortfall of 53.48 MB. The idle transfer worker now prefers these copies and keeps the reviewed build-cache fallback. Six simulated acquisition branches and a PowerShell pin-refusal test passed. No deletion happened during inference. [Space review](../reports/2026-12-10-lfm3-published-preview-space-review.json)
+
 **9 December · first dense cross-file answer delivered.** Qwen2.5-Coder-14B returned 181 tokens in 805.14 s at the 6 GiB cap. It included both files and incorrectly accepted boolean quantities. The original response also failed raw JSON formatting. The same owned run advanced to TypeScript. [Delivery and source review](../reports/2026-12-09-qwen25-coder14-q4-cpu-ws6-multi-file-source-review.json)
 
 **9 December · append closed Qwen4 results.** Seven cases passed source and receipt checks and were added to the canonical ledger. The 16-page view now contains 1,368 configuration rows and 1,220 sealed attempts, with all 1,213 previous seals intact. These deliveries add no distinct model identity and no isolated JavaScript behavior score. [Current table](../reports/2026-12-09-experiment-tables-qwen4-6k-and-capped-js-v1/index.md)

@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**10 December · prepare Bolt's native controls.** Verified the exact embedded template and companion geometry from bounded headers. Compared the offline publisher-template controls to the existing b13016 helper and updated the explicit thinking, conversation and media checks. [Bolt evidence](../reports/2026-12-10-nemotron-bolt-e4b-gguf-preflight.json)
+
+**10 December · keep the dense run active and prepare LFM3 space.** Verified the live TypeScript slot. Reconciled private generated table copies with the published commit and added the exact-copy cleanup to the transfer's idle window. [Verified disk opportunity](../reports/2026-12-10-lfm3-published-preview-space-review.json)
+
 **9 December · verify the first dense code delivery.** Read the completed two-file answer, recorded the boolean-quantity and raw JSON failures, and confirmed the TypeScript case had started after it. [Source review](../reports/2026-12-09-qwen25-coder14-q4-cpu-ws6-multi-file-source-review.json)
 
 **9 December · continue the dense coding comparison and queue grading.** Verified the slowly advancing 6 GiB coder slot, compared its exact command to the qualified 8.5 GiB profile and added reviewed selection for the later groups. Hash-checked both Qwen4 JavaScript finals and queued the unchanged isolated checks. [Live data](../reports/2026-12-09-qwen25-coder14-q4-cpu-ws6-live-residency.json)
