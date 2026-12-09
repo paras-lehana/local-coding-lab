@@ -1,0 +1,127 @@
+{
+  "schema": "local-coding-lab-deepseek-coding-closure-v1",
+  "model": "DeepSeek-R1-Distill-Qwen-14B Q4_K_M",
+  "model_sha256": "67a7933cf2ad596a393c8e13b30bc4da2d50b283e250b78554aed18817eca31c",
+  "runtime": "llama.cpp b11838-4231b23dc CPU no-prefetch build",
+  "exact_request_and_disposition": {
+    "case": "sql_islands",
+    "language": "sql",
+    "arm": "cap-256",
+    "request_sha256": "57d41cb9569bc0b05b108e09e908fd86bf41ff21546297c68b3059109ca28aa1",
+    "response_sha256": "41a41dedafd604a44ae2bc5969defbe31a7ea82f5124d69189edbe2ee714c4a3",
+    "render_sha256": "c8f8f7cdf2844f1823d42075ae50f075bda9e9af6e5f9ad1e6924bffb07c9f7e",
+    "native_receipt_sha256": "0dafba51ec3f3ad9412b5f45105be97260a52a4ea48ecf2abde9797ac6f8e792",
+    "event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703",
+    "native_command_sha256": "4fec80f568ed0613b9d07b0fdedffc1f404fc4b82365f369e26af7e72a169f84",
+    "collector_result_sha256": "0d61fd08f7eca9e2f3afd144a057ad60a072956676887b534aa1db6cd0bed0bc",
+    "working_set_cap_gib": 8.5,
+    "reasoning_cap": 256,
+    "output_cap": 2048,
+    "deadline_seconds": 1200,
+    "collector_status": null,
+    "format_pass": false,
+    "completed_visible_stop": true,
+    "behavior_grade": null,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 686,
+      "prompt_tokens": 103,
+      "total_tokens": 789,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 103,
+      "prompt_ms": 16160.313,
+      "prompt_per_token_ms": 156.89624271844662,
+      "prompt_per_second": 6.373638926424259,
+      "predicted_n": 686,
+      "predicted_ms": 322325.535,
+      "predicted_per_token_ms": 470.54822627737224,
+      "predicted_per_second": 2.1251806810775946
+    },
+    "wire_timing": {
+      "wall_seconds": 338.53199999999924,
+      "finish_reason": "stop",
+      "first_event_seconds": 16.20300000000134,
+      "first_content_seconds": 140.375,
+      "error": null
+    },
+    "visible_chars": 1995,
+    "reasoning_chars": 1197,
+    "first_closed_source_fence_sha256": null,
+    "visible_sha256": "58e7ab652368e99cd09f82d5c30da55312505d5a81674078aa9f2a343b7f5775"
+  },
+  "forced_end_sequence_observed": true,
+  "benchmark_disposition": "Completed a reply with a query and failed the strict SQL-only format. Isolated correctness remains unscored.",
+  "frozen_query_review": {
+    "selection": "Exact suffix starting at the only standalone WITH valid_bookings AS line, with all following bytes preserved.",
+    "visible_offset_utf8_bytes": 1360,
+    "query_bytes": 635,
+    "query_sha256": "9a3dd7af1c87ef80d24b440191464daade6af37a849f73203ca74f8fdd6139ae",
+    "static_finding": "The per-resource cumulative minimum holds the first start across disjoint runs. The query emits a result for every valid input row and never assigns an island boundary or groups by island.",
+    "hand_trace": {
+      "bookings": [
+        [
+          "r",
+          1,
+          2
+        ],
+        [
+          "r",
+          3,
+          4
+        ]
+      ],
+      "expected": [
+        [
+          "r",
+          1,
+          2
+        ],
+        [
+          "r",
+          3,
+          4
+        ]
+      ],
+      "predicted_from_review": [
+        [
+          "r",
+          1,
+          2
+        ],
+        [
+          "r",
+          1,
+          4
+        ]
+      ],
+      "executed": false
+    }
+  },
+  "resources": {
+    "slot_tokens": 4096,
+    "cpu_kv_allocated_mib": 768,
+    "k_type": "f16",
+    "v_type": "f16",
+    "minimum_sampled_available_ram_gib": 3.6597213745117188,
+    "sampled_peak_process_working_set_gib": 8.500011444091797,
+    "sampled_peak_process_private_gib": 0.9346656799316406,
+    "memory_samples_sha256": "90a1ad64fdd0d3e13ca198fbf53c38733752f051acaaa2886bc13675bb578aa2",
+    "native_log_sha256": "69dd2abed529bb81df6df36049d2bfbed79218640456afdb35b6be84ead88661"
+  },
+  "owned_job_closed": {
+    "empty": true,
+    "process_exited": true,
+    "cleanup_errors": [],
+    "monitored_event_history_unchanged": true
+  },
+  "next_observed": {
+    "case": "ts_validation",
+    "working_set_cap_gib": 8.5,
+    "outcome": null
+  }
+}

@@ -10,7 +10,7 @@ The 14B coder completed collection of **12** frozen prompts, with 10 visible ans
 
 ## Status and ranking
 
-DeepSeek 14B reached the **1,200 s** TTL/LRU deadline without delivering Python at its **8.5 GiB** CPU ceiling. The sampler closed the thinking channel at the configured budget, and the answer stream kept deliberating. The SQLite case is running under the same ceiling. LFM3's first qualification remains queued behind the DeepSeek coding sequence. [TTL/LRU result](../../../reports/2026-12-10-deepseek-14b-ws8p5-ttl-capped-closed.json)
+DeepSeek 14B reached the **1,200 s** TTL/LRU deadline without delivering Python at its **8.5 GiB** CPU ceiling. The sampler closed the thinking channel at the configured budget, and the answer stream kept deliberating. SQLite delivered a query in **338.53 s**. Its format failed and a static trace found a disjoint-interval error. Its isolated grade is queued. TypeScript is running under the same ceiling. LFM3's first qualification follows the DeepSeek coding sequence. [TTL/LRU result](../../../reports/2026-12-10-deepseek-14b-ws8p5-ttl-capped-closed.json) · [SQLite review](../../../reports/2026-12-10-deepseek-14b-ws8p5-sql-capped-source-review.json)
 
 DeepSeek's forced reasoning closure shifted deliberation into its visible Hindi answer. A matched follow-up keeps the same native prompt and tests a final-answer cue at the existing cap, at two lower caps and alongside an uncapped control. Bolt's text transfer still needs about 1.92 GB of additional free space even if the verified runtime duplicates could all be reclaimed. [DeepSeek preflight](../../../reports/2026-12-10-deepseek-hindi-budget-cue-preflight.json) · [Bolt storage evidence](../../../reports/2026-12-10-bolt-e4b-runtime-duplicate-storage-review.json)
 
