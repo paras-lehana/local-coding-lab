@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · close DeepSeek's first coding case.** The frozen TTL/LRU request reached the 1,200-second deadline without a Python implementation. Native thinking closed at 256 reasoning tokens, then visible deliberation continued. The closed Job had no new monitored event. The runner advanced to the 8.5 GiB SQLite case. [Exact request and stop evidence](../reports/2026-12-10-deepseek-14b-ws8p5-ttl-capped-closed.json)
+
 **10 December · pin the next idle download-cache cleanup.** Verified ten CUDA and llama.cpp ZIPs against official release metadata and checked the exact-file cleanup on disposable copies. The guard rejects changed hashes and paths outside the cache. The archive plan is separate from the installed runtime duplicate inventory. [Verified archive plan](../reports/2026-12-10-bolt-download-cache-verified-archives.json)
 
 **10 December · add matched reasoning controls and verify runtime storage.** Rendered the same 80-token Hindi prompt under four DeepSeek request settings without sending a completion. The queued first pair changes the forced-transition cue only. Full SHA-256 comparisons found nine duplicate binary groups, with insufficient recoverable capacity for Bolt on their own. The active DeepSeek coding case is still streaming. [Reasoning comparison preflight](../reports/2026-12-10-deepseek-hindi-budget-cue-preflight.json) · [Storage inventory](../reports/2026-12-10-bolt-e4b-runtime-duplicate-storage-review.json)

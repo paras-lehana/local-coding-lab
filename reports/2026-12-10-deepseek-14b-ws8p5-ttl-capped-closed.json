@@ -1,0 +1,81 @@
+{
+  "schema": "local-coding-lab-deepseek-coding-closure-v1",
+  "model": "DeepSeek-R1-Distill-Qwen-14B Q4_K_M",
+  "runtime": "llama.cpp b11838-4231b23dc CPU no-prefetch build",
+  "model_sha256": "67a7933cf2ad596a393c8e13b30bc4da2d50b283e250b78554aed18817eca31c",
+  "exact_request_and_disposition": {
+    "case": "ttl_lru",
+    "language": "python",
+    "arm": "cap-256",
+    "request_sha256": "ad2baf4f0d45bf3aa94a1776a5ffb077fb76615e1312f3d360480cdbc84e427f",
+    "response_sha256": null,
+    "render_sha256": "fcf9b67e1372adbdfa7d7afe6e201f55759621f57e8cd220648f22c384806d16",
+    "native_receipt_sha256": "da184f7f02692498f50913232911ff5ddcad60dfaa9db417e69faccbd465ddf1",
+    "event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703",
+    "native_command_sha256": "4fec80f568ed0613b9d07b0fdedffc1f404fc4b82365f369e26af7e72a169f84",
+    "collector_result_sha256": "9388424af09acd23942b9c62030cc6b683cdd14f5022ce057f8f14d0cea7c54c",
+    "working_set_cap_gib": 8.5,
+    "reasoning_cap": 256,
+    "output_cap": 2048,
+    "deadline_seconds": 1200,
+    "collector_status": "deadline-or-observer-stop",
+    "format_pass": null,
+    "completed_visible_stop": false,
+    "behavior_grade": null,
+    "partial_stream": {
+      "events_sha256": "0fea39f18b36f6dcd0d4fbe9092388441d37c11e514697ac3dc272d378c65d77",
+      "valid_events": 1947,
+      "malformed_lines": 0,
+      "visible_chars": 7585,
+      "reasoning_chars": 1166,
+      "visible_prefix_sha256": "72b9a2c27f617b72f1d9aac3151871b1433a26b4c4f4cbf1873ab777a5b805d8",
+      "last_event_seconds": 1203.7030000000013,
+      "terminal_events": []
+    }
+  },
+  "native_input_tokens": 157,
+  "slot_tokens": 4096,
+  "temperature": 0.6,
+  "seed": 73,
+  "forced_end_sequence_observed": true,
+  "first_reasoning_seconds": 23.875,
+  "first_visible_text_seconds": 151.10899999999674,
+  "benchmark_disposition": "deadline before a Python implementation; correctness unscored",
+  "visible_prefix_review": "The stream discusses input validation, expiry, and possible recency data structures. No complete implementation, Python class/function definition or terminal event was observed.",
+  "native_last_counter": {
+    "generated": 1947,
+    "cumulative_decode_tokens_per_second": 1.65,
+    "recent_3s_tokens_per_second": 0.81
+  },
+  "resources": {
+    "cpu_kv_allocated_mib": 768,
+    "k_type": "f16",
+    "v_type": "f16",
+    "host_total_gib": 63.909725189208984,
+    "admission_available_ram_gib": 13.15433120727539,
+    "admission_available_commit_gib": 14.805870056152344,
+    "sample_count": 975,
+    "minimum_sampled_available_ram_gib": 3.675395965576172,
+    "minimum_sampled_available_commit_gib": 12.238018035888672,
+    "sampled_peak_process_working_set_gib": 8.500019073486328,
+    "sampled_peak_process_private_gib": 0.9362564086914062,
+    "notes": "The 768 MiB is native allocated CPU KV at a 4096-token capacity. The OS sample is whole-process residency, including weights. There is no per-token KV residency measurement in this trial."
+  },
+  "owned_job_closed": {
+    "empty": true,
+    "process_exited": true,
+    "cleanup_errors": [],
+    "monitored_event_history_unchanged": true
+  },
+  "evidence_sha256": {
+    "native_log": "5276dd44a6791e06bc48a0899e31c11724b20148dd462f94f3040bee2c045ff2",
+    "memory_samples": "ed8ab880476e07b003c66b776f1d59d8f3ed62287a4c9c7644c878973c1748fd",
+    "admission": "3ead59994de624368aa12e1c88bee9e4235ba4e9a273f2da5247a4a40c78530c"
+  },
+  "next_observed": {
+    "case": "sql_islands",
+    "working_set_cap_gib": 8.5,
+    "listener_owned": true,
+    "outcome": null
+  }
+}
