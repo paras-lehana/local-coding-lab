@@ -1,5 +1,9 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+## 10 December higher-precision experiment design
+
+Qwen4's GGUF precision label can change both the main weights and the n-gram table. Unsloth ships Q4 with IQ4_NL, Q5 with Q5_1 and Q6 with Q8_0. Holding the IQ4_NL table constant reduces the Q6 set from **47.45 GiB** to **37.91 GiB** and isolates the main-weight change for the frozen coding, multi-file and editor comparisons. The current E-drive reserve prevents either Q6 transfer. Compare against an Unsloth Q4 baseline with the same standalone table, then change only the table on the chosen trunk. Five matching table windows establish sampled compatibility with the local ggml-org weights. The installed multi-tensor shard cannot itself serve as the one-tensor extra required by the current loader. [Exact measurements and storage scenarios](../../../reports/2026-12-10-qwen4-constant-engram-precision-preflight.json)
+
 ## 10 December JavaScript and editor checks
 
 The unchanged fenced JavaScript merge passed **8/8** frozen checks. The original reply failed the source-only format. The frozen pool grader produced no usable score. A separate test invoked all three callbacks and still observed the returned promise pending at **200 ms**, which confirms the merge and pool results need separate treatment. [Isolated grades](../../../reports/2026-12-10-three-model-isolated-coding-grades.json)
