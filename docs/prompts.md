@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · score Qwen4 on the frozen 12,267-token prompt.** Verified the native input count and grade on the cold answer. The 1,161.26 s completion is inside the 1,200 s comparison window. The 2,400 s diagnostic cutoff stays recorded independently for the repeat, changed rule and omission. [Exact configuration and cold result](../reports/2026-12-10-qwen4-q4-cpu16k-occupied-cold.json)
+
 **10 December · recheck the announced Indian-language releases.** Verified that Chariot's new ASR listing is separate from the text checkpoints. Recorded exact Sarvam 105B and 1711 artifact identities, disk requirements and reasons for prioritizing its smaller 30B checkpoint. [Release evidence](../reports/2026-12-10-chariot-sarvam-artifact-refresh.json)
 
 **10 December · design the next dense 14B comparison.** Pin exact downloads and match source loader registrations. Hold the Qwen3-14B greeting, Hindi and frozen coding inputs constant across the supported thinking modes. Require complete responses and test raw code independently. [Pinned preflight](../reports/2026-12-10-five-candidate-rotation-preflight.json)

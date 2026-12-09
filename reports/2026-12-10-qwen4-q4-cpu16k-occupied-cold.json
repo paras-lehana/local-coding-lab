@@ -1,0 +1,122 @@
+{
+  "schema": "qwen4-native-actual-12267-context-slot-v1",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "context_slot_tokens": 16384,
+  "launch_checkpoint_count": 0,
+  "working_set_ceiling_gib": 4,
+  "primary_deadline_seconds": 1200,
+  "diagnostic_deadline_seconds": 2400,
+  "native_command_sha256": "018d078dc590e5020032d8e13e6a860202b0b34236dd2ebca8d29144fa7afb40",
+  "native_receipt_sha256": null,
+  "closed": false,
+  "closure_error": null,
+  "admission": {
+    "ram_free_gib": 11.510810852050781,
+    "commit_available_gib": 14.46005630493164,
+    "process_working_set_gib": null,
+    "process_private_gib": null,
+    "vram_free_mib": 5967.0
+  },
+  "cpu_buffer_allocation_mib": {
+    "attention_kv_mib": 170.0,
+    "sparse_index_k_mib": 42.5,
+    "recurrent_state_mib": 63.09,
+    "compute_buffer_mib": 14.47
+  },
+  "prior_8k_allocation_mib": {
+    "attention_kv_mib": 85.0,
+    "sparse_index_k_mib": 21.25,
+    "recurrent_state_mib": 63.09,
+    "compute_buffer_mib": 10.6,
+    "model_mapped_mib_by_buffer": [
+      288.03,
+      15418.41,
+      4670.32,
+      10986.57
+    ]
+  },
+  "prior_8k_sha256": "d031cd8b453a61c0119bbb85aff395853a5df70097c89ffff33fe58339a189bb",
+  "allocation_scope": "Native buffer reservations and whole-process samples. Physical KV page residency is not individually measured here.",
+  "measurements": {
+    "cold": {
+      "wall_seconds": 1161.2649999999994,
+      "case_deadline": 2400,
+      "within_1200_seconds": true,
+      "status": "complete",
+      "finish_reason": "stop",
+      "error": null,
+      "usage": {
+        "completion_tokens": 180,
+        "prompt_tokens": 12267,
+        "total_tokens": 12447,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "template_and_tokenizer_verified": true,
+      "expected_input_tokens": 12267,
+      "actual_usage_matches": true,
+      "request_sha256": "785571836a7f177cc2d526f1aefe249c7b2478132e19a0334654752dedff2334",
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 12267,
+        "prompt_ms": 1070446.566,
+        "prompt_per_token_ms": 87.26229444852044,
+        "prompt_per_second": 11.459703258088643,
+        "predicted_n": 180,
+        "predicted_ms": 90369.846,
+        "predicted_per_token_ms": 504.85947486033524,
+        "predicted_per_second": 1.9807491981340766
+      },
+      "response_sha256": "2bc2b467bfc038f7f3adda52827c92af8c77053ac2a9a9ef6ad75db4cf42e675",
+      "grade": {
+        "strict_json": true,
+        "strict_schema": true,
+        "facts7": 7,
+        "facts_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "source_mappings6": 6,
+        "source_mappings_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true
+        },
+        "middle_refresh": null
+      },
+      "wire": {
+        "wall_seconds": 1160.8910000000033,
+        "finish_reason": "stop",
+        "first_event_seconds": 1070.5160000000033,
+        "first_content_seconds": 1099.4060000000027,
+        "error": null
+      },
+      "visible_content_sha256": "45a9fc55c127c975f2e0456f85e0bcce28dafd84a5b53272cc9b047b43ef2de5",
+      "cache_prompt": false,
+      "memory_before": {
+        "ram_free_gib": 7.791786193847656,
+        "commit_available_gib": 13.53533935546875,
+        "process_working_set_gib": 3.739856719970703,
+        "process_private_gib": 1.0634117126464844,
+        "vram_free_mib": 6135.0
+      },
+      "memory_after": {
+        "ram_free_gib": 6.999214172363281,
+        "commit_available_gib": 13.07632827758789,
+        "process_working_set_gib": 3.999958038330078,
+        "process_private_gib": 1.067138671875,
+        "vram_free_mib": 5992.0
+      },
+      "score_window": "within-1200"
+    }
+  }
+}
