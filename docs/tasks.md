@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · publish the occupied 16K results in the ledger.** Added the four Qwen4 control runs and retained every earlier seal. The canonical snapshot has 1,406 configurations and 1,258 sealed attempts across 17 pages. [Current tables and CSVs](../reports/2026-12-10-experiment-tables-qwen4-16k-actual-v1/index.md)
+
 **10 December · close the first occupied 16K cohort and advance to LFM3.** Cold, repeat, changed-rule and omission all finished inside 1,200 s. The middle edit preserved all seven facts and six source mappings in 1,178.42 s. Omission returned exact `UNKNOWN` in 33.09 s. The owned native Job closed with the same event history. LFM3 then started the real eager/deferred six-file comparison. [All four Qwen4 results](../reports/2026-12-10-qwen4-q4-cpu16k-occupied-closed.json)
 
 **10 December · verify Flash-Next’s partial-pack storage trade-off.** Only the 26.82 GiB lookup-table shard remains. Both exact restore endpoints return the expected GGUF prefix and byte count. Reacquiring only the missing shard needs 47.54 GiB free with reserve, while a full future restore needs 74.36 GiB. Preserve the current shard through the installed-model comparison and reevaluate it if the Strata Compact lane stays disk-limited. [Exact restore and capacity scenarios](../reports/2026-12-10-flash-q2-storage-rotation-scenarios.json)
