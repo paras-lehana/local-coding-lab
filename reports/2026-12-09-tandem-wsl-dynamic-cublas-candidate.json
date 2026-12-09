@@ -1,0 +1,60 @@
+{
+  "schema": "tandem-wsl-dynamic-cublas-candidate-v1",
+  "source_base_commit": "f5222f25c18da062ab2b8a2dbbfbf4feae398566",
+  "source_build_definition_url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/f5222f25c18da062ab2b8a2dbbfbf4feae398566/ggml/src/ggml-cuda/CMakeLists.txt",
+  "tandem_commit": "59551209cc29eae785cc09cf1d9d78a4ea755acc",
+  "build_arm": "Linux x86-64, shared CUDA linkage with GGML_STATIC=OFF, SM86, stock and patched on the same toolchain",
+  "conda_repodata_url": "https://conda.anaconda.org/nvidia/label/cuda-13.3.0/linux-64/repodata.json",
+  "ubuntu_package_index_url": "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/Packages.gz",
+  "shared_runtime_candidate": {
+    "file": "libcublas-13.5.1.27-h9a8c0f9_0.conda",
+    "bytes": 382746889,
+    "sha256": "c7d6075e39667bf554a5b51b04c8eff13e78e3dbfa77ce6726430922c5f1b5a1",
+    "dependency_bounds": ["__glibc >=2.28,<3.0.a0", "cuda-nvrtc", "cuda-version >=13.3,<13.4.0a0", "libgcc >=14", "libstdcxx >=14"],
+    "downloaded": false
+  },
+  "matched_header_candidate": {
+    "file": "libcublas-dev-13.5.1.27-h9a8c0f9_0.conda",
+    "bytes": 90958,
+    "sha256": "da48a32fcf121acd25fa82b081a19d3899d0574c02501091180742fc4872ca83",
+    "publisher_sha256_verified": true,
+    "tar_entry_count": 21,
+    "observed_headers": ["cublas.h", "cublas_api.h", "cublasLt.h", "cublas_v2.h"],
+    "observed_runtime_links": ["libcublas.so.13.5.1.27", "libcublasLt.so.13.5.1.27"],
+    "headers_installed": false
+  },
+  "unused_static_component": {
+    "file": "libcublas-static-13.5.1.27-hfa86176_0.conda",
+    "bytes": 444482242,
+    "source_record_reason": "The pinned CMake definition links CUDA::cublas and CUDA::cudart when GGML_STATIC is off"
+  },
+  "alternative_package_probe": {
+    "file": "libcublas-13-3_13.5.1.27-1_amd64.deb",
+    "bytes": 377566252,
+    "sha256": "232ac7f5ab8e2fbadad6b7d5bac1e2bc11f382b1986747f8b62d270f0f669dde",
+    "installed_size_kib_from_publisher": 555442,
+    "matching_deb_dev_bytes": 435850346,
+    "use": "Expanded size reference and alternate staged runtime only if the guest ABI and exact link test qualify it"
+  },
+  "archive_budget": {
+    "original_shortlist_bytes": 1088861351,
+    "original_cublas_archive_bytes": 813601980,
+    "shared_plus_headers_bytes": 382837847,
+    "shared_shortlist_bytes_before_extra_dependencies": 658097218,
+    "transfer_bytes_saved_before_extra_dependencies": 430764133,
+    "visible_E_free_bytes": 14542684160,
+    "lfm3_reserved_transfer_bytes": 1099627808,
+    "physical_free_reserve_bytes": 13421772800,
+    "archive_only_shortfall_bytes_before_extra_dependencies": 636813666,
+    "conditional_Dhir_object_candidate_logical_bytes": 306802121,
+    "objects_removed_in_this_measurement": 0,
+    "exclusions": ["expanded CUDA/CMake and any extra ABI dependencies", "source checkout and object scratch", "build products"]
+  },
+  "validation": {
+    "publisher_metadata_read": true,
+    "standalone_header_payload_verified_in_memory": true,
+    "runtime_extracted_or_installed": false,
+    "configure_compile_or_cuda_greeting_completed": false,
+    "next_check": "Verify guest C++ ABI, the actual SONAME targets and CMake link closure with a minimal SM86 shared-link test. Reject unresolved dependencies. Use separate stock and fork build outputs after actual disk admission."
+  }
+}

@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**9 December · close the 6,144-token repeat.** Verified the finished answer byte for byte, recorded the native zero-reuse count and exact timings, and checked that the changed-middle request had started in the owned process. [Repeat result](../reports/2026-12-09-qwen4-q4-cpu8k-occupied-6144-repeat.json)
+
+**9 December · continue the live repeat and reduce build storage.** Confirmed the Qwen4 process was still processing actual input. Compared NVIDIA's shared cuBLAS packages to the prior umbrella archive, checked the exact header bytes, and reviewed generated Dhir objects as a storage option. [Tandem receipt](../reports/2026-12-09-tandem-wsl-dynamic-cublas-candidate.json)
+
 **9 December · extend actual context.** Verified the cold 6,144-token result and its exact equality with the previous cold final. Captured the native allocations and first-visible latency. Prepared four frozen 16K-slot requests behind the cache checkpoint run and preserved the common 1,200 s cutoff for scoring. [6K measurement](../reports/2026-12-09-qwen4-q4-cpu8k-occupied-6144-cold.json)
 
 **9 December · continue and verify actual coverage.** Checked the live 6,144-token request. Added opt-in response-report hash verification and an explicit roster checklist view, verified the current public evidence and reconciled Qwen4's checklist with delivered tests. [Coverage command](model-reporting.md#3-december-owner-checklist-complete-the-record-then-rotate)
