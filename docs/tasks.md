@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · size Bolt's host cache before downloading.** Derived separate full- and sliding-attention arena sizes from the exact official Q4 header and the pinned CPU runtime source. The first 2K test is f16 with Flash Attention off, followed by f16 and q8_0 with it on. The source calculation adds no native result. [Allocation forecast](../reports/2026-12-10-nemotron-bolt-e4b-kv-projection.json)
+
 **10 December · recover the actual DeepSeek SQL completion.** The query arrived in 338.53 s. The raw answer includes deliberation and a thinking tag. Source review identified a running-minimum error on disjoint intervals. The exact suffix is pinned for isolated grading after the owned queue, and TypeScript has started. [SQLite source review](../reports/2026-12-10-deepseek-14b-ws8p5-sql-capped-source-review.json)
 
 **10 December · close DeepSeek's first coding case.** The frozen TTL/LRU request reached the 1,200-second deadline without a Python implementation. Native thinking closed at 256 reasoning tokens, then visible deliberation continued. The closed Job had no new monitored event. The runner advanced to the 8.5 GiB SQLite case. [Exact request and stop evidence](../reports/2026-12-10-deepseek-14b-ws8p5-ttl-capped-closed.json)

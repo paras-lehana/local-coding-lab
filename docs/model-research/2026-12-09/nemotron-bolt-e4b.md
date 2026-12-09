@@ -18,6 +18,17 @@ This is NVIDIA's post-training of Gemma 4 E4B for multi-turn tools, conversation
 
 The separate projector declares `gemma4v` vision with a 2,560-wide projection and includes an audio encoder. The draft identifies as `dflash`, matches the target's 2,560 embedding width and references layers 6, 12, 18, 24 and 36 of the 42-block target. The installed b13016 source registers both architectures and the projector type. These checks establish the metadata route. Full-weight load, media behavior and draft speed and correctness remain pending. [Pinned architecture registration](https://github.com/ggml-org/llama.cpp/blob/fac2b1567e5ad734819fb2d30287d7e64721255d/src/llama-arch.cpp#L66) · [Publisher recipes](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB#quick-start)
 
+**10 December · CPU cache sizing.** The pinned header and b13016 source assign separate K/V storage to four global and twenty sliding layers. Eighteen later layers reuse earlier K/V. A single slot with a 16-token microbatch projects these attention payloads, before weights, compute buffers and runtime overhead.
+
+| Slot | Compact f16, Flash Attention off | Compact f16, Flash Attention on | Compact q8_0, Flash Attention on |
+|---:|---:|---:|---:|
+| 2,048 | 77 MiB | 62 MiB | 32.94 MiB |
+| 8,192 | 173 MiB | 158 MiB | 83.94 MiB |
+| 32,768 | 557 MiB | 542 MiB | 287.94 MiB |
+| 65,536 | 1,069 MiB | 1,054 MiB | 559.94 MiB |
+
+With Flash Attention off, the allocator pads local V rows to the maximum layer width. At 65,536 tokens, enabling full SWA with f16 and Flash Attention raises the projected payload to 3,584 MiB. Start with the 2K f16 CPU baseline. Change Flash Attention first, then the K/V type, so we can attribute differences to each setting. The first launch must record actual cache bytes and effective backend. These projections carry no load, speed or correctness credit. [Exact calculation](../../../reports/2026-12-10-nemotron-bolt-e4b-kv-projection.json) · [Gemma 4 layer reuse](https://github.com/ggml-org/llama.cpp/blob/fac2b1567e5ad734819fb2d30287d7e64721255d/src/models/gemma4.cpp) · [Sliding-window allocation](https://github.com/ggml-org/llama.cpp/blob/fac2b1567e5ad734819fb2d30287d7e64721255d/src/llama-kv-cache-iswa.cpp)
+
 1. Establish a single-slot text baseline without draft or projector. Verify runtime placement and both template controls with explicit values. Measure a matched seed-73 greedy pass and a separate publisher sampling pass with temperature 1.0 and top-p 0.95.
 2. Test recovery after a file-tool error, live grounded instructions, exact Hindi paths, the frozen code tasks and a saved edit. Compare against the original E4B family lane and compact tool specialists. Measure cold and reused prompt segments through the actual 4K/6K input rungs.
 3. After independent GPU admission, test DFlash with the same weights, prompt, effort, context and memory telemetry. Require equivalent useful results and a faster end-to-end workflow before adopting it.

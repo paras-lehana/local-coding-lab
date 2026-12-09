@@ -1,0 +1,199 @@
+{
+  "schema": "local-coding-lab-bolt-e4b-cache-geometry-projection-v1",
+  "mode": "Source and pinned GGUF header derived. No full-weight run or resident memory measurement.",
+  "model": "NVIDIA Nemotron 3.5 Bolt E4B Q4_K_M",
+  "source_commit": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "source_file_sha256": {
+    "src/models/gemma4.cpp": "8f996d2d14be15a6c0e04347e576e0b2e29ae5a8f495e1d197dd89e4398c664f",
+    "src/llama-hparams.cpp": "3a43ddd1103479f2f1f06a3c53a0725183f97dfbbae75e4ad563bb7824a245f5",
+    "src/llama-model.cpp": "4da2fb28bbbeb50520e6f49aa9614c20534303899beb5a0633a7c12d1ffc01fb",
+    "src/llama-kv-cache.cpp": "1292a850e943ed13c74e98f98591148c899be2cfce5c9563aacd3ac312997c57",
+    "src/llama-kv-cache-iswa.cpp": "84647a88416c852ba1f97c82468e32c5a324dda1094eaec2ed5f18bd85fc7e43",
+    "src/llama-context.cpp": "c6bf7690ff9e991743388c6812b14b8f3f889fec82c39c91e60855313af08c56",
+    "ggml/src/ggml-common.h": "0061131b615c5721fc88a78feeb22c1f8c450f1c2646a317d80796a653bf595c",
+    "common/common.h": "8aa4024ab599c29ee4b0828f0ae58088dc489bb64bdb13ad0135c8689054dee5"
+  },
+  "header_preflight_report": "reports/2026-12-10-nemotron-bolt-e4b-gguf-preflight.json",
+  "header_preflight_report_sha256": "f1ff98ce072ba3290a867556ad0029482905f45bbcce2d9cb3aaadd72fb0190c",
+  "artifact_sha256": "813360d24b7a366bd376f6ad479d4064d33c00568a9ca69eee514832f31f6514",
+  "all_blocks": 42,
+  "shared_kv_blocks": 18,
+  "owned_global_kv_blocks": 4,
+  "owned_local_kv_blocks": 20,
+  "kv_heads": 2,
+  "local_window_tokens": 512,
+  "width_elements": {
+    "global_k": 1024,
+    "global_v": 1024,
+    "local_k": 512,
+    "local_v_fa_on": 512,
+    "local_v_fa_off": 1024
+  },
+  "assumptions": {
+    "one_slot": true,
+    "microbatch_tokens": 16,
+    "local_arena_cell_alignment": 256,
+    "compact_local_formula": "round_up_to_256(min(slot_tokens,512+microbatch_tokens))",
+    "q8_block_storage": "34 bytes for 32 elements including scale",
+    "excluded": [
+      "allocator overhead",
+      "weights",
+      "compute buffers",
+      "media and draft model",
+      "checkpoints and RAM prompt cache",
+      "physical pages and total process memory"
+    ]
+  },
+  "projected_payload_bytes": [
+    {
+      "slot_tokens": 2048,
+      "compact_swa_cells": 768,
+      "compact_f16_fa_off": {
+        "global_bytes": 33554432,
+        "local_bytes": 47185920,
+        "total_bytes": 80740352
+      },
+      "compact_f16_fa_on": {
+        "global_bytes": 33554432,
+        "local_bytes": 31457280,
+        "total_bytes": 65011712
+      },
+      "compact_q8_fa_on": {
+        "global_bytes": 17825792,
+        "local_bytes": 16711680,
+        "total_bytes": 34537472
+      },
+      "full_swa_f16_fa_on": {
+        "global_bytes": 33554432,
+        "local_bytes": 83886080,
+        "total_bytes": 117440512
+      }
+    },
+    {
+      "slot_tokens": 4096,
+      "compact_swa_cells": 768,
+      "compact_f16_fa_off": {
+        "global_bytes": 67108864,
+        "local_bytes": 47185920,
+        "total_bytes": 114294784
+      },
+      "compact_f16_fa_on": {
+        "global_bytes": 67108864,
+        "local_bytes": 31457280,
+        "total_bytes": 98566144
+      },
+      "compact_q8_fa_on": {
+        "global_bytes": 35651584,
+        "local_bytes": 16711680,
+        "total_bytes": 52363264
+      },
+      "full_swa_f16_fa_on": {
+        "global_bytes": 67108864,
+        "local_bytes": 167772160,
+        "total_bytes": 234881024
+      }
+    },
+    {
+      "slot_tokens": 8192,
+      "compact_swa_cells": 768,
+      "compact_f16_fa_off": {
+        "global_bytes": 134217728,
+        "local_bytes": 47185920,
+        "total_bytes": 181403648
+      },
+      "compact_f16_fa_on": {
+        "global_bytes": 134217728,
+        "local_bytes": 31457280,
+        "total_bytes": 165675008
+      },
+      "compact_q8_fa_on": {
+        "global_bytes": 71303168,
+        "local_bytes": 16711680,
+        "total_bytes": 88014848
+      },
+      "full_swa_f16_fa_on": {
+        "global_bytes": 134217728,
+        "local_bytes": 335544320,
+        "total_bytes": 469762048
+      }
+    },
+    {
+      "slot_tokens": 16384,
+      "compact_swa_cells": 768,
+      "compact_f16_fa_off": {
+        "global_bytes": 268435456,
+        "local_bytes": 47185920,
+        "total_bytes": 315621376
+      },
+      "compact_f16_fa_on": {
+        "global_bytes": 268435456,
+        "local_bytes": 31457280,
+        "total_bytes": 299892736
+      },
+      "compact_q8_fa_on": {
+        "global_bytes": 142606336,
+        "local_bytes": 16711680,
+        "total_bytes": 159318016
+      },
+      "full_swa_f16_fa_on": {
+        "global_bytes": 268435456,
+        "local_bytes": 671088640,
+        "total_bytes": 939524096
+      }
+    },
+    {
+      "slot_tokens": 32768,
+      "compact_swa_cells": 768,
+      "compact_f16_fa_off": {
+        "global_bytes": 536870912,
+        "local_bytes": 47185920,
+        "total_bytes": 584056832
+      },
+      "compact_f16_fa_on": {
+        "global_bytes": 536870912,
+        "local_bytes": 31457280,
+        "total_bytes": 568328192
+      },
+      "compact_q8_fa_on": {
+        "global_bytes": 285212672,
+        "local_bytes": 16711680,
+        "total_bytes": 301924352
+      },
+      "full_swa_f16_fa_on": {
+        "global_bytes": 536870912,
+        "local_bytes": 1342177280,
+        "total_bytes": 1879048192
+      }
+    },
+    {
+      "slot_tokens": 65536,
+      "compact_swa_cells": 768,
+      "compact_f16_fa_off": {
+        "global_bytes": 1073741824,
+        "local_bytes": 47185920,
+        "total_bytes": 1120927744
+      },
+      "compact_f16_fa_on": {
+        "global_bytes": 1073741824,
+        "local_bytes": 31457280,
+        "total_bytes": 1105199104
+      },
+      "compact_q8_fa_on": {
+        "global_bytes": 570425344,
+        "local_bytes": 16711680,
+        "total_bytes": 587137024
+      },
+      "full_swa_f16_fa_on": {
+        "global_bytes": 1073741824,
+        "local_bytes": 2684354560,
+        "total_bytes": 3758096384
+      }
+    }
+  ],
+  "native_follow_up": [
+    "Start at CPU 2K f16 with Flash Attention off and a single slot.",
+    "First change selected Flash Attention at f16, then keep it on and change both cache dtypes to q8_0.",
+    "Record both native arenas, any backend refusal or fallback, and the actual occupied prompt and RAM.",
+    "Repeat with a middle amendment and omission before selecting a larger slot."
+  ]
+}
