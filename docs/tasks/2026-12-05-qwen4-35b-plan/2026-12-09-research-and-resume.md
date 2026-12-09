@@ -4,7 +4,7 @@
 
 ## Status and ranking
 
-The latest append brings the ledger to **1,361 configuration rows and 1,213 sealed attempts**, preserving all 1,207 earlier seals. The six new rows cover four native occupied-context cases and two Continue Agent requests. The second Agent request remains unscored after the session cutoff. [Current table](../../../reports/2026-12-09-experiment-tables-qwen4-occupied-v1/index.md)
+The latest append brings the ledger to **1,368 configuration rows and 1,220 sealed attempts**, preserving all 1,213 earlier seals. Seven additions record the four 6K context cases, an exact greeting and two capped JavaScript deliveries. The JavaScript behavior grades and the earlier interrupted Continue Agent edit remain unscored. [Current table](../../../reports/2026-12-09-experiment-tables-qwen4-6k-and-capped-js-v1/index.md)
 
 The roster now has **38 identities with observed model replies out of 57**, **19 awaiting a qualifying reply** and **zero with all nine expanded checklist areas complete**. LFM3-1.7B and Nemotron Bolt E4B entered after their first artifact pins were verified against publisher metadata. The earlier December 9 ledger added 43 rows for CPU cache, editor, template and Param-1 measurements. A model may have many rows. Launcher plans, offline grading, replays and repeated replies add zero new identities. [Earlier table](../../../reports/2026-12-09-experiment-tables-research-and-editor-v1/index.md) · [Roster and configuration history](../../experiment-matrix.md) · [What counts as complete](../../model-reporting.md#3-december-owner-checklist-complete-the-record-then-rotate)
 

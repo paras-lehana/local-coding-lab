@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**9 December · continue the dense coding comparison and queue grading.** Verified the slowly advancing 6 GiB coder slot, compared its exact command to the qualified 8.5 GiB profile and added reviewed selection for the later groups. Hash-checked both Qwen4 JavaScript finals and queued the unchanged isolated checks. [Live data](../reports/2026-12-09-qwen25-coder14-q4-cpu-ws6-live-residency.json)
+
 **9 December · verify the capped JavaScript closeout and rotate.** Reviewed the original merge, recorded both formatting outcomes and confirmed clean closure before the coder rotation. The queued LFM3 grounding grader was tested against six delivery and output cases. [Closed JavaScript results](../reports/2026-12-09-qwen4-q4-cpu-capped-js-closed.json)
 
 **9 December · continue capped coding and prepare the eager/deferred comparison.** Reviewed Qwen4's completed worker-pool source and identified its unsettled success promise. Counted LFM3's exact vocabulary tokens and queued four real file-retrieval arms at the two catalog sizes. [Worker-pool review](../reports/2026-12-09-qwen4-q4-cpu-capped-js-pool-source-review.json) · [LFM3 token measurements](../reports/2026-12-09-lfm3-17b-deferred-tool-token-counts.json)
