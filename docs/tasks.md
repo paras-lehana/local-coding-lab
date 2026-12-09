@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · close the 6K Qwen4 checkpoint comparison.** The repeat reused 6,140 of 6,144 tokens and returned the exact cold answer. The middle edit reread the entire prompt and applied the new rule in 660.30 s. The omitted source returned exact `UNKNOWN` in 26.36 s. The owned Job closed cleanly and the 16K-slot run started. [Four measured cases](../reports/2026-12-10-qwen4-q4-cpu-checkpoint2-6144-closed.json)
+
 **10 December · prepare a mid-conversation cache test.** Split the verified source text across four user turns without changing any supplied file bytes. The offline b13016 render uses 6,236 tokens, and the changed rule first differs at token 3,027. Queued a matched comparison of two checkpoint capacities and two spacing values. [Exact fixture and source evidence](../reports/2026-12-10-qwen4-checkpoint-spacing-multi-turn-preflight.json)
 
 **10 December · verify prompt reuse at 6K and prepare LFM3 coding.** The exact Qwen4 repeat reused 6,140 tokens and returned the byte-identical cold answer in 74.078 s. All facts and source mappings passed in both. LFM3's twelve frozen coding questions and three matched thinking-on controls are queued behind the Bolt disposition. [6K evidence](../reports/2026-12-10-qwen4-q4-cpu-6k-checkpoint2-repeat.json)

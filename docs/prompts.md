@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · verify reuse, freshness and omission at 6K.** Matched the original prompts and the launch settings with checkpoint count as the sole changed flag. The cold and repeat visible outputs match byte for byte. Editing the middle rule invalidated reuse, and removing the source produced exact `UNKNOWN`. The 16K-slot run uses the three frozen 12,267-token prompts and a 67-token omission control. [Closed comparison](../reports/2026-12-10-qwen4-q4-cpu-checkpoint2-6144-closed.json)
+
 **10 December · turn the checkpoint finding into a test for longer chats.** Bound the multi-turn source partitions, role boundaries and edit token before queueing the four native cache variants. [Vocabulary-only preflight](../reports/2026-12-10-qwen4-checkpoint-spacing-multi-turn-preflight.json)
 
 **10 December · check the next occupied-context tier.** Compared Qwen4's unchanged 6,144-token request, read the actual restored token count and verified the correct final. Reused the original frozen questions for the planned LFM3 code checks. [Measured 6K repeat](../reports/2026-12-10-qwen4-q4-cpu-6k-checkpoint2-repeat.json)
