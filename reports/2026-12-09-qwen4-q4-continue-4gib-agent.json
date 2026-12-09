@@ -1,0 +1,109 @@
+{
+  "schema": "qwen4-4gib-continue-agent-disposition-v1",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "profile_reference": "reports/2026-12-09-qwen4-q4-continue-4gib-chat.json",
+  "agent_wire": [
+    {
+      "request": 3,
+      "request_sha256": "da669163199cecab41cd99ba8fbb5909d934fe4adeb9ff092629c9715156dfe3",
+      "presented_tools": [
+        "read_file",
+        "edit_existing_file"
+      ],
+      "roles": [
+        "system",
+        "user",
+        "assistant",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "recorder_status": "forwarded-complete",
+      "recorder_sha256": "5301d233a70b25b1caf6cb53626b039ecc4e5b87e57ac66b049041d1ad05cf1f",
+      "response_sha256": "7303a2cc643ef6ef81075f01bf11dd730630cfb99b0e1457e9d8686a31fc32d3",
+      "request_index": 3,
+      "endpoint": "owned loopback recorder",
+      "model": "lab-qwen4-35b-q4km-cpu-8k",
+      "max_output_tokens": 1024,
+      "reasoning_budget_tokens": 512,
+      "request_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "request_body_bytes": 10348,
+      "recorder_receipt_sha256": "5301d233a70b25b1caf6cb53626b039ecc4e5b87e57ac66b049041d1ad05cf1f",
+      "wire_seconds": 638.059076,
+      "first_visible_sse_seconds": 608.3909999999996,
+      "finish_reason": "tool_calls",
+      "usage": {
+        "completion_tokens": 97,
+        "prompt_tokens": 2372,
+        "total_tokens": 2469,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 2372,
+        "prompt_ms": 566031.552,
+        "prompt_per_token_ms": 238.63050252951098,
+        "prompt_per_second": 4.190579114572044,
+        "predicted_n": 97,
+        "predicted_ms": 71862.306,
+        "predicted_per_token_ms": 748.5656875,
+        "predicted_per_second": 1.3358881080159049
+      },
+      "returned_tools": [
+        {
+          "name": "read_file",
+          "filepath": "src/config_loader.py"
+        }
+      ]
+    },
+    {
+      "request": 4,
+      "request_sha256": "183a15946f5ce541a55d934398c2ff7f0f4a54905b7944e65dbbabdd4b4fd904",
+      "presented_tools": [
+        "read_file",
+        "edit_existing_file"
+      ],
+      "roles": [
+        "system",
+        "user",
+        "assistant",
+        "user",
+        "assistant",
+        "user",
+        "assistant",
+        "tool"
+      ],
+      "recorder_status": "forwarding-incomplete",
+      "recorder_sha256": "f8b3e9e12cef03628871b23535a44303058c86711ecc7951bd7f3c2aa281b4c6",
+      "response_sha256": "37df137a1a0c24a6b91fb21541afe81eac56509038dde9528d3f32934cfee37e",
+      "outcome": "incomplete at editor session cutoff",
+      "usage": null,
+      "behavior_score": null,
+      "last_received_chunk_seconds": 257.9689999999973,
+      "verified_delivered_sources": {
+        "src/config_loader.py": {
+          "expected_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+          "method": "exact-plain-tool-return-matched-to-read-file",
+          "exact": true
+        }
+      }
+    }
+  ],
+  "owned_native_receipt_sha256": "fa3e2fab3053bf502c0f869ac89fa5fffebabc45d6dfa60b3110f8bf57a83849",
+  "event_inventory_unchanged": true,
+  "stop": "param1-cpu-short-worker-finished",
+  "whole_job_seconds": 1800,
+  "dirty_fixture_paths_at_inspection": [],
+  "accepted_saved": false,
+  "graded_saved_source": null,
+  "manual_note": "A clean Job exit establishes the resource boundary. Only an accepted editor change and independent behavioral tests earn a saved-code result."
+}
