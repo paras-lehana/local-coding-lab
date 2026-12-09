@@ -1,5 +1,9 @@
 # LiquidAI LFM3-1.7B
 
+**10 December · source review of two completed LFM3 answers.** The invoice prompt returned both files in **22.83 s**. The code parses, but `invoice.py` omits imports for `Decimal` and `ROUND_HALF_UP`, rounds each line before aggregation and mishandles non-integer quantities. TypeScript returned a fenced answer in **42.17 s**, with unsafe numeric acceptance and missing export. Both are unchanged candidate answers with isolated grades pending. [Source evidence](../../../reports/2026-12-10-lfm3-two-frozen-answers-source-review.json)
+
+The matched sampler follow-up uses Liquid AI's general settings of **temperature 0.1, top-k 50 and repeat penalty 1.1** on the original TTL/LRU, SQL-islands and multi-file prompts. Run thinking off first, then enable thinking with a 256-token native reasoning budget. Hold the 8K slot, 3,072-token completion allowance and 1,200-second scoring window fixed. The publisher documents that disabling traces can be inconsistent. Record actual visible and reasoning channels and native budget behavior. [Publisher sampling and template notes](https://huggingface.co/LiquidAI/LFM3-1.7B#inference)
+
 **10 December · eager and deferred retrieval complete.** All four runs delivered the six frozen files, including the `.github` and `.claude` rules. Each final turn used 1,024 output tokens in reasoning and left the visible answer empty. Verified source deliveries are scored separately from the withheld facts and citations. The 8K CPU Job closed with unchanged monitored events. [Per-turn native evidence](../../../reports/2026-12-10-lfm3-q4-eager-deferred-real-grounding.json)
 
 | Tool mode | Initial tokens | Fresh input over recorded turns | Verified source files | Whole case |

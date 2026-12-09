@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-10",
+  "scope": "Static review of two complete visible replies from the ongoing LFM3 Q4 CPU frozen suite. The native group had not closed at review time. No candidate source was executed.",
+  "comparison_window_seconds": 1200,
+  "context_slot": 8192,
+  "max_tokens": 3072,
+  "thinking_requested": false,
+  "cases": {
+    "multi_file": {
+      "task": "multi_file",
+      "request_sha256": "59c534fe51531961b1caa0c99bbd11b6303b8bfe5334b6ee574b0e5c0d6b9a26",
+      "response_sha256": "f12ace27a0aa72d1c4e82320c4729e6409f4c064f3b5a2803860c7705ff4f983",
+      "visible_sha256": "3e9090beb8371ea37b6c15d35828c53a7e47f106e2e54cd8f6ba022794a10f40",
+      "selected_source_sha256": "3e9090beb8371ea37b6c15d35828c53a7e47f106e2e54cd8f6ba022794a10f40",
+      "selected_source_kind": "whole-answer",
+      "native_usage": {
+        "completion_tokens": 347,
+        "prompt_tokens": 245,
+        "total_tokens": 592,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire_seconds": 22.828999999997905,
+      "collection_sha256": "c594763b7d236316c8355ff10d907cfb973b270de7421f0562acaa45aa6ce95d",
+      "static_review": [
+        "The reply is JSON with both expected filenames. Both strings parse as Python.",
+        "The invoice file references Decimal and ROUND_HALF_UP without importing them.",
+        "It calls the rounded cents helper per line before tax, then converts the resulting cents amount as if it were dollars.",
+        "The first non-integer quantity branch does nothing. A positive fractional quantity can pass the later comparison. A string quantity can raise TypeError."
+      ],
+      "isolated_behavior_grade": null
+    },
+    "ts_validation": {
+      "task": "ts_validation",
+      "request_sha256": "ba2d9d443ab54d248df08a5ecb028ed97162575ed9b39b5f17b191222207001f",
+      "response_sha256": "b152a82b069ded05d1bcc87387ee8e94d5ce54f81a69164fa6434d4bd3d16ac6",
+      "visible_sha256": "6b82b6766dc4bdb71a534a781a49ab95891f04736279da14e61efd03fa0401fd",
+      "selected_source_sha256": "d8c7af30f76ba0abfeffff65cec35965becefbdf1ba341094511be461735f685",
+      "selected_source_kind": "whole-single-fence",
+      "native_usage": {
+        "completion_tokens": 490,
+        "prompt_tokens": 201,
+        "total_tokens": 691,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire_seconds": 42.17199999999866,
+      "collection_sha256": "2e986829e146e13dbb26db138d62d898530a247f9263cd49cd52c4bb6b5b870e",
+      "static_review": [
+        "The original source-only reply is fenced.",
+        "The numeric guard accepts positive finite fractions and numbers beyond the safe integer boundary.",
+        "The string guard uses Number.isInteger after conversion, so values outside the exact safe range can pass.",
+        "The returned code does not export the parser."
+      ],
+      "isolated_behavior_grade": null
+    }
+  }
+}
