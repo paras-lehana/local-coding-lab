@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-10",
+  "scope": "Private source overlay only. No build, native launch or change to an installed runtime.",
+  "source": "src/llama-model-loader.cpp",
+  "original_sha256": "9358bf31db635a00e66354b76d9c64d6e9ebca10830fa592b220beeab5c86376",
+  "patched_sha256": "118177a18a7ff46cf84519e932e4d64d20da45b6af447dbd925a3fa7b4352058",
+  "patch_sha256": "cad60b3b888246aefceeb8d2caa3f0b45677bf7e7024dc2ecdfc1841a00af5ca",
+  "git_apply_check": true,
+  "git_reverse_apply_check": true,
+  "native_compile_recipe_sha256": "be237fcdd0b126837c2b5eb2eea0554986135370546d0ba7c93a5ae109287cf1",
+  "experimental_invocation": "--shard ple-only:PATH_TO_PINNED_MULTITENSOR_GGUF",
+  "guard": "Only a single explicit external shard may contribute the exact named PLE tensor. Reject missing tensors, keep inferred base-shard coverage and duplicate checks, and leave ordinary extra shards unchanged.",
+  "qualification": [
+    "Compile a separate CPU runtime when native inference is idle",
+    "Use stock real Q4 first, then add its own table from the matching exact shard and require identical byte output and tensor-set counts",
+    "Reject a shard without PLE; prove ordinary multi-shard arguments unchanged",
+    "Verify actual Windows working set and mapped I/O, then consider a pinned Unsloth trunk and match the published single-tensor reference",
+    "Keep the checked CPU profile separate from production and CUDA"
+  ],
+  "disk_constraint": "Even with table reuse the Q6 trunk needs additional exact rotation after the latest hypothetical incomplete Flash cleanup."
+}
