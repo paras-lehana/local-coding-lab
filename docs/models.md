@@ -1,5 +1,7 @@
 # Models: results, configurations and individual records
 
+**9 December.** **38 of 57** source-pinned checkpoints have returned a qualifying response. LFM3-1.7B and Nemotron 3.5 Bolt E4B have individual plans and verified publisher artifact pins. Their native and editor trials are pending. [LFM3-1.7B](model-research/2026-12-09/lfm3-17b.md) · [Bolt E4B](model-research/2026-12-09/nemotron-bolt-e4b.md) · [Roster](../catalog/candidate-roster-50.json)
+
 **7 December Qwen2.5-Coder-14B.** Official Q4_K_M returns exact English and Hindi literals on Windows CPU. Coverage reaches **38 of 55 observed identities**, with 17 unobserved and zero expanded checklists complete. The 4K file-tool schema renders, and `high` and `xhigh` leave the prompt unchanged. Frozen coding is in progress. [14B model record](tasks/2026-12-07-qwen25-coder14/qwen25-coder-14b-q4.md) · [Identity catalog](../catalog/model-identities.json)
 
 **7 December Gemma 3 12B.** At the 8.5 GiB residency ceiling the verified QAT-derived Q4_0 returned `READY` in **3.516 s** and the exact Hindi path in **8.985 s** on CPU. The frozen Python passes **4/34**, and normal Continue verifies four attachments before the partial response reaches the run deadline. Both text and projector remain installed. Coverage is **37 of 55 observed identities**, with 18 unobserved and zero expanded checklists complete. [Gemma 12B model record](tasks/2026-12-07-gemma3-12b/gemma3-12b-qat.md)

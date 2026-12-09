@@ -1,9 +1,9 @@
 {
   "schema": "local-coding-lab-candidate-roster-v1",
-  "review_date": "2026-12-07",
+  "review_date": "2026-12-09",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "37 distinct response-observed identities /55 source-pinned targets /18 unobserved /0 expanded-complete. Quant/configuration rows do not add identities.",
+  "counting_note": "38 distinct response-observed identities across 57 source-pinned targets. Nineteen targets await a qualifying reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -2719,6 +2719,102 @@
       "model_report": "docs/tasks/2026-12-07-param1-instruct/param1-q4.md",
       "lineage_review": "The independently trained Param-1 instruction checkpoint has distinct provenance from Param2. Its GGUF quants add no further identities.",
       "evidence_reference": "reports/2026-12-07-param1-2p9b-q4-cpu-2k-first-responses.json"
+    },
+    {
+      "roster_id": "M56",
+      "trained_checkpoint_id": "LiquidAI/LFM3-1.7B",
+      "name": "LFM3-1.7B",
+      "status": "not-tried",
+      "stage": "pinned-primary-artifact",
+      "source": {
+        "repo": "LiquidAI/LFM3-1.7B",
+        "revision": "f382538cba9c99c6706a608e91c567c7b530b751",
+        "url": "https://huggingface.co/LiquidAI/LFM3-1.7B/tree/f382538cba9c99c6706a608e91c567c7b530b751",
+        "license": "LFM Open License v1.0",
+        "architecture": "lfm3",
+        "scope": "Independent release lineage with short convolutions, sliding-window attention and global attention."
+      },
+      "artifact": {
+        "repo": "LiquidAI/LFM3-1.7B-GGUF",
+        "revision": "cd0c74c575b5c416f3011b5b4c298077f26ca8c2",
+        "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/tree/cd0c74c575b5c416f3011b5b4c298077f26ca8c2",
+        "files": [
+          {
+            "filename": "LFM3-1.7B-Q4_K_M.gguf",
+            "bytes": 1099627808,
+            "expected_sha256": "3793e1e6e2266919d6e015287221b41100175a98eddaba92e111aed3b05c93c4"
+          }
+        ],
+        "total_bytes": 1099627808,
+        "scope": "Publisher metadata observed 9 December. Whole local hash is pending transfer."
+      },
+      "fit_tier": "small-cpu-conditional",
+      "runtime_gate": "b13016 source registers the architecture. Confirm actual CPU loading and rendering.",
+      "test_question": "Can a compact text model deliver exact Hindi paths, file grounding, valid tools and reliable task completion?",
+      "checklist": {
+        "status": "incomplete",
+        "artifact_identity": "publisher and artifact pinned",
+        "native_response": "not-tried",
+        "actual_file_grounding": "not-tried",
+        "common_coding": "not-tried",
+        "long_context": "not-tried",
+        "useful_precision_and_settings": "not-tried",
+        "model_specific_usp": "deferred tools and Hindi path tests pending",
+        "live_vscode_latest": "not-tried",
+        "seeds_and_held_out": "not-tried",
+        "report_retirement_review": "pending",
+        "full_checklist_complete": false
+      },
+      "model_report": "docs/model-research/2026-12-09/lfm3-17b.md",
+      "evidence_reference": "docs/model-research/2026-12-09/lfm3-17b.md"
+    },
+    {
+      "roster_id": "M57",
+      "trained_checkpoint_id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "name": "Nemotron 3.5 Bolt E4B",
+      "status": "not-tried",
+      "stage": "pinned-primary-artifact",
+      "source": {
+        "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+        "revision": "45cdd367821cb229f1484dfa665954f738f710dc",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16/tree/45cdd367821cb229f1484dfa665954f738f710dc",
+        "license": "OpenMDW 1.1",
+        "architecture": "gemma4",
+        "scope": "Gemma 4 E4B checkpoint with NVIDIA model-specific post-training. Distinct from Bolt 74B."
+      },
+      "artifact": {
+        "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+        "revision": "f42033d1f1cbbb6c01610ee05d33644e7a611f49",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/tree/f42033d1f1cbbb6c01610ee05d33644e7a611f49",
+        "files": [
+          {
+            "filename": "Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
+            "bytes": 6180446624,
+            "expected_sha256": "813360d24b7a366bd376f6ad479d4064d33c00568a9ca69eee514832f31f6514"
+          }
+        ],
+        "total_bytes": 6180446624,
+        "scope": "Publisher Q4 text baseline. The optional projector and DFlash have separate pins."
+      },
+      "fit_tier": "compact-storage-conditional",
+      "runtime_gate": "Measure the no-draft, no-projector native baseline when 18.26 GiB is available for transfer.",
+      "test_question": "Does this separately trained E4B follow linked instructions through an actual tool round trip and produce a reliable saved edit?",
+      "checklist": {
+        "status": "incomplete",
+        "artifact_identity": "publisher and artifact pinned",
+        "native_response": "not-tried",
+        "actual_file_grounding": "not-tried",
+        "common_coding": "not-tried",
+        "long_context": "not-tried",
+        "useful_precision_and_settings": "not-tried",
+        "model_specific_usp": "conversation controls, DFlash and projector compatibility pending",
+        "live_vscode_latest": "not-tried",
+        "seeds_and_held_out": "not-tried",
+        "report_retirement_review": "pending",
+        "full_checklist_complete": false
+      },
+      "model_report": "docs/model-research/2026-12-09/nemotron-bolt-e4b.md",
+      "evidence_reference": "docs/model-research/2026-12-09/nemotron-bolt-e4b.md"
     }
   ]
 }
