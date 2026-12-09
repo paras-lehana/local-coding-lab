@@ -1,0 +1,149 @@
+{
+  "date": "10 December 2026",
+  "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+  "revision": "d41263c4956a3c8eaec6b6f3b7139b0f82fb7f2e",
+  "complete_text_bytes": 32897838496,
+  "scope": "Local split GGUF metadata and tensor directories. Preserves earlier whole-file verification and performs no tensor-data read, model load or rewrite.",
+  "published_standalone_draft_pin": {
+    "filename": "mtp-Qwen4-35B-A3B-Q4_0.gguf",
+    "bytes": 1087188640,
+    "sha256": "65db70f620a446b38b027c5e74ae6414b4a082b0fb357fc2d92cdd245f1256e5"
+  },
+  "shards": [
+    {
+      "filename": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+      "bytes": 10948032,
+      "publisher_full_sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+      "bounded_header_sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+      "data_start": 10948032,
+      "metadata": {
+        "general.architecture": "qwen4exp",
+        "qwen4exp.block_count": 40,
+        "split.no": 0,
+        "split.count": 3,
+        "split.tensors.count": 882
+      },
+      "actual_file_tensor_count": 0,
+      "selected_tensors": [],
+      "all_other_tensor_count": 0
+    },
+    {
+      "filename": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+      "bytes": 27989660224,
+      "publisher_full_sha256": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634",
+      "bounded_header_sha256": "8997b125ab7eebbbb664f99274176314c90dca06279f2e851c4c6a39edb38eb4",
+      "data_start": 8768,
+      "metadata": {
+        "split.no": 1,
+        "split.count": 3,
+        "split.tensors.count": 882
+      },
+      "actual_file_tensor_count": 118,
+      "selected_tensors": [
+        {
+          "name": "per_layer_token_embd.weight",
+          "dims": [
+            128,
+            160003584
+          ],
+          "type_enum": 20,
+          "offset": 302022656,
+          "span_including_padding": 11520258048
+        }
+      ],
+      "all_other_tensor_count": 117
+    },
+    {
+      "filename": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+      "bytes": 4897230240,
+      "publisher_full_sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7",
+      "bounded_header_sha256": "728d32bd36b902bee3faf72e39c0a6eedaa6566372dd6336dde6015ed840395b",
+      "data_start": 48032,
+      "metadata": {
+        "split.no": 2,
+        "split.count": 3,
+        "split.tensors.count": 882
+      },
+      "actual_file_tensor_count": 764,
+      "selected_tensors": [],
+      "all_other_tensor_count": 764
+    }
+  ],
+  "type_20_source": {
+    "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/fac2b1567e5ad734819fb2d30287d7e64721255d/ggml/include/ggml.h",
+    "sha256": "b9d78326a718c78caadb2d64663026853f3995587bbce6faf1a35baf1057cbc1",
+    "line": 239,
+    "type": "IQ4_NL"
+  },
+  "current_remote_model_repo": {
+    "api": "https://huggingface.co/api/models/ggml-org/Qwen4-35B-A3B-GGUF?blobs=true",
+    "revision": "a13293c9b6e09d4a3d767b3f5cad8e0b8491eb11",
+    "candidate_files": [
+      {
+        "filename": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+        "bytes": 10948032,
+        "sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+        "matches_installed_base_artifact_pin": true
+      },
+      {
+        "filename": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+        "bytes": 27989660224,
+        "sha256": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634",
+        "matches_installed_base_artifact_pin": true
+      },
+      {
+        "filename": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+        "bytes": 4897230240,
+        "sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7",
+        "matches_installed_base_artifact_pin": true
+      },
+      {
+        "filename": "mtp-Qwen4-35B-A3B-BF16.gguf",
+        "bytes": 3763560128,
+        "sha256": "1897fef74c257e268b30741b90b53437ffeaaab75fc1b25edfb3aebbf67520b9"
+      },
+      {
+        "filename": "mtp-Qwen4-35B-A3B-Q4_0.gguf",
+        "bytes": 1087188640,
+        "sha256": "a0ffbc982c16e9a51d47a1cd71259ee1aef68bcf37f1435b1d6df23949e2ae57"
+      },
+      {
+        "filename": "mtp-Qwen4-35B-A3B-Q8_0.gguf",
+        "bytes": 2006806176,
+        "sha256": "26cf4dec3de9cbca3ed3f5a72278b091f86ab90320d4eaffc2b1557b744f7eb2"
+      }
+    ]
+  },
+  "embedded_nextn_layer_metadata_found": false,
+  "embedded_nextn_tensors_found": false,
+  "qualification_boundary": "The installed three-file ggml-org Q4 target does not carry an embedded NextN head. An external head, a different GGUF target with an embedded head or another draft algorithm is required for a native draft comparison. Match the target for off/on. The file containing the IQ4_NL table also contains other tensors, so it is not a separate standalone PLE GGUF.",
+  "external_head_revision_pair": [
+    {
+      "label": "current",
+      "revision": "a13293c9b6e09d4a3d767b3f5cad8e0b8491eb11",
+      "publisher_lfs_sha256": "a0ffbc982c16e9a51d47a1cd71259ee1aef68bcf37f1435b1d6df23949e2ae57",
+      "bytes": 1087188640,
+      "architecture": "qwen4exp",
+      "tensors": 32,
+      "metadata_keys": 51,
+      "prefix_range": "bytes 0-65535/1087188640",
+      "prefix_sha256": "190fd8188f2aa15dff8a0595d028480467f5ddfe10bb53c9a1a32dbdc2562fbb"
+    },
+    {
+      "label": "earlier",
+      "revision": "d41263c4956a3c8eaec6b6f3b7139b0f82fb7f2e",
+      "publisher_lfs_sha256": "65db70f620a446b38b027c5e74ae6414b4a082b0fb357fc2d92cdd245f1256e5",
+      "bytes": 1087188640,
+      "architecture": "qwen4exp",
+      "tensors": 32,
+      "metadata_keys": 51,
+      "prefix_range": "bytes 0-65535/1087188640",
+      "prefix_sha256": "190fd8188f2aa15dff8a0595d028480467f5ddfe10bb53c9a1a32dbdc2562fbb"
+    }
+  ],
+  "supported_option_name_in_existing_source": {
+    "option": "--spec-draft-model",
+    "pinned_source": "https://github.com/ggml-org/llama.cpp/blob/fac2b1567e5ad734819fb2d30287d7e64721255d/common/arg.cpp#L4349"
+  },
+  "matched_followup": "Take the unchanged installed base with drafting off first. Then select each exact external Q4_0 head separately after runtime and disk admission. Keep sampling and requests fixed and measure native attachment, accepted tokens, correctness, placement and both prefill and whole request time."
+}

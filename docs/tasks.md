@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**10 December · verify Flash-Next’s partial-pack storage trade-off.** Only the 26.82 GiB lookup-table shard remains. Both exact restore endpoints return the expected GGUF prefix and byte count. Reacquiring only the missing shard needs 47.54 GiB free with reserve, while a full future restore needs 74.36 GiB. Preserve the current shard through the installed-model comparison and reevaluate it if the Strata Compact lane stays disk-limited. [Exact restore and capacity scenarios](../reports/2026-12-10-flash-q2-storage-rotation-scenarios.json)
+
+**10 December · inspect the installed Qwen4 before choosing a drafter.** The verified three-shard Q4 contains the IQ4_NL lookup table in its second shard and has no embedded NextN head. The publisher’s earlier and current external Q4_0 heads have the same byte count and the same checked header, with different full artifact hashes. The three base shard hashes are identical across the two repository revisions. [Exact layout and draft pins](../reports/2026-12-10-qwen4-installed-q4-shard-and-mtp-layout.json)
+
 **10 December · complete the unchanged 12,267-token repeat.** With checkpoint count zero the model processed all 12,267 tokens again in 1,066.05 s of prefill. It returned the byte-identical strict final in 1,158.64 s, with all seven facts and six source mappings. The middle edit started in the same owned scope. [Exact cold and repeat comparison](../reports/2026-12-10-qwen4-q4-cpu16k-occupied-repeat.json)
 
 **10 December · check Strata's rule on the 10 GiB RTX 3080.** The v0.2.29 CUDA source chooses Compact at 10 GiB and treats its 11.5 GiB comfort threshold as guidance. Standard setup includes an 893 MB vision asset even for a text-only launch. Keep the first admitted run to one 8K slot with drafting explicitly off. [Exact fit rule and memory estimates](../reports/2026-12-10-strata-029-10gib-source-fit-review.json)

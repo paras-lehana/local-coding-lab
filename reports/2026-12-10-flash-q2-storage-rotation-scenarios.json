@@ -1,0 +1,42 @@
+{
+  "date": "10 December 2026",
+  "scope": "Read-only storage scenarios based on earlier full verification and bounded reacquisition probes.",
+  "previous_complete_pack_report": "reports/2026-11-03-flash-next-q2-pack.json",
+  "previous_complete_pack_sha256": "d5da39f01873f916cad3934c8a9714a1a8afc6b22b27f8ae69fce186aed713a9",
+  "free_snapshot_bytes": 15489777664,
+  "volume_total_bytes": 463316447232,
+  "reserve_bytes": 13421772800,
+  "files": [
+    {
+      "filename": "Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00001-of-00002.gguf",
+      "expected_bytes": 37623740192,
+      "earlier_full_sha256": "69820c02ec7d0b45ef2ebb19d6620299db749fe2aded7f39f93c6b88b199b720",
+      "exact_restore_url": "https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF/resolve/ed59f92082b1e93c0e96d60a8b11aab089b52f09/Q2_0/Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00001-of-00002.gguf",
+      "prefix_range": "bytes 0-7/37623740192",
+      "prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+      "locally_available": false,
+      "single_physical_file": false,
+      "new_full_local_hash": false
+    },
+    {
+      "filename": "Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00002-of-00002.gguf",
+      "expected_bytes": 28800138432,
+      "earlier_full_sha256": "316b46f3a2dbd68c900f43136ab9449f9dcc3725dfd8c794847c204bc161e113",
+      "exact_restore_url": "https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF/resolve/ed59f92082b1e93c0e96d60a8b11aab089b52f09/Q2_0/Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00002-of-00002.gguf",
+      "prefix_range": "bytes 0-7/28800138432",
+      "prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+      "locally_available": true,
+      "single_physical_file": true,
+      "new_full_local_hash": false
+    }
+  ],
+  "present_exact_shard_bytes": 28800138432,
+  "missing_exact_shard_bytes": 37623740192,
+  "requires_free_with_present_shard_and_reserve_bytes": 51045512992,
+  "requires_free_with_both_shards_and_reserve_bytes": 79845651424,
+  "recovery_gap_with_present_shard_bytes": 35555735328,
+  "hypothetical_free_after_retirement_bytes": 44289916096,
+  "strata_compact_after_retirement_margin_before_runtime_bytes": 6965397712,
+  "decision": "Keep the one verified shard through the current installed-model and IDE comparisons. Reassess it as a single-file contingency if the Compact or Inkling comparison remains disk-limited and the full Flash pack still cannot qualify. Preserve the two exact recovery pins and all incomplete tests. A future retirement further increases the full recoverable space prerequisite.",
+  "changed_files": 0
+}

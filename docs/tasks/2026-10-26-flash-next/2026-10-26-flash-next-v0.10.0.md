@@ -1,5 +1,7 @@
 # Qwen3.8-Flash-Next: refreshed quant and engine investigation
 
+**10 December · Q2 restore decision.** The 26.82 GiB PLE shard is still present as one physical file. Both exact repository subpaths returned their expected GGUFv3 ranges. Recovering the missing transformer requires **47.54 GiB** free with reserve. Any later rotation of the remaining shard resets the full transfer requirement to **74.36 GiB**. The current priority keeps the shard through the installed Qwen4 and editor runs. [Restore pins and storage scenarios](../../../reports/2026-12-10-flash-q2-storage-rotation-scenarios.json)
+
 **9 December · new engine and effort comparisons.** Tandem v0.5.3 planned a mapped 78 GiB IQ3_S pack for the 31 GiB WSL2 guest with experts on CPU and a VRAM cache. There is no local Tandem inference score. Compare an exact-routing baseline, then the model-specific 268 MiB learned loop, at equal target, effort and task budgets. The published 34% reasoning-token reduction accompanied only a 2.1% wall-time reduction. Measure saved code and instruction fidelity as well as time. [Host probe](../../../reports/2026-12-09-tandem-wsl-host-preflight.json) · [Adapter](https://huggingface.co/sliderforthewin/Looped-Qwen3.8-Flash-Next) · [Matched engine plan](../2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md#engine-comparison)
 
 10November daytime continuation: GPU diagnosis belongs to other agents; the
