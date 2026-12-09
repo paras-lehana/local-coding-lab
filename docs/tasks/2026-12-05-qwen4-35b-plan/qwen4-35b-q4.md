@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+## 10 December JavaScript and editor checks
+
+The unchanged fenced JavaScript merge passed **8/8** frozen checks. The original reply failed the source-only format. The frozen pool grader produced no usable score. A separate test invoked all three callbacks and still observed the returned promise pending at **200 ms**, which confirms the merge and pool results need separate treatment. [Isolated grades](../../../reports/2026-12-10-three-model-isolated-coding-grades.json)
+
+In the isolated VS Code window, `View: Show Continue` surfaced the expected selected model and an empty writable composer. The backend was off throughout this check. A real accepted, saved and graded edit and a subsequent changed-rule read remain open. [Renderer receipt](../../../reports/2026-12-10-continue-owned-renderer-command-proof.json)
+
 **10 December · all four occupied 16K-slot cases closed.** One CPU slot, q8_0 K/V and a 4 GiB working-set ceiling. The two long repeats reprocessed the full input. Cold and unchanged outputs matched byte for byte. The changed rule was applied and omitting its source returned exactly `UNKNOWN`. LFM3's six-file tool comparison followed the clean owned shutdown. [Exact request, memory and event receipts](../../../reports/2026-12-10-qwen4-q4-cpu16k-occupied-closed.json)
 
 | Input case | Actual input | Native prefill | Whole request | Correctness |

@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-10",
+  "procedure": "Run unchanged selected candidate source and original frozen graders under an offline WSL sandbox. Preserve original-output restrictions, native deadlines and complete-task scores independently.",
+  "limitations": [
+    "A JavaScript pool liveness observation confirms a pending successful result. The frozen runner emitted no usable grade for that case.",
+    "The two Qwen2.5-Coder native deadline runs did not produce executable output for their original requests.",
+    "Counts from different frozen tasks cannot be pooled into a comparison score."
+  ],
+  "qwen4_35b_a3b_q4_cpu_capped_javascript": {
+    "grade_receipt_sha256": "29d54457f84d512114b6b86d9bba783f5c5fa0ed9825d0b35f6772a09a8e8d17",
+    "evidence": {
+      "frozen_tasks": {
+        "js_pool": {
+          "task_pass": null,
+          "checks_passed": null,
+          "checks_run": null,
+          "status": "unscored-grader-output",
+          "frozen_outcome_sha256": "0f1446d593124ae534d03dc3d2a2d450a01b0cbcc2bf9a344f1f61e3e160bcda",
+          "frozen_namespace_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc"
+        },
+        "js_merge": {
+          "status": "graded",
+          "task_pass": true,
+          "checks_passed": 8,
+          "checks_run": 8,
+          "all_frozen_checks_reached": true,
+          "frozen_outcome_sha256": "684d46c0965fec1508b65fa8f41ab708f3ef33cbb46ec6d0dae240b97f5b82f1",
+          "frozen_namespace_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc"
+        }
+      },
+      "separate_pool_liveness": {
+        "outcome": "pending-after-200ms",
+        "callbacks_invoked": [
+          0,
+          1,
+          2
+        ]
+      },
+      "pool_liveness_outcome_sha256": "f86a24e9483a1c719caffb2753ffe5464bc5cba57d6269f70d5bf902c970e9f6",
+      "review_sha256": "a8866a11cb3c7cd017d82a48db7346009bf02f83362a7281621b315a7ca192ad",
+      "idle_permit_sha256": "ea7899f36ccc1a24b2533abbf10b343f71dddba75fff9b33c69afb12abbd7724"
+    }
+  },
+  "deepseek_r1_distill_qwen_14b_q4_cpu_8_5_gib": {
+    "sqlite": {
+      "grade_receipt_sha256": "57514d430f32a5c3e2368576cdaf6112a35f01ad3ae0a1c032c645fa4080b0ea",
+      "evidence": {
+        "review": {
+          "task": "sql_islands",
+          "closure": {
+            "receipt_sha256": "0dafba51ec3f3ad9412b5f45105be97260a52a4ea48ecf2abde9797ac6f8e792",
+            "event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703"
+          },
+          "report_sha256": "c9ff76310af5f2aab7dc6f77f5a4163a1ba992ca309816f42c4bd726374e4a4f",
+          "exact_response_sha256": "41a41dedafd604a44ae2bc5969defbe31a7ea82f5124d69189edbe2ee714c4a3",
+          "query_sha256": "9a3dd7af1c87ef80d24b440191464daade6af37a849f73203ca74f8fdd6139ae",
+          "query_offset_utf8_bytes": 1360,
+          "strict_original_format_pass": false
+        },
+        "result": {
+          "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+          "outcome_sha256": "d1c9d3624889f3f0b1332ff22b8940dd76ec8fa5641c0ef98aa840aa49cac8b2",
+          "status": "graded",
+          "task_pass": false,
+          "checks_passed": 0,
+          "checks_run": 20,
+          "all_frozen_checks_reached": true
+        },
+        "idle_permit_sha256": "c990e0c9fe2d60669b40f89dfb3071ac1d9519f03bf9e9979954d421585fe974",
+        "adapter_sha256": "8a79f2d914e59bf80a70a77ace2cd06d3fce6c9fd08b63d59d9b97d2d374971c",
+        "notes": "Only the byte-exact selected query receives the isolated behavior grade."
+      }
+    },
+    "typescript": {
+      "grade_receipt_sha256": "74b599579c230e86c03bf7d02e77529fd80a69cbbc8afe0cdcccf624da323b9d",
+      "evidence": {
+        "review": {
+          "task": "ts_validation",
+          "closure": {
+            "receipt_sha256": "1720c0284a219379a40fcef1b4d1a9d5b7b3fdb52110d9e85fda58f9f593f991",
+            "event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703"
+          },
+          "report_sha256": "1922b1ca840e671908d4f95cf4c82f234fe2a9dc0a1e8e97509203a64d88f33b",
+          "source_sha256": "587fc679ca546fdd84fb94c35fb657fd4f525031bceae423519d8f8a95d33804",
+          "exact_response_sha256": "7be7b8014ca2fa84cdbfda1d16bba931b0601d5569dd4a6f8a8526720f3035e8",
+          "strict_original_format_pass": false
+        },
+        "compiler": {
+          "version": "5.9.3",
+          "files": 125,
+          "bytes": 23568832,
+          "manifest_sha256": "f5eb91b10013e4f96b6a9d740d366f3ddf0820a96045babb81083a52875b357b"
+        },
+        "result": {
+          "status": "graded",
+          "task_pass": false,
+          "checks_passed": 6,
+          "checks_run": 26,
+          "all_frozen_checks_reached": true
+        },
+        "outcome_sha256": "904ec271535da3e9fa4134553563e30d836614ebae9adefb648f92439b9c16bf",
+        "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+        "idle_permit_sha256": "0b363c3c89883f42b4593a9d43752cc11980cc08ba12409cb468bce59be2d89d"
+      }
+    }
+  },
+  "qwen2_5_coder_14b_q4_cpu": {
+    "cross_file": {
+      "grade_receipt_sha256": "9a9682d34df256871673ed548b1e9adeb4772325b15a9aae6b6ac5bc75d4f24e",
+      "evidence": {
+        "review_sha256": "bb7c22bc799654e29d98e8bea375d41b544430fa13f15401d16ae5522dcc5ded",
+        "adapter_sha256": "2d4bb315e8660bec6ec47fbd640930a03fd158984db212ee000d977fad246da4",
+        "grader_pins": {
+          "suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+          "python": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+          "javascript": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+          "isolation": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9"
+        },
+        "tasks": [
+          {
+            "task": "multi_file",
+            "language": "multifile",
+            "request_sha256": "b3660024fb3b31c7a07dd73a638d0823cc636900f3215a9427cc57ee42a8cd24",
+            "collection_sha256": "a4f5b99cd05696e80547ad821e7cfd11c55cadbf3ba35171a0e677013ab4c95b",
+            "response_sha256": "323d7bf819ef9e5ac61e539df6c17f559e8aeaf5ac424f0b93b7bbb316e7fbd5",
+            "observed_delivery_status": "complete",
+            "expected_checks": 15,
+            "status": "graded",
+            "source_sha256": "656efdbc5105bd3fe1ca06201768f6163561006ef1a381946adb05ff5cd1a87b",
+            "selection": {
+              "kind": "fence",
+              "index": 0
+            },
+            "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+            "outcome_sha256": "8ad5c8f314b8bb4b66350465ed527c72ecd0a0712437e33b61e0fafe4a2549e5",
+            "task_pass": false,
+            "checks_passed": 14,
+            "checks_run": 15,
+            "all_frozen_checks_reached": true
+          },
+          {
+            "task": "ts_validation",
+            "language": "typescript",
+            "request_sha256": "7c5a21a4b280d56f20ecda92b44932754ab20a7da1a38306d2b82a78301db6c0",
+            "collection_sha256": "dbeb5ad6b7a841b37b0f453cf3649cd5c4c558bdaffa4c0f411e028b2975dc34",
+            "response_sha256": null,
+            "observed_delivery_status": "incomplete",
+            "expected_checks": 26,
+            "status": "unscored-incomplete-or-unreviewed",
+            "task_pass": null,
+            "checks_passed": null,
+            "checks_run": null
+          },
+          {
+            "task": "sql_report",
+            "language": "sql",
+            "request_sha256": "71d0e3023b9d98f638a445f52211259bc65a8b820f24fb28fff440177eb3ecab",
+            "collection_sha256": "d00f812dcd179344c87f8f090ef669e65a14262952ca372a3cc66cc43cc7aa80",
+            "response_sha256": null,
+            "observed_delivery_status": "incomplete",
+            "expected_checks": 20,
+            "status": "unscored-incomplete-or-unreviewed",
+            "task_pass": null,
+            "checks_passed": null,
+            "checks_run": null
+          }
+        ]
+      }
+    },
+    "javascript_sql": {
+      "grade_receipt_sha256": "b9a92a46113e0cb052e3c4c67b7e73f67afa7b5589098a2b53b85ad713434d5b",
+      "evidence": {
+        "cases": {
+          "js_pool": {
+            "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+            "status": "graded",
+            "task_pass": false,
+            "checks_passed": 6,
+            "checks_run": 11,
+            "all_frozen_checks_reached": true,
+            "outcome_sha256": "4c9e4b61e7458f65712da6834898ec0318637413f647fce262ddcdfb9c8c48e5"
+          },
+          "js_merge": {
+            "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+            "status": "graded",
+            "task_pass": false,
+            "checks_passed": 3,
+            "checks_run": 8,
+            "all_frozen_checks_reached": true,
+            "outcome_sha256": "286a60ad0f3c72519db443b3f2343cf5ddfb6ba7d858311aca7c793d7747fc43"
+          },
+          "sql_islands": {
+            "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+            "outcome_sha256": "466c41dd954aeddeeece46e3d597d6da6ec867a5272b94d03e7023c9ce929b0a",
+            "status": "graded",
+            "task_pass": false,
+            "checks_passed": 0,
+            "checks_run": 20,
+            "all_frozen_checks_reached": true
+          }
+        },
+        "review_sha256": "152733b2bb618ea414b33a1bd9521961f11638ac84a86566d4fa29d2d1f46599",
+        "idle_permit_sha256": "64ff6069b513bc7255e9891e3381d91348392b7b2528b11f5139607401e6a2b8",
+        "adapter_sha256": "035ca0a3ea7a1cc3145d07b027485db380776cb69916e50b69e81ef53cddc449"
+      }
+    },
+    "python_a": {
+      "grade_receipt_sha256": "d0110a77df433f3e745ef54bcc41d8bab540c58b024f9f630993ede1bcb1849f",
+      "evidence": {
+        "review_sha256": "62aa0597fa25ed652d181c326f825656e128e37c5eca406b1d809ef97f152035",
+        "adapter_sha256": "2d4bb315e8660bec6ec47fbd640930a03fd158984db212ee000d977fad246da4",
+        "grader_pins": {
+          "suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+          "python": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+          "javascript": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+          "isolation": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9"
+        },
+        "tasks": [
+          {
+            "task": "dag",
+            "language": "python",
+            "request_sha256": "9cdcabe081957b88553c381a199c3916172bf2e701760d47a60b43122a68b2c6",
+            "collection_sha256": "78e6c985e4bacf73ba3546bacd4823a03a944177c2c4ecf27f2f8f8e80645317",
+            "response_sha256": "af180694da33b70727ac0c22d6316d8ec9888c8fd034c34a56a9e41e8b08964d",
+            "observed_delivery_status": "complete",
+            "expected_checks": 64,
+            "status": "graded",
+            "source_sha256": "5742ffd8660035a16726958fb690caa265b9b4123d8034d06c14c346215bb385",
+            "selection": {
+              "kind": "fence",
+              "index": 0
+            },
+            "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+            "outcome_sha256": "fc6a2eff0e2bc5ba7a93e449eee0af58a2eb8fd1bc1712d3f9e167639d0851f0",
+            "task_pass": false,
+            "checks_passed": 0,
+            "checks_run": 64,
+            "all_frozen_checks_reached": true
+          },
+          {
+            "task": "schedule",
+            "language": "python",
+            "request_sha256": "ca266ce82fae416b016f54e4d34e8d83e09580ef67b88bd074cad049253544fc",
+            "collection_sha256": "6c5f1fdec202fef3dcb20a4666103a60c05e46a3497ffbd9393de7b08eeb1324",
+            "response_sha256": "0bd9ee3da5e0f4ef2d62a79d5ac11ccfae60574b3021691d6c8b62fad90a9a15",
+            "observed_delivery_status": "complete",
+            "expected_checks": 61,
+            "status": "graded",
+            "source_sha256": "7fa7c5664a592804de794aeff19772bb0e2325f7ea5959c0d34cdd7098fed47c",
+            "selection": {
+              "kind": "fence",
+              "index": 0
+            },
+            "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+            "outcome_sha256": "b88e4ee9af42ddea51c135dbda65a56f8c8005c549876b694696f1f6b81a5233",
+            "task_pass": false,
+            "checks_passed": 19,
+            "checks_run": 61,
+            "all_frozen_checks_reached": true
+          },
+          {
+            "task": "intervals",
+            "language": "python",
+            "request_sha256": "df019a5d091ef6388108089df13e22d3bee5e8eb33a3cf77e436ec9172b908dd",
+            "collection_sha256": "46928511b0d444d38d8ae567261dfecd862d19fc71ea3f314c31abb3d66feb1b",
+            "response_sha256": "76fef67356ac43d25ec8827969a4fba194abf158a02c8077372890c9eab128ae",
+            "observed_delivery_status": "complete",
+            "expected_checks": 105,
+            "status": "graded",
+            "source_sha256": "8f06f1e5f186543e8a6d69ae8c8cec6f6fa912c055cb7831175fddb8f831a6fc",
+            "selection": {
+              "kind": "fence",
+              "index": 0
+            },
+            "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+            "outcome_sha256": "1ac7435268a10301c18d8b3e84736199a3c446bd69d1e7bed825ad9ab7e03082",
+            "task_pass": false,
+            "checks_passed": 11,
+            "checks_run": 105,
+            "all_frozen_checks_reached": true
+          }
+        ]
+      }
+    },
+    "python_b": {
+      "grade_receipt_sha256": "fb2c9599150c3c41261c71e67603fe5df46344bd124a1f26435e4ed0b099ba15",
+      "evidence": {
+        "review_sha256": "5eebba4e6b566849b09332c126a12e06ed06631c280ae95cba2794e2f704b1d8",
+        "adapter_sha256": "2d4bb315e8660bec6ec47fbd640930a03fd158984db212ee000d977fad246da4",
+        "grader_pins": {
+          "suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+          "python": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+          "javascript": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+          "isolation": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9"
+        },
+        "tasks": [
+          {
+            "task": "inventory_fix",
+            "language": "python",
+            "request_sha256": "06f52f6f7e37f644ebf89fd717d551995c9bd59348ce4b0a30aefe6773d2756e",
+            "collection_sha256": "01afcaccee2869609a6299f25b41f67d21a90dabcb568d97bfd3e5b122bf68fa",
+            "response_sha256": "74b1511802e7b0ea649b8ae3f375fd246b5ee6064df61f89628ee472ab1c1950",
+            "observed_delivery_status": "complete",
+            "expected_checks": 10,
+            "status": "graded",
+            "source_sha256": "09e839089ff5ee0b8db2c4297cb72e1eb47ecae72e59083c1ce0cca718a016d7",
+            "selection": {
+              "kind": "fence",
+              "index": 0
+            },
+            "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+            "outcome_sha256": "dc31ba6f32c5cb5f127bce1e2a76d4c68f2ff489b4598dbdd0b547096c37ed79",
+            "task_pass": true,
+            "checks_passed": 10,
+            "checks_run": 10,
+            "all_frozen_checks_reached": true
+          },
+          {
+            "task": "csv_stream",
+            "language": "python",
+            "request_sha256": "202d028152fe7bff42dc8d98a2ee48d4efc8abd02f53ef8f3a8b59171e180737",
+            "collection_sha256": "40a7cdd6cec33bbfab0a35c03f74f1e89fd52e1f8f5a99ef4f756f492b885fa8",
+            "response_sha256": "7d6813eca820b8aebfb36fca1690252d6e210b912cde1ede58f016362a3577bd",
+            "observed_delivery_status": "complete",
+            "expected_checks": 120,
+            "status": "graded",
+            "source_sha256": "61d9f6ee05eb013b7cfc59ecd1fbb78ae89d4a40c9ed76dd21d86e83dcbee87c",
+            "selection": {
+              "kind": "fence",
+              "index": 0
+            },
+            "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+            "outcome_sha256": "a708aa7b6b73e9036227335e33ef3b57f261350823c95b782668b78591a54f4f",
+            "task_pass": false,
+            "checks_passed": 44,
+            "checks_run": 120,
+            "all_frozen_checks_reached": true
+          },
+          {
+            "task": "ttl_lru",
+            "language": "python",
+            "request_sha256": "f0615225f99a4b17a9cbfd5278937ce9a1208e6bf5ecee4733b68d99191a3435",
+            "collection_sha256": "0a3adebd304373156a0ff854dbb624c99026bcfc930ab069a2dec53dd946e595",
+            "response_sha256": "af99c8e3f5f9fcb59097de75f84d081f154f4037d434148d3e1b62cf3acc5476",
+            "observed_delivery_status": "complete",
+            "expected_checks": 34,
+            "status": "graded",
+            "source_sha256": "431228724d09de1d56eae233c9e33dab4881a54efd8d7dd58afced657ded43d2",
+            "selection": {
+              "kind": "fence",
+              "index": 0
+            },
+            "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+            "outcome_sha256": "745e235c412e121ef2b9329ab82b973615e3109868e0e9df23f1c60d52d03602",
+            "task_pass": false,
+            "checks_passed": 4,
+            "checks_run": 34,
+            "all_frozen_checks_reached": true
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,5 +1,24 @@
 # Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
 
+## 10 December isolated grading
+
+| Frozen task | Checks | Result |
+|---|---:|---|
+| Inventory fix | 10/10 | Passed from the unchanged selected candidate |
+| Cross-file load and merge | 14/15 | One contract check failed |
+| JavaScript worker pool | 6/11 | Partial behavior |
+| JavaScript merge | 3/8 | Partial behavior |
+| SQLite interval islands | 0/20 | All checks reached |
+| Python DAG | 0/64 | All checks reached |
+| Python scheduling | 19/61 | Partial behavior |
+| Python interval aggregation | 11/105 | Partial behavior |
+| Python CSV stream | 44/120 | Partial behavior |
+| Python TTL/LRU | 4/34 | Partial behavior |
+| TypeScript validation | Unscored | Native request reached 1,200 s |
+| SQLite report | Unscored | Native request reached 1,200 s |
+
+The cross-file trio used the 6 GiB CPU ceiling. The other nine requests used the 8.5 GiB ceiling. One entire task passed in isolated execution, and ten requests delivered visible answers. Keep the original source-only contract separate from grading a byte-exact selected fence. The 8.5 GiB invoice replay would test whether the native deadline was sensitive to the working-set ceiling. [Frozen selections and grades](../../../reports/2026-12-10-three-model-isolated-coding-grades.json)
+
 **38th observed checkpoint.** The official Q4 produced exact `READY` in **6.141 s** and exact `logs/आज.txt` in **18.390 s** on Windows CPU. The short results establish that the installed model serves coherent text. File grounding, code quality and editor integration have separate checks. [Native qualification](../../../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-first-qualification.json) · [Dense 14B plan](../../model-research/2026-12-07/dense14b-coding-and-reasoning-plan.md)
 
 ## Exact file and runtime

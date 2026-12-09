@@ -1,5 +1,9 @@
 # DeepSeek-R1-Distill-Qwen-14B Q4_K_M on Windows
 
+## 10 December isolated grading
+
+The original SQLite and TypeScript replies failed the strict source format. The exact selected SQLite query scored **0/20** and the unchanged fenced TypeScript scored **6/26** using TypeScript **5.9.3**. Both reached all frozen checks. The multi-file and TTL/LRU deadlines remain separate incomplete requests. The native Hindi-budget and higher-residency multi-file retries await fresh RAM admission with the current desktop apps open. [Frozen selections and grades](../../../reports/2026-12-10-three-model-isolated-coding-grades.json)
+
 The first CPU trial uses an **8.5 GiB** process-residency ceiling and a single **4K** slot. The two original requests use their **192-token** allowances entirely in reasoning. The later publisher-style greeting returned `READY` after leading newlines in **140.92 s**. Coding collection has two visible deliveries with format failures and two deadlines. [Original short qualification](../../../reports/2026-12-07-deepseek-r1-distill-14b-q4-k-m-cpu-4k-first-qualification.json) · [First visible greeting](../../../reports/2026-12-10-deepseek-14b-ws8p5-visible-greeting.json)
 
 ## Why this model
