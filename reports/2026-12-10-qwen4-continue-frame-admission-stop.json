@@ -1,0 +1,31 @@
+{
+  "schema": "qwen4-normal-continue-frame-admission-stop-v1",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "backend_ready_seconds": 5.437000000005355,
+  "verified_native_job_closure_sha256": "adb59e35db0ac1f22ab2146ec983a378fae49336187b772350212960eba1aabe",
+  "unchanged_event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703",
+  "submitted_request_count": 0,
+  "after_focus_error": "Normal Continue frame not uniquely identified",
+  "matching_frame_count_in_original_log": null,
+  "source_delivery_or_edit_grade": null,
+  "operator_error_log_sha256": "37dc68c0996aecf28644c0f41feb03907d9d6dac572f34a910cb8a60b3a6e921",
+  "owned_ui_close_log_sha256": "6874b618fc9b531511a106c0348a46cfeb96310f051238a2e18bdafa229a4985",
+  "prepared_retry": {
+    "script_sha256": "825c448db7ba6a2b5659d025585a1b1c972904c804876ac4e27c9edf4aa29d64",
+    "selector_sha256": "9dc5dcda7b72e28fbb8902454b85fd537fcc1d4beef1a24d9c98f604f4cb6651",
+    "same_packet_and_config_plan": true,
+    "fixture_only_prepared": true,
+    "isolated_selector_checks": [
+      "waits for late readiness",
+      "skips hidden frame",
+      "skips detached frame",
+      "rejects two visible composers",
+      "rejects read-only composer"
+    ],
+    "scoped_ui_or_native_retry_started": false,
+    "controller_sha256": "d472a8dedfda922b0af20cb04cf7ac1ab89f8464f2c776ac63d19e71f4f00ebc",
+    "renderer_probe_runs_before_model_load": true,
+    "retry_queue_state": "waiting-for-python-b-grader"
+  },
+  "disposition": "The failed client attempt contributes no model output or save score. The queued model successor uses the independently verified closed backend."
+}

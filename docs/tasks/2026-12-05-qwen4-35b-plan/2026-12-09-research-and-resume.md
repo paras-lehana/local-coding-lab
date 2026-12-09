@@ -6,6 +6,8 @@
 
 The first 8.5 GiB Python Job delivered all three cases and closed, with source-reviewed correctness or complexity issues in each. The second Job delivered inventory and started CSV. LFM3's idle transfer now has **163.90 MB** of verified duplicate previews against a **134.85 MB** measured shortfall. [Python results](../../../reports/2026-12-10-qwen25-coder14-ws8p5-python-a-closed.json) · [Expanded cleanup plan](../../../reports/2026-12-10-lfm3-expanded-preview-space-review.json)
 
+The 14B coder completed collection of **12** frozen prompts, with 10 visible answers and two deadlines. Qwen4's editor retry stopped at the composer check before sending a request. A fresh, separately queued attempt will verify the visible composer before backend launch. In the idle interval the installer verified the complete LFM3 weights. DeepSeek's first bounded greeting is running, and LFM3's qualification follows the DeepSeek sequence. [Full 14B collection](../../../reports/2026-12-10-qwen25-coder14-ws8p5-python-b-and-full12-collection.json) · [Qwen4 editor stop](../../../reports/2026-12-10-qwen4-continue-frame-admission-stop.json) · [Verified LFM3 transfer](../../../reports/2026-12-10-lfm3-q4-transfer-verified.json)
+
 ## Status and ranking
 
 The latest append brings the ledger to **1,376 configuration rows and 1,228 sealed attempts**, preserving all 1,220 earlier seals. Eight additions record the two closed 14B memory cohorts, including both deadline outcomes and four completed coding deliveries. The isolated grades and the earlier interrupted Continue Agent edit remain open. [Current table](../../../reports/2026-12-10-experiment-tables-coder14-residency-and-coding-v1/index.md)

@@ -323,6 +323,8 @@ The private captures are `qwen4-35b-owned-editor-run-20261206-a/backend/wire/req
 
 **7 December offline grading.** The unchanged replacement proposed by that real `edit_existing_file` call passes **6/6 isolated merge groups, 12/12 points**. It retains defaults and unknown keys, respects falsy values, replaces dictionary/scalar conflicts, isolates nested mutables, separates repeated calls, and rejects invalid roots. The original VS Code target remains byte-identical. Continue's acceptance, the saved edit, and the follow-up source read have separate pending checks. [Exact proposed code grade](../../../reports/2026-12-07-qwen4-35b-q4-archived-continue-proposal-grade.json)
 
+**10 December editor retry.** The owned backend reached readiness. The UI stopped before dispatch because the Continue frame could not be uniquely identified. The native receipt shows clean shutdown and the recorder contains zero requests. A fresh retry with the same fixture waits for the current inference and grading queue. It checks the selected visible composer before loading the backend. The new selector passed simulated frame readiness and uniqueness checks. [Client stop and retry evidence](../../../reports/2026-12-10-qwen4-continue-frame-admission-stop.json)
+
 **Supplemental TTL comparison.** The same unchanged capped Qwen4 Python that passed 34/34 rejects a NaN TTL with `ValueError`. The same input on Bonsai 2.5 and Dory 4B left the item retrievable after advancing the clock. This is a separate diagnostic with the original frozen scores retained. [Qwen4 NaN](../../../reports/2026-12-07-qwen4-35b-q4-ttl-nan-diagnostic.json) · [Bonsai NaN](../../../reports/2026-12-07-bonsai-2p5-gpu30-ttl-nan-diagnostic.json)
 
 ## Checklist before rotation

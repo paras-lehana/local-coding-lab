@@ -26,6 +26,8 @@ Both stock assistant-continuation modes parse but add extra thinking tags to the
 
 The stock assistant-continuation variants inserted extra thinking tags, so neither sent a native request. A separately pinned template changes only the opening of the generated assistant turn. The preflight verified the original user text and exactly one thinking start. With temperature 0.6 and seed 73, the native request had 12 input tokens and used all 192 output tokens in **92.000 s**. It returned no visible final. The owned Job closed with the same Windows events, and sampled RAM stayed at or above **7.13 GiB available**. The fixed render verified prompt delivery. A bounded publisher-style arm and the frozen coding questions are still pending. [Stock render capture](../../../reports/2026-12-07-deepseek-14b-q4-greeting-publisher-ws8p5-s73.json) · [Pinned-template request](../../../reports/2026-12-07-deepseek-14b-q4-greeting-publisher-ws8p5-s73-template.json)
 
+**10 December · follow-up active.** The first publisher-template arm requests a 256-token reasoning budget and 640 total output tokens, with a 600-second greeting limit at the reviewed **6 GiB** ceiling. The active request has no final yet. For later arms, the worker verified the same command and template against the earlier 8.5 GiB record. It selects 8.5 GiB when admission has at least **12.5 GiB available RAM** and **12 GiB commit headroom**. A fresh guard checks those floors at launch. The current 6 GiB arm retains its existing limits. [Earlier high-residency proof](../../../reports/2026-12-07-deepseek-14b-q4-greeting-publisher-ws8p5-s73-template.json)
+
 ## Checklist
 
 | Area | Status |

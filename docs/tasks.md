@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · finish the 14B collection and advance the model queue.** Verified all 12 coding attempts, 10 complete replies and two deadline streams. Queued the final Python grade. The Qwen4 client stopped before any request and has a fresh scoped retry queued. Verified the complete LFM3 artifact, then confirmed the live DeepSeek greeting. [14B collection](../reports/2026-12-10-qwen25-coder14-ws8p5-python-b-and-full12-collection.json) · [Editor stop](../reports/2026-12-10-qwen4-continue-frame-admission-stop.json) · [LFM3 transfer](../reports/2026-12-10-lfm3-q4-transfer-verified.json)
+
 **10 December · verify the CSV delivery and final frozen prompt dispatch.** Reviewed the original streaming parser and identified chunk-state and record-boundary errors. The same 8.5 GiB Job began the TTL/LRU case. [CSV source review](../reports/2026-12-10-qwen25-coder14-ws8p5-csv-source-review.json)
 
 **10 December · close the first Python group and expand the LFM3 space plan.** Verified closure and all three Python answers, queued isolated grading, then reviewed the next group's completed inventory answer. Confirmed 335 exact preview copies against published files and switched the idle transfer to the expanded plan. The check removed no files. [Python group](../reports/2026-12-10-qwen25-coder14-ws8p5-python-a-closed.json) · [Disk preflight](../reports/2026-12-10-lfm3-expanded-preview-space-review.json)

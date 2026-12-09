@@ -1,0 +1,345 @@
+{
+  "schema": "qwen25-coder14-grouped-full12-delivery-v1",
+  "model": "Qwen2.5-Coder-14B-Instruct Q4_K_M",
+  "closed_job": true,
+  "native_receipt_sha256": "31623cedd651fd930716fedb1ddfa509e4ff011d5b9b14129303295986272bb1",
+  "event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703",
+  "command_sha256": "23ab8f9523b37fa3b4278ae412868fb7b2d9868f6f4d253e32bf1e31b0bf15a8",
+  "collector_result_sha256": "fcd72512f48b69de65a7792865f8bb1256ee5675d5a11162fea19fcd21c409ec",
+  "working_set_cap_gib": 8.5,
+  "cases": {
+    "greeting": {
+      "delivery": {
+        "status": "complete",
+        "finish": "stop",
+        "error": null,
+        "whole_seconds": 6.514999999999418,
+        "budget": 120,
+        "render_tokens": 36,
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 36,
+          "total_tokens": 38,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 36,
+          "prompt_ms": 5731.612,
+          "prompt_per_token_ms": 159.21144444444445,
+          "prompt_per_second": 6.280955514783624,
+          "predicted_n": 2,
+          "predicted_ms": 453.604,
+          "predicted_per_token_ms": 453.604,
+          "predicted_per_second": 2.2045660973007295
+        },
+        "first_visible_seconds": 5.781999999999243,
+        "wire_sha256": "8720c465abacfd86a7329e97894c8a32710d1e7756d3341770e1c685f010ec79",
+        "response_sha256": "5ef3493ce90921b2f14d8932df268acac4cbd8ef3799c69c2c2701f0e4897d0c",
+        "raw_code_grade": null,
+        "exact_ready": true
+      },
+      "render": {
+        "tokens": 36,
+        "sha256": "9e02c4f8646e69e4c44cb3022baf2001974b201da14280135bd083fab795e405"
+      },
+      "sampling": {
+        "seed": 73,
+        "temperature": 0,
+        "max_tokens": 96,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0,
+        "stream": true,
+        "cache_prompt": false
+      },
+      "visible_final_sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526",
+      "final_starts_with_markdown_fence": false,
+      "partial_stream": null,
+      "behavior_grade": null
+    },
+    "inventory_fix": {
+      "delivery": {
+        "status": "complete",
+        "finish": "stop",
+        "error": null,
+        "whole_seconds": 105.125,
+        "budget": 1200,
+        "render_tokens": 181,
+        "usage": {
+          "completion_tokens": 161,
+          "prompt_tokens": 181,
+          "total_tokens": 342,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 181,
+          "prompt_ms": 28519.348,
+          "prompt_per_token_ms": 157.5654585635359,
+          "prompt_per_second": 6.346568652270732,
+          "predicted_n": 161,
+          "predicted_ms": 76236.13,
+          "predicted_per_token_ms": 476.4758125,
+          "predicted_per_second": 2.0987424204245415
+        },
+        "first_visible_seconds": 28.593999999997322,
+        "wire_sha256": "06f52f6f7e37f644ebf89fd717d551995c9bd59348ce4b0a30aefe6773d2756e",
+        "response_sha256": "74b1511802e7b0ea649b8ae3f375fd246b5ee6064df61f89628ee472ab1c1950",
+        "raw_code_grade": null
+      },
+      "render": {
+        "tokens": 181,
+        "sha256": "55f79e45927f2bf8941ce3b4b64edcf1c8ab918ac172ce8f5a9ecb2c8ec37a42"
+      },
+      "sampling": {
+        "seed": 73,
+        "temperature": 0,
+        "max_tokens": 3072,
+        "top_k": 20,
+        "top_p": 0.95,
+        "min_p": 0,
+        "stream": true,
+        "cache_prompt": false
+      },
+      "visible_final_sha256": "7bae67527daa7c3dfb6d379981aba6273be50ca2159f1850625d3088c9794329",
+      "final_starts_with_markdown_fence": true,
+      "partial_stream": null,
+      "behavior_grade": null,
+      "source_review": {
+        "format_pass": false,
+        "selection": {
+          "kind": "fence",
+          "index": 0
+        },
+        "source_sha256": "09e839089ff5ee0b8db2c4297cb72e1eb47ecae72e59083c1ce0cca718a016d7"
+      }
+    },
+    "csv_stream": {
+      "delivery": {
+        "status": "complete",
+        "finish": "stop",
+        "error": null,
+        "whole_seconds": 160.64100000000326,
+        "budget": 1200,
+        "render_tokens": 186,
+        "usage": {
+          "completion_tokens": 288,
+          "prompt_tokens": 186,
+          "total_tokens": 474,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 186,
+          "prompt_ms": 28670.298,
+          "prompt_per_token_ms": 154.1413870967742,
+          "prompt_per_second": 6.487550286362563,
+          "predicted_n": 288,
+          "predicted_ms": 131584.322,
+          "predicted_per_token_ms": 458.48195818815327,
+          "predicted_per_second": 2.1811109077265303
+        },
+        "first_visible_seconds": 28.702999999994063,
+        "wire_sha256": "202d028152fe7bff42dc8d98a2ee48d4efc8abd02f53ef8f3a8b59171e180737",
+        "response_sha256": "7d6813eca820b8aebfb36fca1690252d6e210b912cde1ede58f016362a3577bd",
+        "raw_code_grade": null
+      },
+      "render": {
+        "tokens": 186,
+        "sha256": "ad017621a5f1ee0899836fb2f3d777d2243a1ebaaddd9a8f85a7be0237796f96"
+      },
+      "sampling": {
+        "seed": 73,
+        "temperature": 0,
+        "max_tokens": 3072,
+        "top_k": 20,
+        "top_p": 0.95,
+        "min_p": 0,
+        "stream": true,
+        "cache_prompt": false
+      },
+      "visible_final_sha256": "4874589bb3c783e931b067d7351e2c9be8c472e69eb6b347c2cfa15907a4c61d",
+      "final_starts_with_markdown_fence": true,
+      "partial_stream": null,
+      "behavior_grade": null,
+      "source_review": {
+        "format_pass": false,
+        "selection": {
+          "kind": "fence",
+          "index": 0
+        },
+        "source_sha256": "61d9f6ee05eb013b7cfc59ecd1fbb78ae89d4a40c9ed76dd21d86e83dcbee87c"
+      }
+    },
+    "ttl_lru": {
+      "delivery": {
+        "status": "complete",
+        "finish": "stop",
+        "error": null,
+        "whole_seconds": 170.625,
+        "budget": 1200,
+        "render_tokens": 181,
+        "usage": {
+          "completion_tokens": 312,
+          "prompt_tokens": 181,
+          "total_tokens": 493,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 181,
+          "prompt_ms": 28250.735,
+          "prompt_per_token_ms": 156.08140883977902,
+          "prompt_per_second": 6.406912952884235,
+          "predicted_n": 312,
+          "predicted_ms": 141784.299,
+          "predicted_per_token_ms": 455.89806752411573,
+          "predicted_per_second": 2.19347277655899
+        },
+        "first_visible_seconds": 28.312000000005355,
+        "wire_sha256": "f0615225f99a4b17a9cbfd5278937ce9a1208e6bf5ecee4733b68d99191a3435",
+        "response_sha256": "af99c8e3f5f9fcb59097de75f84d081f154f4037d434148d3e1b62cf3acc5476",
+        "raw_code_grade": null
+      },
+      "render": {
+        "tokens": 181,
+        "sha256": "8235a521939d5ffc964117009dc5e3e82210caad47a3e51e0683cd9377d5188b"
+      },
+      "sampling": {
+        "seed": 73,
+        "temperature": 0,
+        "max_tokens": 3072,
+        "top_k": 20,
+        "top_p": 0.95,
+        "min_p": 0,
+        "stream": true,
+        "cache_prompt": false
+      },
+      "visible_final_sha256": "c31a283e2fb5f2f08ff000445afa59b26e4e3aa1f74dea480b7de968c0578779",
+      "final_starts_with_markdown_fence": true,
+      "partial_stream": null,
+      "behavior_grade": null,
+      "source_review": {
+        "format_pass": false,
+        "selection": {
+          "kind": "fence",
+          "index": 0
+        },
+        "source_sha256": "431228724d09de1d56eae233c9e33dab4881a54efd8d7dd58afced657ded43d2",
+        "finding": "Eviction calls a keyword argument supported by OrderedDict on a plain dict. It raises TypeError after removing an entry from the main cache. Capacity is also checked before determining whether the key already exists.",
+        "past_observation": {
+          "report": "reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-ttl-lru.json",
+          "sha256": "e9c4c74b73908712ad9bc5dbb4f43462ed12a74f027ab7ca523da336746623cf",
+          "source_bytes_match_prior_grade": false,
+          "prior_checks_passed": 4,
+          "prior_checks_run": 34
+        }
+      }
+    }
+  },
+  "previous_source_reviews": {
+    "inventory_fix": {
+      "path": "reports/2026-12-10-qwen25-coder14-ws8p5-inventory-source-review.json",
+      "sha256": "d4ef18ae662f516b918b3c8e4e2ca4a2f0ac13eea74690b89f07e73b507f57e3"
+    },
+    "csv_stream": {
+      "path": "reports/2026-12-10-qwen25-coder14-ws8p5-csv-source-review.json",
+      "sha256": "1172fd3ab0991e7fb24e7291bce705bdcccbe3c39531fb83c3973c23635a0a9b"
+    }
+  },
+  "earlier_closed_groups": [
+    {
+      "path": "reports/2026-12-10-qwen25-coder14-q4-cpu-ws6-cross-file-closed.json",
+      "sha256": "6a5d0f2d19de405c53dd88fb22f5e7d80da6bc116d353c0a3cd783e8b4e910b2"
+    },
+    {
+      "path": "reports/2026-12-10-qwen25-coder14-ws8p5-js-sql-closed.json",
+      "sha256": "ebecd55d954217711a8314c6a8b31d4c1c866435d4b1825103d4b07985ebec3e"
+    },
+    {
+      "path": "reports/2026-12-10-qwen25-coder14-ws8p5-python-a-closed.json",
+      "sha256": "1e266ec7248a79c322d04beb82b7994eeafb15c8af2118d398a1912f779d2740"
+    }
+  ],
+  "full12_collection": {
+    "attempted": 12,
+    "complete_visible": 10,
+    "deadline": 2,
+    "cases": {
+      "multi_file": {
+        "status": "complete",
+        "wall_seconds": 805.1399999999994,
+        "response_sha256": "323d7bf819ef9e5ac61e539df6c17f559e8aeaf5ac424f0b93b7bbb316e7fbd5"
+      },
+      "ts_validation": {
+        "status": "incomplete",
+        "wall_seconds": 1200.015999999996,
+        "response_sha256": null
+      },
+      "sql_report": {
+        "status": "incomplete",
+        "wall_seconds": 1200.0,
+        "response_sha256": null
+      },
+      "js_pool": {
+        "status": "complete",
+        "wall_seconds": 135.79699999999866,
+        "response_sha256": "81487fceef3fb59ff6d39e271ebf0333ee3a01b37ca1d850304ade11bdd4f348"
+      },
+      "js_merge": {
+        "status": "complete",
+        "wall_seconds": 98.09300000000076,
+        "response_sha256": "bd2fcb8ac59aeb31511a76b9a180729b5c63753f81d0df7892446211b5bb79a3"
+      },
+      "sql_islands": {
+        "status": "complete",
+        "wall_seconds": 102.0789999999979,
+        "response_sha256": "f753871850a88fcf535b29e708d19cf9557142aaca40784f2463eb427fd36012"
+      },
+      "dag": {
+        "status": "complete",
+        "wall_seconds": 160.03100000000268,
+        "response_sha256": "af180694da33b70727ac0c22d6316d8ec9888c8fd034c34a56a9e41e8b08964d"
+      },
+      "schedule": {
+        "status": "complete",
+        "wall_seconds": 138.26499999999942,
+        "response_sha256": "0bd9ee3da5e0f4ef2d62a79d5ac11ccfae60574b3021691d6c8b62fad90a9a15"
+      },
+      "intervals": {
+        "status": "complete",
+        "wall_seconds": 154.59300000000076,
+        "response_sha256": "76fef67356ac43d25ec8827969a4fba194abf158a02c8077372890c9eab128ae"
+      },
+      "inventory_fix": {
+        "status": "complete",
+        "wall_seconds": 105.125,
+        "response_sha256": "74b1511802e7b0ea649b8ae3f375fd246b5ee6064df61f89628ee472ab1c1950"
+      },
+      "csv_stream": {
+        "status": "complete",
+        "wall_seconds": 160.64100000000326,
+        "response_sha256": "7d6813eca820b8aebfb36fca1690252d6e210b912cde1ede58f016362a3577bd"
+      },
+      "ttl_lru": {
+        "status": "complete",
+        "wall_seconds": 170.625,
+        "response_sha256": "af99c8e3f5f9fcb59097de75f84d081f154f4037d434148d3e1b62cf3acc5476"
+      }
+    },
+    "mixed_working_set_ceiling_gib": [
+      6,
+      8.5
+    ],
+    "isolated_suite_score": null
+  }
+}

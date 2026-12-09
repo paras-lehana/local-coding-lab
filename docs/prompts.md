@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · verify the last coding response and resume model rotation.** Reconciled the exact TTL/LRU answer and closed collection, checked why the owned Continue retry sent nothing, and queued a visibility-gated retry. Confirmed LFM3's exact transfer and the next live DeepSeek request. [Collection](../reports/2026-12-10-qwen25-coder14-ws8p5-python-b-and-full12-collection.json) · [Editor evidence](../reports/2026-12-10-qwen4-continue-frame-admission-stop.json)
+
 **10 December · track Python correctness and available transfer space.** Bound the completed intervals and inventory responses to their exact prompts. Verified the new table's disposable private copies and the idle transfer's preview-only, fallback and sufficient-space paths. [Inventory](../reports/2026-12-10-qwen25-coder14-ws8p5-inventory-source-review.json) · [Verified space](../reports/2026-12-10-lfm3-expanded-preview-space-review.json)
 
 **10 December · update the shared configuration table.** Matched the closed native receipts and appended eight coding and greeting attempts, including the TypeScript and SQL deadlines. The live worker advanced to intervals after completing scheduling. [Canonical table](../reports/2026-12-10-experiment-tables-coder14-residency-and-coding-v1/index.md)
