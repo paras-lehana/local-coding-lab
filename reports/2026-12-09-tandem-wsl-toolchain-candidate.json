@@ -1,0 +1,106 @@
+{
+  "schema": "tandem-linux-wsl-portable-build-candidate-v1",
+  "source_commit": "59551209cc29eae785cc09cf1d9d78a4ea755acc",
+  "patch_url": "https://raw.githubusercontent.com/ewhacc/tandem.cpp/59551209cc29eae785cc09cf1d9d78a4ea755acc/tandem.patch",
+  "patch_sha256": "a739553beae3a59f5642160886395e326b8126b47c8328ef25d1481ebfd9d63c",
+  "base_llama_cpp_commit": "f5222f25c18da062ab2b8a2dbbfbf4feae398566",
+  "target_architecture": "Linux x86-64 CUDA sm_86",
+  "cuda_index_url": "https://developer.download.nvidia.com/compute/cuda/redist/redistrib_13.3.0.json",
+  "candidate_components": [
+    {
+      "component": "cccl",
+      "version": "13.3.3.3.1",
+      "file": "cccl/linux-x86_64/cccl-linux-x86_64-13.3.3.3.1-archive.tar.xz",
+      "bytes": 1262040,
+      "sha256": "67746da12f16229ac4ebde78ce7895e42b069d1d3e2ae2d2d25f90bc43679d68"
+    },
+    {
+      "component": "cuda_crt",
+      "version": "13.3.33",
+      "file": "cuda_crt/linux-x86_64/cuda_crt-linux-x86_64-13.3.33-archive.tar.xz",
+      "bytes": 99372,
+      "sha256": "4755d36d24c6ef7697a2d3e1dbb23c4562c9c0d97d48390d4cbd8ab32dec5b5f"
+    },
+    {
+      "component": "cuda_cudart",
+      "version": "13.3.29",
+      "file": "cuda_cudart/linux-x86_64/cuda_cudart-linux-x86_64-13.3.29-archive.tar.xz",
+      "bytes": 1573744,
+      "sha256": "1e59c4888267d27ba1a9bd0f3669a6439db1334a96e754cd9013c7c73e18dc9d"
+    },
+    {
+      "component": "cuda_culibos",
+      "version": "13.3.33",
+      "file": "cuda_culibos/linux-x86_64/cuda_culibos-linux-x86_64-13.3.33-archive.tar.xz",
+      "bytes": 21452,
+      "sha256": "db36b1381bb3105f2f13591393131d93f501958ebd44e9d0d52234cbbaf8cbd0"
+    },
+    {
+      "component": "cuda_nvcc",
+      "version": "13.3.33",
+      "file": "cuda_nvcc/linux-x86_64/cuda_nvcc-linux-x86_64-13.3.33-archive.tar.xz",
+      "bytes": 31609400,
+      "sha256": "93b098bda4a562ebf3541523ce82adc43f106a81dcf28bcbf8f0d8e093d1c66f"
+    },
+    {
+      "component": "cuda_nvrtc",
+      "version": "13.3.33",
+      "file": "cuda_nvrtc/linux-x86_64/cuda_nvrtc-linux-x86_64-13.3.33-archive.tar.xz",
+      "bytes": 69662780,
+      "sha256": "9e8f78278215babd1236b137252424ca7912c185bd093201f5d97f7dd763b74a"
+    },
+    {
+      "component": "libcublas",
+      "version": "13.5.1.27",
+      "file": "libcublas/linux-x86_64/libcublas-linux-x86_64-13.5.1.27-archive.tar.xz",
+      "bytes": 813601980,
+      "sha256": "35a898360520d6101ffcaf36c0d04496b54d4fc2afb82f7fce44218c54513808"
+    },
+    {
+      "component": "libnvfatbin",
+      "version": "13.3.29",
+      "file": "libnvfatbin/linux-x86_64/libnvfatbin-linux-x86_64-13.3.29-archive.tar.xz",
+      "bytes": 466904,
+      "sha256": "f3e933b61a26f7b1f8b053bac4a66193e115b006911e2e493623ca01ec8560d4"
+    },
+    {
+      "component": "libnvjitlink",
+      "version": "13.3.33",
+      "file": "libnvjitlink/linux-x86_64/libnvjitlink-linux-x86_64-13.3.33-archive.tar.xz",
+      "bytes": 56144284,
+      "sha256": "f79e25bb1ef2f22f26c09897f6cb8719634f38e7330bd4700a1ea9ec9591eaff"
+    },
+    {
+      "component": "libnvptxcompiler",
+      "version": "13.3.33",
+      "file": "libnvptxcompiler/linux-x86_64/libnvptxcompiler-linux-x86_64-13.3.33-archive.tar.xz",
+      "bytes": 10228368,
+      "sha256": "6c362578a8de750d28ae52efe5b3d2927983584293a9be24d40893e0f6ed73dd"
+    },
+    {
+      "component": "libnvvm",
+      "version": "13.3.33",
+      "file": "libnvvm/linux-x86_64/libnvvm-linux-x86_64-13.3.33-archive.tar.xz",
+      "bytes": 49180068,
+      "sha256": "fc9c1fd5844e44c0e5eeb051378c1b13cf0e3bb3fe4966d5103c38885424f802"
+    }
+  ],
+  "cmake": {
+    "file": "cmake-3.31.6-linux-x86_64.tar.gz",
+    "url": "https://github.com/Kitware/CMake/releases/download/v3.31.6/cmake-3.31.6-linux-x86_64.tar.gz",
+    "bytes": 55010959,
+    "sha256": "5a1133ff103c71eb5120e2cc3de922733e7d8a26a98ae716397e8676adb367bf",
+    "checksum_manifest": "https://github.com/Kitware/CMake/releases/download/v3.31.6/cmake-3.31.6-SHA-256.txt"
+  },
+  "compressed_archive_bytes": 1088861351,
+  "free_E_bytes_observed": 14607704064,
+  "free_after_reserved_lfm_q4_budget_bytes": 86303456,
+  "compressed_minimum_shortfall_bytes": 1002557895,
+  "closure_status": "metadata shortlist, configure and ELF link verification pending",
+  "downloads_extracted_built_or_served": false,
+  "patch_bytes": 1125719,
+  "last_measured_native_workload": "Qwen4 context on Windows, one guarded CPU process",
+  "workspace_target": "E drive, portable compiler and project build, under WSL2",
+  "next_capacity_check": "Recheck model reservations, full extracted footprint, compiler scratch, and build outputs before acquisition",
+  "comparison_rule": "Compile identical llama.cpp base and patched source with one toolchain and sm_86. Check same GGUF, device/cache placement, input bytes, tool settings, and successful replies before comparing latency."
+}

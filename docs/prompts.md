@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**9 December · continue freshness, context and engine preparation.** Verified the clean 4K exit, correct changed fact and exact abstention. The 6,144-token successor passed admission and began prefill. Collected the official hashes and sizes for the first Tandem WSL compiler shortlist while the native benchmark ran. [Four-case receipt](../reports/2026-12-09-qwen4-q4-cpu8k-occupied-4096-closed.json) · [Compiler metadata](../reports/2026-12-09-tandem-wsl-toolchain-candidate.json)
+
 **9 December · continue the active campaign.** Verified the running Qwen4 context Job by process and listener ownership. Graded the cold 4,066-token response, reviewed app-safe disk cleanup and verified the official LFM3 and Bolt E4B pins. Prepared the next live editor diagnostic, a clean transfer interval and the installed DeepSeek follow-ups. [Results and status](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)
 
 **9 December evening · continue the full campaign, recover memory safely and advance independently.** Preserved open applications while reclaiming idle browser pages. Qualified a smaller Qwen4 CPU working set on both reasoning settings and resumed the actual Continue edit with fresh model, source and editor ownership checks. Retained the previous graphics-timeout history. [Model measurements](../reports/2026-12-09-qwen4-q4-cpu-4gib-qualification.json) · [Full plan](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)

@@ -1,0 +1,424 @@
+{
+  "pinned_base": "f5222f25c18da062ab2b8a2dbbfbf4feae398566",
+  "pinned_patch_sha256": "a739553beae3a59f5642160886395e326b8126b47c8328ef25d1481ebfd9d63c",
+  "git_tree_sha256": "34ab943e39c9e56e6340e40e450a14d16d5bdfafbd4ac71f5373a742ffb5c659",
+  "total": 59,
+  "existing": 52,
+  "new": 7,
+  "affected_files": [
+    {
+      "path": "common/arg.cpp",
+      "target": "common/arg.cpp",
+      "base_blob": "e6d6450f4a464e29b2bf40db0165403c51171708",
+      "patch_source_prefix": "e6d6450",
+      "patch_result_prefix": "3b81af0"
+    },
+    {
+      "path": "common/common.cpp",
+      "target": "common/common.cpp",
+      "base_blob": "221f0897cacec374e84553df2575fc8969364216",
+      "patch_source_prefix": "221f089",
+      "patch_result_prefix": "3e0e9fa"
+    },
+    {
+      "path": "ggml/src/ggml-cuda/common.cuh",
+      "target": "ggml/src/ggml-cuda/common.cuh",
+      "base_blob": "6b36ca90b936da27d1593ea31f8ce681b98c98fb",
+      "patch_source_prefix": "6b36ca9",
+      "patch_result_prefix": "f5e4a24"
+    },
+    {
+      "path": "common/common.h",
+      "target": "common/common.h",
+      "base_blob": "cd89a27e92ba10ec6d4e0262afcf48ef69f89b76",
+      "patch_source_prefix": "cd89a27",
+      "patch_result_prefix": "539aea2"
+    },
+    {
+      "path": "ggml/src/ggml-cuda/convert.cu",
+      "target": "ggml/src/ggml-cuda/convert.cu",
+      "base_blob": "77fd28894516208208d0fbb78f67f77d969b86e4",
+      "patch_source_prefix": "77fd288",
+      "patch_result_prefix": "c438bc5"
+    },
+    {
+      "path": "ggml/src/ggml-cuda/cpy.cu",
+      "target": "ggml/src/ggml-cuda/cpy.cu",
+      "base_blob": "90a06b97bbc6e9f3936827cbf61e8c191303e043",
+      "patch_source_prefix": "90a06b9",
+      "patch_result_prefix": "68287fd"
+    },
+    {
+      "path": "src/models/deepseek41.cpp",
+      "target": "src/models/deepseek41.cpp",
+      "base_blob": "97b2cbabefd3e92b5cfcc54a3df05724f38f04c4",
+      "patch_source_prefix": "97b2cba",
+      "patch_result_prefix": "9068d45"
+    },
+    {
+      "path": "src/models/delta-net-base.cpp",
+      "target": "src/models/delta-net-base.cpp",
+      "base_blob": "2e15777ee1566032e1eb421b2b036eacc413fcd4",
+      "patch_source_prefix": "2e15777",
+      "patch_result_prefix": "304ccb4"
+    },
+    {
+      "path": "ggml/src/ggml-cuda/dsv4-hc.cu",
+      "target": "ggml/src/ggml-cuda/dsv4-hc.cu",
+      "base_blob": "2d0b3cfeaed7b07bb5467d150c98e410beb1ea1a",
+      "patch_source_prefix": "2d0b3cf",
+      "patch_result_prefix": "c2ae441"
+    },
+    {
+      "path": "ggml/src/ggml-cuda/gated_delta_net.cu",
+      "target": "ggml/src/ggml-cuda/gated_delta_net.cu",
+      "base_blob": "ae2374cbcdd79b3383d622b85d3d6a086c8d5e5e",
+      "patch_source_prefix": "ae2374c",
+      "patch_result_prefix": "ab0803d"
+    },
+    {
+      "path": "ggml/src/ggml-backend.cpp",
+      "target": "ggml/src/ggml-backend.cpp",
+      "base_blob": "22e5fd9c7d998fe93fd9e04b5dae6806d58c60af",
+      "patch_source_prefix": "22e5fd9",
+      "patch_result_prefix": "28dad4b"
+    },
+    {
+      "path": "ggml/include/ggml-backend.h",
+      "target": "ggml/include/ggml-backend.h",
+      "base_blob": "7a65d8121b1c1f135bef3586058b83c07ce0cb73",
+      "patch_source_prefix": "7a65d81",
+      "patch_result_prefix": "f9afcc4"
+    },
+    {
+      "path": "ggml/src/ggml.c",
+      "target": "ggml/src/ggml.c",
+      "base_blob": "5d8449a883237bdb4afab976ffb39585e0695c77",
+      "patch_source_prefix": "5d8449a",
+      "patch_result_prefix": "502c126"
+    },
+    {
+      "path": "ggml/src/ggml-common.h",
+      "target": "ggml/src/ggml-common.h",
+      "base_blob": "1dbbe326d0fc6a5ce8a86d237cb94901340443af",
+      "patch_source_prefix": "1dbbe32",
+      "patch_result_prefix": "6017b3b"
+    },
+    {
+      "path": "ggml/src/ggml-cpu/ggml-cpu.c",
+      "target": "ggml/src/ggml-cpu/ggml-cpu.c",
+      "base_blob": "53d39d2491edca865a149b250c96c7970e0feeb0",
+      "patch_source_prefix": "53d39d2",
+      "patch_result_prefix": "b072a3c"
+    },
+    {
+      "path": "ggml/src/ggml-cuda/ggml-cuda.cu",
+      "target": "ggml/src/ggml-cuda/ggml-cuda.cu",
+      "base_blob": "72e961d5cae06e52f4d0ec475a4185a758651c7d",
+      "patch_source_prefix": "72e961d",
+      "patch_result_prefix": "9f468cf"
+    },
+    {
+      "path": "ggml/include/ggml.h",
+      "target": "ggml/include/ggml.h",
+      "base_blob": "d62a631043a3745882dba3333004cb92cb75a7c6",
+      "patch_source_prefix": "d62a631",
+      "patch_result_prefix": "f9291f8"
+    },
+    {
+      "path": "ggml/src/ggml-quants.c",
+      "target": "ggml/src/ggml-quants.c",
+      "base_blob": "7750a72ce61b9ddf4aa6b63f60b07e5283147e9f",
+      "patch_source_prefix": "7750a72",
+      "patch_result_prefix": "5a0e395"
+    },
+    {
+      "path": "ggml/src/ggml-cuda/hc-fused.cu",
+      "target": "ggml/src/ggml-cuda/hc-fused.cu",
+      "base_blob": null,
+      "patch_source_prefix": "0000000",
+      "patch_result_prefix": "29eb248"
+    },
+    {
+      "path": "ggml/src/ggml-cuda/hc-fused.cuh",
+      "target": "ggml/src/ggml-cuda/hc-fused.cuh",
+      "base_blob": null,
+      "patch_source_prefix": "0000000",
+      "patch_result_prefix": "a49788e"
+    },
+    {
+      "path": "src/llama-batch.cpp",
+      "target": "src/llama-batch.cpp",
+      "base_blob": "321aa9d2364791f81c3349403b0cf22225dba91d",
+      "patch_source_prefix": "321aa9d",
+      "patch_result_prefix": "f09a6b3"
+    },
+    {
+      "path": "src/llama-context.cpp",
+      "target": "src/llama-context.cpp",
+      "base_blob": "33ad7845f6bfbfe35cb225cebebc954f487820bb",
+      "patch_source_prefix": "33ad784",
+      "patch_result_prefix": "ab76f2c"
+    },
+    {
+      "path": "src/llama-context.h",
+      "target": "src/llama-context.h",
+      "base_blob": "6938fb103cdefc5f742c5672bb2627e48fd11740",
+      "patch_source_prefix": "6938fb1",
+      "patch_result_prefix": "c00de6c"
+    },
+    {
+      "path": "src/llama-cparams.h",
+      "target": "src/llama-cparams.h",
+      "base_blob": "0c260f7b6285cec7539df927b30d3dc49ef92572",
+      "patch_source_prefix": "0c260f7",
+      "patch_result_prefix": "b530206"
+    },
+    {
+      "path": "src/llama-graph.cpp",
+      "target": "src/llama-graph.cpp",
+      "base_blob": "cffd083d300b2a6b7c6ee91614fb661de98a1b6b",
+      "patch_source_prefix": "cffd083",
+      "patch_result_prefix": "e2374c5"
+    },
+    {
+      "path": "src/llama-graph.h",
+      "target": "src/llama-graph.h",
+      "base_blob": "c1a7d36ee449b87ef5f884f91a4e90ac211d8674",
+      "patch_source_prefix": "c1a7d36",
+      "patch_result_prefix": "8e5df94"
+    },
+    {
+      "path": "include/llama.h",
+      "target": "include/llama.h",
+      "base_blob": "ae54e661bea6b305c0d3684670bc444c53d795bd",
+      "patch_source_prefix": "ae54e66",
+      "patch_result_prefix": "c9bf629"
+    },
+    {
+      "path": "src/llama-kv-cache-dsv4.cpp",
+      "target": "src/llama-kv-cache-dsv4.cpp",
+      "base_blob": "f0ab9f35dce7c47ae0f0b371c8c7707b8c1dc00b",
+      "patch_source_prefix": "f0ab9f3",
+      "patch_result_prefix": "9c62108"
+    },
+    {
+      "path": "src/llama-kv-cache-dsv4.h",
+      "target": "src/llama-kv-cache-dsv4.h",
+      "base_blob": "44bf9595546b60377dba0e2d2cbfbed6da2ee356",
+      "patch_source_prefix": "44bf959",
+      "patch_result_prefix": "da1992a"
+    },
+    {
+      "path": "src/llama-kv-cache.h",
+      "target": "src/llama-kv-cache.h",
+      "base_blob": "60d2e183c6903089cc5aa559d947a12780436565",
+      "patch_source_prefix": "60d2e18",
+      "patch_result_prefix": "34e0d48"
+    },
+    {
+      "path": "src/llama-memory.h",
+      "target": "src/llama-memory.h",
+      "base_blob": "37d01ed116d2162e0bf96e51e8487d7c059bf708",
+      "patch_source_prefix": "37d01ed",
+      "patch_result_prefix": "fde78d7"
+    },
+    {
+      "path": "src/llama-memory-hybrid.cpp",
+      "target": "src/llama-memory-hybrid.cpp",
+      "base_blob": "7d3b279088e6138b14a3ce286be34b9abed29565",
+      "patch_source_prefix": "7d3b279",
+      "patch_result_prefix": "40bf27d"
+    },
+    {
+      "path": "src/llama-memory-hybrid.h",
+      "target": "src/llama-memory-hybrid.h",
+      "base_blob": "2b4d1269c3c2148b98623af3fc484f4334469c99",
+      "patch_source_prefix": "2b4d126",
+      "patch_result_prefix": "3373e6f"
+    },
+    {
+      "path": "src/llama-memory-hybrid-idx.cpp",
+      "target": "src/llama-memory-hybrid-idx.cpp",
+      "base_blob": "da17476494ef11113b15aca3986e79e0c3daeeab",
+      "patch_source_prefix": "da17476",
+      "patch_result_prefix": "d42f1b1"
+    },
+    {
+      "path": "src/llama-memory-hybrid-idx.h",
+      "target": "src/llama-memory-hybrid-idx.h",
+      "base_blob": "59940dbb841f850b3f24c4778311af1008bfbbbd",
+      "patch_source_prefix": "59940db",
+      "patch_result_prefix": "d5a664f"
+    },
+    {
+      "path": "src/llama-memory-recurrent.cpp",
+      "target": "src/llama-memory-recurrent.cpp",
+      "base_blob": "5fd644645cb206f4f82817583a52075aa1e32b4c",
+      "patch_source_prefix": "5fd6446",
+      "patch_result_prefix": "8486126"
+    },
+    {
+      "path": "src/llama-memory-recurrent.h",
+      "target": "src/llama-memory-recurrent.h",
+      "base_blob": "d0fc14779c37d477cda7b872569c7e64ed86b7bf",
+      "patch_source_prefix": "d0fc147",
+      "patch_result_prefix": "28bfc59"
+    },
+    {
+      "path": "src/llama-model.cpp",
+      "target": "src/llama-model.cpp",
+      "base_blob": "81af8903f8442697266d2a340915dcb0d1ad0841",
+      "patch_source_prefix": "81af890",
+      "patch_result_prefix": "4c179e1"
+    },
+    {
+      "path": "src/llama-model.h",
+      "target": "src/llama-model.h",
+      "base_blob": "222238efedfb402d46eb1226ae6e56d1d4578443",
+      "patch_source_prefix": "222238e",
+      "patch_result_prefix": "1513daa"
+    },
+    {
+      "path": "src/llama-model-loader.cpp",
+      "target": "src/llama-model-loader.cpp",
+      "base_blob": "a963f24801214f9a2d8de3e48ac7af27b6aa4a12",
+      "patch_source_prefix": "a963f24",
+      "patch_result_prefix": "d5afd30"
+    },
+    {
+      "path": "src/llama-moe-cache.cpp",
+      "target": "src/llama-moe-cache.cpp",
+      "base_blob": "6a343a76033c927b07be2f14f22d4a8b62fd33ea",
+      "patch_source_prefix": "6a343a7",
+      "patch_result_prefix": "b3eec0d"
+    },
+    {
+      "path": "src/llama-moe-cache.h",
+      "target": "src/llama-moe-cache.h",
+      "base_blob": "6c8e36582a42da0b2d23c96517c50c61a8e44786",
+      "patch_source_prefix": "6c8e365",
+      "patch_result_prefix": "c151cfd"
+    },
+    {
+      "path": "src/llama-moe-iq.h",
+      "target": "src/llama-moe-iq.h",
+      "base_blob": null,
+      "patch_source_prefix": "0000000",
+      "patch_result_prefix": "b4b1735"
+    },
+    {
+      "path": "src/llama-prof.h",
+      "target": "src/llama-prof.h",
+      "base_blob": null,
+      "patch_source_prefix": "0000000",
+      "patch_result_prefix": "852fe7a"
+    },
+    {
+      "path": "src/llama-quant.cpp",
+      "target": "src/llama-quant.cpp",
+      "base_blob": "9ddd6a63a61e0ca12494ecd4cfa22c5454c1be7f",
+      "patch_source_prefix": "9ddd6a6",
+      "patch_result_prefix": "bda0a71"
+    },
+    {
+      "path": "ggml/src/ggml-cuda/mmq.cu",
+      "target": "ggml/src/ggml-cuda/mmq.cu",
+      "base_blob": "4af4f36e8387f1659f89eb028b1b8510cd799b78",
+      "patch_source_prefix": "4af4f36",
+      "patch_result_prefix": "05a8389"
+    },
+    {
+      "path": "ggml/src/ggml-cuda/mmq.cuh",
+      "target": "ggml/src/ggml-cuda/mmq.cuh",
+      "base_blob": "565ed1481f8ff44629002690bd6cccdf7c975f0f",
+      "patch_source_prefix": "565ed14",
+      "patch_result_prefix": "9160dcb"
+    },
+    {
+      "path": "ggml/src/ggml-cuda/mmvf.cu",
+      "target": "ggml/src/ggml-cuda/mmvf.cu",
+      "base_blob": "752d28c4f2e2a5a911ce3245b261283babadb470",
+      "patch_source_prefix": "752d28c",
+      "patch_result_prefix": "d970d4e"
+    },
+    {
+      "path": "ggml/src/ggml-cuda/mmvq.cu",
+      "target": "ggml/src/ggml-cuda/mmvq.cu",
+      "base_blob": "930f1adc4eee11369b8e3190c66036e97e61f1c5",
+      "patch_source_prefix": "930f1ad",
+      "patch_result_prefix": "acc407b"
+    },
+    {
+      "path": "src/models/models.h",
+      "target": "src/models/models.h",
+      "base_blob": "6c938c458dd1adfd16103348e476a37d98e7daca",
+      "patch_source_prefix": "6c938c4",
+      "patch_result_prefix": "d01253f"
+    },
+    {
+      "path": "ggml/src/ggml-cpu/ops.cpp",
+      "target": "ggml/src/ggml-cpu/ops.cpp",
+      "base_blob": "85e17018c6862cf7b0925529b23d046493ed9cab",
+      "patch_source_prefix": "85e1701",
+      "patch_result_prefix": "63fe565"
+    },
+    {
+      "path": "src/models/qwen4exp.cpp",
+      "target": "src/models/qwen4exp.cpp",
+      "base_blob": "c3e2b010d42c9d8a8c1d4b13c8e0643dbd3fe9ed",
+      "patch_source_prefix": "c3e2b01",
+      "patch_result_prefix": "c90a764"
+    },
+    {
+      "path": "tools/server/server-context.cpp",
+      "target": "tools/server/server-context.cpp",
+      "base_blob": "2bd1ab9ec00ca581c70bac014f7ca6d3d2bae0ae",
+      "patch_source_prefix": "2bd1ab9",
+      "patch_result_prefix": "d3f3ed9"
+    },
+    {
+      "path": "common/speculative.cpp",
+      "target": "common/speculative.cpp",
+      "base_blob": "4305ac6acb41472e1a7c58f1c3bb4513724a8a0e",
+      "patch_source_prefix": "4305ac6",
+      "patch_result_prefix": "c060f3b"
+    },
+    {
+      "path": "ggml/src/ggml-cuda/top-k.cu",
+      "target": "ggml/src/ggml-cuda/top-k.cu",
+      "base_blob": "b0f60999021fdf46758f025540c68d7aff51a7e7",
+      "patch_source_prefix": "b0f6099",
+      "patch_result_prefix": "7117862"
+    },
+    {
+      "path": "ggml/src/ggml-cuda/vecdotq.cuh",
+      "target": "ggml/src/ggml-cuda/vecdotq.cuh",
+      "base_blob": "d5ff93b9124135f0c4cfec194b640b374816a8be",
+      "patch_source_prefix": "d5ff93b",
+      "patch_result_prefix": "7dbd1e0"
+    },
+    {
+      "path": "ggml/src/ggml-cuda/vq2.cuh",
+      "target": "ggml/src/ggml-cuda/vq2.cuh",
+      "base_blob": null,
+      "patch_source_prefix": "0000000",
+      "patch_result_prefix": "4fc9eb7"
+    },
+    {
+      "path": "ggml/src/ggml-cuda/vq2-mm.cu",
+      "target": "ggml/src/ggml-cuda/vq2-mm.cu",
+      "base_blob": null,
+      "patch_source_prefix": "0000000",
+      "patch_result_prefix": "e6ba11d"
+    },
+    {
+      "path": "ggml/src/ggml-cuda/hc-basalt.cu",
+      "target": "ggml/src/ggml-cuda/hc-basalt.cu",
+      "base_blob": null,
+      "patch_source_prefix": "0000000",
+      "patch_result_prefix": "ee8b12d"
+    }
+  ],
+  "git_apply_run": false
+}
