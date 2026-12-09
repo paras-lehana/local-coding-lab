@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · measure Qwen4 checkpoint reuse.** The two-checkpoint 4K actual-input run restored 4,062 tokens for the exact repeat, reducing prefill from 526.423 s in the zero-checkpoint control to 1.415 s. Both new answers were byte-identical and passed seven facts and six source mappings. The edited source and omission are still in the owned queue. [Exact native evidence](../reports/2026-12-10-qwen4-q4-cpu-4k-checkpoint2-repeat.json)
+
 **10 December · append the closed native rows to the canonical ledger.** Preserved all 1,236 earlier seals and verified ten additions. The table keeps the last native generation counter separate from final response usage on deadline cases. [17 pages and CSVs](../reports/2026-12-10-experiment-tables-deepseek-14b-v1/index.md)
 
 **10 December · finish DeepSeek collection and observe LFM3 natively.** DeepSeek's 6 GiB multi-file request reached its deadline without either implementation. LFM3 followed automatically and returned exact `READY` twice from the verified CPU model. The idle handoff released all ten pinned ZIPs. [DeepSeek close](../reports/2026-12-10-deepseek-14b-multi-file-capped-closed.json) · [LFM3 qualification](../reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json) · [Archive cleanup](../reports/2026-12-10-bolt-download-cache-reclaim-executed.json)
