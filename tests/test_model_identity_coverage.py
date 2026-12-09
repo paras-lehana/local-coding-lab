@@ -1,11 +1,14 @@
 """Protect distinctions between model identities, attempted arms and coverage."""
 from __future__ import annotations
 
+from hashlib import sha256
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 from typing import Any, Dict
 
 from scripts.model_identity_coverage import (
-    summarize_identities, summarize_roster,
+    checklist_summary, summarize_identities, summarize_roster, verify_report_hashes,
 )
 
 
@@ -144,6 +147,40 @@ class IdentityCoverageTests(unittest.TestCase):
             planned["artifact"]["files"][0][field] = value
             with self.subTest(field=field), self.assertRaises(ValueError):
                 summarize_roster([planned], [])
+
+    def test_public_report_verification_uses_exact_bytes(self) -> None:
+        row = observed("owner/model", "model")
+        payload = b'{"measured": true}\n'
+        row["evidence_sha256"] = sha256(payload).hexdigest()
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / row["evidence_reference"]
+            path.parent.mkdir()
+            path.write_bytes(payload)
+            self.assertEqual(verify_report_hashes([row, row], root), 1)
+            path.write_bytes(payload.replace(b"\n", b"\r\n"))
+            with self.assertRaisesRegex(ValueError, "SHA256 differs"):
+                verify_report_hashes([row], root)
+            path.unlink()
+            with self.assertRaisesRegex(ValueError, "Cannot read response evidence"):
+                verify_report_hashes([row], root)
+
+    def test_recorded_checklists_keep_response_target_and_completion_distinct(self) -> None:
+        roster = {"target_distinct_models": 2, "models": [
+            candidate("owner/a") | {"roster_id": "M1", "name": "A", "status": "observed-inference",
+                                    "checklist": {"full_checklist_complete": False, "live_vscode_latest": "incomplete"}},
+            candidate("owner/b") | {"roster_id": "M2", "name": "B", "status": "not-tried",
+                                    "checklist": {"full_checklist_complete": False, "live_vscode_latest": "not-tried"}},
+        ]}
+        observed_once = summarize_identities([observed("owner/a", "A Q4"), observed("owner/a", "A Q8")])
+        report = checklist_summary(roster, observed_once)
+        self.assertEqual(report["additional_distinct_responses_needed"], 1)
+        self.assertEqual(report["models_without_completed_checklists"], 2)
+        self.assertEqual([m["response_observed"] for m in report["models"]], [True, False])
+        self.assertEqual(report["models"][0]["checklist"]["live_vscode_latest"], "incomplete")
+        roster["models"][0]["checklist"]["full_checklist_complete"] = True
+        with self.assertRaisesRegex(ValueError, "completion differs"):
+            checklist_summary(roster, observed_once)
 
 
 if __name__ == "__main__":

@@ -1,12 +1,12 @@
 """Count reviewed model identities separately from quant/configuration rows.
 
-The pure functions consume explicit identity and evidence records. The optional
-CLI only reads small JSON catalogs and prints counts; it never loads a model,
-downloads data, runs generated code, changes settings or retires weights.
+The pure functions consume explicit identity and evidence records. The CLI can
+also verify public report hashes and show each model's recorded checklist.
 """
 from __future__ import annotations
 
 import argparse
+from hashlib import sha256
 import json
 from pathlib import Path, PurePosixPath
 import re
@@ -160,7 +160,68 @@ def summarize_roster(
     }
 
 
-def _read_models(path: Path) -> List[Mapping[str, Any]]:
+def verify_report_hashes(records: Iterable[Mapping[str, Any]], root: Path) -> int:
+    """Hash each published response report and reject missing or changed bytes."""
+    report_root = root.resolve() / "reports"
+    verified: Dict[str, str] = {}
+    for record in records:
+        if STAGES[record["stage"]] < STAGES["response_observed"]:
+            continue
+        reference = record["evidence_reference"]
+        if not _public_reference(reference):
+            raise ValueError("Response observation needs a public report")
+        path = (root / reference).resolve()
+        if not path.is_relative_to(report_root):
+            raise ValueError(f"Response evidence path escapes reports: {reference}")
+        if reference not in verified:
+            digest = sha256()
+            try:
+                with path.open("rb") as report:
+                    for block in iter(lambda: report.read(65536), b""):
+                        digest.update(block)
+            except OSError as exc:
+                raise ValueError(f"Cannot read response evidence: {reference}") from exc
+            verified[reference] = digest.hexdigest()
+        if verified[reference] != record["evidence_sha256"]:
+            raise ValueError(f"Response evidence SHA256 differs: {reference}")
+    return len(verified)
+
+
+def checklist_summary(
+    roster: Mapping[str, Any], observations: Mapping[str, Any],
+) -> Dict[str, Any]:
+    """Join the exact roster checklist to the reviewed identity evidence stage."""
+    target = roster.get("target_distinct_models")
+    if type(target) is not int or not 0 < target <= len(roster["models"]):
+        raise ValueError("Target count must be a positive integer within the roster")
+    observed = set(observations["observed_identities"])
+    completed = set(observations["full_checklist_identities"])
+    models = []
+    for record in roster["models"]:
+        identity = _identity(record)
+        checklist = record.get("checklist")
+        if not isinstance(checklist, Mapping):
+            raise ValueError(f"Missing recorded checklist: {identity}")
+        if checklist.get("full_checklist_complete") is not (identity in completed):
+            raise ValueError(f"Checklist completion differs from reviewed evidence: {identity}")
+        models.append({
+            "roster_id": record["roster_id"],
+            "trained_checkpoint_id": identity,
+            "display_name": record["name"],
+            "response_observed": identity in observed,
+            "status": record["status"],
+            "checklist": dict(checklist),
+            "model_report": record.get("model_report"),
+        })
+    return {
+        "distinct_response_target": target,
+        "additional_distinct_responses_needed": max(0, target - len(observed)),
+        "models_without_completed_checklists": len(models) - len(completed),
+        "models": models,
+    }
+
+
+def _read_catalog(path: Path) -> Dict[str, Any]:
     """Read only a small JSON catalog; no remote access or execution occurs."""
     if path.stat().st_size > MAX_CATALOG_BYTES:
         raise ValueError("Catalog exceeds the public metadata size limit")
@@ -170,7 +231,7 @@ def _read_models(path: Path) -> List[Mapping[str, Any]]:
         not isinstance(model, dict) for model in models
     ):
         raise ValueError("Catalog must contain a models array of records")
-    return models
+    return data
 
 
 def main(argv: Optional[List[str]] = None) -> int:
@@ -185,11 +246,23 @@ def main(argv: Optional[List[str]] = None) -> int:
         "--roster", type=Path,
         default=root / "catalog" / "candidate-roster-50.json",
     )
-    args = parser.parse_args(argv)
-    result = summarize_identities(_read_models(args.catalog))
-    result["roster"] = summarize_roster(
-        _read_models(args.roster), result["observed_identities"]
+    parser.add_argument(
+        "--verify-report-hashes", action="store_true",
+        help="Verify each response report's SHA256 against the checkout.",
     )
+    parser.add_argument(
+        "--include-checklists", action="store_true",
+        help="Include the response target and the recorded checklist for each model.",
+    )
+    args = parser.parse_args(argv)
+    records = _read_catalog(args.catalog)["models"]
+    roster = _read_catalog(args.roster)
+    result = summarize_identities(records)
+    result["roster"] = summarize_roster(roster["models"], result["observed_identities"])
+    if args.verify_report_hashes:
+        result["verified_response_reports"] = verify_report_hashes(records, root)
+    if args.include_checklists:
+        result["campaign_checklists"] = checklist_summary(roster, result)
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return 0
 

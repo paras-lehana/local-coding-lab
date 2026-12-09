@@ -324,14 +324,14 @@ ledger associations. Their public reports support inclusion. Groot produced
 greetings and tools before RAM stops. K2-MoVA, Bolt, Dory and InklingMini have no
 local response evidence; downloaded or researched weights do not count.
 
-The pure [counting tool](../../../scripts/model_identity_coverage.py) keeps
-configuration rows, observed identities and full-checklist identities separate.
-Its response count requires both an exact artifact SHA256 and a pinned public
-report. These are reviewed attestations; the tool does not execute models or
-verify report contents. Run it only after the required offline-validation window:
+The [coverage command](../../../scripts/model_identity_coverage.py) counts
+observed identities and completed checklists. The optional hash check verifies
+the exact public report bytes behind each observed response. The checklist
+view includes the reviewed response stage, model report and recorded checklist
+for each target, along with the number of additional responses needed.
 
 ```powershell
-python -B scripts/model_identity_coverage.py
+python -B scripts/model_identity_coverage.py --verify-report-hashes --include-checklists
 ```
 
 An unavailable or permanently blocked target remains untried. Add another

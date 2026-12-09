@@ -94,6 +94,17 @@ The current owner target is at least50distinct inference-tested trained model
 identities before further approval questions. Track quants/settings and source-only
 availability records separately. Never promote a capacity rejection, download,
 configured context or prepared profile into a successful model test.
+
+Use the coverage command to check the response-report hashes and retrieve the
+recorded checklist for every candidate. On 9 December it verified 33 distinct
+public reports supporting 38 observed identities. Twelve additional observed
+identities reach the 50-model milestone. The expanded checklist remains open
+for all 57 candidates.
+
+```powershell
+python -B scripts/model_identity_coverage.py --verify-report-hashes --include-checklists
+```
+
 Preserve the current one-engine and generated-code review/isolation requirements.
 Checkpoints may be committed and published during continuous work; publishing
 one does not require ending the active task or asking the owner to continue.
