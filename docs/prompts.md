@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**10 December · check the first complete 8.5 GiB code response.** Verified its frozen input, response bytes and source-only format. Reviewed the validation and detached recursion defects, then confirmed dispatch of deep merge. The isolated behavior result remains open. [Worker-pool source](../reports/2026-12-10-qwen25-coder14-ws8p5-worker-pool-source-review.json)
+
+**10 December · verify SQL cutoff and the higher-residency successor.** Checked the exact SQL prefix and native release, confirmed unchanged tracked events, and verified the identical greeting payload and render under the two memory ceilings. [Closed group](../reports/2026-12-10-qwen25-coder14-q4-cpu-ws6-cross-file-closed.json) · [Greeting comparison](../reports/2026-12-10-qwen25-coder14-matched-greeting-residency.json)
+
 **10 December · continue SQL and prepare its companion grade.** Verified the owned SQL slot. Bound the completed invoice answer to the frozen Python checker and queued isolated grading after the native work. The preparation checks did not run generated code. [Grader](../experiments/coding/grade_group_reviewed.py)
 
 **10 December · verify the TypeScript cutoff and keep the comparison running.** Bound the partial output to the original event stream, checked the Windows counter scope and prepared a matched working-set comparison. Confirmed the SQL fixture started in the same owned Job. [Cutoff and memory samples](../reports/2026-12-10-qwen25-coder14-ws6-typescript-cutoff-and-memory.json)

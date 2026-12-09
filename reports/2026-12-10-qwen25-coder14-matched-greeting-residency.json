@@ -1,0 +1,98 @@
+{
+  "schema": "qwen25-coder14-same-greeting-residency-v1",
+  "model": "Qwen2.5-Coder-14B-Instruct Q4_K_M",
+  "baseline_group_report": "reports/2026-12-10-qwen25-coder14-q4-cpu-ws6-cross-file-closed.json",
+  "baseline_group_report_sha256": "6a5d0f2d19de405c53dd88fb22f5e7d80da6bc116d353c0a3cd783e8b4e910b2",
+  "both_native_commands_sha256": "23ab8f9523b37fa3b4278ae412868fb7b2d9868f6f4d253e32bf1e31b0bf15a8",
+  "same_payload_and_endpoint": true,
+  "same_deadline_and_native_render": true,
+  "native_render": {
+    "tokens": 36,
+    "sha256": "9e02c4f8646e69e4c44cb3022baf2001974b201da14280135bd083fab795e405"
+  },
+  "both_replies_have_same_token_counts": true,
+  "low": {
+    "applied_cap_gib": 6.0,
+    "delivery": {
+      "status": "complete",
+      "finish": "stop",
+      "error": null,
+      "whole_seconds": 18.156999999999243,
+      "budget": 120,
+      "render_tokens": 36,
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 36,
+        "total_tokens": 38,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 36,
+        "prompt_ms": 13688.219,
+        "prompt_per_token_ms": 380.22830555555555,
+        "prompt_per_second": 2.6299988333032958,
+        "predicted_n": 2,
+        "predicted_ms": 4086.425,
+        "predicted_per_token_ms": 4086.425,
+        "predicted_per_second": 0.24471267672843622
+      },
+      "first_visible_seconds": 13.75,
+      "wire_sha256": "995efe8a4fdf36483c7081b614cf048e8405b738a63de26e00df40ae54804dc5",
+      "response_sha256": "4006e93dce5a1a0dfd042f515a22c2c2fe763f1e2d1e7147554448d57a5149fb",
+      "raw_code_grade": null,
+      "exact_ready": true
+    },
+    "owner_review_available_memory": null,
+    "admission_receipt_sha256": "59621c077c286158be6c6e0cb534742724efd673acd2c3ee1156c03067e83ea7",
+    "listener_receipt_sha256": "3bd558e6ce18a5bc5bf0375561d0fb25a50479946925066f70f9c1546f7e1a7a",
+    "windows_working_set_sha256": "4fb8611cd2d7d0e6185c29c89040cc7dea540bdf6acd8087d74f3e60e25cbee4"
+  },
+  "high": {
+    "applied_cap_gib": 8.5,
+    "delivery": {
+      "status": "complete",
+      "finish": "stop",
+      "error": null,
+      "whole_seconds": 7.046999999998661,
+      "budget": 120,
+      "render_tokens": 36,
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 36,
+        "total_tokens": 38,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 36,
+        "prompt_ms": 6142.788,
+        "prompt_per_token_ms": 170.63299999999998,
+        "prompt_per_second": 5.860531081326591,
+        "predicted_n": 2,
+        "predicted_ms": 446.289,
+        "predicted_per_token_ms": 446.289,
+        "predicted_per_second": 2.240700532614517
+      },
+      "first_visible_seconds": 6.186999999998079,
+      "wire_sha256": "dddd9d039e2dc1163bec87f9ac9e3a0fcb6ed67cf73194139720bdf2963f2c5b",
+      "response_sha256": "d8ea86dee46d7bec0e1b65dd89fe05c86038ad8629003c5ed2166e5b38e8ae89",
+      "raw_code_grade": null,
+      "exact_ready": true
+    },
+    "owner_review_available_memory": {
+      "ram_free_gib": 13.675243377685547,
+      "commit_available_gib": 14.691844940185547
+    },
+    "admission_receipt_sha256": "53bfb6cb1f176e32a4171b4040505f0e9154e6b49abf363295e72afdfa682548",
+    "listener_receipt_sha256": "c8047858f2e8d030f303422d31c4afc19d5658befe7d2eebcc1de9d033f9cf7f",
+    "windows_working_set_sha256": "6253a00bb40b1c09c6d72fe6d9235270ee5d4ac1170466fa458f2888ed322ddc"
+  },
+  "wall_ratio_low_to_high": 2.5765574003125717,
+  "interpretation": "Same greeting and native launch arguments. The Windows maximum resident working set increased. Available memory and operating-system file cache may differ between the consecutive Jobs. Native decode timing measures only two output tokens. A full matched coding replay is still required.",
+  "higher_residency_coding_scope": "JavaScript and SQLite group started; coding and final closure have no grade here"
+}

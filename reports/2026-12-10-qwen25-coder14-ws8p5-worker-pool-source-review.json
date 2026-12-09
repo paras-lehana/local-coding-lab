@@ -1,0 +1,51 @@
+{
+  "schema": "qwen25-coder14-q4-ws8p5-worker-pool-source-review-v1",
+  "model": "Qwen2.5-Coder-14B-Instruct Q4_K_M",
+  "case": "js_pool",
+  "working_set_cap_gib": 8.5,
+  "matched_short_profile_report": "reports/2026-12-10-qwen25-coder14-matched-greeting-residency.json",
+  "matched_short_profile_report_sha256": "6c1cd6d26bb06c44dcb7c2a182a663384951d01bbcd096e003ae7f44f17ce1ab",
+  "exact_delivery": {
+    "status": "complete",
+    "finish": "stop",
+    "error": null,
+    "whole_seconds": 135.79699999999866,
+    "budget": 1200,
+    "render_tokens": 151,
+    "usage": {
+      "completion_tokens": 238,
+      "prompt_tokens": 151,
+      "total_tokens": 389,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 151,
+      "prompt_ms": 23180.848,
+      "prompt_per_token_ms": 153.51554966887417,
+      "prompt_per_second": 6.513998107403145,
+      "predicted_n": 238,
+      "predicted_ms": 112243.306,
+      "predicted_per_token_ms": 473.60044725738396,
+      "predicted_per_second": 2.1114844924471488
+    },
+    "first_visible_seconds": 23.235000000000582,
+    "wire_sha256": "6aa9e34db5190f282a092b5d1338b2ad3478053ce34439d065dfb012d0e9e15f",
+    "response_sha256": "81487fceef3fb59ff6d39e271ebf0333ee3a01b37ca1d850304ade11bdd4f348",
+    "raw_code_grade": null
+  },
+  "frozen_named_task": true,
+  "visible_final_sha256": "d253a9c52631e67a256103842d9368fea9d71ca64b2d9479ddee422636b84947",
+  "unchanged_first_fence_source_sha256": "a075a9a6769184962f8fe6a0e72542fdc26673ec386765044d6d421388f92136",
+  "source_only_format_pass": false,
+  "source_review_findings": [
+    "The limit guard admits NaN, Infinity and positive fractional values.",
+    "Promise.all waits for the initial calls. Recursive runNext calls are neither awaited nor returned, so the caller can receive a result while later callbacks are still pending.",
+    "A later rejection can overwrite the first error, and testing the error by truthiness can miss a falsy rejection reason."
+  ],
+  "isolated_behavior_grade": null,
+  "group_closed_at_review": false,
+  "next_case_started": true
+}
