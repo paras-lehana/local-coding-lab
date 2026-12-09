@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-10",
+  "scope": "Bounded remote GGUF prefixes parsed for metadata and template equality. No native launch or actual prompt render acquired.",
+  "original_artifact_review_sha256": "25884bfecddf915d24a708b1b860b9db83671b9850ff9411d587b3b0f064e9e4",
+  "groups": {
+    "param2-q2-q3": {
+      "identical_template_presence_and_hash": true,
+      "variants": [
+        {
+          "file": "Param2-17B-A2.4B-Thinking-Q2_K.gguf",
+          "file_sha256": "6bc7f17b2cc872ecceac62787651a9208efb76a54c0bc0f273733023d8dc1854",
+          "prefix_bytes_read": 12582912,
+          "metadata_bytes_used": 8318793,
+          "selected_metadata": {
+            "general.architecture": "bailingmoe2",
+            "bailingmoe2.block_count": 21,
+            "bailingmoe2.context_length": 32768,
+            "bailingmoe2.expert_count": 64,
+            "bailingmoe2.expert_used_count": 6,
+            "tokenizer.ggml.model": "gpt2",
+            "tokenizer.ggml.pre": "qwen35",
+            "tokenizer.ggml.bos_token_id": 2,
+            "tokenizer.ggml.eos_token_id": 3,
+            "tokenizer.ggml.add_bos_token": false
+          },
+          "template_shapes": {
+            "tokenizer.chat_template": {
+              "characters": 4288,
+              "sha256": "c146a290f2512f97f86154c9d27be7991dc08f0ced5b1f8785405e7d5480ef2e",
+              "enable_thinking_variable_present": true,
+              "reasoning_effort_variable_present": false,
+              "preserve_thinking_variable_present": false,
+              "chat_tool_markers_present": true,
+              "thinking_marker_literal_present": true
+            }
+          }
+        },
+        {
+          "file": "Param2-17B-A2.4B-Thinking-Q3_K_M.gguf",
+          "file_sha256": "2bacecdd1c1711304e580d9b298dca040085e834ea3951fc397b162499e2cc1a",
+          "prefix_bytes_read": 12582912,
+          "metadata_bytes_used": 8318793,
+          "selected_metadata": {
+            "general.architecture": "bailingmoe2",
+            "bailingmoe2.block_count": 21,
+            "bailingmoe2.context_length": 32768,
+            "bailingmoe2.expert_count": 64,
+            "bailingmoe2.expert_used_count": 6,
+            "tokenizer.ggml.model": "gpt2",
+            "tokenizer.ggml.pre": "qwen35",
+            "tokenizer.ggml.bos_token_id": 2,
+            "tokenizer.ggml.eos_token_id": 3,
+            "tokenizer.ggml.add_bos_token": false
+          },
+          "template_shapes": {
+            "tokenizer.chat_template": {
+              "characters": 4288,
+              "sha256": "c146a290f2512f97f86154c9d27be7991dc08f0ced5b1f8785405e7d5480ef2e",
+              "enable_thinking_variable_present": true,
+              "reasoning_effort_variable_present": false,
+              "preserve_thinking_variable_present": false,
+              "chat_tool_markers_present": true,
+              "thinking_marker_literal_present": true
+            }
+          }
+        }
+      ]
+    },
+    "sarvam-m-iq2-and-q4": {
+      "identical_template_presence_and_hash": true,
+      "variants": [
+        {
+          "file": "sarvamai_sarvam-m-IQ2_XS.gguf",
+          "file_sha256": "7ea97a1b2fa07e679be5a8526cac90219f7c9923294e502b361e6c9dcfd088c4",
+          "prefix_bytes_read": 12582912,
+          "metadata_bytes_used": 7863262,
+          "selected_metadata": {
+            "general.architecture": "llama",
+            "llama.block_count": 40,
+            "llama.context_length": 32768,
+            "tokenizer.ggml.model": "gpt2",
+            "tokenizer.ggml.pre": "tekken",
+            "tokenizer.ggml.bos_token_id": 1,
+            "tokenizer.ggml.eos_token_id": 2,
+            "tokenizer.ggml.add_bos_token": true,
+            "tokenizer.ggml.add_eos_token": false
+          },
+          "template_shapes": {
+            "tokenizer.chat_template": {
+              "characters": 3016,
+              "sha256": "b3953f3f46f4dc257e5fb5984418cd6131aab9f1723f97e6d1d8d48645a7fbf7",
+              "enable_thinking_variable_present": true,
+              "reasoning_effort_variable_present": false,
+              "preserve_thinking_variable_present": false,
+              "chat_tool_markers_present": false,
+              "thinking_marker_literal_present": true
+            }
+          }
+        },
+        {
+          "file": "sarvamai_sarvam-m-Q4_K_M.gguf",
+          "file_sha256": "dd9a864abb5636dffb446f4526d4f41c6ebc67810bab1b9d780a890ecaa8d5a9",
+          "prefix_bytes_read": 12582912,
+          "metadata_bytes_used": 7863262,
+          "selected_metadata": {
+            "general.architecture": "llama",
+            "llama.block_count": 40,
+            "llama.context_length": 32768,
+            "tokenizer.ggml.model": "gpt2",
+            "tokenizer.ggml.pre": "tekken",
+            "tokenizer.ggml.bos_token_id": 1,
+            "tokenizer.ggml.eos_token_id": 2,
+            "tokenizer.ggml.add_bos_token": true,
+            "tokenizer.ggml.add_eos_token": false
+          },
+          "template_shapes": {
+            "tokenizer.chat_template": {
+              "characters": 3016,
+              "sha256": "b3953f3f46f4dc257e5fb5984418cd6131aab9f1723f97e6d1d8d48645a7fbf7",
+              "enable_thinking_variable_present": true,
+              "reasoning_effort_variable_present": false,
+              "preserve_thinking_variable_present": false,
+              "chat_tool_markers_present": false,
+              "thinking_marker_literal_present": true
+            }
+          }
+        }
+      ]
+    },
+    "param1-7b-base": {
+      "identical_template_presence_and_hash": true,
+      "variants": [
+        {
+          "file": "Param-1-7B-Q2_K.gguf",
+          "file_sha256": "5961f9b393822431c657d2a0cd1e1bafc91b5260c743ad66a21f899de50654c7",
+          "prefix_bytes_read": 12582912,
+          "metadata_bytes_used": 3539882,
+          "selected_metadata": {
+            "general.architecture": "llama",
+            "llama.block_count": 40,
+            "llama.context_length": 4096,
+            "llama.expert_count": 64,
+            "llama.expert_used_count": 8,
+            "tokenizer.ggml.model": "llama",
+            "tokenizer.ggml.pre": "default",
+            "tokenizer.ggml.bos_token_id": 1,
+            "tokenizer.ggml.eos_token_id": 2
+          },
+          "template_shapes": {}
+        },
+        {
+          "file": "Param-1-7B-Q4_K_M.gguf",
+          "file_sha256": "2086fff5b74e62079e621ee31e053fb6b4a26d123149d737979e3fe26459b28a",
+          "prefix_bytes_read": 12582912,
+          "metadata_bytes_used": 3539882,
+          "selected_metadata": {
+            "general.architecture": "llama",
+            "llama.block_count": 40,
+            "llama.context_length": 4096,
+            "llama.expert_count": 64,
+            "llama.expert_used_count": 8,
+            "tokenizer.ggml.model": "llama",
+            "tokenizer.ggml.pre": "default",
+            "tokenizer.ggml.bos_token_id": 1,
+            "tokenizer.ggml.eos_token_id": 2
+          },
+          "template_shapes": {}
+        }
+      ]
+    }
+  }
+}

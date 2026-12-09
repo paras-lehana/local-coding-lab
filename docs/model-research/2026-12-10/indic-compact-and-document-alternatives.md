@@ -1,5 +1,7 @@
 # Compact Indic and document models
 
+**Embedded template check.** Both Param2 quants use identical templates, declare 32,768 context and expose `enable_thinking`. They include tool syntax and have no `reasoning_effort` variable. Both Sarvam-M quants also share one template and 32,768 context. It exposes `enable_thinking` and has no tool serialization markers. Begin Sarvam-M with supplied sources, then check what the actual client sends before scoring file-tool use. Param-1-7B Q2 and Q4 declare 4,096 context and have no embedded chat template. Use raw completion first. These are exact GGUF header observations. Native rendering and tool round trips still require their own test. [Six template and context checks](../../../reports/2026-12-10-indic-gguf-template-and-context-preflight.json)
+
 Two existing roster targets now have smaller, verified transfer options. **Param2-17B-A2.4B-Thinking** has a **6.02 GiB Q2_K** and **7.80 GiB Q3_K_M** from the same converter. **Sarvam-M 24B** has a **6.71 GiB IQ2_XS** and **13.35 GiB Q4_K_M**. The six checked weight prefixes include valid GGUF headers. The pinned llama.cpp source recognizes their architecture identifiers. Full tensor loading and behavior remain open. [Exact metadata, hashes and disk requirements](../../../reports/2026-12-10-indic-lower-quant-and-patram-artifacts.json)
 
 | Candidate | Why try it | First controlled comparison |
