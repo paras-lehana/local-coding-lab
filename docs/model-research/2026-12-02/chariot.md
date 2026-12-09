@@ -1,5 +1,7 @@
 # Chariot: announced model sizes, downloads not yet verified
 
+**10 December · Chariot-1 ASR Realtime.** The publisher now lists an ASR repository alongside the two Indic Shift tokenizers. Its pinned tree has five small files, including an evaluation and a hosted API sample. The client reads an API key. The three announced text model sizes still await a verified downloadable release. Keep future code-switched speech tests separate from the frozen file and coding suite. [Exact artifact and client-source review](../../../reports/2026-12-10-chariot-sarvam-artifact-refresh.json) · [Publisher organization](https://huggingface.co/chariot-ai)
+
 **7 December follow-up.** Both released Indic Shift tokenizers passed 20/20 full and streaming UTF-8 round trips. This includes the exact Hindi filename, tabs, code and Unicode joiners. The three announced LLM checkpoints still await verified downloadable weights. [Local tokenizer report](../../../reports/2026-12-07-chariot-indic-shift-tokenizer-control.json) · [Current availability and test plan](../2026-12-07/param1-and-chariot.md)
 
 Verified 2 December 2026. This is a **research record, not an inference report**. No new load, latency, coding score, memory peak or editor result is claimed. Follow the [living campaign plan](../../tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md) for admission, fixtures, execution and retirement.
@@ -8,7 +10,7 @@ Verified 2 December 2026. This is a **research record, not an inference report**
 
 The Indian government's 26 November launch release confirms Chariot's 10.7B, 1.7B and 745M model sizes. The largest is described as approximately 11B MoE with about 4B active parameters. “700M” is a rounded description, not a verified artifact identifier. The release also describes distinct speech products. [Government announcement](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341725&lang=1&reg=48).
 
-The [publisher site](https://chariot.in/) links its research and speech products. Its [Hugging Face organization](https://huggingface.co/chariot-ai) currently exposes IndicShift tokenizer repositories, not these three LLM weight sets.
+The three text checkpoint weights remain unverified. The publisher links its speech products and lists two Indic Shift tokenizers and the hosted ASR example. [Publisher site](https://chariot.in/) · [Publisher organization](https://huggingface.co/chariot-ai)
 
 | Item | Disposition |
 |---|---|

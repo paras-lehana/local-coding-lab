@@ -1,0 +1,234 @@
+{
+  "date": "10 December 2026",
+  "snapshot_scope": "Exact public revision metadata and static example-source review",
+  "free_disk_bytes": 15490543616,
+  "reserve_bytes": 13421772800,
+  "models": [
+    {
+      "repo": "chariot-ai/chariot-1-asr-realtime",
+      "revision": "bd5c7406d5385f2c99a49fbe702b73752ef91f2a",
+      "source": "https://huggingface.co/api/models/chariot-ai/chariot-1-asr-realtime/revision/bd5c7406d5385f2c99a49fbe702b73752ef91f2a?blobs=true",
+      "task": "automatic-speech-recognition",
+      "license_tags": [
+        "license:other"
+      ],
+      "files": [
+        {
+          "file": ".eval_results/ARTPARK-IISc-Vaani-Benchmark-V1-0.yaml",
+          "bytes": 2234,
+          "sha256": null
+        },
+        {
+          "file": ".gitattributes",
+          "bytes": 1519,
+          "sha256": null
+        },
+        {
+          "file": "README.md",
+          "bytes": 1761,
+          "sha256": null
+        },
+        {
+          "file": "run_vaani.py",
+          "bytes": 3403,
+          "sha256": null
+        },
+        {
+          "file": "transcribe.py",
+          "bytes": 3111,
+          "sha256": null
+        }
+      ],
+      "sample_client": {
+        "source": "https://huggingface.co/chariot-ai/chariot-1-asr-realtime/raw/bd5c7406d5385f2c99a49fbe702b73752ef91f2a/transcribe.py",
+        "sha256": "acc1234aecf28b66bd857e0df3f07c6eda2cc2c7a04c2b6e9155448cc9b2ffdd",
+        "https_hosts": [
+          "docs.chariot.in"
+        ],
+        "reads_api_key": true,
+        "uses_requests": false,
+        "evidence_scope": "Read-only source review; no request to the provider was made."
+      }
+    },
+    {
+      "repo": "sarvamai/sarvam-105b-gguf",
+      "revision": "d4cbfe90292fa78f119ff088201df1901f5a6525",
+      "source": "https://huggingface.co/api/models/sarvamai/sarvam-105b-gguf/revision/d4cbfe90292fa78f119ff088201df1901f5a6525?blobs=true",
+      "task": "text-generation",
+      "license_tags": [
+        "license:apache-2.0"
+      ],
+      "files": [
+        {
+          "file": ".gitattributes",
+          "bytes": 2299,
+          "sha256": null
+        },
+        {
+          "file": "README.md",
+          "bytes": 5934,
+          "sha256": null
+        },
+        {
+          "file": "sarvam-105b-Q4_K_M.gguf-00001-of-00009.gguf",
+          "bytes": 7550035136,
+          "sha256": "3a94301dc7c218ee7ad6cc2f16cf0f22322d7741d58799aa7434dab89e0d16ab"
+        },
+        {
+          "file": "sarvam-105b-Q4_K_M.gguf-00002-of-00009.gguf",
+          "bytes": 7806924960,
+          "sha256": "0b1f5e27f7515a785bf2b8f85a5c30cd7d36f46c6da0b7e4ca1d8d658b100336"
+        },
+        {
+          "file": "sarvam-105b-Q4_K_M.gguf-00003-of-00009.gguf",
+          "bytes": 7806924992,
+          "sha256": "3e83b616856db44e4f545ad03ada393056c46357ed626a6a549813d0412a84ac"
+        },
+        {
+          "file": "sarvam-105b-Q4_K_M.gguf-00004-of-00009.gguf",
+          "bytes": 7475099584,
+          "sha256": "8c9e111e1d9efc66414a3d84bc039c2bca56db09681faf895f781334b0d3eed8"
+        },
+        {
+          "file": "sarvam-105b-Q4_K_M.gguf-00005-of-00009.gguf",
+          "bytes": 7806925024,
+          "sha256": "450d3fc2650e34b98f17c6d7f63de86dc4a84285a5c3455f99925b0b1853afe6"
+        },
+        {
+          "file": "sarvam-105b-Q4_K_M.gguf-00006-of-00009.gguf",
+          "bytes": 7806925024,
+          "sha256": "a7b450220ccb3393b35de04e375de94f5226006575286a79000e0b6e42c98394"
+        },
+        {
+          "file": "sarvam-105b-Q4_K_M.gguf-00007-of-00009.gguf",
+          "bytes": 7198226496,
+          "sha256": "f12ef8a218f1793ae6f0c89b31c195576ac19dad8cea04269ca0c9e6f15f6de9"
+        },
+        {
+          "file": "sarvam-105b-Q4_K_M.gguf-00008-of-00009.gguf",
+          "bytes": 7981411424,
+          "sha256": "16ff58ffd981506792cbf0c9279dfc7ac353a704528469eee3d2870aa0bfbc8b"
+        },
+        {
+          "file": "sarvam-105b-Q4_K_M.gguf-00009-of-00009.gguf",
+          "bytes": 2769669920,
+          "sha256": "8e81046b59abd3ae180c777e3afc31a3d7bfcf5b6e801428c8b26a89c992ba19"
+        }
+      ],
+      "text_model_bytes": 64202142560,
+      "minimum_text_transfer_disk_bytes": 77623915360,
+      "text_transfer_deficit_bytes": 62133371744
+    },
+    {
+      "repo": "sarvamai/sarvam-105b-1711",
+      "revision": "e8a53d10330aa07c4ac007a9c3cb21524f0639e2",
+      "source": "https://huggingface.co/api/models/sarvamai/sarvam-105b-1711/revision/e8a53d10330aa07c4ac007a9c3cb21524f0639e2?blobs=true",
+      "task": "text-generation",
+      "license_tags": [
+        "license:apache-2.0"
+      ],
+      "files": [
+        {
+          "file": ".gitattributes",
+          "bytes": 1570,
+          "sha256": null
+        },
+        {
+          "file": "README.md",
+          "bytes": 9797,
+          "sha256": null
+        },
+        {
+          "file": "benchmark_config.yaml",
+          "bytes": 4993,
+          "sha256": null
+        },
+        {
+          "file": "chat_template.jinja",
+          "bytes": 3631,
+          "sha256": null
+        },
+        {
+          "file": "config.json",
+          "bytes": 5163,
+          "sha256": null
+        },
+        {
+          "file": "configuration_sarvam_moe.py",
+          "bytes": 6192,
+          "sha256": null
+        },
+        {
+          "file": "dspark/config.json",
+          "bytes": 4958,
+          "sha256": null
+        },
+        {
+          "file": "dspark/config.py",
+          "bytes": 2342,
+          "sha256": null
+        },
+        {
+          "file": "dspark/model.safetensors",
+          "bytes": 5507238666,
+          "sha256": "55ac97203107be53a74731a70858e49dacbff05d431d0b8fcf24722bb42116a9"
+        },
+        {
+          "file": "generation_config.json",
+          "bytes": 112,
+          "sha256": null
+        },
+        {
+          "file": "model-00001-of-00004.safetensors",
+          "bytes": 19999005008,
+          "sha256": "ae15942a337de78f619afbdfe05351ef8ba191ecdeb43b377a0f615598ba247f"
+        },
+        {
+          "file": "model-00002-of-00004.safetensors",
+          "bytes": 20000615632,
+          "sha256": "aa1b1950144e42da2b36ce22aeb92abdc702813525c860727be98e710c4e0b9e"
+        },
+        {
+          "file": "model-00003-of-00004.safetensors",
+          "bytes": 19999832040,
+          "sha256": "4c656f8d2714a5afbf7596b6dbcd33935b7ae25dbf56cd9e4c49fe1a724f4f90"
+        },
+        {
+          "file": "model-00004-of-00004.safetensors",
+          "bytes": 4639898904,
+          "sha256": "55a89d1b092f05950871bcc9f6be0d0238e473597608f4b030060ae97b830f5c"
+        },
+        {
+          "file": "model.safetensors.index.json",
+          "bytes": 4801848,
+          "sha256": null
+        },
+        {
+          "file": "modeling_sarvam_moe.py",
+          "bytes": 38483,
+          "sha256": null
+        },
+        {
+          "file": "tokenizer.json",
+          "bytes": 33627251,
+          "sha256": "a574ceaaff7c7a8f091179c53fd17ae33567089c099d4ff37d4cb3bc1a87e80e"
+        },
+        {
+          "file": "tokenizer_config.json",
+          "bytes": 705,
+          "sha256": null
+        }
+      ],
+      "text_model_bytes": 64639351584,
+      "optional_draft_bytes": 5507238666,
+      "minimum_text_transfer_disk_bytes": 78061124384,
+      "text_transfer_deficit_bytes": 62570580768
+    }
+  ],
+  "decisions": {
+    "chariot": "Record the new hosted ASR example separately from the three pending text checkpoint releases.",
+    "sarvam": "Run the existing 30B candidate first. The original 105B Q4 GGUF and the 1711 NVFP4 are distinct. Neither fits the observed transfer budget. A 1711 local quantization and verified compatible runtime remain separate prerequisites."
+  },
+  "native_workloads_started": 0,
+  "new_coding_identities_observed": 0
+}

@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · recheck the announced Indian-language releases.** Verified that Chariot's new ASR listing is separate from the text checkpoints. Recorded exact Sarvam 105B and 1711 artifact identities, disk requirements and reasons for prioritizing its smaller 30B checkpoint. [Release evidence](../reports/2026-12-10-chariot-sarvam-artifact-refresh.json)
+
 **10 December · design the next dense 14B comparison.** Pin exact downloads and match source loader registrations. Hold the Qwen3-14B greeting, Hindi and frozen coding inputs constant across the supported thinking modes. Require complete responses and test raw code independently. [Pinned preflight](../reports/2026-12-10-five-candidate-rotation-preflight.json)
 
 **10 December · verify reuse, freshness and omission at 6K.** Matched the original prompts and the launch settings with checkpoint count as the sole changed flag. The cold and repeat visible outputs match byte for byte. Editing the middle rule invalidated reuse, and removing the source produced exact `UNKNOWN`. The 16K-slot run uses the three frozen 12,267-token prompts and a 67-token omission control. [Closed comparison](../reports/2026-12-10-qwen4-q4-cpu-checkpoint2-6144-closed.json)

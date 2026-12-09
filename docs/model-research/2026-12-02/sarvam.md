@@ -1,5 +1,7 @@
 # Sarvam: separate device, base, coding and decision models
 
+**10 December · larger quant and current fit.** The original 105B has a publisher Q4_K_M GGUF in nine shards totaling **64.20 GB**. The separate 105B-1711 lists four text NVFP4 safetensor shards totaling **64.64 GB** and an optional **5.51 GB** draft. The original GGUF transfer needs **72.30 GiB** available with the existing reserve. The observed E-drive snapshot had about **14.43 GiB** free. Both releases exceed this transfer budget. Start with the already-pinned Sarvam-30B when its exact artifact fits. A 1711 comparison also needs a supported local runtime. [Verified shard manifest and disk calculation](../../../reports/2026-12-10-chariot-sarvam-artifact-refresh.json) · [Publisher release](https://www.sarvam.ai/blogs/sarvam-105b-1711)
+
 Verified 2 December 2026. This is a **research record, not an inference report**. No new load, latency, coding score, memory peak or editor result is claimed. Follow the [living campaign plan](../../tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md) for admission, fixtures, execution and retirement.
 
 ## Family distinctions

@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · refresh Chariot and Sarvam availability.** Chariot's new ASR repository provides a hosted API example and evaluation. The three announced text models still await downloadable weights. Sarvam's older 105B has nine official Q4_K_M GGUF shards, and its 1711 checkpoint publishes a distinct NVFP4 pack. Neither fits the measured E-drive transfer budget. [Pinned artifacts and disk math](../reports/2026-12-10-chariot-sarvam-artifact-refresh.json)
+
 **10 December · verify five exact targets for the next weight rotations.** Qwen3-14B Q4 is first after the owned queue. Its file header and loader path match the exact source pin. A projected 199 MiB remains above reserve if Bolt and the later DeepSeek rotation complete as measured, so the worker must check real free space again. [Five artifact and loader checks](../reports/2026-12-10-five-candidate-rotation-preflight.json)
 
 **10 December · add the two closed checkpoint series to the canonical ledger.** The eight matched Qwen4 rows bring it to 1,402 configurations and 1,254 sealed attempts. All 1,246 earlier seals are identical. [Current tables and CSVs](../reports/2026-12-10-experiment-tables-qwen4-checkpoints-v1/index.md)
