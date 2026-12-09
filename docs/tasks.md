@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**10 December · find smaller transfer options for eight waiting checkpoints.** Devstral, Mistral Small and Magistral each list a complete 6.29 GiB IQ2_XXS option. The official Sarvam-30B listing still requires its 18.23 GiB split Q4 set, and the pinned portable Inkling model starts at 16.42 GiB. The smaller files can qualify a checkpoint when Q4 cannot fit, with full-code scores tied to the tested quant. [Complete shard sets, exact hashes and helper files](../reports/2026-12-10-roster-lower-quant-transfer-options.json)
+
+**10 December · pin the new Windows Strata release and complete Qwen4 packs.** The v0.2.29 release includes an engine 0.1.77 CUDA package for Windows, a newer MTP option and opt-in DFlash2. The RTX 3080 is compute capability 8.6. Compact with its Q4 table requires 33.93 GiB free before runtime staging, about 19.50 GiB above the observed snapshot. [Runtime hashes and complete model budgets](../reports/2026-12-10-strata-029-qwen4-baseline-preflight.json)
+
 **10 December · first occupied 16K-slot answer.** Qwen4 received 12,267 actual input tokens, processed all of them and returned all seven facts and six source mappings in 1,161.26 s. Prefill alone took 1,070.45 s. The unchanged repeat started and logged a full prefill with checkpoint count zero. [Cold response and native allocations](../reports/2026-12-10-qwen4-q4-cpu16k-occupied-cold.json)
 
 **10 December · refresh Chariot and Sarvam availability.** Chariot's new ASR repository provides a hosted API example and evaluation. The three announced text models still await downloadable weights. Sarvam's older 105B has nine official Q4_K_M GGUF shards, and its 1711 checkpoint publishes a distinct NVFP4 pack. Neither fits the measured E-drive transfer budget. [Pinned artifacts and disk math](../reports/2026-12-10-chariot-sarvam-artifact-refresh.json)

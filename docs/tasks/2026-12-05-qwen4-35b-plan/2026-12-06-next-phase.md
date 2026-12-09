@@ -140,6 +140,8 @@ The archived dense Qwen3.8-27B Q6 completed the old short boundary and source qu
 
 ## Weight and engine choices
 
+**10 December update.** Use the [v0.2.29 Windows package, complete pack budgets and draft matrix](../../../reports/2026-12-10-strata-029-qwen4-baseline-preflight.json) before choosing a Strata deployment. Start without a drafter, check the current MTP head and DFlash2 in separate runs, and record when an engine comparison also changes weights or lookup tables.
+
 Alibaba lists Apache 2.0, 35B main parameters with 3B active, another 20B in the n-gram lookup, a 2B MTP component and a native 1,048,576-token window. Its comparison with dense Qwen3.8-27B and Flash-Next warrants running this model first. The local test is whether it delivers a correct, file-grounded change with the rules and history intact. [Publisher model card](https://huggingface.co/Qwen/Qwen4-35B-A3B) · [Release chronology](https://github.com/QwenLM/Qwen4)
 
 At the checkpoint E had **14.26 GiB available**. The lab keeps a **12.50 GiB** reserve including transfer headroom. The amounts below include that reserve and exclude any new runtime, extra artifacts or duplicate copies. Only metadata was fetched. Measure physical free space before each acquisition. Removing the installed Q4 set alone would put E at roughly 44.90 GiB. That still leaves the matched Q6 about 15.05 GiB short. The completed Flash Q2 retirement already recovered 35.04 GiB. A C-drive junction contributes zero E capacity. [Storage and exact retirement receipt](2026-12-06-resume.md#storage-and-memory)

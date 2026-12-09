@@ -1,0 +1,588 @@
+{
+  "goal": "Find narrower transfer profiles without changing the requested higher-precision comparisons.",
+  "free_bytes": 15494090752,
+  "reserve_bytes": 13421772800,
+  "scope": "Lowest listed complete text GGUF files at the already pinned revisions; complete split sets only. Listed helper files do not count as runnable checkpoints.",
+  "rows": [
+    {
+      "id": "M22",
+      "name": "Sarvam30B",
+      "source": "https://huggingface.co/api/models/sarvamai/sarvam-30b-gguf/revision/54e15edbbcb112e7d6c69b612e5041973e953c2f?blobs=true",
+      "pinned_revision": "54e15edbbcb112e7d6c69b612e5041973e953c2f",
+      "lowest_complete_text_variants": [
+        {
+          "variant": "sarvam-30b-Q4_K_M.gguf",
+          "text_bytes": 19570785664,
+          "required_free_bytes": 32992558464,
+          "gap_bytes": 17498467712,
+          "files": [
+            {
+              "file": "sarvam-30b-Q4_K_M.gguf-00001-of-00006.gguf",
+              "bytes": 3920955744,
+              "sha256": "3846a49dd94118a313ab0368f376c9f0866b6fd95e8e893171f546643949165d"
+            },
+            {
+              "file": "sarvam-30b-Q4_K_M.gguf-00002-of-00006.gguf",
+              "bytes": 3585809856,
+              "sha256": "d96ae2e9012c030b132c661ff16ea0780705b121cf98f9b365f18dc3ff65f93b"
+            },
+            {
+              "file": "sarvam-30b-Q4_K_M.gguf-00003-of-00006.gguf",
+              "bytes": 3700365408,
+              "sha256": "4846470605585a8c720a2e99b47ff3092795f6204dc3ea8fd65bd19456948a8c"
+            },
+            {
+              "file": "sarvam-30b-Q4_K_M.gguf-00004-of-00006.gguf",
+              "bytes": 3885293184,
+              "sha256": "38efbe4b63741e744a0862cef39d3d960daaeb692d675f08f6fe4ea268df30e2"
+            },
+            {
+              "file": "sarvam-30b-Q4_K_M.gguf-00005-of-00006.gguf",
+              "bytes": 3867549056,
+              "sha256": "34ceb9cb125c7a2523317bd9421ae020980a0e3a6bb3b4d791db1aa9b35b985f"
+            },
+            {
+              "file": "sarvam-30b-Q4_K_M.gguf-00006-of-00006.gguf",
+              "bytes": 610812416,
+              "sha256": "4dfe5bf3ced850378af5a3b879b2bde7c681b8afd2f8af101f56bc7ca3674ad8"
+            }
+          ]
+        }
+      ],
+      "separate_helpers": [],
+      "quality_or_compatibility_measured": false
+    },
+    {
+      "id": "M26",
+      "name": "Inkling2Mini26.4B-A3.4B",
+      "source": "https://huggingface.co/api/models/ggml-org/Inkling-2-Mini-GGUF/revision/0bdc580634ceac4c4d921f452777bf44228de9af?blobs=true",
+      "pinned_revision": "0bdc580634ceac4c4d921f452777bf44228de9af",
+      "lowest_complete_text_variants": [
+        {
+          "variant": "Inkling-2-Mini-IQ4_NL.gguf",
+          "text_bytes": 17627940768,
+          "required_free_bytes": 31049713568,
+          "gap_bytes": 15555622816,
+          "files": [
+            {
+              "file": "Inkling-2-Mini-IQ4_NL.gguf",
+              "bytes": 17627940768,
+              "sha256": "cbdf3fa9dc50a4124977980f37da4f1fa764b0cfe800d275cd43d26ce2a81af4"
+            }
+          ]
+        },
+        {
+          "variant": "Inkling-2-Mini-NVFP4.gguf",
+          "text_bytes": 17627963488,
+          "required_free_bytes": 31049736288,
+          "gap_bytes": 15555645536,
+          "files": [
+            {
+              "file": "Inkling-2-Mini-NVFP4.gguf",
+              "bytes": 17627963488,
+              "sha256": "d4fcaf47c7f3efbbe057bcf2e516076b7a517017308284b2032c92851edfbd37"
+            }
+          ]
+        },
+        {
+          "variant": "Inkling-2-Mini-Q8_0.gguf",
+          "text_bytes": 27820099264,
+          "required_free_bytes": 41241872064,
+          "gap_bytes": 25747781312,
+          "files": [
+            {
+              "file": "Inkling-2-Mini-Q8_0.gguf",
+              "bytes": 27820099264,
+              "sha256": "d57542f8aea5d7639beba5fc4ae7f584754916f63ac5d5a69328c27f652f45da"
+            }
+          ]
+        },
+        {
+          "variant": "Inkling-2-Mini-BF16.gguf",
+          "text_bytes": 52226509504,
+          "required_free_bytes": 65648282304,
+          "gap_bytes": 50154191552,
+          "files": [
+            {
+              "file": "Inkling-2-Mini-BF16.gguf",
+              "bytes": 52226509504,
+              "sha256": "7074c9762e6769a608c7b23960a7fd2444880b1174a3910149749f6d01389aec"
+            }
+          ]
+        }
+      ],
+      "separate_helpers": [
+        {
+          "file": "imatrix.gguf",
+          "bytes": 90752032,
+          "sha256": "553662ef0d5e3d047e5753bf8275c26bbdd4306c60ddf6dc9f46c7f49f19452a"
+        },
+        {
+          "file": "mmproj-Inkling-2-Mini-BF16.gguf",
+          "bytes": 641805984,
+          "sha256": "e914997fe07fb2066bfdce855ec7275c15bc2b624e5423149f1027839593d9cb"
+        },
+        {
+          "file": "mmproj-Inkling-2-Mini-Q8_0.gguf",
+          "bytes": 345910944,
+          "sha256": "233287272ec5ac39b4168677aba54a4c024f202410f5629fac1830e1059f8abb"
+        }
+      ],
+      "quality_or_compatibility_measured": false
+    },
+    {
+      "id": "M38",
+      "name": "Devstral-Small-2507 24B",
+      "source": "https://huggingface.co/api/models/unsloth/Devstral-Small-2507-GGUF/revision/8d0c7eb7bf0142cc3b94c88450eddcc7720e4488?blobs=true",
+      "pinned_revision": "8d0c7eb7bf0142cc3b94c88450eddcc7720e4488",
+      "lowest_complete_text_variants": [
+        {
+          "variant": "Devstral-Small-2507-UD-IQ1_S.gguf",
+          "text_bytes": 5558566112,
+          "required_free_bytes": 18980338912,
+          "gap_bytes": 3486248160,
+          "files": [
+            {
+              "file": "Devstral-Small-2507-UD-IQ1_S.gguf",
+              "bytes": 5558566112,
+              "sha256": "5e27a9218ba874da65a94a2d699101109571ef626b8c51f3929d2945cfc65506"
+            }
+          ]
+        },
+        {
+          "variant": "Devstral-Small-2507-UD-IQ1_M.gguf",
+          "text_bytes": 6017318112,
+          "required_free_bytes": 19439090912,
+          "gap_bytes": 3945000160,
+          "files": [
+            {
+              "file": "Devstral-Small-2507-UD-IQ1_M.gguf",
+              "bytes": 6017318112,
+              "sha256": "91d9e29e7e4503f3438e39d7fc510177bbc006bb644d110573dc918a2049445e"
+            }
+          ]
+        },
+        {
+          "variant": "Devstral-Small-2507-UD-IQ2_XXS.gguf",
+          "text_bytes": 6750911712,
+          "required_free_bytes": 20172684512,
+          "gap_bytes": 4678593760,
+          "files": [
+            {
+              "file": "Devstral-Small-2507-UD-IQ2_XXS.gguf",
+              "bytes": 6750911712,
+              "sha256": "fa7c910d8ba1b60560c4ec10a05e9495f733236b374c945e049ad3da77755bc0"
+            }
+          ]
+        },
+        {
+          "variant": "Devstral-Small-2507-UD-IQ2_M.gguf",
+          "text_bytes": 8243330272,
+          "required_free_bytes": 21665103072,
+          "gap_bytes": 6171012320,
+          "files": [
+            {
+              "file": "Devstral-Small-2507-UD-IQ2_M.gguf",
+              "bytes": 8243330272,
+              "sha256": "6febba34b28417618e84f1a6d6d30101b08a1516a7cb4fb06ace8651d7558efb"
+            }
+          ]
+        },
+        {
+          "variant": "Devstral-Small-2507-Q2_K.gguf",
+          "text_bytes": 8890334432,
+          "required_free_bytes": 22312107232,
+          "gap_bytes": 6818016480,
+          "files": [
+            {
+              "file": "Devstral-Small-2507-Q2_K.gguf",
+              "bytes": 8890334432,
+              "sha256": "c6badc64d7452518c04e51f7e5e3fff604527976313196f4956972fcb23bab02"
+            }
+          ]
+        }
+      ],
+      "separate_helpers": [
+        {
+          "file": "mmproj-F16.gguf",
+          "bytes": 878053440,
+          "sha256": "402640c0a0e4e00cdb1e94349adf7c2289acab05fee2b20ee635725ef588f994"
+        },
+        {
+          "file": "mmproj-F32.gguf",
+          "bytes": 1755867200,
+          "sha256": "fe008d4fa9f135369cdfab450e2267212989fc76d533ef67242d1ccbde449efc"
+        }
+      ],
+      "quality_or_compatibility_measured": false
+    },
+    {
+      "id": "M39",
+      "name": "MistralSmall3.2-24B-Instruct2506",
+      "source": "https://huggingface.co/api/models/unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF/revision/b750ec2299225e492f1bd27cab88a0a595fa848f?blobs=true",
+      "pinned_revision": "b750ec2299225e492f1bd27cab88a0a595fa848f",
+      "lowest_complete_text_variants": [
+        {
+          "variant": "Mistral-Small-3.2-24B-Instruct-2506-UD-IQ1_S.gguf",
+          "text_bytes": 5558570528,
+          "required_free_bytes": 18980343328,
+          "gap_bytes": 3486252576,
+          "files": [
+            {
+              "file": "Mistral-Small-3.2-24B-Instruct-2506-UD-IQ1_S.gguf",
+              "bytes": 5558570528,
+              "sha256": "7fe31c9c23ebe7592d2a5c678c28a3b0a4434a0ec8e1f03efc40390d72ae6449"
+            }
+          ]
+        },
+        {
+          "variant": "Mistral-Small-3.2-24B-Instruct-2506-UD-IQ1_M.gguf",
+          "text_bytes": 6017322528,
+          "required_free_bytes": 19439095328,
+          "gap_bytes": 3945004576,
+          "files": [
+            {
+              "file": "Mistral-Small-3.2-24B-Instruct-2506-UD-IQ1_M.gguf",
+              "bytes": 6017322528,
+              "sha256": "62b131e2d726938972ba768c5649a9dbaa7b5a39373ffc0f6178f8857c0b3f29"
+            }
+          ]
+        },
+        {
+          "variant": "Mistral-Small-3.2-24B-Instruct-2506-UD-IQ2_XXS.gguf",
+          "text_bytes": 6750916128,
+          "required_free_bytes": 20172688928,
+          "gap_bytes": 4678598176,
+          "files": [
+            {
+              "file": "Mistral-Small-3.2-24B-Instruct-2506-UD-IQ2_XXS.gguf",
+              "bytes": 6750916128,
+              "sha256": "b1bbe74d0b4c094c1b38bb6625415e4574f098119c10ba12c134a67574a17b2c"
+            }
+          ]
+        },
+        {
+          "variant": "Mistral-Small-3.2-24B-Instruct-2506-UD-IQ2_M.gguf",
+          "text_bytes": 8243334688,
+          "required_free_bytes": 21665107488,
+          "gap_bytes": 6171016736,
+          "files": [
+            {
+              "file": "Mistral-Small-3.2-24B-Instruct-2506-UD-IQ2_M.gguf",
+              "bytes": 8243334688,
+              "sha256": "89c850cc7fcc7df59988204b402e377d1c3dfefc0137570b4a0795cd8e1de47c"
+            }
+          ]
+        },
+        {
+          "variant": "Mistral-Small-3.2-24B-Instruct-2506-Q2_K.gguf",
+          "text_bytes": 8890338848,
+          "required_free_bytes": 22312111648,
+          "gap_bytes": 6818020896,
+          "files": [
+            {
+              "file": "Mistral-Small-3.2-24B-Instruct-2506-Q2_K.gguf",
+              "bytes": 8890338848,
+              "sha256": "c53491f0f90f4cd6d54dac92f0942441fa79e40149d3e3b573f66fb0d7df34e7"
+            }
+          ]
+        }
+      ],
+      "separate_helpers": [
+        {
+          "file": "mmproj-BF16.gguf",
+          "bytes": 879257792,
+          "sha256": "fd1cc76c8bdfc97ffa0af7429505173aed97edfa8ad5cbd605a72812b6eb2a29"
+        },
+        {
+          "file": "mmproj-F16.gguf",
+          "bytes": 878053568,
+          "sha256": "d6af684ae9136398eaa0b59ea9e0b0b850bb6ac5084f1e8c5cb8f85251825eaf"
+        },
+        {
+          "file": "mmproj-F32.gguf",
+          "bytes": 1755867328,
+          "sha256": "02c8e1a274a44de00c97354d50539e14bf73256491ad5bf4812d1b5719bce09f"
+        }
+      ],
+      "quality_or_compatibility_measured": false
+    },
+    {
+      "id": "M40",
+      "name": "Magistral-Small-2509 24B",
+      "source": "https://huggingface.co/api/models/unsloth/Magistral-Small-2509-GGUF/revision/77fe877ee8e44eadf97235a1ad77471678eed310?blobs=true",
+      "pinned_revision": "77fe877ee8e44eadf97235a1ad77471678eed310",
+      "lowest_complete_text_variants": [
+        {
+          "variant": "Magistral-Small-2509-UD-IQ2_XXS.gguf",
+          "text_bytes": 6750906560,
+          "required_free_bytes": 20172679360,
+          "gap_bytes": 4678588608,
+          "files": [
+            {
+              "file": "Magistral-Small-2509-UD-IQ2_XXS.gguf",
+              "bytes": 6750906560,
+              "sha256": "cc615e9c7b3b4328d102b4e17a71ebb99b221786274a6a93c0ba32438ae14c6f"
+            }
+          ]
+        },
+        {
+          "variant": "Magistral-Small-2509-UD-IQ2_M.gguf",
+          "text_bytes": 8243325120,
+          "required_free_bytes": 21665097920,
+          "gap_bytes": 6171007168,
+          "files": [
+            {
+              "file": "Magistral-Small-2509-UD-IQ2_M.gguf",
+              "bytes": 8243325120,
+              "sha256": "0f31d60815121cb6031a1624868078262531a42d31bd3608c6bc32e7dcc8026f"
+            }
+          ]
+        },
+        {
+          "variant": "Magistral-Small-2509-Q2_K.gguf",
+          "text_bytes": 8890329280,
+          "required_free_bytes": 22312102080,
+          "gap_bytes": 6818011328,
+          "files": [
+            {
+              "file": "Magistral-Small-2509-Q2_K.gguf",
+              "bytes": 8890329280,
+              "sha256": "cc6694f2af064faaecc06b6ceb3e61c01f5d4a8d0bc7c68d94d62c7b0c84e7ed"
+            }
+          ]
+        },
+        {
+          "variant": "Magistral-Small-2509-Q2_K_L.gguf",
+          "text_bytes": 9047615680,
+          "required_free_bytes": 22469388480,
+          "gap_bytes": 6975297728,
+          "files": [
+            {
+              "file": "Magistral-Small-2509-Q2_K_L.gguf",
+              "bytes": 9047615680,
+              "sha256": "095036b5fa998b7db1b3b63a7ce24b89b5317f7a99ecf4a12aedb1052069b9c2"
+            }
+          ]
+        },
+        {
+          "variant": "Magistral-Small-2509-UD-Q2_K_XL.gguf",
+          "text_bytes": 9292146880,
+          "required_free_bytes": 22713919680,
+          "gap_bytes": 7219828928,
+          "files": [
+            {
+              "file": "Magistral-Small-2509-UD-Q2_K_XL.gguf",
+              "bytes": 9292146880,
+              "sha256": "31fef1ac98ad44e3a548f8d0ef11fbc7e0a33124adc64a712a150a3e22b35230"
+            }
+          ]
+        }
+      ],
+      "separate_helpers": [
+        {
+          "file": "mmproj-BF16.gguf",
+          "bytes": 879258432,
+          "sha256": "d7bca1808bd578add6687383b4c9d53b7b2b07e049dd926362df6fdc3bf96308"
+        },
+        {
+          "file": "mmproj-F16.gguf",
+          "bytes": 878054208,
+          "sha256": "88a9f83ab64365849114ccf13d1b9d61d6d4c7ae2003020025dbc444b2090eb2"
+        },
+        {
+          "file": "mmproj-F32.gguf",
+          "bytes": 1755867968,
+          "sha256": "5861a0938164a7e56cd137a8fcd49a300b9e00861f7f1cb5dfcf2483d765447c"
+        }
+      ],
+      "quality_or_compatibility_measured": false
+    },
+    {
+      "id": "M42",
+      "name": "DeepSeekR1-Distill-Qwen32B",
+      "source": "https://huggingface.co/api/models/unsloth/DeepSeek-R1-Distill-Qwen-32B-GGUF/revision/1938d05cc893a60f37be1dc16e7465038f4fca63?blobs=true",
+      "pinned_revision": "1938d05cc893a60f37be1dc16e7465038f4fca63",
+      "lowest_complete_text_variants": [
+        {
+          "variant": "DeepSeek-R1-Distill-Qwen-32B-Q2_K.gguf",
+          "text_bytes": 12313098144,
+          "required_free_bytes": 25734870944,
+          "gap_bytes": 10240780192,
+          "files": [
+            {
+              "file": "DeepSeek-R1-Distill-Qwen-32B-Q2_K.gguf",
+              "bytes": 12313098144,
+              "sha256": "3be661571e74af9e3368f74b3261f9abb1903c15621b59e71f19e8216c091a13"
+            }
+          ]
+        },
+        {
+          "variant": "DeepSeek-R1-Distill-Qwen-32B-Q2_K_L.gguf",
+          "text_bytes": 12495574944,
+          "required_free_bytes": 25917347744,
+          "gap_bytes": 10423256992,
+          "files": [
+            {
+              "file": "DeepSeek-R1-Distill-Qwen-32B-Q2_K_L.gguf",
+              "bytes": 12495574944,
+              "sha256": "47588ea786508a92dcd14a9dd17adec43448a48ecae6b8bbc5ae8ed81a4259bf"
+            }
+          ]
+        },
+        {
+          "variant": "DeepSeek-R1-Distill-Qwen-32B-Q3_K_M.gguf",
+          "text_bytes": 15935047584,
+          "required_free_bytes": 29356820384,
+          "gap_bytes": 13862729632,
+          "files": [
+            {
+              "file": "DeepSeek-R1-Distill-Qwen-32B-Q3_K_M.gguf",
+              "bytes": 15935047584,
+              "sha256": "618f96af5fb0df73093d49ff9b611aab2ec3fe878c8fb5db9787c50a4b37a9bd"
+            }
+          ]
+        },
+        {
+          "variant": "DeepSeek-R1-Distill-Qwen-32B-Q4_K_M.gguf",
+          "text_bytes": 19851335584,
+          "required_free_bytes": 33273108384,
+          "gap_bytes": 17779017632,
+          "files": [
+            {
+              "file": "DeepSeek-R1-Distill-Qwen-32B-Q4_K_M.gguf",
+              "bytes": 19851335584,
+              "sha256": "ca171ca03554ee20cf67ad6b540610ae7eabb95af00c0abd36bb73542e140fb5"
+            }
+          ]
+        },
+        {
+          "variant": "DeepSeek-R1-Distill-Qwen-32B-Q5_K_M.gguf",
+          "text_bytes": 23262156704,
+          "required_free_bytes": 36683929504,
+          "gap_bytes": 21189838752,
+          "files": [
+            {
+              "file": "DeepSeek-R1-Distill-Qwen-32B-Q5_K_M.gguf",
+              "bytes": 23262156704,
+              "sha256": "7bccf89aff91ed6ab4f870d9523b477d1a51c033fc7ec1c9e5a99fb8b95b39f5"
+            }
+          ]
+        }
+      ],
+      "separate_helpers": [],
+      "quality_or_compatibility_measured": false
+    },
+    {
+      "id": "M43",
+      "name": "gpt-oss20B",
+      "source": "https://huggingface.co/api/models/ggml-org/gpt-oss-20b-GGUF/revision/41e8a94d15d62070b36cf4553a0250717ecf46b8?blobs=true",
+      "pinned_revision": "41e8a94d15d62070b36cf4553a0250717ecf46b8",
+      "lowest_complete_text_variants": [
+        {
+          "variant": "gpt-oss-20b-MXFP4.gguf",
+          "text_bytes": 12109566624,
+          "required_free_bytes": 25531339424,
+          "gap_bytes": 10037248672,
+          "files": [
+            {
+              "file": "gpt-oss-20b-MXFP4.gguf",
+              "bytes": 12109566624,
+              "sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901"
+            }
+          ]
+        }
+      ],
+      "separate_helpers": [
+        {
+          "file": "eagle3-gpt-oss-20b-BF16.gguf",
+          "bytes": 1722588800,
+          "sha256": "b82e890aa1a5bc6270ea39434e8995e9039b2d706aed4e6a9346e5cc60ab65aa"
+        },
+        {
+          "file": "eagle3-gpt-oss-20b-Q8_0.gguf",
+          "bytes": 921488000,
+          "sha256": "6955f98a701e97a8c969f3ff33be8ba17b35bd60e5ac96258d2c42d710c7d63f"
+        }
+      ],
+      "quality_or_compatibility_measured": false
+    },
+    {
+      "id": "M45",
+      "name": "Granite4.0-h-small32B-A9B",
+      "source": "https://huggingface.co/api/models/ibm-granite/granite-4.0-h-small-GGUF/revision/6522095069a86fc3186b8632850e4373dd850cac?blobs=true",
+      "pinned_revision": "6522095069a86fc3186b8632850e4373dd850cac",
+      "lowest_complete_text_variants": [
+        {
+          "variant": "granite-4.0-h-small-Q2_K.gguf",
+          "text_bytes": 11779386016,
+          "required_free_bytes": 25201158816,
+          "gap_bytes": 9707068064,
+          "files": [
+            {
+              "file": "granite-4.0-h-small-Q2_K.gguf",
+              "bytes": 11779386016,
+              "sha256": "06bcb6b4d74ef4ce5ab16f31055b7ea219e291bfd48647c042eff6e6edf86b01"
+            }
+          ]
+        },
+        {
+          "variant": "granite-4.0-h-small-Q3_K_S.gguf",
+          "text_bytes": 14053075616,
+          "required_free_bytes": 27474848416,
+          "gap_bytes": 11980757664,
+          "files": [
+            {
+              "file": "granite-4.0-h-small-Q3_K_S.gguf",
+              "bytes": 14053075616,
+              "sha256": "e3570b32c76a452779d865be636ec5819e55f335581caeeccd34b2e0e329409a"
+            }
+          ]
+        },
+        {
+          "variant": "granite-4.0-h-small-Q3_K_M.gguf",
+          "text_bytes": 15360125600,
+          "required_free_bytes": 28781898400,
+          "gap_bytes": 13287807648,
+          "files": [
+            {
+              "file": "granite-4.0-h-small-Q3_K_M.gguf",
+              "bytes": 15360125600,
+              "sha256": "1534830c6b774d1c436b0d0abb70d8080d433ddcc74570549cdbb9733f9d5697"
+            }
+          ]
+        },
+        {
+          "variant": "granite-4.0-h-small-Q3_K_L.gguf",
+          "text_bytes": 16475286176,
+          "required_free_bytes": 29897058976,
+          "gap_bytes": 14402968224,
+          "files": [
+            {
+              "file": "granite-4.0-h-small-Q3_K_L.gguf",
+              "bytes": 16475286176,
+              "sha256": "67fd687476dd8441fe9230df53fe7282117da1533de9006ac24b98e6d87157a6"
+            }
+          ]
+        },
+        {
+          "variant": "granite-4.0-h-small-Q4_0.gguf",
+          "text_bytes": 18274167456,
+          "required_free_bytes": 31695940256,
+          "gap_bytes": 16201849504,
+          "files": [
+            {
+              "file": "granite-4.0-h-small-Q4_0.gguf",
+              "bytes": 18274167456,
+              "sha256": "992cdfd8c7365048ff94d55f1e05f67e2f623a2257b6efcff2860fa407fe52ca"
+            }
+          ]
+        }
+      ],
+      "separate_helpers": [],
+      "quality_or_compatibility_measured": false
+    }
+  ],
+  "runtime_runs": 0,
+  "new_identities": 0
+}

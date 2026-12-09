@@ -1,0 +1,234 @@
+{
+  "release_url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.29",
+  "release_tag": "v0.2.29",
+  "published_at_utc": "2026-12-08T06:29:11Z",
+  "source_revision": "3f72fa282604d2405e00a73c928c5076bc0c0df0",
+  "windows_package_verification": {
+    "assets": [
+      {
+        "name": "strata-control-0.1.77-windows-x86_64.zip",
+        "size": 63651130,
+        "digest": "sha256:3326137c8e8a575a9fba5e82ba214d36337b2c662e208d807297f619120aab12",
+        "browser_download_url": "https://github.com/Niko1221/Strata/releases/download/v0.2.29/strata-control-0.1.77-windows-x86_64.zip",
+        "published_digest_match": true
+      },
+      {
+        "name": "strata-q4-lite-0.1.77-windows-x86_64-cuda-cuda12.tar.gz",
+        "size": 1165028368,
+        "digest": "sha256:7960a610a567d6cc3c3c14e5ca88edac75b2de9f51f4d9be1f95165d7638db8a",
+        "browser_download_url": "https://github.com/Niko1221/Strata/releases/download/v0.2.29/strata-q4-lite-0.1.77-windows-x86_64-cuda-cuda12.tar.gz",
+        "published_digest_match": true,
+        "bounded_trailer_http": 206,
+        "uncompressed_tar_bytes_modulo_2_32": 1249280
+      },
+      {
+        "name": "strata-q4-lite-0.1.77-windows-x86_64-cuda-cuda13.tar.gz",
+        "size": 694765674,
+        "digest": "sha256:01fadbf3d2e33d00c9a1be936c80a99563525a59e82b1d6fd6141341fc52b808",
+        "browser_download_url": "https://github.com/Niko1221/Strata/releases/download/v0.2.29/strata-q4-lite-0.1.77-windows-x86_64-cuda-cuda13.tar.gz",
+        "published_digest_match": true,
+        "bounded_trailer_http": 206,
+        "uncompressed_tar_bytes_modulo_2_32": 1175552
+      }
+    ],
+    "checksum_manifest_sha256": "sha256:9a879640162500eecb50898a824e062ee6e7b43aca8be7d0f0b3f0e36994d748"
+  },
+  "archive_trailer_disposition": "The reported trailer integers are smaller than the downloaded archives. They cannot budget total extraction because gzip ISIZE is per member and modulo 2^32. Inspect all members with the complete pinned archive and assert free disk before staging.",
+  "host_compute_capability": 8.6,
+  "claim_scope": "Publisher DFlash2 eligibility from compute capability 7.5. No local 0.1.77 launch, MTP or DFlash2 throughput is measured.",
+  "model_artifact_pins": [
+    {
+      "profile": "Strata Compact with Q4 table",
+      "files": [
+        {
+          "filename": "Qwen4-35B-A3B-Compact.strata",
+          "bytes": 11489329152,
+          "sha256": "57bd0ebba1813cbbc0677803fe63ea35a09bb6131273da765a8a2dde979a4829",
+          "revision": "be0314cb8e869650794a139c336a62af475ec561"
+        },
+        {
+          "filename": "Qwen4-35B-A3B-PLE-Q4.gguf",
+          "bytes": 11520226288,
+          "sha256": "2d98fe1c307fa80497dfc5e10ac47afddee0154a210f420431fe51831cda2c60",
+          "revision": "be0314cb8e869650794a139c336a62af475ec561"
+        }
+      ],
+      "text_bytes": 23009555440,
+      "minimum_free_without_runtime_bytes": 36431328240,
+      "disk_gap_without_runtime_bytes": 20942701552
+    },
+    {
+      "profile": "Strata Compact with Q8 table",
+      "files": [
+        {
+          "filename": "Qwen4-35B-A3B-Compact.strata",
+          "bytes": 11489329152,
+          "sha256": "57bd0ebba1813cbbc0677803fe63ea35a09bb6131273da765a8a2dde979a4829",
+          "revision": "be0314cb8e869650794a139c336a62af475ec561"
+        },
+        {
+          "filename": "Qwen4-35B-A3B-PLE-Q8_0.gguf",
+          "bytes": 21760423792,
+          "sha256": "d40e5a44c5859d1a9c215c219feb1108d212898f8f3b74565703e3147d7bbf56",
+          "revision": "be0314cb8e869650794a139c336a62af475ec561"
+        }
+      ],
+      "text_bytes": 33249752944,
+      "minimum_free_without_runtime_bytes": 46671525744,
+      "disk_gap_without_runtime_bytes": 31182899056
+    },
+    {
+      "profile": "Strata Balanced with the same Q4 table",
+      "files": [
+        {
+          "filename": "Qwen4-35B-A3B-Balanced.strata",
+          "bytes": 22636199936,
+          "sha256": "8f2ee55fe78b42653909e2d21caa8a120e7e9cf055b4af30506b2beca1340be7",
+          "revision": "be0314cb8e869650794a139c336a62af475ec561"
+        },
+        {
+          "filename": "Qwen4-35B-A3B-PLE-Q4.gguf",
+          "bytes": 11520226288,
+          "sha256": "2d98fe1c307fa80497dfc5e10ac47afddee0154a210f420431fe51831cda2c60",
+          "revision": "be0314cb8e869650794a139c336a62af475ec561"
+        }
+      ],
+      "text_bytes": 34156426224,
+      "minimum_free_without_runtime_bytes": 47578199024,
+      "disk_gap_without_runtime_bytes": 32089572336
+    },
+    {
+      "profile": "Strata Ultra with the same Q4 table",
+      "files": [
+        {
+          "filename": "Qwen4-35B-A3B-Ultra.strata",
+          "bytes": 28078309376,
+          "sha256": "63c6473c4e561457590e9b209ad6b0366011a60fdec12f6d74781e2bb2205438",
+          "revision": "be0314cb8e869650794a139c336a62af475ec561"
+        },
+        {
+          "filename": "Qwen4-35B-A3B-PLE-Q4.gguf",
+          "bytes": 11520226288,
+          "sha256": "2d98fe1c307fa80497dfc5e10ac47afddee0154a210f420431fe51831cda2c60",
+          "revision": "be0314cb8e869650794a139c336a62af475ec561"
+        }
+      ],
+      "text_bytes": 39598535664,
+      "minimum_free_without_runtime_bytes": 53020308464,
+      "disk_gap_without_runtime_bytes": 37531681776
+    },
+    {
+      "profile": "ISTA IQ2_S with Q8 table",
+      "files": [
+        {
+          "filename": "Qwen4-35B-A3B-GSQ-RCO-IQ2_S-00001-of-00002.gguf",
+          "bytes": 13386391840,
+          "sha256": "d7d93422aa6c6dc9b98aec2e641f4d623c01345e51a7252056694c794e09af11",
+          "revision": "5ad37d0645bfce69cab202c1077fad1243e25bed"
+        },
+        {
+          "filename": "ngram/Qwen4-35B-A3B-ngram-Q8_0.gguf",
+          "bytes": 21760487616,
+          "sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e",
+          "revision": "5ad37d0645bfce69cab202c1077fad1243e25bed"
+        }
+      ],
+      "text_bytes": 35146879456,
+      "minimum_free_without_runtime_bytes": 48568652256,
+      "disk_gap_without_runtime_bytes": 33080025568
+    },
+    {
+      "profile": "ISTA IQ3_XXS with Q8 table",
+      "files": [
+        {
+          "filename": "Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+          "bytes": 15537914144,
+          "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033",
+          "revision": "5ad37d0645bfce69cab202c1077fad1243e25bed"
+        },
+        {
+          "filename": "ngram/Qwen4-35B-A3B-ngram-Q8_0.gguf",
+          "bytes": 21760487616,
+          "sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e",
+          "revision": "5ad37d0645bfce69cab202c1077fad1243e25bed"
+        }
+      ],
+      "text_bytes": 37298401760,
+      "minimum_free_without_runtime_bytes": 50720174560,
+      "disk_gap_without_runtime_bytes": 35231547872
+    },
+    {
+      "profile": "ISTA IQ3_S with Q8 table",
+      "files": [
+        {
+          "filename": "Qwen4-35B-A3B-GSQ-RCO-IQ3_S-00001-of-00002.gguf",
+          "bytes": 16613949728,
+          "sha256": "4177fa7433d4f4d98a079d2520ae85316151ed883b2a2f2fd1ab05d18c2d73c6",
+          "revision": "5ad37d0645bfce69cab202c1077fad1243e25bed"
+        },
+        {
+          "filename": "ngram/Qwen4-35B-A3B-ngram-Q8_0.gguf",
+          "bytes": 21760487616,
+          "sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e",
+          "revision": "5ad37d0645bfce69cab202c1077fad1243e25bed"
+        }
+      ],
+      "text_bytes": 38374437344,
+      "minimum_free_without_runtime_bytes": 51796210144,
+      "disk_gap_without_runtime_bytes": 36307583456
+    }
+  ],
+  "optional_assets": [
+    {
+      "filename": "Qwen4-35B-A3B-Loop.safetensors",
+      "bytes": 147355424,
+      "sha256": "072faae7c344eaa807fa19c0e6c2a1d87bec7503452f5403be75d05e2210b7f2",
+      "revision": "be0314cb8e869650794a139c336a62af475ec561"
+    },
+    {
+      "filename": "Qwen4-35B-A3B-MTP-ptq-e45bb9529f2e.strata",
+      "bytes": 375226368,
+      "sha256": "33251c4b0d37c7f1daae070c85d27636310a097a7353f5595f6e9114a4632248",
+      "revision": "be0314cb8e869650794a139c336a62af475ec561"
+    },
+    {
+      "filename": "Qwen4-35B-A3B-MTP.strata",
+      "bytes": 375226368,
+      "sha256": "a88c15d27b271bb379ff03755c49bea761d5c17ec55ddb0b3ef36e1a3eebcbc2",
+      "revision": "be0314cb8e869650794a139c336a62af475ec561"
+    },
+    {
+      "filename": "Qwen4-35B-A3B-Vision.strata",
+      "bytes": 893190144,
+      "sha256": "950cf1924f70cc7022d77a8608e2530441c877c4668095571392ded39f2005b0",
+      "revision": "be0314cb8e869650794a139c336a62af475ec561"
+    },
+    {
+      "filename": "model.safetensors",
+      "bytes": 790326352,
+      "sha256": "50dd263ecee4e8e8ec26c1a7c3d3b9630450305483c35cad2f4b60cb7ad3dc9d",
+      "revision": "162f0a55c9d0649a91eaf7d4514df15f6c5c95c8"
+    }
+  ],
+  "free_disk_bytes": 15488626688,
+  "reserve_bytes": 13421772800,
+  "source_and_requirements": {
+    "pack_listing": "https://huggingface.co/api/models/strata-engine/Qwen4-35B-A3B-Strata/revision/be0314cb8e869650794a139c336a62af475ec561?blobs=true",
+    "ista_readme": {
+      "source": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/raw/5ad37d0645bfce69cab202c1077fad1243e25bed/README.md",
+      "sha256": "ba224041f052970e8bd7e1d2c019c32420a4e3e579049a0392ff715087fd7086"
+    },
+    "runtime_registry": {
+      "source": "https://raw.githubusercontent.com/Niko1221/Strata/3f72fa282604d2405e00a73c928c5076bc0c0df0/terminal/strata_control/strata_manifest.py",
+      "sha256": "f1c0a0c7cf4ec0ed6a889e950d67920a1f64112b86ecb45e9c95bc60a98b2b5e"
+    },
+    "prior_complete_ggml_pack": "The installed ggml-org Q4 text shards offer a potential same-byte engine control if the new engine can explicitly load the separated n-gram tensor and exact variant. Filename recognition alone does not prove this."
+  },
+  "run_order": [
+    "Preserve the installed CPU reference and latest E-drive reserve. Review an isolated runtime installation with automatic update disabled or bypassed by explicitly bound native binaries. Keep the full ordered archive members verified before extraction.",
+    "Probe exact installed ggml Q4 file compatibility without production startup or mutation. If served, establish a one-slot matched no-draft engine control with the same bytes and source workload. If incompatible, keep it as an engine-format refusal.",
+    "Fit and qualify Compact with the separate Q4 table as the smallest listed independent Strata deployment. Compare real occupied context, copied paths, citation rules and direct file reads before promoting a lower-bit pack. Track the complete disk set.",
+    "Hold the target and table fixed. First exact-routing and no draft, then current MTP, then DFlash2. Measure visible output, whole wall time, prompt processing, verified proposals, GPU and host residency, and exact output, including cold and edited prefixes. Record supported paths separately.",
+    "Use a supported common GGUF plus the identical Q8 table for a separate same-weight Strata and llama.cpp comparison. When warranted, try an earlier or current MTP head under a different named condition. Score loop augmentation separately after baseline is valid."
+  ]
+}
