@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · verify Tandem toolchain expansion metadata.** Validated ten NVIDIA XZ indexes using bounded publisher ranges. Their tar payloads total 887.17 MB. Including the CMake footer estimate and NVIDIA's matching Debian cuBLAS footprint as a proxy, retaining compressed and extracted packages would exceed the measured space above reserve by about 138 MB before build scratch. [Exact bounded probes](../reports/2026-12-10-tandem-toolchain-expansion-probe.json)
+
 **10 December · measure Qwen4 checkpoint reuse.** The two-checkpoint 4K actual-input run restored 4,062 tokens for the exact repeat, reducing prefill from 526.423 s in the zero-checkpoint control to 1.415 s. Both new answers were byte-identical and passed seven facts and six source mappings. The edited source and omission are still in the owned queue. [Exact native evidence](../reports/2026-12-10-qwen4-q4-cpu-4k-checkpoint2-repeat.json)
 
 **10 December · append the closed native rows to the canonical ledger.** Preserved all 1,236 earlier seals and verified ten additions. The table keeps the last native generation counter separate from final response usage on deadline cases. [17 pages and CSVs](../reports/2026-12-10-experiment-tables-deepseek-14b-v1/index.md)
