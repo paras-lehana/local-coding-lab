@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · check fresh and absent source after prompt reuse.** Matched all four actual requests to the zero-checkpoint control and independently rescored the captured finals. The changed rule and omission passed. [Closed native comparison](../reports/2026-12-10-qwen4-q4-cpu-checkpoint2-4096-closed.json)
+
 **10 December · check the actual Tandem staging budget.** Read archive headers and footers from pinned publisher artifacts. Confirmed the previous compressed-only plan understated temporary disk use. [Size evidence](../reports/2026-12-10-tandem-toolchain-expansion-probe.json)
 
 **10 December · verify the warm long-instruction comparison.** Compared the exact serialized 4,066-token cold and repeat payloads with the original zero-checkpoint control. Both checkpoint-arm replies passed all frozen facts and citations. [Cold and repeated results](../reports/2026-12-10-qwen4-q4-cpu-4k-checkpoint2-repeat.json)
