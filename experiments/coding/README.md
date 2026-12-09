@@ -155,3 +155,33 @@ whole-final-source approvals and the verified TypeScript5.9.3 closure.
 Every task must have a valid isolated grade for a full12 subtotal; partial
 attempts remain null. The four-task workflow and historical scores remain
 unchanged.
+
+## Grade a grouped native Python or SQLite delivery
+
+Use [the grouped adapter](grade_group_reviewed.py) for a native Job whose
+`result.json` maps each case to its `collection.json` receipt. Stop the owned
+inference queue before launching Linux or WSL grading. The adapter verifies the
+closed Job receipt, unchanged Windows events, frozen wire questions, per-case
+receipts and the exact original visible answer before running a candidate.
+
+Create a review JSON with schema `frozen-group-python-sql-v1`, a
+`group_result_sha256`, a `closure` containing `receipt_sha256` and
+`event_history_sha256`, and a `cases` object keyed by every collected coding
+case. Give a completed reviewed case its `selection`, `source_sha256` and
+`response_sha256`. Select `{"kind":"whole-answer"}` or
+`{"kind":"fence","index":0}` to match what the frozen evaluator extracts.
+Use `null` for incomplete, unreviewed or other-language cases. Record raw
+answer format independently when grading code inside a Markdown fence.
+
+```sh
+python3 -B experiments/coding/grade_group_reviewed.py \
+  --group local-data/my-run/group \
+  --review local-data/my-run/review.json \
+  --review-sha256 "$review_sha256" \
+  --output local-data/my-run/isolated-grade
+```
+
+The new output directory holds per-case namespace and check receipts plus
+`grades.json`. The adapter uses the original Python and SQLite checks and
+never emits a full-suite score for a subset. Use the full twelve-task workflow
+for isolated TypeScript and JavaScript grading.

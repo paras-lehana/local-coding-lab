@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · continue SQL and prepare its companion grade.** Verified the owned SQL slot. Bound the completed invoice answer to the frozen Python checker and queued isolated grading after the native work. The preparation checks did not run generated code. [Grader](../experiments/coding/grade_group_reviewed.py)
+
 **10 December · verify the TypeScript cutoff and keep the comparison running.** Bound the partial output to the original event stream, checked the Windows counter scope and prepared a matched working-set comparison. Confirmed the SQL fixture started in the same owned Job. [Cutoff and memory samples](../reports/2026-12-10-qwen25-coder14-ws6-typescript-cutoff-and-memory.json)
 
 **10 December · prepare Bolt's native controls.** Verified the exact embedded template and companion geometry from bounded headers. Compared the offline publisher-template controls to the existing b13016 helper and updated the explicit thinking, conversation and media checks. [Bolt evidence](../reports/2026-12-10-nemotron-bolt-e4b-gguf-preflight.json)
