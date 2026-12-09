@@ -1,5 +1,16 @@
 # LiquidAI LFM3-1.7B
 
+**10 December · eager and deferred retrieval complete.** All four runs delivered the six frozen files, including the `.github` and `.claude` rules. Each final turn used 1,024 output tokens in reasoning and left the visible answer empty. Verified source deliveries are scored separately from the withheld facts and citations. The 8K CPU Job closed with unchanged monitored events. [Per-turn native evidence](../../../reports/2026-12-10-lfm3-q4-eager-deferred-real-grounding.json)
+
+| Tool mode | Initial tokens | Fresh input over recorded turns | Verified source files | Whole case |
+|---|---:|---:|---:|---:|
+| Eager, 3 | 524 | 1,481 | 6/6 | 131.58 s |
+| Deferred, 3 | 399 | 1,461 | 6/6 | 199.00 s |
+| Eager, 16 | 1,512 | 2,469 | 6/6 | 171.99 s |
+| Deferred, 16 | 399 | 1,461 | 6/6 | 194.33 s |
+
+The 16-tool deferred arm hid the 13 extra schemas, so the 3- and 16-tool versions had identical recorded input counts across their nine turns. Both used two searches to discover the required reader. The queued thinking-off replay starts from the exact source-bearing final turn in each three-tool transcript. A second end-to-end benchmark will be needed to measure how thinking off changes real file discovery. [Matched final-turn preflight](../../../reports/2026-12-10-lfm3-final-turn-thinking-off-render.json)
+
 **10 December · real six-file retrieval and the final-answer cap.** Eager and deferred with three tools each delivered all six exact sources. Eager took **131.58 s** and deferred **199.00 s**. The latter called tool search twice. Both used the final turn’s **1,024-token** budget entirely in reasoning and left the source answer unscored. The offline transcript reproduces the native default render with its BOS. The thinking-off branch appends only `</think>`, so the next native test can preserve every source token and the output allowance. The 16-tool cohort is in progress. [Exact final-turn preflight](../../../reports/2026-12-10-lfm3-final-turn-thinking-off-render.json)
 
 **Disposition.** The Q4_K_M transfer is complete. The installer verified the **1,099,627,808-byte** file against its pinned SHA-256. Bounded range reads verified the embedded template and the declared 262,144-token capacity. The first CPU trial completed with two exact greetings. The 8K file workflow remains queued. [Verified transfer](../../../reports/2026-12-10-lfm3-q4-transfer-verified.json) · [Publisher card](https://huggingface.co/LiquidAI/LFM3-1.7B/tree/f382538cba9c99c6706a608e91c567c7b530b751) · [Official GGUFs](https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/tree/cd0c74c575b5c416f3011b5b4c298077f26ca8c2)

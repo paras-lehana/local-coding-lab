@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · compare eager and deferred LFM3 tool discovery.** Two tool counts and both loading modes retrieved six exact sources on every run. Deferred loading reduced initial prompt size, and the two search calls lengthened the workflow. The visible answer was empty at the final output limit in all four. Re-sending the original source-bearing final turns with thinking off will isolate answer delivery. [Per-turn wire and source evidence](../reports/2026-12-10-lfm3-q4-eager-deferred-real-grounding.json)
+
 **10 December · isolate LFM3’s final-answer bottleneck.** The six original tool returns matched the frozen sources in both three-tool transcripts. Re-rendered the final prompts, reproduced the live bytes with their BOS and verified that the thinking-off branch only appends `</think>`. The native follow-up will use the original official template and the same 1,024-token allowance. [Exact offline evidence](../reports/2026-12-10-lfm3-final-turn-thinking-off-render.json)
 
 **10 December · close the 12,267-token correctness controls.** Verified actual prompt bytes, exact updated rule, source mappings and omitted-source abstention. The original 1,200 s comparison window remains distinct from the 2,400 s diagnostic cutoff. All four responses finished inside both. [Closed native evidence](../reports/2026-12-10-qwen4-q4-cpu16k-occupied-closed.json)

@@ -1,5 +1,7 @@
 # Current model comparison
 
+**10 December · LFM3 retrieves the files and exhausts its final answer budget.** The four measured arms each read all six instruction files. A 16-tool deferred request used **399** initial tokens versus **1,512** eager, but ended at **194.33 s** compared with **171.99 s** eager. Both deferred arms made two additional search calls. Every final had **1,024 generated tokens** and zero visible answer characters. There is no grounded fact or citation score for these runs. [Four native cohorts](../reports/2026-12-10-lfm3-q4-eager-deferred-real-grounding.json)
+
 **10 December · Qwen4 retains the changed rule at 12,267 actual tokens.** Cold, repeat and edited supplied-context answers score **7/7 facts and 6/6 source mappings**. The edited answer uses the new rule in **1,178.42 s**. Omission returns exact `UNKNOWN` in **33.09 s**. The full CPU cohort closes with unchanged monitored events. The two-checkpoint configuration is queued for the same input. [All four occupied 16K-slot cases](../reports/2026-12-10-qwen4-q4-cpu16k-occupied-closed.json)
 
 **10 December · zero-checkpoint repeat at 12,267 tokens.** The unchanged repeat used **zero retained tokens** and finished in **1,158.64 s**, against **1,161.26 s** cold. It returned the same strict JSON with **7/7 facts and 6/6 source mappings**. First visible text took **1,093.69 s**; native prefill accounted for **1,066.05 s**. Reusing a saved state is the next matched test at this occupied input size. [Exact pair](../reports/2026-12-10-qwen4-q4-cpu16k-occupied-repeat.json)

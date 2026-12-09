@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · close the four LFM3 six-file tests.** All four arms returned all six frozen files to the model with exact source evidence. Each final turn reached 1,024 tokens with zero visible answer text. At 16 tools, deferring schemas cut the opening request from 1,512 to 399 tokens and added two tool-search turns. All four kept their output-limit disposition. The closed Job released the next grading queue, and an exact thinking-off replay is queued. [Four measured cases](../reports/2026-12-10-lfm3-q4-eager-deferred-real-grounding.json)
+
 **10 December · examine LFM3’s first real six-file turns.** Both three-tool arms successfully delivered all six source files to the model, including the GitHub and Claude rules. Both final turns used the full 1,024-token allowance in reasoning and returned no visible answer. The exact offline replay adds a closed thinking tag while preserving every byte of the preceding prompt. The 16-tool versions are still running. [Frozen final-turn preflight](../reports/2026-12-10-lfm3-final-turn-thinking-off-render.json)
 
 **10 December · publish the occupied 16K results in the ledger.** Added the four Qwen4 control runs and retained every earlier seal. The canonical snapshot has 1,406 configurations and 1,258 sealed attempts across 17 pages. [Current tables and CSVs](../reports/2026-12-10-experiment-tables-qwen4-16k-actual-v1/index.md)
