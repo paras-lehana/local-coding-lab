@@ -1,0 +1,51 @@
+{
+  "schema": "qwen25-coder14-q4-ws8p5-deep-merge-source-review-v1",
+  "model": "Qwen2.5-Coder-14B-Instruct Q4_K_M",
+  "case": "js_merge",
+  "working_set_cap_gib": 8.5,
+  "matched_short_profile_report": "reports/2026-12-10-qwen25-coder14-matched-greeting-residency.json",
+  "matched_short_profile_report_sha256": "6c1cd6d26bb06c44dcb7c2a182a663384951d01bbcd096e003ae7f44f17ce1ab",
+  "exact_delivery": {
+    "status": "complete",
+    "finish": "stop",
+    "error": null,
+    "whole_seconds": 98.09300000000076,
+    "budget": 1200,
+    "render_tokens": 147,
+    "usage": {
+      "completion_tokens": 165,
+      "prompt_tokens": 147,
+      "total_tokens": 312,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 147,
+      "prompt_ms": 22145.965,
+      "prompt_per_token_ms": 150.65282312925171,
+      "prompt_per_second": 6.637778033154121,
+      "predicted_n": 165,
+      "predicted_ms": 75577.583,
+      "predicted_per_token_ms": 460.83892073170733,
+      "predicted_per_second": 2.1699556070746535
+    },
+    "first_visible_seconds": 22.187000000005355,
+    "wire_sha256": "259df1e120ad3e103ac913b946d52c11b8e4919f4525155e537fbcff83e249ff",
+    "response_sha256": "bd2fcb8ac59aeb31511a76b9a180729b5c63753f81d0df7892446211b5bb79a3",
+    "raw_code_grade": null
+  },
+  "frozen_named_task": true,
+  "visible_final_sha256": "11c9f9b117e94ca8c1ea2acb6db7a7ee36f4cf096ae9483e8fef371a6e7ce0d1",
+  "unchanged_first_fence_source_sha256": "d64b6abebf8ce4218cee08dce74cb017c6dcd768aa0c2552418b1ddcb18ff40a",
+  "source_only_format_pass": false,
+  "source_review_findings": [
+    "The left-only case passes undefined as the right value and returns it. Such properties disappear when serialized as JSON.",
+    "Array/array pairs take the object merge branch, which returns a plain object in place of the array. A right-only replacement object or array can be returned by reference without recursively filtering keys.",
+    "A left-side data property named hasOwnProperty can shadow the method used to check right-side keys."
+  ],
+  "isolated_behavior_grade": null,
+  "group_closed_at_review": false,
+  "next_case_started": true
+}

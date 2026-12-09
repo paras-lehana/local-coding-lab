@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**10 December · update the shared configuration table.** Matched the closed native receipts and appended eight coding and greeting attempts, including the TypeScript and SQL deadlines. The live worker advanced to intervals after completing scheduling. [Canonical table](../reports/2026-12-10-experiment-tables-coder14-residency-and-coding-v1/index.md)
+
+**10 December · finish the JavaScript group and continue Python.** Verified the completed deep-merge and SQL responses, tracked event equality and the closed Job. The three reviewed answers wait for the earlier isolated grader. Confirmed the fresh 8.5 GiB Python group delivered its first answer. [Closed trials](../reports/2026-12-10-qwen25-coder14-ws8p5-js-sql-closed.json)
+
 **10 December · check the first complete 8.5 GiB code response.** Verified its frozen input, response bytes and source-only format. Reviewed the validation and detached recursion defects, then confirmed dispatch of deep merge. The isolated behavior result remains open. [Worker-pool source](../reports/2026-12-10-qwen25-coder14-ws8p5-worker-pool-source-review.json)
 
 **10 December · verify SQL cutoff and the higher-residency successor.** Checked the exact SQL prefix and native release, confirmed unchanged tracked events, and verified the identical greeting payload and render under the two memory ceilings. [Closed group](../reports/2026-12-10-qwen25-coder14-q4-cpu-ws6-cross-file-closed.json) · [Greeting comparison](../reports/2026-12-10-qwen25-coder14-matched-greeting-residency.json)

@@ -1,0 +1,64 @@
+{
+  "schema": "qwen25-coder14-ws8p5-frozen-dag-source-review-v1",
+  "model": "Qwen2.5-Coder-14B-Instruct Q4_K_M",
+  "case": {
+    "delivery": {
+      "status": "complete",
+      "finish": "stop",
+      "error": null,
+      "whole_seconds": 160.03100000000268,
+      "budget": 1200,
+      "render_tokens": 115,
+      "usage": {
+        "completion_tokens": 304,
+        "prompt_tokens": 115,
+        "total_tokens": 419,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 115,
+        "prompt_ms": 17444.149,
+        "prompt_per_token_ms": 151.68825217391304,
+        "prompt_per_second": 6.592468339957426,
+        "predicted_n": 304,
+        "predicted_ms": 142245.087,
+        "predicted_per_token_ms": 469.45573267326733,
+        "predicted_per_second": 2.130126293922545
+      },
+      "first_visible_seconds": 17.48399999999674,
+      "wire_sha256": "9cdcabe081957b88553c381a199c3916172bf2e701760d47a60b43122a68b2c6",
+      "response_sha256": "af180694da33b70727ac0c22d6316d8ec9888c8fd034c34a56a9e41e8b08964d",
+      "raw_code_grade": null
+    },
+    "render": {
+      "tokens": 115,
+      "sha256": "4e9b04ca1fc528413cb7715afe282504c9b53f484f2088030450d9cbf05c7b1a"
+    },
+    "sampling": {
+      "seed": 73,
+      "temperature": 0,
+      "max_tokens": 3072,
+      "top_k": 20,
+      "top_p": 0.95,
+      "min_p": 0,
+      "stream": true,
+      "cache_prompt": false
+    },
+    "visible_final_sha256": "8b92db08b04bc1c286d0d99c0d151ca22962adafafcab88ad83d57c1253c733b",
+    "final_starts_with_markdown_fence": true,
+    "partial_stream": null,
+    "behavior_grade": null
+  },
+  "working_set_cap_gib": 8.5,
+  "source_only_format_pass": false,
+  "source_review": "set.union(*deps.values()) dispatches a set method with a list receiver for the specified input type. For an empty mapping it calls the descriptor without a receiver. Both fail before an order can be returned.",
+  "authored_builtin_probe": {
+    "one list": "descriptor 'union' for 'set' objects doesn't apply to a 'list' object",
+    "empty mapping": "unbound method set.union() needs an argument"
+  },
+  "generated_code_executed": false,
+  "owned_group_state": "The schedule fixture was already dispatched in the same owned group."
+}

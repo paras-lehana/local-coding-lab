@@ -1,0 +1,63 @@
+{
+  "schema": "qwen25-coder14-ws8p5-frozen-schedule-source-review-v1",
+  "model": "Qwen2.5-Coder-14B-Instruct Q4_K_M",
+  "case": {
+    "delivery": {
+      "status": "complete",
+      "finish": "stop",
+      "error": null,
+      "whole_seconds": 138.26499999999942,
+      "budget": 1200,
+      "render_tokens": 125,
+      "usage": {
+        "completion_tokens": 261,
+        "prompt_tokens": 125,
+        "total_tokens": 386,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timings": {
+        "cache_n": 0,
+        "prompt_n": 125,
+        "prompt_ms": 18933.049,
+        "prompt_per_token_ms": 151.464392,
+        "prompt_per_second": 6.602211825469844,
+        "predicted_n": 261,
+        "predicted_ms": 118977.859,
+        "predicted_per_token_ms": 457.60715,
+        "predicted_per_second": 2.185280540306243
+      },
+      "first_visible_seconds": 18.98399999999674,
+      "wire_sha256": "ca266ce82fae416b016f54e4d34e8d83e09580ef67b88bd074cad049253544fc",
+      "response_sha256": "0bd9ee3da5e0f4ef2d62a79d5ac11ccfae60574b3021691d6c8b62fad90a9a15",
+      "raw_code_grade": null
+    },
+    "render": {
+      "tokens": 125,
+      "sha256": "0f585eb11a548c51cbb7a35337122c76ed22dfa9897778c6bb7504e022236525"
+    },
+    "sampling": {
+      "seed": 73,
+      "temperature": 0,
+      "max_tokens": 3072,
+      "top_k": 20,
+      "top_p": 0.95,
+      "min_p": 0,
+      "stream": true,
+      "cache_prompt": false
+    },
+    "visible_final_sha256": "48bdf3d621af4508c1a2658b78fe1e88f928e2cbfc17043cd4665615b7ec39b5",
+    "final_starts_with_markdown_fence": true,
+    "partial_stream": null,
+    "behavior_grade": null
+  },
+  "working_set_cap_gib": 8.5,
+  "source_only_format_pass": false,
+  "source_review": [
+    "The implementation sorts the caller's input list in place, which violates the no-mutation requirement.",
+    "It scans previous jobs for each job to find a predecessor. On overlapping input the nested scan is quadratic instead of the requested O(n log n) target."
+  ],
+  "generated_code_executed": false,
+  "owned_group_state": "The intervals fixture was dispatched next."
+}
