@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · verify the 12 GiB Strata assumption.** Tested the pinned pure model-selection rule at eight device sizes and checked the acquisition and draft defaults against source. It selects Compact at 10 GiB. The local runtime still has to prove startup and exact output under that desktop's VRAM and RAM conditions. [Pinned fit source](../reports/2026-12-10-strata-029-10gib-source-fit-review.json)
+
 **10 December · check the upstream checkpoint retention change.** Pin b13129 and the source merge. Compare the raw four-message fixture and middle edit with the same model bytes, input, cache budget, thread count and working-set ceiling. Confirm mmap prefetch and other runtime behavior separately before crediting a version-level improvement. [Archive and matched test conditions](../reports/2026-12-10-llamacpp-b13129-checkpoint-upgrade-preflight.json)
 
 **10 December · check whether tighter storage can advance the remaining model roster.** Verified full weight sets at pinned converter revisions and separated drafters, importance matrices and projectors. Keep IQ2 results as distinct conditions and rerun the frozen source tests at Q4 when the complete set fits. [Candidate evidence](../reports/2026-12-10-roster-lower-quant-transfer-options.json)

@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · check Strata's rule on the 10 GiB RTX 3080.** The v0.2.29 CUDA source chooses Compact at 10 GiB and treats its 11.5 GiB comfort threshold as guidance. Standard setup includes an 893 MB vision asset even for a text-only launch. Keep the first admitted run to one 8K slot with drafting explicitly off. [Exact fit rule and memory estimates](../reports/2026-12-10-strata-029-10gib-source-fit-review.json)
+
 **10 December · prepare the new llama.cpp Windows CPU comparison.** The pinned b13129 archive directory lists 52 files and 67.40 MB of expanded content. The new checkpoint policy retains recent states and thins older ones. The planned distinct CPU install keeps the running b13016 control available and waits for the owned queue. [Package and source checks](../reports/2026-12-10-llamacpp-b13129-checkpoint-upgrade-preflight.json)
 
 **10 December · find smaller transfer options for eight waiting checkpoints.** Devstral, Mistral Small and Magistral each list a complete 6.29 GiB IQ2_XXS option. The official Sarvam-30B listing still requires its 18.23 GiB split Q4 set, and the pinned portable Inkling model starts at 16.42 GiB. The smaller files can qualify a checkpoint when Q4 cannot fit, with full-code scores tied to the tested quant. [Complete shard sets, exact hashes and helper files](../reports/2026-12-10-roster-lower-quant-transfer-options.json)

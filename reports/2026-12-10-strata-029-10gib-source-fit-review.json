@@ -1,0 +1,138 @@
+{
+  "date": "10 December 2026",
+  "pinned_fit_source": {
+    "url": "https://raw.githubusercontent.com/Niko1221/Strata/3f72fa282604d2405e00a73c928c5076bc0c0df0/terminal/strata_control/qwen4_fit.py",
+    "sha256": "ff973a8ef1c59eda06e4283b0fbf0503ae23a5628806b92d3770dc1b0e5fcdef"
+  },
+  "scope": "AST-reviewed pure recommendation and memory estimate. Separate source checks for runtime proof, launch flags and artifact coverage. No native inference.",
+  "static_constants": {
+    "ORDER": {
+      "value": [
+        "Compact",
+        "Balanced",
+        "Ultra"
+      ],
+      "line": 28
+    },
+    "VRAM_BUILDS": {
+      "value": {
+        "Compact": 0.0,
+        "Balanced": 22.0,
+        "Ultra": 30.0
+      },
+      "line": 46
+    },
+    "COMPACT_COMFORT_GIB": {
+      "value": 11.5,
+      "line": 48
+    },
+    "KV_BYTES_PER_TOKEN": {
+      "value": {
+        "fp16": 20480,
+        "int8": 10560,
+        "fp8": 10560,
+        "k8v4": 8160,
+        "q4_0": 5760
+      },
+      "line": 83
+    },
+    "INDEXER_BYTES_PER_TOKEN": {
+      "value": 1280,
+      "line": 91
+    },
+    "STRATA_MIN_VRAM_GIB": {
+      "value": {
+        "cuda": {
+          "Compact": 6.0,
+          "Balanced": 6.0,
+          "Ultra": 6.0
+        },
+        "hip": {
+          "Compact": 13.0,
+          "Balanced": 22.0,
+          "Ultra": 29.0
+        }
+      },
+      "line": 179
+    },
+    "ENGINE_RAM_RESERVE_GIB": {
+      "value": 10.0,
+      "line": 181
+    },
+    "MTP_AUTO_MIN_VRAM_GIB": {
+      "value": 6.0,
+      "line": 564
+    }
+  },
+  "build_recommendations_by_gpu_gib": {
+    "6.0": "Compact",
+    "8.0": "Compact",
+    "10.0": "Compact",
+    "11.5": "Compact",
+    "12.0": "Compact",
+    "16.0": "Compact",
+    "22.0": "Balanced",
+    "30.0": "Ultra"
+  },
+  "qwen4_strata_estimated_cache_mib_1_slot": {
+    "8192": {
+      "fp16": 230.0,
+      "int8": 152.5,
+      "fp8": 152.5,
+      "k8v4": 133.75,
+      "q4_0": 115.0
+    },
+    "32768": {
+      "fp16": 740.0,
+      "int8": 430.0,
+      "fp8": 430.0,
+      "k8v4": 355.0,
+      "q4_0": 280.0
+    },
+    "65536": {
+      "fp16": 1420.0,
+      "int8": 800.0,
+      "fp8": 800.0,
+      "k8v4": 650.0,
+      "q4_0": 500.0
+    },
+    "131072": {
+      "fp16": 2780.0,
+      "int8": 1540.0,
+      "fp8": 1540.0,
+      "k8v4": 1240.0,
+      "q4_0": 940.0
+    }
+  },
+  "source_lines": {
+    "cuda_tier_notes": [
+      171,
+      179
+    ],
+    "gguf_expert_cache_advice": [
+      183,
+      187
+    ],
+    "text_pack_acquisition_even_with_vision_off": 627,
+    "automatic_draft_selection": [
+      561,
+      573,
+      630,
+      645
+    ]
+  },
+  "compact_disk_expectation": {
+    "text_only_bytes": 23009555440,
+    "additional_vision_bytes": 893190144,
+    "additional_current_mtp_bytes": 375226368,
+    "standard_setup_text_and_vision_bytes": 23902745584,
+    "reserve_bytes": 13421772800,
+    "standard_setup_without_mtp_minimum_bytes": 37324518384
+  },
+  "interpretation": [
+    "The warning and recommendation use different thresholds. The exact CUDA rule selects Compact at 10 GiB total. At 10 GiB it is below the 11.5 GiB comfort point, so the documented elastic fit can spill expert pages. The shape of occupied VRAM and spare RAM on our desktop must still be measured.",
+    "The source records a separate publisher 3060 small-memory Compact trial. That does not establish the RTX 3080 result. Use one 8K text slot and choose no draft explicitly for the first comparison.",
+    "The normal setup path includes the Vision file even if generation starts as text-only. The initial text-byte minimum applies to an explicitly staged text pack. The whole Windows package, extraction overhead and any optional assets add to it.",
+    "The reported per-token cache figures are planner estimates, not observed physical process residency."
+  ]
+}
