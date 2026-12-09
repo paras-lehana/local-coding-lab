@@ -40,6 +40,8 @@ The follow-up keeps the same **80-token** Hindi render, sampling, output allowan
 
 **10 December · frozen TypeScript.** The unchanged 8.5 GiB profile completed in **610.48 s** using **178 input and 1,251 output tokens**. The original text contains discussion, a thinking tag and a code fence, failing the source-only contract. The selected code calls `Number.isInteger` and accepts values above `Number.MAX_SAFE_INTEGER`. It returns full error messages in place of field names and omits exports. These are source findings. TypeScript 5.9.3 and the 26 frozen checks are queued for the exact fence in isolation. The final multi-file request started at **6 GiB** after **12.37 GiB** was available before load, below the **12.50 GiB** admission for 8.5 GiB. [TypeScript evidence](../../../reports/2026-12-10-deepseek-14b-ws8p5-ts-capped-source-review.json)
 
+**Six-GiB multi-file telemetry.** Three read-only samples during the same owned request show **433,091–492,067** process page faults per second, roughly two logical cores busy and zero measured reads on the physical disk containing E. This is consistent with a large share of faults being resolved in RAM in those windows. The counters cover different scopes and cannot establish the full-run cause. Repeat the same frozen prompt at **8.5 GiB** if fresh admission permits. The matched repeat is queued after the isolated grading lane. It requests **8.5 GiB**, or uses **8 GiB** when that preserves the four-GiB admission margin. Both require 12 GiB available commit. [Counter evidence](../../../reports/2026-12-10-deepseek-14b-ws6-page-counter-samples.json) · [Windows working-set behavior](https://learn.microsoft.com/en-us/windows/win32/memory/working-set)
+
 ## Checklist
 
 | Area | Status |

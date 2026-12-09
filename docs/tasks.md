@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · sample the slow six-GiB CPU case.** Three brief Windows samples showed 433,091 to 492,067 process page faults per second with zero reported reads from the model's physical disk. About two logical CPU cores were busy. The sample supports investigating residency at the same prompt and does not establish SSD saturation. [Exact counter samples](../reports/2026-12-10-deepseek-14b-ws6-page-counter-samples.json)
+
 **10 December · close DeepSeek's TypeScript case.** The frozen reply delivered fenced code in 610.48 s. It violates safe-integer, exact error-name and export requirements on source review. The compiler and frozen checks are queued after SQLite. The remaining multi-file request started at the separately admitted 6 GiB ceiling. [Exact TypeScript review](../reports/2026-12-10-deepseek-14b-ws8p5-ts-capped-source-review.json)
 
 **10 December · measure RAM recovered between model Jobs.** After the TTL/LRU and SQLite Jobs closed, the next launch saw 8.50 and 8.56 GiB more available RAM than the preceding final samples. The handoffs needed neither another application closure nor a standby-cache purge. [Two exact handoffs](../reports/2026-12-10-deepseek-14b-ram-between-jobs.json)

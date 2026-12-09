@@ -45,6 +45,8 @@ Returning models also have open checklist items. Flash needs the matched six-fil
 
 ## New measurements
 
+- **A small CPU working set can be slow even when the model disk is quiet.** During the 6 GiB DeepSeek multi-file task, three brief snapshots showed over **430,000** process faults per second and zero measured reads on the physical disk containing E. The test leaves both the full-run bottleneck and code quality open. Comparing the exact prompt at 8.5 or a freshly admitted 8 GiB can distinguish a deployment limit from a model-level result. [Counter evidence](../../../reports/2026-12-10-deepseek-14b-ws6-page-counter-samples.json)
+
 - **Two closed DeepSeek Jobs released their active memory.** Available host RAM rose from **4.31 to 12.81 GiB** and from **4.18 to 12.74 GiB** before the next loads. The prior process was at **8.50 GiB** resident in both comparisons and had exited before the new admission. These are snapshots roughly 26 seconds apart. They include other Windows activity, while the separate model allocation was **768 MiB** of CPU f16 KV. [Measured handoffs](../../../reports/2026-12-10-deepseek-14b-ram-between-jobs.json)
 
 - **The 6K series closed cleanly.** The changed-middle answer scored 7/7 facts and 6/6 mappings in 699.03 s and applied the new value. The omission returned exactly `UNKNOWN` in 30.81 s. All four cases met the 1,200 s cutoff. The first three used 6,144 actual prompt tokens, with zero prefix reuse. The omission used 67. The closed Job advanced the controller to the Qwen4 JavaScript group. [All four cases](../../../reports/2026-12-09-qwen4-q4-cpu8k-occupied-6144-closed.json)
