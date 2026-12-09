@@ -1,5 +1,7 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**9 December · completed worker-pool delivery, failed source review.** The CPU 4K profile with a 512-token reasoning ceiling returned one JavaScript fence in **400.28 s**, with first visible code at **231.67 s**. Its `mapLimit` creates and awaits an outer promise. It calls the reject function on error and never calls the resolve function after successful work, so a nonempty successful input can remain pending forever. The isolated 11-check grade remains open while the second JavaScript case runs. The prior output-limited run used different CPU/GPU placement and KV precision, so it is a separate configuration. [Worker-pool source review](../../../reports/2026-12-09-qwen4-q4-cpu-capped-js-pool-source-review.json)
+
 **9 December · all four 6K context cases finished.** Without context checkpoints, the 8K CPU slot processed all prompt tokens on every request. The model applied the changed middle rule and returned exactly `UNKNOWN` when its source was omitted. The owned Job exited cleanly and the recorded Windows event inventory matched before and after. [Closed 6K series](../../../reports/2026-12-09-qwen4-q4-cpu8k-occupied-6144-closed.json)
 
 | Case | Actual input tokens | Reused tokens | First visible text | Wall time | Exact result |

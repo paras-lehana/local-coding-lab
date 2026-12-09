@@ -1,0 +1,68 @@
+{
+  "schema": "qwen4-js-pool-source-review-v1",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "task_id": "js_pool",
+  "benchmark_source": "frozen-coding-v1",
+  "source_status": "completed-original-visible-fence-reviewed",
+  "source_fence_index": 0,
+  "original_visible_bytes": 1338,
+  "source_sha256": "de8d55f2326b171c3768af9799ebc7ef60fa7ec436944ff36a4b6e723f4d7a7c",
+  "checked_source_only": true,
+  "controls": {
+    "reasoning_budget_tokens": 512,
+    "max_tokens": 3072,
+    "temperature": 0,
+    "seed": 73,
+    "top_k": 20,
+    "top_p": 0.95
+  },
+  "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+  "native_settings": {
+    "--ctx-size": "4096",
+    "--threads": "4",
+    "--gpu-layers": "0",
+    "--cache-type-k": "q8_0",
+    "--cache-type-v": "q8_0",
+    "--ctx-checkpoints": "0"
+  },
+  "known_review_findings": [
+    {
+      "severity": "blocks valid nonempty success",
+      "source_evidence": "The outer function awaits settled. The only settlement path called is settle.reject(error), inside the worker catch. Successfully finishing every worker never resolves settled.",
+      "effect": "Successful nonempty inputs can leave mapLimit pending forever."
+    }
+  ],
+  "isolated_grade": null,
+  "owned_job_closed_at_export": false,
+  "delivery": {
+    "status": "complete",
+    "finish": "stop",
+    "error": null,
+    "whole_seconds": 400.28099999999904,
+    "budget": 1200,
+    "render_tokens": 144,
+    "usage": {
+      "completion_tokens": 912,
+      "prompt_tokens": 144,
+      "total_tokens": 1056,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 144,
+      "prompt_ms": 22289.949,
+      "prompt_per_token_ms": 154.7913125,
+      "prompt_per_second": 6.46031087823485,
+      "predicted_n": 912,
+      "predicted_ms": 377626.343,
+      "predicted_per_token_ms": 414.51848847420416,
+      "predicted_per_second": 2.4124376301787827
+    },
+    "first_visible_seconds": 231.6720000000023,
+    "wire_sha256": "15d786422f75dcdbfcfc55556a4448ddc2af3b7aa2ef89284154fdac0f7a466c",
+    "response_sha256": "a1c6c909b5236a4dba5bef93d5c31b0026d5b21b268e442e64ebc2774fbcc7f1",
+    "raw_code_grade": null
+  }
+}

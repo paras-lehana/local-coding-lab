@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**9 December · LFM3 vocabulary test and live file queue.** Counted exact tokens across five catalog sizes and four six-file transcripts in the GGUF's vocabulary. Confirmed all four fit 8K with the selected output reserve. Five simulated transport cases checked schema parity, discovery, exact reads, rejection of out-of-scope files and token-count mismatches. The guarded successor waits for the current Qwen4 queue. [Tokenizer receipt](../reports/2026-12-09-lfm3-17b-deferred-tool-token-counts.json)
+
+**9 December · Qwen4 capped worker-pool source review.** Verified the completed 912-token response. Its promise can stay pending forever after all workers successfully finish. Recorded source and inputs and left the isolated behavioral grade pending. The capped merge request is running. [Review and timings](../reports/2026-12-09-qwen4-q4-cpu-capped-js-pool-source-review.json)
+
 **9 December · close the 6K context series and advance.** The changed rule and all seven facts and six source mappings passed in 699.03 s. Omitted-source abstention passed in 30.81 s. The Job exited with no cleanup errors or new tracked events. The controller moved to the two capped Qwen4 JavaScript cases before Qwen2.5-Coder-14B. All four rows passed append validation against the current 1,213 seals and await the next canonical batch. [Closed series and timings](../reports/2026-12-09-qwen4-q4-cpu8k-occupied-6144-closed.json)
 
 **9 December · LFM3 deferred tools preflight.** Verified the official Q4's embedded template in a bounded GGUF header read. Four offline b13016 renders show the initial saving, selective reader disclosure, stable system prefix and the text-only control. Added the server-side render and token check to the queued first CPU trial. [LFM3 report](../reports/2026-12-09-lfm3-17b-deferred-tool-render.json)

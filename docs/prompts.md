@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**9 December · continue capped coding and prepare the eager/deferred comparison.** Reviewed Qwen4's completed worker-pool source and identified its unsettled success promise. Counted LFM3's exact vocabulary tokens and queued four real file-retrieval arms at the two catalog sizes. [Worker-pool review](../reports/2026-12-09-qwen4-q4-cpu-capped-js-pool-source-review.json) · [LFM3 token measurements](../reports/2026-12-09-lfm3-17b-deferred-tool-token-counts.json)
+
 **9 December · finish the live 6K scope.** Verified changed-rule accuracy, exact omitted-source abstention, native Job closure and unchanged tracked Windows events. The guarded controller began the next coding group's admission checks. [Closed context series](../reports/2026-12-09-qwen4-q4-cpu8k-occupied-6144-closed.json)
 
 **9 December · continue Qwen4 and prepare LFM3 tool tests.** Confirmed the changed-rule case was live, verified the LFM3 publisher template against the official Q4 header and exercised eager and deferred tool framing. Queued the corresponding server token-count checks with the first CPU run. [Preflight result](../reports/2026-12-09-lfm3-17b-deferred-tool-render.json)
