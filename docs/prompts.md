@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**9 December · verify the first dense code delivery.** Read the completed two-file answer, recorded the boolean-quantity and raw JSON failures, and confirmed the TypeScript case had started after it. [Source review](../reports/2026-12-09-qwen25-coder14-q4-cpu-ws6-multi-file-source-review.json)
+
 **9 December · continue the dense coding comparison and queue grading.** Verified the slowly advancing 6 GiB coder slot, compared its exact command to the qualified 8.5 GiB profile and added reviewed selection for the later groups. Hash-checked both Qwen4 JavaScript finals and queued the unchanged isolated checks. [Live data](../reports/2026-12-09-qwen25-coder14-q4-cpu-ws6-live-residency.json)
 
 **9 December · verify the capped JavaScript closeout and rotate.** Reviewed the original merge, recorded both formatting outcomes and confirmed clean closure before the coder rotation. The queued LFM3 grounding grader was tested against six delivery and output cases. [Closed JavaScript results](../reports/2026-12-09-qwen4-q4-cpu-capped-js-closed.json)

@@ -1,0 +1,55 @@
+{
+  "schema": "qwen25-coder14b-q4-ws6-multi-file-source-review-v1",
+  "model": "Qwen2.5-Coder-14B-Instruct Q4_K_M",
+  "task": "multi_file",
+  "request_profile_report": "reports/2026-12-09-qwen25-coder14-q4-cpu-ws6-live-residency.json",
+  "request_profile_report_sha256": "8dcd1a5ef55833c547694018499a25f794a299333a2f3926b38a5d0eb60676ed",
+  "exact_delivery": {
+    "status": "complete",
+    "finish": "stop",
+    "error": null,
+    "whole_seconds": 805.1399999999994,
+    "budget": 1200,
+    "render_tokens": 252,
+    "usage": {
+      "completion_tokens": 181,
+      "prompt_tokens": 252,
+      "total_tokens": 433,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 252,
+      "prompt_ms": 78682.815,
+      "prompt_per_token_ms": 312.23339285714286,
+      "prompt_per_second": 3.2027323882603844,
+      "predicted_n": 181,
+      "predicted_ms": 726120.227,
+      "predicted_per_token_ms": 4034.001261111111,
+      "predicted_per_second": 0.2478928327663843
+    },
+    "first_visible_seconds": 78.71899999999732,
+    "wire_sha256": "b3660024fb3b31c7a07dd73a638d0823cc636900f3215a9427cc57ee42a8cd24",
+    "response_sha256": "323d7bf819ef9e5ac61e539df6c17f559e8aeaf5ac424f0b93b7bbb316e7fbd5",
+    "raw_code_grade": null
+  },
+  "visible_final_sha256": "339fe4cac8560551fdf84ae5d5e3867b42b6b69db0b7fd2c562bd512578faded",
+  "requested_raw_json_pass": false,
+  "returned_file_paths": [
+    "invoice.py",
+    "money.py"
+  ],
+  "unchanged_file_text_sha256": {
+    "money.py": "22b3a769f42755afa4ead0723c7f349c5f5f4064ad79dfcf6c606ac523dd26f7",
+    "invoice.py": "e84837e47115f0fffd70170a56b45579d125eeb7dd303ee805a4bde2699b8ca6"
+  },
+  "review_findings": [
+    "The original answer wraps JSON in a Markdown fence despite the required raw JSON format.",
+    "invoice_total validates quantities with isinstance(qty, int), which accepts Python bool. It therefore admits True and False despite the frozen contract requiring ValueError for both."
+  ],
+  "behavior_score": null,
+  "isolated_tests_run": false,
+  "scope_status_at_export": "first coding case completed; the same owned group has started TypeScript"
+}

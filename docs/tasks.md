@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**9 December · first dense cross-file answer delivered.** Qwen2.5-Coder-14B returned 181 tokens in 805.14 s at the 6 GiB cap. It included both files and incorrectly accepted boolean quantities. The original response also failed raw JSON formatting. The same owned run advanced to TypeScript. [Delivery and source review](../reports/2026-12-09-qwen25-coder14-q4-cpu-ws6-multi-file-source-review.json)
+
 **9 December · append closed Qwen4 results.** Seven cases passed source and receipt checks and were added to the canonical ledger. The 16-page view now contains 1,368 configuration rows and 1,220 sealed attempts, with all 1,213 previous seals intact. These deliveries add no distinct model identity and no isolated JavaScript behavior score. [Current table](../reports/2026-12-09-experiment-tables-qwen4-6k-and-capped-js-v1/index.md)
 
 **9 December · diagnose the 6 GiB coding arm and queue isolated JS grades.** The live Qwen2.5 slot advanced 24 tokens in 96.22 s while the process sat at its 6 GiB limit. Confirmed exact command equality with the earlier 8.5 GiB CPU q8_0 qualification. Upcoming groups select that profile only when its established RAM and commit floors pass. The Qwen4 source review matches both original finals and the frozen grader. The grade dispatcher waits for the owned inference sequence to end. [Live residency diagnostic](../reports/2026-12-09-qwen25-coder14-q4-cpu-ws6-live-residency.json)

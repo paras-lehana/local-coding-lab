@@ -23,6 +23,8 @@ Available RAM after isolated grading briefly fell below the original six-file pr
 
 ## Frozen Python result
 
+**9 December · first 6 GiB cross-file delivery.** The model returned both requested files in **805.14 s**, at **0.248 tok/s** native decode. It wrapped the files in a Markdown JSON fence. The original invoice source uses `isinstance(qty, int)`, which accepts `True` and `False` even though the task requires rejecting both. This is a source-reviewed defect. The isolated behavior score remains open and the owned group has started TypeScript. [Exact source assessment](../../../reports/2026-12-09-qwen25-coder14-q4-cpu-ws6-multi-file-source-review.json)
+
 The unchanged TTL/LRU question uses **181 input tokens**. Qwen emits **312 output tokens** in **174.594 s**, averaging **2.13 tok/s** in native decode. Its Python fence fails the requested raw-source format. The unchanged body parses and passes **4/34** isolated checks. It stores expiry in a plain `dict`, then tries `popitem(last=False)` on that dictionary after evicting from the value store. This raises `TypeError` and can leave a stale expiry record. Replacing an existing key can also evict an unrelated entry or preserve the key's old recency. [Original output and frozen grade](../../../reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-ttl-lru.json)
 
 ### Fill-in-the-middle completion
