@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · close 15 LFM3 coding requests.** Three normal finals with thinking off, nine output-limited off cases, and three thinking-on requests with no visible final. The CPU Job closed cleanly at 1.23 GiB peak working set. The guarded queue advanced to the Qwen4 two-checkpoint multi-turn control. [Closed coding cohort](../reports/2026-12-10-lfm3-q4-cpu8k-frozen-full12-and-thinking.json)
+
 **10 December · review two LFM3 coding finals.** The multi-file response delivered the expected filenames and both Python strings parsed. The invoice still references an unimported Decimal and rounds each input instead of the exact total. The TypeScript reply passes fractional and unsafe numeric cases through its validator and omits the function export. Keep the first complete answers distinct from output-limited requests and grade the unchanged sources in the frozen evaluator. [Exact reviewer evidence](../reports/2026-12-10-lfm3-two-frozen-answers-source-review.json)
 
 **10 December · pin the Qwen4 precision comparison.** Unsloth's Q4, Q5 and Q6 variants also ship different table precision. The artifact review identifies a matched IQ4_NL route, bringing Q6's text weights and shared table down from 47.45 GiB stock to 37.91 GiB. Five bounded local and publisher table windows matched. The current loader requires a standalone table. Transfers remain gated on measured disk space. [Exact shard pins and test order](../reports/2026-12-10-qwen4-constant-engram-precision-preflight.json)
