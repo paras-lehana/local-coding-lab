@@ -1,5 +1,7 @@
 # Current model comparison
 
+**10 December · multi-turn prefix reuse.** At 6,236 actual input tokens, Qwen4's first two-checkpoint run returned the same 7/7 facts and 6/6 source mappings twice. A repeat reused 6,232 input tokens and cut the reply from **852.66 to 117.94 s**. The older snapshots were evicted to make room for the two near the end. The middle-change and omission cases are still active. [First matched pair](../reports/2026-12-10-qwen4-multiturn-6236-cp2-spacing8192-first-pair.json)
+
 **10 December · LFM3 frozen coding.** Thinking off delivered **3/12** normal finals. Multi-file omitted required imports, TypeScript accepted unsafe numeric inputs, and JavaScript offered two fenced merges with shallow aliases. The three matched thinking-on cases exhausted **3,072 tokens** with no visible result. The entire 8K CPU cohort stayed at about **1.23 GiB** peak working set and closed without a new monitored event. [All 15 results](../reports/2026-12-10-lfm3-q4-cpu8k-frozen-full12-and-thinking.json)
 
 **10 December · Nemotron 3.5 Bolt E4B Q4.** Exact greeting **0.594 s** with thinking off and **0.750 s** with it on. Exact Hindi path **1.610 s**. One 2K CPU slot used **77 MiB** KV and **3.16 GiB** peak residency. The short-test result qualifies the model for the real source and frozen-code comparisons. [Native qualification](../reports/2026-12-10-nemotron-bolt-e4b-q4-first-cpu-qualification.json)
