@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**9 December · close the 6K context series and advance.** The changed rule and all seven facts and six source mappings passed in 699.03 s. Omitted-source abstention passed in 30.81 s. The Job exited with no cleanup errors or new tracked events. The controller moved to the two capped Qwen4 JavaScript cases before Qwen2.5-Coder-14B. All four rows passed append validation against the current 1,213 seals and await the next canonical batch. [Closed series and timings](../reports/2026-12-09-qwen4-q4-cpu8k-occupied-6144-closed.json)
+
+**9 December · LFM3 deferred tools preflight.** Verified the official Q4's embedded template in a bounded GGUF header read. Four offline b13016 renders show the initial saving, selective reader disclosure, stable system prefix and the text-only control. Added the server-side render and token check to the queued first CPU trial. [LFM3 report](../reports/2026-12-09-lfm3-17b-deferred-tool-render.json)
+
 **9 December · exact 6K repeat.** The repeated answer had 7/7 facts and 6/6 source mappings and matched the cold bytes. The report shows 6,144 newly processed tokens, zero reuse and 754.80 s total. The changed-middle case started in the same owned Qwen4 Job. [Repeat receipt](../reports/2026-12-09-qwen4-q4-cpu8k-occupied-6144-repeat.json)
 
 **9 December · verify lighter Tandem build inputs.** Pinned a shared cuBLAS runtime and its development package, verified the downloaded header package's hash and files, and reduced the proposed compiler archive total by 430.76 MB. Reviewed 313 standalone objects from the old Dhir CUDA Ninja log. The queued LFM3 transfer can reclaim those exact objects during its idle interval if their space covers a newly measured shortfall. Five simulated admission cases passed and the live Qwen4 run retained its engine without cleanup. [Toolchain and disk evidence](../reports/2026-12-09-tandem-wsl-dynamic-cublas-candidate.json)

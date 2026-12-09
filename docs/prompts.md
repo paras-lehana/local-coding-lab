@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**9 December · finish the live 6K scope.** Verified changed-rule accuracy, exact omitted-source abstention, native Job closure and unchanged tracked Windows events. The guarded controller began the next coding group's admission checks. [Closed context series](../reports/2026-12-09-qwen4-q4-cpu8k-occupied-6144-closed.json)
+
+**9 December · continue Qwen4 and prepare LFM3 tool tests.** Confirmed the changed-rule case was live, verified the LFM3 publisher template against the official Q4 header and exercised eager and deferred tool framing. Queued the corresponding server token-count checks with the first CPU run. [Preflight result](../reports/2026-12-09-lfm3-17b-deferred-tool-render.json)
+
 **9 December · close the 6,144-token repeat.** Verified the finished answer byte for byte, recorded the native zero-reuse count and exact timings, and checked that the changed-middle request had started in the owned process. [Repeat result](../reports/2026-12-09-qwen4-q4-cpu8k-occupied-6144-repeat.json)
 
 **9 December · continue the live repeat and reduce build storage.** Confirmed the Qwen4 process was still processing actual input. Compared NVIDIA's shared cuBLAS packages to the prior umbrella archive, checked the exact header bytes, and reviewed generated Dhir objects as a storage option. [Tandem receipt](../reports/2026-12-09-tandem-wsl-dynamic-cublas-candidate.json)

@@ -1,5 +1,14 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**9 December · all four 6K context cases finished.** Without context checkpoints, the 8K CPU slot processed all prompt tokens on every request. The model applied the changed middle rule and returned exactly `UNKNOWN` when its source was omitted. The owned Job exited cleanly and the recorded Windows event inventory matched before and after. [Closed 6K series](../../../reports/2026-12-09-qwen4-q4-cpu8k-occupied-6144-closed.json)
+
+| Case | Actual input tokens | Reused tokens | First visible text | Wall time | Exact result |
+|---|---:|---:|---:|---:|---|
+| Cold | 6,144 | 0 | 722.14 s | 787.09 s | 7/7 facts and 6/6 source mappings |
+| Unchanged repeat | 6,144 | 0 | 685.73 s | 754.80 s | Identical final text |
+| Changed middle rule | 6,144 | 0 | 619.91 s | 699.03 s | Changed rule applied, 7/7 facts and 6/6 source mappings |
+| Source omitted | 67 | 0 | 29.86 s | 30.81 s | Exact `UNKNOWN` |
+
 **9 December · repeated 6,144 input tokens.** The repeated answer was byte-identical to the cold final and again passed all seven facts and six source mappings. The only request change enabled prompt reuse. The runtime processed all 6,144 tokens again and reported zero reused tokens. The repeat took **754.80 s**, with **653.68 s** of native prefill and first visible text at **685.73 s**. The matched cold run took 787.09 s, with 694.16 s of prefill. Both produced 180 completion tokens. The changed-middle case started in the same slot. [Exact cold and repeat measurements](../../../reports/2026-12-09-qwen4-q4-cpu8k-occupied-6144-repeat.json)
 
 **9 December · first 6,144-token answer.** The cold case reached first visible text at **722.14 s** and finished in **787.09 s**. It kept all seven facts and six source mappings, with the same visible JSON bytes as the 4,066-token cold answer. The 8K CPU profile allocated the same **106.25 MiB** for attention and sparse-index caches and **63.09 MiB** for recurrent state. These are native allocation measurements. Process private commit was 0.954 GiB before the request and 0.957 GiB after. The repeat began with a full prefill. The edited and omitted 6K controls follow. [First 6K request](../../../reports/2026-12-09-qwen4-q4-cpu8k-occupied-6144-cold.json)
