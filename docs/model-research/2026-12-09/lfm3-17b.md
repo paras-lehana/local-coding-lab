@@ -8,6 +8,8 @@ The next table publication added **41.40 MB** of exact private copies and increa
 
 The idle cleanup removed the 335 verified duplicates. The new free-space measurement was still **4.37 MB** short, so the launcher removed **313** previously reviewed Dhir build objects before transferring the GGUF. E: retained **13.72 GB** free after transfer. [Actual cleanup and transfer receipt](../../../reports/2026-12-10-lfm3-q4-transfer-verified.json)
 
+The first CPU run can follow an incomplete DeepSeek sequence if its started Jobs have verified closure and the normal hardware and memory checks pass. A timed-out LFM3 greeting waits for the single native slot to become idle before the next planned setting. Dry checks exercised the finished, refused and active predecessor paths and confirmed one 2K CPU slot with the verified GGUF.
+
 LiquidAI documents 13 short-convolution layers, five local-attention layers and six global-attention layers, and includes Hindi among 16 languages. This 256K text checkpoint targets tools and structured output. The publisher cautions against complex coding agents at this size. On this PC it earns a place only if it can reliably route to exact files, abstain on absent evidence and preserve paths. Use the same frozen coding and saved edit as a boundary check. [Model details and caveats](https://huggingface.co/LiquidAI/LFM3-1.7B#model-details)
 
 | Precision variant | Exact bytes | Expected SHA-256 |
@@ -18,6 +20,20 @@ LiquidAI documents 13 short-convolution layers, five local-attention layers and 
 | Q8_0 | 1,846,238,496 | `8f6b24182258205e9e01e21f1f24a1f208c1e8115578825d202ce39976af20b6` |
 
 The installed b13016 source includes the `lfm3` architecture. Test native loading and the actual chat template before drawing any compatibility conclusion. A separate NVFP4 file belongs to the publisher's NVFP4 variant. Ampere lacks the Blackwell FP4 path highlighted by the publisher, so Q4_K_M is the first comparison. The LFM Open License v1.0 governs the release. [Runtime source](https://github.com/ggml-org/llama.cpp/blob/fac2b1567e5ad734819fb2d30287d7e64721255d/src/llama-arch.cpp#L2424-L2428) · [Quantization notes](https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF#nvfp4-gguf)
+
+## KV allocation estimates
+
+The downloaded GGUF records **six global-attention layers, five local-attention layers and 13 short-convolution layers**. The single-slot CPU plan uses a 32-token microbatch and compact sliding-window storage. The runtime rounds each local layer's 256-token window and microbatch allowance to **512 cells**. Each global layer allocates against the full slot. [Pinned sliding-window allocator](https://github.com/ggml-org/llama.cpp/blob/fac2b1567e5ad734819fb2d30287d7e64721255d/src/llama-kv-cache-iswa.cpp) · [Exact GGUF and source calculation](../../../reports/2026-12-10-lfm3-kv-allocation-estimates.json)
+
+| Single-slot context | Estimated f16 attention K/V | Estimated q8_0 attention K/V |
+|---|---:|---:|
+| 2K | 29.00 MiB | 15.41 MiB |
+| 8K | 101.00 MiB | 53.66 MiB |
+| 32K | 389.00 MiB | 206.66 MiB |
+| 128K | 1,541.00 MiB | 818.66 MiB |
+| 256K | 3,077.00 MiB | 1,634.66 MiB |
+
+The estimates exclude weights, compute buffers, checkpoints and other runtime overhead. The slot can reserve its attention buffers at startup. Measure resident RAM and actual occupied input independently, then check whether a repeat reused the prefix and a changed rule still reached the model.
 
 ## Deferred tool rendering
 

@@ -1,0 +1,67 @@
+{
+  "schema": "deepseek-14b-publisher-uncapped-ws8p5-complete-greeting-v1",
+  "roster_id": "M41",
+  "model": "DeepSeek-R1-Distill-Qwen-14B Q4_K_M",
+  "weight_sha256": "67a7933cf2ad596a393c8e13b30bc4da2d50b283e250b78554aed18817eca31c",
+  "owned_job_closed": true,
+  "native_receipt_sha256": "085e2fe29c2dd1d6073d69c0236ef5982fd185b5d14f0ba6afa9a8dcc6cdafe3",
+  "unchanged_windows_events_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703",
+  "closed_case": {
+    "model": "lab-deepseek-r1-distill-14b-q4-k-m-cpu",
+    "actual_input_preflight_tokens": 12,
+    "request_sha256": "352f334798fe9335a8e50fc68b2ad10f324c013981f2af8c305ff56302903cef",
+    "completed": true,
+    "finish_reason": "stop",
+    "visible_text": "\n\nREADY",
+    "reasoning_chars": 1391,
+    "usage": {
+      "completion_tokens": 295,
+      "prompt_tokens": 12,
+      "total_tokens": 307,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 12,
+      "prompt_ms": 3108.601,
+      "prompt_per_token_ms": 259.05008333333336,
+      "prompt_per_second": 3.8602573955293717,
+      "predicted_n": 295,
+      "predicted_ms": 137749.141,
+      "predicted_per_token_ms": 468.53449319727895,
+      "predicted_per_second": 2.1343145798636955
+    },
+    "wire_timing": {
+      "wall_seconds": 140.9210000000021,
+      "finish_reason": "stop",
+      "first_event_seconds": 3.1710000000020955,
+      "first_content_seconds": 139.96800000000076,
+      "error": null
+    },
+    "response_sha256": "1832d5a76ec6b3082cc5e249dc9cf690c04a8ce7cdb6ae36f6ed1b8b745404ff"
+  },
+  "wire": {
+    "deadline_seconds": 600,
+    "temperature": 0.6,
+    "seed": 73,
+    "visible": "\n\nREADY",
+    "raw_exact_READY": false,
+    "trimmed_exact_READY": true,
+    "reasoning_cap": null,
+    "total_output_allowance": 640
+  },
+  "native_memory": {
+    "cap_gib": 8.5,
+    "ram_available_gib_at_admission": 12.61343765258789,
+    "peak_working_set_gib": 8.500007629394531,
+    "minimum_sampled_ram_gib": 3.8120269775390625,
+    "sample_count": 121
+  },
+  "predecessor": {
+    "path": "reports/2026-12-10-deepseek-14b-ws6-capped-greeting-deadline.json",
+    "sha256": "861948a74322fe600ac867141c571ad2398826b8561078714000d4109fa5a69a"
+  },
+  "comparison_limits": "The lower-residency run also set a reasoning cap. Treat them as separate conditions. This is a completed native greeting and gives no coding, file-use, or editor score."
+}

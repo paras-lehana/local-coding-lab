@@ -1,0 +1,48 @@
+{
+  "schema": "deepseek-14b-publisher-cap256-ws6-deadline-v1",
+  "model": "DeepSeek-R1-Distill-Qwen-14B Q4_K_M",
+  "owned_job_closed": true,
+  "native_receipt_sha256": "b735ee3ac072775bcd77c51f4d992ef93228da60994f7047f512532a2510a900",
+  "unchanged_event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703",
+  "command_sha256": "4fec80f568ed0613b9d07b0fdedffc1f404fc4b82365f369e26af7e72a169f84",
+  "exact_render_sha256": "28a3f02d9445d65efa2686bd0b7e05c541d7a803c6247709c6da0de32a1642f7",
+  "case": {
+    "model": "lab-deepseek-r1-distill-14b-q4-k-m-cpu",
+    "actual_input_preflight_tokens": 12,
+    "request_sha256": "69b66c5b540b75a1f6fee9398612400b134c49353124303e8f0bbf5e4fb12fe6",
+    "completed": false,
+    "status": "deadline-or-observer-stop"
+  },
+  "wire": {
+    "deadline_seconds": 600,
+    "reasoning_budget_requested": 256,
+    "total_output_allowance": 640,
+    "sampler_budget_activated": true,
+    "temperature": 0.6,
+    "seed": 73
+  },
+  "partial": {
+    "events_sha256": "e0143e095b49f4d94f5552b9fdf025302d909774e2c7e822ee5e6f958239e0ec",
+    "received_events": 153,
+    "reasoning_chars": 682,
+    "visible_content_events": 0,
+    "terminal_events": 0,
+    "last_received_event_seconds": 600.3439999999973,
+    "native_log_sha256": "a628466c0e1df64f13f2835768d2991ca33485da276f8e74f224f94ae3e713a2",
+    "last_native_decode_count": 152,
+    "last_native_decode_tps": 0.25
+  },
+  "memory": {
+    "working_set_ceiling_gib": 6.0,
+    "ram_free_gib_at_admission": 13.358821868896484,
+    "commit_available_gib_at_admission": 14.88125228881836,
+    "sample_count": 497,
+    "minimum_available_ram_gib": 6.691959381103516,
+    "peak_observed_process_working_set_gib": 6.000011444091797,
+    "telemetry_sha256": "1caf4728dee5a0c2421544dcfb71860a7ee83ba7b471c21846917949316789b5"
+  },
+  "isolated_behavior_grade": null,
+  "exact_ready": false,
+  "next_observed_scope": "deepseek-hi-native-run",
+  "interpretation": "The requested reasoning budget was active. The host reached its wall deadline before the budget was exhausted. This run gives no visible output or evidence of how the budget would close a longer stream."
+}

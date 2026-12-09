@@ -101,6 +101,10 @@ public reports supporting 38 observed identities. Twelve additional observed
 identities reach the 50-model milestone. The expanded checklist remains open
 for all 57 candidates.
 
+On 10 December the same check verified 34 public reports for **39 observed
+identities**, with eleven additional replies needed to reach fifty. The
+expanded checklists remain open. [New qualifying reply](../reports/2026-12-10-deepseek-14b-ws8p5-visible-greeting.json)
+
 ```powershell
 python -B scripts/model_identity_coverage.py --verify-report-hashes --include-checklists
 ```

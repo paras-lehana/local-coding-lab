@@ -1,0 +1,50 @@
+{
+  "schema": "deepseek-14b-ws8p5-cap256-hindi-output-limited-v1",
+  "model": "DeepSeek-R1-Distill-Qwen-14B Q4_K_M",
+  "owned_job_closed": true,
+  "native_receipt_sha256": "a5ed986ab9773ce312924b2cf46182821292e23329e88d131ca0cb6a2d409086",
+  "unchanged_event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703",
+  "actual_input_tokens": 80,
+  "working_set_cap_gib": 8.5,
+  "reasoning_budget_tokens": 256,
+  "total_output_cap": 640,
+  "request_sha256": "0548ea39312ac7e5e0d529dfa7006b3c057d0b5ec480c8c79a2b3e834a5412c9",
+  "response_sha256": "998213ef7d1610f42601105ed8d8bd8beda8d945e48549d4928b47eadd7b196c",
+  "native_log_sha256": "a3a3be78103e80787b5de1b141710093454491142a507bd530ce6d98bd00c1a5",
+  "sampler_budget_exhaustion_and_forced_close_seen": true,
+  "finish_reason": "length",
+  "complete_visible_response": false,
+  "wire_timing": {
+    "wall_seconds": 302.17199999999866,
+    "finish_reason": "length",
+    "first_event_seconds": 12.155999999995402,
+    "first_content_seconds": 127.875,
+    "error": null
+  },
+  "usage": {
+    "completion_tokens": 640,
+    "prompt_tokens": 80,
+    "total_tokens": 720,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "native_timing": {
+    "cache_n": 0,
+    "prompt_n": 80,
+    "prompt_ms": 12105.632,
+    "prompt_per_token_ms": 151.3204,
+    "prompt_per_second": 6.608494294226026,
+    "predicted_n": 640,
+    "predicted_ms": 290006.311,
+    "predicted_per_token_ms": 453.84399217527385,
+    "predicted_per_second": 2.203400325312231
+  },
+  "exact_literal_appears_in_output": true,
+  "exact_literal_only_after_trim": false,
+  "visible_content_chars": 1485,
+  "reasoning_chars": 919,
+  "visible_content_sha256": "c8c23b0db4dd58f69d43510541c4d7421f23a4bac0d1ccd776f000baffb83d52",
+  "visible_output_review": "The answer channel continues discussing alternatives after native forced closure. It includes the exact Hindi path within a longer passage and reaches the total output cap.",
+  "next_phase_observed": "deepseek-ttl-capped-run"
+}

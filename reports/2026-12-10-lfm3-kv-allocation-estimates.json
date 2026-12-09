@@ -1,0 +1,174 @@
+{
+  "schema": "lfm3-b13016-cache-geometry-projection-v1",
+  "model": "LFM3-1.7B Q4_K_M",
+  "source_commit": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "source_file_pins": {
+    "src/models/lfm3.cpp": "fcdce884b23783ef81d9612c90b0f499f9ddff1e4cff440467c5a97b3c47b4a3",
+    "src/llama-kv-cache-iswa.cpp": "84647a88416c852ba1f97c82468e32c5a324dda1094eaec2ed5f18bd85fc7e43",
+    "src/llama-kv-cache.cpp": "1292a850e943ed13c74e98f98591148c899be2cfce5c9563aacd3ac312997c57",
+    "src/llama-hparams.cpp": "3a43ddd1103479f2f1f06a3c53a0725183f97dfbbae75e4ad563bb7824a245f5",
+    "common/common.h": "8aa4024ab599c29ee4b0828f0ae58088dc489bb64bdb13ad0135c8689054dee5",
+    "ggml/src/ggml-common.h": "0061131b615c5721fc88a78feeb22c1f8c450f1c2646a317d80796a653bf595c"
+  },
+  "verified_transfer_report": "reports/2026-12-10-lfm3-q4-transfer-verified.json",
+  "verified_transfer_report_sha256": "982f6fea06d2da76d313f768ae1547292daa03f6fe6a58dae1c44f0a8dda42ef",
+  "header_bytes_before_tensor_data": 8247328,
+  "trained_context_advertised_tokens": 262144,
+  "global_attention_layers": 6,
+  "local_attention_layers": 5,
+  "short_convolution_layers": 13,
+  "key_width_per_attention_layer": 512,
+  "value_width_per_attention_layer": 512,
+  "key_value_bytes_per_layer_cell": {
+    "f16": 2048,
+    "q8_0": 1088
+  },
+  "assumptions": {
+    "slots": 1,
+    "ubatch": 32,
+    "flash_attention_on": true,
+    "full_swa": false,
+    "local_window_tokens": 256,
+    "local_alignment_cells": 256,
+    "short_conv_state_estimate_bytes": 638976,
+    "excludes": [
+      "allocator padding",
+      "compute buffers",
+      "weight residency",
+      "prompt cache/checkpoint copies",
+      "any backend-specific scratch or extra recurrent state"
+    ]
+  },
+  "predicted_attention": [
+    {
+      "slot_tokens": 2048,
+      "compact_local_cells": 512,
+      "f16": {
+        "global_bytes": 25165824,
+        "compact_local_bytes": 5242880,
+        "total_attention_bytes": 30408704,
+        "full_swa_counterfactual_attention_bytes": 46137344
+      },
+      "q8_0": {
+        "global_bytes": 13369344,
+        "compact_local_bytes": 2785280,
+        "total_attention_bytes": 16154624,
+        "full_swa_counterfactual_attention_bytes": 24510464
+      }
+    },
+    {
+      "slot_tokens": 4096,
+      "compact_local_cells": 512,
+      "f16": {
+        "global_bytes": 50331648,
+        "compact_local_bytes": 5242880,
+        "total_attention_bytes": 55574528,
+        "full_swa_counterfactual_attention_bytes": 92274688
+      },
+      "q8_0": {
+        "global_bytes": 26738688,
+        "compact_local_bytes": 2785280,
+        "total_attention_bytes": 29523968,
+        "full_swa_counterfactual_attention_bytes": 49020928
+      }
+    },
+    {
+      "slot_tokens": 8192,
+      "compact_local_cells": 512,
+      "f16": {
+        "global_bytes": 100663296,
+        "compact_local_bytes": 5242880,
+        "total_attention_bytes": 105906176,
+        "full_swa_counterfactual_attention_bytes": 184549376
+      },
+      "q8_0": {
+        "global_bytes": 53477376,
+        "compact_local_bytes": 2785280,
+        "total_attention_bytes": 56262656,
+        "full_swa_counterfactual_attention_bytes": 98041856
+      }
+    },
+    {
+      "slot_tokens": 16384,
+      "compact_local_cells": 512,
+      "f16": {
+        "global_bytes": 201326592,
+        "compact_local_bytes": 5242880,
+        "total_attention_bytes": 206569472,
+        "full_swa_counterfactual_attention_bytes": 369098752
+      },
+      "q8_0": {
+        "global_bytes": 106954752,
+        "compact_local_bytes": 2785280,
+        "total_attention_bytes": 109740032,
+        "full_swa_counterfactual_attention_bytes": 196083712
+      }
+    },
+    {
+      "slot_tokens": 32768,
+      "compact_local_cells": 512,
+      "f16": {
+        "global_bytes": 402653184,
+        "compact_local_bytes": 5242880,
+        "total_attention_bytes": 407896064,
+        "full_swa_counterfactual_attention_bytes": 738197504
+      },
+      "q8_0": {
+        "global_bytes": 213909504,
+        "compact_local_bytes": 2785280,
+        "total_attention_bytes": 216694784,
+        "full_swa_counterfactual_attention_bytes": 392167424
+      }
+    },
+    {
+      "slot_tokens": 65536,
+      "compact_local_cells": 512,
+      "f16": {
+        "global_bytes": 805306368,
+        "compact_local_bytes": 5242880,
+        "total_attention_bytes": 810549248,
+        "full_swa_counterfactual_attention_bytes": 1476395008
+      },
+      "q8_0": {
+        "global_bytes": 427819008,
+        "compact_local_bytes": 2785280,
+        "total_attention_bytes": 430604288,
+        "full_swa_counterfactual_attention_bytes": 784334848
+      }
+    },
+    {
+      "slot_tokens": 131072,
+      "compact_local_cells": 512,
+      "f16": {
+        "global_bytes": 1610612736,
+        "compact_local_bytes": 5242880,
+        "total_attention_bytes": 1615855616,
+        "full_swa_counterfactual_attention_bytes": 2952790016
+      },
+      "q8_0": {
+        "global_bytes": 855638016,
+        "compact_local_bytes": 2785280,
+        "total_attention_bytes": 858423296,
+        "full_swa_counterfactual_attention_bytes": 1568669696
+      }
+    },
+    {
+      "slot_tokens": 262144,
+      "compact_local_cells": 512,
+      "f16": {
+        "global_bytes": 3221225472,
+        "compact_local_bytes": 5242880,
+        "total_attention_bytes": 3226468352,
+        "full_swa_counterfactual_attention_bytes": 5905580032
+      },
+      "q8_0": {
+        "global_bytes": 1711276032,
+        "compact_local_bytes": 2785280,
+        "total_attention_bytes": 1714061312,
+        "full_swa_counterfactual_attention_bytes": 3137339392
+      }
+    }
+  ],
+  "native_sampler_or_model_loaded": false,
+  "measured_host_ram_or_kv_bytes": null
+}

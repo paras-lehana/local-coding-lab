@@ -1,5 +1,7 @@
 # Models: results, configurations and individual records
 
+**10 December.** **39 of 57** source-pinned checkpoints have returned a qualifying response. DeepSeek-R1-Distill-Qwen-14B returned its first visible greeting on Windows CPU. LFM3-1.7B has a verified local Q4 file and awaits its first native trial. [DeepSeek greeting](../reports/2026-12-10-deepseek-14b-ws8p5-visible-greeting.json) · [LFM3](model-research/2026-12-09/lfm3-17b.md) · [Roster](../catalog/candidate-roster-50.json)
+
 **9 December.** **38 of 57** source-pinned checkpoints have returned a qualifying response. LFM3-1.7B and Nemotron 3.5 Bolt E4B have individual plans and verified publisher artifact pins. Their native and editor trials are pending. [LFM3-1.7B](model-research/2026-12-09/lfm3-17b.md) · [Bolt E4B](model-research/2026-12-09/nemotron-bolt-e4b.md) · [Roster](../catalog/candidate-roster-50.json)
 
 **7 December Qwen2.5-Coder-14B.** Official Q4_K_M returns exact English and Hindi literals on Windows CPU. Coverage reaches **38 of 55 observed identities**, with 17 unobserved and zero expanded checklists complete. The 4K file-tool schema renders, and `high` and `xhigh` leave the prompt unchanged. Frozen coding is in progress. [14B model record](tasks/2026-12-07-qwen25-coder14/qwen25-coder-14b-q4.md) · [Identity catalog](../catalog/model-identities.json)
