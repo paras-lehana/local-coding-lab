@@ -102,6 +102,22 @@ Verified the local source hashes for the first 16K-slot execution, including thr
 
 A bare greeting has a 600 s upper bound. Ordinary scored coding runs share the 1,200 s wall budget. Give longer instruction-heavy diagnostics a separate recorded deadline and keep their outcomes visible. Repeat finalists with seeds 73/74/75. Rotate verified weight files only after saving identity, command, checkpoint disposition and exact recovery hashes. At 13.33 GiB free on E and a 12.50 GiB reserve there was about 0.83 GiB for a new file. The 16.42 GiB Inkling IQ4_NL alone requires 28.92 GiB available before download. Both Qwen4 and the current fixtures remain useful before a model swap.
 
+## Next exact storage rotation
+
+After the owned Qwen4, LFM3 and Bolt sequence, prioritize **Qwen3-14B Q4_K_M**. It answers the most direct question remaining in the 14B cohort. At nearly the same weight size as Qwen2.5-Coder-14B and DeepSeek 14B, does switching thinking modes improve correct, complete code and grounded file answers? Preserve the installed Qwen4 while testing its occupied context and real editor.
+
+| Candidate | First artifact | Free disk required | First differentiating check |
+|---|---|---:|---|
+| Qwen3-14B | Official Q4_K_M | 20.89 GiB | Exact thinking-off/on renders, same output limit, greeting and Hindi literal. Then run the same Python, SQL, TypeScript and multi-file questions as the existing 14B models. |
+| Param2-17B-A2.4B-Thinking | Q4_K_M from the named converter | 22.32 GiB | The GGUF uses `bailingmoe2`. Confirm graph and tool-response behavior on the actual conversion, then score Hindi and English under the same requirements. |
+| gpt-oss-20b | MXFP4 from ggml-org | 23.78 GiB | Verify Harmony low, medium and high in rendered requests, then measure visible JSON, grounded files and a saved edit. |
+| Granite 4 H Small 32B | IBM GGUF | 30.64 GiB | The shipped header uses `granitehybrid`. Measure its hybrid cache and fresh rule accuracy against Granite H Tiny. |
+| DeepSeek-R1-Distill-Qwen-32B | Unsloth Q4_K_M | 30.99 GiB | Decide whether the larger reasoning model fixes the 14B's missing finals under the same publisher render and deadline. |
+
+All five immutable endpoints return the expected GGUFv3 prefix and size. Their architectures have matching registration and model cases in the source used by the local b13016 build. Exact tensor loading, compatibility behavior, available RAM and quality remain unmeasured. [Artifact hashes, loader cross-check and run budget](../../../reports/2026-12-10-five-candidate-rotation-preflight.json)
+
+At the observed 14.45 GiB free, the planned Bolt transfer and its reviewed reclaim would leave about 12.71 GiB. Rotating the exact DeepSeek Q4 after its outstanding controls are saved could accommodate Qwen3-14B with about 199 MiB spare above the 12.5 GiB transfer reserve. Recheck current bytes, active references, finished scopes and the full exact source hash at handoff. Keep recovery pins and unfinished coverage. If a transfer cannot fit, record the observed constraint and continue a fitting lane. [Dense comparison controls](../../model-research/2026-12-07/dense14b-coding-and-reasoning-plan.md)
+
 ## Engine comparison
 
 The Flash Q2 second shard is already present. Recovering the missing first shard requires 35.04 GiB for that file and 12.50 GiB of free disk reserve. With approximately 13.2 GiB free, recovery is about 34.3 GiB short before any additional pack workspace. Preserve the remaining verified shard while completing the installed Qwen4 comparisons. The installed Qwen2.5-Coder-14B Q4 can run its independent frozen-code follow-up without an additional model download. Track it as a returning control in the roster. [Flash recovery manifest](2026-12-06-resume.md)

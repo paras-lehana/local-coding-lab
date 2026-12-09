@@ -1,0 +1,247 @@
+{
+  "observation": "10 December 2026",
+  "scope": "Five immutable transfer endpoints, typed architecture headers and the matching local runtime source. Full target weights were not downloaded or loaded.",
+  "publisher_metadata_checks": [
+    "exact revision",
+    "filename",
+    "whole LFS SHA256 pin",
+    "bytes"
+  ],
+  "header_request_bytes": 65536,
+  "runtime_source": {
+    "revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+    "files": {
+      "src/llama-arch.cpp": {
+        "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/fac2b1567e5ad734819fb2d30287d7e64721255d/src/llama-arch.cpp",
+        "sha256": "2447b4d21c11e7f379d3d53c4042f105f9f066ab219fa9e89295e622682f347b",
+        "matches_local_build_source": true
+      },
+      "src/llama-model.cpp": {
+        "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/fac2b1567e5ad734819fb2d30287d7e64721255d/src/llama-model.cpp",
+        "sha256": "4da2fb28bbbeb50520e6f49aa9614c20534303899beb5a0633a7c12d1ffc01fb",
+        "matches_local_build_source": true
+      }
+    }
+  },
+  "candidates": [
+    {
+      "id": "M33",
+      "name": "Qwen3-14B",
+      "repo": "Qwen/Qwen3-14B-GGUF",
+      "revision": "530227a7d994db8eca5ab5ced2fb692b614357fd",
+      "filename": "Qwen3-14B-Q4_K_M.gguf",
+      "bytes": 9001752960,
+      "sha256": "500a8806e85ee9c83f3ae08420295592451379b4f8cf2d0f41c15dffeb6b81f0",
+      "metadata": {
+        "http": 200,
+        "match": true
+      },
+      "prefix": {
+        "http": 206,
+        "content_range": "bytes 0-65535/9001752960",
+        "bytes": 65536,
+        "sha256": "17bdc0633c1d039616664ca2c252313e58c488757ead0d9ab47acaebfe54bc84",
+        "version": 3,
+        "gguf_magic": true,
+        "total_matches": true
+      },
+      "typed_header": {
+        "id": "M33",
+        "architecture": "qwen3",
+        "tensor_count": 443,
+        "metadata_key_count": 28
+      },
+      "loader": {
+        "enum": "LLM_ARCH_QWEN3",
+        "registry_line": 38,
+        "model_case_lines": [
+          116,
+          2279,
+          3917
+        ]
+      },
+      "disk_required_bytes": 22423525760,
+      "full_weight_local_verified": false,
+      "inference_started": false,
+      "qualification_question": "Qwen3-14B Q4 first after the existing queue. Test explicit thinking off and on at equal output budget, exact Hindi path and the same tasks as both dense 14B checkpoints."
+    },
+    {
+      "id": "M25",
+      "name": "Param2-17B-A2.4B-Thinking",
+      "repo": "militresearch/Param2-17B-A2.4B-Thinking-GGUF",
+      "revision": "1b4d31a3ce95ac98b4ce2abddefffee4df667dc6",
+      "filename": "Param2-17B-A2.4B-Thinking-Q4_K_M.gguf",
+      "bytes": 10543617344,
+      "sha256": "e84708cc8261f600c8dd8eaadac15395457a12101220e4b3dc364977bb73604a",
+      "metadata": {
+        "http": 200,
+        "match": true
+      },
+      "prefix": {
+        "http": 206,
+        "content_range": "bytes 0-65535/10543617344",
+        "bytes": 65536,
+        "sha256": "65960030bc50fe7b83ef664336803a2fc7e0a2397962a6981b8edf06d5cd5d97",
+        "version": 3,
+        "gguf_magic": true,
+        "total_matches": true
+      },
+      "typed_header": {
+        "id": "M25",
+        "architecture": "bailingmoe2",
+        "tensor_count": 292,
+        "metadata_key_count": 44
+      },
+      "loader": {
+        "enum": "LLM_ARCH_BAILINGMOE2",
+        "registry_line": 124,
+        "model_case_lines": [
+          292,
+          3951
+        ]
+      },
+      "disk_required_bytes": 23965390144,
+      "full_weight_local_verified": false,
+      "inference_started": false,
+      "qualification_question": "Check the mapped bailingmoe2 graph against the BharatGen release's tensor semantics. Start with publisher reasoning mode, then Hindi and English, tool-return recovery and a multilingual instruction task."
+    },
+    {
+      "id": "M43",
+      "name": "gpt-oss20B",
+      "repo": "ggml-org/gpt-oss-20b-GGUF",
+      "revision": "41e8a94d15d62070b36cf4553a0250717ecf46b8",
+      "filename": "gpt-oss-20b-MXFP4.gguf",
+      "bytes": 12109566624,
+      "sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901",
+      "metadata": {
+        "http": 200,
+        "match": true
+      },
+      "prefix": {
+        "http": 206,
+        "content_range": "bytes 0-65535/12109566624",
+        "bytes": 65536,
+        "sha256": "c55f7d8058288e157f28aca2d7a1e57643a240b758f91fd41e982748a8ee8d2a",
+        "version": 3,
+        "gguf_magic": true,
+        "total_matches": true
+      },
+      "typed_header": {
+        "id": "M43",
+        "architecture": "gpt-oss",
+        "tensor_count": 459,
+        "metadata_key_count": 36
+      },
+      "loader": {
+        "enum": "LLM_ARCH_OPENAI_MOE",
+        "registry_line": 141,
+        "model_case_lines": [
+          330,
+          3955
+        ]
+      },
+      "disk_required_bytes": 25531339424,
+      "full_weight_local_verified": false,
+      "inference_started": false,
+      "qualification_question": "Check Harmony low, medium and high on the actual native render. Measure channels, MXFP4 placement, same tool evidence and one saved edit."
+    },
+    {
+      "id": "M42",
+      "name": "DeepSeekR1-Distill-Qwen32B",
+      "repo": "unsloth/DeepSeek-R1-Distill-Qwen-32B-GGUF",
+      "revision": "1938d05cc893a60f37be1dc16e7465038f4fca63",
+      "filename": "DeepSeek-R1-Distill-Qwen-32B-Q4_K_M.gguf",
+      "bytes": 19851335584,
+      "sha256": "ca171ca03554ee20cf67ad6b540610ae7eabb95af00c0abd36bb73542e140fb5",
+      "metadata": {
+        "http": 200,
+        "match": true
+      },
+      "prefix": {
+        "http": 206,
+        "content_range": "bytes 0-65535/19851335584",
+        "bytes": 65536,
+        "sha256": "b8fc8eaa7285c0181216a73900f612759b3666c8f48b1c37e965a87fc44d89a4",
+        "version": 3,
+        "gguf_magic": true,
+        "total_matches": true
+      },
+      "typed_header": {
+        "id": "M42",
+        "architecture": "qwen2",
+        "tensor_count": 771,
+        "metadata_key_count": 27
+      },
+      "loader": {
+        "enum": "LLM_ARCH_QWEN2",
+        "registry_line": 34,
+        "model_case_lines": [
+          100,
+          3914
+        ]
+      },
+      "disk_required_bytes": 33273108384,
+      "full_weight_local_verified": false,
+      "inference_started": false,
+      "qualification_question": "Run only with disk and an independently admitted resident profile. Pair exact publisher rendering and the diagnosed reasoning-cap behavior with the 14B checkpoint."
+    },
+    {
+      "id": "M45",
+      "name": "Granite4.0-h-small32B-A9B",
+      "repo": "ibm-granite/granite-4.0-h-small-GGUF",
+      "revision": "6522095069a86fc3186b8632850e4373dd850cac",
+      "filename": "granite-4.0-h-small-Q4_K_M.gguf",
+      "bytes": 19476621984,
+      "sha256": "23c6019f2e6fa56eb8872ecf8d9d1e4b2ebf3c087fb5275257ea07602d2a38b6",
+      "metadata": {
+        "http": 200,
+        "match": true
+      },
+      "prefix": {
+        "http": 206,
+        "content_range": "bytes 0-65535/19476621984",
+        "bytes": 65536,
+        "sha256": "ff8f2627600c6eb2522e43a27f74055f4d7cc39d42ca3df4545ab7c9cf5220fa",
+        "version": 3,
+        "gguf_magic": true,
+        "total_matches": true
+      },
+      "typed_header": {
+        "id": "M45",
+        "architecture": "granitehybrid",
+        "tensor_count": 666,
+        "metadata_key_count": 43
+      },
+      "loader": {
+        "enum": "LLM_ARCH_GRANITE_HYBRID",
+        "registry_line": 117,
+        "model_case_lines": [
+          280,
+          3864
+        ]
+      },
+      "disk_required_bytes": 32898394784,
+      "full_weight_local_verified": false,
+      "inference_started": false,
+      "qualification_question": "Validate the hybrid cache allocations and tool protocol on the exact artifact. Pair a short source test and an edited long prompt with Granite H Tiny."
+    }
+  ],
+  "storage": {
+    "measured_available_bytes": 15512162304,
+    "existing_reserve_bytes": 13421772800,
+    "bolt_expected_reclaim_bytes": 4312192160,
+    "bolt_transfer_bytes": 6180446624,
+    "projected_available_after_bolt_bytes": 13643907840,
+    "deepseek_recovery_candidate": {
+      "repo": "unsloth/DeepSeek-R1-Distill-Qwen-14B-GGUF",
+      "revision": "7b05b58b41f623e66fc74cd27b35475267b2f3e3",
+      "filename": "DeepSeek-R1-Distill-Qwen-14B-Q4_K_M.gguf",
+      "bytes": 8988109984,
+      "sha256": "67a7933cf2ad596a393c8e13b30bc4da2d50b283e250b78554aed18817eca31c",
+      "restore_endpoint_prefix_verified": true
+    },
+    "qwen3_projected_surplus_after_transfer_and_reserve_bytes": 208492064,
+    "any_files_removed": false,
+    "disposition": "Recheck after outstanding DeepSeek work and native closure. Use only verified finished reports, exact local SHA and current physical bytes. If it does not fit, retain a disk-refused record and continue another eligible candidate."
+  }
+}

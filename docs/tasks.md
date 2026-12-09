@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · verify five exact targets for the next weight rotations.** Qwen3-14B Q4 is first after the owned queue. Its file header and loader path match the exact source pin. A projected 199 MiB remains above reserve if Bolt and the later DeepSeek rotation complete as measured, so the worker must check real free space again. [Five artifact and loader checks](../reports/2026-12-10-five-candidate-rotation-preflight.json)
+
 **10 December · add the two closed checkpoint series to the canonical ledger.** The eight matched Qwen4 rows bring it to 1,402 configurations and 1,254 sealed attempts. All 1,246 earlier seals are identical. [Current tables and CSVs](../reports/2026-12-10-experiment-tables-qwen4-checkpoints-v1/index.md)
 
 **10 December · close the 6K Qwen4 checkpoint comparison.** The repeat reused 6,140 of 6,144 tokens and returned the exact cold answer. The middle edit reread the entire prompt and applied the new rule in 660.30 s. The omitted source returned exact `UNKNOWN` in 26.36 s. The owned Job closed cleanly and the 16K-slot run started. [Four measured cases](../reports/2026-12-10-qwen4-q4-cpu-checkpoint2-6144-closed.json)
