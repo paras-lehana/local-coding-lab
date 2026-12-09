@@ -1,0 +1,127 @@
+{
+  "schema": "param1-cpu-2k-post-display-incident-v1",
+  "condition": "Param-1 2.9B Instruct Q4_K_M, b11838 CPU-only",
+  "model_sha256": "11bbaa8d5c6d6d7c6ec64947f5a4b5bb29ecebe6642a10ecd42404039ece23c0",
+  "command": [
+    "${LLM_ROOT}/runtimes/b11838-noprefetch-cpu-v1/llama-server.exe",
+    "--model",
+    "${LLM_ROOT}/models/param1-2p9b-q4_k_m-arunmcops-36bfaad/Param-1-2.9B-Instruct-Q4_K_M.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-param1-2p9b-instruct-q4-cpu-2k",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "2048",
+    "--threads",
+    "2",
+    "--threads-batch",
+    "2",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "working_set_limit_gib": 3,
+  "temperature": 0,
+  "seed": 73,
+  "max_output": 96,
+  "cases": {
+    "greeting": {
+      "wall_seconds": 1.360000000000582,
+      "visible_response": "Hello! How can I assist you today?",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 17,
+        "total_tokens": 27,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 17,
+        "prompt_ms": 461.804,
+        "prompt_per_token_ms": 27.164941176470588,
+        "prompt_per_second": 36.81215407402275,
+        "predicted_n": 10,
+        "predicted_ms": 852.22,
+        "predicted_per_token_ms": 94.69111111111111,
+        "predicted_per_second": 10.560653352420735
+      },
+      "response_sha256": "de5dbf115d4e06e1d86ad38a147b0ab43b0f462a9c8caec68661adaa535b701e"
+    },
+    "literal-hindi-path": {
+      "wall_seconds": 1.8280000000013388,
+      "visible_response": "logs/आज.txt",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 41,
+        "total_tokens": 48,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 41,
+        "prompt_ms": 1134.62,
+        "prompt_per_token_ms": 27.673658536585364,
+        "prompt_per_second": 36.13544622869331,
+        "predicted_n": 7,
+        "predicted_ms": 631.871,
+        "predicted_per_token_ms": 105.31183333333333,
+        "predicted_per_second": 9.495609072104907
+      },
+      "response_sha256": "b9bbd287e452c0fa3da113d44ad8afeddaa0853fe794dd28513ee40275db919f"
+    }
+  },
+  "expected": {
+    "greeting": "READY",
+    "literal-hindi-path": "logs/आज.txt"
+  },
+  "ready_seconds": 5.10899999999674,
+  "peak_process_working_set_gib": 1.7333602905273438,
+  "minimum_free_ram_gib": 7.704071044921875,
+  "minimum_free_vram_mib": 6171.0,
+  "owned_job_closed": true,
+  "windows_event_history_unchanged": true,
+  "scope_sha256": "d40283a49df9e2184e1d0ff833a72dde5cf1feed6f679b9744bc1fd7c4c95e33",
+  "native_receipt_sha256": "aaf04271a4394a754f295ba657fe2c1606a24ff925c9ea20f10e6f5d510d80fe",
+  "history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703",
+  "raw_result_sha256": "51672ca7fe1ec9c8dbcd6fc8ce0d8c46b8e4b355821dde3bcde23aa489bd4b3a"
+}

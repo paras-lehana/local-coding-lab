@@ -1,0 +1,47 @@
+{
+  "schema": "windows-lab-incident-review-v1",
+  "date_local": "2026-12-09",
+  "timezone": "Asia/Kolkata",
+  "windows_unexpected_shutdown_local": "14:17:12",
+  "windows_next_boot_local_minute": "14:27",
+  "bugcheck": "0x00000116",
+  "debugger_named_image": "nvlddmkm.sys",
+  "debugger_failure_bucket": "0x116_IMAGE_nvlddmkm.sys",
+  "debugger_text_sha256": "cee5f39fb90c3dd7d5418dccb432b47f6620a06b1b2b98c0f8f146632eb5869a",
+  "prior_job": "Qwen4 8K CPU editor closed 8 December 17:57 IST",
+  "prior_job_receipt_sha256": "866c88a38bb797ea5c8e7080c8dbe48aa847c9d47ac5e59cd6075dca7e699874",
+  "new_stopping_records": [
+    {
+      "time": "2026-12-09T08:57:39.2666537Z",
+      "provider": "Microsoft-Windows-WER-SystemErrorReporting",
+      "id": 1019,
+      "level": 2,
+      "record_id": 87699
+    },
+    {
+      "time": "2026-12-09T08:57:39.2666508Z",
+      "provider": "Microsoft-Windows-WER-SystemErrorReporting",
+      "id": 1001,
+      "level": 2,
+      "record_id": 87698
+    },
+    {
+      "time": "2026-12-09T08:57:22.2907043Z",
+      "provider": "Microsoft-Windows-Kernel-Power",
+      "id": 41,
+      "level": 1,
+      "record_id": 87577
+    },
+    {
+      "time": "2026-12-09T08:57:31.8281371Z",
+      "provider": "EventLog",
+      "id": 6008,
+      "level": 2,
+      "record_id": 87561
+    }
+  ],
+  "retained_prior_stop_records": 15,
+  "new_total_stop_records": 19,
+  "causation": "No active owned inference Job identified at the event. System failure origin beyond the reported graphics timeout is undetermined.",
+  "subsequent_test": "CPU-only Param-1 in a fresh reviewed Job. No GPU recovery test."
+}

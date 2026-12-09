@@ -1,0 +1,58 @@
+{
+  "schema": "tandem-host-preflight-v1",
+  "release": "v0.5.3",
+  "fork_commit": "59551209cc29eae785cc09cf1d9d78a4ea755acc",
+  "upstream_base": "f5222f25c",
+  "platform": "WSL2 Ubuntu, kernel 6.6.87.2",
+  "hardware": {
+    "gpu": "RTX 3080, sm_86",
+    "gpu_gib": 10,
+    "pcie": "gen4 x16",
+    "cpu_physical_cores": 8,
+    "guest_ram_gib_reported": 31,
+    "models_volume_free_gib_reported": 13
+  },
+  "launcher_flags": [
+    "--models-dir",
+    "/mnt/e/llm/models",
+    "--ctx",
+    "4096",
+    "--no-draft",
+    "--no-calibrate",
+    "--dry-run"
+  ],
+  "profiles": [
+    {
+      "model": "Qwen3.8-Flash-Next GSQ-RCO-IQ3_S",
+      "launcher_size_gib": 78.0,
+      "artifact_present": false,
+      "stdout_lf_sha256": "eb2041b0fed238ae61a516f0eb392b7e4dd3ad162106a284c83845b5c65edf34"
+    },
+    {
+      "model": "ggml-org Qwen4-35B-A3B Q4_K_M (three installed shards)",
+      "launcher_size_gib": 30.6,
+      "method": "read actual first shard and resolve siblings",
+      "route": "generic MoE",
+      "gguf_architecture": "qwen4exp",
+      "experts": 256,
+      "stdout_lf_sha256": "9b2b0679c0de3ad867304cd840137d22667f5976a535069597eb4b48b79fe3d7"
+    }
+  ],
+  "proposed_common_settings": {
+    "gpu_layers": 99,
+    "cpu_moe": true,
+    "expert_cache_mib": "auto",
+    "slots": 1,
+    "context": 4096,
+    "mmap": true,
+    "conversation_ram_cache_mib": 0,
+    "draft": false
+  },
+  "launcher_unit_tests_selected": 14,
+  "launcher_unit_tests_passed": 14,
+  "excluded": "Synthetic 40 GiB fixture expansion on the constrained model volume",
+  "patched_binary_available": false,
+  "nvcc_cmake_on_guest_path": false,
+  "generated_tokens": 0,
+  "measured_inference_tok_s": null
+}

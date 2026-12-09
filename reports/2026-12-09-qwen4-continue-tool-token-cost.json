@@ -1,0 +1,59 @@
+{
+  "schema": "qwen4-continue-native-vocabulary-replay-v1",
+  "source": "reports/2026-12-08-qwen4-35b-q4-8k-cpu-live-continue.json",
+  "runtime_commit": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "template_sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+  "tokenizer_sha256": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+  "renderer_source_sha256": "9942182ff1be046c6f730568c6e04ec349493087b8f6ed4b0de6db4c97c7c3e3",
+  "renderer_executable_sha256": "b79abcea2c96d911356c5264990205e65cd51f87bf5ac91d280a7dba7fdeb877",
+  "method": "Replay archived Continue HTTP request messages using b13016 common_chat_session and the embedded template. The sole changed request field is tools. Use the pinned tokenizer in vocabulary-only mode. Stock token counts match both previously served requests.",
+  "reduced_tools": [
+    "read_file",
+    "edit_existing_file"
+  ],
+  "rows": [
+    {
+      "captured_turn": 3,
+      "variant": "stock",
+      "tools": 10,
+      "tokens": 3497,
+      "real_stock_input": 3497,
+      "captured_request_sha256": "86573b4346c8620ae36cebbf803d9347f92d10164642e2b40bc4a614bddc9258",
+      "render_sha256": "d4915e3eb4035a8236f722c4433102bd025f5e622a84e8ca9feecbaa3331e915",
+      "ids_sha256": "80f03696d903e4c4cf173c5c924c25dba94cb9bd9f761fc3c2045b3550e2967c"
+    },
+    {
+      "captured_turn": 3,
+      "variant": "read-edit",
+      "tools": 2,
+      "tokens": 2372,
+      "real_stock_input": 3497,
+      "captured_request_sha256": "86573b4346c8620ae36cebbf803d9347f92d10164642e2b40bc4a614bddc9258",
+      "render_sha256": "afeaebc472c85d2f6611d2cc71a6839377b9c8b941fe0580234350dd5f76a178",
+      "ids_sha256": "bce5c1e447b11d28d8b2751adb804e8bf6612f838c65f690e582e45d7697298f"
+    },
+    {
+      "captured_turn": 4,
+      "variant": "stock",
+      "tools": 10,
+      "tokens": 3690,
+      "real_stock_input": 3690,
+      "captured_request_sha256": "ab586b8682977d1446e4fbb5e55a52f228b940c5b48328dd4c2c68c4580fdf43",
+      "render_sha256": "c2e8f64e9411ca9f07fdecc665aea6779c9435e6729b7eafe224d8ea0719e637",
+      "ids_sha256": "cca233ff724507aadf2c9a2626f100236469884723a510e633119411f8034bc8"
+    },
+    {
+      "captured_turn": 4,
+      "variant": "read-edit",
+      "tools": 2,
+      "tokens": 2565,
+      "real_stock_input": 3690,
+      "captured_request_sha256": "ab586b8682977d1446e4fbb5e55a52f228b940c5b48328dd4c2c68c4580fdf43",
+      "render_sha256": "9f518888a9227574bc58a9314817636535140d7cbc4610f964b4b97e27595666",
+      "ids_sha256": "974e88c5f84626557e2a08f427cea50a2b61dbf713966008aa185301639961b5"
+    }
+  ],
+  "model_inference_this_replay": false,
+  "fresh_ide_save": null,
+  "time_saved_seconds": null
+}

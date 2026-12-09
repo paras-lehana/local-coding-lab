@@ -1,5 +1,7 @@
 # Local Coding Lab
 
+9 December 2026. Windows recorded a new 0x116 graphics timeout after the last Qwen4 CPU editor Job closed. Keep the 15 earlier stopping records and the four reviewed restart records. The fresh Param-1 CPU-only control closed cleanly. GPU recovery remains a separate qualification. The [current plan](docs/tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md) starts with the installed Qwen4 and a real saved edit, then compares context, effort, Flash, Tandem and compact models. [Incident review](reports/2026-12-09-post-lab-display-0x116.json)
+
 7 December 2026 evening stop. Windows rebooted at 21:06:48 IST with bugcheck
 0x133, and the crash debugger names `tap0901.sys`. The last owned lab Job
 closed and wrote its postflight at 19:17:13 IST. Keep all four new Windows

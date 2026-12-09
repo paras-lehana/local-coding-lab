@@ -1,5 +1,7 @@
 # 5 December 2026 experiment plan · Qwen4-35B-A3B versus Flash-Next
 
+**Current checkpoint, 9 December.** [Start here for measured standings, the next live edit, quant and engine trials](2026-12-09-research-and-resume.md).
+
 **Current handoff.** Start with the [owner-switch checkpoint and next-phase matrix](2026-12-06-next-phase.md). It overrides the older launch and queue states below. Qwen4 Q4_K_M is installed and remains the first model on resume.
 
 **6 December execution resumed.** The [storage, RAM and runtime checkpoint](2026-12-06-resume.md) records the exact Flash retirement and acquisition history. The [standalone result](qwen4-35b-q4.md) records the fully verified model and first replies.

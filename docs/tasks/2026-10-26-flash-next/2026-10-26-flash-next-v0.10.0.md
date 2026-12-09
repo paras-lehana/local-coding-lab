@@ -1,5 +1,7 @@
 # Qwen3.8-Flash-Next: refreshed quant and engine investigation
 
+**9 December · new engine and effort comparisons.** Tandem v0.5.3 planned a mapped 78 GiB IQ3_S pack for the 31 GiB WSL2 guest with experts on CPU and a VRAM cache. There is no local Tandem inference score. Compare an exact-routing baseline, then the model-specific 268 MiB learned loop, at equal target, effort and task budgets. The published 34% reasoning-token reduction accompanied only a 2.1% wall-time reduction. Measure saved code and instruction fidelity as well as time. [Host probe](../../../reports/2026-12-09-tandem-wsl-host-preflight.json) · [Adapter](https://huggingface.co/sliderforthewin/Looped-Qwen3.8-Flash-Next) · [Matched engine plan](../2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md#engine-comparison)
+
 10November daytime continuation: GPU diagnosis belongs to other agents; the
 owner has resumed model experiments. Preserve both historical stops below.
 Native0.1.59 DFlash2 preparation is complete, **inference unrun**: draft pack

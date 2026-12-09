@@ -1,5 +1,7 @@
 # What to try next
 
+**9 December 2026.** Use the [Qwen4-first experiment order](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md#run-order). It includes the real editor save, two-tool control, actual context ladder, Flash/Strata/Tandem comparison, Bonsai and Inkling. Earlier sequences below preserve their historical scope.
+
 This is a gated test sequence, not a promised winner. The first Qwen placement
 pair is [complete](../reports/2026-10-14-placement.md): the alternative improved
 generation speed but supplied one broken test. It is locally load-tested, not

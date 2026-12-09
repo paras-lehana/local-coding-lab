@@ -1,5 +1,7 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**9 December · next precision comparison.** The under-6-GB article compares PTQ1_0 to a custom Apple Inkling build. Our comparison will keep the task constant across Prism's 5.994 GB PTQ1_0, stock-compatible Q2_0 and supported PQ2_0. Freeze Unicode paths, nonfinite TTL, failed-read recovery and actual saved code. Fine-tuning merits a separate arm after a trainable base, runtime support and held-out defects are established. [Report and run order](2026-12-09-research-and-resume.md) · [Article ledger](../../../articles.md#9-december-2026--eleven-articles-on-local-coding)
+
 ## First executable coding result
 
 The 30-layer profile completed the frozen Python TTL/LRU question in **367.188 s**, with first visible code at **237.922 s** and native decode of **2.51 tok/s**. The original answer failed the source-only instruction because it included a Markdown fence. The unchanged inner Python reached **34/34** checks in Bubblewrap, including all thirty 180-operation traces. It purges expired entries before eviction and keeps each hit's original expiry. The frozen constructor checks cover zero or negative capacity and TTL. An additional isolated test confirmed that the constructor accepted NaN as a TTL and the resulting entry remained available after advancing the injected clock to 1,000,000. [Frozen grader result](../../../reports/2026-12-07-bonsai-2p5-ptq1-gpu30-ttl_lru512.json) · [NaN diagnostic](../../../reports/2026-12-07-bonsai-2p5-gpu30-ttl-nan-diagnostic.json)

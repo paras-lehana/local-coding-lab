@@ -1,5 +1,54 @@
 # Prompt log — Local Coding Lab
 
+**9 December · review ten attached articles and one inline Strata article, update the plan, rank by metric and resume.** The owner asked about Qwen4 hosting, Inkling, Flash's loop adapter, Tandem, Bonsai packing and the December shortlist. Recorded each source, tested two engine plans and measured the cost of tools in Continue's real Qwen4 prompts. [Article-by-article findings](../articles.md#9-december-2026--eleven-articles-on-local-coding) · [Results and next tests](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)
+
+#### A. Business summary
+
+Reviewed all eleven articles and ranked the measured deployments for coding with linked rules. Qwen4 leads source accuracy, Qwen3.5-9B is the quicker alternative, and Flint has the best broad implementation result among these candidates. The actual saved edit and changed-rule check remain open.
+
+#### B. Technical summary
+
+Reused the pinned Qwen4 template and vocabulary against the original Continue HTTP requests. Ten tools versus two measured 3,497/2,372 tokens and 3,690/2,565 tokens. Registered those replays separately from four real wire requests. Reran Param-1 on CPU after reviewing the graphics timeout. Pinned Tandem v0.5.3, checked plans for two models in the real WSL guest and passed fourteen selected launcher tests. The canonical append preserves all previous seals and adds 43 rows. [Receipts and ranking](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md) · [Updated matrix](experiment-matrix.md)
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Summarize each supplied blog, including inline Strata | Done | [Eleven rows](../articles.md#9-december-2026--eleven-articles-on-local-coding) |
+| Qwen4 hosting, architecture, precision, effort and the 435B name | Done | Four Qwen4 sources plus the ambiguously titled article refer to the installed 35B model. Ranked local results and added MTP depth two. |
+| Inkling variants and smaller models | Research done, execution pending | Verified Windows IQ4_NL pin, size and newer runtime source support. Added LFM3 and Bolt E4B to follow-up. |
+| Transferable thinking trick and Strata | Done for research | Separate effort/cap, model-specific learned loops, speculative decoding and conversation snapshots. |
+| Try Tandem and compare | Partial | Two local planner runs and fourteen launcher checks. Same-GGUF timed comparison awaits a patched server and a qualified GPU profile. |
+| Bonsai measurements and fine-tuning | Partial | Existing behavior, literal and file results linked. Variants and held-out criteria specified. Training has no measured benefit yet. |
+| Publish current status, ranking, outstanding tests and interpretation | Done | 38/55 observed checkpoints, 1,351 configurations, 1,203 sealed attempts, no complete expanded checklists. |
+
+#### D. Additional findings
+
+Windows reported a new 0x116 graphics timeout after the previous owned Qwen4 experiment closed. No causal attribution to that model. Param-1 again returned the exact Hindi filename and missed the exact greeting.
+
+#### E. Pending
+
+First run an actual saved edit and changed-rule reread in the two editor configurations, then 4K/6K actual-input retrieval, matched Qwen4/Flash engine comparisons and higher-precision/compact challengers. The review records current RAM, disk and guest toolchain limits.
+
+#### F. Recommendation
+
+Prioritize the fastest route to a correctly saved edit with accurate citations. Preserve search in open-ended tasks. Benchmarks for matched time to first visible text and time to correct save decide whether a shorter tool list, extra reasoning or a different engine deserves the default slot.
+
+#### G. Manager copy block
+
+```text
+Local Coding Lab — December 9 research update
+
+What's done
+- Reviewed eleven new articles against measurements from the test computer. Thirty-eight of the 55 candidate models have produced a local reply.
+- Qwen4 recovered every fact and cited every source in the six-file test. A smaller Qwen took under six minutes and missed one citation. Flint passed eleven of twelve programming tasks.
+- Keeping just the tools needed to read and edit files cut the first editing request by 32%. The effect on the time to a correct save still needs a live test.
+
+Suggested next steps
+- Verify that Qwen4 saves the correct change and follows an instruction updated mid-conversation.
+- Compare alternative engines on identical files and questions before changing the default.
+```
+
 **8 December · mark the resume point and plan Qwen4 first before the operator-model switch.** Reviewed the supplied Bonsai 2.5 article and hardware guide with its four charts, and checked the Qwen and PrismML release records. Reused the installed Q4 choice, pinned the next editor/context checks and kept a matched Flash-Next and Bonsai comparison in the queue. Closed the previous owned CPU scope after an exact source read and archived its partial edit turn. New model downloads and launches were deferred at the requested switch. [Plan](tasks/2026-12-05-qwen4-35b-plan/2026-12-08-owner-switch-plan.md) · [Article decisions](../articles.md#8-december--decisions-for-the-rtx-3080) · [Closed run](../reports/2026-12-08-qwen4-35b-q4-8k-cpu-live-continue.json)
 
 **8 December · continue using the same Qwen4 Q4 weights on CPU.** The separate 2K CPU profile delivers the exact greeting in 3.563 s with thinking off and 9.171 s at high effort. The first renderer error occurred before dispatch and is preserved. Opened a distinct owned VS Code profile for the 8K CPU replay of the original instruction and edit tasks. [Native CPU report](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md#same-q4-weights-on-cpu)

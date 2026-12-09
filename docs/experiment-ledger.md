@@ -1,5 +1,7 @@
 # Experiment coverage ledger
 
+The [9 December tables](../reports/2026-12-09-experiment-tables-research-and-editor-v1/index.md) contain 1,351 rows and 304 columns. Offline token measurements and live model requests have separate entries. The [current plan](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md) identifies which missing checks affect deployment.
+
 `campaign.py` tracks which model/configuration/metric combinations were planned,
 tried, reviewed and reported. It does not execute experiments, grade answers,
 download weights, retire files or choose a production model. The existing

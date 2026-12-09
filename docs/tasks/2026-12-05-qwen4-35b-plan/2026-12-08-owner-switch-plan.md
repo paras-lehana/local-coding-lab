@@ -1,5 +1,7 @@
 # Qwen4 first · 8 December owner-switch plan
 
+**9 December resume.** Use the [updated priority order](2026-12-09-research-and-resume.md#run-order) and [Tandem comparison](2026-12-09-research-and-resume.md#engine-comparison). The two-tool replay saves 1,125 tokens at both measured turns. The saved edit and freshness check are still the next live Qwen4 experiment.
+
 This is the resume entry point for the [Nov 10 campaign](../2026-11-10-plan/2026-11-10-plan-v0.12.1.md). Start with the Qwen4 weights already on E. Keep the rest of the 50-model campaign and every unfinished configuration in the [ledger](../../experiment-matrix.md).
 
 ## Stop and start here
