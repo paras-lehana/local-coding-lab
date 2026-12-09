@@ -1,0 +1,449 @@
+{
+  "date": "10 December 2026",
+  "scope": "Upstream source and bounded official CPU package metadata. No new engine binary loaded.",
+  "observed_windows_nightly": {
+    "html_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13129",
+    "tag_name": "b13129",
+    "target_commitish": "79fb307792c43ed312ca512b27d16d77305c3a5f",
+    "published_at": "2026-12-09T21:51:03Z",
+    "prerelease": true
+  },
+  "observed_numbered_stable_release": {
+    "html_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+    "tag_name": "v1.1.1",
+    "target_commitish": "1579b02545274244eb159d204218d8dfab37baf0",
+    "published_at": "2026-12-04T08:21:49Z",
+    "prerelease": false,
+    "windows": []
+  },
+  "exact_source_compare": {
+    "url": "https://github.com/ggml-org/llama.cpp/compare/fac2b1567e5ad734819fb2d30287d7e64721255d...79fb307792c43ed312ca512b27d16d77305c3a5f",
+    "status": "ahead",
+    "ahead_by": 113,
+    "behind_by": 0,
+    "commits": 113,
+    "selected_commit_subjects": [
+      {
+        "sha": "7c710194f31192e67dd57d853e88563ed90c9f0b",
+        "message": "ui: stop the microphone warm-up from prompting in Safari (#33805)",
+        "link": "https://github.com/ggml-org/llama.cpp/commit/7c710194f31192e67dd57d853e88563ed90c9f0b"
+      },
+      {
+        "sha": "c8abb2d842ab729f9a5fb819f6348fd0d62518ef",
+        "message": "metal : fix FA kv_rows extra buffer sizing for quantized KV (#33887)",
+        "link": "https://github.com/ggml-org/llama.cpp/commit/c8abb2d842ab729f9a5fb819f6348fd0d62518ef"
+      },
+      {
+        "sha": "a8fd0643e0cb8055f97a0136e67e259b024606d8",
+        "message": "cuda : fuse 3-op SIGMOID -> SCALE -> DSV4_HC_POST for qwen4exp (#33707)",
+        "link": "https://github.com/ggml-org/llama.cpp/commit/a8fd0643e0cb8055f97a0136e67e259b024606d8"
+      },
+      {
+        "sha": "90a6562cd4bdf1b920af4e129f37ca3ef0347684",
+        "message": "Pin host experts when MOE cache is enabled with -lm auto (#33612)",
+        "link": "https://github.com/ggml-org/llama.cpp/commit/90a6562cd4bdf1b920af4e129f37ca3ef0347684"
+      },
+      {
+        "sha": "05446fd8bd13905421743c10e7311f5915ca9501",
+        "message": "metal : skip FA F16 dequant scratch for non-quantized KV (#33915)",
+        "link": "https://github.com/ggml-org/llama.cpp/commit/05446fd8bd13905421743c10e7311f5915ca9501"
+      },
+      {
+        "sha": "b40e0def70e260e59b1e065c9877db04197a2b08",
+        "message": "server : clear the prompt of slots aborted by a failed decode (#33777)",
+        "link": "https://github.com/ggml-org/llama.cpp/commit/b40e0def70e260e59b1e065c9877db04197a2b08"
+      },
+      {
+        "sha": "c0bdc415ba4e845d6d26dc952148a2be50bd4201",
+        "message": "metal : enable sparse FA path for F8_E4M3 KV cache (#33990)",
+        "link": "https://github.com/ggml-org/llama.cpp/commit/c0bdc415ba4e845d6d26dc952148a2be50bd4201"
+      },
+      {
+        "sha": "d0be57c5e3e89f9a05091ad3f859e2dd32e637aa",
+        "message": "metal : skip FA F16 KV scratch on the sparse path (#33978)",
+        "link": "https://github.com/ggml-org/llama.cpp/commit/d0be57c5e3e89f9a05091ad3f859e2dd32e637aa"
+      },
+      {
+        "sha": "553923ee5c23e89fcb91efe21be851d75e4bb08f",
+        "message": "metal : support kv_rows for F8_E4M3 FLASH_ATTN_EXT (#34025)",
+        "link": "https://github.com/ggml-org/llama.cpp/commit/553923ee5c23e89fcb91efe21be851d75e4bb08f"
+      },
+      {
+        "sha": "882eca0e008e73a3f475e86416c10d59c6c0ca90",
+        "message": "server: thin out old context checkpoints by the min-step spacing (#34101)",
+        "link": "https://github.com/ggml-org/llama.cpp/commit/882eca0e008e73a3f475e86416c10d59c6c0ca90"
+      },
+      {
+        "sha": "e58e016242d9ce64ccd35574422a1fb07a62697e",
+        "message": "llama: allow using moe cache with direct io (#34038)",
+        "link": "https://github.com/ggml-org/llama.cpp/commit/e58e016242d9ce64ccd35574422a1fb07a62697e"
+      },
+      {
+        "sha": "218c576c89c83293a58d2d6169a93c0ec39c8b1a",
+        "message": "model : fix fused QKV support in qwen4exp (#33853)",
+        "link": "https://github.com/ggml-org/llama.cpp/commit/218c576c89c83293a58d2d6169a93c0ec39c8b1a"
+      },
+      {
+        "sha": "0a59041a37667478c8dd35f5b37ed264455372ef",
+        "message": "server : normalize single Anthropic text blocks for prompt caching (#33948)",
+        "link": "https://github.com/ggml-org/llama.cpp/commit/0a59041a37667478c8dd35f5b37ed264455372ef"
+      },
+      {
+        "sha": "afb813765367168bd58e193e25adef67044ba560",
+        "message": "vulkan : fuse qwen4exp's SIGMOID -> SCALE -> hc_post chain again (#33710)",
+        "link": "https://github.com/ggml-org/llama.cpp/commit/afb813765367168bd58e193e25adef67044ba560"
+      }
+    ]
+  },
+  "cpu_archive_directory": {
+    "archive": {
+      "name": "llama-b13129-bin-win-cpu-x64.zip",
+      "size": 25668123,
+      "digest": "sha256:22f1768f6d1f953c61e1431db38609eef55cd9a8e5c1485d960ca81c01a523dc",
+      "browser_download_url": "https://github.com/ggml-org/llama.cpp/releases/download/b13129/llama-b13129-bin-win-cpu-x64.zip"
+    },
+    "http_content_range": "bytes 25602566-25668122/25668123",
+    "range_sha256": "ea81938754fe5f22ce8063281bca2f763cf7ef79cc7b243ebc69ab6b49d2794b",
+    "members": [
+      {
+        "path": "ggml-base.dll",
+        "compressed_bytes": 329389,
+        "uncompressed_bytes": 856064
+      },
+      {
+        "path": "ggml-cpu-alderlake.dll",
+        "compressed_bytes": 555174,
+        "uncompressed_bytes": 1511936
+      },
+      {
+        "path": "ggml-cpu-cannonlake.dll",
+        "compressed_bytes": 623525,
+        "uncompressed_bytes": 1747456
+      },
+      {
+        "path": "ggml-cpu-cascadelake.dll",
+        "compressed_bytes": 613614,
+        "uncompressed_bytes": 1716736
+      },
+      {
+        "path": "ggml-cpu-cooperlake.dll",
+        "compressed_bytes": 616690,
+        "uncompressed_bytes": 1725952
+      },
+      {
+        "path": "ggml-cpu-haswell.dll",
+        "compressed_bytes": 557568,
+        "uncompressed_bytes": 1518080
+      },
+      {
+        "path": "ggml-cpu-icelake.dll",
+        "compressed_bytes": 618291,
+        "uncompressed_bytes": 1724928
+      },
+      {
+        "path": "ggml-cpu-ivybridge.dll",
+        "compressed_bytes": 486753,
+        "uncompressed_bytes": 1383936
+      },
+      {
+        "path": "ggml-cpu-piledriver.dll",
+        "compressed_bytes": 485484,
+        "uncompressed_bytes": 1378816
+      },
+      {
+        "path": "ggml-cpu-sandybridge.dll",
+        "compressed_bytes": 481411,
+        "uncompressed_bytes": 1355264
+      },
+      {
+        "path": "ggml-cpu-sapphirerapids.dll",
+        "compressed_bytes": 701423,
+        "uncompressed_bytes": 2003968
+      },
+      {
+        "path": "ggml-cpu-skylakex.dll",
+        "compressed_bytes": 619338,
+        "uncompressed_bytes": 1738752
+      },
+      {
+        "path": "ggml-cpu-sse42.dll",
+        "compressed_bytes": 364183,
+        "uncompressed_bytes": 977408
+      },
+      {
+        "path": "ggml-cpu-x64.dll",
+        "compressed_bytes": 356860,
+        "uncompressed_bytes": 970240
+      },
+      {
+        "path": "ggml-cpu-zen4.dll",
+        "compressed_bytes": 621125,
+        "uncompressed_bytes": 1734144
+      },
+      {
+        "path": "ggml-rpc-server.exe",
+        "compressed_bytes": 50201,
+        "uncompressed_bytes": 121344
+      },
+      {
+        "path": "ggml-rpc.dll",
+        "compressed_bytes": 95709,
+        "uncompressed_bytes": 250368
+      },
+      {
+        "path": "ggml.dll",
+        "compressed_bytes": 30583,
+        "uncompressed_bytes": 78848
+      },
+      {
+        "path": "libomp.dll",
+        "compressed_bytes": 376056,
+        "uncompressed_bytes": 856064
+      },
+      {
+        "path": "LICENSE-LLVM-OpenMP",
+        "compressed_bytes": 5804,
+        "uncompressed_bytes": 19741
+      },
+      {
+        "path": "llama-batched-bench-impl.dll",
+        "compressed_bytes": 20521,
+        "uncompressed_bytes": 62976
+      },
+      {
+        "path": "llama-batched-bench.exe",
+        "compressed_bytes": 3746,
+        "uncompressed_bytes": 10240
+      },
+      {
+        "path": "llama-bench-impl.dll",
+        "compressed_bytes": 128953,
+        "uncompressed_bytes": 408576
+      },
+      {
+        "path": "llama-bench.exe",
+        "compressed_bytes": 3731,
+        "uncompressed_bytes": 9728
+      },
+      {
+        "path": "llama-cli-impl.dll",
+        "compressed_bytes": 1330914,
+        "uncompressed_bytes": 3459072
+      },
+      {
+        "path": "llama-cli.exe",
+        "compressed_bytes": 3729,
+        "uncompressed_bytes": 9728
+      },
+      {
+        "path": "llama-common.dll",
+        "compressed_bytes": 2848602,
+        "uncompressed_bytes": 8871424
+      },
+      {
+        "path": "llama-completion-impl.dll",
+        "compressed_bytes": 47753,
+        "uncompressed_bytes": 142848
+      },
+      {
+        "path": "llama-completion.exe",
+        "compressed_bytes": 3735,
+        "uncompressed_bytes": 10240
+      },
+      {
+        "path": "llama-connect.exe",
+        "compressed_bytes": 4308651,
+        "uncompressed_bytes": 11804160
+      },
+      {
+        "path": "llama-fit-params-impl.dll",
+        "compressed_bytes": 16837,
+        "uncompressed_bytes": 48640
+      },
+      {
+        "path": "llama-fit-params.exe",
+        "compressed_bytes": 3741,
+        "uncompressed_bytes": 10240
+      },
+      {
+        "path": "llama-gemma3-cli.exe",
+        "compressed_bytes": 9209,
+        "uncompressed_bytes": 27648
+      },
+      {
+        "path": "llama-gguf-split.exe",
+        "compressed_bytes": 24249,
+        "uncompressed_bytes": 61952
+      },
+      {
+        "path": "llama-imatrix.exe",
+        "compressed_bytes": 98287,
+        "uncompressed_bytes": 256512
+      },
+      {
+        "path": "llama-llava-cli.exe",
+        "compressed_bytes": 9209,
+        "uncompressed_bytes": 27648
+      },
+      {
+        "path": "llama-minicpmv-cli.exe",
+        "compressed_bytes": 9209,
+        "uncompressed_bytes": 27648
+      },
+      {
+        "path": "llama-mtmd-cli.exe",
+        "compressed_bytes": 34540,
+        "uncompressed_bytes": 98304
+      },
+      {
+        "path": "llama-mtmd-debug.exe",
+        "compressed_bytes": 20793,
+        "uncompressed_bytes": 57344
+      },
+      {
+        "path": "llama-perplexity-impl.dll",
+        "compressed_bytes": 74081,
+        "uncompressed_bytes": 198656
+      },
+      {
+        "path": "llama-perplexity.exe",
+        "compressed_bytes": 3739,
+        "uncompressed_bytes": 10240
+      },
+      {
+        "path": "llama-quantize-impl.dll",
+        "compressed_bytes": 57156,
+        "uncompressed_bytes": 166912
+      },
+      {
+        "path": "llama-quantize.exe",
+        "compressed_bytes": 3737,
+        "uncompressed_bytes": 10240
+      },
+      {
+        "path": "llama-qwen2vl-cli.exe",
+        "compressed_bytes": 9209,
+        "uncompressed_bytes": 27648
+      },
+      {
+        "path": "llama-results.exe",
+        "compressed_bytes": 17458,
+        "uncompressed_bytes": 48128
+      },
+      {
+        "path": "llama-server-impl.dll",
+        "compressed_bytes": 5289105,
+        "uncompressed_bytes": 10205184
+      },
+      {
+        "path": "llama-server.exe",
+        "compressed_bytes": 3734,
+        "uncompressed_bytes": 10240
+      },
+      {
+        "path": "llama-tokenize.exe",
+        "compressed_bytes": 23054,
+        "uncompressed_bytes": 60416
+      },
+      {
+        "path": "llama-tts.exe",
+        "compressed_bytes": 17813,
+        "uncompressed_bytes": 49664
+      },
+      {
+        "path": "llama.dll",
+        "compressed_bytes": 1581385,
+        "uncompressed_bytes": 4335616
+      },
+      {
+        "path": "llama.exe",
+        "compressed_bytes": 34304,
+        "uncompressed_bytes": 105984
+      },
+      {
+        "path": "mtmd.dll",
+        "compressed_bytes": 1029962,
+        "uncompressed_bytes": 3096064
+      }
+    ],
+    "uncompressed_size_from_central_directory": 67399965,
+    "full_archive_sha256_verified": false,
+    "installed": false
+  },
+  "same_name_flags_and_tensor_registrations": {
+    "local_qwen": {
+      "sha256": "5a7b41cc694ac1f5af1798f91f363c53f60e5a2d68e00552b107f19257a4a2a9",
+      "tensor_or_graph_definition_line_numbers": [
+        184,
+        324,
+        327,
+        328,
+        330,
+        331,
+        332,
+        333,
+        601,
+        652
+      ]
+    },
+    "reference_qwen": {
+      "sha256": "5a7b41cc694ac1f5af1798f91f363c53f60e5a2d68e00552b107f19257a4a2a9",
+      "tensor_or_graph_definition_line_numbers": [
+        184,
+        324,
+        327,
+        328,
+        330,
+        331,
+        332,
+        333,
+        601,
+        652
+      ]
+    },
+    "next_qwen": {
+      "sha256": "c0fef68feb710cf97b73ce33e7637309ddff47f0d74853389b277a9d075b7ee6",
+      "tensor_or_graph_definition_line_numbers": [
+        184,
+        324,
+        327,
+        328,
+        330,
+        331,
+        332,
+        333,
+        601,
+        652
+      ]
+    }
+  },
+  "current_cpu_model_control": {
+    "base_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+    "report": "reports/2026-12-10-qwen4-q4-cpu16k-occupied-cold.json",
+    "native_checkpoint_count": 0,
+    "previous_16k_cache_reservation": {
+      "attention_kv_mib": 170.0,
+      "sparse_index_k_mib": 42.5,
+      "recurrent_state_mib": 63.09,
+      "compute_buffer_mib": 14.47
+    },
+    "context_slot_tokens": 16384
+  },
+  "storage": {
+    "free_snapshot_bytes": 15493365760,
+    "existing_reserve_bytes": 13421772800,
+    "archive_and_all_members_bytes": 93068088
+  },
+  "plan": [
+    "Side-stage the full verified CPU archive after the owned native chain. Bind a new directory, verify AMD64 PE imports and selected CPU backend roots, and read the real model-free option list. Preserve the older runtime.",
+    "Use no drafter and the unchanged Qwen4 Q4 weights first. Test the same read-only source task with q8_0 cache and one slot. Confirm actual serialized input and the native output before changing any memory or spec controls.",
+    "Replay the four-message 6236-token fixture and exact third-user edit at matched checkpoint count and spacing. The new retention rule keeps more recent states and thins older ones. Test prompt RAM cache separately and measure the available RAM and saved states for both cases.",
+    "On the same build use no draft as the control. Only call the embedded MTP arm active after the native log shows the actual head and proposed and accepted tokens. Mark the difference between existing weights and the updated separate head. Keep active GPU recovery outside this CPU comparison.",
+    "Keep the upstream expert-cache and CUDA graph changes in their own comparison with matched placements, and use the retained native editor source captures for the final acceptance test."
+  ],
+  "limitations": [
+    "Archive directory and bytes are publisher metadata. Full file hash and runtime PE closure have not been verified.",
+    "An issue describing a different build and weights does not establish a performance difference on this machine.",
+    "The current b13016 checkout already contains a draft-mtp option and Qwen4 NextN tensor declarations. Those named options do not demonstrate active draft inference."
+  ]
+}

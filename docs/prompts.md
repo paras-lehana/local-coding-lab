@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · check the upstream checkpoint retention change.** Pin b13129 and the source merge. Compare the raw four-message fixture and middle edit with the same model bytes, input, cache budget, thread count and working-set ceiling. Confirm mmap prefetch and other runtime behavior separately before crediting a version-level improvement. [Archive and matched test conditions](../reports/2026-12-10-llamacpp-b13129-checkpoint-upgrade-preflight.json)
+
 **10 December · check whether tighter storage can advance the remaining model roster.** Verified full weight sets at pinned converter revisions and separated drafters, importance matrices and projectors. Keep IQ2 results as distinct conditions and rerun the frozen source tests at Q4 when the complete set fits. [Candidate evidence](../reports/2026-12-10-roster-lower-quant-transfer-options.json)
 
 **10 December · plan the new Strata draft comparison.** Bound the Windows release artifacts and separated Compact's trunk, lookup table and optional drafts. First test an exact matching target without drafts. Pair current MTP and DFlash2 with the same target, context, sampling, routing and source workload, then compare accuracy and end-to-end time. [Pinned comparison design](../reports/2026-12-10-strata-029-qwen4-baseline-preflight.json)

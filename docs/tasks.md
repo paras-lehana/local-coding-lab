@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · prepare the new llama.cpp Windows CPU comparison.** The pinned b13129 archive directory lists 52 files and 67.40 MB of expanded content. The new checkpoint policy retains recent states and thins older ones. The planned distinct CPU install keeps the running b13016 control available and waits for the owned queue. [Package and source checks](../reports/2026-12-10-llamacpp-b13129-checkpoint-upgrade-preflight.json)
+
 **10 December · find smaller transfer options for eight waiting checkpoints.** Devstral, Mistral Small and Magistral each list a complete 6.29 GiB IQ2_XXS option. The official Sarvam-30B listing still requires its 18.23 GiB split Q4 set, and the pinned portable Inkling model starts at 16.42 GiB. The smaller files can qualify a checkpoint when Q4 cannot fit, with full-code scores tied to the tested quant. [Complete shard sets, exact hashes and helper files](../reports/2026-12-10-roster-lower-quant-transfer-options.json)
 
 **10 December · pin the new Windows Strata release and complete Qwen4 packs.** The v0.2.29 release includes an engine 0.1.77 CUDA package for Windows, a newer MTP option and opt-in DFlash2. The RTX 3080 is compute capability 8.6. Compact with its Q4 table requires 33.93 GiB free before runtime staging, about 19.50 GiB above the observed snapshot. [Runtime hashes and complete model budgets](../reports/2026-12-10-strata-029-qwen4-baseline-preflight.json)
