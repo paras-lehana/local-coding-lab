@@ -1,5 +1,7 @@
 # DeepSeek-R1-Distill-Qwen-14B Q4_K_M on Windows
 
+A separate owned retry is queued for the exact multi-file prompt and the Hindi literal. It selects an admitted 6.5 to 8.5 GiB working-set ceiling and measures the original literal, a cue at the same 256-token budget, 64 and zero-token cue variants, and an uncapped control at that ceiling. The operating-system, commit and guarded-stop limits are preserved. Keep the resulting performance arm distinct from the earlier 8 and 8.5 GiB admission refusals.
+
 ## 10 December isolated grading
 
 The original SQLite and TypeScript replies failed the strict source format. The exact selected SQLite query scored **0/20** and the unchanged fenced TypeScript scored **6/26** using TypeScript **5.9.3**. Both reached all frozen checks. The multi-file and TTL/LRU deadlines remain separate incomplete requests. The native Hindi-budget and higher-residency multi-file retries await fresh RAM admission with the current desktop apps open. [Frozen selections and grades](../../../reports/2026-12-10-three-model-isolated-coding-grades.json)
