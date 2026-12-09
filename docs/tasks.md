@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**10 December · prepare a mid-conversation cache test.** Split the verified source text across four user turns without changing any supplied file bytes. The offline b13016 render uses 6,236 tokens, and the changed rule first differs at token 3,027. Queued a matched comparison of two checkpoint capacities and two spacing values. [Exact fixture and source evidence](../reports/2026-12-10-qwen4-checkpoint-spacing-multi-turn-preflight.json)
+
+**10 December · verify prompt reuse at 6K and prepare LFM3 coding.** The exact Qwen4 repeat reused 6,140 tokens and returned the byte-identical cold answer in 74.078 s. All facts and source mappings passed in both. LFM3's twelve frozen coding questions and three matched thinking-on controls are queued behind the Bolt disposition. [6K evidence](../reports/2026-12-10-qwen4-q4-cpu-6k-checkpoint2-repeat.json)
+
 **10 December · queue the Bolt E4B text transfer and first CPU qualification.** Two inactive, previously reported Q4 artifacts provide 4.31 GB of candidate space. Both recovery endpoints returned the exact pinned GGUF signature and size. The worker waits for the prior queue, verifies ownership and full local hashes, and retires only the smallest eligible set required for the existing reserve. [Exact rotation review](../reports/2026-12-10-bolt-exact-retirement-candidate-review.json)
 
 **10 December · close the Qwen4 4K checkpoint cohort.** All four requests completed. The middle edit discarded the two old checkpoints, reprocessed the full input and recovered the changed rule with 7/7 facts and 6/6 source mappings. The omitted source returned exact `UNKNOWN`. The 6K checkpoint cohort followed the clean handoff. [Four closed requests](../reports/2026-12-10-qwen4-q4-cpu-checkpoint2-4096-closed.json)

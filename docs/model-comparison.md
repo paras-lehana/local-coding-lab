@@ -1,5 +1,7 @@
 # Current model comparison
 
+**10 December · Qwen4 6K checkpoint repeat.** At **6,144 input tokens**, the unchanged repeat used **6,140** retained tokens and processed four in **1.010 s** of native prefill. Its **74.078 s** wire reply was byte-identical to the new cold response, with **7/7 facts and 6/6 source mappings**. The prior zero-checkpoint repeat took **754.80 s**. The 6K edit and omission remain in progress. [Measured comparison](../reports/2026-12-10-qwen4-q4-cpu-6k-checkpoint2-repeat.json)
+
 **10 December · Qwen4 fresh-rule and omission checks with checkpoints.** The changed-middle request reprocessed all **4,066** tokens and scored **7/7 facts and 6/6 source mappings**, with the new rule present, in **501.81 s**. The omitted source returned exact `UNKNOWN` in **26.25 s**. The unchanged repeat was the fast arm. Both middle checkpoints invalidated as expected and the Job closed cleanly. [Completed comparison](../reports/2026-12-10-qwen4-q4-cpu-checkpoint2-4096-closed.json)
 
 **10 December · Qwen4 CPU prompt checkpoints.** In the same 8K slot, the two-checkpoint arm reused **4,062 of 4,066** tokens on the repeated rule question. Prefill took **1.415 s**, compared with **526.423 s** in the prior zero-checkpoint control. The repeat took **115.235 s** on the wire, with **7/7 facts and 6/6 source mappings**. One restored snapshot was **63.094 MiB**. The changed-middle and omitted-source cases remain part of the live comparison. [Exact matched repeat](../reports/2026-12-10-qwen4-q4-cpu-4k-checkpoint2-repeat.json)

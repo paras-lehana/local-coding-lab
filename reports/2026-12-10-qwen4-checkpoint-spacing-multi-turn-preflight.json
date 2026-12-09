@@ -1,0 +1,75 @@
+{
+  "schema": "qwen4-checkpoint-spacing-multi-turn-vocabulary-preflight-v1",
+  "source_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "source_sha256": {
+    "common/common.h": "8aa4024ab599c29ee4b0828f0ae58088dc489bb64bdb13ad0135c8689054dee5",
+    "common/arg.cpp": "288c28c729fb2ebe0c103778a32affa3ad39863af7b030cfb34d1b3c94841773",
+    "tools/server/server-context.cpp": "01392468926e7975e2cbc7fc484918e797de715d279b0b8ce7cbf7a35ecd9459"
+  },
+  "renderer_pin": "b79abcea2c96d911356c5264990205e65cd51f87bf5ac91d280a7dba7fdeb877",
+  "template_pin": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+  "tokenizer_pin": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+  "rows": {
+    "cold": {
+      "source_request_sha256": "a0c441e75061a92365d868a8a262a884eb1651043aabd05397f955d9560c45eb",
+      "exact_partition_sha256": [
+        "6d83bc85d47230b64454e309d72ef51fe0237b4974bb9cdb7e0240c4441bd1ca",
+        "e94637b41342c795fdcea08cfb5d9e698ac9a857247ba9bba162675dd5a3fd3d",
+        "f96827822d5b371bd83e9f49a27225b2da53574b6765c44820c64650c1b889b6",
+        "76bb733c94cdbe78823914e74000781fe3fa67bbf32804ab87c4c16a41214482"
+      ],
+      "serialized_messages_sha256": "f4b2c8394bad5b5306e8638e2d039048c3249cf5d21c7099ee54aae8826acfa3",
+      "render_sha256": "5321c6d0b6ced413252eb0e43965237cee3a8c2dde59770c0c4bc5042fef9181",
+      "actual_offline_prompt_tokens": 6236,
+      "user_message_start_tokens": [
+        13,
+        1679,
+        3009,
+        4378
+      ]
+    },
+    "middle-edit": {
+      "source_request_sha256": "f1aa4e66f1916c72ac3be1895ea0bc4160266851e0f789132dbe1905c39eca14",
+      "exact_partition_sha256": [
+        "6d83bc85d47230b64454e309d72ef51fe0237b4974bb9cdb7e0240c4441bd1ca",
+        "e94637b41342c795fdcea08cfb5d9e698ac9a857247ba9bba162675dd5a3fd3d",
+        "395d190b70877e8fbf03165a82ecd605ebc07bc545b5fbe230a2518c7243a453",
+        "76bb733c94cdbe78823914e74000781fe3fa67bbf32804ab87c4c16a41214482"
+      ],
+      "serialized_messages_sha256": "97c2bc2c72d45ef75c858dd9b597bf5d7bceae5afe0d9856382b398e3be1f19b",
+      "render_sha256": "0aaa7d3ca5d2a5cb1543f692413cff9c753c3ac2e27862f49c46b6caaa24dee4",
+      "actual_offline_prompt_tokens": 6236,
+      "user_message_start_tokens": [
+        13,
+        1679,
+        3009,
+        4378
+      ]
+    }
+  },
+  "first_changed_user_segment_ordinal": 3,
+  "cold_and_edit_common_prefix_tokens": 3027,
+  "arms": [
+    {
+      "checkpoints": 2,
+      "minimum_spacing_tokens": 8192
+    },
+    {
+      "checkpoints": 2,
+      "minimum_spacing_tokens": 1024
+    },
+    {
+      "checkpoints": 4,
+      "minimum_spacing_tokens": 8192
+    },
+    {
+      "checkpoints": 4,
+      "minimum_spacing_tokens": 1024
+    }
+  ],
+  "slot_tokens": 8192,
+  "reserved_output_tokens": 1024,
+  "native_inference_started": false,
+  "native_checkpoint_behavior_measured": false,
+  "hypothesis": "Preserving more complete, earlier user-turn snapshots can reclaim a prefix after a middle edit. Lowering minimum spacing cannot add arbitrary checkpoints inside one indivisible user message. Compare unchanged repeat, edited source and omission with the same serialized role history before changing runtime settings."
+}

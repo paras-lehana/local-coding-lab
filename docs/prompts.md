@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**10 December · turn the checkpoint finding into a test for longer chats.** Bound the multi-turn source partitions, role boundaries and edit token before queueing the four native cache variants. [Vocabulary-only preflight](../reports/2026-12-10-qwen4-checkpoint-spacing-multi-turn-preflight.json)
+
+**10 December · check the next occupied-context tier.** Compared Qwen4's unchanged 6,144-token request, read the actual restored token count and verified the correct final. Reused the original frozen questions for the planned LFM3 code checks. [Measured 6K repeat](../reports/2026-12-10-qwen4-q4-cpu-6k-checkpoint2-repeat.json)
+
 **10 December · prepare the next exact model rotation without interrupting the live checkpoint arm.** Verified recoverability and local path identity for Phi-4 Mini and Param-1 Q4. Queued the space-checked Bolt transfer and 2K text qualification. [Storage and restore evidence](../reports/2026-12-10-bolt-exact-retirement-candidate-review.json)
 
 **10 December · check fresh and absent source after prompt reuse.** Matched all four actual requests to the zero-checkpoint control and independently rescored the captured finals. The changed rule and omission passed. [Closed native comparison](../reports/2026-12-10-qwen4-q4-cpu-checkpoint2-4096-closed.json)

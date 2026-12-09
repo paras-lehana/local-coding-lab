@@ -1,0 +1,221 @@
+{
+  "schema": "qwen4-q4-two-checkpoint-occupied-cold-repeat-v1",
+  "actual_input_tier": 6144,
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "context_slot_tokens": 8192,
+  "cpu_working_set_cap_gib": 4,
+  "cpu_cache_types": [
+    "q8_0",
+    "q8_0"
+  ],
+  "only_native_argument_change": "--ctx-checkpoints 0 to 2",
+  "previous_control_path": "reports/2026-12-09-qwen4-q4-cpu8k-occupied-6144-closed.json",
+  "previous_control_sha256": "b09f9b7bca7ba104988efeb0212481f60117c6ec3d139425284df79eccdf1a62",
+  "prior_control": {
+    "cold": {
+      "actual_input_tokens": 6144,
+      "reused_input_tokens": 0,
+      "native_prefill_seconds": 694.162805,
+      "whole_case_seconds": 787.0930000000008,
+      "grade": {
+        "strict_json": true,
+        "strict_schema": true,
+        "facts7": 7,
+        "facts_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "source_mappings6": 6,
+        "source_mappings_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true
+        },
+        "middle_refresh": null
+      }
+    },
+    "repeat": {
+      "actual_input_tokens": 6144,
+      "reused_input_tokens": 0,
+      "native_prefill_seconds": 653.684437,
+      "whole_case_seconds": 754.7969999999987,
+      "grade": {
+        "strict_json": true,
+        "strict_schema": true,
+        "facts7": 7,
+        "facts_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "source_mappings6": 6,
+        "source_mappings_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true
+        },
+        "middle_refresh": null
+      }
+    }
+  },
+  "new_native_command_sha256": "b7e27cc1e9f18f23d25662bbaefa46a05f7ead45664634d79ce7251063e8cb70",
+  "new_cases": {
+    "cold": {
+      "actual_input_tokens": 6144,
+      "reused_input_tokens": 0,
+      "native_prefill_new_tokens": 6144,
+      "native_prefill_seconds": 574.625834,
+      "output_tokens": 156,
+      "first_visible_seconds": 600.8280000000013,
+      "wire_seconds": 648.4370000000054,
+      "whole_case_seconds": 648.75,
+      "strict_source_score": {
+        "strict_json": true,
+        "strict_schema": true,
+        "facts7": 7,
+        "facts_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "source_mappings6": 6,
+        "source_mappings_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true
+        },
+        "middle_refresh": null
+      },
+      "request_sha256": "a0c441e75061a92365d868a8a262a884eb1651043aabd05397f955d9560c45eb",
+      "response_sha256": "ff6b633bd352d8839b7ec2190e5528a9fe853ddc7e842ca3bd2610de939b444f",
+      "visible_sha256": "b658c6ad36988b496ec0fd4451e987c4d77395289b4b701ce9fe82f7e8cd090f",
+      "before": {
+        "time": 1796850715.786463,
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 8.37228775024414,
+        "commit_limit_gib": 95.05354690551758,
+        "commit_available_gib": 13.682758331298828,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 6040.0,
+        "process_working_set_gib": 3.6340103149414062,
+        "process_private_gib": 0.9538345336914062,
+        "process_page_fault_count": 967305
+      },
+      "after": {
+        "time": 1796851364.6159449,
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 7.4193878173828125,
+        "commit_limit_gib": 95.05354690551758,
+        "commit_available_gib": 13.324146270751953,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 6002.0,
+        "process_working_set_gib": 4.0,
+        "process_private_gib": 1.0807609558105469,
+        "process_page_fault_count": 242404863
+      }
+    },
+    "repeat": {
+      "actual_input_tokens": 6144,
+      "reused_input_tokens": 6140,
+      "native_prefill_new_tokens": 4,
+      "native_prefill_seconds": 1.0104389999999999,
+      "output_tokens": 156,
+      "first_visible_seconds": 26.45300000000134,
+      "wire_seconds": 74.07800000000134,
+      "whole_case_seconds": 74.4690000000046,
+      "strict_source_score": {
+        "strict_json": true,
+        "strict_schema": true,
+        "facts7": 7,
+        "facts_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "source_mappings6": 6,
+        "source_mappings_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true
+        },
+        "middle_refresh": null
+      },
+      "request_sha256": "6d249d861f845ed859667d701a90f6d8e9e2ea8825d30dad3dad4061d0e6de7e",
+      "response_sha256": "c4f955b8b0791f9b21ea390a1d1f423aa2f32b54ca13187c108b9df619a4c8f3",
+      "visible_sha256": "b658c6ad36988b496ec0fd4451e987c4d77395289b4b701ce9fe82f7e8cd090f",
+      "before": {
+        "time": 1796851364.8138134,
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 7.429401397705078,
+        "commit_limit_gib": 95.05354690551758,
+        "commit_available_gib": 13.322799682617188,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 6002.0,
+        "process_working_set_gib": 3.9999237060546875,
+        "process_private_gib": 1.0819129943847656,
+        "process_page_fault_count": 242406443
+      },
+      "after": {
+        "time": 1796851439.377618,
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 7.346782684326172,
+        "commit_limit_gib": 95.05354690551758,
+        "commit_available_gib": 13.35516357421875,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 6000.0,
+        "process_working_set_gib": 3.999969482421875,
+        "process_private_gib": 1.0820999145507812,
+        "process_page_fault_count": 270493238
+      }
+    }
+  },
+  "new_visible_answers_byte_identical": true,
+  "native_startup_buffers": {
+    "attention_kv_mib": 85.0,
+    "sparse_index_k_mib": 21.25,
+    "recurrent_state_mib": 63.09,
+    "compute_buffer_mib": 10.6,
+    "model_mapped_mib_by_buffer": [
+      288.03,
+      15418.41,
+      4670.32,
+      10986.57
+    ]
+  },
+  "native_restored_checkpoint_mib": 63.094,
+  "native_restore_evidence_sha256": [
+    "1cf636029e2b011782f1087bf3dde0515f673d3d81619b2cc47107e60e81a440"
+  ],
+  "closure_status": "cold and repeat completed during the live owned cohort",
+  "middle_edit_and_omission_status": "separate responses still pending in this snapshot",
+  "limits": "Each answer is graded against its own exact fixture delivery. The run-to-run wall comparison also reflects ordinary Windows activity. The 63.094 MiB figure is the reported size of one checkpoint, not whole process RAM."
+}
