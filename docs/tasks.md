@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · examine LFM3’s first real six-file turns.** Both three-tool arms successfully delivered all six source files to the model, including the GitHub and Claude rules. Both final turns used the full 1,024-token allowance in reasoning and returned no visible answer. The exact offline replay adds a closed thinking tag while preserving every byte of the preceding prompt. The 16-tool versions are still running. [Frozen final-turn preflight](../reports/2026-12-10-lfm3-final-turn-thinking-off-render.json)
+
 **10 December · publish the occupied 16K results in the ledger.** Added the four Qwen4 control runs and retained every earlier seal. The canonical snapshot has 1,406 configurations and 1,258 sealed attempts across 17 pages. [Current tables and CSVs](../reports/2026-12-10-experiment-tables-qwen4-16k-actual-v1/index.md)
 
 **10 December · close the first occupied 16K cohort and advance to LFM3.** Cold, repeat, changed-rule and omission all finished inside 1,200 s. The middle edit preserved all seven facts and six source mappings in 1,178.42 s. Omission returned exact `UNKNOWN` in 33.09 s. The owned native Job closed with the same event history. LFM3 then started the real eager/deferred six-file comparison. [All four Qwen4 results](../reports/2026-12-10-qwen4-q4-cpu16k-occupied-closed.json)

@@ -1,0 +1,46 @@
+{
+  "scope": "Frozen recorded last turn. Force the final generation branch off in a lab-only template copy. The default renderer supplies thinking=true, so changing only the Jinja fallback did not change the render.",
+  "llama_cpp_renderer_sha256": "b79abcea2c96d911356c5264990205e65cd51f87bf5ac91d280a7dba7fdeb877",
+  "original_template_sha256": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+  "variants": {
+    "eager-3": {
+      "request_sha256": "306b8dbd3075fcef891a374e2bcaef0514a771066d3f1f37002880bebe83dd69",
+      "native_default_sha256": "be0ea05ac3bc440b759c2764de3108437df98a4aeed373b76cf5d905ebec4039",
+      "default_renderer_matches_native_with_initial_bos": true,
+      "default_render_bytes": 9908,
+      "new_render_bytes": 9916,
+      "default_render_sha256": "91be349d24b000ee58f51d8c3dc5f8b6919a59ee4ba345fc8de661b356cf3d9c",
+      "unchanged_prefix_bytes": 9908,
+      "exact_tool_return_count": 6,
+      "frozen_request_messages": 14,
+      "completed_output_tokens": 1024,
+      "visible_output_characters": 0,
+      "previous_reasoning_characters": 3244,
+      "earlier_default_only_probe_equal_to_default": true,
+      "forced_off_render_sha256": "1670b844e92c325965a7bde98042253697b0a573355652368622eac0107cbd90",
+      "forced_off_append": "</think>"
+    },
+    "deferred-3": {
+      "request_sha256": "9c11f19bbec25fa70c2e202f777a23e989c6ea7964f817649c9c4e332ae21d65",
+      "native_default_sha256": "fae5787421e7950858e165e1d18c65998c61e1c5236636dab61dc656f5907d7f",
+      "default_renderer_matches_native_with_initial_bos": true,
+      "default_render_bytes": 14406,
+      "new_render_bytes": 14414,
+      "default_render_sha256": "ee64bc806ccd17f5e06dc9fb359c16741827b534c37b555e98f3f685c56fd4f7",
+      "unchanged_prefix_bytes": 14406,
+      "exact_tool_return_count": 6,
+      "frozen_request_messages": 18,
+      "completed_output_tokens": 1024,
+      "visible_output_characters": 0,
+      "previous_reasoning_characters": 3987,
+      "earlier_default_only_probe_equal_to_default": true,
+      "forced_off_render_sha256": "3143164f11aa671982e36c5c45fe8f17e84c5bbe9c11e1bb7b2e33fe5113b072",
+      "forced_off_append": "</think>"
+    }
+  },
+  "native_next_arm": "Use explicit chat_template_kwargs enable_thinking false on the original official template, check exact native suffix, then send the unchanged frozen final-turn sources with the original 1024-token allowance.",
+  "weights_loaded": false,
+  "new_completion_requested": false,
+  "forced_off_template_sha256": "d0be37d2e35a1a2d8ab70dc9509c3a03f74c9536511f688680396638888f9f41",
+  "native_switch_source": "https://github.com/ggml-org/llama.cpp/blob/fac2b1567e5ad734819fb2d30287d7e64721255d/tools/server/server-common.cpp#L1737"
+}
