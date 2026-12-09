@@ -3,7 +3,7 @@
   "review_date": "2026-12-10",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "40 distinct response-observed identities across 57 source-pinned targets. Seventeen targets await a qualifying reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
+  "counting_note": "41 distinct response-observed identities across 57 source-pinned targets. Sixteen targets await a qualifying reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -2772,8 +2772,8 @@
       "roster_id": "M57",
       "trained_checkpoint_id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
       "name": "Nemotron 3.5 Bolt E4B",
-      "status": "not-tried",
-      "stage": "pinned-primary-artifact",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
         "revision": "45cdd367821cb229f1484dfa665954f738f710dc",
@@ -2797,16 +2797,16 @@
         "scope": "Publisher Q4 text baseline. The optional projector and DFlash have separate pins."
       },
       "fit_tier": "compact-storage-conditional",
-      "runtime_gate": "Measure the no-draft, no-projector native baseline when 18.26 GiB is available for transfer.",
+      "runtime_gate": "The exact Q4 text passed a 2K CPU qualification with 77 MiB f16 KV. Real source and code scoring remain pending.",
       "test_question": "Does this separately trained E4B follow linked instructions through an actual tool round trip and produce a reliable saved edit?",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "publisher and artifact pinned",
-        "native_response": "not-tried",
+        "artifact_identity": "Publisher revision and complete local text SHA-256 verified",
+        "native_response": "Both exact READY replies and exact Hindi path",
         "actual_file_grounding": "not-tried",
         "common_coding": "not-tried",
         "long_context": "not-tried",
-        "useful_precision_and_settings": "not-tried",
+        "useful_precision_and_settings": "Matched Q4 CPU greeting with explicit thinking on and off; context, cache and weight alternatives pending",
         "model_specific_usp": "offline paired thinking and conversational render controls, projector metadata and partial DFlash geometry verified; live compatibility and behavior pending",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "not-tried",
@@ -2814,7 +2814,7 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-09/nemotron-bolt-e4b.md",
-      "evidence_reference": "docs/model-research/2026-12-09/nemotron-bolt-e4b.md"
+      "evidence_reference": "reports/2026-12-10-nemotron-bolt-e4b-q4-first-cpu-qualification.json"
     }
   ]
 }

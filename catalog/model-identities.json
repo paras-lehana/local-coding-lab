@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 40,
+  "declared_observed_identity_count": 41,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1479,7 +1479,43 @@
       "checklist_complete": false,
       "checklist_reference": "docs/model-research/2026-12-09/lfm3-17b.md",
       "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "display_name": "Nemotron 3.5 Bolt E4B Q4_K_M",
+      "stage": "response_observed",
+      "artifact_sha256": "813360d24b7a366bd376f6ad479d4064d33c00568a9ca69eee514832f31f6514",
+      "evidence_reference": "reports/2026-12-10-nemotron-bolt-e4b-q4-first-cpu-qualification.json",
+      "evidence_sha256": "59c24d78d69c9d7eff229d2e5a3e2459822d2dbbd6d2a0167307a68067074ef0",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Exact plain greeting twice and exact Hindi path in one closed 2K CPU Job. No coding or editor scoring.",
+      "source": {
+        "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+        "revision": "45cdd367821cb229f1484dfa665954f738f710dc",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16/tree/45cdd367821cb229f1484dfa665954f738f710dc",
+        "license": "OpenMDW 1.1",
+        "architecture": "gemma4",
+        "scope": "Gemma 4 E4B checkpoint with NVIDIA model-specific post-training. Distinct from Bolt 74B."
+      },
+      "tested_artifact": {
+        "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+        "revision": "f42033d1f1cbbb6c01610ee05d33644e7a611f49",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/tree/f42033d1f1cbbb6c01610ee05d33644e7a611f49",
+        "files": [
+          {
+            "filename": "Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
+            "bytes": 6180446624,
+            "expected_sha256": "813360d24b7a366bd376f6ad479d4064d33c00568a9ca69eee514832f31f6514"
+          }
+        ],
+        "total_bytes": 6180446624,
+        "scope": "Publisher Q4 text baseline. The optional projector and DFlash have separate pins."
+      },
+      "model_report": "docs/model-research/2026-12-09/nemotron-bolt-e4b.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-09/nemotron-bolt-e4b.md",
+      "checklist_status": "incomplete"
     }
   ],
-  "public_report_pins_reviewed_utc": "2026-12-09T19:50:05.119962+00:00"
+  "public_report_pins_reviewed_utc": "2026-12-09T23:02:37.196324+00:00"
 }

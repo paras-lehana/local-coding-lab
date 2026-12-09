@@ -1,5 +1,7 @@
 # Current model comparison
 
+**10 December · Nemotron 3.5 Bolt E4B Q4.** Exact greeting **0.594 s** with thinking off and **0.750 s** with it on. Exact Hindi path **1.610 s**. One 2K CPU slot used **77 MiB** KV and **3.16 GiB** peak residency. The short-test result qualifies the model for the real source and frozen-code comparisons. [Native qualification](../reports/2026-12-10-nemotron-bolt-e4b-q4-first-cpu-qualification.json)
+
 **10 December · isolated coding evidence.** Qwen4 passed the frozen interval merge **8/8** after extracting the unchanged code from a fence. Its JavaScript pool stayed pending after all three callbacks ran. Qwen2.5-Coder-14B passed inventory **10/10**, recovered **14/15** cross-file checks and returned 10 of 12 requests. DeepSeek reached all selected TypeScript and SQLite checks and scored **6/26** and **0/20**. Original formatting and native deadlines remain separate evidence. [Isolated grades](../reports/2026-12-10-three-model-isolated-coding-grades.json)
 
 **10 December · LFM3 retrieves the files and exhausts its final answer budget.** The four measured arms each read all six instruction files. A 16-tool deferred request used **399** initial tokens versus **1,512** eager, but ended at **194.33 s** compared with **171.99 s** eager. Both deferred arms made two additional search calls. Every final had **1,024 generated tokens** and zero visible answer characters. There is no grounded fact or citation score for these runs. [Four native cohorts](../reports/2026-12-10-lfm3-q4-eager-deferred-real-grounding.json)
