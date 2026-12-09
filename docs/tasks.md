@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**9 December · JavaScript pair closed and coder rotation started.** Qwen4 delivered the complete merge in 438.09 s and closed with unchanged tracked events. Both finals used fences. The worker pool has a source-reviewed success-path hang, and isolated grades remain open. The next owned condition is Qwen2.5-Coder-14B's cross-file group. [Closed JavaScript receipt](../reports/2026-12-09-qwen4-q4-cpu-capped-js-closed.json)
+
 **9 December · LFM3 vocabulary test and live file queue.** Counted exact tokens across five catalog sizes and four six-file transcripts in the GGUF's vocabulary. Confirmed all four fit 8K with the selected output reserve. Five simulated transport cases checked schema parity, discovery, exact reads, rejection of out-of-scope files and token-count mismatches. The guarded successor waits for the current Qwen4 queue. [Tokenizer receipt](../reports/2026-12-09-lfm3-17b-deferred-tool-token-counts.json)
 
 **9 December · Qwen4 capped worker-pool source review.** Verified the completed 912-token response. Its promise can stay pending forever after all workers successfully finish. Recorded source and inputs and left the isolated behavioral grade pending. The capped merge request is running. [Review and timings](../reports/2026-12-09-qwen4-q4-cpu-capped-js-pool-source-review.json)

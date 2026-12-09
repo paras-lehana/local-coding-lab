@@ -1,0 +1,146 @@
+{
+  "schema": "qwen4-q4-cpu-capped-js-closed-v1",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+  "owned_job_closed": true,
+  "native_receipt_sha256": "b0ae1bf6146c390d24213d94bf22ded1560bf2d4ae895318aba433c15e934e52",
+  "checked_system_events_unchanged": true,
+  "control": {
+    "context_tokens": 4096,
+    "threads": 4,
+    "working_set_cap_gib": 4,
+    "gpu_layers": 0,
+    "cache_type_k": "q8_0",
+    "cache_type_v": "q8_0",
+    "requested_native_reasoning_tokens": 512,
+    "output_tokens": 3072,
+    "deadline_seconds": 1200,
+    "temperature": 0,
+    "seed": 73
+  },
+  "launch_flags_present": {
+    "--no-kv-offload": true,
+    "--no-context-shift": true,
+    "--jinja": true,
+    "--no-prefetch": false,
+    "--no-repack": true
+  },
+  "greeting": {
+    "status": "complete",
+    "finish": "stop",
+    "error": null,
+    "whole_seconds": 6.936999999998079,
+    "budget": 120,
+    "render_tokens": 30,
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 30,
+      "total_tokens": 32,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timings": {
+      "cache_n": 0,
+      "prompt_n": 30,
+      "prompt_ms": 5694.113,
+      "prompt_per_token_ms": 189.8037666666667,
+      "prompt_per_second": 5.268599341108967,
+      "predicted_n": 2,
+      "predicted_ms": 818.361,
+      "predicted_per_token_ms": 818.361,
+      "predicted_per_second": 1.2219546141617208
+    },
+    "first_visible_seconds": 5.75,
+    "wire_sha256": "0231c33510beab0afcd4bd4ae91d9f947f1cd3e7621c5358ba884abd3cc1df97",
+    "response_sha256": "f71752f0fc5b7547b90a894530a26161b1c5fd93ef10c299e0f2c653c754fed2",
+    "raw_code_grade": null,
+    "exact_ready": true
+  },
+  "cases": {
+    "js_pool": {
+      "delivery": {
+        "status": "complete",
+        "finish": "stop",
+        "error": null,
+        "whole_seconds": 400.28099999999904,
+        "budget": 1200,
+        "render_tokens": 144,
+        "usage": {
+          "completion_tokens": 912,
+          "prompt_tokens": 144,
+          "total_tokens": 1056,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 144,
+          "prompt_ms": 22289.949,
+          "prompt_per_token_ms": 154.7913125,
+          "prompt_per_second": 6.46031087823485,
+          "predicted_n": 912,
+          "predicted_ms": 377626.343,
+          "predicted_per_token_ms": 414.51848847420416,
+          "predicted_per_second": 2.4124376301787827
+        },
+        "first_visible_seconds": 231.6720000000023,
+        "wire_sha256": "15d786422f75dcdbfcfc55556a4448ddc2af3b7aa2ef89284154fdac0f7a466c",
+        "response_sha256": "a1c6c909b5236a4dba5bef93d5c31b0026d5b21b268e442e64ebc2774fbcc7f1",
+        "raw_code_grade": null
+      },
+      "source_review": {
+        "blocking_defect": "The function awaits its settled promise, but successful workers never call resolve. The only settlement path invoked is rejection."
+      },
+      "source_fence_index": 0,
+      "source_only_format_pass": false,
+      "source_sha256": "de8d55f2326b171c3768af9799ebc7ef60fa7ec436944ff36a4b6e723f4d7a7c",
+      "visible_bytes": 1338,
+      "isolated_behavior": null
+    },
+    "js_merge": {
+      "delivery": {
+        "status": "complete",
+        "finish": "stop",
+        "error": null,
+        "whole_seconds": 438.0939999999973,
+        "budget": 1200,
+        "render_tokens": 140,
+        "usage": {
+          "completion_tokens": 992,
+          "prompt_tokens": 140,
+          "total_tokens": 1132,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timings": {
+          "cache_n": 0,
+          "prompt_n": 140,
+          "prompt_ms": 20699.549,
+          "prompt_per_token_ms": 147.85392142857143,
+          "prompt_per_second": 6.763432382029194,
+          "predicted_n": 992,
+          "predicted_ms": 417007.978,
+          "predicted_per_token_ms": 420.79513420787083,
+          "predicted_per_second": 2.3764533349047823
+        },
+        "first_visible_seconds": 230.59300000000076,
+        "wire_sha256": "fc101f26ef2a1bb61427b871a3cb405ebe725dc8543c2ec37395a8d1af578b86",
+        "response_sha256": "4f8d0890595b746c6efb64e3d28629d4fa7f73690a876d5d8184f408d6cc38ee",
+        "raw_code_grade": null
+      },
+      "source_review": {
+        "observed_structure": "Object pairs merge recursively. Other right-side values replace the left. Arrays and nested objects are cloned recursively, and the blocked keys are filtered during cloning and merging."
+      },
+      "source_fence_index": 0,
+      "source_only_format_pass": false,
+      "source_sha256": "828c49ed10718dee7c9c7220cb9815aa210b570969b3fe0dddcf024f09ec08e0",
+      "visible_bytes": 1919,
+      "isolated_behavior": null
+    }
+  },
+  "full_coding_score": null,
+  "isolated_tests_executed": false
+}
