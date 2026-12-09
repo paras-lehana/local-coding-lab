@@ -2,7 +2,7 @@
 
 **Keep the installed Qwen4-35B-A3B Q4_K_M as the lead candidate for instruction-heavy work.** Its delivered six-file task has the strongest combination of exact facts and citations. Qwen3.5-9B Q4 is the smaller alternative for the same work. Recursive Flint deserves a separate recommendation for isolated implementation tasks. A production recommendation for the editor still requires a correct saved change, a successful reread after a rule changes, and a reproduced client session. [Model comparison](../../model-comparison.md) · [Eleven article reviews](../../../articles.md#9-december-2026--eleven-articles-on-local-coding)
 
-**10 December · dense coding status.** Qwen2.5-Coder-14B's 6 GiB CPU TypeScript request reached the comparable deadline, and the same Job advanced to SQL. An exact 8.5 GiB replay of the previously delivered two-file task is prepared to test residency independently. The other queued tasks continue to use their existing admission checks. [TypeScript delivery and memory samples](../../../reports/2026-12-10-qwen25-coder14-ws6-typescript-cutoff-and-memory.json)
+**10 December · dense coding status.** Qwen2.5-Coder-14B's 6 GiB CPU TypeScript request reached the comparable deadline, and the same Job advanced to SQL. The exact 8.5 GiB replay of the previously delivered two-file task is queued behind the existing inference series and its two grading workers. It samples available RAM and commit before an independent guarded launch. Both requests must reproduce the baseline payloads and native renders. [TypeScript delivery and memory samples](../../../reports/2026-12-10-qwen25-coder14-ws6-typescript-cutoff-and-memory.json)
 
 ## Status and ranking
 
