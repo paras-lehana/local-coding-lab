@@ -4,7 +4,9 @@
 
 ## Status and ranking
 
-The 55-identity roster has **38 with observed model replies**, **17 without** and **zero with all nine expanded checklist areas complete**. The December 9 ledger contains **1,351 configuration rows**, **116 groups**, **1,203 sealed attempts** and **304 columns**. Forty-three rows were added with all 1,160 earlier attempts preserved. A model may have many rows. Launcher plans, offline grading, replays and repeated Param-1 replies add zero new identities. [Sixteen pages and CSVs](../../../reports/2026-12-09-experiment-tables-research-and-editor-v1/index.md) · [Roster and configuration history](../../experiment-matrix.md) · [What counts as complete](../../model-reporting.md#3-december-owner-checklist-complete-the-record-then-rotate)
+The evening append brings the ledger to **1,355 configuration rows and 1,207 sealed attempts**, preserving all 1,203 earlier seals. The four new requests are two native Qwen4 greetings, the real Continue greeting and the complete four-file answer. The footprint and speed changed, and the placement of the models in the ranking below still holds. [Current table](../../../reports/2026-12-09-experiment-tables-qwen4-ws4-v1/index.md)
+
+The 55-identity roster has **38 with observed model replies**, **17 without** and **zero with all nine expanded checklist areas complete**. The earlier December 9 checkpoint added 43 rows for CPU cache, editor, template and Param-1 measurements. A model may have many rows. Launcher plans, offline grading, replays and repeated replies add zero new identities. [Earlier table](../../../reports/2026-12-09-experiment-tables-research-and-editor-v1/index.md) · [Roster and configuration history](../../experiment-matrix.md) · [What counts as complete](../../model-reporting.md#3-december-owner-checklist-complete-the-record-then-rotate)
 
 | Decision on this PC | Best measured evidence | Remaining weakness |
 |---|---|---|
@@ -17,7 +19,20 @@ The 55-identity roster has **38 with observed model replies**, **17 without** an
 | Exact screenshot and bilingual code | **Qwen4 Q4** scored 12/12 on the screenshot, 6/6 deterministic Indic cases and 9/9 isolated bilingual coding checks. Gemma 3 12B QAT got 10/12 screenshot fields and invented two additional rows. | These are small fixtures. They do not measure arbitrary screenshots, translation quality or native image generation. [Qwen4 vision](../../../reports/2026-12-06-qwen4-35b-q4-vision-diagnostics.json) · [Indic coding](../../../reports/2026-12-06-qwen4-35b-q4-experts4-indic-code-grade.json) |
 | Strict source output on one Python task | **Dory 4B Q5**, CPU, two loops, 256 reasoning tokens. Strict source and 34/34 behavior checks in 211.672 s. | Accepted NaN TTL. It received all six documents on two autonomous runs and failed to finish. Its 9/9 facts and 8/8 citations came from a separate forced final-turn replay. [Dory report](../2026-12-07-dory-4b/dory-4b-q5.md) |
 
+### The 17 identities still awaiting a qualifying reply
+
+| Family | Open checkpoints in the 55-model roster |
+|---|---|
+| Qwen and Qwen-based distillations | Qwen3-14B, Qwen3-32B, Qwen2.5-Coder-32B, DeepSeek-R1-Distill-Qwen-14B and 32B. The 14B distillation already had output-limited runs. |
+| Mistral | Devstral-Small-2507, Mistral-Small-3.2-24B and Magistral-Small-2509. |
+| Indian-language models | Sarvam-30B, Sarvam-M-24B and Param-2-17B-A2.4B-Thinking. Keep artifact provenance and literal-path tests in each report. |
+| Other architectures | Recursive Flint 1.1, K2 Horizon, Nemotron-3.5-Bolt-74B, Inkling-2-Mini, gpt-oss-20B and Granite-4.0-h-small-32B. The scored Recursive Flint deployment and the newly suggested Bolt E4B are separate checkpoints. |
+
+Returning models also have open checklist items. Flash needs the matched six-file test, Qwen4 needs the saved edit and fresh rule, and Bonsai needs its precision and error-recovery comparisons. LFM3-1.7B and Bolt E4B are discovery candidates outside the current 55. [Machine-readable roster with individual conditions](../../../catalog/candidate-roster-50.json)
+
 ## New measurements
+
+- **A real low-memory Continue session repeated the four-file diagnosis.** With a 4 GiB native working-set ceiling and an 8K CPU q8 KV slot, Continue used 516 input tokens and 194.33 s to return `READY`. The same model took 8.00 s for a bare native greeting with thinking off. The four-file answer took 607.04 s and identified the three bugs. It overstated how an empty dictionary should behave in one edge case. The subsequent Agent request delivered exactly the configured read and edit tools. The separate saved-file check determines whether the model can repair the bug through VS Code. [Native qualification](../../../reports/2026-12-09-qwen4-q4-cpu-4gib-qualification.json) · [Continue timings, exact attachments and review](../../../reports/2026-12-09-qwen4-q4-continue-4gib-chat.json)
 
 - **Continue's tool definitions alone added 1,125 tokens to each captured Agent request.** Re-rendered the original messages and exact returned source with the pinned Qwen4 template and native vocabulary. The ten-tool stock counts matched the live server at 3,497 and 3,690. Keeping only `read_file` and `edit_existing_file` reduced them to 2,372 and 2,565. The first reduction is 32.2%. No elapsed-time benefit or successful edit has been measured for the reduced tool list. In a repository search task, preserve the needed search tool and measure that profile separately. [Four render/token results](../../../reports/2026-12-09-qwen4-continue-tool-token-cost.json)
 - **The new Windows stop was a graphics timeout.** Windows recorded an unexpected shutdown at 14:17 IST and booted at 14:27. The dump names `nvlddmkm.sys` with bugcheck `0x116`. Yesterday's Qwen4 Job had closed at 17:57. There is no evidence tying this reboot to an active lab job or model quant. The new CPU scope retained 15 earlier stopping records plus the four new ones. [Incident review](../../../reports/2026-12-09-post-lab-display-0x116.json)
@@ -37,6 +52,8 @@ The 55-identity roster has **38 with observed model replies**, **17 without** an
 A bare greeting has a 600 s upper bound. Ordinary scored coding runs share the 1,200 s wall budget. Give longer instruction-heavy diagnostics a separate recorded deadline and keep their outcomes visible. Repeat finalists with seeds 73/74/75. Rotate verified weight files only after saving identity, command, checkpoint disposition and exact recovery hashes. At 13.33 GiB free on E and a 12.50 GiB reserve there was about 0.83 GiB for a new file. The 16.42 GiB Inkling IQ4_NL alone requires 28.92 GiB available before download. Both Qwen4 and the current fixtures remain useful before a model swap.
 
 ## Engine comparison
+
+The Flash Q2 second shard is already present. Recovering the missing first shard requires 35.04 GiB for that file and 12.50 GiB of free disk reserve. With approximately 13.2 GiB free, recovery is about 34.3 GiB short before any additional pack workspace. Preserve the remaining verified shard while completing the installed Qwen4 comparisons. The installed Qwen2.5-Coder-14B Q4 can run its independent frozen-code follow-up without an additional model download. Track it as a returning control in the roster. [Flash recovery manifest](2026-12-06-resume.md)
 
 There is a measured Windows expert-cache baseline in the existing comparison. **Qwen3.6 UD-IQ3_S with a 1,536 MiB GPU expert cache ran at 31–37 tok/s and passed 6/12 frozen coding tasks**. All twelve produced responses. Median completion time was 134 s. It demonstrates why a faster token rate alone is insufficient for this deployment. Keep it as historical context and rerun the same GGUF on both engines before attributing a difference to Tandem. [Exact baseline and defects](../../model-comparison.md)
 

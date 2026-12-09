@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**9 December evening · continue the full campaign, recover memory safely and advance independently.** Preserved open applications while reclaiming idle browser pages. Qualified a smaller Qwen4 CPU working set on both reasoning settings and resumed the actual Continue edit with fresh model, source and editor ownership checks. Retained the previous graphics-timeout history. [Model measurements](../reports/2026-12-09-qwen4-q4-cpu-4gib-qualification.json) · [Full plan](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)
+
 **9 December · review ten attached articles and one inline Strata article, update the plan, rank by metric and resume.** The owner asked about Qwen4 hosting, Inkling, Flash's loop adapter, Tandem, Bonsai packing and the December shortlist. Recorded each source, tested two engine plans and measured the cost of tools in Continue's real Qwen4 prompts. [Article-by-article findings](../articles.md#9-december-2026--eleven-articles-on-local-coding) · [Results and next tests](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)
 
 #### A. Business summary

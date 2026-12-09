@@ -1,0 +1,140 @@
+{
+  "schema": "qwen4-owned-continue-4gib-first-two-completed-turns-v1",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "roster_id": "M53",
+  "local_profile": {
+    "runtime": "llama.cpp b13016 CPU only",
+    "gpu_layers": 0,
+    "working_set_ceiling_gib": 4,
+    "cpu_kv": "q8_0 K and V",
+    "native_slot_tokens": 8192,
+    "continue_input_output_context": 6000,
+    "single_slot": true,
+    "first_two_requests_tools": 0
+  },
+  "reference": "reports/2026-12-08-qwen4-35b-q4-8k-cpu-live-continue.json",
+  "ready_seconds": 6.5459999999984575,
+  "chat_turns": [
+    {
+      "request_index": 1,
+      "endpoint": "owned loopback recorder",
+      "model": "lab-qwen4-35b-q4km-cpu-8k",
+      "max_output_tokens": 1024,
+      "reasoning_budget_tokens": 512,
+      "request_roles": [
+        "system",
+        "user"
+      ],
+      "request_body_bytes": 2551,
+      "request_sha256": "101abf527a703bf6f7cfd8d2105ed5d95170aa47af02417d892724ef2a5edb01",
+      "response_sha256": "fd228bb00929d901d7b656df7f39b0dc202c39baecca23ac69719ea369ef90a7",
+      "recorder_receipt_sha256": "aa770059520008a5c7693e5cc300a8ddd349b73e25a079d8a7c22d0952303113",
+      "wire_seconds": 194.327745,
+      "first_visible_sse_seconds": 193.93799999999828,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 143,
+        "prompt_tokens": 516,
+        "total_tokens": 659,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 516,
+        "prompt_ms": 98776.52,
+        "prompt_per_token_ms": 191.42736434108528,
+        "prompt_per_second": 5.22391353734673,
+        "predicted_n": 143,
+        "predicted_ms": 95536.245,
+        "predicted_per_token_ms": 672.7904577464789,
+        "predicted_per_second": 1.4863468833216127
+      },
+      "exact_ready": true,
+      "previous_wire_seconds_same_request": 100.572941
+    },
+    {
+      "request_index": 2,
+      "endpoint": "owned loopback recorder",
+      "model": "lab-qwen4-35b-q4km-cpu-8k",
+      "max_output_tokens": 1024,
+      "reasoning_budget_tokens": 512,
+      "request_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "request_body_bytes": 5528,
+      "request_sha256": "7ff397706ef9f7b5b24c479614f522b6e9413596cb229d95a59f2376547266ee",
+      "response_sha256": "bc3a5e745b245ff8205df0d464a3121ee209858cd50e93471d99b219cfebd9e1",
+      "recorder_receipt_sha256": "239021a32086d037adc0198a74ef86cd65b80751afbae39b1c1f5078ce6a770e",
+      "wire_seconds": 607.044681,
+      "first_visible_sse_seconds": 358.67199999999866,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 716,
+        "prompt_tokens": 1167,
+        "total_tokens": 1883,
+        "prompt_tokens_details": {
+          "cached_tokens": 658
+        }
+      },
+      "native_timing": {
+        "cache_n": 658,
+        "prompt_n": 509,
+        "prompt_ms": 114187.087,
+        "prompt_per_token_ms": 224.33612377210216,
+        "prompt_per_second": 4.457596855938711,
+        "predicted_n": 716,
+        "predicted_ms": 492790.445,
+        "predicted_per_token_ms": 689.2174055944056,
+        "predicted_per_second": 1.450920989346699
+      },
+      "source_delivery": {
+        "src/config_loader.py": {
+          "expected_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+          "method": "exact-user-attachment",
+          "exact": true
+        },
+        ".claude/CLAUDE.md": {
+          "expected_sha256": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+          "method": "exact-user-attachment",
+          "exact": true
+        },
+        ".github/instructions/v2/python.md": {
+          "expected_sha256": "7b4732b85c206d8e555ab329dd1f4b8b39fdaf5774c8126868739711dadf11f5",
+          "method": "exact-user-attachment",
+          "exact": true
+        },
+        "docs/config-contract.md": {
+          "expected_sha256": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235",
+          "method": "exact-user-attachment",
+          "exact": true
+        }
+      },
+      "manual_review": {
+        "correct": [
+          "falsy overrides",
+          "unseen override keys",
+          "shared/mutated nested data",
+          "active v2 Python rule",
+          "superseded rule name from router",
+          "unread host and legacy rule acknowledged"
+        ],
+        "qualification": "An empty dictionary override preserves existing dictionary keys if both values are dictionaries. The blanket falsy-replacement wording misses that exception."
+      },
+      "previous_wire_seconds_same_request": 291.087858
+    }
+  ],
+  "agent_request_observed": {
+    "tools": [
+      "read_file",
+      "edit_existing_file"
+    ],
+    "expected_two_achieved": true,
+    "request_sha256": "da669163199cecab41cd99ba8fbb5909d934fe4adeb9ff092629c9715156dfe3"
+  },
+  "evidence_scope": "First two completed Chat turns and actual Agent request schema. Response, saved edit and freshness outcomes of Agent mode are recorded separately."
+}
