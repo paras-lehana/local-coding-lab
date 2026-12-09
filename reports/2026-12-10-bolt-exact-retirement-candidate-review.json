@@ -1,0 +1,47 @@
+{
+  "schema": "local-coding-lab-bolt-selective-retirement-candidate-v1",
+  "scope": "These inactive, already reported artifact candidates have exact recovery pins. The active queue must close before any retirement.",
+  "required_free_bytes": 19602219424,
+  "snapshot_free_bytes": 15559524352,
+  "gap_bytes": 4042695072,
+  "logical_bytes_if_both_retired": 4312192160,
+  "snapshot_headroom_if_both_retired": 269497088,
+  "qualified_bolt_model_loaded": false,
+  "reclaimed_weights": 0,
+  "weights": [
+    {
+      "path_relative_models": "Phi-4-mini-instruct-Q4_K_M.gguf",
+      "repo": "unsloth/Phi-4-mini-instruct-GGUF",
+      "revision": "78eb92a46fc37e6b524df991ed9aca9bc6aa7b80",
+      "file": "Phi-4-mini-instruct-Q4_K_M.gguf",
+      "bytes": 2491874272,
+      "expected_sha256": "88c00229914083cd112853aab84ed51b87bdf6b9ce42f532d8c85c7c63b1730a",
+      "publisher_reacquisition_url": "https://huggingface.co/unsloth/Phi-4-mini-instruct-GGUF/resolve/78eb92a46fc37e6b524df991ed9aca9bc6aa7b80/Phi-4-mini-instruct-Q4_K_M.gguf",
+      "publisher_gguf_signature_verified": true,
+      "prior_full_artifact_pin_report": "reports/2026-12-04-phi4-mini-instruct-q4-artifact-and-header.json",
+      "prior_artifact_report_sha256": "e3f1b5c2a690c9c919e24236ffd5f0fd46e3e9e4534f544d55ef5f87b31692ac",
+      "model_report": "docs/tasks/2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md",
+      "model_report_sha256": "acd0303c11590d8291ed64ed564f3b6d937da7fc6f30352e0cf9f210b9594e42",
+      "current_file_full_hash_pending_idle_verification": true,
+      "report_disposition": "The Q4/Q6/Q8 report reviews all nine areas and records prior selective retirement. Replay or upgrade the inactive Q4 from its exact quantizer pin if a later matched task needs it."
+    },
+    {
+      "path_relative_models": "param1-2p9b-q4_k_m-arunmcops-36bfaad/Param-1-2.9B-Instruct-Q4_K_M.gguf",
+      "repo": "arunmcops/Param-1-2.9B-Instruct-GGUF",
+      "revision": "36bfaad11e8c494d982517f48e004de641def42f",
+      "file": "Param-1-2.9B-Instruct-Q4_K_M.gguf",
+      "bytes": 1820317888,
+      "expected_sha256": "11bbaa8d5c6d6d7c6ec64947f5a4b5bb29ecebe6642a10ecd42404039ece23c0",
+      "publisher_reacquisition_url": "https://huggingface.co/arunmcops/Param-1-2.9B-Instruct-GGUF/resolve/36bfaad11e8c494d982517f48e004de641def42f/Param-1-2.9B-Instruct-Q4_K_M.gguf",
+      "publisher_gguf_signature_verified": true,
+      "prior_full_artifact_pin_report": "reports/2026-12-07-param1-2p9b-q4-static-artifact-review.json",
+      "prior_artifact_report_sha256": "09b202b7e317e4371d5a8faa7166e424bf8e5a4e5d9f50046e60b099038b0d57",
+      "model_report": "docs/tasks/2026-12-07-param1-instruct/param1-q4.md",
+      "model_report_sha256": "085ce78e85415a23ff4d58ce5ea20a94c0c7b3b4b1c6227d9db6231a37f3bafc",
+      "current_file_full_hash_pending_idle_verification": true,
+      "report_disposition": "The compact Hindi control already has exact Q4 and Q6 artifact and response evidence. It copied the later Hindi path but did not meet the exact greeting or common coding requirements. Longer context and editor coverage remain separate."
+    }
+  ],
+  "reviewed_choice": "Use the smallest eligible exact set that lets the verified Bolt text file leave the existing reserve. Preserve all dispositions, score evidence, runtime binaries and reacquisition hashes.",
+  "operations": "Fresh engine-idle and capacity checks, full local SHA and physical path ownership immediately before any unlink. Recheck available bytes before transfer. Deferred benchmark arms remain recorded."
+}

@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · queue the Bolt E4B text transfer and first CPU qualification.** Two inactive, previously reported Q4 artifacts provide 4.31 GB of candidate space. Both recovery endpoints returned the exact pinned GGUF signature and size. The worker waits for the prior queue, verifies ownership and full local hashes, and retires only the smallest eligible set required for the existing reserve. [Exact rotation review](../reports/2026-12-10-bolt-exact-retirement-candidate-review.json)
+
 **10 December · close the Qwen4 4K checkpoint cohort.** All four requests completed. The middle edit discarded the two old checkpoints, reprocessed the full input and recovered the changed rule with 7/7 facts and 6/6 source mappings. The omitted source returned exact `UNKNOWN`. The 6K checkpoint cohort followed the clean handoff. [Four closed requests](../reports/2026-12-10-qwen4-q4-cpu-checkpoint2-4096-closed.json)
 
 **10 December · verify Tandem toolchain expansion metadata.** Validated ten NVIDIA XZ indexes using bounded publisher ranges. Their tar payloads total 887.17 MB. Including the CMake footer estimate and NVIDIA's matching Debian cuBLAS footprint as a proxy, retaining compressed and extracted packages would exceed the measured space above reserve by about 138 MB before build scratch. [Exact bounded probes](../reports/2026-12-10-tandem-toolchain-expansion-probe.json)
