@@ -1,6 +1,6 @@
 # DeepSeek-R1-Distill-Qwen-14B Q4_K_M on Windows
 
-The first CPU trial uses an **8.5 GiB** process-residency ceiling and a single **4K** slot. The two original requests reach their **192-token** allowances entirely in the reasoning channel. A short response suitable for ordinary chat remains open. [Original short qualification](../../../reports/2026-12-07-deepseek-r1-distill-14b-q4-k-m-cpu-4k-first-qualification.json)
+The first CPU trial uses an **8.5 GiB** process-residency ceiling and a single **4K** slot. The two original requests use their **192-token** allowances entirely in reasoning. The later publisher-style greeting returned `READY` after leading newlines in **140.92 s**. Coding collection has two visible deliveries with format failures and two deadlines. [Original short qualification](../../../reports/2026-12-07-deepseek-r1-distill-14b-q4-k-m-cpu-4k-first-qualification.json) · [First visible greeting](../../../reports/2026-12-10-deepseek-14b-ws8p5-visible-greeting.json)
 
 ## Why this model
 
@@ -49,7 +49,7 @@ The follow-up keeps the same **80-token** Hindi render, sampling, output allowan
 | Area | Status |
 |---|---|
 | Identity and provenance | **Done for Q4.** Publisher card, exact artifact, full SHA, complete header, template render, native arguments and loaded CPU module proof are recorded. |
-| Short-request qualification | **Partial.** Both default replies and the exact publisher-style greeting reach their output caps with reasoning only. The native 16-token budget forces tag closure and still produces no exact reply. The bounded publisher-style and exact warm repeat remain open. |
+| Short-request qualification | **Partial.** The default replies, 16-token native budget and 192-token publisher-style arm reach their output limits without an exact greeting. The larger publisher-style arm returns whitespace-trimmed `READY` within 600 s. The exact warm repeat and Hindi completion remain open. |
 | Instructions and actual files | **Pending.** The tested native prompt omits the file tool schema. Test allowlisted source returns and ordinary VS Code attachments under a separate profile. |
 | Executable coding | **Partial.** The 8.5 GiB TTL/LRU run reached its deadline without source. SQLite delivered a query with a source-reviewed interval error and failed strict format. TypeScript also completed with source-level contract violations. The 6 GiB multi-file arm reached its deadline before either file. Isolated grades and a matched repeat are queued. |
 | Context and memory | **Partial.** A measured 4K f16 allocation and host sample exist. Larger actual inputs, explicit reuse/edit/omission and a q8_0 comparison remain open. |
