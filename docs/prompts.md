@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · check the TypeScript response against the original contract.** Verified the exact fence, identified three source-level contract violations and queued strict compilation in the isolated grader. [TypeScript source review](../reports/2026-12-10-deepseek-14b-ws8p5-ts-capped-source-review.json)
+
 **10 December · review the completed SQLite case.** Bound the original query to its exact request and source suffix, traced a disjoint-interval counterexample and verified the idle-only isolated grading queue. [SQLite source review](../reports/2026-12-10-deepseek-14b-ws8p5-sql-capped-source-review.json)
 
 **10 December · verify DeepSeek's first coding disposition and continued rotation.** Reviewed the sealed TTL/LRU stream, confirmed that it never delivered Python, and verified the next SQLite Job's ownership and submitted prompt. [Closed TTL/LRU case](../reports/2026-12-10-deepseek-14b-ws8p5-ttl-capped-closed.json)

@@ -38,6 +38,8 @@ The follow-up keeps the same **80-token** Hindi render, sampling, output allowan
 
 **RAM after closure.** At the TTL/LRU and SQLite handoffs the two owned processes had exited, and available RAM rose by **8.50** and **8.56 GiB** before the next launch. Both preceding process samples were **8.50 GiB** resident. Sample intervals were about 26 seconds. Windows file and standby caches and other activity contribute to the differences. [Handoff evidence](../../../reports/2026-12-10-deepseek-14b-ram-between-jobs.json)
 
+**10 December · frozen TypeScript.** The unchanged 8.5 GiB profile completed in **610.48 s** using **178 input and 1,251 output tokens**. The original text contains discussion, a thinking tag and a code fence, failing the source-only contract. The selected code calls `Number.isInteger` and accepts values above `Number.MAX_SAFE_INTEGER`. It returns full error messages in place of field names and omits exports. These are source findings. TypeScript 5.9.3 and the 26 frozen checks are queued for the exact fence in isolation. The final multi-file request started at **6 GiB** after **12.37 GiB** was available before load, below the **12.50 GiB** admission for 8.5 GiB. [TypeScript evidence](../../../reports/2026-12-10-deepseek-14b-ws8p5-ts-capped-source-review.json)
+
 ## Checklist
 
 | Area | Status |
@@ -45,7 +47,7 @@ The follow-up keeps the same **80-token** Hindi render, sampling, output allowan
 | Identity and provenance | **Done for Q4.** Publisher card, exact artifact, full SHA, complete header, template render, native arguments and loaded CPU module proof are recorded. |
 | Short-request qualification | **Partial.** Both default replies and the exact publisher-style greeting reach their output caps with reasoning only. The native 16-token budget forces tag closure and still produces no exact reply. The bounded publisher-style and exact warm repeat remain open. |
 | Instructions and actual files | **Pending.** The tested native prompt omits the file tool schema. Test allowlisted source returns and ordinary VS Code attachments under a separate profile. |
-| Executable coding | **Partial.** The 8.5 GiB TTL/LRU run reached its deadline without source. SQLite delivered a query with a source-reviewed interval error and failed strict format. TypeScript is running. Multi-file and isolated grades remain open. |
+| Executable coding | **Partial.** The 8.5 GiB TTL/LRU run reached its deadline without source. SQLite delivered a query with a source-reviewed interval error and failed strict format. TypeScript also completed with source-level contract violations. The 6 GiB multi-file arm and isolated grades remain open. |
 | Context and memory | **Partial.** A measured 4K f16 allocation and host sample exist. Larger actual inputs, explicit reuse/edit/omission and a q8_0 comparison remain open. |
 | Precision and reasoning | **Partial.** The tried effort labels yield identical prompts. The native 16-token cap is verified and shifts reasoning-like prose into the visible response. The exact publisher prompt uses the 192-token budget entirely in reasoning. Compare bounded thinking, code outcomes and Q6 on matched inputs. |
 | Advertised strengths | **Partial.** Hindi reasoning is visible, with no final path. Measure multilingual fidelity, long reasoning and final answer correctness. This is a text checkpoint. |

@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · close DeepSeek's TypeScript case.** The frozen reply delivered fenced code in 610.48 s. It violates safe-integer, exact error-name and export requirements on source review. The compiler and frozen checks are queued after SQLite. The remaining multi-file request started at the separately admitted 6 GiB ceiling. [Exact TypeScript review](../reports/2026-12-10-deepseek-14b-ws8p5-ts-capped-source-review.json)
+
 **10 December · measure RAM recovered between model Jobs.** After the TTL/LRU and SQLite Jobs closed, the next launch saw 8.50 and 8.56 GiB more available RAM than the preceding final samples. The handoffs needed neither another application closure nor a standby-cache purge. [Two exact handoffs](../reports/2026-12-10-deepseek-14b-ram-between-jobs.json)
 
 **10 December · size Bolt's host cache before downloading.** Derived separate full- and sliding-attention arena sizes from the exact official Q4 header and the pinned CPU runtime source. The first 2K test is f16 with Flash Attention off, followed by f16 and q8_0 with it on. The source calculation adds no native result. [Allocation forecast](../reports/2026-12-10-nemotron-bolt-e4b-kv-projection.json)

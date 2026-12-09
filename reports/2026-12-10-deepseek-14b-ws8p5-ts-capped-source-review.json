@@ -1,0 +1,101 @@
+{
+  "schema": "local-coding-lab-deepseek-coding-closure-v1",
+  "model": "DeepSeek-R1-Distill-Qwen-14B Q4_K_M",
+  "model_sha256": "67a7933cf2ad596a393c8e13b30bc4da2d50b283e250b78554aed18817eca31c",
+  "runtime": "llama.cpp b11838-4231b23dc CPU no-prefetch build",
+  "exact_request_and_disposition": {
+    "case": "ts_validation",
+    "language": "typescript",
+    "arm": "cap-256",
+    "request_sha256": "0b4b0f2945263a8447e7fba1417f10a6a7df385d684060f8111edb95ae995842",
+    "response_sha256": "7be7b8014ca2fa84cdbfda1d16bba931b0601d5569dd4a6f8a8526720f3035e8",
+    "render_sha256": "ecc0aa6c14d67402e47e4b7462471b31ba5c0a138ad2f5b80db570b68ee7183a",
+    "native_receipt_sha256": "1720c0284a219379a40fcef1b4d1a9d5b7b3fdb52110d9e85fda58f9f593f991",
+    "event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703",
+    "native_command_sha256": "4fec80f568ed0613b9d07b0fdedffc1f404fc4b82365f369e26af7e72a169f84",
+    "collector_result_sha256": "ec33e4a136da75e6c0a0e9c538cafba01b162e12bf0b8e4bba00e78e38c28344",
+    "working_set_cap_gib": 8.5,
+    "reasoning_cap": 256,
+    "output_cap": 2048,
+    "deadline_seconds": 1200,
+    "collector_status": null,
+    "format_pass": false,
+    "completed_visible_stop": true,
+    "behavior_grade": null,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 1251,
+      "prompt_tokens": 178,
+      "total_tokens": 1429,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 178,
+      "prompt_ms": 27049.515,
+      "prompt_per_token_ms": 151.96356741573032,
+      "prompt_per_second": 6.580524641569359,
+      "predicted_n": 1251,
+      "predicted_ms": 583372.162,
+      "predicted_per_token_ms": 466.6977296,
+      "predicted_per_second": 2.1427145164324792
+    },
+    "wire_timing": {
+      "wall_seconds": 610.484000000004,
+      "finish_reason": "stop",
+      "first_event_seconds": 27.109000000004016,
+      "first_content_seconds": 146.7190000000046,
+      "error": null
+    },
+    "visible_chars": 4537,
+    "reasoning_chars": 1104,
+    "first_closed_source_fence_sha256": "587fc679ca546fdd84fb94c35fb657fd4f525031bceae423519d8f8a95d33804",
+    "visible_sha256": "b927acdddec49904c545a7fe8cc457bf79c6081658809acc170b9af00772bd08"
+  },
+  "forced_end_sequence_observed": true,
+  "benchmark_disposition": "Complete fenced TypeScript with strict raw format failure. Isolated strict compile and behavior remain unscored.",
+  "frozen_source_review": {
+    "selection": {
+      "kind": "fence",
+      "index": 0
+    },
+    "canonical_selection_sha256": "587fc679ca546fdd84fb94c35fb657fd4f525031bceae423519d8f8a95d33804",
+    "raw_fence_content_sha256": "9215bf691f5c1b1105ab9cdbff993ceefbce0ceb499d5bfc02edde2bc73b21bd",
+    "static_contract_findings": [
+      {
+        "id": "safe-integer",
+        "finding": "The final numeric check uses Number.isInteger without a safe-integer bound.",
+        "hand_trace": "page=9007199254740992 passes the declared checks."
+      },
+      {
+        "id": "exact-error-labels",
+        "finding": "The code accumulates full diagnostic sentences instead of the required names.",
+        "hand_trace": "page=null, pageSize=101 produces 'page cannot be null' then 'pageSize must be <= 100'."
+      },
+      {
+        "id": "exports",
+        "finding": "No export declaration exists for the requested type or function."
+      }
+    ],
+    "compiled_or_executed": false
+  },
+  "resources": {
+    "slot_tokens": 4096,
+    "cpu_kv_allocated_mib": 768,
+    "k_type": "f16",
+    "v_type": "f16",
+    "minimum_sampled_available_ram_gib": 3.205394744873047,
+    "sampled_peak_process_working_set_gib": 8.500011444091797,
+    "sampled_peak_process_private_gib": 0.9353523254394531,
+    "memory_samples_sha256": "aa313c4b3c213c47333698967f49cb95a13b97addf1efa50037bbfe7f8165cbb",
+    "native_log_sha256": "4f5ecc341f4558f7da0b7e3f5d86d1251a35c145eccb0345e71c0965155bc6a0"
+  },
+  "owned_job_closed": {
+    "empty": true,
+    "process_exited": true,
+    "cleanup_errors": [],
+    "monitored_event_history_unchanged": true
+  }
+}
