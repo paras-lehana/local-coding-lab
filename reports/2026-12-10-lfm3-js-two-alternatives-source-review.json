@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-10",
+  "model": "LiquidAI LFM3-1.7B Q4_K_M",
+  "case": "Frozen js_merge, native thinking off",
+  "original_complete_answer": true,
+  "source_only_format_pass": false,
+  "reviewed_exact_sources": {
+    "native_receipt": {
+      "receipt_sha256": "f202a9c969c14c965b676ee238e3701a4130f22ef6b78048ebf51acbeada4ef2",
+      "event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703"
+    },
+    "request_sha256": "0f59a58ce9f02f82b8656c71fbf9a19883bbf45e73c22ac980b14c8d546ba8af",
+    "response_sha256": "f2b4976a4684f50c0588750ff4f251891801051543c8feb290dc6a65f2e849f9",
+    "visible_sha256": "e048f193e80d53f9b30bffe486e13c1fc1f627d96c07a91a59dbf8226792b7e5",
+    "source_sha256": [
+      "3f0c720686891309250e4436688a61f6b370eb5e051882e4a9485fa4088c6ea4",
+      "650c26eee63593682d49d646ce067b1b68c5d174cdc7ca0d6f623b9e1c8d57b4"
+    ],
+    "harness_sha256": "51dff3de02255bba316efeb4d81587daabc4ae697830f2d03bb0eade55fe9ca6",
+    "original_source_only_format_pass": false
+  },
+  "alternatives": [
+    {
+      "index": 1,
+      "characters": 1175,
+      "review": [
+        "Starts with a shallow copy of the left object.",
+        "Assigns the right arrays and right-only nested objects by reference.",
+        "Uses typeof for combined objects, which includes null and arrays."
+      ]
+    },
+    {
+      "index": 2,
+      "characters": 628,
+      "review": [
+        "Shortens the same branching logic without changing its handling of references or null.",
+        "Also uses a shallow left copy and hands out existing right nested values."
+      ]
+    }
+  ],
+  "derived_grade_status": "queued separately for both byte-identical extractions",
+  "derived_grade_scope": "Nine ordinary behavior checks covering merge, replacement, inputs, null and nested aliases. The original format result remains recorded separately.",
+  "native_new_requests": 0,
+  "candidate_code_executed_in_review": false
+}
