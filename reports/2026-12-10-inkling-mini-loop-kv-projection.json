@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-10",
+  "scope": "Projected attention cache payload from the exact IQ2_XXS prefix and pinned b13016 sources. No served allocation, retained input or q8 path verified.",
+  "artifact_header_sha256": "b791ca866fafcc580d77aea9582569c47d9bdf2cfe36d0c7026c3e0598fc5ffa",
+  "preflight_report_sha256": "274927202121f48f7924233960c3f0831503bd225e506a284eed556732c65a09",
+  "runtime_source_hashes": {
+    "src/models/inkling2-loop.cpp": "b5983c6ef955b54d35187933fb0295988997385a12d608c762eb67d06b473772",
+    "src/llama-kv-cache-iswa.cpp": "84647a88416c852ba1f97c82468e32c5a324dda1094eaec2ed5f18bd85fc7e43",
+    "src/models/inkling2.cpp": "6a3c4e1dee8c82426f0f4ef6d5bb3ed84e23e84d638451eb1ec9dd5e798627bd",
+    "ggml/src/ggml-common.h": "0061131b615c5721fc88a78feeb22c1f8c450f1c2646a317d80796a653bf595c"
+  },
+  "source_base_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "physical_layers": 24,
+  "physical_loop_range": [
+    6,
+    18
+  ],
+  "passes": 3,
+  "total_cache_slots": 48,
+  "global_cache_slots": 8,
+  "sliding_cache_slots": 40,
+  "sliding_window_tokens": 1024,
+  "single_sequence": true,
+  "ubatch_tokens": 32,
+  "projected_attention_payloads": [
+    {
+      "context_slot": 2048,
+      "kv_type_both": "f16",
+      "swa_cache_cells": 1280,
+      "global_mib": 64.0,
+      "swa_mib": 200.0,
+      "attention_total_mib": 264.0
+    },
+    {
+      "context_slot": 2048,
+      "kv_type_both": "q8_0",
+      "swa_cache_cells": 1280,
+      "global_mib": 34.0,
+      "swa_mib": 106.25,
+      "attention_total_mib": 140.25
+    },
+    {
+      "context_slot": 4096,
+      "kv_type_both": "f16",
+      "swa_cache_cells": 1280,
+      "global_mib": 128.0,
+      "swa_mib": 200.0,
+      "attention_total_mib": 328.0
+    },
+    {
+      "context_slot": 4096,
+      "kv_type_both": "q8_0",
+      "swa_cache_cells": 1280,
+      "global_mib": 68.0,
+      "swa_mib": 106.25,
+      "attention_total_mib": 174.25
+    },
+    {
+      "context_slot": 8192,
+      "kv_type_both": "f16",
+      "swa_cache_cells": 1280,
+      "global_mib": 256.0,
+      "swa_mib": 200.0,
+      "attention_total_mib": 456.0
+    },
+    {
+      "context_slot": 8192,
+      "kv_type_both": "q8_0",
+      "swa_cache_cells": 1280,
+      "global_mib": 136.0,
+      "swa_mib": 106.25,
+      "attention_total_mib": 242.25
+    },
+    {
+      "context_slot": 16384,
+      "kv_type_both": "f16",
+      "swa_cache_cells": 1280,
+      "global_mib": 512.0,
+      "swa_mib": 200.0,
+      "attention_total_mib": 712.0
+    },
+    {
+      "context_slot": 16384,
+      "kv_type_both": "q8_0",
+      "swa_cache_cells": 1280,
+      "global_mib": 272.0,
+      "swa_mib": 106.25,
+      "attention_total_mib": 378.25
+    },
+    {
+      "context_slot": 32768,
+      "kv_type_both": "f16",
+      "swa_cache_cells": 1280,
+      "global_mib": 1024.0,
+      "swa_mib": 200.0,
+      "attention_total_mib": 1224.0
+    },
+    {
+      "context_slot": 32768,
+      "kv_type_both": "q8_0",
+      "swa_cache_cells": 1280,
+      "global_mib": 544.0,
+      "swa_mib": 106.25,
+      "attention_total_mib": 650.25
+    },
+    {
+      "context_slot": 65536,
+      "kv_type_both": "f16",
+      "swa_cache_cells": 1280,
+      "global_mib": 2048.0,
+      "swa_mib": 200.0,
+      "attention_total_mib": 2248.0
+    },
+    {
+      "context_slot": 65536,
+      "kv_type_both": "q8_0",
+      "swa_cache_cells": 1280,
+      "global_mib": 1088.0,
+      "swa_mib": 106.25,
+      "attention_total_mib": 1194.25
+    },
+    {
+      "context_slot": 131072,
+      "kv_type_both": "f16",
+      "swa_cache_cells": 1280,
+      "global_mib": 4096.0,
+      "swa_mib": 200.0,
+      "attention_total_mib": 4296.0
+    },
+    {
+      "context_slot": 131072,
+      "kv_type_both": "q8_0",
+      "swa_cache_cells": 1280,
+      "global_mib": 2176.0,
+      "swa_mib": 106.25,
+      "attention_total_mib": 2282.25
+    },
+    {
+      "context_slot": 262144,
+      "kv_type_both": "f16",
+      "swa_cache_cells": 1280,
+      "global_mib": 8192.0,
+      "swa_mib": 200.0,
+      "attention_total_mib": 8392.0
+    },
+    {
+      "context_slot": 262144,
+      "kv_type_both": "q8_0",
+      "swa_cache_cells": 1280,
+      "global_mib": 4352.0,
+      "swa_mib": 106.25,
+      "attention_total_mib": 4458.25
+    },
+    {
+      "context_slot": 1048576,
+      "kv_type_both": "f16",
+      "swa_cache_cells": 1280,
+      "global_mib": 32768.0,
+      "swa_mib": 200.0,
+      "attention_total_mib": 32968.0
+    },
+    {
+      "context_slot": 1048576,
+      "kv_type_both": "q8_0",
+      "swa_cache_cells": 1280,
+      "global_mib": 17408.0,
+      "swa_mib": 106.25,
+      "attention_total_mib": 17514.25
+    }
+  ],
+  "excluded_from_projection": [
+    "convolution history, weight and compute buffers",
+    "quantized kernel compatibility",
+    "changing GPU placement",
+    "memory residency, paging and actual instruction recall"
+  ]
+}

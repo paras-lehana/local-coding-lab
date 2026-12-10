@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-10",
+  "scope": "Offline template execution using the native b13016 common C++ parser. No model output or API request validation.",
+  "template_sha256": "53a9035f3255945704b5857657cfb00c1165090c0641c4f782a0cbf268cc16dc",
+  "source_sha256": "cbb7042cbc2a935fee1e0f05c2988274e104d89011b5abbcdbcbdc17eaedb6f3",
+  "binary_sha256": "6d13a19c2ab64d5158de807f525b00eb3ee5cf3993c17736e3180169a2fbb3ef",
+  "default_and_explicit_high_match": true,
+  "xhigh_and_max_match": true,
+  "effort_render": {
+    "default": {
+      "renders": true,
+      "expected_effort_scalar": 0.9,
+      "bytes": 151,
+      "prompt_sha256": "b4abd27a6af12c9e203c6bc4b89e737561676bd820a161f1528d890167d9da7e"
+    },
+    "none": {
+      "renders": true,
+      "expected_effort_scalar": 0.0,
+      "bytes": 149,
+      "prompt_sha256": "a59898c39e37a0cdd6bfc54ace5952a8a93c51286d981fd019f64fe02c109afe"
+    },
+    "minimal": {
+      "renders": true,
+      "expected_effort_scalar": 0.1,
+      "bytes": 151,
+      "prompt_sha256": "efe428c46263216a4d00c26bd2f4408563c577342dc7395b4d80bc65d7730919"
+    },
+    "low": {
+      "renders": true,
+      "expected_effort_scalar": 0.2,
+      "bytes": 151,
+      "prompt_sha256": "761dd3e87dd92762434567fb4b989fc8a870614216c4f21709d0ef2b48379988"
+    },
+    "medium": {
+      "renders": true,
+      "expected_effort_scalar": 0.7,
+      "bytes": 151,
+      "prompt_sha256": "dd8a75ae42cdd2161f056954ffad0ba24216e2f9802e7fc85044e20bbbbd0015"
+    },
+    "high": {
+      "renders": true,
+      "expected_effort_scalar": 0.9,
+      "bytes": 151,
+      "prompt_sha256": "b4abd27a6af12c9e203c6bc4b89e737561676bd820a161f1528d890167d9da7e"
+    },
+    "xhigh": {
+      "renders": true,
+      "expected_effort_scalar": 0.99,
+      "bytes": 152,
+      "prompt_sha256": "715242b0c2aa90e3e26046c0aeef1a4c7ab44505b2076d228e8cac5f28f57d3f"
+    },
+    "max": {
+      "renders": true,
+      "expected_effort_scalar": 0.99,
+      "bytes": 152,
+      "prompt_sha256": "715242b0c2aa90e3e26046c0aeef1a4c7ab44505b2076d228e8cac5f28f57d3f"
+    },
+    "numeric-0.55": {
+      "renders": true,
+      "expected_effort_scalar": 0.55,
+      "bytes": 152,
+      "prompt_sha256": "b1267068bfc518ee4405d67fd669544cfbcac97aafe2832d0b6b871891e1587b"
+    },
+    "numeric-1.0": {
+      "renders": false,
+      "expected_effort_scalar": null,
+      "bytes": null,
+      "prompt_sha256": null
+    },
+    "ultra": {
+      "renders": false,
+      "expected_effort_scalar": null,
+      "bytes": null,
+      "prompt_sha256": null
+    }
+  }
+}

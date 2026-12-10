@@ -1275,7 +1275,7 @@
       "trained_checkpoint_id": "thinkingmachines/Inkling-2-Mini",
       "name": "Inkling2Mini26.4B-A3.4B",
       "status": "not-tried",
-      "stage": "announced",
+      "stage": "artifact_verified",
       "source": {
         "repo": "thinkingmachines/Inkling-2-Mini",
         "revision": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
@@ -1299,11 +1299,11 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "large-runtime-blocked",
-      "runtime_gate": "inkling2_loop absent in installed runtime; exact mixed tensor recipe required",
+      "runtime_gate": "Exact portable UD-IQ2_XXS fully verified. One 2K f16 CPU slot with minimal effort queued at current RAM, then the reviewed compact resident alternatives.",
       "test_question": "Looped model long-source retention and separate vision-document grounding",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
+        "artifact_identity": "Exact portable IQ2_XXS size and SHA-256 fully verified. Pinned author GGUF and alternate packs remain distinct.",
         "native_response": "not-tried",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
@@ -1315,8 +1315,19 @@
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/model-research/2026-12-02/inkling.md",
+      "evidence_reference": "reports/2026-12-10-inkling-mini-iq2-weight-verified.json",
+      "staged_artifact": {
+        "repo": "unsloth/Inkling-2-Mini-GGUF",
+        "revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+        "files": [
+          {
+            "filename": "Inkling-2-Mini-UD-IQ2_XXS.gguf",
+            "bytes": 8486237632,
+            "expected_sha256": "2f953a44281cf861b19ccfdb2ce65f7648e1e92bda4af3729893604fd907c544"
+          }
+        ]
+      }
     },
     {
       "roster_id": "M27",
