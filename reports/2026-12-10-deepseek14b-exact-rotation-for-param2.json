@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-10",
+  "scope": "Pinned inactive DeepSeek Q4 rotation for Param2 and exact prior replay closure",
+  "free_before_bytes": 13909164032,
+  "free_after_bytes": 22897270784,
+  "old_file": {
+    "repo": "unsloth/DeepSeek-R1-Distill-Qwen-14B-GGUF",
+    "revision": "7b05b58b41f623e66fc74cd27b35475267b2f3e3",
+    "filename": "DeepSeek-R1-Distill-Qwen-14B-Q4_K_M.gguf",
+    "bytes": 8988109984,
+    "sha256": "67a7933cf2ad596a393c8e13b30bc4da2d50b283e250b78554aed18817eca31c",
+    "restore_endpoint_prefix_verified": true,
+    "file": "DeepSeek-R1-Distill-Qwen-14B-Q4_K_M.gguf",
+    "expected_sha256": "67a7933cf2ad596a393c8e13b30bc4da2d50b283e250b78554aed18817eca31c",
+    "path_relative_models": "deepseek-r1-distill-qwen14b-7b05b58/DeepSeek-R1-Distill-Qwen-14B-Q4_K_M.gguf",
+    "restore_url": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-14B-GGUF/resolve/7b05b58b41f623e66fc74cd27b35475267b2f3e3/DeepSeek-R1-Distill-Qwen-14B-Q4_K_M.gguf",
+    "previous_isolated_scores_sha256": "bd0c0fd90bda196a65c66882325164c11f9d7d03a7f1563177f84daa0c4f815f",
+    "model_report_sha256": "e3d5b808fd85ac9980be7fb0e2222f2d71e916c536882f9028656188c9f0d866",
+    "future_conditions": "Exact long-context and Hindi-budget comparisons reopen after restoration."
+  },
+  "old_weight_full_sha256_verified": true,
+  "restore_4k_range_verified": true,
+  "old_file_absent": true,
+  "retirement_receipt_sha256": "1bddb964157729987592d484f20b646b60e63c8ba9c0aa28652a90e2e2d688ec",
+  "selected_artifact": {
+    "filename": "Param2-17B-A2.4B-Thinking-Q2_K.gguf",
+    "bytes": 6465181056,
+    "sha256": "6bc7f17b2cc872ecceac62787651a9208efb76a54c0bc0f273733023d8dc1854",
+    "url": "https://huggingface.co/arunmcops/Param2-17B-A2.4B-Thinking-GGUF/resolve/2245b8460a7956d2153815b7495880a804c1ae5a/Param2-17B-A2.4B-Thinking-Q2_K.gguf",
+    "revision": "2245b8460a7956d2153815b7495880a804c1ae5a"
+  },
+  "selected_quant": "Q2_K",
+  "target_resident_cap_gib": 4.5,
+  "new_full_weight_verified_at_this_stage": false,
+  "new_native_response_observed_at_this_stage": false,
+  "next_transfer_reserve_bytes": 13421772800,
+  "completed_lfm3_source_replay": {
+    "native_receipt_sha256": "65cd73468c2c67bf2968d8d8ce97644cb99d246bd1b653f33ae0d1e65a79a99d",
+    "result_sha256": "f6f0c4e1b3e51b9356b39abc0dea06106336c92ef0dff1178380312b553b6195",
+    "cases": [
+      "eager-3-typed-json",
+      "deferred-3-typed-json"
+    ]
+  }
+}

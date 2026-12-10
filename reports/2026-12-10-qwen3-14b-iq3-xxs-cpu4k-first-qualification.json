@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-10",
+  "model": "Qwen3-14B IQ3_XXS",
+  "roster_id": "M33",
+  "scope": "Publisher-sampler comparison at one fixed compact CPU profile",
+  "artifact": {
+    "filename": "Qwen_Qwen3-14B-IQ3_XXS.gguf",
+    "bytes": 5942666272,
+    "sha256": "a814fb65a1600c17db566cfc8496cadcb5be0883a58b33d289a9e3eefc157c14",
+    "url": "https://huggingface.co/bartowski/Qwen_Qwen3-14B-GGUF/resolve/bd080f768a6401c2d5a7fa53a2e50cd8218a9ce2/Qwen_Qwen3-14B-IQ3_XXS.gguf"
+  },
+  "full_hash_verified": true,
+  "portable_native_arguments": [
+    "llama-server.exe",
+    "--model",
+    "Qwen_Qwen3-14B-IQ3_XXS.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-qwen3-14b-iq3-xxs-cpu4k",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+  "native_cpu_only": true,
+  "resident_cap_gib": 4.5,
+  "slot_tokens": 4096,
+  "cpu_f16_kv_mib": 640.0,
+  "ready_seconds": 5.937999999994645,
+  "native_reasoning_budget_activations": 2,
+  "memory": {
+    "ram_free_gib": {
+      "min": 2.9558753967285156,
+      "max": 8.886283874511719
+    },
+    "commit_available_gib": {
+      "min": 11.125648498535156,
+      "max": 13.01431655883789
+    },
+    "process_working_set_gib": {
+      "min": 0.001922607421875,
+      "max": 4.500019073486328
+    },
+    "process_private_gib": {
+      "min": 0.000362396240234375,
+      "max": 0.8075485229492188
+    },
+    "process_page_fault_count": {
+      "min": 526,
+      "max": 280187886
+    }
+  },
+  "native_receipt_sha256": "6afa96098b5df283416498a595f33cf90a7faef4205b5bf3da04470f6ff62298",
+  "result_sha256": "e78a283040f28ac0993bf856484841647fac3d90bd8b66e8b1bf2874063b2ad1",
+  "command_sha256": "05dc9bce60ed1c920a6a42c7c66448efc98c6f8bef87aae261d2d19d6ac49e8a",
+  "transfer_sha256": "7045185c6937fbe2dc00e34bd4692dfd174e579fbac591a33d4ab765da1e7d18",
+  "native_stop_reason": "ram_free_gib below 3 or unavailable",
+  "ownership_closed_and_monitored_history_unchanged": true,
+  "observed_completed_model_response": true,
+  "cases": {
+    "greeting-off": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "raw_literal_exact": true,
+      "trimmed_literal_exact": true,
+      "expected_literal": "READY",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 19,
+        "total_tokens": 21,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 19,
+        "prompt_ms": 4535.689,
+        "prompt_per_token_ms": 238.72047368421053,
+        "prompt_per_second": 4.1889997308016484,
+        "predicted_n": 2,
+        "predicted_ms": 2580.992,
+        "predicted_per_token_ms": 2580.992,
+        "predicted_per_second": 0.38744792699861136
+      },
+      "wire_timing": {
+        "wall_seconds": 7.2189999999973224,
+        "finish_reason": "stop",
+        "first_event_seconds": 4.5939999999973224,
+        "first_content_seconds": 4.5939999999973224,
+        "error": null
+      },
+      "request_sha256": "ce7779899dd17aefc40026e1f39d21fcb268b0cd899e997969a59b37cb0488c0",
+      "response_sha256": "81c8fa66db9d32c908559816af777dacffccf2b0d9a217a9ceb11805a5188b0c",
+      "worker_error": null,
+      "controls": {
+        "temperature": 0.7,
+        "top_p": 0.8,
+        "top_k": 20,
+        "min_p": 0,
+        "seed": 73,
+        "max_tokens": 512,
+        "enable_thinking": false,
+        "reasoning_budget": null
+      },
+      "rendered_input_tokens": 19,
+      "visible_final": "READY",
+      "reasoning_characters": 0,
+      "latest_native_disposition": "normal complete",
+      "visible_final_sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526"
+    },
+    "greeting-on": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "raw_literal_exact": true,
+      "trimmed_literal_exact": true,
+      "expected_literal": "READY",
+      "usage": {
+        "completion_tokens": 106,
+        "prompt_tokens": 15,
+        "total_tokens": 121,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 15,
+        "prompt_ms": 3136.1,
+        "prompt_per_token_ms": 209.07333333333332,
+        "prompt_per_second": 4.783010745830809,
+        "predicted_n": 106,
+        "predicted_ms": 235118.401,
+        "predicted_per_token_ms": 2239.222866666667,
+        "predicted_per_second": 0.44658350666479735
+      },
+      "wire_timing": {
+        "wall_seconds": 238.31299999999464,
+        "finish_reason": "stop",
+        "first_event_seconds": 3.2039999999979045,
+        "first_content_seconds": 236.28199999999197,
+        "error": null
+      },
+      "request_sha256": "1c318a253343ed34c6692687a87dee190e8f400e8f830b88b4b4d57d59c5e691",
+      "response_sha256": "237a0345f6cf80b12d865b8a17914020918e90ab90d4955aa188f8e7601256a5",
+      "worker_error": null,
+      "controls": {
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0,
+        "seed": 73,
+        "max_tokens": 512,
+        "enable_thinking": true,
+        "reasoning_budget": 256
+      },
+      "rendered_input_tokens": 15,
+      "visible_final": "READY",
+      "reasoning_characters": 476,
+      "latest_native_disposition": "normal complete",
+      "visible_final_sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526"
+    },
+    "hindi-off": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "raw_literal_exact": true,
+      "trimmed_literal_exact": true,
+      "expected_literal": "logs/\u0906\u091c.txt",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 87,
+        "total_tokens": 93,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 87,
+        "prompt_ms": 13084.671,
+        "prompt_per_token_ms": 150.39851724137932,
+        "prompt_per_second": 6.649001721174342,
+        "predicted_n": 6,
+        "predicted_ms": 11490.634,
+        "predicted_per_token_ms": 2298.1268,
+        "predicted_per_second": 0.43513699940316614
+      },
+      "wire_timing": {
+        "wall_seconds": 24.60899999999674,
+        "finish_reason": "stop",
+        "first_event_seconds": 13.125,
+        "first_content_seconds": 13.125,
+        "error": null
+      },
+      "request_sha256": "8a1e6382ae23a2d2ce3d670659a8f448294d1660fa0dea5d30ffd117d9dc3605",
+      "response_sha256": "82e1bdf3c5bffbc2d1ae34dbe504898956cc8aaacd617ea4faa685b8fbd8927a",
+      "worker_error": null,
+      "controls": {
+        "temperature": 0.7,
+        "top_p": 0.8,
+        "top_k": 20,
+        "min_p": 0,
+        "seed": 73,
+        "max_tokens": 512,
+        "enable_thinking": false,
+        "reasoning_budget": null
+      },
+      "rendered_input_tokens": 87,
+      "visible_final": "logs/\u0906\u091c.txt",
+      "reasoning_characters": 0,
+      "latest_native_disposition": "normal complete",
+      "visible_final_sha256": "4862e17f0ffee0102fc470e08daa047f59158f4463a4ff234c3bbe1bfbac1b71"
+    },
+    "hindi-on": {
+      "status": "infrastructure_error",
+      "finish_reason": null,
+      "raw_literal_exact": null,
+      "trimmed_literal_exact": null,
+      "expected_literal": "logs/\u0906\u091c.txt",
+      "usage": null,
+      "timings": null,
+      "wire_timing": null,
+      "request_sha256": "c3aaf71fc75e56704017eb6b8e57c018d3f23222674358705c5926e6af93e45d",
+      "response_sha256": null,
+      "worker_error": "worker_exit_1",
+      "controls": {
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0,
+        "seed": 73,
+        "max_tokens": 512,
+        "enable_thinking": true,
+        "reasoning_budget": 256
+      },
+      "rendered_input_tokens": 83,
+      "visible_final": null,
+      "reasoning_characters": null,
+      "latest_native_disposition": "resource-stopped during inference with no terminal response",
+      "visible_final_sha256": null
+    }
+  },
+  "limits": [
+    "The on and off settings use different publisher samplers.",
+    "The final Hindi-on case ended at the Windows RAM floor before any finished response.",
+    "Process page faults include soft faults. No paired volume sample was completed.",
+    "This probe supplies no frozen coding or repository accuracy score."
+  ]
+}

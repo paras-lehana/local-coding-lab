@@ -3,7 +3,7 @@
   "review_date": "2026-12-10",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "43 distinct response-observed identities across 58 source-pinned targets. Fifteen targets await a sealed qualifying reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
+  "counting_note": "44 distinct response-observed identities across 58 source-pinned targets. Fourteen targets await a sealed qualifying reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -1576,9 +1576,9 @@
     {
       "roster_id": "M33",
       "trained_checkpoint_id": "Qwen/Qwen3-14B",
-      "name": "Qwen3-14B",
-      "status": "not-tried",
-      "stage": "artifact_verified",
+      "name": "Qwen3-14B IQ3_XXS",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "Qwen/Qwen3-14B",
         "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
@@ -1602,25 +1602,25 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "medium-conditional",
-      "runtime_gate": "IQ3_XXS is installed and hash-verified. The guarded CPU 4K native test with paired reasoning controls remains pending.",
+      "runtime_gate": "IQ3_XXS is installed and served three exact replies in the CPU 4K scope. The last case reached the host RAM running floor.",
       "test_question": "Dense scaling in accuracy per memory; don't inherit Qwen3-8B answers",
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "Exact 5.53 GiB IQ3_XXS full SHA-256 verified. Publisher Q4 and converter IQ2 through Q6 pins kept as separate options.",
-        "native_response": "not-tried",
+        "native_response": "Exact greetings with thinking off and cap 256, and exact Hindi path with thinking off. Hindi cap 256 stopped for RAM.",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
+        "long_context": "Measured 640 MiB CPU f16 K/V at 4K with short actual inputs. Occupied context and edited instructions remain open.",
+        "useful_precision_and_settings": "Publisher samplers with thinking off and native 256-token cap. Matched sampler, precision and cache controls remain open.",
         "model_specific_usp": "partial-or-not-tried",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": "docs/model-research/2026-12-07/dense14b-coding-and-reasoning-plan.md",
-      "evidence_reference": "reports/2026-12-10-qwen3-14b-iq3-xxs-weight-verified.json",
-      "staged_artifact": {
+      "model_report": "docs/model-research/2026-12-10/qwen3-14b-iq3-xxs.md",
+      "evidence_reference": "reports/2026-12-10-qwen3-14b-iq3-xxs-cpu4k-first-qualification.json",
+      "tested_artifact": {
         "repo": "bartowski/Qwen_Qwen3-14B-GGUF",
         "revision": "bd080f768a6401c2d5a7fa53a2e50cd8218a9ce2",
         "files": [

@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 43,
+  "declared_observed_identity_count": 44,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1572,6 +1572,28 @@
       "model_report": "docs/model-research/2026-12-10/param1-7b-base-q2.md",
       "checklist_complete": false,
       "checklist_reference": "docs/model-research/2026-12-10/param1-7b-base-q2.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "Qwen/Qwen3-14B",
+      "display_name": "Qwen3-14B IQ3_XXS",
+      "stage": "response_observed",
+      "artifact_sha256": "a814fb65a1600c17db566cfc8496cadcb5be0883a58b33d289a9e3eefc157c14",
+      "evidence_reference": "reports/2026-12-10-qwen3-14b-iq3-xxs-cpu4k-first-qualification.json",
+      "evidence_sha256": "5ecd397a5182450c34380f03031a09451c8e0dd96ab726b058b7320c9c4be40b",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Three exact native short replies from the same full IQ3_XXS artifact. The thinking-on Hindi request stopped at the RAM floor with no final.",
+      "source": {
+        "repo": "Qwen/Qwen3-14B",
+        "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+        "url": "https://huggingface.co/Qwen/Qwen3-14B/tree/40c069824f4251a91eefaf281ebe4c544efd3e18",
+        "license": "apache-2.0",
+        "architecture": "qwen3",
+        "scope": "Trained source pin and separate exact tested converter revision."
+      },
+      "model_report": "docs/model-research/2026-12-10/qwen3-14b-iq3-xxs.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-10/qwen3-14b-iq3-xxs.md",
       "checklist_status": "incomplete"
     }
   ],

@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · finish the first IQ3 dense comparison.** Verified three exact normal responses and one RAM-stopped Hindi case. At the same CPU profile the publisher's thinking setup delivered the greeting in 238.31 s and the thinking-off setup delivered it in 7.22 s. Appended distinct model evidence and queued the next source and Param2 checks. [Qwen3-14B model report](model-research/2026-12-10/qwen3-14b-iq3-xxs.md)
+
 **10 December · measure useful file behavior in the smaller memory profile.** The 0.6B Q8 case reaches a normal final after reading five exact sources and failing the Claude path. The grade remains 3/9 facts and 0/8 citations. The 14B IQ3_XXS transfer verified in parallel with no native inference during the transfer. The separately isolated Param-1-7B transfer follows the tiny Qwen Job closure. [Current results](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)
 
 **10 December · continue the plan with apps open.** Finished Devstral source-delivery verification and confined grading of LFM3’s publisher-sampler invoice. The native lanes retain their RAM and commit guards. Split weight verification from native admission for Qwen3-14B and advanced through the published Coder-14B exact-file rotation. [Campaign and findings](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)

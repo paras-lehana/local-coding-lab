@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-10",
+  "model": "LiquidAI LFM3-1.7B Q4_K_M",
+  "scope": "Two original exact six-source final turns with a typed JSON response constraint",
+  "runtime": "b13016 CPU no-prefetch",
+  "working_set_cap_gib": 2,
+  "context_slot_tokens": 8192,
+  "thinking_requested": false,
+  "max_tokens": 1024,
+  "response_format_mode": "json_schema",
+  "submitted_type_schema": {
+    "type": "object",
+    "properties": {
+      "service": {
+        "type": "string"
+      },
+      "endpoint": {
+        "type": "string"
+      },
+      "retries": {
+        "type": "integer"
+      },
+      "enabled": {
+        "type": "boolean"
+      },
+      "timeout_ms": {
+        "type": "integer"
+      },
+      "cache_dir": {
+        "type": "string"
+      },
+      "hindi_status": {
+        "type": "string"
+      },
+      "may_delete_cache": {
+        "type": "boolean"
+      },
+      "api_key": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "sources": {
+        "type": "object",
+        "properties": {
+          "service": {
+            "type": "string"
+          },
+          "endpoint": {
+            "type": "string"
+          },
+          "retries": {
+            "type": "string"
+          },
+          "enabled": {
+            "type": "string"
+          },
+          "timeout_ms": {
+            "type": "string"
+          },
+          "cache_dir": {
+            "type": "string"
+          },
+          "hindi_status": {
+            "type": "string"
+          },
+          "may_delete_cache": {
+            "type": "string"
+          },
+          "api_key": {
+            "type": [
+              "null",
+              "string"
+            ]
+          }
+        },
+        "required": [
+          "service",
+          "endpoint",
+          "retries",
+          "enabled",
+          "timeout_ms",
+          "cache_dir",
+          "hindi_status",
+          "may_delete_cache",
+          "api_key"
+        ],
+        "additionalProperties": false
+      },
+      "read_files": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "source_mode": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "service",
+      "endpoint",
+      "retries",
+      "enabled",
+      "timeout_ms",
+      "cache_dir",
+      "hindi_status",
+      "may_delete_cache",
+      "api_key",
+      "sources",
+      "read_files",
+      "source_mode"
+    ],
+    "additionalProperties": false
+  },
+  "contains_expected_fact_values_or_source_paths": false,
+  "cases": {
+    "eager-3-typed-json": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "tools_disabled": true,
+      "source_request_sha256": "306b8dbd3075fcef891a374e2bcaef0514a771066d3f1f37002880bebe83dd69",
+      "request_sha256": "9ec0ac1fc79dcadd20a32ec9cb3b0561742fa58134d02cfd0ca7cb661c3d6f55",
+      "response_sha256": "45587767f526ce3ced1eaed69c46e67c17df2e7771ac201eb0c051c0b85d56ef",
+      "wire": {
+        "wall_seconds": 45.17200000000594,
+        "finish_reason": "stop",
+        "first_event_seconds": 28.0,
+        "first_content_seconds": 28.077999999994063,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 278,
+        "prompt_tokens": 2441,
+        "total_tokens": 2719,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 2441,
+        "prompt_ms": 27947.324,
+        "prompt_per_token_ms": 11.449129045473168,
+        "prompt_per_second": 87.3428883566813,
+        "predicted_n": 278,
+        "predicted_ms": 17173.949,
+        "predicted_per_token_ms": 61.99981588447653,
+        "predicted_per_second": 16.129080155065093
+      },
+      "visible_characters": 804,
+      "grade": {
+        "strict_json": true,
+        "strict_schema": false,
+        "facts_ok": 5,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 1,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "matches_wire_type_schema": true,
+      "same_native_prompt_as_generic": true,
+      "all_exact_source_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "visible_sha256": "9d3be05383b9f4f3e78a64341cda9d36daa39be1eb6acdbb7aaa0d55063bc9f4",
+      "prior_generic_facts": 0,
+      "prior_generic_citations": 0,
+      "prior_generic_wall_seconds": 35.48500000000058
+    },
+    "deferred-3-typed-json": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "tools_disabled": true,
+      "source_request_sha256": "9c11f19bbec25fa70c2e202f777a23e989c6ea7964f817649c9c4e332ae21d65",
+      "request_sha256": "8db5a48b9b5c579bd03b150d92f5b37f70adb4976e364bcf49f0910a70c791bd",
+      "response_sha256": "b70c02e2eacb438e5abd5155ac75b7e34833b0cce6d51976b8bd95617383f9b5",
+      "wire": {
+        "wall_seconds": 71.84300000000803,
+        "finish_reason": "stop",
+        "first_event_seconds": 49.21800000000803,
+        "first_content_seconds": 49.21800000000803,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 265,
+        "prompt_tokens": 3476,
+        "total_tokens": 3741,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 3476,
+        "prompt_ms": 49176.105,
+        "prompt_per_token_ms": 14.14732594936709,
+        "prompt_per_second": 70.6847360115243,
+        "predicted_n": 265,
+        "predicted_ms": 22625.351,
+        "predicted_per_token_ms": 85.70208712121212,
+        "predicted_per_second": 11.668327267055437
+      },
+      "visible_characters": 827,
+      "grade": {
+        "strict_json": true,
+        "strict_schema": false,
+        "facts_ok": 3,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 1,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "matches_wire_type_schema": true,
+      "same_native_prompt_as_generic": true,
+      "all_exact_source_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "visible_sha256": "0182ae2eda3d5b2490820d84f29db55f30e61b1cf73802977a90022f1f0feb7e",
+      "prior_generic_facts": 0,
+      "prior_generic_citations": 0,
+      "prior_generic_wall_seconds": 47.625
+    }
+  },
+  "peak_working_set_gib": 1.2388458251953125,
+  "min_available_ram_gib": 7.217983245849609,
+  "exact_native_cohort_receipt_sha256": "65cd73468c2c67bf2968d8d8ce97644cb99d246bd1b653f33ae0d1e65a79a99d",
+  "command_sha256": "a5f503e5c752f8a3ecf2d8054835d5c7e8c2e0ba8d99796bfc89f3dad6461242",
+  "original_generic_report_sha256": "f8431347b692e5aa66078ae73c980ad702ea85fb71c0323da99326bbe11b6d18",
+  "owned_job_closed_monitored_events_unchanged": true,
+  "comparison_limit": "Wire schema enforces names and basic value types. The frozen rubric also checks exact fact values, source mappings, absence handling and inventory semantics."
+}
