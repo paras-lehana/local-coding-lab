@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-10",
+  "scope": "Bounded GGUF metadata and installed base source checks, without model weights or inference",
+  "artifact": {
+    "filename": "gpt-oss-20b-MXFP4.gguf",
+    "bytes": 12109566624,
+    "expected_sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901",
+    "url": "https://huggingface.co/ggml-org/gpt-oss-20b-GGUF/resolve/41e8a94d15d62070b36cf4553a0250717ecf46b8/gpt-oss-20b-MXFP4.gguf",
+    "revision": "41e8a94d15d62070b36cf4553a0250717ecf46b8"
+  },
+  "prefix_bytes": 26214400,
+  "prefix_sha256": "8252bd57433b9c59b6ddf9bf701ebae212f7852f91783d745a3acbe84e8bee15",
+  "parsed_metadata_bytes": 12980357,
+  "metadata": {
+    "general.architecture": "gpt-oss",
+    "gpt-oss.block_count": 24,
+    "gpt-oss.context_length": 131072,
+    "gpt-oss.expert_count": 32,
+    "gpt-oss.expert_used_count": 4,
+    "tokenizer.ggml.model": "gpt2",
+    "tokenizer.ggml.pre": "gpt-4o",
+    "tokenizer.ggml.bos_token_id": 199998,
+    "tokenizer.ggml.eos_token_id": 200002
+  },
+  "tensor_count": 459,
+  "template_sha256": "a4c9919cbbd4acdd51ccffe22da049264b1b73e59055fa58811a99efbd7c8146",
+  "template_signals": {
+    "reasoning_effort": true,
+    "<|start|>": true,
+    "<|channel|>": true,
+    "<|message|>": true,
+    "<|call|>": true,
+    "<|return|>": true
+  },
+  "local_runtime_source": {
+    "base_commit": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+    "x86_mxfp4_dot_product_source": true
+  },
+  "required_free_bytes_with_reserve": 25531339424,
+  "full_artifact_installed": false,
+  "native_tests_complete": false
+}

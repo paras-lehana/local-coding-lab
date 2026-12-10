@@ -1185,7 +1185,7 @@
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": null,
+      "model_report": "docs/model-research/2026-12-10/sarvam-m.md",
       "evidence_reference": null
     },
     {
@@ -1902,7 +1902,7 @@
       "trained_checkpoint_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
       "name": "MistralSmall3.2-24B-Instruct2506",
       "status": "not-tried",
-      "stage": "announced",
+      "stage": "artifact_verified",
       "source": {
         "repo": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
         "revision": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
@@ -1926,11 +1926,11 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "medium-conditional",
-      "runtime_gate": "mistral3 graph exists; text baseline then separately pinned projector",
+      "runtime_gate": "Exact IQ2_XXS transfer verified. First 2K CPU scope deferred at 7.78 GiB against 8 GiB, prior to native load. The staged 3.5 GiB retry requires 7.5 GiB available.",
       "test_question": "Instruction/tool control and document understanding if vision runtime qualified",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
+        "artifact_identity": "Community IQ2_XXS full SHA-256 verified; publisher and higher quant pins remain separate.",
         "native_response": "not-tried",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
@@ -1942,8 +1942,19 @@
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/model-research/2026-12-10/mistral-family-low-bit.md",
+      "evidence_reference": "reports/2026-12-10-mistral-small32-iq2-cpu2k-preload.json",
+      "staged_artifact": {
+        "repo": "unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
+        "revision": "b750ec2299225e492f1bd27cab88a0a595fa848f",
+        "files": [
+          {
+            "filename": "Mistral-Small-3.2-24B-Instruct-2506-UD-IQ2_XXS.gguf",
+            "bytes": 6750916128,
+            "expected_sha256": "b1bbe74d0b4c094c1b38bb6625415e4574f098119c10ba12c134a67574a17b2c"
+          }
+        ]
+      }
     },
     {
       "roster_id": "M40",
@@ -2118,7 +2129,7 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "medium-conditional",
-      "runtime_gate": "gpt-oss graph/Harmony parser source exists; Ampere MXFP4 path and CPU placement qualification",
+      "runtime_gate": "Pinned GGUF architecture and Harmony preview, and x86 MXFP4 base source check passed. Exact full transfer and native effort controls pending.",
       "test_question": "Native effort comparison with exact low/medium/high semantics; no invented xhigh",
       "checklist": {
         "status": "incomplete",
@@ -2134,8 +2145,8 @@
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/model-research/2026-12-10/gpt-oss-20b-mxfp4.md",
+      "evidence_reference": "reports/2026-12-10-gpt-oss20b-mxfp4-harmony-preflight.json"
     },
     {
       "roster_id": "M44",
