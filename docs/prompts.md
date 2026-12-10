@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · close matched thinking and isolated SQL.** Verified both actual Magistral renders against the offline template bytes and graded the original Devstral query in the network-isolated SQLite fixture. Losslessly reclaim report storage during the idle boundary and continue the existing native trials. [Magistral](../reports/2026-12-11-magistral-iq2-1p5-concise-thinking.json) · [SQL](../reports/2026-12-11-devstral-iq2-sql-isolated-grade.json) · [Storage](../reports/2026-12-11-sealed-report-physical-space-recovery.json)
+
 **11 December · retain the actual capped Qwen3 file-workflow deadline.** Compared source, question and rubric hashes with the earlier complete run. Verified one returned tool source on the wire and saved the final stream counts and closed CPU Job receipt. [Compact Qwen3 evidence](../reports/2026-12-11-qwen3-14b-iq3-2p0-cap256-files.json)
 
 **11 December · add the eleven new local-inference articles to the plan.** Read the ten supplied texts, the Strata article, current methodology and the measured comparison. Recorded the author's result, local implication and test for each article. Ranked models by completed task evidence. Put the pinned compact Granite transfer behind the verified archive check and added a disk-reserve regression test. [Article ledger](../articles.md) · [Ranked handoff](tasks/2026-12-05-qwen4-35b-plan/2026-12-11-article-decisions-and-handoff.md)

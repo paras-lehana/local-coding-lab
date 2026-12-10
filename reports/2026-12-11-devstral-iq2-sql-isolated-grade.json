@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-11",
+  "model": "Devstral Small 2507 UD-IQ2_XXS",
+  "scope": "Unchanged source-only SQL from the earlier native 4K CPU f16 run. Network-isolated WSL SQLite grade.",
+  "native_inference_repeated": false,
+  "grade_receipt_sha256": "7fc59f7aa19412f88e8dd59791f6e4d114525c90e768a86c10cbe8aee4913672",
+  "source_for_review": {
+    "task": "sql_islands",
+    "response_sha256": "84ced9fe354b709dfa9130b1ae25fea08b038abc420a96d29a5734f616249491",
+    "request_sha256": "625bcf383351ba7b8712c39f3cdcc507e9ef3046a8cbc8ed6d11c0a430cc7c03",
+    "collector_case_sha256": "e95f6129beb3304905b30011eafd373ae786d84fd52d7fed46aa80e5e55674cf",
+    "reviewed_entire_visible_source_sha256": "4e801df05862798f0f729b9a9f7b163fd8172788109e1a5a010e3c93ccc65525",
+    "source_only_presentation": true,
+    "template_tokens": 117,
+    "review_observation": "Whole reply is a single read-only SQL attempt. A WITH clause follows GROUP BY and the query groups by individual start/end columns."
+  },
+  "native_terminal": {
+    "closure": {
+      "receipt_sha256": "d9fcfe6ff2a6dcce5dafe8bb0c0bb441fdeeb3d92f9b987c7b6729b1847299ab",
+      "event_history_sha256": "324eca046f292bfb54f57ff29162353fa0a3d2b0c41986ba99ba9191323b9ad8"
+    },
+    "full_native_result_sha256": "990fd0cad57563c890f599f2d76ecff932fe6a86fc6c5dfb2048ee5bb4175531"
+  },
+  "isolated_grade": {
+    "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+    "outcome_sha256": "e0188a6f887a06dbe4d3aa303393662b7273399d4cf9b1e736ba8ad816333ca9",
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 0,
+    "checks_run": 20,
+    "all_frozen_checks_reached": true
+  }
+}

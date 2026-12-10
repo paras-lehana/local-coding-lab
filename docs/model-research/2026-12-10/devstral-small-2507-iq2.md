@@ -46,6 +46,8 @@ Devstral returned a source-only SQLite answer in **350.41 s**, with **117 input 
 
 Devstral's compact TTL/LRU request reached the **1,200 s** deadline with **1,453 visible characters** and one opening code fence. The last native counter was **351 generated tokens**. The incomplete stream has no behavior grade. The same owned Job delivered the reviewed SQLite reply and then closed cleanly. [Closed frozen-code Job](../../../reports/2026-12-11-devstral-iq2-compact-frozen-code-closed.json)
 
+**11 December · isolated SQLite grade.** All 20 frozen checks ran on the exact source and **0/20** passed. The separate 4.5 GiB resident test returned to the original six-file question after a fresh admission measured **9.01 GiB** available RAM. Its 1.5 GiB predecessor delivered all six exact sources but did not complete the answer. [Isolated SQLite grade](../../../reports/2026-12-11-devstral-iq2-sql-isolated-grade.json) · [Original six-file test](../../../reports/2026-12-10-devstral-iq2-cpu-1p5-files.json)
+
 ## Checklist
 
 | Item | Current evidence |
@@ -53,7 +55,7 @@ Devstral's compact TTL/LRU request reached the **1,200 s** deadline with **1,453
 | Identity and provenance | Full weight SHA-256 verified on transfer. The pinned GGUF declares 40 layers, 32 query heads, 8 KV heads and 131,072-token native context. |
 | Short-request qualification | Done for the implicit and concise explicit system variants. Empty and fixture-specific prompt variants have renderer evidence and await separate literal replies. |
 | Instructions and actual files | Six exact tool results reached a 1,451-token native request at both caps. The 4.5 GiB attempt crossed the RAM floor. The 1.5 GiB attempt reached the 20-minute cutoff with a partial answer. Facts and citations remain ungraded. |
-| Executable coding | SQLite delivered an unchanged source-only query with a syntax defect at 1.5 GiB resident. Its isolated grade is queued. TTL/LRU ended at the 20-minute deadline with an unfinished code fence. TypeScript, JavaScript and expanded coding coverage remain open. |
+| Executable coding | SQLite delivered an unchanged source-only query with a syntax defect and scored 0/20 at 1.5 GiB resident. TTL/LRU ended at the 20-minute deadline with an unfinished code fence. TypeScript, JavaScript and expanded coding coverage remain open. |
 | Context and memory | 320 MiB CPU f16 attention at 2K and 640 MiB at 4K. The 4K prefill reached 1,451 actual tokens. Cache precision, higher occupancy and changed-rule reuse require matched trials. |
 | Precision and tuning | Initial UD-IQ2_XXS CPU scope. Q4 weights, CPU q8_0 KV and GPU placement each need an independently admitted profile. The embedded template lacks Qwen-style effort controls. |
 | Advertised strengths | Measure actual tool calls and exact multi-file editing. The source checkpoint is text-only. |
