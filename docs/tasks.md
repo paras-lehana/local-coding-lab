@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · close the four Qwen4 checkpoint settings.** Four checkpoints at 1,024-token spacing preserved the snapshot before the changed rule at token 3,027. Reused 3,009 of 6,236 input tokens and finished a correct strict answer in **570.92 s**. Two checkpoints at the same spacing returned the same answer in **889.36 s** after full prefill. The original preload refusal and the clean native retry remain separate. [Exact native retry](../reports/2026-12-10-qwen4-multiturn-6236-cp4-spacing1024-closed.json) · [Model comparison of all four settings](tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md)
+
 **10 December · apply the changed Qwen4 rule and close the first multi-turn run.** The edited request reused zero of 6,236 tokens and delivered all seven facts and six source mappings in **931.14 s**. With the source omitted the model returned exact `UNKNOWN` in **30.38 s**. The original Job closed cleanly and the next matched run started with two checkpoints and 1,024-token spacing. [All four cases and measured memory](../reports/2026-12-10-qwen4-multiturn-6236-cp2-spacing8192-closed.json)
 
 **10 December · seal Qwen4's first multi-turn pair.** The exact repeat preserved the result and reused 6,232 of 6,236 input tokens. Native prefill dropped from 728.73 to 1.47 seconds. The same Job advanced to the changed linked instruction with the two surviving snapshots after its edit position. [First two measured cases](../reports/2026-12-10-qwen4-multiturn-6236-cp2-spacing8192-first-pair.json)

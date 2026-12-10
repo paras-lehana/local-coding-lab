@@ -1,15 +1,15 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
-**10 December · completed four-turn CPU history.** Q4's repeat reused 6,232 of 6,236 input tokens and reduced total turnaround from **852.66 to 117.94 s** with identical output. The middle edit forced a full prefill and returned the new instruction correctly in **931.14 s**. The omitted instruction returned exact `UNKNOWN`. All three complete source answers passed seven facts and six mappings. The two snapshots use a separate **126.188 MiB** of native state, and the 8K slot uses **106.25 MiB** for attention and indexing. The next settings test which snapshots survive the exact same edit. [Run data](../../../reports/2026-12-10-qwen4-multiturn-6236-cp2-spacing8192-closed.json)
+**10 December · four-turn CPU history and changed rules.** A matched set of four one-slot, 8K CPU q8_0 runs held the exact 6,236-token input, weights, four CPU threads and 4 GiB working-set cap fixed. Four checkpoints at 1,024-token spacing retained a state at token 3,009, just before the changed rule at 3,027. The model read the remaining 3,227 tokens and returned the correct new rule. [Completed four-checkpoint run](../../../reports/2026-12-10-qwen4-multiturn-6236-cp4-spacing1024-closed.json)
 
 | Checkpoint count and minimum spacing | Cold | Exact repeat | Middle edit | Source omitted |
 |---|---:|---:|---:|---:|
 | Two, 8,192 tokens | 852.66 s | 117.94 s, 6,232 reused | 931.14 s, zero reused | 30.38 s, exact `UNKNOWN` |
 | Two, 1,024 tokens | 915.53 s | 135.69 s, 6,232 reused | 889.36 s, zero reused | 28.36 s, exact `UNKNOWN` |
 | Four, 8,192 tokens | 874.14 s | 120.28 s, 6,232 reused | 952.61 s, 13 reused | 27.47 s, exact `UNKNOWN` |
-| Four, 1,024 tokens | Capacity rejected before load at 9.84 GiB available RAM | Pending | Pending | Pending |
+| Four, 1,024 tokens | 910.80 s | 143.63 s, 6,232 reused | 570.92 s, 3,009 reused | 28.64 s, exact `UNKNOWN` |
 
-All three middle edits used the new rule, passing all seven facts and six source mappings. Tighter spacing created a checkpoint at token 3,009 but evicted it once the end-of-prompt checkpoints filled both slots. The wide-spacing four-checkpoint run kept token 13 before the change and used it. All three Jobs closed with unchanged monitored event history. [8,192-token setting](../../../reports/2026-12-10-qwen4-multiturn-6236-cp2-spacing8192-closed.json) [Two, 1,024 spacing](../../../reports/2026-12-10-qwen4-multiturn-6236-cp2-spacing1024-closed.json) [Four, 8,192 spacing](../../../reports/2026-12-10-qwen4-multiturn-6236-cp4-spacing8192-closed.json)
+All four middle edits used the new rule and passed seven facts and six source mappings. With 1,024-token spacing, two checkpoints evicted the state at 3,009. Four kept it, lowering middle-edit prefill from **769.84 to 449.45 s** with identical visible answers and 229 generated tokens in each arm. The four-checkpoint run retained **252.376 MiB** of snapshots, up from **126.188 MiB** with two. It reached **1.206 GiB** private commit and **4.00 GiB** resident, with **5.08 GiB** minimum available host RAM. A first admission at **9.84 GiB** was refused and kept separately. All four native Jobs closed with unchanged monitored events. Later turns must carry the relevant input for a live client to realize these gains. [Two, 8,192 spacing](../../../reports/2026-12-10-qwen4-multiturn-6236-cp2-spacing8192-closed.json) · [Two, 1,024 spacing](../../../reports/2026-12-10-qwen4-multiturn-6236-cp2-spacing1024-closed.json) · [Four, 8,192 spacing](../../../reports/2026-12-10-qwen4-multiturn-6236-cp4-spacing8192-closed.json) · [Pre-load refusal](../../../reports/2026-12-10-qwen4-context-admission-and-serial-handoff.json)
 
 ## 10 December higher-precision experiment design
 

@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-10",
+  "scope": "Publisher revision and bounded GGUF header reads",
+  "publisher_revision": "cd0c74c575b5c416f3011b5b4c298077f26ca8c2",
+  "publisher_api": "https://huggingface.co/api/models/LiquidAI/LFM3-1.7B-GGUF/revision/cd0c74c575b5c416f3011b5b4c298077f26ca8c2?blobs=true",
+  "publisher_sampling": {
+    "temperature": 0.1,
+    "top_k": 50,
+    "repeat_penalty": 1.1
+  },
+  "sampled_free_disk_bytes": 13622788096,
+  "disk_reserve_bytes": 13421772800,
+  "variants": {
+    "Q4_K_M": {
+      "filename": "LFM3-1.7B-Q4_K_M.gguf",
+      "bytes": 1099627808,
+      "publisher_sha256": "3793e1e6e2266919d6e015287221b41100175a98eddaba92e111aed3b05c93c4",
+      "artifact_url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/LFM3-1.7B-Q4_K_M.gguf",
+      "relationship_to_measured_checkpoint": "same checkpoint, measured control",
+      "verified_prefix_sha256": "5b32e392f0b54906aa501d2a1ac1cea6a6749fa6dec21d67e5a414d97572b810",
+      "verified_prefix_bytes": 8388608,
+      "architecture": "lfm3",
+      "file_type": 15,
+      "context_length": 262144,
+      "tensor_count": 287,
+      "tensor_storage_types": {
+        "0": 133,
+        "12": 136,
+        "14": 18
+      },
+      "template_sha256": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+      "tokenizer_scalars": {
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.pre": "lfm2",
+        "tokenizer.ggml.bos_token_id": 124894,
+        "tokenizer.ggml.eos_token_id": 124900,
+        "tokenizer.ggml.padding_token_id": 124893,
+        "tokenizer.ggml.add_bos_token": false,
+        "tokenizer.ggml.add_eos_token": false
+      },
+      "template_matches_measured": true,
+      "tokenizer_scalars_match_measured": true,
+      "byte_delta_vs_measured": 0,
+      "download_min_free_bytes": 14521400608,
+      "sampled_shortfall_bytes": 898612512
+    },
+    "QAD-Q4_0": {
+      "filename": "LFM3-1.7B-QAD-Q4_0.gguf",
+      "bytes": 1049615680,
+      "publisher_sha256": "43a7d09a0e9cba91b63eb7052488b9564569bddfd65754d2e426465e572a7452",
+      "artifact_url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/LFM3-1.7B-QAD-Q4_0.gguf",
+      "relationship_to_measured_checkpoint": "different trained distillation checkpoint",
+      "verified_prefix_sha256": "5616efc79acfbd907fc7a2f5009df7eead4a98c8b56fed8ed46da560248f0c80",
+      "verified_prefix_bytes": 8388608,
+      "architecture": "lfm3",
+      "file_type": 2,
+      "context_length": 262144,
+      "tensor_count": 287,
+      "tensor_storage_types": {
+        "0": 133,
+        "14": 1,
+        "2": 153
+      },
+      "template_sha256": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+      "tokenizer_scalars": {
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.pre": "lfm2",
+        "tokenizer.ggml.bos_token_id": 124894,
+        "tokenizer.ggml.eos_token_id": 124900,
+        "tokenizer.ggml.padding_token_id": 124893,
+        "tokenizer.ggml.add_bos_token": false,
+        "tokenizer.ggml.add_eos_token": false
+      },
+      "template_matches_measured": true,
+      "tokenizer_scalars_match_measured": true,
+      "byte_delta_vs_measured": -50012128,
+      "download_min_free_bytes": 14471388480,
+      "sampled_shortfall_bytes": 848600384
+    },
+    "Q6_K": {
+      "filename": "LFM3-1.7B-Q6_K.gguf",
+      "bytes": 1427638304,
+      "publisher_sha256": "54e1bd947c77167823d45bf495f1c3e2d226ca7fb242f83cfa141ee3a6ab55c6",
+      "artifact_url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/LFM3-1.7B-Q6_K.gguf",
+      "relationship_to_measured_checkpoint": "same checkpoint, higher weight precision",
+      "verified_prefix_sha256": "00ef06cbfb5d08302dfb4b5601a9a9b70694eb154ed7d303dffd7962ad47f7d8",
+      "verified_prefix_bytes": 8388608,
+      "architecture": "lfm3",
+      "file_type": 18,
+      "context_length": 262144,
+      "tensor_count": 287,
+      "tensor_storage_types": {
+        "0": 133,
+        "14": 154
+      },
+      "template_sha256": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+      "tokenizer_scalars": {
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.pre": "lfm2",
+        "tokenizer.ggml.bos_token_id": 124894,
+        "tokenizer.ggml.eos_token_id": 124900,
+        "tokenizer.ggml.padding_token_id": 124893,
+        "tokenizer.ggml.add_bos_token": false,
+        "tokenizer.ggml.add_eos_token": false
+      },
+      "template_matches_measured": true,
+      "tokenizer_scalars_match_measured": true,
+      "byte_delta_vs_measured": 328010496,
+      "download_min_free_bytes": 14849411104,
+      "sampled_shortfall_bytes": 1226623008
+    },
+    "Q8_0": {
+      "filename": "LFM3-1.7B-Q8_0.gguf",
+      "bytes": 1846238496,
+      "publisher_sha256": "8f6b24182258205e9e01e21f1f24a1f208c1e8115578825d202ce39976af20b6",
+      "artifact_url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/LFM3-1.7B-Q8_0.gguf",
+      "relationship_to_measured_checkpoint": "same checkpoint, higher weight precision",
+      "verified_prefix_sha256": "34f90f8479d88adc76a72eed840c80d1b3e914b86b7946c6569f4a7174f41dae",
+      "verified_prefix_bytes": 8388608,
+      "architecture": "lfm3",
+      "file_type": 7,
+      "context_length": 262144,
+      "tensor_count": 287,
+      "tensor_storage_types": {
+        "0": 133,
+        "8": 154
+      },
+      "template_sha256": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+      "tokenizer_scalars": {
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.pre": "lfm2",
+        "tokenizer.ggml.bos_token_id": 124894,
+        "tokenizer.ggml.eos_token_id": 124900,
+        "tokenizer.ggml.padding_token_id": 124893,
+        "tokenizer.ggml.add_bos_token": false,
+        "tokenizer.ggml.add_eos_token": false
+      },
+      "template_matches_measured": true,
+      "tokenizer_scalars_match_measured": true,
+      "byte_delta_vs_measured": 746610688,
+      "download_min_free_bytes": 15268011296,
+      "sampled_shortfall_bytes": 1645223200
+    },
+    "NVFP4": {
+      "filename": "LFM3-1.7B-NVFP4.gguf",
+      "bytes": 1280019776,
+      "publisher_sha256": "462c2379586a45b30fe3dbfa30e6ff08cbb440734d6934689e24e4fe59a67bec",
+      "artifact_url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/LFM3-1.7B-NVFP4.gguf",
+      "relationship_to_measured_checkpoint": "different separately quantized checkpoint",
+      "verified_prefix_sha256": "f29deedee61607676f0b7f153f569614b4aed95444a8f1ea2b4730b7c69f9599",
+      "verified_prefix_bytes": 8388608,
+      "architecture": "lfm3",
+      "file_type": 7,
+      "context_length": 262144,
+      "tensor_count": 431,
+      "tensor_storage_types": {
+        "0": 277,
+        "40": 72,
+        "8": 82
+      },
+      "template_sha256": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+      "tokenizer_scalars": {
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.pre": "lfm2",
+        "tokenizer.ggml.bos_token_id": 124894,
+        "tokenizer.ggml.eos_token_id": 124900,
+        "tokenizer.ggml.padding_token_id": 124893,
+        "tokenizer.ggml.add_bos_token": false,
+        "tokenizer.ggml.add_eos_token": false
+      },
+      "template_matches_measured": true,
+      "tokenizer_scalars_match_measured": true,
+      "byte_delta_vs_measured": 180391968,
+      "download_min_free_bytes": 14701792576,
+      "sampled_shortfall_bytes": 1079004480
+    }
+  },
+  "complete_weight_download_attempted": false,
+  "inference_attempted": false,
+  "trial_order": [
+    "Finish Q4_K_M sampling and exact six-file finals",
+    "Q6_K on the unchanged sampler, file and coding controls when disk admits",
+    "QAD Q4_0 as an independent compact checkpoint, using the identical inputs",
+    "Q8_0 if Q6_K shows an improvement or defects attributable to precision remain"
+  ],
+  "interpretation": "GGUF metadata, template and tokenizer scalar agreement do not prove equal tokenizer arrays or output. NVFP4 targets Blackwell acceleration and is not the priority for the Ampere RTX 3080. QAD changes training as well as storage precision."
+}
