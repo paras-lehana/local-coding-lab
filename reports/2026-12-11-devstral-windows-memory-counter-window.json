@@ -1,0 +1,47 @@
+{
+  "date_local": "2026-12-11",
+  "scope": "Three Windows memory-manager samples during the still-running Devstral TTL/LRU request",
+  "sample_sha256": "4bead79cf5199ef2b2b7abcfb20b75ec3485a022ffb7ea1c4bdb8cc7bdeb187c",
+  "sample_count": 3,
+  "sample_time_utc": [
+    "2026-12-10T19:27:31.0940485Z",
+    "2026-12-10T19:27:34.3909557Z",
+    "2026-12-10T19:27:37.6943992Z"
+  ],
+  "ranges_bytes": {
+    "available_bytes": [
+      7908986880,
+      8075186176
+    ],
+    "standby_bytes": [
+      5754638336,
+      5916704768
+    ],
+    "free_zero_bytes": [
+      2104299520,
+      2190680064
+    ],
+    "committed_bytes": [
+      69908869120,
+      70013681664
+    ],
+    "commit_limit_bytes": [
+      100650459136,
+      100650459136
+    ],
+    "llama_resident_bytes": [
+      1610211328,
+      1610629120
+    ],
+    "llama_private_commit_bytes": [
+      873279488,
+      873279488
+    ]
+  },
+  "largest_available_accounting_difference_bytes": 229376,
+  "standby_fraction_of_available": [
+    0.7276075208257268,
+    0.7376724609423873
+  ],
+  "interpretation": "Windows includes reclaimable standby pages in available physical memory. The 1.5 GiB process working set and private commit are separate observations."
+}
