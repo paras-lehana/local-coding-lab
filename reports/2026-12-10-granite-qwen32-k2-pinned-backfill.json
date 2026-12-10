@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-10",
+  "scope": "Read-only publisher and convertor checks for three distinct backup candidates",
+  "runtime_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "candidates": {
+    "M34": {
+      "repo": "bartowski/Qwen_Qwen3-32B-GGUF",
+      "revision": "533fbb1ae5f2ce96c9171acc169e1f68f9352eca",
+      "filename": "Qwen_Qwen3-32B-IQ2_XXS.gguf",
+      "bytes": 9019913536,
+      "sha256": "d4d1629104f8d73e39173a5c6c08646a8ba1aa4147071934ab82596adc1c3946",
+      "url": "https://huggingface.co/bartowski/Qwen_Qwen3-32B-GGUF/resolve/533fbb1ae5f2ce96c9171acc169e1f68f9352eca/Qwen_Qwen3-32B-IQ2_XXS.gguf",
+      "prefix_sha256": "9569721dab56106fe7f386337f0979b41168085c9b289f575ecf2571be22147d",
+      "prefix_bytes": 18874368,
+      "metadata_bytes": 5933575,
+      "tensor_count": 707,
+      "metadata": {
+        "general.architecture": "qwen3",
+        "qwen3.block_count": 64,
+        "qwen3.context_length": 32768,
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.pre": "qwen2",
+        "tokenizer.ggml.eos_token_id": 151645,
+        "tokenizer.ggml.bos_token_id": 151643,
+        "tokenizer.ggml.add_bos_token": false
+      },
+      "template_sha256": "5595e8741bb5500f9d395e05a0aefe6ca1e8d54c5dd8b98bcf7760d895fdc6e6",
+      "template_switches": {
+        "enable_thinking": true,
+        "reasoning_effort": false,
+        "tool_calls": true
+      },
+      "installed_base_recognizes_architecture": true,
+      "bytes_required_with_reserve": 22441686336
+    },
+    "M45": {
+      "repo": "bartowski/ibm-granite_granite-4.0-h-small-GGUF",
+      "revision": "03d2ac577ddf67e3ab67086eb7525eb418d8a31d",
+      "filename": "ibm-granite_granite-4.0-h-small-IQ2_XXS.gguf",
+      "bytes": 8147200640,
+      "sha256": "f4a0ade9dd13f220416aa3ce34749d7d8538de68c73aa7fdca35128b9acc0fa8",
+      "url": "https://huggingface.co/bartowski/ibm-granite_granite-4.0-h-small-GGUF/resolve/03d2ac577ddf67e3ab67086eb7525eb418d8a31d/ibm-granite_granite-4.0-h-small-IQ2_XXS.gguf",
+      "prefix_sha256": "18de70a03afa9dc0794a3fdcdadf81043a03298c8989a050ac02c3c503a719bc",
+      "prefix_bytes": 18874368,
+      "metadata_bytes": 3547701,
+      "tensor_count": 666,
+      "metadata": {
+        "general.architecture": "granitehybrid",
+        "granitehybrid.block_count": 40,
+        "granitehybrid.context_length": 1048576,
+        "granitehybrid.expert_count": 72,
+        "granitehybrid.expert_used_count": 10,
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.pre": "dbrx",
+        "tokenizer.ggml.bos_token_id": 100257,
+        "tokenizer.ggml.eos_token_id": 100257,
+        "tokenizer.ggml.add_bos_token": false
+      },
+      "template_sha256": "fed2756d2d24e127b951dcf139d0b03ab7db8ef23a456128ebc9c2db4901d476",
+      "template_switches": {
+        "enable_thinking": false,
+        "reasoning_effort": false,
+        "tool_calls": true
+      },
+      "installed_base_recognizes_architecture": true,
+      "bytes_required_with_reserve": 21568973440,
+      "publisher_configuration": {
+        "exact_url": "https://huggingface.co/ibm-granite/granite-4.0-h-small/resolve/b8c0982bab7fde4eb48110f5a069527c008fab39/config.json",
+        "sha256": "8616e9f0b30e6fac9696f7c1e1dbd08f1a850ac4af0de6353f7d6009043702ae",
+        "max_position_embeddings": 131072,
+        "attention_layers": 4,
+        "mamba_layers": 36,
+        "num_kv_heads": 8,
+        "num_attention_heads": 32
+      }
+    },
+    "M20": {
+      "repo": "IFM/K2-Horizon-MoVA-36B-A4B-GGUF",
+      "revision": "ee39be74ac2cfe841af7895b5a420a105ad1b9a8",
+      "filename": "K2-Horizon-MoVA-36B-A4B-Q4_K_M.gguf",
+      "bytes": 22368011616,
+      "sha256": "513dd78590ac29135a7cea5a99865d57d65291b1f857a8904fb9b1878d4f4cbd",
+      "url": "https://huggingface.co/IFM/K2-Horizon-MoVA-36B-A4B-GGUF/resolve/ee39be74ac2cfe841af7895b5a420a105ad1b9a8/K2-Horizon-MoVA-36B-A4B-Q4_K_M.gguf",
+      "prefix_sha256": "4ccb5a194eafbf8ba34b6272c6f353dc9fdd184de6240c9a4113df74ac8150a3",
+      "prefix_bytes": 18874368,
+      "metadata_bytes": 11439996,
+      "tensor_count": 798,
+      "metadata": {
+        "general.architecture": "k2-horizon",
+        "k2-horizon.block_count": 48,
+        "k2-horizon.context_length": 524288,
+        "k2-horizon.expert_count": 100,
+        "k2-horizon.expert_used_count": 8,
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.pre": "k2-horizon",
+        "tokenizer.ggml.bos_token_id": 0,
+        "tokenizer.ggml.eos_token_id": 1,
+        "tokenizer.ggml.add_bos_token": true
+      },
+      "template_sha256": "f6e3cd6dbf0f95016fff531f41f921dee541025733c14580a881cf5a5f9fa750",
+      "template_switches": {
+        "enable_thinking": true,
+        "reasoning_effort": true,
+        "tool_calls": true
+      },
+      "installed_base_recognizes_architecture": true,
+      "bytes_required_with_reserve": 35789784416
+    }
+  },
+  "weights_installed": 0,
+  "native_inference_requests": 0
+}
