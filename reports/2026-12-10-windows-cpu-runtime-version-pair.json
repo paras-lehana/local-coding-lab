@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-10",
+  "scope": "Two verified separate CPU executables, version and help only",
+  "runtimes": {
+    "b13129-official": {
+      "arguments": {
+        "--version": {
+          "sha256": "8bd55f0df1ddab318e39de90423dfad3f759de953033366dbc59336069ec39ad",
+          "returncode": 0,
+          "version_lines": [
+            "version: 1.1.1-dev (build 13129, commit 79fb30779)",
+            "built with Clang 22.1.8 for Windows x86_64"
+          ]
+        },
+        "--help": {
+          "sha256": "d24fd113d203f701f4fd6727bfa4a1703bc0cf3f4aa0b08256978951f5a1be11",
+          "returncode": 0,
+          "advertised_flags": {
+            "--ctx-checkpoints": true,
+            "--checkpoint-min-step": true,
+            "--shard": true,
+            "--mmap": false,
+            "--load-mode": true,
+            "--lazy-mode": true,
+            "--no-kv-offload": true
+          }
+        }
+      },
+      "manifest_sha256": "8ff04d86f0bda4f94744317d2767f0c6b2a3e04d30c131699d4b8583f47e5345",
+      "parent_package_sha256": "22f1768f6d1f953c61e1431db38609eef55cd9a8e5c1485d960ca81c01a523dc",
+      "stage_sha256": "af14644c9d85a5e7bf00b4d9c04d6796065b1d3e09174bbc32d9e3ce161eb8e2",
+      "cpu_binary_count": 10,
+      "version_or_help_only": true,
+      "weights_supplied": false,
+      "plugin_loaded_requested": false
+    },
+    "moe-cache-windows-v0.3.9.2-stock": {
+      "arguments": {
+        "--version": {
+          "sha256": "0ba3f95f56b27d469c00244992bc384315bdce590bd78d25e255fed406653c31",
+          "returncode": 0,
+          "version_lines": [
+            "version: 1.1.0-dev (build 12969, commit 74e7f4465)",
+            "built with Clang 22.1.8 for Windows x86_64"
+          ]
+        },
+        "--help": {
+          "sha256": "96a83e13bff728f3b360a31bcf85d08798224cf5db55b5bf8de886e615eeefe4",
+          "returncode": 0,
+          "advertised_flags": {
+            "--ctx-checkpoints": true,
+            "--checkpoint-min-step": true,
+            "--shard": true,
+            "--mmap": false,
+            "--load-mode": true,
+            "--lazy-mode": true,
+            "--no-kv-offload": true
+          }
+        }
+      },
+      "manifest_sha256": "c08d55b03a19ab31b3c6ec9e82e848de525e3072d9bbc0354c25aea4a3b49c7b",
+      "parent_package_sha256": "2a199f09ede6b55c60c8eafe435ef8fb7920645f9502e5ed1d78e049f29a4272",
+      "stage_sha256": "b9302fded3400fbb332bfe3d714b3d51ded6269e68c1d9a816a6ac23e3290263",
+      "cpu_binary_count": 10,
+      "version_or_help_only": true,
+      "weights_supplied": false,
+      "plugin_loaded_requested": false
+    }
+  },
+  "interpretation": "Both help texts document --load-mode mmap. An absent standalone --mmap flag does not indicate missing mapping support. The version and help commands did not provide weights, start an inference listener, validate loaded module residency or exercise the optional expert-cache plugin."
+}

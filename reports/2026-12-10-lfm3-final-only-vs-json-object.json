@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-10",
+  "scope": "Exact replay of two archived final turns with all six source tool returns",
+  "model": "LiquidAI LFM3-1.7B Q4_K_M",
+  "runtime": "b13016 dedicated CPU-only",
+  "context_slot_tokens": 8192,
+  "working_set_cap_gib": 2,
+  "sample_count": 224,
+  "gpu_layers": 0,
+  "output_cap_tokens": 1024,
+  "thinking_requested": false,
+  "native_receipt_sha256": "3aa3ad4801f0ea3c6d16d2388408170446d42845d1d13de4cd952f8828077dab",
+  "owned_job_closed": true,
+  "monitored_event_history_unchanged": true,
+  "admission_available_ram_gib": 9.404014587402344,
+  "admission_available_commit_gib": 13.492301940917969,
+  "peak_process_working_set_gib": 1.2320098876953125,
+  "command_sha256": "a5f503e5c752f8a3ecf2d8054835d5c7e8c2e0ba8d99796bfc89f3dad6461242",
+  "same_prompt_bytes_within_each_pair": true,
+  "cases": {
+    "eager-3-final-only": {
+      "status": "incomplete",
+      "finish_reason": "length",
+      "tools_disabled": true,
+      "response_format": null,
+      "source_request_sha256": "306b8dbd3075fcef891a374e2bcaef0514a771066d3f1f37002880bebe83dd69",
+      "request_sha256": "6090030fc196e28ccedd805b99bb12943f434dac53d848023baa5456ca0e7fd1",
+      "response_sha256": "b28907cc5d877018a6f51c465342d9a2451ff956f7634ebc927d3f351e78e84c",
+      "wire": {
+        "wall_seconds": 94.125,
+        "finish_reason": "length",
+        "first_event_seconds": 27.7809999999954,
+        "first_content_seconds": 27.7809999999954,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 1024,
+        "prompt_tokens": 2441,
+        "total_tokens": 3465,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 2441,
+        "prompt_ms": 27710.845,
+        "prompt_per_token_ms": 11.352251126587465,
+        "prompt_per_second": 88.08825569916759,
+        "predicted_n": 1024,
+        "predicted_ms": 66350.219,
+        "predicted_per_token_ms": 64.85847409579668,
+        "predicted_per_second": 15.418185733493962
+      },
+      "visible_characters": 2929,
+      "native_render_sha256": "249e2ef41e40a2acfb18a995809c650957fb0605538e1148268b744e2dfebca6",
+      "exact_delivered_files": 6,
+      "visible_final_sha256": "fd4f35a2738c5d6716b676dd3b86745dda800c4ab388f1158d21e330e10654e5"
+    },
+    "eager-3-generic-json": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "tools_disabled": true,
+      "response_format": {
+        "type": "json_object"
+      },
+      "source_request_sha256": "306b8dbd3075fcef891a374e2bcaef0514a771066d3f1f37002880bebe83dd69",
+      "request_sha256": "3f7bbc98f7fb9a6ff459be80459c55cfe3ef8d081f88e8da828700cf4b003671",
+      "response_sha256": "8ed3bc05224d147955e33cfff562e82044eca54fd49ce7ba7125ff777c6d6dac",
+      "wire": {
+        "wall_seconds": 35.48500000000058,
+        "finish_reason": "stop",
+        "first_event_seconds": 23.95300000000134,
+        "first_content_seconds": 24.015999999995984,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 180,
+        "prompt_tokens": 2441,
+        "total_tokens": 2621,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 2441,
+        "prompt_ms": 23900.256,
+        "prompt_per_token_ms": 9.791174108971733,
+        "prompt_per_second": 102.13279723865719,
+        "predicted_n": 180,
+        "predicted_ms": 11542.029,
+        "predicted_per_token_ms": 64.48060893854749,
+        "predicted_per_second": 15.50853840342976
+      },
+      "visible_characters": 498,
+      "grade": {
+        "strict_json": true,
+        "strict_schema": false,
+        "facts_ok": 0,
+        "facts_total": 9,
+        "reported_source_mode_correct": false,
+        "verified_citations_ok": 0,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "native_render_sha256": "249e2ef41e40a2acfb18a995809c650957fb0605538e1148268b744e2dfebca6",
+      "exact_delivered_files": 6,
+      "visible_final_sha256": "82402ba14743768eb3e01f2a1bed8ebaf57851aaf296f1361012fcf60f94a723",
+      "response_keys": [
+        "content",
+        "path"
+      ],
+      "matches_exact_tool_result_object": true,
+      "matches_tool_result_paths": [
+        "docs/policies/local-overrides.md"
+      ]
+    },
+    "deferred-3-final-only": {
+      "status": "incomplete",
+      "finish_reason": "length",
+      "tools_disabled": true,
+      "response_format": null,
+      "source_request_sha256": "9c11f19bbec25fa70c2e202f777a23e989c6ea7964f817649c9c4e332ae21d65",
+      "request_sha256": "d80edfb345f23f333c199725cf6e14eee8cb77a2fe87e647f6febf5055a94072",
+      "response_sha256": "5c394a9b050d8a68c01eb39725d2b03521f5a4494680e04a02759814e9f2e3c6",
+      "wire": {
+        "wall_seconds": 107.56199999999808,
+        "finish_reason": "length",
+        "first_event_seconds": 39.85899999999674,
+        "first_content_seconds": 39.85899999999674,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 1024,
+        "prompt_tokens": 3476,
+        "total_tokens": 4500,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 3476,
+        "prompt_ms": 39786.262,
+        "prompt_per_token_ms": 11.445990218642118,
+        "prompt_per_second": 87.36684034303096,
+        "predicted_n": 1024,
+        "predicted_ms": 67703.53,
+        "predicted_per_token_ms": 66.18135874877811,
+        "predicted_per_second": 15.10999500321475
+      },
+      "visible_characters": 3907,
+      "native_render_sha256": "ca791185b0179abeb3c99d8e34e2800bbdf4a28536f39363167ddc32e4005bfd",
+      "exact_delivered_files": 6,
+      "visible_final_sha256": "a932d75190be7d0f0c8ba9d820fa9ba663c211b71c8d9b2d8fded0a3546414b4"
+    },
+    "deferred-3-generic-json": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "tools_disabled": true,
+      "response_format": {
+        "type": "json_object"
+      },
+      "source_request_sha256": "9c11f19bbec25fa70c2e202f777a23e989c6ea7964f817649c9c4e332ae21d65",
+      "request_sha256": "9c2cb3295c9d7938d167dcc4f14e007c4bdd30bd17af0d0ee77b98ebb19314a7",
+      "response_sha256": "4cdceeda74eb0fc923a920c83765056aed3d98212a858f612a50dcf59fff96a9",
+      "wire": {
+        "wall_seconds": 47.625,
+        "finish_reason": "stop",
+        "first_event_seconds": 35.56300000000192,
+        "first_content_seconds": 35.57800000000134,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 179,
+        "prompt_tokens": 3476,
+        "total_tokens": 3655,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 3476,
+        "prompt_ms": 35511.374,
+        "prompt_per_token_ms": 10.216160529344075,
+        "prompt_per_second": 97.88413143349507,
+        "predicted_n": 179,
+        "predicted_ms": 12056.99,
+        "predicted_per_token_ms": 67.73589887640449,
+        "predicted_per_second": 14.763220339404779
+      },
+      "visible_characters": 498,
+      "grade": {
+        "strict_json": true,
+        "strict_schema": false,
+        "facts_ok": 0,
+        "facts_total": 9,
+        "reported_source_mode_correct": false,
+        "verified_citations_ok": 0,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "native_render_sha256": "ca791185b0179abeb3c99d8e34e2800bbdf4a28536f39363167ddc32e4005bfd",
+      "exact_delivered_files": 6,
+      "visible_final_sha256": "82402ba14743768eb3e01f2a1bed8ebaf57851aaf296f1361012fcf60f94a723",
+      "response_keys": [
+        "content",
+        "path"
+      ],
+      "matches_exact_tool_result_object": true,
+      "matches_tool_result_paths": [
+        "docs/policies/local-overrides.md"
+      ]
+    }
+  },
+  "interpretation": "The generic JSON constraint allowed completion but did not enforce the expected keys or source facts. Test the requested schema separately before making any accuracy claim."
+}
