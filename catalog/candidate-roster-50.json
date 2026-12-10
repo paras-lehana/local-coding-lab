@@ -1816,9 +1816,9 @@
     {
       "roster_id": "M38",
       "trained_checkpoint_id": "mistralai/Devstral-Small-2507",
-      "name": "Devstral-Small-2507 24B",
-      "status": "not-tried",
-      "stage": "announced",
+      "name": "Devstral Small 1.1 2507 UD-IQ2_XXS",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "mistralai/Devstral-Small-2507",
         "revision": "bd165ab26cebbcc2eea2c4ecbfc07f3ac42b3c39",
@@ -1841,25 +1841,39 @@
         "total_bytes": 14333918432,
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
-      "fit_tier": "medium-conditional",
-      "runtime_gate": "llama/mistral conversion with native function format; source exists but exact template qualification required",
+      "fit_tier": "low-bit CPU verified, Q4 conditional",
+      "runtime_gate": "Windows b13016 CPU no-prefetch and 2K f16 K/V verified. Live file use and larger context measured separately.",
       "test_question": "Publisher agentic code exploration and multifile edits; text-only not vision",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
-        "native_response": "not-tried",
-        "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
-        "model_specific_usp": "partial-or-not-tried",
+        "artifact_identity": "Publisher and quantizer revisions and exact local IQ2_XXS SHA-256 verified",
+        "native_response": "Closed 2K CPU IQ2_XXS request returned exact READY in 236.58 seconds.",
+        "actual_file_grounding": "4K exact native file workflow scheduled in separate scope",
+        "common_coding": "not-tried",
+        "long_context": "Pending occupied-context and cache comparison",
+        "useful_precision_and_settings": "2K CPU f16 IQ2_XXS verified. Explicit-system, KV and Q4 controls pending.",
+        "model_specific_usp": "Native parser and template checked with exact tool source. Actual agentic editing pending.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "pending-for-current-campaign",
+        "report_retirement_review": "Pending after completion of the new native source and code tests",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/model-research/2026-12-10/devstral-small-2507-iq2.md",
+      "evidence_reference": "reports/2026-12-10-devstral-small2507-iq2-cpu-short.json",
+      "tested_artifact": {
+        "repo": "unsloth/Devstral-Small-2507-GGUF",
+        "revision": "8d0c7eb7bf0142cc3b94c88450eddcc7720e4488",
+        "url": "https://huggingface.co/unsloth/Devstral-Small-2507-GGUF/tree/8d0c7eb7bf0142cc3b94c88450eddcc7720e4488",
+        "files": [
+          {
+            "filename": "Devstral-Small-2507-UD-IQ2_XXS.gguf",
+            "bytes": 6750911712,
+            "expected_sha256": "fa7c910d8ba1b60560c4ec10a05e9495f733236b374c945e049ad3da77755bc0"
+          }
+        ],
+        "total_bytes": 6750911712,
+        "scope": "Exact full local IQ2_XXS weight verified and served in the guarded CPU qualification."
+      }
     },
     {
       "roster_id": "M39",

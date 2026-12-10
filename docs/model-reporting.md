@@ -101,10 +101,10 @@ public reports supporting 38 observed identities. Twelve additional observed
 identities reach the 50-model milestone. The expanded checklist remains open
 for all 57 candidates.
 
-On 10 December the same check verified **36** public reports for **41 observed
-identities**. Nine additional replies reach the fifty-model target and sixteen
+On 10 December the same check verified **37** public reports for **42 observed
+identities**. Eight additional replies reach the fifty-model target and fifteen
 remain across the 57-model roster. All 57 expanded checklists remain open.
-[LFM3 qualification](../reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json) · [Bolt E4B qualification](../reports/2026-12-10-nemotron-bolt-e4b-q4-first-cpu-qualification.json)
+[LFM3 qualification](../reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json) · [Bolt E4B qualification](../reports/2026-12-10-nemotron-bolt-e4b-q4-first-cpu-qualification.json) · [Devstral qualification](../reports/2026-12-10-devstral-small2507-iq2-cpu-short.json)
 
 ```powershell
 python -B scripts/model_identity_coverage.py --verify-report-hashes --include-checklists

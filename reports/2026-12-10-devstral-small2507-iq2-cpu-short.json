@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-10",
+  "model": "Devstral Small 1.1 2507 UD-IQ2_XXS",
+  "roster_id": "M38",
+  "artifact": {
+    "filename": "Devstral-Small-2507-UD-IQ2_XXS.gguf",
+    "bytes": 6750911712,
+    "sha256": "fa7c910d8ba1b60560c4ec10a05e9495f733236b374c945e049ad3da77755bc0",
+    "url": "https://huggingface.co/unsloth/Devstral-Small-2507-GGUF/resolve/8d0c7eb7bf0142cc3b94c88450eddcc7720e4488/Devstral-Small-2507-UD-IQ2_XXS.gguf",
+    "revision": "8d0c7eb7bf0142cc3b94c88450eddcc7720e4488"
+  },
+  "native_cpu_only": true,
+  "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+  "portable_native_arguments": [
+    "llama-server.exe",
+    "--model",
+    "Devstral-Small-2507-UD-IQ2_XXS.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-devstral-small2507-iq2-cpu2k",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "2048",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "native_loaded_cpu_modules": [
+    "ggml-base.dll",
+    "ggml-cpu-haswell.dll",
+    "ggml.dll",
+    "libomp.dll",
+    "llama-common.dll",
+    "llama-server-impl.dll",
+    "llama-server.exe",
+    "llama.dll",
+    "mtmd.dll"
+  ],
+  "slot_tokens": 2048,
+  "ready_seconds": 7.26600000000326,
+  "working_set_cap_gib": 4.5,
+  "cpu_kv_mib_reported": [
+    320.0
+  ],
+  "memory": {
+    "ram_free_gib": {
+      "min": 4.12200927734375,
+      "max": 9.222564697265625
+    },
+    "commit_available_gib": {
+      "min": 12.527435302734375,
+      "max": 13.561531066894531
+    },
+    "process_working_set_gib": {
+      "min": 0.001922607421875,
+      "max": 4.500019073486328
+    },
+    "process_private_gib": {
+      "min": 0.000362396240234375,
+      "max": 0.4974517822265625
+    }
+  },
+  "owned_job_closed": true,
+  "monitored_event_history_unchanged": true,
+  "native_receipt_sha256": "28853be73301f30dfb4271ba7d81d0de3ad8a4443b2e6e8e1c9d839ac7df67d5",
+  "command_sha256": "25ee6463036f79e3fd15885db79c0e12c0b0e5e35fd54e24016002f7625133d9",
+  "transfer_sha256": "35d34d1fd54b20a9c3f1e29d6191016bb372738df30a7d723083889e18f1a55c",
+  "rotation_report_sha256": "697dbb8a6532c5eb7436df34eddbb4b01b280c10651da33a671d4ceff6d55f18",
+  "error": null,
+  "scope": "Two guarded short native requests, no coding or editor score",
+  "observed_completed_model_response": true,
+  "cases": {
+    "hi": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "exact_literal": true,
+      "visible_nonempty": true,
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 1233,
+        "total_tokens": 1236,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 236.57799999999406,
+        "finish_reason": "stop",
+        "first_event_seconds": 231.59399999999732,
+        "first_content_seconds": 231.59399999999732,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 1233,
+        "prompt_ms": 231517.205,
+        "prompt_per_token_ms": 187.767400648824,
+        "prompt_per_second": 5.325738102271925,
+        "predicted_n": 3,
+        "predicted_ms": 4999.572,
+        "predicted_per_token_ms": 2499.786,
+        "predicted_per_second": 0.4000342429311949
+      },
+      "request_sha256": "49c47e2f379b155b2392f3edb5e9651a36f2616f0bf3726da440f2aa986271b6",
+      "response_sha256": "b5a1eb25a2e06450a535fe7c875da2e4d1b0757d439e5bdca997c8b7cdc002fc",
+      "visible_characters": 5,
+      "visible_final_sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526",
+      "visible_literal": "READY"
+    },
+    "hindi": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "exact_literal": true,
+      "visible_nonempty": true,
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 1254,
+        "total_tokens": 1260,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 244.13999999999942,
+        "finish_reason": "stop",
+        "first_event_seconds": 231.2809999999954,
+        "first_content_seconds": 231.2809999999954,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 1254,
+        "prompt_ms": 231224.886,
+        "prompt_per_token_ms": 184.38986124401913,
+        "prompt_per_second": 5.423291678041957,
+        "predicted_n": 6,
+        "predicted_ms": 12860.161,
+        "predicted_per_token_ms": 2572.0322,
+        "predicted_per_second": 0.38879762080739116
+      },
+      "request_sha256": "6e5e2a9766bbce007a9a07c8bf3f923e179dc262f36c9b80a031e8d293eae052",
+      "response_sha256": "94fcf3306a9eabc24ba378ec0eed6b5305c7e67702725bb2d7e548213121e7d5",
+      "visible_characters": 11,
+      "visible_final_sha256": "4862e17f0ffee0102fc470e08daa047f59158f4463a4ff234c3bbe1bfbac1b71",
+      "visible_literal": "logs/\u0906\u091c.txt"
+    }
+  },
+  "volume_io_observation": {
+    "seconds": 60.8669606,
+    "disk_bus": "NVMe",
+    "disk_model": "WD_BLACK SN770 1TB",
+    "read_bytes": 0,
+    "read_ops": 0,
+    "write_bytes": 1286144,
+    "read_mib_per_sec": 0,
+    "scope": "Whole E: logical volume while the owned Hindi prefill ran",
+    "receipt_sha256": "bcfa721af16400fcffa684f6df13136c9e9abeb17a18205c0c64bf89bf357887",
+    "limit": "Logical-volume counters include all processes. No unload or cold disk reset was performed."
+  }
+}

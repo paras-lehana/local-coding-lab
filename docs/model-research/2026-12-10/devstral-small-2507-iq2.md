@@ -1,0 +1,43 @@
+# Devstral Small 1.1 2507 UD-IQ2_XXS
+
+**10 December 2026.** The verified 6,750,911,712-byte Devstral GGUF is the lab's first low-bit Mistral-family coding candidate. The exact publisher model aims at repository tools and multi-file editing. This installation tests the community IQ2_XXS conversion, with a future Q4 comparison needed to separate model behavior from this compression. [Publisher model card](https://huggingface.co/mistralai/Devstral-Small-2507) · [Pinned quantization](https://huggingface.co/unsloth/Devstral-Small-2507-GGUF/tree/8d0c7eb7bf0142cc3b94c88450eddcc7720e4488) · [Weight hashes and architecture](../../../reports/2026-12-10-mistral-low-quant-gguf-preflight.json)
+
+The first 2K slot runs b13016 on CPU with the dedicated Windows no-prefetch mmap build. It uses f16 K/V, one slot, four CPU and batch threads, a 32-token batch and microbatch, and a 4.5 GiB working-set ceiling. The loader reported **6,430.64 MiB** of mapped model and **320 MiB** of CPU KV. Those process and allocation figures measure different quantities. The expected 4K f16 KV allocation is **640 MiB** before compute buffers. [Admission and exact storage receipt](../../../reports/2026-12-10-devstral-compact-storage-rotation-and-capacity.json)
+
+## First two native replies
+
+| Case | Actual input | Prefill | Whole request | Result |
+|---|---:|---:|---:|---|
+| Bare greeting | 1,233 tokens | 231.52 s | 236.58 s | Exact `READY` |
+| Hindi file path | 1,254 tokens | 231.22 s | 244.14 s | Exact `logs/आज.txt` |
+
+The dedicated listener was ready in **7.27 s**. The owned Job closed with unchanged monitored events. Prefill ran at approximately **5.4 tok/s**, with decode around **0.4 tok/s**. Peak residency reached **4.50 GiB**, peak private commit was **0.50 GiB**, and minimum observed available RAM was **4.12 GiB**. This is the **42nd distinct response-observed checkpoint**. [Exact literal responses, configuration and memory](../../../reports/2026-12-10-devstral-small2507-iq2-cpu-short.json)
+
+The E: NVMe volume reported **zero read operations** during a **60.87 s** window inside the second prefill. This volume-wide warm-run sample covers about one quarter of the Hindi prefill. The text was still processed at about 5.5 tok/s during the sample. CPU work and Windows memory behavior remain relevant even when the measured interval has no E: read traffic. [Volume counter and native receipt](../../../reports/2026-12-10-devstral-small2507-iq2-cpu-short.json)
+
+## System prompt cost
+
+The plain READY request uses a **1,233-token** rendered prompt with the embedded default system text. The same user message renders as **19 tokens** after an explicit concise system message, **30** with the frozen file workflow's system message and **13** with an explicit empty system message. These are native render/tokenizer measurements. The fixed follow-up measures exact greetings and the Hindi path with the three alternatives, then checks instruction delivery against the actual file-workflow result. [Exact prompt render and tokenizer evidence](../../../reports/2026-12-10-devstral-implicit-system-prompt-overhead.json)
+
+## Checklist
+
+| Item | Current evidence |
+|---|---|
+| Identity and provenance | Full weight SHA-256 verified on transfer. The pinned GGUF declares 40 layers, 32 query heads, 8 KV heads and 131,072-token native context. |
+| Short-request qualification | Done for the original greeting and Hindi path with exact literals. The explicit-system controls follow. |
+| Instructions and actual files | Fresh 4K text workflow follows short qualification. Check actual file returns, exact facts and source citations. The native template parser preserved an exact synthetic file in its prior model-free test. |
+| Executable coding | Pending frozen Python, TypeScript, JavaScript, SQL and isolated tests. |
+| Context and memory | 320 MiB CPU f16 attention at 2K. Occupied context, cache precision and changed-rule reuse require matched trials. |
+| Precision and tuning | Initial UD-IQ2_XXS CPU scope. Q4 weights, CPU q8_0 KV and GPU placement each need an independently admitted profile. The embedded template lacks Qwen-style effort controls. |
+| Advertised strengths | Measure actual tool calls and exact multi-file editing. The source checkpoint is text-only. |
+| Live VS Code | Pending selected model, exact file inputs, accepted scoped save and changed-rule reread. |
+| Decision and reproducibility | Compare its valid completed files and bug rate to Qwen4, Bonsai and Flint. Keep artifact revisions and disk restoration links on the model record. |
+
+The [matched Mistral-family rollout](mistral-family-low-bit.md) covers the planned Mistral Small 3.2 and Magistral Small 1.2 comparisons.
+
+## Order for the next Devstral settings
+
+1. Compare the default greeting with the three explicit system messages at the same 2K slot, working-set cap, seed and output limit. Track first visible text, whole request time and exact literal fidelity. Keep the correct source records and rules in the actual coding sessions.
+2. Reuse the 4K linked-file fixture for valid file access, omission, fresh rules and exact citations. Pair a failed read with a retry before modifying the client. Try two reads in one turn only after confirming their returned contents reach native prompts unambiguously.
+3. Keep f16 K/V and compare the two Flash Attention settings first. If the runtime admits the kernel, pair f16 and q8_0 on the same slot and actual input. Extend the best profile to occupied 8K and to a longer history with a changed rule. Record allocated KV, actual occupied tokens and sampled Windows residency separately.
+4. Test the same frozen code suite and a real saved Continue change. Compare the original output and isolated execution, including exact paths and syntax. Repeat with a verified Q4 artifact when its complete disk budget fits. Keep the IQ2_XXS scores associated with this exact variant.

@@ -1,5 +1,7 @@
 # Current model comparison
 
+**10 December · Devstral Small 2507 IQ2_XXS.** Exact `READY` in **236.58 s** and exact Hindi path in **244.14 s** at 4.5 GiB peak CPU working set. Native prompt counts of 1,233 and 1,254 include the built-in default system instructions. The 2K slot reserves **320 MiB** of f16 KV. The greeting's short explicit system variant renders in **19 tokens** and awaits an actual reply comparison. [Native scope and next measurements](model-research/2026-12-10/devstral-small-2507-iq2.md)
+
 **10 December · LFM3's publisher sampler and thinking cap.** With thinking off, one of three frozen coding prompts completed. Its invoice still used an unbound `Decimal` and rounded per line. The other two requests used all 3,072 tokens. With the native 256-token cap, all three exhausted both reasoning and overall output budgets. [Exact paired cohort](../reports/2026-12-10-lfm3-publisher-sampling-capped-reasoning.json)
 
 **10 December · LFM3 structured final.** With all six source files present, asking for a final without tools still used 1,024 tokens without completing. A generic JSON constraint ended both replays in under 48 s. Each copied a prior file response rather than answering, so both graded **0/9 facts and 0/8 grounded citations**. [Matched replay measurements](../reports/2026-12-10-lfm3-final-only-vs-json-object.json)

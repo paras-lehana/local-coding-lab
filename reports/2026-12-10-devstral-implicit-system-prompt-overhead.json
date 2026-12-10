@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-10",
+  "model": "Devstral Small 1.1 2507 UD-IQ2_XXS",
+  "scope": "Read-only template and tokenization measurements on the owned Devstral server",
+  "initial_live_request_native_input_tokens": 1233,
+  "native_llm_requests_from_this_probe": 0,
+  "initial_live_request_sha256": "49c47e2f379b155b2392f3edb5e9651a36f2616f0bf3726da440f2aa986271b6",
+  "native_command_sha256": "25ee6463036f79e3fd15885db79c0e12c0b0e5e35fd54e24016002f7625133d9",
+  "conditions": {
+    "implicit": {
+      "condition": "no system message",
+      "rendered": true,
+      "native_template_sha256": "f9d3e500ee546086a2d52f33c64f1286c3d60e0595d75632a51edfb1e903561b",
+      "byte_count": 5724,
+      "token_count": 1233,
+      "matches_original_implicit_greeting": true
+    },
+    "explicit-empty": {
+      "condition": "empty system message",
+      "rendered": true,
+      "native_template_sha256": "e64afe2d5b9038a0390b8146740e93dde754e7c41132803923149d2d9cd2254f",
+      "byte_count": 73,
+      "token_count": 13,
+      "matches_original_implicit_greeting": false
+    },
+    "explicit-short": {
+      "condition": "short system message",
+      "rendered": true,
+      "native_template_sha256": "b525891129681a428cd9b0130fa470f6525ed640c05dbde0b1d1989af1ff290a",
+      "byte_count": 100,
+      "token_count": 19,
+      "matches_original_implicit_greeting": false
+    },
+    "explicit-fixture": {
+      "condition": "same system prompt as the frozen file test",
+      "rendered": true,
+      "native_template_sha256": "b651bf10f80765d13fd225f81e7fdebf3b7edc8f2d03b3cb64d1f8c027ed7cdc",
+      "byte_count": 156,
+      "token_count": 30,
+      "matches_original_implicit_greeting": false
+    }
+  },
+  "interpretation": "The pinned embedded template inserts a long system prefix for the original bare request. Explicit short system text changes the instruction context. Compare complete replies and workflow correctness before choosing a client profile."
+}

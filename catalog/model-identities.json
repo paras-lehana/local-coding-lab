@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 41,
+  "declared_observed_identity_count": 42,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1515,7 +1515,43 @@
       "checklist_complete": false,
       "checklist_reference": "docs/model-research/2026-12-09/nemotron-bolt-e4b.md",
       "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "mistralai/Devstral-Small-2507",
+      "display_name": "Devstral Small 1.1 2507 UD-IQ2_XXS",
+      "stage": "response_observed",
+      "artifact_sha256": "fa7c910d8ba1b60560c4ec10a05e9495f733236b374c945e049ad3da77755bc0",
+      "evidence_reference": "reports/2026-12-10-devstral-small2507-iq2-cpu-short.json",
+      "evidence_sha256": "8e3dfbf9aa41f2c93e84a61b5f7579928e4c72206a8cbb66716de5e65f6138c4",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Closed 2K CPU IQ2_XXS request returned exact READY in 236.58 seconds. File and coding correctness have separate measurements.",
+      "source": {
+        "repo": "mistralai/Devstral-Small-2507",
+        "revision": "bd165ab26cebbcc2eea2c4ecbfc07f3ac42b3c39",
+        "url": "https://huggingface.co/mistralai/Devstral-Small-2507/tree/bd165ab26cebbcc2eea2c4ecbfc07f3ac42b3c39",
+        "license": "apache-2.0",
+        "architecture": "mistral",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "tested_artifact": {
+        "repo": "unsloth/Devstral-Small-2507-GGUF",
+        "revision": "8d0c7eb7bf0142cc3b94c88450eddcc7720e4488",
+        "url": "https://huggingface.co/unsloth/Devstral-Small-2507-GGUF/tree/8d0c7eb7bf0142cc3b94c88450eddcc7720e4488",
+        "files": [
+          {
+            "filename": "Devstral-Small-2507-UD-IQ2_XXS.gguf",
+            "bytes": 6750911712,
+            "expected_sha256": "fa7c910d8ba1b60560c4ec10a05e9495f733236b374c945e049ad3da77755bc0"
+          }
+        ],
+        "total_bytes": 6750911712,
+        "scope": "Exact full local IQ2_XXS weight verified and served in the guarded CPU qualification."
+      },
+      "model_report": "docs/model-research/2026-12-10/devstral-small-2507-iq2.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-10/devstral-small-2507-iq2.md",
+      "checklist_status": "incomplete"
     }
   ],
-  "public_report_pins_reviewed_utc": "2026-12-09T23:02:37.196324+00:00"
+  "public_report_pins_reviewed_utc": "2026-12-10T02:50:05.668986+00:00"
 }
