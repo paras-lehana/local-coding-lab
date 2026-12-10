@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · verify the longer capped SQL result and release the review gate.** Verified the repeat of the short visible prefix, clean native closure and exact frozen program. Ran the reviewed read-only SQL in WSL isolation and verified all 20 checks were reached. Published the original Inkling code review and explicit checklist for the queued one-file Qwen3-32B handoff. [Extended SQL report](../reports/2026-12-11-inkling-mini-sql-cap128-780s-reviewed.json) · [Original report](../reports/2026-12-11-inkling-mini-iq2-cpu4k-frozen-code-reviewed.json)
+
 **11 December · follow the live Inkling handoff.** Verified the original Python score and both closed 240 s SQL arm receipts. The verified forced reasoning end produced visible SQL and justified a fresh completion run with the same native command and only the longer whole-request limit. [Paired SQL evidence](../reports/2026-12-11-inkling-mini-cpu4k-sql-delivery-controls-measured.json)
 
 **11 December · verify closed coding outcomes.** Checked Inkling's exact final, frozen request, original source syntax, native Job closure and Windows event-history identity. Queued the isolated Inkling grade behind the verified SQL-control worker. Audited Granite's completed isolation receipts and published both reviewed grades. [Inkling](../reports/2026-12-11-inkling-mini-iq2-cpu4k-coding-delivery.json) · [Granite](../reports/2026-12-11-granite-h-small-iq2-cpu4k-frozen-code-reviewed.json)

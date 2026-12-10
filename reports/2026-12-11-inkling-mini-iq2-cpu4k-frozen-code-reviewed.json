@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-11",
+  "variant": "inkling",
+  "artifact": {
+    "filename": "Inkling-2-Mini-UD-IQ2_XXS.gguf",
+    "bytes": 8486237632,
+    "sha256": "2f953a44281cf861b19ccfdb2ce65f7648e1e92bda4af3729893604fd907c544",
+    "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/resolve/8078d149286eec7193795413b9e0643da6d11fa1/Mainline_Support/Inkling-2-Mini-UD-IQ2_XXS.gguf_file",
+    "revision": "8078d149286eec7193795413b9e0643da6d11fa1"
+  },
+  "owned_native_receipt_sha256": "001ac86cd3a35abe36a196be43bdfa2cc1b21ff4a13edd70c2608d03cf8ea365",
+  "collector_result_sha256": "5f4e2f4dcf4e4ecfcb5326d6d64ddceedced71bf8b1bfc7ff0ee20d67d39c074",
+  "windows_event_history_sha256": "324eca046f292bfb54f57ff29162353fa0a3d2b0c41986ba99ba9191323b9ad8",
+  "cases": {
+    "sql_islands": {
+      "native_disposition": "incomplete",
+      "request_sha256": "d7bf7d351e449546765f32a66ea7550ee8bc2a1cfe848e408b7c2409adcec194",
+      "original_case_receipt_sha256": "12e6a64e07dfaaecb3264aa9add7b92e129d357139aaeb0607de467dd9a26d1f",
+      "input_tokens": 137,
+      "response_sha256": null,
+      "finish_reason": null,
+      "usage": null,
+      "timing": null,
+      "native_timing": null,
+      "review": {
+        "status": "no-complete-source",
+        "brief": "Deadline reached with reasoning output only. No visible SQL or stop event was captured."
+      }
+    },
+    "ttl_lru": {
+      "native_disposition": "complete",
+      "request_sha256": "e04725311b6b6e065b8de4623b64de0bbfd2cb2f31fbacfcc55574bdadd0b265",
+      "original_case_receipt_sha256": "5e127668452c43c653392f65a3e507dbbdb8b97324cb008f598e273e3e8e6e99",
+      "input_tokens": 198,
+      "response_sha256": "186f943771de5832df594cc3cca77b7a5bba9a787541842cb07231ad7740a37f",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 1222,
+        "prompt_tokens": 198,
+        "total_tokens": 1420,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "wall_seconds": 1017.4689999999973,
+        "finish_reason": "stop",
+        "first_event_seconds": 33.01600000000326,
+        "first_content_seconds": 652.1100000000006,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 198,
+        "prompt_ms": 32961.718,
+        "prompt_per_token_ms": 166.47332323232322,
+        "prompt_per_second": 6.006968447457744,
+        "predicted_n": 1222,
+        "predicted_ms": 984441.131,
+        "predicted_per_token_ms": 806.2580925470926,
+        "predicted_per_second": 1.240297628320042
+      },
+      "visible_reply_sha256": "fdb1a18eb432026b12710b58b217d4224086c4715360400a4616ef0f1a3f8538",
+      "visible_characters": 1376,
+      "markdown_fence_delimiters": 0,
+      "review": {
+        "status": "graded",
+        "brief": "The unchanged source parses as a single TTLCache class with no imports. It stores entries in a plain dict, then uses move_to_end on reads and updates and passes last=False to dict.popitem when full. These calls can fail at runtime.",
+        "source_sha256": "7f3846665c60dfd41c906e529299cc3930c97c86cc39d0e3ec1e2aa8f80cba98",
+        "selection": {
+          "kind": "whole-answer"
+        },
+        "isolated_grade": {
+          "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+          "outcome_sha256": "c88be604fc739e0102ca93d453dde8dda5da6ad65a36eb11330ea591dd89856a",
+          "status": "graded",
+          "task_pass": false,
+          "checks_passed": 4,
+          "checks_run": 34,
+          "all_frozen_checks_reached": true
+        }
+      }
+    }
+  },
+  "frozen_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "review_sha256": "88da906f924f1b2b9282b208a43daa08daeddb46c45c2e1c71f4644816a54276",
+  "reviewed_checklist": {
+    "identity": {
+      "status": "done",
+      "evidence_or_reason": "Pinned Unsloth IQ2_XXS with an 8,486,237,632-byte verified weight and exact CPU runtime and template records."
+    },
+    "qualification": {
+      "status": "done",
+      "evidence_or_reason": "English READY and the protected Hindi path both complete exactly at the released native three passes and minimal effort."
+    },
+    "instructions": {
+      "status": "incomplete",
+      "evidence_or_reason": "Six sources were read in 4K. The final deadline passed with no visible answer, so factual, absent-fact, citation and freshness grades remain open."
+    },
+    "code": {
+      "status": "incomplete",
+      "evidence_or_reason": "Original SQLite deadline had no visible code. Original TTL/LRU passes 4/34. The extended capped SQLite finishes and passes 0/20. Other frozen coding cases remain unrun."
+    },
+    "context": {
+      "status": "incomplete",
+      "evidence_or_reason": "Measured 264 MiB f16 at 2K and 328 MiB at 4K plus recurrent state. Actual larger occupied input, cache placement and changing the middle source remain open."
+    },
+    "tuning": {
+      "status": "incomplete",
+      "evidence_or_reason": "Native minimal, high and xhigh literals, matched SQL none/cap128 at 240 s and longer capped SQL are measured. Alternate quants, residency controls and higher occupied context remain open."
+    },
+    "strengths": {
+      "status": "incomplete",
+      "evidence_or_reason": "Exact Hindi path under the released loop depth is measured. Broader bilingual, vision and longer workflow quality remain open."
+    },
+    "editor": {
+      "status": "not-tried",
+      "evidence_or_reason": "No actual saved edit and fresh-rule check for this model in the dedicated editor."
+    },
+    "decision": {
+      "status": "incomplete",
+      "evidence_or_reason": "Preserve evidence and immutable restore pin. This low-bit deployment did not pass either graded code task. The documented one-file storage route can proceed after an independent live disk check."
+    }
+  }
+}

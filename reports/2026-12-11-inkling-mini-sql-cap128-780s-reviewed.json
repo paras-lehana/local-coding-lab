@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-11",
+  "variant": "inkling-capped-sql",
+  "artifact": {
+    "filename": "Inkling-2-Mini-UD-IQ2_XXS.gguf",
+    "bytes": 8486237632,
+    "sha256": "2f953a44281cf861b19ccfdb2ce65f7648e1e92bda4af3729893604fd907c544",
+    "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/resolve/8078d149286eec7193795413b9e0643da6d11fa1/Mainline_Support/Inkling-2-Mini-UD-IQ2_XXS.gguf_file",
+    "revision": "8078d149286eec7193795413b9e0643da6d11fa1"
+  },
+  "owned_native_receipt_sha256": "15420ea5201112f3db45b7ad0494ddde1ebbdb793b91fc8490946086c5679b7a",
+  "collector_result_sha256": "1f8ad93aa22e762d8acfa270dc431cadafcc36ccc3cbdd1898d5c665cf662de4",
+  "windows_event_history_sha256": "324eca046f292bfb54f57ff29162353fa0a3d2b0c41986ba99ba9191323b9ad8",
+  "cases": {
+    "sql_islands": {
+      "native_disposition": "complete",
+      "request_sha256": "1efc14fe74ef538ce4b3aff8411fde6a3cb3df45ea44d928771839992cbd0893",
+      "original_case_receipt_sha256": "dc5cffe75217b55c34c537ec48a18c260b92c2364beea9ce589d3d5738c30f22",
+      "input_tokens": 137,
+      "response_sha256": "09b9a1f1ffc0cb02d33b4ba2a21716e5a552f851834409988e6b3437063bcce3",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 350,
+        "prompt_tokens": 137,
+        "total_tokens": 487,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "wall_seconds": 282.9380000000019,
+        "finish_reason": "stop",
+        "first_event_seconds": 22.54699999999866,
+        "first_content_seconds": 122.01600000000326,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 137,
+        "prompt_ms": 22486.021,
+        "prompt_per_token_ms": 164.1315401459854,
+        "prompt_per_second": 6.092674199672765,
+        "predicted_n": 350,
+        "predicted_ms": 260395.92,
+        "predicted_per_token_ms": 746.1201146131806,
+        "predicted_per_second": 1.3402667753012412
+      },
+      "visible_reply_sha256": "f2192645c32f227159798a7eefa4ae9c9522f080bd94d63ca1d92fde4bee16e8",
+      "visible_characters": 717,
+      "markdown_fence_delimiters": 0,
+      "review": {
+        "status": "graded",
+        "brief": "The original reply is one read-only SELECT with CTEs and no wrapper. It emits each endpoint as both start and end, then groups by a row-number-derived key rather than deriving the boundaries of the interval union.",
+        "source_sha256": "f2192645c32f227159798a7eefa4ae9c9522f080bd94d63ca1d92fde4bee16e8",
+        "selection": {
+          "kind": "whole-answer"
+        },
+        "isolated_grade": {
+          "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+          "outcome_sha256": "048c5159418c0360890e74992f12de40c815df9f709b253123ba06c27fc2507b",
+          "status": "graded",
+          "task_pass": false,
+          "checks_passed": 0,
+          "checks_run": 20,
+          "all_frozen_checks_reached": true
+        }
+      }
+    }
+  },
+  "frozen_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "review_sha256": "ab0451e37e76737573b933ad6b6db3650c25710213591b9a3df6a6a5678cf39f",
+  "reviewed_checklist": {
+    "identity": {
+      "status": "done",
+      "evidence_or_reason": "Pinned Unsloth IQ2_XXS with an 8,486,237,632-byte verified weight and exact CPU runtime and template records."
+    },
+    "qualification": {
+      "status": "done",
+      "evidence_or_reason": "English READY and the protected Hindi path both complete exactly at the released native three passes and minimal effort."
+    },
+    "instructions": {
+      "status": "incomplete",
+      "evidence_or_reason": "Six sources were read in 4K. The final deadline passed with no visible answer, so factual, absent-fact, citation and freshness grades remain open."
+    },
+    "code": {
+      "status": "incomplete",
+      "evidence_or_reason": "Original SQLite deadline had no visible code. Original TTL/LRU passes 4/34. The extended capped SQLite finishes and passes 0/20. Other frozen coding cases remain unrun."
+    },
+    "context": {
+      "status": "incomplete",
+      "evidence_or_reason": "Measured 264 MiB f16 at 2K and 328 MiB at 4K plus recurrent state. Actual larger occupied input, cache placement and changing the middle source remain open."
+    },
+    "tuning": {
+      "status": "incomplete",
+      "evidence_or_reason": "Native minimal, high and xhigh literals, matched SQL none/cap128 at 240 s and longer capped SQL are measured. Alternate quants, residency controls and higher occupied context remain open."
+    },
+    "strengths": {
+      "status": "incomplete",
+      "evidence_or_reason": "Exact Hindi path under the released loop depth is measured. Broader bilingual, vision and longer workflow quality remain open."
+    },
+    "editor": {
+      "status": "not-tried",
+      "evidence_or_reason": "No actual saved edit and fresh-rule check for this model in the dedicated editor."
+    },
+    "decision": {
+      "status": "incomplete",
+      "evidence_or_reason": "Preserve evidence and immutable restore pin. This low-bit deployment did not pass either graded code task. The documented one-file storage route can proceed after an independent live disk check."
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-11",
+  "scope": "Exact capped Inkling SQL rerun with the same command and request and a longer wall deadline.",
+  "earlier_deadline_seconds": 240,
+  "extended_deadline_seconds": 780,
+  "earlier_case_receipt_sha256": "8642aff1f49fa1484f68833364501e043cef328c3a015f623a659b390706bb9c",
+  "entire_short_visible_prefix_repeated": true,
+  "result": {
+    "artifact": {
+      "filename": "Inkling-2-Mini-UD-IQ2_XXS.gguf",
+      "bytes": 8486237632,
+      "sha256": "2f953a44281cf861b19ccfdb2ce65f7648e1e92bda4af3729893604fd907c544",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/resolve/8078d149286eec7193795413b9e0643da6d11fa1/Mainline_Support/Inkling-2-Mini-UD-IQ2_XXS.gguf_file",
+      "revision": "8078d149286eec7193795413b9e0643da6d11fa1"
+    },
+    "native_closure": {
+      "receipt_sha256": "15420ea5201112f3db45b7ad0494ddde1ebbdb793b91fc8490946086c5679b7a",
+      "event_history_sha256": "324eca046f292bfb54f57ff29162353fa0a3d2b0c41986ba99ba9191323b9ad8"
+    },
+    "result_sha256": "1f8ad93aa22e762d8acfa270dc431cadafcc36ccc3cbdd1898d5c665cf662de4",
+    "case_receipt_sha256": "dc5cffe75217b55c34c537ec48a18c260b92c2364beea9ce589d3d5738c30f22",
+    "case": {
+      "task": "sql_islands",
+      "status": "complete",
+      "finish_reason": "stop",
+      "request_sha256": "1efc14fe74ef538ce4b3aff8411fde6a3cb3df45ea44d928771839992cbd0893",
+      "response_sha256": "09b9a1f1ffc0cb02d33b4ba2a21716e5a552f851834409988e6b3437063bcce3",
+      "usage": {
+        "completion_tokens": 350,
+        "prompt_tokens": 137,
+        "total_tokens": 487,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 137,
+        "prompt_ms": 22486.021,
+        "prompt_per_token_ms": 164.1315401459854,
+        "prompt_per_second": 6.092674199672765,
+        "predicted_n": 350,
+        "predicted_ms": 260395.92,
+        "predicted_per_token_ms": 746.1201146131806,
+        "predicted_per_second": 1.3402667753012412
+      },
+      "wire": {
+        "wall_seconds": 282.9380000000019,
+        "finish_reason": "stop",
+        "first_event_seconds": 22.54699999999866,
+        "first_content_seconds": 122.01600000000326,
+        "error": null
+      },
+      "input_tokens": 137,
+      "worker_error": null,
+      "behavior_grade": null
+    },
+    "stream": {
+      "event_stream_sha256": "237b014a8fadb7750e55977bb933abff39a6872424ade3abc4981c0d3df3d44c",
+      "last_event_seconds": 282.9380000000019,
+      "reasoning_characters": 563,
+      "visible_characters": 717,
+      "first_reasoning_seconds": 24.0,
+      "first_visible_seconds": 122.01600000000326,
+      "finish_reasons": [
+        "stop"
+      ]
+    },
+    "reasoning_effort": "minimal",
+    "budget_tokens_per_block": 128,
+    "startup_effort_scalar_present": true,
+    "native_command_sha256": "e91fe04750de5833339a17966e64f72a3789b3316a6d23ef9d77725f9f7ed539",
+    "budget_activation_values": [
+      128
+    ],
+    "forced_end_log_entries": 1,
+    "min_available_ram_gib": 7.007820129394531,
+    "min_available_commit_gib": 28.04898452758789,
+    "peak_resident_gib": 1.5000190734863281,
+    "peak_private_commit_gib": 1.0244941711425781
+  }
+}
