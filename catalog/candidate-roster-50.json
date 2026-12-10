@@ -1156,8 +1156,8 @@
       "roster_id": "M24",
       "trained_checkpoint_id": "sarvamai/sarvam-m",
       "name": "SarvamM24B",
-      "status": "not-tried",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "sarvamai/sarvam-m",
         "revision": "01534a53c46f2788e392dbb3d994e0fa8f04d3fd",
@@ -1181,24 +1181,35 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "large-conditional",
-      "runtime_gate": "Exact community IQ2_XS header at 6.71 GiB with enable_thinking. Full transfer and binary off/on replies queued after the LFM3 QAD arm.",
+      "runtime_gate": "Exact 4K CPU IQ2_XS served four requests. Thinking off passed both raw literals. Both thinking-on answers passed the documented suffix split with thought text in the visible channel.",
       "test_question": "Older Indic baseline against new Sarvam30; avoid interpreting family name as same checkpoint",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
-        "native_response": "not-tried",
+        "artifact_identity": "Exact IQ2_XS full SHA-256 verified.",
+        "native_response": "Four complete native replies; 2/4 exact in the raw visible field and 4/4 after publisher suffix split.",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
-        "model_specific_usp": "partial-or-not-tried",
+        "long_context": "4K f16 CPU K/V allocated 640 MiB. Actual occupied context and changed rule remain open.",
+        "useful_precision_and_settings": "Binary thinking off/on and identical deterministic prompts tested. Native reasoning format, publisher samplers, thread counts and Q4 precision remain open.",
+        "model_specific_usp": "Exact Hindi file path 24.09 s with thinking off and 417.30 s after the documented suffix split with thinking on.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-10/sarvam-m.md",
-      "evidence_reference": null
+      "evidence_reference": "reports/2026-12-10-sarvam-m-iq2-cpu4k-first.json",
+      "tested_artifact": {
+        "repo": "bartowski/sarvamai_sarvam-m-GGUF",
+        "revision": "8e6121e9d6d6161a5587a5233f995ac6c89a5ed9",
+        "files": [
+          {
+            "filename": "sarvamai_sarvam-m-IQ2_XS.gguf",
+            "bytes": 7207034944,
+            "expected_sha256": "7ea97a1b2fa07e679be5a8526cac90219f7c9923294e502b361e6c9dcfd088c4"
+          }
+        ]
+      }
     },
     {
       "roster_id": "M25",
@@ -1913,8 +1924,8 @@
       "roster_id": "M39",
       "trained_checkpoint_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
       "name": "MistralSmall3.2-24B-Instruct2506",
-      "status": "not-tried",
-      "stage": "artifact_verified",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
         "revision": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
@@ -1938,25 +1949,25 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "medium-conditional",
-      "runtime_gate": "Exact IQ2_XXS transfer verified. First 2K CPU scope deferred at 7.78 GiB against 8 GiB, prior to native load. The staged 3.5 GiB retry requires 7.5 GiB available.",
+      "runtime_gate": "Exact IQ2_XXS 2K CPU at a 3.5 GiB resident ceiling returned both literals exactly. The earlier 8 GiB admission deferral is preserved.",
       "test_question": "Instruction/tool control and document understanding if vision runtime qualified",
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "Community IQ2_XXS full SHA-256 verified; publisher and higher quant pins remain separate.",
-        "native_response": "not-tried",
+        "native_response": "Two complete exact visible replies with the embedded system prompt.",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
-        "model_specific_usp": "partial-or-not-tried",
+        "long_context": "320 MiB of f16 K/V reserved at 2K. Occupied context and cache comparison pending.",
+        "useful_precision_and_settings": "Compact 3.5 GiB mmap with initial prefetch disabled. Explicit system and higher precision pending.",
+        "model_specific_usp": "Hindi path exact in 128.69 s. Vision projector and native file workflow pending.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": "docs/model-research/2026-12-10/mistral-family-low-bit.md",
-      "evidence_reference": "reports/2026-12-10-mistral-small32-iq2-cpu2k-preload.json",
-      "staged_artifact": {
+      "model_report": "docs/model-research/2026-12-10/mistral-small32-iq2.md",
+      "evidence_reference": "reports/2026-12-10-mistral-small32-iq2-cpu2k-compact.json",
+      "tested_artifact": {
         "repo": "unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
         "revision": "b750ec2299225e492f1bd27cab88a0a595fa848f",
         "files": [

@@ -11,4 +11,19 @@ Sarvam-M is Sarvam AI's instruction-tuned derivative of Mistral Small 3.1 24B Ba
 | Coding and languages | Preserve identifiers such as `logs/आज.txt` and test local-language comments without renaming APIs. Use isolated tests for the bilingual Python, TypeScript and SQL tasks. Repeat with the pinned Q4_K_M if space permits. |
 | Context and editor | Measure 4K occupancy first and then native repeat, changed-middle rule and omitted-source cases. A saved edit through the dedicated workbench requires actual source delivery and disk evidence. |
 
-**Queue status.** The owned LFM3 QAD Job closed. The exact IQ2_XS transfer started after retiring one inactive Dory Q5_K_M file. Dory's full file hash, restore range and public report checked out. E: free rose from **15.92 to 19.34 GiB** before Sarvam-M began. Dory's remaining comparisons stay in its model report. No Sarvam-M native result is recorded yet. [Exact Sarvam weights](../../../reports/2026-12-10-indic-lower-quant-and-patram-artifacts.json) · [Template details](../../../reports/2026-12-10-indic-gguf-template-and-context-preflight.json) · [Dory rotation and restore](../../../reports/2026-12-10-dory4b-retirement-for-sarvam-m.json)
+The owned LFM3 QAD Job closed before the transfer. Retiring one inactive Dory Q5_K_M file raised E: free space from **15.92 to 19.34 GiB**. Dory's full file hash and pinned restore range were checked before removal. Its outstanding comparisons stay in its model report. [Exact Sarvam weights](../../../reports/2026-12-10-indic-lower-quant-and-patram-artifacts.json) · [Template details](../../../reports/2026-12-10-indic-gguf-template-and-context-preflight.json) · [Dory rotation and restore](../../../reports/2026-12-10-dory4b-retirement-for-sarvam-m.json)
+
+## First native results
+
+Sarvam-M became the 46th checkpoint with a local response. The complete IQ2_XS was SHA-256 verified. At 4K on b13016 with four CPU threads, f16 KV reserved **640 MiB**, the model became ready in **8.25 s**, peak resident memory was **3.50 GiB** and minimum available host RAM was **3.71 GiB**. All four requests finished with a stop and the owned Job closed. [Exact arguments, counters and scores](../../../reports/2026-12-10-sarvam-m-iq2-cpu4k-first.json)
+
+| Prompt | Thinking | Total | Output tokens | Decode | Raw visible answer exact | Publisher suffix exact |
+|---|---|---:|---:|---:|---|---|
+| English `READY` | Off | 11.33 s | 3 | 0.364 tok/s | Yes | Yes |
+| Hindi `logs/आज.txt` | Off | 24.09 s | 6 | 0.367 tok/s | Yes | Yes |
+| English `READY` | On | 269.70 s | 90 | 0.344 tok/s | No | Yes |
+| Hindi `logs/आज.txt` | On | 417.30 s | 144 | 0.353 tok/s | No | Yes |
+
+Thinking-on streamed the thought segment and answer through the same visible content field. The publisher's documented split on `</think>` recovered both exact answers. The raw endpoint therefore scores **2/4** and the publisher split is a separate **4/4** diagnostic. Check a native parser control before exposing this mode in an editor. Thinking off is the cleaner starting point for precise format and path handling at this quant. Neither literal measures file retrieval, instruction precedence or code quality. [Publisher card](https://huggingface.co/sarvamai/sarvam-m)
+
+One eight-second decode window averaged **7,217 bytes/s** of E: reads while the process stayed at 3.50 GiB resident. The volume counter is system-wide and the process's page-fault counter includes soft faults. This sample leaves prefill and other drives unmeasured. Next isolate generation threads (four versus six) and then prefill threads (four versus eight), keeping the weight, context and prompts fixed. The supplied six-file replay, higher precision and editor checks remain open. [Counter window](../../../reports/2026-12-10-sarvam-m-think-on-counter-window.json)

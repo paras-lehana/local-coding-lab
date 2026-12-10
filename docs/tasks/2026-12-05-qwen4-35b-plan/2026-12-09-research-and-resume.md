@@ -1,15 +1,15 @@
 # December 9 · Qwen4, Inkling and the next engine comparison
 
-The 58-checkpoint roster now records **45 with native responses**, **13 awaiting a first response** and **five more to reach 50**. All 58 expanded checklists still have open work. Exact file grounding remains led by **Qwen4 35B Q4**, with **9/9 facts and 8/8 citations** in the six-file workflow. [Checkpoint and evidence catalog](../../../catalog/model-identities.json) · [Rankings by measured task](#status-and-ranking)
+The 58-checkpoint roster now records **47 with native responses**, **11 awaiting a first response** and **three more to reach 50**. All 58 expanded checklists still have open work. Exact file grounding remains led by **Qwen4 35B Q4**, with **9/9 facts and 8/8 citations** in the six-file workflow. [Checkpoint and evidence catalog](../../../catalog/model-identities.json) · [Rankings by measured task](#status-and-ranking)
 
 | Work | Status on 10 December |
 |---|---|
 | Compact Qwen3-14B actual project files | Thinking off finished in 1,147.38 s with six exact reads, 6/9 facts and 5/8 citations. The two cap-256 launches deferred at 7.91 and 7.47 GiB available RAM. Keep the original pair open and check the same two modes under an admitted lower cap. |
 | LFM3 precision | Q4, Q6_K and QAD completed the exact 8K CPU source replay. Q6_K leads the eager history at 5/9 facts and 3/8 citations. QAD used 1.20 GiB resident at peak and scored 3/9 facts in both histories. Q8_0 and matched code remain open. |
-| Param2 and the next two Mistral releases | Param2 Q2_K scored 0/4 exact and has two controlled system/sampler Jobs queued. Both Mistral files passed their full hashes and deferred at the first 8 GiB load requirement. Compact retries preserve the same 2K context and generation settings. |
+| Param2 and the dense Mistral family | Param2 Q2_K scored 0/4 exact and has two controlled system/sampler Jobs queued. Mistral Small 3.2 passed both literals at the smaller 3.5 GiB ceiling. Most of its response time came from prefill of the embedded default system prompt. The matched Magistral retry is running. [Mistral Small evidence](../../model-research/2026-12-10/mistral-small32-iq2.md) |
 | Ranked follow-up | Flint 1.1 intact IQ2 passed the full hash and deferred at 7.74 GiB available RAM. The pruned IQ2 transfer lacked 2.71 GiB. An intact compact retry is queued. Equal-precision comparison, higher quants and code repair remain open. |
 | Long-context and editor | Qwen4's occupied 12,267-token replay and four checkpoint settings are measured. The actual accepted edit, fresh rule, higher-precision PLE load and CUDA retest remain pending. |
-| Next multilingual checkpoint | Sarvam-M IQ2_XS is downloading after the closed QAD Job and Dory's verified weight rotation. Start with exact English and Hindi prompts in paired thinking modes. [Exact conditions](../../model-research/2026-12-10/sarvam-m.md) |
+| Multilingual checkpoint | Sarvam-M IQ2_XS passed both exact English and Hindi literals with thinking off. The endpoint mixed thought markers into the visible answer when on. The documented suffix recovered both answers as a separate diagnostic. The six-file, code and higher-precision comparisons remain open. [Exact conditions and results](../../model-research/2026-12-10/sarvam-m.md) |
 | Next effort control | gpt-oss-20b native MXFP4 has a pinned Harmony template and x86 source support. Its full transfer needs 23.78 GiB free, including the reserve. Recheck E: after the current rotation and compare rendered low, medium and high. [Model plan and exact weights](../../model-research/2026-12-10/gpt-oss-20b-mxfp4.md) |
 | Context architecture backfills | Granite 4.0 H-Small IQ2_XXS, Qwen3-32B IQ2_XXS and K2 Horizon Q4_K_M have new pinned headers. Granite's four attention and 36 recurrent layers give a direct occupied-context and memory comparison against dense Qwen. [Three test plans and exact storage requirements](../../model-research/2026-12-10/context-architecture-backfills.md) |
 
@@ -116,9 +116,7 @@ LFM3 Q4 returned exact `READY` in **0.406 s** with thinking off and **4.297 s** 
 | Pending model | Reason and next condition |
 |---|---|
 | Recursive Flint 1.1 | Intact IQ2 verified. Original 2K CPU admission deferred at 7.74 GiB available. Compact retry is queued. Same-bit REAP50 lacked 2.71 GiB transfer space. |
-| Mistral Small 3.2 24B | IQ2 weight verified. Original 2K CPU launch needed 8 GiB and had 7.78 GiB. Retry with 3.5 GiB resident, then the separate compact fallback if needed. |
 | Magistral Small 2509 | IQ2 weight verified. First 2K CPU profile had 7.01 GiB. Retry with the same 128-token reasoning ceiling and smaller resident cap. |
-| Sarvam-M 24B | Exact IQ2_XS transfer is active after Dory's verified rotation. Native English and Hindi literal pairs remain open. |
 | gpt-oss-20b | Exact MXFP4 needs 23.78 GiB free with reserve. CPU source and offline Harmony parsing pass. Queued low-effort native screen follows the dense code comparison. |
 | Granite 4.0 H-Small 32B | Pinned IQ2_XXS and exact source template. Needs 20.09 GiB free. Queued after compact retries, with actual KV and recurrent-state measurements to follow. |
 | Qwen3-32B | Pinned dense IQ2_XXS needs 20.90 GiB free. It follows Granite in the storage-gated architecture backfill. |

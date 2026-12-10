@@ -1,0 +1,20 @@
+# Mistral Small 3.2 24B Instruct 2506 · UD-IQ2_XXS
+
+Mistral Small is the general-purpose sibling in the dense 24B comparison with Devstral Small 1.1 and Magistral Small 1.2. The publisher emphasizes improved instruction following, reduced repetition, function calling and vision. The pinned low-bit GGUF can qualify the text path. The matching projector and the higher-precision weights are separate tests. [Publisher](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506) · [Matched family and template review](mistral-family-low-bit.md)
+
+The complete **6.29 GiB** community weight passed SHA-256. The first scope stopped before loading at **7.78 GiB** available RAM against its **8 GiB** requirement. Its smaller retry on b13016 used one 2,048-token CPU slot, f16 K/V (**320 MiB**), four generation and batch threads, mmap with initial prefetch disabled, a **3.5 GiB** resident ceiling and no GPU compute. Ready time was **6.48 s**. Peak residence was **3.50 GiB** with **8.72 GiB** minimum available host RAM. The owned Job closed and monitored events matched. [Preload deferral](../../../reports/2026-12-10-mistral-small32-iq2-cpu2k-preload.json) · [Exact retry and native receipts](../../../reports/2026-12-10-mistral-small32-iq2-cpu2k-compact.json)
+
+| Cold exact-literal request with embedded default system | Native input | Total | Prefill | Output | Result |
+|---|---:|---:|---:|---:|---|
+| English `READY` | 565 tokens | 113.13 s | 108.10 s | 3 tokens | Exact |
+| Hindi `logs/आज.txt` | 586 tokens | 128.69 s | 115.94 s | 6 tokens | Exact |
+
+Both requests ended normally. Decode averaged about **0.40 tok/s**. The built-in system prompt accounts for most of the first wait; decoding three tokens accounted for less than five seconds of the measured English request. Compare the same prompts with one short explicit system message before attributing that delay to the model's reasoning. Both responses scored **2/2** at this precision, with no separate reasoning text. The literal check places no demand on true tool use, fidelity over multiple turns or code correctness.
+
+| Remaining check | Planned control |
+|---|---|
+| System and setting isolation | Repeat the exact two prompts with explicit short system text, then try the publisher's sampler as a separate arm. Record prompt tokens, prefill, first visible answer, decode and exact format. |
+| File grounding | Let the model request the six frozen `.github` and `.claude` sources. Match tool IDs and exact file bytes. Grade nine facts, eight citations and abstention, then repeat after changing the middle rule. |
+| Shared coding and editor | Run the original frozen tasks and their regression tests in isolation. Save and verify an actual edit through the dedicated VS Code workbench when this native profile is admitted. |
+| Vision and occupied context | Verify the supported projector with matched screenshot-and-omission requests. Measure loaded allocation and actual retained rule at 2K, then at 4K and 8K. |
+| Precision | Pair the pinned Q4_K_M with the tested IQ2_XXS at matched settings after storage admission. |

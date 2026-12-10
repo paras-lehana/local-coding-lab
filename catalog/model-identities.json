@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 45,
+  "declared_observed_identity_count": 47,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1617,7 +1617,51 @@
       "checklist_complete": false,
       "checklist_reference": "docs/model-research/2026-12-10/param2-17b-low-bit.md",
       "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "sarvamai/sarvam-m",
+      "display_name": "Sarvam-M 24B IQ2_XS",
+      "stage": "response_observed",
+      "artifact_sha256": "7ea97a1b2fa07e679be5a8526cac90219f7c9923294e502b361e6c9dcfd088c4",
+      "evidence_reference": "reports/2026-12-10-sarvam-m-iq2-cpu4k-first.json",
+      "evidence_sha256": "e019fe1334492b206db3965d895138ddea06919014e42eb90c0a8c52a063f8e1",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Four actual native replies in a closed 4K CPU context. Two exact raw literals, and two thinking-mode exact suffixes with visible thought leakage.",
+      "source": {
+        "repo": "sarvamai/sarvam-m",
+        "revision": "01534a53c46f2788e392dbb3d994e0fa8f04d3fd",
+        "url": "https://huggingface.co/sarvamai/sarvam-m/tree/01534a53c46f2788e392dbb3d994e0fa8f04d3fd",
+        "license": "apache-2.0",
+        "architecture": "mistral",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "model_report": "docs/model-research/2026-12-10/sarvam-m.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-10/sarvam-m.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+      "display_name": "Mistral Small 3.2 24B Instruct 2506 UD-IQ2_XXS",
+      "stage": "response_observed",
+      "artifact_sha256": "b1bbe74d0b4c094c1b38bb6625415e4574f098119c10ba12c134a67574a17b2c",
+      "evidence_reference": "reports/2026-12-10-mistral-small32-iq2-cpu2k-compact.json",
+      "evidence_sha256": "a8e91f209c3ae72310a93232153290860bf7e086f6388f15aa2e439502733822",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Two exact native visible literals in a verified closed CPU 2K f16 scope with 3.5 GiB resident ceiling.",
+      "source": {
+        "repo": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+        "revision": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+        "url": "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506/tree/95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+        "license": "apache-2.0",
+        "architecture": "mistral3",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "model_report": "docs/model-research/2026-12-10/mistral-small32-iq2.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-10/mistral-small32-iq2.md",
+      "checklist_status": "incomplete"
     }
   ],
-  "public_report_pins_reviewed_utc": "2026-12-10T04:25:32.702463+00:00"
+  "public_report_pins_reviewed_utc": "2026-12-10T05:57:01Z"
 }

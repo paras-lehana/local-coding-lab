@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · Sarvam-M first paired control.** Used frozen English `READY` and Hindi `logs/आज.txt` literal checks with two explicit thinking conditions, temperature 0 and seed 73. The four original attempts preserve exact-visible and publisher-suffix results separately. The next model scope uses its own paired prompts and receipt. [Public aggregate](../reports/2026-12-10-sarvam-m-iq2-cpu4k-first.json)
+
 **10 December · keep verified transfers and actual model quality distinct.** Both Flint headers match through the selected template and runtime fields while retaining different expert counts. Intact IQ2 is verified on disk and needs the compact CPU retry. The REAP50 transfer and Qwen3's matched cap-256 lane deferred. LFM3 QAD started the next native replay in its original 8K slot. [Readiness and model ranking](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)
 
 **10 December · continue compact and higher-effort comparisons.** Retained the verified Mistral pair through its first RAM deferrals. Queued compact retries, Param2's paired system/sampler control, four original Qwen3 code prompts and the next admitted gpt-oss profile. Verified the pinned Harmony parser offline and measured a working-set trim on idle lab-owned workers. [Current experiments](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)

@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-10",
+  "scope": "Read-only E volume counters during one bounded window of Sarvam-M CPU thinking-on greeting",
+  "seconds_between_first_and_last_volume_counters": 8.069125890731812,
+  "volume_counter_samples": 9,
+  "process_memory_samples": 7,
+  "counter_window_sha256": "b25fac5514814de880ecf2733c277bcc531a7579b99a65df70a2e86e17ffc870",
+  "matched_memory_samples_sha256": "4081519bf22871baa5ed814e5ae56f38b59f65681a128f29f06eda9fee8d3f3f",
+  "requested_working_set_ceiling_gib": 3.5,
+  "process_memory": {
+    "process_working_set_gib": {
+      "min": 3.499652862548828,
+      "max": 3.5000152587890625
+    },
+    "process_private_gib": {
+      "min": 0.8131484985351562,
+      "max": 0.8131484985351562
+    },
+    "ram_free_gib": {
+      "min": 3.8113555908203125,
+      "max": 9.38394546508789
+    }
+  },
+  "mean_total_process_faults_per_second": 547162.4215352836,
+  "volume_counters": {
+    "\\logicaldisk(e:)\\disk read bytes/sec": {
+      "mean": 7217.003725936749,
+      "peak": 64953.033533430746
+    },
+    "\\logicaldisk(e:)\\disk reads/sec": {
+      "mean": 0.11012273751734541,
+      "peak": 0.9911046376561088
+    }
+  },
+  "scope_limits": [
+    "Counters cover the E volume across all processes.",
+    "Process page faults include soft faults.",
+    "The short window does not establish disk behavior for prefill, full request, or other drives."
+  ]
+}
