@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December.** The owner asked for an individual summary and experiment decision for ten attached pieces and the supplied Strata article, followed by a ranked campaign status. Reread the evaluation approach, source publications and live receipts. Verified Tandem's v0.6.0 tag, stock base, shared cache flags and local compiler discovery. Verified the bounded Qwen4 recurrence header and sidecar at the pinned revision. Added a native Windows comparison and a matched-effort recurrence arm to the plan. The queued benchmark chain continues. [Review and status](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)
+
 **11 December.** Reassembled the completed Continue tool replies and independently verified both returned source bodies against their pinned fixture files. Preserved the harness stop and queued a longer verified-read traversal with the original model/request controls. [Editor response evidence](../reports/2026-12-11-qwen4-continue-async-scoped-read-stop.json)
 
 **11 December.** Rechecked the actual Continue request after the attachment retry. Independently hashed all four frozen files and reproduced the content-match report against the recorded wire bytes. The saved edit and changed-rule stages remain open. [First editor request](../reports/2026-12-11-qwen4-continue-async-attachments-initial-wire.json)

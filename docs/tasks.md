@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · December article review.** The eleven individual summaries, metric leaders and evidence-based run order are recorded. Native Windows Tandem v0.6.0 and its matched upstream base are pinned. The changed adapter size is verified from its header and sidecar. Build, recurrence scores, saved editor edit, model precision comparisons and the seven remaining first replies stay open. [Status and run order](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)
+
 **11 December.** The repaired Qwen4 workbench completed two actual reads and transmitted exact `src/config_loader.py` and `docs/host.md` into the next requests. The harness stopped because it expected an edit on turn two. The owned process closed, fixture bytes were unchanged and Inkling started. The next editor controller allows bounded verified reads before attempting a save. [Two closed tool replies and the third-request stop](../reports/2026-12-11-qwen4-continue-async-scoped-read-stop.json)
 
 **11 December.** The dedicated Qwen4 Continue retry captured all four reference files byte-for-byte in the actual first request after the owned composer waited for the picker to insert them. Native generation is in progress. A scoped save and changed-rule verification still need separate receipts. [Byte-exact editor request](../reports/2026-12-11-qwen4-continue-async-attachments-initial-wire.json)
@@ -5258,6 +5260,7 @@ No new model hash/build/grading/offline tests overlap these timed requests.
 
 | Item | Deferred on | Status | Reason |
 |---|---|---|---|
+| Native Windows Tandem v0.6.0, Qwen4 recurrence and December rank follow-ups |2026-12-11|Source preflight complete, measurements pending|Maintain the owned serial queue. Verify disk/build and GPU admission before the engine arm. Require the actual editor save, changed-rule read and same-budget grades. [Exact plan](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)|
 | Dhir native context/cache and common coding |2026-12-02|Small diagnostic coverage done3Dec; larger arms pending|CPU Q4/Q8 and GPUQ4 common4fail; context through8K complete then12Kdeadline. Dhir5 matched16K f16/q8 reported; q8partial. Full12/held-out and remaining precision controls are still separate |
 | Dhir CUDA runtime and actual GPU comparison |2026-12-02|Done3Dec for Q4 qualification/quality; Q8 resource-stopped|Pinned runtime installed and device-qualified; Q4fast but0/4common tasks. Q8commit-floorstop; revised gates retain later settings as unrun |
 | Dhir5B/Param2/Sarvam/Inkling/Flash-HotRod and other Nov10 arms |2026-12-02|Dhir5 Q4 diagnostic done; other arms pending|Dhir5 no promotion; higher precision and remaining models require candidate-specific runtime/access/storage/memory and exact-routing qualification |

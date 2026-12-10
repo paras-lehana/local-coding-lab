@@ -6,6 +6,7 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
+| 2026-12-11 | Eleven December articles and next comparisons | Article review, rankings, source pins and revised plan complete. Matched Windows Tandem and Qwen4 recurrence runs pending. | [Decision report](2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md) |
 | 2026-12-11 | Active run order, December research and rankings | 51 of 58 checkpoints have observed replies. The latest is Granite H-Small IQ2_XXS. Editor, source and code follow-ups remain open. | [Current status and run order](2026-12-05-qwen4-35b-plan/2026-12-11-article-decisions-and-handoff.md) |
 | 2026-12-10 | Recursive Flint 1.1 intact UD-IQ2_XXS M18 | Both literal checks passed. The 4K slot rejected the thirteenth linked-source request after repeat reads. Matched pruning and executable coding remain open. | [Model record](../model-research/2026-12-10/flint11-reap50-and-intact.md) |
 | 2026-12-10 | Inkling 2 Mini UD-IQ2_XXS M26 | Both 2K literals pass. The 4K run reads all six linked files and reaches the deadline with no visible final. | [Model record](../model-research/2026-12-02/inkling.md) |

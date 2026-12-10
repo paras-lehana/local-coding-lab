@@ -1,0 +1,50 @@
+{
+  "date_local": "2026-12-11",
+  "scope": "Public source refs, bounded adapter header and sidecar, and local tool presence. No build, full adapter transfer or inference in this preflight.",
+  "tandem": {
+    "tag": "v0.6.0",
+    "fork_commit": "4220f7f5322e760306500abdfc9b26d0bab0a046",
+    "stock_base_commit": "0a069810e605f3d5486bfea489164dba46647614",
+    "git_ls_remote_tag_and_main_matched": true,
+    "both_sources_expose": [
+      "--cpu-moe",
+      "--moe-cache-mib",
+      "--moe-cache-cpu-share"
+    ],
+    "fork_accepts_cache_auto": true,
+    "windows_documented": true,
+    "linux_only": ["tandem-run.py", "fast SSD read path"],
+    "local_tools_observed": ["Visual Studio Build Tools 18 with VC tools", "CUDA 13.5.0 nvcc", "CMake", "Ninja"],
+    "local_drive_free_bytes_during_read": 6660403200,
+    "local_build_or_benchmark": null,
+    "primary_source": "https://github.com/ewhacc/tandem.cpp/tree/4220f7f5322e760306500abdfc9b26d0bab0a046"
+  },
+  "qwen4_recurrence": {
+    "publisher_repo": "sliderforthewin/Looped-Qwen4-35B-A3B",
+    "revision": "1574631bdf25566d969a65292cc41234da4228c8",
+    "filename": "ckpt_best_alesha_v3.safetensors",
+    "publisher_lfs_sha256": "81018c42c6306985eb6dbe535affc3f3954b86e3c8c95ea44101acef05478130",
+    "publisher_artifact_bytes": 51253688,
+    "observed_content_range": "bytes 0-65535/51253688",
+    "observed_header_json_bytes": 4528,
+    "observed_header_json_sha256": "b7f29fde0a025092a59c191f127aae40390cb68b006ab45e28c5bbe8ea8f4013",
+    "maximum_tensor_offset_bytes": 51249152,
+    "observed_tensor_count": 46,
+    "observed_tensor_dtypes": ["F32"],
+    "sidecar_filename": "ckpt_best_alesha_v3.json",
+    "sidecar_bytes": 1236,
+    "sidecar_sha256": "a740d572cac82ce4b3f6e9fdbbdc339d77dbae97527adc29b222ba48a49f4de0",
+    "sidecar_version": 3,
+    "core_range_half_open": [12, 28],
+    "trained_passes": 3,
+    "lora_rank": 0,
+    "publisher_paired_result": {
+      "rollouts": 4305,
+      "stock_xhigh_macro_percent": 81.98,
+      "loop_three_pass_macro_percent": 82.57,
+      "p_value": 0.795
+    },
+    "local_loader_qualification_or_score": null,
+    "primary_source": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B/tree/1574631bdf25566d969a65292cc41234da4228c8"
+  }
+}

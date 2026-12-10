@@ -1,5 +1,7 @@
 # 11 December 2026 · article findings and test handoff
 
+The [updated December decision report](../2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md) applies to the current queue. Its native Windows Tandem v0.6.0 arm supersedes the WSL-only assumption for the next engine comparison. The original v0.5.3 WSL preflight remains historical evidence.
+
 The comparison follows the existing frozen questions and per-model checklist. Each trial records the on-wire prompt, verified source returns, effective controls and the original response. A VS Code pass requires a saved file and a fresh read after the source changes. The greeting limit is 600 seconds and the ordinary whole-task comparison limit is 1,200 seconds. Extended coding diagnostics retain their own deadlines. [Methodology](../../methodology.md) · [Report checklist](../../model-reporting.md) · [Summaries of all eleven articles](../../../articles.md#9-december-2026--eleven-articles-on-local-coding)
 
 ## What the articles change
