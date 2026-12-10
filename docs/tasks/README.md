@@ -6,7 +6,7 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
-| 2026-12-10 | Active run order, December research and rankings | 42 of 57 observed checkpoints and 1,457 configurations. Continue with the guarded CPU queue, exact editor source/edit checks and independent engine and precision comparisons. | [Current status and run order](2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md) |
+| 2026-12-10 | Active run order, December research and rankings | 42 of 57 observed checkpoints and 1,466 configurations. Continue with the guarded CPU queue, exact editor source/edit checks and independent engine and precision comparisons. | [Current status and run order](2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md) |
 | 2026-12-10 | Devstral Small 1.1 2507 IQ2_XXS M38 | 42nd observed checkpoint. Exact greeting and Hindi path with 320 MiB CPU f16 KV. The built-in system prompt dominates the measured literal requests. | [Model record](../model-research/2026-12-10/devstral-small-2507-iq2.md) |
 | 2026-12-10 | Qwen4 checkpoint spacing and rule freshness | Four CPU checkpoint settings closed. Four checkpoints at 1,024 spacing reused 3,009 of 6,236 tokens on the edit and preserved exact correctness. The newer Continue retry exposed the correct composer, then rejected backend admission. | [Model record](2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md) |
 | 2026-12-10 | LiquidAI LFM3-1.7B Q4_K_M M56 | 40th observed checkpoint. Six exact source reads per arm. All generic JSON replays echoed a file result and scored zero grounded facts. Three of twelve frozen coding cases reached a normal final with thinking off. | [Model record](../model-research/2026-12-09/lfm3-17b.md) |
