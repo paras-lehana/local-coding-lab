@@ -1,0 +1,453 @@
+{
+  "date": "2026-12-10",
+  "scope": "Offline Jinja render of synthetic read-only requests. No native minja, inference or tool execution.",
+  "gguf_header_receipt_sha256": "f58a108660568d70b65bad3aa20afa037e9307ba32f1210491910c61113791e6",
+  "native_model_requests": 0,
+  "fixed_date": "2026-12-10 UTC",
+  "candidates": {
+    "M38": {
+      "undeclared_template_variables": [
+        "bos_token",
+        "content",
+        "eos_token",
+        "loop_messages",
+        "messages",
+        "raise_exception",
+        "system_message",
+        "tools"
+      ],
+      "embedded_template_sha256": "039a4710e2aabaa79e85a233fa3daa4fbc030a4a8dc218cb7f34fb0c4b8c13b1",
+      "cases": {
+        "opening": {
+          "rendered": true,
+          "sha256": "fd3c5c8f45517227d41e718b0c43e095742674b865ab09bd0baf4601da48cce2",
+          "characters": 363,
+          "source_visible_exact": false,
+          "source_content_preserved": false,
+          "call_id_visible": false,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]"
+          ]
+        },
+        "without_date_helper": {
+          "rendered": true,
+          "sha256": "fd3c5c8f45517227d41e718b0c43e095742674b865ab09bd0baf4601da48cce2",
+          "characters": 363,
+          "source_visible_exact": false,
+          "source_content_preserved": false,
+          "call_id_visible": false,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]"
+          ]
+        },
+        "tool_round_trip": {
+          "rendered": false,
+          "error": "UndefinedError: None has no element 0"
+        },
+        "empty_assistant_tool_round_trip": {
+          "rendered": true,
+          "sha256": "8a10abe34843d52f8de41905aa6f39f6aaf91a5b0ac1accadbe8f42741868b87",
+          "characters": 489,
+          "source_visible_exact": true,
+          "source_content_preserved": true,
+          "call_id_visible": false,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "typed_tool_round_trip": {
+          "rendered": true,
+          "sha256": "26ebe82e0dc995e30fc155985a4e4018ac59c9cdba08f048b1e7ad3c44fb783c",
+          "characters": 520,
+          "source_visible_exact": false,
+          "source_content_preserved": true,
+          "call_id_visible": false,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "structured_arguments_round_trip": {
+          "rendered": true,
+          "sha256": "0442ddbfdf0bdad444b3d9db4a619d3253043bdfb0511141507bd03a6df16d92",
+          "characters": 490,
+          "source_visible_exact": true,
+          "source_content_preserved": true,
+          "call_id_visible": false,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "developer_role": {
+          "rendered": false,
+          "error": "Rejected: Only user, systemm assistant and tool roles are supported in the custom template made by Unsloth!"
+        },
+        "thinking_false": {
+          "rendered": true,
+          "sha256": "fd3c5c8f45517227d41e718b0c43e095742674b865ab09bd0baf4601da48cce2",
+          "characters": 363,
+          "source_visible_exact": false,
+          "source_content_preserved": false,
+          "call_id_visible": false,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]"
+          ]
+        },
+        "thinking_true": {
+          "rendered": true,
+          "sha256": "fd3c5c8f45517227d41e718b0c43e095742674b865ab09bd0baf4601da48cce2",
+          "characters": 363,
+          "source_visible_exact": false,
+          "source_content_preserved": false,
+          "call_id_visible": false,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]"
+          ]
+        }
+      },
+      "thinking_kwargs_byte_comparison": true
+    },
+    "M39": {
+      "undeclared_template_variables": [
+        "bos_token",
+        "content",
+        "eos_token",
+        "loop_messages",
+        "messages",
+        "raise_exception",
+        "strftime_now",
+        "system_message",
+        "tool_call_id",
+        "tools"
+      ],
+      "embedded_template_sha256": "a126eea7996a0ac9540b2fc7fb4af1dad975d3b388c194c713921f2b4205aa19",
+      "cases": {
+        "opening": {
+          "rendered": true,
+          "sha256": "fd3c5c8f45517227d41e718b0c43e095742674b865ab09bd0baf4601da48cce2",
+          "characters": 363,
+          "source_visible_exact": false,
+          "source_content_preserved": false,
+          "call_id_visible": false,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]"
+          ]
+        },
+        "without_date_helper": {
+          "rendered": false,
+          "error": "UndefinedError: 'strftime_now' is undefined"
+        },
+        "tool_round_trip": {
+          "rendered": true,
+          "sha256": "0e7df8661887b8ff04434ff747a688c18f802fb474bc2ab1577b98c028484ae5",
+          "characters": 534,
+          "source_visible_exact": true,
+          "source_content_preserved": true,
+          "call_id_visible": true,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "empty_assistant_tool_round_trip": {
+          "rendered": true,
+          "sha256": "bca6b6d38dd3ea2caeb08e7271ffe5d6ee028657870608cf63b7f351f73e16ee",
+          "characters": 530,
+          "source_visible_exact": true,
+          "source_content_preserved": true,
+          "call_id_visible": true,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "typed_tool_round_trip": {
+          "rendered": true,
+          "sha256": "2ec60919b4fc389ec9a3db970640dd10fc27139489bf00fe476f141768a79bca",
+          "characters": 561,
+          "source_visible_exact": false,
+          "source_content_preserved": true,
+          "call_id_visible": true,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "structured_arguments_round_trip": {
+          "rendered": true,
+          "sha256": "bdc13eda6b6b6edcc45b092b80bb7c10fe8a3ede0749bf56e65dbe252fc81edc",
+          "characters": 531,
+          "source_visible_exact": true,
+          "source_content_preserved": true,
+          "call_id_visible": true,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "developer_role": {
+          "rendered": false,
+          "error": "Rejected: Only user, systemm assistant and tool roles are supported in the custom template made by Unsloth!"
+        },
+        "thinking_false": {
+          "rendered": true,
+          "sha256": "fd3c5c8f45517227d41e718b0c43e095742674b865ab09bd0baf4601da48cce2",
+          "characters": 363,
+          "source_visible_exact": false,
+          "source_content_preserved": false,
+          "call_id_visible": false,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]"
+          ]
+        },
+        "thinking_true": {
+          "rendered": true,
+          "sha256": "fd3c5c8f45517227d41e718b0c43e095742674b865ab09bd0baf4601da48cce2",
+          "characters": 363,
+          "source_visible_exact": false,
+          "source_content_preserved": false,
+          "call_id_visible": false,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]"
+          ]
+        }
+      },
+      "thinking_kwargs_byte_comparison": true
+    },
+    "M40": {
+      "undeclared_template_variables": [
+        "bos_token",
+        "content",
+        "eos_token",
+        "loop_messages",
+        "messages",
+        "raise_exception",
+        "system_message",
+        "tools"
+      ],
+      "embedded_template_sha256": "3f6683b4cea89122155ef307007486bc39f10b91e36446b9712db85b1bddc6a1",
+      "cases": {
+        "opening": {
+          "rendered": true,
+          "sha256": "fd3c5c8f45517227d41e718b0c43e095742674b865ab09bd0baf4601da48cce2",
+          "characters": 363,
+          "source_visible_exact": false,
+          "source_content_preserved": false,
+          "call_id_visible": false,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]"
+          ]
+        },
+        "without_date_helper": {
+          "rendered": true,
+          "sha256": "fd3c5c8f45517227d41e718b0c43e095742674b865ab09bd0baf4601da48cce2",
+          "characters": 363,
+          "source_visible_exact": false,
+          "source_content_preserved": false,
+          "call_id_visible": false,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]"
+          ]
+        },
+        "tool_round_trip": {
+          "rendered": true,
+          "sha256": "8a10abe34843d52f8de41905aa6f39f6aaf91a5b0ac1accadbe8f42741868b87",
+          "characters": 489,
+          "source_visible_exact": true,
+          "source_content_preserved": true,
+          "call_id_visible": false,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "empty_assistant_tool_round_trip": {
+          "rendered": true,
+          "sha256": "8a10abe34843d52f8de41905aa6f39f6aaf91a5b0ac1accadbe8f42741868b87",
+          "characters": 489,
+          "source_visible_exact": true,
+          "source_content_preserved": true,
+          "call_id_visible": false,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "typed_tool_round_trip": {
+          "rendered": true,
+          "sha256": "26ebe82e0dc995e30fc155985a4e4018ac59c9cdba08f048b1e7ad3c44fb783c",
+          "characters": 520,
+          "source_visible_exact": false,
+          "source_content_preserved": true,
+          "call_id_visible": false,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "structured_arguments_round_trip": {
+          "rendered": true,
+          "sha256": "0442ddbfdf0bdad444b3d9db4a619d3253043bdfb0511141507bd03a6df16d92",
+          "characters": 490,
+          "source_visible_exact": true,
+          "source_content_preserved": true,
+          "call_id_visible": false,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "developer_role": {
+          "rendered": false,
+          "error": "Rejected: Only user, systemm assistant and tool roles are supported in the custom template made by Unsloth!"
+        },
+        "thinking_false": {
+          "rendered": true,
+          "sha256": "fd3c5c8f45517227d41e718b0c43e095742674b865ab09bd0baf4601da48cce2",
+          "characters": 363,
+          "source_visible_exact": false,
+          "source_content_preserved": false,
+          "call_id_visible": false,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]"
+          ]
+        },
+        "thinking_true": {
+          "rendered": true,
+          "sha256": "fd3c5c8f45517227d41e718b0c43e095742674b865ab09bd0baf4601da48cce2",
+          "characters": 363,
+          "source_visible_exact": false,
+          "source_content_preserved": false,
+          "call_id_visible": false,
+          "system_instruction_visible": true,
+          "contains_read_file": true,
+          "template_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]"
+          ]
+        }
+      },
+      "thinking_kwargs_byte_comparison": true
+    }
+  }
+}
