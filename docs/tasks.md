@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · recover the compact Mistral contrast.** Both default literals completed on the 1.5 GiB profile. The explicit short arm stopped before launch when its baseline receipt lookup used the new output path. The corrected dispatcher passed the three remaining configurations in a mocked native review. It follows the active Qwen3, Flint and Devstral jobs and preserves the good default arm. [Exact Mistral baseline](../reports/2026-12-10-mistral-m39-cpu2k-1p5-default.json)
+
 **10 December · separate Flint's context rejection from its file retrieval.** The 4K run delivered all six exact files, reread the same file nine times and reached a 4,200-token request. The server rejected it before prefill after 15 minutes, with no final answer to score. The owned Job closed and Mistral Small entered its 1.5 GiB system-message comparison. [Closed Flint result](../reports/2026-12-10-flint-iq2-cpu4k-real-linked-files.json)
 
 **10 December · verify the next storage choices and queue a Flint tool contrast.** Physical NTFS measurements and three restore probes bound the storage needed for REAP50, gpt-oss and Granite. The intact Flint run located all six files and reread the override. The next replay supplies the exact transcript and disables further calls on the answer turn. Devstral then gets its compact system-message pair and real-file retry before any weight decision. [Allocation and restore evidence](../reports/2026-12-10-flint-reap-gpt-granite-physical-rotation-preflight.json)
