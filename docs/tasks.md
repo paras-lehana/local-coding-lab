@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December.** The pinned Mistral Small 3.2 4K source workflow waits for the dedicated Qwen4 editor attempt. Its dry configuration check matched the earlier literal command with only the slot increased. E: reported **5.47 GiB** free. The smallest remaining model transfer needs **20.90 GiB** at the existing reserve. All seven first replies remain deferred for storage. [Current plan and rankings](tasks/2026-12-05-qwen4-35b-plan/2026-12-11-article-decisions-and-handoff.md) [Measured admission margins](../reports/2026-12-11-seven-pending-checkpoints-disk-admission.json)
+
 **11 December · close both Bolt E4B thinking modes.** Verified six exact delivered files in each arm. Thinking off scored **7/9 facts and 6/8 citations**. Thinking on used its entire **1,024-token** output budget and returned zero visible final characters. The owned Jobs closed cleanly and the matched Qwen3 thinking-off controller moved into its 2 GiB run. [Bolt comparison](../reports/2026-12-11-bolt-e4b-8k-actual-tools-pair.json)
 
 **11 December · grade Bolt's actual thinking-off file workflow.** At 6 GiB resident and one 8K CPU slot it completed in **98.66 s** with six exact sources, **7/9 facts and 6/8 grounded citations**. The matched thinking-on run continues. [Thinking-off evidence](../reports/2026-12-11-bolt-e4b-8k-actual-tools-off.json)

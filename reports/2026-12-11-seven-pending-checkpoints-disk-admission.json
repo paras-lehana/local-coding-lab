@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-11",
+  "scope": "Read-only storage admission for the seven tracked checkpoints awaiting a first visible reply",
+  "measured_free_bytes_volume_e": 5877653504,
+  "live_default_reserve_bytes": 13421772800,
+  "runtime_duplicate_upper_bound_bytes": 4023817440,
+  "runtime_duplicate_upper_bound_report": "reports/2026-12-10-bolt-e4b-runtime-duplicate-storage-review.json",
+  "verified_inputs_sha256": {
+    "catalog/candidate-roster-50.json": "872755fa6d9d1ae2c9e4612933d87835bdc9645ee94e749cad99563151a11abe",
+    "reports/2026-12-10-granite-qwen32-k2-pinned-backfill.json": "252a5bc1164bf3ecf85456d6652882c5e369235ae2daf2ee475d1eeef083eeab",
+    "reports/2026-12-10-dense-coder32-r1-distill32-lowbit-alternatives.json": "1bb4ab2b1d898b83210cd416369ff48d05aedf8cdc2daf5b83d194eac266f55d",
+    "reports/2026-12-10-bolt-e4b-runtime-duplicate-storage-review.json": "ad829f188d656b86a8ab22059f37c4a9c15c31ec347d2f53dd993252d13e4cc3"
+  },
+  "granite_only_reserve_applied_to_these_candidates": false,
+  "changes_to_weights_or_runtime_files": false,
+  "candidates": [
+    {
+      "roster_id": "M34",
+      "checkpoint": "Qwen/Qwen3-32B",
+      "weight_bytes": 9019913536,
+      "filenames": [
+        "Qwen_Qwen3-32B-IQ2_XXS.gguf"
+      ],
+      "artifact_pin_evidence": "reports/2026-12-10-granite-qwen32-k2-pinned-backfill.json",
+      "min_transfer_free_bytes": 22441686336,
+      "bytes_short_of_transfer": 16564032832,
+      "bytes_short_even_with_duplicate_upper_bound": 12540215392,
+      "runtime_gate": "Dense qwen3 IQ2_XXS remote header pinned at 8.40 GiB. Native source recognizes the graph. Full transfer and replies remain open."
+    },
+    {
+      "roster_id": "M37",
+      "checkpoint": "Qwen/Qwen2.5-Coder-32B-Instruct",
+      "weight_bytes": 9028250592,
+      "filenames": [
+        "Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf"
+      ],
+      "artifact_pin_evidence": "reports/2026-12-10-dense-coder32-r1-distill32-lowbit-alternatives.json",
+      "min_transfer_free_bytes": 22450023392,
+      "bytes_short_of_transfer": 16572369888,
+      "bytes_short_even_with_duplicate_upper_bound": 12548552448,
+      "runtime_gate": "Exact smaller IQ2_XXS qwen2 prefix and converter pin verified. Full weight and CPU response pending."
+    },
+    {
+      "roster_id": "M42",
+      "checkpoint": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+      "weight_bytes": 9028249760,
+      "filenames": [
+        "DeepSeek-R1-Distill-Qwen-32B-IQ2_XXS.gguf"
+      ],
+      "artifact_pin_evidence": "reports/2026-12-10-dense-coder32-r1-distill32-lowbit-alternatives.json",
+      "min_transfer_free_bytes": 22450022560,
+      "bytes_short_of_transfer": 16572369056,
+      "bytes_short_even_with_duplicate_upper_bound": 12548551616,
+      "runtime_gate": "Exact smaller IQ2_XXS qwen2 prefix and converter pin verified. Full weight and CPU response pending."
+    },
+    {
+      "roster_id": "M43",
+      "checkpoint": "openai/gpt-oss-20b",
+      "weight_bytes": 12109566624,
+      "filenames": [
+        "gpt-oss-20b-MXFP4.gguf"
+      ],
+      "artifact_pin_evidence": "catalog/candidate-roster-50.json",
+      "min_transfer_free_bytes": 25531339424,
+      "bytes_short_of_transfer": 19653685920,
+      "bytes_short_even_with_duplicate_upper_bound": 15629868480,
+      "runtime_gate": "Pinned GGUF and offline Harmony renderer verified low, medium and high render differently. Full transfer and native efforts pending."
+    },
+    {
+      "roster_id": "M22",
+      "checkpoint": "sarvamai/sarvam-30b",
+      "weight_bytes": 19570785664,
+      "filenames": [
+        "sarvam-30b-Q4_K_M.gguf-00001-of-00006.gguf",
+        "sarvam-30b-Q4_K_M.gguf-00002-of-00006.gguf",
+        "sarvam-30b-Q4_K_M.gguf-00003-of-00006.gguf",
+        "sarvam-30b-Q4_K_M.gguf-00004-of-00006.gguf",
+        "sarvam-30b-Q4_K_M.gguf-00005-of-00006.gguf",
+        "sarvam-30b-Q4_K_M.gguf-00006-of-00006.gguf"
+      ],
+      "artifact_pin_evidence": "catalog/candidate-roster-50.json",
+      "min_transfer_free_bytes": 32992558464,
+      "bytes_short_of_transfer": 27114904960,
+      "bytes_short_even_with_duplicate_upper_bound": 23091087520,
+      "runtime_gate": "bailingmoe2 mapped converter source review; six-shard integrity and routing fidelity"
+    },
+    {
+      "roster_id": "M21",
+      "checkpoint": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+      "weight_bytes": 22018326528,
+      "filenames": [
+        "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf"
+      ],
+      "artifact_pin_evidence": "catalog/candidate-roster-50.json",
+      "min_transfer_free_bytes": 35440099328,
+      "bytes_short_of_transfer": 29562445824,
+      "bytes_short_even_with_duplicate_upper_bound": 25538628384,
+      "runtime_gate": "Published graph route and low-bit tensor type need installed-runtime qualification"
+    },
+    {
+      "roster_id": "M20",
+      "checkpoint": "IFM/K2-Horizon-MoVA-36B-A4B",
+      "weight_bytes": 22368011616,
+      "filenames": [
+        "K2-Horizon-MoVA-36B-A4B-Q4_K_M.gguf"
+      ],
+      "artifact_pin_evidence": "catalog/candidate-roster-50.json",
+      "min_transfer_free_bytes": 35789784416,
+      "bytes_short_of_transfer": 29912130912,
+      "bytes_short_even_with_duplicate_upper_bound": 25888313472,
+      "runtime_gate": "Publisher Q4_K_M remote header pinned at 20.83 GiB. Native base source recognizes k2-horizon. No full transfer or actual reply."
+    }
+  ]
+}

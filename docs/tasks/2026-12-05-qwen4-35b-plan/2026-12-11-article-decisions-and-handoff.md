@@ -4,6 +4,8 @@ The comparison follows the existing frozen questions and per-model checklist. Ea
 
 ## What the articles change
 
+The Qwen launch material confirms the article's subject as **Qwen4-35B-A3B** and identifies the additional per-layer n-gram lookup table. The lab has no verified separate Qwen4 435B asset to benchmark. [Launch documentation](https://huggingface.co/blog/qwen4)
+
 | Article | Decision on the RTX 3080 |
 |---|---|
 | Can Your Mac Run Qwen4? | Plan capacity using the whole text pack and separate lookup-table reads. Verify actual table placement and measure cold, unchanged repeat and changed prefix on Windows. The Mac unified-memory result gives no local concurrency or RAM budget. |
@@ -30,6 +32,7 @@ For engine comparisons, the next Windows baseline uses the installed Qwen4 Q4, o
 | 2. Faster grounded answers | **Qwen3.5-9B Q4**, thinking off, **9/9 facts, 7/8 citations** in **346.11 s**. | The wrong citation justified a cache deletion, which makes the miss material. [Matched file probe](../../../reports/2026-12-03-qwen35-9b-q4-file-probe.json) |
 | 3. Compact grounded coding | **Bonsai 2.5 27B PTQ1_0**, **8/9 facts, 7/8 citations** in **765.47 s**, **34/34** isolated TTL/LRU checks. | Accepted NaN in a separate check and altered a Devanagari literal. The exact GPU30 and CPU q8 KV middle-edit configuration was interrupted by a hardware error. [Bonsai report](bonsai-2.5.md) |
 | Broad frozen coding | **Recursive Flint UD-IQ3_XXS**, **11/12** tasks returned passing implementations, 374 checks across the passes. | The CSV case reached the output cap. That result belongs to the earlier profile and does not carry to compact Flint 1.1. [Coding comparison](../../model-comparison.md) |
+| Quick file reconnaissance | **Bolt E4B Q4**, thinking off, **7/9 facts and 6/8 citations** in **98.66 s** with six exact file bodies. | It failed the read inventory and absence answer. With thinking on it returned zero visible final text at the 1,024-token cap. [Matched Bolt comparison](../../../reports/2026-12-11-bolt-e4b-8k-actual-tools-pair.json) |
 | Historical public workflows | **Gemma 4 26B A4B QAT**, **57/60**. | It missed a linked rule. No compatible full composite combines the private, public and local coding cohorts. [Comparison](../../model-comparison.md) |
 | Longer supplied context | **Qwen3-8B Q4**, GPU q4 KV, **29,666 input tokens** in a 32K slot, **7/7 facts and 6/6 mappings**, including the edit. | The fixture provided the sources. Qwen4 answered the separate 12,267-token CPU cold, repeated and middle-edit tasks correctly, close to the deadline. [29K result](../../../reports/2026-12-05-qwen3-8b-q4-ws4p5-gpuq4kv-context29k-replay.json) · [Qwen4 closed context cohort](../../../reports/2026-12-10-qwen4-q4-cpu16k-occupied-closed.json) |
 | Quick local greeting | **LFM3-1.7B Q4**, exact warm API reply in **0.406 s** with thinking off. | Even when all six source files were delivered it hit the final limit or echoed a tool result. [Short qualification](../../../reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json) · [Graded replay](../../../reports/2026-12-10-lfm3-final-only-vs-json-object.json) |
@@ -47,6 +50,14 @@ For instruction-heavy coding, the working lead is Qwen4 high capped at 512, with
 | Flash, Strata, Tandem | Separate reports and pinned Windows/WSL preflights exist. Pending exact raw Flash pack, same-weight baseline, loop adapter and repeat/cold/draft tests. Keep the previously interrupted GPU profiles out of automated retries. [Engine work](2026-12-09-research-and-resume.md#engine-comparison) |
 | Bonsai and Inkling | PTQ1_0 and IQ2_XXS native results exist. Pending portable Bonsai precisions, Bonsai sparse recall, Inkling conventional quant and both saved edits. Inkling read all six exact files, then reached the 1,200 s deadline with no final text. [Bonsai](bonsai-2.5.md) · [Inkling](../../model-research/2026-12-02/inkling.md) |
 | Smaller and never-loaded candidates | Bolt files/vision, LFM3's full code follow-up and Granite's actual file test stay open. Keep the dense 32B models, gpt-oss MXFP4, K2 Horizon, larger Bolt and Sarvam-30B in the storage-gated roster. [Seven pending identities](2026-12-09-research-and-resume.md#identities-still-awaiting-a-qualifying-reply) |
+
+### Next model after the owned editor trial
+
+Run Mistral Small 3.2 UD-IQ2_XXS with the same frozen file question, six source files and grading rubric used for Devstral and Granite. Keep the 3.5 GiB working-set ceiling of its first literal run and use one 4K CPU f16 slot, the embedded system text, original 768-token output allowance and 1,200-second workflow limit. This measures whether its template produces a faithful file inventory and final. Its earlier short-system result speaks only to those literal prompts. A separate concise-system file arm must preserve all project rules and differ only in system text. The controller waits for the dedicated Qwen4 editor attempt to close and rechecks available RAM and commit. [Standalone Mistral Small report](../../model-research/2026-12-10/mistral-small32-iq2.md)
+
+### Storage for the seven first replies
+
+E: reported **5.47 GiB free**. The first-choice Qwen3-32B IQ2_XXS needs **20.90 GiB free**, including the current 12.50 GiB reserve. Its **15.43 GiB** shortfall exceeds the **3.75 GiB** upper bound from all nine duplicate-runtime groups. That upper bound includes files that may share allocation or be active. Finish reporting and pin single-file restores before reclaiming weights. Recheck free bytes after each idle cleanup. Granite's earlier 5 GiB exception applied only to its verified single-file transfer. [Each candidate's weight size, shortfall and runtime gate](../../../reports/2026-12-11-seven-pending-checkpoints-disk-admission.json)
 
 ### One compact Granite trial before another model rotation
 

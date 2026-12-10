@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-11",
+  "scope": "Read-only identity, header and sidecar verification for the published learned-loop overlay",
+  "adapter_repo": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-Flash-Next",
+  "revision": "c707de020992f96d20171addb696cf5a1b5938a2",
+  "sidecar": {
+    "bytes": 920,
+    "git_blob_sha1": "ee0cec66a8f146d62d1dccf8bb743196a7e37a2b",
+    "sha256": "b456965c35dcf15d9330eb2aafbd81dbe297bd7e0803e3c0b5e1231e9c89282e",
+    "parsed": {
+      "version": 3,
+      "step": 24,
+      "sha256": "43d88b48fac6721978301cb424fdf7fffc5617653df03fd211b2a4fa467aca81",
+      "T_max": 9,
+      "num_tensors": 863,
+      "num_parameters": 70222976,
+      "loop_config": {
+        "mode": "gated_workspace",
+        "core_start": 16,
+        "core_end": 32,
+        "num_passes": 2,
+        "max_passes": 8,
+        "max_trained_passes": 9,
+        "hc_count": 4,
+        "hidden_size": 2560,
+        "entry_rank": 128,
+        "mixer_rank": 128,
+        "lora_rank": 16,
+        "lora_alpha": 32.0,
+        "coda_lora_rank": 16,
+        "coda_lora_layers": 8,
+        "lora_moe_router": true,
+        "router_lora_rank": 16,
+        "coda_router_lora_rank": 16,
+        "per_pass_conditioning": true,
+        "loop_cd_omega": 0.0,
+        "loop_cd_ref": "prev"
+      },
+      "recipe": "continual_merged_adapter_v3.1",
+      "selected_from": "ckpt_merge_0024.safetensors",
+      "best_direct_nll_avg": 0.0965,
+      "base_adapter": "alesha-pro/Looped-Qwen3.8-Flash-Next:ckpt_final.safetensors"
+    }
+  },
+  "weights": {
+    "filename": "ckpt_final.safetensors",
+    "bytes": 280990760,
+    "publisher_lfs_sha256": "43d88b48fac6721978301cb424fdf7fffc5617653df03fd211b2a4fa467aca81",
+    "verified_range": "bytes 0-8191/280990760",
+    "range_sha256": "2b8c0e5f911e16eb20377436f3af8fd287acd4732beec063f12a4890feab4130",
+    "declared_safetensors_header_bytes": 98848,
+    "complete_header": {
+      "sha256": "8ec60e728e35699f25a5523b3f4b89e95220a404e0729fb4639c4ee7336c0446",
+      "bytes": 98856,
+      "tensor_count": 863,
+      "data_offsets_cover_declared_payload": true,
+      "types": [
+        "F32"
+      ]
+    }
+  },
+  "checked_fork_ref": "https://github.com/alesha-pro/Strata/tree/d16b9bb920a648328437424c3fd496b28634b715",
+  "branch": "feat/looped-qwen4exp",
+  "runtime_gate": "Still pin a compatible base pack and verify the adapter loader with that exact Flash build and geometry. Start with the same runtime and drafting off, then compare T=1 vs T=2 on the frozen suite.",
+  "full_adapter_downloaded": false,
+  "base_weights_downloaded": false,
+  "native_inference": false
+}

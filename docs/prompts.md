@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December.** Reread the eleven article entries and the ranked plan. Verified the learned-loop adapter header and sidecar, measured transfer shortfalls for the seven checkpoints still without a reply, and queued the next exact Mistral Small six-file probe behind the editor test. [Article summaries](../articles.md) [Rankings and pending conditions](tasks/2026-12-05-qwen4-35b-plan/2026-12-11-article-decisions-and-handoff.md)
+
 **11 December · verify the closed Bolt effort pair.** The same six exact files reached both native prompts. Graded the finished thinking-off answer and preserved the incomplete thinking-on stream as a separate outcome. [Exact matched results](../reports/2026-12-11-bolt-e4b-8k-actual-tools-pair.json)
 
 **11 December · repair the file-reference check in the isolated editor workflow.** Preserved the first renderer and submission stop. Bound a new exact URI and editor document check without changing the model or the source packet. [Workbench receipt](../reports/2026-12-11-qwen4-owned-workbench-mention-validation-stop.json)

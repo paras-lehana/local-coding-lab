@@ -4,6 +4,8 @@
 
 **9 December · new engine and effort comparisons.** Tandem v0.5.3 planned a mapped 78 GiB IQ3_S pack for the 31 GiB WSL2 guest with experts on CPU and a VRAM cache. There is no local Tandem inference score. Compare an exact-routing baseline, then the model-specific 268 MiB learned loop, at equal target, effort and task budgets. The published 34% reasoning-token reduction accompanied only a 2.1% wall-time reduction. Measure saved code and instruction fidelity as well as time. [Host probe](../../../reports/2026-12-09-tandem-wsl-host-preflight.json) · [Adapter](https://huggingface.co/sliderforthewin/Looped-Qwen3.8-Flash-Next) · [Matched engine plan](../2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md#engine-comparison)
 
+**11 December.** The verified Flash-Next overlay is **280,990,760 bytes** plus a **920-byte** sidecar. Its 863 tensors are F32 and its default applies two passes to layers 16 through 31. The adapter changes the learned computation as well as the depth. Where the loader supports it, include three conditions: original model at one pass, adapter at one pass, and adapter at two passes with drafting off. If the one-pass adapter skips all overlay computation, record that from the loader and use a two-arm comparison. The 10 GiB machine still needs an admitted base pack and verified fork runtime before any score. [Artifact, base geometry and branch pin](../../../reports/2026-12-11-flash-loop-adapter-pinned-preflight.json)
+
 10November daytime continuation: GPU diagnosis belongs to other agents; the
 owner has resumed model experiments. Preserve both historical stops below.
 Native0.1.59 DFlash2 preparation is complete, **inference unrun**: draft pack
