@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · verify the closed Bolt effort pair.** The same six exact files reached both native prompts. Graded the finished thinking-off answer and preserved the incomplete thinking-on stream as a separate outcome. [Exact matched results](../reports/2026-12-11-bolt-e4b-8k-actual-tools-pair.json)
+
 **11 December · repair the file-reference check in the isolated editor workflow.** Preserved the first renderer and submission stop. Bound a new exact URI and editor document check without changing the model or the source packet. [Workbench receipt](../reports/2026-12-11-qwen4-owned-workbench-mention-validation-stop.json)
 
 **11 December · finish the next trained-checkpoint qualification.** A fully verified Granite H-Small IQ2_XXS reached both native replies on the existing 2K CPU runtime. Recorded exact literal accuracy, actual allocated attention and recurrent state, and the remaining source-grounding and code checks. [Granite report](model-research/2026-12-11/granite4-h-small-iq2.md)

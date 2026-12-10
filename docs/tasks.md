@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · close both Bolt E4B thinking modes.** Verified six exact delivered files in each arm. Thinking off scored **7/9 facts and 6/8 citations**. Thinking on used its entire **1,024-token** output budget and returned zero visible final characters. The owned Jobs closed cleanly and the matched Qwen3 thinking-off controller moved into its 2 GiB run. [Bolt comparison](../reports/2026-12-11-bolt-e4b-8k-actual-tools-pair.json)
+
 **11 December · grade Bolt's actual thinking-off file workflow.** At 6 GiB resident and one 8K CPU slot it completed in **98.66 s** with six exact sources, **7/9 facts and 6/8 grounded citations**. The matched thinking-on run continues. [Thinking-off evidence](../reports/2026-12-11-bolt-e4b-8k-actual-tools-off.json)
 
 **11 December · preserve the Qwen4 editor attachment stop.** The isolated Continue Agent workbench and 8K CPU endpoint launched. All four file-picking actions selected the exact workspace URIs. The flat composer guard failed before submit, so no model request or saved edit occurred. The verified-mention retry is queued behind the Granite file work. [Editor receipt](../reports/2026-12-11-qwen4-owned-workbench-mention-validation-stop.json)

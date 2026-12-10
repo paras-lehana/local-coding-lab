@@ -1,6 +1,6 @@
 # Current model comparison
 
-**11 December · Bolt E4B grounds six actual files.** Thinking off completed the 8K, three-tool fixture in **98.66 s**, scoring **7/9 facts and 6/8 grounded citations**. Its strict schema and reported read inventory failed. The direct effort comparison and saved-edit workflow remain open. [Exact thinking-off result](../reports/2026-12-11-bolt-e4b-8k-actual-tools-off.json)
+**11 December · Bolt E4B grounds six actual files.** Thinking off completed the 8K, three-tool fixture in **98.66 s**, scoring **7/9 facts and 6/8 grounded citations**. Thinking on received the same six exact files and hit the 1,024-token output limit in **308.45 s** with no final text. The saved-edit workflow remains open. [Matched source-tool runs](../reports/2026-12-11-bolt-e4b-8k-actual-tools-pair.json)
 
 **11 December · first Granite H-Small IQ2_XXS evidence.** Exact `READY` in **3.485 s**, altered Hindi filename in **21.015 s**, and **32.00 MiB** attention K/V plus **147.48 MiB** recurrent state at 2K on CPU. Source grounding, executable code and a comparable long-context result remain open. [Granite model report](model-research/2026-12-11/granite4-h-small-iq2.md)
 

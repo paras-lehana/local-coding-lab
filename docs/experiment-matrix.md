@@ -1,5 +1,7 @@
 # Experiment coverage index
 
+**11 December · current campaign ledger.** The **1,566 configurations and 1,418 sealed attempts** add both Granite H-Small qualification requests and Devstral's completed 4.5 GiB file workflow. Invalid JSON retains no fact or citation score. All 1,415 prior seals remain intact. [Tables and CSVs](../reports/2026-12-11-experiment-tables-resident-files-and-hybrid-v1/index.md) · [Manifest](../reports/2026-12-11-experiment-tables-resident-files-and-hybrid-v1/manifest.json)
+
 **11 December · current campaign ledger.** The **1,563 configurations and 1,415 sealed attempts** include the capped Qwen3 file deadline, both concise Magistral thinking literals and the isolated Devstral SQL grade. The delivered SQL and its separate grade remain distinct rows. All 1,411 prior attempts remain sealed. [Tables and CSVs](../reports/2026-12-11-experiment-tables-compact-prompt-and-sql-v1/index.md) · [Manifest](../reports/2026-12-11-experiment-tables-compact-prompt-and-sql-v1/manifest.json)
 
 **11 December · Magistral, Qwen3 and Flint controls.** The **1,556 configurations and 1,408 sealed attempts** add the Magistral system pair, Qwen3's isolated TypeScript grade, two measured admission deferrals, and Flint's typed final. The ledger keeps all 1,400 prior seals intact. [Tables and CSVs](../reports/2026-12-11-experiment-tables-magistral-qwen3-flint-v1/index.md) · [Manifest](../reports/2026-12-11-experiment-tables-magistral-qwen3-flint-v1/manifest.json)
