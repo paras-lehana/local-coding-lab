@@ -39,7 +39,7 @@ The CPU 4K Job loaded in **6.23 s** and allocated **640 MiB** of f16 K/V, double
 | Identity and provenance | Full weight SHA-256 verified on transfer. The pinned GGUF declares 40 layers, 32 query heads, 8 KV heads and 131,072-token native context. |
 | Short-request qualification | Done for the implicit and concise explicit system variants. Empty and fixture-specific prompt variants have renderer evidence and await separate literal replies. |
 | Instructions and actual files | Six exact tool returns reached a 1,451-token native request. A RAM stop ended the workflow before its final, so facts and citations remain open. |
-| Executable coding | Pending frozen Python, TypeScript, JavaScript, SQL and isolated tests. |
+| Executable coding | Frozen SQL islands and Python TTL/LRU queued at 1.5 GiB resident. TypeScript, JavaScript, result review and isolated grading remain open. |
 | Context and memory | 320 MiB CPU f16 attention at 2K and 640 MiB at 4K. The 4K prefill reached 1,451 actual tokens. Cache precision, higher occupancy and changed-rule reuse require matched trials. |
 | Precision and tuning | Initial UD-IQ2_XXS CPU scope. Q4 weights, CPU q8_0 KV and GPU placement each need an independently admitted profile. The embedded template lacks Qwen-style effort controls. |
 | Advertised strengths | Measure actual tool calls and exact multi-file editing. The source checkpoint is text-only. |

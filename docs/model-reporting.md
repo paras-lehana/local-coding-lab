@@ -106,7 +106,7 @@ identities**. Eight additional replies reach the fifty-model target and fifteen
 remain across the 57-model roster. All 57 expanded checklists remain open.
 [LFM3 qualification](../reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json) · [Bolt E4B qualification](../reports/2026-12-10-nemotron-bolt-e4b-q4-first-cpu-qualification.json) · [Devstral qualification](../reports/2026-12-10-devstral-small2507-iq2-cpu-short.json)
 
-The later 10 December inventory verifies **45 distinct response reports** supporting **50 observed checkpoints** in the **58-model** roster. Eight checkpoints await a first native reply. All 58 expanded checklists remain open. The roster now distinguishes intact Flint's repeated reads and context rejection, Inkling's read-only success and final deadline, and the tighter Mistral memory profile from the successfully completed short requests. [Per-model checklist data](../catalog/candidate-roster-50.json) · [Sealed configuration pages](../reports/2026-12-10-experiment-tables-flint-context-rejection-v1/index.md)
+The later 10 December inventory verifies **45 distinct response reports** supporting **50 observed checkpoints** in the **58-model** roster. Eight checkpoints await a first native reply. All 58 expanded checklists remain open. The roster now distinguishes intact Flint's repeated reads and context rejection, Inkling's read-only success and final deadline, and the tighter Mistral memory profile from the successfully completed short requests. [Per-model checklist data](../catalog/candidate-roster-50.json) · [Sealed configuration pages](../reports/2026-12-11-experiment-tables-devstral-system-pair-v1/index.md)
 
 ```powershell
 python -B scripts/model_identity_coverage.py --verify-report-hashes --include-checklists

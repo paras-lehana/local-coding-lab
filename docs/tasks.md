@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · seal the four matched Devstral rows and queue actual code.** The ledger retains all 1,389 older attempts. Devstral's real 4K file job remains live. Its SQL islands and Python TTL/LRU requests passed the offline launch and capture checks and wait behind the typed Flint replay. [Configuration pages](../reports/2026-12-11-experiment-tables-devstral-system-pair-v1/index.md)
+
 **10 December · measure the compact Devstral system pair.** All four literals were exact. The short explicit system message reduced greeting latency from 253.74 to 14.03 s and Hindi path latency from 290.89 to 25.73 s. Both Jobs used 320 MiB f16 CPU KV and closed cleanly. The compact 4K linked-file Job follows. [Matched receipt](../reports/2026-12-10-devstral-iq2-cpu-1p5-pair.json)
 
 **10 December · finish Flint's supplied-source replay.** The controlled request kept all six original file bodies and disabled tool calls for the final turn. The response returned literal tool markup for the six known paths, with no protocol calls and invalid JSON. This is separate from the autonomous loop. A value-free schema variant is queued and Devstral advanced to its compact greeting. [Closed replay evidence](../reports/2026-12-10-flint11-iq2-4k-supplied-history-tool-none.json)

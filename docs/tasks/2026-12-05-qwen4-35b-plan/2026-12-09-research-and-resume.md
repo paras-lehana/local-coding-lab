@@ -112,7 +112,7 @@ DeepSeek 14B reached the **1,200 s** TTL/LRU deadline without delivering Python 
 
 DeepSeek's forced reasoning closure shifted deliberation into its visible Hindi answer. A matched follow-up keeps the same native prompt and tests a final-answer cue at the existing cap, at two lower caps and alongside an uncapped control. Bolt's text transfer still needs about 1.92 GB of additional free space even if the verified runtime duplicates could all be reclaimed. [DeepSeek preflight](../../../reports/2026-12-10-deepseek-hindi-budget-cue-preflight.json) · [Bolt storage evidence](../../../reports/2026-12-10-bolt-e4b-runtime-duplicate-storage-review.json)
 
-The ledger has **1,537 configurations and 1,389 sealed attempts** across **20** pages. It preserves all 1,387 prior seals and adds Qwen3's completed TypeScript delivery and Flint's supplied-history replay. Literal file-tool markup in visible text now has its own metric. [Current table and CSVs](../../../reports/2026-12-10-experiment-tables-ts-flint-replay-v1/index.md)
+The ledger has **1,541 configurations and 1,393 sealed attempts** across **20** pages. It preserves all 1,389 prior seals and adds the four matched Devstral literal replies. The latest rows retain the explicit-system input digest, separate native prefill and decode timings, and measured memory. [Current table and CSVs](../../../reports/2026-12-11-experiment-tables-devstral-system-pair-v1/index.md)
 
 Inkling Mini IQ2_XXS is now fully verified. Two serial retries use the same pinned Inkling and intact Flint weights, with a compact cap first and an independently reported **1.5 to 2.0 GiB** cap diagnostic only when needed. They check fresh available RAM before starting, preserve the **3 GiB** running floor, and keep the existing model variant and prompt so the effects of residency can be measured. A withheld load remains a capacity outcome.
 
@@ -233,6 +233,8 @@ The current Unsloth revision splits the main weights into one file and leaves on
 An isolated source overlay explores selecting one tensor from the verified mixed shard. Its apply and reverse checks passed. The CPU build and byte-identical self-table control remain necessary before using this shortcut for Q6. [Source experiment](../../../experiments/llama-ple/README.md)
 
 ## Next exact storage rotation
+
+**11 December.** Queued Devstral's first frozen coding control after Flint's typed replay. It keeps the same 1.5 GiB resident CPU setup as the linked-file run and adds the proven concise system message for the original SQL islands and Python TTL/LRU prompts. Each question keeps the common 1,200 s deadline and 2,048 output-token limit. The command and request capture passed an offline check. Native replies, source review and confined grades are pending.
 
 **10 December.** Devstral's 1.5 GiB pair returned both exact literals in each arm. Adding only a concise explicit system message shortened the greeting from **253.74 to 14.03 s** and the Hindi path from **290.89 to 25.73 s**. Both used 320 MiB of f16 CPU KV and one 2K slot. The separate 4K six-file run has started with its real instructions. Mistral follows it, then the reviewed Qwen3 TypeScript grade, then the REAP50 disk check. [Matched Devstral receipt](../../../reports/2026-12-10-devstral-iq2-cpu-1p5-pair.json)
 
