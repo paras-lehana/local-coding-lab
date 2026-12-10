@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-10",
+  "scope": "Three exact completed frozen outputs before distinct transport and guard stop",
+  "model": "Qwen3-14B IQ3_XXS",
+  "artifact": {
+    "filename": "Qwen_Qwen3-14B-IQ3_XXS.gguf",
+    "bytes": 5942666272,
+    "sha256": "a814fb65a1600c17db566cfc8496cadcb5be0883a58b33d289a9e3eefc157c14",
+    "url": "https://huggingface.co/bartowski/Qwen_Qwen3-14B-GGUF/resolve/bd080f768a6401c2d5a7fa53a2e50cd8218a9ce2/Qwen_Qwen3-14B-IQ3_XXS.gguf"
+  },
+  "configuration": {
+    "native_args": [
+      "llama-server.exe",
+      "--model",
+      "Qwen_Qwen3-14B-IQ3_XXS.gguf",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8081",
+      "--alias",
+      "lab-qwen3-14b-iq3-xxs-cpu4k",
+      "--parallel",
+      "1",
+      "--device",
+      "none",
+      "--gpu-layers",
+      "0",
+      "--ctx-size",
+      "4096",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--batch-size",
+      "32",
+      "--ubatch-size",
+      "32",
+      "--flash-attn",
+      "off",
+      "--cache-type-k",
+      "f16",
+      "--cache-type-v",
+      "f16",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--no-host",
+      "--load-mode",
+      "mmap",
+      "--lazy-mode",
+      "auto",
+      "--no-repack",
+      "--no-warmup",
+      "--jinja",
+      "--cache-ram",
+      "0",
+      "--ctx-checkpoints",
+      "0",
+      "--fit",
+      "off",
+      "--no-context-shift",
+      "--spec-type",
+      "none",
+      "--offline",
+      "--no-ui",
+      "--verbosity",
+      "4",
+      "--reasoning",
+      "off",
+      "--chat-template-kwargs",
+      "{\"enable_thinking\":false}"
+    ],
+    "working_set_cap_gib": 4,
+    "prompt_deadline_seconds": 1200,
+    "output_limit": 2048,
+    "seed": 73
+  },
+  "native_receipt_sha256": "324c2e9003b35b924e1f06a5ce06edc5850f3599bd51315428b22dad3c71e8f3",
+  "result_sha256": "d6efaf5c834f6b12a53b20c14931a68e2bdd75d96af3184548abdf5ca44dea24",
+  "graded_manifest_sha256": "e081985d4f761340f0dc73cb4e26a551b17288719b584ad52dac90dd93173328",
+  "unchanged_earlier_stopping_events": true,
+  "added_informational_event": {
+    "time": "2026-12-10T06:30:00.8851362Z",
+    "provider": "EventLog",
+    "id": 6013,
+    "level": 4,
+    "record_id": 88167
+  },
+  "transport_stop_on_last_case": "vram_free_mib below 400 or unavailable",
+  "completed_tasks": 3,
+  "graded_complete_tasks": 3,
+  "whole_task_passes": 0,
+  "combined_checks_passed": 11,
+  "combined_checks_run": 69,
+  "cases": {
+    "ttl_lru": {
+      "task": "ttl_lru",
+      "status": "complete",
+      "finish_reason": "stop",
+      "request_sha256": "0b55f426bbf66b9d3955f5ba21efae1e4ea8389cbb6c4087d60d544dbcaa4450",
+      "response_sha256": "048c96f9ac43a1f79d254a9174bdecd2a5e8ab8772cbfae04fe58ad73e367b80",
+      "usage": {
+        "completion_tokens": 403,
+        "prompt_tokens": 164,
+        "total_tokens": 567,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 164,
+        "prompt_ms": 25228.158,
+        "prompt_per_token_ms": 153.83023170731707,
+        "prompt_per_second": 6.500672779994481,
+        "predicted_n": 403,
+        "predicted_ms": 925934.097,
+        "predicted_per_token_ms": 2303.318649253731,
+        "predicted_per_second": 0.4341561686760089
+      },
+      "wire": {
+        "wall_seconds": 951.2179999999935,
+        "finish_reason": "stop",
+        "first_event_seconds": 25.281000000002678,
+        "first_content_seconds": 25.281000000002678,
+        "error": null
+      },
+      "worker_error": null,
+      "rendered_input_tokens": 164,
+      "behavior_grade": {
+        "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+        "outcome_sha256": "f0aef07027a9510f7eeeeac5662899a7964b731b6c457be1ddc849f4dfd64e0f",
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 0,
+        "checks_run": 34,
+        "all_frozen_checks_reached": true
+      }
+    },
+    "multi_file": {
+      "task": "multi_file",
+      "status": "complete",
+      "finish_reason": "stop",
+      "request_sha256": "6223371013e4af5c671cdf17f8240cc6d9b48cff7703111fbee9828b7a7aa690",
+      "response_sha256": "ba13466df42adb27ae94da85198857bcc57d74a7018c70717ce86d01d7105000",
+      "usage": {
+        "completion_tokens": 405,
+        "prompt_tokens": 235,
+        "total_tokens": 640,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 235,
+        "prompt_ms": 33752.462,
+        "prompt_per_token_ms": 143.62749787234043,
+        "prompt_per_second": 6.962455064759424,
+        "predicted_n": 405,
+        "predicted_ms": 969394.698,
+        "predicted_per_token_ms": 2399.4918267326734,
+        "predicted_per_second": 0.416754909876761
+      },
+      "wire": {
+        "wall_seconds": 1003.2030000000086,
+        "finish_reason": "stop",
+        "first_event_seconds": 33.79700000000594,
+        "first_content_seconds": 33.79700000000594,
+        "error": null
+      },
+      "worker_error": null,
+      "rendered_input_tokens": 235,
+      "behavior_grade": {
+        "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+        "outcome_sha256": "9cfd2156e1d55cde64e88c048d44b4716d129d75e130819c95c20b31694b098b",
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 11,
+        "checks_run": 15,
+        "all_frozen_checks_reached": true
+      }
+    },
+    "sql_islands": {
+      "task": "sql_islands",
+      "status": "complete",
+      "finish_reason": "stop",
+      "request_sha256": "7221406a7cfbd9a95e765eb86c8990216c4f24dd3c16a2c0b7395714b2675cf5",
+      "response_sha256": "3b49c1b339b4cb4fb26360e595d0e5203c10ba1737963011ab5ba19f66ff4050",
+      "usage": {
+        "completion_tokens": 112,
+        "prompt_tokens": 110,
+        "total_tokens": 222,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 110,
+        "prompt_ms": 20255.825,
+        "prompt_per_token_ms": 184.14386363636365,
+        "prompt_per_second": 5.430536648099991,
+        "predicted_n": 112,
+        "predicted_ms": 327375.511,
+        "predicted_per_token_ms": 2949.328927927928,
+        "predicted_per_second": 0.3390601809553189
+      },
+      "wire": {
+        "wall_seconds": 347.68700000000536,
+        "finish_reason": "stop",
+        "first_event_seconds": 20.312000000005355,
+        "first_content_seconds": 20.312000000005355,
+        "error": null
+      },
+      "worker_error": null,
+      "rendered_input_tokens": 110,
+      "behavior_grade": {
+        "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+        "outcome_sha256": "85884969774976ea2f5f35f57f811a6f1d93a1cd71b336bd1a3edf0e39470175",
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 0,
+        "checks_run": 20,
+        "all_frozen_checks_reached": true
+      }
+    },
+    "ts_validation": {
+      "task": "ts_validation",
+      "status": "infrastructure_error",
+      "finish_reason": null,
+      "request_sha256": "75700aea867b12e7da075227108cda04c5d02014cedff7cb3ac5112c3780ac26",
+      "response_sha256": null,
+      "usage": null,
+      "native_timing": null,
+      "wire": null,
+      "worker_error": "worker_exit_1",
+      "rendered_input_tokens": 185,
+      "behavior_grade": null
+    }
+  },
+  "failure_summary": {
+    "ttl_lru": "Constructor omits the injected clock positional argument, so all 34 behavior checks fail",
+    "multi_file": "Three decimal rounding boundary cases and Boolean quantity rejection fail",
+    "sql_islands": "Returned incomplete or split merged intervals on all 20 fixtures",
+    "ts_validation": "Transport closed before a scored answer"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-10",
+  "scope": "Exact E volume rotation and prior intact Flint admission only",
+  "rotation_review_sha256": "f7dbda54a9dbe9ebe4669c98a2aeda7b194963c21286a7876a9fe567409ae78b",
+  "reclaimed_bytes_from_exact_weights": 8989574624,
+  "files": [
+    {
+      "scope": "Exact inactive GGUF only",
+      "artifact": {
+        "filename": "Param2-17B-A2.4B-Thinking-Q2_K.gguf",
+        "bytes": 6465181056,
+        "sha256": "6bc7f17b2cc872ecceac62787651a9208efb76a54c0bc0f273733023d8dc1854",
+        "url": "https://huggingface.co/arunmcops/Param2-17B-A2.4B-Thinking-GGUF/resolve/2245b8460a7956d2153815b7495880a804c1ae5a/Param2-17B-A2.4B-Thinking-Q2_K.gguf",
+        "revision": "2245b8460a7956d2153815b7495880a804c1ae5a"
+      },
+      "earlier_public_report": {
+        "path": "reports/2026-12-10-param2-q2-explicit-system-sampler.json",
+        "sha256": "a1490acb07372859e6120e743890b561f409baeded02d0029a3544a9b0a9f2fe"
+      },
+      "relative_install_path": "models/param2-q2-2245b84/Param2-17B-A2.4B-Thinking-Q2_K.gguf",
+      "fresh_full_sha256_verified": true,
+      "immutable_restore_range_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+      "remaining_variants_keep_open": true,
+      "removed": true,
+      "free_before_bytes": 13527826432,
+      "free_after_bytes": 19993010176
+    },
+    {
+      "scope": "Exact inactive GGUF only",
+      "artifact": {
+        "filename": "Param-1-7B-Q2_K.gguf",
+        "sha256": "5961f9b393822431c657d2a0cd1e1bafc91b5260c743ad66a21f899de50654c7",
+        "bytes": 2524393568,
+        "url": "https://huggingface.co/arunmcops/Param-1-7B-GGUF/resolve/0ebb0e7c8dfd47aaae14c257d87e7c35d7790e6d/Param-1-7B-Q2_K.gguf"
+      },
+      "earlier_public_report": {
+        "path": "reports/2026-12-10-param1-7b-base-q2-cpu-first-qualification.json",
+        "sha256": "a88c550847b04423253c3292a3fca92a190e28f28e68415b1563eacf671bb1b2"
+      },
+      "relative_install_path": "models/param1-7b-base-q2-0ebb0e7/Param-1-7B-Q2_K.gguf",
+      "fresh_full_sha256_verified": true,
+      "immutable_restore_range_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+      "remaining_variants_keep_open": true,
+      "removed": true,
+      "free_before_bytes": 19993006080,
+      "free_after_bytes": 22517403648
+    }
+  ],
+  "free_before_bytes": 13527826432,
+  "free_after_bytes": 22517403648,
+  "inkling_required_bytes_with_reserve": 21908010432,
+  "inkling_native_evidence_in_this_report": false,
+  "parallel_outcome": {
+    "model": "Flint 1.1 intact UD-IQ2_XXS",
+    "working_set_ceiling_gib": 3,
+    "required_available_ram_gib": 7,
+    "actual_available_ram_gib": 6.732337951660156,
+    "available_commit_gib": 26.013160705566406,
+    "admission_sha256": "c6f0916b6e4c80c87cfdeeec046ffb357ef45d240629c47b910d644951df48e8",
+    "started": false,
+    "requests_sent": 0
+  }
+}

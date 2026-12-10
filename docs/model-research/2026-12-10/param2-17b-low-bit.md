@@ -4,6 +4,8 @@ The two follow-up Jobs used the same Q2_K, seed, 4K native command and four prom
 
 Q2_K is the 45th distinct checkpoint with a local response. All four first-pass English and Hindi literal checks failed. The short screen measures this conversion and runtime with deterministic sampling. It leaves the publisher's native-precision quality, code and more realistic multilingual tasks open.
 
+After the eight explicit-system and sampled requests closed, the exact inactive Q2_K weight passed its full local hash and immutable restore range and was rotated for Inkling Mini. The Q3_K_M, code and file-grounding comparisons remain pending. [Exact rotation and restore source](../../../reports/2026-12-10-inkling-exact-rotation-and-flint-admission.json)
+
 ## First test on the RTX 3080 PC
 
 | Configuration | Observed |

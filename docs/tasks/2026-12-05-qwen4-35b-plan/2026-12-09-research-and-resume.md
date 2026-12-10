@@ -7,6 +7,7 @@ The 58-checkpoint roster now records **48 with native responses**, **10 awaiting
 | Work | Status on 10 December |
 |---|---|
 | Compact Qwen3-14B actual project files | Thinking off finished in 1,147.38 s with six exact reads, 6/9 facts and 5/8 citations. The two cap-256 launches deferred at 7.91 and 7.47 GiB available RAM. Keep the original pair open and check the same two modes under an admitted lower cap. |
+| Compact Qwen3-14B frozen coding | Three complete answers had 0/3 task passes and 11/69 checks. TypeScript stopped before a score. The tested quant and RAM limit remain a distinct configuration. [Isolated results](../../../reports/2026-12-10-qwen3-14b-iq3-frozen-prefix-isolated.json) |
 | LFM3 precision | Q4, Q6_K and QAD completed the exact 8K CPU source replay. Q6_K leads the eager history at 5/9 facts and 3/8 citations. QAD used 1.20 GiB resident at peak and scored 3/9 facts in both histories. Q8_0 and matched code remain open. |
 | Param2 and the dense Mistral family | Param2 Q2_K stayed at 0/4 under greedy explicit system text. It improved to 1/4 with the publisher sampler. Mistral Small scored 2/2 and Magistral scored 1/2 at 2K CPU f16 and 3.5 GiB resident. Default-system prefill dominated Mistral Small's greeting. Magistral spent most of its Hindi turn in reasoning, then translated the exact path. [Param2 comparison](../../model-research/2026-12-10/param2-17b-low-bit.md) · [Mistral results](../../model-research/2026-12-10/mistral-family-low-bit.md) |
 | Ranked follow-up | Flint 1.1 intact IQ2 passed the full hash and deferred at 7.74 GiB available RAM. The pruned IQ2 transfer lacked 2.71 GiB. An intact compact retry is queued. Equal-precision comparison, higher quants and code repair remain open. |
@@ -117,7 +118,7 @@ LFM3 Q4 returned exact `READY` in **0.406 s** with thinking off and **4.297 s** 
 
 | Pending model | Reason and next condition |
 |---|---|
-| Recursive Flint 1.1 | Intact IQ2 verified. Original 2K CPU admission deferred at 7.74 GiB available. Compact retry is queued. Same-bit REAP50 lacked 2.71 GiB transfer space. |
+| Recursive Flint 1.1 | Intact IQ2 verified. One compact stream closed before a response and its postflight query timed out. After the restart, a fresh 3 GiB profile deferred at **6.73 GiB** against **7.0 GiB**. Same-bit REAP50 lacked 2.71 GiB transfer space. [Admission record](../../../reports/2026-12-10-inkling-exact-rotation-and-flint-admission.json) |
 | gpt-oss-20b | Exact MXFP4 needs 23.78 GiB free with reserve. CPU source and offline Harmony parsing pass. Queued low-effort native screen follows the dense code comparison. |
 | Granite 4.0 H-Small 32B | Pinned IQ2_XXS and exact source template. Needs 20.09 GiB free. Queued after compact retries, with actual KV and recurrent-state measurements to follow. |
 | Qwen3-32B | Pinned dense IQ2_XXS needs 20.90 GiB free. It follows Granite in the storage-gated architecture backfill. |
@@ -125,7 +126,7 @@ LFM3 Q4 returned exact `READY` in **0.406 s** with thinking off and **4.297 s** 
 | DeepSeek-R1-Distill-Qwen-32B | Exact IQ2_XXS prefix pinned at essentially the same size as the 32B Coder. Native render, reasoning behavior and code remain open. |
 | K2 Horizon MoVA 36B | Publisher Q4_K_M header and base architecture verified. Needs 33.33 GiB free with reserve. Check actual effort and tool framing after the first admitted load. |
 | Nemotron 3.5 Bolt 74B | Published graph and precise low-bit tensor type still need qualification on the installed build. The tested Bolt E4B is a separate checkpoint. |
-| Inkling 2 Mini | The installed b13016 source dispatches `inkling2_loop` and two portable low-bit GGUF headers passed inspection. The first exact IQ2_XXS needs **20.40 GiB** free with reserve. Rotating Param2 Q2 and Param-1-7B Q2 after their measured controls would leave about **593 MB** headroom at the sampled free space. CPU first, then the matched model effort and code profiles. [Compact preflight](../../../reports/2026-12-10-inkling-mini-compact-preflight.json) |
+| Inkling 2 Mini | The verified **8.49 GB** portable IQ2_XXS transfer started after exact retirement of the two previously reported BharatGen Q2 files. The planned first native test uses minimal effort and one 2K CPU slot. [Portable artifacts](../../../reports/2026-12-10-inkling-mini-compact-preflight.json) · [Actual rotation](../../../reports/2026-12-10-inkling-exact-rotation-and-flint-admission.json) |
 | Sarvam 30B | Existing six-shard Q4_K_M conversion needs exact shard and graph verification. Sarvam-M has supplied the separate four-request multilingual control. |
 
 **Smaller Mistral-family route.** The Devstral, Mistral Small and Magistral UD-IQ2_XXS files each take **6.29 GiB** with the same 40-layer context geometry. Devstral comes first for real repository editing. Mistral Small tests general instructions and vision. Magistral tests explicit reasoning markers and finite tool turns. Transfer and source delivery require fresh storage admission. [Artifact and workload plan](../../model-research/2026-12-10/mistral-family-low-bit.md)

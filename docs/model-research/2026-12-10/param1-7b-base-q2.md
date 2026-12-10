@@ -21,3 +21,5 @@ The **2.35 GiB** weight passed full SHA-256 before loading. The isolated b13016 
 | Tuning and editor | Compare the same prompts at Q4_K_M and with a small worked example. Continue integration and saved file behavior remain open. |
 
 Keep this result in the base-model lane. The small CPU footprint warrants a matched Q4 and bilingual continuation comparison when the **16.30 GiB** direct transfer budget fits. Hindi path fidelity and Python behavior are necessary before considering it for an instructions-first coding workflow.
+
+The exact tested Q2_K was rotated for Inkling Mini after its local SHA-256 and pinned publisher-converter restore source passed. The report stays available and the Q4 comparison remains open. [Rotation and restoration pin](../../../reports/2026-12-10-inkling-exact-rotation-and-flint-admission.json)

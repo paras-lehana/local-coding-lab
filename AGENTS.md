@@ -1,5 +1,16 @@
 # Local Coding Lab
 
+10 December 2026. The 14:12 local reboot was recorded as watchdog `0x133`.
+The dump names `tap0901.sys`. The latest identified owned CPU Job had exited by
+12:44, before three NVIDIA events and the reboot. Preserve all 25 reviewed
+stopping records. A fresh CPU-only LFM3 witness returned exact `READY` while
+retaining the complete reviewed history. For interrupted cohorts, preserve
+earlier exact replies, and verify their request and reply hashes, original
+deadlines and clean Job closure before grading them independently. Keep the
+interrupted cases open. [Incident](reports/2026-12-10-post-lab-watchdog-0x133.json)
+[Witness](reports/2026-12-10-lfm3-q4-cpu-post-watchdog-witness.json)
+[Active work](docs/tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)
+
 9 December 2026. Windows recorded a new 0x116 graphics timeout after the last Qwen4 CPU editor Job closed. Keep the 15 earlier stopping records and the four reviewed restart records. The fresh Param-1 CPU-only control closed cleanly. GPU recovery remains a separate qualification. The [current plan](docs/tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md) starts with the installed Qwen4 and a real saved edit, then compares context, effort, Flash, Tandem and compact models. [Incident review](reports/2026-12-09-post-lab-display-0x116.json)
 
 7 December 2026 evening stop. Windows rebooted at 21:06:48 IST with bugcheck
