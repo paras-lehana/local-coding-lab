@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · preserve exact source inputs while testing formatting and thinking.** Flint reused the original six source bodies with only the response schema changed. The Magistral control reuses the two exact literal questions and a separately reviewed concise thinking prompt. [Typed replay](../reports/2026-12-11-flint11-iq2-4k-supplied-history-typed-final.json) · [Render comparison](../reports/2026-12-11-magistral-concise-thinking-render.json)
+
 **11 December · check reversible storage options during the compact comparison.** Used prior editor ownership and clean-close receipts to identify exact disposable cache files. Recorded physical free space before and after so the next model transfer can use the measured budget. [Storage receipt](../reports/2026-12-11-reclaim-closed-editor-js-cache.json)
 
 **10 December · verify the system prompt as a separate control.** Compared the frozen READY and Hindi path prompts with the embedded default and `You are a coding assistant.` at a matched 2K CPU profile. Verified the rendered token counts, exact replies and identical native arguments. [Matched case data](../reports/2026-12-10-devstral-iq2-cpu-1p5-pair.json)

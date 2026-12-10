@@ -1,5 +1,7 @@
 # Flint 1.1 intact and expert-pruned comparisons
 
+**11 December · typed final with the same supplied file history.** A value-free typed JSON schema changed the final response from literal file calls to a JSON object. Flint returned it in **331.45 s** with **5/9 facts** and **3/8 grounded citations**. It got retries, enabled, cache directory and Hindi status wrong. It cited the wrong source for cache deletion. The six source names arrived in an unsorted inventory, which failed the strict rubric. Both arms received the same **1,496-token** history and issued zero new tool calls. [Typed replay and field findings](../../../reports/2026-12-11-flint11-iq2-4k-supplied-history-typed-final.json)
+
 ## 10 December · linked files at 4K
 
 Intact IQ2 read all six required sources and delivered their exact bodies. It kept calling `read_file` after that. The model read the override file **nine times** and the host instructions twice, for **15 successful reads** in total. It completed 12 tool turns. The thirteenth prompt reached **4,200 input tokens**, and the **4,096-token** slot rejected it with HTTP 400 before prefill. The workflow ended after **902.64 s**, with no final answer to grade. The 2 GiB CPU working-set cap held, and available RAM stayed above **3.49 GiB**. This run used **164.5 MiB** CPU f16 K/V, split into 112 MiB global and 52.5 MiB sliding-window arenas. The owned Job closed with unchanged monitored history. [Closed native result](../../../reports/2026-12-10-flint-iq2-cpu4k-real-linked-files.json)

@@ -1,0 +1,53 @@
+{
+  "date_local": "2026-12-11",
+  "scope": "Offline Jinja reproduction of four served b13016 prompt hashes and two prospective explicit renders",
+  "native_inference_requests": 0,
+  "template_sha256": "3f6683b4cea89122155ef307007486bc39f10b91e36446b9712db85b1bddc6a1",
+  "separate_native_offline_tool_exit_unsigned": 3221226505,
+  "native_byte_matches_in_measured_reference": 4,
+  "measured_reference_sha256": "664654aa867719ec02165e827ec0f7f95d016ee53bf90735b33a79abd1f0184d",
+  "new_explicit_system_message": "You are a coding assistant. Think briefly inside [THINK] and [/THINK], then give the requested final answer.",
+  "cases": {
+    "hi": {
+      "default": {
+        "rendered_prompt_sha256": "ef768d240368f5a5e1aad16e671238c53050f41e0894c2d3788f57e3904380c2",
+        "rendered_bytes": 627,
+        "exact_user_text_preserved": true,
+        "has_think_markers_in_system_text": true
+      },
+      "short": {
+        "rendered_prompt_sha256": "26145304a1762a5c7481bf482eb0480b6d6a91ad220d026ef9fae82c6e646ce8",
+        "rendered_bytes": 111,
+        "exact_user_text_preserved": true,
+        "has_think_markers_in_system_text": false
+      },
+      "concise-thinking": {
+        "rendered_prompt_sha256": "d31fee2abed40776d2c57fb28bd855ae71cfd4560c510ad40925b121a2e56fba",
+        "rendered_bytes": 181,
+        "exact_user_text_preserved": true,
+        "has_think_markers_in_system_text": true
+      }
+    },
+    "hindi": {
+      "default": {
+        "rendered_prompt_sha256": "a63a192a953db49d6bda2116552c8724acee11734c19c84e2a4d49d3ff1e4aac",
+        "rendered_bytes": 799,
+        "exact_user_text_preserved": true,
+        "has_think_markers_in_system_text": true
+      },
+      "short": {
+        "rendered_prompt_sha256": "2f53a3305b427b28b90a520c65925128b0ef359613c7877491ebac586baf5277",
+        "rendered_bytes": 283,
+        "exact_user_text_preserved": true,
+        "has_think_markers_in_system_text": false
+      },
+      "concise-thinking": {
+        "rendered_prompt_sha256": "e6065678d40d822a0dddfc2fdaafc4737ad83d4035f808ad47375276dd796579",
+        "rendered_bytes": 353,
+        "exact_user_text_preserved": true,
+        "has_think_markers_in_system_text": true
+      }
+    }
+  },
+  "follow_up": "Match the 2K CPU command, 1.5 GiB resident limit, 128-token sampler budget, deadline and user prompts. Observe actual prompt tokens and native reasoning-budget activation before grading file and coding tasks."
+}

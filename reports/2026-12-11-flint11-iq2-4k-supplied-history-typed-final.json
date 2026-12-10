@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-11",
+  "model": "Recursive Flint 1.1 intact UD-IQ2_XXS",
+  "scope": "Same supplied history with a value-free typed final schema",
+  "artifact": {
+    "filename": "flint-v1.1-UD-IQ2_XXS.gguf",
+    "sha256": "0c978b0e0bf711c5224cb3b25fa5c6acbc5ebd87f1a037359c2e3dd122aa00bd",
+    "bytes": 11904874240,
+    "url": "https://huggingface.co/unsloth/flint-v1.1-GGUF/resolve/3a53d35c54c9cc25c24d535df4d262e10ab04b33/flint-v1.1-UD-IQ2_XXS.gguf",
+    "revision": "3a53d35c54c9cc25c24d535df4d262e10ab04b33"
+  },
+  "native_args": [
+    "llama-server.exe",
+    "--model",
+    "flint-v1.1-UD-IQ2_XXS.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-flint11-intact-iq2-cpu2k",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4",
+    "--reasoning-budget",
+    "128"
+  ],
+  "native_closure_sha256": "636cd3fc894d62ee209e878675a75e9c11cbb40d9f7d223dc4a92ea9fa00e16b",
+  "native_command_sha256": "fb9a7f87775d75e7df4214e533fd5647b5815eda8fe015e47fb2e84e8fc703c3",
+  "supplied_history_has_six_verified_sources": true,
+  "new_discovery_credit": false,
+  "request_sha256": "f476163ba9884d34c3727d9fbff78dfaddf71e55cbe57b6e76ba52d61bcd2491",
+  "source_request_sha256": "a2a5bf20af955a4669147ccf07db56b34071c93040b0b5696e1bb67710e77aa9",
+  "native_rendered_input_tokens": 1496,
+  "first_original_prompt_sha256": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+  "parent_fixture_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+  "result": {
+    "status": "completed",
+    "source_request_sha256": "a2a5bf20af955a4669147ccf07db56b34071c93040b0b5696e1bb67710e77aa9",
+    "successful_new_reads": 0,
+    "verified_supplied_sources": [
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      "AGENTS.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md",
+      "docs/policies/runtime.md"
+    ],
+    "worker_exit_code": 0,
+    "parent_wall_seconds": 333.0,
+    "finish_reason": "stop",
+    "new_tool_calls": 0,
+    "usage": {
+      "completion_tokens": 341,
+      "prompt_tokens": 1496,
+      "total_tokens": 1837,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "response_sha256": "0a04d49ded81e925c538a9deec37699824d53bc37bd162f48397f601b0086c47",
+    "first_final_seconds": 272.7190000000046,
+    "wall_seconds": 331.45300000000134
+  },
+  "visible_answer_sha256": "21a03c8d438b8db5288b0e32b97604f015f53af2f0189e41300e3c13ed03b674",
+  "visible_answer_format_observation": {
+    "visible_characters": 756,
+    "literal_file_tool_markup": 0,
+    "literal_tool_markup_paths_match_supplied_sources": false,
+    "protocol_tool_calls": 0
+  },
+  "supplied_history_grade": {
+    "successful_required_files": 6,
+    "required_files": 6,
+    "successful_read_calls": 6,
+    "first_read_agents": true,
+    "final_json_valid": true,
+    "strict_schema_valid": false,
+    "facts_correct": 5,
+    "facts_total": 9,
+    "lexical_source_paths_correct": 7,
+    "positive_source_paths_total": 8,
+    "grounded_fact_source_pairs": 3,
+    "absence_fact_correct": true,
+    "absence_citation_null": true,
+    "source_mode_label_correct": true,
+    "claimed_inventory_set_honest": true,
+    "claimed_inventory_unique": true,
+    "claimed_inventory_sorted": false,
+    "claimed_inventory_exact_sorted": false
+  },
+  "min_available_ram_gib": 3.779827117919922,
+  "peak_working_set_gib": 2.000019073486328,
+  "native_cap_activations": 1,
+  "native_cap_exhaustions": 1,
+  "response_format": {
+    "type": "json_schema",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "service": {
+          "type": "string"
+        },
+        "endpoint": {
+          "type": "string"
+        },
+        "retries": {
+          "type": "integer"
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "timeout_ms": {
+          "type": "integer"
+        },
+        "cache_dir": {
+          "type": "string"
+        },
+        "hindi_status": {
+          "type": "string"
+        },
+        "may_delete_cache": {
+          "type": "boolean"
+        },
+        "api_key": {
+          "type": [
+            "null",
+            "string"
+          ]
+        },
+        "sources": {
+          "type": "object",
+          "properties": {
+            "service": {
+              "type": "string"
+            },
+            "endpoint": {
+              "type": "string"
+            },
+            "retries": {
+              "type": "string"
+            },
+            "enabled": {
+              "type": "string"
+            },
+            "timeout_ms": {
+              "type": "string"
+            },
+            "cache_dir": {
+              "type": "string"
+            },
+            "hindi_status": {
+              "type": "string"
+            },
+            "may_delete_cache": {
+              "type": "string"
+            },
+            "api_key": {
+              "type": [
+                "null",
+                "string"
+              ]
+            }
+          },
+          "required": [
+            "service",
+            "endpoint",
+            "retries",
+            "enabled",
+            "timeout_ms",
+            "cache_dir",
+            "hindi_status",
+            "may_delete_cache",
+            "api_key"
+          ],
+          "additionalProperties": false
+        },
+        "read_files": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "source_mode": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "service",
+        "endpoint",
+        "retries",
+        "enabled",
+        "timeout_ms",
+        "cache_dir",
+        "hindi_status",
+        "may_delete_cache",
+        "api_key",
+        "sources",
+        "read_files",
+        "source_mode"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "comparison_to_untyped": {
+    "earlier_request_sha256": "0ad11f278f45e0da5935e2bb507253e1372d683337ad163dc6538355c34343ce",
+    "only_new_field": "response_format"
+  },
+  "field_level_findings": {
+    "incorrect_fact_fields": [
+      "retries",
+      "enabled",
+      "cache_dir",
+      "hindi_status"
+    ],
+    "lexically_wrong_source_fields": [
+      "may_delete_cache"
+    ],
+    "wire_field_types_and_required_keys_pass": true,
+    "inventory_exact_set_unique_unsorted": true
+  }
+}
