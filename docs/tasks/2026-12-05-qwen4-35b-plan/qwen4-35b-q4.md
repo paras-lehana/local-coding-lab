@@ -17,6 +17,8 @@ Qwen4's GGUF precision label can change both the main weights and the n-gram tab
 
 ## 10 December JavaScript and editor checks
 
+**10 December · Continue reached the correct model before the backend refused admission.** The Activity Bar and `View: Show Continue` sequence revealed the expected composer with the correct model selected. The CPU backend then saw **8.66 GiB** available RAM against its **10 GiB** load requirement. Available commit was **12.34 GiB**. The owned window closed and no model request or edit was sent. Local repository checks ran around this setup, so the recorded host sample cannot attribute consumption to any one app. [Renderer, native admission and close receipts](../../../reports/2026-12-10-qwen4-continue-composer-ready-and-ple-admission.json)
+
 The unchanged fenced JavaScript merge passed **8/8** frozen checks. The original reply failed the source-only format. The frozen pool grader produced no usable score. A separate test invoked all three callbacks and still observed the returned promise pending at **200 ms**, which confirms the merge and pool results need separate treatment. [Isolated grades](../../../reports/2026-12-10-three-model-isolated-coding-grades.json)
 
 In the isolated VS Code window, `View: Show Continue` surfaced the expected selected model and an empty writable composer. The backend was off throughout this check. A real accepted, saved and graded edit and a subsequent changed-rule read remain open. [Renderer receipt](../../../reports/2026-12-10-continue-owned-renderer-command-proof.json)

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-10",
+  "scope": "Two apps-open pre-load outcomes following the Qwen4 multi-turn matrix",
+  "continue_owned_workbench": {
+    "status": "capacity-rejected-before-model-start",
+    "visible_unique_composer": true,
+    "exact_selected_model": true,
+    "available_ram_gib": 8.657512664794922,
+    "available_commit_gib": 12.342002868652344,
+    "required_available_ram_gib": 10.0,
+    "required_available_commit_gib": 12.0,
+    "model_request_sent": false,
+    "fixture_edit_sent": false,
+    "owned_workbench_closed": true,
+    "current_owner_profile_changed": false,
+    "matrix_effect": "No action score or latency measurement",
+    "receipts": {
+      "renderer": "6c6866477dbdbb4ba767371da13069732a6c23e6573df83917a597b766751d00",
+      "admission": "e598628af131f6331d2f74485d69bad4cf528ddc331e0a4011909e9b1d19f2ee",
+      "launcher": "78e4f37ddb9a24d67b63f86430802470cc1fd4919fc15ade0ec9d740d09aceaa",
+      "closure": "6874b618fc9b531511a106c0348a46cfeb96310f051238a2e18bdafa229a4985",
+      "state": "1cf8e3bbb483492071a11cdeba5c8df284fbcd644a7763097ccc5a90ca267ef1"
+    }
+  },
+  "qwen4_lookup_table_view": {
+    "status": "capacity-rejected-before-model-start",
+    "required_available_ram_gib": 10,
+    "required_available_commit_gib": 12,
+    "available_ram_gib": 9.816596984863281,
+    "available_commit_gib": 13.908065795898438,
+    "new_runtime_binary_had_version_probe": true,
+    "inference_attempted": false,
+    "state_sha256": "4b5c6152a46d4251b0d5da65c1a59a97a2c985306c62bd923b4b1ba0e8be4354"
+  },
+  "interpretation": "The two-step Continue activation reached the intended model. The local backend refused because the fresh available-RAM sample was below admission. Local offline tests ran around the editor setup. No causal share of host RAM is attributed to a particular process."
+}
