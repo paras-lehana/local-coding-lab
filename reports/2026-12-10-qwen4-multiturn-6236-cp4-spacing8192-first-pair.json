@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-10",
+  "scope": "Completed cold and repeated cases, plus native evidence of the running middle edit.",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "ctx": 8192,
+  "checkpoint_count": 4,
+  "spacing_tokens": 8192,
+  "native_command_sha256": "07e134f403b9c7c1fb23cd8ecf723e5a45996f6d2bc2e128fca8c4809d77d383",
+  "native_log_prefix_sha256": "ebb1acc3b998c57f9d2e13c66e1e8db87ad7cab319c720f2b4a905bc1625a580",
+  "cold_snapshot_positions": [
+    13,
+    4378,
+    6204,
+    6232
+  ],
+  "cold_snapshot_payload_mib": 252.376,
+  "native_checkpoint_events": [
+    {
+      "case": "cold",
+      "event": "created",
+      "tokens": 13,
+      "checkpoint_mib": 63.094,
+      "line_sha256": "c99a3f738d939f945e65a654718bfdec25d17e74bbd6ceb2d95596b9d5f2c765"
+    },
+    {
+      "case": "cold",
+      "event": "created",
+      "tokens": 4378,
+      "checkpoint_mib": 63.094,
+      "line_sha256": "bffe30e0c200d105b17047dd1b951bd51816113617adfbf9918522b4b073c7ee"
+    },
+    {
+      "case": "cold",
+      "event": "created",
+      "tokens": 6204,
+      "checkpoint_mib": 63.094,
+      "line_sha256": "8574e41175db6aeaf4fb0b1e91cf07a078af368bd6f6b4904ece1b356c2ba47d"
+    },
+    {
+      "case": "cold",
+      "event": "created",
+      "tokens": 6232,
+      "checkpoint_mib": 63.094,
+      "line_sha256": "5d06b7cf804178c025653bc8f80536901c247b59b186f7c4b3bf7c912cbb1e3d"
+    },
+    {
+      "case": "repeat",
+      "event": "restored",
+      "tokens": 6232,
+      "checkpoint_mib": 63.094,
+      "line_sha256": "beb7387bda6d249ec250e323b90952eb81fb123a5c66506d094414e28818c5ef"
+    },
+    {
+      "case": "repeat",
+      "event": "erased-for-spacing",
+      "tokens": 4378,
+      "checkpoint_mib": 63.094,
+      "line_sha256": "a9614eb1a3702bc2e818e48e293050c9465d943b4b91c273e6fe67a950fa7333"
+    },
+    {
+      "case": "repeat",
+      "event": "erased-for-spacing",
+      "tokens": 6204,
+      "checkpoint_mib": 63.094,
+      "line_sha256": "7b08c128a41fc1b7cb0a756c2ae936589fa2b6eb159e980ca48ee3223351973c"
+    },
+    {
+      "case": "repeat",
+      "event": "superseded",
+      "tokens": 6232,
+      "checkpoint_mib": null,
+      "line_sha256": "40e7be808a808424e7d9704469ccc76a2bc60bbce62575967a5d9686c5d6fd2b"
+    },
+    {
+      "case": "repeat",
+      "event": "created",
+      "tokens": 6232,
+      "checkpoint_mib": 63.094,
+      "line_sha256": "83347f09aa113ae8d4650da537f4d0423b0b2e097658f018eb677ff81c982044"
+    },
+    {
+      "case": "middle-edit",
+      "event": "restored",
+      "tokens": 13,
+      "checkpoint_mib": 63.094,
+      "line_sha256": "a3f0ebdf508aef48ad7398755ae36308c200aeb8d4036b9536588752b309e353"
+    },
+    {
+      "case": "middle-edit",
+      "event": "invalidated",
+      "tokens": 6232,
+      "checkpoint_mib": 63.094,
+      "line_sha256": "1b667dd42d540d5c09416b33f1f08e2350d6c1e1b01696e096e2e1ec9f8a1bee"
+    }
+  ],
+  "edit_prefix_tokens_restored": 13,
+  "edited_fact_position": 3027,
+  "within_arm_visible_final_byte_identical": true,
+  "measured": {
+    "cold": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "request_sha256": "577189a323fca2a76750b51555c0c2953498de06a3e917bc8d3bf218cc4ea49e",
+      "response_sha256": "4762b4f4f4468cd8eb78f6468013e72e1c8159ac5a1db1b84436b16e98e636b4",
+      "usage": {
+        "completion_tokens": 216,
+        "prompt_tokens": 6236,
+        "total_tokens": 6452,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 6236,
+        "prompt_ms": 763006.04,
+        "prompt_per_token_ms": 122.3550416933932,
+        "prompt_per_second": 8.172936612664298,
+        "predicted_n": 216,
+        "predicted_ms": 111050.065,
+        "predicted_per_token_ms": 516.5119302325581,
+        "predicted_per_second": 1.9360637024390754
+      },
+      "wire": {
+        "wall_seconds": 874.1399999999994,
+        "finish_reason": "stop",
+        "first_event_seconds": 763.0930000000008,
+        "first_content_seconds": 820.9839999999967,
+        "error": null
+      },
+      "worker_error": null,
+      "grade": {
+        "strict_json": true,
+        "strict_schema": true,
+        "facts7": 7,
+        "facts_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "source_mappings6": 6,
+        "source_mappings_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true
+        },
+        "middle_refresh": null
+      },
+      "validated_native_input_tokens": 6236,
+      "visible_final_sha256": "b658c6ad36988b496ec0fd4451e987c4d77395289b4b701ce9fe82f7e8cd090f"
+    },
+    "repeat": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "request_sha256": "304d04e71a40b7651b7039d23637ed3700959eebdf082ed4c6a11b47f022b218",
+      "response_sha256": "73cd4a6bd71a18347ae82a2fe76f651e07462299049e3b6c0f49c9be74c94680",
+      "usage": {
+        "completion_tokens": 216,
+        "prompt_tokens": 6236,
+        "total_tokens": 6452,
+        "prompt_tokens_details": {
+          "cached_tokens": 6232
+        }
+      },
+      "native_timing": {
+        "cache_n": 6232,
+        "prompt_n": 4,
+        "prompt_ms": 1587.472,
+        "prompt_per_token_ms": 396.868,
+        "prompt_per_second": 2.5197294818428295,
+        "predicted_n": 216,
+        "predicted_ms": 118580.274,
+        "predicted_per_token_ms": 551.5361581395349,
+        "predicted_per_second": 1.8131177534637841
+      },
+      "wire": {
+        "wall_seconds": 120.28100000000268,
+        "finish_reason": "stop",
+        "first_event_seconds": 1.7030000000013388,
+        "first_content_seconds": 60.65600000000268,
+        "error": null
+      },
+      "worker_error": null,
+      "grade": {
+        "strict_json": true,
+        "strict_schema": true,
+        "facts7": 7,
+        "facts_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "source_mappings6": 6,
+        "source_mappings_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true
+        },
+        "middle_refresh": null
+      },
+      "validated_native_input_tokens": 6236,
+      "visible_final_sha256": "b658c6ad36988b496ec0fd4451e987c4d77395289b4b701ce9fe82f7e8cd090f"
+    }
+  },
+  "pending": [
+    "edited answer",
+    "omission",
+    "owned closure",
+    "four checkpoints with 1024-token spacing"
+  ]
+}
