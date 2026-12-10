@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-11",
+  "scope": "Passive physical volume and owned process counters during the archived Mistral final-only prefill",
+  "arm": "archived",
+  "captured_replay_sha256": "030d1b721c208c593c1b8fa91a2c221696c6528d87dceecccda0e7254e05a45c",
+  "source_packet_sha256": "b4ea5ac02ed9917fb17327e75b2973359f3fa1a05e4d7c946ca96d7a029069b2",
+  "command_sha256": "4f363a5353c000b161e1a19ad3d6af1ab22fdfdb3a9a2db1faa58d3963304a83",
+  "resident_ceiling_gib": 3.5,
+  "before": {
+    "utc": "2026-12-10T23:52:42.7666226Z",
+    "elapsed": 0.6408592,
+    "read_bytes": 3476255797248,
+    "read_operations": 58602916,
+    "process_read_bytes": 7897088,
+    "process_page_faults": 64820601,
+    "process_cpu_seconds": 1040.4375,
+    "working_set_bytes": 3758014464,
+    "available_ram_bytes": 6293729280,
+    "input_tokens": 1344,
+    "native_prompt_seconds": 257.77
+  },
+  "after": {
+    "utc": "2026-12-10T23:53:03.2686611Z",
+    "elapsed": 21.1380704,
+    "read_bytes": 3476255797248,
+    "read_operations": 58602916,
+    "process_read_bytes": 7897088,
+    "process_page_faults": 69646882,
+    "process_cpu_seconds": 1119.9375,
+    "working_set_bytes": 3758067712,
+    "available_ram_bytes": 6248022016,
+    "input_tokens": 1472,
+    "native_prompt_seconds": 282.82
+  },
+  "elapsed_seconds": 20.4972112,
+  "input_progress_tokens": 128,
+  "volume_read_bytes_delta": 0,
+  "volume_read_operations_delta": 0,
+  "process_fault_delta": 4826281,
+  "process_read_bytes_delta": 0,
+  "process_cpu_seconds_delta": 79.5,
+  "limitations": "Volume counters cover the full named E: volume. Process faults include soft faults. No model answer graded."
+}

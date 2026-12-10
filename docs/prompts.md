@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · verify the disk counters during the running Mistral pair.** Checked the exact replay and command hashes, successful continued prefill, and raw volume deltas. Rechecked the materialized ledger manifest and queued its adoption after the owned editor. The sample supplies no final-model score. [Window](../reports/2026-12-11-mistral-archived-final-only-cpu-prefill-window.json)
+
 **11 December · add Qwen3-32B's closed native results.** Verified the transfer and both response hashes, exact Hindi literal and punctuation miss, load and CPU allocations, native closure and unchanged monitored event history. The roster audit counted **52 of 58** response-observed checkpoints and zero completed expanded checklists. [Model report and next checks](model-research/2026-12-11/qwen3-32b-iq2.md)
 
 **11 December · verify next-model file delivery.** Read the two publisher cards and bounded pinned IQ2 GGUF prefixes. Verified the exact shared CPU renderer and common DLL, decoded both tool returns to the original fixture bytes, and separated declared-tool visibility from supplied history. Recorded predicted KV payload and the later on-host tests. [Matched dense 32B preflight](../reports/2026-12-11-dense32-coder-r1-matched-source-render.json)

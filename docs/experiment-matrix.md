@@ -1,5 +1,7 @@
 # Experiment coverage index
 
+**11 December · next preview rendered and checked.** The reviewed preview contains **1,578 configurations, 1,430 sealed attempts and 349 columns**, with all 1,422 prior seals preserved. It is queued for adoption after the active Mistral pair, the saved-code grade and the next Continue workbench close. The canonical index still holds **1,422** attempts.
+
 **11 December · next additive update validated.** A read-only ledger check accepted eight Mistral, Granite and Inkling rows and preserved all **1,422** existing seals. The upcoming table adds three deadline outcomes and four isolated grades without crediting unfinished answers. The canonical count remains **1,422 attempts** until the update is written and adopted. [Granite reviewed code](../reports/2026-12-11-granite-h-small-iq2-cpu4k-frozen-code-reviewed.json) · [Inkling reviewed code](../reports/2026-12-11-inkling-mini-iq2-cpu4k-frozen-code-reviewed.json) · [Capped SQL grade](../reports/2026-12-11-inkling-mini-sql-cap128-780s-reviewed.json)
 
 **11 December.** The current ledger seals **1,422 attempts across 1,570 configurations**. The four new entries cover Granite's finished source answer, the two Bolt thinking arms and Qwen3's matched thinking-off deadline. All 1,418 previous attempt seals are byte-for-byte intact. [Tables and CSVs](../reports/2026-12-11-experiment-tables-matched-file-thinking-v1/index.md) [File and ledger hashes](../reports/2026-12-11-experiment-tables-matched-file-thinking-v1/manifest.json)

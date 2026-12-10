@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · measure the archived final-only prefill and queue ledger adoption.** Bound the passive 20.50 s sample to the six-source replay and owned model. Native prefill gained 128 tokens while the E: read counter did not change. The rendered 1,430-attempt preview passed its pins and waits for the next idle boundary after Continue. [Live Mistral window](../reports/2026-12-11-mistral-archived-final-only-cpu-prefill-window.json) · [Ledger status](experiment-matrix.md)
+
 **11 December · record the 52nd native checkpoint.** Qwen3-32B IQ2_XXS's full checksum passed after the reviewed Inkling handoff. Its 2K CPU job returned both literals and closed with the original event history preserved. The English answer added one period. The Hindi path passed. Captured **0.28 tok/s** decode and **512 MiB** f16 CPU KV. The idle ledger worker and the Mistral pair follow. [Qwen3-32B model record](model-research/2026-12-11/qwen3-32b-iq2.md)
 
 **11 December · match the next dense 32B file controls before loading weights.** Both exact IQ2_XXS templates preserved the complete synthetic source in the native renderer. Qwen2.5-Coder serialized the file-tool declaration and R1 Distill omitted its description. The pair now has a shared inline baseline, a separate native coder tool trial and an explicit R1 adapter decision point. [Template and memory evidence](../reports/2026-12-11-dense32-coder-r1-matched-source-render.json)
