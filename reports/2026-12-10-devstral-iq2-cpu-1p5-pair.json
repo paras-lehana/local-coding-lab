@@ -1,0 +1,395 @@
+{
+  "date": "2026-12-10",
+  "scope": "Matched 2K Devstral system-message contrast at 1.5 GiB resident",
+  "explicit_system_message": "You are a coding assistant.",
+  "conditions": {
+    "implicit": {
+      "date": "2026-12-10",
+      "model": "Devstral Small 1.1 2507 UD-IQ2_XXS",
+      "roster_id": "M38",
+      "artifact": {
+        "filename": "Devstral-Small-2507-UD-IQ2_XXS.gguf",
+        "bytes": 6750911712,
+        "sha256": "fa7c910d8ba1b60560c4ec10a05e9495f733236b374c945e049ad3da77755bc0",
+        "url": "https://huggingface.co/unsloth/Devstral-Small-2507-GGUF/resolve/8d0c7eb7bf0142cc3b94c88450eddcc7720e4488/Devstral-Small-2507-UD-IQ2_XXS.gguf",
+        "revision": "8d0c7eb7bf0142cc3b94c88450eddcc7720e4488"
+      },
+      "native_cpu_only": true,
+      "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+      "portable_native_arguments": [
+        "llama-server.exe",
+        "--model",
+        "Devstral-Small-2507-UD-IQ2_XXS.gguf",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8081",
+        "--alias",
+        "lab-devstral-small2507-iq2-cpu2k",
+        "--parallel",
+        "1",
+        "--device",
+        "none",
+        "--gpu-layers",
+        "0",
+        "--ctx-size",
+        "2048",
+        "--threads",
+        "4",
+        "--threads-batch",
+        "4",
+        "--batch-size",
+        "32",
+        "--ubatch-size",
+        "32",
+        "--flash-attn",
+        "off",
+        "--cache-type-k",
+        "f16",
+        "--cache-type-v",
+        "f16",
+        "--no-kv-offload",
+        "--no-op-offload",
+        "--no-host",
+        "--load-mode",
+        "mmap",
+        "--lazy-mode",
+        "auto",
+        "--no-repack",
+        "--no-warmup",
+        "--jinja",
+        "--cache-ram",
+        "0",
+        "--ctx-checkpoints",
+        "0",
+        "--fit",
+        "off",
+        "--no-context-shift",
+        "--spec-type",
+        "none",
+        "--offline",
+        "--no-ui",
+        "--verbosity",
+        "4"
+      ],
+      "native_loaded_cpu_modules": [
+        "ggml-base.dll",
+        "ggml-cpu-haswell.dll",
+        "ggml.dll",
+        "libomp.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "slot_tokens": 2048,
+      "ready_seconds": 7.6560000000026776,
+      "working_set_cap_gib": 1.5,
+      "cpu_kv_mib_reported": [
+        320.0
+      ],
+      "memory": {
+        "ram_free_gib": {
+          "min": 3.9748764038085938,
+          "max": 6.354808807373047
+        },
+        "commit_available_gib": {
+          "min": 24.134563446044922,
+          "max": 25.372787475585938
+        },
+        "process_working_set_gib": {
+          "min": 0.00191497802734375,
+          "max": 1.5000190734863281
+        },
+        "process_private_gib": {
+          "min": 0.0003662109375,
+          "max": 0.4971046447753906
+        }
+      },
+      "owned_job_closed": true,
+      "monitored_event_history_unchanged": true,
+      "native_receipt_sha256": "8739a3278d8de4a8ecd9e62b0be8974c7b904d2b4fb04aee767fdd9671912e7c",
+      "command_sha256": "25ee6463036f79e3fd15885db79c0e12c0b0e5e35fd54e24016002f7625133d9",
+      "transfer_sha256": "35d34d1fd54b20a9c3f1e29d6191016bb372738df30a7d723083889e18f1a55c",
+      "rotation_report_sha256": "697dbb8a6532c5eb7436df34eddbb4b01b280c10651da33a671d4ceff6d55f18",
+      "error": null,
+      "condition": "implicit",
+      "cases": {
+        "hi": {
+          "status": "complete",
+          "finish_reason": "stop",
+          "exact_literal": true,
+          "visible_nonempty": true,
+          "usage": {
+            "completion_tokens": 3,
+            "prompt_tokens": 1233,
+            "total_tokens": 1236,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "wire": {
+            "wall_seconds": 253.73500000000058,
+            "finish_reason": "stop",
+            "first_event_seconds": 246.82800000000134,
+            "first_content_seconds": 246.82800000000134,
+            "error": null
+          },
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 1233,
+            "prompt_ms": 246748.742,
+            "prompt_per_token_ms": 200.12063422546635,
+            "prompt_per_second": 4.996985962343833,
+            "predicted_n": 3,
+            "predicted_ms": 6901.325,
+            "predicted_per_token_ms": 3450.6625,
+            "predicted_per_second": 0.2897994225746505
+          },
+          "request_sha256": "84c43f8947ee32a4ddb4cb68abeed5c6204d4a66179b77004dda6af842c108a7",
+          "response_sha256": "9b112d8bcd1618784f4955cb2fb98094a316d16d59636398e6b5cd9ca5e0985d",
+          "visible_characters": 5,
+          "visible_final_sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526",
+          "visible_literal": "READY",
+          "render_probe_sha256": "1d0dff76ec9f8665bc0c8bc705e8245907b6901adfa8c2a76252590fad2e51bf",
+          "native_render_tokens": 1233
+        },
+        "hindi": {
+          "status": "complete",
+          "finish_reason": "stop",
+          "exact_literal": true,
+          "visible_nonempty": true,
+          "usage": {
+            "completion_tokens": 6,
+            "prompt_tokens": 1254,
+            "total_tokens": 1260,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "wire": {
+            "wall_seconds": 290.8899999999994,
+            "finish_reason": "stop",
+            "first_event_seconds": 261.70299999999406,
+            "first_content_seconds": 261.70299999999406,
+            "error": null
+          },
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 1254,
+            "prompt_ms": 261627.722,
+            "prompt_per_token_ms": 208.6345470494418,
+            "prompt_per_second": 4.7930700554737085,
+            "predicted_n": 6,
+            "predicted_ms": 29186.313,
+            "predicted_per_token_ms": 5837.2626,
+            "predicted_per_second": 0.17131317683052327
+          },
+          "request_sha256": "0bec47a7c62451367f37da72d5caa8940cb63e7132f908e6d297a9ee13e34923",
+          "response_sha256": "d69cffe2bb366e5ae1202239a23c00476904fcfa38c8998367442285786a4c82",
+          "visible_characters": 11,
+          "visible_final_sha256": "4862e17f0ffee0102fc470e08daa047f59158f4463a4ff234c3bbe1bfbac1b71",
+          "visible_literal": "logs/\u0906\u091c.txt",
+          "render_probe_sha256": "0e99939958153870281f8190fe961e7e28293788d6fa8f1d730df5d2ff2c29c1",
+          "native_render_tokens": 1254
+        }
+      },
+      "only_system_message_differs": true
+    },
+    "explicit-short": {
+      "date": "2026-12-10",
+      "model": "Devstral Small 1.1 2507 UD-IQ2_XXS",
+      "roster_id": "M38",
+      "artifact": {
+        "filename": "Devstral-Small-2507-UD-IQ2_XXS.gguf",
+        "bytes": 6750911712,
+        "sha256": "fa7c910d8ba1b60560c4ec10a05e9495f733236b374c945e049ad3da77755bc0",
+        "url": "https://huggingface.co/unsloth/Devstral-Small-2507-GGUF/resolve/8d0c7eb7bf0142cc3b94c88450eddcc7720e4488/Devstral-Small-2507-UD-IQ2_XXS.gguf",
+        "revision": "8d0c7eb7bf0142cc3b94c88450eddcc7720e4488"
+      },
+      "native_cpu_only": true,
+      "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+      "portable_native_arguments": [
+        "llama-server.exe",
+        "--model",
+        "Devstral-Small-2507-UD-IQ2_XXS.gguf",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8081",
+        "--alias",
+        "lab-devstral-small2507-iq2-cpu2k",
+        "--parallel",
+        "1",
+        "--device",
+        "none",
+        "--gpu-layers",
+        "0",
+        "--ctx-size",
+        "2048",
+        "--threads",
+        "4",
+        "--threads-batch",
+        "4",
+        "--batch-size",
+        "32",
+        "--ubatch-size",
+        "32",
+        "--flash-attn",
+        "off",
+        "--cache-type-k",
+        "f16",
+        "--cache-type-v",
+        "f16",
+        "--no-kv-offload",
+        "--no-op-offload",
+        "--no-host",
+        "--load-mode",
+        "mmap",
+        "--lazy-mode",
+        "auto",
+        "--no-repack",
+        "--no-warmup",
+        "--jinja",
+        "--cache-ram",
+        "0",
+        "--ctx-checkpoints",
+        "0",
+        "--fit",
+        "off",
+        "--no-context-shift",
+        "--spec-type",
+        "none",
+        "--offline",
+        "--no-ui",
+        "--verbosity",
+        "4"
+      ],
+      "native_loaded_cpu_modules": [
+        "ggml-base.dll",
+        "ggml-cpu-haswell.dll",
+        "ggml.dll",
+        "libomp.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "slot_tokens": 2048,
+      "ready_seconds": 8.203000000001339,
+      "working_set_cap_gib": 1.5,
+      "cpu_kv_mib_reported": [
+        320.0
+      ],
+      "memory": {
+        "ram_free_gib": {
+          "min": 4.594394683837891,
+          "max": 6.384513854980469
+        },
+        "commit_available_gib": {
+          "min": 24.760364532470703,
+          "max": 25.494258880615234
+        },
+        "process_working_set_gib": {
+          "min": 0.001911163330078125,
+          "max": 1.5000152587890625
+        },
+        "process_private_gib": {
+          "min": 0.000362396240234375,
+          "max": 0.4974784851074219
+        }
+      },
+      "owned_job_closed": true,
+      "monitored_event_history_unchanged": true,
+      "native_receipt_sha256": "4f165a23f0312b7fc31b35b42f2cd8bda91ebd11b558f56d1e8b06eed1d67ebc",
+      "command_sha256": "25ee6463036f79e3fd15885db79c0e12c0b0e5e35fd54e24016002f7625133d9",
+      "transfer_sha256": "35d34d1fd54b20a9c3f1e29d6191016bb372738df30a7d723083889e18f1a55c",
+      "rotation_report_sha256": "697dbb8a6532c5eb7436df34eddbb4b01b280c10651da33a671d4ceff6d55f18",
+      "error": null,
+      "condition": "explicit-short",
+      "cases": {
+        "hi": {
+          "status": "complete",
+          "finish_reason": "stop",
+          "exact_literal": true,
+          "visible_nonempty": true,
+          "usage": {
+            "completion_tokens": 3,
+            "prompt_tokens": 19,
+            "total_tokens": 22,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "wire": {
+            "wall_seconds": 14.031000000002678,
+            "finish_reason": "stop",
+            "first_event_seconds": 8.01600000000326,
+            "first_content_seconds": 8.01600000000326,
+            "error": null
+          },
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 19,
+            "prompt_ms": 7951.306,
+            "prompt_per_token_ms": 418.4897894736842,
+            "prompt_per_second": 2.389544560352727,
+            "predicted_n": 3,
+            "predicted_ms": 6014.955,
+            "predicted_per_token_ms": 3007.4775,
+            "predicted_per_second": 0.3325045657033178
+          },
+          "request_sha256": "438c01a39058c64d8be80fa76eeb215099a665a279d8fe0d1268edeaefb1cda2",
+          "response_sha256": "b8362e674a1365aa1db2861bf457c5a10ce488c52c8f06be68ffb48b9694d01d",
+          "visible_characters": 5,
+          "visible_final_sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526",
+          "visible_literal": "READY",
+          "render_probe_sha256": "5960f496cd8f627f9f0d152e1c333259e4db6cee1db8fe39d086b06c12b98b89",
+          "native_render_tokens": 19
+        },
+        "hindi": {
+          "status": "complete",
+          "finish_reason": "stop",
+          "exact_literal": true,
+          "visible_nonempty": true,
+          "usage": {
+            "completion_tokens": 6,
+            "prompt_tokens": 40,
+            "total_tokens": 46,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "wire": {
+            "wall_seconds": 25.73399999999674,
+            "finish_reason": "stop",
+            "first_event_seconds": 10.98399999999674,
+            "first_content_seconds": 10.98399999999674,
+            "error": null
+          },
+          "native_timing": {
+            "cache_n": 0,
+            "prompt_n": 40,
+            "prompt_ms": 10918.396,
+            "prompt_per_token_ms": 272.9599,
+            "prompt_per_second": 3.6635417876398693,
+            "predicted_n": 6,
+            "predicted_ms": 14754.073,
+            "predicted_per_token_ms": 2950.8146,
+            "predicted_per_second": 0.33888947140223585
+          },
+          "request_sha256": "b26f60558f3d3bb5507dd2f4bc2cc4d5e3d11a86716a7b3c788410b9eff70755",
+          "response_sha256": "74fd008c793171de3b6a041f695e6015e17dbd45ea5c4632c21ec7a0151bc6b9",
+          "visible_characters": 11,
+          "visible_final_sha256": "4862e17f0ffee0102fc470e08daa047f59158f4463a4ff234c3bbe1bfbac1b71",
+          "visible_literal": "logs/\u0906\u091c.txt",
+          "render_probe_sha256": "b9879fcff830e2565683654ec05607b47ca527680f595230ad28850003a5e126",
+          "native_render_tokens": 40
+        }
+      },
+      "only_system_message_differs": true
+    }
+  }
+}

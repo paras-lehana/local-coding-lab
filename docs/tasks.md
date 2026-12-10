@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · measure the compact Devstral system pair.** All four literals were exact. The short explicit system message reduced greeting latency from 253.74 to 14.03 s and Hindi path latency from 290.89 to 25.73 s. Both Jobs used 320 MiB f16 CPU KV and closed cleanly. The compact 4K linked-file Job follows. [Matched receipt](../reports/2026-12-10-devstral-iq2-cpu-1p5-pair.json)
+
 **10 December · finish Flint's supplied-source replay.** The controlled request kept all six original file bodies and disabled tool calls for the final turn. The response returned literal tool markup for the six known paths, with no protocol calls and invalid JSON. This is separate from the autonomous loop. A value-free schema variant is queued and Devstral advanced to its compact greeting. [Closed replay evidence](../reports/2026-12-10-flint11-iq2-4k-supplied-history-tool-none.json)
 
 **10 December · complete Qwen3's previously interrupted TypeScript reply.** The exact 1.5 GiB request stopped normally after 16 minutes 17 seconds. Its visible original code is pinned for the separate isolated compiler run. The 4K cap-256 file check refused the smaller requested cap during review, so its corrected dispatcher now follows the active Flint and later model scopes. [Native receipt](../reports/2026-12-10-qwen3-14b-iq3-1p5-ts.json)

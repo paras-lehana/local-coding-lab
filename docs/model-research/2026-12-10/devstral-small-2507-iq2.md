@@ -19,6 +19,15 @@ The E: NVMe volume reported **zero read operations** during a **60.87 s** window
 
 The plain READY request uses a **1,233-token** rendered prompt with the embedded default system text. The same user message renders as **19 tokens** after an explicit concise system message, **30** with the frozen file workflow's system message and **13** with an explicit empty system message. These are native render/tokenizer measurements. The fixed follow-up measures exact greetings and the Hindi path with the three alternatives, then checks instruction delivery against the actual file-workflow result. [Exact prompt render and tokenizer evidence](../../../reports/2026-12-10-devstral-implicit-system-prompt-overhead.json)
 
+## Matched system-message comparison
+
+| Case | Implicit input | Explicit input | Implicit wall | Explicit wall | Exact in both |
+|---|---:|---:|---:|---:|---|
+| Greeting | 1,233 | 19 | 253.74 s | 14.03 s | Yes |
+| Hindi path | 1,254 | 40 | 290.89 s | 25.73 s | Yes |
+
+Both arms used the same 1.5 GiB resident ceiling, single 2K CPU slot, 320 MiB f16 attention KV, model weights, sampler and requests. The explicit arm adds only the system message `You are a coding assistant.` Prefill dropped from **246.75 to 7.95 s** for the greeting and **261.63 to 10.92 s** for the Hindi path. Minimum available Windows RAM was **3.97 GiB** and **4.59 GiB**, respectively for the implicit and explicit arms. Both Jobs closed with unchanged monitored events. The short message is a latency control. File tests still require the real rules and tools. [Four replies and matched launch evidence](../../../reports/2026-12-10-devstral-iq2-cpu-1p5-pair.json)
+
 ## Six-file workflow
 
 The CPU 4K Job loaded in **6.23 s** and allocated **640 MiB** of f16 K/V, double the 2K run. Three completed tool turns requested all six files. The last serialized request contained the exact six returned bodies and native prefill reached **1,451 tokens**. Windows available RAM fell to **2.89 GiB**, crossing the 3 GiB running floor and stopping the Job after **522.64 s** of workflow time. No final answer was available to score. Peak resident memory was **4.50 GiB** and peak private commit was **0.82 GiB**. The monitored event history stayed unchanged. [Exact tool paths, native prompt and stop receipt](../../../reports/2026-12-10-devstral-small2507-iq2-cpu-files.json)
@@ -28,7 +37,7 @@ The CPU 4K Job loaded in **6.23 s** and allocated **640 MiB** of f16 K/V, double
 | Item | Current evidence |
 |---|---|
 | Identity and provenance | Full weight SHA-256 verified on transfer. The pinned GGUF declares 40 layers, 32 query heads, 8 KV heads and 131,072-token native context. |
-| Short-request qualification | Done for the original greeting and Hindi path with exact literals. The explicit-system controls follow. |
+| Short-request qualification | Done for the implicit and concise explicit system variants. Empty and fixture-specific prompt variants have renderer evidence and await separate literal replies. |
 | Instructions and actual files | Six exact tool returns reached a 1,451-token native request. A RAM stop ended the workflow before its final, so facts and citations remain open. |
 | Executable coding | Pending frozen Python, TypeScript, JavaScript, SQL and isolated tests. |
 | Context and memory | 320 MiB CPU f16 attention at 2K and 640 MiB at 4K. The 4K prefill reached 1,451 actual tokens. Cache precision, higher occupancy and changed-rule reuse require matched trials. |
@@ -41,7 +50,7 @@ The [matched Mistral-family rollout](mistral-family-low-bit.md) covers the plann
 
 ## Order for the next Devstral settings
 
-1. Compare the default greeting with the three explicit system messages at the same 2K slot, working-set cap, seed and output limit. Track first visible text, whole request time and exact literal fidelity. Keep the correct source records and rules in the actual coding sessions.
+1. The matched default and concise controls are complete. Repeat the literal comparison for the empty and fixture-system variants at the same 2K slot, working-set cap, seed and output limit. Keep the actual rules in the coding and linked-file tests.
 2. Repeat the 4K linked-file fixture at fresh admission for a visible final, then test omission and a changed rule. Keep the current six exact file deliveries and RAM stop as independent evidence. A replay supplying the exact six original bodies in one request can isolate final-answer quality while retaining the measured live tool result.
 3. Keep f16 K/V and compare the two Flash Attention settings first. If the runtime admits the kernel, pair f16 and q8_0 on the same slot and actual input. Extend the best profile to occupied 8K and to a longer history with a changed rule. Record allocated KV, actual occupied tokens and sampled Windows residency separately.
 4. Test the same frozen code suite and a real saved Continue change. Compare the original output and isolated execution, including exact paths and syntax. Repeat with a verified Q4 artifact when its complete disk budget fits. Keep the IQ2_XXS scores associated with this exact variant.
