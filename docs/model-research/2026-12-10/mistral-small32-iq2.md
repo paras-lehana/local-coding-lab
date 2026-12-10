@@ -26,7 +26,7 @@ Both requests ended normally. Decode averaged about **0.40 tok/s**. The built-in
 
 | Remaining check | Planned control |
 |---|---|
-| System and setting isolation | Repeat the exact two prompts with explicit short system text, then try the publisher's sampler as a separate arm. Record prompt tokens, prefill, first visible answer, decode and exact format. |
+| System and setting isolation | The explicit concise pair is measured. Try the publisher's sampler as a separate arm and record prompt tokens, prefill, first visible answer, decode and exact format. |
 | File grounding | Let the model request the six frozen `.github` and `.claude` sources. Match tool IDs and exact file bytes. Grade nine facts, eight citations and abstention, then repeat after changing the middle rule. |
 | Shared coding and editor | Run the original frozen tasks and their regression tests in isolation. Save and verify an actual edit through the dedicated VS Code workbench when this native profile is admitted. |
 | Vision and occupied context | Verify the supported projector with matched screenshot-and-omission requests. Measure loaded allocation and actual retained rule at 2K, then at 4K and 8K. |
