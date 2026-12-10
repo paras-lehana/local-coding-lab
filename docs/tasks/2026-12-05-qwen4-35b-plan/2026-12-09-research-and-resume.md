@@ -60,6 +60,8 @@ The roster now has **41 identities with observed model replies out of 57**, **16
 | Other architectures | Recursive Flint 1.1, K2 Horizon, Nemotron-3.5-Bolt-74B, Inkling-2-Mini, gpt-oss-20B and Granite-4.0-h-small-32B. The scored Recursive Flint deployment and the newly suggested Bolt E4B are separate checkpoints. |
 | Compact additions | The most recent small candidates LFM3 and Nemotron Bolt E4B have both answered native requests. Their workflow checklists remain open. |
 
+**Smaller Mistral-family route.** The Devstral, Mistral Small and Magistral UD-IQ2_XXS files each take **6.29 GiB** with the same 40-layer context geometry. Devstral comes first for real repository editing. Mistral Small tests general instructions and vision. Magistral tests explicit reasoning markers and finite tool turns. Transfer and source delivery require fresh storage admission. [Artifact and workload plan](../../model-research/2026-12-10/mistral-family-low-bit.md)
+
 Returning models also have open checklist items. Flash needs the matched six-file test, Qwen4 needs the saved edit and fresh rule, and Bonsai needs its precision and error-recovery comparisons. [Machine-readable roster with individual conditions](../../../catalog/candidate-roster-50.json)
 
 ## New measurements
