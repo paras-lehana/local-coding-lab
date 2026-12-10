@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-11",
+  "model": "Mistral Small 3.2 24B Instruct 2506 UD-IQ2_XXS",
+  "roster_id": "M39",
+  "artifact": {
+    "filename": "Mistral-Small-3.2-24B-Instruct-2506-UD-IQ2_XXS.gguf",
+    "bytes": 6750916128,
+    "sha256": "b1bbe74d0b4c094c1b38bb6625415e4574f098119c10ba12c134a67574a17b2c",
+    "url": "https://huggingface.co/unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF/resolve/b750ec2299225e492f1bd27cab88a0a595fa848f/Mistral-Small-3.2-24B-Instruct-2506-UD-IQ2_XXS.gguf",
+    "revision": "b750ec2299225e492f1bd27cab88a0a595fa848f"
+  },
+  "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+  "slot_tokens": 4096,
+  "working_set_cap_gib": 3.5,
+  "portable_native_arguments": [
+    "llama-server.exe",
+    "--model",
+    "Mistral-Small-3.2-24B-Instruct-2506-UD-IQ2_XXS.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-mistral-small32-iq2-cpu2k",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "ready_seconds": 7.046999999998661,
+  "workflow_seconds": 1200.0939999999973,
+  "workflow_status": "deadline-or-stop",
+  "workflow_limit_seconds": 1200,
+  "budget_per_turn": 768,
+  "same_frozen_question_sources_and_rubric": {
+    "question_text_sha256": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+    "sources_json_sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a",
+    "grader_only_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7"
+  },
+  "common_explicit_system_sha256": "624473089fea073c92f78a4b221b9dd8e3e1d9e509b98e23e5035f448845aa3b",
+  "source_delivery": {
+    "tool_reads_observed": true,
+    "successful_read_paths": [
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      "AGENTS.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md",
+      "docs/policies/runtime.md"
+    ],
+    "successful_read_calls": 9,
+    "first_successful_read": "AGENTS.md",
+    "tool_receipt_sha256": "0d48704c14ef636721c9ae61750cf45162463479130deeeb6e60db33bb31d7d4",
+    "note": "Delivery observations only; claim honesty/citations ungraded"
+  },
+  "verified_sources_in_final_request": [
+    ".claude/CLAUDE.md",
+    ".github/copilot-instructions.md",
+    "AGENTS.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md",
+    "docs/policies/runtime.md"
+  ],
+  "native_prompt_tokens_by_request": [
+    442,
+    704,
+    2455
+  ],
+  "last_request_native_tokens": 2455,
+  "recorded_complete_turns": 2,
+  "all_request_sha256": [
+    "4730c09238292fb86a515888c327037667b5b49a82b1e8e59fc5dcc75c3a8112",
+    "852e30d4a187c3be0404c4e0bb09788bb138038763250255b7be98d82612d65b",
+    "dbac3aba84608862d590d704dbe30538fbad379ff48eb7fd8af60de6f67135d1"
+  ],
+  "last_stream": {
+    "sha256": "098d12ae7fbd2cf2db63a151bc55956fcad09922cef3607d8c5b353792bc2d4d",
+    "events": 124,
+    "visible_characters": 246,
+    "visible_sha256": "8bbbeccf2f681032c5930640c95287d320a333ee53ffe9a183968d41d0cd0d46",
+    "reasoning_characters": 0,
+    "finish_reason": null
+  },
+  "last_native_decode_counter": {
+    "task": 168,
+    "generated_tokens": 122
+  },
+  "sourced_grade": null,
+  "grader_sha256": null,
+  "reported_cpu_buffer_mib": {
+    "output": [
+      0.5
+    ],
+    "KV": [
+      640.0
+    ],
+    "compute": [
+      20.38
+    ]
+  },
+  "memory": {
+    "ram_free_gib": {
+      "min": 5.6125335693359375,
+      "max": 10.214092254638672
+    },
+    "commit_available_gib": {
+      "min": 29.28940200805664,
+      "max": 30.880813598632812
+    },
+    "process_working_set_gib": {
+      "min": 0.00191497802734375,
+      "max": 3.500019073486328
+    },
+    "process_private_gib": {
+      "min": 0.000362396240234375,
+      "max": 0.8229866027832031
+    }
+  },
+  "native_stop_reason": "param1-cpu-short-worker-finished",
+  "native_command_sha256": "4f363a5353c000b161e1a19ad3d6af1ab22fdfdb3a9a2db1faa58d3963304a83",
+  "native_receipt_sha256": "af28c2e4889ce0ccb6bf010eae3631ae9699d964469d6d9e975e715d69d70fb9",
+  "collector_result_sha256": "019d51456470bc591b2255a7a49960a030be19b7856a62cc41aab837186de8b2",
+  "exact_first_packet_except_system_suffix": true,
+  "system_suffix_sha256": "d1488dad583e0a2ec4f588b295d4398d7868c7670bd850b149d798aa8b40dc2e",
+  "baseline_report_sha256": "aaa184471fd8282537d5da7d0ba59c9c439e61f43a252ce0a75ef5f8a025cb4f",
+  "baseline_verified_sources": [],
+  "baseline_workflow_status": "completed",
+  "baseline_workflow_seconds": 830.1100000000006,
+  "first_visible_in_last_turn_seconds_from_workflow_start": 861.1869999999981
+}

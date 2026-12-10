@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · record the terminal Mistral matched comparison.** Confirmed native Job cleanup, unchanged history, exact delivery of the six files and an incomplete 246-character final. Verified both matched final-only packets with the original CPU command and queued them behind the active editor and Qwen3-32B sequence. [Terminal Mistral report](../reports/2026-12-11-mistral-small32-iq2-router-hint-linked-files.json)
+
 **11 December · measure duplicate tool-return overhead while waiting on the existing native request.** Preserved the generic renderer mismatch and validated all three native input totals through the already-owned loopback server's render and tokenize routes. Verified the generated deduplication retains every exact source and the original user question and tool schema. The adjusted packet has no model answer yet. [Native token evidence](../reports/2026-12-11-mistral-small32-native-tool-dedup-token-cost.json)
 
 **11 December · inspect the live Mistral follow-up and validate the next ledger append.** Replayed the published baseline exporter against the original report. Matched each initial request field except the router suffix, verified all six exact source returns on the wire and sampled the second live turn without a resource intervention. A read-only canonical validation accepted eight new rows. [Exact sources and measured resource window](../reports/2026-12-11-mistral-small32-router-hint-first-read-volume-window.json)
