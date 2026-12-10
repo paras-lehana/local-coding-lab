@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-11",
+  "scope": "First owned editor request verified against exact synthetic source bytes",
+  "state_at_capture": "live-agent-request",
+  "model": "lab-qwen4-35b-q4km-cpu-8k",
+  "context_slot_tokens": 8192,
+  "output_token_limit": 1024,
+  "reasoning_token_budget": 512,
+  "allowed_tools": [
+    "edit_existing_file",
+    "read_file"
+  ],
+  "readiness_sha256": "aa7afb842b22cfdd3cdfa9e505e22e8275fd2d13f6c7f7cb7325b821f5e60f47",
+  "verified_wire_request": {
+    "model": "lab-qwen4-35b-q4km-cpu-8k",
+    "request_sha256": "e74e2d794ceba0b22a93e6aca9ec44cbe5bc2d18fdd43b8b51dd04fcf5f39619",
+    "files": {
+      "src/config_loader.py": {
+        "expected_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+        "method": "exact-user-attachment",
+        "exact": true
+      },
+      ".claude/CLAUDE.md": {
+        "expected_sha256": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+        "method": "exact-user-attachment",
+        "exact": true
+      },
+      ".github/instructions/v2/python.md": {
+        "expected_sha256": "7b4732b85c206d8e555ab329dd1f4b8b39fdaf5774c8126868739711dadf11f5",
+        "method": "exact-user-attachment",
+        "exact": true
+      },
+      "docs/config-contract.md": {
+        "expected_sha256": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235",
+        "method": "exact-user-attachment",
+        "exact": true
+      }
+    },
+    "latest_user_index": 1,
+    "all_exact": true
+  },
+  "original_wire_validation_sha256": "126017f92c0fc2c8e8099ad2f5bd1c59cf3eaf0df3d8713b3b3c9a311c3cc538",
+  "attachment_observations": [
+    {
+      "attached_files": 1,
+      "polls": 2,
+      "observed_seconds": 0.2190000000045984,
+      "observation_sha256": "4bca167ffa76a377a3316e92d99f6b311afc364ad7c643af87c15916873d09a3"
+    },
+    {
+      "attached_files": 2,
+      "polls": 2,
+      "observed_seconds": 0.2180000000007567,
+      "observation_sha256": "c6c1b36247c2c0b765c384ab1fe3a60c0a833928cde4ad84ba4ae127c7c033a1"
+    },
+    {
+      "attached_files": 3,
+      "polls": 1,
+      "observed_seconds": 0.01600000000325963,
+      "observation_sha256": "0a1a85653f09fc7164cdc0e3c8be40f5512d996a7d41cfc8e6a61554399cf964"
+    },
+    {
+      "attached_files": 4,
+      "polls": 1,
+      "observed_seconds": 0.014999999999417923,
+      "observation_sha256": "de09b9e9dfb18e181cf1849c008be0b88abbb606050896942154ab55f50a6296"
+    }
+  ],
+  "owner_workspace_used": false,
+  "pending_in_this_snapshot": [
+    "model tool reply",
+    "tool-return source check",
+    "saved scoped edit",
+    "changed linked rule",
+    "isolated behavior grade"
+  ]
+}

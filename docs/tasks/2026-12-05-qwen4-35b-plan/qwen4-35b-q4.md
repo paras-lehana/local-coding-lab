@@ -1,5 +1,7 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**11 December · asynchronous attachment retry reached the backend.** Continue's four exact file selections completed after the owned composer waited for each insertion. All four source bodies, including the Python file and linked Python rule, matched in the serialized turn sent to the one-slot 8K CPU endpoint. The request carried the measured two-tool schema, 1,024 output tokens and a 512-token reasoning budget. This checkpoint verifies input delivery on the repaired route. The scoped tool return, saved edit, isolated grade and changed-rule reread are still in progress. [Initial wire and source proof](../../../reports/2026-12-11-qwen4-continue-async-attachments-initial-wire.json)
+
 **10 December · four-turn CPU history and changed rules.** A matched set of four one-slot, 8K CPU q8_0 runs held the exact 6,236-token input, weights, four CPU threads and 4 GiB working-set cap fixed. Four checkpoints at 1,024-token spacing retained a state at token 3,009, just before the changed rule at 3,027. The model read the remaining 3,227 tokens and returned the correct new rule. [Completed four-checkpoint run](../../../reports/2026-12-10-qwen4-multiturn-6236-cp4-spacing1024-closed.json)
 
 | Checkpoint count and minimum spacing | Cold | Exact repeat | Middle edit | Source omitted |
