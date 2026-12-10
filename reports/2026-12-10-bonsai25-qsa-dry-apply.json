@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-10",
+  "scope": "Patch checks on isolated subsets of six upstream existing paths. No patch applied and no binary compiled.",
+  "patch_sha256": "1a564f2030848f806f65f81fe57432b878241a20342c8dd46eb2b14abf8b4917",
+  "installed_stock_b13016_dry_exit_code": 1,
+  "prism_source_dry_checks": [
+    {
+      "prism_revision": "cefef7c9d1415814ef2d00ca721ee1b8a6984d55",
+      "checked_files": [
+        {
+          "path": "ggml/src/ggml-cuda/fattn.cu",
+          "base_blob_sha1": "6d46cdcec4de3310cfac3db56f05a455b717bf8a",
+          "patch_metadata_prefix": "4ae6d94",
+          "matches_origin_prefix": false
+        },
+        {
+          "path": "src/llama-model.cpp",
+          "base_blob_sha1": "756442fde1f4d58b670c9ece1f2eb1b501095330",
+          "patch_metadata_prefix": "fb0213e",
+          "matches_origin_prefix": false
+        },
+        {
+          "path": "src/llama-model.h",
+          "base_blob_sha1": "c09fd10e2bd7ec410370ef5221a8eec9c870bd7c",
+          "patch_metadata_prefix": "c09fd10",
+          "matches_origin_prefix": true
+        },
+        {
+          "path": "src/models/models.h",
+          "base_blob_sha1": "ca8ca17213c45204759b8812402371fbc0f8f10e",
+          "patch_metadata_prefix": "ca8ca17",
+          "matches_origin_prefix": true
+        },
+        {
+          "path": "src/models/qwen35.cpp",
+          "base_blob_sha1": "1701e40d24acfaff4921e8d156caa71cd688791c",
+          "patch_metadata_prefix": "4d6b025",
+          "matches_origin_prefix": false
+        },
+        {
+          "path": "tools/CMakeLists.txt",
+          "base_blob_sha1": "bb6604c022015fd1cbc48f2326ee460762ab9d7f",
+          "patch_metadata_prefix": "bb6604c",
+          "matches_origin_prefix": true
+        }
+      ],
+      "dry_apply_exit_code": 0,
+      "non_applicable_hunks": []
+    },
+    {
+      "prism_revision": "ba8becbe83fc7026ead9775f9f9696b576f64417",
+      "checked_files": [
+        {
+          "path": "ggml/src/ggml-cuda/fattn.cu",
+          "base_blob_sha1": "d448736aeb1d4eaaa466449963c63d566e5b51e8",
+          "patch_metadata_prefix": "4ae6d94",
+          "matches_origin_prefix": false
+        },
+        {
+          "path": "src/llama-model.cpp",
+          "base_blob_sha1": "4853d1835b70d0d25e522a41015209e945017652",
+          "patch_metadata_prefix": "fb0213e",
+          "matches_origin_prefix": false
+        },
+        {
+          "path": "src/llama-model.h",
+          "base_blob_sha1": "c09fd10e2bd7ec410370ef5221a8eec9c870bd7c",
+          "patch_metadata_prefix": "c09fd10",
+          "matches_origin_prefix": true
+        },
+        {
+          "path": "src/models/models.h",
+          "base_blob_sha1": "ca8ca17213c45204759b8812402371fbc0f8f10e",
+          "patch_metadata_prefix": "ca8ca17",
+          "matches_origin_prefix": true
+        },
+        {
+          "path": "src/models/qwen35.cpp",
+          "base_blob_sha1": "4d6b0258eaf7186dabf0648bc4c8182c89ddc257",
+          "patch_metadata_prefix": "4d6b025",
+          "matches_origin_prefix": true
+        },
+        {
+          "path": "tools/CMakeLists.txt",
+          "base_blob_sha1": "bb6604c022015fd1cbc48f2326ee460762ab9d7f",
+          "patch_metadata_prefix": "bb6604c",
+          "matches_origin_prefix": true
+        }
+      ],
+      "dry_apply_exit_code": 0,
+      "non_applicable_hunks": []
+    }
+  ]
+}

@@ -6,7 +6,7 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
-| 2026-12-10 | Active run order, December research and rankings | 48 of 58 observed checkpoints and 1,501 configurations. Current work covers post-restart CPU qualification, unfinished frozen code and editor checks, and portable Inkling Mini. | [Current status and run order](2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md) |
+| 2026-12-10 | Active run order, December research and rankings | 48 of 58 observed checkpoints and 1,515 configurations. Current work covers compact memory checks, unfinished coding and editor cases, and portable Inkling Mini. | [Current status and run order](2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md) |
 | 2026-12-10 | Magistral Small 1.2 UD-IQ2_XXS M40 | Exact greeting and incorrect translated Hindi path. Native cap 128 on the closed CPU Job. | [Model record](../model-research/2026-12-10/magistral-small12-iq2.md) |
 | 2026-12-10 | Mistral Small 3.2 UD-IQ2_XXS M39 | Both exact literals passed. The default system prompt contributes most of the delay. | [Model record](../model-research/2026-12-10/mistral-small32-iq2.md) |
 | 2026-12-10 | Sarvam-M IQ2_XS M24 | Thinking off passed both raw literals. The publisher suffix recovered both thinking-on replies. | [Model record](../model-research/2026-12-10/sarvam-m.md) |

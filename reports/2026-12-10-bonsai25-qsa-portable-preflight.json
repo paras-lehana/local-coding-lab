@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-10",
+  "scope": "Read-only QSA derivative source routes and disk fit; no engine build, full weight or model output",
+  "source_url": "https://huggingface.co/sahenjp/Ternary-Bonsai-2.5-27B-QSA-GGUF/resolve/9c2690fcfd5dc0b1b7aec70da6f2f7cf2f29d247/README.md",
+  "immutable_revision": "9c2690fcfd5dc0b1b7aec70da6f2f7cf2f29d247",
+  "patch": {
+    "url": "https://huggingface.co/sahenjp/Ternary-Bonsai-2.5-27B-QSA-GGUF/resolve/9c2690fcfd5dc0b1b7aec70da6f2f7cf2f29d247/patches/bonsai-qsa-engine.patch",
+    "sha256": "1a564f2030848f806f65f81fe57432b878241a20342c8dd46eb2b14abf8b4917",
+    "bytes": 71310,
+    "changed_file_paths": [
+      "ggml/src/ggml-cuda/fattn.cu",
+      "ggml/src/ggml-cuda/qsa-attn-kernels.cuh",
+      "ggml/src/ggml-cuda/qsa-attn.cu",
+      "ggml/src/ggml-cuda/qsa-attn.cuh",
+      "src/llama-model.cpp",
+      "src/llama-model.h",
+      "src/models/models.h",
+      "src/models/qwen35.cpp",
+      "tools/CMakeLists.txt",
+      "tools/qsa-capture/CMakeLists.txt",
+      "tools/qsa-capture/qsa-capture.cpp"
+    ],
+    "mentions_dense_switch": true,
+    "mentions_qsa_attention": true
+  },
+  "artifacts": [
+    {
+      "filename": "Ternary-Bonsai-2.5-27B-PQ2_0-QSA-bonsai-v1-mtp.gguf",
+      "bytes": 7702084320,
+      "sha256": "d0e214fee5566ea68f68b8b3bca7035f2e922047c92fa683fdb0b1ec8b1880cc",
+      "reserve_and_weight_bytes": 21123857120,
+      "installer_url": "https://huggingface.co/sahenjp/Ternary-Bonsai-2.5-27B-QSA-GGUF/resolve/9c2690fcfd5dc0b1b7aec70da6f2f7cf2f29d247/Ternary-Bonsai-2.5-27B-PQ2_0-QSA-bonsai-v1-mtp.gguf"
+    },
+    {
+      "filename": "Ternary-Bonsai-2.5-27B-PQ2_0-QSA-bonsai-v1.gguf",
+      "bytes": 7463100192,
+      "sha256": "bc021efb880546786134fbfa4bf75ceb6509f42ed5b1b93b62d7e5d75f0d7775",
+      "reserve_and_weight_bytes": 20884872992,
+      "installer_url": "https://huggingface.co/sahenjp/Ternary-Bonsai-2.5-27B-QSA-GGUF/resolve/9c2690fcfd5dc0b1b7aec70da6f2f7cf2f29d247/Ternary-Bonsai-2.5-27B-PQ2_0-QSA-bonsai-v1.gguf"
+    },
+    {
+      "filename": "Ternary-Bonsai-2.5-27B-PTQ1_0-QSA-bonsai-v1-mtp.gguf",
+      "bytes": 6442564320,
+      "sha256": "c800d52b78c1eeda904ca8a7b25e2f31c4f51733b60dd306db672773f12b7b68",
+      "reserve_and_weight_bytes": 19864337120,
+      "installer_url": "https://huggingface.co/sahenjp/Ternary-Bonsai-2.5-27B-QSA-GGUF/resolve/9c2690fcfd5dc0b1b7aec70da6f2f7cf2f29d247/Ternary-Bonsai-2.5-27B-PTQ1_0-QSA-bonsai-v1-mtp.gguf"
+    },
+    {
+      "filename": "Ternary-Bonsai-2.5-27B-PTQ1_0-QSA-bonsai-v1.gguf",
+      "bytes": 6203580192,
+      "sha256": "6923c9dba58d9d6f539d9460185bb068bd495797daf0b72a9e1861416bce249d",
+      "reserve_and_weight_bytes": 19625352992,
+      "installer_url": "https://huggingface.co/sahenjp/Ternary-Bonsai-2.5-27B-QSA-GGUF/resolve/9c2690fcfd5dc0b1b7aec70da6f2f7cf2f29d247/Ternary-Bonsai-2.5-27B-PTQ1_0-QSA-bonsai-v1.gguf"
+    },
+    {
+      "filename": "Ternary-Bonsai-2.5-27B-Q2_0-QSA-bonsai-v1-mtp.gguf",
+      "bytes": 8121924320,
+      "sha256": "8d95dee3ffd3a7699ad3a39937b96bcf3d5a47b2bb3be1c1119db75efaaed499",
+      "reserve_and_weight_bytes": 21543697120,
+      "installer_url": "https://huggingface.co/sahenjp/Ternary-Bonsai-2.5-27B-QSA-GGUF/resolve/9c2690fcfd5dc0b1b7aec70da6f2f7cf2f29d247/Ternary-Bonsai-2.5-27B-Q2_0-QSA-bonsai-v1-mtp.gguf"
+    },
+    {
+      "filename": "Ternary-Bonsai-2.5-27B-Q2_0-QSA-bonsai-v1.gguf",
+      "bytes": 7882940192,
+      "sha256": "d908d737ddaed26c5609521924fec2ae5a7382fb1e097c566db9780ffa2f8342",
+      "reserve_and_weight_bytes": 21304712992,
+      "installer_url": "https://huggingface.co/sahenjp/Ternary-Bonsai-2.5-27B-QSA-GGUF/resolve/9c2690fcfd5dc0b1b7aec70da6f2f7cf2f29d247/Ternary-Bonsai-2.5-27B-Q2_0-QSA-bonsai-v1.gguf"
+    }
+  ],
+  "available_E_bytes_before_current_transfer_finished": 17907638272
+}

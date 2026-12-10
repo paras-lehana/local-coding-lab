@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · publish fourteen recovery and coding rows.** The exact Param2 controls, three graded Qwen3 code answers, TypeScript stop, CPU witness and Flint preload refusal now have individual settings rows. All 1,353 previous seals remain intact. The Bonsai sparse-attention source passes a dry check on two Prism revisions and needs a matched recall run. The smaller resident Inkling and Flint lanes, missing Qwen3 TypeScript and cap-256 file tests, and Mistral system-prompt controls are queued behind the current transfer. [Current matrix](experiment-matrix.md) · [Bonsai evidence](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md)
+
 **10 December · grade the three closed Qwen3-14B code responses and rotate exact weights.** The existing isolated evaluator ran all 69 checks across three completed answers. Eleven checks passed, and zero whole tasks passed. TypeScript never returned a gradeable response. Param2 Q2 and Param-1-7B Q2 passed full hash and pinned restore checks and were individually removed for the first Inkling Mini transfer. [Qwen3 code grades](../reports/2026-12-10-qwen3-14b-iq3-frozen-prefix-isolated.json) · [Rotation evidence](../reports/2026-12-10-inkling-exact-rotation-and-flint-admission.json)
 
 The lab's `AGENTS.md` now points to the current incident and CPU witness and records the completed-reply checks for interrupted cohorts. The Windows Claude and Codex adapters already route into the project instructions. [Project instructions](../AGENTS.md)
