@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · refresh the project handoff.** The project Claude guide now points at the front of the shared task index, which links the live plan and the Qwen4, LFM3 and Bolt model records. The Windows Claude and Codex adapters already load project guidance. The roster check verified 36 public reports supporting 41 checkpoint identities. [Task index](tasks/README.md) · [Checklist and evidence rules](model-reporting.md)
+
 **10 December · distinguish grammatical JSON from a sourced answer.** Both LFM3 JSON replays completed by echoing an earlier file response. The normal final-only arms exhausted 1,024 tokens. The two CPU runtime package version checks also passed with verified manifests. [Matched LFM3 replay](../reports/2026-12-10-lfm3-final-only-vs-json-object.json) · [Windows CPU package checks](../reports/2026-12-10-windows-cpu-runtime-version-pair.json)
 
 **10 December · seal the checkpoint matrix and distinguish UI readiness from backend memory.** Added 17 rows to preserve all native context cases plus the first pre-load refusal. The newer owned Continue test exposed its correct composer and model but had **8.66 GiB** available RAM at backend start. It closed before submitting an edit. The separate PLE runtime deferred at **9.82 GiB**. [All configuration rows](../reports/2026-12-10-experiment-tables-qwen4-multiturn-v1/index.md) · [Exact editor and runtime admissions](../reports/2026-12-10-qwen4-continue-composer-ready-and-ple-admission.json)
