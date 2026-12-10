@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · bind Granite's 4K follow-up to the frozen shared rubric.** Verified the exact three fixture hashes and kept the queue conditional on the first 2K native qualification. [Granite source-test plan](model-research/2026-12-10/context-architecture-backfills.md#granite-40-h-small)
+
 **11 December · verify the finished Devstral repeat and pass the Granite transfer gate.** Preserved the exact streamed final and separate grade disposition. Verified the one downloadable archive and retained all seven installed components. Queued a matched no-thinking control and an idle-only preview cleanup. [Workflow result](../reports/2026-12-11-devstral-iq2-cpu-4p5-files-closed.json) · [Storage recovery](../reports/2026-12-11-verified-runtime-archive-space-recovery.json)
 
 **11 December · measure exact matched final-turn disk activity.** Compared the requests after normalizing only tool-call IDs, confirmed all six sources and matched native tokens, and measured a second progressing decode window under the larger resident ceiling. [Counter comparison](../reports/2026-12-11-devstral-matched-final-residency-volume.json)
