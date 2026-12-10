@@ -1,5 +1,7 @@
 # Low-bit Devstral, Mistral Small and Magistral on the RTX 3080
 
+**10 December · Devstral transfer started.** The compact CPU admission can use a 4.5 GiB working-set ceiling and requires four GiB of host headroom beyond the selected ceiling and 12 GiB available commit. Exact-file rotation reclaimed **6.81 GB** from two rebuildable Flash caches and the older Gemma 3 4B and Qwen3 1.7B weights. Free disk reached **20.27 GB**, above the **20.17 GB** transfer requirement. The first native greeting and six-file test follow the full hash verification. [Rotation, hashes and restore information](../../../reports/2026-12-10-devstral-compact-storage-rotation-and-capacity.json)
+
 Each pinned text file takes **6.29 GiB**, with 40 layers and the same attention geometry. These three community UD-IQ2_XXS conversions offer a comparison of coding-tool fine-tuning, general instructions and reasoning at a similar disk footprint. A later Q4 comparison will show how much each result changes with precision. [Exact GGUF headers and hashes](../../../reports/2026-12-10-mistral-low-quant-gguf-preflight.json)
 
 | Run order | Publisher purpose | Local experiment |
