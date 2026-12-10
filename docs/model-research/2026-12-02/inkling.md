@@ -1,5 +1,11 @@
 # Inkling 2: requested Small and separate Mini
 
+## 10 December · actual linked instructions at 4K
+
+The three-pass UD-IQ2_XXS CPU profile retained `minimal` effort and the 1.5 GiB resident ceiling. It opened `AGENTS.md` first and read all six exact files in three tool turns, including the Copilot and Claude instructions. The runner verified all six returned bodies in the last request. Its native prompt contained **1,789 tokens**, comfortably within the 4,096-token slot. After **1,200.06 s** the worker reached its deadline with **1,848 reasoning characters and zero visible answer characters** on the last turn. It received no completion marker and earned no facts or citation grade. [Closed native trace and frozen source hashes](../../../reports/2026-12-10-inkling-iq2-cpu4k-real-linked-files.json)
+
+The 4K slot allocated **328 MiB f16 KV** and **3.66 MiB recurrent state**. The 2K allocation was 264 MiB plus the same recurrent state. The extra capacity increased only the global attention arena in this pair. Available Windows RAM stayed above **3.56 GiB** and the monitored event history matched after cleanup. This condition demonstrates file discovery and successful delivery. A concise final-only replay or finite native reasoning budget, if supported, would distinguish slow traversal from overlong reasoning before considering wider context or higher effort.
+
 ## 10 December · first measured Mini responses
 
 Inkling Mini became the **49th** response-observed checkpoint. The exact portable UD-IQ2_XXS answered both literals at its released three-pass setting with `minimal` effort. The b13016 CPU server used one 2K f16 slot, four threads, no-prefetch mmap, no GPU compute and no speculative drafter. The last pre-load sample had **5.88 GiB available RAM** and **25.68 GiB available commit**. At a **1.5 GiB** resident ceiling it loaded in **5.78 s** and available RAM stayed above **3.46 GiB**. The owned Job closed with unchanged monitored history. [Exact measured settings and replies](../../../reports/2026-12-10-inkling-cpu2k-low-post-watchdog-native.json)
@@ -10,6 +16,8 @@ Inkling Mini became the **49th** response-observed checkpoint. The exact portabl
 | Hindi `logs/आज.txt` | 45 / 117 | 107.38 s | 112.56 s | 1.15 tok/s | Yes |
 
 Native allocation matched the f16 projection exactly, **64 MiB global attention plus 200 MiB sliding attention**, and measured **3.66 MiB** of recurrent state. The model mapped about **8,081.68 MiB** of weight data and kept about **1.50 GiB** in its whole-process working set at peak. Mapped address space and physical residency measure different things. The server's live `minimal`, `high` and `xhigh` prompt hashes differ, and the configured default follows `minimal`. Only the minimal arm generated during this test. The next queued native comparisons use the real six-file fixture at 4K and the same 2K short requests at high and xhigh. Treat the two exact literals as qualification. Code correctness, fresh rules, long retained history and normal editor use remain open.
+
+The paired **high** run preserved the complete request bodies, 2K slot, f16 KV and 1.5 GiB resident ceiling. Both literals remained exact. The greeting took **48.11 s** with **52 generated tokens** versus **33.05 s** and **31** at minimal. The Hindi path took **156.30 s** with **169 tokens** versus **112.56 s** and **117**. High improved neither of these two already-correct answers and raised both turn times. Use a harder paired prompt to measure any accuracy benefit. [Exact high-effort trace](../../../reports/2026-12-10-inkling-iq2-cpu2k-actual-high.json)
 
 **10 December · full portable weight verified.** The exact **8,486,237,632-byte UD-IQ2_XXS** file passed SHA-256. The initial 3.5 GiB resident profile waited for 7.5 GiB available Windows RAM, with about **5.2 GiB** during the first admission samples. The same artifact and prompts follow in the smaller-residency queue. This completes transfer and leaves local response, coding and context scores open. [Exact verified transfer](../../../reports/2026-12-10-inkling-mini-iq2-weight-verified.json)
 
@@ -91,10 +99,11 @@ Qualify Mini IQ4_NL at 8K with low/high reasoning controls and a separate bare g
 | Candidate or capability | Status |
 |---|---|
 | Small / Mini artifact identities | Verified metadata |
-| Local runtime loading, memory and latency | Not tried |
+| Mini local runtime loading, memory and latency | Portable IQ2_XXS CPU at 2K and 4K measured |
 | Small resident fit | Rejected by artifact size estimate, not an attempted OOM |
 | Small SSD-backed usability | Unverified; not tried |
-| Mini coding, files, Hindi and vision | Not tried |
+| Mini repository tools and Hindi | Six exact links read at 4K with no visible final before the deadline. Exact Hindi literal passed at 2K. |
+| Mini executable coding and vision | Pending |
 | Native image generation | Not applicable; these releases generate text |
 
-No quality ranking, speedup or promotion is established.
+The recorded CPU profile has a qualification score for short requests. A complete linked-instruction answer and deployment recommendation remain open.

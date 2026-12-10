@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · grade the Inkling delivery separately from the final answer.** All six source bodies reached the fourth request. The model spent the remainder of the 1,200 s allowance in its reasoning channel with no visible answer. The 4K CPU slot reserved 328 MiB f16 KV and kept the 1.5 GiB residency ceiling. The serial comparison advances to high and xhigh literals, the intact Flint file workflow and the compact Mistral system variants. [Native stream summary](../reports/2026-12-10-inkling-iq2-cpu4k-real-linked-files.json)
+
 **10 December · reach 50 response-observed checkpoints.** The compact intact Flint 1.1 Job returned both exact literals and closed with unchanged monitored events. It used 2 GiB resident and a verified 128-token reasoning cap. Eight tracked checkpoints still await a first response, and the earlier models' open test settings remain in the matrix. [Flint 1.1 record](model-research/2026-12-10/flint11-reap50-and-intact.md) · [Checkpoint catalog](../catalog/model-identities.json)
 
 **10 December · the 49th checkpoint qualifies.** Exact portable Inkling Mini passes both minimal-effort literals with 1.5 GiB resident. Native allocation matched the projected 264 MiB CPU f16 attention payload. Higher-effort renders differ on the running server. The follow-up queues real six-file retrieval at 4K and separate short high and xhigh conditions. Flint intact is in the next live guarded CPU scope. [Inkling record](model-research/2026-12-02/inkling.md)
