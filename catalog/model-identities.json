@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 47,
+  "declared_observed_identity_count": 48,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1661,7 +1661,29 @@
       "checklist_complete": false,
       "checklist_reference": "docs/model-research/2026-12-10/mistral-small32-iq2.md",
       "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "mistralai/Magistral-Small-2509",
+      "display_name": "Magistral Small 1.2 24B 2509 UD-IQ2_XXS",
+      "stage": "response_observed",
+      "artifact_sha256": "cc615e9c7b3b4328d102b4e17a71ebb99b221786274a6a93c0ba32438ae14c6f",
+      "evidence_reference": "reports/2026-12-10-magistral-small12-iq2-cpu2k-compact.json",
+      "evidence_sha256": "c0d4aaffb393c375e303e369d8d9ee0b06948d77842d53a96cccf53c20722d81",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Two completed native responses in the owned CPU 2K f16 scope with separated reasoning and active cap 128. One raw literal exact.",
+      "source": {
+        "repo": "mistralai/Magistral-Small-2509",
+        "revision": "a31cc96ab10cf19bc42c628fedf1e359e0853c49",
+        "url": "https://huggingface.co/mistralai/Magistral-Small-2509/tree/a31cc96ab10cf19bc42c628fedf1e359e0853c49",
+        "license": "apache-2.0",
+        "architecture": "mistral3",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "model_report": "docs/model-research/2026-12-10/magistral-small12-iq2.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-10/magistral-small12-iq2.md",
+      "checklist_status": "incomplete"
     }
   ],
-  "public_report_pins_reviewed_utc": "2026-12-10T05:57:01Z"
+  "public_report_pins_reviewed_utc": "2026-12-10T06:05:30Z"
 }

@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · the same two Mistral literals with native default system text.** Closed both 2K CPU Jobs. Retained prefill, first visible token latency, sampler, literal scores and Magistral's explicit reasoning budget. The next controlled variant adds an identical short system message with the original user payload and runtime settings preserved. [Mistral Small results](model-research/2026-12-10/mistral-small32-iq2.md) · [Magistral results](model-research/2026-12-10/magistral-small12-iq2.md)
+
 **10 December · Sarvam-M first paired control.** Used frozen English `READY` and Hindi `logs/आज.txt` literal checks with two explicit thinking conditions, temperature 0 and seed 73. The four original attempts preserve exact-visible and publisher-suffix results separately. The next model scope uses its own paired prompts and receipt. [Public aggregate](../reports/2026-12-10-sarvam-m-iq2-cpu4k-first.json)
 
 **10 December · keep verified transfers and actual model quality distinct.** Both Flint headers match through the selected template and runtime fields while retaining different expert counts. Intact IQ2 is verified on disk and needs the compact CPU retry. The REAP50 transfer and Qwen3's matched cap-256 lane deferred. LFM3 QAD started the next native replay in its original 8K slot. [Readiness and model ranking](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)

@@ -1983,8 +1983,8 @@
       "roster_id": "M40",
       "trained_checkpoint_id": "mistralai/Magistral-Small-2509",
       "name": "Magistral-Small-2509 24B",
-      "status": "not-tried",
-      "stage": "artifact_verified",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "mistralai/Magistral-Small-2509",
         "revision": "a31cc96ab10cf19bc42c628fedf1e359e0853c49",
@@ -2008,25 +2008,25 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "medium-conditional",
-      "runtime_gate": "Verified IQ2_XXS transfer. First 2K CPU scope deferred before native load at 7.01 GiB RAM, against 8.0 GiB. A 3.5 GiB ceiling retry is queued.",
+      "runtime_gate": "Exact IQ2_XXS 2K CPU at 3.5 GiB resident and active native cap 128. Both replies completed and separated reasoning from visible output. One of two literals was exact.",
       "test_question": "Reasoning-focused dense24B versus Devstral coder24B with matched memory",
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "Community IQ2_XXS full SHA-256 verified; source revision and higher quant pins remain separate.",
-        "native_response": "not-tried",
+        "native_response": "English exact in 98.00 s. Hindi translated the path in 401.72 s.",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
-        "model_specific_usp": "partial-or-not-tried",
+        "long_context": "320 MiB f16 K/V at 2K. Occupied context and higher context remain open.",
+        "useful_precision_and_settings": "Four threads and 3.5 GiB cap. Reasoning budget activated twice. Matched explicit system, other budgets and higher quant pending.",
+        "model_specific_usp": "Actually separated reasoning and final. First visible Hindi final after 390.83 s. Vision and source tools pending.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": "docs/model-research/2026-12-10/mistral-family-low-bit.md",
-      "evidence_reference": "reports/2026-12-10-magistral-small12-iq2-cpu2k-preload.json",
-      "staged_artifact": {
+      "model_report": "docs/model-research/2026-12-10/magistral-small12-iq2.md",
+      "evidence_reference": "reports/2026-12-10-magistral-small12-iq2-cpu2k-compact.json",
+      "tested_artifact": {
         "repo": "unsloth/Magistral-Small-2509-GGUF",
         "revision": "77fe877ee8e44eadf97235a1ad77471678eed310",
         "files": [

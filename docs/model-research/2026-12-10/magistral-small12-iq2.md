@@ -1,0 +1,19 @@
+# Magistral Small 1.2 24B 2509 · UD-IQ2_XXS
+
+Magistral Small is Mistral's reasoning-tuned member of the dense 24B comparison. Its pinned template encodes `[THINK]` and `[/THINK]`. This trial tests the native reasoning budget and the separation of deliberation from the final answer. The model's vision and agentic behavior have independent checks. [Publisher](https://huggingface.co/mistralai/Magistral-Small-2509) · [Matched family](mistral-family-low-bit.md)
+
+The verified **6.29 GiB** GGUF first deferred at **7.01 GiB** available system RAM against **8 GiB** required. The compact b13016 retry used four CPU generation and batch threads, a 2K slot, f16 K/V (**320 MiB**), mmap without initial prefetch, no GPU and a **3.5 GiB** peak working-set ceiling. It became ready in **7.03 s** and minimum available host RAM was **8.42 GiB**. Both replies stopped normally and the owned Job closed with identical monitored events. [Preload deferral](../../../reports/2026-12-10-magistral-small12-iq2-cpu2k-preload.json) · [Exact native settings and measurements](../../../reports/2026-12-10-magistral-small12-iq2-cpu2k-compact.json)
+
+| Default-system input with native reasoning budget 128 | Input | First visible final | Total | Output | Exact |
+|---|---:|---:|---:|---:|---|
+| English `READY` | 124 tokens | 92.36 s | 98.00 s | 27 tokens | Yes |
+| Hindi `logs/आज.txt` | 145 tokens | 390.83 s | 401.72 s | 135 tokens | No |
+
+The Hindi reply translated the required path to `logs/today.txt`. The server activated the 128-token budget for both requests and forced the thought-closing sequence on the Hindi turn. Separate reasoning text was present in both requests. Sampling was greedy with seed 73 and 192 total output tokens. Hindi prefill was only **30.60 s** of the **401.72 s** run. The most useful contrast with Mistral Small is that a shorter embedded prompt still gave a much slower Hindi final when the model chose to deliberate. The model scored **1/2** on raw literal accuracy. [Mistral Small matched CPU setup](mistral-small32-iq2.md)
+
+| Remaining check | Planned control |
+|---|---|
+| System text and reasoning | Compare the same two literals with a short explicit system message and retain cap 128. Then compare lower, default and higher native budgets on the six-file and held-out code tasks. Record first visible output separately from the first reasoning event. |
+| Tools and changed instructions | Exercise the native Mistral messages with one real file call per turn. Grade the six exact source deliveries, facts, grounded citations, facts from an updated file and abstention. |
+| Coding, editor and precision | Run the frozen shared code suite and verify the saved edit from the dedicated VS Code workbench. Repeat the best two settings with Q4 after sufficient disk admission. |
+| Vision and occupied context | Establish the pinned projector with the shared screenshot and omitted-image controls. Measure context reservations and actual recall at larger slot sizes. |
