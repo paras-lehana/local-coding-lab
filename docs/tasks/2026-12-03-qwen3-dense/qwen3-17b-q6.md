@@ -1,5 +1,7 @@
 # Qwen3-1.7B Q6: fast dense control, weak thinking-off coding
 
+**10 December storage disposition.** Retired the exact tested Q6_K GGUF for the Devstral transfer after verifying the local full hash and the pinned GGUF restore endpoint. The recorded scores and outstanding higher-precision and editor work remain in this report. [Exact storage and recovery receipt](../../../reports/2026-12-10-devstral-compact-storage-rotation-and-capacity.json)
+
 4December2026IST, actual stopped baseline. This checkpoint now establishes the
 19th inference-observed trained identity, not a completed expanded checklist.
 The thinkingOFF baseline completes all12 tasks and passes0/12. NativeON,

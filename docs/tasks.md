@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · seal LFM3 final-answer and sampler controls.** Preserved the four archive replays, six code requests and the two latest Qwen4 capacity checks. Added the exact retirement statuses for Gemma 4B QAT and Qwen3 1.7B Q6. The canonical ledger has 1,457 configurations and 1,309 sealed attempts. [All comparisons and CSVs](../reports/2026-12-10-experiment-tables-lfm3-final-controls-v1/index.md)
+
 **10 December · finish the publisher-sampler comparison and open Devstral storage.** LFM3 delivered one strict two-file shape with both strings parseable. The invoice still references unbound `Decimal`. All other cases reached the output ceiling. Compact Qwen4 prefill and editor admissions deferred with apps open. Rotated the four reviewed inactive files with exact recovery pins, opening enough space for the Devstral IQ2_XXS transfer. [Six exact requests](../reports/2026-12-10-lfm3-publisher-sampling-capped-reasoning.json) · [Rotation and resource handoffs](../reports/2026-12-10-devstral-compact-storage-rotation-and-capacity.json)
 
 **10 December · refresh the project handoff.** The project Claude guide now points at the front of the shared task index, which links the live plan and the Qwen4, LFM3 and Bolt model records. The Windows Claude and Codex adapters already load project guidance. The roster check verified 36 public reports supporting 41 checkpoint identities. [Task index](tasks/README.md) · [Checklist and evidence rules](model-reporting.md)
