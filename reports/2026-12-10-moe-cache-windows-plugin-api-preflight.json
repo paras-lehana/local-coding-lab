@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-10",
+  "release": "https://github.com/IbrahimSiddiqui007/moe-cache/releases/tag/v0.3.9.2",
+  "publisher_zip_full_sha256_reference": "2a199f09ede6b55c60c8eafe435ef8fb7920645f9502e5ed1d78e049f29a4272",
+  "package_central_directory_sha256": "11de6cbaf5077e94071da20e17e3d3d173ec5a3b4675eb95d509d98b646da3a3",
+  "source_revision": "cc1ff1edef63930fdd7c758d85db2eee2515a74f",
+  "launcher_from_zip_sha256": "07e6a2dfd0293dadbfd295e0348ec550e9c3421e6ab12549e3fe54dad6d71d9c",
+  "launcher_normalized_sha256": "07e6a2dfd0293dadbfd295e0348ec550e9c3421e6ab12549e3fe54dad6d71d9c",
+  "ggml_base_sha256": "d48c7d5b14bc9fb3b56ab07a428c753789f04c694d2a3507f97216917e5f532d",
+  "ggml_anchored_versions": [],
+  "unmodified_parser": {
+    "anchored_fixture": {
+      "api": "4",
+      "error": null
+    },
+    "unanchored_fixture": {
+      "api": "3",
+      "error": null
+    },
+    "unknown_fixture": {
+      "api": null,
+      "error": null
+    },
+    "packaged_dll": {
+      "api": "4",
+      "error": null
+    }
+  },
+  "matching_plugin": {
+    "name": "ggml-moe-cache-api4.dll",
+    "sha256": "833f18efd44a86a6707ca1eb79eb2be44681712251c453607d9f62f8c605deef",
+    "binary_api_marker": "4",
+    "static_pe_imports": {
+      "normal": [
+        "ggml-base.dll",
+        "ggml.dll",
+        "kernel32.dll",
+        "msvcrt.dll"
+      ],
+      "delay": []
+    }
+  },
+  "package_installed": false,
+  "package_executed": false,
+  "native_module_loaded": false,
+  "inference_attempted": false,
+  "interpretation": "The release's packaged source matches the pinned Git source. Its unmodified version parser and the plugin's independent API marker agree. Validate the full release archive and native module load before comparing inference. Only three inspected ZIP members were transferred.",
+  "ggml_null_delimited_version_strings": [
+    "1.1.1"
+  ],
+  "static_import_scope": "Parsed normal and delay imports from independently hash-checked member bytes. The plugin has no static Vulkan or CUDA imports. Runtime-loaded modules and device selection remain unmeasured."
+}
