@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-10",
+  "scope": "Read-only sizes, source references and two bounded GGUF restore checks.",
+  "target": "Devstral-Small-2507-UD-IQ2_XXS.gguf",
+  "required_disk_bytes": 20172684512,
+  "free_snapshot_bytes": 13399236608,
+  "gap_bytes": 6773447904,
+  "candidates": [
+    {
+      "relative_install_path": "Strata-data/strata-v0.1.45-windows-x64.zip",
+      "file_bytes": 165243142,
+      "last_write_ns": 1792262524147457300,
+      "kind": "reacquirable-official-release-cache",
+      "restore_url": "https://github.com/Niko1221/Strata/releases/download/v0.1.45/strata-windows-x64.zip",
+      "full_sha256_expected": "a1d4cafb8319c253f3010ff118dbd5ed07c232056b939ac7735819559f3b859e",
+      "release": "https://github.com/Niko1221/Strata/releases/tag/v0.1.45"
+    },
+    {
+      "relative_install_path": "Strata-data/packs/flash-next-iq3/dense.bin",
+      "file_bytes": 1538035200,
+      "last_write_ns": 1792275544882406200,
+      "kind": "regenerable-converted-model-cache",
+      "previous_full_dense_hash_available": false,
+      "previous_model_report": "reports/2026-10-18-strata-flash.json",
+      "previous_model_report_sha256": "50f7396e5848aaf9f85c95ebac1aadf3e7e118f289349a72b927cfbda539e197",
+      "raw_model_restore": {
+        "repo": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
+        "revision": "ed59f92082b1e93c0e96d60a8b11aab089b52f09",
+        "files": [
+          {
+            "file": "IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+            "bytes": 47039860096,
+            "sha256": "219ea929900dfa9ef091f3aa473fdba6874b65fcb36526d7d851ac9e95856d15"
+          },
+          {
+            "file": "IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00002-of-00002.gguf",
+            "bytes": 28800138432,
+            "sha256": "316b46f3a2dbd68c900f43136ab9449f9dcc3725dfd8c794847c204bc161e113"
+          }
+        ]
+      },
+      "packer_revision": "477ac13cbe8e582c20484871ce459d20d82df09d",
+      "packer_sha256": "21b73cdb06031d2fe65bd87ebcd1ccfd8c40ac15cdb1c54d6dbe84d233c8049b",
+      "packer_args": [
+        "--gguf",
+        "<first pinned Flash IQ3 GGUF>",
+        "--out",
+        "<fresh path>"
+      ]
+    },
+    {
+      "relative_install_path": "Strata-data/packs/flash-next-q2-20261027/dense.bin",
+      "file_bytes": 1485606400,
+      "last_write_ns": 1793720434141649800,
+      "kind": "regenerable-converted-model-cache",
+      "full_sha256_expected": "a43d7d0b69525335f4b000d5197a1d3aefcd3c0014fc3e12b3455e0a5d827ba2",
+      "pack_restore_recipe": "reports/2026-11-03-flash-next-q2-pack.json",
+      "pack_restore_recipe_sha256": "d5da39f01873f916cad3934c8a9714a1a8afc6b22b27f8ae69fce186aed713a9",
+      "raw_q2_shard_kept": true
+    },
+    {
+      "relative_install_path": "models/google_gemma-3-4b-it-qat-Q4_0.gguf",
+      "file_bytes": 2370065824,
+      "last_write_ns": 1796460546495263800,
+      "kind": "older-gguf-with-published-results",
+      "full_sha256_expected": "0231e2cba887f4c7834c39b34251e26b2eebbb71dfac0f7e6e2b2c2531c1a583",
+      "restore_url": "https://huggingface.co/bartowski/google_gemma-3-4b-it-qat-GGUF/resolve/0e3202d4c2315e5d2796d83c476e0961e4680513/google_gemma-3-4b-it-qat-Q4_0.gguf",
+      "restore_prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+      "prior_receipt": "reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-multi-file.json",
+      "prior_receipt_sha256": "f8418081eb9410c1138f34d3dc879e1a2f9b6524a685a18331240c9e19968bf1",
+      "model_report": "docs/tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md",
+      "deferred_retest": "Additional editor and precision conditions remain open."
+    },
+    {
+      "relative_install_path": "models/Qwen3-1.7B-Q6_K.gguf",
+      "file_bytes": 1417755200,
+      "last_write_ns": 1796290256993210100,
+      "kind": "older-gguf-with-published-results",
+      "full_sha256_expected": "6a9cadec4883df6f3efcf337103479dcc6a3efa9f5f8cc64a904dba57808207a",
+      "restore_url": "https://huggingface.co/unsloth/Qwen3-1.7B-GGUF/resolve/d7f544eead698dbd1f15126ef60b45a1e1933222/Qwen3-1.7B-Q6_K.gguf",
+      "restore_prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+      "prior_receipt": "reports/2026-12-03-qwen3-17b-q6-gpu16k-full12.json",
+      "prior_receipt_sha256": "75066df82c200a88eaadc14dcac27bb8efcc2dc8f6b48021d7872ee3787b8ad8",
+      "model_report": "docs/tasks/2026-12-03-qwen3-dense/qwen3-17b-q6.md",
+      "deferred_retest": "Higher precision and live saved-editor workflows remain open."
+    }
+  ],
+  "candidate_bytes_without_release_archive": 6811462624,
+  "all_candidate_bytes": 6976705766,
+  "estimate_after_reclaim": 20375942374,
+  "margin_without_release_archive": 38014720,
+  "margin_with_release_archive": 203257862,
+  "rotation_order": "Check the cheap archive first, then the two derived dense binaries and only as many exact older weights as still needed. Retain the verified raw Flash shard and all index, tokenizer and experiment evidence.",
+  "execution_gates": [
+    "Fresh no-engine and admission check",
+    "Inspect deployment paths",
+    "Match full SHA-256 for each verified existing artifact; record current full hash for the IQ3 dense file before any decision",
+    "Prove single physical descendants and reproduce the exact restore route",
+    "Record the model reports and unfinished conditions"
+  ],
+  "changed_files": 0
+}
