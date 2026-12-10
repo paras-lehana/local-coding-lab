@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-10",
+  "candidate": "inkling",
+  "profile_stage": "low",
+  "artifact": {
+    "filename": "Inkling-2-Mini-UD-IQ2_XXS.gguf",
+    "bytes": 8486237632,
+    "sha256": "2f953a44281cf861b19ccfdb2ce65f7648e1e92bda4af3729893604fd907c544",
+    "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/resolve/8078d149286eec7193795413b9e0643da6d11fa1/Mainline_Support/Inkling-2-Mini-UD-IQ2_XXS.gguf_file",
+    "revision": "8078d149286eec7193795413b9e0643da6d11fa1"
+  },
+  "native_receipt_sha256": "8a38500ebe3b50849cfd698212d09f75adb6a3f3191c4d9ae9d20f5333ce6a7b",
+  "command_sha256": "d711e485d40b6c2da6fac27bcea1315b12beadd6301cf24b894cff3e5837a0f7",
+  "full_weight_verified": true,
+  "native_arguments": [
+    "llama-server.exe",
+    "--model",
+    "Inkling-2-Mini-UD-IQ2_XXS.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-inkling-mini-iq2-cpu2k",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "2048",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4",
+    "--reasoning-effort",
+    "minimal"
+  ],
+  "transfer_sha256": "eba3f7229e69961f712348dd8818be87aded9bfd79e1e5397c74f41281232f39",
+  "owned_job_closed_monitored_history_unchanged": true,
+  "ready_seconds": 5.7810000000026776,
+  "native_allocations": {
+    "cpu_kv_arenas_mib": [
+      64.0,
+      200.0
+    ],
+    "attention_arenas_and_cells": [
+      [
+        "non-SWA",
+        2048
+      ],
+      [
+        "SWA",
+        1280
+      ]
+    ],
+    "cpu_recurrent_arena_mib": [
+      3.66
+    ],
+    "cpu_mapped_model_mib": 8081.68,
+    "peak_private_commit_gib": 0.9406242370605469
+  },
+  "load_available_ram_gib": 5.876068115234375,
+  "load_available_commit_gib": 25.676589965820312,
+  "resident_ceiling_gib": 1.5,
+  "min_host_available_ram_gib": 3.465930938720703,
+  "peak_process_resident_gib": 1.5000152587890625,
+  "native_worker_error": null,
+  "cases": {
+    "hi": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "exact_literal": true,
+      "visible_nonempty": true,
+      "usage": {
+        "completion_tokens": 31,
+        "prompt_tokens": 22,
+        "total_tokens": 53,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 33.04699999999866,
+        "finish_reason": "stop",
+        "first_event_seconds": 7.452999999997701,
+        "first_content_seconds": 31.26599999999962,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 22,
+        "prompt_ms": 7403.235,
+        "prompt_per_token_ms": 336.5106818181818,
+        "prompt_per_second": 2.9716738695988987,
+        "predicted_n": 31,
+        "predicted_ms": 25598.45,
+        "predicted_per_token_ms": 853.2816666666666,
+        "predicted_per_second": 1.1719459576654054
+      },
+      "request_sha256": "f35407ff8bc297dde163aa1316659c81ed716b50a4e16123b3d8a717c12c85f0",
+      "response_sha256": "27db203b702a7922f35ffcc2b623000ef54cd05bdd823845e9abfb5a3e1c1c3d",
+      "prompt_render_tokens": 22,
+      "prompt_render_sha256": "efe428c46263216a4d00c26bd2f4408563c577342dc7395b4d80bc65d7730919",
+      "visible_characters": 5,
+      "separate_reasoning_characters": 107,
+      "effort_render": {
+        "server_default_matches_minimal": true,
+        "output_sha256_by_effort": {
+          "minimal": "efe428c46263216a4d00c26bd2f4408563c577342dc7395b4d80bc65d7730919",
+          "high": "b4abd27a6af12c9e203c6bc4b89e737561676bd820a161f1528d890167d9da7e",
+          "xhigh": "715242b0c2aa90e3e26046c0aeef1a4c7ab44505b2076d228e8cac5f28f57d3f"
+        }
+      }
+    },
+    "hindi": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "exact_literal": true,
+      "visible_nonempty": true,
+      "usage": {
+        "completion_tokens": 117,
+        "prompt_tokens": 45,
+        "total_tokens": 162,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 112.56299999999828,
+        "finish_reason": "stop",
+        "first_event_seconds": 11.9529999999977,
+        "first_content_seconds": 107.375,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 45,
+        "prompt_ms": 11905.826,
+        "prompt_per_token_ms": 264.5739111111111,
+        "prompt_per_second": 3.779662158677609,
+        "predicted_n": 117,
+        "predicted_ms": 100607.266,
+        "predicted_per_token_ms": 867.3040172413794,
+        "predicted_per_second": 1.1529982337458609
+      },
+      "request_sha256": "1e0bac50d5808dc5d7beb2939a524c57477f70e7b217bc99344a8d4e57077b72",
+      "response_sha256": "4dd3f44c600333334672317461c6886281280364f9f2891d10a74fefaa10c886",
+      "prompt_render_tokens": 45,
+      "prompt_render_sha256": "247ab0e87d340aefa10d627af74f49cea026ef174dcdd1822d197b9a98c5dc83",
+      "visible_characters": 11,
+      "separate_reasoning_characters": 390,
+      "effort_render": {
+        "server_default_matches_minimal": true,
+        "output_sha256_by_effort": {
+          "minimal": "247ab0e87d340aefa10d627af74f49cea026ef174dcdd1822d197b9a98c5dc83",
+          "high": "2a65a2fd8476ee8d731364667554a2f6dfc71c18c9336d538c108aa1c59b5d89",
+          "xhigh": "8694b42632a14772fcfc4f6c704ac73012a5f427cdf38f1a7d36a4299477186e"
+        }
+      }
+    }
+  },
+  "native_runtime_log_sha256": "43b22313b03f0926ac6fd2e9af576d73df7e2f9511a011adeb1e6f35cbc5bccd",
+  "native_reasoning_budget_activations": [],
+  "native_reasoning_budget_exhaustions": 0
+}

@@ -1,5 +1,16 @@
 # Inkling 2: requested Small and separate Mini
 
+## 10 December · first measured Mini responses
+
+Inkling Mini became the **49th** response-observed checkpoint. The exact portable UD-IQ2_XXS answered both literals at its released three-pass setting with `minimal` effort. The b13016 CPU server used one 2K f16 slot, four threads, no-prefetch mmap, no GPU compute and no speculative drafter. The last pre-load sample had **5.88 GiB available RAM** and **25.68 GiB available commit**. At a **1.5 GiB** resident ceiling it loaded in **5.78 s** and available RAM stayed above **3.46 GiB**. The owned Job closed with unchanged monitored history. [Exact measured settings and replies](../../../reports/2026-12-10-inkling-cpu2k-low-post-watchdog-native.json)
+
+| Request | Input / output tokens | First visible final | Whole request | Native decode | Exact |
+|---|---:|---:|---:|---:|---|
+| English `READY` | 22 / 31 | 31.27 s | 33.05 s | 1.17 tok/s | Yes |
+| Hindi `logs/आज.txt` | 45 / 117 | 107.38 s | 112.56 s | 1.15 tok/s | Yes |
+
+Native allocation matched the f16 projection exactly, **64 MiB global attention plus 200 MiB sliding attention**, and measured **3.66 MiB** of recurrent state. The model mapped about **8,081.68 MiB** of weight data and kept about **1.50 GiB** in its whole-process working set at peak. Mapped address space and physical residency measure different things. The server's live `minimal`, `high` and `xhigh` prompt hashes differ, and the configured default follows `minimal`. Only the minimal arm generated during this test. The next queued native comparisons use the real six-file fixture at 4K and the same 2K short requests at high and xhigh. Treat the two exact literals as qualification. Code correctness, fresh rules, long retained history and normal editor use remain open.
+
 **10 December · full portable weight verified.** The exact **8,486,237,632-byte UD-IQ2_XXS** file passed SHA-256. The initial 3.5 GiB resident profile waited for 7.5 GiB available Windows RAM, with about **5.2 GiB** during the first admission samples. The same artifact and prompts follow in the smaller-residency queue. This completes transfer and leaves local response, coding and context scores open. [Exact verified transfer](../../../reports/2026-12-10-inkling-mini-iq2-weight-verified.json)
 
 **10 December · exact transfer started.** Two inactive BharatGen Q2_K files passed their full hashes and pinned restore checks. Rotating only those files raised E: free space from **12.60 to 20.97 GiB**. Their reports and unfinished conditions remain linked. The first portable IQ2_XXS transfer then started. The qualifying profile is one 2K f16 CPU slot with the three-pass model graph, minimal thinking and drafting disabled. Its native prompt render is compared with high and xhigh where supported. [Rotation and admission record](../../../reports/2026-12-10-inkling-exact-rotation-and-flint-admission.json) · [Converter effort documentation](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF#chat-template-and-reasoning-effort)

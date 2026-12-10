@@ -831,8 +831,8 @@
       "roster_id": "M18",
       "trained_checkpoint_id": "RecursiveSI/Flint-v1.1",
       "name": "Recursive Flint1.1 39.8B-A2.5B",
-      "status": "not-tried",
-      "stage": "artifact_verified",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "RecursiveSI/Flint-v1.1",
         "revision": "db1fdc0fbffecf3b1df4fa2b0d44b75e5237e469",
@@ -856,25 +856,25 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "large-conditional",
-      "runtime_gate": "Intact UD-IQ2_XXS is hash-verified. Its 2K CPU launch deferred at 7.74 GiB against 8 GiB. REAP IQ2 remained 2.71 GiB short of the transfer reserve.",
+      "runtime_gate": "Intact UD-IQ2_XXS produced both exact native CPU literals in one 2K f16 slot at 2.0 GiB resident. Prior resource stops and disk-deferred REAP50 remain distinct.",
       "test_question": "Does new tool/instruction post-training repair original Flint source-use and final-answer failures?",
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "Exact intact IQ2 weight full SHA-256 verified. Same-bit REAP prefix verified separately.",
-        "native_response": "not-tried",
+        "native_response": "Two exact completed replies at 14.66 s and 28.23 s in the independently reviewed CPU scope.",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
-        "model_specific_usp": "partial-or-not-tried",
+        "long_context": "56 MiB global and 52.5 MiB sliding CPU f16 KV at 2K. Occupied context rules and larger slots remain open.",
+        "useful_precision_and_settings": "Same intact IQ2 with native budget 128 activated for both; earlier residency deferrals preserved. REAP50, higher quant, effort and principal code trials remain open.",
+        "model_specific_usp": "Complete expert pool runs in the measured 2.0 GiB CPU resident envelope. Exact protected path, file-tools and pruning tradeoff still to be tested on full workflows.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-10/flint11-reap50-and-intact.md",
-      "evidence_reference": "reports/2026-12-10-flint11-intact-and-reap-admissions.json",
-      "staged_artifact": {
+      "evidence_reference": "reports/2026-12-10-flint-cpu2k-low-post-watchdog-native.json",
+      "tested_artifact": {
         "repo": "unsloth/flint-v1.1-GGUF",
         "revision": "3a53d35c54c9cc25c24d535df4d262e10ab04b33",
         "files": [
@@ -1274,8 +1274,8 @@
       "roster_id": "M26",
       "trained_checkpoint_id": "thinkingmachines/Inkling-2-Mini",
       "name": "Inkling2Mini26.4B-A3.4B",
-      "status": "not-tried",
-      "stage": "artifact_verified",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "thinkingmachines/Inkling-2-Mini",
         "revision": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
@@ -1299,25 +1299,25 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "large-runtime-blocked",
-      "runtime_gate": "Exact portable UD-IQ2_XXS fully verified. One 2K f16 CPU slot with minimal effort queued at current RAM, then the reviewed compact resident alternatives.",
+      "runtime_gate": "Exact 2K CPU f16 on Windows at minimal effort and 1.5 GiB resident returned both frozen literals. QA, high and xhigh generation, and tools follow.",
       "test_question": "Looped model long-source retention and separate vision-document grounding",
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "Exact portable IQ2_XXS size and SHA-256 fully verified. Pinned author GGUF and alternate packs remain distinct.",
-        "native_response": "not-tried",
+        "native_response": "Two exact completed literals. READY 33.05 s, Hindi path 112.56 s.",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
-        "model_specific_usp": "partial-or-not-tried",
+        "long_context": "Measured 264 MiB f16 attention and 3.66 MiB recurrent allocation at 2K. 48 cache slots reflect the 3-pass graph. Larger occupied context untested.",
+        "useful_precision_and_settings": "Portable UD-IQ2_XXS minimal actual replies at 1.5 GiB. Rendered high/xhigh differ. Actual high, xhigh, more precision and alternative placement are open.",
+        "model_specific_usp": "Three-pass loop model ran in the small apps-open envelope and copied the exact Hindi path. Sources, code and vision remain open.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-02/inkling.md",
-      "evidence_reference": "reports/2026-12-10-inkling-mini-iq2-weight-verified.json",
-      "staged_artifact": {
+      "evidence_reference": "reports/2026-12-10-inkling-cpu2k-low-post-watchdog-native.json",
+      "tested_artifact": {
         "repo": "unsloth/Inkling-2-Mini-GGUF",
         "revision": "8078d149286eec7193795413b9e0643da6d11fa1",
         "files": [

@@ -1,6 +1,10 @@
 # December 9 · Qwen4, Inkling and the next engine comparison
 
-The 58-checkpoint roster now records **48 with native responses**, **10 awaiting a first response** and **two more to reach 50**. All 58 expanded checklists still have open work. Exact file grounding remains led by **Qwen4 35B Q4**, with **9/9 facts and 8/8 citations** in the six-file workflow. [Checkpoint and evidence catalog](../../../catalog/model-identities.json) · [Rankings by measured task](#status-and-ranking)
+The 58-checkpoint roster now records **50 with native responses** and **eight awaiting a first response**. All 58 expanded checklists still have open work. Exact file grounding remains led by **Qwen4 35B Q4**, with **9/9 facts and 8/8 citations** in the six-file workflow. [Checkpoint and evidence catalog](../../../catalog/model-identities.json) · [Rankings by measured task](#status-and-ranking)
+
+**10 December · 50th distinct checkpoint.** Intact Flint 1.1 IQ2 passed both exact literals in **14.66 s** and **28.23 s** at **2.0 GiB** resident. The 128-token cap activated for both and the 2K slot reserved **108.5 MiB** of f16 attention KV. This confirms good short-task behavior for this memory profile. The older Flint's 11/12 code result belongs to its own checkpoint. [Flint 1.1 first run and open checks](../../model-research/2026-12-10/flint11-reap50-and-intact.md)
+
+**10 December · Inkling qualifies at 1.5 GiB resident.** The portable IQ2_XXS answered both exact literals at minimal effort. `READY` took **33.05 s** and the Hindi path **112.56 s**. The three-pass 2K slot measured **264 MiB** attention KV plus **3.66 MiB** recurrent state. The actual high and xhigh prompts render differently. A 4K real-file run and two matched short effort runs are queued after the isolated editor. [First native results](../../model-research/2026-12-02/inkling.md)
 
 **10 December · resume after the 2:12 p.m. reboot.** Windows logged watchdog bugcheck `0x133`, with `tap0901.sys` named in the dump. Three separate NVIDIA events preceded the reboot. The latest identified owned CPU Job closed at **12:44 p.m.**, before all four. Several prior workers failed their Windows monitoring or inventory calls. The fresh LFM3 CPU-only greeting answered `READY` in **0.625 s** after **7.22 s** startup and closed while preserving all 72 provider records, including 25 stopping records. The next fresh scopes are intact Flint and then the portable Inkling candidate. Keep the collected Qwen3 code for isolated grading and rerun the interrupted TypeScript, Mistral system-text and editor tests separately. [Incident evidence](../../../reports/2026-12-10-post-lab-watchdog-0x133.json) · [New CPU witness](../../../reports/2026-12-10-lfm3-q4-cpu-post-watchdog-witness.json)
 
@@ -124,7 +128,6 @@ LFM3 Q4 returned exact `READY` in **0.406 s** with thinking off and **4.297 s** 
 
 | Pending model | Reason and next condition |
 |---|---|
-| Recursive Flint 1.1 | Intact IQ2 verified. One compact stream closed before a response and its postflight query timed out. After the restart, a fresh 3 GiB profile deferred at **6.73 GiB** against **7.0 GiB**. Same-bit REAP50 lacked 2.71 GiB transfer space. [Admission record](../../../reports/2026-12-10-inkling-exact-rotation-and-flint-admission.json) |
 | gpt-oss-20b | Exact MXFP4 needs 23.78 GiB free with reserve. CPU source and offline Harmony parsing pass. Queued low-effort native screen follows the dense code comparison. |
 | Granite 4.0 H-Small 32B | Pinned IQ2_XXS and exact source template. Needs 20.09 GiB free. Queued after compact retries, with actual KV and recurrent-state measurements to follow. |
 | Qwen3-32B | Pinned dense IQ2_XXS needs 20.90 GiB free. It follows Granite in the storage-gated architecture backfill. |
@@ -132,7 +135,6 @@ LFM3 Q4 returned exact `READY` in **0.406 s** with thinking off and **4.297 s** 
 | DeepSeek-R1-Distill-Qwen-32B | Exact IQ2_XXS prefix pinned at essentially the same size as the 32B Coder. Native render, reasoning behavior and code remain open. |
 | K2 Horizon MoVA 36B | Publisher Q4_K_M header and base architecture verified. Needs 33.33 GiB free with reserve. Check actual effort and tool framing after the first admitted load. |
 | Nemotron 3.5 Bolt 74B | Published graph and precise low-bit tensor type still need qualification on the installed build. The tested Bolt E4B is a separate checkpoint. |
-| Inkling 2 Mini | The complete **8.49 GB** portable IQ2_XXS passed SHA-256. Initial load samples showed about **5.2 GiB** available versus **7.5 GiB** needed for the 3.5 GiB resident profile. Smaller resident profiles are queued with the same 2K request and weights. [Full verified transfer](../../../reports/2026-12-10-inkling-mini-iq2-weight-verified.json) · [Looped KV sizing](../../../reports/2026-12-10-inkling-mini-loop-kv-projection.json) |
 | Sarvam 30B | Existing six-shard Q4_K_M conversion needs exact shard and graph verification. Sarvam-M has supplied the separate four-request multilingual control. |
 
 **Smaller Mistral-family route.** The Devstral, Mistral Small and Magistral UD-IQ2_XXS files each take **6.29 GiB** with the same 40-layer context geometry. Devstral comes first for real repository editing. Mistral Small tests general instructions and vision. Magistral tests explicit reasoning markers and finite tool turns. Transfer and source delivery require fresh storage admission. [Artifact and workload plan](../../model-research/2026-12-10/mistral-family-low-bit.md)

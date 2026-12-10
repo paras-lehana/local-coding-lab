@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 48,
+  "declared_observed_identity_count": 50,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1683,7 +1683,51 @@
       "checklist_complete": false,
       "checklist_reference": "docs/model-research/2026-12-10/magistral-small12-iq2.md",
       "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "thinkingmachines/Inkling-2-Mini",
+      "display_name": "Thinking Machines Inkling 2 Mini UD-IQ2_XXS",
+      "stage": "response_observed",
+      "artifact_sha256": "2f953a44281cf861b19ccfdb2ce65f7648e1e92bda4af3729893604fd907c544",
+      "evidence_reference": "reports/2026-12-10-inkling-cpu2k-low-post-watchdog-native.json",
+      "evidence_sha256": "d85d7ad766a9c98a662a6cf35a9ded56b5a2b997f40dc7743688595cf1573a83",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Two exact native replies after the 1.5 GiB resident CPU 2K scope closed. The 3-pass graph measured 264 MiB attention KV and separate 3.66 MiB recurrent state.",
+      "source": {
+        "repo": "thinkingmachines/Inkling-2-Mini",
+        "revision": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+        "license": "apache-2.0",
+        "architecture": "inkling2_loop",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "model_report": "docs/model-research/2026-12-02/inkling.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-02/inkling.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "RecursiveSI/Flint-v1.1",
+      "display_name": "Recursive Flint 1.1 intact UD-IQ2_XXS",
+      "stage": "response_observed",
+      "artifact_sha256": "0c978b0e0bf711c5224cb3b25fa5c6acbc5ebd87f1a037359c2e3dd122aa00bd",
+      "evidence_reference": "reports/2026-12-10-flint-cpu2k-low-post-watchdog-native.json",
+      "evidence_sha256": "3b88002bf457b7866b5187db555c4e179194d3276287a8fdc36307f1cf49e930",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Two exact native literal replies on a verified closed 2K CPU scope. Native reasoning cap 128 activated twice and the process stayed near the 2 GiB residency ceiling.",
+      "source": {
+        "repo": "RecursiveSI/Flint-v1.1",
+        "revision": "db1fdc0fbffecf3b1df4fa2b0d44b75e5237e469",
+        "url": "https://huggingface.co/RecursiveSI/Flint-v1.1/tree/db1fdc0fbffecf3b1df4fa2b0d44b75e5237e469",
+        "license": "apache-2.0",
+        "architecture": "flint",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "model_report": "docs/model-research/2026-12-10/flint11-reap50-and-intact.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-10/flint11-reap50-and-intact.md",
+      "checklist_status": "incomplete"
     }
   ],
-  "public_report_pins_reviewed_utc": "2026-12-10T06:05:30Z"
+  "public_report_pins_reviewed_utc": "2026-12-10T17:04:12Z"
 }

@@ -6,7 +6,9 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
-| 2026-12-10 | Active run order, December research and rankings | 48 of 58 observed checkpoints and 1,515 configurations. Current work covers compact memory checks, unfinished coding and editor cases, and portable Inkling Mini. | [Current status and run order](2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md) |
+| 2026-12-10 | Active run order, December research and rankings | 50 of 58 observed checkpoints and 1,515 sealed configurations. Current work covers untouched code and editor cases, and real file and effort checks for Inkling and Flint. | [Current status and run order](2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md) |
+| 2026-12-10 | Recursive Flint 1.1 intact UD-IQ2_XXS M18 | Both literal checks passed at 2.0 GiB resident and native cap 128. Matched pruning and executable coding follow. | [Model record](../model-research/2026-12-10/flint11-reap50-and-intact.md) |
+| 2026-12-10 | Inkling 2 Mini UD-IQ2_XXS M26 | Both exact literals pass in one 2K CPU slot at minimal effort and 1.5 GiB resident. The actual 264 MiB f16 KV matches projection. | [Model record](../model-research/2026-12-02/inkling.md) |
 | 2026-12-10 | Magistral Small 1.2 UD-IQ2_XXS M40 | Exact greeting and incorrect translated Hindi path. Native cap 128 on the closed CPU Job. | [Model record](../model-research/2026-12-10/magistral-small12-iq2.md) |
 | 2026-12-10 | Mistral Small 3.2 UD-IQ2_XXS M39 | Both exact literals passed. The default system prompt contributes most of the delay. | [Model record](../model-research/2026-12-10/mistral-small32-iq2.md) |
 | 2026-12-10 | Sarvam-M IQ2_XS M24 | Thinking off passed both raw literals. The publisher suffix recovered both thinking-on replies. | [Model record](../model-research/2026-12-10/sarvam-m.md) |

@@ -1,5 +1,16 @@
 # Flint 1.1 intact and expert-pruned comparisons
 
+## 10 December · intact first replies
+
+Intact Flint 1.1 became the **50th** distinct checkpoint with a native reply. The full **11.09 GiB** UD-IQ2_XXS used a single 2K CPU f16 slot with four threads, mmap, no initial prefetch, no GPU compute and a **2.0 GiB** resident ceiling. The exact load had **6.00 GiB** available RAM and **25.24 GiB** available commit. Native readiness took **6.14 s**, peak resident memory was **2.00 GiB**, and RAM availability stayed at or above **3.74 GiB**. The full monitored history matched across the owned Job. [Native results and command](../../../reports/2026-12-10-flint-cpu2k-low-post-watchdog-native.json)
+
+| Literal | Total | First visible | Output tokens | Exact |
+|---|---:|---:|---:|---|
+| English `READY` | 14.66 s | 14.41 s | 45 | Yes |
+| Hindi `logs/आज.txt` | 28.23 s | 26.92 s | 74 | Yes |
+
+The 128-token reasoning ceiling activated twice without an exhaustion event. Both visible answers were exact and separate reasoning was present. The f16 attention arenas measured **56.0 MiB** for global attention and **52.5 MiB** for sliding attention. This is a good fit and first reason to test the intact model on real code. The earlier original Flint remains the checkpoint behind the **11/12** broad coding result. The new release still needs its own file-grounding, coding, recovery and occupied-context results. Use the same intact IQ2 prompts on REAP50 when storage admits it. [Original Flint coding comparison](../../model-comparison.md)
+
 **10 December 2026.** Recursive lists Flint 1.1 as a separately post-trained release with **39.8B total** and about **2.5B active** parameters. The current publisher listing provides Flint and Flint 1.1. The requested name Flint Max remains unresolved. Use the explicit M18 Flint 1.1 checkpoint for the next comparison. [Publisher model card](https://huggingface.co/RecursiveSI/flint-v1.1) · [Publisher artifact listing](https://huggingface.co/models?author=RecursiveSI&sort=created)
 
 | Candidate | Exact file size | What this trial measures |
