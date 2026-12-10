@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · separate Flint's context rejection from its file retrieval.** The 4K run delivered all six exact files, reread the same file nine times and reached a 4,200-token request. The server rejected it before prefill after 15 minutes, with no final answer to score. The owned Job closed and Mistral Small entered its 1.5 GiB system-message comparison. [Closed Flint result](../reports/2026-12-10-flint-iq2-cpu4k-real-linked-files.json)
+
 **10 December · verify the next storage choices and queue a Flint tool contrast.** Physical NTFS measurements and three restore probes bound the storage needed for REAP50, gpt-oss and Granite. The intact Flint run located all six files and reread the override. The next replay supplies the exact transcript and disables further calls on the answer turn. Devstral then gets its compact system-message pair and real-file retry before any weight decision. [Allocation and restore evidence](../reports/2026-12-10-flint-reap-gpt-granite-physical-rotation-preflight.json)
 
 **10 December · finish the Inkling effort pair and advance to Flint.** Both literal prompts stayed exact at high and xhigh under the same weight, 1.5 GiB resident cap and 2K CPU f16 slot. Higher effort added delay on both tasks relative to minimal. The native queue started intact Flint's 4K linked source workflow and retained the smaller Mistral and Qwen3 handoffs. [Exact high response](../reports/2026-12-10-inkling-iq2-cpu2k-actual-high.json) · [Exact xhigh response](../reports/2026-12-10-inkling-iq2-cpu2k-actual-xhigh.json)

@@ -1,5 +1,11 @@
 # Flint 1.1 intact and expert-pruned comparisons
 
+## 10 December · linked files at 4K
+
+Intact IQ2 read all six required sources and delivered their exact bodies. It kept calling `read_file` after that. The model read the override file **nine times** and the host instructions twice, for **15 successful reads** in total. It completed 12 tool turns. The thirteenth prompt reached **4,200 input tokens**, and the **4,096-token** slot rejected it with HTTP 400 before prefill. The workflow ended after **902.64 s**, with no final answer to grade. The 2 GiB CPU working-set cap held, and available RAM stayed above **3.49 GiB**. This run used **164.5 MiB** CPU f16 K/V, split into 112 MiB global and 52.5 MiB sliding-window arenas. The owned Job closed with unchanged monitored history. [Closed native result](../../../reports/2026-12-10-flint-iq2-cpu4k-real-linked-files.json)
+
+The queued diagnostic replays the first request that already contains all six file bodies, changing only tool choice to `none`. That checks whether Flint can synthesize the answer from verified history once the client stops offering reads. It has its own score and earns no new discovery credit. A wider window is a separate control because it grants the repeated reads more space. [Planned controls and capacity](../../tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md#next-exact-storage-rotation)
+
 ## 10 December · intact first replies
 
 Intact Flint 1.1 became the **50th** distinct checkpoint with a native reply. The full **11.09 GiB** UD-IQ2_XXS used a single 2K CPU f16 slot with four threads, mmap, no initial prefetch, no GPU compute and a **2.0 GiB** resident ceiling. The exact load had **6.00 GiB** available RAM and **25.24 GiB** available commit. Native readiness took **6.14 s**, peak resident memory was **2.00 GiB**, and RAM availability stayed at or above **3.74 GiB**. The full monitored history matched across the owned Job. [Native results and command](../../../reports/2026-12-10-flint-cpu2k-low-post-watchdog-native.json)
