@@ -2,7 +2,7 @@
 
 **11 December · article decisions and resume marker.** The current ranking, eleven article-specific decisions and checklist status are in the new handoff. Finish the live compact comparisons and idle archive check before checking space for a single pinned Granite H Small trial. Keep Qwen4's saved edit as the main promotion test. [Current handoff](2026-12-11-article-decisions-and-handoff.md)
 
-The 58-checkpoint roster now records **51 with native responses** and **seven awaiting a first response**. All 58 expanded checklists still have open work. Exact file grounding remains led by **Qwen4 35B Q4**, with **9/9 facts and 8/8 citations** in the six-file workflow. [Checkpoint and evidence catalog](../../../catalog/model-identities.json) · [Rankings by measured task](#status-and-ranking)
+The 58-checkpoint roster now records **52 with native responses** and **six awaiting a first response**. All 58 expanded checklists still have open work. Qwen3-32B IQ2_XXS is the latest native result. Exact file grounding remains led by **Qwen4 35B Q4**, with **9/9 facts and 8/8 citations** in the six-file workflow. [Checkpoint and evidence catalog](../../../catalog/model-identities.json) · [New dense result](../../model-research/2026-12-11/qwen3-32b-iq2.md) · [Rankings by measured task](#status-and-ranking)
 
 **10 December · 50th distinct checkpoint.** Intact Flint 1.1 IQ2 passed both exact literals in **14.66 s** and **28.23 s** at **2.0 GiB** resident. The 128-token cap activated for both and the 2K slot reserved **108.5 MiB** of f16 attention KV. This confirms good short-task behavior for this memory profile. The older Flint's 11/12 code result belongs to its own checkpoint. [Flint 1.1 first run and open checks](../../model-research/2026-12-10/flint11-reap50-and-intact.md)
 
@@ -149,7 +149,6 @@ LFM3 Q4 returned exact `READY` in **0.406 s** with thinking off and **4.297 s** 
 | Pending model | Reason and next condition |
 |---|---|
 | gpt-oss-20b | Exact MXFP4 needs 23.78 GiB free with reserve. CPU source and offline Harmony parsing pass. Queued low-effort native screen follows the dense code comparison. |
-| Qwen3-32B | Pinned dense IQ2_XXS needs 20.90 GiB free. It follows Granite in the storage-gated architecture backfill. |
 | Qwen2.5-Coder-32B | Exact IQ2_XXS prefix pinned. Needs 20.91 GiB free for transfer and a fresh 2K CPU qualification. Compare with the existing 14B code group. |
 | DeepSeek-R1-Distill-Qwen-32B | Exact IQ2_XXS prefix pinned at essentially the same size as the 32B Coder. Native render, reasoning behavior and code remain open. |
 | K2 Horizon MoVA 36B | Publisher Q4_K_M header and base architecture verified. Needs 33.33 GiB free with reserve. Check actual effort and tool framing after the first admitted load. |

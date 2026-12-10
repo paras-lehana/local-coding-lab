@@ -110,6 +110,8 @@ The later 10 December inventory verifies **45 distinct response reports** suppor
 
 On 11 December, Granite H-Small's two finished literal responses raised the count to **51/58**, with seven checkpoints still awaiting a first native reply. Its checklist remains open for file references, code, longer context and the editor. [Standalone model report](model-research/2026-12-11/granite4-h-small-iq2.md)
 
+Qwen3-32B IQ2_XXS later brought the count to **52/58** with two finished literal replies. Its English answer added a period. The exact Hindi name passed. Executable code, actual linked files, context growth and a live editor run still need evidence. [Standalone model report](model-research/2026-12-11/qwen3-32b-iq2.md)
+
 ```powershell
 python -B scripts/model_identity_coverage.py --verify-report-hashes --include-checklists
 ```

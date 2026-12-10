@@ -3,7 +3,7 @@
   "review_date": "2026-12-11",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "44 distinct response-observed identities across 58 source-pinned targets. Fourteen targets await a sealed qualifying reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
+  "counting_note": "52 distinct response-observed identities across 58 source-pinned targets. Six targets await a sealed qualifying reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -1681,8 +1681,8 @@
       "roster_id": "M34",
       "trained_checkpoint_id": "Qwen/Qwen3-32B",
       "name": "Qwen3-32B",
-      "status": "not-tried",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "Qwen/Qwen3-32B",
         "revision": "9216db5781bf21249d130ec9da846c4624c16137",
@@ -1706,24 +1706,38 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "large-conditional",
-      "runtime_gate": "Dense qwen3 IQ2_XXS remote header pinned at 8.40 GiB. Native source recognizes the graph. Full transfer and replies remain open.",
+      "runtime_gate": "Verified native 2K CPU IQ2_XXS using one 4 GiB resident slot. Matched code, tool calls and higher precision remain open.",
       "test_question": "Dense high-reasoning request; explicit CPU KV and occupied-token measurements",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
-        "native_response": "not-tried",
-        "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
-        "model_specific_usp": "partial-or-not-tried",
+        "artifact_identity": "Publisher and converter revisions pinned and exact full-file SHA-256 verified.",
+        "native_response": "Both replies finished. English added a period in 16.06 s. The exact Hindi path finished in 47.83 s.",
+        "actual_file_grounding": "Native template render preserves a complete synthetic file. Actual reads and omission still need inference.",
+        "common_coding": "not-tried",
+        "long_context": "Measured 512 MiB CPU f16 K/V at 2K. Occupied input and changed-file retention pending.",
+        "useful_precision_and_settings": "IQ2_XXS with thinking off, mmap, four threads, and 4 GiB resident ceiling measured. Higher weight precision and KV settings pending.",
+        "model_specific_usp": "Exact Hindi path passed one native literal. Dense instruction and reasoning comparisons pending.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "pending-for-current-campaign",
+        "report_retirement_review": "Retain the exact fully verified file for native code and context trials.",
         "full_checklist_complete": false
       },
-      "model_report": "docs/model-research/2026-12-10/context-architecture-backfills.md",
-      "evidence_reference": "reports/2026-12-10-granite-qwen32-k2-pinned-backfill.json"
+      "model_report": "docs/model-research/2026-12-11/qwen3-32b-iq2.md",
+      "evidence_reference": "reports/2026-12-11-qwen3-32b-iq2-cpu2k-qualification.json",
+      "tested_artifact": {
+        "repo": "bartowski/Qwen_Qwen3-32B-GGUF",
+        "revision": "533fbb1ae5f2ce96c9171acc169e1f68f9352eca",
+        "url": "https://huggingface.co/bartowski/Qwen_Qwen3-32B-GGUF/tree/533fbb1ae5f2ce96c9171acc169e1f68f9352eca",
+        "files": [
+          {
+            "filename": "Qwen_Qwen3-32B-IQ2_XXS.gguf",
+            "bytes": 9019913536,
+            "expected_sha256": "d4d1629104f8d73e39173a5c6c08646a8ba1aa4147071934ab82596adc1c3946"
+          }
+        ],
+        "total_bytes": 9019913536,
+        "scope": "Exact full-file SHA-256 verified before the guarded CPU qualification."
+      }
     },
     {
       "roster_id": "M35",

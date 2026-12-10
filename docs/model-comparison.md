@@ -1,5 +1,7 @@
 # Current model comparison
 
+**11 December · dense Qwen3-32B IQ2_XXS qualifies.** The one-slot CPU profile returned `READY.` in **16.06 s** and the exact Hindi path in **47.83 s**. It used **512 MiB** f16 CPU KV and decoded **0.28 tok/s** in both short checks at a **4 GiB** resident ceiling. This establishes its first native responses. Code and file-grounding scores stay open. [Qwen3-32B standalone report](model-research/2026-12-11/qwen3-32b-iq2.md)
+
 **11 December · first verified Qwen4 save in Continue.** Normal Accept wrote the generated Python merge edit in **1,142.59 s** with Q4_K_M and an 8K q8 CPU slot. VS Code added a final newline and preserved the proposal's AST. No executable grade has been assigned to this saved file. Continue's automatic post-edit generation prevented submission of the changed-rule question. [Live edit and stop receipts](../reports/2026-12-11-qwen4-continue-cpu8k-saved-edit-and-followup-stop.json)
 
 **11 December · Bolt E4B grounds six actual files.** Thinking off completed the 8K, three-tool fixture in **98.66 s**, scoring **7/9 facts and 6/8 grounded citations**. Thinking on received the same six exact files and hit the 1,024-token output limit in **308.45 s** with no final text. The saved-edit workflow remains open. [Matched source-tool runs](../reports/2026-12-11-bolt-e4b-8k-actual-tools-pair.json)

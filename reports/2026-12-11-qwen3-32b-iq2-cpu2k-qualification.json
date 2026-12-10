@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-11",
+  "identity": "Qwen/Qwen3-32B",
+  "quant": "IQ2_XXS",
+  "roster_id": "M34",
+  "scope": "CPU-only qualification with two fixed literal requests",
+  "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+  "owned_native_port": 8081,
+  "artifact": {
+    "filename": "Qwen_Qwen3-32B-IQ2_XXS.gguf",
+    "bytes": 9019913536,
+    "sha256": "d4d1629104f8d73e39173a5c6c08646a8ba1aa4147071934ab82596adc1c3946",
+    "url": "https://huggingface.co/bartowski/Qwen_Qwen3-32B-GGUF/resolve/533fbb1ae5f2ce96c9171acc169e1f68f9352eca/Qwen_Qwen3-32B-IQ2_XXS.gguf",
+    "revision": "533fbb1ae5f2ce96c9171acc169e1f68f9352eca"
+  },
+  "transfer_receipt_sha256": "22d76cc0751d7ed0d04597b98e057675f648763396e5bed5c8b0922c60d34df6",
+  "portable_native_arguments": [
+    "llama-server.exe",
+    "--model",
+    "Qwen_Qwen3-32B-IQ2_XXS.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-qwen3-32b-iq2-cpu2k-first",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "2048",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4",
+    "--reasoning",
+    "off",
+    "--chat-template-kwargs",
+    "{\"enable_thinking\":false}"
+  ],
+  "native_receipt_sha256": "76f6ada1c41a9836cf891dfbf5331d84656ede1c6db5fc150c0609d483b79a6e",
+  "collector_result_sha256": "f9d1316da41e7e7a03f6ce42ec58a28452edc0163d384d9ccf67b87ef0716629",
+  "owned_job_closed_monitored_events_unchanged": true,
+  "worker_error": null,
+  "working_set_cap_gib": 4.0,
+  "ready_seconds": 7.781999999999243,
+  "reported_cpu_buffer_mib": {
+    "output": [
+      0.58
+    ],
+    "KV": [
+      512.0
+    ],
+    "compute": [
+      21.63
+    ]
+  },
+  "memory": {
+    "ram_free_gib": {
+      "min": 4.564777374267578,
+      "max": 9.230049133300781
+    },
+    "commit_available_gib": {
+      "min": 28.828929901123047,
+      "max": 30.034744262695312
+    },
+    "process_working_set_gib": {
+      "min": 0.00191497802734375,
+      "max": 4.0000152587890625
+    },
+    "process_private_gib": {
+      "min": 0.000362396240234375,
+      "max": 0.7304763793945312
+    }
+  },
+  "cases": {
+    "hi": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "exact_literal": false,
+      "visible_nonempty": true,
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 19,
+        "total_tokens": 22,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 16.06300000000192,
+        "finish_reason": "stop",
+        "first_event_seconds": 8.828000000001339,
+        "first_content_seconds": 8.828000000001339,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 19,
+        "prompt_ms": 8764.955,
+        "prompt_per_token_ms": 461.31342105263155,
+        "prompt_per_second": 2.1677236220836273,
+        "predicted_n": 3,
+        "predicted_ms": 7233.843,
+        "predicted_per_token_ms": 3616.9215,
+        "predicted_per_second": 0.27647821496817115
+      },
+      "request_sha256": "b8fe145cbbcecb42abbee5ae9afa25c0152b1c26596ccfb69b2866b739aaa3fb",
+      "response_sha256": "7193f26ea41e01019bd299773ee85fea4a58003cb5c43516d5df1aa2739a4855",
+      "native_render_prompt_sha256": "654c093c62fff8057fc4ab8c9b2573784ea8f6cc179c6b3b673f6deefec748e5",
+      "native_render_tokens": 19,
+      "original_visible_reply": {
+        "visible_characters": 6,
+        "visible_sha256": "b59aa61bc9d935a7b927d275b3f595db1c6d8a55aa7ed807918197258193b206"
+      }
+    },
+    "hindi": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "exact_literal": true,
+      "visible_nonempty": true,
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 87,
+        "total_tokens": 93,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 47.82800000000134,
+        "finish_reason": "stop",
+        "first_event_seconds": 30.156000000002678,
+        "first_content_seconds": 30.156000000002678,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 87,
+        "prompt_ms": 30123.143,
+        "prompt_per_token_ms": 346.24302298850574,
+        "prompt_per_second": 2.888144839334992,
+        "predicted_n": 6,
+        "predicted_ms": 17666.904,
+        "predicted_per_token_ms": 3533.3808,
+        "predicted_per_second": 0.28301506591081266
+      },
+      "request_sha256": "f74b68a35d102282e697fb1dfd90784deb3ae61fab40972ca1499fe42adddc4a",
+      "response_sha256": "6b7f5db7f9275e2baba31ad4d22c78083647dfbb3fd2310ea3c6b9251ab3fe36",
+      "native_render_prompt_sha256": "c20d7abbf3eace8cfa93f3ef823a2f053aa97bc42ea28b5f54cf1c81341db082",
+      "native_render_tokens": 87,
+      "original_visible_reply": {
+        "visible_characters": 11,
+        "visible_sha256": "4862e17f0ffee0102fc470e08daa047f59158f4463a4ff234c3bbe1bfbac1b71"
+      }
+    }
+  },
+  "complete_visible_cases": [
+    "hi",
+    "hindi"
+  ],
+  "qualifies_as_observed_native_identity": true,
+  "native_thinking": "off",
+  "standard_slot_f16_kv_projection_mib": 512
+}
