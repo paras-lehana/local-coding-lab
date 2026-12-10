@@ -1,0 +1,720 @@
+{
+  "date": "2026-12-10",
+  "scope": "Publisher metadata, checksum manifest and bounded Windows archive directory only. No full transfer, install, source execution or inference.",
+  "alternatives": {
+    "moe_cache": {
+      "release": "https://github.com/IbrahimSiddiqui007/moe-cache/releases/tag/v0.3.9.2",
+      "tag": "v0.3.9.2",
+      "runtime_base": "b12969 plus project patches",
+      "asset_url": "https://github.com/IbrahimSiddiqui007/moe-cache/releases/download/v0.3.9.2/moe-cache-v0.3.9.2-windows-x64.zip",
+      "archive_bytes": 38310056,
+      "sha256_manifest": "https://github.com/IbrahimSiddiqui007/moe-cache/releases/download/v0.3.9.2/SHA256SUMS-windows",
+      "archive_sha256": "2a199f09ede6b55c60c8eafe435ef8fb7920645f9502e5ed1d78e049f29a4272",
+      "central_directory_sha256": "11de6cbaf5077e94071da20e17e3d3d173ec5a3b4675eb95d509d98b646da3a3",
+      "member_count": 112,
+      "total_expanded_bytes": 111555603,
+      "archive_plus_expanded_bytes": 149865659,
+      "entries": [
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/BUILD_COMMIT",
+          "compressed_bytes": 12,
+          "plain_bytes": 10,
+          "crc32": "e4202f18"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/CHANGELOG.md",
+          "compressed_bytes": 73869,
+          "plain_bytes": 197937,
+          "crc32": "bc6d4419"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/LICENSE",
+          "compressed_bytes": 634,
+          "plain_bytes": 1073,
+          "crc32": "0290acb8"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/README_WINDOWS.txt",
+          "compressed_bytes": 2137,
+          "plain_bytes": 4627,
+          "crc32": "dd3c27de"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/REVISION",
+          "compressed_bytes": 10,
+          "plain_bytes": 8,
+          "crc32": "9bf72928"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/ggml-moe-cache-api2.dll",
+          "compressed_bytes": 1054792,
+          "plain_bytes": 3604305,
+          "crc32": "64fbcf04"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/ggml-moe-cache-api3.dll",
+          "compressed_bytes": 1056093,
+          "plain_bytes": 3605841,
+          "crc32": "e7fcce59"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/ggml-moe-cache-api4.dll",
+          "compressed_bytes": 1056167,
+          "plain_bytes": 3606353,
+          "crc32": "5edd6c5c"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/models.json",
+          "compressed_bytes": 6051,
+          "plain_bytes": 25076,
+          "crc32": "83474739"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/moe-cache.bat",
+          "compressed_bytes": 116,
+          "plain_bytes": 145,
+          "crc32": "9ecb7ace"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/moe-cache.exe",
+          "compressed_bytes": 124161,
+          "plain_bytes": 678276,
+          "crc32": "fc09d96a"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/moe-cache.ico",
+          "compressed_bytes": 5047,
+          "plain_bytes": 372526,
+          "crc32": "5c3cb7d0"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe-cache-ui.bat",
+          "compressed_bytes": 1652,
+          "plain_bytes": 3917,
+          "crc32": "418f4c3f"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache.py",
+          "compressed_bytes": 185559,
+          "plain_bytes": 602725,
+          "crc32": "44842f70"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_approx.py",
+          "compressed_bytes": 8472,
+          "plain_bytes": 24131,
+          "crc32": "b4de59b5"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_audit.py",
+          "compressed_bytes": 4618,
+          "plain_bytes": 12342,
+          "crc32": "8c3e8f14"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_autotune.py",
+          "compressed_bytes": 14402,
+          "plain_bytes": 45888,
+          "crc32": "e551c1b7"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_bench.py",
+          "compressed_bytes": 18180,
+          "plain_bytes": 55317,
+          "crc32": "b09d6abd"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_budget.py",
+          "compressed_bytes": 1911,
+          "plain_bytes": 4448,
+          "crc32": "9127cc74"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_catalogue.py",
+          "compressed_bytes": 1939,
+          "plain_bytes": 4574,
+          "crc32": "3f8e2c3b"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_check.py",
+          "compressed_bytes": 9484,
+          "plain_bytes": 32145,
+          "crc32": "94f7948e"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_claims.py",
+          "compressed_bytes": 13752,
+          "plain_bytes": 41063,
+          "crc32": "4956981b"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_concurrent.py",
+          "compressed_bytes": 2094,
+          "plain_bytes": 4497,
+          "crc32": "98b62d46"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_download.py",
+          "compressed_bytes": 4851,
+          "plain_bytes": 15060,
+          "crc32": "a0967460"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_fetch.py",
+          "compressed_bytes": 2934,
+          "plain_bytes": 8267,
+          "crc32": "f2c78d86"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_hw.py",
+          "compressed_bytes": 7895,
+          "plain_bytes": 24558,
+          "crc32": "9f3d7977"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_lan.py",
+          "compressed_bytes": 2373,
+          "plain_bytes": 5881,
+          "crc32": "31e5599d"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_launch.py",
+          "compressed_bytes": 10601,
+          "plain_bytes": 31477,
+          "crc32": "ba374f04"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_model.py",
+          "compressed_bytes": 5048,
+          "plain_bytes": 13872,
+          "crc32": "8b922bd1"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_models.py",
+          "compressed_bytes": 2371,
+          "plain_bytes": 5499,
+          "crc32": "8b689963"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_monitor.py",
+          "compressed_bytes": 7490,
+          "plain_bytes": 22266,
+          "crc32": "02e99371"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_on_demand.py",
+          "compressed_bytes": 17943,
+          "plain_bytes": 57593,
+          "crc32": "03fd4dc0"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_pack.py",
+          "compressed_bytes": 6014,
+          "plain_bytes": 17742,
+          "crc32": "07f47398"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_pick.py",
+          "compressed_bytes": 18747,
+          "plain_bytes": 56193,
+          "crc32": "f2959a1a"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_planfile.py",
+          "compressed_bytes": 5772,
+          "plain_bytes": 18177,
+          "crc32": "b03c7784"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_record.py",
+          "compressed_bytes": 24918,
+          "plain_bytes": 80119,
+          "crc32": "12b76591"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_ui.py",
+          "compressed_bytes": 59641,
+          "plain_bytes": 194413,
+          "crc32": "78a5746f"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_update.py",
+          "compressed_bytes": 6741,
+          "plain_bytes": 19412,
+          "crc32": "aa944711"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_vkprobe.py",
+          "compressed_bytes": 2008,
+          "plain_bytes": 5109,
+          "crc32": "35ee0a6e"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/bin/moe_cache_wintool.py",
+          "compressed_bytes": 463,
+          "plain_bytes": 938,
+          "crc32": "337c46a3"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/docs/guides/agents.md",
+          "compressed_bytes": 17232,
+          "plain_bytes": 48697,
+          "crc32": "b7f05c8e"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/docs/guides/gui.md",
+          "compressed_bytes": 12577,
+          "plain_bytes": 31972,
+          "crc32": "b344bd0e"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/docs/guides/share-your-numbers.md",
+          "compressed_bytes": 3680,
+          "plain_bytes": 7771,
+          "crc32": "593d3a68"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/docs/guides/troubleshooting.md",
+          "compressed_bytes": 7271,
+          "plain_bytes": 16875,
+          "crc32": "4da47cbc"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/docs/guides/windows.md",
+          "compressed_bytes": 11688,
+          "plain_bytes": 28995,
+          "crc32": "6627bb69"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/docs/img/gui-3pane-desktop.png",
+          "compressed_bytes": 280193,
+          "plain_bytes": 286439,
+          "crc32": "78730eb7"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/docs/reference/bench-record.schema.json",
+          "compressed_bytes": 2120,
+          "plain_bytes": 10797,
+          "crc32": "70805568"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/docs/reference/benchmark-template.md",
+          "compressed_bytes": 9485,
+          "plain_bytes": 23383,
+          "crc32": "42b41a34"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/docs/reference/configuration.md",
+          "compressed_bytes": 23680,
+          "plain_bytes": 66378,
+          "crc32": "f868321f"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/docs/reference/conversation-bench.md",
+          "compressed_bytes": 6119,
+          "plain_bytes": 14873,
+          "crc32": "b1e8efbd"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/docs/reference/exactness.md",
+          "compressed_bytes": 4276,
+          "plain_bytes": 9562,
+          "crc32": "e83a31eb"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/docs/reference/moe-cache-server.service",
+          "compressed_bytes": 775,
+          "plain_bytes": 1552,
+          "crc32": "db6601a1"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/docs/reference/platforms.md",
+          "compressed_bytes": 8841,
+          "plain_bytes": 21474,
+          "crc32": "d89d1438"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/docs/reference/quality-gate.md",
+          "compressed_bytes": 2366,
+          "plain_bytes": 4696,
+          "crc32": "ae556e4c"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/docs/results/archive/results-old-laptop.md",
+          "compressed_bytes": 49393,
+          "plain_bytes": 158109,
+          "crc32": "f406a5d7"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/docs/results/archive/results-windows-desktop.md",
+          "compressed_bytes": 67879,
+          "plain_bytes": 192702,
+          "crc32": "a472b409"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/LICENSE-llama.cpp.txt",
+          "compressed_bytes": 637,
+          "plain_bytes": 1078,
+          "crc32": "267a2f46"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/PATCHES-moe-cache.txt",
+          "compressed_bytes": 86,
+          "plain_bytes": 110,
+          "crc32": "e8e157f3"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/README-moe-cache.txt",
+          "compressed_bytes": 489,
+          "plain_bytes": 828,
+          "crc32": "3266bbec"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/ggml-base.dll",
+          "compressed_bytes": 339928,
+          "plain_bytes": 856064,
+          "crc32": "995adf24"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/ggml-cpu-alderlake.dll",
+          "compressed_bytes": 589164,
+          "plain_bytes": 1533952,
+          "crc32": "a3add9d7"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/ggml-cpu-cannonlake.dll",
+          "compressed_bytes": 657478,
+          "plain_bytes": 1769472,
+          "crc32": "0ee8d999"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/ggml-cpu-cascadelake.dll",
+          "compressed_bytes": 647509,
+          "plain_bytes": 1739264,
+          "crc32": "f83cfb57"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/ggml-cpu-cooperlake.dll",
+          "compressed_bytes": 650722,
+          "plain_bytes": 1747968,
+          "crc32": "50f6d88d"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/ggml-cpu-haswell.dll",
+          "compressed_bytes": 591705,
+          "plain_bytes": 1540096,
+          "crc32": "d7b8c45c"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/ggml-cpu-icelake.dll",
+          "compressed_bytes": 651808,
+          "plain_bytes": 1747968,
+          "crc32": "b635d719"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/ggml-cpu-ivybridge.dll",
+          "compressed_bytes": 517526,
+          "plain_bytes": 1406976,
+          "crc32": "234f5ece"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/ggml-cpu-piledriver.dll",
+          "compressed_bytes": 516254,
+          "plain_bytes": 1401856,
+          "crc32": "33406307"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/ggml-cpu-sandybridge.dll",
+          "compressed_bytes": 511546,
+          "plain_bytes": 1378304,
+          "crc32": "4801711e"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/ggml-cpu-sapphirerapids.dll",
+          "compressed_bytes": 737324,
+          "plain_bytes": 2026496,
+          "crc32": "50b70e19"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/ggml-cpu-skylakex.dll",
+          "compressed_bytes": 653604,
+          "plain_bytes": 1760768,
+          "crc32": "017456c3"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/ggml-cpu-sse42.dll",
+          "compressed_bytes": 389478,
+          "plain_bytes": 1000448,
+          "crc32": "d983475a"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/ggml-cpu-x64.dll",
+          "compressed_bytes": 381168,
+          "plain_bytes": 993280,
+          "crc32": "7286a59b"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/ggml-cpu-zen4.dll",
+          "compressed_bytes": 654893,
+          "plain_bytes": 1756672,
+          "crc32": "3c59feab"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/ggml-rpc.dll",
+          "compressed_bytes": 97823,
+          "plain_bytes": 248832,
+          "crc32": "4dc60872"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/ggml-vulkan.dll",
+          "compressed_bytes": 12994395,
+          "plain_bytes": 43400192,
+          "crc32": "28e7fa3b"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/ggml.dll",
+          "compressed_bytes": 31223,
+          "plain_bytes": 78848,
+          "crc32": "ef4399c0"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/libomp.dll",
+          "compressed_bytes": 385354,
+          "plain_bytes": 856064,
+          "crc32": "98c5bc92"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/llama-common.dll",
+          "compressed_bytes": 2932508,
+          "plain_bytes": 8861184,
+          "crc32": "12a1dcb5"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/llama-fit-params-impl.dll",
+          "compressed_bytes": 17311,
+          "plain_bytes": 48640,
+          "crc32": "d4d09449"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/llama-fit-params.exe",
+          "compressed_bytes": 3811,
+          "plain_bytes": 10240,
+          "crc32": "c1720b2b"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/llama-server-impl.dll",
+          "compressed_bytes": 5340847,
+          "plain_bytes": 10175488,
+          "crc32": "859bab75"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/llama-server.exe",
+          "compressed_bytes": 3806,
+          "plain_bytes": 10240,
+          "crc32": "7e512edb"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/llama.dll",
+          "compressed_bytes": 1622332,
+          "plain_bytes": 4311040,
+          "crc32": "bfab2ecd"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/mtmd.dll",
+          "compressed_bytes": 1045506,
+          "plain_bytes": 3054080,
+          "crc32": "90df239c"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/llama/test-backend-ops.exe",
+          "compressed_bytes": 610963,
+          "plain_bytes": 2550784,
+          "crc32": "6b972fff"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/planner/chat_template_fix.py",
+          "compressed_bytes": 1808,
+          "plain_bytes": 4058,
+          "crc32": "161e15de"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/planner/commit_guard.py",
+          "compressed_bytes": 9573,
+          "plain_bytes": 28187,
+          "crc32": "1d8f9ef4"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/planner/gguf_plan.py",
+          "compressed_bytes": 31217,
+          "plain_bytes": 97558,
+          "crc32": "8c658b45"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/planner/load_record.py",
+          "compressed_bytes": 9981,
+          "plain_bytes": 32264,
+          "crc32": "aba18f36"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/planner/multigpu.py",
+          "compressed_bytes": 4418,
+          "plain_bytes": 10855,
+          "crc32": "97105b49"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/planner/never_list.json",
+          "compressed_bytes": 1488,
+          "plain_bytes": 3910,
+          "crc32": "eb9dd7fa"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/planner/never_list.py",
+          "compressed_bytes": 2906,
+          "plain_bytes": 7688,
+          "crc32": "10ef6881"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/planner/plan.py",
+          "compressed_bytes": 7168,
+          "plain_bytes": 19180,
+          "crc32": "6b11d9e0"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/planner/real_room.py",
+          "compressed_bytes": 6345,
+          "plain_bytes": 17976,
+          "crc32": "854cca22"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/profiles/glm5-next-46x288.usage",
+          "compressed_bytes": 28065,
+          "plain_bytes": 51852,
+          "crc32": "f180fb77"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/profiles/kat-coder-v2.5-dev-35b-a3b-q4_K_M.usage",
+          "compressed_bytes": 15840,
+          "plain_bytes": 40980,
+          "crc32": "9da4d9f3"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/profiles/qwen35moe-41x256.usage",
+          "compressed_bytes": 30656,
+          "plain_bytes": 38924,
+          "crc32": "e0ded498"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/profiles/qwen35moe-48x256.usage",
+          "compressed_bytes": 20197,
+          "plain_bytes": 48140,
+          "crc32": "7595441b"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/profiles/qwen4exp-48x512.usage",
+          "compressed_bytes": 90442,
+          "plain_bytes": 98316,
+          "crc32": "4d1af588"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/tools/agent_bench.py",
+          "compressed_bytes": 8137,
+          "plain_bytes": 25647,
+          "crc32": "5f816bca"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/tools/agent_bench_pair.ps1",
+          "compressed_bytes": 3980,
+          "plain_bytes": 10333,
+          "crc32": "da908767"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/tools/conversation_bench.py",
+          "compressed_bytes": 18756,
+          "plain_bytes": 59798,
+          "crc32": "330d5f28"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/tools/conversation_bench_pair.ps1",
+          "compressed_bytes": 3952,
+          "plain_bytes": 10880,
+          "crc32": "838bf325"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/tools/learn_prompts.txt",
+          "compressed_bytes": 811,
+          "plain_bytes": 1546,
+          "crc32": "867fd308"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/tools/loop_check.py",
+          "compressed_bytes": 3798,
+          "plain_bytes": 8520,
+          "crc32": "1862e634"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/tools/pc_ci_guard.ps1",
+          "compressed_bytes": 756,
+          "plain_bytes": 1781,
+          "crc32": "422d155b"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/tools/pc_ci_windows.ps1",
+          "compressed_bytes": 6878,
+          "plain_bytes": 21670,
+          "crc32": "9509195d"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/tools/win_flush_cache.ps1",
+          "compressed_bytes": 1458,
+          "plain_bytes": 2949,
+          "crc32": "8d4a644a"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/tools/windows_test.ps1",
+          "compressed_bytes": 5500,
+          "plain_bytes": 13637,
+          "crc32": "ccaf80dd"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/ui/index.html",
+          "compressed_bytes": 60100,
+          "plain_bytes": 195307,
+          "crc32": "243de0ac"
+        },
+        {
+          "file": "moe-cache-v0.3.9.2-windows-x64/ui/mini.html",
+          "compressed_bytes": 3257,
+          "plain_bytes": 8340,
+          "crc32": "187f7cc8"
+        }
+      ],
+      "available_bytes": 13392338944,
+      "reserve_bytes": 13421772800,
+      "publisher_profile": "Windows kit uses Vulkan. Release notes state Qwen4 support and no matched speed claim. Exact mode disables altered sampling defaults and draft paths.",
+      "comparison": "Use identical local GGUFs and the pinned runtime. Set --vram 0 and --exact in both arms, disable drafting, and toggle --stock. Confirm one CPU slot with the same graph, sampling, KV and CPU backends. The plugin arm must load the compatible API DLL and neither arm may load Vulkan. Preserve exact replies, source freshness, memory and cache counters. Add optimizer defaults only in subsequent conditions.",
+      "source_revision": "cc1ff1edef63930fdd7c758d85db2eee2515a74f",
+      "launcher_source": {
+        "url": "https://raw.githubusercontent.com/IbrahimSiddiqui007/moe-cache/cc1ff1edef63930fdd7c758d85db2eee2515a74f/bin/moe_cache.py",
+        "sha256": "07e6a2dfd0293dadbfd295e0348ec550e9c3421e6ab12549e3fe54dad6d71d9c",
+        "function": "plugin_for_partial_offload",
+        "lines": [
+          4420,
+          4438
+        ],
+        "selection": "The launcher routes --cpu-only and --stock to stock. Use --vram 0 in both arms to request CPU expert placement while still allowing the plugin in the arm without --stock. Confirm the native graph and loaded module in each process."
+      }
+    },
+    "tandem": {
+      "url": "https://github.com/ewhacc/tandem.cpp",
+      "disposition": "No latest upstream release asset through GitHub API; use the reviewed pinned source route."
+    },
+    "atomic_engine": {
+      "release": "https://github.com/AtomicBot-ai/atomic-engine/releases/tag/atomic-v0.1.66-r5",
+      "source_revision": "c76f573d7c8793560cbff3f59e999b3f25c14bb0",
+      "archive": "atomic-engine-0.1.66-windows-x86_64-cuda13.zip",
+      "asset_bytes": 508350165,
+      "declared_archive_sha256": "sha256:1eda7d41a1acbeb90c6abcc9013f38ff7bf778f3a0034b64a36a5dac34fd91b9",
+      "release_note": "The Windows CUDA 13 package explicitly lists SM86. Exact support for the installed stock GGUF and matched client path still needs separate measurement."
+    }
+  }
+}
