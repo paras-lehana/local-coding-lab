@@ -1,6 +1,6 @@
 # Experiment coverage index
 
-**11 December · current campaign ledger.** The **1,559 configurations and 1,411 sealed attempts** preserve both Devstral frozen coding requests and one Qwen3 prelaunch inventory refusal. The SQLite source delivery remains separate from the pending isolated grade. All 1,408 prior attempts remain sealed. [Tables and CSVs](../reports/2026-12-11-experiment-tables-devstral-code-handoff-v1/index.md) · [Manifest](../reports/2026-12-11-experiment-tables-devstral-code-handoff-v1/manifest.json)
+**11 December · current campaign ledger.** The **1,563 configurations and 1,415 sealed attempts** include the capped Qwen3 file deadline, both concise Magistral thinking literals and the isolated Devstral SQL grade. The delivered SQL and its separate grade remain distinct rows. All 1,411 prior attempts remain sealed. [Tables and CSVs](../reports/2026-12-11-experiment-tables-compact-prompt-and-sql-v1/index.md) · [Manifest](../reports/2026-12-11-experiment-tables-compact-prompt-and-sql-v1/manifest.json)
 
 **11 December · Magistral, Qwen3 and Flint controls.** The **1,556 configurations and 1,408 sealed attempts** add the Magistral system pair, Qwen3's isolated TypeScript grade, two measured admission deferrals, and Flint's typed final. The ledger keeps all 1,400 prior seals intact. [Tables and CSVs](../reports/2026-12-11-experiment-tables-magistral-qwen3-flint-v1/index.md) · [Manifest](../reports/2026-12-11-experiment-tables-magistral-qwen3-flint-v1/manifest.json)
 

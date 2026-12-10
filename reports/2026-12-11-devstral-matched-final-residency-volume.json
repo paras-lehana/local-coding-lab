@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-11",
+  "scope": "Matched 1,451-token Devstral final file turn, with six exact sources and unchanged native argv. Brief volume-wide observations.",
+  "only_wire_differences_are_call_ids": true,
+  "native_argv_sha256": "4e097e6f76edf4568c00e6098a6fbada3336be461a6721db1f984508e7abebf0",
+  "expected_sources_delivered": 6,
+  "native_input_tokens": 1451,
+  "cpu_f16_kv_allocated_mib": 640,
+  "low_resident_window_source": "2026-12-11-devstral-1p5-six-source-volume-window.json",
+  "low_resident_window_sha256": "866fcfce93d8acefc580886b38c26806d9c3fc41216908ee9e63f2e8c0b05636",
+  "high_resident_counter_receipt_sha256": "5609828dd504008fad64dbc04d8ccf8d9be97ce15c9c170d262850ba2b8c1588",
+  "windows": {
+    "cap_1_5_gib": {
+      "submit_request_sha256": "41e30ae7318da3ee21fae3a4180852bce190e6703246b43c5d435eb83f2a6570",
+      "elapsed_seconds": 20.366816399999998,
+      "e_read_bytes": 17768118272,
+      "e_read_operations": 362022,
+      "available_ram_gib": [
+        4.312572479248047,
+        4.343540191650391
+      ],
+      "process_page_faults": 5100857,
+      "process_reported_read_bytes": 0
+    },
+    "cap_4_5_gib": {
+      "submit_request_sha256": "0fe3c04ba0080c9f0cb71e47b93f76b74cefbfa8ebe939beee425f5ef693637d",
+      "elapsed_seconds": 20.75,
+      "e_read_bytes": 0,
+      "e_read_operations": 0,
+      "available_ram_gib": [
+        6.593658447265625,
+        6.514919281005859
+      ],
+      "observed_resident_gib": [
+        4.5,
+        4.5000152587890625
+      ],
+      "process_page_faults": 12272596,
+      "process_reported_read_bytes": 0,
+      "stream_bytes_written": 2510
+    }
+  },
+  "limitation": "Windows available RAM differed and the file cache was not reset. Disk counters cover all E: activity, and process fault counters include soft faults. These short windows cannot attribute the difference to the working-set ceiling alone. The higher-residency answer is still running."
+}

@@ -48,6 +48,8 @@ Devstral's compact TTL/LRU request reached the **1,200 s** deadline with **1,453
 
 **11 December · isolated SQLite grade.** All 20 frozen checks ran on the exact source and **0/20** passed. The separate 4.5 GiB resident test returned to the original six-file question after a fresh admission measured **9.01 GiB** available RAM. Its 1.5 GiB predecessor delivered all six exact sources but did not complete the answer. [Isolated SQLite grade](../../../reports/2026-12-11-devstral-iq2-sql-isolated-grade.json) · [Original six-file test](../../../reports/2026-12-10-devstral-iq2-cpu-1p5-files.json)
 
+**11 December · measured disk traffic during the matched final turn.** Both runs used identical native arguments, received all six exact sources and processed the same **1,451 input tokens**. Only tool-call IDs differed in the serialized request. E: averaged **832 MiB/s** of reads during a 20.37 s decode sample at 1.5 GiB resident. It recorded **zero reads** in 20.75 s at 4.5 GiB resident while the response stream continued and the process recorded **12.27 million page faults**. Available RAM differed between samples, at **4.31–4.34 GiB** and **6.51–6.59 GiB**, respectively, and Windows' file cache was retained. The volume counters identify the I/O difference in these windows. A repeat at common available RAM is needed to estimate the effect of the cap itself. [Matched counter receipts](../../../reports/2026-12-11-devstral-matched-final-residency-volume.json)
+
 ## Checklist
 
 | Item | Current evidence |
