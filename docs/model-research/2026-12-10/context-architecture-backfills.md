@@ -20,7 +20,23 @@ The exact template's offline b13016 render preserved the source body and whitesp
 
 ## Qwen3-32B dense
 
-The publisher and inspected GGUF declare **32,768** native context. Qwen documents YaRN for up to **131,072**. Keep that scaling out of the short baseline, where it can change behavior. Test the publisher's recommended sampler separately from the deterministic comparison. Fit and correctness of the low-bit file need their own evidence before making a size-only recommendation. [Qwen publisher guidance](https://huggingface.co/Qwen/Qwen3-32B) · [Pinned quant](https://huggingface.co/bartowski/Qwen_Qwen3-32B-GGUF/tree/533fbb1ae5f2ce96c9171acc169e1f68f9352eca)
+The model card and all five inspected GGUF headers specify **32,768** native context. The pinned upstream Transformers config sets `max_position_embeddings` to **40,960**. Use the GGUF and installed runtime to size the baseline. Qwen documents YaRN for up to **131,072**. A scaled run gets its own settings and retention tests. [Qwen publisher guidance](https://huggingface.co/Qwen/Qwen3-32B) · [Pinned Transformers config](https://huggingface.co/Qwen/Qwen3-32B/blob/9216db5781bf21249d130ec9da846c4624c16137/config.json)
+
+**11 December · dense precision and CPU cache controls.** Bounded reads checked five exact artifacts from the same converter revision, including IQ2_XXS, IQ3_XXS, Q4_K_M, Q5_K_M and Q6_K. Each exposes the same 64 full-attention blocks, eight KV heads, K/V dimension of 128, 707 tensors and chat-template hash. IQ3 adds **3.54 GiB** of weight storage over IQ2. Q4 adds **10.00 GiB** over IQ2, with **30.90 GiB** total free required under the regular reserve. Q6 requires **37.54 GiB** free. E: had **6.20 GiB** free at the preflight. The separate scoped IQ2 handoff remains conditional. Prefer a one-pack rotation with pinned re-download paths once the existing weights have a reviewed record. [Exact sizes, checksums and bounded headers](../../../reports/2026-12-11-qwen3-32b-precision-kv-preflight.json) · [Scoped IQ2 storage route](../../../reports/2026-12-11-inkling-qwen32-scoped-storage-route.json)
+
+| Configured one-slot context | f16 K/V payload | q8_0 K/V payload | q4_0 K/V payload |
+|---|---:|---:|---:|
+| 2K | 512 MiB | 272 MiB | 144 MiB |
+| 4K | 1,024 MiB | 544 MiB | 288 MiB |
+| 8K | 2,048 MiB | 1,088 MiB | 576 MiB |
+| 32K | 8,192 MiB | 4,352 MiB | 2,304 MiB |
+| 128K with separate scaling qualification | 32,768 MiB | 17,408 MiB | 9,216 MiB |
+
+These are projected attention tensor payloads. They do not include allocator overhead, saved snapshots or weights. The actual Qwen3-14B control reported **640 MiB** f16 at 4K, so the dense 32B's expected attention payload is **1.6×** that result under the same slot and dtype. A quantized V cache requires Flash Attention in the pinned runtime. Confirm support on the actual CPU or CUDA path and retain a matched f16 Flash Attention control. [Measured Qwen3-14B reference](../../../reports/2026-12-11-qwen3-14b-iq3-2p0-matched-thinking-files.json)
+
+1. After the queued 2K CPU IQ2 qualification, test the frozen six-file and SQL/TTL requests at one 4K f16 slot. Match off and thinking with a runtime 256-token reasoning budget, keeping seed, output allowance, resident ceiling and batches fixed. Check the original wire and measured reasoning delivery. The template supports `enable_thinking` and has no native `xhigh` setting. Only widen the cap after measuring a finished answer or a reproducible budget failure.
+2. With that quant and one verified effort, match f16 and q8_0 K/V at 4K using the same approximately 1K and 3K actual input. Record allocated versus occupied KV, available physical RAM and private commit across load, cold input, repeat and middle edit. Keep q4_0 as a separate quality arm. Advance 8K and larger only with actual processed tokens, retained source freshness and clean memory admission.
+3. After the source and code screen, use IQ3_XXS as the next one-file precision step if Q4 storage is unavailable. Compare Q4_K_M and Q6_K when they can be admitted. Keep the selected cache, rendered effort and frozen task run fixed to test the weight effect. Keep the publisher's sampler as a separate comparison from deterministic settings.
 
 The two remaining 32B Qwen2-family checkpoints have same-converter IQ2_XXS files within **832 bytes** of each other. Qwen2.5-Coder-32B-Instruct takes **9,028,250,592 bytes** and DeepSeek-R1-Distill-Qwen-32B takes **9,028,249,760 bytes**. Both need about **20.91 GiB free** with reserve. The two exact prefixes identify `qwen2`. Compare deterministic Python, SQLite and TypeScript answers at the same native slot and time budget, then test the R1 reasoning policy separately. This holds disk footprint nearly constant while comparing the coding and reasoning checkpoints. [Exact pair and transfer pins](../../../reports/2026-12-10-dense-coder32-r1-distill32-lowbit-alternatives.json)
 

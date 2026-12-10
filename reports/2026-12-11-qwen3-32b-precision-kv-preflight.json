@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-11",
+  "scope": "Pinned metadata and bounded GGUF prefixes with theoretical single-slot KV payload. No full weight transfer, load or model score.",
+  "publisher_config": {
+    "url": "https://huggingface.co/Qwen/Qwen3-32B/resolve/9216db5781bf21249d130ec9da846c4624c16137/config.json",
+    "sha256": "97e295b63283935788fac5e4f8860862a56d4089538cafc93f0431f2ebe483bb",
+    "fields": {
+      "num_hidden_layers": 64,
+      "num_key_value_heads": 8,
+      "head_dim": 128,
+      "max_position_embeddings": 40960,
+      "use_sliding_window": false
+    }
+  },
+  "publisher_model_card_context_tokens": 32768,
+  "gguf_context_tokens": 32768,
+  "publisher_repo": "bartowski/Qwen_Qwen3-32B-GGUF",
+  "revision": "533fbb1ae5f2ce96c9171acc169e1f68f9352eca",
+  "artifact_metadata": "https://huggingface.co/api/models/bartowski/Qwen_Qwen3-32B-GGUF/revision/533fbb1ae5f2ce96c9171acc169e1f68f9352eca?blobs=true",
+  "quantizations": {
+    "IQ2_XXS": {
+      "filename": "Qwen_Qwen3-32B-IQ2_XXS.gguf",
+      "bytes": 9019913536,
+      "publisher_lfs_sha256": "d4d1629104f8d73e39173a5c6c08646a8ba1aa4147071934ab82596adc1c3946",
+      "url": "https://huggingface.co/bartowski/Qwen_Qwen3-32B-GGUF/resolve/533fbb1ae5f2ce96c9171acc169e1f68f9352eca/Qwen_Qwen3-32B-IQ2_XXS.gguf",
+      "prefix_bytes": 6291456,
+      "prefix_sha256": "153a8f28f6e86d6c13699f73e78fc8812e4c9c04017f51105015336da231805d",
+      "template_sha256": "5595e8741bb5500f9d395e05a0aefe6ca1e8d54c5dd8b98bcf7760d895fdc6e6",
+      "geometry": {
+        "qwen3.block_count": 64,
+        "qwen3.context_length": 32768,
+        "qwen3.embedding_length": 5120,
+        "qwen3.attention.head_count": 64,
+        "qwen3.attention.head_count_kv": 8,
+        "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+        "qwen3.attention.key_length": 128,
+        "qwen3.attention.value_length": 128
+      },
+      "tensor_type_counts": {
+        "0": 257,
+        "10": 9,
+        "12": 64,
+        "13": 1,
+        "16": 376
+      },
+      "min_free_bytes_with_existing_reserve": 22441686336,
+      "shortfall_at_sample_bytes": 15782356288
+    },
+    "IQ3_XXS": {
+      "filename": "Qwen_Qwen3-32B-IQ3_XXS.gguf",
+      "bytes": 12821037376,
+      "publisher_lfs_sha256": "8c092b7d36a5bbefed6ccaf8d89a95ab889b1905acae2db0d860f151155f9b41",
+      "url": "https://huggingface.co/bartowski/Qwen_Qwen3-32B-GGUF/resolve/533fbb1ae5f2ce96c9171acc169e1f68f9352eca/Qwen_Qwen3-32B-IQ3_XXS.gguf",
+      "prefix_bytes": 6291456,
+      "prefix_sha256": "44c84dd343b7800270574308e595e019e33144e0af17cbc4257bb0909b926acd",
+      "template_sha256": "5595e8741bb5500f9d395e05a0aefe6ca1e8d54c5dd8b98bcf7760d895fdc6e6",
+      "geometry": {
+        "qwen3.block_count": 64,
+        "qwen3.context_length": 32768,
+        "qwen3.embedding_length": 5120,
+        "qwen3.attention.head_count": 64,
+        "qwen3.attention.head_count_kv": 8,
+        "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+        "qwen3.attention.key_length": 128,
+        "qwen3.attention.value_length": 128
+      },
+      "tensor_type_counts": {
+        "0": 257,
+        "12": 64,
+        "13": 1,
+        "18": 192,
+        "21": 65,
+        "22": 128
+      },
+      "min_free_bytes_with_existing_reserve": 26242810176,
+      "shortfall_at_sample_bytes": 19583480128
+    },
+    "Q4_K_M": {
+      "filename": "Qwen_Qwen3-32B-Q4_K_M.gguf",
+      "bytes": 19762149696,
+      "publisher_lfs_sha256": "e41ec56ddd376963a116da97506fadfccb50fb402bb6f3cb4be0bc179a582bd6",
+      "url": "https://huggingface.co/bartowski/Qwen_Qwen3-32B-GGUF/resolve/533fbb1ae5f2ce96c9171acc169e1f68f9352eca/Qwen_Qwen3-32B-Q4_K_M.gguf",
+      "prefix_bytes": 6291456,
+      "prefix_sha256": "a01a8250e1859da54047201e375a6a2f9244bf02eb251079d146b262aa140a81",
+      "template_sha256": "5595e8741bb5500f9d395e05a0aefe6ca1e8d54c5dd8b98bcf7760d895fdc6e6",
+      "geometry": {
+        "qwen3.block_count": 64,
+        "qwen3.context_length": 32768,
+        "qwen3.embedding_length": 5120,
+        "qwen3.attention.head_count": 64,
+        "qwen3.attention.head_count_kv": 8,
+        "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+        "qwen3.attention.key_length": 128,
+        "qwen3.attention.value_length": 128
+      },
+      "tensor_type_counts": {
+        "0": 257,
+        "12": 385,
+        "14": 65
+      },
+      "min_free_bytes_with_existing_reserve": 33183922496,
+      "shortfall_at_sample_bytes": 26524592448
+    },
+    "Q5_K_M": {
+      "filename": "Qwen_Qwen3-32B-Q5_K_M.gguf",
+      "bytes": 23214831936,
+      "publisher_lfs_sha256": "7fdd925c783007dc039e335a1ae0d792fff081e023b48d7fc86e781aa6344949",
+      "url": "https://huggingface.co/bartowski/Qwen_Qwen3-32B-GGUF/resolve/533fbb1ae5f2ce96c9171acc169e1f68f9352eca/Qwen_Qwen3-32B-Q5_K_M.gguf",
+      "prefix_bytes": 6291456,
+      "prefix_sha256": "3ccf57c3c82461edafcb5f783e0e3b8b2d5d83cf6c91f44b893ae3f52008faa6",
+      "template_sha256": "5595e8741bb5500f9d395e05a0aefe6ca1e8d54c5dd8b98bcf7760d895fdc6e6",
+      "geometry": {
+        "qwen3.block_count": 64,
+        "qwen3.context_length": 32768,
+        "qwen3.embedding_length": 5120,
+        "qwen3.attention.head_count": 64,
+        "qwen3.attention.head_count_kv": 8,
+        "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+        "qwen3.attention.key_length": 128,
+        "qwen3.attention.value_length": 128
+      },
+      "tensor_type_counts": {
+        "0": 257,
+        "13": 385,
+        "14": 65
+      },
+      "min_free_bytes_with_existing_reserve": 36636604736,
+      "shortfall_at_sample_bytes": 29977274688
+    },
+    "Q6_K": {
+      "filename": "Qwen_Qwen3-32B-Q6_K.gguf",
+      "bytes": 26883306816,
+      "publisher_lfs_sha256": "a2769b0ded67d384cbfd42e740c61feec4207566b86f36f3d915da2248f291b6",
+      "url": "https://huggingface.co/bartowski/Qwen_Qwen3-32B-GGUF/resolve/533fbb1ae5f2ce96c9171acc169e1f68f9352eca/Qwen_Qwen3-32B-Q6_K.gguf",
+      "prefix_bytes": 6291456,
+      "prefix_sha256": "0000d31ffab5f0202aa7c629f5a11c783611d45f98749bd90b4b884f57a0e266",
+      "template_sha256": "5595e8741bb5500f9d395e05a0aefe6ca1e8d54c5dd8b98bcf7760d895fdc6e6",
+      "geometry": {
+        "qwen3.block_count": 64,
+        "qwen3.context_length": 32768,
+        "qwen3.embedding_length": 5120,
+        "qwen3.attention.head_count": 64,
+        "qwen3.attention.head_count_kv": 8,
+        "qwen3.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+        "qwen3.attention.key_length": 128,
+        "qwen3.attention.value_length": 128
+      },
+      "tensor_type_counts": {
+        "0": 257,
+        "14": 450
+      },
+      "min_free_bytes_with_existing_reserve": 40305079616,
+      "shortfall_at_sample_bytes": 33645749568
+    }
+  },
+  "sampled_drive_free_bytes": 6659330048,
+  "regular_disk_reserve_bytes": 13421772800,
+  "kv_payload_single_slot": {
+    "2048": {
+      "f16_mib": 512.0,
+      "q8_0_mib": 272.0,
+      "q4_0_mib": 144.0
+    },
+    "4096": {
+      "f16_mib": 1024.0,
+      "q8_0_mib": 544.0,
+      "q4_0_mib": 288.0
+    },
+    "8192": {
+      "f16_mib": 2048.0,
+      "q8_0_mib": 1088.0,
+      "q4_0_mib": 576.0
+    },
+    "16384": {
+      "f16_mib": 4096.0,
+      "q8_0_mib": 2176.0,
+      "q4_0_mib": 1152.0
+    },
+    "32768": {
+      "f16_mib": 8192.0,
+      "q8_0_mib": 4352.0,
+      "q4_0_mib": 2304.0
+    },
+    "65536": {
+      "f16_mib": 16384.0,
+      "q8_0_mib": 8704.0,
+      "q4_0_mib": 4608.0
+    },
+    "131072": {
+      "f16_mib": 32768.0,
+      "q8_0_mib": 17408.0,
+      "q4_0_mib": 9216.0
+    }
+  },
+  "kv_assumptions": {
+    "key_and_value_head_dim": 128,
+    "quantized_elements_per_block": 32,
+    "q8_0_bytes_per_block": 34,
+    "q4_0_bytes_per_block": 18,
+    "excludes": [
+      "runtime buffers",
+      "alignment beyond nominal rows",
+      "snapshot copies",
+      "allocator or OS overhead"
+    ],
+    "q8_or_q4_value_cache_requires_flash_attention_in_pinned_runtime": true,
+    "context_above_32768_requires_separate_yarn_validation": true
+  }
+}
