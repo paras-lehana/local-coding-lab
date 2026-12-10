@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 44,
+  "declared_observed_identity_count": 45,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1595,7 +1595,29 @@
       "checklist_complete": false,
       "checklist_reference": "docs/model-research/2026-12-10/qwen3-14b-iq3-xxs.md",
       "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "bharatgenai/Param2-17B-A2.4B-Thinking",
+      "display_name": "BharatGen Param2-17B-A2.4B-Thinking Q2_K",
+      "stage": "response_observed",
+      "artifact_sha256": "6bc7f17b2cc872ecceac62787651a9208efb76a54c0bc0f273733023d8dc1854",
+      "evidence_reference": "reports/2026-12-10-param2-q2-cpu4k-literal-first.json",
+      "evidence_sha256": "d3f9d2d015b5b5b0eeda1bd7def0289d57e0c997a59b3db04a7d68ce0ecdd182",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Four visible native responses in a closed 4K CPU scope. One delimiter stop and three length limits; zero exact literal passes.",
+      "source": {
+        "repo": "bharatgenai/Param2-17B-A2.4B-Thinking",
+        "revision": "a49618234cc317129db8c77778973d3b2bb0d6d1",
+        "url": "https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking/tree/a49618234cc317129db8c77778973d3b2bb0d6d1",
+        "license": "apache-2.0",
+        "architecture": "param2moe",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "model_report": "docs/model-research/2026-12-10/param2-17b-low-bit.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-10/param2-17b-low-bit.md",
+      "checklist_status": "incomplete"
     }
   ],
-  "public_report_pins_reviewed_utc": "2026-12-10T02:50:05.668986+00:00"
+  "public_report_pins_reviewed_utc": "2026-12-10T04:25:32.702463+00:00"
 }

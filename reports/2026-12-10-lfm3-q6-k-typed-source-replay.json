@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-10",
+  "model": "LiquidAI LFM3-1.7B",
+  "variant": "Q6_K",
+  "scope": "Exact Q4 typed final-turn pair, new publisher weight",
+  "artifact": {
+    "filename": "LFM3-1.7B-Q6_K.gguf",
+    "bytes": 1427638304,
+    "sha256": "54e1bd947c77167823d45bf495f1c3e2d226ca7fb242f83cfa141ee3a6ab55c6",
+    "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/LFM3-1.7B-Q6_K.gguf"
+  },
+  "full_transfer_sha256": "0088495ad4f66ba6f7b74f22f048d3b3119976babde03d161a10c361d456d67b",
+  "resident_cap_gib": 2,
+  "slot_tokens": 8192,
+  "runtime": "b13016 CPU no-prefetch",
+  "weight_and_alias_only_launch_difference": true,
+  "cpu_only": true,
+  "cpu_kv_mib": [
+    96.0,
+    5.0
+  ],
+  "ready_seconds": 4.1560000000026776,
+  "min_available_ram_gib": 6.188896179199219,
+  "peak_working_set_gib": 1.542449951171875,
+  "command_sha256": "3db8c6a60442b3b6ae17be769ec7ef38cbbcaad5e10635d42ac568b45892f513",
+  "native_receipt_sha256": "7e291eaaefffee40b8244bab8b6feba042b00f7f002f3ed332fbb28755585d43",
+  "q4_control_report_sha256": "217025009551b97a201c37f1e10a31ff1cccae90b6ae42891b922eeaa085792e",
+  "closed_with_unchanged_events": true,
+  "requested_type_schema": true,
+  "cases": {
+    "eager-3-typed-json": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "tools_disabled": true,
+      "source_request_sha256": "306b8dbd3075fcef891a374e2bcaef0514a771066d3f1f37002880bebe83dd69",
+      "request_sha256": "dd6199051cdfcd16a0a01dd3761bb4b4a696fe52bbfc22a61f407f86d9dd9467",
+      "response_sha256": "2d52751a261bc838bfd18207b43d06ed0defb19ca31ef6ebfc67c7da5f7cc213",
+      "wire": {
+        "wall_seconds": 47.0,
+        "finish_reason": "stop",
+        "first_event_seconds": 28.296999999991385,
+        "first_content_seconds": 28.296999999991385,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 238,
+        "prompt_tokens": 2441,
+        "total_tokens": 2679,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 2441,
+        "prompt_ms": 28253.445,
+        "prompt_per_token_ms": 11.574537074969275,
+        "prompt_per_second": 86.39654385509449,
+        "predicted_n": 238,
+        "predicted_ms": 18697.575,
+        "predicted_per_token_ms": 78.89272151898734,
+        "predicted_per_second": 12.675440531726707
+      },
+      "visible_characters": 788,
+      "grade": {
+        "strict_json": true,
+        "strict_schema": false,
+        "facts_ok": 5,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 3,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "actual_render_sha256": "249e2ef41e40a2acfb18a995809c650957fb0605538e1148268b744e2dfebca6",
+      "same_render_as_q4": true,
+      "exact_delivered_source_count": 6,
+      "matches_wire_type_schema": true,
+      "source_grade": {
+        "strict_json": true,
+        "strict_schema": false,
+        "facts_ok": 5,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 3,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "visible_sha256": "7b451f8f1f5e7f7dc598aceb1fef3e791b8cb6dd881a2210550c2f614c2c64d5",
+      "q4_control_grade": {
+        "strict_json": true,
+        "strict_schema": false,
+        "facts_ok": 5,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 1,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "q4_control_seconds": 45.17200000000594
+    },
+    "deferred-3-typed-json": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "tools_disabled": true,
+      "source_request_sha256": "9c11f19bbec25fa70c2e202f777a23e989c6ea7964f817649c9c4e332ae21d65",
+      "request_sha256": "af1859b50d1169040d7451fa17c622651953c7f625d9f764b0e7a089ac70231a",
+      "response_sha256": "641d2412ac54f4c309dc8a8182bdec0bfcde3f7af1ea0892ad848cd600eef152",
+      "wire": {
+        "wall_seconds": 67.78099999998813,
+        "finish_reason": "stop",
+        "first_event_seconds": 40.875,
+        "first_content_seconds": 40.875,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 319,
+        "prompt_tokens": 3476,
+        "total_tokens": 3795,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 3476,
+        "prompt_ms": 40818.393,
+        "prompt_per_token_ms": 11.742920886075948,
+        "prompt_per_second": 85.15768859396303,
+        "predicted_n": 319,
+        "predicted_ms": 26911.847,
+        "predicted_per_token_ms": 84.62844968553459,
+        "predicted_per_second": 11.816357309106284
+      },
+      "visible_characters": 1001,
+      "grade": {
+        "strict_json": true,
+        "strict_schema": false,
+        "facts_ok": 3,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 1,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "actual_render_sha256": "ca791185b0179abeb3c99d8e34e2800bbdf4a28536f39363167ddc32e4005bfd",
+      "same_render_as_q4": true,
+      "exact_delivered_source_count": 6,
+      "matches_wire_type_schema": true,
+      "source_grade": {
+        "strict_json": true,
+        "strict_schema": false,
+        "facts_ok": 3,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 1,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "visible_sha256": "5e0240a46d2542280f52498ad4f0030e894771fdce3f5921c905fa6bc680bedf",
+      "q4_control_grade": {
+        "strict_json": true,
+        "strict_schema": false,
+        "facts_ok": 3,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 1,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "q4_control_seconds": 71.84300000000803
+    }
+  }
+}

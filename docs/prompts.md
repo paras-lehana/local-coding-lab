@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**10 December · distinguish a working native loader from an instruction-quality pass.** The compact Param2 run added observed checkpoint 45 and scored 0/4 on the exact short prompts. The matched LFM3 Q6_K replays improved citations only in the eager history. The remaining Flash Q2 shard was exactly identified, checked against both restoration pins and retired for the next cohort. [Status and pending variants](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)
+
+**10 December · grade the actual Qwen3-14B file turns.** Verified all six exact tool results, the 1,628-token final native prompt and the unchanged JSON answer. The cohort finishes within the ordinary 1,200 s allowance. Timeout, cache directory and Hindi status are wrong, and five citations support correct facts. Record the separately refused high-reasoning mate and continue the LFM3 higher-precision comparison. [Exact file workflow](../reports/2026-12-10-qwen3-14b-iq3-six-files-off.json)
+
 **10 December · finish the first IQ3 dense comparison.** Verified three exact normal responses and one RAM-stopped Hindi case. At the same CPU profile the publisher's thinking setup delivered the greeting in 238.31 s and the thinking-off setup delivered it in 7.22 s. Appended distinct model evidence and queued the next source and Param2 checks. [Qwen3-14B model report](model-research/2026-12-10/qwen3-14b-iq3-xxs.md)
 
 **10 December · measure useful file behavior in the smaller memory profile.** The 0.6B Q8 case reaches a normal final after reading five exact sources and failing the Claude path. The grade remains 3/9 facts and 0/8 citations. The 14B IQ3_XXS transfer verified in parallel with no native inference during the transfer. The separately isolated Param-1-7B transfer follows the tiny Qwen Job closure. [Current results](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)

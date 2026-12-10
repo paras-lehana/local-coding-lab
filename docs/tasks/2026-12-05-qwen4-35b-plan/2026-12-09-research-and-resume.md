@@ -1,12 +1,16 @@
 # December 9 · Qwen4, Inkling and the next engine comparison
 
+The 58-checkpoint roster now records **45 with native responses**, **13 awaiting a first response** and **five more to reach 50**. All 58 expanded checklists still have open work. Exact file grounding remains led by **Qwen4 35B Q4**, with **9/9 facts and 8/8 citations** in the six-file workflow. [Checkpoint and evidence catalog](../../../catalog/model-identities.json) · [Rankings by measured task](#status-and-ranking)
+
 | Work | Status on 10 December |
 |---|---|
-| Compact Qwen3-14B actual project files | The CPU 4K thinking-off workflow is active. Repeat with a 256-token reasoning ceiling at the same working-set cap when admission holds. Keep the recovered paths, terminal answer, facts and citations together. |
-| LFM3 precision | Q4 typed final replays are closed. Q6_K and QAD Q4_0 are queued on the same two exact prompts. Q8_0 and matched code remain pending. |
-| Param2 and the next two Mistral releases | Param2 Q2_K is fully verified and awaits its smaller CPU scope. Mistral Small and Magistral follow with the reviewed single-shard storage contingency. |
+| Compact Qwen3-14B actual project files | Thinking off finished in 1,147.38 s with six exact reads, 6/9 facts and 5/8 citations. The cap-256 launch deferred at 7.91 GiB available RAM. Repeat with the same 4 GiB cap when fresh admission holds. |
+| LFM3 precision | Q6_K matched Q4's eager 5/9 facts and improved citations from 1/8 to 3/8. The deferred history stayed 3/9 and 1/8. QAD Q4_0 verified and awaits its compact CPU rerun. Q8_0 and matched code remain open. |
+| Param2 and the next two Mistral releases | Param2 Q2_K returned native text in all four cases and scored 0/4 exact. Check publisher sampling and prompt handling, then match against a higher precision. Mistral Small is transferring after the verified Flash shard rotation. |
 | Ranked follow-up | Run the intact and pruned Flint 1.1 pair with equal precision, then test higher precision and code repair on preserved feedback. Keep the host-specific measurements separate from the author’s results. |
 | Long-context and editor | Qwen4's occupied 12,267-token replay and four checkpoint settings are measured. The actual accepted edit, fresh rule, higher-precision PLE load and CUDA retest remain pending. |
+
+**10 December · observed identity 45 and next storage rotation.** Param2 Q2_K first served at 4K with a 3.5 GiB resident ceiling. It missed the English greeting and the exact Hindi path in both thinking conditions. LFM3 Q6_K improved citations in one of the two byte-matched replays. The exact remaining Flash Q2 shard was subsequently removed after both restoration ranges and its full SHA-256 passed. E: free space rose from **12.82 to 39.64 GiB** before the Mistral Small transfer. Flash Q2's full restore with reserve needs **74.36 GiB** free. Its unfinished benchmark cells stay open. [Param2 report](../../model-research/2026-12-10/param2-17b-low-bit.md) · [LFM3 precision](../../../reports/2026-12-10-lfm3-q6-k-typed-source-replay.json) · [Flash restoration and actual rotation](../../../reports/2026-12-10-flash-q2-remaining-shard-rotation.json)
 
 **10 December · check Flint 1.1 expert pruning as a distinct control.** The unpruned IQ2 and IQ3 weight pins are **11.09 GiB** and **13.58 GiB**. A new community REAP50 IQ2 file is **6.13 GiB** and keeps half the routed experts. Its publisher comparison at the same bit rate loses solved code cases. Use intact IQ2 first for the paired local fixture and establish whether pruning also hurts exact instructions, citations and protected paths. The requested Flint Max name remains unresolved in the publisher listing. [Pinned intact and pruned tests](../../model-research/2026-12-10/flint11-reap50-and-intact.md)
 
@@ -17,6 +21,8 @@
 **10 December · LFM3 typed output completes both archived final turns.** Exact six-file bodies reached both requests. The eager history returns **5/9 facts and 1/8 grounded citations**, and the deferred history returns **3/9 and 1/8**. Both match the wire type schema and fail the fuller task rubric. The two exact generic JSON peers scored zero and echoed file payloads. The next Param2 Q2_K transfer began after the owned replay closed. [Typed source replay](../../../reports/2026-12-10-lfm3-typed-source-answer-replay.json)
 
 **10 December · Qwen3-14B IQ3_XXS qualifies as checkpoint 44.** Exact `READY` took **7.22 s** with thinking off and **238.31 s** with thinking on and cap 256. Thinking off copied the Hindi path in **24.61 s**. The fourth case stopped before a visible Hindi reply when available RAM fell to **2.96 GiB**. The isolated Job closed with unchanged monitored events. The serial queue moves through LFM3 typed-source replay, the first eligible Param2 low-bit scope and two matched Qwen3-14B file-source settings. [Qwen3-14B model report](../../model-research/2026-12-10/qwen3-14b-iq3-xxs.md)
+
+The fresh Qwen3-14B file workflow retrieved all six instruction bodies without a repeated call. It identified **6/9 facts and 5/8 grounded citations** from the original source returns. Its cache, timeout and Hindi values need correction. It trails the Qwen4 Q4 and Qwen3.5-9B trials on the same six-file fixture. [Unchanged exact file result](../../../reports/2026-12-10-qwen3-14b-iq3-six-files-off.json)
 
 **10 December · BharatGen Param-1-7B base qualifies as checkpoint 43.** Native Q2_K raw completion returned a natural greeting in **0.53 s**, then returned a constant for addition and changed the supplied Hindi path. CPU f16 K/V used **120 MiB** and peak residency was **2.41 GiB**. Its distinct small base-model role warrants bilingual continuation and a separate Q4 comparison. The staged Qwen3-14B IQ3 native qualification follows it. [Param-1-7B model report](../../model-research/2026-12-10/param1-7b-base-q2.md) · [Exact four completions](../../../reports/2026-12-10-param1-7b-base-q2-cpu-first-qualification.json)
 
@@ -102,7 +108,7 @@ The roster has **44 identities with sealed model replies out of 58**, **14 await
 |---|---|
 | Qwen and Qwen-based distillations | Qwen3-32B, Qwen2.5-Coder-32B and DeepSeek-R1-Distill-Qwen-32B. |
 | Mistral | Mistral-Small-3.2-24B and Magistral-Small-2509. Devstral-Small-2507 completed its first two native literal replies. |
-| Indian-language models | Sarvam-30B, Sarvam-M-24B and Param-2-17B-A2.4B-Thinking. Keep artifact provenance and literal-path tests in each report. |
+| Indian-language models | Sarvam-30B and Sarvam-M-24B. Param2 and Param-1-7B have first native results, with exact Hindi paths still missed in the tested quants. |
 | Other architectures | Recursive Flint 1.1, K2 Horizon, Nemotron-3.5-Bolt-74B, Inkling-2-Mini, gpt-oss-20B and Granite-4.0-h-small-32B. The scored Recursive Flint deployment and the newly suggested Bolt E4B are separate checkpoints. |
 | Compact additions | The most recent small candidates LFM3 and Nemotron Bolt E4B have both answered native requests. Their workflow checklists remain open. |
 
