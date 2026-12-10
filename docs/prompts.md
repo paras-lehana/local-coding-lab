@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · continue compact and higher-effort comparisons.** Retained the verified Mistral pair through its first RAM deferrals. Queued compact retries, Param2's paired system/sampler control, four original Qwen3 code prompts and the next admitted gpt-oss profile. Verified the pinned Harmony parser offline and measured a working-set trim on idle lab-owned workers. [Current experiments](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)
+
 **10 December · distinguish a working native loader from an instruction-quality pass.** The compact Param2 run added observed checkpoint 45 and scored 0/4 on the exact short prompts. The matched LFM3 Q6_K replays improved citations only in the eager history. The remaining Flash Q2 shard was exactly identified, checked against both restoration pins and retired for the next cohort. [Status and pending variants](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)
 
 **10 December · grade the actual Qwen3-14B file turns.** Verified all six exact tool results, the 1,628-token final native prompt and the unchanged JSON answer. The cohort finishes within the ordinary 1,200 s allowance. Timeout, cache directory and Hindi status are wrong, and five citations support correct facts. Record the separately refused high-reasoning mate and continue the LFM3 higher-precision comparison. [Exact file workflow](../reports/2026-12-10-qwen3-14b-iq3-six-files-off.json)

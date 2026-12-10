@@ -1,5 +1,7 @@
 # BharatGen Param2-17B-A2.4B-Thinking
 
+Two follow-up Jobs are queued with the same Q2_K, seed, 4K native command and four prompts. The first adds the publisher's example system message. The second keeps that message and changes to the example temperature **0.7**, top-k **50** and top-p **0.9**. Each preserves the 512-token total output ceiling. [Publisher inference recipe](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking#-model-inference)
+
 Q2_K is the 45th distinct checkpoint with a local response. All four first-pass English and Hindi literal checks failed. The short screen measures this conversion and runtime with deterministic sampling. It leaves the publisher's native-precision quality, code and more realistic multilingual tasks open.
 
 ## First test on the RTX 3080 PC

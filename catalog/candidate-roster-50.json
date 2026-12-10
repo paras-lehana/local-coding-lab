@@ -1961,7 +1961,7 @@
       "trained_checkpoint_id": "mistralai/Magistral-Small-2509",
       "name": "Magistral-Small-2509 24B",
       "status": "not-tried",
-      "stage": "announced",
+      "stage": "artifact_verified",
       "source": {
         "repo": "mistralai/Magistral-Small-2509",
         "revision": "a31cc96ab10cf19bc42c628fedf1e359e0853c49",
@@ -1985,11 +1985,11 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "medium-conditional",
-      "runtime_gate": "mistral3 graph exists; reasoning history and function parser qualification",
+      "runtime_gate": "Verified IQ2_XXS transfer. First 2K CPU scope deferred before native load at 7.01 GiB RAM, against 8.0 GiB. A 3.5 GiB ceiling retry is queued.",
       "test_question": "Reasoning-focused dense24B versus Devstral coder24B with matched memory",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
+        "artifact_identity": "Community IQ2_XXS full SHA-256 verified; source revision and higher quant pins remain separate.",
         "native_response": "not-tried",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
@@ -2001,8 +2001,19 @@
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/model-research/2026-12-10/mistral-family-low-bit.md",
+      "evidence_reference": "reports/2026-12-10-magistral-small12-iq2-cpu2k-preload.json",
+      "staged_artifact": {
+        "repo": "unsloth/Magistral-Small-2509-GGUF",
+        "revision": "77fe877ee8e44eadf97235a1ad77471678eed310",
+        "files": [
+          {
+            "filename": "Magistral-Small-2509-UD-IQ2_XXS.gguf",
+            "bytes": 6750906560,
+            "expected_sha256": "cc615e9c7b3b4328d102b4e17a71ebb99b221786274a6a93c0ba32438ae14c6f"
+          }
+        ]
+      }
     },
     {
       "roster_id": "M41",
@@ -2129,7 +2140,7 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "medium-conditional",
-      "runtime_gate": "Pinned GGUF architecture and Harmony preview, and x86 MXFP4 base source check passed. Exact full transfer and native effort controls pending.",
+      "runtime_gate": "Pinned GGUF and offline Harmony renderer verified low, medium and high render differently. Full transfer and native efforts pending.",
       "test_question": "Native effort comparison with exact low/medium/high semantics; no invented xhigh",
       "checklist": {
         "status": "incomplete",
@@ -2146,7 +2157,7 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-10/gpt-oss-20b-mxfp4.md",
-      "evidence_reference": "reports/2026-12-10-gpt-oss20b-mxfp4-harmony-preflight.json"
+      "evidence_reference": "reports/2026-12-10-gpt-oss20b-harmony-offline-render.json"
     },
     {
       "roster_id": "M44",

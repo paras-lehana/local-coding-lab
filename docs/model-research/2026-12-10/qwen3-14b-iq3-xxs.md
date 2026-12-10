@@ -1,5 +1,7 @@
 # Qwen3-14B IQ3_XXS on the compact CPU profile
 
+**Next frozen code comparison.** Four unchanged tasks cover TTL/LRU, SQLite islands, TypeScript validation and a two-file invoice. Use the same 4K CPU f16 command and thinking-off mode as the completed six-file result, with a 2,048-token output limit, seed 73 and the 1,200-second per-task cutoff. Record the exact native prompt and grade unchanged code in isolation. The 4 GiB and 3.5 GiB working-set options have separate admissions. The Job is queued after Param2's prompt and sampler pair.
+
 ## Actual project file workflow
 
 The separately admitted **4 GiB** CPU ceiling finished the thinking-off workflow in **1,147.38 s**, inside the 1,200 s comparison window. It started at `AGENTS.md`, read each of the six required files exactly once and included all six verified bodies in the final **1,628-token** native prompt. First visible answer text arrived at **570.63 s** into the workflow. The final contains **291** generated tokens, with native decode about **0.50 tok/s**. Minimum available host RAM was **3.69 GiB**. [Exact six-file receipt and grade](../../../reports/2026-12-10-qwen3-14b-iq3-six-files-off.json)
