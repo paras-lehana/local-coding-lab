@@ -36,6 +36,10 @@ At 1.5 GiB resident the new 4K run reached the same **1,451 input tokens** with 
 
 The 1.5 GiB retry closed at **1,200.14 s** with **162 visible characters**, an opening JSON brace and no terminal answer. First visible text arrived at **783.94 s** after the workflow began. System RAM stayed at or above **4.07 GiB**. It held the same **640 MiB** K/V allocation and reached the same exact file inputs as the larger-cap run. This profile demonstrated file retrieval but did not deliver a gradable answer under the common time limit. The next useful controls are a moderately higher working set at fresh admission and a separate supplied-history replay that can spend the full allowance on the answer. [Closed compact file run](../../../reports/2026-12-10-devstral-iq2-cpu-1p5-files.json)
 
+## First frozen coding reply
+
+Devstral returned a source-only SQLite answer in **350.41 s**, with **117 input tokens**, **57 generated tokens** and first visible text at **25.86 s**. The returned WITH clause follows GROUP BY, and the endpoint grouping does not implement the required interval merge. The exact original reply is pinned for isolated execution after the native queue. The Python TTL/LRU request has started. [Exact SQL source review](../../../reports/2026-12-11-devstral-iq2-coding-sql-source-review.json)
+
 ## Checklist
 
 | Item | Current evidence |
@@ -43,7 +47,7 @@ The 1.5 GiB retry closed at **1,200.14 s** with **162 visible characters**, an o
 | Identity and provenance | Full weight SHA-256 verified on transfer. The pinned GGUF declares 40 layers, 32 query heads, 8 KV heads and 131,072-token native context. |
 | Short-request qualification | Done for the implicit and concise explicit system variants. Empty and fixture-specific prompt variants have renderer evidence and await separate literal replies. |
 | Instructions and actual files | Six exact tool results reached a 1,451-token native request at both caps. The 4.5 GiB attempt crossed the RAM floor. The 1.5 GiB attempt reached the 20-minute cutoff with a partial answer. Facts and citations remain ungraded. |
-| Executable coding | Frozen SQL islands and Python TTL/LRU queued at 1.5 GiB resident. TypeScript, JavaScript, result review and isolated grading remain open. |
+| Executable coding | SQLite delivered an unchanged source-only query with a syntax defect at 1.5 GiB resident. Its isolated grade is queued, and TTL/LRU is running. TypeScript, JavaScript and expanded coding coverage remain open. |
 | Context and memory | 320 MiB CPU f16 attention at 2K and 640 MiB at 4K. The 4K prefill reached 1,451 actual tokens. Cache precision, higher occupancy and changed-rule reuse require matched trials. |
 | Precision and tuning | Initial UD-IQ2_XXS CPU scope. Q4 weights, CPU q8_0 KV and GPU placement each need an independently admitted profile. The embedded template lacks Qwen-style effort controls. |
 | Advertised strengths | Measure actual tool calls and exact multi-file editing. The source checkpoint is text-only. |

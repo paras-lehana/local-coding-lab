@@ -1,0 +1,64 @@
+{
+  "date_local": "2026-12-11",
+  "model": "Devstral Small 1.1 2507 UD-IQ2_XXS",
+  "scope": "Completed SQLite request and manual source review while the same owned Job collects TTL/LRU",
+  "source_review": {
+    "task": "sql_islands",
+    "response_sha256": "84ced9fe354b709dfa9130b1ae25fea08b038abc420a96d29a5734f616249491",
+    "request_sha256": "625bcf383351ba7b8712c39f3cdcc507e9ef3046a8cbc8ed6d11c0a430cc7c03",
+    "collector_case_sha256": "e95f6129beb3304905b30011eafd373ae786d84fd52d7fed46aa80e5e55674cf",
+    "reviewed_entire_visible_source_sha256": "4e801df05862798f0f729b9a9f7b163fd8172788109e1a5a010e3c93ccc65525",
+    "source_only_presentation": true,
+    "template_tokens": 117,
+    "review_observation": "Whole reply is a single read-only SQL attempt. A WITH clause follows GROUP BY and the query groups by individual start/end columns."
+  },
+  "runtime": "b13016 CPU no-prefetch",
+  "native_command_sha256": "4e097e6f76edf4568c00e6098a6fbada3336be461a6721db1f984508e7abebf0",
+  "slot_tokens": 4096,
+  "cpu_f16_kv_mib": 640,
+  "working_set_cap_gib": 1.5,
+  "case": {
+    "task": "sql_islands",
+    "status": "complete",
+    "finish_reason": "stop",
+    "request_sha256": "625bcf383351ba7b8712c39f3cdcc507e9ef3046a8cbc8ed6d11c0a430cc7c03",
+    "response_sha256": "84ced9fe354b709dfa9130b1ae25fea08b038abc420a96d29a5734f616249491",
+    "usage": {
+      "completion_tokens": 57,
+      "prompt_tokens": 117,
+      "total_tokens": 174,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 117,
+      "prompt_ms": 25788.117,
+      "prompt_per_token_ms": 220.41125641025639,
+      "prompt_per_second": 4.536973366454014,
+      "predicted_n": 57,
+      "predicted_ms": 324542.338,
+      "predicted_per_token_ms": 5795.3988928571425,
+      "predicted_per_second": 0.17255067657767353
+    },
+    "wire": {
+      "wall_seconds": 350.40699999999924,
+      "finish_reason": "stop",
+      "first_event_seconds": 25.860000000000582,
+      "first_content_seconds": 25.860000000000582,
+      "error": null
+    },
+    "input_tokens": 117,
+    "worker_error": null,
+    "behavior_grade": null
+  },
+  "owned_job_at_review": "active",
+  "confined_execution_at_review": "queued",
+  "isolated_score": null,
+  "manual_sql_observations": [
+    "WITH appears after GROUP BY rather than introducing the SELECT.",
+    "Grouping by individual endpoints cannot merge nested and touching ranges."
+  ],
+  "probe_preparation_sha256": "5ad4ee14a1452e4352dc205e49864d776ff6a3a7811ed77a7e78bfcd6f335801"
+}
