@@ -234,6 +234,8 @@ An isolated source overlay explores selecting one tensor from the verified mixed
 
 ## Next exact storage rotation
 
+**11 December.** The 1.5 GiB Devstral file run closed after **1,200.14 s** at the workflow deadline. It retrieved all six files and began an answer, but no fact or citation score is available. Minimum observed available RAM was **4.07 GiB**. The next owned scope advanced to the concise-system Mistral Small arm. [Closed Devstral file evidence](../../../reports/2026-12-10-devstral-iq2-cpu-1p5-files.json)
+
 **11 December.** The compact Devstral run delivered all six exact source bodies into the 1,451-token fourth request. The 20.37 s decode sample measured 832 MiB/s of reads across E:, with 4.31 to 4.34 GiB of Windows RAM available and a fixed 640 MiB KV allocation. Measure a matched higher-residency arm when RAM permits to determine the cost of the smaller working set. [Bounded volume evidence](../../../reports/2026-12-11-devstral-1p5-six-source-volume-window.json)
 
 **11 December.** Queued Devstral's first frozen coding control after Flint's typed replay. It keeps the same 1.5 GiB resident CPU setup as the linked-file run and adds the proven concise system message for the original SQL islands and Python TTL/LRU prompts. Each question keeps the common 1,200 s deadline and 2,048 output-token limit. The command and request capture passed an offline check. Native replies, source review and confined grades are pending.

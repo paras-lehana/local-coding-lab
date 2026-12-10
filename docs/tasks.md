@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · close compact Devstral and advance to Mistral.** Devstral kept all six verified sources and produced 162 visible characters before the 1,200.14 s workflow cutoff. Minimum available RAM was 4.07 GiB and the owned Job closed with unchanged monitored events. Mistral Small has started its matched short-system arm. [Closed file evidence](../reports/2026-12-10-devstral-iq2-cpu-1p5-files.json)
+
 **11 December · verify complete source delivery under tighter RAM.** Devstral's fourth request contains all six exact source bodies and rendered at 1,451 tokens. During 20.37 s of its ongoing decode, E: averaged 832 MiB/s of reads while process-accounted read bytes were unchanged. It reserved 640 MiB of CPU f16 KV and stayed near the 1.5 GiB resident ceiling. The volume sample alone cannot identify the read source. [Volume and residency evidence](../reports/2026-12-11-devstral-1p5-six-source-volume-window.json)
 
 **11 December · seal the four matched Devstral rows and queue actual code.** The ledger retains all 1,389 older attempts. Devstral's real 4K file job remains live. Its SQL islands and Python TTL/LRU requests passed the offline launch and capture checks and wait behind the typed Flint replay. [Configuration pages](../reports/2026-12-11-experiment-tables-devstral-system-pair-v1/index.md)

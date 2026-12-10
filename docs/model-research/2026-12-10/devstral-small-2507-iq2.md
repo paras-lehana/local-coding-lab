@@ -34,13 +34,15 @@ The CPU 4K Job loaded in **6.23 s** and allocated **640 MiB** of f16 K/V, double
 
 At 1.5 GiB resident the new 4K run reached the same **1,451 input tokens** with all six exact sources. A 20.37 s decode sample recorded **832 MiB/s** of reads across E:, **0** additional process-accounted read bytes and **5.10 million** process page faults, including soft faults. Available system RAM was **4.31 to 4.34 GiB** at the endpoints. The mapped weights can generate memory-manager activity independently of process-accounted read I/O. This sample cannot attribute the volume reads to one process. Repeat the same source request at the next admitted higher resident cap to check whether the disk traffic and time to a correct final improve. [Bounded volume sample](../../../reports/2026-12-11-devstral-1p5-six-source-volume-window.json)
 
+The 1.5 GiB retry closed at **1,200.14 s** with **162 visible characters**, an opening JSON brace and no terminal answer. First visible text arrived at **783.94 s** after the workflow began. System RAM stayed at or above **4.07 GiB**. It held the same **640 MiB** K/V allocation and reached the same exact file inputs as the larger-cap run. This profile demonstrated file retrieval but did not deliver a gradable answer under the common time limit. The next useful controls are a moderately higher working set at fresh admission and a separate supplied-history replay that can spend the full allowance on the answer. [Closed compact file run](../../../reports/2026-12-10-devstral-iq2-cpu-1p5-files.json)
+
 ## Checklist
 
 | Item | Current evidence |
 |---|---|
 | Identity and provenance | Full weight SHA-256 verified on transfer. The pinned GGUF declares 40 layers, 32 query heads, 8 KV heads and 131,072-token native context. |
 | Short-request qualification | Done for the implicit and concise explicit system variants. Empty and fixture-specific prompt variants have renderer evidence and await separate literal replies. |
-| Instructions and actual files | Six exact tool returns reached a 1,451-token native request. A RAM stop ended the workflow before its final, so facts and citations remain open. |
+| Instructions and actual files | Six exact tool results reached a 1,451-token native request at both caps. The 4.5 GiB attempt crossed the RAM floor. The 1.5 GiB attempt reached the 20-minute cutoff with a partial answer. Facts and citations remain ungraded. |
 | Executable coding | Frozen SQL islands and Python TTL/LRU queued at 1.5 GiB resident. TypeScript, JavaScript, result review and isolated grading remain open. |
 | Context and memory | 320 MiB CPU f16 attention at 2K and 640 MiB at 4K. The 4K prefill reached 1,451 actual tokens. Cache precision, higher occupancy and changed-rule reuse require matched trials. |
 | Precision and tuning | Initial UD-IQ2_XXS CPU scope. Q4 weights, CPU q8_0 KV and GPU placement each need an independently admitted profile. The embedded template lacks Qwen-style effort controls. |
