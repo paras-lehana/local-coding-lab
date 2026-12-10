@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-11",
+  "scope": "Clean closed native coding group, initial exact source review and queued isolated grade. No Inkling behavior score yet.",
+  "model": "Inkling 2 Mini UD-IQ2_XXS",
+  "cpu_slots": 1,
+  "context_size_tokens": 4096,
+  "native_closure": {
+    "owned_native_receipt_sha256": "001ac86cd3a35abe36a196be43bdfa2cc1b21ff4a13edd70c2608d03cf8ea365",
+    "collector_result_sha256": "5f4e2f4dcf4e4ecfcb5326d6d64ddceedced71bf8b1bfc7ff0ee20d67d39c074",
+    "windows_event_history_sha256": "324eca046f292bfb54f57ff29162353fa0a3d2b0c41986ba99ba9191323b9ad8"
+  },
+  "event_history_entries": 72,
+  "memory": {
+    "sample_count": 1830,
+    "minimum_available_ram_gib": 7.293937683105469,
+    "minimum_available_commit_gib": 29.477497100830078,
+    "peak_process_working_set_gib": 1.5000228881835938
+  },
+  "cases": {
+    "sql_islands": {
+      "native_disposition": "incomplete",
+      "request_sha256": "d7bf7d351e449546765f32a66ea7550ee8bc2a1cfe848e408b7c2409adcec194",
+      "original_case_receipt_sha256": "12e6a64e07dfaaecb3264aa9add7b92e129d357139aaeb0607de467dd9a26d1f",
+      "input_tokens": 137,
+      "response_sha256": null,
+      "finish_reason": null,
+      "usage": null,
+      "timing": null,
+      "native_timing": null
+    },
+    "ttl_lru": {
+      "native_disposition": "complete",
+      "request_sha256": "e04725311b6b6e065b8de4623b64de0bbfd2cb2f31fbacfcc55574bdadd0b265",
+      "original_case_receipt_sha256": "5e127668452c43c653392f65a3e507dbbdb8b97324cb008f598e273e3e8e6e99",
+      "input_tokens": 198,
+      "response_sha256": "186f943771de5832df594cc3cca77b7a5bba9a787541842cb07231ad7740a37f",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 1222,
+        "prompt_tokens": 198,
+        "total_tokens": 1420,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "wall_seconds": 1017.4689999999973,
+        "finish_reason": "stop",
+        "first_event_seconds": 33.01600000000326,
+        "first_content_seconds": 652.1100000000006,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 198,
+        "prompt_ms": 32961.718,
+        "prompt_per_token_ms": 166.47332323232322,
+        "prompt_per_second": 6.006968447457744,
+        "predicted_n": 1222,
+        "predicted_ms": 984441.131,
+        "predicted_per_token_ms": 806.2580925470926,
+        "predicted_per_second": 1.240297628320042
+      },
+      "visible_reply_sha256": "fdb1a18eb432026b12710b58b217d4224086c4715360400a4616ef0f1a3f8538",
+      "visible_characters": 1376,
+      "markdown_fence_delimiters": 0
+    }
+  },
+  "review_sha256": "88da906f924f1b2b9282b208a43daa08daeddb46c45c2e1c71f4644816a54276",
+  "source_selection": {
+    "status": "reviewed-for-isolated-grade",
+    "observation": "The unchanged source parses as a single TTLCache class with no imports. It stores entries in a plain dict, then uses move_to_end on reads and updates and passes last=False to dict.popitem when full. These calls can fail at runtime.",
+    "original_case_receipt_sha256": "5e127668452c43c653392f65a3e507dbbdb8b97324cb008f598e273e3e8e6e99",
+    "original_visible_sha256": "fdb1a18eb432026b12710b58b217d4224086c4715360400a4616ef0f1a3f8538",
+    "selection": {
+      "kind": "whole-answer"
+    },
+    "source_sha256": "7f3846665c60dfd41c906e529299cc3930c97c86cc39d0e3ec1e2aa8f80cba98"
+  },
+  "ttl_behavior_score": null,
+  "original_sql_deadline_evidence": "reports/2026-12-11-inkling-mini-sql-deadline-and-controls.json"
+}

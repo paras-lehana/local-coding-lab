@@ -1,5 +1,7 @@
 # IBM Granite 4.0 H-Small IQ2_XXS
 
+**11 December · isolated grades closed.** The two unchanged replies scored **0/20** on SQLite interval union and **4/34** on Python TTL/LRU. The grader reached all expected checks. The Python result passed the four invalid-constructor checks and failed all 30 operation traces. Both original replies also failed the source-only requirement. The small 2K/4K cache allocation still makes this checkpoint useful as a hybrid-memory comparison. [Exact reviewed scores](../../../reports/2026-12-11-granite-h-small-iq2-cpu4k-frozen-code-reviewed.json)
+
 **11 December.** The closed 4K coding run returned its SQLite query in **198.88 s** and Python TTL/LRU in **294.95 s**. Both failed the raw source-only requirement. The Python fence parses, but the implementation rejects fractional TTL, evicts by expiry, does not promote cache hits and returns expired values at the boundary. The SQL reply surrounds the query with prose and uses limits that drop intervals. Both original replies are hash-pinned for isolated grading. [Coding delivery and exact review](../../../reports/2026-12-11-granite-h-small-iq2-cpu4k-coding-delivery.json)
 
 **11 December.** The 4K CPU file workflow returned strict JSON in **232.11 s** after reading only **1/6** exact sources. It scored **2/9 facts and 0/8 grounded citations**, failed the answer schema and overstated its read inventory. The first and only returned file was `AGENTS.md`. The **752-token** final request, 64 MiB f16 attention cache, 147.48 MiB recurrent state and **5.86 GiB** minimum available host RAM are independently recorded. The scheduled two-task code screen uses the same 4K launch and the frozen SQLite and Python TTL/LRU prompts at the original 1,200-second per-prompt allowance. Review any completed original source before isolated execution. [Exact delivery and grades](../../../reports/2026-12-11-granite-h-small-iq2-cpu4k-linked-files.json)
@@ -26,7 +28,7 @@ The loaded CPU runtime measured **32.00 MiB** of attention K/V and **147.48 MiB*
 | Identity and reproducibility | Exact publisher/quantizer pins, verified weights, CPU settings, RAM/commit and closed Job receipt recorded. |
 | Native responses | Both requests finished. Exact greeting passed and exact Hindi filename failed. |
 | Instructions and file references | 4K received only AGENTS.md and scored 2/9 facts and 0/8 grounded citations. Omission and changed-rule reads remain open. |
-| Executable coding | Both frozen answers finished and failed source-only format. Isolated behavior grades and an actual editor edit are pending. |
+| Executable coding | Both frozen answers finished and failed source-only format. Isolated SQL scored 0/20 and TTL/LRU 4/34. The remaining frozen tasks and editor edit are open. |
 | Cache and long context | 2K and 4K f16 allocation measured. Repeat and edited histories at larger occupied context, alternate KV and the omission test remain pending. |
 | Precision, seeds and specializations | The IQ2_XXS baseline is measured. The publisher Q4_K_M remains a separate precision arm. Additional sampling, held-out work and literal fidelity remain pending. |
 | Model disposition | Retain the verified weight for file and code tests. The current short replies establish an observed identity and no overall coding rank. |
