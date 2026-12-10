@@ -4,6 +4,8 @@
 
 The pinned ggml conversion is **12,109,566,624 bytes**. OpenAI's weights use MXFP4 for the MoE portion, so this is the native low-precision reference for the checkpoint. The verified GGUF header declares 24 blocks, 32 experts with four used per token and 131,072 tokens of model context. It embeds a Harmony chat template with a `reasoning_effort` control. The installed CPU build's source contains the architecture and the x86 MXFP4 dot-product function. Native loading on this host remains open. [OpenAI model and instructions](https://huggingface.co/openai/gpt-oss-20b) · [Harmony renderer](https://github.com/openai/harmony) · [Artifact and runtime preflight](../../../reports/2026-12-10-gpt-oss20b-mxfp4-harmony-preflight.json)
 
+**10 December · current transfer gate.** The exact target plus the 12.50 GiB reserve needs **25,531,339,424 bytes** free. The E volume had **13,948,641,280 bytes** free, a shortfall of **11,582,698,144 bytes**. The apparent staging entries for Qwen3.5-9B and Dory resolve through a junction to another volume, so removing them would reclaim zero bytes on E. The new Qwen3.5 Q5 native preflight stopped at the junction before touching the model. A rotation plan must use physically E-resident weights with closed evidence and exact recovery pins. [Older Q5 duplicate retirement](../../../reports/2026-12-04-qwen35-9b-q5-artifact-retirement.json)
+
 | Test | Held constant and measured |
 |---|---|
 | First 2K CPU qualification | Use one f16 slot, no-prefetch mmap and the embedded Harmony template. Check exact English and Hindi literals with low effort. Verify the actual templated effort and visible/reasoning boundaries. |
