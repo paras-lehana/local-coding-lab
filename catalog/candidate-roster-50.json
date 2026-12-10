@@ -3,7 +3,7 @@
   "review_date": "2026-12-10",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "41 distinct response-observed identities across 57 source-pinned targets. Sixteen targets await a qualifying reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
+  "counting_note": "43 distinct response-observed identities across 58 source-pinned targets. Fifteen targets await a sealed qualifying reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -1578,7 +1578,7 @@
       "trained_checkpoint_id": "Qwen/Qwen3-14B",
       "name": "Qwen3-14B",
       "status": "not-tried",
-      "stage": "announced",
+      "stage": "artifact_verified",
       "source": {
         "repo": "Qwen/Qwen3-14B",
         "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
@@ -1602,11 +1602,11 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "medium-conditional",
-      "runtime_gate": "qwen3 source exists; staged small-context partial GPU before long context",
+      "runtime_gate": "IQ3_XXS is installed and hash-verified. The guarded CPU 4K native test with paired reasoning controls remains pending.",
       "test_question": "Dense scaling in accuracy per memory; don't inherit Qwen3-8B answers",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
+        "artifact_identity": "Exact 5.53 GiB IQ3_XXS full SHA-256 verified. Publisher Q4 and converter IQ2 through Q6 pins kept as separate options.",
         "native_response": "not-tried",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
@@ -1618,8 +1618,19 @@
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/model-research/2026-12-07/dense14b-coding-and-reasoning-plan.md",
+      "evidence_reference": "reports/2026-12-10-qwen3-14b-iq3-xxs-weight-verified.json",
+      "staged_artifact": {
+        "repo": "bartowski/Qwen_Qwen3-14B-GGUF",
+        "revision": "bd080f768a6401c2d5a7fa53a2e50cd8218a9ce2",
+        "files": [
+          {
+            "filename": "Qwen_Qwen3-14B-IQ3_XXS.gguf",
+            "bytes": 5942666272,
+            "expected_sha256": "a814fb65a1600c17db566cfc8496cadcb5be0883a58b33d289a9e3eefc157c14"
+          }
+        ]
+      }
     },
     {
       "roster_id": "M34",
@@ -2555,17 +2566,17 @@
         "total_bytes": 639447744,
         "scope": "Own stopped CPU-only2K cold/repeat greetings; no coding or editor qualification."
       },
-      "fit_tier": "observed-greeting-only-no-code-or-IDE-qualification",
-      "runtime_gate": "Own CPU-only2K original2.25GiB commit gate; separate16K profile not tried.",
+      "fit_tier": "compact-native-files-observed",
+      "runtime_gate": "CPU at 2K, 4K, 8K and allocated 16K. The 4K exact tool run uses 448 MiB f16 K/V and 1.12 GiB peak working set.",
       "test_question": "Measure CPU-only footprint, then independently qualify files/code/context/editor; no intelligence claim from hi.",
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
-        "actual_file_grounding": "not-tried",
-        "common_coding": "not-tried",
-        "long_context": "not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
+        "actual_file_grounding": "Five of six exact files prefilled. Missing dot in Claude path. The final scores 3/9 facts and 0/8 grounded citations.",
+        "common_coding": "Observed TTL definition-time failure and JavaScript 0/8. Remaining common cases pending.",
+        "long_context": "Measured 4K and 8K CPU cache allocations/residency at up to 3072 actual tokens. The separate allocated 16K slot delivered around 1K source tokens.",
+        "useful_precision_and_settings": "Q8_0 weights with matched CPU f16/q8_0 cache. Other weight precision and model thinking settings remain open.",
         "model_specific_usp": "not-tried",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "not-tried",
@@ -2829,6 +2840,54 @@
       },
       "model_report": "docs/model-research/2026-12-09/nemotron-bolt-e4b.md",
       "evidence_reference": "reports/2026-12-10-nemotron-bolt-e4b-q4-first-cpu-qualification.json"
+    },
+    {
+      "roster_id": "M58",
+      "trained_checkpoint_id": "bharatgenai/Param-1-7B",
+      "name": "BharatGen Param-1-7B base Q2_K",
+      "status": "observed-inference",
+      "stage": "response_observed",
+      "source": {
+        "repo": "bharatgenai/Param-1-7B",
+        "revision": "a7da1cceb2e9f591c31b3a3a9be37fe63bc5e454",
+        "url": "https://huggingface.co/bharatgenai/Param-1-7B/tree/a7da1cceb2e9f591c31b3a3a9be37fe63bc5e454",
+        "license": "apache-2.0",
+        "architecture": "Param1MoEForCausalLM",
+        "scope": "The 7B multilingual base is a distinct checkpoint from Param-1 2.9B Instruct and Param2."
+      },
+      "artifact": {
+        "repo": "arunmcops/Param-1-7B-GGUF",
+        "revision": "0ebb0e7c8dfd47aaae14c257d87e7c35d7790e6d",
+        "url": "https://huggingface.co/arunmcops/Param-1-7B-GGUF/tree/0ebb0e7c8dfd47aaae14c257d87e7c35d7790e6d",
+        "files": [
+          {
+            "filename": "Param-1-7B-Q2_K.gguf",
+            "bytes": 2524393568,
+            "expected_sha256": "5961f9b393822431c657d2a0cd1e1bafc91b5260c743ad66a21f899de50654c7"
+          }
+        ],
+        "total_bytes": 2524393568,
+        "scope": "Full exact Q2_K file verified in the native CPU run."
+      },
+      "fit_tier": "compact-base-completion-observed",
+      "runtime_gate": "Windows CPU 2K f16 with 120 MiB K/V, 2.41 GiB peak residency and four answered direct completions.",
+      "test_question": "Can the base model preserve Hindi code identifiers and complete simple code at Q2_K and Q4_K_M?",
+      "checklist": {
+        "status": "incomplete",
+        "artifact_identity": "Publisher and converter pins and full installed Q2_K SHA-256 recorded",
+        "native_response": "Greeting plus Python, Hindi path and Hindi text completions",
+        "actual_file_grounding": "not-tried",
+        "common_coding": "Simple Python continuation parsed and returned an incorrect constant. Full suite pending.",
+        "long_context": "Native 2K slot measured. Occupied 2K or 4K pending.",
+        "useful_precision_and_settings": "First Q2_K, CPU f16 K/V. Q4_K_M, paired cache and repeat sampling pending.",
+        "model_specific_usp": "Hindi path copy and sentence completion observed. Independent bilingual rubric pending.",
+        "live_vscode_latest": "not-tried",
+        "seeds_and_held_out": "not-tried",
+        "report_retirement_review": "pending",
+        "full_checklist_complete": false
+      },
+      "model_report": "docs/model-research/2026-12-10/param1-7b-base-q2.md",
+      "evidence_reference": "reports/2026-12-10-param1-7b-base-q2-cpu-first-qualification.json"
     }
   ]
 }

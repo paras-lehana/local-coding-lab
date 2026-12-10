@@ -1,5 +1,9 @@
 # December 9 · Qwen4, Inkling and the next engine comparison
 
+**10 December · BharatGen Param-1-7B base qualifies as checkpoint 43.** Native Q2_K raw completion returned a natural greeting in **0.53 s**, then returned a constant for addition and changed the supplied Hindi path. CPU f16 K/V used **120 MiB** and peak residency was **2.41 GiB**. Its distinct small base-model role warrants bilingual continuation and a separate Q4 comparison. The staged Qwen3-14B IQ3 native qualification follows it. [Param-1-7B model report](../../model-research/2026-12-10/param1-7b-base-q2.md) · [Exact four completions](../../../reports/2026-12-10-param1-7b-base-q2-cpu-first-qualification.json)
+
+**10 December · the small Qwen workflow completes with weak grounding.** The 0.6B Q8 control takes **51.45 s**, returns **3/9 facts and 0/8 grounded citations**, and omits the leading dot when requesting `.claude/CLAUDE.md`. It retrieves five distinct files across 12 successful calls. Qwen3-14B IQ3_XXS is fully hash-verified at **5.53 GiB**. The independently guarded Param-1-7B base-model transfer is next, followed by the staged 14B qualification at the largest fitting CPU ceiling. [0.6B exact file grade](../../../reports/2026-12-10-qwen3-06b-q8-cpu4k-six-file-grounding.json) · [14B verified transfer](../../../reports/2026-12-10-qwen3-14b-iq3-xxs-weight-verified.json)
+
 **10 December · advance to the compact Qwen3-14B artifact.** Five exact converter headers cover IQ2_XS through Q6_K. IQ3_XXS targets **5.53 GiB** and preserves the full reasoning template. The native load separately deferred at **6.57 GiB** available RAM and **11.15 GiB** available commit. The pinned storage-only scope began after the reviewed Coder-14B Q4 rotation and preserves the exact restore path and incomplete follow-ups. [Weight, cache and settings plan](../../model-research/2026-12-07/dense14b-coding-and-reasoning-plan.md) · [Artifact preflight](../../../reports/2026-12-10-qwen3-14b-community-low-bit-preflight.json) · [Exact rotation and five admission receipts](../../../reports/2026-12-10-qwen3-14b-lowbit-rotation-and-admission.json)
 
 **10 December · Devstral is the 42nd observed checkpoint.** The IQ2_XXS CPU scope closed after exact `READY` in **236.58 s** and exact Hindi path in **244.14 s**. The built-in system prompt used 1,233 greeting tokens. The same greeting with explicit concise system text rendered in 19. The separate 4K workflow delivered all six exact source bodies into a 1,451-token native prompt. A RAM stop at **2.89 GiB** ended the attempt before a final answer or quality score. [Devstral model report](../../model-research/2026-12-10/devstral-small-2507-iq2.md) · [File workflow receipt](../../../reports/2026-12-10-devstral-small2507-iq2-cpu-files.json)
@@ -58,7 +62,7 @@ DeepSeek's forced reasoning closure shifted deliberation into its visible Hindi 
 
 The ledger has **1,466 configuration rows and 1,318 sealed attempts** across **18** pages. The latest append adds three Devstral trials, the unchanged LFM3 invoice grade, five pre-load capacity checks and the exact Coder-14B weight retirement. All 1,309 earlier attempts retain their seals. [Current table](../../../reports/2026-12-10-experiment-tables-devstral-and-capacity-v1/index.md)
 
-The roster now has **42 identities with observed model replies out of 57**, **15 awaiting a qualifying reply** and **zero with all nine expanded checklist areas complete**. LFM3 Q4 returned exact `READY` in **0.406 s** with thinking off and **4.297 s** with it on, at **1.16 GiB** peak residency. Its four 8K file workflows delivered all six sources and exhausted their final output limits. Two subsequent JSON-constrained replays completed by echoing a file result. The frozen code suite collected twelve requests and three matched thinking controls. [LFM3 native evidence](../../../reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json) · [Closed six-file cohort](../../../reports/2026-12-10-lfm3-q4-eager-deferred-real-grounding.json) · [Final-only replays](../../../reports/2026-12-10-lfm3-final-only-vs-json-object.json)
+The roster has **43 identities with sealed model replies out of 58**, **15 awaiting a sealed qualifying reply** and **zero with all nine expanded checklist areas complete**. LFM3 Q4 returned exact `READY` in **0.406 s** with thinking off and **4.297 s** with it on, at **1.16 GiB** peak residency. Its four 8K file workflows delivered all six sources and exhausted their final output limits. Two subsequent JSON-constrained replays completed by echoing a file result. The frozen code suite collected twelve requests and three matched thinking controls. [LFM3 native evidence](../../../reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json) · [Closed six-file cohort](../../../reports/2026-12-10-lfm3-q4-eager-deferred-real-grounding.json) · [Final-only replays](../../../reports/2026-12-10-lfm3-final-only-vs-json-object.json)
 
 | Decision on this PC | Best measured evidence | Remaining weakness |
 |---|---|---|
@@ -76,7 +80,7 @@ The roster now has **42 identities with observed model replies out of 57**, **15
 
 ### Identities still awaiting a qualifying reply
 
-| Family | Open checkpoints in the 57-model roster |
+| Family | Open checkpoints in the 58-model roster |
 |---|---|
 | Qwen and Qwen-based distillations | Qwen3-14B, Qwen3-32B, Qwen2.5-Coder-32B and DeepSeek-R1-Distill-Qwen-32B. |
 | Mistral | Mistral-Small-3.2-24B and Magistral-Small-2509. Devstral-Small-2507 completed its first two native literal replies. |

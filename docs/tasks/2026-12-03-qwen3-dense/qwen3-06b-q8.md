@@ -1,5 +1,11 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+## 10 December actual six-file workflow
+
+The b13016 CPU 4K f16 profile completed the frozen tool workflow in **51.45 s** at **1.12 GiB** peak working set. It made **13** read calls with **12** successful returns covering **five** distinct files. Seven successful calls repeated paths. It requested `claude/CLAUDE.md` without the leading dot and never retrieved the actual `.claude/CLAUDE.md`. The last request prefills those five exact source bodies across a 2,698-token prompt. Its final parses as JSON, misses the strict schema, and scores **3/9 facts** and **0/8 grounded citations**. [Exact tool and grade receipt](../../../reports/2026-12-10-qwen3-06b-q8-cpu4k-six-file-grounding.json)
+
+Use this model for quick integration controls. The result demonstrates the cost of repeated reads and a missing leading dot even when memory and response time are comfortable. The next paired file check supplies the exact six original bodies and holds the question and rubric fixed. That will measure how much of the failure comes from source selection and how much remains in the answer itself.
+
 ## 7 December physical CPU KV measurement
 
 The verified 4K q8_0 runtime allocates **249,561,088 bytes** for CPU KV. Windows reports all **60,929** overlapping 4 KiB pages resident before any prompt. The range includes one boundary page beyond the arena's byte count. The process working set starts at **0.893 GiB** and reaches **0.900 GiB** in these snapshots. Windows sees **63.91 GiB** of total physical RAM, with **14.14 GiB** available at readiness and **13.92 GiB** available after the 3K prompt. These host and process counters include memory outside the cache. [Original trace and page measurements](../../../reports/2026-12-07-qwen3-06b-kv-residency-4096-q8-0-trace-extended.json)

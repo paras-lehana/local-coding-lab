@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 42,
+  "declared_observed_identity_count": 43,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1550,6 +1550,28 @@
       "model_report": "docs/model-research/2026-12-10/devstral-small-2507-iq2.md",
       "checklist_complete": false,
       "checklist_reference": "docs/model-research/2026-12-10/devstral-small-2507-iq2.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "bharatgenai/Param-1-7B",
+      "display_name": "BharatGen Param-1-7B base Q2_K",
+      "stage": "response_observed",
+      "artifact_sha256": "5961f9b393822431c657d2a0cd1e1bafc91b5260c743ad66a21f899de50654c7",
+      "evidence_reference": "reports/2026-12-10-param1-7b-base-q2-cpu-first-qualification.json",
+      "evidence_sha256": "a88c550847b04423253c3292a3fca92a190e28f28e68415b1563eacf671bb1b2",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Exact Q2_K base artifact served three delimiter-stopped native completions and a length-limited Hindi continuation. Code, path and answer-content failures are recorded.",
+      "source": {
+        "repo": "bharatgenai/Param-1-7B",
+        "revision": "a7da1cceb2e9f591c31b3a3a9be37fe63bc5e454",
+        "url": "https://huggingface.co/bharatgenai/Param-1-7B/tree/a7da1cceb2e9f591c31b3a3a9be37fe63bc5e454",
+        "license": "apache-2.0",
+        "architecture": "Param1MoEForCausalLM",
+        "scope": "Publisher metadata and gated source. The tested public converter lists the same base checkpoint."
+      },
+      "model_report": "docs/model-research/2026-12-10/param1-7b-base-q2.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-10/param1-7b-base-q2.md",
       "checklist_status": "incomplete"
     }
   ],
