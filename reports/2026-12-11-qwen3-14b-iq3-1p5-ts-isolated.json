@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-11",
+  "model": "Qwen3-14B IQ3_XXS",
+  "task": "ts_validation",
+  "earlier_native_report": "2026-12-10-qwen3-14b-iq3-1p5-ts.json",
+  "earlier_native_report_sha256": "8e2643475f40903a63dfe4fe1d01bf269a6a4ffb4aed13d60ff07131e07c62b1",
+  "native_inference_repeated": false,
+  "source_for_review": {
+    "task": "ts_validation",
+    "closure": {
+      "receipt_sha256": "ab45dfb7b654206f7e5463f81d9e546bd75249757aed5f7d58a5e5e7db3a6259",
+      "event_history_sha256": "324eca046f292bfb54f57ff29162353fa0a3d2b0c41986ba99ba9191323b9ad8"
+    },
+    "response_sha256": "6425cff7170b51787cd82ba2814de373e66a5cf224290e9d9e93456b37c92734",
+    "request_sha256": "61d0f5e5639fff003677d59a82572d454ca5cdcb2f31cc83406ecd93ff86a4ec",
+    "result_sha256": "95526e36a09652c4b4b152fbfaed238c8020c3fa2437cf0551da939802160501",
+    "visible_sha256": "9f7ef6a0f44a77e8978b117e005e266d1bb4f679fc8d36d75bc1f39c520da695"
+  },
+  "isolated_grade": {
+    "record_sha256": "b2f78d19edbeff0df662edb52b79b88e27fe28ff38668d7825f419fb03256e46",
+    "result": {
+      "status": "graded",
+      "task_pass": false,
+      "checks_passed": 20,
+      "checks_run": 26,
+      "all_frozen_checks_reached": true
+    },
+    "original_raw_format_pass": false,
+    "compilation": {
+      "version": "5.9.3",
+      "strict_compile_pass": false,
+      "strict_compilation_codes": [
+        "TS2345"
+      ]
+    },
+    "failing_checks": [
+      "TypeScript strict compilation",
+      "valid 0",
+      "valid 2",
+      "valid 3",
+      "reject 17",
+      "size bound"
+    ]
+  }
+}
