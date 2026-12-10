@@ -1,5 +1,7 @@
 # Experiment coverage index
 
+**11 December.** The current ledger seals **1,422 attempts across 1,570 configurations**. The four new entries cover Granite's finished source answer, the two Bolt thinking arms and Qwen3's matched thinking-off deadline. All 1,418 previous attempt seals are byte-for-byte intact. [Tables and CSVs](../reports/2026-12-11-experiment-tables-matched-file-thinking-v1/index.md) [File and ledger hashes](../reports/2026-12-11-experiment-tables-matched-file-thinking-v1/manifest.json)
+
 **11 December · current campaign ledger.** The **1,566 configurations and 1,418 sealed attempts** add both Granite H-Small qualification requests and Devstral's completed 4.5 GiB file workflow. Invalid JSON retains no fact or citation score. All 1,415 prior seals remain intact. [Tables and CSVs](../reports/2026-12-11-experiment-tables-resident-files-and-hybrid-v1/index.md) · [Manifest](../reports/2026-12-11-experiment-tables-resident-files-and-hybrid-v1/manifest.json)
 
 **11 December · current campaign ledger.** The **1,563 configurations and 1,415 sealed attempts** include the capped Qwen3 file deadline, both concise Magistral thinking literals and the isolated Devstral SQL grade. The delivered SQL and its separate grade remain distinct rows. All 1,411 prior attempts remain sealed. [Tables and CSVs](../reports/2026-12-11-experiment-tables-compact-prompt-and-sql-v1/index.md) · [Manifest](../reports/2026-12-11-experiment-tables-compact-prompt-and-sql-v1/manifest.json)
