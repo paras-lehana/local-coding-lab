@@ -6,7 +6,7 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
-| 2026-12-10 | Active run order, December research and rankings | 50 of 58 observed checkpoints, 1,533 configurations and 1,385 sealed attempts. Editor and code follow-ups remain open. | [Current status and run order](2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md) |
+| 2026-12-10 | Active run order, December research and rankings | 50 of 58 observed checkpoints, 1,535 configurations and 1,387 sealed attempts. Editor and code follow-ups remain open. | [Current status and run order](2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md) |
 | 2026-12-10 | Recursive Flint 1.1 intact UD-IQ2_XXS M18 | Both literal checks passed. The 4K slot rejected the thirteenth linked-source request after repeat reads. Matched pruning and executable coding remain open. | [Model record](../model-research/2026-12-10/flint11-reap50-and-intact.md) |
 | 2026-12-10 | Inkling 2 Mini UD-IQ2_XXS M26 | Both 2K literals pass. The 4K run reads all six linked files and reaches the deadline with no visible final. | [Model record](../model-research/2026-12-02/inkling.md) |
 | 2026-12-10 | Magistral Small 1.2 UD-IQ2_XXS M40 | Exact greeting and incorrect translated Hindi path. Native cap 128 on the closed CPU Job. | [Model record](../model-research/2026-12-10/magistral-small12-iq2.md) |
