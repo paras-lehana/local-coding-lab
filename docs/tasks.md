@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · Mistral Small short-system comparison.** At the same **1.5 GiB** resident ceiling and **320 MiB f16 CPU KV**, adding the concise system message kept both replies exact. Greeting input fell from **565 to 21 tokens** and latency from **116.42 to 21.84 s**. Hindi input fell from **586 to 42 tokens** and latency from **137.86 to 45.19 s**. These short prompts establish template overhead on a second model. Coding and linked-file quality remain open. [Matched Mistral evidence](../reports/2026-12-10-mistral-m39-cpu2k-1p5-system-pair.json)
+
 **11 December · close compact Devstral and advance to Mistral.** Devstral kept all six verified sources and produced 162 visible characters before the 1,200.14 s workflow cutoff. Minimum available RAM was 4.07 GiB and the owned Job closed with unchanged monitored events. Mistral Small has started its matched short-system arm. [Closed file evidence](../reports/2026-12-10-devstral-iq2-cpu-1p5-files.json)
 
 **11 December · verify complete source delivery under tighter RAM.** Devstral's fourth request contains all six exact source bodies and rendered at 1,451 tokens. During 20.37 s of its ongoing decode, E: averaged 832 MiB/s of reads while process-accounted read bytes were unchanged. It reserved 640 MiB of CPU f16 KV and stayed near the 1.5 GiB resident ceiling. The volume sample alone cannot identify the read source. [Volume and residency evidence](../reports/2026-12-11-devstral-1p5-six-source-volume-window.json)

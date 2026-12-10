@@ -1,5 +1,7 @@
 # Mistral Small 3.2 24B Instruct 2506 · UD-IQ2_XXS
 
+**11 December · Mistral Small short-system comparison.** At the same **1.5 GiB** resident ceiling and **320 MiB f16 CPU KV**, adding the concise system message kept both replies exact. Greeting input fell from **565 to 21 tokens** and latency from **116.42 to 21.84 s**. Hindi input fell from **586 to 42 tokens** and latency from **137.86 to 45.19 s**. These short prompts establish template overhead on a second model. Coding and linked-file quality remain open. [Matched Mistral evidence](../../../reports/2026-12-10-mistral-m39-cpu2k-1p5-system-pair.json)
+
 **10 December · compact default arm.** The same 2K CPU f16 requests passed both exact literals at a **1.5 GiB** resident ceiling. The greeting rendered **565 input tokens** and took **116.42 s**, with **110.70 s** in prefill. The Hindi path took **137.86 s** on **586 input tokens**. Native KV remained **320 MiB**. The next explicit-system attempt stopped in review because the launcher resolved the old receipt relative to the new output directory. It sent no prompt. The corrected review path preserves the completed default arm and queues the three missing Mistral arms after the active work. [Closed default-arm receipt](../../../reports/2026-12-10-mistral-m39-cpu2k-1p5-default.json)
 
 | Identical 2K literal requests | 3.5 GiB resident cap | 1.5 GiB resident cap |
