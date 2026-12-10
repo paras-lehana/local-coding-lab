@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December.** Verified the finished 2 GiB Qwen3 thinking comparison against the identical initial request and exact source bodies. Retained both unfinished streams without accuracy grades. Recorded the freed space and continued with the first Granite linked-source run. [Qwen3 evidence](../reports/2026-12-11-qwen3-14b-iq3-2p0-matched-thinking-files.json) [Cleanup receipt](../reports/2026-12-11-idle-published-report-duplicates.json)
+
 **11 December.** Reread the eleven article entries and the ranked plan. Verified the learned-loop adapter header and sidecar, measured transfer shortfalls for the seven checkpoints still without a reply, and queued the next exact Mistral Small six-file probe behind the editor test. [Article summaries](../articles.md) [Rankings and pending conditions](tasks/2026-12-05-qwen4-35b-plan/2026-12-11-article-decisions-and-handoff.md)
 
 **11 December · verify the closed Bolt effort pair.** The same six exact files reached both native prompts. Graded the finished thinking-off answer and preserved the incomplete thinking-on stream as a separate outcome. [Exact matched results](../reports/2026-12-11-bolt-e4b-8k-actual-tools-pair.json)
