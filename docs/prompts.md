@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · follow the live Inkling handoff.** Verified the original Python score and both closed 240 s SQL arm receipts. The verified forced reasoning end produced visible SQL and justified a fresh completion run with the same native command and only the longer whole-request limit. [Paired SQL evidence](../reports/2026-12-11-inkling-mini-cpu4k-sql-delivery-controls-measured.json)
+
 **11 December · verify closed coding outcomes.** Checked Inkling's exact final, frozen request, original source syntax, native Job closure and Windows event-history identity. Queued the isolated Inkling grade behind the verified SQL-control worker. Audited Granite's completed isolation receipts and published both reviewed grades. [Inkling](../reports/2026-12-11-inkling-mini-iq2-cpu4k-coding-delivery.json) · [Granite](../reports/2026-12-11-granite-h-small-iq2-cpu4k-frozen-code-reviewed.json)
 
 **11 December · continue the owned coding queue.** Confirmed native Inkling tokenizer IDs and the distinction between ending a reasoning block and stopping generation. Used the pinned chat renderer and a zero-tensor vocabulary copy to check Qwen3-32B for exact synthetic file delivery, omission and ignored named effort. [Renderer, vocabulary and runtime evidence](../reports/2026-12-11-inkling-budget-and-qwen32-native-render-preflight.json)

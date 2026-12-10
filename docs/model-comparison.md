@@ -147,6 +147,8 @@ All rows use the frozen TTL/LRU task and its 34 behavior checks. The documented 
 
 | Deployment | Isolated behavior checks | Raw source-only format | Whole request |
 |---|---:|---|---:|
+| [Inkling 2 Mini UD-IQ2_XXS, CPU 4K and minimal](model-research/2026-12-02/inkling.md) | 4/34 | Pass | 1,017.469 s |
+| [Granite 4.0 H-Small IQ2_XXS, CPU 4K](../reports/2026-12-11-granite-h-small-iq2-cpu4k-frozen-code-reviewed.json) | 4/34 on the unchanged Python fence | Fence | 294.953 s |
 | [Qwen3.5-4B Q6, GPU33 and thinking off](../reports/2026-12-03-qwen35-4b-q6-gpu33-cpu4-full12.json) | 34/34 on extracted code | Fence | 18.250 s |
 | [Qwen3-8B Q4, native thinking on](../reports/2026-12-05-qwen3-8b-q4-gpu37-12k-native-on-ttl.json) | 34/34 | Fence | 66.796 s |
 | [Qwen3-8B Q4, same deployment with a 2,048 thinking-token ceiling](../reports/2026-12-05-qwen3-8b-q4-thinking-budget2048-ttl.json) | 5/34 | Fence | 24.906 s |
