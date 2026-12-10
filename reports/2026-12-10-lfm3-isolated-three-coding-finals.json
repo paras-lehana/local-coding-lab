@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-10",
+  "model": "LiquidAI LFM3-1.7B Q4_K_M",
+  "scope": "Isolated checks on three unchanged, complete native responses. Source-only compliance and task behavior have separate results.",
+  "multi_file": {
+    "review": {
+      "task": "multi_file",
+      "closure": {
+        "receipt_sha256": "f202a9c969c14c965b676ee238e3701a4130f22ef6b78048ebf51acbeada4ef2",
+        "event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703"
+      },
+      "source_review_sha256": "b55c08685dc4523d61a84f1f22bbca61ae4aeb075d8b54146b25a77dc0c6db20",
+      "source_sha256": "3e9090beb8371ea37b6c15d35828c53a7e47f106e2e54cd8f6ba022794a10f40",
+      "exact_response_sha256": "f12ace27a0aa72d1c4e82320c4729e6409f4c064f3b5a2803860c7705ff4f983",
+      "strict_original_format_pass": true,
+      "no_source_repairs": true
+    },
+    "result": {
+      "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+      "outcome_sha256": "16fb857e3f716f94724eb4f8fccec4412697cf0ed5d64082be0ba8c36e845b6d",
+      "status": "graded",
+      "task_pass": false,
+      "checks_passed": 9,
+      "checks_run": 15,
+      "all_frozen_checks_reached": true
+    },
+    "idle_permit_sha256": "71c4faef2b5f638d5ec12ca99b589fcdc5dc3e7e2b688a6ae353c1d41d0c658b",
+    "grade_receipt_sha256": "69351eee82089f816dd08751823292aba0c11053d2db6a0411b6058d11b9cda1"
+  },
+  "typescript": {
+    "review": {
+      "task": "ts_validation",
+      "closure": {
+        "receipt_sha256": "f202a9c969c14c965b676ee238e3701a4130f22ef6b78048ebf51acbeada4ef2",
+        "event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703"
+      },
+      "source_review_sha256": "b55c08685dc4523d61a84f1f22bbca61ae4aeb075d8b54146b25a77dc0c6db20",
+      "source_sha256": "d8c7af30f76ba0abfeffff65cec35965becefbdf1ba341094511be461735f685",
+      "exact_response_sha256": "b152a82b069ded05d1bcc87387ee8e94d5ce54f81a69164fa6434d4bd3d16ac6",
+      "strict_original_format_pass": false,
+      "no_source_repairs": true
+    },
+    "compiler": {
+      "version": "5.9.3",
+      "files": 125,
+      "bytes": 23568832,
+      "manifest_sha256": "f5eb91b10013e4f96b6a9d740d366f3ddf0820a96045babb81083a52875b357b"
+    },
+    "result": {
+      "status": "graded",
+      "task_pass": false,
+      "checks_passed": 23,
+      "checks_run": 26,
+      "all_frozen_checks_reached": true
+    },
+    "outcome_sha256": "8c248cf2cf7ddd39e89320a4b055d0a47c733ba7bb3b70438896fcd2510f6ce7",
+    "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+    "idle_permit_sha256": "63b7ab6f94170d6fb649c3e70a52e0f5600549dbf4acb89ed1a4ea927ddb0f19",
+    "grade_receipt_sha256": "753286fc8a7b24b0ad1477c2fcec10a1db6dc0b4690b46cb763e68e8d9b84f25"
+  },
+  "javascript": {
+    "original_source_only_format_pass": false,
+    "score_scope": "Nine ordinary behavior checks on each unchanged complete alternative. The frozen JS suite remains independently scored when delivered in its own expected format.",
+    "grade_receipt_sha256": "c8ffe1e9e57a5f035a4a90c85282dfe7610794b1c1659d9b2ad83976860ec1e9",
+    "source_proof": {
+      "native_receipt": {
+        "receipt_sha256": "f202a9c969c14c965b676ee238e3701a4130f22ef6b78048ebf51acbeada4ef2",
+        "event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703"
+      },
+      "request_sha256": "0f59a58ce9f02f82b8656c71fbf9a19883bbf45e73c22ac980b14c8d546ba8af",
+      "response_sha256": "f2b4976a4684f50c0588750ff4f251891801051543c8feb290dc6a65f2e849f9",
+      "visible_sha256": "e048f193e80d53f9b30bffe486e13c1fc1f627d96c07a91a59dbf8226792b7e5",
+      "source_sha256": [
+        "3f0c720686891309250e4436688a61f6b370eb5e051882e4a9485fa4088c6ea4",
+        "650c26eee63593682d49d646ce067b1b68c5d174cdc7ca0d6f623b9e1c8d57b4"
+      ],
+      "harness_sha256": "51dff3de02255bba316efeb4d81587daabc4ae697830f2d03bb0eade55fe9ca6",
+      "original_source_only_format_pass": false
+    },
+    "first_grader_setup_failure_sha256": "30cde7bc9febe004e9147598fa80d49df9bf142642440bc9a89752aad5317c0f",
+    "setup_failure": "The first WSL wrapper was missing its module path before executing the harness. The fresh isolated run used the same two extracted source hashes.",
+    "alternatives": [
+      {
+        "alternative": 1,
+        "ordinary_behavior": {
+          "ordinary-nested-objects-arrays-and-null": true,
+          "left-only-branch-cloned": false,
+          "replacement-array-cloned": false,
+          "object-to-primitive": true,
+          "primitive-to-object": true,
+          "inputs-unchanged": true,
+          "nested-object-to-null": false,
+          "null-to-object": false,
+          "right-only-branch-cloned": false
+        },
+        "passed": 4,
+        "total": 9,
+        "isolated_result_sha256": "ddd2127e89d60214e4d7065def50e209ccbc3aa9568bb716fd2653dda54858ee",
+        "namespace_sha256": "1bf10f4dfd2bd47dc95b8aa754bfac1b7fb44e76136a086a73ddce422e715ce2",
+        "unchanged_source_sha256": "3f0c720686891309250e4436688a61f6b370eb5e051882e4a9485fa4088c6ea4"
+      },
+      {
+        "alternative": 2,
+        "ordinary_behavior": {
+          "ordinary-nested-objects-arrays-and-null": false,
+          "left-only-branch-cloned": false,
+          "replacement-array-cloned": false,
+          "object-to-primitive": false,
+          "primitive-to-object": false,
+          "inputs-unchanged": false,
+          "nested-object-to-null": false,
+          "null-to-object": false,
+          "right-only-branch-cloned": false
+        },
+        "passed": 0,
+        "total": 9,
+        "isolated_result_sha256": "f083c76ce593006678b433205a7e8373fe3316c012c56b09a04c0f9f6ba6c77f",
+        "namespace_sha256": "1bf10f4dfd2bd47dc95b8aa754bfac1b7fb44e76136a086a73ddce422e715ce2",
+        "unchanged_source_sha256": "650c26eee63593682d49d646ce067b1b68c5d174cdc7ca0d6f623b9e1c8d57b4"
+      }
+    ],
+    "further_diagnostic_sha256": "a0baa74a8150cd62de5e8aceaabbd543a00da4a2471d42e3392455e3bd2e081a",
+    "review": [
+      "First alternative shares nested arrays and objects and raises TypeError on nested null transitions.",
+      "Second alternative omitted the declaration of rightVal. It raises ReferenceError on ordinary right-side values and also retains shallow aliases."
+    ]
+  },
+  "new_model_requests": 0
+}

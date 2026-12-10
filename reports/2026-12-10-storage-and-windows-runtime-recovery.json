@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-10",
+  "archived_report_compaction": {
+    "phase": "closed",
+    "files": 1149,
+    "receipt_sha256": "585ee08cb098bb51d4cf173b238d0bcc7763f94eb24b1cc3734e2a8d6cb58dce",
+    "reported_bytes_recovered": 244792770,
+    "free_after_bytes": 13611724800,
+    "stage_status_sha256": "8d92e0c9202002bd437d01d52802b4981142e06c2316b8668614abdc3044cfd8"
+  },
+  "selective_release_archive_retirement": {
+    "file": "Strata-data/strata-v0.1.45-windows-x64.zip",
+    "size_bytes": 165243142,
+    "sha256": "a1d4cafb8319c253f3010ff118dbd5ed07c232056b939ac7735819559f3b859e",
+    "exact_restore_url": "https://github.com/Niko1221/Strata/releases/download/v0.1.45/strata-windows-x64.zip",
+    "free_before_bytes": 13538054144,
+    "free_after_bytes": 13703299072,
+    "receipt_sha256": "2f359f0c0b68b618da5333d23fd532cbf18ada418b111c92ed7e2145a0239609"
+  },
+  "moe_cache_native_stage": {
+    "phase": "staged-not-loaded",
+    "stage_sha256": "6cdc5f7cc5d1e710b3a81b6f239a89e47ac102658ba57e8f4026d861c84c032b",
+    "native_binary_count": 10,
+    "free_after_bytes": 13538668544,
+    "selected_api_plugin": {
+      "file": "ggml-moe-cache-api4.dll",
+      "sha256": "833f18efd44a86a6707ca1eb79eb2be44681712251c453607d9f62f8c605deef",
+      "imports": {
+        "normal": [
+          "ggml-base.dll",
+          "ggml.dll",
+          "kernel32.dll",
+          "msvcrt.dll"
+        ],
+        "delay": []
+      }
+    },
+    "model_loaded": false
+  },
+  "qwen4_ple_view_build": {
+    "revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+    "backend_policy": "cpu-only",
+    "runtime_directory": "b13016-ple-view-experimental-cpu-v1",
+    "new_loader_sha256": "026369598b542db67eb42969f8b80674e66b9496bb8810ec1127c8d2984a7c9f",
+    "source_proposal_sha256": "79a819811ac221deaf676b78033c33368e3f895a448276c10a852ed61941cf44",
+    "stock_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+    "compile_shape_sha256": "be237fcdd0b126837c2b5eb2eea0554986135370546d0ba7c93a5ae109287cf1",
+    "build_inputs": {
+      "src\\CMakeFiles\\llama.dir\\Unity\\unity_11_cxx.cxx.obj": "179673f5cd8921614aa4088bbf5fcc7f561c279e3bf2e2a0bc4a60636562832c",
+      "src\\CMakeFiles\\llama.dir\\Unity\\unity_10_cxx.cxx.obj": "fa13aa59c47a4666c37273206f2660a4be8b7291305514849a4284a3303091e8",
+      "src\\CMakeFiles\\llama.dir\\Unity\\unity_9_cxx.cxx.obj": "b01ea24dd01937b988ecc3581df25ef4a08cca1e27f8c645ff763b23630ca179",
+      "src\\CMakeFiles\\llama.dir\\Unity\\unity_8_cxx.cxx.obj": "67cd37e429dfa404e35b6995ebbee9e80e756659f0ace55fa56ac66d98a4142b",
+      "src\\CMakeFiles\\llama.dir\\Unity\\unity_7_cxx.cxx.obj": "09b842015013d8548dec9ba170c83fbcd0eb1529217ab5514b585e45a8200d76",
+      "src\\CMakeFiles\\llama.dir\\Unity\\unity_6_cxx.cxx.obj": "4992c158015576d045c26f024f4be4702fe444c35fa4632e18a4090b74e3595e",
+      "src\\CMakeFiles\\llama.dir\\Unity\\unity_5_cxx.cxx.obj": "08bfdf0e7b55bd17c5d79bfee87d362d34edc0aa895dfd3b1b9f9086ac87277e",
+      "src\\CMakeFiles\\llama.dir\\Unity\\unity_4_cxx.cxx.obj": "82f9fabf1df4f58b0acb382eb86ebf70d025db56d2a6e29c7e4fa64f7c178dc7",
+      "src\\CMakeFiles\\llama.dir\\Unity\\unity_3_cxx.cxx.obj": "eb518610d1e78af715710953f091401d83dc13fe5e7e11d1f470cc98f3dccde8",
+      "src\\CMakeFiles\\llama.dir\\Unity\\unity_2_cxx.cxx.obj": "d83bbfe95b3ea6ec88e234778bc8c868702be8332d4b43eb3c455069a3664a5a",
+      "src\\CMakeFiles\\llama.dir\\Unity\\unity_1_cxx.cxx.obj": "ad094d4e62defc8159cf3bc35ba123b2e9461eab4780d33e90df9ad79e95f812",
+      "src\\CMakeFiles\\llama.dir\\Unity\\unity_0_cxx.cxx.obj": "119dc5c8e10efbccf83d3f23836c8ff626175f7c5ca5ae96518877adf1978be3",
+      "src\\CMakeFiles\\llama.dir\\llama.cpp.obj": "2fef93a43617749f4108a6775923162ebe5ec43c3ae9c173a09b4ef117912ff5",
+      "src\\CMakeFiles\\llama.dir\\llama-adapter.cpp.obj": "aac69a5004385b3499d413ca8069a2171221e5ced9116829c6f03f2abf1107eb",
+      "src\\CMakeFiles\\llama.dir\\llama-arch.cpp.obj": "0ec9f8f1fbb3779f6b48535c7c87600fab33eaab7e056969d1338a8b74c6a87c",
+      "src\\CMakeFiles\\llama.dir\\llama-batch.cpp.obj": "f4ad0d60a2f3f5bf824ea884da27eea5a24fc97e4526c5290f799355bf852d7b",
+      "src\\CMakeFiles\\llama.dir\\llama-chat.cpp.obj": "61b2596cabdbf7e08fd7ffd0a662f7f4339853e9a651371d82f0f18be16edb76",
+      "src\\CMakeFiles\\llama.dir\\llama-context.cpp.obj": "a3ab01d6afbe881372e23aa4e80fd7f095ca4bcd0e733b129553f48154a51042",
+      "src\\CMakeFiles\\llama.dir\\llama-cparams.cpp.obj": "a0bde936710ecb80030bd23c3bb074671b4cce3de7dc8a92c909c75bf201c231",
+      "src\\CMakeFiles\\llama.dir\\llama-grammar.cpp.obj": "704ebcbb2a139a33a58ea4a9d71a1bdd7a76ace30de775a19e48fced7f0e82c6",
+      "src\\CMakeFiles\\llama.dir\\llama-graph.cpp.obj": "a3702789c22e93d5791693de252f5bdce13cfb12b41cc5060aff0cce6b624367",
+      "src\\CMakeFiles\\llama.dir\\llama-hparams.cpp.obj": "0f9931de2b9aa27d9eab3fcd9a10a94768fb09d5baf1c8b9b90a7713697cc5f0",
+      "src\\CMakeFiles\\llama.dir\\llama-impl.cpp.obj": "6c4174e4ba081eb8ef7feec4c7f70e0701bf773165460f91f540293db8733d22",
+      "src\\CMakeFiles\\llama.dir\\llama-io.cpp.obj": "5605b5a64ed8b3d197d07cdb7973bd5cbd2f9975c1b81709019e0b7ca18e9332",
+      "src\\CMakeFiles\\llama.dir\\llama-kv-cache.cpp.obj": "928d2ad85503e5ac4202495b0ecad4106f622bf31bcd1e188cb8fdb6da168455",
+      "src\\CMakeFiles\\llama.dir\\llama-kv-cache-iswa.cpp.obj": "330bed8f210267a0b5bd96e738226ce08a20d4e15bcb081e43b3c6aec0a407a9",
+      "src\\CMakeFiles\\llama.dir\\llama-kv-cache-dsa.cpp.obj": "2fc2c759aabec0bbb8c771bc7e3bde3a1abd96ed8bb4e5929ff7fd6cb091e338",
+      "src\\CMakeFiles\\llama.dir\\llama-kv-cache-dsa-iswa.cpp.obj": "8d61624e01abd8983e2b64bdb9ce8f97402468b995d36f466d74f93a71c7a0b5",
+      "src\\CMakeFiles\\llama.dir\\llama-kv-cache-msa.cpp.obj": "b2a8905347b5ac69e35a8ea5789d322124f232498b6944c75febbc5431190775",
+      "src\\CMakeFiles\\llama.dir\\llama-kv-cache-dsv4.cpp.obj": "e982b55a39310ea83398382b9c6d4ca72220449a4fb09aa69dd95538d44987dc",
+      "src\\CMakeFiles\\llama.dir\\llama-memory.cpp.obj": "beaf164af3c8680470bea3cc947977efd1876460bdd8114e05414512d018189e",
+      "src\\CMakeFiles\\llama.dir\\llama-moe-cache.cpp.obj": "347ec86ae9158c49f8593214ec3e7a126f4d3b28540256b41e371690bf42b165",
+      "src\\CMakeFiles\\llama.dir\\llama-memory-hybrid.cpp.obj": "ed3ec2f36c315a3c02ad6bc98a66e275b3ba83a618e1d777d8cf51cc3585db10",
+      "src\\CMakeFiles\\llama.dir\\llama-memory-hybrid-iswa.cpp.obj": "548dc89deca72a4bd91043c518040dadb5b49ea37228fbc5c839c74ca07b861d",
+      "src\\CMakeFiles\\llama.dir\\llama-memory-hybrid-idx.cpp.obj": "488a7e19c9fc5cc53c8fa144eb5bb62f5dd7b9bd32cc2835c8e81154de0810b1",
+      "src\\CMakeFiles\\llama.dir\\llama-memory-recurrent.cpp.obj": "7f1261d94380eb79f56f4ba92cc0d85da20843812b21499bfe63703e5d4f4fa6",
+      "src\\CMakeFiles\\llama.dir\\llama-mmap.cpp.obj": "29164d1db3b4b125dfcf629ef884da07e3125b2a3375a7fdd6a9f491e6474fd3",
+      "src\\CMakeFiles\\llama.dir\\llama-model-loader.cpp.obj": "d3460e8526580616ec0b3ee41b97ac9b5d4d026fa6b9136ac503d7859b7803a3",
+      "src\\CMakeFiles\\llama.dir\\llama-model-saver.cpp.obj": "3ba1e74d7adf9996b9803122af2fa027195af5ff399e199db72956d08fee8c78",
+      "src\\CMakeFiles\\llama.dir\\llama-model.cpp.obj": "33552eddf11110237c1ac711cbc0b01d4cc70f6a24dcc101411cdbdd78f814e0",
+      "src\\CMakeFiles\\llama.dir\\llama-quant.cpp.obj": "550f6c9a31cf015bb133823f31e2cb90ebfe895711df376ffb5c93201c08e7d5",
+      "src\\CMakeFiles\\llama.dir\\llama-sampler.cpp.obj": "f3b23159ff2cb1e0cfa27110184a37fb55f535fb6a41221a62156cf47b722e02",
+      "src\\CMakeFiles\\llama.dir\\llama-vocab.cpp.obj": "92595a791d2f7d322bf9d31ab84181fcfd10ceafcc4decf46f2d2f047f9c2230",
+      "src\\CMakeFiles\\llama.dir\\unicode-data.cpp.obj": "3cfc32718c55b4775d98286b733e3d665f200e82304768af2292ddefe4798532",
+      "src\\CMakeFiles\\llama.dir\\unicode.cpp.obj": "ba97f5bba2220abcda4a769f559b7669cd81872e209c5db813acd7872451acfc",
+      "ggml\\src\\ggml.lib": "0928266824db9686637332906c2a5cf11af9a2dfeee3086de2122746ae214ee2",
+      "ggml\\src\\ggml-base.lib": "00061d5da8fc473529fc12e66eeefb9b0582e0f097d3bc2a7d18a07151fcf86f"
+    },
+    "runtime_files": {
+      "ggml-base.dll": {
+        "bytes": 856064,
+        "sha256": "865aa914198cfffed600e6273498152a450552c367cd1d75e8f8a98b68070f04"
+      },
+      "ggml-cpu-haswell.dll": {
+        "bytes": 1518080,
+        "sha256": "395d80c545e66e49ba3a51676916909d4a083bb91ea9ae20f86d9554cb5894ed"
+      },
+      "ggml-cpu-x64.dll": {
+        "bytes": 970240,
+        "sha256": "4fe46649484769843f1d740e7766d81d212c16c695398c40e24c117f3afcfa7c"
+      },
+      "ggml.dll": {
+        "bytes": 78848,
+        "sha256": "644c15f1fbad3a5991984a07f94617b1c4263d36894da7fc3fbfd8a5f63b675f"
+      },
+      "libomp.dll": {
+        "bytes": 856064,
+        "sha256": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40"
+      },
+      "llama-common.dll": {
+        "bytes": 8869888,
+        "sha256": "412d2edcbe5dde351fcd2c29fc364e21f7c27afea8fedf216c0ae34ff4f5df72"
+      },
+      "llama-server-impl.dll": {
+        "bytes": 10171392,
+        "sha256": "fd1cc28f57d947a089f6ed73df043976902d4c6b269c3741531590d04a58e0a8"
+      },
+      "llama-server.exe": {
+        "bytes": 10240,
+        "sha256": "e2f930d1f7a7d8207c4f8ee4185fb4b6cc3f76614d8e3a6e101d02378447c6db"
+      },
+      "llama.dll": {
+        "bytes": 3579392,
+        "sha256": "026369598b542db67eb42969f8b80674e66b9496bb8810ec1127c8d2984a7c9f"
+      },
+      "mtmd.dll": {
+        "bytes": 3096064,
+        "sha256": "43644e6d18e60db8c842185ea99c4b060d417e173206b5fc59848ce766628434"
+      }
+    },
+    "runtime_inference_attempted": false,
+    "production_changed": false,
+    "native_version_probe": true,
+    "build_receipt_sha256": "b2c8964ab49d9b674fcc38a87f2d0441c17f3c0ab5ba90bdcfd91dbd61a2d34a"
+  },
+  "native_model_requests_from_these_operations": 0
+}

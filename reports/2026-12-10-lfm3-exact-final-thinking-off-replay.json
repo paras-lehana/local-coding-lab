@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-10",
+  "model": "LiquidAI LFM3-1.7B Q4_K_M",
+  "slot_tokens": 8192,
+  "scope": "Exact archived final requests after six returned sources, with only the embedded enable_thinking flag changed.",
+  "source_continuity": "The six sources were read in the original run. These final-only replays retain those exact history bytes and do not execute new file tools.",
+  "native_template": "Closed thinking tag verified before generation.",
+  "native_receipt_sha256": "83925cce78f643efc425b73421704e6af7fdadb10fd61adbc2539e250fd1a680",
+  "event_history_unchanged": true,
+  "native_command_sha256": "a5f503e5c752f8a3ecf2d8054835d5c7e8c2e0ba8d99796bfc89f3dad6461242",
+  "available_ram_minimum_gib": 8.26806640625,
+  "peak_process_working_set_gib": 1.2301177978515625,
+  "cases": {
+    "eager-3": {
+      "status": "incomplete",
+      "finish_reason": "length",
+      "request_sha256": "934cf260eda70dc5218c9f6cc76bda07849e0d08c0dd494e0e4ba1f8f3b8a668",
+      "source_transcript_request_sha256": "306b8dbd3075fcef891a374e2bcaef0514a771066d3f1f37002880bebe83dd69",
+      "native_render_sha256": "249e2ef41e40a2acfb18a995809c650957fb0605538e1148268b744e2dfebca6",
+      "actual_prompt_tokens": 2441,
+      "verified_source_returns_in_supplied_transcript": 6,
+      "new_tool_reads_scored": false,
+      "response_sha256": "a191f376ae1749ddfe27c1cf324efc1bc5d3dadc15c0b9521af5686ec0bfd76d",
+      "usage": {
+        "completion_tokens": 1024,
+        "prompt_tokens": 2441,
+        "total_tokens": 3465,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire_timing": {
+        "wall_seconds": 86.63999999999942,
+        "finish_reason": "length",
+        "first_event_seconds": 22.264999999999418,
+        "first_content_seconds": 22.264999999999418,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 2441,
+        "prompt_ms": 22194.987,
+        "prompt_per_token_ms": 9.09257968045883,
+        "prompt_per_second": 109.9797895804129,
+        "predicted_n": 1024,
+        "predicted_ms": 64382.413,
+        "predicted_per_token_ms": 62.9349100684262,
+        "predicted_per_second": 15.889432413786665
+      },
+      "offline_scope_sha256": "de83c196422405f1a33524332a1ad60a8cc6762466bbfbc9323319bf5603eb55",
+      "worker_error": null,
+      "visible_characters": 2929,
+      "separate_reasoning_characters": 0,
+      "visible_utf8_sha256": "fd4f35a2738c5d6716b676dd3b86745dda800c4ab388f1158d21e330e10654e5",
+      "quality_score": null,
+      "review": "Visible unfinished deliberation used the full allowance and never delivered the requested JSON object."
+    },
+    "deferred-3": {
+      "status": "incomplete",
+      "finish_reason": "length",
+      "request_sha256": "e034d15d229c42347bdadb1343158387b9ed3bdb965e9c6c21b9010484c2af60",
+      "source_transcript_request_sha256": "9c11f19bbec25fa70c2e202f777a23e989c6ea7964f817649c9c4e332ae21d65",
+      "native_render_sha256": "ca791185b0179abeb3c99d8e34e2800bbdf4a28536f39363167ddc32e4005bfd",
+      "actual_prompt_tokens": 3476,
+      "verified_source_returns_in_supplied_transcript": 6,
+      "new_tool_reads_scored": false,
+      "response_sha256": "40e23cb11ed60fe6aa92e4407bc4c238972c92e5a1754371d6e3b8b76b081b70",
+      "usage": {
+        "completion_tokens": 1024,
+        "prompt_tokens": 3476,
+        "total_tokens": 4500,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire_timing": {
+        "wall_seconds": 101.35899999999674,
+        "finish_reason": "length",
+        "first_event_seconds": 35.63999999999942,
+        "first_content_seconds": 35.63999999999942,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 3476,
+        "prompt_ms": 35586.911,
+        "prompt_per_token_ms": 10.237891542002302,
+        "prompt_per_second": 97.67636196353205,
+        "predicted_n": 1024,
+        "predicted_ms": 65710.232,
+        "predicted_per_token_ms": 64.23287585532748,
+        "predicted_per_second": 15.568351668580322
+      },
+      "offline_scope_sha256": "de83c196422405f1a33524332a1ad60a8cc6762466bbfbc9323319bf5603eb55",
+      "worker_error": null,
+      "visible_characters": 3907,
+      "separate_reasoning_characters": 0,
+      "visible_utf8_sha256": "a932d75190be7d0f0c8ba9d820fa9ba663c211b71c8d9b2d8fded0a3546414b4",
+      "quality_score": null,
+      "review": "Visible unfinished deliberation used the full allowance and never delivered the requested JSON object."
+    }
+  },
+  "next_test": "Hold the source history fixed. Compare a final-only tool_choice none condition and the same condition with a generic JSON object grammar. Grade observed facts and sources separately from format."
+}

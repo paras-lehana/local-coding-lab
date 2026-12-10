@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-10",
+  "scope": "Three preflight handoffs refused after the earlier owned context Job closed. No model start, model reply or restart occurred inside these refused scopes.",
+  "qwen4_four_checkpoints_1024": {
+    "status": "capacity-rejected-before-model-start",
+    "available_ram_gib": 9.838485717773438,
+    "required_available_ram_gib": 10,
+    "available_commit_gib": 13.656837463378906,
+    "required_available_commit_gib": 12,
+    "vram_free_mib": 6230.0,
+    "known_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703",
+    "admission_sha256": "114e36538f666234e10eef162766f3e7293d2a77c6dfd5ae32383ad4e1bca296",
+    "run_log_sha256": "9641b786e1f14c34c3aa800ba94e83345ccc63092a643f11341a469666d2e964",
+    "measured_responses": 0,
+    "nearest_successful_profile": "reports/2026-12-10-qwen4-multiturn-6236-cp4-spacing8192-closed.json"
+  },
+  "qwen3_14b_first_q4": {
+    "private_disposition_sha256": "d0fb8555a4c2dc977e0d0b91445bb314e9a37dae88b91f733fba84e71e1dce2c",
+    "disposition": {
+      "phase": "awaiting-cpu-admission",
+      "available_ram_gib": 9.86191177368164,
+      "available_commit_gib": 13.673004150390625,
+      "reason": "At least 11 GiB available RAM and 12 GiB available commit are required"
+    }
+  },
+  "b13129_cpu_archive": {
+    "private_disposition_sha256": "494e5fcfc66a34dfb508dc147e0b1adaa1fadd053e201a308157f242daebcba9",
+    "disposition": {
+      "phase": "disk-refused",
+      "free_bytes": 13398683648,
+      "required_bytes": 13514840888
+    }
+  },
+  "qwen4_16k_followups": {
+    "private_disposition_sha256": "15931f684f03cbad16d4d3e2175e1281948da7bc94e3852887e6b2764c296c63",
+    "disposition": {
+      "phase": "terminal",
+      "outcomes": {
+        "checkpoints2": {
+          "status": "admission-refused",
+          "available_ram_gib": 9.976402282714844,
+          "available_commit_gib": 13.815345764160156
+        },
+        "resident5-cold": {
+          "status": "admission-refused",
+          "available_ram_gib": 9.964122772216797,
+          "available_commit_gib": 13.816043853759766
+        }
+      }
+    }
+  },
+  "actual_next_scope": "LFM3 exact archived file finals with the explicit thinking switch disabled.",
+  "planned_recovery": "Retry the exact 4 GiB Qwen4 experiment in a fresh scope if the original floors pass. A 3.5 GiB cap, if needed, is a separate profile with the same 6 GiB admission margin and unchanged running stop floors."
+}

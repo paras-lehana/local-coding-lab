@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-10",
+  "scope": "Offline b13016 common chat request parser and renderer with synthetic messages. No listener, loaded model weights, file tool execution or inference.",
+  "renderer_sha256": "b79abcea2c96d911356c5264990205e65cd51f87bf5ac91d280a7dba7fdeb877",
+  "raw_jinja_report_sha256": "d3941ca8f56784c636777d481ec4284c883c1307e1efc1573fecce3da4c64cd4",
+  "native_model_requests": 0,
+  "candidates": {
+    "M38": {
+      "template_sha256": "039a4710e2aabaa79e85a233fa3daa4fbc030a4a8dc218cb7f34fb0c4b8c13b1",
+      "cases": {
+        "system-opening": {
+          "arguments_sha256": "ce273ae873fca25f37e6426b4a07663a9fc0bb6bb08d38e2dfd0e6c57096dfd8",
+          "exit_code": 0,
+          "rendered_prompt_sha256": "cb236b279cd7335a5aafa84e9936513d0e9bf9c0024db798164d535a5ad9634c",
+          "rendered_bytes": 360,
+          "exact_or_json_encoded_source_preserved": false,
+          "input_call_id_preserved": false,
+          "system_instruction_visible": true,
+          "tool_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]"
+          ]
+        },
+        "null-assistant-file-return": {
+          "arguments_sha256": "07441b1a941ecf303605554511675b7cbaefba5b88a686fa367c6a3fa279050f",
+          "exit_code": 0,
+          "rendered_prompt_sha256": "c1e74550b20660d231e667e15bb83cdc266faf9f04adb744480bc29ebc02c20b",
+          "rendered_bytes": 483,
+          "exact_or_json_encoded_source_preserved": true,
+          "input_call_id_preserved": false,
+          "system_instruction_visible": true,
+          "tool_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "empty-assistant-file-return": {
+          "arguments_sha256": "83bff71f6960ab91de8b72bd6c93e62259b66245486f3dc84b6d0d086d566b1e",
+          "exit_code": 0,
+          "rendered_prompt_sha256": "c1e74550b20660d231e667e15bb83cdc266faf9f04adb744480bc29ebc02c20b",
+          "rendered_bytes": 483,
+          "exact_or_json_encoded_source_preserved": true,
+          "input_call_id_preserved": false,
+          "system_instruction_visible": true,
+          "tool_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "typed-file-return": {
+          "arguments_sha256": "5c89d6d8a16d30c27c3bbebb00a4acafc800cda4682ccc609ec73804f5e29f18",
+          "exit_code": 0,
+          "rendered_prompt_sha256": "1703901a206655cf38c65accffba30a0e479d14cda0aa43e138b288121f8e41b",
+          "rendered_bytes": 513,
+          "exact_or_json_encoded_source_preserved": true,
+          "input_call_id_preserved": false,
+          "system_instruction_visible": true,
+          "tool_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "developer-opening": {
+          "arguments_sha256": "c39f69f89524ff4eb092e31d65dab803113ab71bff4dc3c4305081cd93305003",
+          "exit_code": 0,
+          "rendered_prompt_sha256": "cb236b279cd7335a5aafa84e9936513d0e9bf9c0024db798164d535a5ad9634c",
+          "rendered_bytes": 360,
+          "exact_or_json_encoded_source_preserved": false,
+          "input_call_id_preserved": false,
+          "system_instruction_visible": true,
+          "tool_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]"
+          ]
+        }
+      },
+      "null_and_empty_equivalent": true
+    },
+    "M39": {
+      "template_sha256": "a126eea7996a0ac9540b2fc7fb4af1dad975d3b388c194c713921f2b4205aa19",
+      "cases": {
+        "system-opening": {
+          "arguments_sha256": "ce273ae873fca25f37e6426b4a07663a9fc0bb6bb08d38e2dfd0e6c57096dfd8",
+          "exit_code": 0,
+          "rendered_prompt_sha256": "cb236b279cd7335a5aafa84e9936513d0e9bf9c0024db798164d535a5ad9634c",
+          "rendered_bytes": 360,
+          "exact_or_json_encoded_source_preserved": false,
+          "input_call_id_preserved": false,
+          "system_instruction_visible": true,
+          "tool_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]"
+          ]
+        },
+        "null-assistant-file-return": {
+          "arguments_sha256": "07441b1a941ecf303605554511675b7cbaefba5b88a686fa367c6a3fa279050f",
+          "exit_code": 0,
+          "rendered_prompt_sha256": "7c025aa02a9a67e67dd2db2c35239cbed281955e0c925fa7680109f0c6795d7c",
+          "rendered_bytes": 524,
+          "exact_or_json_encoded_source_preserved": true,
+          "input_call_id_preserved": true,
+          "system_instruction_visible": true,
+          "tool_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "empty-assistant-file-return": {
+          "arguments_sha256": "83bff71f6960ab91de8b72bd6c93e62259b66245486f3dc84b6d0d086d566b1e",
+          "exit_code": 0,
+          "rendered_prompt_sha256": "7c025aa02a9a67e67dd2db2c35239cbed281955e0c925fa7680109f0c6795d7c",
+          "rendered_bytes": 524,
+          "exact_or_json_encoded_source_preserved": true,
+          "input_call_id_preserved": true,
+          "system_instruction_visible": true,
+          "tool_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "typed-file-return": {
+          "arguments_sha256": "5c89d6d8a16d30c27c3bbebb00a4acafc800cda4682ccc609ec73804f5e29f18",
+          "exit_code": 0,
+          "rendered_prompt_sha256": "66978cedaf8bfc902bb17886b6c91f220a3fb402fb3597f0f96ceceeef52e9f6",
+          "rendered_bytes": 554,
+          "exact_or_json_encoded_source_preserved": true,
+          "input_call_id_preserved": true,
+          "system_instruction_visible": true,
+          "tool_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "developer-opening": {
+          "arguments_sha256": "c39f69f89524ff4eb092e31d65dab803113ab71bff4dc3c4305081cd93305003",
+          "exit_code": 0,
+          "rendered_prompt_sha256": "cb236b279cd7335a5aafa84e9936513d0e9bf9c0024db798164d535a5ad9634c",
+          "rendered_bytes": 360,
+          "exact_or_json_encoded_source_preserved": false,
+          "input_call_id_preserved": false,
+          "system_instruction_visible": true,
+          "tool_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]"
+          ]
+        }
+      },
+      "null_and_empty_equivalent": true
+    },
+    "M40": {
+      "template_sha256": "3f6683b4cea89122155ef307007486bc39f10b91e36446b9712db85b1bddc6a1",
+      "cases": {
+        "system-opening": {
+          "arguments_sha256": "ce273ae873fca25f37e6426b4a07663a9fc0bb6bb08d38e2dfd0e6c57096dfd8",
+          "exit_code": 0,
+          "rendered_prompt_sha256": "cb236b279cd7335a5aafa84e9936513d0e9bf9c0024db798164d535a5ad9634c",
+          "rendered_bytes": 360,
+          "exact_or_json_encoded_source_preserved": false,
+          "input_call_id_preserved": false,
+          "system_instruction_visible": true,
+          "tool_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]"
+          ]
+        },
+        "null-assistant-file-return": {
+          "arguments_sha256": "07441b1a941ecf303605554511675b7cbaefba5b88a686fa367c6a3fa279050f",
+          "exit_code": 0,
+          "rendered_prompt_sha256": "c1e74550b20660d231e667e15bb83cdc266faf9f04adb744480bc29ebc02c20b",
+          "rendered_bytes": 483,
+          "exact_or_json_encoded_source_preserved": true,
+          "input_call_id_preserved": false,
+          "system_instruction_visible": true,
+          "tool_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "empty-assistant-file-return": {
+          "arguments_sha256": "83bff71f6960ab91de8b72bd6c93e62259b66245486f3dc84b6d0d086d566b1e",
+          "exit_code": 0,
+          "rendered_prompt_sha256": "c1e74550b20660d231e667e15bb83cdc266faf9f04adb744480bc29ebc02c20b",
+          "rendered_bytes": 483,
+          "exact_or_json_encoded_source_preserved": true,
+          "input_call_id_preserved": false,
+          "system_instruction_visible": true,
+          "tool_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "typed-file-return": {
+          "arguments_sha256": "5c89d6d8a16d30c27c3bbebb00a4acafc800cda4682ccc609ec73804f5e29f18",
+          "exit_code": 0,
+          "rendered_prompt_sha256": "1703901a206655cf38c65accffba30a0e479d14cda0aa43e138b288121f8e41b",
+          "rendered_bytes": 513,
+          "exact_or_json_encoded_source_preserved": true,
+          "input_call_id_preserved": false,
+          "system_instruction_visible": true,
+          "tool_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]",
+            "[TOOL_CALLS]",
+            "[TOOL_RESULTS]"
+          ]
+        },
+        "developer-opening": {
+          "arguments_sha256": "c39f69f89524ff4eb092e31d65dab803113ab71bff4dc3c4305081cd93305003",
+          "exit_code": 0,
+          "rendered_prompt_sha256": "cb236b279cd7335a5aafa84e9936513d0e9bf9c0024db798164d535a5ad9634c",
+          "rendered_bytes": 360,
+          "exact_or_json_encoded_source_preserved": false,
+          "input_call_id_preserved": false,
+          "system_instruction_visible": true,
+          "tool_markers": [
+            "[INST]",
+            "[/INST]",
+            "[SYSTEM_PROMPT]",
+            "[AVAILABLE_TOOLS]"
+          ]
+        }
+      },
+      "null_and_empty_equivalent": true
+    }
+  }
+}
