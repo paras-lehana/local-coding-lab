@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · Magistral default-system results.** At **1.5 GiB** resident, the original default-system greeting returned exact `READY` in **181.77 s**. The Hindi path reached the **600 s** deadline after emitting **423 reasoning characters** and zero visible answer characters. The native 128-token reasoning budget activated for both requests. Both used the same **320 MiB** f16 CPU KV allocation, and available Windows RAM stayed above **3.84 GiB**. The concise system control is in progress. [Native receipt](../reports/2026-12-10-mistral-m40-cpu2k-1p5-default.json)
+
 **11 December · seal previously reported isolated coding outcomes.** Verified source and sandbox receipt hashes for DeepSeek's SQLite and TypeScript outputs and Qwen4's two capped JavaScript tasks. The ledger records 0/20, 6/26, 8/8 for merge and an unavailable frozen pool score separately. These are grade rows based on earlier replies. [Sealed tables](../reports/2026-12-11-experiment-tables-confined-coding-backfill-v1/index.md)
 
 **11 December · recover 196.8 MB from old editor caches.** Verified normal closure for each selected lab editor profile. Removed only 12 compiled JavaScript cache files. Preserved the installed runtimes, model files and experiment evidence. [Measured storage receipt](../reports/2026-12-11-reclaim-closed-editor-js-cache.json)

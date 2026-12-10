@@ -234,6 +234,8 @@ An isolated source overlay explores selecting one tensor from the verified mixed
 
 ## Next exact storage rotation
 
+**11 December · Magistral default-system results.** At **1.5 GiB** resident, the original default-system greeting returned exact `READY` in **181.77 s**. The Hindi path reached the **600 s** deadline after emitting **423 reasoning characters** and zero visible answer characters. The native 128-token reasoning budget activated for both requests. Both used the same **320 MiB** f16 CPU KV allocation, and available Windows RAM stayed above **3.84 GiB**. The concise system control is in progress. [Native receipt](../../../reports/2026-12-10-mistral-m40-cpu2k-1p5-default.json)
+
 **11 December · recover room from closed editor profiles.** Removing 12 regenerable Chromium JavaScript cache entries recovered **196.8 MB** on E:. The fresh planning snapshot projects a **125.0 MB** margin for the Qwen3 IQ3 plus Strata archive route and **302.5 MB** for Devstral alone. Each route still needs the remaining model tests, the full exact file verification and a fresh review before rotation. [Measured cleanup and transfer math](../../../reports/2026-12-11-reclaim-closed-editor-js-cache.json)
 
 **11 December · Mistral Small short-system comparison.** At the same **1.5 GiB** resident ceiling and **320 MiB f16 CPU KV**, adding the concise system message kept both replies exact. Greeting input fell from **565 to 21 tokens** and latency from **116.42 to 21.84 s**. Hindi input fell from **586 to 42 tokens** and latency from **137.86 to 45.19 s**. These short prompts establish template overhead on a second model. Coding and linked-file quality remain open. [Matched Mistral evidence](../../../reports/2026-12-10-mistral-m39-cpu2k-1p5-system-pair.json)
