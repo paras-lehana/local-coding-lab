@@ -32,6 +32,8 @@ Both arms used the same 1.5 GiB resident ceiling, single 2K CPU slot, 320 MiB f1
 
 The CPU 4K Job loaded in **6.23 s** and allocated **640 MiB** of f16 K/V, double the 2K run. Three completed tool turns requested all six files. The last serialized request contained the exact six returned bodies and native prefill reached **1,451 tokens**. Windows available RAM fell to **2.89 GiB**, crossing the 3 GiB running floor and stopping the Job after **522.64 s** of workflow time. No final answer was available to score. Peak resident memory was **4.50 GiB** and peak private commit was **0.82 GiB**. The monitored event history stayed unchanged. [Exact tool paths, native prompt and stop receipt](../../../reports/2026-12-10-devstral-small2507-iq2-cpu-files.json)
 
+At 1.5 GiB resident the new 4K run reached the same **1,451 input tokens** with all six exact sources. A 20.37 s decode sample recorded **832 MiB/s** of reads across E:, **0** additional process-accounted read bytes and **5.10 million** process page faults, including soft faults. Available system RAM was **4.31 to 4.34 GiB** at the endpoints. The mapped weights can generate memory-manager activity independently of process-accounted read I/O. This sample cannot attribute the volume reads to one process. Repeat the same source request at the next admitted higher resident cap to check whether the disk traffic and time to a correct final improve. [Bounded volume sample](../../../reports/2026-12-11-devstral-1p5-six-source-volume-window.json)
+
 ## Checklist
 
 | Item | Current evidence |

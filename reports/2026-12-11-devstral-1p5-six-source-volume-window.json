@@ -1,0 +1,37 @@
+{
+  "date_local": "2026-12-11",
+  "window_utc": [
+    "2026-12-10T18:42:35.5479382Z",
+    "2026-12-10T18:42:55.9147546Z"
+  ],
+  "scope": "A short Windows volume sample during the fourth Devstral real-file request",
+  "exact_received_file_bodies": 6,
+  "cpu_f16_kv_allocated_mib": 640,
+  "native_input_tokens": 1451,
+  "cpu_working_set_cap_gib": 1.5,
+  "sampled_process_working_set_gib": [
+    1.4999580383300781,
+    1.4999122619628906
+  ],
+  "sampled_process_private_gib": [
+    0.8167991638183594,
+    0.8167991638183594
+  ],
+  "sampled_windows_available_ram_gib": [
+    4.312572479248047,
+    4.343540191650391
+  ],
+  "duration_seconds": 20.366816399999998,
+  "logical_volume": "E:",
+  "logical_volume_reads_bytes": 17768118272,
+  "logical_volume_read_operations": 362022,
+  "logical_volume_mib_per_second": 831.9905140832419,
+  "process_io_read_bytes_delta": 0,
+  "process_page_faults_delta_includes_soft_faults": 5100857,
+  "process_cpu_seconds_delta": 38.859375,
+  "stream_byte_delta": 957,
+  "request_sha256": "41e30ae7318da3ee21fae3a4180852bce190e6703246b43c5d435eb83f2a6570",
+  "native_command_sha256": "4e097e6f76edf4568c00e6098a6fbada3336be461a6721db1f984508e7abebf0",
+  "raw_counter_receipt_sha256": "2ace825d0011c59a2d84101768ff3d988bc111f06ea460eb64e4d189666d4393",
+  "interpretation": "The volume includes other processes and Windows memory-manager activity. Process read I/O and page faults do not establish what caused the disk reads. A larger resident control under the same workload is needed to explain the difference."
+}

@@ -234,6 +234,8 @@ An isolated source overlay explores selecting one tensor from the verified mixed
 
 ## Next exact storage rotation
 
+**11 December.** The compact Devstral run delivered all six exact source bodies into the 1,451-token fourth request. The 20.37 s decode sample measured 832 MiB/s of reads across E:, with 4.31 to 4.34 GiB of Windows RAM available and a fixed 640 MiB KV allocation. Measure a matched higher-residency arm when RAM permits to determine the cost of the smaller working set. [Bounded volume evidence](../../../reports/2026-12-11-devstral-1p5-six-source-volume-window.json)
+
 **11 December.** Queued Devstral's first frozen coding control after Flint's typed replay. It keeps the same 1.5 GiB resident CPU setup as the linked-file run and adds the proven concise system message for the original SQL islands and Python TTL/LRU prompts. Each question keeps the common 1,200 s deadline and 2,048 output-token limit. The command and request capture passed an offline check. Native replies, source review and confined grades are pending.
 
 **10 December.** Devstral's 1.5 GiB pair returned both exact literals in each arm. Adding only a concise explicit system message shortened the greeting from **253.74 to 14.03 s** and the Hindi path from **290.89 to 25.73 s**. Both used 320 MiB of f16 CPU KV and one 2K slot. The separate 4K six-file run has started with its real instructions. Mistral follows it, then the reviewed Qwen3 TypeScript grade, then the REAP50 disk check. [Matched Devstral receipt](../../../reports/2026-12-10-devstral-iq2-cpu-1p5-pair.json)
