@@ -1,6 +1,8 @@
 # Experiment coverage index
 
-**10 December · current campaign ledger.** **50 of 58** checkpoints have observed responses. The matrix holds **1,527 configurations, 1,379 sealed attempts, 129 groups and 345 columns** across 20 pages. It adds four exact Inkling and Flint literals and eight separate cases that deferred before native dispatch. All 1,367 previous seals are intact. [Current configuration pages and CSVs](../reports/2026-12-10-experiment-tables-inkling-flint-first-v1/index.md) · [Manifest](../reports/2026-12-10-experiment-tables-inkling-flint-first-v1/manifest.json)
+**10 December · current campaign ledger.** **50 of 58** checkpoints have observed responses. The matrix holds **1,532 configurations, 1,384 sealed attempts, 129 groups and 345 columns** across 20 pages. Four rows cover high and xhigh literals, and one separates full Inkling file delivery from the deadline before a visible final. All 1,379 previous seals are intact. [Current pages and CSVs](../reports/2026-12-10-experiment-tables-inkling-effort-files-v1/index.md) · [Manifest](../reports/2026-12-10-experiment-tables-inkling-effort-files-v1/manifest.json)
+
+**10 December · initial Inkling and Flint qualification.** Four exact literal replies and eight capacity-only cases preserve the first 50 response-observed checkpoints. [Earlier configuration pages and CSVs](../reports/2026-12-10-experiment-tables-inkling-flint-first-v1/index.md)
 
 **10 December · earlier recovery and coding rows.** Fourteen rows preserve the two Param2 controls, three graded Qwen3 code answers and one infrastructure stop, a CPU witness and the Flint RAM refusal. [Earlier configuration pages and CSVs](../reports/2026-12-10-experiment-tables-post-watchdog-coding-controls-v1/index.md)
 
