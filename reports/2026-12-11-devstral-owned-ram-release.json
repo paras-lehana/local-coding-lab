@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-11",
+  "observation_utc": "2026-12-10T20:35:34.749805+00:00",
+  "scope": "Last Devstral resident sample and later available RAM during Granite file download, before the next model load",
+  "native_receipt_sha256": "fa48f662f8e50a4d7ac000d404ead2862fc633c37e16385e4f0cedf6a86cc6bd",
+  "full_memory_sample_sha256": "79864eb1757dbf40d8a5bc3e7e483092e12c17e898a774aa918b7a7eba6b8283",
+  "owned_job_empty": true,
+  "original_llama_pid_absent": true,
+  "desktop_apps_closed_by_lab": false,
+  "last_owned_sample": {
+    "time": 1796934304.8787153,
+    "ram_free_gib": 6.2048797607421875,
+    "process_working_set_gib": 4.499946594238281,
+    "process_private_gib": 0.8154525756835938
+  },
+  "after_owned_exit_snapshot": {
+    "total_ram_bytes": 68622544896,
+    "available_ram_bytes": 11005349888,
+    "next_worker_phase": "staging-pinned-weight",
+    "next_worker_process_verified_live": true
+  },
+  "scope_limit": "The process exit proves the old owned resident process is gone. The system-wide available difference includes concurrent activity and is not the amount freed solely by that exit."
+}
