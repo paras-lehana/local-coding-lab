@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-10",
+  "model": "Qwen3-14B IQ3_XXS",
+  "task": "ts_validation",
+  "deadline_seconds": 1200,
+  "scope": "Same frozen TypeScript question at 1.5 GiB resident, CPU f16 4K and thinking off",
+  "native_receipt_sha256": "ab45dfb7b654206f7e5463f81d9e546bd75249757aed5f7d58a5e5e7db3a6259",
+  "collector_result_sha256": "95526e36a09652c4b4b152fbfaed238c8020c3fa2437cf0551da939802160501",
+  "native_command_sha256": "8852d459c8ed16eae00c4e1f050b50466277559d7581e99baff8a882ff949983",
+  "native_command": [
+    "llama-server.exe",
+    "--model",
+    "Qwen_Qwen3-14B-IQ3_XXS.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-qwen3-14b-iq3-xxs-cpu4k",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4",
+    "--reasoning",
+    "off",
+    "--chat-template-kwargs",
+    "{\"enable_thinking\":false}"
+  ],
+  "reported_case": {
+    "task": "ts_validation",
+    "status": "complete",
+    "finish_reason": "stop",
+    "request_sha256": "61d0f5e5639fff003677d59a82572d454ca5cdcb2f31cc83406ecd93ff86a4ec",
+    "response_sha256": "6425cff7170b51787cd82ba2814de373e66a5cf224290e9d9e93456b37c92734",
+    "usage": {
+      "completion_tokens": 382,
+      "prompt_tokens": 185,
+      "total_tokens": 567,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 185,
+      "prompt_ms": 27418.582,
+      "prompt_per_token_ms": 148.20855135135133,
+      "prompt_per_second": 6.747249000695952,
+      "predicted_n": 382,
+      "predicted_ms": 949225.692,
+      "predicted_per_token_ms": 2491.4060157480317,
+      "predicted_per_second": 0.4013797806054326
+    },
+    "wire": {
+      "wall_seconds": 976.7030000000013,
+      "finish_reason": "stop",
+      "first_event_seconds": 27.48399999999674,
+      "first_content_seconds": 27.48399999999674,
+      "error": null
+    },
+    "worker_error": null,
+    "rendered_input_tokens": 185,
+    "behavior_grade": null
+  },
+  "native_stop_reason": "param1-cpu-short-worker-finished",
+  "last_periodic_generated_tokens": 381,
+  "trace_sha256": "84135e135519304e18ed4a94a4ce9a66e49f600bc79f4a3bb6b2bc565ead0154",
+  "trace_bytes": 120729,
+  "working_set_cap_gib": 1.5,
+  "memory": {
+    "ram_free_gib": {
+      "min": 4.013389587402344,
+      "max": 6.504680633544922
+    },
+    "commit_available_gib": {
+      "min": 23.996585845947266,
+      "max": 25.62262725830078
+    },
+    "process_working_set_gib": {
+      "min": 0.00191497802734375,
+      "max": 1.5000267028808594
+    },
+    "process_private_gib": {
+      "min": 0.000370025634765625,
+      "max": 0.8074607849121094
+    }
+  },
+  "source_for_review": {
+    "task": "ts_validation",
+    "closure": {
+      "receipt_sha256": "ab45dfb7b654206f7e5463f81d9e546bd75249757aed5f7d58a5e5e7db3a6259",
+      "event_history_sha256": "324eca046f292bfb54f57ff29162353fa0a3d2b0c41986ba99ba9191323b9ad8"
+    },
+    "response_sha256": "6425cff7170b51787cd82ba2814de373e66a5cf224290e9d9e93456b37c92734",
+    "request_sha256": "61d0f5e5639fff003677d59a82572d454ca5cdcb2f31cc83406ecd93ff86a4ec",
+    "result_sha256": "95526e36a09652c4b4b152fbfaed238c8020c3fa2437cf0551da939802160501",
+    "visible_sha256": "9f7ef6a0f44a77e8978b117e005e266d1bb4f679fc8d36d75bc1f39c520da695"
+  },
+  "isolated_grade": null
+}
