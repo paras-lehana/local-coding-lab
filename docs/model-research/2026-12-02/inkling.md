@@ -1,5 +1,7 @@
 # Inkling 2: requested Small and separate Mini
 
+**11 December.** The exact 4K three-pass CPU profile with minimal effort is queued for the original SQLite and Python TTL/LRU tasks after the dedicated Qwen4 editor retry. Preserve its completed source only for isolated review. These two requests test executable behavior while the prior file deadline, longer retention and actual editor use remain separate conditions. The **7.90 GiB** single-file restore pin was reconfirmed as a possible later rotation after checklist review. [Exact storage route](../../../reports/2026-12-11-inkling-qwen32-scoped-storage-route.json)
+
 ## 10 December · actual linked instructions at 4K
 
 The three-pass UD-IQ2_XXS CPU profile retained `minimal` effort and the 1.5 GiB resident ceiling. It opened `AGENTS.md` first and read all six exact files in three tool turns, including the Copilot and Claude instructions. The runner verified all six returned bodies in the last request. Its native prompt contained **1,789 tokens**, comfortably within the 4,096-token slot. After **1,200.06 s** the worker reached its deadline with **1,848 reasoning characters and zero visible answer characters** on the last turn. It received no completion marker and earned no facts or citation grade. [Closed native trace and frozen source hashes](../../../reports/2026-12-10-inkling-iq2-cpu4k-real-linked-files.json)

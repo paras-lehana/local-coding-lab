@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-11",
+  "scope": "Conditional single-file Qwen3-32B storage route with an exact Inkling restore",
+  "observed_e_free_bytes": 5882654720,
+  "observed_pagefile_volumes": [
+    "C:"
+  ],
+  "archive_recovery_projection_bytes": 881835975,
+  "installed_inkling_file_bytes": 8486237632,
+  "installed_inkling_single_physical_link": true,
+  "inkling_restore": {
+    "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/resolve/8078d149286eec7193795413b9e0643da6d11fa1/Mainline_Support/Inkling-2-Mini-UD-IQ2_XXS.gguf_file",
+    "expected_full_sha256": "2f953a44281cf861b19ccfdb2ce65f7648e1e92bda4af3729893604fd907c544",
+    "verified_range": "bytes 0-7",
+    "restorable_prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6"
+  },
+  "target": {
+    "url": "https://huggingface.co/bartowski/Qwen_Qwen3-32B-GGUF/resolve/533fbb1ae5f2ce96c9171acc169e1f68f9352eca/Qwen_Qwen3-32B-IQ2_XXS.gguf",
+    "expected_full_sha256": "d4d1629104f8d73e39173a5c6c08646a8ba1aa4147071934ab82596adc1c3946",
+    "expected_full_bytes": 9019913536,
+    "verified_range": "bytes 0-7",
+    "download_prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6"
+  },
+  "projected_e_free_bytes_after_both": 15250728327,
+  "live_default_reserve_bytes": 13421772800,
+  "projected_margin_above_default_reserve_after_transfer_bytes": -7190958009,
+  "proposed_single_transfer_reserve_bytes": 5368709120,
+  "projected_margin_above_proposed_reserve_after_transfer_bytes": 862105671,
+  "evidence_pins_sha256": {
+    "reports/2026-12-11-after-sql-review-disk-rotation-margins.json": "91b04306427cbb3982119cbe89df1b33d46e2a4060c39594bd2a5ec9374a1f6d",
+    "reports/2026-12-10-granite-qwen32-k2-pinned-backfill.json": "252a5bc1164bf3ecf85456d6652882c5e369235ae2daf2ee475d1eeef083eeab",
+    "reports/2026-12-11-pinned-editor-cuda-archive-preflight.json": "11d8630f88092f2c8cad30c0608618fcea22ffb45fe3bcfc34d7ccb42d724f2b"
+  },
+  "gate": "Finish and grade the currently queued Inkling code and review its model report before storage rotation. Preserve all unfinished editor and context cases. An idle worker must independently verify full local SHA-256, active launchers, immediate free space, current pagefile placement, and the specific 5 GiB single-transfer scope before removing one file. Verify the entire new download before any launch.",
+  "reserve_changed": false,
+  "archive_cleanup_measured": false,
+  "weights_removed": false,
+  "transfer_started": false,
+  "range_limit": "An 8-byte partial response verifies availability and total length. Its GGUF magic is shared by other files. Full model identity still requires the pinned full SHA-256."
+}

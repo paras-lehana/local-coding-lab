@@ -59,6 +59,8 @@ Run Mistral Small 3.2 UD-IQ2_XXS with the same frozen file question, six source 
 
 ### Storage for the seven first replies
 
+**Candidate route after the queued Inkling code screen.** The six release archives and one verified Inkling GGUF could put E: at **14.20 GiB** free. That falls **6.70 GiB** short of the current Qwen3-32B transfer requirement. A conditional **5 GiB** reserve for just that one pinned transfer would leave **0.80 GiB** above reserve, with the Windows pagefile observed on C:. Verify actual archive recovery, review the completed Inkling record and unfinished cells, hash the original Inkling file, recheck active launchers and free bytes, then decide at the idle handoff. Qwen4 and the intact Flint reference are still queued for their own work. [Measurements and restore pins](../../../reports/2026-12-11-inkling-qwen32-scoped-storage-route.json)
+
 E: reported **5.47 GiB free**. The first-choice Qwen3-32B IQ2_XXS needs **20.90 GiB free**, including the current 12.50 GiB reserve. Its **15.43 GiB** shortfall exceeds the **3.75 GiB** upper bound from all nine duplicate-runtime groups. That upper bound includes files that may share allocation or be active. Finish reporting and pin single-file restores before reclaiming weights. Recheck free bytes after each idle cleanup. Granite's earlier 5 GiB exception applied only to its verified single-file transfer. [Each candidate's weight size, shortfall and runtime gate](../../../reports/2026-12-11-seven-pending-checkpoints-disk-admission.json)
 
 ### One compact Granite trial before another model rotation
