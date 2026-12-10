@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · continue the owned coding queue.** Confirmed native Inkling tokenizer IDs and the distinction between ending a reasoning block and stopping generation. Used the pinned chat renderer and a zero-tensor vocabulary copy to check Qwen3-32B for exact synthetic file delivery, omission and ignored named effort. [Renderer, vocabulary and runtime evidence](../reports/2026-12-11-inkling-budget-and-qwen32-native-render-preflight.json)
+
 **11 December · preserve Inkling's first coding deadline.** Compared the frozen request, case receipt and raw event stream. Verified zero visible output and absence of a final marker. Bound two fresh SQL diagnostic command hashes and verified the waiting dispatcher against the live Granite dependency. The original Python case is still open. [Evidence](../reports/2026-12-11-inkling-mini-sql-deadline-and-controls.json)
 
 **11 December · continue the live queue.** Verified Inkling's original PID and observed its still-progressing SQL stream. Ahead of the storage-gated next candidate, checked five Qwen3-32B weight headers at the same immutable converter revision and matched them to the pinned publisher geometry. Recorded the real disk thresholds, one-slot CPU cache payload and controls that still need native results. [Precision and KV evidence](../reports/2026-12-11-qwen3-32b-precision-kv-preflight.json)

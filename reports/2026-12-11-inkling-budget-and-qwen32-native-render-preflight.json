@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-11",
+  "scope": "CPU vocabulary-only and native chat-render checks. No generation, server launch or model-quality score.",
+  "runtime_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "native_common_library_sha256": "412d2edcbe5dde351fcd2c29fc364e21f7c27afea8fedf216c0ae34ff4f5df72",
+  "inkling": {
+    "weight_header_identity": "2f953a44281cf861b19ccfdb2ce65f7648e1e92bda4af3729893604fd907c544",
+    "verified_native_tokenizer_sha256": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+    "marker_ids": {
+      "<|content_thinking|>": 200008,
+      "<|end_message|>": 200010,
+      "<|content_text|>": 200004,
+      "<|content_model_end_sampling|>": 200006
+    },
+    "native_eog": [
+      {
+        "id": 199999,
+        "text": "<|endoftext|>"
+      },
+      {
+        "id": 200006,
+        "text": "<|content_model_end_sampling|>"
+      }
+    ],
+    "forced_block_end_is_eog": false,
+    "per_block_budget_rearms_in_source": true,
+    "pinned_source_sha256": {
+      "common/parsers/inkling.cpp": "2168cbc598334644fca3b99632581535e6f2444be7d1538e24e3e300d9b4154a",
+      "common/reasoning-budget.cpp": "d012b30bff4543084dad6bc065d17176a77e79b90a59311cda1f4115923d0615",
+      "tools/server/server-common.cpp": "120dd1e035a40851a1c045b512b7f0627539e5bc74319cb2dc362328778f1dc0",
+      "tools/server/server-schema.cpp": "a142e3ee190802f8afccf020185d8126a2c1c349fed4edd208e2618a9eb00c99"
+    },
+    "metadata_only_copy_matches_full_artifact_marker_ids": true
+  },
+  "qwen32": {
+    "variant": "IQ2_XXS",
+    "prefix_sha256": "153a8f28f6e86d6c13699f73e78fc8812e4c9c04017f51105015336da231805d",
+    "template_sha256": "5595e8741bb5500f9d395e05a0aefe6ca1e8d54c5dd8b98bcf7760d895fdc6e6",
+    "effort_probe_binary_sha256": "6d13a19c2ab64d5158de807f525b00eb3ee5cf3993c17736e3180169a2fbb3ef",
+    "named_effort_prompt_hashes": {
+      "default": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4",
+      "none": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4",
+      "minimal": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4",
+      "high": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4",
+      "xhigh": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4"
+    },
+    "renderer_binary_sha256": "b79abcea2c96d911356c5264990205e65cd51f87bf5ac91d280a7dba7fdeb877",
+    "frozen_source_path": "benchmarks/fixtures/file-probe-v1/AGENTS.md",
+    "frozen_source_sha256": "bd88a70d871874a5aa33ed5ac776413eb1c194c253b5d1bff8cb4984a0ca3a9f",
+    "tool_result_replays": {
+      "with-source": {
+        "request_sha256": "e625bdf1e938fed1be5d6f4417090cc9d1a74348ab2cf8a2745aacca23c4e9f6",
+        "render_sha256": "2a5c3a95c0c1925c8526f285c0bab76ea6d5dff5fb154a9f357bb2b1bce129d2",
+        "decoded_source_sha256": "bd88a70d871874a5aa33ed5ac776413eb1c194c253b5d1bff8cb4984a0ca3a9f",
+        "source_bytes": 656,
+        "serialized_call_name_and_path": true
+      },
+      "omitted-source": {
+        "request_sha256": "310b40835351fb2a07421473b9de7ca761327d779e2d26ba2d143acb394b9571",
+        "render_sha256": "cbfc5067987a53902a8b72ed3928c1cac70eb677510d3807191610d717223bec",
+        "decoded_source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_bytes": 0,
+        "serialized_call_name_and_path": true
+      }
+    },
+    "native_vocab_only_tokens": {
+      "with-source": {
+        "token_count": 357,
+        "token_vector_sha256": "54bcef149ff663de3a55a04d169c7a3fd568e9af979eed52857ec9b1a96f6c8f",
+        "identical_repeat": true
+      },
+      "omitted-source": {
+        "token_count": 209,
+        "token_vector_sha256": "f1707d5b48a3b06cdf9283de6baad25b8068a62a40145db4ac8cca5e8a746e26",
+        "identical_repeat": true
+      }
+    },
+    "tokenizer_binary_sha256": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+    "unmodified_partial_file_rejected_for_out_of_bounds_tensors": true,
+    "metadata_only_container_sha256": "9052c1af924abc86301e9afa55aa5a79e9c2481c2ce803f1a611a3ef6d3d3973",
+    "metadata_only_container_bytes": 5933600,
+    "metadata_only_container_tensor_count": 0
+  }
+}
