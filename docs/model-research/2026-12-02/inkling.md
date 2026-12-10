@@ -1,5 +1,7 @@
 # Inkling 2: requested Small and separate Mini
 
+**11 December.** The queued 4K CPU SQLite and Python prompts started after the owned Qwen4 editor Job closed. The next Qwen3-32B transfer decision still requires this variant's published code review and refreshed disk evidence. [Preceding editor closure](../../../reports/2026-12-11-qwen4-continue-async-scoped-read-stop.json)
+
 **11 December.** The exact 4K three-pass CPU profile with minimal effort is queued for the original SQLite and Python TTL/LRU tasks after the dedicated Qwen4 editor retry. Preserve its completed source only for isolated review. These two requests test executable behavior while the prior file deadline, longer retention and actual editor use remain separate conditions. The **7.90 GiB** single-file restore pin was reconfirmed as a possible later rotation after checklist review. [Exact storage route](../../../reports/2026-12-11-inkling-qwen32-scoped-storage-route.json)
 
 ## 10 December · actual linked instructions at 4K

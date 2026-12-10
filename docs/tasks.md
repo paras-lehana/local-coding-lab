@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December.** The repaired Qwen4 workbench completed two actual reads and transmitted exact `src/config_loader.py` and `docs/host.md` into the next requests. The harness stopped because it expected an edit on turn two. The owned process closed, fixture bytes were unchanged and Inkling started. The next editor controller allows bounded verified reads before attempting a save. [Two closed tool replies and the third-request stop](../reports/2026-12-11-qwen4-continue-async-scoped-read-stop.json)
+
 **11 December.** The dedicated Qwen4 Continue retry captured all four reference files byte-for-byte in the actual first request after the owned composer waited for the picker to insert them. Native generation is in progress. A scoped save and changed-rule verification still need separate receipts. [Byte-exact editor request](../reports/2026-12-11-qwen4-continue-async-attachments-initial-wire.json)
 
 **11 December.** Granite finished frozen SQL and Python in 198.88 s and 294.95 s. Both originals fail source-only format and are approved for isolated grading after Inkling closes. Passive samples 1.50 s apart showed 4.02 GiB more available RAM across the clean owned exit. The Qwen4 Continue workbench launched next. Mistral's corrective file arm is constrained to one system-message change. [Granite delivery](../reports/2026-12-11-granite-h-small-iq2-cpu4k-coding-delivery.json) [RAM release](../reports/2026-12-11-granite-passive-ram-release.json)

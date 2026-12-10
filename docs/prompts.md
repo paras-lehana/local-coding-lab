@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December.** Reassembled the completed Continue tool replies and independently verified both returned source bodies against their pinned fixture files. Preserved the harness stop and queued a longer verified-read traversal with the original model/request controls. [Editor response evidence](../reports/2026-12-11-qwen4-continue-async-scoped-read-stop.json)
+
 **11 December.** Rechecked the actual Continue request after the attachment retry. Independently hashed all four frozen files and reproduced the content-match report against the recorded wire bytes. The saved edit and changed-rule stages remain open. [First editor request](../reports/2026-12-11-qwen4-continue-async-attachments-initial-wire.json)
 
 **11 December.** Verified the completed Granite replies against their frozen prompts and pinned the unchanged SQL reply and Python fence for isolated review. Rehearsed the Mistral router change with the complete initial packet and exact runtime command. Verified the passive available-RAM samples immediately around the owned backend exit. [Coding evidence](../reports/2026-12-11-granite-h-small-iq2-cpu4k-coding-delivery.json) [Memory observation](../reports/2026-12-11-granite-passive-ram-release.json)

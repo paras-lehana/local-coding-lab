@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-11",
+  "scope": "Closed owned Continue attempt with two exact read-only tool results",
+  "model": "lab-qwen4-35b-q4km-cpu-8k",
+  "owned_native_receipt_sha256": "ccdea1a28f389eb8a9fe35505ddd528656973d0c95730ab4d1ac41acbdb3b556",
+  "initial_attachment_proof_sha256": "384d64e60b8398afafc56bed72681197b0b7c697ed547f705ad4b4683edffee4",
+  "completed_read_turns": [
+    {
+      "request_index": 1,
+      "request_sha256": "e74e2d794ceba0b22a93e6aca9ec44cbe5bc2d18fdd43b8b51dd04fcf5f39619",
+      "response_sha256": "bb9310e26dd224d45fe3c1e5a8d91230a185dbde84748f23ef97036d0268a776",
+      "recorder_receipt_sha256": "8c0aef99babf5c6ebb3099073c59e5b24e5d428f43232e12ddb07e40d9ab54c3",
+      "whole_response_seconds": 341.5310000000027,
+      "completed_usage": {
+        "completion_tokens": 110,
+        "prompt_tokens": 1399,
+        "total_tokens": 1509,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "returned_tool": "read_file",
+      "referenced_file": "src/config_loader.py",
+      "tool_return_verified_in_next_request": "exact-plain-tool-return-matched-to-read-file",
+      "next_request_sha256": "fccb1fd810c62658050868fe5d361d73bc4814d23a1d86342eee9d6f4fa1324a",
+      "frozen_file_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+      "native_prompt_processing_seconds": 262.99912
+    },
+    {
+      "request_index": 2,
+      "request_sha256": "fccb1fd810c62658050868fe5d361d73bc4814d23a1d86342eee9d6f4fa1324a",
+      "response_sha256": "fcb86fb459adfb933a9dd0ca57097df4f12eadfedb9d0acff65f185e1bb0ae5c",
+      "recorder_receipt_sha256": "73bbdd6684f4278246145e1011e5eb73e11147378ed386830ecfffe4c7368e79",
+      "whole_response_seconds": 57.43699999999808,
+      "completed_usage": {
+        "completion_tokens": 49,
+        "prompt_tokens": 1601,
+        "total_tokens": 1650,
+        "prompt_tokens_details": {
+          "cached_tokens": 1508
+        }
+      },
+      "returned_tool": "read_file",
+      "referenced_file": "docs/host.md",
+      "tool_return_verified_in_next_request": "exact-plain-tool-return-matched-to-read-file",
+      "next_request_sha256": "8eef2bce14c77d2d82315b1c9f8f3470f6fa6b601e5e41d57f827e60e9ec8ad9",
+      "frozen_file_sha256": "13e41df574cc7ec6a65426345c1a2eb45463e1d97eae42ac3e38f2b4dc060931"
+    }
+  ],
+  "third_request_started": true,
+  "third_response_completed": false,
+  "third_wire_receipt_sha256": "bebd3657cb5781725e9f8fc263f65b98d21f628d53b31f6d4750df23de6c0910",
+  "controller_outcome": "The controller required an edit in request 2 and stopped after the second legitimate fixture read.",
+  "fixture_files_unchanged": true,
+  "saved_patch": false,
+  "changed_rule_followup": false
+}
