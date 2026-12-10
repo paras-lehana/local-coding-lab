@@ -2,6 +2,15 @@
 
 **10 December · compact default arm.** The same 2K CPU f16 requests passed both exact literals at a **1.5 GiB** resident ceiling. The greeting rendered **565 input tokens** and took **116.42 s**, with **110.70 s** in prefill. The Hindi path took **137.86 s** on **586 input tokens**. Native KV remained **320 MiB**. The next explicit-system attempt stopped in review because the launcher resolved the old receipt relative to the new output directory. It sent no prompt. The corrected review path preserves the completed default arm and queues the three missing Mistral arms after the active work. [Closed default-arm receipt](../../../reports/2026-12-10-mistral-m39-cpu2k-1p5-default.json)
 
+| Identical 2K literal requests | 3.5 GiB resident cap | 1.5 GiB resident cap |
+|---|---:|---:|
+| Minimum Windows available RAM during each run | 8.72 GiB | 4.50 GiB |
+| CPU KV allocation | 320 MiB | 320 MiB |
+| English prefill / total | 108.10 / 113.13 s | 110.70 / 116.42 s |
+| Hindi prefill / total | 115.94 / 128.69 s | 116.39 / 137.86 s |
+
+The command and semantic request bytes matched. The smaller cap fit the busier Windows session and preserved both answers. The runs used different desktop headroom, so this pair supports the smaller profile for these literals. Sustained file workflows and a causal estimate of the speed cost still need matched measurements. [3.5 GiB native receipt](../../../reports/2026-12-10-mistral-small32-iq2-cpu2k-compact.json) · [1.5 GiB native receipt](../../../reports/2026-12-10-mistral-m39-cpu2k-1p5-default.json)
+
 Mistral Small is the general-purpose sibling in the dense 24B comparison with Devstral Small 1.1 and Magistral Small 1.2. The publisher emphasizes improved instruction following, reduced repetition, function calling and vision. The pinned low-bit GGUF can qualify the text path. The matching projector and the higher-precision weights are separate tests. [Publisher](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506) · [Matched family and template review](mistral-family-low-bit.md)
 
 The complete **6.29 GiB** community weight passed SHA-256. The first scope stopped before loading at **7.78 GiB** available RAM against its **8 GiB** requirement. Its smaller retry on b13016 used one 2,048-token CPU slot, f16 K/V (**320 MiB**), four generation and batch threads, mmap with initial prefetch disabled, a **3.5 GiB** resident ceiling and no GPU compute. Ready time was **6.48 s**. Peak residence was **3.50 GiB** with **8.72 GiB** minimum available host RAM. The owned Job closed and monitored events matched. [Preload deferral](../../../reports/2026-12-10-mistral-small32-iq2-cpu2k-preload.json) · [Exact retry and native receipts](../../../reports/2026-12-10-mistral-small32-iq2-cpu2k-compact.json)

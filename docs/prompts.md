@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · continue the compact native queue and verify checklist coverage.** Checked the live TypeScript Job and wired review of its exact original response into the existing isolated TypeScript evaluator. Reconciled the tracked model checklists with the sealed file, residency and code evidence. Forty-five distinct response reports verify the 50 observed checkpoints. [Checklist evidence](../catalog/candidate-roster-50.json) · [Current report protocol](model-reporting.md)
+
 **10 December · isolate the repeated file call in intact Flint.** Verified the original first post-read request against all six exact file returns. The queued diagnostic changes only the tool choice for the reply. It retains the original autonomous result and treats the supplied-history answer as its own evidence. The compact Devstral controller follows the existing Mistral and Qwen3 work and this Flint replay. [Current queue and storage review](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md#next-exact-storage-rotation)
 
 **10 December · test actual Inkling project-file discovery.** Used the common six-file question starting with `AGENTS.md`. Three tool turns returned all six exact source bodies, with 1,789 native input tokens on the fourth request. Its stream ended at the parent deadline with no visible answer. The frozen inputs, last stream digest, tool coverage and lack of final grade are preserved. [Linked-file result](../reports/2026-12-10-inkling-iq2-cpu4k-real-linked-files.json)
