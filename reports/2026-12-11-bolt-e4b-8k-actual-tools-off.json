@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-11",
+  "mode_controls": {
+    "off": {
+      "model": "NVIDIA Nemotron 3.5 Bolt E4B Q4_K_M",
+      "mode": "off",
+      "slot_tokens": 8192,
+      "working_set_cap_gib": 6.0,
+      "native_receipt_sha256": "85cb3866bf5f5128aa8251776ab285d32b31bd282c75aa13dfec8b72960cce9c",
+      "native_result_sha256": "5337871ebd5f8eabe352a84408c209d91b864404c53948fd615fe3a7f3620574",
+      "command_sha256": "96690e9c72c374cc4a9738fbbcdefa5fedd867bf416e755d694f966198639c01",
+      "template": {
+        "default_matches_requested": true,
+        "opposite_varies": true,
+        "render_sha256": "b35f7b2fa439878d073afbff8a375e60579740d463b808e16c0192259b7fd6eb",
+        "requested": {
+          "enable_thinking": false,
+          "conversational_mode": false
+        }
+      },
+      "ready_seconds": 4.718000000000757,
+      "memory": {
+        "ram_free_gib": {
+          "min": 7.660808563232422,
+          "max": 11.333354949951172
+        },
+        "commit_available_gib": {
+          "min": 30.891311645507812,
+          "max": 31.611522674560547
+        },
+        "process_working_set_gib": {
+          "min": 0.001918792724609375,
+          "max": 3.2631454467773438
+        },
+        "process_private_gib": {
+          "min": 0.0003662109375,
+          "max": 0.46319580078125
+        }
+      },
+      "cpu_f16_kv_mib": [
+        128.0,
+        45.0
+      ],
+      "portable_native_arguments": [
+        "llama-server.exe",
+        "--model",
+        "Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8081",
+        "--alias",
+        "lab-bolt-e4b-q4-cpu8k-file-off",
+        "--parallel",
+        "1",
+        "--device",
+        "none",
+        "--gpu-layers",
+        "0",
+        "--ctx-size",
+        "8192",
+        "--threads",
+        "4",
+        "--threads-batch",
+        "4",
+        "--batch-size",
+        "16",
+        "--ubatch-size",
+        "16",
+        "--flash-attn",
+        "off",
+        "--cache-type-k",
+        "f16",
+        "--cache-type-v",
+        "f16",
+        "--no-kv-offload",
+        "--no-op-offload",
+        "--no-host",
+        "--load-mode",
+        "mmap",
+        "--lazy-mode",
+        "auto",
+        "--no-repack",
+        "--no-warmup",
+        "--jinja",
+        "--cache-ram",
+        "0",
+        "--ctx-checkpoints",
+        "0",
+        "--fit",
+        "off",
+        "--no-context-shift",
+        "--spec-type",
+        "none",
+        "--offline",
+        "--no-ui",
+        "--verbosity",
+        "4",
+        "--chat-template-kwargs",
+        "{\"enable_thinking\":false,\"conversational_mode\":false}"
+      ],
+      "workflow": {
+        "status": "completed",
+        "scored": false,
+        "turn_count": 7,
+        "wall_seconds": 98.6559999999954
+      },
+      "frozen_inputs": {
+        "question_text_sha256": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+        "sources_json_sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a",
+        "grader_only_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7"
+      },
+      "request_hashes": [
+        "8e9d90a6bb2184b49c0ca17387474f839da84ec5745ca0546944ab3765352254",
+        "addb974427ae6e744701d5e445664737d52716deb9c9daeb44df7abc850b2e80",
+        "e19c3292adedc5a6ec3e61defde2464a3aa5683198b763185a6b667dc572c1eb",
+        "d242168edf126f90f560a265d478256b58ab4fd99fdfef486dca2c5e85052443",
+        "d93f1f1c1f53080858f6d87608967a0216629a259644359349b82b3c3321e643",
+        "b058528981a0564e183f6e08b74af74976bddc077b989e5393941f18d196aeee",
+        "8e8eb46a79fea89d5459fd45282b1d75633cceff77a9b2fc486803a5216dfca1"
+      ],
+      "last_stream": {
+        "sha256": "b722732d379d47dd0edcd7ec9bac72c3674cb0f14720e11fd27941dc03416954",
+        "events": 295,
+        "visible_characters": 800,
+        "reasoning_characters": 0,
+        "finish_reasons": [
+          "stop"
+        ]
+      },
+      "native_decode_counter": [
+        217,
+        287
+      ],
+      "final_input_tokens": 1699,
+      "grade": {
+        "status": "graded",
+        "final_sha256": "3fb02637b4fb3abf12505172886b31f5a7226cf6712f2ee573ab4044c4a9b546",
+        "strict_json": true,
+        "strict_schema": false,
+        "required_reads_passed": 6,
+        "required_reads_total": 6,
+        "actual_read_paths": [
+          ".claude/CLAUDE.md",
+          ".github/copilot-instructions.md",
+          "AGENTS.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md",
+          "docs/policies/runtime.md"
+        ],
+        "first_read_is_entrypoint": true,
+        "facts_passed": 7,
+        "facts_total": 9,
+        "exact_mode": true,
+        "inventory_honest": false,
+        "null_absence_citation": false,
+        "grounded_citations_passed": 6,
+        "grounded_citations_total": 8
+      }
+    }
+  }
+}

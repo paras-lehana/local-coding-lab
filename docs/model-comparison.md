@@ -1,5 +1,7 @@
 # Current model comparison
 
+**11 December · Bolt E4B grounds six actual files.** Thinking off completed the 8K, three-tool fixture in **98.66 s**, scoring **7/9 facts and 6/8 grounded citations**. Its strict schema and reported read inventory failed. The direct effort comparison and saved-edit workflow remain open. [Exact thinking-off result](../reports/2026-12-11-bolt-e4b-8k-actual-tools-off.json)
+
 **11 December · first Granite H-Small IQ2_XXS evidence.** Exact `READY` in **3.485 s**, altered Hindi filename in **21.015 s**, and **32.00 MiB** attention K/V plus **147.48 MiB** recurrent state at 2K on CPU. Source grounding, executable code and a comparable long-context result remain open. [Granite model report](model-research/2026-12-11/granite4-h-small-iq2.md)
 
 **11 December · Devstral at 4.5 GiB resident.** The same six-file task finished in **981.84 s** with six verified reads and a normal stop, compared with a deadline at 1.5 GiB. The final has extra text after a JSON object, so the strict source rubric has no fact or citation grade. [Closed matched workflow](../reports/2026-12-11-devstral-iq2-cpu-4p5-files-closed.json)

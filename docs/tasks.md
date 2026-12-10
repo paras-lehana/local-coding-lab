@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**11 December · grade Bolt's actual thinking-off file workflow.** At 6 GiB resident and one 8K CPU slot it completed in **98.66 s** with six exact sources, **7/9 facts and 6/8 grounded citations**. The matched thinking-on run continues. [Thinking-off evidence](../reports/2026-12-11-bolt-e4b-8k-actual-tools-off.json)
+
+**11 December · preserve the Qwen4 editor attachment stop.** The isolated Continue Agent workbench and 8K CPU endpoint launched. All four file-picking actions selected the exact workspace URIs. The flat composer guard failed before submit, so no model request or saved edit occurred. The verified-mention retry is queued behind the Granite file work. [Editor receipt](../reports/2026-12-11-qwen4-owned-workbench-mention-validation-stop.json)
+
 **11 December · Granite H-Small becomes the 51st response-observed checkpoint.** After full transfer verification, both 2K CPU requests finished. Exact `READY` took **3.485 s** and the 21.015 s Hindi response altered the filename. The runtime allocated **32.00 MiB** for f16 attention and **147.48 MiB** for recurrent state. The Job closed cleanly and the serial Qwen4 editor handoff advanced. [Granite model report](model-research/2026-12-11/granite4-h-small-iq2.md)
 
 **11 December · verify safe RAM release at the handoff.** The owned Devstral process exited and its Job emptied after the last 4.50 GiB resident sample. Available Windows RAM moved from 6.20 GiB in that sample to 10.25 GiB in the later Granite download window. The lab left desktop apps open. [Owned exit and host snapshot](../reports/2026-12-11-devstral-owned-ram-release.json)
