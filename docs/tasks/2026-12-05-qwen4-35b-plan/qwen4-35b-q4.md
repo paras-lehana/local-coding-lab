@@ -2,6 +2,13 @@
 
 **10 December · completed four-turn CPU history.** Q4's repeat reused 6,232 of 6,236 input tokens and reduced total turnaround from **852.66 to 117.94 s** with identical output. The middle edit forced a full prefill and returned the new instruction correctly in **931.14 s**. The omitted instruction returned exact `UNKNOWN`. All three complete source answers passed seven facts and six mappings. The two snapshots use a separate **126.188 MiB** of native state, and the 8K slot uses **106.25 MiB** for attention and indexing. The next settings test which snapshots survive the exact same edit. [Run data](../../../reports/2026-12-10-qwen4-multiturn-6236-cp2-spacing8192-closed.json)
 
+| Minimum spacing, two checkpoints | Cold | Exact repeat | Middle edit | Source omitted |
+|---|---:|---:|---:|---:|
+| 8,192 tokens | 852.66 s | 117.94 s, 6,232 reused | 931.14 s, zero reused | 30.38 s, exact `UNKNOWN` |
+| 1,024 tokens | 915.53 s | 135.69 s, 6,232 reused | 889.36 s, zero reused | 28.36 s, exact `UNKNOWN` |
+
+Both middle edits used the new rule, passing all seven facts and six source mappings. Tighter spacing created a checkpoint at token 3,009 but evicted it once the end-of-prompt checkpoints filled both slots. The earlier and later spacing runs each closed with the same monitored event history. [8,192-token setting](../../../reports/2026-12-10-qwen4-multiturn-6236-cp2-spacing8192-closed.json) [1,024-token setting](../../../reports/2026-12-10-qwen4-multiturn-6236-cp2-spacing1024-closed.json)
+
 ## 10 December higher-precision experiment design
 
 Qwen4's GGUF precision label can change both the main weights and the n-gram table. Unsloth ships Q4 with IQ4_NL, Q5 with Q5_1 and Q6 with Q8_0. Holding the IQ4_NL table constant reduces the Q6 set from **47.45 GiB** to **37.91 GiB** and isolates the main-weight change for the frozen coding, multi-file and editor comparisons. The current E-drive reserve prevents either Q6 transfer. Compare against an Unsloth Q4 baseline with the same standalone table, then change only the table on the chosen trunk. Five matching table windows establish sampled compatibility with the local ggml-org weights. The installed multi-tensor shard cannot itself serve as the one-tensor extra required by the current loader. [Exact measurements and storage scenarios](../../../reports/2026-12-10-qwen4-constant-engram-precision-preflight.json)
