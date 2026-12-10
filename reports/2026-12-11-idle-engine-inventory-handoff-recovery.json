@@ -1,0 +1,16 @@
+{
+  "date_local": "2026-12-11",
+  "scope": "Engine-idle preflight false positive and recovery",
+  "cause": "A waiting archive-reclamation helper had a filename containing a runtime name matched by the Python command-line engine inventory.",
+  "python_processes_reported_as_engines": 2,
+  "matching_owned_helper_claim": true,
+  "old_queue_steps_stopped_in_preflight": 6,
+  "old_qwen3_engine_inventory_sha256": "fd2880005d1f96936e99441686a01db0ab00ec35ee79720b1d66bdbad230e623",
+  "new_qwen3_engine_inventory_sha256": "5b661c7f5d285e948b3734ba08d14e75c6955e9f1f734f43b9c8b2cadcc1039d",
+  "new_ollama_inventory_sha256": "c8cdda2058dfad73596cb9baef30bb2a825485859ad54c8d9cf5a10a457b0c8c",
+  "idle_detector_source_sha256": "4be6d25b6696e3f1cb6304df4d9ba13ae8dab2e376e4609a4331be3dccf0c712",
+  "recovery": "Retried the same queue in fresh run directories with a neutral archive helper filename. The existing idle test passed for Qwen3.",
+  "recovered_qwen3_requested_cap_gib": 2,
+  "engines_reported_at_new_preflight": 0,
+  "loaded_ollama_models_at_new_preflight": 0
+}

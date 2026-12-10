@@ -1,0 +1,155 @@
+{
+  "date_local": "2026-12-11",
+  "model": "Devstral Small 1.1 2507 UD-IQ2_XXS",
+  "scope": "Two frozen coding prompts, complete captured native Job, compact CPU profile",
+  "resident_cap_gib": 1.5,
+  "cpu_f16_kv_mib": 640,
+  "model_artifact": {
+    "filename": "Devstral-Small-2507-UD-IQ2_XXS.gguf",
+    "bytes": 6750911712,
+    "sha256": "fa7c910d8ba1b60560c4ec10a05e9495f733236b374c945e049ad3da77755bc0",
+    "url": "https://huggingface.co/unsloth/Devstral-Small-2507-GGUF/resolve/8d0c7eb7bf0142cc3b94c88450eddcc7720e4488/Devstral-Small-2507-UD-IQ2_XXS.gguf",
+    "revision": "8d0c7eb7bf0142cc3b94c88450eddcc7720e4488"
+  },
+  "portable_args": [
+    "llama-server.exe",
+    "--model",
+    "Devstral-Small-2507-UD-IQ2_XXS.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-devstral-small2507-iq2-cpu4k",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "native_receipt_sha256": "d9fcfe6ff2a6dcce5dafe8bb0c0bb441fdeeb3d92f9b987c7b6729b1847299ab",
+  "native_command_sha256": "4e097e6f76edf4568c00e6098a6fbada3336be461a6721db1f984508e7abebf0",
+  "frozen_questions_source_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "native_result_sha256": "990fd0cad57563c890f599f2d76ecff932fe6a86fc6c5dfb2048ee5bb4175531",
+  "memory": {
+    "ram_free_gib": {
+      "min": 3.9350204467773438,
+      "max": 9.753959655761719
+    },
+    "commit_available_gib": {
+      "min": 23.676837921142578,
+      "max": 31.032794952392578
+    },
+    "process_working_set_gib": {
+      "min": 0.00191497802734375,
+      "max": 1.5000228881835938
+    },
+    "process_private_gib": {
+      "min": 0.0003662109375,
+      "max": 0.8133621215820312
+    }
+  },
+  "cases": {
+    "sql_islands": {
+      "task": "sql_islands",
+      "status": "complete",
+      "finish_reason": "stop",
+      "request_sha256": "625bcf383351ba7b8712c39f3cdcc507e9ef3046a8cbc8ed6d11c0a430cc7c03",
+      "response_sha256": "84ced9fe354b709dfa9130b1ae25fea08b038abc420a96d29a5734f616249491",
+      "usage": {
+        "completion_tokens": 57,
+        "prompt_tokens": 117,
+        "total_tokens": 174,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 117,
+        "prompt_ms": 25788.117,
+        "prompt_per_token_ms": 220.41125641025639,
+        "prompt_per_second": 4.536973366454014,
+        "predicted_n": 57,
+        "predicted_ms": 324542.338,
+        "predicted_per_token_ms": 5795.3988928571425,
+        "predicted_per_second": 0.17255067657767353
+      },
+      "wire": {
+        "wall_seconds": 350.40699999999924,
+        "finish_reason": "stop",
+        "first_event_seconds": 25.860000000000582,
+        "first_content_seconds": 25.860000000000582,
+        "error": null
+      },
+      "input_tokens": 117,
+      "worker_error": null,
+      "behavior_grade": null
+    },
+    "ttl_lru": {
+      "task": "ttl_lru",
+      "status": "incomplete",
+      "finish_reason": null,
+      "request_sha256": "8344781e43f9136a127b72f90533a75aa5af3afecabacea703ce38b354f02549",
+      "response_sha256": null,
+      "usage": null,
+      "native_timing": null,
+      "wire": null,
+      "input_tokens": 173,
+      "worker_error": "whole_prompt_deadline",
+      "behavior_grade": null
+    }
+  },
+  "ttl_stream_summary": {
+    "trace_sha256": "ce1b87afc9d9c572a72e0739317710028cb593b4ddb4392c0862f6e2b54b26ae",
+    "events": 352,
+    "visible_characters": 1453,
+    "reasoning_characters": 0,
+    "fence_marker_count": 1,
+    "last_event_seconds": 1198.9530000000013,
+    "finish_reason_in_stream": null
+  },
+  "ttl_last_periodic_generated_tokens": 351,
+  "sql_source_review_sha256": "eb49e0a79ad62877a4b457d74eeca8b3e2dd6256a2d4655b6480164ec4e37d73",
+  "code_graded_in_this_report": false
+}

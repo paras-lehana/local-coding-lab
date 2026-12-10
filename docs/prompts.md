@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · retain the unfinished TTL/LRU stream.** Bound its original 1,200 s request, native closure and partial stream. Continued the exact Qwen3 capped source request through a freshly verified idle handoff. [Native closure](../reports/2026-12-11-devstral-iq2-compact-frozen-code-closed.json) · [Handoff evidence](../reports/2026-12-11-idle-engine-inventory-handoff-recovery.json)
+
 **11 December · preserve Devstral's whole SQL reply.** Verified the frozen interval-merge prompt, concise system message, sampler and 1,200 s deadline. Pinned the complete original query so the existing network-isolated grader can check it without edits. [Source review](../reports/2026-12-11-devstral-iq2-coding-sql-source-review.json)
 
 **11 December · preserve exact source inputs while testing formatting and thinking.** Flint reused the original six source bodies with only the response schema changed. The Magistral control reuses the two exact literal questions and a separately reviewed concise thinking prompt. [Typed replay](../reports/2026-12-11-flint11-iq2-4k-supplied-history-typed-final.json) · [Render comparison](../reports/2026-12-11-magistral-concise-thinking-render.json)
