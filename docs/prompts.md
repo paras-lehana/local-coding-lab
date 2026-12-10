@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · verify the scoped Continue save and stop reason.** Matched the saved candidate, on-disk source and acceptance receipt. Verified the only change to the proposed bytes is a final LF, and the remaining fixture hashes match except for the separately planned rule update. Confirmed the automatic request contained no changed-rule question, and rechecked exact backend closure and passive exit memory. [Save and exit](../reports/2026-12-11-qwen4-continue-cpu8k-saved-edit-and-followup-stop.json)
+
 **11 December · refresh the article conclusions against the live queue.** Reread the project methodology and article review. Independently decoded the first two completed Continue SSE streams, matched request and response hashes, verified both exact source bodies in the next native requests, and checked the reported cached-token count. Updated the article ledger, roster count, Windows Tandem build path and compact-model dispositions. The next residency comparison holds the initial editor request fixed. [Review and pending experiments](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)
 
 **11 December · verify Qwen4's memory and disk observations while the live Continue run progresses.** Bound a single read-only counter window to the exact request and native CPU process. Reconciled CPU KV, sparse index, recurrent state, mapped weights and resident ceiling with the server log and admission receipt. [Window and scope](../reports/2026-12-11-qwen4-continue-cpu8k-first-prefill-window.json)

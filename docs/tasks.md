@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · Qwen4 saved its real Continue edit and released RAM on exit.** Verified original tool results, normal editor acceptance, one modified Python target, a newline-only difference from the original proposal and the busy-composer stop. The unchanged saved candidate is ready for a separate isolated grade. Qwen3-32B's guarded transfer has started. [Sealed receipts](../reports/2026-12-11-qwen4-continue-cpu8k-saved-edit-and-followup-stop.json)
+
 **11 December · refresh article decisions and confirm two live tool turns.** The CPU 8K Continue run delivered exact Python and host sources in 362.28 s and 60.03 s per tool reply. The second turn reused 1,508 of 1,601 input tokens. Continue's remaining tool, save and changed-rule checks stay open. The revised plan specifies a matched higher-residency replay after the queue and distinguishes the native Windows Tandem build from its Linux SSD path. [Current article decisions and active queue](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)
 
 **11 December · measure Qwen4's live editor input phase.** Verified 8K CPU q8_0 allocation, mapped weights and a 3 GiB resident ceiling on the exact first Continue request. The bounded sample recorded 6.79 GB of E: reads and 128 input tokens of prefill progress with user apps open. A higher-residency comparison needs fresh admission and the same packet. [CPU prefill evidence](../reports/2026-12-11-qwen4-continue-cpu8k-first-prefill-window.json)

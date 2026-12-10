@@ -1,0 +1,92 @@
+{
+  "scope": "Completed owned Continue edit on a synthetic fixture and stopped changed-rule follow-up",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "profile": {
+    "engine": "llama.cpp CPU-only",
+    "context_tokens": 8192,
+    "parallel": 1,
+    "kv": "q8_0",
+    "resident_ceiling_gib": 3.0,
+    "reasoning_budget_tokens": 512,
+    "output_tokens": 1024
+  },
+  "read_turns": [
+    {
+      "request_index": 1,
+      "request_sha256": "e74e2d794ceba0b22a93e6aca9ec44cbe5bc2d18fdd43b8b51dd04fcf5f39619",
+      "response_sha256": "5e511e1a261e00824edbd6115bf9c199660e25b6d3b06011391f1e7fdabbe4a9",
+      "recorder_receipt_sha256": "65aeaa1709ceea3c0941b55c87f93bfc4a31542874772fbd21cb5c6a4789070a",
+      "whole_response_seconds": 362.28199999999924,
+      "completed_usage": {
+        "completion_tokens": 110,
+        "prompt_tokens": 1399,
+        "total_tokens": 1509,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "returned_tool": "read_file",
+      "referenced_file": "src/config_loader.py",
+      "tool_return_verified_in_next_request": "exact-plain-tool-return-matched-to-read-file",
+      "next_request_sha256": "07967326b683667ee3fead04d19f488ef98fefbf095a7cfae56ab9a472077510",
+      "frozen_file_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff"
+    },
+    {
+      "request_index": 2,
+      "request_sha256": "07967326b683667ee3fead04d19f488ef98fefbf095a7cfae56ab9a472077510",
+      "response_sha256": "d9d9b1b03fed263afd68fb7fe139ff77ce0b04a461afdab302f82358bf81ac7e",
+      "recorder_receipt_sha256": "b2ca86ca46d3e8c7d97b6ac771a9ed1b062b8b2d822858f9d69f26e6d279e06b",
+      "whole_response_seconds": 60.03100000000268,
+      "completed_usage": {
+        "completion_tokens": 49,
+        "prompt_tokens": 1601,
+        "total_tokens": 1650,
+        "prompt_tokens_details": {
+          "cached_tokens": 1508
+        }
+      },
+      "returned_tool": "read_file",
+      "referenced_file": "docs/host.md",
+      "tool_return_verified_in_next_request": "exact-plain-tool-return-matched-to-read-file",
+      "next_request_sha256": "6c607bdbe55fd4ee723344aca7d3bb5991613fe958186dce8280c8e8d1787170",
+      "frozen_file_sha256": "13e41df574cc7ec6a65426345c1a2eb45463e1d97eae42ac3e38f2b4dc060931"
+    }
+  ],
+  "edit": {
+    "wire_receipt_sha256": "7ebb7c935e66b4390217b721322bc4f3c44752fa6eb3e378b1c85d6938771a04",
+    "request_sha256": "6c607bdbe55fd4ee723344aca7d3bb5991613fe958186dce8280c8e8d1787170",
+    "response_sha256": "fbed69723c3bb6ad50cd930f3400663d71503e4e86d1d7f9b7e77e73c5283983",
+    "wire_seconds": 712.8600000000006,
+    "proposal_sha256": "a5dbfe1295357af61d1c4bd1576b3648d047b441478a32126d06c7c854bf9997",
+    "saved_source_sha256": "66dd27062cb448b06a0366f27b16cd6d0283e946fc07e88cd156545c3b418605",
+    "source_only_changed_by_accept": [
+      "src/config_loader.py"
+    ],
+    "operator_receipt_sha256": "2511d88188afe6b5e09f16b5a5a8d2ae8f0f4b7080fd2dcfefb7dc71de69e046",
+    "saved_differs_only_by_final_lf": true,
+    "same_python_ast": true,
+    "isolated_grade_status": "pending",
+    "timing": {
+      "elapsed_seconds": 1142.5887801647186,
+      "within_frozen_deadline": true,
+      "within_extended_deadline": true
+    }
+  },
+  "changed_rule": {
+    "known_source_updated_sha256": "f93400fc96759d5ef0758ba2222b03ad67a545368d8dd3afa0fa9892908bc1c5",
+    "verified_in_followup_model_request": false,
+    "automatic_post_edit_request_sha256": "65e55189554fac5335bb551e6930adb35a0200d600d859534c876f41e79cbeba",
+    "automatic_post_edit_response_bytes": 0,
+    "followup_stop_trace_sha256": "7ecb5d64653b335c58200904eb411998f776457cdf53e80ecba0c0e5e496680f",
+    "outcome": "The automatic Continue request started after accepting the edit. The controller protected the busy composer and did not send the changed-rule question."
+  },
+  "owned_native_receipt_sha256": "aaf63e4c59a7700fbaa48e93151e7d27859f3ecbf91113afda33635f38cb1477",
+  "passive_ram_release": {
+    "available_before_bytes": 6078693376,
+    "available_after_bytes": 9417420800,
+    "elapsed_seconds": 1.5,
+    "available_delta_bytes": 3338727424,
+    "source_sha256": "0947ad7bec38fa199a8b05c6aa0a87fcfe3a79ae68a9461bb0682da0b98ec9cf",
+    "intervention": false
+  }
+}

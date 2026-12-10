@@ -1,5 +1,7 @@
 # Current model comparison
 
+**11 December · first verified Qwen4 save in Continue.** Normal Accept wrote the generated Python merge edit in **1,142.59 s** with Q4_K_M and an 8K q8 CPU slot. VS Code added a final newline and preserved the proposal's AST. No executable grade has been assigned to this saved file. Continue's automatic post-edit generation prevented submission of the changed-rule question. [Live edit and stop receipts](../reports/2026-12-11-qwen4-continue-cpu8k-saved-edit-and-followup-stop.json)
+
 **11 December · Bolt E4B grounds six actual files.** Thinking off completed the 8K, three-tool fixture in **98.66 s**, scoring **7/9 facts and 6/8 grounded citations**. Thinking on received the same six exact files and hit the 1,024-token output limit in **308.45 s** with no final text. The saved-edit workflow remains open. [Matched source-tool runs](../reports/2026-12-11-bolt-e4b-8k-actual-tools-pair.json)
 
 **11 December · first Granite H-Small IQ2_XXS evidence.** Exact `READY` in **3.485 s**, altered Hindi filename in **21.015 s**, and **32.00 MiB** attention K/V plus **147.48 MiB** recurrent state at 2K on CPU. Source grounding, executable code and a comparable long-context result remain open. [Granite model report](model-research/2026-12-11/granite4-h-small-iq2.md)
