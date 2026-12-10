@@ -1,0 +1,39 @@
+{
+  "date_local": "2026-12-11",
+  "scope": "Bounded E: volume sample while Devstral TTL/LRU continued native decoding",
+  "sample_time_utc": [
+    "2026-12-10T19:33:45.8478162Z",
+    "2026-12-10T19:34:05.9518311Z"
+  ],
+  "seconds": 20.1040149,
+  "volume": "E:",
+  "e_volume_read_bytes": 253952,
+  "e_volume_read_operations": 4,
+  "e_volume_read_mib_per_s": 0.012046723065252006,
+  "process_page_faults_includes_soft_faults": 11030084,
+  "process_cpu_seconds_delta": 79.078125,
+  "native_generated_count_samples": [
+    208,
+    214
+  ],
+  "working_set_gib": [
+    1.5000152587890625,
+    1.4998435974121094
+  ],
+  "available_ram_gib": [
+    9.22916030883789,
+    9.177101135253906
+  ],
+  "raw_counter_receipt_sha256": "f6c8312a3c647d6d44fb50509a793a549007e19c52232796af6b8077a8e1a58d",
+  "earlier_observation": {
+    "report": "2026-12-11-devstral-1p5-six-source-volume-window.json",
+    "sha256": "866fcfce93d8acefc580886b38c26806d9c3fc41216908ee9e63f2e8c0b05636",
+    "task": "six-file linked-instruction answer",
+    "available_ram_gib": [
+      4.312572479248047,
+      4.343540191650391
+    ],
+    "e_volume_read_mib_per_s": 831.9905140832419
+  },
+  "interpretation": "Both observations use the same checkpoint, CPU runtime and resident ceiling. Workload and desktop memory pressure differ. Volume-wide I/O cannot be attributed from these counters alone."
+}

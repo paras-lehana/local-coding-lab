@@ -2,6 +2,8 @@
 
 ## 9 December 2026 · eleven articles on local coding
 
+**11 December follow-up on interpreting disk pressure.** During the same model's TTL/LRU decode at **1.5 GiB resident**, a 20.10-second window recorded **248 KiB** and **four reads** across E:. Windows reported **9.18 to 9.23 GiB** available, and process page faults still increased by **11.03 million**. The earlier six-file window recorded **832 MiB/s** at roughly 4.3 GiB available. Workload and desktop memory differed between the two windows. The process fault counter alone cannot measure storage traffic. [Measured volume sample](reports/2026-12-11-devstral-ttl-lighter-memory-volume-window.json)
+
 **11 December follow-up on actual memory headroom.** On Windows, most of the **7.37 to 7.52 GiB** available during this trial was standby. Devstral's working set remained 1.5 GiB. Compare available RAM and commit before launch, then separate process residency from context allocation and physical disk reads while the request runs. [Windows counter evidence](reports/2026-12-11-devstral-windows-memory-counter-window.json)
 
 **11 December follow-up on apparent thinking delays.** The concise explicit system message changed native input from **124 to 21 tokens** for READY and from **145 to 42** for the Hindi path at the same 1.5 GiB cap, 2K slot and 128-token reasoning budget. The greeting improved from **181.77 to 22.16 s**. Hindi improved from a **600 s** reasoning-only deadline to an exact path in **33.30 s**. The default system text asks for [THINK] blocks. The concise replacement omitted that instruction and both concise replies stayed in the visible channel. [Matched Magistral evidence](reports/2026-12-10-mistral-m40-cpu2k-1p5-system-pair.json)
