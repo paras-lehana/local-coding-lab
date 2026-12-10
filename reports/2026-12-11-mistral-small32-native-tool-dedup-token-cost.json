@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-11",
+  "scope": "Metadata-only rendering and tokenization calls to the already-owned loopback server. No second inference request.",
+  "runtime_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "native_launch_sha256": "4f363a5353c000b161e1a19ad3d6af1ab22fdfdb3a9a2db1faa58d3963304a83",
+  "exact_live_measurement_tokens_at_snapshot": [
+    442,
+    704
+  ],
+  "archived_packets": {
+    "0": {
+      "request_sha256": "4730c09238292fb86a515888c327037667b5b49a82b1e8e59fc5dcc75c3a8112",
+      "prompt_sha256": "090dbe2620c5d6a167c77ea3b73899c5f71f5558021530f115b64f84db755af3",
+      "native_tokens": 442,
+      "token_vector_sha256": "e66f496c67ec3e13c966909d6bc4f9974bd0624799d206c37aeefee517a16b24"
+    },
+    "1": {
+      "request_sha256": "852e30d4a187c3be0404c4e0bb09788bb138038763250255b7be98d82612d65b",
+      "prompt_sha256": "245bde45bbcbae5ae19392dbfe767583a4a14a00bd264e9326809c57d9eca13e",
+      "native_tokens": 704,
+      "token_vector_sha256": "c930896d53102b21e8d9f2ed79368c20e83c254215a289483300587fb30c7967"
+    },
+    "2": {
+      "request_sha256": "dbac3aba84608862d590d704dbe30538fbad379ff48eb7fd8af60de6f67135d1",
+      "prompt_sha256": "3da6dbbee3bcd1fa143796ce4467d3393d847c4cf6103f710757042bd54625fb",
+      "native_tokens": 2455,
+      "token_vector_sha256": "85b06f7cf4d15ed67fc1069afeb16f2b0ea4d91ceaf2cedd9281d1fd3882357f"
+    }
+  },
+  "deduplicated_packet": {
+    "request_sha256": "d39604dfa6b1085d4423ebcbbcd094fce434d7e39878aea4dc76ff89d4b8dc46",
+    "prompt_sha256": "85cdd40555efdfb0c03ebbc3dd63da227d74df130098a821dbe53ec7e386eb80",
+    "native_tokens": 1776,
+    "token_vector_sha256": "9511f61bdbf3cabc3bd9ffc9606cb6751263d1323a48eb1d38234573e33cce7b"
+  },
+  "retained_exact_files": 6,
+  "removed_identical_tool_returns": 3,
+  "saved_prompt_tokens": 679,
+  "same_system_user_and_tool_schema": true,
+  "initial_offline_renderer_mismatch": {
+    "request_0_includes_bos": 442,
+    "request_1_includes_bos": 703,
+    "request_1_live": 704
+  },
+  "model_generated_answer_from_deduplicated_packet": null,
+  "all_three_archived_counts_match_served_requests": true,
+  "exact_live_measurement_tokens_at_validation": [
+    442,
+    704,
+    2455
+  ],
+  "configured_cpu_f16_kv_mib": 640,
+  "same_slot_capacity_non_generation_replay": 4096,
+  "original_feed_prefill_tokens_per_second_at_observed_late_progress": 5.06,
+  "saved_tokens_at_original_rate_seconds_estimate": 134.19,
+  "duration_estimate_disposition": "Arithmetic at a sampled input rate. A matched generation replay is needed to measure latency and answer quality."
+}

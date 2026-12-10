@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · size repeated Mistral file returns.** The generic offline renderer disagreed by one token on the second request. Recounted all three original packets through the owned metadata-only routes and matched the live totals, including 2,455 tokens in the final input. Removing exact repeated call/return pairs retains all six sources and saves 679 input tokens. The original model stream continued untouched. [Token cost](../reports/2026-12-11-mistral-small32-native-tool-dedup-token-cost.json)
+
 **11 December · verify all six Mistral tool results.** Confirmed that the initial request changes only the router sentence. Verified the exact frozen `AGENTS.md` tool result in the second request and six distinct sources with three repeats in the third. The live second turn wrote stream data with zero reads on E: in the 20.78 s sample. The read-only ledger check accepts eight newly reviewed rows. Canonical adoption waits for an idle window. [Wire and resource evidence](../reports/2026-12-11-mistral-small32-router-hint-first-read-volume-window.json)
 
 **11 December · repair the reviewed Qwen3-32B handoff.** The original transfer controller stopped on Windows Markdown line endings before its disk gate. Confirmed the normalized Git blob matches and a content change fails. The verified retry waits behind Mistral and the queued editor. The original Inkling weight and the existing event and disk checks are intact. [Handoff recovery](../reports/2026-12-11-qwen32-reviewed-handoff-eol-recovery.json)
