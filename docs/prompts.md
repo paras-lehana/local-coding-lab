@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · verify the finished Devstral repeat and pass the Granite transfer gate.** Preserved the exact streamed final and separate grade disposition. Verified the one downloadable archive and retained all seven installed components. Queued a matched no-thinking control and an idle-only preview cleanup. [Workflow result](../reports/2026-12-11-devstral-iq2-cpu-4p5-files-closed.json) · [Storage recovery](../reports/2026-12-11-verified-runtime-archive-space-recovery.json)
+
 **11 December · measure exact matched final-turn disk activity.** Compared the requests after normalizing only tool-call IDs, confirmed all six sources and matched native tokens, and measured a second progressing decode window under the larger resident ceiling. [Counter comparison](../reports/2026-12-11-devstral-matched-final-residency-volume.json)
 
 **11 December · close matched thinking and isolated SQL.** Verified both actual Magistral renders against the offline template bytes and graded the original Devstral query in the network-isolated SQLite fixture. Losslessly reclaim report storage during the idle boundary and continue the existing native trials. [Magistral](../reports/2026-12-11-magistral-iq2-1p5-concise-thinking.json) · [SQL](../reports/2026-12-11-devstral-iq2-sql-isolated-grade.json) · [Storage](../reports/2026-12-11-sealed-report-physical-space-recovery.json)

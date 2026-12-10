@@ -1,5 +1,7 @@
 # Current model comparison
 
+**11 December · Devstral at 4.5 GiB resident.** The same six-file task finished in **981.84 s** with six verified reads and a normal stop, compared with a deadline at 1.5 GiB. The final has extra text after a JSON object, so the strict source rubric has no fact or citation grade. [Closed matched workflow](../reports/2026-12-11-devstral-iq2-cpu-4p5-files-closed.json)
+
 **11 December · two completed low-bit Mistral-family controls.** Magistral's concise explicit-thinking setting took **116.28 s** for a greeting with extra punctuation and **102.41 s** for the exact Hindi path. Its concise neutral setting returned both exact in **22.16 s** and **33.30 s**. Devstral produced source-only SQLite in 350.41 s and scored **0/20** on the unchanged query. [Magistral](../reports/2026-12-11-magistral-iq2-1p5-concise-thinking.json) · [Devstral](../reports/2026-12-11-devstral-iq2-sql-isolated-grade.json)
 
 **11 December · Qwen3-14B capped at 256 reasoning tokens.** The real six-file question reached the 1,200 s limit at 2 GiB resident and 640 MiB f16 KV. One exact source reached the model and there was no visible final. The earlier thinking-off result at 4 GiB resident scored 6/9 facts and 5/8 citations. This outcome adds no quality score and changes both thinking and residency. [Closed capped run](../reports/2026-12-11-qwen3-14b-iq3-2p0-cap256-files.json)
