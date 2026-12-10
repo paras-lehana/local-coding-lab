@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-10",
+  "scope": "Exact old-weight rotation and separate apps-open admission dispositions",
+  "retirement": {
+    "artifact": {
+      "repo": "Qwen/Qwen2.5-Coder-14B-Instruct-GGUF",
+      "revision": "d0a692ef765eefbf2fabb130b3cb2e8917e3d225",
+      "filename": "qwen2.5-coder-14b-instruct-q4_k_m.gguf",
+      "bytes": 8988110272,
+      "sha256": "c1e659736d89ac1065fb495330fb824d94001974a4bfa78e7270e43476a8d940",
+      "file": "qwen2.5-coder-14b-instruct-q4_k_m.gguf",
+      "expected_sha256": "c1e659736d89ac1065fb495330fb824d94001974a4bfa78e7270e43476a8d940",
+      "path_relative_models": "qwen25-coder-14b-d0a692e/qwen2.5-coder-14b-instruct-q4_k_m.gguf",
+      "restore_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct-GGUF/resolve/d0a692ef765eefbf2fabb130b3cb2e8917e3d225/qwen2.5-coder-14b-instruct-q4_k_m.gguf",
+      "full_group_grades_sha256": "bd0c0fd90bda196a65c66882325164c11f9d7d03a7f1563177f84daa0c4f815f",
+      "model_report_sha256": "a622c9c6baa729c2688331ea755428ed5cdba939a5d6d32014b802aed02d82d8",
+      "deferred": "Matched invoice at 8.5 GiB, higher precision and live editor still need exact-variant restoration."
+    },
+    "free_before_bytes": 13460402176,
+    "minimum_for_new_variant_bytes": 19364439072,
+    "free_after_bytes": 22448508928,
+    "full_original_hash_verified": true,
+    "pinned_restore_range_verified": true,
+    "retirement_receipt_sha256": "e2c0966c6b8af6d60cf4e2819be5de66e470d980a80c11dd8393a3b3d7e90dde",
+    "model_report_retained": true
+  },
+  "candidate": {
+    "filename": "Qwen_Qwen3-14B-IQ3_XXS.gguf",
+    "bytes": 5942666272,
+    "sha256": "a814fb65a1600c17db566cfc8496cadcb5be0883a58b33d289a9e3eefc157c14",
+    "url": "https://huggingface.co/bartowski/Qwen_Qwen3-14B-GGUF/resolve/bd080f768a6401c2d5a7fa53a2e50cd8218a9ce2/Qwen_Qwen3-14B-IQ3_XXS.gguf",
+    "relative_install_path": "qwen3-14b-iq3_xxs-bd080f7/Qwen_Qwen3-14B-IQ3_XXS.gguf",
+    "download_dispatched": true,
+    "full_hash_verified_at_reporting": false,
+    "reserve_bytes": 13421772800
+  },
+  "native_defer": [
+    {
+      "scope": "LFM3 typed schema with original six tool returns",
+      "sample_epoch_seconds": 1796871531.9130542,
+      "min_ram_for_this_scope_gib": 8,
+      "min_commit_for_this_scope_gib": 10,
+      "available_ram_gib": 7.527462005615234,
+      "available_commit_gib": 12.12997817993164,
+      "native_started": false,
+      "verdict": "capacity-deferred",
+      "receipt_sha256": "701f3a10a206722800fd09a5dd0d6984686d52478842e583878f5720d3e35a7f"
+    },
+    {
+      "scope": "Param2 Q2_K compact",
+      "sample_epoch_seconds": 1796871563.1231132,
+      "min_ram_for_this_scope_gib": 8.5,
+      "min_commit_for_this_scope_gib": 12,
+      "available_ram_gib": 6.977497100830078,
+      "available_commit_gib": 11.979381561279297,
+      "native_started": false,
+      "verdict": "disk-or-memory-deferred",
+      "receipt_sha256": "98a77682047fb6a67d96b4c645cd210f6d9439e306cd2836c792154b7e891e1d"
+    },
+    {
+      "scope": "Qwen4 PLE matched 3 GiB ceiling",
+      "sample_epoch_seconds": 1796871597.132988,
+      "min_ram_for_this_scope_gib": 9,
+      "min_commit_for_this_scope_gib": 12,
+      "available_ram_gib": 7.199554443359375,
+      "available_commit_gib": 11.596115112304688,
+      "native_started": false,
+      "verdict": "capacity-deferred",
+      "receipt_sha256": "b81ca276c3d31701c92780eda84c756f5538649eb64add3710d0377cf90d1a24"
+    },
+    {
+      "scope": "Devstral explicit system controls",
+      "sample_epoch_seconds": 1796871642.4312425,
+      "min_ram_for_this_scope_gib": 8.5,
+      "min_commit_for_this_scope_gib": 12,
+      "available_ram_gib": 5.034053802490234,
+      "available_commit_gib": 9.363761901855469,
+      "native_started": false,
+      "verdict": "capacity-deferred",
+      "receipt_sha256": "6bf88498b2fb043303deed8aa181c6141d731a88ab9012ef002b24d8e0835646"
+    },
+    {
+      "scope": "Qwen3-14B IQ3_XXS key native floor",
+      "sample_epoch_seconds": 1796871825.6553051,
+      "min_ram_for_this_scope_gib": 8.5,
+      "min_commit_for_this_scope_gib": 12,
+      "available_ram_gib": 6.574275970458984,
+      "available_commit_gib": 11.150527954101562,
+      "native_started": false,
+      "verdict": "capacity-deferred",
+      "receipt_sha256": "9cdd18f18880aad7a82880d2c4b55d01cba80fab7ef986ecf888410490e74c2b"
+    }
+  ],
+  "owner_apps_closed": false,
+  "benchmarks_counted": 0
+}

@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-10",
+  "model": "LFM3-1.7B Q4_K_M",
+  "source_run": "2026-12-10-lfm3-publisher-sampling-capped-reasoning.json",
+  "source_sampling": {
+    "thinking": false,
+    "temperature": 0.1,
+    "top_k": 50,
+    "repeat_penalty": 1.1
+  },
+  "workload": "Exact previously generated two-file invoice. Frozen behavioral grading in confined WSL with network unshared.",
+  "native_inference_repeated": false,
+  "grading_receipt_sha256": "c8b69f2f0d4276a1ca3499d65ddce9a6aa1d1b6d5515c983f5a6d9e1061507f7",
+  "review": {
+    "report_sha256": "d49773603656e56dabaac7bd38238e7ee485f4599e837bf5ee13fadca50a3f84",
+    "closure": {
+      "receipt_sha256": "67e298bd1c958e2e118549b0c8bf160bbd202ffc39134cfdd5955608c97ad02c",
+      "event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703"
+    },
+    "payload_sha256": "4994a99a8a8ce722ab19a368d18f4656fd2baab6179931aeeef451dfc58b27cb",
+    "response_sha256": "141ee395e38107c03d817610d73536a9d5d7202559edc0709765bf5abb0af243",
+    "grader_sha256": "2d4bb315e8660bec6ec47fbd640930a03fd158984db212ee000d977fad246da4",
+    "suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "files": {
+      "money.py": "6f7231a5720d4328cfe26b989d64ec9ca0da7153be30524c686bdc12fc92047e",
+      "invoice.py": "bc3f276bf49da511967b994fa39470ce3a480437ac70b899319ec17e2fabded2"
+    }
+  },
+  "result": {
+    "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+    "outcome_sha256": "bb96aa09602d95863ffff7ee6e0b6b4e14e64d271cccaad7ea6adc92159a94b9",
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 8,
+    "checks_run": 15,
+    "all_frozen_checks_reached": true
+  },
+  "sandbox_limits": {
+    "address_space_mib": 768,
+    "cpu_seconds": 20,
+    "wall_seconds": 40
+  },
+  "passed_checks": [
+    "round 1.005",
+    "round 2.675",
+    "round -1.005",
+    "round 0",
+    "round 999999999.995",
+    "round 0.004",
+    "round -0.005",
+    "invoice 0"
+  ],
+  "failed_checks": [
+    "invoice 1",
+    "invoice 2",
+    "invoice 3",
+    "invalid quantity -1",
+    "invalid quantity True",
+    "invalid quantity 1.5",
+    "invalid quantity '2'"
+  ],
+  "failure_summary": "All seven failed checks raised AttributeError while calling get on a string. Decimal binding and rounding inside the loop remain separately recorded source-review issues.",
+  "matched_previous_case": {
+    "report": "2026-12-10-lfm3-isolated-three-coding-finals.json",
+    "checks_passed": 9,
+    "checks_run": 15,
+    "task_pass": false
+  }
+}

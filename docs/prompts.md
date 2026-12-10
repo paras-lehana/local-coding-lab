@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · continue the plan with apps open.** Finished Devstral source-delivery verification and confined grading of LFM3’s publisher-sampler invoice. The native lanes retain their RAM and commit guards. Split weight verification from native admission for Qwen3-14B and advanced through the published Coder-14B exact-file rotation. [Campaign and findings](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)
+
 **10 December · measure whether the JSON control answers the question.** Rechecked both complete original outputs against the six source-bearing turns. Each generic JSON response was an exact previously returned file object. The bounded next experiment uses the answer keys and types already in the public question. [Exact final-only and JSON-object results](../reports/2026-12-10-lfm3-final-only-vs-json-object.json)
 
 **10 December · verify higher precision for compact coding.** Read five bounded official LFM3 GGUF prefixes and checked exact publisher pointers. All variants preserve the embedded Q4_K_M chat template. Compare Q6_K against the same checkpoint and compare QAD as a distinct trained control. The current disk reserve defers the new full transfers. [Per-file revisions, metadata and storage requirements](../reports/2026-12-10-lfm3-official-quantization-variants.json)

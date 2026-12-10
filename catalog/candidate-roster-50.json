@@ -1842,15 +1842,15 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "low-bit CPU verified, Q4 conditional",
-      "runtime_gate": "Windows b13016 CPU no-prefetch and 2K f16 K/V verified. Live file use and larger context measured separately.",
+      "runtime_gate": "Windows b13016 CPU no-prefetch at 2K and 4K with f16 K/V. Six exact source bodies reach the 4K native prompt before a RAM stop.",
       "test_question": "Publisher agentic code exploration and multifile edits; text-only not vision",
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "Publisher and quantizer revisions and exact local IQ2_XXS SHA-256 verified",
         "native_response": "Closed 2K CPU IQ2_XXS request returned exact READY in 236.58 seconds.",
-        "actual_file_grounding": "4K exact native file workflow scheduled in separate scope",
+        "actual_file_grounding": "Six exact tool-return bodies prefilled in a 1451-token native request. RAM stop before final answer; source fact and citation grades remain unmeasured.",
         "common_coding": "not-tried",
-        "long_context": "Pending occupied-context and cache comparison",
+        "long_context": "Measured 320 MiB CPU f16 at 2K, 640 MiB at 4K and 1451 actual input tokens. Extended occupied context and changed-rule comparison pending.",
         "useful_precision_and_settings": "2K CPU f16 IQ2_XXS verified. Explicit-system, KV and Q4 controls pending.",
         "model_specific_usp": "Native parser and template checked with exact tool source. Actual agentic editing pending.",
         "live_vscode_latest": "not-tried",

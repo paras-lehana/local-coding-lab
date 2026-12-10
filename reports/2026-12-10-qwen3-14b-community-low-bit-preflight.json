@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-10",
+  "model": "Qwen3-14B",
+  "scope": "Same released checkpoint at lower bit rates, publisher pointers and bounded headers",
+  "repository": "bartowski/Qwen_Qwen3-14B-GGUF",
+  "revision": "bd080f768a6401c2d5a7fa53a2e50cd8218a9ce2",
+  "api": "https://huggingface.co/api/models/bartowski/Qwen_Qwen3-14B-GGUF/revision/bd080f768a6401c2d5a7fa53a2e50cd8218a9ce2?blobs=true",
+  "free_disk_bytes": 13454299136,
+  "reserve_bytes": 13421772800,
+  "variants": {
+    "IQ3_XXS": {
+      "filename": "Qwen_Qwen3-14B-IQ3_XXS.gguf",
+      "artifact_url": "https://huggingface.co/bartowski/Qwen_Qwen3-14B-GGUF/resolve/bd080f768a6401c2d5a7fa53a2e50cd8218a9ce2/Qwen_Qwen3-14B-IQ3_XXS.gguf",
+      "bytes": 5942666272,
+      "sha256": "a814fb65a1600c17db566cfc8496cadcb5be0883a58b33d289a9e3eefc157c14",
+      "verified_prefix_sha256": "6e2360e3b6902a52d108e4aa298288732ec6d4f64c6543976ae319300834d757",
+      "verified_prefix_bytes": 8388608,
+      "template_sha256": "5595e8741bb5500f9d395e05a0aefe6ca1e8d54c5dd8b98bcf7760d895fdc6e6",
+      "template_enable_thinking_literal": true,
+      "template_reasoning_effort_literal": false,
+      "geometry": {
+        "qwen3.block_count": 40,
+        "qwen3.context_length": 32768,
+        "qwen3.attention.head_count": 40,
+        "qwen3.attention.head_count_kv": 8,
+        "qwen3.attention.key_length": 128,
+        "qwen3.attention.value_length": 128
+      },
+      "observed_tensor_types": {
+        "0": 161,
+        "12": 40,
+        "13": 1,
+        "18": 120,
+        "21": 41,
+        "22": 80
+      },
+      "required_free_bytes": 19364439072,
+      "snapshot_shortfall_bytes": 5910139936
+    },
+    "IQ2_M": {
+      "filename": "Qwen_Qwen3-14B-IQ2_M.gguf",
+      "artifact_url": "https://huggingface.co/bartowski/Qwen_Qwen3-14B-GGUF/resolve/bd080f768a6401c2d5a7fa53a2e50cd8218a9ce2/Qwen_Qwen3-14B-IQ2_M.gguf",
+      "bytes": 5322941472,
+      "sha256": "2c4d9143e2cd3827a1d4cf56da13e64918bdd664f8908ae4b6d86e55cf8d4bff",
+      "verified_prefix_sha256": "5e6ed2e7a3c87679c06b03ab22a08d478c174de59a8962d79fa6b6b54dbfa567",
+      "verified_prefix_bytes": 8388608,
+      "template_sha256": "5595e8741bb5500f9d395e05a0aefe6ca1e8d54c5dd8b98bcf7760d895fdc6e6",
+      "template_enable_thinking_literal": true,
+      "template_reasoning_effort_literal": false,
+      "geometry": {
+        "qwen3.block_count": 40,
+        "qwen3.context_length": 32768,
+        "qwen3.attention.head_count": 40,
+        "qwen3.attention.head_count_kv": 8,
+        "qwen3.attention.key_length": 128,
+        "qwen3.attention.value_length": 128
+      },
+      "observed_tensor_types": {
+        "0": 161,
+        "12": 40,
+        "13": 1,
+        "21": 46,
+        "22": 195
+      },
+      "required_free_bytes": 18744714272,
+      "snapshot_shortfall_bytes": 5290415136
+    },
+    "IQ2_XS": {
+      "filename": "Qwen_Qwen3-14B-IQ2_XS.gguf",
+      "artifact_url": "https://huggingface.co/bartowski/Qwen_Qwen3-14B-GGUF/resolve/bd080f768a6401c2d5a7fa53a2e50cd8218a9ce2/Qwen_Qwen3-14B-IQ2_XS.gguf",
+      "bytes": 4691589152,
+      "sha256": "7277e485b898f8fa7945f701c406401f683e5b49107e3c2f42907e829375f4d1",
+      "verified_prefix_sha256": "e88c1b061f6352635b6637b5d66843d1beb842ad9cec72bca65f0d7c965b556a",
+      "verified_prefix_bytes": 8388608,
+      "template_sha256": "5595e8741bb5500f9d395e05a0aefe6ca1e8d54c5dd8b98bcf7760d895fdc6e6",
+      "template_enable_thinking_literal": true,
+      "template_reasoning_effort_literal": false,
+      "geometry": {
+        "qwen3.block_count": 40,
+        "qwen3.context_length": 32768,
+        "qwen3.attention.head_count": 40,
+        "qwen3.attention.head_count_kv": 8,
+        "qwen3.attention.key_length": 128,
+        "qwen3.attention.value_length": 128
+      },
+      "observed_tensor_types": {
+        "0": 161,
+        "10": 6,
+        "12": 40,
+        "13": 1,
+        "17": 235
+      },
+      "required_free_bytes": 18113361952,
+      "snapshot_shortfall_bytes": 4659062816
+    },
+    "IQ4_XS": {
+      "filename": "Qwen_Qwen3-14B-IQ4_XS.gguf",
+      "artifact_url": "https://huggingface.co/bartowski/Qwen_Qwen3-14B-GGUF/resolve/bd080f768a6401c2d5a7fa53a2e50cd8218a9ce2/Qwen_Qwen3-14B-IQ4_XS.gguf",
+      "bytes": 8110730272,
+      "sha256": "448afbe2d83a40aa38e03019c37fec002d0e42da1f6a0a8d250876915b84a00d",
+      "verified_prefix_sha256": "0cb77aaee0fecbce669b4ab7bbb772442bd0e55037ee78c871ce43e0d6d480ef",
+      "verified_prefix_bytes": 8388608,
+      "template_sha256": "5595e8741bb5500f9d395e05a0aefe6ca1e8d54c5dd8b98bcf7760d895fdc6e6",
+      "template_enable_thinking_literal": true,
+      "template_reasoning_effort_literal": false,
+      "geometry": {
+        "qwen3.block_count": 40,
+        "qwen3.context_length": 32768,
+        "qwen3.attention.head_count": 40,
+        "qwen3.attention.head_count_kv": 8,
+        "qwen3.attention.key_length": 128,
+        "qwen3.attention.value_length": 128
+      },
+      "observed_tensor_types": {
+        "0": 161,
+        "13": 40,
+        "14": 1,
+        "23": 241
+      },
+      "required_free_bytes": 21532503072,
+      "snapshot_shortfall_bytes": 8078203936
+    },
+    "Q6_K": {
+      "filename": "Qwen_Qwen3-14B-Q6_K.gguf",
+      "artifact_url": "https://huggingface.co/bartowski/Qwen_Qwen3-14B-GGUF/resolve/bd080f768a6401c2d5a7fa53a2e50cd8218a9ce2/Qwen_Qwen3-14B-Q6_K.gguf",
+      "bytes": 12121937952,
+      "sha256": "de571a7d7c72b99de6d67e7f2b780d774c74f998e088c77133069568cad54294",
+      "verified_prefix_sha256": "23b4bc190894ce93cd6b693bd449633679934cefb600f57cac5bb3681cf8d5ac",
+      "verified_prefix_bytes": 8388608,
+      "template_sha256": "5595e8741bb5500f9d395e05a0aefe6ca1e8d54c5dd8b98bcf7760d895fdc6e6",
+      "template_enable_thinking_literal": true,
+      "template_reasoning_effort_literal": false,
+      "geometry": {
+        "qwen3.block_count": 40,
+        "qwen3.context_length": 32768,
+        "qwen3.attention.head_count": 40,
+        "qwen3.attention.head_count_kv": 8,
+        "qwen3.attention.key_length": 128,
+        "qwen3.attention.value_length": 128
+      },
+      "observed_tensor_types": {
+        "0": 161,
+        "14": 282
+      },
+      "required_free_bytes": 25543710752,
+      "snapshot_shortfall_bytes": 12089411616
+    }
+  },
+  "full_transfer_attempted": false,
+  "native_model_run": false,
+  "priority": [
+    "IQ3_XXS if the 5.94 GB file and fresh CPU admission fit",
+    "IQ2_M and IQ2_XS only when they open a smaller controlled footprint",
+    "IQ4_XS and Q6_K after a verified complete baseline"
+  ],
+  "comparison": "Each quant shares the expected Qwen3 architecture. Compare the same plain literal, source-heavy turn, changed rule, verified file reads and frozen code. A lower file size establishes no accuracy result."
+}
