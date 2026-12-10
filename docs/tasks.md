@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · finish Flint's supplied-source replay.** The controlled request kept all six original file bodies and disabled tool calls for the final turn. The response returned literal tool markup for the six known paths, with no protocol calls and invalid JSON. This is separate from the autonomous loop. A value-free schema variant is queued and Devstral advanced to its compact greeting. [Closed replay evidence](../reports/2026-12-10-flint11-iq2-4k-supplied-history-tool-none.json)
+
 **10 December · complete Qwen3's previously interrupted TypeScript reply.** The exact 1.5 GiB request stopped normally after 16 minutes 17 seconds. Its visible original code is pinned for the separate isolated compiler run. The 4K cap-256 file check refused the smaller requested cap during review, so its corrected dispatcher now follows the active Flint and later model scopes. [Native receipt](../reports/2026-12-10-qwen3-14b-iq3-1p5-ts.json)
 
 **10 December · queue the next pruned checkpoint and verify a second disk option.** The REAP50 runner is chained after the active work and uses the intact 2K and 4K conditions. It checks physical space and the review before any retirement. A separate vendor-archive range probe confirmed another possible transfer route after the Qwen3 tests. The installed runtime files, archive and weights were untouched. [Exact disk evidence](../reports/2026-12-10-strata-archive-reap-alternative-preflight.json)
