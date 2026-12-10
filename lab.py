@@ -58,8 +58,11 @@ def verify(path: Path, spec: dict) -> None:
         raise ValueError(f"SHA256 mismatch: {path.name}")
 
 
-def download(spec: dict, target: Path) -> None:
+def download(spec: dict, target: Path, *, reserve_bytes: int | None = None) -> None:
     """Resume a pinned download, then publish only verified bytes."""
+    headroom = 512 * 1024 ** 2 if reserve_bytes is None else reserve_bytes
+    if headroom < 0:
+        raise ValueError("Disk reserve must be nonnegative")
     target.parent.mkdir(parents=True, exist_ok=True)
     if target.exists():
         verify(target, spec)
@@ -71,9 +74,11 @@ def download(spec: dict, target: Path) -> None:
         raise ValueError("Oversized partial; inspect it before retrying")
     if offset == spec["bytes"]:
         verify(partial, spec)
+        if reserve_bytes is not None and shutil.disk_usage(target.parent).free < headroom:
+            raise ValueError("Disk reserve no longer fits after verification")
         partial.rename(target)
         return
-    needed = spec["bytes"] - offset + 512 * 1024 ** 2
+    needed = spec["bytes"] - offset + headroom
     if shutil.disk_usage(target.parent).free < needed:
         raise ValueError("Insufficient disk space for download plus headroom")
     headers = {"User-Agent": "local-coding-lab/0.1"}
@@ -88,13 +93,17 @@ def download(spec: dict, target: Path) -> None:
             mode = "ab"
         elif response.status == 200:
             offset, mode = 0, "wb"
-            if shutil.disk_usage(target.parent).free < spec["bytes"] + 512 * 1024 ** 2:
+            if shutil.disk_usage(target.parent).free < spec["bytes"] + headroom:
                 raise ValueError("Server cannot resume; need full download space")
         else:
             raise ValueError(f"Unexpected download status {response.status}")
         with partial.open(mode) as stream:
             total, announced = offset, time.monotonic()
             while block := response.read(4 * 1024 ** 2):
+                if reserve_bytes is not None:
+                    # Check before writing, including this block and all bytes still to come.
+                    if shutil.disk_usage(target.parent).free < spec["bytes"] - total + headroom:
+                        raise ValueError("Disk reserve no longer fits during download")
                 total += len(block)
                 if total > spec["bytes"]:
                     raise ValueError("Download exceeds pinned size")
@@ -103,6 +112,8 @@ def download(spec: dict, target: Path) -> None:
                     print(f"{target.name}: {total / spec['bytes']:.1%}", flush=True)
                     announced = time.monotonic()
     verify(partial, spec)
+    if reserve_bytes is not None and shutil.disk_usage(target.parent).free < headroom:
+        raise ValueError("Disk reserve no longer fits after verification")
     partial.rename(target)
 
 

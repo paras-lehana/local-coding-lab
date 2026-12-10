@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · add the eleven new local-inference articles to the plan.** Read the ten supplied texts, the Strata article, current methodology and the measured comparison. Recorded the author's result, local implication and test for each article. Ranked models by completed task evidence. Put the pinned compact Granite transfer behind the verified archive check and added a disk-reserve regression test. [Article ledger](../articles.md) · [Ranked handoff](tasks/2026-12-05-qwen4-35b-plan/2026-12-11-article-decisions-and-handoff.md)
+
 **11 December · retain the unfinished TTL/LRU stream.** Bound its original 1,200 s request, native closure and partial stream. Continued the exact Qwen3 capped source request through a freshly verified idle handoff. [Native closure](../reports/2026-12-11-devstral-iq2-compact-frozen-code-closed.json) · [Handoff evidence](../reports/2026-12-11-idle-engine-inventory-handoff-recovery.json)
 
 **11 December · preserve Devstral's whole SQL reply.** Verified the frozen interval-merge prompt, concise system message, sampler and 1,200 s deadline. Pinned the complete original query so the existing network-isolated grader can check it without edits. [Source review](../reports/2026-12-11-devstral-iq2-coding-sql-source-review.json)

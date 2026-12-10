@@ -130,6 +130,32 @@ class LabTests(unittest.TestCase):
             self.assertFalse(target.exists())
             self.assertTrue(target.with_suffix(".bin.part").exists())
 
+    def test_download_explicit_reserve_checks_again_before_write(self) -> None:
+        """Changing disk pressure keeps a resumed prefix and withholds the artifact."""
+        body = b"known bytes"
+
+        class Handler(QuietHandler):
+            def do_GET(self) -> None:
+                self.send_response(206)
+                self.send_header("Content-Range", f"bytes 2-{len(body)-1}/{len(body)}")
+                self.end_headers()
+                self.wfile.write(body[2:])
+
+        initial = mock.Mock(free=100 + len(body) - 2)
+        reduced = mock.Mock(free=initial.free - 1)
+        with LocalServer(Handler) as url, tempfile.TemporaryDirectory() as tmp:
+            target = Path(tmp) / "model.bin"
+            partial = target.with_suffix(".bin.part")
+            partial.write_bytes(body[:2])
+            spec = {"url": url, "bytes": len(body), "sha256": hashlib.sha256(body).hexdigest()}
+            with mock.patch("lab.shutil.disk_usage", side_effect=[initial, reduced]):
+                with self.assertRaisesRegex(ValueError, "Disk reserve no longer fits"):
+                    lab.download(spec, target, reserve_bytes=100)
+            self.assertEqual(partial.read_bytes(), body[:2])
+            self.assertFalse(target.exists())
+            lab.download(spec, target, reserve_bytes=100)
+            self.assertEqual(target.read_bytes(), body)
+
     def test_plan_is_read_only(self) -> None:
         """Planning must neither call the network nor create a data directory."""
         with tempfile.TemporaryDirectory() as tmp, mock.patch("lab.download") as download:
