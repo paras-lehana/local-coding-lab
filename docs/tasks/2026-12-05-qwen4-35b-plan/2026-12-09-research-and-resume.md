@@ -226,6 +226,10 @@ An isolated source overlay explores selecting one tensor from the verified mixed
 
 ## Next exact storage rotation
 
+**10 December · verified capacity scenarios.** The next pruned Flint file needs **18.63 GiB** free including the reserve. Physical allocation and immutable restore checks show that reclaiming Devstral IQ2 alone would leave about **0.50 GiB** above that requirement. Reclaiming Qwen3-14B IQ3 alone would remain about **0.25 GiB** short. Together those two files would leave **0.89 GiB** above the gpt-oss MXFP4 threshold. Reclaiming Inkling IQ2 alone would leave **0.66 GiB** above the compact Granite threshold. The three candidates are single-link files on E. Their exact paths and hashes were absent from the checked deployment files. Recheck the full local hashes and current free space after the pending trials and report review. [Read-only allocation and restore evidence](../../../reports/2026-12-10-flint-reap-gpt-granite-physical-rotation-preflight.json)
+
+The intact Flint branch now includes a separate replay of its first request with all six verified file bodies. The replay changes only the tool choice to `none` and grades the final answer against the same rubric. It supplies the earlier transcript and earns no credit for new file reads. After the compact Mistral and Qwen3 runs, the queue runs this Flint replay, then Devstral's 2K implicit and explicit short system-message pair and its 4K actual-file retry at 1.5 GiB resident. That gives Devstral a chance to finish its native comparison before a disk decision.
+
 After the owned Qwen4, LFM3 and Bolt sequence, prioritize **Qwen3-14B Q4_K_M**. It answers the most direct question remaining in the 14B cohort. At nearly the same weight size as Qwen2.5-Coder-14B and DeepSeek 14B, does switching thinking modes improve correct, complete code and grounded file answers? Preserve the installed Qwen4 while testing its occupied context and real editor.
 
 | Candidate | First artifact | Free disk required | First differentiating check |

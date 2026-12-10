@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · isolate the repeated file call in intact Flint.** Verified the original first post-read request against all six exact file returns. The queued diagnostic changes only the tool choice for the reply. It retains the original autonomous result and treats the supplied-history answer as its own evidence. The compact Devstral controller follows the existing Mistral and Qwen3 work and this Flint replay. [Current queue and storage review](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md#next-exact-storage-rotation)
+
 **10 December · test actual Inkling project-file discovery.** Used the common six-file question starting with `AGENTS.md`. Three tool turns returned all six exact source bodies, with 1,789 native input tokens on the fourth request. Its stream ended at the parent deadline with no visible answer. The frozen inputs, last stream digest, tool coverage and lack of final grade are preserved. [Linked-file result](../reports/2026-12-10-inkling-iq2-cpu4k-real-linked-files.json)
 
 **10 December · verify the latest portable candidate under desktop load.** The exact IQ2_XXS passed the English `READY` and Hindi path fixtures in the same 2K native slot and retained a separate reasoning field. Confirmed live render changes for minimal, high and xhigh and measured the cache allocation instead of inferring it from the advertised context. Full code and project-file quality still need the shared tests. [First native Inkling response](../reports/2026-12-10-inkling-cpu2k-low-post-watchdog-native.json)

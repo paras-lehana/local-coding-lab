@@ -1,0 +1,111 @@
+{
+  "observation_utc": "2026-12-10T17:48:20.088042+00:00",
+  "available_bytes": 13794856960,
+  "scope": "Read-only NTFS allocation, deployment configuration and immutable restore checks",
+  "known_reserve_bytes": 13421772800,
+  "potential_retirement_candidates": {
+    "devstral-iq2": {
+      "artifact": {
+        "filename": "Devstral-Small-2507-UD-IQ2_XXS.gguf",
+        "bytes": 6750911712,
+        "sha256": "fa7c910d8ba1b60560c4ec10a05e9495f733236b374c945e049ad3da77755bc0",
+        "url": "https://huggingface.co/unsloth/Devstral-Small-2507-GGUF/resolve/8d0c7eb7bf0142cc3b94c88450eddcc7720e4488/Devstral-Small-2507-UD-IQ2_XXS.gguf",
+        "revision": "8d0c7eb7bf0142cc3b94c88450eddcc7720e4488"
+      },
+      "path_relative_models": "devstral-small2507-iq2-8d0c7eb/Devstral-Small-2507-UD-IQ2_XXS.gguf",
+      "allocated_bytes": 6750911712,
+      "physical_single_link": true,
+      "deployment_configurations_examined": 6,
+      "known_deployment_reference_found": false,
+      "restore_gguf_prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+      "prior_report": "reports/2026-12-10-devstral-small2507-iq2-cpu-files.json",
+      "prior_report_sha256": "2b73452466777abfb03177e44ee0d20585abd36513b5e163ee60d612948a2e0a",
+      "new_full_local_hash": false
+    },
+    "qwen3-14b-iq3": {
+      "artifact": {
+        "filename": "Qwen_Qwen3-14B-IQ3_XXS.gguf",
+        "bytes": 5942666272,
+        "sha256": "a814fb65a1600c17db566cfc8496cadcb5be0883a58b33d289a9e3eefc157c14",
+        "url": "https://huggingface.co/bartowski/Qwen_Qwen3-14B-GGUF/resolve/bd080f768a6401c2d5a7fa53a2e50cd8218a9ce2/Qwen_Qwen3-14B-IQ3_XXS.gguf"
+      },
+      "path_relative_models": "qwen3-14b-iq3_xxs-bd080f7/Qwen_Qwen3-14B-IQ3_XXS.gguf",
+      "allocated_bytes": 5942666272,
+      "physical_single_link": true,
+      "deployment_configurations_examined": 6,
+      "known_deployment_reference_found": false,
+      "restore_gguf_prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+      "prior_report": "reports/2026-12-10-qwen3-14b-iq3-frozen-prefix-isolated.json",
+      "prior_report_sha256": "90841f268123e80b2b5719550799c5f370ee36566135feba119dc69813c940d0",
+      "new_full_local_hash": false
+    },
+    "inkling-iq2": {
+      "artifact": {
+        "filename": "Inkling-2-Mini-UD-IQ2_XXS.gguf",
+        "bytes": 8486237632,
+        "sha256": "2f953a44281cf861b19ccfdb2ce65f7648e1e92bda4af3729893604fd907c544",
+        "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/resolve/8078d149286eec7193795413b9e0643da6d11fa1/Mainline_Support/Inkling-2-Mini-UD-IQ2_XXS.gguf_file",
+        "revision": "8078d149286eec7193795413b9e0643da6d11fa1"
+      },
+      "path_relative_models": "inkling-2-mini-iq2-8078d14/Inkling-2-Mini-UD-IQ2_XXS.gguf",
+      "allocated_bytes": 8486237632,
+      "physical_single_link": true,
+      "deployment_configurations_examined": 6,
+      "known_deployment_reference_found": false,
+      "restore_gguf_prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+      "prior_report": "reports/2026-12-10-inkling-iq2-cpu4k-real-linked-files.json",
+      "prior_report_sha256": "7e28aa78fa05995459afc93bc9607350e68a444d4b0dfee2866e306a585dca7f",
+      "new_full_local_hash": false
+    }
+  },
+  "target_minimum_free_bytes": {
+    "flint11-reap50-iq2": 20004075264,
+    "gpt-oss20b-mxfp4": 25531339424,
+    "granite-hsmall-iq2": 21568973440
+  },
+  "projected_margin_bytes_by_option": {
+    "no-rotation": {
+      "flint11-reap50-iq2": -6209218304,
+      "gpt-oss20b-mxfp4": -11736482464,
+      "granite-hsmall-iq2": -7774116480
+    },
+    "devstral-iq2": {
+      "flint11-reap50-iq2": 541693408,
+      "gpt-oss20b-mxfp4": -4985570752,
+      "granite-hsmall-iq2": -1023204768
+    },
+    "qwen3-14b-iq3": {
+      "flint11-reap50-iq2": -266552032,
+      "gpt-oss20b-mxfp4": -5793816192,
+      "granite-hsmall-iq2": -1831450208
+    },
+    "inkling-iq2": {
+      "flint11-reap50-iq2": 2277019328,
+      "gpt-oss20b-mxfp4": -3250244832,
+      "granite-hsmall-iq2": 712121152
+    },
+    "devstral-iq2 + qwen3-14b-iq3": {
+      "flint11-reap50-iq2": 6484359680,
+      "gpt-oss20b-mxfp4": 957095520,
+      "granite-hsmall-iq2": 4919461504
+    },
+    "devstral-iq2 + inkling-iq2": {
+      "flint11-reap50-iq2": 9027931040,
+      "gpt-oss20b-mxfp4": 3500666880,
+      "granite-hsmall-iq2": 7463032864
+    },
+    "qwen3-14b-iq3 + inkling-iq2": {
+      "flint11-reap50-iq2": 8219685600,
+      "gpt-oss20b-mxfp4": 2692421440,
+      "granite-hsmall-iq2": 6654787424
+    }
+  },
+  "any_file_retired": false,
+  "download_started": false,
+  "required_before_rotation": [
+    "close the affected checkpoint's pending native work",
+    "publish its report checklist and unresolved cells",
+    "confirm no active engine uses the weight and inspect current deployments",
+    "recheck full local checksum, file identity and target's volume headroom"
+  ]
+}
