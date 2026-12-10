@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-11",
+  "scope": "Closed pre-transfer Markdown gate refusal and verified recovery. Earlier hardware and model-weight guard rules remain in force.",
+  "failed_controller_sha256": "d33443d967a4fdf0a03c5a77f941c9abbcab0da66dfcd553afec8a8cceea1887",
+  "failed_stderr_sha256": "119157f8f3107283cbb10cfead35a8819fcff4197a3242ecc7e99d30ce370781",
+  "failed_gate": "Working Markdown raw bytes differed from the published Git blob due to checkout line endings",
+  "target_transfer_had_started": false,
+  "old_weight_present_with_expected_length": true,
+  "working_model_report_sha256": "e10ed374de41f70043723d1fd54d66e2bfd827185f6ce9d0ab1b9a3d7a6dfb96",
+  "published_model_report_sha256": "929d4ee623548a4ffe908b9546ffed7c2e3e1c46fc5f5d317a0532c2818e0905",
+  "canonical_git_blob": "97247fa6527187bfac8a9e6ca87ace0712fc3660",
+  "explicit_crlf_normalizes_to_canonical_blob": true,
+  "content_change_rejected": true,
+  "published_evidence": {
+    "public_code": {
+      "path": "reports/2026-12-11-inkling-mini-iq2-cpu4k-frozen-code-reviewed.json",
+      "sha256": "8ec96bf6590dadcdfc79924b24cdfa844003085e4aa9633b2c4b085dd7ff0907"
+    },
+    "public_model_report": "docs/model-research/2026-12-02/inkling.md",
+    "public_model_report_sha256": "929d4ee623548a4ffe908b9546ffed7c2e3e1c46fc5f5d317a0532c2818e0905"
+  },
+  "corrected_controller_sha256": "e0d07cf6dde96b86cfe9c6ec9939f291d6ee18f02db114683515677f3301a184",
+  "retry_controller_sha256": "029b14067850497bbd6e55c3a855ddf48803e648a1fd28753aa8b1d6da2f5d30",
+  "retry_phase_at_snapshot": "waiting-for-owned-editor",
+  "runtime_or_disk_admission": "pending"
+}

@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · resolve the Qwen3-32B review refusal.** Reproduced the mismatch against the actual upstream Git blob, verified checkout normalization and a changed-content negative test, then queued a fresh guarded handoff behind the active editor chain. The pending retry pins the current Inkling model-page blob and original review JSON. [Recovery record](../reports/2026-12-11-qwen32-reviewed-handoff-eol-recovery.json)
+
 **11 December · verify the longer capped SQL result and release the review gate.** Verified the repeat of the short visible prefix, clean native closure and exact frozen program. Ran the reviewed read-only SQL in WSL isolation and verified all 20 checks were reached. Published the original Inkling code review and explicit checklist for the queued one-file Qwen3-32B handoff. [Extended SQL report](../reports/2026-12-11-inkling-mini-sql-cap128-780s-reviewed.json) · [Original report](../reports/2026-12-11-inkling-mini-iq2-cpu4k-frozen-code-reviewed.json)
 
 **11 December · follow the live Inkling handoff.** Verified the original Python score and both closed 240 s SQL arm receipts. The verified forced reasoning end produced visible SQL and justified a fresh completion run with the same native command and only the longer whole-request limit. [Paired SQL evidence](../reports/2026-12-11-inkling-mini-cpu4k-sql-delivery-controls-measured.json)
