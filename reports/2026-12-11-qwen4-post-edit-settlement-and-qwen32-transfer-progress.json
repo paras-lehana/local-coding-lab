@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-11",
+  "scope": "Post-edit Continue controller validation and measured Qwen3-32B transfer handoff",
+  "source_model_report_sha256": "92332238c2bc96dbf81fc38f2fada7015c3d08696d31d915f0e0544d707920d9",
+  "continue": {
+    "operator_sha256": "5e94c10dc3136833f552344c38ca2f1354670117ab976b2237cf6bc523835b66",
+    "observed_original_stop": "The automatic Continue request started after accepting the edit. The controller protected the busy composer and did not send the changed-rule question.",
+    "actual_saved_tool_ids_and_arguments_matched": true,
+    "different_tool_id_control_rejected": true,
+    "cancelled_stream_treated_as_unsettled": true,
+    "automatic_phase_seconds": 1200,
+    "automatic_read_request_limit": 4,
+    "scope_guards": "Same 8K CPU profile and synthetic packet. Wait for a terminal recorder receipt and idle owned composer. Verify the exact fresh question at the next request index, then verify the new file bytes and earlier marker.",
+    "queued_worker_confirmed_live": true,
+    "new_editor_or_freshness_result_observed": false
+  },
+  "storage": {
+    "retired": "Inkling Mini UD-IQ2_XXS",
+    "retired_file_bytes": 8486237632,
+    "retired_file_sha256": "2f953a44281cf861b19ccfdb2ce65f7648e1e92bda4af3729893604fd907c544",
+    "restore_url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/resolve/8078d149286eec7193795413b9e0643da6d11fa1/Mainline_Support/Inkling-2-Mini-UD-IQ2_XXS.gguf_file",
+    "rotation_receipt_sha256": "03f0ba524ca7ad378620786b6332bcce1dbc746dd86c93b83d07b5e22f4907f0",
+    "post_rotation_free_bytes": 15075020800,
+    "verified_while_writing_at": "2026-12-11T05:09:28.7355922+05:30",
+    "partial_bytes_from_open_file_handle": 5880414208,
+    "expected_target_bytes": 9019913536,
+    "available_drive_bytes_at_sample": 9189138432,
+    "full_transfer_or_model_response_claimed": false
+  }
+}

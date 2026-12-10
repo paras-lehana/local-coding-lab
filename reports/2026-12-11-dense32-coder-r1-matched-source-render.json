@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-11",
+  "scope": "Exact 32B converter metadata, predicted dense KV payload and native prompt render with a synthetic file. No weights installed or tokens generated.",
+  "renderer_sha256": "b79abcea2c96d911356c5264990205e65cd51f87bf5ac91d280a7dba7fdeb877",
+  "native_common_sha256": "412d2edcbe5dde351fcd2c29fc364e21f7c27afea8fedf216c0ae34ff4f5df72",
+  "synthetic_source_bytes": 656,
+  "models": {
+    "M37": {
+      "publisher_card": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct",
+      "release_pin": {
+        "repo": "bartowski/Qwen2.5-Coder-32B-Instruct-GGUF",
+        "revision": "40b525506a4f98ed425882fa6dfc90cc8139065e",
+        "file": "Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+        "bytes": 9028250592,
+        "expected_sha256": "6459f054204ab5c412b1240f2ab3bde4527aa6495d24156f01f38076a1bccdeb",
+        "url": "https://huggingface.co/bartowski/Qwen2.5-Coder-32B-Instruct-GGUF/resolve/40b525506a4f98ed425882fa6dfc90cc8139065e/Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+        "publisher_repo": "Qwen/Qwen2.5-Coder-32B-Instruct",
+        "prefix_bytes": 4096,
+        "prefix_sha256": "594ccf9544da7d59554a34450cae55b713479b50803c84d91611212f22f734d0",
+        "architecture": "qwen2",
+        "tensor_count": 771,
+        "metadata_key_count": 38,
+        "required_free_with_reserve_bytes": 22450023392
+      },
+      "prefix_read_bytes": 8388608,
+      "prefix_sha256": "6e7df4a93275a6aba6c4935763441f8e8806a704d4f05f80a0438897b0eaad18",
+      "parsed_metadata_bytes": 5935012,
+      "architecture_metadata": {
+        "general.architecture": "qwen2",
+        "qwen2.block_count": 64,
+        "qwen2.context_length": 32768,
+        "qwen2.embedding_length": 5120,
+        "qwen2.attention.head_count": 40,
+        "qwen2.attention.head_count_kv": 8
+      },
+      "embedded_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+      "template_literals": {
+        "tools": true,
+        "tool_calls": true,
+        "reasoning_effort": false,
+        "enable_thinking": false,
+        "<think>": false
+      },
+      "cpu_kv_tensor_payload_bytes": {
+        "2048": {
+          "f16": 536870912,
+          "q8_0": 285212672
+        },
+        "4096": {
+          "f16": 1073741824,
+          "q8_0": 570425344
+        },
+        "8192": {
+          "f16": 2147483648,
+          "q8_0": 1140850688
+        },
+        "32768": {
+          "f16": 8589934592,
+          "q8_0": 4563402752
+        }
+      },
+      "native_metadata_only_renders": {
+        "tool": {
+          "request_sha256": "5f86a40f7740612aa752f61db28f49883ece1c3b9bc703e7838652be8c0284e0",
+          "returncode": 0,
+          "render_sha256": "2a5c3a95c0c1925c8526f285c0bab76ea6d5dff5fb154a9f357bb2b1bce129d2",
+          "rendered_bytes": 1612,
+          "exact_source_literal_present": false,
+          "exact_source_json_escaped_present": true,
+          "file_path_present": true,
+          "exact_decoded_tool_return": true,
+          "declared_file_tool_description_present": true
+        },
+        "omitted": {
+          "request_sha256": "58d306f4fa287668ed33adcea32f454913209ea8b82894d35f6157a7ff517383",
+          "returncode": 0,
+          "render_sha256": "cbfc5067987a53902a8b72ed3928c1cac70eb677510d3807191610d717223bec",
+          "rendered_bytes": 944,
+          "exact_source_literal_present": false,
+          "exact_source_json_escaped_present": false,
+          "file_path_present": true
+        },
+        "inline": {
+          "request_sha256": "732dde662fa4879351915b59a5b040347478dec3b8f297a348f99cdc1a86b910",
+          "returncode": 0,
+          "render_sha256": "d693a80a968c5086ab0f0c6aefc8706a17b6b4ca321ed023555dd38b55bf6d18",
+          "rendered_bytes": 875,
+          "exact_source_literal_present": true,
+          "exact_source_json_escaped_present": false,
+          "file_path_present": true
+        }
+      }
+    },
+    "M42": {
+      "publisher_card": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+      "release_pin": {
+        "repo": "bartowski/DeepSeek-R1-Distill-Qwen-32B-GGUF",
+        "revision": "1dc8cf9ffa5dd333057ea1b09ccf4772d8726dec",
+        "file": "DeepSeek-R1-Distill-Qwen-32B-IQ2_XXS.gguf",
+        "bytes": 9028249760,
+        "expected_sha256": "8b0c65db4a9ecc9e07eb1cd524a32d4e9f8c2cd95cdc37f76c62e0999ea3e999",
+        "url": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-32B-GGUF/resolve/1dc8cf9ffa5dd333057ea1b09ccf4772d8726dec/DeepSeek-R1-Distill-Qwen-32B-IQ2_XXS.gguf",
+        "publisher_repo": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+        "prefix_bytes": 4096,
+        "prefix_sha256": "4efefe7f7268d59ad58462ff7c4935f04a6d06fae78670820e9d8db7ab9510f4",
+        "architecture": "qwen2",
+        "tensor_count": 771,
+        "metadata_key_count": 30,
+        "required_free_with_reserve_bytes": 22450022560
+      },
+      "prefix_read_bytes": 8388608,
+      "prefix_sha256": "a0163b0c1656da39d26e078c41b42454f0de8f538c89d0deca9a0bab1949b004",
+      "parsed_metadata_bytes": 5934187,
+      "architecture_metadata": {
+        "general.architecture": "qwen2",
+        "qwen2.block_count": 64,
+        "qwen2.context_length": 131072,
+        "qwen2.embedding_length": 5120,
+        "qwen2.attention.head_count": 40,
+        "qwen2.attention.head_count_kv": 8
+      },
+      "embedded_template_sha256": "b6835114b7303ddd78919a82e4d9f7d8c26ed0d7dfc36beeb12d524f6144eab1",
+      "template_literals": {
+        "tools": false,
+        "tool_calls": true,
+        "reasoning_effort": false,
+        "enable_thinking": false,
+        "<think>": false
+      },
+      "cpu_kv_tensor_payload_bytes": {
+        "2048": {
+          "f16": 536870912,
+          "q8_0": 285212672
+        },
+        "4096": {
+          "f16": 1073741824,
+          "q8_0": 570425344
+        },
+        "8192": {
+          "f16": 2147483648,
+          "q8_0": 1140850688
+        },
+        "32768": {
+          "f16": 8589934592,
+          "q8_0": 4563402752
+        }
+      },
+      "native_metadata_only_renders": {
+        "tool": {
+          "request_sha256": "5f86a40f7740612aa752f61db28f49883ece1c3b9bc703e7838652be8c0284e0",
+          "returncode": 0,
+          "render_sha256": "4c4902b4746a6551c7dbbe05087c405583b172b2b17e5a458b38bb6519401500",
+          "rendered_bytes": 949,
+          "exact_source_literal_present": false,
+          "exact_source_json_escaped_present": true,
+          "file_path_present": true,
+          "exact_decoded_tool_return": true,
+          "declared_file_tool_description_present": false
+        },
+        "omitted": {
+          "request_sha256": "58d306f4fa287668ed33adcea32f454913209ea8b82894d35f6157a7ff517383",
+          "returncode": 0,
+          "render_sha256": "50127acdded62686ac7763098e038cfaf3091259c6424196660ba6720b2d7a6c",
+          "rendered_bytes": 281,
+          "exact_source_literal_present": false,
+          "exact_source_json_escaped_present": false,
+          "file_path_present": true
+        },
+        "inline": {
+          "request_sha256": "732dde662fa4879351915b59a5b040347478dec3b8f297a348f99cdc1a86b910",
+          "returncode": 0,
+          "render_sha256": "1acdb98978345d7b7201fd5d6d84cf33798b80137913458d5befb124eb1a4bcd",
+          "rendered_bytes": 756,
+          "exact_source_literal_present": true,
+          "exact_source_json_escaped_present": false,
+          "file_path_present": true
+        }
+      }
+    }
+  },
+  "interpretation": {
+    "M37": "The supplied file payload round-trips and the requested tool definition is included. Try autonomous reads in a separately measured response.",
+    "M42": "The supplied file payload round-trips. The tested embedded template omits the declared tool description. Establish an inline retrieval and code baseline before testing any tool adapter.",
+    "cache_payload": "Analytical K/V tensor payload for one slot. Excludes runtime padding, scheduler, weights and allocations outside KV."
+  }
+}
