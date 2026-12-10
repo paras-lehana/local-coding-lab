@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**10 December · keep verified transfers and actual model quality distinct.** Both Flint headers match through the selected template and runtime fields while retaining different expert counts. Intact IQ2 is verified on disk and needs the compact CPU retry. The REAP50 transfer and Qwen3's matched cap-256 lane deferred. LFM3 QAD started the next native replay in its original 8K slot. [Readiness and model ranking](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)
+
 **10 December · continue compact and higher-effort comparisons.** Retained the verified Mistral pair through its first RAM deferrals. Queued compact retries, Param2's paired system/sampler control, four original Qwen3 code prompts and the next admitted gpt-oss profile. Verified the pinned Harmony parser offline and measured a working-set trim on idle lab-owned workers. [Current experiments](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)
 
 **10 December · distinguish a working native loader from an instruction-quality pass.** The compact Param2 run added observed checkpoint 45 and scored 0/4 on the exact short prompts. The matched LFM3 Q6_K replays improved citations only in the eager history. The remaining Flash Q2 shard was exactly identified, checked against both restoration pins and retired for the next cohort. [Status and pending variants](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md)

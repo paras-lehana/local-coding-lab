@@ -1,8 +1,20 @@
 # LiquidAI LFM3-1.7B
 
+## Matched three-precision source replay
+
+All six exact source bodies and the same typed schema reached each comparable final turn. The CPU slot remained 8K with f16 K/V and a two GiB resident ceiling. These replays assess answering from sources already returned by tools.
+
+| Weight | Eager facts and citations | Eager time | Deferred facts and citations | Deferred time |
+|---|---:|---:|---:|---:|
+| Q4_K_M | 5/9, 1/8 | 45.17 s | 3/9, 1/8 | 71.84 s |
+| Q6_K | 5/9, 3/8 | 47.00 s | 3/9, 1/8 | 67.78 s |
+| QAD Q4_0 | 3/9, 1/8 | 59.95 s | 3/9, 0/8 | 76.33 s |
+
+QAD passed the wire field-and-type schema in both cases and failed both fuller task rubrics. Its compact admission held at **7.47 GiB** available RAM with peak process residency of **1.20 GiB** and a minimum sampled host availability of **5.76 GiB**. The full CPU Job closed with unchanged monitored events. Q6_K is the best of these three for exact grounded answers on this fixture. Higher-precision coding, actual autonomous file retrieval under these quants and held-out seeds remain open. [QAD exact matched replays](../../../reports/2026-12-10-lfm3-qad-q4-0-typed-source-replay.json) · [Q6_K](../../../reports/2026-12-10-lfm3-q6-k-typed-source-replay.json) · [Q4_K_M](../../../reports/2026-12-10-lfm3-typed-source-answer-replay.json)
+
 **10 December · Q6_K closes the matched source replay.** The 8K CPU Job closed with both serialized final prompts byte-identical to Q4_K_M, all six source bodies present, and unchanged monitored events. Q6_K completed both typed replies. In the eager history it kept **5/9 facts**, raised grounded citations from **1/8 to 3/8**, and took **47.00 s** versus **45.17 s**. The deferred history stayed at **3/9 facts and 1/8 citations**, taking **67.78 s** versus **71.84 s**. Neither passed the task rubric. Q6_K peaked at **1.54 GiB** resident with **101 MiB** of CPU attention buffers. [Q6_K native evidence](../../../reports/2026-12-10-lfm3-q6-k-typed-source-replay.json) · [Q4 control](../../../reports/2026-12-10-lfm3-typed-source-answer-replay.json)
 
-The QAD Q4_0 weight passed its full transfer hash. Its first comparison deferred before loading at **7.84 GiB** available RAM against **8 GiB**. A separate serial retry changes the start threshold to **7 GiB** while retaining the 2 GiB working-set ceiling, 3 GiB running floor and exact Q4 prompt pair. Q8_0 and higher-precision coding remain open. [Transfer and first refusal](../../../reports/2026-12-10-lfm3-qad-q4-0-verified-preload.json)
+The QAD Q4_0 weight passed its full transfer hash. The first comparison deferred before loading at **7.84 GiB** against **8 GiB**. The completed retry above changes admission to **7 GiB** and retains the 2 GiB working-set ceiling, 3 GiB running floor and exact Q4 prompt pair. [Transfer and first refusal](../../../reports/2026-12-10-lfm3-qad-q4-0-verified-preload.json)
 
 **Next precision comparison.** Publisher Q6_K uses **1,427,638,304 bytes**, and the separate QAD Q4_0 variant uses **1,049,615,680 bytes**. Both retain the measured template and tokenizer scalar fields in their GGUF prefixes. Compare the two archived typed final turns with the same runtime, 8K slot, CPU f16 cache, output limit and two GiB working-set ceiling. Q6 tests higher precision at the same trained release. QAD adds the publisher's quantization-aware training choice. The exact native prompt and sent requests determine what remains comparable. [Verified publisher variants and storage requirements](../../../reports/2026-12-10-lfm3-official-quantization-variants.json)
 

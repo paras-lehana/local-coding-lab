@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-10",
+  "model": "Recursive Flint 1.1",
+  "intact_iq2": {
+    "artifact": {
+      "filename": "flint-v1.1-UD-IQ2_XXS.gguf",
+      "sha256": "0c978b0e0bf711c5224cb3b25fa5c6acbc5ebd87f1a037359c2e3dd122aa00bd",
+      "bytes": 11904874240,
+      "url": "https://huggingface.co/unsloth/flint-v1.1-GGUF/resolve/3a53d35c54c9cc25c24d535df4d262e10ab04b33/flint-v1.1-UD-IQ2_XXS.gguf",
+      "revision": "3a53d35c54c9cc25c24d535df4d262e10ab04b33"
+    },
+    "full_weight_verified": true,
+    "transfer_sha256": "236760481a4900857234b5bb827a4f11c83f9fd072f74447c8e459481dbad606",
+    "admission_available_ram_gib": 7.740207672119141,
+    "admission_available_commit_gib": 12.32394790649414,
+    "load_min_available_ram_gib": 8,
+    "load_min_available_commit_gib": 10,
+    "minimum_initial_resident_ceiling_gib": 4,
+    "single_slot_tokens": 2048,
+    "kv_k": "f16",
+    "kv_v": "f16",
+    "requested_reasoning_budget_tokens": 128,
+    "native_process_started": false,
+    "quality_grade": null
+  },
+  "pruned_iq2": {
+    "candidate_status": "disk-deferred-before-transfer",
+    "available_bytes": 17093582848,
+    "required_bytes_with_reserve": 20004075264,
+    "shortfall_bytes": 2910492416,
+    "download_started": false,
+    "quality_grade": null
+  },
+  "compact_retry": {
+    "allowed_resident_ceilings_gib": [
+      3,
+      2.75
+    ],
+    "running_available_ram_floor_gib": 3,
+    "queued": true
+  },
+  "series_disposition_sha256": "ea53055ead2d4a723e974dd71b942d3e7f213ac79d52eea2e9928cf01352b600"
+}

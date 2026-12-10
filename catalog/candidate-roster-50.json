@@ -832,7 +832,7 @@
       "trained_checkpoint_id": "RecursiveSI/Flint-v1.1",
       "name": "Recursive Flint1.1 39.8B-A2.5B",
       "status": "not-tried",
-      "stage": "announced",
+      "stage": "artifact_verified",
       "source": {
         "repo": "RecursiveSI/Flint-v1.1",
         "revision": "db1fdc0fbffecf3b1df4fa2b0d44b75e5237e469",
@@ -856,11 +856,11 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "large-conditional",
-      "runtime_gate": "Use reviewed old a7ce8c4 pin; fresh tool parser and partial-offload admission",
+      "runtime_gate": "Intact UD-IQ2_XXS is hash-verified. Its 2K CPU launch deferred at 7.74 GiB against 8 GiB. REAP IQ2 remained 2.71 GiB short of the transfer reserve.",
       "test_question": "Does new tool/instruction post-training repair original Flint source-use and final-answer failures?",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
+        "artifact_identity": "Exact intact IQ2 weight full SHA-256 verified. Same-bit REAP prefix verified separately.",
         "native_response": "not-tried",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
@@ -872,8 +872,19 @@
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/model-research/2026-12-10/flint11-reap50-and-intact.md",
+      "evidence_reference": "reports/2026-12-10-flint11-intact-and-reap-admissions.json",
+      "staged_artifact": {
+        "repo": "unsloth/flint-v1.1-GGUF",
+        "revision": "3a53d35c54c9cc25c24d535df4d262e10ab04b33",
+        "files": [
+          {
+            "filename": "flint-v1.1-UD-IQ2_XXS.gguf",
+            "bytes": 11904874240,
+            "expected_sha256": "0c978b0e0bf711c5224cb3b25fa5c6acbc5ebd87f1a037359c2e3dd122aa00bd"
+          }
+        ]
+      }
     },
     {
       "roster_id": "M19",
@@ -917,11 +928,12 @@
         "model_specific_usp": "partial-or-not-tried",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "pending-for-current-campaign",
+        "report_retirement_review": "Exact inactive Q5_K_M was retired after matching its complete test evidence and restore range. Unfinished workflow cells remain open with restoration pins.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-07-dory-4b/dory-4b-q5.md",
-      "evidence_reference": "reports/2026-12-07-dory-4b-q5-cpu-2k-loop1-per-loop-f16.json"
+      "evidence_reference": "reports/2026-12-07-dory-4b-q5-cpu-2k-loop1-per-loop-f16.json",
+      "retirement_reference": "reports/2026-12-10-dory4b-retirement-for-sarvam-m.json"
     },
     {
       "roster_id": "M20",
@@ -1169,7 +1181,7 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "large-conditional",
-      "runtime_gate": "mistral/llama route; official Q8 weight25GB needs independent mmap and commit budget",
+      "runtime_gate": "Exact community IQ2_XS header at 6.71 GiB with enable_thinking. Full transfer and binary off/on replies queued after the LFM3 QAD arm.",
       "test_question": "Older Indic baseline against new Sarvam30; avoid interpreting family name as same checkpoint",
       "checklist": {
         "status": "incomplete",
@@ -1816,11 +1828,11 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "large-conditional",
-      "runtime_gate": "qwen2 source exists; actual memory gate for model19.85GB plus KV",
+      "runtime_gate": "Exact smaller IQ2_XXS qwen2 prefix and converter pin verified. Full weight and CPU response pending.",
       "test_question": "Accuracy-focused dense coder and same file-reference controls",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
+        "artifact_identity": "Exact remote IQ2_XXS bytes and hash pinned; no complete transfer.",
         "native_response": "not-tried",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
@@ -1832,8 +1844,8 @@
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/model-research/2026-12-10/context-architecture-backfills.md",
+      "evidence_reference": "reports/2026-12-10-dense-coder32-r1-distill32-lowbit-alternatives.json"
     },
     {
       "roster_id": "M38",
@@ -2092,11 +2104,11 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "large-conditional",
-      "runtime_gate": "qwen2 graph exists; high-memory admission and same no-context-shift fixtures",
+      "runtime_gate": "Exact smaller IQ2_XXS qwen2 prefix and converter pin verified. Full weight and CPU response pending.",
       "test_question": "Dense32B reasoning scaling against Qwen3-32B and coder32B",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
+        "artifact_identity": "Exact remote IQ2_XXS bytes and hash pinned; no complete transfer.",
         "native_response": "not-tried",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
@@ -2108,8 +2120,8 @@
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/model-research/2026-12-10/context-architecture-backfills.md",
+      "evidence_reference": "reports/2026-12-10-dense-coder32-r1-distill32-lowbit-alternatives.json"
     },
     {
       "roster_id": "M43",

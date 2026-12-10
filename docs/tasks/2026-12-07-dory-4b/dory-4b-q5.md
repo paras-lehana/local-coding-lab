@@ -1,5 +1,7 @@
 # NVIDIA Dory 4B Q5_K_M · Windows CPU comparison
 
+**10 December · exact weight retired.** The inactive **3.42 GiB** Q5_K_M file passed a fresh full hash and restore-range check and was removed to stage Sarvam-M. The CPU runtime and measured results remain available. Full workflow completion, the remaining context/tuning arms and the save test need the exact pinned GGUF again. [Retirement and restoration receipt](../../../reports/2026-12-10-dory4b-retirement-for-sarvam-m.json)
+
 Dory is the campaign's **36th response-observed trained identity**. The pinned publisher weight and independent Windows CPU build give this host a way to compare one to four recurrent model passes with the same weights. The first condition returned exact `READY` in **25.407 s**. The linked-instruction and coding comparisons remain open. [First native receipt](../../../reports/2026-12-07-dory-4b-q5-cpu-2k-loop1-per-loop-f16.json) · [Source and test plan](../../model-research/2026-12-07/dory-4b-source-plan.md)
 
 ## Exact model and runtime
