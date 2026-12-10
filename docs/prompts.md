@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · refresh the article conclusions against the live queue.** Reread the project methodology and article review. Independently decoded the first two completed Continue SSE streams, matched request and response hashes, verified both exact source bodies in the next native requests, and checked the reported cached-token count. Updated the article ledger, roster count, Windows Tandem build path and compact-model dispositions. The next residency comparison holds the initial editor request fixed. [Review and pending experiments](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)
+
 **11 December · verify Qwen4's memory and disk observations while the live Continue run progresses.** Bound a single read-only counter window to the exact request and native CPU process. Reconciled CPU KV, sparse index, recurrent state, mapped weights and resident ceiling with the server log and admission receipt. [Window and scope](../reports/2026-12-11-qwen4-continue-cpu8k-first-prefill-window.json)
 
 **11 December · record the terminal Mistral matched comparison.** Confirmed native Job cleanup, unchanged history, exact delivery of the six files and an incomplete 246-character final. Verified both matched final-only packets with the original CPU command and queued them behind the active editor and Qwen3-32B sequence. [Terminal Mistral report](../reports/2026-12-11-mistral-small32-iq2-router-hint-linked-files.json)
