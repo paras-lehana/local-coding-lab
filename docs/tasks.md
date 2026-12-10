@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · measure Qwen4's live editor input phase.** Verified 8K CPU q8_0 allocation, mapped weights and a 3 GiB resident ceiling on the exact first Continue request. The bounded sample recorded 6.79 GB of E: reads and 128 input tokens of prefill progress with user apps open. A higher-residency comparison needs fresh admission and the same packet. [CPU prefill evidence](../reports/2026-12-11-qwen4-continue-cpu8k-first-prefill-window.json)
+
 **11 December · close the Mistral Small router-hint workflow.** All six exact sources reached the final request. It hit the ordinary 1,200 s deadline after 246 visible characters. Native cleanup checked out, and the owned Qwen4 workbench proceeded to preparation. The two planned supplied-history replays passed exact native packet and command checks and are waiting after the Qwen3-32B handoff and ledger preview. [Closed file trial](../reports/2026-12-11-mistral-small32-iq2-router-hint-linked-files.json)
 
 **11 December · size repeated Mistral file returns.** The generic offline renderer disagreed by one token on the second request. Recounted all three original packets through the owned metadata-only routes and matched the live totals, including 2,455 tokens in the final input. Removing exact repeated call/return pairs retains all six sources and saves 679 input tokens. The original model stream continued untouched. [Token cost](../reports/2026-12-11-mistral-small32-native-tool-dedup-token-cost.json)

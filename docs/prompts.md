@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · verify Qwen4's memory and disk observations while the live Continue run progresses.** Bound a single read-only counter window to the exact request and native CPU process. Reconciled CPU KV, sparse index, recurrent state, mapped weights and resident ceiling with the server log and admission receipt. [Window and scope](../reports/2026-12-11-qwen4-continue-cpu8k-first-prefill-window.json)
+
 **11 December · record the terminal Mistral matched comparison.** Confirmed native Job cleanup, unchanged history, exact delivery of the six files and an incomplete 246-character final. Verified both matched final-only packets with the original CPU command and queued them behind the active editor and Qwen3-32B sequence. [Terminal Mistral report](../reports/2026-12-11-mistral-small32-iq2-router-hint-linked-files.json)
 
 **11 December · measure duplicate tool-return overhead while waiting on the existing native request.** Preserved the generic renderer mismatch and validated all three native input totals through the already-owned loopback server's render and tokenize routes. Verified the generated deduplication retains every exact source and the original user question and tool schema. The adjusted packet has no model answer yet. [Native token evidence](../reports/2026-12-11-mistral-small32-native-tool-dedup-token-cost.json)
