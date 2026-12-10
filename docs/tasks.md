@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**10 December · finish the Inkling effort pair and advance to Flint.** Both literal prompts stayed exact at high and xhigh under the same weight, 1.5 GiB resident cap and 2K CPU f16 slot. Higher effort added delay on both tasks relative to minimal. The native queue started intact Flint's 4K linked source workflow and retained the smaller Mistral and Qwen3 handoffs. [Exact high response](../reports/2026-12-10-inkling-iq2-cpu2k-actual-high.json) · [Exact xhigh response](../reports/2026-12-10-inkling-iq2-cpu2k-actual-xhigh.json)
+
 **10 December · grade the Inkling delivery separately from the final answer.** All six source bodies reached the fourth request. The model spent the remainder of the 1,200 s allowance in its reasoning channel with no visible answer. The 4K CPU slot reserved 328 MiB f16 KV and kept the 1.5 GiB residency ceiling. The serial comparison advances to high and xhigh literals, the intact Flint file workflow and the compact Mistral system variants. [Native stream summary](../reports/2026-12-10-inkling-iq2-cpu4k-real-linked-files.json)
 
 **10 December · reach 50 response-observed checkpoints.** The compact intact Flint 1.1 Job returned both exact literals and closed with unchanged monitored events. It used 2 GiB resident and a verified 128-token reasoning cap. Eight tracked checkpoints still await a first response, and the earlier models' open test settings remain in the matrix. [Flint 1.1 record](model-research/2026-12-10/flint11-reap50-and-intact.md) · [Checkpoint catalog](../catalog/model-identities.json)
