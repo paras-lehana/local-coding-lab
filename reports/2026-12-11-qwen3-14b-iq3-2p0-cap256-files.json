@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-11",
+  "model": "Qwen3-14B IQ3_XXS",
+  "artifact": {
+    "filename": "Qwen_Qwen3-14B-IQ3_XXS.gguf",
+    "bytes": 5942666272,
+    "sha256": "a814fb65a1600c17db566cfc8496cadcb5be0883a58b33d289a9e3eefc157c14",
+    "url": "https://huggingface.co/bartowski/Qwen_Qwen3-14B-GGUF/resolve/bd080f768a6401c2d5a7fa53a2e50cd8218a9ce2/Qwen_Qwen3-14B-IQ3_XXS.gguf"
+  },
+  "arm": "cap256",
+  "scope": "Read-only six-file workflow with original sources and independent answer grading",
+  "native_args": [
+    "llama-server.exe",
+    "--model",
+    "Qwen_Qwen3-14B-IQ3_XXS.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-qwen3-14b-iq3-xxs-cpu4k",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4",
+    "--reasoning",
+    "on",
+    "--reasoning-budget",
+    "256",
+    "--chat-template-kwargs",
+    "{\"enable_thinking\":true}"
+  ],
+  "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+  "slot_tokens": 4096,
+  "cpu_f16_kv_mib": 640.0,
+  "working_set_cap_gib": 2.0,
+  "ready_seconds": 6.360000000000582,
+  "workflow_seconds": 1200.171000000002,
+  "workflow_status": "deadline-or-stop",
+  "native_stop_reason": "param1-cpu-short-worker-finished",
+  "owned_closed_and_monitored_events_unchanged": true,
+  "cpu_module_verification": "observed-cpu-only",
+  "native_receipt_sha256": "b119b543516a90618a96ab945ead5647271f9d4adb446e49511e4eaa0a98ad13",
+  "command_sha256": "d55d5457f58b4f2b4e560f94511f5399f7f303dfb283bd87b17d6287e4cdb4ea",
+  "request_sha256": [
+    "bb1d216ec256ddc8536d1ef9bc9507d2fbae912110b641f07c3a6de965ff1b1b",
+    "61ddd1417d480eccf606bb5e013802678e5f5a6282c06c8cf149255e4f0252a4"
+  ],
+  "tool_call_count": 1,
+  "successful_read_calls": 1,
+  "full_read_path_inventory": [
+    "AGENTS.md"
+  ],
+  "verified_source_paths_in_last_request": [
+    "AGENTS.md"
+  ],
+  "last_prefilled_input_tokens": 980,
+  "native_reasoning_budget_activations": 2,
+  "turns": [
+    {
+      "finish_reason": "tool_calls",
+      "usage": {
+        "completion_tokens": 281,
+        "prompt_tokens": 496,
+        "total_tokens": 777,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 496,
+        "prompt_ms": 70460.253,
+        "prompt_per_token_ms": 142.05696169354837,
+        "prompt_per_second": 7.039429733526504,
+        "predicted_n": 281,
+        "predicted_ms": 649995.676,
+        "predicted_per_token_ms": 2321.4131285714284,
+        "predicted_per_second": 0.43077209639776126
+      },
+      "first_event_seconds": 70.5309999999954,
+      "first_final_seconds": null,
+      "tool_call_count": 1
+    }
+  ],
+  "source_grade": null,
+  "visible_final_sha256": null,
+  "memory": {
+    "ram_free_gib": {
+      "min": 8.235271453857422,
+      "max": 10.849918365478516
+    },
+    "commit_available_gib": {
+      "min": 30.197315216064453,
+      "max": 31.553020477294922
+    },
+    "process_working_set_gib": {
+      "min": 0.001918792724609375,
+      "max": 2.000019073486328
+    },
+    "process_private_gib": {
+      "min": 0.0003662109375,
+      "max": 0.80767822265625
+    }
+  },
+  "prior_capacity_disposition_sha256": "5e761f3ce867a865a10507c7cae84eccebdb5ffdc73e0864482c7b0a6ca0761a",
+  "collector_result_sha256": "95e6a7e43d6e5c27806b8fa069a8fd18e4c9b18d8590871d629dda475a46daf5",
+  "last_stream": {
+    "sha256": "c4f0f7d9b7b3d1f3ba52bec466ba02ef9bfb0b221b85b52e0b3ee4b86d48672c",
+    "events": 189,
+    "visible_characters": 0,
+    "reasoning_characters": 824,
+    "finish_reason": null
+  },
+  "last_native_decode_counter": {
+    "task": 297,
+    "generated_tokens": 190
+  }
+}
