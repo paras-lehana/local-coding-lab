@@ -1,6 +1,8 @@
 # Experiment coverage index
 
-**10 December · current campaign ledger.** **50 of 58** checkpoints have observed responses. The matrix holds **1,535 configurations, 1,387 sealed attempts, 129 groups and 347 columns** across 20 pages. The two new Mistral Small rows cover the exact greeting and Hindi path at 1.5 GiB resident. Both prompts match the earlier 3.5 GiB trial. All 1,385 prior seals are intact. [Current pages and CSVs](../reports/2026-12-10-experiment-tables-m39-resident-literals-v1/index.md) · [Manifest](../reports/2026-12-10-experiment-tables-m39-resident-literals-v1/manifest.json)
+**10 December · current campaign ledger.** **50 of 58** checkpoints have observed responses. The matrix holds **1,537 configurations, 1,389 sealed attempts, 129 groups and 348 columns** across 20 pages. The two new rows preserve Qwen3's completed TypeScript delivery and Flint's supplied-history replay. A new metric counts literal file-tool syntax in visible text. All 1,387 prior seals are intact. [Current pages and CSVs](../reports/2026-12-10-experiment-tables-ts-flint-replay-v1/index.md) · [Manifest](../reports/2026-12-10-experiment-tables-ts-flint-replay-v1/manifest.json)
+
+**10 December · exact lower-residency Mistral literals.** The 1.5 GiB resident rows used the same requests as the earlier 3.5 GiB trial and preserved both exact answers. [Earlier pages and CSVs](../reports/2026-12-10-experiment-tables-m39-resident-literals-v1/index.md)
 
 **10 December · intact Flint file workflow.** The Flint run recorded 15 successful reads of six unique sources and the native rejection at 4,200 input tokens. Two added columns preserve repeated reads and context-rejected input. [Earlier pages and CSVs](../reports/2026-12-10-experiment-tables-flint-context-rejection-v1/index.md)
 
