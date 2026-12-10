@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-11",
+  "scope": "20-second read-only counter sample on the exact owned Mistral Small router-hint turn after AGENTS.md delivery.",
+  "native_task_id": 28,
+  "native_input_tokens": 704,
+  "verified_files_in_request": [
+    "AGENTS.md"
+  ],
+  "request_sha256": "852e30d4a187c3be0404c4e0bb09788bb138038763250255b7be98d82612d65b",
+  "command_sha256": "4f363a5353c000b161e1a19ad3d6af1ab22fdfdb3a9a2db1faa58d3963304a83",
+  "before": {
+    "utc": "2026-12-10T22:55:21.935526+00:00",
+    "monotonic": 51201.093,
+    "volume_read_bytes": 3208618859008,
+    "volume_reads": 54726904,
+    "process_read_bytes": 7897088,
+    "process_faults": 203792171,
+    "resident_bytes": 3758112768,
+    "available_ram_bytes": 6623113216,
+    "stream_bytes": 27503,
+    "process_cpu_seconds": 1673.296875
+  },
+  "after": {
+    "utc": "2026-12-10T22:55:42.719258+00:00",
+    "monotonic": 51221.875,
+    "volume_read_bytes": 3208618859008,
+    "volume_reads": 54726904,
+    "process_read_bytes": 7897088,
+    "process_faults": 216177174,
+    "resident_bytes": 3757854720,
+    "available_ram_bytes": 6727344128,
+    "stream_bytes": 29031,
+    "process_cpu_seconds": 1754.828125
+  },
+  "elapsed_seconds": 20.781999999999243,
+  "delta": {
+    "volume_read_bytes": 0,
+    "volume_reads": 0,
+    "process_read_bytes": 0,
+    "process_faults": 12385003,
+    "stream_bytes": 1528,
+    "process_cpu_seconds": 81.53125
+  },
+  "limitation": "E: reads cover the whole volume, including unrelated activity. Process fault counts have soft faults. CPU progress and stream delivery are measured separately.",
+  "window_receipt_sha256": "6c6bf09c827684e552134e0483b84b542e55d2840bec9e3c6580252faba73f43",
+  "baseline_native_read_count": 0,
+  "hinted_initial_packet_sha256": "4730c09238292fb86a515888c327037667b5b49a82b1e8e59fc5dcc75c3a8112",
+  "on_wire_router_payload_sha256": "54daf984b99136a2acb3edb053757857394eb61a00768a5707ff73d0d43fdc7b",
+  "hint_text_sha256": "d1488dad583e0a2ec4f588b295d4398d7868c7670bd850b149d798aa8b40dc2e",
+  "first_packet_unchanged_except_system_suffix": true,
+  "task_complete_at_sample": false,
+  "later_verified_wire_request": {
+    "request_sha256": "dbac3aba84608862d590d704dbe30538fbad379ff48eb7fd8af60de6f67135d1",
+    "ordered_exact_tool_returns": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md",
+      ".claude/CLAUDE.md",
+      ".claude/CLAUDE.md",
+      "docs/policies/runtime.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md",
+      "docs/policies/local-overrides.md",
+      "docs/policies/runtime.md"
+    ],
+    "distinct_sources": 6,
+    "repeated_returns": 3,
+    "score_at_snapshot": null
+  }
+}

@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · inspect the live Mistral follow-up and validate the next ledger append.** Replayed the published baseline exporter against the original report. Matched each initial request field except the router suffix, verified all six exact source returns on the wire and sampled the second live turn without a resource intervention. A read-only canonical validation accepted eight new rows. [Exact sources and measured resource window](../reports/2026-12-11-mistral-small32-router-hint-first-read-volume-window.json)
+
 **11 December · resolve the Qwen3-32B review refusal.** Reproduced the mismatch against the actual upstream Git blob, verified checkout normalization and a changed-content negative test, then queued a fresh guarded handoff behind the active editor chain. The pending retry pins the current Inkling model-page blob and original review JSON. [Recovery record](../reports/2026-12-11-qwen32-reviewed-handoff-eol-recovery.json)
 
 **11 December · verify the longer capped SQL result and release the review gate.** Verified the repeat of the short visible prefix, clean native closure and exact frozen program. Ran the reviewed read-only SQL in WSL isolation and verified all 20 checks were reached. Published the original Inkling code review and explicit checklist for the queued one-file Qwen3-32B handoff. [Extended SQL report](../reports/2026-12-11-inkling-mini-sql-cap128-780s-reviewed.json) · [Original report](../reports/2026-12-11-inkling-mini-iq2-cpu4k-frozen-code-reviewed.json)
