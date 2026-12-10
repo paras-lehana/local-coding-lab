@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-11",
+  "scope": "Completed SQL request deadline receipt and two queued delivery controls. The owned two-case Job was still running its Python request.",
+  "artifact": "Inkling 2 Mini UD-IQ2_XXS",
+  "original_profile": {
+    "placement": "CPU",
+    "context_tokens": 4096,
+    "resident_limit_gib": 1.5,
+    "native_passes": 3,
+    "effort": "minimal",
+    "total_output_limit": 2048,
+    "temperature": 0,
+    "seed": 73,
+    "deadline_seconds": 1200,
+    "cache_prompt": false
+  },
+  "sql_islands": {
+    "status": "incomplete",
+    "worker_stop": "whole_prompt_deadline",
+    "rendered_input_tokens": 137,
+    "observed_stream_events": 1455,
+    "last_event_seconds": 1199.235,
+    "reasoning_characters": 5515,
+    "visible_characters": 0,
+    "finish_reason": null,
+    "behavior_grade": null,
+    "case_receipt_sha256": "12e6a64e07dfaaecb3264aa9add7b92e129d357139aaeb0607de467dd9a26d1f",
+    "request_sha256": "d7bf7d351e449546765f32a66ea7550ee8bc2a1cfe848e408b7c2409adcec194",
+    "event_stream_sha256": "4c73bc370ac4d05efde971363471858adb7fb2f2fa4178023c9b1a9f936db1d8"
+  },
+  "ttl_lru": {
+    "state_at_snapshot": "request in progress",
+    "behavior_grade": null
+  },
+  "next_diagnostics": {
+    "state_at_snapshot": "queued behind the full owned Job exit and isolated Granite grade",
+    "controller_sha256": "983d2cbb4009af375e081629eadfba426a8f7f4fd2cf2d8ab479e379ab4f6c62",
+    "guard": "Same admitted CPU memory floors, unchanged reviewed Windows event history, and the existing Inkling review window preceding the Qwen3-32B transfer.",
+    "scope_detail": "One original SQL question per arm. Both arms use the same output cap and new 240-second deadline.",
+    "arms": {
+      "none": {
+        "native_effort_scalar": 0,
+        "runtime_reasoning_ceiling": null,
+        "offline_command_sha256": "151aa77df39c713a78cc479f163577d01389113d7ad915655c2b32a453c5886b"
+      },
+      "minimal_with_cap128": {
+        "native_effort_scalar": 0.1,
+        "runtime_reasoning_ceiling": 128,
+        "offline_command_sha256": "e91fe04750de5833339a17966e64f72a3789b3316a6d23ef9f7ed539"
+      }
+    },
+    "quality_or_timings": null
+  }
+}
