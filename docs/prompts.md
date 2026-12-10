@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · finish the next trained-checkpoint qualification.** A fully verified Granite H-Small IQ2_XXS reached both native replies on the existing 2K CPU runtime. Recorded exact literal accuracy, actual allocated attention and recurrent state, and the remaining source-grounding and code checks. [Granite report](model-research/2026-12-11/granite4-h-small-iq2.md)
+
 **11 December · bind Granite's 4K follow-up to the frozen shared rubric.** Verified the exact three fixture hashes and kept the queue conditional on the first 2K native qualification. [Granite source-test plan](model-research/2026-12-10/context-architecture-backfills.md#granite-40-h-small)
 
 **11 December · verify the finished Devstral repeat and pass the Granite transfer gate.** Preserved the exact streamed final and separate grade disposition. Verified the one downloadable archive and retained all seven installed components. Queued a matched no-thinking control and an idle-only preview cleanup. [Workflow result](../reports/2026-12-11-devstral-iq2-cpu-4p5-files-closed.json) · [Storage recovery](../reports/2026-12-11-verified-runtime-archive-space-recovery.json)

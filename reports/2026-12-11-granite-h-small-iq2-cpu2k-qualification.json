@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-11",
+  "identity": "ibm-granite/granite-4.0-h-small",
+  "quant": "IQ2_XXS",
+  "roster_id": "M45",
+  "scope": "CPU-only qualification with two fixed literal requests",
+  "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+  "owned_native_port": 8081,
+  "artifact": {
+    "filename": "ibm-granite_granite-4.0-h-small-IQ2_XXS.gguf",
+    "bytes": 8147200640,
+    "sha256": "f4a0ade9dd13f220416aa3ce34749d7d8538de68c73aa7fdca35128b9acc0fa8",
+    "url": "https://huggingface.co/bartowski/ibm-granite_granite-4.0-h-small-GGUF/resolve/03d2ac577ddf67e3ab67086eb7525eb418d8a31d/ibm-granite_granite-4.0-h-small-IQ2_XXS.gguf",
+    "revision": "03d2ac577ddf67e3ab67086eb7525eb418d8a31d"
+  },
+  "transfer_receipt_sha256": "d033fa719b703e111a41cd25a91e1a050af123eb95672326052ccae2b2a9583c",
+  "portable_native_arguments": [
+    "llama-server.exe",
+    "--model",
+    "ibm-granite_granite-4.0-h-small-IQ2_XXS.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-granite4-h-small-iq2-cpu2k-first",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "2048",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "native_receipt_sha256": "34ac24b66dfbd260be230a9ac64c0b97078ef00b055343fe2164c7cdd7da4557",
+  "collector_result_sha256": "400fb7bbdb8d0b38220b9d45f318c960c95cd81c49eecedc7d03a260ac993649",
+  "owned_job_closed_monitored_events_unchanged": true,
+  "worker_error": null,
+  "working_set_cap_gib": 4.0,
+  "ready_seconds": 4.686999999998079,
+  "reported_cpu_buffer_mib": {
+    "output": [
+      0.38
+    ],
+    "KV": [
+      32.0
+    ],
+    "RS": [
+      147.48
+    ],
+    "compute": [
+      12.21
+    ]
+  },
+  "memory": {
+    "ram_free_gib": {
+      "min": 6.597801208496094,
+      "max": 10.635955810546875
+    },
+    "commit_available_gib": {
+      "min": 31.122455596923828,
+      "max": 31.575855255126953
+    },
+    "process_working_set_gib": {
+      "min": 0.00191497802734375,
+      "max": 4.0000152587890625
+    },
+    "process_private_gib": {
+      "min": 0.000362396240234375,
+      "max": 0.3638458251953125
+    }
+  },
+  "cases": {
+    "hi": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "exact_literal": true,
+      "visible_nonempty": true,
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 15,
+        "total_tokens": 17,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 3.485000000000582,
+        "finish_reason": "stop",
+        "first_event_seconds": 2.688000000001921,
+        "first_content_seconds": 2.688000000001921,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 15,
+        "prompt_ms": 2649.8,
+        "prompt_per_token_ms": 176.65333333333334,
+        "prompt_per_second": 5.660804589025587,
+        "predicted_n": 2,
+        "predicted_ms": 793.464,
+        "predicted_per_token_ms": 793.464,
+        "predicted_per_second": 1.2602966234132864
+      },
+      "request_sha256": "0b7f08198776da2264aa8252ac82c3efa49e16dd9f84b5cfbe1477325e98ec21",
+      "response_sha256": "9628fe1c006449ac42c7005af0e2c7dcda54646d410813d7cbde5c5c615f94a0",
+      "native_render_prompt_sha256": "1c7164684b2d9c89d88a897636d953764c3eac6e96e1252302a990f5a1ec9b5b",
+      "native_render_tokens": 15,
+      "original_visible_reply": {
+        "visible_characters": 5,
+        "visible_sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526"
+      }
+    },
+    "hindi": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "exact_literal": false,
+      "visible_nonempty": true,
+      "usage": {
+        "completion_tokens": 21,
+        "prompt_tokens": 92,
+        "total_tokens": 113,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 21.014999999999418,
+        "finish_reason": "stop",
+        "first_event_seconds": 13.125,
+        "first_content_seconds": 13.125,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 92,
+        "prompt_ms": 13057.791,
+        "prompt_per_token_ms": 141.93251086956522,
+        "prompt_per_second": 7.045602123667013,
+        "predicted_n": 21,
+        "predicted_ms": 7901.479,
+        "predicted_per_token_ms": 395.07395,
+        "predicted_per_second": 2.531171695830616
+      },
+      "request_sha256": "65f227378c9c77765ae6246b03204fdff9245c1e81719535986e815d71fe03d4",
+      "response_sha256": "cc5463db81b1b400065096e06259336d307e9c2b8023fa7a8b679a8eb3c31b8c",
+      "native_render_prompt_sha256": "95f85be77aa34e9a57e99b337b0eece5fde4772325afe19cc728db2405563374",
+      "native_render_tokens": 92,
+      "original_visible_reply": {
+        "visible_characters": 16,
+        "visible_sha256": "16e55550c58e1d5e668f3cd1a151810bd5d4c280e9b83a4a444d774acce7d800"
+      }
+    }
+  },
+  "complete_visible_cases": [
+    "hi",
+    "hindi"
+  ],
+  "qualifies_as_observed_native_identity": true
+}

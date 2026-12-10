@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · Granite H-Small becomes the 51st response-observed checkpoint.** After full transfer verification, both 2K CPU requests finished. Exact `READY` took **3.485 s** and the 21.015 s Hindi response altered the filename. The runtime allocated **32.00 MiB** for f16 attention and **147.48 MiB** for recurrent state. The Job closed cleanly and the serial Qwen4 editor handoff advanced. [Granite model report](model-research/2026-12-11/granite4-h-small-iq2.md)
+
 **11 December · verify safe RAM release at the handoff.** The owned Devstral process exited and its Job emptied after the last 4.50 GiB resident sample. Available Windows RAM moved from 6.20 GiB in that sample to 10.25 GiB in the later Granite download window. The lab left desktop apps open. [Owned exit and host snapshot](../reports/2026-12-11-devstral-owned-ram-release.json)
 
 **11 December · queue the first Granite instruction-file comparison.** Verified that the pinned hybrid probe will reuse the existing Devstral six-file question, sources and rubric. The 4K follow-up requires a verified visible reply from the initial 2K load and holds its resident ceiling fixed. [Granite candidate](model-research/2026-12-10/context-architecture-backfills.md#granite-40-h-small)

@@ -1,6 +1,6 @@
 {
   "schema": "local-coding-lab-model-identities-v1",
-  "review_date": "2026-12-10",
+  "review_date": "2026-12-11",
   "scope": "Conservative trained-checkpoint identity audit; configuration counts and full benchmark completion are separate.",
   "policy": [
     "Quantization cache type placement runtime engine and effort variations never add a trained model identity.",
@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 50,
+  "declared_observed_identity_count": 51,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1727,7 +1727,29 @@
       "checklist_complete": false,
       "checklist_reference": "docs/model-research/2026-12-10/flint11-reap50-and-intact.md",
       "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "ibm-granite/granite-4.0-h-small",
+      "display_name": "IBM Granite 4.0 H-Small IQ2_XXS",
+      "stage": "response_observed",
+      "artifact_sha256": "f4a0ade9dd13f220416aa3ce34749d7d8538de68c73aa7fdca35128b9acc0fa8",
+      "evidence_reference": "reports/2026-12-11-granite-h-small-iq2-cpu2k-qualification.json",
+      "evidence_sha256": "eedd1ab12e68e2b1a620d5b34eb9bedd03d1be933d76f5f5061f1581e256057b",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Two finished native replies with an exact READY and altered protected Hindi path. Verified clean 2K CPU scope.",
+      "source": {
+        "repo": "ibm-granite/granite-4.0-h-small",
+        "revision": "b8c0982bab7fde4eb48110f5a069527c008fab39",
+        "url": "https://huggingface.co/ibm-granite/granite-4.0-h-small/tree/b8c0982bab7fde4eb48110f5a069527c008fab39",
+        "license": "apache-2.0",
+        "architecture": "granitemoehybrid",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "model_report": "docs/model-research/2026-12-11/granite4-h-small-iq2.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-11/granite4-h-small-iq2.md",
+      "checklist_status": "incomplete"
     }
   ],
-  "public_report_pins_reviewed_utc": "2026-12-10T17:04:12Z"
+  "public_report_pins_reviewed_utc": "2026-12-10T20:40:51Z"
 }

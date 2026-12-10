@@ -1,6 +1,6 @@
 {
   "schema": "local-coding-lab-candidate-roster-v1",
-  "review_date": "2026-12-10",
+  "review_date": "2026-12-11",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
   "counting_note": "44 distinct response-observed identities across 58 source-pinned targets. Fourteen targets await a sealed qualifying reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
@@ -2245,8 +2245,8 @@
       "roster_id": "M45",
       "trained_checkpoint_id": "ibm-granite/granite-4.0-h-small",
       "name": "Granite4.0-h-small32B-A9B",
-      "status": "not-tried",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "ibm-granite/granite-4.0-h-small",
         "revision": "b8c0982bab7fde4eb48110f5a069527c008fab39",
@@ -2270,24 +2270,38 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "large-conditional",
-      "runtime_gate": "Granite hybrid IQ2_XXS remote header pinned at 7.59 GiB. IBM config reports 128K with four attention and 36 recurrent layers, and converter header declares 1M. Local tested context remains open.",
+      "runtime_gate": "Native CPU 2K IQ2_XXS qualified. Full transfer pinned and verified. The 4K six-source trial remains queued.",
       "test_question": "Same grounded source questions at larger capacity with separate memory/state measurements",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
-        "native_response": "not-tried",
-        "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
-        "model_specific_usp": "partial-or-not-tried",
+        "artifact_identity": "Publisher, converter revision and the exact complete local IQ2_XXS file pinned and verified",
+        "native_response": "Exact READY in 3.485 s. The Hindi literal finished in 21.015 s and altered the protected filename.",
+        "actual_file_grounding": "Offline template verification complete. Actual 4K linked file workflow queued; no source grade.",
+        "common_coding": "not-tried",
+        "long_context": "Measured 32.00 MiB f16 attention and 147.48 MiB recurrent state in one 2K slot. Occupied long-context retention pending.",
+        "useful_precision_and_settings": "IQ2_XXS CPU-only 4 GiB resident. Cache, placement, sampler and publisher Q4 variants remain pending.",
+        "model_specific_usp": "Hybrid four-attention-layer cache measured, literal preservation failed on the exact Hindi path.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "pending-for-current-campaign",
+        "report_retirement_review": "Verified weight retained for the next linked-file and code checks.",
         "full_checklist_complete": false
       },
-      "model_report": "docs/model-research/2026-12-10/context-architecture-backfills.md",
-      "evidence_reference": "reports/2026-12-10-granite-qwen32-k2-pinned-backfill.json"
+      "model_report": "docs/model-research/2026-12-11/granite4-h-small-iq2.md",
+      "evidence_reference": "reports/2026-12-11-granite-h-small-iq2-cpu2k-qualification.json",
+      "tested_artifact": {
+        "repo": "bartowski/ibm-granite_granite-4.0-h-small-GGUF",
+        "revision": "03d2ac577ddf67e3ab67086eb7525eb418d8a31d",
+        "url": "https://huggingface.co/bartowski/ibm-granite_granite-4.0-h-small-GGUF/tree/03d2ac577ddf67e3ab67086eb7525eb418d8a31d",
+        "files": [
+          {
+            "filename": "ibm-granite_granite-4.0-h-small-IQ2_XXS.gguf",
+            "bytes": 8147200640,
+            "expected_sha256": "f4a0ade9dd13f220416aa3ce34749d7d8538de68c73aa7fdca35128b9acc0fa8"
+          }
+        ],
+        "total_bytes": 8147200640,
+        "scope": "Exact full-file SHA-256 verified before the guarded CPU qualification."
+      }
     },
     {
       "roster_id": "M46",

@@ -149,7 +149,6 @@ LFM3 Q4 returned exact `READY` in **0.406 s** with thinking off and **4.297 s** 
 | Pending model | Reason and next condition |
 |---|---|
 | gpt-oss-20b | Exact MXFP4 needs 23.78 GiB free with reserve. CPU source and offline Harmony parsing pass. Queued low-effort native screen follows the dense code comparison. |
-| Granite 4.0 H-Small 32B | Pinned IQ2_XXS and exact source template. Needs 20.09 GiB free. Queued after compact retries, with actual KV and recurrent-state measurements to follow. |
 | Qwen3-32B | Pinned dense IQ2_XXS needs 20.90 GiB free. It follows Granite in the storage-gated architecture backfill. |
 | Qwen2.5-Coder-32B | Exact IQ2_XXS prefix pinned. Needs 20.91 GiB free for transfer and a fresh 2K CPU qualification. Compare with the existing 14B code group. |
 | DeepSeek-R1-Distill-Qwen-32B | Exact IQ2_XXS prefix pinned at essentially the same size as the 32B Coder. Native render, reasoning behavior and code remain open. |

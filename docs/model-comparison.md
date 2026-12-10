@@ -1,5 +1,7 @@
 # Current model comparison
 
+**11 December · first Granite H-Small IQ2_XXS evidence.** Exact `READY` in **3.485 s**, altered Hindi filename in **21.015 s**, and **32.00 MiB** attention K/V plus **147.48 MiB** recurrent state at 2K on CPU. Source grounding, executable code and a comparable long-context result remain open. [Granite model report](model-research/2026-12-11/granite4-h-small-iq2.md)
+
 **11 December · Devstral at 4.5 GiB resident.** The same six-file task finished in **981.84 s** with six verified reads and a normal stop, compared with a deadline at 1.5 GiB. The final has extra text after a JSON object, so the strict source rubric has no fact or citation grade. [Closed matched workflow](../reports/2026-12-11-devstral-iq2-cpu-4p5-files-closed.json)
 
 **11 December · two completed low-bit Mistral-family controls.** Magistral's concise explicit-thinking setting took **116.28 s** for a greeting with extra punctuation and **102.41 s** for the exact Hindi path. Its concise neutral setting returned both exact in **22.16 s** and **33.30 s**. Devstral produced source-only SQLite in 350.41 s and scored **0/20** on the unchanged query. [Magistral](../reports/2026-12-11-magistral-iq2-1p5-concise-thinking.json) · [Devstral](../reports/2026-12-11-devstral-iq2-sql-isolated-grade.json)

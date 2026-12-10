@@ -108,6 +108,8 @@ remain across the 57-model roster. All 57 expanded checklists remain open.
 
 The later 10 December inventory verifies **45 distinct response reports** supporting **50 observed checkpoints** in the **58-model** roster. Eight checkpoints await a first native reply. All 58 expanded checklists remain open. The roster now distinguishes intact Flint's repeated reads and context rejection, Inkling's read-only success and final deadline, and the tighter Mistral memory profile from the successfully completed short requests. [Per-model checklist data](../catalog/candidate-roster-50.json) · [Sealed configuration pages](../reports/2026-12-11-experiment-tables-compact-prompt-and-sql-v1/index.md)
 
+On 11 December, Granite H-Small's two finished literal responses raised the count to **51/58**, with seven checkpoints still awaiting a first native reply. Its checklist remains open for file references, code, longer context and the editor. [Standalone model report](model-research/2026-12-11/granite4-h-small-iq2.md)
+
 ```powershell
 python -B scripts/model_identity_coverage.py --verify-report-hashes --include-checklists
 ```

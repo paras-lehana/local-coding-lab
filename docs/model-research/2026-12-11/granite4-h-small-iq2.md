@@ -1,0 +1,28 @@
+# IBM Granite 4.0 H-Small IQ2_XXS
+
+Granite H-Small is the 51st trained checkpoint with a locally observed response. The first 2K CPU use is a short qualification of a recurrent hybrid. It establishes actual timing, literal handling and cache allocation. Linked instructions, executable code and longer retention still need their own trials. [Native result and commands](../../../reports/2026-12-11-granite-h-small-iq2-cpu2k-qualification.json)
+
+## Artifact and configuration
+
+The pinned Bartowski file is **8,147,200,640 bytes**, with SHA-256 `f4a0ade9dd13f220416aa3ce34749d7d8538de68c73aa7fdca35128b9acc0fa8`. The full transfer verified under the one-file **5 GiB** disk reserve. Free space after transfer remained **5,982,191,616 bytes**. The single 2K CPU slot uses f16 attention K/V, four threads, mmap without initial prefetch, and a **4.0 GiB** process working-set ceiling. Minimum observed system available RAM was **6.60 GiB**, peak private commit **0.364 GiB**, and load to readiness **4.69 s**. The owned Job closed with unchanged monitored events. [Exact converter revision](https://huggingface.co/bartowski/ibm-granite_granite-4.0-h-small-GGUF/tree/03d2ac577ddf67e3ab67086eb7525eb418d8a31d) · [Transfer rationale](../../tasks/2026-12-05-qwen4-35b-plan/2026-12-11-article-decisions-and-handoff.md#one-compact-granite-trial-before-another-model-rotation) · [Native evidence](../../../reports/2026-12-11-granite-h-small-iq2-cpu2k-qualification.json)
+
+| Case | Input | Output | Whole reply | Exact |
+|---|---:|---:|---:|---|
+| `READY` | 15 tokens | 2 tokens | **3.485 s** | Yes |
+| `logs/आज.txt` | 92 tokens | 21 tokens | **21.015 s** | No. It returned `लोग्स/आज.टेक्स्ट`. |
+
+The second result matters for repos where exact identifier and path bytes must survive a conversation in another language. It tests this IQ2_XXS checkpoint with its default native template. Repeat literal fidelity alongside ordinary Hindi questions and code before interpreting the result as a general language limitation. [Frozen requests and scoring](../../../reports/2026-12-11-granite-h-small-iq2-cpu2k-qualification.json)
+
+## Context and next checks
+
+The loaded CPU runtime measured **32.00 MiB** of attention K/V and **147.48 MiB** of recurrent F32 state for one slot. The four attention layers each have eight K/V heads with 128-wide K and V. That implies about **16 KiB per token** for f16 attention across those layers. This projects **64 MiB at 4K**, **128 MiB at 8K** and **512 MiB at 32K** if the same allocator layout is retained. The recurrent state amount above is measured at 2K only. Confirm it at each larger slot, including snapshots where enabled. IBM's pinned configuration specifies 128K positions. The converter's longer advertised setting has no local retention score. [Architecture pins and comparative plan](../2026-12-10/context-architecture-backfills.md)
+
+| Checklist | Current disposition |
+|---|---|
+| Identity and reproducibility | Exact publisher/quantizer pins, verified weights, CPU settings, RAM/commit and closed Job receipt recorded. |
+| Native responses | Both requests finished. Exact greeting passed and exact Hindi filename failed. |
+| Instructions and file references | Offline serialization checked. The actual 4K six-file comparison is queued after the current editor, Bolt and Qwen3 work. It grades successful reads, correct facts and grounded citations. |
+| Executable coding | Pending the common code suite, isolated grades and actual editor edit. |
+| Cache and long context | One 2K f16 allocation measured. Repeat and edited histories at larger occupied context, alternate KV and the omission test remain pending. |
+| Precision, seeds and specializations | The IQ2_XXS baseline is measured. The publisher Q4_K_M remains a separate precision arm. Additional sampling, held-out work and literal fidelity remain pending. |
+| Model disposition | Retain the verified weight for file and code tests. The current short replies establish an observed identity and no overall coding rank. |
