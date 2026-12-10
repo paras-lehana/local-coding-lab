@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-10",
+  "timezone": "Asia/Kolkata",
+  "system_reboot_local": "14:12:00",
+  "bugcheck": "0x00000133",
+  "debugger_bucket": "0x133_DPC_tap0901!unknown_function",
+  "debugger_image": "tap0901.sys",
+  "debugger_text_sha256": "971c9edc4fdfeb3f966ebcdfd4efae0c2dd4c3beac5290ab5e03af18723f0773",
+  "retained_prior_stopping_records": 19,
+  "current_stopping_records": 25,
+  "prior_provider_history_sha256": "3cc8f71978409a13b4a44e17c748946a2af7d1faef9ecb5bab3b9aaebb1f67ff",
+  "new_stopping_records": [
+    {
+      "time": "2026-12-10T08:42:27.5233308Z",
+      "provider": "Microsoft-Windows-WER-SystemErrorReporting",
+      "id": 1001,
+      "level": 2,
+      "record_id": 88625
+    },
+    {
+      "time": "2026-12-10T08:42:04.5399121Z",
+      "provider": "Microsoft-Windows-Kernel-Power",
+      "id": 41,
+      "level": 1,
+      "record_id": 88486
+    },
+    {
+      "time": "2026-12-10T08:42:16.6496877Z",
+      "provider": "EventLog",
+      "id": 6008,
+      "level": 2,
+      "record_id": 88466
+    },
+    {
+      "time": "2026-12-10T08:35:00.0615000Z",
+      "provider": "nvlddmkm",
+      "id": 153,
+      "level": 2,
+      "record_id": 88450
+    },
+    {
+      "time": "2026-12-10T08:34:59.9144299Z",
+      "provider": "nvlddmkm",
+      "id": 153,
+      "level": 2,
+      "record_id": 88449
+    },
+    {
+      "time": "2026-12-10T08:34:18.5447021Z",
+      "provider": "nvlddmkm",
+      "id": 153,
+      "level": 2,
+      "record_id": 88444
+    }
+  ],
+  "last_owned_cpu_scope_receipts": [
+    {
+      "scope": "qwen3-14b-iq3-cpu4k-frozen-code-off",
+      "native_closed_receipt_sha256": "324c2e9003b35b924e1f06a5ce06edc5850f3599bd51315428b22dad3c71e8f3",
+      "native_receipt_mtime_utc": "2026-12-10T07:06:40.884777+00:00",
+      "native_stop_reason": "vram_free_mib below 400 or unavailable",
+      "postflight_written": true,
+      "returned_result_written": true
+    },
+    {
+      "scope": "flint11-intact-iq2-cpu2k-compact3-only",
+      "native_closed_receipt_sha256": "db671a02c93066892553ec3ebfecaa99b95a3d31d635cd98a0ec565cad013fcd",
+      "native_receipt_mtime_utc": "2026-12-10T07:09:23.282168+00:00",
+      "native_stop_reason": "vram_free_mib below 400 or unavailable",
+      "postflight_written": false,
+      "returned_result_written": false
+    },
+    {
+      "scope": "lfm3-q4_k_m-cpu8k-precision-code",
+      "native_closed_receipt_sha256": "4cb15d63febe8fe1a5f1665f8a1465e0bdc37b4831c5334f7a40d69f07e0e977",
+      "native_receipt_mtime_utc": "2026-12-10T07:11:53.817086+00:00",
+      "native_stop_reason": "vram_free_mib below 400 or unavailable",
+      "postflight_written": true,
+      "returned_result_written": true
+    },
+    {
+      "scope": "lfm3-q6_k-cpu8k-precision-code",
+      "native_closed_receipt_sha256": "5540540787a053e7f6e2de9115069f8c878ce4c62b35338984b53a7be754d224",
+      "native_receipt_mtime_utc": "2026-12-10T07:14:04.928500+00:00",
+      "native_stop_reason": "vram_free_mib below 400 or unavailable",
+      "postflight_written": false,
+      "returned_result_written": false
+    }
+  ],
+  "assessment": "The latest identified owned native Job had exited before the three NVIDIA events and reboot. The debugger names a network TAP driver for the watchdog stack. Record proximity does not establish a common cause.",
+  "next_scope": "One fresh existing-weight CPU-only greeting with the exact reviewed event history. GPU recovery is separate."
+}

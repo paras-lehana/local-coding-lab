@@ -6,7 +6,11 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
-| 2026-12-10 | Active run order, December research and rankings | 44 of 58 observed checkpoints and 1,477 configurations. Continue with the guarded CPU queue, exact editor source/edit checks and independent engine and precision comparisons. | [Current status and run order](2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md) |
+| 2026-12-10 | Active run order, December research and rankings | 48 of 58 observed checkpoints and 1,501 configurations. Current work covers post-restart CPU qualification, unfinished frozen code and editor checks, and portable Inkling Mini. | [Current status and run order](2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md) |
+| 2026-12-10 | Magistral Small 1.2 UD-IQ2_XXS M40 | Exact greeting and incorrect translated Hindi path. Native cap 128 on the closed CPU Job. | [Model record](../model-research/2026-12-10/magistral-small12-iq2.md) |
+| 2026-12-10 | Mistral Small 3.2 UD-IQ2_XXS M39 | Both exact literals passed. The default system prompt contributes most of the delay. | [Model record](../model-research/2026-12-10/mistral-small32-iq2.md) |
+| 2026-12-10 | Sarvam-M IQ2_XS M24 | Thinking off passed both raw literals. The publisher suffix recovered both thinking-on replies. | [Model record](../model-research/2026-12-10/sarvam-m.md) |
+| 2026-12-10 | Param2 Q2_K M25 | Added an explicit system and separate publisher-sampler control. The sampled Hindi thinking-on request was exact. | [Model record](../model-research/2026-12-10/param2-17b-low-bit.md) |
 | 2026-12-10 | Qwen3-14B IQ3_XXS M33 | 44th observed checkpoint. Exact greeting in 7.22 s off and 238.31 s with cap 256. Exact Hindi off. Thinking-on Hindi stopped at the RAM floor. | [Model record](../model-research/2026-12-10/qwen3-14b-iq3-xxs.md) |
 | 2026-12-10 | BharatGen Param-1-7B base Q2_K M58 | 43rd observed checkpoint. Natural dialogue completion in 0.531 s. Wrong addition semantics and Hindi path. 120 MiB f16 CPU KV. | [Model record](../model-research/2026-12-10/param1-7b-base-q2.md) |
 | 2026-12-10 | Devstral Small 1.1 2507 IQ2_XXS M38 | 42nd observed checkpoint. Exact greeting and Hindi path with 320 MiB CPU f16 KV. The built-in system prompt dominates the measured literal requests. | [Model record](../model-research/2026-12-10/devstral-small-2507-iq2.md) |

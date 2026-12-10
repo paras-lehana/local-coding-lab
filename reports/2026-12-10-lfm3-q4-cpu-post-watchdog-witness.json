@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-10",
+  "scope": "First post-0x133, unchanged exact LFM3 Q4 greeting on qualified CPU runtime",
+  "artifact_sha256": "3793e1e6e2266919d6e015287221b41100175a98eddaba92e111aed3b05c93c4",
+  "native_args": [
+    "llama-server.exe",
+    "--model",
+    "LFM3-1.7B-Q4_K_M.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-lfm3-17b-q4-cpu2k",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "2048",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "incident_report_sha256": "b14fd23ac42558aec19a9943812249492dcb832178b0c166af73c73c5bf722b5",
+  "native_receipt_sha256": "303f9dc68576da27f7448278993a80f0d217804d072b40c38f0d9cd420aa7996",
+  "native_cpu_module_inventory_sha256": "268d943e151659a039ceaa1d31e962b8282557ea383211c2ee2b05ee3257f78a",
+  "unchanged_full_provider_history_sha256": "324eca046f292bfb54f57ff29162353fa0a3d2b0c41986ba99ba9191323b9ad8",
+  "full_provider_records": 72,
+  "retained_stopping_records": 25,
+  "command_sha256": "ef57a11f53d9b60efcfd9f1c83fa50238e3eebb11ccd0aa90b177537c2f289ae",
+  "owned_cleanup_complete": true,
+  "memory": {
+    "ram_free_gib": {
+      "min": 5.252326965332031,
+      "max": 6.961528778076172
+    },
+    "commit_available_gib": {
+      "min": 26.23438262939453,
+      "max": 27.07061004638672
+    },
+    "process_working_set_gib": {
+      "min": 0.001850128173828125,
+      "max": 1.1561737060546875
+    },
+    "process_private_gib": {
+      "min": 0.0003662109375,
+      "max": 0.17980194091796875
+    }
+  },
+  "result": {
+    "cases": {
+      "greeting-off": {
+        "finish": "stop",
+        "exact": true,
+        "wall_seconds": 0.625,
+        "usage": {
+          "completion_tokens": 3,
+          "prompt_tokens": 20,
+          "total_tokens": 23,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      }
+    },
+    "ready_seconds": 7.21900000000096,
+    "owned_job_empty": true,
+    "owned_process_exited": true,
+    "stop_reason": "param1-cpu-short-worker-finished",
+    "cleanup_errors": []
+  }
+}

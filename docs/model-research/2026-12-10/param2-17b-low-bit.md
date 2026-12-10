@@ -1,6 +1,6 @@
 # BharatGen Param2-17B-A2.4B-Thinking
 
-Two follow-up Jobs are queued with the same Q2_K, seed, 4K native command and four prompts. The first adds the publisher's example system message. The second keeps that message and changes to the example temperature **0.7**, top-k **50** and top-p **0.9**. Each preserves the 512-token total output ceiling. [Publisher inference recipe](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking#-model-inference)
+The two follow-up Jobs used the same Q2_K, seed, 4K native command and four prompts. The first added the publisher's example system message and kept greedy sampling. The second kept that message and changed to temperature **0.7**, top-k **50** and top-p **0.9**. Both retained the 512-token total output ceiling. [Publisher inference recipe](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking#-model-inference)
 
 Q2_K is the 45th distinct checkpoint with a local response. All four first-pass English and Hindi literal checks failed. The short screen measures this conversion and runtime with deterministic sampling. It leaves the publisher's native-precision quality, code and more realistic multilingual tasks open.
 
@@ -25,7 +25,16 @@ The native renders differ by six tokens for both tasks when `enable_thinking` ch
 
 ## Next controls
 
-1. Compare the pinned upstream and GGUF prompts, including the system message, thought marker and EOS IDs, with the serialized local request. The publisher shows the same chat delimiters and a system-plus-user example. Test the unchanged greeting and Hindi prompts with an explicit system message, the publisher's sampled example and the same deterministic control. Score literal matches on the raw final and preserve any post-parse result separately. [Publisher inference examples](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking#-model-inference) · [Publisher Jinja](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking/blob/main/chat_template.jinja)
+| Paired request | User only, greedy | Explicit system, greedy | Explicit system, publisher sampler |
+|---|---|---|---|
+| English off | 43.78 s, length, wrong | 34.50 s, length, wrong | 63.81 s, length, wrong |
+| English on | 3.99 s, stopped, wrong | 15.23 s, stopped, wrong | 16.14 s, stopped, wrong |
+| Hindi off | 38.45 s, length, wrong | 6.36 s, stopped, wrong | 40.42 s, length, wrong |
+| Hindi on | 34.11 s, length, wrong | 21.58 s, stopped, wrong | **20.69 s, stopped, exact** |
+
+With explicit system text, both thinking-on prompts produced separate reasoning in both sampling arms. The original user-only requests produced none. Native memory stayed at **168 MiB** of f16 K/V and **3.50 GiB** peak working set. The publisher sampler improved the raw score to **1/4** for seed 73 and tended to use more output in the other cases. A single literal gain is too small to rank the higher-sampling profile for coding. [Exact matched results](../../../reports/2026-12-10-param2-q2-explicit-system-sampler.json)
+
+1. Confirm the one matching Hindi result across held-out inputs and seeds, with the same system-plus-user shape and separate raw and parsed grades. [Publisher inference examples](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking#-model-inference)
 2. Repeat with the same converter's pinned Q3_K_M if the matched cases and storage fit. Use four-language preserved-identifier tasks and the six-file fact/citation benchmark to check whether improvements transfer. A higher-precision artifact by a different converter adds a conversion variable. [Exact Q3 and Q4 alternatives](indic-compact-and-document-alternatives.md)
 3. Keep occupied context, TypeScript/SQLite, tool correctness, saved VS Code edit, held-out seeds and retirement review open. The current result establishes a local response and a failed qualification for routine exact instructions.
 
