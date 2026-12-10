@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December.** Verified the completed Granite replies against their frozen prompts and pinned the unchanged SQL reply and Python fence for isolated review. Rehearsed the Mistral router change with the complete initial packet and exact runtime command. Verified the passive available-RAM samples immediately around the owned backend exit. [Coding evidence](../reports/2026-12-11-granite-h-small-iq2-cpu4k-coding-delivery.json) [Memory observation](../reports/2026-12-11-granite-passive-ram-release.json)
+
 **11 December.** Verified Mistral's finished one-turn response against the exact original tool-enabled request and frozen grader. Preserved the failed final format without awarding numeric source scores. Verified six publisher archive removals, observed the owned RAM handoff and adopted the four completed ledger rows. The exact Qwen3-32B first-run controller now waits for Inkling's completed review. [Mistral](../reports/2026-12-11-mistral-small32-iq2-cpu4k-linked-files.json) [Archive](../reports/2026-12-11-editor-cuda-archive-recovery-verified.json) [Sealed coverage](../reports/2026-12-11-experiment-tables-matched-file-thinking-v1/index.md)
 
 **11 December.** Bound Inkling's first frozen executable questions to its exact previously observed 4K and minimal-effort settings. Rechecked both immutable restore endpoints and measured the difference between the current disk reserve and a proposed one-file transfer scope. [Conditional storage and restoration record](../reports/2026-12-11-inkling-qwen32-scoped-storage-route.json)

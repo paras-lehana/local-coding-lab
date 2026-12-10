@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-11",
+  "identity": "ibm-granite/granite-4.0-h-small",
+  "artifact": {
+    "filename": "ibm-granite_granite-4.0-h-small-IQ2_XXS.gguf",
+    "bytes": 8147200640,
+    "sha256": "f4a0ade9dd13f220416aa3ce34749d7d8538de68c73aa7fdca35128b9acc0fa8",
+    "url": "https://huggingface.co/bartowski/ibm-granite_granite-4.0-h-small-GGUF/resolve/03d2ac577ddf67e3ab67086eb7525eb418d8a31d/ibm-granite_granite-4.0-h-small-IQ2_XXS.gguf",
+    "revision": "03d2ac577ddf67e3ab67086eb7525eb418d8a31d"
+  },
+  "owned_native_receipt_sha256": "b1eeb49cdf48536e02d4b880878969cfaa50d17be670090cb5a4bf4d93fce80d",
+  "collector_result_sha256": "63e67a4bcbbb38fb9dfc01753a2b60164c11002999957862f5f29e7022077d4e",
+  "windows_event_history_sha256": "324eca046f292bfb54f57ff29162353fa0a3d2b0c41986ba99ba9191323b9ad8",
+  "scope": "Closed original SQLite and Python coding responses, manual source/format review",
+  "frozen_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "source_review_sha256": "6d6ec161c650c0a804a24913a2ec3e2373b25326ad455ebad12ba6ef5658244b",
+  "memory": {
+    "peak_working_set_gib": 4.000019073486328,
+    "min_available_ram_gib": 5.987506866455078
+  },
+  "cases": {
+    "sql_islands": {
+      "native_disposition": "complete",
+      "request_sha256": "995d792f35774dd67ce93fb16b753a23f3ef0bfcac7641df2db01fc4492514b1",
+      "original_case_receipt_sha256": "70f239a6c44d58eb133ee82f733663a0fb8c2733e4c20c9638d7e33fc585622b",
+      "input_tokens": 117,
+      "response_sha256": "ac12e90fff03b3f87f7fd0467d637d5d4446f36a08436b60c47eff3c601c72dd",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 419,
+        "prompt_tokens": 117,
+        "total_tokens": 536,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "wall_seconds": 198.875,
+        "finish_reason": "stop",
+        "first_event_seconds": 18.39100000000326,
+        "first_content_seconds": 18.39100000000326,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 117,
+        "prompt_ms": 18332.076,
+        "prompt_per_token_ms": 156.68441025641027,
+        "prompt_per_second": 6.382255888531119,
+        "predicted_n": 419,
+        "predicted_ms": 180497.847,
+        "predicted_per_token_ms": 431.8130311004785,
+        "predicted_per_second": 2.3158170966992198
+      },
+      "visible_reply_sha256": "66e35849c6c3d067e940c303c5117a17c21d43c2cc4e77402f526e4345afcde4",
+      "visible_characters": 1764,
+      "markdown_fence_delimiters": 0,
+      "source_only_format": false,
+      "review": {
+        "observation": "The unchanged reply includes prose on both sides of the SELECT. In the query, sorting and LIMIT 1 do not implement the required interval-union behavior.",
+        "selection": {
+          "kind": "whole-answer"
+        },
+        "source_sha256": "66e35849c6c3d067e940c303c5117a17c21d43c2cc4e77402f526e4345afcde4",
+        "eligible_for_isolated_grading": true
+      },
+      "isolated_behavior_grade": null
+    },
+    "ttl_lru": {
+      "native_disposition": "complete",
+      "request_sha256": "3b21ff7fe4830e1fb8f5437ff67255a90573c35bbb2f6b2821cb66096cfd1b15",
+      "original_case_receipt_sha256": "8a2feee46c7025c266704e9c0a3fab31abd0597e62f3ce6db49091de387230f6",
+      "input_tokens": 171,
+      "response_sha256": "67258d643017f519f00b63e60c7ea4d12e04426c23e8fdd627873cbae86be251",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 603,
+        "prompt_tokens": 171,
+        "total_tokens": 774,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "wall_seconds": 294.95300000000134,
+        "finish_reason": "stop",
+        "first_event_seconds": 26.109000000004016,
+        "first_content_seconds": 26.109000000004016,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 171,
+        "prompt_ms": 26033.81,
+        "prompt_per_token_ms": 152.24450292397663,
+        "prompt_per_second": 6.568381654471628,
+        "predicted_n": 603,
+        "predicted_ms": 268837.87,
+        "predicted_per_token_ms": 446.5745348837209,
+        "predicted_per_second": 2.239267853148814
+      },
+      "visible_reply_sha256": "0829ef563707c9538164194225e5ccfe3bf2bbf3057aa5e73a4f79008ecee2c5",
+      "visible_characters": 2721,
+      "markdown_fence_delimiters": 2,
+      "source_only_format": false,
+      "review": {
+        "observation": "The unchanged Python fence parses. It rejects positive fractional TTL values, uses expiry order as its eviction key, never promotes a hit, and treats a timestamp equal to expiry as live.",
+        "selection": {
+          "kind": "fence",
+          "index": 0
+        },
+        "source_sha256": "ad7d5e693f3b9a11ddf804944b14be4e775935eeb08e396fb8d4bf729702a573",
+        "eligible_for_isolated_grading": true
+      },
+      "isolated_behavior_grade": null
+    }
+  }
+}

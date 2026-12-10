@@ -1,5 +1,7 @@
 # IBM Granite 4.0 H-Small IQ2_XXS
 
+**11 December.** The closed 4K coding run returned its SQLite query in **198.88 s** and Python TTL/LRU in **294.95 s**. Both failed the raw source-only requirement. The Python fence parses, but the implementation rejects fractional TTL, evicts by expiry, does not promote cache hits and returns expired values at the boundary. The SQL reply surrounds the query with prose and uses limits that drop intervals. Both original replies are hash-pinned for isolated grading. [Coding delivery and exact review](../../../reports/2026-12-11-granite-h-small-iq2-cpu4k-coding-delivery.json)
+
 **11 December.** The 4K CPU file workflow returned strict JSON in **232.11 s** after reading only **1/6** exact sources. It scored **2/9 facts and 0/8 grounded citations**, failed the answer schema and overstated its read inventory. The first and only returned file was `AGENTS.md`. The **752-token** final request, 64 MiB f16 attention cache, 147.48 MiB recurrent state and **5.86 GiB** minimum available host RAM are independently recorded. The scheduled two-task code screen uses the same 4K launch and the frozen SQLite and Python TTL/LRU prompts at the original 1,200-second per-prompt allowance. Review any completed original source before isolated execution. [Exact delivery and grades](../../../reports/2026-12-11-granite-h-small-iq2-cpu4k-linked-files.json)
 
 Granite H-Small is the 51st trained checkpoint with a locally observed response. The first 2K CPU use is a short qualification of a recurrent hybrid. It establishes actual timing, literal handling and cache allocation. Linked instructions, executable code and longer retention still need their own trials. [Native result and commands](../../../reports/2026-12-11-granite-h-small-iq2-cpu2k-qualification.json)
@@ -17,14 +19,14 @@ The second result matters for repos where exact identifier and path bytes must s
 
 ## Context and next checks
 
-The loaded CPU runtime measured **32.00 MiB** of attention K/V and **147.48 MiB** of recurrent F32 state for one slot. The four attention layers each have eight K/V heads with 128-wide K and V. That implies about **16 KiB per token** for f16 attention across those layers. This projects **64 MiB at 4K**, **128 MiB at 8K** and **512 MiB at 32K** if the same allocator layout is retained. The recurrent state amount above is measured at 2K only. Confirm it at each larger slot, including snapshots where enabled. IBM's pinned configuration specifies 128K positions. The converter's longer advertised setting has no local retention score. [Architecture pins and comparative plan](../2026-12-10/context-architecture-backfills.md)
+The loaded CPU runtime measured **32.00 MiB** of attention K/V and **147.48 MiB** of recurrent F32 state for one slot. The four attention layers each have eight K/V heads with 128-wide K and V. That implies about **16 KiB per token** for f16 attention across those layers. This projects **64 MiB at 4K**, **128 MiB at 8K** and **512 MiB at 32K** if the same allocator layout is retained. The same recurrent state size was measured at 2K and 4K. Confirm it at higher slots, including snapshots where enabled. IBM's pinned configuration specifies 128K positions. The converter's longer advertised setting has no local retention score. [Architecture pins and comparative plan](../2026-12-10/context-architecture-backfills.md)
 
 | Checklist | Current disposition |
 |---|---|
 | Identity and reproducibility | Exact publisher/quantizer pins, verified weights, CPU settings, RAM/commit and closed Job receipt recorded. |
 | Native responses | Both requests finished. Exact greeting passed and exact Hindi filename failed. |
 | Instructions and file references | 4K received only AGENTS.md and scored 2/9 facts and 0/8 grounded citations. Omission and changed-rule reads remain open. |
-| Executable coding | The frozen SQLite and TTL/LRU cases are queued. Isolated grades and an actual editor edit remain open. |
+| Executable coding | Both frozen answers finished and failed source-only format. Isolated behavior grades and an actual editor edit are pending. |
 | Cache and long context | 2K and 4K f16 allocation measured. Repeat and edited histories at larger occupied context, alternate KV and the omission test remain pending. |
 | Precision, seeds and specializations | The IQ2_XXS baseline is measured. The publisher Q4_K_M remains a separate precision arm. Additional sampling, held-out work and literal fidelity remain pending. |
 | Model disposition | Retain the verified weight for file and code tests. The current short replies establish an observed identity and no overall coding rank. |

@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-11",
+  "scope": "Passive available-RAM samples around the clean exit of the owned Granite CPU Job",
+  "last_sample_with_job": {
+    "time": 1796939003.0507827,
+    "available_physical_bytes": 6938308608,
+    "owned_backend_present": true,
+    "process_working_set_gib": 4.0000152587890625,
+    "process_private_gib": 0.4024658203125,
+    "process_page_fault_count": 123266924,
+    "process_peak_working_set_gib": 4.000038146972656
+  },
+  "first_sample_without_job": {
+    "time": 1796939004.55226,
+    "available_physical_bytes": 11259559936,
+    "owned_backend_present": false
+  },
+  "follow_up_sample": {
+    "time": 1796939012.0575461,
+    "available_physical_bytes": 11225747456,
+    "owned_backend_present": false
+  },
+  "sample_gap_seconds": 1.5014772415161133,
+  "observed_available_ram_gain_bytes": 4321251328,
+  "observed_available_ram_gain_gib": 4.024478912353516,
+  "live_samples": 77,
+  "post_exit_samples": 6,
+  "private_sampling_log_sha256": "068149c7099f2d470c9bdc3ced242f906f3a17d8cb504111a2fe4462bb71622f",
+  "owned_exit_receipt_sha256": "b1eeb49cdf48536e02d4b880878969cfaa50d17be670090cb5a4bf4d93fce80d",
+  "limitation": "Available RAM is a system-wide counter. The successful process exit releases its working set and commit; other desktop activity was not controlled."
+}
