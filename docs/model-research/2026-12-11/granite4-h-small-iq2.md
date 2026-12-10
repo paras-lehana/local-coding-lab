@@ -1,5 +1,7 @@
 # IBM Granite 4.0 H-Small IQ2_XXS
 
+**11 December.** The 4K CPU file workflow returned strict JSON in **232.11 s** after reading only **1/6** exact sources. It scored **2/9 facts and 0/8 grounded citations**, failed the answer schema and overstated its read inventory. The first and only returned file was `AGENTS.md`. The **752-token** final request, 64 MiB f16 attention cache, 147.48 MiB recurrent state and **5.86 GiB** minimum available host RAM are independently recorded. The scheduled two-task code screen uses the same 4K launch and the frozen SQLite and Python TTL/LRU prompts at the original 1,200-second per-prompt allowance. Review any completed original source before isolated execution. [Exact delivery and grades](../../../reports/2026-12-11-granite-h-small-iq2-cpu4k-linked-files.json)
+
 Granite H-Small is the 51st trained checkpoint with a locally observed response. The first 2K CPU use is a short qualification of a recurrent hybrid. It establishes actual timing, literal handling and cache allocation. Linked instructions, executable code and longer retention still need their own trials. [Native result and commands](../../../reports/2026-12-11-granite-h-small-iq2-cpu2k-qualification.json)
 
 ## Artifact and configuration
@@ -21,8 +23,8 @@ The loaded CPU runtime measured **32.00 MiB** of attention K/V and **147.48 MiB*
 |---|---|
 | Identity and reproducibility | Exact publisher/quantizer pins, verified weights, CPU settings, RAM/commit and closed Job receipt recorded. |
 | Native responses | Both requests finished. Exact greeting passed and exact Hindi filename failed. |
-| Instructions and file references | Offline serialization checked. The actual 4K six-file comparison is queued after the current editor, Bolt and Qwen3 work. It grades successful reads, correct facts and grounded citations. |
-| Executable coding | Pending the common code suite, isolated grades and actual editor edit. |
-| Cache and long context | One 2K f16 allocation measured. Repeat and edited histories at larger occupied context, alternate KV and the omission test remain pending. |
+| Instructions and file references | 4K received only AGENTS.md and scored 2/9 facts and 0/8 grounded citations. Omission and changed-rule reads remain open. |
+| Executable coding | The frozen SQLite and TTL/LRU cases are queued. Isolated grades and an actual editor edit remain open. |
+| Cache and long context | 2K and 4K f16 allocation measured. Repeat and edited histories at larger occupied context, alternate KV and the omission test remain pending. |
 | Precision, seeds and specializations | The IQ2_XXS baseline is measured. The publisher Q4_K_M remains a separate precision arm. Additional sampling, held-out work and literal fidelity remain pending. |
 | Model disposition | Retain the verified weight for file and code tests. The current short replies establish an observed identity and no overall coding rank. |

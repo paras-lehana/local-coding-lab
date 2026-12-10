@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-11",
+  "scope": "Owned 8K CPU Continue editor workbench; exact picker URI and semantic composer guard",
+  "status": "pre-submit-semantic-guard-stop",
+  "bound_evidence": {
+    "previous_native_receipt_sha256": "54ce2b9467ac8d82dd924e1934e65c94b8b58bf2fdececf643b13e34a1c9af1d",
+    "submit_log_sha256": "9bf905a95bbf20f4ad838dfc82d1dd1f454bda674dbd3148d29dbf92449b2d4d",
+    "exact_picker_uri_receipt_sha256": "fc1a68fb433b2c29b523323353fab67c89f812ad38440fa2ee09a328d1f3eee5",
+    "extension_bundle_sha256": "2e0ae39fdebc196b59f426e3a1d6bbb55dafee13b50289ae6626a3512dcef6e7",
+    "archived_model_request_count": 0
+  },
+  "first_selected_path": "src/config_loader.py",
+  "verified_ready_receipt_sha256": "0f2c501a4b63a204d4334fcfde21ec5435839b6ba4c28921014966a5e647c8e8",
+  "native_result_sha256": "e2e5f97ee1d88378c036e39f64a65a1aaa435ae0019cb1ef522b84fb38590b7f",
+  "editor_close_receipt_sha256": "6874b618fc9b531511a106c0348a46cfeb96310f051238a2e18bdafa229a4985",
+  "all_fixture_file_hashes_unchanged": true,
+  "fixture_files_checked": 10,
+  "sent_model_request": false,
+  "saved_edit": false,
+  "changed_rule_reread": false,
+  "static_finding": "The exact Continue bundle awaits context/getContextItems and isItemTooBig before inserting a selected file mention.",
+  "interpretation": "The immediate editor read can race the asynchronous insertion. The earlier stop did not capture the composer document, so the race is a testable explanation.",
+  "next_cost_control": "Wait up to 10 seconds for each exact URI and the requested prompt in the owned editor document, archive the last document for any failure, then verify the exact bytes arriving at the local server.",
+  "verified_native_alias": "lab-qwen4-35b-q4km-cpu-8k",
+  "verified_native_slot_tokens": 8192,
+  "native_ready_seconds": 5.781999999999243
+}

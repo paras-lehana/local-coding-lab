@@ -42,6 +42,8 @@ For instruction-heavy coding, the working lead is Qwen4 high capped at 512, with
 
 ## Done and pending
 
+**Later 11 December.** Granite's 4K source run closed with **1/6** verified files, **2/9 facts** and **0/8 grounded citations**. Qwen4's isolated workbench stopped before sending a request. Continue's installed bundle waits for two asynchronous checks after picking a file, so the next attempt waits for the exact document and records it before submission. Mistral Small's first native source probe has started. After it closes, the queue verifies older VS Code and CUDA package copies, prepares the evidence table, runs Granite's frozen SQLite/Python screen and retries the Qwen4 saved edit. [Granite](../../../reports/2026-12-11-granite-h-small-iq2-cpu4k-linked-files.json) [Editor stop](../../../reports/2026-12-11-qwen4-semantic-mention-submit-stop.json) [Archive preflight](../../../reports/2026-12-11-pinned-editor-cuda-archive-preflight.json)
+
 | Work | State and next evidence |
 |---|---|
 | Checklist and configuration coverage | **51/58** distinct trained checkpoints have a native reply. **Seven** still await their first. All 58 expanded checklists have open items. The sealed tables have **1,566 configurations and 1,418 attempts**. [Roster](../../../catalog/candidate-roster-50.json) · [Sealed configuration matrix](../../../reports/2026-12-11-experiment-tables-resident-files-and-hybrid-v1/index.md) |

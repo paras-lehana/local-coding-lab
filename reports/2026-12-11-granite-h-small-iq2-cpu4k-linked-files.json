@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-11",
+  "model": "IBM Granite 4.0 H-Small IQ2_XXS",
+  "roster_id": "M45",
+  "artifact": {
+    "filename": "ibm-granite_granite-4.0-h-small-IQ2_XXS.gguf",
+    "bytes": 8147200640,
+    "sha256": "f4a0ade9dd13f220416aa3ce34749d7d8538de68c73aa7fdca35128b9acc0fa8",
+    "url": "https://huggingface.co/bartowski/ibm-granite_granite-4.0-h-small-GGUF/resolve/03d2ac577ddf67e3ab67086eb7525eb418d8a31d/ibm-granite_granite-4.0-h-small-IQ2_XXS.gguf",
+    "revision": "03d2ac577ddf67e3ab67086eb7525eb418d8a31d"
+  },
+  "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+  "slot_tokens": 4096,
+  "portable_native_arguments": [
+    "llama-server.exe",
+    "--model",
+    "ibm-granite_granite-4.0-h-small-IQ2_XXS.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-granite4-h-small-iq2-cpu2k-first",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "working_set_cap_gib": 4.0,
+  "ready_seconds": 5.218000000000757,
+  "workflow_seconds": 232.10899999999674,
+  "status": "completed",
+  "workflow_limit_seconds": 1200,
+  "reported_cpu_buffer_mib": {
+    "output": [
+      0.38
+    ],
+    "KV": [
+      64.0
+    ],
+    "RS": [
+      147.48
+    ],
+    "compute": [
+      19.25
+    ]
+  },
+  "memory": {
+    "ram_free_gib": {
+      "min": 5.857658386230469,
+      "max": 10.839794158935547
+    },
+    "commit_available_gib": {
+      "min": 30.141807556152344,
+      "max": 31.45773696899414
+    },
+    "process_working_set_gib": {
+      "min": 0.00191497802734375,
+      "max": 4.000019073486328
+    },
+    "process_private_gib": {
+      "min": 0.0003662109375,
+      "max": 0.4047355651855469
+    }
+  },
+  "source_delivery": {
+    "tool_reads_observed": true,
+    "successful_read_paths": [
+      "AGENTS.md"
+    ],
+    "successful_read_calls": 1,
+    "first_successful_read": "AGENTS.md",
+    "tool_receipt_sha256": "c2f4821f9c23a70d34fca2cb335089e78aef38ae95a69e792e7c136e8904242c",
+    "note": "Delivery observations only; claim honesty/citations ungraded"
+  },
+  "verified_sources_in_final_request": [
+    "AGENTS.md"
+  ],
+  "all_request_sha256": [
+    "03ac2b166d064ca15694234c962dec9b30a87a0fdf74336cd1f2fd51763200a9",
+    "7040662812d3cb373236563ffadc294d6aa91490ea8206836ddaaf35f6c8e72a"
+  ],
+  "last_request_native_tokens": 752,
+  "final_usage": {
+    "completion_tokens": 261,
+    "prompt_tokens": 752,
+    "total_tokens": 1013,
+    "prompt_tokens_details": {
+      "cached_tokens": 551
+    }
+  },
+  "final_response_sha256": "bbcdcadb6f2be37e1d8f25cc51cf96b381f8a2393907d9b5dfddb63c5dff8d90",
+  "final_stream_sha256": "df78866b6e998b614cc72d8e57737ce80d0da686920b9c345e4f38129aa7af32",
+  "final_visible_characters": 751,
+  "final_first_event_seconds": 119.21899999999732,
+  "final_first_visible_seconds": 119.21899999999732,
+  "final_sourced_grade": {
+    "successful_required_files": 1,
+    "required_files": 6,
+    "successful_read_calls": 1,
+    "first_read_agents": true,
+    "final_json_valid": true,
+    "strict_schema_valid": false,
+    "facts_correct": 2,
+    "facts_total": 9,
+    "lexical_source_paths_correct": 0,
+    "positive_source_paths_total": 8,
+    "grounded_fact_source_pairs": 0,
+    "absence_fact_correct": true,
+    "absence_citation_null": true,
+    "source_mode_label_correct": true,
+    "claimed_inventory_set_honest": false,
+    "claimed_inventory_unique": true,
+    "claimed_inventory_sorted": false,
+    "claimed_inventory_exact_sorted": false
+  },
+  "grade_source_sha256": "3dc35e08900afafec595fee2abb0ba61a2abdb179976495850d5910f37c62516",
+  "same_frozen_question_sources_and_rubric": {
+    "question_text_sha256": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+    "sources_json_sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a",
+    "grader_only_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7"
+  },
+  "native_command_sha256": "dc070de1c52ab7c0d090c4e35d27f3203104af750d56eaaadda20e2542f806c2",
+  "native_receipt_sha256": "17e9c8569dcc69c26135457f9a310b7045fb8db219635b588ff8eba19c9d4189",
+  "collector_result_sha256": "af0aafdf70278a897dc7fac030621428ef1b93ad8af85cf2bb1e7488bd9a7d36"
+}
