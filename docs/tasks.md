@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · seal previously reported isolated coding outcomes.** Verified source and sandbox receipt hashes for DeepSeek's SQLite and TypeScript outputs and Qwen4's two capped JavaScript tasks. The ledger records 0/20, 6/26, 8/8 for merge and an unavailable frozen pool score separately. These are grade rows based on earlier replies. [Sealed tables](../reports/2026-12-11-experiment-tables-confined-coding-backfill-v1/index.md)
+
 **11 December · recover 196.8 MB from old editor caches.** Verified normal closure for each selected lab editor profile. Removed only 12 compiled JavaScript cache files. Preserved the installed runtimes, model files and experiment evidence. [Measured storage receipt](../reports/2026-12-11-reclaim-closed-editor-js-cache.json)
 
 **11 December · Mistral Small short-system comparison.** At the same **1.5 GiB** resident ceiling and **320 MiB f16 CPU KV**, adding the concise system message kept both replies exact. Greeting input fell from **565 to 21 tokens** and latency from **116.42 to 21.84 s**. Hindi input fell from **586 to 42 tokens** and latency from **137.86 to 45.19 s**. These short prompts establish template overhead on a second model. Coding and linked-file quality remain open. [Matched Mistral evidence](../reports/2026-12-10-mistral-m39-cpu2k-1p5-system-pair.json)

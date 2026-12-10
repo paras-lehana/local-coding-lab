@@ -1,6 +1,8 @@
 # Experiment coverage index
 
-**11 December · current campaign ledger.** The **1,544 configurations and 1,396 sealed attempts** include two exact short-system replies from Mistral Small. Both rows bind the explicit system-message digest and retain the older matched default arms. All 1,394 prior seals are intact. [Tables and CSVs](../reports/2026-12-11-experiment-tables-m39-system-pair-v1/index.md) · [Manifest](../reports/2026-12-11-experiment-tables-m39-system-pair-v1/manifest.json)
+**11 December · current campaign ledger.** The **1,548 configurations and 1,400 sealed attempts** include four confined coding outcomes linked to exact existing replies. A new column records per-task passed and total checks on unchanged source. An outcome without a usable grade has no score. All 1,396 prior seals remain intact. [Tables and CSVs](../reports/2026-12-11-experiment-tables-confined-coding-backfill-v1/index.md) · [Manifest](../reports/2026-12-11-experiment-tables-confined-coding-backfill-v1/manifest.json)
+
+**11 December · Mistral Small concise-system results.** The **1,544 configurations and 1,396 sealed attempts** include two exact short-system replies from Mistral Small. Both rows bind the explicit system-message digest and retain the older matched default arms. All 1,394 prior seals are intact. [Tables and CSVs](../reports/2026-12-11-experiment-tables-m39-system-pair-v1/index.md) · [Manifest](../reports/2026-12-11-experiment-tables-m39-system-pair-v1/manifest.json)
 
 **11 December · closed Devstral six-file trial.** The **1,542 configurations and 1,394 sealed attempts** include the compact Devstral file workflow. Its 20-minute deadline and six exact tool returns are recorded separately from its ungraded partial answer. All 1,393 older seals remain intact. [Tables and CSVs](../reports/2026-12-11-experiment-tables-devstral-compact-files-v1/index.md) · [Manifest](../reports/2026-12-11-experiment-tables-devstral-compact-files-v1/manifest.json)
 
