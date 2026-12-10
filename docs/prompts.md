@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · check reversible storage options during the compact comparison.** Used prior editor ownership and clean-close receipts to identify exact disposable cache files. Recorded physical free space before and after so the next model transfer can use the measured budget. [Storage receipt](../reports/2026-12-11-reclaim-closed-editor-js-cache.json)
+
 **10 December · verify the system prompt as a separate control.** Compared the frozen READY and Hindi path prompts with the embedded default and `You are a coding assistant.` at a matched 2K CPU profile. Verified the rendered token counts, exact replies and identical native arguments. [Matched case data](../reports/2026-12-10-devstral-iq2-cpu-1p5-pair.json)
 
 **10 December · continue the compact native queue and verify checklist coverage.** Checked the live TypeScript Job and wired review of its exact original response into the existing isolated TypeScript evaluator. Reconciled the tracked model checklists with the sealed file, residency and code evidence. Forty-five distinct response reports verify the 50 observed checkpoints. [Checklist evidence](../catalog/candidate-roster-50.json) · [Current report protocol](model-reporting.md)
