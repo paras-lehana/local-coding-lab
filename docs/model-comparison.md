@@ -1,6 +1,6 @@
 # Current model comparison
 
-**10 December · multi-turn prefix reuse.** At 6,236 actual input tokens, Qwen4's first two-checkpoint run returned the same 7/7 facts and 6/6 source mappings twice. A repeat reused 6,232 input tokens and cut the reply from **852.66 to 117.94 s**. The older snapshots were evicted to make room for the two near the end. The middle-change and omission cases are still active. [First matched pair](../reports/2026-12-10-qwen4-multiturn-6236-cp2-spacing8192-first-pair.json)
+**10 December · Qwen4 multi-turn reuse and fresh rules.** At 6,236 actual input tokens, a repeat reused 6,232 and cut the reply from **852.66 to 117.94 s**. A changed rule invalidated both saved checkpoints and took **931.14 s** after a full prefill. All three answers pass **7/7 facts and 6/6 source mappings**, including the new rule. Omission returned exact `UNKNOWN` in **30.38 s**. [Closed matched cohort](../reports/2026-12-10-qwen4-multiturn-6236-cp2-spacing8192-closed.json)
 
 **10 December · LFM3 frozen coding.** Thinking off delivered **3/12** normal finals. Multi-file omitted required imports, TypeScript accepted unsafe numeric inputs, and JavaScript offered two fenced merges with shallow aliases. The three matched thinking-on cases exhausted **3,072 tokens** with no visible result. The entire 8K CPU cohort stayed at about **1.23 GiB** peak working set and closed without a new monitored event. [All 15 results](../reports/2026-12-10-lfm3-q4-cpu8k-frozen-full12-and-thinking.json)
 
