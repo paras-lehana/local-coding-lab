@@ -1,6 +1,8 @@
 # Experiment coverage index
 
-**10 December · current campaign ledger.** **50 of 58** checkpoints have observed responses. The matrix holds **1,532 configurations, 1,384 sealed attempts, 129 groups and 345 columns** across 20 pages. Four rows cover high and xhigh literals, and one separates full Inkling file delivery from the deadline before a visible final. All 1,379 previous seals are intact. [Current pages and CSVs](../reports/2026-12-10-experiment-tables-inkling-effort-files-v1/index.md) · [Manifest](../reports/2026-12-10-experiment-tables-inkling-effort-files-v1/manifest.json)
+**10 December · current campaign ledger.** **50 of 58** checkpoints have observed responses. The matrix holds **1,533 configurations, 1,385 sealed attempts, 129 groups and 347 columns** across 20 pages. The added Flint run records 15 successful reads of six unique sources and the native rejection at 4,200 input tokens. The two new columns track repeated reads and input explicitly rejected by the context limit. All 1,384 prior seals are intact. [Current pages and CSVs](../reports/2026-12-10-experiment-tables-flint-context-rejection-v1/index.md) · [Manifest](../reports/2026-12-10-experiment-tables-flint-context-rejection-v1/manifest.json)
+
+**10 December · completed Inkling effort comparisons.** Four exact high and xhigh literal replies and the separate six-file deadline remain available in the previous table. [Earlier pages and CSVs](../reports/2026-12-10-experiment-tables-inkling-effort-files-v1/index.md)
 
 **10 December · initial Inkling and Flint qualification.** Four exact literal replies and eight capacity-only cases preserve the first 50 response-observed checkpoints. [Earlier configuration pages and CSVs](../reports/2026-12-10-experiment-tables-inkling-flint-first-v1/index.md)
 
