@@ -1193,7 +1193,7 @@
       "trained_checkpoint_id": "bharatgenai/Param2-17B-A2.4B-Thinking",
       "name": "Param2-17B-A2.4B-Thinking",
       "status": "not-tried",
-      "stage": "announced",
+      "stage": "artifact_verified",
       "source": {
         "repo": "bharatgenai/Param2-17B-A2.4B-Thinking",
         "revision": "a49618234cc317129db8c77778973d3b2bb0d6d1",
@@ -1217,11 +1217,11 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "medium-provenance-gated",
-      "runtime_gate": "bailingmoe2 mapping plausible; original code access and numerical fidelity not established",
-      "test_question": "Hindi/English reasoning and code with native32K sources and honest missing facts",
+      "runtime_gate": "Exact Q2_K fully verified. Initial CPU 4K native launch deferred at 8.17 GiB of available RAM. A smaller resident ceiling remains queued.",
+      "test_question": "Hindi and English reasoning, code and honest missing facts. Start at 4K and measure larger occupied context independently.",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
+        "artifact_identity": "Full local Q2_K SHA-256 verified; exact higher-precision sources retained.",
         "native_response": "not-tried",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
@@ -1233,8 +1233,19 @@
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": null,
-      "evidence_reference": null
+      "model_report": "docs/model-research/2026-12-10/indic-compact-and-document-alternatives.md",
+      "evidence_reference": "reports/2026-12-10-param2-q2-weight-verified-preload-capacity.json",
+      "staged_artifact": {
+        "repo": "arunmcops/Param2-17B-A2.4B-Thinking-GGUF",
+        "revision": "2245b8460a7956d2153815b7495880a804c1ae5a",
+        "files": [
+          {
+            "filename": "Param2-17B-A2.4B-Thinking-Q2_K.gguf",
+            "bytes": 6465181056,
+            "expected_sha256": "6bc7f17b2cc872ecceac62787651a9208efb76a54c0bc0f273733023d8dc1854"
+          }
+        ]
+      }
     },
     {
       "roster_id": "M26",

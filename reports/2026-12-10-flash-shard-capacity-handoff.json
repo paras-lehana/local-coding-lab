@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-10",
+  "scope": "Fresh read-only sizing of the next model rotations",
+  "e_drive_free_bytes": 16348360704,
+  "reserve_bytes": 13421772800,
+  "present_flash_shard_bytes": 28800138432,
+  "missing_flash_shard_bytes": 37623740192,
+  "full_restore_free_bytes": 79845651424,
+  "minimum_free_to_add_only_missing_shard_bytes": 51045512992,
+  "potential_free_after_exact_shard_rotation_bytes": 45148499136,
+  "potential_spendable_after_lfm3_q6_and_qad_bytes": 29249472352,
+  "priority_mistral_iq2_bytes": {
+    "M39": 6750916128,
+    "M40": 6750906560
+  },
+  "potential_spendable_after_lfm_and_both_mistral_bytes": 15747649664,
+  "required_operative_receipts": [
+    "All running staged jobs closed",
+    "No active deployment refers to the exact raw shard",
+    "Both pinned download endpoints currently return the expected ranges",
+    "Full installed shard SHA-256 verified in a fresh inactive scope",
+    "Only the exact physical shard within the pinned canonical model directory may be retired"
+  ],
+  "historical_shard_material": {
+    "report": "reports/2026-12-10-flash-q2-storage-rotation-scenarios.json",
+    "sha256": "882b75712646f211764ba77e186922d14a7409b90f3bcd2ab4bcb1e196c74e34"
+  },
+  "retirement_executed": false,
+  "full_sha256_rechecked_in_this_plan": false
+}

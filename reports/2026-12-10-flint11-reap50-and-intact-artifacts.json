@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-10",
+  "scope": "Current Flint 1.1 converter metadata and primary study review",
+  "publisher_listing": "https://huggingface.co/models?author=RecursiveSI&sort=created",
+  "named_flint_max_repository_observed": false,
+  "first_supported_app_model": "RecursiveSI/flint-v1.1",
+  "sources": [
+    {
+      "id": "unsloth/flint-v1.1-GGUF",
+      "commit": "3a53d35c54c9cc25c24d535df4d262e10ab04b33",
+      "created": "2026-12-02T13:51:21.000Z",
+      "cardData": {
+        "license": "apache-2.0",
+        "base_model": [
+          "RecursiveSI/flint-v1.1"
+        ],
+        "tags": [
+          "flint",
+          "unsloth"
+        ]
+      },
+      "files": [
+        {
+          "rfilename": "flint-v1.1-UD-IQ2_XXS.gguf",
+          "size": 11904874240,
+          "lfs": {
+            "sha256": "0c978b0e0bf711c5224cb3b25fa5c6acbc5ebd87f1a037359c2e3dd122aa00bd",
+            "size": 11904874240,
+            "pointerSize": 136
+          },
+          "download_min_free_bytes": 25326647040,
+          "url": "https://huggingface.co/unsloth/flint-v1.1-GGUF/resolve/3a53d35c54c9cc25c24d535df4d262e10ab04b33/flint-v1.1-UD-IQ2_XXS.gguf"
+        },
+        {
+          "rfilename": "flint-v1.1-UD-IQ3_XXS.gguf",
+          "size": 14584710912,
+          "lfs": {
+            "sha256": "ed3bd0d02b69dcb4a9bef0b5dc523ce29287c3ecf3797b2186761e576c34915d",
+            "size": 14584710912,
+            "pointerSize": 136
+          },
+          "download_min_free_bytes": 28006483712,
+          "url": "https://huggingface.co/unsloth/flint-v1.1-GGUF/resolve/3a53d35c54c9cc25c24d535df4d262e10ab04b33/flint-v1.1-UD-IQ3_XXS.gguf"
+        },
+        {
+          "rfilename": "flint-v1.1-UD-Q4_K_XL.gguf",
+          "size": 25105479424,
+          "lfs": {
+            "sha256": "22053cd4ac82aeb5b2cef4254e0d729635e0e9741796633788fbb9a06e577d59",
+            "size": 25105479424,
+            "pointerSize": 136
+          },
+          "download_min_free_bytes": 38527252224,
+          "url": "https://huggingface.co/unsloth/flint-v1.1-GGUF/resolve/3a53d35c54c9cc25c24d535df4d262e10ab04b33/flint-v1.1-UD-Q4_K_XL.gguf"
+        }
+      ]
+    },
+    {
+      "id": "ggml-org/Flint-v1.1-GGUF",
+      "commit": "1b02bc87634fcb7d93250afdd9f4303f7aa118c8",
+      "created": "2026-12-02T17:50:14.000Z",
+      "cardData": {
+        "license": "apache-2.0",
+        "base_model": [
+          "RecursiveSI/flint-v1.1"
+        ],
+        "tags": [
+          "gguf",
+          "quantized"
+        ]
+      },
+      "files": [
+        {
+          "rfilename": "Flint-v1.1-Q4_K_M.gguf",
+          "size": 23387911136,
+          "lfs": {
+            "sha256": "fc382a81e3be5b848eb2d38e90037ee334ec3f7ffcaaffef2988f858ca09c637",
+            "size": 23387911136,
+            "pointerSize": 136
+          },
+          "download_min_free_bytes": 36809683936,
+          "url": "https://huggingface.co/ggml-org/Flint-v1.1-GGUF/resolve/1b02bc87634fcb7d93250afdd9f4303f7aa118c8/Flint-v1.1-Q4_K_M.gguf"
+        }
+      ]
+    },
+    {
+      "id": "anik-jha/Flint-v1.1-8GB-GGUF",
+      "commit": "da05e329748e8fe11a9a974cb68f3bf4811627ca",
+      "created": "2026-12-07T13:37:16.000Z",
+      "cardData": {
+        "license": "apache-2.0",
+        "base_model": "RecursiveSI/flint-v1.1",
+        "tags": [
+          "gguf",
+          "llama.cpp",
+          "flint",
+          "mixture-of-experts",
+          "expert-pruning",
+          "reap",
+          "8gb",
+          "code",
+          "coding",
+          "reasoning"
+        ]
+      },
+      "files": [
+        {
+          "rfilename": "Flint-v1.1-12GB-REAP50-UD-Q3_K_XL.gguf",
+          "size": 10226956032,
+          "lfs": {
+            "sha256": "739b2fa624621dfa79ecbb224bc1545338060ac123ed9c5eae506adcf0e0c323",
+            "size": 10226956032,
+            "pointerSize": 136
+          },
+          "download_min_free_bytes": 23648728832,
+          "url": "https://huggingface.co/anik-jha/Flint-v1.1-8GB-GGUF/resolve/da05e329748e8fe11a9a974cb68f3bf4811627ca/Flint-v1.1-12GB-REAP50-UD-Q3_K_XL.gguf"
+        },
+        {
+          "rfilename": "Flint-v1.1-8GB-REAP50-UD-IQ2_XXS.gguf",
+          "size": 6582302464,
+          "lfs": {
+            "sha256": "d490f3e0a5aa5de50bd400ad32f0fb14de96ca8b10595b76d8f23a87a77e6bbc",
+            "size": 6582302464,
+            "pointerSize": 135
+          },
+          "download_min_free_bytes": 20004075264,
+          "url": "https://huggingface.co/anik-jha/Flint-v1.1-8GB-GGUF/resolve/da05e329748e8fe11a9a974cb68f3bf4811627ca/Flint-v1.1-8GB-REAP50-UD-IQ2_XXS.gguf"
+        }
+      ]
+    }
+  ],
+  "source_rank": "Unsloth and ggml-org full-checkpoint files are primary converter metadata. The REAP50 file is a separately measured community derivative.",
+  "pruning_evidence": {
+    "source": "https://huggingface.co/anik-jha/Flint-v1.1-8GB-GGUF/blob/da05e329748e8fe11a9a974cb68f3bf4811627ca/README.md",
+    "experts_retained_per_moe_layer": 128,
+    "experts_before": 256,
+    "routed_experts_per_token": 6,
+    "evaluation_single_attempt": true,
+    "requested_total_output_budget": 32768,
+    "runtimes": {
+      "tested_llama_commit": "36cbf415"
+    },
+    "problem_counts": {
+      "HumanEval+": 164,
+      "MBPP+": 378,
+      "LiveCodeBench": 130
+    },
+    "pass_counts": {
+      "full_Q8_0": [
+        153,
+        298,
+        119
+      ],
+      "full_UD_IQ2_XXS": [
+        145,
+        290,
+        123
+      ],
+      "REAP50_IQ2_XXS": [
+        134,
+        237,
+        108
+      ],
+      "REAP50_Q3_K_XL": [
+        136,
+        245,
+        112
+      ]
+    },
+    "code_metrics_only": true
+  },
+  "related_primary_study": "https://arxiv.org/abs/2607.16721",
+  "local_full_weights_downloaded": false,
+  "local_native_inference": false,
+  "interpretation": "Keep the original M18 identity for full Flint 1.1. The pruned artifact stays a separate condition with a paired intact low-bit control."
+}

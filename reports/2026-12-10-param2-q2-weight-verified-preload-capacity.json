@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-10",
+  "roster_id": "M25",
+  "model": "Param2-17B-A2.4B-Thinking Q2_K",
+  "scope": "Completed exact full-weight transfer and pre-load capacity refusal",
+  "artifact": {
+    "filename": "Param2-17B-A2.4B-Thinking-Q2_K.gguf",
+    "bytes": 6465181056,
+    "sha256": "6bc7f17b2cc872ecceac62787651a9208efb76a54c0bc0f273733023d8dc1854",
+    "url": "https://huggingface.co/arunmcops/Param2-17B-A2.4B-Thinking-GGUF/resolve/2245b8460a7956d2153815b7495880a804c1ae5a/Param2-17B-A2.4B-Thinking-Q2_K.gguf",
+    "revision": "2245b8460a7956d2153815b7495880a804c1ae5a"
+  },
+  "relative_models_path": "param2-q2-2245b84/Param2-17B-A2.4B-Thinking-Q2_K.gguf",
+  "full_weight_sha256_verified": true,
+  "free_bytes_after_transfer": 16348381184,
+  "transfer_sha256": "492e4cae37a77475f9bc6d295b0315de90e8096cb7ade13bb51472a59525b0ba",
+  "requested_profile": {
+    "cpu_working_set_cap_gib": 4.5,
+    "cpu_kv_k": "f16",
+    "cpu_kv_v": "f16",
+    "single_slot_tokens": 4096,
+    "load_min_available_ram_gib": 8.5,
+    "load_min_available_commit_gib": 12,
+    "stop_min_available_ram_gib": 3
+  },
+  "preload_samples": {
+    "available_physical_ram_gib": 8.173107147216797,
+    "available_commit_gib": 12.523841857910156
+  },
+  "native_process_started": false,
+  "qualifying_checkpoint_reply": false,
+  "quality_metrics": null,
+  "original_admission_sha256": "8cf5d381ba6278c54c2e4123b4506d9bc248b7b8b5370757753d38b87e106de0",
+  "original_operator_log_sha256": "5274f5d2c08c1a7547a57e6269d99b897c43fcc267d8c3bdf227e5a0a9d56593",
+  "next_cpu_profile": "Fresh 3.5-5 GiB working-set ceiling selected from actual RAM with four GiB headroom and ten GiB minimum commit. Same 4K f16 context, unchanged 3 GiB running RAM floor."
+}

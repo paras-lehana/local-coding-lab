@@ -1,5 +1,19 @@
 # December 9 · Qwen4, Inkling and the next engine comparison
 
+| Work | Status on 10 December |
+|---|---|
+| Compact Qwen3-14B actual project files | The CPU 4K thinking-off workflow is active. Repeat with a 256-token reasoning ceiling at the same working-set cap when admission holds. Keep the recovered paths, terminal answer, facts and citations together. |
+| LFM3 precision | Q4 typed final replays are closed. Q6_K and QAD Q4_0 are queued on the same two exact prompts. Q8_0 and matched code remain pending. |
+| Param2 and the next two Mistral releases | Param2 Q2_K is fully verified and awaits its smaller CPU scope. Mistral Small and Magistral follow with the reviewed single-shard storage contingency. |
+| Ranked follow-up | Run the intact and pruned Flint 1.1 pair with equal precision, then test higher precision and code repair on preserved feedback. Keep the host-specific measurements separate from the author’s results. |
+| Long-context and editor | Qwen4's occupied 12,267-token replay and four checkpoint settings are measured. The actual accepted edit, fresh rule, higher-precision PLE load and CUDA retest remain pending. |
+
+**10 December · check Flint 1.1 expert pruning as a distinct control.** The unpruned IQ2 and IQ3 weight pins are **11.09 GiB** and **13.58 GiB**. A new community REAP50 IQ2 file is **6.13 GiB** and keeps half the routed experts. Its publisher comparison at the same bit rate loses solved code cases. Use intact IQ2 first for the paired local fixture and establish whether pruning also hurts exact instructions, citations and protected paths. The requested Flint Max name remains unresolved in the publisher listing. [Pinned intact and pruned tests](../../model-research/2026-12-10/flint11-reap50-and-intact.md)
+
+**10 December · Param2 exact storage completes and launch defers.** The full Q2_K hash passed. The first 4.5 GiB CPU launch checked **8.17 GiB** available RAM against **8.5 GiB** and deferred before creating a model process. A smaller guarded scope follows LFM3 precision. The Qwen3-14B real file tests have advanced while Param2 waits for that scope. [Transfer and admission](../../../reports/2026-12-10-param2-q2-weight-verified-preload-capacity.json)
+
+**10 December · budget the next two Mistral identities.** The already incomplete Flash Q2 set needs **47.54 GiB** free to restore its missing shard. A later exact rotation of the otherwise unusable 26.82 GiB shard would open capacity for Mistral Small and Magistral after the LFM3 Q6_K and QAD comparisons. It keeps both Flash restoration pins and the actual incomplete tests in the queue. No shard changed during this sizing check. [Exact storage scenario](../../../reports/2026-12-10-flash-shard-capacity-handoff.json) · [Ordered Mistral comparison](../../model-research/2026-12-10/mistral-family-low-bit.md)
+
 **10 December · LFM3 typed output completes both archived final turns.** Exact six-file bodies reached both requests. The eager history returns **5/9 facts and 1/8 grounded citations**, and the deferred history returns **3/9 and 1/8**. Both match the wire type schema and fail the fuller task rubric. The two exact generic JSON peers scored zero and echoed file payloads. The next Param2 Q2_K transfer began after the owned replay closed. [Typed source replay](../../../reports/2026-12-10-lfm3-typed-source-answer-replay.json)
 
 **10 December · Qwen3-14B IQ3_XXS qualifies as checkpoint 44.** Exact `READY` took **7.22 s** with thinking off and **238.31 s** with thinking on and cap 256. Thinking off copied the Hindi path in **24.61 s**. The fourth case stopped before a visible Hindi reply when available RAM fell to **2.96 GiB**. The isolated Job closed with unchanged monitored events. The serial queue moves through LFM3 typed-source replay, the first eligible Param2 low-bit scope and two matched Qwen3-14B file-source settings. [Qwen3-14B model report](../../model-research/2026-12-10/qwen3-14b-iq3-xxs.md)

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-10",
+  "scope": "Short operating-system counter sample during the 4K Qwen3-14B IQ3_XXS file workflow with thinking off",
+  "sample_time_seconds": 17.150274991989136,
+  "counter_samples": [
+    {
+      "Counter": "\\logicaldisk(e:)\\disk read bytes/sec",
+      "Count": 18,
+      "Mean": 90288.82213068327,
+      "Max": 585385.4320386534
+    },
+    {
+      "Counter": "\\logicaldisk(e:)\\disk reads/sec",
+      "Count": 18,
+      "Mean": 1.4319244560132898,
+      "Max": 8.932272827738242
+    },
+    {
+      "Counter": "\\memory\\page reads/sec",
+      "Count": 18,
+      "Mean": 9.081387672307095,
+      "Max": 66.3472557933285
+    }
+  ],
+  "native_task_id": 133,
+  "process_counter_window_seconds": 16.07827663421631,
+  "process_counter_samples": 14,
+  "process_faults_per_second": 212827.28726770604,
+  "mean_process_residency_gib": 3.9999217987060547,
+  "recorded_native_resident_ceiling_gib": 4,
+  "raw_counter_receipt_sha256": "5e3c6418c597338b8d9e4f9de7144ba59ae4e20f8b744c13169b67933adde206",
+  "interpretation": "Logical E-volume and system memory rates include other processes. Process page faults include soft faults. The short sample neither measures full-workflow SSD traffic nor attributes the decode bottleneck to a single cause."
+}
