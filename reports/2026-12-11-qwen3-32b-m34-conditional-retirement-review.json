@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-11",
+  "scope": "Reviewed report checklist for one exact inactive Qwen3-32B donor and a specific R1 32B acquisition.",
+  "artifact": {
+    "filename": "Qwen_Qwen3-32B-IQ2_XXS.gguf",
+    "bytes": 9019913536,
+    "sha256": "d4d1629104f8d73e39173a5c6c08646a8ba1aa4147071934ab82596adc1c3946",
+    "url": "https://huggingface.co/bartowski/Qwen_Qwen3-32B-GGUF/resolve/533fbb1ae5f2ce96c9171acc169e1f68f9352eca/Qwen_Qwen3-32B-IQ2_XXS.gguf",
+    "revision": "533fbb1ae5f2ce96c9171acc169e1f68f9352eca"
+  },
+  "relative_path": "qwen3-32b-iq2-533fbb1/Qwen_Qwen3-32B-IQ2_XXS.gguf",
+  "next_load_preflight_sha256": "cad2324a180be3f392f419daf7676ede866f07cf075e2e239a5c7f5386cb7b67",
+  "reviewed_checklist": {
+    "identity": {
+      "status": "done",
+      "evidence_or_reason": "Exact retained GGUF checksum and immutable redownload pin; fresh full local checksum before any unlink.",
+      "evidence": [
+        "reports/2026-12-11-r1-32b-next-native-and-exact-restore-preflight.json"
+      ]
+    },
+    "qualification": {
+      "status": "done",
+      "evidence_or_reason": "One exact Hindi path, one greeting with extra punctuation.",
+      "evidence": [
+        "reports/2026-12-11-qwen3-32b-iq2-cpu2k-qualification.json"
+      ]
+    },
+    "instructions": {
+      "status": "incomplete",
+      "evidence_or_reason": "Six exact source returns reached the model. Its final timed out; the 5.5 GiB mate lacked RAM.",
+      "evidence": [
+        "reports/2026-12-11-qwen3-32b-iq2-cpu4k-files-ws4-closed.json",
+        "reports/2026-12-11-qwen32-ws4-passive-exit-and-ws55-admission.json"
+      ]
+    },
+    "code": {
+      "status": "failed",
+      "evidence_or_reason": "The unchanged SQLite result passed 0/20; Python timed out before a complete source answer. The 5 GiB replay lacked RAM.",
+      "evidence": [
+        "reports/2026-12-11-qwen32-iq2-coding-ws4-closed.json",
+        "reports/2026-12-11-qwen32-iq2-original-sql-isolated-grade.json",
+        "reports/2026-12-11-qwen32-ws5-native-admission-deferred.json"
+      ]
+    },
+    "context": {
+      "status": "incomplete",
+      "evidence_or_reason": "The 2K and 4K CPU f16 arenas were observed. Changed-rule retention and cache-precision comparisons remain open.",
+      "evidence": [
+        "reports/2026-12-11-qwen3-32b-iq2-cpu2k-qualification.json",
+        "reports/2026-12-11-qwen3-32b-iq2-cpu4k-files-ws4-closed.json"
+      ]
+    },
+    "tuning": {
+      "status": "capacity-rejected",
+      "evidence_or_reason": "Fresh same-settings 5 GiB coding and 5.5 GiB source replays did not reach load. Higher weight precision remains open.",
+      "evidence": [
+        "reports/2026-12-11-qwen32-ws5-native-admission-deferred.json",
+        "reports/2026-12-11-qwen32-ws4-passive-exit-and-ws55-admission.json"
+      ]
+    },
+    "strengths": {
+      "status": "incomplete",
+      "evidence_or_reason": "Exact Hindi path witness exists. Bilingual code and longer source control remain open.",
+      "evidence": [
+        "reports/2026-12-11-qwen3-32b-iq2-cpu2k-qualification.json"
+      ]
+    },
+    "editor": {
+      "status": "not-tried",
+      "evidence_or_reason": "An actual saved editor change and the changed-rule follow-up remain open. No score is carried from another model.",
+      "evidence": [
+        "reports/2026-12-11-r1-32b-next-native-and-exact-restore-preflight.json"
+      ]
+    },
+    "decision": {
+      "status": "done",
+      "evidence_or_reason": "Qwen3-32B is the conditional sole inactive donor for the next same-footprint comparison. Keep its open scopes and exact restore route; Coder and K2 remain installed.",
+      "evidence": [
+        "reports/2026-12-11-r1-32b-next-native-and-exact-restore-preflight.json"
+      ]
+    }
+  },
+  "coverage_complete": false,
+  "requires_current_idle_no_reference_and_full_sha256": true,
+  "retirement_executed_by_this_review": false
+}
