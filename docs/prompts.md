@@ -5860,3 +5860,5 @@ nativeON outputs and actual VS Code coding remain pending. No permission questio
 2026-12-11 20:18 IST continuation. Used the pinned offline renderer on eight Sarvam 30B packets. Both weight variants hold the same template. Toggle changes the model prompt; named effort leaves it identical. String content preserves the exact updated source. Typed role-tool content serializes an empty observation. No generation or completion score.
 
 2026-12-11 20:22 IST continuation. Registered the Sarvam 30B exact first-reply observer after Flint 1.1. Mocked configuration verified the runtime command and four transports; an unchanged thinking mode or wrong token count is rejected. Local space remains below the ordinary transfer threshold. Current result is a preflight, with no full transfer or native reply.
+
+2026-12-11 20:31 IST continuation. Used the clean native idle handoff to remove 44 exact published table-preview duplicates. Validated their original public Git objects and measured 20930560 bytes of volume recovery. Model weights, inference captures and the canonical ledger remain in place. Sarvam storage still requires a separate handoff.
