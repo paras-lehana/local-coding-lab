@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-11",
+  "arm": "archived",
+  "model": "Mistral Small 3.2 24B UD-IQ2_XXS",
+  "scope": "Closed final-only history replay using exactly six supplied file bodies",
+  "source_packet": "b4ea5ac02ed9917fb17327e75b2973359f3fa1a05e4d7c946ca96d7a029069b2",
+  "observed_replay_sha256": "030d1b721c208c593c1b8fa91a2c221696c6528d87dceecccda0e7254e05a45c",
+  "owned_native_closure_sha256": "25c460e41e3a235799c5c435f27feff6172351ae34c4152afa6ab47e508cd0ff",
+  "collector_result_sha256": "8bf9d2a735f1ae7f7ac3b323c61da44a7a01aa2c177532219def3755f823009a",
+  "native_argument_sha256": "4f363a5353c000b161e1a19ad3d6af1ab22fdfdb3a9a2db1faa58d3963304a83",
+  "artifact": {
+    "filename": "Mistral-Small-3.2-24B-Instruct-2506-UD-IQ2_XXS.gguf",
+    "bytes": 6750916128,
+    "sha256": "b1bbe74d0b4c094c1b38bb6625415e4574f098119c10ba12c134a67574a17b2c",
+    "url": "https://huggingface.co/unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF/resolve/b750ec2299225e492f1bd27cab88a0a595fa848f/Mistral-Small-3.2-24B-Instruct-2506-UD-IQ2_XXS.gguf",
+    "revision": "b750ec2299225e492f1bd27cab88a0a595fa848f"
+  },
+  "supplied_file_count": 6,
+  "supplied_tool_return_count": 9,
+  "new_file_discovery": false,
+  "max_attempt_wall_seconds": 1200,
+  "attempt": {
+    "status": "deadline-or-stop",
+    "source_request_sha256": "b4ea5ac02ed9917fb17327e75b2973359f3fa1a05e4d7c946ca96d7a029069b2",
+    "successful_new_reads": 0,
+    "verified_supplied_sources": [
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      "AGENTS.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md",
+      "docs/policies/runtime.md"
+    ],
+    "worker_exit_code": 1,
+    "parent_wall_seconds": 1200.0469999999987
+  },
+  "verified_native_input_tokens": 2455,
+  "captured_stream_sha256": "0162162fe55fe041c964e1db7fc6a700819d8630074a0dadb5e03c3d9213398e",
+  "stream": {
+    "records": 255,
+    "truncated_final_sse_row": false,
+    "finish_markers": [],
+    "first_event_seconds": 484.359000000004,
+    "first_visible_seconds": 484.359000000004,
+    "usage": null,
+    "timings": null,
+    "api_tool_event_chunks": 0,
+    "visible_characters": 661,
+    "reasoning_characters": 0
+  },
+  "completed_synthetic_source_grade": null,
+  "sampled_min_windows_available_ram_gib": 5.128597259521484
+}

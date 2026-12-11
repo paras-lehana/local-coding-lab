@@ -1,5 +1,7 @@
 # Current model comparison
 
+**11 December · Mistral's archived history reached the cutoff.** The final-only 3.5 GiB CPU arm supplied all six files and displayed **661 characters** before the 1,200 s deadline. No completed source grade. The matched deduplicated arm has started. [Archived arm](../reports/2026-12-11-mistral-small32-iq2-final-only-archived-closed.json)
+
 **11 December · dense Qwen3-32B IQ2_XXS qualifies.** The one-slot CPU profile returned `READY.` in **16.06 s** and the exact Hindi path in **47.83 s**. It used **512 MiB** f16 CPU KV and decoded **0.28 tok/s** in both short checks at a **4 GiB** resident ceiling. This establishes its first native responses. Code and file-grounding scores stay open. [Qwen3-32B standalone report](model-research/2026-12-11/qwen3-32b-iq2.md)
 
 **11 December · first verified Qwen4 save in Continue.** Normal Accept wrote the generated Python merge edit in **1,142.59 s** with Q4_K_M and an 8K q8 CPU slot. VS Code added a final newline and preserved the proposal's AST. No executable grade has been assigned to this saved file. Continue's automatic post-edit generation prevented submission of the changed-rule question. [Live edit and stop receipts](../reports/2026-12-11-qwen4-continue-cpu8k-saved-edit-and-followup-stop.json)

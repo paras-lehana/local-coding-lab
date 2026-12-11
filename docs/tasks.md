@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · close the first Mistral final-only arm.** Verified the archived request hash, exact supplied file bodies, 2,455 native input tokens and full owned cleanup. The original response reached the ordinary deadline after 661 visible characters without a final. The deduplicated arm started on a fresh owned Job. [Closed comparison arm](../reports/2026-12-11-mistral-small32-iq2-final-only-archived-closed.json)
+
 **11 December · verify storage routes for all six pending checkpoints.** Read physical allocation and restore pins for four exact weights. Under the ordinary reserve, the measured Granite and Qwen3-32B pair could make space for one of the two dense IQ2 candidates after their own work and review. The smaller validated K2 MoVA GGUFs add separate loader and coding candidates. Bolt's smaller single file saves only **78.42 MB**, and Sarvam's six Q4 shards still total **19.57 GB**. No file was rotated. [Measured transfer margins](../reports/2026-12-11-next-six-checkpoints-storage-after-qwen32.json) · [Pinned alternatives](../reports/2026-12-11-pending-mova-bolt-sarvam-lower-quant-catalog.json)
 
 **11 December · arm the passive Mistral comparison.** Validated the disk counter provider and the exact live native command. The archived reply started visible at 484.36 s and remains incomplete. The observer is waiting to sample the deduplicated prompt at the earlier prefill position. No job or RAM setting changed during observation. [Mistral record](model-research/2026-12-10/mistral-small32-iq2.md)

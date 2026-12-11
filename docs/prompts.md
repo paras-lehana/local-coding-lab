@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · verify the archived final-only stop.** Reconstructed 661 emitted characters from the original event bytes and confirmed no terminal final, nine supplied tool returns, 2,455 native input tokens and the empty owned Job. Verified the next deduplicated Job is running. Published the first arm with its quality grade absent. [Archived arm](../reports/2026-12-11-mistral-small32-iq2-final-only-archived-closed.json)
+
 **11 December · find less disruptive routes to the remaining models.** Verified current NTFS extent estimates, known launch configs and immutable restore prefixes for four possible weight rotations. Reviewed six exact converter listings, grouped split packs, excluded importance matrices and projectors from text model sizes, and bounded both smaller K2 headers. No install, model execution or reserve change came from this check. [Storage and remaining candidates](../reports/2026-12-11-next-six-checkpoints-storage-after-qwen32.json) · [K2 headers and other variants](../reports/2026-12-11-pending-mova-bolt-sarvam-lower-quant-catalog.json)
 
 **11 December · follow the ongoing Mistral final-only pair.** Parsed the original supplied tool frames and active SSE stream, confirmed the first visible timestamp and exact native prefill count, matched the model process to its launch command, and queued the independent read-only observer for the second arm. [Current Mistral disposition](model-research/2026-12-10/mistral-small32-iq2.md)
