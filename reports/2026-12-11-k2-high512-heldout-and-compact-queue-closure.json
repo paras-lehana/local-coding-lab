@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-11",
+  "scope": "Unchanged K2 original high/512 Python response tested on two separate held-out input types after the compact native queue closed.",
+  "original_response_sha256": "d09ef61f02b0eebca183220cae18ccb488eabf3917c92c55feab09eba987c7ac",
+  "original_frozen_grade_sha256": "1eabf2cfe027c1f9334021a6465af94fa56bb0730cddc244066d9376847f3418",
+  "isolated_heldout_grade_sha256": "115f5366a3d65912b945934e810d3e562b4e188e4aef292d8bfe11369e8f60ae",
+  "idle_engine_inventory_sha256": "5b661c7f5d285e948b3734ba08d14e75c6955e9f1f734f43b9c8b2cadcc1039d",
+  "frozen_behavior_passes": 34,
+  "raw_source_only_pass": false,
+  "heldout": {
+    "rejects_nan_ttl": false,
+    "retains_nan_value_after_elapsed_time": true,
+    "rejects_boolean_capacity": false
+  },
+  "compact_native_queue_sha256": "bd1b5c2f1683f21f549f33fd2bf6c68a4c72740b9b4c7149b532d04713d9a935",
+  "native_admissions": {
+    "coder_files_available_ram_gib": 5.412181854248047,
+    "coder_files_required_ram_gib": 6.125,
+    "k2_compact_replay_available_ram_last_sample_gib": 5.0590972900390625,
+    "k2_compact_replay_minimum_entry_gib": 6.0,
+    "k2_compact_arms_capacity_deferred": [
+      "f16-off",
+      "f16-on",
+      "q8-on",
+      "q4-on"
+    ],
+    "k2_natural_end_available_ram_gib": {
+      "high": 5.52423095703125,
+      "low": 6.1844635009765625
+    },
+    "k2_natural_end_required_ram_gib": 8.0,
+    "coder_one_gib_greeting": "skipped because the larger compact scope finished both exact literals"
+  },
+  "heldout_passes_do_not_replace_frozen_grade": true
+}

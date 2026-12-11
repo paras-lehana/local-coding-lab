@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-11",
+  "scope": "One serial native Coder 32B IQ2_XXS 4K CPU code retry at an alternate memory profile.",
+  "prior_native_stop_sha256": "47af4454aafd6b93b4cccbd9d6a373e36d70358a879117bbd2b7ef94c2134a55",
+  "controller_sha256": "32f0289f7fc5c70d2ba8e0c87a5c76c05d36e955d1cf2cfc3e5be52f00ab6c91",
+  "frozen_code_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "unchanged_coding_cases": [
+    "sql_islands",
+    "ttl_lru"
+  ],
+  "same_wire_budget_and_deadline": true,
+  "config_changes": [
+    "resident cap 2.0 to 1.5 GiB",
+    "entry floor 6.125 to 5.625 GiB",
+    "f16 to q8_0 K/V",
+    "Flash Attention off to on"
+  ],
+  "resident_cap_gib": 1.5,
+  "floors": {
+    "load_min_ram_free_gib": 5.625,
+    "load_min_commit_available_gib": 12,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "predicted_cache_mib": 544,
+  "command_sha256": "c89532ab4ee866917d038b29ecaaf903d883e26bc8153c455ecd61ab099100e6",
+  "native_result": "pending fresh admission"
+}
