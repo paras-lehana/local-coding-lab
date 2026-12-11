@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-11",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "runtime": "CPU only, 8192 tokens, one slot, q8_0 KV",
+  "matched_fields": "All decoded request fields match except the generated assistant tool-call ID and its linked return ID.",
+  "preceding_pair_sha256": "4ab80fde7aea5a5a02d6fbc8eb0ded02940eb6ff6a6dae1fad61477b1ecd8aa7",
+  "three_gib": {
+    "resident_ceiling_gib": 3.0,
+    "wall_seconds": 60.03100000000268,
+    "usage": {
+      "completion_tokens": 49,
+      "prompt_tokens": 1601,
+      "total_tokens": 1650,
+      "prompt_tokens_details": {
+        "cached_tokens": 1508
+      }
+    },
+    "native_timing": {
+      "cache_n": 1508,
+      "prompt_n": 93,
+      "prompt_ms": 21692.59,
+      "prompt_per_token_ms": 233.2536559139785,
+      "prompt_per_second": 4.287178248424923,
+      "predicted_n": 49,
+      "predicted_ms": 38287.839,
+      "predicted_per_token_ms": 797.6633125,
+      "predicted_per_second": 1.2536617697332044
+    },
+    "resource_window": {
+      "mapped_sample_count": 49,
+      "minimum_system_available_gib": 5.618946075439453,
+      "maximum_owned_working_set_gib": 3.0000152587890625,
+      "maximum_owned_private_commit_gib": 0.95892333984375,
+      "raw_selected_samples_sha256": "b7af4e96c9cd37d047c117cbc3d8fabd237f8fd1cc5a52f5fd94050be06fe7e4"
+    },
+    "native_command_sha256": "8a411d271a6053f9a081bf59a86c11c3cc47f5c47ac1cba8d1eaf8110277a7b7",
+    "tool_name": "read_file",
+    "target": "docs/host.md",
+    "request_sha256": "07967326b683667ee3fead04d19f488ef98fefbf095a7cfae56ab9a472077510",
+    "response_sha256": "d9d9b1b03fed263afd68fb7fe139ff77ce0b04a461afdab302f82358bf81ac7e",
+    "wire_receipt_sha256": "b2ca86ca46d3e8c7d97b6ac771a9ed1b062b8b2d822858f9d69f26e6d279e06b",
+    "next_request_verified_read": {
+      "request_sha256": "6c607bdbe55fd4ee723344aca7d3bb5991613fe958186dce8280c8e8d1787170",
+      "verified_tool_returns": {
+        "docs/host.md": {
+          "method": "exact-plain-tool-return-matched-to-read-file",
+          "file_sha256": "13e41df574cc7ec6a65426345c1a2eb45463e1d97eae42ac3e38f2b4dc060931"
+        }
+      }
+    },
+    "next_request_verified_read_receipt_sha256": "23329b7b84bd5492214d07d4532eedf072cd6f77d507aff8f2cb578e5c3562db"
+  },
+  "two_gib": {
+    "resident_ceiling_gib": 2.0,
+    "wall_seconds": 123.46800000000803,
+    "usage": {
+      "completion_tokens": 49,
+      "prompt_tokens": 1601,
+      "total_tokens": 1650,
+      "prompt_tokens_details": {
+        "cached_tokens": 1508
+      }
+    },
+    "native_timing": {
+      "cache_n": 1508,
+      "prompt_n": 93,
+      "prompt_ms": 30877.361,
+      "prompt_per_token_ms": 332.01463440860215,
+      "prompt_per_second": 3.0119154289124643,
+      "predicted_n": 49,
+      "predicted_ms": 92527.517,
+      "predicted_per_token_ms": 1927.6566041666667,
+      "predicted_per_second": 0.5187645962659951
+    },
+    "resource_window": {
+      "mapped_sample_count": 93,
+      "minimum_system_available_gib": 5.8954620361328125,
+      "maximum_owned_working_set_gib": 2.0000152587890625,
+      "maximum_owned_private_commit_gib": 0.9615516662597656,
+      "raw_selected_samples_sha256": "0475e377040ccf62a13003e96c622be6994965628ad8c5686dd0502b634d14c8"
+    },
+    "native_command_sha256": "8a411d271a6053f9a081bf59a86c11c3cc47f5c47ac1cba8d1eaf8110277a7b7",
+    "tool_name": "read_file",
+    "target": "docs/host.md",
+    "request_sha256": "70a51039318ca3aaf5f6370313aa49c6dac041245e0dc6c79e2cf2bf34c01aa3",
+    "response_sha256": "491693c0d2943206aca13b557fe42e465ac848d1cc3072427f8061a008074445",
+    "wire_receipt_sha256": "96be187e025cdd87e12cb06fbcb4046fe54e3236ab2ba5f94815497c9f7f8084",
+    "next_request_verified_read": {
+      "request_sha256": "0ba074a961d641ef0c712cb04cd16cbeeccc2815bc30c09d94cc2c9186be5607",
+      "verified_tool_returns": {
+        "docs/host.md": {
+          "method": "exact-plain-tool-return-matched-to-read-file",
+          "file_sha256": "13e41df574cc7ec6a65426345c1a2eb45463e1d97eae42ac3e38f2b4dc060931"
+        }
+      }
+    },
+    "next_request_verified_read_receipt_sha256": "813fec4b5e006c4b7cd3b65fbab7f26d422cb8d1501870506341c2ba9d395d14"
+  },
+  "two_minus_three_wall_seconds": 63.437000000005355,
+  "limits": "Both issued the correct second read and its complete contents reached the following request. This is a paired tool turn on a live Windows desktop, with one observation per ceiling. The matching tool calls provide no saved-edit grade."
+}

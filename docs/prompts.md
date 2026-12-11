@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · separate reused input from decode in the smaller Qwen4 editor profile.** Verified the two second turns, the single linked-ID difference, both exact file returns, and matched native token counts. The smaller ceiling materially slows token generation even when the same prompt prefix is reused. Checked the saved-source verifier against the earlier graded file without re-executing its code. [Matched warm tool data](../reports/2026-12-11-qwen4-editor-second-tool-cache-2gib-3gib.json)
+
 **11 December · measure what the smaller Qwen4 RAM ceiling costs.** Verified that both complete first reads used identical Continue bytes and native arguments. The 2 GiB editor successfully carried the exact tool result into its second request. The queued DeepSeek transition variants use the reviewed native profile and six exact frozen requests. [Matched timings and file proof](../reports/2026-12-11-qwen4-editor-identical-first-tool-2gib-3gib.json)
 
 **11 December · advance the next model in the owned editor.** The actual Continue request reached Qwen4 with four verified source attachments and matched output limits. Validated the DeepSeek ledger rows and registered adoption for the next idle window. [Live input evidence](../reports/2026-12-11-qwen4-editor-ws2-four-exact-sources-live.json)

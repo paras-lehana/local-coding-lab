@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · check the second live tool at two working-set caps.** The cached second read at 2 GiB took 123.47 s and the 3 GiB control took 60.03 s. Both loaded 93 fresh input tokens and returned 49 completion tokens. The exact `docs/host.md` return reached the actual next turn in both runs. The new saved-code verifier reproduced the prior evidence hash. [Paired proof](../reports/2026-12-11-qwen4-editor-second-tool-cache-2gib-3gib.json)
+
 **11 December · compare the first exact Continue read at two residency ceilings.** Verified complete recorder streams, equal request and native launch bytes, and the same scoped tool call. The 2 GiB run took **594.00 s** versus **362.28 s** at 3 GiB, and the exact target file reached its second request. The editor continues to the saved edit. The three frozen DeepSeek transition variants passed their command and payload preflight and wait behind the editor and ledger. [Matched editor comparison](../reports/2026-12-11-qwen4-editor-identical-first-tool-2gib-3gib.json)
 
 **11 December · capture Qwen4's initial request in the actual editor.** The 8K CPU profile cleared native admission at **8.42 GiB** available. Verified all four attached source digests on the exact Continue request and matched the native 1,399-token count. The saved edit and fresh-rule test remain active. The four DeepSeek deadline rows passed their metric and seal checks and await canonical adoption after the editor closes. [Qwen4 request evidence](../reports/2026-12-11-qwen4-editor-ws2-four-exact-sources-live.json)
