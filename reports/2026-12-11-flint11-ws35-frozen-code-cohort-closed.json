@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-11",
+  "model": "Recursive Flint 1.1 intact UD-IQ2_XXS",
+  "profile": {
+    "device": "CPU",
+    "context_tokens": 4096,
+    "kv": "f16",
+    "working_set_ceiling_gib": 3.5,
+    "reasoning_budget_tokens": 128,
+    "max_output_tokens": 2048,
+    "deadline_seconds": 1200
+  },
+  "ready_seconds": 4.827999999994063,
+  "native_scope_closed_cleanly": true,
+  "monitored_event_history_equal": true,
+  "case_receipts": {
+    "sql_islands": {
+      "case_sha256": "64ecbedf603cf142230e67ab8d4ee3e2c92a9daa11851a7a8114c325dbae8b64",
+      "stream_sha256": "5905093004be641364752f17c6df216b6d76c65a158cb4db826d298ada3dc534",
+      "request_sha256": "107ffce030047675736346706c7ff8bc491d118077ac3f2dc64506e4a91f93cf",
+      "response_sha256": "de4ac94839f8209ac51d43c93480ffce148b727ed2aedd04e640f8b48c0ac243",
+      "frozen_prompt_sha256": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+      "source_sha256": "4131df14c08047de09ad40c2c65dbd72398a2f5a27bc9a4d7600a54fecc16570",
+      "selection": {
+        "kind": "whole-answer"
+      },
+      "case": {
+        "task": "sql_islands",
+        "status": "complete",
+        "finish_reason": "stop",
+        "request_sha256": "107ffce030047675736346706c7ff8bc491d118077ac3f2dc64506e4a91f93cf",
+        "response_sha256": "de4ac94839f8209ac51d43c93480ffce148b727ed2aedd04e640f8b48c0ac243",
+        "usage": {
+          "completion_tokens": 442,
+          "prompt_tokens": 109,
+          "total_tokens": 551,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timing": {
+          "cache_n": 0,
+          "prompt_n": 109,
+          "prompt_ms": 11984.638,
+          "prompt_per_token_ms": 109.95080733944955,
+          "prompt_per_second": 9.094976418979028,
+          "predicted_n": 442,
+          "predicted_ms": 65610.217,
+          "predicted_per_token_ms": 148.77600226757372,
+          "predicted_per_second": 6.721514120277943
+        },
+        "wire": {
+          "wall_seconds": 77.65600000000268,
+          "finish_reason": "stop",
+          "first_event_seconds": 12.047000000005937,
+          "first_content_seconds": 31.937000000005355,
+          "error": null
+        },
+        "input_tokens": 109,
+        "worker_error": null,
+        "behavior_grade": null
+      },
+      "closure": {
+        "receipt_sha256": "7b1bd58a32c878b4f92a8099e0778e4a452e67b977d4daf6752a9433e747ea8d",
+        "event_history_sha256": "80aabce303b73734012c6c10e7a2c5d64015ad3eccc4194341d689c7cb586fae"
+      },
+      "native_result_sha256": "ba724b6c934da8eeeca6160b208823dd30c5c4a1c7685c115cbbae435e085403",
+      "source_only_contract_pass": true
+    },
+    "ttl_lru": {
+      "case": {
+        "task": "ttl_lru",
+        "status": "complete",
+        "finish_reason": "stop",
+        "request_sha256": "885fa5ce747aad2bfaf146c353201502237ffd2f116899e5d0c02ac5946d9f85",
+        "response_sha256": "3f697f0ff4ac2419c95f407dd5dd9856005039782daff768be895b2993f96caa",
+        "usage": {
+          "completion_tokens": 682,
+          "prompt_tokens": 161,
+          "total_tokens": 843,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timing": {
+          "cache_n": 0,
+          "prompt_n": 161,
+          "prompt_ms": 16598.36,
+          "prompt_per_token_ms": 103.09540372670808,
+          "prompt_per_second": 9.69975346961989,
+          "predicted_n": 682,
+          "predicted_ms": 139743.04,
+          "predicted_per_token_ms": 205.20270190895744,
+          "predicted_per_second": 4.873230180193589
+        },
+        "wire": {
+          "wall_seconds": 156.40600000000268,
+          "finish_reason": "stop",
+          "first_event_seconds": 16.672000000005937,
+          "first_content_seconds": 40.937000000005355,
+          "error": null
+        },
+        "input_tokens": 161,
+        "worker_error": null,
+        "behavior_grade": null
+      },
+      "case_sha256": "d84ff585d5b4c1cb5ba5518b212866ae48d3ea4f14545095c93b3e6dfb7a014a",
+      "stream_sha256": "e194384dff67606ecf5426f679dcc40e1dc67b561d6aefd71f609d05f05cfd33",
+      "selection": {
+        "kind": "fence",
+        "index": 0
+      },
+      "closure": {
+        "receipt_sha256": "7b1bd58a32c878b4f92a8099e0778e4a452e67b977d4daf6752a9433e747ea8d",
+        "event_history_sha256": "80aabce303b73734012c6c10e7a2c5d64015ad3eccc4194341d689c7cb586fae"
+      },
+      "native_result_sha256": "ba724b6c934da8eeeca6160b208823dd30c5c4a1c7685c115cbbae435e085403",
+      "source_sha256": "89dcb9b8a5dd5b178a95943e9ce80ff6e0bf16e0dd050f391ce337e9ffde74b7",
+      "source_only_contract_pass": false
+    },
+    "ts_validation": {
+      "case": {
+        "task": "ts_validation",
+        "status": "complete",
+        "finish_reason": "stop",
+        "request_sha256": "2ca45350bbc17a96a84698a583d1203e2e9609888a1071208c95eabcab9b0e0c",
+        "response_sha256": "1e3b3f5f60eca3ec297a8b797c695e5fa0f772c55981ac6be170439eeb2be381",
+        "usage": {
+          "completion_tokens": 415,
+          "prompt_tokens": 187,
+          "total_tokens": 602,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timing": {
+          "cache_n": 0,
+          "prompt_n": 187,
+          "prompt_ms": 18931.513,
+          "prompt_per_token_ms": 101.23803743315507,
+          "prompt_per_second": 9.877710249571706,
+          "predicted_n": 415,
+          "predicted_ms": 69632.01,
+          "predicted_per_token_ms": 168.1932608695652,
+          "predicted_per_second": 5.945541425559883
+        },
+        "wire": {
+          "wall_seconds": 88.625,
+          "finish_reason": "stop",
+          "first_event_seconds": 19.0,
+          "first_content_seconds": 40.1880000000092,
+          "error": null
+        },
+        "input_tokens": 187,
+        "worker_error": null,
+        "behavior_grade": null
+      },
+      "case_sha256": "9b0a24abc9c516dee1bf65a58f6e2cf303c2e90a7342f8eacabe79bf82bda0db",
+      "stream_sha256": "8abaa78f818a0bc5e7afc89af1557dce13a88e7523744e3529ca3a4e34380503",
+      "selection": {
+        "kind": "whole-answer"
+      },
+      "closure": {
+        "receipt_sha256": "7b1bd58a32c878b4f92a8099e0778e4a452e67b977d4daf6752a9433e747ea8d",
+        "event_history_sha256": "80aabce303b73734012c6c10e7a2c5d64015ad3eccc4194341d689c7cb586fae"
+      },
+      "native_result_sha256": "ba724b6c934da8eeeca6160b208823dd30c5c4a1c7685c115cbbae435e085403",
+      "source_sha256": "a8ea8083e95336ac835af83769df2391293ca1319ab2910ec02eb76ea7d98840",
+      "source_only_contract_pass": true
+    }
+  },
+  "count_terminal_answers": 3,
+  "count_source_only_contract_passes": 2,
+  "manual_review": {
+    "sql_islands": "Continuation rows from different islands share a single NULL group.",
+    "ttl_lru": "The answer used a Markdown fence. The submitted constructor also accepts NaN TTL because it only rejects ttl <= 0. NaN is outside the frozen suite.",
+    "ts_validation": "Rejects valid decimal strings and caps page at 100. The upper bound applies only to pageSize."
+  },
+  "frozen_expected_checks": {
+    "sql_islands": 20,
+    "ttl_lru": 34,
+    "ts_validation": 26
+  },
+  "isolated_behavior_grades": {
+    "sql_islands": null,
+    "ttl_lru": null,
+    "ts_validation": null
+  },
+  "next_owned_arms": [
+    "2.5 GiB matched Flint scope",
+    "queued SQL grades",
+    "duplicate previews",
+    "DeepSeek at 4.5 GiB",
+    "Tandem native build",
+    "isolated 3.5 GiB Flint grades"
+  ],
+  "grading_observer_sha256": "88f69c8fef38ee8a20817a62c5e71a9908bd42fe6b272fe335f9638a25ad5c73"
+}
