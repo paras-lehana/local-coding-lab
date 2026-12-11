@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-11",
+  "scope": "First matched high-effort request only. The other five requests and the IQ2 owned postflight remain pending in this snapshot.",
+  "transfer_sha256": "1a13982c0991db5475289a33ba92e3144b0ced1a4703c40327ec6d64f985be3b",
+  "artifact": {
+    "bytes": 10640708064,
+    "filename": "K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+    "revision": "67c2e8af33a85a9cb168bbb10df0da5020b5c863",
+    "url": "https://huggingface.co/bartowski/K2-Horizon-MoVA-36B-A4B-GGUF/resolve/67c2e8af33a85a9cb168bbb10df0da5020b5c863/K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+    "sha256": "fbb995491ce8b999d644f53ec47cfee931e9e4f40f2e09c5f59af1223ee9e397"
+  },
+  "full_hash_verified": true,
+  "free_after_transfer_bytes": 9328074752,
+  "context": 2048,
+  "cache_type": "f16",
+  "cpu_kv_mib": 384,
+  "native_reasoning_cap": 128,
+  "request_output_cap": 192,
+  "deadline_seconds": 600,
+  "same_request_body_except_model_alias": true,
+  "q1": {
+    "finish_reason": "length",
+    "exact": false,
+    "benchmark": {
+      "wall_seconds": 20.062999999994645,
+      "finish_reason": "length",
+      "first_event_seconds": 1.0159999999959837,
+      "first_content_seconds": 14.046999999998661,
+      "error": null
+    },
+    "native_decode_tok_s": 10.032913208156895
+  },
+  "iq2": {
+    "finish_reason": "stop",
+    "visible_final": "READY",
+    "exact": true,
+    "benchmark": {
+      "wall_seconds": 31.5,
+      "finish_reason": "stop",
+      "first_event_seconds": 4.48399999999674,
+      "first_content_seconds": 30.98399999999674,
+      "error": null
+    },
+    "usage": {
+      "completion_tokens": 73,
+      "prompt_tokens": 17,
+      "total_tokens": 90,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_decode_tok_s": 2.6655285846842878,
+    "request_sha256": "f98b04d139a0b2a4cfee5eb0c549d6111c163cd2aba26825697a1fd8315358d0",
+    "response_sha256": "d383d3465da14adb1011d6eff5e82ba1ac0b4fe7127e4f9324460acd7f5d797e",
+    "stream_sha256": "b601c1d58176b199571630684f6132a7b94b78a2fcc17d5a2dd4e3fdc2190316"
+  }
+}
