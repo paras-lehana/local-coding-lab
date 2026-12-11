@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · follow the Tandem deadline and resume inference.** Verified the stopped compiler's retained work, watched the isolated checks finish, and observed the compact Coder q8 retry process its exact SQLite prompt. Checked the Sarvam target and both model restore sources against their published pins and returned GGUF headers. [Handoff evidence](../reports/2026-12-12-tandem-deadline-and-coder-handoff.json)
+
 **12 December · continue through the compiler window.** Verified the Flint publisher-sampler observer and ran two isolated checks on the previously graded Python source. Recorded what happened to RAM when the grading VM exited on its own. The frozen benchmark score and the live sampler schedule retain their original evidence. [Constructor checks and memory samples](../reports/2026-12-12-flint11-ttl-constructor-diagnostics.json)
 
 **12 December · continue the full model campaign.** Linked all three isolated Flint 1.1 coding results to their exact paired replies. Validated the in-memory ledger append and preserved the published seals while the guarded Tandem build progressed. The other model checklists retain their pending items. [Graded append preflight](../reports/2026-12-12-flint11-graded-ledger-preflight.json)

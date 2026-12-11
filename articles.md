@@ -1,5 +1,7 @@
 # Article ledger: claims, evidence and experiments
 
+**12 December · Tandem closes its first timed CUDA build slice.** This pass kept **85** actions. A dry run confirms **172** actions remaining, including linking the server. The next slice waits behind the current model queue. The paired engine performance test still needs a runnable fork. [Build receipt and handoff](reports/2026-12-12-tandem-deadline-and-coder-handoff.json)
+
 **11 December · verify the remaining Tandem build.** Stock SM86 is linked and all nine pinned runtime files reverified. A stock Ninja dry run lists six UI provisioning and relink actions. Preserve the existing verified files for the pair. Tandem has **257** remaining actions, beginning with mmvq.cu. The resume waits for the exact 4.5 GiB DeepSeek follow-up to close or defer, then checks for an idle engine and existing compiler or WSL workload. It uses one Ninja job with GPU execution masked, 3 GiB available RAM at entry and a 2.5 GiB RAM stop. E: retains the existing 5 GiB compile reserve. The build and all paired GPU measurements remain open. [Verified upstream files](reports/2026-12-11-tandem-stock-complete-and-canvas-linux-controls.json) · [Tandem build and replay preflight](reports/2026-12-11-tandem-targeted-cuda-and-wire-collector.json)
 
 ## 9 December 2026 · eleven articles on local coding

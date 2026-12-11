@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-12",
+  "compiler": {
+    "outcome": "clean deadline closure",
+    "initial_pending_actions": 257,
+    "completed_actions": 85,
+    "remaining_actions": 172,
+    "owned_job_empty": true,
+    "owned_process_exited": true,
+    "cleanup_errors": [],
+    "lowest_sample": {
+      "ram_available_bytes": 4781121536,
+      "commit_available_bytes": 22460862464,
+      "disk_free_bytes": 5841629184
+    },
+    "sample_count": 3408,
+    "compile_receipt_sha256": "00fc9e33171191ce966ca138d7068d82d67edd9f3409cddac58bca199d1beb3c",
+    "post_close_dry_run_sha256": "8fe493c34f0b32a54ea4d09c17d2cede39dfa6b19b453ea8c6386c023bc7e0bc",
+    "engine_inference_started": false
+  },
+  "flint_isolated_recheck": {
+    "different_inference_count": 0,
+    "same_frozen_counts": {
+      "sql_islands": [
+        0,
+        20
+      ],
+      "ttl_lru": [
+        34,
+        34
+      ],
+      "ts_validation": [
+        24,
+        26
+      ]
+    },
+    "sql_receipt_sha256": "19afcc03e00a771af09091ce1225731896e0118c57a2fb6a8a7f5c18c45cd45a",
+    "python_and_typescript_receipt_sha256": "958d5dcd38d16ba2954c0209889d00ecc4f9d92c80248cb204f257eb3c084609"
+  },
+  "coder_retry": {
+    "state": "native SQLite request in progress at capture",
+    "engine_alive_and_owned": true,
+    "working_set_gib": 1.5,
+    "slot_tokens": 4096,
+    "kv_k": "q8_0",
+    "kv_v": "q8_0",
+    "ram_gib_samples": [
+      5.778896331787109,
+      6.132198333740234
+    ],
+    "commit_gib_samples": [
+      22.501602172851562,
+      22.996170043945312
+    ],
+    "native_prompt_tokens": 117,
+    "native_render_sha256": "47f1353f3b4ce793816f9358a386463c694f52b467cba202cde4871ef694e124",
+    "request_sha256": "f35e79f24860975f70a7d5f76ef5c30dff285d2dd9c84d023ea0970f48f3c6c3",
+    "remaining_case_results": null
+  },
+  "sarvam_storage": {
+    "observed_free_gib": 5.522,
+    "physical_allocations_of_reviewed_donors_gib": [
+      9.91,
+      8.408
+    ],
+    "projected_after_both_gib": 23.84,
+    "transfer_and_reserve_gib": 22.779,
+    "pin_witnesses": [
+      {
+        "role": "Sarvam target",
+        "revision": "224bcb4aa50bf6fdd79fbbaded19dde2782e2c0c",
+        "expected_full_sha256": "c67b7b403dcdf27c08bd319125e3c4d09e45cc213d0bf4f2e4900aa2ca55d62b",
+        "publisher_size_bytes": 11036736448,
+        "first_eight_bytes_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6"
+      },
+      {
+        "role": "k2-mova-iq2",
+        "revision": "67c2e8af33a85a9cb168bbb10df0da5020b5c863",
+        "expected_full_sha256": "fbb995491ce8b999d644f53ec47cfee931e9e4f40f2e09c5f59af1223ee9e397",
+        "publisher_size_bytes": 10640708064,
+        "first_eight_bytes_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6"
+      },
+      {
+        "role": "qwen-coder32-iq2",
+        "revision": "40b525506a4f98ed425882fa6dfc90cc8139065e",
+        "expected_full_sha256": "6459f054204ab5c412b1240f2ab3bde4527aa6495d24156f01f38076a1bccdeb",
+        "publisher_size_bytes": 9028250592,
+        "first_eight_bytes_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6"
+      }
+    ],
+    "witness_sha256": "14643738efd2fd7acc0d190379180d806ca63f5182c79c667c1d24fd3c62fc35",
+    "weight_files_rotated_during_check": 0
+  }
+}
