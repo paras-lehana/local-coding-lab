@@ -212,6 +212,20 @@ again. Review facts and citations from completed answers separately. Zero or
 512 MiB of expert cache is a separate server setting from the prompt's token
 cache.
 
+The pinned stock and Tandem sources emit cumulative expert-cache statistics
+when they destroy the model context. Use the same idle-sleep setting in both
+arms to collect this footer after the last request, while keeping each request
+gap shorter than the timeout. A passive `/props` check can confirm sleep and
+the native log must contain the footer before stopping the owned process.
+Check that no reload or early sleep split the three turns. Keep native
+microbatch counters cumulative per server process. When a disabled-cache arm
+or a forced stop yields no footer, record that as missing telemetry. The
+response's per-turn token and timing evidence can still be reviewed. This
+collection route is source-verified and awaits the native paired trial. The
+collector CLI already completed all three exact turns against a loopback
+fixture and refused a fourth stream that omitted its terminal event.
+[Source pins and CLI evidence](../reports/2026-12-11-tandem-native-footer-and-wire-loopback.json)
+
 9 November private-client observability addendum: the original private audit
 does not timestamp each streamed event, so its exact first-visible latency
 cannot be reconstructed from occasional progress polls. A derived client is

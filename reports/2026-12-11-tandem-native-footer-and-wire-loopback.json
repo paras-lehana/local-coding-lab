@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-11",
+  "scope": "Exact collector CLI integration with a loopback fixture plus static source verification of cache footer collection",
+  "collector_cases": [
+    {
+      "case": "cold",
+      "exit": 0,
+      "status": "received",
+      "request_sha256": "62800ea9c84a5b66b58ab0903a705a5ee6ea1095f97a8c60f6063281858458bc",
+      "answered": true,
+      "collection_sha256": "aa751f8281ac8f9440dcfee1a7ead83026f72ddcf2ac3314ad079dab6565ad46",
+      "stream_sha256": "52e0c81b4c93f9a4e6f002c22d3dd50cccc4d592e49dea33fbcb0bed76990b3d"
+    },
+    {
+      "case": "repeat",
+      "exit": 0,
+      "status": "received",
+      "request_sha256": "62800ea9c84a5b66b58ab0903a705a5ee6ea1095f97a8c60f6063281858458bc",
+      "answered": true,
+      "collection_sha256": "e64f7e9fe17905578ba9c303bd7de7c461ea90a914f48aa5e5c484eb4d7ccf0a",
+      "stream_sha256": "1bbfa69c5b0506d56cf428d2d31f01aff3885959aa3144238508a57a4b233cf5"
+    },
+    {
+      "case": "middle-edit",
+      "exit": 0,
+      "status": "received",
+      "request_sha256": "6b5779b581abbdb2629a015a34bef9eed39a7127505dc44d5376d9213da7ad59",
+      "answered": true,
+      "collection_sha256": "03beea4202688f51232489312560fc3258c829f71d16c488abad8808e9d2da5c",
+      "stream_sha256": "b9df475f2bb2511fbe1a8562baf2c89efd4eda88ca6722bbf62f8eeb715e0496"
+    },
+    {
+      "case": "cold",
+      "exit": 1,
+      "status": "transport-or-collection-error",
+      "request_sha256": "62800ea9c84a5b66b58ab0903a705a5ee6ea1095f97a8c60f6063281858458bc",
+      "answered": false,
+      "collection_sha256": "4862b1321f5aee8c6e55fff78c8732b7206e78fbd70a9dc71335867471b34c39",
+      "stream_sha256": "31e7c30bec61dd37e2c80932628da3245fcf8f5e0702ddcc6879a81ee9ef30cb"
+    }
+  ],
+  "source_sha256": {
+    "stock": {
+      "tools/server/server-context.cpp": "01392468926e7975e2cbc7fc484918e797de715d279b0b8ce7cbf7a35ecd9459",
+      "tools/server/server-queue.cpp": "c767abbf9415b02689221fc83d234bb9e04a32da006b62df3558d7f6f331ba8b",
+      "src/llama-moe-cache.cpp": "374684593d574c3c69672e26cc161388f918cd81e03b53879201e5ead5694570",
+      "common/arg.cpp": "288c28c729fb2ebe0c103778a32affa3ad39863af7b030cfb34d1b3c94841773"
+    },
+    "tandem": {
+      "tools/server/server-context.cpp": "8c2a3f533e071192b567e4802310257a464974f349acd9c05f7226b743d7f1dd",
+      "tools/server/server-queue.cpp": "c767abbf9415b02689221fc83d234bb9e04a32da006b62df3558d7f6f331ba8b",
+      "src/llama-moe-cache.cpp": "b9566aec2238c782d3c67ddb76e8cc516f210abe45f172816c5da3ff7e040f03",
+      "common/arg.cpp": "04f608a8df8c88f3dc7227b35e867bac5e04991fcd413c89f53df8742ef5f60d"
+    }
+  },
+  "planned": {
+    "hold_constant": "Same sleep interval and one server process per seed and arm.",
+    "collect": "Wait after the final request, poll only passive properties, then require the native footer before normal scoped cleanup.",
+    "native_stats_scope": "Cumulative per engine process and native microbatch bucket.",
+    "when_missing": "Null and reason. No traffic or hit count inferred from a missing footer."
+  },
+  "native_inference_observed_for_this_control": false
+}
