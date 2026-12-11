@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-11",
+  "model": "Magistral Small 1.2 24B 2509 UD-IQ2_XXS",
+  "arm": "concise",
+  "profile": {
+    "context_tokens": 4096,
+    "total_output_tokens": 2048,
+    "deadline_seconds_per_task": 1200,
+    "reasoning_budget_tokens": 128,
+    "kv": "CPU f16",
+    "resident_ceiling_gib": 3.5,
+    "load_min_ram_free_gib": 7.625,
+    "load_min_commit_available_gib": 12,
+    "stop_min_ram_free_gib": 3
+  },
+  "sqlite_source_receipt_sha256": "5c362f76a7e53250287319b413a42f210748377cd491f5cf2c11cefc53c94012",
+  "python": {
+    "request_sha256": "f10d35a2e48b942d5f2b841da84dcc2df3d7926e5cf89713ab1d918ab70c45ec",
+    "render": {
+      "template_sha256": "a557bebf6c4d79b10f57c5b294bed4173c5b9cd8b1d26e7301edcc089a14eaf4",
+      "tokens": 175
+    },
+    "collector_case": {
+      "task": "ttl_lru",
+      "status": "incomplete",
+      "finish_reason": null,
+      "request_sha256": "f10d35a2e48b942d5f2b841da84dcc2df3d7926e5cf89713ab1d918ab70c45ec",
+      "response_sha256": null,
+      "usage": null,
+      "native_timing": null,
+      "wire": null,
+      "input_tokens": 175,
+      "worker_error": "whole_prompt_deadline",
+      "behavior_grade": null
+    },
+    "case_sha256": "295d51ead5733e92ee7cd9d63b44ad7cda0e066742e8d403e6412ec4268bf228",
+    "stream_sha256": "e4db7352bd3d4549bb4915d99afe967c80aa8429aedaacb0d9d9970e361f832f",
+    "events": 363,
+    "first_visible_seconds": 46.15699999999197,
+    "last_event_seconds": 1198.1879999999946,
+    "visible_characters": 1591,
+    "visible_sha256": "7b596607049605c4c7939b736f93c55af926b0b50ead5e549440b26bf6a861d4",
+    "reasoning_characters": 0,
+    "native_task": 144,
+    "last_printed_native_generated_tokens": 363,
+    "last_printed_native_tok_per_second": 0.31
+  },
+  "next_typescript": {
+    "request_sha256": "52b26f6123003abac24470727404d803273aaa00703038bbf0aaf4205b45c4b7",
+    "render": {
+      "template_sha256": "57ca98f1beb4dd783f01aa6d67515601d9afbc15becce15fe39b63a1cfefd159",
+      "tokens": 199
+    },
+    "native_task": 518,
+    "status_at_review": "in-progress"
+  },
+  "behavior_score": null,
+  "full_job_closed_at_review": false
+}
