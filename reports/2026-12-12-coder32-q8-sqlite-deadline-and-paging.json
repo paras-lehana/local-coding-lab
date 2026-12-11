@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-12",
+  "model": "Qwen2.5 Coder 32B Instruct IQ2_XXS",
+  "native_profile": {
+    "context_tokens": 4096,
+    "kv_k": "q8_0",
+    "kv_v": "q8_0",
+    "resident_ceiling_gib": 1.5,
+    "mapped_weights_mib": 8604.31,
+    "cpu_kv_allocated_mib": 544.0
+  },
+  "handoff_report_sha256": "b33b6c86e02a8b23cade0926d2f80fa2fd5fba697c95b7083369fde89345329d",
+  "original_sqlite_case": {
+    "disposition": "whole_prompt_deadline",
+    "deadline_seconds": 1200,
+    "input_tokens": 117,
+    "first_visible_seconds": 60.859,
+    "visible_characters": 526,
+    "last_wire_event_seconds": 1197.281,
+    "terminal_reply_available": false,
+    "score": null,
+    "request_sha256": "f35e79f24860975f70a7d5f76ef5c30dff285d2dd9c84d023ea0970f48f3c6c3",
+    "case_sha256": "f7943536facae16b7bee20f33467d680e2265ca7fc90ce1bf007c6bca2cef54c",
+    "wire_events_sha256": "24d74d43ef441ac861c49f9391ffca532f257d27d5b8cc0b07417ba9cdbacbb9"
+  },
+  "passive_decode_window": {
+    "whole_process_measurement_seconds": 34.14,
+    "volume_measurement_seconds": 34.134,
+    "model_process_page_faults": 8633068,
+    "model_process_cpu_seconds": 64.875,
+    "model_process_explicit_read_counter_delta_bytes": 0,
+    "whole_volume_disk_read_bytes": 27951568384,
+    "whole_volume_read_mib_per_second": 780.94,
+    "minimum_available_ram_bytes": 6851084288,
+    "first_working_set_bytes": 1610371072,
+    "peak_working_set_bytes": 1610592256,
+    "added_visible_characters": 12,
+    "sample_source_sha256": "a4db57531f0f5412d630b9a56cd9e18a65ae5a9f041885fa40585c7fc164da0b",
+    "attribution_scope": "Windows reports combined page faults for the process and disk reads for the full E: volume."
+  },
+  "python_followup": {
+    "state": "native TTL/LRU request in progress at capture",
+    "input_tokens": 171,
+    "request_sha256": "866194202d5e3155cd6891c789d79bcbc8f5e540c478596d030250b9ddff9daf",
+    "render_sha256": "17ec77f0161a5da7cc67f3724aa83126f67b927b87099ae2af9c77a57e03e6ed"
+  }
+}

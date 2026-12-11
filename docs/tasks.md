@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December · close compact Coder's SQLite retry at its deadline.** The 4K CPU q8 profile delivered **526 visible characters** and reached **1,200 seconds** with no terminal reply. The exact stream remains ungraded. The native server then accepted the **171-token** Python TTL/LRU request in the same scope. [Deadline and handoff](../reports/2026-12-12-coder32-q8-sqlite-deadline-and-paging.json)
+
 **12 December · hand the completed Tandem slice back to inference.** The one-hour deadline stopped the compiler cleanly after **85 retained build actions**. The verified dry run had **172** actions left. The isolated Flint recheck reproduced the same frozen counts. The queued 4K CPU q8 Coder retry cleared its **5.625 GiB** RAM floor and began the **117-token** SQLite case. The exact Sarvam, K2 and Coder publisher revisions all returned their expected GGUF header. Sarvam's transfer follows the scoped retries and fresh capacity checks. [Handoff evidence](../reports/2026-12-12-tandem-deadline-and-coder-handoff.json)
 
 **12 December · confirm Flint 1.1's Python constructor defects in isolation.** The original reply accepted both NaN TTL and a Boolean capacity. Advancing the fake clock left the NaN entry readable. A Linux retry succeeded with the same answer and test program after the first runner imported a Windows-only dependency. The original 34/34 frozen behavior result remains recorded. [Evidence](../reports/2026-12-12-flint11-ttl-constructor-diagnostics.json)
