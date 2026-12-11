@@ -5878,3 +5878,5 @@ nativeON outputs and actual VS Code coding remain pending. No permission questio
 2026-12-11 21:09 IST continuation. Checked 42 manifest-matched private paged-table previews. The 303 MiB figure is a logical estimate before full validation. Verified one actual exact public copy, proved the changed-byte refusal, and registered the cleanup observer after the SQLite grader. No campaign preview deletion ran at this step.
 
 2026-12-11 21:21 IST continuation. Verified Bolt 74B's exact tensor directory and authored CPU controls. The initial unscaled NVFP4 operator refused its inputs. The scaled operator applied 2x and 0.5x correctly. Thinking off and the documented medium switch rendered distinctly; named low and high matched on this fixture. The exact 2K launch worker is registered after the idle cleanup and remains disk-gated.
+
+2026-12-11 21:23 IST continuation. The original DeepSeek TTL/LRU request hit its deadline with 1193 visible characters and no behavior grade. Preserved the request and stream, verified the last decode counter, and checked that the exact next TypeScript prompt reached the still-owned CPU listener.

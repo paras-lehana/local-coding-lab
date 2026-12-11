@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-11",
+  "model": "DeepSeek-R1-Distill-Qwen-32B IQ2_XXS",
+  "scope": "Terminal Python TTL/LRU request at zero-token cue with the 4K q8 CPU job proceeding to TypeScript",
+  "profile": {
+    "context_tokens": 4096,
+    "cpu_kv": "q8_0",
+    "resident_ceiling_gib": 3,
+    "deadline_seconds": 1200,
+    "output_cap": 2048
+  },
+  "coding_preflight_sha256": "a85304cd10897242ea2151f0666f606663765559bd4c85bf55b17431a187fdc0",
+  "case_receipt_sha256": "542ba68edfa0a2c3186700de68d30b79978feaf5f063408b6447d0f5657a6059",
+  "exact_ttl_lru_capture": {
+    "case": {
+      "status": "incomplete",
+      "finish_reason": null,
+      "error": "whole_prompt_deadline",
+      "render": {
+        "frozen_prompt_sha256": "3383e1e24fb23965296b15aaa4bc9f1c4a565f6aa16e92aba92ae56d33110c61",
+        "render_sha256": "55cda8d5b44b37beb81706391c4eb81b101094a542a669ccffa85a37b0f58e13",
+        "prompt_tokens": 155,
+        "token_ids_sha256": "a8c8116dec8557ec1983ecac53a9cee313c570adbe79cc31cd505e2b044c6558"
+      },
+      "request_sha256": "623782075339710afce48753fb6058c6bca3a092c61302b8b3da10f01c7c17d8",
+      "response_sha256": null,
+      "usage": null,
+      "timings": null,
+      "wire": null,
+      "behavior_grade": null
+    },
+    "stream": {
+      "events_sha256": "b2abccbfe03a712d36849eb246849c72a16dadf4a71dca094dcbd6e830f7b212",
+      "event_count": 292,
+      "finish_reasons": [],
+      "visible_characters": 1193,
+      "reasoning_events": 20,
+      "first_visible_seconds": 135.17200000000594,
+      "last_event_seconds": 1198.4689999999973
+    },
+    "visible_sha256": "f56b681872e74428ab1a6a7a461dcf71fc16075f8953920d072784f28d160bf6",
+    "behavior_score": null,
+    "source_review_required": false
+  },
+  "terminal_native_timing_counter": {
+    "task_id": 136,
+    "generated_tokens": 295,
+    "tokens_per_second": 0.25
+  },
+  "next_delivered_render": {
+    "frozen_prompt_sha256": "1a23a5f679558fa3242562447508dc001d4d4f16f9571f105804987cf2dadc7e",
+    "render_sha256": "0f6a03b02f5b24e529347528bb880ac0c3f4b384c31e3a2e6a4b95416e0c1050",
+    "prompt_tokens": 176,
+    "token_ids_sha256": "8b5ba99d1bdb689065bedf0c53aaacd8c81393f0c94d6fa2fcb7736c7a122981",
+    "request_sha256": "c5b33cd7c5f997d2a998210220824bdc1aa4b536b7843738ec260ff2b01f90af"
+  },
+  "limits": "The TTL/LRU request reached the deadline. Its partial stream has no executable quality score. The whole Job is still active."
+}
