@@ -1,5 +1,7 @@
 # Experiment coverage index
 
+**11 December · verify the stock f16 replay row.** The read-only append now checks four DeepSeek replay rows against all 1,484 canonical seals. Identical stock-template delivery is measured separately from answer completion. [Paired evidence and row pins](../reports/2026-12-11-r1-distill32-archived-stock-kv-pair-ledger-preflight.json)
+
 **11 December · verify the DeepSeek replay delta.** Three new rows record inline and two archived delivery styles separately. All **1,484** canonical seals passed the check. The preview distinguishes exact supplied file bytes from newly requested reads and retains deadline rows without a factual grade. [Verified delta](../reports/2026-12-11-r1-distill32-archived-q8-pair-ledger-preflight.json)
 
 **11 December · seal the DeepSeek reasoning-transition tests.** Six newly sealed attempts preserve the zero-token baseline, zero-token cue, and 32-token cue. All six reached terminal replies and failed the raw exact-match contract. The separate content check records whether exactly two leading newlines were the only difference. The matrix has **1,484 attempts across 1,629 configurations and 354 columns**. All 1,478 previous seals match. [Paged tables and manifest](../reports/2026-12-11-experiment-tables-r1-distill32-transition-v1/index.md)

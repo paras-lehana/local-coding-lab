@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · compare stock q8 and f16 at fixed 4K.** Both processed the same **1,454-token** rendering of all six archived files. f16 reserved **1,024 MiB** of CPU KV, against **544 MiB** with q8 at the same **2 GiB** resident ceiling. Both reached the 1,200 s cutoff. The f16 stream contained 182 visible characters with no completed answer. [Matched stock pair and verified rows](../reports/2026-12-11-r1-distill32-archived-stock-kv-pair-ledger-preflight.json)
+
 **11 December · pin Bolt 74B's text and projector.** The text prefix matches the local model constructor. The 64 KiB projector inventory matches the registered projector type. The intact text file needs 33.01 GiB free with the normal reserve. The community file saves 74.8 MiB and does not change admission. Bolt still awaits a native reply. [Standalone record and exact preflight](model-research/2026-12-11/nemotron-bolt-74b.md)
 
 **11 December · intact Flint 1.1 frozen coding queued.** Run SQLite interval merging, Python TTL/LRU and strict TypeScript with the same concise system message and question bytes used by Mistral Small. Preserve Flint's pinned 4K CPU f16 launch and its 128-token reasoning ceiling. Raise the resident ceiling from 2 to 3.5 GiB and require 7.625 GiB available RAM with 12 GiB commit available before loading. The transport controls passed all three exact cases and rejected a slot overflow and a token-count mismatch. Flint follows the two Magistral arms. [Pinned case and controls](../reports/2026-12-11-flint11-iq2-frozen-code-preflight.json)

@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-11",
+  "verified_identical_native_delivery": {
+    "render_sha256": "59308ad75abd6e52822c9f1041dc8419b1a07e5589bdb2c458a0265f901e8e33",
+    "token_ids_sha256": "812cd299233b346db8b6899af29a8e0c6a9ada6fdd84241973f2823af1e840e6",
+    "native_input_tokens": 1454,
+    "returned_bodies_in_live_render": 6,
+    "native_tool_call_groups": 0,
+    "reference_hashes": [
+      "b608178f6d54602e2ee5d677e110fc5b59d948a58f447d64d9a9a65242290687",
+      "7f116436a765d819e32ba509020e30c28bb1a61cfc50d75d8e111611d37d6233",
+      "1ab9238a76367944c82094488fded6e8daadc420821fadf47e30d0df2a41da9c"
+    ],
+    "source_bundle_sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a"
+  },
+  "q8_savings_vs_f16_cpu_kv_mib": 480.0,
+  "arms": {
+    "stock-q8": {
+      "source_report_sha256": "0fca3e4476a55b9a57d12483bd7cff8dbc53cb09fe9233af9485c545dd6515f5",
+      "source_report": "reports/2026-12-11-r1-distill32-archived-stock-q8-closed.json",
+      "cpu_kv_mib": 544.0,
+      "process_peak_resident_gib": 2.0000228881835938,
+      "minimum_available_ram_gib": 6.596469879150391,
+      "passive_ram_exit": {
+        "receipt_sha256": "979feb8dd59d9e7692ed7a337f9e9d72b132296968116fb5d8a3ddb2e55f8abc",
+        "last_available_before_bytes": 7456858112,
+        "first_available_after_bytes": 9680343040,
+        "observed_delta_bytes": 2223484928,
+        "seconds_between_samples": 2.0,
+        "last_owned_working_set_bytes": 2147401728,
+        "other_llama_pid_count_at_first_sample": 0,
+        "resource_intervention": false
+      },
+      "last_prefill_progress": {
+        "tokens_processed": 1440,
+        "seconds": 498.14
+      },
+      "final_status": "incomplete",
+      "error": "whole_prompt_deadline",
+      "visible_characters": 407,
+      "first_visible_seconds": 507.23399999999674,
+      "grade": null
+    },
+    "stock-f16": {
+      "source_report_sha256": "8bd468317a3f72042a209365f60735b1ed5b6a38c2ba9ca696e5134c6c345cff",
+      "source_report": "reports/2026-12-11-r1-distill32-archived-stock-f16-closed.json",
+      "cpu_kv_mib": 1024.0,
+      "process_peak_resident_gib": 2.000019073486328,
+      "minimum_available_ram_gib": 5.8108978271484375,
+      "passive_ram_exit": {
+        "receipt_sha256": "7f4d3c904a82fe66a533c363af02c67508da73cf1211a5960262d4e16593c85c",
+        "last_available_before_bytes": 6915854336,
+        "first_available_after_bytes": 9323937792,
+        "observed_delta_bytes": 2408083456,
+        "seconds_between_samples": 2.0,
+        "last_owned_working_set_bytes": 2147209216,
+        "other_llama_pid_count_at_first_sample": 0,
+        "resource_intervention": false
+      },
+      "last_prefill_progress": {
+        "tokens_processed": 1440,
+        "seconds": 570.39
+      },
+      "final_status": "incomplete",
+      "error": "whole_prompt_deadline",
+      "visible_characters": 182,
+      "first_visible_seconds": 579.0780000000086,
+      "grade": null
+    }
+  },
+  "scope": "One 4K CPU slot and 2 GiB resident ceiling. Cache precision changes; identical rendered text and token IDs. Host cache state and other application load can differ across runs.",
+  "checked_ledger_delta": {
+    "ledger_source_sha256": "3a6db45474fc816a1f378db0c660b18459d2d1180c0514c43cabccb72ce974b9",
+    "earlier_attempts_verified": 1484,
+    "verified_delta": [
+      {
+        "id": "deepseek-r1-distill-qwen-32b-iq2-xxs.supplied-six-files-inline.r1",
+        "integrity_sha256": "47bf859a428203e3f7c6a291602ca749fc7a77063d879e7425034e064fda9abf",
+        "outcome": "deadline"
+      },
+      {
+        "id": "deepseek-r1-distill-qwen-32b-iq2-xxs.supplied-six-files-stock-q8.r1",
+        "integrity_sha256": "6308ee9badd4b3d885716d70eb9b29818d56892bd928c250896a5e383d33f08a",
+        "outcome": "deadline"
+      },
+      {
+        "id": "deepseek-r1-distill-qwen-32b-iq2-xxs.supplied-six-files-repaired-q8.r1",
+        "integrity_sha256": "ea16f9eaf1c93a0622bf44c7877997178fd810d23cdbac650b9abf4ba55693e0",
+        "outcome": "deadline"
+      },
+      {
+        "id": "deepseek-r1-distill-qwen-32b-iq2-xxs.supplied-six-files-stock-f16.r1",
+        "integrity_sha256": "585fcb205b93b33450339ae98f660073d853116fbb579e8f7a5f1d836c77a5da",
+        "outcome": "deadline"
+      }
+    ],
+    "canonical_ledger_changed": false
+  }
+}
