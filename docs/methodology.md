@@ -188,12 +188,29 @@ timer for each request; do not mix these two interpretations in one table.
 The first matched stock/Tandem cache replay uses [the prepared request generator](../scripts/prepare_tandem_replay.py)
 to deliver six fixed file returns to both engines. Send each seed's cold,
 identical repeat and single-edit request in that order, starting from a fresh
-slot for each seed. The native preview measured 2,125 input tokens and a
+server process for each seed and cache arm. Check `/health`, `/v1/models` and
+`/props` without generating a warm-up prompt. Turn off saved prompt snapshots
+and shifted chunk reuse with `--cache-ram 0 --cache-reuse 0` while retaining the
+active slot's `cache_prompt: true`. Record Windows standby and disk counters
+at startup because restarting a process does not empty the OS file cache. The
+native preview measured 2,125 input tokens and a
 1,254-token common prefix with the edited payload. A 4K slot has 947 tokens
 left beyond the 1,024-token answer reserve. Ground the expected retry value
 against the version in the payload. This fixed replay isolates input and
 cache state and leaves live file discovery and editor coding to their own
 cases. [Token measurements and request hashes](../reports/2026-12-11-tandem-paired-wire-budget-and-fork-stop.json)
+
+Run [the exact-body worker](../scripts/collect_tandem_replay_turn.py) once per
+turn under the existing listener ownership, whole-request deadline and resource
+checks. The worker saves the transmitted body, streamed events including
+`[DONE]`, response and token-control receipt. A closed socket without `[DONE]`
+leaves diagnostic events without a completed answer. Both engines expose the
+same native prompt and cache counters. Check 2,125 total input tokens, zero
+cached tokens on cold starts, and at most 1,254 cached tokens after the edit.
+Record repeat reuse even if the hybrid slot must process part of the prefix
+again. Review facts and citations from completed answers separately. Zero or
+512 MiB of expert cache is a separate server setting from the prompt's token
+cache.
 
 9 November private-client observability addendum: the original private audit
 does not timestamp each streamed event, so its exact first-visible latency

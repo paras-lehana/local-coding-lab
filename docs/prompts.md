@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · continue the December engine trials and next-model queue.** Completed 14 independent Tandem CUDA objects after the full compiler queue hit the available-RAM guard. Verified the exact replay transport and required stream completion independently of token reuse. [Build and transport evidence](../reports/2026-12-11-tandem-targeted-cuda-and-wire-collector.json)
+
 **11 December · continue the paired engine experiment with a frozen replay.** Prepared identical cold/repeat inputs and a verified edit in a real fixture file for each seed. Measured the occupied slot offline, preserving live discovery and editor cases as independent tests. The guarded Tandem compile closed cleanly with 271 actions left. [Pair preparation and build closure](../reports/2026-12-11-tandem-paired-wire-budget-and-fork-stop.json)
 
 **11 December · continue toward the next model with apps open.** Measured activity in the largest desktop working set, kept the active renderer open, verified the installed DeepSeek preflight in a fresh scope, and recovered disk space from completed stock build intermediates. The live Tandem fork uses the existing compiler guards. [Screening, verified preflight and storage](../reports/2026-12-11-tandem-ram-review-and-disk-headroom.json)

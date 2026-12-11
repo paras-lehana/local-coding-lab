@@ -51,11 +51,11 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         raise ValueError("Benchmark redirects are disabled")
 
 
-def stream_turn(endpoint: str, payload: dict, output: Path, started: float,
-                timeout: float = 1200) -> dict:
+def stream_turn(endpoint: str, payload: dict | bytes, output: Path, started: float,
+                timeout: float = 1200, *, require_done: bool = False) -> dict:
     """Collect streamed reasoning, final text and fragmented tool calls separately."""
     request = urllib.request.Request(endpoint + "/chat/completions",
-                                     data=json.dumps(payload).encode(),
+                                     data=payload if isinstance(payload, bytes) else json.dumps(payload).encode(),
                                      headers={"Content-Type": "application/json"})
     opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), NoRedirect())
     text, reasoning, calls = [], [], {}
@@ -70,6 +70,9 @@ def stream_turn(endpoint: str, payload: dict, output: Path, started: float,
                     continue
                 data = decoded[5:].strip()
                 if data == "[DONE]":
+                    if require_done:
+                        evidence.write(json.dumps({"seconds": time.monotonic() - started,
+                                                   "terminal": "[DONE]"}) + "\n")
                     break
                 event = json.loads(data)
                 elapsed = time.monotonic() - started
@@ -102,6 +105,9 @@ def stream_turn(endpoint: str, payload: dict, output: Path, started: float,
                             item["function"][key] += fragment.get("function", {}).get(key, "")
                     if choice.get("finish_reason"):
                         result["finish_reason"] = choice["finish_reason"]
+            else:
+                if require_done:
+                    raise ValueError("Stream closed before the [DONE] event")
     result.update(content="".join(text), reasoning_content="".join(reasoning),
                   tool_calls=[calls[index] for index in sorted(calls)])
     return result

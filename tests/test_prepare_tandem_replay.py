@@ -1,10 +1,12 @@
 import json
 from pathlib import Path
 import sys
+import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from prepare_tandem_replay import ROUTE, SEEDS, frozen_inputs, packets
+from collect_tandem_replay_turn import analyze_turn, read_frozen_request
+from prepare_tandem_replay import ROUTE, SEEDS, digest, frozen_inputs, packets
 
 
 class TandemReplayPreparationTest(unittest.TestCase):
@@ -41,3 +43,38 @@ class TandemReplayPreparationTest(unittest.TestCase):
                 if label == "middle-edit":
                     expected[ROUTE] = expected[ROUTE].replace("retries = 0\n", "retries = 2\n", 1)
                 self.assertEqual(returned, expected)
+
+    def test_declared_hash_cannot_substitute_new_request_bytes(self):
+        seed = SEEDS[0]
+        raw = packets(seed, *frozen_inputs())["cold"]
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            packet = directory / f"seed-{seed}-cold.json"
+            manifest = directory / "manifest.json"
+            for candidate in (raw, raw + b"\n"):
+                packet.write_bytes(candidate)
+                manifest.write_text(json.dumps({"seeds": {str(seed): {"repeat": {
+                    "file": packet.name, "sha256": digest(candidate),
+                }}}}), encoding="utf-8")
+                if candidate == raw:
+                    self.assertEqual(read_frozen_request(directory, seed, "repeat"), raw)
+                else:
+                    with self.assertRaisesRegex(ValueError, "frozen replay"):
+                        read_frozen_request(directory, seed, "repeat")
+
+    def test_cache_reuse_controls_separate_from_answer_completion(self):
+        reply = {"finish_reason": "stop", "content": "{}", "usage": {
+            "prompt_tokens": 2125, "prompt_tokens_details": {"cached_tokens": 1254}},
+            "timings": {"cache_n": 1254, "prompt_n": 871}}
+        self.assertTrue(analyze_turn("middle-edit", reply)["matches_token_controls"])
+        cold = analyze_turn("cold", reply)
+        self.assertTrue(cold["complete_final"])
+        self.assertFalse(cold["matches_token_controls"])
+        reply["usage"]["prompt_tokens_details"]["cached_tokens"] = 1255
+        reply["timings"].update(cache_n=1255, prompt_n=870)
+        self.assertFalse(analyze_turn("middle-edit", reply)["matches_token_controls"])
+        self.assertTrue(analyze_turn("repeat", reply)["matches_token_controls"])
+        reply["finish_reason"] = "length"
+        self.assertFalse(analyze_turn("repeat", reply)["complete_final"])
+        reply["timings"]["draft_n"] = 1
+        self.assertFalse(analyze_turn("repeat", reply)["matches_token_controls"])

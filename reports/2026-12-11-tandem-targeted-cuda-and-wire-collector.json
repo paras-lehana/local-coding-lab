@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-11",
+  "kind": "native compiler recovery and exact request transport controls",
+  "observed_utc": "2026-12-11T11:34:53.235646+00:00",
+  "configured_fork": "4220f7f5322e760306500abdfc9b26d0bab0a046",
+  "full_queue_resume": {
+    "same_pending_actions": 271,
+    "new_outputs": 0,
+    "first_pending_object": "mmvq.cu.obj",
+    "last_ram_bytes": 2615070720,
+    "stop_reason": "available-ram",
+    "job_empty": true,
+    "closure_sha256": "f62c7b2451c68ceeac8ba42337ef42dde5c65854edaa22540f1f2986d639773e"
+  },
+  "independent_cuda_targets": {
+    "compile_definitions_sha256": {
+      "build.ninja": "053a6c8b7351e93172c71a22ce5b36aab95026b288a6072da66d1e7a50905731",
+      "compile_commands.json": "bed2f50845af4968a897d5be4b355280d40f3b5b6c70426f034273bab09b6485",
+      "CMakeCache.txt": "15a58d1adfd0e37dfb0165002b412c9c6417b22e41f45fc50152c00ed43581fd"
+    },
+    "compiled_objects": [
+      {
+        "object": "ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/moe-weighted-reduction.cu.obj",
+        "bytes": 72640,
+        "sha256": "5183e12293bc456605cb59cf1ce7857be33f7229d9ae5e94de25013fe0cce461"
+      },
+      {
+        "object": "ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/opt-step-adamw.cu.obj",
+        "bytes": 70925,
+        "sha256": "8e539941cf00fc818ffb4bfbe02730d16dd0a7f289448970a3985c263f1e7375"
+      },
+      {
+        "object": "ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/opt-step-sgd.cu.obj",
+        "bytes": 68751,
+        "sha256": "03d1cc22c7d5be1aaf9165d2bacaa6769616478c5227812ce47ac88cad505813"
+      },
+      {
+        "object": "ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/out-prod.cu.obj",
+        "bytes": 88672,
+        "sha256": "95a9a553af3c51f6efc5c5c40a1ea0f08a7dfd569f591fb5ad56fa12cbc7258d"
+      },
+      {
+        "object": "ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/pad.cu.obj",
+        "bytes": 70198,
+        "sha256": "a941aba5459f5b1c0a911a86e53ed80a7b4938614b193bb5d314e0b0e001bb87"
+      },
+      {
+        "object": "ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/pad_reflect_1d.cu.obj",
+        "bytes": 71579,
+        "sha256": "27db5f1d0b5259973ff269535a86ed7f30ca3e3cece40aed8d6389c11561a663"
+      },
+      {
+        "object": "ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/pool1d.cu.obj",
+        "bytes": 80135,
+        "sha256": "177b52465a291191afb2c1fc995dd26c2bd4c76100ea9f9cb8ca4c3f3feeb823"
+      },
+      {
+        "object": "ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/pool2d.cu.obj",
+        "bytes": 80792,
+        "sha256": "6b5e456e27d52767215894a5a9bf85be0f8db56ee448e5fad56084fb416c853f"
+      },
+      {
+        "object": "ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/roll.cu.obj",
+        "bytes": 67658,
+        "sha256": "4a0fef52e08483af6e395938dc1438a2937d9f49176d421d8be33e641b304aa6"
+      },
+      {
+        "object": "ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/scale.cu.obj",
+        "bytes": 91903,
+        "sha256": "f00799f08cbdc29550735169512d54e5b2ef8d0e3759fbd909c4a5503d8f6f3f"
+      },
+      {
+        "object": "ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/set.cu.obj",
+        "bytes": 58984,
+        "sha256": "c518ea355ff2176c6a0b660c217c8f30479414095e4172206f3d264d6252d739"
+      },
+      {
+        "object": "ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/sleep.cu.obj",
+        "bytes": 63605,
+        "sha256": "2d182b7f774157a3ae5c0f4bcaaa4cd17eaf1e626eeb5ef50f50e14bab722d69"
+      },
+      {
+        "object": "ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/snake.cu.obj",
+        "bytes": 82128,
+        "sha256": "ead07770126d4938183afd1f8c9185ef5eae3e495d35dd4c9ebf34ac14f9805a"
+      },
+      {
+        "object": "ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/softcap.cu.obj",
+        "bytes": 73413,
+        "sha256": "7b766a787c88951f57cb500af0e0d5588184950813aafe22e69c7ea63706de1e"
+      }
+    ],
+    "jobs": 1,
+    "exit_code": 0,
+    "job_empty": true,
+    "remaining_full_actions": 257,
+    "lowest_available_ram_bytes": 2936283136,
+    "minimum_commit_headroom_bytes": 21481664512,
+    "minimum_disk_bytes": 5952401408,
+    "report_and_log_sha256": {
+      "admission.json": "85075c9f2a868bb3a415b429995dfe6a649ec47c0ae29d00bb9a46a9d95c01e5",
+      "result.json": "f579066d681b3db7973c7bdc0aabdff6334ff8ec237fa1d1ef790909c0fd970d",
+      "resources.jsonl": "d92cbf3c0c321effde3961938c1451d53071ca798c270c2a628246f2bf364d49",
+      "job/receipt.json": "dc6429b7e1aa90e57d8f80a3f40e1b07ba1348cfe5f27382fab41f782662680b",
+      "job/process.log": "515e81add3de06866a4a317c5d4e349b1a068c8440d89290f3a54bfb98e1d1a0"
+    }
+  },
+  "frozen_transport": {
+    "worker": "scripts/collect_tandem_replay_turn.py",
+    "prior_request_and_token_pin": "reports/2026-12-11-tandem-paired-wire-budget-and-fork-stop.json",
+    "input_tokens": 2125,
+    "middle_edit_max_shared_prefix_tokens": 1254,
+    "request_bytes_verified_against_fixture_generator": true,
+    "attempt_receipt_checks_received_done_event": true,
+    "checks": [
+      "literal UTF-8 loopback body",
+      "incomplete EOF despite finish reason",
+      "tampering with a declared digest",
+      "inconsistent cache reuse",
+      "draft use and length limit remain separate from completion"
+    ]
+  },
+  "limitations": [
+    "Compiler did not open the CUDA device.",
+    "The transport controls use a local fixture server.",
+    "No candidate generation or comparison score from these scopes."
+  ]
+}

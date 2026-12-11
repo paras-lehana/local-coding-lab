@@ -203,6 +203,37 @@ class LabTests(unittest.TestCase):
                 benchmark.stream_turn(url + "/v1", {"messages": []},
                                       Path(tmp) / "events.jsonl", time.monotonic())
 
+    def test_exact_stream_preserves_body_and_requires_terminal_event(self) -> None:
+        raw = '{  "messages": [  "आज"  ] }\n'.encode("utf-8")
+
+        class Handler(QuietHandler):
+            bodies = []
+            complete = True
+
+            def do_POST(self) -> None:
+                self.bodies.append(self.rfile.read(int(self.headers["Content-Length"])))
+                self.send_response(200)
+                self.send_header("Content-Type", "text/event-stream")
+                self.end_headers()
+                self.wfile.write(b'data: {"choices":[{"delta":{"content":"ready"},'
+                                 b'"finish_reason":"stop"}]}\n\n')
+                if self.complete:
+                    self.wfile.write(b"data: [DONE]\n\n")
+
+        with LocalServer(Handler) as url, tempfile.TemporaryDirectory() as tmp:
+            done = Path(tmp) / "done.jsonl"
+            result = benchmark.stream_turn(url + "/v1", raw, done, time.monotonic(),
+                                           require_done=True)
+            self.assertEqual(result["content"], "ready")
+            self.assertEqual(json.loads(done.read_text().splitlines()[-1])["terminal"], "[DONE]")
+            Handler.complete = False
+            partial = Path(tmp) / "partial.jsonl"
+            with self.assertRaisesRegex(ValueError, "before the.*DONE"):
+                benchmark.stream_turn(url + "/v1", raw, partial, time.monotonic(),
+                                      require_done=True)
+            self.assertEqual(len(partial.read_text().splitlines()), 1)
+            self.assertEqual(Handler.bodies, [raw, raw])
+
     def test_manifest_and_profiles(self) -> None:
         """Every profile refers to a pinned artifact and explicit stop thresholds."""
         models = lab.read_json(lab.ROOT / "catalog/models.json")["models"]
