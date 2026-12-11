@@ -5870,3 +5870,5 @@ nativeON outputs and actual VS Code coding remain pending. No permission questio
 2026-12-11 20:44 IST continuation. Registered the exact GPT-OSS 20B MXFP4 first-reply worker after the owned Qwen4 Continue follow-up. Offline checks passed for clean historical capacity refusal and low versus high Harmony rendering. Native work remains queued and needs the ordinary E: transfer threshold.
 
 2026-12-11 20:53 IST continuation. Compared the matched 2 and 3 GiB DeepSeek six-file run. Both reached the 1,200 s cutoff without a terminal answer, so neither has a grounding score. Verified native KV bytes, exit RAM receipts, current article handoff and six pending ledger rows.
+
+2026-12-11 21:01 IST continuation. Adopted the six published DeepSeek file replays into the canonical ledger. All 1,484 earlier seals match, 1,490 attempts now cover 1,635 configurations. The frozen coding lane continues with exact-process RAM sampling and a terminal capture verifier. Code scores remain pending.

@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · adopt DeepSeek's six file replays.** The canonical ledger now has **1,490 attempts**, **1,635 configurations** and **357 columns**. All **1,484** prior seals match. The new rows preserve two inline and four archived deadlines without assigning correctness scores. [Paged tables](../reports/2026-12-11-experiment-tables-r1-distill32-file-replays-v1/index.md) · [Adoption and artifact hashes](../reports/2026-12-11-r1-distill32-file-replays-canonical-adoption.json)
+
 **11 December · match DeepSeek's inline request at 2 and 3 GiB resident.** The same six files and 976-token request used one 2K CPU slot and 512 MiB of f16 KV. Visible text began at **448.70 s** and **412.49 s**, with **442** and **388** characters respectively. Both reached the 1,200 s cutoff without a terminal answer, so neither has a grounding score. At clean exit, Windows available RAM rose by **2.31 GiB** and **3.26 GiB** in passive samples. Other desktop activity was uncontrolled. [Exact native and RAM receipts](../reports/2026-12-11-r1-distill32-inline-ws2-ws3-matched.json)
 
 **11 December · register GPT-OSS 20B behind the owned editor.** The exact native MXFP4 receiver has English and Hindi controls, the Harmony low-effort gate, and the existing disk and memory floors. The offline tests reject an unexplained editor failure and a high-effort render. The waiting observer has a verified predecessor. [Queued preflight](../reports/2026-12-11-gpt-oss20b-mxfp4-first-after-editor-preflight.json)

@@ -1,5 +1,7 @@
 # Experiment coverage index
 
+**11 December · adopt DeepSeek's six file replays.** The canonical ledger now has **1,490 attempts**, **1,635 configurations** and **357 columns**. All **1,484** prior seals match. The new rows preserve two inline and four archived deadlines without assigning correctness scores. [Paged tables](../reports/2026-12-11-experiment-tables-r1-distill32-file-replays-v1/index.md) · [Adoption and artifact hashes](../reports/2026-12-11-r1-distill32-file-replays-canonical-adoption.json)
+
 **11 December · validate six DeepSeek file rows.** The staged set includes two matched inline residency settings and four archived template and KV settings. All **1,484** prior seals reconcile with the read-only append. [Verified rows and input hashes](../reports/2026-12-11-r1-distill32-inline-and-archive-ledger-preflight.json)
 
 **11 December · verify the full archived template/precision append.** Five replay rows passed against all **1,484** existing seals. The four archive rows and original inline case remain separate. [Annex and attempt checksums](../reports/2026-12-11-r1-distill32-archived-full-template-kv-matrix-ledger-preflight.json)
