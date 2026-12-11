@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-11",
+  "scope": "Offline matched native command and qualification queue, no IQ2 load.",
+  "checkpoint": "K2-Horizon-MoVA-36B-A4B IQ2_XXS",
+  "configuration": {
+    "native_args_sha256": "281e1a5a045996a26fe28ee65cf8dffcf7aedbdad065684d1fff185666f6299a",
+    "same_profile_Q1_args_sha256": "bd0bb41fa6f2660406ef281ee7d96f57a02654d284742db57f51aff9f9da6bcc",
+    "expected_weight_sha256": "fbb995491ce8b999d644f53ec47cfee931e9e4f40f2e09c5f59af1223ee9e397",
+    "artifact_review_sha256": "b4e95acf6bd2ee3225d2313d82eacf9471d866e53a11bf2f0e50dcf6157e5c34",
+    "floors": {
+      "load_min_ram_free_gib": 7.625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "resident_ceiling_gib": 3.5,
+    "operator_sha256": "7b4e5e86ec8b28190f5650c9663e25e82d34eaad9a1294731a6ba0656e8b1c5f",
+    "sampler_comparator_sha256": "4789c0e00acccf690ee295f9929446c16b0e544811df9441345c17e41c2c8440",
+    "samplers": {
+      "greedy-73": {
+        "temperature": 0,
+        "top_p": 1.0,
+        "seed": 73
+      },
+      "publisher-73": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "publisher-74": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "seed": 74
+      }
+    },
+    "reasoning_cap": 128,
+    "output_cap": 192,
+    "unchanged_prompts_with_effort": "Original literal and Hindi prompts, high effort",
+    "native_case_input_match_required": true
+  }
+}

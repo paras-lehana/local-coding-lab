@@ -1,5 +1,7 @@
 # IBM Granite 4.0 H-Small IQ2_XXS
 
+**11 December · exact storage handoff.** The inactive GGUF passed its full hash and restore checks, then was retired to make room for the K2 IQ2_XXS run. The single-file restore pin and incomplete tests remain in the record. [Rotation receipt and restore pin](../../../reports/2026-12-11-k2-iq2-transfer-start-and-native-queue.json)
+
 **11 December · isolated grades closed.** The two unchanged replies scored **0/20** on SQLite interval union and **4/34** on Python TTL/LRU. The grader reached all expected checks. The Python result passed the four invalid-constructor checks and failed all 30 operation traces. Both original replies also failed the source-only requirement. The small 2K/4K cache allocation still makes this checkpoint useful as a hybrid-memory comparison. [Exact reviewed scores](../../../reports/2026-12-11-granite-h-small-iq2-cpu4k-frozen-code-reviewed.json)
 
 **11 December.** The closed 4K coding run returned its SQLite query in **198.88 s** and Python TTL/LRU in **294.95 s**. Both failed the raw source-only requirement. The Python fence parses, but the implementation rejects fractional TTL, evicts by expiry, does not promote cache hits and returns expired values at the boundary. The SQL reply surrounds the query with prose and uses limits that drop intervals. Both original replies are hash-pinned for isolated grading. [Coding delivery and exact review](../../../reports/2026-12-11-granite-h-small-iq2-cpu4k-coding-delivery.json)

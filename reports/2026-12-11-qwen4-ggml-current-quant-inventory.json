@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-11",
+  "scope": "Pinned release metadata and existing Q4 manifest comparison. No full weight transfer, header read or native run.",
+  "repository": "ggml-org/Qwen4-35B-A3B-GGUF",
+  "revision": "a13293c9b6e09d4a3d767b3f5cad8e0b8491eb11",
+  "metadata_url": "https://huggingface.co/api/models/ggml-org/Qwen4-35B-A3B-GGUF/revision/a13293c9b6e09d4a3d767b3f5cad8e0b8491eb11?blobs=true",
+  "launch_post": "https://huggingface.co/blog/qwen4",
+  "inventory": {
+    "text_shards": {
+      "Q2_K": [
+        {
+          "filename": "Qwen4-35B-A3B-Q2_K-00001-of-00003.gguf",
+          "bytes": 10948256,
+          "sha256": "6461af7b5ba3b888925e85cfbd15834705e30e69234c528963170b1ee051efd1"
+        },
+        {
+          "filename": "Qwen4-35B-A3B-Q2_K-00002-of-00003.gguf",
+          "bytes": 23459811904,
+          "sha256": "71b83f6501e5356adffa7ae5c4dbb485018e2c47b9c1784b44d903cc31af174f"
+        },
+        {
+          "filename": "Qwen4-35B-A3B-Q2_K-00003-of-00003.gguf",
+          "bytes": 4393913760,
+          "sha256": "92caba995e51efe9f9ccca4752f14d4cf753d893e7ed57d5d171483f66a86f8f"
+        }
+      ],
+      "Q4_K": [
+        {
+          "filename": "Qwen4-35B-A3B-Q4_K-00001-of-00003.gguf",
+          "bytes": 10948032,
+          "sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c"
+        },
+        {
+          "filename": "Qwen4-35B-A3B-Q4_K-00002-of-00003.gguf",
+          "bytes": 27989660224,
+          "sha256": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634"
+        },
+        {
+          "filename": "Qwen4-35B-A3B-Q4_K-00003-of-00003.gguf",
+          "bytes": 4897230240,
+          "sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7"
+        }
+      ],
+      "Q4_K_M": [
+        {
+          "filename": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+          "bytes": 10948032,
+          "sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c"
+        },
+        {
+          "filename": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+          "bytes": 27989660224,
+          "sha256": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634"
+        },
+        {
+          "filename": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+          "bytes": 4897230240,
+          "sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7"
+        }
+      ],
+      "Q8_0": [
+        {
+          "filename": "Qwen4-35B-A3B-Q8_0-00001-of-00003.gguf",
+          "bytes": 10948032,
+          "sha256": "b03df4acf9c15005f646f0fe5800e08f6612d8e91542037c5efec740752afe97"
+        },
+        {
+          "filename": "Qwen4-35B-A3B-Q8_0-00002-of-00003.gguf",
+          "bytes": 42619392576,
+          "sha256": "3c4409015f3c39342f41797094ba5d0789c4001c8cf5ad0162292f9737146ff7"
+        },
+        {
+          "filename": "Qwen4-35B-A3B-Q8_0-00003-of-00003.gguf",
+          "bytes": 6373625248,
+          "sha256": "1711040e2f336c3772a028c25efd184327278ee07461ae4f2e913da883f15a8d"
+        }
+      ]
+    },
+    "text_bytes": {
+      "Q2_K": 27864673920,
+      "Q4_K": 32897838496,
+      "Q4_K_M": 32897838496,
+      "Q8_0": 49003965856
+    },
+    "named_Q5_K_or_Q6_K_assets_present": false
+  },
+  "q4_manifest_shards_match": true,
+  "q4_k_and_q4_k_m_alias_shards_identical": true,
+  "q2_smaller_than_q4_bytes": 5033164576,
+  "q2_smaller_than_q4_percent": 15.299,
+  "usual_reserve_bytes": 13421772800,
+  "minimum_free_bytes_before_full_q2_transfer": 41286446720,
+  "minimum_free_bytes_before_full_q8_transfer": 62425738656,
+  "higher_precision_matched_path": "reports/2026-12-10-qwen4-constant-engram-precision-preflight.json",
+  "interpretation": "Use the pinned inventory for acquisition. The launch post lists Q6_K, but this repository snapshot has none. Preserve the existing Q4 reference and use the already pinned separate-table Unsloth comparison for Q5/Q6. Q2_K is a combined package comparison until tensor types and full table identity are independently verified."
+}

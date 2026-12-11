@@ -28,6 +28,8 @@ For engine comparisons, the next Windows baseline uses the installed Qwen4 Q4, o
 
 ## Current leaders by task
 
+**Queue update.** The 4 GiB dense Qwen3-32B run saw all six files. Its completed SQLite failed **20/20** behavior checks, and the file final and Python answer remained incomplete. K2 Q1 returned repetitions or empty completions, missing all ten short literals. Its IQ2_XXS replacement is the next matched native test after full checksum and admission. Qwen4 continues to lead the linked-rules workload. The changed-rule replay deferred with **8.90 of 9.00 GiB** available. [Dense Qwen SQL evidence](../../../reports/2026-12-11-qwen32-iq2-original-sql-isolated-grade.json) · [K2 sampler result](../../../reports/2026-12-11-k2-q1-publisher-sampling-closed.json) · [K2 IQ2 queue](../../../reports/2026-12-11-k2-iq2-transfer-start-and-native-queue.json) · [Qwen4 editor deferral](../../../reports/2026-12-11-qwen4-continue-post-edit-new-native-gate-deferral.json)
+
 | Task | Measured leader or relevant control | Limit |
 |---|---|---|
 | 1. Linked project rules | **Qwen4-35B-A3B Q4_K_M**, high with a 512-token reasoning cap, **9/9 facts, 8/8 citations**, all six files in **832.02 s**. | The exact file saved in Continue passed **6/6** isolated tests. Its changed-rule check and a Copilot save remain open. Some CSV and async JavaScript tests failed. [Saved file](../../../reports/2026-12-11-qwen4-continue-exact-saved-merge-behavior.json) · [Qwen4 report](qwen4-35b-q4.md) |
