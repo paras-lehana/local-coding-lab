@@ -5916,3 +5916,5 @@ nativeON outputs and actual VS Code coding remain pending. No permission questio
 2026-12-11 23:22 IST continuation. Closed the Magistral system pair, recovered Flint's handoff with unchanged memory floors, and verified the linked Qwen4 CPU trace. Registered the next Flint profiles and isolated answer checks after actual Qwen4 inference closes. No missing scores were assigned.
 
 2026-12-11 23:26 IST continuation. Verified first live Qwen4 trace page counts at readiness and after matched 1,024-token cold input against the closed 16K stock control.
+
+2026-12-11 23:33 IST continuation. Verified both closed 16K Qwen4 Jobs, five matched raw responses and page residency after middle edit, 3K and omission. Registered the restored verified-preview, DeepSeek 4.5 GiB and Tandem sequence after Flint and isolated SQL.

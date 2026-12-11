@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-11",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "context_size": 16384,
+  "cache_type": "CPU q8_0 K and V",
+  "working_set_ceiling_gib": 3,
+  "saved_context_checkpoints": 0,
+  "matched_stock_and_trace_native_args_except_runtime_path": true,
+  "two_owned_jobs_closed_and_monitored_event_history_unchanged": true,
+  "controller_receipt_sha256": "3e14605db27d2b7157c9ed215b55faec4a7afd0eb41f85b0dacfe3ac7d988ed5",
+  "first_trace_report_sha256": "a707c63b6b38b9faebce69f2b4c9dddaf314cb395c196b45a75c64cae70bd787",
+  "build_receipt_sha256": "87d7b0e5cf6651bd9998e1b38348fc4a9f1a02a49f73ca839c3fc3e65c9e3ac3",
+  "named_resident_pages_before_input": {
+    "attention": {
+      "page_bytes": 4096,
+      "unique_virtual_pages_in_ranges": 43521,
+      "resident_pages": 43521,
+      "resident_page_bytes": 178262016,
+      "allocated_bytes": 178257920
+    },
+    "recurrent": {
+      "page_bytes": 4096,
+      "unique_virtual_pages_in_ranges": 16153,
+      "resident_pages": 16153,
+      "resident_page_bytes": 66162688,
+      "allocated_bytes": 66158592
+    },
+    "index": {
+      "page_bytes": 4096,
+      "unique_virtual_pages_in_ranges": 10881,
+      "resident_pages": 10881,
+      "resident_page_bytes": 44568576,
+      "allocated_bytes": 44564480
+    },
+    "union": {
+      "page_bytes": 4096,
+      "unique_virtual_pages_in_ranges": 70555,
+      "resident_pages": 70555,
+      "resident_page_bytes": 288993280
+    }
+  },
+  "runs": {
+    "stock": {
+      "controller_receipt_sha256": "6dafb3949c1c6a342352cceda1e1554c65249efe185e7838ba5e84ff83c8f17b",
+      "native_command_sha256": "50134471431252537f40f2a5db6ac786fc505bffb9a5dc5bbdc26eb467a2074d",
+      "native_receipt_sha256": "055bf1659e05278de351a020f76d48ab9fa449eb5e4ddec0e42e7303d364a557",
+      "native_result_sha256": "0eb15aecf01a062af5889d3626ed96b17d0dd19a0374b6e0bf7bc135a61cacc2"
+    },
+    "trace": {
+      "controller_receipt_sha256": "f5aeb7866b6a2bd6dbf529e10c7a8939da05b8dad74e1c2df5b285f29a1143ab",
+      "native_command_sha256": "3da634b3de76da6b85da7eeca852163f4905cfcdebd5f19579b5ed372a9630a7",
+      "native_receipt_sha256": "a4ab7ab74f1ca163c54cbe51096d247bf5f013acdea9f4d2cba50e7fa19dc5d8",
+      "native_result_sha256": "458263914e07fc57a5165c06fc3b4e5fb3e076a4cfbbfd1d97756652c437914c"
+    }
+  },
+  "matched_cases": {
+    "cold-1k": {
+      "input_tokens": 1024,
+      "native_processed": 1024,
+      "native_reused": 0,
+      "generated_tokens": 1,
+      "stock_wall_seconds": 82.07799999999406,
+      "trace_wall_seconds": 71.3289999999979,
+      "request_sha256": "cb440f85860f6065c91e24d38c1c7df3409e97ec4e5ccb37f5598cda233e95d3",
+      "matched_output_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "trace_summary_sha256": "ce980d6ffe441c1783eefabfb76fe0c2dad150605208a5b6c7da8877c104f55b",
+      "trace_resident_pages": {
+        "attention": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 43521,
+          "resident_pages": 2511,
+          "resident_page_bytes": 10285056,
+          "allocated_bytes": 178257920
+        },
+        "recurrent": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 16153,
+          "resident_pages": 12865,
+          "resident_page_bytes": 52695040,
+          "allocated_bytes": 66158592
+        },
+        "index": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 10881,
+          "resident_pages": 552,
+          "resident_page_bytes": 2260992,
+          "allocated_bytes": 44564480
+        },
+        "union": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 70555,
+          "resident_pages": 15928,
+          "resident_page_bytes": 65241088
+        }
+      }
+    },
+    "repeat-1k": {
+      "input_tokens": 1024,
+      "native_processed": 1024,
+      "native_reused": 0,
+      "generated_tokens": 1,
+      "stock_wall_seconds": 73.26499999999942,
+      "trace_wall_seconds": 66.54699999999139,
+      "request_sha256": "cb440f85860f6065c91e24d38c1c7df3409e97ec4e5ccb37f5598cda233e95d3",
+      "matched_output_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "trace_summary_sha256": "7a2cfa5e78f04c70c4022abf2a97a8b9e182ba5d5a23a7fa9a3e6595b8e6764f",
+      "trace_resident_pages": {
+        "attention": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 43521,
+          "resident_pages": 2192,
+          "resident_page_bytes": 8978432,
+          "allocated_bytes": 178257920
+        },
+        "recurrent": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 16153,
+          "resident_pages": 12868,
+          "resident_page_bytes": 52707328,
+          "allocated_bytes": 66158592
+        },
+        "index": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 10881,
+          "resident_pages": 552,
+          "resident_page_bytes": 2260992,
+          "allocated_bytes": 44564480
+        },
+        "union": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 70555,
+          "resident_pages": 15612,
+          "resident_page_bytes": 63946752
+        }
+      }
+    },
+    "middle-edit-1k": {
+      "input_tokens": 1024,
+      "native_processed": 1024,
+      "native_reused": 0,
+      "generated_tokens": 1,
+      "stock_wall_seconds": 69.90600000000268,
+      "trace_wall_seconds": 71.48500000000058,
+      "request_sha256": "a333560160b74acdd285d0377b37ff4ec165db42b4091eaac52f3ad2d1ac32b0",
+      "matched_output_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "trace_summary_sha256": "1a82b082723e5bc6ee00306e5807885e45e7e5e75df3e613f3546036af5dad67",
+      "trace_resident_pages": {
+        "attention": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 43521,
+          "resident_pages": 681,
+          "resident_page_bytes": 2789376,
+          "allocated_bytes": 178257920
+        },
+        "recurrent": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 16153,
+          "resident_pages": 3293,
+          "resident_page_bytes": 13488128,
+          "allocated_bytes": 66158592
+        },
+        "index": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 10881,
+          "resident_pages": 69,
+          "resident_page_bytes": 282624,
+          "allocated_bytes": 44564480
+        },
+        "union": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 70555,
+          "resident_pages": 4043,
+          "resident_page_bytes": 16560128
+        }
+      }
+    },
+    "cold-3k": {
+      "input_tokens": 3072,
+      "native_processed": 3072,
+      "native_reused": 0,
+      "generated_tokens": 1,
+      "stock_wall_seconds": 195.82800000000861,
+      "trace_wall_seconds": 176.3590000000113,
+      "request_sha256": "7265d7282b62607ab19b15897dfb18f10616000c9cb2592eb78f16ac5bc66206",
+      "matched_output_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "trace_summary_sha256": "548c2a64286d9b915fe26d33a78483ed8b749f26d567809371b8ab3d839d1076",
+      "trace_resident_pages": {
+        "attention": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 43521,
+          "resident_pages": 4882,
+          "resident_page_bytes": 19996672,
+          "allocated_bytes": 178257920
+        },
+        "recurrent": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 16153,
+          "resident_pages": 8577,
+          "resident_page_bytes": 35131392,
+          "allocated_bytes": 66158592
+        },
+        "index": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 10881,
+          "resident_pages": 1230,
+          "resident_page_bytes": 5038080,
+          "allocated_bytes": 44564480
+        },
+        "union": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 70555,
+          "resident_pages": 14689,
+          "resident_page_bytes": 60166144
+        }
+      }
+    },
+    "omit": {
+      "input_tokens": 10,
+      "native_processed": 10,
+      "native_reused": 0,
+      "generated_tokens": 1,
+      "stock_wall_seconds": 4.85899999999674,
+      "trace_wall_seconds": 4.4689999999973224,
+      "request_sha256": "af6570cc67d31d0203f34c2f12350097cdc874e02d0300366d805474295f8a01",
+      "matched_output_sha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+      "trace_summary_sha256": "0ba38d1861c7933698a8f6c75b488f83ef8d7928031012bc1bec07733084c4a5",
+      "trace_resident_pages": {
+        "attention": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 43521,
+          "resident_pages": 12,
+          "resident_page_bytes": 49152,
+          "allocated_bytes": 178257920
+        },
+        "recurrent": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 16153,
+          "resident_pages": 3753,
+          "resident_page_bytes": 15372288,
+          "allocated_bytes": 66158592
+        },
+        "index": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 10881,
+          "resident_pages": 664,
+          "resident_page_bytes": 2719744,
+          "allocated_bytes": 44564480
+        },
+        "union": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 70555,
+          "resident_pages": 4429,
+          "resident_page_bytes": 18141184
+        }
+      }
+    }
+  },
+  "eight_k_admissions": {
+    "stock": {
+      "outcome": "capacity-deferred",
+      "maximum_ram_gib": 7.099651336669922,
+      "required_ram_gib": 9,
+      "receipt_sha256": "c3b6fc327bae65d330675ce0585b84d182d4421081af633642dabca954945bc5"
+    },
+    "trace": {
+      "outcome": "capacity-deferred",
+      "maximum_ram_gib": 8.714664459228516,
+      "required_ram_gib": 9,
+      "receipt_sha256": "4a8411729ee7fce7da2ff6ad378eedaa8a719865bd50f33009d42f20139f537f"
+    }
+  },
+  "clean_next_chain": {
+    "restored_flint_and_isolated_sql_owner_verified": true,
+    "disk_preview_cleanup_deepseek_and_tandem_observer_registered": true,
+    "predecessor_result_comparison_preserved": true
+  },
+  "limits": "These are one-slot read-only page snapshots, with cache checkpoints disabled and one generated token. Lower residency does not establish lost context. Stock preceded trace, so timing differences can include host cache effects. Coding and editor behavior are not measured."
+}
