@@ -1,5 +1,16 @@
 # Sarvam 30B Indic IQ2_M on the Windows RTX 3080
 
+**12 December · discriminate budget enforcement from output exhaustion.**
+The next 2K CPU scope reuses the four exact renders and adds a 32-token
+reasoning limit to each. A fifth request keeps the original Hindi thinking-on
+configuration and raises the total output allowance from 192 to 512 tokens.
+The runtime only creates its reasoning-budget sampler when it recognizes both
+thinking boundaries. Check the server activation and force trace alongside
+terminal reply and exact Hindi spelling. The scope follows the serial queue
+under the original RAM and commit thresholds. Five offline guard controls
+passed. The native repeat results remain open.
+[Pinned requests and runtime source](../../../reports/2026-12-12-sarvam30-budget-and-hindi-reserve-preflight.json)
+
 **12 December · first native replies.** The compact file passed its full
 SHA-256 check. The mapped CPU profile used one 2K slot, f16 KV (38 MiB),
 four threads, batch and microbatch 32, and a 3.5 GiB working-set ceiling.
@@ -29,7 +40,7 @@ context and editor cases are pending.
 
 **11 December · native CPU vocabulary control completed.** The official Q4 and compact Indic vocabularies emitted identical token IDs and reproduced exact UTF-8 for the rupee/narrow-space case and the Hindi and Tamil paths. Relabelling only the 256 byte tokens in the compact vocabulary reproduced the literal byte escapes with the same IDs. The separate sarvam_moe declaration-only control exited at architecture dispatch. These native tokenizer runs loaded zero tensors. Full model generation remains pending. [Byte-label contrast](../../../reports/2026-12-11-sarvam30-indic-cpu-vocabulary-roundtrip.json) · [Official Q4 parity and Q2 rejection](../../../reports/2026-12-11-sarvam30-official-vocab-and-q2-runtime.json)
 
-The Indic IQ2_M community quant is the first compact Sarvam 30B load candidate. Its single **11,036,736,448-byte** file saves **7.95 GiB** against the six-shard official Q4_K_M text pack. The stored vocabulary correctly labels all 256 byte-fallback tokens. At the checked **6.40 GiB** free on E:, this file remains **8.88 GiB** short of the **15.28 GiB** scoped transfer threshold. Published full-file digests and exact bounded range hashes are verified at different stages. None of these three packages has been loaded locally. [Source checkpoint](https://huggingface.co/sarvamai/sarvam-30b) · [Indic quant](https://huggingface.co/deepak-p-yadav/sarvam-30b-IQ2_M-indic/tree/224bcb4aa50bf6fdd79fbbaded19dde2782e2c0c) · [Exact package evidence](../../../reports/2026-12-11-sarvam30-compact-tokenizer-ranges.json)
+The Indic IQ2_M community quant is the first compact Sarvam 30B load candidate. Its single **11,036,736,448-byte** file saves **7.95 GiB** against the six-shard official Q4_K_M text pack. The stored vocabulary correctly labels all 256 byte-fallback tokens. At the original **6.40 GiB** free snapshot on E:, this file was **8.88 GiB** short of the **15.28 GiB** scoped transfer threshold. The later full IQ2_M transfer and load passed. The other two packages remain header-only here. [Source checkpoint](https://huggingface.co/sarvamai/sarvam-30b) · [Indic quant](https://huggingface.co/deepak-p-yadav/sarvam-30b-IQ2_M-indic/tree/224bcb4aa50bf6fdd79fbbaded19dde2782e2c0c) · [Exact package evidence](../../../reports/2026-12-11-sarvam30-compact-tokenizer-ranges.json)
 
 | Checklist item | Current evidence and next test |
 |---|---|

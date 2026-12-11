@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**12 December · verify the Mistral coding handoff.** Matched the frozen Python and TypeScript prompt bytes and native render counts. Kept the final native generation counter separate from the last saved Python stream event. The Python deadline has no executable grade. [Exact cutoff and TypeScript dispatch](../reports/2026-12-12-mistral-small32-python-deadline-and-typescript-handoff.json)
+
+**12 December · prepare Sarvam's two remaining literal controls.** Verified exact prompt and output-budget deltas against the four saved requests. Checked the runtime reasoning-boundary conditions and rejected mismatched render, token count, thinking mode and context overflow using authored controls. [Exact requests and source pins](../reports/2026-12-12-sarvam30-budget-and-hindi-reserve-preflight.json)
+
 **12 December · keep Sarvam's four literal outcomes in the matrix.** Reconciled the admitted CPU profile and exact rendered requests with the full transfer, native closeout and published receipt. Retained the existing seals and registered a gated preview. [Matrix delta](../reports/2026-12-12-sarvam30-literals-ledger-preflight.json)
 
 **12 December · follow Mistral into the frozen coding cases.** Verified the 119-token request, native counters and terminal chat stream against the unchanged SQLite reply. Reviewed the whole query, checked the pinned isolation adapter and registered the grade after the last serial worker. Verified the Python request sent afterward and started passive RAM sampling for the eventual owned exit. [Exact review](../reports/2026-12-12-mistral-small32-ws35-first-frozen-sql-review.json)

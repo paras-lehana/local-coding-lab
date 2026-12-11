@@ -1,0 +1,101 @@
+{
+  "baseline_report": "reports/2026-12-12-sarvam30-indic-thinking-literal-qualification.json",
+  "baseline_report_sha256": "07f9f0c84e14c1047566e236181af14f67b686ab032173be383597742cef4520",
+  "artifact": {
+    "filename": "sarvam-30b-IQ2_M-indic.gguf",
+    "bytes": 11036736448,
+    "sha256": "c67b7b403dcdf27c08bd319125e3c4d09e45cc213d0bf4f2e4900aa2ca55d62b",
+    "url": "https://huggingface.co/deepak-p-yadav/sarvam-30b-IQ2_M-indic/resolve/224bcb4aa50bf6fdd79fbbaded19dde2782e2c0c/sarvam-30b-IQ2_M-indic",
+    "revision": "224bcb4aa50bf6fdd79fbbaded19dde2782e2c0c"
+  },
+  "same_native_profile": {
+    "native_args_sha256": "4c1db92c65e8c9aa37c83d3c987adbaf242cbde641e69326ec712e18c79a5b20",
+    "memory_floors": {
+      "load_min_ram_free_gib": 7.625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    }
+  },
+  "operator_sha256": "1dc1452e664c242dbd853fad3f0172cca8505bbcf9e8c0febea6b70a20a05173",
+  "runtime_source_observations": {
+    "routing_sha256": "120dd1e035a40851a1c045b512b7f0627539e5bc74319cb2dc362328778f1dc0",
+    "sampling_sha256": "7d0a3f2d8573ac73dcb7972c03724602b6f0b8c5ee72d96f537ed3b5588cc251",
+    "reasoning_budget_sha256": "d012b30bff4543084dad6bc065d17176a77e79b90a59311cda1f4115923d0615",
+    "conditional_on_detected_thinking_tags": true,
+    "utf8_completion_can_defer_forcing": true
+  },
+  "cases": {
+    "hi-off-cap32": {
+      "baseline": "hi-thinking-off",
+      "changed_request_fields": {
+        "reasoning_budget_tokens": 32
+      },
+      "request_payload_sha256": "aa2b56d5e8902604376e4ef0fb9d9c43e8bb71304564569e3e28d8f61ebbca63",
+      "expected_render": {
+        "native_tokens": 18,
+        "render_sha256": "49d218fe3452b745c1b0baf423459ba1b8bbf5c4372baceedb2d6364aca02a78",
+        "requested_enable_thinking": false,
+        "nothink_markers": 1
+      }
+    },
+    "hi-on-cap32": {
+      "baseline": "hi-thinking-on",
+      "changed_request_fields": {
+        "reasoning_budget_tokens": 32
+      },
+      "request_payload_sha256": "f5441372ac9b6d4c29bfa479470495d5b9591a1f76402a3573489cdfbd0ba91e",
+      "expected_render": {
+        "native_tokens": 17,
+        "render_sha256": "1782c1f1c2fffe6336fda7dbe6517633623e2fc479fc0704b9141ef6b69e0a6e",
+        "requested_enable_thinking": true,
+        "nothink_markers": 0
+      }
+    },
+    "hindi-off-cap32": {
+      "baseline": "hindi-thinking-off",
+      "changed_request_fields": {
+        "reasoning_budget_tokens": 32
+      },
+      "request_payload_sha256": "b85f4502e8947e3f957497bb55c3dcf3617511a1646eb4d8c78a6e467586ccad",
+      "expected_render": {
+        "native_tokens": 36,
+        "render_sha256": "e02c333b2b2bb8db83d5588ae141d550d9c57e2b7c201eaef88692d4e9da1219",
+        "requested_enable_thinking": false,
+        "nothink_markers": 1
+      }
+    },
+    "hindi-on-cap32": {
+      "baseline": "hindi-thinking-on",
+      "changed_request_fields": {
+        "reasoning_budget_tokens": 32
+      },
+      "request_payload_sha256": "2589e734859e2435007a0e51aec353527676c89ae848758a191a386f912a3c47",
+      "expected_render": {
+        "native_tokens": 35,
+        "render_sha256": "85a061c4f4228a03f0d54308397e39eb7ce5e5fc559c2e57873fea615be8afab",
+        "requested_enable_thinking": true,
+        "nothink_markers": 0
+      }
+    },
+    "hindi-on-output512": {
+      "baseline": "hindi-thinking-on",
+      "changed_request_fields": {
+        "max_tokens": 512
+      },
+      "request_payload_sha256": "5da7d91ddc92c81642b492a19c8eb8e60aefeb9f249440584af26590fd5d14f2",
+      "expected_render": {
+        "native_tokens": 35,
+        "render_sha256": "85a061c4f4228a03f0d54308397e39eb7ce5e5fc559c2e57873fea615be8afab",
+        "requested_enable_thinking": true,
+        "nothink_markers": 0
+      }
+    }
+  },
+  "whole_request_deadline_seconds": 600,
+  "new_inferences_at_preflight": 0,
+  "quality_claim": "A requested budget needs native activation evidence. Only a normally completed final gets exact literal credit."
+}
