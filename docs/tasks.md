@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · replay the archived six-file calls and a changed-file turn.** Found and corrected missing output-group closers in the first R1 prototype. Verified six exact call argument objects and six returned bodies with the new template, a fresh override, and the pinned server's template-file argument. R1 weights await native admission. [Wire replay](../reports/2026-12-11-r1-coder32-archived-six-file-wire-preflight.json) · [Follow-up](../reports/2026-12-11-r1-archived-fresh-rule-and-calls.json)
+
 **11 December · close the ledger gap and test the installed templates.** Adopted all ten dense 32B outcomes with earlier attempts preserved. Native metadata-only rendering showed that stock R1 loses the registered reader, prior system message and tool-call history. The separate prototype restores the synthetic framing. The first live R1 trial remains pending. [Sealed import](../reports/2026-12-11-coder-m34-r1-ledger-adoption.json) · [Template control](../reports/2026-12-11-r1-template-adapter-native-framing-control.json)
 
 **11 December · prepare the matched Windows build.** Generated the stock 341-step SM86 server build, verified exact cache-miss controls across both sources, and closed the installed-R1 admission check after seven below-threshold samples. The fork configure and R1 load remain pending. [Stock build and comparison controls](../reports/2026-12-11-tandem-stock-sm86-configured-and-cache-control.json) · [R1 recheck](../reports/2026-12-11-r1-installed-native-admission-recheck.json)

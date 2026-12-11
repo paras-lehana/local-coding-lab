@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-11",
+  "scope": "Exact archived six-file request replay through the pinned native Jinja renderer, plus real server CLI template-file validation.",
+  "archive_fixture": "file-probe-v1",
+  "original_archived_result": "deadline without final",
+  "source_body_sha256": {
+    "AGENTS.md": "bd88a70d871874a5aa33ed5ac776413eb1c194c253b5d1bff8cb4984a0ca3a9f",
+    ".github/copilot-instructions.md": "ed1539bef27392d2919871a37c6d5a6fb8fcf65dd379c3649a8dcb2e591a6a70",
+    ".claude/CLAUDE.md": "faa4e0ae1c4f27696b271c641698808a8822bf9667ce75710e37d418aefe5729",
+    "docs/policies/runtime.md": "6f1feb5002950bef8b0d7cd36f248dd2f8a902ba633d5a67fda672ffc41c0535",
+    "docs/hosts/studio.md": "d5b01530138cd49356e0edd57ee16807bf699c4894616fdcc9f68b0921f8d48d",
+    "docs/policies/local-overrides.md": "67cb888765420108a99c722613b06cbd2a04352e7c7f7b1d4c044a27b5a54f81"
+  },
+  "baseline_native_command_sha256": "93a59451ef13f52df681e939ed0878d50e6811003c3c3f6e2ff27a772cd4f011",
+  "input_reports_sha256": {
+    "reports/2026-12-11-qwen3-32b-iq2-cpu4k-files-ws4-closed.json": "9f764d69d081fcc56d980107539334c845a6cfe34a621ba6775a6017ef97b795",
+    "reports/2026-12-11-dense32-installed-native-tool-framing.json": "0e11daff485ae48980597750865520a8a84ea3890a19a368a4128b8d2fdc4357",
+    "reports/2026-12-11-r1-template-adapter-native-framing-control.json": "c32ac4cb0e32eb4c853ec1f3de118db9fdf83b49d19966da164db5bb5cee7c6e"
+  },
+  "renderer_sha256": "b79abcea2c96d911356c5264990205e65cd51f87bf5ac91d280a7dba7fdeb877",
+  "native_common_sha256": "412d2edcbe5dde351fcd2c29fc364e21f7c27afea8fedf216c0ae34ff4f5df72",
+  "runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+  "arms": {
+    "coder_embedded": {
+      "template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+      "turns": [
+        {
+          "archive_request_sha256": "79163f7b4ca16cdaa468fca5b41f9e749515950f6f708f137349ab08508ac6e4",
+          "render_sha256": "c8728180193bd729b6e57df329002d4201986bf3e0d9ba5e3116941164fd184c",
+          "rendered_utf8_bytes": 2243,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.04762339999433607,
+          "archived_call_count": 0,
+          "native_rendered_call_container_count": 2,
+          "verified_tool_bodies_in_render": 0,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": null,
+          "common_prefix_bytes_from_previous_render": null,
+          "prior_render_size_bytes": null
+        },
+        {
+          "archive_request_sha256": "860871c0954f439080bf3c939260eab6b24d48591011559ec5a363ee03929ca0",
+          "render_sha256": "dded7417d81e1b7b5065a6806af35c0d4d3fa665d50b8330241d1970c2ebc325",
+          "rendered_utf8_bytes": 3160,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.04719340000883676,
+          "archived_call_count": 1,
+          "native_rendered_call_container_count": 3,
+          "verified_tool_bodies_in_render": 1,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": null,
+          "common_prefix_bytes_from_previous_render": 2243,
+          "prior_render_size_bytes": 2243
+        },
+        {
+          "archive_request_sha256": "bc38e55916b1613ba610fc6dbfbd516bdea61de23d444b6f5d5ae6e521e7eb68",
+          "render_sha256": "e4e39adfd19ce5d87c747c0c9fa1dc8624ee0f9abe0f8bb4b3f89c0b0415d90b",
+          "rendered_utf8_bytes": 3867,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.048836100002517924,
+          "archived_call_count": 2,
+          "native_rendered_call_container_count": 4,
+          "verified_tool_bodies_in_render": 2,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": null,
+          "common_prefix_bytes_from_previous_render": 3160,
+          "prior_render_size_bytes": 3160
+        },
+        {
+          "archive_request_sha256": "773f69b9f66b548d450b4815a3ddeafe641690e55877978acc9968f83b05afab",
+          "render_sha256": "a61049bcadfec65c684fd4abdc1e4dd292bd63b694435f453d404d21b1bf869d",
+          "rendered_utf8_bytes": 4478,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.04985770001076162,
+          "archived_call_count": 3,
+          "native_rendered_call_container_count": 5,
+          "verified_tool_bodies_in_render": 3,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": null,
+          "common_prefix_bytes_from_previous_render": 3867,
+          "prior_render_size_bytes": 3867
+        },
+        {
+          "archive_request_sha256": "1aeded78cc1d3bc15870d04017f6b8735cca5d16570767a85f19139023449b07",
+          "render_sha256": "b0dc92f07db91910a306f006686099e0b3d9e266c9270559dc05b2568d9447b7",
+          "rendered_utf8_bytes": 5075,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.055862199995317496,
+          "archived_call_count": 4,
+          "native_rendered_call_container_count": 6,
+          "verified_tool_bodies_in_render": 4,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": null,
+          "common_prefix_bytes_from_previous_render": 4478,
+          "prior_render_size_bytes": 4478
+        },
+        {
+          "archive_request_sha256": "8547f82d3b8ed503a9ee47af2334467ba923bee4bdd30e788e0828e2f7078487",
+          "render_sha256": "ce7f9a1ee6a495925ef90669449b800d19b4911b0ab4f623e34e1bc060b9447c",
+          "rendered_utf8_bytes": 5628,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.059012199999415316,
+          "archived_call_count": 5,
+          "native_rendered_call_container_count": 7,
+          "verified_tool_bodies_in_render": 5,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": null,
+          "common_prefix_bytes_from_previous_render": 5075,
+          "prior_render_size_bytes": 5075
+        },
+        {
+          "archive_request_sha256": "74eac7892353c85d40c213b7df630f547664ad2f19677074981d1621d4c70fbd",
+          "render_sha256": "956806fcbcb62512f6ff17fbaeb8fb56fdc8759072b64051513936607d3906d1",
+          "rendered_utf8_bytes": 6325,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.04923419999249745,
+          "archived_call_count": 6,
+          "native_rendered_call_container_count": 8,
+          "verified_tool_bodies_in_render": 6,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": null,
+          "common_prefix_bytes_from_previous_render": 5628,
+          "prior_render_size_bytes": 5628
+        }
+      ]
+    },
+    "r1_embedded": {
+      "template_sha256": "b6835114b7303ddd78919a82e4d9f7d8c26ed0d7dfc36beeb12d524f6144eab1",
+      "turns": [
+        {
+          "archive_request_sha256": "79163f7b4ca16cdaa468fca5b41f9e749515950f6f708f137349ab08508ac6e4",
+          "render_sha256": "66aa6e2b7b79c9d733448128301185c556b974dfe775356745fb8586ed13348e",
+          "rendered_utf8_bytes": 1571,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.045050199987599626,
+          "archived_call_count": 0,
+          "native_rendered_call_container_count": 0,
+          "verified_tool_bodies_in_render": 0,
+          "registered_tool_description_visible": false,
+          "r1_result_group_open_and_close_counts": [
+            0,
+            0
+          ],
+          "common_prefix_bytes_from_previous_render": null,
+          "prior_render_size_bytes": null
+        },
+        {
+          "archive_request_sha256": "860871c0954f439080bf3c939260eab6b24d48591011559ec5a363ee03929ca0",
+          "render_sha256": "f16567097dc0bad8b9de8cd996cdc2e488ed153c6a29897542dfd7b3ab97579d",
+          "rendered_utf8_bytes": 2453,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.04547709999314975,
+          "archived_call_count": 1,
+          "native_rendered_call_container_count": 0,
+          "verified_tool_bodies_in_render": 1,
+          "registered_tool_description_visible": false,
+          "r1_result_group_open_and_close_counts": [
+            1,
+            1
+          ],
+          "common_prefix_bytes_from_previous_render": 1571,
+          "prior_render_size_bytes": 1571
+        },
+        {
+          "archive_request_sha256": "bc38e55916b1613ba610fc6dbfbd516bdea61de23d444b6f5d5ae6e521e7eb68",
+          "render_sha256": "dad4adb99e0eacd891409696029a147e27f38b1b7828dbafc89e53aeee146768",
+          "rendered_utf8_bytes": 3074,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.0440424999978859,
+          "archived_call_count": 2,
+          "native_rendered_call_container_count": 0,
+          "verified_tool_bodies_in_render": 2,
+          "registered_tool_description_visible": false,
+          "r1_result_group_open_and_close_counts": [
+            1,
+            2
+          ],
+          "common_prefix_bytes_from_previous_render": 2453,
+          "prior_render_size_bytes": 2453
+        },
+        {
+          "archive_request_sha256": "773f69b9f66b548d450b4815a3ddeafe641690e55877978acc9968f83b05afab",
+          "render_sha256": "26c36e52f3a46228fd6aef1da77545465231b6e1c227e140d08ee903fafe4482",
+          "rendered_utf8_bytes": 3613,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.049189199999091215,
+          "archived_call_count": 3,
+          "native_rendered_call_container_count": 0,
+          "verified_tool_bodies_in_render": 3,
+          "registered_tool_description_visible": false,
+          "r1_result_group_open_and_close_counts": [
+            1,
+            3
+          ],
+          "common_prefix_bytes_from_previous_render": 3074,
+          "prior_render_size_bytes": 3074
+        },
+        {
+          "archive_request_sha256": "1aeded78cc1d3bc15870d04017f6b8735cca5d16570767a85f19139023449b07",
+          "render_sha256": "36ce57af10f6f580608ec52bda1217e7ecf3149322a30b5e2fea930630ec8dbe",
+          "rendered_utf8_bytes": 4131,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.047593400013283826,
+          "archived_call_count": 4,
+          "native_rendered_call_container_count": 0,
+          "verified_tool_bodies_in_render": 4,
+          "registered_tool_description_visible": false,
+          "r1_result_group_open_and_close_counts": [
+            1,
+            4
+          ],
+          "common_prefix_bytes_from_previous_render": 3613,
+          "prior_render_size_bytes": 3613
+        },
+        {
+          "archive_request_sha256": "8547f82d3b8ed503a9ee47af2334467ba923bee4bdd30e788e0828e2f7078487",
+          "render_sha256": "e9a471e4a8a0b4fee88caed0741b9b1d6ac3cb26a328eb6dd98415e59cf85783",
+          "rendered_utf8_bytes": 4609,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.045579400000860915,
+          "archived_call_count": 5,
+          "native_rendered_call_container_count": 0,
+          "verified_tool_bodies_in_render": 5,
+          "registered_tool_description_visible": false,
+          "r1_result_group_open_and_close_counts": [
+            1,
+            5
+          ],
+          "common_prefix_bytes_from_previous_render": 4131,
+          "prior_render_size_bytes": 4131
+        },
+        {
+          "archive_request_sha256": "74eac7892353c85d40c213b7df630f547664ad2f19677074981d1621d4c70fbd",
+          "render_sha256": "59308ad75abd6e52822c9f1041dc8419b1a07e5589bdb2c458a0265f901e8e33",
+          "rendered_utf8_bytes": 5219,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.05137760000070557,
+          "archived_call_count": 6,
+          "native_rendered_call_container_count": 0,
+          "verified_tool_bodies_in_render": 6,
+          "registered_tool_description_visible": false,
+          "r1_result_group_open_and_close_counts": [
+            1,
+            6
+          ],
+          "common_prefix_bytes_from_previous_render": 4609,
+          "prior_render_size_bytes": 4609
+        }
+      ]
+    },
+    "r1_candidate": {
+      "template_sha256": "5a6433c0ef4222c2e5b08b65c56fce28bd614ae60e911114037eee907dcf392b",
+      "turns": [
+        {
+          "archive_request_sha256": "79163f7b4ca16cdaa468fca5b41f9e749515950f6f708f137349ab08508ac6e4",
+          "render_sha256": "d590261ee03daccb96c4d6612c1cb0ba3857d8c4a78b54842e5fc861ad0c0597",
+          "rendered_utf8_bytes": 1844,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.05531389999669045,
+          "archived_call_count": 0,
+          "native_rendered_call_container_count": 0,
+          "verified_tool_bodies_in_render": 0,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": [
+            0,
+            0
+          ],
+          "common_prefix_bytes_from_previous_render": null,
+          "prior_render_size_bytes": null
+        },
+        {
+          "archive_request_sha256": "860871c0954f439080bf3c939260eab6b24d48591011559ec5a363ee03929ca0",
+          "render_sha256": "7ba6a9b997af869b47781a4b58d9814c9d224d88c5b738805773396deebf9711",
+          "rendered_utf8_bytes": 2901,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.04768109999713488,
+          "archived_call_count": 1,
+          "native_rendered_call_container_count": 1,
+          "verified_tool_bodies_in_render": 1,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": [
+            1,
+            1
+          ],
+          "common_prefix_bytes_from_previous_render": 1844,
+          "prior_render_size_bytes": 1844
+        },
+        {
+          "archive_request_sha256": "bc38e55916b1613ba610fc6dbfbd516bdea61de23d444b6f5d5ae6e521e7eb68",
+          "render_sha256": "fe81cddeade85402202e3edd6979aa4ff41d85926648047caabdc738c2462c99",
+          "rendered_utf8_bytes": 3737,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.0552089000120759,
+          "archived_call_count": 2,
+          "native_rendered_call_container_count": 2,
+          "verified_tool_bodies_in_render": 2,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": [
+            2,
+            1
+          ],
+          "common_prefix_bytes_from_previous_render": 2877,
+          "prior_render_size_bytes": 2901
+        },
+        {
+          "archive_request_sha256": "773f69b9f66b548d450b4815a3ddeafe641690e55877978acc9968f83b05afab",
+          "render_sha256": "d4606943593dfbbbe232d0529c5122ff617b0fb09b04a90ff6010bc26e0f8da4",
+          "rendered_utf8_bytes": 4477,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.053556500002741814,
+          "archived_call_count": 3,
+          "native_rendered_call_container_count": 3,
+          "verified_tool_bodies_in_render": 3,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": [
+            3,
+            1
+          ],
+          "common_prefix_bytes_from_previous_render": 3713,
+          "prior_render_size_bytes": 3737
+        },
+        {
+          "archive_request_sha256": "1aeded78cc1d3bc15870d04017f6b8735cca5d16570767a85f19139023449b07",
+          "render_sha256": "d346c9aeb9831c21880b4de281ebdda2d667b8aa11b1e6664b0775bfb085389d",
+          "rendered_utf8_bytes": 5203,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.054916599998250604,
+          "archived_call_count": 4,
+          "native_rendered_call_container_count": 4,
+          "verified_tool_bodies_in_render": 4,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": [
+            4,
+            1
+          ],
+          "common_prefix_bytes_from_previous_render": 4453,
+          "prior_render_size_bytes": 4477
+        },
+        {
+          "archive_request_sha256": "8547f82d3b8ed503a9ee47af2334467ba923bee4bdd30e788e0828e2f7078487",
+          "render_sha256": "0eb5c0e653ff0a4f9e139368837d508ae4db42a4ee25269e2977c904e7bdce03",
+          "rendered_utf8_bytes": 5885,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.056801099999574944,
+          "archived_call_count": 5,
+          "native_rendered_call_container_count": 5,
+          "verified_tool_bodies_in_render": 5,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": [
+            5,
+            1
+          ],
+          "common_prefix_bytes_from_previous_render": 5179,
+          "prior_render_size_bytes": 5203
+        },
+        {
+          "archive_request_sha256": "74eac7892353c85d40c213b7df630f547664ad2f19677074981d1621d4c70fbd",
+          "render_sha256": "13cbfc68e192f7ae80261bce48a36130d78f3d88f9da7bd823b566f33a1bcd11",
+          "rendered_utf8_bytes": 6711,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.06882369999948423,
+          "archived_call_count": 6,
+          "native_rendered_call_container_count": 6,
+          "verified_tool_bodies_in_render": 6,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": [
+            6,
+            1
+          ],
+          "common_prefix_bytes_from_previous_render": 5861,
+          "prior_render_size_bytes": 5885
+        }
+      ]
+    },
+    "r1_adjacent_repair": {
+      "template_sha256": "fdca0a6f4ed088b7a08ef9676c101de0904280afdc775492e9b8592143549770",
+      "turns": [
+        {
+          "archive_request_sha256": "79163f7b4ca16cdaa468fca5b41f9e749515950f6f708f137349ab08508ac6e4",
+          "render_sha256": "d590261ee03daccb96c4d6612c1cb0ba3857d8c4a78b54842e5fc861ad0c0597",
+          "rendered_utf8_bytes": 1844,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.0586609000019962,
+          "archived_call_count": 0,
+          "native_rendered_call_container_count": 0,
+          "verified_tool_bodies_in_render": 0,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": [
+            0,
+            0
+          ],
+          "common_prefix_bytes_from_previous_render": null,
+          "prior_render_size_bytes": null
+        },
+        {
+          "archive_request_sha256": "860871c0954f439080bf3c939260eab6b24d48591011559ec5a363ee03929ca0",
+          "render_sha256": "7ba6a9b997af869b47781a4b58d9814c9d224d88c5b738805773396deebf9711",
+          "rendered_utf8_bytes": 2901,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.05896779999602586,
+          "archived_call_count": 1,
+          "native_rendered_call_container_count": 1,
+          "verified_tool_bodies_in_render": 1,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": [
+            1,
+            1
+          ],
+          "common_prefix_bytes_from_previous_render": 1844,
+          "prior_render_size_bytes": 1844
+        },
+        {
+          "archive_request_sha256": "bc38e55916b1613ba610fc6dbfbd516bdea61de23d444b6f5d5ae6e521e7eb68",
+          "render_sha256": "eb38c70db446844b34f17142762d973d3bdfb535f7934937ec89e5dd6a3698b1",
+          "rendered_utf8_bytes": 3765,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.05383030000666622,
+          "archived_call_count": 2,
+          "native_rendered_call_container_count": 2,
+          "verified_tool_bodies_in_render": 2,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": [
+            2,
+            2
+          ],
+          "common_prefix_bytes_from_previous_render": 2901,
+          "prior_render_size_bytes": 2901
+        },
+        {
+          "archive_request_sha256": "773f69b9f66b548d450b4815a3ddeafe641690e55877978acc9968f83b05afab",
+          "render_sha256": "5384d15678a2dd5caa6c25806fdbfe15379f1490a8dddfe022997b9cc641da65",
+          "rendered_utf8_bytes": 4533,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.04750509999576025,
+          "archived_call_count": 3,
+          "native_rendered_call_container_count": 3,
+          "verified_tool_bodies_in_render": 3,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": [
+            3,
+            3
+          ],
+          "common_prefix_bytes_from_previous_render": 3765,
+          "prior_render_size_bytes": 3765
+        },
+        {
+          "archive_request_sha256": "1aeded78cc1d3bc15870d04017f6b8735cca5d16570767a85f19139023449b07",
+          "render_sha256": "2629043b1dabe3a1b4c3c0698f9652f554769bb80ef9d5b75e51941f2b2d4c1d",
+          "rendered_utf8_bytes": 5287,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.05112209999060724,
+          "archived_call_count": 4,
+          "native_rendered_call_container_count": 4,
+          "verified_tool_bodies_in_render": 4,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": [
+            4,
+            4
+          ],
+          "common_prefix_bytes_from_previous_render": 4533,
+          "prior_render_size_bytes": 4533
+        },
+        {
+          "archive_request_sha256": "8547f82d3b8ed503a9ee47af2334467ba923bee4bdd30e788e0828e2f7078487",
+          "render_sha256": "3eb7037a64be23485b08996d68d3cca06ee0e6bdfb4be630d0d5152ccb5ea775",
+          "rendered_utf8_bytes": 5997,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.0599936000071466,
+          "archived_call_count": 5,
+          "native_rendered_call_container_count": 5,
+          "verified_tool_bodies_in_render": 5,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": [
+            5,
+            5
+          ],
+          "common_prefix_bytes_from_previous_render": 5287,
+          "prior_render_size_bytes": 5287
+        },
+        {
+          "archive_request_sha256": "74eac7892353c85d40c213b7df630f547664ad2f19677074981d1621d4c70fbd",
+          "render_sha256": "60a95bff3ab1e665db1299434f43ac45c195b7522840cb15f3243a5ef862adb6",
+          "rendered_utf8_bytes": 6851,
+          "fixture_generation_limit_tokens": 768,
+          "renderer_seconds": 0.058765699999639764,
+          "archived_call_count": 6,
+          "native_rendered_call_container_count": 6,
+          "verified_tool_bodies_in_render": 6,
+          "registered_tool_description_visible": true,
+          "r1_result_group_open_and_close_counts": [
+            6,
+            6
+          ],
+          "common_prefix_bytes_from_previous_render": 5997,
+          "prior_render_size_bytes": 5997
+        }
+      ]
+    }
+  },
+  "cli": {
+    "valid_template_exit": 0,
+    "valid_template_help_seconds": 0.06103409999923315,
+    "missing_template_exit": 1,
+    "missing_template_rejection_seconds": 0.06500810000579804,
+    "server_executable_sha256": "e2f930d1f7a7d8207c4f8ee4185fb4b6cc3f76614d8e3a6e101d02378447c6db",
+    "adapter_file_sha256": "fdca0a6f4ed088b7a08ef9676c101de0904280afdc775492e9b8592143549770",
+    "model_flag_present": false,
+    "server_started": false
+  },
+  "rendered_token_counts_measured": false,
+  "generation_performed": false
+}

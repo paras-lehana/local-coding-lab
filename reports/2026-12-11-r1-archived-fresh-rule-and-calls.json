@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-11",
+  "scope": "Actual archived calls parsed separately from demonstration tags, plus synthetic changed-file delivery and omission in a following turn.",
+  "archived_workflow_report_sha256": "b608178f6d54602e2ee5d677e110fc5b59d948a58f447d64d9a9a65242290687",
+  "archive_wire_sha256": "74eac7892353c85d40c213b7df630f547664ad2f19677074981d1621d4c70fbd",
+  "archived_call_verification": {
+    "coder": {
+      "exact_parsed_call_argument_objects": 6,
+      "non_json_coder_wrappers": 2
+    },
+    "r1-stock": {
+      "exact_parsed_call_argument_objects": 0,
+      "non_json_coder_wrappers": 0
+    },
+    "r1-repaired": {
+      "exact_parsed_call_argument_objects": 6,
+      "non_json_coder_wrappers": 0
+    }
+  },
+  "followup": {
+    "coder": [
+      {
+        "test": "no_reread",
+        "request_sha256": "a9aa1d08f6de55ae7022e1378d13f1ad71244598ec177b59843256b53419de27",
+        "render_sha256": "ca4e2568afd98ec8b138e810d5c9e985ddbdae0ccd69bbc438ab3afe699b92d8",
+        "rendered_bytes": 6438,
+        "verified_call_count": 6,
+        "ordered_override_body_sha256": [
+          "4a5e93ff02469fa4820e44133440f60c16658d604b8d22f3df7a8654d0c24142"
+        ],
+        "edited_override_reached_prompt": false,
+        "contains_entire_prior_render_as_prefix": false
+      },
+      {
+        "test": "fresh_reread",
+        "request_sha256": "4df4b739c787cefde429be7982e8fbc8bb75d22bcac6875f6b28714cbbc19b5e",
+        "render_sha256": "c705feeb48313058d7bce722a6aa40362c110851ee32da0d6116c65a04f2c037",
+        "rendered_bytes": 7135,
+        "verified_call_count": 7,
+        "ordered_override_body_sha256": [
+          "4a5e93ff02469fa4820e44133440f60c16658d604b8d22f3df7a8654d0c24142",
+          "d316c5abf680c6c7db4ba7ef5ced00efa7537dfe4de9ab99f2431d87e05a817d"
+        ],
+        "edited_override_reached_prompt": true,
+        "contains_entire_prior_render_as_prefix": false
+      }
+    ],
+    "r1": [
+      {
+        "test": "no_reread",
+        "request_sha256": "a9aa1d08f6de55ae7022e1378d13f1ad71244598ec177b59843256b53419de27",
+        "render_sha256": "e087f3e01ee1ea8f2ac74ab0fb09f8e0edfe0b91380604508752030873679e70",
+        "rendered_bytes": 6965,
+        "verified_call_count": 6,
+        "ordered_override_body_sha256": [
+          "4a5e93ff02469fa4820e44133440f60c16658d604b8d22f3df7a8654d0c24142"
+        ],
+        "edited_override_reached_prompt": false,
+        "contains_entire_prior_render_as_prefix": true
+      },
+      {
+        "test": "fresh_reread",
+        "request_sha256": "4df4b739c787cefde429be7982e8fbc8bb75d22bcac6875f6b28714cbbc19b5e",
+        "render_sha256": "8e011a5e28fd48deacbf3ffa65521db5d26ad033b58c5e749aafe0907a3c2fc5",
+        "rendered_bytes": 7802,
+        "verified_call_count": 7,
+        "ordered_override_body_sha256": [
+          "4a5e93ff02469fa4820e44133440f60c16658d604b8d22f3df7a8654d0c24142",
+          "d316c5abf680c6c7db4ba7ef5ced00efa7537dfe4de9ab99f2431d87e05a817d"
+        ],
+        "edited_override_reached_prompt": true,
+        "contains_entire_prior_render_as_prefix": true
+      }
+    ]
+  },
+  "token_reuse_or_model_reasoning_measured": false,
+  "case_generation_performed": false
+}

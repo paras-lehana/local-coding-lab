@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · continue the benchmark with exact archived request evidence.** Replayed seven real request bodies through the stock and revised templates, including six consecutive reader calls. The revised prototype passes balanced framing and the changed-file control. Native answers remain pending. [Current wire evidence](../reports/2026-12-11-r1-coder32-archived-six-file-wire-preflight.json)
+
 **11 December · continue the full checklist while RAM admission remains low.** Reconciled ten archived dense 32B outcomes, marked the exact rotated quant retired, and tested tool framing on two installed templates. Published the stock and repaired rendering evidence with the next native comparison still open. [Sealed import](../reports/2026-12-11-coder-m34-r1-ledger-adoption.json) · [Template evidence](../reports/2026-12-11-r1-template-adapter-native-framing-control.json)
 
 **11 December · continue the full checklist with current host capacity.** Generated the stock 341-step SM86 server build, verified exact cache-miss controls across both sources, and closed the installed-R1 admission check after seven below-threshold samples. The fork configure and R1 load remain pending. [Stock build and comparison controls](../reports/2026-12-11-tandem-stock-sm86-configured-and-cache-control.json) · [R1 recheck](../reports/2026-12-11-r1-installed-native-admission-recheck.json)
