@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "fixture": "canvas-navigator-v1",
+  "evidence_kind": "archived real Continue trace and authored positive and negative controls",
+  "archived_continue": {
+    "first_request_sha256": "e74e2d794ceba0b22a93e6aca9ec44cbe5bc2d18fdd43b8b51dd04fcf5f39619",
+    "verified_read_paths": ["docs/host.md"],
+    "earlier_python_return_rejected_against_later_saved_python": true
+  },
+  "authored_controls": {
+    "initial_root_attachment_recognized": true,
+    "changed_rule_tool_read_verified": true,
+    "both_saved_script_snapshots_preserved": true,
+    "attachment_distinguished_from_fresh_read": true,
+    "initial_evidence_sha256": "9c5411adaa4394de2e3fd6c9a6f9cc014a992e95ed5db9c69a07d64fa9e43ca7",
+    "changed_rule_evidence_sha256": "2e45f1900ee3b0ed2405a8e74eff2789aff667df31038cc7fd8cfd2fa0f2b197",
+    "negatives_rejected": [
+      "broken-capture-continuity",
+      "tampered-response-body",
+      "stale-rule-bytes",
+      "unobserved-server-call",
+      "wrong-labeled-tool-return",
+      "previous-user-turn-only"
+    ]
+  },
+  "new_model_replies_requested": 0,
+  "browser_behavior_grade": null
+}
