@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-11",
+  "scope": "Bounded published adapter headers and info-tensor bytes plus source review. No full asset validation or local model output.",
+  "artifact_url": "https://github.com/internet-projects/looped-qwen4/releases/download/llama-4066b9d-loop5/looped-qwen4-loop.gguf",
+  "publisher_artifact_bytes": 93654944,
+  "publisher_full_sha256": "a9388bb7be806a0546b0605c7af93645a4a04b32b22c8593b1c96d9e37136dd0",
+  "header_range": {
+    "start": 0,
+    "end": 131071,
+    "sha256": "ef294118dc4e0e5d0c251419247316b2b20ce83e1a44ee551abb2db781ee5df5"
+  },
+  "header_architecture": "qwen4exp",
+  "adapter_tensors": 53,
+  "loop_info": {
+    "offset": 93654880,
+    "bytes": 40,
+    "sha256": "3dac91fbc098441fbd79ebf890c6fb6614ae586938246974ba93031a7ffbeda3",
+    "first_physical_layer": 12,
+    "end_physical_layer_exclusive": 28,
+    "default_passes": 3,
+    "loop_cd_weights_per_pass": {
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.0,
+      "6": 0.0,
+      "7": 0.0,
+      "8": 0.0
+    }
+  },
+  "matching_installed_target_architecture": "qwen4exp",
+  "installed_target_physical_layers": 40,
+  "installed_target_shards": 3,
+  "cache_layer_slots_projected": {
+    "1": 40,
+    "2": 56,
+    "3": 72
+  },
+  "verified_entry_tensors_for_pass_counts": [
+    2,
+    3
+  ],
+  "mtp_with_multiple_passes": "Explicitly rejected by this pinned fork. Keep MTP disabled for all three comparisons and test MTP separately at one pass.",
+  "fork_model_source_sha256": "cfcedd418ec57d89e7a6e8e467c8a6d5f750d7cef669e39f3e14cb0c435504f2"
+}

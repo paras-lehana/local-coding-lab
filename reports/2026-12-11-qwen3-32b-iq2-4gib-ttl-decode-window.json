@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-11",
+  "scope": "Passive sample during the original active 4 GiB Python stream. No model grading.",
+  "command_sha256": "3f178440de71f1012ddb41abc8723685e31192a4673708c0d33055fe302de601",
+  "request_sha256": "6794da187c2e3c026792dfbb0c30a5c334cd1536a7c3fe5015de4cc9995af659",
+  "configuration": "Qwen3-32B IQ2_XXS, b13016 CPU, 4K f16 CPU KV, 4 GiB resident, thinking off",
+  "actual_input_tokens": 175,
+  "whole_case_deadline_seconds": 1200,
+  "before": {
+    "read_bytes": 3490733848576,
+    "read_operations": 58686550,
+    "monotonic": 58881.843,
+    "system_available_ram_bytes": 5413773312,
+    "process_working_set_bytes": 4294983680,
+    "process_private_bytes": 1339437056,
+    "process_fault_count": 340293402,
+    "process_read_bytes": 5976064,
+    "process_cpu_seconds": 2538.265625,
+    "stream_received_events": 42,
+    "visible_characters": 180,
+    "first_visible_seconds": 52.26600000000326,
+    "first_visible_event_sha256": "a8eefad9aa481e6c58768688952fa684fc2fe73d12d44e69c818098a6f7a912d",
+    "original_complete_stream_prefix_sha256": "6ee0f4ef315f258996299fa0a1259ebd15c53f16f4e7827a4f11b930805c2987"
+  },
+  "after": {
+    "read_bytes": 3490733848576,
+    "read_operations": 58686550,
+    "monotonic": 58900.625,
+    "system_available_ram_bytes": 5505056768,
+    "process_working_set_bytes": 4294983680,
+    "process_private_bytes": 1339404288,
+    "process_fault_count": 351169661,
+    "process_read_bytes": 5976064,
+    "process_cpu_seconds": 2611.796875,
+    "stream_received_events": 48,
+    "visible_characters": 204,
+    "first_visible_seconds": 52.26600000000326,
+    "first_visible_event_sha256": "a8eefad9aa481e6c58768688952fa684fc2fe73d12d44e69c818098a6f7a912d",
+    "original_complete_stream_prefix_sha256": "5133d6fa892979a77f3f96c179ba586f90c8750c142de2b8b186650d9e7f7f6e"
+  },
+  "seconds": 18.781999999999243,
+  "delta": {
+    "read_bytes": 0,
+    "read_operations": 0,
+    "process_fault_count": 10876259,
+    "process_read_bytes": 0,
+    "process_cpu_seconds": 73.53125,
+    "visible_characters": 24,
+    "stream_received_events": 6
+  },
+  "limits": "The E: counters cover the volume. Process faults include soft faults and received stream events are not native token counts."
+}

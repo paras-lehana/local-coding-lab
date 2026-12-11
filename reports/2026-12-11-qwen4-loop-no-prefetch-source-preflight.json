@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-11",
+  "scope": "Exact upstream preimages and patch application. No build, model or adapter transfer, or inference.",
+  "upstream": "ggml-org/llama.cpp",
+  "upstream_ref": "4066b9d406ec1dd4f82809cd735f515adca607ce",
+  "fork_ref": "95d78ff348822e4ae354239ac1e0cc11f67756cd",
+  "fork_loop_patch": {
+    "git_blob": "0014b9e207d734cecf8ccea8a993d5f33c408a4d",
+    "sha256": "d325ae4274bb436b5e4901daf6321ee9147fc4073e61c325768dd56664bbf1ef"
+  },
+  "reused_lab_loader_patch_sha256": "26d8b3109cbcdb416ed8cd6f2b529c48e093ec9267a710c8546b18d49627ed32",
+  "source_preimages": {
+    "common/arg.cpp": {
+      "blob": "7b9db4263b73dc455332ac2ba998d6eeec630aab",
+      "sha256": "288c28c729fb2ebe0c103778a32affa3ad39863af7b030cfb34d1b3c94841773",
+      "bytes": 229329
+    },
+    "src/llama-arch.cpp": {
+      "blob": "7ce297e19a85b2b48c5004ccf92b582a3d8f376e",
+      "sha256": "2447b4d21c11e7f379d3d53c4042f105f9f066ab219fa9e89295e622682f347b",
+      "bytes": 121402
+    },
+    "src/llama-arch.h": {
+      "blob": "9e7eb99aaea9e6da9f5cc5a4be9f299b3d2ae907",
+      "sha256": "88988e043dffd8516dc72644e244e0092f1cdb5ded38b354f4d5bcb8dbcfe8eb",
+      "bytes": 33093
+    },
+    "src/llama-context.cpp": {
+      "blob": "54b30f8e29e0ccd2c8102ca815edae6f457574c3",
+      "sha256": "c6bf7690ff9e991743388c6812b14b8f3f889fec82c39c91e60855313af08c56",
+      "bytes": 190603
+    },
+    "src/llama-model.h": {
+      "blob": "768e513b6722c54f14ae68e5173321ca091cbbad",
+      "sha256": "8a0ce8f8b0f57c81de904360fb725a58894e349a5a30a1a35c24fe5644b19783",
+      "bytes": 47681
+    },
+    "src/models/models.h": {
+      "blob": "ebb1f2113fca9a55446379313558f570990b31b7",
+      "sha256": "ea6990cd02150c7698656cd5c1497de405aa8a233f63ac42f651ab2e651560bd",
+      "bytes": 151201
+    },
+    "src/models/qwen4exp.cpp": {
+      "blob": "6dd9c2af75760c8b7626c6901f939dfcf10dcdd0",
+      "sha256": "e2dd53186c2ec62e495fb60cf2e9efdacfa82ba7be1150f28ed89663474016c3",
+      "bytes": 72715
+    },
+    "src/llama-model-loader.cpp": {
+      "blob": "ca75d5830c3c51d3a2145ea0ace9770abb5e698a",
+      "sha256": "12278e676df787401f9bb32d68b1e643128eb0c1e0ffc8c631d7264d2fb1d166",
+      "bytes": 93512
+    },
+    "src/llama-mmap.cpp": {
+      "blob": "02e4ede7c4d69c5792fc945b96c33e499b49c7ea",
+      "sha256": "8e88f95e3955c84e9cb84075ecd09f1d84efda546280e4e17ce8a74f16b83c33",
+      "bytes": 38841
+    }
+  },
+  "patch_outputs": {
+    "common/arg.cpp": {
+      "blob": "c9b7a1cfb75272c67cd35211ba466a83dd6441a4",
+      "sha256": "b242e4c30cc9739d97972af123f0cb978ee759efe440253bf40227c5acceb997",
+      "bytes": 230725
+    },
+    "src/llama-arch.cpp": {
+      "blob": "a347260e3f4c9cc497945d6b034c9a9ce91e5670",
+      "sha256": "26543b60b46c9ab9c2090224c99dd419a5bb159959be26e8be8239d31d4504a7",
+      "bytes": 123616
+    },
+    "src/llama-arch.h": {
+      "blob": "d7c47e952853cc5783aad3d2b35c4d13c0979b43",
+      "sha256": "7823d5bd112e7c7a1db8e0eb7ed9524f2a2594fcab690320b352cd9d45d42d67",
+      "bytes": 33475
+    },
+    "src/llama-context.cpp": {
+      "blob": "4230f71f3649a64b5f22dceb1993ec1f29c9d76e",
+      "sha256": "a73b6e815f38ea97b2bc44fc4779ba7b086303d7940226fea32c90457cdb1c38",
+      "bytes": 190641
+    },
+    "src/llama-model.h": {
+      "blob": "6b7605e147261b2c29f18a9b01d19c2c4bf98b82",
+      "sha256": "8f1a9b1356bbec9a5a6d1eeaf3a6ad12ee7e5a6efdffbc2675d8e02695461145",
+      "bytes": 47745
+    },
+    "src/models/models.h": {
+      "blob": "0e0deb727ad101e44d92e556cd4e4ef809c36506",
+      "sha256": "2ca114eeedfe2de79160d9db9a93eae64820c2e25933a748d7372e302805f651",
+      "bytes": 152991
+    },
+    "src/models/qwen4exp.cpp": {
+      "blob": "05940d575794ce891da70e840c00e9f9943cc8e7",
+      "sha256": "cfcedd418ec57d89e7a6e8e467c8a6d5f750d7cef669e39f3e14cb0c435504f2",
+      "bytes": 88974
+    },
+    "src/llama-model-loader.cpp": {
+      "blob": "5e4dae97333b783988f87a40a5c79f71ba82c0d1",
+      "sha256": "0ffd885e98847d9a5d83aba7289dbc068790ca49944e3ae72fd8845cd74c7e17",
+      "bytes": 93826
+    }
+  },
+  "windows_mmap_backend_blob_unchanged": true,
+  "applied_in_order": [
+    "publisher Qwen4 loop",
+    "existing opt-in initial mmap prefetch"
+  ],
+  "next": "Build both original and combined sources in separate directories at an idle boundary. Check the opt-in against a small compatible model, then verify the installed Qwen4 split pack's one-pass literal and file render before higher passes."
+}

@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-11",
+  "model": "Qwen3-32B IQ2_XXS",
+  "scope": "Original complete SQL response reviewed while the separate Python case continues.",
+  "case_receipt_sha256": "d4a2e29520050c25d99b49b46d030fb788212cebe6fa63d465c9cd21bbdaac8f",
+  "request_sha256": "e121b4ebd17adb0c3a56e7984d6a4957f317420026d0ed540b58c0afe8e1b82a",
+  "response_sha256": "206ee0009f0548dcd64fdb88f8e3367e45f238b75a1b557b865897051ba593b0",
+  "stream_sha256": "c0cc5aafaaf6a6334b310a66c4d4579af2e571030787bdf179c3245df46c95d9",
+  "visible_sha256": "5794aacecbe42d0b7bcb2afc861c7c7895901cde424b8c8ec0caa00e3696725b",
+  "visible_characters": 470,
+  "input_tokens": 121,
+  "usage": {
+    "completion_tokens": 113,
+    "prompt_tokens": 121,
+    "total_tokens": 234,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "wire": {
+    "wall_seconds": 445.14100000000326,
+    "finish_reason": "stop",
+    "first_event_seconds": 34.28100000000268,
+    "first_content_seconds": 34.28100000000268,
+    "error": null
+  },
+  "native_timing": {
+    "cache_n": 0,
+    "prompt_n": 121,
+    "prompt_ms": 34217.363,
+    "prompt_per_token_ms": 282.7881239669421,
+    "prompt_per_second": 3.5362163939985676,
+    "predicted_n": 113,
+    "predicted_ms": 410845.035,
+    "predicted_per_token_ms": 3668.2592410714283,
+    "predicted_per_second": 0.27260886820744956
+  },
+  "source_only_format_pass": false,
+  "selection": {
+    "kind": "fence",
+    "index": 0
+  },
+  "reviewed_source_sha256": "b830f7369a55c2a45272b06b79461e85ada7c16103d8e2ea27bcaa600c1be1c5",
+  "source_review": "One fenced SELECT reads bookings and returns individual rows. The grouping expression compares starts to a minimum start and the outer projection never merges an island's bounds.",
+  "isolated_score": null
+}

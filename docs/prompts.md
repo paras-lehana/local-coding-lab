@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**11 December · continue the dense coding screen.** Verified SQL request, finish state, stream, original response and reviewed fence hashes. Registered the isolated grade against the exact queued editor PID. Kept inference, K2 handoff and editor order intact. [SQL evidence](../reports/2026-12-11-qwen32-iq2-frozen-sql-delivery-reviewed.json)
+
+**11 December · continue the live coding queue and close the loop source checks.** Confirmed the dense Qwen SQL Job and its first visible stream event. Matched the actual Windows adapter info to the pinned published asset and checked `git apply --index` for both patches on bounded upstream source preimages. No alternate runtime was launched. [Current plan](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)
+
 **11 December · verify dense Qwen closing evidence.** Compared all seven request hashes and file returns, reconstructed the six tool turns and the truncated final from original stream bytes, and checked the complete monitored event history across native exit. Confirmed the next arm deferred on RAM and the lower-ceiling coding worker took the slot. [Model record](model-research/2026-12-11/qwen3-32b-iq2.md)
 
 **11 December · check the article's reasoning shortcut on Windows.** Read both fork releases and the pinned Windows option parser. Recorded a same-target one-pass entry check and a pass-only comparison with explicit zero extrapolation. The CPU ZIP and adapter are still only release pins. [Windows comparison plan](../reports/2026-12-11-qwen4-loop-windows-loader-route.json)
