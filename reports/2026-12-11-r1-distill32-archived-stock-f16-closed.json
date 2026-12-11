@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-11",
+  "model": "DeepSeek-R1-Distill-Qwen-32B IQ2_XXS",
+  "scope": "Exact archived six tool returns on the selected 4K CPU profile.",
+  "arm": "stock-f16",
+  "preflight_report_sha256": "8ee277ed8ed467185e53921934c19984bb881dbe42b5ee86aeaa8a5e5de6e736",
+  "arm_disposition": "closed",
+  "terminal_status_receipt_sha256": "00d288166ada0901fdf73576fe1c9e42f67ed1ca77bf5849046b4b6a9978748d",
+  "native_cache": {
+    "native_log_sha256": "4cb781c5d014074f36f52e055d92b923bf0d74a2e4fb5e68adbb77c9f3b155ab",
+    "allocated_cpu_kv_mib": 1024.0,
+    "flash_attention_enabled": true,
+    "last_native_generated_token_counter": null,
+    "native_tok_per_second_at_last_counter": null,
+    "native_budget_activation_count": 0,
+    "native_forced_end_count": 0,
+    "last_prefill_progress": {
+      "tokens_processed": 1440,
+      "seconds": 570.39
+    }
+  },
+  "profile": {
+    "context_tokens": 4096,
+    "cache_type": "f16",
+    "resident_cap_gib": 2
+  },
+  "native_postflight_sha256": "cec04ea66a5ef76ae994891a2b8b9d0d51955a008c584fe2270cafc194710c82",
+  "native_result_sha256": "75c50b4a2f0ddb1e62efd55cc4a2ead8262aeeb5336d8657d041380209f59e3f",
+  "native_args_receipt_sha256": "2533f9262f7db6b54457c89fef002d75e9c2bbe14b01c5403e4ea4bf9a799a63",
+  "monitored_stopping_events_sha256": "80aabce303b73734012c6c10e7a2c5d64015ad3eccc4194341d689c7cb586fae",
+  "monitored_stopping_events_unchanged": true,
+  "observed_resource_window": {
+    "samples": 932,
+    "min_available_ram_gib": 5.8108978271484375,
+    "peak_process_working_set_gib": 2.000019073486328
+  },
+  "passive_ram_exit": {
+    "receipt_sha256": "7f4d3c904a82fe66a533c363af02c67508da73cf1211a5960262d4e16593c85c",
+    "last_available_before_bytes": 6915854336,
+    "first_available_after_bytes": 9323937792,
+    "observed_delta_bytes": 2408083456,
+    "seconds_between_samples": 2.0,
+    "last_owned_working_set_bytes": 2147209216,
+    "other_llama_pid_count_at_first_sample": 0,
+    "resource_intervention": false
+  },
+  "live_delivery": {
+    "render_sha256": "59308ad75abd6e52822c9f1041dc8419b1a07e5589bdb2c458a0265f901e8e33",
+    "token_ids_sha256": "812cd299233b346db8b6899af29a8e0c6a9ada6fdd84241973f2823af1e840e6",
+    "native_input_tokens": 1454,
+    "returned_bodies_in_live_render": 6,
+    "native_tool_call_groups": 0,
+    "reference_hashes": [
+      "b608178f6d54602e2ee5d677e110fc5b59d948a58f447d64d9a9a65242290687",
+      "7f116436a765d819e32ba509020e30c28bb1a61cfc50d75d8e111611d37d6233",
+      "1ab9238a76367944c82094488fded6e8daadc420821fadf47e30d0df2a41da9c"
+    ],
+    "source_bundle_sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a"
+  },
+  "case": {
+    "status": "incomplete",
+    "error": "whole_prompt_deadline",
+    "finish_reason": null,
+    "usage": null,
+    "wire": null,
+    "timings": null,
+    "actual_model_tool_reads": 0,
+    "archived_supplied_tool_returns": 6,
+    "visible_content_characters": 0,
+    "grade": null,
+    "request_sha256": "8844421af5f14a5830a068144f7f384716a6981bfc07bc661b0a0d965db0dc43",
+    "delivery_sha256": "c8495d073bb893ed597de5e6eba1209e3422999dedd8a4a09aed6ce5934093fc",
+    "response_sha256": null
+  },
+  "stream": {
+    "events_sha256": "5695c1930071eb74515c9be9f9c8576a41ed2c6be5841b26b5cd459bd7caa2da",
+    "event_count": 85,
+    "finish_reasons": [],
+    "visible_characters": 182,
+    "reasoning_events": 0,
+    "first_visible_seconds": 579.0780000000086,
+    "last_event_seconds": 1196.5160000000033
+  },
+  "generation_attempted": true,
+  "scope_limit": "The input carries six archived tool returns. Scores do not credit new tool reads."
+}
