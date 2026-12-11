@@ -104,6 +104,42 @@ This correction was made during the 15 October campaign: original results are
 retained, unchanged candidates were rerun, and the report identifies affected
 scores. The positive control includes leading line/block comments.
 
+## Canvas editor saves
+
+Review the exact sealed JavaScript and run
+`scripts/prepare_canvas_browser_grade.py` with its SHA-256. The preparation
+checks the completed capture and rule revision. For the follow-up it also
+links the same model, preceding wire range and operator transition. It
+stages only the frozen HTML, exact saved JavaScript and an input manifest.
+Missing fresh reads and changes outside the target stay visible in that
+manifest, independently of browser behavior.
+
+```text
+python scripts/prepare_canvas_browser_grade.py changed-rule SCOPE --reviewed-script-sha256 REVIEWED_SHA256
+```
+
+With a qualified Linux CPU-only Playwright installation and pinned Chromium
+headless shell, run the prepared directory using the Linux paths. Start with
+both authored controls and the old-rule regression before running saved model
+code. The launcher never runs on Windows. It checks separate network,
+process and mount namespaces, keeps Chromium's own sandbox enabled and
+serves only the two sealed assets. It tries ten existing browser behaviors
+under a 60-second wall ceiling and writes the evidence to a new file.
+An infrastructure failure has no browser observation.
+
+```text
+python3 scripts/run_canvas_browser_grade.py SCOPE/browser-grade-changed-rule \
+  --output SCOPE/changed-rule-browser-result.json \
+  --site-packages PLAYWRIGHT_SITE_PACKAGES --browser HEADLESS_SHELL \
+  --browser-sha256 HEADLESS_SHELL_SHA256
+```
+
+The Windows refusal, two authored input packets, and Linux OS namespace
+probes passed. The local Ubuntu distro lacks Linux Playwright, the headless
+shell and some Chromium libraries. Qualify the full browser path after the
+runtime is present and host RAM admits it. Browser grades remain pending.
+[Preparation and probe evidence](../reports/2026-12-11-canvas-browser-grade-preparation.json) · [Playwright browser installation](https://playwright.dev/python/docs/browsers)
+
 ## Screening false positives
 
 On24October the legacy JavaScript coding grader rejected a local scheduler

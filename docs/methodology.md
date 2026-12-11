@@ -42,8 +42,9 @@ contiguous range in the same capture. Seal only completed HTTP 200 exchanges
 with intact body hashes. Retain an interrupted or unexpected editor continuation
 as partial evidence. A fresh read requires an actual preceding model tool ID,
 the matching return in the current user turn and exact file bytes. Attachments
-and old history are tracked independently. The recorder only captures saved
-bytes and source delivery. Use the existing isolated grader for behavior.
+and old history are tracked independently. The recorder captures saved
+bytes and source delivery. Prepare the exact reviewed inputs for the
+[isolated Canvas browser checks](grading.md#canvas-editor-saves).
 [Recorder](../scripts/record_canvas_navigator_evidence.py) · [Archived and authored controls](../reports/2026-12-11-canvas-editor-wire-evidence-controls.json)
 
 Use 8K as the planned Qwen4 Canvas slot with a 1,024-token output reserve.

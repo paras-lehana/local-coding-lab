@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-11",
+  "scope": "Exact Canvas authored grading inputs and Linux namespace readiness",
+  "authored_grade_inputs": {
+    "initial": {
+      "manifest_sha256": "edbbca294018b5b50c24904ffdd3fbe11c3e90558b45e9d17a78244e311e0f15",
+      "script_sha256": "0db7aa48301097fe6c99369f43e6c127645343d1a3e8aa300528f484878b6940",
+      "frozen_html_sha256": "27e4c8b89c217402500cbc5a3047764734992cfd3a98e426d6d2d8b816ff8600",
+      "wire_evidence_sha256": "9c5411adaa4394de2e3fd6c9a6f9cc014a992e95ed5db9c69a07d64fa9e43ca7",
+      "active_east_key": "ArrowRight"
+    },
+    "changed-rule": {
+      "manifest_sha256": "48f6e03fdbd7400746debf678938eac7c3a8490164b9d761a9ce2be44cf4777e",
+      "script_sha256": "fd00ec3334b6acef4920486ce932250947b85a235aeaa73a263e4d9dec15895f",
+      "frozen_html_sha256": "27e4c8b89c217402500cbc5a3047764734992cfd3a98e426d6d2d8b816ff8600",
+      "wire_evidence_sha256": "2e45f1900ee3b0ed2405a8e74eff2789aff667df31038cc7fd8cfd2fa0f2b197",
+      "active_east_key": "d"
+    }
+  },
+  "linux_os_isolation_control": {
+    "namespaces_isolated": {
+      "net": true,
+      "pid": true,
+      "mnt": true
+    },
+    "host_paths_hidden": {
+      "/home": true,
+      "/mnt": true,
+      "/root": true,
+      "/run": true
+    },
+    "environment_keys": [
+      "HOME",
+      "LC_CTYPE",
+      "PATH",
+      "PWD"
+    ]
+  },
+  "linux_probe_sha256": "cd89a2d416cf94fb3b08d64287663df6606f29d71d49bb2263d074e884590368",
+  "candidate_execution_attempt_on_windows": {
+    "returncode": 2,
+    "refused_before_output": true
+  },
+  "linux_browser_qualification": {
+    "bwrap_present": true,
+    "playwright_python_installed": false,
+    "headless_shell_found_in_standard_paths": false,
+    "missing_checked_libraries": [
+      "libnss3",
+      "libasound2t64"
+    ]
+  },
+  "browser_runs_pending": [
+    "initial",
+    "changed-rule"
+  ],
+  "model_quality_scores_added": 0
+}

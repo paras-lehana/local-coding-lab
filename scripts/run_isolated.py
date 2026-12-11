@@ -15,15 +15,16 @@ import sys
 import tempfile
 
 
-def limits(address_space_mib: int = 512, cpu_seconds: int = 10) -> None:
+def limits(address_space_mib: int = 512, cpu_seconds: int = 10,
+           descriptors: int = 64, processes: int = 64) -> None:
     """Bound resources before launching the namespace helper."""
     import resource
     resource.setrlimit(resource.RLIMIT_CPU, (cpu_seconds, cpu_seconds))
     resource.setrlimit(resource.RLIMIT_AS,
                        (address_space_mib * 1024**2, address_space_mib * 1024**2))
     resource.setrlimit(resource.RLIMIT_FSIZE, (1024**2, 1024**2))
-    resource.setrlimit(resource.RLIMIT_NOFILE, (64, 64))
-    resource.setrlimit(resource.RLIMIT_NPROC, (64, 64))
+    resource.setrlimit(resource.RLIMIT_NOFILE, (descriptors, descriptors))
+    resource.setrlimit(resource.RLIMIT_NPROC, (processes, processes))
     resource.setrlimit(resource.RLIMIT_CORE, (0, 0))
 
 
@@ -46,12 +47,14 @@ def base_command(files: list[Path]) -> list[str]:
 
 
 def bounded(command: list[str], *, address_space_mib: int = 512,
-            cpu_seconds: int = 10, wall_seconds: int = 20) -> dict:
+            cpu_seconds: int = 10, wall_seconds: int = 20,
+            descriptors: int = 64, processes: int = 64) -> dict:
     """Collect at most a bounded process lifetime, terminating the process group."""
     with tempfile.TemporaryFile() as stdout, tempfile.TemporaryFile() as stderr:
         child = subprocess.Popen(command, stdout=stdout, stderr=stderr,
                                  start_new_session=True,
-                                 preexec_fn=partial(limits, address_space_mib, cpu_seconds))
+                                 preexec_fn=partial(limits, address_space_mib, cpu_seconds,
+                                                    descriptors, processes))
         try:
             child.wait(timeout=wall_seconds)
             status = 'exited'
