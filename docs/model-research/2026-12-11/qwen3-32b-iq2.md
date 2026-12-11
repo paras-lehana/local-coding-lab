@@ -32,7 +32,7 @@ The 5.0 GiB coding replay deferred before review or launch at **8.65 GiB** again
 | Checklist item | Evidence and next step |
 |---|---|
 | Artifact and smoke | Done. Exact download, native reply hashes, actual output and owned cleanup verified. |
-| Linked rules and code | Six exact reads verified at 4K with a partial final at the deadline. Omission, a finished answer, strict source format and isolated code grades remain open. |
+| Linked rules and code | Six exact reads verified at 4K with a partial final at the deadline. The fenced SQLite reply scored 0/20 and failed source-only formatting. Python reached the deadline. Omission, a finished file final and the other isolated coding cases remain open. |
 | Context | 2K f16 allocation measured. Replay warm and changed-file prefixes with actual occupied input, then compare f16 and q8 at a fixed size. |
 | Reasoning and tuning | Off baseline measured. Named effort rendered identically in the template preflight. Verify thinking on with an observable native cap before comparing answers. IQ3, Q4, Q5 and Q6 are pinned, with storage and runtime admission still needed. |
 | Model strengths and editor | Exact Hindi path passed one case. Longer Hindi, held-out tasks and a real editor save remain pending. |

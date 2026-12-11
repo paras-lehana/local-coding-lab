@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-11",
+  "scope": "Same Qwen4 Continue changed-rule conditions queued after K2 IQ2. No editor or inference launch in this receipt.",
+  "native_admission_and_stop": {
+    "load_min_ram_free_gib": 9.0,
+    "load_min_commit_available_gib": 12.0,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3.0,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "earlier_deferral_report": "reports/2026-12-11-qwen4-continue-post-edit-new-native-gate-deferral.json",
+  "prerequisite": "Owned K2 CPU scope closes cleanly or ends before review and load. Fresh no-engine, event history, RAM and commit checks apply.",
+  "controller_sha256": "a29e0641facf6733b4e723421374505c967dd3ad698a78129c8341d11ad2c6e3",
+  "waiting_receipt_sha256": "dc215ff37dba637d5cdf5ce63edd9db4de4f30da6759554bad7e5594174a2f0c",
+  "same_editor_fixture_replay": true,
+  "preflight_verified": [
+    "matching automatic post-edit tool arguments and tool IDs",
+    "rejection of the altered tool ID",
+    "rejection of the original cancelled stream",
+    "unchanged native admission and stop floors"
+  ]
+}
