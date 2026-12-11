@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-11",
+  "scope": "Matched native-end control after the separate K2 and Coder 32B queue.",
+  "native_runtime_source_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "native_argument_source_sha256": "288c28c729fb2ebe0c103778a32affa3ad39863af7b030cfb34d1b3c94841773",
+  "forced_boundary_report_sha256": "734041cdf8ce3d648ef5de9ae63bedac42141da8d344b53d797c41a5d592cc98",
+  "frozen_input_and_controls_report_sha256": "27dfed18784b41e76ce38153819718b3354a62393a081205204ca3cd56bca2ad",
+  "on_wire_payload_equality_required_before_send": true,
+  "outer_deadline_and_output_unchanged": true,
+  "arms": {
+    "high": {
+      "selected_effort": "high",
+      "budget": -1,
+      "native_args_sha256": "3fbd05f1c4a30aa17f7dab098f727d89393062bff89dd39ba919b3770eb2c469",
+      "file_reference_args_sha256": "10819c7300e794decbdc3a100d2dad4696573f8921c05d43987ea18de059199d",
+      "floors": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 3.5,
+      "transfer_sha256": "1a13982c0991db5475289a33ba92e3144b0ced1a4703c40327ec6d64f985be3b",
+      "suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+      "questions_sha256": {
+        "sql_islands": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+        "ttl_lru": "3383e1e24fb23965296b15aaa4bc9f1c4a565f6aa16e92aba92ae56d33110c61"
+      },
+      "system": "You are a coding assistant.",
+      "output_tokens_per_case": 2048,
+      "whole_case_seconds": 1200,
+      "collector_sha256": "f5790d26730093d35da9125cc1e46f2aa02d66afbc5788f517d6136b192d0127",
+      "controller_sha256": "cc670060a87e31c46f26204b6aec2c53df4f5396e9ab22d0d71b1de95b64f0c9",
+      "base_capped_native_args_sha256": "4a0d228fae6f9e6cb947b4c21159a9131efc9b37275fb2809e26811e6399a126",
+      "control_script_sha256": "97ee9c851a0372bf9e05a7f9c60a85ddbcb65539c998ced684c0966a211eabe9"
+    },
+    "low": {
+      "selected_effort": "low",
+      "budget": -1,
+      "native_args_sha256": "1fd47defd5a3f02b40d5e7037d68d59c74c28f5ee080fd728ce43d4c860de9f8",
+      "file_reference_args_sha256": "ea058d9c794e52c89ba38f7bd620b0b6c6efd724a1c1dc6163949f05cfe83a24",
+      "floors": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 3.5,
+      "transfer_sha256": "1a13982c0991db5475289a33ba92e3144b0ced1a4703c40327ec6d64f985be3b",
+      "suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+      "questions_sha256": {
+        "sql_islands": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+        "ttl_lru": "3383e1e24fb23965296b15aaa4bc9f1c4a565f6aa16e92aba92ae56d33110c61"
+      },
+      "system": "You are a coding assistant.",
+      "output_tokens_per_case": 2048,
+      "whole_case_seconds": 1200,
+      "collector_sha256": "f5790d26730093d35da9125cc1e46f2aa02d66afbc5788f517d6136b192d0127",
+      "controller_sha256": "cc670060a87e31c46f26204b6aec2c53df4f5396e9ab22d0d71b1de95b64f0c9",
+      "base_capped_native_args_sha256": "7f59abd8ea5521b97c3c4a2c6db8aa0a8dfe6938a854c1cdcff347ca3dbe5d94",
+      "control_script_sha256": "97ee9c851a0372bf9e05a7f9c60a85ddbcb65539c998ced684c0966a211eabe9"
+    }
+  },
+  "inference_has_not_run": true
+}

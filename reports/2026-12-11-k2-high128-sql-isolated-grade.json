@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-11",
+  "scope": "Isolated execution of the original high/128 SQLite inner fence. Original answer failed source-only formatting.",
+  "source_review_sha256": "b5035d73e686eb4ae67ae24544365ed7ffe77b06afd59e04ce3c5c4b1d0db5cf",
+  "isolated_worker_grade_sha256": "82a1c0393a8c57286188d043c0dae2048e9943ec1b84d6649931a00660115d27",
+  "response_sha256": "d0537d943c1d2f320058668d32b9c39c07a9abe6c86af2a3112d6b57d77b56e1",
+  "candidate_source_changed": false,
+  "isolated_grade": {
+    "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+    "outcome_sha256": "8ffcc94b1c87cc29b4f4df855a8fd7b92f93e7218c9dd970a94b25ba0a32f704",
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 0,
+    "checks_run": 20,
+    "all_frozen_checks_reached": true
+  },
+  "observed_error_all_checks": "OperationalError: misuse of window function LAG()",
+  "python_retry_admission": {
+    "high-128": {
+      "phase": "capacity-deferred",
+      "available_ram_gib": 4.866847991943359
+    },
+    "low-128": {
+      "phase": "capacity-deferred",
+      "available_ram_gib": 4.808696746826172
+    }
+  }
+}

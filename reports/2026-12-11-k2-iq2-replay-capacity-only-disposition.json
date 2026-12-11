@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-11",
+  "scope": "Four exact replay profiles considered after the coding exit.",
+  "replay_preflight_sha256": "1721c1e816dbab97bdac9f9a77ce02195ceea0b41df6aa8875ebad659f6c5826",
+  "low512_termination_report_sha256": "79c67655fd73f03b49c781eac8b855d834c0ebd67bfee8919234d26051a241b1",
+  "closed_replay_state_sha256": "510e37a1c53e5f38db0379c37dbd8ae27083b4cdc60fe1ce1e6c548bd910cc09",
+  "profiles": {
+    "f16-off": {
+      "status": "capacity-deferred",
+      "available_ram_gib": 6.883434295654297,
+      "available_commit_gib": 27.68063735961914,
+      "required_available_ram_gib": 8,
+      "reason": "RAM admission only",
+      "native_started": false,
+      "requests_dispatched": 0
+    },
+    "f16-on": {
+      "status": "capacity-deferred",
+      "available_ram_gib": 6.911746978759766,
+      "available_commit_gib": 27.80123519897461,
+      "required_available_ram_gib": 8,
+      "reason": "RAM admission only",
+      "native_started": false,
+      "requests_dispatched": 0
+    },
+    "q8-on": {
+      "status": "capacity-deferred",
+      "available_ram_gib": 6.899768829345703,
+      "available_commit_gib": 27.745155334472656,
+      "required_available_ram_gib": 8,
+      "reason": "RAM admission only",
+      "native_started": false,
+      "requests_dispatched": 0
+    },
+    "q4-on": {
+      "status": "capacity-deferred",
+      "available_ram_gib": 6.833427429199219,
+      "available_commit_gib": 27.676464080810547,
+      "required_available_ram_gib": 8,
+      "reason": "RAM admission only",
+      "native_started": false,
+      "requests_dispatched": 0
+    }
+  },
+  "model_delivery_or_kv_observed": false,
+  "unchanged_workloads_still_pending": true
+}

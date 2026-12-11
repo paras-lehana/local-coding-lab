@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-11",
+  "scope": "Compact follow-up for the original unchanged M37 and K2 fallback workloads.",
+  "observed_k2_refusals_sha256": "643b67e6ecc6ce50a2af4fd1082340c5cadefca023dac626e88db24a8cc08c11",
+  "coder_preflight_sha256": "a30a874eebfe9456b09de2118f30012d165b9d3e45474054733cacbe3262bc98",
+  "k2_preflight_sha256": "1721c1e816dbab97bdac9f9a77ce02195ceea0b41df6aa8875ebad659f6c5826",
+  "retained_free_ram_above_cap_gib": {
+    "coder": 4.125,
+    "k2": 4.5
+  },
+  "fresh_fit_and_output_not_yet_measured": true,
+  "native_conditions": {
+    "coder/2.5/literals": {
+      "native_args_sha256": "3e6e1a5bd9382088d12c02e73177b9a47f72a3541368e87e0110b332e9446997",
+      "baseline_floors": {
+        "load_min_ram_free_gib": 7.625,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "trial_floors": {
+        "load_min_ram_free_gib": 6.625,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 2.5,
+      "source_model": "coder",
+      "workload": "literals",
+      "controller_sha256": "319c5d2f43eb559decdf190dd5a8f3467ad685e8d8f6810b35f78053deb8b2c8"
+    },
+    "coder/2.5/code": {
+      "native_args_sha256": "818afcb14713fd14811ddb2dc5f8cd6af51eadb942ca7007301c02b2a279f2d3",
+      "baseline_floors": {
+        "load_min_ram_free_gib": 7.625,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "trial_floors": {
+        "load_min_ram_free_gib": 6.625,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 2.5,
+      "source_model": "coder",
+      "workload": "code",
+      "controller_sha256": "319c5d2f43eb559decdf190dd5a8f3467ad685e8d8f6810b35f78053deb8b2c8"
+    },
+    "coder/2.5/files": {
+      "native_args_sha256": "818afcb14713fd14811ddb2dc5f8cd6af51eadb942ca7007301c02b2a279f2d3",
+      "baseline_floors": {
+        "load_min_ram_free_gib": 7.625,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "trial_floors": {
+        "load_min_ram_free_gib": 6.625,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 2.5,
+      "source_model": "coder",
+      "workload": "files",
+      "controller_sha256": "319c5d2f43eb559decdf190dd5a8f3467ad685e8d8f6810b35f78053deb8b2c8"
+    },
+    "coder/2.0/literals": {
+      "native_args_sha256": "3e6e1a5bd9382088d12c02e73177b9a47f72a3541368e87e0110b332e9446997",
+      "baseline_floors": {
+        "load_min_ram_free_gib": 7.625,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "trial_floors": {
+        "load_min_ram_free_gib": 6.125,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 2.0,
+      "source_model": "coder",
+      "workload": "literals",
+      "controller_sha256": "319c5d2f43eb559decdf190dd5a8f3467ad685e8d8f6810b35f78053deb8b2c8"
+    },
+    "coder/2.0/code": {
+      "native_args_sha256": "818afcb14713fd14811ddb2dc5f8cd6af51eadb942ca7007301c02b2a279f2d3",
+      "baseline_floors": {
+        "load_min_ram_free_gib": 7.625,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "trial_floors": {
+        "load_min_ram_free_gib": 6.125,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 2.0,
+      "source_model": "coder",
+      "workload": "code",
+      "controller_sha256": "319c5d2f43eb559decdf190dd5a8f3467ad685e8d8f6810b35f78053deb8b2c8"
+    },
+    "coder/2.0/files": {
+      "native_args_sha256": "818afcb14713fd14811ddb2dc5f8cd6af51eadb942ca7007301c02b2a279f2d3",
+      "baseline_floors": {
+        "load_min_ram_free_gib": 7.625,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "trial_floors": {
+        "load_min_ram_free_gib": 6.125,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 2.0,
+      "source_model": "coder",
+      "workload": "files",
+      "controller_sha256": "319c5d2f43eb559decdf190dd5a8f3467ad685e8d8f6810b35f78053deb8b2c8"
+    },
+    "k2/2.0/f16-off": {
+      "native_args_sha256": "ea058d9c794e52c89ba38f7bd620b0b6c6efd724a1c1dc6163949f05cfe83a24",
+      "baseline_floors": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "trial_floors": {
+        "load_min_ram_free_gib": 6.5,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 2.0,
+      "source_model": "k2",
+      "workload": "f16-off",
+      "controller_sha256": "319c5d2f43eb559decdf190dd5a8f3467ad685e8d8f6810b35f78053deb8b2c8"
+    },
+    "k2/2.0/f16-on": {
+      "native_args_sha256": "0184272ff6949acf3c462b567bca94e7b4b19e0aec9a69d66b5f082af2f14a27",
+      "baseline_floors": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "trial_floors": {
+        "load_min_ram_free_gib": 6.5,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 2.0,
+      "source_model": "k2",
+      "workload": "f16-on",
+      "controller_sha256": "319c5d2f43eb559decdf190dd5a8f3467ad685e8d8f6810b35f78053deb8b2c8"
+    },
+    "k2/2.0/q8-on": {
+      "native_args_sha256": "7c63a34ccb26414838c3258f1e7da85f4fe2889ce50fb938314013d2cd64599e",
+      "baseline_floors": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "trial_floors": {
+        "load_min_ram_free_gib": 6.5,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 2.0,
+      "source_model": "k2",
+      "workload": "q8-on",
+      "controller_sha256": "319c5d2f43eb559decdf190dd5a8f3467ad685e8d8f6810b35f78053deb8b2c8"
+    },
+    "k2/2.0/q4-on": {
+      "native_args_sha256": "8ef9459eeb5e7a12828a990d86e1039933684d191c8c4f6633a1c965f01504e1",
+      "baseline_floors": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "trial_floors": {
+        "load_min_ram_free_gib": 6.5,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 2.0,
+      "source_model": "k2",
+      "workload": "q4-on",
+      "controller_sha256": "319c5d2f43eb559decdf190dd5a8f3467ad685e8d8f6810b35f78053deb8b2c8"
+    },
+    "k2/1.5/f16-off": {
+      "native_args_sha256": "ea058d9c794e52c89ba38f7bd620b0b6c6efd724a1c1dc6163949f05cfe83a24",
+      "baseline_floors": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "trial_floors": {
+        "load_min_ram_free_gib": 6.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 1.5,
+      "source_model": "k2",
+      "workload": "f16-off",
+      "controller_sha256": "319c5d2f43eb559decdf190dd5a8f3467ad685e8d8f6810b35f78053deb8b2c8"
+    },
+    "k2/1.5/f16-on": {
+      "native_args_sha256": "0184272ff6949acf3c462b567bca94e7b4b19e0aec9a69d66b5f082af2f14a27",
+      "baseline_floors": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "trial_floors": {
+        "load_min_ram_free_gib": 6.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 1.5,
+      "source_model": "k2",
+      "workload": "f16-on",
+      "controller_sha256": "319c5d2f43eb559decdf190dd5a8f3467ad685e8d8f6810b35f78053deb8b2c8"
+    },
+    "k2/1.5/q8-on": {
+      "native_args_sha256": "7c63a34ccb26414838c3258f1e7da85f4fe2889ce50fb938314013d2cd64599e",
+      "baseline_floors": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "trial_floors": {
+        "load_min_ram_free_gib": 6.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 1.5,
+      "source_model": "k2",
+      "workload": "q8-on",
+      "controller_sha256": "319c5d2f43eb559decdf190dd5a8f3467ad685e8d8f6810b35f78053deb8b2c8"
+    },
+    "k2/1.5/q4-on": {
+      "native_args_sha256": "8ef9459eeb5e7a12828a990d86e1039933684d191c8c4f6633a1c965f01504e1",
+      "baseline_floors": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "trial_floors": {
+        "load_min_ram_free_gib": 6.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 1.5,
+      "source_model": "k2",
+      "workload": "q4-on",
+      "controller_sha256": "319c5d2f43eb559decdf190dd5a8f3467ad685e8d8f6810b35f78053deb8b2c8"
+    }
+  }
+}

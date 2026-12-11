@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-11",
+  "scope": "Verified Coder 32B disk handoff while transfer was live, after the Qwen4 editor deferred before launch.",
+  "qwen4_editor": {
+    "state_sha256": "8cf5a679520d7eb63c364b30491f0aa86e7cb65a1b9796b4ba8ad42840a9d28c",
+    "minimum_available_ram_gib": 8,
+    "sampled_ram_gib": [
+      4.982452392578125,
+      5.089733123779297,
+      5.3448486328125,
+      5.343822479248047,
+      4.307834625244141,
+      4.931728363037109
+    ],
+    "editor_started": false,
+    "native_started": false
+  },
+  "verified_devstral_exact_retirement": {
+    "artifact": {
+      "filename": "Devstral-Small-2507-UD-IQ2_XXS.gguf",
+      "bytes": 6750911712,
+      "sha256": "fa7c910d8ba1b60560c4ec10a05e9495f733236b374c945e049ad3da77755bc0",
+      "url": "https://huggingface.co/unsloth/Devstral-Small-2507-GGUF/resolve/8d0c7eb7bf0142cc3b94c88450eddcc7720e4488/Devstral-Small-2507-UD-IQ2_XXS.gguf",
+      "revision": "8d0c7eb7bf0142cc3b94c88450eddcc7720e4488"
+    },
+    "relative_path": "devstral-small2507-iq2-8d0c7eb/Devstral-Small-2507-UD-IQ2_XXS.gguf",
+    "full_hash_verified": true,
+    "restore_prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+    "deployment_configs_checked": 6,
+    "free_before_bytes": 9228316672,
+    "required_free_bytes": 14396959712,
+    "pagefile_volumes": [
+      "C:"
+    ],
+    "reports": {
+      "reports/2026-12-11-qwen25-coder32-immutable-handoff-probe.json": "03b458678311f4722a7867c39e7fe8887d536eeaa81e398134ec7b9b1b257dcb",
+      "reports/2026-12-11-devstral-4p5-unchanged-object-diagnostic.json": "0068d55b410b3eed24e59acd58d49291dbe4aff12970f2e5820906b022f17657",
+      "reports/2026-12-11-qwen25-coder32-scoped-first-trials-preflight.json": "a30a874eebfe9456b09de2118f30012d165b9d3e45474054733cacbe3262bc98",
+      "docs/model-research/2026-12-10/devstral-small-2507-iq2.md": "076d41f65caf74989ec0689b4e7e3c38884bba09ae9ed6722942c2dc70db1215",
+      "docs/model-research/2026-12-11/qwen25-coder-32b-iq2.md": "81f8fc50cea61c2197cb1c78edb25da00c9d6fbbc8004d43b4123eeaf83b355c"
+    },
+    "free_after_bytes": 15979225088
+  },
+  "retirement_receipt_sha256": "6b5c1f80dd3102dd7880c35bd83528abd65e5e3dbca7400a8b2d69cf1711b2cd",
+  "incoming_transfer": {
+    "artifact": {
+      "url": "https://huggingface.co/bartowski/Qwen2.5-Coder-32B-Instruct-GGUF/resolve/40b525506a4f98ed425882fa6dfc90cc8139065e/Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+      "bytes": 9028250592,
+      "revision": "40b525506a4f98ed425882fa6dfc90cc8139065e",
+      "filename": "Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+      "sha256": "6459f054204ab5c412b1240f2ab3bde4527aa6495d24156f01f38076a1bccdeb"
+    },
+    "full_hash_verified": false,
+    "progress_pct_at_observation": 26.2,
+    "state_sha256": "56579c238629b0007a92b7091964d8afaf573dfc43743ad26b72f0a77b8b959d"
+  },
+  "incoming_local_model_reply_observed": false
+}
