@@ -5880,3 +5880,5 @@ nativeON outputs and actual VS Code coding remain pending. No permission questio
 2026-12-11 21:21 IST continuation. Verified Bolt 74B's exact tensor directory and authored CPU controls. The initial unscaled NVFP4 operator refused its inputs. The scaled operator applied 2x and 0.5x correctly. Thinking off and the documented medium switch rendered distinctly; named low and high matched on this fixture. The exact 2K launch worker is registered after the idle cleanup and remains disk-gated.
 
 2026-12-11 21:23 IST continuation. The original DeepSeek TTL/LRU request hit its deadline with 1193 visible characters and no behavior grade. Preserved the request and stream, verified the last decode counter, and checked that the exact next TypeScript prompt reached the still-owned CPU listener.
+
+2026-12-11 21:26 IST continuation. Published the reproducible small Windows CPU tensor fixture without any server or checkpoint loading. The Haswell backend reproduced the frozen Bolt receipt exactly; x64 independently reproduced the NVFP4 weight-scale ratios and sign/zero controls.

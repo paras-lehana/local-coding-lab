@@ -4,6 +4,12 @@
 
 Bolt 74B is NVIDIA's trained low-bit text and vision checkpoint with 74B total and 9B active parameters. Its published GGUF recipe pairs a separate projector with a LiLiCorr draft model and uses full GPU offload. The lab will first establish a plain text baseline with no draft. Bolt E4B is a separate checkpoint and has its own local results. [Publisher overview and Windows recipes](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/raw/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246/README.md) [Bolt E4B](../2026-12-09/nemotron-bolt-e4b.md)
 
+The standalone CPU operator probe takes an existing trusted Windows llama.cpp runtime and writes its DLL hashes and numeric controls as JSON. Haswell reproduced the published receipt byte for byte in decoded JSON. The separate x64 probe passed the same scale ratios and signed/zero checks. [Reproducible CPU operator probe](../../../scripts/probe_ggml_cpu_matmul.py)
+
+```powershell
+python scripts/probe_ggml_cpu_matmul.py --runtime E:/llm/runtimes/b13016-noprefetch-cpu-qwen4-v1 --backend haswell
+```
+
 The official text file is **20.51 GiB**. Its exact prefix declares the registered nemotron_h_moe architecture, 88 blocks and a 262,144-token limit. The pinned local source has the corresponding text model constructor. The separate projector adds **1.61 GiB**. Its verified tensor inventory names the nemotron_omni projector type, which appears in the local multimodal source. Actual packed-tensor support, peak residency and image handling await a native run. [Header inventory and storage snapshot](../../../reports/2026-12-11-bolt74-official-text-projector-preflight.json)
 
 E: reported **5.37 GiB** available. The normal text-only transfer threshold is **33.01 GiB**, and text plus projector needs **34.62 GiB**. AtomicChat's independently pinned IQ1_M_S text alternative saves **74.8 MiB**, so it leaves nearly the same storage shortfall. Keep the official text file as the first test after an exact idle storage handoff. [Measured conditional donor combinations](../../../reports/2026-12-11-next-three-checkpoint-ntfs-rotation-matrix.json)
