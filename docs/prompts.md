@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · continue article-driven tests while the first DeepSeek run waits for RAM.** Configured the remaining Tandem build and started the matching stock compile under an owned job. Recorded its clean RAM stop. Replayed the archived Continue messages against the Coder and R1 template controls, kept the two-tool variant for the next live edit, and left the full benchmark queue pending on admission. [Build receipt](../reports/2026-12-11-tandem-windows-matched-configure-and-build.json) · [Archived client replay](../reports/2026-12-11-dense32-continue-wire-context-budget.json)
+
 **11 December · continue the dense model checklist with exact context budgeting.** Calibrated an offline tokenizer against archived native results, measured the full R1 prompt and two alternate delivery routes, and set the matched tool workload to 4K. Live model responses remain pending on the RAM gate. [Token evidence](../reports/2026-12-11-dense32-context-token-budget.json)
 
 **11 December · continue the benchmark with exact archived request evidence.** Replayed seven real request bodies through the stock and revised templates, including six consecutive reader calls. The revised prototype passes balanced framing and the changed-file control. Native answers remain pending. [Current wire evidence](../reports/2026-12-11-r1-coder32-archived-six-file-wire-preflight.json)

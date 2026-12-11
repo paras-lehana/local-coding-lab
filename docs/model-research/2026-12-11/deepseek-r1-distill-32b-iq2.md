@@ -1,5 +1,7 @@
 # DeepSeek R1 Distill Qwen 32B IQ2_XXS on the Windows RTX 3080
 
+**11 December · quantify the corrected Continue template.** The archived Agent turn after a tool read rendered to 3,044 input tokens with ten tools and 1,920 with read plus edit. Both contained the exact returned file text. Stock R1 rendered the same turn to 1,314 tokens and omitted the descriptions for all advertised tools. Keep stock and repaired template results separate. The 4K tool workflow and any saved edit still need native confirmation. [Captured-client replay](../../../reports/2026-12-11-dense32-continue-wire-context-budget.json)
+
 **11 December · capacity for the exact archived history.** The offline ByteLevel tokenizer was reconstructed from bounded installed GGUF metadata. It reproduced two archived Qwen3 native token vectors and the Coder 32B literal prompt bytes and token counts. R1 uses its own exact metadata and one BOS, following the pinned native renderer and server tokenizer source.
 
 | R1 input route | Input tokens | With 768 answer tokens | Fits 2K at that budget |

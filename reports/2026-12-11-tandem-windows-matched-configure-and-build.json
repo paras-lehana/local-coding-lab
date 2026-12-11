@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-11",
+  "scope": "Matched Windows CUDA SM86 source configuration, plus the first owned stock compilation attempt",
+  "stock_generation_report_sha256": "e02063fc5c1a85b117c2597e39048d32cef42ea073927db6aab9744a643c02d1",
+  "commits": {
+    "upstream": "0a069810e605f3d5486bfea489164dba46647614",
+    "tandem": "4220f7f5322e760306500abdfc9b26d0bab0a046"
+  },
+  "paired_configuration": {
+    "configure_wrapper_sha256": "d900148ede96d7c81928b2885b272c69ea30fe3ada1c7e2a8f70f2310eef0fee",
+    "shared_explicit_definitions": {
+      "CMAKE_BUILD_TYPE": "Release",
+      "CMAKE_CUDA_ARCHITECTURES": "86-real",
+      "CMAKE_CUDA_FLAGS": "--threads=1",
+      "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+      "GGML_CUDA": "ON",
+      "GGML_CUDA_NCCL": "OFF",
+      "GGML_NATIVE": "OFF",
+      "GGML_CCACHE": "OFF",
+      "GGML_CUDA_FA_ALL_QUANTS": "OFF",
+      "BUILD_SHARED_LIBS": "ON",
+      "LLAMA_BUILD_COMMON": "ON",
+      "LLAMA_BUILD_TOOLS": "ON",
+      "LLAMA_BUILD_SERVER": "ON",
+      "LLAMA_BUILD_TESTS": "OFF",
+      "LLAMA_BUILD_EXAMPLES": "OFF",
+      "LLAMA_BUILD_APP": "OFF",
+      "LLAMA_BUILD_UI": "OFF",
+      "LLAMA_USE_PREBUILT_UI": "OFF",
+      "LLAMA_CONNECT": "OFF",
+      "LLAMA_OPENSSL": "OFF",
+      "FETCHCONTENT_FULLY_DISCONNECTED": "ON"
+    },
+    "shared_additional_cache_definitions": {
+      "CMAKE_GENERATOR": "Ninja",
+      "GGML_CUDA_FA": "ON",
+      "GGML_CUDA_GRAPHS": "ON",
+      "GGML_CUDA_FORCE_MMQ": "OFF"
+    },
+    "generated_files_sha256": {
+      "upstream": {
+        "build.ninja": "bd298799a1320e6b3db8ce10eee6a54bff8b50d5f294d622aa12cdd4bd767cb7",
+        "compile_commands.json": "a1fbf9a2e4fe347b1bf87edae3e1df4d25817a572cce543ac95ae21e309d771f",
+        "CMakeCache.txt": "06f66f749b18c6b5c94e56f89e8c281e3a4f7cd2cdb1acaaad21780613508b9d"
+      },
+      "tandem": {
+        "build.ninja": "053a6c8b7351e93172c71a22ce5b36aab95026b288a6072da66d1e7a50905731",
+        "compile_commands.json": "bed2f50845af4968a897d5be4b355280d40f3b5b6c70426f034273bab09b6485",
+        "CMakeCache.txt": "15a58d1adfd0e37dfb0165002b412c9c6417b22e41f45fc50152c00ed43581fd"
+      }
+    },
+    "gpu_masked_during_configure": true,
+    "tandem_configure_seconds": 29.7,
+    "tandem_generate_seconds": 0.6,
+    "tandem_configure_log_sha256": "70823c51d7ed8824267d39e4b35c4cf912364c705953083df0e9a02f5309026b",
+    "tandem_dry_log_sha256": "4c5b42c621d0e90a38db4f0d9ca92639abb399d9d5a47a850e7d31afc2dcbf04",
+    "ninja_dry_steps": {
+      "upstream": 341,
+      "tandem": 344
+    },
+    "cuda_units": {
+      "upstream": 153,
+      "tandem": 156
+    },
+    "cuda_units_tandem_only": [
+      "hc-basalt.cu",
+      "hc-fused.cu",
+      "vq2-mm.cu"
+    ],
+    "cuda_units_upstream_only": [],
+    "all_cuda_units_use_single_nvcc_thread_and_sm86_only": true
+  },
+  "stock_first_build_attempt": {
+    "started_utc": "2026-12-11T07:58:43.281195+00:00",
+    "status": "observer-stop",
+    "stop_reason": "available-ram",
+    "wall_seconds_including_cleanup": 73.875,
+    "last_reported_step": 32,
+    "last_reported_step_completion_verified": false,
+    "ninja_jobs": 1,
+    "gpu_visible": false,
+    "owned_job_peak_commit_bytes": 857477120,
+    "entry_resources": {
+      "ram_available_bytes": 3730948096,
+      "commit_available_bytes": 22613164032,
+      "disk_free_bytes": 6116282368
+    },
+    "last_sample": {
+      "ram_available_bytes": 2585194496,
+      "commit_available_bytes": 21616828416,
+      "disk_free_bytes": 6041927680
+    },
+    "minimum_running_available_ram_bytes": 2684354560,
+    "minimum_running_available_commit_bytes": 12884901888,
+    "minimum_free_disk_bytes": 5368709120,
+    "sample_count": 71,
+    "owned_job_empty": true,
+    "owned_process_exited": true,
+    "cleanup_errors": [],
+    "job_receipt_sha256": "8e4f331d658b543da5e89cdf54edac9846d2782a3cc7520f27c435794023e4b2",
+    "result_sha256": "f944e4ed16c064e3fc2d58c477711737b109b1855b58ccc42beeec79a3871ca0",
+    "process_log_sha256": "8beb76e7dbe9552adf652692c77a6d885260d14d3077231bf7cd861dbcf1a8d3",
+    "resource_samples_sha256": "f8115da29f3d4e206ffb86abf9bd533bb4e66d1d53ff8d7c459acdb887443db4",
+    "did_compile_server": false
+  },
+  "engine_binary_present_at_review": {
+    "upstream": false,
+    "tandem": false
+  },
+  "tandem_compile_started": false,
+  "gpu_runtime_launched": false,
+  "generation_performed": false
+}
