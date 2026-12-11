@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · close the cap32 run and hand off to the Qwen4 editor.** Verified all four deadline outcomes, the exact matched requests, and the native reasoning trace. Corrected the verifier's Hindi literal encoding before using it for terminal grading. The editor rechecks capacity after the closed DeepSeek scope. [Matched outcome](../reports/2026-12-11-r1-distill32-paired-closed-literal-evidence.json)
+
 **11 December · check whether smaller GPT-OSS weights advance the queue.** Verified the artifact revision, byte count and first 4 KiB for each of five variants. Kept exact-checkpoint baseline and expert pruning separate, and recorded current disk headroom. [Storage and header verification](../reports/2026-12-11-gpt-oss-20b-compact-size-and-expert-count.json)
 
 **11 December · reopen the real Qwen4 changed-rule path.** Recovered the archived isolation launcher only for the older saved-grade receipt check. Passed exact tool-history controls and registered the fresh Continue scope behind the capped DeepSeek run. [Editor preflight](../reports/2026-12-11-qwen4-editor-retry-after-r1-preflight.json)

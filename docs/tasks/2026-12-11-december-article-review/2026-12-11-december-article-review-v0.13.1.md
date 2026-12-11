@@ -1,5 +1,7 @@
 # December article review and experiment decisions
 
+**11 December · finish the native DeepSeek literal pair.** All four stock and cap32 trials reached their 600-second limits without a complete final. The cap activated twice and one new thinking block reactivated it. The capped arms advanced visible output without producing a qualifying reply. Their unchanged startup, payloads and render receipts are verified. The Qwen4 editor remains next in the owned queue. [Closed matched comparison](../../../reports/2026-12-11-r1-distill32-paired-closed-literal-evidence.json)
+
 **11 December · requalify the owned Qwen4 editor handoff.** The earlier save pins the Python isolation launcher from before the Canvas changes. Recovered those exact bytes from Git to verify the historical receipt. The tool-frame controls matched the actual tool ID and arguments, rejected a changed ID, and rejected a cancelled stream. A fresh 8K, 2 GiB editor retry now waits for capped DeepSeek to close and for the existing device and RAM checks to pass. [Editor handoff](../../../reports/2026-12-11-qwen4-editor-retry-after-r1-preflight.json)
 
 **11 December · close both stock DeepSeek literal runs.** English and Hindi spent the 600-second limit in the reasoning stream, with zero visible text. The owned CPU Job closed cleanly and the capped comparison cleared fresh admission. The same 2K profile and exact prompts remain in use. No completed answer changes the roster yet. [Terminal stock evidence](../../../reports/2026-12-11-r1-distill32-stock-closed-literal-evidence.json)

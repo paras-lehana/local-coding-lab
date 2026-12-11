@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-11",
+  "scope": "Passive available-RAM samples around two owned DeepSeek R1 32B native exits, plus exact follow-up request pins.",
+  "stock": {
+    "available_before_gib": 7.22882080078125,
+    "available_after_gib": 9.366447448730469,
+    "time_between_seconds": 11.560161113739014,
+    "working_set_before_gib": 2.0000152587890625,
+    "observation": "Native monitor and first next-launch admission sample"
+  },
+  "cap32": {
+    "available_before_gib": 7.470355987548828,
+    "available_after_gib": 9.50180435180664,
+    "time_between_seconds": 1.6065378189086914,
+    "working_set_before_gib": 2.0000152587890625,
+    "observation": "Same passive sampling process, observed original server exit and continued sampling."
+  },
+  "intervention": "Natural exit of each owned CPU Job with the desktop applications left open.",
+  "limit": "System-wide available RAM includes unrelated concurrent changes and memory reclaim; this is an observed boundary.",
+  "source_sha256": {
+    "stock_native_monitor": "8f642d62ace77362b349d873995bf3f85b407425ac36cdaa3d8a1b88b8deb3b5",
+    "cap32_admission_samples": "d8b36aafc9cd48cfeaf9fca3a02ba4bfb7def287381a703e051f43b8f65b7a50",
+    "cap32_passive_monitor": "db28430adc2efb213fe628b4acb9e654f3beca4425371a2ae66d820c8e1d7194"
+  },
+  "follow_up": {
+    "manifest_sha256": "27a6113c13683e5135e563cfe209403e53749a23fddce89606457932f603db07",
+    "source_cue_sha256": "896efeee60ecadf864af3b258450cd3834d29003ee4f42c9aebdbaa485c11692",
+    "payload_sha256": {
+      "cap0": {
+        "hi": "b676b20b4e895b6d0282483cee7ea489467b45f4b738c505348e5870850759c2",
+        "hindi": "ec7505ac13d0a33ecc660bfd74c39c3355eb3b448ac4d6208cca46d75e24d5b1"
+      },
+      "cap0-cue": {
+        "hi": "3a2333ff3d9b2641cc3bd910e8a78c867ca631fa0cb57f4431a55c8607e96d6c",
+        "hindi": "02ea7aafaaf57a49459aa168dd05a8fa31fd7687ab0d947bf20738ae88cb32ef"
+      },
+      "cap32-cue": {
+        "hi": "3de74d0c55d85f8bc73e75471c74753271af3497993b2962a87cff4f99300436",
+        "hindi": "8d588020943d85b7d7ed6f2e42ebdd4f211813a7430f62f8e0f2a2add7704705"
+      }
+    },
+    "held_fixed": {
+      "context_tokens": 2048,
+      "cpu_residency_gib": 2,
+      "answer_tokens": 192,
+      "case_seconds": 600
+    },
+    "launch_status": "Prepared for fresh admission after the owned editor and pending verification.",
+    "tests_started": false
+  }
+}
