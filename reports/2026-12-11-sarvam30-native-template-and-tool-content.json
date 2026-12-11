@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-11",
+  "scope": "No-weight offline b13016 render of the identical embedded Sarvam 30B template from the compact Indic and official Q4 metadata. Each result uses a synthetic role and file return.",
+  "variants": {
+    "compact-iq2-m": {
+      "vocab_metadata_sha256": "3f721dd46f440fa17d4250deec1be9a8e2f677f016993967445699be1d5e7e8d",
+      "vocab_reference_sha256": "84597968c385b40bc772420db2c5e75b889c422b1955bf3c8adab53b18246ab2",
+      "embedded_template_sha256": "07a8ca6f96384a6878c9aa6d4e0616ae57f5937fa8d0ff014855704fa26a0ef4"
+    },
+    "official-q4": {
+      "vocab_metadata_sha256": "6e3e00762a669ca559695cc9817e7b9786d145dcc3cd1ca0cc83c76e283b16d0",
+      "vocab_reference_sha256": "a1a59e071091bf000ca72312341f04f31ea7d03a445e30966f0146b5f470bb84",
+      "embedded_template_sha256": "07a8ca6f96384a6878c9aa6d4e0616ae57f5937fa8d0ff014855704fa26a0ef4"
+    }
+  },
+  "render_helper_sha256": "aa89265b83a55e97a6860cb261566d8b9c19bcf55740669a188bb2a46f0a4385",
+  "runtime_common_dll_sha256": "412d2edcbe5dde351fcd2c29fc364e21f7c27afea8fedf216c0ae34ff4f5df72",
+  "cases": {
+    "thinking-off": {
+      "packet_sha256": "94e7742523c3586ab6a0405e6481c021aeb1c89561d7b4a8afcc5f7d0fe356cb",
+      "render_sha256": "82291d32e31a9eab3a963eb8016f9321ae3a4850dcf6325d7d7b6bfc89bafc98",
+      "rendered_bytes": 554,
+      "nothink_markers": 1,
+      "bos_markers": 1,
+      "system_preserved": true,
+      "user_preserved": true,
+      "tool_description_preserved": true,
+      "original_body_present": false,
+      "changed_body_present": false,
+      "tool_call_id_preserved": false,
+      "exact_utf8_path_present": true
+    },
+    "thinking-on": {
+      "packet_sha256": "e0309d4b96b8d235b04ee3a6709773a2cb5293f17c0053952dab95fbf38c721a",
+      "render_sha256": "abd49c382c65ceec5485e0e99c9607e195a971ad48de2807ed4030b2faa7055d",
+      "rendered_bytes": 543,
+      "nothink_markers": 0,
+      "bos_markers": 1,
+      "system_preserved": true,
+      "user_preserved": true,
+      "tool_description_preserved": true,
+      "original_body_present": false,
+      "changed_body_present": false,
+      "tool_call_id_preserved": false,
+      "exact_utf8_path_present": true
+    },
+    "effort-low-while-thinking-on": {
+      "packet_sha256": "c73dc8fea0669a5ed7790d770462b0783299f56c112efd206b297cf3b9d5bea6",
+      "render_sha256": "abd49c382c65ceec5485e0e99c9607e195a971ad48de2807ed4030b2faa7055d",
+      "rendered_bytes": 543,
+      "nothink_markers": 0,
+      "bos_markers": 1,
+      "system_preserved": true,
+      "user_preserved": true,
+      "tool_description_preserved": true,
+      "original_body_present": false,
+      "changed_body_present": false,
+      "tool_call_id_preserved": false,
+      "exact_utf8_path_present": true
+    },
+    "effort-high-while-thinking-on": {
+      "packet_sha256": "69f86e1de68e0ea5ec90b930ceccc8cce8536b8e5358cc29fb09883051d9a14a",
+      "render_sha256": "abd49c382c65ceec5485e0e99c9607e195a971ad48de2807ed4030b2faa7055d",
+      "rendered_bytes": 543,
+      "nothink_markers": 0,
+      "bos_markers": 1,
+      "system_preserved": true,
+      "user_preserved": true,
+      "tool_description_preserved": true,
+      "original_body_present": false,
+      "changed_body_present": false,
+      "tool_call_id_preserved": false,
+      "exact_utf8_path_present": true
+    },
+    "omitted": {
+      "packet_sha256": "94e7742523c3586ab6a0405e6481c021aeb1c89561d7b4a8afcc5f7d0fe356cb",
+      "render_sha256": "82291d32e31a9eab3a963eb8016f9321ae3a4850dcf6325d7d7b6bfc89bafc98",
+      "rendered_bytes": 554,
+      "nothink_markers": 1,
+      "bos_markers": 1,
+      "system_preserved": true,
+      "user_preserved": true,
+      "tool_description_preserved": true,
+      "original_body_present": false,
+      "changed_body_present": false,
+      "tool_call_id_preserved": false,
+      "exact_utf8_path_present": true
+    },
+    "original": {
+      "packet_sha256": "de894a3a679aa437a421625fc27e3ffb9df9c795cffb7bf8a45eaa3b219aabd8",
+      "render_sha256": "3cad5849d34d607eb084931c24d19be6a52df5da48c8a6f412d6a13aef14defd",
+      "rendered_bytes": 828,
+      "nothink_markers": 1,
+      "bos_markers": 1,
+      "system_preserved": true,
+      "user_preserved": true,
+      "tool_description_preserved": true,
+      "original_body_present": true,
+      "changed_body_present": false,
+      "tool_call_id_preserved": false,
+      "exact_utf8_path_present": true
+    },
+    "changed": {
+      "packet_sha256": "9a56c77894067a0cfbadfbd4cf707ec346301ba12b70bef6782841f238b86cd2",
+      "render_sha256": "4b4c9b0a6d66cb24a587bf6b49e2529965ff1f1acf6f18e683d618c63b20f305",
+      "rendered_bytes": 828,
+      "nothink_markers": 1,
+      "bos_markers": 1,
+      "system_preserved": true,
+      "user_preserved": true,
+      "tool_description_preserved": true,
+      "original_body_present": false,
+      "changed_body_present": true,
+      "tool_call_id_preserved": false,
+      "exact_utf8_path_present": true
+    },
+    "changed-typed-content": {
+      "packet_sha256": "ad6633dbb01590b0ae8bac139a308b563600b3ffdde98721b945009381ff9aaf",
+      "render_sha256": "cafbe858ef5777bd26e15c3b81b38bdae16a7209d2df0b5294bae2c9460ef691",
+      "rendered_bytes": 795,
+      "nothink_markers": 1,
+      "bos_markers": 1,
+      "system_preserved": true,
+      "user_preserved": true,
+      "tool_description_preserved": true,
+      "original_body_present": false,
+      "changed_body_present": false,
+      "tool_call_id_preserved": false,
+      "exact_utf8_path_present": true
+    }
+  },
+  "derived_controls": {
+    "off_changes_render": true,
+    "named_low_high_match_thinking_on": true,
+    "changed_typed_equals_plain": false,
+    "changed_old_body_absent": true,
+    "omission_has_neither_body": true
+  },
+  "source_change_delta_bytes": 1,
+  "typed_content_observation_payload_bytes": 0,
+  "string_content_observation_payload_bytes": 33,
+  "inference_requests": 0,
+  "candidate_controls": "Use explicit enable_thinking false and true. Check the renderer output before trusting a linked-file result. Use string content for matched tool-return fixtures; score an editor's actual serialized request separately if it sends typed parts."
+}

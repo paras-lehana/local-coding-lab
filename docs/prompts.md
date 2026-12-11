@@ -5856,3 +5856,5 @@ nativeON outputs and actual VS Code coding remain pending. No permission questio
 2026-12-11 20:05 IST continuation. Added Bolt 74B's separate report and pinned the exact text and projector headers. The selected community alternative saves only 74.8 MiB. Source registry and projector-inventory checks passed. Full transfer remains disk-deferred. Corrected stale checklist entries for Flint, DeepSeek and the queued Mistral coding runs. No new model score or RAM intervention.
 
 11 December IST continuation. Verified the closed DeepSeek stock f16 source and same render against stock q8. Added the report hash pins and a read-only four-row preview without changing the canonical ledger. Both reached the 1,200 s cutoff. The f16 stream contained 182 visible characters with no completed answer.
+
+2026-12-11 20:18 IST continuation. Used the pinned offline renderer on eight Sarvam 30B packets. Both weight variants hold the same template. Toggle changes the model prompt; named effort leaves it identical. String content preserves the exact updated source. Typed role-tool content serializes an empty observation. No generation or completion score.
