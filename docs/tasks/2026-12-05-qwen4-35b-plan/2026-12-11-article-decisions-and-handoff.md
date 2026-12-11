@@ -1,6 +1,6 @@
 # 11 December 2026 · article findings and test handoff
 
-**11 December ? queue GPT-OSS 20B after the Qwen4 editor.** The exact MXFP4 checkpoint waits for the actual edit workflow to close or report a verified capacity deferral. Its first 2K CPU run checks the Harmony low-effort render and two exact literals. At this snapshot the ordinary 23.78 GiB transfer gate is still short on E:. [Native preflight](../../../reports/2026-12-11-gpt-oss20b-mxfp4-first-after-editor-preflight.json)
+**11 December · queue GPT-OSS 20B after the Qwen4 editor.** The exact MXFP4 checkpoint waits for the actual edit workflow to close or report a verified capacity deferral. Its first 2K CPU run checks the Harmony low-effort render and two exact literals. At this snapshot the ordinary 23.78 GiB transfer gate is still short on E:. [Native preflight](../../../reports/2026-12-11-gpt-oss20b-mxfp4-first-after-editor-preflight.json)
 
 **11 December · queue the Qwen4 changed-rule check after Sarvam.** Keep the previously working 3 GiB profile, four exact attachments and two tools. The preflight matched the saved edit's actual automatic call and rejected a changed call ID and the old cancelled answer. The receiver checks the reviewed Windows stopping history in the new scope. After a fresh 9 GiB RAM and 12 GiB commit admission, the live test repeats the scoped save and checks that the same chat receives the updated rule. [Reviewed serial preflight](../../../reports/2026-12-11-qwen4-continue-ws3-changed-rule-serial-preflight.json)
 

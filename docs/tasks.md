@@ -1,6 +1,6 @@
 # Task log — Local Coding Lab
 
-**11 December ? register GPT-OSS 20B behind the owned editor.** The exact native MXFP4 receiver has English and Hindi controls, the Harmony low-effort gate, and the existing disk and memory floors. The offline tests reject an unexplained editor failure and a high-effort render. The waiting observer has a verified predecessor. [Queued preflight](../reports/2026-12-11-gpt-oss20b-mxfp4-first-after-editor-preflight.json)
+**11 December · register GPT-OSS 20B behind the owned editor.** The exact native MXFP4 receiver has English and Hindi controls, the Harmony low-effort gate, and the existing disk and memory floors. The offline tests reject an unexplained editor failure and a high-effort render. The waiting observer has a verified predecessor. [Queued preflight](../reports/2026-12-11-gpt-oss20b-mxfp4-first-after-editor-preflight.json)
 
 **11 December · queue the Qwen4 changed-rule check after Sarvam.** Keep the previously working 3 GiB profile, four exact attachments and two tools. The preflight matched the saved edit's actual automatic call and rejected a changed call ID and the old cancelled answer. The receiver checks the reviewed Windows stopping history in the new scope. After a fresh 9 GiB RAM and 12 GiB commit admission, the live test repeats the scoped save and checks that the same chat receives the updated rule. [Reviewed serial preflight](../reports/2026-12-11-qwen4-continue-ws3-changed-rule-serial-preflight.json)
 

@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-11",
+  "model": "DeepSeek-R1-Distill-Qwen-32B IQ2_XXS",
+  "scope": "Matched 2 GiB and 3 GiB Windows native working-set trials. The loaded checkpoint, wire request, and native command are unchanged.",
+  "native_command_sha256": "994856053c2d666a1f42523f0c61f6430d5c8d3c43a37829377f67085aa4155b",
+  "native_postflight_sha256": "1b3f27b9c54a4ef44572bc1142e952e3f98d5665adf5aaa0ffdbd13313c0ca55",
+  "owned_job_closed_and_monitored_events_unchanged": true,
+  "reviewed_stopping_history_sha256": "80aabce303b73734012c6c10e7a2c5d64015ad3eccc4194341d689c7cb586fae",
+  "profile": {
+    "context_tokens": 2048,
+    "resident_ceiling_gib": 3,
+    "kv": "f16",
+    "reasoning_budget_tokens": 0,
+    "reasoning_budget_message_sha256": "1b1a9b4296bbaa480b6a2aee3b45381e95b408724e5e85033008fdc427595d95",
+    "output_cap": 768,
+    "deadline_seconds": 1200
+  },
+  "delivery": {
+    "reference_sha256": [
+      "118e1c108acdbfe7c1716f93d909c4f6eb9c611a295dfee1c8a04c8375ecad47",
+      "1ab9238a76367944c82094488fded6e8daadc420821fadf47e30d0df2a41da9c"
+    ],
+    "native_render_sha256": "a8356987672c02ca402813996078e451e591671542fe3067fd5909710d5004bd",
+    "native_input_tokens": 976,
+    "frozen_source_count": 6,
+    "receipt_sha256": "de709a6124ab5dc4db015a163a1e6f108456725ff00d1c7df2c18ab7aba1c940"
+  },
+  "case": {
+    "status": "incomplete",
+    "finish_reason": null,
+    "error": "whole_prompt_deadline",
+    "visible_content_characters": 0,
+    "usage": null,
+    "wire": null,
+    "request_sha256": "842db9880841245c3a048d7550ae16e022663359f7529f4a24fcae0fd184ed97",
+    "response_sha256": null,
+    "delivery_receipt_sha256": "de709a6124ab5dc4db015a163a1e6f108456725ff00d1c7df2c18ab7aba1c940"
+  },
+  "grade_receipt_sha256": "236fdd1a343d0ff2633dd3b6e3dde29292ac3d8382bed56c91ece1ee0796042d",
+  "grade": {
+    "status": "unscored-incomplete"
+  },
+  "actual_model_tool_reads": 0,
+  "supplied_sources": [
+    ".claude/CLAUDE.md",
+    ".github/copilot-instructions.md",
+    "AGENTS.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md",
+    "docs/policies/runtime.md"
+  ],
+  "stream": {
+    "sha256": "7c3dbccc54e5a28ef8a4f990ff28e4d74abc1229b9e70af1d222de879ee60f24",
+    "chunks": 166,
+    "finish_reasons": [],
+    "last_event_seconds": 1196.5320000000065,
+    "first_visible_seconds": 412.4850000000006,
+    "visible_characters": 388,
+    "reasoning_events": 20
+  },
+  "last_native_timing_counter": {
+    "native_generated_tokens_at_last_counter": 168,
+    "native_generation_rate_at_last_counter": 0.19
+  },
+  "passive_ram_exit": {
+    "verified_sample_receipt_sha256": "9f92a1f349f0a0cbc02303c79206491c06761806c3c45af06137e66c2a05b221",
+    "available_before_bytes": 6564528128,
+    "available_after_bytes": 10066325504,
+    "observed_delta_bytes": 3501797376,
+    "last_owned_working_set_bytes": 3221028864,
+    "seconds_between_samples": 2.0160000000032596,
+    "resource_intervention": false
+  },
+  "limits": "An incomplete stream receives no factual or citation score. Windows RAM changes include normal activity outside the Job.",
+  "baseline_sha256": "3652fac1f0b9612ff46d7546db8159a92383a85d2f9ee570e7090fb46ab5fb24",
+  "baseline_report": "reports/2026-12-11-r1-distill32-inline-six-files-closed.json",
+  "baseline": {
+    "profile": {
+      "context_tokens": 2048,
+      "resident_ceiling_gib": 2.0,
+      "kv": "f16",
+      "reasoning_budget_tokens": 0,
+      "reasoning_budget_message_sha256": "1b1a9b4296bbaa480b6a2aee3b45381e95b408724e5e85033008fdc427595d95",
+      "output_cap": 768,
+      "deadline_seconds": 1200
+    },
+    "case": {
+      "status": "incomplete",
+      "finish_reason": null,
+      "error": "whole_prompt_deadline",
+      "visible_content_characters": 0,
+      "usage": null,
+      "wire": null,
+      "request_sha256": "4e7af9c7124fa04a188b65c7dc0417b28ff075efd44e3bb0e7045f9f62411c0e",
+      "response_sha256": null,
+      "delivery_receipt_sha256": "de709a6124ab5dc4db015a163a1e6f108456725ff00d1c7df2c18ab7aba1c940"
+    },
+    "grade": {
+      "status": "unscored-incomplete"
+    },
+    "stream": {
+      "sha256": "d4cac2eeedd31f1d7282cbe5aa9685a51f3cb2b964d602c95d4c3d1e64b6bdb2",
+      "chunks": 180,
+      "finish_reasons": [],
+      "last_event_seconds": 1197.1570000000065,
+      "first_visible_seconds": 448.7030000000086,
+      "visible_characters": 442,
+      "reasoning_events": 20
+    },
+    "last_native_timing_counter": {
+      "native_generated_tokens_at_last_counter": 182,
+      "native_generation_rate_at_last_counter": 0.21
+    },
+    "passive_ram_exit": {
+      "verified_sample_receipt_sha256": "af429741fb28bd3a4f59f135c7c6dc8a71bdc7c5a4b8d60925bd0065984a9234",
+      "available_before_bytes": 7317504000,
+      "available_after_bytes": 9793576960,
+      "observed_delta_bytes": 2476072960,
+      "last_owned_working_set_bytes": 2147500032,
+      "seconds_between_samples": 2.0,
+      "resource_intervention": false
+    }
+  },
+  "sampled_memory_by_resident_ceiling_gib": {
+    "2": {
+      "cpu_f16_kv_mib": 512,
+      "memory_samples": 963,
+      "first_available_ram_gib": 9.369644165039062,
+      "minimum_sampled_available_ram_gib": 6.4999847412109375,
+      "maximum_sampled_native_working_set_gib": 2.0000267028808594,
+      "record_sha256": "54c234c2d16fa9948aebde692d1c806a02f1e82594e3742f25a4ef9959f08d89",
+      "working_set_cap_receipt_sha256": "2efd2903ecbaf46bbcbb26c61fe63b97db4ea61d739b2c66c3ba72452b1eeb71"
+    },
+    "3": {
+      "cpu_f16_kv_mib": 512,
+      "memory_samples": 928,
+      "first_available_ram_gib": 9.99911880493164,
+      "minimum_sampled_available_ram_gib": 4.240913391113281,
+      "maximum_sampled_native_working_set_gib": 3.0000228881835938,
+      "record_sha256": "ddd2b65699e2d15ae0b2a54cc3ea8bde82ba406f23701acd9480593dcbabaf9c",
+      "working_set_cap_receipt_sha256": "f5a8b53ac8d6705352b8f0cdb877e667e2b5c823fe0f8813367ae5d3310845d7"
+    }
+  },
+  "first_visible_improvement_seconds": 36.21800000000803,
+  "comparison_limits": "The 3 GiB run has a higher available-RAM entry floor; Windows activity was uncontrolled and this is one trial per resident ceiling. RAM deltas are passive system-wide observations. Neither profile can receive a score without a terminal answer."
+}
