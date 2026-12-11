@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-11",
+  "model": "K2 Horizon MoVA 36B-A4B IQ2_XXS",
+  "effort": "low",
+  "scope": "Snapshot of the live frozen file workflow",
+  "context_slot_tokens": 4096,
+  "cpu_f16_kv_mib": 768,
+  "native_reasoning_budget_tokens": 128,
+  "native_reasoning_budget_activations_observed": 4,
+  "command_sha256": "09a9a7bc42ecfd351fa00ff74aa9fad5d46006644d1f29b8ce850aa3ad62e82a",
+  "freeze_sha256": "62ad3d21372a2ad6508cba76f8a7399e89842e92faa3b20f92ed463477036eb8",
+  "verified_sources_in_latest_request": [
+    ".claude/CLAUDE.md",
+    ".github/copilot-instructions.md",
+    "AGENTS.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md",
+    "docs/policies/runtime.md"
+  ],
+  "last_request_sha256": "f169887181f591a3381e3a5567e77e2c7a8eb89b2f016427778dc146b5c15805",
+  "completed_tool_turns": [
+    "tool_calls",
+    "tool_calls",
+    "tool_calls"
+  ],
+  "requests_observed": 4,
+  "available_ram_gib_min_sampled": 5.1069183349609375,
+  "resident_gib_peak_sampled": 3.500019073486328,
+  "source_grade": null
+}

@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · continue K2 and retain controlled changes in effort.** Reopened the exact native command and the fourth serialized file request, proved six source bodies matched their returned tool results, and verified the code preflight against the frozen questions and 4K memory conditions. The coding worker is waiting for both file arms to close. Available-memory sampling observes the owned engine exit without changing page lists or desktop apps. [Live source proof](../reports/2026-12-11-k2-iq2-cpu4k-files-low-live.json) · [Coding preflight](../reports/2026-12-11-k2-iq2-frozen-coding-preflight.json)
+
 **11 December · follow through on the Qwen4 retry and K2 source test.** Captured the workbench-close log and native admission sample, confirmed the failed Qwen4 retry sent no model request, then advanced the two-arm K2 linked-file workflow. Kept file-grounding and code scores pending. [Qwen4 capacity evidence](../reports/2026-12-11-qwen4-editor-workbench-backend-capacity.json) · [K2 comparison contract](../reports/2026-12-11-k2-iq2-frozen-files-preflight.json)
 
 **11 December · publish the closed K2 comparison and resume Qwen4.** Verified IQ2's five exact short replies, one capped Hindi case, 384 MiB cache and empty owned Job. Rechecked the 53 response-evidence pins and kept the ranking tied to each original workload. [K2 sampler comparison](../reports/2026-12-11-k2-iq2-matched-sampling-closed.json) · [Current campaign](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)
