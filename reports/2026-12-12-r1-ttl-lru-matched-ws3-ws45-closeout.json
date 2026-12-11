@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-12",
+  "checkpoint": "DeepSeek-R1-Distill-Qwen-32B IQ2_XXS",
+  "task": "frozen TTL/LRU (155 tokens)",
+  "same_native_command_and_request_body": true,
+  "equal_native_render": true,
+  "comparison": {
+    "3.0_gib": {
+      "terminal_case": "incomplete",
+      "terminal_error": "whole_prompt_deadline",
+      "first_visible_seconds": 135.17200000000594,
+      "visible_characters": 1193,
+      "streams_sha256": "b2abccbfe03a712d36849eb246849c72a16dadf4a71dca094dcbd6e830f7b212",
+      "terminal_native_counter": {
+        "task_id": 136,
+        "generated_tokens": 295,
+        "tokens_per_second": 0.25
+      }
+    },
+    "4.5_gib": {
+      "terminal_case": "incomplete",
+      "terminal_error": "whole_prompt_deadline",
+      "first_visible_seconds": 157.875,
+      "last_stream_event_seconds": 1196.5310000000027,
+      "visible_characters": 1131,
+      "streams_sha256": "a9f185b182ae29c581a1545aefc5b7d15d6e5e0f17225e7a5fb0653890e9d61c",
+      "terminal_native_counter": {
+        "generated_tokens": 281,
+        "tokens_per_second": 0.24
+      },
+      "minimum_sampled_available_ram_gib": 3.7349014282226562,
+      "minimum_sampled_commit_available_gib": 24.19879913330078
+    }
+  },
+  "verified_native_job_closed": {
+    "receipt_sha256": "66c25aecab45bf7e58097ab3ec1c83982bfeb398a7034de4460407f7a74f3aa0",
+    "monitored_history_unchanged": true
+  },
+  "behavior_grade": null,
+  "uncontrolled_factors": "Operating-system cache and desktop workload were not held constant.",
+  "references": {
+    "earlier_run": "reports/2026-12-11-r1-distill32-cap0-ttl-lru-deadline.json",
+    "active_counter_window": "reports/2026-12-12-r1-ws45-active-paging-and-memory-window.json",
+    "closed_replay_receipt_sha256": "3cfedc9198d1d4f32e82ac603f141c8df47a3ef243fc99d6eb392f4280f05985"
+  }
+}
