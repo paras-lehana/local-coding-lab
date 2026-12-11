@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**11 December · arm the passive Mistral comparison.** Validated the disk counter provider and the exact live native command. The archived reply started visible at 484.36 s and remains incomplete. The observer is waiting to sample the deduplicated prompt at the earlier prefill position. No job or RAM setting changed during observation. [Mistral record](model-research/2026-12-10/mistral-small32-iq2.md)
+
+**11 December · queue the dense Qwen source and coding controls.** Dry checks matched both 4K source command fingerprints and frozen source/question pins. The two scopes differ in resident ceiling and admission threshold. Checked the 4 GiB coding prompt hashes and inherited owned-Job settings, then verified the waiting dispatcher. Mistral's archived replay still owns the inference slot. [Dense Qwen preflight](../reports/2026-12-11-qwen3-32b-frozen-files-code-preflight.json)
+
 **11 December · measure the archived final-only prefill and queue ledger adoption.** Bound the passive 20.50 s sample to the six-source replay and owned model. Native prefill gained 128 tokens while the E: read counter did not change. The rendered 1,430-attempt preview passed its pins and waits for the next idle boundary after Continue. [Live Mistral window](../reports/2026-12-11-mistral-archived-final-only-cpu-prefill-window.json) · [Ledger status](experiment-matrix.md)
 
 **11 December · record the 52nd native checkpoint.** Qwen3-32B IQ2_XXS's full checksum passed after the reviewed Inkling handoff. Its 2K CPU job returned both literals and closed with the original event history preserved. The English answer added one period. The Hindi path passed. Captured **0.28 tok/s** decode and **512 MiB** f16 CPU KV. The idle ledger worker and the Mistral pair follow. [Qwen3-32B model record](model-research/2026-12-11/qwen3-32b-iq2.md)

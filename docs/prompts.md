@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**11 December · follow the ongoing Mistral final-only pair.** Parsed the original supplied tool frames and active SSE stream, confirmed the first visible timestamp and exact native prefill count, matched the model process to its launch command, and queued the independent read-only observer for the second arm. [Current Mistral disposition](model-research/2026-12-10/mistral-small32-iq2.md)
+
+**11 December · build and verify the next Qwen3-32B cohorts.** Compared the actual qualified native command to the proposed 4K command, checked context, sampler and memory floors, validated frozen source and coding cases, and observed the serial dispatcher alive. Checked the Mistral archived replay parser against the real supplied history and advancing stream. [New Qwen32 comparison](../reports/2026-12-11-qwen3-32b-frozen-files-code-preflight.json)
+
 **11 December · verify the disk counters during the running Mistral pair.** Checked the exact replay and command hashes, successful continued prefill, and raw volume deltas. Rechecked the materialized ledger manifest and queued its adoption after the owned editor. The sample supplies no final-model score. [Window](../reports/2026-12-11-mistral-archived-final-only-cpu-prefill-window.json)
 
 **11 December · add Qwen3-32B's closed native results.** Verified the transfer and both response hashes, exact Hindi literal and punctuation miss, load and CPU allocations, native closure and unchanged monitored event history. The roster audit counted **52 of 58** response-observed checkpoints and zero completed expanded checklists. [Model report and next checks](model-research/2026-12-11/qwen3-32b-iq2.md)

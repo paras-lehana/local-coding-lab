@@ -44,6 +44,8 @@ For instruction-heavy coding, the working lead is Qwen4 high capped at 512, with
 
 ## Done and pending
 
+**11 December, while the archived Mistral final is live.** The queued Qwen3-32B follow-up uses the fixed 4K CPU profile on the six-file test at **4.0 and 5.5 GiB** resident. SQLite and TTL/LRU run at 4.0 GiB. It runs after the exact Qwen4 grade, its changed-rule Continue scope and the reviewed ledger adoption. The higher RAM arm can defer independently at its measured admission. [Frozen case and command preflight](../../../reports/2026-12-11-qwen3-32b-frozen-files-code-preflight.json)
+
 **11 December, after Qwen3-32B's two native replies.** The fully verified IQ2_XXS checkpoint answered from a single 2K f16 CPU slot and closed with unchanged monitored events. It is the **52nd of 58** observed identities. The shortest English reply added punctuation, while the Hindi filepath passed. Matched file, code and residency trials remain open. The idle ledger preview precedes the archived-versus-deduplicated Mistral pair, the Qwen4 saved-source grade and the post-edit Continue retry. [Dense 32B report](../../model-research/2026-12-11/qwen3-32b-iq2.md)
 
 **11 December, after Continue saved the edit.** The exact Python edit was accepted and saved in the isolated editor at **1,142.59 s**. Continue started an automatic generation after saving, which kept the composer busy. The changed-rule question did not reach the model. Qwen3-32B's guarded transfer is underway. The queued exact-source grade waits for Qwen3-32B, the idle ledger work and Mistral's final-only pair to finish. [Save evidence and before/after RAM](../../../reports/2026-12-11-qwen4-continue-cpu8k-saved-edit-and-followup-stop.json)

@@ -11,6 +11,8 @@ The lab verified the complete **9,019,913,536-byte** GGUF against its pinned SHA
 
 The two finished replies establish native response coverage. This profile has no coding score yet. Even **512 output tokens** at the measured short-case rates would take roughly half an hour before file reads or prefill, if that rate held. Start with the exact linked-file packet, a small output allowance marked as a diagnostic, and the same 1,200 s whole-task cutoff for the frozen comparable run. Report any separate extended diagnostic on its own. Compare a higher safely admitted resident ceiling at fixed settings before changing weight precision or reasoning.
 
+**11 December · next native trials queued.** Two 4K one-slot f16 CPU scopes use the same six-file question and bytes, 768 output tokens and 1,200 s, with thinking off. Compare the original **4.0 GiB** resident ceiling against **5.5 GiB** if Windows admits it. Their available RAM entry floors are **8.125** and **9.625 GiB** respectively, with the same **12 GiB** available commit and **3 GiB** running RAM floor. The 4.0 GiB coding scope uses the unchanged SQLite intervals and TTL/LRU Python questions at 2,048 output tokens and 1,200 s per task. The controller records each capacity refusal and continues to other admitted arms. OS cache conditions may differ between scopes. These are exact preflight and queue checks. Native responses and isolated scores remain open. [Condition fingerprints and checked run order](../../../reports/2026-12-11-qwen3-32b-frozen-files-code-preflight.json)
+
 | Checklist item | Evidence and next step |
 |---|---|
 | Artifact and smoke | Done. Exact download, native reply hashes, actual output and owned cleanup verified. |

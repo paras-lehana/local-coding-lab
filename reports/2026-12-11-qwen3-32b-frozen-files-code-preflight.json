@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-11",
+  "scope": "Offline exact condition and queue validation for the first Qwen3-32B linked-file and coding runs.",
+  "qualification_report": "reports/2026-12-11-qwen3-32b-iq2-cpu2k-qualification.json",
+  "qualification_report_sha256": "0968a3af0117a7600096eeb5c6d8ad3aca6577b446bddd949be4eb12591c1628",
+  "checked_worker_sha256": "d5cbdcfebbe8a3332b22c2802bdcb45fd7380ca66a6367705d2ff0d0377f9eb4",
+  "private_dryrun_sha256": "f4b2a943e7644fe5d38f897ab9efdd20b1419fb3bd2435979e5093a27b471b83",
+  "profile": {
+    "runtime": "llama.cpp b13016 CPU, mapped IQ2_XXS",
+    "slot_size": 4096,
+    "slot_count": 1,
+    "threads": 4,
+    "kv_device": "CPU",
+    "kv_k": "f16",
+    "kv_v": "f16",
+    "projected_kv_mib": 1024,
+    "reasoning": "off"
+  },
+  "conditions": {
+    "files-ws4": {
+      "resident_ceiling_gib": 4.0,
+      "load_min_available_gib": 8.125,
+      "minimum_available_commit_gib": 12,
+      "running_available_ram_floor_gib": 3,
+      "native_command_fingerprint": "bea70a4aa748a81aa786a6270509393ed20e61d02c4e8fe658cb20d912fc407b",
+      "frozen_case_contract": {
+        "file_question": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+        "source_pins": "84f15863a695c3de7ad8b5fe5158c9fc3746823b4706cb98bb9defa2c3f754be",
+        "source_rubric": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+        "output_tokens": 768,
+        "deadline_seconds": 1200
+      }
+    },
+    "files-ws55": {
+      "resident_ceiling_gib": 5.5,
+      "load_min_available_gib": 9.625,
+      "minimum_available_commit_gib": 12,
+      "running_available_ram_floor_gib": 3,
+      "native_command_fingerprint": "bea70a4aa748a81aa786a6270509393ed20e61d02c4e8fe658cb20d912fc407b",
+      "frozen_case_contract": {
+        "file_question": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+        "source_pins": "84f15863a695c3de7ad8b5fe5158c9fc3746823b4706cb98bb9defa2c3f754be",
+        "source_rubric": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+        "output_tokens": 768,
+        "deadline_seconds": 1200
+      }
+    },
+    "code-ws4": {
+      "resident_ceiling_gib": 4.0,
+      "load_min_available_gib": 8.125,
+      "minimum_available_commit_gib": 12,
+      "running_available_ram_floor_gib": 3,
+      "native_command_fingerprint": "bea70a4aa748a81aa786a6270509393ed20e61d02c4e8fe658cb20d912fc407b",
+      "frozen_case_contract": {
+        "suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+        "task_text": {
+          "sql_islands": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+          "ttl_lru": "3383e1e24fb23965296b15aaa4bc9f1c4a565f6aa16e92aba92ae56d33110c61"
+        },
+        "explicit_system": "You are a coding assistant.",
+        "output_tokens": 2048,
+        "deadline_per_case_seconds": 1200
+      }
+    }
+  },
+  "comparison": "The six-file arms use the identical command and frozen workflow. Only the resident ceiling and corresponding admission floor differ. Both report instantaneous system headroom and may differ in operating system cache state. Keep both outcomes, including capacity refusal. Run coding at 4 GiB with the same frozen SQLite and Python prompts as earlier compact models.",
+  "queue": "The exact worker and the idle ledger adopter were observed alive. Native execution follows the current Mistral pair, isolated grade, dedicated Continue test and ledger adoption. No new inference in this preflight.",
+  "concurrent_existing_mistral_validation": {
+    "archived_history_supplied_returns": 9,
+    "planned_input_tokens": 2455,
+    "checked_native_result_exporter_sha256": "ffde478fb7c69118711ef7a2241646f491ca49360d7ede2af1c221d2dfcc3f37"
+  }
+}
