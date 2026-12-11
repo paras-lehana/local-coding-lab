@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-11",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "trace_preflight_sha256": "25801d50d30b8f6e7684fbada4bbac1c48bad91f49d20fa6dc79fa741e382aec",
+  "worker_sha256": "0d819705f080eeb20ce9e4eae99648b930bc634b463560500d25250e60c8d792",
+  "offline_transport_and_compare_controls": {
+    "positive_matched_fixtures": 10,
+    "paired_cases": 5,
+    "rejected_token_accounting": true,
+    "stock_missing_trace_as_expected": true,
+    "trace_union_bytes": 177569792,
+    "native_generation_started": false
+  },
+  "offline_address_log_parser_controls": {
+    "positive_arena_sizes_bytes": {
+      "attention": 89128960,
+      "index": 22282240,
+      "recurrent": 66158592
+    },
+    "negative_controls": 5,
+    "public_report_sha256": "25801d50d30b8f6e7684fbada4bbac1c48bad91f49d20fa6dc79fa741e382aec",
+    "ready_to_sample_real_cpu_pages": false,
+    "capacity_order": [
+      8192,
+      16384
+    ],
+    "run_order": [
+      "stock",
+      "trace"
+    ]
+  },
+  "verified_stock_scopes": {
+    "8192": {
+      "verified_args_sha256": "760105a070c9eeac40b618a812e4370133f082c43004599347b1421c5012756e"
+    },
+    "16384": {
+      "verified_args_sha256": "61ad5d08dd996852e7af2fd4e0841ca47a09cd0555432bde48255b17c86e7d05"
+    }
+  },
+  "stock_and_trace_per_capacity": [
+    8192,
+    16384
+  ],
+  "phase_order": [
+    "ready-before-any-prompt",
+    "cold-1k",
+    "unchanged-repeat-1k",
+    "middle-edit-1k",
+    "cold-3k",
+    "omission"
+  ],
+  "requested_model_output_tokens_per_case": 1,
+  "cache_format": "CPU q8_0 K and V",
+  "native_slots": 1,
+  "ram_resident_ceiling_gib": 3,
+  "load_available_ram_floor_gib": 9,
+  "load_available_commit_floor_gib": 12,
+  "stop_available_ram_floor_gib": 3,
+  "native_limits": {
+    "each_case_seconds": 1200,
+    "whole_job_seconds": 5000
+  },
+  "sampling": "Read only the verified process and named host address ranges. Record attention, index, recurrent and their deduplicated page union. Count occupied and reused tokens separately.",
+  "comparison": "Compare exact request bytes, rendered occupancy, reused tokens and one output token. Calibration uses synthetic raw completion. This probe does not score coding quality, tool calls or editor integration.",
+  "timing_limits": "Stock precedes trace at each capacity. Possible OS cache warming prevents attribution of a latency change to the trace alone.",
+  "queue_state": "registered-behind-bounded-compiler",
+  "measured_live_cache_pages": false
+}
