@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · grade the first terminal DeepSeek replies without cleaning them.** The zero-budget input ended both requests and exposed `</think>` in the visible stream. Both exact literal scores are false. The actual checkpoint and exact artifact now count toward distinct response coverage. [Closed replies](../reports/2026-12-11-r1-distill32-iq2-cap0-first-terminal-literals.json)
+
 **11 December · close the extended 2 GiB editor test.** Preserved both exact read returns and the partial edit stream, then verified job closure, unchanged stopping evidence and every original fixture hash. The third request matches the prior 3 GiB save run after normalizing verified tool-return IDs. [Closed diagnostic](../reports/2026-12-11-qwen4-editor-ws2-closed-without-save.json)
 
 **11 December · separate reused input from decode in the smaller Qwen4 editor profile.** Verified the two second turns, the single linked-ID difference, both exact file returns, and matched native token counts. The smaller ceiling materially slows token generation even when the same prompt prefix is reused. Checked the saved-source verifier against the earlier graded file without re-executing its code. [Matched warm tool data](../reports/2026-12-11-qwen4-editor-second-tool-cache-2gib-3gib.json)

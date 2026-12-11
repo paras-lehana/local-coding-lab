@@ -3,7 +3,7 @@
   "review_date": "2026-12-11",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "54 distinct response-observed identities across 58 source-pinned targets. Four targets await a sealed qualifying reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
+  "counting_note": "55 distinct response-observed identities across 58 source-pinned targets. Three targets await a sealed reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -2136,9 +2136,9 @@
     {
       "roster_id": "M42",
       "trained_checkpoint_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
-      "name": "DeepSeekR1-Distill-Qwen32B",
-      "status": "not-tried",
-      "stage": "announced",
+      "name": "DeepSeek-R1-Distill-Qwen-32B IQ2_XXS",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
         "revision": "711ad2ea6aa40cfca18895e8aca02ab92df1a746",
@@ -2148,30 +2148,30 @@
         "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
       },
       "artifact": {
-        "repo": "unsloth/DeepSeek-R1-Distill-Qwen-32B-GGUF",
-        "revision": "1938d05cc893a60f37be1dc16e7465038f4fca63",
-        "url": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-32B-GGUF/tree/1938d05cc893a60f37be1dc16e7465038f4fca63",
+        "repo": "bartowski/DeepSeek-R1-Distill-Qwen-32B-GGUF",
+        "revision": "1dc8cf9ffa5dd333057ea1b09ccf4772d8726dec",
+        "url": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-32B-GGUF/tree/1dc8cf9ffa5dd333057ea1b09ccf4772d8726dec",
         "files": [
           {
-            "filename": "DeepSeek-R1-Distill-Qwen-32B-Q4_K_M.gguf",
-            "bytes": 19851335584,
-            "expected_sha256": "ca171ca03554ee20cf67ad6b540610ae7eabb95af00c0abd36bb73542e140fb5"
+            "filename": "DeepSeek-R1-Distill-Qwen-32B-IQ2_XXS.gguf",
+            "bytes": 9028249760,
+            "expected_sha256": "8b0c65db4a9ecc9e07eb1cd524a32d4e9f8c2cd95cdc37f76c62e0999ea3e999"
           }
         ],
-        "total_bytes": 19851335584,
-        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+        "total_bytes": 9028249760,
+        "scope": "Tested IQ2_XXS package. The separately pinned Unsloth Q4_K_M remains a prospective precision comparison in the model report."
       },
       "fit_tier": "large-conditional",
-      "runtime_gate": "Exact Bartowski IQ2_XXS download and checksum verified. Both 2 GiB resident CPU load attempts deferred before the English/Hindi requests.",
+      "runtime_gate": "Verified Bartowski IQ2_XXS ran at 2 GiB resident on CPU. Cap zero returned two terminal wrong-format literals. Cue variants remain separate.",
       "test_question": "Dense32B reasoning scaling against Qwen3-32B and coder32B",
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "Complete 9,028,249,760-byte IQ2_XXS GGUF installed and hash verified.",
-        "native_response": "not-tried",
+        "native_response": "Two terminal replies with cap zero. Both violated the exact literal contract.",
         "actual_file_grounding": "Preserved supplied test bodies. The stock renderer drops earlier system and tool-call context; the adapter restores synthetic framing. Inference and grading pending.",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
+        "useful_precision_and_settings": "IQ2_XXS stock and budget-32 deadlines; budget zero terminal with visible thinking-tag leaks; cue and precision controls open.",
         "model_specific_usp": "partial-or-not-tried",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
@@ -2179,7 +2179,8 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-11/deepseek-r1-distill-32b-iq2.md",
-      "evidence_reference": "reports/2026-12-11-r1-distill32-exact-download-and-capacity-deferral.json"
+      "evidence_reference": "reports/2026-12-11-r1-distill32-iq2-cap0-first-terminal-literals.json",
+      "evidence_sha256": "12919e2f724fd17ddb6f6011e8289dc31fc5f8587beb1c8dc91acecb2844f7e5"
     },
     {
       "roster_id": "M43",

@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-11",
+  "model": "DeepSeek-R1-Distill-Qwen-32B IQ2_XXS",
+  "artifact": {
+    "filename": "DeepSeek-R1-Distill-Qwen-32B-IQ2_XXS.gguf",
+    "bytes": 9028249760,
+    "sha256": "8b0c65db4a9ecc9e07eb1cd524a32d4e9f8c2cd95cdc37f76c62e0999ea3e999",
+    "revision": "1dc8cf9ffa5dd333057ea1b09ccf4772d8726dec",
+    "url": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-32B-GGUF/resolve/1dc8cf9ffa5dd333057ea1b09ccf4772d8726dec/DeepSeek-R1-Distill-Qwen-32B-IQ2_XXS.gguf",
+    "relative_path": "r1-distill-qwen32-iq2-1dc8cf9/DeepSeek-R1-Distill-Qwen-32B-IQ2_XXS.gguf",
+    "full_sha256_verified": true
+  },
+  "profile": {
+    "engine": "llama.cpp CPU-only",
+    "context_tokens": 2048,
+    "resident_ceiling_gib": 2,
+    "kv": "f16",
+    "answer_cap": 192,
+    "deadline_seconds": 600,
+    "reasoning_budget_tokens": 0,
+    "final_answer_cue": false,
+    "temperature": 0
+  },
+  "expected_literals": {
+    "hi": "READY",
+    "hindi": "logs/आज.txt"
+  },
+  "closed_result": {
+    "native_postflight_sha256": "1148e49819da96a14e2b92c6920164d68febc13074db730ba61641c0ed371bf5",
+    "terminal_result_sha256": "096ff6f32b13afe79a232217b3b67b4eccd4b14c114a84f99460522e4d1e5358",
+    "command_sha256": "994856053c2d666a1f42523f0c61f6430d5c8d3c43a37829377f67085aa4155b",
+    "monitored_events_unchanged": true,
+    "requested_reasoning_budget": 0,
+    "recorded_activations": 2,
+    "recorded_reactivations_after_new_think_tag": 0,
+    "recorded_forced_end_sequences": 0,
+    "peak_working_set_gib": 2.000019073486328,
+    "minimum_available_ram_gib": 6.994987487792969,
+    "cases": {
+      "hi": {
+        "status": "complete",
+        "finish_reason": "stop",
+        "exact_literal": false,
+        "visible_nonempty": true,
+        "usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 10,
+          "total_tokens": 17,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "wire": {
+          "wall_seconds": 35.937000000005355,
+          "finish_reason": "stop",
+          "first_event_seconds": 7.23399999999674,
+          "first_content_seconds": 15.75,
+          "error": null
+        },
+        "native_timing": {
+          "cache_n": 0,
+          "prompt_n": 10,
+          "prompt_ms": 7194.266,
+          "prompt_per_token_ms": 719.4266,
+          "prompt_per_second": 1.389995866152294,
+          "predicted_n": 7,
+          "predicted_ms": 28699.909,
+          "predicted_per_token_ms": 4783.318166666667,
+          "predicted_per_second": 0.20905989632231933
+        },
+        "request_sha256": "23046a1fc91e6e0bef6f2994e40e1b9bc5fc0fe61e79d67b79c382c6f457deaf",
+        "response_sha256": "92dd218bd9ae449879cb04052fec7eaa71fa2be07d61dbce0763bdf5c03db7d8",
+        "visible_text": "\n\n</think>\n\nREADY",
+        "raw_stream_sha256": "0de8bd8c04d7b4112d591125637c1d4783827e362e21b22157d0d1a4f68a8216",
+        "render_sha256": "1a68fd066255ed551c68a1893c4ed5c84b5792796a82bc18cf71ba4d19ab550e",
+        "rendered_input_tokens": 10,
+        "last_stream_event_seconds": 35.937000000005355,
+        "first_visible_seconds": 15.75,
+        "visible_stream_characters": 17,
+        "reasoning_chunks": 0,
+        "thinking_tag_in_visible_stream": true
+      },
+      "hindi": {
+        "status": "complete",
+        "finish_reason": "stop",
+        "exact_literal": false,
+        "visible_nonempty": true,
+        "usage": {
+          "completion_tokens": 8,
+          "prompt_tokens": 78,
+          "total_tokens": 86,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "wire": {
+          "wall_seconds": 66.46799999999348,
+          "finish_reason": "stop",
+          "first_event_seconds": 34.937000000005355,
+          "first_content_seconds": 44.062000000005355,
+          "error": null
+        },
+        "native_timing": {
+          "cache_n": 0,
+          "prompt_n": 78,
+          "prompt_ms": 34853.174,
+          "prompt_per_token_ms": 446.8355641025641,
+          "prompt_per_second": 2.2379597335955688,
+          "predicted_n": 8,
+          "predicted_ms": 31535.815,
+          "predicted_per_token_ms": 4505.1164285714285,
+          "predicted_per_second": 0.2219698460306163
+        },
+        "request_sha256": "d431feab33fbfa30286449153dc50b0e7aa06e014c80badd6f28818a67356744",
+        "response_sha256": "c496599410f6f54e542067aadbc353de85d6375b6dda9b228503733fd1c62c90",
+        "visible_text": "\n\n</think>\n\nआज",
+        "raw_stream_sha256": "8fb8121149d56839393d62b78f0f35ca2297bbc36e793c28f781cc70558e6a0b",
+        "render_sha256": "f1849752438789e3fc160bee903bbaa3d725983a06abb592769e9795a8da809c",
+        "rendered_input_tokens": 78,
+        "last_stream_event_seconds": 66.46799999999348,
+        "first_visible_seconds": 44.062000000005355,
+        "visible_stream_characters": 14,
+        "reasoning_chunks": 0,
+        "thinking_tag_in_visible_stream": true
+      }
+    },
+    "native_error": null
+  },
+  "frozen_condition_sha256": "27a6113c13683e5135e563cfe209403e53749a23fddce89606457932f603db07",
+  "paired_predecessor_sha256": "426059014a678a35578786fe95848a05eae1414e0f2854194b7f435cbbe743ab",
+  "observations": "Both requests terminated. Both leaked a closing thinking tag into visible text. The English result contains READY, and the Hindi result is only the word stem after the tag. Neither answer meets the exact contract. Other cue arms are scored independently."
+}

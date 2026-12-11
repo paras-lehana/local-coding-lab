@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · advance the literal comparison and distinct-model count.** DeepSeek's zero-budget control delivered two terminal results in 35.94 s and 66.47 s. Both are exact-output failures. Verified the observed identity against the published result; it is number 55 in the 58-checkpoint roster. [Cap-zero evidence](../reports/2026-12-11-r1-distill32-iq2-cap0-first-terminal-literals.json)
+
 **11 December · close the 2 GiB Continue run and release its lane.** The 30-minute edit diagnostic produced no accepted save. The third stream lacked a finish reason and preserved 40 partial tool fragments. The model left the fixture unchanged and its Job closed without new stopping evidence. The DeepSeek literal ledger worker picked up the idle handoff. [Timeout and exit evidence](../reports/2026-12-11-qwen4-editor-ws2-closed-without-save.json)
 
 **11 December · check the second live tool at two working-set caps.** The cached second read at 2 GiB took 123.47 s and the 3 GiB control took 60.03 s. Both loaded 93 fresh input tokens and returned 49 completion tokens. The exact `docs/host.md` return reached the actual next turn in both runs. The new saved-code verifier reproduced the prior evidence hash. [Paired proof](../reports/2026-12-11-qwen4-editor-second-tool-cache-2gib-3gib.json)

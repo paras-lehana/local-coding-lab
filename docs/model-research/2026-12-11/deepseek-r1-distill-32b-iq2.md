@@ -1,5 +1,7 @@
 # DeepSeek R1 Distill Qwen 32B IQ2_XXS on the Windows RTX 3080
 
+**11 December · first terminal replies with a zero-token reasoning budget.** The closed CPU scope returned the greeting in **35.94 s** and the Hindi path attempt in **66.47 s**. Both exposed a closing `</think>` tag. The greeting otherwise contained `READY`. The Hindi output contained only `आज` and omitted the directory and extension. The score is **0/2 exact literals**. These terminal replies qualify the checkpoint for the observed roster. The cue pair, long context, actual files and coding grades remain open. [Original visible replies and native checks](../../../reports/2026-12-11-r1-distill32-iq2-cap0-first-terminal-literals.json)
+
 **11 December · sealed both literal profiles.** Four deadline outcomes now appear in the canonical tables. The cap-32 run returned partial visible Hindi text and the stock profile supplied no terminal answers. The next model-specific controls compare a zero-token reasoning budget, the same budget with a final-answer cue, and a 32-token budget with that cue on the same CPU profile. Exact answer credit requires a terminal response. [Sealed tables](../../../reports/2026-12-11-experiment-tables-r1-distill32-literals-v1/index.md) · [Original paired evidence](../../../reports/2026-12-11-r1-distill32-paired-closed-literal-evidence.json)
 
 **11 December · finish the matched stock and cap32 comparison.** All four literal requests reached the 600-second deadline without a completed final. The stock streams contained zero visible characters. The capped streams started visible text at **164.70 s** in English and **187.77 s** in Hindi, then stopped with partial output. Native logs show two initial activations, one reactivation after a new thinking tag, and three forced closes. Exact request comparison confirms that the requested reasoning budget was the only wire change. The model still needs a qualifying reply. Six unchanged-prompt controls are frozen for cap0 and an explicit transition cue after the owned Qwen4 editor. [Closed matched comparison](../../../reports/2026-12-11-r1-distill32-paired-closed-literal-evidence.json)
@@ -55,3 +57,7 @@ DeepSeek R1 Distill 14B. Use the pinned [M42 artifact and room review](../../../
 Use the [publisher model card](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B)
 and the [exact converter pins](../../../reports/2026-12-10-dense-coder32-r1-distill32-lowbit-alternatives.json)
 for a future scoped transfer.
+
+## Prospective precision control
+
+The roster's original DeepSeek-R1-Distill-Qwen-32B-Q4_K_M.gguf is 19,851,335,584 bytes. Its published SHA256 is `ca171ca03554ee20cf67ad6b540610ae7eabb95af00c0abd36bb73542e140fb5`. Use the existing IQ2_XXS fixture and repeat with the same rendered effort when storage admits the larger file. [Pinned Unsloth artifact](https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-32B-GGUF/tree/1938d05cc893a60f37be1dc16e7465038f4fca63)
