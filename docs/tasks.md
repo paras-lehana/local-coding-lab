@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · freeze four matched DeepSeek launches.** Reconstructed both prompt token vectors from the installed tokenizer and exercised the exact capture path with an unchanged positive answer and an altered-render rejection. Registered the serial replay observer and a read-only RAM observer around the current owned exit. [4K launch choices and measurements pending](../reports/2026-12-11-r1-distill32-archived-template-kv-matrix-preflight.json)
+
 **11 December.** The first supplied-file worker selected an unsupported Job deadline and stopped before starting llama-server. Validated the same launch with the Job helper's accepted outer deadline, retained the 1,200 s request limit, and started a fresh scoped retry.
 
 **11 December · finish the DeepSeek cue and budget controls.** Matched the same cue and prompt bytes at zero and 32 tokens. All three transition conditions closed cleanly. The 32-token Hindi result repeated the cue, and its code and file quality still need their own tests. The six-source worker passed the serial handoff and capacity sampling. [Closed control](../reports/2026-12-11-r1-distill32-cue-cap0-cap32-closed.json)

@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-11",
+  "scope": "Preflight and serial admission for four CPU-only 4K archived tool-history replays.",
+  "model": "DeepSeek-R1-Distill-Qwen-32B IQ2_XXS",
+  "checkpoint_geometry_pre_tokenizer": "deepseek-r1-qwen",
+  "fixture_sha256": "74eac7892353c85d40c213b7df630f547664ad2f19677074981d1621d4c70fbd",
+  "sources_sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a",
+  "template_sha256": "fdca0a6f4ed088b7a08ef9676c101de0904280afdc775492e9b8592143549770",
+  "prior_report_hashes": [
+    "b608178f6d54602e2ee5d677e110fc5b59d948a58f447d64d9a9a65242290687",
+    "7f116436a765d819e32ba509020e30c28bb1a61cfc50d75d8e111611d37d6233",
+    "1ab9238a76367944c82094488fded6e8daadc420821fadf47e30d0df2a41da9c"
+  ],
+  "runner_sha256": "f16fb91ba2caceb3e8974f15876ca179264174c1a50c85329c55709ea9c49252",
+  "arms": [
+    {
+      "arm": "stock-q8",
+      "native_args_sha256": "a8b6ae678623b5e6e7cec90ee58bb9fa9edbad258d53ca0069e7aef916607438",
+      "load_floors": {
+        "load_min_ram_free_gib": 6.125,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "input_tokens": 1454,
+      "headroom_before_generation_tokens": 1874,
+      "expected_render_sha256": "59308ad75abd6e52822c9f1041dc8419b1a07e5589bdb2c458a0265f901e8e33",
+      "expected_token_ids_sha256": "812cd299233b346db8b6899af29a8e0c6a9ada6fdd84241973f2823af1e840e6",
+      "historical_tool_body_count": 6,
+      "expected_rendered_call_groups": 0,
+      "expected_cpu_kv_payload_bytes": 570425344
+    },
+    {
+      "arm": "repaired-q8",
+      "native_args_sha256": "773c4930bd702edb77418e3084a666918db89f3691ee632740c6f9fe81c7aae1",
+      "load_floors": {
+        "load_min_ram_free_gib": 6.125,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "input_tokens": 1984,
+      "headroom_before_generation_tokens": 1344,
+      "expected_render_sha256": "60a95bff3ab1e665db1299434f43ac45c195b7522840cb15f3243a5ef862adb6",
+      "expected_token_ids_sha256": "0fb00b76863bb9b93b75590555fa19e4a17d28092589b1e6cb4105b459b8c627",
+      "historical_tool_body_count": 6,
+      "expected_rendered_call_groups": 6,
+      "expected_cpu_kv_payload_bytes": 570425344
+    },
+    {
+      "arm": "stock-f16",
+      "native_args_sha256": "f00b3dd8fbf41e15bdb8dba2a9eab85646c29f8d038b9c5b38dfe63d9d35429a",
+      "load_floors": {
+        "load_min_ram_free_gib": 6.625,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "input_tokens": 1454,
+      "headroom_before_generation_tokens": 1874,
+      "expected_render_sha256": "59308ad75abd6e52822c9f1041dc8419b1a07e5589bdb2c458a0265f901e8e33",
+      "expected_token_ids_sha256": "812cd299233b346db8b6899af29a8e0c6a9ada6fdd84241973f2823af1e840e6",
+      "historical_tool_body_count": 6,
+      "expected_rendered_call_groups": 0,
+      "expected_cpu_kv_payload_bytes": 1073741824
+    },
+    {
+      "arm": "repaired-f16",
+      "native_args_sha256": "26d86804e62e83a6c9c2394573393a9387ebf1892724b2f5ad6b4ea8e6027252",
+      "load_floors": {
+        "load_min_ram_free_gib": 6.625,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "input_tokens": 1984,
+      "headroom_before_generation_tokens": 1344,
+      "expected_render_sha256": "60a95bff3ab1e665db1299434f43ac45c195b7522840cb15f3243a5ef862adb6",
+      "expected_token_ids_sha256": "0fb00b76863bb9b93b75590555fa19e4a17d28092589b1e6cb4105b459b8c627",
+      "historical_tool_body_count": 6,
+      "expected_rendered_call_groups": 6,
+      "expected_cpu_kv_payload_bytes": 1073741824
+    }
+  ],
+  "resident_ceiling_gib": 2,
+  "request_deadline_seconds": 1200,
+  "reasoning_budget_tokens": 0,
+  "answer_cap_tokens": 768,
+  "transport_check": "Reconstructed both original token vectors from the verified installed tokenizer metadata and passed their exact mocked live deliveries. An altered render stopped before generation.",
+  "grading_check": "A synthetic reference received 9/9 facts and 8/8 citations. Archived tool bodies are counted separately from actual model tool reads.",
+  "queue_status": "A verified live observer waits for the inline native Job and the ledger pass. Four fresh native scopes are requested in serial.",
+  "native_replay_results": "Pending."
+}
