@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-11",
+  "model": "DeepSeek-R1-Distill-Qwen-32B IQ2_XXS",
+  "scope": "Read-only process and Windows counters during one active TypeScript generation and a separate E-volume counter window during the same request",
+  "baseline_native_command_sha256": "be8702d2e95601d33e8e9b4f1a41c9baf1194bc700e5f05b3f5539b9c2ec7b23",
+  "baseline_source_render": {
+    "frozen_prompt_sha256": "1a23a5f679558fa3242562447508dc001d4d4f16f9571f105804987cf2dadc7e",
+    "render_sha256": "0f6a03b02f5b24e529347528bb880ac0c3f4b384c31e3a2e6a4b95416e0c1050",
+    "prompt_tokens": 176,
+    "token_ids_sha256": "8b5ba99d1bdb689065bedf0c53aaacd8c81393f0c94d6fa2fcb7736c7a122981"
+  },
+  "current_case_settings": {
+    "context_tokens": 4096,
+    "cpu_kv": "q8_0",
+    "working_set_ceiling_gib": 3,
+    "reasoning_budget_tokens": 0
+  },
+  "memory_window": {
+    "evidence_sha256": "eda5b0820c3bd7ee3a235a25ccda4661a2cb2cea6850e10ca3f00534086ac99b",
+    "latest_event_range_seconds": [
+      405.8600000000006,
+      432.68799999999464
+    ],
+    "median_process_faults_per_second": 557899,
+    "median_windows_page_reads_per_second": 438,
+    "median_windows_transition_faults_per_second": 564939,
+    "median_windows_available_bytes": 7034687488,
+    "median_windows_standby_bytes": 6995496960,
+    "median_standby_share_percent": 98.88460684602684,
+    "samples": [
+      {
+        "process_faults_per_second": 557899,
+        "process_working_set": 3221241856,
+        "process_private_resident": 41291776,
+        "process_read_io_bytes_per_second": 0,
+        "windows_available_bytes": 7068811264,
+        "windows_standby_bytes": 7000993792,
+        "windows_page_reads_per_second": 4804,
+        "windows_pages_input_per_second": 4804,
+        "windows_transition_faults_per_second": 606223
+      },
+      {
+        "process_faults_per_second": 567389,
+        "process_working_set": 3220828160,
+        "process_private_resident": 27729920,
+        "process_read_io_bytes_per_second": 0,
+        "windows_available_bytes": 7034687488,
+        "windows_standby_bytes": 6998405120,
+        "windows_page_reads_per_second": 2191,
+        "windows_pages_input_per_second": 2191,
+        "windows_transition_faults_per_second": 647978
+      },
+      {
+        "process_faults_per_second": 525627,
+        "process_working_set": 3221241856,
+        "process_private_resident": 31068160,
+        "process_read_io_bytes_per_second": 0,
+        "windows_available_bytes": 7030435840,
+        "windows_standby_bytes": 6995496960,
+        "windows_page_reads_per_second": 624,
+        "windows_pages_input_per_second": 624,
+        "windows_transition_faults_per_second": 564939
+      },
+      {
+        "process_faults_per_second": 558153,
+        "process_working_set": 3221241856,
+        "process_private_resident": 12779520,
+        "process_read_io_bytes_per_second": 0,
+        "windows_available_bytes": 7049220096,
+        "windows_standby_bytes": 6965997568,
+        "windows_page_reads_per_second": 550,
+        "windows_pages_input_per_second": 550,
+        "windows_transition_faults_per_second": 548367
+      },
+      {
+        "process_faults_per_second": 471265,
+        "process_working_set": 3221016576,
+        "process_private_resident": 4030464,
+        "process_read_io_bytes_per_second": 0,
+        "windows_available_bytes": 7021314048,
+        "windows_standby_bytes": 6965092352,
+        "windows_page_reads_per_second": 438,
+        "windows_pages_input_per_second": 438,
+        "windows_transition_faults_per_second": 491886
+      },
+      {
+        "process_faults_per_second": 571387,
+        "process_working_set": 3221200896,
+        "process_private_resident": 34832384,
+        "process_read_io_bytes_per_second": 0,
+        "windows_available_bytes": 7084867584,
+        "windows_standby_bytes": 7005843456,
+        "windows_page_reads_per_second": 438,
+        "windows_pages_input_per_second": 438,
+        "windows_transition_faults_per_second": 548616
+      },
+      {
+        "process_faults_per_second": 521866,
+        "process_working_set": 3220951040,
+        "process_private_resident": 24711168,
+        "process_read_io_bytes_per_second": 0,
+        "windows_available_bytes": 7089696768,
+        "windows_standby_bytes": 6997315584,
+        "windows_page_reads_per_second": 395,
+        "windows_pages_input_per_second": 395,
+        "windows_transition_faults_per_second": 590484
+      },
+      {
+        "process_faults_per_second": 574890,
+        "process_working_set": 3221000192,
+        "process_private_resident": 11640832,
+        "process_read_io_bytes_per_second": 0,
+        "windows_available_bytes": 7024394240,
+        "windows_standby_bytes": 6905012224,
+        "windows_page_reads_per_second": 283,
+        "windows_pages_input_per_second": 283,
+        "windows_transition_faults_per_second": 558394
+      },
+      {
+        "process_faults_per_second": 523748,
+        "process_working_set": 3221241856,
+        "process_private_resident": 2981888,
+        "process_read_io_bytes_per_second": 0,
+        "windows_available_bytes": 6999846912,
+        "windows_standby_bytes": 6910238720,
+        "windows_page_reads_per_second": 336,
+        "windows_pages_input_per_second": 336,
+        "windows_transition_faults_per_second": 565016
+      }
+    ]
+  },
+  "e_volume_window": {
+    "evidence_sha256": "cc5d35ae0c70f5d3bcabac86344dd32275bc8d159502ef59f62431c2d338c711",
+    "latest_event_range_seconds": [
+      611.0939999999973,
+      626.406999999992
+    ],
+    "samples": [
+      {
+        "disk_read_bytes_per_second": 0,
+        "disk_reads_per_second": 0,
+        "disk_write_bytes_per_second": 0
+      },
+      {
+        "disk_read_bytes_per_second": 0,
+        "disk_reads_per_second": 0,
+        "disk_write_bytes_per_second": 0
+      },
+      {
+        "disk_read_bytes_per_second": 0,
+        "disk_reads_per_second": 0,
+        "disk_write_bytes_per_second": 48038
+      },
+      {
+        "disk_read_bytes_per_second": 0,
+        "disk_reads_per_second": 0,
+        "disk_write_bytes_per_second": 0
+      },
+      {
+        "disk_read_bytes_per_second": 0,
+        "disk_reads_per_second": 0,
+        "disk_write_bytes_per_second": 0
+      },
+      {
+        "disk_read_bytes_per_second": 0,
+        "disk_reads_per_second": 0,
+        "disk_write_bytes_per_second": 0
+      },
+      {
+        "disk_read_bytes_per_second": 0,
+        "disk_reads_per_second": 0,
+        "disk_write_bytes_per_second": 0
+      }
+    ]
+  },
+  "matched_followup": {
+    "verified_offline_dispatch_sha256": "dc52419c1061c5802588c827f1da6b5ef64b756c627437e378f061feba048dc3",
+    "controller_sha256": "dbcca43a4ea9c2a67974d2dc1cf956625d81901ec06d7b7131c95502121d44d0",
+    "waiting_observer_verified": true,
+    "native_generation_attempted": false,
+    "source": "Repeat the same 155-token Python TTL/LRU request, 1,200-second deadline and 2,048-token cap. Change the process resident ceiling from 3 to 4.5 GiB.",
+    "test_decision": "The repeat must reach a terminal answer before earning an isolated score. Compare complete delivery, prefill and first visible time, decode, faults and resident RAM.",
+    "offline_controls": {
+      "configuration": {
+        "native_args_sha256": "a8b6ae678623b5e6e7cec90ee58bb9fa9edbad258d53ca0069e7aef916607438",
+        "previous_native_command_sha256": "be8702d2e95601d33e8e9b4f1a41c9baf1194bc700e5f05b3f5539b9c2ec7b23",
+        "previous_wire_request_sha256": "623782075339710afce48753fb6058c6bca3a092c61302b8b3da10f01c7c17d8",
+        "previous_render": {
+          "frozen_prompt_sha256": "3383e1e24fb23965296b15aaa4bc9f1c4a565f6aa16e92aba92ae56d33110c61",
+          "render_sha256": "55cda8d5b44b37beb81706391c4eb81b101094a542a669ccffa85a37b0f58e13",
+          "prompt_tokens": 155,
+          "token_ids_sha256": "a8c8116dec8557ec1983ecac53a9cee313c570adbe79cc31cd505e2b044c6558"
+        },
+        "previous_report_sha256": "788e4327341568cdde663b2884b6e7a9e118670c2cc7eeff36995be10adeb104",
+        "working_set_cap_gib": 4.5,
+        "admission_and_stop": {
+          "load_min_ram_free_gib": 8.625,
+          "load_min_commit_available_gib": 12,
+          "load_min_vram_free_mib": 1024,
+          "stop_min_ram_free_gib": 3,
+          "stop_min_commit_available_gib": 1.0,
+          "stop_min_vram_free_mib": 400,
+          "stop_gpu_c": 84
+        },
+        "case": "ttl_lru"
+      },
+      "positive": {
+        "status": "incomplete",
+        "simulated_worker_dispatches": 1
+      },
+      "negative": {
+        "status": "render-preflight-mismatch",
+        "simulated_worker_dispatches": 0
+      },
+      "native_generation_started": false
+    }
+  },
+  "measurement_limits": "Process faults include soft faults. Windows transition and page-read counts are host-wide. The E-volume samples are a second short interval and include all processes. The measurements do not establish the source of each process fault or explain the entire run.",
+  "references": {
+    "working_set": "https://learn.microsoft.com/en-us/windows/win32/memory/working-set",
+    "memory_available": "https://learn.microsoft.com/en-us/windows/win32/api/winbase/ns-winbase-memorystatus",
+    "formatted_counters": "https://learn.microsoft.com/en-us/windows/win32/wmisdk/accessing-wmi-preinstalled-performance-classes"
+  }
+}

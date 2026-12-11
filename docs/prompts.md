@@ -5882,3 +5882,5 @@ nativeON outputs and actual VS Code coding remain pending. No permission questio
 2026-12-11 21:23 IST continuation. The original DeepSeek TTL/LRU request hit its deadline with 1193 visible characters and no behavior grade. Preserved the request and stream, verified the last decode counter, and checked that the exact next TypeScript prompt reached the still-owned CPU listener.
 
 2026-12-11 21:26 IST continuation. Published the reproducible small Windows CPU tensor fixture without any server or checkpoint loading. The Haswell backend reproduced the frozen Bolt receipt exactly; x64 independently reproduced the NVFP4 weight-scale ratios and sign/zero controls.
+
+2026-12-11 21:33 IST continuation. Measured nine read-only Windows memory counters and seven E-volume counter samples during one DeepSeek TypeScript reply. Median process faults were 557899 per second and Windows page reads were 438. Standby is already available RAM. The queued 4.5 GiB repeat preserved the exact Python input and passed the offline altered-render refusal. Kept the active 3 GiB scope and resource floors in place.
