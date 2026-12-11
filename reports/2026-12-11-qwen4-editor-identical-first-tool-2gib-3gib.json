@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-11",
+  "scope": "Two complete first editor tool turns of Qwen4 35B Q4_K_M with byte-identical inputs and native command.",
+  "three_gib": {
+    "resident_ceiling_gib": 3.0,
+    "effective_slot_tokens": 8192,
+    "admission_ram_gib": 9.21816635131836,
+    "memory_during_first_turn": {
+      "mapped_sample_count": 295,
+      "minimum_system_available_gib": 5.528816223144531,
+      "maximum_owned_working_set_gib": 3.000019073486328,
+      "maximum_owned_private_commit_gib": 0.9570121765136719,
+      "raw_selected_samples_sha256": "9e3299f611a9ab3cd203317e0a7f070844fb71097791b55edb6e865021fdb787"
+    },
+    "wall_seconds": 362.28199999999924,
+    "first_transport_bytes_seconds": 30.281999999999243,
+    "first_visible_sse_seconds": null,
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 1399,
+      "prompt_ms": 281954.551,
+      "prompt_per_token_ms": 201.54006504646173,
+      "prompt_per_second": 4.961792583372772,
+      "predicted_n": 110,
+      "predicted_ms": 80314.604,
+      "predicted_per_token_ms": 736.8312293577982,
+      "predicted_per_second": 1.357162889080546
+    },
+    "prompt_tokens": 1399,
+    "cached_tokens": 0,
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "name": "read_file",
+        "target_file": "src/config_loader.py",
+        "argument_keys": [
+          "filepath"
+        ]
+      }
+    ],
+    "expected_scoped_read": true,
+    "request_sha256": "e74e2d794ceba0b22a93e6aca9ec44cbe5bc2d18fdd43b8b51dd04fcf5f39619",
+    "response_sha256": "5e511e1a261e00824edbd6115bf9c199660e25b6d3b06011391f1e7fdabbe4a9",
+    "native_command_sha256": "8a411d271a6053f9a081bf59a86c11c3cc47f5c47ac1cba8d1eaf8110277a7b7",
+    "recorder_receipt_sha256": "65aeaa1709ceea3c0941b55c87f93bfc4a31542874772fbd21cb5c6a4789070a"
+  },
+  "two_gib": {
+    "resident_ceiling_gib": 2.0,
+    "effective_slot_tokens": 8192,
+    "admission_ram_gib": 8.41611099243164,
+    "memory_during_first_turn": {
+      "mapped_sample_count": 429,
+      "minimum_system_available_gib": 5.865901947021484,
+      "maximum_owned_working_set_gib": 2.0000228881835938,
+      "maximum_owned_private_commit_gib": 0.9564247131347656,
+      "raw_selected_samples_sha256": "0f112b61a64586cc0b5b7aae49f66e04ff4ceb21e38dbf087746d64656cfc327"
+    },
+    "wall_seconds": 594.0,
+    "first_transport_bytes_seconds": 30.327999999994063,
+    "first_visible_sse_seconds": null,
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 1399,
+      "prompt_ms": 386431.468,
+      "prompt_per_token_ms": 276.21977698355965,
+      "prompt_per_second": 3.6203055802898536,
+      "predicted_n": 110,
+      "predicted_ms": 207537.03,
+      "predicted_per_token_ms": 1904.0094495412843,
+      "predicted_per_second": 0.5252074774318588
+    },
+    "prompt_tokens": 1399,
+    "cached_tokens": 0,
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "name": "read_file",
+        "target_file": "src/config_loader.py",
+        "argument_keys": [
+          "filepath"
+        ]
+      }
+    ],
+    "expected_scoped_read": true,
+    "request_sha256": "e74e2d794ceba0b22a93e6aca9ec44cbe5bc2d18fdd43b8b51dd04fcf5f39619",
+    "response_sha256": "68b9aad347fd7be1e41b1e83cbd0670a221a70d99764cdbf09f0788911af3d50",
+    "native_command_sha256": "8a411d271a6053f9a081bf59a86c11c3cc47f5c47ac1cba8d1eaf8110277a7b7",
+    "recorder_receipt_sha256": "124c570b978add19dabcd0f8f41748e0c0ce53f0d823fa6b65992c62949fbb53"
+  },
+  "two_minus_three_wall_seconds": 231.71800000000076,
+  "two_gib_second_request_tool_return": {
+    "receipt_sha256": "4feac1b63f1ce74361f93ff125841b2fbb1e53a0788c86ce87b5e09f21bec828",
+    "request_sha256": "70a51039318ca3aaf5f6370313aa49c6dac041245e0dc6c79e2cf2bf34c01aa3",
+    "verified_tool_returns": {
+      "src/config_loader.py": {
+        "method": "exact-plain-tool-return-matched-to-read-file",
+        "file_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff"
+      }
+    }
+  },
+  "limits": "The desktop and OS cache can differ between these runs. These are first tool turns, with saved edit and changed-rule behavior evaluated separately."
+}

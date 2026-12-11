@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · measure what the smaller Qwen4 RAM ceiling costs.** Verified that both complete first reads used identical Continue bytes and native arguments. The 2 GiB editor successfully carried the exact tool result into its second request. The queued DeepSeek transition variants use the reviewed native profile and six exact frozen requests. [Matched timings and file proof](../reports/2026-12-11-qwen4-editor-identical-first-tool-2gib-3gib.json)
+
 **11 December · advance the next model in the owned editor.** The actual Continue request reached Qwen4 with four verified source attachments and matched output limits. Validated the DeepSeek ledger rows and registered adoption for the next idle window. [Live input evidence](../reports/2026-12-11-qwen4-editor-ws2-four-exact-sources-live.json)
 
 **11 December · close the cap32 run and hand off to the Qwen4 editor.** Verified all four deadline outcomes, the exact matched requests, and the native reasoning trace. Corrected the verifier's Hindi literal encoding before using it for terminal grading. The editor rechecks capacity after the closed DeepSeek scope. [Matched outcome](../reports/2026-12-11-r1-distill32-paired-closed-literal-evidence.json)
