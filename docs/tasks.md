@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**11 December · start the 4K archive matrix and queue the RAM follow-up.** Verified prompt bytes and token IDs in the live stock q8 arm. The future 3 GiB inline replay keeps the original model command and all request fields fixed. The 2 GiB passive exit sample supports testing that ceiling under fresh admission. [Model checklist](model-research/2026-12-11/deepseek-r1-distill-32b-iq2.md)
+
+**11 December · close the exact DeepSeek inline trial.** Preserved the incomplete stream and left the fact and citation cells unscored. Verified the 976-token prompt, raw chunk hashes, Job closure, and passive 6.82-to-9.12 GiB available-RAM observation. [Inline result](../reports/2026-12-11-r1-distill32-inline-six-files-closed.json)
+
 **11 December · measure the remaining first-reply storage routes.** Checked four exact inactive weight files, their single-link allocation, existing restore records and known launcher references. Compared standard and smaller conditional reserves separately. The active DeepSeek file stayed in place. [Allocation matrix](../reports/2026-12-11-next-three-checkpoint-ntfs-rotation-matrix.json)
 
 **11 December · freeze four matched DeepSeek launches.** Reconstructed both prompt token vectors from the installed tokenizer and exercised the exact capture path with an unchanged positive answer and an altered-render rejection. Registered the serial replay observer and a read-only RAM observer around the current owned exit. [4K launch choices and measurements pending](../reports/2026-12-11-r1-distill32-archived-template-kv-matrix-preflight.json)

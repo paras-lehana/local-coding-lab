@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**11 December · keep the cue grades and follow up on residency.** The six transition results preserve raw failures and the separate newline comparison. The 4K stock arm reached its pinned prompt. The next exact inline contrast changes only the resident limit and entry headroom. [Sealed attempts](../reports/2026-12-11-experiment-tables-r1-distill32-transition-v1/index.md)
+
+**11 December · record what the low-residency six-file run delivered.** Six supplied bodies reached the prompt. The deadline interrupted generation after 442 visible characters. Verified a clean Job exit and measured the available-RAM change without intervening. [Exact source and RAM evidence](../reports/2026-12-11-r1-distill32-inline-six-files-closed.json)
+
 **11 December · check which old weights would actually make room on E:.** Replaced apparent-size assumptions with measured allocations for the three unobserved checkpoints. Recorded pending checklist work and archive refs alongside the projected margins. [Read-only storage evidence](../reports/2026-12-11-next-three-checkpoint-ntfs-rotation-matrix.json)
 
 **11 December · extend the benchmark from inline files to archived tool history.** Pinned the stock and repaired prompts, two cache types, six full returned bodies, and the live render guard. The first two launches vary only template choice. Native results await the active scope's exit. [Four-arm control](../reports/2026-12-11-r1-distill32-archived-template-kv-matrix-preflight.json)
