@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-11",
+  "model": "Recursive Flint 1.1 intact UD-IQ2_XXS",
+  "question": "Does the intact compact checkpoint complete the same source-only coding tasks as the serial Mistral controls?",
+  "anchor": "reports/2026-12-11-flint11-iq2-4k-supplied-history-typed-final.json",
+  "native_preflight": {
+    "anchor_report_sha256": "28dc1dea93f7814b6332b99bc882222f0696286bedc963ae3dcbd46d4b410a09",
+    "anchor_native_receipt_sha256": "636cd3fc894d62ee209e878675a75e9c11cbb40d9f7d223dc4a92ea9fa00e16b",
+    "artifact_sha256": "0c978b0e0bf711c5224cb3b25fa5c6acbc5ebd87f1a037359c2e3dd122aa00bd",
+    "native_args_sha256": "7ba2c56876ebafbfa659440a51684b52cc3abaf633b06e7820092d906346d7e4",
+    "memory_floors": {
+      "load_min_ram_free_gib": 7.625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "working_set_gib": 3.5
+  },
+  "controller_sha256": "9fef5e1f4605d8613618de60f732d572d266bee68136a03c684881c9dc773cdc",
+  "frozen_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "task_prompt_sha256": {
+    "sql_islands": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+    "ttl_lru": "3383e1e24fb23965296b15aaa4bc9f1c4a565f6aa16e92aba92ae56d33110c61",
+    "ts_validation": "1a23a5f679558fa3242562447508dc001d4d4f16f9571f105804987cf2dadc7e"
+  },
+  "pass_control_request_sha256": {
+    "sql_islands": "6809028290ae3797029c85e85def47e900dc8f50faaf6d45bcc2599ac5daa7fb",
+    "ttl_lru": "6bee06dfd6f47fae01c591f24d3e85e43cd29c47dca944a3d41b9564a290d336",
+    "ts_validation": "e95274eda2decd9dfc1d0e7c58fa02b98609171b548cfc0bf674dde21d161378"
+  },
+  "controls": [
+    "three exact-prompt transports with no grade",
+    "oversize prompts rejected before dispatch",
+    "native usage mismatch rejected before completion credit"
+  ],
+  "configuration": {
+    "context_tokens": 4096,
+    "cache": "CPU f16",
+    "reasoning_budget_tokens": 128,
+    "output_tokens": 2048,
+    "deadline_seconds_per_question": 1200,
+    "system_message": "Follow the user's exact output format."
+  },
+  "scope_limit": "The live settings match the earlier rendered model launch. The process ceiling rises from 2 to 3.5 GiB. The independent prompts match the frozen Mistral coding comparison and are not replays of the linked-file request.",
+  "serial_predecessor": "Magistral Small 1.2 matched system-message coding arms",
+  "native_result": null
+}
