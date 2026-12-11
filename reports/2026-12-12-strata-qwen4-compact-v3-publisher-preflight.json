@@ -1,0 +1,66 @@
+{
+  "schema": "local-coding-lab-strata-qwen4-v3-storage-preflight-v1",
+  "review_date": "2026-12-12",
+  "outcome": "artifact metadata verified; transfer deferred; native v3 loader support unverified",
+  "immutable_publisher_tree": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata/tree/7075570aadec5c33168c9295521d032bc2b83c48",
+  "publisher_metadata_api": "https://huggingface.co/api/models/strata-engine/Qwen4-35B-A3B-Strata/revision/7075570aadec5c33168c9295521d032bc2b83c48?blobs=true",
+  "revision": "7075570aadec5c33168c9295521d032bc2b83c48",
+  "files": {
+    "compact_v2": {
+      "filename": "Qwen4-35B-A3B-Compact.strata",
+      "bytes": 11489329152,
+      "publisher_sha256": "57bd0ebba1813cbbc0677803fe63ea35a09bb6131273da765a8a2dde979a4829",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata/resolve/7075570aadec5c33168c9295521d032bc2b83c48/Qwen4-35B-A3B-Compact.strata"
+    },
+    "compact_v3": {
+      "filename": "Qwen4-35B-A3B-Compact-v3.strata",
+      "bytes": 15262613504,
+      "publisher_sha256": "8719b8a8062958b26345759020c6f72317ef1a1acd83df2387ca032cf226cbf7",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata/resolve/7075570aadec5c33168c9295521d032bc2b83c48/Qwen4-35B-A3B-Compact-v3.strata"
+    },
+    "balanced_v3": {
+      "filename": "Qwen4-35B-A3B-Balanced-v3.strata",
+      "bytes": 24869666816,
+      "publisher_sha256": "ee776ee9d5603d0c61d8242e536235c908ba99a582a9f1a7527a0044216a8044",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata/resolve/7075570aadec5c33168c9295521d032bc2b83c48/Qwen4-35B-A3B-Balanced-v3.strata"
+    },
+    "shared_q4_ple": {
+      "filename": "Qwen4-35B-A3B-PLE-Q4.gguf",
+      "bytes": 11520226288,
+      "publisher_sha256": "2d98fe1c307fa80497dfc5e10ac47afddee0154a210f420431fe51831cda2c60",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata/resolve/7075570aadec5c33168c9295521d032bc2b83c48/Qwen4-35B-A3B-PLE-Q4.gguf"
+    },
+    "updated_optional_mtp": {
+      "filename": "Qwen4-35B-A3B-MTP-ptq-e45bb9529f2e.strata",
+      "bytes": 375226368,
+      "publisher_sha256": "33251c4b0d37c7f1daae070c85d27636310a097a7353f5595f6e9114a4632248",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata/resolve/7075570aadec5c33168c9295521d032bc2b83c48/Qwen4-35B-A3B-MTP-ptq-e45bb9529f2e.strata"
+    }
+  },
+  "free_space_snapshot_bytes": 14441852928,
+  "reserve_bytes": 13421772800,
+  "cold_full_transfer_arms": {
+    "compact_v2": {
+      "full_text_bytes": 23009555440,
+      "payload_plus_reserve_bytes": 36431328240,
+      "shortfall_at_snapshot_bytes": 21989475312
+    },
+    "compact_v3": {
+      "full_text_bytes": 26782839792,
+      "payload_plus_reserve_bytes": 40204612592,
+      "shortfall_at_snapshot_bytes": 25762759664
+    },
+    "balanced_v3": {
+      "full_text_bytes": 36389893104,
+      "payload_plus_reserve_bytes": 49811665904,
+      "shortfall_at_snapshot_bytes": 35369812976
+    }
+  },
+  "scope": "Publisher LFS size and SHA only, no full local transfer or loader run. Payload plus disk reserve excludes runtime, unpacking and optional sidecars. Reuse the shared Q4 PLE only after its exact local hash is verified.",
+  "controls": [
+    "V2 Compact remains a separate control. Pin and verify the installed release parser accepts the immutable v3 header before any v3 weight transfer.",
+    "Hold the Q4 PLE file, context, client requests and routing policy fixed. Use one slot, no drafting or learned loop. Qualify replies and changed-rule correctness before testing optional MTP.",
+    "V3 changes artifact format and publisher-trained packing together. Record a package comparison unless their effects can be isolated.",
+    "Prefer testing the smaller qualifying arm before Balanced v3. Wait for the serial model chain and reassess storage before rotation."
+  ]
+}
