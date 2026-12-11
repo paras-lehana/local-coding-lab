@@ -80,10 +80,12 @@ def isolated_worker(outside, *, probe_runtime=False):
         else:
             route.abort()
 
+    os.environ["DEBUG"] = "pw:browser"
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(
             executable_path=browser_path,
-            headless=True, chromium_sandbox=True, args=["--disable-gpu"], timeout=15000,
+            headless=True, chromium_sandbox=True, args=["--disable-gpu", "--enable-logging=stderr"],
+            timeout=15000,
         )
         try:
             with browser.new_context(viewport={"width": 390, "height": 844},
@@ -156,9 +158,9 @@ def main():
     if args.probe_runtime:
         command.append("probe-runtime")
     # Chromium reserves large virtual ranges. The inherited wall and CPU limits
-    # remain active. Run sequentially under the lab's host memory admission.
+    # remain active. The per-UID task limit includes work outside the namespace.
     run = bounded(command, address_space_mib=4 * 1024**2, cpu_seconds=30, wall_seconds=60,
-                  descriptors=256, processes=128)
+                  descriptors=256, processes=192)
     checks = None
     runtime_probe = None
     if run["status"] == "exited" and run["returncode"] == 0:

@@ -141,9 +141,12 @@ verify loader and version information without opening the page.
 
 The lab staged Chromium 159.0.8154.6, Playwright 1.65.3 and the Ubuntu
 shared libraries under `E:/llm/tools/grading/canvas-linux-chromium-1255`.
-The corrected namespace probe loaded these versions with the authored
-input hashes intact. Qualify the renderer with the authored controls when
-host RAM admits it. [Prepared inputs and namespace evidence](../reports/2026-12-11-canvas-browser-grade-preparation.json) · [Verified portable runtime](../reports/2026-12-11-canvas-portable-linux-runtime-and-stock-resume.json)
+The Linux renderer scored both authored saves 10/10 and the old save under
+the changed rule 6/10. The earlier renderer exited before checking any
+behavior when thread creation failed. Increasing the browser's inherited
+per-user task ceiling from 128 to 192 fixed the launch in the matched
+two-CPU arm. The browser scope stayed at 128 tasks and 512 MiB, with a
+measured peak of 99 tasks and about 432 MiB. [Isolated renderer controls](../reports/2026-12-11-tandem-stock-complete-and-canvas-linux-controls.json) · [Verified portable runtime](../reports/2026-12-11-canvas-portable-linux-runtime-and-stock-resume.json)
 
 ## Screening false positives
 

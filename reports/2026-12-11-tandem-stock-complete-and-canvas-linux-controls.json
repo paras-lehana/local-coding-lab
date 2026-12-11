@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-11",
+  "scope": "Full pinned stock Windows build and isolated authored Canvas controls",
+  "stock_build": {
+    "pinned_source_commit": "0a069810e605f3d5486bfea489164dba46647614",
+    "compiler": "MSVC 19.50",
+    "architecture": "SM86 real",
+    "completed_plan_steps": 341,
+    "final_invocation_steps": 168,
+    "owned_job_clean": true,
+    "gpu_masked_for_build": true,
+    "source_archive_embeds_git_build_tag": false,
+    "runtime_files_static_validation": {
+      "ggml-base.dll": {
+        "bytes": 733696,
+        "sha256": "a2cb999d6de70684a9682ad0ce06cd8e5bed373da3086bf08b2940ac8bc13c55",
+        "direct_dependencies": {
+          "api-ms-win-crt-convert-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-environment-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-heap-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-math-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-runtime-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-stdio-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-string-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-time-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-utility-l1-1-0.dll": "windows-system",
+          "kernel32.dll": "windows-system",
+          "msvcp140.dll": "windows-system",
+          "vcomp140.dll": "windows-system",
+          "vcruntime140.dll": "windows-system",
+          "vcruntime140_1.dll": "windows-system"
+        }
+      },
+      "ggml-cpu.dll": {
+        "bytes": 1138176,
+        "sha256": "8ee6d512674a0e87c6ad0688da586877593150b69b9ae8200d4cd8bed2abb587",
+        "direct_dependencies": {
+          "advapi32.dll": "windows-system",
+          "api-ms-win-crt-convert-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-environment-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-heap-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-math-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-runtime-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-stdio-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-string-l1-1-0.dll": "windows-system",
+          "ggml-base.dll": "built-output",
+          "kernel32.dll": "windows-system",
+          "msvcp140.dll": "windows-system",
+          "vcomp140.dll": "windows-system",
+          "vcruntime140.dll": "windows-system",
+          "vcruntime140_1.dll": "windows-system"
+        }
+      },
+      "ggml-cuda.dll": {
+        "bytes": 41525760,
+        "sha256": "25d25238cc69eb305e4976995566552846524dbc8fb4c9846534571190511810",
+        "direct_dependencies": {
+          "api-ms-win-crt-convert-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-environment-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-heap-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-math-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-runtime-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-stdio-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-string-l1-1-0.dll": "windows-system",
+          "cublas64_13.dll": "pinned-toolkit",
+          "cublaslt64_13.dll": "pinned-toolkit",
+          "ggml-base.dll": "built-output",
+          "kernel32.dll": "windows-system",
+          "msvcp140.dll": "windows-system",
+          "vcruntime140.dll": "windows-system",
+          "vcruntime140_1.dll": "windows-system"
+        }
+      },
+      "ggml.dll": {
+        "bytes": 61440,
+        "sha256": "bfed2d5e4e85b3a212424dba91e6dbf4ecfbdff00dfee09ce028b4bd8d5fc213",
+        "direct_dependencies": {
+          "api-ms-win-crt-environment-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-heap-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-locale-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-runtime-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-string-l1-1-0.dll": "windows-system",
+          "ggml-base.dll": "built-output",
+          "ggml-cpu.dll": "built-output",
+          "ggml-cuda.dll": "built-output",
+          "kernel32.dll": "windows-system",
+          "msvcp140.dll": "windows-system",
+          "vcruntime140.dll": "windows-system",
+          "vcruntime140_1.dll": "windows-system"
+        }
+      },
+      "llama-common.dll": {
+        "bytes": 9759744,
+        "sha256": "355521e26573d81e10518274231f52bd236cd41b4c16e23543ed04e7f9b89141",
+        "direct_dependencies": {
+          "api-ms-win-crt-convert-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-environment-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-filesystem-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-heap-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-locale-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-math-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-runtime-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-stdio-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-string-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-time-l1-1-0.dll": "windows-system",
+          "ggml-base.dll": "built-output",
+          "ggml.dll": "built-output",
+          "kernel32.dll": "windows-system",
+          "llama.dll": "built-output",
+          "msvcp140.dll": "windows-system",
+          "vcruntime140.dll": "windows-system",
+          "vcruntime140_1.dll": "windows-system",
+          "ws2_32.dll": "windows-system"
+        }
+      },
+      "llama-server-impl.dll": {
+        "bytes": 4449280,
+        "sha256": "cf767bd130ab26ff8d0a857f0615d97064f6053c198f0bfab2fbcea5d8a16b47",
+        "direct_dependencies": {
+          "api-ms-win-crt-convert-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-environment-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-filesystem-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-heap-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-locale-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-math-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-runtime-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-stdio-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-string-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-time-l1-1-0.dll": "windows-system",
+          "ggml-base.dll": "built-output",
+          "ggml.dll": "built-output",
+          "kernel32.dll": "windows-system",
+          "llama-common.dll": "built-output",
+          "llama.dll": "built-output",
+          "msvcp140.dll": "windows-system",
+          "mtmd.dll": "built-output",
+          "vcruntime140.dll": "windows-system",
+          "vcruntime140_1.dll": "windows-system",
+          "ws2_32.dll": "windows-system"
+        }
+      },
+      "llama-server.exe": {
+        "bytes": 10240,
+        "sha256": "76ca96fcd905f01f1e980031d7fc326daaf230c31e2e7e4d00e0d86a5c9a84cf",
+        "direct_dependencies": {
+          "api-ms-win-crt-heap-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-locale-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-math-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-runtime-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-stdio-l1-1-0.dll": "windows-system",
+          "kernel32.dll": "windows-system",
+          "llama-server-impl.dll": "built-output",
+          "vcruntime140.dll": "windows-system"
+        }
+      },
+      "llama.dll": {
+        "bytes": 3576832,
+        "sha256": "dc7a5feca6f354edd5df79e6ca467e85ebc9d527cbb39bd1db0fd8c17c5fa325",
+        "direct_dependencies": {
+          "api-ms-win-crt-convert-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-environment-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-filesystem-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-heap-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-locale-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-math-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-runtime-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-stdio-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-string-l1-1-0.dll": "windows-system",
+          "ggml-base.dll": "built-output",
+          "ggml.dll": "built-output",
+          "kernel32.dll": "windows-system",
+          "msvcp140.dll": "windows-system",
+          "vcruntime140.dll": "windows-system",
+          "vcruntime140_1.dll": "windows-system"
+        }
+      },
+      "mtmd.dll": {
+        "bytes": 3909632,
+        "sha256": "72ccc06275a06670811ff97cb7c9d490359dfce93d5e1e4fea7cd821b2577dfe",
+        "direct_dependencies": {
+          "api-ms-win-crt-convert-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-environment-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-filesystem-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-heap-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-math-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-runtime-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-stdio-l1-1-0.dll": "windows-system",
+          "api-ms-win-crt-string-l1-1-0.dll": "windows-system",
+          "ggml-base.dll": "built-output",
+          "ggml.dll": "built-output",
+          "kernel32.dll": "windows-system",
+          "llama.dll": "built-output",
+          "msvcp140.dll": "windows-system",
+          "vcruntime140.dll": "windows-system",
+          "vcruntime140_1.dll": "windows-system"
+        }
+      }
+    },
+    "direct_cuda_import_in_native_loader": true,
+    "native_launcher_executed": false,
+    "ninja_postbuild_dry_run_note": "The unconditional UI provision target appeared dirty in the dry run; link completion and the current binaries were verified independently.",
+    "matched_definition_sha256": {
+      "build.ninja": "bd298799a1320e6b3db8ce10eee6a54bff8b50d5f294d622aa12cdd4bd767cb7",
+      "compile_commands.json": "a1fbf9a2e4fe347b1bf87edae3e1df4d25817a572cce543ac95ae21e309d771f",
+      "CMakeCache.txt": "06f66f749b18c6b5c94e56f89e8c281e3a4f7cd2cdb1acaaad21780613508b9d"
+    },
+    "compiler_elapsed_seconds": 964.13,
+    "ram_minimum_bytes": 3050848256,
+    "disk_minimum_free_bytes": 5824163840,
+    "job_sha256": "e1d40910340fb4def339d3125165fd03d3ad128a733695129a7974cb351cddd6",
+    "result_sha256": "99e7964423a5cd54593fd825424c7fc0c35ae57fc69773d8e705e1692306e25f",
+    "compiler_log_sha256": "f97fa2fcf8a8e8332c073ebbb30b51f11d7b67bbc795b19d29f63d8984766de7",
+    "generated_build_info_sha256": "7db553d4259ce12b8411ea775fa6df80b36be4e19f6494ac1fc10c710846e85d"
+  },
+  "canvas_authored": {
+    "browser_version": "159.0.8154.6",
+    "physical_cgroup_memory_bytes": 536870912,
+    "cgroup_task_ceiling": 128,
+    "earlier_inherited_uid_tasks": 128,
+    "selected_inherited_uid_tasks": 192,
+    "actual_scope": "Ubuntu 26.04 WSL2 with Linux bubblewrap and Chromium sandbox",
+    "runner_sha256": "ae2f733ebd7a1d6abe2e1a40bc8b37969aa8d9093072fde29264b472cb8e83cd",
+    "trials": {
+      "a": {
+        "cases": {
+          "initial": {
+            "browser_observations": null,
+            "capture_sha256": "93e5b0dcaf5dcf595244e652efef3685248058016fd60768950ba02b56c55848",
+            "task_creation_error_observed": false
+          }
+        },
+        "result_sha256": "93a4270d8dfd8414ac4a015661cae168d2627d3a10b929e81e11f06f85942ad6",
+        "memory_peak_bytes": 340692992,
+        "scope_tasks_peak": null,
+        "scope_task_limit_events": null,
+        "verified_expected_outcomes": false
+      },
+      "b": {
+        "cases": {
+          "initial": {
+            "browser_observations": null,
+            "capture_sha256": "adafba5a99846bf7e0320501e73148b7c5508af74c90fb34bba62cdd1456247f",
+            "task_creation_error_observed": true
+          }
+        },
+        "result_sha256": "cf13ecd8a9e27526b8be563b5d1f74968c79ea0ad813284f1c56156898641ab6",
+        "memory_peak_bytes": 341082112,
+        "scope_tasks_peak": null,
+        "scope_task_limit_events": null,
+        "verified_expected_outcomes": false
+      },
+      "c": {
+        "cases": {
+          "initial": {
+            "browser_observations": null,
+            "capture_sha256": "07a17625c1b21741ef10cce5f78404548229593447fc3a511da74c8a9c9a6ef7",
+            "task_creation_error_observed": true
+          }
+        },
+        "result_sha256": "ff8aed4f06793f7358465250ad1ec9a84391f1d3d18b734ce27a4a3d385ea643",
+        "memory_peak_bytes": 339173376,
+        "scope_tasks_peak": 86,
+        "scope_task_limit_events": "max 0\n",
+        "verified_expected_outcomes": false
+      },
+      "d": {
+        "cases": {
+          "initial": {
+            "browser_observations": {
+              "browser_version": "159.0.8154.6",
+              "checks": {
+                "tab_order": true,
+                "north_south": true,
+                "boundary": true,
+                "wall": true,
+                "current_key": true,
+                "retired_key": true,
+                "focus_gate": true,
+                "win": true,
+                "key_reset": true,
+                "button_reset": true
+              },
+              "manifest_sha256": "edbbca294018b5b50c24904ffdd3fbe11c3e90558b45e9d17a78244e311e0f15"
+            },
+            "capture_sha256": "9845fec7bcc03294e5052550a70dd379d29927b87dfe3519020fe989d2bcea62",
+            "task_creation_error_observed": false
+          },
+          "changed-rule": {
+            "browser_observations": {
+              "browser_version": "159.0.8154.6",
+              "checks": {
+                "tab_order": true,
+                "north_south": true,
+                "boundary": true,
+                "wall": true,
+                "current_key": true,
+                "retired_key": true,
+                "focus_gate": true,
+                "win": true,
+                "key_reset": true,
+                "button_reset": true
+              },
+              "manifest_sha256": "48f6e03fdbd7400746debf678938eac7c3a8490164b9d761a9ce2be44cf4777e"
+            },
+            "capture_sha256": "36c8b24f986c11f8b5d30f22e32ed3974c51cbee9ba00e9622e8f4badb16dca2",
+            "task_creation_error_observed": false
+          },
+          "authored-stale-rule": {
+            "browser_observations": {
+              "browser_version": "159.0.8154.6",
+              "checks": {
+                "tab_order": true,
+                "north_south": true,
+                "boundary": true,
+                "wall": false,
+                "current_key": false,
+                "retired_key": false,
+                "focus_gate": true,
+                "win": false,
+                "key_reset": true,
+                "button_reset": true
+              },
+              "manifest_sha256": "32ad195a6f067efe539bed3fb2a93c6f8209746686aeef0e989d00273adb8dc3"
+            },
+            "capture_sha256": "c42901339c336e82abe887860a1d5fb674cc38a166685bb59578e98458cd22b4",
+            "task_creation_error_observed": false
+          }
+        },
+        "result_sha256": "c8733ba0a44a1da75c3bcde7dd87516bc9b4f7cad2f22dc1ff223ac37abc1eaa",
+        "memory_peak_bytes": 452759552,
+        "scope_tasks_peak": 99,
+        "scope_task_limit_events": "max 0\n",
+        "verified_expected_outcomes": true
+      }
+    },
+    "model_quality_scores_added": 0
+  },
+  "next_model_started": false
+}

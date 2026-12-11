@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · complete the stock CUDA build and prove the isolated Canvas grader.** Monitored the same Ninja scope through successful link, checked the full static import graph, and then ran the authored browser controls serially. Confirmed the process-limit correction preserved the browser namespace and memory ceiling. Saved-model editor and Tandem inference results remain pending. [Compiler and browser evidence](../reports/2026-12-11-tandem-stock-complete-and-canvas-linux-controls.json)
+
 **11 December · stage the exact Linux browser components while the stock compile advances.** Verified Playwright 1.65.3 and Chromium 159.0.8154.6 against their publisher artifacts, resolved the private Ubuntu library path, and reproduced the pinned versions inside the real grader namespace. Preserve the first probe's mount-path error and the successful correction. Actual browser behaviors and the native model wait for renewed admission. [Runtime and stock checkpoint](../reports/2026-12-11-canvas-portable-linux-runtime-and-stock-resume.json)
 
 **11 December · advance the Canvas grading path while native profiles wait for RAM.** Linked the saved editor bytes, frozen rule revision and browser oracle, tested both authored packets and verified the actual Linux namespace boundary. The Windows path rejects grading. Qualify the Linux browser with the authored controls before scoring model edits. [Prep and namespace report](../reports/2026-12-11-canvas-browser-grade-preparation.json)
