@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-11",
+  "model": "Recursive Flint 1.1 intact UD-IQ2_XXS",
+  "scope": "First completed SQL case from the frozen three-case compact Flint cohort",
+  "profile": {
+    "context_tokens": 4096,
+    "kv": "CPU f16",
+    "working_set_ceiling_gib": 3.5,
+    "reasoning_budget_tokens": 128,
+    "deadline_seconds": 1200,
+    "max_output_tokens": 2048
+  },
+  "available_ram_before_loading_gib": [
+    9.281463623046875,
+    9.22323989868164
+  ],
+  "exact_answer": {
+    "case_sha256": "64ecbedf603cf142230e67ab8d4ee3e2c92a9daa11851a7a8114c325dbae8b64",
+    "stream_sha256": "5905093004be641364752f17c6df216b6d76c65a158cb4db826d298ada3dc534",
+    "request_sha256": "107ffce030047675736346706c7ff8bc491d118077ac3f2dc64506e4a91f93cf",
+    "response_sha256": "de4ac94839f8209ac51d43c93480ffce148b727ed2aedd04e640f8b48c0ac243",
+    "frozen_prompt_sha256": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+    "source_sha256": "4131df14c08047de09ad40c2c65dbd72398a2f5a27bc9a4d7600a54fecc16570",
+    "selection": {
+      "kind": "whole-answer"
+    },
+    "case": {
+      "task": "sql_islands",
+      "status": "complete",
+      "finish_reason": "stop",
+      "request_sha256": "107ffce030047675736346706c7ff8bc491d118077ac3f2dc64506e4a91f93cf",
+      "response_sha256": "de4ac94839f8209ac51d43c93480ffce148b727ed2aedd04e640f8b48c0ac243",
+      "usage": {
+        "completion_tokens": 442,
+        "prompt_tokens": 109,
+        "total_tokens": 551,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 109,
+        "prompt_ms": 11984.638,
+        "prompt_per_token_ms": 109.95080733944955,
+        "prompt_per_second": 9.094976418979028,
+        "predicted_n": 442,
+        "predicted_ms": 65610.217,
+        "predicted_per_token_ms": 148.77600226757372,
+        "predicted_per_second": 6.721514120277943
+      },
+      "wire": {
+        "wall_seconds": 77.65600000000268,
+        "finish_reason": "stop",
+        "first_event_seconds": 12.047000000005937,
+        "first_content_seconds": 31.937000000005355,
+        "error": null
+      },
+      "input_tokens": 109,
+      "worker_error": null,
+      "behavior_grade": null
+    }
+  },
+  "manual_source_review": {
+    "source_only_format_pass": true,
+    "finding": "Grouping by nullable island start groups separated continuation rows together. The running prior maximum alone does not attach each continuation row to its island.",
+    "deduced_counterexample_one_resource": {
+      "input": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          3
+        ],
+        [
+          10,
+          12
+        ]
+      ],
+      "deduced_from_query": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          10,
+          11
+        ]
+      ]
+    },
+    "execution": "Awaiting isolated execution of the original whole answer."
+  },
+  "grading": {
+    "frozen_expected_check_count": 20,
+    "behavior_grade": null,
+    "observer_claim_sha256": "5431e528f4bd0a7ec3358bfca5a15b8edbc7095c40a86021a0a553482e4cee34",
+    "current_order": [
+      "Flint cohorts",
+      "already queued isolated SQL runs",
+      "DeepSeek replay",
+      "Tandem build disposition",
+      "Flint isolated SQL"
+    ]
+  }
+}
