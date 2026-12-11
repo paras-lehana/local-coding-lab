@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**11 December · qualify the Tandem comparison toolchain.** Compiled and linked an SM86 CUDA witness using the local CUDA 13.5.37 and MSVC 19.50 toolchain, then staged both exact pinned source archives. Full builds, GPU execution and comparative timings are open. [Compile and source archive evidence](../reports/2026-12-11-tandem-win-sm86-toolchain-and-source-budget.json)
+
+**11 December · installed DeepSeek-R1-Distill-Qwen-32B IQ2_XXS.** Verified the exact retired Qwen3-32B donor, its restore route and the complete DeepSeek SHA-256. Five samples fell below the 6.125 GiB native gate, so the registered first trial stayed pending. [Transfer and admission](../reports/2026-12-11-r1-distill32-exact-download-and-capacity-deferral.json)
+
 **11 December · adopt the verified second ledger append.** The current configuration ledger holds **1,464 attempts across 1,610 configurations**. The last Coder file scope remains open at present RAM. The next R1 startup and exact disk restore route have independent read-only preflight, with no released model. [Canonical coverage](experiment-matrix.md)
 
 **11 December · close the file-only q8 admission and release ledger rendering.** The compact Coder scope ended at **3.447 GiB** available against **5.625 GiB**. No file question was sent. The verified two-row ledger worker produced its preview after the exact terminal. [File capacity outcome](../reports/2026-12-11-coder32-ws15-q8-six-files-capacity-deferred.json)

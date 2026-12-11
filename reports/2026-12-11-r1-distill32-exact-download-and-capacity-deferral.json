@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-11",
+  "checkpoint": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+  "status": "downloaded-and-hash-verified; native-capacity-deferred",
+  "installed": {
+    "filename": "DeepSeek-R1-Distill-Qwen-32B-IQ2_XXS.gguf",
+    "bytes": 9028249760,
+    "sha256": "8b0c65db4a9ecc9e07eb1cd524a32d4e9f8c2cd95cdc37f76c62e0999ea3e999",
+    "revision": "1dc8cf9ffa5dd333057ea1b09ccf4772d8726dec",
+    "url": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-32B-GGUF/resolve/1dc8cf9ffa5dd333057ea1b09ccf4772d8726dec/DeepSeek-R1-Distill-Qwen-32B-IQ2_XXS.gguf",
+    "relative_path": "r1-distill-qwen32-iq2-1dc8cf9/DeepSeek-R1-Distill-Qwen-32B-IQ2_XXS.gguf",
+    "full_sha256_verified": true
+  },
+  "exact_inactive_rotation": {
+    "artifact": {
+      "filename": "Qwen_Qwen3-32B-IQ2_XXS.gguf",
+      "bytes": 9019913536,
+      "sha256": "d4d1629104f8d73e39173a5c6c08646a8ba1aa4147071934ab82596adc1c3946",
+      "url": "https://huggingface.co/bartowski/Qwen_Qwen3-32B-GGUF/resolve/533fbb1ae5f2ce96c9171acc169e1f68f9352eca/Qwen_Qwen3-32B-IQ2_XXS.gguf",
+      "revision": "533fbb1ae5f2ce96c9171acc169e1f68f9352eca"
+    },
+    "relative_path": "qwen3-32b-iq2-533fbb1/Qwen_Qwen3-32B-IQ2_XXS.gguf",
+    "fresh_full_local_sha256_verified": true,
+    "pinned_restore_4k_sha256": "9138e86f9316d319a9466b5a34a2ed5e8d3e04872e8101dcb4ba331f2cfdc65f",
+    "allocated_bytes": 9019913536,
+    "model_files_rotated": 1,
+    "deployment_configurations_checked": 6,
+    "available_bytes_before": 6707122176,
+    "available_bytes_after": 15727034368,
+    "remaining_coverage_complete": false,
+    "review": "2026-12-11-qwen3-32b-m34-conditional-retirement-review.json"
+  },
+  "physical_disk": {
+    "free_after_bytes": 6698758144,
+    "reserved_disk_bytes": 5368709120
+  },
+  "native_admission": {
+    "profile": "CPU only, 2K, f16 RAM KV, one slot, 2 GiB working-set ceiling",
+    "required_ram_available_gib": 6.125,
+    "required_commit_available_gib": 12,
+    "samples": [
+      {
+        "time": 1796970414.1943643,
+        "ram_free_gib": 3.202045440673828,
+        "commit_available_gib": 20.433143615722656,
+        "vram_free_mib": 6037.0
+      },
+      {
+        "time": 1796970426.2820125,
+        "ram_free_gib": 3.3693580627441406,
+        "commit_available_gib": 20.540618896484375,
+        "vram_free_mib": 6022.0
+      },
+      {
+        "time": 1796970438.3497307,
+        "ram_free_gib": 3.311298370361328,
+        "commit_available_gib": 20.516799926757812,
+        "vram_free_mib": 6062.0
+      },
+      {
+        "time": 1796970450.4143887,
+        "ram_free_gib": 3.3207054138183594,
+        "commit_available_gib": 20.443584442138672,
+        "vram_free_mib": 6009.0
+      },
+      {
+        "time": 1796970462.4811325,
+        "ram_free_gib": 3.324920654296875,
+        "commit_available_gib": 20.421916961669922,
+        "vram_free_mib": 5971.0
+      }
+    ],
+    "native_review_artifacts_created": false,
+    "native_process_started": false,
+    "response_observed": false
+  },
+  "receipt_sha256": {
+    "controller": "5d4e2f4674a48a32d4cd7350657189547ef35a40d0124e3938b5bc3c0410ac33",
+    "download_intent": "7ca9f9878cdd72901a752f09b28308c9ec8aef37ef00860c151d0950dff175de",
+    "rotation": "13118a4467496c7560030da7bc69418d8ca66cbbebffdc5fa692e3126f5cd12e",
+    "transfer": "819425e2427d44214776f80497976cb974d879eeef24c5aa6114b5243782582d",
+    "native_admission": "78605fd62f71f7192f7d452ff9eb2e7707ee60f4a8ee8ee52d2355fcdb9cdd4d"
+  }
+}

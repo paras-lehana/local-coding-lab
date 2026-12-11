@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-11",
+  "scope": "Windows toolchain smoke and paired exact source archives before the Tandem and stock build",
+  "compiler_witness": {
+    "host_compiler": "MSVC x64 19.50.35725",
+    "cuda_nvcc": "13.5.37",
+    "arch": "sm_86",
+    "arguments": [
+      "--machine",
+      "64",
+      "-arch=sm_86",
+      "--cudart",
+      "static"
+    ],
+    "compile_and_link": "passed",
+    "witness_bytes": 136192,
+    "source_sha256": "fc28abe8f3cd7ff7a4ab9016e335e1b0e25d749a29a544352a3ef04ab8e131fa",
+    "witness_sha256": "267ba7beacac791f89bcb46144a68adf141f18dd58a02f216d986ea655e4673d",
+    "binary_executed": false,
+    "cuda_context_requested": false
+  },
+  "paired_sources": {
+    "upstream": {
+      "commit": "0a069810e605f3d5486bfea489164dba46647614",
+      "archive_url": "https://codeload.github.com/ggml-org/llama.cpp/tar.gz/0a069810e605f3d5486bfea489164dba46647614",
+      "archive_bytes": 40360618,
+      "archive_sha256_local": "908f5a4e1d2cef220c47d3e5721f9525d57c8c24f181582b70e245cf17bfdcdb",
+      "listed_regular_file_count": 4985,
+      "listed_regular_file_bytes": 202769484,
+      "archive_extracted": false
+    },
+    "tandem": {
+      "commit": "4220f7f5322e760306500abdfc9b26d0bab0a046",
+      "archive_url": "https://codeload.github.com/ewhacc/tandem.cpp/tar.gz/4220f7f5322e760306500abdfc9b26d0bab0a046",
+      "archive_bytes": 40856838,
+      "archive_sha256_local": "7e75941235076adcb14d52d5ee9bb69cffbfc6d5e88c0d79706d8408ee8d5edf",
+      "listed_regular_file_count": 5003,
+      "listed_regular_file_bytes": 204478508,
+      "archive_extracted": false
+    }
+  },
+  "disk_free_after_archives": 6617112576,
+  "full_runtime_build_attempted": false,
+  "native_model_run": false
+}
