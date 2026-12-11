@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-11",
+  "scope": "First actual Continue request of the renewed owned Qwen4 edit then changed-rule experiment.",
+  "admitted_available_gib": 8.41611099243164,
+  "owned_cpu_job": true,
+  "cpu_working_set_limit_gib": 2.0,
+  "ready_seconds": 6.562000000005355,
+  "effective_context": 8192,
+  "native_observed_first_input_tokens": 1399,
+  "output_cap": 1024,
+  "reasoning_budget": 512,
+  "allowed_tools": [
+    "edit_existing_file",
+    "read_file"
+  ],
+  "first_attachment_verification": {
+    "src/config_loader.py": {
+      "expected_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+      "method": "exact-user-attachment",
+      "exact": true
+    },
+    ".claude/CLAUDE.md": {
+      "expected_sha256": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+      "method": "exact-user-attachment",
+      "exact": true
+    },
+    ".github/instructions/v2/python.md": {
+      "expected_sha256": "7b4732b85c206d8e555ab329dd1f4b8b39fdaf5774c8126868739711dadf11f5",
+      "method": "exact-user-attachment",
+      "exact": true
+    },
+    "docs/config-contract.md": {
+      "expected_sha256": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235",
+      "method": "exact-user-attachment",
+      "exact": true
+    }
+  },
+  "exact_request_sha256": "e74e2d794ceba0b22a93e6aca9ec44cbe5bc2d18fdd43b8b51dd04fcf5f39619",
+  "editor_source_verification_sha256": "126017f92c0fc2c8e8099ad2f5bd1c59cf3eaf0df3d8713b3b3c9a311c3cc538",
+  "ready_sha256": "3178a764f115a07714ded32db8c8d13f3fc9659d837fcb674e7ee3a40b946233",
+  "admission_sha256": "ca9934a26ea9a40c96ea58a13894f614e1a7b48339eb31d51563c2d27cbda9d3",
+  "first_response_complete": false,
+  "saved_edit_observed": false,
+  "changed_rule_verified": false,
+  "handoff_preflight": "reports/2026-12-11-qwen4-editor-retry-after-r1-preflight.json"
+}

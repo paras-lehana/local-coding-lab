@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · capture Qwen4's initial request in the actual editor.** The 8K CPU profile cleared native admission at **8.42 GiB** available. Verified all four attached source digests on the exact Continue request and matched the native 1,399-token count. The saved edit and fresh-rule test remain active. The four DeepSeek deadline rows passed their metric and seal checks and await canonical adoption after the editor closes. [Qwen4 request evidence](../reports/2026-12-11-qwen4-editor-ws2-four-exact-sources-live.json)
+
 **11 December · close the DeepSeek stock and cap32 comparison.** Verified the native process exits, unchanged monitored events, equal startup arguments and identical renders. Two stock and two cap32 requests reached the 600-second deadline. The cap brought visible partial output and native traces recorded a reopened thinking block. The model's exact-literal grade remains unset. [Four native outcomes](../reports/2026-12-11-r1-distill32-paired-closed-literal-evidence.json)
 
 **11 December · measure passive memory recovery and admit the next workbench.** Available RAM rose from **7.47 to 9.50 GiB** across the capped DeepSeek exit in **1.61 s** without a desktop trim. The fresh Qwen4 Continue workbench opened after the guarded handoff. No new changed-rule score has been collected at this checkpoint. The zero-budget and transition-cue DeepSeek controls remain frozen. [RAM boundary](../reports/2026-12-11-r1-distill32-passive-ram-boundary-and-transition-controls.json)
