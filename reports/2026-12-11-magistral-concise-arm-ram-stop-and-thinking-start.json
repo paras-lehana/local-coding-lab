@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-11",
+  "model": "Magistral Small 1.2 24B 2509 UD-IQ2_XXS",
+  "arm": "concise",
+  "profile": {
+    "context_tokens": 4096,
+    "total_output_tokens": 2048,
+    "deadline_seconds_per_task": 1200,
+    "reasoning_budget_tokens": 128,
+    "kv": "CPU f16",
+    "resident_ceiling_gib": 3.5,
+    "load_min_ram_free_gib": 7.625,
+    "load_min_commit_available_gib": 12,
+    "stop_min_ram_free_gib": 3
+  },
+  "exact_closure": {
+    "receipt_sha256": "9b2ad260dca7af5a2cb24443eb6dbde43423136cb9846ddb1ab5ba168f4961b0",
+    "event_history_sha256": "80aabce303b73734012c6c10e7a2c5d64015ad3eccc4194341d689c7cb586fae"
+  },
+  "scope_result_sha256": "c936dc2525b959c2700539c9ecf3930163c84ba11dbaab35ed46c38347c9c723",
+  "previous_sql_source_review_sha256": "5c362f76a7e53250287319b413a42f210748377cd491f5cf2c11cefc53c94012",
+  "previous_python_deadline_sha256": "f63cdcb0d6071b6849962b9064d2da99b17b5e12e3301502285a1663d729ddd5",
+  "typescript": {
+    "case": {
+      "task": "ts_validation",
+      "status": "infrastructure_error",
+      "finish_reason": null,
+      "request_sha256": "52b26f6123003abac24470727404d803273aaa00703038bbf0aaf4205b45c4b7",
+      "response_sha256": null,
+      "usage": null,
+      "native_timing": null,
+      "wire": null,
+      "input_tokens": 199,
+      "worker_error": "worker_exit_1",
+      "behavior_grade": null
+    },
+    "case_sha256": "efdc55e34ab4313e1a235ab95024a80d1c553eadfcc857e864279a4904c57e2c",
+    "stream_sha256": "2fb00c4ad9b963a04e2eee6dcb6855b24068680c72d202d7695dc95b32b0fc86",
+    "visible_sha256": "4f47386d49df8adfc0e78f894c4eac0faa8d3774f783cf96bbe593b1ba71dcd6",
+    "visible_characters": 893,
+    "first_visible_seconds": 47.70299999999406,
+    "last_event_seconds": 891.5939999999973,
+    "native_last_generated_tokens": 244,
+    "native_last_decode_tok_per_second": 0.29,
+    "guard_snapshot_before": {
+      "time": 1797010045.7425,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 3.0255699157714844,
+      "commit_limit_gib": 93.73804473876953,
+      "commit_available_gib": 22.66408920288086,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6065.0,
+      "gpu_c": 46.56,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47",
+      "process_working_set_gib": 3.4999122619628906,
+      "process_private_gib": 0.8128471374511719,
+      "process_page_fault_count": 1141434015,
+      "process_peak_working_set_gib": 3.500110626220703
+    },
+    "guard_snapshot_at_stop": {
+      "time": 1797010046.9372547,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 2.985443115234375,
+      "commit_limit_gib": 93.73804473876953,
+      "commit_available_gib": 22.519515991210938,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6053.0,
+      "gpu_c": 46.47,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47",
+      "process_working_set_gib": 3.4999122619628906,
+      "process_private_gib": 0.8128471374511719,
+      "process_page_fault_count": 1141874620,
+      "process_peak_working_set_gib": 3.500110626220703
+    },
+    "guard_stop_utc": "2026-12-11T17:27:26.937255+00:00",
+    "behavior_grade": null
+  },
+  "passive_exit": {
+    "receipt_sha256": "91fe1f5e4737cf9a9fe50aca350506fad94485ec3de232c59ba4d8a1866ac8fc",
+    "before_available_ram_bytes": 3209056256,
+    "after_available_ram_bytes": 7126077440,
+    "available_ram_delta_bytes": 3917021184,
+    "seconds_between_samples": 2.0309999999881256,
+    "other_llama_instances_after": 0,
+    "intervention": false,
+    "host_activity_uncontrolled": true
+  },
+  "matching_concise_thinking_arm": {
+    "admission_sha256": "65f41509edc031ac31c1fa50f574a341033a44b5284149b2d87efc0044f75b77",
+    "original_sql_tokens": 119,
+    "new_sql_tokens": 133,
+    "request_sha256": "5dd75bef7bcad69c44c32deb4344f66517d52dc48efa94f2ae98a0151149dcd6",
+    "render": {
+      "template_sha256": "742a95a10d2d086a015dffbc95e0aa39cbaa5b0c6d0e814e171ccc16779d3a64",
+      "tokens": 133
+    },
+    "only_wire_change": "system message",
+    "identical_launch_arguments": true,
+    "next_frozen_sql_started": true,
+    "next_arm_outcome_at_review": null
+  }
+}

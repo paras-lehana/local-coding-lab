@@ -5908,3 +5908,7 @@ nativeON outputs and actual VS Code coding remain pending. No permission questio
 2026-12-11 22:43 IST continuation. Preserved Magistral's exact 20-minute Python cutoff and verified the next TypeScript request reached native inference. The incomplete Python result has no grade.
 
 2026-12-11 22:51 IST continuation. Verified the stock Qwen4 profile at both context sizes, the labeled-address parser and the matched synthetic transport controls. Registered the live stock/trace queue after the compiler. No live cache-page counts or new quality grades yet.
+
+2026-12-11 23:04 IST continuation. Collected seven live read-only Windows paging and E: volume samples inside Magistral's exact TypeScript request. No cache or app changes.
+
+2026-12-11 23:06 IST continuation. Verified the Magistral TypeScript RAM stop, clean closure and passive RAM gain. The matched explicit-thinking arm started the original SQLite question after fresh admission. Partial TypeScript has no score.

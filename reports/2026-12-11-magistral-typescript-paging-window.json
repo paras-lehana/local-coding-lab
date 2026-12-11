@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-11",
+  "model": "Magistral Small 1.2 24B 2509 UD-IQ2_XXS",
+  "arm": "concise",
+  "profile": {
+    "context_tokens": 4096,
+    "total_output_tokens": 2048,
+    "deadline_seconds_per_task": 1200,
+    "reasoning_budget_tokens": 128,
+    "kv": "CPU f16",
+    "resident_ceiling_gib": 3.5,
+    "load_min_ram_free_gib": 7.625,
+    "load_min_commit_available_gib": 12,
+    "stop_min_ram_free_gib": 3
+  },
+  "input": "Exact frozen TypeScript validation, 199 rendered tokens",
+  "native_command_sha256": "4793b1aca2e26775e6938ef4664e175724ea58e9ba16b1e826c219db9b3e6c64",
+  "typescript_source_receipt_sha256": "f63cdcb0d6071b6849962b9064d2da99b17b5e12e3301502285a1663d729ddd5",
+  "inactive_adjacent_scope_touched": false,
+  "available_ram_trimmed": false,
+  "process_and_volume_sample_sha256": "88bd15dcc486ca6eb53d1f65d971c94009e058574572e40ff3e78389094455d8",
+  "samples_are_within_request_age_seconds": [
+    601.387281,
+    604.7367,
+    608.025706,
+    611.379945,
+    614.701621,
+    618.131727,
+    621.457595
+  ],
+  "sample_duration_seconds": 24.167075999999998,
+  "median_standby_share_percent": 99.14199203999009,
+  "summaries": {
+    "process_faults_per_second": {
+      "min": 364522,
+      "median": 443747,
+      "max": 525375
+    },
+    "process_private_resident_bytes": {
+      "min": 58355712,
+      "median": 85389312,
+      "max": 122884096
+    },
+    "process_accounted_io_read_bytes_per_second": {
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "windows_page_reads_per_second": {
+      "min": 19,
+      "median": 65,
+      "max": 3118
+    },
+    "windows_pages_input_per_second": {
+      "min": 19,
+      "median": 264,
+      "max": 211480
+    },
+    "windows_transition_faults_per_second": {
+      "min": 424950,
+      "median": 492839,
+      "max": 576088
+    },
+    "volume_read_bytes_per_second": {
+      "min": 0,
+      "median": 250160,
+      "max": 289744
+    },
+    "volume_write_bytes_per_second": {
+      "min": 0,
+      "median": 47471,
+      "max": 390875
+    },
+    "windows_available_bytes": {
+      "min": 4181413888,
+      "median": 4239724544,
+      "max": 4374319104
+    },
+    "windows_standby_bytes": {
+      "min": 4137922560,
+      "median": 4237234176,
+      "max": 4308430848
+    }
+  },
+  "samples": [
+    {
+      "timestamp_utc": "2026-12-11T17:22:32.4746843Z",
+      "elapsed_seconds": 3.768652,
+      "process_faults_per_second": 364522,
+      "process_working_set_bytes": 3758112768,
+      "process_private_resident_bytes": 74874880,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_available_bytes": 4183482368,
+      "windows_standby_bytes": 4137922560,
+      "windows_transition_faults_per_second": 492839,
+      "windows_page_reads_per_second": 61,
+      "windows_pages_input_per_second": 61,
+      "volume_read_bytes_per_second": 250160,
+      "volume_reads_per_second": 3,
+      "volume_write_bytes_per_second": 390875
+    },
+    {
+      "timestamp_utc": "2026-12-11T17:22:35.8241036Z",
+      "elapsed_seconds": 7.113636499999999,
+      "process_faults_per_second": 459237,
+      "process_working_set_bytes": 3757920256,
+      "process_private_resident_bytes": 122884096,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_available_bytes": 4206661632,
+      "windows_standby_bytes": 4178120704,
+      "windows_transition_faults_per_second": 544391,
+      "windows_page_reads_per_second": 45,
+      "windows_pages_input_per_second": 45,
+      "volume_read_bytes_per_second": 253182,
+      "volume_reads_per_second": 3,
+      "volume_write_bytes_per_second": 47471
+    },
+    {
+      "timestamp_utc": "2026-12-11T17:22:39.1131094Z",
+      "elapsed_seconds": 10.402650999999999,
+      "process_faults_per_second": 525375,
+      "process_working_set_bytes": 3758112768,
+      "process_private_resident_bytes": 106766336,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_available_bytes": 4181413888,
+      "windows_standby_bytes": 4145537024,
+      "windows_transition_faults_per_second": 557051,
+      "windows_page_reads_per_second": 122,
+      "windows_pages_input_per_second": 1970,
+      "volume_read_bytes_per_second": 0,
+      "volume_reads_per_second": 0,
+      "volume_write_bytes_per_second": 0
+    },
+    {
+      "timestamp_utc": "2026-12-11T17:22:42.4673483Z",
+      "elapsed_seconds": 13.756666899999999,
+      "process_faults_per_second": 368056,
+      "process_working_set_bytes": 3758112768,
+      "process_private_resident_bytes": 85389312,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_available_bytes": 4239724544,
+      "windows_standby_bytes": 4237234176,
+      "windows_transition_faults_per_second": 576088,
+      "windows_page_reads_per_second": 3118,
+      "windows_pages_input_per_second": 211480,
+      "volume_read_bytes_per_second": 289744,
+      "volume_reads_per_second": 11,
+      "volume_write_bytes_per_second": 305841
+    },
+    {
+      "timestamp_utc": "2026-12-11T17:22:45.7890245Z",
+      "elapsed_seconds": 17.0785721,
+      "process_faults_per_second": 449802,
+      "process_working_set_bytes": 3758100480,
+      "process_private_resident_bytes": 95911936,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_available_bytes": 4374319104,
+      "windows_standby_bytes": 4308430848,
+      "windows_transition_faults_per_second": 462595,
+      "windows_page_reads_per_second": 122,
+      "windows_pages_input_per_second": 301,
+      "volume_read_bytes_per_second": 257912,
+      "volume_reads_per_second": 3,
+      "volume_write_bytes_per_second": 0
+    },
+    {
+      "timestamp_utc": "2026-12-11T17:22:49.2191301Z",
+      "elapsed_seconds": 20.5085341,
+      "process_faults_per_second": 378534,
+      "process_working_set_bytes": 3757809664,
+      "process_private_resident_bytes": 69574656,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_available_bytes": 4321550336,
+      "windows_standby_bytes": 4277141504,
+      "windows_transition_faults_per_second": 466448,
+      "windows_page_reads_per_second": 65,
+      "windows_pages_input_per_second": 264,
+      "volume_read_bytes_per_second": 0,
+      "volume_reads_per_second": 0,
+      "volume_write_bytes_per_second": 0
+    },
+    {
+      "timestamp_utc": "2026-12-11T17:22:52.5449989Z",
+      "elapsed_seconds": 23.8345915,
+      "process_faults_per_second": 443747,
+      "process_working_set_bytes": 3758010368,
+      "process_private_resident_bytes": 58355712,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_available_bytes": 4282052608,
+      "windows_standby_bytes": 4258004992,
+      "windows_transition_faults_per_second": 424950,
+      "windows_page_reads_per_second": 19,
+      "windows_pages_input_per_second": 19,
+      "volume_read_bytes_per_second": 0,
+      "volume_reads_per_second": 0,
+      "volume_write_bytes_per_second": 289042
+    }
+  ],
+  "limits": "Process page-fault counts include in-memory transitions. Windows page and transition counters and E: traffic are host-wide. The shared window cannot assign host reads or prove a causal throughput difference. This contains no TypeScript outcome."
+}
