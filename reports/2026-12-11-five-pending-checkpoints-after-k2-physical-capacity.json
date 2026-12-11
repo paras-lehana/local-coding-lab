@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-11",
+  "observed_utc": "2026-12-11T02:28:34.719781+00:00",
+  "scope": "Read-only refresh of the five unevaluated identities and two remaining exact E-resident handoff candidates.",
+  "older_arithmetic_sha256": "8ea7a425bed1f6d69ee4700fb1657dc7cd64eeac0319edc6132424d1ac5240e6",
+  "e_available_bytes": 9289527296,
+  "pagefile_volumes": [
+    "C:"
+  ],
+  "sources": {
+    "devstral-iq2": {
+      "present": true,
+      "reclaimable_bytes_if_later_verified": 6750911712,
+      "relative_path": "devstral-small2507-iq2-8d0c7eb/Devstral-Small-2507-UD-IQ2_XXS.gguf",
+      "deployment_configs_checked": 6,
+      "last_verified_recovery": {
+        "filename": "Devstral-Small-2507-UD-IQ2_XXS.gguf",
+        "bytes": 6750911712,
+        "sha256": "fa7c910d8ba1b60560c4ec10a05e9495f733236b374c945e049ad3da77755bc0",
+        "url": "https://huggingface.co/unsloth/Devstral-Small-2507-GGUF/resolve/8d0c7eb7bf0142cc3b94c88450eddcc7720e4488/Devstral-Small-2507-UD-IQ2_XXS.gguf",
+        "revision": "8d0c7eb7bf0142cc3b94c88450eddcc7720e4488"
+      },
+      "prior_receipt_sha256": "2b73452466777abfb03177e44ee0d20585abd36513b5e163ee60d612948a2e0a",
+      "full_hash_recheck_pending": true
+    },
+    "qwen3-14b-iq3": {
+      "present": false,
+      "reclaimable_bytes_if_later_verified": 0,
+      "relative_path": "qwen3-14b-iq3_xxs-bd080f7/Qwen_Qwen3-14B-IQ3_XXS.gguf"
+    },
+    "granite-h-small-iq2": {
+      "present": false,
+      "reclaimable_bytes_if_later_verified": 0,
+      "relative_path": "granite4-h-small-iq2-03d2ac5/ibm-granite_granite-4.0-h-small-IQ2_XXS.gguf"
+    },
+    "qwen3-32b-iq2": {
+      "present": true,
+      "reclaimable_bytes_if_later_verified": 9019913536,
+      "relative_path": "qwen3-32b-iq2-533fbb1/Qwen_Qwen3-32B-IQ2_XXS.gguf",
+      "deployment_configs_checked": 6,
+      "last_verified_recovery": {
+        "filename": "Qwen_Qwen3-32B-IQ2_XXS.gguf",
+        "bytes": 9019913536,
+        "sha256": "d4d1629104f8d73e39173a5c6c08646a8ba1aa4147071934ab82596adc1c3946",
+        "url": "https://huggingface.co/bartowski/Qwen_Qwen3-32B-GGUF/resolve/533fbb1ae5f2ce96c9171acc169e1f68f9352eca/Qwen_Qwen3-32B-IQ2_XXS.gguf",
+        "revision": "533fbb1ae5f2ce96c9171acc169e1f68f9352eca"
+      },
+      "prior_receipt_sha256": "0968a3af0117a7600096eeb5c6d8ad3aca6577b446bddd949be4eb12591c1628",
+      "full_hash_recheck_pending": true
+    }
+  },
+  "targets": {
+    "M37": {
+      "checkpoint": "Qwen/Qwen2.5-Coder-32B-Instruct",
+      "weight_bytes": 9028250592,
+      "scenarios": [
+        {
+          "conditional_weights": [],
+          "projected_free_before_transfer_bytes": 9289527296,
+          "standard_margin_after_transfer_bytes": -13160496096,
+          "hypothetical_five_gib_margin_bytes": -5107432416
+        },
+        {
+          "conditional_weights": [
+            "devstral-iq2"
+          ],
+          "projected_free_before_transfer_bytes": 16040439008,
+          "standard_margin_after_transfer_bytes": -6409584384,
+          "hypothetical_five_gib_margin_bytes": 1643479296
+        },
+        {
+          "conditional_weights": [
+            "qwen3-32b-iq2"
+          ],
+          "projected_free_before_transfer_bytes": 18309440832,
+          "standard_margin_after_transfer_bytes": -4140582560,
+          "hypothetical_five_gib_margin_bytes": 3912481120
+        },
+        {
+          "conditional_weights": [
+            "devstral-iq2",
+            "qwen3-32b-iq2"
+          ],
+          "projected_free_before_transfer_bytes": 25060352544,
+          "standard_margin_after_transfer_bytes": 2610329152,
+          "hypothetical_five_gib_margin_bytes": 10663392832
+        }
+      ]
+    },
+    "M42": {
+      "checkpoint": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+      "weight_bytes": 9028249760,
+      "scenarios": [
+        {
+          "conditional_weights": [],
+          "projected_free_before_transfer_bytes": 9289527296,
+          "standard_margin_after_transfer_bytes": -13160495264,
+          "hypothetical_five_gib_margin_bytes": -5107431584
+        },
+        {
+          "conditional_weights": [
+            "devstral-iq2"
+          ],
+          "projected_free_before_transfer_bytes": 16040439008,
+          "standard_margin_after_transfer_bytes": -6409583552,
+          "hypothetical_five_gib_margin_bytes": 1643480128
+        },
+        {
+          "conditional_weights": [
+            "qwen3-32b-iq2"
+          ],
+          "projected_free_before_transfer_bytes": 18309440832,
+          "standard_margin_after_transfer_bytes": -4140581728,
+          "hypothetical_five_gib_margin_bytes": 3912481952
+        },
+        {
+          "conditional_weights": [
+            "devstral-iq2",
+            "qwen3-32b-iq2"
+          ],
+          "projected_free_before_transfer_bytes": 25060352544,
+          "standard_margin_after_transfer_bytes": 2610329984,
+          "hypothetical_five_gib_margin_bytes": 10663393664
+        }
+      ]
+    },
+    "M43": {
+      "checkpoint": "openai/gpt-oss-20b",
+      "weight_bytes": 12109566624,
+      "scenarios": [
+        {
+          "conditional_weights": [],
+          "projected_free_before_transfer_bytes": 9289527296,
+          "standard_margin_after_transfer_bytes": -16241812128,
+          "hypothetical_five_gib_margin_bytes": -8188748448
+        },
+        {
+          "conditional_weights": [
+            "devstral-iq2"
+          ],
+          "projected_free_before_transfer_bytes": 16040439008,
+          "standard_margin_after_transfer_bytes": -9490900416,
+          "hypothetical_five_gib_margin_bytes": -1437836736
+        },
+        {
+          "conditional_weights": [
+            "qwen3-32b-iq2"
+          ],
+          "projected_free_before_transfer_bytes": 18309440832,
+          "standard_margin_after_transfer_bytes": -7221898592,
+          "hypothetical_five_gib_margin_bytes": 831165088
+        },
+        {
+          "conditional_weights": [
+            "devstral-iq2",
+            "qwen3-32b-iq2"
+          ],
+          "projected_free_before_transfer_bytes": 25060352544,
+          "standard_margin_after_transfer_bytes": -470986880,
+          "hypothetical_five_gib_margin_bytes": 7582076800
+        }
+      ]
+    },
+    "M22": {
+      "checkpoint": "sarvamai/sarvam-30b",
+      "weight_bytes": 19570785664,
+      "scenarios": [
+        {
+          "conditional_weights": [],
+          "projected_free_before_transfer_bytes": 9289527296,
+          "standard_margin_after_transfer_bytes": -23703031168,
+          "hypothetical_five_gib_margin_bytes": -15649967488
+        },
+        {
+          "conditional_weights": [
+            "devstral-iq2"
+          ],
+          "projected_free_before_transfer_bytes": 16040439008,
+          "standard_margin_after_transfer_bytes": -16952119456,
+          "hypothetical_five_gib_margin_bytes": -8899055776
+        },
+        {
+          "conditional_weights": [
+            "qwen3-32b-iq2"
+          ],
+          "projected_free_before_transfer_bytes": 18309440832,
+          "standard_margin_after_transfer_bytes": -14683117632,
+          "hypothetical_five_gib_margin_bytes": -6630053952
+        },
+        {
+          "conditional_weights": [
+            "devstral-iq2",
+            "qwen3-32b-iq2"
+          ],
+          "projected_free_before_transfer_bytes": 25060352544,
+          "standard_margin_after_transfer_bytes": -7932205920,
+          "hypothetical_five_gib_margin_bytes": 120857760
+        }
+      ]
+    },
+    "M21": {
+      "checkpoint": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+      "weight_bytes": 22018326528,
+      "scenarios": [
+        {
+          "conditional_weights": [],
+          "projected_free_before_transfer_bytes": 9289527296,
+          "standard_margin_after_transfer_bytes": -26150572032,
+          "hypothetical_five_gib_margin_bytes": -18097508352
+        },
+        {
+          "conditional_weights": [
+            "devstral-iq2"
+          ],
+          "projected_free_before_transfer_bytes": 16040439008,
+          "standard_margin_after_transfer_bytes": -19399660320,
+          "hypothetical_five_gib_margin_bytes": -11346596640
+        },
+        {
+          "conditional_weights": [
+            "qwen3-32b-iq2"
+          ],
+          "projected_free_before_transfer_bytes": 18309440832,
+          "standard_margin_after_transfer_bytes": -17130658496,
+          "hypothetical_five_gib_margin_bytes": -9077594816
+        },
+        {
+          "conditional_weights": [
+            "devstral-iq2",
+            "qwen3-32b-iq2"
+          ],
+          "projected_free_before_transfer_bytes": 25060352544,
+          "standard_margin_after_transfer_bytes": -10379746784,
+          "hypothetical_five_gib_margin_bytes": -2326683104
+        }
+      ]
+    }
+  },
+  "selected_for_next_review": "M37",
+  "selection_reason": "The developer-focused 32B worth comparing with the tested 14B requires less disk than the Harmony route. Its exact tool, inline and omitted-source template already passes offline render checks.",
+  "capacity_disposition": "No retirement or transfer. The 5 GiB column is arithmetic only. Any scoped reserve needs its own idle review and current artifact, deployment and restore verification. Preserve unfinished Qwen3-32B runs and record Devstral's remaining checklist before any authorized rotation."
+}

@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-11",
+  "model": "K2 Horizon MoVA 36B-A4B IQ2_XXS",
+  "scope": "Planned cold final-turn replay and CPU KV controls",
+  "source_request_sha256": "0f23e48587c51132e35a7ca381e8bec1842dbac0879a00561d0cb7f94f2a9531",
+  "closed_low_report_sha256": "c27fcb78e1d027643572c788e5299bb97f96cfcebf2cfb8929483f353f2ec0bf",
+  "previous_coding_preflight_sha256": "27dfed18784b41e76ce38153819718b3354a62393a081205204ca3cd56bca2ad",
+  "supplied_source_paths": [
+    ".claude/CLAUDE.md",
+    ".github/copilot-instructions.md",
+    "AGENTS.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md",
+    "docs/policies/runtime.md"
+  ],
+  "tool_choice_requests_preserve_all_nine_tool_returns": true,
+  "cache_prompt": false,
+  "cpu_slot_tokens": 4096,
+  "selected_effort": "low",
+  "reasoning_budget_tokens": 128,
+  "whole_request_seconds": 1200,
+  "output_tokens": 768,
+  "serial_order": [
+    "f16-off",
+    "f16-on",
+    "q8-on",
+    "q4-on"
+  ],
+  "profiles": {
+    "f16-off": {
+      "native_args_sha256": "ea058d9c794e52c89ba38f7bd620b0b6c6efd724a1c1dc6163949f05cfe83a24",
+      "flash_attention": "off",
+      "cpu_kv_type": "f16",
+      "estimated_cpu_kv_mib": 768,
+      "tool_choices": [
+        "auto",
+        "none"
+      ],
+      "resident_ceiling_gib": 3.5,
+      "floors": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "transfer_sha256": "1a13982c0991db5475289a33ba92e3144b0ced1a4703c40327ec6d64f985be3b",
+      "controller_sha256": "8b4ed57390b41d64e41d035fde8e9eac615b59a8ae0c6266ba4fd214b2ebf2b7"
+    },
+    "f16-on": {
+      "native_args_sha256": "0184272ff6949acf3c462b567bca94e7b4b19e0aec9a69d66b5f082af2f14a27",
+      "flash_attention": "on",
+      "cpu_kv_type": "f16",
+      "estimated_cpu_kv_mib": 768,
+      "tool_choices": [
+        "none"
+      ],
+      "resident_ceiling_gib": 3.5,
+      "floors": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "transfer_sha256": "1a13982c0991db5475289a33ba92e3144b0ced1a4703c40327ec6d64f985be3b",
+      "controller_sha256": "8b4ed57390b41d64e41d035fde8e9eac615b59a8ae0c6266ba4fd214b2ebf2b7"
+    },
+    "q8-on": {
+      "native_args_sha256": "7c63a34ccb26414838c3258f1e7da85f4fe2889ce50fb938314013d2cd64599e",
+      "flash_attention": "on",
+      "cpu_kv_type": "q8_0",
+      "estimated_cpu_kv_mib": 408,
+      "tool_choices": [
+        "none"
+      ],
+      "resident_ceiling_gib": 3.5,
+      "floors": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "transfer_sha256": "1a13982c0991db5475289a33ba92e3144b0ced1a4703c40327ec6d64f985be3b",
+      "controller_sha256": "8b4ed57390b41d64e41d035fde8e9eac615b59a8ae0c6266ba4fd214b2ebf2b7"
+    },
+    "q4-on": {
+      "native_args_sha256": "8ef9459eeb5e7a12828a990d86e1039933684d191c8c4f6633a1c965f01504e1",
+      "flash_attention": "on",
+      "cpu_kv_type": "q4_0",
+      "estimated_cpu_kv_mib": 216,
+      "tool_choices": [
+        "none"
+      ],
+      "resident_ceiling_gib": 3.5,
+      "floors": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "transfer_sha256": "1a13982c0991db5475289a33ba92e3144b0ced1a4703c40327ec6d64f985be3b",
+      "controller_sha256": "8b4ed57390b41d64e41d035fde8e9eac615b59a8ae0c6266ba4fd214b2ebf2b7"
+    }
+  }
+}
