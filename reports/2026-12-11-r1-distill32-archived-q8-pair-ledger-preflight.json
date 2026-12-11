@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-11",
+  "arms": {
+    "stock-q8": {
+      "report_sha256": "0fca3e4476a55b9a57d12483bd7cff8dbc53cb09fe9233af9485c545dd6515f5",
+      "report": "reports/2026-12-11-r1-distill32-archived-stock-q8-closed.json",
+      "input_tokens": 1454,
+      "native_call_groups": 0,
+      "archived_source_bodies": 6,
+      "cpu_kv_mib": 544.0,
+      "last_prefill_progress": {
+        "tokens_processed": 1440,
+        "seconds": 498.14
+      },
+      "request_status": "incomplete",
+      "error": "whole_prompt_deadline",
+      "activated_budget_count": 0,
+      "visible_characters": 407,
+      "first_visible_seconds": 507.23399999999674,
+      "grade": null,
+      "passive_ram_exit": {
+        "receipt_sha256": "979feb8dd59d9e7692ed7a337f9e9d72b132296968116fb5d8a3ddb2e55f8abc",
+        "last_available_before_bytes": 7456858112,
+        "first_available_after_bytes": 9680343040,
+        "observed_delta_bytes": 2223484928,
+        "seconds_between_samples": 2.0,
+        "last_owned_working_set_bytes": 2147401728,
+        "other_llama_pid_count_at_first_sample": 0,
+        "resource_intervention": false
+      }
+    },
+    "repaired-q8": {
+      "report_sha256": "2915f577817a8da8a857333802c7b35964eb1cf49778d883420873e431ac697e",
+      "report": "reports/2026-12-11-r1-distill32-archived-repaired-q8-closed.json",
+      "input_tokens": 1984,
+      "native_call_groups": 6,
+      "archived_source_bodies": 6,
+      "cpu_kv_mib": 544.0,
+      "last_prefill_progress": {
+        "tokens_processed": 1952,
+        "seconds": 701.42
+      },
+      "request_status": "incomplete",
+      "error": "whole_prompt_deadline",
+      "activated_budget_count": 0,
+      "visible_characters": 219,
+      "first_visible_seconds": 715.1559999999881,
+      "grade": null,
+      "passive_ram_exit": {
+        "receipt_sha256": "12bd7cd9c73c61908fa239ffe76f1b8a4263b546386181608a5037867913ed22",
+        "last_available_before_bytes": 7456395264,
+        "first_available_after_bytes": 9719541760,
+        "observed_delta_bytes": 2263146496,
+        "seconds_between_samples": 2.0,
+        "last_owned_working_set_bytes": 2147409920,
+        "other_llama_pid_count_at_first_sample": 0,
+        "resource_intervention": false
+      }
+    }
+  },
+  "added_input_tokens_in_repaired_template": 530,
+  "scope": "Two closed comparisons at 4K CPU q8_0 with six supplied historical file returns.",
+  "limit": "Both prefill counter samples precede the last batch. No new read is credited. An incomplete stream has no final grade.",
+  "verified_ledger_delta": {
+    "ledger_source_sha256": "3a6db45474fc816a1f378db0c660b18459d2d1180c0514c43cabccb72ce974b9",
+    "earlier_attempts_verified": 1484,
+    "verified_delta": [
+      {
+        "id": "deepseek-r1-distill-qwen-32b-iq2-xxs.supplied-six-files-inline.r1",
+        "integrity_sha256": "47bf859a428203e3f7c6a291602ca749fc7a77063d879e7425034e064fda9abf",
+        "outcome": "deadline"
+      },
+      {
+        "id": "deepseek-r1-distill-qwen-32b-iq2-xxs.supplied-six-files-stock-q8.r1",
+        "integrity_sha256": "6308ee9badd4b3d885716d70eb9b29818d56892bd928c250896a5e383d33f08a",
+        "outcome": "deadline"
+      },
+      {
+        "id": "deepseek-r1-distill-qwen-32b-iq2-xxs.supplied-six-files-repaired-q8.r1",
+        "integrity_sha256": "ea16f9eaf1c93a0622bf44c7877997178fd810d23cdbac650b9abf4ba55693e0",
+        "outcome": "deadline"
+      }
+    ],
+    "canonical_ledger_changed": false
+  },
+  "next_live_native_allocation": {
+    "arm": "stock-f16",
+    "input_tokens": 1454,
+    "cpu_kv_mib": 1024.0,
+    "delivery_sha256": "c8495d073bb893ed597de5e6eba1209e3422999dedd8a4a09aed6ce5934093fc",
+    "observed_log_snapshot_sha256": "6512f6f98e17f86840d6a5da5bbeb27c8edf6fc5efe6b81ac09557433f4e7088",
+    "terminal_results": null
+  }
+}

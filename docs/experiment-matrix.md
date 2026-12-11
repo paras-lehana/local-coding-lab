@@ -1,5 +1,7 @@
 # Experiment coverage index
 
+**11 December ? verify the DeepSeek replay delta.** Three new rows record inline and two archived delivery styles separately. All **1,484** canonical seals passed the check. The preview distinguishes exact supplied file bytes from newly requested reads and retains deadline rows without a factual grade. [Verified delta](../reports/2026-12-11-r1-distill32-archived-q8-pair-ledger-preflight.json)
+
 **11 December · seal the DeepSeek reasoning-transition tests.** Six newly sealed attempts preserve the zero-token baseline, zero-token cue, and 32-token cue. All six reached terminal replies and failed the raw exact-match contract. The separate content check records whether exactly two leading newlines were the only difference. The matrix has **1,484 attempts across 1,629 configurations and 354 columns**. All 1,478 previous seals match. [Paged tables and manifest](../reports/2026-12-11-experiment-tables-r1-distill32-transition-v1/index.md)
 
 **11 December · DeepSeek-R1-Distill 32B literal outcomes sealed.** The canonical ledger now contains **1,478 sealed attempts across 1,623 configurations**, 135 groups and 351 columns. All 1,474 earlier seals match. The four appended attempts preserve the stock and cap-32 deadline outcomes, partial visible output and observed thinking tags. None earned an exact-literal score. [Tables and CSVs](../reports/2026-12-11-experiment-tables-r1-distill32-literals-v1/index.md) · [Paired native evidence](../reports/2026-12-11-r1-distill32-paired-closed-literal-evidence.json)

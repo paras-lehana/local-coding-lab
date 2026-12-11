@@ -5848,3 +5848,5 @@ cap512versusuncapped arms. Fresh24-source authorization is in progress;
 nativeON outputs and actual VS Code coding remain pending. No permission question.
 
 2026-12-11 19:38 IST continuation. Verified the Magistral 4K CPU f16 system-message pair against the closed short-answer anchor, with one 3.5 GiB ceiling and the same native cap128. Six mocked cases match the frozen source questions and confirm final capture preserves ungraded output. Registered the observer after Mistral Small. No new model score, disk rotation, application closure or promotion.
+
+2026-12-11 19:50 IST continuation. Verified repaired q8 preserved all six archived groups and added 530 input tokens. Both q8 runs hit the whole-prompt deadline, with no complete final. The repaired Job closed cleanly and the stock f16 scope launched with 1,024 MiB CPU KV. Three original replay receipts check against all 1,484 canonical seals. No grading or model rotation.
