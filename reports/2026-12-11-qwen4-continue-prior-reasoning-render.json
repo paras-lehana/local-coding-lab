@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-11",
+  "scope": "Offline embedded-template comparison of four exact Continue wire histories and one hypothetical appended user turn.",
+  "embedded_template_sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+  "method": "Jinja2 with generation block passthrough and tool argument JSON decoded for the embedded compatibility template. Toggle only preserve_thinking within each row.",
+  "results": {
+    "request-0001:same_user": {
+      "original_request_sha256": "e74e2d794ceba0b22a93e6aca9ec44cbe5bc2d18fdd43b8b51dd04fcf5f39619",
+      "same_rendered_bytes": true,
+      "prior_assistant_reasoning_blocks": 0,
+      "keep_utf8_bytes": 6235,
+      "strip_utf8_bytes": 6235,
+      "keep_sha256": "13174aa17180f35aa1332ebc7e6937febf0c3ff084f911fce8a22e3b8ff72e39",
+      "strip_sha256": "13174aa17180f35aa1332ebc7e6937febf0c3ff084f911fce8a22e3b8ff72e39"
+    },
+    "request-0002:same_user": {
+      "original_request_sha256": "07967326b683667ee3fead04d19f488ef98fefbf095a7cfae56ab9a472077510",
+      "same_rendered_bytes": true,
+      "prior_assistant_reasoning_blocks": 1,
+      "keep_utf8_bytes": 7171,
+      "strip_utf8_bytes": 7171,
+      "keep_sha256": "b3980a1223a7ab036651b4f6de924fa723bea44b1df2fcb9e64bbed83c84d035",
+      "strip_sha256": "b3980a1223a7ab036651b4f6de924fa723bea44b1df2fcb9e64bbed83c84d035"
+    },
+    "request-0003:same_user": {
+      "original_request_sha256": "6c607bdbe55fd4ee723344aca7d3bb5991613fe958186dce8280c8e8d1787170",
+      "same_rendered_bytes": true,
+      "prior_assistant_reasoning_blocks": 2,
+      "keep_utf8_bytes": 7760,
+      "strip_utf8_bytes": 7760,
+      "keep_sha256": "d71895a933c08d1bf4f05763831b102bc556662e3ccca83ec0c698f1647cdccc",
+      "strip_sha256": "d71895a933c08d1bf4f05763831b102bc556662e3ccca83ec0c698f1647cdccc"
+    },
+    "request-0004:same_user": {
+      "original_request_sha256": "65e55189554fac5335bb551e6930adb35a0200d600d859534c876f41e79cbeba",
+      "same_rendered_bytes": true,
+      "prior_assistant_reasoning_blocks": 3,
+      "keep_utf8_bytes": 12018,
+      "strip_utf8_bytes": 12018,
+      "keep_sha256": "eeb95b64dee7c182b62cfca8146102c7de4e65cbf870aef25784e5006c54c511",
+      "strip_sha256": "eeb95b64dee7c182b62cfca8146102c7de4e65cbf870aef25784e5006c54c511"
+    },
+    "request-0004:synthetic_changed_rule_turn": {
+      "original_request_sha256": "65e55189554fac5335bb551e6930adb35a0200d600d859534c876f41e79cbeba",
+      "same_rendered_bytes": false,
+      "prior_assistant_reasoning_blocks": 3,
+      "keep_utf8_bytes": 12288,
+      "strip_utf8_bytes": 9540,
+      "keep_sha256": "33fd1f6dcfd5eb7c4b6c68b0e8108025fa349b18ab2dfefb67134a420938b96f",
+      "strip_sha256": "3c19051dfe50b31db7cbfc0140c52f228d04ca7686d0a032dfe666f3786811b1"
+    }
+  },
+  "model_run": false,
+  "new_editor_question_submitted": false,
+  "native_replayed_tokens": null
+}

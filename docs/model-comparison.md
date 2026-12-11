@@ -1,5 +1,7 @@
 # Current model comparison
 
+**11 December · latest ranked checkpoint.** Qwen4 Q4 leads the six-file instruction and verified editor-save tests. Qwen3.5-9B Q4 is the faster grounded reference. Bonsai 2.5 PTQ1_0 is the compact candidate with a strong Python case. Flint leads the older frozen full coding suite. K2 IQ2 qualifies on short replies and read all six files under both efforts, with no visible final on either. Its first complete SQLite answer needs isolated grading. [Ranked handoff and pending lanes](tasks/2026-12-05-qwen4-35b-plan/2026-12-11-article-decisions-and-handoff.md) · [K2 source review](../reports/2026-12-11-k2-iq2-high128-sql-source-reviewed.json)
+
 **11 December · Qwen4's saved Continue edit passes 6/6 and 12/12.** The exact file written through the normal Accept control passes every isolated merge group. The changed-rule request and Copilot result remain open. Mistral's shorter supplied history starts visible text **139.39 s** earlier, while both arms end at the deadline without a score. [Saved-file grade](../reports/2026-12-11-qwen4-continue-exact-saved-merge-behavior.json) · [Closed shorter arm](../reports/2026-12-11-mistral-small32-iq2-final-only-deduplicated-closed.json)
 
 **11 December · Mistral's archived history reached the cutoff.** The final-only 3.5 GiB CPU arm supplied all six files and displayed **661 characters** before the 1,200 s deadline. No completed source grade. The matched deduplicated arm has started. [Archived arm](../reports/2026-12-11-mistral-small32-iq2-final-only-archived-closed.json)

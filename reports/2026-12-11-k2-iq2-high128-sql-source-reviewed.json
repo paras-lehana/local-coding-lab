@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-11",
+  "scope": "Manual source review of the first completed K2 IQ2 exact frozen SQLite reply. No candidate execution.",
+  "model": "K2 Horizon MoVA 36B-A4B IQ2_XXS",
+  "profile": {
+    "slot_tokens": 4096,
+    "cpu_f16_kv_mib": 768,
+    "reasoning_effort": "high",
+    "reasoning_cap": 128,
+    "output_cap": 2048,
+    "seed": 73,
+    "deadline_seconds": 1200
+  },
+  "live_receipt_sha256": "2c6aa88f71c4276cf376f17d9e7b0a7e5c0793804ee140b9649900482755f2ec",
+  "case_sha256": "f4494e5a816e911b66af2523a4c8db4f8f4fcb8e86618eff11eb3267eca376a0",
+  "request_sha256": "d918109b2371faf701478fd0a7426d4c17d2a9c0904802f70b1ce01e1d3868e8",
+  "response_sha256": "d0537d943c1d2f320058668d32b9c39c07a9abe6c86af2a3112d6b57d77b56e1",
+  "events_sha256": "a293fedf3bfb1af38c887744b8dd46e3d6967909d37eec817ff67d6b2b123326",
+  "stream_fields_match": [
+    "content",
+    "reasoning_content"
+  ],
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 317,
+    "prompt_tokens": 119,
+    "total_tokens": 436,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "wire": {
+    "wall_seconds": 134.32800000000134,
+    "finish_reason": "stop",
+    "first_event_seconds": 22.031999999999243,
+    "first_content_seconds": 70.86000000000058,
+    "error": null
+  },
+  "native_timing": {
+    "cache_n": 0,
+    "prompt_n": 119,
+    "prompt_ms": 21963.644,
+    "prompt_per_token_ms": 184.5684369747899,
+    "prompt_per_second": 5.418044473858709,
+    "predicted_n": 317,
+    "predicted_ms": 112305.75,
+    "predicted_per_token_ms": 355.3979430379747,
+    "predicted_per_second": 2.8137472925473537
+  },
+  "visible_sha256": "09df7a4f3dfb3218f8f2f3b1d2c31c3843789a3daf4c1031167be6ede0051129",
+  "selection": {
+    "kind": "fence",
+    "index": 0
+  },
+  "selected_source_sha256": "6f2af6ac17f9ce60051b1a1739527d96f2eb5c78a1ef28933d83e3b8a97142d5",
+  "raw_source_only_contract": false,
+  "source_review": [
+    "Filters invalid rows with start < end.",
+    "Places LAG in WHERE, a suspected SQLite window-function usage error pending isolated validation.",
+    "Uses a running minimum end including the current row instead of a prior maximum needed for nested intervals.",
+    "Returns filtered original rows and never constructs the bounds of a merged interval."
+  ],
+  "isolated_checks": null,
+  "native_job_postflight_pending_at_review": true
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-11",
+  "scope": "Postflight for the first K2 IQ2 CPU 4K high/128 coding arm.",
+  "native_receipt_sha256": "20016e68f51289664c4f8bb503704278afdf74908f695fdae8da98add4607475",
+  "result_sha256": "10f08b4a95fcc5330c05372a9f7ad00299921c7960514911eafb07fe7e4db426",
+  "unchanged_event_history_sha256": "324eca046f292bfb54f57ff29162353fa0a3d2b0c41986ba99ba9191323b9ad8",
+  "owned_job_empty": true,
+  "owned_child_exited": true,
+  "sql_completed_before_guard_stop": true,
+  "sql_source_review_sha256": "b5035d73e686eb4ae67ae24544365ed7ffe77b06afd59e04ce3c5c4b1d0db5cf",
+  "python_ttl_lru": {
+    "status": "infrastructure_error",
+    "request_sha256": "fc2bdb5f7a706405d6096a36acb15dad3dd3a21ddfc2f3040f7cc271e98ad051",
+    "partial_events_sha256": "399b9f42972d607f7fa98f5f1e6f3faadc0b1ca995d806bd8a118c9b2a447474",
+    "visible_partial_characters": 2884,
+    "finish_reason": null,
+    "isolated_grade": null
+  },
+  "monitor": {
+    "stop_reason": "vram_free_mib below 400 or unavailable",
+    "last_valid_vram_free_mib": 6740.0,
+    "trigger_sample_vram_free_mib": null,
+    "trigger_error": "Cannot read GPU 0 through nvidia-smi",
+    "trigger_available_ram_gib": 4.32427978515625
+  },
+  "disposition": "Preserve the completed SQL independently. Repeat the identical Python request under a fresh admitted scope. The cause of the telemetry-query failure was not established."
+}
