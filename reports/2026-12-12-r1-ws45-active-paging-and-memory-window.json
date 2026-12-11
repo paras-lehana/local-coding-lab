@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-12",
+  "checkpoint": "DeepSeek-R1-Distill-Qwen-32B IQ2_XXS",
+  "case": "frozen TTL/LRU at 4K CPU q8_0, 4.5 GiB resident ceiling and reasoning budget zero",
+  "admitted_ram_gib": [
+    8.945453643798828,
+    8.949825286865234
+  ],
+  "native_args_sha256": "a8b6ae678623b5e6e7cec90ee58bb9fa9edbad258d53ca0069e7aef916607438",
+  "observed_probe_sha256": "62d4cf713b779e7c73d4ec6a1f69afad2808e1e3d2abae73dfe67f2dee1cbc55",
+  "first_visible_seconds": 157.875,
+  "stream_prefix_sha256": "b2481344ca724b3e976f26221bc302ebb5241cdcea12364e06a577d92a6183f7",
+  "source_request_bytes_verified": true,
+  "previous_exact_wire_body_equal": true,
+  "sampling": {
+    "request_sha256": "f2fc87b295370f3a13ce144cbc190cd87be4eba014e4fa9ff4085e152aeb1438",
+    "before_event_seconds": 580.4060000000027,
+    "after_event_seconds": 588.75,
+    "samples": [
+      {
+        "utc": "2026-12-11T18:29:51.9125474Z",
+        "available_mib": 4199,
+        "standby_mib": 4160.031,
+        "windows_page_reads_per_second": 2192,
+        "windows_transition_faults_per_second": 535718,
+        "process_resident_bytes": 4831854592,
+        "process_private_resident_bytes": 45338624,
+        "process_faults_per_second": 515569,
+        "process_cpu_busy_percent": 394
+      },
+      {
+        "utc": "2026-12-11T18:29:54.8963831Z",
+        "available_mib": 4137,
+        "standby_mib": 4111.219,
+        "windows_page_reads_per_second": 583,
+        "windows_transition_faults_per_second": 521825,
+        "process_resident_bytes": 4831854592,
+        "process_private_resident_bytes": 23498752,
+        "process_faults_per_second": 460619,
+        "process_cpu_busy_percent": 352
+      },
+      {
+        "utc": "2026-12-11T18:29:57.8561352Z",
+        "available_mib": 4098,
+        "standby_mib": 4083.086,
+        "windows_page_reads_per_second": 741,
+        "windows_transition_faults_per_second": 489072,
+        "process_resident_bytes": 4831498240,
+        "process_private_resident_bytes": 10481664,
+        "process_faults_per_second": 516907,
+        "process_cpu_busy_percent": 389
+      }
+    ]
+  },
+  "median_counters": {
+    "process_faults_per_second": 515569,
+    "windows_page_reads_per_second": 741,
+    "windows_transition_faults_per_second": 521825,
+    "standby_percent_of_available_inline": 99.37681895093063,
+    "available_range_mib": [
+      4098,
+      4199
+    ]
+  },
+  "mapped_weight_page_query": {
+    "status": "deferred-at-observer-ram-floor",
+    "minimum_available_gib": 4
+  },
+  "limits": "Short shared-host observation. Process faults include soft faults; Windows page reads are system-wide. No cwd, cache, desktop process, or native inference setting changed."
+}
