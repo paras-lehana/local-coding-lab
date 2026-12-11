@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-11",
+  "model": "OpenAI gpt-oss-20b MXFP4",
+  "scope": "Serial native first-reply qualification after the owned Qwen4 editor scope",
+  "artifact": {
+    "filename": "gpt-oss-20b-MXFP4.gguf",
+    "bytes": 12109566624,
+    "url": "https://huggingface.co/ggml-org/gpt-oss-20b-GGUF/resolve/41e8a94d15d62070b36cf4553a0250717ecf46b8/gpt-oss-20b-MXFP4.gguf",
+    "revision": "41e8a94d15d62070b36cf4553a0250717ecf46b8",
+    "sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901"
+  },
+  "controller_sha256": "2db7b6f8a2c42418ef60db0fb76741ff48e060a1c3861d8513e42144af57c8aa",
+  "planned_runtime_args_sha256": "6a3fd50758a70fd092a4348929bff9564592d05e8cd29be176a0585c78bd8acf",
+  "memory_floors": {
+    "load_min_ram_free_gib": 7.5,
+    "load_min_commit_available_gib": 10,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "offline_harmony_sha256": "5a10f2eb37efa03dabda4a20125f3a49be38a32395136dc4ab3c47e8b94dc85b",
+  "controls": [
+    "archived failed admission with exact owned editor closure",
+    "no-editor capacity defer",
+    "rejects unexplained review",
+    "low-effort Harmony gate accepts low and rejects high",
+    "CPU 2K f16 planned configuration"
+  ],
+  "native_inference_attempted": false,
+  "profile": {
+    "context_tokens": 2048,
+    "slots": 1,
+    "device": "CPU",
+    "kv": "f16",
+    "resident_ceiling_gib": 3.5,
+    "reasoning_effort": "low"
+  },
+  "first_reply_controls": [
+    "Exact English literal",
+    "Exact Hindi filename literal",
+    "Actual Harmony effort and assistant prefix checked before dispatch"
+  ],
+  "serial_predecessor": "Qwen4 Continue 3 GiB edit and changed-rule workflow or a verified capacity disposition",
+  "verified_waiting_observer": true,
+  "admission_checks": "Requires clean owned scope or proven capacity refusal. Two fresh RAM, commit and device samples before transfer or launch.",
+  "disk": {
+    "free_bytes_at_preflight": 5845950464,
+    "required_free_bytes_for_transfer": 25531339424,
+    "reserve_bytes": 13421772800,
+    "shortfall_bytes_at_preflight": 19685388960
+  },
+  "offline_control_receipt_sha256": "743aba43c4495813a44d31ccf20a94a0892a22110354103e1d9c471b9a062ba0"
+}
