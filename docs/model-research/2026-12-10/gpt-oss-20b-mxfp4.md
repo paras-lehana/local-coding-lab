@@ -1,5 +1,7 @@
 # OpenAI gpt-oss-20b · native MXFP4 and Harmony
 
+**12 December · recover the download after a read timeout.** The original process stopped at **4,148,166,656 bytes**. Three 4 KiB ranges matched the publisher at the start, middle and end of the saved data. The retry is appending validated 128 MiB ranges to that exact file. A full-file SHA-256 is required before rename and native admission. The separate Bolt controller now waits on this retry. [Resume proof and first-reply profiles](../../../reports/2026-12-12-gpt-oss20b-http-range-recovery.json)
+
 **12 December · exact MXFP4 transfer began.** Two fresh Windows samples met the **7.5 GiB RAM** floor. Retirement of the exact Mistral and Magistral files after their owned closeout and integrity checks brought E: to **26.02 GiB** free. The transfer of the pinned **12,109,566,624-byte** GGUF was observed at **817,889,280 bytes**. Full checksum, fresh native admission and first replies remain pending at this checkpoint. [Admission and transfer evidence](../../../reports/2026-12-12-gpt-oss20b-exact-rotation-and-transfer-start.json)
 
 **11 December · queue the native MXFP4 reference.** The serial observer waits for the owned Qwen4 Continue run to close or report a verified capacity deferral. The runner uses one 2K CPU f16 slot at low effort and checks that the actual request renders the Harmony low-effort marker. Two exact short answers qualify it before coding. The transfer still requires 23.78 GiB free. [Native queue and admission](../../../reports/2026-12-11-gpt-oss20b-mxfp4-first-after-editor-preflight.json)

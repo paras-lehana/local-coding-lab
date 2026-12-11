@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · recover the stopped exact-model transfer.** Read the terminal timeout and verified bytes against three remote ranges. Checked a valid partial response and rejected wrong status, offsets and length before resuming. Restored the Bolt waiter and verified separate Sarvam, Mistral and Flint closeouts. [Range recovery](../reports/2026-12-12-gpt-oss20b-http-range-recovery.json)
+
 **12 December · extend the preview through Mistral's native closeout.** Compared the three exact transmitted requests, terminal dispositions, native Job hash and two file retirements to the published receipts. Rendered and verified all pages with the independent transfer margin checked before and after. [Three new row seals](../reports/2026-12-12-mistral-closed-coding-ledger-preview.json)
 
 **12 December · verify the native handoff through process exit.** Reconciled the three exact Mistral cases and owned cleanup receipt. Compared the last full-residency RAM sample to the first post-exit sample. Verified the GPT‑OSS admission and exact model retirement receipts, and observed bytes in its growing partial. [Native and RAM report](../reports/2026-12-12-mistral-frozen-code-closeout-and-passive-ram.json) · [Transfer and pins](../reports/2026-12-12-gpt-oss20b-exact-rotation-and-transfer-start.json)

@@ -1,5 +1,7 @@
 # Current model comparison
 
+**12 December · grade Mistral SQLite and close Sarvam's reasoning comparison.** Mistral's unchanged query passed **0/20** isolated SQLite checks. Sarvam's 32-token reasoning budget delivered a final in all four matched cases. Its thinking-on greeting stayed exact at **8.219 s**. All three Hindi path finals translated the filename, including the larger uncapped-thinking request. [Mistral grade](../reports/2026-12-12-mistral-frozen-sql-isolated-0-of-20.json) · [Sarvam results](../reports/2026-12-12-sarvam30-budget32-hindi512-closed.json)
+
 **12 December · close Mistral Small 3.2's compact coding run.** SQLite returned query-only source and awaits its isolated grade. Python and TypeScript exhausted their **1,200 s** limits without terminal answers. The exact 4K CPU run remains one observed configuration; its planned larger working-set comparison requires exact weight restoration. [Three-case closeout](../reports/2026-12-12-mistral-frozen-code-closeout-and-passive-ram.json)
 
 **12 December · Mistral Small 3.2 UD-IQ2_XXS.** The concise 4K CPU profile finished its first frozen SQLite reply in **257.062 s**. Its raw response is query-only. Source review found an invalid window definition and an interval filter that admits empty rows. The executable score remains open. [Original-answer review](../reports/2026-12-12-mistral-small32-ws35-first-frozen-sql-review.json)

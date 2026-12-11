@@ -1,0 +1,23 @@
+{
+  "schema": "local-coding-lab-mistral-sql-grade-v1",
+  "review_date": "2026-12-12",
+  "scope": "Unchanged entire Mistral query-only response in the frozen isolated SQLite checker",
+  "source_review": "reports/2026-12-12-mistral-small32-ws35-first-frozen-sql-review.json",
+  "run_closeout": "reports/2026-12-12-mistral-frozen-code-closeout-and-passive-ram.json",
+  "response_sha256": "78b7ca721cce57124631c292d94704f987a062ce77a85c5431bf742d58283b8e",
+  "visible_source_sha256": "90b24f4de127bee231534d8c3e87addab86bcbb6e9aec49144b4c67c214a91e4",
+  "strict_source_format_pass": true,
+  "isolated_grade": {
+    "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+    "outcome_sha256": "88d5365ef841b241243d7bc4fbf89c160ecfd4dc0800ca7bbe2c6b1086a92b33",
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 0,
+    "checks_run": 20,
+    "all_frozen_checks_reached": true
+  },
+  "native_job_sha256": "be4e5a8f5e5261c01415fb0e9c87835132e61b528126f766ac6d52f150e2bfd0",
+  "grade_receipt_sha256": "9bc2ca05ff4c6b3bb56b045757661403dd906bf7cc3810d15a7ae75b7abf6a8b",
+  "worker_added_new_model_inference": false,
+  "python_and_typescript_grade": null
+}

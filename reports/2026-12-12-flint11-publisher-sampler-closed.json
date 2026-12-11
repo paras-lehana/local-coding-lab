@@ -1,0 +1,100 @@
+{
+  "schema": "local-coding-lab-flint11-sampler-closed-v1",
+  "review_date": "2026-12-12",
+  "model": "Recursive Flint 1.1 intact UD-IQ2_XXS",
+  "profile": {
+    "anchor_report_sha256": "28dc1dea93f7814b6332b99bc882222f0696286bedc963ae3dcbd46d4b410a09",
+    "anchor_native_receipt_sha256": "636cd3fc894d62ee209e878675a75e9c11cbb40d9f7d223dc4a92ea9fa00e16b",
+    "artifact_sha256": "0c978b0e0bf711c5224cb3b25fa5c6acbc5ebd87f1a037359c2e3dd122aa00bd",
+    "native_args_sha256": "7ba2c56876ebafbfa659440a51684b52cc3abaf633b06e7820092d906346d7e4",
+    "memory_floors": {
+      "load_min_ram_free_gib": 7.625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "working_set_gib": 3.5
+  },
+  "same_runtime_and_render": true,
+  "sampling_override": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20
+  },
+  "native_receipt_sha256": "4b960842949ade693c9c3db125242bba16d6e4e53b88669356f7fa74b77614ce",
+  "native_result_sha256": "7ad4952cede82a8b5630bdb47f7ee4a618679af418b2599443359a6754f0788d",
+  "monitored_history_unchanged": true,
+  "results": {
+    "sql_islands": {
+      "reference_seconds": 77.65600000000268,
+      "reference_completion": "complete",
+      "new_wall_seconds": 377.3280000000086,
+      "new_status": "incomplete",
+      "finish_reason": "length",
+      "visible_characters": 7872,
+      "reasoning_characters": 659,
+      "output_tokens": 2048,
+      "native_input_tokens": 109,
+      "whole_reply_fenced": false,
+      "visible_sha256": "047260b4d23e102cd4d1483af39b8f1135d9f6b77e725994e08bd43206707c4e",
+      "response_sha256": "ff154a98c1d18270509c485216f8295f871bde82660ff4c61b3adac3d48c7470",
+      "request_sha256": "d623cdcf952b73dbe9e02dd6ea51d96ee6ebcd35a29eb2b3ec29e758cff5fb66",
+      "stream_sha256": "b938a1664dff2d84e11230b12b878594c704700364562cb250d15063b35b3688",
+      "behavior_grade": null
+    },
+    "ttl_lru": {
+      "reference_seconds": 156.40600000000268,
+      "reference_completion": "complete",
+      "new_wall_seconds": 116.03099999998813,
+      "new_status": "complete",
+      "finish_reason": "stop",
+      "visible_characters": 1833,
+      "reasoning_characters": 614,
+      "output_tokens": 556,
+      "native_input_tokens": 161,
+      "whole_reply_fenced": true,
+      "visible_sha256": "c51cdd92f99775c3dec2313b92a21eab39c8717b46e31399b02e18ea012f0847",
+      "response_sha256": "960addf3c56d2e10482425dcdb18710422efbec68999b2281af0246c27c78495",
+      "request_sha256": "48e0c6f04718523a182ea4402d022713c30224cc13c5add2edae8de6c3a5b622",
+      "stream_sha256": "15ee2e72c6c47874a2aa8b99ad59eeba127120ae636c294f75a166f4705aecd8",
+      "behavior_grade": null
+    },
+    "ts_validation": {
+      "reference_seconds": 88.625,
+      "reference_completion": "complete",
+      "new_wall_seconds": 174.06200000000536,
+      "new_status": "complete",
+      "finish_reason": "stop",
+      "visible_characters": 2646,
+      "reasoning_characters": 607,
+      "output_tokens": 817,
+      "native_input_tokens": 187,
+      "whole_reply_fenced": false,
+      "visible_sha256": "c6dae197846d776a4de3dc1d41e22d522cdcbc015ee28a8b3143c32ff60b9d7c",
+      "response_sha256": "a565d413d7aa3e583000ef00f7067bae167443b9eeb48a06a86e1e791132b04c",
+      "request_sha256": "78a5715b65484ff126985cc17925ad5be9401a39b2d80305113a2194516b205c",
+      "stream_sha256": "c3c901acc5fa1ee4af10ba3bc7a02f7047acd7f5426392a2dac209dc041f2924",
+      "behavior_grade": null
+    }
+  },
+  "comparison_scope": "The sampler changes as one package. Preserve completions and timings independently of unrun isolated grades.",
+  "preflight": "reports/2026-12-12-flint11-publisher-sampler-inputs.json",
+  "static_review_pending_isolated_grades": {
+    "ttl_lru": [
+      "The rendered answer is inside a Markdown fence.",
+      "get falls through to its default for a live entry and never moves a hit to most-recent.",
+      "The constructor now rejects Boolean capacity. ttl <= 0 does not reject NaN."
+    ],
+    "ts_validation": [
+      "The union combines present and invalid object shapes, then reads properties without narrowing to a member that has them.",
+      "Explicit undefined is treated as invalid although the frozen request specifies a default.",
+      "An invalid page can return before the final check for a numeric pageSize over 100, losing the second error."
+    ],
+    "sql_islands": [
+      "The stream exhausted the total 2048-token limit and has no terminal answer to grade."
+    ]
+  }
+}

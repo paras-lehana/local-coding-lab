@@ -1,0 +1,55 @@
+{
+  "schema": "local-coding-lab-gpt-oss-range-recovery-v1",
+  "review_date": "2026-12-12",
+  "original_disposition": {
+    "outcome": "requires-review",
+    "reason": "TimeoutError: The read operation timed out"
+  },
+  "original_disposition_sha256": "2820f237da072f6cbb0399a92d79627d553aacfb678d12188cf0462dc2780524",
+  "starting_verified_sample_partial_bytes": 4148166656,
+  "asset": {
+    "filename": "gpt-oss-20b-MXFP4.gguf",
+    "bytes": 12109566624,
+    "url": "https://huggingface.co/ggml-org/gpt-oss-20b-GGUF/resolve/41e8a94d15d62070b36cf4553a0250717ecf46b8/gpt-oss-20b-MXFP4.gguf",
+    "revision": "41e8a94d15d62070b36cf4553a0250717ecf46b8",
+    "sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901"
+  },
+  "verified_prefix_middle_tail_samples": [
+    {
+      "offset": 0,
+      "bytes": 4096,
+      "sha256": "98aa60ec8797dc94035c8fff71d4c9c0114155817f9c871966769fcc46d8717c"
+    },
+    {
+      "offset": 2074083328,
+      "bytes": 4096,
+      "sha256": "cea27d3e5d31ed72df4736c70f63df20ecdbf97c49059cdf3c45193af33fee5d"
+    },
+    {
+      "offset": 4148162560,
+      "bytes": 4096,
+      "sha256": "d9a587467955f1a0700e7e8b243d336a3da50f84a8ceef7c080e12bedeb4dc29"
+    }
+  ],
+  "resumption_receipt_sha256": "929a61cba53186eae73b55c7d7655000a4801342fdacb30f0aff03d8b98782b6",
+  "max_bytes_per_range": 134217728,
+  "completed_ranges_at_review": 14,
+  "observed_total_bytes": 6040846336,
+  "remaining_disk_margin_bytes": 2292555104,
+  "first_native_reply_received": false,
+  "whole_file_verified": false,
+  "native_profiles": {
+    "original_working_set_gib": 3.5,
+    "original_ram_floor_gib": 7.5,
+    "fallback_working_set_gib": 2.5,
+    "fallback_ram_floor_gib": 6.5,
+    "same_exact_asset_and_native_args": true
+  },
+  "bolt_handoff": {
+    "registration_sha256": "df151d34dd145e43d31505de85d9e27ae28bd84143f8c70102b99c675fd80287",
+    "reviewed_plan_sha256": "acadab05efb6bb396001d1f52e6a786bf4feadcb207c5e2da637924992d15d4c",
+    "prior_failed_while_waiting": true,
+    "native_reply_pending": true
+  },
+  "new_disk_rotations": 0
+}

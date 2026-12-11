@@ -1,5 +1,7 @@
 # Sarvam 30B Indic IQ2_M on the Windows RTX 3080
 
+**12 December · close the five-arm reasoning comparison.** All five requests produced terminal replies. The runtime activated and forced the 32-token cap in all four capped arms. English thinking-on stayed exact at **8.219 s**, down from **17.703 s** uncapped. Thinking-off returned `READY.`. Both capped Hindi arms and the separate 512-output-token arm produced `logs/today.txt`, translating the protected filename. The larger output allowance exposed a fidelity error that a reasoning cap alone did not fix. [Exact replies and sampler evidence](../../../reports/2026-12-12-sarvam30-budget32-hindi512-closed.json)
+
 **12 December · discriminate budget enforcement from output exhaustion.**
 The next 2K CPU scope reuses the four exact renders and adds a 32-token
 reasoning limit to each. A fifth request keeps the original Hindi thinking-on
