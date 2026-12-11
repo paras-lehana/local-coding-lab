@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · follow K2 into the Sarvam transfer.** Verified K2's terminal stream against the saved response and applied the frozen metadata grader to the archived-source diagnostic. Verified both exact-file rotations and read the size of the growing Sarvam partial through a shared handle. [Closure and transfer evidence](../reports/2026-12-12-k2-q8-archived-final-and-sarvam-transfer.json)
+
 **12 December · follow the file-grounding retry into K2.** Verified the Coder question, its path-list suffix and native tool schema. Captured the incomplete Coder stream with zero verified reads, then verified K2's exact replay payload and the six archived source bodies. [Result and handoff](../reports/2026-12-12-coder32-linked-file-deadline-and-k2-handoff.json)
 
 **12 December · follow Coder through the second coding deadline and into its file trial.** Verified the frozen sources, incomplete streams and owned Job closure. The next scope admitted the same CPU q8 command and began its linked-file question. [Native outcome and RAM samples](../reports/2026-12-12-coder32-q8-frozen-code-closure-and-file-handoff.json)

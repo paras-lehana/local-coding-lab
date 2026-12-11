@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-12",
+  "verified_k2_archived_replay": {
+    "date": "2026-12-12",
+    "profile": "K2 MoVA 36B A4B IQ2_XXS, 4K CPU q8_0 at 1.5 GiB resident",
+    "case": {
+      "prompt_sha256": "606b3a014886e6d7e428691a6fa077974302cb9b6eac5858de547c75526bf875",
+      "render_tokens": 2116,
+      "verified_sources": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "source_request_sha256": "0f23e48587c51132e35a7ca381e8bec1842dbac0879a00561d0cb7f94f2a9531",
+      "status": "complete",
+      "finish_reason": "stop",
+      "visible_final_characters": 803,
+      "exposed_tool_calls": 0,
+      "request_sha256": "c38ca3b4adc9c6631545a0a7279e684361f7334656cf372f1cad9cd454a597f2",
+      "response_sha256": "149e7783baaac54997b11d41ab5a12b45667f5b80aee28815dfb88369b0d01ee",
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 2116,
+        "prompt_ms": 485716.725,
+        "prompt_per_token_ms": 229.54476606805292,
+        "prompt_per_second": 4.356448709893612,
+        "predicted_n": 114,
+        "predicted_ms": 156851.175,
+        "predicted_per_token_ms": 1388.0634955752212,
+        "predicted_per_second": 0.7204281383292157
+      },
+      "wire": {
+        "wall_seconds": 642.6560000000027,
+        "finish_reason": "stop",
+        "first_event_seconds": 485.8119999999908,
+        "first_content_seconds": 488.2969999999914,
+        "error": null
+      },
+      "worker_error": null
+    },
+    "visible_stream": {
+      "stream_sha256": "7f42d2d2411a6e76791bf7c9d5c2b8167690bef45cfe63443ebfc34e02bebea4",
+      "last_event_seconds": 642.6560000000027,
+      "content_events": 111,
+      "first_visible_seconds": 488.2969999999914,
+      "visible_characters": 803,
+      "reasoning_characters": 0,
+      "structured_tool_events": 0,
+      "finish_reasons": [
+        "stop"
+      ]
+    },
+    "grounding": {
+      "mode": "archived supplied-history diagnostic",
+      "new_tool_reads": 0,
+      "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+      "reviewed_grader_sha256": "3dc35e08900afafec595fee2abb0ba61a2abdb179976495850d5910f37c62516",
+      "scores": {
+        "successful_required_files": 6,
+        "required_files": 6,
+        "successful_read_calls": 9,
+        "first_read_agents": true,
+        "final_json_valid": false,
+        "strict_schema_valid": false,
+        "facts_correct": null,
+        "facts_total": 9,
+        "lexical_source_paths_correct": null,
+        "positive_source_paths_total": 8,
+        "grounded_fact_source_pairs": null,
+        "absence_fact_correct": null,
+        "absence_citation_null": null,
+        "source_mode_label_correct": null,
+        "claimed_inventory_set_honest": null,
+        "claimed_inventory_unique": null,
+        "claimed_inventory_sorted": null,
+        "claimed_inventory_exact_sorted": null
+      }
+    },
+    "archived_verified_files": 6,
+    "new_tool_reads": 0,
+    "full_sources_supplied_before_generation": true,
+    "owned_job_closed_and_monitored_history_unchanged": true,
+    "native_receipt_sha256": "334fc5d12cd08ca93660d5f80fcccbabd5f4f7f1e53d9773be5388f3711fa50e",
+    "result_sha256": "5415db95000ce8811e0b4a603a4a2a002885973da5cd6c103ddb8e0686913a08",
+    "matched_archive_request_sha256": "0f23e48587c51132e35a7ca381e8bec1842dbac0879a00561d0cb7f94f2a9531",
+    "sampled_min_available_ram_gib": 6.173866271972656
+  },
+  "k2_closeout_source_sha256": "e0192a9ab945377ae99008e4afccf560c9f75671be3f932af0ffd16f1a44520d",
+  "sarvam_transition": {
+    "available_ram_gib_at_first_two_admitted_samples": [
+      8.198909759521484,
+      8.163021087646484
+    ],
+    "available_commit_gib_at_first_two_admitted_samples": [
+      25.14764404296875,
+      25.11351776123047
+    ],
+    "transfer_floor_with_reserve_bytes": 24458509248,
+    "free_space_after_exact_rotation_bytes": 25590423552,
+    "verified_plan_sha256": "4b8eb5fe54bfa6ae17afd9be83d9c141cb9a56ec8450b09e82bdf87021bd03ad",
+    "selected_publisher_witness_sha256": "5b6dbb2d14c7e7e23f4bbabe08f05811e2dccf686012c44711139d5c52089007",
+    "removed_exact_reported_weights": [
+      {
+        "name": "k2-mova-iq2",
+        "relative_path": "k2-mova-iq2-xxs-67c2e8a/K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+        "artifact": {
+          "bytes": 10640708064,
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+          "revision": "67c2e8af33a85a9cb168bbb10df0da5020b5c863",
+          "url": "https://huggingface.co/bartowski/K2-Horizon-MoVA-36B-A4B-GGUF/resolve/67c2e8af33a85a9cb168bbb10df0da5020b5c863/K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+          "sha256": "fbb995491ce8b999d644f53ec47cfee931e9e4f40f2e09c5f59af1223ee9e397"
+        },
+        "allocated_bytes": 10640708064,
+        "restore_prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+        "prior_result_open_work": "Capacity-deferred KV and linked-file controls plus code follow-ups",
+        "removal_receipt_sha256": "29dfa114367553f5b432920d97cc1d6d9e0f2a97d4d05a4851bb7289f1ffd992"
+      },
+      {
+        "name": "qwen-coder32-iq2",
+        "relative_path": "qwen25-coder32-iq2-40b5255/Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+        "artifact": {
+          "url": "https://huggingface.co/bartowski/Qwen2.5-Coder-32B-Instruct-GGUF/resolve/40b525506a4f98ed425882fa6dfc90cc8139065e/Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+          "bytes": 9028250592,
+          "revision": "40b525506a4f98ed425882fa6dfc90cc8139065e",
+          "filename": "Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+          "sha256": "6459f054204ab5c412b1240f2ab3bde4527aa6495d24156f01f38076a1bccdeb"
+        },
+        "allocated_bytes": 9028250592,
+        "restore_prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+        "prior_result_open_work": "Capacity-deferred 4K linked-file and coding scopes plus editor",
+        "removal_receipt_sha256": "e0a4a4ad6101dd2e10f5a2a684ca8feaee5795a8614ba831a970cdd08db5854b"
+      }
+    ],
+    "sarvam_target": {
+      "filename": "sarvam-30b-IQ2_M-indic.gguf",
+      "bytes": 11036736448,
+      "sha256": "c67b7b403dcdf27c08bd319125e3c4d09e45cc213d0bf4f2e4900aa2ca55d62b",
+      "url": "https://huggingface.co/deepak-p-yadav/sarvam-30b-IQ2_M-indic/resolve/224bcb4aa50bf6fdd79fbbaded19dde2782e2c0c/sarvam-30b-IQ2_M-indic",
+      "revision": "224bcb4aa50bf6fdd79fbbaded19dde2782e2c0c"
+    },
+    "download_bytes_present_in_shared_partial_handle_at_observation": 562036736,
+    "state": "owned transfer in progress",
+    "target_full_hash_verified": false,
+    "target_native_request_observed": false
+  }
+}
