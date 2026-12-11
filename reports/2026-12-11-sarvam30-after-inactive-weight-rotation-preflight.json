@@ -1,0 +1,103 @@
+{
+  "target": {
+    "filename": "sarvam-30b-IQ2_M-indic.gguf",
+    "bytes": 11036736448,
+    "sha256": "c67b7b403dcdf27c08bd319125e3c4d09e45cc213d0bf4f2e4900aa2ca55d62b",
+    "url": "https://huggingface.co/deepak-p-yadav/sarvam-30b-IQ2_M-indic/resolve/224bcb4aa50bf6fdd79fbbaded19dde2782e2c0c/sarvam-30b-IQ2_M-indic",
+    "revision": "224bcb4aa50bf6fdd79fbbaded19dde2782e2c0c"
+  },
+  "target_relative_path": "sarvam30-indic-iq2-m-224bcb4/sarvam-30b-IQ2_M-indic.gguf",
+  "disk_reserve_bytes": 13421772800,
+  "minimum_transfer_free_bytes": 24458509248,
+  "load_profile": {
+    "native_args_sha256": "4c1db92c65e8c9aa37c83d3c987adbaf242cbde641e69326ec712e18c79a5b20",
+    "memory_floors": {
+      "load_min_ram_free_gib": 7.625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    }
+  },
+  "rotation_reference_sha256": "24480edbbd1ced6bc9e10cbec94f33ee812e00a762b061df727eec6f641f54b1",
+  "abandoned_observer_receipt_sha256": "5a93083be2d83c469ade7117bc482bfbe39f0fc29a0b36d280e81e84ecbc9c00",
+  "paired_donors": [
+    {
+      "name": "k2-mova-iq2",
+      "tested_report": "reports/2026-12-11-k2-iq2-first-exact-greeting.json",
+      "card": "docs/tasks/2026-10-24-k2-mova/2026-10-24-k2-mova-v0.9.0.md",
+      "published_card_sha256": "374f339e4cbbf1175a9506760060d24d38711ae8e2a7a05d5258d57d1c25d277",
+      "prior_result_open_work": "Capacity-deferred KV and linked-file controls plus code follow-ups",
+      "relative_path": "k2-mova-iq2-xxs-67c2e8a/K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+      "artifact": {
+        "bytes": 10640708064,
+        "filename": "K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+        "revision": "67c2e8af33a85a9cb168bbb10df0da5020b5c863",
+        "url": "https://huggingface.co/bartowski/K2-Horizon-MoVA-36B-A4B-GGUF/resolve/67c2e8af33a85a9cb168bbb10df0da5020b5c863/K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+        "sha256": "fbb995491ce8b999d644f53ec47cfee931e9e4f40f2e09c5f59af1223ee9e397"
+      }
+    },
+    {
+      "name": "qwen-coder32-iq2",
+      "tested_report": "reports/2026-12-11-coder32-full-checksum-verified.json",
+      "card": "docs/model-research/2026-12-11/qwen25-coder-32b-iq2.md",
+      "published_card_sha256": "b4e2d9ff1ee59cda1bffa365166dc7e0c14b05be91acce11aa1c265bfa79b228",
+      "prior_result_open_work": "Capacity-deferred 4K linked-file and coding scopes plus editor",
+      "relative_path": "qwen25-coder32-iq2-40b5255/Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+      "artifact": {
+        "url": "https://huggingface.co/bartowski/Qwen2.5-Coder-32B-Instruct-GGUF/resolve/40b525506a4f98ed425882fa6dfc90cc8139065e/Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+        "bytes": 9028250592,
+        "revision": "40b525506a4f98ed425882fa6dfc90cc8139065e",
+        "filename": "Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+        "sha256": "6459f054204ab5c412b1240f2ab3bde4527aa6495d24156f01f38076a1bccdeb"
+      }
+    }
+  ],
+  "earlier_checkpoint_retries": {
+    "coder-q8-code": {
+      "native_args_sha256": "c89532ab4ee866917d038b29ecaaf903d883e26bc8153c455ecd61ab099100e6",
+      "floors": {
+        "load_min_ram_free_gib": 5.625,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "working_set_gib": 1.5,
+      "workload_collector": "advance_devstral_frozen_code.collect_code"
+    },
+    "coder-q8-files": {
+      "native_args_sha256": "c89532ab4ee866917d038b29ecaaf903d883e26bc8153c455ecd61ab099100e6",
+      "floors": {
+        "load_min_ram_free_gib": 5.625,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "working_set_gib": 1.5,
+      "workload_collector": "advance_devstral_low_quant.collect_files"
+    },
+    "k2-q8-archived-final": {
+      "native_args_sha256": "7c63a34ccb26414838c3258f1e7da85f4fe2889ce50fb938314013d2cd64599e",
+      "floors": {
+        "load_min_ram_free_gib": 6.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "working_set_gib": 1.5,
+      "workload_collector": "run_k2_iq2_final_replay.run"
+    }
+  },
+  "scope_note": "Repeat the scoped attempts or record fresh capacity deferrals before rotating. All other unfinished cases retain their existing dispositions."
+}

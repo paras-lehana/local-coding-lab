@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-11",
+  "frozen_task": "sql_islands",
+  "source_reviews": [
+    "reports/2026-12-11-r1-distill32-cap0-cue-sql-source-review.json",
+    "reports/2026-12-11-magistral-concise-sql-exact-source-review.json"
+  ],
+  "isolated_grades": {
+    "deepseek-r1": {
+      "outcome": "grade-recorded",
+      "grade_sha256": "aa77f5df6ac25c7abed4dd453b16340ed0bd7d6435f47b61f08c2fc35cd58d1c",
+      "result": {
+        "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+        "outcome_sha256": "4bcda620fe1652282e5ca890065bbce0912a49194f7df761ce11a362c48e4c37",
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 0,
+        "checks_run": 20,
+        "all_frozen_checks_reached": true
+      },
+      "original_source_only_contract_pass": false
+    },
+    "magistral": {
+      "outcome": "grade-recorded",
+      "grade_sha256": "8deb7062e9e2d30f3ad2aaef176918b618aa7974dae6fffd9d5e8d331da7aca3",
+      "result": {
+        "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+        "outcome_sha256": "86a96dee2238144658af1a2477fb3554077ab3635068af05b18a0c8bfe3ce8eb",
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 0,
+        "checks_run": 20,
+        "all_frozen_checks_reached": true
+      },
+      "original_source_only_contract_pass": false
+    }
+  },
+  "unchanged_original_candidate_sources": true,
+  "duplicate_preview_recovery_after_grade": {
+    "outcome": "removed-exact-pages",
+    "removed": 1122,
+    "logical_bytes": 360136768,
+    "free_before_bytes": 5550669824,
+    "free_after_bytes": 5913042944,
+    "plan_sha256": "4b02d51f83b181879d64ca345bbe6b177cba1df77b206d8fc09a9f45a4ecec6e",
+    "receipt_sha256": "6c587e66ea13c36eb0f96b775499d1a537cd853a44d3aae275afb3f32765a09f"
+  }
+}
