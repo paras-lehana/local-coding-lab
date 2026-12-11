@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**11 December · reopen the real Qwen4 changed-rule path.** Recovered the archived isolation launcher only for the older saved-grade receipt check. Passed exact tool-history controls and registered the fresh Continue scope behind the capped DeepSeek run. [Editor preflight](../reports/2026-12-11-qwen4-editor-retry-after-r1-preflight.json)
+
+**11 December · reconcile both stock DeepSeek deadlines.** Verified that the owned CPU Job closed after both fixed literal requests reached the deadline without visible text. The comparison with a 32-token reasoning limit proceeds under the same native profile. [Closed evidence](../reports/2026-12-11-r1-distill32-stock-closed-literal-evidence.json)
+
 **11 December · admit the next installed model and record the greeting cutoff.** Ran the exact DeepSeek R1 Distill Qwen 32B IQ2_XXS CPU profile after the compiler closed. The greeting spent the full limit in reasoning. The Hindi case started. Verified the launch pin for a separate short reasoning-cap arm. [Native snapshot](../reports/2026-12-11-r1-distill32-native-greeting-deadline-snapshot.json)
 
 **11 December · continue the December engine trials and next-model queue.** Completed 14 independent Tandem CUDA objects after the full compiler queue hit the available-RAM guard. Verified the exact replay transport and required stream completion independently of token reuse. [Build and transport evidence](../reports/2026-12-11-tandem-targeted-cuda-and-wire-collector.json)
