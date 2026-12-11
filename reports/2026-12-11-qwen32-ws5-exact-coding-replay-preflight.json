@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-11",
+  "scope": "Exact preflight for the same SQLite then Python sequence and larger resident ceiling.",
+  "model": "Qwen3-32B IQ2_XXS",
+  "original_ceiling_gib": 4.0,
+  "candidate_ceiling_gib": 5.0,
+  "original_review_sha256": "4ff8544354e2ea5e7946dd3e48ba48e9dd20b4e4cfd27220bd62615511f68580",
+  "same_native_args_sha256": "bea70a4aa748a81aa786a6270509393ed20e61d02c4e8fe658cb20d912fc407b",
+  "same_case_contract": {
+    "suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "task_text": {
+      "sql_islands": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+      "ttl_lru": "3383e1e24fb23965296b15aaa4bc9f1c4a565f6aa16e92aba92ae56d33110c61"
+    },
+    "explicit_system": "You are a coding assistant.",
+    "output_tokens": 2048,
+    "deadline_per_case_seconds": 1200
+  },
+  "baseline_exact_ttl_packet_sha256": "6794da187c2e3c026792dfbb0c30a5c334cd1536a7c3fe5015de4cc9995af659",
+  "candidate_floors": {
+    "load_min_ram_free_gib": 9.125,
+    "load_min_commit_available_gib": 12,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "baseline_exit_capacity_receipt_sha256": "36fb97941a8e56fbdf14c88ad05f9cec6d004f7df73bea77cfcaed414b6639ff",
+  "observed_prior_handoff_available_gib": 9.407573699951172,
+  "separate_5p5_gib_source_trial_still_open": true,
+  "runtime_fingerprint_unchanged": true,
+  "dispatch_order": "Wait for the exact Qwen4 editor and then the isolated dense Qwen SQL grader. Recheck admission before launching."
+}

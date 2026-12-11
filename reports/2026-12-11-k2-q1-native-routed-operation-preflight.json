@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-11",
+  "scope": "Tiny synthetic two-expert graph through the exact Windows CPU backend; no weight file, listener or model inference.",
+  "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+  "exact_dlls_sha256": {
+    "ggml-base.dll": "865aa914198cfffed600e6273498152a450552c367cd1d75e8f8a98b68070f04",
+    "ggml-cpu-haswell.dll": "395d80c545e66e49ba3a51676916909d4a083bb91ea9ae20f86d9554cb5894ed",
+    "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40"
+  },
+  "operation": "ggml_mul_mat_id",
+  "weight_type": "Q1_0",
+  "input_type": "F32",
+  "width": 128,
+  "threads": 1,
+  "graph_arena_limit_bytes": 1048576,
+  "packed_weight_bytes": 72,
+  "selected_experts": [
+    1,
+    0
+  ],
+  "expected": [
+    256,
+    -256,
+    64,
+    -64
+  ],
+  "actual": [
+    255.984375,
+    -255.984375,
+    63.99609375,
+    -63.99609375
+  ],
+  "maximum_relative_error": 6.103515625e-05,
+  "status": 0,
+  "incoming_artifact_sha256": "2d952179ee86f720c449c7c7c1266d7e795e1cc2e76fd8071f26f111915f1025",
+  "incoming_header_sha256": "be6f1f08a537dc67b9b3b4e5b55e7757e6ce0257ad1fd2bbb27a5fa247962e0a",
+  "ggml_type_ids": {
+    "Q1_0": 41,
+    "F32": 0,
+    "I32": 26
+  },
+  "incoming_tensor_type_histogram": {
+    "0": 232,
+    "14": 1,
+    "41": 565
+  },
+  "routed_value_projection_types": {
+    "41": 45
+  },
+  "routed_ffn_projection_types": {
+    "41": 135
+  }
+}

@@ -21,6 +21,8 @@ The two finished replies establish native response coverage. This profile has no
 
 **Live Python decode sample.** The 175-token TTL/LRU request started visible output at **52.27 s**. During an **18.78 s** interval, the model used **73.53 CPU-seconds** and generated **24 visible characters**. The process recorded **10.88 million page faults**, and both the process and whole-volume E: read counters stayed flat. The process stayed at its **4 GiB** residence limit. If the 5.5 GiB arm keeps deferring, add a separately labeled **5.0 GiB** arm with the same 4.125 GiB admission margin. Repeat this exact packet and compare native decode, process faults and original code. Keep the 5.5 GiB trial open. [Read-only sample and counters](../../../reports/2026-12-11-qwen3-32b-iq2-4gib-ttl-decode-window.json)
 
+**Matched 5.0 GiB coding arm queued.** Its native command fingerprint, model, runtime, evidence pins, prompts, SQLite → Python order, 4K f16 KV and per-case budgets match the 4.0 GiB control. The only configuration changes are the process resident ceiling and the related minimum available RAM, which rises from **8.125 to 9.125 GiB**. The last deferred 5.5 GiB file arm observed 9.41 GiB against its separate 9.625 GiB gate. The new coding arm waits for the isolated SQL grader after the owned Qwen4 editor and rechecks fresh RAM, commit, engine ownership and event history. The 5.5 GiB source workflow stays open. [Verified command, cases and admission](../../../reports/2026-12-11-qwen32-ws5-exact-coding-replay-preflight.json)
+
 | Checklist item | Evidence and next step |
 |---|---|
 | Artifact and smoke | Done. Exact download, native reply hashes, actual output and owned cleanup verified. |

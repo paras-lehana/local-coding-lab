@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**11 December · verify the CPU operation used by the incoming K2 model.** Executed one small synthetic routed matrix multiply with the pinned runtime DLLs, then matched Q1_0 type IDs in the exact attention-value and feed-forward tensor headers. The result checks the operation and leaves the full checkpoint load and coding tests open. [K2 operation evidence](../reports/2026-12-11-k2-q1-native-routed-operation-preflight.json)
+
+**11 December · set up a controlled increase in resident RAM.** Rechecked the active Python stream and exact K2/editor/grade process handles. Verified a 5 GiB replay with identical command, frozen cases and stop floors, adding only 1 GiB to the working-set ceiling and admission. Registered the new worker after the grader and added read-only sampling of the active coding process's exit. [Comparison preflight](../reports/2026-12-11-qwen32-ws5-exact-coding-replay-preflight.json)
+
 **11 December · verify the next model's K/V assumptions.** Matched the exact K2 Q1 prefix and counted the real attention tensor names. Compared native KV storage code and the publisher config. Recorded one-slot projections at 2K through 512K and the converter tree's lack of a vision projector. The Q1 transfer remains queued behind dense Qwen. [K2 preflight](../reports/2026-12-11-k2-mova-q1-attention-cache-geometry.json)
 
 **11 December · continue the dense coding screen.** Verified SQL request, finish state, stream, original response and reviewed fence hashes. Registered the isolated grade against the exact queued editor PID. Kept inference, K2 handoff and editor order intact. [SQL evidence](../reports/2026-12-11-qwen32-iq2-frozen-sql-delivery-reviewed.json)
