@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-11",
+  "scope": "Published release assets, immutable source and CLI path verification. No fork binary or alternate weight set launched.",
+  "windows_release": {
+    "url": "https://github.com/internet-projects/looped-qwen4/releases/tag/llama-4066b9d-loop5",
+    "commit": "95d78ff348822e4ae354239ac1e0cc11f67756cd",
+    "llama_cpp_base": "4066b9d406ec1dd4f82809cd735f515adca607ce",
+    "patch": "llama.cpp/qwen4exp-loop.patch",
+    "patch_sha256": "d325ae4274bb436b5e4901daf6321ee9147fc4073e61c325768dd56664bbf1ef",
+    "stock_base_windows_mmap_source_sha256": "8e88f95e3955c84e9cb84075ecd09f1d84efda546280e4e17ce8a74f16b83c33",
+    "stock_base_windows_mmap_observation": "The named base invokes init_mappings(true) and retains the PrefetchVirtualMemory path when built with support. The loop-only patch does not change that path. Verify an isolated no-prefetch build or equivalent measured fresh admission before using the installed large Windows Q4 pack.",
+    "cpu_zip": {
+      "filename": "looped-qwen4-llama-win-x64-cpu.zip",
+      "bytes": 52170109,
+      "sha256": "c544da42ca62b912057be1311501fdace512a87bba099fb85c6fc9b97ae24cf6"
+    },
+    "converted_adapter": {
+      "filename": "looped-qwen4-loop.gguf",
+      "bytes": 93654944,
+      "sha256": "a9388bb7be806a0546b0605c7af93645a4a04b32b22c8593b1c96d9e37136dd0",
+      "bundle_note": "The release says the converted adapter is also in the zip. Verify its extracted digest before requesting it separately."
+    },
+    "commands_in_pinned_patch": ["--loop", "--loop-file", "--loop-cd"],
+    "source_behavior": {
+      "loop_depths_planned": [1, 2, 3],
+      "published_default_loopcd_for_two_passes": 0.2,
+      "published_default_loopcd_for_three_passes": 0.15,
+      "first_control_loopcd": 0.0,
+      "package_reports_reuse_of_loop4_binaries": true,
+      "known_older_release_issue": "Degenerate repeated token output under certain op-offload combinations. The current release cites a fix. Replicate the same-token and exact literal checks before further runs."
+    },
+    "local_compatibility": "Installed split Qwen4 Q4_K_M plus n-gram table has not been verified by this loader. Confirm GGUF recognition, shard and loop naming, initial mmap/read behavior and source-conditioned literal output under a fresh owned CPU scope. Hold the baseline weights and table fixed."
+  },
+  "linux_comparator": {
+    "url": "https://github.com/Synchopate/llama-modchip/releases/tag/v3.4.0",
+    "commit": "ee9145975ebb49852251c198131c06da0bb2bfbe",
+    "asset": "llama-server-modchip-linux-x86_64-avx2",
+    "bytes": 25139672,
+    "sha256": "f42d60bf90178dd8e0770bd095183df4fc727fd2a2449174fc3148eeb47c803c",
+    "adapter_contract": "Publisher release consumes a default_t3 Safetensors directory via --loop-adapter. Its CPU published benchmark uses a different MaxQ pack and speculative routing. WSL or a native source build needs its own admission and matched plain control."
+  },
+  "sequence": [
+    "Compare the installed stock baseline with the Windows fork at one pass and drafting disabled. The fork must demonstrate an exact literal and the same supplied-source render before measuring additional passes.",
+    "In the same fork use one, two and three passes with LoopCD explicitly zero, identical target tensors, one slot, fixed occupied input, and fixed sampling and output budget.",
+    "Test publisher LoopCD coefficients in separate arms after the pass-only comparison. Track time to first visible output, total time, reasoning tokens, effective cache growth and original executable score.",
+    "Only advance if the fork preserves source fidelity and correctness. Retain independently timed results for linked instructions, a changed rule and a hard code task."
+  ]
+}

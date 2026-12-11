@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**11 December · verify dense Qwen closing evidence.** Compared all seven request hashes and file returns, reconstructed the six tool turns and the truncated final from original stream bytes, and checked the complete monitored event history across native exit. Confirmed the next arm deferred on RAM and the lower-ceiling coding worker took the slot. [Model record](model-research/2026-12-11/qwen3-32b-iq2.md)
+
+**11 December · check the article's reasoning shortcut on Windows.** Read both fork releases and the pinned Windows option parser. Recorded a same-target one-pass entry check and a pass-only comparison with explicit zero extrapolation. The CPU ZIP and adapter are still only release pins. [Windows comparison plan](../reports/2026-12-11-qwen4-loop-windows-loader-route.json)
+
 **11 December · continue the article plan and live tests.** Reopened the December article plan and measured runtime state. Verified the first two source returns from dense Qwen3-32B and started passive observation of the owned 4 GiB exit. Refreshed the Bonsai packs from immutable publisher metadata and added the same-file engine and drafting controls. Qwen3's final, the guarded K2 transfer and Qwen4's changed-rule witness remain queued. [Updated status](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)
 
 **11 December · verify admission and the adopted evidence table.** Checked the exact pre-workbench stop against the published native scope, preserved the original deferral and verified the fresh worker's reference threshold and dependency. Matched all 107 receipt hashes for the adopted table and confirmed the next Qwen3-32B native handle is live. [Editor admission](../reports/2026-12-11-qwen4-continue-post-edit-outer-gate-deferral.json) · [Coverage index](experiment-matrix.md)

@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-11",
+  "scope": "Passive Windows memory observation around the exact Qwen3-32B file-run exit, while the desktop stayed open.",
+  "command_sha256": "3f178440de71f1012ddb41abc8723685e31192a4673708c0d33055fe302de601",
+  "sample_receipt_sha256": "8c3fa915db2aec535a0b3719662d86246ab284ad22c4e3481eb361eea37077bf",
+  "native_receipt_sha256": "e736d40d48a4e01cc5a7d5f8a2e3d739dfeffeb07a7d99cb174224262fb2d05f",
+  "before": [
+    {
+      "available_ram_bytes": 5595439104,
+      "native_working_set_bytes": 4294983680,
+      "relative_seconds": -13.514999999999418
+    },
+    {
+      "available_ram_bytes": 5406060544,
+      "native_working_set_bytes": 4294983680,
+      "relative_seconds": -12.014999999999418
+    },
+    {
+      "available_ram_bytes": 5506424832,
+      "native_working_set_bytes": 4294983680,
+      "relative_seconds": -10.514999999999418
+    },
+    {
+      "available_ram_bytes": 5230501888,
+      "native_working_set_bytes": 4294971392,
+      "relative_seconds": -9.014999999999418
+    },
+    {
+      "available_ram_bytes": 5485830144,
+      "native_working_set_bytes": 4294983680,
+      "relative_seconds": -7.514999999999418
+    },
+    {
+      "available_ram_bytes": 5412155392,
+      "native_working_set_bytes": 4294995968,
+      "relative_seconds": -6.014999999999418
+    },
+    {
+      "available_ram_bytes": 5370425344,
+      "native_working_set_bytes": 4294770688,
+      "relative_seconds": -4.514999999999418
+    },
+    {
+      "available_ram_bytes": 5573812224,
+      "native_working_set_bytes": 4294979584,
+      "relative_seconds": -3.014999999999418
+    },
+    {
+      "available_ram_bytes": 5359083520,
+      "native_working_set_bytes": 4294881280,
+      "relative_seconds": -1.5
+    },
+    {
+      "available_ram_bytes": 5523169280,
+      "native_working_set_bytes": 4294680576,
+      "relative_seconds": 0.0
+    }
+  ],
+  "after": [
+    {
+      "available_ram_bytes": 9934946304,
+      "native_working_set_bytes": null,
+      "relative_seconds": 1.5
+    },
+    {
+      "available_ram_bytes": 9970348032,
+      "native_working_set_bytes": null,
+      "relative_seconds": 3.0
+    },
+    {
+      "available_ram_bytes": 9965547520,
+      "native_working_set_bytes": null,
+      "relative_seconds": 4.5
+    },
+    {
+      "available_ram_bytes": 9957937152,
+      "native_working_set_bytes": null,
+      "relative_seconds": 6.0
+    },
+    {
+      "available_ram_bytes": 9983725568,
+      "native_working_set_bytes": null,
+      "relative_seconds": 7.5
+    }
+  ],
+  "first_available_delta_bytes": 4411777024,
+  "sample_gap_seconds": 1.5,
+  "system_ram_total_gib": 63.909725189208984,
+  "next_arm": {
+    "state": "capacity-deferred",
+    "cap_gib": 5.5,
+    "available_gib_observed": 9.407573699951172,
+    "available_gib_required": 9.625,
+    "commit_available_gib": 30.030235290527344,
+    "commit_available_gib_required": 12
+  },
+  "other_inference": {
+    "ollama_loaded_models_queried_during_arm": 0
+  },
+  "interpretation": "Available RAM is a system counter. A process working set is a separate measurement. The app set was left open and no manual trim or termination was issued."
+}

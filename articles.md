@@ -56,6 +56,8 @@ Read ten supplied articles in full and the Strata article supplied in the messag
 
 **11 December · compact baseline refinement.** Prism publishes six Bonsai 2.5 GGUFs across three same-weight packings and their MTP counterparts. All six headers have matching trunk shapes and the same template. The MTP files add one declared prediction layer. Test the same plain Q2_0 in both runtimes first, then the three plain packings in one supported Prism build. Use the same MTP-bearing file for draft off and on. Keep the known Hindi, NaN and source-freshness checks. That order can identify runtime and inference problems before proposing fine-tuning. [Exact publisher metadata](reports/2026-12-11-bonsai25-packing-draft-publisher-pins.json) · [Bounded headers](reports/2026-12-11-bonsai25-packing-draft-header-preflight.json) · [Prism format documentation](https://github.com/PrismML-Eng/Bonsai-demo/blob/main/MODEL-FORMATS.md)
 
+**11 December · native route for repeated layers.** The cited 268 MB overlay is for Flash-Next. Qwen4 has a distinct loop and a pinned Windows CPU fork. Its source advertises separate pass-count and extrapolation controls. Test one, two and three passes with extrapolation disabled and the same target weights, texts and budgets before testing the publisher's pass-specific coefficients. [Qwen4 loader and adapter pins](reports/2026-12-11-qwen4-loop-windows-loader-route.json)
+
 ## 8 December · decisions for the RTX 3080
 
 | Source | What holds up | What to try next |
