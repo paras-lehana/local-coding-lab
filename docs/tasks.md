@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · check E: table-preview recovery.** Size and manifest agreement identified **1,034** page candidates in **42** private previews, totaling about **303 MiB** logical. A real public-page match and disposable positive and changed-byte controls passed. The cleanup waits for the queued SQLite grade and fresh idle checks, then verifies each duplicate against Git and the public copy. [Queued cleanup preflight](../reports/2026-12-11-table-preview-idle-cleanup-preflight.json)
+
 **11 December · review DeepSeek's first frozen SQLite answer.** The 4K CPU q8 arm with the zero-token cue delivered visible text at **126.11 s** and a complete reply at **560.61 s** (0.25 tok/s decode). A prose preamble failed the query-only instruction, and the query uses UNION ALL without constructing interval unions. The TTL/LRU request followed. The exact reviewed SQL is queued for the existing isolated checks after this serial inference chain closes. [Pinned original source review](../reports/2026-12-11-r1-distill32-cap0-cue-sql-source-review.json)
 
 **11 December · adopt DeepSeek's six file replays.** The canonical ledger now has **1,490 attempts**, **1,635 configurations** and **357 columns**. All **1,484** prior seals match. The new rows preserve two inline and four archived deadlines without assigning correctness scores. [Paged tables](../reports/2026-12-11-experiment-tables-r1-distill32-file-replays-v1/index.md) · [Adoption and artifact hashes](../reports/2026-12-11-r1-distill32-file-replays-canonical-adoption.json)

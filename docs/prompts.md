@@ -5874,3 +5874,5 @@ nativeON outputs and actual VS Code coding remain pending. No permission questio
 2026-12-11 21:01 IST continuation. Adopted the six published DeepSeek file replays into the canonical ledger. All 1,484 earlier seals match, 1,490 attempts now cover 1,635 configurations. The frozen coding lane continues with exact-process RAM sampling and a terminal capture verifier. Code scores remain pending.
 
 2026-12-11 21:06 IST continuation. DeepSeek cap0-cue completed the frozen SQLite reply in 560.61 seconds. Source-only format failed and the reviewed query lacks interval merging. Pinned the exact original answer, rejected a changed hash and verified its isolated grade observer is waiting on the serial native chain. Execution and the TTL/LRU result remain pending.
+
+2026-12-11 21:09 IST continuation. Checked 42 manifest-matched private paged-table previews. The 303 MiB figure is a logical estimate before full validation. Verified one actual exact public copy, proved the changed-byte refusal, and registered the cleanup observer after the SQLite grader. No campaign preview deletion ran at this step.

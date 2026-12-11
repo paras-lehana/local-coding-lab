@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-11",
+  "scope": "Read-only candidate inventory and exact-copy safeguards for published table previews",
+  "metadata_candidate_directories": 42,
+  "metadata_candidate_page_files": 1034,
+  "estimated_logical_mib_before_individual_hash_validation": 303.26,
+  "free_e_bytes_at_report": 5764485120,
+  "verified_sample_public_page": "reports/2026-12-07-experiment-tables-bonsai-sarvam-v2/page-0001.md",
+  "verified_sample_bytes": 524118,
+  "source_revision": "f2533fe6be3aa78f8b27a811e37468209a9f0a9b",
+  "controls": [
+    "Exact public blob, digest, top-level safe path, and regular unshared file checks",
+    "A changed-byte private control remained on disk",
+    "An exact private control was removed with the original public page byte-identical"
+  ],
+  "cleanup_controller_sha256": "2427201bed7dbf901e76c927c46ba1b16ea21d73ab62a9e064c22b5067192fd2",
+  "serial_predecessor": "Completion of the queued original DeepSeek SQLite isolated grade",
+  "cleanup_waiting_observer_verified": true,
+  "actual_campaign_preview_files_removed_at_preflight": 0
+}
