@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December · close Mistral's first coding reply and continue to Python.** The exact 119-token SQLite query returned a full answer at **257.062 s**. The review pinned the original request, streamed output and visible source with its syntax issues. The verified grade observer waits for the serial queue and an idle backend. The next exact **175-token** Python request is in generation. A passive observer tracks available RAM around the owned server exit. [SQLite source review](../reports/2026-12-12-mistral-small32-ws35-first-frozen-sql-review.json)
+
 **12 December · start the Mistral coding scope.** The Qwen4 same-chat setter
 reached at most **8.32 GiB** available across 12 samples. Its **9 GiB** entry
 floor deferred the workbench before a native load or request. Mistral Small

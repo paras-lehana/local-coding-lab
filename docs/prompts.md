@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · follow Mistral into the frozen coding cases.** Verified the 119-token request, native counters and terminal chat stream against the unchanged SQLite reply. Reviewed the whole query, checked the pinned isolation adapter and registered the grade after the last serial worker. Verified the Python request sent afterward and started passive RAM sampling for the eventual owned exit. [Exact review](../reports/2026-12-12-mistral-small32-ws35-first-frozen-sql-review.json)
+
 **12 December · December article follow-up.** Reread the methodology,
 reporting checklist and supplied article decisions. Preserve separate claims
 for Qwen4 prefill, Strata and Tandem expert placement, learned adapters, and

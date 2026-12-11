@@ -1,0 +1,73 @@
+{
+  "schema": "local-coding-lab-mistral-first-frozen-sql-review-v1",
+  "review_date": "2026-12-12",
+  "model": "Mistral Small 3.2 24B Instruct 2506 UD-IQ2_XXS",
+  "profile": {
+    "anchor_receipt_sha256": "b4f828e17e31ddeb2a4d186e1a5128c54f4fac8bd8b8e2eb49fef10936374c3b",
+    "short_system_receipt_sha256": "bf42e52af537296e149b08d11fdadce5ce2bfc8cee594b305d93b03b8da41b21",
+    "native_args_sha256": "4c921e97fa373286606503b9b2f136f409e84779025f98f9edee53a6e0be8f5b",
+    "memory_floors": {
+      "load_min_ram_free_gib": 7.625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "working_set_gib": 3.5,
+    "model_artifact_sha256": "b1bbe74d0b4c094c1b38bb6625415e4574f098119c10ba12c134a67574a17b2c",
+    "context_tokens": 4096,
+    "slots": 1,
+    "device": "CPU",
+    "kv": "CPU f16",
+    "temperature": 0,
+    "seed": 73,
+    "generated_token_limit": 2048,
+    "deadline_seconds": 1200
+  },
+  "review_pins": {
+    "preflight_metadata_sha256": "c18c020869a0c2f381b919c694d8f642991c6b458a84e520fa7e12c4e3a8d57d",
+    "admission_sha256": "29dfec8934a89e49ed9739c326d2a01ebadd49247044a42765f32d0c374806ae",
+    "command_sha256": "4f363a5353c000b161e1a19ad3d6af1ab22fdfdb3a9a2db1faa58d3963304a83",
+    "case_sha256": "a2d18c69edf597d9c9aac697ed46dc117d0e7f4763b5a1ca6e62e18018669395",
+    "render_sha256": "42128d3cfeff9d57f2086421a84b2fc6a2dc77664484874b15c8eca7020f131b",
+    "stream_sha256": "8e64cf26ca654a41a41515f6bb4674cd0b877f205e6ffd2ef1700834fd6ed40e",
+    "request_sha256": "567b3d8da55aadaf13e0d521838e998d97a7244ef3b70bed9375e7919f565bc2",
+    "response_sha256": "78b7ca721cce57124631c292d94704f987a062ce77a85c5431bf742d58283b8e",
+    "visible_source_sha256": "90b24f4de127bee231534d8c3e87addab86bcbb6e9aec49144b4c67c214a91e4"
+  },
+  "result": {
+    "status": "complete",
+    "finish_reason": "stop",
+    "visible_characters": 256,
+    "reasoning_characters": 0,
+    "input_tokens": 119,
+    "output_tokens": 82,
+    "first_visible_seconds": 26.75,
+    "wall_seconds": 257.06200000000536,
+    "prefill_seconds": 26.686862,
+    "decode_tokens_per_second": 0.35168746658507755
+  },
+  "source_review": {
+    "selection": {
+      "kind": "whole-answer"
+    },
+    "presentation": "raw SQL without explanation or fence",
+    "findings": [
+      "LEPT is not a stock SQLite function.",
+      "The WINDOW clause puts MAX(end) in the window-name position and contains a SELECT where SQLite expects a window definition.",
+      "The predicate start <= end admits empty intervals. Grouping by resource and start cannot merge intervals at different starts in this query."
+    ],
+    "executed": false,
+    "behavior_grade": null
+  },
+  "later_case": {
+    "task": "ttl_lru",
+    "native_input_tokens": 175,
+    "request_sha256": "33d43e011ea351f435b2c9b83cb55a44037af8998a0349e5cb6c23e2f90d94f1",
+    "status_at_review": "dispatched"
+  },
+  "source_review_scope": "Review the exact raw source. Do not assign an isolated score before the owned native scope closes and the frozen sandbox is idle.",
+  "preflight_reference": "reports/2026-12-11-mistral-small32-next-frozen-code-preflight.json"
+}

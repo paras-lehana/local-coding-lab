@@ -1,5 +1,7 @@
 # Current model comparison
 
+**12 December · Mistral Small 3.2 UD-IQ2_XXS.** The concise 4K CPU profile finished its first frozen SQLite reply in **257.062 s**. Its raw response is query-only. Source review found an invalid window definition and an interval filter that admits empty rows. The executable score remains open. [Original-answer review](../reports/2026-12-12-mistral-small32-ws35-first-frozen-sql-review.json)
+
 **12 December · Sarvam 30B Indic IQ2_M.** At 2K with CPU f16 KV, thinking on
 produced exact READY in **17.703 s**. English off and both Hindi arms emitted
 only reasoning up to the 192-token cap. This qualifies a new model identity.
