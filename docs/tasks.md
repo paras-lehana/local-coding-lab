@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · register Mistral as the next installed coding model.** Rechecked the exact weight and its earlier closed 4K command. Validated all three frozen requests with the concise system text and original code budgets. The live gate will check available memory after DeepSeek closes. [Verified next checkpoint](../reports/2026-12-11-mistral-small32-next-frozen-code-preflight.json)
+
 **11 December · freeze and queue nine DeepSeek code requests.** Pinned the three short prompts, exact stock template token IDs, and unchanged 2,048-token/1,200 s limits. Revalidated matched request generation and checked that a changed live render stops before inference. The coding owner is waiting for the existing 3 GiB inline contrast. [Native queue preflight](../reports/2026-12-11-r1-distill32-frozen-code-cue-matrix-preflight.json)
 
 **11 December · start the 4K archive matrix and queue the RAM follow-up.** Verified prompt bytes and token IDs in the live stock q8 arm. The future 3 GiB inline replay keeps the original model command and all request fields fixed. The 2 GiB passive exit sample supports testing that ceiling under fresh admission. [Model checklist](model-research/2026-12-11/deepseek-r1-distill-32b-iq2.md)

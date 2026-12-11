@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · continue the plan beyond DeepSeek.** Mistral Small 3.2 is queued on the same SQLite, TTL/LRU, and TypeScript questions. The report records its own cache and prompt settings for comparison. [Next model preflight](../reports/2026-12-11-mistral-small32-next-frozen-code-preflight.json)
+
 **11 December · carry the DeepSeek plan into executable coding checks.** Verified the local prompt and tokenizer closure for three frozen code tasks and three reasoning conditions. Native collection follows the running source comparisons, and completed code will need independent isolation. [Frozen coding preflight](../reports/2026-12-11-r1-distill32-frozen-code-cue-matrix-preflight.json)
 
 **11 December · keep the cue grades and follow up on residency.** The six transition results preserve raw failures and the separate newline comparison. The 4K stock arm reached its pinned prompt. The next exact inline contrast changes only the resident limit and entry headroom. [Sealed attempts](../reports/2026-12-11-experiment-tables-r1-distill32-transition-v1/index.md)

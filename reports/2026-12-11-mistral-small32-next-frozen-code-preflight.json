@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-11",
+  "scope": "Prepare the installed Mistral Small checkpoint as the next serial coding model.",
+  "model": "Mistral Small 3.2 24B Instruct 2506 UD-IQ2_XXS",
+  "configuration": {
+    "anchor_receipt_sha256": "b4f828e17e31ddeb2a4d186e1a5128c54f4fac8bd8b8e2eb49fef10936374c3b",
+    "short_system_receipt_sha256": "bf42e52af537296e149b08d11fdadce5ce2bfc8cee594b305d93b03b8da41b21",
+    "native_args_sha256": "4c921e97fa373286606503b9b2f136f409e84779025f98f9edee53a6e0be8f5b",
+    "memory_floors": {
+      "load_min_ram_free_gib": 7.625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "working_set_gib": 3.5,
+    "model_artifact_sha256": "b1bbe74d0b4c094c1b38bb6625415e4574f098119c10ba12c134a67574a17b2c"
+  },
+  "reference_file_scope_sha256": "aaa184471fd8282537d5da7d0ba59c9c439e61f43a252ce0a75ef5f8a025cb4f",
+  "reference_compact_system_scope_sha256": "699d0cc21352c096bf54578ce0d4f3b0715e8a5a10a7d0b164648826470dfc62",
+  "frozen_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "controller_sha256": "3e6eed9156218e7269ff6c0175d875a227dbaa4c822a0b1a2058c2e013d05b03",
+  "task_prompt_sha256": {
+    "sql_islands": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+    "ttl_lru": "3383e1e24fb23965296b15aaa4bc9f1c4a565f6aa16e92aba92ae56d33110c61",
+    "ts_validation": "1a23a5f679558fa3242562447508dc001d4d4f16f9571f105804987cf2dadc7e"
+  },
+  "system_message": "Follow the user's exact output format.",
+  "context_tokens": 4096,
+  "output_tokens": 2048,
+  "deadline_seconds": 1200,
+  "cache": "CPU f16",
+  "comparison_limits": "The question bytes, answer cap and case deadline match the queued DeepSeek coding tasks. System text, cache and working-set ceiling have their own recorded settings.",
+  "offline_transport_check": "All three requests passed with their exact source question, system string, token count accounting, and ungraded raw source capture.",
+  "queue": "The verified live observer waits behind DeepSeek coding before a fresh native admission.",
+  "native_results": null
+}

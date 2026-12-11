@@ -48,6 +48,8 @@ For instruction-heavy coding, the working lead is Qwen4 high capped at 512, with
 
 ## Done and pending
 
+**11 December · queue the next installed checkpoint.** Mistral Small 3.2 automatically follows the DeepSeek coding lane on the same three frozen questions. The Mistral profile keeps its concise system message and previously measured 4K f16 launch. Its weight stays in place for the comparison. [Mistral code preflight](../../../reports/2026-12-11-mistral-small32-next-frozen-code-preflight.json)
+
 **11 December · register the next coding lane.** Three DeepSeek reasoning settings now queue behind the live archive and residency comparisons. All arms use the same frozen SQLite, Python, and TypeScript questions and share the exact stock 4K q8_0 command. The active historical replay allocated 544 MiB of CPU KV and finished processing its 1,454 input tokens. Its generation and grade are still pending. [Verified code settings](../../../reports/2026-12-11-r1-distill32-frozen-code-cue-matrix-preflight.json)
 
 **11 December · the four-arm comparison is running.** The stock q8_0 server accepted the exact 1,454-token archived packet. Six additional completed literal attempts joined the sealed matrix without changing older attempts. The original 2K inline deadline led to a separate 3 GiB resident rerun queued behind this comparison. [Current matrix](../../experiment-matrix.md) · [Native run order](../../model-research/2026-12-11/deepseek-r1-distill-32b-iq2.md)
