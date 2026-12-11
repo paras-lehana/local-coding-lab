@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · advance K2 from the Q1 sampler comparison to exact IQ2 planning.** Reconstructed the six unaltered short replies and compared the request fields against the prior high-effort controls. Checked the stronger quant's pinned range and both optional restore ranges on the measured E: capacity. Kept the original file and coding conditions open. [Closed sampler result](../reports/2026-12-11-k2-q1-publisher-sampling-closed.json) · [IQ2 margins](../reports/2026-12-11-k2-iq2-transfer-margin-after-q1.json)
+
 **11 December · verify K2 startup and terminal replies.** Bound the full transfer checksum, the owned CPU listener, the measured KV allocation, all four SSE finals and clean closure. Registered a separate publisher-sampling replay. Captured Qwen4's second admission deferral and checked all twenty network-isolated SQLite assertion failures against the exact dense Qwen response. [K2 result](../reports/2026-12-11-k2-q1-cpu2k-first-qualification.json) · [Dense Qwen SQL grade](../reports/2026-12-11-qwen32-iq2-original-sql-isolated-grade.json)
 
 **11 December · prepare the next K2 file test during transfer.** Verified low and high file commands using an in-process mock transfer record and confirmed the exact executable argument difference and benchmark fixture pins. Registered the waiting worker behind the 5 GiB dense Qwen replay. The file run still requires a complete visible short answer and a clean K2 Job closure. [K2 follow-up](../reports/2026-12-11-k2-q1-files-effort-pair-preflight.json)

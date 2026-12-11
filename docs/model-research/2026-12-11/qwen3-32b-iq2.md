@@ -27,6 +27,8 @@ The two finished replies establish native response coverage. This profile has no
 
 **Isolated SQL grade.** The unchanged fenced query executed in the sandbox and scored **0/20**. All twenty checks reached their assertions and found incorrect rows. The source-only formatting failure remains separate. The 5.0 GiB replay is checking fresh RAM. [Original SQL grade](../../../reports/2026-12-11-qwen32-iq2-original-sql-isolated-grade.json)
 
+The 5.0 GiB coding replay deferred before review or launch at **8.65 GiB** against **9.125 GiB** available RAM. The **29.50 GiB** available commit passed its entry floor. Both higher-residency measurements remain pending. The serial queue advanced to K2's publisher-sampling control. [5 GiB deferral receipt](../../../reports/2026-12-11-qwen32-ws5-native-admission-deferred.json)
+
 | Checklist item | Evidence and next step |
 |---|---|
 | Artifact and smoke | Done. Exact download, native reply hashes, actual output and owned cleanup verified. |

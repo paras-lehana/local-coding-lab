@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-11",
+  "scope": "K2 Q1 sampling pair on the exact two short prompts and matched budget.",
+  "checkpoint": "K2-Horizon-MoVA-36B-A4B Q1_0",
+  "native_receipt_sha256": "9d2911d0a8c5087b1f9f1f1bb41083c37f802278118b53a219c2664e13ba777b",
+  "result_sha256": "32d5768f4da195b2e549282011a68e4e25c0438c241f54190eb3b7157f9bf28e",
+  "same_baseline_native_args_sha256": "bd0bb41fa6f2660406ef281ee7d96f57a02654d284742db57f51aff9f9da6bcc",
+  "sampler_preflight_sha256": "4ec5a07ac401f00f06352b836955d975dad3a7c06f23f4a9161d52133f7e5b57",
+  "ready_seconds": 4.7189999999973224,
+  "reasoning_128_activations": 6,
+  "forced_reasoning_ends_observed": 5,
+  "cases": {
+    "hi-greedy-73": {
+      "status": "incomplete",
+      "finish_reason": "length",
+      "visible_nonempty": true,
+      "matched_literal": false,
+      "request_sha256": "345b985a961c8e52882fe04370a043deadf6361380a8697b1283bb61866bbbb3",
+      "response_sha256": "63b2c1f0c91daf808707a656290ec2aa7f68a88c70dd871fa677c25063aa1287",
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 17,
+        "prompt_ms": 954.691,
+        "prompt_per_token_ms": 56.15829411764706,
+        "prompt_per_second": 17.806808695169433,
+        "predicted_n": 192,
+        "predicted_ms": 19037.342,
+        "predicted_per_token_ms": 99.67194764397907,
+        "predicted_per_second": 10.032913208156895
+      },
+      "usage": {
+        "completion_tokens": 192,
+        "prompt_tokens": 17,
+        "total_tokens": 209,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 20.062999999994645,
+        "finish_reason": "length",
+        "first_event_seconds": 1.0159999999959837,
+        "first_content_seconds": 14.046999999998661,
+        "error": null
+      },
+      "original_visible_sha256": "deb5f960dd8912f3c7163c51a475d13b2fe61aa8602cd05ec1e5232e788d1d5a",
+      "visible_characters": 172,
+      "original_stream_sha256": "6fab845ea8df52916c9ffe5b67f397dd6e0a97f6423f3d4a729c6980bc788e8f",
+      "first_visible_seconds": 14.046999999998661,
+      "native_and_literal_both_passed": false
+    },
+    "hi-publisher-73": {
+      "status": "incomplete",
+      "finish_reason": "length",
+      "visible_nonempty": true,
+      "matched_literal": false,
+      "request_sha256": "b264a78c01e31950564c0e2d368e03a605cd44a553d6faf11d5445aaf669cb4a",
+      "response_sha256": "f0c7cf5efa22189419f4891441563488ba8d3cea6aa511a0d5fafcc8f9205c11",
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 17,
+        "prompt_ms": 911.349,
+        "prompt_per_token_ms": 53.60876470588236,
+        "prompt_per_second": 18.65366615862858,
+        "predicted_n": 192,
+        "predicted_ms": 20642.254,
+        "predicted_per_token_ms": 108.07462827225132,
+        "predicted_per_second": 9.252865505869659
+      },
+      "usage": {
+        "completion_tokens": 192,
+        "prompt_tokens": 17,
+        "total_tokens": 209,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 21.60899999999674,
+        "finish_reason": "length",
+        "first_event_seconds": 0.9689999999973224,
+        "first_content_seconds": 15.0,
+        "error": null
+      },
+      "original_visible_sha256": "e360ff52cffad0b7555c90b2095b1f9dcf56b42e29939c35b77ede74790a0325",
+      "visible_characters": 169,
+      "original_stream_sha256": "e125e049762456899287502014507e0181497be8f3d14c465c66dfe9246e72d5",
+      "first_visible_seconds": 15.0,
+      "native_and_literal_both_passed": false
+    },
+    "hi-publisher-74": {
+      "status": "incomplete",
+      "finish_reason": "length",
+      "visible_nonempty": true,
+      "matched_literal": false,
+      "request_sha256": "30d25e6eafa66dab3b7b928e479dad1e3a7695681071558d98e8b063fce1b960",
+      "response_sha256": "c7aaaf3266227d87d7d31be89998608823a41a63f29c2f4c39e7dfe953e20c7b",
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 17,
+        "prompt_ms": 813.296,
+        "prompt_per_token_ms": 47.840941176470594,
+        "prompt_per_second": 20.902598807814126,
+        "predicted_n": 192,
+        "predicted_ms": 21049.189,
+        "predicted_per_token_ms": 110.2051780104712,
+        "predicted_per_second": 9.07398380051602
+      },
+      "usage": {
+        "completion_tokens": 192,
+        "prompt_tokens": 17,
+        "total_tokens": 209,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 21.92199999999866,
+        "finish_reason": "length",
+        "first_event_seconds": 0.8589999999967404,
+        "first_content_seconds": 15.139999999999418,
+        "error": null
+      },
+      "original_visible_sha256": "6e2e19a272d7bac98a00d5fb7f2a848bdea2fc982322f608a0266b1eab16c486",
+      "visible_characters": 178,
+      "original_stream_sha256": "b87978ee65ae3ce05ebf05434c3c6594615eda43cef0e0ba30763f28e760de52",
+      "first_visible_seconds": 15.139999999999418,
+      "native_and_literal_both_passed": false
+    },
+    "hindi-greedy-73": {
+      "status": "incomplete",
+      "finish_reason": "length",
+      "visible_nonempty": true,
+      "matched_literal": false,
+      "request_sha256": "be8229fbdda6405552630b02e73bc9b6f57b4ede670bdaa72ef61960b8802322",
+      "response_sha256": "407c66807506a3b2dd0c9f09e25218db5017c81bd6b405547500e4af7a31e3cd",
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 34,
+        "prompt_ms": 1594.187,
+        "prompt_per_token_ms": 46.88785294117647,
+        "prompt_per_second": 21.32748542046824,
+        "predicted_n": 192,
+        "predicted_ms": 17878.72,
+        "predicted_per_token_ms": 93.60586387434556,
+        "predicted_per_second": 10.683091406991105
+      },
+      "usage": {
+        "completion_tokens": 192,
+        "prompt_tokens": 34,
+        "total_tokens": 226,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 19.51600000000326,
+        "finish_reason": "length",
+        "first_event_seconds": 1.6410000000032596,
+        "first_content_seconds": 13.56300000000192,
+        "error": null
+      },
+      "original_visible_sha256": "ac642ebc4f47c34e129ddd621a5f59bf96611e5431c177912b452ae90a14a474",
+      "visible_characters": 127,
+      "original_stream_sha256": "44920c5c399723ca8f0f75939d18248288d1f418a75095bf8314cdbfb95035b1",
+      "first_visible_seconds": 13.56300000000192,
+      "native_and_literal_both_passed": false
+    },
+    "hindi-publisher-73": {
+      "status": "incomplete",
+      "finish_reason": "length",
+      "visible_nonempty": true,
+      "matched_literal": false,
+      "request_sha256": "d45dfece2a7be511102ddaff3525b6f02c60abfb260fe6404bee75c880f15c0d",
+      "response_sha256": "e6d5289c0dc7dd63314e85b9fd78a81e640fc4da9fab4f8ea6db35f2f6d7e396",
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 34,
+        "prompt_ms": 1712.506,
+        "prompt_per_token_ms": 50.367823529411766,
+        "prompt_per_second": 19.85394503727286,
+        "predicted_n": 192,
+        "predicted_ms": 20760.815,
+        "predicted_per_token_ms": 108.69536649214659,
+        "predicted_per_second": 9.200024180168265
+      },
+      "usage": {
+        "completion_tokens": 192,
+        "prompt_tokens": 34,
+        "total_tokens": 226,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 22.531000000002678,
+        "finish_reason": "length",
+        "first_event_seconds": 1.7660000000032596,
+        "first_content_seconds": 15.610000000000582,
+        "error": null
+      },
+      "original_visible_sha256": "fac3d292ebf7bc666713cf2a8fbb3d11e134433caf86251d1d4bdda0b3a7695e",
+      "visible_characters": 174,
+      "original_stream_sha256": "9baea2cdd4a87722c2fcb9b7fe6120093041c412efe67eb77243fe3855c61dcc",
+      "first_visible_seconds": 15.610000000000582,
+      "native_and_literal_both_passed": false
+    },
+    "hindi-publisher-74": {
+      "status": "incomplete",
+      "finish_reason": "stop",
+      "visible_nonempty": false,
+      "matched_literal": false,
+      "request_sha256": "ed26b667f655d5ff73b089eed4ea0579177f262ebb5209719304a6f6f5b0b0e3",
+      "response_sha256": "e205276a5866c721a70a0a98a0a38b825ab042873a25ab73b1c767d97b0331cd",
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 34,
+        "prompt_ms": 1659.633,
+        "prompt_per_token_ms": 48.81273529411765,
+        "prompt_per_second": 20.486456945601827,
+        "predicted_n": 6,
+        "predicted_ms": 517.973,
+        "predicted_per_token_ms": 103.59459999999999,
+        "predicted_per_second": 9.653012801825579
+      },
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 34,
+        "total_tokens": 40,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 2.2340000000040163,
+        "finish_reason": "stop",
+        "first_event_seconds": 1.7190000000045984,
+        "first_content_seconds": null,
+        "error": "empty_or_tool_only_answer"
+      },
+      "original_visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "visible_characters": 0,
+      "original_stream_sha256": "dea2b110134bb67899a0c549f86d0950613ead99f466d85fbc231b5bb4fb5b15",
+      "first_visible_seconds": null,
+      "native_and_literal_both_passed": false
+    }
+  }
+}

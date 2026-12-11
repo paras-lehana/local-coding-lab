@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-11",
+  "scope": "Live disk arithmetic and immutable GGUF restore prefix check. No file was rotated and no IQ2 download started.",
+  "prior_k2_q1_sampler_report_sha256": "ad5ad8fc8477bd506241ad3b27efbbd640a65d0c5b634700e10bec807c033f92",
+  "incoming_iq2_xxs": {
+    "filename": "K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+    "bytes": 10640708064,
+    "expected_sha256": "fbb995491ce8b999d644f53ec47cfee931e9e4f40f2e09c5f59af1223ee9e397",
+    "url": "https://huggingface.co/bartowski/K2-Horizon-MoVA-36B-A4B-GGUF/resolve/67c2e8af33a85a9cb168bbb10df0da5020b5c863/K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+    "revision": "67c2e8af33a85a9cb168bbb10df0da5020b5c863",
+    "gguf_prefix_sha256": "a46f9912d1a4ad36d8abe9ca68268e7a42a0bef492cc0a7f6ec46ad0ba2dc711",
+    "gguf_prefix_bytes": 12582912,
+    "metadata_bytes": 11449089,
+    "tensor_count": 798,
+    "selected_metadata": {
+      "general.architecture": "k2-horizon",
+      "general.file_type": 19
+    }
+  },
+  "incoming_short_range_witness": {
+    "bytes": 4096,
+    "sha256": "b2f9e74c209876d9c87404fc505347b1019f22eb575793f10c7cf1ac9fe11b1c"
+  },
+  "optional_prior_files": [
+    {
+      "artifact": {
+        "filename": "K2-Horizon-MoVA-36B-A4B-Q1_0.gguf",
+        "bytes": 5758698688,
+        "url": "https://huggingface.co/NANI-Nithin/K2-Horizon-MoVA-36B-A4B-GGUF/resolve/345b2b44f6fa6c1de0afd7a4e32d2ffb3db3a08a/K2-Horizon-MoVA-36B-A4B-Q1_0.gguf",
+        "revision": "345b2b44f6fa6c1de0afd7a4e32d2ffb3db3a08a",
+        "sha256": "2d952179ee86f720c449c7c7c1266d7e795e1cc2e76fd8071f26f111915f1025"
+      },
+      "relative_path": "k2-mova-q1-0-345b2b4/K2-Horizon-MoVA-36B-A4B-Q1_0.gguf",
+      "restore_witness": {
+        "bytes": 4096,
+        "sha256": "99c6919f347b1f2ad6452851f721dbf805d220fc4152a2a0f481980addad0ef7"
+      },
+      "artifact_source_sha256": "76e10141aef103afa75bc694d400707fd62de948392c16051c2d6fc638b23aea"
+    },
+    {
+      "artifact": {
+        "filename": "ibm-granite_granite-4.0-h-small-IQ2_XXS.gguf",
+        "bytes": 8147200640,
+        "sha256": "f4a0ade9dd13f220416aa3ce34749d7d8538de68c73aa7fdca35128b9acc0fa8",
+        "url": "https://huggingface.co/bartowski/ibm-granite_granite-4.0-h-small-GGUF/resolve/03d2ac577ddf67e3ab67086eb7525eb418d8a31d/ibm-granite_granite-4.0-h-small-IQ2_XXS.gguf",
+        "revision": "03d2ac577ddf67e3ab67086eb7525eb418d8a31d"
+      },
+      "relative_path": "granite4-h-small-iq2-03d2ac5/ibm-granite_granite-4.0-h-small-IQ2_XXS.gguf",
+      "restore_witness": {
+        "bytes": 4096,
+        "sha256": "c4bc193c407cf118f5d8c28eec308bb13b734c3f7b89a56b4897ef27ad17d0e3"
+      },
+      "artifact_source_sha256": "8ea7a425bed1f6d69ee4700fb1657dc7cd64eeac0319edc6132424d1ac5240e6",
+      "closed_behavior_summary": "20/20 original SQL checks executed with 0 passing; Python 4/34. Open long-context and higher precision remain."
+    }
+  ],
+  "required_with_scoped_5gib_bytes": 16009417184,
+  "required_with_standard_12p5gib_bytes": 24062480864,
+  "allocation_scenarios": {
+    "current": {
+      "projected_available_bytes": 6077550592,
+      "surplus_at_scoped_5gib_bytes": -9931866592,
+      "surplus_at_standard_12p5gib_bytes": -17984930272
+    },
+    "q1_only": {
+      "projected_available_bytes": 11836249280,
+      "surplus_at_scoped_5gib_bytes": -4173167904,
+      "surplus_at_standard_12p5gib_bytes": -12226231584
+    },
+    "granite_only": {
+      "projected_available_bytes": 14224751232,
+      "surplus_at_scoped_5gib_bytes": -1784665952,
+      "surplus_at_standard_12p5gib_bytes": -9837729632
+    },
+    "q1_and_granite": {
+      "projected_available_bytes": 19983449920,
+      "surplus_at_scoped_5gib_bytes": 3974032736,
+      "surplus_at_standard_12p5gib_bytes": -4079030944
+    }
+  },
+  "first_native_pair": "High effort, one 2K f16 CPU slot, 3.5 GiB resident, 128 reasoning, 192 total output. Match exact rendered input and compare the previous greedy and publisher sampling prompts.",
+  "before_any_rotation": "Recheck E: and commit, fresh placement/state, pagefile, file identities and full local hashes, both restore prefixes and exact deployment references. Retain all original Q1 and Granite evidence and unfinished checklists."
+}
