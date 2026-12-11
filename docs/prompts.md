@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · follow the file-grounding retry into K2.** Verified the Coder question, its path-list suffix and native tool schema. Captured the incomplete Coder stream with zero verified reads, then verified K2's exact replay payload and the six archived source bodies. [Result and handoff](../reports/2026-12-12-coder32-linked-file-deadline-and-k2-handoff.json)
+
 **12 December · follow Coder through the second coding deadline and into its file trial.** Verified the frozen sources, incomplete streams and owned Job closure. The next scope admitted the same CPU q8 command and began its linked-file question. [Native outcome and RAM samples](../reports/2026-12-12-coder32-q8-frozen-code-closure-and-file-handoff.json)
 
 **12 December · measure Coder's mapped weights and check the larger-cap replay.** Preserved the failed full-snapshot checks, sampled the verified mapping during the live Python request, and verified the same two coding requests and 4K q8 launch for a 2.5 GiB cap. [Measurement and preflight](../reports/2026-12-12-coder32-q8-mapped-weight-estimates-and-residency-replay.json)
