@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-11",
+  "scope": "Read-only check of installed Copilot BYOK budget and an isolated prepared 8K profile",
+  "observed_code_version": "1.150.0",
+  "observed_code_commit": "c1c08d4bc39acf595a956a93846b9cd257d466af",
+  "copilot_extension_package_version": "0.78.0",
+  "extension_entry_sha256": "ca8267e175bd0f91dcc764fd912464eaf649e12ad0cb0340d6875737c9ffc2fc",
+  "sanitized_existing_loopback_entries": [
+    {
+      "loopback": true,
+      "api_type": "chat-completions",
+      "full_chat_completions_route": true,
+      "context_window": 131072,
+      "input_limit": 98304,
+      "output_limit": 16384,
+      "tool_calling": true
+    },
+    {
+      "loopback": true,
+      "api_type": "chat-completions",
+      "full_chat_completions_route": true,
+      "context_window": 131072,
+      "input_limit": 98304,
+      "output_limit": 16384,
+      "tool_calling": true
+    }
+  ],
+  "default_profile_modified": false,
+  "owned_historical_cpu_backend": {
+    "profile_report_sha256": "92332238c2bc96dbf81fc38f2fada7015c3d08696d31d915f0e0544d707920d9",
+    "closed_native_receipt_sha256": "aaf63e4c59a7700fbaa48e93151e7d27859f3ecbf91113afda33635f38cb1477",
+    "context_tokens": 8192,
+    "cache": "CPU q8_0",
+    "completion_limit": 1024
+  },
+  "proposed_fixture": {
+    "contextWindow": 8192,
+    "maxInputTokens": 6144,
+    "maxOutputTokens": 1024,
+    "streaming": true,
+    "thinking": true,
+    "toolCalling": true,
+    "vision": false
+  },
+  "unused_slot_tokens": 1024,
+  "private_fixture_sha256": "96a6820eb8a8ece9a5d7ccfe4b4676fc4b59ace9355cee5046c0e3fac1783c2c",
+  "checks": [
+    "Matching alias and budget accepted",
+    "131K versus 8K rejected",
+    "Wrong alias rejected",
+    "Input plus output overflow rejected"
+  ],
+  "frontend_launched": false,
+  "editor_workflow_pending": [
+    "Confirm current /v1/models alias and /props slot on the owned server.",
+    "Capture actual initial prompt and selected tools.",
+    "Read a referenced file, verify the exact saved edit and re-read the changed rule in the same chat."
+  ],
+  "limits": "This is a local config audit and offline preflight. It neither diagnoses the remote socket resets nor observes a Copilot request.",
+  "provider_reference": "https://code.visualstudio.com/docs/agent-customization/model-providers"
+}

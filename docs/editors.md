@@ -1,5 +1,7 @@
 # VS Code integration
 
+**11 December · prepare a separate 8K Copilot profile on VS Code 1.150.0.** The two current loopback entries each advertise 131,072 context tokens. The owned Qwen4 CPU trial uses an 8,192-token slot. Its private profile reserves 6,144 input tokens and 1,024 output tokens, leaving 1,024 for headroom. The offline checks reject a stale alias, the 131K profile against the 8K backend, and input plus output over the slot. The active user profile remains untouched. A live Copilot request, exact file delivery and an actual saved edit still need verification. [Read-only installed-profile and fixture evidence](../reports/2026-12-11-copilot-1150-qwen4-owned-budget-preflight.json) · [VS Code Custom Endpoint documentation](https://code.visualstudio.com/docs/agent-customization/model-providers)
+
 ## Copilot rejects a request before inference
 
 The17October user report exposed a failure that a healthy API cannot detect:
