@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · carry the DeepSeek plan into executable coding checks.** Verified the local prompt and tokenizer closure for three frozen code tasks and three reasoning conditions. Native collection follows the running source comparisons, and completed code will need independent isolation. [Frozen coding preflight](../reports/2026-12-11-r1-distill32-frozen-code-cue-matrix-preflight.json)
+
 **11 December · keep the cue grades and follow up on residency.** The six transition results preserve raw failures and the separate newline comparison. The 4K stock arm reached its pinned prompt. The next exact inline contrast changes only the resident limit and entry headroom. [Sealed attempts](../reports/2026-12-11-experiment-tables-r1-distill32-transition-v1/index.md)
 
 **11 December · record what the low-residency six-file run delivered.** Six supplied bodies reached the prompt. The deadline interrupted generation after 442 visible characters. Verified a clean Job exit and measured the available-RAM change without intervening. [Exact source and RAM evidence](../reports/2026-12-11-r1-distill32-inline-six-files-closed.json)

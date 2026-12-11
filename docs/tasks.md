@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · freeze and queue nine DeepSeek code requests.** Pinned the three short prompts, exact stock template token IDs, and unchanged 2,048-token/1,200 s limits. Revalidated matched request generation and checked that a changed live render stops before inference. The coding owner is waiting for the existing 3 GiB inline contrast. [Native queue preflight](../reports/2026-12-11-r1-distill32-frozen-code-cue-matrix-preflight.json)
+
 **11 December · start the 4K archive matrix and queue the RAM follow-up.** Verified prompt bytes and token IDs in the live stock q8 arm. The future 3 GiB inline replay keeps the original model command and all request fields fixed. The 2 GiB passive exit sample supports testing that ceiling under fresh admission. [Model checklist](model-research/2026-12-11/deepseek-r1-distill-32b-iq2.md)
 
 **11 December · close the exact DeepSeek inline trial.** Preserved the incomplete stream and left the fact and citation cells unscored. Verified the 976-token prompt, raw chunk hashes, Job closure, and passive 6.82-to-9.12 GiB available-RAM observation. [Inline result](../reports/2026-12-11-r1-distill32-inline-six-files-closed.json)

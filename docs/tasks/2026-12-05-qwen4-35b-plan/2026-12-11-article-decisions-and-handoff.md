@@ -48,6 +48,8 @@ For instruction-heavy coding, the working lead is Qwen4 high capped at 512, with
 
 ## Done and pending
 
+**11 December · register the next coding lane.** Three DeepSeek reasoning settings now queue behind the live archive and residency comparisons. All arms use the same frozen SQLite, Python, and TypeScript questions and share the exact stock 4K q8_0 command. The active historical replay allocated 544 MiB of CPU KV and finished processing its 1,454 input tokens. Its generation and grade are still pending. [Verified code settings](../../../reports/2026-12-11-r1-distill32-frozen-code-cue-matrix-preflight.json)
+
 **11 December · the four-arm comparison is running.** The stock q8_0 server accepted the exact 1,454-token archived packet. Six additional completed literal attempts joined the sealed matrix without changing older attempts. The original 2K inline deadline led to a separate 3 GiB resident rerun queued behind this comparison. [Current matrix](../../experiment-matrix.md) · [Native run order](../../model-research/2026-12-11/deepseek-r1-distill-32b-iq2.md)
 
 **11 December · close the six-file DeepSeek baseline.** The exact 976-token prompt produced 442 visible characters before the standard deadline. No terminal answer reached the scorer. The Job exited cleanly and available RAM rose by 2.31 GiB in a passive two-second sample. The 4K archive matrix awaits the serial ledger handoff. [Native closure and passive recovery](../../../reports/2026-12-11-r1-distill32-inline-six-files-closed.json)
