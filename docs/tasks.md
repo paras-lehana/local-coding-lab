@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · close the ledger gap and test the installed templates.** Adopted all ten dense 32B outcomes with earlier attempts preserved. Native metadata-only rendering showed that stock R1 loses the registered reader, prior system message and tool-call history. The separate prototype restores the synthetic framing. The first live R1 trial remains pending. [Sealed import](../reports/2026-12-11-coder-m34-r1-ledger-adoption.json) · [Template control](../reports/2026-12-11-r1-template-adapter-native-framing-control.json)
+
 **11 December · prepare the matched Windows build.** Generated the stock 341-step SM86 server build, verified exact cache-miss controls across both sources, and closed the installed-R1 admission check after seven below-threshold samples. The fork configure and R1 load remain pending. [Stock build and comparison controls](../reports/2026-12-11-tandem-stock-sm86-configured-and-cache-control.json) · [R1 recheck](../reports/2026-12-11-r1-installed-native-admission-recheck.json)
 
 **11 December · qualify the Tandem comparison toolchain.** Compiled and linked an SM86 CUDA witness using the local CUDA 13.5.37 and MSVC 19.50 toolchain, then staged both exact pinned source archives. Full builds, GPU execution and comparative timings are open. [Compile and source archive evidence](../reports/2026-12-11-tandem-win-sm86-toolchain-and-source-budget.json)

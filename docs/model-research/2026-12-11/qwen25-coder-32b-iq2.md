@@ -1,5 +1,7 @@
 # Qwen2.5-Coder-32B-Instruct IQ2_XXS on the Windows RTX 3080
 
+**11 December · installed-template control.** The pinned Coder template serialized both synthetic system messages, the declared reader and the returned file bodies. Advertising the same one-tool schema added **583 rendered bytes** in the short fixture. The real six-file run is still open at the RAM gate. [Installed stock framing](../../../reports/2026-12-11-dense32-installed-native-tool-framing.json) · [Separated prototype controls](../../../reports/2026-12-11-r1-template-adapter-native-framing-control.json)
+
 **11 December · close the 4K q8 six-file admission.** The bounded observer ended at **3.447 GiB** available RAM against **5.625 GiB** required. Commit was **22.887 GiB**. The linked-file scope never reached native review or sent a request. The earlier exact short replies stand. The full coding and file cases both remain open for a fresh admitted run. [Six-file terminal receipt](../../../reports/2026-12-11-coder32-ws15-q8-six-files-capacity-deferred.json)
 
 **11 December · first compact q8 linked-file workflow queued.** A separate scope keeps the same frozen six-file question and grader with one native 4K slot, a **1.5 GiB** working-set ceiling, q8_0 K/V and Flash Attention on. The native command matches the earlier compact code profile. Memory is checked twice before launch and the running RAM floor remains **3 GiB**. Actual file reads and final grounding await admission. [Verified linked-file scope](../../../reports/2026-12-11-coder32-ws15-4k-q8-linked-files-preflight.json)

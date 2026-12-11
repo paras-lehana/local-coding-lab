@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-11",
+  "scope": "Three single-change template controls plus the combined prototype, using installed-metadata fixtures.",
+  "stock_report_sha256": "0e11daff485ae48980597750865520a8a84ea3890a19a368a4128b8d2fdc4357",
+  "renderer_sha256": "b79abcea2c96d911356c5264990205e65cd51f87bf5ac91d280a7dba7fdeb877",
+  "controls": {
+    "route_only": {
+      "template_sha256": "5a80877bec9ee9881dcaee9dc3875236a7327e4dfd8eb633d017baf9f0b4664b",
+      "cases": {
+        "one_call_one_return": {
+          "render_sha256": "2484a233cd49f7e1e1fbf84b4b74bc83a77e2ea85c6c33033a54ed2f3a4d5631",
+          "rendered_bytes": 439,
+          "advertised_schema_visible": false,
+          "reader_name_occurrences": 1,
+          "first_system_visible": true,
+          "last_system_visible": false,
+          "system_order_preserved": false,
+          "router_body_visible": true,
+          "host_body_visible": false,
+          "calls_begin": 1,
+          "calls_end": 1,
+          "outputs_begin": 1,
+          "outputs_end": 1
+        },
+        "two_calls_two_returns": {
+          "render_sha256": "80f60a766fd6f7897f83abb32d1aaa48b5626990a4e47ca00c90e6bf6c44c1a1",
+          "rendered_bytes": 634,
+          "advertised_schema_visible": false,
+          "reader_name_occurrences": 2,
+          "first_system_visible": true,
+          "last_system_visible": false,
+          "system_order_preserved": false,
+          "router_body_visible": true,
+          "host_body_visible": true,
+          "calls_begin": 1,
+          "calls_end": 1,
+          "outputs_begin": 1,
+          "outputs_end": 1
+        },
+        "two_sequential_calls": {
+          "render_sha256": "26c331c648c706ca8720afe5c9e20fab14e3c25dab2028f421daca37d5f6fa29",
+          "rendered_bytes": 870,
+          "advertised_schema_visible": false,
+          "reader_name_occurrences": 2,
+          "first_system_visible": true,
+          "last_system_visible": false,
+          "system_order_preserved": false,
+          "router_body_visible": true,
+          "host_body_visible": true,
+          "calls_begin": 2,
+          "calls_end": 2,
+          "outputs_begin": 2,
+          "outputs_end": 2
+        }
+      }
+    },
+    "system_only": {
+      "template_sha256": "126730f84c7b7a8d2c49ba678c747f11790ff66c4205f8bb9cb7db64889c3c82",
+      "cases": {
+        "two_system_messages": {
+          "render_sha256": "2b3a5ff3e64a944693f41350a12018b33a00ec254271539852fff19a0b51c236",
+          "rendered_bytes": 129,
+          "advertised_schema_visible": false,
+          "reader_name_occurrences": 0,
+          "first_system_visible": true,
+          "last_system_visible": true,
+          "system_order_preserved": true,
+          "router_body_visible": false,
+          "host_body_visible": false,
+          "calls_begin": 0,
+          "calls_end": 0,
+          "outputs_begin": 0,
+          "outputs_end": 0
+        }
+      }
+    },
+    "schema_only": {
+      "template_sha256": "05e90fa10bce5586c7254229116441733eb507a4e0b3b9cc1cfb908a8c1d8ac4",
+      "cases": {
+        "plain": {
+          "render_sha256": "46201cab44b8b048be37d0e218524b48f919d6915be346f696f67b3e0e3d3eb0",
+          "rendered_bytes": 103,
+          "advertised_schema_visible": false,
+          "reader_name_occurrences": 0,
+          "first_system_visible": true,
+          "last_system_visible": false,
+          "system_order_preserved": false,
+          "router_body_visible": false,
+          "host_body_visible": false,
+          "calls_begin": 0,
+          "calls_end": 0,
+          "outputs_begin": 0,
+          "outputs_end": 0
+        },
+        "advertised": {
+          "render_sha256": "d313f8a1ca4ab05476c4f320d5a5eaa80b8ff136ef981821f7be9deb2031cd26",
+          "rendered_bytes": 338,
+          "advertised_schema_visible": true,
+          "reader_name_occurrences": 1,
+          "first_system_visible": true,
+          "last_system_visible": false,
+          "system_order_preserved": false,
+          "router_body_visible": false,
+          "host_body_visible": false,
+          "calls_begin": 0,
+          "calls_end": 0,
+          "outputs_begin": 0,
+          "outputs_end": 0
+        }
+      }
+    },
+    "combined": {
+      "template_sha256": "5a6433c0ef4222c2e5b08b65c56fce28bd614ae60e911114037eee907dcf392b",
+      "cases": {
+        "plain": {
+          "render_sha256": "46201cab44b8b048be37d0e218524b48f919d6915be346f696f67b3e0e3d3eb0",
+          "rendered_bytes": 103,
+          "advertised_schema_visible": false,
+          "reader_name_occurrences": 0,
+          "first_system_visible": true,
+          "last_system_visible": false,
+          "system_order_preserved": false,
+          "router_body_visible": false,
+          "host_body_visible": false,
+          "calls_begin": 0,
+          "calls_end": 0,
+          "outputs_begin": 0,
+          "outputs_end": 0
+        },
+        "advertised": {
+          "render_sha256": "d313f8a1ca4ab05476c4f320d5a5eaa80b8ff136ef981821f7be9deb2031cd26",
+          "rendered_bytes": 338,
+          "advertised_schema_visible": true,
+          "reader_name_occurrences": 1,
+          "first_system_visible": true,
+          "last_system_visible": false,
+          "system_order_preserved": false,
+          "router_body_visible": false,
+          "host_body_visible": false,
+          "calls_begin": 0,
+          "calls_end": 0,
+          "outputs_begin": 0,
+          "outputs_end": 0
+        },
+        "two_system_messages": {
+          "render_sha256": "2b3a5ff3e64a944693f41350a12018b33a00ec254271539852fff19a0b51c236",
+          "rendered_bytes": 129,
+          "advertised_schema_visible": false,
+          "reader_name_occurrences": 0,
+          "first_system_visible": true,
+          "last_system_visible": true,
+          "system_order_preserved": true,
+          "router_body_visible": false,
+          "host_body_visible": false,
+          "calls_begin": 0,
+          "calls_end": 0,
+          "outputs_begin": 0,
+          "outputs_end": 0
+        },
+        "one_call_one_return": {
+          "render_sha256": "d041268835c6008baf9dfc17b2d6bb7cde72b3553c070fc3dbc1200e3d14b6c8",
+          "rendered_bytes": 674,
+          "advertised_schema_visible": true,
+          "reader_name_occurrences": 2,
+          "first_system_visible": true,
+          "last_system_visible": false,
+          "system_order_preserved": false,
+          "router_body_visible": true,
+          "host_body_visible": false,
+          "calls_begin": 1,
+          "calls_end": 1,
+          "outputs_begin": 1,
+          "outputs_end": 1
+        },
+        "two_calls_two_returns": {
+          "render_sha256": "5245408f3c582e24ab377125eb4378d060afb843ecc99546151f263c3359b28e",
+          "rendered_bytes": 869,
+          "advertised_schema_visible": true,
+          "reader_name_occurrences": 3,
+          "first_system_visible": true,
+          "last_system_visible": false,
+          "system_order_preserved": false,
+          "router_body_visible": true,
+          "host_body_visible": true,
+          "calls_begin": 1,
+          "calls_end": 1,
+          "outputs_begin": 1,
+          "outputs_end": 1
+        },
+        "two_sequential_calls": {
+          "render_sha256": "a9504f463d5308d6a0ab1bd0c89adb8097927594a2a288a1f24d18964beff2a8",
+          "rendered_bytes": 1105,
+          "advertised_schema_visible": true,
+          "reader_name_occurrences": 3,
+          "first_system_visible": true,
+          "last_system_visible": false,
+          "system_order_preserved": false,
+          "router_body_visible": true,
+          "host_body_visible": true,
+          "calls_begin": 2,
+          "calls_end": 2,
+          "outputs_begin": 2,
+          "outputs_end": 2
+        }
+      }
+    }
+  },
+  "all_framing_assertions_passed": true,
+  "full_model_started": false,
+  "stock_runtime_tool_calls_generated": false,
+  "production_configuration_applied": false
+}
