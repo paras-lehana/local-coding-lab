@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-11",
+  "scope": "Conditional one-GGUF handoff after the queued 32B runs close. No staged weights changed during preparation.",
+  "incoming_checkpoint": "IFM/K2-Horizon-MoVA-36B-A4B",
+  "incoming": {
+    "filename": "K2-Horizon-MoVA-36B-A4B-Q1_0.gguf",
+    "bytes": 5758698688,
+    "expected_sha256": "2d952179ee86f720c449c7c7c1266d7e795e1cc2e76fd8071f26f111915f1025",
+    "url": "https://huggingface.co/NANI-Nithin/K2-Horizon-MoVA-36B-A4B-GGUF/resolve/345b2b44f6fa6c1de0afd7a4e32d2ffb3db3a08a/K2-Horizon-MoVA-36B-A4B-Q1_0.gguf",
+    "revision": "345b2b44f6fa6c1de0afd7a4e32d2ffb3db3a08a",
+    "gguf_prefix_sha256": "be6f1f08a537dc67b9b3b4e5b55e7757e6ce0257ad1fd2bbb27a5fa247962e0a",
+    "gguf_prefix_bytes": 12582912,
+    "metadata_bytes": 11440337,
+    "tensor_count": 798,
+    "selected_metadata": {
+      "general.architecture": "k2-horizon",
+      "general.file_type": 40
+    }
+  },
+  "possible_exact_rotation": {
+    "artifact": {
+      "filename": "Qwen_Qwen3-14B-IQ3_XXS.gguf",
+      "bytes": 5942666272,
+      "sha256": "a814fb65a1600c17db566cfc8496cadcb5be0883a58b33d289a9e3eefc157c14",
+      "url": "https://huggingface.co/bartowski/Qwen_Qwen3-14B-GGUF/resolve/bd080f768a6401c2d5a7fa53a2e50cd8218a9ce2/Qwen_Qwen3-14B-IQ3_XXS.gguf"
+    },
+    "path_relative_models": "qwen3-14b-iq3_xxs-bd080f7/Qwen_Qwen3-14B-IQ3_XXS.gguf",
+    "allocated_bytes": 5942666272,
+    "physical_single_link": true,
+    "deployment_configurations_examined": 6,
+    "known_deployment_reference_found": false,
+    "restore_gguf_prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+    "prior_report": "reports/2026-12-10-qwen3-14b-iq3-frozen-prefix-isolated.json",
+    "prior_report_sha256": "90841f268123e80b2b5719550799c5f370ee36566135feba119dc69813c940d0",
+    "new_full_local_hash": false
+  },
+  "checked_prior_qwen_report": "E:/llm/local-coding-lab/docs/model-research/2026-12-10/qwen3-14b-iq3-xxs.md",
+  "prior_qwen_evidence_pins": {
+    "reports/2026-12-10-qwen3-14b-iq3-xxs-weight-verified.json": "68db7001007d00ddf76cbf08e6f963d2de33be147a6c0fb01d6bd46c7aaa6164",
+    "reports/2026-12-10-qwen3-14b-iq3-six-files-off.json": "7d21a2e7d3e3cc86bd331a51ab9fe3cb5ab7c150357a701b90e1b9b1c2296f09",
+    "reports/2026-12-11-qwen3-14b-iq3-2p0-matched-thinking-files.json": "1af1c3219d813b77e6a911706a9d60b133c003c7f897fde012810be280d63d26",
+    "reports/2026-12-10-qwen3-14b-iq3-frozen-prefix-isolated.json": "90841f268123e80b2b5719550799c5f370ee36566135feba119dc69813c940d0",
+    "reports/2026-12-11-qwen3-14b-iq3-1p5-ts-isolated.json": "abd39826d77fb781f9963dc03bd813e043d07034aed3b6d8af76dbff5636efc1"
+  },
+  "retiring_artifact_disposition": {
+    "identity": "Full local IQ3_XXS SHA-256 and model-native provenance previously verified. Official Q4 pin is separate.",
+    "native_qualification": "Three exact completed literal replies, and one running RAM stop.",
+    "instructions": "Thinking off at 4 GiB scored 6/9 facts and 5/8 citations after all six file reads. The matched 2 GiB pair did not finish.",
+    "code": "Four original isolated tasks preserved. TTL 0/34, invoice 11/15, SQLite 0/20, TypeScript 20/26 with a strict compile failure. Broader coding remains open.",
+    "context": "One 4K f16 KV allocation measured. Occupied 8K, changed rules and q8_0 remain open.",
+    "tuning": "CPU residency and reasoning settings sampled. Higher quantization, sampler and GPU placement remain open.",
+    "strengths": "Exact Hindi name under thinking off. More Indic, other languages and held-out tasks remain open.",
+    "editor": "Saved edit, changed-rule read and deployment remain open.",
+    "decision": "Preserve the public and private evidence and the immutable restore route. A scoped rotation of this exact inactive IQ3 file preserves open tasks. It is not a decision that the checkpoint or checklist is complete."
+  },
+  "limits": {
+    "observed_e_free_bytes": 5999390720,
+    "scoped_reserve_bytes": 5368709120,
+    "required_before_download_bytes": 11127407808,
+    "projected_margin_if_exact_qwen14_file_rotated": 814649184,
+    "pagefile_volumes": [
+      "C:"
+    ],
+    "slot": 2048,
+    "native_reasoning_efforts": [
+      "low",
+      "high"
+    ],
+    "desired_native_reasoning_budget": 128,
+    "max_response_tokens": 192,
+    "ordinary_literal_seconds": 600,
+    "cpu_resident_ceiling_gib": 3.5,
+    "load_min_available_ram_gib": 7.625,
+    "min_available_commit_gib": 12,
+    "running_available_ram_floor_gib": 3
+  },
+  "required_before_mutation": [
+    "Previously scheduled jobs and checks closed with no unresolved native cleanup",
+    "Fresh current configuration, listener inventory, file ID, allocation, and full exact Qwen14 SHA-256",
+    "The immutable restore endpoint still serves the expected prefix; record evidence before removing exactly one file if needed",
+    "The Windows pagefile is off E and new disk admission meets the candidate requirement",
+    "Verify the entire K2 file SHA-256 before any native launch; retain IQ2_XXS, publisher Q4_K_M and their common tasks as separate open arms"
+  ]
+}

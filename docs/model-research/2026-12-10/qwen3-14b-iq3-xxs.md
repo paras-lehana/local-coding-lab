@@ -43,3 +43,5 @@ The enabled and disabled profiles both use the publisher's per-mode sampler, so 
 | Live editor and decision | Explicit greeting works through the API. Real saved edits, stale/fresh file reads and production suitability remain open. |
 
 The tested 14B profile is eligible for source and coding checks. Use the fast literal profile for a greeting. File correctness with and without thinking will decide whether this denser model earns a place beside the current Qwen4 deployment.
+
+**11 December · exact-file rotation reviewed for a later idle handoff.** The specific IQ3_XXS file remains installed. The K2 Q1 qualification can use its measured disk allocation after the pending Qwen3-32B work and a fresh identity, checksum, restore and deployment review. Preserve all scores and restore the exact artifact for the outstanding long-context, precision and editor tests. [Original outcomes, open checks and scope](../../../reports/2026-12-11-k2-q1-qwen14-scoped-weight-handoff.json)
