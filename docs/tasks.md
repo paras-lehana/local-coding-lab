@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · finish the four archived DeepSeek replays.** Serialization repair preserved all six historical call groups and added 530 input tokens. q8 reserved 544 MiB and f16 reserved 1,024 MiB in both matched 4K rows. **4/4** replays reached the cutoff, with **0/4** completed behavior grades. The separately queued inline 3 GiB trial measures a change in resident ceiling. [Exact matrix and sealed row preview](../reports/2026-12-11-r1-distill32-archived-full-template-kv-matrix-ledger-preflight.json)
+
 **11 December · reclaim a published table duplicate.** After the clean DeepSeek Job, removed only **44** generated preview files already retained in Git. The exact original public bytes still match. The E-drive observation rose by **20.0 MiB**, leaving **5.39 GiB** free. Sarvam still needs additional space for the ordinary transfer. [Measured storage recovery](../reports/2026-12-11-r1-transition-published-preview-recovery.json)
 
 **11 December · Sarvam 30B first replies queued.** The observer follows intact Flint 1.1. The first trial pairs thinking off and on for READY and the exact Hindi path in one 2K CPU f16 slot at 3.5 GiB resident. Four simulated transports matched their requested modes and refused an ignored toggle and a bad native token count. The launch needs 7.625 GiB available RAM and 12 GiB commit. The hashed text transfer needs **22.78 GiB** free under the ordinary reserve, versus **5.37 GiB** measured. [Pinned launch and queue evidence](../reports/2026-12-11-sarvam30-indic-first-thinking-pair-preflight.json)
