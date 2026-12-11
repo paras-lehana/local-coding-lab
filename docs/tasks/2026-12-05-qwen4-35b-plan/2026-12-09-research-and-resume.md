@@ -146,6 +146,8 @@ LFM3 Q4 returned exact `READY` in **0.406 s** with thinking off and **4.297 s** 
 
 ### Identities still awaiting a qualifying reply
 
+**11 December · refreshed disk routes.** At **5,999,390,720 bytes** available, the regular reserve admits either dense 32B IQ2 transfer after rotating both the exact Granite and Qwen3-32B weights, only once each affected experiment is reviewed. A newly reviewed 5 GiB scope with the Qwen3-32B weight alone would leave about **622 MB** above reserve. The smaller K2 Q1_0 and IQ2_XXS were independently pinned and reduce the transfer requirement. The best verified Bolt alternative is only **78.42 MB** smaller, and the publisher Sarvam text pack still totals **19.57 GB**. All scenarios are read-only. [Physical allocation and per-target options](../../../reports/2026-12-11-next-six-checkpoints-storage-after-qwen32.json) · [Exact smaller artifacts](../../../reports/2026-12-11-pending-mova-bolt-sarvam-lower-quant-catalog.json)
+
 | Pending model | Reason and next condition |
 |---|---|
 | gpt-oss-20b | Exact MXFP4 needs 23.78 GiB free with reserve. CPU source and offline Harmony parsing pass. Queued low-effort native screen follows the dense code comparison. |

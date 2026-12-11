@@ -1,0 +1,580 @@
+{
+  "date": "2026-12-11",
+  "scope": "Publisher listings and a bounded exact low-bit K2 header; no full weight transfer or inference",
+  "checks": {
+    "bartowski/K2-Horizon-MoVA-36B-A4B-GGUF": {
+      "repo": "bartowski/K2-Horizon-MoVA-36B-A4B-GGUF",
+      "revision": "67c2e8af33a85a9cb168bbb10df0da5020b5c863",
+      "files": [
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-imatrix.gguf",
+          "bytes": 280047360,
+          "expected_sha256": "021333a7123a955148f56ac7682c45e31c6060278cdc0de9ca6bf51cdbb82281"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+          "bytes": 10640708064,
+          "expected_sha256": "fbb995491ce8b999d644f53ec47cfee931e9e4f40f2e09c5f59af1223ee9e397"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ2_XS.gguf",
+          "bytes": 11722036704,
+          "expected_sha256": "58fe827191d60087ae8a43ea81a81d907243eedab1d257c27aa4a890d8df24dc"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ2_S.gguf",
+          "bytes": 11972993504,
+          "expected_sha256": "5b500ac5f87eb23e627d7521852825a5822a5ca5e5e4b502932e9a6341c010b3"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ2_M.gguf",
+          "bytes": 13085042144,
+          "expected_sha256": "496dd8221f0a6ab0a590942c1e05b5b1ccb1ddbe8a5d5f3309cc30ac5082934a"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q2_K.gguf",
+          "bytes": 13568284384,
+          "expected_sha256": "1f0e53c5853dff96ee24206cddeac2c0be01317d59948dfc86f35f592d8e9df0"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ3_XXS.gguf",
+          "bytes": 15795191264,
+          "expected_sha256": "f9fe2f834f1cb0c415ff133dfeb504545d29538ea3b6a966c32abfd4ce436791"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q3_K_S.gguf",
+          "bytes": 16760569824,
+          "expected_sha256": "696c7b5937bdc1e356a878d99b047f072c996b175ea0843667351d4ab7e4a24c"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ3_XS.gguf",
+          "bytes": 17318076384,
+          "expected_sha256": "b8486f3c1f1bf7432f27704fc9867a5e79ae8a869039bd72f3c274267fb76985"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q3_K_M.gguf",
+          "bytes": 17347198944,
+          "expected_sha256": "0c9907adf1a9f57ec2be92add50ec5e94c20936e01d0b5232ee0953cf2295e20"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q3_K_L.gguf",
+          "bytes": 17821024224,
+          "expected_sha256": "f3128926d4b505a37c73d3f9142e208de9f133022053c1d2f923202414fd90d3"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ3_M.gguf",
+          "bytes": 17927929824,
+          "expected_sha256": "daa495dddb1662827be278b909f36d258fe9087db949ba9e4f44f202c49a61ca"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ4_XS.gguf",
+          "bytes": 20421703904,
+          "expected_sha256": "94a9b29e55e9c8f425644199edd6065d1187a528db22854f0e199371ddb256d5"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ4_NL.gguf",
+          "bytes": 21539609824,
+          "expected_sha256": "8bcadb445b89b033320a641a88961f773f1524a6fddd9794df68e7f3c6575ab2"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q4_0.gguf",
+          "bytes": 21558041824,
+          "expected_sha256": "7177b0406fb06d5ebde458e357ea1f5be15b3e57a5ff03663f4cb6a47597563b"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q4_K_S.gguf",
+          "bytes": 22040222944,
+          "expected_sha256": "217447124681c1a8362200988949a1ffef7e7a7884d3d66a8d84a82b22b1257e"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q4_K_M.gguf",
+          "bytes": 22701885664,
+          "expected_sha256": "467d639d9338124fe61c0aa6f31ad2cd240627a4e7a8f9e8d5d19e58278f01d1"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q4_K_L.gguf",
+          "bytes": 23178071264,
+          "expected_sha256": "2783a979b7d63adad142e374bc47e4de276e188e93a3890b74771fa80c6b1285"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q4_1.gguf",
+          "bytes": 23760921824,
+          "expected_sha256": "3e73993de130d377cdf7e6d5a97c0745c392b98b7d5e108bb7e459d6f501144f"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q5_K_S.gguf",
+          "bytes": 26029250784,
+          "expected_sha256": "f3153dd1660ee4a36094e224d37fda7116365894d29674776811bc496ce5b09a"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q5_K_M.gguf",
+          "bytes": 26709683424,
+          "expected_sha256": "689975584302a382e6178e0151a5cdd5e380f5ecb187d8d6e84b66f3fae993ac"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q6_K.gguf",
+          "bytes": 32092432864,
+          "expected_sha256": "df8b044def212548fec5be1915a0ec581a8ca39d6e432f5d1d816ec2fa16aa53"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q6_K_L.gguf",
+          "bytes": 32403206624,
+          "expected_sha256": "cbe421999d17212181c6805f06290fa79be50345b474c37f2393b1f90a278d4d"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-bf16/K2-Horizon-MoVA-36B-A4B-bf16-00002-of-00002.gguf",
+          "bytes": 34913664832,
+          "expected_sha256": "50aaed76e0ad3e18d9bd6dcacb3a8c2aa19afcb1f8c028d3249d7f2a1db2799e"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q8_0.gguf",
+          "bytes": 39831183584,
+          "expected_sha256": "9e859565b4e4119e23881d29888405fa2b4a0d91cf9ddfc5c4af261180fb5209"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-bf16/K2-Horizon-MoVA-36B-A4B-bf16-00001-of-00002.gguf",
+          "bytes": 40010971456,
+          "expected_sha256": "c3b29e327f4acb9dfda5c37990e4e03e8c9afebc8332dfc5801a566a89745b84"
+        }
+      ]
+    },
+    "NANI-Nithin/K2-Horizon-MoVA-36B-A4B-GGUF": {
+      "repo": "NANI-Nithin/K2-Horizon-MoVA-36B-A4B-GGUF",
+      "revision": "345b2b44f6fa6c1de0afd7a4e32d2ffb3db3a08a",
+      "files": [
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q1_0.gguf",
+          "bytes": 5758698688,
+          "expected_sha256": "2d952179ee86f720c449c7c7c1266d7e795e1cc2e76fd8071f26f111915f1025"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ1_S.gguf",
+          "bytes": 7863826368,
+          "expected_sha256": "5b8da61117cd5133dc7412effe43bbd974caa3c966057779911d1ae1f79c02fc"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ1_M.gguf",
+          "bytes": 8688739008,
+          "expected_sha256": "4f1efe8a8b9137842e6c3f4cb33b824165f024454280cceea7f0893315bfc1fc"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+          "bytes": 10063593408,
+          "expected_sha256": "0d7ae74b94efd56e219e1a7e6d81312d43999f79e2a6364a22872895c935b33e"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q2_K_S.gguf",
+          "bytes": 11102740736,
+          "expected_sha256": "dd9239d19328d392decf2251c87b7746ff984266033d6fec9892890ca378fc99"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q2_0.gguf",
+          "bytes": 11112941248,
+          "expected_sha256": "f0b6c3ed643c3d9d6e5445e11d3661e67278f982ed40080f1778736638fa462a"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ2_XS.gguf",
+          "bytes": 11179205568,
+          "expected_sha256": "18899389d224751de3e4fde39106d44e4011afd66ee323a8edf3623b90b5f58f"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ2_S.gguf",
+          "bytes": 11360074688,
+          "expected_sha256": "a701c01170b4f3112d5dbb277ea5ed325296d7ac823c83e9315a315b5b53d0da"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ2_M.gguf",
+          "bytes": 12459958144,
+          "expected_sha256": "80083264e700836b8fd6671da5e6ceebbd9c07b809854561729db70dde157ec3"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q2_K.gguf",
+          "bytes": 13622388576,
+          "expected_sha256": "1f5320f317db5d4cba38cc3e04a683522c26d6604101937161f50cc350561294"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ3_XXS.gguf",
+          "bytes": 14599667584,
+          "expected_sha256": "744352e78eee548f243d6506bdefe9992d951a40e0b48077674923bc4be7535a"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ3_XS.gguf",
+          "bytes": 15695083968,
+          "expected_sha256": "765216fa982259fa72ada1758d17268a272c418bb2bc41724181bd4cde8cb6f0"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q3_K_S.gguf",
+          "bytes": 16393717856,
+          "expected_sha256": "4607d921ca5045720b531712251d008e8ccd0109a19c0a0cb32ddd59ac68646a"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ3_S.gguf",
+          "bytes": 16394762688,
+          "expected_sha256": "265946ac50a1ad9bbebe2c8d8e4bde22d46955c05c08b13d5648daa87bc440e9"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ3_M.gguf",
+          "bytes": 16546995648,
+          "expected_sha256": "9d24a0b8ca01cf567a64c2f0cb846683ae5e5e93ff59ddcc7324d9013e32cf9c"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q3_K_M.gguf",
+          "bytes": 17661219936,
+          "expected_sha256": "662610e09a7fe40af111c8b80c905510e84d747dfa11eec29c4a9e221f35f1b0"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q3_K_L.gguf",
+          "bytes": 18841441376,
+          "expected_sha256": "13767a2d0ccb3c5556b4640d15906d8f6b648a2cc407cda2eede108db634bcf4"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ4_XS.gguf",
+          "bytes": 20131575488,
+          "expected_sha256": "c0da95504e3155f0b335d496a8a5d3fded08fd3d2aaf4f6b6a0d6109836bc3aa"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q4_0.gguf",
+          "bytes": 21280078176,
+          "expected_sha256": "9904de4ca4ad8b34f49e189de5459418821895f3bd7cf8289bf20660cd844369"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ4_NL.gguf",
+          "bytes": 21281061568,
+          "expected_sha256": "7c1bb31a690d2ed94bb52fe2481bd02bb49bbfa4ac05b32280f1402c4e391562"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q4_K_S.gguf",
+          "bytes": 21361424736,
+          "expected_sha256": "8e061d3b8578e57d7bb7b130e6b5fd9e6c29997b1e60e4a07f8affd3f81cf5d0"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-MXFP4_MOE.gguf",
+          "bytes": 21719891296,
+          "expected_sha256": "69ffea2247be89307c6b7d1f132c30be9493a3abe33634b45d192a248c6d7657"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q4_K_M.gguf",
+          "bytes": 22368011616,
+          "expected_sha256": "513dd78590ac29135a7cea5a99865d57d65291b1f857a8904fb9b1878d4f4cbd"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q4_1.gguf",
+          "bytes": 23579541856,
+          "expected_sha256": "38a04a64e6700dcb6a54163ca428d6125709cd831fe6a6d9bf981ba1b327ff3b"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q5_0.gguf",
+          "bytes": 25879005536,
+          "expected_sha256": "ca8875ed7cf7b251ed6e1f2c46e8c269f44c49339bf186034c9ff3c0624ee263"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q5_K_S.gguf",
+          "bytes": 25879005536,
+          "expected_sha256": "eac806f4bfe0dfcd72176bfc8985cb36c6834c9628a415084f5f09de550f4e63"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q5_K_M.gguf",
+          "bytes": 26439456096,
+          "expected_sha256": "8f0d54bade503e800293885356ebd42334068a262176b3d32d7c06e7e0659707"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q5_1.gguf",
+          "bytes": 28178469216,
+          "expected_sha256": "a8417f73fc06cbd31e2b38c66cd3ba5ebd918600ac7d1313b0172c22cd3585f0"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q6_K.gguf",
+          "bytes": 30765365856,
+          "expected_sha256": "d37a53f1898e348535263da89097c610c54d9de9c5349e25e82a757f04f78603"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q8_0.gguf",
+          "bytes": 39831174496,
+          "expected_sha256": "ccdf597eaeb0bf5c00eb97253c06f9424fb5599cc5991feea21f235fa0aaf982"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-BF16.gguf",
+          "bytes": 74924627296,
+          "expected_sha256": "6289baf9e00cfad7584c20fed17eaa34b46336adaf0e1a108145eab024f27bd0"
+        }
+      ]
+    },
+    "IFM/K2-Horizon-MoVA-36B-A4B-GGUF": {
+      "repo": "IFM/K2-Horizon-MoVA-36B-A4B-GGUF",
+      "revision": "ee39be74ac2cfe841af7895b5a420a105ad1b9a8",
+      "files": [
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q4_K_M.gguf",
+          "bytes": 22368011616,
+          "expected_sha256": "513dd78590ac29135a7cea5a99865d57d65291b1f857a8904fb9b1878d4f4cbd"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q5_0.gguf",
+          "bytes": 25879005536,
+          "expected_sha256": "ca8875ed7cf7b251ed6e1f2c46e8c269f44c49339bf186034c9ff3c0624ee263"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q5_K_M.gguf",
+          "bytes": 26439456096,
+          "expected_sha256": "8f0d54bade503e800293885356ebd42334068a262176b3d32d7c06e7e0659707"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q6_K.gguf",
+          "bytes": 30765365856,
+          "expected_sha256": "d37a53f1898e348535263da89097c610c54d9de9c5349e25e82a757f04f78603"
+        },
+        {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q8_0.gguf",
+          "bytes": 39831174496,
+          "expected_sha256": "ccdf597eaeb0bf5c00eb97253c06f9424fb5599cc5991feea21f235fa0aaf982"
+        },
+        {
+          "filename": "K2-Horizon-36B-BF16.gguf",
+          "bytes": 74924627296,
+          "expected_sha256": "6289baf9e00cfad7584c20fed17eaa34b46336adaf0e1a108145eab024f27bd0"
+        }
+      ]
+    },
+    "AtomicChat/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF": {
+      "repo": "AtomicChat/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF",
+      "revision": "c97139a87ff245eab583c457f411101ba11dd906",
+      "files": [
+        {
+          "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-Q4_K_M-00002-of-00002.gguf",
+          "bytes": 7431394688,
+          "expected_sha256": "91279d630a62fff6a2c58895d7b6d349559feeca53a2912d22fb20836924ce8c"
+        },
+        {
+          "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-Q5_K_M-00002-of-00002.gguf",
+          "bytes": 16561576608,
+          "expected_sha256": "ff4827e17fbaba8308f5a2c0a622ae65312d9cfcfada76477b4727e61f7828eb"
+        },
+        {
+          "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-IQ1_M_S.gguf",
+          "bytes": 21939907488,
+          "expected_sha256": "25ad4e105d96a712246bce0efdd5c2ccdef090a7006b51af5ec63acbca76f6c3"
+        },
+        {
+          "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-IQ1_M.gguf",
+          "bytes": 22505089952,
+          "expected_sha256": "cb71d156b7917bb0130920fda90398049d079526afbdb749874373a819877941"
+        },
+        {
+          "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-IQ2_XXS_S.gguf",
+          "bytes": 22959811488,
+          "expected_sha256": "34fa0a3686ed376fa15a81dc8af2ae8bd8f87bca115859118e496bec627bad23"
+        },
+        {
+          "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-IQ2_XXS.gguf",
+          "bytes": 26687269792,
+          "expected_sha256": "24befac5b3e87c2e151558b34d4c7fbc734aa5196d5ac5fba807a5d8ac3a2894"
+        },
+        {
+          "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-Q6_K-00002-of-00002.gguf",
+          "bytes": 27522939744,
+          "expected_sha256": "506d5231813ac71db13e33e7e1a061bcdf0a431ae603bc24df58407514dc28a7"
+        },
+        {
+          "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-IQ2_XS.gguf",
+          "bytes": 29080644512,
+          "expected_sha256": "588e423d0bb06cf8631fe71ef4162216aedb67430f927fa3c77f3d5fba5ba905"
+        },
+        {
+          "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-IQ2_M.gguf",
+          "bytes": 31528414112,
+          "expected_sha256": "7b62654ea0c99420f2967feed3b23a887c891dcb73ad899f5ac47e3d2ac48074"
+        },
+        {
+          "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-Q8_0-00002-of-00002.gguf",
+          "bytes": 33846904160,
+          "expected_sha256": "5d6061f462a9be5290138f46076ecfc3026217b58d731483943ac05bd1eb9f07"
+        },
+        {
+          "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-IQ3_XXS.gguf",
+          "bytes": 36342360992,
+          "expected_sha256": "be2e180d68cab16c15bfffab6f4cf03205dc571698cd521d57d0c802665322c3"
+        },
+        {
+          "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-IQ3_M.gguf",
+          "bytes": 40217996192,
+          "expected_sha256": "821ab49bdc6d0bab139ec786be60d61230b342065876287551036b687ede09e3"
+        },
+        {
+          "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-Q4_K_M-00001-of-00002.gguf",
+          "bytes": 44278339296,
+          "expected_sha256": "915427f6c5b2a15eebe0cf44268c87ed50a0aa5407778f1d09403e0a32eac74c"
+        },
+        {
+          "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-Q5_K_M-00001-of-00002.gguf",
+          "bytes": 44490478048,
+          "expected_sha256": "0c661d16e2806553776dd2fee7fd42e6b5daa16c632047c29b3ea75d87a22683"
+        },
+        {
+          "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-Q8_0-00001-of-00002.gguf",
+          "bytes": 45005874688,
+          "expected_sha256": "59456c364400157a5826342c4072948bf667142fa10a773f1977cc94dd4d7d44"
+        },
+        {
+          "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-Q6_K-00001-of-00002.gguf",
+          "bytes": 45006434560,
+          "expected_sha256": "439118c66ab8bdf220f0158e930116a620cd778e4899eca341e6d51f25dc436a"
+        },
+        {
+          "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-IQ4_XS.gguf",
+          "bytes": 46568598432,
+          "expected_sha256": "a74d21cd56ef59d00b2b58fb6afa1b721692e034a487d0212a63c1ed1d7e2634"
+        }
+      ]
+    },
+    "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF": {
+      "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF",
+      "revision": "e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246",
+      "files": [
+        {
+          "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+          "bytes": 22018326528,
+          "expected_sha256": "91d63363e782c8a3d5f4be42816eba8e0d42dd2530bd07a7d0d2dc440599af75"
+        }
+      ]
+    },
+    "sarvamai/sarvam-30b-gguf": {
+      "repo": "sarvamai/sarvam-30b-gguf",
+      "revision": "54e15edbbcb112e7d6c69b612e5041973e953c2f",
+      "files": [
+        {
+          "filename": "sarvam-30b-Q4_K_M.gguf-00006-of-00006.gguf",
+          "bytes": 610812416,
+          "expected_sha256": "4dfe5bf3ced850378af5a3b879b2bde7c681b8afd2f8af101f56bc7ca3674ad8"
+        },
+        {
+          "filename": "sarvam-30b-Q4_K_M.gguf-00002-of-00006.gguf",
+          "bytes": 3585809856,
+          "expected_sha256": "d96ae2e9012c030b132c661ff16ea0780705b121cf98f9b365f18dc3ff65f93b"
+        },
+        {
+          "filename": "sarvam-30b-Q4_K_M.gguf-00003-of-00006.gguf",
+          "bytes": 3700365408,
+          "expected_sha256": "4846470605585a8c720a2e99b47ff3092795f6204dc3ea8fd65bd19456948a8c"
+        },
+        {
+          "filename": "sarvam-30b-Q4_K_M.gguf-00005-of-00006.gguf",
+          "bytes": 3867549056,
+          "expected_sha256": "34ceb9cb125c7a2523317bd9421ae020980a0e3a6bb3b4d791db1aa9b35b985f"
+        },
+        {
+          "filename": "sarvam-30b-Q4_K_M.gguf-00004-of-00006.gguf",
+          "bytes": 3885293184,
+          "expected_sha256": "38efbe4b63741e744a0862cef39d3d960daaeb692d675f08f6fe4ea268df30e2"
+        },
+        {
+          "filename": "sarvam-30b-Q4_K_M.gguf-00001-of-00006.gguf",
+          "bytes": 3920955744,
+          "expected_sha256": "3846a49dd94118a313ab0368f376c9f0866b6fd95e8e893171f546643949165d"
+        }
+      ]
+    }
+  },
+  "pinned_k2_iq2_route": {
+    "filename": "K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+    "bytes": 10640708064,
+    "expected_sha256": "fbb995491ce8b999d644f53ec47cfee931e9e4f40f2e09c5f59af1223ee9e397",
+    "url": "https://huggingface.co/bartowski/K2-Horizon-MoVA-36B-A4B-GGUF/resolve/67c2e8af33a85a9cb168bbb10df0da5020b5c863/K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+    "revision": "67c2e8af33a85a9cb168bbb10df0da5020b5c863",
+    "bounded_prefix_bytes": 4096,
+    "bounded_prefix_sha256": "b2f9e74c209876d9c87404fc505347b1019f22eb575793f10c7cf1ac9fe11b1c",
+    "transfers_possible_for_planning_pair_only": [
+      "devstral-iq2",
+      "qwen3-14b-iq3"
+    ],
+    "pair_headroom_with_regular_reserve_bytes": -5369512160,
+    "pair_headroom_with_hypothetical_5gib_scope_bytes": 2683551520
+  },
+  "storage_measurement_sha256": "8ea7a425bed1f6d69ee4700fb1657dc7cd64eeac0319edc6132424d1ac5240e6",
+  "rules": "Sarvam listing shows all individual shards. Their sum is the total pack requirement. Each lower bit file is a separate test and no runtime or quality claim follows.",
+  "installed_cpu_runtime_source_checks": {
+    "architecture_dispatch": true,
+    "q1_cpu_type_entry": true,
+    "native_load_observed": false,
+    "arch_sha256": "2447b4d21c11e7f379d3d53c4042f105f9f066ab219fa9e89295e622682f347b",
+    "model_sha256": "4da2fb28bbbeb50520e6f49aa9614c20534303899beb5a0633a7c12d1ffc01fb",
+    "cpu_type_source_sha256": "5e39049e8f0c104f274f0a85ca8d5eab04f0ebc5afebfff3f28ccb5b711de8ed"
+  },
+  "exact_k2_low_bit_profiles": {
+    "Q1_0": {
+      "filename": "K2-Horizon-MoVA-36B-A4B-Q1_0.gguf",
+      "bytes": 5758698688,
+      "expected_sha256": "2d952179ee86f720c449c7c7c1266d7e795e1cc2e76fd8071f26f111915f1025",
+      "url": "https://huggingface.co/NANI-Nithin/K2-Horizon-MoVA-36B-A4B-GGUF/resolve/345b2b44f6fa6c1de0afd7a4e32d2ffb3db3a08a/K2-Horizon-MoVA-36B-A4B-Q1_0.gguf",
+      "revision": "345b2b44f6fa6c1de0afd7a4e32d2ffb3db3a08a",
+      "gguf_prefix_sha256": "be6f1f08a537dc67b9b3b4e5b55e7757e6ce0257ad1fd2bbb27a5fa247962e0a",
+      "gguf_prefix_bytes": 12582912,
+      "metadata_bytes": 11440337,
+      "tensor_count": 798,
+      "selected_metadata": {
+        "general.architecture": "k2-horizon",
+        "general.file_type": 40
+      }
+    },
+    "IQ2_XXS": {
+      "filename": "K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+      "bytes": 10640708064,
+      "expected_sha256": "fbb995491ce8b999d644f53ec47cfee931e9e4f40f2e09c5f59af1223ee9e397",
+      "url": "https://huggingface.co/bartowski/K2-Horizon-MoVA-36B-A4B-GGUF/resolve/67c2e8af33a85a9cb168bbb10df0da5020b5c863/K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+      "revision": "67c2e8af33a85a9cb168bbb10df0da5020b5c863",
+      "gguf_prefix_sha256": "a46f9912d1a4ad36d8abe9ca68268e7a42a0bef492cc0a7f6ec46ad0ba2dc711",
+      "gguf_prefix_bytes": 12582912,
+      "metadata_bytes": 11449089,
+      "tensor_count": 798,
+      "selected_metadata": {
+        "general.architecture": "k2-horizon",
+        "general.file_type": 19
+      }
+    }
+  },
+  "smallest_complete_weight_packs_excluding_projectors_and_calibration": {
+    "bartowski/K2-Horizon-MoVA-36B-A4B-GGUF": {
+      "nominal": "K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+      "split_parts": 1,
+      "bytes": 10640708064
+    },
+    "NANI-Nithin/K2-Horizon-MoVA-36B-A4B-GGUF": {
+      "nominal": "K2-Horizon-MoVA-36B-A4B-Q1_0.gguf",
+      "split_parts": 1,
+      "bytes": 5758698688
+    },
+    "IFM/K2-Horizon-MoVA-36B-A4B-GGUF": {
+      "nominal": "K2-Horizon-MoVA-36B-A4B-Q4_K_M.gguf",
+      "split_parts": 1,
+      "bytes": 22368011616
+    },
+    "AtomicChat/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF": {
+      "nominal": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-IQ1_M_S.gguf",
+      "split_parts": 1,
+      "bytes": 21939907488
+    },
+    "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF": {
+      "nominal": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+      "split_parts": 1,
+      "bytes": 22018326528
+    },
+    "sarvamai/sarvam-30b-gguf": {
+      "nominal": "sarvam-30b-Q4_K_M",
+      "split_parts": 6,
+      "bytes": 19570785664
+    }
+  },
+  "single_weight_margins_for_hypothetical_5gib_k2_transfer_bytes": {
+    "Q1_0": {
+      "devstral-iq2": 1622894624,
+      "qwen3-14b-iq3": 814649184,
+      "granite-h-small-iq2": 3019183552,
+      "qwen3-32b-iq2": 3891896448
+    },
+    "IQ2_XXS": {
+      "devstral-iq2": -3259114752,
+      "qwen3-14b-iq3": -4067360192,
+      "granite-h-small-iq2": -1862825824,
+      "qwen3-32b-iq2": -990112928
+    }
+  }
+}

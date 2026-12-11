@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · find less disruptive routes to the remaining models.** Verified current NTFS extent estimates, known launch configs and immutable restore prefixes for four possible weight rotations. Reviewed six exact converter listings, grouped split packs, excluded importance matrices and projectors from text model sizes, and bounded both smaller K2 headers. No install, model execution or reserve change came from this check. [Storage and remaining candidates](../reports/2026-12-11-next-six-checkpoints-storage-after-qwen32.json) · [K2 headers and other variants](../reports/2026-12-11-pending-mova-bolt-sarvam-lower-quant-catalog.json)
+
 **11 December · follow the ongoing Mistral final-only pair.** Parsed the original supplied tool frames and active SSE stream, confirmed the first visible timestamp and exact native prefill count, matched the model process to its launch command, and queued the independent read-only observer for the second arm. [Current Mistral disposition](model-research/2026-12-10/mistral-small32-iq2.md)
 
 **11 December · build and verify the next Qwen3-32B cohorts.** Compared the actual qualified native command to the proposed 4K command, checked context, sampler and memory floors, validated frozen source and coding cases, and observed the serial dispatcher alive. Checked the Mistral archived replay parser against the real supplied history and advancing stream. [New Qwen32 comparison](../reports/2026-12-11-qwen3-32b-frozen-files-code-preflight.json)
