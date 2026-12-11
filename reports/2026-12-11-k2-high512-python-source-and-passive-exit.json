@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-11",
+  "scope": "Completed original TTL/LRU reply and passive RAM across the same K2 high/512 CPU Job exit.",
+  "native_receipt_sha256": "0053418fc8b52e0f90e9484aa0694ad507c61b663c75c007c78eb240a2454357",
+  "unchanged_event_inventory_sha256": "324eca046f292bfb54f57ff29162353fa0a3d2b0c41986ba99ba9191323b9ad8",
+  "cpu_job_closed": true,
+  "request_sha256": "e9c393d38c3cc0aa15fd9309684ffe80ea898a662060d7f5b72785c6e3603bd1",
+  "response_sha256": "d09ef61f02b0eebca183220cae18ccb488eabf3917c92c55feab09eba987c7ac",
+  "stream_sha256": "d809a4b4980fd51558de5795cb1a7bdc025355bede773e8413659bf56a878416",
+  "case_receipt_sha256": "f347c4837eb7f93af1592b6811a4187f093403a20bb5ee48dd7b08f541e9e6f0",
+  "wall_seconds": 379.0940000000119,
+  "first_visible_seconds": 245.34400000001187,
+  "completion_tokens": 856,
+  "placement": "CPU, 4096 f16 KV, 3.5 GiB resident ceiling",
+  "source_review": {
+    "raw_source_contract_pass": false,
+    "selection": {
+      "kind": "fence",
+      "index": 0
+    },
+    "unchanged_selected_source_sha256": "24f044eedcc7148d1c5ffb2be3c2f72cfffa4fc9a2c53c5380e9de77b48e24ec",
+    "syntax_parse_pass": true,
+    "notes": [
+      "Uses OrderedDict, inclusive expiry, purge before eviction and a hit without expiry refresh.",
+      "Constructor checks may accept booleans and NaN. Verify behavior unmodified in isolation."
+    ]
+  },
+  "isolated_grade": null,
+  "passive_memory": {
+    "observation_sha256": "866df8e22d5e391ffd202f0eead2ecefb6209b20abb994d63f77ad2d312c6004",
+    "available_before_bytes": 7936221184,
+    "available_after_bytes": 9019666432,
+    "available_delta_bytes": 1083445248,
+    "seconds_between": 1.0,
+    "last_observed_working_set_before_exit_bytes": 1125068800,
+    "owner_app_or_working_set_intervention": false
+  }
+}

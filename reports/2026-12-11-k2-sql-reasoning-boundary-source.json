@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-11",
+  "scope": "Review of where emitted code crossed K2's forced reasoning boundary in the frozen SQLite pair.",
+  "paired_delivery_report_sha256": "e21f4222d709b620f77c2bafd826929fc8741505e81bb603a095e3ecc5d4b7a1",
+  "cases": {
+    "128": {
+      "original_response_sha256": "d0537d943c1d2f320058668d32b9c39c07a9abe6c86af2a3112d6b57d77b56e1",
+      "reasoning_prefix_contains_sql_opening": false,
+      "visible_starts_at_query_opening": true,
+      "continued_same_query_mid_expression_across_channels": false,
+      "first_budget_exhaustion_native_log_line_sha256": "1d37be53a67aab491be3ae83650e414ddcf9ac0165408f2a2125008ff14b5d91",
+      "separate_reasoning_characters": 677,
+      "visible_characters": 730
+    },
+    "512": {
+      "original_response_sha256": "f213c8f16384dfa5659cd6e61ab9434912a440c97856862ca41b5a634ba495ca",
+      "reasoning_prefix_contains_sql_opening": true,
+      "visible_starts_at_query_opening": false,
+      "continued_same_query_mid_expression_across_channels": true,
+      "first_budget_exhaustion_native_log_line_sha256": "76c7a36938f57bb93d6f4c429693d5a5d3c995f20c88951fbe137b028d3d32a0",
+      "separate_reasoning_characters": 2446,
+      "visible_characters": 4571
+    }
+  },
+  "native_log_indicates_forced_end_on_both": true,
+  "candidate_executed": false,
+  "next_control": "Keep the same prompt, output cap, seed, quant and 4K CPU placement and allow native reasoning to end normally. Separately measure if the response still repeats or reaches its fixed budget."
+}

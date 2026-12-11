@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-11",
+  "scope": "Original complete low/512 SQL compared with the matched high/512 delivery.",
+  "only_native_argument_change": "high to low reasoning effort at 512",
+  "only_chat_payload_change": "reasoning_effort high to low",
+  "shared_uncached_prompt_tokens": 119,
+  "max_output_tokens": 2048,
+  "deadline_seconds": 1200,
+  "status": "complete",
+  "request_sha256": "9ef35c2af7bf97cbe7445f3547a2de52e7faafba82cf646300200d0ddaf33a3f",
+  "response_sha256": "5fdf65ad82909404b33282a88259afdd7509dd0b631154296f0bf783632e744c",
+  "case_sha256": "7764706759e0da90af77258651192c312a0c74f6fb0b2240fe7a692b284163df",
+  "stream_sha256": "636f557ea513112861dfbd07ae486e23ffa350affda34faa433e46a74831ed2b",
+  "native_command_sha256": "1fc506343acf3e8a39a248d1c932ace432c94e7f1e8bb7be67be6397a1f529c3",
+  "seconds": 86.42199999999139,
+  "first_visible_seconds": 25.796999999991385,
+  "completion_tokens": 177,
+  "separated_reasoning_chars": 0,
+  "source_only_format": false,
+  "selection": {
+    "kind": "fence",
+    "index": 0
+  },
+  "selected_source_sha256": "a7460fcb16126d2b62374a9aeebf35d028715027582d7db823abbc59f63dc0eb",
+  "manual_findings": [
+    "Adds one to the previous end despite half-open integer endpoints.",
+    "Uses the immediate previous end, which can lose a longer enclosing interval."
+  ],
+  "isolated_grade": null,
+  "native_scope_still_open": true
+}
