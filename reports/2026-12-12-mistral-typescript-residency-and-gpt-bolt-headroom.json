@@ -1,0 +1,188 @@
+{
+  "schema": "local-coding-lab-mistral-ts-mapped-residency-v1",
+  "date": "2026-12-12",
+  "profile": "Mistral Small 3.2 24B UD-IQ2_XXS, 4K CPU f16, 3.5 GiB resident ceiling",
+  "question": "TypeScript validation (in progress)",
+  "native_prompt_tokens": 199,
+  "request_sha256": "6051815e94b977a85ffa41bc2b49e491515f93ef3122f7cb6d5c2574fa416990",
+  "command_sha256": "4f363a5353c000b161e1a19ad3d6af1ab22fdfdb3a9a2db1faa58d3963304a83",
+  "model_bytes": 6750916128,
+  "mapped_virtual_bytes": 6750916608,
+  "population_pages": 1648173,
+  "page_bytes": 4096,
+  "drawn_pages_per_sample": 32768,
+  "kv_allocation_mib": 640,
+  "cache_resident_bytes": null,
+  "control": {
+    "demand_zero_control": {
+      "demand_zero": {
+        "page_bytes": 4096,
+        "unique_virtual_pages_in_ranges": 512,
+        "resident_pages": 0,
+        "resident_page_bytes": 0
+      },
+      "half_touched": {
+        "page_bytes": 4096,
+        "unique_virtual_pages_in_ranges": 512,
+        "resident_pages": 256,
+        "resident_page_bytes": 1048576
+      },
+      "all_touched": {
+        "page_bytes": 4096,
+        "unique_virtual_pages_in_ranges": 512,
+        "resident_pages": 512,
+        "resident_page_bytes": 2097152
+      }
+    },
+    "matching_map_bytes": 2097152,
+    "touched_and_resident_bytes": 2097152,
+    "wrong_file_matches": 0
+  },
+  "samples": [
+    {
+      "observed_at_utc": "2026-12-11T21:53:43.533666+00:00",
+      "seed": 16021,
+      "matched_stream_elapsed_seconds_before": 293.06200000000536,
+      "matched_stream_elapsed_seconds_after": 293.06200000000536,
+      "sample_resident_pages": 16944,
+      "estimated_weight_residency_bytes": 3490830414,
+      "within_query_wilson_interval_bytes": [
+        3454293035,
+        3527340746
+      ],
+      "query_elapsed_seconds": 0.01600000000325963,
+      "process_resident_before_bytes": 3758112768,
+      "process_resident_after_bytes": 3758010368,
+      "process_private_after_bytes": 873291776,
+      "system_available_before_bytes": 4627058688,
+      "intersects_process_upper_bound": true
+    },
+    {
+      "observed_at_utc": "2026-12-11T21:53:46.615137+00:00",
+      "seed": 16022,
+      "matched_stream_elapsed_seconds_before": 295.7179999999935,
+      "matched_stream_elapsed_seconds_after": 295.7179999999935,
+      "sample_resident_pages": 18021,
+      "estimated_weight_residency_bytes": 3712715704,
+      "within_query_wilson_interval_bytes": [
+        3676313815,
+        3749038528
+      ],
+      "query_elapsed_seconds": 0.01600000000325963,
+      "process_resident_before_bytes": 3758112768,
+      "process_resident_after_bytes": 3757903872,
+      "process_private_after_bytes": 873291776,
+      "system_available_before_bytes": 4492070912,
+      "intersects_process_upper_bound": true
+    },
+    {
+      "observed_at_utc": "2026-12-11T21:53:49.723380+00:00",
+      "seed": 16023,
+      "matched_stream_elapsed_seconds_before": 298.35899999999674,
+      "matched_stream_elapsed_seconds_after": 298.35899999999674,
+      "sample_resident_pages": 17946,
+      "estimated_weight_residency_bytes": 3697264082,
+      "within_query_wilson_interval_bytes": [
+        3660847596,
+        3733605126
+      ],
+      "query_elapsed_seconds": 0.015000000013969839,
+      "process_resident_before_bytes": 3757764608,
+      "process_resident_after_bytes": 3758063616,
+      "process_private_after_bytes": 873291776,
+      "system_available_before_bytes": 4481187840,
+      "intersects_process_upper_bound": true
+    }
+  ],
+  "read_or_trim_process_memory": false,
+  "interval_scope": "Uncorrected Wilson interval covers sampling within a query. It neither corrects for Windows page transitions nor quantifies accuracy of other memory counters.",
+  "measurement_summary": {
+    "weight_sample_sha256": "5bb9c1502e21dfe99929b60145864f6f8346ddf34c0142b10badb4d16c3a0dfe",
+    "minimum_estimated_weight_residency_gib": 3.2510891687124968,
+    "maximum_estimated_weight_residency_gib": 3.457735948264599
+  },
+  "separate_windows_page_list_snapshot": {
+    "available_bytes": 4519448576,
+    "free_zero_bytes": 118693888,
+    "standby_bytes": 4400697344,
+    "commit_available_bytes": 25971359744,
+    "standby_plus_free_minus_available_bytes": -57344,
+    "standby_as_fraction_of_available": 0.9737243980093911
+  },
+  "gpt_then_bolt_storage_projection": {
+    "volume_free_bytes": 14437376000,
+    "snapshot_method": "physical Windows volume and allocation metadata only",
+    "exact_local_candidate_sizes": {
+      "mistral-small32-iq2": {
+        "present": true,
+        "allocated_bytes": 6750916128,
+        "identical_logical_size_only": true
+      },
+      "magistral-small12-iq2": {
+        "present": true,
+        "allocated_bytes": 6750906560,
+        "identical_logical_size_only": true
+      },
+      "k2-mova-iq2": {
+        "present": false,
+        "allocated_bytes": null,
+        "identical_logical_size_only": false
+      },
+      "qwen-coder32-iq2": {
+        "present": false,
+        "allocated_bytes": null,
+        "identical_logical_size_only": false
+      },
+      "deepseek-r1-distill32-iq2": {
+        "present": true,
+        "allocated_bytes": 9028249760,
+        "identical_logical_size_only": true
+      },
+      "flint11-intact-iq2": {
+        "present": true,
+        "allocated_bytes": 11904874240,
+        "identical_logical_size_only": true
+      },
+      "sarvam-m-24b-iq2": {
+        "present": true,
+        "allocated_bytes": 7207034944,
+        "identical_logical_size_only": true
+      }
+    },
+    "gpt_needed_bytes": 25531339424,
+    "gpt_preferred_pair_bytes": 13501822688,
+    "projected_free_after_gpt_bytes": 15829632064,
+    "bolt_needed_bytes": 35440099328,
+    "bolt_preferred_pair_bytes": 20933124000,
+    "projected_free_after_bolt_bytes": 14744429536,
+    "retain_flint_candidate_shortfall_bytes": 3375182560,
+    "limitations": "Sizes establish neither fresh integrity nor absence from deployment. Projection assumes reclaimable exact bytes and no intervening disk changes."
+  },
+  "proposed_matched_residency_comparison": {
+    "artifact_sha256": "b1bbe74d0b4c094c1b38bb6625415e4574f098119c10ba12c134a67574a17b2c",
+    "profile": {
+      "anchor_receipt_sha256": "b4f828e17e31ddeb2a4d186e1a5128c54f4fac8bd8b8e2eb49fef10936374c3b",
+      "short_system_receipt_sha256": "bf42e52af537296e149b08d11fdadce5ce2bfc8cee594b305d93b03b8da41b21",
+      "native_args_sha256": "4c921e97fa373286606503b9b2f136f409e84779025f98f9edee53a6e0be8f5b",
+      "memory_floors": {
+        "load_min_ram_free_gib": 8.625,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "working_set_gib": 4.5,
+      "model_artifact_sha256": "b1bbe74d0b4c094c1b38bb6625415e4574f098119c10ba12c134a67574a17b2c"
+    },
+    "native_requests_dispatched": 0,
+    "first_case": "sql_islands",
+    "same_exact_input_sha256": "567b3d8da55aadaf13e0d521838e998d97a7244ef3b70bed9375e7919f565bc2",
+    "older_response_sha256": "78b7ca721cce57124631c292d94704f987a062ce77a85c5431bf742d58283b8e",
+    "changed_setting": "Raise the working-set ceiling from 3.5 to 4.5 GiB with a fresh 8.625 GiB admission. Match KV, slot, system text, seed, sampler and deadline.",
+    "order": "Wait behind first-reply admissions. Restore the exact file before the matched trial if it has rotated. Use the measured throughput to size later Python and TypeScript diagnostics."
+  },
+  "earlier_sql_reference": "reports/2026-12-12-mistral-small32-ws35-first-frozen-sql-review.json",
+  "notes": "The 640 MiB KV value measures an allocation. The sampled pages describe the mapped weights. No memory intervention or model rotation occurred."
+}

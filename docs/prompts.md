@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · sample the exact Mistral TypeScript process and its next handoff.** Verified file mapping, bounded page-query controls and the original native request. Captured the separate Windows standby counters. Checked physical allocation for each eligible GPT‑OSS/Bolt donor and the projected effect on the Flint follow-up. Assembled the matched larger Mistral profile with its original request and command hashes. [Measurements and exact settings](../reports/2026-12-12-mistral-typescript-residency-and-gpt-bolt-headroom.json)
+
 **12 December · verify the Mistral coding handoff.** Matched the frozen Python and TypeScript prompt bytes and native render counts. Kept the final native generation counter separate from the last saved Python stream event. The Python deadline has no executable grade. [Exact cutoff and TypeScript dispatch](../reports/2026-12-12-mistral-small32-python-deadline-and-typescript-handoff.json)
 
 **12 December · prepare Sarvam's two remaining literal controls.** Verified exact prompt and output-budget deltas against the four saved requests. Checked the runtime reasoning-boundary conditions and rejected mismatched render, token count, thinking mode and context overflow using authored controls. [Exact requests and source pins](../reports/2026-12-12-sarvam30-budget-and-hindi-reserve-preflight.json)
