@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-11",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "scope": "Owned Continue editor, CPU-only, one 8K slot, q8_0 KV, 2 GiB working-set ceiling",
+  "controller_phase": "requires-review",
+  "terminal_error": "TimeoutError: Deadline before receipt.json",
+  "tool_reads": [
+    {
+      "index": 1,
+      "next_request_proof_sha256": "4feac1b63f1ce74361f93ff125841b2fbb1e53a0788c86ce87b5e09f21bec828"
+    },
+    {
+      "index": 2,
+      "next_request_proof_sha256": "813fec4b5e006c4b7cd3b65fbab7f26d422cb8d1501870506341c2ba9d395d14"
+    }
+  ],
+  "frozen_deadline_snapshot_sha256": "d835b320d4b2d151f6b028c66d09b5b99b30336e22199581d8890ebc266625f9",
+  "frozen_edit_deadline_seconds": 1200,
+  "extended_edit_deadline_seconds": 1800,
+  "no_save_by_frozen_or_extended_deadline": true,
+  "third_request": {
+    "request_sha256": "0ba074a961d641ef0c712cb04cd16cbeeccc2815bc30c09d94cc2c9186be5607",
+    "receipt_sha256": "5e6f0318e365c90a7fc72b362128822343c5370f483cc9e3b9be28441832eaad",
+    "recorder_status": "forwarding-incomplete",
+    "response_bytes": 143075,
+    "wall_seconds": 1082.5310000000027,
+    "cancellation_reason": "owned-stop-requested",
+    "normalized_request_matches_prior_3gib": true,
+    "prior_three_gib_native_completion_tokens": 914,
+    "native_generated_at_cancel": 578,
+    "incomplete_tool_fragments": 40,
+    "visible_content_characters": 0,
+    "terminal_event_seen": false,
+    "partial_response_sha256": "5159bce675a1c3609723dbe209441838e22d35d970e965b5586d10228ad1b9d4",
+    "native_log_sha256": "5212e05bee2f6d117234223ecf266a3224b3005b3be6e10f22797c8cd6babaf6"
+  },
+  "prior_read_comparison_sha256": "42735593fd64eceb67c46624ccdb0fa9d814520a5aaa96ab8ac7ec4ec005f9e5",
+  "owned_native_receipt_sha256": "16594ad771685f8b105300e7fc5f672fa49a90f3e4e399bacfbec8e97a6f2d65",
+  "fixture_files_unchanged": true,
+  "saved_edit_available": false,
+  "changed_rule_reached": false
+}

@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · close the 2 GiB Continue run and release its lane.** The 30-minute edit diagnostic produced no accepted save. The third stream lacked a finish reason and preserved 40 partial tool fragments. The model left the fixture unchanged and its Job closed without new stopping evidence. The DeepSeek literal ledger worker picked up the idle handoff. [Timeout and exit evidence](../reports/2026-12-11-qwen4-editor-ws2-closed-without-save.json)
+
 **11 December · check the second live tool at two working-set caps.** The cached second read at 2 GiB took 123.47 s and the 3 GiB control took 60.03 s. Both loaded 93 fresh input tokens and returned 49 completion tokens. The exact `docs/host.md` return reached the actual next turn in both runs. The new saved-code verifier reproduced the prior evidence hash. [Paired proof](../reports/2026-12-11-qwen4-editor-second-tool-cache-2gib-3gib.json)
 
 **11 December · compare the first exact Continue read at two residency ceilings.** Verified complete recorder streams, equal request and native launch bytes, and the same scoped tool call. The 2 GiB run took **594.00 s** versus **362.28 s** at 3 GiB, and the exact target file reached its second request. The editor continues to the saved edit. The three frozen DeepSeek transition variants passed their command and payload preflight and wait behind the editor and ledger. [Matched editor comparison](../reports/2026-12-11-qwen4-editor-identical-first-tool-2gib-3gib.json)
