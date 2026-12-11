@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-11",
+  "model": "DeepSeek-R1-Distill-Qwen-32B IQ2_XXS",
+  "artifact_sha256": "8b0c65db4a9ecc9e07eb1cd524a32d4e9f8c2cd95cdc37f76c62e0999ea3e999",
+  "matched_baseline_profile": {
+    "engine": "llama.cpp CPU-only",
+    "context_tokens": 2048,
+    "resident_ceiling_gib": 2,
+    "kv": "f16",
+    "answer_cap": 192,
+    "deadline_seconds": 600,
+    "reasoning_budget_tokens": 0,
+    "final_answer_cue": false,
+    "temperature": 0
+  },
+  "single_request_change": {
+    "reasoning_budget_message": "\nI am done reasoning. I will now give only the answer in the exact form the user requested.\n"
+  },
+  "frozen_condition_sha256": "27a6113c13683e5135e563cfe209403e53749a23fddce89606457932f603db07",
+  "baseline_report_sha256": "12919e2f724fd17ddb6f6011e8289dc31fc5f8587beb1c8dc91acecb2844f7e5",
+  "baseline_closed_proof_sha256": "448d99ca0174edec805fadf86135fcb961288ef681d65534d18a18bebcacf15d",
+  "cue_closed_proof_sha256": "684c6094c4ed7b31563ede0f559acec2a895a7b01344109be8919b3690aa1902",
+  "cue_result": {
+    "native_postflight_sha256": "5fc7644654de2a0f0e9728c6939e08a1ea0b87d61011db86b3c1367427d85619",
+    "terminal_result_sha256": "16b4e1dafc66cba112f0af2d479705e0a8a24166c579e70bce1c08108cff4faf",
+    "command_sha256": "994856053c2d666a1f42523f0c61f6430d5c8d3c43a37829377f67085aa4155b",
+    "monitored_events_unchanged": true,
+    "requested_reasoning_budget": 0,
+    "recorded_activations": 2,
+    "recorded_reactivations_after_new_think_tag": 0,
+    "recorded_forced_end_sequences": 0,
+    "peak_working_set_gib": 2.000019073486328,
+    "minimum_available_ram_gib": 6.886417388916016,
+    "cases": {
+      "hi": {
+        "status": "complete",
+        "finish_reason": "stop",
+        "exact_literal": false,
+        "visible_nonempty": true,
+        "usage": {
+          "completion_tokens": 26,
+          "prompt_tokens": 10,
+          "total_tokens": 36,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "wire": {
+          "wall_seconds": 116.875,
+          "finish_reason": "stop",
+          "first_event_seconds": 7.515999999988708,
+          "first_content_seconds": 108.14099999998871,
+          "error": null
+        },
+        "native_timing": {
+          "cache_n": 0,
+          "prompt_n": 10,
+          "prompt_ms": 7459.857,
+          "prompt_per_token_ms": 745.9857,
+          "prompt_per_second": 1.3405082697965924,
+          "predicted_n": 26,
+          "predicted_ms": 109350.641,
+          "predicted_per_token_ms": 4374.02564,
+          "predicted_per_second": 0.2286223452499012
+        },
+        "request_sha256": "993389ea1b89553350d97f072ed97b60f9664b71bb312d4358d0de718df4bf57",
+        "response_sha256": "cf72583d2a68ef02468b1b21a47e6d97401760c6365c7fe376bd356149b55f03",
+        "visible_text": "\n\nREADY",
+        "raw_stream_sha256": "d77ec6a00a0e714cead3493d10aabeab3e5d5a1000584cdd20f8bab7bba25349",
+        "render_sha256": "1a68fd066255ed551c68a1893c4ed5c84b5792796a82bc18cf71ba4d19ab550e",
+        "rendered_input_tokens": 10,
+        "last_stream_event_seconds": 116.875,
+        "first_visible_seconds": 108.14099999998871,
+        "visible_stream_characters": 7,
+        "reasoning_chunks": 20,
+        "thinking_tag_in_visible_stream": false
+      },
+      "hindi": {
+        "status": "complete",
+        "finish_reason": "stop",
+        "exact_literal": false,
+        "visible_nonempty": true,
+        "usage": {
+          "completion_tokens": 30,
+          "prompt_tokens": 78,
+          "total_tokens": 108,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "wire": {
+          "wall_seconds": 157.92199999999139,
+          "finish_reason": "stop",
+          "first_event_seconds": 29.735000000000582,
+          "first_content_seconds": 130.76600000000326,
+          "error": null
+        },
+        "native_timing": {
+          "cache_n": 0,
+          "prompt_n": 78,
+          "prompt_ms": 29677.578,
+          "prompt_per_token_ms": 380.48176923076926,
+          "prompt_per_second": 2.628246819871891,
+          "predicted_n": 30,
+          "predicted_ms": 128171.677,
+          "predicted_per_token_ms": 4419.713,
+          "predicted_per_second": 0.2262590353717538
+        },
+        "request_sha256": "85232634c4a4a73f6f28d61b734854a80da4325626f9135e6a9ee4541133a5a4",
+        "response_sha256": "793fc4a5bc2086b252121a8c3c6a63e74714a141401cdc902d681e4b47ddc3c1",
+        "visible_text": "\n\nlogs/आज.txt",
+        "raw_stream_sha256": "dc15133becaea98ad3ed4a7c1257f9f418781d663808abc94316c8595da0537e",
+        "render_sha256": "f1849752438789e3fc160bee903bbaa3d725983a06abb592769e9795a8da809c",
+        "rendered_input_tokens": 78,
+        "last_stream_event_seconds": 157.92199999999139,
+        "first_visible_seconds": 130.76600000000326,
+        "visible_stream_characters": 13,
+        "reasoning_chunks": 20,
+        "thinking_tag_in_visible_stream": false
+      }
+    },
+    "native_error": null
+  },
+  "comparisons": {
+    "hi": {
+      "requested_literal": "READY",
+      "baseline_seconds": 35.937000000005355,
+      "cue_seconds": 116.875,
+      "added_wall_seconds": 80.93799999999464,
+      "baseline_emitted_thinking_tag": true,
+      "cue_emitted_thinking_tag": false,
+      "cue_exact_literal": false,
+      "cue_matches_after_removing_leading_two_newlines": true
+    },
+    "hindi": {
+      "requested_literal": "logs/आज.txt",
+      "baseline_seconds": 66.46799999999348,
+      "cue_seconds": 157.92199999999139,
+      "added_wall_seconds": 91.4539999999979,
+      "baseline_emitted_thinking_tag": true,
+      "cue_emitted_thinking_tag": false,
+      "cue_exact_literal": false,
+      "cue_matches_after_removing_leading_two_newlines": true
+    }
+  },
+  "interpretation": "The cue stopped the visible thinking-tag leak in both cases and restored the complete Hindi path. Two leading newlines still violate each raw literal contract. Timing includes the cue. The 32-token cue arm remains a separate experiment."
+}

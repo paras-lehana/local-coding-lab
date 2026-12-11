@@ -48,6 +48,8 @@ For instruction-heavy coding, the working lead is Qwen4 high capped at 512, with
 
 ## Done and pending
 
+**11 December · separate clean content from exact formatting.** DeepSeek's zero-token cue removed the visible thinking tag and recovered the full Hindi path. It added 80.94 s for the greeting and 91.45 s for the Hindi case. Both outputs still had two leading newlines. The 32-token cue arm is the next serial control. [Matched cue results](../../../reports/2026-12-11-r1-distill32-zero-budget-cue-matched.json)
+
 **11 December · 55 of 58 checkpoints now have native replies.** DeepSeek-R1-Distill 32B now returns terminal text at a zero-token reasoning budget. Both exact literals failed because the final channel exposed a closing thinking tag. The Hindi reply also omitted part of the path. The matrix counts remain at the previous sealed batch while the two cue controls run. [First terminal DeepSeek evidence](../../../reports/2026-12-11-r1-distill32-iq2-cap0-first-terminal-literals.json) · [Canonical roster](../../../catalog/candidate-roster-50.json)
 
 **11 December · the next native model resumed.** DeepSeek-R1-Distill 32B added four sealed literal deadlines, bringing the matrix to 1,478 attempts across 1,623 configurations. Its zero-token budget and final-answer-cue controls run serially at the same 2 GiB ceiling. The 54/58 qualifying-reply count stays the same. [Current matrix](../../experiment-matrix.md) · [DeepSeek profile](../../model-research/2026-12-11/deepseek-r1-distill-32b-iq2.md)
