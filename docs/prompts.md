@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · check whether Mistral's slow TypeScript window is reading the weight volume.** Verified the owned process and exact request before and after sampling. Used independent elapsed counters for the native process, Windows memory manager and E: disk volume. Recorded no disk reads in the window and preserved the model's active request. [Window evidence](../reports/2026-12-12-mistral-typescript-live-paging-window.json)
+
 **12 December · sample the exact Mistral TypeScript process and its next handoff.** Verified file mapping, bounded page-query controls and the original native request. Captured the separate Windows standby counters. Checked physical allocation for each eligible GPT‑OSS/Bolt donor and the projected effect on the Flint follow-up. Assembled the matched larger Mistral profile with its original request and command hashes. [Measurements and exact settings](../reports/2026-12-12-mistral-typescript-residency-and-gpt-bolt-headroom.json)
 
 **12 December · verify the Mistral coding handoff.** Matched the frozen Python and TypeScript prompt bytes and native render counts. Kept the final native generation counter separate from the last saved Python stream event. The Python deadline has no executable grade. [Exact cutoff and TypeScript dispatch](../reports/2026-12-12-mistral-small32-python-deadline-and-typescript-handoff.json)
