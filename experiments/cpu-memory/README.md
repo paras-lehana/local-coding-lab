@@ -1,5 +1,17 @@
 # Bounded Windows CPU preparation stages
 
+## Sample Windows paging during a known workload
+
+Pass the PID verified by the existing Job's listener receipt. The sampler writes process, Windows memory and optional logical-volume counters to stdout. It checks the process creation time throughout sampling.
+
+```powershell
+$listener = Get-Content path/to/listener.json -Raw | ConvertFrom-Json
+$modelProcessId = $listener.bound_endpoints[0].OwningProcess
+./experiments/cpu-memory/sample_windows_paging.ps1 -TargetProcessId $modelProcessId -Volume E: -SampleCount 9
+```
+
+Record the matching prompt phase in the run log. WMI reads the counters in sequence, so sampled fields have small timing offsets. The total process fault rate includes in-memory faults. Windows page reads and E-volume traffic cover all processes. Available RAM already includes standby cache. [Sampler](sample_windows_paging.ps1) · [DeepSeek observation](../../reports/2026-12-11-r1-ts-paging-and-ws45-preflight.json) · [Windows working sets](https://learn.microsoft.com/en-us/windows/win32/memory/working-set)
+
 ## CPU cache page residency control
 
 `kv_working_set.py` uses Windows `K32QueryWorkingSetEx` to count resident pages that overlap known buffer ranges. Run `python experiments/cpu-memory/kv_working_set.py` from the repo root to test a 2 MiB allocation in the sampler's own process. The observed counts were 0 pages at allocation, 256 after writing half and 512 after writing all 2 MiB. The same control passes with a duplicated overlapping range included in the query. [Control receipt](../../reports/2026-12-07-windows-kv-page-sampler-control.json) · [Microsoft API reference](https://learn.microsoft.com/en-us/windows/win32/api/psapi/nf-psapi-queryworkingsetex)
