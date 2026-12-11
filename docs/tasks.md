@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · measure GPT-OSS storage alternatives.** Verified immutable metadata and a first 4 KiB read on each of five GGUFs. The smallest 32-expert alternative saves 0.60 GiB. The 28-expert variant saves 1.59 GiB and is a separate architecture trial. The next full-checkpoint transfer remains about 18.22 GiB short of its existing E: admission. [Size and expert-count evidence](../reports/2026-12-11-gpt-oss-20b-compact-size-and-expert-count.json)
+
 **11 December · queue the fresh Qwen4 editor scope after DeepSeek.** Verified the older saved-edit archive with the exact isolated-grader revision that produced it. The tool ID, argument and cancelled-stream controls passed. The new owned editor will use the reviewed 8K profile and 2 GiB residency ceiling after a fresh admission. [Editor preflight](../reports/2026-12-11-qwen4-editor-retry-after-r1-preflight.json)
 
 **11 December · verify the complete stock DeepSeek shutdown.** Both 600-second literal attempts produced reasoning and zero visible text. Verified the request and stream hashes, both timeout outcomes, the CPU-only module receipt, and the unchanged monitored events. The matched cap32 scope cleared its fresh admission checks. [Stock postflight and literal evidence](../reports/2026-12-11-r1-distill32-stock-closed-literal-evidence.json)

@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · check whether smaller GPT-OSS weights advance the queue.** Verified the artifact revision, byte count and first 4 KiB for each of five variants. Kept exact-checkpoint baseline and expert pruning separate, and recorded current disk headroom. [Storage and header verification](../reports/2026-12-11-gpt-oss-20b-compact-size-and-expert-count.json)
+
 **11 December · reopen the real Qwen4 changed-rule path.** Recovered the archived isolation launcher only for the older saved-grade receipt check. Passed exact tool-history controls and registered the fresh Continue scope behind the capped DeepSeek run. [Editor preflight](../reports/2026-12-11-qwen4-editor-retry-after-r1-preflight.json)
 
 **11 December · reconcile both stock DeepSeek deadlines.** Verified that the owned CPU Job closed after both fixed literal requests reached the deadline without visible text. The comparison with a 32-token reasoning limit proceeds under the same native profile. [Closed evidence](../reports/2026-12-11-r1-distill32-stock-closed-literal-evidence.json)

@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-11",
+  "scope": "Recheck compact gpt-oss-20b options with immutable metadata, verified first 4 KiB, and current E: disk space.",
+  "e_available_bytes": 5963464704,
+  "standard_reserve_bytes": 13421772800,
+  "baseline": {
+    "filename": "gpt-oss-20b-MXFP4.gguf",
+    "bytes": 12109566624,
+    "expected_sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901",
+    "url": "https://huggingface.co/ggml-org/gpt-oss-20b-GGUF/resolve/41e8a94d15d62070b36cf4553a0250717ecf46b8/gpt-oss-20b-MXFP4.gguf",
+    "revision": "41e8a94d15d62070b36cf4553a0250717ecf46b8"
+  },
+  "baseline_standard_reserve_lacking_bytes": 19567874720,
+  "alternatives": [
+    {
+      "repo": "bartowski/openai_gpt-oss-20b-GGUF",
+      "revision": "e39ba3aa000c47c83dacdc9e1ca2c9dd0808c205",
+      "file": "openai_gpt-oss-20b-Q3_K_L.gguf",
+      "url": "https://huggingface.co/bartowski/openai_gpt-oss-20b-GGUF/resolve/e39ba3aa000c47c83dacdc9e1ca2c9dd0808c205/openai_gpt-oss-20b-Q3_K_L.gguf",
+      "weight_bytes": 11488223296,
+      "publisher_sha256": "95bc2d163e120303d718c748550385a6c954fe91420ad787fe717e2dc16dfaee",
+      "verified_4k_sha256": "14fefa973010d1292959e1b07b87d33f83546033d69c26edeade4ec926e971f2",
+      "bounded_gguf_header": {
+        "gguf_version": 3,
+        "tensor_count": 459,
+        "general.architecture": "gpt-oss",
+        "gpt-oss.block_count": 24,
+        "gpt-oss.context_length": 131072,
+        "gpt-oss.expert_count": 32,
+        "gpt-oss.expert_used_count": 4
+      },
+      "standard_reserve_lacking_bytes": 18946531392,
+      "weight_bytes_saved_vs_ggml_native": 621343328
+    },
+    {
+      "repo": "bartowski/openai_gpt-oss-20b-GGUF",
+      "revision": "e39ba3aa000c47c83dacdc9e1ca2c9dd0808c205",
+      "file": "openai_gpt-oss-20b-IQ2_XXS.gguf",
+      "url": "https://huggingface.co/bartowski/openai_gpt-oss-20b-GGUF/resolve/e39ba3aa000c47c83dacdc9e1ca2c9dd0808c205/openai_gpt-oss-20b-IQ2_XXS.gguf",
+      "weight_bytes": 11510341696,
+      "publisher_sha256": "2febf437ea662c0ea120db2ee463eeb4beaa2762ae21226abeaf0f6a8393ae0e",
+      "verified_4k_sha256": "14fefa973010d1292959e1b07b87d33f83546033d69c26edeade4ec926e971f2",
+      "bounded_gguf_header": {
+        "gguf_version": 3,
+        "tensor_count": 459,
+        "general.architecture": "gpt-oss",
+        "gpt-oss.block_count": 24,
+        "gpt-oss.context_length": 131072,
+        "gpt-oss.expert_count": 32,
+        "gpt-oss.expert_used_count": 4
+      },
+      "standard_reserve_lacking_bytes": 18968649792,
+      "weight_bytes_saved_vs_ggml_native": 599224928
+    },
+    {
+      "repo": "unsloth/gpt-oss-20b-GGUF",
+      "revision": "d449b42d93e1c2c7bda5312f5c25c8fb91dfa9b4",
+      "file": "gpt-oss-20b-Q2_K.gguf",
+      "url": "https://huggingface.co/unsloth/gpt-oss-20b-GGUF/resolve/d449b42d93e1c2c7bda5312f5c25c8fb91dfa9b4/gpt-oss-20b-Q2_K.gguf",
+      "weight_bytes": 11468317888,
+      "publisher_sha256": "129b8e3865517cbba55bbb7d4f0cc2444a014e73a619eafbac247ef6573a19ee",
+      "verified_4k_sha256": "c84e1ede4b70f135677911d90726b5b315a0750162160955e3e8c4da206b1800",
+      "bounded_gguf_header": {
+        "gguf_version": 3,
+        "tensor_count": 459,
+        "general.architecture": "gpt-oss",
+        "gpt-oss.block_count": 24,
+        "gpt-oss.context_length": 131072,
+        "gpt-oss.expert_count": 32,
+        "gpt-oss.expert_used_count": 4
+      },
+      "standard_reserve_lacking_bytes": 18926625984,
+      "weight_bytes_saved_vs_ggml_native": 641248736
+    },
+    {
+      "repo": "TOk-Atsuru/gpt-oss-20b-pruned-28x",
+      "revision": "31b0a9f5148ef3f1786ec430bb98345f3e989830",
+      "file": "gpt-oss-20b-pruned-90pct.gguf",
+      "url": "https://huggingface.co/TOk-Atsuru/gpt-oss-20b-pruned-28x/resolve/31b0a9f5148ef3f1786ec430bb98345f3e989830/gpt-oss-20b-pruned-90pct.gguf",
+      "weight_bytes": 10399952096,
+      "publisher_sha256": "a6c9f89cfae7f478de12e3991e88ca3a46cab81efae4e72f29636bc116286f5e",
+      "verified_4k_sha256": "7441fa019f5760963379766bd0c5b1fb68d5467fd3102e355512ffec7a145fa1",
+      "bounded_gguf_header": {
+        "gguf_version": 3,
+        "tensor_count": 459,
+        "general.architecture": "gpt-oss",
+        "gpt-oss.block_count": 24,
+        "gpt-oss.context_length": 131072,
+        "gpt-oss.expert_count": 28,
+        "gpt-oss.expert_used_count": 4
+      },
+      "standard_reserve_lacking_bytes": 17858260192,
+      "weight_bytes_saved_vs_ggml_native": 1709614528
+    },
+    {
+      "repo": "Xylolabs/gpt-oss-20b-GGUF",
+      "revision": "d67e69ef3f1fa636d8407188144c39d53230ce63",
+      "file": "gpt-oss-20b-MXFP4.gguf",
+      "url": "https://huggingface.co/Xylolabs/gpt-oss-20b-GGUF/resolve/d67e69ef3f1fa636d8407188144c39d53230ce63/gpt-oss-20b-MXFP4.gguf",
+      "weight_bytes": 12109567296,
+      "publisher_sha256": "bbd43d902d0182e6744c6a5ad338dfb5e8bce414acf85d70bd9457ba4620c007",
+      "verified_4k_sha256": "05550dbc139bce792e7890639b326e59bd1e5ca19b5ff9bd53ccee4debfd2c02",
+      "bounded_gguf_header": {
+        "gguf_version": 3,
+        "tensor_count": 459,
+        "general.architecture": "gpt-oss",
+        "gpt-oss.block_count": 24,
+        "gpt-oss.context_length": 131072,
+        "gpt-oss.expert_count": 32,
+        "gpt-oss.expert_used_count": 4
+      },
+      "standard_reserve_lacking_bytes": 19567875392,
+      "weight_bytes_saved_vs_ggml_native": -672
+    }
+  ],
+  "conclusion": "Native ggml MXFP4 remains the complete-checkpoint control. Pruned-28x changes expert count and is a separate architecture comparison. All observed alternatives require an exact storage handoff.",
+  "acquired_weights_or_tested_inference": false
+}
