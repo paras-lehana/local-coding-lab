@@ -5,6 +5,7 @@ import json
 import os
 from pathlib import Path
 import shutil
+import subprocess
 import sys
 
 from run_isolated import base_command, bounded
@@ -13,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ORACLE = ROOT / "benchmarks/checks/verify_canvas_navigator_fixture.py"
 KEYS = {"initial": "ArrowRight", "changed-rule": "d"}
 WORK = Path("/work")
+WORK_ORACLE = WORK / "benchmarks/checks" / ORACLE.name
 
 
 def sha(path):
@@ -38,21 +40,28 @@ def prepared_files(folder, oracle):
     return files, manifest, sha256(raw_manifest).hexdigest()
 
 
-def isolated_worker(outside):
+def isolated_worker(outside, *, probe_runtime=False):
     for name, original in zip(("net", "pid", "mnt"), outside, strict=True):
         if os.readlink(f"/proc/self/ns/{name}") == original:
             raise ValueError(f"Browser worker shares the outer {name} namespace")
     if any(Path(path).exists() for path in ("/home", "/mnt", "/root", "/run")):
         raise ValueError("Unexpected host directory in browser namespace")
-    if set(os.environ) - {"PATH", "HOME", "PWD", "LC_CTYPE"}:
+    if (set(os.environ) - {"PATH", "HOME", "PWD", "LC_CTYPE", "LD_LIBRARY_PATH"}
+            or os.environ.get("LD_LIBRARY_PATH") not in {None, "/grader-libs"}):
         raise ValueError("Browser worker environment exceeds its allowlist")
-    sys.path[:0] = ["/grader-packages", "/oracle"]
+    sys.path[:0] = ["/grader-packages", str(WORK_ORACLE.parent)]
     from playwright.sync_api import sync_playwright
     from verify_canvas_navigator_fixture import CSP, ORIGIN, check
 
-    files, manifest, manifest_pin = prepared_files(
-        WORK / "inputs", Path("/oracle/verify_canvas_navigator_fixture.py"),
-    )
+    files, manifest, manifest_pin = prepared_files(WORK / "inputs", WORK_ORACLE)
+    browser_path = "/grader-browser/chrome-headless-shell"
+    if probe_runtime:
+        from importlib.metadata import version
+        observed = subprocess.run([browser_path, "--version"], capture_output=True, text=True,
+                                  timeout=10, check=True)
+        print(json.dumps({"manifest_sha256": manifest_pin, "browser_version": observed.stdout.strip(),
+                          "playwright_version": version("playwright"), "greenlet_version": version("greenlet")}))
+        return
     page_bytes = files["index.html"].read_bytes()
     script_bytes = files["navigator.js"].read_bytes()
     if manifest["assets_sha256"] != {
@@ -73,7 +82,7 @@ def isolated_worker(outside):
 
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(
-            executable_path="/grader-browser/chrome-headless-shell",
+            executable_path=browser_path,
             headless=True, chromium_sandbox=True, args=["--disable-gpu"], timeout=15000,
         )
         try:
@@ -90,10 +99,12 @@ def isolated_worker(outside):
 
 
 def main():
-    if len(sys.argv) == 5 and sys.argv[1] == "--namespace-worker":
+    if len(sys.argv) in {5, 6} and sys.argv[1] == "--namespace-worker":
         if sys.platform != "linux":
             raise SystemExit("Canvas candidate worker requires Linux namespaces")
-        isolated_worker(sys.argv[2:])
+        if sys.argv[5:] not in ([], ["probe-runtime"]):
+            raise SystemExit("Unknown browser worker option")
+        isolated_worker(sys.argv[2:5], probe_runtime=len(sys.argv) == 6)
         return 0
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("prepared", type=Path, help="Prepared grade directory under local-data")
@@ -102,6 +113,8 @@ def main():
                         help="Dedicated Linux Playwright Python package directory")
     parser.add_argument("--browser", type=Path, required=True, help="Pinned Linux chrome-headless-shell executable")
     parser.add_argument("--browser-sha256", required=True)
+    parser.add_argument("--library-dir", type=Path, help="Optional dedicated, verified browser library directory")
+    parser.add_argument("--probe-runtime", action="store_true", help="Check runtime versions inside the namespace")
     args = parser.parse_args()
     if sys.platform != "linux" or not shutil.which("bwrap"):
         parser.error("Canvas candidate grading requires Linux bubblewrap and Chromium sandboxing")
@@ -123,10 +136,16 @@ def main():
     except (OSError, ValueError, KeyError) as exc:
         parser.error(str(exc))
     command = base_command([])
+    if args.library_dir:
+        libraries = args.library_dir.resolve(strict=True)
+        if not libraries.is_dir():
+            parser.error("The browser library directory must be a directory")
+        command += ["--ro-bind", str(libraries), "/grader-libs",
+                    "--setenv", "LD_LIBRARY_PATH", "/grader-libs"]
     for name, path in sorted(inputs.items()):
         command += ["--ro-bind", str(path), f"/work/inputs/{name}"]
     command += [
-        "--ro-bind", str(ORACLE), "/oracle/verify_canvas_navigator_fixture.py",
+        "--ro-bind", str(ORACLE), str(WORK_ORACLE),
         "--ro-bind", str(browser.parent), "/grader-browser",
         "--ro-bind", str(site), "/grader-packages",
         "--ro-bind", str(Path(__file__).resolve()), "/work/run_canvas_browser_grade.py",
@@ -134,28 +153,37 @@ def main():
         "/usr/bin/python3", "-B", "-S", "/work/run_canvas_browser_grade.py", "--namespace-worker",
         *(os.readlink(f"/proc/self/ns/{name}") for name in ("net", "pid", "mnt")),
     ]
+    if args.probe_runtime:
+        command.append("probe-runtime")
     # Chromium reserves large virtual ranges. The inherited wall and CPU limits
     # remain active. Run sequentially under the lab's host memory admission.
     run = bounded(command, address_space_mib=4 * 1024**2, cpu_seconds=30, wall_seconds=60,
                   descriptors=256, processes=128)
     checks = None
+    runtime_probe = None
     if run["status"] == "exited" and run["returncode"] == 0:
         try:
             observed = json.loads(run["stdout"])
-            behaviors = observed["checks"]
-            if (observed["manifest_sha256"] == manifest_pin and isinstance(behaviors, dict)
-                    and len(behaviors) == 10 and all(type(value) is bool for value in behaviors.values())):
-                checks = observed
+            if observed["manifest_sha256"] == manifest_pin:
+                if args.probe_runtime:
+                    runtime_probe = observed
+                else:
+                    behaviors = observed["checks"]
+                    if (isinstance(behaviors, dict) and len(behaviors) == 10
+                            and all(type(value) is bool for value in behaviors.values())):
+                        checks = observed
         except (KeyError, TypeError, ValueError):
             pass
     result = {"manifest_sha256": manifest_pin, "assets_sha256": manifest["assets_sha256"],
               "browser_executable_sha256": args.browser_sha256, "phase": manifest["phase"],
+              "private_browser_libraries": bool(args.library_dir),
+              "runtime_probe": runtime_probe,
               "browser_observations": checks, "run": run}
     with output.open("x", encoding="utf-8") as target:
         json.dump(result, target, indent=2)
         target.write("\n")
     print(json.dumps(result, indent=2))
-    return 0 if checks and all(checks["checks"].values()) else 1
+    return 0 if runtime_probe or (checks and all(checks["checks"].values())) else 1
 
 
 if __name__ == "__main__":

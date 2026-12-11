@@ -134,11 +134,16 @@ python3 scripts/run_canvas_browser_grade.py SCOPE/browser-grade-changed-rule \
   --browser-sha256 HEADLESS_SHELL_SHA256
 ```
 
-The Windows refusal, two authored input packets, and Linux OS namespace
-probes passed. The local Ubuntu distro lacks Linux Playwright, the headless
-shell and some Chromium libraries. Qualify the full browser path after the
-runtime is present and host RAM admits it. Browser grades remain pending.
-[Preparation and probe evidence](../reports/2026-12-11-canvas-browser-grade-preparation.json) · [Playwright browser installation](https://playwright.dev/python/docs/browsers)
+Use `--library-dir` for a verified private directory of shared libraries.
+The grader mounts it read-only and sets the library lookup path only
+inside the namespace. Use `--probe-runtime` with a fresh output file to
+verify loader and version information without opening the page.
+
+The lab staged Chromium 159.0.8154.6, Playwright 1.65.3 and the Ubuntu
+shared libraries under `E:/llm/tools/grading/canvas-linux-chromium-1255`.
+The corrected namespace probe loaded these versions with the authored
+input hashes intact. Qualify the renderer with the authored controls when
+host RAM admits it. [Prepared inputs and namespace evidence](../reports/2026-12-11-canvas-browser-grade-preparation.json) · [Verified portable runtime](../reports/2026-12-11-canvas-portable-linux-runtime-and-stock-resume.json)
 
 ## Screening false positives
 

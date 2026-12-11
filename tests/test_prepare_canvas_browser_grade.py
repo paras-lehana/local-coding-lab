@@ -7,7 +7,7 @@ import unittest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from prepare_canvas_browser_grade import grade_source
 from prepare_canvas_navigator_trial import digest, read_frozen
-from run_canvas_browser_grade import ORACLE, prepared_files
+from run_canvas_browser_grade import ORACLE, ROOT, WORK, WORK_ORACLE, prepared_files
 
 
 class CanvasBrowserGradePreparationTest(unittest.TestCase):
@@ -131,3 +131,6 @@ class CanvasBrowserGradePreparationTest(unittest.TestCase):
         files["navigator.js"].write_bytes(self.updated)
         with self.assertRaisesRegex(ValueError, "differ from the seal"):
             prepared_files(staged, ORACLE)
+
+    def test_worker_preserves_oracle_repository_layout(self):
+        self.assertEqual(WORK_ORACLE.relative_to(WORK), ORACLE.relative_to(ROOT))

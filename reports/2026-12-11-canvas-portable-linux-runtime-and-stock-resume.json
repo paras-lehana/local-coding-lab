@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-11",
+  "scope": "Verified portable Linux Canvas grader runtime and serial stock SM86 checkpoint",
+  "chromium": "159.0.8154.6",
+  "playwright": "1.65.3",
+  "portable_archives": [
+    {
+      "filename": "playwright-1.65.3-py3-none-manylinux1_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/83/c3/a8f0cdfb74f3f003cef75d542043a051927ba13d9d32d1d4852601bff53e/playwright-1.65.3-py3-none-manylinux1_x86_64.whl",
+      "bytes": 54398060,
+      "publisher_sha256": "e1615b0858acfc20ca2b81bfdb74a0792a5e614889f296300d222446a55a77bf",
+      "verified_local_sha256": "e1615b0858acfc20ca2b81bfdb74a0792a5e614889f296300d222446a55a77bf"
+    },
+    {
+      "filename": "chrome-headless-shell-linux64.zip",
+      "url": "https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.6/linux64/chrome-headless-shell-linux64.zip?generation=1794440055755891",
+      "bytes": 131851262,
+      "publisher_md5_base64": "BJJDSoRgfLrepeAnvl4bTA==",
+      "generation": "1794440055755891",
+      "verified_local_sha256": "77a6442fd3c8acd3bef9e1067fc26f5ef464277d22f0e8cb58dc3e4077a3e458"
+    }
+  ],
+  "browser_executable_sha256": "24eb0a14de64ab0c9c2e283a5512ca817db64af8fd853cdb4d818f19a8e23b9b",
+  "browser_linkage_before_private_libraries": [
+    "libasound.so.2",
+    "libnspr4.so",
+    "libnss3.so",
+    "libnssutil3.so"
+  ],
+  "private_linux_dependencies": [
+    {
+      "filename": "libasound2t64_1.2.15.3-1ubuntu1.1_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20261012T000000Z/pool/main/a/alsa-lib/libasound2t64_1.2.15.3-1ubuntu1.1_amd64.deb",
+      "bytes": 415812,
+      "sha256": "96e20cf5c9095ef54ba46fccffea5c01cf2de17a1012c5683a67e43504a6d726",
+      "package": "libasound2t64",
+      "version": "1.2.15.3-1ubuntu1.1"
+    },
+    {
+      "filename": "libnspr4_4.38.2-1ubuntu1_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20261012T000000Z/pool/main/n/nspr/libnspr4_4.38.2-1ubuntu1_amd64.deb",
+      "bytes": 118396,
+      "sha256": "2f28284b35765aaccad1785ab017425e1ca378c395256331f9c662d04335d43f",
+      "package": "libnspr4",
+      "version": "2:4.38.2-1ubuntu1"
+    },
+    {
+      "filename": "libnss3_3.120-1ubuntu2.1_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20261012T000000Z/pool/main/n/nss/libnss3_3.120-1ubuntu2.1_amd64.deb",
+      "bytes": 1515036,
+      "sha256": "27ae6a8dbc2b8b750731c9098abb8750c5d584c79c5a024316d0b3c9bb50971c",
+      "package": "libnss3",
+      "version": "2:3.120-1ubuntu2.1"
+    },
+    {
+      "filename": "greenlet-3.5.6-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+      "package": "greenlet",
+      "version": "3.5.6",
+      "bytes": 670773,
+      "url": "https://files.pythonhosted.org/packages/45/ac/28fa7a9e50f2859466214c4ac584d776db52c1604ad4dd158960a5af2a1f/greenlet-3.5.6-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "9a09d59bef1db94f384b5bcc2d523694d338f3df6b757aeeaf7baca5d0c0be88"
+    }
+  ],
+  "runtime_checks": {
+    "linkage_resolved": true,
+    "required_from_private_library_dir": [
+      "libasound.so.2",
+      "libnspr4.so",
+      "libnss3.so",
+      "libnssutil3.so"
+    ],
+    "resolved_from_private_library_dir": [
+      "libasound.so.2",
+      "libnspr4.so",
+      "libnss3.so",
+      "libnssutil3.so",
+      "libplc4.so",
+      "libplds4.so"
+    ],
+    "headless_shell_version_output": "Google Chrome for Testing 159.0.8154.6",
+    "playwright_version": "1.65.3",
+    "greenlet_version": "3.5.6",
+    "system_packages_modified": false,
+    "browser_renderer_started": false
+  },
+  "runtime_evidence_sha256": {
+    "archive_receipt": "49fce3d2c6a4fefe4c6b01206e687347e92dae200e7f32ad5021d30b03e004e5",
+    "extract_receipt": "6a85bf755d5619c56f43e4e784785def1135f6b9fcf357e90f025964aca7fbee",
+    "initial_linkage": "a90365d18d468a2f18a3bc13469aeaefbe7fc7850662552a0b92a9c3c4ed41db",
+    "dependency_receipt": "7cf7907db453970121e5aee5d3d41d992db6a9b89b3918112041bd7eb6056da6",
+    "resolved_linkage_and_version": "b7778e1a95461f22095d2c547f2344aea8cf80cfae630e7bdf2850bbb642bc83"
+  },
+  "stock_compiler": {
+    "completed_steps_of_341": 173,
+    "remaining_steps": 168,
+    "verified_new_cuda_objects": [
+      {
+        "basename": "fattn-mma-f16-instance-f16-f16-ncols1_8-ncols2_1.cu.obj",
+        "ninja_elapsed_seconds": 168.304
+      }
+    ],
+    "stop_reason": "available-ram",
+    "ram_at_stop_bytes": 1931649024,
+    "owned_job_emptied": true,
+    "gpu_visible": false,
+    "before_plan_sha256": "aac3faf6539ea719fa1246921f3fc1edd9b7c04121f7fbc5b518a7874275884f",
+    "remaining_plan_sha256": "0a5db3dcb09b3e4de1b7baad16c2277673ef9695cfcfbed80cdc927651db7464",
+    "closed_result_sha256": "4687864996e933c6ec10767315fc799d5def0d55eb97c56088d865afba1207e7"
+  },
+  "native_model_responses_added": 0,
+  "canvas_behavior_scores_added": 0,
+  "isolated_runtime_control": {
+    "first_probe_status": "oracle module failed before launch because its mount depth differed from its repository location",
+    "first_probe_sha256": "1f2223f131871032a5a31becb137928da4340f9e9aacad843aaa019b01824b10",
+    "corrected_probe_sha256": "10dad8b410e0f830bf535fe00c0df03ef604a5e003208f02d08c506d225a3cd9",
+    "oracle_mounted_at_original_relative_depth": true,
+    "private_runtime_mounted_read_only": true,
+    "version_probe": {
+      "manifest_sha256": "edbbca294018b5b50c24904ffdd3fbe11c3e90558b45e9d17a78244e311e0f15",
+      "browser_version": "Google Chrome for Testing 159.0.8154.6",
+      "playwright_version": "1.65.3",
+      "greenlet_version": "3.5.6"
+    },
+    "available_windows_ram_gib_with_wsl_active": 1.47,
+    "browser_renderer_started": false
+  }
+}

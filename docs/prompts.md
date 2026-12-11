@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · stage the exact Linux browser components while the stock compile advances.** Verified Playwright 1.65.3 and Chromium 159.0.8154.6 against their publisher artifacts, resolved the private Ubuntu library path, and reproduced the pinned versions inside the real grader namespace. Preserve the first probe's mount-path error and the successful correction. Actual browser behaviors and the native model wait for renewed admission. [Runtime and stock checkpoint](../reports/2026-12-11-canvas-portable-linux-runtime-and-stock-resume.json)
+
 **11 December · advance the Canvas grading path while native profiles wait for RAM.** Linked the saved editor bytes, frozen rule revision and browser oracle, tested both authored packets and verified the actual Linux namespace boundary. The Windows path rejects grading. Qualify the Linux browser with the authored controls before scoring model edits. [Prep and namespace report](../reports/2026-12-11-canvas-browser-grade-preparation.json)
 
 **11 December · resume Qwen4 and the Windows build under the current memory limits.** Sized the frozen two-turn Canvas trial and prepared its clean root-only workbench. Compare the archived full and two-tool sets on the same authored histories. Keep the 8K profile for the live changed-rule pass and verify the actual client's first input and reply. The compiler stopped before retaining another step, and its remaining plan is unchanged. [Budget, source pins and compiler disposition](../reports/2026-12-11-canvas-qwen4-editor-prompt-budget.json)
