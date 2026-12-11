@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-11",
+  "scope": "CPU-native metadata-only comparison. No weight tensors and no model generation.",
+  "source_headers_report_sha256": "04bd3cdda48bed34f54852ab7d6cc4c76decf317b6f5a1cd432500678a35d472",
+  "compact_roundtrip_report_sha256": "84597968c385b40bc772420db2c5e75b889c422b1955bf3c8adab53b18246ab2",
+  "native_runtime_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "tokenizer_sha256": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+  "official_q4_metadata_only_sha256": "6e3e00762a669ca559695cc9817e7b9786d145dcc3cd1ca0cc83c76e283b16d0",
+  "official_q4_split_fields_omitted": [
+    "split.no",
+    "split.tensors.count",
+    "split.count"
+  ],
+  "official_uses_identical_token_ids_to_compact": true,
+  "official_exact_utf8_match": true,
+  "official_token_stdout_sha256": "2f30fcd8b13473cbc5eeee892f3d73fabd2976ff1f4812918da6b1999debb99b",
+  "alternate_q2_declaration_only_probe_sha256": "883ababbe29df3fd4446b6ec1b62e05af20151e2413e1e9429ee4d76135775d6",
+  "alternate_q2_exit_code": 1,
+  "alternate_q2_probe_scope": "Zero-tensor control with only the exact observed general.architecture field",
+  "alternate_q2_unknown_architecture": "sarvam_moe",
+  "alternate_q2_reported_diagnostic": "0.00.018.472 E llama_model_load: error loading model: unknown model architecture: 'sarvam_moe'",
+  "available_ram_before_cli_gib": [
+    3.644,
+    3.705
+  ],
+  "inference_completed": false
+}

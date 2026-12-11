@@ -1,5 +1,7 @@
 # DeepSeek R1 Distill Qwen 32B IQ2_XXS on the Windows RTX 3080
 
+**11 December · verify the paired first-load recipe and a conditional exact restore route.** M42's 2K CPU command differs from Coder's successful two-literal launch only in weight path and local alias. It requires **6.125 GiB** available RAM and **12 GiB** commit, with a 2 GiB working-set ceiling. The older dense Qwen3-32B IQ2 file's local 4 KiB prefix matches its immutable restore URL and publisher checksum listing. If a later review authorizes retiring that exact inactive file, the measured E: projection leaves **1.30 GiB** above the scoped transfer threshold. Its outstanding comparisons stay open. Verify a fresh full donor hash, available RAM, disk and worker closures before a weight change. [Exact recipe and restore checks](../../../reports/2026-12-11-r1-32b-next-native-and-exact-restore-preflight.json)
+
 **11 December · bound possible disk recovery.** Physical E: headroom remains about **6.40 GiB**. The scoped transfer needs **13.41 GiB**. Even crediting all scanned scratch and ZIP files plus the full historical duplicate-runtime estimate leaves a gap. The next transfer still needs a reviewed exact-file rotation or a material rise in available space. [Bounded file inventory and exact byte budget](../../../reports/2026-12-11-m42-disposable-storage-bound.json)
 
 **11 December 2026.** M42 remains a research-only checkpoint. The controlled

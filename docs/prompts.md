@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · extend exact-model evidence while RAM admission waits.** Ran the Windows CPU tokenizer on two zero-tensor Sarvam vocabularies and isolated the fallback-byte regression. Confirmed the unsupported alternate architecture in a separate native loader probe. Verified the two deferred ledger entries and revised the next checkpoint's exact restore and startup recipe. [Sarvam native tokenizer contrast](../reports/2026-12-11-sarvam30-indic-cpu-vocabulary-roundtrip.json) · [R1 readiness](../reports/2026-12-11-r1-32b-next-native-and-exact-restore-preflight.json)
+
 **11 December · continue Coder's missing file workflow.** Registered a fresh, bounded file-only observer after measurable RAM recovery. Its exact question and grader are preserved, and the startup variables match the prior compact q8 code plan. [Verified file scope](../reports/2026-12-11-coder32-ws15-4k-q8-linked-files-preflight.json)
 
 **11 December · publish the checked canonical ledger update.** Moved eight reviewed records into the main table, preserving all 1,454 earlier sealed attempts. The latest two separately measured outcomes still have their dedicated pinned reports. [Canonical coverage](experiment-matrix.md)

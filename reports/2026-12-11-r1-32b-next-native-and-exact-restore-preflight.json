@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-11",
+  "scope": "Bounded first-load and restore preflight for the next R1 Distill 32B checkpoint.",
+  "next_checkpoint": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+  "target_artifact_sha256": "8b0c65db4a9ecc9e07eb1cd524a32d4e9f8c2cd95cdc37f76c62e0999ea3e999",
+  "target_prefix_sha256": "4efefe7f7268d59ad58462ff7c4935f04a6d06fae78670820e9d8db7ab9510f4",
+  "target_file_bytes": 9028249760,
+  "matched_native_controls": {
+    "candidate_portable_alias": "lab-r1-distill-qwen32-iq2-cpu2k",
+    "prior_coder_launch_sha256": "3e6e1a5bd9382088d12c02e73177b9a47f72a3541368e87e0110b332e9446997",
+    "proposed_native_command_sha256": "93a59451ef13f52df681e939ed0878d50e6811003c3c3f6e2ff27a772cd4f011",
+    "native_argument_changes": [
+      "model filename and path",
+      "local model alias"
+    ],
+    "slots": 1,
+    "context": 2048,
+    "gpu_layers": 0,
+    "kv_type": "f16",
+    "kv_mib": 512,
+    "resident_cap_gib": 2.0,
+    "available_ram_entry_gib": 6.125,
+    "available_commit_entry_gib": 12,
+    "running_available_ram_stop_gib": 3,
+    "literal_deadline_seconds": 600,
+    "first_questions": [
+      "fixed greeting",
+      "fixed Hindi path"
+    ],
+    "actual_native_result": "not-run"
+  },
+  "disk_scope": {
+    "free_bytes_now": 6775078912,
+    "required_free_bytes": 14396958880,
+    "projected_free_after_conditional_one_file_release_bytes": 15794992448,
+    "projected_transfer_admission_margin_bytes": 1398033568,
+    "pagefile_volumes": [
+      "C:"
+    ]
+  },
+  "conditional_inactive_candidate": {
+    "trained_checkpoint": "Qwen/Qwen3-32B",
+    "relative_model_path": "qwen3-32b-iq2-533fbb1/Qwen_Qwen3-32B-IQ2_XXS.gguf",
+    "publisher_pin": {
+      "filename": "Qwen_Qwen3-32B-IQ2_XXS.gguf",
+      "bytes": 9019913536,
+      "sha256": "d4d1629104f8d73e39173a5c6c08646a8ba1aa4147071934ab82596adc1c3946",
+      "url": "https://huggingface.co/bartowski/Qwen_Qwen3-32B-GGUF/resolve/533fbb1ae5f2ce96c9171acc169e1f68f9352eca/Qwen_Qwen3-32B-IQ2_XXS.gguf",
+      "revision": "533fbb1ae5f2ce96c9171acc169e1f68f9352eca"
+    },
+    "physical_allocated_bytes": 9019913536,
+    "hardlink_count": 1,
+    "exact_local_and_remote_4k_prefix_sha256": "9138e86f9316d319a9466b5a34a2ed5e8d3e04872e8101dcb4ba331f2cfdc65f",
+    "fresh_remote_full_checksum_listing_verified": true,
+    "configs_checked_without_model_reference": 6,
+    "evidence_report_sha256": {
+      "reports/2026-12-11-qwen3-32b-iq2-cpu2k-qualification.json": "0968a3af0117a7600096eeb5c6d8ad3aca6577b446bddd949be4eb12591c1628",
+      "reports/2026-12-11-qwen3-32b-iq2-cpu4k-files-ws4-closed.json": "9f764d69d081fcc56d980107539334c845a6cfe34a621ba6775a6017ef97b795",
+      "reports/2026-12-11-qwen32-iq2-coding-ws4-closed.json": "1debda61f6cc2ccc4df57b05df00d01a7cad6c612e7e602c1ddfb9860c3a9cfa",
+      "reports/2026-12-11-qwen32-iq2-original-sql-isolated-grade.json": "f97ad59a244c3b9a6ca1a3a30b66c4eb5ebdb2cb548e628761ba3115a9e384d8",
+      "reports/2026-12-11-qwen32-ws5-native-admission-deferred.json": "6a5711bad55b3aa913ae076e42be9e70bee6e738ef4bda5313e0686e01b798fb",
+      "reports/2026-12-11-qwen32-ws4-passive-exit-and-ws55-admission.json": "36fb97941a8e56fbdf14c88ad05f9cec6d004f7df73bea77cfcaed414b6639ff"
+    },
+    "remaining_coverage": [
+      "5 GiB coding replay",
+      "5.5 GiB six-file run",
+      "retention, precision and editor coverage"
+    ],
+    "native_and_retirement_review_remain_pending": true
+  },
+  "before_any_removal": "Recheck both worker closures, current native and disk thresholds, exact path identity, a fresh full file SHA-256, and durable restore pins. Preserve all unfinished scopes.",
+  "weight_files_changed": 0
+}
