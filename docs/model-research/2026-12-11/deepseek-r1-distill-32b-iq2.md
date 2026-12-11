@@ -1,5 +1,7 @@
 # DeepSeek R1 Distill Qwen 32B IQ2_XXS on the Windows RTX 3080
 
+**11 December · bound possible disk recovery.** Physical E: headroom remains about **6.40 GiB**. The scoped transfer needs **13.41 GiB**. Even crediting all scanned scratch and ZIP files plus the full historical duplicate-runtime estimate leaves a gap. The next transfer still needs a reviewed exact-file rotation or a material rise in available space. [Bounded file inventory and exact byte budget](../../../reports/2026-12-11-m42-disposable-storage-bound.json)
+
 **11 December 2026.** M42 remains a research-only checkpoint. The controlled
 comparison is with the newly verified Qwen2.5-Coder 32B IQ2_XXS and the prior
 DeepSeek R1 Distill 14B. Use the pinned [M42 artifact and room review](../../../reports/2026-12-11-r1-distill32-post-coder-transfer-review.json) and the archived

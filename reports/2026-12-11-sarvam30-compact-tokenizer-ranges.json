@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-11",
+  "scope": "Three exact Sarvam 30B packages: bounded GGUF vocabulary/header inspection and primary conversion sources. No full weight or inference.",
+  "upstream_byte_label_fix": "https://github.com/ggml-org/llama.cpp/pull/32006",
+  "affected_token_id_range_in_report": [
+    238,
+    493
+  ],
+  "gguf_token_type_normal": 1,
+  "gguf_token_type_byte": 6,
+  "runtime_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "runtime_arch_source": "https://raw.githubusercontent.com/ggml-org/llama.cpp/fac2b1567e5ad734819fb2d30287d7e64721255d/src/llama-arch.cpp",
+  "runtime_arch_source_sha256": "2447b4d21c11e7f379d3d53c4042f105f9f066ab219fa9e89295e622682f347b",
+  "free_on_e_during_probe_bytes": 6871257088,
+  "variants": [
+    {
+      "repo": "deepak-p-yadav/sarvam-30b-IQ2_M-indic",
+      "revision": "224bcb4aa50bf6fdd79fbbaded19dde2782e2c0c",
+      "files": [
+        {
+          "filename": "sarvam-30b-IQ2_M-indic",
+          "bytes": 11036736448,
+          "expected_sha256": "c67b7b403dcdf27c08bd319125e3c4d09e45cc213d0bf4f2e4900aa2ca55d62b"
+        }
+      ],
+      "bounded_prefix_bytes": 8388608,
+      "first_file_prefix_sha256": "9b6fdf8543e27e658f5f87d737266226bc236b452a46c4bbaef55a4eb637b99b",
+      "full_text_pack_bytes": 11036736448,
+      "transfer_required_bytes_with_five_gib": 16405445568,
+      "gguf_architecture": "bailingmoe2",
+      "tensors_in_first_file": 264,
+      "metadata_entries": 51,
+      "byte_fallback_token_type_counts": {
+        "6": 256
+      },
+      "three_issue_token_ids": {
+        "366": {
+          "piece": "<0x80>",
+          "type": 6
+        },
+        "413": {
+          "piece": "<0xAF>",
+          "type": 6
+        },
+        "464": {
+          "piece": "<0xE2>",
+          "type": 6
+        }
+      },
+      "runtime_source_contains_arch_dispatch": true,
+      "context_length": 131072,
+      "block_count": 19,
+      "attention.head_count_kv": 4,
+      "expert_count": 128,
+      "expert_used_count": 6
+    },
+    {
+      "repo": "DevQuasar/sarvamai.sarvam-30b-GGUF",
+      "revision": "7016584b7282796b530f4b961fea2acf551f1862",
+      "files": [
+        {
+          "filename": "sarvamai.sarvam-30b.f16.gguf.Q2_K.gguf",
+          "bytes": 12155840352,
+          "expected_sha256": "7d38f8df74118a0436d81c7e4a17bf2f73a7733d10d8bd7b1ecc3cc6ad3c9ae9"
+        }
+      ],
+      "bounded_prefix_bytes": 8388608,
+      "first_file_prefix_sha256": "5c02e762bec8e705282d181b0d72f7a2d07ddf751b4d911b1d8ae9c941cdb237",
+      "full_text_pack_bytes": 12155840352,
+      "transfer_required_bytes_with_five_gib": 17524549472,
+      "gguf_architecture": "sarvam_moe",
+      "tensors_in_first_file": 264,
+      "metadata_entries": 46,
+      "byte_fallback_token_type_counts": {
+        "1": 256
+      },
+      "three_issue_token_ids": {
+        "366": {
+          "piece": "<0x80>",
+          "type": 1
+        },
+        "413": {
+          "piece": "<0xAF>",
+          "type": 1
+        },
+        "464": {
+          "piece": "<0xE2>",
+          "type": 1
+        }
+      },
+      "runtime_source_contains_arch_dispatch": false,
+      "context_length": 131072,
+      "block_count": 19,
+      "attention.head_count_kv": 4,
+      "expert_count": 128,
+      "expert_used_count": 6
+    },
+    {
+      "repo": "sarvamai/sarvam-30b-gguf",
+      "revision": "54e15edbbcb112e7d6c69b612e5041973e953c2f",
+      "files": [
+        {
+          "filename": "sarvam-30b-Q4_K_M.gguf-00001-of-00006.gguf",
+          "bytes": 3920955744,
+          "expected_sha256": "3846a49dd94118a313ab0368f376c9f0866b6fd95e8e893171f546643949165d"
+        },
+        {
+          "filename": "sarvam-30b-Q4_K_M.gguf-00002-of-00006.gguf",
+          "bytes": 3585809856,
+          "expected_sha256": "d96ae2e9012c030b132c661ff16ea0780705b121cf98f9b365f18dc3ff65f93b"
+        },
+        {
+          "filename": "sarvam-30b-Q4_K_M.gguf-00003-of-00006.gguf",
+          "bytes": 3700365408,
+          "expected_sha256": "4846470605585a8c720a2e99b47ff3092795f6204dc3ea8fd65bd19456948a8c"
+        },
+        {
+          "filename": "sarvam-30b-Q4_K_M.gguf-00004-of-00006.gguf",
+          "bytes": 3885293184,
+          "expected_sha256": "38efbe4b63741e744a0862cef39d3d960daaeb692d675f08f6fe4ea268df30e2"
+        },
+        {
+          "filename": "sarvam-30b-Q4_K_M.gguf-00005-of-00006.gguf",
+          "bytes": 3867549056,
+          "expected_sha256": "34ceb9cb125c7a2523317bd9421ae020980a0e3a6bb3b4d791db1aa9b35b985f"
+        },
+        {
+          "filename": "sarvam-30b-Q4_K_M.gguf-00006-of-00006.gguf",
+          "bytes": 610812416,
+          "expected_sha256": "4dfe5bf3ced850378af5a3b879b2bde7c681b8afd2f8af101f56bc7ca3674ad8"
+        }
+      ],
+      "bounded_prefix_bytes": 8388608,
+      "first_file_prefix_sha256": "639e4bc470e3bb917bb31281407b663ac442968d30abb0ca660f7ca069fc2cff",
+      "full_text_pack_bytes": 19570785664,
+      "transfer_required_bytes_with_five_gib": 24939494784,
+      "gguf_architecture": "bailingmoe2",
+      "tensors_in_first_file": 48,
+      "metadata_entries": 50,
+      "byte_fallback_token_type_counts": {
+        "6": 256
+      },
+      "three_issue_token_ids": {
+        "366": {
+          "piece": "<0x80>",
+          "type": 6
+        },
+        "413": {
+          "piece": "<0xAF>",
+          "type": 6
+        },
+        "464": {
+          "piece": "<0xE2>",
+          "type": 6
+        }
+      },
+      "runtime_source_contains_arch_dispatch": true,
+      "context_length": 131072,
+      "block_count": 19,
+      "attention.head_count_kv": 4,
+      "expert_count": 128,
+      "expert_used_count": 6
+    }
+  ]
+}

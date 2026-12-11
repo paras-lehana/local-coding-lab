@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-11",
+  "scope": "Physical E: headroom and logical inventory across lab-owned scratch roots and remaining ZIPs. This is a bounded review and did not change storage.",
+  "current_e_free_bytes": 6871785472,
+  "m42_scoped_transfer_threshold_bytes": 14396958880,
+  "m42_remaining_capacity_gap_bytes": 7525173408,
+  "scratch_root_inventory": {
+    "downloads": {
+      "observed_file_count": 6,
+      "logical_bytes": 3340733
+    },
+    "cache": {
+      "observed_file_count": 286,
+      "logical_bytes": 105111342
+    },
+    "hf-cache": {
+      "observed_file_count": 1,
+      "logical_bytes": 0
+    },
+    "tmp": {
+      "observed_file_count": 579,
+      "logical_bytes": 104234868
+    }
+  },
+  "remaining_zip_inventory": {
+    "runtimes": {
+      "observed_file_count": 0,
+      "logical_bytes": 0
+    },
+    "Strata-data": {
+      "observed_file_count": 1,
+      "logical_bytes": 3544189
+    },
+    "build": {
+      "observed_file_count": 0,
+      "logical_bytes": 0
+    },
+    "local-coding-lab/local-data": {
+      "observed_file_count": 3,
+      "logical_bytes": 64016265
+    }
+  },
+  "scratch_logical_upper_bound_bytes": 212686943,
+  "zip_logical_upper_bound_bytes": 67560454,
+  "historical_exact_runtime_duplicate_logical_upper_bound_bytes": 4023817440,
+  "historical_duplicate_source_sha256": "ad829f188d656b86a8ab22059f37c4a9c15c31ec347d2f53dd993252d13e4cc3",
+  "hypothetical_total_recovery_upper_bound_bytes": 4304064837,
+  "unmet_bytes_even_with_full_hypothetical_recovery": 3221108571,
+  "classification": "The total treats every scanned scratch file and remaining ZIP as removable and credits the entire earlier duplicate-runtime estimate. This intentionally overstates safe recovery. Some files are required, overlap or have fewer physical bytes.",
+  "m42_plan_current_status": "Retain all current weights until there is an exact checked retirement/handoff or other sufficient disk headroom.",
+  "ram_or_disk_intervention_applied": false,
+  "weights_removed": 0
+}

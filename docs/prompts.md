@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**11 December · publish the checked canonical ledger update.** Moved eight reviewed records into the main table, preserving all 1,454 earlier sealed attempts. The latest two separately measured outcomes still have their dedicated pinned reports. [Canonical coverage](experiment-matrix.md)
+
+**11 December · complete a held-open coding grade.** Ran the original low/512 SQLite reply through all 20 frozen checks after the exact native and table workers closed. Preserved the earlier format failure and the difference between returning wrong rows and failing during statement execution. [Confirmed low-effort outcome](../reports/2026-12-11-k2-low512-sql-isolated-grade.json)
+
+**11 December · preserve active desktop work while advancing the Sarvam checklist.** Checked the renderer's entire parent tree and left it open on current activity evidence. Verified three Sarvam 30B release headers, including the exact 256 byte-fallback token labels. The smaller valid candidate is now linked in the roster. [Desktop review](../reports/2026-12-11-desktop-renderer-ram-safety-review.json) · [Sarvam checklist](model-research/2026-12-11/sarvam-30b-iq2-m-indic.md)
+
+**11 December · continue while live RAM admission waits.** Verified the original low-effort K2 SQLite artifact for isolated grading and measured a decision-changing upper bound on lab file cleanup for the next model. The grader waits for the registered ledger worker. [Original response pins](../reports/2026-12-11-k2-low512-sql-isolation-preflight.json) · [Physical and logical capacity distinction](../reports/2026-12-11-m42-disposable-storage-bound.json)
+
 **11 December · continue the full model and memory checklist while admission waits.** Checked the exact Coder worker and possible memory-reclaim candidates. Verified eight pending ledger rows against the current canonical baseline and tied K2's isolated grade to the same original run instead of adding inference credit. [Ledger preflight](../reports/2026-12-11-coder32-k2-ledger-delta-verified.json) · [RAM review](../reports/2026-12-11-safe-ram-candidate-and-ledger-wait.json)
 
 **11 December · retain compact-scope deferrals and test the held-out behavior.** Verified exact Job closures and the earlier K2 original reply, then ran the two extra cases in the existing disconnected harness. The final dispositions include no fabricated file or KV grades. [Verified scope](../reports/2026-12-11-k2-high512-heldout-and-compact-queue-closure.json)

@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-11",
+  "scope": "Isolated frozen SQLite grade on the original completed K2 low/512 answer.",
+  "preflight_sha256": "8e9a11dfd3c68116ae11bc9ab883b5960ace856da5f5043151e91f389fd13512",
+  "response_sha256": "5fdf65ad82909404b33282a88259afdd7509dd0b631154296f0bf783632e744c",
+  "original_archive_source_sha256": "a7460fcb16126d2b62374a9aeebf35d028715027582d7db823abbc59f63dc0eb",
+  "original_candidate_source_changed": false,
+  "whole_response_source_only_pass": false,
+  "isolated_worker_grade_sha256": "c0307886a77deba14226f7bccc40902e7d16a520a05499de65939f97bf6e0997",
+  "isolated_grade": {
+    "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+    "outcome_sha256": "39cae727b5056b18672904d8fe72632b5f9f159d549e5994854b46ff0c588c9f",
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 0,
+    "checks_run": 20,
+    "all_frozen_checks_reached": true
+  },
+  "all_failed_checks_reached_assertion": true,
+  "failure_summary": "The query returned rows for all fixtures, but the returned interval islands were wrong. In the first fixture it split resource a's [0, 110) into four partial rows.",
+  "comparison_high128_receipt_sha256": "dfd4c2bf146c1be87f9884e4f7ad77b9aa5d59e49162201813a48950e35bc6d5",
+  "comparison_note": "High/128 and low/512 both scored 0/20 under separately reviewed runtime settings. High/128 failed with an illegal window function in WHERE. Low/512 executed but returned incorrect intervals."
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11",
+  "scope": "Read-only safety review of the largest candidate background renderer and its complete parent application tree.",
+  "process_review": {
+    "signed_parent": true,
+    "parent_has_visible_main_window": true,
+    "largest_renderer_sampled_working_set_mib": 4049.9,
+    "largest_renderer_sampled_private_commit_mib": 3997.1,
+    "tree_process_count": 9,
+    "tree_non_loopback_tcp_entries": 6,
+    "tree_listening_tcp_endpoints": 11,
+    "tree_udp_endpoints": 56,
+    "sample_spacing_seconds_minimum": 15,
+    "largest_renderer_read_counter_delta_bytes": 21712,
+    "largest_renderer_write_counter_delta_bytes": 727588,
+    "same_parent_creation_identity": true
+  },
+  "scope_limit": "Windows I/O counters do not distinguish desktop renderer writes, network I/O and the application's transfer state.",
+  "decision": "Keep the desktop process tree open because full-tree checks showed external connections, activity and a visible parent window.",
+  "app_control_or_memory_trim_performed": false
+}
