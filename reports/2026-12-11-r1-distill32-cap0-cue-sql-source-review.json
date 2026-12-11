@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-11",
+  "model": "DeepSeek-R1-Distill-Qwen-32B IQ2_XXS",
+  "scope": "First complete, source-reviewed SQLite reply in the 4K frozen-code matrix",
+  "arm": "cap0-cue",
+  "task": "sql_islands",
+  "frozen_dataset": "coding-v1",
+  "profile": {
+    "device": "CPU",
+    "context_tokens": 4096,
+    "kv": "q8_0",
+    "resident_ceiling_gib": 3,
+    "reasoning_budget_tokens": 0,
+    "max_output_tokens": 2048,
+    "deadline_seconds": 1200
+  },
+  "exact_capture": {
+    "case": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "error": null,
+      "render": {
+        "frozen_prompt_sha256": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+        "render_sha256": "4151fe731888026ceb713cfc3fadf9312388dfbf847208b4f923ccba221b119e",
+        "prompt_tokens": 101,
+        "token_ids_sha256": "afbc253e1e2c4752a3ddb5d9c935101c775ab7c04070cefa10af85d1406eccdf"
+      },
+      "request_sha256": "a66bd53b613cb0765c020735a76a2af8a9890f7de3aafec773adb3c0d1186309",
+      "response_sha256": "e5411bb2006c74044b3d008f69c82650b8e6efcad2716cfb1f08e01a4b3d5096",
+      "usage": {
+        "completion_tokens": 132,
+        "prompt_tokens": 101,
+        "total_tokens": 233,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 101,
+        "prompt_ms": 34623.704,
+        "prompt_per_token_ms": 342.8089504950495,
+        "prompt_per_second": 2.9170766940475232,
+        "predicted_n": 132,
+        "predicted_ms": 525927.41,
+        "predicted_per_token_ms": 4014.713053435115,
+        "predicted_per_second": 0.24908380416985682
+      },
+      "wire": {
+        "wall_seconds": 560.6089999999967,
+        "finish_reason": "stop",
+        "first_event_seconds": 34.671999999991385,
+        "first_content_seconds": 126.10899999999674,
+        "error": null
+      },
+      "behavior_grade": null
+    },
+    "stream": {
+      "events_sha256": "9e06a017656f575e65586a8d2299fb0b24d6d55365532593510f2c8dd6de1128",
+      "event_count": 131,
+      "finish_reasons": [
+        "stop"
+      ],
+      "visible_characters": 476,
+      "reasoning_events": 20,
+      "first_visible_seconds": 126.10899999999674,
+      "last_event_seconds": 560.6089999999967
+    },
+    "visible_sha256": "ec1acca9a3882615be41c49dafbf7488087a931c85410cfffaa2fd19d53eef2c",
+    "behavior_score": null,
+    "source_review_required": true
+  },
+  "case_sha256": "b635a9bda1c5658e93b1ae85470d0bc23dacad9a23ba8dd5fdd7a82b1f65a3c2",
+  "preflight_sha256": "a85304cd10897242ea2151f0666f606663765559bd4c85bf55b17431a187fdc0",
+  "review": {
+    "selection": {
+      "kind": "fence",
+      "index": 0
+    },
+    "selected_source_sha256": "c367b1e6399805fcdcd6786ba6c8162ba44638f4101b2fda81fdc8832dc30be6",
+    "source_only_pass": false,
+    "source_only_reason": "A prose preamble precedes the fenced query.",
+    "source_findings": [
+      "The WINDOW clause is followed by a bare subquery instead of a named window definition.",
+      "UNION ALL combines rows with duplicates. The visible query contains no interval-union algorithm."
+    ],
+    "isolated_syntax_and_behavior_pending": true
+  },
+  "limits": "Whole request delivery and visible source are verified. The native Job is still processing the next case. No executable grade was produced."
+}
