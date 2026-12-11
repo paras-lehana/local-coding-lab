@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-12",
+  "scope": "One working-set trim, exact task-owned queue waiters while the fork compiler ran",
+  "waiters_trimmed": 7,
+  "common_predecessor_and_all_waiters_still_alive": true,
+  "public_labels": [
+    "Flint SQLite grade",
+    "Flint Python and TypeScript grades",
+    "Sarvam qualification",
+    "Experiment ledger preview",
+    "Qwen4 editor",
+    "Mistral and GPT-OSS",
+    "Bolt qualification"
+  ],
+  "baseline_control_sha256": "a28b3db5e5a77f8bd1c557199f5f6d224ba8ec4708efb89ca0eda86cf356cfb0",
+  "observer_receipt_sha256": {
+    "Flint SQLite grade": "5431e528f4bd0a7ec3358bfca5a15b8edbc7095c40a86021a0a553482e4cee34",
+    "Flint Python and TypeScript grades": "88f69c8fef38ee8a20817a62c5e71a9908bd42fe6b272fe335f9638a25ad5c73",
+    "Sarvam qualification": "2ada210b8cdb2d1c76b3b5af0775d90f98ae01f2362dc82c8eaeefdc507b9aba",
+    "Experiment ledger preview": "52faa590f40810559f2006589c5340319016d6c17f9c884e24b65dabf50841bf",
+    "Qwen4 editor": "295f74db0badbea002dd0ca9769c48a43a55131014aad88f622cd1376faebcb7",
+    "Mistral and GPT-OSS": "30f0b2cea77afc083011cdcd3376d080d22ebf1f5561c5ab692bdd7c8fbb6212",
+    "Bolt qualification": "9b19d3bb91d437fb034af1cc5d255696274fdaa0ccac3ff3a812573b93c962dc"
+  },
+  "observations": {
+    "before": [
+      {
+        "monotonic_seconds": 123072.375,
+        "system_available_bytes": 8108281856,
+        "waiter_resident_bytes": {
+          "Flint SQLite grade": 49680384,
+          "Flint Python and TypeScript grades": 49991680,
+          "Sarvam qualification": 53829632,
+          "Experiment ledger preview": 52285440,
+          "Qwen4 editor": 52879360,
+          "Mistral and GPT-OSS": 53948416,
+          "Bolt qualification": 53264384
+        },
+        "waiter_private_commit_bytes": {
+          "Flint SQLite grade": 38801408,
+          "Flint Python and TypeScript grades": 39071744,
+          "Sarvam qualification": 42180608,
+          "Experiment ledger preview": 40677376,
+          "Qwen4 editor": 41467904,
+          "Mistral and GPT-OSS": 42295296,
+          "Bolt qualification": 42369024
+        }
+      },
+      {
+        "monotonic_seconds": 123073.015,
+        "system_available_bytes": 8118358016,
+        "waiter_resident_bytes": {
+          "Flint SQLite grade": 49680384,
+          "Flint Python and TypeScript grades": 49991680,
+          "Sarvam qualification": 53829632,
+          "Experiment ledger preview": 52285440,
+          "Qwen4 editor": 52879360,
+          "Mistral and GPT-OSS": 53948416,
+          "Bolt qualification": 53264384
+        },
+        "waiter_private_commit_bytes": {
+          "Flint SQLite grade": 38801408,
+          "Flint Python and TypeScript grades": 39071744,
+          "Sarvam qualification": 42180608,
+          "Experiment ledger preview": 40677376,
+          "Qwen4 editor": 41467904,
+          "Mistral and GPT-OSS": 42295296,
+          "Bolt qualification": 42369024
+        }
+      },
+      {
+        "monotonic_seconds": 123073.671,
+        "system_available_bytes": 8122421248,
+        "waiter_resident_bytes": {
+          "Flint SQLite grade": 49680384,
+          "Flint Python and TypeScript grades": 49991680,
+          "Sarvam qualification": 53829632,
+          "Experiment ledger preview": 52285440,
+          "Qwen4 editor": 52879360,
+          "Mistral and GPT-OSS": 53948416,
+          "Bolt qualification": 53264384
+        },
+        "waiter_private_commit_bytes": {
+          "Flint SQLite grade": 38801408,
+          "Flint Python and TypeScript grades": 39071744,
+          "Sarvam qualification": 42180608,
+          "Experiment ledger preview": 40677376,
+          "Qwen4 editor": 41467904,
+          "Mistral and GPT-OSS": 42295296,
+          "Bolt qualification": 42369024
+        }
+      },
+      {
+        "monotonic_seconds": 123074.328,
+        "system_available_bytes": 8205713408,
+        "waiter_resident_bytes": {
+          "Flint SQLite grade": 49680384,
+          "Flint Python and TypeScript grades": 49991680,
+          "Sarvam qualification": 53829632,
+          "Experiment ledger preview": 52285440,
+          "Qwen4 editor": 52879360,
+          "Mistral and GPT-OSS": 53948416,
+          "Bolt qualification": 53264384
+        },
+        "waiter_private_commit_bytes": {
+          "Flint SQLite grade": 38801408,
+          "Flint Python and TypeScript grades": 39071744,
+          "Sarvam qualification": 42180608,
+          "Experiment ledger preview": 40677376,
+          "Qwen4 editor": 41467904,
+          "Mistral and GPT-OSS": 42295296,
+          "Bolt qualification": 42369024
+        }
+      }
+    ],
+    "immediate": [
+      {
+        "monotonic_seconds": 123074.921,
+        "system_available_bytes": 8208240640,
+        "waiter_resident_bytes": {
+          "Flint SQLite grade": 0,
+          "Flint Python and TypeScript grades": 0,
+          "Sarvam qualification": 0,
+          "Experiment ledger preview": 0,
+          "Qwen4 editor": 0,
+          "Mistral and GPT-OSS": 0,
+          "Bolt qualification": 0
+        },
+        "waiter_private_commit_bytes": {
+          "Flint SQLite grade": 38801408,
+          "Flint Python and TypeScript grades": 39071744,
+          "Sarvam qualification": 42180608,
+          "Experiment ledger preview": 40677376,
+          "Qwen4 editor": 41467904,
+          "Mistral and GPT-OSS": 42295296,
+          "Bolt qualification": 42369024
+        }
+      },
+      {
+        "monotonic_seconds": 123075.578,
+        "system_available_bytes": 8205586432,
+        "waiter_resident_bytes": {
+          "Flint SQLite grade": 0,
+          "Flint Python and TypeScript grades": 0,
+          "Sarvam qualification": 0,
+          "Experiment ledger preview": 0,
+          "Qwen4 editor": 0,
+          "Mistral and GPT-OSS": 0,
+          "Bolt qualification": 0
+        },
+        "waiter_private_commit_bytes": {
+          "Flint SQLite grade": 38801408,
+          "Flint Python and TypeScript grades": 39071744,
+          "Sarvam qualification": 42180608,
+          "Experiment ledger preview": 40677376,
+          "Qwen4 editor": 41467904,
+          "Mistral and GPT-OSS": 42295296,
+          "Bolt qualification": 42369024
+        }
+      },
+      {
+        "monotonic_seconds": 123076.234,
+        "system_available_bytes": 8202080256,
+        "waiter_resident_bytes": {
+          "Flint SQLite grade": 0,
+          "Flint Python and TypeScript grades": 0,
+          "Sarvam qualification": 0,
+          "Experiment ledger preview": 0,
+          "Qwen4 editor": 0,
+          "Mistral and GPT-OSS": 0,
+          "Bolt qualification": 0
+        },
+        "waiter_private_commit_bytes": {
+          "Flint SQLite grade": 38801408,
+          "Flint Python and TypeScript grades": 39071744,
+          "Sarvam qualification": 42180608,
+          "Experiment ledger preview": 40677376,
+          "Qwen4 editor": 41467904,
+          "Mistral and GPT-OSS": 42295296,
+          "Bolt qualification": 42369024
+        }
+      },
+      {
+        "monotonic_seconds": 123076.875,
+        "system_available_bytes": 8268935168,
+        "waiter_resident_bytes": {
+          "Flint SQLite grade": 0,
+          "Flint Python and TypeScript grades": 0,
+          "Sarvam qualification": 0,
+          "Experiment ledger preview": 0,
+          "Qwen4 editor": 0,
+          "Mistral and GPT-OSS": 0,
+          "Bolt qualification": 0
+        },
+        "waiter_private_commit_bytes": {
+          "Flint SQLite grade": 38801408,
+          "Flint Python and TypeScript grades": 39071744,
+          "Sarvam qualification": 42180608,
+          "Experiment ledger preview": 40677376,
+          "Qwen4 editor": 41467904,
+          "Mistral and GPT-OSS": 42295296,
+          "Bolt qualification": 42369024
+        }
+      }
+    ],
+    "settled": [
+      {
+        "monotonic_seconds": 123084.875,
+        "system_available_bytes": 8449716224,
+        "waiter_resident_bytes": {
+          "Flint SQLite grade": 0,
+          "Flint Python and TypeScript grades": 0,
+          "Sarvam qualification": 1409024,
+          "Experiment ledger preview": 0,
+          "Qwen4 editor": 0,
+          "Mistral and GPT-OSS": 1388544,
+          "Bolt qualification": 0
+        },
+        "waiter_private_commit_bytes": {
+          "Flint SQLite grade": 38801408,
+          "Flint Python and TypeScript grades": 39071744,
+          "Sarvam qualification": 42180608,
+          "Experiment ledger preview": 40677376,
+          "Qwen4 editor": 41467904,
+          "Mistral and GPT-OSS": 42295296,
+          "Bolt qualification": 42369024
+        }
+      },
+      {
+        "monotonic_seconds": 123085.531,
+        "system_available_bytes": 8473649152,
+        "waiter_resident_bytes": {
+          "Flint SQLite grade": 0,
+          "Flint Python and TypeScript grades": 0,
+          "Sarvam qualification": 1409024,
+          "Experiment ledger preview": 0,
+          "Qwen4 editor": 0,
+          "Mistral and GPT-OSS": 1388544,
+          "Bolt qualification": 0
+        },
+        "waiter_private_commit_bytes": {
+          "Flint SQLite grade": 38801408,
+          "Flint Python and TypeScript grades": 39071744,
+          "Sarvam qualification": 42180608,
+          "Experiment ledger preview": 40677376,
+          "Qwen4 editor": 41467904,
+          "Mistral and GPT-OSS": 42295296,
+          "Bolt qualification": 42369024
+        }
+      },
+      {
+        "monotonic_seconds": 123086.187,
+        "system_available_bytes": 8464986112,
+        "waiter_resident_bytes": {
+          "Flint SQLite grade": 0,
+          "Flint Python and TypeScript grades": 0,
+          "Sarvam qualification": 1409024,
+          "Experiment ledger preview": 0,
+          "Qwen4 editor": 0,
+          "Mistral and GPT-OSS": 1388544,
+          "Bolt qualification": 0
+        },
+        "waiter_private_commit_bytes": {
+          "Flint SQLite grade": 38801408,
+          "Flint Python and TypeScript grades": 39071744,
+          "Sarvam qualification": 42180608,
+          "Experiment ledger preview": 40677376,
+          "Qwen4 editor": 41467904,
+          "Mistral and GPT-OSS": 42295296,
+          "Bolt qualification": 42369024
+        }
+      },
+      {
+        "monotonic_seconds": 123086.843,
+        "system_available_bytes": 8518602752,
+        "waiter_resident_bytes": {
+          "Flint SQLite grade": 0,
+          "Flint Python and TypeScript grades": 0,
+          "Sarvam qualification": 1409024,
+          "Experiment ledger preview": 0,
+          "Qwen4 editor": 0,
+          "Mistral and GPT-OSS": 1388544,
+          "Bolt qualification": 0
+        },
+        "waiter_private_commit_bytes": {
+          "Flint SQLite grade": 38801408,
+          "Flint Python and TypeScript grades": 39071744,
+          "Sarvam qualification": 42180608,
+          "Experiment ledger preview": 40677376,
+          "Qwen4 editor": 41467904,
+          "Mistral and GPT-OSS": 42295296,
+          "Bolt qualification": 42369024
+        }
+      }
+    ]
+  },
+  "medians": {
+    "before": {
+      "available_bytes": 8120389632,
+      "sum_shared_counting_resident_bytes": 365879296,
+      "sum_private_commit_bytes": 286863360
+    },
+    "immediate": {
+      "available_bytes": 8206913536,
+      "sum_shared_counting_resident_bytes": 0,
+      "sum_private_commit_bytes": 286863360
+    },
+    "settled": {
+      "available_bytes": 8469317632,
+      "sum_shared_counting_resident_bytes": 2797568,
+      "sum_private_commit_bytes": 286863360
+    }
+  },
+  "processes_terminated": 0,
+  "whole_cache_flushed": false,
+  "limits": "Shared process pages can be counted more than once in summed working sets. Whole-host RAM varied while the fork compiled.",
+  "observation_receipt_sha256": "5bd939daedcce43c7634a370bf53390535851f0aa8b2ed1e78047a3c3916eea3",
+  "verified_initially_idle_ollama_inventory_sha256": "c8cdda2058dfad73596cb9baef30bb2a825485859ad54c8d9cf5a10a457b0c8c",
+  "available_immediate_delta_bytes": 86523904,
+  "available_settled_delta_bytes": 348928000
+}

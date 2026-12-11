@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-12",
+  "tandem_source_commit": "4220f7f5322e760306500abdfc9b26d0bab0a046",
+  "generated_configs": {
+    "upstream": {
+      "build.ninja": "bd298799a1320e6b3db8ce10eee6a54bff8b50d5f294d622aa12cdd4bd767cb7",
+      "compile_commands.json": "a1fbf9a2e4fe347b1bf87edae3e1df4d25817a572cce543ac95ae21e309d771f",
+      "CMakeCache.txt": "06f66f749b18c6b5c94e56f89e8c281e3a4f7cd2cdb1acaaad21780613508b9d"
+    },
+    "tandem": {
+      "build.ninja": "053a6c8b7351e93172c71a22ce5b36aab95026b288a6072da66d1e7a50905731",
+      "compile_commands.json": "bed2f50845af4968a897d5be4b355280d40f3b5b6c70426f034273bab09b6485",
+      "CMakeCache.txt": "15a58d1adfd0e37dfb0165002b412c9c6417b22e41f45fc50152c00ed43581fd"
+    }
+  },
+  "separate_release_cpu_binary_count": 9,
+  "matched_stock_static_cuda_edge": "ggml.dll -> ggml-cuda.dll",
+  "matched_stock_cpu_gate_rejected": true,
+  "known_source_build_scope_sha256": "d889fed68811a81f677f58adc08316ed16a1c3c61995ffba6b6371c007225e8b",
+  "bolt_handoff_sha256": "acadab05efb6bb396001d1f52e6a786bf4feadcb207c5e2da637924992d15d4c",
+  "original_actions": 257,
+  "cli_test": [
+    "--version",
+    "--help"
+  ],
+  "expected_fork_cli_flags": [
+    "--moe-cache-mib",
+    "--moe-cache-cpu-share"
+  ],
+  "conditional_resume": "One more bounded compiler Job after a progressing resource stop or time limit, with fresh admission.",
+  "inference_or_gpu_access_planned": false
+}
