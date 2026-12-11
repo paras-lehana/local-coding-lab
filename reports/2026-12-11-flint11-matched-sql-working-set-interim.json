@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-11",
+  "model": "Recursive Flint 1.1 intact UD-IQ2_XXS",
+  "scope": "Interim single SQLite comparison at two resident ceilings",
+  "matching_payload_and_model_render": true,
+  "unchanged_visible_sql": true,
+  "rows": {
+    "3.5": {
+      "case_sha256": "64ecbedf603cf142230e67ab8d4ee3e2c92a9daa11851a7a8114c325dbae8b64",
+      "case": {
+        "task": "sql_islands",
+        "status": "complete",
+        "finish_reason": "stop",
+        "request_sha256": "107ffce030047675736346706c7ff8bc491d118077ac3f2dc64506e4a91f93cf",
+        "response_sha256": "de4ac94839f8209ac51d43c93480ffce148b727ed2aedd04e640f8b48c0ac243",
+        "usage": {
+          "completion_tokens": 442,
+          "prompt_tokens": 109,
+          "total_tokens": 551,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timing": {
+          "cache_n": 0,
+          "prompt_n": 109,
+          "prompt_ms": 11984.638,
+          "prompt_per_token_ms": 109.95080733944955,
+          "prompt_per_second": 9.094976418979028,
+          "predicted_n": 442,
+          "predicted_ms": 65610.217,
+          "predicted_per_token_ms": 148.77600226757372,
+          "predicted_per_second": 6.721514120277943
+        },
+        "wire": {
+          "wall_seconds": 77.65600000000268,
+          "finish_reason": "stop",
+          "first_event_seconds": 12.047000000005937,
+          "first_content_seconds": 31.937000000005355,
+          "error": null
+        },
+        "input_tokens": 109,
+        "worker_error": null,
+        "behavior_grade": null
+      },
+      "settings": {
+        "anchor_report_sha256": "28dc1dea93f7814b6332b99bc882222f0696286bedc963ae3dcbd46d4b410a09",
+        "anchor_native_receipt_sha256": "636cd3fc894d62ee209e878675a75e9c11cbb40d9f7d223dc4a92ea9fa00e16b",
+        "artifact_sha256": "0c978b0e0bf711c5224cb3b25fa5c6acbc5ebd87f1a037359c2e3dd122aa00bd",
+        "native_args_sha256": "7ba2c56876ebafbfa659440a51684b52cc3abaf633b06e7820092d906346d7e4",
+        "memory_floors": {
+          "load_min_ram_free_gib": 7.625,
+          "load_min_commit_available_gib": 12,
+          "load_min_vram_free_mib": 1024,
+          "stop_min_ram_free_gib": 3,
+          "stop_min_commit_available_gib": 1.0,
+          "stop_min_vram_free_mib": 400,
+          "stop_gpu_c": 84
+        },
+        "working_set_gib": 3.5
+      },
+      "visible_source_sha256": "4131df14c08047de09ad40c2c65dbd72398a2f5a27bc9a4d7600a54fecc16570"
+    },
+    "2.5": {
+      "case_sha256": "6ebfda9546a1d6124895227e14b3f4f1045fb4f311deda80b4aff8440007c045",
+      "case": {
+        "task": "sql_islands",
+        "status": "complete",
+        "finish_reason": "stop",
+        "request_sha256": "181b3a7eb2a4116f7e3a8afa62c644b64723f2c3e66dab22dfb599b6d26121ae",
+        "response_sha256": "a25a05ac9ff2d881a44f3777db8e3172c712cd97306c962ec08ae84a790d9af4",
+        "usage": {
+          "completion_tokens": 442,
+          "prompt_tokens": 109,
+          "total_tokens": 551,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timing": {
+          "cache_n": 0,
+          "prompt_n": 109,
+          "prompt_ms": 15054.583,
+          "prompt_per_token_ms": 138.11544036697248,
+          "prompt_per_second": 7.240320107172679,
+          "predicted_n": 442,
+          "predicted_ms": 134017.809,
+          "predicted_per_token_ms": 303.8952585034014,
+          "predicted_per_second": 3.290607444567311
+        },
+        "wire": {
+          "wall_seconds": 149.14100000000326,
+          "finish_reason": "stop",
+          "first_event_seconds": 15.125,
+          "first_content_seconds": 44.562999999994645,
+          "error": null
+        },
+        "input_tokens": 109,
+        "worker_error": null,
+        "behavior_grade": null
+      },
+      "settings": {
+        "anchor_report_sha256": "28dc1dea93f7814b6332b99bc882222f0696286bedc963ae3dcbd46d4b410a09",
+        "anchor_native_receipt_sha256": "636cd3fc894d62ee209e878675a75e9c11cbb40d9f7d223dc4a92ea9fa00e16b",
+        "artifact_sha256": "0c978b0e0bf711c5224cb3b25fa5c6acbc5ebd87f1a037359c2e3dd122aa00bd",
+        "native_args_sha256": "7ba2c56876ebafbfa659440a51684b52cc3abaf633b06e7820092d906346d7e4",
+        "memory_floors": {
+          "load_min_ram_free_gib": 6.625,
+          "load_min_commit_available_gib": 12,
+          "load_min_vram_free_mib": 1024,
+          "stop_min_ram_free_gib": 3,
+          "stop_min_commit_available_gib": 1.0,
+          "stop_min_vram_free_mib": 400,
+          "stop_gpu_c": 84
+        },
+        "working_set_gib": 2.5
+      },
+      "visible_source_sha256": "4131df14c08047de09ad40c2c65dbd72398a2f5a27bc9a4d7600a54fecc16570"
+    }
+  },
+  "scope_3p5_closed": true,
+  "scope_2p5_closed": false,
+  "interpretation": "One same-question observation. OS cache state and desktop activity were uncontrolled. No new behavior grade."
+}
