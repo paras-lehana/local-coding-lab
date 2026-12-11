@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · check which old weights would actually make room on E:.** Replaced apparent-size assumptions with measured allocations for the three unobserved checkpoints. Recorded pending checklist work and archive refs alongside the projected margins. [Read-only storage evidence](../reports/2026-12-11-next-three-checkpoint-ntfs-rotation-matrix.json)
+
 **11 December · extend the benchmark from inline files to archived tool history.** Pinned the stock and repaired prompts, two cache types, six full returned bodies, and the live render guard. The first two launches vary only template choice. Native results await the active scope's exit. [Four-arm control](../reports/2026-12-11-r1-distill32-archived-template-kv-matrix-preflight.json)
 
 **11 December · decide which DeepSeek cue profile to use in the next test.** The 32-token cue slowed both literals and repeated itself in Hindi. The zero-token cue preserves the requested content more often in this two-case set, with leading-newline failures still counted. [Matched settings](../reports/2026-12-11-r1-distill32-cue-cap0-cap32-closed.json)

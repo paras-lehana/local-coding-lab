@@ -48,6 +48,8 @@ For instruction-heavy coding, the working lead is Qwen4 high capped at 512, with
 
 ## Done and pending
 
+**11 December · verify disk options for the last three first replies.** E: had 5.45 GiB free. The standard reserve admits native GPT-OSS 20B after a conditional Mistral Small, Magistral, and K2 rotation, leaving 4.16 GiB above reserve. Sarvam 30B Indic IQ2_M fits after K2 and Coder 32B with 0.99 GiB above the standard reserve. Bolt 74B needs all four measured weights for the standard case. At the smaller conditional reserve, K2 alone would leave only 0.08 GiB of extra room for Sarvam. The current tests continue with all four weights in place. Their open checklist items and exact restore paths are recorded. [Physical allocations and all combinations](../../../reports/2026-12-11-next-three-checkpoint-ntfs-rotation-matrix.json)
+
 **11 December · register all four 4K DeepSeek replay conditions.** A live observer waits for the existing inline run and ledger pass. It then compares stock and repaired templates within each KV type. Every scope checks the original six returned file bodies and live token vector. Positive and altered-render controls passed offline. [Replay matrix](../../../reports/2026-12-11-r1-distill32-archived-template-kv-matrix-preflight.json)
 
 **11 December · both DeepSeek cue arms closed.** With the same prompt and cue, raising the budget from zero to 32 added 163.45 s for the greeting and 217.66 s for the Hindi path. The 32-token Hindi response repeated the cue. The initial file test uses the zero-token cue because its Hindi content was complete. [Budget comparison](../../../reports/2026-12-11-r1-distill32-cue-cap0-cap32-closed.json)

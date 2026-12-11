@@ -1,0 +1,557 @@
+{
+  "date": "2026-12-11",
+  "observed_utc": "2026-12-11T13:28:32.113669+00:00",
+  "scope": "Read-only NTFS allocation and conditional transfer arithmetic for three checkpoints awaiting a native reply.",
+  "free_bytes": 5851721728,
+  "known_configs_examined": 6,
+  "matching_engine_commands_examined": 3,
+  "donors": {
+    "mistral-small32-iq2": {
+      "file_path_relative_to_models": "mistral-small32-iq2-b750ec2/Mistral-Small-3.2-24B-Instruct-2506-UD-IQ2_XXS.gguf",
+      "allocation_bytes": 6750916128,
+      "link_count": 1,
+      "local_4k_sha256": "fc12b92cb0c92f911d861a09a804bab71508c353ce2339c56e207588de9519d5",
+      "expected_full_sha256": "b1bbe74d0b4c094c1b38bb6625415e4574f098119c10ba12c134a67574a17b2c",
+      "pinned_restore_url": "https://huggingface.co/unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF/resolve/b750ec2299225e492f1bd27cab88a0a595fa848f/Mistral-Small-3.2-24B-Instruct-2506-UD-IQ2_XXS.gguf",
+      "tested_weight_report": "reports/2026-12-11-mistral-small32-iq2-cpu4k-linked-files.json",
+      "tested_weight_report_sha256": "aaa184471fd8282537d5da7d0ba59c9c439e61f43a252ce0a75ef5f8a025cb4f",
+      "known_deployment_config_reference": false,
+      "observed_engine_command_reference": false,
+      "associated_model_report": "docs/model-research/2026-12-10/mistral-small32-iq2.md",
+      "currently_outstanding": "Frozen coding, vision, context and editor"
+    },
+    "magistral-small12-iq2": {
+      "file_path_relative_to_models": "magistral-small12-iq2-77fe877/Magistral-Small-2509-UD-IQ2_XXS.gguf",
+      "allocation_bytes": 6750906560,
+      "link_count": 1,
+      "local_4k_sha256": "494836853903a80cb571f049da8cf9c415d1966291b32247298ab2c0b54787f8",
+      "expected_full_sha256": "cc615e9c7b3b4328d102b4e17a71ebb99b221786274a6a93c0ba32438ae14c6f",
+      "pinned_restore_url": "https://huggingface.co/unsloth/Magistral-Small-2509-GGUF/resolve/77fe877ee8e44eadf97235a1ad77471678eed310/Magistral-Small-2509-UD-IQ2_XXS.gguf",
+      "tested_weight_report": "reports/2026-12-11-magistral-iq2-1p5-concise-thinking.json",
+      "tested_weight_report_sha256": "782fdb77193dd99929ce949bdd4d0ddc2dce71dc0f6115edc8e464659a91d64c",
+      "known_deployment_config_reference": false,
+      "observed_engine_command_reference": false,
+      "associated_model_report": "docs/model-research/2026-12-10/magistral-small12-iq2.md",
+      "currently_outstanding": "Native files, coding, other efforts and editor"
+    },
+    "k2-mova-iq2": {
+      "file_path_relative_to_models": "k2-mova-iq2-xxs-67c2e8a/K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+      "allocation_bytes": 10640708064,
+      "link_count": 1,
+      "local_4k_sha256": "b2f9e74c209876d9c87404fc505347b1019f22eb575793f10c7cf1ac9fe11b1c",
+      "expected_full_sha256": "fbb995491ce8b999d644f53ec47cfee931e9e4f40f2e09c5f59af1223ee9e397",
+      "pinned_restore_url": "https://huggingface.co/bartowski/K2-Horizon-MoVA-36B-A4B-GGUF/resolve/67c2e8af33a85a9cb168bbb10df0da5020b5c863/K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+      "tested_weight_report": "reports/2026-12-11-k2-iq2-first-exact-greeting.json",
+      "tested_weight_report_sha256": "6fab1718bd89e4bbc898bb5a982864133282306700ebd7e00405c937b07d11b8",
+      "known_deployment_config_reference": false,
+      "observed_engine_command_reference": false,
+      "associated_model_report": "docs/tasks/2026-10-24-k2-mova/2026-10-24-k2-mova-v0.9.0.md",
+      "currently_outstanding": "Capacity-deferred KV and linked-file controls plus code follow-ups"
+    },
+    "qwen-coder32-iq2": {
+      "file_path_relative_to_models": "qwen25-coder32-iq2-40b5255/Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+      "allocation_bytes": 9028250592,
+      "link_count": 1,
+      "local_4k_sha256": "594ccf9544da7d59554a34450cae55b713479b50803c84d91611212f22f734d0",
+      "expected_full_sha256": "6459f054204ab5c412b1240f2ab3bde4527aa6495d24156f01f38076a1bccdeb",
+      "pinned_restore_url": "https://huggingface.co/bartowski/Qwen2.5-Coder-32B-Instruct-GGUF/resolve/40b525506a4f98ed425882fa6dfc90cc8139065e/Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+      "tested_weight_report": "reports/2026-12-11-coder32-full-checksum-verified.json",
+      "tested_weight_report_sha256": "482a6c0087318b59dba295c6a89e26aac3570e05fd9cc30bae2c1220fc2ca4a8",
+      "known_deployment_config_reference": false,
+      "observed_engine_command_reference": false,
+      "associated_model_report": "docs/model-research/2026-12-11/qwen25-coder-32b-iq2.md",
+      "currently_outstanding": "Capacity-deferred 4K linked-file and coding scopes plus editor"
+    }
+  },
+  "reserve_comparisons_bytes": {
+    "ordinary": 13421772800,
+    "conditional_5gib": 5368709120
+  },
+  "pending_weight_bytes": {
+    "gpt-oss-native-mxfp4": 12109566624,
+    "sarvam-30b-indic-iq2-m": 11036736448,
+    "nemotron-bolt-74b-official": 22018326528
+  },
+  "target_reference_sha256": {
+    "gpt": "e14e585795f112d6994607e9fb7d515d917dd3fdf3b3c609aec4b9156a93d534",
+    "sarvam": "04bd3cdda48bed34f54852ab7d6cc4c76decf317b6f5a1cd432500678a35d472",
+    "bolt": "7cefee5024cb4741fcff1799606af3b78e5fb6ea1de1a164ee8e731f045fc620"
+  },
+  "all_single_volume_scenarios": [
+    {
+      "conditional_donors": [],
+      "projected_free_before_download_bytes": 5851721728,
+      "remaining_after_transfer_and_reserve_bytes": {
+        "gpt-oss-native-mxfp4": {
+          "ordinary": -19679617696,
+          "conditional_5gib": -11626554016
+        },
+        "sarvam-30b-indic-iq2-m": {
+          "ordinary": -18606787520,
+          "conditional_5gib": -10553723840
+        },
+        "nemotron-bolt-74b-official": {
+          "ordinary": -29588377600,
+          "conditional_5gib": -21535313920
+        }
+      }
+    },
+    {
+      "conditional_donors": [
+        "mistral-small32-iq2"
+      ],
+      "projected_free_before_download_bytes": 12602637856,
+      "remaining_after_transfer_and_reserve_bytes": {
+        "gpt-oss-native-mxfp4": {
+          "ordinary": -12928701568,
+          "conditional_5gib": -4875637888
+        },
+        "sarvam-30b-indic-iq2-m": {
+          "ordinary": -11855871392,
+          "conditional_5gib": -3802807712
+        },
+        "nemotron-bolt-74b-official": {
+          "ordinary": -22837461472,
+          "conditional_5gib": -14784397792
+        }
+      }
+    },
+    {
+      "conditional_donors": [
+        "magistral-small12-iq2"
+      ],
+      "projected_free_before_download_bytes": 12602628288,
+      "remaining_after_transfer_and_reserve_bytes": {
+        "gpt-oss-native-mxfp4": {
+          "ordinary": -12928711136,
+          "conditional_5gib": -4875647456
+        },
+        "sarvam-30b-indic-iq2-m": {
+          "ordinary": -11855880960,
+          "conditional_5gib": -3802817280
+        },
+        "nemotron-bolt-74b-official": {
+          "ordinary": -22837471040,
+          "conditional_5gib": -14784407360
+        }
+      }
+    },
+    {
+      "conditional_donors": [
+        "k2-mova-iq2"
+      ],
+      "projected_free_before_download_bytes": 16492429792,
+      "remaining_after_transfer_and_reserve_bytes": {
+        "gpt-oss-native-mxfp4": {
+          "ordinary": -9038909632,
+          "conditional_5gib": -985845952
+        },
+        "sarvam-30b-indic-iq2-m": {
+          "ordinary": -7966079456,
+          "conditional_5gib": 86984224
+        },
+        "nemotron-bolt-74b-official": {
+          "ordinary": -18947669536,
+          "conditional_5gib": -10894605856
+        }
+      }
+    },
+    {
+      "conditional_donors": [
+        "qwen-coder32-iq2"
+      ],
+      "projected_free_before_download_bytes": 14879972320,
+      "remaining_after_transfer_and_reserve_bytes": {
+        "gpt-oss-native-mxfp4": {
+          "ordinary": -10651367104,
+          "conditional_5gib": -2598303424
+        },
+        "sarvam-30b-indic-iq2-m": {
+          "ordinary": -9578536928,
+          "conditional_5gib": -1525473248
+        },
+        "nemotron-bolt-74b-official": {
+          "ordinary": -20560127008,
+          "conditional_5gib": -12507063328
+        }
+      }
+    },
+    {
+      "conditional_donors": [
+        "mistral-small32-iq2",
+        "magistral-small12-iq2"
+      ],
+      "projected_free_before_download_bytes": 19353544416,
+      "remaining_after_transfer_and_reserve_bytes": {
+        "gpt-oss-native-mxfp4": {
+          "ordinary": -6177795008,
+          "conditional_5gib": 1875268672
+        },
+        "sarvam-30b-indic-iq2-m": {
+          "ordinary": -5104964832,
+          "conditional_5gib": 2948098848
+        },
+        "nemotron-bolt-74b-official": {
+          "ordinary": -16086554912,
+          "conditional_5gib": -8033491232
+        }
+      }
+    },
+    {
+      "conditional_donors": [
+        "mistral-small32-iq2",
+        "k2-mova-iq2"
+      ],
+      "projected_free_before_download_bytes": 23243345920,
+      "remaining_after_transfer_and_reserve_bytes": {
+        "gpt-oss-native-mxfp4": {
+          "ordinary": -2287993504,
+          "conditional_5gib": 5765070176
+        },
+        "sarvam-30b-indic-iq2-m": {
+          "ordinary": -1215163328,
+          "conditional_5gib": 6837900352
+        },
+        "nemotron-bolt-74b-official": {
+          "ordinary": -12196753408,
+          "conditional_5gib": -4143689728
+        }
+      }
+    },
+    {
+      "conditional_donors": [
+        "mistral-small32-iq2",
+        "qwen-coder32-iq2"
+      ],
+      "projected_free_before_download_bytes": 21630888448,
+      "remaining_after_transfer_and_reserve_bytes": {
+        "gpt-oss-native-mxfp4": {
+          "ordinary": -3900450976,
+          "conditional_5gib": 4152612704
+        },
+        "sarvam-30b-indic-iq2-m": {
+          "ordinary": -2827620800,
+          "conditional_5gib": 5225442880
+        },
+        "nemotron-bolt-74b-official": {
+          "ordinary": -13809210880,
+          "conditional_5gib": -5756147200
+        }
+      }
+    },
+    {
+      "conditional_donors": [
+        "magistral-small12-iq2",
+        "k2-mova-iq2"
+      ],
+      "projected_free_before_download_bytes": 23243336352,
+      "remaining_after_transfer_and_reserve_bytes": {
+        "gpt-oss-native-mxfp4": {
+          "ordinary": -2288003072,
+          "conditional_5gib": 5765060608
+        },
+        "sarvam-30b-indic-iq2-m": {
+          "ordinary": -1215172896,
+          "conditional_5gib": 6837890784
+        },
+        "nemotron-bolt-74b-official": {
+          "ordinary": -12196762976,
+          "conditional_5gib": -4143699296
+        }
+      }
+    },
+    {
+      "conditional_donors": [
+        "magistral-small12-iq2",
+        "qwen-coder32-iq2"
+      ],
+      "projected_free_before_download_bytes": 21630878880,
+      "remaining_after_transfer_and_reserve_bytes": {
+        "gpt-oss-native-mxfp4": {
+          "ordinary": -3900460544,
+          "conditional_5gib": 4152603136
+        },
+        "sarvam-30b-indic-iq2-m": {
+          "ordinary": -2827630368,
+          "conditional_5gib": 5225433312
+        },
+        "nemotron-bolt-74b-official": {
+          "ordinary": -13809220448,
+          "conditional_5gib": -5756156768
+        }
+      }
+    },
+    {
+      "conditional_donors": [
+        "k2-mova-iq2",
+        "qwen-coder32-iq2"
+      ],
+      "projected_free_before_download_bytes": 25520680384,
+      "remaining_after_transfer_and_reserve_bytes": {
+        "gpt-oss-native-mxfp4": {
+          "ordinary": -10659040,
+          "conditional_5gib": 8042404640
+        },
+        "sarvam-30b-indic-iq2-m": {
+          "ordinary": 1062171136,
+          "conditional_5gib": 9115234816
+        },
+        "nemotron-bolt-74b-official": {
+          "ordinary": -9919418944,
+          "conditional_5gib": -1866355264
+        }
+      }
+    },
+    {
+      "conditional_donors": [
+        "mistral-small32-iq2",
+        "magistral-small12-iq2",
+        "k2-mova-iq2"
+      ],
+      "projected_free_before_download_bytes": 29994252480,
+      "remaining_after_transfer_and_reserve_bytes": {
+        "gpt-oss-native-mxfp4": {
+          "ordinary": 4462913056,
+          "conditional_5gib": 12515976736
+        },
+        "sarvam-30b-indic-iq2-m": {
+          "ordinary": 5535743232,
+          "conditional_5gib": 13588806912
+        },
+        "nemotron-bolt-74b-official": {
+          "ordinary": -5445846848,
+          "conditional_5gib": 2607216832
+        }
+      }
+    },
+    {
+      "conditional_donors": [
+        "mistral-small32-iq2",
+        "magistral-small12-iq2",
+        "qwen-coder32-iq2"
+      ],
+      "projected_free_before_download_bytes": 28381795008,
+      "remaining_after_transfer_and_reserve_bytes": {
+        "gpt-oss-native-mxfp4": {
+          "ordinary": 2850455584,
+          "conditional_5gib": 10903519264
+        },
+        "sarvam-30b-indic-iq2-m": {
+          "ordinary": 3923285760,
+          "conditional_5gib": 11976349440
+        },
+        "nemotron-bolt-74b-official": {
+          "ordinary": -7058304320,
+          "conditional_5gib": 994759360
+        }
+      }
+    },
+    {
+      "conditional_donors": [
+        "mistral-small32-iq2",
+        "k2-mova-iq2",
+        "qwen-coder32-iq2"
+      ],
+      "projected_free_before_download_bytes": 32271596512,
+      "remaining_after_transfer_and_reserve_bytes": {
+        "gpt-oss-native-mxfp4": {
+          "ordinary": 6740257088,
+          "conditional_5gib": 14793320768
+        },
+        "sarvam-30b-indic-iq2-m": {
+          "ordinary": 7813087264,
+          "conditional_5gib": 15866150944
+        },
+        "nemotron-bolt-74b-official": {
+          "ordinary": -3168502816,
+          "conditional_5gib": 4884560864
+        }
+      }
+    },
+    {
+      "conditional_donors": [
+        "magistral-small12-iq2",
+        "k2-mova-iq2",
+        "qwen-coder32-iq2"
+      ],
+      "projected_free_before_download_bytes": 32271586944,
+      "remaining_after_transfer_and_reserve_bytes": {
+        "gpt-oss-native-mxfp4": {
+          "ordinary": 6740247520,
+          "conditional_5gib": 14793311200
+        },
+        "sarvam-30b-indic-iq2-m": {
+          "ordinary": 7813077696,
+          "conditional_5gib": 15866141376
+        },
+        "nemotron-bolt-74b-official": {
+          "ordinary": -3168512384,
+          "conditional_5gib": 4884551296
+        }
+      }
+    },
+    {
+      "conditional_donors": [
+        "mistral-small32-iq2",
+        "magistral-small12-iq2",
+        "k2-mova-iq2",
+        "qwen-coder32-iq2"
+      ],
+      "projected_free_before_download_bytes": 39022503072,
+      "remaining_after_transfer_and_reserve_bytes": {
+        "gpt-oss-native-mxfp4": {
+          "ordinary": 13491163648,
+          "conditional_5gib": 21544227328
+        },
+        "sarvam-30b-indic-iq2-m": {
+          "ordinary": 14563993824,
+          "conditional_5gib": 22617057504
+        },
+        "nemotron-bolt-74b-official": {
+          "ordinary": 3582403744,
+          "conditional_5gib": 11635467424
+        }
+      }
+    }
+  ],
+  "first_feasible_by_donor_count": {
+    "gpt-oss-native-mxfp4": {
+      "ordinary": {
+        "conditional_donors": [
+          "mistral-small32-iq2",
+          "magistral-small12-iq2",
+          "k2-mova-iq2"
+        ],
+        "projected_free_before_download_bytes": 29994252480,
+        "remaining_after_transfer_and_reserve_bytes": {
+          "gpt-oss-native-mxfp4": {
+            "ordinary": 4462913056,
+            "conditional_5gib": 12515976736
+          },
+          "sarvam-30b-indic-iq2-m": {
+            "ordinary": 5535743232,
+            "conditional_5gib": 13588806912
+          },
+          "nemotron-bolt-74b-official": {
+            "ordinary": -5445846848,
+            "conditional_5gib": 2607216832
+          }
+        }
+      },
+      "conditional_5gib": {
+        "conditional_donors": [
+          "mistral-small32-iq2",
+          "magistral-small12-iq2"
+        ],
+        "projected_free_before_download_bytes": 19353544416,
+        "remaining_after_transfer_and_reserve_bytes": {
+          "gpt-oss-native-mxfp4": {
+            "ordinary": -6177795008,
+            "conditional_5gib": 1875268672
+          },
+          "sarvam-30b-indic-iq2-m": {
+            "ordinary": -5104964832,
+            "conditional_5gib": 2948098848
+          },
+          "nemotron-bolt-74b-official": {
+            "ordinary": -16086554912,
+            "conditional_5gib": -8033491232
+          }
+        }
+      }
+    },
+    "sarvam-30b-indic-iq2-m": {
+      "ordinary": {
+        "conditional_donors": [
+          "k2-mova-iq2",
+          "qwen-coder32-iq2"
+        ],
+        "projected_free_before_download_bytes": 25520680384,
+        "remaining_after_transfer_and_reserve_bytes": {
+          "gpt-oss-native-mxfp4": {
+            "ordinary": -10659040,
+            "conditional_5gib": 8042404640
+          },
+          "sarvam-30b-indic-iq2-m": {
+            "ordinary": 1062171136,
+            "conditional_5gib": 9115234816
+          },
+          "nemotron-bolt-74b-official": {
+            "ordinary": -9919418944,
+            "conditional_5gib": -1866355264
+          }
+        }
+      },
+      "conditional_5gib": {
+        "conditional_donors": [
+          "k2-mova-iq2"
+        ],
+        "projected_free_before_download_bytes": 16492429792,
+        "remaining_after_transfer_and_reserve_bytes": {
+          "gpt-oss-native-mxfp4": {
+            "ordinary": -9038909632,
+            "conditional_5gib": -985845952
+          },
+          "sarvam-30b-indic-iq2-m": {
+            "ordinary": -7966079456,
+            "conditional_5gib": 86984224
+          },
+          "nemotron-bolt-74b-official": {
+            "ordinary": -18947669536,
+            "conditional_5gib": -10894605856
+          }
+        }
+      }
+    },
+    "nemotron-bolt-74b-official": {
+      "ordinary": {
+        "conditional_donors": [
+          "mistral-small32-iq2",
+          "magistral-small12-iq2",
+          "k2-mova-iq2",
+          "qwen-coder32-iq2"
+        ],
+        "projected_free_before_download_bytes": 39022503072,
+        "remaining_after_transfer_and_reserve_bytes": {
+          "gpt-oss-native-mxfp4": {
+            "ordinary": 13491163648,
+            "conditional_5gib": 21544227328
+          },
+          "sarvam-30b-indic-iq2-m": {
+            "ordinary": 14563993824,
+            "conditional_5gib": 22617057504
+          },
+          "nemotron-bolt-74b-official": {
+            "ordinary": 3582403744,
+            "conditional_5gib": 11635467424
+          }
+        }
+      },
+      "conditional_5gib": {
+        "conditional_donors": [
+          "mistral-small32-iq2",
+          "magistral-small12-iq2",
+          "k2-mova-iq2"
+        ],
+        "projected_free_before_download_bytes": 29994252480,
+        "remaining_after_transfer_and_reserve_bytes": {
+          "gpt-oss-native-mxfp4": {
+            "ordinary": 4462913056,
+            "conditional_5gib": 12515976736
+          },
+          "sarvam-30b-indic-iq2-m": {
+            "ordinary": 5535743232,
+            "conditional_5gib": 13588806912
+          },
+          "nemotron-bolt-74b-official": {
+            "ordinary": -5445846848,
+            "conditional_5gib": 2607216832
+          }
+        }
+      }
+    }
+  },
+  "storage_changed": false,
+  "full_local_donor_checksums_recomputed": false,
+  "limits": "The 5 GiB cases are conditional projections. Each identified model still has pending checklist work. All candidates require fresh scope, archive and exact current file checks before any rotation."
+}

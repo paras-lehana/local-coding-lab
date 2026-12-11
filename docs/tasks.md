@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · measure the remaining first-reply storage routes.** Checked four exact inactive weight files, their single-link allocation, existing restore records and known launcher references. Compared standard and smaller conditional reserves separately. The active DeepSeek file stayed in place. [Allocation matrix](../reports/2026-12-11-next-three-checkpoint-ntfs-rotation-matrix.json)
+
 **11 December · freeze four matched DeepSeek launches.** Reconstructed both prompt token vectors from the installed tokenizer and exercised the exact capture path with an unchanged positive answer and an altered-render rejection. Registered the serial replay observer and a read-only RAM observer around the current owned exit. [4K launch choices and measurements pending](../reports/2026-12-11-r1-distill32-archived-template-kv-matrix-preflight.json)
 
 **11 December.** The first supplied-file worker selected an unsupported Job deadline and stopped before starting llama-server. Validated the same launch with the Job helper's accepted outer deadline, retained the 1,200 s request limit, and started a fresh scoped retry.
