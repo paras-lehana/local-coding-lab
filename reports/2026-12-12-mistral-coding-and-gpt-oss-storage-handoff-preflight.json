@@ -1,0 +1,124 @@
+{
+  "target": {
+    "filename": "gpt-oss-20b-MXFP4.gguf",
+    "bytes": 12109566624,
+    "url": "https://huggingface.co/ggml-org/gpt-oss-20b-GGUF/resolve/41e8a94d15d62070b36cf4553a0250717ecf46b8/gpt-oss-20b-MXFP4.gguf",
+    "revision": "41e8a94d15d62070b36cf4553a0250717ecf46b8",
+    "sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901"
+  },
+  "target_relative_path": "gpt-oss20b-mxfp4-41e8a94/gpt-oss-20b-MXFP4.gguf",
+  "required_free_bytes": 25531339424,
+  "reserve_bytes": 13421772800,
+  "load_profile": {
+    "native_args_sha256": "6a3fd50758a70fd092a4348929bff9564592d05e8cd29be176a0585c78bd8acf",
+    "memory_floors": {
+      "load_min_ram_free_gib": 7.5,
+      "load_min_commit_available_gib": 10,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    }
+  },
+  "mistral_profiles": {
+    "3.5": {
+      "anchor_receipt_sha256": "b4f828e17e31ddeb2a4d186e1a5128c54f4fac8bd8b8e2eb49fef10936374c3b",
+      "short_system_receipt_sha256": "bf42e52af537296e149b08d11fdadce5ce2bfc8cee594b305d93b03b8da41b21",
+      "native_args_sha256": "4c921e97fa373286606503b9b2f136f409e84779025f98f9edee53a6e0be8f5b",
+      "memory_floors": {
+        "load_min_ram_free_gib": 7.625,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "working_set_gib": 3.5,
+      "model_artifact_sha256": "b1bbe74d0b4c094c1b38bb6625415e4574f098119c10ba12c134a67574a17b2c"
+    },
+    "2.5": {
+      "anchor_receipt_sha256": "b4f828e17e31ddeb2a4d186e1a5128c54f4fac8bd8b8e2eb49fef10936374c3b",
+      "short_system_receipt_sha256": "bf42e52af537296e149b08d11fdadce5ce2bfc8cee594b305d93b03b8da41b21",
+      "native_args_sha256": "4c921e97fa373286606503b9b2f136f409e84779025f98f9edee53a6e0be8f5b",
+      "memory_floors": {
+        "load_min_ram_free_gib": 6.625,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "working_set_gib": 2.5,
+      "model_artifact_sha256": "b1bbe74d0b4c094c1b38bb6625415e4574f098119c10ba12c134a67574a17b2c"
+    }
+  },
+  "prior_mistral_no_load_sha256": "99513b5f9e688561fb7a450146b72a5ff12aa11d205b48596b27df99407faaef",
+  "prior_gpt_handoff_sha256": "17c3215a856ae62c6bda8e55e7b6d3a7a3f64c488cd00954fe2c6861c3195e96",
+  "queued_editor_proof_sha256": "887af03a6b802b181be980457a144e2949ec9b28ad2c0fd034d482581289d6f5",
+  "rotation_candidates": [
+    {
+      "name": "mistral-small32-iq2",
+      "tested_report": "reports/2026-12-11-mistral-small32-iq2-cpu4k-linked-files.json",
+      "card": "docs/model-research/2026-12-10/mistral-small32-iq2.md",
+      "card_sha256": "a4dfe6a663954a3b3a544ff49b9676a3b5132e705609daa59663c614352fbc48",
+      "prior_result_open_work": "Frozen coding, vision, context and editor",
+      "path": "mistral-small32-iq2-b750ec2/Mistral-Small-3.2-24B-Instruct-2506-UD-IQ2_XXS.gguf",
+      "artifact": {
+        "filename": "Mistral-Small-3.2-24B-Instruct-2506-UD-IQ2_XXS.gguf",
+        "bytes": 6750916128,
+        "sha256": "b1bbe74d0b4c094c1b38bb6625415e4574f098119c10ba12c134a67574a17b2c",
+        "url": "https://huggingface.co/unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF/resolve/b750ec2299225e492f1bd27cab88a0a595fa848f/Mistral-Small-3.2-24B-Instruct-2506-UD-IQ2_XXS.gguf",
+        "revision": "b750ec2299225e492f1bd27cab88a0a595fa848f"
+      }
+    },
+    {
+      "name": "magistral-small12-iq2",
+      "tested_report": "reports/2026-12-11-magistral-iq2-1p5-concise-thinking.json",
+      "card": "docs/model-research/2026-12-10/magistral-small12-iq2.md",
+      "card_sha256": "502f198a4da114508f3bc553cda63bad8276f6d7950852a3c59df17a04343fd0",
+      "prior_result_open_work": "Native files, coding, other efforts and editor",
+      "path": "magistral-small12-iq2-77fe877/Magistral-Small-2509-UD-IQ2_XXS.gguf",
+      "artifact": {
+        "filename": "Magistral-Small-2509-UD-IQ2_XXS.gguf",
+        "bytes": 6750906560,
+        "sha256": "cc615e9c7b3b4328d102b4e17a71ebb99b221786274a6a93c0ba32438ae14c6f",
+        "url": "https://huggingface.co/unsloth/Magistral-Small-2509-GGUF/resolve/77fe877ee8e44eadf97235a1ad77471678eed310/Magistral-Small-2509-UD-IQ2_XXS.gguf",
+        "revision": "77fe877ee8e44eadf97235a1ad77471678eed310"
+      }
+    },
+    {
+      "name": "k2-mova-iq2",
+      "tested_report": "reports/2026-12-11-k2-iq2-first-exact-greeting.json",
+      "card": "docs/tasks/2026-10-24-k2-mova/2026-10-24-k2-mova-v0.9.0.md",
+      "card_sha256": "374f339e4cbbf1175a9506760060d24d38711ae8e2a7a05d5258d57d1c25d277",
+      "prior_result_open_work": "Capacity-deferred KV and linked-file controls plus code follow-ups",
+      "path": "k2-mova-iq2-xxs-67c2e8a/K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+      "artifact": {
+        "bytes": 10640708064,
+        "filename": "K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+        "revision": "67c2e8af33a85a9cb168bbb10df0da5020b5c863",
+        "url": "https://huggingface.co/bartowski/K2-Horizon-MoVA-36B-A4B-GGUF/resolve/67c2e8af33a85a9cb168bbb10df0da5020b5c863/K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+        "sha256": "fbb995491ce8b999d644f53ec47cfee931e9e4f40f2e09c5f59af1223ee9e397"
+      }
+    },
+    {
+      "name": "qwen-coder32-iq2",
+      "tested_report": "reports/2026-12-11-coder32-full-checksum-verified.json",
+      "card": "docs/model-research/2026-12-11/qwen25-coder-32b-iq2.md",
+      "card_sha256": "b4e2d9ff1ee59cda1bffa365166dc7e0c14b05be91acce11aa1c265bfa79b228",
+      "prior_result_open_work": "Capacity-deferred 4K linked-file and coding scopes plus editor",
+      "path": "qwen25-coder32-iq2-40b5255/Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+      "artifact": {
+        "url": "https://huggingface.co/bartowski/Qwen2.5-Coder-32B-Instruct-GGUF/resolve/40b525506a4f98ed425882fa6dfc90cc8139065e/Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+        "bytes": 9028250592,
+        "revision": "40b525506a4f98ed425882fa6dfc90cc8139065e",
+        "filename": "Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+        "sha256": "6459f054204ab5c412b1240f2ab3bde4527aa6495d24156f01f38076a1bccdeb"
+      }
+    }
+  ],
+  "uncompleted_trials_remain_open": true
+}
