@@ -5846,3 +5846,5 @@ remains; active editor/browser memory is preserved. Refreshed own4B CPU4KON
 bindings pass22focused tests0.073s, retain3.25GiB admission and request-only
 cap512versusuncapped arms. Fresh24-source authorization is in progress;
 nativeON outputs and actual VS Code coding remain pending. No permission question.
+
+2026-12-11 19:38 IST continuation. Verified the Magistral 4K CPU f16 system-message pair against the closed short-answer anchor, with one 3.5 GiB ceiling and the same native cap128. Six mocked cases match the frozen source questions and confirm final capture preserves ungraded output. Registered the observer after Mistral Small. No new model score, disk rotation, application closure or promotion.

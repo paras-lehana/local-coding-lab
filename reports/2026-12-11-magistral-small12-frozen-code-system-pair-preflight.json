@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-11",
+  "model": "Magistral Small 1.2 24B 2509 UD-IQ2_XXS",
+  "question": "Does an explicit concise thinking cue improve complete, correct code at fixed settings?",
+  "anchor": "reports/2026-12-11-magistral-iq2-1p5-concise-thinking.json",
+  "anchor_sha256": "782fdb77193dd99929ce949bdd4d0ddc2dce71dc0f6115edc8e464659a91d64c",
+  "anchor_native_postflight_sha256": "ae0e6feec554fd25c2a4349ba5147a283f2c7e7d7911684a559963fef9a5d6a5",
+  "controller_sha256": "2a82ebcc039293ab1c1af1caea0421a9b868a19bd48b67357e2b8b04e9e4546d",
+  "native_args_sha256": "d387d421ee87d7a9c20d79f1e69728cdc6611dce3e16ab6713be4182830787c9",
+  "model_artifact_sha256": "cc615e9c7b3b4328d102b4e17a71ebb99b221786274a6a93c0ba32438ae14c6f",
+  "configuration": {
+    "context_tokens": 4096,
+    "total_output_tokens": 2048,
+    "deadline_seconds_per_task": 1200,
+    "reasoning_budget_tokens": 128,
+    "kv": "CPU f16",
+    "resident_ceiling_gib": 3.5,
+    "load_min_ram_free_gib": 7.625,
+    "load_min_commit_available_gib": 12,
+    "stop_min_ram_free_gib": 3
+  },
+  "frozen_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "task_prompt_sha256": {
+    "sql_islands": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+    "ttl_lru": "3383e1e24fb23965296b15aaa4bc9f1c4a565f6aa16e92aba92ae56d33110c61",
+    "ts_validation": "1a23a5f679558fa3242562447508dc001d4d4f16f9571f105804987cf2dadc7e"
+  },
+  "arms": {
+    "concise": {
+      "system_message": "Follow the user's exact output format.",
+      "synthetic_request_sha256": {
+        "sql_islands": "35685406f2004ffac026c0e1cad7e91fa679d268004c594ae3dbfc5e56ff1422",
+        "ttl_lru": "115ed18c6c6aebf770ba3cb44eb162a706874594d743b720476c5bb9e0b78f29",
+        "ts_validation": "43b0c5f7367da155e218fcd5bb743b13677e77fa72d972527ddad4203ca61e55"
+      }
+    },
+    "concise-thinking": {
+      "system_message": "You are a coding assistant. Think briefly inside [THINK] and [/THINK], then give the requested final answer.",
+      "synthetic_request_sha256": {
+        "sql_islands": "3173119c75f83938730f0e7bbe1e607f1c8f5fa94f1ad3e625a8742929a41855",
+        "ttl_lru": "fb0deca9a1095642b597e2cf5b7a62ec5a4243b01b9d8d86e99ff03575fcb3d7",
+        "ts_validation": "cb55f9f952bdff0e6cfdf39713c3e0d8c934da30447b38b1f78778dc09f046b4"
+      }
+    }
+  },
+  "validation": "Six synthetic transport controls verified frozen user questions, the two system messages, captured response hashes, prompt-token accounting and the ungraded disposition. The model was not used in these controls.",
+  "queue": "Registered observer waits for Mistral Small's terminal receipt and independently qualifies both Magistral admissions.",
+  "native_results": null
+}

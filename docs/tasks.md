@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December ? frozen coding pair queued.** Compare the concise system prompt against its explicit brief-thinking counterpart on identical SQL intervals, Python TTL/LRU and strict TypeScript questions. Both use 4K CPU f16, 3.5 GiB resident, a native reasoning ceiling of 128, 2,048 total output tokens and 1,200 s per case. Six mocked collection controls preserve the exact prompts and leave scoring empty. The native queue waits for Mistral Small to close before checking admission. [Test design and pins](../reports/2026-12-11-magistral-small12-frozen-code-system-pair-preflight.json)
+
 **11 December · close the stock-template archive arm.** Verified the 1,454-token input, exact six-body delivery, 544 MiB CPU cache, absence of reasoning-budget activation, incomplete stream, and clean closure. The passive RAM observer measured a 2.07 GiB change with no second server in its first post-exit sample. [Closed stock arm](../reports/2026-12-11-r1-distill32-archived-stock-q8-closed.json)
 
 **11 December · register Mistral as the next installed coding model.** Rechecked the exact weight and its earlier closed 4K command. Validated all three frozen requests with the concise system text and original code budgets. The live gate will check available memory after DeepSeek closes. [Verified next checkpoint](../reports/2026-12-11-mistral-small32-next-frozen-code-preflight.json)
