@@ -1,0 +1,471 @@
+{
+  "date": "2026-12-11",
+  "scope": "Exact-commit packaged stock llama.cpp Windows CUDA 13.5 independent baseline",
+  "upstream_release": "https://github.com/ggml-org/llama.cpp/releases/tag/b13005",
+  "upstream_commit": "0a069810e605f3d5486bfea489164dba46647614",
+  "archive": {
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13005/llama-b13005-bin-win-cuda-13.5-x64.zip",
+    "sha256": "c83580e73d79bdd22f966a0360180e178c7cef17961f7bd1d3e61c6eadf28488",
+    "bytes": 234802856,
+    "transfer_seconds": null,
+    "verified_download_reused": true,
+    "total_candidate_members": 53,
+    "expanded_all_members_bytes": 292912413
+  },
+  "compiler_controlled_pair": "The local upstream and Tandem comparison uses MSVC Release and 86-real. Keep the official package in a separate measured configuration.",
+  "publisher_workflow_sha256": "b4258a0e237aeb20693e8a3f6e2d5686367fb3ed02b331de03673b7b8a625ca5",
+  "cpu_control_version_sha256": "337dd302cc4b1b0fd931b88ca487937a5d9bb7720c013429a25103e5d3847336",
+  "cpu_control_help_sha256": "96a83e13bff728f3b360a31bcf85d08798224cf5db55b5bf8de886e615eeefe4",
+  "verified_help_options": {
+    "--moe-cache-mib": true,
+    "--moe-cache-cpu-share": true
+  },
+  "owned_cpu_only_executable_dependencies": {
+    "ggml-cpu-x64.dll": {
+      "bytes": 970240,
+      "sha256": "3d4cf49bd28c26d8885bb120f0b960d782ee5e618e1bfc3bdfff44c9ee03260f",
+      "pe_imports": {
+        "normal": [
+          "advapi32.dll",
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "ggml-base.dll",
+          "kernel32.dll",
+          "libomp.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll"
+        ],
+        "delay": []
+      }
+    },
+    "libomp.dll": {
+      "bytes": 856064,
+      "sha256": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+      "pe_imports": {
+        "normal": [
+          "kernel32.dll",
+          "psapi.dll"
+        ],
+        "delay": []
+      }
+    },
+    "ggml-base.dll": {
+      "bytes": 856064,
+      "sha256": "823bff08e35ced16629e7c9dfc2e8687f2987eedafb521fd95f6ecd233dfa72e",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "api-ms-win-crt-time-l1-1-0.dll",
+          "api-ms-win-crt-utility-l1-1-0.dll",
+          "kernel32.dll",
+          "libomp.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll"
+        ],
+        "delay": []
+      }
+    },
+    "llama-server.exe": {
+      "bytes": 10240,
+      "sha256": "4a2aea5e4032fce995304e09311113cd50d3dd70a68e7c8b778ac704af5bd3f0",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "kernel32.dll",
+          "llama-server-impl.dll",
+          "vcruntime140.dll"
+        ],
+        "delay": []
+      }
+    },
+    "llama-server-impl.dll": {
+      "bytes": 10171392,
+      "sha256": "f0ea8353894a43b9b94d05c71fbb26c8547321b347adc37fd854c5372fb340db",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "api-ms-win-crt-time-l1-1-0.dll",
+          "api-ms-win-crt-utility-l1-1-0.dll",
+          "crypt32.dll",
+          "ggml-base.dll",
+          "ggml.dll",
+          "kernel32.dll",
+          "llama-common.dll",
+          "llama.dll",
+          "msvcp140.dll",
+          "mtmd.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll",
+          "ws2_32.dll"
+        ],
+        "delay": []
+      }
+    },
+    "mtmd.dll": {
+      "bytes": 3053056,
+      "sha256": "3b1697beb4b69fdf5c26352d52643d49904aa8722183d0340d1f8c49c0ba272d",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "ggml-base.dll",
+          "ggml.dll",
+          "kernel32.dll",
+          "llama.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll"
+        ],
+        "delay": []
+      }
+    },
+    "llama.dll": {
+      "bytes": 4300288,
+      "sha256": "7e4d38c5295b2b5284d7cb81b212f2ad362a056b98f94b85f3d99bc3eabab166",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "ggml-base.dll",
+          "ggml.dll",
+          "kernel32.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll"
+        ],
+        "delay": []
+      }
+    },
+    "ggml.dll": {
+      "bytes": 78848,
+      "sha256": "8c3371a3589bf08eeb203a18d97ce587261446b7f78145fcfac7296970580726",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "ggml-base.dll",
+          "kernel32.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll"
+        ],
+        "delay": []
+      }
+    },
+    "llama-common.dll": {
+      "bytes": 8869888,
+      "sha256": "b1ead9c8d40ba5bf9c30da7b4ef0334bba208914b63bd4574d1d92d79364fb41",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "api-ms-win-crt-time-l1-1-0.dll",
+          "api-ms-win-crt-utility-l1-1-0.dll",
+          "crypt32.dll",
+          "ggml-base.dll",
+          "ggml.dll",
+          "kernel32.dll",
+          "llama.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll",
+          "ws2_32.dll"
+        ],
+        "delay": []
+      }
+    }
+  },
+  "staged_gpu_local_pe_dependencies": {
+    "ggml-cuda.dll": {
+      "bytes": 225634304,
+      "sha256": "c88b665c440e84e176f38e8a42c9953acd4a21f4d21a38866ad673efaa804b6d",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "kernel32.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll"
+        ],
+        "delay": []
+      }
+    },
+    "ggml-base.dll": {
+      "bytes": 856064,
+      "sha256": "823bff08e35ced16629e7c9dfc2e8687f2987eedafb521fd95f6ecd233dfa72e",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "api-ms-win-crt-time-l1-1-0.dll",
+          "api-ms-win-crt-utility-l1-1-0.dll",
+          "kernel32.dll",
+          "libomp.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll"
+        ],
+        "delay": []
+      }
+    },
+    "libomp.dll": {
+      "bytes": 856064,
+      "sha256": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+      "pe_imports": {
+        "normal": [
+          "kernel32.dll",
+          "psapi.dll"
+        ],
+        "delay": []
+      }
+    },
+    "ggml-cpu-x64.dll": {
+      "bytes": 970240,
+      "sha256": "3d4cf49bd28c26d8885bb120f0b960d782ee5e618e1bfc3bdfff44c9ee03260f",
+      "pe_imports": {
+        "normal": [
+          "advapi32.dll",
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "ggml-base.dll",
+          "kernel32.dll",
+          "libomp.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll"
+        ],
+        "delay": []
+      }
+    },
+    "llama-server.exe": {
+      "bytes": 10240,
+      "sha256": "4a2aea5e4032fce995304e09311113cd50d3dd70a68e7c8b778ac704af5bd3f0",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "kernel32.dll",
+          "llama-server-impl.dll",
+          "vcruntime140.dll"
+        ],
+        "delay": []
+      }
+    },
+    "llama-server-impl.dll": {
+      "bytes": 10171392,
+      "sha256": "f0ea8353894a43b9b94d05c71fbb26c8547321b347adc37fd854c5372fb340db",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "api-ms-win-crt-time-l1-1-0.dll",
+          "api-ms-win-crt-utility-l1-1-0.dll",
+          "crypt32.dll",
+          "ggml-base.dll",
+          "ggml.dll",
+          "kernel32.dll",
+          "llama-common.dll",
+          "llama.dll",
+          "msvcp140.dll",
+          "mtmd.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll",
+          "ws2_32.dll"
+        ],
+        "delay": []
+      }
+    },
+    "mtmd.dll": {
+      "bytes": 3053056,
+      "sha256": "3b1697beb4b69fdf5c26352d52643d49904aa8722183d0340d1f8c49c0ba272d",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "ggml-base.dll",
+          "ggml.dll",
+          "kernel32.dll",
+          "llama.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll"
+        ],
+        "delay": []
+      }
+    },
+    "llama.dll": {
+      "bytes": 4300288,
+      "sha256": "7e4d38c5295b2b5284d7cb81b212f2ad362a056b98f94b85f3d99bc3eabab166",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "ggml-base.dll",
+          "ggml.dll",
+          "kernel32.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll"
+        ],
+        "delay": []
+      }
+    },
+    "ggml.dll": {
+      "bytes": 78848,
+      "sha256": "8c3371a3589bf08eeb203a18d97ce587261446b7f78145fcfac7296970580726",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "ggml-base.dll",
+          "kernel32.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll"
+        ],
+        "delay": []
+      }
+    },
+    "llama-common.dll": {
+      "bytes": 8869888,
+      "sha256": "b1ead9c8d40ba5bf9c30da7b4ef0334bba208914b63bd4574d1d92d79364fb41",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "api-ms-win-crt-time-l1-1-0.dll",
+          "api-ms-win-crt-utility-l1-1-0.dll",
+          "crypt32.dll",
+          "ggml-base.dll",
+          "ggml.dll",
+          "kernel32.dll",
+          "llama.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll",
+          "ws2_32.dll"
+        ],
+        "delay": []
+      }
+    }
+  },
+  "gpu_static_toolkit_edges": {
+    "cublaslt64_13.dll": {
+      "origin": "pinned-toolkit-bin",
+      "filename": "cublasLt64_13.dll",
+      "bytes": 499102832,
+      "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+    },
+    "cublas64_13.dll": {
+      "origin": "pinned-toolkit-bin",
+      "filename": "cublas64_13.dll",
+      "bytes": 55212656,
+      "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+    }
+  },
+  "stage_receipt_sha256": "e1134c1e30ab0fb1d29c09f858897b48327b064370b71d62201fdd15ab434e90",
+  "e_free_after_stage_bytes": 7160348672,
+  "model_load_performed": false,
+  "gpu_runtime_started": false,
+  "production_deployment_changed": false,
+  "launcher_reported_compiler": "Clang 22.1.8 for Windows x86_64",
+  "publisher_windows_backend_build": {
+    "build_target": "ggml-cuda",
+    "default_cuda_architecture_selection_in_workflow": true,
+    "windows_x64_cuda": "13.5",
+    "launcher_and_cuda_backend_are_separate_components": true,
+    "embedded_cuda_architectures_independently_inspected": false
+  }
+}
