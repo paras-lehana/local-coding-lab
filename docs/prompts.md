@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · preserve the stock archive outcome.** The verified 4K stock q8_0 transport yielded a partial answer at the deadline. Preserved the stream and RAM boundary, left factual scoring unset, and handed off to the repaired template. [Verified stock result](../reports/2026-12-11-r1-distill32-archived-stock-q8-closed.json)
+
 **11 December · continue the plan beyond DeepSeek.** Mistral Small 3.2 is queued on the same SQLite, TTL/LRU, and TypeScript questions. The report records its own cache and prompt settings for comparison. [Next model preflight](../reports/2026-12-11-mistral-small32-next-frozen-code-preflight.json)
 
 **11 December · carry the DeepSeek plan into executable coding checks.** Verified the local prompt and tokenizer closure for three frozen code tasks and three reasoning conditions. Native collection follows the running source comparisons, and completed code will need independent isolation. [Frozen coding preflight](../reports/2026-12-11-r1-distill32-frozen-code-cue-matrix-preflight.json)

@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · close the stock-template archive arm.** Verified the 1,454-token input, exact six-body delivery, 544 MiB CPU cache, absence of reasoning-budget activation, incomplete stream, and clean closure. The passive RAM observer measured a 2.07 GiB change with no second server in its first post-exit sample. [Closed stock arm](../reports/2026-12-11-r1-distill32-archived-stock-q8-closed.json)
+
 **11 December · register Mistral as the next installed coding model.** Rechecked the exact weight and its earlier closed 4K command. Validated all three frozen requests with the concise system text and original code budgets. The live gate will check available memory after DeepSeek closes. [Verified next checkpoint](../reports/2026-12-11-mistral-small32-next-frozen-code-preflight.json)
 
 **11 December · freeze and queue nine DeepSeek code requests.** Pinned the three short prompts, exact stock template token IDs, and unchanged 2,048-token/1,200 s limits. Revalidated matched request generation and checked that a changed live render stops before inference. The coding owner is waiting for the existing 3 GiB inline contrast. [Native queue preflight](../reports/2026-12-11-r1-distill32-frozen-code-cue-matrix-preflight.json)
