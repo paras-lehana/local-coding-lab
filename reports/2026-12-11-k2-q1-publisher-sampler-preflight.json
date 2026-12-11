@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-11",
+  "scope": "K2 Q1_0 controlled sampler preflight; no sampler response observed yet.",
+  "publisher_source": "https://huggingface.co/IFM/K2-Horizon-MoVA-36B-A4B#best-practices",
+  "proof": {
+    "source_sha256": "d7b920623c571e855a18473f6c8ccb713c736725dfbfb1d69bb222b2d7b7cc2e",
+    "runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+    "preceding_cpu_witness": "aaf04271a4394a754f295ba657fe2c1606a24ff925c9ea20f10e6f5d510d80fe",
+    "windows_incident_sha256": "df82e7e7d5872c8bd7b1a360e11700e58142d2981736552476717e68d5991405",
+    "args_sha256": "aa6c0ecbf28abd2621ddea4728178f79c7c2f4cd7aab911ef3cd8f026a09124e",
+    "whole_job_seconds": 5000,
+    "working_set_cap_gib": 3.5,
+    "gpu_offload": false,
+    "admission_and_stop": {
+      "load_min_ram_free_gib": 7.625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "worker_sha256": "1c4867fa7cff195cfbed9705d336628da5701a1c4164b256ad1682490cc2eeb5",
+    "artifact_transfer_sha256": "90a95c31efb6cd4c3ec87ccfff070cab8b1d8ef23f36372e7a372a30cef2021e",
+    "launcher_source_sha256": "fbc76084f425ce1a04cb21e08ce401fb8b967a7a914c07631f7ae008b8a1af6e",
+    "native_args_sha256": "bd0bb41fa6f2660406ef281ee7d96f57a02654d284742db57f51aff9f9da6bcc",
+    "job_helper": "f3894027853aebeff05f239f474f77e5de3a32a2717a6240ffc8e57ba202658d",
+    "memory_floors": {
+      "load_min_ram_free_gib": 7.625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "operator_sha256": "4d589add8db25706f36b4529e1dd47fe002223de0b9047cd79fed157735d37b5",
+    "route_sha256": "9d63a2464535138218e70c417f448fd85f81cddf8e4a901127525e153118ab5e",
+    "effort_order": [
+      "high"
+    ],
+    "requests_per_effort": 6,
+    "literal_deadline": 600,
+    "sampling_operator_sha256": "4789c0e00acccf690ee295f9929446c16b0e544811df9441345c17e41c2c8440",
+    "source_receipt_sha256": "76e10141aef103afa75bc694d400707fd62de948392c16051c2d6fc638b23aea",
+    "selected_effort": "high",
+    "samplers": {
+      "greedy-73": {
+        "temperature": 0,
+        "top_p": 1.0,
+        "seed": 73
+      },
+      "publisher-73": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "publisher-74": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "seed": 74
+      }
+    }
+  },
+  "source_limits": "Applies publisher temperature and top_p. Holds the tested 128-token reasoning cap and 192 total generated-token cap."
+}

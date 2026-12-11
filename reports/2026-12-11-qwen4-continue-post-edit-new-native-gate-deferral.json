@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11",
+  "scope": "Second Qwen4 changed-rule retry deferred before creating its workbench or backend.",
+  "private_deferral_sha256": "d50a145b3192e2d2ea63dd1c8ef7591464b3098c7bee35fee40e9439756b88af",
+  "terminal_phase": "capacity-deferred-before-workbench",
+  "available_ram_gib": 8.896965026855469,
+  "available_commit_gib": 29.410175323486328,
+  "floors": {
+    "load_min_ram_free_gib": 9.0,
+    "load_min_commit_available_gib": 12.0,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3.0,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "model_started": false,
+  "owned_editor_started": false,
+  "synthetic_fixture_created": false,
+  "required_followup": "Actual Continue changed-rule reread after normal saved edit. Retry native profile at sustained headroom or separately review a lower-residency profile and preserve this deferral."
+}

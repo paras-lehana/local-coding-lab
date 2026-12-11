@@ -25,6 +25,8 @@ The two finished replies establish native response coverage. This profile has no
 
 **4 GiB coding arm closed.** The Python case reached the **1,200 s** deadline after **1,410 visible characters** with no finish event, so it remains ungraded. The exact SQLite answer is still queued for isolation. When the native process exited, Windows available RAM increased from **4.89 to 8.97 GiB** between samples **5.44 s** apart. Standby accounted for **4.88 GiB** of the first sample's available RAM and was already reclaimable. No app closure or page-list intervention was used. K2 passed initial RAM admission, the exact inactive Qwen3-14B file was rotated, and K2 began its pinned transfer. [Original code receipts](../../../reports/2026-12-11-qwen32-iq2-coding-ws4-closed.json) · [RAM counters and transfer handoff](../../../reports/2026-12-11-qwen32-coding-page-lists-and-k2-handoff.json)
 
+**Isolated SQL grade.** The unchanged fenced query executed in the sandbox and scored **0/20**. All twenty checks reached their assertions and found incorrect rows. The source-only formatting failure remains separate. The 5.0 GiB replay is checking fresh RAM. [Original SQL grade](../../../reports/2026-12-11-qwen32-iq2-original-sql-isolated-grade.json)
+
 | Checklist item | Evidence and next step |
 |---|---|
 | Artifact and smoke | Done. Exact download, native reply hashes, actual output and owned cleanup verified. |

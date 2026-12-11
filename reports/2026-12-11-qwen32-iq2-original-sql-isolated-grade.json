@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-11",
+  "scope": "Focused frozen SQLite behavior grade of the unchanged reviewed fence with its original raw source-only penalty.",
+  "model": "Qwen3-32B IQ2_XXS",
+  "exact_raw_response_sha256": "206ee0009f0548dcd64fdb88f8e3367e45f238b75a1b557b865897051ba593b0",
+  "selected_sql_sha256": "b830f7369a55c2a45272b06b79461e85ada7c16103d8e2ea27bcaa600c1be1c5",
+  "qualification_cohort_sha256": "1debda61f6cc2ccc4df57b05df00d01a7cad6c612e7e602c1ddfb9860c3a9cfa",
+  "review_sha256": "6b9ced2f314ae694e170f100698aa753331830ae2b383c00f33c3fa377541740",
+  "private_grade_sha256": "0ec3e9b8d53a7d48ba9f3f79d2f3ef44fad0ec24623c76a98faf2fd2ac2a92f8",
+  "isolation_probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+  "native_closure": {
+    "receipt_sha256": "2a4a4641f1710a489a6009470a23181c1f55011fa369311d8865c88615dffe47",
+    "event_history_sha256": "324eca046f292bfb54f57ff29162353fa0a3d2b0c41986ba99ba9191323b9ad8"
+  },
+  "grade": {
+    "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+    "outcome_sha256": "d5c9ade3b791d72c42c3faebbc9badb0890498f943ce7c0c04e0abd7d50ede82",
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 0,
+    "checks_run": 20,
+    "all_frozen_checks_reached": true
+  },
+  "source_only_format_pass": false,
+  "observed_failure": "The SQL executed on all twenty checks and returned incorrect rows on every input. It neither selected the correct intervals nor aggregated each island into one endpoint pair."
+}
