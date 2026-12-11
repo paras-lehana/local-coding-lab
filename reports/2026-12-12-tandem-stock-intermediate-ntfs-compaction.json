@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12",
+  "scope": "NTFS compaction of inactive stock build object files during the owned fork build",
+  "verified_stock_objects": 134,
+  "verified_runtime_binaries_unchanged": 9,
+  "object_allocation_saved_bytes": 138326572,
+  "shareddisk_free_bytes_before": 5860564992,
+  "shareddisk_free_bytes_after": 6046101504,
+  "shareddisk_delta_bytes": 185536512,
+  "ntfs_round_trip_control": {
+    "before": 86016,
+    "compressed": 12288,
+    "restored": 86016,
+    "same_bytes": true
+  },
+  "object_map_sha256": "7c7c0f52c8e9df96780344268ce99e62a60abe9021b4d329bb3a91e3b556939b",
+  "proof_of_inference_idle": {
+    "engine-inventory.json": "5b661c7f5d285e948b3734ba08d14e75c6955e9f1f734f43b9c8b2cadcc1039d",
+    "ollama-inventory.json": "c8cdda2058dfad73596cb9baef30bb2a825485859ad54c8d9cf5a10a457b0c8c"
+  },
+  "fork_build_progress_observed_at_publication": {
+    "reported_ninja_steps": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "build_action_count": 257,
+    "build_log_prefix_sha256": "c43a6e8008a0973adb8bc57981070e0ee4317cef300f733eda7048038058bcda"
+  },
+  "scope_notes": "Only stock build objects were compressed. The observed change in overall volume space includes other concurrent disk activity."
+}
