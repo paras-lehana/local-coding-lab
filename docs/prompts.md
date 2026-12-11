@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**11 December · publish late isolated and prelaunch evidence.** Added K2's archived 0/20 behavior grade and the compact Coder coding deferral without changing any prior attempt seal or tested-model count. [Canonical coverage](experiment-matrix.md)
+
+**11 December · preserve the Coder file deferral.** Rechecked the exact departed worker, the absent native directories and the terminal RAM sample. The unchanged file questions remain pending. [Scoped terminal result](../reports/2026-12-11-coder32-ws15-q8-six-files-capacity-deferred.json)
+
 **11 December · extend exact-model evidence while RAM admission waits.** Ran the Windows CPU tokenizer on two zero-tensor Sarvam vocabularies and isolated the fallback-byte regression. Confirmed the unsupported alternate architecture in a separate native loader probe. Verified the two deferred ledger entries and revised the next checkpoint's exact restore and startup recipe. [Sarvam native tokenizer contrast](../reports/2026-12-11-sarvam30-indic-cpu-vocabulary-roundtrip.json) · [R1 readiness](../reports/2026-12-11-r1-32b-next-native-and-exact-restore-preflight.json)
 
 **11 December · continue Coder's missing file workflow.** Registered a fresh, bounded file-only observer after measurable RAM recovery. Its exact question and grader are preserved, and the startup variables match the prior compact q8 code plan. [Verified file scope](../reports/2026-12-11-coder32-ws15-4k-q8-linked-files-preflight.json)
