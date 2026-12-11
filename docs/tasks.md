@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December · queue the Flint 1.1 publisher sampler.** The runner matched the original 4K CPU launch and passed seven offline transport controls. Altered renders, oversized prompts and a stop before dispatch sent zero requests. Deadlines and clipped responses remained incomplete, and a wrong native token count was an infrastructure error. The verified observer waits behind the post-Bolt Tandem worker. Launch still requires a fresh idle check and consecutive samples that clear **7.625 GiB RAM and 12 GiB commit**. [Queue and controls](../reports/2026-12-12-flint11-publisher-sampler-queue.json)
+
 **12 December · prepare Flint 1.1's published sampler on the frozen coding cases.** The three requests preserve the existing messages, seed, output and wall limits. Only temperature, top-p and top-k differ. Native delivery and isolated scores remain pending. Use the pinned restore source if storage rotation moves the weights before this comparison. [Request preflight](../reports/2026-12-12-flint11-publisher-sampler-inputs.json)
 
 **12 December · validate the Flint ledger append without duplicating scores.** Verified all **1,496** existing seals and the three unchanged graded implementations. The prospective ledger contains **1,507 attempts and 1,648 configurations**. The two working-set arms remain separate measurements. The grader adds zero inference credit. The in-memory check left the canonical index untouched. [Grade and row mapping](../reports/2026-12-12-flint11-graded-ledger-preflight.json)

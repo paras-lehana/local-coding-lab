@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-12",
+  "status": "live observer waiting for the existing post-Bolt Tandem worker",
+  "fixture": "reports/2026-12-12-flint11-publisher-sampler-inputs.json",
+  "fixture_sha256": "4ea4aa28c98b96d686f97398c2505676bdf32ae2f34726622dc9b469b694d7f4",
+  "operator_sha256": "a4355b1a6c1d75b0a9ef1a2cbb0c56443f74b534d23cb5b34f8a64a1022b5e3e",
+  "mock_transport_controls": [
+    {
+      "mode": "normal",
+      "mock_dispatches": 3,
+      "case_statuses": [
+        "complete",
+        "complete",
+        "complete"
+      ],
+      "idle_after_deadline_checks": 0
+    },
+    {
+      "mode": "changed-render",
+      "mock_dispatches": 0,
+      "case_statuses": [],
+      "idle_after_deadline_checks": 0
+    },
+    {
+      "mode": "oversize",
+      "mock_dispatches": 0,
+      "case_statuses": [],
+      "idle_after_deadline_checks": 0
+    },
+    {
+      "mode": "stop-before-dispatch",
+      "mock_dispatches": 0,
+      "case_statuses": [],
+      "idle_after_deadline_checks": 0
+    },
+    {
+      "mode": "deadline",
+      "mock_dispatches": 3,
+      "case_statuses": [
+        "incomplete",
+        "incomplete",
+        "incomplete"
+      ],
+      "idle_after_deadline_checks": 3
+    },
+    {
+      "mode": "clipped",
+      "mock_dispatches": 3,
+      "case_statuses": [
+        "incomplete",
+        "incomplete",
+        "incomplete"
+      ],
+      "idle_after_deadline_checks": 0
+    },
+    {
+      "mode": "invalid-usage",
+      "mock_dispatches": 1,
+      "case_statuses": [
+        "infrastructure_error"
+      ],
+      "idle_after_deadline_checks": 0
+    }
+  ],
+  "native_configuration": {
+    "anchor_report_sha256": "28dc1dea93f7814b6332b99bc882222f0696286bedc963ae3dcbd46d4b410a09",
+    "anchor_native_receipt_sha256": "636cd3fc894d62ee209e878675a75e9c11cbb40d9f7d223dc4a92ea9fa00e16b",
+    "artifact_sha256": "0c978b0e0bf711c5224cb3b25fa5c6acbc5ebd87f1a037359c2e3dd122aa00bd",
+    "native_args_sha256": "7ba2c56876ebafbfa659440a51684b52cc3abaf633b06e7820092d906346d7e4",
+    "memory_floors": {
+      "load_min_ram_free_gib": 7.625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "working_set_gib": 3.5
+  },
+  "handoff": {
+    "verified_observer_and_predecessor_active": true,
+    "check_exact_process_identity": true,
+    "model_and_compiler_idle_checks_before_launch": true,
+    "ram_and_commit_admission_samples_required": 2,
+    "restore_only_original_hash_if_absent": true,
+    "disk_reserve_gib": 12.5
+  },
+  "native_model_started": false,
+  "new_inference_requests": 0,
+  "behavior_grade": null
+}
