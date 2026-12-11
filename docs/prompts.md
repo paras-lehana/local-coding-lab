@@ -5894,3 +5894,5 @@ nativeON outputs and actual VS Code coding remain pending. No permission questio
 2026-12-11 21:59 IST continuation. Adopted the three existing DeepSeek zero-cue frozen-code cases, preserved every previous seal, and verified the new paged exports. SQLite delivery and format failure remain separate from the pending isolated grade. Python and TypeScript deadlines remain unscored.
 
 2026-12-11 22:01 IST continuation. Read installed VS Code 1.150.0 and the two local Custom Endpoint model budgets without echoing credentials. Prepared a private Qwen4 8K Copilot fixture using the exact historical owned server alias and capacity. Offline checks reject the 131K mismatch, wrong alias, and a budget that exceeds the slot. Live Copilot requests remain pending.
+
+2026-12-11 22:03 IST continuation. Sealed the identical 101-token stock and zero-cue SQLite deliveries. The stock request hit 1,200 s with 1324 reasoning characters and 0 visible final characters. Isolated behavior remains ungraded.

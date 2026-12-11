@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-11",
+  "model": "DeepSeek-R1-Distill-Qwen-32B IQ2_XXS",
+  "scope": "Matched frozen SQLite question on the 4K CPU stock and zero-cue reasoning settings",
+  "settings": {
+    "context_tokens": 4096,
+    "cpu_kv": "q8_0",
+    "resident_ceiling_gib": 3,
+    "whole_prompt_deadline": 1200
+  },
+  "only_wire_payload_differences": [
+    "reasoning_budget_message",
+    "reasoning_budget_tokens"
+  ],
+  "identical_native_command_sha256": "be8702d2e95601d33e8e9b4f1a41c9baf1194bc700e5f05b3f5539b9c2ec7b23",
+  "source_review_sha256": "2692c8ef21becb52c55bf174aa74fdedd50b98f54881e1d695f08126aa556718",
+  "zero_cue_source_only_format_pass": false,
+  "same_native_render_and_101_input_tokens": true,
+  "cases": {
+    "cap0-cue": {
+      "case": {
+        "status": "complete",
+        "finish_reason": "stop",
+        "error": null,
+        "render": {
+          "frozen_prompt_sha256": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+          "render_sha256": "4151fe731888026ceb713cfc3fadf9312388dfbf847208b4f923ccba221b119e",
+          "prompt_tokens": 101,
+          "token_ids_sha256": "afbc253e1e2c4752a3ddb5d9c935101c775ab7c04070cefa10af85d1406eccdf"
+        },
+        "request_sha256": "a66bd53b613cb0765c020735a76a2af8a9890f7de3aafec773adb3c0d1186309",
+        "response_sha256": "e5411bb2006c74044b3d008f69c82650b8e6efcad2716cfb1f08e01a4b3d5096",
+        "usage": {
+          "completion_tokens": 132,
+          "prompt_tokens": 101,
+          "total_tokens": 233,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 101,
+          "prompt_ms": 34623.704,
+          "prompt_per_token_ms": 342.8089504950495,
+          "prompt_per_second": 2.9170766940475232,
+          "predicted_n": 132,
+          "predicted_ms": 525927.41,
+          "predicted_per_token_ms": 4014.713053435115,
+          "predicted_per_second": 0.24908380416985682
+        },
+        "wire": {
+          "wall_seconds": 560.6089999999967,
+          "finish_reason": "stop",
+          "first_event_seconds": 34.671999999991385,
+          "first_content_seconds": 126.10899999999674,
+          "error": null
+        },
+        "behavior_grade": null
+      },
+      "stream": {
+        "events_sha256": "9e06a017656f575e65586a8d2299fb0b24d6d55365532593510f2c8dd6de1128",
+        "event_count": 131,
+        "finish_reasons": [
+          "stop"
+        ],
+        "visible_characters": 476,
+        "reasoning_events": 20,
+        "first_visible_seconds": 126.10899999999674,
+        "last_event_seconds": 560.6089999999967
+      },
+      "visible_sha256": "ec1acca9a3882615be41c49dafbf7488087a931c85410cfffaa2fd19d53eef2c",
+      "behavior_score": null,
+      "source_review_required": true,
+      "reasoning_characters": 92,
+      "first_reasoning_seconds": 42.562999999994645,
+      "native_task_id": 0,
+      "last_native_generated_tokens": 131,
+      "last_native_rate": 0.25
+    },
+    "stock": {
+      "case": {
+        "status": "incomplete",
+        "finish_reason": null,
+        "error": "whole_prompt_deadline",
+        "render": {
+          "frozen_prompt_sha256": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+          "render_sha256": "4151fe731888026ceb713cfc3fadf9312388dfbf847208b4f923ccba221b119e",
+          "prompt_tokens": 101,
+          "token_ids_sha256": "afbc253e1e2c4752a3ddb5d9c935101c775ab7c04070cefa10af85d1406eccdf"
+        },
+        "request_sha256": "b17723ce008f5ace32b3134917d37fe8c684ea6cb1347795e81ac7c4b0d310d2",
+        "response_sha256": null,
+        "usage": null,
+        "timings": null,
+        "wire": null,
+        "behavior_grade": null
+      },
+      "stream": {
+        "events_sha256": "d206f0576e8e49d463aa2f4b505ca45482af592ebf46bace02a93f611683b168",
+        "event_count": 291,
+        "finish_reasons": [],
+        "visible_characters": 0,
+        "reasoning_events": 290,
+        "first_visible_seconds": null,
+        "last_event_seconds": 1196.6100000000006
+      },
+      "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "behavior_score": null,
+      "source_review_required": false,
+      "reasoning_characters": 1324,
+      "first_reasoning_seconds": 40.21899999999732,
+      "native_task_id": 0,
+      "last_native_generated_tokens": 294,
+      "last_native_rate": 0.25
+    }
+  },
+  "limits": "Stock coding Job closure is separate from this terminal request. An incomplete stream gets no SQL syntax, execution, or behavior score."
+}
