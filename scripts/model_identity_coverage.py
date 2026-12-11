@@ -160,19 +160,16 @@ def summarize_roster(
     }
 
 
-def verify_report_hashes(records: Iterable[Mapping[str, Any]], root: Path) -> int:
-    """Hash each published response report and reject missing or changed bytes."""
+def _verify_report_pins(pins: Iterable[tuple[str, str]], root: Path) -> int:
+    """Check each referenced public report once against every expected digest."""
     report_root = root.resolve() / "reports"
     verified: Dict[str, str] = {}
-    for record in records:
-        if STAGES[record["stage"]] < STAGES["response_observed"]:
-            continue
-        reference = record["evidence_reference"]
-        if not _public_reference(reference):
-            raise ValueError("Response observation needs a public report")
+    for reference, expected in pins:
+        if not _public_reference(reference) or not _digest(expected):
+            raise ValueError("Evidence needs a public report and an exact SHA256")
         path = (root / reference).resolve()
         if not path.is_relative_to(report_root):
-            raise ValueError(f"Response evidence path escapes reports: {reference}")
+            raise ValueError(f"Report evidence path escapes reports: {reference}")
         if reference not in verified:
             digest = sha256()
             try:
@@ -182,9 +179,43 @@ def verify_report_hashes(records: Iterable[Mapping[str, Any]], root: Path) -> in
             except OSError as exc:
                 raise ValueError(f"Cannot read response evidence: {reference}") from exc
             verified[reference] = digest.hexdigest()
-        if verified[reference] != record["evidence_sha256"]:
+        if verified[reference] != expected:
             raise ValueError(f"Response evidence SHA256 differs: {reference}")
     return len(verified)
+
+
+def verify_report_hashes(records: Iterable[Mapping[str, Any]], root: Path) -> int:
+    """Hash each published response report and reject missing or changed bytes."""
+    return _verify_report_pins(
+        ((record.get("evidence_reference"), record.get("evidence_sha256"))
+         for record in records if STAGES[record["stage"]] >= STAGES["response_observed"]),
+        root,
+    )
+
+
+def _checklist_evidence(record: Mapping[str, Any]) -> Mapping[str, Any]:
+    """Require evidence to name an actual checklist axis and one exact report."""
+    evidence = record.get("checklist_evidence", {})
+    if not isinstance(evidence, Mapping):
+        raise ValueError("Checklist evidence must be keyed by checklist axis")
+    checklist = record.get("checklist")
+    axes = set(checklist) if isinstance(checklist, Mapping) else set()
+    axes -= {"status", "full_checklist_complete"}
+    for axis, report in evidence.items():
+        if (axis not in axes or not isinstance(report, Mapping)
+                or not _public_reference(report.get("evidence_reference"))
+                or not _digest(report.get("evidence_sha256"))):
+            raise ValueError(f"Invalid checklist report pin for {axis}")
+    return evidence
+
+
+def verify_checklist_report_hashes(records: Iterable[Mapping[str, Any]], root: Path) -> int:
+    """Hash checklist evidence without giving it native-response credit."""
+    return _verify_report_pins(
+        ((item["evidence_reference"], item["evidence_sha256"])
+         for model in records for item in _checklist_evidence(model).values()),
+        root,
+    )
 
 
 def checklist_summary(
@@ -204,7 +235,7 @@ def checklist_summary(
             raise ValueError(f"Missing recorded checklist: {identity}")
         if checklist.get("full_checklist_complete") is not (identity in completed):
             raise ValueError(f"Checklist completion differs from reviewed evidence: {identity}")
-        models.append({
+        entry = {
             "roster_id": record["roster_id"],
             "trained_checkpoint_id": identity,
             "display_name": record["name"],
@@ -212,7 +243,11 @@ def checklist_summary(
             "status": record["status"],
             "checklist": dict(checklist),
             "model_report": record.get("model_report"),
-        })
+        }
+        evidence = _checklist_evidence(record)
+        if evidence:
+            entry["checklist_evidence"] = dict(evidence)
+        models.append(entry)
     return {
         "distinct_response_target": target,
         "additional_distinct_responses_needed": max(0, target - len(observed)),
@@ -248,7 +283,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     )
     parser.add_argument(
         "--verify-report-hashes", action="store_true",
-        help="Verify each response report's SHA256 against the checkout.",
+        help="Verify response and checklist report SHA256 pins against the checkout.",
     )
     parser.add_argument(
         "--include-checklists", action="store_true",
@@ -261,6 +296,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     result["roster"] = summarize_roster(roster["models"], result["observed_identities"])
     if args.verify_report_hashes:
         result["verified_response_reports"] = verify_report_hashes(records, root)
+        result["verified_checklist_reports"] = verify_checklist_report_hashes(roster["models"], root)
     if args.include_checklists:
         result["campaign_checklists"] = checklist_summary(roster, result)
     print(json.dumps(result, ensure_ascii=False, indent=2))

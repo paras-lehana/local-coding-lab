@@ -862,9 +862,9 @@
         "status": "incomplete",
         "artifact_identity": "Exact intact IQ2 weight full SHA-256 verified. Same-bit REAP prefix verified separately.",
         "native_response": "Two exact completed replies at 14.66 s and 28.23 s in the independently reviewed CPU scope.",
-        "actual_file_grounding": "Retrieved all six exact sources in twelve tool turns before a context rejection. On supplied history, the type-only schema led to 5/9 facts and 3/8 grounded citations with zero new reads. The unsorted inventory failed strict scoring.",
-        "common_coding": "Frozen SQL, Python and TypeScript queued after Magistral. No model answer scored.",
-        "long_context": "Measured 108.5 MiB CPU f16 KV at 2K and 164.5 MiB at 4K. Served a turn at 3,919 input tokens. Changed-rule retention and larger occupied slots remain open.",
+        "actual_file_grounding": "Intact weights delivered all six sources across 15 reads. The next request exceeded the slot before a final, leaving facts and citations unscored.",
+        "common_coding": "The intact IQ2 three-question profile is queued. Earlier Flint checkpoint coding scores belong to its own entry.",
+        "long_context": "A 4,200-token request was rejected before prefill in the measured 4K slot. The larger occupied-context and reuse sequence remains open.",
         "useful_precision_and_settings": "Same intact IQ2 with native budget 128 activated for both; earlier residency deferrals preserved. REAP50, higher quant, effort and principal code trials remain open.",
         "model_specific_usp": "Complete expert pool ran at 2.0 GiB resident and copied the protected Hindi path. A type-only schema delivered a scored final from the same supplied history.",
         "live_vscode_latest": "not-tried",
@@ -884,6 +884,20 @@
             "expected_sha256": "0c978b0e0bf711c5224cb3b25fa5c6acbc5ebd87f1a037359c2e3dd122aa00bd"
           }
         ]
+      },
+      "checklist_evidence": {
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-10-flint-iq2-cpu4k-real-linked-files.json",
+          "evidence_sha256": "d5ed8e6146904630f4dbb27717b880d95b41e7533eb8e8df4f41c75c6aed760b"
+        },
+        "long_context": {
+          "evidence_reference": "reports/2026-12-10-flint-iq2-cpu4k-real-linked-files.json",
+          "evidence_sha256": "d5ed8e6146904630f4dbb27717b880d95b41e7533eb8e8df4f41c75c6aed760b"
+        },
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-11-flint11-iq2-frozen-code-preflight.json",
+          "evidence_sha256": "21ad54f3bfb38a7bb86fd59dd6cb257c81ec3927031beed31123df36156a5f18"
+        }
       }
     },
     {
@@ -1027,12 +1041,12 @@
       "test_question": "Does trained low-bit model help quality per resident GiB versus post-training GGUFs?",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "Official GGUF and projector plus community text alternative pinned with bounded header checks. Full download pending.",
-        "native_response": "not-tried",
+        "artifact_identity": "Official 843-tensor text directory and exact publisher file hash pinned. Full local text transfer and native loading remain open.",
+        "native_response": "First native English and Hindi literals registered in the serial queue and still awaiting disk admission.",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
+        "useful_precision_and_settings": "Authored CPU kernels and exact template thinking and medium switch verified offline. First real text run awaits disk.",
         "model_specific_usp": "NVIDIA documents QAD and vision. Local text and projector registries match the header; no execution observed.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
@@ -1040,7 +1054,21 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-11/nemotron-bolt-74b.md",
-      "evidence_reference": "reports/2026-12-11-bolt74-official-text-projector-preflight.json"
+      "evidence_reference": "reports/2026-12-11-bolt74-official-text-projector-preflight.json",
+      "checklist_evidence": {
+        "artifact_identity": {
+          "evidence_reference": "reports/2026-12-11-bolt74-text-kernel-and-effort-controls.json",
+          "evidence_sha256": "b6a3d9308068ab9b9ea327da1b1d068050ee17dde16c5ae79007085ba079a514"
+        },
+        "useful_precision_and_settings": {
+          "evidence_reference": "reports/2026-12-11-bolt74-text-kernel-and-effort-controls.json",
+          "evidence_sha256": "b6a3d9308068ab9b9ea327da1b1d068050ee17dde16c5ae79007085ba079a514"
+        },
+        "native_response": {
+          "evidence_reference": "reports/2026-12-11-bolt74-first-text-serial-preflight.json",
+          "evidence_sha256": "4260647fc74be1dcdb21ba78b423b5ef4da66f5e2e3a834da7197d4babaa9114"
+        }
+      }
     },
     {
       "roster_id": "M22",
@@ -1101,11 +1129,11 @@
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "Official Q4 and compact Indic IQ2_M are immutably pinned, with exact bounded header checks. Full download is pending.",
-        "native_response": "not-tried",
+        "native_response": "First native English and Hindi thinking pair queued on the pinned Indic artifact. Disk admission remains open.",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "Native offline rendering distinguishes explicit enable_thinking true and false. Named low and high do not alter the prompt. Full model generation remains untried.",
+        "useful_precision_and_settings": "Offline serialized thinking on and off differed. The tested named low and high settings matched. Actual generation remains open.",
         "model_specific_usp": "Compact and official vocabularies pass exact Indic round trips. Both native renders keep Hindi paths with string tool returns. Typed role-tool text parts render an empty observation.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
@@ -1113,7 +1141,17 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-11/sarvam-30b-iq2-m-indic.md",
-      "evidence_reference": "reports/2026-12-11-sarvam30-compact-tokenizer-ranges.json"
+      "evidence_reference": "reports/2026-12-11-sarvam30-compact-tokenizer-ranges.json",
+      "checklist_evidence": {
+        "useful_precision_and_settings": {
+          "evidence_reference": "reports/2026-12-11-sarvam30-native-template-and-tool-content.json",
+          "evidence_sha256": "7d7b3af802dc45e781e4e99cdf46dacd87235fdc68c8016adc02c79c8568b57b"
+        },
+        "native_response": {
+          "evidence_reference": "reports/2026-12-11-sarvam30-indic-first-thinking-pair-preflight.json",
+          "evidence_sha256": "2854ceeb79d4e46517ff9e5f955ad67306e39be509bd34acf5dc8d02a6738322"
+        }
+      }
     },
     {
       "roster_id": "M23",
@@ -2002,8 +2040,8 @@
         "status": "incomplete",
         "artifact_identity": "Community IQ2_XXS full SHA-256 verified; publisher and higher quant pins remain separate.",
         "native_response": "Both embedded-system literals stayed exact at 3.5 and 1.5 GiB. In the matched 1.5 GiB pair, explicit short produced exact READY in 21.84 s and Hindi path in 45.19 s.",
-        "actual_file_grounding": "4K CPU f16 at 3.5 GiB resident finished in 830.11 s and made no tool calls. Invalid JSON; fact and citation grades unset.",
-        "common_coding": "Frozen SQL, Python and TypeScript are queued with exact source contracts. Transport controls have no model score.",
+        "actual_file_grounding": "4K linked-file attempt completed with zero successful reads and invalid final JSON. Facts and citations unscored.",
+        "common_coding": "Exact three-question native comparison staged. Results in this frozen configuration remain open.",
         "long_context": "320 MiB f16 KV reserved at 2K and 640 MiB at 4K. Occupied context ladder and KV comparisons remain open.",
         "useful_precision_and_settings": "Matched 3.5 and 1.5 GiB CPU mmap without prefetch. The concise explicit arm is measured at 1.5 GiB. Higher precision, KV and publisher sampling remain open.",
         "model_specific_usp": "Hindi literal exact. Initial linked-file test read 0/6 sources. Vision projector and corrective grounding arm pending.",
@@ -2024,6 +2062,16 @@
             "expected_sha256": "b1bbe74d0b4c094c1b38bb6625415e4574f098119c10ba12c134a67574a17b2c"
           }
         ]
+      },
+      "checklist_evidence": {
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-11-mistral-small32-iq2-cpu4k-linked-files.json",
+          "evidence_sha256": "aaa184471fd8282537d5da7d0ba59c9c439e61f43a252ce0a75ef5f8a025cb4f"
+        },
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-11-mistral-small32-next-frozen-code-preflight.json",
+          "evidence_sha256": "c18c020869a0c2f381b919c694d8f642991c6b458a84e520fa7e12c4e3a8d57d"
+        }
       }
     },
     {
@@ -2062,10 +2110,10 @@
         "artifact_identity": "Community IQ2_XXS full SHA-256 verified; source revision and higher quant pins remain separate.",
         "native_response": "At 3.5 GiB, English exact in 98.00 s and Hindi path translated in 401.72 s. At 1.5 GiB, default Hindi ended at 600 s with reasoning only. The short explicit arm returned exact English in 22.16 s and Hindi in 33.30 s.",
         "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "Frozen SQL, Python and TypeScript are queued with exact source contracts. Transport controls have no model score.",
+        "common_coding": "Exact three-question concise versus brief-thinking pair staged. Native outcomes and isolated grading remain open.",
         "long_context": "320 MiB f16 K/V at 2K. Occupied context and higher context remain open.",
         "useful_precision_and_settings": "Three matched 1.5 GiB system-text arms kept the native 128-token cap. It activated with the embedded default and concise explicit-thinking text. The latter returned a punctuated greeting in 116.28 s and the exact Hindi path in 102.41 s. The neutral concise text returned both exact in 22.16 s and 33.30 s. Higher precision, file behavior and other budgets remain open.",
-        "model_specific_usp": "Actually separated reasoning and final. First visible Hindi final after 390.83 s. Vision and source tools pending.",
+        "model_specific_usp": "At 1.5 GiB with concise system text and the native cap, the Hindi literal passed. The greeting had an extra period. More Indic and reasoning checks remain open.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "pending-for-current-campaign",
@@ -2083,6 +2131,16 @@
             "expected_sha256": "cc615e9c7b3b4328d102b4e17a71ebb99b221786274a6a93c0ba32438ae14c6f"
           }
         ]
+      },
+      "checklist_evidence": {
+        "model_specific_usp": {
+          "evidence_reference": "reports/2026-12-11-magistral-iq2-1p5-concise-thinking.json",
+          "evidence_sha256": "782fdb77193dd99929ce949bdd4d0ddc2dce71dc0f6115edc8e464659a91d64c"
+        },
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-11-magistral-small12-frozen-code-system-pair-preflight.json",
+          "evidence_sha256": "87078ce04efaf244e823b8b15621be5b459e8b673f0676b7a465d7f2d33b64c3"
+        }
       }
     },
     {
@@ -2168,10 +2226,10 @@
         "status": "incomplete",
         "artifact_identity": "Complete 9,028,249,760-byte IQ2_XXS GGUF installed and hash verified.",
         "native_response": "Two terminal replies with cap zero. Both violated the exact literal contract.",
-        "actual_file_grounding": "Five native inline and archived replays received all six exact bodies and reached their deadlines. The partial streams have no quality grade. No new reads occurred. A separate 3 GiB inline run is active.",
-        "common_coding": "Frozen default, zero-cue and 32-cue coding arms are queued. No model answer scored.",
-        "long_context": "Verified up to 1,984 real supplied tokens in the 4K window. q8 reserved 544 MiB and stock f16 reserved 1,024 MiB. Long-session recall is still pending.",
-        "useful_precision_and_settings": "IQ2_XXS stock and budget-32 deadlines; budget zero terminal with visible thinking-tag leaks; cue and precision controls open.",
+        "actual_file_grounding": "All six exact bodies verified in the inline 2/3 GiB pair. Both timed out. Actual linked reads and proof of grounded finals remain open.",
+        "common_coding": "The zero-cue arm completed SQLite with a format failure. Python and TypeScript timed out. Isolated SQLite behavior and the other effort arms remain open.",
+        "long_context": "The four 4K archive replays measured 544 MiB q8 or 1,024 MiB f16 CPU KV and hit the response cutoff. Fresh linked-file reads and changed-prefix reuse remain open.",
+        "useful_precision_and_settings": "Process paging sampled at 3 GiB. The exact same Python request is queued at 4.5 GiB. Larger weight precision is still open.",
         "model_specific_usp": "partial-or-not-tried",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
@@ -2180,7 +2238,25 @@
       },
       "model_report": "docs/model-research/2026-12-11/deepseek-r1-distill-32b-iq2.md",
       "evidence_reference": "reports/2026-12-11-r1-distill32-iq2-cap0-first-terminal-literals.json",
-      "evidence_sha256": "12919e2f724fd17ddb6f6011e8289dc31fc5f8587beb1c8dc91acecb2844f7e5"
+      "evidence_sha256": "12919e2f724fd17ddb6f6011e8289dc31fc5f8587beb1c8dc91acecb2844f7e5",
+      "checklist_evidence": {
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-11-r1-distill32-inline-ws2-ws3-matched.json",
+          "evidence_sha256": "ba14f5c8517045fe93fde8d87f0f6073e72d9e8fd4e7c6cd3aca89de664c31a1"
+        },
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-11-r1-cap0-frozen-code-arm-closed.json",
+          "evidence_sha256": "2c682def58e5850db9351027171af260d8f49feaa7df72257939286b64eec4f7"
+        },
+        "long_context": {
+          "evidence_reference": "reports/2026-12-11-r1-distill32-archived-full-template-kv-matrix-ledger-preflight.json",
+          "evidence_sha256": "7e2ed96e2d579b8708b42e0d2b31e8754200d45f1fa435a54397404e69054a21"
+        },
+        "useful_precision_and_settings": {
+          "evidence_reference": "reports/2026-12-11-r1-ts-paging-and-ws45-preflight.json",
+          "evidence_sha256": "990c72e23592bbc1359f82ef47400fd5553df9378dffec44a6e0d85f07d4aa0b"
+        }
+      }
     },
     {
       "roster_id": "M43",
@@ -2216,11 +2292,11 @@
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "recorded",
-        "native_response": "not-tried",
+        "native_response": "First exact MXFP4 Harmony native qualification queued after the editor and awaiting disk admission.",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
+        "useful_precision_and_settings": "Offline Harmony rendering verified low, default/medium and high. No native effort measurement yet.",
         "model_specific_usp": "partial-or-not-tried",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
@@ -2228,7 +2304,17 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-10/gpt-oss-20b-mxfp4.md",
-      "evidence_reference": "reports/2026-12-10-gpt-oss20b-harmony-offline-render.json"
+      "evidence_reference": "reports/2026-12-10-gpt-oss20b-harmony-offline-render.json",
+      "checklist_evidence": {
+        "useful_precision_and_settings": {
+          "evidence_reference": "reports/2026-12-10-gpt-oss20b-harmony-offline-render.json",
+          "evidence_sha256": "5a10f2eb37efa03dabda4a20125f3a49be38a32395136dc4ab3c47e8b94dc85b"
+        },
+        "native_response": {
+          "evidence_reference": "reports/2026-12-11-gpt-oss20b-mxfp4-first-after-editor-preflight.json",
+          "evidence_sha256": "1b265b978888dd195ea8263256e676d44ca8cb1d1abe56ab1b5c1e73c5e7d55a"
+        }
+      }
     },
     {
       "roster_id": "M44",
@@ -2750,19 +2836,41 @@
         "status": "incomplete",
         "artifact_identity": "done: all three GGUFs verified and loaded",
         "native_response": "done: guarded cold and repeated READY, plus exact CPU greetings at both 4 and 6 GiB working-set ceilings",
-        "actual_file_grounding": "incomplete: six real sources, 9/9 facts and 8/8 citations with a 512 reasoning-token ceiling. Continue delivered four exact attachments and an exact scoped tool return. A live changed-rule tool round trip is pending",
-        "common_coding": "incomplete: seven completed answers passed 306 isolated checks and failed source-only formatting. Capped TTL/LRU passed 34/34 with the reviewed import diagnostic. Capped CSV passed 75/120 and the separately screened two-file change passed 8/15. Capped worker pool and deep merge remain pending",
-        "long_context": "incomplete: four 1K placement and precision arms, a 2,024-token replay, and all four cases at both 4,066 and 6,144 actual input tokens completed. Both baselines verified the changed rule, omission and zero repeat reuse. Two-checkpoint and higher actual-input cases remain open",
-        "useful_precision_and_settings": "incomplete: matched 0/4/8 routed expert replies, f16/q8_0 CPU/mixed cache arms and four verified greeting effort settings. Higher weight quants, batch comparisons and matched coding effort comparisons remain pending",
+        "actual_file_grounding": "Six exact reads, 9/9 facts and 8/8 grounded citations in the high/512 workflow. Changed live rule and expanded coverage remain open.",
+        "common_coding": "Frozen strict TypeScript passed 26/26 on this Q4 profile. More coding configurations and held-out checks remain open.",
+        "long_context": "Cold, repeated and middle-edit requests completed at 12,267 occupied tokens. The 67-token omission check also completed. Larger occupied settings remain open.",
+        "useful_precision_and_settings": "High effort with a 512-token cap is measured on Q4. The wider mode and higher-weight-precision grid remains open.",
         "model_specific_usp": "incomplete: 12/12 screenshot fields, 6/6 deterministic Indic checks and 9/9 isolated bilingual code checks. Image omission was detected but raw JSON failed. Video is pending",
-        "live_vscode_latest": "incomplete: owned Continue delivered four exact attachments and completed two exact scoped reads. The turn-two edit assumption stopped the run. Saved edit, changed-rule reread and Copilot remain pending.",
+        "live_vscode_latest": "Actual Continue save passed all 6 isolated behavior groups. Same-chat changed rule and a verified Copilot save remain open.",
         "seeds_and_held_out": "not-tried",
         "report_retirement_review": "incomplete: model report and ledger published with current limitations. Verified Q4 shards remain installed for the active comparisons",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md",
       "evidence_reference": "reports/2026-12-06-qwen4-35b-q4-first-qualification.json",
-      "evidence_sha256": "0e75eecaef74d14105120b75abdf4dfd5e5a6820936598ff3c722612c2704929"
+      "evidence_sha256": "0e75eecaef74d14105120b75abdf4dfd5e5a6820936598ff3c722612c2704929",
+      "checklist_evidence": {
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json",
+          "evidence_sha256": "78cb8532782c4ed669d6fc7eb24d59112c17d0b470729e4c352342d5de4b7e17"
+        },
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-06-qwen4-35b-q4-experts4-ts_validation3072-isolated-grade.json",
+          "evidence_sha256": "6e5be7d6b5df3069034bd77a17a01af11a4260433a742f4e1b494ba256448d6e"
+        },
+        "long_context": {
+          "evidence_reference": "reports/2026-12-10-qwen4-q4-cpu16k-occupied-closed.json",
+          "evidence_sha256": "95ccab728b111c5246de9bce81f12728f1ec0b788c7ee7072c6c2143f35472bf"
+        },
+        "useful_precision_and_settings": {
+          "evidence_reference": "reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json",
+          "evidence_sha256": "78cb8532782c4ed669d6fc7eb24d59112c17d0b470729e4c352342d5de4b7e17"
+        },
+        "live_vscode_latest": {
+          "evidence_reference": "reports/2026-12-11-qwen4-continue-exact-saved-merge-behavior.json",
+          "evidence_sha256": "bb4331f7c57b17e33c3ca28c8d0389c347f9edbc20cd84073a1c83f5f8bcda9c"
+        }
+      }
     },
     {
       "roster_id": "M54",

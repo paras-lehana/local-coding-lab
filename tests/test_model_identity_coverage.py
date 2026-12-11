@@ -9,6 +9,7 @@ from typing import Any, Dict
 
 from scripts.model_identity_coverage import (
     checklist_summary, summarize_identities, summarize_roster, verify_report_hashes,
+    verify_checklist_report_hashes,
 )
 
 
@@ -181,6 +182,48 @@ class IdentityCoverageTests(unittest.TestCase):
         roster["models"][0]["checklist"]["full_checklist_complete"] = True
         with self.assertRaisesRegex(ValueError, "completion differs"):
             checklist_summary(roster, observed_once)
+
+
+    def test_offline_checklist_evidence_does_not_count_as_native_response(self) -> None:
+        payload = b'{"native_inference_attempted": false}\\n'
+        reference = "reports/checklist-offline.json"
+        evidence = {
+            "evidence_reference": reference,
+            "evidence_sha256": sha256(payload).hexdigest(),
+        }
+        model = candidate("owner/untested") | {
+            "roster_id": "M1", "name": "Untested", "status": "not-tried",
+            "checklist": {
+                "full_checklist_complete": False,
+                "useful_precision_and_settings": "offline-render-only",
+            },
+            "checklist_evidence": {"useful_precision_and_settings": evidence},
+        }
+        summary = checklist_summary(
+            {"target_distinct_models": 1, "models": [model]},
+            summarize_identities([]),
+        )
+        self.assertEqual(summary["additional_distinct_responses_needed"], 1)
+        self.assertFalse(summary["models"][0]["response_observed"])
+        self.assertEqual(
+            summary["models"][0]["checklist_evidence"]["useful_precision_and_settings"],
+            evidence,
+        )
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            report = root / reference
+            report.parent.mkdir()
+            report.write_bytes(payload)
+            self.assertEqual(verify_checklist_report_hashes([model], root), 1)
+            report.write_bytes(payload.replace(b"false", b"true"))
+            with self.assertRaisesRegex(ValueError, "SHA256 differs"):
+                verify_checklist_report_hashes([model], root)
+        model["checklist_evidence"] = {"full_checklist_complete": evidence}
+        with self.assertRaisesRegex(ValueError, "Invalid checklist report pin"):
+            checklist_summary(
+                {"target_distinct_models": 1, "models": [model]},
+                summarize_identities([]),
+            )
 
 
 if __name__ == "__main__":

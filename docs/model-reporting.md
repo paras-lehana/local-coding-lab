@@ -67,6 +67,8 @@ local observations. Neither a warm cached turn nor a vendor's five-hour agent
 evaluation establishes this lab's cold 20-minute workflow performance. A passing
 finite test suite does not guarantee bug-free code or unlimited retained memory.
 
+**11 December · pin evidence per checklist item.** Eight roster entries now have **23** explicit checklist notes with exact public report hashes. The Qwen4 entry distinguishes its verified Continue save from the pending same-chat changed rule and Copilot cases. The DeepSeek entry distinguishes the completed SQLite reply and the two coding timeouts. Bolt 74B, Sarvam 30B and GPT-OSS 20B keep their first-native reply gates while carrying their offline evidence. The identity verifier checks the report pins separately from response and completion counts. [Recorded checklist notes](../catalog/candidate-roster-50.json) · [Verification](../scripts/model_identity_coverage.py)
+
 ## 3 December owner checklist: complete the record, then rotate
 
 The owner requires continuous execution, real VS Code coding checks, and a
