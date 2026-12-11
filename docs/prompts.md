@@ -5864,3 +5864,5 @@ nativeON outputs and actual VS Code coding remain pending. No permission questio
 2026-12-11 20:31 IST continuation. Used the clean native idle handoff to remove 44 exact published table-preview duplicates. Validated their original public Git objects and measured 20930560 bytes of volume recovery. Model weights, inference captures and the canonical ledger remain in place. Sarvam storage still requires a separate handoff.
 
 2026-12-11 20:33 IST continuation. Verified both stock and repaired templates at CPU q8 and f16. Observed 4 request deadlines and 0 completed grades. The read-only append retains all previous seals. The next native trial tests the same inline file packet at 3 GiB resident.
+
+2026-12-11 20:38 IST continuation. Rebound the queued 3 GiB Continue changed-rule test to the reviewed December 10 event history. Verified the old exact tool call and refused changed IDs and a cancelled stream. Verified that a Sarvam capacity disposition permits a handoff only with no native scope. Registered the observer. Updated README coverage to 55 of 58. Editor test is pending.

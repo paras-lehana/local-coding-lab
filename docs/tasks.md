@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · queue the Qwen4 changed-rule check after Sarvam.** Keep the previously working 3 GiB profile, four exact attachments and two tools. The preflight matched the saved edit's actual automatic call and rejected a changed call ID and the old cancelled answer. The receiver checks the reviewed Windows stopping history in the new scope. After a fresh 9 GiB RAM and 12 GiB commit admission, the live test repeats the scoped save and checks that the same chat receives the updated rule. [Reviewed serial preflight](../reports/2026-12-11-qwen4-continue-ws3-changed-rule-serial-preflight.json)
+
 **11 December · finish the four archived DeepSeek replays.** Serialization repair preserved all six historical call groups and added 530 input tokens. q8 reserved 544 MiB and f16 reserved 1,024 MiB in both matched 4K rows. **4/4** replays reached the cutoff, with **0/4** completed behavior grades. The separately queued inline 3 GiB trial measures a change in resident ceiling. [Exact matrix and sealed row preview](../reports/2026-12-11-r1-distill32-archived-full-template-kv-matrix-ledger-preflight.json)
 
 **11 December · reclaim a published table duplicate.** After the clean DeepSeek Job, removed only **44** generated preview files already retained in Git. The exact original public bytes still match. The E-drive observation rose by **20.0 MiB**, leaving **5.39 GiB** free. Sarvam still needs additional space for the ordinary transfer. [Measured storage recovery](../reports/2026-12-11-r1-transition-published-preview-recovery.json)

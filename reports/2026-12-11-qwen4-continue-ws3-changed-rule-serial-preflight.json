@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-11",
+  "scope": "Queued actual Continue saved edit and same-conversation changed-rule follow-up",
+  "model": "Qwen4 35B Q4_K_M",
+  "controller_sha256": "718b1e3fd3c249faf0d1aef5b6468fe3f447746c667403a3bbbd09bf8540ed2e",
+  "profile": {
+    "resident_ceiling_gib": 3.0,
+    "context_tokens": 8192,
+    "kv": "CPU q8_0",
+    "admission_and_stop": {
+      "load_min_ram_free_gib": 9.0,
+      "load_min_commit_available_gib": 12.0,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3.0,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "max_answer_tokens": 1024,
+    "reasoning_budget_tokens": 512,
+    "fixed_edit_deadline_seconds": 1200,
+    "extended_edit_deadline_seconds": 1800,
+    "automatic_continuation_ceiling_seconds": 1200,
+    "fresh_rule_deadline_seconds": 1200,
+    "available_after_editor_start_requires_fresh_check": true
+  },
+  "earlier_exact_editor_scope_sha256": "d47595b0afb1c2aefcfaf83562ef077ee4139c3fcee7b8ad51c5a40ff915134d",
+  "earlier_isolated_save_grade_sha256": "bb4331f7c57b17e33c3ca28c8d0389c347f9edbc20cd84073a1c83f5f8bcda9c",
+  "reviewed_recovery_sha256": "b14fd23ac42558aec19a9943812249492dcb832178b0c166af73c73c5bf722b5",
+  "historical_scope_check": "Actual Continue's automatic tool call ID and arguments matched. Changed IDs and cancelled stream were rejected. Exact approved hardware history was revalidated with the current guard.",
+  "handoff_controls": "Closed predecessor required. A disk deferral is accepted only with no native scope. An active scope or requires-review status stops.",
+  "workflow": "Same synthetic Continue workspace with the original four exact attachments. Scope the tool reads, accept only the designated edit and snapshot saved bytes. Wait for automatic post-save response to settle. Change just the pinned instruction, then verify the actual next-user request and exact fresh source return.",
+  "serial_predecessor": "Sarvam 30B Indic qualification or capacity disposition",
+  "queued_observer_verified": true,
+  "actual_changed_rule_observed": false
+}
