@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-11",
+  "model": "Qwen3-32B IQ2_XXS",
+  "arm": "files-ws4",
+  "state": "snapshot-only",
+  "cache_cpu_f16_mib": 1024.0,
+  "context_slots": 1,
+  "model_artifact": "Qwen_Qwen3-32B-IQ2_XXS.gguf",
+  "arguments": {
+    "--ctx-size": "4096",
+    "--gpu-layers": "0",
+    "--parallel": "1",
+    "--cache-type-k": "f16",
+    "--cache-type-v": "f16",
+    "--reasoning": "off"
+  },
+  "working_set_cap_gib": 4.0,
+  "workflow_deadline_seconds": 1200,
+  "output_limit_tokens": 768,
+  "freeze_sha256": "28fc549f9d20e216da138bbc5065c6788269329c6f79a5fbad1e57008364bb00",
+  "command_sha256": "3f178440de71f1012ddb41abc8723685e31192a4673708c0d33055fe302de601",
+  "request_sha256": [
+    "79163f7b4ca16cdaa468fca5b41f9e749515950f6f708f137349ab08508ac6e4",
+    "860871c0954f439080bf3c939260eab6b24d48591011559ec5a363ee03929ca0",
+    "bc38e55916b1613ba610fc6dbfbd516bdea61de23d444b6f5d5ae6e521e7eb68"
+  ],
+  "verified_source_paths_in_last_request": [
+    ".github/copilot-instructions.md",
+    "AGENTS.md"
+  ],
+  "tools_called": [
+    {
+      "name": "read_file",
+      "path": "AGENTS.md"
+    },
+    {
+      "name": "read_file",
+      "path": ".github/copilot-instructions.md"
+    }
+  ],
+  "completed_turns": [
+    {
+      "finish_reason": "tool_calls",
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 500,
+        "total_tokens": 522,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 500,
+        "prompt_ms": 139502.278,
+        "prompt_per_token_ms": 279.004556,
+        "prompt_per_second": 3.5841708620700805,
+        "predicted_n": 22,
+        "predicted_ms": 78192.447,
+        "predicted_per_token_ms": 3723.449857142857,
+        "predicted_per_second": 0.26856813932424956
+      },
+      "first_event_seconds": 139.59399999999732,
+      "first_final_seconds": null
+    },
+    {
+      "finish_reason": "tool_calls",
+      "usage": {
+        "completion_tokens": 25,
+        "prompt_tokens": 724,
+        "total_tokens": 749,
+        "prompt_tokens_details": {
+          "cached_tokens": 496
+        }
+      },
+      "timings": {
+        "cache_n": 496,
+        "prompt_n": 228,
+        "prompt_ms": 69419.976,
+        "prompt_per_token_ms": 304.4735789473684,
+        "prompt_per_second": 3.2843572288184024,
+        "predicted_n": 25,
+        "predicted_ms": 87613.191,
+        "predicted_per_token_ms": 3650.549625,
+        "predicted_per_second": 0.27393135355611004
+      },
+      "first_event_seconds": 287.3130000000019,
+      "first_final_seconds": null
+    }
+  ],
+  "source_grade": null
+}

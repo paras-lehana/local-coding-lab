@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-11",
+  "repo": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "revision": "28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+  "source": "https://huggingface.co/api/models/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/tree/28a7093cc25bc151cc2b284c5570f12ce343fdcf?expand=false",
+  "publisher_format_doc": "https://github.com/PrismML-Eng/Bonsai-demo/blob/main/MODEL-FORMATS.md",
+  "publisher_drafting_doc": "https://github.com/PrismML-Eng/Bonsai-demo/blob/main/SPECULATIVE.md",
+  "verification": "Publisher file metadata and LFS hashes only. No local weights, kernel validation or performance measurement in this refresh.",
+  "files": {
+    "PTQ1_0": {
+      "filename": "Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+      "bytes": 5993834848,
+      "sha256": "929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe"
+    },
+    "PTQ1_0-mtp": {
+      "filename": "Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf",
+      "bytes": 6232818944,
+      "sha256": "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431"
+    },
+    "PQ2_0": {
+      "filename": "Ternary-Bonsai-2.5-27B-PQ2_0.gguf",
+      "bytes": 7253354848,
+      "sha256": "103a11c94324029d8bae3f8152f30bba414730064cfb77438f8589db72e1aa85"
+    },
+    "PQ2_0-mtp": {
+      "filename": "Ternary-Bonsai-2.5-27B-PQ2_0-mtp.gguf",
+      "bytes": 7492338944,
+      "sha256": "ededc9fc0a8a6a8dd30914d107b2d2ce7674d789f1d05a1a481f240609aa6c23"
+    },
+    "Q2_0": {
+      "filename": "Ternary-Bonsai-2.5-27B-Q2_0.gguf",
+      "bytes": 7673194848,
+      "sha256": "84496171ca79d4d33fb45612a2afd8303ec494baf916281023b7dc9cb3b3b9fa"
+    },
+    "Q2_0-mtp": {
+      "filename": "Ternary-Bonsai-2.5-27B-Q2_0-mtp.gguf",
+      "bytes": 7912178944,
+      "sha256": "b0f83de8481c3200c529aef5fb495dbfedf2a4a3f017f7a3ea0a69c67be1d306"
+    }
+  },
+  "embedded_draft_weight_delta_bytes": 238984096,
+  "comparison_order": [
+    "Verify group-64 Q2_0, architecture transforms and exact literals under stock llama.cpp and Prism on the same no-MTP artifact.",
+    "In one compatible Prism build and device mode, compare plain PTQ1_0, PQ2_0 and Q2_0 at identical tiny cold and warm inputs, then at matched file/code workloads. Verify transforms and tensor packing before interpreting score changes as model differences.",
+    "Use one exact -mtp file for draft off, depth 1 and depth 3 with matched sampling and occupancy. Verify step flags in the selected runtime. Record accepted tokens, input time, final time, incremental memory and rubric agreement.",
+    "Review any draft, packing or recurrence regression using frozen Unicode, nonfinite TTL, tool error recovery and the real file workflow.",
+    "Train only after repeated failures across compatible verified runtime/packing arms and after identifying a usable training checkpoint and distinct held-out validation set."
+  ],
+  "current_interrupted_profile": "The previous PTQ1_0 GPU30, 4K CPU q8 middle-edit scope is still quarantined. This refresh admitted no new CUDA workload."
+}
