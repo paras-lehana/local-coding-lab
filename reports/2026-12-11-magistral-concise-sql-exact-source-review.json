@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-11",
+  "model": "Magistral Small 1.2 24B 2509 UD-IQ2_XXS",
+  "arm": "concise",
+  "task": "sql_islands",
+  "preflight_sha256": "87078ce04efaf244e823b8b15621be5b459e8b673f0676b7a465d7f2d33b64c3",
+  "artifact_sha256": "cc615e9c7b3b4328d102b4e17a71ebb99b221786274a6a93c0ba32438ae14c6f",
+  "profile": {
+    "context_tokens": 4096,
+    "total_output_tokens": 2048,
+    "deadline_seconds_per_task": 1200,
+    "reasoning_budget_tokens": 128,
+    "kv": "CPU f16",
+    "resident_ceiling_gib": 3.5,
+    "load_min_ram_free_gib": 7.625,
+    "load_min_commit_available_gib": 12,
+    "stop_min_ram_free_gib": 3
+  },
+  "command_sha256": "4793b1aca2e26775e6938ef4664e175724ea58e9ba16b1e826c219db9b3e6c64",
+  "wire_and_case_sha256": {
+    "case.json": "6550db6fe5652dcb0f6b5a193496afd4b0b6a7c33d3a7e29baa7567f7af91c8a",
+    "request.events.jsonl": "f7f97fd236ba102ec3d323869ed454fce2b9d4c809a2b7d6118573c0ca4003ed",
+    "request.json": "f682bd284702cc94a37e9e0f6ae4de438569c0b637a32e8e215772c05c8cc38e",
+    "response.json": "816198fb75b97104e2da69993aa3bbc823a925aeba1e42e5089af2d065c1b473"
+  },
+  "native_render": {
+    "template_sha256": "1eedd1cbfbadb70f011ad5a365b2ec1eb15e8b25f4c986728147a950a6f92e32",
+    "tokens": 119
+  },
+  "case": {
+    "task": "sql_islands",
+    "status": "complete",
+    "finish_reason": "stop",
+    "request_sha256": "f682bd284702cc94a37e9e0f6ae4de438569c0b637a32e8e215772c05c8cc38e",
+    "response_sha256": "816198fb75b97104e2da69993aa3bbc823a925aeba1e42e5089af2d065c1b473",
+    "usage": {
+      "completion_tokens": 140,
+      "prompt_tokens": 119,
+      "total_tokens": 259,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 119,
+      "prompt_ms": 27468.824,
+      "prompt_per_token_ms": 230.8304537815126,
+      "prompt_per_second": 4.332184006130004,
+      "predicted_n": 140,
+      "predicted_ms": 496666.213,
+      "predicted_per_token_ms": 3573.1382230215827,
+      "predicted_per_second": 0.27986602744809624
+    },
+    "wire": {
+      "wall_seconds": 524.2029999999941,
+      "finish_reason": "stop",
+      "first_event_seconds": 27.531000000002678,
+      "first_content_seconds": 27.531000000002678,
+      "error": null
+    },
+    "input_tokens": 119,
+    "worker_error": null,
+    "behavior_grade": null
+  },
+  "visible_characters": 555,
+  "reasoning_characters": 0,
+  "source_review": {
+    "source_only_pass": false,
+    "selection": {
+      "kind": "fence",
+      "index": 0
+    },
+    "visible_sha256": "d133518622bf9e73a854ca3774196bd5843b58e6bac976ffc8300711d96b6c70",
+    "source_sha256": "67d880650f32675f71ee454d589402a86636ce3547952389c7fd5cfea1f3cff2",
+    "findings": [
+      "The raw answer adds prose and a fenced block despite the query-only instruction.",
+      "The unchanged fence uses literal @@STEP markers and a QUALIFY clause.",
+      "The query never references the supplied bookings table or constructs merged intervals."
+    ]
+  },
+  "isolated_behavior_score": null,
+  "whole_job_closure_at_review": "still-running"
+}

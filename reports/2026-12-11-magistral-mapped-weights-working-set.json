@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-11",
+  "kind": "working-set snapshots of exact GGUF file-backed residency under active CPU inference",
+  "profile": "Magistral Small 1.2 UD-IQ2_XXS, concise, 4K CPU f16, 3.5 GiB resident ceiling",
+  "model_gguf_bytes": 6750906560,
+  "model_gguf_mapped_virtual_bytes": 6750908416,
+  "model_mapping_regions": 1,
+  "named_cache_reservation_mib": 640,
+  "named_cache_physical_residency_measured": false,
+  "owned_runtime_reverified": true,
+  "memory_contents_read": false,
+  "memory_contents_written": false,
+  "trim_performed": false,
+  "scope_input_sha256": "4793b1aca2e26775e6938ef4664e175724ea58e9ba16b1e826c219db9b3e6c64",
+  "page_sampler_sha256": "05590941abb0728eb975664e75cec378ad16b1efceefa65ca22edea29deec82b",
+  "control": {
+    "demand_zero_control": {
+      "demand_zero": {
+        "page_bytes": 4096,
+        "unique_virtual_pages_in_ranges": 512,
+        "resident_pages": 0,
+        "resident_page_bytes": 0
+      },
+      "half_touched": {
+        "page_bytes": 4096,
+        "unique_virtual_pages_in_ranges": 512,
+        "resident_pages": 256,
+        "resident_page_bytes": 1048576
+      },
+      "all_touched": {
+        "page_bytes": 4096,
+        "unique_virtual_pages_in_ranges": 512,
+        "resident_pages": 512,
+        "resident_page_bytes": 2097152
+      }
+    },
+    "matching_map_bytes": 2097152,
+    "touched_and_resident_bytes": 2097152,
+    "wrong_file_matches": 0
+  },
+  "samples": [
+    {
+      "sample_at_utc": "2026-12-11T16:58:06.670886+00:00",
+      "scan_wall_seconds": 0.29699999999138527,
+      "process_resident_before_bytes": 3757957120,
+      "process_resident_after_bytes": 3757752320,
+      "system_available_before_bytes": 6041620480,
+      "system_available_after_bytes": 6067814400,
+      "mapped_gguf_resident_bytes": 3590557696,
+      "snapshot_working_set_bytes": 3740016640
+    },
+    {
+      "sample_at_utc": "2026-12-11T16:58:10.043768+00:00",
+      "scan_wall_seconds": 0.375,
+      "process_resident_before_bytes": 3758112768,
+      "process_resident_after_bytes": 3757760512,
+      "system_available_before_bytes": 6015451136,
+      "system_available_after_bytes": 6027931648,
+      "mapped_gguf_resident_bytes": 3589038080,
+      "snapshot_working_set_bytes": 3754262528
+    },
+    {
+      "sample_at_utc": "2026-12-11T16:58:13.309192+00:00",
+      "scan_wall_seconds": 0.26600000000325963,
+      "process_resident_before_bytes": 3757719552,
+      "process_resident_after_bytes": 3758002176,
+      "system_available_before_bytes": 6089125888,
+      "system_available_after_bytes": 6097707008,
+      "mapped_gguf_resident_bytes": 3541729280,
+      "snapshot_working_set_bytes": 3733200896
+    }
+  ],
+  "interpretation": "Windows working-set snapshots count the page entries overlapping the exact mapped weight file. No process memory contents are read. Other resident pages also include compute buffers, libraries and potential KV pages.",
+  "case": "Python TTL/LRU in progress",
+  "case_input_tokens": 175,
+  "case_render_receipt_sha256": "62c593f6d68cebf2cf2936344e3b36be1173c874df449e6bc59f1ff64eb53559",
+  "private_sampler_sha256": "3c98f6316fc68157520e2868f3a18574e29e86c8d61cfc66624e4efd6a6b2002",
+  "original_samples_sha256": "777cd304fece2b45bf77cd2427e2eec777ff5194ca684f0ac95e1a61491e3d67",
+  "derived_bounds": {
+    "gguf_weight_gib": [
+      3.298492431640625,
+      3.3439674377441406
+    ],
+    "all_other_working_set_mib": [
+      142.53515625,
+      182.6015625
+    ],
+    "gguf_share_percent": [
+      94.87111405643464,
+      96.0037893307341
+    ]
+  },
+  "rejected_method_observations": [
+    "The chunked QueryWorkingSetEx scan failed the comparison against bracketing whole-process residency during active inference.",
+    "One full-snapshot attempt also failed the bracketing invariant and was excluded. The retained three full snapshots each passed it."
+  ],
+  "api_references": [
+    "https://learn.microsoft.com/en-us/windows/win32/api/psapi/nf-psapi-queryworkingset",
+    "https://learn.microsoft.com/en-us/windows/win32/api/psapi/ns-psapi-psapi_working_set_block",
+    "https://learn.microsoft.com/en-us/windows/win32/api/psapi/nf-psapi-getmappedfilenamew"
+  ],
+  "matched_follow_up": {
+    "status": "serial-observer-registered",
+    "worker_sha256": "625fa09a6945b694a10946df568385734b1dc9a06b7b8709c7b5a14b068c60aa",
+    "profile": {
+      "native_args_sha256": "d387d421ee87d7a9c20d79f1e69728cdc6611dce3e16ab6713be4182830787c9",
+      "memory_floors": {
+        "load_min_ram_free_gib": 8.625,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "source_report_sha256": "782fdb77193dd99929ce949bdd4d0ddc2dce71dc0f6115edc8e464659a91d64c",
+      "artifact_sha256": "cc615e9c7b3b4328d102b4e17a71ebb99b221786274a6a93c0ba32438ae14c6f",
+      "resident_ceiling_gib": 4.5,
+      "system_message": "Follow the user's exact output format.",
+      "original_sql_request_sha256": "f682bd284702cc94a37e9e0f6ae4de438569c0b637a32e8e215772c05c8cc38e",
+      "original_sql_response_sha256": "816198fb75b97104e2da69993aa3bbc823a925aeba1e42e5089af2d065c1b473",
+      "original_sql_report_sha256": "5c362f76a7e53250287319b413a42f210748377cd491f5cf2c11cefc53c94012",
+      "original_native_render": {
+        "template_sha256": "1eedd1cbfbadb70f011ad5a365b2ec1eb15e8b25f4c986728147a950a6f92e32",
+        "tokens": 119
+      }
+    },
+    "same_request_and_4k_f16_required": true,
+    "changes": "Raise the process resident ceiling from 3.5 to 4.5 GiB with the same 4.125 GiB host margin. Keep the 3 GiB stop floor.",
+    "outcome": null,
+    "comparison": "Compare runtime and unchanged final text or preserve the exact interruption."
+  }
+}
