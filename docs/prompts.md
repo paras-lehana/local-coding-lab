@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · admit the next installed model and record the greeting cutoff.** Ran the exact DeepSeek R1 Distill Qwen 32B IQ2_XXS CPU profile after the compiler closed. The greeting spent the full limit in reasoning. The Hindi case started. Verified the launch pin for a separate short reasoning-cap arm. [Native snapshot](../reports/2026-12-11-r1-distill32-native-greeting-deadline-snapshot.json)
+
 **11 December · continue the December engine trials and next-model queue.** Completed 14 independent Tandem CUDA objects after the full compiler queue hit the available-RAM guard. Verified the exact replay transport and required stream completion independently of token reuse. [Build and transport evidence](../reports/2026-12-11-tandem-targeted-cuda-and-wire-collector.json)
 
 **11 December · continue the paired engine experiment with a frozen replay.** Prepared identical cold/repeat inputs and a verified edit in a real fixture file for each seed. Measured the occupied slot offline, preserving live discovery and editor cases as independent tests. The guarded Tandem compile closed cleanly with 271 actions left. [Pair preparation and build closure](../reports/2026-12-11-tandem-paired-wire-budget-and-fork-stop.json)

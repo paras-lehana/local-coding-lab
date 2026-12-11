@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · run the installed DeepSeek profile.** The CPU-only scope passed admission with 8.93 GiB available. Its stock greeting provided 131 reasoning chunks, then reached the 600-second limit with no visible answer. Hindi started on the same exact model. A separate 32-token reasoning-cap condition passed the launch preflight and awaits the current scope's closure. [Native snapshot](../reports/2026-12-11-r1-distill32-native-greeting-deadline-snapshot.json)
+
 **11 December · resume Tandem with independent CUDA targets.** The first full restart stopped at about 2.44 GiB available RAM before retaining an action. A separate serial Job completed all 14 selected kernel objects using the same Ninja rule definitions, so 257 actions remain. The exact-body replay worker passed control tests for byte preservation, a missing stream terminator and inconsistent cache counters. [Compiler and collection evidence](../reports/2026-12-11-tandem-targeted-cuda-and-wire-collector.json)
 
 **11 December · freeze matched stock and Tandem cache inputs.** The three seed runs use the same six exact file returns, a byte-identical repeat and a one-byte edit in the current retry rule. Native sizing found 2,125 input tokens and a 1,254-token shared prefix on all three edits. The fork stopped cleanly on available RAM and retained 72 build actions, leaving 271. [Request pins and fork closure](../reports/2026-12-11-tandem-paired-wire-budget-and-fork-stop.json)

@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-11",
+  "observed_utc": "2026-12-11T11:46:50.547565+00:00",
+  "workload": "DeepSeek-R1-Distill-Qwen-32B IQ2_XXS exact stock literals",
+  "scope_status_at_capture": "native Job live, Hindi case started, no closed attempt count",
+  "profile": {
+    "cpu_only": true,
+    "context_tokens": 2048,
+    "working_set_limit_gib": 2.0,
+    "load_free_floor_gib": 6.125,
+    "stop_free_floor_gib": 3.0,
+    "stock_reasoning_budget": null,
+    "answer_token_limit": 192,
+    "case_wall_seconds": 600
+  },
+  "admission_available_gib": 8.9314,
+  "samples_with_process_memory": 506,
+  "measured_ranges_gib": {
+    "ram_free_gib": [
+      6.0026,
+      8.9303
+    ],
+    "process_working_set_gib": [
+      0.0019,
+      2.0
+    ],
+    "process_private_gib": [
+      0.0004,
+      0.7343
+    ],
+    "commit_available_gib": [
+      24.5451,
+      26.1117
+    ]
+  },
+  "greeting": {
+    "elapsed_budget_seconds": 600,
+    "rendered_input_tokens": 10,
+    "last_stream_event_seconds": 595.281,
+    "reasoning_chunks": 131,
+    "first_stream_event_seconds": 7.031,
+    "first_visible_seconds": null,
+    "visible_response": false,
+    "response_file": false,
+    "score": null,
+    "request_sha256": "77f89afb1b326240b1a399f8d38174be1f430d0a6f0bace735d485840814c057",
+    "raw_stream_sha256": "83e7cd97c77388bb9adaf7ae30a335e421a5905867d0f7d0c176c80b4fe994ba"
+  },
+  "follow_up": {
+    "same_native_args_sha256": "93a59451ef13f52df681e939ed0878d50e6811003c3c3f6e2ff27a772cd4f011",
+    "only_requested_change": "reasoning_budget_tokens = 32",
+    "status": "prepared and command preflight passed; waits for native postflight and fresh admission"
+  },
+  "evidence_sha256": {
+    "admission": "341b3c6cc555823b4e9fe3e4e66a6f0365fb7a3b4af4e817dcc4aba501fa3856",
+    "verified_listener": "d7b9d1af6b048cb1c20f40c1e3be321483bf3f776b3876976de68031df841973",
+    "command": "994856053c2d666a1f42523f0c61f6430d5c8d3c43a37829377f67085aa4155b",
+    "observer_samples": "9c374f694e755ffe1016804a60709246f091e83e409f7286b07117d990926627",
+    "second_request": "0778890504518f6eedc750ec59660818a3287c4804de98d3f98d2dcea45df48b"
+  }
+}
