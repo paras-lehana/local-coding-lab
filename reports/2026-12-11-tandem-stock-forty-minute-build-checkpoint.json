@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-11",
+  "scope": "Stock Windows CUDA SM86 builds preserved across the 40-minute bounded compiler job",
+  "baseline_witness_sha256": "c282e24331473cb555c1690c5bafdcc158d07a14b1769db7a0a23cf6965ccb64",
+  "stock_compiler_definition_sha256": {
+    "build.ninja": "bd298799a1320e6b3db8ce10eee6a54bff8b50d5f294d622aa12cdd4bd767cb7",
+    "compile_commands.json": "a1fbf9a2e4fe347b1bf87edae3e1df4d25817a572cce543ac95ae21e309d771f",
+    "CMakeCache.txt": "06f66f749b18c6b5c94e56f89e8c281e3a4f7cd2cdb1acaaad21780613508b9d"
+  },
+  "entered_with_276_steps": true,
+  "verified_new_object_files": 79,
+  "original_build_steps": 341,
+  "completed_from_original_build_plan": 144,
+  "remaining_dry_run_steps": 197,
+  "first_new_object": "ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/mean.cu.obj",
+  "last_preserved_object": "ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/template-instances/fattn-tile-instance-f16-f16-dkq112-dv112.cu.obj",
+  "compile_group_wall_seconds": {
+    "core-cuda": {
+      "completed": 39,
+      "median_seconds": 7.386
+    },
+    "mmq": {
+      "completed": 22,
+      "median_seconds": 59.63
+    },
+    "mmf": {
+      "completed": 16,
+      "median_seconds": 14.63
+    },
+    "fattn-vec": {
+      "completed": 1,
+      "median_seconds": 17.575
+    },
+    "fattn-tile": {
+      "completed": 1,
+      "median_seconds": 30.309
+    }
+  },
+  "deadline_seconds": 2400,
+  "job_status": "deadline",
+  "job_cleanly_emptied": true,
+  "resource_samples": 2275,
+  "observed_minimum_available_ram_bytes": 2930352128,
+  "observed_minimum_disk_free_bytes": 7014842368,
+  "observed_minimum_commit_headroom_bytes": 21718384640,
+  "active_ram_floor_bytes": 2684354560,
+  "disk_floor_bytes": 5368709120,
+  "ninja_before_sha256": "bfe7a6ad7aeedb6ae23c81983142a3fa288189420179a757d567b86b4b91d645",
+  "ninja_after_sha256": "54e99340ec91c368e36da38b0df4e416ef19948b7e5275d02e69dafc19ee2024",
+  "job_receipt_sha256": "ff7317ff6c70877920fe2b383de03c63996b3bf6a7b3fd84a0cee5bb8229be75",
+  "result_sha256": "dfbdea662e84cd198d7679236d0d51011cdaef7d64b4862b1db6af69c49f6ee0",
+  "resource_trace_sha256": "6484db912c5c020ade67eb7cd8499287cfc291adaf422f28dcfaab6da01e294c",
+  "compiler_log_sha256": "4d35bcaeae2037a78ad8403dfbed84113eb03bc2c591afebc6f88b59484f759e",
+  "gpu_visible": false,
+  "model_loaded": false,
+  "server_built": false
+}
