@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-11",
+  "model": "K2 Horizon MoVA 36B-A4B IQ2_XXS",
+  "effort": "low",
+  "scope": "Closed frozen file workflow",
+  "context_slot_tokens": 4096,
+  "cpu_f16_kv_mib": 768,
+  "native_reasoning_budget_tokens": 128,
+  "native_reasoning_budget_activations_observed": 5,
+  "command_sha256": "09a9a7bc42ecfd351fa00ff74aa9fad5d46006644d1f29b8ce850aa3ad62e82a",
+  "freeze_sha256": "62ad3d21372a2ad6508cba76f8a7399e89842e92faa3b20f92ed463477036eb8",
+  "verified_sources_in_latest_request": [
+    ".claude/CLAUDE.md",
+    ".github/copilot-instructions.md",
+    "AGENTS.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md",
+    "docs/policies/runtime.md"
+  ],
+  "last_request_sha256": "0f23e48587c51132e35a7ca381e8bec1842dbac0879a00561d0cb7f94f2a9531",
+  "completed_tool_turns": [
+    "tool_calls",
+    "tool_calls",
+    "tool_calls",
+    "tool_calls",
+    "stop"
+  ],
+  "requests_observed": 5,
+  "available_ram_gib_min_sampled": 4.955879211425781,
+  "resident_gib_peak_sampled": 3.500019073486328,
+  "source_grade": null,
+  "native_receipt_sha256": "196e8f96bc2344ba38e67b93f9a673c8a00140d9f2cdf19e473351ce2f730544",
+  "workflow_seconds": 527.0630000000019,
+  "workflow_status": "empty",
+  "requests_sha256": [
+    "b64fdba69eee1a8416953217c47bb9c3cd3a86e27917e0f87352d6a57c3a58e2",
+    "8efe0f2ef10c94e3f62417af115b3c9e80a4fd23b85ef00ee1fc3b6f234b009c",
+    "eb982851422b8f60e30ce35ee4e22336c708397bc973994758e8c6d21164515d",
+    "f169887181f591a3381e3a5567e77e2c7a8eb89b2f016427778dc146b5c15805",
+    "0f23e48587c51132e35a7ca381e8bec1842dbac0879a00561d0cb7f94f2a9531"
+  ],
+  "streams": [
+    {
+      "sha256": "356e18720732f687df09011cbb1310660c199b292471752422a35df73622b015",
+      "visible_characters": 0,
+      "last_event_seconds": 88.45300000000134
+    },
+    {
+      "sha256": "911091789b5f4638c2d4dea2909d3303d8472f3176f62767d3ad391980cc6e3a",
+      "visible_characters": 0,
+      "last_event_seconds": 142.59300000000076
+    },
+    {
+      "sha256": "a76764fe5533631d2267d1be3794634ecf77c1ddbe98c969bcfdabee94f5de47",
+      "visible_characters": 0,
+      "last_event_seconds": 219.57800000000134
+    },
+    {
+      "sha256": "6aabcf7c85f90e8248aee35b8c49cb8ed05d42262a6b0cc555efe857054f89cc",
+      "visible_characters": 0,
+      "last_event_seconds": 377.5460000000021
+    },
+    {
+      "sha256": "01bffcad811bb7ef0e0eef7919b65dd37418abc4ecababfdfcd124948fdfa11a",
+      "visible_characters": 0,
+      "last_event_seconds": 526.6399999999994
+    }
+  ]
+}

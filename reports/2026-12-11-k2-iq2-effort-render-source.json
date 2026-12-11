@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-11",
+  "scope": "Source trace and installed GGUF template inventory. No additional request or inference dispatched.",
+  "llama_cpp_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "unchanged_source_preimages": {
+    "common/arg.cpp": "288c28c729fb2ebe0c103778a32affa3ad39863af7b030cfb34d1b3c94841773",
+    "tools/server/server-common.cpp": "120dd1e035a40851a1c045b512b7f0627539e5bc74319cb2dc362328778f1dc0",
+    "tools/server/server-context.cpp": "01392468926e7975e2cbc7fc484918e797de715d279b0b8ce7cbf7a35ecd9459",
+    "tools/server/server.cpp": "43202df5ce75e08e1f2b8166b4f3a269d6348a1c60a4b6dddc700e28c352d6c9"
+  },
+  "model_artifact_sha256_from_verified_transfer": "fbb995491ce8b999d644f53ec47cfee931e9e4f40f2e09c5f59af1223ee9e397",
+  "embedded_template_sha256": "a892cd0b0195599f283a8c706787520d9a6747640efb2f4dec4144b0abb62590",
+  "native_template_marker_by_effort": {
+    "high": "<ifm|think>",
+    "medium": "<ifm|think_fast>",
+    "low": "<ifm|think_faster>"
+  },
+  "request_without_effort_uses_command_default": true,
+  "per_request_template_effort_overrides_command_default": true,
+  "observed_low_file_request_sha256": "f169887181f591a3381e3a5567e77e2c7a8eb89b2f016427778dc146b5c15805",
+  "observed_low_file_request_overrides_effort": false
+}
