@@ -5890,3 +5890,5 @@ nativeON outputs and actual VS Code coding remain pending. No permission questio
 2026-12-11 21:42 IST continuation. Closed the exact DeepSeek cap0-cue coding Job and verified native, case and passive-memory receipts. TypeScript reached the cutoff with 1198 visible characters. During the idle interval, trimming 2 waiting lab processes lowered their summed working sets by 94.4 MiB. Windows available RAM moved by 1.7 MiB.
 
 2026-12-11 21:52 IST continuation. Replaced ambiguous checklist defaults with 23 pinned status rows on eight models. Added exact verification of axis-level reports while retaining 55 native replies and zero closed checklists. Earlier offline renderer and kernel results remained separate from native replies.
+
+2026-12-11 21:59 IST continuation. Adopted the three existing DeepSeek zero-cue frozen-code cases, preserved every previous seal, and verified the new paged exports. SQLite delivery and format failure remain separate from the pending isolated grade. Python and TypeScript deadlines remain unscored.

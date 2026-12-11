@@ -1,5 +1,7 @@
 # Experiment coverage index
 
+**11 December · seal DeepSeek's three zero-cue code attempts.** The canonical ledger now contains **1,493 attempts across 1,638 configurations**. All **1,490** earlier seals match. SQLite delivered a final with a measured source-format failure and still awaits its isolated score. The Python and TypeScript rows preserve exact input, stream timing and deadlines without assigning behavior scores. [Paged tables](../reports/2026-12-11-experiment-tables-r1-distill32-cap0-code-v1/index.md) · [Adoption receipt](../reports/2026-12-11-r1-cap0-frozen-code-canonical-adoption.json)
+
 **11 December · adopt DeepSeek's six file replays.** The canonical ledger now has **1,490 attempts**, **1,635 configurations** and **357 columns**. All **1,484** prior seals match. The new rows preserve two inline and four archived deadlines without assigning correctness scores. [Paged tables](../reports/2026-12-11-experiment-tables-r1-distill32-file-replays-v1/index.md) · [Adoption and artifact hashes](../reports/2026-12-11-r1-distill32-file-replays-canonical-adoption.json)
 
 **11 December · validate six DeepSeek file rows.** The staged set includes two matched inline residency settings and four archived template and KV settings. All **1,484** prior seals reconcile with the read-only append. [Verified rows and input hashes](../reports/2026-12-11-r1-distill32-inline-and-archive-ledger-preflight.json)
