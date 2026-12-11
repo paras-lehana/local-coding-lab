@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-11",
+  "scope": "Passive memory-page lists at the closed dense Qwen coding job and verified one-artifact K2 handoff.",
+  "closed_coding_sha256": "1debda61f6cc2ccc4df57b05df00d01a7cad6c612e7e602c1ddfb9860c3a9cfa",
+  "perf_os_private_sample_sha256": "00a030caef0cb6b2525a49d338b7fbb0f0cff059a9e00af192cc1d494c6a3ab0",
+  "sample_interval_seconds": 5.436999999998079,
+  "before": {
+    "standby_bytes": 5238231040,
+    "AvailableBytes": 5254422528,
+    "FreeAndZeroPageListBytes": 16138240,
+    "StandbyCacheCoreBytes": 29921280,
+    "StandbyCacheNormalPriorityBytes": 5136941056,
+    "StandbyCacheReserveBytes": 71368704,
+    "ModifiedPageListBytes": 32169984,
+    "CommitLimit": 100650459136,
+    "CommittedBytes": 70224662528
+  },
+  "after": {
+    "standby_bytes": 9243389952,
+    "AvailableBytes": 9632370688,
+    "FreeAndZeroPageListBytes": 388980736,
+    "StandbyCacheCoreBytes": 29921280,
+    "StandbyCacheNormalPriorityBytes": 9205313536,
+    "StandbyCacheReserveBytes": 8155136,
+    "ModifiedPageListBytes": 1658880,
+    "CommitLimit": 100650459136,
+    "CommittedBytes": 68954968064
+  },
+  "available_ram_change_bytes": 4377948160,
+  "standby_plus_free_less_available_bytes": {
+    "before": -53248,
+    "after": 0
+  },
+  "memory_intervention": false,
+  "k2_rotation_closed": {
+    "rotation_receipt_sha256": "9bb21afcf0aa7d6d0c41197573c0c5b5756a0149ad68caa866d6b9f691664216",
+    "artifact_sha256": "a814fb65a1600c17db566cfc8496cadcb5be0883a58b33d289a9e3eefc157c14",
+    "restore_prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+    "retired_inactive_file": "qwen3-14b-iq3_xxs-bd080f7/Qwen_Qwen3-14B-IQ3_XXS.gguf",
+    "before_e_free_bytes": 5896712192,
+    "e_free_after_bytes": 11839377408,
+    "k2_admission_required_bytes": 11127407808
+  },
+  "k2_phase_at_review": "staging-pinned-k2",
+  "limits": "PerfOS measures all Windows memory. The first trace before process exit precedes the kernel reclaim and may have small counter sample skew. Existing available memory includes standby.",
+  "in_progress_transfer": {
+    "first_observed_bytes": 1086324736,
+    "last_observed_bytes": 1233125376,
+    "expected_file_bytes": 5758698688,
+    "sample_gap_seconds": 14.000850439071655,
+    "transfer_closed_and_hash_verified": false,
+    "pinned_model_file_sha256": "2d952179ee86f720c449c7c7c1266d7e795e1cc2e76fd8071f26f111915f1025"
+  }
+}

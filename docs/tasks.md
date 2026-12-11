@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · close dense Qwen coding and start K2 transfer.** Verified the incomplete 1,410-character Python stream and the original SQLite completion. The passive page-list samples saw **4.89→8.97 GiB** available across the clean exit. Most pre-exit available memory was already reclaimable standby. K2 admitted and began its transfer after exact-file Qwen3-14B rotation. [Closed coding receipt](../reports/2026-12-11-qwen32-iq2-coding-ws4-closed.json) · [Memory and handoff](../reports/2026-12-11-qwen32-coding-page-lists-and-k2-handoff.json)
+
 **11 December · test the K2 Q1 routed operation in the shipped CPU backend.** Matched the bounded Q1 GGUF directory to the queued transfer and checked that all 180 routed projections use Q1_0. The exact Haswell DLL computed a tiny two-expert operation with maximum relative error 0.0061%. No model was loaded. [Native operation result](../reports/2026-12-11-k2-q1-native-routed-operation-preflight.json)
 
 **11 December · queue the matched dense Qwen 5 GiB coding replay.** Compared its complete command and case contracts to the 4 GiB baseline, then registered a serial worker behind the isolated grader. Only the resident ceiling and its corresponding **9.125 GiB** RAM entry floor change. The 5.5 GiB file scope remains a separate pending condition. A passive observer is bound to the exact current coding process to measure the transfer of RAM headroom to K2. [5 GiB reproduction preflight](../reports/2026-12-11-qwen32-ws5-exact-coding-replay-preflight.json)

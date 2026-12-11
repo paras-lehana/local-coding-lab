@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-11",
+  "scope": "Exact coding-cohort closure and passive RAM handoff on the 4 GiB CPU profile.",
+  "model": "Qwen3-32B IQ2_XXS",
+  "closed_native_receipt_sha256": "2a4a4641f1710a489a6009470a23181c1f55011fa369311d8865c88615dffe47",
+  "result_sha256": "916bdb21fa9e241be27347579f0ed401b82787a2764541694f8e315e89e0bd11",
+  "command_sha256": "3f178440de71f1012ddb41abc8723685e31192a4673708c0d33055fe302de601",
+  "sql_review_receipt_sha256": "6b9ced2f314ae694e170f100698aa753331830ae2b383c00f33c3fa377541740",
+  "python_ttl": {
+    "native_case_status": "incomplete",
+    "worker_error": "whole_prompt_deadline",
+    "request_sha256": "6794da187c2e3c026792dfbb0c30a5c334cd1536a7c3fe5015de4cc9995af659",
+    "response_sha256": null,
+    "raw_stream_sha256": "cbc7a1e5c827725be4c0d5253e91e26bfb9ef5921bef4e0abbf3d1833ea77a6a",
+    "visible_reply_sha256": "98de146afce4cee194dd4b4bdd1bf223e09c80c542f675596c5075d928f6d6ed",
+    "visible_characters": 1410,
+    "finish_reasons_observed": [],
+    "first_visible_seconds": 52.26600000000326,
+    "last_stream_event_seconds": 1199.7030000000013,
+    "actual_native_usage": null,
+    "native_timing": null,
+    "isolated_score": null
+  },
+  "passive_exit": {
+    "receipt_sha256": "735de9b9c5665e14ff6ebc507086e4e6dc4f70669bdd63462f4cd93f4753336f",
+    "available_ram_before_bytes": 8692092928,
+    "available_ram_after_bytes": 9818288128,
+    "first_delta_available_bytes": 1126195200,
+    "sample_gap_seconds": 1.5,
+    "intervention": false
+  }
+}

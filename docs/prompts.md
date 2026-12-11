@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · continue to the K2 transfer after dense Qwen.** Validated the original code streams and both native closure hashes. Compared PerfOS standby plus free pages against the Windows available-RAM counter. Verified the one-file rotation receipt and observed the active K2 transfer. [Transition evidence](../reports/2026-12-11-qwen32-coding-page-lists-and-k2-handoff.json)
+
 **11 December · verify the CPU operation used by the incoming K2 model.** Executed one small synthetic routed matrix multiply with the pinned runtime DLLs, then matched Q1_0 type IDs in the exact attention-value and feed-forward tensor headers. The result checks the operation and leaves the full checkpoint load and coding tests open. [K2 operation evidence](../reports/2026-12-11-k2-q1-native-routed-operation-preflight.json)
 
 **11 December · set up a controlled increase in resident RAM.** Rechecked the active Python stream and exact K2/editor/grade process handles. Verified a 5 GiB replay with identical command, frozen cases and stop floors, adding only 1 GiB to the working-set ceiling and admission. Registered the new worker after the grader and added read-only sampling of the active coding process's exit. [Comparison preflight](../reports/2026-12-11-qwen32-ws5-exact-coding-replay-preflight.json)
