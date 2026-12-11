@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · verify the native handoff through process exit.** Reconciled the three exact Mistral cases and owned cleanup receipt. Compared the last full-residency RAM sample to the first post-exit sample. Verified the GPT‑OSS admission and exact model retirement receipts, and observed bytes in its growing partial. [Native and RAM report](../reports/2026-12-12-mistral-frozen-code-closeout-and-passive-ram.json) · [Transfer and pins](../reports/2026-12-12-gpt-oss20b-exact-rotation-and-transfer-start.json)
+
 **12 December · check whether Mistral's slow TypeScript window is reading the weight volume.** Verified the owned process and exact request before and after sampling. Used independent elapsed counters for the native process, Windows memory manager and E: disk volume. Recorded no disk reads in the window and preserved the model's active request. [Window evidence](../reports/2026-12-12-mistral-typescript-live-paging-window.json)
 
 **12 December · sample the exact Mistral TypeScript process and its next handoff.** Verified file mapping, bounded page-query controls and the original native request. Captured the separate Windows standby counters. Checked physical allocation for each eligible GPT‑OSS/Bolt donor and the projected effect on the Flint follow-up. Assembled the matched larger Mistral profile with its original request and command hashes. [Measurements and exact settings](../reports/2026-12-12-mistral-typescript-residency-and-gpt-bolt-headroom.json)

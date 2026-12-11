@@ -1,5 +1,7 @@
 # Magistral Small 1.2 24B 2509 · UD-IQ2_XXS
 
+**12 December · rotate the exact compact file.** After the GPT‑OSS pre-transfer RAM check, the serial controller verified Magistral's full local checksum, deployment references and pinned restore endpoint before retiring the one IQ2 file. Its remaining native grounding, coding, effort and editor tests require a verified restore. [Exact rotation and restore pin](../../../reports/2026-12-12-gpt-oss20b-exact-rotation-and-transfer-start.json)
+
 **11 December · isolate both earlier SQLite answers.** The unchanged DeepSeek zero-cue and Magistral concise submissions each ran all 20 frozen checks and passed **0/20**. Each failed the original query-only format. After these grades the verified preview cleanup removed **1,122 exact duplicate pages**, with **345.6 MiB** more physical space on E:. No model weights were removed. [Evidence](../../../reports/2026-12-11-deepseek-r1-magistral-frozen-sql-isolated-0-of-20.json)
 
 **11 December · close both Magistral arms and verify the restored Flint handoff.** The explicit-thinking SQLite request stopped at **632.02 s** of recorded events with **247** visible characters and no grade. Available RAM rose **2.81 GiB** in the first passive sample. The original Flint waiter rejected a clean collector-disposition. A fresh attempt accepted both verified closures but observed only **7.11 GiB** against **7.625 GiB** required. [Exact paired scope and restored admission](../../../reports/2026-12-11-magistral-thinking-ram-stop-flint-handoff-recovered.json)

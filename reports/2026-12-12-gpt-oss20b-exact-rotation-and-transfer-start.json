@@ -1,0 +1,78 @@
+{
+  "schema": "local-coding-lab-gpt-oss20b-exact-rotation-handoff-v1",
+  "review_date": "2026-12-12",
+  "previous_mistral_report": "reports/2026-12-12-mistral-frozen-code-closeout-and-passive-ram.json",
+  "previous_mistral_report_sha256": "28d03d7a6562298ece2a0f232b7c00f86a070df6a8394a738eac63cdbb65a0f2",
+  "target": {
+    "filename": "gpt-oss-20b-MXFP4.gguf",
+    "bytes": 12109566624,
+    "url": "https://huggingface.co/ggml-org/gpt-oss-20b-GGUF/resolve/41e8a94d15d62070b36cf4553a0250717ecf46b8/gpt-oss-20b-MXFP4.gguf",
+    "revision": "41e8a94d15d62070b36cf4553a0250717ecf46b8",
+    "sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901"
+  },
+  "transfer_required_bytes": 25531339424,
+  "retired_exact_files": [
+    {
+      "name": "mistral-small32-iq2",
+      "artifact": {
+        "filename": "Mistral-Small-3.2-24B-Instruct-2506-UD-IQ2_XXS.gguf",
+        "bytes": 6750916128,
+        "sha256": "b1bbe74d0b4c094c1b38bb6625415e4574f098119c10ba12c134a67574a17b2c",
+        "url": "https://huggingface.co/unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF/resolve/b750ec2299225e492f1bd27cab88a0a595fa848f/Mistral-Small-3.2-24B-Instruct-2506-UD-IQ2_XXS.gguf",
+        "revision": "b750ec2299225e492f1bd27cab88a0a595fa848f"
+      },
+      "allocated_bytes": 6750916128,
+      "relative_path": "mistral-small32-iq2-b750ec2/Mistral-Small-3.2-24B-Instruct-2506-UD-IQ2_XXS.gguf",
+      "restore_prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+      "prior_result_open_work": "Frozen coding, vision, context and editor",
+      "free_after": 21186711552,
+      "full_hash_verified": true,
+      "private_retirement_receipt_sha256": "ead485d7977fc9b6d9e532c95339a70024b329cbc3dc7c56f2c7f394fb60909f"
+    },
+    {
+      "name": "magistral-small12-iq2",
+      "artifact": {
+        "filename": "Magistral-Small-2509-UD-IQ2_XXS.gguf",
+        "bytes": 6750906560,
+        "sha256": "cc615e9c7b3b4328d102b4e17a71ebb99b221786274a6a93c0ba32438ae14c6f",
+        "url": "https://huggingface.co/unsloth/Magistral-Small-2509-GGUF/resolve/77fe877ee8e44eadf97235a1ad77471678eed310/Magistral-Small-2509-UD-IQ2_XXS.gguf",
+        "revision": "77fe877ee8e44eadf97235a1ad77471678eed310"
+      },
+      "allocated_bytes": 6750906560,
+      "relative_path": "magistral-small12-iq2-77fe877/Magistral-Small-2509-UD-IQ2_XXS.gguf",
+      "restore_prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+      "prior_result_open_work": "Native files, coding, other efforts and editor",
+      "free_after": 27937615872,
+      "full_hash_verified": true,
+      "private_retirement_receipt_sha256": "ffb82eb17bbd77b7e17e27b59cf88af0b4b296ea6b0634236b328a5604e4e258"
+    }
+  ],
+  "pagefile_volumes": [
+    "C:"
+  ],
+  "available_disk_bytes_before_rotation": 14435799040,
+  "available_disk_bytes_after_rotation": 27937607680,
+  "retired_at_verified_idle": true,
+  "deployment_references_checked": true,
+  "gpt_memory_entry": {
+    "available_ram_gib": [
+      7.751350402832031,
+      7.688312530517578
+    ],
+    "available_commit_gib": [
+      24.952438354492188,
+      24.869510650634766
+    ],
+    "receipt_sha256": "db09ae47ab5d53f4f391c7b3fda22fb874a1ad4326d98ed1809d8e40468e9dcb"
+  },
+  "partial_transfer": {
+    "file_bytes_observed": 817889280,
+    "volume_available_bytes": 27109441536,
+    "remaining_bytes": 11291677344,
+    "reserve_bytes": 13421772800,
+    "native_reply_received": false,
+    "full_sha256_at_this_checkpoint": false
+  },
+  "preflight": "reports/2026-12-12-mistral-coding-and-gpt-oss-storage-handoff-preflight.json",
+  "target_restore_witness_receipt_sha256": "62059cea33028418d01cd677f01d84e889dc9c56a08a75fbd2f29bc2874e4bcb"
+}
