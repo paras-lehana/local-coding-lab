@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · measure context and KV choices with exact tokenizer metadata.** Reproduced two Qwen3 native token vectors and both Coder native literal transcripts. R1's full tool history and changed-file test require 4K with the fixed answer budget. A separate exact six-file supplied-source control fits 2K. [Budget](../reports/2026-12-11-dense32-context-token-budget.json) · [Input routes and KV payload](../reports/2026-12-11-dense32-context-assembly-controls.json)
+
 **11 December · replay the archived six-file calls and a changed-file turn.** Found and corrected missing output-group closers in the first R1 prototype. Verified six exact call argument objects and six returned bodies with the new template, a fresh override, and the pinned server's template-file argument. R1 weights await native admission. [Wire replay](../reports/2026-12-11-r1-coder32-archived-six-file-wire-preflight.json) · [Follow-up](../reports/2026-12-11-r1-archived-fresh-rule-and-calls.json)
 
 **11 December · close the ledger gap and test the installed templates.** Adopted all ten dense 32B outcomes with earlier attempts preserved. Native metadata-only rendering showed that stock R1 loses the registered reader, prior system message and tool-call history. The separate prototype restores the synthetic framing. The first live R1 trial remains pending. [Sealed import](../reports/2026-12-11-coder-m34-r1-ledger-adoption.json) · [Template control](../reports/2026-12-11-r1-template-adapter-native-framing-control.json)

@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · continue the dense model checklist with exact context budgeting.** Calibrated an offline tokenizer against archived native results, measured the full R1 prompt and two alternate delivery routes, and set the matched tool workload to 4K. Live model responses remain pending on the RAM gate. [Token evidence](../reports/2026-12-11-dense32-context-token-budget.json)
+
 **11 December · continue the benchmark with exact archived request evidence.** Replayed seven real request bodies through the stock and revised templates, including six consecutive reader calls. The revised prototype passes balanced framing and the changed-file control. Native answers remain pending. [Current wire evidence](../reports/2026-12-11-r1-coder32-archived-six-file-wire-preflight.json)
 
 **11 December · continue the full checklist while RAM admission remains low.** Reconciled ten archived dense 32B outcomes, marked the exact rotated quant retired, and tested tool framing on two installed templates. Published the stock and repaired rendering evidence with the next native comparison still open. [Sealed import](../reports/2026-12-11-coder-m34-r1-ledger-adoption.json) · [Template evidence](../reports/2026-12-11-r1-template-adapter-native-framing-control.json)

@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-11",
+  "scope": "Coder native literal calibration and two R1 alternate input routes from the verified archived six-file conversation.",
+  "source_wire_report": {
+    "path": "reports/2026-12-11-r1-coder32-archived-six-file-wire-preflight.json",
+    "sha256": "b608178f6d54602e2ee5d677e110fc5b59d948a58f447d64d9a9a65242290687"
+  },
+  "geometry_report": {
+    "path": "reports/2026-12-11-dense32-coder-r1-matched-source-render.json",
+    "sha256": "261340b68c1a30b3dce62b3338a0c247b593b00d92a572b2981e7bfefbcf1144"
+  },
+  "bytelevel_dependency": {
+    "wheel_sha256": "c9ea31edff2968b44a88f97d784c2f16dc0729b8b143ed004699ebca91f05c48",
+    "verified_python_and_native_modules": 17,
+    "native_wheel_component": "7acb83f5b89136597e0d14b788d82917bf2870df94575bf77e12731c4e49c4df"
+  },
+  "coder_calibration": {
+    "report": {
+      "path": "reports/2026-12-11-coder32-iq2-cpu2k-ws2-literals.json",
+      "sha256": "4407076dd5997fee5ff6fc985bc234e47aff98732d99d2a8e2aaa8d647b591e4"
+    },
+    "cases": {
+      "hi": {
+        "archived_native_prompt_tokens": 36,
+        "reconstructed_tokens": 36,
+        "native_prompt_byte_hash_reproduced": true,
+        "token_vector_sha256": "a26344567c68ed2b738643c9e6b30bf8b46b4af5cf2a13a11aafa9671598af28"
+      },
+      "hindi": {
+        "archived_native_prompt_tokens": 104,
+        "reconstructed_tokens": 104,
+        "native_prompt_byte_hash_reproduced": true,
+        "token_vector_sha256": "849a60376f5c621418582b1fed91e7b808588a24d135edda3111384f91f6bf61"
+      }
+    }
+  },
+  "revised_r1_grouped_six_calls": {
+    "request_sha256": "cf3ba738e055b343412418b160c16b51e6d3db1157c457c4a92c2e1aa3e98536",
+    "render_sha256": "b3846e5879e8fe8074c070d6966568be725d7751e48e3eeef59bb83f08dd5129",
+    "input_tokens": 1774,
+    "output_reserve_tokens": 768,
+    "total_with_reserve": 2542,
+    "headroom_2k": -494,
+    "headroom_4k": 1554
+  },
+  "revised_r1_inline_six_files": {
+    "request_sha256": "79fe5e919d657e98af331902cd39c0c7a9cd878ccbce4d7a2a3283910d510938",
+    "render_sha256": "a8356987672c02ca402813996078e451e591671542fe3067fd5909710d5004bd",
+    "input_tokens": 976,
+    "output_reserve_tokens": 768,
+    "total_with_reserve": 1744,
+    "headroom_2k": 304,
+    "headroom_4k": 2352
+  },
+  "expected_attention_kv_tensor_payload": {
+    "2k_f16_bytes": 536870912,
+    "4k_q8_bytes": 570425344,
+    "4k_f16_bytes": 1073741824
+  },
+  "grouped_route": "Same read_file calls and return strings grouped together for a prompt-shape control.",
+  "inline_route": "Six complete supplied files and adjusted delivery instruction; separate grading cohort.",
+  "measured_reuse_or_generated_behavior": false,
+  "stock_and_revised_inline_render_byte_identical": true,
+  "stock_inline_template_sha256": "b6835114b7303ddd78919a82e4d9f7d8c26ed0d7dfc36beeb12d524f6144eab1"
+}
