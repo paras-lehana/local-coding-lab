@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · observe the shorter Mistral reply and arm the next model.** Verified 1,776 exact input tokens and first visible output at 344.97 s, 139.39 s before the archived arm. Started the passive observer for the actual native exit. Corrected the K2 handoff to check the repository-relative published model report, verified its upstream bytes and confirmed the K2 worker is waiting behind Qwen3-32B. No file rotation has occurred. [Observed Qwen/K2 queue and Mistral timing](../reports/2026-12-11-mistral-final-only-first-visible-pair.json)
+
 **11 December · pin the next exact K2 native transfer.** Published the conditional Qwen3-14B IQ3 handoff with its immutable restore prefix, original sources and nine checklist dispositions. Dry-tested the 2K CPU command and the fixed low/high literal runner. This scope starts after the Qwen3-32B cohort. Q1 qualifies the loader and endpoint, while IQ2 and publisher Q4 remain separate trials. [Storage and test scope](../reports/2026-12-11-k2-q1-qwen14-scoped-weight-handoff.json)
 
 **11 December · verify the two live Mistral prefill windows.** The deduplicated observer matched the archived starting occupancy of 1,344 processed tokens. Both short samples recorded about 4.8 million process page faults and at most 16 KiB of whole-volume E: reads. The exact packet, native command and raw sample receipt hashes match. [Paired observations](../reports/2026-12-11-mistral-matched-final-only-prefill-windows.json)

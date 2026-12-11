@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · compare first visible text and verify the next model worker.** Matched both actual first visible stream-event hashes and native prompt counts. Corrected the K2 published Markdown check from an absolute workspace path to the repository-relative path and confirmed both report and worker dependencies. The passive Mistral exit observer is live. [Measured latency and queue verification](../reports/2026-12-11-mistral-final-only-first-visible-pair.json)
+
 **11 December · prepare and verify the K2 Q1 native scope.** Checked the single-file admission calculation, the frozen Qwen3-14B evidence pins, the exact rollback route, and remaining checklist items. Checked native K2 arguments with a transfer stub while the existing Mistral model owns inference. Full K2 checksum and results remain pending. [Exact conditional plan](../reports/2026-12-11-k2-q1-qwen14-scoped-weight-handoff.json)
 
 **11 December · continue the two-arm Mistral measurement.** Verified the official observer receipt, exact six file bodies and live deduplicated process. Published the matched-prefill windows with their separate token increments and disk counter scope. The second final still needs a completed reply before grading. [Paired evidence](../reports/2026-12-11-mistral-matched-final-only-prefill-windows.json)

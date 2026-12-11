@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-11",
+  "scope": "Observed first visible text latency in two matched Mistral supplied-history arms. Only the archived arm has closed.",
+  "arms": {
+    "archived": {
+      "prefill_input_tokens": 2455,
+      "first_visible_seconds": 484.359000000004,
+      "exact_first_visible_stream_event_sha256": "83136d585bbaab4bca42513ddc606db8e520326652023991a53dc50c65bf44ea",
+      "supplied_read_count": 9,
+      "replay_sha256": "030d1b721c208c593c1b8fa91a2c221696c6528d87dceecccda0e7254e05a45c"
+    },
+    "deduplicated": {
+      "prefill_input_tokens": 1776,
+      "first_visible_seconds": 344.96800000000076,
+      "exact_first_visible_stream_event_sha256": "55899d64388391c871fbc028e17a92f50ee0b962fd409ed96e2a9bbea9d71f0a",
+      "supplied_read_count": 6,
+      "replay_sha256": "8d5745182a1460be14919add9d70ec8fb51ba99085923ab38906368f061ec11a"
+    }
+  },
+  "measured_first_visible_savings_seconds": 139.39100000000326,
+  "comparison_limits": "The same six exact file bodies are supplied. The shorter packet removes three duplicated call-return pairs. Windows cache and available RAM can differ between separate starts. These observations carry no quality score.",
+  "passive_deduplicated_exit_observer_confirmed": true,
+  "separate_k2_scope": "Verified queue depends on the currently waiting dense Qwen frozen-case operator. The precise K2 weight has not yet been staged."
+}
