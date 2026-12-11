@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-11",
+  "scope": "Preflight for a new owned Continue revision test after the K2 native chain.",
+  "reference_refusal_sha256": "77873a5d9790fb516282ccd659a818c19bb6aba9bcffa3a44c510e9cf05fc0e8",
+  "reference_saved_edit_grade_sha256": "bb4331f7c57b17e33c3ca28c8d0389c347f9edbc20cd84073a1c83f5f8bcda9c",
+  "controller_sha256": "2f2e57921432d681bf087e107a66bd257e7840b54afb77fb6358de8c247fd8b9",
+  "previous_available_after_editor_gib": 8.164405822753906,
+  "reference_working_set_gib": 3.0,
+  "trial_working_set_gib": 2.0,
+  "reference_admission_and_stop": {
+    "load_min_ram_free_gib": 9.0,
+    "load_min_commit_available_gib": 12.0,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3.0,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "trial_admission_and_stop": {
+    "load_min_ram_free_gib": 8.0,
+    "load_min_commit_available_gib": 12.0,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3.0,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "preserved_available_margin_over_cap_gib": 6,
+  "same_slot_and_test": "CPU 8K q8_0, same weights, two tools, actual Continue save and changed-rule reread.",
+  "native_fit_and_grade_observed": false
+}

@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-11",
+  "scope": "Matched frozen SQLite delivery at high effort with two reasoning ceilings. Source review only.",
+  "same_serialized_chat_payload": true,
+  "same_prompt_tokens": 119,
+  "uncached_input_both": true,
+  "changed_native_argument": "--reasoning-budget 128 to 512",
+  "same_maximum_output_tokens": 2048,
+  "same_deadline_seconds": 1200,
+  "cases": {
+    "128": {
+      "case_sha256": "f4494e5a816e911b66af2523a4c8db4f8f4fcb8e86618eff11eb3267eca376a0",
+      "command_sha256": "cdc42ab3a2255083578ec107616f8747d252580fc9b2ed26949f36b909761851",
+      "request_sha256": "d918109b2371faf701478fd0a7426d4c17d2a9c0904802f70b1ce01e1d3868e8",
+      "response_sha256": "d0537d943c1d2f320058668d32b9c39c07a9abe6c86af2a3112d6b57d77b56e1",
+      "events_sha256": "a293fedf3bfb1af38c887744b8dd46e3d6967909d37eec817ff67d6b2b123326",
+      "status": "complete",
+      "finish_reason": "stop",
+      "whole_seconds": 134.32800000000134,
+      "first_visible_seconds": 70.86000000000058,
+      "completion_tokens": 317,
+      "visible_characters": 730,
+      "separate_reasoning_characters": 677,
+      "identical_touching_interval_example_occurrences": 0,
+      "isolated_behavior_grade": null
+    },
+    "512": {
+      "case_sha256": "90ed22faeff5f625530f0b4d1169cce57b8704cd307b2185ed3c2da1212b57f4",
+      "command_sha256": "2299e2bd4ecdd69028de3117aabf626e67cff0749ffd3fe4351a5cefbe954b40",
+      "request_sha256": "fbd33c484565ee2849cf73f44121bcccde23b7a20ebbf36dbb0f11b82b73b330",
+      "response_sha256": "f213c8f16384dfa5659cd6e61ab9434912a440c97856862ca41b5a634ba495ca",
+      "events_sha256": "87156b28310a4aa8b09537d8bf7b85075b38e66ed01967598e7e9299430bf773",
+      "status": "incomplete",
+      "finish_reason": "length",
+      "whole_seconds": 959.9689999999973,
+      "first_visible_seconds": 227.5309999999954,
+      "completion_tokens": 2048,
+      "visible_characters": 4571,
+      "separate_reasoning_characters": 2446,
+      "identical_touching_interval_example_occurrences": 15,
+      "isolated_behavior_grade": null
+    }
+  },
+  "observation": "The 512-token arm starts its visible reply inside a query, then repeatedly explores the same interval example. It describes a prior-running-maximum approach but never returns a complete query.",
+  "source_execution_performed": false,
+  "high512_native_job_still_serving_python_at_review": true
+}

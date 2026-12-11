@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-11",
+  "scope": "Unchanged opening JSON-object diagnostic for the closed Devstral 4.5 GiB actual-files response. No model call or code execution.",
+  "parent_report_sha256": "125649ed8b2a4c87197abf3e191573c8353f2b177ff32c199fb1cbc8f8e5ed25",
+  "native_receipt_sha256": "fa48f662f8e50a4d7ac000d404ead2862fc633c37e16385e4f0cedf6a86cc6bd",
+  "workflow_seconds": 981.8440000000046,
+  "original_visible_sha256": "3e1f6632ca3375f5551492bf37f672d9bf28ec22fd21f6464d4fdbeb0f95f225",
+  "selected_object_sha256": "020c86690e3fc1fa63891d52e72d83208b4b08dedb498ca7ffcdf1fa3b909bca",
+  "selected_utf8_byte_offsets": [
+    0,
+    549
+  ],
+  "suffix_utf8_bytes": 4,
+  "suffix_kind": "standalone closing Markdown fence",
+  "verified_tool_reads": 6,
+  "canonical_grade": {
+    "successful_required_files": 6,
+    "required_files": 6,
+    "successful_read_calls": 6,
+    "first_read_agents": true,
+    "final_json_valid": false,
+    "strict_schema_valid": false,
+    "facts_correct": null,
+    "facts_total": 9,
+    "lexical_source_paths_correct": null,
+    "positive_source_paths_total": 8,
+    "grounded_fact_source_pairs": null,
+    "absence_fact_correct": null,
+    "absence_citation_null": null,
+    "source_mode_label_correct": null,
+    "claimed_inventory_set_honest": null,
+    "claimed_inventory_unique": null,
+    "claimed_inventory_sorted": null,
+    "claimed_inventory_exact_sorted": null
+  },
+  "object_only_diagnostic": {
+    "successful_required_files": 6,
+    "required_files": 6,
+    "successful_read_calls": 6,
+    "first_read_agents": true,
+    "final_json_valid": true,
+    "strict_schema_valid": false,
+    "facts_correct": 6,
+    "facts_total": 9,
+    "lexical_source_paths_correct": 0,
+    "positive_source_paths_total": 8,
+    "grounded_fact_source_pairs": 0,
+    "absence_fact_correct": true,
+    "absence_citation_null": false,
+    "source_mode_label_correct": true,
+    "claimed_inventory_set_honest": false,
+    "claimed_inventory_unique": true,
+    "claimed_inventory_sorted": false,
+    "claimed_inventory_exact_sorted": false
+  },
+  "matching_fact_keys": [
+    "service",
+    "retries",
+    "enabled",
+    "timeout_ms",
+    "may_delete_cache",
+    "api_key"
+  ],
+  "failure_modes": [
+    "Trailing fence makes the full response invalid JSON.",
+    "The citations field is a list instead of a mapping from individual facts.",
+    "Its claimed inventory misspells a read path and lists the files out of order."
+  ],
+  "ranking_credit_from_extraction": false
+}
