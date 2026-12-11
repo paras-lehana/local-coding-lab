@@ -60,7 +60,7 @@ Devstral's compact TTL/LRU request reached the **1,200 s** deadline with **1,453
 |---|---|
 | Identity and provenance | Full weight SHA-256 verified on transfer. The pinned GGUF declares 40 layers, 32 query heads, 8 KV heads and 131,072-token native context. |
 | Short-request qualification | Done for the implicit and concise explicit system variants. Empty and fixture-specific prompt variants have renderer evidence and await separate literal replies. |
-| Instructions and actual files | Six exact tool results reached a 1,451-token native request at both caps. The 4.5 GiB attempt crossed the RAM floor. The 1.5 GiB attempt reached the 20-minute cutoff with a partial answer. Facts and citations remain ungraded. |
+| Instructions and actual files | Six exact tool results reached a 1,451-token native request at both caps. An earlier 4.5 GiB scope stopped on RAM. The later matched 4.5 GiB run completed with invalid JSON, and the 1.5 GiB attempt reached the cutoff with a partial answer. Facts and citations remain ungraded. |
 | Executable coding | SQLite delivered an unchanged source-only query with a syntax defect and scored 0/20 at 1.5 GiB resident. TTL/LRU ended at the 20-minute deadline with an unfinished code fence. TypeScript, JavaScript and expanded coding coverage remain open. |
 | Context and memory | 320 MiB CPU f16 attention at 2K and 640 MiB at 4K. The 4K prefill reached 1,451 actual tokens. Cache precision, higher occupancy and changed-rule reuse require matched trials. |
 | Precision and tuning | Initial UD-IQ2_XXS CPU scope. Q4 weights, CPU q8_0 KV and GPU placement each need an independently admitted profile. The embedded template lacks Qwen-style effort controls. |
@@ -69,6 +69,8 @@ Devstral's compact TTL/LRU request reached the **1,200 s** deadline with **1,453
 | Decision and reproducibility | Compare its valid completed files and bug rate to Qwen4, Bonsai and Flint. Keep artifact revisions and disk restoration links on the model record. |
 
 The [matched Mistral-family rollout](mistral-family-low-bit.md) covers the planned Mistral Small 3.2 and Magistral Small 1.2 comparisons.
+
+**11 December · recovery pin revalidated.** A read-only check confirmed the installed GGUF is a regular single-link E: file with **6,750,911,712 allocated bytes**, absent from six checked deployment configurations. The immutable remote listing and bounded restore range still match the verified weight identity. This is a disk option for the next Coder 32B review. The current file and its untested conditions remain in place. [Exact handoff probe](../../../reports/2026-12-11-qwen25-coder32-immutable-handoff-probe.json)
 
 ## Order for the next Devstral settings
 

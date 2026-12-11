@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-11",
+  "scope": "Read-only immutable incoming and restore endpoint revalidation. No transfer, retirement, or runtime launch.",
+  "incoming_artifact": {
+    "url": "https://huggingface.co/bartowski/Qwen2.5-Coder-32B-Instruct-GGUF/resolve/40b525506a4f98ed425882fa6dfc90cc8139065e/Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+    "bytes": 9028250592,
+    "revision": "40b525506a4f98ed425882fa6dfc90cc8139065e",
+    "filename": "Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+    "sha256": "6459f054204ab5c412b1240f2ab3bde4527aa6495d24156f01f38076a1bccdeb"
+  },
+  "incoming_verified_range_bytes": 4096,
+  "incoming_verified_range_sha256": "594ccf9544da7d59554a34450cae55b713479b50803c84d91611212f22f734d0",
+  "incoming_publisher_lfs_matches_pinned_full_sha256": true,
+  "optional_devstral_restore_observation": {
+    "artifact": {
+      "filename": "Devstral-Small-2507-UD-IQ2_XXS.gguf",
+      "bytes": 6750911712,
+      "sha256": "fa7c910d8ba1b60560c4ec10a05e9495f733236b374c945e049ad3da77755bc0",
+      "url": "https://huggingface.co/unsloth/Devstral-Small-2507-GGUF/resolve/8d0c7eb7bf0142cc3b94c88450eddcc7720e4488/Devstral-Small-2507-UD-IQ2_XXS.gguf",
+      "revision": "8d0c7eb7bf0142cc3b94c88450eddcc7720e4488"
+    },
+    "path_relative_models": "devstral-small2507-iq2-8d0c7eb/Devstral-Small-2507-UD-IQ2_XXS.gguf",
+    "allocated_bytes": 6750911712,
+    "physical_single_link": true,
+    "deployment_configurations_examined": 6,
+    "known_deployment_reference_found": false,
+    "restore_gguf_prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+    "prior_report": "reports/2026-12-11-devstral-iq2-cpu-4p5-files-closed.json",
+    "prior_report_sha256": "125649ed8b2a4c87197abf3e191573c8353f2b177ff32c199fb1cbc8f8e5ed25",
+    "new_full_local_hash": false
+  },
+  "free_disk_calculation_sha256": "36b0ac09169e434bba39cb075593f800a4583feb4e780194bf0c22c987b41407",
+  "still_needed_before_transfer": "The selected reserve needs its own review. Recheck the incoming full transfer after download, and verify the inactive Devstral weight and its current disposition before any deletion."
+}

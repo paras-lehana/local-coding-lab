@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · independently recheck the next exact handoff.** Probed the pinned incoming Coder 32B range and Devstral restoration availability without a full transfer while the K2 file worker remained active. The candidate's remaining test checklist stays open. [Incoming and restore checks](../reports/2026-12-11-qwen25-coder32-immutable-handoff-probe.json)
+
 **11 December · record matched live tool delivery and prepare the K2 ledger append.** Compared the two first-request hashes and the completed tool-call receipts. Validated the first 17 rows and registered the full table preview behind the K2 replay worker. The remaining coverage stays open. [Observed tool history](../reports/2026-12-11-k2-iq2-live-tool-repeat-comparison.json) · [Matrix index](experiment-matrix.md)
 
 **11 December · continue live K2 and bind the next tuning conditions.** Confirmed the live high-effort file worker and the coding predecessor. Verified that the queued final-turn replay preserves the nine original tool returns while varying tool allowance, Flash Attention and KV precision in separate comparisons. Confirmed which older files still physically occupy E: and updated the next model's disk gate. [Final replay preflight](../reports/2026-12-11-k2-iq2-final-replay-preflight.json) · [Measured capacity refresh](../reports/2026-12-11-five-pending-checkpoints-after-k2-physical-capacity.json)
