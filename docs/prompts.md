@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · follow Coder through the second coding deadline and into its file trial.** Verified the frozen sources, incomplete streams and owned Job closure. The next scope admitted the same CPU q8 command and began its linked-file question. [Native outcome and RAM samples](../reports/2026-12-12-coder32-q8-frozen-code-closure-and-file-handoff.json)
+
 **12 December · measure Coder's mapped weights and check the larger-cap replay.** Preserved the failed full-snapshot checks, sampled the verified mapping during the live Python request, and verified the same two coding requests and 4K q8 launch for a 2.5 GiB cap. [Measurement and preflight](../reports/2026-12-12-coder32-q8-mapped-weight-estimates-and-residency-replay.json)
 
 **12 December · watch the compact Coder retry through SQLite's deadline.** Measured the live process working set, faults and volume reads, preserved the partial SQL stream, then verified the automatic native handoff to Python. [Runtime evidence](../reports/2026-12-12-coder32-q8-sqlite-deadline-and-paging.json)

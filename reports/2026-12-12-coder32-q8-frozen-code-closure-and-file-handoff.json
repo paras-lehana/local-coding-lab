@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-12",
+  "model": "Qwen2.5 Coder 32B Instruct IQ2_XXS",
+  "profile": {
+    "working_set_gib": 1.5,
+    "slot_tokens": 4096,
+    "cache_k": "q8_0",
+    "cache_v": "q8_0",
+    "backend": "CPU"
+  },
+  "exact_matched_cases": {
+    "sql_islands": {
+      "first_visible_seconds": 60.859,
+      "visible_characters": 526,
+      "last_wire_seconds": 1197.281,
+      "deadline_seconds": 1200,
+      "case_sha256": "f7943536facae16b7bee20f33467d680e2265ca7fc90ce1bf007c6bca2cef54c",
+      "request_sha256": "f35e79f24860975f70a7d5f76ef5c30dff285d2dd9c84d023ea0970f48f3c6c3",
+      "stream_sha256": "24d74d43ef441ac861c49f9391ffca532f257d27d5b8cc0b07417ba9cdbacbb9",
+      "score": null
+    },
+    "ttl_lru": {
+      "first_visible_seconds": 56.86,
+      "visible_characters": 896,
+      "last_wire_seconds": 1198.438,
+      "deadline_seconds": 1200,
+      "case_sha256": "dd0c5375956a031188e674e32ee0d42caca5d3694a082f7c5fd58aaedb1655aa",
+      "request_sha256": "866194202d5e3155cd6891c789d79bcbc8f5e540c478596d030250b9ddff9daf",
+      "stream_sha256": "8cf9b3f2508c86dce3929523cb05f707cbf0bd0c1054b935f39e0e8138e50acd",
+      "score": null
+    }
+  },
+  "coding_scope_ended_cleanly": true,
+  "monitored_event_history_unchanged": true,
+  "previous_sqlite_receipt_sha256": "ad01b9e37fd62317b4207b5af97d4a87314a551ed2942bcb9590b2fcb5b8c2f1",
+  "native_closeout_sha256": "c7f5daefab17cfc2400919f1d867b0b0f9cfcb80d62652801699dc183eeaec58",
+  "collector_result_sha256": "15ee6efbeeab43a7d16979784f270c1397e486dc5159319e71fcd0f249c9a2f6",
+  "process_and_ram": {
+    "peak_working_set_gib": 1.5000572204589844,
+    "sample_count": 1962,
+    "lowest_available_ram_gib": 4.881278991699219,
+    "last_available_gib_before_exit": 6.9977874755859375,
+    "two_admitted_available_ram_samples_gib": [
+      8.450645446777344,
+      8.394123077392578
+    ],
+    "resource_stop_observed": false,
+    "scope_duration_seconds_including_cleanup": 2434.0469999999914
+  },
+  "next_scope": {
+    "state": "first linked-file prompt admitted and active",
+    "same_command": true,
+    "first_native_prompt_tokens": 496,
+    "first_request_sha256": "8aff986867c020d78c41e697457ab74474e3883c9def75aa9e0d0e600844cedd",
+    "frozen_manifest_sha256": "902596ad8cb970717b09c60641b899a8a5f586c5254aea46e93cb6adcfe1537e",
+    "linked_file_score": null
+  }
+}
