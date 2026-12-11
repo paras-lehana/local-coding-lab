@@ -185,6 +185,16 @@ timer for each request; do not mix these two interpretations in one table.
 
 ## Fair comparisons
 
+The first matched stock/Tandem cache replay uses [the prepared request generator](../scripts/prepare_tandem_replay.py)
+to deliver six fixed file returns to both engines. Send each seed's cold,
+identical repeat and single-edit request in that order, starting from a fresh
+slot for each seed. The native preview measured 2,125 input tokens and a
+1,254-token common prefix with the edited payload. A 4K slot has 947 tokens
+left beyond the 1,024-token answer reserve. Ground the expected retry value
+against the version in the payload. This fixed replay isolates input and
+cache state and leaves live file discovery and editor coding to their own
+cases. [Token measurements and request hashes](../reports/2026-12-11-tandem-paired-wire-budget-and-fork-stop.json)
+
 9 November private-client observability addendum: the original private audit
 does not timestamp each streamed event, so its exact first-visible latency
 cannot be reconstructed from occasional progress polls. A derived client is

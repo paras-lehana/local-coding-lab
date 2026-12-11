@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-11",
+  "kind": "native tokenizer and request parser preflight; no generation",
+  "planned_cache_arms": [
+    [
+      "stock",
+      0
+    ],
+    [
+      "tandem",
+      0
+    ],
+    [
+      "stock",
+      512
+    ],
+    [
+      "tandem",
+      512
+    ]
+  ],
+  "plan_sha256": "e3214dcdc5fd2ecbdfb2de8ef13a3a5127f5641a37cdd6ec1f7a63695a1d2d96",
+  "public_request_generator_sha256": "b6a684f4be7e3d8644a9c5650993747966a7412d05fd7ddaaf5f0e50337d64ea",
+  "fixture_input_hashes": {
+    "AGENTS.md": "bd88a70d871874a5aa33ed5ac776413eb1c194c253b5d1bff8cb4984a0ca3a9f",
+    ".github/copilot-instructions.md": "ed1539bef27392d2919871a37c6d5a6fb8fcf65dd379c3649a8dcb2e591a6a70",
+    ".claude/CLAUDE.md": "faa4e0ae1c4f27696b271c641698808a8822bf9667ce75710e37d418aefe5729",
+    "docs/policies/runtime.md": "6f1feb5002950bef8b0d7cd36f248dd2f8a902ba633d5a67fda672ffc41c0535",
+    "docs/hosts/studio.md": "d5b01530138cd49356e0edd57ee16807bf699c4894616fdcc9f68b0921f8d48d",
+    "docs/policies/local-overrides.md": "67cb888765420108a99c722613b06cbd2a04352e7c7f7b1d4c044a27b5a54f81"
+  },
+  "request_body_sha256_by_seed": {
+    "73": {
+      "cold": "62800ea9c84a5b66b58ab0903a705a5ee6ea1095f97a8c60f6063281858458bc",
+      "middle-edit": "6b5779b581abbdb2629a015a34bef9eed39a7127505dc44d5376d9213da7ad59",
+      "repeat": "62800ea9c84a5b66b58ab0903a705a5ee6ea1095f97a8c60f6063281858458bc"
+    },
+    "74": {
+      "cold": "5bfecfeb892d6002a3e5946839be63d4b5a04c01b47df6eaff55cb6e80ed8d74",
+      "middle-edit": "c441f3ec81877c2349560967cdb4161e13d652fc5ef255943db724b15780991f",
+      "repeat": "5bfecfeb892d6002a3e5946839be63d4b5a04c01b47df6eaff55cb6e80ed8d74"
+    },
+    "75": {
+      "cold": "4cd9e560b2b3573bb030a2524b143c349f15078c832b2433c6e2a2f2acde00f1",
+      "middle-edit": "e34d36b26eb7f5e67bdee2996b765596220274f2e31ea273760e1dd4f5f0b1b9",
+      "repeat": "4cd9e560b2b3573bb030a2524b143c349f15078c832b2433c6e2a2f2acde00f1"
+    }
+  },
+  "shared_expected_edits": {
+    "path": "docs/policies/local-overrides.md",
+    "cold_retries": 0,
+    "middle_edit_retries": 2
+  },
+  "calibrated_cpu_helper_sha256": "aa89265b83a55e97a6860cb261566d8b9c19bcf55740669a188bb2a46f0a4385",
+  "qwen_template_sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+  "native_budgets": {
+    "73": {
+      "cold": {
+        "render_sha256": "506996f683c83ba65ffb85cf4523ce40c9bfece7feb46947435caf3160b635f9",
+        "token_vector_sha256": "f41e679e6059de66907c314dde50fb8579e2981e1aabecfd12322813be9a0617",
+        "input_tokens": 2125,
+        "reserved_output_tokens": 1024,
+        "slots_remaining": {
+          "4096": 947,
+          "8192": 5043,
+          "16384": 13235
+        }
+      },
+      "middle-edit": {
+        "render_sha256": "616e8bfbe85ec172af57e424aa6d8d38789f0ce02cf145ea608358af23bbc72e",
+        "token_vector_sha256": "5ad1ade0754f98d60f77bba7f4e7b1dc1295177b5068600a2631c0a670d4072c",
+        "input_tokens": 2125,
+        "reserved_output_tokens": 1024,
+        "slots_remaining": {
+          "4096": 947,
+          "8192": 5043,
+          "16384": 13235
+        }
+      },
+      "middle_reusable_prefix_tokens": 1254,
+      "cold_repeat_exact_body": true
+    },
+    "74": {
+      "cold": {
+        "render_sha256": "a9d3a9fced51f4a9c9cce2688efb19267017b2cbfa23bf16fd901f03ff84c01e",
+        "token_vector_sha256": "ee02844984fb2fde4dd54de6e54baa6d3b338292eabc410651d619c3b06242eb",
+        "input_tokens": 2125,
+        "reserved_output_tokens": 1024,
+        "slots_remaining": {
+          "4096": 947,
+          "8192": 5043,
+          "16384": 13235
+        }
+      },
+      "middle-edit": {
+        "render_sha256": "4142bbad8a17d4751d97402b5723932185020c5e970203deb1a93438643f7efd",
+        "token_vector_sha256": "7bd1480ed4e99412063f429c6c90d890bd2991822cd9add287fb55e8afabf397",
+        "input_tokens": 2125,
+        "reserved_output_tokens": 1024,
+        "slots_remaining": {
+          "4096": 947,
+          "8192": 5043,
+          "16384": 13235
+        }
+      },
+      "middle_reusable_prefix_tokens": 1254,
+      "cold_repeat_exact_body": true
+    },
+    "75": {
+      "cold": {
+        "render_sha256": "8e2537566a0a93aa0382ca2b3ccaedd0a61952756f39182d05a95cc3cf5ba2a5",
+        "token_vector_sha256": "204bd0accdce25eec4519a74ddaf930bc309a5ef96574a4bfc573364b7025ecc",
+        "input_tokens": 2125,
+        "reserved_output_tokens": 1024,
+        "slots_remaining": {
+          "4096": 947,
+          "8192": 5043,
+          "16384": 13235
+        }
+      },
+      "middle-edit": {
+        "render_sha256": "3635a2ccbd14db030ce06351ae803738959c306b8f8efe0a7c6eea3030f235d3",
+        "token_vector_sha256": "b4de83d375706d2f19df05931b045143b748ef6074a47816ef6cdbcb979c2c1d",
+        "input_tokens": 2125,
+        "reserved_output_tokens": 1024,
+        "slots_remaining": {
+          "4096": 947,
+          "8192": 5043,
+          "16384": 13235
+        }
+      },
+      "middle_reusable_prefix_tokens": 1254,
+      "cold_repeat_exact_body": true
+    }
+  },
+  "fork_terminal": {
+    "retained_in_scope": 72,
+    "remaining_after_scope": 271,
+    "cause": "available RAM",
+    "ram_at_stop_bytes": 2595123200,
+    "clean_closure": true
+  },
+  "native_generation_or_cache_behavior_measured": false
+}
