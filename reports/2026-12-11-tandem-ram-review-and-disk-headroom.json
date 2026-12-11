@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-11",
+  "scope": "Read-only desktop RAM screening, exact installed DeepSeek preflight and nonrecursive stock intermediate compaction during fork build",
+  "app_memory_review": {
+    "type": "signed WebView renderer belonging to another open desktop app",
+    "measured_working_set_bytes": 5929721856,
+    "sampled_cpu_seconds": 13.6875,
+    "process_write_bytes_delta": 1974818,
+    "process_read_bytes_delta": 574888,
+    "parent_has_task_window": true,
+    "parent_established_connection_count": 3,
+    "available_ram_mib_samples": [
+      3471,
+      3504,
+      3499,
+      3341
+    ],
+    "decision": "Kept the active renderer and its app untouched.",
+    "sample_window_seconds": 17.374043
+  },
+  "applied_working_set_trim": false,
+  "apps_closed": 0,
+  "deepseek_preflight": {
+    "installed_runtime_validations_completed": true,
+    "launcher_sha256": "3bdadb6df28b3619c7b5740a3ba0262acb17556e2000459114668b0038815643",
+    "native_args_sha256": "93a59451ef13f52df681e939ed0878d50e6811003c3c3f6e2ff27a772cd4f011",
+    "public_transfer_sha256": "1f14b780aa74538a7083c019e61d8d6a0e83baea2f6587bcfbc3515b6634c26c",
+    "archived_admission_floors": {
+      "load_min_ram_free_gib": 6.125,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "review_scope": "r1-distill32-iq2-cpu2k-ws2-review",
+    "native_scope": "r1-distill32-iq2-cpu2k-ws2",
+    "inference_started": false,
+    "GPU_probe_invoked": false
+  },
+  "deepseek_preflight_sha256": "67c7777a794eb73bb77ac0858c3065d675b0d8fba0f5c937be650e4306bb3af9",
+  "stock_intermediates": {
+    "exact_intermediate_files_compressed": 21,
+    "logical_hashes_preserved": true,
+    "native_runtime_binaries_reverified": 9,
+    "verified_allocation_saved_bytes": 121561595,
+    "observed_volume_delta_bytes": 109080576,
+    "exact_file_map_sha256": [
+      "a6edc1ae487db0b4d0520209d1bb87c166f567491133ea43ee4458222d88be3a",
+      "65a87ee09ac8298c5dfc1ac64d696f4bfe41403a24e4660061f8d65ab788a5dd"
+    ]
+  },
+  "tandem_progress_snapshot": {
+    "verified_object_count": 70,
+    "initial_remaining_build_actions": 343,
+    "last_completed_object": "ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/mmq.cu.obj",
+    "observed_utc": "2026-12-11T11:14:35.646133+00:00",
+    "sample": {
+      "utc_unix": 1796987675.6461332,
+      "ram_available_bytes": 3391131648,
+      "commit_available_bytes": 22091784192,
+      "disk_free_bytes": 6063415296
+    },
+    "terminal_result_present": false
+  }
+}

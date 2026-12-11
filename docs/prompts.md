@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · continue toward the next model with apps open.** Measured activity in the largest desktop working set, kept the active renderer open, verified the installed DeepSeek preflight in a fresh scope, and recovered disk space from completed stock build intermediates. The live Tandem fork uses the existing compiler guards. [Screening, verified preflight and storage](../reports/2026-12-11-tandem-ram-review-and-disk-headroom.json)
+
 **11 December · complete the stock CUDA build and prove the isolated Canvas grader.** Monitored the same Ninja scope through successful link, checked the full static import graph, and then ran the authored browser controls serially. Confirmed the process-limit correction preserved the browser namespace and memory ceiling. Saved-model editor and Tandem inference results remain pending. [Compiler and browser evidence](../reports/2026-12-11-tandem-stock-complete-and-canvas-linux-controls.json)
 
 **11 December · stage the exact Linux browser components while the stock compile advances.** Verified Playwright 1.65.3 and Chromium 159.0.8154.6 against their publisher artifacts, resolved the private Ubuntu library path, and reproduced the pinned versions inside the real grader namespace. Preserve the first probe's mount-path error and the successful correction. Actual browser behaviors and the native model wait for renewed admission. [Runtime and stock checkpoint](../reports/2026-12-11-canvas-portable-linux-runtime-and-stock-resume.json)
