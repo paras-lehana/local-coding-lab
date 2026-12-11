@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-11",
+  "scope": "Nine exact Minja template branches tested offline by setting the two variables in the template. API argument forwarding and model-generated calls still need native execution.",
+  "native_three_variant_report_sha256": "4b1b1fe74b5ef6cec345cdcce2ec2ebce514a3f5567ebb5018323bb255c2ca95",
+  "publisher_template_sha256": "f6e3cd6dbf0f95016fff531f41f921dee541025733c14580a881cf5a5f9fa750",
+  "fixture_source_tested_bytes": 656,
+  "q4_vs_iq2_supplied_prompt_diff": {
+    "deleted_lf_only": true,
+    "q4_byte_offset": 998
+  },
+  "kv_geometry": {
+    "block_count": 48,
+    "attention.head_count_kv": 8,
+    "attention.key_length": 128,
+    "attention.value_length": 128
+  },
+  "cpu_kv_payload_projection": {
+    "2048": {
+      "f16_bytes": 402653184,
+      "q8_0_bytes": 213909504
+    },
+    "4096": {
+      "f16_bytes": 805306368,
+      "q8_0_bytes": 427819008
+    },
+    "8192": {
+      "f16_bytes": 1610612736,
+      "q8_0_bytes": 855638016
+    },
+    "32768": {
+      "f16_bytes": 6442450944,
+      "q8_0_bytes": 3422552064
+    }
+  },
+  "cpu_kv_limit": "Analytical tensor payload assumes one full-attention slot. Runtime padding and work buffers are separate.",
+  "formats": {
+    "markdown-xml": {
+      "tool_presentation": "markdown",
+      "tool_calls": "xml",
+      "render": {
+        "with-source": {
+          "rendered": true,
+          "sha256": "f80d69ac4643bfe01c6255a6a5bdabb0609c9895b10c378b529f81155f70a17e",
+          "bytes": 1939,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": true,
+          "file_tool_description_serialized": true
+        },
+        "omission": {
+          "rendered": true,
+          "sha256": "1e43767673bbb6561d457eff5e303e30e13e6a1086b95cf99d2bdd25d998961b",
+          "bytes": 1271,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": false,
+          "file_tool_description_serialized": true
+        }
+      }
+    },
+    "markdown-json": {
+      "tool_presentation": "markdown",
+      "tool_calls": "json",
+      "render": {
+        "with-source": {
+          "rendered": true,
+          "sha256": "08a02a7bc710c736736a3e299efc1cd29b6e43a072e151d1e13b24ba84c7b571",
+          "bytes": 1720,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": true,
+          "file_tool_description_serialized": true
+        },
+        "omission": {
+          "rendered": true,
+          "sha256": "7950de304f6b10834a5c637e1b62a1d8c721d59d3e3bd43202d9bb6968c5266c",
+          "bytes": 1052,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": false,
+          "file_tool_description_serialized": true
+        }
+      }
+    },
+    "markdown-xml_typed": {
+      "tool_presentation": "markdown",
+      "tool_calls": "xml_typed",
+      "render": {
+        "with-source": {
+          "rendered": true,
+          "sha256": "65ae73424b8ba558ae74f9a81142a13582074386071d57a99988ed7d530ac88b",
+          "bytes": 2164,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": true,
+          "file_tool_description_serialized": true
+        },
+        "omission": {
+          "rendered": true,
+          "sha256": "fe94033c130471e9030c4bbfb5cc2be7acbb63e4ac58da09519ad615e25d9354",
+          "bytes": 1496,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": false,
+          "file_tool_description_serialized": true
+        }
+      }
+    },
+    "json-xml": {
+      "tool_presentation": "json",
+      "tool_calls": "xml",
+      "render": {
+        "with-source": {
+          "rendered": true,
+          "sha256": "663b12e7d90ac4cca4b5af77077f70a34f1a6a58f1fedfd69780f6b7603c8ffa",
+          "bytes": 2054,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": true,
+          "file_tool_description_serialized": true
+        },
+        "omission": {
+          "rendered": true,
+          "sha256": "1874bee18d8f3ceb5238126f6ffbc2c702bef7e650d2c7c691dd134a1e6c9a12",
+          "bytes": 1386,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": false,
+          "file_tool_description_serialized": true
+        }
+      }
+    },
+    "json-json": {
+      "tool_presentation": "json",
+      "tool_calls": "json",
+      "render": {
+        "with-source": {
+          "rendered": true,
+          "sha256": "99c81679e326062385c8bc62520287f464ec2d329108ee99a3089e97bb92c641",
+          "bytes": 1835,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": true,
+          "file_tool_description_serialized": true
+        },
+        "omission": {
+          "rendered": true,
+          "sha256": "004a45190a45b60c24380cc82add6dc89d51a8e7f521e4f822560aa7e7aa3207",
+          "bytes": 1167,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": false,
+          "file_tool_description_serialized": true
+        }
+      }
+    },
+    "json-xml_typed": {
+      "tool_presentation": "json",
+      "tool_calls": "xml_typed",
+      "render": {
+        "with-source": {
+          "rendered": true,
+          "sha256": "9e8ea9c24531557eb225e73f2fed480c39c77f294c8e78b3b6fde29719fc99e4",
+          "bytes": 2279,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": true,
+          "file_tool_description_serialized": true
+        },
+        "omission": {
+          "rendered": true,
+          "sha256": "adcc734daf3e66fd8699f58581d8d3d4e2a6e5079bbd074fd6b0e06e0a844565",
+          "bytes": 1611,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": false,
+          "file_tool_description_serialized": true
+        }
+      }
+    },
+    "xml-xml": {
+      "tool_presentation": "xml",
+      "tool_calls": "xml",
+      "render": {
+        "with-source": {
+          "rendered": true,
+          "sha256": "c6bde4cdd76394ffcddefb631b6749f867c31b9f36dec2d857afedd1f6c4fc6b",
+          "bytes": 2012,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": true,
+          "file_tool_description_serialized": true
+        },
+        "omission": {
+          "rendered": true,
+          "sha256": "4c23e82bf5068e1050d4aa8b2220adc4129dd6ace9c7578ae5800c51c4f311f6",
+          "bytes": 1344,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": false,
+          "file_tool_description_serialized": true
+        }
+      }
+    },
+    "xml-json": {
+      "tool_presentation": "xml",
+      "tool_calls": "json",
+      "render": {
+        "with-source": {
+          "rendered": true,
+          "sha256": "82c300280dff872070ee76e214af301bf73108bd66dfedde5df1462deb3ed574",
+          "bytes": 1793,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": true,
+          "file_tool_description_serialized": true
+        },
+        "omission": {
+          "rendered": true,
+          "sha256": "19ba230b4b61c5dbe810a53c9853d7c5dfa33f030070336cb723890a9d828b0d",
+          "bytes": 1125,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": false,
+          "file_tool_description_serialized": true
+        }
+      }
+    },
+    "xml-xml_typed": {
+      "tool_presentation": "xml",
+      "tool_calls": "xml_typed",
+      "render": {
+        "with-source": {
+          "rendered": true,
+          "sha256": "6b37bcd42de809461500dab2a4e03cc581cd0e176b4b5cd39a4b78dfc2ec513d",
+          "bytes": 2237,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": true,
+          "file_tool_description_serialized": true
+        },
+        "omission": {
+          "rendered": true,
+          "sha256": "530dad61dfe2012bdbbef5f57b2106f2f41dd65161e143d062397f516c5737b2",
+          "bytes": 1569,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": false,
+          "file_tool_description_serialized": true
+        }
+      }
+    }
+  }
+}

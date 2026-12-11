@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-11",
+  "scope": "Same initial native prefill position on both Mistral final-only packet variants, sampled passively",
+  "native_command_sha256": "4f363a5353c000b161e1a19ad3d6af1ab22fdfdb3a9a2db1faa58d3963304a83",
+  "exact_file_count_in_each": 6,
+  "resident_ceiling_gib": 3.5,
+  "original_archive_window_sha256": "76c7a81b4d878a6cc474a7e53d756147ed8aab8c75b2fa760dd19504efe921b5",
+  "deduplicated_window_receipt_sha256": "3fda0d6333a3f35a7fc8cc03cf9d0274b50b92bcaa19c4284a0be57d234a7d02",
+  "arms": {
+    "archived": {
+      "packet_sha256": "b4ea5ac02ed9917fb17327e75b2973359f3fa1a05e4d7c946ca96d7a029069b2",
+      "start_tokens": 1344,
+      "end_tokens": 1472,
+      "sample_seconds": 20.4972112,
+      "e_volume_read_bytes": 0,
+      "e_volume_read_operations": 0,
+      "process_fault_delta": 4826281,
+      "process_cpu_seconds": 79.5,
+      "available_ram_start_bytes": 6293729280,
+      "available_ram_end_bytes": 6248022016
+    },
+    "deduplicated": {
+      "packet_sha256": "a626a001e8285e1a1510c00ed6268168e17ae205ba71e395e924757f07c9c4d1",
+      "start_tokens": 1344,
+      "end_tokens": 1440,
+      "sample_seconds": 20.81300000000192,
+      "e_volume_read_bytes": 16384,
+      "e_volume_read_operations": 1,
+      "process_fault_delta": 4816111,
+      "process_cpu_seconds": 81.46875,
+      "available_ram_start_bytes": 6299553792,
+      "available_ram_end_bytes": 6323081216
+    }
+  },
+  "interpretation": "Both short windows showed almost no E: volume reads and about 4.8 million process faults. Process faults can include soft faults, and the E: counters cover all volume activity. These are phase snapshots and neither total decode performance nor answer scores. Unequal native reporting batches yield 128 versus 96 newly counted tokens over about 21 seconds."
+}

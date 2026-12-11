@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-11",
+  "scope": "Exact K2 Horizon MoVA variant prefixes and offline Windows native chat rendering, no weights loaded or model replies",
+  "renderer_sha256": "b79abcea2c96d911356c5264990205e65cd51f87bf5ac91d280a7dba7fdeb877",
+  "effort_probe_sha256": "6d13a19c2ab64d5158de807f525b00eb3ee5cf3993c17736e3180169a2fbb3ef",
+  "common_dll_sha256": "412d2edcbe5dde351fcd2c29fc364e21f7c27afea8fedf216c0ae34ff4f5df72",
+  "input_listing_sha256": "7cefee5024cb4741fcff1799606af3b78e5fb6ea1de1a164ee8e731f045fc620",
+  "results": {
+    "Q1_0": {
+      "artifact_sha256": "2d952179ee86f720c449c7c7c1266d7e795e1cc2e76fd8071f26f111915f1025",
+      "bounded_prefix_bytes": 12582912,
+      "bounded_prefix_sha256": "be6f1f08a537dc67b9b3b4e5b55e7757e6ce0257ad1fd2bbb27a5fa247962e0a",
+      "metadata_bytes": 11440337,
+      "selected_architecture_fields": {
+        "general.architecture": "k2-horizon",
+        "k2-horizon.block_count": 48,
+        "k2-horizon.context_length": 524288,
+        "k2-horizon.embedding_length": 2560,
+        "k2-horizon.feed_forward_length": 6144,
+        "k2-horizon.attention.head_count": 32,
+        "k2-horizon.attention.head_count_kv": 8,
+        "k2-horizon.rope.freq_base": 10000000.0,
+        "k2-horizon.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+        "k2-horizon.expert_count": 100,
+        "k2-horizon.expert_used_count": 8,
+        "k2-horizon.attention.key_length": 128,
+        "k2-horizon.attention.value_length": 128,
+        "k2-horizon.attention.group_norm_groups": 2,
+        "k2-horizon.rope.dimension_count": 128,
+        "k2-horizon.expert_feed_forward_length": 768,
+        "k2-horizon.leading_dense_block_count": 3,
+        "k2-horizon.moe_every_n_layers": 1,
+        "k2-horizon.expert_shared_count": 1,
+        "k2-horizon.expert_weights_norm": true,
+        "k2-horizon.expert_shared_feed_forward_length": 768,
+        "k2-horizon.expert_weights_scale": 2.5,
+        "k2-horizon.expert_gating_func": 2,
+        "k2-horizon.attention.value_expert_count": 64,
+        "k2-horizon.attention.value_expert_used_count": 4,
+        "tokenizer.ggml.pre": "k2-horizon",
+        "tokenizer.ggml.bos_token_id": 0,
+        "tokenizer.ggml.eos_token_id": 1,
+        "tokenizer.ggml.add_bos_token": true
+      },
+      "embedded_template_sha256": "f6e3cd6dbf0f95016fff531f41f921dee541025733c14580a881cf5a5f9fa750",
+      "serialized_tool_fixture": {
+        "with-source": {
+          "rendered": true,
+          "sha256": "f80d69ac4643bfe01c6255a6a5bdabb0609c9895b10c378b529f81155f70a17e",
+          "bytes": 1939,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": true,
+          "file_tool_description_serialized": true
+        },
+        "omission": {
+          "rendered": true,
+          "sha256": "1e43767673bbb6561d457eff5e303e30e13e6a1086b95cf99d2bdd25d998961b",
+          "bytes": 1271,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": false,
+          "file_tool_description_serialized": true
+        }
+      },
+      "named_effort_probe": {
+        "default": {
+          "rendered": true,
+          "sha256": "30f88d1129417e4b86a36c2c1996ec5e38b99d1d8964232e7bea0c5611f086bb"
+        },
+        "none": {
+          "rendered": false,
+          "sha256": null
+        },
+        "minimal": {
+          "rendered": false,
+          "sha256": null
+        },
+        "low": {
+          "rendered": true,
+          "sha256": "6b9fe1b41193940c8cda15f58eb0d7fde115a95cd44038cf7e9dcaf539d9509a"
+        },
+        "medium": {
+          "rendered": true,
+          "sha256": "90cbcf4bf706551bc92968c80a7d391008bc0b0fb06cfca635536077dcb9d69a"
+        },
+        "high": {
+          "rendered": true,
+          "sha256": "30f88d1129417e4b86a36c2c1996ec5e38b99d1d8964232e7bea0c5611f086bb"
+        },
+        "xhigh": {
+          "rendered": false,
+          "sha256": null
+        },
+        "max": {
+          "rendered": false,
+          "sha256": null
+        },
+        "numeric-0.55": {
+          "rendered": false,
+          "sha256": null
+        },
+        "numeric-1.0": {
+          "rendered": false,
+          "sha256": null
+        },
+        "ultra": {
+          "rendered": false,
+          "sha256": null
+        }
+      },
+      "literal_reasoning_effort_variable": true,
+      "literal_enable_thinking_variable": true
+    },
+    "IQ2_XXS": {
+      "artifact_sha256": "fbb995491ce8b999d644f53ec47cfee931e9e4f40f2e09c5f59af1223ee9e397",
+      "bounded_prefix_bytes": 12582912,
+      "bounded_prefix_sha256": "a46f9912d1a4ad36d8abe9ca68268e7a42a0bef492cc0a7f6ec46ad0ba2dc711",
+      "metadata_bytes": 11449089,
+      "selected_architecture_fields": {
+        "general.architecture": "k2-horizon",
+        "k2-horizon.block_count": 48,
+        "k2-horizon.context_length": 524288,
+        "k2-horizon.embedding_length": 2560,
+        "k2-horizon.feed_forward_length": 6144,
+        "k2-horizon.attention.head_count": 32,
+        "k2-horizon.attention.head_count_kv": 8,
+        "k2-horizon.rope.freq_base": 10000000.0,
+        "k2-horizon.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+        "k2-horizon.expert_count": 100,
+        "k2-horizon.expert_used_count": 8,
+        "k2-horizon.expert_gating_func": 2,
+        "k2-horizon.attention.key_length": 128,
+        "k2-horizon.attention.value_length": 128,
+        "k2-horizon.attention.group_norm_groups": 2,
+        "k2-horizon.rope.dimension_count": 128,
+        "k2-horizon.expert_feed_forward_length": 768,
+        "k2-horizon.leading_dense_block_count": 3,
+        "k2-horizon.moe_every_n_layers": 1,
+        "k2-horizon.expert_shared_count": 1,
+        "k2-horizon.expert_weights_norm": true,
+        "k2-horizon.expert_shared_feed_forward_length": 768,
+        "k2-horizon.expert_weights_scale": 2.5,
+        "k2-horizon.attention.value_expert_count": 64,
+        "k2-horizon.attention.value_expert_used_count": 4,
+        "tokenizer.ggml.pre": "k2-horizon",
+        "tokenizer.ggml.bos_token_id": 0,
+        "tokenizer.ggml.eos_token_id": 1,
+        "tokenizer.ggml.add_bos_token": true
+      },
+      "embedded_template_sha256": "a892cd0b0195599f283a8c706787520d9a6747640efb2f4dec4144b0abb62590",
+      "serialized_tool_fixture": {
+        "with-source": {
+          "rendered": true,
+          "sha256": "dea618646558f8505e96fa0df14a5bc3cc9bde89e71a3d5b95219a1233b75f26",
+          "bytes": 1938,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": true,
+          "file_tool_description_serialized": true
+        },
+        "omission": {
+          "rendered": true,
+          "sha256": "22cf196863f5321c2d25b98aa893e595a99f7a6d3f66ff6c9540043a8b956ed0",
+          "bytes": 1270,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": false,
+          "file_tool_description_serialized": true
+        }
+      },
+      "named_effort_probe": {
+        "default": {
+          "rendered": true,
+          "sha256": "30f88d1129417e4b86a36c2c1996ec5e38b99d1d8964232e7bea0c5611f086bb"
+        },
+        "none": {
+          "rendered": false,
+          "sha256": null
+        },
+        "minimal": {
+          "rendered": false,
+          "sha256": null
+        },
+        "low": {
+          "rendered": true,
+          "sha256": "6b9fe1b41193940c8cda15f58eb0d7fde115a95cd44038cf7e9dcaf539d9509a"
+        },
+        "medium": {
+          "rendered": true,
+          "sha256": "90cbcf4bf706551bc92968c80a7d391008bc0b0fb06cfca635536077dcb9d69a"
+        },
+        "high": {
+          "rendered": true,
+          "sha256": "30f88d1129417e4b86a36c2c1996ec5e38b99d1d8964232e7bea0c5611f086bb"
+        },
+        "xhigh": {
+          "rendered": false,
+          "sha256": null
+        },
+        "max": {
+          "rendered": false,
+          "sha256": null
+        },
+        "numeric-0.55": {
+          "rendered": false,
+          "sha256": null
+        },
+        "numeric-1.0": {
+          "rendered": false,
+          "sha256": null
+        },
+        "ultra": {
+          "rendered": false,
+          "sha256": null
+        }
+      },
+      "literal_reasoning_effort_variable": true,
+      "literal_enable_thinking_variable": false
+    },
+    "official-Q4_K_M": {
+      "artifact_sha256": "513dd78590ac29135a7cea5a99865d57d65291b1f857a8904fb9b1878d4f4cbd",
+      "bounded_prefix_bytes": 18874368,
+      "bounded_prefix_sha256": "4ccb5a194eafbf8ba34b6272c6f353dc9fdd184de6240c9a4113df74ac8150a3",
+      "metadata_bytes": 11439996,
+      "selected_architecture_fields": {
+        "general.architecture": "k2-horizon",
+        "k2-horizon.block_count": 48,
+        "k2-horizon.context_length": 524288,
+        "k2-horizon.embedding_length": 2560,
+        "k2-horizon.feed_forward_length": 6144,
+        "k2-horizon.attention.head_count": 32,
+        "k2-horizon.attention.head_count_kv": 8,
+        "k2-horizon.rope.freq_base": 10000000.0,
+        "k2-horizon.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+        "k2-horizon.expert_count": 100,
+        "k2-horizon.expert_used_count": 8,
+        "k2-horizon.attention.key_length": 128,
+        "k2-horizon.attention.value_length": 128,
+        "k2-horizon.attention.group_norm_groups": 2,
+        "k2-horizon.rope.dimension_count": 128,
+        "k2-horizon.expert_feed_forward_length": 768,
+        "k2-horizon.leading_dense_block_count": 3,
+        "k2-horizon.moe_every_n_layers": 1,
+        "k2-horizon.expert_shared_count": 1,
+        "k2-horizon.expert_weights_norm": true,
+        "k2-horizon.expert_shared_feed_forward_length": 768,
+        "k2-horizon.expert_weights_scale": 2.5,
+        "k2-horizon.expert_gating_func": 2,
+        "k2-horizon.attention.value_expert_count": 64,
+        "k2-horizon.attention.value_expert_used_count": 4,
+        "tokenizer.ggml.pre": "k2-horizon",
+        "tokenizer.ggml.bos_token_id": 0,
+        "tokenizer.ggml.eos_token_id": 1,
+        "tokenizer.ggml.add_bos_token": true
+      },
+      "embedded_template_sha256": "f6e3cd6dbf0f95016fff531f41f921dee541025733c14580a881cf5a5f9fa750",
+      "serialized_tool_fixture": {
+        "with-source": {
+          "rendered": true,
+          "sha256": "f80d69ac4643bfe01c6255a6a5bdabb0609c9895b10c378b529f81155f70a17e",
+          "bytes": 1939,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": true,
+          "file_tool_description_serialized": true
+        },
+        "omission": {
+          "rendered": true,
+          "sha256": "1e43767673bbb6561d457eff5e303e30e13e6a1086b95cf99d2bdd25d998961b",
+          "bytes": 1271,
+          "file_body_literal_present": false,
+          "exact_json_file_return_present": false,
+          "file_tool_description_serialized": true
+        }
+      },
+      "named_effort_probe": {
+        "default": {
+          "rendered": true,
+          "sha256": "30f88d1129417e4b86a36c2c1996ec5e38b99d1d8964232e7bea0c5611f086bb"
+        },
+        "none": {
+          "rendered": false,
+          "sha256": null
+        },
+        "minimal": {
+          "rendered": false,
+          "sha256": null
+        },
+        "low": {
+          "rendered": true,
+          "sha256": "6b9fe1b41193940c8cda15f58eb0d7fde115a95cd44038cf7e9dcaf539d9509a"
+        },
+        "medium": {
+          "rendered": true,
+          "sha256": "90cbcf4bf706551bc92968c80a7d391008bc0b0fb06cfca635536077dcb9d69a"
+        },
+        "high": {
+          "rendered": true,
+          "sha256": "30f88d1129417e4b86a36c2c1996ec5e38b99d1d8964232e7bea0c5611f086bb"
+        },
+        "xhigh": {
+          "rendered": false,
+          "sha256": null
+        },
+        "max": {
+          "rendered": false,
+          "sha256": null
+        },
+        "numeric-0.55": {
+          "rendered": false,
+          "sha256": null
+        },
+        "numeric-1.0": {
+          "rendered": false,
+          "sha256": null
+        },
+        "ultra": {
+          "rendered": false,
+          "sha256": null
+        }
+      },
+      "literal_reasoning_effort_variable": true,
+      "literal_enable_thinking_variable": true
+    }
+  }
+}
