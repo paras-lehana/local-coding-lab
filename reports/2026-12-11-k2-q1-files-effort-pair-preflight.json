@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-11",
+  "scope": "Dry command, fixture and memory-floor comparison; no model loaded.",
+  "effort_pair": {
+    "low": {
+      "selected_effort": "low",
+      "native_args_sha256": "524a0229ef26c510dfa07ca72a441121c0bd56dc4bc9070ae627738350044a35",
+      "original_native_args_sha256": "bd0bb41fa6f2660406ef281ee7d96f57a02654d284742db57f51aff9f9da6bcc",
+      "floors": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 3.5,
+      "cache": "4096 f16 CPU, one slot",
+      "reasoning_budget": 128,
+      "operator_sha256": "cb7648fdab79998aa5c5034638bf4c00ba8cb71a3fc9bc4c1b2acb21f95723ff",
+      "contract": {
+        "source_pins_sha256": "84f15863a695c3de7ad8b5fe5158c9fc3746823b4706cb98bb9defa2c3f754be",
+        "question_sha256": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+        "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+        "workflow_deadline_seconds": 1200,
+        "output_tokens_per_turn": 768
+      },
+      "artifact_route_sha256": "9d63a2464535138218e70c417f448fd85f81cddf8e4a901127525e153118ab5e"
+    },
+    "high": {
+      "selected_effort": "high",
+      "native_args_sha256": "223cc3671745b6ab516f4a20245b6197a807e3afedefad031062fa95b415cee8",
+      "original_native_args_sha256": "bd0bb41fa6f2660406ef281ee7d96f57a02654d284742db57f51aff9f9da6bcc",
+      "floors": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 3.5,
+      "cache": "4096 f16 CPU, one slot",
+      "reasoning_budget": 128,
+      "operator_sha256": "cb7648fdab79998aa5c5034638bf4c00ba8cb71a3fc9bc4c1b2acb21f95723ff",
+      "contract": {
+        "source_pins_sha256": "84f15863a695c3de7ad8b5fe5158c9fc3746823b4706cb98bb9defa2c3f754be",
+        "question_sha256": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+        "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+        "workflow_deadline_seconds": 1200,
+        "output_tokens_per_turn": 768
+      },
+      "artifact_route_sha256": "9d63a2464535138218e70c417f448fd85f81cddf8e4a901127525e153118ab5e"
+    }
+  },
+  "additional_kv_reservation_mib": 384.0,
+  "serial_order": "After the matched dense Qwen 5 GiB coding runner. Require a clean K2 short qualification plus a complete visible response.",
+  "same_prompt_and_native_budget": true
+}

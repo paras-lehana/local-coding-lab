@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · prepare the next K2 file test during transfer.** Verified low and high file commands using an in-process mock transfer record and confirmed the exact executable argument difference and benchmark fixture pins. Registered the waiting worker behind the 5 GiB dense Qwen replay. The file run still requires a complete visible short answer and a clean K2 Job closure. [K2 follow-up](../reports/2026-12-11-k2-q1-files-effort-pair-preflight.json)
+
 **11 December · continue to the K2 transfer after dense Qwen.** Validated the original code streams and both native closure hashes. Compared PerfOS standby plus free pages against the Windows available-RAM counter. Verified the one-file rotation receipt and observed the active K2 transfer. [Transition evidence](../reports/2026-12-11-qwen32-coding-page-lists-and-k2-handoff.json)
 
 **11 December · verify the CPU operation used by the incoming K2 model.** Executed one small synthetic routed matrix multiply with the pinned runtime DLLs, then matched Q1_0 type IDs in the exact attention-value and feed-forward tensor headers. The result checks the operation and leaves the full checkpoint load and coding tests open. [K2 operation evidence](../reports/2026-12-11-k2-q1-native-routed-operation-preflight.json)

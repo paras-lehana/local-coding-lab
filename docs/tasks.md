@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · queue the K2 frozen file effort pair.** Dry-verified identical native arguments except the low/high effort value, with a shared 128-token reasoning cap, frozen source pins and a 4K f16 CPU slot. Added the 384 MiB extra KV estimate to the earlier RAM admission margin. The pair waits for clean K2 qualification and the existing 5 GiB dense replay. [File effort preflight](../reports/2026-12-11-k2-q1-files-effort-pair-preflight.json)
+
 **11 December · close dense Qwen coding and start K2 transfer.** Verified the incomplete 1,410-character Python stream and the original SQLite completion. The passive page-list samples saw **4.89→8.97 GiB** available across the clean exit. Most pre-exit available memory was already reclaimable standby. K2 admitted and began its transfer after exact-file Qwen3-14B rotation. [Closed coding receipt](../reports/2026-12-11-qwen32-iq2-coding-ws4-closed.json) · [Memory and handoff](../reports/2026-12-11-qwen32-coding-page-lists-and-k2-handoff.json)
 
 **11 December · test the K2 Q1 routed operation in the shipped CPU backend.** Matched the bounded Q1 GGUF directory to the queued transfer and checked that all 180 routed projections use Q1_0. The exact Haswell DLL computed a tiny two-expert operation with maximum relative error 0.0061%. No model was loaded. [Native operation result](../reports/2026-12-11-k2-q1-native-routed-operation-preflight.json)
