@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · prepare the next measured table during the Sarvam download.** Verified every previously published attempt and checked the split ledger and page bytes for the Flint, Coder and K2 append. Documented the preserved facts, timeouts and archive scores with the publication pointer still on the previous ledger. [Preview receipt](../reports/2026-12-12-flint-coder-k2-extended-ledger-preview.json)
+
 **12 December · follow K2 into the Sarvam transfer.** Verified K2's terminal stream against the saved response and applied the frozen metadata grader to the archived-source diagnostic. Verified both exact-file rotations and read the size of the growing Sarvam partial through a shared handle. [Closure and transfer evidence](../reports/2026-12-12-k2-q8-archived-final-and-sarvam-transfer.json)
 
 **12 December · follow the file-grounding retry into K2.** Verified the Coder question, its path-list suffix and native tool schema. Captured the incomplete Coder stream with zero verified reads, then verified K2's exact replay payload and the six archived source bodies. [Result and handoff](../reports/2026-12-12-coder32-linked-file-deadline-and-k2-handoff.json)
