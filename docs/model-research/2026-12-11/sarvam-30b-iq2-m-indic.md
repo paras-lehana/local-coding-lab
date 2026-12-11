@@ -1,5 +1,24 @@
 # Sarvam 30B Indic IQ2_M on the Windows RTX 3080
 
+**12 December · first native replies.** The compact file passed its full
+SHA-256 check. The mapped CPU profile used one 2K slot, f16 KV (38 MiB),
+four threads, batch and microbatch 32, and a 3.5 GiB working-set ceiling.
+Available RAM reached a minimum of 8.16 GiB at admission and 4.60 GiB during
+the sampled trial. The owned Job exited with unchanged monitored history.
+[Exact file and case receipts](../../../reports/2026-12-12-sarvam30-indic-thinking-literal-qualification.json)
+
+| Requested mode | English literal | Hindi path |
+|---|---|---|
+| Off, with one rendered nothink marker | 39.125 s, 192 output tokens, reasoning only | 37.953 s, 192 output tokens, reasoning only |
+| On | Exact READY in 17.703 s, 92 output tokens | 38.750 s, 192 output tokens, reasoning only |
+
+Both off renders inserted the marker, but the model still used the entire
+output allowance for reasoning. The Hindi cases never delivered a visible
+path, so character accuracy remains open. First test an explicit native
+reasoning budget on both prompts. Separately raise only the total allowance
+with thinking on. The official Q4, six-file grounding, frozen code, occupied
+context and editor cases are pending.
+
 **12 December · begin the pinned Indic transfer.** Available RAM cleared the **7.625 GiB** threshold on two readings. Exact reported K2 and Coder weights were rotated after restore verification, raising available disk space to **23.83 GiB** against the **22.78 GiB** gate. A shared handle confirmed bytes in the partial file. Full verification and the native English and Hindi pairs are pending. [Transfer and restore receipts](../../../reports/2026-12-12-k2-q8-archived-final-and-sarvam-transfer.json)
 
 **11 December · recover the Sarvam 30B Indic handoff.** The previous observer stopped before download. The new serial plan retries Coder 32B code and linked files, then K2's archived final, using their reviewed compact q8 profiles. An admitted Sarvam attempt needs **22.78 GiB** for transfer with the ordinary **12.5 GiB** reserve, and **7.625 GiB** available RAM and **12 GiB** commit. If rotation is still required, only the pinned inactive K2 and Coder files are eligible after published reports, immutable restore and full local checks. All unfinished cases remain open. [Evidence](../../../reports/2026-12-11-sarvam30-after-inactive-weight-rotation-preflight.json)

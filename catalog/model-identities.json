@@ -1,6 +1,6 @@
 {
   "schema": "local-coding-lab-model-identities-v1",
-  "review_date": "2026-12-11",
+  "review_date": "2026-12-12",
   "scope": "Conservative trained-checkpoint identity audit; configuration counts and full benchmark completion are separate.",
   "policy": [
     "Quantization cache type placement runtime engine and effort variations never add a trained model identity.",
@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 55,
+  "declared_observed_identity_count": 56,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1837,7 +1837,29 @@
       "checklist_complete": false,
       "checklist_reference": "docs/model-research/2026-12-11/deepseek-r1-distill-32b-iq2.md",
       "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "sarvamai/sarvam-30b",
+      "display_name": "Sarvam 30B Indic IQ2_M",
+      "stage": "response_observed",
+      "artifact_sha256": "c67b7b403dcdf27c08bd319125e3c4d09e45cc213d0bf4f2e4900aa2ca55d62b",
+      "evidence_reference": "reports/2026-12-12-sarvam30-indic-thinking-literal-qualification.json",
+      "evidence_sha256": "07f9f0c84e14c1047566e236181af14f67b686ab032173be383597742cef4520",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "One exact native English terminal literal. Both Hindi attempts and English thinking off generated reasoning only and reached the output cap. No file or coding grade.",
+      "source": {
+        "repo": "sarvamai/sarvam-30b",
+        "revision": "2784c524a2f2a08f597adc5530d13ec66079e347",
+        "url": "https://huggingface.co/sarvamai/sarvam-30b/tree/2784c524a2f2a08f597adc5530d13ec66079e347",
+        "license": "apache-2.0",
+        "architecture": "sarvam_moe",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "model_report": "docs/model-research/2026-12-11/sarvam-30b-iq2-m-indic.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-11/sarvam-30b-iq2-m-indic.md",
+      "checklist_status": "incomplete"
     }
   ],
-  "public_report_pins_reviewed_utc": "2026-12-11T12:56:46Z"
+  "public_report_pins_reviewed_utc": "2026-12-11T21:24:36Z"
 }

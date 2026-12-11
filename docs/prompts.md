@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**12 December · December article follow-up.** Reread the methodology,
+reporting checklist and supplied article decisions. Preserve separate claims
+for Qwen4 prefill, Strata and Tandem expert placement, learned adapters, and
+compact-model formats. Record the two-stage batch test and final-delivery
+analysis for thinking controls. Verify Sarvam's English and Hindi results from
+its owned Job receipts. [Article table](../articles.md) · [Updated plan](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md) · [Sarvam run](../reports/2026-12-12-sarvam30-indic-thinking-literal-qualification.json)
+
 **12 December · prepare the next measured table during the Sarvam download.** Verified every previously published attempt and checked the split ledger and page bytes for the Flint, Coder and K2 append. Documented the preserved facts, timeouts and archive scores with the publication pointer still on the previous ledger. [Preview receipt](../reports/2026-12-12-flint-coder-k2-extended-ledger-preview.json)
 
 **12 December · follow K2 into the Sarvam transfer.** Verified K2's terminal stream against the saved response and applied the frozen metadata grader to the archived-source diagnostic. Verified both exact-file rotations and read the size of the growing Sarvam partial through a shared handle. [Closure and transfer evidence](../reports/2026-12-12-k2-q8-archived-final-and-sarvam-transfer.json)

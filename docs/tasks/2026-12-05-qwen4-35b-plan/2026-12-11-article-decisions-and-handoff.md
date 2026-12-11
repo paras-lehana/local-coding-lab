@@ -1,5 +1,11 @@
 # 11 December 2026 · article findings and test handoff
 
+**12 December · ranked status.** Sarvam 30B is the **56th of 58** observed
+trained checkpoints. Exact READY qualified the CPU 2K profile. Both Hindi
+arms had no visible final. GPT-OSS 20B and Bolt 74B remain the first-reply
+gaps. Qwen4 Q4 still leads instruction fidelity and the measured saved edit.
+[Current article decisions and test order](../2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md#12-december-status-and-changes-from-the-articles) · [Sarvam results](../../../reports/2026-12-12-sarvam30-indic-thinking-literal-qualification.json)
+
 **12 December · recover the Qwen4 same-chat changed-rule handoff.** Reuse the exact verified Continue edit and three-GiB CPU profile. The offline controls matched the automatic tool call and rejected both a changed tool ID and a cancelled stream. The owner-scoped workbench waits after the recovered Sarvam and ledger-preview queue. Live work retains the **9 GiB** entry and **3 GiB** stopping floors. The new save and fresh rule read remain pending. [Evidence](../../../reports/2026-12-12-qwen4-continue-changed-rule-after-recovered-sarvam-preflight.json)
 
 **11 December · both compact Flint memory profiles finished the same three coding cases.** At 3.5 → 2.5 GiB, SQLite took **77.66 → 149.14 s**, Python **156.41 → 224.05 s**, and TypeScript **88.63 → 155.23 s**. All three exact inputs and visible answers matched. Both Jobs closed with unchanged monitored events. The isolated behavior grades are queued. [Evidence](../../../reports/2026-12-11-flint11-matched-ws25-ws35-frozen-code-closed.json)

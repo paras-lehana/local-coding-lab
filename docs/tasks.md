@@ -1,5 +1,20 @@
 # Task log — Local Coding Lab
 
+**12 December · start the Mistral coding scope.** The Qwen4 same-chat setter
+reached at most **8.32 GiB** available across 12 samples. Its **9 GiB** entry
+floor deferred the workbench before a native load or request. Mistral Small
+then admitted its separate frozen code profile. The prior saved Qwen4 edit
+still carries its isolated grade. [Closed Qwen4 admission receipt](../reports/2026-12-12-qwen4-continue-changed-rule-admission-deferred.json)
+
+**12 December · qualify Sarvam 30B and update the article plan.** Full transfer
+integrity passed. Exact READY arrived in **17.703 s** with thinking on. Both
+Hindi settings and English off exhausted 192 tokens with no visible answer.
+The compact CPU scope closed cleanly. Verified replies now cover **56/58**
+trained identities. GPT-OSS 20B and Bolt 74B still await first replies. A
+separate ledger preview carries **1,511 attempts and 1,652 configurations**
+and retains all **1,496** published attempt seals.
+[Sarvam receipts](../reports/2026-12-12-sarvam30-indic-thinking-literal-qualification.json) · [Rankings and article decisions](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)
+
 **12 December · verify the expanded ledger during Sarvam's transfer.** Read back the split ledger, manifest and all 22 page digests. Added Coder's two code deadlines and one file deadline, plus K2's terminal archived answer and failed JSON check, to the already verified Flint append. The preview records both exact retired files and leaves their remaining coverage open. The transfer retained **about 1.00 GiB** beyond its outstanding bytes and disk reserve. [Verified ledger preview](../reports/2026-12-12-flint-coder-k2-extended-ledger-preview.json)
 
 **12 December · finish the K2 archived replay and start Sarvam's exact transfer.** K2 returned **803 visible characters** and stopped normally at **642.656 s**. The raw reply failed JSON parsing, leaving facts and citations unscored. After the clean Job exit, Sarvam's entry sampled **8.20 and 8.16 GiB** available RAM. Exact verified rotation of the K2 and Coder GGUF files brought E: to **23.83 GiB** free against a **22.78 GiB** transfer gate. The pinned Sarvam download is progressing. The full SHA-256 and first model reply remain pending. [K2 outcome and transfer evidence](../reports/2026-12-12-k2-q8-archived-final-and-sarvam-transfer.json)

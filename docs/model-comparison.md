@@ -1,5 +1,11 @@
 # Current model comparison
 
+**12 December · Sarvam 30B Indic IQ2_M.** At 2K with CPU f16 KV, thinking on
+produced exact READY in **17.703 s**. English off and both Hindi arms emitted
+only reasoning up to the 192-token cap. This qualifies a new model identity.
+Its linked-file, code and Hindi fidelity grades remain open.
+[Four literal results](../reports/2026-12-12-sarvam30-indic-thinking-literal-qualification.json) · [Model report](model-research/2026-12-11/sarvam-30b-iq2-m-indic.md)
+
 **12 December · follow up on Flint 1.1's Python result.** The unchanged implementation that passed **34/34** frozen behavior checks accepted Boolean capacity and let a NaN TTL entry survive an advance of 1,000,000 seconds. K2's high/512 implementation had the same outcomes on the separate constructor checks. [Flint diagnostic](../reports/2026-12-12-flint11-ttl-constructor-diagnostics.json) · [K2 diagnostic](../reports/2026-12-11-k2-high512-heldout-and-compact-queue-closure.json)
 
 **12 December · Flint 1.1 intact UD-IQ2_XXS.** The 4K CPU f16 replies passed **34/34** Python behavior checks inside a Markdown fence, **24/26** strict TypeScript checks and **0/20** SQLite checks. The 2.5 and 3.5 GiB working-set profiles returned the same three implementations. Count one grade per implementation. The earlier **11/12** broad coding result is from the original Flint UD-IQ3_XXS. [Matched Flint 1.1 grades](../reports/2026-12-12-flint11-matched-coding-isolated-grades.json)

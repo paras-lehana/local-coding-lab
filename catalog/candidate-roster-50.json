@@ -1,9 +1,9 @@
 {
   "schema": "local-coding-lab-candidate-roster-v1",
-  "review_date": "2026-12-11",
+  "review_date": "2026-12-12",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "55 distinct response-observed identities across 58 source-pinned targets. Three targets await a sealed reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
+  "counting_note": "56 distinct response-observed identities across 58 source-pinned targets. Two targets await a sealed reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -1074,8 +1074,8 @@
       "roster_id": "M22",
       "trained_checkpoint_id": "sarvamai/sarvam-30b",
       "name": "Sarvam30B",
-      "status": "not-tried",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "sarvamai/sarvam-30b",
         "revision": "2784c524a2f2a08f597adc5530d13ec66079e347",
@@ -1124,16 +1124,16 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "large-conditional",
-      "runtime_gate": "Exact IQ2_M first-reply pair queued after intact Flint. Full transfer and native load need fresh storage and RAM admission.",
+      "runtime_gate": "Compact IQ2_M rendered and completed an exact CPU reply. Higher precision and longer profiles require separate admission.",
       "test_question": "Hindi/Hinglish identifiers and exact protected paths alongside same code and file tasks",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "Official Q4 and compact Indic IQ2_M are immutably pinned, with exact bounded header checks. Full download is pending.",
-        "native_response": "First native English and Hindi thinking pair queued on the pinned Indic artifact. Disk admission remains open.",
+        "artifact_identity": "Exact compact IQ2_M downloaded and fully hashed. Official Q4 remains source-pinned.",
+        "native_response": "Exact English READY with thinking on. Both Hindi settings and English thinking off capped with reasoning and no final.",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "Offline serialized thinking on and off differed. The tested named low and high settings matched. Actual generation remains open.",
+        "useful_precision_and_settings": "At the common 192-token cap, both explicit off renders inserted the native marker but still streamed reasoning only. The explicit native reasoning budget and official Q4 remain open.",
         "model_specific_usp": "Compact and official vocabularies pass exact Indic round trips. Both native renders keep Hindi paths with string tool returns. Typed role-tool text parts render an empty observation.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
@@ -1141,15 +1141,19 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-11/sarvam-30b-iq2-m-indic.md",
-      "evidence_reference": "reports/2026-12-11-sarvam30-compact-tokenizer-ranges.json",
+      "evidence_reference": "reports/2026-12-12-sarvam30-indic-thinking-literal-qualification.json",
       "checklist_evidence": {
         "useful_precision_and_settings": {
           "evidence_reference": "reports/2026-12-11-sarvam30-native-template-and-tool-content.json",
           "evidence_sha256": "7d7b3af802dc45e781e4e99cdf46dacd87235fdc68c8016adc02c79c8568b57b"
         },
         "native_response": {
-          "evidence_reference": "reports/2026-12-11-sarvam30-indic-first-thinking-pair-preflight.json",
-          "evidence_sha256": "2854ceeb79d4e46517ff9e5f955ad67306e39be509bd34acf5dc8d02a6738322"
+          "evidence_reference": "reports/2026-12-12-sarvam30-indic-thinking-literal-qualification.json",
+          "evidence_sha256": "07f9f0c84e14c1047566e236181af14f67b686ab032173be383597742cef4520"
+        },
+        "artifact_identity": {
+          "evidence_reference": "reports/2026-12-12-sarvam30-indic-thinking-literal-qualification.json",
+          "evidence_sha256": "07f9f0c84e14c1047566e236181af14f67b686ab032173be383597742cef4520"
         }
       }
     },
