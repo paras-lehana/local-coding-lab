@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · continue the full model and memory checklist while admission waits.** Checked the exact Coder worker and possible memory-reclaim candidates. Verified eight pending ledger rows against the current canonical baseline and tied K2's isolated grade to the same original run instead of adding inference credit. [Ledger preflight](../reports/2026-12-11-coder32-k2-ledger-delta-verified.json) · [RAM review](../reports/2026-12-11-safe-ram-candidate-and-ledger-wait.json)
+
 **11 December · retain compact-scope deferrals and test the held-out behavior.** Verified exact Job closures and the earlier K2 original reply, then ran the two extra cases in the existing disconnected harness. The final dispositions include no fabricated file or KV grades. [Verified scope](../reports/2026-12-11-k2-high512-heldout-and-compact-queue-closure.json)
 
 **11 December · review the eleven articles and continue the native benchmark.** Read the pasted attachments, compared them with the lab's methodology and primary runtime and model sources, and updated the per-article table and ranked handoff. Added frozen settings and storage checks for article-driven portable quants. The existing native queue reached Coder's two literal replies and advanced to code while the reports were updated. [Article table](../articles.md#9-december-2026--eleven-articles-on-local-coding) · [Current decisions](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)

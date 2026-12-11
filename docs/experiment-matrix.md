@@ -1,5 +1,7 @@
 # Experiment coverage index
 
+**11 December · verify the Coder and K2 delta.** Checked **eight** append-only snapshots against the 1,454 existing seals. This covers both Coder literals, one RAM stop and four prelaunch deferrals. The K2 grade advances the original high/512 Python run with **34/34** frozen checks and the separate NaN failure. Rendering waits for the owned Coder retry and will keep the canonical index at 1,454 until verified adoption. [Reviewed row seals](../reports/2026-12-11-coder32-k2-ledger-delta-verified.json)
+
 **11 December · adopt 24 measured K2 attempts.** The canonical ledger now holds **1,454 sealed attempts across 1,602 configurations**, 132 model and quant groups, and 349 columns. All 1,430 prior seals are intact. The new rows preserve the two K2 quants, separate linked-file read coverage from final delivery, and distinguish output limits and two RAM or monitoring stops from isolated grades. All five pending model identities retain their prior status. [Current tables and CSVs](../reports/2026-12-11-experiment-tables-k2-observed-and-coding-v1/index.md) · [File and ledger hashes](../reports/2026-12-11-experiment-tables-k2-observed-and-coding-v1/manifest.json)
 
 **11 December · preview ready for the first 17 K2 attempts.** The private table rendered with **1,595 configurations**, **349 columns** and **21 pages**, preserving the previously sealed attempts. It has not been adopted. The coding and newer file rows remain a separate append. [K2 report and recorded dispositions](tasks/2026-10-24-k2-mova/2026-10-24-k2-mova-v0.9.0.md)
