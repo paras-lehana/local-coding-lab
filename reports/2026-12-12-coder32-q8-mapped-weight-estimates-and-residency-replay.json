@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-12",
+  "model": "Qwen2.5 Coder 32B Instruct IQ2_XXS, compact CPU q8_0",
+  "measured_case": "Python TTL/LRU",
+  "matched_python_request_sha256": "866194202d5e3155cd6891c789d79bcbc8f5e540c478596d030250b9ddff9daf",
+  "original_paging_report_sha256": "ad01b9e37fd62317b4207b5af97d4a87314a551ed2942bcb9590b2fcb5b8c2f1",
+  "full_process_snapshot_checks": {
+    "accepted": 0,
+    "rejected": [
+      {
+        "mapped_gguf_resident_bytes": 1624834048,
+        "snapshot_working_set_bytes": 1648635904,
+        "process_resident_before_bytes": 1610399744,
+        "process_resident_after_bytes": 1610502144
+      },
+      {
+        "mapped_gguf_resident_bytes": 1646923776,
+        "snapshot_working_set_bytes": 1666109440,
+        "process_resident_before_bytes": 1610326016,
+        "process_resident_after_bytes": 1610551296
+      },
+      {
+        "mapped_gguf_resident_bytes": 1619066880,
+        "snapshot_working_set_bytes": 1646018560,
+        "process_resident_before_bytes": 1610629120,
+        "process_resident_after_bytes": 1610510336
+      },
+      {
+        "mapped_gguf_resident_bytes": 1633992704,
+        "snapshot_working_set_bytes": 1649070080,
+        "process_resident_before_bytes": 1610444800,
+        "process_resident_after_bytes": 1610588160
+      }
+    ],
+    "source_sha256": "4b3a1ecf858a97b6d2ce8bed79ffd3d8c86b3b67899e1a3beb4396ef58bd9796",
+    "bracketing_tolerance_mib": 32
+  },
+  "single_query_random_mapped_page_samples": {
+    "exact_mapped_file_bytes": 9028250592,
+    "mapped_virtual_bytes": 9028251648,
+    "page_size_bytes": 4096,
+    "population_pages": 2204163,
+    "drawn_pages_per_sample": 32768,
+    "selection": "Simple random sampling without replacement from one verified file mapping",
+    "interval_scope": "Sampling uncertainty within each query. Host changes and measurement disagreement need separate evidence.",
+    "control": {
+      "demand_zero_control": {
+        "demand_zero": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 512,
+          "resident_pages": 0,
+          "resident_page_bytes": 0
+        },
+        "half_touched": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 512,
+          "resident_pages": 256,
+          "resident_page_bytes": 1048576
+        },
+        "all_touched": {
+          "page_bytes": 4096,
+          "unique_virtual_pages_in_ranges": 512,
+          "resident_pages": 512,
+          "resident_page_bytes": 2097152
+        }
+      },
+      "matching_map_bytes": 2097152,
+      "touched_and_resident_bytes": 2097152,
+      "wrong_file_matches": 0
+    },
+    "observations": [
+      {
+        "observed_at_utc": "2026-12-11T20:07:26.570430+00:00",
+        "seed": 11012,
+        "resident_pages_in_sample": 5851,
+        "estimated_weight_residency_bytes": 1612069714,
+        "sample_proportion_interval_bytes": [
+          1574973176,
+          1649846600
+        ],
+        "query_elapsed_seconds": 0.014999999999417923,
+        "whole_process_resident_before_bytes": 1610571776,
+        "whole_process_resident_after_bytes": 1610579968,
+        "intersects_whole_process_upper_bound": true
+      },
+      {
+        "observed_at_utc": "2026-12-11T20:07:29.632780+00:00",
+        "seed": 11013,
+        "resident_pages_in_sample": 5806,
+        "estimated_weight_residency_bytes": 1599671297,
+        "sample_proportion_interval_bytes": [
+          1562689271,
+          1637336579
+        ],
+        "query_elapsed_seconds": 0.015999999988707714,
+        "whole_process_resident_before_bytes": 1610559488,
+        "whole_process_resident_after_bytes": 1610616832,
+        "intersects_whole_process_upper_bound": true
+      },
+      {
+        "observed_at_utc": "2026-12-11T20:07:32.696813+00:00",
+        "seed": 11014,
+        "resident_pages_in_sample": 5727,
+        "estimated_weight_residency_bytes": 1577905188,
+        "sample_proportion_interval_bytes": [
+          1541126199,
+          1615372534
+        ],
+        "query_elapsed_seconds": 0.0,
+        "whole_process_resident_before_bytes": 1610600448,
+        "whole_process_resident_after_bytes": 1610428416,
+        "intersects_whole_process_upper_bound": true
+      }
+    ]
+  },
+  "page_samples_source_sha256": "8458f6536db2105fdf50e7afa5146f9ec7f0054256320eeb2d0fd66c4783d1e7",
+  "matched_2p5_gib_replay_preflight": {
+    "engine_command_sha256": "c89532ab4ee866917d038b29ecaaf903d883e26bc8153c455ecd61ab099100e6",
+    "artifact_source": {
+      "url": "https://huggingface.co/bartowski/Qwen2.5-Coder-32B-Instruct-GGUF/resolve/40b525506a4f98ed425882fa6dfc90cc8139065e/Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+      "bytes": 9028250592,
+      "revision": "40b525506a4f98ed425882fa6dfc90cc8139065e",
+      "filename": "Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+      "sha256": "6459f054204ab5c412b1240f2ab3bde4527aa6495d24156f01f38076a1bccdeb"
+    },
+    "matched_requests": {
+      "sql_islands": {
+        "request_sha256": "f35e79f24860975f70a7d5f76ef5c30dff285d2dd9c84d023ea0970f48f3c6c3",
+        "render_sha256": "47f1353f3b4ce793816f9358a386463c694f52b467cba202cde4871ef694e124",
+        "deadline_seconds": 1200,
+        "output_limit": 2048
+      },
+      "ttl_lru": {
+        "request_sha256": "866194202d5e3155cd6891c789d79bcbc8f5e540c478596d030250b9ddff9daf",
+        "render_sha256": "17ec77f0161a5da7cc67f3724aa83126f67b927b87099ae2af9c77a57e03e6ed",
+        "deadline_seconds": 1200,
+        "output_limit": 2048
+      }
+    },
+    "baseline_floors": {
+      "load_min_ram_free_gib": 5.625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "baseline_working_set_gib": 1.5,
+    "candidate_floors": {
+      "load_min_ram_free_gib": 6.625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "candidate_working_set_gib": 2.5,
+    "native_requests_dispatched": 0,
+    "preflight_receipt_sha256": "60edbc88f663acec538f0b01e09c719ba8c362ca8bd1b5969fc98494b5fe9efc"
+  },
+  "live_python_reply_status_at_capture": "in progress",
+  "new_model_loads_for_measurement": 0,
+  "named_kv_reservation_mib": 544,
+  "per_kv_physical_residency": null
+}

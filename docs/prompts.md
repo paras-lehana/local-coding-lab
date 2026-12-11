@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · measure Coder's mapped weights and check the larger-cap replay.** Preserved the failed full-snapshot checks, sampled the verified mapping during the live Python request, and verified the same two coding requests and 4K q8 launch for a 2.5 GiB cap. [Measurement and preflight](../reports/2026-12-12-coder32-q8-mapped-weight-estimates-and-residency-replay.json)
+
 **12 December · watch the compact Coder retry through SQLite's deadline.** Measured the live process working set, faults and volume reads, preserved the partial SQL stream, then verified the automatic native handoff to Python. [Runtime evidence](../reports/2026-12-12-coder32-q8-sqlite-deadline-and-paging.json)
 
 **12 December · follow the Tandem deadline and resume inference.** Verified the stopped compiler's retained work, watched the isolated checks finish, and observed the compact Coder q8 retry process its exact SQLite prompt. Checked the Sarvam target and both model restore sources against their published pins and returned GGUF headers. [Handoff evidence](../reports/2026-12-12-tandem-deadline-and-coder-handoff.json)
