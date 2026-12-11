@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · continue Coder's missing file workflow.** Registered a fresh, bounded file-only observer after measurable RAM recovery. Its exact question and grader are preserved, and the startup variables match the prior compact q8 code plan. [Verified file scope](../reports/2026-12-11-coder32-ws15-4k-q8-linked-files-preflight.json)
+
 **11 December · publish the checked canonical ledger update.** Moved eight reviewed records into the main table, preserving all 1,454 earlier sealed attempts. The latest two separately measured outcomes still have their dedicated pinned reports. [Canonical coverage](experiment-matrix.md)
 
 **11 December · complete a held-open coding grade.** Ran the original low/512 SQLite reply through all 20 frozen checks after the exact native and table workers closed. Preserved the earlier format failure and the difference between returning wrong rows and failing during statement execution. [Confirmed low-effort outcome](../reports/2026-12-11-k2-low512-sql-isolated-grade.json)

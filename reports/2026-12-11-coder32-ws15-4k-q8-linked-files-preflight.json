@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-11",
+  "scope": "Separate Coder 32B IQ2_XXS 4K native six-file workflow with compact CPU q8_0 KV.",
+  "original_file_workload_command_sha256": "818afcb14713fd14811ddb2dc5f8cd6af51eadb942ca7007301c02b2a279f2d3",
+  "matched_native_cache_profile_command_sha256": "c89532ab4ee866917d038b29ecaaf903d883e26bc8153c455ecd61ab099100e6",
+  "controller_sha256": "121ef605f0af6bd9fb666aa919670ffacf74ca9a5f14949ca0ba664c615b5581",
+  "previous_code_capacity_disposition_sha256": "3efab95c65616e707e6a84e0167e9c1fab778e92507acefba8acdb93f181086d",
+  "previous_code_profile_sha256": "7f50c36d2080c45801b82313985eca0f437abd71a6fc0d5ddc987884e47f36c9",
+  "resident_cap_gib": 1.5,
+  "admission_and_stop": {
+    "load_min_ram_free_gib": 5.625,
+    "load_min_commit_available_gib": 12,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "estimated_cpu_kv_mib": 544,
+  "router_fixture": "file-probe-v1",
+  "same_file_questions_and_grader": true,
+  "availability_observer": {
+    "bounded_minutes": 30,
+    "requires_consecutive_samples": 2,
+    "interval_seconds": 10
+  },
+  "native_result": "fresh file-workload admission pending"
+}

@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · queue the separate six-file trial after RAM improved.** The previous code-only admission closed at **3.796 GiB**. A later snapshot showed **4.663 GiB** available. The newly verified file workflow reuses the frozen exact question and q8 CPU startup command, then requires two admitted samples at **5.625 GiB** before launch. The original coding scope remains open for further measurement. [Six-file preflight](../reports/2026-12-11-coder32-ws15-4k-q8-linked-files-preflight.json)
+
 **11 December · adopt the verified Coder and K2 ledger preview.** The canonical table now has **1,462 sealed attempts**, **1,609 configurations** and **21 pages**. All 1,454 previous attempts match exactly. The late SQLite grade and Coder q8 admission remain linked as separate evidence for the next append. [Updated ledger](experiment-matrix.md)
 
 **11 December · score the original low/512 SQLite reply.** The exact candidate ran in isolation and scored **0/20**. All twenty checks reached a result comparison and the first fixture shows an enclosing interval split into four rows. The earlier high/128 code failed at execution. This is a later grade of the archived response. [Isolated grade and source pins](../reports/2026-12-11-k2-low512-sql-isolated-grade.json)
