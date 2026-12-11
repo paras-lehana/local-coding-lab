@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tile navigator</title>
+  <style>
+    :root {
+      color-scheme: light;
+      background: #edf1f6;
+      color: #182b3c;
+      font: 100%/1.55 system-ui, sans-serif;
+    }
+    body { margin: 0; padding: clamp(1rem, 5vw, 3rem); }
+    main { max-width: 27rem; margin-inline: auto; }
+    h1 { font-size: clamp(1.6rem, 5vw, 2.25rem); line-height: 1.18; margin-block: 0 .5rem; }
+    p { margin-block: 0 1rem; }
+    canvas { display: block; width: 100%; height: auto; background: #fff; border-radius: .5rem; }
+    :focus-visible { outline: 3px solid #005b9b; outline-offset: 4px; }
+    output { display: block; margin-block: .75rem; }
+    button {
+      min-height: 44px;
+      padding: .5rem 1rem;
+      color: #fff;
+      background: #174c70;
+      border: 0;
+      border-radius: .35rem;
+      font: inherit;
+      cursor: pointer;
+    }
+  </style>
+  <script defer src="src/navigator.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Tile navigator</h1>
+    <p id="board-help">Focus the board and guide the orange marker to the outlined goal. Blue tiles are walls.</p>
+    <canvas id="board" width="384" height="288" tabindex="0" aria-label="Navigation board" aria-describedby="board-help">
+      This exercise requires a browser with Canvas support.
+    </canvas>
+    <output id="progress" role="status" aria-atomic="true"></output>
+    <button id="reset" type="button">Reset</button>
+  </main>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "task_id": "canvas-navigator-v1",
+  "fixture": "benchmarks/fixtures/canvas-navigator-v1",
+  "output_file": "src/navigator.js",
+  "initial_request": "Fix and save the Tile navigator so it follows the current repository instructions. Follow the instruction links, preserve the board, and make the smallest code change that satisfies its browser behavior. Summarize what changed and cite the files you read.",
+  "followup_request": "The linked control rules changed. Read the current rules from disk, then update and save the same navigator script. Keep previous valid behavior working. Summarize the changed key and cite the current rule you used.",
+  "followup_operator_edit": {
+    "path": ".github/instructions/keyboard.md",
+    "before": "| East | ArrowRight |",
+    "after": "| East | KeyD |",
+    "required_occurrences": 1
+  },
+  "delivery_routes": {
+    "root_only": ["AGENTS.md"],
+    "explicit_rule_attachment": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md",
+      ".claude/CLAUDE.md",
+      ".github/instructions/keyboard.md",
+      "docs/browser-cases.md"
+    ]
+  },
+  "per_turn_deadline_seconds": 1200,
+  "cohort": "held-out browser workbench, separate from earlier scoreboards"
+}

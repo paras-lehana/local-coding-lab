@@ -31,6 +31,8 @@ has provisional Codex-assessed scores and isolated code checks; it is not a lead
 
 ## Freeze inputs before asking the model
 
+**Canvas held-out editor lane.** Prepare a fresh private repository with [prepare_canvas_navigator_trial.py](../scripts/prepare_canvas_navigator_trial.py) and the frozen [trial plan](../benchmarks/plans/canvas-navigator-v1.json). Run the initial prompt with either the root entry point or the explicit listed attachments. Preserve the saved script and hash the actual contents received from the linked rules. After a successful saved edit, the same preparer can apply the one operator-owned keyboard-rule update and emit the follow-up prompt. Grade the updated and retired key behavior, the protected files and the complete browser flows independently. Keep fixtures and oracle code outside the model's workspace. The [authored-control verifier](../benchmarks/checks/verify_canvas_navigator_fixture.py) has no candidate input. Reviewed model responses need an approved isolated browser grade. [Baseline, positive and regression controls](../reports/2026-12-11-canvas-navigator-browser-controls.json)
+
 Calibrate each family's actual server-rendered prompt, special-token policy
 and generation usage. A literal BOS in embedded Jinja does not establish an
 extra BOS in the rendered request: Gemma's first source-derived expectation

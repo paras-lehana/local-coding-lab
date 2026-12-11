@@ -18,6 +18,12 @@ REVIEWED_IMAGES = {
         "2d5fe903c794b61713a496f2dd2092126c624fbf96dc0320b65edafb046871d4",
 }
 
+# The exact authored browser fixture has no captured sessions or external assets.
+REVIEWED_FIXTURE_HTML = {
+    "benchmarks/fixtures/canvas-navigator-v1/index.html":
+        "27e4c8b89c217402500cbc5a3047764734992cfd3a98e426d6d2d8b816ff8600",
+}
+
 
 def reviewed_image(name: str, content: bytes) -> bool:
     """Accept only an exact path and digest, not a binary file extension."""
@@ -45,12 +51,15 @@ def main() -> int:
         if path.stat().st_size > 1024 * 1024:
             failures.append((name, "file exceeds public 1 MiB limit"))
             continue
-        if reviewed_image(name, path.read_bytes()):
+        raw = path.read_bytes()
+        if reviewed_image(name, raw):
             continue
-        if path.suffix.lower() in (".gguf", ".exe", ".dll", ".zip", ".part", ".log", ".html"):
+        allowed_fixture = (name in REVIEWED_FIXTURE_HTML and
+                           hashlib.sha256(raw).hexdigest() == REVIEWED_FIXTURE_HTML[name])
+        if path.suffix.lower() in (".gguf", ".exe", ".dll", ".zip", ".part", ".log", ".html") and not allowed_fixture:
             failures.append((name, "generated/binary artifact"))
         try:
-            content = path.read_text(encoding="utf-8")
+            content = raw.decode("utf-8")
         except UnicodeError:
             failures.append((name, "non-text content"))
             continue

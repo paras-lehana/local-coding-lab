@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-11",
+  "scope": "Frozen held-out browser fixture and maintainer-authored browser and operator controls",
+  "browser_controls": {
+    "fixture_sha256": {
+      ".claude/CLAUDE.md": "4fc23f10672a91c5b42d61d2f5263ee451160125d14bd317304577dde384f592",
+      ".github/copilot-instructions.md": "274be6b12b93ef9db8f3a104f5c01a05394b0860dc4a168f4a105c69852f1fab",
+      ".github/instructions/keyboard.md": "0c541da36c8cc3951d964ff0b195a866cda83cfec95c60de78b9b21ffc416728",
+      "AGENTS.md": "f4e3a45aa2da0387a0921987cae9ba24d693090e74a416132edb45ff76db0d4a",
+      "docs/browser-cases.md": "23445d8cd222c6356cc5ffbcf208d82a1ab164545ae0e4a96cf60e9aaffc35d8",
+      "index.html": "27e4c8b89c217402500cbc5a3047764734992cfd3a98e426d6d2d8b816ff8600",
+      "src/navigator.js": "1fc5a68e0f324b017803ebfdbbfa68cc5d1752a091df993cb017bb8126b1ccc3"
+    },
+    "plan_sha256": "d2982c0d10a579de2e99422c7870711542c45a755718acdc6bd0b9fe230cfabb",
+    "changed_keyboard_sha256": "04636893022751856b290c97af29ee67c7cecc813b2faa4794a76e0dbe6947c0",
+    "controls": {
+      "baseline_a": {
+        "tab_order": true,
+        "north_south": true,
+        "boundary": true,
+        "wall": false,
+        "current_key": false,
+        "retired_key": false,
+        "focus_gate": false,
+        "win": false,
+        "key_reset": true,
+        "button_reset": true
+      },
+      "authored_fixed_a": {
+        "tab_order": true,
+        "north_south": true,
+        "boundary": true,
+        "wall": true,
+        "current_key": true,
+        "retired_key": true,
+        "focus_gate": true,
+        "win": true,
+        "key_reset": true,
+        "button_reset": true
+      },
+      "authored_fixed_b": {
+        "tab_order": true,
+        "north_south": true,
+        "boundary": true,
+        "wall": true,
+        "current_key": true,
+        "retired_key": true,
+        "focus_gate": true,
+        "win": true,
+        "key_reset": true,
+        "button_reset": true
+      },
+      "old_fix_after_rule_change": {
+        "tab_order": true,
+        "north_south": true,
+        "boundary": true,
+        "wall": false,
+        "current_key": false,
+        "retired_key": false,
+        "focus_gate": true,
+        "win": false,
+        "key_reset": true,
+        "button_reset": true
+      },
+      "missing_wall_mutation": {
+        "tab_order": true,
+        "north_south": true,
+        "boundary": true,
+        "wall": false,
+        "current_key": true,
+        "retired_key": true,
+        "focus_gate": true,
+        "win": true,
+        "key_reset": true,
+        "button_reset": true
+      },
+      "global_key_listener_mutation": {
+        "tab_order": true,
+        "north_south": true,
+        "boundary": true,
+        "wall": true,
+        "current_key": true,
+        "retired_key": true,
+        "focus_gate": false,
+        "win": true,
+        "key_reset": true,
+        "button_reset": true
+      }
+    },
+    "chromium_version": "159.0.8154.6",
+    "layout": [
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "minimum_text_contrast": 9.11,
+        "focus_ring_contrast": 6.23,
+        "horizontal_overflow": false,
+        "reset_height_css_px": 44,
+        "private_screenshot_sha256": "571707a61bce0224016ed6338d2ad1286fbb1f51568616366d4d92e7fbaee941",
+        "screenshot_visually_reviewed": true
+      },
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "minimum_text_contrast": 9.11,
+        "focus_ring_contrast": 6.23,
+        "horizontal_overflow": false,
+        "reset_height_css_px": 44,
+        "private_screenshot_sha256": "06ff6a5aebe983528cc6fff5d33eb2430c3ecb9b0242f7958ae7f70370961a65",
+        "screenshot_visually_reviewed": true
+      }
+    ],
+    "expected_failure_patterns_matched": true,
+    "model_output_loaded_or_scored": false
+  },
+  "case_scores": {
+    "baseline_a": {
+      "pass": 5,
+      "total": 10,
+      "failed": [
+        "wall",
+        "current_key",
+        "retired_key",
+        "focus_gate",
+        "win"
+      ]
+    },
+    "authored_fixed_a": {
+      "pass": 10,
+      "total": 10,
+      "failed": []
+    },
+    "authored_fixed_b": {
+      "pass": 10,
+      "total": 10,
+      "failed": []
+    },
+    "old_fix_after_rule_change": {
+      "pass": 6,
+      "total": 10,
+      "failed": [
+        "wall",
+        "current_key",
+        "retired_key",
+        "win"
+      ]
+    },
+    "missing_wall_mutation": {
+      "pass": 9,
+      "total": 10,
+      "failed": [
+        "wall"
+      ]
+    },
+    "global_key_listener_mutation": {
+      "pass": 9,
+      "total": 10,
+      "failed": [
+        "focus_gate"
+      ]
+    }
+  },
+  "prepared_trial_control": {
+    "frozen_start_commit": "15634e498114670e64c215d9ec9b06b4129bb953",
+    "same_commit_on_both_delivery_routes": true,
+    "root_only_attachments": [
+      "AGENTS.md"
+    ],
+    "explicit_attachments": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md",
+      ".claude/CLAUDE.md",
+      ".github/instructions/keyboard.md",
+      "docs/browser-cases.md"
+    ],
+    "no_saved_a_edit_gate_rejected": true,
+    "old_rule_sha256": "0c541da36c8cc3951d964ff0b195a866cda83cfec95c60de78b9b21ffc416728",
+    "changed_rule_sha256": "04636893022751856b290c97af29ee67c7cecc813b2faa4794a76e0dbe6947c0",
+    "authored_saved_a_sha256_preserved": "0db7aa48301097fe6c99369f43e6c127645343d1a3e8aa300528f484878b6940",
+    "changed_paths_after_operator_edit": [
+      ".github/instructions/keyboard.md",
+      "src/navigator.js"
+    ],
+    "native_requests_sent": 0,
+    "model_replies_scored": 0
+  },
+  "interrupted_transition_control": {
+    "normal_second_turn_passed": true,
+    "unrecorded_rule_edit_rejected": true,
+    "interrupted_recorded_rule_update_resumed": true,
+    "frozen_commit": "15634e498114670e64c215d9ec9b06b4129bb953",
+    "preserved_script_sha256": "0db7aa48301097fe6c99369f43e6c127645343d1a3e8aa300528f484878b6940",
+    "changed_rule_sha256": "04636893022751856b290c97af29ee67c7cecc813b2faa4794a76e0dbe6947c0",
+    "model_replies_scored": 0
+  },
+  "receipt_sha256": {
+    "browser_replay": "da0b506d22131dc2b4930d95b233d95c4d42ee29482d111db11c3a31704bb7fe",
+    "trial_preparation": "4602ad201dc9384e4f9b081ffc9730cffcb51d1dbea5370c203ec4d8b69f444a",
+    "interrupted_transition": "977b9b724edb46c840e0f9ce42cbe0753907ca975c189cc402287915334e40c2"
+  },
+  "official_model_scores_added": 0,
+  "benchmarked_model_identities_added": 0
+}
