@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · close the K2 IQ2 sampler cohort.** Five of six exact replies passed versus zero in the paired Q1 cohort. Compared all serialized requests, reassembled the retained streams and verified the native receipt and the full unchanged event inventory. Published the 53rd qualifying identity. The queued Qwen4 editor retry advanced after the K2 Job closed. [Closed K2 cohort](../reports/2026-12-11-k2-iq2-matched-sampling-closed.json) · [Identity record](../catalog/model-identities.json)
+
 **11 December · verify the first exact K2 IQ2 response.** The full weight checksum passed. The original high-effort greedy greeting stopped with `READY` in **31.50 s** using the matched 2K CPU slot and measured **384 MiB** f16 KV. Compared the live request to Q1 and reconstructed the final and reasoning from the original stream. The remaining sampler and Hindi cases are active. [First exact native response](../reports/2026-12-11-k2-iq2-first-exact-greeting.json)
 
 **11 December · queue the same Qwen4 editor retry and pin Lightning 30B.** Registered a fresh owned Continue workbench behind the active K2 IQ2 worker. Its original RAM and commit thresholds and post-edit settlement checks remain in force. The December guide's Lightning Q4_0 candidate now has an exact release SHA, a verified GGUF header and a six-layer f16 attention-cache projection. [Editor queue](../reports/2026-12-11-qwen4-continue-post-edit-after-k2-iq2-queue.json) · [Lightning plan](model-research/2026-12-11/nemotron-lightning-30b.md)

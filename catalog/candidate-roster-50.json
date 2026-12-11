@@ -3,7 +3,7 @@
   "review_date": "2026-12-11",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "52 distinct response-observed identities across 58 source-pinned targets. Six targets await a sealed qualifying reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
+  "counting_note": "53 distinct response-observed identities across 58 source-pinned targets. Five targets await a sealed qualifying reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -939,8 +939,8 @@
       "roster_id": "M20",
       "trained_checkpoint_id": "IFM/K2-Horizon-MoVA-36B-A4B",
       "name": "K2 Horizon MoVA36B-A4B",
-      "status": "not-tried",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "IFM/K2-Horizon-MoVA-36B-A4B",
         "revision": "3fb5edfa484350459fb6b7461f80b5701b7dd6b4",
@@ -964,12 +964,12 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "large-conditional",
-      "runtime_gate": "Publisher Q4_K_M remote header pinned at 20.83 GiB. Native base source recognizes k2-horizon. No full transfer or actual reply.",
+      "runtime_gate": "IQ2_XXS qualified at 2K with CPU f16 KV and a 3.5 GiB resident ceiling. Publisher Q4_K_M remains pinned but untried.",
       "test_question": "Do native effort and tool parsing improve actual referenced-file reasoning?",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
-        "native_response": "not-tried",
+        "artifact_identity": "Full IQ2_XXS SHA verified. The Q1 file was retired after separately verifying its local hash and restore route.",
+        "native_response": "Five of six exact short replies with clean Job closure for IQ2_XXS. Q1 had zero of six exact at the matched high-effort profile.",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "partial-or-not-tried",
@@ -980,8 +980,19 @@
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": "docs/model-research/2026-12-10/context-architecture-backfills.md",
-      "evidence_reference": "reports/2026-12-10-granite-qwen32-k2-pinned-backfill.json"
+      "model_report": "docs/tasks/2026-10-24-k2-mova/2026-10-24-k2-mova-v0.9.0.md",
+      "evidence_reference": "reports/2026-12-11-k2-iq2-matched-sampling-closed.json",
+      "tested_artifact": {
+        "repo": "bartowski/K2-Horizon-MoVA-36B-A4B-GGUF",
+        "revision": "67c2e8af33a85a9cb168bbb10df0da5020b5c863",
+        "files": [
+          {
+            "filename": "K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+            "bytes": 10640708064,
+            "expected_sha256": "fbb995491ce8b999d644f53ec47cfee931e9e4f40f2e09c5f59af1223ee9e397"
+          }
+        ]
+      }
     },
     {
       "roster_id": "M21",

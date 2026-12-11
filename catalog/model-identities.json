@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 52,
+  "declared_observed_identity_count": 53,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1771,7 +1771,29 @@
       "checklist_complete": false,
       "checklist_reference": "docs/model-research/2026-12-11/qwen3-32b-iq2.md",
       "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "IFM/K2-Horizon-MoVA-36B-A4B",
+      "display_name": "K2 Horizon MoVA 36B-A4B IQ2_XXS",
+      "stage": "response_observed",
+      "artifact_sha256": "fbb995491ce8b999d644f53ec47cfee931e9e4f40f2e09c5f59af1223ee9e397",
+      "evidence_reference": "reports/2026-12-11-k2-iq2-matched-sampling-closed.json",
+      "evidence_sha256": "57db44294c9633db9652ce498c1ce933370cae9589b9272758e335c476cc31ca",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Five exact replies in six matched prompts, full weight hash and clean owned CPU closure. Coding and grounded source checks are open.",
+      "source": {
+        "repo": "IFM/K2-Horizon-MoVA-36B-A4B",
+        "revision": "3fb5edfa484350459fb6b7461f80b5701b7dd6b4",
+        "url": "https://huggingface.co/IFM/K2-Horizon-MoVA-36B-A4B/tree/3fb5edfa484350459fb6b7461f80b5701b7dd6b4",
+        "license": "apache-2.0",
+        "architecture": "k2_horizon",
+        "scope": "Publisher source pin and separately verified community GGUF artifact."
+      },
+      "model_report": "docs/tasks/2026-10-24-k2-mova/2026-10-24-k2-mova-v0.9.0.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/tasks/2026-10-24-k2-mova/2026-10-24-k2-mova-v0.9.0.md",
+      "checklist_status": "incomplete"
     }
   ],
-  "public_report_pins_reviewed_utc": "2026-12-10T23:48:00Z"
+  "public_report_pins_reviewed_utc": "2026-12-11T02:06:09Z"
 }

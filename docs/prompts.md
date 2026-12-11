@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · publish the closed K2 comparison and resume Qwen4.** Verified IQ2's five exact short replies, one capped Hindi case, 384 MiB cache and empty owned Job. Rechecked the 53 response-evidence pins and kept the ranking tied to each original workload. [K2 sampler comparison](../reports/2026-12-11-k2-iq2-matched-sampling-closed.json) · [Current campaign](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)
+
 **11 December · continue the benchmark after publishing the article review.** Verified the complete K2 IQ2 weight transfer, native cache allocation and the first exact `READY`. The greedy request differs from Q1 only by model alias in the serialized body. Kept the next editor replay queued behind the full K2 postflight. [First exact greeting](../reports/2026-12-11-k2-iq2-first-exact-greeting.json)
 
 **11 December · continue after the article decisions.** Ran the response-catalog hash audit and verified 52 qualifying checkpoints and zero completed expanded checklists. Registered the unchanged Continue retry behind K2 with the same memory floors. Independently fetched the Lightning Q4_0 publisher's bounded prefix and cross-checked its advertised cache geometry before adding the source-reviewed model card. [Editor registration](../reports/2026-12-11-qwen4-continue-post-edit-after-k2-iq2-queue.json) · [Lightning follow-up](model-research/2026-12-11/nemotron-lightning-30b.md)
