@@ -1,0 +1,121 @@
+{
+  "files": {
+    "official-text": {
+      "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF",
+      "revision": "e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246",
+      "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/resolve/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+      "bytes": 22018326528,
+      "expected_full_sha256": "91d63363e782c8a3d5f4be42816eba8e0d42dd2530bd07a7d0d2dc440599af75",
+      "prefix_sha256": "7dfd0a68614bbade3b158317587ed1a38fe668d322df317cbb6dfe9db6c5db9d",
+      "prefix_bytes": 4096,
+      "gguf_architecture": "nemotron_h_moe",
+      "gguf_tensor_count": 843,
+      "gguf_key_count": 51,
+      "observed_scalars": {
+        "context_length": 262144,
+        "block_count": 88,
+        "expert_count": 496,
+        "file_type": 19
+      }
+    },
+    "official-projector": {
+      "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF",
+      "revision": "e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246",
+      "filename": "mmproj-NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/resolve/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246/mmproj-NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+      "bytes": 1733692736,
+      "expected_full_sha256": "0ee891eadc7bf0cae6289b249c74eb1ef420534351f6ef8b64d49f0ca6a926b0",
+      "prefix_sha256": "29f8ff499d64d72bb7ce3fb3a4824f448c9f96c3d2ff0a80e4bec2c362b43ae4",
+      "prefix_bytes": 4096,
+      "gguf_architecture": "clip",
+      "gguf_tensor_count": 519,
+      "gguf_key_count": 27,
+      "observed_scalars": {
+        "file_type": 39
+      }
+    },
+    "community-text": {
+      "repo": "AtomicChat/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF",
+      "revision": "c97139a87ff245eab583c457f411101ba11dd906",
+      "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-IQ1_M_S.gguf",
+      "url": "https://huggingface.co/AtomicChat/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF/resolve/c97139a87ff245eab583c457f411101ba11dd906/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-AD-IQ1_M_S.gguf",
+      "bytes": 21939907488,
+      "expected_full_sha256": "25ad4e105d96a712246bce0efdd5c2ccdef090a7006b51af5ec63acbca76f6c3",
+      "prefix_sha256": "c3fc30fa9819eb6fb4089163f32adbbdcd9eabd6b2f2e3e31acfaeee7e2895ad",
+      "prefix_bytes": 4096,
+      "gguf_architecture": "nemotron_h_moe",
+      "gguf_tensor_count": 763,
+      "gguf_key_count": 70,
+      "observed_scalars": {
+        "block_count": 88,
+        "expert_count": 496
+      }
+    }
+  },
+  "pinned_catalog_sha256": "7cefee5024cb4741fcff1799606af3b78e5fb6ea1de1a164ee8e731f045fc620",
+  "local_pinned_source_checks": {
+    "text_registry_sha256": "2447b4d21c11e7f379d3d53c4042f105f9f066ab219fa9e89295e622682f347b",
+    "architecture": {
+      "official-text": {
+        "in_text_arch_registry": true
+      },
+      "official-projector": {
+        "in_text_arch_registry": true
+      },
+      "community-text": {
+        "in_text_arch_registry": true
+      }
+    },
+    "text_model_graph_source_sha256": "4da2fb28bbbeb50520e6f49aa9614c20534303899beb5a0633a7c12d1ffc01fb",
+    "text_model_graph_constructor": "llama_model_nemotron_h_moe"
+  },
+  "storage": {
+    "free_bytes": 5765582848,
+    "normal_reserve_bytes": 13421772800,
+    "text_bytes": 22018326528,
+    "projector_bytes": 1733692736,
+    "vision_total_bytes": 23752019264,
+    "alternate_text_savings_bytes": 78419040,
+    "text_required_bytes_with_reserve": 35440099328,
+    "vision_required_bytes_with_reserve": 37173792064,
+    "text_shortfall_bytes_at_snapshot": 29674516480
+  },
+  "native_loaded": false,
+  "full_transfer": false,
+  "projector_descriptor": {
+    "bytes_read": 65536,
+    "prefix_sha256": "f8b0bd845515fdb144d38662bad27eaeba3c3db8ba63d2c11dc5b9b51edcb27f",
+    "observed": {
+      "tensor_count": 519,
+      "general.architecture": "clip",
+      "clip.projector_type": "nemotron_omni",
+      "clip.has_vision_encoder": true,
+      "tensor_data_start": 30016
+    },
+    "ggml_type_counts": {
+      "0": 325,
+      "30": 194
+    },
+    "local_projector_source_search": [
+      {
+        "basename": "mtmd-impl.h",
+        "sha256": "1b50f1127d7572bdc5d5b760e3917eef2fbd9fd2c613619491b017e108dfea07",
+        "contains_projector_type_literal": true
+      },
+      {
+        "basename": "mtmd-model.cpp",
+        "sha256": "64900bf0c6d31cf68bb7fd800db236c1df18e546b0c5b51a9be9367141c53320",
+        "contains_projector_type_literal": false
+      },
+      {
+        "basename": "clip.cpp",
+        "sha256": "0a18b7328df20e13d7d076f7b18460f5a3fea1d881876e98c8ef4fa73f61a188",
+        "contains_projector_type_literal": false
+      }
+    ]
+  },
+  "date": "2026-12-11",
+  "scope": "Three immutable 4 KiB GGUF prefixes and one 64 KiB projector range. File hashes are publisher pins. Local source matches describe registered loader paths and do not prove native execution.",
+  "storage_changed": false
+}

@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · pin Bolt 74B's text and projector.** The text prefix matches the local model constructor. The 64 KiB projector inventory matches the registered projector type. The intact text file needs 33.01 GiB free with the normal reserve. The community file saves 74.8 MiB and does not change admission. Bolt still awaits a native reply. [Standalone record and exact preflight](model-research/2026-12-11/nemotron-bolt-74b.md)
+
 **11 December · intact Flint 1.1 frozen coding queued.** Run SQLite interval merging, Python TTL/LRU and strict TypeScript with the same concise system message and question bytes used by Mistral Small. Preserve Flint's pinned 4K CPU f16 launch and its 128-token reasoning ceiling. Raise the resident ceiling from 2 to 3.5 GiB and require 7.625 GiB available RAM with 12 GiB commit available before loading. The transport controls passed all three exact cases and rejected a slot overflow and a token-count mismatch. Flint follows the two Magistral arms. [Pinned case and controls](../reports/2026-12-11-flint11-iq2-frozen-code-preflight.json)
 
 **11 December · DeepSeek's repaired q8_0 replay closed.** All six archived call groups reached the verified render with the original file returns. The request ended at the 1,200 s cutoff without a score. The three replay rows passed the ledger check. [Native and ledger evidence](../reports/2026-12-11-r1-distill32-archived-q8-pair-ledger-preflight.json)
