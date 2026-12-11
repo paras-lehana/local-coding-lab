@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-11",
+  "model": "NVIDIA Nemotron 3.5 Bolt 74B-A9B 24GB",
+  "scope": "Official bounded text header, exact embedded native template, and authored CPU operators",
+  "upstream": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/raw/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246/README.md",
+  "header": {
+    "official_asset": {
+      "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF",
+      "revision": "e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246",
+      "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/resolve/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+      "bytes": 22018326528,
+      "expected_full_sha256": "91d63363e782c8a3d5f4be42816eba8e0d42dd2530bd07a7d0d2dc440599af75",
+      "prefix_sha256": "7dfd0a68614bbade3b158317587ed1a38fe668d322df317cbb6dfe9db6c5db9d",
+      "prefix_bytes": 4096,
+      "gguf_architecture": "nemotron_h_moe",
+      "gguf_tensor_count": 843,
+      "gguf_key_count": 51,
+      "observed_scalars": {
+        "context_length": 262144,
+        "block_count": 88,
+        "expert_count": 496,
+        "file_type": 19
+      }
+    },
+    "bounded_download_bytes": 8388608,
+    "bounded_range_sha256": "31dac85b6d66b1905291f5af68f41be089d7335c9bea3626304fcf318e818060",
+    "tensor_data_start": 7925248,
+    "type_tensor_counts": {
+      "Q8_0": 114,
+      "NVFP4": 80,
+      "F32": 489,
+      "IQ2_XXS": 160
+    },
+    "type_storage_spans_bytes": {
+      "Q8_0": 1800404992,
+      "NVFP4": 2465464320,
+      "F32": 237572608,
+      "IQ2_XXS": 17506959360
+    },
+    "nvfp4_families": {
+      "ssm_in.weight": 40,
+      "ssm_out.weight": 40
+    },
+    "cpu_vec_dot_names_in_source": {
+      "Q8_0": "ggml_vec_dot_q8_0_q8_0",
+      "NVFP4": "ggml_vec_dot_nvfp4_q8_0",
+      "F32": "ggml_vec_dot_f32",
+      "IQ2_XXS": "ggml_vec_dot_iq2_xxs_q8_K"
+    },
+    "type_header_sha256": "b9d78326a718c78caadb2d64663026853f3995587bbce6faf1a35baf1057cbc1",
+    "cpu_type_table_source_sha256": "5e39049e8f0c104f274f0a85ca8d5eab04f0ebc5afebfff3f28ccb5b711de8ed",
+    "cpu_x86_nvfp4_source_sha256": "f9ea484711512d9e04d30424593c532a9653af2168e54cdbd67bd1d568876cb6",
+    "template_sha256": "6521afc75afb0661e3558e7e6dee5f2d15de8be1c4dece8171935e778ea283f4"
+  },
+  "offline_native_template": {
+    "renderer_exe_sha256": "aa89265b83a55e97a6860cb261566d8b9c19bcf55740669a188bb2a46f0a4385",
+    "runtime_common_sha256": "412d2edcbe5dde351fcd2c29fc364e21f7c27afea8fedf216c0ae34ff4f5df72",
+    "cases": {
+      "plain-on": {
+        "request_sha256": "dba9a0a6e7bebcff9195c1cd9163765b641ab8c0cfec9eddb72baecdc1a5b9e8",
+        "render_sha256": "afb9cae24d79ae98f3f9165538de7eeb9bf49bfde05dcf3fa1c1b5c40c6c82e7",
+        "efficiency_marker_count": 0,
+        "system_preserved": false,
+        "open_think_suffix": true,
+        "closed_think_suffix": false,
+        "original_tool_bytes_present": false,
+        "changed_tool_bytes_present": false,
+        "xml_tool_call_present": false,
+        "xml_tool_return_present": false
+      },
+      "plain-off": {
+        "request_sha256": "6eafa5c9172442faad65d8e69baacae8722cf6715cb62390b0e30cf2d72037a0",
+        "render_sha256": "64f1d4f62bed1818e63264098f487ed53b9157dc0bc29b75b5c19f40e55c5233",
+        "efficiency_marker_count": 0,
+        "system_preserved": false,
+        "open_think_suffix": false,
+        "closed_think_suffix": true,
+        "original_tool_bytes_present": false,
+        "changed_tool_bytes_present": false,
+        "xml_tool_call_present": false,
+        "xml_tool_return_present": false
+      },
+      "plain-medium": {
+        "request_sha256": "a6416f54ab24469d5b266b57e9837a1859a530086908d3434306eb881f8e6bd4",
+        "render_sha256": "606cf5959b33513deb17ac4f5e23d76a0ad05f76c52b90e8471d53984f0641d9",
+        "efficiency_marker_count": 1,
+        "system_preserved": false,
+        "open_think_suffix": true,
+        "closed_think_suffix": false,
+        "original_tool_bytes_present": false,
+        "changed_tool_bytes_present": false,
+        "xml_tool_call_present": false,
+        "xml_tool_return_present": false
+      },
+      "plain-named-low": {
+        "request_sha256": "4318d506c1ed896018b58ac87041f2db12e4fef399b0516b7feac27164938781",
+        "render_sha256": "afb9cae24d79ae98f3f9165538de7eeb9bf49bfde05dcf3fa1c1b5c40c6c82e7",
+        "efficiency_marker_count": 0,
+        "system_preserved": false,
+        "open_think_suffix": true,
+        "closed_think_suffix": false,
+        "original_tool_bytes_present": false,
+        "changed_tool_bytes_present": false,
+        "xml_tool_call_present": false,
+        "xml_tool_return_present": false
+      },
+      "plain-named-high": {
+        "request_sha256": "8f29d28a5b2f84a3572c9b4e3062f7026f25681905ef41fdc540e36edc9db405",
+        "render_sha256": "afb9cae24d79ae98f3f9165538de7eeb9bf49bfde05dcf3fa1c1b5c40c6c82e7",
+        "efficiency_marker_count": 0,
+        "system_preserved": false,
+        "open_think_suffix": true,
+        "closed_think_suffix": false,
+        "original_tool_bytes_present": false,
+        "changed_tool_bytes_present": false,
+        "xml_tool_call_present": false,
+        "xml_tool_return_present": false
+      },
+      "system-on": {
+        "request_sha256": "195a5f6544648514a8877d32f0a59200a9c4ddf4bb5cbe60531a166842d85bcd",
+        "render_sha256": "8f99c452f229e5b249e4436e644e0263ebd4eb271751079baa5daf60e3fea170",
+        "efficiency_marker_count": 0,
+        "system_preserved": true,
+        "open_think_suffix": true,
+        "closed_think_suffix": false,
+        "original_tool_bytes_present": false,
+        "changed_tool_bytes_present": false,
+        "xml_tool_call_present": false,
+        "xml_tool_return_present": false
+      },
+      "system-medium": {
+        "request_sha256": "d2794d9cd9b7237ba94cdf689e225ebbe03000c942e239367809e96a9d8ab1cc",
+        "render_sha256": "33a535a3dcf39012bea80bd5eb597630a925a0a3674898fee868bbfddee285f8",
+        "efficiency_marker_count": 1,
+        "system_preserved": true,
+        "open_think_suffix": true,
+        "closed_think_suffix": false,
+        "original_tool_bytes_present": false,
+        "changed_tool_bytes_present": false,
+        "xml_tool_call_present": false,
+        "xml_tool_return_present": false
+      },
+      "tools-omitted": {
+        "request_sha256": "4ae4734293993612d7a700c7be29443299633b1f49bc7333734641f2ee3a189d",
+        "render_sha256": "a7f75fd22fa02cae9e24c20d20fc87f0870966150ee190f7cc947572494eb5e7",
+        "efficiency_marker_count": 0,
+        "system_preserved": true,
+        "open_think_suffix": false,
+        "closed_think_suffix": true,
+        "original_tool_bytes_present": false,
+        "changed_tool_bytes_present": false,
+        "xml_tool_call_present": false,
+        "xml_tool_return_present": false
+      },
+      "tools-prior": {
+        "request_sha256": "1808e239a651eca9702f6169b7960af47d62021b30a218cc6f2d219bc3b1ce2e",
+        "render_sha256": "3ba089cdeed11d569797ec69c0b17d5ef31086a3f407a3ff9c4d0b1d1a54473b",
+        "efficiency_marker_count": 0,
+        "system_preserved": true,
+        "open_think_suffix": false,
+        "closed_think_suffix": true,
+        "original_tool_bytes_present": true,
+        "changed_tool_bytes_present": false,
+        "xml_tool_call_present": true,
+        "xml_tool_return_present": true
+      },
+      "tools-changed": {
+        "request_sha256": "fffe8395f0a07040cce7c1f270ca5dfe00a359fed9f1ed5da7c93f57b19c3e8a",
+        "render_sha256": "edea22903ef230846b340b03ade6828269bec438b06ff73c4a5fe7317a27268b",
+        "efficiency_marker_count": 0,
+        "system_preserved": true,
+        "open_think_suffix": false,
+        "closed_think_suffix": true,
+        "original_tool_bytes_present": false,
+        "changed_tool_bytes_present": true,
+        "xml_tool_call_present": true,
+        "xml_tool_return_present": true
+      },
+      "tools-typed": {
+        "request_sha256": "29d01188ae3b97c7f1eae4476af45c96de9cce36b8f5fb53713d7e544691a1dd",
+        "render_sha256": "edea22903ef230846b340b03ade6828269bec438b06ff73c4a5fe7317a27268b",
+        "efficiency_marker_count": 0,
+        "system_preserved": true,
+        "open_think_suffix": false,
+        "closed_think_suffix": true,
+        "original_tool_bytes_present": false,
+        "changed_tool_bytes_present": true,
+        "xml_tool_call_present": true,
+        "xml_tool_return_present": true
+      }
+    },
+    "controls": {
+      "thinking_changes_generation_suffix": true,
+      "medium_marker_without_explicit_system": 1,
+      "medium_marker_with_explicit_system": 1,
+      "named_low_and_high_match_thinking_on": true,
+      "system_medium_equals_system_on": false,
+      "changed_file_present_and_prior_absent": true,
+      "omitted_preserves_neither_source": true,
+      "typed_tool_return_matches_plain": true
+    }
+  },
+  "inference_attempted": false,
+  "whole_weight_transfer_attempted": false,
+  "nvfp4_scalar_weight_scale_tensors_confirmed": 80,
+  "scale_binding_source_pins": {
+    "llama-arch.cpp": "2447b4d21c11e7f379d3d53c4042f105f9f066ab219fa9e89295e622682f347b",
+    "llama-model.cpp": "4da2fb28bbbeb50520e6f49aa9614c20534303899beb5a0633a7c12d1ffc01fb",
+    "llama-graph.cpp": "6ba334466877545bb99fa90a60205afbc4f32ad91e860f258f121258111e7ebd",
+    "models/mamba-base.cpp": "e3f4d7b84279856a14c6ae85cc69620d488e7e7f65111cef1429053ff14cc621"
+  },
+  "cpu_operator": {
+    "cpu_libraries_sha256": {
+      "ggml-base.dll": "865aa914198cfffed600e6273498152a450552c367cd1d75e8f8a98b68070f04",
+      "ggml-cpu-haswell.dll": "395d80c545e66e49ba3a51676916909d4a083bb91ea9ae20f86d9554cb5894ed",
+      "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40"
+    },
+    "synthetic_inner_dimension": 256,
+    "threads": 1,
+    "expected_unquantized_output": [
+      64.0,
+      -32.0,
+      0.0,
+      0.0
+    ],
+    "cpu_dot_controls": {
+      "F32": {
+        "result": [
+          64.0,
+          -32.0,
+          0.0,
+          0.0
+        ],
+        "expected": [
+          64.0,
+          -32.0,
+          0.0,
+          0.0
+        ],
+        "max_error": 0.0,
+        "packed_weight_bytes": 2048
+      },
+      "Q8_0": {
+        "result": [
+          63.9921875,
+          -31.99609375,
+          0.0,
+          0.0
+        ],
+        "expected": [
+          64.0,
+          -32.0,
+          0.0,
+          0.0
+        ],
+        "max_error": 0.0078125,
+        "packed_weight_bytes": 544
+      },
+      "IQ2_XXS": {
+        "result": [
+          60.279144287109375,
+          -30.139572143554688,
+          0.0,
+          0.0
+        ],
+        "expected": [
+          64.0,
+          -32.0,
+          0.0,
+          0.0
+        ],
+        "max_error": 3.720855712890625,
+        "packed_weight_bytes": 132
+      },
+      "NVFP4-unit": {
+        "result": [
+          65.9959716796875,
+          -32.99798583984375,
+          0.0,
+          0.0
+        ],
+        "expected": [
+          64.0,
+          -32.0,
+          0.0,
+          0.0
+        ],
+        "max_error": 1.9959716796875,
+        "packed_weight_bytes": 288
+      },
+      "NVFP4-nonunit": {
+        "result": [
+          131.991943359375,
+          -16.498992919921875,
+          0.0,
+          0.0
+        ],
+        "expected": [
+          128.0,
+          -16.0,
+          0.0,
+          0.0
+        ],
+        "max_error": 3.991943359375,
+        "packed_weight_bytes": 288
+      }
+    },
+    "nvfp4_nonunit_scale_ratios_verified": [
+      2.0,
+      0.5
+    ],
+    "full_model_loaded": false,
+    "model_weight_bytes_used": 0
+  },
+  "initial_incorrect_probe": {
+    "operation": "unscaled ggml_mul_mat on an authored NVFP4 tensor",
+    "signed_process_exit_code": -1073740791,
+    "reason": "The DLL requires a weight scale and the extended operation for NVFP4.",
+    "corrected_probe": "Scaled ggml_mul_mat_ext reproduces the expected 2x and 0.5x ratios."
+  },
+  "decision": "Use explicit thinking off for first literals. Compare the verified medium_effort switch separately from ordinary thinking and named effort aliases.",
+  "limits": "No Bolt tensors were used by the authored CPU operator, and template rendering generated no model reply. Full model admission, performance and quality remain open."
+}

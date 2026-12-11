@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-11",
+  "model": "NVIDIA Nemotron 3.5 Bolt 74B-A9B 24GB",
+  "scope": "Exact official text checkpoint queued behind the idle preview cleanup",
+  "profile": {
+    "device": "CPU",
+    "slots": 1,
+    "context_tokens": 2048,
+    "kv": "f16",
+    "resident_ceiling_gib": 3.5,
+    "thinking": false,
+    "medium_effort": false,
+    "greeting_deadline_seconds": 600
+  },
+  "verified_offline_dispatch": {
+    "planned_native_args_sha256": "d2cf0eefa4a5fc74e571c24bd34ae3c0eb5b664faea01fe6cdba43abaa2f217a",
+    "template_pin": "b6a3d9308068ab9b9ea327da1b1d068050ee17dde16c5ae79007085ba079a514",
+    "cpu_floors": {
+      "load_min_ram_free_gib": 7.625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "requirement_bytes": 35440099328,
+    "native_attempted": false
+  },
+  "offline_dispatch_sha256": "a43787bddf7c3ab1b0ff385d0d5fe1acf297716f42037e7da2fb06e3143bce66",
+  "controller_sha256": "79701a0d81706a36454b90380a6a1161f4e135586046c792502501a793401d88",
+  "queued_observer_verified": true,
+  "free_disk_bytes_e_at_review": 5754302464,
+  "required_transfer_bytes": 35440099328,
+  "still_needed_bytes": 29685796864,
+  "qualification_criteria": "Exact English and Hindi literals, live off rendering varies from on, and the owned native Job closes cleanly.",
+  "full_transfer_attempted": false,
+  "native_request_attempted": false
+}
