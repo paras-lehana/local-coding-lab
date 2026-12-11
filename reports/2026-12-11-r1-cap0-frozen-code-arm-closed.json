@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-11",
+  "model": "DeepSeek-R1-Distill-Qwen-32B IQ2_XXS",
+  "scope": "Closed 4K CPU q8_0 frozen coding arm with the exact zero-token transition cue",
+  "resident_ceiling_gib": 3,
+  "code_outcomes": {
+    "arm": "cap0-cue",
+    "outcome": "closed",
+    "arm_receipt_sha256": "861b50351267bfd3f891d4211e79942fff2266e7cfa6fbe46f257f5cdf0f55ed",
+    "preflight_sha256": "a85304cd10897242ea2151f0666f606663765559bd4c85bf55b17431a187fdc0",
+    "native_postflight_sha256": "6cc3de5e212404ce21781ef67b424801e793a154d49c793395d4b9b72a7ce172",
+    "native": {
+      "native_log_sha256": "77ba84bc82af35f5e614444e3f4984bc8a0f2ffefacc339312576b0d04cab8fb",
+      "allocated_cpu_kv_mib": 544.0,
+      "flash_attention_enabled": true,
+      "native_budget_activation_count": 3,
+      "native_forced_end_count": 3,
+      "case_timing_counters": {
+        "sql_islands": {
+          "native_task_id": 0,
+          "native_input_tokens": 101,
+          "last_generated_tokens": 131,
+          "last_generation_rate": 0.25
+        },
+        "ttl_lru": {
+          "native_task_id": 136,
+          "native_input_tokens": 155,
+          "last_generated_tokens": 295,
+          "last_generation_rate": 0.25
+        },
+        "ts_validation": {
+          "native_task_id": 443,
+          "native_input_tokens": 176,
+          "last_generated_tokens": 295,
+          "last_generation_rate": 0.26
+        }
+      }
+    },
+    "case_captures": {
+      "sql_islands": {
+        "case": {
+          "status": "complete",
+          "finish_reason": "stop",
+          "error": null,
+          "render": {
+            "frozen_prompt_sha256": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+            "render_sha256": "4151fe731888026ceb713cfc3fadf9312388dfbf847208b4f923ccba221b119e",
+            "prompt_tokens": 101,
+            "token_ids_sha256": "afbc253e1e2c4752a3ddb5d9c935101c775ab7c04070cefa10af85d1406eccdf"
+          },
+          "request_sha256": "a66bd53b613cb0765c020735a76a2af8a9890f7de3aafec773adb3c0d1186309",
+          "response_sha256": "e5411bb2006c74044b3d008f69c82650b8e6efcad2716cfb1f08e01a4b3d5096",
+          "usage": {
+            "completion_tokens": 132,
+            "prompt_tokens": 101,
+            "total_tokens": 233,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 101,
+            "prompt_ms": 34623.704,
+            "prompt_per_token_ms": 342.8089504950495,
+            "prompt_per_second": 2.9170766940475232,
+            "predicted_n": 132,
+            "predicted_ms": 525927.41,
+            "predicted_per_token_ms": 4014.713053435115,
+            "predicted_per_second": 0.24908380416985682
+          },
+          "wire": {
+            "wall_seconds": 560.6089999999967,
+            "finish_reason": "stop",
+            "first_event_seconds": 34.671999999991385,
+            "first_content_seconds": 126.10899999999674,
+            "error": null
+          },
+          "behavior_grade": null
+        },
+        "stream": {
+          "events_sha256": "9e06a017656f575e65586a8d2299fb0b24d6d55365532593510f2c8dd6de1128",
+          "event_count": 131,
+          "finish_reasons": [
+            "stop"
+          ],
+          "visible_characters": 476,
+          "reasoning_events": 20,
+          "first_visible_seconds": 126.10899999999674,
+          "last_event_seconds": 560.6089999999967
+        },
+        "visible_sha256": "ec1acca9a3882615be41c49dafbf7488087a931c85410cfffaa2fd19d53eef2c",
+        "behavior_score": null,
+        "source_review_required": true
+      },
+      "ttl_lru": {
+        "case": {
+          "status": "incomplete",
+          "finish_reason": null,
+          "error": "whole_prompt_deadline",
+          "render": {
+            "frozen_prompt_sha256": "3383e1e24fb23965296b15aaa4bc9f1c4a565f6aa16e92aba92ae56d33110c61",
+            "render_sha256": "55cda8d5b44b37beb81706391c4eb81b101094a542a669ccffa85a37b0f58e13",
+            "prompt_tokens": 155,
+            "token_ids_sha256": "a8c8116dec8557ec1983ecac53a9cee313c570adbe79cc31cd505e2b044c6558"
+          },
+          "request_sha256": "623782075339710afce48753fb6058c6bca3a092c61302b8b3da10f01c7c17d8",
+          "response_sha256": null,
+          "usage": null,
+          "timings": null,
+          "wire": null,
+          "behavior_grade": null
+        },
+        "stream": {
+          "events_sha256": "b2abccbfe03a712d36849eb246849c72a16dadf4a71dca094dcbd6e830f7b212",
+          "event_count": 292,
+          "finish_reasons": [],
+          "visible_characters": 1193,
+          "reasoning_events": 20,
+          "first_visible_seconds": 135.17200000000594,
+          "last_event_seconds": 1198.4689999999973
+        },
+        "visible_sha256": "f56b681872e74428ab1a6a7a461dcf71fc16075f8953920d072784f28d160bf6",
+        "behavior_score": null,
+        "source_review_required": false
+      },
+      "ts_validation": {
+        "case": {
+          "status": "incomplete",
+          "finish_reason": null,
+          "error": "whole_prompt_deadline",
+          "render": {
+            "frozen_prompt_sha256": "1a23a5f679558fa3242562447508dc001d4d4f16f9571f105804987cf2dadc7e",
+            "render_sha256": "0f6a03b02f5b24e529347528bb880ac0c3f4b384c31e3a2e6a4b95416e0c1050",
+            "prompt_tokens": 176,
+            "token_ids_sha256": "8b5ba99d1bdb689065bedf0c53aaacd8c81393f0c94d6fa2fcb7736c7a122981"
+          },
+          "request_sha256": "c5b33cd7c5f997d2a998210220824bdc1aa4b536b7843738ec260ff2b01f90af",
+          "response_sha256": null,
+          "usage": null,
+          "timings": null,
+          "wire": null,
+          "behavior_grade": null
+        },
+        "stream": {
+          "events_sha256": "a55a159f30039d0545b56636bdb040b5b4298df79a164d3b6ee9b996933d2d5d",
+          "event_count": 292,
+          "finish_reasons": [],
+          "visible_characters": 1198,
+          "reasoning_events": 20,
+          "first_visible_seconds": 144.48500000000058,
+          "last_event_seconds": 1198.2969999999914
+        },
+        "visible_sha256": "e442d245f82331e51e14a50b342acf2f00a17b385357d80f26c8ebe45c798966",
+        "behavior_score": null,
+        "source_review_required": false
+      }
+    },
+    "undispatched": {},
+    "passive_exit_memory_receipt_sha256": "3b340ffe608d368f27f037ac1a2db8a21e3a0f85030f2f9276afec563daeca6e"
+  },
+  "original_case_report_sha256": {
+    "sql_islands": "2692c8ef21becb52c55bf174aa74fdedd50b98f54881e1d695f08126aa556718",
+    "ttl_lru": "788e4327341568cdde663b2884b6e7a9e118670c2cc7eeff36995be10adeb104"
+  },
+  "passive_ram_exit": {
+    "receipt_sha256": "3b340ffe608d368f27f037ac1a2db8a21e3a0f85030f2f9276afec563daeca6e",
+    "available_before_bytes": 7125843968,
+    "available_after_bytes": 10380496896,
+    "available_delta_bytes": 3254652928,
+    "elapsed_between_samples_seconds": 2.0,
+    "intervention": false,
+    "another_llama_process_count": 0
+  },
+  "optional_owned_waiter_trim": {
+    "fixture_receipt_sha256": "a28b3db5e5a77f8bd1c557199f5f6d224ba8ec4708efb89ca0eda86cf356cfb0",
+    "fixture": {
+      "fixture_bytes_touched": 16777216,
+      "rss_before_bytes": 27344896,
+      "rss_after_bytes": 0,
+      "verified_content_sum": 28672,
+      "child_closed": true
+    },
+    "idle_receipt_sha256": "369254ff795c39683c0b83fe9c67dcc5d7445db174a288c7d115cb299ea6e838",
+    "live_scope_disposition": "observed",
+    "trimmed_count": 2,
+    "owned_waiters": [
+      {
+        "owned_waiter": "bolt-text-waiter",
+        "rss_before_bytes": 49336320,
+        "rss_after_bytes": 0,
+        "windows_available_before_bytes": 10323623936,
+        "windows_available_after_bytes": 10323681280,
+        "waiter_still_live": true
+      },
+      {
+        "owned_waiter": "deepseek-residency-waiter",
+        "rss_before_bytes": 49614848,
+        "rss_after_bytes": 0,
+        "windows_available_before_bytes": 10325381120,
+        "windows_available_after_bytes": 10325364736,
+        "waiter_still_live": true
+      }
+    ],
+    "windows_available_change_bytes": 1773568
+  },
+  "limits": "The raw completed replies still require isolated behavior testing. Deadline and resource outcomes retain null grades."
+}
