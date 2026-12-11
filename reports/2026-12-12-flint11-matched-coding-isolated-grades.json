@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-12",
+  "model": "Recursive Flint 1.1 intact UD-IQ2_XXS",
+  "scope": "Original executable answers from the matched 3.5 and 2.5 GiB CPU f16 jobs",
+  "native_pair_receipt_sha256": "b7ab610fcecd103fc5bdfb42385a0498648fbdd785b5069d12442888c6943288",
+  "isolated_runner_receipt_sha256": "21ef8595cbad2b92377331f4ca2d78b0491e5e770bd3eb18213aa78525a691d8",
+  "graded_source_for_both_resident_profiles": true,
+  "shared_source_instances_graded": 3,
+  "additional_native_inferences": 0,
+  "isolated_task_results": {
+    "sql_islands": {
+      "format_source_only_pass": true,
+      "behavior_checks_passed": 0,
+      "behavior_checks_total": 20,
+      "frozen_behavior_suite_pass": false,
+      "source_contract_and_behavior_pass": false,
+      "source_sha256": "4131df14c08047de09ad40c2c65dbd72398a2f5a27bc9a4d7600a54fecc16570",
+      "grade_sha256": "5a8de8ca04d741cca98a490be3d8d67756e8393d3b650b232b81bf39008c2d76",
+      "isolation_probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+      "test_result_sha256": "8f276ac5a70d51566632837bc2c773ce9b799f6207f6b6d0d9fb9a3a9faff3e9",
+      "response_sha256": [
+        "de4ac94839f8209ac51d43c93480ffce148b727ed2aedd04e640f8b48c0ac243",
+        "a25a05ac9ff2d881a44f3777db8e3172c712cd97306c962ec08ae84a790d9af4"
+      ],
+      "failed_check_labels": [
+        "database fixture 0",
+        "database fixture 1",
+        "database fixture 2",
+        "database fixture 3",
+        "database fixture 4",
+        "database fixture 5",
+        "database fixture 6",
+        "database fixture 7",
+        "database fixture 8",
+        "database fixture 9",
+        "database fixture 10",
+        "database fixture 11",
+        "database fixture 12",
+        "database fixture 13",
+        "database fixture 14",
+        "database fixture 15",
+        "database fixture 16",
+        "database fixture 17",
+        "database fixture 18",
+        "database fixture 19"
+      ]
+    },
+    "ttl_lru": {
+      "format_source_only_pass": false,
+      "behavior_checks_passed": 34,
+      "behavior_checks_total": 34,
+      "frozen_behavior_suite_pass": true,
+      "source_contract_and_behavior_pass": false,
+      "source_sha256": "89dcb9b8a5dd5b178a95943e9ce80ff6e0bf16e0dd050f391ce337e9ffde74b7",
+      "grade_sha256": "9e5b955da0afd8ab63eea37b2d9f8fbbce814f94d2f090fe71778d0751f989bf",
+      "isolation_probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+      "test_result_sha256": "e190434f0c4ebe92c2fbde34dab4281ce9773d34b4cbdd3b1e0ecea96ed834ce",
+      "response_sha256": [
+        "3f697f0ff4ac2419c95f407dd5dd9856005039782daff768be895b2993f96caa",
+        "f5409a952f72547b2d13b6daaa8c8434832461444d64cd75d70e0c7d43f4dec3"
+      ],
+      "failed_check_labels": []
+    },
+    "ts_validation": {
+      "format_source_only_pass": true,
+      "behavior_checks_passed": 24,
+      "behavior_checks_total": 26,
+      "frozen_behavior_suite_pass": false,
+      "source_contract_and_behavior_pass": false,
+      "source_sha256": "a8ea8083e95336ac835af83769df2391293ca1319ab2910ec02eb76ea7d98840",
+      "grade_sha256": "e7f32a57239908a4ed92a426449365958ba2826936fac9181fbd3fc81040a547",
+      "isolation_probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+      "test_result_sha256": "a06726d45b816d0b6589fe9792d468cc72061534959d045a38f5df4b18120d1b",
+      "response_sha256": [
+        "1e3b3f5f60eca3ec297a8b797c695e5fa0f772c55981ac6be170439eeb2be381",
+        "6b1e805821efdbccc31a02f5ededb9e1f088df5375b2ec3797cffb398f8f6c58"
+      ],
+      "failed_check_labels": [
+        "valid 1",
+        "valid 2"
+      ],
+      "strict_compiler_version": "5.9.3",
+      "compiler_probe_sha256": "c8683cf47802c99163b026777a2cb669998cb665b6e921942c03ec502e896e14"
+    }
+  },
+  "resources": {
+    "pre_launch": {
+      "utc_unix": 1797015808.5268517,
+      "ram_available_bytes": 7907069952,
+      "commit_available_bytes": 26267942912,
+      "disk_free_bytes": 5999955968
+    },
+    "after": {
+      "utc_unix": 1797015825.7037442,
+      "ram_available_bytes": 5952811008,
+      "commit_available_bytes": 24168828928,
+      "disk_free_bytes": 5988356096
+    }
+  },
+  "compiler_active_during_grade": true,
+  "grade_performed_without_active_inference": true
+}
