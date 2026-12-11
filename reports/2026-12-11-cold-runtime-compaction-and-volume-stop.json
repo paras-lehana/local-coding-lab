@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-11",
+  "scope": "Lossless NTFS compression of two exact independent, inactive CUDA DLL files",
+  "minimum_volume_free_bytes_per_guard": 5368709120,
+  "minimum_available_ram_bytes_per_guard": 2952790016,
+  "files": [
+    {
+      "relative_path": "b11669/ggml-cuda.dll",
+      "logical_bytes": 575425024,
+      "sha256_before": "152681bf91cf4bca0fe5939108645a8f83cbcc61982758e6974004cb89c4c8d5",
+      "sha256_after": "152681bf91cf4bca0fe5939108645a8f83cbcc61982758e6974004cb89c4c8d5",
+      "same_file_identity": true,
+      "file_links": 1,
+      "allocated_bytes_before": 575425024,
+      "allocated_bytes_after": 399044608,
+      "allocated_bytes_reclaimed": 176380416,
+      "elapsed_seconds_exclusive_handle": 8.344,
+      "post_batch_hash_and_allocation_confirmed": true,
+      "trial_index": 1
+    },
+    {
+      "relative_path": "b11669/cublasLt64_12.dll",
+      "logical_bytes": 473551360,
+      "sha256_before": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+      "sha256_after": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+      "same_file_identity": true,
+      "file_links": 1,
+      "allocated_bytes_before": 473551360,
+      "allocated_bytes_after": 422408192,
+      "allocated_bytes_reclaimed": 51143168,
+      "elapsed_seconds_exclusive_handle": 7.562,
+      "post_batch_hash_and_allocation_confirmed": true,
+      "trial_index": 2
+    }
+  ],
+  "allocated_bytes_reclaimed_from_files": 227523584,
+  "intervals": [
+    {
+      "status": "closed",
+      "free_bytes_before": 6042591232,
+      "free_bytes_after": 5655789568,
+      "free_bytes_delta": -386801664,
+      "available_ram_before_bytes": 3684683776,
+      "available_ram_after_bytes": 3425759232,
+      "allocation_reclaimed_bytes": 176380416,
+      "receipt_sha256": "90c771a76aaf9cb75245e1fd966aaddf7f90937d9f942c0f7733861577a630e8"
+    },
+    {
+      "status": "resource-deferred",
+      "free_bytes_before": 5655785472,
+      "free_bytes_after": 5251186688,
+      "free_bytes_delta": -404598784,
+      "available_ram_before_bytes": 3396112384,
+      "available_ram_after_bytes": 3474046976,
+      "allocation_reclaimed_bytes": 51143168,
+      "receipt_sha256": "091dd6899a196d5e68030014485e4aaa769fb7f8c9a297a78ffa5ca6201d471c"
+    }
+  ],
+  "volume_bytes_before_first": 6042591232,
+  "volume_bytes_after_last": 5251186688,
+  "whole_volume_free_delta_bytes": -791404544,
+  "latest_free_bytes_at_audit": 5216964608,
+  "disposition": "batch stopped before touching a third file because the volume was below the 5 GiB floor",
+  "allocation_vs_volume": "Per-file APIs and on-disk posthash verification establish file savings. Volume free bytes fell in both windows. The available counters do not attribute the difference; no elevation or changes to system snapshots were attempted.",
+  "large_runtime_inventory_after_trial": {
+    "threshold_bytes": 67108864,
+    "named_paths": 31,
+    "distinct_file_records": 26,
+    "named_bytes": 11960680272,
+    "distinct_record_bytes": 10003489104,
+    "double_count_avoided_bytes": 1957191168,
+    "files_by_hardlink_count": {
+      "1": 20,
+      "2": 5,
+      "3": 6
+    }
+  },
+  "installed_files_removed": 0,
+  "model_files_touched": 0,
+  "active_deployment_touched": false,
+  "models_or_downloads_started": false,
+  "engine_load_performance_measured": false
+}
