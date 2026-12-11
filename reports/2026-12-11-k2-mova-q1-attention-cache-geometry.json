@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-11",
+  "scope": "Offline Q1 tensor inventory, publisher config and b13016 cache geometry. Native allocation and quality remain open.",
+  "incoming_weight_sha256": "2d952179ee86f720c449c7c7c1266d7e795e1cc2e76fd8071f26f111915f1025",
+  "prefix_sha256": "be6f1f08a537dc67b9b3b4e5b55e7757e6ce0257ad1fd2bbb27a5fa247962e0a",
+  "prefix_bytes": 12582912,
+  "publisher_config": "https://huggingface.co/IFM/K2-Horizon-MoVA-36B-A4B/resolve/3fb5edfa484350459fb6b7461f80b5701b7dd6b4/config.json",
+  "publisher_config_sha256": "1d8fe85082f5ff707c9e53ddd3c229b9c0fd12ec0066fa672baa1c13a274fc0d",
+  "text_only_checkpoint": "K2HorizonForCausalLM, named Mixture-of-Values attention. This export has no image processor or projector.",
+  "converter_tree": {
+    "url": "https://huggingface.co/api/models/NANI-Nithin/K2-Horizon-MoVA-36B-A4B-GGUF/tree/345b2b44f6fa6c1de0afd7a4e32d2ffb3db3a08a?recursive=true",
+    "entries_checked": 33,
+    "gguf_entries": 31,
+    "vision_processor_projector_entries": []
+  },
+  "attention_layers": 48,
+  "dense_ffn_layers_with_ordinary_value_projection": [
+    0,
+    1,
+    2
+  ],
+  "routed_attention_value_layers": {
+    "first": 3,
+    "last": 47,
+    "count": 45
+  },
+  "kv_heads": 8,
+  "key_dim": 128,
+  "value_dim": 128,
+  "bytes_per_32_elements": {
+    "f16": 64,
+    "q8_0": 34,
+    "q4_0": 18
+  },
+  "projected_single_slot_kv_payload_bytes": {
+    "2048": {
+      "f16": 402653184,
+      "q8_0": 213909504,
+      "q4_0": 113246208
+    },
+    "4096": {
+      "f16": 805306368,
+      "q8_0": 427819008,
+      "q4_0": 226492416
+    },
+    "8192": {
+      "f16": 1610612736,
+      "q8_0": 855638016,
+      "q4_0": 452984832
+    },
+    "32768": {
+      "f16": 6442450944,
+      "q8_0": 3422552064,
+      "q4_0": 1811939328
+    },
+    "65536": {
+      "f16": 12884901888,
+      "q8_0": 6845104128,
+      "q4_0": 3623878656
+    },
+    "131072": {
+      "f16": 25769803776,
+      "q8_0": 13690208256,
+      "q4_0": 7247757312
+    },
+    "524288": {
+      "f16": 103079215104,
+      "q8_0": 54760833024,
+      "q4_0": 28991029248
+    }
+  },
+  "estimation_basis": "Value experts combine before V is stored. The first three layers still have ordinary attention. Estimates exclude runtime buffers, weights, alignment, cache state and fallback or device-placement effects.",
+  "native_source_sha256": {
+    "model": "61bb941c77a10b869770be378a818ba82f25de2a4c23aaa080a1d7dd58797872",
+    "base_model": "4da2fb28bbbeb50520e6f49aa9614c20534303899beb5a0633a7c12d1ffc01fb",
+    "kv_cache": "1292a850e943ed13c74e98f98591148c899be2cfce5c9563aacd3ac312997c57"
+  },
+  "next": "Compare the first native 2K f16 allocation to 384 MiB. At fixed 4K and 8K vary K/V precision alone and grade actual supplied and changed source. Route attention value experts explicitly in a separate qualified GPU run."
+}

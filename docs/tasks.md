@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · check K2's actual attention inventory before transfer.** Compared the immutable Q1 GGUF prefix and publisher configuration with the b13016 implementation. All 48 layers use attention. The first three have ordinary V projections and the other 45 combine value experts before caching. Projected **384 MiB** at the queued 2K f16 setting. Bounded metadata and the converter tree identify a text model. [K2 cache and modality preflight](../reports/2026-12-11-k2-mova-q1-attention-cache-geometry.json)
+
 **11 December · review dense Qwen's completed SQLite response.** Matched the frozen question, original stream and final response. First text arrived in **34.28 s** and the complete reply in **445.14 s**. The fenced SELECT returns separate rows. Its unchanged inner code is waiting for the existing isolated grader at the next idle boundary after the owned Qwen4 editor. The Python request has already started. [Exact output evidence](../reports/2026-12-11-qwen32-iq2-frozen-sql-delivery-reviewed.json)
 
 The live Python request reached visible text in **52.27 s**. Its passive decode sample recorded **10.88 million process faults and zero E: reads** in **18.78 s**. This is a single sampled window. A 5.0 GiB matched arm can supplement the higher-residency test once native admission passes. [Memory and disk counters](../reports/2026-12-11-qwen3-32b-iq2-4gib-ttl-decode-window.json)

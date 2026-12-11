@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · verify the next model's K/V assumptions.** Matched the exact K2 Q1 prefix and counted the real attention tensor names. Compared native KV storage code and the publisher config. Recorded one-slot projections at 2K through 512K and the converter tree's lack of a vision projector. The Q1 transfer remains queued behind dense Qwen. [K2 preflight](../reports/2026-12-11-k2-mova-q1-attention-cache-geometry.json)
+
 **11 December · continue the dense coding screen.** Verified SQL request, finish state, stream, original response and reviewed fence hashes. Registered the isolated grade against the exact queued editor PID. Kept inference, K2 handoff and editor order intact. [SQL evidence](../reports/2026-12-11-qwen32-iq2-frozen-sql-delivery-reviewed.json)
 
 **11 December · continue the live coding queue and close the loop source checks.** Confirmed the dense Qwen SQL Job and its first visible stream event. Matched the actual Windows adapter info to the pinned published asset and checked `git apply --index` for both patches on bounded upstream source preimages. No alternate runtime was launched. [Current plan](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)
