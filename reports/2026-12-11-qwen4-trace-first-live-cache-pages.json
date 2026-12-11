@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-11",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "context_slot": 16384,
+  "cache_format": "CPU q8_0 K and V",
+  "working_set_ceiling_gib": 3,
+  "traced_dll_sha256": "777e6de5c54edad6d10cab334336a2c5026884a92a73db807dc3bac06557435e",
+  "native_command_sha256": "3da634b3de76da6b85da7eeca852163f4905cfcdebd5f19579b5ed372a9630a7",
+  "stock_reference_closure_sha256": "055bf1659e05278de351a020f76d48ab9fa449eb5e4ddec0e42e7303d364a557",
+  "same_stock_args_except_runtime_path": true,
+  "trace_before_input_sha256": "c47476af62635246b3cf0532280b25170ae8eba6d617a418e1fe80533a6427f2",
+  "trace_first_input_sha256": "ce980d6ffe441c1783eefabfb76fe0c2dad150605208a5b6c7da8877c104f55b",
+  "first_request": {
+    "request_sha256": "cb440f85860f6065c91e24d38c1c7df3409e97ec4e5ccb37f5598cda233e95d3",
+    "actual_input_tokens": 1024,
+    "trace_processed": 1024,
+    "trace_reused": 0,
+    "identical_one_token": true
+  },
+  "readiness": {
+    "attention": {
+      "page_bytes": 4096,
+      "unique_virtual_pages_in_ranges": 43521,
+      "resident_pages": 43521,
+      "resident_page_bytes": 178262016,
+      "allocated_bytes": 178257920
+    },
+    "recurrent": {
+      "page_bytes": 4096,
+      "unique_virtual_pages_in_ranges": 16153,
+      "resident_pages": 16153,
+      "resident_page_bytes": 66162688,
+      "allocated_bytes": 66158592
+    },
+    "index": {
+      "page_bytes": 4096,
+      "unique_virtual_pages_in_ranges": 10881,
+      "resident_pages": 10881,
+      "resident_page_bytes": 44568576,
+      "allocated_bytes": 44564480
+    },
+    "union": {
+      "page_bytes": 4096,
+      "unique_virtual_pages_in_ranges": 70555,
+      "resident_pages": 70555,
+      "resident_page_bytes": 288993280
+    }
+  },
+  "after_1024_actual_input_tokens": {
+    "attention": {
+      "page_bytes": 4096,
+      "unique_virtual_pages_in_ranges": 43521,
+      "resident_pages": 2511,
+      "resident_page_bytes": 10285056,
+      "allocated_bytes": 178257920
+    },
+    "recurrent": {
+      "page_bytes": 4096,
+      "unique_virtual_pages_in_ranges": 16153,
+      "resident_pages": 12865,
+      "resident_page_bytes": 52695040,
+      "allocated_bytes": 66158592
+    },
+    "index": {
+      "page_bytes": 4096,
+      "unique_virtual_pages_in_ranges": 10881,
+      "resident_pages": 552,
+      "resident_page_bytes": 2260992,
+      "allocated_bytes": 44564480
+    },
+    "union": {
+      "page_bytes": 4096,
+      "unique_virtual_pages_in_ranges": 70555,
+      "resident_pages": 15928,
+      "resident_page_bytes": 65241088
+    }
+  },
+  "deduplicated_resident_page_count_delta": -54627,
+  "native_phase_at_review": "one matched inference result and live follow-up phases",
+  "limitations": "The page sampler counts 4 KiB pages overlapping named allocations, including boundary padding. Samples record process residency, not independent physical RAM used by the whole host. No coding-quality or editor result is inferred.",
+  "identical_repeat": {
+    "summary_sha256": "7a2cfa5e78f04c70c4022abf2a97a8b9e182ba5d5a23a7fa9a3e6595b8e6764f",
+    "input_tokens": 1024,
+    "processed_tokens": 1024,
+    "reused_tokens": 0,
+    "same_one_token": true,
+    "resident_pages_by_arena": {
+      "attention": {
+        "page_bytes": 4096,
+        "unique_virtual_pages_in_ranges": 43521,
+        "resident_pages": 2192,
+        "resident_page_bytes": 8978432,
+        "allocated_bytes": 178257920
+      },
+      "recurrent": {
+        "page_bytes": 4096,
+        "unique_virtual_pages_in_ranges": 16153,
+        "resident_pages": 12868,
+        "resident_page_bytes": 52707328,
+        "allocated_bytes": 66158592
+      },
+      "index": {
+        "page_bytes": 4096,
+        "unique_virtual_pages_in_ranges": 10881,
+        "resident_pages": 552,
+        "resident_page_bytes": 2260992,
+        "allocated_bytes": 44564480
+      },
+      "union": {
+        "page_bytes": 4096,
+        "unique_virtual_pages_in_ranges": 70555,
+        "resident_pages": 15612,
+        "resident_page_bytes": 63946752
+      }
+    }
+  }
+}
