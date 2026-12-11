@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · verify the completed matched K2 workflow.** Both arms received the same six synthetic sources from verified tool returns. The low arm returned no final and the high arm reached its deadline after thirteen reads. Verified the native ownership and first frozen SQLite request before recording the coding phase as active. [Exact file comparison](../reports/2026-12-11-k2-iq2-file-effort-pair-closed.json) · [First coding packet](../reports/2026-12-11-k2-iq2-first-frozen-sql-live.json)
+
 **11 December · independently recheck the next exact handoff.** Probed the pinned incoming Coder 32B range and Devstral restoration availability without a full transfer while the K2 file worker remained active. The candidate's remaining test checklist stays open. [Incoming and restore checks](../reports/2026-12-11-qwen25-coder32-immutable-handoff-probe.json)
 
 **11 December · record matched live tool delivery and prepare the K2 ledger append.** Compared the two first-request hashes and the completed tool-call receipts. Validated the first 17 rows and registered the full table preview behind the K2 replay worker. The remaining coverage stays open. [Observed tool history](../reports/2026-12-11-k2-iq2-live-tool-repeat-comparison.json) · [Matrix index](experiment-matrix.md)

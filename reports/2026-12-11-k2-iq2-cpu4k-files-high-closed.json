@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-11",
+  "model": "K2 Horizon MoVA 36B-A4B IQ2_XXS",
+  "effort": "high",
+  "scope": "Closed frozen file workflow",
+  "context_slot_tokens": 4096,
+  "cpu_f16_kv_mib": 768,
+  "native_reasoning_budget_tokens": 128,
+  "native_reasoning_budget_activations_observed": 11,
+  "command_sha256": "cdc42ab3a2255083578ec107616f8747d252580fc9b2ed26949f36b909761851",
+  "freeze_sha256": "62ad3d21372a2ad6508cba76f8a7399e89842e92faa3b20f92ed463477036eb8",
+  "verified_sources_in_latest_request": [
+    ".claude/CLAUDE.md",
+    ".github/copilot-instructions.md",
+    "AGENTS.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md",
+    "docs/policies/runtime.md"
+  ],
+  "last_request_sha256": "d233fbd451f094bd1727e2dd5c7e0941f1cdbfbb4f849cd12d402518d2cc6afd",
+  "completed_tool_turns": [
+    "tool_calls",
+    "tool_calls",
+    "tool_calls",
+    "tool_calls",
+    "tool_calls",
+    "tool_calls",
+    "tool_calls",
+    "tool_calls",
+    "tool_calls",
+    "tool_calls"
+  ],
+  "requests_observed": 11,
+  "available_ram_gib_min_sampled": 4.458797454833984,
+  "resident_gib_peak_sampled": 3.5000267028808594,
+  "source_grade": null,
+  "native_receipt_sha256": "01e4c271d7c98ecd2c0cb3e96984ae3ea955eb0a55af4700a3d98f0ab0725cb1",
+  "workflow_seconds": 1200.0469999999987,
+  "workflow_status": "deadline-or-stop",
+  "requests_sha256": [
+    "b64fdba69eee1a8416953217c47bb9c3cd3a86e27917e0f87352d6a57c3a58e2",
+    "5133b76aa9842fc4fa2e592a80f81c5e52d45d4b8d451d3b717feabded343198",
+    "b8230f2c211f8bfb6821f48a709d6ef2d2c7a8e6ec14ca38f040ab2ea4d2cb7a",
+    "4657164395de9b2122223082722540313588ed8817fffa1b4a305ccee6743fcd",
+    "d93cca16e7bc954df178dde80ea51c47de6b04ed97b4894a0383fef147cf2a2d",
+    "1cc86c3d99e4a63b76757d91eb37d8636173e435fe2ab64423e26248723eb0c0",
+    "8f98cbc2150825f75d503f67ba91d0c785aa3b487b52eeddc7a9ca21723f21e6",
+    "c99e069a7c2641807b496bfd5a60b884ae17e8ccb55f03035ac1edf7b4acfc59",
+    "934b4d35970dba40e49328835ef0733cc1b49ddc46947a9dfc831347a3a2ad2b",
+    "0d1c0ab93a2462b4d12950a6f474a016a54c84f54c3a203e51468f3685323598",
+    "d233fbd451f094bd1727e2dd5c7e0941f1cdbfbb4f849cd12d402518d2cc6afd"
+  ],
+  "streams": [
+    {
+      "sha256": "efbec2e9f54af87255ddfed26744fd41c5ee418ea7bfaeec08dab908d2be8f53",
+      "visible_characters": 0,
+      "last_event_seconds": 90.01600000000326
+    },
+    {
+      "sha256": "735b02748ecf60d01e9664414c526a7748fdb3662549cdb7a9ec487d4fad4f99",
+      "visible_characters": 0,
+      "last_event_seconds": 153.10900000000402
+    },
+    {
+      "sha256": "e500b94927309b84d9a0878f14c560f3c01beda66082e435e5bef54229e0e5a2",
+      "visible_characters": 0,
+      "last_event_seconds": 257.5310000000027
+    },
+    {
+      "sha256": "0bd46367bdaddd1915a7a240f17dee202c0ee183389d0a3e1924d5b3e316244f",
+      "visible_characters": 0,
+      "last_event_seconds": 410.0310000000027
+    },
+    {
+      "sha256": "b97efbcf8cb950daf5682700e4a2ccd8be3fb12c2b65427d6ed7ac2f549c0f39",
+      "visible_characters": 0,
+      "last_event_seconds": 523.8440000000046
+    },
+    {
+      "sha256": "84f47c5729c38d8bdca91856ec6d8802084ce9993d6af8578138dd7296b86aff",
+      "visible_characters": 0,
+      "last_event_seconds": 649.359000000004
+    },
+    {
+      "sha256": "485956c61f1fa27f11d3a7eea6dd12b931f276e2ce8325f43bdd560ea1e8322a",
+      "visible_characters": 0,
+      "last_event_seconds": 768.6560000000027
+    },
+    {
+      "sha256": "2405f59c81214cbaa774d7716433337b6b349cfa6fb9206756499b00be31eb38",
+      "visible_characters": 0,
+      "last_event_seconds": 892.6880000000019
+    },
+    {
+      "sha256": "027fdcaeb19a9b3e90979ce41d188e3c652893329a30c6779493d28e960247f6",
+      "visible_characters": 0,
+      "last_event_seconds": 1019.1410000000033
+    },
+    {
+      "sha256": "5a8e8c71336218203ed094bb718b7945324ec0af6093b5eb35ece188b49e9841",
+      "visible_characters": 0,
+      "last_event_seconds": 1145.0
+    },
+    {
+      "sha256": "29820f3cae2ff1e56e9a62f239cbc7174ac8e83aaeacaaf465a7d5d3003d5cf9",
+      "visible_characters": 0,
+      "last_event_seconds": 1199.688000000002
+    }
+  ]
+}

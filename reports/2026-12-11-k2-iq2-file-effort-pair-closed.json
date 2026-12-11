@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-11",
+  "scope": "Closed matched K2 low/high linked-file comparison",
+  "first_wire_request_identical": true,
+  "only_native_argument_change": "--reasoning-effort low to high",
+  "same_frozen_sources_and_question": true,
+  "same_slot_tokens": 4096,
+  "reasoning_cap_tokens": 128,
+  "workflow_deadline_seconds": 1200,
+  "reports": {
+    "low": "c27fcb78e1d027643572c788e5299bb97f96cfcebf2cfb8929483f353f2ec0bf",
+    "high": "2a0d5bc13af54a958854e58032b5fea771158e7045f8d6b2230d1807b0be225b"
+  },
+  "results": {
+    "low": {
+      "workflow_status": "empty",
+      "workflow_seconds": 527.0630000000019,
+      "source_grade": null
+    },
+    "high": {
+      "workflow_status": "deadline-or-stop",
+      "workflow_seconds": 1200.0469999999987,
+      "source_grade": null
+    }
+  }
+}
