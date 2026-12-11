@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-11",
+  "runtime_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "backend": "CPU-only",
+  "enabled_only_by": {
+    "LLAMA_LAB_KV_RESIDENCY": "1"
+  },
+  "tracked_patch_sha256": "50f009035e3ec2cdd27927c15bdc2fbd08262ba4ce548e27930e54ab13aa3c06",
+  "stock_generated_build_pin": "de52eb26aac97605e4a0ff31fc1d66623764fe76803a4262a632033fe99d35f9",
+  "stock_runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+  "stock_objects_and_import_libraries_verified": 47,
+  "stock_runtime_files_verified": 10,
+  "stock_source_sha256": {
+    "llama-kv-cache.cpp": "1292a850e943ed13c74e98f98591148c899be2cfce5c9563aacd3ac312997c57",
+    "llama-memory-recurrent.cpp": "1d09ad79b257cd8e3f4de9fc82d518fa45181aca68b55900f3124dc0499f5611"
+  },
+  "modified_files_sha256": {
+    "llama-kv-cache.cpp": "843c0c21e76a9e6570d53e46fe38e2105c8e29cc57c2239cc8ca08712dd5635b",
+    "llama-memory-recurrent.cpp": "5c31d2ab8608dc386d2dc908ce4048d861bbc3274fcc9e55eb494c27f3ae59ec"
+  },
+  "original_compile_units_sha256": {
+    "llama-kv-cache.cpp": "7925d4faa8a4848730f195b389a7d65364f5821d156f6fca86ca0d6c4b14baeb",
+    "llama-memory-recurrent.cpp": "db0c1c07c913cbe4b3af1ac7d676993d156f4bebba2527e9d396da7bcc7d172d"
+  },
+  "isolated_compile_wrapper_sha256": "71f002551fb2d66932c22568ac1b41ecfc2a451cf11f05a1d88f34af78bfe82e",
+  "expected_log_arenas": [
+    "attention",
+    "index",
+    "recurrent"
+  ],
+  "source_patch_check_and_reconstruction_passed": true,
+  "compiler_started": false,
+  "inference_started": false,
+  "staged_preflight_sha256": "63ce15509eafafbbafcbf65844f899c9490fb8f0479b34bd5b3de63d5931a7a6",
+  "stock_pe_export_count": 270,
+  "stock_reservation_receipt_sha256": "95ccab728b111c5246de9bce81f12728f1ec0b788c7ee7072c6c2143f35472bf",
+  "stock_cpu_q8_reservations": [
+    {
+      "slot_tokens": 8192,
+      "attention_mib": 85.0,
+      "index_mib": 21.25,
+      "recurrent_mib": 63.09
+    },
+    {
+      "slot_tokens": 16384,
+      "attention_mib": 170.0,
+      "index_mib": 42.5,
+      "recurrent_mib": 63.09
+    }
+  ],
+  "resident_pages_measured": false,
+  "queued_profile": {
+    "predecessor": "the scheduled 4.5 GiB Magistral SQLite arm",
+    "compile_entry_available_ram_gib": 3,
+    "compile_stop_available_ram_gib": 2.5,
+    "compile_commit_available_gib": 12,
+    "compile_disk_available_at_start_gib": 5.125,
+    "compile_disk_reserve_gib": 5,
+    "pe_acceptance": "Match the 270 exported names and ordinals and direct imports. Verify every other runtime file by hash.",
+    "launch_next": "Qualify the instrumented DLL in an isolated CPU runtime. With identical slot, context inputs and output, sample host pages at readiness, cold prompt, repeat, middle edit and omitted source. Check 8K and 16K capacity with matched occupied inputs."
+  },
+  "allocator_sources": [
+    "https://github.com/ggml-org/llama.cpp/blob/fac2b1567e5ad734819fb2d30287d7e64721255d/src/llama-kv-cache.cpp",
+    "https://github.com/ggml-org/llama.cpp/blob/fac2b1567e5ad734819fb2d30287d7e64721255d/src/llama-memory-recurrent.cpp",
+    "https://github.com/ggml-org/llama.cpp/blob/fac2b1567e5ad734819fb2d30287d7e64721255d/src/llama-memory-hybrid-idx.cpp"
+  ]
+}

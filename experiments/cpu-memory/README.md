@@ -1,5 +1,7 @@
 # Bounded Windows CPU preparation stages
 
+**11 December · prepare direct Qwen4 cache residency measurements.** The pinned b13016 CPU build has separate attention, sparse-index and recurrent buffers. The opt-in trace records their host address ranges for page queries. The isolated patch applied cleanly and its two reconstructed sources match byte for byte. The 47 stock link inputs and 10 runtime files passed their hash checks. A two-object replacement build waits for the exact Magistral replay to close or defer. The linked DLL, runtime parity and live page measurements are pending. [Trace patch and controls](../../reports/2026-12-11-qwen4-host-arena-trace-preflight.json)
+
 ## Sample Windows paging during a known workload
 
 Pass the PID verified by the existing Job's listener receipt. The sampler writes process, Windows memory and optional logical-volume counters to stdout. It checks the process creation time throughout sampling.

@@ -1,0 +1,30 @@
+diff --git a/src/llama-kv-cache.cpp b/src/llama-kv-cache.cpp
+--- a/src/llama-kv-cache.cpp
++++ b/src/llama-kv-cache.cpp
+@@ -10,0 +11 @@
++#include <cstdlib>
+@@ -280,0 +282,9 @@
++
++        const char * trace_arena = std::getenv("LLAMA_LAB_KV_RESIDENCY");
++        const size_t bytes = ggml_backend_buffer_get_size(buf);
++        if (!no_alloc && trace_arena && std::strcmp(trace_arena, "1") == 0 &&
++                bytes > 0 && ggml_backend_buffer_is_host(buf)) {
++            const char * arena = name_tag && std::strcmp(name_tag, "idx_") == 0 ? "index" : "attention";
++            LLAMA_LOG_INFO("lab_kv_residency: arena=%s name=%s base=%p bytes=%zu\n",
++                    arena, ggml_backend_buffer_name(buf), ggml_backend_buffer_get_base(buf), bytes);
++        }
+diff --git a/src/llama-memory-recurrent.cpp b/src/llama-memory-recurrent.cpp
+--- a/src/llama-memory-recurrent.cpp
++++ b/src/llama-memory-recurrent.cpp
+@@ -10,0 +11 @@
++#include <cstdlib>
+@@ -155,0 +157,9 @@
++
++        const char * trace_arena = std::getenv("LLAMA_LAB_KV_RESIDENCY");
++        const size_t bytes = ggml_backend_buffer_get_size(buf);
++        if (!no_alloc && trace_arena && std::strcmp(trace_arena, "1") == 0 &&
++                bytes > 0 && ggml_backend_buffer_is_host(buf)) {
++            const char * arena = "recurrent";
++            LLAMA_LOG_INFO("lab_kv_residency: arena=%s name=%s base=%p bytes=%zu\n",
++                    arena, ggml_backend_buffer_name(buf), ggml_backend_buffer_get_base(buf), bytes);
++        }

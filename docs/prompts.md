@@ -5902,3 +5902,5 @@ nativeON outputs and actual VS Code coding remain pending. No permission questio
 2026-12-11 22:20 IST continuation. Sealed three stock/cap32 outcomes in the canonical ledger. All 1493 prior seals retained. Magistral proceeded with its frozen coding scope.
 
 2026-12-11 22:30 IST continuation. Verified Magistral's exact SQLite final and original source. Ran the Windows named-mapping and working-set positive and negative controls, and three live snapshots. Queued the original isolated SQLite grade behind the scheduled compiler. No model output executed yet in this scope.
+
+2026-12-11 22:40 IST continuation. Staged an opt-in Qwen4 CPU host-arena trace on the pinned stock build. Verified patch reconstruction and stock inputs, and registered a bounded compile behind the existing Magistral follow-up. No compiled DLL or physical Qwen4 cache measurement yet.
