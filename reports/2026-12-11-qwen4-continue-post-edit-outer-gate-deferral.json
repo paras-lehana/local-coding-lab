@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-11",
+  "scope": "Review exact changed-rule retry deferral before any workbench or backend start",
+  "operator_source_sha256": "5e94c10dc3136833f552344c38ca2f1354670117ab976b2237cf6bc523835b66",
+  "capacity_receipt_sha256": "2acc7d47c9878021f2ce36ebf1a1b8070530c8a0c0906025cb2c2cc8ab21ad20",
+  "inherited_outer_available_ram_threshold_gib": 9.25,
+  "observed_available_ram_gib": 9.19357681274414,
+  "observed_commit_available_gib": 29.889156341552734,
+  "reviewed_native_scope_sha256": "d47595b0afb1c2aefcfaf83562ef077ee4139c3fcee7b8ad51c5a40ff915134d",
+  "reviewed_native_admission_and_stop": {
+    "load_min_ram_free_gib": 9.0,
+    "load_min_commit_available_gib": 12.0,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3.0,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "workbench_created": false,
+  "model_request_sent": false,
+  "decision": "Keep the reviewed native admission and running floors. Use its corresponding RAM and commit minimum for the next fresh admission before opening the worker-owned editor. The backend will check fresh capacity again after editor startup. Wait for the already-started Qwen3-32B and queued K2 scopes to release the inference slot."
+}

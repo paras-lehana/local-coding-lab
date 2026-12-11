@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-11",
+  "scope": "Isolated executable grade on the exact accepted and saved Continue edit of a synthetic project.",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "saved_code_sha256": "66dd27062cb448b06a0366f27b16cd6d0283e946fc07e88cd156545c3b418605",
+  "owned_editor_evidence_sha256": "92332238c2bc96dbf81fc38f2fada7015c3d08696d31d915f0e0544d707920d9",
+  "candidate_repaired_after_edit": false,
+  "isolation_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+  "worker_grade_receipt_sha256": "d8b466eb6f5149f88a1916b425c0ddae5d732a819fdeb98fb0d052e5e537c7b5",
+  "original_saved_path": "src/config_loader.py",
+  "grade": {
+    "status": "graded",
+    "groups": {
+      "test_deep_mutable_isolation": true,
+      "test_dictionary_scalar_conflicts": true,
+      "test_false_and_empty_values": true,
+      "test_invalid_roots": true,
+      "test_nested_defaults_and_unknown_keys": true,
+      "test_repeated_calls": true
+    },
+    "passed": 6,
+    "total": 6,
+    "points": 12,
+    "possible": 12,
+    "saved_source_sha256": "66dd27062cb448b06a0366f27b16cd6d0283e946fc07e88cd156545c3b418605",
+    "source_review_sha256": "b57c9844d71dca2ca9bcd2da499776ef32cfec7777de4f547d28e9dbb8981ee5",
+    "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc"
+  },
+  "changed_rule_live_editor_grade_pending": true
+}

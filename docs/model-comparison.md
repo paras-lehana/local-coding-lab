@@ -1,5 +1,7 @@
 # Current model comparison
 
+**11 December · Qwen4's saved Continue edit passes 6/6 and 12/12.** The exact file written through the normal Accept control passes every isolated merge group. The changed-rule request and Copilot result remain open. Mistral's shorter supplied history starts visible text **139.39 s** earlier, while both arms end at the deadline without a score. [Saved-file grade](../reports/2026-12-11-qwen4-continue-exact-saved-merge-behavior.json) · [Closed shorter arm](../reports/2026-12-11-mistral-small32-iq2-final-only-deduplicated-closed.json)
+
 **11 December · Mistral's archived history reached the cutoff.** The final-only 3.5 GiB CPU arm supplied all six files and displayed **661 characters** before the 1,200 s deadline. No completed source grade. The matched deduplicated arm has started. [Archived arm](../reports/2026-12-11-mistral-small32-iq2-final-only-archived-closed.json)
 
 **11 December · dense Qwen3-32B IQ2_XXS qualifies.** The one-slot CPU profile returned `READY.` in **16.06 s** and the exact Hindi path in **47.83 s**. It used **512 MiB** f16 CPU KV and decoded **0.28 tok/s** in both short checks at a **4 GiB** resident ceiling. This establishes its first native responses. Code and file-grounding scores stay open. [Qwen3-32B standalone report](model-research/2026-12-11/qwen3-32b-iq2.md)

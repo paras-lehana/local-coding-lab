@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-11",
+  "scope": "Passive physical RAM samples immediately before and after the deduplicated Mistral CPU Job exited",
+  "closed_native_job_sha256": "7d2df287cba9ceacf937e938e77a426b3cef8f319c0c75bc585ea0339dcc7c1e",
+  "private_passive_samples_sha256": "2b391f2a92308eca49f12d3bd476058b72c9cfd465d03496ff213f78e8fc0384",
+  "before": {
+    "monotonic": 56812.234,
+    "epoch": 1796948933.0839562,
+    "system_available_ram_bytes": 6121586688,
+    "owned_model_working_set_bytes": 3758112768
+  },
+  "after": {
+    "monotonic": 56813.734,
+    "epoch": 1796948934.5846689,
+    "system_available_ram_bytes": 10096373760,
+    "owned_model_working_set_bytes": null
+  },
+  "elapsed_seconds": 1.5,
+  "delta_system_available_ram_bytes": 3974787072,
+  "intervention": false,
+  "scope_limit": "Windows-wide available RAM includes other applications and standby activity. The measured change is associated with the clean process exit. Later editor admission uses a separate fresh sample."
+}
