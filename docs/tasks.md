@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December · confirm Flint 1.1's Python constructor defects in isolation.** The original reply accepted both NaN TTL and a Boolean capacity. Advancing the fake clock left the NaN entry readable. A Linux retry succeeded with the same answer and test program after the first runner imported a Windows-only dependency. The original 34/34 frozen behavior result remains recorded. [Evidence](../reports/2026-12-12-flint11-ttl-constructor-diagnostics.json)
+
 **12 December · queue the Flint 1.1 publisher sampler.** The runner matched the original 4K CPU launch and passed seven offline transport controls. Altered renders, oversized prompts and a stop before dispatch sent zero requests. Deadlines and clipped responses remained incomplete, and a wrong native token count was an infrastructure error. The verified observer waits behind the post-Bolt Tandem worker. Launch still requires a fresh idle check and consecutive samples that clear **7.625 GiB RAM and 12 GiB commit**. [Queue and controls](../reports/2026-12-12-flint11-publisher-sampler-queue.json)
 
 **12 December · prepare Flint 1.1's published sampler on the frozen coding cases.** The three requests preserve the existing messages, seed, output and wall limits. Only temperature, top-p and top-k differ. Native delivery and isolated scores remain pending. Use the pinned restore source if storage rotation moves the weights before this comparison. [Request preflight](../reports/2026-12-12-flint11-publisher-sampler-inputs.json)

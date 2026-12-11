@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-12",
+  "model": "Recursive Flint 1.1 intact UD-IQ2_XXS",
+  "scope": "Post-review constructor diagnostics on the identical Python answers at 3.5 and 2.5 GiB working-set limits",
+  "frozen_reference_sha256": "17d4b1d133099952d2aec3e7f670f870573ed1cdedcfd0f413f11aaf75511f62",
+  "frozen_behavior_checks": {
+    "passed": 34,
+    "total": 34,
+    "raw_source_only_pass": false
+  },
+  "reviewed_input": {
+    "source_response_sha256": "3f697f0ff4ac2419c95f407dd5dd9856005039782daff768be895b2993f96caa",
+    "frozen_grade_sha256": "9e5b955da0afd8ab63eea37b2d9f8fbbce814f94d2f090fe71778d0751f989bf",
+    "selected_source_sha256": "89dcb9b8a5dd5b178a95943e9ce80ff6e0bf16e0dd050f391ce337e9ffde74b7",
+    "previously_authored_diagnostic_program_sha256": "d92e21dbdf49f1d341f11546d725a2a35ed333c7f2c29c89078ebcbcede006a5"
+  },
+  "exact_linux_result_sha256": "422c158531930083584aed528daf2fec4a25c14ef461b490075b746279de303c",
+  "isolation": {
+    "host_os": "Ubuntu under WSL",
+    "sandbox": "bubblewrap with only the selected response mounted read-only",
+    "wall_seconds": 15,
+    "cpu_seconds": 8,
+    "observed_returncode": 0
+  },
+  "diagnostics": {
+    "rejects_nan_ttl": false,
+    "retains_nan_value_after_elapsed_time": true,
+    "rejects_boolean_capacity": false
+  },
+  "fake_clock_advance_seconds": 1000000,
+  "related_k2_same_outcome_sha256": "6becc4f1a501558eeeb4da12c11d69b7a0059651b115e3fd26b14a10f8172446",
+  "earlier_unscored_infrastructure_attempt": {
+    "receipt_sha256": "308fbb7b23d7b8bbe25b052edb49ee9e4a2e969b244e85fef27fc62b6b273e74",
+    "log_sha256": "6847a6bc13098732923c4fc4bbe35a5668b52c6e9703a61da507293ab9ce777f",
+    "reason": "The Linux grader tried to import a Windows-only monitoring dependency."
+  },
+  "passive_memory_recovery_after_isolated_retry": {
+    "available_bytes_at_launch": 7521525760,
+    "available_bytes_at_grader_exit": 4975865856,
+    "available_bytes_with_vm_at_last_sample": 5736624128,
+    "last_sampled_vm_working_set_bytes": 1241853952,
+    "available_bytes_after_vm_exit": 7335624704,
+    "seconds_between_last_vm_sample_and_first_absent_sample": 11.116,
+    "compiler_still_active": true,
+    "host_desktop_activity_uncontrolled": true,
+    "samples_sha256": "7d49b2e4a465fc105d605f888050b29cc46212d4c9f2e9496ae05dcca99cab87"
+  },
+  "new_model_inference_count": 0
+}

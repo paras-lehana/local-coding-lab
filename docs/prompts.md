@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · continue through the compiler window.** Verified the Flint publisher-sampler observer and ran two isolated checks on the previously graded Python source. Recorded what happened to RAM when the grading VM exited on its own. The frozen benchmark score and the live sampler schedule retain their original evidence. [Constructor checks and memory samples](../reports/2026-12-12-flint11-ttl-constructor-diagnostics.json)
+
 **12 December · continue the full model campaign.** Linked all three isolated Flint 1.1 coding results to their exact paired replies. Validated the in-memory ledger append and preserved the published seals while the guarded Tandem build progressed. The other model checklists retain their pending items. [Graded append preflight](../reports/2026-12-12-flint11-graded-ledger-preflight.json)
 
 **11 December · preserve the stock archive outcome.** The verified 4K stock q8_0 transport yielded a partial answer at the deadline. Preserved the stream and RAM boundary, left factual scoring unset, and handed off to the repaired template. [Verified stock result](../reports/2026-12-11-r1-distill32-archived-stock-q8-closed.json)
