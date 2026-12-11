@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · register the next DeepSeek source scope.** Reused the pinned six-file packet and the paired cue result. Verified exact payload transport and render-mismatch rejection offline. The independent grade distinguishes supplied sources from tool reads and is waiting for the owned worker to close. [DeepSeek plan](model-research/2026-12-11/deepseek-r1-distill-32b-iq2.md)
+
 **11 December · verify the first DeepSeek cue comparison.** Both literal requests completed with full intended content and two leading newlines. The original strict grader marks both false. Verified the cue was the only request-field change and measured the additional time. [Paired cue evidence](../reports/2026-12-11-r1-distill32-zero-budget-cue-matched.json)
 
 **11 December · advance the literal comparison and distinct-model count.** DeepSeek's zero-budget control delivered two terminal results in 35.94 s and 66.47 s. Both are exact-output failures. Verified the observed identity against the published result; it is number 55 in the 58-checkpoint roster. [Cap-zero evidence](../reports/2026-12-11-r1-distill32-iq2-cap0-first-terminal-literals.json)
