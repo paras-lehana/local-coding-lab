@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-11",
+  "scope": "Original file-tool delivery after completed turns while the high-effort K2 worker remains live.",
+  "same_first_wire_packet": true,
+  "sampled_high_effort_native_args_sha256": "10819c7300e794decbdc3a100d2dad4696573f8921c05d43987ea18de059199d",
+  "initial_input_unchanged_prior_to_tool_history": true,
+  "arms": {
+    "low": {
+      "tool_turns": [
+        {
+          "turn": 1,
+          "tool_requests": 1,
+          "prompt_tokens": 500,
+          "reused_prompt_tokens": 0,
+          "completion_tokens": 35,
+          "visible_chars": 0,
+          "has_original_reasoning": true
+        },
+        {
+          "turn": 2,
+          "tool_requests": 2,
+          "prompt_tokens": 727,
+          "reused_prompt_tokens": 498,
+          "completion_tokens": 44,
+          "visible_chars": 0,
+          "has_original_reasoning": false
+        },
+        {
+          "turn": 3,
+          "tool_requests": 3,
+          "prompt_tokens": 1035,
+          "reused_prompt_tokens": 725,
+          "completion_tokens": 60,
+          "visible_chars": 0,
+          "has_original_reasoning": false
+        },
+        {
+          "turn": 4,
+          "tool_requests": 3,
+          "prompt_tokens": 1514,
+          "reused_prompt_tokens": 1033,
+          "completion_tokens": 183,
+          "visible_chars": 0,
+          "has_original_reasoning": true
+        }
+      ],
+      "confirmed_read_calls_from_completed_turns": 9,
+      "repeat_reads": 3,
+      "distinct_files": 6,
+      "first_wire_sha256": "b64fdba69eee1a8416953217c47bb9c3cd3a86e27917e0f87352d6a57c3a58e2",
+      "actual_latest_source_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "last_completed_request_sha256": "0f23e48587c51132e35a7ca381e8bec1842dbac0879a00561d0cb7f94f2a9531"
+    },
+    "high": {
+      "tool_turns": [
+        {
+          "turn": 1,
+          "tool_requests": 1,
+          "prompt_tokens": 500,
+          "reused_prompt_tokens": 0,
+          "completion_tokens": 42,
+          "visible_chars": 0,
+          "has_original_reasoning": true
+        },
+        {
+          "turn": 2,
+          "tool_requests": 2,
+          "prompt_tokens": 734,
+          "reused_prompt_tokens": 521,
+          "completion_tokens": 68,
+          "visible_chars": 0,
+          "has_original_reasoning": true
+        },
+        {
+          "turn": 3,
+          "tool_requests": 3,
+          "prompt_tokens": 1066,
+          "reused_prompt_tokens": 759,
+          "completion_tokens": 115,
+          "visible_chars": 0,
+          "has_original_reasoning": true
+        },
+        {
+          "turn": 4,
+          "tool_requests": 1,
+          "prompt_tokens": 1600,
+          "reused_prompt_tokens": 1122,
+          "completion_tokens": 152,
+          "visible_chars": 0,
+          "has_original_reasoning": true
+        },
+        {
+          "turn": 5,
+          "tool_requests": 1,
+          "prompt_tokens": 1927,
+          "reused_prompt_tokens": 1728,
+          "completion_tokens": 152,
+          "visible_chars": 0,
+          "has_original_reasoning": true
+        },
+        {
+          "turn": 6,
+          "tool_requests": 1,
+          "prompt_tokens": 2254,
+          "reused_prompt_tokens": 2055,
+          "completion_tokens": 152,
+          "visible_chars": 0,
+          "has_original_reasoning": true
+        },
+        {
+          "turn": 7,
+          "tool_requests": 1,
+          "prompt_tokens": 2581,
+          "reused_prompt_tokens": 2382,
+          "completion_tokens": 152,
+          "visible_chars": 0,
+          "has_original_reasoning": true
+        }
+      ],
+      "confirmed_read_calls_from_completed_turns": 10,
+      "repeat_reads": 4,
+      "distinct_files": 6,
+      "first_wire_sha256": "b64fdba69eee1a8416953217c47bb9c3cd3a86e27917e0f87352d6a57c3a58e2",
+      "actual_latest_source_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "last_completed_request_sha256": "8f98cbc2150825f75d503f67ba91d0c785aa3b487b52eeddc7a9ca21723f21e6"
+    }
+  },
+  "quality_disposition": "Tool delivery inventory only. No final source grade."
+}
