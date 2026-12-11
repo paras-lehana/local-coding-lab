@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-11",
+  "model": "DeepSeek-R1-Distill-Qwen-32B IQ2_XXS",
+  "settings": {
+    "context_tokens": 4096,
+    "cpu_kv": "q8_0",
+    "ram_working_set_gib": 3,
+    "per_request_deadline_seconds": 1200,
+    "minimum_running_ram_free_gib": 3
+  },
+  "stock": {
+    "arm_receipt_sha256": "777aee37fb32ed39e3c85db4ad980c6188cd70e3338a0f1b6470bfda9f316886",
+    "collector_sha256": "84c15741ecf1356a9edfe5381999364d61e4f22749b34ba152f26d273774586f",
+    "native_receipt_sha256": "1057b9c3093e1a76ee62d49ceeafbeb0bb84ad160fb51b0fbaf408e29e557a8b",
+    "native_job_closed_cleanly": true,
+    "monitored_stopping_events_unchanged": true,
+    "stop_reason": "ram_free_gib below 3 or unavailable",
+    "stop_utc": "2026-12-11T16:38:59.556354+00:00",
+    "job_wall_seconds": 1575.7660000000033,
+    "ram_trace_sha256": "4f08dcfaa5184ffbf6751f2a42755ba3f41a73c02666eeb6894451d9614d1889",
+    "prior_ram_snapshot": {
+      "time": 1797007138.420948,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 3.65167236328125,
+      "commit_limit_gib": 93.73804473876953,
+      "commit_available_gib": 21.87273406982422,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6454.0,
+      "gpu_c": 40.62,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47",
+      "process_working_set_gib": 2.9997100830078125,
+      "process_private_gib": 0.7911720275878906,
+      "process_page_fault_count": 752481392,
+      "process_peak_working_set_gib": 3.000072479248047
+    },
+    "stop_ram_snapshot": {
+      "time": 1797007139.5563543,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 2.2930831909179688,
+      "commit_limit_gib": 93.73804473876953,
+      "commit_available_gib": 21.903316497802734,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6447.0,
+      "gpu_c": 40.59,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47",
+      "process_working_set_gib": 2.999950408935547,
+      "process_private_gib": 0.7911720275878906,
+      "process_page_fault_count": 752715998,
+      "process_peak_working_set_gib": 3.000072479248047
+    },
+    "sql_islands": {
+      "capture": {
+        "case": {
+          "status": "incomplete",
+          "finish_reason": null,
+          "error": "whole_prompt_deadline",
+          "render": {
+            "frozen_prompt_sha256": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+            "render_sha256": "4151fe731888026ceb713cfc3fadf9312388dfbf847208b4f923ccba221b119e",
+            "prompt_tokens": 101,
+            "token_ids_sha256": "afbc253e1e2c4752a3ddb5d9c935101c775ab7c04070cefa10af85d1406eccdf"
+          },
+          "request_sha256": "b17723ce008f5ace32b3134917d37fe8c684ea6cb1347795e81ac7c4b0d310d2",
+          "response_sha256": null,
+          "usage": null,
+          "timings": null,
+          "wire": null,
+          "behavior_grade": null
+        },
+        "stream": {
+          "events_sha256": "d206f0576e8e49d463aa2f4b505ca45482af592ebf46bace02a93f611683b168",
+          "event_count": 291,
+          "finish_reasons": [],
+          "visible_characters": 0,
+          "reasoning_events": 290,
+          "first_visible_seconds": null,
+          "last_event_seconds": 1196.6100000000006
+        },
+        "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "behavior_score": null,
+        "source_review_required": false
+      },
+      "published_pair_sha256": "5dff8f4c0382624663eef1d3a590c7edd2f2a1576de1919f2539f5a2794cf625"
+    },
+    "ttl_lru": {
+      "case": {
+        "status": "infrastructure_error",
+        "finish_reason": null,
+        "error": "worker_exit_1",
+        "render": {
+          "frozen_prompt_sha256": "3383e1e24fb23965296b15aaa4bc9f1c4a565f6aa16e92aba92ae56d33110c61",
+          "render_sha256": "55cda8d5b44b37beb81706391c4eb81b101094a542a669ccffa85a37b0f58e13",
+          "prompt_tokens": 155,
+          "token_ids_sha256": "a8c8116dec8557ec1983ecac53a9cee313c570adbe79cc31cd505e2b044c6558"
+        },
+        "request_sha256": "5dbf4a3cb8718b185254aab6b74748b388d2305785f0b5369e171ad665bdf251",
+        "response_sha256": null,
+        "usage": null,
+        "timings": null,
+        "wire": null,
+        "behavior_grade": null
+      },
+      "case_sha256": "26f7f5910113fbd6d1537370e1c88ae885699610b312dce90550e956c3209d55",
+      "stream": {
+        "events_sha256": "5ac4f96924df35822de040f9ef323982dc214205111bc1f12696210bbc6f0129",
+        "event_count": 63,
+        "finish_reasons": [],
+        "visible_characters": 0,
+        "reasoning_events": 62,
+        "first_visible_seconds": null,
+        "last_event_seconds": 357.57799999999406
+      },
+      "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "behavior_grade": null
+    },
+    "ts_validation": {
+      "status": "not-dispatched",
+      "behavior_grade": null
+    }
+  },
+  "cap32_cue": {
+    "status": "capacity-deferred",
+    "samples": 7,
+    "required_ram_gib": 7.125,
+    "lowest_available_ram_gib": 5.481700897216797,
+    "highest_available_ram_gib": 5.607868194580078,
+    "native_generation_started": false,
+    "admission_sha256": "a1da7d968fd6ec82053893bfd53069b070e068474550a2e5d03e2cbb6f79f0e0"
+  },
+  "passive_process_exit": {
+    "available_delta_bytes": 3417837568,
+    "sampling_gap_seconds": 2.0,
+    "memory_intervention": false,
+    "receipt_sha256": "345b82c660aec4dab166b00268f63e983030478d934a0056b486a68be624a649"
+  },
+  "comparison_limit": "The interrupted request and undispatched cases have no behavior grades. Exit samples include desktop activity.",
+  "combined_disposition_sha256": "6f9697670acd208103c8344153be56b5edf59cfa1546b2e9d6dd0c459cd7cfd1"
+}
