@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-11",
+  "model": "Magistral Small 1.2 24B 2509 UD-IQ2_XXS",
+  "arm_comparison": {
+    "native_command_sha256": "4793b1aca2e26775e6938ef4664e175724ea58e9ba16b1e826c219db9b3e6c64",
+    "only_changed_wire_field": "system message",
+    "identical_weights_context_kv_and_sampling": true,
+    "both_jobs_verified_closed": true,
+    "pair_receipt_sha256": "948e57f44e39a71d87234d52f9f58d496f682a5bae323b1bb0e11b6fff315dba",
+    "closed_arms": {
+      "concise": {
+        "scope_receipt_sha256": "776c4ea9b323ad5610342541808c4b6ced6550156f732d49c1bbe42956fe56ab",
+        "closure_sha256": "9b2ad260dca7af5a2cb24443eb6dbde43423136cb9846ddb1ab5ba168f4961b0",
+        "ram_free_gib": 2.985443115234375
+      },
+      "concise-thinking": {
+        "scope_receipt_sha256": "064f9c7402e2084e52e8844211de532a14e47edcf445347b181776492b527f71",
+        "closure_sha256": "f3e88e96dfc4ee3b638f4d1647d6eed2de2e05de000516dda1b1856a0fd3d3ea",
+        "ram_free_gib": 2.9683685302734375
+      }
+    }
+  },
+  "concise": {
+    "source_review_sha256": "5c362f76a7e53250287319b413a42f210748377cd491f5cf2c11cefc53c94012",
+    "sql_completed": true,
+    "input_tokens": 119,
+    "seconds": 524.2029999999941,
+    "source_only_pass": false,
+    "behavior_grade": null
+  },
+  "concise_thinking": {
+    "case": {
+      "task": "sql_islands",
+      "status": "infrastructure_error",
+      "finish_reason": null,
+      "request_sha256": "5dd75bef7bcad69c44c32deb4344f66517d52dc48efa94f2ae98a0151149dcd6",
+      "response_sha256": null,
+      "usage": null,
+      "native_timing": null,
+      "wire": null,
+      "input_tokens": 133,
+      "worker_error": "worker_exit_1",
+      "behavior_grade": null
+    },
+    "case_sha256": "c583c68ed8e26cc20589a0f1a0a036a8f17e813ce184cc5f9d1ec4e0c69ff349",
+    "stream_sha256": "68e9f0f5c684cd34e30570a562eb7dd78121cc44f52a733c880c5af8e9350a61",
+    "native_log_sha256": "976a8482dd90a845871cb2a5bc4029e69d0ee81ff6f05e9a37bf0ea6911fc4e4",
+    "activated_native_reasoning_ceiling": 128,
+    "reasoning_characters": 599,
+    "visible_characters": 247,
+    "visible_sha256": "be4e9f0b169684be3ea35496783a1403aa9d8890dd1d416000f1c99bdede75e9",
+    "last_stream_event_seconds": 632.0160000000033,
+    "native_case_count": 1,
+    "behavior_grade": null,
+    "passive_exit_delta_bytes": 3021795328,
+    "passive_exit_receipt_sha256": "e3418ff3c9e7544cfc198c26ae027104a2adb02027bc914681dc87a690ace40c"
+  },
+  "flint": {
+    "first_observer_refusal_sha256": "5a93083be2d83c469ade7117bc482bfbe39f0fc29a0b36d280e81e84ecbc9c00",
+    "recovered_receipt": "0debcaeafa5ebc97c7a43d558d89fe1a3752ae363ec99e44dac818b3eba361fb",
+    "same_model_scope_attempted": true,
+    "native_started": false,
+    "outcome": "capacity-deferred",
+    "maximum_sampled_available_ram_gib": 7.10577392578125,
+    "required_available_ram_gib": 7.625
+  },
+  "interpretation": "A completed answer and a memory-stopped stream do not establish a quality difference between reasoning settings."
+}

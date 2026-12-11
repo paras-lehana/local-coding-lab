@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-11",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "verified_compiler_receipt_sha256": "87d7b0e5cf6651bd9998e1b38348fc4a9f1a02a49f73ca839c3fc3e65c9e3ac3",
+  "compiled_dll_sha256": "777e6de5c54edad6d10cab334336a2c5026884a92a73db807dc3bac06557435e",
+  "compiler_exit_code": 0,
+  "compiler_job_empty": true,
+  "cpu_dll_exports_matched": 270,
+  "cpu_dll_imports_matched": true,
+  "other_runtime_files_match": true,
+  "eight_k": {
+    "stock": {
+      "receipt_sha256": "c3b6fc327bae65d330675ce0585b84d182d4421081af633642dabca954945bc5",
+      "maximum_available_ram_gib": 7.099651336669922,
+      "required_gib": 9
+    },
+    "trace": {
+      "receipt_sha256": "4a8411729ee7fce7da2ff6ad378eedaa8a719865bd50f33009d42f20139f537f",
+      "maximum_available_ram_gib": 8.714664459228516,
+      "required_gib": 9
+    }
+  },
+  "partial_16k_stock": {
+    "native_command_sha256": "50134471431252537f40f2a5db6ac786fc505bffb9a5dc5bbdc26eb467a2074d",
+    "resident_ceiling_gib": 3,
+    "kv": "q8_0 CPU",
+    "saved_context_checkpoints": 0,
+    "three_exact_requests": {
+      "cold-1k": {
+        "request_sha256": "cb440f85860f6065c91e24d38c1c7df3409e97ec4e5ccb37f5598cda233e95d3",
+        "actual_input_tokens": 1024,
+        "processed": 1024,
+        "reused": 0,
+        "generated": 1,
+        "output_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "wall_seconds": 82.07799999999406
+      },
+      "repeat-1k": {
+        "request_sha256": "cb440f85860f6065c91e24d38c1c7df3409e97ec4e5ccb37f5598cda233e95d3",
+        "actual_input_tokens": 1024,
+        "processed": 1024,
+        "reused": 0,
+        "generated": 1,
+        "output_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "wall_seconds": 73.26499999999942
+      },
+      "middle-edit-1k": {
+        "request_sha256": "a333560160b74acdd285d0377b37ff4ec165db42b4091eaac52f3ad2d1ac32b0",
+        "actual_input_tokens": 1024,
+        "processed": 1024,
+        "reused": 0,
+        "generated": 1,
+        "output_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "wall_seconds": 69.90600000000268
+      }
+    },
+    "live_log_explicit_full_reprocessing_messages": true,
+    "before_prompt_host_sample_sha256": "2eac0286ba9bdddf23161345f550aa9e0153fbe8c2a6483fff45c7f170f5f0ba"
+  },
+  "registered_follow_up": {
+    "flint_resident_gib": [
+      3.5,
+      2.5
+    ],
+    "flint_load_floor_gib": [
+      7.625,
+      6.625
+    ],
+    "flint_stop_available_ram_gib": 3,
+    "grade_exact_answers": [
+      "DeepSeek-R1 concise cap0",
+      "Magistral neutral concise"
+    ],
+    "same_flint_model_settings_and_requests": true,
+    "follow_up_waits_for_stock_and_trace_close": true
+  },
+  "traced_page_measurement_obtained_at_review": false
+}
