@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · continue the full model campaign.** Linked all three isolated Flint 1.1 coding results to their exact paired replies. Validated the in-memory ledger append and preserved the published seals while the guarded Tandem build progressed. The other model checklists retain their pending items. [Graded append preflight](../reports/2026-12-12-flint11-graded-ledger-preflight.json)
+
 **11 December · preserve the stock archive outcome.** The verified 4K stock q8_0 transport yielded a partial answer at the deadline. Preserved the stream and RAM boundary, left factual scoring unset, and handed off to the repaired template. [Verified stock result](../reports/2026-12-11-r1-distill32-archived-stock-q8-closed.json)
 
 **11 December · continue the plan beyond DeepSeek.** Mistral Small 3.2 is queued on the same SQLite, TTL/LRU, and TypeScript questions. The report records its own cache and prompt settings for comparison. [Next model preflight](../reports/2026-12-11-mistral-small32-next-frozen-code-preflight.json)

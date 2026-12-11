@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-12",
+  "experiment": "Flint 1.1 compact coding sampler comparison",
+  "reference": {
+    "path": "reports/2026-12-11-flint11-matched-ws25-ws35-frozen-code-closed.json",
+    "sha256": "b7ab610fcecd103fc5bdfb42385a0498648fbdd785b5069d12442888c6943288"
+  },
+  "sampler_source": "https://huggingface.co/RecursiveSI/flint-v1.1#recommended-generation-settings",
+  "baseline_sampler": {
+    "temperature": 0,
+    "top_p": 1.0,
+    "top_k": 0
+  },
+  "prepared_sampler": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20
+  },
+  "context_tokens": 4096,
+  "answer_token_limit": 2048,
+  "reasoning_token_limit": 128,
+  "deadline_seconds": 1200,
+  "working_set_gib": 3.5,
+  "runtime_command_sha256": "fb9a7f87775d75e7df4214e533fd5647b5815eda8fe015e47fb2e84e8fc703c3",
+  "prepared_cases": {
+    "sql_islands": {
+      "original_request_sha256": "107ffce030047675736346706c7ff8bc491d118077ac3f2dc64506e4a91f93cf",
+      "prepared_payload_sha256": "e99b6922804593fa04d6bc3926d5b760d3088cac0608ce8133adf2ceaa12052f",
+      "fields_changed": [
+        "temperature",
+        "top_k",
+        "top_p"
+      ],
+      "seed": 73,
+      "reference_rendered_tokens": 109
+    },
+    "ttl_lru": {
+      "original_request_sha256": "885fa5ce747aad2bfaf146c353201502237ffd2f116899e5d0c02ac5946d9f85",
+      "prepared_payload_sha256": "268637d91c93bd86986279470777266eae5376e6f2be8bb1a1dd6b76f73b0d3d",
+      "fields_changed": [
+        "temperature",
+        "top_k",
+        "top_p"
+      ],
+      "seed": 73,
+      "reference_rendered_tokens": 161
+    },
+    "ts_validation": {
+      "original_request_sha256": "2ca45350bbc17a96a84698a583d1203e2e9609888a1071208c95eabcab9b0e0c",
+      "prepared_payload_sha256": "39e546733539fb01cd27dd9a7d963d71d6ca98063b01ae04bce4ab3c6698884c",
+      "fields_changed": [
+        "temperature",
+        "top_k",
+        "top_p"
+      ],
+      "seed": 73,
+      "reference_rendered_tokens": 187
+    }
+  },
+  "comparison": "Publisher sampling package versus greedy. Each request keeps its exact messages and other controls.",
+  "preflight_only": true,
+  "native_requests_dispatched": 0,
+  "behavior_scores": null
+}
