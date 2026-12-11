@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-11",
+  "scope": "Paired native Windows SM86 build preparation and source verification of expert-cache controls",
+  "source_extraction": {
+    "before_free_bytes": 6616408064,
+    "reserve_bytes": 5368709120,
+    "sources": {
+      "upstream": {
+        "commit": "0a069810e605f3d5486bfea489164dba46647614",
+        "archive_verified_sha256": "908f5a4e1d2cef220c47d3e5721f9525d57c8c24f181582b70e245cf17bfdcdb",
+        "file_count": 4985,
+        "file_bytes": 202769484,
+        "cmake_source_sha256": "aae3b95b577e752b3c870d912af86af7e7db90d00c318fafd1ae7397dd82fdd1",
+        "free_bytes_after_extraction": 6395338752
+      },
+      "tandem": {
+        "commit": "4220f7f5322e760306500abdfc9b26d0bab0a046",
+        "archive_verified_sha256": "7e75941235076adcb14d52d5ee9bb69cffbfc6d5e88c0d79706d8408ee8d5edf",
+        "file_count": 5003,
+        "file_bytes": 204478508,
+        "cmake_source_sha256": "aae3b95b577e752b3c870d912af86af7e7db90d00c318fafd1ae7397dd82fdd1",
+        "free_bytes_after_extraction": 6172766208
+      }
+    }
+  },
+  "stock_configure": {
+    "outcome": "generated",
+    "cmake_version": "4.1.2-msvc8",
+    "generator": "Ninja",
+    "cuda_target": "86-real",
+    "configuration": "Release",
+    "nvcc_threads": 1,
+    "cuda_visible_devices_during_probe": "-1",
+    "configure_seconds_reported": 33.5,
+    "generate_seconds_reported": 0.6,
+    "ram_available_at_start_gib": 2.508,
+    "ram_available_after_gib": 1.585,
+    "ninja_dry_target": "llama-server",
+    "ninja_dry_steps": 341,
+    "all_generated_cuda_translation_units": 153,
+    "generated_files_sha256": {
+      "build.ninja": "bd298799a1320e6b3db8ce10eee6a54bff8b50d5f294d622aa12cdd4bd767cb7",
+      "compile_commands.json": "a1fbf9a2e4fe347b1bf87edae3e1df4d25817a572cce543ac95ae21e309d771f",
+      "CMakeCache.txt": "06f66f749b18c6b5c94e56f89e8c281e3a4f7cd2cdb1acaaad21780613508b9d"
+    },
+    "configure_log_sha256": "784a551f072daf14a6dcb7fa1268cfd16eaec923ae4aa9484e40fe38590d938e",
+    "dry_build_log_sha256": "891a8051f4791cde05434d383fb93be3e39603a3928f81d731f71e2065bfaa4b",
+    "engine_binary_built": false,
+    "common_configuration_definitions": {
+      "CMAKE_BUILD_TYPE": "Release",
+      "CMAKE_CUDA_ARCHITECTURES": "86-real",
+      "CMAKE_CUDA_FLAGS": "--threads=1",
+      "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+      "GGML_CUDA": "ON",
+      "GGML_CUDA_NCCL": "OFF",
+      "GGML_NATIVE": "OFF",
+      "GGML_CCACHE": "OFF",
+      "GGML_CUDA_FA_ALL_QUANTS": "OFF",
+      "BUILD_SHARED_LIBS": "ON",
+      "LLAMA_BUILD_COMMON": "ON",
+      "LLAMA_BUILD_TOOLS": "ON",
+      "LLAMA_BUILD_SERVER": "ON",
+      "LLAMA_BUILD_TESTS": "OFF",
+      "LLAMA_BUILD_EXAMPLES": "OFF",
+      "LLAMA_BUILD_APP": "OFF",
+      "LLAMA_BUILD_UI": "OFF",
+      "LLAMA_USE_PREBUILT_UI": "OFF",
+      "LLAMA_CONNECT": "OFF",
+      "LLAMA_OPENSSL": "OFF",
+      "FETCHCONTENT_FULLY_DISCONNECTED": "ON"
+    },
+    "shared_configure_wrapper_sha256": "d900148ede96d7c81928b2885b272c69ea30fe3ada1c7e2a8f70f2310eef0fee"
+  },
+  "tandem_configure": {
+    "outcome": "deferred at measured available RAM below the stock entry floor",
+    "local_source_staged": true,
+    "generated_build": false
+  },
+  "controls_confirmed_in_source": {
+    "upstream_cache_miss_share": "Uses --moe-cache-cpu-share as the fraction of misses computed on CPU",
+    "fork_cache_miss_share": "Accepts and ignores that argument. LLAMA_MOE_CPU is opt-in with release defaults suppressed; its fixed numeric value is the fraction uploaded to GPU.",
+    "fork_release_defaults": "LLAMA_MOE_NO_DEFAULTS=1 stops environment injection. The source also has separately implemented internal defaults.",
+    "matched_upload_only_arm": {
+      "upstream_cli": [
+        "--moe-cache-cpu-share",
+        "0"
+      ],
+      "tandem_cli": [],
+      "tandem_environment_unset": [
+        "LLAMA_MOE_CPU",
+        "LLAMA_MOE_PREFILL_CPU",
+        "LLAMA_MOE_TAIL_SKIP"
+      ],
+      "tandem_environment_explicit": {
+        "LLAMA_MOE_NO_DEFAULTS": "1",
+        "LLAMA_MOE_STORE_AUTO": "0",
+        "LLAMA_MOE_SHARE_TUNE": "0",
+        "LLAMA_MOE_TUNE_FILE": "0",
+        "LLAMA_MOE_STREAM": "0",
+        "LLAMA_MOE_OVERLAP": "0",
+        "LLAMA_MOE_FLEX": "0"
+      }
+    },
+    "source_files_sha256": {
+      "u/common/arg.cpp": "288c28c729fb2ebe0c103778a32affa3ad39863af7b030cfb34d1b3c94841773",
+      "u/common/common.h": "8aa4024ab599c29ee4b0828f0ae58088dc489bb64bdb13ad0135c8689054dee5",
+      "u/src/llama-context.cpp": "c6bf7690ff9e991743388c6812b14b8f3f889fec82c39c91e60855313af08c56",
+      "u/src/llama-moe-cache.cpp": "374684593d574c3c69672e26cc161388f918cd81e03b53879201e5ead5694570",
+      "t/common/arg.cpp": "04f608a8df8c88f3dc7227b35e867bac5e04991fcd413c89f53df8742ef5f60d",
+      "t/common/common.cpp": "d7f66c76a9fb31f42db682b69d02621cc782786722f7b16346eeb348c28d58a1",
+      "t/common/common.h": "b2493c0fca689cac19d2a57c63e53aee42891b0cdb580d3c62097b2b3653b391",
+      "t/src/llama-moe-cache.cpp": "b9566aec2238c782d3c67ddb76e8cc516f210abe45f172816c5da3ff7e040f03",
+      "t/src/llama-context.cpp": "bcd30d58cc5cc2d6e2176b906779a88e4935336594c577145db817a5f6c01af3",
+      "t/docs/tuning.md": "7de2fcef0e755bc75354ea388f99bc211a33b2a9367147b4334764b77bf99c05"
+    },
+    "effective_runtime_controls_verified": false
+  },
+  "native_model_run": false
+}

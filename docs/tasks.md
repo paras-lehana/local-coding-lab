@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · prepare the matched Windows build.** Generated the stock 341-step SM86 server build, verified exact cache-miss controls across both sources, and closed the installed-R1 admission check after seven below-threshold samples. The fork configure and R1 load remain pending. [Stock build and comparison controls](../reports/2026-12-11-tandem-stock-sm86-configured-and-cache-control.json) · [R1 recheck](../reports/2026-12-11-r1-installed-native-admission-recheck.json)
+
 **11 December · qualify the Tandem comparison toolchain.** Compiled and linked an SM86 CUDA witness using the local CUDA 13.5.37 and MSVC 19.50 toolchain, then staged both exact pinned source archives. Full builds, GPU execution and comparative timings are open. [Compile and source archive evidence](../reports/2026-12-11-tandem-win-sm86-toolchain-and-source-budget.json)
 
 **11 December · installed DeepSeek-R1-Distill-Qwen-32B IQ2_XXS.** Verified the exact retired Qwen3-32B donor, its restore route and the complete DeepSeek SHA-256. Five samples fell below the 6.125 GiB native gate, so the registered first trial stayed pending. [Transfer and admission](../reports/2026-12-11-r1-distill32-exact-download-and-capacity-deferral.json)

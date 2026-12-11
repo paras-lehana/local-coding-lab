@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · continue the full checklist with current host capacity.** Generated the stock 341-step SM86 server build, verified exact cache-miss controls across both sources, and closed the installed-R1 admission check after seven below-threshold samples. The fork configure and R1 load remain pending. [Stock build and comparison controls](../reports/2026-12-11-tandem-stock-sm86-configured-and-cache-control.json) · [R1 recheck](../reports/2026-12-11-r1-installed-native-admission-recheck.json)
+
 **11 December · review eleven articles and continue the model queue.** Added decision rules for the changed-rule save, occupied context, precision, effort, engine comparisons and compact challengers. Refreshed K2's ranked comparison with both isolated SQL grades. Completed the R1 exact storage handoff and recorded the actual first-load deferral. [Article decisions](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md) · [Transfer](../reports/2026-12-11-r1-distill32-exact-download-and-capacity-deferral.json) · [Tandem Windows toolchain](../reports/2026-12-11-tandem-win-sm86-toolchain-and-source-budget.json)
 
 **11 December · publish late isolated and prelaunch evidence.** Added K2's archived 0/20 behavior grade and the compact Coder coding deferral without changing any prior attempt seal or tested-model count. [Canonical coverage](experiment-matrix.md)

@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-11",
+  "checkpoint": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+  "profile": "IQ2_XXS, one CPU 2K slot, 2 GiB resident cap",
+  "native_command_sha256": "93a59451ef13f52df681e939ed0878d50e6811003c3c3f6e2ff27a772cd4f011",
+  "observation_window_seconds": 84,
+  "fresh_sample_count": 7,
+  "available_ram_gib_range": [
+    2.1094741821289062,
+    2.280658721923828
+  ],
+  "memory_floors": {
+    "load_min_ram_free_gib": 6.125,
+    "load_min_commit_available_gib": 12,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "samples": [
+    {
+      "time": 1796973107.4720407,
+      "ram_free_gib": 2.280658721923828,
+      "commit_available_gib": 19.31036376953125,
+      "vram_free_mib": 6151.0
+    },
+    {
+      "time": 1796973119.5536404,
+      "ram_free_gib": 2.2598419189453125,
+      "commit_available_gib": 19.316394805908203,
+      "vram_free_mib": 6194.0
+    },
+    {
+      "time": 1796973131.6261992,
+      "ram_free_gib": 2.2011146545410156,
+      "commit_available_gib": 19.17713165283203,
+      "vram_free_mib": 6153.0
+    },
+    {
+      "time": 1796973143.7164176,
+      "ram_free_gib": 2.2113800048828125,
+      "commit_available_gib": 19.15064239501953,
+      "vram_free_mib": 6095.0
+    },
+    {
+      "time": 1796973155.813459,
+      "ram_free_gib": 2.2230262756347656,
+      "commit_available_gib": 19.02259063720703,
+      "vram_free_mib": 6149.0
+    },
+    {
+      "time": 1796973167.924493,
+      "ram_free_gib": 2.2740135192871094,
+      "commit_available_gib": 19.228252410888672,
+      "vram_free_mib": 6123.0
+    },
+    {
+      "time": 1796973180.003581,
+      "ram_free_gib": 2.1094741821289062,
+      "commit_available_gib": 18.495441436767578,
+      "vram_free_mib": 5481.0
+    }
+  ],
+  "load_started": false,
+  "response_observed": false,
+  "applications_closed": 0,
+  "source_receipts_sha256": {
+    "observer_source": "861f82c46525f946aab6d828adb389a0ec61587a172965f9976fb38032b7b04d",
+    "observer_terminal": "bf89950856fdb5129082e915aaae355956f95f2ce081d70ed0009e162d0eb307",
+    "published_installation": "1f14b780aa74538a7083c019e61d8d6a0e83baea2f6587bcfbc3515b6634c26c"
+  }
+}
