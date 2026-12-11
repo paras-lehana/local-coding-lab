@@ -5868,3 +5868,5 @@ nativeON outputs and actual VS Code coding remain pending. No permission questio
 2026-12-11 20:38 IST continuation. Rebound the queued 3 GiB Continue changed-rule test to the reviewed December 10 event history. Verified the old exact tool call and refused changed IDs and a cancelled stream. Verified that a Sarvam capacity disposition permits a handoff only with no native scope. Registered the observer. Updated README coverage to 55 of 58. Editor test is pending.
 
 2026-12-11 20:44 IST continuation. Registered the exact GPT-OSS 20B MXFP4 first-reply worker after the owned Qwen4 Continue follow-up. Offline checks passed for clean historical capacity refusal and low versus high Harmony rendering. Native work remains queued and needs the ordinary E: transfer threshold.
+
+2026-12-11 20:53 IST continuation. Compared the matched 2 and 3 GiB DeepSeek six-file run. Both reached the 1,200 s cutoff without a terminal answer, so neither has a grounding score. Verified native KV bytes, exit RAM receipts, current article handoff and six pending ledger rows.

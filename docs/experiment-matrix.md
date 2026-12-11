@@ -1,5 +1,7 @@
 # Experiment coverage index
 
+**11 December · validate six DeepSeek file rows.** The staged set includes two matched inline residency settings and four archived template and KV settings. All **1,484** prior seals reconcile with the read-only append. [Verified rows and input hashes](../reports/2026-12-11-r1-distill32-inline-and-archive-ledger-preflight.json)
+
 **11 December · verify the full archived template/precision append.** Five replay rows passed against all **1,484** existing seals. The four archive rows and original inline case remain separate. [Annex and attempt checksums](../reports/2026-12-11-r1-distill32-archived-full-template-kv-matrix-ledger-preflight.json)
 
 **11 December · verify the stock f16 replay row.** The read-only append now checks four DeepSeek replay rows against all 1,484 canonical seals. Identical stock-template delivery is measured separately from answer completion. [Paired evidence and row pins](../reports/2026-12-11-r1-distill32-archived-stock-kv-pair-ledger-preflight.json)
