@@ -1,0 +1,55 @@
+{
+  "schema": "local-coding-lab-sarvam30-ledger-append-preflight-v1",
+  "review_date": "2026-12-12",
+  "current_canonical_index_sha256": "57ca08a9312e827c25d9dc91090e95230c98ad39c899decba8f3c6ec74d277ec",
+  "canonical_attempts": 1496,
+  "verified_existing_preview_attempts_preserved": 1511,
+  "prospective_total_attempts": 1515,
+  "prospective_configurations": 1656,
+  "new_metric": "literal_reasoning_stream_characters_v1",
+  "sarvam_attempts": [
+    {
+      "id": "sarvam-30b-indic-iq2-m.cpu2k-ws3p5-hi-thinking-off.r1",
+      "outcome": "output-limited",
+      "integrity_sha256": "6343b425ac527645c1429a1359f2653eef8b312678a58f72455cdc6b0c2fdfb3",
+      "exact_literal": null
+    },
+    {
+      "id": "sarvam-30b-indic-iq2-m.cpu2k-ws3p5-hi-thinking-on.r1",
+      "outcome": "completed",
+      "integrity_sha256": "2f7fa1aa930892a9eb956826c9d6d0648fb1b29ef5c3d4a507a7a9431026cbad",
+      "exact_literal": true
+    },
+    {
+      "id": "sarvam-30b-indic-iq2-m.cpu2k-ws3p5-hindi-thinking-off.r1",
+      "outcome": "output-limited",
+      "integrity_sha256": "ee9026b04d7ba3c264a3154d926904bc3d43d372d7d5134cbaf6d627fa73d6d8",
+      "exact_literal": null
+    },
+    {
+      "id": "sarvam-30b-indic-iq2-m.cpu2k-ws3p5-hindi-thinking-on.r1",
+      "outcome": "output-limited",
+      "integrity_sha256": "98bda85a3be13949fe9e3ab9555ed0ea5d38a9d1eb471a2edc7a4f014c750fbf",
+      "exact_literal": null
+    }
+  ],
+  "source_reports": [
+    {
+      "path": "reports/2026-12-12-flint-coder-k2-extended-ledger-preview.json",
+      "sha256": "43ee8bbc0aca3a05f9cdeb046636da5ed5f1be8ada3c25ad1d99121d89ea714c"
+    },
+    {
+      "path": "reports/2026-12-12-sarvam30-indic-thinking-literal-qualification.json",
+      "sha256": "07f9f0c84e14c1047566e236181af14f67b686ab032173be383597742cef4520"
+    }
+  ],
+  "queued_render": {
+    "registration_sha256": "f357d8d6c573d20d5c9e425fdae09752cd1e92620a626435ae51ae8c7a025b46",
+    "controller_sha256": "07208e6be3ad4c80b408d2c868defb15cf10511c65b26cce74e6a739d5c734c9",
+    "predecessor": "Mistral isolated SQLite grader after the serial native and compiler chain",
+    "requires_native_idle": true,
+    "load_min_available_ram_gib": 5,
+    "free_disk_reserve_gib": 12.5,
+    "unchanged_canonical_pointer": true
+  }
+}
