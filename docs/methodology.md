@@ -46,6 +46,14 @@ and old history are tracked independently. The recorder only captures saved
 bytes and source delivery. Use the existing isolated grader for behavior.
 [Recorder](../scripts/record_canvas_navigator_evidence.py) · [Archived and authored controls](../reports/2026-12-11-canvas-editor-wire-evidence-controls.json)
 
+Use 8K as the planned Qwen4 Canvas slot with a 1,024-token output reserve.
+The native offline render of the two-tool history after the fresh rule read
+needed 3,559 input tokens with root-only discovery and 3,875 with explicit
+attachments. The same two stages with full tools needed 4,684 and 5,000.
+The render included the authored edit and the current tool return. It
+excluded prior reasoning and extra reads. Compare these estimates with the
+actual on-wire prompt and server counts at each stage. [Native prompt budget](../reports/2026-12-11-canvas-qwen4-editor-prompt-budget.json)
+
 Calibrate each family's actual server-rendered prompt, special-token policy
 and generation usage. A literal BOS in embedded Jinja does not establish an
 extra BOS in the rendered request: Gemma's first source-derived expectation
