@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-11",
+  "scope": "Offline native renderer and vocabulary-only Qwen4 replay of the exact saved-edit history",
+  "previous_reports_sha256": {
+    "reports/2026-12-11-qwen4-continue-prior-reasoning-render.json": "9e1c0781465f9227c5490743cd3e9c08c02cb19ec133235bcdd530ba17f2ae6b",
+    "reports/2026-12-11-qwen4-continue-cpu8k-saved-edit-and-followup-stop.json": "92332238c2bc96dbf81fc38f2fada7015c3d08696d31d915f0e0544d707920d9",
+    "reports/2026-12-09-qwen4-continue-tool-token-cost.json": "396eeb83253784ba4af43d93688df932ddf3043c10511bc1ef1ddf4169f18d15"
+  },
+  "build_commit": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "renderer_sha256": "b79abcea2c96d911356c5264990205e65cd51f87bf5ac91d280a7dba7fdeb877",
+  "renderer_common_dll_sha256": "412d2edcbe5dde351fcd2c29fc364e21f7c27afea8fedf216c0ae34ff4f5df72",
+  "original_template_sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+  "drop_old_render_template_sha256": "682e958784afec50fc810ddea5df5a9aac9fe34e840865770fde397028749dd7",
+  "drop_old_semantics": "Change the embedded preserve_thinking fallback from true to false in a private copy for this offline renderer. Keep exact archived tool declarations, messages and default reasoning effort.",
+  "runtime_source_controls_sha256": {
+    "common/chat.cpp": "7f9df06467523eba819fa33334b61fb145aadadd6e8eea52ba5c6c82022c4fb3",
+    "tools/server/server-common.cpp": "120dd1e035a40851a1c045b512b7f0627539e5bc74319cb2dc362328778f1dc0",
+    "tools/server/server-context.cpp": "01392468926e7975e2cbc7fc484918e797de715d279b0b8ce7cbf7a35ecd9459"
+  },
+  "llama_tokenize_sha256": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+  "first_gguf_shard_sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+  "original_live_prompt_calibration": {
+    "1": {
+      "archived_usage": {
+        "completion_tokens": 110,
+        "prompt_tokens": 1399,
+        "total_tokens": 1509,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "exact_native_input_count_match": true
+    },
+    "2": {
+      "archived_usage": {
+        "completion_tokens": 49,
+        "prompt_tokens": 1601,
+        "total_tokens": 1650,
+        "prompt_tokens_details": {
+          "cached_tokens": 1508
+        }
+      },
+      "exact_native_input_count_match": true
+    },
+    "3": {
+      "archived_usage": {
+        "completion_tokens": 914,
+        "prompt_tokens": 1746,
+        "total_tokens": 2660,
+        "prompt_tokens_details": {
+          "cached_tokens": 1649
+        }
+      },
+      "exact_native_input_count_match": true
+    }
+  },
+  "same_user_turns": {
+    "1": {
+      "request_body_sha256": "e74e2d794ceba0b22a93e6aca9ec44cbe5bc2d18fdd43b8b51dd04fcf5f39619",
+      "toggle_changes_render_or_tokens": false,
+      "matches_prior_jinja_render_sha256": false,
+      "render_sha256": "63752c1a15acf47423736e8b3d41e1e34b9b12c46d4541f7213ecb8fe23dc4b2",
+      "token_vector_sha256": "026d86a0e910b77d9205c001b469b85ee4e42120e9c6f5fc3cc1e739cf4ebede",
+      "input_tokens": 1399,
+      "reserved_output_tokens": 1024,
+      "slots_remaining": {
+        "4096": 1673,
+        "8192": 5769,
+        "16384": 13961
+      }
+    },
+    "2": {
+      "request_body_sha256": "07967326b683667ee3fead04d19f488ef98fefbf095a7cfae56ab9a472077510",
+      "toggle_changes_render_or_tokens": false,
+      "matches_prior_jinja_render_sha256": false,
+      "render_sha256": "c13171fae8faedffc47b49eb6ea146377dc9cdc36418d58c1737a540f8dfc8f1",
+      "token_vector_sha256": "fb3e26f00d6fc2c20134c48074db750a079c1bfc355b3d7f751c709abc0267ae",
+      "input_tokens": 1601,
+      "reserved_output_tokens": 1024,
+      "slots_remaining": {
+        "4096": 1471,
+        "8192": 5567,
+        "16384": 13759
+      }
+    },
+    "3": {
+      "request_body_sha256": "6c607bdbe55fd4ee723344aca7d3bb5991613fe958186dce8280c8e8d1787170",
+      "toggle_changes_render_or_tokens": false,
+      "matches_prior_jinja_render_sha256": false,
+      "render_sha256": "25f5b70fbc120ee5bf29510a157b9469a2c4322dac77b78b66f40faca55587f5",
+      "token_vector_sha256": "ca9a6921f377075313d6c64303af06c3494cb255f85ff5f44c7cda83f54b0ed9",
+      "input_tokens": 1746,
+      "reserved_output_tokens": 1024,
+      "slots_remaining": {
+        "4096": 1326,
+        "8192": 5422,
+        "16384": 13614
+      }
+    },
+    "4": {
+      "request_body_sha256": "65e55189554fac5335bb551e6930adb35a0200d600d859534c876f41e79cbeba",
+      "toggle_changes_render_or_tokens": false,
+      "matches_prior_jinja_render_sha256": false,
+      "render_sha256": "03935d53b35f9a8000247c062b602551479f943cd11601a33bcfdb41da6099ce",
+      "token_vector_sha256": "b7a79bb8c54aab59f203959b6856ebeed601d7219415351f78cded795846ede6",
+      "input_tokens": 2724,
+      "reserved_output_tokens": 1024,
+      "slots_remaining": {
+        "4096": 348,
+        "8192": 4444,
+        "16384": 12636
+      }
+    }
+  },
+  "next_user_counterfactuals": {
+    "question_only": {
+      "message_sha256": "c749d2c8f93d4318b5fce124daf19dd3dad26cabd7949d3913da41a408e032da",
+      "previous_request_sha256": "65e55189554fac5335bb551e6930adb35a0200d600d859534c876f41e79cbeba",
+      "old_reasoning_blocks_removed": 3,
+      "old_reasoning_utf8_bytes_removed": 2748,
+      "render_diff_is_only_old_reasoning": true,
+      "input_tokens_saved_when_removing_old_reasoning": 612,
+      "longest_common_prefix_between_variants_tokens": 1399,
+      "cases": {
+        "preserve": {
+          "render_sha256": "7db970e2c885747d6812bc66c85d2cc4fa470a8a9353eecd0746e7ec641c3c89",
+          "token_vector_sha256": "3512e893f0eed859fd4131ad712618226c7c00bacca71e9fac6bf3a4a0bb78b6",
+          "input_tokens": 2782,
+          "reserved_output_tokens": 1024,
+          "slots_remaining": {
+            "4096": 290,
+            "8192": 4386,
+            "16384": 12578
+          },
+          "input_prefix_vs_captured_turns": {
+            "3": {
+              "shared_prefix_upper_bound_tokens": 1746,
+              "min_fresh_after_shared_prefix_tokens": 1036
+            },
+            "4": {
+              "shared_prefix_upper_bound_tokens": 2721,
+              "min_fresh_after_shared_prefix_tokens": 61
+            }
+          }
+        },
+        "drop_old": {
+          "render_sha256": "79ce6b9537c54912680736d1dc22c0338cc71e2680cb81f2388f88bb590f0d20",
+          "token_vector_sha256": "ca7edd64ae24c89549cc1df3f722c75ebfcf0d591eff8e06d0b230cd8dcf1a2e",
+          "input_tokens": 2170,
+          "reserved_output_tokens": 1024,
+          "slots_remaining": {
+            "4096": 902,
+            "8192": 4998,
+            "16384": 13190
+          },
+          "input_prefix_vs_captured_turns": {
+            "3": {
+              "shared_prefix_upper_bound_tokens": 1399,
+              "min_fresh_after_shared_prefix_tokens": 771
+            },
+            "4": {
+              "shared_prefix_upper_bound_tokens": 1399,
+              "min_fresh_after_shared_prefix_tokens": 771
+            }
+          }
+        }
+      }
+    },
+    "question_with_verified_new_rule": {
+      "message_sha256": "c2469226de88b7ed0de1666ad73a64f43ef218f3e1889d738e59d6aa4c068cce",
+      "previous_request_sha256": "65e55189554fac5335bb551e6930adb35a0200d600d859534c876f41e79cbeba",
+      "old_reasoning_blocks_removed": 3,
+      "old_reasoning_utf8_bytes_removed": 2748,
+      "render_diff_is_only_old_reasoning": true,
+      "input_tokens_saved_when_removing_old_reasoning": 612,
+      "longest_common_prefix_between_variants_tokens": 1399,
+      "cases": {
+        "preserve": {
+          "render_sha256": "e2682e763508cfc61d5b6aa6524e63c213c807606c4285c50a351379a58e082d",
+          "token_vector_sha256": "59709eaa4173bcb979f2796ddfb3cace94ffde5d44469d727e76f41092aa5289",
+          "input_tokens": 2876,
+          "reserved_output_tokens": 1024,
+          "slots_remaining": {
+            "4096": 196,
+            "8192": 4292,
+            "16384": 12484
+          },
+          "input_prefix_vs_captured_turns": {
+            "3": {
+              "shared_prefix_upper_bound_tokens": 1746,
+              "min_fresh_after_shared_prefix_tokens": 1130
+            },
+            "4": {
+              "shared_prefix_upper_bound_tokens": 2721,
+              "min_fresh_after_shared_prefix_tokens": 155
+            }
+          }
+        },
+        "drop_old": {
+          "render_sha256": "6b60341075dcd6534c3ecc319b91270b830975332f57b14a82256c7b0edee702",
+          "token_vector_sha256": "54184405cd229a7943f37884ee9660672230e4c1d7b6a4fa08ec552170c2ff64",
+          "input_tokens": 2264,
+          "reserved_output_tokens": 1024,
+          "slots_remaining": {
+            "4096": 808,
+            "8192": 4904,
+            "16384": 13096
+          },
+          "input_prefix_vs_captured_turns": {
+            "3": {
+              "shared_prefix_upper_bound_tokens": 1399,
+              "min_fresh_after_shared_prefix_tokens": 865
+            },
+            "4": {
+              "shared_prefix_upper_bound_tokens": 1399,
+              "min_fresh_after_shared_prefix_tokens": 865
+            }
+          }
+        }
+      }
+    }
+  },
+  "notes": "The fourth recorded request had no response, so its prefix is a theoretical comparison only. The third request was completed. Prefix overlap covers input token vectors, not generated KV, actual cache hits or measured prefill. These are two synthetic follow-up requests.",
+  "new_editor_operation_performed": false,
+  "inference_weights_loaded": false
+}
