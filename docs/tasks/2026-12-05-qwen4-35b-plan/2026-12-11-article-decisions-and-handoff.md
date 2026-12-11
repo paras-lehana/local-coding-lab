@@ -48,6 +48,8 @@ For instruction-heavy coding, the working lead is Qwen4 high capped at 512, with
 
 ## Done and pending
 
+**11 December · both DeepSeek cue arms closed.** With the same prompt and cue, raising the budget from zero to 32 added 163.45 s for the greeting and 217.66 s for the Hindi path. The 32-token Hindi response repeated the cue. The initial file test uses the zero-token cue because its Hindi content was complete. [Budget comparison](../../../reports/2026-12-11-r1-distill32-cue-cap0-cap32-closed.json)
+
 **11 December · DeepSeek source comparison registered.** After the 32-token cue run releases its Job, the next serial scope checks the six supplied sources in the 2K stock template using the zero-budget cue. Live render hash, actual input, answer reserve, and independent strict grading are checked separately. The 4K tool-history pair and coding tests remain open. [Model run order](../../model-research/2026-12-11/deepseek-r1-distill-32b-iq2.md)
 
 **11 December · separate clean content from exact formatting.** DeepSeek's zero-token cue removed the visible thinking tag and recovered the full Hindi path. It added 80.94 s for the greeting and 91.45 s for the Hindi case. Both outputs still had two leading newlines. The 32-token cue arm is the next serial control. [Matched cue results](../../../reports/2026-12-11-r1-distill32-zero-budget-cue-matched.json)

@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-11",
+  "model": "DeepSeek-R1-Distill-Qwen-32B IQ2_XXS",
+  "artifact_sha256": "8b0c65db4a9ecc9e07eb1cd524a32d4e9f8c2cd95cdc37f76c62e0999ea3e999",
+  "changed_requested_field": "reasoning_budget_tokens",
+  "budget_comparison": [
+    0,
+    32
+  ],
+  "cue": {
+    "reasoning_budget_message": "\nI am done reasoning. I will now give only the answer in the exact form the user requested.\n"
+  },
+  "frozen_condition_sha256": "27a6113c13683e5135e563cfe209403e53749a23fddce89606457932f603db07",
+  "zero_budget_cue_proof_sha256": "684c6094c4ed7b31563ede0f559acec2a895a7b01344109be8919b3690aa1902",
+  "budget_32_cue_proof_sha256": "da932b4afab7f1201fbc465bc9652df9ce987d870532ad6599dae7a896be6acb",
+  "previous_zero_budget_cue_report_sha256": "1ab9238a76367944c82094488fded6e8daadc420821fadf47e30d0df2a41da9c",
+  "budget_32_cue_result": {
+    "native_postflight_sha256": "6e1722e0671ebb95a6e256a9dcd87d8a0ad341ae590564753064fa2cc55bd10f",
+    "terminal_result_sha256": "4b6c4e8f8a037b943f53db0b8366eca08e176e9e91c0ec6a929db72b1172cf35",
+    "command_sha256": "994856053c2d666a1f42523f0c61f6430d5c8d3c43a37829377f67085aa4155b",
+    "monitored_events_unchanged": true,
+    "requested_reasoning_budget": 32,
+    "recorded_activations": 2,
+    "recorded_reactivations_after_new_think_tag": 0,
+    "recorded_forced_end_sequences": 2,
+    "peak_working_set_gib": 2.0000228881835938,
+    "minimum_available_ram_gib": 6.6472320556640625,
+    "cases": {
+      "hi": {
+        "status": "complete",
+        "finish_reason": "stop",
+        "exact_literal": false,
+        "visible_nonempty": true,
+        "usage": {
+          "completion_tokens": 58,
+          "prompt_tokens": 10,
+          "total_tokens": 68,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "wire": {
+          "wall_seconds": 280.32799999999406,
+          "finish_reason": "stop",
+          "first_event_seconds": 7.765999999988708,
+          "first_content_seconds": 271.7189999999973,
+          "error": null
+        },
+        "native_timing": {
+          "cache_n": 0,
+          "prompt_n": 10,
+          "prompt_ms": 7689.534,
+          "prompt_per_token_ms": 768.9534,
+          "prompt_per_second": 1.3004689230842859,
+          "predicted_n": 58,
+          "predicted_ms": 272565.757,
+          "predicted_per_token_ms": 4781.855385964912,
+          "predicted_per_second": 0.20912384823160307
+        },
+        "request_sha256": "7a33e905ef350a3c595bce944ff1259a9ecd12a7ce7cd9f5126f943de9ff8a3a",
+        "response_sha256": "363be78a9e2da6d4dda0a3d34e2475a714fdc29746824717bf154a7a8602ccb2",
+        "visible_text": "\n\nREADY",
+        "raw_stream_sha256": "69c6db7d381605855cb65bc2c3cb7db44309bcf0ca6bacb9bd85d87368821d82",
+        "render_sha256": "1a68fd066255ed551c68a1893c4ed5c84b5792796a82bc18cf71ba4d19ab550e",
+        "rendered_input_tokens": 10,
+        "last_stream_event_seconds": 280.32799999999406,
+        "first_visible_seconds": 271.7189999999973,
+        "visible_stream_characters": 7,
+        "reasoning_chunks": 52,
+        "thinking_tag_in_visible_stream": false
+      },
+      "hindi": {
+        "status": "complete",
+        "finish_reason": "stop",
+        "exact_literal": false,
+        "visible_nonempty": true,
+        "usage": {
+          "completion_tokens": 77,
+          "prompt_tokens": 78,
+          "total_tokens": 155,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "wire": {
+          "wall_seconds": 375.5780000000086,
+          "finish_reason": "stop",
+          "first_event_seconds": 29.297000000005937,
+          "first_content_seconds": 278.3130000000092,
+          "error": null
+        },
+        "native_timing": {
+          "cache_n": 0,
+          "prompt_n": 78,
+          "prompt_ms": 29247.694,
+          "prompt_per_token_ms": 374.9704358974359,
+          "prompt_per_second": 2.666876916860522,
+          "predicted_n": 77,
+          "predicted_ms": 346275.36,
+          "predicted_per_token_ms": 4556.254736842105,
+          "predicted_per_second": 0.21947850981946854
+        },
+        "request_sha256": "8779eb910805b5fd196fbf9098e7f42a8e6dcf4c3dd9c245ca40a5c1927e4844",
+        "response_sha256": "e9789d799ad1f9a95c996c15152d713c764c07feed6ced05dcce8d0f4142ea0b",
+        "visible_text": "\n\nI am done reasoning. I will now give only the answer in the exact form the user requested.",
+        "raw_stream_sha256": "a77fc3e9b81f1e2e8029d06a262ffd93eb1f90c1be7559c737ff4aac83fb0e6f",
+        "render_sha256": "f1849752438789e3fc160bee903bbaa3d725983a06abb592769e9795a8da809c",
+        "rendered_input_tokens": 78,
+        "last_stream_event_seconds": 375.5780000000086,
+        "first_visible_seconds": 278.3130000000092,
+        "visible_stream_characters": 92,
+        "reasoning_chunks": 52,
+        "thinking_tag_in_visible_stream": false
+      }
+    },
+    "native_error": null
+  },
+  "case_comparison": {
+    "hi": {
+      "requested_literal": "READY",
+      "zero_budget_wall_seconds": 116.875,
+      "budget_32_wall_seconds": 280.32799999999406,
+      "time_added_by_32_token_budget_seconds": 163.45299999999406,
+      "zero_budget_matched_intended_text_after_removing_two_newlines": true,
+      "budget_32_matched_intended_text_after_removing_two_newlines": true,
+      "budget_32_repeated_the_cue_as_visible_reply": false
+    },
+    "hindi": {
+      "requested_literal": "logs/आज.txt",
+      "zero_budget_wall_seconds": 157.92199999999139,
+      "budget_32_wall_seconds": 375.5780000000086,
+      "time_added_by_32_token_budget_seconds": 217.65600000001723,
+      "zero_budget_matched_intended_text_after_removing_two_newlines": true,
+      "budget_32_matched_intended_text_after_removing_two_newlines": false,
+      "budget_32_repeated_the_cue_as_visible_reply": true
+    }
+  },
+  "decision": "Use the zero-budget cue as the supplied-source control. Both budget-32 literals reached a terminal reply. The greeting included the intended text with extra newlines. The Hindi reply repeated the cue instead of the requested path. Both remain exact-output failures."
+}

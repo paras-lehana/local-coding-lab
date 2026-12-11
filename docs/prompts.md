@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · decide which DeepSeek cue profile to use in the next test.** The 32-token cue slowed both literals and repeated itself in Hindi. The zero-token cue preserves the requested content more often in this two-case set, with leading-newline failures still counted. [Matched settings](../reports/2026-12-11-r1-distill32-cue-cap0-cap32-closed.json)
+
 **11 December · carry the experiment from literals to project instructions.** The queued DeepSeek inline request uses all six verified synthetic sources. Its live-render guard and parse-only rubric passed offline controls. Native delivery and score remain pending. [Source setup and reports](model-research/2026-12-11/deepseek-r1-distill-32b-iq2.md)
 
 **11 December · test the final-answer cue independently of the reasoning cap.** The cue removed the leaked thinking tags and recovered the Hindi path. Preserved both raw format failures and linked the exact request change. [Matched native pair](../reports/2026-12-11-r1-distill32-zero-budget-cue-matched.json)

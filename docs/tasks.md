@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**11 December.** The first supplied-file worker selected an unsupported Job deadline and stopped before starting llama-server. Validated the same launch with the Job helper's accepted outer deadline, retained the 1,200 s request limit, and started a fresh scoped retry.
+
+**11 December · finish the DeepSeek cue and budget controls.** Matched the same cue and prompt bytes at zero and 32 tokens. All three transition conditions closed cleanly. The 32-token Hindi result repeated the cue, and its code and file quality still need their own tests. The six-source worker passed the serial handoff and capacity sampling. [Closed control](../reports/2026-12-11-r1-distill32-cue-cap0-cap32-closed.json)
+
 **11 December · register the next DeepSeek source scope.** Reused the pinned six-file packet and the paired cue result. Verified exact payload transport and render-mismatch rejection offline. The independent grade distinguishes supplied sources from tool reads and is waiting for the owned worker to close. [DeepSeek plan](model-research/2026-12-11/deepseek-r1-distill-32b-iq2.md)
 
 **11 December · verify the first DeepSeek cue comparison.** Both literal requests completed with full intended content and two leading newlines. The original strict grader marks both false. Verified the cue was the only request-field change and measured the additional time. [Paired cue evidence](../reports/2026-12-11-r1-distill32-zero-budget-cue-matched.json)
