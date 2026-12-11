@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 56,
+  "declared_observed_identity_count": 57,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1859,7 +1859,29 @@
       "checklist_complete": false,
       "checklist_reference": "docs/model-research/2026-12-11/sarvam-30b-iq2-m-indic.md",
       "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "openai/gpt-oss-20b",
+      "display_name": "GPT-OSS 20B MXFP4",
+      "stage": "response_observed",
+      "artifact_sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901",
+      "evidence_reference": "reports/2026-12-12-gpt-oss20b-mxfp4-first-literals.json",
+      "evidence_sha256": "947a28b4e44394986674fbc2be6018d80f6488c6092c6f4acf014eefdc35fdae",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Completed exact native English and Hindi short literals at low Harmony effort in one CPU-only 2K slot. File, coding and editor grades remain open.",
+      "source": {
+        "repo": "openai/gpt-oss-20b",
+        "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+        "url": "https://huggingface.co/openai/gpt-oss-20b/tree/6cee5e81ee83917806bbde320786a8fb61efebee",
+        "license": "apache-2.0",
+        "architecture": "gpt_oss",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "model_report": "docs/model-research/2026-12-10/gpt-oss-20b-mxfp4.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-10/gpt-oss-20b-mxfp4.md",
+      "checklist_status": "incomplete"
     }
   ],
-  "public_report_pins_reviewed_utc": "2026-12-11T21:24:36Z"
+  "public_report_pins_reviewed_utc": "2026-12-11T23:45:10Z"
 }

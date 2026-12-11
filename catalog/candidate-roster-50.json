@@ -3,7 +3,7 @@
   "review_date": "2026-12-12",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "56 distinct response-observed identities across 58 source-pinned targets. Two targets await a sealed reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
+  "counting_note": "57 distinct response-observed identities across 58 source-pinned targets. One target awaits a sealed reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -2266,8 +2266,8 @@
       "roster_id": "M43",
       "trained_checkpoint_id": "openai/gpt-oss-20b",
       "name": "gpt-oss20B",
-      "status": "not-tried",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "openai/gpt-oss-20b",
         "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
@@ -2291,16 +2291,16 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "medium-conditional",
-      "runtime_gate": "Pinned GGUF and offline Harmony renderer verified low, medium and high render differently. Full transfer and native efforts pending.",
+      "runtime_gate": "Native low Harmony completes both exact literals in a 2K CPU slot at 2.5 GiB resident. The 3.5 GiB arm deferred at the available RAM floor.",
       "test_question": "Native effort comparison with exact low/medium/high semantics; no invented xhigh",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
-        "native_response": "First exact MXFP4 Harmony native qualification queued after the editor and awaiting disk admission.",
+        "artifact_identity": "Exact GGML MXFP4 transfer resumed and passed its full immutable SHA-256.",
+        "native_response": "Exact English and Hindi terminal literals in 38.531 and 50.484 seconds, with Harmony reasoning in its own API field.",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "Offline Harmony rendering verified low, default/medium and high. No native effort measurement yet.",
+        "useful_precision_and_settings": "Low effort measured. Medium and high render offline and remain pending in native inference.",
         "model_specific_usp": "partial-or-not-tried",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
@@ -2308,15 +2308,19 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-10/gpt-oss-20b-mxfp4.md",
-      "evidence_reference": "reports/2026-12-10-gpt-oss20b-harmony-offline-render.json",
+      "evidence_reference": "reports/2026-12-12-gpt-oss20b-mxfp4-first-literals.json",
       "checklist_evidence": {
         "useful_precision_and_settings": {
           "evidence_reference": "reports/2026-12-10-gpt-oss20b-harmony-offline-render.json",
           "evidence_sha256": "5a10f2eb37efa03dabda4a20125f3a49be38a32395136dc4ab3c47e8b94dc85b"
         },
         "native_response": {
-          "evidence_reference": "reports/2026-12-11-gpt-oss20b-mxfp4-first-after-editor-preflight.json",
-          "evidence_sha256": "1b265b978888dd195ea8263256e676d44ca8cb1d1abe56ab1b5c1e73c5e7d55a"
+          "evidence_reference": "reports/2026-12-12-gpt-oss20b-mxfp4-first-literals.json",
+          "evidence_sha256": "947a28b4e44394986674fbc2be6018d80f6488c6092c6f4acf014eefdc35fdae"
+        },
+        "artifact_identity": {
+          "evidence_reference": "reports/2026-12-12-gpt-oss20b-mxfp4-first-literals.json",
+          "evidence_sha256": "947a28b4e44394986674fbc2be6018d80f6488c6092c6f4acf014eefdc35fdae"
         }
       }
     },

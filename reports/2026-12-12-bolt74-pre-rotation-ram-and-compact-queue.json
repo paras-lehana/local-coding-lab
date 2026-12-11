@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-12",
+  "kind": "Bolt original-RAM deferral and smaller serial CPU follow-up",
+  "gpt_oss_predecessor": "reports/2026-12-12-gpt-oss20b-mxfp4-first-literals.json",
+  "pinned_asset_and_storage_plan": "reports/2026-12-12-bolt74-after-gpt-oss-storage-handoff-preflight.json",
+  "prior_terminal_sha256": "1ba201ebc91462d2bc8efe6ea90db911979c7caa37c1c24bf600754b539b1bed",
+  "prior_admission_sha256": "fb022f4b7bb87d487351ffc6292b099d6fcb2a39732120340767f2805d15e642",
+  "prior_maximum_available_ram_gib": 7.3779144287109375,
+  "prior_minimum_commit_available_gib": 23.695083618164062,
+  "prior_rotation_and_transfer_attempted": false,
+  "working_set_gib": 2.5,
+  "prior_working_set_gib": 3.5,
+  "same_windows_ram_margin_gib": 4.125,
+  "profile": {
+    "native_args_sha256": "d2cf0eefa4a5fc74e571c24bd34ae3c0eb5b664faea01fe6cdba43abaa2f217a",
+    "memory_floors": {
+      "load_min_ram_free_gib": 6.625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    }
+  },
+  "target": {
+    "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/resolve/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+    "bytes": 22018326528,
+    "revision": "e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246",
+    "sha256": "91d63363e782c8a3d5f4be42816eba8e0d42dd2530bd07a7d0d2dc440599af75"
+  },
+  "required_free_bytes": 35440099328,
+  "reserve_bytes": 13421772800,
+  "render_sha256": "64f1d4f62bed1818e63264098f487ed53b9157dc0bc29b75b5c19f40e55c5233",
+  "original_required_ram_gib": 7.625,
+  "serial_order": [
+    "current Tandem build",
+    "isolated Flint publisher sampler grade",
+    "compact Bolt 74B"
+  ],
+  "fresh_checks": [
+    "idle engine and compiler inventory",
+    "two qualifying RAM samples before rotation",
+    "exact publisher and physical storage checks",
+    "full integrity and RAM resampling before inference"
+  ],
+  "observer_registration_sha256": "07e787c0725b178693c077ae8f97457b94ac39f076804f6e9ddff8cd4ce5cd6a",
+  "private_controller_sha256": "2667692928d9b354662864b26b352ebba872b99b6905571e3358222428dec854",
+  "transfer_or_native_observed_in_compact_scope": false
+}

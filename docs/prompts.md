@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · continue the model campaign and reconcile the eleven December articles.** Read the project guide, methodology, December input and experiment decisions. Rechecked the publisher notes and local evidence for Qwen4, Strata, Tandem, Flash's overlay, Bonsai and Inkling. Logged the exact GPT-OSS literals and unchanged event history, Bolt's RAM deferral, and its registered smaller retry. [Current report, ranking and pending plan](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md) · [Article summaries](../articles.md#9-december-2026--eleven-articles-on-local-coding)
+
 **12 December · adopt the verified current matrix.** Read back the published canonical index against the exact preview and retained every earlier attempt. Checked the active transfer reserve before staging the larger data set. [Canonical adoption](../reports/2026-12-12-flint-coder-k2-sarvam-mistral-canonical-adoption.json)
 
 **12 December · recover the stopped exact-model transfer.** Read the terminal timeout and verified bytes against three remote ranges. Checked a valid partial response and rejected wrong status, offsets and length before resuming. Restored the Bolt waiter and verified separate Sarvam, Mistral and Flint closeouts. [Range recovery](../reports/2026-12-12-gpt-oss20b-http-range-recovery.json)
