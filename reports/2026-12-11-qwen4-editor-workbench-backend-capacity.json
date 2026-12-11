@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11",
+  "scope": "Third owned Qwen4 changed-rule attempt. Workbench launched and closed, model deferred before native spawn.",
+  "backend_started": false,
+  "owned_editor_closed": true,
+  "first_model_request_sent": false,
+  "backend_available_ram_gib": 8.164405822753906,
+  "backend_available_commit_gib": 28.690536499023438,
+  "backend_admission_and_stop": {
+    "load_min_ram_free_gib": 9.0,
+    "load_min_commit_available_gib": 12.0,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3.0,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "backend_admission_sha256": "a1c838b559ef5a5a4d24d70a24cfeef6e76813eb7007e4deb40daad2374ee4c0",
+  "editor_close_sha256": "6874b618fc9b531511a106c0348a46cfeb96310f051238a2e18bdafa229a4985",
+  "required_followup": "Preserve the 9 GiB backend margin and budget the extra editor RAM before starting or qualify a separate lower-residency profile."
+}

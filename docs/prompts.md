@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**11 December · follow through on the Qwen4 retry and K2 source test.** Captured the workbench-close log and native admission sample, confirmed the failed Qwen4 retry sent no model request, then advanced the two-arm K2 linked-file workflow. Kept file-grounding and code scores pending. [Qwen4 capacity evidence](../reports/2026-12-11-qwen4-editor-workbench-backend-capacity.json) · [K2 comparison contract](../reports/2026-12-11-k2-iq2-frozen-files-preflight.json)
+
 **11 December · publish the closed K2 comparison and resume Qwen4.** Verified IQ2's five exact short replies, one capped Hindi case, 384 MiB cache and empty owned Job. Rechecked the 53 response-evidence pins and kept the ranking tied to each original workload. [K2 sampler comparison](../reports/2026-12-11-k2-iq2-matched-sampling-closed.json) · [Current campaign](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)
 
 **11 December · continue the benchmark after publishing the article review.** Verified the complete K2 IQ2 weight transfer, native cache allocation and the first exact `READY`. The greedy request differs from Q1 only by model alias in the serialized body. Kept the next editor replay queued behind the full K2 postflight. [First exact greeting](../reports/2026-12-11-k2-iq2-first-exact-greeting.json)

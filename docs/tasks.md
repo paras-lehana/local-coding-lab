@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**11 December · measure editor headroom and advance K2 to real sources.** The dedicated Continue workbench opened at **9.02 GiB** available. Its backend then measured **8.16 GiB** against the **9.00 GiB** admission floor and exited before starting the model. The workbench closed. Reused the same frozen source questions and 4K CPU pair for K2 IQ2_XXS, with matched 128-token reasoning ceilings. [Workbench capacity result](../reports/2026-12-11-qwen4-editor-workbench-backend-capacity.json) · [K2 linked-file preflight](../reports/2026-12-11-k2-iq2-frozen-files-preflight.json)
+
 **11 December · close the K2 IQ2 sampler cohort.** Five of six exact replies passed versus zero in the paired Q1 cohort. Compared all serialized requests, reassembled the retained streams and verified the native receipt and the full unchanged event inventory. Published the 53rd qualifying identity. The queued Qwen4 editor retry advanced after the K2 Job closed. [Closed K2 cohort](../reports/2026-12-11-k2-iq2-matched-sampling-closed.json) · [Identity record](../catalog/model-identities.json)
 
 **11 December · verify the first exact K2 IQ2 response.** The full weight checksum passed. The original high-effort greedy greeting stopped with `READY` in **31.50 s** using the matched 2K CPU slot and measured **384 MiB** f16 KV. Compared the live request to Q1 and reconstructed the final and reasoning from the original stream. The remaining sampler and Hindi cases are active. [First exact native response](../reports/2026-12-11-k2-iq2-first-exact-greeting.json)

@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-11",
+  "scope": "Pinned linked-file low and high replay, prior editor closed before load",
+  "effort_pair": {
+    "low": {
+      "selected_effort": "low",
+      "native_args_sha256": "ea058d9c794e52c89ba38f7bd620b0b6c6efd724a1c1dc6163949f05cfe83a24",
+      "original_native_args_sha256": "d34b577048f3f388422cc856a9382273f5c909a4dfdbec09a02a705f76d16025",
+      "floors": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 3.5,
+      "cache": "4096 f16 CPU, one slot",
+      "reasoning_budget": 128,
+      "operator_sha256": "0127fed893f0ee9723d160fa83b61f6a9fe81276a5adc72c4893e3f32c2d3725",
+      "contract": {
+        "source_pins_sha256": "84f15863a695c3de7ad8b5fe5158c9fc3746823b4706cb98bb9defa2c3f754be",
+        "question_sha256": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+        "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+        "workflow_deadline_seconds": 1200,
+        "output_tokens_per_turn": 768
+      },
+      "artifact_route_sha256": "b4e95acf6bd2ee3225d2313d82eacf9471d866e53a11bf2f0e50dcf6157e5c34",
+      "transfer_sha256": "1a13982c0991db5475289a33ba92e3144b0ced1a4703c40327ec6d64f985be3b",
+      "short_qualification_sha256": "57db44294c9633db9652ce498c1ce933370cae9589b9272758e335c476cc31ca"
+    },
+    "high": {
+      "selected_effort": "high",
+      "native_args_sha256": "10819c7300e794decbdc3a100d2dad4696573f8921c05d43987ea18de059199d",
+      "original_native_args_sha256": "d34b577048f3f388422cc856a9382273f5c909a4dfdbec09a02a705f76d16025",
+      "floors": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "resident_ceiling_gib": 3.5,
+      "cache": "4096 f16 CPU, one slot",
+      "reasoning_budget": 128,
+      "operator_sha256": "0127fed893f0ee9723d160fa83b61f6a9fe81276a5adc72c4893e3f32c2d3725",
+      "contract": {
+        "source_pins_sha256": "84f15863a695c3de7ad8b5fe5158c9fc3746823b4706cb98bb9defa2c3f754be",
+        "question_sha256": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+        "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+        "workflow_deadline_seconds": 1200,
+        "output_tokens_per_turn": 768
+      },
+      "artifact_route_sha256": "b4e95acf6bd2ee3225d2313d82eacf9471d866e53a11bf2f0e50dcf6157e5c34",
+      "transfer_sha256": "1a13982c0991db5475289a33ba92e3144b0ced1a4703c40327ec6d64f985be3b",
+      "short_qualification_sha256": "57db44294c9633db9652ce498c1ce933370cae9589b9272758e335c476cc31ca"
+    }
+  },
+  "editor_capacity_report_sha256": "77873a5d9790fb516282ccd659a818c19bb6aba9bcffa3a44c510e9cf05fc0e8",
+  "same_prompt_and_native_budget": true
+}
