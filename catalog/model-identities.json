@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 53,
+  "declared_observed_identity_count": 54,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1793,7 +1793,29 @@
       "checklist_complete": false,
       "checklist_reference": "docs/tasks/2026-10-24-k2-mova/2026-10-24-k2-mova-v0.9.0.md",
       "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "Qwen/Qwen2.5-Coder-32B-Instruct",
+      "display_name": "Qwen2.5-Coder-32B-Instruct IQ2_XXS",
+      "stage": "response_observed",
+      "artifact_sha256": "6459f054204ab5c412b1240f2ab3bde4527aa6495d24156f01f38076a1bccdeb",
+      "evidence_reference": "reports/2026-12-11-coder32-iq2-cpu2k-ws2-literals.json",
+      "evidence_sha256": "4407076dd5997fee5ff6fc985bc234e47aff98732d99d2a8e2aaa8d647b591e4",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Two exact short replies with unchanged monitored events and an empty owned Windows Job. Code and file grades remain pending.",
+      "source": {
+        "repo": "Qwen/Qwen2.5-Coder-32B-Instruct",
+        "revision": "381fc969f78efac66bc87ff7ddeadb7e73c218a7",
+        "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct/tree/381fc969f78efac66bc87ff7ddeadb7e73c218a7",
+        "license": "apache-2.0",
+        "architecture": "qwen2",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "model_report": "docs/model-research/2026-12-11/qwen25-coder-32b-iq2.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-11/qwen25-coder-32b-iq2.md",
+      "checklist_status": "incomplete"
     }
   ],
-  "public_report_pins_reviewed_utc": "2026-12-11T02:06:09Z"
+  "public_report_pins_reviewed_utc": "2026-12-11T03:50:11Z"
 }

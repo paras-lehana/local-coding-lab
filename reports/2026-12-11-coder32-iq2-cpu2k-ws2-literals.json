@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-11",
+  "identity": "Qwen/Qwen2.5-Coder-32B-Instruct",
+  "quant": "IQ2_XXS",
+  "artifact_sha256": "6459f054204ab5c412b1240f2ab3bde4527aa6495d24156f01f38076a1bccdeb",
+  "transfer_report_sha256": "482a6c0087318b59dba295c6a89e26aac3570e05fd9cc30bae2c1220fc2ca4a8",
+  "profile": {
+    "runtime": "b13016 Windows no-initial-prefetch CPU build",
+    "native_args_sha256": "3e6e1a5bd9382088d12c02e73177b9a47f72a3541368e87e0110b332e9446997",
+    "context_per_slot": 2048,
+    "slots": 1,
+    "gpu_layers": 0,
+    "cpu_kv_type": "f16",
+    "cpu_kv_mib": 512.0,
+    "cpu_mapped_weights_mib": 8604.31,
+    "resident_cap_gib": 2.0,
+    "available_ram_floor_gib": 6.125,
+    "available_commit_floor_gib": 12.0
+  },
+  "admission": {
+    "ram_free_gib": 6.224681854248047,
+    "commit_available_gib": 26.520492553710938,
+    "vram_free_mib": 6662.0
+  },
+  "minimum_sampled_available_ram_gib": 3.8796768188476562,
+  "peak_sampled_working_set_gib": 2.0000762939453125,
+  "native_receipt_sha256": "cf0bf0fe91947c9437f1f38c3288eb458a6aae0159c4ad2298ac3a45e69d7cc9",
+  "result_sha256": "a6a75423c63fbda4107182c28de795ef40c0c56aca24ef53b84f51fd3bec3599",
+  "before_and_after_event_sha256": "324eca046f292bfb54f57ff29162353fa0a3d2b0c41986ba99ba9191323b9ad8",
+  "review": {
+    "normal_scoped_end": true,
+    "owned_job_empty": true,
+    "same_monitored_events": true
+  },
+  "ready_seconds": 23.422000000005937,
+  "cases": {
+    "hi": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "exact_literal": true,
+      "visible_nonempty": true,
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 36,
+        "total_tokens": 38,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 41.71899999999732,
+        "finish_reason": "stop",
+        "first_event_seconds": 30.953999999997905,
+        "first_content_seconds": 30.953999999997905,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 36,
+        "prompt_ms": 30869.481,
+        "prompt_per_token_ms": 857.4855833333334,
+        "prompt_per_second": 1.1662003646902908,
+        "predicted_n": 2,
+        "predicted_ms": 10762.891,
+        "predicted_per_token_ms": 10762.891,
+        "predicted_per_second": 0.09291183939333772
+      },
+      "request_sha256": "ea79eff329bc667a71ad9f7825b336952def3a1f2c3405a25ac2e76580f06d56",
+      "response_sha256": "d928b1fd753b571b59154e14a1dcb74739ee5450b1c55eb71c53c70cd8630879",
+      "verified_exact_text": "READY"
+    },
+    "hindi": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "exact_literal": true,
+      "visible_nonempty": true,
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 104,
+        "total_tokens": 110,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 108.36000000000058,
+        "finish_reason": "stop",
+        "first_event_seconds": 58.11000000000058,
+        "first_content_seconds": 58.11000000000058,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 104,
+        "prompt_ms": 58036.898,
+        "prompt_per_token_ms": 558.0470961538462,
+        "prompt_per_second": 1.7919634505620892,
+        "predicted_n": 6,
+        "predicted_ms": 50248.358,
+        "predicted_per_token_ms": 10049.6716,
+        "predicted_per_second": 0.09950573907310563
+      },
+      "request_sha256": "45858bfa15786ea9a6363bb51c98c7f7a63a503c641db8f8a8f79552c7e72acf",
+      "response_sha256": "79fc5a55c7a292e1f140952f894dd1a503ed9828f01eca81c129017291d4accf",
+      "verified_exact_text": "logs/आज.txt"
+    }
+  },
+  "file_and_coding_grade": "Pending separate workloads"
+}

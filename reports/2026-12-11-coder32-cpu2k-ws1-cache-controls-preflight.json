@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-11",
+  "scope": "Conditional short-only scope when the measured larger M37 profiles defer.",
+  "artifact_sha256": "6459f054204ab5c412b1240f2ab3bde4527aa6495d24156f01f38076a1bccdeb",
+  "original_profile_sha256": "a30a874eebfe9456b09de2118f30012d165b9d3e45474054733cacbe3262bc98",
+  "compact_profile_sha256": "44c1d1fb9b22882c869579a92d85fad1130de38a9909cf45d3b2892fb0b3a9c9",
+  "headroom_above_resident_cap_gib": 4.125,
+  "why_2k": "A 4K f16 slot alone projects to 1,024 MiB and is excluded from this distinct resident-cap comparison.",
+  "arms": {
+    "f16-off": {
+      "command_sha256": "3e6e1a5bd9382088d12c02e73177b9a47f72a3541368e87e0110b332e9446997",
+      "scope": "2K exact English greeting and Hindi path, one CPU slot",
+      "working_set_ceiling_gib": 1.0,
+      "admission_and_stop": {
+        "load_min_ram_free_gib": 5.125,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "k_type": "f16",
+      "v_type": "f16",
+      "flash_attention": "off",
+      "predicted_cache_mib": 512,
+      "controller_sha256": "312cd5530b4765720e8b18dc67f1be5c539dd37383a209bda5b8ffb83e913034"
+    },
+    "f16-on": {
+      "command_sha256": "662d13d1c83f25c0ad3767d180ba2e19387124102a388dd6a8eafb3ef9ca866f",
+      "scope": "2K exact English greeting and Hindi path, one CPU slot",
+      "working_set_ceiling_gib": 1.0,
+      "admission_and_stop": {
+        "load_min_ram_free_gib": 5.125,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "k_type": "f16",
+      "v_type": "f16",
+      "flash_attention": "on",
+      "predicted_cache_mib": 512,
+      "controller_sha256": "312cd5530b4765720e8b18dc67f1be5c539dd37383a209bda5b8ffb83e913034"
+    },
+    "q8-on": {
+      "command_sha256": "b74a7db0c615259c5f57b01eb72d0faeb56cb7a0309f274f4719e307db2e20f5",
+      "scope": "2K exact English greeting and Hindi path, one CPU slot",
+      "working_set_ceiling_gib": 1.0,
+      "admission_and_stop": {
+        "load_min_ram_free_gib": 5.125,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "k_type": "q8_0",
+      "v_type": "q8_0",
+      "flash_attention": "on",
+      "predicted_cache_mib": 272,
+      "controller_sha256": "312cd5530b4765720e8b18dc67f1be5c539dd37383a209bda5b8ffb83e913034"
+    }
+  },
+  "native_start_or_result_observed": false
+}

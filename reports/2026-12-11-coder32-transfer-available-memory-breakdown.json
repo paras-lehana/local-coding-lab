@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-11",
+  "scope": "Read-only Windows physical memory counters and the four explicitly owned controllers while M37 transferred.",
+  "snapshot_epoch": 1796960316.6759906,
+  "perfos_memory_counters": {
+    "AvailableBytes": 5931532288,
+    "FreeAndZeroPageListBytes": 2187264,
+    "StandbyCacheCoreBytes": 4030464,
+    "StandbyCacheNormalPriorityBytes": 5925314560,
+    "StandbyCacheReserveBytes": 0,
+    "ModifiedPageListBytes": 356147200,
+    "CommittedBytes": 72247250944,
+    "CommitLimit": 100650459136
+  },
+  "standby_total_bytes": 5929345024,
+  "available_minus_standby_and_free_bytes": 0,
+  "standby_fraction_of_available": 0.9996312480664693,
+  "owned_processes": [
+    {
+      "scope": "coder32-after-ws2-editor",
+      "pid": 56348,
+      "phase": "transferring-pinned-coder32",
+      "state_sha256": "56579c238629b0007a92b7091964d8afaf573dfc43743ad26b72f0a77b8b959d",
+      "sampled_working_set_bytes": 63328256,
+      "sampled_private_bytes": 49541120
+    },
+    {
+      "scope": "k2-natural-reasoning-after-coder32",
+      "pid": 62548,
+      "phase": "waiting-for-isolated-k2-python-grade",
+      "state_sha256": "c92ae137b0f2061b6e89244a4ddac3778bc5609150cb2ca938944433bdc142aa",
+      "sampled_working_set_bytes": 50630656,
+      "sampled_private_bytes": 38412288
+    },
+    {
+      "scope": "compact-coder32-and-k2-after-native-end",
+      "pid": 12252,
+      "phase": "waiting-for-k2-natural-end-and-earlier-coder",
+      "state_sha256": "067538eb1682a76c5453efcd6d1d10c718634fce833693b686b635563e1c4f47",
+      "sampled_working_set_bytes": 52826112,
+      "sampled_private_bytes": 41394176
+    },
+    {
+      "scope": "coder32-cpu2k-ws1-after-compact",
+      "pid": 53260,
+      "phase": "waiting-for-exact-compact-coder-and-k2",
+      "state_sha256": "3bcd91091cc4df1e5aee0807245968e17141e1becb6b7b6c466e0b3fcce6ea4c",
+      "sampled_working_set_bytes": 50499584,
+      "sampled_private_bytes": 38612992
+    }
+  ],
+  "available_commit_bytes": 28403208192,
+  "working_sets_may_include_shared_pages": true,
+  "process_or_system_intervention": false
+}

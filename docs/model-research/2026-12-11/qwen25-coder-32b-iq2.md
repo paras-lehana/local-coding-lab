@@ -1,8 +1,16 @@
 # Qwen2.5-Coder-32B-Instruct IQ2_XXS on the Windows RTX 3080
 
+**11 December · first coding scope stopped at the RAM floor.** SQLite started at **7.065 GiB available RAM** with a 117-token prompt. First visible text arrived in **60.27 s**. The worker accumulated **107 visible characters** before Windows available RAM reached **2.977 GiB**. The native guard closed the owned Job, with unchanged monitored events. No SQLite final or Python request was recorded in that scope. The offline repository validation overlapped part of the run, and the cause of the memory change was not isolated. Repeat at a quiet boundary before judging this profile's coding behavior. [Coding postflight](../../../reports/2026-12-11-coder32-iq2-cpu4k-ws2-code-ram-stop.json)
+
+**11 December · first native replies at a 2 GiB resident ceiling.** The original 3.5 GiB short, coding and file scopes all deferred at **5.93–6.66 GiB available** against **7.625 GiB**. The compact CPU profile admitted at **6.225 GiB** against **6.125 GiB**. It mapped **8,604.31 MiB** of weights and reserved **512 MiB f16 CPU KV** in one 2K slot. Peak sampled working set was **2.000 GiB** and minimum sampled system availability was **3.880 GiB**. Runtime readiness took **23.42 s**. The greeting returned exact `READY` in **41.72 s**, with first visible text at **30.95 s**. The exact Hindi path completed in **108.36 s**. Decode was **0.093–0.100 tok/s** on these inputs. Both completed within 600 s, and the 4K coding scope started. That rate makes the coding and file outcomes important before adding this profile to the editor. [Original admission outcomes](../../../reports/2026-12-11-coder32-ws3p5-admission-dispositions.json) · [Closed native short test](../../../reports/2026-12-11-coder32-iq2-cpu2k-ws2-literals.json)
+
+**11 December · transfer closed with a full SHA-256 match.** The downloader published the complete **9,028,250,592-byte** GGUF. The independent local check matched its 4 KiB prefix and original immutable pins. E: had **6.40 GiB** available immediately after transfer, above the scoped **5 GiB** reserve. Native admission is a separate stage. The earlier provisionally cleaned storage and incomplete Devstral work retain their separate review. [Verified artifact and reserve](../../../reports/2026-12-11-coder32-full-checksum-verified.json)
+
+**11 December · short-test fallback prepared during the transfer.** Windows reported **5.52 GiB available** in the read-only snapshot, with **5.52 GiB** already on reclaimable standby lists. A separate 2K-only profile uses a **1 GiB** resident ceiling and **5.125 GiB** entry requirement. It keeps the 4.125 GiB margin above the ceiling, 12 GiB available commit check and existing runtime stops. If both larger literal scopes defer, compare f16 with Flash Attention off and on, then q8_0 with Flash Attention on at that same ceiling. This keeps output and prompts identical. The **4K f16** cache projects to 1 GiB by itself, so the full file and coding workloads retain their separate profiles. All three short conditions await actual execution. [Memory breakdown](../../../reports/2026-12-11-coder32-transfer-available-memory-breakdown.json) · [Validated profile differences](../../../reports/2026-12-11-coder32-cpu2k-ws1-cache-controls-preflight.json)
+
 **11 December 2026.** M37 is the next previously unobserved checkpoint. The
-serial controller waits for the owned Qwen4 editor test and K2 chain. This
-revision of the report covers preflight only.
+serial controller waits for the owned Qwen4 editor test and K2 chain. The original
+preflight is retained below as the reference for its planned workloads.
 
 The [publisher model](https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct)
 has a code specialization to compare against the already tested Coder 14B and
@@ -13,7 +21,7 @@ tool calls and a grounded final require native evidence.
 
 | Checklist | Scope |
 |---|---|
-| Identity and provenance | Bartowski revision `40b525506a4f98ed425882fa6dfc90cc8139065e`, single **9,028,250,592-byte** IQ2_XXS GGUF. Immutable listing, byte-range witness and expected full SHA-256 verified. Full local download checksum pending. |
+| Identity and provenance | Bartowski revision `40b525506a4f98ed425882fa6dfc90cc8139065e`, single **9,028,250,592-byte** IQ2_XXS GGUF. Immutable listing, byte-range witness and expected full SHA-256 verified. Full local download checksum matched. |
 | Short requests | Fresh owned CPU-only 2K f16 at a 3.5 GiB resident ceiling, 7.625 GiB available RAM and 12 GiB available commit before load. Exact greeting and Hindi filepath in one slot, each with the established 600 s deadline. |
 | Actual linked instructions | 4K equivalent runtime and f16 CPU cache. Read the six frozen synthetic sources beginning at AGENTS.md. Check exact returned bytes, strict final, facts, citations and abstention independently. |
 | Coding | Same 4K runtime and 2,048 output tokens for frozen SQLite intervals and Python TTL/LRU, up to 1,200 s per case. Review original visible code before isolation. TypeScript, JavaScript and full frozen coding coverage still open. |

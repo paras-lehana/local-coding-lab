@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-11",
+  "scope": "Bounded next-checkpoint and physical E: capacity review after the M37 download. No full M42 transfer or storage changes.",
+  "verified_range_bytes": 4096,
+  "pin_sha256": "1bb4ab2b1d898b83210cd416369ff48d05aedf8cdc2daf5b83d194eac266f55d",
+  "native_render_sha256": "261340b68c1a30b3dce62b3338a0c247b593b00d92a572b2981e7bfefbcf1144",
+  "m42": {
+    "repo": "bartowski/DeepSeek-R1-Distill-Qwen-32B-GGUF",
+    "revision": "1dc8cf9ffa5dd333057ea1b09ccf4772d8726dec",
+    "file": "DeepSeek-R1-Distill-Qwen-32B-IQ2_XXS.gguf",
+    "bytes": 9028249760,
+    "expected_sha256": "8b0c65db4a9ecc9e07eb1cd524a32d4e9f8c2cd95cdc37f76c62e0999ea3e999",
+    "url": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-32B-GGUF/resolve/1dc8cf9ffa5dd333057ea1b09ccf4772d8726dec/DeepSeek-R1-Distill-Qwen-32B-IQ2_XXS.gguf",
+    "publisher_repo": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+    "prefix_bytes": 4096,
+    "prefix_sha256": "4efefe7f7268d59ad58462ff7c4935f04a6d06fae78670820e9d8db7ab9510f4",
+    "architecture": "qwen2",
+    "tensor_count": 771,
+    "metadata_key_count": 30,
+    "required_free_with_reserve_bytes": 22450022560
+  },
+  "same_cache_geometry_as_coder32": true,
+  "e_available_bytes": 6875004928,
+  "regular_required_bytes": 22450022560,
+  "previous_single_transfer_reserve_scenario_bytes": 14396958880,
+  "scenarios_after_completed_review_only": {
+    "coder32": {
+      "relative_model_path": "qwen25-coder32-iq2-40b5255/Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+      "file_bytes": 9028250592,
+      "projected_standard_margin_if_later_retired": -6546767040,
+      "projected_scoped_margin_if_later_retired": 1506296640
+    },
+    "qwen3-32b": {
+      "relative_model_path": "qwen3-32b-iq2-533fbb1/Qwen_Qwen3-32B-IQ2_XXS.gguf",
+      "file_bytes": 9019913536,
+      "projected_standard_margin_if_later_retired": -6555104096,
+      "projected_scoped_margin_if_later_retired": 1497959584
+    },
+    "k2-iq2": {
+      "relative_model_path": "k2-mova-iq2-xxs-67c2e8a/K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+      "file_bytes": 10640708064,
+      "projected_standard_margin_if_later_retired": -4934309568,
+      "projected_scoped_margin_if_later_retired": 3118754112
+    }
+  },
+  "existing_coder_and_k2_are_in_the_active_queue": true,
+  "qwen3_dense_remaining_open_checks": "Matched higher-residency code, file result and higher-precision controls remain open.",
+  "decision": "Keep the known new candidates installed during their live work. M42 is the next same-footprint storage review, conditional on a completed source-backed checklist and fresh exact retirement and RAM admission. Begin with matched supplied-source prompts because the tested native R1 template omitted the declared tool schema."
+}

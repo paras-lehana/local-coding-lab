@@ -3,7 +3,7 @@
   "review_date": "2026-12-11",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "53 distinct response-observed identities across 58 source-pinned targets. Five targets await a sealed qualifying reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
+  "counting_note": "54 distinct response-observed identities across 58 source-pinned targets. Four targets await a sealed qualifying reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -1850,8 +1850,8 @@
       "roster_id": "M37",
       "trained_checkpoint_id": "Qwen/Qwen2.5-Coder-32B-Instruct",
       "name": "Qwen2.5-Coder32B-Instruct",
-      "status": "not-tried",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "Qwen/Qwen2.5-Coder-32B-Instruct",
         "revision": "381fc969f78efac66bc87ff7ddeadb7e73c218a7",
@@ -1875,24 +1875,35 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "large-conditional",
-      "runtime_gate": "Exact smaller IQ2_XXS qwen2 prefix and converter pin verified. Full weight and CPU response pending.",
+      "runtime_gate": "Full IQ2_XXS checksum and two exact replies verified under the 2 GiB resident CPU-only profile. The 3.5 GiB profiles deferred before load.",
       "test_question": "Accuracy-focused dense coder and same file-reference controls",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "Exact remote IQ2_XXS bytes and hash pinned; no complete transfer.",
-        "native_response": "not-tried",
-        "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
-        "model_specific_usp": "partial-or-not-tried",
+        "artifact_identity": "Full 9,028,250,592-byte GGUF checksum verified.",
+        "native_response": "Both exact English and Hindi literal responses completed with a clean owned closure.",
+        "actual_file_grounding": "Pending the first compact six-file run.",
+        "common_coding": "First SQLite attempt stopped at the RAM floor before a final. Python remains unrun in this scope.",
+        "long_context": "2K slot reserved 512 MiB f16 CPU KV. Occupied long-context trial pending.",
+        "useful_precision_and_settings": "2 GiB resident CPU f16 verified for short requests. Higher quants, GPU placement and cache-pair comparison pending.",
+        "model_specific_usp": "Exact Hindi filename verified. Coding behavior pending.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
-      "model_report": "docs/model-research/2026-12-10/context-architecture-backfills.md",
-      "evidence_reference": "reports/2026-12-10-dense-coder32-r1-distill32-lowbit-alternatives.json"
+      "model_report": "docs/model-research/2026-12-11/qwen25-coder-32b-iq2.md",
+      "evidence_reference": "reports/2026-12-11-coder32-iq2-cpu2k-ws2-literals.json",
+      "tested_artifact": {
+        "repo": "bartowski/Qwen2.5-Coder-32B-Instruct-GGUF",
+        "revision": "40b525506a4f98ed425882fa6dfc90cc8139065e",
+        "files": [
+          {
+            "filename": "Qwen2.5-Coder-32B-Instruct-IQ2_XXS.gguf",
+            "bytes": 9028250592,
+            "expected_sha256": "6459f054204ab5c412b1240f2ab3bde4527aa6495d24156f01f38076a1bccdeb"
+          }
+        ]
+      }
     },
     {
       "roster_id": "M38",

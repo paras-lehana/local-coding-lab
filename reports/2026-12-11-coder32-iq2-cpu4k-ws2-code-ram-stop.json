@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-11",
+  "scope": "Native Coder 32B IQ2_XXS compact 4K CPU frozen coding scope, with the same 2 GiB resident ceiling as the closed short profile.",
+  "review": "Available RAM crossed the 3 GiB running floor. The owner Job exited with no cleanup error and unchanged monitored events. Root cause of the desktop memory change was not measured. The offline validation also ran during part of the scope.",
+  "request_sha256": "3249e7b6f641308e7b3b874c356cc29261e910091fe3bb06d1622aab0127fdeb",
+  "stream_sha256": "1a495c639ba04020fc30783c283c039427294cb026fc586856c5ae394a53e187",
+  "result_sha256": "fd476bb02b6bcb45459d895b036a9d540e4d84d4c04a40f2cdb421bd67a0e062",
+  "native_receipt_sha256": "e81f6ab1378152380bf68cd19d8486272de464971260272a3ecb515b15f6a4a8",
+  "monitored_events_sha256_before_and_after": "324eca046f292bfb54f57ff29162353fa0a3d2b0c41986ba99ba9191323b9ad8",
+  "readiness_seconds": 21.796999999991385,
+  "sql": {
+    "input_tokens": 117,
+    "status": "ram-floor-stop",
+    "first_visible_seconds": 60.26600000000326,
+    "last_visible_seconds": 363.1570000000065,
+    "visible_characters_before_stop": 107,
+    "final_response_present": false,
+    "behavior_grade": null
+  },
+  "python_launched": false,
+  "job": {
+    "owned_process_exited": true,
+    "empty": true,
+    "duration_seconds_including_cleanup": 403.3909999999887
+  },
+  "resources": {
+    "admission_available_ram_gib": 7.064689636230469,
+    "stop_sample_available_ram_gib": 2.9772911071777344,
+    "stop_sample_available_commit_gib": 24.048812866210938,
+    "stop_sample_available_vram_mib": 6574.0,
+    "stop_sample_utc": "2026-12-11T03:55:09.013157+00:00"
+  }
+}

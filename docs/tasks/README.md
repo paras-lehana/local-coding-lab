@@ -6,7 +6,7 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
-| 2026-12-11 | Eleven December articles and next comparisons | Article review, rankings, source pins and revised plan complete. Matched Windows Tandem and Qwen4 recurrence runs pending. | [Decision report](2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md) |
+| 2026-12-11 | Eleven December articles and next comparisons | Eleven reviews, 54/58 native replies, current metric leaders and pinned portable quant follow-ups. Matched Windows Tandem and Qwen4 recurrence remain pending. | [Decision report](2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md) |
 | 2026-12-11 | Active run order, December research and rankings | 53 of 58 checkpoints have observed replies. K2's linked-file arms ended without a final. K2 code/replay and Qwen4 changed-rule and Copilot tests remain open. | [Current status and run order](2026-12-05-qwen4-35b-plan/2026-12-11-article-decisions-and-handoff.md) |
 | 2026-12-11 | Qwen3-32B IQ2_XXS | Exact Hindi path on CPU, English punctuation error, 512 MiB f16 KV. Coding and file tool checks remain open. | [Model record](../model-research/2026-12-11/qwen3-32b-iq2.md) |
 | 2026-12-10 | Recursive Flint 1.1 intact UD-IQ2_XXS M18 | Both literal checks passed. The 4K slot rejected the thirteenth linked-source request after repeat reads. Matched pruning and executable coding remain open. | [Model record](../model-research/2026-12-10/flint11-reap50-and-intact.md) |
