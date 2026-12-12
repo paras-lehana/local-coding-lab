@@ -1,0 +1,98 @@
+{
+  "schema": "local-coding-lab-lfm3-q4-sql-paging-cap-controls-v1",
+  "recorded_at": "2026-12-12T14:14:12+05:30",
+  "same_launch_argv_and_wire_except_alias": true,
+  "same_render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+  "archived_4gib_ceiling": {
+    "report_sha256": "266aa718345435518c2cba766f09d1a6d97b2722b7f2398d3355b8d370c2f80a",
+    "observed_peak_resident_gib_across_cohort": 1.2333641052246094,
+    "sql_case": {
+      "task": "sql_islands",
+      "thinking_requested": false,
+      "status": "incomplete",
+      "finish": "length",
+      "request_sha256": "964ef63f37a50ad111a0f31c01ef46a2fa4cab29395f7cbae2ff40495abbf3e9",
+      "response_sha256": "a445331a43e2ff0ba5e209e71fff0cdf37226efbcc52deebec57afb1ffe370e8",
+      "usage": {
+        "completion_tokens": 3072,
+        "prompt_tokens": 120,
+        "total_tokens": 3192,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 120,
+        "prompt_ms": 1013.332,
+        "prompt_per_token_ms": 8.444433333333333,
+        "prompt_per_second": 118.42120844895848,
+        "predicted_n": 3072,
+        "predicted_ms": 197197.448,
+        "predicted_per_token_ms": 64.21278020188863,
+        "predicted_per_second": 15.573223848211262
+      },
+      "wire": {
+        "wall_seconds": 198.25,
+        "finish_reason": "length",
+        "first_event_seconds": 1.0469999999986612,
+        "first_content_seconds": 1.0469999999986612,
+        "error": null
+      },
+      "worker_error": null,
+      "outcome_error": "output_limit_or_empty_or_nonfinal_answer",
+      "behavior_grade": null,
+      "render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+      "rendered_tokens": 120,
+      "case_sha256": "e07c8ff05011eb9289cc80667766b37cc44e95d5b0a98031f77f413d5039093b",
+      "source_format_grade": null,
+      "complete_code_behavior_grade": null,
+      "visible_characters": 11976,
+      "reasoning_characters": 0,
+      "visible_sha256": "3ad8a9c68f31098531dace37eaaf4bf0ea458939055962c043dd394ea6a3141d",
+      "complete_markdown_code_fences": 21,
+      "visible_starts_with_thinking_tag": false
+    },
+    "final_source_behavior_grade": null
+  },
+  "live_1gib_ceiling": {
+    "request_sha256": "70eec926eac4ad7c633bad955d36e3dd7822d59cda73871922a46b5122f0fd4f",
+    "stream": {
+      "sse_records": 2477,
+      "sse_verified_prefix_bytes": 777728,
+      "sse_prefix_sha256": "398c8377cfaaa6b02f9cc5b8dd0724d5506f4c94f49cdae949a8ea97d5fe897a",
+      "sse_first_seconds": 1.3280000000086147,
+      "sse_last_seconds": 1043.9530000000086,
+      "first_visible_seconds": 1.3280000000086147,
+      "first_reasoning_seconds": null,
+      "visible_characters": 9557,
+      "reasoning_characters": 0,
+      "visible_sha256": "b227918d718a1c5efbe3bc7d22e86b4146117d2a0032338325cd8f59efb9edb1",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    },
+    "everything_observed_matches_4gib_output_prefix": true,
+    "counter_capture_sha256": "23bbeae55a932cf34bd98cbfaf7ce2e580e4f17e624b5ff8aad80761fb66cc09",
+    "progress_at_counter_open": {
+      "tokens": 2096,
+      "cumulative_rate": 2.39
+    },
+    "progress_at_counter_close": {
+      "tokens": 2138,
+      "cumulative_rate": 2.39
+    },
+    "samples": 8,
+    "median_process_faults_per_second": 476099.4645469371,
+    "median_system_page_reads_per_second": 21.363636363636363,
+    "median_system_transition_faults_per_second": 489832.34624145785,
+    "logical_E_read_bytes": 0,
+    "median_process_private_resident_mib": 15.60546875,
+    "median_available_ram_gib": 5.471042633056641,
+    "terminal_behavior_at_snapshot": null
+  },
+  "limits": "Archive and replay use the same launch and question except alias and the working-set ceiling. The earlier prompts, desktop conditions and OS page-cache state differ. Counters include soft and hard process faults. The measured E volume recorded zero reads during the sampled live window.",
+  "followup": "Compare a 1.25 GiB cap on the exact natural request when admission allows. The earlier peak of 1.233 GiB gives a first target. Complete and score the six already registered SQLite arms first."
+}

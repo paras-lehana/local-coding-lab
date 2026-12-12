@@ -1,5 +1,7 @@
 # LiquidAI LFM3-1.7B
 
+**12 December · exact natural SQLite comparison across caps.** Verified the same launch arguments, model file, 120-token render and request controls apart from alias. The earlier 4 GiB ceiling allowed **15.57 tok/s** and hit the 3,072-token output limit. The 1 GiB reply matched the archived code-draft stream through **9,557 visible characters** at the snapshot. A 1.25 GiB replay follows the queued Qwen4 comparison if at least **5.25 GiB** is available. [Cross-cap evidence](../../../reports/2026-12-12-lfm3-q4-1gib-vs-4gib-sqlite.json)
+
 **12 December · natural SQLite replay.** The same 120-token input and 1 GiB profile reproduced the earlier Q4 stream through **4,611 visible characters**. At **454.44 s** the replay was still revising its answer. The lexical grammar comparison follows. The snapshot carries no SQLite behavior score. [Exact prompt, prefix and ledger handoff](../../../reports/2026-12-12-lfm3-sql-prefix-and-idle-adoption-queue.json)
 
 **12 December · matched Q4 invoice isolated grade.** The original two-file JSON scored **9/15** on all frozen checks. All seven rounding-helper cases passed. All four invoice calculations failed because `Decimal` was undefined. Two quantity checks failed with a `NameError` and a `TypeError` instead of `ValueError`. The original, byte-preserved reply retains its valid JSON format result. [Isolated result and exact response pins](../../../reports/2026-12-12-lfm3-q4-invoice-grade-and-native-matrix-preview.json)

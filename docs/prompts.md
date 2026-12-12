@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · cross-cap memory evidence.** Verified that the archived and live Q4 SQLite requests use the same model, command and payload apart from alias. The earlier session used a 4 GiB cap, peaked at 1.23 GiB resident and reached the output limit without a gradeable final. Measured E: volume and paging counters on the active 1 GiB replay. A 1.25 GiB replay has a live observer behind Qwen4. [Matched source and telemetry](../reports/2026-12-12-lfm3-q4-1gib-vs-4gib-sqlite.json)
+
 **12 December · memory comparison and next model.** Measured the active and archived LFM3 Q4 SQLite runs between about 1,000 and 1,400 generated tokens. The Qwen4 table qualification now has a verified observer behind the merged ledger publisher, with the exact compiled runtime and previous thresholds. [RAM samples](../reports/2026-12-12-lfm3-q4-sql-matched-paging-window.json) · [Next native registration](../reports/2026-12-12-qwen4-table-admission-after-merged-ledger.json)
 
 **12 December · verified replay and publication handoff.** The Q4 natural SQLite replay is reproducing the archived stream on the same prompt. Validated eight more ledger attempts, checked exact published copies for later space recovery and verified the replacement publisher waiting behind the shared invoice grader. [Replay and publication receipt](../reports/2026-12-12-lfm3-sql-prefix-and-idle-adoption-queue.json)
