@@ -1,0 +1,10 @@
+# Bound the response envelope. SQLite still checks syntax and behavior separately.
+root ::= space opening join body ";" trailing
+space ::= [ \t\r\n]{0,8}
+opening ::= [Ss][Ee][Ll][Ee][Cc][Tt] | [Ww][Ii][Tt][Hh]
+join ::= [ \t\r\n]+
+body ::= (plain | single-quoted | double-quoted)+
+plain ::= [^;'"\x60\x00-\x08\x0b\x0c\x0e-\x1f\x7f]
+single-quoted ::= "'" ([^'\r\n] | "''")* "'"
+double-quoted ::= "\"" ([^"\r\n] | "\"\"")* "\""
+trailing ::= [ \t]{0,8} "\r"? "\n"?

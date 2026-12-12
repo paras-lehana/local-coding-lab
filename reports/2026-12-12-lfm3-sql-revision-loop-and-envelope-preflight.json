@@ -1,0 +1,125 @@
+{
+  "schema": "local-coding-lab-lfm3-sql-envelope-preflight-v1",
+  "snapshot_at": "2026-12-12T13:12:17+05:30",
+  "same_frozen_input_and_sampler_except_alias": true,
+  "context_tokens": 8192,
+  "previous_resident_cap_gib": 1,
+  "observed_sql_streams": {
+    "q4_k_m": {
+      "original_request_sha256": "2ba056af6d6e5bd163afd1172fd2cf4f519705821c02055b00f5b77490d20d04",
+      "render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+      "sse": {
+        "sse_records": 1973,
+        "sse_verified_prefix_bytes": 619716,
+        "sse_prefix_sha256": "41426deba66e298323772fa861761f5011ef709b5d353a644e6a896261fddba4",
+        "sse_first_seconds": 1.4059999999881256,
+        "sse_last_seconds": 847.0469999999914,
+        "first_visible_seconds": 1.4059999999881256,
+        "first_reasoning_seconds": null,
+        "visible_characters": 7844,
+        "reasoning_characters": 0,
+        "visible_sha256": "70b6fef743d2029ab00ed8b398c3011415ebf6270a843e5fcc96a341eaae11a6",
+        "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "finish_markers": [],
+        "tool_fragments": 0,
+        "usage": null,
+        "timing": null
+      },
+      "complete_sql_fences_in_observed_prefix": 16,
+      "frozen_behavior_graded": false,
+      "first_closed_fence_seconds": 51.375,
+      "first_query_sha256": "8a2775f370be01cfb3230627396e560a7c2316280823f1507e74490d86b958ee",
+      "first_query_source_finding": "It groups by each original resource, start and end. On overlapping rows [1,4) and [3,5) this grouping leaves two rows, while the contract requires [1,5). The model rejects its first draft in the following text."
+    },
+    "q6_k": {
+      "original_request_sha256": "16f20cf48ca2cefb6d5feec561950b71a23a28df510991e4a7931e2d3bd7896c",
+      "render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+      "sse": {
+        "sse_records": 2127,
+        "sse_verified_prefix_bytes": 663860,
+        "sse_prefix_sha256": "f53371131b6e27d977fbc2bf97ba8c65377aeb598910265517eb3bc8b5a3df31",
+        "sse_first_seconds": 2.7030000000086147,
+        "sse_last_seconds": 1199.5,
+        "first_visible_seconds": 2.7030000000086147,
+        "first_reasoning_seconds": null,
+        "visible_characters": 8405,
+        "reasoning_characters": 0,
+        "visible_sha256": "0d67d222ab1c7d3e21d9ffd6c901cce3cb562119099ab3f271e4c011f1f9f6da",
+        "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "finish_markers": [],
+        "tool_fragments": 0,
+        "usage": null,
+        "timing": null
+      },
+      "complete_sql_fences_in_observed_prefix": 4,
+      "frozen_behavior_graded": false
+    }
+  },
+  "effect_of_stopping_at_first_fence": "The Q4 first query fails a nested and overlapping grouping requirement on inspection. A delimiter-only early stop would discard the subsequent self-correction without solving that defect.",
+  "followup": {
+    "serial_registration_sha256": "60268f0b16af99d30ac863e29739f42e0c9819c0bd68ea2fdd41196764a23c9b",
+    "plan_sha256": "9ef4b8151abf073ab91ba7ea7a5d1ba7b3e433de8b89a0217d53a251b0320e05",
+    "grammar_path": "experiments/coding/sqlite-single-query-envelope.gbnf",
+    "grammar_sha256": "ac193c9c65b1a9cacc9e07862e7bdebf01a3e125d1cdffe61969300dd7dc4a9c",
+    "native_parser_checked_without_weights": true,
+    "native_source_and_behavior_pending": true,
+    "quants": [
+      "Q4_K_M",
+      "Q6_K",
+      "QAD-Q4_0"
+    ],
+    "conditions": [
+      "natural",
+      "query-envelope"
+    ],
+    "working_set_admission_order_gib": [
+      [
+        2.0,
+        7.0
+      ],
+      [
+        1.25,
+        5.25
+      ],
+      [
+        1.0,
+        5.0
+      ]
+    ],
+    "positive_negative_lexical_reference_controls": {
+      "qwen-unchanged-inner-query": {
+        "answer_sha256": "39f9954c0dd63ed058433a4f5e7ff28dd398e56a82cee4eb5e8de89cac035427",
+        "matches_lexical_envelope": true
+      },
+      "gpt-oss-unchanged-query": {
+        "answer_sha256": "b3794546ad1049fb6ad7723190739654ef3fa29eb48c33588e9d8b38449ee962",
+        "matches_lexical_envelope": true
+      },
+      "embedded-semicolon": {
+        "answer_sha256": "e1fce6589763f83a647108b3dc96ac52476fbda795abf72cec3f3bce214ffd39",
+        "matches_lexical_envelope": true
+      },
+      "syntax-still-needs-grading": {
+        "answer_sha256": "f81433cab4d41659d275f72d42a9d5c34e21b3a398adbb4055799b9e091129ff",
+        "matches_lexical_envelope": true
+      },
+      "markdown-fence": {
+        "answer_sha256": "b7cd1e44bf486ee929f9f6b7cb5e8ac9bd92854221e83f98a40437b3a174dcea",
+        "matches_lexical_envelope": false
+      },
+      "missing-terminator": {
+        "answer_sha256": "2d5ee64db20e4727dfe880266858bf7d64c0f9e6b0400922cd9bf1751dc4debc",
+        "matches_lexical_envelope": false
+      },
+      "two-statements": {
+        "answer_sha256": "706663be04d8cbe6023f2354f0af9e5f9f3314533d90dec6e2f90994e93289df",
+        "matches_lexical_envelope": false
+      },
+      "after-query-prose": {
+        "answer_sha256": "3b16aa6f71e575ec863668d476dac52c1a76f7f82fb2144757559089c5c5397a",
+        "matches_lexical_envelope": false
+      }
+    },
+    "lexical_limit": "One SELECT or WITH envelope, no extra text after a terminating unquoted semicolon. Does not guarantee valid SQLite syntax or correct interval merging."
+  }
+}
