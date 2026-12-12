@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-13",
+  "scope": "Exact archived Qwen3-8B Q4 worker-pool source review and guarded grading preparation",
+  "model": "Qwen/Qwen3-8B",
+  "configuration": "Q4_K_M, GPU37, archived tail-eight coding run",
+  "source": {
+    "native_report": "reports/2026-12-05-qwen3-8b-q4-gpu37-tail8.json",
+    "native_report_sha256": "b46395f3143b2576a5179ae010ba0b1606f4e675b35f6c2d67e810afca3f82d1",
+    "native_response_sha256": "b8e73b3da30c5ee4fe89c2ede4843d386c76530dc3ddf4d15751d3cd688b05a6",
+    "native_request_sha256": "1b50db1767d281f0a85cf841107e14302bebbaa3d17fc3e3e0f6ccded224c12a",
+    "selected_source_sha256": "35ce3b5a680946b3242365b60aca3936b3cb8dc429db5426fc7a214952f73030",
+    "response_stop_reason": "stop",
+    "source_selection": "Unchanged JavaScript from the complete sole fence",
+    "strict_raw_source_only": false
+  },
+  "static_findings": [
+    {
+      "contract": "settled empty result and successful completion",
+      "finding": "Zero workers start for an empty array. The success resolver is declared but never called on any path, including after the last hypothetical successful callback."
+    },
+    {
+      "contract": "callback invocation",
+      "finding": "The function signature omits the callback parameter. The worker calls an unbound fn identifier in the frozen evaluator's scope."
+    },
+    {
+      "contract": "positive integer concurrency",
+      "finding": "The initial comparison accepts NaN, Infinity and positive fractional values. A NaN limit gives no initial workers."
+    },
+    {
+      "contract": "synchronous callback results",
+      "finding": "The callback call is chained directly with then. A synchronous scalar return has no such method, even if the callback binding were fixed."
+    }
+  ],
+  "original_frozen_grade": {
+    "status": "unscored-grader-output",
+    "checks_passed": null,
+    "checks_run": null,
+    "expected_checks": 11
+  },
+  "new_isolated_grade": null,
+  "prepared_diagnostic": {
+    "input_receipt_sha256": "0b4ec27684cbb47bf4e934a2951df0fa797d878b42e4429faeeca52f53f2bbd5",
+    "worker_sha256": "251dd876013f615a8117facb6420a2db4e8a28bbde248414d59fd7599671f75a",
+    "isolation_runner_sha256": "e66b8fdcca0b83e041c2a0db7bd7765819ea1e476e3da53d9be89dec2a24bfb5",
+    "authored_result_interpretation_controls_passed": 3,
+    "candidate_code_executed_in_this_review": false,
+    "scope": "Reuse the ten frozen named assertions with the existing confined per-process rejection check. Retain a process exit without verdict separately."
+  },
+  "preceding_qwen35_0p8b_grade_observer": {
+    "registration_sha256": "fdffb76eb2bc1fa4a5b1c6262737c7fa06fcc75984faef908480d23af664a3af",
+    "waiting_receipt_sha256": "469dc74b1e69a0f4ad07d93707840db1a10e23b549596e9a7f74e91347b965ee",
+    "registered_observation_seconds": 5400,
+    "entry_minimum_available_ram_gib": 4.5,
+    "yield_to_native_at_gib": 5.1,
+    "host_running_stop_floor_gib": 3,
+    "initial_monitoring_samples": 65,
+    "maximum_available_ram_bytes_at_capture": 3631562752,
+    "owned_native_waiters_bound": 3,
+    "wsl_grading_started_at_capture": false,
+    "ram_boundary_controls_passed": 4
+  },
+  "idle_inventory": {
+    "ollama_loaded_models": 0,
+    "ollama_reported_resident_model_bytes": 0,
+    "inference_engine_observed": false,
+    "owner_apps_closed": false
+  }
+}

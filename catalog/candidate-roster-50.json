@@ -1719,17 +1719,55 @@
       "test_question": "Dense reasoning baseline versus hybrid Qwen3.5-9B with same source tasks",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "own-full-hash-header-runtime-template-verified",
-        "native_response": "observed-cpu4k-hi-and1k-strict-json7facts6citations",
-        "actual_file_grounding": "six-actual-reads-but5of9facts3of8grounded-pairs-fail",
-        "common_coding": "ttl34of34behavior-separate-format-fail-js3of8-sql0of20-cpu-gpu-js4of8-full12-pending",
-        "long_context": "1k-inline-and-multiturn-file-prefix-only-16k-capacity-not-long-retention-or-physical-growth",
-        "useful_precision_and_settings": "q4-cpu-off-native-on-supplied-history-and-gpu37-off-measured-higherquant-and-kv-contrasts-pending",
-        "model_specific_usp": "native-thinking-and-tools-observed-but-grounding-and-mixed-script-values-fail-indic-pending",
-        "live_vscode_latest": "not-tried",
+        "artifact_identity": "Exact Q4 and Q6 weights, headers and shared template verified before retirement. Quantizer conversion-input parity remains unverified.",
+        "native_response": "Exact greetings and supplied context observed in CPU and CUDA conditions. The linked short baseline is CPU 4K.",
+        "actual_file_grounding": "Six native files produced 5/9 facts and 3/8 grounded citations. The later thinking-on reply made zero reads. Fresh changed-file retrieval is unproved.",
+        "common_coding": "Q4 and Q6 native-thinking TTL/LRU each passed 34 behavior checks with a raw-format miss. The archived worker pool has independently reviewed source defects and still awaits confined per-check grading. The twelve-task composite remains unset.",
+        "long_context": "The 29,666-token supplied-source replay passed seven facts, six mappings, the changed rule and omission. Cache page attribution, 128K input and actual editor file retention remain open.",
+        "useful_precision_and_settings": "Measured Q4 and Q6, thinking on/off, CPU/GPU use and cache placement. Placement and cache precision change in the 29K contrast. There is no isolated Q4-to-Q6 quality attribution.",
+        "model_specific_usp": "Observed native thinking and tools. Eight Indic responses delivered with 3/6 strict deterministic checks. Separate translation and code diagnostics do not produce an overall Indic score.",
+        "live_vscode_latest": "Actual Continue greeting and incomplete file tool loop were measured. Manual save and freshness used altered delivered Python indentation. No clean autonomous edit or Copilot qualification.",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "first-protocol-reported-expanded-incomplete-no-retirement-or-promotion",
+        "report_retirement_review": "Both exact Q4 and Q6 weight files were retired after the finite phase. Review and archived evidence remain reproducible. Expanded checklist remains open.",
         "full_checklist_complete": false
+      },
+      "checklist_evidence": {
+        "artifact_identity": {
+          "evidence_reference": "reports/2026-12-05-qwen3-8b-final-disposition.json",
+          "evidence_sha256": "8f55ff7755a8346b2100a820efc70cdae0b67a6cf9ce244b8a29fdca9731d3b5"
+        },
+        "native_response": {
+          "evidence_reference": "reports/2026-12-05-qwen3-8b-q4-cpu4k-hi-and-context.json",
+          "evidence_sha256": "2fbe8b3c05e0292a306bdadab61f589aecf17a29b078ea35d25293472ead6b27"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-05-qwen3-8b-q4-cpu16k-file-and-selected-coding.json",
+          "evidence_sha256": "a9cb7ee4f42fed3e38507e2cd4118f4a5d63bf37804fbc4fba50f3f67d4656bd"
+        },
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-13-qwen3-8b-worker-pool-source-and-grade-queue.json",
+          "evidence_sha256": "82bdbd4493c6e28acee5b010d5128dc7c0a10b7581cafd9cd1dd00387da2db4d"
+        },
+        "long_context": {
+          "evidence_reference": "reports/2026-12-05-qwen3-8b-q4-ws4p5-gpuq4kv-context29k-replay.json",
+          "evidence_sha256": "7f84460075623ec3cf2887a128b65394665c5b8bb069eae51f7c934d21712240"
+        },
+        "useful_precision_and_settings": {
+          "evidence_reference": "reports/2026-12-05-qwen3-8b-q6-gpu28-native-on-ttl.json",
+          "evidence_sha256": "39fe18067d9fa7bf24df33310dfe72259eb57ee3cc4f88cd7ff8a4289ab1f606"
+        },
+        "model_specific_usp": {
+          "evidence_reference": "reports/2026-12-05-qwen3-8b-q4-gpu-indic8.json",
+          "evidence_sha256": "02f55e794248d33094a5c733fe6ca9ab37a5e4984881e35bdb1a6b08e58f8a0b"
+        },
+        "live_vscode_latest": {
+          "evidence_reference": "reports/2026-12-05-qwen3-8b-q4-normal-editor-d-code-and-freshness.json",
+          "evidence_sha256": "f017f5e57bbfea49b162119c18bbc7e403f384c8d3c1243be393f620221c802a"
+        },
+        "report_retirement_review": {
+          "evidence_reference": "reports/2026-12-05-qwen3-8b-retirement.json",
+          "evidence_sha256": "d9e2b18d242b3ba72a9a7bc471da492776ccfb4cf4e8802ccaed8f288a90c85d"
+        }
       },
       "model_report": "docs/tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md",
       "evidence_reference": "reports/2026-12-05-qwen3-8b-q4-cpu4k-hi-and-context.json",
