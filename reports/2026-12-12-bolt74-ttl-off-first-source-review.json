@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-12",
+  "model": "NVIDIA Nemotron 3.5 Bolt 74B-A9B 24GB",
+  "case": "ttl_lru-off",
+  "profile": "4K single-slot CPU f16, 2.5 GiB process working-set ceiling",
+  "verification": {
+    "frozen_payload_matches": true,
+    "terminal_sse_matches_response": true,
+    "previously_published_prefix_matches": true,
+    "rendered_and_metered_uncached_tokens_match": true
+  },
+  "native_result": {
+    "state": "complete",
+    "input_tokens": 178,
+    "request_sha256": "a2824a29373126f0a51958b5a1a67dff2e5ef3f8295a8ba0ebf90874e0d7fc48",
+    "sse_records": 366,
+    "sse_verified_prefix_bytes": 116022,
+    "sse_prefix_sha256": "bf76558a884acc309711e01723d31dc5fc55ded03b99c71f47dcd4a80236036d",
+    "sse_first_seconds": 100.75,
+    "sse_last_seconds": 922.7960000000021,
+    "first_visible_seconds": 100.75,
+    "first_reasoning_seconds": null,
+    "visible_characters": 1423,
+    "reasoning_characters": 0,
+    "visible_sha256": "66cd42d7fdd19022be762c88b61ae26e8421fcf436e455ff3a4cb0c5852322b6",
+    "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "finish_markers": [
+      "stop"
+    ],
+    "tool_fragments": 0,
+    "usage": {
+      "completion_tokens": 364,
+      "prompt_tokens": 178,
+      "total_tokens": 542,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timing": {
+      "cache_n": 0,
+      "prompt_n": 178,
+      "prompt_ms": 100673.31,
+      "prompt_per_token_ms": 565.580393258427,
+      "prompt_per_second": 1.7680952379533366,
+      "predicted_n": 364,
+      "predicted_ms": 822051.553,
+      "predicted_per_token_ms": 2264.604829201102,
+      "predicted_per_second": 0.4415781451604411
+    },
+    "error": null,
+    "case_sha256": "bf79fac1707bde4f55fa654f2a0fa0720e23158cf97b9dde47d4a3f0cd80ffe4",
+    "grade": null,
+    "finish_reason": "stop",
+    "response_sha256": "03cbdcc4a30efb524aa3c82b0ac7c7c154bb1c088f456abc241262fb4ad37b06",
+    "wire": {
+      "wall_seconds": 922.8120000000054,
+      "finish_reason": "stop",
+      "first_event_seconds": 100.75,
+      "first_content_seconds": 100.75,
+      "error": null
+    }
+  },
+  "source_review": {
+    "source_sha256": "ab275aabe7f12e5f30d4d3432c5e4f39c392a7fac74c5e172d554af637849174",
+    "selection": {
+      "kind": "fence",
+      "index": 0
+    },
+    "raw_source_only_format_pass": false,
+    "raw_python_ast_parse": false,
+    "selected_python_ast_parse": true,
+    "reviewed_behavior_to_verify": [
+      "Shows OrderedDict recency updates, inclusive expiry and a sweep before eviction.",
+      "Static finding: TTL validation uses ttl <= 0, which does not reject NaN. The expiry comparison then stays false.",
+      "The frozen four invalid cases omit NaN. Measure it separately if running an edge diagnostic."
+    ],
+    "isolated_behavior_grade": null
+  },
+  "continuation": {
+    "same_task_thinking_on_dispatched": true,
+    "matching_prompt_tokens": [
+      178,
+      178
+    ],
+    "next_request_sha256": "22df71a0314bb045007240273eb3cc49b1550011917cc12cd96b94e0adadd33c",
+    "native_cohort_closed": false,
+    "grading_condition": "Wait for verified owned Job closure and an idle isolation window."
+  }
+}
