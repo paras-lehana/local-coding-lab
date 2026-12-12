@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December.** Verified the exact assignment in the thinking-on stream and scored it separately from the requested full rule. Matched the next efficient payload to the same supplied return. Verified the eight waiters and their live predecessors before sampling their private resident pages. [Reply](../reports/2026-12-12-bolt74-supplied-changed-rule-on-complete-and-efficient-handoff.json) [Windows counters](../reports/2026-12-12-bolt74-verified-waiter-private-residency.json)
+
 **12 December.** Verified all four anchor requests against the completed or timed-out 2.5 GiB receipts. Reused the pinned native launch and load margin, checked the stored render controls and rejected an oversized synthetic token count. [Matched residency plan](../reports/2026-12-12-bolt74-ws3p5-identical-prompt-followup-plan.json)
 
 **12 December.** Matched the unchanged changed-rule reply against the terminal stream and exact supplied file return. Recorded correct numeric value and failed full-rule fidelity as separate outcomes. Verified the matched thinking-on handoff. [Changed-rule evidence](../reports/2026-12-12-bolt74-supplied-changed-rule-off-complete-and-on-handoff.json)

@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "date": "2026-12-12",
+  "scope": "Eight registered Bolt research waiters while their exact predecessors were live",
+  "active_case_request_sha256": "f395a5e974cddd689a37913fb06129a018c6bce7d4a2fdcda291dd3c787818fe",
+  "method": "GetProcessMemoryInfo with PROCESS_MEMORY_COUNTERS_EX2",
+  "registered_predecessor_evidence_sha256": {
+    "initial-ledger-preview": "64b2c3ee3e1942355f044e18c43ae9718a3afacc84302d54c19f972a31d79b1d",
+    "history-ledger-extension": "9771d949df3d7547d7194bd41922319d7c1f92515b8528cf03af2285a23f5d64",
+    "compact-editor": "560df90252e64141ac7ad0097da6c9e4f20e0d8bd1a455ca90de7f124627ea6d",
+    "sqlite-isolation": "4f2feb313c910f8c8053544b91d5e7b5a969bdebbb8ba99a78f3fe94ef8c6842",
+    "python-typescript": "1cd513de5074ba52701c67d3f6e42642d1c2be96fcfccd2e4a8fd85f1390c767",
+    "file-discovery": "24d7e7efa5b50407fa945f9813cdb468884f81f5ed475396c012a2d460206a8b",
+    "larger-working-set": "029d0a1844d6f719713dda65a12c83f3ac0f6701c62cbff3b92f5a6bce5c920a",
+    "native-closeout-audit": "accec343511f968170edc8dfefda332d4b490e60f8847087fccb911ea2ef311f"
+  },
+  "samples": [
+    {
+      "host": {
+        "epoch": 1797047728.9819465,
+        "monotonic": 155606.671,
+        "available_physical_bytes": 4461428736,
+        "total_physical_bytes": 68622544896,
+        "available_commit_bytes": 24600170496
+      },
+      "waiters": {
+        "initial-ledger-preview": {
+          "working_set_bytes": 21008384,
+          "private_working_set_bytes": 9224192,
+          "private_commit_bytes": 10489856,
+          "process_cpu_seconds": 0.1875
+        },
+        "history-ledger-extension": {
+          "working_set_bytes": 21299200,
+          "private_working_set_bytes": 9506816,
+          "private_commit_bytes": 10838016,
+          "process_cpu_seconds": 0.125
+        },
+        "compact-editor": {
+          "working_set_bytes": 53985280,
+          "private_working_set_bytes": 40329216,
+          "private_commit_bytes": 42688512,
+          "process_cpu_seconds": 1.515625
+        },
+        "sqlite-isolation": {
+          "working_set_bytes": 30040064,
+          "private_working_set_bytes": 17342464,
+          "private_commit_bytes": 19841024,
+          "process_cpu_seconds": 0.40625
+        },
+        "python-typescript": {
+          "working_set_bytes": 54194176,
+          "private_working_set_bytes": 40632320,
+          "private_commit_bytes": 43167744,
+          "process_cpu_seconds": 1.53125
+        },
+        "file-discovery": {
+          "working_set_bytes": 55144448,
+          "private_working_set_bytes": 41578496,
+          "private_commit_bytes": 44470272,
+          "process_cpu_seconds": 1.578125
+        },
+        "larger-working-set": {
+          "working_set_bytes": 53882880,
+          "private_working_set_bytes": 40402944,
+          "private_commit_bytes": 42864640,
+          "process_cpu_seconds": 1.484375
+        },
+        "native-closeout-audit": {
+          "working_set_bytes": 21856256,
+          "private_working_set_bytes": 10067968,
+          "private_commit_bytes": 11419648,
+          "process_cpu_seconds": 0.140625
+        }
+      },
+      "native_working_set_bytes": 2684129280
+    },
+    {
+      "host": {
+        "epoch": 1797047731.983875,
+        "monotonic": 155609.687,
+        "available_physical_bytes": 4492247040,
+        "total_physical_bytes": 68622544896,
+        "available_commit_bytes": 24584749056
+      },
+      "waiters": {
+        "initial-ledger-preview": {
+          "working_set_bytes": 21008384,
+          "private_working_set_bytes": 9224192,
+          "private_commit_bytes": 10489856,
+          "process_cpu_seconds": 0.1875
+        },
+        "history-ledger-extension": {
+          "working_set_bytes": 21299200,
+          "private_working_set_bytes": 9506816,
+          "private_commit_bytes": 10838016,
+          "process_cpu_seconds": 0.125
+        },
+        "compact-editor": {
+          "working_set_bytes": 53985280,
+          "private_working_set_bytes": 40329216,
+          "private_commit_bytes": 42688512,
+          "process_cpu_seconds": 1.515625
+        },
+        "sqlite-isolation": {
+          "working_set_bytes": 30040064,
+          "private_working_set_bytes": 17342464,
+          "private_commit_bytes": 19841024,
+          "process_cpu_seconds": 0.40625
+        },
+        "python-typescript": {
+          "working_set_bytes": 54194176,
+          "private_working_set_bytes": 40632320,
+          "private_commit_bytes": 43167744,
+          "process_cpu_seconds": 1.53125
+        },
+        "file-discovery": {
+          "working_set_bytes": 55144448,
+          "private_working_set_bytes": 41578496,
+          "private_commit_bytes": 44470272,
+          "process_cpu_seconds": 1.578125
+        },
+        "larger-working-set": {
+          "working_set_bytes": 53882880,
+          "private_working_set_bytes": 40402944,
+          "private_commit_bytes": 42864640,
+          "process_cpu_seconds": 1.484375
+        },
+        "native-closeout-audit": {
+          "working_set_bytes": 21856256,
+          "private_working_set_bytes": 10067968,
+          "private_commit_bytes": 11419648,
+          "process_cpu_seconds": 0.140625
+        }
+      },
+      "native_working_set_bytes": 2684280832
+    },
+    {
+      "host": {
+        "epoch": 1797047734.9862213,
+        "monotonic": 155612.687,
+        "available_physical_bytes": 4526817280,
+        "total_physical_bytes": 68622544896,
+        "available_commit_bytes": 24636469248
+      },
+      "waiters": {
+        "initial-ledger-preview": {
+          "working_set_bytes": 21008384,
+          "private_working_set_bytes": 9224192,
+          "private_commit_bytes": 10489856,
+          "process_cpu_seconds": 0.1875
+        },
+        "history-ledger-extension": {
+          "working_set_bytes": 21299200,
+          "private_working_set_bytes": 9506816,
+          "private_commit_bytes": 10838016,
+          "process_cpu_seconds": 0.125
+        },
+        "compact-editor": {
+          "working_set_bytes": 53985280,
+          "private_working_set_bytes": 40329216,
+          "private_commit_bytes": 42688512,
+          "process_cpu_seconds": 1.515625
+        },
+        "sqlite-isolation": {
+          "working_set_bytes": 30040064,
+          "private_working_set_bytes": 17342464,
+          "private_commit_bytes": 19841024,
+          "process_cpu_seconds": 0.40625
+        },
+        "python-typescript": {
+          "working_set_bytes": 54194176,
+          "private_working_set_bytes": 40632320,
+          "private_commit_bytes": 43167744,
+          "process_cpu_seconds": 1.53125
+        },
+        "file-discovery": {
+          "working_set_bytes": 55144448,
+          "private_working_set_bytes": 41578496,
+          "private_commit_bytes": 44470272,
+          "process_cpu_seconds": 1.578125
+        },
+        "larger-working-set": {
+          "working_set_bytes": 53882880,
+          "private_working_set_bytes": 40402944,
+          "private_commit_bytes": 42864640,
+          "process_cpu_seconds": 1.484375
+        },
+        "native-closeout-audit": {
+          "working_set_bytes": 21856256,
+          "private_working_set_bytes": 10067968,
+          "private_commit_bytes": 11419648,
+          "process_cpu_seconds": 0.140625
+        }
+      },
+      "native_working_set_bytes": 2684178432
+    }
+  ],
+  "median_waiter_totals_bytes": {
+    "working_set_bytes": 311410688,
+    "private_working_set_bytes": 209084416,
+    "private_commit_bytes": 225779712
+  },
+  "memory_intervention": false,
+  "interpretation": "Private working set counts the private pages currently resident. Private commit is a different counter. Neither measures a host availability gain from trimming."
+}

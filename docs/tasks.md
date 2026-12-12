@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December.** Bolt 74B's thinking-on supplied-rule reply took **407.25 s** and returned the current assignment `retries = 2`. The strict and boundary-normalized full-rule checks both failed. Thinking off delivered the correct numeral in **224.00 s** at the same **353 input tokens**. Efficient mode started with the same supplied rule and **360 input tokens**. [Paired replies](../reports/2026-12-12-bolt74-supplied-changed-rule-on-complete-and-efficient-handoff.json)
+
 **12 December.** Registered the exact Bolt SQLite effort prompts and thinking-off supplied-rule prompt at a **3.5 GiB** working-set ceiling. They retain the same CPU 4K f16 launch, weights, sampling, per-request deadlines and input bytes. The existing **7.625 GiB** available-RAM and **12 GiB** available-commit checks apply after the autonomous six-file scope. The four matched native repeats are pending. [Matched residency plan](../reports/2026-12-12-bolt74-ws3p5-identical-prompt-followup-plan.json)
 
 **12 December.** Bolt 74B returned the numeral **2** in **224.00 s** from the supplied changed-rule prompt with thinking off. The retry value matches the current source. The strict and whitespace-normalized full-rule checks both failed. The first answer had **353 uncached input tokens** and **221.63 s** of prefill. Thinking on started with the same prompt and supplied tool return. [Changed-rule evidence](../reports/2026-12-12-bolt74-supplied-changed-rule-off-complete-and-on-handoff.json)

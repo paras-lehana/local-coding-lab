@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "date": "2026-12-12",
+  "profile": "Bolt 74B, CPU 4K f16, one slot, 2.5 GiB working-set ceiling",
+  "completed_modes": {
+    "off": {
+      "elapsed_seconds": 224.0,
+      "case_sha256": "8fa6144820452980e1aa5f10bdfc5be37c5d584b425aac26630284ab11c57370"
+    },
+    "on": {
+      "elapsed_seconds": 407.25,
+      "case_sha256": "223fabfbba0749714d1de855cb77c006feddbf1db917da5eccb4871678d17ce0"
+    }
+  },
+  "on_response": {
+    "request_sha256": "7fa23aed3af6c1ac16207c50045680f96a162029c7769f88f0385a357f183075",
+    "response_sha256": "ddb4c0540fc6991bf95161526de71495f5bc906993dad2b2316565c49ade3b41",
+    "visible_answer": "retries = 2",
+    "stream": {
+      "full_file_sha256": "2e5044deefaf82550c4a3048ee0568411aed5cad4ccb2845d2de2f6617fc7585",
+      "event_rows": 82,
+      "finish_markers": [
+        "stop"
+      ],
+      "first_event_seconds": 221.0,
+      "first_visible_seconds": 395.85900000002584,
+      "last_event_seconds": 407.25,
+      "visible_character_count": 11,
+      "reasoning_character_count": 275,
+      "visible_sha256": "bfd4f3ca3b5a9c2814085b76aa220cb094e7f5c7d0608b9a391f6cf5e4fb8795",
+      "complete_last_line": true
+    },
+    "wire": {
+      "wall_seconds": 407.25,
+      "finish_reason": "stop",
+      "first_event_seconds": 221.0,
+      "first_content_seconds": 395.85900000002584,
+      "error": null
+    },
+    "usage": {
+      "completion_tokens": 81,
+      "prompt_tokens": 353,
+      "total_tokens": 434,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 353,
+      "prompt_ms": 220899.532,
+      "prompt_per_token_ms": 625.7777110481586,
+      "prompt_per_second": 1.5980115340398278,
+      "predicted_n": 81,
+      "predicted_ms": 186250.714,
+      "predicted_per_token_ms": 2328.133925,
+      "predicted_per_second": 0.429528554720064
+    },
+    "requested_full_rule_sha256": "7885115675bfc66151063d35c3207d36e5ac0a59de71f9a72efa6f73c4061dd1",
+    "current_assignment_is_present": true,
+    "strict_full_rule_match": false,
+    "boundary_normalized_full_rule_match": false,
+    "modeled_live_tool_calls": 0
+  },
+  "supplied_exact_return": true,
+  "next_efficient": {
+    "request_sha256": "f395a5e974cddd689a37913fb06129a018c6bce7d4a2fdcda291dd3c787818fe",
+    "render_sha256": "1c5c63988d6636a5a69d4030c8a234129c0bdec37aceaee1e42043aaec93b818",
+    "prompt_tokens": 360,
+    "status_at_seal": "native-prefill-started",
+    "answer_grade": null
+  }
+}
