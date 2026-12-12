@@ -1,5 +1,7 @@
 # Experiment coverage index
 
+**13 December · add the seven compact native results.** The matrix now contains **1,681 attempts across 1,784 configurations**. LFM3 Q6 passed four idle/history controls. Qwen3 Q4 delivered two final answers that failed the strict rubric and one tool-text partial. [Adoption](../reports/2026-12-13-compact-native-canonical-adoption.json) · [Tables](../reports/2026-12-13-experiment-tables-compact-native-v1/index.md) · [Manifest](../reports/2026-12-13-experiment-tables-compact-native-v1/manifest.json)
+
 **12 December · adopt the five compact Qwen3 Q4 rows.** The canonical ledger contains **1,674 attempts across 1,777 configurations**. This append records three completed replies and two tool-only partial replies without final-answer grades. The new table page reuses all earlier published pages. Native checkpoint coverage remains 58. [Adoption receipt](../reports/2026-12-12-qwen3-06b-q4-compact-canonical-adoption.json) · [Tables](../reports/2026-12-12-experiment-tables-qwen3-q4-compact-v1/index.md) · [Manifest](../reports/2026-12-12-experiment-tables-qwen3-q4-compact-v1/manifest.json)
 
 **12 December · compact Qwen3 Q4 native rows ready for adoption.** The validated delta keeps three native finals and two partial tool-only responses separate. The inline grade preserves raw JSON failure and the diagnostic result from the unchanged fenced answer. Both partial responses lack a final grade. The canonical ledger stays at **1,669 attempts**. [Exact five-row preflight](../reports/2026-12-12-qwen3-06b-q4-compact-ledger-preflight.json)

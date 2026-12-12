@@ -1,0 +1,144 @@
+{
+  "scope": "Same Q4 K_M weights, 8K f16 CPU KV, 1.25 GiB resident ceiling and 30-second idle timer. Only the first message changes on the three cases with it.",
+  "changes": "Rephrase the original label-setting sentence, quote the label with backticks, and ask to keep its exact string.",
+  "old_total": 2,
+  "quoted_total": 3,
+  "cases": {
+    "establish": {
+      "initial_message_changed": true,
+      "plain": {
+        "literal": "READY",
+        "literal_pass": true,
+        "input_tokens": 35,
+        "cached_input_tokens": 0,
+        "whole_request_seconds": 0.6879999999946449,
+        "first_visible_seconds": 0.5780000000086147,
+        "decode_tokens_per_second": 16.49253300568168,
+        "request_sha256": "c41d34a287cbdd22473bc72fb3cb366fae1fc4e527aba5771ee7c7a4c857d336",
+        "response_sha256": "4cb88d4707a83aea5dcd4c2d405f9eac8efcfe3530c880c230920dcbe51223ba",
+        "sleeping_rss_mib": null,
+        "sleep_samples_sha256": null
+      },
+      "quoted": {
+        "literal": "READY",
+        "literal_pass": true,
+        "input_tokens": 43,
+        "cached_input_tokens": 0,
+        "whole_request_seconds": 0.639999999984866,
+        "first_visible_seconds": 0.48399999999674037,
+        "decode_tokens_per_second": 13.221479615783801,
+        "request_sha256": "54ce17181ea850794a8c20944113b0321484c3f39574cfbec54b27d12bc60187",
+        "response_sha256": "2590758d37d3f35fcf7351a6a98b10d8030095a4a36de385aab848dbc851b51c",
+        "sleeping_rss_mib": null,
+        "sleep_samples_sha256": null
+      },
+      "plain_render_sha256": "0e1fc456fa658bf91b84af5fc2150e53622af9b1095cec0315398cc5e0681583",
+      "quoted_render_sha256": "47e310fb1e0da89b91ea8c6b518a50d764fda4b73ac85c9b70c96693c56b159b"
+    },
+    "warm-history": {
+      "initial_message_changed": true,
+      "plain": {
+        "literal": "UNKNOWN",
+        "literal_pass": false,
+        "input_tokens": 81,
+        "cached_input_tokens": 37,
+        "whole_request_seconds": 0.875,
+        "first_visible_seconds": 0.6879999999946449,
+        "decode_tokens_per_second": 10.525761802010422,
+        "request_sha256": "7aa8293c32020f9cc07675828e3e239cca2ade81ad9badb436a2ae59533d60dd",
+        "response_sha256": "958fd70bbc9ea44412892803e20fb5f905689488f400ec5beedfc8e7adabfcf9",
+        "sleeping_rss_mib": null,
+        "sleep_samples_sha256": null
+      },
+      "quoted": {
+        "literal": "UNKNOWN",
+        "literal_pass": false,
+        "input_tokens": 89,
+        "cached_input_tokens": 45,
+        "whole_request_seconds": 0.6570000000065193,
+        "first_visible_seconds": 0.5320000000065193,
+        "decode_tokens_per_second": 16.414835728531447,
+        "request_sha256": "bf078b8d4916f2bded6af0ec236f498b2ea0764a009293e18f81a669bf6ddd21",
+        "response_sha256": "1c0fd58ef7be8ab5f7d113e2a21093e509ccde0aeb4827613cde8a6ed5c51031",
+        "sleeping_rss_mib": null,
+        "sleep_samples_sha256": null
+      },
+      "plain_render_sha256": "61d44464e61bebf911fe51d396e2a11adc85d7d716525140094894102194029c",
+      "quoted_render_sha256": "a69ef67e762a89f674263e83629b232873a3b501cc586cd3b3d5b08d57577207"
+    },
+    "wake-without-history": {
+      "initial_message_changed": false,
+      "plain": {
+        "literal": "UNKNOWN",
+        "literal_pass": true,
+        "input_tokens": 43,
+        "cached_input_tokens": 0,
+        "whole_request_seconds": 1.312000000005355,
+        "first_visible_seconds": 1.187000000005355,
+        "decode_tokens_per_second": 16.973750095477346,
+        "request_sha256": "49f548f5be12c81faf4957b9cf036405b80b5759a3aa4280d5beb92843d737a5",
+        "response_sha256": "8efe07b4c7368a49767b07019c09ab45deebb06afa9cbacf5959420e4ef3bfe6",
+        "sleeping_rss_mib": 21.0625,
+        "sleep_samples_sha256": "3171cf5273a320f2a1165ef0919e0a4b75c2f09cb0ea9e5c89d667fc17beded4"
+      },
+      "quoted": {
+        "literal": "UNKNOWN",
+        "literal_pass": true,
+        "input_tokens": 43,
+        "cached_input_tokens": 0,
+        "whole_request_seconds": 1.3429999999934807,
+        "first_visible_seconds": 1.2179999999934807,
+        "decode_tokens_per_second": 16.870661076854297,
+        "request_sha256": "8a0cc72225ae3a54e6ad94a1456e5890474de1ba64f22c73cc52f00d560c5113",
+        "response_sha256": "f201d7a78a45e73ec1cdca964f5ea2830cbd4d4c3e1c8ef884058e170d54c811",
+        "sleeping_rss_mib": 21.71484375,
+        "sleep_samples_sha256": "2d059783c17539571593b5dfdd24c909ce06afca34a7892e5724e821bd8fa009"
+      },
+      "plain_render_sha256": "87be824d7b14467aa25662bfc61fdf0c1ede6383de8cb570ec149ab7c1e5ff7e",
+      "quoted_render_sha256": "87be824d7b14467aa25662bfc61fdf0c1ede6383de8cb570ec149ab7c1e5ff7e"
+    },
+    "wake-with-history": {
+      "initial_message_changed": true,
+      "plain": {
+        "literal": "UNKNOWN",
+        "literal_pass": false,
+        "input_tokens": 81,
+        "cached_input_tokens": 0,
+        "whole_request_seconds": 1.797000000020489,
+        "first_visible_seconds": 1.6560000000172295,
+        "decode_tokens_per_second": 14.327058081893464,
+        "request_sha256": "804018968ab15cb6400334aabe88bf15102586629f73db44e4b8de62301dce5f",
+        "response_sha256": "d1b944d0168c3b53a657e7ddbf00b645e9c0eb5d38b1042e589f5486e74879a6",
+        "sleeping_rss_mib": 21.69921875,
+        "sleep_samples_sha256": "de8bed49e6716b965e1ad4ddca2b3d7fd0fd6a1038d9d25e2594b5790ba487b4"
+      },
+      "quoted": {
+        "literal": "linen-mango-cedar",
+        "literal_pass": true,
+        "input_tokens": 89,
+        "cached_input_tokens": 0,
+        "whole_request_seconds": 1.7190000000118744,
+        "first_visible_seconds": 1.3440000000118744,
+        "decode_tokens_per_second": 18.746351156649865,
+        "request_sha256": "80e9c0156bdb2505966c492f900174b27431ed731189d52fdfdc2c6ba96eb8f2",
+        "response_sha256": "47b936673e977c9678fe8be9b3d1804a8807953dbbab3f2a45425851bbff7c79",
+        "sleeping_rss_mib": 22.23046875,
+        "sleep_samples_sha256": "d7cb6e646f1a20655d44e183871087eb103a3e85ef3468914197cff56bbc2579"
+      },
+      "plain_render_sha256": "61d44464e61bebf911fe51d396e2a11adc85d7d716525140094894102194029c",
+      "quoted_render_sha256": "a69ef67e762a89f674263e83629b232873a3b501cc586cd3b3d5b08d57577207"
+    }
+  },
+  "quoted_native_memory": {
+    "minimum_available_ram_gib": 4.149932861328125,
+    "sampled_peak_rss_gib": 1.2302589416503906
+  },
+  "provenance": {
+    "quoted_fixture_sha256": "71ec3c560eb395d69e0a2e497a72d5b19023f39b6e6ed9c81f9ebfdfd8cdfe6b",
+    "plain_report_sha256": "bd9bada13f84bd6ada4534ea588967a39ea4200115aae067e2b772892d53d057",
+    "quoted_native_result_sha256": "0a2df75eb168653e8209b95becefa62b4298f99e0c903d867a48476b7aed1baa",
+    "quoted_native_job_sha256": "8a68b00c477aa61fc108af3488a4f310dc90f397e58c3092bc950bdd85da228a",
+    "unchanged_command_sha256": "3bed58af60e2ffad1fcd3f0b2fbb14f7442a34b2c2b95914d126f601b05f4e07",
+    "windows_event_record_sha256": "933f94cdb1130893de5e783ac0a61089983955cfa32a8decc9cc46ea7a31abf5"
+  }
+}
