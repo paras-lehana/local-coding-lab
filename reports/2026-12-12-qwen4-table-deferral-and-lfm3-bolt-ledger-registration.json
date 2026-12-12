@@ -1,0 +1,70 @@
+{
+  "schema": "local-coding-lab-qwen4-table-deferral-and-lfm3-bolt-matrix-registration-v1",
+  "recorded_at": "2026-12-12T16:10:18+05:30",
+  "qwen4_compiled_table": {
+    "outcome": "capacity-deferred",
+    "samples": 46,
+    "peak_available_ram_gib": 5.294464111328125,
+    "required_available_ram_gib": 7,
+    "new_native_requests": 0,
+    "admission_sha256": "ba9d88c5750f3f60a56fb60df324a457e1661ab1dddc5f8e229594376f76b566",
+    "receipt_sha256": "9f0f95026ab5a6a9bcaed75b186f06cf1d8ffa8a42a4d149cf0a69c265f7058e"
+  },
+  "live_continue_observer": {
+    "controller_pid": 75244,
+    "verified_live": true,
+    "registration_sha256": "fb4d07d9424d8cf7b8fda49dc6fbbe911f5a299994c7165137d179543eb1564d"
+  },
+  "ledger_publication": {
+    "canonical_before": "3377e319fe354e4c21f9516e91fdb91af5f23af9628a526b2d22ecbc7eaf3528",
+    "operator_sha256": "3c019af0921e3842430894be3588467dd867c58e1e92f8c9c6f4d15b680ee463",
+    "following_editor_waiting_sha256": "fb4d07d9424d8cf7b8fda49dc6fbbe911f5a299994c7165137d179543eb1564d",
+    "new_attempts": [
+      {
+        "id": "lfm3-1.7b-q4-k-m.cpu8k-f16-ws1-thinking-off-sql-islands-query-envelope-matched-dec12.r2",
+        "outcome": "completed",
+        "integrity_sha256": "c54e808b52489b53d025b2f226852d7d76c615b9d04d122aa5784ef1432f83e7"
+      },
+      {
+        "id": "lfm3-1.7b-q6-k.cpu8k-f16-ws1-thinking-off-sql-islands-query-envelope-matched-dec12.r2",
+        "outcome": "completed",
+        "integrity_sha256": "c546468611938e09c6e23aeaddfda9724056a19d16b12a92ee7aafeba6c3acdc"
+      },
+      {
+        "id": "lfm3-1.7b-qad-q4-0.cpu8k-f16-ws1-thinking-off-sql-islands-query-envelope-matched-dec12.r2",
+        "outcome": "completed",
+        "integrity_sha256": "33ed78e892c1b9171614aaf05835fec74871946ae45b660251329bb7f7e9398f"
+      },
+      {
+        "id": "nemotron-bolt-e4b-q4-k-m.cpu8k-f16-ws2-thinking-off-ttl_lru-dec12.r1",
+        "outcome": "completed",
+        "integrity_sha256": "c0c74d6c6af9fdd9979c1382162cfdc696e2c2201983392019f5326b2627739f"
+      },
+      {
+        "id": "nemotron-bolt-e4b-q4-k-m.cpu8k-f16-ws2-thinking-off-multi_file-dec12.r1",
+        "outcome": "completed",
+        "integrity_sha256": "091badcf0188f7a6104f7c881f2d13155e6c32e4cd8474bde698cf051118a847"
+      },
+      {
+        "id": "nemotron-bolt-e4b-q4-k-m.cpu8k-f16-ws2-thinking-off-multi_file-dec12.r2",
+        "outcome": "completed",
+        "integrity_sha256": "83ea688b7aadfde96cf4428da0c255ddf5e1dc76b95aa01f3d30c64fdf9be74e"
+      },
+      {
+        "id": "nemotron-bolt-e4b-q4-k-m.cpu8k-f16-ws2-thinking-off-sql_islands-dec12.r1",
+        "outcome": "completed",
+        "integrity_sha256": "5ca57f908cb3400b4125ac7d6f143b8956e89784a7e659d5e05f9008d4676acb"
+      },
+      {
+        "id": "nemotron-bolt-e4b-q4-k-m.cpu8k-f16-ws2-thinking-off-sql_islands-dec12.r2",
+        "outcome": "completed",
+        "integrity_sha256": "10de0fd1e7d11e921f951027d9e7fd29a313b970943b8920e2fc963cb6a204f7"
+      }
+    ],
+    "required_ram_bytes": 5368709120,
+    "required_disk_bytes": 13555990528,
+    "registration_sha256": "cc9e5f93b66df457de8a4d30c6db1b28ce895169eb6bb84eac70c5c0503378f6",
+    "confirmed_worker_pid": 13164,
+    "canonical_not_yet_adopted": true
+  }
+}
