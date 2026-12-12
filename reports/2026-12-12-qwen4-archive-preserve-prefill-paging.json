@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-12",
+  "scope": "Qwen4 8K CPU q8_0 saved-history replay, preserve arm prefill",
+  "working_set_cap_gib": 1.25,
+  "actual_preserve_input_tokens": 2872,
+  "request_sha256": "d2d006d5b389b6fa03b03f9e072767d33bf327a4690f8bf0dfbb35ff8e09ab8f",
+  "sampling_receipt_sha256": "050fd76f205f1b49cfb8f91b6883c116bcfbd838167883a60891e3fc5505d969",
+  "registered_source_plan_sha256": "edcb50d97adce2c86d6e68e1f8557c5eae0931c3c12818446a4c205eaa8a8050",
+  "cpu_buffer_allocations_mib": {
+    "attention_kv": 85.0,
+    "sparse_index": 21.25,
+    "recurrent_state": 63.09
+  },
+  "windows": [
+    {
+      "target_tokens": 1600,
+      "outcome": "sampled",
+      "samples": [
+        {
+          "prompt_tokens": 1600,
+          "native_prompt_seconds": 495.22,
+          "interval_seconds": 3.3357189,
+          "working_set_bytes": 1342013440,
+          "private_resident_bytes": 53346304,
+          "private_commit_bytes": 1023635456,
+          "windows_available_bytes": 6275952640,
+          "windows_standby_bytes": 6226776064,
+          "process_faults_per_second": 162208,
+          "process_accounted_read_bytes_per_second": 0,
+          "windows_page_reads_per_second": 9765,
+          "windows_pages_input_per_second": 120876,
+          "volume_read_bytes_per_second": 491956350
+        },
+        {
+          "prompt_tokens": 1632,
+          "native_prompt_seconds": 505.76,
+          "interval_seconds": 3.3566099,
+          "working_set_bytes": 1342181376,
+          "private_resident_bytes": 15872000,
+          "private_commit_bytes": 1023635456,
+          "windows_available_bytes": 6232956928,
+          "windows_standby_bytes": 6210433024,
+          "process_faults_per_second": 208528,
+          "process_accounted_read_bytes_per_second": 0,
+          "windows_page_reads_per_second": 9271,
+          "windows_pages_input_per_second": 134580,
+          "volume_read_bytes_per_second": 449896060
+        },
+        {
+          "prompt_tokens": 1632,
+          "native_prompt_seconds": 505.76,
+          "interval_seconds": 3.3057519,
+          "working_set_bytes": 1342124032,
+          "private_resident_bytes": 43769856,
+          "private_commit_bytes": 1023635456,
+          "windows_available_bytes": 6251094016,
+          "windows_standby_bytes": 6230679552,
+          "process_faults_per_second": 183543,
+          "process_accounted_read_bytes_per_second": 0,
+          "windows_page_reads_per_second": 10855,
+          "windows_pages_input_per_second": 123970,
+          "volume_read_bytes_per_second": 503601718
+        },
+        {
+          "prompt_tokens": 1632,
+          "native_prompt_seconds": 505.76,
+          "interval_seconds": 3.3293416,
+          "working_set_bytes": 1342193664,
+          "private_resident_bytes": 64471040,
+          "private_commit_bytes": 1023635456,
+          "windows_available_bytes": 6267224064,
+          "windows_standby_bytes": 6245310464,
+          "process_faults_per_second": 145317,
+          "process_accounted_read_bytes_per_second": 0,
+          "windows_page_reads_per_second": 10912,
+          "windows_pages_input_per_second": 135983,
+          "volume_read_bytes_per_second": 556344339
+        }
+      ]
+    },
+    {
+      "target_tokens": 2048,
+      "outcome": "sampled",
+      "samples": [
+        {
+          "prompt_tokens": 2080,
+          "native_prompt_seconds": 618.07,
+          "interval_seconds": 3.3072448,
+          "working_set_bytes": 1342144512,
+          "private_resident_bytes": 36294656,
+          "private_commit_bytes": 1023664128,
+          "windows_available_bytes": 6001467392,
+          "windows_standby_bytes": 5986369536,
+          "process_faults_per_second": 279592,
+          "process_accounted_read_bytes_per_second": 0,
+          "windows_page_reads_per_second": 8310,
+          "windows_pages_input_per_second": 86253,
+          "volume_read_bytes_per_second": 336586210
+        },
+        {
+          "prompt_tokens": 2080,
+          "native_prompt_seconds": 618.07,
+          "interval_seconds": 3.3380732,
+          "working_set_bytes": 1342078976,
+          "private_resident_bytes": 32313344,
+          "private_commit_bytes": 1023664128,
+          "windows_available_bytes": 6019399680,
+          "windows_standby_bytes": 6001324032,
+          "process_faults_per_second": 184910,
+          "process_accounted_read_bytes_per_second": 0,
+          "windows_page_reads_per_second": 10599,
+          "windows_pages_input_per_second": 119355,
+          "volume_read_bytes_per_second": 482460917
+        },
+        {
+          "prompt_tokens": 2080,
+          "native_prompt_seconds": 618.07,
+          "interval_seconds": 3.3208958,
+          "working_set_bytes": 1341976576,
+          "private_resident_bytes": 61804544,
+          "private_commit_bytes": 1023664128,
+          "windows_available_bytes": 6071226368,
+          "windows_standby_bytes": 6050365440,
+          "process_faults_per_second": 159113,
+          "process_accounted_read_bytes_per_second": 0,
+          "windows_page_reads_per_second": 11197,
+          "windows_pages_input_per_second": 127980,
+          "volume_read_bytes_per_second": 519961950
+        },
+        {
+          "prompt_tokens": 2112,
+          "native_prompt_seconds": 628.38,
+          "interval_seconds": 3.3500839,
+          "working_set_bytes": 1341857792,
+          "private_resident_bytes": 36458496,
+          "private_commit_bytes": 1023664128,
+          "windows_available_bytes": 6089687040,
+          "windows_standby_bytes": 6048501760,
+          "process_faults_per_second": 181176,
+          "process_accounted_read_bytes_per_second": 0,
+          "windows_page_reads_per_second": 10659,
+          "windows_pages_input_per_second": 125211,
+          "volume_read_bytes_per_second": 506663733
+        }
+      ]
+    }
+  ],
+  "window_medians": [
+    {
+      "target_prompt_tokens": 1600,
+      "observed_prompt_tokens": [
+        1600,
+        1632,
+        1632,
+        1632
+      ],
+      "process_resident_mib": 1279.9765625,
+      "process_private_resident_mib": 46.30859375,
+      "process_private_commit_mib": 976.21484375,
+      "available_host_ram_gib": 5.829296112060547,
+      "volume_e_read_mib_per_second": 474.7190799713135,
+      "host_page_reads_per_second": 10310.0
+    },
+    {
+      "target_prompt_tokens": 2048,
+      "observed_prompt_tokens": [
+        2080,
+        2080,
+        2080,
+        2112
+      ],
+      "process_resident_mib": 1279.857421875,
+      "process_private_resident_mib": 34.69140625,
+      "process_private_commit_mib": 976.2421875,
+      "available_host_ram_gib": 5.630136489868164,
+      "volume_e_read_mib_per_second": 471.65138721466064,
+      "host_page_reads_per_second": 10629.0
+    }
+  ],
+  "paired_drop_arm_completed_at_observation": false,
+  "preserve_result_at_observation": null,
+  "limits": "Volume and Windows page counters are host-wide. Whole-process resident and private memory counters do not identify physical pages in individual KV arenas."
+}

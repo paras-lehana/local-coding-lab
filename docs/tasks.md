@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December ? capture two live Qwen4 prefill windows and queue the next idle ledger export.** The preserve request remained active while Qwen4 passed roughly **1,600 and 2,100** prompt tokens. Both windows held the same **1.25 GiB** cap. A read-only observer waits for equivalent positions in the drop arm. Six verified Bolt and GPT-OSS records passed ledger assembly and are registered to export after the repaired Bolt scope closes. [Prefill evidence](../reports/2026-12-12-qwen4-archive-preserve-prefill-paging.json)
+
 **12 December ? run the compact Qwen4 replay and repair Bolt's launcher.** The **1.25 GiB** 8K Qwen4 profile passed fresh admission. Actual native rendering used **2,872** tokens when retaining old reasoning and **2,260** when dropping it. The first request is live. Bolt's earlier launcher rejected the job duration before local inference. A validated **10,000 s** helper preserves all seven **1,200 s** cases and the new observer waits behind Qwen4. [Qwen4 live receipt](../reports/2026-12-12-qwen4-saved-history-1p25-first-request-live.json) ? [Bolt repair](../reports/2026-12-12-bolt74-4k-seven-case-job-deadline-repaired.json)
 
 **12 December ? Qwen4 32K deferred and Bolt passed its next gate.** Seven samples reached **7.50 GiB** against the **10 GiB** reservation for the matched **4 GiB** resident test. The native 32K scope never opened. Bolt's smaller CPU scope passed fresh RAM admission. [Exact disposition](../reports/2026-12-12-qwen4-32k-occupied-ram-deferred.json)

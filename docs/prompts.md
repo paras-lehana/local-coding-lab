@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December ? observe Qwen4 memory during active prefill.** Attached the sampler only to the verified native listener, linked both Windows windows to the same request digest, and retained the allocated cache and host I/O counters. Verified the six-row ledger delta without publishing during inference. [Observed windows](../reports/2026-12-12-qwen4-archive-preserve-prefill-paging.json)
+
 **12 December ? correct the Bolt helper and verify Qwen4's lower-resident dispatch.** Preserved Bolt's prelaunch error, validated both an accepted and rejected extended-window boundary, and registered the repaired successor. Verified the Qwen4 process, working-set cap and exact 2,872-token request. Its archived reasoning alone accounted for the 612-token render delta. [Live replay](../reports/2026-12-12-qwen4-saved-history-1p25-first-request-live.json) ? [Validated duration](../reports/2026-12-12-bolt74-4k-seven-case-job-deadline-repaired.json)
 
 **12 December ? record the 32K occupied-source deferral and next handoff.** Verified seven admission samples, the absent native scope and the following Bolt observer's qualified reading. The **24,570-token** Qwen4 trial still needs inference. [Measured admission](../reports/2026-12-12-qwen4-32k-occupied-ram-deferred.json)
