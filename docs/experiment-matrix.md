@@ -1,5 +1,7 @@
 # Experiment coverage index
 
+**12 December · adopt eight matched Bolt checkpoint turns.** All **1,642** earlier attempts are preserved. The eight new rows record the 5,687-token replay and both omission controls with their native grades. [Tables](../reports/2026-12-12-experiment-tables-bolt-checkpoints-v1/index.md) · [Manifest](../reports/2026-12-12-experiment-tables-bolt-checkpoints-v1/manifest.json) · [Adoption](../reports/2026-12-12-bolt-checkpoints-canonical-adoption.json)
+
 **12 December · adopt the guided GPT and Bolt context rows.** The ledger now has **1,642 attempts**. The update preserves all earlier attempts and adds five GPT file workflows and four Bolt context replies. [Tables](../reports/2026-12-12-experiment-tables-gpt-bolt-nine-v1/index.md) · [Manifest](../reports/2026-12-12-experiment-tables-gpt-bolt-nine-v1/manifest.json)
 
 **12 December · verify nine exact rows for the next append.** The compact delta keeps the five GPT-OSS attempts and adds all four completed Bolt context turns. The first full suite found one missing navigation link to the current Dhir manifest. The link has been added. The corrected idle exporter adds the new manifest link and reruns validation. [Verified compact rows](../reports/2026-12-12-gpt-five-and-bolt-four-compact-ledger-rows.json) · [Recovery](../reports/2026-12-12-bolt-long-live-and-recovery-registrations.json)

@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-12",
+  "arm_admission": {
+    "b16-u16": {
+      "admitted": false,
+      "peak_ram_gib": 6.158229827880859,
+      "sample_count": 16,
+      "sha256": "6477c09b7127f88551f3a16c3870e7c5948aae84968ac08b64980be5f4f489ce"
+    },
+    "b64-u16": {
+      "admitted": true,
+      "peak_ram_gib": 6.478691101074219,
+      "sample_count": 14,
+      "sha256": "f067af725dd981e4f32c865b871f3af0507a7f91e827fb2e0e96ec150d8f181c"
+    },
+    "b64-u64": {
+      "admitted": true,
+      "peak_ram_gib": 6.426628112792969,
+      "sample_count": 2,
+      "sha256": "cf8bf3f8605db9e42c2ae459b702d98f29a5db8c63537ef7ad6c764a50f92f73"
+    }
+  },
+  "fixed_input": 5687,
+  "working_set_ceiling_gib": 2,
+  "profiles": {
+    "archived_16_16": {
+      "native_job_sha256": "c80bb3726aec1f8eefa2f42faf8be73f5c09d0b2da98b9561cd9aaf5790affed",
+      "native_result_sha256": "808fabe5d301f47ef3b8cabe0fb91b9f62551b3d886ec93d398e5571789105bc",
+      "render_sha256": "7ae0966ab9270825abfe72741dadcc2c30a16a8b88513fdcc46527562216ed16",
+      "source_fixture_tokens": 5687,
+      "grade": {
+        "strict_json": true,
+        "strict_schema": true,
+        "facts7": 7,
+        "facts_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "source_mappings6": 6,
+        "source_mappings_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true
+        },
+        "middle_refresh": null
+      },
+      "observed_completion": "complete",
+      "finish_reason": "stop",
+      "wire": {
+        "wall_seconds": 313.9220000000205,
+        "finish_reason": "stop",
+        "first_event_seconds": 111.84400000001187,
+        "first_content_seconds": 111.84400000001187,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 5687,
+        "prompt_ms": 111752.252,
+        "prompt_per_token_ms": 19.65047511869175,
+        "prompt_per_second": 50.88935478454609,
+        "predicted_n": 157,
+        "predicted_ms": 202069.759,
+        "predicted_per_token_ms": 1295.318967948718,
+        "predicted_per_second": 0.7720106203521528
+      },
+      "same_reviewed_event_inventory": true,
+      "visible_sha256": "3fd07425b99fb624b9ac7ca6fe030dc92ad6789cc51299c030a2cfeec4716fff"
+    },
+    "b64-u16": {
+      "native_job_sha256": "69d342623d91fc0ffe20cc732ab956fc22ce0ec7523c147b1d3dfccfac6406da",
+      "native_result_sha256": "d773384769dbdf09f8fdde18b4c09542047369c94b627c1c28c30b9cbf0df596",
+      "render_sha256": "7ae0966ab9270825abfe72741dadcc2c30a16a8b88513fdcc46527562216ed16",
+      "source_fixture_tokens": 5687,
+      "grade": {
+        "strict_json": true,
+        "strict_schema": true,
+        "facts7": 7,
+        "facts_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "source_mappings6": 6,
+        "source_mappings_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true
+        },
+        "middle_refresh": null
+      },
+      "observed_completion": "complete",
+      "finish_reason": "stop",
+      "wire": {
+        "wall_seconds": 319.56200000000536,
+        "finish_reason": "stop",
+        "first_event_seconds": 114.17200000002049,
+        "first_content_seconds": 114.17200000002049,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 5687,
+        "prompt_ms": 114082.585,
+        "prompt_per_token_ms": 20.060240021100757,
+        "prompt_per_second": 49.8498521926024,
+        "predicted_n": 157,
+        "predicted_ms": 205401.051,
+        "predicted_per_token_ms": 1316.6734038461539,
+        "predicted_per_second": 0.7594897846944317
+      },
+      "same_reviewed_event_inventory": true,
+      "visible_sha256": "3fd07425b99fb624b9ac7ca6fe030dc92ad6789cc51299c030a2cfeec4716fff",
+      "byte_matches_archived_baseline": true
+    },
+    "b64-u64": {
+      "native_job_sha256": "582e8ed68933f7e6c516c6816e24e13e4b278b1ff73a299e4a2fb19977f99306",
+      "native_result_sha256": "cb1f73842d9f2a5b6fcd34a89c3cfd8afd698b4ab6a1a04d9f7b14649c25ef45",
+      "render_sha256": "7ae0966ab9270825abfe72741dadcc2c30a16a8b88513fdcc46527562216ed16",
+      "source_fixture_tokens": 5687,
+      "grade": {
+        "strict_json": true,
+        "strict_schema": true,
+        "facts7": 7,
+        "facts_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "source_mappings6": 6,
+        "source_mappings_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true
+        },
+        "middle_refresh": null
+      },
+      "observed_completion": "complete",
+      "finish_reason": "stop",
+      "wire": {
+        "wall_seconds": 278.60899999999674,
+        "finish_reason": "stop",
+        "first_event_seconds": 79.67199999999139,
+        "first_content_seconds": 79.67199999999139,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 5687,
+        "prompt_ms": 79592.591,
+        "prompt_per_token_ms": 13.995532090733251,
+        "prompt_per_second": 71.45137416119547,
+        "predicted_n": 157,
+        "predicted_ms": 198932.888,
+        "predicted_per_token_ms": 1275.2108205128206,
+        "predicted_per_second": 0.7841840611090912
+      },
+      "same_reviewed_event_inventory": true,
+      "visible_sha256": "3fd07425b99fb624b9ac7ca6fe030dc92ad6789cc51299c030a2cfeec4716fff",
+      "byte_matches_archived_baseline": true
+    }
+  },
+  "ordered_native_diffs": [
+    [
+      [
+        "--batch-size",
+        "16",
+        "64"
+      ]
+    ],
+    [
+      [
+        "--ubatch-size",
+        "16",
+        "64"
+      ]
+    ]
+  ],
+  "passive_ram_exit": {
+    "receipt_sha256": "3ece2df5c08e32e76201b1b045a5af99da5ba2aafa7ba8d9670f80c422453256",
+    "old": {
+      "unix_seconds": 1797084856.2799625,
+      "available_ram_bytes": 4642234368,
+      "owned_working_set_bytes": 2147414016
+    },
+    "new": {
+      "unix_seconds": 1797084856.6776798,
+      "available_ram_bytes": 6976319488
+    },
+    "change_ram_bytes": 2334085120,
+    "sample_interval_seconds": 0.3977172374725342,
+    "intervention": false
+  },
+  "screen_result_sha256": "47395ba0e7c1441eb8f21d37d193736aba91d24227a1d1be6280a6e79d0a62da",
+  "limit": "The concurrent 16/16 baseline deferred. Environment and memory residency across launches were uncontrolled."
+}

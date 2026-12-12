@@ -1,5 +1,7 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**12 December · logical and physical batch screen.** On the fixed 5,687-token cold prompt, `64/16` delivered the same answer as the archived `16/16` baseline with similar timings. Changing only the physical microbatch to 64 reduced native prefill from **114.08 to 79.59 s**. Each admitted profile has one observation. Both reproduced all seven facts and six citations. [Exact timings and memory witness](../../../reports/2026-12-12-bolt-e4b-batch-screen-verified.json)
+
 ## Checklist
 
 | Area | Status | Evidence and next check |

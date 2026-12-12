@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · continue the full settings and model checklist.** Completed both admitted Bolt batch arms, checked every visible answer byte against the archived baseline, and observed resident memory release after the owned process closed. Verified the next editor disposition. Registered unchanged Sarvam and a fresh Bolt baseline in sequence. [Measured batch screen](../reports/2026-12-12-bolt-e4b-batch-screen-verified.json) · [Editor disposition](../reports/2026-12-12-qwen4-after-bolt-batch-screen-deferral-verified.json)
+
 **12 December · recheck the article decisions and continue the queue.** Reread the benchmark approach, campaign logs and supplied claims. Closed the Bolt source/checkpoint comparison and reconciled the latest nine-row adoption. Kept the ranking separated by actual file use, saved edits, coding behavior and occupied context, with further tests ordered in the living plan. [Article decisions](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md) · [Native paired evidence](../reports/2026-12-12-bolt-e4b-5687-checkpoint-pair-complete.json)
 
 **12 December · advance the exact checkpoint comparison.** Verified all four original finals and the passive RAM recovery before the next independent load. The longer four-checkpoint outcome remains open. [Full cohort and RAM witness](../reports/2026-12-12-bolt-e4b-5687-zero-checkpoint-closed-and-passive-release.json)
