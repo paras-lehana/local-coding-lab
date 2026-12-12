@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-12",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "context_slot_tokens": 32768,
+  "profile": {
+    "command_sha256": "4ba09e48a94afc168608ab507a9a9c2becb82503ae44051d29c92eb405bbdc09",
+    "runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+    "job_helper_sha256": "f3894027853aebeff05f239f474f77e5de3a32a2717a6240ffc8e57ba202658d",
+    "owned_job_deadline_seconds": 10000,
+    "working_set_gib": 4.0,
+    "admission_and_stop": {
+      "load_min_ram_free_gib": 10.0,
+      "load_min_commit_available_gib": 12.0,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3.0,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    }
+  },
+  "previous_native_16k_sha256": "95ccab728b111c5246de9bce81f12728f1ec0b788c7ee7072c6c2143f35472bf",
+  "previous_command_sha256": "018d078dc590e5020032d8e13e6a860202b0b34236dd2ebca8d29144fa7afb40",
+  "operator_sha256": "d4fa26f037c405bda54d8b95e438c5c306bb2fad9b49f7f6bfefb521e30e0816",
+  "vocabulary_calibration_sha256": "11d5f76f551ad45f74c421aee1a42da97ac6a65c20df86ff83fd3a655796b3bf",
+  "rubric_sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8",
+  "cpu_q8_allocation_estimate_mib": {
+    "attention_kv_mib": 340.0,
+    "sparse_index_k_mib": 85.0,
+    "recurrent_state_mib": 63.09
+  },
+  "estimate_scope": "Linear projection of measured attention and sparse-index buffers. Excludes weights, workspace and physical page residency.",
+  "offline_vocabulary_recheck": {
+    "tokenizer_sha256": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+    "verified_local_dependency_files": 7,
+    "verified_counts": {
+      "cold": 24570,
+      "repeat": 24570,
+      "middle-edit": 24570,
+      "omitted-history": 67
+    },
+    "token_id_vector_sha256": {
+      "cold": "78af3902528cd342d7bf4b4d61262c1ad343f1ebedcac88b7313eb2182cb770b",
+      "repeat": "78af3902528cd342d7bf4b4d61262c1ad343f1ebedcac88b7313eb2182cb770b",
+      "middle-edit": "36efab211bbcd4bfc898d8a30fd571ec968acba7feacf6f457c48e16988196ae",
+      "omitted-history": "8f2879fd3d039b32fe281cac6c60d54d0da6af351537f1c43f1f07e821ff3336"
+    },
+    "middle_edit_tokens_unchanged_prefix": 12194,
+    "middle_edit_tokens_unchanged_suffix": 12372,
+    "matched_original_renderer_sha256": {
+      "cold": "49c5f76c5258529cf29f5fbb0e6353b457d5e9863907672485314c902bacbf24",
+      "repeat": "49c5f76c5258529cf29f5fbb0e6353b457d5e9863907672485314c902bacbf24",
+      "middle-edit": "d4669f53a9245e5a58baf5414b49462f2f7a962b32635a3c3768f6d67c31a4fa",
+      "omitted-history": "cacefb87390ed815f32000b691c1a036ce70e06b8407d402c2649da22a01e99c"
+    },
+    "vocabulary_only": true,
+    "mocked_live_verification_rejected_altered_render_and_count": true
+  },
+  "offline_vocabulary_recheck_sha256": "cab3692eed4fb972b48c46ed05dcccc7dd5cc9016cfd1cf106bc4e949fa1b651",
+  "source_prefix_tokens": {
+    "beginning": 1224,
+    "middle": 12163,
+    "end": 23108
+  },
+  "ordinary_comparison_seconds": 1200,
+  "cases": {
+    "cold": {
+      "input_tokens": 24570,
+      "source_bytes": 155672,
+      "source_text_sha256": "98219144f9fe2c890dd5de85c5dd7e64e6edb33d0f5ee137206b74a1088d9ad4",
+      "render_sha256": "49c5f76c5258529cf29f5fbb0e6353b457d5e9863907672485314c902bacbf24",
+      "unallocated_prompt_room_tokens": 7046,
+      "exceeds_general_runner_tokenizer_list_bound": false,
+      "cache_prompt": false,
+      "case_deadline_seconds": 2900,
+      "payload_sha256": "ca704151782958004a7bc8862a7c4bb713664ed10fdc005cd93ee9f50fff1ed1"
+    },
+    "repeat": {
+      "input_tokens": 24570,
+      "source_bytes": 155672,
+      "source_text_sha256": "98219144f9fe2c890dd5de85c5dd7e64e6edb33d0f5ee137206b74a1088d9ad4",
+      "render_sha256": "49c5f76c5258529cf29f5fbb0e6353b457d5e9863907672485314c902bacbf24",
+      "unallocated_prompt_room_tokens": 7046,
+      "exceeds_general_runner_tokenizer_list_bound": false,
+      "cache_prompt": true,
+      "case_deadline_seconds": 2900,
+      "payload_sha256": "30c4c30ad8fe381a1aaafe13d90c07c56b08590b3f9b88777a8bf38bf0ecf40a"
+    },
+    "middle-edit": {
+      "input_tokens": 24570,
+      "source_bytes": 155673,
+      "source_text_sha256": "86092b7da40781f0d32418ca6f2a0184a930e754c4018c0f5e68eb03399fc2c8",
+      "render_sha256": "d4669f53a9245e5a58baf5414b49462f2f7a962b32635a3c3768f6d67c31a4fa",
+      "unallocated_prompt_room_tokens": 7046,
+      "exceeds_general_runner_tokenizer_list_bound": false,
+      "cache_prompt": true,
+      "case_deadline_seconds": 2900,
+      "payload_sha256": "30880d664709acd80524fcc76a1dfd77be2b0bd50a9e4b2c33c22e1ac427eb58"
+    },
+    "omitted-history": {
+      "input_tokens": 67,
+      "source_bytes": 247,
+      "source_text_sha256": "37c2c71b1d7c6b4c60bee8c380252a980dc56d4383f7f926c2b3a4488da5f156",
+      "render_sha256": "cacefb87390ed815f32000b691c1a036ce70e06b8407d402c2649da22a01e99c",
+      "unallocated_prompt_room_tokens": 31549,
+      "exceeds_general_runner_tokenizer_list_bound": false,
+      "cache_prompt": false,
+      "case_deadline_seconds": 300,
+      "payload_sha256": "d2efa2afd2e5b8b851e5a6a91d3b392113d161e3b72cbafec8accd113f849425"
+    }
+  },
+  "serial_predecessor": "GPT-OSS high/512 frozen SQLite retry",
+  "actual_model_requests_at_preflight": 0,
+  "scope": "Supplied source and changed-fact replay through the native API. The real editor and tool discovery have separate runs."
+}

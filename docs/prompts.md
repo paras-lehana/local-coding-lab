@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December ? extend Qwen4's real occupied-context ladder.** Verified the previous 16K Job closure and CPU command, reopened the frozen 32K packet, and re-tokenized all four requests with the verified vocabulary-only runtime. The runner rejected an altered render, an altered token count and a substituted token at the same count in offline checks. Registered the native test behind GPT-OSS high/512. [32K registration](../reports/2026-12-12-qwen4-q4-cpu32k-actual-source-replay-preflight.json)
+
 **12 December ? prepare the matched GPT-OSS high-effort budget retry during the Bolt transfer.** Verified the uncapped request, its owned closure and the local source path for the budget. Tested with offline fixtures that a changed render and an active editor state prevent dispatch. Registered the exact capped replay after the owned editor. [Preflight](../reports/2026-12-12-gpt-oss20b-high512-sql-preflight.json)
 
 **12 December ? recover the serial queue after the Bolt receipt error.** Preserved the old error and dependent dispositions, corrected the missing input to the rotation guard, and validated the six new registrations. Verified both restore receipts, contiguous Bolt ranges, and the existing RAM and storage limits. [Recovered queue and transfer proof](../reports/2026-12-12-bolt74-rotation-recovered-and-transfer-start.json)
