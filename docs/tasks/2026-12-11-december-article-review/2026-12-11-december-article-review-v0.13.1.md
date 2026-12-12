@@ -85,6 +85,13 @@ reports**. **Zero expanded checklists are complete.**
 
 ### What changed in the live queue
 
+**Source receipt checks before native grading.** The collector now records
+exact local reads, matching tool results in requests with a server response,
+and follow-ups with finish markers. Reverified the two completed known-path
+archives and the original Qwen4 and Dory deadline cases. The matched Qwen4 and
+Bonsai root-only arms still require fresh GPU admission for the archived
+placements. [Collector checks and exact archived returns](../../../reports/2026-12-13-file-probe-followup-delivery-controls.json)
+
 **The root-only follow-up uses the standard file-probe worker.** Verified the
 opening request for both models with and without the path list over loopback.
 Each of the four scripted runs forwarded six exact file returns and completed

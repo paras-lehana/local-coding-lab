@@ -42,6 +42,15 @@ matched 1,200-second Qwen4 and Bonsai inputs use the separately guarded native
 scope. Actual VS Code behavior has its own test.
 [Loopback proof and frozen inputs](../reports/2026-12-13-root-only-file-probe-worker-controls.json)
 
+The file-probe collector reports exact local reads, returns in requests that
+received a server event, and returns carried by a turn with a recorded finish
+reason. An observed return requires the same assistant call and exact tool
+result in the serialized request. Grade a final answer only when its visible
+output and deadline can be verified. In the archived Qwen4 and Dory deadline
+cases, all six returned sources appeared in requests with native stream
+events. Three appeared in follow-up turns with a recorded finish reason.
+[Native archive and authored controls](../reports/2026-12-13-file-probe-followup-delivery-controls.json)
+
 **Failed-read recovery in VS Code.** The Lantern retry fixture starts with an
 already-working prior revision of a Python file. Try three separate, fresh
 editor sessions with the same user prompt. Attach only `AGENTS.md`. In

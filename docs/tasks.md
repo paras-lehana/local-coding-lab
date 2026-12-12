@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**13 December · verify API tool returns after the read.** Added follow-up
+evidence to the standard collector. Reverified seven carried returns in each
+completed Qwen4 and Bonsai archive, and six observed with three terminal in
+each original Qwen4 and Dory timeout. The timeout grades remain open. The
+root-only GPU runs still need fresh admission. [Evidence](../reports/2026-12-13-file-probe-followup-delivery-controls.json)
+
 **13 December · make root-only discovery runnable.** Added the opt-in to the
 same file-probe worker. Four loopback controls reproduced both known-path
 openings and the staged root-only inputs while forwarding six exact file

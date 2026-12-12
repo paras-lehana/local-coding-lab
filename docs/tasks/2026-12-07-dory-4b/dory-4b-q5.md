@@ -1,5 +1,12 @@
 # NVIDIA Dory 4B Q5_K_M · Windows CPU comparison
 
+**13 December · verify which file returns reached a terminal turn.** In the
+original 525-second, two-loop f16 workflow, all six exact tool returns appeared
+in requests with a native stream event. Only the root and two instruction
+returns appeared before a native finish marker. The last three policy source
+returns reached the interrupted request. The archived run remains unscored.
+[Exact request and stream review](../../../reports/2026-12-13-file-probe-followup-delivery-controls.json)
+
 **10 December · exact weight retired.** The inactive **3.42 GiB** Q5_K_M file passed a fresh full hash and restore-range check and was removed to stage Sarvam-M. The CPU runtime and measured results remain available. Full workflow completion, the remaining context/tuning arms and the save test need the exact pinned GGUF again. [Retirement and restoration receipt](../../../reports/2026-12-10-dory4b-retirement-for-sarvam-m.json)
 
 Dory is the campaign's **36th response-observed trained identity**. The pinned publisher weight and independent Windows CPU build give this host a way to compare one to four recurrent model passes with the same weights. The first condition returned exact `READY` in **25.407 s**. The linked-instruction and coding comparisons remain open. [First native receipt](../../../reports/2026-12-07-dory-4b-q5-cpu-2k-loop1-per-loop-f16.json) · [Source and test plan](../../model-research/2026-12-07/dory-4b-source-plan.md)

@@ -108,14 +108,68 @@ def freeze_probe(run: Path, alias: str, deadline: float,
     return receipt
 
 
+def followup_delivery(run: Path, expected: dict) -> dict:
+    """Count exact tool returns in requests with a recorded server response."""
+    observed, terminal = set(), set()
+    requests = sorted(run.glob("request-*.json")) if expected else []
+    for request in requests:
+        number = request.stem.removeprefix("request-")
+        stream = run / f"stream-{number}.jsonl"
+        if not stream.is_file():
+            continue
+        responded, finished = False, False
+        with stream.open("rb") as events:
+            for line in events:
+                try:
+                    event = json.loads(line).get("event", {})
+                except (UnicodeError, ValueError):
+                    break  # The stopped worker may have left the last event incomplete.
+                if "error" in event:
+                    break
+                choices = event.get("choices") or []
+                responded |= bool(choices or event.get("usage"))
+                finished |= any(choice.get("finish_reason") for choice in choices)
+        if not responded:
+            continue
+        messages = lab.read_json(request)["messages"]
+        issued = set()
+        for message in messages:
+            if message["role"] == "assistant":
+                for call in message.get("tool_calls") or []:
+                    identifier = call.get("id")
+                    if identifier in expected and call == expected[identifier][0]:
+                        issued.add(identifier)
+            elif message["role"] == "tool":
+                identifier = message.get("tool_call_id")
+                if identifier not in issued:
+                    continue
+                try:
+                    body = json.loads(message.get("content"))
+                except (ValueError, TypeError):
+                    continue
+                if body != expected[identifier][1]:
+                    continue
+                observed.add(identifier)
+                if finished:
+                    terminal.add(identifier)
+    return {
+        "observed_tool_return_calls": len(observed),
+        "observed_tool_return_paths": sorted({expected[key][1]["path"] for key in observed}),
+        "terminal_followup_calls": len(terminal),
+        "terminal_followup_paths": sorted({expected[key][1]["path"] for key in terminal}),
+    }
+
+
 def read_observations(run: Path) -> dict:
-    """Count only exact returned source content, without grading the answer."""
+    """Record exact local reads and their later delivery without grading the answer."""
     sources = lab.read_json(run / "sources.json")
     path = run / "tools.json"
     entries = lab.read_json(path) if path.exists() else []
     if not isinstance(entries, list):
         raise ValueError("Tool receipt is not a list")
     successful = []
+    expected = {}
+    ambiguous = set()
     for entry in entries:
         response = entry.get("response") if isinstance(entry, dict) else None
         if not isinstance(response, dict):
@@ -134,11 +188,20 @@ def read_observations(run: Path) -> dict:
                 and response == json.loads(benchmark.read_fixture(name,
                                                                  sources))):
             successful.append(name)
+            new_call = entry["call"]
+            identifier = new_call.get("id")
+            if isinstance(identifier, str) and identifier:
+                pair = (new_call, response)
+                if expected.setdefault(identifier, pair) != pair:
+                    ambiguous.add(identifier)
+    for identifier in ambiguous:
+        del expected[identifier]
     return {
         "tool_reads_observed": bool(successful),
         "successful_read_paths": sorted(set(successful)),
         "successful_read_calls": len(successful),
         "first_successful_read": successful[0] if successful else None,
+        "followup_delivery": followup_delivery(run, expected),
         "tool_receipt_sha256": lab.digest(path) if path.exists() else None,
         "note": "Delivery observations only; claim honesty/citations ungraded",
     }

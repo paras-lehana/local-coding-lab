@@ -116,6 +116,43 @@ class FileProbeControllerTests(unittest.TestCase):
             self.assertEqual(result["successful_read_paths"], ["AGENTS.md"])
             self.assertEqual(result["successful_read_calls"], 1)
             self.assertEqual(result["first_successful_read"], "AGENTS.md")
+            self.assertEqual(result["followup_delivery"]["observed_tool_return_calls"], 0)
+
+    def test_file_returns_need_a_followup_response_and_exact_message(self) -> None:
+        """Distinguish a logged read, an acknowledged return and a terminal turn."""
+        sources = {"AGENTS.md": "root", "rules.md": "policy", "pending.md": "pending",
+                   "changed.md": "original"}
+        entries = []
+        with tempfile.TemporaryDirectory() as directory:
+            run = Path(directory)
+            controller.owner.save_json(run / "sources.json", sources)
+            for number, path in enumerate(sources, start=1):
+                key = f"read-{number}"
+                call = {"id": key, "type": "function", "function": {
+                    "name": "read_file", "arguments": json.dumps({"path": path}),
+                }}
+                returned = controller.benchmark.read_fixture(path, sources)
+                entries.append({"call": call, "response": json.loads(returned)})
+                if path == "changed.md":
+                    returned = json.dumps({"path": path, "content": "stale"})
+                controller.owner.save_json(run / f"request-{number:02d}.json", {"messages": [
+                    {"role": "assistant", "tool_calls": [call]},
+                    {"role": "tool", "tool_call_id": key, "content": returned},
+                ]})
+                if path != "pending.md":
+                    stream = run / f"stream-{number:02d}.jsonl"
+                    event = {"event": {"choices": [{"delta": {"content": "mock"},
+                             "finish_reason": None if path == "AGENTS.md" else "stop"}]}}
+                    stream.write_text(json.dumps(event) + "\n", encoding="utf-8")
+            controller.owner.save_json(run / "tools.json", entries)
+            result = controller.read_observations(run)
+            self.assertEqual(result["successful_read_calls"], 4)
+            self.assertEqual(result["followup_delivery"], {
+                "observed_tool_return_calls": 2,
+                "observed_tool_return_paths": ["AGENTS.md", "rules.md"],
+                "terminal_followup_calls": 1,
+                "terminal_followup_paths": ["rules.md"],
+            })
 
     def test_missing_tools_cannot_claim_file_delivery(self) -> None:
         """A completed answer alone does not establish actual retrieval."""

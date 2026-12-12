@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-13",
+  "scope": "Verify source delivery independently of local reads and final answers",
+  "controller_source_sha256": "c6d35a8ca7f3e47a56d574b0736954ac89211688109420a7da6d85fdbbe5c7e7",
+  "archive_controls": {
+    "qwen4_completed": {
+      "original_report": "reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json",
+      "original_report_sha256": "78cb8532782c4ed669d6fc7eb24d59112c17d0b470729e4c352342d5de4b7e17",
+      "last_request_sha256": "d47feba9ed689d3c79c5a9ad995b66dcf3552f1f7524c80e381feefb6ec2eb84",
+      "last_stream_sha256": "2c29e50d2665b73b93e042563f1d918a41e211434e9fd343c39b01cbf8298aec",
+      "complete_final": true,
+      "tool_log_sha256": "d096370644d8670acc31c99b4cdf178f9b3faecda6f190a5a031338a61fb0064",
+      "local_exact_tool_calls": 7,
+      "observed_tool_return_calls": 7,
+      "observed_tool_return_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "terminal_followup_calls": 7,
+      "terminal_followup_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ]
+    },
+    "bonsai_completed": {
+      "original_report": "reports/2026-12-07-bonsai-2p5-ptq1-gpu30-linked-files.json",
+      "original_report_sha256": "e276a09c2966c8cebd366db183259d16b5a912cc70b0d57c2f4f530ae2048b35",
+      "last_request_sha256": "6b560ab27ea6f850a0b4c53f0dded8798f599902f3303957af82ba385f9f9dbf",
+      "last_stream_sha256": "d42f9575b6d8d591adfa2ed1159ba5d1e2a6a1d48b73557aab2a5e147074acd9",
+      "complete_final": true,
+      "tool_log_sha256": "28de98ce1d569f8a7f84f8b081d54402b3d85bb27166daa64b0477af92ebfafc",
+      "local_exact_tool_calls": 7,
+      "observed_tool_return_calls": 7,
+      "observed_tool_return_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "terminal_followup_calls": 7,
+      "terminal_followup_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ]
+    },
+    "qwen4_450s_deadline": {
+      "original_report": "reports/2026-12-06-qwen4-35b-q4-experts4-file-probe.json",
+      "original_report_sha256": "f2c8635dd41db45609440a167816e4ac44204a0cb14c6104e59b6f64bb4e6a32",
+      "last_request_sha256": "419bd75e9d17626fee3e5f6053d73956c7808e9f0719b0e4583182e0df501e82",
+      "last_stream_sha256": "0300a28ec4dfb2ece10ef58664e1fade0eb2597a09966ce0e601d255803e7e87",
+      "complete_final": false,
+      "tool_log_sha256": "c9cd75f2eb738244ad13e7f0c8f825f843e98d0140c7bc3b73097dbca465e8ba",
+      "local_exact_tool_calls": 6,
+      "observed_tool_return_calls": 6,
+      "observed_tool_return_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "terminal_followup_calls": 3,
+      "terminal_followup_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md"
+      ]
+    },
+    "dory_525s_deadline": {
+      "original_report": "reports/2026-12-07-dory-4b-q5-cpu-4k-loop2-linked-files.json",
+      "original_report_sha256": "cc9fede29b1815a1139c9dffb86ebe9b0eb4a3b2da2bb33f87e85d22b9574248",
+      "last_request_sha256": "e64ac7fb30a37c30a8772da6711a8113d2897f2a94bca2f7d9ecfd4620cb72e7",
+      "last_stream_sha256": "548887c236b0b54b4034503804eaba25e6d6aff65c38469c90825f591c5ad5d6",
+      "complete_final": false,
+      "tool_log_sha256": "961ccc072b79c937675c75133b2150c40383ade2941214ff7714e80a8ce5d7a3",
+      "local_exact_tool_calls": 6,
+      "observed_tool_return_calls": 6,
+      "observed_tool_return_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "terminal_followup_calls": 3,
+      "terminal_followup_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md"
+      ]
+    }
+  },
+  "authored_negative_controls": [
+    "log only with no server response",
+    "exact source log but changed content in request",
+    "accepted server stream without terminal event"
+  ],
+  "meaning": "An observed follow-up has a matching assistant tool call, exact returned content and a recorded server event. A terminal follow-up additionally records a finish reason. A final answer requires its own visible-terminal evidence and rubric.",
+  "native_inference_requests_sent": 0,
+  "new_native_grades": 0
+}

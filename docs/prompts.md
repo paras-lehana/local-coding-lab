@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the file-workflow checklists.** Verified exact tool
+results in later serialized requests and recorded whether those requests
+received server events or finish markers. Applied the new collector check to
+four archived runs and preserved both timeout dispositions.
+[Evidence](../reports/2026-12-13-file-probe-followup-delivery-controls.json)
+
 **13 December · continue the Qwen4 and Bonsai root-only comparison.** Added
 explicit control of the available-path list in the standard collector.
 Verified both opening payloads and exact tool returns over loopback. Froze the
