@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · check the safe RAM recovery options.** Compared the last live Bolt sample with two fresh readings before its next model scope. Verified the later standby count and the memory of the seven scheduled lab workers. No applications closed and no process working sets changed. [Passive handoff and RAM accounting](../reports/2026-12-12-bolt-e4b-idle-ram-release-and-waiter-budget.json)
+
 **12 December · match thinking-mode paging and retry Qwen4 after cooldown.** Bound each Bolt sample to its live request and exact collector. Kept final delivery separate from reasoning. Reused Qwen4's pinned table-loader controls and the earlier RAM, commit and VRAM floors for the next owned attempt. [Mode and memory evidence](../reports/2026-12-12-bolt-e4b-ttl-thinking-mode-matched-paging.json) · [Registered table retry](../reports/2026-12-12-qwen4-table-after-gpt-and-bolt-sql-registration.json)
 
 **12 December · finish Bolt's thinking-off arm and compare thinking on.** Bound all three original responses to the closed Job and verified that thinking on uses the same launch options apart from alias. Preserved the bare SQLite query for isolated grading, including its nested CTE reference. [Exact native closeout](../reports/2026-12-12-bolt-e4b-off-coding-closed-and-thinking-on-dispatch.json) · [Isolated grading registration](../reports/2026-12-12-bolt-e4b-original-sql-serial-grade-registration.json)

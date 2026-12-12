@@ -1,0 +1,33 @@
+{
+  "schema": "local-coding-lab-bolt-e4b-idle-ram-and-owned-waiter-budget-v1",
+  "recorded_at": "2026-12-12T15:36:58+05:30",
+  "closed_native_job_sha256": "ec83ee31ba30bb0c8b6c93e42ea8a247816b1684486f62c2aa916411cc46c170",
+  "matched_on_admission_sha256": "1a67db899e7daf885964e610a41287cf9fe1c2e57ed52e748c92d0e897ff8d94",
+  "before_release": {
+    "samples": 8,
+    "median_available_gib": 3.8781604766845703,
+    "final_available_gib": 3.8589439392089844,
+    "last_resident_gib": 2.0000152587890625
+  },
+  "after_release_before_new_job": {
+    "seconds_to_first_sample": 2.933001756668091,
+    "available_gib": [
+      6.153621673583984,
+      6.1745758056640625
+    ],
+    "highest_idle_available_gib": 6.1745758056640625,
+    "peak_delta_from_last_active_gib": 2.315631866455078
+  },
+  "current_passive_sample": {
+    "raw_receipt_sha256": "108e38301671b9bd98b57e3b4bfc4ebe884754119f5e8e82b59de5f138a7bea1",
+    "available_gib": 3.9958839416503906,
+    "standby_fraction_of_available": 0.9956343550387257,
+    "owned_waiters": 7,
+    "owned_waiter_private_resident_mib": 231.98828125,
+    "owned_waiter_total_working_set_mib": 320.38671875,
+    "applications_closed": 0,
+    "process_working_sets_trimmed": 0
+  },
+  "decision": "The measured idle window already counts standby pages as available. Under a generous assumption that all later measured waiter working sets could be recovered, the earlier idle peak would still fall short of the existing 7 GiB Qwen4 launch floor. Preserve the queued runs and measure the fresh idle interval when Qwen4's turn comes.",
+  "limits": "The waiter snapshot is later than the native Job handoff. These readings are observational, and other apps' memory use was uncontrolled."
+}
