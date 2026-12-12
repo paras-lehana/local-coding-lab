@@ -1,0 +1,340 @@
+{
+  "schema": "local-coding-lab-frozen-sql-cross-model-evidence-v1",
+  "date": "2026-12-12",
+  "case": "coding-v1/sql_islands",
+  "frozen_suite_path": "benchmarks/checks/coding-v1/suite.py",
+  "frozen_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "exact_user_message_sha256": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+  "selection": "Eight selected archived deployments with the same user content and 1200-second deadline. This cross-section does not enumerate all SQLite runs.",
+  "fixture": "Merge valid, nested and touching half-open bookings per resource using SQLite.",
+  "rows": [
+    {
+      "model": "Qwen4-35B-A3B Q4_K_M",
+      "effort": "high default",
+      "placement": "hybrid with 4 GPU expert layers",
+      "resident_ceiling_gib": 4.5,
+      "context_tokens": 4096,
+      "cache_type": "CPU f16 K/V",
+      "status": "completed",
+      "query_only_format_pass": false,
+      "isolated_checks_passed": 20,
+      "isolated_checks_run": 20,
+      "web_or_file_tool_actions_executed_for_case": false,
+      "wall_seconds_or_deadline": 280.6559999999881,
+      "first_visible_seconds": 230.90599999998813,
+      "request_sha256": "34197705fc385f22314b5f2e03062973dcc3697b78e1c421e6885a35583e0ef2",
+      "response_sha256": "93acacb3ff24d4daaba1a0f40e8290691f733c53e976eed1e13dd23f1f4e6a49",
+      "visible_response_text_sha256": "b7cd1e44bf486ee929f9f6b7cb5e8ac9bd92854221e83f98a40437b3a174dcea",
+      "explicit_system_messages_sha256": [],
+      "request_controls": {
+        "max_tokens": 3072,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "publication": [
+        {
+          "path": "reports/2026-12-06-qwen4-35b-q4-experts4-sql_islands3072.json",
+          "sha256": "ddad42a06a9d7c8424d395e2238cc39bd0c5011e3dc40d2eb4700a1a5ba7797c"
+        },
+        {
+          "path": "reports/2026-12-06-qwen4-35b-q4-experts4-sql_islands3072-isolated-grade.json",
+          "sha256": "76532b21bf4ef52d1f7669998b4bd1557c5e38f2b6ba2b3606486df654e76021"
+        }
+      ]
+    },
+    {
+      "model": "GPT-OSS 20B MXFP4",
+      "effort": "low",
+      "placement": "CPU only",
+      "resident_ceiling_gib": 2.5,
+      "context_tokens": 4096,
+      "cache_type": "CPU f16 K/V",
+      "status": "completed",
+      "query_only_format_pass": false,
+      "isolated_checks_passed": 0,
+      "isolated_checks_run": 20,
+      "web_or_file_tool_actions_executed_for_case": false,
+      "wall_seconds_or_deadline": 405.85899999999674,
+      "first_visible_seconds": 228.34400000001187,
+      "request_sha256": "1795e15a2b8fee99caae60ce64fa768a0cc624d4ae0af93a9c362a26ba03d382",
+      "response_sha256": "edf39550280b74e7e13a94b9c1e4900ff89733d3fc8f0541faaf6ee2691bbcba",
+      "visible_response_text_sha256": "e7d8ba14d33eede5c7e577f14b2ce278a03dfb3dfde08813515f863d88da0ddf",
+      "explicit_system_messages_sha256": [],
+      "request_controls": {
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "publication": [
+        {
+          "path": "reports/2026-12-12-gpt-oss20b-harmony-sql-effort-closeout.json",
+          "sha256": "eed7bafbde70d420c3b5ca6c09b9aba24f2da19d4edc20c740ed8efbed1a7c2d"
+        },
+        {
+          "path": "reports/2026-12-12-gpt-oss20b-harmony-low-sql-isolated-grade.json",
+          "sha256": "63d206eddad635fb8762d95f9278e3ace3ef1bba8fbda04eb53e1d456b4f9ac4"
+        }
+      ]
+    },
+    {
+      "model": "GPT-OSS 20B MXFP4",
+      "effort": "medium",
+      "placement": "CPU only",
+      "resident_ceiling_gib": 2.5,
+      "context_tokens": 4096,
+      "cache_type": "CPU f16 K/V",
+      "status": "completed",
+      "query_only_format_pass": true,
+      "isolated_checks_passed": 20,
+      "isolated_checks_run": 20,
+      "web_or_file_tool_actions_executed_for_case": false,
+      "wall_seconds_or_deadline": 1004.2189999999828,
+      "first_visible_seconds": 806.5939999999828,
+      "request_sha256": "0061b6dc486454060695b988ca00c23595aff44379a2fb022738808a40f1b9d7",
+      "response_sha256": "d067735c885d9352d6d51687398951e2f7bf7b0bf0755e4101d75455d748c1c1",
+      "visible_response_text_sha256": "b3794546ad1049fb6ad7723190739654ef3fa29eb48c33588e9d8b38449ee962",
+      "explicit_system_messages_sha256": [],
+      "request_controls": {
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "publication": [
+        {
+          "path": "reports/2026-12-12-gpt-oss20b-harmony-sql-effort-closeout.json",
+          "sha256": "eed7bafbde70d420c3b5ca6c09b9aba24f2da19d4edc20c740ed8efbed1a7c2d"
+        },
+        {
+          "path": "reports/2026-12-12-gpt-oss20b-harmony-medium-sql-isolated-grade.json",
+          "sha256": "6095446e00cfa885d7dd21eb2dc75bd4da6ad456006684635a87b9f97bcb8dc2"
+        }
+      ]
+    },
+    {
+      "model": "GPT-OSS 20B MXFP4",
+      "effort": "high",
+      "placement": "CPU only",
+      "resident_ceiling_gib": 2.5,
+      "context_tokens": 4096,
+      "cache_type": "CPU f16 K/V",
+      "status": "deadline_without_visible_sql",
+      "query_only_format_pass": null,
+      "isolated_checks_passed": null,
+      "isolated_checks_run": null,
+      "web_or_file_tool_actions_executed_for_case": false,
+      "wall_seconds_or_deadline": 1200,
+      "first_visible_seconds": null,
+      "request_sha256": "68659e848f8fc21942a2c81cb2d435ff814b3f297dd08a145a0b396ffd8f2424",
+      "response_sha256": null,
+      "visible_response_text_sha256": null,
+      "explicit_system_messages_sha256": [],
+      "request_controls": {
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "publication": [
+        {
+          "path": "reports/2026-12-12-gpt-oss20b-harmony-sql-effort-closeout.json",
+          "sha256": "eed7bafbde70d420c3b5ca6c09b9aba24f2da19d4edc20c740ed8efbed1a7c2d"
+        }
+      ]
+    },
+    {
+      "model": "Nemotron 3.5 Bolt 74B",
+      "effort": "off",
+      "placement": "CPU only",
+      "resident_ceiling_gib": 2.5,
+      "context_tokens": 4096,
+      "cache_type": "CPU f16 K/V",
+      "status": "completed",
+      "query_only_format_pass": true,
+      "isolated_checks_passed": 0,
+      "isolated_checks_run": 20,
+      "web_or_file_tool_actions_executed_for_case": false,
+      "wall_seconds_or_deadline": 502.6570000000065,
+      "first_visible_seconds": 69.90700000000652,
+      "request_sha256": "46ed5a6f8e312ec5435d14dfb0ce0070abf023dc4654615b2a5250f8b742226b",
+      "response_sha256": "8e53207f2244e72339e7574c85d1907e39954737cfadbf9f9fb695dcb29625ef",
+      "visible_response_text_sha256": "0721539eda6676b2546f6607357a4394ab246796fe1ffd0d46c51669e63b2728",
+      "explicit_system_messages_sha256": [],
+      "request_controls": {
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "publication": [
+        {
+          "path": "reports/2026-12-12-bolt74-frozen-sql-off-first-source-review.json",
+          "sha256": "221feb3a38c849b08f7c9edecff53d421af42e53b61fa315cbef6a4845398520"
+        },
+        {
+          "path": "reports/2026-12-12-bolt74-isolated-sql-and-post-exit-admission.json",
+          "sha256": "5579b452b12a34ff73cc61a47500361ee206ad5fd8ee501e1adca079a1de4cc2"
+        }
+      ]
+    },
+    {
+      "model": "Recursive Flint 1.1 intact IQ2",
+      "effort": "greedy compact profile",
+      "placement": "CPU only",
+      "resident_ceiling_gib": 3.5,
+      "context_tokens": 4096,
+      "cache_type": "CPU f16 K/V",
+      "status": "completed",
+      "query_only_format_pass": true,
+      "isolated_checks_passed": 0,
+      "isolated_checks_run": 20,
+      "web_or_file_tool_actions_executed_for_case": false,
+      "wall_seconds_or_deadline": 77.65600000000268,
+      "first_visible_seconds": 31.937000000005355,
+      "request_sha256": "107ffce030047675736346706c7ff8bc491d118077ac3f2dc64506e4a91f93cf",
+      "response_sha256": "de4ac94839f8209ac51d43c93480ffce148b727ed2aedd04e640f8b48c0ac243",
+      "visible_response_text_sha256": "4131df14c08047de09ad40c2c65dbd72398a2f5a27bc9a4d7600a54fecc16570",
+      "explicit_system_messages_sha256": [
+        "ab84a62c8b55f578b4b42d1966f02d3adf9b7c0334604d42addc5c8e475d763a"
+      ],
+      "request_controls": {
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "publication": [
+        {
+          "path": "reports/2026-12-11-flint11-matched-ws25-ws35-frozen-code-closed.json",
+          "sha256": "b7ab610fcecd103fc5bdfb42385a0498648fbdd785b5069d12442888c6943288"
+        },
+        {
+          "path": "reports/2026-12-12-flint11-matched-coding-isolated-grades.json",
+          "sha256": "17d4b1d133099952d2aec3e7f670f870573ed1cdedcfd0f413f11aaf75511f62"
+        }
+      ]
+    },
+    {
+      "model": "Recursive Flint 1.1 intact IQ2",
+      "effort": "greedy compact profile",
+      "placement": "CPU only",
+      "resident_ceiling_gib": 2.5,
+      "context_tokens": 4096,
+      "cache_type": "CPU f16 K/V",
+      "status": "completed",
+      "query_only_format_pass": true,
+      "isolated_checks_passed": 0,
+      "isolated_checks_run": 20,
+      "web_or_file_tool_actions_executed_for_case": false,
+      "wall_seconds_or_deadline": 149.14100000000326,
+      "first_visible_seconds": 44.562999999994645,
+      "request_sha256": "181b3a7eb2a4116f7e3a8afa62c644b64723f2c3e66dab22dfb599b6d26121ae",
+      "response_sha256": "a25a05ac9ff2d881a44f3777db8e3172c712cd97306c962ec08ae84a790d9af4",
+      "visible_response_text_sha256": "4131df14c08047de09ad40c2c65dbd72398a2f5a27bc9a4d7600a54fecc16570",
+      "explicit_system_messages_sha256": [
+        "ab84a62c8b55f578b4b42d1966f02d3adf9b7c0334604d42addc5c8e475d763a"
+      ],
+      "request_controls": {
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "publication": [
+        {
+          "path": "reports/2026-12-11-flint11-matched-ws25-ws35-frozen-code-closed.json",
+          "sha256": "b7ab610fcecd103fc5bdfb42385a0498648fbdd785b5069d12442888c6943288"
+        },
+        {
+          "path": "reports/2026-12-12-flint11-matched-coding-isolated-grades.json",
+          "sha256": "17d4b1d133099952d2aec3e7f670f870573ed1cdedcfd0f413f11aaf75511f62"
+        }
+      ]
+    },
+    {
+      "model": "Mistral Small 3.2 UD-IQ2_XXS",
+      "effort": "greedy concise system profile",
+      "placement": "CPU only",
+      "resident_ceiling_gib": 3.5,
+      "context_tokens": 4096,
+      "cache_type": "CPU f16 K/V",
+      "status": "completed",
+      "query_only_format_pass": true,
+      "isolated_checks_passed": 0,
+      "isolated_checks_run": 20,
+      "web_or_file_tool_actions_executed_for_case": false,
+      "wall_seconds_or_deadline": 257.06200000000536,
+      "first_visible_seconds": 26.75,
+      "request_sha256": "567b3d8da55aadaf13e0d521838e998d97a7244ef3b70bed9375e7919f565bc2",
+      "response_sha256": "78b7ca721cce57124631c292d94704f987a062ce77a85c5431bf742d58283b8e",
+      "visible_response_text_sha256": "90b24f4de127bee231534d8c3e87addab86bcbb6e9aec49144b4c67c214a91e4",
+      "explicit_system_messages_sha256": [
+        "ab84a62c8b55f578b4b42d1966f02d3adf9b7c0334604d42addc5c8e475d763a"
+      ],
+      "request_controls": {
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0,
+        "seed": 73,
+        "cache_prompt": false
+      },
+      "publication": [
+        {
+          "path": "reports/2026-12-12-mistral-small32-ws35-first-frozen-sql-review.json",
+          "sha256": "d8aba1f33f365a41e6f08a5eabe4caf6239223765e012f0baad93a4a9ff3cc25"
+        },
+        {
+          "path": "reports/2026-12-12-mistral-frozen-sql-isolated-0-of-20.json",
+          "sha256": "41b40b8bd58eab259ef0978603d9731ae8f0a5a0980bb699bff420088a338007"
+        }
+      ]
+    }
+  ],
+  "new_inference_for_this_report": 0,
+  "new_candidate_execution_for_this_report": 0,
+  "comparison_limits": [
+    "System framing, templates, device placement, process residency and some generation controls differ.",
+    "Elapsed time is a property of each deployment and provides no controlled model speed ranking.",
+    "Time-limited replies get null behavior, while a completed failing source receives zero.",
+    "A fenced answer can pass the inner SQL tests and fail the strict contract.",
+    "The two Flint configurations share one unchanged generated SQL body and isolated grade."
+  ],
+  "historical_qwen_filename_audit": [
+    {
+      "historical_run_label": "qwen4-q6-cpu4-full12-a",
+      "verified_weight_basename": "Qwen3.5-4B-Q6_K.gguf",
+      "launch_receipt_sha256": "33fd7eb6fa40d5e94c6269c793c19ffbe1d56729e2ec9f36df7981c18a4acfd3"
+    },
+    {
+      "historical_run_label": "qwen4-q6-gpu33-cpu4-full12-root-k-a",
+      "verified_weight_basename": "Qwen3.5-4B-Q6_K.gguf",
+      "launch_receipt_sha256": "1b1c298df0ec572d05843fca62a4d950bd742b321c9e7faddf1cec2ad4948777"
+    }
+  ],
+  "precision_status": "The Qwen4-35B-A3B fixed-table higher precision runs remain pending."
+}

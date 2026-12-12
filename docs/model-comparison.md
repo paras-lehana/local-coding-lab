@@ -1,5 +1,21 @@
 # Current model comparison
 
+## 12 December SQLite task across five models
+
+Eight archived configurations received the same SQLite user question, at temperature 0 and seed 73, with a 1,200-second whole-request deadline and a 4K slot. Each isolated grade covers the same 20 interval fixtures. Qwen4 used a hybrid profile with four GPU expert layers and a 3,072-token limit. The other rows used CPU-only profiles with a 2,048-token limit. Flint and Mistral received the same additional system instruction. Treat times as measured deployments. [Exact inputs, responses and runtime profiles](../reports/2026-12-12-sql-islands-source-and-behavior-cross-model.json)
+
+| Model and setting | Bare query | SQLite fixtures | Time |
+|---|---|---|---:|
+| GPT-OSS 20B MXFP4, medium | Pass | **20/20** | 1,004.22 s |
+| Qwen4-35B-A3B Q4_K_M, high default | Markdown fence | **20/20** after extracting the unchanged query | 280.66 s |
+| GPT-OSS 20B MXFP4, low | Markdown fence | 0/20 | 405.86 s |
+| GPT-OSS 20B MXFP4, high | No visible SQL | Ungraded | 1,200 s deadline |
+| Nemotron 3.5 Bolt 74B, thinking off | Pass | 0/20 | 502.66 s |
+| Recursive Flint 1.1 IQ2, resident 3.5 and 2.5 GiB | Pass | 0/20, same query in both | 77.66 and 149.14 s |
+| Mistral Small 3.2 UD-IQ2_XXS | Pass | 0/20 | 257.06 s |
+
+This test exposes two practical failure modes. A syntactically plausible query can misuse a nested window function or split nested intervals by looking only at the immediately preceding end. A correct query can still break automated delivery when the model wraps it in Markdown. The 20-fixture pass and the raw format check both matter for code supplied directly to a client.
+
 **12 December.** The Bolt 74B 8K CPU file-effort comparison closed cleanly. All three arms hit the **1,200 s** deadline without a final answer. Thinking off forwarded **5/6** exact file returns, efficient forwarded **4/6**, and thinking on forwarded **3/6**. The last forwarded result in each arm lacked a completed following native turn. The 8K slot reserved **64.00 MiB** for attention KV and **164.69 MiB** for recurrent state. At exit, available physical RAM rose **2.81 GiB** against the live median. The six post-exit samples reached **7.36 GiB**, below the **7.625 GiB** higher-residency gate. The queued controller samples its own admission window. [Closed cohort and passive RAM evidence](../reports/2026-12-12-bolt74-three-file-effort-arms-closed.json)
 
 **12 December.** Bolt 74B thinking on reached the **1,200 s** deadline with **3/6 exact tool results forwarded** and no final. Thinking off forwarded **5/6** under the same deadline. In the first three turns both evaluated **983 fresh tokens**. Thinking on decoded **152** tokens in **346.72 s**, versus **89** in **201.73 s** with thinking off. The efficient arm has started at **638 rendered input tokens**. The unfinished finals remain unscored. [Matched deadlines and efficient handoff](../reports/2026-12-12-bolt74-thinking-on-file-deadline-efficient-start.json)
