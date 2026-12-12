@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-12",
+  "scope": "One ongoing LFM3 Q6_K frozen TTL/LRU request in the single 8K CPU f16 slot and 1 GiB working-set profile.",
+  "request_sha256": "b54ff559466ae44f01efc52f6775d9de47b6cc62bf6c83be609bc223cc262fab",
+  "sample_receipt_sha256": "fd6ab8d12d3a4f3e8718f39c05a630160fc40839974b69fd24838dd4d4056d68",
+  "window_start_utc": "2026-12-12T06:25:45.1728660+00:00",
+  "window_end_utc": "2026-12-12T06:26:00.6237471+00:00",
+  "owned_generation_progress": [
+    {
+      "tokens": 1627,
+      "cumulative_rate": 1.83
+    },
+    {
+      "tokens": 1657,
+      "cumulative_rate": 1.83
+    }
+  ],
+  "rate_intervals": 7,
+  "volume_e_logical_read_median_mib_s": 0.0,
+  "volume_e_total_read_bytes": 0,
+  "volume_e_peak_mib_s": 0.0,
+  "windows_median_page_reads_per_second": 0.9082652134423251,
+  "windows_median_transition_faults_per_second": 600387.8568192116,
+  "process_median_faults_per_second": 583092.2777591316,
+  "process_median_resident_gib": 0.9999904632568359,
+  "process_median_private_commit_gib": 0.252777099609375,
+  "host_median_available_raw_gib": 4.447343826293945,
+  "stream_prefix": {
+    "sha256": "1b3117f44fc572ba7ca2007238ee896b614d1e9076e674cbf78516d613082bde",
+    "records": 1755,
+    "last_seconds": 961.4379999999946,
+    "first_visible_seconds": 3.812999999994645,
+    "visible_characters": 6991,
+    "reasoning_characters": 0,
+    "begins_with_python_markdown_fence": true,
+    "has_native_terminal_marker": false
+  },
+  "older_profile_reference": {
+    "source_report": "reports/2026-12-10-lfm3-q6-k-typed-source-replay.json",
+    "source_report_sha256": "3b754691e0b15b940136f6a1051da5fc0cb19cf72db34c849eb44779515a83ad",
+    "same_weight": true,
+    "working_set_cap_gib": 2,
+    "resident_peak_gib": 1.542449951171875,
+    "eager_typed_reply_decode_tok_s": 12.675440531726707,
+    "same_workload": false
+  },
+  "measurement_limits": [
+    "The disk result covers the entire E: volume. Windows paging and transition counters are host-wide.",
+    "Process page faults include memory-resolved faults. This sample cannot attribute each fault to a particular file or allocation.",
+    "The historical 2 GiB result used an unrelated supplied-history prompt with a JSON schema. A same-prompt residency repeat is required to attribute the full rate difference."
+  ],
+  "intervention": false,
+  "semantic_grade": null
+}
