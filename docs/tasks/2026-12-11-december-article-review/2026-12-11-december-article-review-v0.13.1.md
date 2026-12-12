@@ -8,6 +8,8 @@ All eleven articles are summarized below and in the [article ledger](../../../ar
 
 **Qwen4 precision and editor.** The ordinary, explicit same-table and missing-table runs wait after the one-tool replay and retain the original caps and two-sample admission. The smallest profile needs **7.0 GiB** available. The live Continue test follows the table decision with the same save and changed-rule exercise. Test the launcher with a higher-precision trunk only after the current lookup qualification. Copilot remains an independent test. [Table queue](../../../reports/2026-12-12-gpt-oss-low-row-and-qwen4-table-idle-queue.json) · [Owned editor registration](../../../reports/2026-12-12-gpt-oss-medium-file-closeout-and-qwen4-continue-queue.json)
 
+**Final-turn test and resource check.** The matched GPT-OSS final-turn pair now waits behind the owned workbench. Both use the original medium tool history and a fresh slot. Native dispatch requires exact file text and the expected tool declarations in the render. Sampled Windows available RAM was **4.18 GiB**, including **4.17 GiB** of standby pages. The owned inference process held about **2 GiB** resident and the inspection found no stray owned workbench to close. [Registered comparison and workstation evidence](../../../reports/2026-12-12-gpt-oss-post-read-pair-registered-and-high-sampled.json)
+
 ### Decisions for this workstation
 
 | Priority or metric | Leading measured configuration | Caveat |

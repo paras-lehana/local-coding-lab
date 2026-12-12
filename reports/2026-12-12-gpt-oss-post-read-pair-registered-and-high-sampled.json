@@ -1,0 +1,60 @@
+{
+  "schema": "local-coding-lab-gpt-oss-post-read-pair-queue-v1",
+  "observed_at": "2026-12-12T17:28:32+05:30",
+  "high_live_snapshot": {
+    "same_initial_request_sha256": "93d8a720f612e9fa248f65bab1eb112897396c777c718eac34af99437a6c25c8",
+    "initial_rendered_tokens": 489,
+    "effort": "high",
+    "completed_turns": 0,
+    "verified_file_returns": [],
+    "last_native_decode_counter": {
+      "task": 0,
+      "generated_tokens": 361,
+      "tok_per_second": 0.87
+    },
+    "same_turn_host_volume_e_reads_mib_per_second": 69.1019,
+    "decode_sample_wall_seconds": 8.5262,
+    "decode_counter_capture_sha256": "e08bd96246cf2ce9b91625d1538f367221cf55449781cb5d85c84161ee4635a8",
+    "final_grade_at_observation": null
+  },
+  "medium_post_read_pair": {
+    "source_freeze_sha256": "c6aef4a518bd8faf14e36253faa275368769916e177fa367c462a96cf0608c89",
+    "registration_sha256": "2afdf0bf57f8aa0d875a080db92ef634592a9c9d76db9251f1864f7e1ef3acc3",
+    "prerequisite_owned_continue_registration_sha256": "0a69287ccff0b0982f941da7ff1c5e9c2c7bef0f705b952b2280a10e00fa90f3",
+    "executable_plan_sha256": "bca99badf5e05691ec2ecfb424c0a75da3023ef162929bb9249557cccc6eb5b6",
+    "offline_control_receipt_sha256": "9f69beae97ba0a560f60b0cc277e89cecf102c137a510af103b4155a945a66bc",
+    "offline_controls": {
+      "simulated_tool_free_final_grade": "9 facts, 8 citations",
+      "reported_search_caught_without_execution": true,
+      "missing_source_and_unexpected_tool_rejected": true,
+      "real_model_requests": 0
+    },
+    "same_six_tool_returns": true,
+    "mode_order": [
+      "original-catalog",
+      "disable-tools-after-read"
+    ],
+    "live_requests_in_pair": 0,
+    "reporting_boundary": "Full frozen tool history supplied to the final request. A passing final will not establish fresh autonomous retrieval."
+  },
+  "ram_history": {
+    "one_windows_sample_gib": {
+      "available": 4.179,
+      "standby_already_counted_as_available": 4.173,
+      "committed": 71.333
+    },
+    "owned_model_resident_gib": 2.0,
+    "abandoned_owned_editor_detected": false,
+    "processes_closed": 0,
+    "ram_assessment": "The largest non-engine working sets belong to active workstation apps. Standby is within the reported available amount."
+  },
+  "dhir_export_readiness_metadata_only": {
+    "volume_available_bytes": 13462478848,
+    "gate_bytes": 13555990528,
+    "shortfall_bytes": 93511680,
+    "expected_published_match_copies": 276,
+    "size_api_reported_bytes_of_candidates": 138790920,
+    "files_removed": 0,
+    "candidate_verification_pending": "Full byte hashes and Git blob proof remain required for each copy before the existing publisher can remove it while idle."
+  }
+}

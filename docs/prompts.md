@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · continue the high-effort run and test the final-request comparison.** Verified the owned high-inference process and its first decode window. Validated the same six archived tool returns and the tool switch with authored controls, then registered both native arms after the live editor trial. Audited available RAM and existing disk-copy candidates without changing workstation processes or files. [Execution queue and resource evidence](../reports/2026-12-12-gpt-oss-post-read-pair-registered-and-high-sampled.json)
+
 **12 December · continue the entire benchmark plan.** Independently checked all completed GPT-OSS medium wire turns. It received six exact files and missed the deadline while searching for an absent key. Two same-turn Windows counter windows verified active decode near the working-set cap. Froze a post-read tool-choice comparison and registered the real Qwen4 Continue test behind the table qualification. [Exact outcomes, inputs and queue](../reports/2026-12-12-gpt-oss-medium-file-closeout-and-qwen4-continue-queue.json)
 
 **12 December · preserve the exact benchmark outcome and continue the plan.** The compact registry accepted the GPT-OSS low deadline row without a final-answer grade. The next same-table Qwen4 qualification waits in the live serial queue for clean closure and fresh admission. [Verified records and registered experiment](../reports/2026-12-12-gpt-oss-low-row-and-qwen4-table-idle-queue.json)
