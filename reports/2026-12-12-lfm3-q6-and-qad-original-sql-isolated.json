@@ -1,0 +1,50 @@
+{
+  "schema": "local-coding-lab-lfm3-q6-and-qad-original-sql-isolated-v1",
+  "recorded_at": "2026-12-12T15:49:00+05:30",
+  "exact_replies_submitted_without_repair": true,
+  "isolation_worker_closeout_sha256": "3030e6121dab0ebb797baad6f21c4dd38a0939e4c344c449a34a0f818d7fd0be",
+  "isolated_sqlite_results": {
+    "q6-k": {
+      "original_visible_response": {
+        "report_sha256": "fcde2f2e4cca985eb1022e33d177e68c2a47be6c41038b60929832a9d2e4f93b",
+        "visible_sha256": "5eaf63c1a980002c359b8b75ec9045784fefee6145d2e0359e113699e41e8898",
+        "raw_sql_only_format_pass": false,
+        "request_sha256": "c5225a0350797d9c6ac8181cd26cbb67a5071030dbd2184b290386205fb99e02",
+        "response_sha256": "3ec4efadc9c098e1517a12762d053cb05dfc3fb33c92f419349c6de32d00290b",
+        "closed_job_sha256": "39010a39173bdae7e8b698edd72a99c1333d817b361a41be0ce0e403cfe325f5"
+      },
+      "isolated_grade": {
+        "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+        "outcome_sha256": "08f5ee9098a3c0d609bd4940f7722e4065c1b41c0d3fa977c7ff9ce51f2d894f",
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 0,
+        "checks_run": 20,
+        "all_frozen_checks_reached": true
+      },
+      "all_fixture_errors": "OperationalError: near \"But\": syntax error",
+      "grade_receipt_sha256": "b8e4b1bf199a537b0cffe9c91f70b0c2b821fd9bb6a249c9bd4ded5efe5f24ec"
+    },
+    "qad-q4-0": {
+      "original_visible_response": {
+        "report_sha256": "10a939ed1d4675fbdce513844609b588a87b8513492185722051195081ea360e",
+        "visible_sha256": "d698e3cbe6c1fa39f11677514c29c861ccdb1b9c557b20a9596b1a81a72c550c",
+        "raw_sql_only_format_pass": false,
+        "request_sha256": "597af44d86d90b00230fcc963344b2df125b0efec0252ac82cfacbee98b56a7e",
+        "response_sha256": "f1b49d8584707f9ba5f3844c8c8f4a1da9fe19583202db4bd7dd33fd6caf6d39",
+        "closed_job_sha256": "bf72f81449f532142ec4f959d210a1544a26e31533bea80adaf5ef1009fe7733"
+      },
+      "isolated_grade": {
+        "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+        "outcome_sha256": "5ebe6cb8c594a4fcad1c9cf9821e42463ca7a9a2b22ff6aab40fb9df01039f11",
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 0,
+        "checks_run": 20,
+        "all_frozen_checks_reached": true
+      },
+      "all_fixture_errors": "OperationalError: near \".\": syntax error",
+      "grade_receipt_sha256": "dfad8925179d08dc345a308c2fb40e343428edb49f861d67107b626f6e8e8b88"
+    }
+  }
+}

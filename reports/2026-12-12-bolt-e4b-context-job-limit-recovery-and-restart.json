@@ -1,0 +1,105 @@
+{
+  "schema": "local-coding-lab-bolt-context-job-limit-recovery-v1",
+  "recorded_at": "2026-12-12T15:49:47+05:30",
+  "previous_thinking_on_stop": {
+    "terminal_ttl_reply": {
+      "status": "infrastructure_error",
+      "request_sha256": "92956347ea9549b9f2b51950e2076ea7b1623a0377173e376b685d49ef76a6d5",
+      "render_sha256": "193564a6da841ce8a5f381684e9ef6de46b90f11bb0aab315d498fa5e61ad8af",
+      "prompt_tokens": 172,
+      "behavior_grade": null,
+      "stream": {
+        "sse_records": 488,
+        "sse_verified_prefix_bytes": 160380,
+        "sse_prefix_sha256": "6662a8bd8059c13c6442ed66ecd6a9014674700e305eedc16f1b22933a626a2b",
+        "sse_first_seconds": 4.51600000000326,
+        "sse_last_seconds": 660.5780000000086,
+        "first_visible_seconds": null,
+        "first_reasoning_seconds": 8.453000000008615,
+        "visible_characters": 0,
+        "reasoning_characters": 1757,
+        "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "reasoning_sha256": "e7bee943af610e1fc7b706cc09a3a38d6e229dc866cdcc76c102ea4b384346ee",
+        "finish_markers": [],
+        "tool_fragments": 0,
+        "usage": null,
+        "timing": null
+      },
+      "finish": null,
+      "case_sha256": "3ea54974fca4a622dd73525361a006483962a39ce3090ce3a373998f0f038a7e",
+      "worker_error": "worker_exit_1",
+      "outcome_error": "worker_exit_1"
+    },
+    "native_stop_reason": "ram_free_gib below 3 or unavailable",
+    "available_ram_gib_at_stop": 2.9674072265625,
+    "closed_job_sha256": "601908cf5d63e23f70e333e06c145b00b96f865363a568748ada386af3b27632"
+  },
+  "original_context_refusal": {
+    "expired_before_native_launch": true,
+    "incorrect_requested_job_seconds": 5200,
+    "approved_job_seconds": 5000,
+    "unchanged_each_request_seconds": 1200,
+    "archived_old_scopes": 5,
+    "archive_receipt_sha256": "ec8f3aa6b1f19c1e2998e33533a86a1af5fda9a1fee21c0f7bfbcc0905481315"
+  },
+  "restored_context": {
+    "profile": [
+      2.25,
+      6.25
+    ],
+    "native_pid": 74864,
+    "input_tokens": 3800,
+    "render_matches_frozen": true,
+    "request_sha256": "353bcb0991780b7a13dc9e3018eecab72ed87221ac880ce7179b19686802b65e",
+    "stream_at_snapshot": {
+      "sse_records": 0,
+      "sse_verified_prefix_bytes": 0,
+      "sse_prefix_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sse_first_seconds": null,
+      "sse_last_seconds": null,
+      "first_visible_seconds": null,
+      "first_reasoning_seconds": null,
+      "visible_characters": 0,
+      "reasoning_characters": 0,
+      "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    }
+  },
+  "restored_workers": [
+    {
+      "scope": "bolt-e4b-frozen-source-turns-after-residency",
+      "registration_sha256": "51c401326093c6e482728f27c5fc1ff5ce400e9b1c2def2a5516fb4a42de47db",
+      "pid": 46264
+    },
+    {
+      "scope": "gpt-oss20b-harmony-six-files-after-bolt-e4b",
+      "registration_sha256": "f6b8b12fcfcda1b6182d4cbe030e9a1e633c0e5aa7f6e3ed942fbf8ec146b17f",
+      "pid": 22184
+    },
+    {
+      "scope": "bolt-e4b-original-sql-isolated-after-gpt-files",
+      "registration_sha256": "5609d91dfc67b6b4ee2f5285c05ebe6768073c2bad5cc07880e7f03bff6eb3ba",
+      "pid": 69416
+    },
+    {
+      "scope": "qwen4-compiled-table-view-after-gpt-and-bolt-sql",
+      "registration_sha256": "7343ff0f4b81df81ad1f2bbcdbfc4ac2e7697a3f3de1b3bf42dd69cfd64840e5",
+      "pid": 8748
+    },
+    {
+      "scope": "qwen4-continue-compact-after-table-cooldown",
+      "registration_sha256": "fb4d07d9424d8cf7b8fda49dc6fbbe911f5a299994c7165137d179543eb1564d",
+      "pid": 75244
+    }
+  ],
+  "disk_recovery": {
+    "receipt_sha256": "cc2e6210597366ecfd984f260c997b96cc612f2f3739fac68603bb968118ba51",
+    "private_pages_already_retained_in_git": 188,
+    "free_before_bytes": 13439995904,
+    "free_after_bytes": 13531029504
+  }
+}

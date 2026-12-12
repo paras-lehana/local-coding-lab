@@ -3037,7 +3037,7 @@
         "actual_file_grounding": "The Q4 eager and deferred variants each received all six exact file bodies. All four 8K native finals used the 1,024-token output limit and returned zero visible final text. Facts and citations remain ungraded for those four arms.",
         "common_coding": "Q4 thinking off delivered three complete replies across 12 frozen coding tasks. The other nine used the full 3,072-token budget. All three thinking-on controls returned zero visible final text.",
         "long_context": "not-tried",
-        "useful_precision_and_settings": "The matched 1 GiB SQLite pair for each of Q4, Q6 and separately distilled QAD closed. All three constrained replies stopped normally and failed the SQL-only contract. The Q4 whole answer scored 0/20 in isolation, and the Q6 and QAD execution grades are open.",
+        "useful_precision_and_settings": "All six matched SQLite controls for Q4, Q6 and separately distilled QAD closed. All constrained replies stopped normally and failed the SQL-only contract. All three whole original queries scored 0/20 in the isolated SQLite fixtures.",
         "model_specific_usp": "Native compact global and local K/V and recurrent allocation measured. Deferred reader framing verified on native renders. Live discovery pending.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "not-tried",
@@ -3056,8 +3056,8 @@
           "evidence_sha256": "266aa718345435518c2cba766f09d1a6d97b2722b7f2398d3355b8d370c2f80a"
         },
         "useful_precision_and_settings": {
-          "evidence_reference": "reports/2026-12-12-lfm3-qad-sql-envelope-closeout.json",
-          "evidence_sha256": "10a939ed1d4675fbdce513844609b588a87b8513492185722051195081ea360e"
+          "evidence_reference": "reports/2026-12-12-lfm3-q6-and-qad-original-sql-isolated.json",
+          "evidence_sha256": "72b5af4fb09a49c18f38525e941a87b649c52413b4b14bbe5d550ddb03178c82"
         }
       }
     },
@@ -3097,8 +3097,8 @@
         "artifact_identity": "Publisher revision and complete local text SHA-256 verified",
         "native_response": "Both exact READY replies and exact Hindi path",
         "actual_file_grounding": "Both 8K CPU modes read all six exact files. Thinking off returned in 98.66 s, scoring 7/9 facts and 6/8 citations. Strict schema, read inventory and null absence citation failed. Thinking on reached its 1,024-token limit after 308.45 s without a visible final.",
-        "common_coding": "At 2 GiB, all three thinking-off replies finished. Original TTL/LRU fails Python syntax at an unmatched fence. The invoice delivers both parseable Python files but accepts Boolean quantities. SQLite returns a single bare query. Invoice and SQLite behavior grades and the thinking-on completions remain open.",
-        "long_context": "Exact Bolt vocabulary calibration measured 3,800 and 5,687 input tokens with four user turns. Both fit the 8K slot with 1,024 tokens reserved for generation. Actual cold, repeat, changed-rule and omitted-source outcomes remain queued.",
+        "common_coding": "All three thinking-off replies finished. TTL/LRU failed raw Python syntax and the two-file invoice and bare SQLite query await behavior grades. Thinking-on TTL/LRU was stopped below the 3 GiB running RAM floor with no visible code; the two remaining thinking-on tasks did not dispatch.",
+        "long_context": "Exact calibration measured 3,800 and 5,687 tokens. The corrected 2.25 GiB scope admitted the 3,800-token request and verified its native render. Cold completion, prefix repeat, changed rule, omission and longer-input results remain open.",
         "useful_precision_and_settings": "At the same 2 GiB resident CPU f16 setting, the matched TTL/LRU windows sampled working set, page faults and E-volume reads while thinking off streamed Python and thinking on streamed reasoning. The larger-cap and KV alternatives remain open.",
         "model_specific_usp": "offline paired thinking and conversational render controls, projector metadata and partial DFlash geometry verified; live compatibility and behavior pending",
         "live_vscode_latest": "not-tried",
@@ -3110,12 +3110,12 @@
       "evidence_reference": "reports/2026-12-10-nemotron-bolt-e4b-q4-first-cpu-qualification.json",
       "checklist_evidence": {
         "common_coding": {
-          "evidence_reference": "reports/2026-12-12-bolt-e4b-off-coding-closed-and-thinking-on-dispatch.json",
-          "evidence_sha256": "b4d77c98d99efded3db7edb8bdd40bae73a99f67258fbd67f3d57e49dd4b9ee3"
+          "evidence_reference": "reports/2026-12-12-bolt-e4b-context-job-limit-recovery-and-restart.json",
+          "evidence_sha256": "c057e4a240212821fa4c73e015e8a9007445bb82bd14452dbea47fa03c93c733"
         },
         "long_context": {
-          "evidence_reference": "reports/2026-12-12-bolt-e4b-source-context-serial-registration.json",
-          "evidence_sha256": "cae0339b401f86192f670d63d6be006de02e02fe18a2a12c417216f4acfe7957"
+          "evidence_reference": "reports/2026-12-12-bolt-e4b-context-job-limit-recovery-and-restart.json",
+          "evidence_sha256": "c057e4a240212821fa4c73e015e8a9007445bb82bd14452dbea47fa03c93c733"
         },
         "useful_precision_and_settings": {
           "evidence_reference": "reports/2026-12-12-bolt-e4b-ttl-thinking-mode-matched-paging.json",
