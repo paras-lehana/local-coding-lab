@@ -1,0 +1,71 @@
+{
+  "schema": "local-coding-lab-qwen4-table-process-cooldown-registration-v1",
+  "recorded_at": "2026-12-12T15:34:29+05:30",
+  "plan_sha256": "d4527b9aee4b82c65dcb687f64b45c5a5f8e45e7389598e06d90fd866acc996b",
+  "waiting_sha256": "1d07f51f75368138cbef8719f5460e9b11aa5b7c35f0ac77a8d4a3f1af7913cd",
+  "plan": {
+    "operator_sha256": "a36b5e4cc89eb0193a16f5c3f31f8c63eb599494513ee027d9c9444cbb6ae69d",
+    "preceding_registration_sha256": "1a49855cd60ab1a77947f52599b6533826ee6c2588f0526e9beb260252024a52",
+    "build_receipt_sha256": "b2c8964ab49d9b674fcc38a87f2d0441c17f3c0ab5ba90bdcfd91dbd61a2d34a",
+    "loader_sha256": "026369598b542db67eb42969f8b80674e66b9496bb8810ec1127c8d2984a7c9f",
+    "cpu_runtime_files": 10,
+    "lookup_digest_proof_sha256": "2c2e400055dc3ef2afcc44728e5a9bc4479ccd6501bff14732f66f1d11e07b57",
+    "profiles": [
+      {
+        "resident_cap_gib": 4.0,
+        "load_ram_gib": 10.0
+      },
+      {
+        "resident_cap_gib": 3.5,
+        "load_ram_gib": 9.5
+      },
+      {
+        "resident_cap_gib": 3.0,
+        "load_ram_gib": 9.0
+      },
+      {
+        "resident_cap_gib": 2.0,
+        "load_ram_gib": 8.0
+      },
+      {
+        "resident_cap_gib": 1.25,
+        "load_ram_gib": 7.25
+      },
+      {
+        "resident_cap_gib": 1.0,
+        "load_ram_gib": 7.0
+      }
+    ],
+    "same_profile_across_modes": true,
+    "admission_and_stop": {
+      "load_min_ram_free_gib": 7.0,
+      "load_min_commit_available_gib": 12.0,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3.0,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "arguments_at_1_gib": {
+      "ordinary": "8aeea3dd6db1bf6261a1dd100d8ce4ac34c0032bad830180f58f8d92564cde5d",
+      "self-table": "a803e04440eb0a9a72eeb10450ff5b3cff9d8df520428b091676fe41ddc4854e",
+      "missing-table": "e17c74bc7f43566ef0b373c195c67d0af3b45ac98db977397de69cebe2233738"
+    },
+    "native_cases_at_preflight": 0,
+    "previous_unchanged_plan_sha256": "21a4d04fdad14caceea762fed6159f2d6f24f8119a2785e4d5f4667d064d2868",
+    "previous_ram_admission_sha256": "738fd7cf494307a042a77d9bfb2254097937053d6f1685d43b6f137767c1930d",
+    "previous_ram_peak_gib": 6.62762451171875,
+    "release_after_sql_grade_waiting_sha256": "945e0387a125e49bbad1e66b62dfafc0f0f40e597f0b7e23eabdbc68c99d5476",
+    "maximum_passive_samples": 46,
+    "seconds_between_samples": 8
+  },
+  "verified_waiting_worker": true,
+  "verified_predecessor_live": true,
+  "native_cases_dispatched": 0,
+  "ram_policy": "Wait up to six minutes after the preceding isolation process has exited. Each arm requires two fresh samples above the prior unchanged RAM, commit and VRAM gates. No applications or cache are modified for admission.",
+  "expected_modes": [
+    "ordinary",
+    "self-table",
+    "missing-table"
+  ]
+}

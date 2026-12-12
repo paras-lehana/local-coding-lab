@@ -1,0 +1,190 @@
+{
+  "schema": "local-coding-lab-bolt-e4b-ttl-thinking-mode-paging-v1",
+  "recorded_at": "2026-12-12T15:32:54+05:30",
+  "same_user_input_and_wire_controls_except_alias_and_thinking": true,
+  "slot_tokens": 8192,
+  "resident_cap_gib": 2,
+  "kv": "CPU f16",
+  "off_closed_with_native_stop": true,
+  "on_terminal_at_publication": false,
+  "observations": {
+    "off": {
+      "request_sha256": "d370ecf38dea95c7cc2be02655e1431b44c2903a4904d52b6956d94f779882b1",
+      "counter_receipt_sha256": "3a24aa81a54bc344e8fbad2dc474b8cce5f76e20e81ef33b3987e2ea3a0a0bdb",
+      "native_prompt_tokens": 165,
+      "window_elapsed_seconds": 15.452488,
+      "window": [
+        {
+          "sse_records": 180,
+          "sse_verified_prefix_bytes": 57549,
+          "sse_prefix_sha256": "f7e9a89a4276e200cade59874b8b6520b90b6226e9e641a886f0c12c5faa4963",
+          "sse_first_seconds": 4.421999999991385,
+          "sse_last_seconds": 230.28100000001723,
+          "first_visible_seconds": 4.421999999991385,
+          "first_reasoning_seconds": null,
+          "visible_characters": 694,
+          "reasoning_characters": 0,
+          "visible_sha256": "0cb74e9f610e8d8b018c09caa5b3245c8f159b39c59265d33ab0de8a0805a281",
+          "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "finish_markers": [],
+          "tool_fragments": 0,
+          "usage": null,
+          "timing": null
+        },
+        {
+          "sse_records": 192,
+          "sse_verified_prefix_bytes": 61401,
+          "sse_prefix_sha256": "972fe6a8f3a1406bfcfe130803a4a25c533e11d2001e0119c93f7ed895579be6",
+          "sse_first_seconds": 4.421999999991385,
+          "sse_last_seconds": 245.42199999999139,
+          "first_visible_seconds": 4.421999999991385,
+          "first_reasoning_seconds": null,
+          "visible_characters": 730,
+          "reasoning_characters": 0,
+          "visible_sha256": "ff58b44d80694f80faa4dfc309fc5fd47bf2eda806279e4903da29b5637a3258",
+          "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "finish_markers": [],
+          "tool_fragments": 0,
+          "usage": null,
+          "timing": null
+        }
+      ],
+      "median_process_faults_per_second": 573757.6680389473,
+      "median_transition_faults_per_second": 584363.8433515483,
+      "median_system_available_ram_gib": 4.353105545043945,
+      "median_working_set_gib": 1.9999885559082031,
+      "e_volume_logical_read_bytes": 196608,
+      "latest_at_publication": {
+        "status": "complete",
+        "request_sha256": "d370ecf38dea95c7cc2be02655e1431b44c2903a4904d52b6956d94f779882b1",
+        "render_sha256": "6d280d96df43eaf0142c5d92073372d38aec0d80540217a55e37c608d1651f15",
+        "prompt_tokens": 165,
+        "behavior_grade": null,
+        "stream": {
+          "sse_records": 671,
+          "sse_verified_prefix_bytes": 214657,
+          "sse_prefix_sha256": "51717854f92abd8cd3ce90636c661e9071cb8a30ef4086cc0b6b60f28edb2768",
+          "sse_first_seconds": 4.421999999991385,
+          "sse_last_seconds": 865.7969999999914,
+          "first_visible_seconds": 4.421999999991385,
+          "first_reasoning_seconds": null,
+          "visible_characters": 2397,
+          "reasoning_characters": 0,
+          "visible_sha256": "f9606836f2fa6a7df3c308cbb3860bd55201d658a48b39e52f30df7ff3db1748",
+          "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "finish_markers": [
+            "stop"
+          ],
+          "tool_fragments": 0,
+          "usage": {
+            "completion_tokens": 669,
+            "prompt_tokens": 165,
+            "total_tokens": 834,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timing": {
+            "cache_n": 0,
+            "prompt_n": 165,
+            "prompt_ms": 4365.279,
+            "prompt_per_token_ms": 26.456236363636368,
+            "prompt_per_second": 37.798271313242516,
+            "predicted_n": 669,
+            "predicted_ms": 861374.576,
+            "predicted_per_token_ms": 1289.4828982035929,
+            "predicted_per_second": 0.7755046626776688
+          }
+        },
+        "finish": "stop",
+        "case_sha256": "bf981610ef15b699cfba7f65ee0fa9b5121706427b5e8159680708b9177c103a",
+        "worker_error": null,
+        "outcome_error": null,
+        "response_sha256": "5fd63e0eeb52493ab96f114cd408aac2c1ba7992d50aeb6d0595c6e4f6bd1923",
+        "wire": {
+          "wall_seconds": 865.7969999999914,
+          "finish_reason": "stop",
+          "first_event_seconds": 4.421999999991385,
+          "first_content_seconds": 4.421999999991385,
+          "error": null
+        },
+        "unchanged_python_syntax": {
+          "parseable": false,
+          "first_syntax_error_line": 67
+        }
+      }
+    },
+    "on": {
+      "request_sha256": "92956347ea9549b9f2b51950e2076ea7b1623a0377173e376b685d49ef76a6d5",
+      "counter_receipt_sha256": "2ee3b19435a3422e642df54e72f777e228036bcc27b2da37f89544d280a5df5f",
+      "native_prompt_tokens": 172,
+      "window_elapsed_seconds": 15.544434,
+      "window": [
+        {
+          "sse_records": 175,
+          "sse_verified_prefix_bytes": 57577,
+          "sse_prefix_sha256": "702b554149ee32ac380a6a68c5761d8218478a00a7258946ff79fe61579412e2",
+          "sse_first_seconds": 4.51600000000326,
+          "sse_last_seconds": 242.78200000000652,
+          "first_visible_seconds": null,
+          "first_reasoning_seconds": 8.453000000008615,
+          "visible_characters": 0,
+          "reasoning_characters": 637,
+          "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reasoning_sha256": "d0ddcf0329c84fea8a7a0beed95e7499b25cf1dff27854b16d9799356560e6b8",
+          "finish_markers": [],
+          "tool_fragments": 0,
+          "usage": null,
+          "timing": null
+        },
+        {
+          "sse_records": 186,
+          "sse_verified_prefix_bytes": 61165,
+          "sse_prefix_sha256": "4d8c7aed8f9e3ad03dd234bf61f5bf0e345d4d6f3a6fc443cdfe805c1c050dec",
+          "sse_first_seconds": 4.51600000000326,
+          "sse_last_seconds": 257.3280000000086,
+          "first_visible_seconds": null,
+          "first_reasoning_seconds": 8.453000000008615,
+          "visible_characters": 0,
+          "reasoning_characters": 664,
+          "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reasoning_sha256": "e88a191b319fd446ab8e1bc0c87cc8862955f113b794501a9b5a10b66ff13794",
+          "finish_markers": [],
+          "tool_fragments": 0,
+          "usage": null,
+          "timing": null
+        }
+      ],
+      "median_process_faults_per_second": 542106.6595484951,
+      "median_transition_faults_per_second": 555155.0247859396,
+      "median_system_available_ram_gib": 4.319957733154297,
+      "median_working_set_gib": 1.999990463256836,
+      "e_volume_logical_read_bytes": 65536,
+      "latest_at_publication": {
+        "status": "streaming",
+        "request_sha256": "92956347ea9549b9f2b51950e2076ea7b1623a0377173e376b685d49ef76a6d5",
+        "render_sha256": "193564a6da841ce8a5f381684e9ef6de46b90f11bb0aab315d498fa5e61ad8af",
+        "prompt_tokens": 172,
+        "behavior_grade": null,
+        "stream": {
+          "sse_records": 220,
+          "sse_verified_prefix_bytes": 72299,
+          "sse_prefix_sha256": "3022ec92aca185b8054a9b38170b2366a97fde2d01f28aa153cc98a962c2c097",
+          "sse_first_seconds": 4.51600000000326,
+          "sse_last_seconds": 302.25,
+          "first_visible_seconds": null,
+          "first_reasoning_seconds": 8.453000000008615,
+          "visible_characters": 0,
+          "reasoning_characters": 767,
+          "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reasoning_sha256": "aaa27348d66d0c4d54893ee3438152da3ffdae4cf31654f5d5b1daf1e3c38281",
+          "finish_markers": [],
+          "tool_fragments": 0,
+          "usage": null,
+          "timing": null
+        }
+      }
+    }
+  },
+  "limits": "Both request sockets and streaming phases were verified. Samples cover nearby but nonidentical generation ages. Host E-volume counters include all processes, and process faults include soft faults. The available-RAM and file-residency history between runs is uncontrolled."
+}
