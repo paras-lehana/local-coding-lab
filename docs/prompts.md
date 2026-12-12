@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December ? verify that the capped high GPT-OSS run re-arms.** Matched the actual delivered request and native PID, retained an immutable log and stream prefix, and matched the ordered budget events to the pinned source. The live observation has no correctness score. [Sampler evidence](../reports/2026-12-12-gpt-oss20b-harmony-high512-budget-rearmed-live.json)
+
 **12 December ? prepare the next ledger adoption while capped GPT-OSS runs.** Rechecked both Bolt literals, both isolated SQLite grades and the resident replay. Removed repeated rendering from table page sizing. Verified exact bytes against the prior writer on a multiline UTF-8 fixture and ran the 28-test ledger unit suite.
 
 **12 December ? verify the editor deferral and next admission.** Confirmed the Qwen4 workbench and packet were absent after the **9 GiB** gate deferred. The repaired GPT-OSS observer advanced to its own qualified RAM samples. [Sealed disposition](../reports/2026-12-12-qwen4-continue-after-history-replay-ram-deferred.json)

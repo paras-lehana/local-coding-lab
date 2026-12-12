@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-12",
+  "scope": "Live prefix before any terminal result in the capped Harmony high SQLite retry",
+  "plan_sha256": "10f6739984f608b91abd1e207795ff3c83a75d763b337b99bdb8bd8bb809f1d6",
+  "request_sha256": "c451f17b9ad4886702d77ac81db7c1fb89e99e217a8db54c08623147bf593873",
+  "native_prefix_sha256": "afa6415faae256e6fccc18ff7ab87aec76b2fd41667e519d7b958a30be517e89",
+  "stream_prefix": {
+    "full_file_sha256": "c030d4edeb4d1ade55ec79fdde632fd6e9d7b049f5397b2e5987021f3dcce2a6",
+    "event_rows": 597,
+    "finish_markers": [],
+    "first_event_seconds": 35.03200000000652,
+    "first_visible_seconds": null,
+    "last_event_seconds": 576.75,
+    "visible_character_count": 0,
+    "reasoning_character_count": 2780,
+    "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "complete_last_line": true
+  },
+  "verified_ordered_budget_events": [
+    {
+      "engine_clock": "0.43.622.896",
+      "message": "activated, budget=512 tokens"
+    },
+    {
+      "engine_clock": "8.18.393.792",
+      "message": "budget exhausted, forcing end sequence"
+    },
+    {
+      "engine_clock": "8.19.197.247",
+      "message": "forced sequence complete, done"
+    },
+    {
+      "engine_clock": "8.24.841.768",
+      "message": "re-activated on new start tag, budget=512 tokens"
+    }
+  ],
+  "reasoning_controller_source_sha256": "d012b30bff4543084dad6bc065d17176a77e79b90a59311cda1f4115923d0615",
+  "harmony_parser_source_sha256": "d60a18b1bbf4b3ac4f1bebac6920b95440f30579a3c6aa114202319f22898012",
+  "budget_per_reasoning_block_tokens": 512,
+  "whole_prompt_deadline_seconds": 1200,
+  "complete_answer_at_observation": false,
+  "interpretation": "The end marker closed the first analysis segment. A new analysis start triggered a fresh budget. This setting is not a whole-response reasoning token limit in this build."
+}
