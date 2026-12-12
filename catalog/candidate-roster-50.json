@@ -3,7 +3,7 @@
   "review_date": "2026-12-12",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "57 distinct response-observed identities across 58 source-pinned targets. One target awaits a sealed reply and zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
+  "counting_note": "58 distinct response-observed identities across 58 source-pinned targets. Zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -1037,16 +1037,16 @@
         "scope": "Exact official text weight bytes fully verified and used for native inference. Projector and draft remain separate."
       },
       "fit_tier": "large-conditional",
-      "runtime_gate": "One owned CPU 2K f16 slot at 2.5 GiB resident completed both literals. Fresh admission remains required for larger scopes.",
+      "runtime_gate": "Owned 2K and 4K CPU f16 scopes closed. The 8K file scope admitted at a measured 7.19 GiB available RAM with a 2.5 GiB process ceiling.",
       "test_question": "Does trained low-bit model help quality per resident GiB versus post-training GGUFs?",
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "Exact official text variant fully checksum verified and loaded. Projector remains header-only.",
         "native_response": "Exact English READY and Hindi path completed with thinking off in 20.27 and 39.47 seconds.",
-        "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "Thinking-off delivery was verified in live native requests. Efficient and thinking-on comparison is prepared offline and has no generation score.",
+        "actual_file_grounding": "Two confirmed exact tool results for AGENTS.md and .github/copilot-instructions.md in the live file workflow. Final facts, citations, omissions and editor checks remain open.",
+        "common_coding": "Thinking-off SQLite produced a bare query and failed all 20 isolated fixtures. Thinking on and efficient reached the deadline without final SQL. Python and TypeScript wait for a fresh admission.",
+        "long_context": "8K CPU f16 tool workflow observed 866 actual input tokens, including 656 cached prefix tokens. Longer occupied input, middle edit and long-history retention remain open.",
+        "useful_precision_and_settings": "All three live effort settings recovered the changed retry value and missed the exact whole rule. Thinking on and efficient returned byte-identical visible text. Higher resident and quantization comparisons remain open.",
         "model_specific_usp": "Official QAD text weights generated exact literals. Vision and LiLiCorr draft quality remain open.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
@@ -1061,12 +1061,24 @@
           "evidence_sha256": "4d694f7405add580d3d291db2e0d7914979c6e436ea656a403e3e68c9f9cb427"
         },
         "useful_precision_and_settings": {
-          "evidence_reference": "reports/2026-12-11-bolt74-text-kernel-and-effort-controls.json",
-          "evidence_sha256": "b6a3d9308068ab9b9ea327da1b1d068050ee17dde16c5ae79007085ba079a514"
+          "evidence_reference": "reports/2026-12-12-bolt74-seven-cases-closed-and-passive-ram.json",
+          "evidence_sha256": "e2247ce31bca2930024ceaab7d239977f9296f89501fe9617167a04762b57e61"
         },
         "native_response": {
           "evidence_reference": "reports/2026-12-12-bolt74-official-text-first-native-literals.json",
           "evidence_sha256": "4d694f7405add580d3d291db2e0d7914979c6e436ea656a403e3e68c9f9cb427"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-12-bolt74-native-file-tool-prefix-reuse.json",
+          "evidence_sha256": "f5e9d00c0e70b33c59e6b8e3239bf052f4d2b855e533d14a891c3574405a42e1"
+        },
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-12-bolt74-isolated-sql-and-post-exit-admission.json",
+          "evidence_sha256": "5579b452b12a34ff73cc61a47500361ee206ad5fd8ee501e1adca079a1de4cc2"
+        },
+        "long_context": {
+          "evidence_reference": "reports/2026-12-12-bolt74-native-file-tool-prefix-reuse.json",
+          "evidence_sha256": "f5e9d00c0e70b33c59e6b8e3239bf052f4d2b855e533d14a891c3574405a42e1"
         }
       }
     },
