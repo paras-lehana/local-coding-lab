@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "date": "2026-12-12",
+  "scope": "Bolt 74B exact screenshot packet and projector storage admission",
+  "reference": {
+    "qwen4_baseline_report_sha256": "7fd825966f062244f8cf881be306a5c1a774ec23533be126cb1aa576fe6d529c",
+    "question_sha256": "2aba66bf2b5d33b6bc055b3ec8a746c91683eb9c6071f11ee4d5f914f3fae4f3",
+    "independent_baseline_rubric_sha256": "5bd1efc7b290eb1c0ce29e5f01d43a7cc7d20b88af0a38e731d15f063a602314",
+    "replacement_reference": "Authored synthetic tile navigator screenshot. Diagnostics and build commit are absent."
+  },
+  "variants": {
+    "omitted": {
+      "attachment_sha256": null,
+      "attachment_dimensions": null,
+      "payload_sha256": {
+        "off": "e63335734d9809674d63e2658e0894e3c36c48a17dfa586cf1e5df71fc01843a",
+        "on": "b19418a914f1740c3cb57f7c78a66990b632e9151dc99a355b0ec4d3ab9d7589",
+        "efficient": "617a0b2bd55b6d77a69de8520998096678e04e5cef7340ee00af21805558f8d7"
+      }
+    },
+    "diagnostics": {
+      "attachment_sha256": "3bd8d19d564deca65f20cf45a4593344cdbd2a3c4f923ced3ebb3c5ef0eecd29",
+      "attachment_dimensions": [
+        1360,
+        670
+      ],
+      "payload_sha256": {
+        "off": "d9faf6553487f431313cfcf2a05ae85223969622d0935327a67c17ab94a83fff",
+        "on": "b60577956aac402973d8ffb9edc411baeaa5e5d39a87f7463c42d0821547b13d",
+        "efficient": "54c9f6c0b126d712b9d3f74edf98773c7f899c9aa459cc4fdb01b745ea7747da"
+      }
+    },
+    "canvas-replacement": {
+      "attachment_sha256": "571707a61bce0224016ed6338d2ad1286fbb1f51568616366d4d92e7fbaee941",
+      "attachment_dimensions": [
+        390,
+        844
+      ],
+      "payload_sha256": {
+        "off": "b45b4a6e0238cbc168039104528ee97bef83a4111b8751455372d0043870d6b5",
+        "on": "02ceae2d4964b6828fa561027db771380c805b731a1e6261260222d4d5e9d74d",
+        "efficient": "a75632f918fef8fd8b2314c80ea4bf52297e3ccbcf8f94ceea94248733570d1e"
+      }
+    }
+  },
+  "execution": {
+    "fixture_source": "Same diagnostics screenshot and question as the previously measured Qwen4 and Gemma controls",
+    "suggested_case_deadline_seconds": 1200,
+    "packet_output_cap": 1024,
+    "drafting": "off",
+    "steps": "Measure image omission and screenshot present, then the unrelated replacement. Keep separate effort conditions and preserve original assistant output.",
+    "actual_model_requests": 0
+  },
+  "storage": {
+    "free_bytes": 13977714688,
+    "normal_reserve_bytes": 13421772800,
+    "incremental_projector_bytes": 1733692736,
+    "required_bytes": 15155465536,
+    "shortfall_bytes": 1177750848,
+    "decision_at_sample": "deferred-by-free-space",
+    "exact_projector": {
+      "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF",
+      "revision": "e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246",
+      "filename": "mmproj-NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/resolve/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246/mmproj-NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+      "bytes": 1733692736,
+      "expected_full_sha256": "0ee891eadc7bf0cae6289b249c74eb1ef420534351f6ef8b64d49f0ca6a926b0",
+      "prefix_sha256": "29f8ff499d64d72bb7ce3fb3a4824f448c9f96c3d2ff0a80e4bec2c362b43ae4",
+      "prefix_bytes": 4096,
+      "gguf_architecture": "clip",
+      "gguf_tensor_count": 519,
+      "gguf_key_count": 27,
+      "observed_scalars": {
+        "file_type": 39
+      }
+    }
+  },
+  "conditional_storage_option": {
+    "candidate_filename": "Dhir-2B-Q4_K_M.gguf",
+    "current_size_bytes": 1286077216,
+    "windows_file_storage_size_bytes": 1286077216,
+    "public_expected_sha256": "c3c36fe99e06fc768eac5a441359785188d6be621f5beb7b5b12a0b55a57dfeb",
+    "public_restore_revision": "47ec37e770738564032c7216d0223a2d349ef792",
+    "published_dhir_model_report_sha256": "5f744ffa65d8a2d53f9cb8c68f0b668da6e1eecc519ef4592f7a946cff9f3bdb",
+    "projected_bytes_above_reserve_after_exact_retirement_and_projector": 108326368,
+    "fresh_requirements": "Verify no deployment or queued dependency uses this file, verify the full local hash against the restore pin and remeasure actual free disk after any exact file retirement.",
+    "file_changed": false
+  },
+  "runtime": {
+    "text_weight_sha256_from_native_qualification": "91d63363e782c8a3d5f4be42816eba8e0d42dd2530bd07a7d0d2dc440599af75",
+    "cpu_linked_mtmd_module_observed": true,
+    "cpu_module_receipt_sha256": "4eb83837f5630865fd57e44078c9cd15adaa542c400e23c39c337f52efbb3150",
+    "actual_projector_and_image_encoding_require_live_qualification": true
+  }
+}

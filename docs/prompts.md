@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December.** Verified the efficient arm reused the same request fields outside the effort flags, and checked its telemetry against the frozen off/on windows. Validated the two synthetic PNG identities, base64 round trips, projector pin, text-only runtime receipt and current disk bytes. [Vision preflight](../reports/2026-12-12-bolt74-vision-packet-and-projector-storage-preflight.json)
+
 **12 December.** Captured the unmodified file-probe worker's first request locally. Rendered its exact frozen input across effort modes and repeated with one numbered root-file return. The two-turn mock accepted the exact return and stopped the altered one before a second completion request. Actual six-file discovery remains queued. [Render evidence](../reports/2026-12-12-bolt74-six-file-autonomous-effort-render-preflight.json)
 
 **12 December.** Checked the exact thinking-on request against the frozen template and reconstructed its 490 complete stream events. Verified the deadline receipt, idle slot and next efficient request without changing the active native process. [Terminal stream and handoff](../reports/2026-12-12-bolt74-sql-thinking-on-deadline-and-efficient-handoff.json)
