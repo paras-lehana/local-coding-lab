@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**12 December · preserve the exact model and resource outcome.** The one-tool trial ended at the RAM guard after five completed follow-up reads and the final six-file prefill. Corrected its compact row to `resource-stopped`, with the prior three seals preserved and no final-answer grade. Verified the next owned Qwen4 observer. [Verified outcome and handoff](../reports/2026-12-12-gpt-oss-one-tool-resource-stop-and-qwen4-handoff.json)
+
+**12 December · compare actual path selection under the smaller catalog.** Checked both frozen-path errors and their elapsed time in the native one-tool trace. Registered an otherwise matched path-enum arm and the independent terminal audit. [Live trace and new schema test](../reports/2026-12-12-gpt-oss-read-path-enum-registered.json)
+
 **12 December · advance model testing after the high-effort deadline.** Verified all three GPT-OSS source-effort outcomes and the observed RAM after the owned high process exited. Verified both Dhir coding grades, fixed the publisher import, and exercised the exact published-copy path with deletion intercepted. The one-tool run started in its own native process while the recovery waits. [Full transition record](../reports/2026-12-12-gpt-oss-dhir-passive-handoff-and-ledger-recovery.json)
 
 **12 December · continue testing and look for safe RAM savings.** Measured the private resident footprint of the active lab workers. Registered a leaner wait for the next exact matrix preflight, preserving the earlier observers and their original scopes. [Measured new and existing waiting processes](../reports/2026-12-12-ledger-waiter-private-ram-witness.json)

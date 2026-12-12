@@ -1,0 +1,57 @@
+{
+  "schema": "local-coding-lab-gpt-oss-read-file-path-enum-queue-v1",
+  "observed_at": "2026-12-12T17:53:55+05:30",
+  "one_tool_live_evidence": {
+    "completed_turn_count_at_snapshot": 8,
+    "verified_prefilled_sources_at_snapshot": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md",
+      ".claude/CLAUDE.md",
+      "docs/policies/runtime.md",
+      "docs/hosts/studio.md"
+    ],
+    "original_and_one_tool_first_turn_prompt_tokens": [
+      489,
+      435
+    ],
+    "original_and_one_tool_first_turn_seconds": [
+      200.0,
+      183.438
+    ],
+    "two_rejected_paths_in_first_six_turns": [
+      {
+        "path": "router.md",
+        "wire_seconds": 108.594
+      },
+      {
+        "path": "config/override.yaml",
+        "wire_seconds": 81.75
+      }
+    ],
+    "two_rejected_turns_wire_seconds": 190.344,
+    "final_grade_pending": true,
+    "terminal_audit_registration_sha256": "01f89ad4719dbeafbc2b1c4a8a70b0dd30829af3036c1fccaf966d486ba3ef60"
+  },
+  "path_enum_condition": {
+    "active_waiting_registration_sha256": "c5b9bc0e69cfc027dda850e06329b19708ac8f0ce75e5106c16ae0fabaed5c57",
+    "plan_sha256": "31139525dbca1250df5c8d57335cbc636562dfa07e7f9025b654c83e11b87aff",
+    "expected_prior_publication_observer_sha256": "e760877c2d857ffad5e729eead3ee526e8dfe1e4f4ad79e99ca5520b05fbc08b",
+    "unchanged_initial_message_bytes_and_native_controls": true,
+    "unchanged_fixtures_and_allowlisted_backend": true,
+    "only_wire_field_added": "read_file.parameters.properties.path.enum",
+    "advertised_repository_paths": [
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      "AGENTS.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md",
+      "docs/policies/runtime.md"
+    ],
+    "requested_effort": "low",
+    "working_set_gib": 2.0,
+    "configured_context_tokens": 4096,
+    "workflow_deadline_seconds": 1200,
+    "native_dispatch_at_observation": false,
+    "interpretation": "Advertises the available filenames. This measures guided path selection separately from unassisted discovery and does not itself show that the model will follow the schema."
+  }
+}

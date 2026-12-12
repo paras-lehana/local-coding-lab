@@ -1,0 +1,26 @@
+{
+  "schema": "local-coding-lab-qwen4-table-idle-deferral-after-gpt-v1",
+  "observed_at": "2026-12-12T18:04:50+05:30",
+  "table_scope": {
+    "outcome": "capacity-deferred",
+    "samples": 21,
+    "best_available_gib": 6.677387,
+    "lowest_start_floor_gib": 7,
+    "gap_at_best_sample_mib": 330.355,
+    "native_mode_attempts": 0,
+    "admission_sha256": "26c403b8e72160b02c868025be75df606f90bdbff4d4af10669258fd8ee83127",
+    "result_sha256": "681a535cafb04b19572a7a46c821e4274b9645dc93d6430b0bdaf12041119dce"
+  },
+  "editor_handoff": {
+    "observer_live": true,
+    "observer_registration_sha256": "0a69287ccff0b0982f941da7ff1c5e9c2c7bef0f705b952b2280a10e00fa90f3",
+    "profile_selected_at_snapshot": false
+  },
+  "ram_review": {
+    "known_future_waiters_sampled": 3,
+    "sum_working_set_mib": 97.656,
+    "sum_private_resident_mib": 64.465,
+    "working_set_or_app_intervention": false,
+    "interpretation": "Even the sum of the three observed working sets, which can include shared pages, was smaller than the best-sample gap. Host availability can change between scopes."
+  }
+}

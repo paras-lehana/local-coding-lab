@@ -1,0 +1,119 @@
+{
+  "schema": "local-coding-lab-gpt-oss-read-file-only-terminal-v1",
+  "observed_at": "2026-12-12T18:00:53+05:30",
+  "outcome": "worker-interrupted",
+  "wall_seconds": 1170.875,
+  "matched_inputs": {
+    "baseline_request_sha256": "93d8a720f612e9fa248f65bab1eb112897396c777c718eac34af99437a6c25c8",
+    "one_tool_request_sha256": "2e4a1eaddd1aa2a3bb60aa2e895e1f97ebc26e4b26fe09f6ea02fa21760128eb",
+    "source_bundle_sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a",
+    "configured_working_set_gib": 2.0,
+    "rendered_input_tokens": [
+      489,
+      435
+    ]
+  },
+  "completed_native_turns": [
+    {
+      "turn_index": 0,
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 435,
+      "retained_prefix_tokens": 0,
+      "new_input_tokens": 435,
+      "decode_tokens": 34,
+      "wire_seconds": 183.438,
+      "original_stream_sha256": "3aaa657e4ed939a5885e8e371760728d7992b01da306e9f36eddbefc38c9d56b"
+    },
+    {
+      "turn_index": 1,
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 676,
+      "retained_prefix_tokens": 449,
+      "new_input_tokens": 227,
+      "decode_tokens": 33,
+      "wire_seconds": 108.594,
+      "original_stream_sha256": "a1c71639d2292d6ef0b0262586f7f3bc4a8b0f1a0d0fcd8030de6f961714aaf5"
+    },
+    {
+      "turn_index": 2,
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 737,
+      "retained_prefix_tokens": 692,
+      "new_input_tokens": 45,
+      "decode_tokens": 37,
+      "wire_seconds": 51.703,
+      "original_stream_sha256": "3673943c9b1e8931884aea49dc1afee232a6d665fff55095dbce6e2406954506"
+    },
+    {
+      "turn_index": 3,
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 917,
+      "retained_prefix_tokens": 752,
+      "new_input_tokens": 165,
+      "decode_tokens": 35,
+      "wire_seconds": 81.75,
+      "original_stream_sha256": "6e28ef1a76f9248dabaa92d07de0354f6078efc7778843a7d724815234bf896b"
+    },
+    {
+      "turn_index": 4,
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 980,
+      "retained_prefix_tokens": 933,
+      "new_input_tokens": 47,
+      "decode_tokens": 38,
+      "wire_seconds": 53.625,
+      "original_stream_sha256": "38611ee0b0a6c525357f891418c58e8789a349b829b9093cbdc95d96008bf737"
+    },
+    {
+      "turn_index": 5,
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 1172,
+      "retained_prefix_tokens": 996,
+      "new_input_tokens": 176,
+      "decode_tokens": 34,
+      "wire_seconds": 96.469,
+      "original_stream_sha256": "76bb9193e485650d6ba21976cd807114ce0815f88fee763dd051ac579e6dee64"
+    },
+    {
+      "turn_index": 6,
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 1347,
+      "retained_prefix_tokens": 1185,
+      "new_input_tokens": 162,
+      "decode_tokens": 36,
+      "wire_seconds": 78.031,
+      "original_stream_sha256": "aceac2a500278d5bee4c392da3eac26fda4e00cd0d9d580804fb6b208323a76c"
+    },
+    {
+      "turn_index": 7,
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 1527,
+      "retained_prefix_tokens": 1361,
+      "new_input_tokens": 166,
+      "decode_tokens": 37,
+      "wire_seconds": 86.5,
+      "original_stream_sha256": "95a1a802ba324e4bc36c68da2f359de212e1b86c5227b41014afdeeebe5e2c73"
+    }
+  ],
+  "calls_by_tool": {
+    "read_file": 8
+  },
+  "tool_errors": {
+    "Path unavailable in the frozen fixture": 2
+  },
+  "verified_prefilled_source_paths": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md",
+    ".claude/CLAUDE.md",
+    "docs/policies/runtime.md",
+    "docs/hosts/studio.md"
+  ],
+  "grounding_grade": {
+    "status": "unscored-incomplete",
+    "collection_status": "worker-interrupted"
+  },
+  "collection_sha256": "c58b52c4a388d41ad11c9cac40fc9f22f298a4a887ea0255bd89ffdb3dc57b61",
+  "native_receipt_sha256": "242e36a73f4ca0d8bf6a36d5df67f0cecd4f3a7c4c288458d0564a723aa9792b",
+  "native_result_sha256": "80a8bf69564d09859e305ebe271630c270155bcea194a122fe273e767d4b5d85",
+  "coordinator_result_sha256": "cea0d704266209d47ceafa77b68b0624170582d1364778ab34d53203b4ffeb3f"
+}

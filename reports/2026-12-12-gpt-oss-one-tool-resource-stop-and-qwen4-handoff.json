@@ -1,0 +1,52 @@
+{
+  "schema": "local-coding-lab-gpt-oss-read-file-only-resource-stop-handoff-v1",
+  "observed_at": "2026-12-12T18:02:14+05:30",
+  "classification": "resource-stopped",
+  "stop_reason": "ram_free_gib below 3 or unavailable",
+  "whole_workflow_seconds": 1170.875,
+  "configured_deadline_seconds": 1200,
+  "last_live_available_gib": 2.98621,
+  "prior_live_available_gib": 3.009895,
+  "owned_job_exited": true,
+  "same_reviewed_event_inventory": true,
+  "native_receipt_sha256": "242e36a73f4ca0d8bf6a36d5df67f0cecd4f3a7c4c288458d0564a723aa9792b",
+  "memory_samples_sha256": "ed6fa5ee6a3570bd232d8f56829173c17e517c396ed4501c8d334a7d41dbd39a",
+  "terminal_tool_audit_sha256": "a7c8e2ccd3c2b28c44fa3f4ce1c12c8823e923b28826bfb9d64a4b1f230d1273",
+  "first_render_tokens_original_and_one_tool": [
+    489,
+    435
+  ],
+  "verified_sources_on_completed_followups": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md",
+    ".claude/CLAUDE.md",
+    "docs/policies/runtime.md",
+    "docs/hosts/studio.md"
+  ],
+  "final_incomplete_native_request": {
+    "exact_source_bodies": 6,
+    "tokens_at_native_sampler_initialization": 1766,
+    "completed_turn": false,
+    "visible_final_characters": 0,
+    "captured_stream_sha256": "1056fb08adedff73dec565a264facaac1fda4fb4a542f10b48fa62156ff610f5",
+    "live_prefill_witness_sha256": "4626ada7303fa334fd97dfbb2171e4f8c3380667cc97d240ae5bf6f6a02064d9"
+  },
+  "graded_final": null,
+  "matrix_preflight_original_sha256": "b048cdde870c0d13b343423d0d3a4e56c3073b37cc932db8f9b80d42d504b17a",
+  "verified_51_row_compact_merge": {
+    "compact_dhir_rows_preserved": 48,
+    "compact_gpt_rows_preserved": 3,
+    "total": 51,
+    "exact_combined_digest": "ea1d9b19a53b6898bd79fdcf80e04df85da3c78b502fee4e8b41c83924381007",
+    "duplicate_delta_refused": true,
+    "canonical_modified": false,
+    "receipt_sha256": "0929167f26f0ff2208cd37e65789ccc2a77aff956b087ef34933faf5a9077455"
+  },
+  "qwen4_table_handoff": {
+    "registered_observer_is_live": true,
+    "owned_idle_check_exists": true,
+    "predecessor_native_job_closed": true,
+    "wait_receipt_sha256": "61b560c3cef33f17ce50e4782aa909fdb759f24525c24fd154677ef52a13e0bd",
+    "launch_claim_verified": false
+  }
+}
