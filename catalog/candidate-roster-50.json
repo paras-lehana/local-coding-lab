@@ -1012,8 +1012,8 @@
       "roster_id": "M21",
       "trained_checkpoint_id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
       "name": "Nemotron3.5 Bolt74B-A9B 24GB",
-      "status": "not-tried",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
         "revision": "e0590ed2f3a564fd99725d9d891cb09deb7cc201",
@@ -1034,39 +1034,39 @@
           }
         ],
         "total_bytes": 22018326528,
-        "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
+        "scope": "Exact official text weight bytes fully verified and used for native inference. Projector and draft remain separate."
       },
       "fit_tier": "large-conditional",
-      "runtime_gate": "Official text and projector headers have matching local source routes. Full packed-tensor load and first replies await physical storage and native admission.",
+      "runtime_gate": "One owned CPU 2K f16 slot at 2.5 GiB resident completed both literals. Fresh admission remains required for larger scopes.",
       "test_question": "Does trained low-bit model help quality per resident GiB versus post-training GGUFs?",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "Official 843-tensor text directory and exact publisher file hash pinned. Full local text transfer and native loading remain open.",
-        "native_response": "First native English and Hindi literals registered in the serial queue and still awaiting disk admission.",
+        "artifact_identity": "Exact official text variant fully checksum verified and loaded. Projector remains header-only.",
+        "native_response": "Exact English READY and Hindi path completed with thinking off in 20.27 and 39.47 seconds.",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "Authored CPU kernels and exact template thinking and medium switch verified offline. First real text run awaits disk.",
-        "model_specific_usp": "NVIDIA documents QAD and vision. Local text and projector registries match the header; no execution observed.",
+        "useful_precision_and_settings": "Thinking-off delivery was verified in live native requests. Efficient and thinking-on comparison is prepared offline and has no generation score.",
+        "model_specific_usp": "Official QAD text weights generated exact literals. Vision and LiLiCorr draft quality remain open.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "pending-for-current-campaign",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-11/nemotron-bolt-74b.md",
-      "evidence_reference": "reports/2026-12-11-bolt74-official-text-projector-preflight.json",
+      "evidence_reference": "reports/2026-12-12-bolt74-official-text-first-native-literals.json",
       "checklist_evidence": {
         "artifact_identity": {
-          "evidence_reference": "reports/2026-12-11-bolt74-text-kernel-and-effort-controls.json",
-          "evidence_sha256": "b6a3d9308068ab9b9ea327da1b1d068050ee17dde16c5ae79007085ba079a514"
+          "evidence_reference": "reports/2026-12-12-bolt74-official-text-first-native-literals.json",
+          "evidence_sha256": "4d694f7405add580d3d291db2e0d7914979c6e436ea656a403e3e68c9f9cb427"
         },
         "useful_precision_and_settings": {
           "evidence_reference": "reports/2026-12-11-bolt74-text-kernel-and-effort-controls.json",
           "evidence_sha256": "b6a3d9308068ab9b9ea327da1b1d068050ee17dde16c5ae79007085ba079a514"
         },
         "native_response": {
-          "evidence_reference": "reports/2026-12-11-bolt74-first-text-serial-preflight.json",
-          "evidence_sha256": "4260647fc74be1dcdb21ba78b423b5ef4da66f5e2e3a834da7197d4babaa9114"
+          "evidence_reference": "reports/2026-12-12-bolt74-official-text-first-native-literals.json",
+          "evidence_sha256": "4d694f7405add580d3d291db2e0d7914979c6e436ea656a403e3e68c9f9cb427"
         }
       }
     },

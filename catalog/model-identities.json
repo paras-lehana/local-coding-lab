@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 57,
+  "declared_observed_identity_count": 58,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1880,6 +1880,28 @@
       "model_report": "docs/model-research/2026-12-10/gpt-oss-20b-mxfp4.md",
       "checklist_complete": false,
       "checklist_reference": "docs/model-research/2026-12-10/gpt-oss-20b-mxfp4.md",
+      "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+      "display_name": "Nemotron3.5 Bolt74B-A9B 24GB",
+      "stage": "response_observed",
+      "artifact_sha256": "91d63363e782c8a3d5f4be42816eba8e0d42dd2530bd07a7d0d2dc440599af75",
+      "evidence_reference": "reports/2026-12-12-bolt74-official-text-first-native-literals.json",
+      "evidence_sha256": "4d694f7405add580d3d291db2e0d7914979c6e436ea656a403e3e68c9f9cb427",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Exact English and Hindi text literals at thinking off in an owned 2K CPU slot. Wider quality, editor and vision checks are open.",
+      "source": {
+        "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+        "revision": "e0590ed2f3a564fd99725d9d891cb09deb7cc201",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB/tree/e0590ed2f3a564fd99725d9d891cb09deb7cc201",
+        "license": "openmdw-1.1",
+        "architecture": "nemotron_h_omni",
+        "scope": "Publisher metadata observed3December2026; this is not proof of the exact training revision used by the quantizer."
+      },
+      "model_report": "docs/model-research/2026-12-11/nemotron-bolt-74b.md",
+      "checklist_complete": false,
+      "checklist_reference": "docs/model-research/2026-12-11/nemotron-bolt-74b.md",
       "checklist_status": "incomplete"
     }
   ],

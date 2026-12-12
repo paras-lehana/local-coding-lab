@@ -1,5 +1,7 @@
 # Current model comparison
 
+**12 December ? Bolt 74B qualifies for short text on CPU.** Both exact literals completed at **20.27 and 39.47 s** in one 2K f16 slot. The full-weight model used a **2.5 GiB** resident cap and no GPU offload. Its coding and file-grounding ranks remain open. GPT-OSS's low-effort fenced SQLite body passed **0/20** in isolation. Its medium answer still awaits execution. [Bolt literals](../reports/2026-12-12-bolt74-official-text-first-native-literals.json) ? [GPT-OSS grade](../reports/2026-12-12-gpt-oss20b-harmony-low-sql-isolated-grade.json)
+
 **12 December ? close the matched GPT-OSS SQLite effort comparison.** With one CPU slot, the same **165-token** request and a **2.5 GiB** resident cap, low finished in **405.86 s**, medium in **1,004.22 s**, and high reached **1,200 s** without visible SQL. Medium met the query-only contract and addressed the nested-interval error on source review. Isolated grades for both completed answers are pending. [Exact matched results](../reports/2026-12-12-gpt-oss20b-harmony-sql-effort-closeout.json)
 
 **12 December · GPT-OSS medium addresses the nested-interval error in source review.** The unchanged medium reply uses a running earlier maximum and passed the query-only format. It completed in **1,004.22 s**, against **405.86 s** for low at the same **165-token** input and **2.5 GiB** cap. Both replies await isolated behavior scores. [Verified response evidence](../reports/2026-12-12-gpt-oss20b-harmony-medium-sql-source-review.json)

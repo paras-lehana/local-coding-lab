@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-12",
+  "artifact": {
+    "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/resolve/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+    "bytes": 22018326528,
+    "revision": "e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246",
+    "sha256": "91d63363e782c8a3d5f4be42816eba8e0d42dd2530bd07a7d0d2dc440599af75"
+  },
+  "transfer_sha256": "b34671c999310cb9c4576599563104afcff9431f225b24167225b10deb9646fd",
+  "full_weight_sha256_verified": true,
+  "verified_native_closure": {
+    "outcome": "closed",
+    "owned_receipt_sha256": "b2742136e306d0ecb3142f812616ae57f799c17e49f66c0a0169e2a0ef96555b",
+    "result_sha256": "08e6a81708ee0e664eb8cc14c8e10d5d6f5cb0f54df7ab10fc0ca74fbbee5965"
+  },
+  "wake_ready_seconds": 11.64000000001397,
+  "context_tokens": 2048,
+  "working_set_ceiling_gib": 2.5,
+  "placement": "CPU",
+  "kv_precision": "f16",
+  "prompt_reuse": false,
+  "cpu_native_allocation_mib": {
+    "kv": 16.0,
+    "recurrent_state": 164.69
+  },
+  "min_available_ram_gib": 4.3375091552734375,
+  "peak_native_resident_gib": 2.5000381469726562,
+  "peak_native_private_commit_gib": 0.4695091247558594,
+  "fresh_admission_samples": [
+    {
+      "ram_free_gib": 7.236171722412109,
+      "commit_available_gib": 23.82984161376953
+    },
+    {
+      "ram_free_gib": 7.1813507080078125,
+      "commit_available_gib": 23.759910583496094
+    }
+  ],
+  "actual_native_command_sha256": "d2cf0eefa4a5fc74e571c24bd34ae3c0eb5b664faea01fe6cdba43abaa2f217a",
+  "closed_with_unchanged_monitored_event_history": true,
+  "cases": {
+    "hi": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "exact_literal": true,
+      "visible_nonempty": true,
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 24,
+        "total_tokens": 27,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 20.26500000001397,
+        "finish_reason": "stop",
+        "first_event_seconds": 14.328000000008615,
+        "first_content_seconds": 14.328000000008615,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 24,
+        "prompt_ms": 14252.889,
+        "prompt_per_token_ms": 593.870375,
+        "prompt_per_second": 1.6838691440030158,
+        "predicted_n": 3,
+        "predicted_ms": 5931.569,
+        "predicted_per_token_ms": 2965.7845,
+        "predicted_per_second": 0.3371789150560332
+      },
+      "request_sha256": "e3d55e1966851033fc2e7cf431f7ce37b421eedbca3c4967b570176381cf5901",
+      "response_sha256": "841583f79fd3119101022befa75473caf180150f9541be77fb0a751def675c56",
+      "exact_visible_response": "READY",
+      "stream": {
+        "full_file_sha256": "09ca0431432a72da4df8e7db284c1999deec72727fc6248629cb3ec2992ec12d",
+        "event_rows": 5,
+        "finish_markers": [
+          "stop"
+        ],
+        "first_event_seconds": 14.328000000008615,
+        "first_visible_seconds": 14.328000000008615,
+        "last_event_seconds": 20.26500000001397,
+        "visible_character_count": 5,
+        "reasoning_character_count": 0,
+        "visible_sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526",
+        "complete_last_line": true
+      },
+      "native_render": {
+        "template_sha256": "af399ddfabe9b71e2795983c8479d9f3417409df4ede8450932211523af74d53",
+        "tokens": 24
+      },
+      "effort": {
+        "applied_off_render_sha256": "af399ddfabe9b71e2795983c8479d9f3417409df4ede8450932211523af74d53",
+        "off_settings": {
+          "enable_thinking": false,
+          "medium_effort": false
+        },
+        "opposite_render_sha256": "19b5cdc76a4038b02acb80176ebc5f27f5aa9f4b0836f0c92115c7274d5b1d24"
+      }
+    },
+    "hindi": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "exact_literal": true,
+      "visible_nonempty": true,
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 45,
+        "total_tokens": 51,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 39.469000000011874,
+        "finish_reason": "stop",
+        "first_event_seconds": 28.812000000005355,
+        "first_content_seconds": 28.812000000005355,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 45,
+        "prompt_ms": 28750.652,
+        "prompt_per_token_ms": 638.9033777777778,
+        "prompt_per_second": 1.5651818957010089,
+        "predicted_n": 6,
+        "predicted_ms": 10645.121,
+        "predicted_per_token_ms": 2129.0242,
+        "predicted_per_second": 0.46969874743556234
+      },
+      "request_sha256": "4e3934507e70223a3d2b5643654b8802b82afd1d6d0445b3d1f429b0ce73f9db",
+      "response_sha256": "be0667e2ce7a2726284820c0d4ff5edc3113426735511cdaadda29526907b01a",
+      "exact_visible_response": "logs/आज.txt",
+      "stream": {
+        "full_file_sha256": "93b5539f219403436e3b1ec7f57c14193134a957702c7292d40f9d2040472b43",
+        "event_rows": 8,
+        "finish_markers": [
+          "stop"
+        ],
+        "first_event_seconds": 28.812000000005355,
+        "first_visible_seconds": 28.812000000005355,
+        "last_event_seconds": 39.453000000008615,
+        "visible_character_count": 11,
+        "reasoning_character_count": 0,
+        "visible_sha256": "4862e17f0ffee0102fc470e08daa047f59158f4463a4ff234c3bbe1bfbac1b71",
+        "complete_last_line": true
+      },
+      "native_render": {
+        "template_sha256": "bd17d0b801b401e74092e564dd717188211ac349ef4e1e06c76f5f94eeb355a9",
+        "tokens": 45
+      },
+      "effort": {
+        "applied_off_render_sha256": "bd17d0b801b401e74092e564dd717188211ac349ef4e1e06c76f5f94eeb355a9",
+        "off_settings": {
+          "enable_thinking": false,
+          "medium_effort": false
+        },
+        "opposite_render_sha256": "ea5933235c2dfbefdc63e16cd3afb41649c47a4dbb7e2ad93eb9ce40df46dbc8"
+      }
+    }
+  },
+  "scope": "Text-only literal qualification. File grounding, coding, context reuse, editor, vision and other effort modes remain open."
+}
