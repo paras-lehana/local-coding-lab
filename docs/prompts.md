@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue file-use grading from archived streams.** The
+owner wants verifiable file and instruction results for the active
+campaign. Added a route check that binds each claimed return to a previous
+emitted call and records the incoming sources for every read turn.
+Recovered seven real workflows without a model reload. Current native file
+replays remain registered behind their predecessors.
+[Route evidence](../reports/2026-12-13-file-probe-archived-route-order.json)
+
 **13 December · continue the compact file-use checklist.** The owner asked
 for autonomous progression through all combinations as RAM allows. Pinned
 the original Qwen3.5-0.8B instructions and staged the matched Q6/Q8 known-path

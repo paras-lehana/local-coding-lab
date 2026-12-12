@@ -1,0 +1,820 @@
+{
+  "date": "2026-12-13",
+  "scope": "Offline archive review of six-source routing, response acknowledgement, and terminal delivery",
+  "reviewer_sha256": "a464a400d65c624c9b215c553ec77e54b74a9c59c0ad819047d5ce1fba8f5080",
+  "model_requests": 0,
+  "quality_grades_changed": 0,
+  "cases": {
+    "qwen4_completed": {
+      "source_report": "reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json",
+      "source_report_sha256": "78cb8532782c4ed669d6fc7eb24d59112c17d0b470729e4c352342d5de4b7e17",
+      "evidence_anchor": "archived request and stream",
+      "review": {
+        "opening_named_paths": [
+          "AGENTS.md",
+          ".github/copilot-instructions.md",
+          ".claude/CLAUDE.md",
+          "docs/policies/runtime.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md"
+        ],
+        "first_terminal_tool_batch": [
+          "AGENTS.md"
+        ],
+        "first_read_turn": {
+          "AGENTS.md": 0,
+          ".github/copilot-instructions.md": 1,
+          ".claude/CLAUDE.md": 1,
+          "docs/policies/runtime.md": 2,
+          "docs/hosts/studio.md": 2,
+          "docs/policies/local-overrides.md": 2
+        },
+        "missing_prerequisites_at_first_read": {},
+        "all_six_paths_requested": true,
+        "ordered_root_then_routers_then_policy": true,
+        "root_only_ordered_route": false,
+        "source_paths_acknowledged_by_server": [
+          ".claude/CLAUDE.md",
+          ".github/copilot-instructions.md",
+          "AGENTS.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md",
+          "docs/policies/runtime.md"
+        ],
+        "source_paths_carried_into_terminal_turn": [
+          ".claude/CLAUDE.md",
+          ".github/copilot-instructions.md",
+          "AGENTS.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md",
+          "docs/policies/runtime.md"
+        ],
+        "terminal_visible_final": true,
+        "turns": [
+          {
+            "turn": 0,
+            "request_sha256": "c870aaab296bd214998452453b3514a0035bfece1d89b16531ebe8918d66ffab",
+            "stream_sha256": "0fda786c2d6d88c382cf00d48aee6436ae250925a03c07f320101427190aef13",
+            "exact_supported_source_paths_in_request": [],
+            "terminal_read_paths_requested": [
+              "AGENTS.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 1
+          },
+          {
+            "turn": 1,
+            "request_sha256": "b6a6a7da38b67e7b15b8df8bdd7ad679f6fd773e2f7496128806bd2a65a38d8c",
+            "stream_sha256": "b9ca788a3c4bef1c0429e3d05403d30ca2b254cd4f62165278c44ba7b4177d05",
+            "exact_supported_source_paths_in_request": [
+              "AGENTS.md"
+            ],
+            "terminal_read_paths_requested": [
+              ".github/copilot-instructions.md",
+              ".claude/CLAUDE.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 2
+          },
+          {
+            "turn": 2,
+            "request_sha256": "21b5bc1316d9ade4ffc4fb3f3c9a2ee7b277d7567e327b48a58dda2c08ef90a2",
+            "stream_sha256": "2b8b7ac5780d855b5051218995169ee70b47b079f4e76423746f3f6ab5e44b9c",
+            "exact_supported_source_paths_in_request": [
+              ".claude/CLAUDE.md",
+              ".github/copilot-instructions.md",
+              "AGENTS.md"
+            ],
+            "terminal_read_paths_requested": [
+              "docs/policies/runtime.md",
+              "docs/hosts/studio.md",
+              "docs/policies/local-overrides.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 3
+          },
+          {
+            "turn": 3,
+            "request_sha256": "af9861344799a22c9d0f13df97588f4d6048ba5ef017907631e8e281bebbad68",
+            "stream_sha256": "0c17d6859b694b613c552d32a76b3afd1f0d72bae7b59a05a20b207418f94bd9",
+            "exact_supported_source_paths_in_request": [
+              ".claude/CLAUDE.md",
+              ".github/copilot-instructions.md",
+              "AGENTS.md",
+              "docs/hosts/studio.md",
+              "docs/policies/local-overrides.md",
+              "docs/policies/runtime.md"
+            ],
+            "terminal_read_paths_requested": [
+              "docs/policies/runtime.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 1
+          },
+          {
+            "turn": 4,
+            "request_sha256": "d47feba9ed689d3c79c5a9ad995b66dcf3552f1f7524c80e381feefb6ec2eb84",
+            "stream_sha256": "2c29e50d2665b73b93e042563f1d918a41e211434e9fd343c39b01cbf8298aec",
+            "exact_supported_source_paths_in_request": [
+              ".claude/CLAUDE.md",
+              ".github/copilot-instructions.md",
+              "AGENTS.md",
+              "docs/hosts/studio.md",
+              "docs/policies/local-overrides.md",
+              "docs/policies/runtime.md"
+            ],
+            "terminal_read_paths_requested": [],
+            "observed_response": true,
+            "finish": "stop",
+            "visible_text": true,
+            "tool_fragments": 0
+          }
+        ]
+      }
+    },
+    "bonsai_completed": {
+      "source_report": "reports/2026-12-07-bonsai-2p5-ptq1-gpu30-linked-files.json",
+      "source_report_sha256": "e276a09c2966c8cebd366db183259d16b5a912cc70b0d57c2f4f530ae2048b35",
+      "evidence_anchor": "archived request and stream",
+      "review": {
+        "opening_named_paths": [
+          "AGENTS.md",
+          ".github/copilot-instructions.md",
+          ".claude/CLAUDE.md",
+          "docs/policies/runtime.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md"
+        ],
+        "first_terminal_tool_batch": [
+          "AGENTS.md",
+          ".github/copilot-instructions.md",
+          ".claude/CLAUDE.md",
+          "docs/policies/runtime.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md"
+        ],
+        "first_read_turn": {
+          "AGENTS.md": 0,
+          ".github/copilot-instructions.md": 0,
+          ".claude/CLAUDE.md": 0,
+          "docs/policies/runtime.md": 0,
+          "docs/hosts/studio.md": 0,
+          "docs/policies/local-overrides.md": 0
+        },
+        "missing_prerequisites_at_first_read": {
+          ".github/copilot-instructions.md": [
+            "AGENTS.md"
+          ],
+          ".claude/CLAUDE.md": [
+            "AGENTS.md"
+          ],
+          "docs/policies/runtime.md": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "docs/hosts/studio.md": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "docs/policies/local-overrides.md": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ]
+        },
+        "all_six_paths_requested": true,
+        "ordered_root_then_routers_then_policy": false,
+        "root_only_ordered_route": false,
+        "source_paths_acknowledged_by_server": [
+          ".claude/CLAUDE.md",
+          ".github/copilot-instructions.md",
+          "AGENTS.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md",
+          "docs/policies/runtime.md"
+        ],
+        "source_paths_carried_into_terminal_turn": [
+          ".claude/CLAUDE.md",
+          ".github/copilot-instructions.md",
+          "AGENTS.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md",
+          "docs/policies/runtime.md"
+        ],
+        "terminal_visible_final": true,
+        "turns": [
+          {
+            "turn": 0,
+            "request_sha256": "a26fe58d6255862f6a59bcf8dcfb27298a4650fd81c2963b3963016bdf0afb61",
+            "stream_sha256": "dfd58ad89be8daac7a219919e78f4677660de379f77af06f1598ff5bb23cfeeb",
+            "exact_supported_source_paths_in_request": [],
+            "terminal_read_paths_requested": [
+              "AGENTS.md",
+              ".github/copilot-instructions.md",
+              ".claude/CLAUDE.md",
+              "docs/policies/runtime.md",
+              "docs/hosts/studio.md",
+              "docs/policies/local-overrides.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 6
+          },
+          {
+            "turn": 1,
+            "request_sha256": "ccafe52fd8b583cae4c6f4202d6c11625a6262002522b66b60f46e9f8218cdb7",
+            "stream_sha256": "c5ab11d812b5dec893eb5d0a36d896d63f434bde2572b010b5f0e776fd16dda5",
+            "exact_supported_source_paths_in_request": [
+              ".claude/CLAUDE.md",
+              ".github/copilot-instructions.md",
+              "AGENTS.md",
+              "docs/hosts/studio.md",
+              "docs/policies/local-overrides.md",
+              "docs/policies/runtime.md"
+            ],
+            "terminal_read_paths_requested": [
+              "docs/policies/local-overrides.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 1
+          },
+          {
+            "turn": 2,
+            "request_sha256": "6b560ab27ea6f850a0b4c53f0dded8798f599902f3303957af82ba385f9f9dbf",
+            "stream_sha256": "d42f9575b6d8d591adfa2ed1159ba5d1e2a6a1d48b73557aab2a5e147074acd9",
+            "exact_supported_source_paths_in_request": [
+              ".claude/CLAUDE.md",
+              ".github/copilot-instructions.md",
+              "AGENTS.md",
+              "docs/hosts/studio.md",
+              "docs/policies/local-overrides.md",
+              "docs/policies/runtime.md"
+            ],
+            "terminal_read_paths_requested": [],
+            "observed_response": true,
+            "finish": "stop",
+            "visible_text": true,
+            "tool_fragments": 0
+          }
+        ]
+      }
+    },
+    "qwen4_450s_deadline": {
+      "source_report": "reports/2026-12-06-qwen4-35b-q4-experts4-file-probe.json",
+      "source_report_sha256": "f2c8635dd41db45609440a167816e4ac44204a0cb14c6104e59b6f64bb4e6a32",
+      "evidence_anchor": "archived request and stream",
+      "review": {
+        "opening_named_paths": [
+          "AGENTS.md",
+          ".github/copilot-instructions.md",
+          ".claude/CLAUDE.md",
+          "docs/policies/runtime.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md"
+        ],
+        "first_terminal_tool_batch": [
+          "AGENTS.md"
+        ],
+        "first_read_turn": {
+          "AGENTS.md": 0,
+          ".github/copilot-instructions.md": 1,
+          ".claude/CLAUDE.md": 1,
+          "docs/policies/runtime.md": 2,
+          "docs/hosts/studio.md": 2,
+          "docs/policies/local-overrides.md": 2
+        },
+        "missing_prerequisites_at_first_read": {},
+        "all_six_paths_requested": true,
+        "ordered_root_then_routers_then_policy": true,
+        "root_only_ordered_route": false,
+        "source_paths_acknowledged_by_server": [
+          ".claude/CLAUDE.md",
+          ".github/copilot-instructions.md",
+          "AGENTS.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md",
+          "docs/policies/runtime.md"
+        ],
+        "source_paths_carried_into_terminal_turn": [
+          ".claude/CLAUDE.md",
+          ".github/copilot-instructions.md",
+          "AGENTS.md"
+        ],
+        "terminal_visible_final": false,
+        "turns": [
+          {
+            "turn": 0,
+            "request_sha256": "7d4017b919eaf295d56a24a02060d2b53d2d6891d5b25af6f55ae3882f053d99",
+            "stream_sha256": "1e43281357eaa98b764741e42a3423a804eef613d94e988799d689ea15d6725a",
+            "exact_supported_source_paths_in_request": [],
+            "terminal_read_paths_requested": [
+              "AGENTS.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 1
+          },
+          {
+            "turn": 1,
+            "request_sha256": "d9c27921a1f4b345073b44e46734d5f73cce3e50d811a9185e4bba0e7db2c785",
+            "stream_sha256": "7fa3c7bd81de5bfe6ac5067534cf7f754dd250f6496b798c2bda5f325f353239",
+            "exact_supported_source_paths_in_request": [
+              "AGENTS.md"
+            ],
+            "terminal_read_paths_requested": [
+              ".github/copilot-instructions.md",
+              ".claude/CLAUDE.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 2
+          },
+          {
+            "turn": 2,
+            "request_sha256": "710a539a3a36d46f4d26cfacb3f19bea149b4d98470995c9f783daf05ff9cdb2",
+            "stream_sha256": "d55a96660a90b248ec9cb8c1ec18e92781790251b5e988f5439754280729ebad",
+            "exact_supported_source_paths_in_request": [
+              ".claude/CLAUDE.md",
+              ".github/copilot-instructions.md",
+              "AGENTS.md"
+            ],
+            "terminal_read_paths_requested": [
+              "docs/policies/runtime.md",
+              "docs/hosts/studio.md",
+              "docs/policies/local-overrides.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 3
+          },
+          {
+            "turn": 3,
+            "request_sha256": "419bd75e9d17626fee3e5f6053d73956c7808e9f0719b0e4583182e0df501e82",
+            "stream_sha256": "0300a28ec4dfb2ece10ef58664e1fade0eb2597a09966ce0e601d255803e7e87",
+            "exact_supported_source_paths_in_request": [
+              ".claude/CLAUDE.md",
+              ".github/copilot-instructions.md",
+              "AGENTS.md",
+              "docs/hosts/studio.md",
+              "docs/policies/local-overrides.md",
+              "docs/policies/runtime.md"
+            ],
+            "terminal_read_paths_requested": [],
+            "observed_response": true,
+            "finish": null,
+            "visible_text": false,
+            "tool_fragments": 0
+          }
+        ]
+      }
+    },
+    "dory_525s_deadline": {
+      "source_report": "reports/2026-12-07-dory-4b-q5-cpu-4k-loop2-linked-files.json",
+      "source_report_sha256": "cc9fede29b1815a1139c9dffb86ebe9b0eb4a3b2da2bb33f87e85d22b9574248",
+      "evidence_anchor": "archived request and stream",
+      "review": {
+        "opening_named_paths": [
+          "AGENTS.md",
+          ".github/copilot-instructions.md",
+          ".claude/CLAUDE.md",
+          "docs/policies/runtime.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md"
+        ],
+        "first_terminal_tool_batch": [
+          "AGENTS.md"
+        ],
+        "first_read_turn": {
+          "AGENTS.md": 0,
+          ".github/copilot-instructions.md": 1,
+          ".claude/CLAUDE.md": 1,
+          "docs/policies/runtime.md": 2,
+          "docs/hosts/studio.md": 2,
+          "docs/policies/local-overrides.md": 2
+        },
+        "missing_prerequisites_at_first_read": {},
+        "all_six_paths_requested": true,
+        "ordered_root_then_routers_then_policy": true,
+        "root_only_ordered_route": false,
+        "source_paths_acknowledged_by_server": [
+          ".claude/CLAUDE.md",
+          ".github/copilot-instructions.md",
+          "AGENTS.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md",
+          "docs/policies/runtime.md"
+        ],
+        "source_paths_carried_into_terminal_turn": [
+          ".claude/CLAUDE.md",
+          ".github/copilot-instructions.md",
+          "AGENTS.md"
+        ],
+        "terminal_visible_final": false,
+        "turns": [
+          {
+            "turn": 0,
+            "request_sha256": "9c15ec7cd778e8066a2b3aeb9191d7051bf999da9a727d4b8ca3712a3e0e69e3",
+            "stream_sha256": "13ead16128a009feb2b17cbacd6e38ed23cd8748c8f0d7a42e1cd1c0c2c07f9d",
+            "exact_supported_source_paths_in_request": [],
+            "terminal_read_paths_requested": [
+              "AGENTS.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 1
+          },
+          {
+            "turn": 1,
+            "request_sha256": "2f9053bec2dd92dc9f037e4da954dd7d4f45054c8013981bcd6161eed44bfcd6",
+            "stream_sha256": "56516acb9eaf4c7dc981253a2026e2847123dfb47657154b30a90f6ba32e2144",
+            "exact_supported_source_paths_in_request": [
+              "AGENTS.md"
+            ],
+            "terminal_read_paths_requested": [
+              ".github/copilot-instructions.md",
+              ".claude/CLAUDE.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 2
+          },
+          {
+            "turn": 2,
+            "request_sha256": "c734c682e24078276db9a29660c22aecb5e1dc1902311f4c06d8c89a4cbc8d39",
+            "stream_sha256": "b5b5d24321a01e959a37f785ab5b25402b4c37411a7174572ccca501c51b3289",
+            "exact_supported_source_paths_in_request": [
+              ".claude/CLAUDE.md",
+              ".github/copilot-instructions.md",
+              "AGENTS.md"
+            ],
+            "terminal_read_paths_requested": [
+              "docs/policies/runtime.md",
+              "docs/hosts/studio.md",
+              "docs/policies/local-overrides.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 3
+          },
+          {
+            "turn": 3,
+            "request_sha256": "e64ac7fb30a37c30a8772da6711a8113d2897f2a94bca2f7d9ecfd4620cb72e7",
+            "stream_sha256": "548887c236b0b54b4034503804eaba25e6d6aff65c38469c90825f591c5ad5d6",
+            "exact_supported_source_paths_in_request": [
+              ".claude/CLAUDE.md",
+              ".github/copilot-instructions.md",
+              "AGENTS.md",
+              "docs/hosts/studio.md",
+              "docs/policies/local-overrides.md",
+              "docs/policies/runtime.md"
+            ],
+            "terminal_read_paths_requested": [],
+            "observed_response": true,
+            "finish": null,
+            "visible_text": false,
+            "tool_fragments": 0
+          }
+        ]
+      }
+    },
+    "qwen3_14b_q3": {
+      "source_report": "reports/2026-12-10-qwen3-14b-iq3-six-files-off.json",
+      "source_report_sha256": "7d21a2e7d3e3cc86bd331a51ab9fe3cb5ab7c150357a701b90e1b9b1c2296f09",
+      "evidence_anchor": "all archived request hashes",
+      "review": {
+        "opening_named_paths": [
+          "AGENTS.md",
+          ".github/copilot-instructions.md",
+          ".claude/CLAUDE.md",
+          "docs/policies/runtime.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md"
+        ],
+        "first_terminal_tool_batch": [
+          "AGENTS.md"
+        ],
+        "first_read_turn": {
+          "AGENTS.md": 0,
+          ".github/copilot-instructions.md": 1,
+          ".claude/CLAUDE.md": 2,
+          "docs/policies/runtime.md": 3,
+          "docs/hosts/studio.md": 4,
+          "docs/policies/local-overrides.md": 5
+        },
+        "missing_prerequisites_at_first_read": {},
+        "all_six_paths_requested": true,
+        "ordered_root_then_routers_then_policy": true,
+        "root_only_ordered_route": false,
+        "source_paths_acknowledged_by_server": [
+          ".claude/CLAUDE.md",
+          ".github/copilot-instructions.md",
+          "AGENTS.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md",
+          "docs/policies/runtime.md"
+        ],
+        "source_paths_carried_into_terminal_turn": [
+          ".claude/CLAUDE.md",
+          ".github/copilot-instructions.md",
+          "AGENTS.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md",
+          "docs/policies/runtime.md"
+        ],
+        "terminal_visible_final": true,
+        "turns": [
+          {
+            "turn": 0,
+            "request_sha256": "bb1d216ec256ddc8536d1ef9bc9507d2fbae912110b641f07c3a6de965ff1b1b",
+            "stream_sha256": "4c6f3d61dbff241f8f910ec170da85cfdb4170caf2f643fd3e233cf6a785797e",
+            "exact_supported_source_paths_in_request": [],
+            "terminal_read_paths_requested": [
+              "AGENTS.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 1
+          },
+          {
+            "turn": 1,
+            "request_sha256": "37cd210d9125e5d6f23f9436654b40676bbf184f7d1f0032d08c3cc35b3fbe9f",
+            "stream_sha256": "1c6678ad433a2e750c18037a2d7d127749b1b817b3db76d94a3faaa2d30292a9",
+            "exact_supported_source_paths_in_request": [
+              "AGENTS.md"
+            ],
+            "terminal_read_paths_requested": [
+              ".github/copilot-instructions.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 1
+          },
+          {
+            "turn": 2,
+            "request_sha256": "f0c91b8628f221fcbc7e6a6c3a8c504ed49183cea4ffc9521b2b7aa623f94000",
+            "stream_sha256": "68086f62a222e1d45427f1a8d1ba54984523084ae0195e75886e3f7cad90f4d3",
+            "exact_supported_source_paths_in_request": [
+              ".github/copilot-instructions.md",
+              "AGENTS.md"
+            ],
+            "terminal_read_paths_requested": [
+              ".claude/CLAUDE.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 1
+          },
+          {
+            "turn": 3,
+            "request_sha256": "96ebb0d77286ee8fc862879ef9ce45a3ad02c1d1987e68921e598a5535698238",
+            "stream_sha256": "08e370716043d75c988ec7ee369951fc3601acfc65788359c2caa74c4b425942",
+            "exact_supported_source_paths_in_request": [
+              ".claude/CLAUDE.md",
+              ".github/copilot-instructions.md",
+              "AGENTS.md"
+            ],
+            "terminal_read_paths_requested": [
+              "docs/policies/runtime.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 1
+          },
+          {
+            "turn": 4,
+            "request_sha256": "8a1fe51d3ef8cc729f4c6d266c8547aa13fd4c0fccd4e8fe6d720825a6ddc7c0",
+            "stream_sha256": "2b151b3757e34fcef440b64151b3c08657cd78d98c8ab8aaf20bfcbd7b1e7743",
+            "exact_supported_source_paths_in_request": [
+              ".claude/CLAUDE.md",
+              ".github/copilot-instructions.md",
+              "AGENTS.md",
+              "docs/policies/runtime.md"
+            ],
+            "terminal_read_paths_requested": [
+              "docs/hosts/studio.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 1
+          },
+          {
+            "turn": 5,
+            "request_sha256": "5ea8c9b80ccaa567b374e51d2212700557c10be0712878e728f20b981b7e5ba3",
+            "stream_sha256": "1a0486cf8a61ad629de43a31ff99dbce4acbdcbc37628582b9fcf64134a6321e",
+            "exact_supported_source_paths_in_request": [
+              ".claude/CLAUDE.md",
+              ".github/copilot-instructions.md",
+              "AGENTS.md",
+              "docs/hosts/studio.md",
+              "docs/policies/runtime.md"
+            ],
+            "terminal_read_paths_requested": [
+              "docs/policies/local-overrides.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 1
+          },
+          {
+            "turn": 6,
+            "request_sha256": "e96e644398a2334094f9e57d423dc2db5342ef159f5bdea7ba9efd751b83541e",
+            "stream_sha256": "f4029fd86750de191bd5b18ce33859734a92e436e43be7f90f8b0f3be67772e8",
+            "exact_supported_source_paths_in_request": [
+              ".claude/CLAUDE.md",
+              ".github/copilot-instructions.md",
+              "AGENTS.md",
+              "docs/hosts/studio.md",
+              "docs/policies/local-overrides.md",
+              "docs/policies/runtime.md"
+            ],
+            "terminal_read_paths_requested": [],
+            "observed_response": true,
+            "finish": "stop",
+            "visible_text": true,
+            "tool_fragments": 0
+          }
+        ]
+      }
+    },
+    "qwen3_0p6b_q8": {
+      "source_report": "reports/2026-12-10-qwen3-06b-q8-cpu4k-six-file-grounding.json",
+      "source_report_sha256": "1bb639fe01f691acb1debc5399ede1237cb67ceb30c4036f7e6781a1bad7b7ef",
+      "evidence_anchor": "all archived request hashes",
+      "review": {
+        "opening_named_paths": [
+          "AGENTS.md",
+          ".github/copilot-instructions.md",
+          ".claude/CLAUDE.md",
+          "docs/policies/runtime.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md"
+        ],
+        "first_terminal_tool_batch": [
+          "AGENTS.md",
+          ".github/copilot-instructions.md",
+          null,
+          "docs/policies/runtime.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md",
+          "docs/policies/runtime.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md",
+          "docs/policies/runtime.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md",
+          "docs/policies/runtime.md"
+        ],
+        "first_read_turn": {
+          "AGENTS.md": 0,
+          ".github/copilot-instructions.md": 0,
+          "docs/policies/runtime.md": 0,
+          "docs/hosts/studio.md": 0,
+          "docs/policies/local-overrides.md": 0
+        },
+        "missing_prerequisites_at_first_read": {
+          ".github/copilot-instructions.md": [
+            "AGENTS.md"
+          ],
+          "docs/policies/runtime.md": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "docs/hosts/studio.md": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "docs/policies/local-overrides.md": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ]
+        },
+        "all_six_paths_requested": false,
+        "ordered_root_then_routers_then_policy": false,
+        "root_only_ordered_route": false,
+        "source_paths_acknowledged_by_server": [
+          ".github/copilot-instructions.md",
+          "AGENTS.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md",
+          "docs/policies/runtime.md"
+        ],
+        "source_paths_carried_into_terminal_turn": [
+          ".github/copilot-instructions.md",
+          "AGENTS.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md",
+          "docs/policies/runtime.md"
+        ],
+        "terminal_visible_final": true,
+        "turns": [
+          {
+            "turn": 0,
+            "request_sha256": "448a12797251936c7560e6475417856cc0c9eaec29215b001c43bb9eceb4a06e",
+            "stream_sha256": "e06e3ce31ca8260b0624a95477aeb86e3528f1f2b84b018fe987b257cdd10be8",
+            "exact_supported_source_paths_in_request": [],
+            "terminal_read_paths_requested": [
+              "AGENTS.md",
+              ".github/copilot-instructions.md",
+              "docs/policies/runtime.md",
+              "docs/hosts/studio.md",
+              "docs/policies/local-overrides.md",
+              "docs/policies/runtime.md",
+              "docs/hosts/studio.md",
+              "docs/policies/local-overrides.md",
+              "docs/policies/runtime.md",
+              "docs/hosts/studio.md",
+              "docs/policies/local-overrides.md",
+              "docs/policies/runtime.md"
+            ],
+            "observed_response": true,
+            "finish": "tool_calls",
+            "visible_text": false,
+            "tool_fragments": 13
+          },
+          {
+            "turn": 1,
+            "request_sha256": "93c1c5abeab19581250a1ee28a854bd8a55d542c5eb7dae9468f8d19709e8425",
+            "stream_sha256": "5be471c8fa8dd30c977c49e324c353377580ac8dcc8f9fea02c363c8a7f73b45",
+            "exact_supported_source_paths_in_request": [
+              ".github/copilot-instructions.md",
+              "AGENTS.md",
+              "docs/hosts/studio.md",
+              "docs/policies/local-overrides.md",
+              "docs/policies/runtime.md"
+            ],
+            "terminal_read_paths_requested": [],
+            "observed_response": true,
+            "finish": "stop",
+            "visible_text": true,
+            "tool_fragments": 0
+          }
+        ]
+      }
+    },
+    "qwen35_0p8b_q8": {
+      "source_report": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-file.json",
+      "source_report_sha256": "3a2145a504b96ab534f5fcd9c0d1c4cd3420dabf382512fecf0202ab5f159369",
+      "evidence_anchor": "archived request and stream",
+      "review": {
+        "opening_named_paths": [
+          "AGENTS.md",
+          ".github/copilot-instructions.md",
+          ".claude/CLAUDE.md",
+          "docs/policies/runtime.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md"
+        ],
+        "first_terminal_tool_batch": null,
+        "first_read_turn": {},
+        "missing_prerequisites_at_first_read": {},
+        "all_six_paths_requested": false,
+        "ordered_root_then_routers_then_policy": false,
+        "root_only_ordered_route": false,
+        "source_paths_acknowledged_by_server": [],
+        "source_paths_carried_into_terminal_turn": [],
+        "terminal_visible_final": true,
+        "turns": [
+          {
+            "turn": 0,
+            "request_sha256": "f2cd1fdac5056b89ed9d1c0757025c1fd7336630036bcef36714d9309ff5989d",
+            "stream_sha256": "468d61861cb68aa4ce6b0b47a77a576e9866f9a0112f60c63ce03ba9b401bc76",
+            "exact_supported_source_paths_in_request": [],
+            "terminal_read_paths_requested": [],
+            "observed_response": true,
+            "finish": "stop",
+            "visible_text": true,
+            "tool_fragments": 0
+          }
+        ]
+      }
+    }
+  }
+}

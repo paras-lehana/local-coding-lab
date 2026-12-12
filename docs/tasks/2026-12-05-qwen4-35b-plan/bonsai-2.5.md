@@ -1,5 +1,11 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**13 December · archived file-route check.** The first response requested
+all six listed paths before any source body arrived. All six exact returns
+later reached finished requests, and the original final grade stands.
+The separate root-only test remains open.
+[Wire evidence](../../../reports/2026-12-13-file-probe-archived-route-order.json)
+
 **13 December · verify the source of the completion-time difference.** The
 archived known-path comparison reconstructs all eight turns across Bonsai and
 Qwen4. Bonsai requested all six named files in its first response, before it

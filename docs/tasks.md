@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · recover native file-route evidence.** Added the offline
+route reviewer and checked seven archived responses. Four followed the
+root-router-policy order, with two visible finals and two timeouts. All
+seven had known-path openings. The report keeps route, acknowledged source
+delivery and terminal visible answers separate.
+[Exact evidence](../reports/2026-12-13-file-probe-archived-route-order.json)
+
 **13 December · add the compact matched file probes.** Verified the exact
 opening requests and native-template render hashes across both weight
 precisions. Measured a 157-byte opening difference from the path-list

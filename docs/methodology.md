@@ -51,6 +51,23 @@ cases, all six returned sources appeared in requests with native stream
 events. Three appeared in follow-up turns with a recorded finish reason.
 [Native archive and authored controls](../reports/2026-12-13-file-probe-followup-delivery-controls.json)
 
+For archived file probes, run the route reviewer on the folder containing
+`sources.json`, `request-00.json` and the matching `stream-00.jsonl` sequence:
+
+```powershell
+python scripts/review_file_probe_route.py --run local-data/my-file-probe --output local-data/route-review.json
+```
+
+The reviewer reconstructs earlier emitted tool calls, then matches exact
+line-numbered returns in later requests. An ordered route starts with only
+the root read. Each router's first read requires the returned root in that
+request. Each policy's first read requires the root and both routers.
+The report checks the whole opening payload for supplied path names, including
+tool definitions and path enums. It records terminal tool requests, exact returns
+in acknowledged and finished requests, and visible final delivery separately.
+Use the same route check on the root-only arm before assigning discovery
+credit. [Seven native archive reviews](../reports/2026-12-13-file-probe-archived-route-order.json)
+
 **Failed-read recovery in VS Code.** The Lantern retry fixture starts with an
 already-working prior revision of a Python file. Try three separate, fresh
 editor sessions with the same user prompt. Attach only `AGENTS.md`. In

@@ -1,5 +1,15 @@
 # Current model comparison
 
+**13 December · seven archived file routes reconstructed.** Every opening
+named all six paths. Qwen4 Q4 and Qwen3-14B IQ3_XXS followed the root and
+routers before opening the policies, received all six exact sources in
+finished requests and delivered a final. The shorter Qwen4 and Dory 4B
+runs followed that order and timed out. Both carried all six sources into
+acknowledged requests, with three in finished turns. Bonsai received all six
+and finished after requesting them together. Qwen3-0.6B Q8 received five,
+and Qwen3.5-0.8B Q8 received none. Existing fact and citation grades stand.
+[Per-turn route evidence](../reports/2026-12-13-file-probe-archived-route-order.json)
+
 **13 December · separate reading supplied paths from discovering them.** The
 same six-path opening prompt led Bonsai 2.5 to request all six files before
 receiving `AGENTS.md`. Qwen4 opened the root, then the two linked instruction

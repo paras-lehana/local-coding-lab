@@ -1,5 +1,12 @@
 # NVIDIA Dory 4B Q5_K_M · Windows CPU comparison
 
+**13 December · verify the file order in the 525-second archive.** Dory
+asked for the root, then the two instruction routers, then the three
+policies. Six exact file returns reached acknowledged requests, with three
+carried into finished responses. A final-answer grade remains unset after
+the deadline. All six paths appeared in the opening question.
+[Wire evidence](../../../reports/2026-12-13-file-probe-archived-route-order.json)
+
 **13 December · verify which file returns reached a terminal turn.** In the
 original 525-second, two-loop f16 workflow, all six exact tool returns appeared
 in requests with a native stream event. Only the root and two instruction

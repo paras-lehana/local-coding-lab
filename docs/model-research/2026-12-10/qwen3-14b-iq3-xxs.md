@@ -1,5 +1,11 @@
 # Qwen3-14B IQ3_XXS on the compact CPU profile
 
+**13 December · verify the thinking-off file order.** The first four
+read turns opened the root, `.github`, `.claude` and the first policy in
+that order. The remaining policies followed, and all six exact returns
+reached terminal responses. The known-path workflow's existing **6/9 facts**
+and **5/8 citations** grades stand. [Wire evidence](../../../reports/2026-12-13-file-probe-archived-route-order.json)
+
 **11 December · storage rotation.** The controller removed this exact inactive **5.94 GB** GGUF after confirming its full SHA-256, pinned restore prefix and six deployment configurations. That made space for K2 Q1_0. The content and outstanding tests remain recorded here. To repeat this profile, restore only the pinned IQ3_XXS file and verify its full hash. [Exact rotation and restore evidence](../../../reports/2026-12-11-qwen32-coding-page-lists-and-k2-handoff.json) · [Pinned download and incomplete checklist](../../../reports/2026-12-11-k2-q1-qwen14-scoped-weight-handoff.json)
 
 **11 December.** At a matched 2 GiB working-set ceiling, one 4K CPU slot, 640 MiB f16 KV and byte-identical first request, thinking off delivered six exact file bodies across seven requests. The last stream contained **697 visible characters** before the **1,200.22 s** deadline. The capped-thinking run reached one exact tool return and emitted no visible final before its **1,200.17 s** deadline. Both lack a terminal answer, so neither earns a fact or citation grade. Thinking off is the more useful next control for this checkpoint. Increasing the ceiling needs a new headroom check. [Exact paired input and closure evidence](../../../reports/2026-12-11-qwen3-14b-iq3-2p0-matched-thinking-files.json)

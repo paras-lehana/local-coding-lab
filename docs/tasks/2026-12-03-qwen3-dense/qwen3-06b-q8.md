@@ -1,5 +1,11 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**13 December · verify the original file route.** The opening response
+requested all five valid paths before receiving the root. It included
+a separate unsuccessful router lookup. Five exact sources reached the
+terminal response. The exact `.claude/CLAUDE.md` never reached the model
+in this run. [Wire evidence](../../../reports/2026-12-13-file-probe-archived-route-order.json)
+
 **13 December · Qwen3 Q8 deduplication saves prefill and loses final delivery.** Removing seven byte-identical successful read returns reduced the cold request from **2,698 to 1,460** tokens and prefill from **24.612 to 11.373 s**. Five distinct file bodies and the same incorrect Claude-router lookup stayed in both inputs. The original closed in **38.610 s** with parseable JSON, a failed schema, **3/9 facts**, and **0/8 citations**. The shortened request closed its stream in **15.640 s** with three requests for files already present and no visible final. No returned call executed. Both runs reused zero cached tokens and the owned Job closed with unchanged Windows stopping records. Test source compaction against final delivery and grounding as well as prefill. [Native pair and grade](../../../reports/2026-12-13-qwen3-q8-tool-history-dedup-native.json)
 
 **13 December · Qwen3 Q4 native final-delivery controls finish.** At 2K CPU q8_0 and a 384-token output cap, `tool_choice: none` kept the original 1,573-token prompt and converted three repeated structured reads into three literal tool tags in **22.313 s**. Removing the catalog returned fenced JSON in **25.391 s**. Adding the final user cue returned parseable JSON in **29.297 s**. Both JSON bodies failed the strict schema, scored **3/9 facts and 0/8 citations**, and made five wrong default substitutions. All three received the same six files and executed zero new reads. The owned Job closed and restored the admission observer. [Native receipts](../../../reports/2026-12-13-six-file-final-delivery-native-qwen3-q4.json)
