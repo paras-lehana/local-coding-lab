@@ -1,0 +1,96 @@
+{
+  "schema": "local-coding-lab-qwen4-gsq-publisher-pins-v1",
+  "recorded_at": "2026-12-12T13:34:30+05:30",
+  "source_notes": {
+    "evaluation": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/tree/5ad37d0645bfce69cab202c1077fad1243e25bed",
+    "table": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/discussions/14",
+    "kv": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/discussions/35",
+    "effort": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/discussions/17"
+  },
+  "artifacts": {
+    "trunk": {
+      "repo": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "revision": "5ad37d0645bfce69cab202c1077fad1243e25bed",
+      "path": "Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+      "bytes": 15537914144,
+      "publisher_sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033",
+      "prefix": {
+        "publisher_206_content_range": "bytes 0-4095/15537914144",
+        "prefix_bytes": 4096,
+        "prefix_sha256": "8083c99f3a164fb3f5423e0e0373f09c6b41e9bd018b7f55f6361b00f2347f9b",
+        "gguf_tensor_count": 911,
+        "gguf_metadata_count": 68
+      }
+    },
+    "bf16_table": {
+      "repo": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "revision": "5ad37d0645bfce69cab202c1077fad1243e25bed",
+      "path": "ngram/Qwen4-35B-A3B-ngram-BF16.gguf",
+      "bytes": 40960917696,
+      "publisher_sha256": "7acac59cc1bc60d702b85cb99bee81f9912a011b91e6051f836af5d45f70ad49",
+      "prefix": {
+        "publisher_206_content_range": "bytes 0-4095/40960917696",
+        "prefix_bytes": 4096,
+        "prefix_sha256": "92b403bc7483111e28a36620dcff971f59607cafad466f6d037f4daf57bb288c",
+        "gguf_tensor_count": 1,
+        "gguf_metadata_count": 3
+      }
+    },
+    "q8_table": {
+      "repo": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "revision": "5ad37d0645bfce69cab202c1077fad1243e25bed",
+      "path": "ngram/Qwen4-35B-A3B-ngram-Q8_0.gguf",
+      "bytes": 21760487616,
+      "publisher_sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e",
+      "prefix": {
+        "publisher_206_content_range": "bytes 0-4095/21760487616",
+        "prefix_bytes": 4096,
+        "prefix_sha256": "bc0fc76e7e82fbe20f1812767cb6ee7ed540ae6827546d790bb6d328520dce36",
+        "gguf_tensor_count": 1,
+        "gguf_metadata_count": 3
+      }
+    },
+    "unsloth_q6_stock_table": {
+      "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+      "revision": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
+      "path": "UD-Q6_K_XL/Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf",
+      "bytes": 21760487616,
+      "publisher_sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e",
+      "prefix": null
+    },
+    "unsloth_q8_stock_table": {
+      "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+      "revision": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
+      "path": "UD-Q8_K_XL/Qwen4-35B-A3B-UD-Q8_K_XL-00002-of-00002.gguf",
+      "bytes": 21760487616,
+      "publisher_sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e",
+      "prefix": null
+    }
+  },
+  "capacity": {
+    "e_drive_free_at_probe_bytes": 13600399360,
+    "retained_reserve_bytes": 13421772800,
+    "bf16_table": {
+      "new_bytes_if_neither_file_present": 56498831840,
+      "minimum_free_including_reserve_if_neither_file_present": 69920604640,
+      "additional_free_needed_at_probe": 56320205280
+    },
+    "q8_table": {
+      "new_bytes_if_neither_file_present": 37298401760,
+      "minimum_free_including_reserve_if_neither_file_present": 50720174560,
+      "additional_free_needed_at_probe": 37119775200
+    },
+    "q8_table_already_verified_and_reusable_trunk_retry": {
+      "minimum_free_including_reserve": 28959686944,
+      "additional_free_needed_at_probe": 15359287584
+    }
+  },
+  "test_order": [
+    "Finish the installed editor and the fixed IQ4_NL Unsloth trunk comparison.",
+    "Qualify IQ3_XXS on a Qwen4-capable loader with BF16 lookup table, one slot, drafting off and matched CPU cache placement.",
+    "Use the exact Q8_0 shared lookup table as the paired disk-constrained condition. Qualify Q8_0 first only if BF16 cannot fit, and label its results accordingly.",
+    "Compare f16 and q8_0 evaluator KV at equivalent occupied input, then try smaller K/V only if needed. Keep effort, n-gram table, exact input and slot count fixed.",
+    "Match high with a 512 reasoning cap and xhigh with the same output and elapsed budgets. Compare visible source delivery, exact saved edits, fresh-rule grounding and isolated code separately."
+  ],
+  "pending": "Native loads and quality comparisons are pending. No weight files were written."
+}
