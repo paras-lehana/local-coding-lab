@@ -1,5 +1,12 @@
 # Experiment coverage ledger
 
+**13 December · searchable file-route evidence.** The current 366-column
+export shows how many source paths the original request named, whether first read
+order followed the exact returned prerequisites, and how many source
+returns reached acknowledged and finished requests. These measures can
+be populated from a closed tool archive independently of final-answer
+quality. [Current matrix](../reports/2026-12-13-experiment-tables-file-route-audit-v1/index.md)
+
 The [9 December tables](../reports/2026-12-09-experiment-tables-research-and-editor-v1/index.md) contain 1,351 rows and 304 columns. Offline token measurements and live model requests have separate entries. The [current plan](tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md) identifies which missing checks affect deployment.
 
 `campaign.py` tracks which model/configuration/metric combinations were planned,

@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · publish archived route measurements in the matrix.** Bound
+seven wire reviews to the exact earlier configurations. Four new columns
+preserve path exposure, route order, acknowledged source returns and
+returns carried into finished turns. Retained all 1,709 older seals and
+published 1,716 evidence snapshots across 1,810 configurations.
+[Adoption and outcome links](../reports/2026-12-13-file-route-audit-canonical-adoption.json)
+
 **13 December · widen disk headroom for the live queue.** Compressed
 768 published table pages in place after matching their committed Git
 blobs. Rechecked exact bytes and file identity. E: gained about 249 MiB

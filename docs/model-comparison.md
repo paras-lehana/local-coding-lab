@@ -9,6 +9,7 @@ acknowledged requests, with three in finished turns. Bonsai received all six
 and finished after requesting them together. Qwen3-0.6B Q8 received five,
 and Qwen3.5-0.8B Q8 received none. Existing fact and citation grades stand.
 [Per-turn route evidence](../reports/2026-12-13-file-probe-archived-route-order.json)
+· [Four route and source-delivery columns](../reports/2026-12-13-experiment-tables-file-route-audit-v1/index.md)
 
 **13 December · separate reading supplied paths from discovering them.** The
 same six-path opening prompt led Bonsai 2.5 to request all six files before

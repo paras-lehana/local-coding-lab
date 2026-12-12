@@ -1,5 +1,16 @@
 # Experiment coverage index
 
+**13 December · add verified instruction-route measurements.** The matrix
+now contains **1,716 evidence snapshots across 1,810 configurations**.
+Seven archived file workflows add four measures for opening path exposure,
+read order, exact sources in acknowledged requests, and sources carried
+into finished turns. The other 1,803 configurations show `not-tried` in
+those columns. All 1,709 prior seals and the original grades stand. The
+seven added snapshots are offline reviews of earlier model responses.
+[Updated tables](../reports/2026-12-13-experiment-tables-file-route-audit-v1/index.md)
+· [Manifest](../reports/2026-12-13-experiment-tables-file-route-audit-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-13-file-route-audit-canonical-adoption.json)
+
 **13 December · attach two Flint 1.1 sampler grades.** The matrix now has
 **1,709 attempts across 1,810 configurations**. The existing sampler rows
 show **4/34** behavior checks on Python TTL/LRU and **24/26** on TypeScript.

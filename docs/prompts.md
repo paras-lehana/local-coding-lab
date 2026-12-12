@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the verified model checklist.** The owner wants
+the full configuration matrix to reflect completed checks while the
+native comparisons wait for RAM. Adopted seven archived file-route
+observations on their exact original profiles, with four new columns.
+Existing grades stand and other configurations remain untried on those
+measures. [Exact adoption](../reports/2026-12-13-file-route-audit-canonical-adoption.json)
+
 **13 December · preserve room for native results.** The owner wants
 safe resource recovery while continuing the complete model checklist.
 Verified six live observers. Used reversible NTFS compression on
