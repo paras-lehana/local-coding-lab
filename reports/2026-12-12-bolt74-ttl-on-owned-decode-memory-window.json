@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-12",
+  "pair": "Bolt 74B Python TTL/LRU. Same native process and 2.5 GiB working-set ceiling, one 4K CPU f16 slot.",
+  "changed_request_field": "chat_template_kwargs",
+  "rendered_tokens_each": 178,
+  "off": {
+    "observation": "visible Python decode",
+    "witness_sha256": "832f710a12f07de0e3993fa71f58df5bc8d8bce130b01a90fe5e9fd31e0884cd",
+    "request_sha256": "a2824a29373126f0a51958b5a1a67dff2e5ef3f8295a8ba0ebf90874e0d7fc48",
+    "approx_first_sample_request_age_seconds": 439.8237549,
+    "samples": 7,
+    "median_host_e_logical_read_mib_s": 61.909719640068424,
+    "median_host_page_reads_per_second": 1985.0772167273992,
+    "median_working_set_gib": 2.4998550415039062,
+    "median_available_ram_gib_from_nearest_native_guard_samples": 4.224998474121094
+  },
+  "on": {
+    "observation": "reasoning decode with no visible code during sample",
+    "witness_sha256": "3916beee58c1a9f98a58ca0b03e9a6dd5e0b45b0666b537a901cb019c734b817",
+    "request_sha256": "22df71a0314bb045007240273eb3cc49b1550011917cc12cd96b94e0adadd33c",
+    "request_creation_to_first_and_last_sample_seconds": [
+      504.59356749999995,
+      521.7083031
+    ],
+    "sample_points": 8,
+    "rate_intervals": 7,
+    "median_host_e_logical_read_mib_s": 94.50201088240429,
+    "median_host_page_reads_per_second": 3460.467021712413,
+    "median_host_pages_input_per_second": 25997.95333606222,
+    "median_own_page_faults_per_second": 498567.1733998914,
+    "median_working_set_gib": 2.499767303466797,
+    "median_own_private_commit_mib": 500.1796875,
+    "median_available_ram_gib": 4.140583038330078,
+    "median_available_standby_gib": 4.115505218505859,
+    "native_cpu_seconds_delta": 58.5,
+    "stream_sample_records": 9,
+    "sse_elapsed_range_seconds": [
+      503.18700000000536,
+      522.0469999999914
+    ],
+    "live_socket_confirmed_at_both_ends": true
+  },
+  "comparison_limits": [
+    "The first attempted window stopped before any counter capture because the Windows Python launcher delegated its socket to a child process. The successful window verified both processes and the actual connection.",
+    "The successful reasoning window starts about 65 seconds later in the request and has a different decode channel.",
+    "Windows page counters are host-wide and logical reads cover all E: users. Process faults include faults satisfied without a disk read.",
+    "Standby pages are already counted as available. Nothing was closed or purged."
+  ],
+  "semantic_grade": null
+}

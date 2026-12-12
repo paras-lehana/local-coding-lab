@@ -1,0 +1,374 @@
+{
+  "recorded_at": "2026-12-12T11:18:50+05:30",
+  "scope": "Fixed-table Qwen4 precision feasibility. Bounded header reads and read-only local storage inventory.",
+  "upstream_loader": "https://github.com/ggml-org/llama.cpp/pull/31185",
+  "local_argument": "--model <pinned first trunk shard> --ple <verified standalone IQ4_NL table>",
+  "expected_loader_behavior": "Skip the missing second numbered shard, check the 911 trunk tensors plus one PLE tensor, append the external table.",
+  "local_inputs": {
+    "reports/2026-12-10-qwen4-constant-engram-precision-preflight.json": "f85cc67d8359391c92aefe8e43e496a34072d6402ed9c0c88478dfa7551544bc",
+    "reports/2026-12-10-qwen4-installed-q4-shard-and-mtp-layout.json": "d18a44360e2bbc73c5bcbfb40d1fc9518a0e5525ad37123dc61a95cdf8347815"
+  },
+  "standalone_table": {
+    "filename": "engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file",
+    "bytes": 11520258240,
+    "sha256": "da740466adc6ca45106b7bb1612a6f47be3c0079364be382c299aa001287ba2b",
+    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file",
+    "bounded_header": {
+      "bytes": 4096,
+      "prefix_sha256": "0b382cf4187d5960f93d15b62db74391002eb5f650ffa0c9d5710917805d81d5",
+      "gguf_version": 3,
+      "tensor_count": 1,
+      "tensor": "per_layer_token_embd.weight",
+      "shape": [
+        128,
+        160003584
+      ],
+      "type_enum": 20,
+      "data_offset": 192,
+      "data_bytes_to_eof": 11520258048,
+      "metadata": {
+        "split.no": 0,
+        "split.count": 1,
+        "split.tensors.count": 882
+      }
+    }
+  },
+  "table_copy_preflight": {
+    "reference_shard": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+    "offset_bytes": 302031424,
+    "publisher_header_bytes": 192,
+    "matching_local_payload_prefix_bytes": 3904,
+    "rebuilt_4k_prefix_sha256": "0b382cf4187d5960f93d15b62db74391002eb5f650ffa0c9d5710917805d81d5",
+    "entire_publisher_sha256_match_required": true,
+    "full_table_written": false,
+    "minimum_free_bytes_for_copy_with_reserve": 24942031040
+  },
+  "fixed_table_candidates": {
+    "UD-Q4_K_M": {
+      "trunk": {
+        "filename": "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+        "bytes": 23664328800,
+        "sha256": "d37d19099ff3c2eebc58c0bea9e0919fb4a1a4697d61e6081660762489b5f433",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+        "bounded_header": {
+          "bytes": 4096,
+          "prefix_sha256": "7a7eb845299466d83a1ea1b46a5fa2f56af487fea89473d4f2e64ada533eac19",
+          "gguf_version": 3,
+          "tensor_count": 911,
+          "architecture_ascii_markers": [
+            "qwen4exp"
+          ]
+        }
+      },
+      "verified_trunk_directory": {
+        "metadata": {
+          "general.architecture": "qwen4exp",
+          "split.no": 0,
+          "split.tensors.count": 912,
+          "split.count": 2
+        },
+        "backbone_tensor_count": 911,
+        "directory_end_offset": 11006548,
+        "lookup_tensor_in_trunk": false,
+        "range_bytes": 12582912,
+        "range_sha256": "61a7c0c380790c67c7ae547f6f9905c28958e67e450f0ba3ecd96d0ba5c302b5",
+        "whole_trunk_sha256": "d37d19099ff3c2eebc58c0bea9e0919fb4a1a4697d61e6081660762489b5f433",
+        "full_weight_downloaded": false
+      },
+      "stock_table_precision": "IQ4_NL",
+      "verified_stock_table_shard": {
+        "filename": "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf",
+        "bytes": 11520258240,
+        "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf",
+        "bounded_header": {
+          "bytes": 4096,
+          "prefix_sha256": "9ccdb637c1bd540312c487c4dfeac4d08a90ee28885def96d72cc43d1be3b341",
+          "gguf_version": 3,
+          "tensor_count": 1,
+          "tensor": "per_layer_token_embd.weight",
+          "shape": [
+            128,
+            160003584
+          ],
+          "type_enum": 20,
+          "data_offset": 192,
+          "data_bytes_to_eof": 11520258048,
+          "metadata": {
+            "split.no": 1,
+            "split.count": 2,
+            "split.tensors.count": 912
+          }
+        }
+      },
+      "fixed_table_total_bytes": 35184587040,
+      "fixed_table_required_free_bytes_with_reserve": 48606359840,
+      "required_free_with_table_already_installed": 37086101600
+    },
+    "UD-Q5_K_M": {
+      "trunk": {
+        "filename": "UD-Q5_K_M/Qwen4-35B-A3B-UD-Q5_K_M-00001-of-00002.gguf",
+        "bytes": 27017822816,
+        "sha256": "c771c1adb2327a9948a272853e727b2e416a2e8f05b1f2dd4dfc73a9cb05db5d",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-Q5_K_M/Qwen4-35B-A3B-UD-Q5_K_M-00001-of-00002.gguf",
+        "bounded_header": {
+          "bytes": 4096,
+          "prefix_sha256": "7a7eb845299466d83a1ea1b46a5fa2f56af487fea89473d4f2e64ada533eac19",
+          "gguf_version": 3,
+          "tensor_count": 911,
+          "architecture_ascii_markers": [
+            "qwen4exp"
+          ]
+        }
+      },
+      "verified_trunk_directory": {
+        "metadata": {
+          "general.architecture": "qwen4exp",
+          "split.no": 0,
+          "split.tensors.count": 912,
+          "split.count": 2
+        },
+        "backbone_tensor_count": 911,
+        "directory_end_offset": 11006548,
+        "lookup_tensor_in_trunk": false,
+        "range_bytes": 12582912,
+        "range_sha256": "561e6f48217265cd024417e8429c272802aa118a457ecf54a1dc84fec506e457",
+        "whole_trunk_sha256": "c771c1adb2327a9948a272853e727b2e416a2e8f05b1f2dd4dfc73a9cb05db5d",
+        "full_weight_downloaded": false
+      },
+      "stock_table_precision": "Q5_1",
+      "verified_stock_table_shard": {
+        "filename": "UD-Q5_K_M/Qwen4-35B-A3B-UD-Q5_K_M-00002-of-00002.gguf",
+        "bytes": 15360344256,
+        "sha256": "936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-Q5_K_M/Qwen4-35B-A3B-UD-Q5_K_M-00002-of-00002.gguf",
+        "bounded_header": {
+          "bytes": 4096,
+          "prefix_sha256": "66010e2c482506ce04b41f898a2e29370d90c934a14cf2e0cdbe424a3957931d",
+          "gguf_version": 3,
+          "tensor_count": 1,
+          "tensor": "per_layer_token_embd.weight",
+          "shape": [
+            128,
+            160003584
+          ],
+          "type_enum": 7,
+          "data_offset": 192,
+          "data_bytes_to_eof": 15360344064,
+          "metadata": {
+            "split.no": 1,
+            "split.count": 2,
+            "split.tensors.count": 912
+          }
+        }
+      },
+      "fixed_table_total_bytes": 38538081056,
+      "fixed_table_required_free_bytes_with_reserve": 51959853856,
+      "required_free_with_table_already_installed": 40439595616
+    },
+    "UD-Q6_K": {
+      "trunk": {
+        "filename": "UD-Q6_K/Qwen4-35B-A3B-UD-Q6_K-00001-of-00002.gguf",
+        "bytes": 29186981984,
+        "sha256": "7a514ffeccea084e8e3713aac9b63f0df1d14c39b2aa806b845ae2645d4d550a",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-Q6_K/Qwen4-35B-A3B-UD-Q6_K-00001-of-00002.gguf",
+        "bounded_header": {
+          "bytes": 4096,
+          "prefix_sha256": "7a7eb845299466d83a1ea1b46a5fa2f56af487fea89473d4f2e64ada533eac19",
+          "gguf_version": 3,
+          "tensor_count": 911,
+          "architecture_ascii_markers": [
+            "qwen4exp"
+          ]
+        }
+      },
+      "verified_trunk_directory": {
+        "metadata": {
+          "general.architecture": "qwen4exp",
+          "split.no": 0,
+          "split.tensors.count": 912,
+          "split.count": 2
+        },
+        "backbone_tensor_count": 911,
+        "directory_end_offset": 11006548,
+        "lookup_tensor_in_trunk": false,
+        "range_bytes": 12582912,
+        "range_sha256": "5ccf226eacb863819758ba67a18314c4c64b8328878d25989c4146200aefb338",
+        "whole_trunk_sha256": "7a514ffeccea084e8e3713aac9b63f0df1d14c39b2aa806b845ae2645d4d550a",
+        "full_weight_downloaded": false
+      },
+      "stock_table_precision": "Q8_0",
+      "verified_stock_table_shard": {
+        "filename": "UD-Q6_K/Qwen4-35B-A3B-UD-Q6_K-00002-of-00002.gguf",
+        "bytes": 21760487616,
+        "sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-Q6_K/Qwen4-35B-A3B-UD-Q6_K-00002-of-00002.gguf",
+        "bounded_header": {
+          "bytes": 4096,
+          "prefix_sha256": "bc0fc76e7e82fbe20f1812767cb6ee7ed540ae6827546d790bb6d328520dce36",
+          "gguf_version": 3,
+          "tensor_count": 1,
+          "tensor": "per_layer_token_embd.weight",
+          "shape": [
+            128,
+            160003584
+          ],
+          "type_enum": 8,
+          "data_offset": 192,
+          "data_bytes_to_eof": 21760487424,
+          "metadata": {
+            "split.no": 1,
+            "split.count": 2,
+            "split.tensors.count": 912
+          }
+        }
+      },
+      "fixed_table_total_bytes": 40707240224,
+      "fixed_table_required_free_bytes_with_reserve": 54129013024,
+      "required_free_with_table_already_installed": 42608754784
+    }
+  },
+  "disk": {
+    "free_sample_bytes": 13744193536,
+    "retained_reserve_bytes": 13421772800,
+    "cluster_bytes": 4096,
+    "donor_projections_only": {
+      "bolt74": {
+        "relative_weight_path": "bolt74-official-text-e0fecb6/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+        "logical_bytes": 22018326528,
+        "conservative_reclaim_bytes": 22018326528,
+        "source_report": "reports/2026-12-12-bolt74-rotation-recovered-and-transfer-start.json",
+        "source_report_sha256": "3fafbdc077eadd2d0bf585f7bd8b19ed1a6e1b8513d12893c2137c02b311d451",
+        "restore_sha256": "91d63363e782c8a3d5f4be42816eba8e0d42dd2530bd07a7d0d2dc440599af75",
+        "restore_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/resolve/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf"
+      },
+      "gpt_oss20": {
+        "relative_weight_path": "gpt-oss20b-mxfp4-41e8a94/gpt-oss-20b-MXFP4.gguf",
+        "logical_bytes": 12109566624,
+        "conservative_reclaim_bytes": 12109565952,
+        "source_report": "reports/2026-12-12-gpt-oss20b-exact-rotation-and-transfer-start.json",
+        "source_report_sha256": "c05376db4cbdc0472eda687d5f604735beb42596e861338dd419b22a778b285c",
+        "restore_sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901",
+        "restore_url": "https://huggingface.co/ggml-org/gpt-oss-20b-GGUF/resolve/41e8a94d15d62070b36cf4553a0250717ecf46b8/gpt-oss-20b-MXFP4.gguf"
+      },
+      "sarvam30": {
+        "relative_weight_path": "sarvam30-indic-iq2-m-224bcb4/sarvam-30b-IQ2_M-indic.gguf",
+        "logical_bytes": 11036736448,
+        "conservative_reclaim_bytes": 11036733440,
+        "source_report": "reports/2026-12-11-sarvam30-after-inactive-weight-rotation-preflight.json",
+        "source_report_sha256": "90dcd1c9952daacd6e5331e8782007c866509249f25c18e7a3fb9b538f53c03a",
+        "restore_sha256": "c67b7b403dcdf27c08bd319125e3c4d09e45cc213d0bf4f2e4900aa2ca55d62b",
+        "restore_url": "https://huggingface.co/deepak-p-yadav/sarvam-30b-IQ2_M-indic/resolve/224bcb4aa50bf6fdd79fbbaded19dde2782e2c0c/sarvam-30b-IQ2_M-indic"
+      },
+      "sarvam_m": {
+        "relative_weight_path": "sarvam-m-iq2-8e6121e/sarvamai_sarvam-m-IQ2_XS.gguf",
+        "logical_bytes": 7207034944,
+        "conservative_reclaim_bytes": 7207034880,
+        "source_report": "reports/2026-12-10-sarvam-m-iq2-cpu4k-first.json",
+        "source_report_sha256": "e019fe1334492b206db3965d895138ddea06919014e42eb90c0a8c52a063f8e1",
+        "restore_sha256": "7ea97a1b2fa07e679be5a8526cac90219f7c9923294e502b361e6c9dcfd088c4",
+        "restore_url": "https://huggingface.co/bartowski/sarvamai_sarvam-m-GGUF/resolve/8e6121e9d6d6161a5587a5233f995ac6c89a5ed9/sarvamai_sarvam-m-IQ2_XS.gguf"
+      },
+      "lfm3_q6": {
+        "relative_weight_path": "lfm3-1p7b-q6_k-cd0c74c/LFM3-1.7B-Q6_K.gguf",
+        "logical_bytes": 1427638304,
+        "conservative_reclaim_bytes": 1427636224,
+        "source_report": "reports/2026-12-10-lfm3-official-quantization-variants.json",
+        "source_report_sha256": "be00930467f3af3ff901dd36e079bde86212625fbc2ea4588f15fd26f6b9ce83",
+        "restore_sha256": "54e1bd947c77167823d45bf495f1c3e2d226ca7fb242f83cfa141ee3a6ab55c6",
+        "restore_url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/LFM3-1.7B-Q6_K.gguf"
+      }
+    },
+    "routes": [
+      {
+        "donor_keys": [],
+        "projected_free_bytes_before_fixed_table": 13744193536,
+        "margin_after_full_arm_and_reserve_bytes": {
+          "UD-Q4_K_M": -34862166304,
+          "UD-Q5_K_M": -38215660320,
+          "UD-Q6_K": -40384819488
+        },
+        "all_three_fit_sequentially": false
+      },
+      {
+        "donor_keys": [
+          "bolt74"
+        ],
+        "projected_free_bytes_before_fixed_table": 35762520064,
+        "margin_after_full_arm_and_reserve_bytes": {
+          "UD-Q4_K_M": -12843839776,
+          "UD-Q5_K_M": -16197333792,
+          "UD-Q6_K": -18366492960
+        },
+        "all_three_fit_sequentially": false
+      },
+      {
+        "donor_keys": [
+          "bolt74",
+          "gpt_oss20"
+        ],
+        "projected_free_bytes_before_fixed_table": 47872086016,
+        "margin_after_full_arm_and_reserve_bytes": {
+          "UD-Q4_K_M": -734273824,
+          "UD-Q5_K_M": -4087767840,
+          "UD-Q6_K": -6256927008
+        },
+        "all_three_fit_sequentially": false
+      },
+      {
+        "donor_keys": [
+          "bolt74",
+          "gpt_oss20",
+          "sarvam_m"
+        ],
+        "projected_free_bytes_before_fixed_table": 55079120896,
+        "margin_after_full_arm_and_reserve_bytes": {
+          "UD-Q4_K_M": 6472761056,
+          "UD-Q5_K_M": 3119267040,
+          "UD-Q6_K": 950107872
+        },
+        "all_three_fit_sequentially": true
+      },
+      {
+        "donor_keys": [
+          "bolt74",
+          "sarvam30",
+          "sarvam_m"
+        ],
+        "projected_free_bytes_before_fixed_table": 54006288384,
+        "margin_after_full_arm_and_reserve_bytes": {
+          "UD-Q4_K_M": 5399928544,
+          "UD-Q5_K_M": 2046434528,
+          "UD-Q6_K": -122724640
+        },
+        "all_three_fit_sequentially": false
+      },
+      {
+        "donor_keys": [
+          "bolt74",
+          "sarvam30",
+          "sarvam_m",
+          "lfm3_q6"
+        ],
+        "projected_free_bytes_before_fixed_table": 55433924608,
+        "margin_after_full_arm_and_reserve_bytes": {
+          "UD-Q4_K_M": 6827564768,
+          "UD-Q5_K_M": 3474070752,
+          "UD-Q6_K": 1304911584
+        },
+        "all_three_fit_sequentially": true
+      }
+    ]
+  },
+  "execution_order": [
+    "Finish the active Bolt and Qwen4 editor queue and preserve all completion and interruption receipts.",
+    "Recheck free space and deployment dependencies. Only rotate exact idle model files after validating full restore hashes and preserving their pending work.",
+    "Keep the installed GGML Q4 deployment. Rebuild or fetch one standalone IQ4_NL table, accepting it only after the full publisher digest matches.",
+    "Run the pinned Unsloth UD-Q4_K_M, UD-Q5_K_M, and UD-Q6_K trunks in sequence. Retain and reuse that same table. Store one trunk at a time.",
+    "Use the same renderer, runtime, sampling, CPU profile, context, KV and deadlines. Keep MTP off. Verify the loader's missing-shard disposition and table mapping, then collect a short literal, the same linked-file prompt and the frozen CSV and async JavaScript regressions.",
+    "Keep stock-table deployment tests separate. Record a larger weight pack as better only after source-grounded and executable gains are verified."
+  ],
+  "files_retired": 0,
+  "full_weights_downloaded": 0,
+  "native_inference_requests": 0
+}
