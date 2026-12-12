@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-12",
+  "benchmark": "file-probe-v1",
+  "ledger_preflight": {
+    "validated_against_registry": 152,
+    "canonical_file_modified": false,
+    "exact_dry_run_sha256": "d69f66150b916aafd4fb7031085065bf3c0336e871967bcd357ca2b81d965762",
+    "adapter_sha256": "098568429aa21cc21070009bcf6083ccf73b38f363a48e52911f2dcb4b7f92c7",
+    "terminal_arms": {
+      "off": {
+        "attempt_id": "nemotron-bolt-74b-24gb.cpu8k-f16-ws2p5-file-off.r1",
+        "attempt_sha256": "3f8ba04f92d7ee6059405885ac480f8b4142198ada26d25d70ef69783ef55ab6",
+        "exact_tool_results_forwarded": 5,
+        "source_results_followed_by_completed_native_prefill": 4,
+        "native_completion": false,
+        "fact_score": null,
+        "citation_score": null
+      },
+      "on": {
+        "attempt_id": "nemotron-bolt-74b-24gb.cpu8k-f16-ws2p5-file-on.r1",
+        "attempt_sha256": "3276e6a8fe6731d82f008fceae8f72ae7e37d317da21df770f4480ba3db24326",
+        "exact_tool_results_forwarded": 3,
+        "source_results_followed_by_completed_native_prefill": 2,
+        "native_completion": false,
+        "fact_score": null,
+        "citation_score": null
+      }
+    }
+  },
+  "same_native_profile_second_turn_comparison": {
+    "off": {
+      "second_turn_prompt_tokens": 866,
+      "second_turn_reused_prefix_tokens": 656,
+      "second_turn_fresh_tokens": 210,
+      "second_turn_prefill_seconds": 129.119189,
+      "second_turn_decode_tokens": 31,
+      "second_turn_decode_seconds": 70.472553,
+      "verified_second_source": ".github/copilot-instructions.md",
+      "second_stream_sha256": "68bf51b6095c56dd3fb55427a95b1bfa5a13ca051d6913766ded69122f044f0f",
+      "cumulative_case_seconds_at_second_tool_call": 626.5
+    },
+    "on": {
+      "second_turn_prompt_tokens": 878,
+      "second_turn_reused_prefix_tokens": 668,
+      "second_turn_fresh_tokens": 210,
+      "second_turn_prefill_seconds": 137.084974,
+      "second_turn_decode_tokens": 71,
+      "second_turn_decode_seconds": 161.37636600000002,
+      "verified_second_source": ".github/copilot-instructions.md",
+      "second_stream_sha256": "26632bfd75e69a11642269ec3d5dac7290fa666a767d550365916f9c08e0ac9d",
+      "cumulative_case_seconds_at_second_tool_call": 777.1879999999946
+    },
+    "efficient": {
+      "second_turn_prompt_tokens": 906,
+      "second_turn_reused_prefix_tokens": 696,
+      "second_turn_fresh_tokens": 210,
+      "second_turn_prefill_seconds": 139.270581,
+      "second_turn_decode_tokens": 42,
+      "second_turn_decode_seconds": 97.737947,
+      "verified_second_source": ".github/copilot-instructions.md",
+      "second_stream_sha256": "75846249a8221215673bd1086faecd25ddf9e00b8b928f913497eef54beb7dd6",
+      "cumulative_case_seconds_at_second_tool_call": 758.7649999999849
+    }
+  },
+  "efficient_final_status": "running at observation",
+  "notes": "Retained prefix tokens differ by mode. All three second calls evaluated 210 new tokens. The earlier closed deadlines retain delivery counts and have no final accuracy grade."
+}
