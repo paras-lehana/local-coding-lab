@@ -1,0 +1,40 @@
+{
+  "schema": "local-coding-lab-lfm3-q6-sqlite-grammar-draft-review-v1",
+  "recorded_at": "2026-12-12T14:44:07+05:30",
+  "initial_dispatch_sha256": "05a1c54a0a6e1576be87f0fe4cc9fb007fb3378241a760f692ac878d7c4e6f9d",
+  "unchanged_native_snapshot": {
+    "state": "streaming",
+    "variant": "Q6_K",
+    "mode": "query-envelope",
+    "request_sha256": "c5225a0350797d9c6ac8181cd26cbb67a5071030dbd2184b290386205fb99e02",
+    "render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+    "rendered_tokens": 120,
+    "stream": {
+      "sse_records": 300,
+      "sse_verified_prefix_bytes": 93522,
+      "sse_prefix_sha256": "2b7bdac736e8a7b39d4caa788d644c0be57afc775c29bab12e4255283a50cf1c",
+      "sse_first_seconds": 2.875,
+      "sse_last_seconds": 180.64000000001397,
+      "first_visible_seconds": 2.875,
+      "first_reasoning_seconds": null,
+      "visible_characters": 1106,
+      "reasoning_characters": 0,
+      "visible_sha256": "a8decedc63453584a1307d3082aaca6acaccc6e65261dffb5626b6fdab9ba3cd",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    },
+    "drafts": {
+      "complete_fenced_sql_drafts": 0,
+      "distinct_exact_drafts": 0,
+      "first_draft_sha256": null
+    },
+    "behavior_grade": null
+  },
+  "first_draft_sha256_including_original_whitespace": "3f1d3017901703b1289d71bbb7ebd3fbd058ede9eb46fdf586f03e1192630615",
+  "prose_utf8_byte_offset": 584,
+  "source_review": "The inner WHERE keeps rows only when start < end. Every row in the same two window frames contributes to both COUNT expressions, so the difference is zero and the outer valid_flag = 1 rejects every surviving row. The native stream then acknowledges a revision in prose outside the query.",
+  "limits": "The source review concerns only the first draft. It assigns no behavior grade to this native request, and executed no candidate code."
+}
