@@ -1,5 +1,8 @@
 # Task log — Local Coding Lab
 
+**12 December · verified Qwen4 Continue save added to the matrix.** The original 8K CPU q8 run used two exact delivered files, saved the Python edit in 19m 03s, and passed 6/6 isolated behavior groups. The changed-rule Continue reply and Copilot save remain open. [Evidence](../reports/2026-12-12-qwen4-continue-original-save-canonical-adoption.json) · [Tables](../reports/2026-12-12-experiment-tables-qwen4-saved-editor-v1/index.md) · [Manifest](../reports/2026-12-12-experiment-tables-qwen4-saved-editor-v1/manifest.json)
+
+
 **12 December · close Bolt projector and media handoff.** Transferred and full-hash verified the pinned Bolt E4B BF16 media projector. E: retained **12.80 GiB** after the transfer. Fresh admission peaked at **4.456 GiB** against **7.25 GiB**. There were **zero native media requests**. [Exact artifact and media record](../reports/2026-12-12-bolt-e4b-projector-transfer-and-media-outcome.json)
 
 

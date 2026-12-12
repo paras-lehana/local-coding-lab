@@ -1,5 +1,8 @@
 # Experiment coverage index
 
+**12 December · verified Qwen4 Continue save added to the matrix.** The original 8K CPU q8 run used two exact delivered files, saved the Python edit in 19m 03s, and passed 6/6 isolated behavior groups. The changed-rule Continue reply and Copilot save remain open. [Evidence](../reports/2026-12-12-qwen4-continue-original-save-canonical-adoption.json) · [Tables](../reports/2026-12-12-experiment-tables-qwen4-saved-editor-v1/index.md) · [Manifest](../reports/2026-12-12-experiment-tables-qwen4-saved-editor-v1/manifest.json)
+
+
 **12 December · adopt the GPT-OSS final replay, Bolt RAM admissions and LFM3 idle cases.** The canonical ledger now contains **1,668 attempts / 1,771 configurations**. [Adoption](../reports/2026-12-12-gpt-bolt-lfm3-lifecycle-ledger-adoption.json) · [Tables](../reports/2026-12-12-experiment-tables-gpt-bolt-lfm3-lifecycle-v1/index.md) · [Manifest](../reports/2026-12-12-experiment-tables-gpt-bolt-lfm3-lifecycle-v1/manifest.json)
 
 
