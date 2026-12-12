@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**12 December · close Bolt projector and media handoff.** Transferred and full-hash verified the pinned Bolt E4B BF16 media projector. E: retained **12.80 GiB** after the transfer. Fresh admission peaked at **4.456 GiB** against **7.25 GiB**. There were **zero native media requests**. [Exact artifact and media record](../reports/2026-12-12-bolt-e4b-projector-transfer-and-media-outcome.json)
+
+
 **12 December · qualify Bolt’s spoken configuration test offline.** Two distinct synthesized clips and the audio omission share one text question. Verified exact request bytes, the pinned server parser and nine rubric checks. The projector transfer is **920.3 MiB** short with the current reserve. Native vision/audio remain open. [Fixture, source path and budget](../reports/2026-12-12-bolt-e4b-spoken-config-fixture-preflight.json)
 
 

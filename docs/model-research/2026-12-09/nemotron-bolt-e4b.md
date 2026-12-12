@@ -1,5 +1,8 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**12 December · physical projector and native media disposition.** Transferred and full-hash verified the pinned Bolt E4B BF16 media projector. E: retained **12.80 GiB** after the transfer. Fresh admission peaked at **4.456 GiB** against **7.25 GiB**. There were **zero native media requests**. [Verified result](../../../reports/2026-12-12-bolt-e4b-projector-transfer-and-media-outcome.json)
+
+
 **12 December · spoken configuration fixture.** The prepared original,
 replacement and omitted-audio requests share the same question and sampler.
 Two synthetic mono WAVs carry different labels and retry counts. The pinned

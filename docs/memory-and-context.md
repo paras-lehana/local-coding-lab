@@ -1,5 +1,8 @@
 # RAM, VRAM, quantization and context
 
+**12 December · close Bolt projector and media handoff.** Transferred and full-hash verified the pinned Bolt E4B BF16 media projector. E: retained **12.80 GiB** after the transfer. Fresh admission peaked at **4.456 GiB** against **7.25 GiB**. There were **zero native media requests**. [Exact artifact and media record](../reports/2026-12-12-bolt-e4b-projector-transfer-and-media-outcome.json)
+
+
 **12 December · check idle RAM and queue the next eligible profile.** Three idle samples gave **2.996 GiB** median available RAM, including **2.872 GiB** standby. The ownership screen found no lab engine or workbench to release. The quoted-label follow-up deferred at **3.082 GiB** against **5.25 GiB**, before native work. An owned observer looks for two consecutive eligible samples before handing off to Qwen4 Continue, the LFM3 Q6 comparison, or the Q4 prompt wording control. [Measured idle window and admission](../reports/2026-12-12-lab-idle-ram-audit-and-next-lane.json)
 
 

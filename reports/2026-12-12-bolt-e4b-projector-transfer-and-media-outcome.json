@@ -1,0 +1,47 @@
+{
+  "media_admission_outcome": "capacity-deferred",
+  "media_terminal_sha256": "586c6ce02779345d9c45cbe74f77a2b2c2ab01aa48aea719ce90b669c1e86b8f",
+  "exact_transfer_outcome": "transfer-verified",
+  "transfer_result_sha256": "dd716077fd6f68e9e3c78327ef5e199ce373f6cb45d5f94cc146baa97c67bed9",
+  "media_plan_sha256": "50282d0dde5eb0c10dca61b33cafdee64b4ca95311373eb18250bdaf9311200e",
+  "transfer_plan_sha256": "8822ad862462646c079b740f374c1540fd6e97d5e139557d18777c8b3a0b698a",
+  "projector": {
+    "artifact": {
+      "filename": "Nemotron-3.5-Bolt-E4B-mmproj-BF16.gguf",
+      "bytes": 991551840,
+      "sha256": "c63a6789192d19d8880b0a63c2d56cbda10a3e8f647ed3fd25deceb0bd00244b",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/resolve/f42033d1f1cbbb6c01610ee05d33644e7a611f49/Nemotron-3.5-Bolt-E4B-mmproj-BF16.gguf"
+    },
+    "relative_models_path": "nemotron-bolt-e4b-q4-f42033d/Nemotron-3.5-Bolt-E4B-mmproj-BF16.gguf",
+    "post_transfer_free_bytes": 13740294144,
+    "verified": true
+  },
+  "dhir_q4_retirement": {
+    "artifact": {
+      "filename": "Dhir-2B-Q4_K_M.gguf",
+      "bytes": 1286077216,
+      "sha256": "c3c36fe99e06fc768eac5a441359785188d6be621f5beb7b5b12a0b55a57dfeb",
+      "url": "https://huggingface.co/zenteiq-ai/Dhir-2B-GGUF/resolve/47ec37e770738564032c7216d0223a2d349ef792/Dhir-2B-Q4_K_M.gguf"
+    },
+    "pre_deletion_free_bytes": 13445795840,
+    "after_exact_file_free_bytes": 14731866112,
+    "preserved_reports": {
+      "docs/tasks/2026-12-02-dhir/2026-12-02-dhir-v0.13.0.md": "5416ee836aec06586cfcd64347ad7674ca5847290836a8983db673307c93d0dc",
+      "reports/2026-12-12-dhir-full12-pair-canonical-adoption.json": "9c8bbf175ed41fa3accc627ed032807dcfb4ffc3b30b8bde9f9a32bb3f1faf66",
+      "reports/2026-12-12-dhir-q4-stock-full12-isolated.json": "3375e6d6da094893ebd45702618312b100ab85f5589369db8a92304210046ba4",
+      "reports/2026-12-12-dhir-q4-no-repack-full12-isolated-and-passive-exit.json": "a3af6fb4697644a2ced4c28849154bb3e3a06d7d1c8a8134180f3048b47510ac"
+    },
+    "still_open": [
+      "Native 16K GPU on Q4, raised-admission 4K variants",
+      "Live editor proof and finalist held-out controls",
+      "Additional planned settings remain deferred until exact restoration"
+    ],
+    "receipt_sha256": "408e4bb960595071b044592a25b04276c35bd95fdca05e2f699c0e8617f483ff"
+  },
+  "capacity": {
+    "start_floor_gib": 7.25,
+    "peak_available_gib": 4.456279754638672,
+    "samples": 61,
+    "requests": 0
+  }
+}
