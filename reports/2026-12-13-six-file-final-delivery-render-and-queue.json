@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-13",
+  "scope": "Offline native-format render and tokenizer. No model response or statement about enforced decoder behavior.",
+  "matched_archive_sha256": "406e29a40deb2ae070dd828c34f882d5e7258625116ca68695f35bf5efe7fc63",
+  "output_tokens": 384,
+  "models": {
+    "qwen3-0.6b-q4": {
+      "template_sha256": "5da44855ab7e0641774d5ed0ff0b4f89671d01df7d316e54d06557a962211cb4",
+      "arms": {
+        "auto": {
+          "request_sha256": "7e76d2ac4b725a87245055aa5ecaf09f23809d362062c8d1db1f65d8e695dfe6",
+          "render_sha256": "8e70223eab367a44917fe9ada6b86801c375d73b3630b1e4602c341fccb5ba92",
+          "token_vector_sha256": "ac031feab6db6105277dc9b6dbf4b1c79a99f1bfef42ee3c643d722d5cbf6a67",
+          "tokens": 1573,
+          "slot_2k_remaining_with_384_output": 91,
+          "exact_supplied_file_bodies": 6,
+          "documented_tool_catalog_visible": true,
+          "same_prompt_as_auto": true,
+          "same_tokens_as_auto": true,
+          "prefix_tokens_matching_auto": 1573
+        },
+        "none": {
+          "request_sha256": "358b84b66dbe9827af52c1a294d9f29037c017c5424b0418eb03238b493789e4",
+          "render_sha256": "8e70223eab367a44917fe9ada6b86801c375d73b3630b1e4602c341fccb5ba92",
+          "token_vector_sha256": "ac031feab6db6105277dc9b6dbf4b1c79a99f1bfef42ee3c643d722d5cbf6a67",
+          "tokens": 1573,
+          "slot_2k_remaining_with_384_output": 91,
+          "exact_supplied_file_bodies": 6,
+          "documented_tool_catalog_visible": true,
+          "same_prompt_as_auto": true,
+          "same_tokens_as_auto": true,
+          "prefix_tokens_matching_auto": 1573
+        },
+        "none-no-catalog": {
+          "request_sha256": "2fb29ddd2d8af684c8379e305785f37102c6ccb715650957c46bd7a5aedc2a97",
+          "render_sha256": "6fb20b01c0a780c74b9ca7047dc4bc764094a5eecc3db04ac8a09480a0ccdbc7",
+          "token_vector_sha256": "9a125a133cc9202dfc0f410df40498ea0c9810051fa69de510f158be02a563cc",
+          "tokens": 1432,
+          "slot_2k_remaining_with_384_output": 232,
+          "exact_supplied_file_bodies": 6,
+          "documented_tool_catalog_visible": false,
+          "same_prompt_as_auto": false,
+          "same_tokens_as_auto": false,
+          "prefix_tokens_matching_auto": 19
+        },
+        "none-final-cue": {
+          "request_sha256": "bc7c9f4d3112ed1e2ed53a9b4cd496e82eb723076bce9b14855cfcc39ca313f3",
+          "render_sha256": "f47a55eada4b0d427f8fd6df4fe3fa114de535e9084f156b4033f4fba04e1083",
+          "token_vector_sha256": "fba78ad82517b4b1e113a39c59a8bdb34acc96a75561be0878145482fab5cb01",
+          "tokens": 1605,
+          "slot_2k_remaining_with_384_output": 59,
+          "exact_supplied_file_bodies": 6,
+          "documented_tool_catalog_visible": true,
+          "same_prompt_as_auto": false,
+          "same_tokens_as_auto": false,
+          "prefix_tokens_matching_auto": 1567
+        }
+      }
+    },
+    "qwen4-35b-q4": {
+      "template_sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+      "arms": {
+        "auto": {
+          "request_sha256": "7e76d2ac4b725a87245055aa5ecaf09f23809d362062c8d1db1f65d8e695dfe6",
+          "render_sha256": "17f5f0b813f6bfd206cfe722734a650558b7744b7caa230860a6c205a0321230",
+          "token_vector_sha256": "34e8e8f710b0f5a90f1b72c18de2319ac5915cf14fc7dda2fb85efb113847eb2",
+          "tokens": 1641,
+          "slot_2k_remaining_with_384_output": 23,
+          "exact_supplied_file_bodies": 6,
+          "documented_tool_catalog_visible": true,
+          "same_prompt_as_auto": true,
+          "same_tokens_as_auto": true,
+          "prefix_tokens_matching_auto": 1641
+        },
+        "none": {
+          "request_sha256": "358b84b66dbe9827af52c1a294d9f29037c017c5424b0418eb03238b493789e4",
+          "render_sha256": "17f5f0b813f6bfd206cfe722734a650558b7744b7caa230860a6c205a0321230",
+          "token_vector_sha256": "34e8e8f710b0f5a90f1b72c18de2319ac5915cf14fc7dda2fb85efb113847eb2",
+          "tokens": 1641,
+          "slot_2k_remaining_with_384_output": 23,
+          "exact_supplied_file_bodies": 6,
+          "documented_tool_catalog_visible": true,
+          "same_prompt_as_auto": true,
+          "same_tokens_as_auto": true,
+          "prefix_tokens_matching_auto": 1641
+        },
+        "none-no-catalog": {
+          "request_sha256": "2fb29ddd2d8af684c8379e305785f37102c6ccb715650957c46bd7a5aedc2a97",
+          "render_sha256": "8f04c17825913dc3e5e218875ae60985148b888fd7a5393a7c96bf341a6c2b4c",
+          "token_vector_sha256": "bf359726dcaed1cdc5b119348723dad1bff592457526ee7017bc0779a3d3e163",
+          "tokens": 1490,
+          "slot_2k_remaining_with_384_output": 174,
+          "exact_supplied_file_bodies": 6,
+          "documented_tool_catalog_visible": false,
+          "same_prompt_as_auto": false,
+          "same_tokens_as_auto": false,
+          "prefix_tokens_matching_auto": 11
+        },
+        "none-final-cue": {
+          "request_sha256": "bc7c9f4d3112ed1e2ed53a9b4cd496e82eb723076bce9b14855cfcc39ca313f3",
+          "render_sha256": "48eb734b62f9cf590d2a9dde886f838439f6a3189d21857d563a9bbf7e3e229f",
+          "token_vector_sha256": "d0cce7ae6c5e91891bcc1ceaeb9e9fa540edd1fd216d6eee3eeaaeacb1c0eb3b",
+          "tokens": 1673,
+          "slot_2k_remaining_with_384_output": -9,
+          "exact_supplied_file_bodies": 6,
+          "documented_tool_catalog_visible": true,
+          "same_prompt_as_auto": false,
+          "same_tokens_as_auto": false,
+          "prefix_tokens_matching_auto": 1637
+        }
+      }
+    },
+    "lfm3-1.7b-q6": {
+      "template_sha256": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+      "arms": {
+        "auto": {
+          "request_sha256": "7e76d2ac4b725a87245055aa5ecaf09f23809d362062c8d1db1f65d8e695dfe6",
+          "render_sha256": "1225e0ce9421d643148d62753add85a217c6a4991603d67aa2b603076b23258f",
+          "token_vector_sha256": "2db21d39ac290aa9cf75d315d3abd7e0d93be622c9f5866c25fc041fd566cff7",
+          "tokens": 1479,
+          "slot_2k_remaining_with_384_output": 185,
+          "exact_supplied_file_bodies": 6,
+          "documented_tool_catalog_visible": true,
+          "same_prompt_as_auto": true,
+          "same_tokens_as_auto": true,
+          "prefix_tokens_matching_auto": 1479
+        },
+        "none": {
+          "request_sha256": "358b84b66dbe9827af52c1a294d9f29037c017c5424b0418eb03238b493789e4",
+          "render_sha256": "1225e0ce9421d643148d62753add85a217c6a4991603d67aa2b603076b23258f",
+          "token_vector_sha256": "2db21d39ac290aa9cf75d315d3abd7e0d93be622c9f5866c25fc041fd566cff7",
+          "tokens": 1479,
+          "slot_2k_remaining_with_384_output": 185,
+          "exact_supplied_file_bodies": 6,
+          "documented_tool_catalog_visible": true,
+          "same_prompt_as_auto": true,
+          "same_tokens_as_auto": true,
+          "prefix_tokens_matching_auto": 1479
+        },
+        "none-no-catalog": {
+          "request_sha256": "2fb29ddd2d8af684c8379e305785f37102c6ccb715650957c46bd7a5aedc2a97",
+          "render_sha256": "80bdfb4457f856c7baad081ddcb9ca0bac3b6b2396c7707c1b6c16a8a06dfeea",
+          "token_vector_sha256": "fd949d4decc3e6b0c1c3c713d9da8fa92cf7d59f1c408ed057fd9190d4df0b90",
+          "tokens": 1423,
+          "slot_2k_remaining_with_384_output": 241,
+          "exact_supplied_file_bodies": 6,
+          "documented_tool_catalog_visible": false,
+          "same_prompt_as_auto": false,
+          "same_tokens_as_auto": false,
+          "prefix_tokens_matching_auto": 19
+        },
+        "none-final-cue": {
+          "request_sha256": "bc7c9f4d3112ed1e2ed53a9b4cd496e82eb723076bce9b14855cfcc39ca313f3",
+          "render_sha256": "bb7ad2a1c3458d339fc0f12ea5bb4f229264afb0d6283368aa78e574254ed02f",
+          "token_vector_sha256": "23d538c5f51f533f90106e7f66aa2d865a7c7d431a23328b81a6452cf2e1df01",
+          "tokens": 1511,
+          "slot_2k_remaining_with_384_output": 153,
+          "exact_supplied_file_bodies": 6,
+          "documented_tool_catalog_visible": true,
+          "same_prompt_as_auto": false,
+          "same_tokens_as_auto": false,
+          "prefix_tokens_matching_auto": 1475
+        }
+      }
+    }
+  },
+  "template_renderer_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "source_reference": "https://github.com/ggml-org/llama.cpp/blob/fac2b1567e5ad734819fb2d30287d7e64721255d/common/chat.cpp",
+  "no_catalog_input_tokens_saved_by_model": {
+    "qwen3-0.6b-q4": 141,
+    "qwen4-35b-q4": 151,
+    "lfm3-1.7b-q6": 56
+  },
+  "native_followup": {
+    "status": "registered after the exact LFM3 lease; no native results yet",
+    "registration_sha256": "4c648f15475f1520a3e2a3e8aed2b79cfa9c419bdd1520d9e77381b291bdd269",
+    "arms": [
+      "none",
+      "none-no-catalog",
+      "none-final-cue"
+    ],
+    "known_native_auto_arms_returned_tool_calls_only": true,
+    "ctx_size": 2048,
+    "output_cap": 384,
+    "ram_start_min_gib": 4.75,
+    "ram_stop_min_gib": 3.0,
+    "same_prompt_control_only_changes_requested_tool_choice": true
+  }
+}

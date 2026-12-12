@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-13",
+  "scope": "One owned LFM3 Q6_K CPU-only idle/supplied-history run at a 1.0 GiB working-set ceiling.",
+  "profile": {
+    "working_set_ceiling_gib": 1.0,
+    "context_tokens": 8192,
+    "cpu_cache": "f16/f16",
+    "idle_seconds": 30,
+    "start_available_ram_floor_gib": 5.0,
+    "start_available_commit_floor_gib": 12,
+    "stop_available_ram_floor_gib": 3.0,
+    "cpu_kv_arenas_mib": [
+      96,
+      5
+    ]
+  },
+  "observed": {
+    "min_available_ram_gib": 3.382831573486328,
+    "max_sampled_process_rss_gib": 1.0000152587890625,
+    "native_sleep_events": [
+      [
+        "0.42.331.725",
+        "entering"
+      ],
+      [
+        "0.45.267.586",
+        "exiting"
+      ],
+      [
+        "1.19.009.094",
+        "entering"
+      ],
+      [
+        "1.22.162.330",
+        "exiting"
+      ]
+    ]
+  },
+  "cases": {
+    "establish": {
+      "q6_exact": true,
+      "q4_exact": true,
+      "q6_literal": "READY",
+      "native_input_tokens": 35,
+      "q6_prefix_tokens": 0,
+      "q4_prefix_tokens": 0,
+      "q6_active_decode_tps": 1.6610578280672263,
+      "q6_whole_request_seconds": 2.562000000005355,
+      "q6_time_to_first_visible_seconds": 1.3589999999967404,
+      "before_request_rss_gib": 0.9999732971191406,
+      "after_request_rss_gib": 0.9999885559082031,
+      "request_sha256": "ce45be0541e0e9f6c930ceb46f41939b6588e34ce88d62f67d2450a0b1387695",
+      "response_sha256": "91872fa610c71f375204d2f592ae1258294fd8bd50fc00c5867672a6fee04112",
+      "sleep_witness": null
+    },
+    "warm-history": {
+      "q6_exact": true,
+      "q4_exact": false,
+      "q6_literal": "linen-mango-cedar",
+      "native_input_tokens": 81,
+      "q6_prefix_tokens": 37,
+      "q4_prefix_tokens": 37,
+      "q6_active_decode_tps": 1.716349677314001,
+      "q6_whole_request_seconds": 5.578000000008615,
+      "q6_time_to_first_visible_seconds": 1.5,
+      "before_request_rss_gib": 0.9999885559082031,
+      "after_request_rss_gib": 0.9999465942382812,
+      "request_sha256": "d8669b98bf1fe1ad3457086183032c00df5c4fa085e8a7aff634df2b268c0119",
+      "response_sha256": "9c2a943f78314765b2e49e1c0edd709b443c32f5aa88cef699e4e806eaddd287",
+      "sleep_witness": null
+    },
+    "wake-without-history": {
+      "q6_exact": true,
+      "q4_exact": true,
+      "q6_literal": "UNKNOWN",
+      "native_input_tokens": 43,
+      "q6_prefix_tokens": 0,
+      "q4_prefix_tokens": 0,
+      "q6_active_decode_tps": 1.6209425781091706,
+      "q6_whole_request_seconds": 3.5310000000172295,
+      "q6_time_to_first_visible_seconds": 2.2969999999913853,
+      "before_request_rss_gib": 0.007144927978515625,
+      "after_request_rss_gib": 0.9999809265136719,
+      "request_sha256": "ce547bd09a132742547109229f580fffa906109a13854735fc3a307bdab17bb9",
+      "response_sha256": "b1f697b702cfd4e17e4122950876c55f6d4c171ba929b1872aaba7b560a54ef2",
+      "sleep_witness": {
+        "observed_sleeping_rss_mib": 7.31640625,
+        "two_successive_passive_sleep_samples": true,
+        "sleep_receipt_sha256": "26c2135e75ac3c9128b1a595c042c5d93789d6e5b8d6795c82f9ff0406fb0054"
+      }
+    },
+    "wake-with-history": {
+      "q6_exact": true,
+      "q4_exact": false,
+      "q6_literal": "linen-mango-cedar",
+      "native_input_tokens": 81,
+      "q6_prefix_tokens": 0,
+      "q4_prefix_tokens": 0,
+      "q6_active_decode_tps": 1.486660092797323,
+      "q6_whole_request_seconds": 8.062000000005355,
+      "q6_time_to_first_visible_seconds": 3.3589999999967404,
+      "before_request_rss_gib": 0.0074310302734375,
+      "after_request_rss_gib": 0.9999504089355469,
+      "request_sha256": "5afce6387fac6bd6d68248b928c43aa82059e10884632bd65b61324ca98eb049",
+      "response_sha256": "9d19a90818f99f084e755cb9977d65a58c17319d819f5052c7a5fb03b15bc38d",
+      "sleep_witness": {
+        "observed_sleeping_rss_mib": 7.609375,
+        "two_successive_passive_sleep_samples": true,
+        "sleep_receipt_sha256": "da21afc6997c9a2608dc98a59e263f57e8b58bd582d1d87b874143ff1fb792fe"
+      }
+    }
+  },
+  "source_identity": {
+    "q4_report": "reports/2026-12-12-lfm3-q4-native-idle-wake-and-history.json",
+    "q4_report_sha256": "bd9bada13f84bd6ada4534ea588967a39ea4200115aae067e2b772892d53d057",
+    "q6_plan_sha256": "e791a3c98064538dd355509b749dbaf5cad9cba42aab7afe8d8aecb78eb3b2fd",
+    "q6_result_sha256": "f477947b0991dea3e22f0e3ef6900994d29a04a3ad489512d4812555c24bcc85",
+    "q6_native_job_sha256": "b1a22f3946ddf5f44ba2473e4ec406736639a0fb99b31f5ba010c80fe0584c0a",
+    "exact_windows_event_record_sha256": "933f94cdb1130893de5e783ac0a61089983955cfa32a8decc9cc46ea7a31abf5",
+    "restored_queue_sha256": "76f8b4ec8a9b4f750e78e6d9877d19e5c6b497f5ce087248335e4bcf61002a81"
+  },
+  "comparison_limit": "Q4 used a 1.25 GiB ceiling and Q6 used 1.0 GiB. The four HTTP histories and renders are identical, apart from the model alias in request JSON. No persistence across process restarts or general file recall was exercised."
+}

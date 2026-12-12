@@ -1,5 +1,7 @@
 # December article review and experiment decisions
 
+**13 December ? two small CPU lanes completed while the larger runs wait.** LFM3 Q6 passed all four idle/history controls at 1.0 GiB resident. Its 81-token warm and post-wake requests both recovered the supplied label. Their cache counts were 37 and zero. Qwen3 0.6B Q4 completed three final-delivery controls. Turning off tool use left three repeated reads in the visible text. Removing the catalog and adding a final cue produced JSON bodies with 3/9 facts and 0/8 citations each. These results support measuring history reuse and correctness separately from client output format. The equal-ceiling LFM3 quant pair, Qwen3 Q8 compact arm, Qwen4 changed-rule editor save and three-way GPU comparison stay open. The seven new native outcomes are documented below the canonical ledger checkpoint. [Idle/history evidence](../../../reports/2026-12-13-lfm3-q6-ws1-native-idle-and-history.json) ? [Final delivery evidence](../../../reports/2026-12-13-six-file-final-delivery-native-qwen3-q4.json)
+
 **12 December · original live edit timing.** The first tool call spent **281.95 s** reading 1,399 uncached tokens. In the final edit turn, **1,649 of 1,746** prompt tokens were reused. Native timing shows **26.67 s** for the remaining prefill and **686.14 s** generating 914 tokens. Test generation controls on this warm edit and prefill controls on the cold read. [Exact timing, input and RAM window](../../../reports/2026-12-12-qwen4-original-continue-prefill-versus-decode.json)
 
 

@@ -1,5 +1,7 @@
 # LiquidAI LFM3-1.7B
 
+**13 December ? LFM3 Q6 wakes twice and passes 4/4 exact history controls.** At 8K with f16 CPU cache and a 1.0 GiB resident ceiling, the 30-second idle timer brought sampled process RSS down to **7.32 and 7.61 MiB**. A warm request reused **37 of 81** input tokens and returned the exact label. The post-sleep request with that same history reused **0 of 81**, reconstructed it, and returned the label in **8.062 s**. The post-sleep request without the history returned `UNKNOWN` in **3.531 s**. Minimum sampled available RAM was **3.38 GiB**, the Windows stopping records were unchanged and the Job closed. The earlier Q4 run passed **2/4** at a different 1.25 GiB ceiling. Keep the equal-ceiling comparison open. [Native receipts](../../../reports/2026-12-13-lfm3-q6-ws1-native-idle-and-history.json)
+
 **12 December · quoted label admission.** The follow-up changes only
 the registration wording. The same follow-up question, omission, sampler,
 build and cache settings were pinned. The scope peaked at **3.082 GiB**

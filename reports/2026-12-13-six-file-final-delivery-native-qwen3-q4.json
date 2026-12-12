@@ -1,0 +1,197 @@
+{
+  "scope": "Three cold final-only controls with six supplied tool results and zero new executed reads.",
+  "actual_native_response": true,
+  "fixture_rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+  "native_closure_sha256": "a3c3fba5d9121ce87d6f8236dc84e12fbcfedccf1f2feb6387182286458fe188",
+  "case_result_sha256": "aa24b9f7813332cdc722cd982c7ea60909d322cfc10c475fed3d5b323803562e",
+  "native_auto_comparison_sha256": "406e29a40deb2ae070dd828c34f882d5e7258625116ca68695f35bf5efe7fc63",
+  "verified_restoration_sha256": "9dbfbabe9bcdd5b181190a50d0218c535b4f90018cd7896b459646c7c60e1605",
+  "cases": {
+    "none": {
+      "native": {
+        "status": "complete",
+        "error": null,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 75,
+          "prompt_tokens": 1573,
+          "total_tokens": 1648,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 1573,
+          "prompt_ms": 17814.761,
+          "prompt_per_token_ms": 11.325340750158931,
+          "prompt_per_second": 88.29756402569757,
+          "predicted_n": 75,
+          "predicted_ms": 4445.433,
+          "predicted_per_token_ms": 60.07341891891892,
+          "predicted_per_second": 16.646297447290287
+        },
+        "stream": {
+          "wall_seconds": 22.312999999994645,
+          "finish_reason": "stop",
+          "first_event_seconds": 17.85999999998603,
+          "first_content_seconds": 17.85999999998603,
+          "error": null
+        },
+        "visible_chars": 297,
+        "returned_tool_calls": 0,
+        "executed_tool_calls": 0,
+        "request_sha256": "7613089182b472927dbed3faa7140cd9f172b7ab4bc3e08eec218e2328d9aee8",
+        "response_sha256": "66f06c40f6b32275b5cb9d6a4a2b9cbd297f1d869ba81cb44122e62803223e5a"
+      },
+      "supplied_files": 6,
+      "calibration": {
+        "request_sha256": "358b84b66dbe9827af52c1a294d9f29037c017c5424b0418eb03238b493789e4",
+        "render_sha256": "8e70223eab367a44917fe9ada6b86801c375d73b3630b1e4602c341fccb5ba92",
+        "token_vector_sha256": "ac031feab6db6105277dc9b6dbf4b1c79a99f1bfef42ee3c643d722d5cbf6a67",
+        "tokens": 1573,
+        "slot_2k_remaining_with_384_output": 91,
+        "exact_supplied_file_bodies": 6,
+        "documented_tool_catalog_visible": true,
+        "same_prompt_as_auto": true,
+        "same_tokens_as_auto": true,
+        "prefix_tokens_matching_auto": 1573
+      },
+      "strict_response_grade": {
+        "strict_json": false
+      },
+      "literal_tool_markup_paths": [
+        "docs/policies/runtime.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md"
+      ]
+    },
+    "none-no-catalog": {
+      "native": {
+        "status": "complete",
+        "error": null,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 209,
+          "prompt_tokens": 1432,
+          "total_tokens": 1641,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 1432,
+          "prompt_ms": 14761.101,
+          "prompt_per_token_ms": 10.308031424581007,
+          "prompt_per_second": 97.01173374533512,
+          "predicted_n": 209,
+          "predicted_ms": 10571.468,
+          "predicted_per_token_ms": 50.82436538461539,
+          "predicted_per_second": 19.67560229099686
+        },
+        "stream": {
+          "wall_seconds": 25.390999999974156,
+          "finish_reason": "stop",
+          "first_event_seconds": 14.812999999994645,
+          "first_content_seconds": 14.812999999994645,
+          "error": null
+        },
+        "visible_chars": 627,
+        "returned_tool_calls": 0,
+        "executed_tool_calls": 0,
+        "request_sha256": "d70d41e5ce7bd9383e3c978f2e99e400a057b51e7c90e0b2c5e6179d673cf832",
+        "response_sha256": "69913193d3943c9709ecfb7578f3343ca30d8cba31e5d26399256fb40f8cdb8a"
+      },
+      "supplied_files": 6,
+      "calibration": {
+        "request_sha256": "2fb29ddd2d8af684c8379e305785f37102c6ccb715650957c46bd7a5aedc2a97",
+        "render_sha256": "6fb20b01c0a780c74b9ca7047dc4bc764094a5eecc3db04ac8a09480a0ccdbc7",
+        "token_vector_sha256": "9a125a133cc9202dfc0f410df40498ea0c9810051fa69de510f158be02a563cc",
+        "tokens": 1432,
+        "slot_2k_remaining_with_384_output": 232,
+        "exact_supplied_file_bodies": 6,
+        "documented_tool_catalog_visible": false,
+        "same_prompt_as_auto": false,
+        "same_tokens_as_auto": false,
+        "prefix_tokens_matching_auto": 19
+      },
+      "strict_response_grade": {
+        "strict_json": false
+      },
+      "fenced_body_diagnostic": {
+        "strict_json": true,
+        "strict_schema": false,
+        "facts_ok": 3,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 0,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      }
+    },
+    "none-final-cue": {
+      "native": {
+        "status": "complete",
+        "error": null,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 200,
+          "prompt_tokens": 1605,
+          "total_tokens": 1805,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 1605,
+          "prompt_ms": 18073.788,
+          "prompt_per_token_ms": 11.26092710280374,
+          "prompt_per_second": 88.80263506465828,
+          "predicted_n": 200,
+          "predicted_ms": 11167.133,
+          "predicted_per_token_ms": 56.11624623115578,
+          "predicted_per_second": 17.82015133159066
+        },
+        "stream": {
+          "wall_seconds": 29.296999999991385,
+          "finish_reason": "stop",
+          "first_event_seconds": 18.14100000000326,
+          "first_content_seconds": 18.14100000000326,
+          "error": null
+        },
+        "visible_chars": 589,
+        "returned_tool_calls": 0,
+        "executed_tool_calls": 0,
+        "request_sha256": "e9e5d7649f8b476247c89f2526eb6e2ca143ce1da30a79b6baf9213603fe5568",
+        "response_sha256": "846243c15e2e959f65eb918c77970698449e8df19c58ec618c0c85db040a44c6"
+      },
+      "supplied_files": 6,
+      "calibration": {
+        "request_sha256": "bc7c9f4d3112ed1e2ed53a9b4cd496e82eb723076bce9b14855cfcc39ca313f3",
+        "render_sha256": "f47a55eada4b0d427f8fd6df4fe3fa114de535e9084f156b4033f4fba04e1083",
+        "token_vector_sha256": "fba78ad82517b4b1e113a39c59a8bdb34acc96a75561be0878145482fab5cb01",
+        "tokens": 1605,
+        "slot_2k_remaining_with_384_output": 59,
+        "exact_supplied_file_bodies": 6,
+        "documented_tool_catalog_visible": true,
+        "same_prompt_as_auto": false,
+        "same_tokens_as_auto": false,
+        "prefix_tokens_matching_auto": 1567
+      },
+      "strict_response_grade": {
+        "strict_json": true,
+        "strict_schema": false,
+        "facts_ok": 3,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 0,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      }
+    }
+  }
+}
