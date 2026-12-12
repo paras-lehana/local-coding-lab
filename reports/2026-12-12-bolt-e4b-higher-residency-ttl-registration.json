@@ -1,0 +1,67 @@
+{
+  "schema": "local-coding-lab-bolt-e4b-matched-ttl-higher-residency-registration-v1",
+  "recorded_at": "2026-12-12T15:08:20+05:30",
+  "plan": {
+    "operator_sha256": "68c57e3a7794ae41fc1931cae46e4222824b3897ccbecf9c74f89ce4420b8808",
+    "original_operator_sha256": "e3c7b173b1d0443f6ebb5e80a3b481ba7596a9b891a7fd0a68f690b6b94cb26b",
+    "publisher_registration_sha256": "139d97ae9134ab0b310fa6a21b5e844f8c82707d16319982418331df7f98f9b4",
+    "original_plan_sha256": "78e8548ee3b8a1fc3553057dd3fd7c5890c2673c37ef9db770bffbdd3c5132b6",
+    "two_gib_witness_sha256": "fb2b663b24cb8f8a8473cc2fa5bfdcf5657e0228afc895c0e11a7d300386dc63",
+    "original_command_sha256": "ba2ed1870e915a0d6cf744941bbe6cffae9c05150bb8292946e31a924c7e8782",
+    "thinking_modes": [
+      "off",
+      "on"
+    ],
+    "single_repeated_case": "ttl_lru",
+    "same_question_sha256": "3383e1e24fb23965296b15aaa4bc9f1c4a565f6aa16e92aba92ae56d33110c61",
+    "admission_profiles": [
+      [
+        4.5,
+        8.5
+      ],
+      [
+        3.5,
+        7.5
+      ],
+      [
+        3.0,
+        7.0
+      ],
+      [
+        2.5,
+        6.5
+      ],
+      [
+        2.25,
+        6.25
+      ]
+    ],
+    "slots": 1,
+    "ctx_size": 8192,
+    "kv": "CPU f16",
+    "max_prediction_tokens": 3072,
+    "prompt_seconds": 1200
+  },
+  "plan_sha256": "e841d60b557455209b435a3e019be1d5b6d2cf5f7e656967875c6130a1faf390",
+  "waiting_sha256": "76e7a8fe53d510ad7abb7e7bca885b077c7554af8fdce171943601b2416cb43f",
+  "owned_worker_live": true,
+  "locked_predecessor_live": true,
+  "native_higher_cap_requests": 0,
+  "verified_launcher_ends": [
+    {
+      "thinking": "off",
+      "resident_gib": 2.25,
+      "available_ram_floor_gib": 6.25,
+      "native_args_match_two_gib_except_alias": true
+    },
+    {
+      "thinking": "on",
+      "resident_gib": 4.5,
+      "available_ram_floor_gib": 8.5,
+      "native_args_match_two_gib_except_alias": true
+    }
+  ],
+  "decisions": "Select the largest newly admitted cap from two fresh samples and keep it fixed for both thinking modes. Both retain the 3 GiB run-time stop floor. The other planned ceilings remain untried when one qualifies.",
+  "comparison_budget": "Compare raw native completion, isolated source behavior, available RAM, decode rate and page counters if collected separately. OS file residency remains uncontrolled.",
+  "reason_to_test": "The exact 2 GiB request had a high process-fault rate and little E-volume I/O. The first repeat preserves the task and settings and varies only permitted physical residency."
+}

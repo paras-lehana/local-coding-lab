@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · retest Bolt E4B with more physical RAM.** Kept its frozen TTL/LRU question and effective native settings fixed. Bound the later thinking-off and thinking-on replay to one shared higher cap, chosen after the current inference and matrix work release their Jobs. [Exact comparison and registration](../reports/2026-12-12-bolt-e4b-higher-residency-ttl-registration.json)
+
 **12 December · diagnose Bolt E4B's constrained decode.** Bound eight passive samples to one established loopback request and the exact recorded prompt. Verified **173 MiB** of allocated attention K/V and inspected the generated constructor prefix without executing it. [Native counters and source witness](../reports/2026-12-12-bolt-e4b-frozen-ttl-live-residency.json)
 
 **12 December · measure the smaller cap and grade the unchanged SQL.** Matched Q4's prompt, sampler, rendered bytes and launch arguments across cap tests. Verified that the whole constrained Q4 reply reached the isolated grader. Registered two more original-answer grades and a fresh two-sample memory check for the deferred table append. [Matched cap replay](../reports/2026-12-12-lfm3-q4-sqlite-1p25-gib-closeout.json) · [Exact grade and queue](../reports/2026-12-12-lfm3-q4-whole-sql-and-idle-followups.json)
