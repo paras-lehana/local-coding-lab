@@ -1,0 +1,99 @@
+{
+  "schema": "local-coding-lab-gpt-oss-read-tool-controlled-comparison-and-dhir-sealed-publication-registration-v1",
+  "observed_at": "2026-12-12T16:53:00+05:30",
+  "gpt_oss_baseline_live_snapshot": {
+    "effort": "low",
+    "completed_native_turns": 8,
+    "recorded_tool_calls": {
+      "read_file": 6,
+      "search_tools": 2
+    },
+    "exact_file_returns_on_completed_turns": [
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      "AGENTS.md",
+      "docs/hosts/studio.md",
+      "docs/policies/runtime.md"
+    ],
+    "source_file_count": 6,
+    "collector_closed_at_snapshot": false
+  },
+  "one_tool_comparison": {
+    "operator_sha256": "b50da795801365a0ff6d3be3664410f203d205aefdac5b66710c5b97eba005c2",
+    "original_file_operator_sha256": "25fa51fbefac07f1fb791efa5d4dfccf8df1920e17da95b0db46ab74fad16e81",
+    "same_messages": true,
+    "baseline_tools": [
+      "lookup_region_name",
+      "read_file",
+      "search_tools"
+    ],
+    "treatment_tools": [
+      "read_file"
+    ],
+    "original_question_sha256": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+    "original_sources_sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a",
+    "original_wire_sha256": "93d8a720f612e9fa248f65bab1eb112897396c777c718eac34af99437a6c25c8",
+    "first_native_render_sha256": "43bf31ab0a2d632df4a00d950714003c10418e6250b315d8618d1e2570e2b9a2",
+    "profile": [
+      2.0,
+      6.0
+    ],
+    "context_tokens": 4096,
+    "wall_seconds": 1200,
+    "output_cap": 1024,
+    "effort": "low",
+    "native_controls": {
+      "requested_effort": "low",
+      "resident_gib": 2.0,
+      "memory_floors": {
+        "load_min_ram_free_gib": 6.0,
+        "load_min_commit_available_gib": 10,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "artifact_transfer_sha256": "51011fe81b31082ff662f31eac73fc7dbeeb5fba6053d574a0185b8975e5cea8",
+      "native_arguments_sha256": "9b44f2c56ebc1978c9b7fd96a655088aa7f55be6a68d1f8496eeae48cc690d07"
+    },
+    "after_matrix_waiting_sha256": "02cd3181faa379b41f71ef2a83200f05551855185589a9c980736009937c75cc",
+    "live_controller_receipt_sha256": "3dffed90326e674c62d7e84b3e4dd3c39257734bf0fd0f7805ee105ec27bc04b",
+    "model_requests_in_treatment": 0
+  },
+  "matrix_publication": {
+    "registered_and_waiting": true,
+    "canonical_hint_sha256": "aee4de0acc042f866ff10ac09dc7e85c3802405494f205ea65dbb9f5ae09e9a5",
+    "preflight_delivery_and_existing_grade_rows": 36,
+    "will_include_stock_grades_if_valid": true,
+    "live_controller_receipt_sha256": "02cd3181faa379b41f71ef2a83200f05551855185589a9c980736009937c75cc",
+    "stock_review_closeout_observer_receipt_sha256": "62cdc42b57156c416959571088d54c56429a1b9a69b00fd370db9009a1e59b4a",
+    "idle_admission_required_ram_bytes": 5368709120,
+    "idle_admission_required_disk_bytes": 13555990528,
+    "current_disk_free_bytes": 13452750848,
+    "candidate_duplicate_logical_bytes_upper_bound": 138790920,
+    "candidate_matches_by_published_revision": [
+      {
+        "publication_revision": "b84b06b",
+        "same_size_metadata_matches": 80,
+        "logical_bytes": 40403185
+      },
+      {
+        "publication_revision": "4225ee6",
+        "same_size_metadata_matches": 50,
+        "logical_bytes": 25641109
+      },
+      {
+        "publication_revision": "52f3b4e",
+        "same_size_metadata_matches": 79,
+        "logical_bytes": 39452138
+      },
+      {
+        "publication_revision": "65453f5",
+        "same_size_metadata_matches": 67,
+        "logical_bytes": 33294488
+      }
+    ],
+    "file_cleanup_during_native_inference": false
+  }
+}
