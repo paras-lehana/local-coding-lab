@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**13 December · acquire Qwen3.5-0.8B Q6_K and stage its native comparison.**
+Reverified 21 installed stock llama.cpp files, then retired its exact
+re-downloadable ZIP. The release added **223.93 MiB** of free space. The full
+**639,029,504-byte Q6_K** download matched its SHA-256 and metadata prefix.
+All **eight serialized tokenizer records** matched the retired Q8's publisher
+bytes. Prepared 18 matched requests. The five-case CPU-only first run is
+observing the active queue with a **6 GiB** RAM and **12 GiB** commit floor.
+The earlier Qwen3 router observer deferred before inference at **3.57 GiB**.
+[Archive, weights, inputs and queue evidence](../reports/2026-12-13-qwen35-0p8b-q6-acquired-and-queued.json)
+
 **13 December · recover physical CUDA runtime storage.** Six DLLs in two idle
 versioned runtimes were compressed under exclusive handles. All file IDs and
 published hashes match. Their independent allocation fell by **443.74 MiB** and

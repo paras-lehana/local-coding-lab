@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · advance the pinned Qwen3.5-0.8B Q6 follow-up.** Verified and
+retired one restorable runtime ZIP after checking all preserved executable
+dependencies. Downloaded the exact Q6 model and compared the complete
+serialized tokenizer records. Kept the archived file, context and code
+requests for matched replays and started the ordered CPU admission observer.
+[Acquisition and queue](../reports/2026-12-13-qwen35-0p8b-q6-acquired-and-queued.json)
+
 **13 December · continue storage and RAM admission checks.** Selected six
 pinned idle CUDA DLLs and compressed each independently, preserving paths and
 hashes. Verified the 443.74 MiB file-allocation reduction separately from the

@@ -84,6 +84,15 @@ reports**. **Zero expanded checklists are complete.**
 
 ### What changed in the live queue
 
+**Qwen3.5-0.8B Q6_K acquisition.** Recovered **223.93 MiB** from one exact
+stock runtime ZIP and verified all 21 installed dependencies. The full Q6
+weight is now hash-verified. Eight serialized tokenizer records match Q8.
+Prepared 18 matched requests and started the five-case CPU-only successor
+observer at the existing **6 GiB** available-RAM and **12 GiB** commit
+requirements. The Qwen3 router predecessor deferred at **3.57 GiB**. The
+four-lane main observer has taken its handoff and still has priority.
+[Artifact and model queue evidence](../../../reports/2026-12-13-qwen35-0p8b-q6-acquired-and-queued.json)
+
 **CUDA runtime storage.** Six idle DLLs in b11838 and its no-prefetch build
 kept their original paths, file IDs and hashes after transparent compression.
 They released **443.74 MiB** of physical allocation and the entire E: volume

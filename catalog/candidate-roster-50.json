@@ -1509,12 +1509,12 @@
       "test_question": "Tiny standalone control and optional later draft; draft speed and standalone quality separate",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "Exact Q8_0 weights hash-verified before retirement. The pinned artifact can be restored for open tests.",
+        "artifact_identity": "Q8_0 was rehashed before retirement and has an immutable restore pin. The full 639,029,504-byte Q6_K artifact is installed and SHA-256 verified.",
         "native_response": "CPU0 Q8_0 greeting and supplied context responses observed in the 16K slot.",
         "actual_file_grounding": "The native file run made zero successful reads and claimed all six. The outer Markdown fence fails the raw JSON contract.",
         "common_coding": "Eight original frozen tasks failed their isolated grade. Three outputs truncated and the worker-pool grader exhausted its heap. The exact worker-pool source accepts Infinity and NaN. Its bounded isolated retry remains open.",
         "long_context": "The actual 1,029-token supplied-context case and changed-rule/omission controls ran in a 16K slot. Larger occupied context and physical occupied KV growth remain open.",
-        "useful_precision_and_settings": "Measured CPU Q8_0, CPU q8_0 KV and thinking off. The pinned Q6_K header matches all 320 tensor shapes, the embedded template and recorded tokenizer scalars. Q6 native behavior, vocabulary equivalence, thinking and other placements remain open.",
+        "useful_precision_and_settings": "Measured Q8_0 with CPU q8_0 KV and thinking off. Installed Q6_K matches all eight serialized tokenizer records, including vocabulary, merges and template. The greeting and four context requests are queued for the CPU-only build. Native Q6 replies, a fresh Q8 comparison on that build and other settings remain open.",
         "model_specific_usp": "Native compact CPU and supplied history measured. Hindi source/identifier tests and vision remain open.",
         "live_vscode_latest": "The checked Continue preparation deferred on Windows commit before the frontend. Actual UI request count, editor changes and freshness remain unmeasured.",
         "seeds_and_held_out": "partial-or-not-tried",
@@ -1525,8 +1525,8 @@
       "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
       "checklist_evidence": {
         "artifact_identity": {
-          "evidence_reference": "reports/2026-12-04-qwen35-0p8b-artifact-retirement.json",
-          "evidence_sha256": "f39de6a2195724fde15b2247353bf8cdab17843d117d0688c930e40ead44279f"
+          "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q6-acquired-and-queued.json",
+          "evidence_sha256": "7b842cf6a23f2a6cb4915dee07cea4db130190f0a3c06a0481b775e3da407d18"
         },
         "native_response": {
           "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
@@ -1545,8 +1545,8 @@
           "evidence_sha256": "f39a519f56c884618991085b1495b6b5452574a9bc7c6351deecdbcc0bd8e537"
         },
         "useful_precision_and_settings": {
-          "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q6-bounded-header-preflight.json",
-          "evidence_sha256": "b8aec2a7ae39bb588ee8d2dfc1d7e02f79bef4a35d1ba4a4c5da59515d67b1ab"
+          "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q6-acquired-and-queued.json",
+          "evidence_sha256": "7b842cf6a23f2a6cb4915dee07cea4db130190f0a3c06a0481b775e3da407d18"
         },
         "live_vscode_latest": {
           "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-ui-refusal.json",

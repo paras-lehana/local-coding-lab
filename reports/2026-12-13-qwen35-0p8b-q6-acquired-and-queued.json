@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-13",
+  "scope": "Exact Qwen3.5-0.8B Q6_K acquisition and serialized comparison queue",
+  "archive_recovery": {
+    "publisher_release": "https://github.com/ggml-org/llama.cpp/releases/tag/b13005",
+    "restorable_archive": "https://github.com/ggml-org/llama.cpp/releases/download/b13005/llama-b13005-bin-win-cuda-13.5-x64.zip",
+    "archive_sha256": "c83580e73d79bdd22f966a0360180e178c7cef17961f7bd1d3e61c6eadf28488",
+    "archive_bytes": 234802856,
+    "publisher_asset_id": 836328059,
+    "verified_installed_dependencies": {
+      "cpu": 9,
+      "gpu": 10,
+      "toolkit": 2
+    },
+    "archive_only_retired": true,
+    "observed_volume_gain_bytes": 234803200,
+    "free_bytes_before_retirement": 14060363776,
+    "free_bytes_after_retirement": 14295166976,
+    "installed_runtime_qualification_report": "reports/2026-12-11-b13005-official-stock-package-qualification.json",
+    "installed_runtime_qualification_sha256": "b8bd73dee2e730c2ddf96f2082c866eedbb33fd826e2ce5e8ce798ed7ee5c08a",
+    "plan_sha256": "38617686c6f7ede95ab811625c27866316a25bfb41bab7bfddb02954e313e85e",
+    "terminal_receipt_sha256": "7d79b94840cda2cf5fd04ebd8f34d492599ff0ceb7758df69423c49f95795d64"
+  },
+  "q6_transfer": {
+    "artifact": {
+      "bytes": 639029504,
+      "sha256": "8408c5c222111cec253682b49eece2a02ed641ded68490001ec4ee160e71098e",
+      "url": "https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF/resolve/6ab461498e2023f6e3c1baea90a8f0fe38ab64d0/Qwen3.5-0.8B-Q6_K.gguf?download=true"
+    },
+    "full_local_hash_verified": true,
+    "header_matches_bounded_preflight": true,
+    "transfer_receipt_sha256": "2044dd12c47633e42996d6b13dc0fc69e329481119e22afb8e16cbb36dc951b5",
+    "metadata_preflight_sha256": "b8aec2a7ae39bb588ee8d2dfc1d7e02f79bef4a35d1ba4a4c5da59515d67b1ab",
+    "ordinary_reserve_bytes": 13421772800,
+    "free_bytes_after_transfer": 13656133632,
+    "seconds_through_final_verification": 67.242
+  },
+  "matched_inputs": {
+    "matching_tokenizer_records": {
+      "tokenizer.ggml.model": {
+        "bytes": 44,
+        "sha256": "0f384efcbf1157be6c063ea506f81e0afa58f71c1ebde0c4f13952b45f2a37a3"
+      },
+      "tokenizer.ggml.pre": {
+        "bytes": 44,
+        "sha256": "031e77b9847190f73c1a2923c2991467f9427a3a04d3e8a1b6c6ca9b677fa44b"
+      },
+      "tokenizer.ggml.tokens": {
+        "bytes": 4853403,
+        "sha256": "6ec5119ca7c8702c28533db65cefad03bc55c382b3c236b5e2779bd7ce5ebefb"
+      },
+      "tokenizer.ggml.token_type": {
+        "bytes": 993329,
+        "sha256": "0706e6f285ddfec41056cf955bb3c73e166a10158ee626761b8471aae8f6fe38"
+      },
+      "tokenizer.ggml.merges": {
+        "bytes": 5086413,
+        "sha256": "a724f2937fb1adcf8ad4d6c2461d6b10a94847182cc2d1ffedd8f5d8082512be"
+      },
+      "tokenizer.ggml.eos_token_id": {
+        "bytes": 43,
+        "sha256": "373e663094405f7d0138ad438f7ee0e8b2d405c7703d9c6b3dfd7323e80662dd"
+      },
+      "tokenizer.ggml.padding_token_id": {
+        "bytes": 47,
+        "sha256": "3957e9d683803c235f5e45412f6be56b062ce2a7ad1b71d3b457b2f1f72e1883"
+      },
+      "tokenizer.chat_template": {
+        "bytes": 7859,
+        "sha256": "c7e9ff68c6246371a93bfa7735783ebe7394446d3913049456aff9393a72a253"
+      }
+    },
+    "matching_tokenizer_record_count": 8,
+    "q8_archive_range_sha256": "f9cf2ab2a1c625d2f117e059f37c44b83950cb9cb05a519cbb59fb1eb95b8002",
+    "q6_header_range_sha256": "83bb25c9dbdde6a84f0db06d591c9ead096a871fc66a3933b473516c71ed3ac4",
+    "range_bytes_per_artifact": 11534336,
+    "prepared_request_count": 18,
+    "changed_request_fields": [
+      "model"
+    ],
+    "prepared_cases": {
+      "greeting": 1,
+      "context": 4,
+      "file_tools_initial_request": 1,
+      "coding": 12
+    },
+    "original_q8_report_pins": {
+      "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json": "f39a519f56c884618991085b1495b6b5452574a9bc7c6351deecdbcc0bd8e537",
+      "reports/2026-12-04-qwen35-0p8b-q8-cpu0-file.json": "3a2145a504b96ab534f5fcd9c0d1c4cd3420dabf382512fecf0202ab5f159369",
+      "reports/2026-12-04-qwen35-0p8b-q8-cpu0-full12.json": "38c05c4c706b6041291839e02944b97e58ad5c1a5c12126c86c0ffda3cdb3db4"
+    },
+    "private_binding_receipt_sha256": "a9a424945ba2b2583985483e630457f262e87fb27e8e729840906de7a547a15e"
+  },
+  "native_queue": {
+    "qwen3_router_disposition": {
+      "outcome": "capacity-deferred",
+      "native_requests": 0,
+      "max_available_bytes": 3830726656,
+      "observations": 75,
+      "receipt_sha256": "ebdd0394f25280730f3b2e2cd0effc0e16f822fc1a0deaba672298203641f6e1"
+    },
+    "q6_observer_program_sha256": "7a640064a6debde9d877dac859f9368e6d2a341b9a6823aeecec5f169a92d637",
+    "q6_observer_plan_sha256": "1ba728d4d1e2ee599411b0656b27f61169b7957cdac7592209f172bfa07a126c",
+    "q6_observer_waiting_receipt_sha256": "2393b6263b945fbe2f4ff9f0e0af4a56d64117d854458c03adae5bae2cc9be2b",
+    "native_arguments_sha256": "4a4f925b565ee548060bd39cd0f9ea3973208f36af7a93989da5f732e2e005ea",
+    "native_context_tokens": 16384,
+    "backend": "CPU-only, zero GPU layers; CPU q8_0 K and V; thinking off",
+    "working_set_ceiling_gib": 2,
+    "memory_floors": {
+      "load_min_ram_free_gib": 6,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "queued_cases": [
+      "greeting",
+      "1024-cold",
+      "1024-repeat",
+      "1024-middle-edit",
+      "1024-omitted-history"
+    ],
+    "whole_request_deadline_seconds": 600,
+    "native_requests_at_checkpoint": 0,
+    "limitation": "The archived Q8 run used a CUDA-capable build with zero GPU weight layers. Retest Q8 on this CPU-only build to isolate weight precision."
+  }
+}
