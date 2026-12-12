@@ -1,0 +1,97 @@
+{
+  "schema": "local-coding-lab/bolt74-rotation-recovery-checkpoint-v1",
+  "date": "2026-12-12",
+  "profile": {
+    "working_set_gib": 2.5,
+    "load_min_ram_free_gib": 6.625,
+    "load_min_commit_available_gib": 12,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "pre_rotation_samples": [
+    {
+      "ram_free_gib": 7.060520172119141,
+      "commit_available_gib": 23.935043334960938
+    },
+    {
+      "ram_free_gib": 6.932361602783203,
+      "commit_available_gib": 23.806583404541016
+    }
+  ],
+  "controller_recovery": {
+    "first_error": "Missing retry-dispositions receipt before removal",
+    "first_attempt_removed_files": false,
+    "first_attempt_started_download": false,
+    "preserved_disposition_sha256": "2b854797941f8a961f32ef134164236e466bc518eb491ee947a24187658ad4ac",
+    "replacement_receipt_sha256": "a3b17dcd627d2f3a971b2bded7c337725b5dc36a5b7b1bf263ba06d3bc2068cb",
+    "gpt_closeout_report_sha256": "eed7bafbde70d420c3b5ca6c09b9aba24f2da19d4edc20c740ed8efbed1a7c2d"
+  },
+  "target": {
+    "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/resolve/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+    "bytes": 22018326528,
+    "revision": "e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246",
+    "sha256": "91d63363e782c8a3d5f4be42816eba8e0d42dd2530bd07a7d0d2dc440599af75"
+  },
+  "verified_rotation_sha256": "65de1f8b7381b8a684a339f2a16a1d15059faf2146e3ce9bfc65483520c0ad77",
+  "disk_free_before_removal_bytes": 15121891328,
+  "disk_free_after_removal_bytes": 36055003136,
+  "required_with_reserve_bytes": 35440099328,
+  "retained_disk_reserve_bytes": 13421772800,
+  "exact_retired_files": [
+    {
+      "name": "deepseek-r1-distill32-iq2",
+      "artifact": {
+        "filename": "DeepSeek-R1-Distill-Qwen-32B-IQ2_XXS.gguf",
+        "bytes": 9028249760,
+        "revision": "1dc8cf9ffa5dd333057ea1b09ccf4772d8726dec",
+        "url": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-32B-GGUF/resolve/1dc8cf9ffa5dd333057ea1b09ccf4772d8726dec/DeepSeek-R1-Distill-Qwen-32B-IQ2_XXS.gguf",
+        "sha256": "8b0c65db4a9ecc9e07eb1cd524a32d4e9f8c2cd95cdc37f76c62e0999ea3e999"
+      },
+      "allocated_bytes": 9028249760,
+      "tested_report": "reports/2026-12-11-r1-distill32-exact-download-and-capacity-deferral.json",
+      "card": "docs/model-research/2026-12-11/deepseek-r1-distill-32b-iq2.md",
+      "card_sha256": "cec6c7f806c8a52d85bbeb00db09c2b6a50fad8466d880037cb682dfa2cda2e8",
+      "restore_prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+      "full_hash_verified": true,
+      "prior_result_open_work": "Instruction, altered-history and editor checks remain open.",
+      "receipt_sha256": "ac53fd8d299c4413f20f36ea8f90eba1bd69aaad27ef94be4329839519d21221",
+      "free_after_bytes": 24150138880
+    },
+    {
+      "name": "flint11-intact-iq2",
+      "artifact": {
+        "filename": "flint-v1.1-UD-IQ2_XXS.gguf",
+        "bytes": 11904874240,
+        "revision": "3a53d35c54c9cc25c24d535df4d262e10ab04b33",
+        "url": "https://huggingface.co/unsloth/flint-v1.1-GGUF/resolve/3a53d35c54c9cc25c24d535df4d262e10ab04b33/flint-v1.1-UD-IQ2_XXS.gguf",
+        "sha256": "0c978b0e0bf711c5224cb3b25fa5c6acbc5ebd87f1a037359c2e3dd122aa00bd"
+      },
+      "allocated_bytes": 11904874240,
+      "tested_report": "reports/2026-12-10-flint-cpu2k-low-post-watchdog-native.json",
+      "card": "docs/model-research/2026-12-10/flint11-reap50-and-intact.md",
+      "card_sha256": "e8fe70416801053e74d42a73b17466372306e8ee26412c7f138fc619cd4c9d2c",
+      "restore_prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6",
+      "full_hash_verified": true,
+      "prior_result_open_work": "Longer context, precision, editor and grounded file variants remain open.",
+      "receipt_sha256": "0858447fe349f6222d510a6a838dd7ae2e5e05463a616915adfa57bb2a11aa3e",
+      "free_after_bytes": 36055011328
+    }
+  ],
+  "transfer": {
+    "completed_contiguous_bytes_at_review": 805306368,
+    "completed_ranges_at_review": 6,
+    "full_weight_verified_at_review": false,
+    "native_started_at_review": false
+  },
+  "registered_after_bolt": [
+    "GPT-OSS low isolated SQLite grade",
+    "GPT-OSS matched 3.0 GiB resident-cap replay",
+    "GPT-OSS medium isolated SQLite grade",
+    "Qwen4 archived-history replay",
+    "Qwen4 Continue same-chat changed-rule trial"
+  ]
+}

@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December ? recover the Bolt rotation and start the transfer.** The first controller stopped before any removal because its predecessor receipt was missing. After rechecking the signed GPT-OSS closeout, the repaired controller passed fresh RAM admission, verified the two exact restore pins, and retired only the older DeepSeek and Flint checkpoints. Observed **768 MiB** of completed ranges for the **22.02 GB** Bolt text file. The unchanged GPT-OSS grades, resident-cap replay, and both Qwen4 tests are registered behind it. [Rotation and transfer checkpoint](../reports/2026-12-12-bolt74-rotation-recovered-and-transfer-start.json)
+
 **12 December ? close the matched GPT-OSS SQLite effort comparison.** The high arm reached **1,200 s** with no visible SQL. The owned 4K CPU slot closed cleanly. Bolt 74B's serial controller moved on to its fresh RAM and exact storage checks. Low and medium completed and are queued for unchanged isolated grades. [Three-arm closeout](../reports/2026-12-12-gpt-oss20b-harmony-sql-effort-closeout.json)
 
 **12 December · register the actual Continue retry after the archive replay.** Preserved the reviewed Qwen4 CPU 8K configuration, **3.0 GiB** working set, and **9.0 GiB** idle admission. Rechecked exact source and renderer tool IDs. The owned synthetic editor session waits for the direct-history scope to close or defer. [Queued same-conversation workflow](../reports/2026-12-12-qwen4-live-editor-after-history-replay-preflight.json)
