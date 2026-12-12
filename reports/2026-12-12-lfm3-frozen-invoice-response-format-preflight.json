@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-12",
+  "scope": "Offline two-file invoice response-constraint preflight",
+  "frozen_q6_wire_sha256": "9eb3331c62d850f5a35d6a6f250bdb443b6ca09d87c5a575c6fff46282868c41",
+  "exact_messages_and_sampler_held_fixed": true,
+  "pinned_server_source": "https://github.com/ggml-org/llama.cpp/blob/fac2b1567e5ad734819fb2d30287d7e64721255d/tools/server/server-common.cpp",
+  "local_server_source_sha256": "120dd1e035a40851a1c045b512b7f0627539e5bc74319cb2dc362328778f1dc0",
+  "case_request_sha256": {
+    "unconstrained": "dc82257e3f8565a2951ac8a3c61490c138074b5580d3d8072b9fd8cf9bbfc2c8",
+    "generic_object": "5e7ed66acfdadbb5563a8acec27de302022c35d4c8976018183e07034ea490e7",
+    "typed_two_file_map": "c5f8ecde58d63b1dc0268cbaafb21f041b65068f14479cd5cf2690d4fd2719df"
+  },
+  "schema": {
+    "type": "object",
+    "properties": {
+      "money.py": {
+        "type": "string"
+      },
+      "invoice.py": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "money.py",
+      "invoice.py"
+    ],
+    "additionalProperties": false
+  },
+  "shape_controls": {
+    "accepted_map": {
+      "generic_object": true,
+      "typed_two_file_map": true
+    },
+    "missing_file": {
+      "generic_object": true,
+      "typed_two_file_map": false
+    },
+    "unexpected_file": {
+      "generic_object": true,
+      "typed_two_file_map": false
+    },
+    "non_string_source": {
+      "generic_object": true,
+      "typed_two_file_map": false
+    },
+    "tool_result_echo": {
+      "generic_object": true,
+      "typed_two_file_map": false
+    },
+    "metadata_wrapper": {
+      "generic_object": true,
+      "typed_two_file_map": false
+    },
+    "root_list": {
+      "generic_object": false,
+      "typed_two_file_map": false
+    }
+  },
+  "historical_answers_checked_without_code_execution": {
+    "q4_greedy": {
+      "response_sha256": "f12ace27a0aa72d1c4e82320c4729e6409f4c064f3b5a2803860c7705ff4f983",
+      "archived_source_report": "reports/2026-12-10-lfm3-isolated-three-coding-finals.json",
+      "archived_source_report_sha256": "1b88d0a14489addd9199888d2aff089228d22d34fd37111cb2fc5c94249a0a36",
+      "raw_shape_passes_both": true,
+      "isolated_behavior": "9/15"
+    },
+    "q4_publisher_sampler": {
+      "response_sha256": "141ee395e38107c03d817610d73536a9d5d7202559edc0709765bf5abb0af243",
+      "archived_source_report": "reports/2026-12-10-lfm3-publisher-invoice-isolated.json",
+      "archived_source_report_sha256": "00b9bc8ba80d7b301c7072384fe3a43e2ea078d834bbcf13f17775d1ce09b5f4",
+      "raw_shape_passes_both": true,
+      "isolated_behavior": "8/15"
+    }
+  },
+  "execution_condition": "Use after the raw Q6 comparison if the model misses file-map shape or completion. Retain the two historical behavior failures as controls.",
+  "new_native_requests": 0,
+  "compiled_native_grammar_verified": false,
+  "new_isolated_behavior_checks": 0
+}
