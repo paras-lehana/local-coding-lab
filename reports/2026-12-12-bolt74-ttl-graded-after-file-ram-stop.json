@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-12",
+  "model": "NVIDIA Nemotron 3.5 Bolt 74B-A9B 24GB",
+  "ttl_lru": {
+    "original_report": "reports/2026-12-12-bolt74-ttl-off-first-source-review.json",
+    "original_report_sha256": "880d5cbd09f70223e797fee0fffa539d65dbb5176c6ad3cbd9ba0d34624a26ad",
+    "unchanged_source_sha256": "ab275aabe7f12e5f30d4d3432c5e4f39c392a7fac74c5e172d554af637849174",
+    "fence_index": 0,
+    "original_source_only_format_pass": false,
+    "isolated_behavior_checks_passed": 34,
+    "isolated_behavior_checks_total": 34,
+    "grade_sha256": "2284f7659abf55dc4d5a344b78c7b5084c98eb1e4827379ec4214ac91a22f40d",
+    "namespace_probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+    "outcome_sha256": "e190434f0c4ebe92c2fbde34dab4281ce9773d34b4cbdd3b1e0ecea96ed834ce",
+    "all_four_invalid_cases_and_thirty_traces_reached": true,
+    "nan_ttl_remains_a_separate_static_finding": true,
+    "checklist_complete": false
+  },
+  "file_delivery": {
+    "case": "parallel-cue",
+    "disposition": "ram-floor-stop-during-first-prefill",
+    "wire_request_sha256": "67896014883125edf8be54859c991437bc3effe9fb0dcb95ebd60a5088d03ac7",
+    "render_sha256": "a6e4b4a1a66ca64caeb5cf22918eb2c08266f22b4bebe1e91575603f5332e67d",
+    "rendered_prompt_tokens": 654,
+    "last_confirmed_prefill_tokens": 416,
+    "last_prefill_checkpoint_seconds": 262.98,
+    "whole_case_observed_seconds": 273.43799999999464,
+    "sse_bytes": 0,
+    "confirmed_reads": 0,
+    "semantic_grade": null,
+    "later_arms_not_dispatched": [
+      "supplied",
+      "parallel-flag"
+    ],
+    "native_receipt_sha256": "35777bbd65a5f7c1b3ec5cca9bc79522aa1662301e6c7ae5e1a32593330f530d",
+    "native_result_sha256": "7e834a004eaf4e78d51c974cf9b08962289adad6a34c1435c6fe7a4eb174f359",
+    "unchanged_windows_event_history_sha256": "80aabce303b73734012c6c10e7a2c5d64015ad3eccc4194341d689c7cb586fae",
+    "stop_sample_utc": "2026-12-12T05:58:51.580511+00:00",
+    "available_ram_gib": 2.9401931762695312,
+    "prior_available_ram_gib": 4.384525299072266,
+    "available_commit_gib": 21.363361358642578,
+    "free_vram_mib": 6200.0,
+    "ram_sample_interval_seconds": 1.1148321628570557,
+    "memory_trace_sha256": "f462f27fc84450951b12f5ad1bbe83fa377d5dc67d7ba96ad7db798d5844585f"
+  }
+}
