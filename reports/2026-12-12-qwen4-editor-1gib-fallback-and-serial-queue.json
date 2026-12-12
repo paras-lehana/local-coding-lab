@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-12",
+  "scope": "Same Qwen4 Continue save and changed-rule benchmark after the active Bolt coding suite.",
+  "profile_selection": [
+    {
+      "working_set_gib": 3.0,
+      "available_ram_gib": 9.0
+    },
+    {
+      "working_set_gib": 2.0,
+      "available_ram_gib": 8.0
+    },
+    {
+      "working_set_gib": 1.25,
+      "available_ram_gib": 7.25
+    },
+    {
+      "working_set_gib": 1.0,
+      "available_ram_gib": 7.0
+    }
+  ],
+  "unchanged_system_headroom_gib": 6,
+  "unchanged_stop_ram_gib": 3.0,
+  "prior_failed_window_max_gib": 7.063434600830078,
+  "prior_adjacent_sample_pairs_matching_new_fallback_gate": 6,
+  "real_editor_native_trial_pending": true,
+  "offline_checks": {
+    "admission_edges_gib": [
+      6.99,
+      7.0,
+      7.24,
+      7.25,
+      8.0,
+      9.0
+    ],
+    "requires_two_fresh_samples": true,
+    "rejected_low_commit_and_low_vram": true,
+    "verified_backend_cap_configuration": true
+  },
+  "ordered_scopes": [
+    "Bolt native Python and TypeScript suite",
+    "Qwen4 Continue save and changed-rule reread",
+    "Bolt three file-delivery variants"
+  ],
+  "qwen4_plan_sha256": "458317fb58c87ca88478db459eccae99df77d1891908d53d4f52e8c3160c8294",
+  "qwen4_registration_sha256": "80a19e68132684438220a6800d079b1561ffa00bd7c687613c7d2ad84f32baf1",
+  "same_bolt_file_workloads_after_qwen4": true,
+  "downstream_replacement_registration_sha256": "8d5d95060d677fe0d4818817719c6bacb19b05a158f50f5c9f23ccb2962318e4",
+  "superseded_observer_registration_sha256": "db1cd5eec48d02df43a10daf4eaaf3bf8a69638dcfd6f77067a622a10b6db15d",
+  "superseded_observer_exited_before_loading": true,
+  "active_coding_controller_untouched": true,
+  "qualification_source": "reports/2026-12-12-qwen4-saved-history-lower-resident-replay-preflight.json"
+}
