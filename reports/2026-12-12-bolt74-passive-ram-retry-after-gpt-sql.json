@@ -1,0 +1,46 @@
+{
+  "schema": "local-coding-lab-serial-ram-recovery-v1",
+  "date": "2026-12-12",
+  "compact_deferral_sha256": "1ba201ebc91462d2bc8efe6ea90db911979c7caa37c1c24bf600754b539b1bed",
+  "compact_admission_sha256": "bf9fd5e4f090c98407bc2efae032c1a4caa2653dc1fca27f0d2e9410675375dd",
+  "gpt_admission_sha256": "158fe3a8cbb790460b8dd27951b6eb18d8b3a3a1005a0bc46c824af15405a772",
+  "compact_observed_available_ram_max_gib": 5.7283935546875,
+  "later_two_available_ram_samples_gib": [
+    7.276103973388672,
+    7.2421722412109375
+  ],
+  "working_set_gib": 2.5,
+  "load_profile": {
+    "native_args_sha256": "d2cf0eefa4a5fc74e571c24bd34ae3c0eb5b664faea01fe6cdba43abaa2f217a",
+    "memory_floors": {
+      "load_min_ram_free_gib": 6.625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    }
+  },
+  "target": {
+    "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/resolve/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+    "bytes": 22018326528,
+    "revision": "e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246",
+    "sha256": "91d63363e782c8a3d5f4be42816eba8e0d42dd2530bd07a7d0d2dc440599af75"
+  },
+  "required_free_bytes": 35440099328,
+  "reserve_bytes": 13421772800,
+  "benchmark_timing_scope": "Sampling and report publication did not add a model request.",
+  "gpt_plan": "reports/2026-12-12-gpt-oss20b-harmony-sql-effort-preflight.json",
+  "gpt_all_render_preflight_sha256": "63d02684e1a239bf2e9ca627c0d66714c3bb33ec3eacb2db34fa6e9c3ff950eb",
+  "gpt_apply_template_observed_input_tokens": {
+    "low": 165,
+    "medium": 165,
+    "high": 165
+  },
+  "gpt_low_request_sha256": "1795e15a2b8fee99caae60ce64fa768a0cc624d4ae0af93a9c362a26ba03d382",
+  "gpt_low_request_observed": true,
+  "queue_registration_sha256": "409aad28c05160300c198bda93deab6cba5fd63f84ae06ba0416fe3210a719b8",
+  "bolt_rotation_transfer_or_request_observed": false
+}

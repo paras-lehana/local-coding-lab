@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-12",
+  "schema": "local-coding-lab-flint11-sampler-isolated-grades-v1",
+  "native_report": "reports/2026-12-12-flint11-publisher-sampler-closed.json",
+  "native_report_sha256": "cfe4a8c3303edc3fd464d059165e762df1712b35133cd27827d2047bb00e5185",
+  "greedy_reference": "reports/2026-12-12-flint11-matched-coding-isolated-grades.json",
+  "greedy_reference_sha256": "17d4b1d133099952d2aec3e7f670f870573ed1cdedcfd0f413f11aaf75511f62",
+  "isolation_terminal_sha256": "37045852a82bc10f8410330d4654e734cce8219ea4a31df625609a082a7354e5",
+  "same_original_returned_source_verified": true,
+  "new_model_requests": 0,
+  "result_by_task": {
+    "ttl_lru": {
+      "grade_receipt_sha256": "d64cb0f2a6c6e7443a3395484cdfeebdce85c0d85b5489c921af86d0faba57f0",
+      "isolated_outcome_sha256": "1481331c1fc905f523c1b9da08e73513f31a354e039a4ac8791465dcde7d0211",
+      "reply_sha256": "960addf3c56d2e10482425dcdb18710422efbec68999b2281af0246c27c78495",
+      "source_sha256": "c51cdd92f99775c3dec2313b92a21eab39c8717b46e31399b02e18ea012f0847",
+      "result": {
+        "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+        "outcome_sha256": "1481331c1fc905f523c1b9da08e73513f31a354e039a4ac8791465dcde7d0211",
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 4,
+        "checks_run": 34,
+        "all_frozen_checks_reached": true
+      },
+      "failed_checks": [
+        "180-operation trace 0",
+        "180-operation trace 1",
+        "180-operation trace 2",
+        "180-operation trace 3",
+        "180-operation trace 4",
+        "180-operation trace 5",
+        "180-operation trace 6",
+        "180-operation trace 7",
+        "180-operation trace 8",
+        "180-operation trace 9",
+        "180-operation trace 10",
+        "180-operation trace 11",
+        "180-operation trace 12",
+        "180-operation trace 13",
+        "180-operation trace 14",
+        "180-operation trace 15",
+        "180-operation trace 16",
+        "180-operation trace 17",
+        "180-operation trace 18",
+        "180-operation trace 19",
+        "180-operation trace 20",
+        "180-operation trace 21",
+        "180-operation trace 22",
+        "180-operation trace 23",
+        "180-operation trace 24",
+        "180-operation trace 25",
+        "180-operation trace 26",
+        "180-operation trace 27",
+        "180-operation trace 28",
+        "180-operation trace 29"
+      ]
+    },
+    "ts_validation": {
+      "grade_receipt_sha256": "8720de16a5221b1aee631e195925ee2c05030e0957e72f8a410dc7dd9a8a5bf6",
+      "isolated_outcome_sha256": "ba39a0d3ab22917c61c9b29b3f96d56b0e242a051b034e175770407dffccaac6",
+      "reply_sha256": "a565d413d7aa3e583000ef00f7067bae167443b9eeb48a06a86e1e791132b04c",
+      "source_sha256": "c6dae197846d776a4de3dc1d41e22d522cdcbc015ee28a8b3143c32ff60b9d7c",
+      "result": {
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 24,
+        "checks_run": 26,
+        "all_frozen_checks_reached": true
+      },
+      "failed_checks": [
+        "TypeScript strict compilation",
+        "valid 3"
+      ]
+    }
+  },
+  "sqlite": "Output-limited and ungraded.",
+  "python_interpretation": "All 30 operation traces fail. A valid stored entry can return the missing sentinel.",
+  "ts_interpretation": "Misses strict compilation and the explicit-undefined default case. The same score as greedy comes from different failures."
+}

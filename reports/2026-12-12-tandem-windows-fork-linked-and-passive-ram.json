@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-12",
+  "schema": "local-coding-lab-tandem-link-closeout-v1",
+  "source_revision": "4220f7f5322e760306500abdfc9b26d0bab0a046",
+  "build_plan": "reports/2026-12-12-tandem-post-bolt-build-and-cpu-cli-preflight.json",
+  "compiler_result_sha256": "e6ccf8df40512ea9b996c7ea70a539ab1948377fa0125b5963f7d8cb3503a6d1",
+  "ninja_log_sha256": "5b80940c5a4e49638b3a0f54b3e060e518ef4acf9b3a7bc61ad5b79f21f132be",
+  "steps_in_this_slice": 172,
+  "exit_code": 0,
+  "compile_definitions_sha256": {
+    "build.ninja": "053a6c8b7351e93172c71a22ce5b36aab95026b288a6072da66d1e7a50905731",
+    "compile_commands.json": "bed2f50845af4968a897d5be4b355280d40f3b5b6c70426f034273bab09b6485",
+    "CMakeCache.txt": "15a58d1adfd0e37dfb0165002b412c9c6417b22e41f45fc50152c00ed43581fd"
+  },
+  "gpu_masked_during_build": true,
+  "owned_job_empty": true,
+  "gpu_runtime_launched": false,
+  "model_requests": 0,
+  "exact_static_import_receipt_sha256": "bf3d299128df6c3f6403eefb5cb4d23957118ea1e3af4741021b21bca77c6e0a",
+  "native_pe_inventory": {
+    "llama-server.exe": {
+      "bytes": 10240,
+      "sha256": "8a5ede421bca2e416daa2b33a0643b08e1e193efea56dcdb5fd0b7cc7459dfb7",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "kernel32.dll",
+          "llama-server-impl.dll",
+          "vcruntime140.dll"
+        ],
+        "delay": []
+      }
+    },
+    "llama-server-impl.dll": {
+      "bytes": 4467200,
+      "sha256": "f027f55e1a99cc8a7d54e79d18e9ef6e27c5669d8cc24584d2d0f626b69b7f18",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "api-ms-win-crt-time-l1-1-0.dll",
+          "ggml-base.dll",
+          "ggml.dll",
+          "kernel32.dll",
+          "llama-common.dll",
+          "llama.dll",
+          "msvcp140.dll",
+          "mtmd.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll",
+          "ws2_32.dll"
+        ],
+        "delay": []
+      }
+    },
+    "llama.dll": {
+      "bytes": 3952128,
+      "sha256": "e0913c784766d85e479e7a0e91598bdf4d0bb852a697e4120198065adf0eb9e1",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml.dll",
+          "kernel32.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll"
+        ],
+        "delay": []
+      }
+    },
+    "ggml.dll": {
+      "bytes": 61440,
+      "sha256": "e181b83575054ce28b5c7613cde7eadab56fda303cfa530c58cc0153618268f2",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "kernel32.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll"
+        ],
+        "delay": []
+      }
+    },
+    "ggml-base.dll": {
+      "bytes": 755200,
+      "sha256": "dc93c15995392116aab02fcb7fc76692053ec33ff4cce2803368eb39e5c93976",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "api-ms-win-crt-time-l1-1-0.dll",
+          "api-ms-win-crt-utility-l1-1-0.dll",
+          "kernel32.dll",
+          "msvcp140.dll",
+          "vcomp140.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll"
+        ],
+        "delay": []
+      }
+    },
+    "ggml-cpu.dll": {
+      "bytes": 1143808,
+      "sha256": "3f607708982ba89d0433129103c1211fba9967ea83e6a501129419eab001ee80",
+      "pe_imports": {
+        "normal": [
+          "advapi32.dll",
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "ggml-base.dll",
+          "kernel32.dll",
+          "msvcp140.dll",
+          "vcomp140.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll"
+        ],
+        "delay": []
+      }
+    },
+    "ggml-cuda.dll": {
+      "bytes": 43050496,
+      "sha256": "af4febd3a9177a8789b3688f8addd34ce7abc7cd54cc6f76d565b06d876be7ef",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "kernel32.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll"
+        ],
+        "delay": []
+      }
+    },
+    "mtmd.dll": {
+      "bytes": 3909632,
+      "sha256": "5071256cc8e9eec7f77879eacf8822ecc5e4284da6694d1e59bfb1cd82abd0fc",
+      "pe_imports": {
+        "normal": [
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "ggml-base.dll",
+          "ggml.dll",
+          "kernel32.dll",
+          "llama.dll",
+          "msvcp140.dll",
+          "vcruntime140.dll",
+          "vcruntime140_1.dll"
+        ],
+        "delay": []
+      }
+    }
+  },
+  "build_start_memory": {
+    "utc_unix": 1797032723.7931743,
+    "ram_available_bytes": 7684780032,
+    "commit_available_bytes": 25484050432,
+    "disk_free_bytes": 15675330560
+  },
+  "build_last_memory": {
+    "utc_unix": 1797034010.2063406,
+    "ram_available_bytes": 7349686272,
+    "commit_available_bytes": 25612021760,
+    "disk_free_bytes": 15129350144
+  },
+  "passive_ram_observation": {
+    "receipt_sha256": "df76feba84e530832f9ae5ad121e64bd1bfc0f0603f6d3a65fb7d636f91771fd",
+    "last_live_sample": {
+      "epoch": 1797034009.3530414,
+      "clock": 141887.203,
+      "available_physical_bytes": 7528460288,
+      "compiler_identity_present": true,
+      "process_names_present": [
+        "ninja.exe",
+        "ollama.exe"
+      ]
+    },
+    "first_exit_sample": {
+      "epoch": 1797034010.9571514,
+      "clock": 141888.796,
+      "available_physical_bytes": 7564664832,
+      "compiler_identity_present": false,
+      "process_names_present": [
+        "ninja.exe",
+        "ollama.exe"
+      ]
+    },
+    "last_exit_sample": {
+      "epoch": 1797034016.601451,
+      "clock": 141894.437,
+      "available_physical_bytes": 6359257088,
+      "compiler_identity_present": false,
+      "process_names_present": [
+        "ollama.exe",
+        "wsl.exe"
+      ]
+    },
+    "delta_bytes": 36204544,
+    "seconds_between_samples": 1.5929999999934807,
+    "intervention": false,
+    "scope_note": "The first exit pair spans the disappearance of the owned Ninja PID. WSL subsequently started for isolated grading, so the later samples reflect concurrent activity."
+  },
+  "next_evidence": "Independent native device admission and a same-GGUF stock and Tandem comparison."
+}
