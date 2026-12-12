@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-12",
+  "experiment": "GPT-OSS low-effort SQLite working-set comparison",
+  "baseline_report": "reports/2026-12-12-gpt-oss20b-harmony-low-sql-source-review.json",
+  "baseline_report_sha256": "8dfff1d5bd93e20ffcc1faa18db9c530794eff6d1a00ef52ad7e96ceda93bff1",
+  "baseline_paging": "reports/2026-12-12-gpt-oss20b-low-sql-decode-paging-window.json",
+  "baseline_payload_sha256": "32d64116bbe8003eaf1a6fe4cb453f0751f8003f107856efd711f6cedcf6f525",
+  "baseline_request_sha256": "1795e15a2b8fee99caae60ce64fa768a0cc624d4ae0af93a9c362a26ba03d382",
+  "native_args_sha256": "9b44f2c56ebc1978c9b7fd96a655088aa7f55be6a68d1f8496eeae48cc690d07",
+  "paging_sampler_sha256": "3d1912ca371cfea4c0504b493552e5b29cab9d44650c82a1e8464eafff817b5b",
+  "same_request_age_paging_window_enabled": true,
+  "baseline_resident_gib": 2.5,
+  "replay_resident_gib": 3.0,
+  "load_and_stop_floors": {
+    "load_min_ram_free_gib": 7.0,
+    "load_min_commit_available_gib": 10,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "admission_samples_maximum": 16,
+  "admission_sample_spacing_seconds": 12,
+  "queue": "After the owned Bolt qualification and isolated low-effort SQLite grade",
+  "comparison_limit": "Fresh process and identical payload. Cache state and system-wide Windows I/O can differ between runs.",
+  "model_requests_at_preflight": 0
+}
