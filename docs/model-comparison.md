@@ -1,5 +1,7 @@
 # Current model comparison
 
+**12 December.** Bolt 74B's thinking-off SQLite case delivered one bare query in **502.66 s**. The unchanged source nests a window call and compares with only the previous interval's end. The nested-overlap counterexample and terminal stream are verified. The isolated score is pending, and the thinking-on arm is now active. [First SQL source review](../reports/2026-12-12-bolt74-frozen-sql-off-first-source-review.json)
+
 **12 December.** Dropping three archived Qwen4 reasoning blocks preserved both exact facts and strict JSON in the matched 8K CPU q8_0 replay. Measured input was **2,872 vs 2,260** uncached tokens. Keeping history took **929.19 s** and dropping it took **859.41 s**. Prefill fell by **122.33 s** and total time by **69.78 s**. The owned Job closed with the reviewed event history unchanged. The changed-rule editor check remains open. [Verified paired replies and Windows samples](../reports/2026-12-12-qwen4-archive-thinking-retention-pair-closed.json)
 
 **12 December ? GPT-OSS medium passes SQLite.** Its unchanged bare query passed **20/20** isolated checks. Low passed **0/20**. The later **3 GiB** low replay finished in **277.61 s**, versus **405.86 s** at **2.5 GiB**, with byte-identical visible SQL and reasoning. These runs distinguish a speed change from an answer-quality change on this fixture. [Medium grade](../reports/2026-12-12-gpt-oss20b-harmony-medium-sql-isolated-grade.json) ? [Exact residency replay](../reports/2026-12-12-gpt-oss20b-harmony-low-ws3-replay-closed.json)

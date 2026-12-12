@@ -1,5 +1,7 @@
 # NVIDIA Nemotron 3.5 Bolt 74B-A9B on the RTX 3080
 
+**12 December.** Bolt 74B's thinking-off SQLite case delivered one bare query in **502.66 s**. The unchanged source nests a window call and compares with only the previous interval's end. The nested-overlap counterexample and terminal stream are verified. The isolated score is pending, and the thinking-on arm is now active. [First SQL source review](../../../reports/2026-12-12-bolt74-frozen-sql-off-first-source-review.json)
+
 **12 December ? the seven-case cohort needed a different Job helper.** RAM admission passed. The deadline validator rejected a **10,000 s** Job request passed to the **5,000 s** helper before creating the model process. The repaired observer validates the correct helper and preserves the model, case order, sampler and **1,200 s** limit for each request. It waits for the owned Qwen4 saved-history run. [Exact corrected launch](../../../reports/2026-12-12-bolt74-4k-seven-case-job-deadline-repaired.json)
 
 **12 December ? first live coding and supplied-file comparison registered.** At **4K CPU f16**, compare off, on and efficient for the frozen SQLite request and the exact supplied changed tool result. The seventh case omits the tool result. One slot, the **2.5 GiB** resident ceiling, seed, sampler and per-case deadline are fixed. The native runner verifies all render hashes before dispatch. After the Qwen4 source replay or capacity deferral, fresh RAM and commit admission still applies. [Pinned seven cases](../../../reports/2026-12-12-bolt74-live-sql-and-rule-effort-preflight.json)

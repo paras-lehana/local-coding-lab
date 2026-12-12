@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December.** Matched Bolt's first terminal stream to the frozen request and reviewed the original query without executing it. Revalidated the pair of Qwen4 history rows together with the six pending Bolt and GPT-OSS rows. Earlier seals held, and both new history metrics default to not-tried for older configurations. [Native first-reply evidence](../reports/2026-12-12-bolt74-frozen-sql-off-first-source-review.json)
+
 **12 December.** Verified both frozen history payloads against the emitted streams, independently parsed both rule and marker values, compared the paired Windows windows, checked the clean native Job and retained the fixed run order in the report. [Verified paired replies and Windows samples](../reports/2026-12-12-qwen4-archive-thinking-retention-pair-closed.json)
 
 **12 December.** Rebuilt the archived Qwen4 request from the frozen source, matched its delivered payload and terminal response hashes, reconstructed the visible answer from all 39 stream events and rechecked both exact fields. The new score applies to the preserve arm only. [Exact response proof](../reports/2026-12-12-qwen4-archive-preserve-exact-final.json)
