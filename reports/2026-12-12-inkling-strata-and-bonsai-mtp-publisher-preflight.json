@@ -1,0 +1,79 @@
+{
+  "recorded_at": "2026-12-12T09:58:32+05:30",
+  "local_free_disk_gib": 12.859485626220703,
+  "model_files_transferred": false,
+  "model_bytes_inspected": 4096,
+  "native_inference": false,
+  "packs": {
+    "inkling": {
+      "repository": "strata-engine/Inkling-2-Mini-Strata",
+      "revision": "5623ceb47d7a01db827460ce1c23e7818a75661b",
+      "files": {
+        "Inkling-2-Mini-SQ-10.strata": {
+          "bytes": 10471526400,
+          "sha256": "ac4d452ad03e4930abd9d46f9c5eec22b2f75a1da45a1e49bd24ccd58b065934",
+          "download_url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata/resolve/5623ceb47d7a01db827460ce1c23e7818a75661b/Inkling-2-Mini-SQ-10.strata",
+          "disk_gib_with_12p5_gib_reserve": 22.252368927001953
+        },
+        "Inkling-2-Mini-Vision.strata": {
+          "bytes": 636526592,
+          "sha256": "6589eff47f9c20bc3a032faa3d449f10bf4f04a84cc6b2ee8a44d51d2b6fc677",
+          "download_url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata/resolve/5623ceb47d7a01db827460ce1c23e7818a75661b/Inkling-2-Mini-Vision.strata",
+          "disk_gib_with_12p5_gib_reserve": 13.092811584472656
+        }
+      },
+      "metadata_url": "https://huggingface.co/api/models/strata-engine/Inkling-2-Mini-Strata/revision/5623ceb47d7a01db827460ce1c23e7818a75661b?blobs=true"
+    },
+    "bonsai": {
+      "repository": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "revision": "28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+      "files": {
+        "Ternary-Bonsai-2.5-27B-Q2_0.gguf": {
+          "bytes": 7673194848,
+          "sha256": "84496171ca79d4d33fb45612a2afd8303ec494baf916281023b7dc9cb3b3b9fa",
+          "download_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/resolve/28a7093cc25bc151cc2b284c5570f12ce343fdcf/Ternary-Bonsai-2.5-27B-Q2_0.gguf",
+          "disk_gib_with_12p5_gib_reserve": 19.646219581365585
+        },
+        "Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf": {
+          "bytes": 6232818944,
+          "sha256": "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431",
+          "download_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/resolve/28a7093cc25bc151cc2b284c5570f12ce343fdcf/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf",
+          "disk_gib_with_12p5_gib_reserve": 18.304764986038208
+        }
+      },
+      "metadata_url": "https://huggingface.co/api/models/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/revision/28a7093cc25bc151cc2b284c5570f12ce343fdcf?blobs=true"
+    }
+  },
+  "inkling_check": {
+    "strata_format_magic": "5354524154410001",
+    "first_4_kib_sha256": "468691e103acf85e22697eed8d87f0fb844ac1f46dbb2ffdae750c1ef097fd80",
+    "context_and_draft_baseline": "One slot, verify three-pass graph, no draft and no image. Follow with the identical SQ-10 pack and disclosed DSpark settings. Compare with native Inkling at matched frozen tasks. Engine and packing differ across engines.",
+    "reported_start_min_vram_gib": 4,
+    "sq10_recommended_vram_gib": 12,
+    "scope": "Exact publisher artifact inventory and header only. NVIDIA package and live memory remain open."
+  },
+  "bonsai_check": {
+    "preset_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/resolve/28a7093cc25bc151cc2b284c5570f12ce343fdcf/presets/llama.cpp/mtp-cuda.json",
+    "preset_sha256": "5c8f8be3b6384755be526c37a2fc83a2e0771679b1ab8984e272718f63750079",
+    "publisher_reference_device": "RTX 4090",
+    "publisher_build": "prism-b12128-d7b2896",
+    "publisher_rtx4090": {
+      "generation_tok_s": {
+        "mtp_off": 113.3,
+        "mtp_on": 214.6,
+        "ratio": 1.89
+      },
+      "prefill_8k_tok_s": {
+        "mtp_off": 3370,
+        "mtp_on": 2947
+      },
+      "prefill_2k_tok_s": {
+        "mtp_off": 3137,
+        "mtp_on": 2468
+      },
+      "note": "drafting varies up to about 7% between cloud hosts"
+    },
+    "local_3080_prediction": null,
+    "test_order": "Run one matched draft-off/on comparison on the same PTQ1_0 MTP file. Time prefill, decode and whole requests on separate long-input short-output and longer code cases. Compare the same portable Q2_0 GGUF on stock and Prism where available."
+  }
+}
