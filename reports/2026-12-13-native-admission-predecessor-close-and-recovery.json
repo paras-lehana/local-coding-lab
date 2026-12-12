@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-13",
+  "scope": "Review of three terminal observers and registration of their undispatched successor tests",
+  "old_priority_editor_observer": {
+    "outcome": "idle-window-ended",
+    "terminal_sha256": "e3c1a38a66dda298f762ce67bb3c9cb66b506eaaa0c2d0e0d219f5443464e53b",
+    "editor_dispatch_recorded": false,
+    "earlier_completed_lfm3_scopes_preserved": 2
+  },
+  "old_compact_observer": {
+    "outcome": "exited when the bound predecessor PID disappeared",
+    "error_class": "psutil.NoSuchProcess",
+    "error_log_sha256": "b0f33c7305f6b1ae548519cd684ca76fe41b8d86dc7b2bde78aa6b01af1a65ba",
+    "samples_sha256": "4117c5cfa593a1de36fa3dfa82c64bafdd785b9098a7532609a23d15c66de1f0",
+    "samples": 1329,
+    "maximum_available_ram_bytes": 4667146240,
+    "native_leases_acquired": 0
+  },
+  "old_m27_observer": {
+    "outcome": "queue-changed",
+    "terminal_sha256": "95034dbd2c77f7df3571a4382ec5199f0feb67ab9a39b7d5faa6c5aa62e677bf",
+    "samples_sha256": "8d4faf9dcfc972924271c06c3263e7e1674bae87cd8e9320315f84208fa15180",
+    "samples": 953,
+    "maximum_available_ram_bytes": 3988963328,
+    "grade_lease_acquired": false
+  },
+  "recovery": {
+    "controller_sha256": "1ded6e3f65def4b265b657e3cced7c73b3a1d61562cad926a0ea267e0cb5faa6",
+    "sealed_plan_sha256": "0fe439ea16433b733412b15c6d7e43e7521359eb3ba8141e8c52201de91d9d9d",
+    "waiting_sha256": "8d3efaf581c274be44afeeb8c9a020f8202394360acb4dccd464ef923b54418d",
+    "observed_recovery_state": "process live and awaiting two verified predecessor closeouts",
+    "bound_predecessors": [
+      {"scope": "Qwen3 0.6B compact Q4", "waiting_sha256": "bbd8ef0b3895d54662803247560e71bcaf7318b30416f486b1481d119a1b75b1"},
+      {"scope": "Qwen3 0.6B Q4 router pair", "waiting_sha256": "677c9bd652f03355bcb21119bfcfea29a10bb15bf5d84ceac695255592847548"}
+    ],
+    "selection_order": [
+      {"scope": "Qwen4 Continue save and same-chat reread", "available_ram_min_gib": 7, "additional_available_commit_min_gib": 12},
+      {"scope": "Qwen3 0.6B Q4 4K same-profile deduplicated-history pair", "available_ram_min_gib": 6, "additional_available_commit_min_gib": 8},
+      {"scope": "LFM3 QAD Q4_0 awake cache comparison", "available_ram_min_gib": 5.25, "additional_available_commit_min_gib": 12},
+      {"scope": "M27 independent worker-pool checks", "available_ram_min_gib": 4.5, "available_ram_max_exclusive_gib": 5.1, "runtime_ram_stop_gib": 3}
+    ],
+    "one_worker_at_a_time": true,
+    "existing_worker_admission_checks_preserved": true,
+    "native_requests_at_registration": 0,
+    "owner_app_terminations": 0,
+    "weights_changed": false
+  }
+}

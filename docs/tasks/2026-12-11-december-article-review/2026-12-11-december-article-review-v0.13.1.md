@@ -84,6 +84,14 @@ reports**. **Zero expanded checklists are complete.**
 
 ### What changed in the live queue
 
+**Observer recovery.** The priority editor wait expired. The old compact
+observer exited on the lost predecessor PID and the M27 observer closed on
+the queue change. Their peaks were **4.35** and **3.72 GiB** available RAM,
+respectively, below their gates. Neither acquired a lease. The new serial
+queue waits on the exact Qwen3 compact and router observers, then offers the
+Qwen4 editor at 7 GiB, Qwen3 matched dedup at 6 GiB, LFM3 QAD at 5.25 GiB
+and the M27 grade in its existing 4.5–5.1 GiB band. [Recovery receipt](../../../reports/2026-12-13-native-admission-predecessor-close-and-recovery.json)
+
 **Qwen4 effort reference.** Four archived matched trials completed one final
 without an explicit ceiling and four at **512 reasoning tokens**. Two of the
 completed coding replies still failed behavior checks. Keep high/512 for the

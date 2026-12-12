@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · recover the serial test queue.** The Qwen4 editor observer
+reached its idle deadline. The old compact observer exited when its bound
+predecessor disappeared, and the M27 observer recorded `queue-changed`.
+Neither acquired a lease. Two distinct Qwen3 observers were still live. A
+new observer verified their identities and waits for both closeouts before
+offering the editor, Qwen3 dedup, LFM3 QAD and M27 tests at their original
+entry floors. [Closeouts and live registration](../reports/2026-12-13-native-admission-predecessor-close-and-recovery.json)
+
 **13 December · verify four Qwen4 reasoning-budget pairs.** Original payloads
 matched after removing the 512-token ceiling, and all eight native launch
 argument hashes matched. The archive went from **one complete final to
