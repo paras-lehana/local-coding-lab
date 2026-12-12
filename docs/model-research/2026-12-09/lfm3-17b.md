@@ -1,5 +1,7 @@
 # LiquidAI LFM3-1.7B
 
+**12 December ? recover the precision comparison status.** The earlier 8K CPU code attempts for LFM3 Q4_K_M and Q6_K stopped when the VRAM telemetry query failed. Their last valid readings were **6,141 and 6,153 MiB** free. Both owned Jobs exited. Q6 started listening but the controller recorded no coding requests and its postflight event query timed out. QAD never launched. All three precision coding arms need fresh native requests with the same frozen fixtures and verified history. The completed typed-source Q6 and QAD results still stand. [Audited native receipts and open arms](../../../reports/2026-12-12-lfm3-three-precision-coding-interruption-audit.json)
+
 ## Matched three-precision source replay
 
 All six exact source bodies and the same typed schema reached each comparable final turn. The CPU slot remained 8K with f16 K/V and a two GiB resident ceiling. These replays assess answering from sources already returned by tools.

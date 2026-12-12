@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12",
+  "audited_run_date": "2026-12-10",
+  "scope": "LFM3 matched 8K CPU f16 three-precision frozen coding trial",
+  "cases": [
+    "ttl_lru",
+    "sql_islands",
+    "multi_file"
+  ],
+  "watchdog_review": "reports/2026-12-10-post-lab-watchdog-0x133.json",
+  "watchdog_review_sha256": "b14fd23ac42558aec19a9943812249492dcb832178b0c166af73c73c5bf722b5",
+  "controller_terminal_sha256": "d2f87571442bd1f2d3bb36cfca51902caa1d9fad256326383362a8b77250a59e",
+  "variant_outcomes": {
+    "Q4_K_M": {
+      "owned_job_sha256": "4cb15d63febe8fe1a5f1665f8a1465e0bdc37b4831c5334f7a40d69f07e0e977",
+      "memory_trace_sha256": "35899b691b47cd54c6ab60173db5951c564abf8a3fdbca43e4efb5011e86646c",
+      "exit_verified": true,
+      "vram_stop_disposition": "GPU telemetry unavailable",
+      "last_valid_vram_mib": 6141.0,
+      "stop_sample_recorded_vram_mib": null,
+      "health_endpoint_seen_in_runtime_log": false,
+      "controller_health_receipt_present": false,
+      "frozen_coding_requests_dispatched": 0,
+      "events_postflight_written": true,
+      "result_written": true,
+      "quality_grade": null
+    },
+    "Q6_K": {
+      "owned_job_sha256": "5540540787a053e7f6e2de9115069f8c878ce4c62b35338984b53a7be754d224",
+      "memory_trace_sha256": "87495d0c9a5bedf8b8ecd6859b784ae7dfa5cd8dcb9173a5f4df52e1d89bbed6",
+      "exit_verified": true,
+      "vram_stop_disposition": "GPU telemetry unavailable",
+      "last_valid_vram_mib": 6153.0,
+      "stop_sample_recorded_vram_mib": null,
+      "health_endpoint_seen_in_runtime_log": true,
+      "controller_health_receipt_present": false,
+      "frozen_coding_requests_dispatched": 0,
+      "events_postflight_written": false,
+      "result_written": false,
+      "quality_grade": null
+    },
+    "QAD-Q4_0": {
+      "state": "not-dispatched"
+    }
+  },
+  "assessment": "The two prior CPU-only Jobs closed with missing VRAM telemetry. The last valid free VRAM readings exceed 6000 MiB. The Q6 postflight event query timed out and the controller never wrote its result. No quality scores follow from these stops.",
+  "resume": "Use verified installed artifacts and a fresh reviewed history, then measure all three at matched working-set settings, time budgets and source tasks."
+}
