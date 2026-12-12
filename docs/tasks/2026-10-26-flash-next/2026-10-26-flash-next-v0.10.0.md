@@ -1,5 +1,27 @@
 # Qwen3.8-Flash-Next: refreshed quant and engine investigation
 
+**13 December · verify the 51K empty-final failure and test the frontend retry.**
+The original IQ3_XXS final request supplied **51,534 tokens**, reused **51,481**,
+and ended with `stop` after **293 generated tokens**. The 294 archived SSE
+events contain reasoning, zero visible characters and zero final-turn tool
+call fragments. The native log confirms no cancel. The original 2,048-token
+reasoning ceiling and 8,192-token output allowance both had room. The trace
+does not expose the exact terminal token or parser state.
+
+The byte-identical warm replay took **49.30 s**. The explicit-medium replay
+took **314.44 s** and processed its full 51,496-token prompt. The prefill gap
+was **253.08 s** of the **265.14 s** elapsed gap. Both replays recovered all six
+facts in separately reviewed replies. This comparison cannot isolate an
+effort effect, and the original workflow still has an empty final.
+
+On the pinned Strata frontend, the exact archived request and replayed reasoning
+produced an empty mock response with retry off and a scripted visible reply
+after one continuation with retry on. Twenty-four publisher frontend tests
+passed. After storage and runtime admission, use the same pack, seed, effort,
+budgets and cache condition for native retry off/on. Then compare cold and
+warm effort separately. Include the full file workflow and a case that already
+answers normally. [Archive and loopback controls](../../../reports/2026-12-13-flash-long-history-close-retry-controls.json)
+
 **10 December · Q2 restore decision.** Both exact repository subpaths returned the expected GGUFv3 ranges. The local 26.82 GiB shard passed its full SHA-256 and was retired to advance the Mistral cohort. Both raw Q2 weights now require restoration. The full transfer needs **74.36 GiB** including the reserve, before any regenerated pack workspace. The Strata-derived measurements and open matched tests remain in this report. [Actual rotation and restore pins](../../../reports/2026-12-10-flash-q2-remaining-shard-rotation.json)
 
 **9 December · new engine and effort comparisons.** Tandem v0.5.3 planned a mapped 78 GiB IQ3_S pack for the 31 GiB WSL2 guest with experts on CPU and a VRAM cache. There is no local Tandem inference score. Compare an exact-routing baseline, then the model-specific 268 MiB learned loop, at equal target, effort and task budgets. The published 34% reasoning-token reduction accompanied only a 2.1% wall-time reduction. Measure saved code and instruction fidelity as well as time. [Host probe](../../../reports/2026-12-09-tandem-wsl-host-preflight.json) · [Adapter](https://huggingface.co/sliderforthewin/Looped-Qwen3.8-Flash-Next) · [Matched engine plan](../2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md#engine-comparison)

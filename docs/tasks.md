@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · separate Flash-Next's empty final from its context speed.**
+Reconstructed the original 294 SSE events and both long-prompt replays.
+The original stopped after 293 generated tokens with no final. Prefill
+accounted for 253.08 s of the 265.14 s replay gap. The exact original request
+produced a visible scripted response only with the mock frontend retry on.
+All 24 existing frontend checks passed. Native recovery remains open and
+Flash-Next's checklist now pins the exact evidence. [Review and mock results](../reports/2026-12-13-flash-long-history-close-retry-controls.json)
+
 **13 December · recover the serial test queue.** The Qwen4 editor observer
 reached its idle deadline. The old compact observer exited when its bound
 predecessor disappeared, and the M27 observer recorded `queue-changed`.

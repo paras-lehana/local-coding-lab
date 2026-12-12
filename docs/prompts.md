@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue Flash-Next's long-context checklist.** Verified the
+native 51K empty-final stream and its two diagnostic replays. Tested the
+pinned Strata retry off and on over loopback using the exact archived request
+and a scripted engine. Updated the model report and retained the pending
+native retry, changed-rule editor and precision comparisons. [Evidence](../reports/2026-12-13-flash-long-history-close-retry-controls.json)
+
 **13 December · continue the checklist while native admission is pending.**
 Verified eight historical Qwen4 native runs for the effect of a 512-token
 reasoning ceiling. Restored the original distinction between delivery,

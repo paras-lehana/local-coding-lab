@@ -669,19 +669,45 @@
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "recorded",
-        "native_response": "observed-see-report",
-        "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
+        "native_response": "Q2 on the static 32K Strata profile returned complete cold and warm greetings in 31.813 and 9.437 seconds.",
+        "actual_file_grounding": "The IQ3_XXS long-history workflow read the changed runtime source and ended without a visible fact object. Two supplied-history final-turn diagnostics each recovered six facts. The live changed-rule edit remains open.",
+        "common_coding": "Four IQ3_XXS coding attempts reached the 1,200-second workflow deadline. The Q2 coding matrix remains open.",
+        "long_context": "The IQ3_XXS 51,534-token native final turn used 51,481 cached tokens and ended with zero visible text. A same-payload warm replay and an explicit-medium cold replay each recovered six facts, with unequal cache reuse.",
+        "useful_precision_and_settings": "Strata's one-time reasoning-close retry passed an exact-request mock streaming pair after the archived premature stop. Native retry off/on, guarded Q2 and IQ3 comparison, and loop or draft controls remain open.",
         "model_specific_usp": "partial-or-not-tried",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "pending-for-current-campaign",
+        "report_retirement_review": "Both raw Q2 shard restore pins are recorded. The last remaining local shard was exactly rehashed before retirement. The open native benchmarks stay on the checklist.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-10-26-flash-next/2026-10-26-flash-next-v0.10.0.md",
-      "evidence_reference": "reports/2026-11-09-flash-q2-static-qualification.json"
+      "evidence_reference": "reports/2026-11-09-flash-q2-static-qualification.json",
+      "checklist_evidence": {
+        "native_response": {
+          "evidence_reference": "reports/2026-11-09-flash-q2-static-qualification.json",
+          "evidence_sha256": "fc70d07bffeb45d65cb243a01a2abea58829ea1980a0915b28f4f7045c8c7d66"
+        },
+        "common_coding": {
+          "evidence_reference": "reports/2026-10-18-strata-flash.json",
+          "evidence_sha256": "50f7396e5848aaf9f85c95ebac1aadf3e7e118f289349a72b927cfbda539e197"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-10-18-strata-history-replays.json",
+          "evidence_sha256": "41c8582d5020b46af6abcee748f4f2df06bf8f8ae759f1636c38813d3168276b"
+        },
+        "long_context": {
+          "evidence_reference": "reports/2026-12-13-flash-long-history-close-retry-controls.json",
+          "evidence_sha256": "48035c9aa2a83e1b1f711b859c9fda73b973f4215c5f83dcc6b3ffe4610bc387"
+        },
+        "useful_precision_and_settings": {
+          "evidence_reference": "reports/2026-12-13-flash-long-history-close-retry-controls.json",
+          "evidence_sha256": "48035c9aa2a83e1b1f711b859c9fda73b973f4215c5f83dcc6b3ffe4610bc387"
+        },
+        "report_retirement_review": {
+          "evidence_reference": "reports/2026-12-10-flash-q2-remaining-shard-rotation.json",
+          "evidence_sha256": "4c65f2f374ee4062827a89d87df9c84f212ae7d3f279a236e1bc1f5d2aab83fe"
+        }
+      }
     },
     {
       "roster_id": "M15",

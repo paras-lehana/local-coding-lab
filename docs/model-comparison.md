@@ -1,5 +1,13 @@
 # Current model comparison
 
+**13 December · Flash-Next's 51K final stopped early.** The IQ3_XXS final
+stopped at 293 tokens with zero visible text under an 8,192-token allowance.
+Both final-turn replays recovered six facts. Prefill accounted for **95.45%**
+of their measured time gap as cache reuse changed alongside effort. The
+one-time frontend retry passed the exact-request mock comparison. Native
+recovery and the same live editor task used for Qwen4 remain open.
+[Exact archived streams and frontend controls](../reports/2026-12-13-flash-long-history-close-retry-controls.json)
+
 **13 December · Qwen4 coding and file delivery under a reasoning ceiling.**
 Four archived matched questions produced **one complete answer without the
 explicit ceiling and four with 512 reasoning tokens**. The linked-file

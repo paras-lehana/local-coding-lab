@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-13",
+  "scope": "Flash-Next original long-history stop and mock frontend recovery",
+  "archived_profile": "flash-server-full-experts128",
+  "source_report": "reports/2026-10-18-strata-history-replays.json",
+  "source_report_sha256": "41c8582d5020b46af6abcee748f4f2df06bf8f8ae759f1636c38813d3168276b",
+  "verification_program_sha256": "39d71e3943e26cefcc736d9e2c468eb831df3b75cb46bd36b47f8be79d521013",
+  "native_inference_requests_in_this_review": 0,
+  "original": {
+    "stream_sha256": "12244082770c237819d011db4e9aa825a02a4959007a4738a0279edc3eae9b49",
+    "turn_sha256": "0ac2faf70439b48483b6bb31d20eb4e9b51ff0c21a930c53ebdc38f6e784585c",
+    "sse_events": 294,
+    "terminal_reason": "stop",
+    "prompt_tokens": 51534,
+    "cached_prompt_tokens": 51481,
+    "fresh_prompt_tokens": 53,
+    "completion_tokens": 293,
+    "native_prefill_seconds": 8.8251,
+    "native_generation_seconds": 49.561800000000005,
+    "visible_characters": 0,
+    "reasoning_characters": 1049,
+    "tool_call_fragments": 0,
+    "first_final_seconds_as_logged": null,
+    "clock_at_last_event_seconds": 468.078,
+    "workflow_elapsed_clock": true,
+    "configured_reasoning_tokens": 2048,
+    "total_output_cap": 8192,
+    "original_request_sha256": "3e4ecec50b657ea5d694a65fc744ce6b27bac1496edd936c46927f956e7609ba",
+    "native_server_log_sha256": "a56f12076ecaeddbf8ca02d154624daa2fc34f0c9abb493236b630c18c5934a7",
+    "native_cancel_logged": false
+  },
+  "diagnostic_replays": {
+    "replay-history-existing": {
+      "stream_sha256": "547a9c24b778621abc622c86cd2ddd476d666726b1c522f74bba4b172d9eb7b4",
+      "turn_sha256": "af1e6a4e91636af41f5f4909bacdf0d37985a8acdf65a2ea8ced0f329d5e6d05",
+      "sse_events": 261,
+      "terminal_reason": "stop",
+      "prompt_tokens": 51534,
+      "cached_prompt_tokens": 51529,
+      "fresh_prompt_tokens": 5,
+      "completion_tokens": 273,
+      "native_prefill_seconds": 0.8882000000000001,
+      "native_generation_seconds": 48.344300000000004,
+      "visible_characters": 219,
+      "reasoning_characters": 686,
+      "tool_call_fragments": 0,
+      "first_final_seconds_as_logged": 30.562000000001717,
+      "clock_at_last_event_seconds": 49.296,
+      "request_sha256": "3e4ecec50b657ea5d694a65fc744ce6b27bac1496edd936c46927f956e7609ba",
+      "original_diagnostic_fact_review": [
+        6,
+        6
+      ],
+      "original_diagnostic_format": "JSON Markdown fence plus paths list"
+    },
+    "replay-history-medium": {
+      "stream_sha256": "7e3b56237e327f43f6f693d40bb259b16931deeb4af4fb2d983efe979bf64046",
+      "turn_sha256": "7a22e6a86b0c323a530c8655f39e934ad8f6390700c56755d24742764a985264",
+      "sse_events": 321,
+      "terminal_reason": "stop",
+      "prompt_tokens": 51496,
+      "cached_prompt_tokens": 0,
+      "fresh_prompt_tokens": 51496,
+      "completion_tokens": 331,
+      "native_prefill_seconds": 253.9656,
+      "native_generation_seconds": 60.3969,
+      "visible_characters": 204,
+      "reasoning_characters": 952,
+      "tool_call_fragments": 0,
+      "first_final_seconds_as_logged": 298.40599999999904,
+      "clock_at_last_event_seconds": 314.438,
+      "request_sha256": "f1d31664ae1ba292235d2925ffdeca9efda29585bf00aa6ae0f109aca4ebaa87",
+      "original_diagnostic_fact_review": [
+        6,
+        6
+      ],
+      "original_diagnostic_format": "Bare JSON object plus paths list"
+    }
+  },
+  "mock_source_revision": "4b9e05a2a806a3fe24f7b2560d98626c37dade35",
+  "mock_python": "3.12.10",
+  "mock_regex": "2026.9.10",
+  "mock_controls": [
+    {
+      "retry_enabled": false,
+      "mock_generations": 1,
+      "terminal_sse_done_received": true,
+      "visible_characters": 0,
+      "original_archived_reasoning_is_exact_prefix": true,
+      "reasoning_suffix_added_by_retry": "",
+      "reasoning_retry_log_count": 0,
+      "tool_call_fragments": 0,
+      "original_http_body_sha256": "3e4ecec50b657ea5d694a65fc744ce6b27bac1496edd936c46927f956e7609ba"
+    },
+    {
+      "retry_enabled": true,
+      "mock_generations": 2,
+      "terminal_sse_done_received": true,
+      "visible_characters": 33,
+      "original_archived_reasoning_is_exact_prefix": true,
+      "reasoning_suffix_added_by_retry": "\n",
+      "reasoning_retry_log_count": 1,
+      "tool_call_fragments": 0,
+      "original_http_body_sha256": "3e4ecec50b657ea5d694a65fc744ce6b27bac1496edd936c46927f956e7609ba"
+    }
+  ],
+  "publisher_frontend_mock_tests": {
+    "test_classes": [
+      "serve.test_server.ReasoningCloseRetry",
+      "serve.test_server.ThinkingBudget"
+    ],
+    "passed": 24,
+    "skipped": 0
+  },
+  "prefill_difference_seconds": 253.077,
+  "elapsed_difference_seconds": 265.142,
+  "prefill_share_of_observed_elapsed_difference_percent": 95.45,
+  "scope_limits": [
+    "The original uses a workflow clock. The replay clocks start at their individual final requests.",
+    "The original stop used less than either output ceiling. The archive omits the exact native stop token and parser state.",
+    "The mock deliberately stops inside reasoning and supplies an authored response after retry. This verifies the newer frontend branch with the archived input, not a native model fix.",
+    "The same-effort replay reused almost the whole prefix. The explicit-medium replay reprocessed it. The elapsed gap cannot isolate effort."
+  ]
+}

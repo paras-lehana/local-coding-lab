@@ -7,7 +7,7 @@ Qwen, Prism, Thinking Machines, Strata and Tandem publisher material. The
 [article ledger](../../../articles.md#9-december-2026--eleven-articles-on-local-coding)
 summarizes every piece and records what transfers to Windows. The lab has
 **58 of 58 tracked checkpoint identities with native replies**, **1,707 sealed
-attempts across 1,810 configurations**, and **69 verified checklist
+attempts across 1,810 configurations**, and **74 verified checklist
 reports**. **Zero expanded checklists are complete.**
 [Roster and report pins](../../../catalog/candidate-roster-50.json)
 · [Canonical matrix](../../experiment-matrix.md)
@@ -84,6 +84,14 @@ reports**. **Zero expanded checklists are complete.**
 
 ### What changed in the live queue
 
+**Flash-Next final-turn control.** The archived 51K-input IQ3_XXS no-answer
+case ended at 293 generated tokens. An exact warm replay recovered all six
+facts, and so did an explicit-medium cold replay. The elapsed difference is
+mostly prefill and cannot establish an effort advantage. The pinned Strata
+retry passed two exact-request mock controls and 24 publisher tests. Run
+retry off/on with one fixed artifact and cache state before comparing the
+loop adapter or changing effort. [Exact stream and controls](../../../reports/2026-12-13-flash-long-history-close-retry-controls.json)
+
 **Observer recovery.** The priority editor wait expired. The old compact
 observer exited on the lost predecessor PID and the M27 observer closed on
 the queue change. Their peaks were **4.35** and **3.72 GiB** available RAM,
@@ -91,6 +99,10 @@ respectively, below their gates. Neither acquired a lease. The new serial
 queue waits on the exact Qwen3 compact and router observers, then offers the
 Qwen4 editor at 7 GiB, Qwen3 matched dedup at 6 GiB, LFM3 QAD at 5.25 GiB
 and the M27 grade in its existing 4.5–5.1 GiB band. [Recovery receipt](../../../reports/2026-12-13-native-admission-predecessor-close-and-recovery.json)
+
+The Qwen3 compact observer subsequently closed on capacity with zero native
+requests. Its 100 samples peaked at **3.78 GiB** against **4.75 GiB** required.
+The router observer and successor queue were still live at verification.
 
 **Qwen4 effort reference.** Four archived matched trials completed one final
 without an explicit ceiling and four at **512 reasoning tokens**. Two of the
