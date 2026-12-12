@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December ? prepare the matched GPT-OSS high-effort budget retry during the Bolt transfer.** Verified the uncapped request, its owned closure and the local source path for the budget. Tested with offline fixtures that a changed render and an active editor state prevent dispatch. Registered the exact capped replay after the owned editor. [Preflight](../reports/2026-12-12-gpt-oss20b-high512-sql-preflight.json)
+
 **12 December ? recover the serial queue after the Bolt receipt error.** Preserved the old error and dependent dispositions, corrected the missing input to the rotation guard, and validated the six new registrations. Verified both restore receipts, contiguous Bolt ranges, and the existing RAM and storage limits. [Recovered queue and transfer proof](../reports/2026-12-12-bolt74-rotation-recovered-and-transfer-start.json)
 
 **12 December ? close the matched GPT-OSS SQLite effort comparison.** Rechecked all three request preimages and stream records against the signed owned closeout. The high stream contained reasoning only and ended at the benchmark deadline. The automatic Bolt retry took over the queue. [Verified request and stream records](../reports/2026-12-12-gpt-oss20b-harmony-sql-effort-closeout.json)

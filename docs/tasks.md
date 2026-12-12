@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December ? queue GPT-OSS high with a separate reasoning budget.** The uncapped arm's exact SQLite request is reused with one addition, a **512-token** reasoning budget. Native arguments, **2,048** total generated tokens and the **1,200 s** deadline are unchanged. The pinned Harmony parser supplies the analysis markers for the budget sampler. The observer is registered behind the Qwen4 Continue scope. [Pinned comparison](../reports/2026-12-12-gpt-oss20b-high512-sql-preflight.json)
+
 **12 December ? recover the Bolt rotation and start the transfer.** The first controller stopped before any removal because its predecessor receipt was missing. After rechecking the signed GPT-OSS closeout, the repaired controller passed fresh RAM admission, verified the two exact restore pins, and retired only the older DeepSeek and Flint checkpoints. Observed **768 MiB** of completed ranges for the **22.02 GB** Bolt text file. The unchanged GPT-OSS grades, resident-cap replay, and both Qwen4 tests are registered behind it. [Rotation and transfer checkpoint](../reports/2026-12-12-bolt74-rotation-recovered-and-transfer-start.json)
 
 **12 December ? close the matched GPT-OSS SQLite effort comparison.** The high arm reached **1,200 s** with no visible SQL. The owned 4K CPU slot closed cleanly. Bolt 74B's serial controller moved on to its fresh RAM and exact storage checks. Low and medium completed and are queued for unchanged isolated grades. [Three-arm closeout](../reports/2026-12-12-gpt-oss20b-harmony-sql-effort-closeout.json)

@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-12",
+  "task": "frozen-coding-v1/sql_islands",
+  "context_tokens": 4096,
+  "working_set_gib": 2.5,
+  "memory_floors": {
+    "load_min_ram_free_gib": 6.5,
+    "load_min_commit_available_gib": 10,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "native_args_sha256": "9b44f2c56ebc1978c9b7fd96a655088aa7f55be6a68d1f8496eeae48cc690d07",
+  "operator_sha256": "a8f46fa2b86e68aabb2d70d76b30c92ed44a33290c4b68d26c6d712d42074926",
+  "baseline_closeout_sha256": "eed7bafbde70d420c3b5ca6c09b9aba24f2da19d4edc20c740ed8efbed1a7c2d",
+  "baseline_request_sha256": "68659e848f8fc21942a2c81cb2d435ff814b3f297dd08a145a0b396ffd8f2424",
+  "baseline_native_render": {
+    "tokens": 165,
+    "normalized_render_sha256": "82704610b3e49efe006b63c059d7665ca2034096c9c285c069a3d44a8103004d",
+    "render_sha256": "db98907a649c5bc952b4acf3eed8dfe17e401ed280372ce6c5850357617014c1",
+    "effort": "high"
+  },
+  "reasoning_effort": "high",
+  "reasoning_budget_tokens": 512,
+  "changed_payload_fields": [
+    "reasoning_budget_tokens"
+  ],
+  "new_payload_sha256": "cd0a4ebed2c8e452a8c13832b40e0070f731dcc9460ee737ec5adb4a2b50569e",
+  "maximum_total_generated_tokens": 2048,
+  "whole_prompt_deadline_seconds": 1200,
+  "required_admission_samples": 2,
+  "maximum_admission_samples": 16,
+  "seconds_between_samples": 12,
+  "source_route_sha256": {
+    "common/chat.cpp": "7f9df06467523eba819fa33334b61fb145aadadd6e8eea52ba5c6c82022c4fb3",
+    "common/parsers/gpt-oss.cpp": "d60a18b1bbf4b3ac4f1bebac6920b95440f30579a3c6aa114202319f22898012",
+    "tools/server/server-common.cpp": "120dd1e035a40851a1c045b512b7f0627539e5bc74319cb2dc362328778f1dc0",
+    "tools/server/server-schema.cpp": "a142e3ee190802f8afccf020185d8126a2c1c349fed4edd208e2618a9eb00c99",
+    "common/reasoning-budget.cpp": "d012b30bff4543084dad6bc065d17176a77e79b90a59311cda1f4115923d0615"
+  },
+  "queue": "After the owned Qwen4 Continue scope closes or defers",
+  "actual_requests_at_preflight": 0,
+  "measurement_limit": "The separate process has different OS cache state. A clean final tests delivery. Proving the force transition requires native telemetry or an independently reviewed control."
+}
