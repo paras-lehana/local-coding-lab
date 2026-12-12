@@ -1,0 +1,52 @@
+{
+  "scope": "Actual cold archived router-error replay. Its corrected mate needs a separate scope.",
+  "case": {
+    "status": "incomplete",
+    "finish_reason": "tool_calls",
+    "error": "worker_exit_2",
+    "usage": {
+      "completion_tokens": 75,
+      "prompt_tokens": 1460,
+      "total_tokens": 1535,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "visible_chars": 0,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 1460,
+      "prompt_ms": 14946.958,
+      "prompt_per_token_ms": 10.237642465753424,
+      "prompt_per_second": 97.67873837606287,
+      "predicted_n": 75,
+      "predicted_ms": 4199.556,
+      "predicted_per_token_ms": 56.75075675675675,
+      "predicted_per_second": 17.6209104010043
+    },
+    "request_sha256": "9a59e8a49fdd5891d46d026118d77352f999ed24c0744110f458452001c600a3",
+    "response_sha256": "04ee8a11c05f4122239f82760591a72f1cb5494a1657af023ea0921de3df6cda"
+  },
+  "whole_request_seconds": 19.203000000008615,
+  "repeated_read_requests": [
+    "docs/policies/runtime.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md"
+  ],
+  "number_of_requested_reads": 3,
+  "number_of_executed_reads": 0,
+  "visible_final": false,
+  "fact_citation_grade": null,
+  "corrected_arm_started_in_this_scope": false,
+  "corrected_arm_fresh_plan_sha256": "9283118d75011db09f5e2f65659ec963598e73c2bc135e67c5db1368577786ab",
+  "native_scope_sha256": "ea22fedf77d208f4c7b061a9a89ad447eb8fe0d04bdcd158678730e7ed27de9b",
+  "native_exit_sha256": "8c24fb875fb4144fed13962baca5fc42b1afcdff6d386b4bcbc78a8020d546be",
+  "model_launch_command_sha256": "dee86449c37d603c9ee227e71c9097c77323268740f3419bd3c88ab2a13f1aab",
+  "monitored_events_sha256": "933f94cdb1130893de5e783ac0a61089983955cfa32a8decc9cc46ea7a31abf5",
+  "native_input_sha256": "09e2d32b029a463db1c802e5dfe0ba200a7046aaa2c906adc6f8e4beb58aff59",
+  "raw_stream_sha256": "ce66ac8786854b76873ecee005f2ce0092e7fd3251a325e5d9e5e2679331b8e9",
+  "restored_original_watcher": true,
+  "prelease_inventory_sha256": "adb98db8c6f68c0a9a7391a61e900ece14aba90a8fe415f2559e7acdb0d8fec4",
+  "stock_native_inventory_guard_retained": true,
+  "ablation_limit": "Only the archived-error half generated. The process closed normally. Tool-only delivery gives no grounding grade."
+}
