@@ -1,0 +1,109 @@
+{
+  "schema": "local-coding-lab-lfm3-q4-constrained-sql-completion-v1",
+  "recorded_at": "2026-12-12T14:21:28+05:30",
+  "cohort_plan_sha256": "9ef4b8151abf073ab91ba7ea7a5d1ba7b3e433de8b89a0217d53a251b0320e05",
+  "grammar_sha256": "ac193c9c65b1a9cacc9e07862e7bdebf01a3e125d1cdffe61969300dd7dc4a9c",
+  "prefix_observation_sha256": "e3d339994827beac752badaa0019c628b9f263df00696775928f139c4342d99e",
+  "prior_natural_case_sha256": "0ee186f6fb24c432d9a83e550c23028745bf8e38b1455e13c77f45d6880b9f75",
+  "terminal_constrained_reply": {
+    "state": "complete",
+    "variant": "Q4_K_M",
+    "mode": "query-envelope",
+    "request_sha256": "0b09eeaf51ee75d74289e60d2f26a67f1d10e00e338d396b08101acb6cc91bf6",
+    "render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+    "rendered_tokens": 120,
+    "stream": {
+      "sse_records": 438,
+      "sse_verified_prefix_bytes": 137957,
+      "sse_prefix_sha256": "3b11640b4a6c220be688e9e0e883d2325836e75856f8faf9aa5be059b730a3ee",
+      "sse_first_seconds": 1.375,
+      "sse_last_seconds": 177.01600000000326,
+      "first_visible_seconds": 1.375,
+      "first_reasoning_seconds": null,
+      "visible_characters": 1854,
+      "reasoning_characters": 0,
+      "visible_sha256": "e22d2c7b11ff677754e8bb323a6cb7db6204f64708c241b36d36575c80ce0815",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [
+        "stop"
+      ],
+      "tool_fragments": 0,
+      "usage": {
+        "completion_tokens": 436,
+        "prompt_tokens": 120,
+        "total_tokens": 556,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "cache_n": 0,
+        "prompt_n": 120,
+        "prompt_ms": 1319.385,
+        "prompt_per_token_ms": 10.994875,
+        "prompt_per_second": 90.95146602394297,
+        "predicted_n": 436,
+        "predicted_ms": 175647.322,
+        "predicted_per_token_ms": 403.78694712643676,
+        "predicted_per_second": 2.4765535565637604
+      }
+    },
+    "drafts": {
+      "complete_fenced_sql_drafts": 0,
+      "distinct_exact_drafts": 0,
+      "first_draft_sha256": null
+    },
+    "behavior_grade": null,
+    "finish": "stop",
+    "outcome_error": null,
+    "case_sha256": "0e10408ecdfc6a2a0eb6a3e4373e445a81f7b58a84c7662a1f2d577efe11048f",
+    "response_sha256": "a1b07485ea2de06421778a6635a7987a77b772217bcc7d2831c6a35b2f2030be",
+    "wall_seconds": 177.01600000000326,
+    "closed_job_sha256": "05c02a040a8ce75490c131ef8c75971455ca8144d8a025b771988b9b5550d5be",
+    "strict_query_envelope_pass": true,
+    "manual_review_candidate_kind": "strict-query-envelope",
+    "unchanged_query_candidate_sha256": "e22d2c7b11ff677754e8bb323a6cb7db6204f64708c241b36d36575c80ce0815"
+  },
+  "manual_review": {
+    "lexical_envelope_pass": true,
+    "raw_sql_only_format_pass": false,
+    "unchanged_response_has_trailing_prose": true,
+    "first_prose_utf8_byte_offset": 670,
+    "second_prose_paragraph_utf8_byte_offset": 1598,
+    "terminal_delimiter_occurs_in_prose": true,
+    "no_generated_sql_executed_here": true,
+    "isolated_sql_behavior_grade": null,
+    "review_note": "The original answer starts with a SELECT draft and ends with prose describing a different algorithm. The native stop and lexical matcher both pass. Preserve the raw reply and do not extract a replacement query for this arm."
+  },
+  "next_q6_natural_dispatch": {
+    "state": "streaming",
+    "variant": "Q6_K",
+    "mode": "natural",
+    "request_sha256": "dd0a6bb17b22a28af13509fa64a11a06d1cb7095b7e5105e52235cf8a21ce845",
+    "render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+    "rendered_tokens": 120,
+    "stream": {
+      "sse_records": 80,
+      "sse_verified_prefix_bytes": 25018,
+      "sse_prefix_sha256": "598846d7f29a262e931aa48a2464f8e862bc2122d360866b61d351dc0f59fd12",
+      "sse_first_seconds": 2.7660000000032596,
+      "sse_last_seconds": 49.421999999991385,
+      "first_visible_seconds": 2.7660000000032596,
+      "first_reasoning_seconds": null,
+      "visible_characters": 296,
+      "reasoning_characters": 0,
+      "visible_sha256": "70fb7d29d346845d55bcad19673a882837c1425d24b8adade8af5a0b3bf2e0a7",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    },
+    "drafts": {
+      "complete_fenced_sql_drafts": 0,
+      "distinct_exact_drafts": 0,
+      "first_draft_sha256": null
+    },
+    "behavior_grade": null
+  }
+}
