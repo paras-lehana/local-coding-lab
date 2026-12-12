@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the compact file-use checklist.** The owner asked
+for autonomous progression through all combinations as RAM allows. Pinned
+the original Qwen3.5-0.8B instructions and staged the matched Q6/Q8 known-path
+and root-only file probes. Offline tests verified exact source delivery in
+the collector. Native grounding, updated-file and live editor grades remain
+open. [Evidence and live queue](../reports/2026-12-13-qwen35-0p8b-matched-file-discovery-queue.md)
+
 **13 December · continue the expanded comparison while RAM is tight.** The
 owner wants the plan carried through autonomously and safe memory cleanup
 where it helps. Only lab observers and tray helpers were eligible for

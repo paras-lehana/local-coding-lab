@@ -33,6 +33,12 @@ It needs 6 GiB RAM and 12 GiB available commit. There are no new native
 responses or grades from these queued scopes yet.
 [Matched coding queue](../../../reports/2026-12-13-qwen35-0p8b-matched-frozen-coding-queue.md)
 
+The compact Qwen file comparison follows the coding observer. Four frozen
+arms compare Q6 and Q8 with the original path list and with just the root
+path. Offline rendered bytes match across quantizations. The loopback
+controls carried six exact file returns through each arm. Native grounding
+still needs admitted inference. [File-discovery queue](../../../reports/2026-12-13-qwen35-0p8b-matched-file-discovery-queue.md)
+
 1. **Qwen4 stays first for the owner's actual workflow.** Use the saved edit
    as the baseline. Finish the changed-rule save before Copilot and the
    Canvas task. In the same slot, hold source, output allowance and deadline

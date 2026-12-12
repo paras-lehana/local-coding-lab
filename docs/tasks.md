@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · add the compact matched file probes.** Verified the exact
+opening requests and native-template render hashes across both weight
+precisions. Measured a 157-byte opening difference from the path-list
+setting. Scripted loopback verified 24 exact tool returns. The active native
+observer waits for coding closure and fresh admission.
+[Controls and registration](../reports/2026-12-13-qwen35-0p8b-matched-file-discovery-queue.md)
+
 **13 December · register the compact precision coding replay.** Verified
 the twelve archived requests and both exact installed profiles. The
 observer waits behind the context checks to run the 24 unchanged prompts.
