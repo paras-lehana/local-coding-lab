@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December ? GPT-OSS medium grade and Bolt effort handoff.** The unchanged medium SQL passed **20/20**. The matched **3.0 GiB** low run was **128.25 s** faster and returned identical SQL and reasoning. Registered seven Bolt cases behind Qwen4 32K, with independent scope and fresh admission. [Medium grade](../reports/2026-12-12-gpt-oss20b-harmony-medium-sql-isolated-grade.json) ? [Residency result](../reports/2026-12-12-gpt-oss20b-harmony-low-ws3-replay-closed.json) ? [Bolt registration](../reports/2026-12-12-bolt74-live-sql-and-rule-effort-preflight.json)
+
 **12 December ? Bolt brings observed trained checkpoints to 58/58.** The exact resumed file passed SHA-256, two fresh samples met RAM admission, and both native literals completed. The owned Job closed with unchanged monitored events. GPT-OSS low then received **0/20** on the unchanged inner SQL. The matched **3.0 GiB** replay passed fresh admission. [Bolt record](../reports/2026-12-12-bolt74-official-text-first-native-literals.json) ? [Low-effort isolated grade](../reports/2026-12-12-gpt-oss20b-harmony-low-sql-isolated-grade.json)
 
 **12 December ? resume Bolt after the TLS record error and restore the queue.** Compared the saved file to the same pinned publisher revision at three offsets. Resumed at **20.83 GB** and verified resumed ranges through **21.23 GB**. The complete SHA-256 is still required. Reconnected both isolated grades and the subsequent native and editor tests. [Recovery evidence](../reports/2026-12-12-bolt74-tls-exact-prefix-recovery.json)

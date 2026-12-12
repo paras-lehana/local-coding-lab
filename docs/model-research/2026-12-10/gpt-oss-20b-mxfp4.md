@@ -1,5 +1,7 @@
 # OpenAI gpt-oss-20b · native MXFP4 and Harmony
 
+**12 December ? medium passes the frozen SQLite task.** The unchanged whole query passed **20/20** isolated behavior tests and met the raw format. Low's fenced inner query earned **0/20**. The **3.0 GiB** low replay used the same payload, CUDA-off command and 165 uncached inputs. It returned the same output in **277.61 s**. The previously planned matched paging point falls after the replay finished. [Medium grade](../../../reports/2026-12-12-gpt-oss20b-harmony-medium-sql-isolated-grade.json) ? [Resident-cap replay](../../../reports/2026-12-12-gpt-oss20b-harmony-low-ws3-replay-closed.json)
+
 **12 December ? low-effort SQLite grade recorded.** The unchanged inner query passed **0/20** isolated checks. The original fence also failed the query-only format. Medium retains a successful source review and a separately queued isolated grade. [Low-effort isolation](../../../reports/2026-12-12-gpt-oss20b-harmony-low-sql-isolated-grade.json)
 
 **12 December ? repair the capped high-effort collector.** The first worker reached readiness. Its collector stopped before sending a model request when it looked for the archived prompt in the new scope. The corrected worker pins the archived source path before configuring the new scope. The same SQL payload, **512-token** reasoning cap and native flags are registered again. [Repaired preflight](../../../reports/2026-12-12-gpt-oss20b-high512-sql-preflight-repaired.json) ? [Closed first worker](../../../reports/2026-12-12-bolt74-tls-exact-prefix-recovery.json)

@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-12",
+  "task": "Frozen SQLite islands, GPT-OSS 20B MXFP4, Harmony low",
+  "original_owned_job_sha256": "7a327c538805f5be14995eea4f491621f36a6fc3462ee6045baaa5a03bf9d58b",
+  "new_owned_job_sha256": "f44d8eb096b2ee34033f89853d1b1a9cccd27334fe835d87f3b55d402a461f5b",
+  "same_serialized_request_payload": true,
+  "same_native_command": true,
+  "same_render_and_reported_token_counts": true,
+  "identical_visible_output": true,
+  "identical_reasoning_output": true,
+  "cases": {
+    "2.5": {
+      "working_set_cap_gib": 2.5,
+      "request_sha256": "1795e15a2b8fee99caae60ce64fa768a0cc624d4ae0af93a9c362a26ba03d382",
+      "response_sha256": "edf39550280b74e7e13a94b9c1e4900ff89733d3fc8f0541faaf6ee2691bbcba",
+      "stream": {
+        "full_file_sha256": "7a4a6aadb30773d15e36c3a78698e3fbb5a11566096decc4c5fe01ac2940323b",
+        "event_rows": 400,
+        "finish_markers": [
+          "stop"
+        ],
+        "first_event_seconds": 35.125,
+        "first_visible_seconds": 228.34400000001187,
+        "last_event_seconds": 405.85899999999674,
+        "visible_character_count": 761,
+        "reasoning_character_count": 900,
+        "visible_sha256": "e7d8ba14d33eede5c7e577f14b2ce278a03dfb3dfde08813515f863d88da0ddf",
+        "complete_last_line": true
+      },
+      "wire_timings": {
+        "wall_seconds": 405.85899999999674,
+        "finish_reason": "stop",
+        "first_event_seconds": 35.125,
+        "first_content_seconds": 228.34400000001187,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 165,
+        "prompt_ms": 35046.667,
+        "prompt_per_token_ms": 212.40404242424242,
+        "prompt_per_second": 4.7080083250141875,
+        "predicted_n": 407,
+        "predicted_ms": 370736.153,
+        "predicted_per_token_ms": 913.1432339901478,
+        "predicted_per_second": 1.095118446676011
+      },
+      "usage": {
+        "completion_tokens": 407,
+        "prompt_tokens": 165,
+        "total_tokens": 572,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "minimum_sampled_available_ram_gib": 4.216922760009766,
+      "maximum_sampled_process_resident_gib": 2.5000343322753906,
+      "working_set_sha256": "e37d0ebc07ad1df8345229b1c5310622fb1ce1e01d4d3b09c05356b57bfa4cb3"
+    },
+    "3.0": {
+      "working_set_cap_gib": 3.0,
+      "request_sha256": "55afcee17a985f77dd439e591e46821b94441ee0be0f12063a12415c6a00e9be",
+      "response_sha256": "0af3e54fe14639c8a27fd3ab3ad237d5492c829644f7a7cfe96af8e908824f23",
+      "stream": {
+        "full_file_sha256": "95faeec434590bda4cdce12246a1528965a786ef3d3aea001d6f788d121b9a24",
+        "event_rows": 400,
+        "finish_markers": [
+          "stop"
+        ],
+        "first_event_seconds": 41.155999999988126,
+        "first_visible_seconds": 164.79699999999139,
+        "last_event_seconds": 277.59399999998277,
+        "visible_character_count": 761,
+        "reasoning_character_count": 900,
+        "visible_sha256": "e7d8ba14d33eede5c7e577f14b2ce278a03dfb3dfde08813515f863d88da0ddf",
+        "complete_last_line": true
+      },
+      "wire_timings": {
+        "wall_seconds": 277.60999999998603,
+        "finish_reason": "stop",
+        "first_event_seconds": 41.155999999988126,
+        "first_content_seconds": 164.79699999999139,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 165,
+        "prompt_ms": 41085.555,
+        "prompt_per_token_ms": 249.00336363636364,
+        "prompt_per_second": 4.016010006436569,
+        "predicted_n": 407,
+        "predicted_ms": 236444.15,
+        "predicted_per_token_ms": 582.3747536945813,
+        "predicted_per_second": 1.717107401473033
+      },
+      "usage": {
+        "completion_tokens": 407,
+        "prompt_tokens": 165,
+        "total_tokens": 572,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "minimum_sampled_available_ram_gib": 3.821125030517578,
+      "maximum_sampled_process_resident_gib": 3.0000381469726562,
+      "working_set_sha256": "f9c5d06c5478842bfd89bf73be2489c4d0051e85f32f356d532af3e4efff9de8"
+    }
+  },
+  "earlier_isolated_grade_sha256": "63d206eddad635fb8762d95f9278e3ace3ef1bba8fbda04eb53e1d456b4f9ac4",
+  "equivalent_raw_output_scope": "Same visible bytes as the previously graded response. The replay was not run through a second isolated grade.",
+  "matched_window": {
+    "outcome": "request-ended-with-shorter-window",
+    "replay_witness_sha256": "2f31a32978f15e5039f2bf26a109e1bb10ab3a37e7eca81a5570a3cf5fe2c5cb",
+    "samples_in_matched_window": 0
+  },
+  "comparison_limit": "Two runs at different times. OS cache state and other desktop activity can differ."
+}

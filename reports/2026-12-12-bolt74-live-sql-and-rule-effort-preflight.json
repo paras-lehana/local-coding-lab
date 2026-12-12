@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-12",
+  "model": {
+    "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/resolve/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+    "bytes": 22018326528,
+    "revision": "e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246",
+    "sha256": "91d63363e782c8a3d5f4be42816eba8e0d42dd2530bd07a7d0d2dc440599af75"
+  },
+  "profile": {
+    "runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+    "command_sha256": "73c193b81885fafc116feb6e186b1004da992bd7b6c3974908c51e33b123bf69",
+    "working_set_ceiling_gib": 2.5,
+    "allocated_context_tokens": 4096,
+    "owned_job_seconds": 10000,
+    "memory_floors": {
+      "load_min_ram_free_gib": 6.625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    }
+  },
+  "first_literal_proof_sha256": "4d694f7405add580d3d291db2e0d7914979c6e436ea656a403e3e68c9f9cb427",
+  "offline_render_proof_sha256": "ff6e147a92a677741ceaec07f12be2869929e627b88b38dddf971ec835977efb",
+  "operator_sha256": "65cdb683b20cc16bfc7d108887095a87487a1f6567c4615884a5babe0ab9efbd",
+  "case_deadline_seconds": 1200,
+  "cold_prompt_cache": true,
+  "trace_reference": "SQLite uses the frozen suite. The linked test provides a successful historic tool return and a same-path omission arm.",
+  "serial_after": "Qwen4 32K native source replay or its admitted deferral",
+  "planned_order": [
+    "frozen-sql-islands-off",
+    "frozen-sql-islands-on",
+    "frozen-sql-islands-efficient",
+    "supplied-changed-rule-off",
+    "supplied-changed-rule-on",
+    "supplied-changed-rule-efficient",
+    "supplied-omission-off"
+  ],
+  "dispatches_at_preflight": 0,
+  "requests": {
+    "frozen-sql-islands-off": {
+      "serialized_payload_sha256": "9befbec317c5dc286a2f1d5d532a0f0f85559aa0df546ec20440b76ead6d1f95",
+      "native_render_sha256_required": "2fe8345e1ef2d4b68ecd61471a1248682833bdf6541a8a82f1f2689c5528f9b6",
+      "max_tokens": 2048
+    },
+    "frozen-sql-islands-on": {
+      "serialized_payload_sha256": "6e3404f14dd2c28ab8d6c78eade2711e8193c6d1dc9e1be2828af7352f925ad0",
+      "native_render_sha256_required": "e4cafa9d221641fecf5825253105b5fa3b554c86b77fc26679cab9d5d5b423ae",
+      "max_tokens": 2048
+    },
+    "frozen-sql-islands-efficient": {
+      "serialized_payload_sha256": "84ad2b18148d06f53393158e5ef13cbafba33d50e137d337f49240e9bff51719",
+      "native_render_sha256_required": "8d937f4295e441dd59f3f63da3ca2e491527d5045960124c2d296836bf9ddfeb",
+      "max_tokens": 2048
+    },
+    "supplied-changed-rule-off": {
+      "serialized_payload_sha256": "480bdcf0dc5597daa39f52a2713cbd529adf5fe1044a3b9b515f7439a90a8a3d",
+      "native_render_sha256_required": "edea22903ef230846b340b03ade6828269bec438b06ff73c4a5fe7317a27268b",
+      "max_tokens": 512
+    },
+    "supplied-changed-rule-on": {
+      "serialized_payload_sha256": "ab274b91cd304047ddeb3fd71b2d8f95edc3a3daa7081783297ab65f556c3997",
+      "native_render_sha256_required": "bf00ea3e6d0a5aa15867aa1ca51117fec20f6299a4d48ee9cdc29c1a577fa87c",
+      "max_tokens": 512
+    },
+    "supplied-changed-rule-efficient": {
+      "serialized_payload_sha256": "281aff3975fd5b32eaa7f3d353d9bac3fd15d47a6015dd8ea56a3b2016c9a4f9",
+      "native_render_sha256_required": "1c5c63988d6636a5a69d4030c8a234129c0bdec37aceaee1e42043aaec93b818",
+      "max_tokens": 512
+    },
+    "supplied-omission-off": {
+      "serialized_payload_sha256": "075ca6ae345a0624b8aea3a9e16619dd2d080dd81e7ee24bcdef3cc7d840336d",
+      "native_render_sha256_required": "a7f75fd22fa02cae9e24c20d20fc87f0870966150ee190f7cc947572494eb5e7",
+      "max_tokens": 512
+    }
+  },
+  "scope_limits": "Unchanged coding and source replies require later source review or isolated grading. A supplied tool return does not prove file discovery."
+}
