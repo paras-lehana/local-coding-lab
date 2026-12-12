@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-12",
+  "ledger_preview": {
+    "verified": true,
+    "attempts": 1548,
+    "configuration_rows": 1685,
+    "preserved_prior_attempts": 1540,
+    "new_attempts": 8,
+    "canonical_update_committed": false,
+    "exact_preview_sha256": "28c0a9691540f83a63f705b01e43e8fc495daeb5e670ac5586449995d810088d",
+    "manifest_sha256": "2eba82d2bec05954a5857ec6e2fefae6f6fccccf8457ceeafdc87ca1056fe751",
+    "data_sha256": "63de36cfa3493c6cff23de4568701daac8ee40ea5c66ae8231a0a08db7b8bb1f"
+  },
+  "qwen4_editor": {
+    "outcome": "capacity-deferred-before-workbench",
+    "physical_ram_gate_gib": 7.25,
+    "sample_count": 16,
+    "peak_available_ram_gib": 7.063434600830078,
+    "actual_qwen4_editor_requests": 0,
+    "decision_sha256": "36fde193bc4d2e87dede56adeb8688b2b8bbb7bafe7d47a68d655016100d6f8e"
+  },
+  "bolt_coding": {
+    "outcome": "running",
+    "native_admitted": true,
+    "first_prompt": "ttl_lru-off",
+    "first_rendered_input_tokens": 178,
+    "remaining_arms_at_dispatch": [
+      "ttl_lru-on",
+      "ttl_lru-efficient",
+      "ts_validation-off",
+      "ts_validation-on",
+      "ts_validation-efficient"
+    ],
+    "first_native_request_sha256": "a2824a29373126f0a51958b5a1a67dff2e5ef3f8295a8ba0ebf90874e0d7fc48",
+    "admission_sha256": "c068505a32c1361a51df45524535a71eba24ea478f7102a3bab7120817ed29ee",
+    "closed_grade": null
+  },
+  "three_file_arms_waiting_on_combined_preview": true
+}
