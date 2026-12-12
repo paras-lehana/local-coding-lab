@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-13",
+  "scope": "December article follow-up, observed admission terminals, and an authored evaluator control",
+  "comparison_coverage": {
+    "tracked_checkpoint_identities_with_native_reply": 58,
+    "expanded_checklists_complete": 0,
+    "sealed_attempts": 1707,
+    "configurations": 1810,
+    "new_model_requests_at_capture": 0
+  },
+  "prior_admission": {
+    "qwen3_q4_same_profile": {
+      "outcome": "capacity-deferred",
+      "samples": 587,
+      "maximum_available_ram_bytes": 6152843264,
+      "required_available_ram_gib": 6,
+      "terminal_sha256": "ead7cd519c5cbbd2deceda97cc4a882a6ae22ccdbbe5e9c5fb1bfa28717c0fc7"
+    },
+    "lfm3_qad_awake": {
+      "outcome": "observer-and-required-companion-exited-before-lease",
+      "samples": 508,
+      "maximum_available_ram_bytes": 4479877120,
+      "required_available_ram_gib": 5.25,
+      "last_sample_local": "2026-12-13T01:16:37.093261+05:30",
+      "sample_log_sha256": "ae7312e92102ee1040a230bdcbd1779162b9e77b4752934deb428b76b0573123",
+      "worker_lease_present": false
+    },
+    "isolated_worker_pool_retry": {
+      "outcome": "capacity-deferred",
+      "samples": 105,
+      "maximum_available_ram_bytes": 4263297024,
+      "required_available_ram_gib": 4.5,
+      "terminal_sha256": "a4d40b4c504e176deae4c7d1e1ed474982483f57bbf666e37ec467da409c1f73",
+      "new_candidate_grade": null
+    }
+  },
+  "trusted_evaluator_control": {
+    "evidence_sha256": "53c2b1ff2778c3bbc1810a234c4ae64056d2f24a56c78972255ad98fff1687aa",
+    "scoped_evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+    "runtime": "Windows Node v24.14.0",
+    "node_heap_limit_mib": 64,
+    "authored_positive_checks_passed": 10,
+    "authored_negative_checks_rejected": 1,
+    "model_generated_code_executed": false,
+    "linux_isolation_qualified_by_this_control": false
+  },
+  "compact_serial_observer": {
+    "registration_sha256": "62778215f19487a5acd9fdca21f611f7d804089852104019e2c70274f8c1c21f",
+    "controller_sha256": "cad6fe04115d7b414eb8f5392f9bf7a81761b00190b24232f9311f1b9b78fe3a",
+    "observation_limit_seconds": 7200,
+    "required_consecutive_samples": 2,
+    "native_stop_available_ram_gib": 3,
+    "idle_primary_and_sequential_q8_observers_verified": true,
+    "pending": [
+      {
+        "name": "Qwen3-0.6B Q4 same-profile deduplication",
+        "available_ram_gib_min_inclusive": 6,
+        "available_ram_gib_max_exclusive": 6.75,
+        "available_commit_gib_min": 8
+      },
+      {
+        "name": "LFM3-1.7B QAD matched awake prefix",
+        "available_ram_gib_min_inclusive": 5.25,
+        "available_ram_gib_max_exclusive": 5.9,
+        "available_commit_gib_min": 12
+      }
+    ],
+    "observed_samples_at_capture": 15,
+    "maximum_available_ram_bytes_at_capture": 3800297472,
+    "exact_native_cases_exercised_by_this_observer_at_capture": 0
+  }
+}

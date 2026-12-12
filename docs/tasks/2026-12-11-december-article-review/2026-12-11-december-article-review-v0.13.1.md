@@ -1,5 +1,105 @@
 # December article review and experiment decisions
 
+## 13 December article decisions and live status
+
+Reread the lab's methodology, the eleven supplied pieces, and the current
+Qwen, Prism, Thinking Machines, Strata and Tandem publisher material. The
+[article ledger](../../../articles.md#9-december-2026--eleven-articles-on-local-coding)
+summarizes every piece and records what transfers to Windows. The lab has
+**58 of 58 tracked checkpoint identities with native replies**, **1,707 sealed
+attempts across 1,810 configurations**, and **42 distinct checklist evidence
+pins**. **Zero expanded checklists are complete.** These are separate counts.
+[Coverage](../../../reports/2026-12-13-qwen35-0p8b-worker-pool-source-and-grader-admission.json)
+· [Canonical matrix](../../experiment-matrix.md)
+
+| Metric | Measured lead or useful reference | Limitation |
+|---|---|---|
+| Linked project instructions and live saved edit | **Qwen4-35B-A3B Q4_K_M** led the six-file run with **9/9 facts and 8/8 citations in 832.02 s** at high effort capped at 512 reasoning tokens. A separate Continue run saved a change in **19 min 03 s** and passed **6/6** independent behavior groups. [File trial](../../../reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json) · [Continue save](../../../reports/2026-12-12-qwen4-continue-original-save-canonical-adoption.json) | Changed-rule reread and save, Copilot, and the held-out Canvas save are open. |
+| Faster grounded file answers | **Qwen3.5-9B Q4** returned **9/9 facts and 7/8 citations in 346.11 s**. **Bolt E4B Q4**, thinking off, returned **7/9 and 6/8 in 98.66 s**. [9B](../../../reports/2026-12-03-qwen35-9b-q4-file-probe.json) · [Bolt](../../../reports/2026-12-11-bolt-e4b-8k-actual-tools-pair.json) | The 9B citation error affected a cache-deletion instruction. Bolt missed the read inventory and absence answer. |
+| Broad coding and strict SQL | **Recursive Flint UD-IQ3_XXS** returned passing code on **11/12** frozen tasks. **GPT-OSS 20B medium** returned raw SQLite that passed **20/20**. Qwen4 also passed **20/20** behavior checks after extracting the unchanged SQL from its fence. [Coding comparison](../../model-comparison.md) · [SQL behavior and format](../../../reports/2026-12-12-sql-islands-source-and-behavior-cross-model.json) | Flint's CSV hit the output ceiling. The SQLite result covers one question. |
+| Public workflow suite | **Gemma 4 26B A4B QAT** scored **57/60**. [Workflow comparison](../../model-comparison.md) | The suite differs from the live editor and private instructions cohorts. |
+| Occupied context | **Qwen3-8B Q4**, GPU q4 KV, passed **7/7 facts and 6/6 mappings** at **29,666 actual input tokens**, including a changed rule. Qwen4 passed the separate **12,267-token** CPU cohort. [Qwen3-8B](../../../reports/2026-12-05-qwen3-8b-q4-ws4p5-gpuq4kv-context29k-replay.json) · [Qwen4](../../../reports/2026-12-10-qwen4-q4-cpu16k-occupied-closed.json) | Both tests supplied sources. Retrieval and edited-file rereads must be measured in the client. |
+| Small footprint and quick controls | **Bonsai 2.5 PTQ1_0** scored **8/9 facts, 7/8 citations** and, separately, **34/34** frozen TTL/LRU checks. **LFM3-1.7B Q4** returned exact warm READY in **0.406 s** in its short qualification. [Bonsai](../2026-12-05-qwen4-35b-plan/bonsai-2.5.md) · [LFM3](../../../reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json) | Bonsai accepted NaN in an extra check and altered a Devanagari literal. LFM3's file-workflow finals remain weaker than its greetings. |
+
+### Additions to the experiment order
+
+1. **Qwen4 stays first for the owner's actual workflow.** Use the saved edit
+   as the baseline. Finish the changed-rule save before Copilot and the
+   Canvas task. In the same slot, hold source, output allowance and deadline
+   fixed and verify the effective template mode for off, low, capped high
+   and xhigh. Compare drafting 0/1/2/3 separately. Then compare Q4, Q5 and Q6
+   with one lookup table if the exact deployment fits. The phrase “Qwen
+   435B” in the article denotes this same 35B-A3B release. The open-weight
+   list supplies no separate 435B artifact. [Qwen release list](https://github.com/QwenLM/Qwen4#news)
+   · [Thinking modes and model limits](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+2. **Qualify engines on the installed weights.** Run the linked Windows
+   SM86 stock and Tandem builds on the same GGUF after GPU qualification.
+   Compare stock cache off, stock cache on, and Tandem at the same effective
+   expert-cache bytes. Disable drafting and approximate routing in these
+   arms. Windows uses the OS page cache for misses, while Tandem's fast
+   direct-SSD path and automatic launcher are Linux features. Measure
+   Strata's exact pack and snapshot setting as their own variables. Keep
+   raw Flash-Next and Strata Flash-Next in the hard-coding comparison.
+   [Tandem platform limits](https://github.com/ewhacc/tandem.cpp#limits)
+   · [Strata model catalog](https://github.com/Niko1221/Strata#models)
+3. **Make the coding-agent failure mode measurable.** After the existing
+   saved-edit cohort, freeze a held-out variant with one recoverable
+   file-read failure and a second rule revision. Reveal the new authoritative
+   path only in a real tool return. Score whether the model notices the error,
+   reads the new file, preserves protected files and produces a saved edit
+   that passes the updated behavior. Track invented reads and guesses made
+   before a result arrives. Use the same allowed tools, visible token
+   allowance and isolated grader for Qwen4, Bonsai, Inkling and the fast
+   reference. Include an unchanged-source and an omitted-source control.
+   This directly addresses the Bonsai article's claim about reacting to tool
+   results and the Inkling article's grader and output-limit findings.
+4. **Tune before training.** Measure Bonsai stock Q2_0 against Prism on the
+   same weights, then compare PTQ1_0, PQ2_0 where the loader supports it,
+   and the PTQ1_0 MTP off/on pair. Keep the incident profile closed. For
+   Inkling, establish ordinary higher-precision native three-pass behavior
+   before testing the small LookAtMyQuant CUDA pack or Strata SQ-10/DSpark.
+   Record Inkling's lowest effort as minimum. Its model card says this
+   setting still reasons, while Qwen4 offers an explicit off mode. Check the
+   full text codec with exact Devanagari and code literals. Prefer
+   reproducible runtime improvements first. Any fine-tuning proposal needs
+   a trainable base and loader, held-out failure examples, and a memory
+   measurement for training itself.
+   [Prism packings and supported runtimes](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)
+   · [Inkling architecture and training notes](https://huggingface.co/thinkingmachines/Inkling-2-Mini)
+5. **Separate finishing from reasoning better.** Establish bounded stock
+   Flash-Next effort first. Hold output budget, base artifact and sampling
+   fixed for base, one-pass overlay where meaningful, and two-pass overlay.
+   Report time to correct completion, accuracy among cases both arms finish,
+   rescued cutoffs, regressions and measured cache bytes. The article's
+   **17 of 18** newly solved coding cases were earlier output cutoffs. A
+   shorter reasoning trace alone does not show a proportional wall-time
+   gain or support a global change to effort. The exact merged artifact's
+   pinned scorecard uses another sample. It reports **23/40 to 32/40** on
+   LiveCodeBench v6 in thinking mode and **156/164 to 154/164** on HumanEval+
+   in direct mode. The manifest and sidecar still match the lab's earlier
+   pin. Keep this as a separate external result and include both task classes
+   in the local comparison.
+   [Pinned merged scorecard](https://huggingface.co/sliderforthewin/Looped-Qwen3.8-Flash-Next/blob/c707de020992f96d20171addb696cf5a1b5938a2/README.md)
+   · [Exact local preflight](../../../reports/2026-12-11-flash-loop-adapter-pinned-preflight.json)
+
+### What changed in the live queue
+
+Two admission windows expired without running the requested candidate work.
+The same-profile Qwen3 Q4 observer peaked at **5.73 GiB** available, below
+its **6.0 GiB** floor. The isolated worker-pool grade observer peaked at
+**3.97 GiB**, below **4.5 GiB**. The paired LFM3 QAD observer last sampled
+three seconds after its Q4 companion's last sample. Both exited before a QAD
+lease existed. A new two-hour serial observer carries both compact native
+conditions using their original RAM, commit and stop floors. Qwen4's editor
+observer and its sequential Q8 successor remained live. No inference process
+was active at capture and the new queue had reached **3.54 GiB** available,
+below the first native entry floor.
+
+The worker-pool evaluator separately accepted ten authored controls and
+rejected an intentionally wrong control on Windows Node. Model code was
+excluded from that check. The original candidate grade remains open until
+the confined Linux process admits. [Native admission and evaluator receipt](../../../reports/2026-12-13-article-plan-and-compact-resume.json)
+
 **13 December · locate the worker-pool defect in the archived Qwen3.5-0.8B answer.** The saved JavaScript accepts Infinity. The inner loop keeps the item index fixed while growing two collections, which accounts for unbounded allocation consistent with the original V8 heap-exhaustion result. The answer also accepts NaN and stores callback closures without executing them. The original eleven-check grade remains unset. A new isolated per-check diagnostic with authored controls stopped during WSL startup before executing any candidate checks, when host availability fell from **3.80 to 2.82 GiB**. The retry requires **4.5 GiB** available RAM and yields to higher-priority native work. [Source review and grading receipts](../../../reports/2026-12-13-qwen35-0p8b-worker-pool-source-and-grader-admission.json)
 
 **13 December · bind the QAD package to its own checklist evidence.** Liquid AI identifies QAD Q4_0 as a separately trained distillation checkpoint. The original two QAD finals came from an 8K CPU slot and each contained the six exact supplied file bodies. Both score **3/9 facts**, with **1/8** and **0/8** grounded citations. Its independent isolated SQLite answer scores **0/20**. The QAD checklist tracks these outcomes and its open awake cache, live file, context, editor and held-out checks. This is a review of archived responses. The repository-based roster count stays at 58. [Archived response verification and open checklist](../../../reports/2026-12-13-lfm3-qad-checkpoint-evidence.json)
