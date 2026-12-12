@@ -1,0 +1,24 @@
+{
+  "capture_time": "2026-12-12T10:15:07.2762142+05:30",
+  "owned_native_load": true,
+  "available_mib": 4213.0,
+  "standby_total_mib": 4211.58203125,
+  "free_and_zeroed_mib": 2.0078125,
+  "available_formula_difference_mib": 0.58984375,
+  "modified_list_mib": 83.7265625,
+  "system_commit_available_gib": 22.833396911621094,
+  "server_working_set_gib": 2.5000152587890625,
+  "server_private_commit_gib": 0.5420570373535156,
+  "waiting_owned_processes": 5,
+  "sum_waiter_working_sets_mib_includes_shared_pages": 226.61328125,
+  "sum_waiter_private_commit_mib_not_resident_reclaim": 174.42578125,
+  "active_8k_profile_load_floor_gib": 6.65625,
+  "gap_from_8k_load_floor_gib_while_current_engine_is_live": 2.5419921875,
+  "observed_no_app_termination_and_no_trim": true,
+  "raw_sample_sha256": "591639eefa8e94f1c803f26f51274577804be8b332d5d93edf54a350ea8b63ff",
+  "interpretation": "Standby memory is already included in available physical memory. A working set sum is an upper bound on the pages resident in the listed waiters, not an amount reclaimed. Evaluate admission again once the active server exits.",
+  "references": [
+    "https://learn.microsoft.com/windows/win32/api/psapi/ns-psapi-performance_information",
+    "reports/2026-12-12-bolt74-seven-cases-closed-and-passive-ram.json"
+  ]
+}
