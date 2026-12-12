@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-13",
+  "scope": "Read-only Windows memory observations, three installed LFM3 metadata checks and registration of the next matched QAD package trial.",
+  "passive_memory": {
+    "scope": "Passive samples of six exact lab waiters. No applications, clocks, caches or Windows services changed.",
+    "engine_count_at_admission": 0,
+    "samples": [
+      {
+        "available_ram_bytes": 3761926144,
+        "available_commit_bytes": 20977098752,
+        "time": "2026-12-13T00:52:04.080575+05:30",
+        "owned_waiters": {
+          "editor observer": {
+            "working_set_bytes": 24100864,
+            "private_resident_bytes": 11722752
+          },
+          "matched Q4 dedup waiter": {
+            "working_set_bytes": 24301568,
+            "private_resident_bytes": 11943936
+          },
+          "QAD prefix waiter": {
+            "working_set_bytes": 24285184,
+            "private_resident_bytes": 12034048
+          },
+          "Q8 independent repeat": {
+            "working_set_bytes": 1404928,
+            "private_resident_bytes": 557056
+          },
+          "compact Q4 follow-up": {
+            "working_set_bytes": 1306624,
+            "private_resident_bytes": 466944
+          },
+          "Q4 router follow-up": {
+            "working_set_bytes": 1318912,
+            "private_resident_bytes": 483328
+          }
+        },
+        "private_resident_total_bytes": 37208064,
+        "working_set_sum_bytes": 76718080
+      },
+      {
+        "available_ram_bytes": 3846250496,
+        "available_commit_bytes": 21131296768,
+        "time": "2026-12-13T00:52:10.456416+05:30",
+        "owned_waiters": {
+          "editor observer": {
+            "working_set_bytes": 24100864,
+            "private_resident_bytes": 11722752
+          },
+          "matched Q4 dedup waiter": {
+            "working_set_bytes": 24301568,
+            "private_resident_bytes": 11943936
+          },
+          "QAD prefix waiter": {
+            "working_set_bytes": 24285184,
+            "private_resident_bytes": 12034048
+          },
+          "Q8 independent repeat": {
+            "working_set_bytes": 1404928,
+            "private_resident_bytes": 557056
+          },
+          "compact Q4 follow-up": {
+            "working_set_bytes": 1306624,
+            "private_resident_bytes": 466944
+          },
+          "Q4 router follow-up": {
+            "working_set_bytes": 1318912,
+            "private_resident_bytes": 483328
+          }
+        },
+        "private_resident_total_bytes": 37208064,
+        "working_set_sum_bytes": 76718080
+      },
+      {
+        "available_ram_bytes": 3842822144,
+        "available_commit_bytes": 21343719424,
+        "time": "2026-12-13T00:52:16.813250+05:30",
+        "owned_waiters": {
+          "editor observer": {
+            "working_set_bytes": 24100864,
+            "private_resident_bytes": 11722752
+          },
+          "matched Q4 dedup waiter": {
+            "working_set_bytes": 24301568,
+            "private_resident_bytes": 11943936
+          },
+          "QAD prefix waiter": {
+            "working_set_bytes": 24350720,
+            "private_resident_bytes": 12099584
+          },
+          "Q8 independent repeat": {
+            "working_set_bytes": 1404928,
+            "private_resident_bytes": 557056
+          },
+          "compact Q4 follow-up": {
+            "working_set_bytes": 1306624,
+            "private_resident_bytes": 466944
+          },
+          "Q4 router follow-up": {
+            "working_set_bytes": 1318912,
+            "private_resident_bytes": 483328
+          }
+        },
+        "private_resident_total_bytes": 37273600,
+        "working_set_sum_bytes": 76783616
+      }
+    ],
+    "thresholds_gib": {
+      "lfm3_qad": 5.25,
+      "qwen3_q4": 6,
+      "qwen4_editor": 7
+    },
+    "peak_windows_available_ram_bytes": 3846250496,
+    "peak_lab_working_set_sum_bytes": 76783616,
+    "peak_lab_private_resident_sum_bytes": 37273600,
+    "even_full_waiter_rss_below_smallest_gap": true,
+    "limits": "The summed working sets can double-count shared pages. Private resident pages are specific to these processes. Available memory still reflects all host activity, and no process was terminated or trimmed."
+  },
+  "metadata_preflight": {
+    "scope": "Read the installed GGUF headers and compare serialized tokenizer fields without loading weights or starting a server.",
+    "profile_axes_deliberately_held": "One 8K f16 CPU slot, exact quoted history and paired cache control. A QAD package can contain distilled weights, so the next trial compares packages.",
+    "metadata": {
+      "Q4_K_M": {
+        "tensor_count": 287,
+        "tensor_name_shape_sha256": "ecb50757d6953f4b42a3ab7d613fa55f3a0e0fb7fcef431bc727b084c6a955f2",
+        "architecture": "lfm3",
+        "artifact_bytes": 1099627808,
+        "recorded_artifact_sha256": "3793e1e6e2266919d6e015287221b41100175a98eddaba92e111aed3b05c93c4",
+        "verified_artifact_evidence_sha256": "4da62d15b5b94b5c46749cce4a46fa856c379f4717f7c18224d4f447bbc507e4",
+        "tokenizer_entries": {
+          "tokenizer.ggml.model": {
+            "type": 8,
+            "bytes": 12,
+            "sha256": "8ea11b17a0d9f84d44a620494a4e65be9ff28fc28694262b12835d8ba0351868"
+          },
+          "tokenizer.ggml.pre": {
+            "type": 8,
+            "bytes": 12,
+            "sha256": "8903374af45dcc6761217119019a77bbe58f5c17128c48d0dd2e2c0e36bc4023"
+          },
+          "tokenizer.ggml.tokens": {
+            "type": 9,
+            "bytes": 2171457,
+            "sha256": "5fc695364663361864907e06d7627e1fe82a48395e945375fafcae31e4f89726"
+          },
+          "tokenizer.ggml.token_type": {
+            "type": 9,
+            "bytes": 512012,
+            "sha256": "a86ab66b33e378f680bbbc8c9b4e1ec5bfe9d7f99291ba044d87fa1215d25301"
+          },
+          "tokenizer.ggml.merges": {
+            "type": 9,
+            "bytes": 5531931,
+            "sha256": "cb200fa1522eba7d885412400591bccee2a94788e797511f20be1d0e5755a2a2"
+          },
+          "tokenizer.ggml.bos_token_id": {
+            "type": 4,
+            "bytes": 4,
+            "sha256": "d60fda42eec12c1f8a601886c1f5aa3c4737adf738cdf81c565206c1641a9717"
+          },
+          "tokenizer.ggml.eos_token_id": {
+            "type": 4,
+            "bytes": 4,
+            "sha256": "dbd66b95f25cb9c7b22cdf0f37f0323f1e9e2bf70e27c92d7f16c286acc837e0"
+          },
+          "tokenizer.ggml.padding_token_id": {
+            "type": 4,
+            "bytes": 4,
+            "sha256": "a4148518030803a1540a0ae087bedd3915dc96654fc53fea447894ee09f2b270"
+          },
+          "tokenizer.ggml.add_bos_token": {
+            "type": 7,
+            "bytes": 1,
+            "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+          },
+          "tokenizer.ggml.add_eos_token": {
+            "type": 7,
+            "bytes": 1,
+            "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+          },
+          "tokenizer.chat_template": {
+            "type": 8,
+            "bytes": 12137,
+            "sha256": "6b7c4c749f835ed718d1b471002b65352c6969bf3c132bb4099cf091cd3c5033"
+          }
+        }
+      },
+      "Q6_K": {
+        "tensor_count": 287,
+        "tensor_name_shape_sha256": "ecb50757d6953f4b42a3ab7d613fa55f3a0e0fb7fcef431bc727b084c6a955f2",
+        "architecture": "lfm3",
+        "artifact_bytes": 1427638304,
+        "recorded_artifact_sha256": "54e1bd947c77167823d45bf495f1c3e2d226ca7fb242f83cfa141ee3a6ab55c6",
+        "verified_artifact_evidence_sha256": "3b754691e0b15b940136f6a1051da5fc0cb19cf72db34c849eb44779515a83ad",
+        "tokenizer_entries": {
+          "tokenizer.ggml.model": {
+            "type": 8,
+            "bytes": 12,
+            "sha256": "8ea11b17a0d9f84d44a620494a4e65be9ff28fc28694262b12835d8ba0351868"
+          },
+          "tokenizer.ggml.pre": {
+            "type": 8,
+            "bytes": 12,
+            "sha256": "8903374af45dcc6761217119019a77bbe58f5c17128c48d0dd2e2c0e36bc4023"
+          },
+          "tokenizer.ggml.tokens": {
+            "type": 9,
+            "bytes": 2171457,
+            "sha256": "5fc695364663361864907e06d7627e1fe82a48395e945375fafcae31e4f89726"
+          },
+          "tokenizer.ggml.token_type": {
+            "type": 9,
+            "bytes": 512012,
+            "sha256": "a86ab66b33e378f680bbbc8c9b4e1ec5bfe9d7f99291ba044d87fa1215d25301"
+          },
+          "tokenizer.ggml.merges": {
+            "type": 9,
+            "bytes": 5531931,
+            "sha256": "cb200fa1522eba7d885412400591bccee2a94788e797511f20be1d0e5755a2a2"
+          },
+          "tokenizer.ggml.bos_token_id": {
+            "type": 4,
+            "bytes": 4,
+            "sha256": "d60fda42eec12c1f8a601886c1f5aa3c4737adf738cdf81c565206c1641a9717"
+          },
+          "tokenizer.ggml.eos_token_id": {
+            "type": 4,
+            "bytes": 4,
+            "sha256": "dbd66b95f25cb9c7b22cdf0f37f0323f1e9e2bf70e27c92d7f16c286acc837e0"
+          },
+          "tokenizer.ggml.padding_token_id": {
+            "type": 4,
+            "bytes": 4,
+            "sha256": "a4148518030803a1540a0ae087bedd3915dc96654fc53fea447894ee09f2b270"
+          },
+          "tokenizer.ggml.add_bos_token": {
+            "type": 7,
+            "bytes": 1,
+            "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+          },
+          "tokenizer.ggml.add_eos_token": {
+            "type": 7,
+            "bytes": 1,
+            "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+          },
+          "tokenizer.chat_template": {
+            "type": 8,
+            "bytes": 12137,
+            "sha256": "6b7c4c749f835ed718d1b471002b65352c6969bf3c132bb4099cf091cd3c5033"
+          }
+        }
+      },
+      "QAD-Q4_0": {
+        "tensor_count": 287,
+        "tensor_name_shape_sha256": "ecb50757d6953f4b42a3ab7d613fa55f3a0e0fb7fcef431bc727b084c6a955f2",
+        "architecture": "lfm3",
+        "artifact_bytes": 1049615680,
+        "recorded_artifact_sha256": "43a7d09a0e9cba91b63eb7052488b9564569bddfd65754d2e426465e572a7452",
+        "verified_artifact_evidence_sha256": "ae28de9e385482c21205f0ac98b74a33c083c52d906e3d734f6d84f0d1952d47",
+        "tokenizer_entries": {
+          "tokenizer.ggml.model": {
+            "type": 8,
+            "bytes": 12,
+            "sha256": "8ea11b17a0d9f84d44a620494a4e65be9ff28fc28694262b12835d8ba0351868"
+          },
+          "tokenizer.ggml.pre": {
+            "type": 8,
+            "bytes": 12,
+            "sha256": "8903374af45dcc6761217119019a77bbe58f5c17128c48d0dd2e2c0e36bc4023"
+          },
+          "tokenizer.ggml.tokens": {
+            "type": 9,
+            "bytes": 2171457,
+            "sha256": "5fc695364663361864907e06d7627e1fe82a48395e945375fafcae31e4f89726"
+          },
+          "tokenizer.ggml.token_type": {
+            "type": 9,
+            "bytes": 512012,
+            "sha256": "a86ab66b33e378f680bbbc8c9b4e1ec5bfe9d7f99291ba044d87fa1215d25301"
+          },
+          "tokenizer.ggml.merges": {
+            "type": 9,
+            "bytes": 5531931,
+            "sha256": "cb200fa1522eba7d885412400591bccee2a94788e797511f20be1d0e5755a2a2"
+          },
+          "tokenizer.ggml.bos_token_id": {
+            "type": 4,
+            "bytes": 4,
+            "sha256": "d60fda42eec12c1f8a601886c1f5aa3c4737adf738cdf81c565206c1641a9717"
+          },
+          "tokenizer.ggml.eos_token_id": {
+            "type": 4,
+            "bytes": 4,
+            "sha256": "dbd66b95f25cb9c7b22cdf0f37f0323f1e9e2bf70e27c92d7f16c286acc837e0"
+          },
+          "tokenizer.ggml.padding_token_id": {
+            "type": 4,
+            "bytes": 4,
+            "sha256": "a4148518030803a1540a0ae087bedd3915dc96654fc53fea447894ee09f2b270"
+          },
+          "tokenizer.ggml.add_bos_token": {
+            "type": 7,
+            "bytes": 1,
+            "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+          },
+          "tokenizer.ggml.add_eos_token": {
+            "type": 7,
+            "bytes": 1,
+            "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+          },
+          "tokenizer.chat_template": {
+            "type": 8,
+            "bytes": 12137,
+            "sha256": "6b7c4c749f835ed718d1b471002b65352c6969bf3c132bb4099cf091cd3c5033"
+          }
+        }
+      }
+    },
+    "tokenizer_fields_different_from_q4": {
+      "Q4_K_M": [],
+      "Q6_K": [],
+      "QAD-Q4_0": []
+    },
+    "trained_weight_equality_tested": false,
+    "native_inference_tested": false
+  },
+  "queued_native_profile": {
+    "registered_scope_sha256": "50a1ce5c6d804d70fe5374a378692baf25829f36c1b94b46b5642ec3467fbf6e",
+    "awake_input_plan_sha256": "072ad67f515bbe6f9de2be486c79d72ee6129dcb2fd2725a721157b7855e19c0",
+    "wake_policy": "Idle sleep disabled; independent warm/cold requests use an exact shared history.",
+    "context_tokens": 8192,
+    "cpu_kv": "f16/f16",
+    "resident_ceiling_gib": 1.25,
+    "entry_available_ram_gib": 5.25,
+    "entry_available_commit_gib": 12,
+    "runtime_stop_available_ram_gib": 3,
+    "higher_priority_slots": {
+      "matched_qwen3_q4_replay_gib": 6,
+      "qwen4_live_editor_gib": 7
+    },
+    "native_responses_in_this_preflight": 0
+  }
+}

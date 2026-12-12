@@ -2823,15 +2823,25 @@
         "status": "incomplete",
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
-        "actual_file_grounding": "Five of six exact files prefilled. Missing dot in Claude path. The final scores 3/9 facts and 0/8 grounded citations.",
+        "actual_file_grounding": "The native Q8 replay preserved five of six exact source bodies and the failed Claude-router lookup. The original returned 3/9 facts and 0/8 grounded citations. Removing seven repeated successful reads returned three unexecuted requests and no visible final. Fresh independent source discovery remains open.",
         "common_coding": "Observed TTL definition-time failure and JavaScript 0/8. Remaining common cases pending.",
         "long_context": "Measured 4K and 8K CPU cache allocations/residency at up to 3072 actual tokens. The separate allocated 16K slot delivered around 1K source tokens.",
-        "useful_precision_and_settings": "Q8_0 weights with matched CPU f16/q8_0 cache. Other weight precision and model thinking settings remain open.",
+        "useful_precision_and_settings": "Q8_0 ran matched CPU f16/q8_0 cache controls. Q4_K_M reached the distinct compact 2K CPU q8_0 profile. Three Q4 final-delivery controls preserved all six sources and recovered at most 3/9 facts with zero grounded citations. The same-profile Q4/Q8 comparison and thinking settings remain open.",
         "model_specific_usp": "not-tried",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "not-tried",
         "report_retirement_review": "partial-weights-retained",
         "full_checklist_complete": false
+      },
+      "checklist_evidence": {
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-13-qwen3-q8-tool-history-dedup-native.json",
+          "evidence_sha256": "06076a0a510b847cda02c4729d8178924342fb09531ba9278bbdf0346774b232"
+        },
+        "useful_precision_and_settings": {
+          "evidence_reference": "reports/2026-12-13-six-file-final-delivery-native-qwen3-q4.json",
+          "evidence_sha256": "d4ab99cb14c482d4fe92ce9ca89796f21beff0d54d5dc143cc1119239b1b62e6"
+        }
       },
       "model_report": "docs/tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md",
       "evidence_reference": "reports/2026-12-04-qwen3-06b-q8-cpu-subset-hi.json",
@@ -3054,8 +3064,8 @@
         "native_response": "Exact READY with thinking off/on: 0.406 and 4.297 seconds wire. Hindi literal reached the output limit.",
         "actual_file_grounding": "The Q4 eager and deferred variants each received all six exact file bodies. All four 8K native finals used the 1,024-token output limit and returned zero visible final text. Facts and citations remain ungraded for those four arms.",
         "common_coding": "Q4 thinking off delivered three complete replies across 12 frozen coding tasks. The other nine used the full 3,072-token budget. All three thinking-on controls returned zero visible final text.",
-        "long_context": "8K CPU f16 lifecycle completed both wake cycles with zero reused tokens after wake. The earlier label was in both exact 81-token prompts and both replies missed it. Larger occupied history remains open.",
-        "useful_precision_and_settings": "All six matched SQLite controls for Q4, Q6 and separately distilled QAD closed. All constrained replies stopped normally and failed the SQL-only contract. All three whole original queries scored 0/20 in the isolated SQLite fixtures.",
+        "long_context": "At 8K configured, the matched awake 89-token history recovered the label 0/2 with Q4 prefix reuse, 2/2 on a Q4 full replay, and 4/4 on Q6. Both native sleep setups also woke while rebuilding the resent history from zero cached tokens. Larger occupied prompts and live editor continuity remain open.",
+        "useful_precision_and_settings": "The Q4, Q6 and QAD whole SQLite replies scored 0/20 in isolation. The separate awake cache comparison passed 4/4 on Q6 and 2/4 on Q4 with identical synthetic prompts. A matched awake QAD response and a full coding precision comparison remain open.",
         "model_specific_usp": "Native compact global and local K/V and recurrent allocation measured. Deferred reader framing verified on native renders. Live discovery pending.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "not-tried",
@@ -3078,8 +3088,8 @@
           "evidence_sha256": "72b5af4fb09a49c18f38525e941a87b649c52413b4b14bbe5d550ddb03178c82"
         },
         "long_context": {
-          "evidence_reference": "reports/2026-12-12-lfm3-q4-native-idle-wake-and-history.json",
-          "evidence_sha256": "bd9bada13f84bd6ada4534ea588967a39ea4200115aae067e2b772892d53d057"
+          "evidence_reference": "reports/2026-12-13-lfm3-awake-prefix-cache-matched-quants.json",
+          "evidence_sha256": "d006b0f154fad3c6768258139b371cc1a8ac7413317c21e2c88687f1754405cb"
         }
       }
     },
