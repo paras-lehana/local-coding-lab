@@ -1,0 +1,146 @@
+{
+  "schema": "local-coding-lab-lfm3-q4-matched-invoice-source-review-v1",
+  "date": "2026-12-12",
+  "sample_at": "2026-12-12T13:02:44+05:30",
+  "quant": "Q4_K_M",
+  "task": "multi_file",
+  "resident_gib": 1,
+  "cpu_slot_tokens": 8192,
+  "cache_type": "CPU f16 K/V",
+  "exact_user_prompt_sha256": "80703e56f04186bc02b51ead777eb5ffb2f243abd3bd941e2ac66d669da04fcf",
+  "same_request_except_model_alias": true,
+  "native": {
+    "state": "complete",
+    "request_sha256": "803484bba2fbeb378e0ba8bcdc9b863ac0c4a747282ca73b45e1cd71e8dc84db",
+    "render_sha256": "1531b5a6be5276d4552c737d5da2838fb9ce84cac3c8f4fa02756bb88c266593",
+    "rendered_tokens": 245,
+    "stream": {
+      "sse_records": 349,
+      "sse_verified_prefix_bytes": 109745,
+      "sse_prefix_sha256": "59ce7b1d1e38ccf0cead5f0b886183969d3c0a8d2155f9b1c048eba8a519b4ca",
+      "sse_first_seconds": 2.5469999999913853,
+      "sse_last_seconds": 147.85899999999674,
+      "first_visible_seconds": 2.5469999999913853,
+      "first_reasoning_seconds": null,
+      "visible_characters": 1203,
+      "reasoning_characters": 0,
+      "visible_sha256": "3e9090beb8371ea37b6c15d35828c53a7e47f106e2e54cd8f6ba022794a10f40",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [
+        "stop"
+      ],
+      "tool_fragments": 0,
+      "usage": {
+        "completion_tokens": 347,
+        "prompt_tokens": 245,
+        "total_tokens": 592,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "cache_n": 0,
+        "prompt_n": 245,
+        "prompt_ms": 2490.324,
+        "prompt_per_token_ms": 10.16458775510204,
+        "prompt_per_second": 98.3807729436009,
+        "predicted_n": 347,
+        "predicted_ms": 145313.864,
+        "predicted_per_token_ms": 419.9822658959538,
+        "predicted_per_second": 2.381052918667141
+      }
+    },
+    "visible_prefix_format": "other",
+    "native_finish_reason": "stop",
+    "closes_with_worker_error": null,
+    "outcome_error": null,
+    "case_sha256": "1079048fd60baff3d26003faeace7917c8869d99c59668d1a42b78a6969adb60",
+    "response_sha256": "9b3b43524928f5e684e95dfe1e2b188ca5177e448784588105fa0be3a662bb37",
+    "wire": {
+      "wall_seconds": 147.85899999999674,
+      "finish_reason": "stop",
+      "first_event_seconds": 2.5469999999913853,
+      "first_content_seconds": 2.5469999999913853,
+      "error": null
+    }
+  },
+  "raw_exact_two_file_json_format_pass": true,
+  "parse_pass_both_files": true,
+  "unchanged_source_sha256": {
+    "money.py": "687391a5fed15b4ea188848d2c77ce9032a0d89f427b54bc90a52951168858cf",
+    "invoice.py": "f40ca755e3d48df661e283513bd387dd65876965d08d63aef047c4a030e3c737"
+  },
+  "static_review": {
+    "imports": {
+      "money.py": [
+        [
+          "decimal",
+          [
+            "Decimal",
+            "ROUND_HALF_UP"
+          ]
+        ]
+      ],
+      "invoice.py": [
+        [
+          "money",
+          [
+            "to_cents"
+          ]
+        ]
+      ]
+    },
+    "built_in_or_direct_calls": {
+      "money.py": [
+        "Decimal",
+        "int",
+        "str"
+      ],
+      "invoice.py": [
+        "Decimal",
+        "ValueError",
+        "int",
+        "isinstance",
+        "str",
+        "to_cents"
+      ]
+    },
+    "requires_review_in_isolation": true,
+    "known_incomplete_implementation": true,
+    "findings": [
+      "invoice.py uses Decimal and ROUND_HALF_UP without importing either symbol.",
+      "The per-line to_cents call rounds before summing, and the final multiplication converts the already-cent total again.",
+      "The non-integer qty test runs a pass statement, and the later less-than test can raise TypeError instead of ValueError."
+    ]
+  },
+  "q6_matched_raw_control": {
+    "public_source_report_sha256": "8eb2d83c28cf151c7d2b7e169e622df54426582a9c2ede821eaea68b1be17dd9",
+    "raw_exact_two_file_json_format_pass": false,
+    "native_completion_seconds": 420.6719999999914
+  },
+  "new_isolated_behavior_grade": null,
+  "next_sql_instance": {
+    "state": "dispatched",
+    "request_sha256": "2ba056af6d6e5bd163afd1172fd2cf4f519705821c02055b00f5b77490d20d04",
+    "render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+    "rendered_tokens": 120,
+    "stream": {
+      "sse_records": 654,
+      "sse_verified_prefix_bytes": 205804,
+      "sse_prefix_sha256": "18f0bff2f1c854ee80e199a6f557321b8029c575dfe71edd05317497e5fd9224",
+      "sse_first_seconds": 1.4059999999881256,
+      "sse_last_seconds": 273.81299999999464,
+      "first_visible_seconds": 1.4059999999881256,
+      "first_reasoning_seconds": null,
+      "visible_characters": 2698,
+      "reasoning_characters": 0,
+      "visible_sha256": "fe8beb6f88df1482aabc6625907c33d57d2580a78dca963b35159b6fa4f9eb90",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    },
+    "visible_prefix_format": "markdown-fence"
+  }
+}
