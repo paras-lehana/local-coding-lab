@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December.** The isolated Bolt grader reused the original thinking-off SQLite response as supplied and ran all 20 frozen fixtures. The Python and TypeScript scope stopped before dispatch. The later six-file observer uses the preflighted system-message and real read-tool workflow with unchanged fixture contents. [Stage evidence](../reports/2026-12-12-bolt74-isolated-sql-and-post-exit-admission.json)
+
 **12 December.** Reconciled all seven case receipts with the final collector result, verified the exact omission tool name and arguments, and checked the owned native exit and passive memory samples. [Full closure and samples](../reports/2026-12-12-bolt74-seven-cases-closed-and-passive-ram.json)
 
 **12 December.** Reassembled and compared the three terminal streams, verified the same visible string from on and efficient, and checked that the live omission request contained neither file return. [Verified cohort and new dispatch](../reports/2026-12-12-bolt74-supplied-rule-cohort-and-omission-start.json)

@@ -1,5 +1,7 @@
 # NVIDIA Nemotron 3.5 Bolt 74B-A9B on the RTX 3080
 
+**12 December.** Bolt 74B thinking off produced a bare SQLite query and passed **0/20** isolated execution checks. Every fixture rejected the same use of `LAG()`. The Qwen4 Continue retry deferred at a peak of **7.13 GiB** against its **7.25 GiB** gate. Bolt Python and TypeScript deferred at **5.35 GiB** against **6.625 GiB** shortly after the isolated grade. The autonomous six-file scope later passed its own admission with **6.82 and 6.85 GiB** available. Its content and tool grades are pending. [Isolated grade and stage outcomes](../../../reports/2026-12-12-bolt74-isolated-sql-and-post-exit-admission.json)
+
 **12 December.** Bolt's seven-case 4K CPU f16 Job closed with unchanged monitored Windows events. The omission control requested the exact allowlisted file through `read_file` in **251.56 s**. The fixed control did not execute the call, and the stream delivered no final `UNKNOWN`. The omission stayed unscored. The separate autonomous file-read test remains queued. [Closed cohort](../../../reports/2026-12-12-bolt74-seven-cases-closed-and-passive-ram.json)
 
 **12 December.** The three Bolt supplied-rule effort arms returned the updated numeric value and failed the full-rule check. Thinking on and efficient returned byte-identical assignment text in **407.25 s** and **406.77 s**. The omission control is live at **293 input tokens** and has no supplied tool return. [Matched replies and omission handoff](../../../reports/2026-12-12-bolt74-supplied-rule-cohort-and-omission-start.json)

@@ -2,6 +2,10 @@
 
 ## 12 December status and changes from the articles
 
+- **12 December.** Bolt 74B thinking off produced a bare SQLite query and passed **0/20** isolated execution checks. Every fixture rejected the same use of `LAG()`. The Qwen4 Continue retry deferred at a peak of **7.13 GiB** against its **7.25 GiB** gate. Bolt Python and TypeScript deferred at **5.35 GiB** against **6.625 GiB** shortly after the isolated grade. The autonomous six-file scope later passed its own admission with **6.82 and 6.85 GiB** available. Its content and tool grades are pending. [Evidence](../../../reports/2026-12-12-bolt74-isolated-sql-and-post-exit-admission.json)
+
+- **Current publication.** **1,540 attempts across 1,678 configurations**, preserving all **1,532** earlier seals. All **58** checkpoints have replies. The expanded model checklists remain open. [Configuration tables](../../../reports/2026-12-12-experiment-tables-bolt74-gpt-oss-qwen4-history-v1/index.md) ? [Adoption record](../../../reports/2026-12-12-bolt74-gpt-oss-qwen4-history-canonical-adoption.json)
+
 - **Qwen4's changed-rule Continue run is registered behind Bolt and the idle ledger export.** The isolated workbench keeps the same Q4 model, one 8K CPU slot, q8_0 KV and the frozen save/reread exercise. It checks the largest working-set ceiling admitted by two fresh RAM samples. The ceilings are **3.0, 2.0 and 1.25 GiB**, with **9.0, 8.0 and 7.25 GiB** available RAM required. The native backend rechecks admission after the workbench opens. The compact history result is API evidence. Actual saved edit and changed-rule grades are pending. [Registered preflight](../../../reports/2026-12-12-qwen4-continue-compact-after-bolt74-plan.json)
 
 - **Current checkpoint.** All **58/58** planned checkpoint identities have a native response. All 58 expanded checklists still have open conditions. The published ledger holds **1,532 attempts across 1,672 configurations**. Six verified Bolt and GPT-OSS rows are registered for export after the pending Bolt comparison. [Canonical ledger](../../experiment-matrix.md)

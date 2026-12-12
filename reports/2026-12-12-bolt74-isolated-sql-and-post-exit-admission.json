@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-12",
+  "isolated_sql": {
+    "source_review_sha256": "221feb3a38c849b08f7c9edecff53d421af42e53b61fa315cbef6a4845398520",
+    "scope": "isolated unchanged whole SQL",
+    "request_sha256": "46ed5a6f8e312ec5435d14dfb0ce0070abf023dc4654615b2a5250f8b742226b",
+    "response_sha256": "8e53207f2244e72339e7574c85d1907e39954737cfadbf9f9fb695dcb29625ef",
+    "query_sha256": "0721539eda6676b2546f6607357a4394ab246796fe1ffd0d46c51669e63b2728",
+    "bolt": {
+      "controller_result_sha256": "4821584bee7cef75a6e43818aea1d316fa8f00fc9046b37fd879dd5dff597d72",
+      "native_job_sha256": "06a8a4e6abe95100271d88f1a0ae9e4db90d3d8884e9c0f27a84da4eb12d5748",
+      "events_sha256": "80aabce303b73734012c6c10e7a2c5d64015ad3eccc4194341d689c7cb586fae"
+    },
+    "editor": {
+      "terminal_state_sha256": "8c3d569c06eb38be8640d49918327d9a042f91c56ed66fda5082604cb13fe362",
+      "disposition": "capacity-deferred-before-workbench"
+    },
+    "grade": {
+      "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+      "outcome_sha256": "8ffcc94b1c87cc29b4f4df855a8fd7b92f93e7218c9dd970a94b25ba0a32f704",
+      "status": "graded",
+      "task_pass": false,
+      "checks_passed": 0,
+      "checks_run": 20,
+      "all_frozen_checks_reached": true
+    },
+    "receipt_sha256": "768eefd1ae33b8692e6466064afd0391d8d51e5839864a34603cc3de063ffdfe",
+    "identical_fixture_error": "OperationalError: misuse of window function LAG()",
+    "reasoning_off": true,
+    "native_answer_reused": true,
+    "new_generation": false
+  },
+  "compact_qwen4_continue": {
+    "disposition": "capacity-deferred-before-workbench",
+    "samples": 16,
+    "available_ram_gib_min": 6.5665740966796875,
+    "available_ram_gib_max": 7.1295928955078125,
+    "available_ram_gib_required": 7.25,
+    "admission_receipt_sha256": "8c3d569c06eb38be8640d49918327d9a042f91c56ed66fda5082604cb13fe362"
+  },
+  "bolt_python_typescript": {
+    "disposition": "capacity-deferred-before-generation",
+    "samples": 7,
+    "available_ram_gib_min": 4.695957183837891,
+    "available_ram_gib_max": 5.351230621337891,
+    "available_ram_gib_required": 6.625,
+    "admission_receipt_sha256": "57217ad5587d963513702c2de33cbcec4603b6b76e3c7b1be3fdf35ff8dc980b"
+  },
+  "bolt_six_file": {
+    "disposition": "admitted-to-native-preflight",
+    "samples": 5,
+    "available_ram_gib_min": 5.43316650390625,
+    "available_ram_gib_max": 6.854282379150391,
+    "available_ram_gib_required": 6.625,
+    "admission_receipt_sha256": "d9c0303022863670ebc07c38487a7100bf3846cccf0c83c44707bbf002503554"
+  },
+  "sources": [
+    "reports/2026-12-12-bolt74-frozen-sql-off-first-source-review.json",
+    "reports/2026-12-12-bolt74-seven-cases-closed-and-passive-ram.json",
+    "reports/2026-12-12-qwen4-continue-compact-after-bolt74-plan.json",
+    "reports/2026-12-12-bolt74-autonomous-six-file-native-plan.json"
+  ]
+}
