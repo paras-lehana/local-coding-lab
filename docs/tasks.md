@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December ? add all three verified GPT-OSS SQLite efforts to the ledger.** Low and medium are completed responses awaiting isolated grades. High is a deadline with no visible SQL and has no correctness grade. The additive update preserves all **1,529** previous evidence seals. [Adoption record](../reports/2026-12-12-gpt-oss20b-harmony-sql-canonical-adoption.json)
+
 **12 December ? check safe RAM recovery during Bolt transfer.** Verified the exact sleeping observers through their predecessor process and birth records. Trimmed their resident sets once while the transfer kept moving. The settled RAM samples cleared the Bolt floor, but the **86 s** follow-up missed it. The controller will recheck RAM and commit after full verification. [Measured intervention](../reports/2026-12-12-bolt74-live-transfer-idle-waiter-ram.json)
 
 **12 December ? verify Bolt's first-reply handoff and prepare the matched effort comparison.** An offline dry run matched the pinned **2K CPU f16** command and rejected a simulated transfer without the full checksum. The embedded template rendered the exact frozen SQLite prompt and the supplied changed-rule history with thinking off, on, and efficient. Verify the live render and actual usage after the first reply. [Six exact renders and follow-up settings](../reports/2026-12-12-bolt74-frozen-coding-and-rule-render-preflight.json)

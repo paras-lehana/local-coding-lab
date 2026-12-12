@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December ? adopt the closed GPT-OSS coding cohort during Bolt transfer.** Rechecked the exact request, stream, native closure, resource counters and raw source-format judgments before appending three separate outcomes. Re-rendered all 22 matrix pages and kept the existing evidence seals. [Adoption record](../reports/2026-12-12-gpt-oss20b-harmony-sql-canonical-adoption.json)
+
 **12 December ? measure the Bolt queue's scoped memory trim.** Used the previously calibrated Windows trim on seven exact sleeping observers. Measured before, immediately after, after settling and again **86 s** later. Verified the same downloader and queue owners throughout. No user applications were closed. [Private-receipt digest and public counters](../reports/2026-12-12-bolt74-live-transfer-idle-waiter-ram.json)
 
 **12 December ? prepare Bolt's coding and file-rule comparisons during transfer.** Reused the pinned local template renderer. Supplied the explicit empty-tool fields required by the renderer in the SQLite request. Verified all six renders, including the unchanged SQLite content and newly supplied rule. Rejected a missing efficient marker and a stale tool return in offline checks. Dry-ran the first native command and verified that an unverified transfer cannot reach review. [Exact preflight](../reports/2026-12-12-bolt74-frozen-coding-and-rule-render-preflight.json)
