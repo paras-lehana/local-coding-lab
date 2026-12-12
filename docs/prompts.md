@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December.** Bolt 74B returned the exact `.github/copilot-instructions.md` tool result after `AGENTS.md`. The second request?s **866 input tokens** used **656 cached prefix tokens** and evaluated **210 new tokens** in **129.12 s**. The cold **630-token** opener took **364.62 s** to prefill. These are consecutive tool turns with different inputs. The final six-file grade stays open. The same six Python and TypeScript cases are queued again after the compact Qwen4 retry. [Native prefix reuse](../reports/2026-12-12-bolt74-native-file-tool-prefix-reuse.json)
+
 **12 December.** The first Bolt tool call used the exact `AGENTS.md` path. The next live request carried the benchmark?s line-numbered tool response, bound to the original call ID. The opening prompt used a cold slot. The second request enables prefix reuse, with actual reused tokens pending. [Live file-return and queue evidence](../reports/2026-12-12-bolt74-first-live-file-return-and-cooldown-queue.json)
 
 **12 December.** The isolated Bolt grader reused the original thinking-off SQLite response as supplied and ran all 20 frozen fixtures. The Python and TypeScript scope stopped before dispatch. The later six-file observer uses the preflighted system-message and real read-tool workflow with unchanged fixture contents. [Stage evidence](../reports/2026-12-12-bolt74-isolated-sql-and-post-exit-admission.json)

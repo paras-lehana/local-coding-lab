@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-12",
+  "scope": "Two consecutive verified tool turns in Bolt 74B thinking off",
+  "earlier_stage_evidence": "reports/2026-12-12-bolt74-first-live-file-return-and-cooldown-queue.json",
+  "working_set_ceiling_gib": 2.5,
+  "configured_context_tokens": 8192,
+  "configured_kv": "CPU f16",
+  "turns": [
+    {
+      "turn": 1,
+      "requested_prefix_reuse": false,
+      "native_input_tokens": 630,
+      "native_cached_prefix_tokens": 0,
+      "native_new_prefill_tokens": 630,
+      "native_prefill_seconds": 364.616545,
+      "native_decode_tokens_per_second": 0.4197996028469711,
+      "last_event_seconds_from_arm_start": 426.7190000000119,
+      "verified_source_path": "AGENTS.md",
+      "request_sha256": "fd6e019cbc8ba74d1164ba5ba84f74624ce3d52f51bbf6af97a6c19cdf6388d4",
+      "stream_sha256": "b65e166e93e04c0438168776b6e095a7a6d2b831efcc005dd91a5c8b27cc97bd"
+    },
+    {
+      "turn": 2,
+      "requested_prefix_reuse": true,
+      "native_input_tokens": 866,
+      "native_cached_prefix_tokens": 656,
+      "native_new_prefill_tokens": 210,
+      "native_prefill_seconds": 129.119189,
+      "native_decode_tokens_per_second": 0.4256976471393054,
+      "last_event_seconds_from_arm_start": 626.5,
+      "verified_source_path": ".github/copilot-instructions.md",
+      "request_sha256": "42a9bc9fe748dc3e9928efa010bc100819e8812be30da655eb565d9b9a8c7275",
+      "stream_sha256": "68bf51b6095c56dd3fb55427a95b1bfa5a13ca051d6913766ded69122f044f0f"
+    }
+  ],
+  "next_request_rendered_tokens": 1039,
+  "status_at_capture": "two verified source reads; the six-file score is pending",
+  "interpretation": "Native counters separate reused tokens and newly evaluated prompt tokens. The requests have different input lengths and contents. This comparison does not isolate cache placement or prove long-history retention.",
+  "serial_retry": {
+    "task": "Bolt Python and TypeScript, six matched unchanged prompts",
+    "event": "registered behind the compact Qwen4 Continue cooldown retry",
+    "registration_sha256": "6e52f33278ea56cd98915fecb1193ed2cbb877eeb1b4e49f4b19a324d3dd8f96",
+    "original_plan_sha256": "b9ab1e0b7b32482aba56f99cea88950899a03c42735cf9e1705212ed518d4e2e"
+  }
+}
