@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-12",
+  "scope": "Same 8K f16 CPU server, 2.5 GiB working-set ceiling, three cold opening requests.",
+  "same_request_fields_except_template_effort": true,
+  "first_tool_turns": {
+    "off": {
+      "opening_fresh_prompt_tokens": 630,
+      "prefill_seconds": 364.616545,
+      "native_decode_tokens": 27,
+      "native_decode_seconds": 61.934313,
+      "first_tool_turn_seconds": 426.7190000000119,
+      "streamed_reasoning_characters": 0,
+      "verified_first_tool_return": "AGENTS.md",
+      "followup_rendered_tokens": 866,
+      "opening_stream_sha256": "b65e166e93e04c0438168776b6e095a7a6d2b831efcc005dd91a5c8b27cc97bd"
+    },
+    "on": {
+      "opening_fresh_prompt_tokens": 630,
+      "prefill_seconds": 389.719339,
+      "native_decode_tokens": 39,
+      "native_decode_seconds": 88.63015,
+      "first_tool_turn_seconds": 478.5469999999914,
+      "streamed_reasoning_characters": 48,
+      "verified_first_tool_return": "AGENTS.md",
+      "followup_rendered_tokens": 878,
+      "opening_stream_sha256": "36458a05762e0499400e15e4dc8eb4cce11fa4f023e3e18ef0c62598662c59cd"
+    },
+    "efficient": {
+      "opening_fresh_prompt_tokens": 638,
+      "prefill_seconds": 388.411932,
+      "native_decode_tokens": 59,
+      "native_decode_seconds": 132.97376300000002,
+      "first_tool_turn_seconds": 521.5779999999795,
+      "streamed_reasoning_characters": 152,
+      "verified_first_tool_return": "AGENTS.md",
+      "followup_rendered_tokens": 906,
+      "opening_stream_sha256": "c4d6eafdae516cbe6a51636e1832d828527fe403a43805fbed579f34cdea27b7"
+    }
+  },
+  "efficient_minus_thinking_on": {
+    "first_tool_wall_seconds": 43.030999999988126,
+    "prefill_seconds": -1.307407000000012,
+    "decode_seconds": 44.34361300000002
+  },
+  "efficient_final_grade_at_capture": null,
+  "next_control": "Continue the same live Job through the efficient-mode file deadline."
+}
