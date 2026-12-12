@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December ? preserve the full capped high disposition.** Verified the sealed live prefixes against the terminal stream and log, matched the actual requested budget, and recorded the clean native closeout. No visible SQL reached the collector by the deadline. [Closed evidence](../reports/2026-12-12-gpt-oss20b-harmony-high512-native-closeout.json)
+
 **12 December ? keep the saved-history question fixed while expanding resident-cap choices.** Matched the exact original request hashes and model command. Tested that the selector uses the best admitted profile and requires two qualifying samples. Registered both original and compact options behind Bolt without altering the separate editor gate. [Compact profile proof](../reports/2026-12-12-qwen4-saved-history-lower-resident-replay-preflight.json)
 
 **12 December ? verify that the capped high GPT-OSS run re-arms.** Matched the actual delivered request and native PID, retained an immutable log and stream prefix, and matched the ordered budget events to the pinned source. The live observation has no correctness score. [Sampler evidence](../reports/2026-12-12-gpt-oss20b-harmony-high512-budget-rearmed-live.json)

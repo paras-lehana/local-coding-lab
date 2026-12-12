@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-12",
+  "scope": "Exact frozen SQLite Harmony high comparison with a 512-token per-analysis-block budget",
+  "plan_sha256": "10f6739984f608b91abd1e207795ff3c83a75d763b337b99bdb8bd8bb809f1d6",
+  "native_closeout": {
+    "outcome": "closed",
+    "cases": [
+      "high"
+    ],
+    "result_sha256": "d2373ee52ae3167722e59ea17d254b6487038bf8559d242eb13b24f667f3aaea",
+    "owned_job_sha256": "351d2b3b628ff3f3147e7fbf78e24d1c808eed9457bb6dc2af5dcaff3bda4612"
+  },
+  "live_budget_prefix_sha256": "0e767fb2b125b5a8cfe9390d6f702cd162171982d7e9513f282f2b5302f56eda",
+  "uncapped_native_closeout_sha256": "eed7bafbde70d420c3b5ca6c09b9aba24f2da19d4edc20c740ed8efbed1a7c2d",
+  "unchanged_prompt": true,
+  "reasoning_budget_tokens_per_block": 512,
+  "deadline_seconds": 1200,
+  "outcome": "incomplete",
+  "finish_reason": null,
+  "error": "whole_prompt_deadline",
+  "observed_budget_events": [
+    {
+      "engine_clock": "0.43.622.896",
+      "message": "activated, budget=512 tokens"
+    },
+    {
+      "engine_clock": "8.18.393.792",
+      "message": "budget exhausted, forcing end sequence"
+    },
+    {
+      "engine_clock": "8.19.197.247",
+      "message": "forced sequence complete, done"
+    },
+    {
+      "engine_clock": "8.24.841.768",
+      "message": "re-activated on new start tag, budget=512 tokens"
+    },
+    {
+      "engine_clock": "16.09.084.915",
+      "message": "budget exhausted, forcing end sequence"
+    },
+    {
+      "engine_clock": "16.09.736.145",
+      "message": "forced sequence complete, done"
+    },
+    {
+      "engine_clock": "16.14.916.045",
+      "message": "re-activated on new start tag, budget=512 tokens"
+    }
+  ],
+  "forced_analysis_ends": 2,
+  "new_analysis_blocks_after_forced_end": 2,
+  "native_log_sha256": "e12d315a3af82cdfd3c7cb63e7499b42d28e14f6cc40e0e823c7924fe7765768",
+  "native_last_progress_generated_tokens": 1293,
+  "native_last_progress_decode_tps": 1.11,
+  "token_count_calibrated_when_completed": null,
+  "request_sha256": "c451f17b9ad4886702d77ac81db7c1fb89e99e217a8db54c08623147bf593873",
+  "response_sha256": null,
+  "stream": {
+    "full_file_sha256": "a222c91ec45b19b5e1def64f9012bc87e29635e424b004719d02228c43bb2888",
+    "event_rows": 1280,
+    "finish_markers": [],
+    "first_event_seconds": 35.03200000000652,
+    "first_visible_seconds": null,
+    "last_event_seconds": 1199.2350000000151,
+    "visible_character_count": 0,
+    "reasoning_character_count": 5273,
+    "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "complete_last_line": true
+  },
+  "uncapped_visible_characters": 0,
+  "isolated_behavior_grade": null
+}

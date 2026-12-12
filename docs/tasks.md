@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December ? close capped GPT-OSS high at the deadline.** The run completed no visible SQL within **1,200 s**. The verified sampler forced two analysis ends and reactivated on two new analysis starts. The Job closed and the Qwen4 32K admission worker advanced. [Exact terminal stream and sampler events](../reports/2026-12-12-gpt-oss20b-harmony-high512-native-closeout.json)
+
 **12 December ? register an unchanged Qwen4 replay for lower available RAM.** The same **8K CPU q8_0** archive and its two reasoning-retention requests use a paired **1.25 or 1.0 GiB** resident fallback after Bolt. The original **2.5 and 2.0 GiB** profiles remain preferred if admitted. With the existing **6 GiB** headroom, the new profiles need **7.25 or 7.00 GiB** in two fresh samples. [Pinned fixture and admission](../reports/2026-12-12-qwen4-saved-history-lower-resident-replay-preflight.json)
 
 **12 December ? verify the live Harmony budget transition.** The repaired high arm started and exhausted its first **512-token** analysis budget. It then entered another analysis block with a fresh budget and no visible answer. Preserved the live prefix and kept the original deadline. [Exact observation](../reports/2026-12-12-gpt-oss20b-harmony-high512-budget-rearmed-live.json)
