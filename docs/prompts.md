@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**12 December · calibrate the repeated file-read comparison.** Repeated reads added 1,178–1,392 input tokens across four tokenizer pairs. Preserved the original missing-path error and all five delivered files. Verified both published Qwen3 input counts after forwarding the thinking flag. [Exact offline record](../reports/2026-12-12-six-file-token-cost-and-repeat-control.json)
+
+
 **12 December · reconcile older native status and live editor timings.** Two checklist fields now cite their original verified responses. Native coverage remains 58, with all expanded checklists open. The first tool call spent **281.95 s** reading 1,399 uncached tokens. In the final edit turn, **1,649 of 1,746** prompt tokens were reused. Native timing shows **26.67 s** for the remaining prefill and **686.14 s** generating 914 tokens. Test generation controls on this warm edit and prefill controls on the cold read. [Checklist evidence](../reports/2026-12-12-roster-native-status-reconciliation.json) · [Timing](../reports/2026-12-12-qwen4-original-continue-prefill-versus-decode.json)
 
 

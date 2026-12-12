@@ -1,5 +1,8 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**12 December · calibrate a replay before retesting file quality.** The 4K native request had 2,698 input tokens. Removing only seven byte-identical successful tool returns reduces the replay to 1,460. The same five file bodies and the failed `claude/CLAUDE.md` lookup remain. The full six-file control costs 1,613 with numbered tool replies, 1,408 with raw tool replies and 1,003 with inline files. A native replay still needs the original CPU 4K f16 admission and separate grading for source delivery and correctness. [Measured formatting variants](../../../reports/2026-12-12-six-file-token-cost-and-repeat-control.json)
+
+
 ## 10 December actual six-file workflow
 
 The b13016 CPU 4K f16 profile completed the frozen tool workflow in **51.45 s** at **1.12 GiB** peak working set. It made **13** read calls with **12** successful returns covering **five** distinct files. Seven successful calls repeated paths. It requested `claude/CLAUDE.md` without the leading dot and never retrieved the actual `.claude/CLAUDE.md`. The last request prefills those five exact source bodies across a 2,698-token prompt. Its final parses as JSON, misses the strict schema, and scores **3/9 facts** and **0/8 grounded citations**. [Exact tool and grade receipt](../../../reports/2026-12-10-qwen3-06b-q8-cpu4k-six-file-grounding.json)

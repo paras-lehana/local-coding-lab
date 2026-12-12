@@ -1,5 +1,19 @@
 # RAM, VRAM, quantization and context
 
+## Four tokenizers on the same file instructions
+
+The original Qwen3 tool turn delivered five distinct files, seven repeated successful reads and one failed router lookup. The router request used the wrong path. I replayed the request through four installed tokenizer and chat-template pairs. The Qwen3 control matches its two recorded native prompt counts, **500** and **2,698**. An earlier renderer ignored the explicit thinking flag and was four tokens short on both.
+
+| Model | Original five-file request | Exact duplicate reads removed | Full six numbered reads | Full six raw reads | Full six inline files |
+|---|---:|---:|---:|---:|---:|
+| Qwen3 0.6B Q8 | 2,698 | 1,460 | 1,613 | 1,408 | 1,003 |
+| LFM3 1.7B Q4 | 2,539 | 1,361 | 1,509 | 1,343 | 1,024 |
+| Bolt E4B Q4 | 2,888 | 1,496 | 1,619 | 1,400 | 1,091 |
+| Qwen4 35B Q4 | 2,807 | 1,527 | 1,676 | 1,462 | 1,044 |
+
+The duplicate control preserves the original failed lookup and all five source bodies. It removes **1,178–1,392 tokens** across the four tokenizers. Removing line numbers from the separate six-file tool control saves **166–219 tokens**. With a 1,024-token reply reserve, the inline control leaves **21 tokens** in a 2K Qwen3 slot, exactly fills the LFM3 slot, and exceeds 2K for both Bolt and Qwen4. Use 4K for the matched six-file comparison. The original and shortened token vectors share only **559–705** prefix tokens, so editing an existing history can also reduce how much of that prefix can be reused. The live run must measure actual reuse and answer quality. [Token counts and replay checks](../reports/2026-12-12-six-file-token-cost-and-repeat-control.json)
+
+
 **12 December · separate cold and warm editor latency.** The first tool call spent **281.95 s** reading 1,399 uncached tokens. In the final edit turn, **1,649 of 1,746** prompt tokens were reused. Native timing shows **26.67 s** for the remaining prefill and **686.14 s** generating 914 tokens. Test generation controls on this warm edit and prefill controls on the cold read. [Historical measurements](../reports/2026-12-12-qwen4-original-continue-prefill-versus-decode.json)
 
 
