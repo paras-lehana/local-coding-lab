@@ -40,7 +40,8 @@ def text_digest(value: str) -> str:
 
 
 def freeze_probe(run: Path, alias: str, deadline: float,
-                 max_tokens: int) -> dict:
+                 max_tokens: int, *, root_only: bool = False,
+                 reasoning_budget: Optional[int] = None) -> dict:
     """Freeze exactly six pinned source texts, excluding grading metadata."""
     mapping = lab.read_json(FIXTURE / "file-map.json")
     pins = lab.read_json(FIXTURE / "fingerprints.json")
@@ -78,11 +79,13 @@ def freeze_probe(run: Path, alias: str, deadline: float,
         "fixture": "file-probe-v1", "delivery": "frozen-snapshot",
         "cohort": "diagnostic", "endpoint": owner.ENDPOINT,
         "model": alias, "mode": "tools", "seed": 73, "temperature": 0,
-        "max_tokens": max_tokens, "reasoning_budget": None,
+        "max_tokens": max_tokens, "reasoning_budget": reasoning_budget,
         "deadline_seconds": deadline, "question_sha256": text_digest(question),
         "source_sha256": {name: text_digest(text)
                           for name, text in sources.items()},
     }
+    if root_only:
+        manifest["list_available_paths"] = False
     run.mkdir(parents=True, exist_ok=False)
     owner.save_json(run / "manifest.json", manifest)
     owner.save_json(run / "sources.json", sources)
@@ -224,6 +227,10 @@ def execute(args: argparse.Namespace) -> int:
         raise ValueError("Require finite1..600s wall cap and valid output cap")
     greeting_cap = owner.greeting_token_cap(
         getattr(args, "greeting_max_tokens", 64))
+    root_only = getattr(args, "root_only", False)
+    reasoning_budget = getattr(args, "reasoning_budget", None)
+    if reasoning_budget is not None and not 0 <= reasoning_budget <= args.max_tokens:
+        raise ValueError("Reasoning budget must fit within the per-turn output cap")
     profile_path = ROOT / "profiles" / (args.profile + ".json")
     profile = lab.read_json(profile_path)
     flags = profile["args"]
@@ -260,7 +267,8 @@ def execute(args: argparse.Namespace) -> int:
         graph_metadata = owner.qwen0p8b_graph.inspect_profile_model(model, profile, spec)
     output.mkdir(parents=True, exist_ok=False)
     frozen = freeze_probe(output / "probe", profile["alias"], args.deadline,
-                          args.max_tokens)
+                          args.max_tokens, root_only=root_only,
+                          reasoning_budget=reasoning_budget)
     record = output / "owned-file-probe.json"
     state: Dict[str, Any] = {
         "status": "preflight", "started_utc": datetime.now(
@@ -271,7 +279,8 @@ def execute(args: argparse.Namespace) -> int:
         "authorization_sha256": lab.digest(authorization_path),
         "runtime_path": str(runtime), "model_path": str(model),
         "expected_model_spec": spec, "deadline_seconds": args.deadline,
-        "max_tokens_per_turn": args.max_tokens, "reasoning_budget": None,
+        "max_tokens_per_turn": args.max_tokens, "reasoning_budget": reasoning_budget,
+        "list_available_paths": not root_only,
         "requested_seed": 73, "requested_temperature": 0,
         "greeting_max_tokens": greeting_cap, "freeze": frozen,
         "greeting_cap_cohort": "default64" if greeting_cap == 64
@@ -366,6 +375,10 @@ def main(argv: Optional[List[str]] = None) -> int:
     parser.add_argument("--deadline", type=float, default=600)
     parser.add_argument("--max-tokens", type=int, default=1024)
     parser.add_argument("--greeting-max-tokens", type=int, default=64)
+    parser.add_argument("--root-only", action="store_true",
+                        help="Use the root named in the question without listing other paths")
+    parser.add_argument("--reasoning-budget", type=int,
+                        help="Set a per-turn reasoning cap in the request")
     try:
         return execute(parser.parse_args(argv))
     except (OSError, ValueError, KeyError) as exc:

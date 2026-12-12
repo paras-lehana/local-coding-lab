@@ -1,5 +1,10 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the Qwen4 and Bonsai root-only comparison.** Added
+explicit control of the available-path list in the standard collector.
+Verified both opening payloads and exact tool returns over loopback. Froze the
+native inputs without loading a model. [Evidence](../reports/2026-12-13-root-only-file-probe-worker-controls.json)
+
 **13 December · reconcile the benchmark checklists against local receipts.**
 Updated six roster entries with exact status and evidence, including Inkling's
 retired file and grading results, Qwen3.5's restored Q8 control, and the

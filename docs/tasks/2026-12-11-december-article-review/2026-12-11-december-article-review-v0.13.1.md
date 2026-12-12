@@ -85,6 +85,14 @@ reports**. **Zero expanded checklists are complete.**
 
 ### What changed in the live queue
 
+**The root-only follow-up uses the standard file-probe worker.** Verified the
+opening request for both models with and without the path list over loopback.
+Each of the four scripted runs forwarded six exact file returns and completed
+in four calls. The known-path opening files matched the old native evidence
+byte for byte. The native root-only input manifests are frozen with the prior
+512 reasoning, 1,024 output and 1,200-second limits. Native execution remains
+pending admission. [Collector proof and input pins](../../../reports/2026-12-13-root-only-file-probe-worker-controls.json)
+
 **Known-path comparison and root-only follow-up.** Verified all eight
 archived Qwen4 and Bonsai turns under the same opening question and visible
 path list. The exact tool batches show why a correct inventory alone gives

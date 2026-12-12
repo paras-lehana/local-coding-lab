@@ -122,7 +122,7 @@ def worker(run: Path) -> int:
     if manifest["mode"] == "inline":
         question += "\n\nSUPPLIED FILES\n" + "\n".join(
             read_fixture(path, sources) for path in sources)
-    else:
+    elif manifest.get("list_available_paths", True):
         question += "\nAvailable paths:\n" + "\n".join(sources)
     messages = [{"role": "system", "content": "Answer from the provided project. Tools are read-only. Do not invent missing facts."},
                 {"role": "user", "content": question}]

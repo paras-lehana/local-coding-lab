@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**13 December · make root-only discovery runnable.** Added the opt-in to the
+same file-probe worker. Four loopback controls reproduced both known-path
+openings and the staged root-only inputs while forwarding six exact file
+returns per run. Froze both native root-only manifests for the guarded
+1,200-second comparison. [Collector evidence](../reports/2026-12-13-root-only-file-probe-worker-controls.json)
+
 **13 December · reconcile six checkpoint checklists.** Pinned seven additional
 distinct reports. Verified Inkling's prior exact-file removal, attached its
 Python and capped SQL grades, and corrected the restored compact Qwen Q8

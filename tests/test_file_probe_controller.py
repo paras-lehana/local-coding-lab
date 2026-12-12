@@ -58,6 +58,40 @@ class FileProbeControllerTests(unittest.TestCase):
                 controller.freeze_probe(run, "fixture-alias", 600, 1024)
             self.assertFalse(run.exists())
 
+    def test_root_only_removes_path_listing_without_changing_tool_delivery(self) -> None:
+        """Compare the normal and root-only requests through the shared worker."""
+        with tempfile.TemporaryDirectory() as directory:
+            standard = Path(directory) / "standard"
+            root = Path(directory) / "root"
+            outputs = {}
+            for folder, root_only in ((standard, False), (root, True)):
+                controller.freeze_probe(folder, "fixture-alias", 1200, 1024,
+                                        root_only=root_only, reasoning_budget=512)
+                call = {"id": "exact-root", "type": "function", "function": {
+                    "name": "read_file", "arguments": '{"path":"AGENTS.md"}',
+                }}
+                with patch.object(controller.benchmark, "stream_turn", side_effect=[
+                    {"finish_reason": "tool_calls", "content": "", "reasoning_content": "",
+                     "tool_calls": [call]},
+                    {"finish_reason": "stop", "content": "{}", "tool_calls": []},
+                ]):
+                    self.assertEqual(controller.benchmark.worker(folder), 0)
+                opening = controller.lab.read_json(folder / "request-00.json")
+                followup = controller.lab.read_json(folder / "request-01.json")
+                self.assertEqual(opening["reasoning_budget_tokens"], 512)
+                self.assertEqual(followup["messages"][-1], {
+                    "role": "tool", "tool_call_id": "exact-root",
+                    "content": controller.benchmark.read_fixture(
+                        "AGENTS.md", controller.lab.read_json(folder / "sources.json")),
+                })
+                outputs[folder] = [opening, followup]
+            for reference, treatment in zip(outputs[standard], outputs[root], strict=True):
+                original = reference["messages"][1]["content"]
+                question, paths = original.split("\nAvailable paths:\n", 1)
+                self.assertEqual(paths.splitlines(), list(controller.ALLOWED))
+                reference["messages"][1]["content"] = question
+                self.assertEqual(reference, treatment)
+
     def test_reads_require_exact_returned_content_and_matching_tool(self):
         """Listed paths, guessed content and invalid tool calls are not reads."""
         sources = {"AGENTS.md": "one\ntwo", "second.md": "other"}

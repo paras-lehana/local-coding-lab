@@ -31,6 +31,17 @@ has provisional Codex-assessed scores and isolated code checks; it is not a lead
 
 ## Freeze inputs before asking the model
 
+**Root-only API file discovery.** The owned file-probe controller accepts
+`--root-only` to omit the `Available paths` list. The frozen question still
+names `AGENTS.md`; the same six files are available only through `read_file`.
+`--reasoning-budget 512` can match the earlier per-turn request ceiling. The
+default still lists all allowed paths. Compare the two conditions with the
+same native profile and deadlines and rebuild later requests from each run's
+new tool results. The standard controller retains its 600-second limit. The
+matched 1,200-second Qwen4 and Bonsai inputs use the separately guarded native
+scope. Actual VS Code behavior has its own test.
+[Loopback proof and frozen inputs](../reports/2026-12-13-root-only-file-probe-worker-controls.json)
+
 **Failed-read recovery in VS Code.** The Lantern retry fixture starts with an
 already-working prior revision of a Python file. Try three separate, fresh
 editor sessions with the same user prompt. Attach only `AGENTS.md`. In

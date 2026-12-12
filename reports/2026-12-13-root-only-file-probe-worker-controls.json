@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-13",
+  "scope": "Root-only discovery through the standard frozen file-probe worker",
+  "prior_native_archive": "reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json",
+  "worker_source_sha256": "6a84f4d1fda31ac1d24eccc91b5d4ca964e711d37e62efd8f4fc022379072353",
+  "controller_source_sha256": "a92752bf92cc04f6a3c0737b7f6114b66da5d7c0d948fd22e9f08baeeb032325",
+  "mock_result_receipt_sha256": "123a46bfe75e28c4cfd6c710b7c1883d654e07e5b741b22bcd201f3c061c3a2f",
+  "known_path_openings_byte_identical_to_native_archive": true,
+  "root_only_opening_json_values_identical_to_staged_control": true,
+  "serialized_root_only_formatting": "The worker's JSON file serialization differs from the separately staged reference. Their decoded requests matched, including the exact prompt string and tool schema.",
+  "mock_arms": [
+    {
+      "scope": "qwen4-known-paths",
+      "mock_http_requests": 4,
+      "exact_first_payload": true,
+      "exact_tool_returns": 6,
+      "bound_opening_payload_sha256": "c870aaab296bd214998452453b3514a0035bfece1d89b16531ebe8918d66ffab",
+      "request_00_sha256": "c870aaab296bd214998452453b3514a0035bfece1d89b16531ebe8918d66ffab",
+      "final_worker_result_sha256": "58faf65b5e2cf7825efae6949b34204e50c219c8a3602b58af488d3b3b57ce64"
+    },
+    {
+      "scope": "qwen4-root-only",
+      "mock_http_requests": 4,
+      "exact_first_payload": true,
+      "exact_tool_returns": 6,
+      "bound_opening_payload_sha256": "d911493a3eaa96fc8254b70e860fab43f6c335c601a53f5f16e2da97f65a0736",
+      "request_00_sha256": "1c5d0c307317cf636f957ffcfafda344fff485ff5a3eaa1f7326f99eef678175",
+      "final_worker_result_sha256": "575e78951b85c5e04079dc501f36d884749fe0419c9a08dbd1561d15e3d958e1"
+    },
+    {
+      "scope": "bonsai-known-paths",
+      "mock_http_requests": 4,
+      "exact_first_payload": true,
+      "exact_tool_returns": 6,
+      "bound_opening_payload_sha256": "a26fe58d6255862f6a59bcf8dcfb27298a4650fd81c2963b3963016bdf0afb61",
+      "request_00_sha256": "a26fe58d6255862f6a59bcf8dcfb27298a4650fd81c2963b3963016bdf0afb61",
+      "final_worker_result_sha256": "575e78951b85c5e04079dc501f36d884749fe0419c9a08dbd1561d15e3d958e1"
+    },
+    {
+      "scope": "bonsai-root-only",
+      "mock_http_requests": 4,
+      "exact_first_payload": true,
+      "exact_tool_returns": 6,
+      "bound_opening_payload_sha256": "b1ccae955214defc6a83d85e8c7df9c33a47e9d527e783470f83fb193bd8a236",
+      "request_00_sha256": "0ea1755cb194017eaf2b70f5cdb1a444715e9791d5ba8645cb8b1240cbbf2681",
+      "final_worker_result_sha256": "575e78951b85c5e04079dc501f36d884749fe0419c9a08dbd1561d15e3d958e1"
+    }
+  ],
+  "frozen_native_inputs": [
+    {
+      "model": "qwen4",
+      "manifest_sha256": "52981b875daadbd56dc9063d1429af0ebdc136b249f7476a85eec77070da306c",
+      "freeze_receipt_sha256": "a7ed9508055494e9f857d46a36f6ac53f88c30ac28428994707fe36904cc6e14"
+    },
+    {
+      "model": "bonsai",
+      "manifest_sha256": "6c4d4bf51753223d786fed94ce8220c88e71ed1e5443fa95e906b8f43f51262a",
+      "freeze_receipt_sha256": "5cb69bfa427ea70f41cd94cd196d800acdb85d02dfe5c7a440a57c55bd294c9e"
+    }
+  ],
+  "native_input_controls": {
+    "reasoning_budget_tokens_per_turn": 512,
+    "max_tokens_per_turn": 1024,
+    "whole_workflow_seconds": 1200,
+    "seed": 73,
+    "temperature": 0
+  },
+  "native_requests_sent": 0,
+  "new_scores": 0
+}
