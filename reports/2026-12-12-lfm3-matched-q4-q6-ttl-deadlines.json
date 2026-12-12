@@ -1,0 +1,121 @@
+{
+  "schema": "local-coding-lab-lfm3-q4-q6-ttl-deadline-comparison-v1",
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T12:56:12+05:30",
+  "conditions": {
+    "resident_ceiling_gib": 1.0,
+    "cpu_f16_kv_slot_tokens": 8192,
+    "seed": 73,
+    "temperature": 0,
+    "thinking": false,
+    "output_cap": 3072,
+    "deadline_seconds": 1200,
+    "raw_render_identical": true
+  },
+  "q6_k": {
+    "wire": {
+      "state": "incomplete",
+      "request_sha256": "b54ff559466ae44f01efc52f6775d9de47b6cc62bf6c83be609bc223cc262fab",
+      "render_sha256": "86d0f90c65b7ec7491a6b2ba44dd34adaefdbeb796adc332b475da2b39d66b3f",
+      "rendered_tokens": 178,
+      "stream": {
+        "sse_records": 2178,
+        "sse_verified_prefix_bytes": 679114,
+        "sse_prefix_sha256": "9ad0b4f7412978bdc56762701b84541df2e9609d3a01366f740f45b1ed58adaf",
+        "sse_first_seconds": 3.812999999994645,
+        "sse_last_seconds": 1199.484999999986,
+        "first_visible_seconds": 3.812999999994645,
+        "first_reasoning_seconds": null,
+        "visible_characters": 8609,
+        "reasoning_characters": 0,
+        "visible_sha256": "ec22aae9ed226dcaaf2fbc3c0c84e45c94a5470f531f825acc3df4a040b98495",
+        "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "finish_markers": [],
+        "tool_fragments": 0,
+        "usage": null,
+        "timing": null
+      },
+      "visible_prefix_format": "markdown-fence",
+      "native_finish_reason": null,
+      "closes_with_worker_error": "whole_prompt_deadline",
+      "outcome_error": "whole_prompt_deadline",
+      "case_sha256": "5c116115674057d7c9ad32dbf21867e5afc748f70d4bdab06806883fbdacabe2"
+    },
+    "progress": {
+      "generated_tokens_at_last_progress_line": 2176,
+      "native_decode_tokens_per_second": 1.82,
+      "last_native_progress_line": "20.02.504.515 I slot print_timing: id  0 | task 0 | n_gen =   2176, tg =   1.82 t/s, tg_3s =   1.74 t/s"
+    },
+    "public_predecessor_path": "reports/2026-12-12-lfm3-q6-compact-first-ttl-terminal.json",
+    "predecessor_sha256": "d1c226aa1a4788fae5c6c9143e18c117379b120c8bacd71ce608769f8b0e7046"
+  },
+  "q4_k_m": {
+    "wire": {
+      "state": "incomplete",
+      "request_sha256": "053d662cc114715bdfc4f7f587058e573685174cf3df8b382669f2e4cdc73fed",
+      "render_sha256": "86d0f90c65b7ec7491a6b2ba44dd34adaefdbeb796adc332b475da2b39d66b3f",
+      "rendered_tokens": 178,
+      "stream": {
+        "sse_records": 2741,
+        "sse_verified_prefix_bytes": 860831,
+        "sse_prefix_sha256": "eff7c3e52e56d727b0b552a98df2e01f483d097e99995d4c8c9e2ae1f3c1b030",
+        "sse_first_seconds": 2.0320000000065193,
+        "sse_last_seconds": 1199.4219999999914,
+        "first_visible_seconds": 2.0320000000065193,
+        "first_reasoning_seconds": null,
+        "visible_characters": 11074,
+        "reasoning_characters": 0,
+        "visible_sha256": "452d14fbc8666be769e3b23e9e4abc0c106eb86d1c6cfe6aa1196c72cb7289a5",
+        "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "finish_markers": [],
+        "tool_fragments": 0,
+        "usage": null,
+        "timing": null
+      },
+      "visible_prefix_format": "markdown-fence",
+      "native_finish_reason": null,
+      "closes_with_worker_error": "whole_prompt_deadline",
+      "outcome_error": "whole_prompt_deadline",
+      "case_sha256": "43fcbe2a665826bfaa52d14bc6d924715163dc1508c46880b6980783502e5973"
+    },
+    "progress": {
+      "generated_tokens_at_last_progress_line": 2739,
+      "native_decode_tokens_per_second": 2.29,
+      "last_native_progress_line": "20.02.820.558 I slot print_timing: id  0 | task 0 | n_gen =   2739, tg =   2.29 t/s, tg_3s =   2.35 t/s"
+    }
+  },
+  "grade_state": {
+    "q6_k": null,
+    "q4_k_m": null
+  },
+  "same_request_payload_except_model_alias": true,
+  "system_file_residency_uncontrolled": true,
+  "next_q4_invoice": {
+    "pid": 54208,
+    "wire": {
+      "state": "dispatched",
+      "request_sha256": "803484bba2fbeb378e0ba8bcdc9b863ac0c4a747282ca73b45e1cd71e8dc84db",
+      "render_sha256": "1531b5a6be5276d4552c737d5da2838fb9ce84cac3c8f4fa02756bb88c266593",
+      "rendered_tokens": 245,
+      "stream": {
+        "sse_records": 67,
+        "sse_verified_prefix_bytes": 20994,
+        "sse_prefix_sha256": "bc786db1c5007c593d70074ccae2402ba156bb43981762b3f03d6434209e0105",
+        "sse_first_seconds": 2.5469999999913853,
+        "sse_last_seconds": 30.062999999994645,
+        "first_visible_seconds": 2.5469999999913853,
+        "first_reasoning_seconds": null,
+        "visible_characters": 209,
+        "reasoning_characters": 0,
+        "visible_sha256": "4a39f5f9f757a08ff6e8da6954c69a6c269cadb752f6bf6561e4a4d2d134d1ff",
+        "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "finish_markers": [],
+        "tool_fragments": 0,
+        "usage": null,
+        "timing": null
+      },
+      "visible_prefix_format": "other"
+    }
+  },
+  "qad_dispatched_at_snapshot": false
+}
