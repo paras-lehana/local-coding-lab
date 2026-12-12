@@ -1,0 +1,63 @@
+{
+  "schema": "local-coding-lab-bolt-e4b-unchanged-grades-and-gpt-file-admission-v1",
+  "date": "2026-12-12",
+  "isolated_bolt_e4b_original_answers": {
+    "invoice": {
+      "unchanged_invoice": {
+        "report_sha256": "09b00af2b7300e1b9bd936f7f65dfc00149b81f6f94510c2cf503dab88540495",
+        "request_sha256": "996c62e86a0b77e6b507bdbd18371ef7d9a81567c3222244f7eed2f012aa4836",
+        "response_sha256": "c0cf1771918ffa5a946549530b9569cf5ab2e93d339a710ef1ca541f7e3d8ea5",
+        "source_sha256": {
+          "money.py": "cdd49dbcac5372f8036253fcc0cfd9e2ae80ee6d5d8438bfc962c16ecc941aab",
+          "invoice.py": "f07284e4f2898bceea5a630a50b3a915da9a5d97c2a2512acbf82d90dd0c8688"
+        },
+        "native_job_sha256": "ec83ee31ba30bb0c8b6c93e42ea8a247816b1684486f62c2aa916411cc46c170"
+      },
+      "isolated_grade": {
+        "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+        "outcome_sha256": "8ad5c8f314b8bb4b66350465ed527c72ecd0a0712437e33b61e0fafe4a2549e5",
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 14,
+        "checks_run": 15,
+        "all_frozen_checks_reached": true
+      },
+      "grade_sha256": "fa130503e3cb6e3eb67529d80ce63c0b80b2bc03ff1672e1ebcf93e5bc23e98b",
+      "worker_closeout_sha256": "2a0b472b9ff9afb2487a2914cfb2b0c74ddb96f9b8d7e2b59373f18d0b5c0fe9",
+      "fixture_error": "AssertionError: expected ValueError",
+      "failed_case": "invalid quantity True"
+    },
+    "sqlite": {
+      "original_bolt_sql": {
+        "report_sha256": "b4d77c98d99efded3db7edb8bdd40bae73a99f67258fbd67f3d57e49dd4b9ee3",
+        "request_sha256": "2c5d0eaa99944a96b26b3a7890ee4448a0075d0eb91ed4df374c0a773e2e1e3e",
+        "response_sha256": "4bdf008361d5ea330482f791f1153d58bb7791d0b61118583e0f946687166287",
+        "visible_sha256": "c41fb3e3078be12dd0fbbd726011de6e544543a4b754bbd1541869092aac1bfa",
+        "native_receipt_sha256": "ec83ee31ba30bb0c8b6c93e42ea8a247816b1684486f62c2aa916411cc46c170"
+      },
+      "isolated_grade": {
+        "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+        "outcome_sha256": "e146209a8e807d3177657f9f394c0c2de9d4c811a28ab76661ee3fcf8cd181cf",
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 0,
+        "checks_run": 20,
+        "all_frozen_checks_reached": true
+      },
+      "grade_sha256": "42a864d74c53dcae30006211f7665b2bd4ec9c4a08ef8c04e30030dc76dbbcac",
+      "worker_closeout_sha256": "068426964287a59d391668f8f4f3c084f5b05f7c0422dbe75eb506bbcbb7aa87",
+      "fixture_error": "OperationalError: circular reference: MergedIntervals",
+      "failed_case": "every SQL fixture"
+    }
+  },
+  "gpt_oss_20b_six_file_effort": {
+    "status": "capacity-deferred",
+    "requests": 0,
+    "minimum_available_gib": 5.75,
+    "observations": 24,
+    "minimum_observed_gib": 2.9562454223632812,
+    "peak_observed_gib": 4.759197235107422,
+    "admission_sha256": "4505a97b914a3231666a464316933a9eeff60594a26739e91238df1efe71bd82",
+    "result_sha256": "cec823c793145ee8d3acc4584f58cdf80ff51158b134b13f691c6d478967a8eb"
+  }
+}
