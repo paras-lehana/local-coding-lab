@@ -1,5 +1,7 @@
 # RAM, VRAM, quantization and context
 
+**12 December.** During LFM3 Q6_K coding, three passive measurements found **4.32 GiB** available RAM at the median, including **4.17 GiB** standby. The single owned model held **1.00 GiB** resident. Grouped private residency measured **11.63 GiB** for VS Code and **8.43 GiB** for Edge. The inspected desktop and WSL groups had no identified lab-root command lines. No apps were closed and no caches or working sets were purged. This snapshot does not establish the cause of prior RAM stops. [Measured desktop and model residency](../reports/2026-12-12-lfm3-active-ram-and-desktop-ownership.json)
+
 **12 December.** The first passive sample after Bolt's exact owned process exit showed **2,627.56 MiB** more available Windows RAM than the median of the last live samples. Six post-exit readings ranged from **6.55 to 6.97 GiB**. The smallest queued editor profile needs **7.25 GiB** available. The editor checks again after the ledger export. [Exact exit boundary](../reports/2026-12-12-bolt74-seven-cases-closed-and-passive-ram.json)
 
 **12 December.** Seven samples during Bolt's efficient supplied-rule reasoning recorded median **91.33 MiB/s** of logical reads on E:, **3,001 Windows page-read operations/s** and **478,464 process faults/s**. The Windows and volume rates cover the host. Process faults also include memory-resolved faults. [Verified sampling window](../reports/2026-12-12-bolt74-supplied-rule-cohort-and-omission-start.json)

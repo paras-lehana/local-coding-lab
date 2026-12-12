@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-12",
+  "workload": "Active LFM3 Q6_K CPU-only 8K Python TTL/LRU, 1 GiB resident ceiling",
+  "samples": 3,
+  "sample_window_utc": [
+    "2026-12-12T06:13:42.9179666+00:00",
+    "2026-12-12T06:13:52.9180070+00:00"
+  ],
+  "raw_inventory_sha256": "f14e1095c4c9266274298239022e80acece59d789586593310b99071d22ceee1",
+  "available_ram_gib": 4.319751739501953,
+  "standby_gib_included_in_available": 4.1725311279296875,
+  "llm_total_working_set_gib": 0.9999618530273438,
+  "llm_private_working_set_gib": 0.009868621826171875,
+  "llm_private_commit_gib": 0.2520332336425781,
+  "desktop_process_groups": {
+    "Code.exe": {
+      "process_counts": [
+        37,
+        37,
+        37
+      ],
+      "median_private_resident_gib": 11.634349822998047
+    },
+    "msedge.exe": {
+      "process_counts": [
+        57,
+        57,
+        57
+      ],
+      "median_private_resident_gib": 8.425697326660156
+    },
+    "msedgewebview2.exe": {
+      "process_counts": [
+        32,
+        32,
+        32
+      ],
+      "median_private_resident_gib": 1.58038330078125
+    },
+    "wslhost.exe": {
+      "process_counts": [
+        0,
+        0,
+        0
+      ],
+      "median_private_resident_gib": 0.0
+    },
+    "vmmemWSL": {
+      "process_counts": [
+        0,
+        0,
+        0
+      ],
+      "median_private_resident_gib": 0.0
+    }
+  },
+  "lab_root_matches_within_examined_desktop_groups": [
+    0,
+    0,
+    0
+  ],
+  "ownership_disposition": "The inventoried VS Code, Edge, WebView and WSL groups had no process command lines pointing at the lab root. No stopped or idle lab engine competed with the single active LFM3 process.",
+  "scope_limits": "Private residency avoids counting shared pages for each process. This sample does not assign all system RAM or identify what triggered earlier RAM drops. Available already includes standby pages.",
+  "terminated_processes": 0,
+  "standby_and_working_set_purges": 0
+}
