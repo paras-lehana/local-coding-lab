@@ -2,6 +2,8 @@
 
 ## 12 December status and changes from the articles
 
+- **Matched SQLite inference complete.** All six Q4_K_M, Q6_K and QAD-Q4_0 runs closed. Each constrained arm returned a normal stop and failed the SQL-only requirement. QAD's faster **32.17 s** constrained answer still contains a placeholder and prose. The shared Q6 invoice source passed **10/15**, with all four invoices returning `None`. Leave final SQLite behavior to the original-answer grader and keep format as a separate metric. [QAD and cohort closure](../../../reports/2026-12-12-lfm3-qad-sql-envelope-closeout.json) · [Shared invoice grade](../../../reports/2026-12-12-lfm3-shared-invoice-format-isolated.json)
+
 - **QAD SQLite comparison started.** Q6_K's grammar arm stopped in **281.69 s**, passing the lexical matcher while failing the SQL-only contract. Q4_K_M had the same split outcome in **177.02 s**. Neither case carries an execution grade. The same rendered prompt is now live on QAD-Q4_0 at the fixed **1 GiB** ceiling. [Exact Q6 reply and QAD handoff](../../../reports/2026-12-12-lfm3-q6-sql-envelope-complete-and-qad-dispatch.json)
 
 - **Q6 natural SQLite replay closed.** The same one-slot CPU profile reached its **1,200 s** deadline with four distinct drafts and no final. The replay reproduced all **7,849** emitted characters from the prior response. The Q6 lexical grammar is now active. QAD follows in both format modes, then the shared invoice grade and merged ledger publication. The compiled Qwen4 lookup-table check remains next at its fresh 7 GiB admission. [Closed replay and exact grammar dispatch](../../../reports/2026-12-12-lfm3-q6-natural-sql-replay-and-grammar-start.json) · [Queue](../../../reports/2026-12-12-lfm3-sql-isolation-and-bolt-e4b-frozen-code-queue.json)

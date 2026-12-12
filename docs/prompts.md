@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · finish the six native SQLite controls and verify the paired invoice grade.** Confirmed QAD's repeated length-limited draft sequence and the exact constrained reply. Verified the isolated checks against the shared Q6 invoice source; both API responses retain their respective raw evidence. [SQLite closeout](../reports/2026-12-12-lfm3-qad-sql-envelope-closeout.json) · [Invoice grade](../reports/2026-12-12-lfm3-shared-invoice-format-isolated.json)
+
 **12 December · close the constrained Q6 arm and advance to QAD.** Paired the byte-identical render with the exact final stream and Job closure. Preserved the entire Q6 answer for independent grading, including the trailing prose. Verified the next QAD request and its sole native process. [Verified terminal result and dispatch](../reports/2026-12-12-lfm3-q6-sql-envelope-complete-and-qad-dispatch.json)
 
 **12 December · check Q6 SQLite format and draft correctness.** The lexical envelope again admitted prose. Verified the matched request, exact stream prefix and the initial query's count predicate. The prefix review cannot substitute for the final isolated grade. [Recorded native prefix](../reports/2026-12-12-lfm3-q6-sql-envelope-draft-review.json)
