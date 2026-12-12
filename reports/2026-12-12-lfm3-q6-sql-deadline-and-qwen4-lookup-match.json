@@ -1,0 +1,106 @@
+{
+  "schema": "local-coding-lab-lfm3-q6-sql-deadline-and-review-v1",
+  "date": "2026-12-12",
+  "model": "LFM3-1.7B Q6_K",
+  "condition": {
+    "placement": "CPU only",
+    "context_tokens": 8192,
+    "kv": "CPU f16 K/V",
+    "working_set_ceiling_gib": 1.0,
+    "thinking": false,
+    "whole_prompt_deadline_seconds": 1200,
+    "request_maximum_generated_tokens": 3072
+  },
+  "sql_case": {
+    "same_frozen_user_message_sha256": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+    "native": {
+      "state": "incomplete",
+      "request_sha256": "16f20cf48ca2cefb6d5feec561950b71a23a28df510991e4a7931e2d3bd7896c",
+      "render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+      "rendered_tokens": 120,
+      "stream": {
+        "sse_records": 2127,
+        "sse_verified_prefix_bytes": 663860,
+        "sse_prefix_sha256": "f53371131b6e27d977fbc2bf97ba8c65377aeb598910265517eb3bc8b5a3df31",
+        "sse_first_seconds": 2.7030000000086147,
+        "sse_last_seconds": 1199.5,
+        "first_visible_seconds": 2.7030000000086147,
+        "first_reasoning_seconds": null,
+        "visible_characters": 8405,
+        "reasoning_characters": 0,
+        "visible_sha256": "0d67d222ab1c7d3e21d9ffd6c901cce3cb562119099ab3f271e4c011f1f9f6da",
+        "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "finish_markers": [],
+        "tool_fragments": 0,
+        "usage": null,
+        "timing": null
+      },
+      "visible_prefix_format": "markdown-fence",
+      "native_finish_reason": null,
+      "closes_with_worker_error": "whole_prompt_deadline",
+      "outcome_error": "whole_prompt_deadline",
+      "case_sha256": "5bd615a3ef0e5b18a6d44a729100ec4e6a7801a35247dff0145fc2aaf5b93315"
+    },
+    "last_native_progress": {
+      "generated_tokens": 2128,
+      "native_decode_tokens_per_second": 1.78,
+      "log_line": "47.06.654.036 I slot print_timing: id  0 | task 2943 | n_gen =   2128, tg =   1.78 t/s, tg_3s =   1.80 t/s"
+    },
+    "isolated_checks_completed": null,
+    "raw_complete_response": false
+  },
+  "closed_initial_job": {
+    "owned_empty": true,
+    "process_exited": true,
+    "all_case_results_sha256": "b5da8baab88f2f80d0bfdf3672316b4ef926a09a0c0e58022ee24ebed7f835b3",
+    "controller_result_sha256": "d0f8b34af889a86f32ec99aabe7839b94f2ca405b8798b551729c997f9abcfcc",
+    "complete_native_log_sha256": "547906fe445eb37851077917574bd6cc8c298c59e2a5d557f081063f011f54ec",
+    "event_before_sha256": "80aabce303b73734012c6c10e7a2c5d64015ad3eccc4194341d689c7cb586fae",
+    "event_after_sha256": "933f94cdb1130893de5e783ac0a61089983955cfa32a8decc9cc46ea7a31abf5",
+    "all_prior_event_records_preserved": true,
+    "added_records": [
+      {
+        "time": "2026-12-12T06:30:01.9610416Z",
+        "provider": "EventLog",
+        "id": 6013,
+        "level": 4,
+        "record_id": 89835
+      }
+    ],
+    "added_record_measured_uptime_seconds": 164881,
+    "controller_disposition": "Exact postflight history changed. The added record is informational uptime. The 1 GiB Q4_K_M and QAD-Q4_0 arms were not dispatched."
+  },
+  "qwen4_standalone_table_digest_check": {
+    "receipt_sha256": "fa371781fabeb5f6d4132f9daa3677cad3f67d4f3e132bca6cd6a0ec7334d434",
+    "outcome": "publisher-digest-matched",
+    "verified_without_writing_gguf": true,
+    "publisher_sha256": "da740466adc6ca45106b7bb1612a6f47be3c0079364be382c299aa001287ba2b",
+    "assembled_sha256": "da740466adc6ca45106b7bb1612a6f47be3c0079364be382c299aa001287ba2b",
+    "source_shard": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+    "tensor_offset": 302031424,
+    "hashed_tensor_bytes": 11520258048,
+    "hashed_header_bytes": 192,
+    "hash_wall_seconds": 11.5,
+    "weight_writes": 0,
+    "serial_predecessor_sha256": "21d6a6240355525dcdc48d59714fbb0722885c361e00615881141c3a90e3c2da"
+  },
+  "current_followup_2gib_ttl": {
+    "check_time": "2026-12-12T12:31:06+05:30",
+    "exact_command_sha256": "d81d93444276d7b7103006e43ba1a5e2fe1682e59fdd6137f8349820f3ca5e7c",
+    "actual_request_sha256": "1bf5569c87fd436747346ea785a26829cd4ff0293fc58792a9088c4cc88bfeee",
+    "same_request_except_output_path": true,
+    "same_raw_render_sha256": "86d0f90c65b7ec7491a6b2ba44dd34adaefdbeb796adc332b475da2b39d66b3f",
+    "earlier_1gib_deadline": "whole_prompt_deadline",
+    "earlier_1gib_ttl_decode_tokens_per_second": 1.82,
+    "operating_system_weight_residency_uncontrolled": true,
+    "sampled_progress_at_2gib": {
+      "generated_tokens": 1784,
+      "native_decode_tokens_per_second": 13.54,
+      "log_line": "2.17.798.519 I slot print_timing: id  0 | task 0 | n_gen =   1784, tg =  13.54 t/s, tg_3s =  13.49 t/s"
+    },
+    "verified_log_prefix_sha256": "f33b31017672df68c351e953d310d274d7f1bbbe7f350645595efe9608f12c03",
+    "complete_case_at_snapshot": false,
+    "grade_at_snapshot": null
+  },
+  "source": "https://devblogs.microsoft.com/scripting/use-powershell-cmdlet-to-filter-event-log-for-easy-parsing/"
+}
