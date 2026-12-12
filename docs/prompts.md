@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · review the unchanged invoice and queue the next model.** Confirmed the two original Python bodies and the Boolean validation defect by source inspection. Kept the frozen invoices for isolated grading. Prepared GPT-OSS 20B's low, medium and high file-tool controls with the same allowlisted source bundle and response settings. [Exact source review](../reports/2026-12-12-bolt-e4b-invoice-source-review-and-sql-dispatch.json) · [Verified serial preflight](../reports/2026-12-12-gpt-oss20b-harmony-six-source-effort-serial-registration.json)
+
 **12 December · queue source retention and cache reuse.** Kept the source bundle fixed for the checkpoint comparison and measured its actual input with Bolt's vocabulary. Added fresh source-change and missing-source controls with the existing frozen rubric. [Serial registration and planned arms](../reports/2026-12-12-bolt-e4b-source-context-serial-registration.json)
 
 **12 December · verify Bolt's original code and reuse the exact source tasks.** Matched the full TTL/LRU reply to the native stream, parsed it without executing candidate code, and confirmed its closing fence breaks the raw output. Used the same pinned Bolt vocabulary on the existing cold, changed and omitted source packets. [Verified final reply](../reports/2026-12-12-bolt-e4b-ttl-normal-stop-source-fail.json) · [Token calibration](../reports/2026-12-12-bolt-e4b-source-turn-vocabulary-preflight.json)

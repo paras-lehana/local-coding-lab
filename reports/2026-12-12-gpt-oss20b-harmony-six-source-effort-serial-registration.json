@@ -1,0 +1,84 @@
+{
+  "schema": "local-coding-lab-gpt-oss20b-six-source-effort-serial-registration-v1",
+  "recorded_at": "2026-12-12T15:27:01+05:30",
+  "recorded_plan_sha256": "96dffc2646a046d906893432aa78f1b788bfafc0b6057b4e3d8a9794ef8daa69",
+  "verified_waiting_sha256": "410bfdae92308169edb8a5c406ab670b5157a25140eabc7b7fc40ce1cf7988d1",
+  "pinned_plan": {
+    "operator_sha256": "25fa51fbefac07f1fb791efa5d4dfccf8df1920e17da95b0db46ab74fad16e81",
+    "bolt_source_registration_sha256": "6da7c64b3a55c659792284bf24f8b771eec549be23eba7368f98dd302ec8c7a0",
+    "reasoning_renderer_sha256": "5a10f2eb37efa03dabda4a20125f3a49be38a32395136dc4ab3c47e8b94dc85b",
+    "tool_driver_sha256": "fd279bc735efd2ccf0df2860d32ee3efccb97ccae1c6011247a96a961744508e",
+    "grounding_grader_sha256": "ffd0d36a9e4497b74c08793b892b3d6131f85c749008968faa97eef0a7a0a25c",
+    "frozen_grader_rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+    "preceding_invoice_isolation_operator_sha256": "8d587fb09c6b8e676ff09796dceb104985a8f1c6d1685934888032abe33e92e8",
+    "preceding_exact_invoice": {
+      "report_sha256": "09b00af2b7300e1b9bd936f7f65dfc00149b81f6f94510c2cf503dab88540495",
+      "request_sha256": "996c62e86a0b77e6b507bdbd18371ef7d9a81567c3222244f7eed2f012aa4836",
+      "response_sha256": "c0cf1771918ffa5a946549530b9569cf5ab2e93d339a710ef1ca541f7e3d8ea5",
+      "source_sha256": {
+        "money.py": "cdd49dbcac5372f8036253fcc0cfd9e2ae80ee6d5d8438bfc962c16ecc941aab",
+        "invoice.py": "f07284e4f2898bceea5a630a50b3a915da9a5d97c2a2512acbf82d90dd0c8688"
+      }
+    },
+    "artifact": {
+      "filename": "gpt-oss-20b-MXFP4.gguf",
+      "bytes": 12109566624,
+      "url": "https://huggingface.co/ggml-org/gpt-oss-20b-GGUF/resolve/41e8a94d15d62070b36cf4553a0250717ecf46b8/gpt-oss-20b-MXFP4.gguf",
+      "revision": "41e8a94d15d62070b36cf4553a0250717ecf46b8",
+      "sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901"
+    },
+    "transfer_sha256": "51011fe81b31082ff662f31eac73fc7dbeeb5fba6053d574a0185b8975e5cea8",
+    "cpu_only": true,
+    "kv": "CPU f16",
+    "context_tokens": 4096,
+    "case": "eager-3",
+    "allowlisted_source_paths": [
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      "AGENTS.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md",
+      "docs/policies/runtime.md"
+    ],
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "admission_profiles": [
+      [
+        3.0,
+        7.0
+      ],
+      [
+        2.5,
+        6.5
+      ],
+      [
+        2.0,
+        6.0
+      ],
+      [
+        1.75,
+        5.75
+      ]
+    ],
+    "per_turn_tokens": 1024,
+    "whole_task_seconds": 1200,
+    "greedy_seed": 73,
+    "stop_if_available_ram_below_gib": 3,
+    "load_minimum_commit_gib": 10
+  },
+  "owned_worker_live": true,
+  "previous_bolt_worker_live": true,
+  "preflight": {
+    "exact_native_launch_matches_except_effort": true,
+    "mock_transmitted_all_six_files_and_passed_frozen_rubric": true,
+    "mock_mismatched_effort_refused": true,
+    "live_requests_dispatched": 0,
+    "unchanged_bolt_invoice_parse_verified": true,
+    "invoice_sandbox_has_not_run": true
+  },
+  "decision": "Finish the owned Bolt work, grade its original invoice once in the established isolated runner, then compare real file delivery and grounded final answers at low, medium and high on the installed native MXFP4. Choose one fresh RAM-admitted profile for all efforts.",
+  "comparison_boundary": "Use the same frozen source bundle as LFM3 and Bolt. This is a loopback tool workflow with synthetic files, with no live editor or saved-edit result."
+}

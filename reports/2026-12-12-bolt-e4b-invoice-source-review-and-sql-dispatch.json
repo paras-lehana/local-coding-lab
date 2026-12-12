@@ -1,0 +1,97 @@
+{
+  "schema": "local-coding-lab-bolt-e4b-original-invoice-source-review-v1",
+  "recorded_at": "2026-12-12T15:25:26+05:30",
+  "cohort_plan_sha256": "78e8548ee3b8a1fc3553057dd3fd7c5890c2673c37ef9db770bffbdd3c5132b6",
+  "terminal_exact_invoice": {
+    "status": "complete",
+    "request_sha256": "996c62e86a0b77e6b507bdbd18371ef7d9a81567c3222244f7eed2f012aa4836",
+    "render_sha256": "b96d252fc2b23ad9a102e06482d094d0bb143e12a96afb643d8b10a4f797b273",
+    "prompt_tokens": 259,
+    "behavior_grade": null,
+    "stream": {
+      "sse_records": 384,
+      "sse_verified_prefix_bytes": 123086,
+      "sse_prefix_sha256": "87da860a8875655042c01c7fc2a0afa90b5f30ab2eb6976996c8f487ff2aeb80",
+      "sse_first_seconds": 5.703000000008615,
+      "sse_last_seconds": 510.1559999999881,
+      "first_visible_seconds": 5.703000000008615,
+      "first_reasoning_seconds": null,
+      "visible_characters": 1312,
+      "reasoning_characters": 0,
+      "visible_sha256": "f09a6b3cce212daa806748d04c1bdc1fe9bb36980dab1847d49ad2171f028270",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [
+        "stop"
+      ],
+      "tool_fragments": 0,
+      "usage": {
+        "completion_tokens": 382,
+        "prompt_tokens": 259,
+        "total_tokens": 641,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "cache_n": 0,
+        "prompt_n": 259,
+        "prompt_ms": 5629.173,
+        "prompt_per_token_ms": 21.734258687258688,
+        "prompt_per_second": 46.010310928443666,
+        "predicted_n": 382,
+        "predicted_ms": 504459.904,
+        "predicted_per_token_ms": 1324.0417427821521,
+        "predicted_per_second": 0.7552631972907009
+      }
+    },
+    "finish": "stop",
+    "case_sha256": "5e2148d96f07cab1fb1b7d38877349a06d309ef05d6426137cdd4d9387a9567c",
+    "worker_error": null,
+    "outcome_error": null,
+    "response_sha256": "c0cf1771918ffa5a946549530b9569cf5ab2e93d339a710ef1ca541f7e3d8ea5",
+    "wire": {
+      "wall_seconds": 510.1559999999881,
+      "finish_reason": "stop",
+      "first_event_seconds": 5.703000000008615,
+      "first_content_seconds": 5.703000000008615,
+      "error": null
+    }
+  },
+  "unchanged_source_sha256": {
+    "money.py": "cdd49dbcac5372f8036253fcc0cfd9e2ae80ee6d5d8438bfc962c16ecc941aab",
+    "invoice.py": "f07284e4f2898bceea5a630a50b3a915da9a5d97c2a2512acbf82d90dd0c8688"
+  },
+  "source_review": {
+    "raw_exact_file_map_format_pass": true,
+    "both_python_bodies_parse": true,
+    "code_uses_decimal_total_and_rounds_once": true,
+    "bool_quantity_rejection_missing": true,
+    "signed_tax_strings_refused_before_decimal": true,
+    "behavior_grade": null
+  },
+  "next_sqlite_native_request": {
+    "status": "streaming",
+    "request_sha256": "2c5d0eaa99944a96b26b3a7890ee4448a0075d0eb91ed4df374c0a773e2e1e3e",
+    "render_sha256": "78f5619fa20e33e7869a6c1bcdf81582799a10cd92713a54ed8d44cd5b95a706",
+    "prompt_tokens": 114,
+    "behavior_grade": null,
+    "stream": {
+      "sse_records": 114,
+      "sse_verified_prefix_bytes": 36578,
+      "sse_prefix_sha256": "370cb5b0107b9704bdd99645055373076911e976200024ab02e55c74fdb0bc1f",
+      "sse_first_seconds": 3.4059999999881256,
+      "sse_last_seconds": 150.01500000001397,
+      "first_visible_seconds": 3.4059999999881256,
+      "first_reasoning_seconds": null,
+      "visible_characters": 465,
+      "reasoning_characters": 0,
+      "visible_sha256": "4fba19902a26a7698d0899d10ac4d23a417dc3b7d0bc5bd872e0bb9627c5861d",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    }
+  },
+  "single_owned_native_pid_at_snapshot": 75224
+}
