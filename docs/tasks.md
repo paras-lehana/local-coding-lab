@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December ? record the actual Continue workbench deferral.** The same-chat changed-rule scope reached **7.16 GiB** available across 16 samples. It required **9.00 GiB** before opening the workbench. No editor or engine was opened by this scope. The next GPT-OSS high/512 observer passed its own smaller RAM check. [Actual admission](../reports/2026-12-12-qwen4-continue-after-history-replay-ram-deferred.json)
+
 **12 December ? defer the exact Qwen4 saved-history replay at the RAM gate.** Sixteen idle samples reached at most **7.14 GiB** against **8.00 GiB** required by its smaller **2 GiB** resident arm. No native request started. The actual Continue changed-rule scope proceeds to its own **9.00 GiB** check. [Admission evidence](../reports/2026-12-12-qwen4-saved-history-replay-ram-deferred.json)
 
 **12 December ? GPT-OSS medium grade and Bolt effort handoff.** The unchanged medium SQL passed **20/20**. The matched **3.0 GiB** low run was **128.25 s** faster and returned identical SQL and reasoning. Registered seven Bolt cases behind Qwen4 32K, with independent scope and fresh admission. [Medium grade](../reports/2026-12-12-gpt-oss20b-harmony-medium-sql-isolated-grade.json) ? [Residency result](../reports/2026-12-12-gpt-oss20b-harmony-low-ws3-replay-closed.json) ? [Bolt registration](../reports/2026-12-12-bolt74-live-sql-and-rule-effort-preflight.json)

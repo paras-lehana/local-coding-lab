@@ -1,5 +1,7 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**12 December ? the new actual Continue changed-rule retry deferred.** Windows reached at most **7.16 GiB** against the verified **9 GiB** start requirement. The owned synthetic workbench was never created. Its earlier saved edit and isolated score stand. Live changed-rule retention remains open. [Measured workbench gate](../../../reports/2026-12-12-qwen4-continue-after-history-replay-ram-deferred.json)
+
 **12 December ? native saved-history replay deferred.** The two-arm archive test still has no native reply. Available RAM reached **7.14 GiB**, short of the smaller **2 GiB** resident profile's **8 GiB** entry gate. The archived source bytes and marker are unchanged for the next admitted replay. [Measured gate](../../../reports/2026-12-12-qwen4-saved-history-replay-ram-deferred.json)
 
 **12 December ? 32K replay with 24,570 supplied tokens registered.** The full token vectors for cold and repeat match. The middle-edit arm preserves **12,194 prefix** and **12,372 suffix** token IDs and changes four. The 67-token omission control retains the original rubric. Match the 16K CPU q8_0 settings at **4 GiB** resident, with checkpoint snapshots off. The ordinary **1,200 s** comparison cutoff remains. Each occupied request also has a **2,900 s** diagnostic allowance because the 16K cold prefill alone took **1,070.45 s**. The recheck used vocabulary-only execution. Native memory and quality at 32K remain open. [Exact preflight](../../../reports/2026-12-12-qwen4-q4-cpu32k-actual-source-replay-preflight.json)

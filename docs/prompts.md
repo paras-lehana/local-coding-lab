@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December ? verify the editor deferral and next admission.** Confirmed the Qwen4 workbench and packet were absent after the **9 GiB** gate deferred. The repaired GPT-OSS observer advanced to its own qualified RAM samples. [Sealed disposition](../reports/2026-12-12-qwen4-continue-after-history-replay-ram-deferred.json)
+
 **12 December ? record the native saved-history admission result.** The smaller Qwen4 CPU profile failed its actual **8.00 GiB** floor across 16 samples. Preserved the exact fixture and both reasoning-retention trials. No run or grade was recorded. [Capacity disposition](../reports/2026-12-12-qwen4-saved-history-replay-ram-deferred.json)
 
 **12 December ? close the 3.0 GiB GPT-OSS replay and continue the Bolt checklist.** Verified both request payloads, native command, token counts and identical outputs across resident caps. Matched the unchanged medium SQL to its isolated **20/20** evidence. Checked Bolt's seven render gates with offline controls and registered the native comparison after Qwen4. [Replay](../reports/2026-12-12-gpt-oss20b-harmony-low-ws3-replay-closed.json) ? [Medium grade](../reports/2026-12-12-gpt-oss20b-harmony-medium-sql-isolated-grade.json) ? [Bolt preflight](../reports/2026-12-12-bolt74-live-sql-and-rule-effort-preflight.json)
