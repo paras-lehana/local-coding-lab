@@ -1,5 +1,11 @@
 # Sarvam 30B Indic IQ2_M on the Windows RTX 3080
 
+**12 December · exact retry deferred before loading.** The seven samples peaked at **6.204 GiB** available, **46.8 MiB** below the **6.25 GiB** launch floor. The retry sent zero requests. Keep the frozen TTL/LRU and exact Hindi path pair open. The serial queue moved to Bolt. [Capacity receipt and sample series](../../../reports/2026-12-12-sarvam30-readiness-retry-ram-deferred.json)
+
+**12 December · repair the readiness race before dispatch.** The compact CPU Job began loading, while the first template call received HTTP 503. The Job exited with zero model requests. The retry keeps the same pinned weights, prompts and limits and verifies readiness, one 4K slot and the owned alias before requesting a template. Both mocked controls passed. [Failed start and corrected registration](../../../reports/2026-12-12-bolt-long-live-and-recovery-registrations.json)
+
+**12 December · first frozen coding and exact Hindi correction registered.** The new one-slot 4K CPU f16 scope uses a 2 GiB resident ceiling and a 6.25 GiB RAM floor. It starts with the frozen TTL/LRU question, then compares the original Hindi path prompt with one extra sentence requiring verbatim Unicode. Both Hindi arms retain the same native limits. [Verified scope and prompts](../../../reports/2026-12-12-sarvam30-compact-code-hindi-and-guided-ram-observer.json)
+
 **12 December · close the five-arm reasoning comparison.** All five requests produced terminal replies. The runtime activated and forced the 32-token cap in all four capped arms. English thinking-on stayed exact at **8.219 s**, down from **17.703 s** uncapped. Thinking-off returned `READY.`. Both capped Hindi arms and the separate 512-output-token arm produced `logs/today.txt`, translating the protected filename. The larger output allowance exposed a fidelity error that a reasoning cap alone did not fix. [Exact replies and sampler evidence](../../../reports/2026-12-12-sarvam30-budget32-hindi512-closed.json)
 
 **12 December · discriminate budget enforcement from output exhaustion.**

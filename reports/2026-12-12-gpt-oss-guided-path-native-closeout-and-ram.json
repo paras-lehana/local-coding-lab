@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-12",
+  "native_closeout_sha256": "5964f4ed10590bd24c8233b98d8f54bbbe2d292aea8097142462b20ed01b6d65",
+  "native_job_sha256": "7f1c1005aadc502cdc86fb647169fde71fd691d3d2082b58a75f71123dc25e8a",
+  "same_reviewed_windows_event_inventory": true,
+  "controlled_request_change": "The guided arm adds the six exact allowed paths to the otherwise identical initial request.",
+  "whole_prompt_limit_seconds": 1200,
+  "arms": {
+    "open-string": {
+      "tool_calls_seen": 8,
+      "different_valid_paths": 6,
+      "out_of_scope_attempts": [
+        "router.md",
+        "config/override.yaml"
+      ],
+      "returned_and_consumed_in_completed_followups": {
+        "AGENTS.md": {
+          "completed_follow_up": 1,
+          "request_sha256": "d2b6e0f58a32ab3c3c0a1a7877559f3c4a3f9201717dabc7b6a0dd0fb3adcaf1"
+        },
+        ".github/copilot-instructions.md": {
+          "completed_follow_up": 3,
+          "request_sha256": "39187198f59a63fee78dc3c52b63e7335874ae74f00f88a50eaa86982fa47b4d"
+        },
+        ".claude/CLAUDE.md": {
+          "completed_follow_up": 5,
+          "request_sha256": "71049e26a8718dc3b29744f03d1bbc7c0672de3398677545d59d661c3c828686"
+        },
+        "docs/policies/runtime.md": {
+          "completed_follow_up": 6,
+          "request_sha256": "f2c1019ed533d2be849fa57db7ffec8b6a220e313a9c78041656fd11089bea6d"
+        },
+        "docs/hosts/studio.md": {
+          "completed_follow_up": 7,
+          "request_sha256": "512d940f8ad8332d6a26d2c95766debbf113c21be2a95d9bee6ab38a23472adf"
+        }
+      },
+      "startup_prompt_tokens": 435,
+      "collection_status": "worker-interrupted",
+      "workflow_seconds": 1170.875
+    },
+    "guided-enum": {
+      "tool_calls_seen": 6,
+      "different_valid_paths": 6,
+      "out_of_scope_attempts": [],
+      "returned_and_consumed_in_completed_followups": {
+        "AGENTS.md": {
+          "completed_follow_up": 1,
+          "request_sha256": "5b0f39ddb03d3c455758cf8b01e0fed801af63fd779c6b607cb68d8b4c1825d3"
+        },
+        ".github/copilot-instructions.md": {
+          "completed_follow_up": 2,
+          "request_sha256": "276b984d035eddd8190f564db6e4234be35fa0792702f01b646f099e46e7b203"
+        },
+        ".claude/CLAUDE.md": {
+          "completed_follow_up": 3,
+          "request_sha256": "cfbae62d257e0cbc2472aec29e09f845f570dcd6661140b4e2b88c9c48e26d06"
+        },
+        "docs/policies/runtime.md": {
+          "completed_follow_up": 4,
+          "request_sha256": "96c36914071425570f9376a7aa4d09247c578516fece85d135c7ecd679dfdb5f"
+        },
+        "docs/hosts/studio.md": {
+          "completed_follow_up": 5,
+          "request_sha256": "1a049e36c3030f72612108e73ab22c198fce931c60fad634f68508469c86559e"
+        }
+      },
+      "startup_prompt_tokens": 484,
+      "collection_status": "deadline",
+      "workflow_seconds": 1200.0629999999946
+    }
+  },
+  "guided_first_final_attempt": {
+    "stream_sha256": "d37d0e4c04fa3ccd68d1ffd4dfd9a0089cd87200b7e23ca7df6a6b1d20b260d6",
+    "visible_characters": 648,
+    "reasoning_characters": 1211,
+    "seconds_from_final_request_to_first_visible": 407.85899999999674,
+    "all_exact_source_bodies_present": true,
+    "request_sha256": "53ea34908d1bdbade4b9f2f1b959729ed2c270bc6d7aa332e0e96781b4847212",
+    "rendered_tokens": 1691,
+    "terminal_grade": {
+      "status": "unscored-incomplete",
+      "collection_status": "deadline"
+    }
+  },
+  "passive_RAM": {
+    "read_only_receipt_sha256": "b16ba7b38107ac899f89eb94e95aa64e1ec7e50c7e5b8082f6fab37fc5a4e238",
+    "seconds_between_last_and_first": 0.0811159610748291,
+    "last_live_available_ram_bytes": 6639980544,
+    "first_post_exit_available_ram_bytes": 7149805568,
+    "last_live_owned_working_set_bytes": 498274304,
+    "peak_available_ram_bytes_in_first_five_seconds": 7228481536,
+    "scope": "Whole-system Windows readings across the ordinary Job exit. Other desktop activity is uncontrolled.",
+    "last_full_residency_sample": {
+      "unix_seconds": 1797080994.217458,
+      "available_ram_bytes": 4823306240,
+      "available_commit_bytes": 24209817600,
+      "owned_working_set_bytes": 2147500032
+    },
+    "full_to_exit_sample_seconds": 0.5467398166656494,
+    "increase_bytes_from_last_full_residency_to_first_exit_sample": 2326499328
+  }
+}

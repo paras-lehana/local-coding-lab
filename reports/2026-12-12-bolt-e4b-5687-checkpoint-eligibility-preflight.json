@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-12",
+  "base_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "scheduler_source_sha256": "9116aa6745507b796e763cbbedfce67e5f60c0326f89879f07065780601e483e",
+  "archived_2p25_gib_native_log_sha256": "a30381d08ab213b801e0607e363a80795aeea5d5c75a46dc85bffa7bd21ac534",
+  "measured_earlier_status": "RAM-floor stop before the cold final",
+  "first_changed_token_offset": 2748,
+  "archived_checkpoints": [
+    {
+      "pos_min": 0,
+      "pos_max": 0,
+      "tokens": 1,
+      "size_mib": 0.04
+    },
+    {
+      "pos_min": 754,
+      "pos_max": 1521,
+      "tokens": 1522,
+      "size_mib": 20.006
+    },
+    {
+      "pos_min": 1961,
+      "pos_max": 2728,
+      "tokens": 2729,
+      "size_mib": 20.006
+    },
+    {
+      "pos_min": 3210,
+      "pos_max": 3977,
+      "tokens": 3978,
+      "size_mib": 20.006
+    }
+  ],
+  "eligibility_if_archived_checkpoints_survive_the_completed_cold_and_repeat": {
+    "swa_512": {
+      "position_threshold": 2238,
+      "freshest_matching_archived_checkpoint": {
+        "pos_min": 1961,
+        "pos_max": 2728,
+        "tokens": 2729,
+        "size_mib": 20.006
+      }
+    },
+    "recurrent_or_hybrid_fallback_zero": {
+      "position_threshold": 2748,
+      "freshest_matching_archived_checkpoint": {
+        "pos_min": 1961,
+        "pos_max": 2728,
+        "tokens": 2729,
+        "size_mib": 20.006
+      }
+    }
+  },
+  "claim_limit": "Source-derived eligibility only. Checkpoints can be created or evicted by later turns. Measure the retained positions, actual restore and cache count, RAM, and correct changed-rule final in the registered matched trial."
+}

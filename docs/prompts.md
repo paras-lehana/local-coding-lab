@@ -1,5 +1,23 @@
 # Prompt log — Local Coding Lab
 
+**12 December · recheck the article decisions and continue the queue.** Reread the benchmark approach, campaign logs and supplied claims. Closed the Bolt source/checkpoint comparison and reconciled the latest nine-row adoption. Kept the ranking separated by actual file use, saved edits, coding behavior and occupied context, with further tests ordered in the living plan. [Article decisions](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md) · [Native paired evidence](../reports/2026-12-12-bolt-e4b-5687-checkpoint-pair-complete.json)
+
+**12 December · advance the exact checkpoint comparison.** Verified all four original finals and the passive RAM recovery before the next independent load. The longer four-checkpoint outcome remains open. [Full cohort and RAM witness](../reports/2026-12-12-bolt-e4b-5687-zero-checkpoint-closed-and-passive-release.json)
+
+**12 December · continue long-context and runtime tuning.** Bound the completed cold and repeat receipts, inspected the edited native prefill notice, and registered exact one-factor batch comparisons. [Measured results and registration](../reports/2026-12-12-bolt-e4b-long-repeat-and-batch-comparison-registration.json)
+
+**12 December · finish the compact Bolt source replay.** Verified exact response hashes, changed-region behavior, omission and the reviewed Windows event inventory. [All four native turns](../reports/2026-12-12-bolt-e4b-2gib-source-cohort-complete.json)
+
+**12 December · distinguish exact-repeat caching from changed-prefix recovery.** Verified the byte-identical completed pair and the native full-prefill notice on the changed source. [Exact cache and output evidence](../reports/2026-12-12-bolt-e4b-2gib-cold-repeat-exact-cache-comparison.json)
+
+**12 December · continue the real context matrix.** Verified Bolt's cold result, the equality of its original and replay commands and request payloads, and the associated passive paging window. Registered the two exact longer cache conditions after Sarvam. [Observed result](../reports/2026-12-12-bolt-e4b-2gib-cold-pass-and-memory-window.json) · [Next conditions](../reports/2026-12-12-bolt-e4b-5687-cp0-cp4-compact-registered.json)
+
+**12 December · finish the guided path comparison and enter the Bolt replay.** Preserved the deadline and unscored final, verified the fifth compact file row, and checked the measured passive exit and Bolt's exact 3,800-token prefill. [Native closeout](../reports/2026-12-12-gpt-oss-guided-path-native-closeout-and-ram.json) · [Compact validation](../reports/2026-12-12-gpt-oss-guided-file-ledger-row-verified.json)
+
+**12 December · continue the model rotation and exact settings checklist.** Pinned the next Sarvam 30B CPU profile, unchanged coding prompt and Hindi correction pair. Verified the serial process handoff and read-only RAM observer. [Registered test coverage](../reports/2026-12-12-sarvam30-compact-code-hindi-and-guided-ram-observer.json)
+
+**12 December · continue the full model and settings checklist.** Validated the adopted Dhir count, GPT-OSS guided first read and reduced-residency Bolt registration. [Attempt evidence and next scope](../reports/2026-12-12-dhir-pair-adopted-gpt-guided-and-bolt-residency-queued.json)
+
 **12 December · article decisions and the next native handoff.** Revisited the benchmark approach and the eleven article records. Confirmed Qwen4's real editor deferral and both GPT-OSS replay admission outcomes. Updated the next experiment criteria for long input, reasoning and engine comparisons. [Exact receipts](../reports/2026-12-12-qwen4-editor-and-gpt-post-read-admission-closeout.json) · [Article plan and ranking](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)
 
 **12 December · preserve the exact model and resource outcome.** The one-tool trial ended at the RAM guard after five completed follow-up reads and the final six-file prefill. Corrected its compact row to `resource-stopped`, with the prior three seals preserved and no final-answer grade. Verified the next owned Qwen4 observer. [Verified outcome and handoff](../reports/2026-12-12-gpt-oss-one-tool-resource-stop-and-qwen4-handoff.json)

@@ -1,5 +1,7 @@
 # Dhir2B Q4: measured Hindi/Hinglish CPU diagnostic
 
+**12 December · matched Q4 coding results adopted.** The stock and no-repack runs completed all twelve frozen responses and each passed **0/12** complete tasks after isolated grading. The matrix retains both deliveries and grades as separate attempts, including the JavaScript compile/load failure and its unrun behavior vector. [Full matched evidence](../../../reports/2026-12-12-gpt-oss-dhir-passive-handoff-and-ledger-recovery.json) · [Canonical adoption](../../../reports/2026-12-12-dhir-full12-pair-canonical-adoption.json)
+
 Dhir completed all eight short questions quickly, but **passed only2/6 exact
 deterministic contracts**. Its proposed Python fix passed5/9 independent behavior
 vectors and retained the central false-value bug. The translation passed6/6 rubric

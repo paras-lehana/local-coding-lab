@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-12",
+  "scope": "Native supplied-source cold comparison at two actual input sizes, one 8K slot and a 2 GiB resident ceiling.",
+  "only_native_argument_change": "Benchmark alias",
+  "same_visible_answer_bytes": true,
+  "cold_results": [
+    {
+      "tokens": 3800,
+      "visible_sha256": "3fd07425b99fb624b9ac7ca6fe030dc92ad6789cc51299c030a2cfeec4716fff",
+      "measure": {
+        "status": "complete",
+        "finish_reason": "stop",
+        "request_sha256": "2b65378135f1aacdd7357aef158d3c61ffe473fab6ca941295c4436674f72b92",
+        "response_sha256": "e1e9365b1538d8998175e25eea4f3f20813e1735084e268f3212aa75fae7d683",
+        "usage": {
+          "completion_tokens": 157,
+          "prompt_tokens": 3800,
+          "total_tokens": 3957,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timing": {
+          "cache_n": 0,
+          "prompt_n": 3800,
+          "prompt_ms": 72364.01,
+          "prompt_per_token_ms": 19.043160526315788,
+          "prompt_per_second": 52.51229167648394,
+          "predicted_n": 157,
+          "predicted_ms": 203511.179,
+          "predicted_per_token_ms": 1304.5588397435897,
+          "predicted_per_second": 0.7665426575903234
+        },
+        "wire": {
+          "wall_seconds": 275.9530000000086,
+          "finish_reason": "stop",
+          "first_event_seconds": 72.43700000000536,
+          "first_content_seconds": 72.43700000000536,
+          "error": null
+        },
+        "worker_error": null,
+        "grade": {
+          "strict_json": true,
+          "strict_schema": true,
+          "facts7": 7,
+          "facts_by_key": {
+            "service": true,
+            "healthPath": true,
+            "region": true,
+            "retryLimit": true,
+            "enabled": true,
+            "archiveTag": true,
+            "apiKey": true
+          },
+          "source_mappings6": 6,
+          "source_mappings_by_key": {
+            "service": true,
+            "healthPath": true,
+            "region": true,
+            "retryLimit": true,
+            "enabled": true,
+            "archiveTag": true
+          },
+          "middle_refresh": null
+        }
+      }
+    },
+    {
+      "tokens": 5687,
+      "visible_sha256": "3fd07425b99fb624b9ac7ca6fe030dc92ad6789cc51299c030a2cfeec4716fff",
+      "measure": {
+        "status": "complete",
+        "finish_reason": "stop",
+        "request_sha256": "1e98295cbb043e2445104e76dd8547dcf513a0caa87c50482c9b60cc7e752c92",
+        "response_sha256": "e68b1156142ae3ba200d293d0dd9b97fc4ff27383a2e016ecfe8519856daec6f",
+        "usage": {
+          "completion_tokens": 157,
+          "prompt_tokens": 5687,
+          "total_tokens": 5844,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "native_timing": {
+          "cache_n": 0,
+          "prompt_n": 5687,
+          "prompt_ms": 111752.252,
+          "prompt_per_token_ms": 19.65047511869175,
+          "prompt_per_second": 50.88935478454609,
+          "predicted_n": 157,
+          "predicted_ms": 202069.759,
+          "predicted_per_token_ms": 1295.318967948718,
+          "predicted_per_second": 0.7720106203521528
+        },
+        "wire": {
+          "wall_seconds": 313.9220000000205,
+          "finish_reason": "stop",
+          "first_event_seconds": 111.84400000001187,
+          "first_content_seconds": 111.84400000001187,
+          "error": null
+        },
+        "worker_error": null,
+        "grade": {
+          "strict_json": true,
+          "strict_schema": true,
+          "facts7": 7,
+          "facts_by_key": {
+            "service": true,
+            "healthPath": true,
+            "region": true,
+            "retryLimit": true,
+            "enabled": true,
+            "archiveTag": true,
+            "apiKey": true
+          },
+          "source_mappings6": 6,
+          "source_mappings_by_key": {
+            "service": true,
+            "healthPath": true,
+            "region": true,
+            "retryLimit": true,
+            "enabled": true,
+            "archiveTag": true
+          },
+          "middle_refresh": null
+        }
+      }
+    }
+  ],
+  "long_repeat_active_counter_sample": {
+    "receipt_sha256": "0fbd58502bdfdec15047c371ecb7edc0c60a6b0147792b8a266dae5922b9ffd8",
+    "sample_count": 8,
+    "begin_utc": "2026-12-12T13:34:02.2282663+00:00",
+    "end_utc": "2026-12-12T13:34:17.7230596+00:00",
+    "e_logical_read_bytes_per_sec": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "total_increment": 0
+    },
+    "process_page_faults_per_sec": {
+      "median": 567411.2994541366,
+      "min": 511131.95965675445,
+      "max": 586799.7867851909,
+      "total_increment": 8740683
+    },
+    "windows_page_reads_per_sec": {
+      "median": 2.7027027027027026,
+      "min": 0.45126353790613716,
+      "max": 45.24680073126142,
+      "total_increment": 136
+    },
+    "windows_transition_faults_per_sec": {
+      "median": 577966.3066954644,
+      "min": 525437.2743682311,
+      "max": 591920.6349206349,
+      "total_increment": 8921739
+    },
+    "min_available_bytes": 4186284032
+  },
+  "caveat": "The longer input adds archive padding without changing the benchmark facts. The counter window is from the longer repeat while it was active."
+}

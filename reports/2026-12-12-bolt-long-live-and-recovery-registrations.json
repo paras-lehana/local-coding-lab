@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-12",
+  "long_context": {
+    "native_initial_input_tokens": 5687,
+    "arm": "zero-saved-checkpoints",
+    "ram_at_last_two_admission_samples_gib": [
+      6.6888427734375,
+      6.655387878417969
+    ],
+    "cold_request_sha256": "1e98295cbb043e2445104e76dd8547dcf513a0caa87c50482c9b60cc7e752c92",
+    "case_grade_at_observation": null
+  },
+  "first_repository_validation": {
+    "tests": 458,
+    "failures": 1,
+    "failure": "Current manifest link absent from the matrix navigation",
+    "public_audit_scanned_files": 6558,
+    "public_audit_findings": 0,
+    "current_manifest_link_present_after_correction": "reports/2026-12-12-experiment-tables-dhir-full12-pair-v1/manifest.json",
+    "new_full_validation_run_pending": true,
+    "receipt_sha256": "88b0e36faeed5627835f1319df4ffb4f2c43a70bab551e4195fdb9f25e2416cc"
+  },
+  "earlier_ledger_retry": {
+    "confirmed_failed_before_disk_changes": true,
+    "detached_import_failure_reproduced": "No module named experiments",
+    "corrected_operator_import_preflight_passed": true,
+    "corrected_plan_sha256": "734cda8ee0fb5bfbe27695906e064de8d784176b60f5fb5921f9e02c8c6766d6",
+    "gpt_attempts": 5,
+    "bolt_context_attempts": 4
+  },
+  "earlier_sarvam_503": {
+    "owned_native_load_started": true,
+    "collector_requests_dispatched": 0,
+    "completed_answers": 0,
+    "runtime_503_before_readiness": true,
+    "previous_result_sha256": "3ea249f1413574ff3cc5e2397de2ff9b5f4af17cf4038ff46a6064962c5f99fd",
+    "verified_readiness_control_cases": [
+      "retries HTTP 503 during bootstrap",
+      "rejects ready endpoint serving wrong alias"
+    ],
+    "corrected_plan_sha256": "c5c9a1a7de6852bb407e0c52355c0d684ed9db1d4b148cec7c0443627a7ec971"
+  }
+}

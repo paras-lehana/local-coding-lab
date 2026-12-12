@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-12",
+  "scope": "Matched edited-source native request restored a saved checkpoint in the four-state arm.",
+  "actual_prompt_tokens": 5687,
+  "edited_render_sha256": "28a67352666cbfee9a629468c9136b833b374c24c66c2e341e846e1efc652c5a",
+  "zero_checkpoint_edit": {
+    "cached_tokens": 0,
+    "prefill_seconds": 109.92883599999999,
+    "request_sha256": "02cb512f673f4244d5c40dd373bcd931d279ab9c8829229b1019eb5c8995643a",
+    "response_sha256": "a0858ae3c9afb9dba3abf179c6d44dcb61d0dfb0f3fe8149da2ccf6762221943"
+  },
+  "four_checkpoint_edit": {
+    "request_sha256": "ec6e34c393ba23b1922c9567c0f17f371142dfbbd889f28f2719b22741d0e3cf",
+    "native_log_prefix_sha256": "f84e1764f44678dce368ba8fb80f0b075a73fe8839edcb0384c23078b668cd23",
+    "native_log_prefix_bytes": 167110,
+    "checkpoint_first_position": 1961,
+    "checkpoint_last_position": 2728,
+    "stored_checkpoint_tokens": 2729,
+    "restored_cached_tokens": 2728,
+    "payload_mib": 20.006,
+    "tokens_remaining_for_prefill": 2959,
+    "grade_at_observation": null,
+    "prefill_complete_witness": {
+      "native_evidence_prefix_size_bytes": 167110,
+      "native_evidence_prefix_sha256": "f84e1764f44678dce368ba8fb80f0b075a73fe8839edcb0384c23078b668cd23",
+      "latest_prefill_progress_count": 2955,
+      "latest_prefill_progress_seconds_before_sampler": 57.69,
+      "sampler_input_tokens": 5687,
+      "native_final_timing_pending": true
+    }
+  },
+  "matched_repeat": {
+    "saved_tokens": 5686,
+    "identical_to_zero_checkpoint_visible_sha256": "3fd07425b99fb624b9ac7ca6fe030dc92ad6789cc51299c030a2cfeec4716fff",
+    "original_frozen_grade": {
+      "strict_json": true,
+      "strict_schema": true,
+      "facts7": 7,
+      "facts_by_key": {
+        "service": true,
+        "healthPath": true,
+        "region": true,
+        "retryLimit": true,
+        "enabled": true,
+        "archiveTag": true,
+        "apiKey": true
+      },
+      "source_mappings6": 6,
+      "source_mappings_by_key": {
+        "service": true,
+        "healthPath": true,
+        "region": true,
+        "retryLimit": true,
+        "enabled": true,
+        "archiveTag": true
+      },
+      "middle_refresh": null
+    },
+    "result_sha256": "461236e6fa50f9c9705fbc4fa525d38f84d14e0a13f2b0cfc45825391c9ec76b"
+  }
+}

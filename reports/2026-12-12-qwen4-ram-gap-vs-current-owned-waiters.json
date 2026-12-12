@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-12",
+  "scope": "Read-only estimate of the four registered downstream lab waiters while Bolt E4B's exact native Job was live.",
+  "known_waiter_registrations": {
+    "ledger-recovery": "383772c37e8f78dfe92a1e7a66163eff429106aa375f49b180ea90a8d72d5a62",
+    "sarvam-readiness": "c7e7d7de72d18455e643f36bd67560d026fd0b8e0dff33c882070b5669375d4e",
+    "bolt-batch-screen": "1ea1a41fcb12b8a7a871788faff860d356baeeeabbbe0383077420ea21ef45d1",
+    "owned-continue": "c37f80f1989c5772612bb2ae13741e9b15424a6a7ce9f480f337001e841e7b33"
+  },
+  "samples": [
+    {
+      "available_ram_bytes": 4511883264,
+      "known_waiters": {
+        "ledger-recovery": {
+          "working_set_bytes": 20889600,
+          "private_working_set_bytes": 10665984,
+          "private_commit_bytes": 12980224,
+          "process_cpu_seconds": 0.1875
+        },
+        "sarvam-readiness": {
+          "working_set_bytes": 28065792,
+          "private_working_set_bytes": 16748544,
+          "private_commit_bytes": 18063360,
+          "process_cpu_seconds": 0.21875
+        },
+        "bolt-batch-screen": {
+          "working_set_bytes": 28016640,
+          "private_working_set_bytes": 16699392,
+          "private_commit_bytes": 18243584,
+          "process_cpu_seconds": 0.3125
+        },
+        "owned-continue": {
+          "working_set_bytes": 18821120,
+          "private_working_set_bytes": 8785920,
+          "private_commit_bytes": 10829824,
+          "process_cpu_seconds": 0.125
+        }
+      }
+    },
+    {
+      "available_ram_bytes": 4430147584,
+      "known_waiters": {
+        "ledger-recovery": {
+          "working_set_bytes": 20889600,
+          "private_working_set_bytes": 10665984,
+          "private_commit_bytes": 12980224,
+          "process_cpu_seconds": 0.1875
+        },
+        "sarvam-readiness": {
+          "working_set_bytes": 28065792,
+          "private_working_set_bytes": 16748544,
+          "private_commit_bytes": 18063360,
+          "process_cpu_seconds": 0.21875
+        },
+        "bolt-batch-screen": {
+          "working_set_bytes": 28016640,
+          "private_working_set_bytes": 16699392,
+          "private_commit_bytes": 18243584,
+          "process_cpu_seconds": 0.3125
+        },
+        "owned-continue": {
+          "working_set_bytes": 18821120,
+          "private_working_set_bytes": 8785920,
+          "private_commit_bytes": 10829824,
+          "process_cpu_seconds": 0.125
+        }
+      }
+    },
+    {
+      "available_ram_bytes": 4395139072,
+      "known_waiters": {
+        "ledger-recovery": {
+          "working_set_bytes": 20889600,
+          "private_working_set_bytes": 10665984,
+          "private_commit_bytes": 12980224,
+          "process_cpu_seconds": 0.1875
+        },
+        "sarvam-readiness": {
+          "working_set_bytes": 28065792,
+          "private_working_set_bytes": 16748544,
+          "private_commit_bytes": 18063360,
+          "process_cpu_seconds": 0.21875
+        },
+        "bolt-batch-screen": {
+          "working_set_bytes": 28016640,
+          "private_working_set_bytes": 16699392,
+          "private_commit_bytes": 18243584,
+          "process_cpu_seconds": 0.3125
+        },
+        "owned-continue": {
+          "working_set_bytes": 18821120,
+          "private_working_set_bytes": 8785920,
+          "private_commit_bytes": 10829824,
+          "process_cpu_seconds": 0.125
+        }
+      }
+    },
+    {
+      "available_ram_bytes": 4403539968,
+      "known_waiters": {
+        "ledger-recovery": {
+          "working_set_bytes": 20889600,
+          "private_working_set_bytes": 10665984,
+          "private_commit_bytes": 12980224,
+          "process_cpu_seconds": 0.1875
+        },
+        "sarvam-readiness": {
+          "working_set_bytes": 28065792,
+          "private_working_set_bytes": 16748544,
+          "private_commit_bytes": 18063360,
+          "process_cpu_seconds": 0.21875
+        },
+        "bolt-batch-screen": {
+          "working_set_bytes": 28016640,
+          "private_working_set_bytes": 16699392,
+          "private_commit_bytes": 18243584,
+          "process_cpu_seconds": 0.3125
+        },
+        "owned-continue": {
+          "working_set_bytes": 18821120,
+          "private_working_set_bytes": 8785920,
+          "private_commit_bytes": 10829824,
+          "process_cpu_seconds": 0.125
+        }
+      }
+    }
+  ],
+  "median_waiter_totals_bytes": {
+    "working_set_bytes": 95793152.0,
+    "private_working_set_bytes": 52899840.0,
+    "private_commit_bytes": 60116992.0
+  },
+  "known_idle_before_current_bolt_available_gib": 6.296657562255859,
+  "qwen4_minimum_idle_before_workbench_gib": 7.0,
+  "historical_admission_gap_bytes": 755208192,
+  "waiter_working_sets_smaller_than_historical_gap": true,
+  "trimmed_or_terminated_processes": 0,
+  "limits": "The Bolt admission and live waiter samples are different windows. Working sets may double-count shared pages. Private working sets and potential trim effects are different quantities. The later workbench must use fresh admission."
+}

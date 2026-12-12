@@ -1,5 +1,7 @@
 # Current model comparison
 
+**12 December · matched Bolt E4B occupied-history test.** Four checkpoints saved **51.49 s** of native prefill on a changed 5,687-token request at the same 2 GiB resident ceiling and 8K f16 CPU slot. Both arms supplied the same sources and passed **7/7 facts and 6/6 citations** on their substantive cases, with byte-identical visible responses for all four cases. This adds a compact context-reuse result. Qwen4 still leads the autonomous six-file workflow and independently verified Continue save. [Exact Bolt pair](../reports/2026-12-12-bolt-e4b-5687-checkpoint-pair-complete.json) · [Leaders by task](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md#decisions-for-this-workstation)
+
 ## 12 December SQLite task across five models
 
 Eight archived configurations received the same SQLite user question, at temperature 0 and seed 73, with a 1,200-second whole-request deadline and a 4K slot. Each isolated grade covers the same 20 interval fixtures. Qwen4 used a hybrid profile with four GPU expert layers and a 3,072-token limit. The other rows used CPU-only profiles with a 2,048-token limit. Flint and Mistral received the same additional system instruction. Treat times as measured deployments. [Exact inputs, responses and runtime profiles](../reports/2026-12-12-sql-islands-source-and-behavior-cross-model.json)

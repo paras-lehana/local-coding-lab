@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-12",
+  "screen_sha256": "e4101c75d99c2968bb8774a4e883a0594e2b67cc3f13bafd6c2012170ed78176",
+  "screened_free_bytes": 13432266752,
+  "publication_threshold_bytes": 13555990528,
+  "shortfall_at_screen_bytes": 123723776,
+  "read_only_historical_groups": 11,
+  "candidate_logical_bytes_unverified": 328380472,
+  "retry_group_count": 6,
+  "retry_provenance_preflight_bytes_unverified": 204120323,
+  "conditional_retry_plan_sha256": "d6e08e384ca5c4892a8bb9a7090ae6d0f94d97053a4d78f822af528dc72116ea",
+  "serial_idle_validation_plan_sha256": "91a4edcdc26f1d0ccacffada54641f610a7043a799147647804c9fa54ec7e41d",
+  "files_deleted_by_this_screen": 0,
+  "scope": "The metadata-only screen matches independent private split files to indexes from commits already in the upstream branch. The conditional retry runs only if the first publisher defers on capacity and the canonical index is unchanged. The existing idle helper checks exact file identities, byte hashes and the published Git blobs before releasing any private copy. Logical bytes are potential recovery."
+}

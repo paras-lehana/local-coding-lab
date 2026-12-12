@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-12",
+  "native_paired_cold_and_repeat": {
+    "cold": {
+      "request_sha256": "1e98295cbb043e2445104e76dd8547dcf513a0caa87c50482c9b60cc7e752c92",
+      "response_sha256": "e68b1156142ae3ba200d293d0dd9b97fc4ff27383a2e016ecfe8519856daec6f",
+      "render_sha256": "7ae0966ab9270825abfe72741dadcc2c30a16a8b88513fdcc46527562216ed16",
+      "visible_content_sha256": "3fd07425b99fb624b9ac7ca6fe030dc92ad6789cc51299c030a2cfeec4716fff",
+      "cached_tokens": 0,
+      "prefill_seconds": 111.752252,
+      "first_content_seconds": 111.84400000001187,
+      "whole_turn_seconds": 313.9220000000205,
+      "grade": {
+        "strict_json": true,
+        "strict_schema": true,
+        "facts7": 7,
+        "facts_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "source_mappings6": 6,
+        "source_mappings_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true
+        },
+        "middle_refresh": null
+      }
+    },
+    "repeat": {
+      "request_sha256": "0a20a7ebc4654a5138556c0497659cff2b417590b040aef223682a9169cdaccb",
+      "response_sha256": "652733e23fc1568a604e73dedb7b7c3b03552d87172fa06fd32d4aaceb5b7fa2",
+      "render_sha256": "7ae0966ab9270825abfe72741dadcc2c30a16a8b88513fdcc46527562216ed16",
+      "visible_content_sha256": "3fd07425b99fb624b9ac7ca6fe030dc92ad6789cc51299c030a2cfeec4716fff",
+      "cached_tokens": 5686,
+      "prefill_seconds": 1.2440440000000001,
+      "first_content_seconds": 1.3289999999979045,
+      "whole_turn_seconds": 203.09400000001187,
+      "grade": {
+        "strict_json": true,
+        "strict_schema": true,
+        "facts7": 7,
+        "facts_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "source_mappings6": 6,
+        "source_mappings_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true
+        },
+        "middle_refresh": null
+      }
+    }
+  },
+  "changed_source": {
+    "native_full_prefill_observed": true,
+    "native_log_prefix_bytes": 205869,
+    "native_log_prefix_sha256": "a5e55c479e8ebdf2c8c0b09e79f3d2502c86cf3f89a886c8b93738b36aff3ec2",
+    "grade_at_observation": null
+  },
+  "next_profile_comparison": {
+    "plan_sha256": "962a39d85759e9ffb48f60b01702ca060b2904bf6fbb57337b931e738e1e2aea",
+    "verified_plan": {
+      "b16-u16": {
+        "arm": "b16-u16",
+        "source_engine_arguments_sha256": "e3801c357c3df665d2a96de44a875753dcead8f36da063c7966c966de8c7c529",
+        "prefill_arguments_sha256": "e3801c357c3df665d2a96de44a875753dcead8f36da063c7966c966de8c7c529",
+        "batch": 16,
+        "microbatch": 16,
+        "native_cold_render_sha256": "7ae0966ab9270825abfe72741dadcc2c30a16a8b88513fdcc46527562216ed16",
+        "native_calibration_sha256": "9ed6ba24511c21b50a91b56431d2c35159091cdc8c3ee15876dcd80866ecc586",
+        "ram_floor_gib": 6.25
+      },
+      "b64-u16": {
+        "arm": "b64-u16",
+        "source_engine_arguments_sha256": "e3801c357c3df665d2a96de44a875753dcead8f36da063c7966c966de8c7c529",
+        "prefill_arguments_sha256": "2e15e190d96eb19a88454337ec44202117ca529b2929fe082d1c8a81a87bcbc6",
+        "batch": 64,
+        "microbatch": 16,
+        "native_cold_render_sha256": "7ae0966ab9270825abfe72741dadcc2c30a16a8b88513fdcc46527562216ed16",
+        "native_calibration_sha256": "9ed6ba24511c21b50a91b56431d2c35159091cdc8c3ee15876dcd80866ecc586",
+        "ram_floor_gib": 6.25
+      },
+      "b64-u64": {
+        "arm": "b64-u64",
+        "source_engine_arguments_sha256": "e3801c357c3df665d2a96de44a875753dcead8f36da063c7966c966de8c7c529",
+        "prefill_arguments_sha256": "5708324e1717e1172d59eac35d6c3c56e5fb5aaf023ebc78a70acdf908de6b9c",
+        "batch": 64,
+        "microbatch": 64,
+        "native_cold_render_sha256": "7ae0966ab9270825abfe72741dadcc2c30a16a8b88513fdcc46527562216ed16",
+        "native_calibration_sha256": "9ed6ba24511c21b50a91b56431d2c35159091cdc8c3ee15876dcd80866ecc586",
+        "ram_floor_gib": 6.25
+      }
+    },
+    "new_requests_dispatched": 0,
+    "comparison_controls": "Fresh single CPU slots with zero saved checkpoints and identical 5,687-token cold source text. Change only logical batch from 16 to 64, then only physical microbatch from 16 to 64. Score original final as well as times and memory."
+  }
+}

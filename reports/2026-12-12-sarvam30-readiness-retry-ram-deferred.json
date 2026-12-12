@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-12",
+  "outcome": "capacity-deferred",
+  "native_launches": 0,
+  "model_requests": 0,
+  "selection": {
+    "model": "Sarvam 30B Indic IQ2_M",
+    "requested_slot_tokens": 4096,
+    "requested_working_set_ceiling_gib": 2,
+    "required_available_ram_gib": 6.25,
+    "samples_available_ram_gib": [
+      6.204292297363281,
+      6.141635894775391,
+      6.190654754638672,
+      6.201404571533203,
+      6.071037292480469,
+      6.130924224853516,
+      6.105968475341797
+    ],
+    "sample_peak_gib": 6.204292297363281,
+    "sample_low_gib": 6.071037292480469,
+    "shortfall_at_peak_mib": 46.8046875
+  },
+  "receipt_sha256": {
+    "admission.json": "88f0ed927bc73e7858c1b44ecf614f0b254db0eb7ee5fcfb9f1a7711252b02d6",
+    "result.json": "864ff5f989429d2a5be17e6eea60d906ec133dffcbbb9c4509e313e60d9ba17b",
+    "engine-inventory.json": "5b661c7f5d285e948b3734ba08d14e75c6955e9f1f734f43b9c8b2cadcc1039d",
+    "ollama-inventory.json": "c8cdda2058dfad73596cb9baef30bb2a825485859ad54c8d9cf5a10a457b0c8c",
+    "waiting.json": "c7e7d7de72d18455e643f36bd67560d026fd0b8e0dff33c882070b5669375d4e"
+  },
+  "next": "Bolt batch and microbatch comparisons with independent admission. Sarvam frozen TTL/LRU and the matched exact Hindi prompt pair stay open.",
+  "prior_outcome": "The preceding readiness bootstrap failure remains separate from this capacity-only deferral."
+}

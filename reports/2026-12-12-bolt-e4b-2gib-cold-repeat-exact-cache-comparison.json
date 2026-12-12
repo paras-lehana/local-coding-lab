@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-12",
+  "scope": "Two completed Bolt E4B 8K CPU f16 turns at a 2 GiB resident ceiling and zero saved checkpoints. Same native Job.",
+  "same_visible_answer_bytes": true,
+  "arms": {
+    "cold": {
+      "request_sha256": "2b65378135f1aacdd7357aef158d3c61ffe473fab6ca941295c4436674f72b92",
+      "response_sha256": "e1e9365b1538d8998175e25eea4f3f20813e1735084e268f3212aa75fae7d683",
+      "request_render_sha256": "71e10d40e60e5de60b41a87bb0a0825c410af6d56b12c5ea2528e58f1de616bf",
+      "visible_utf8_sha256": "3fd07425b99fb624b9ac7ca6fe030dc92ad6789cc51299c030a2cfeec4716fff",
+      "native_cached_tokens": 0,
+      "native_prefill_seconds": 72.36401,
+      "native_decode_tokens_per_second": 0.7665426575903234,
+      "first_visible_seconds": 72.43700000000536,
+      "whole_request_seconds": 275.9530000000086,
+      "grade": {
+        "strict_json": true,
+        "strict_schema": true,
+        "facts7": 7,
+        "facts_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "source_mappings6": 6,
+        "source_mappings_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true
+        },
+        "middle_refresh": null
+      }
+    },
+    "repeat": {
+      "request_sha256": "ae8120973b851dfd632ca576f5d8c28984d398eee6cb4466e2ac8c4dcb220baa",
+      "response_sha256": "0509eb4ebe9c7004d5244b4889640f62f759a0f87b0edf8154c7a65830fba1c5",
+      "request_render_sha256": "71e10d40e60e5de60b41a87bb0a0825c410af6d56b12c5ea2528e58f1de616bf",
+      "visible_utf8_sha256": "3fd07425b99fb624b9ac7ca6fe030dc92ad6789cc51299c030a2cfeec4716fff",
+      "native_cached_tokens": 3799,
+      "native_prefill_seconds": 1.441191,
+      "native_decode_tokens_per_second": 0.7622380954179517,
+      "first_visible_seconds": 1.5160000000032596,
+      "whole_request_seconds": 206.17199999999139,
+      "grade": {
+        "strict_json": true,
+        "strict_schema": true,
+        "facts7": 7,
+        "facts_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "source_mappings6": 6,
+        "source_mappings_by_key": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true
+        },
+        "middle_refresh": null
+      }
+    }
+  },
+  "repeat_prefill_savings_seconds": 70.92281899999999,
+  "repeat_whole_turn_savings_seconds": 69.78100000001723,
+  "changed_middle": {
+    "native_task": 553,
+    "runtime_forced_full_prefill": true,
+    "log_prefix_sha256": "82d2e0cf5eeda5de929ce66212f534d46d0f620c274811a36d7ab5556a24caa1",
+    "log_prefix_bytes": 146582,
+    "grade_at_observation": null
+  }
+}

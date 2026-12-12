@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-12",
+  "dhir_pair": {
+    "adoption_sha256": "9c8bbf175ed41fa3accc627ed032807dcfb4ffc3b30b8bde9f9a32bb3f1faf66",
+    "index_sha256": "d3cca32c76dec9d6c35c0475b6f03ef4e77bae2b82738f793fea0328dbe2e515",
+    "attempts_preserved": 1585,
+    "attempts_added": 48,
+    "attempts_total": 1633,
+    "configurations_total": 1736,
+    "stock_whole_tasks": "0/12",
+    "no_repack_whole_tasks": "0/12",
+    "new_attempt_status_counts": {
+      "completed": 48
+    }
+  },
+  "gpt_oss_guided": {
+    "status": "native-tool-workflow-in-progress-at-observation",
+    "effort": "low",
+    "startup_ram_last_two_gib": [
+      6.332374572753906,
+      6.4403533935546875
+    ],
+    "initial_tokens": 484,
+    "valid_paths_exposed": 6,
+    "read_file_tool_count": 1,
+    "initial_request_sha256": "c2e8f376f4ad31ee61e51a4bb6c54c126b2f14b08a6f13676ec7d9cc12670d62",
+    "first_followup_request_sha256": "5b0f39ddb03d3c455758cf8b01e0fed801af63fd779c6b607cb68d8b4c1825d3",
+    "first_followup_stream_sha256": "067df8ad9454bbf2e7710b8d674cc6b3d44bd62d1180fcb9e34a7efbf4810cd0",
+    "first_completed_tool_call": "AGENTS.md",
+    "first_tool_response_matches_frozen_source": true,
+    "first_exact_return_consumed_in_a_completed_followup": true,
+    "workflow_outcome_at_observation": null,
+    "citation_or_behavior_grade": null,
+    "later_confirmed_source_returns": {
+      "AGENTS.md": {
+        "follow_up_turn": 1,
+        "request_sha256": "5b0f39ddb03d3c455758cf8b01e0fed801af63fd779c6b607cb68d8b4c1825d3",
+        "response_stream_sha256": "067df8ad9454bbf2e7710b8d674cc6b3d44bd62d1180fcb9e34a7efbf4810cd0"
+      },
+      ".github/copilot-instructions.md": {
+        "follow_up_turn": 2,
+        "request_sha256": "276b984d035eddd8190f564db6e4234be35fa0792702f01b646f099e46e7b203",
+        "response_stream_sha256": "42bd0192250117e59d2ab1011ccefc2ab28e76a86396d233284ebac517fba009"
+      },
+      ".claude/CLAUDE.md": {
+        "follow_up_turn": 3,
+        "request_sha256": "cfbae62d257e0cbc2472aec29e09f845f570dcd6661140b4e2b88c9c48e26d06",
+        "response_stream_sha256": "5429262f2dc6fba97659913f3d66039b8974e35b8324ebc6265f7ce383200e67"
+      },
+      "docs/policies/runtime.md": {
+        "follow_up_turn": 4,
+        "request_sha256": "96c36914071425570f9376a7aa4d09247c578516fece85d135c7ecd679dfdb5f",
+        "response_stream_sha256": "ccae79a54446f9b4cc76e3bd4de54aec1b5093455ce017aa200d573cfd5362cd"
+      },
+      "docs/hosts/studio.md": {
+        "follow_up_turn": 5,
+        "request_sha256": "1a049e36c3030f72612108e73ab22c198fce931c60fad634f68508469c86559e",
+        "response_stream_sha256": "af6200df2a53dbfc0041c8ec834c593d6c1f432430c9ba0403a0ab188c00588d"
+      }
+    },
+    "grading_note": "The path enum reveals the allowlisted names. This measures guided path selection. A terminal final is required for a citation, absence or correctness grade."
+  },
+  "next_native_scope": {
+    "status": "registered-behind-four-row-publication",
+    "plan_sha256": "667a0f0d3894a23c147c2fd43adcdb5af59060e44f7376c304c25c240dd5cfa1",
+    "waiting_receipt_sha256": "01e9877e41edaee710c5c5d6a021cace12a6f8f7e5e7923deaf5e4d6e045d6a4",
+    "prior_bolt_result_sha256": "e1adc8384227a4af4bbf00449ce6cd6696897de6407216c8f86e2b2fe4be78e0",
+    "cold_repeat_edit_and_omission_renders": {
+      "cold": {
+        "tokens": 3800,
+        "sha256": "71e10d40e60e5de60b41a87bb0a0825c410af6d56b12c5ea2528e58f1de616bf"
+      },
+      "repeat": {
+        "tokens": 3800,
+        "sha256": "71e10d40e60e5de60b41a87bb0a0825c410af6d56b12c5ea2528e58f1de616bf"
+      },
+      "middle-edit": {
+        "tokens": 3800,
+        "sha256": "b2ee4a107f566cf2e214641877407e75dacfeca0c70c53c5d75c70bc99a06ed7"
+      },
+      "omitted-history": {
+        "tokens": 55,
+        "sha256": "346ec22f915a58ee0b7dfa60f966db1733d02f93ad2b3f1d7fd3cc410ff0ec4d"
+      }
+    },
+    "protocol": {
+      "gpu_layers": 0,
+      "context_tokens": 8192,
+      "cap_gib": 2.0,
+      "startup_ram_floor_gib": 6.25,
+      "running_ram_floor_gib": 3.0,
+      "checkpoint_count": 0,
+      "visible_generation_cap": 1024,
+      "whole_case_seconds": 1200,
+      "thinking": false
+    },
+    "change_from_incomplete_prior_comparator": "2 GiB resident instead of 2.25 GiB at the same 6.25 GiB startup floor. The cold request payload and native command, including the model alias, match exactly.",
+    "new_native_requests_at_registration": 0
+  }
+}

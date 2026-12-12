@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-12",
+  "scope": "Two same-size cold rounds with matched elapsed decode windows, at a 2 GiB resident ceiling. The checkpoint-bearing round remains live at observation.",
+  "cold_four_receipt_sha256": "1c4c78a2136779a418e3293769269cdf7b3fbf98545f3cfcaab5eb8544cc78ac",
+  "cold_four_log_prefix_sha256": "ea67d1c50e8d72747262375cfdc713794e61f007d492c870c687464b64fd5f0a",
+  "cold_four_prefix_bytes": 115504,
+  "approximate_window_relative_to_request_file_write_seconds": [
+    226.17453360557556,
+    241.70650172233582
+  ],
+  "checkpoint_payload_mib": 80.024,
+  "checkpoint_positions_retained_before_repeat": [
+    {
+      "tokens": 2729,
+      "first": 1961,
+      "last": 2728,
+      "mib": 20.006
+    },
+    {
+      "tokens": 3978,
+      "first": 3210,
+      "last": 3977,
+      "mib": 20.006
+    },
+    {
+      "tokens": 5671,
+      "first": 4903,
+      "last": 5670,
+      "mib": 20.006
+    },
+    {
+      "tokens": 5683,
+      "first": 4915,
+      "last": 5682,
+      "mib": 20.006
+    }
+  ],
+  "matched_process_windows": {
+    "zero": {
+      "samples": 13,
+      "median_private_commit_gib": 0.46303558349609375,
+      "median_working_set_gib": 1.9999008178710938,
+      "median_available_host_ram_gib": 4.391498565673828
+    },
+    "four": {
+      "samples": 13,
+      "median_private_commit_gib": 0.5427436828613281,
+      "median_working_set_gib": 2.0000152587890625,
+      "median_available_host_ram_gib": 4.115020751953125
+    }
+  },
+  "process_private_commit_delta_mib": 81.62109375,
+  "e_logical_read_bytes_during_four_checkpoint_window": 0,
+  "qualification": "Process commitment is an allocation measure. Retained payload size and whole-system available RAM are reported separately. Exact checkpoint restore after a changed rule remains to be observed."
+}

@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12",
+  "registration_sha256": "150fb4dd9d2eca5cf4f1cc2e24dcc605e8590a16c6c86016ebc3ade183954e18",
+  "waiting_receipt_sha256": "b1b8f896f20d1e1d3924281509216deef910d9823b7ed9866ade6ed2650ca095",
+  "preceding_sarvam_waiting_sha256": "090f389f42be086270ca8c323933f37ce95edf19173102df7aa55a6e47983357",
+  "resident_cap_gib": 2.0,
+  "load_ram_floor_gib": 6.25,
+  "stop_ram_floor_gib": 3.0,
+  "cpu_slot_tokens": 8192,
+  "whole_case_limit_seconds": 1200,
+  "per_case_output_limit_tokens": 1024,
+  "checkpoint_minimum_spacing": 1024,
+  "native_command_differences": [
+    {
+      "flag": "--alias",
+      "low": "lab-bolt-e4b-source-turns-long-cp0",
+      "high": "lab-bolt-e4b-source-turns-long-cp4"
+    },
+    {
+      "flag": "--ctx-checkpoints",
+      "low": "0",
+      "high": "4"
+    }
+  ],
+  "frozen_source_renders": {
+    "cold": {
+      "tokens": 5687,
+      "sha256": "7ae0966ab9270825abfe72741dadcc2c30a16a8b88513fdcc46527562216ed16"
+    },
+    "repeat": {
+      "tokens": 5687,
+      "sha256": "7ae0966ab9270825abfe72741dadcc2c30a16a8b88513fdcc46527562216ed16"
+    },
+    "middle-edit": {
+      "tokens": 5687,
+      "sha256": "28a67352666cbfee9a629468c9136b833b374c24c66c2e341e846e1efc652c5a"
+    },
+    "omitted-history": {
+      "tokens": 55,
+      "sha256": "346ec22f915a58ee0b7dfa60f966db1733d02f93ad2b3f1d7fd3cc410ff0ec4d"
+    }
+  },
+  "previous_long_pair_disposition": {
+    "cp0": "capacity-deferred",
+    "cp4": "resource-stopped-before-cold-final"
+  },
+  "inference_requests_at_registration": 0
+}

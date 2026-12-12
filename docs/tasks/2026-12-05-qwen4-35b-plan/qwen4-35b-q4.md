@@ -1,5 +1,7 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**12 December · reserve the next owned idle window for the real Continue retry.** The previous editor trial stopped at admission. The new observer follows Bolt's batch comparisons and preserves the existing model, actual edit and changed-rule steps, two fresh samples, and the **7 GiB** minimum. [Verified serial registration](../../../reports/2026-12-12-qwen4-owned-editor-after-bolt-screen-registration.json)
+
 **12 December · newest Continue entry closed on capacity.** The 7 GiB profile found at most **6.437 GiB** available across **31 samples**. The run deferred before the owned workbench opened. Keep the verified prior save and 6/6 behavior grade. The live same-chat changed-rule response and Copilot remain open. [Exact admission and publication receipts](../../../reports/2026-12-12-qwen4-editor-and-gpt-post-read-admission-closeout.json)
 
 **12 December · table qualification deferred at RAM admission.** After the GPT-OSS read-only trial closed, 21 idle samples peaked at **6.677 GiB** available. The smallest reviewed profile requires **7 GiB**. Zero native table modes ran. The live Continue observer advanced to its own admission window for the saved-edit and changed-rule workflow. [Exact samples and editor handoff](../../../reports/2026-12-12-qwen4-table-deferred-editor-admission-active.json)

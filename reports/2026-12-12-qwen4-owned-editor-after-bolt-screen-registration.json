@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-12",
+  "plan_sha256": "adaf0d0b77d0ebc4d09219ee178f609d0239ae91a3d80add080a9cce04191859",
+  "waiting_sha256": "c37f80f1989c5772612bb2ae13741e9b15424a6a7ce9f480f337001e841e7b33",
+  "previous_editor_plan_sha256": "6bc381054ce7cc49449b9bfba56ac25754b28570899ef209ff68f21f3158280a",
+  "previous_live_admission_deferral_sha256": "971e70a013408654081c680012995e15bc773d6d59be60a9e02869d730e95634",
+  "workflow": "Exact CPU 8K q8_0 two-tool Continue workbench, actual accepted edit and fresh changed rule in the same conversation",
+  "profile_order": [
+    {
+      "working_set_gib": 3.0,
+      "available_ram_gib": 9.0
+    },
+    {
+      "working_set_gib": 2.0,
+      "available_ram_gib": 8.0
+    },
+    {
+      "working_set_gib": 1.25,
+      "available_ram_gib": 7.25
+    },
+    {
+      "working_set_gib": 1.0,
+      "available_ram_gib": 7.0
+    }
+  ],
+  "limits": {
+    "load_min_ram_free_gib": 9.0,
+    "load_min_commit_available_gib": 12.0,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3.0,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "fresh_samples_to_pick": 2,
+  "fresh_native_requests_at_preflight": 0,
+  "existing_editor_window_reused": false
+}

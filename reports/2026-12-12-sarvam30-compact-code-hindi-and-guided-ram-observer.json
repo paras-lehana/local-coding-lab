@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-12",
+  "sarvam30_compact_plan_sha256": "6b5e2b7493d4ce07a3fec14638c27091909445476ee791c535255de46328cafc",
+  "sarvam30_waiting_sha256": "090f389f42be086270ca8c323933f37ce95edf19173102df7aa55a6e47983357",
+  "sarvam30_profile": {
+    "facets": {
+      "cpu_only": true,
+      "context_tokens": 4096,
+      "working_set_cap_gib": 2.0,
+      "reasoning_token_limit": 32,
+      "memory_floors": {
+        "load_min_ram_free_gib": 6.25,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      }
+    },
+    "artifact_sha256": "c67b7b403dcdf27c08bd319125e3c4d09e45cc213d0bf4f2e4900aa2ca55d62b",
+    "transfer_sha256": "7173a925febf3ed9b026b025890f9e7daac078c71cda58e93425192816f13b22",
+    "prior_literal_request_sha256": "5e86a37aa5acaf17e884699b1deaa2b7099fe883359a4ef08713892c81a489e3",
+    "frozen_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "native_args_sha256": "2b3f9334b86f4b3d5656f48936abaee7712318d26b6fde60bb29fd968523439c",
+    "adapter_sha256": "14c6edf731bf98d10ab6c8a1e75e434a7cfa21ae792fa99d5c8c776cffff425b",
+    "cases": {
+      "frozen-ttl-lru": {
+        "payload_sha256": "8269c8f8754b8e7e3ed0c7b4e15e97cf11165104850f557b49b9c2e72915dbc5",
+        "total_token_limit": 3072,
+        "seconds": 1200
+      },
+      "hindi-verbatim-control": {
+        "payload_sha256": "cf5a29e41a8660e2ba0593cde6e3af8a0aee7dce1fc955cad2ef6103138b38f6",
+        "total_token_limit": 192,
+        "seconds": 600
+      },
+      "hindi-verbatim-protected": {
+        "payload_sha256": "c1e6514716e8ecd70dcd5481d531acc2ceb8b1acf054d8e5f8df56f466d5b6ac",
+        "total_token_limit": 192,
+        "seconds": 600
+      }
+    }
+  },
+  "new_sarvam30_inferences_at_registration": 0,
+  "hindi_arms": "Same 192-token total limit, thinking-on and native 32-token reasoning limit. The additional literal-preservation sentence is the only difference within the matched pair.",
+  "frozen_code_scope": "First Sarvam 30B source-only TTL/LRU test at the ordinary 1,200-second deadline. A complete unchanged reply requires separate isolated behavior grading.",
+  "gpt_guided_passive_ram_observer": {
+    "waiting_sha256": "e96e904e8ba009ddad85416c62a7e80fcaf96f44af090abed2084193710c8e93",
+    "native_command_sha256": "968ff3a28ae5ef23e348a5a468e947fd719d04bb38256137175c24358171f749",
+    "status": "bound-to-exact-live-native-process",
+    "page_lists_trimmed": false
+  }
+}

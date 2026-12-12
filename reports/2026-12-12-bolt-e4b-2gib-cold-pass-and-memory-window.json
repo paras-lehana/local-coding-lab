@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-12",
+  "scope": "Native CPU supplied-source cold response. Other turns and whole Job closure are independent.",
+  "same_request_payload": true,
+  "same_native_render_sha256": "71e10d40e60e5de60b41a87bb0a0825c410af6d56b12c5ea2528e58f1de616bf",
+  "prior_2p25_gib_case": {
+    "status": "guard-stopped",
+    "result_sha256": "e1adc8384227a4af4bbf00449ce6cd6696897de6407216c8f86e2b2fe4be78e0",
+    "admission_floor_gib": 6.25,
+    "prior_request_sha256": "353bcb0991780b7a13dc9e3018eecab72ed87221ac880ce7179b19686802b65e"
+  },
+  "new_2_gib_cold": {
+    "request_sha256": "2b65378135f1aacdd7357aef158d3c61ffe473fab6ca941295c4436674f72b92",
+    "response_sha256": "e1e9365b1538d8998175e25eea4f3f20813e1735084e268f3212aa75fae7d683",
+    "case_summary_sha256": "a2d23a3876fd3f492c6fdb947b2178b627f4b66c4aa25cc70ebbd14bd8acd30d",
+    "finish_reason": "stop",
+    "native_input_tokens": 3800,
+    "visible_first_seconds": 72.43700000000536,
+    "wall_seconds": 275.9530000000086,
+    "decode_tokens_per_second": 0.7665426575903234,
+    "frozen_grounding_grade": {
+      "strict_json": true,
+      "strict_schema": true,
+      "facts7": 7,
+      "facts_by_key": {
+        "service": true,
+        "healthPath": true,
+        "region": true,
+        "retryLimit": true,
+        "enabled": true,
+        "archiveTag": true,
+        "apiKey": true
+      },
+      "source_mappings6": 6,
+      "source_mappings_by_key": {
+        "service": true,
+        "healthPath": true,
+        "region": true,
+        "retryLimit": true,
+        "enabled": true,
+        "archiveTag": true
+      },
+      "middle_refresh": null
+    }
+  },
+  "bound_decode_window": {
+    "receipt_sha256": "e2981912c40332dd678ac17efffdfe3427d61bb6db6b41b8b87c8813ce42f078",
+    "samples": 8,
+    "window_start_utc": "2026-12-12T13:15:10.3633163+00:00",
+    "window_end_utc": "2026-12-12T13:15:25.8511748+00:00",
+    "e_volume_logical_read_bytes_per_second": {
+      "minimum": 0.0,
+      "median": 0.0,
+      "maximum": 0.0,
+      "span_counter_increase": 0
+    },
+    "windows_page_reads_per_second": {
+      "minimum": 2.7434842249657065,
+      "median": 11.893870082342177,
+      "maximum": 945.316001792918,
+      "span_counter_increase": 2363
+    },
+    "windows_transition_faults_per_second": {
+      "minimum": 524140.0900900901,
+      "median": 571111.568358482,
+      "maximum": 595705.8554437328,
+      "span_counter_increase": 8750896
+    },
+    "process_faults_per_second": {
+      "minimum": 521522.61236946523,
+      "median": 567676.3104951092,
+      "maximum": 593457.824227055,
+      "span_counter_increase": 8626179
+    },
+    "minimum_system_available_ram_bytes": 4243419136,
+    "median_process_working_set_bytes": 2147395584,
+    "intervention": false
+  },
+  "caveat": "Volume reads are logical E: readings and page reads are host-wide. Process faults include memory-resolved faults. The two attempts have different uncontrolled system memory conditions."
+}
