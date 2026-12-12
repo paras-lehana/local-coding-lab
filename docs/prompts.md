@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · preserve the exact benchmark outcome and continue the plan.** The compact registry accepted the GPT-OSS low deadline row without a final-answer grade. The next same-table Qwen4 qualification waits in the live serial queue for clean closure and fresh admission. [Verified records and registered experiment](../reports/2026-12-12-gpt-oss-low-row-and-qwen4-table-idle-queue.json)
+
 **12 December · continue the complete-checklist campaign.** Verified the closed low-effort GPT-OSS trial with six exact reads and no final at the deadline. Confirmed clean closure and native dispatch of the same initial request at medium. The next matched low comparison advertises a single file reader. [Recorded outcome and next native arm](../reports/2026-12-12-gpt-oss20b-low-six-files-deadline-and-medium-live.json)
 
 **12 December · advance the active GPT-OSS and Dhir sequence.** Verified the actual tool calls and delivered sources on completed GPT-OSS turns. Queued a matched one-tool trial behind stock-source grading and the matrix publisher. The publication worker verifies exact public counterparts before any idle disk reclamation. [Active observations and planned controls](../reports/2026-12-12-gpt-oss-read-file-only-and-dhir-idle-publication-registered.json)

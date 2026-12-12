@@ -6,6 +6,8 @@ All eleven articles are summarized below and in the [article ledger](../../../ar
 
 **Current serial queue.** GPT-OSS 20B MXFP4 low verified all six exact file reads, then reached the **1,200 s** deadline with no visible answer. Three unsuccessful searches occupied **482.94 s** of the workflow. Medium began the same 489-token request on the same CPU memory profile. High follows. Stock Dhir's twelve unchanged outputs then await isolated grading and verified matrix publication. The queued low one-tool replay can show whether reducing the catalog changes final-answer delivery. [Closed low and native medium dispatch](../../../reports/2026-12-12-gpt-oss20b-low-six-files-deadline-and-medium-live.json) · [Controlled replay and publication queue](../../../reports/2026-12-12-gpt-oss-read-file-only-and-dhir-idle-publication-registered.json)
 
+**Qwen4 precision path.** The next native Qwen4 table qualification waits after the one-tool replay. The ordinary, explicit same-table and missing-table runs retain the original caps and two-sample admission. The earliest admitted profile needs **7.0 GiB** available. Verify loader behavior here before acquiring a higher-precision trunk. The live changed-rule test remains separate and open. [Pinned queue](../../../reports/2026-12-12-gpt-oss-low-row-and-qwen4-table-idle-queue.json)
+
 ### Decisions for this workstation
 
 | Priority or metric | Leading measured configuration | Caveat |

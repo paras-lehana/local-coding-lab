@@ -1,0 +1,74 @@
+{
+  "schema": "local-coding-lab-gpt-oss-low-matrix-preflight-and-qwen4-table-queue-v1",
+  "observed_at": "2026-12-12T17:05:37+05:30",
+  "gpt_oss_low_matrix_row": {
+    "canonical_index_unchanged_sha256": "aee4de0acc042f866ff10ac09dc7e85c3802405494f205ea65dbb9f5ae09e9a5",
+    "checked_compact_registry_version": 152,
+    "compact_registry_sha256": "2c203b5e4fe3c900d0eea18cef1d9eb094a3947c3083db0559ba685db264627f",
+    "row_id": "gpt-oss-20b-mxfp4.cpu4k-f16-ws2-harmony-low-eager3-six-files.r1",
+    "row_sha256": "d8b458be8541f7825c069975a368cb5a61f0fca58224f9c0e3977f4574b42201",
+    "status": "deadline",
+    "verified_exact_file_returns": 6,
+    "graded_final": false,
+    "cpu_f16_kv_arena_mib": 102
+  },
+  "qwen4_table_queue": {
+    "plan_sha256": "1f5410def5157a1bb6a4f760f3ad3bf803d51149adf5b7138396e2aa510dd1f1",
+    "registered_running_observer_sha256": "61b560c3cef33f17ce50e4782aa909fdb759f24525c24fd154677ef52a13e0bd",
+    "gpt_oss_read_file_only_predecessor_sha256": "3dffed90326e674c62d7e84b3e4dd3c39257734bf0fd0f7805ee105ec27bc04b",
+    "previous_admission": {
+      "samples": 21,
+      "peak_available_ram_gib": 6.62762
+    },
+    "ready_threshold_gib": 7.0,
+    "parallel_inference": false,
+    "native_requests_at_observation": 0,
+    "same_existing_q4_shards": true,
+    "expected_modes": [
+      "ordinary",
+      "self-table",
+      "missing-table"
+    ],
+    "profiles": [
+      {
+        "resident_cap_gib": 4.0,
+        "load_ram_gib": 10.0
+      },
+      {
+        "resident_cap_gib": 3.5,
+        "load_ram_gib": 9.5
+      },
+      {
+        "resident_cap_gib": 3.0,
+        "load_ram_gib": 9.0
+      },
+      {
+        "resident_cap_gib": 2.0,
+        "load_ram_gib": 8.0
+      },
+      {
+        "resident_cap_gib": 1.25,
+        "load_ram_gib": 7.25
+      },
+      {
+        "resident_cap_gib": 1.0,
+        "load_ram_gib": 7.0
+      }
+    ],
+    "admission_and_stop": {
+      "load_min_ram_free_gib": 7.0,
+      "load_min_commit_available_gib": 12.0,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3.0,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "pending": [
+      "ordinary READY controls",
+      "explicit same-table READY controls and match",
+      "missing-table rejection before listen",
+      "test a standalone table with an alternate published trunk as a separate qualification"
+    ]
+  }
+}
