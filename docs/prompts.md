@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December.** Verified all three terminal SQLite streams, the efficient deadline, clean slot release and the first changed-rule request. Confirmed the updated exact tool return was supplied without the stale value. Autonomous file reads and the supplied-return trials retain their own outcomes. [Verified results](../reports/2026-12-12-bolt74-sql-effort-closed-and-supplied-rule-start.json)
+
 **12 December.** Verified the efficient arm reused the same request fields outside the effort flags, and checked its telemetry against the frozen off/on windows. Validated the two synthetic PNG identities, base64 round trips, projector pin, text-only runtime receipt and current disk bytes. [Vision preflight](../reports/2026-12-12-bolt74-vision-packet-and-projector-storage-preflight.json)
 
 **12 December.** Captured the unmodified file-probe worker's first request locally. Rendered its exact frozen input across effort modes and repeated with one numbered root-file return. The two-turn mock accepted the exact return and stopped the altered one before a second completion request. Actual six-file discovery remains queued. [Render evidence](../reports/2026-12-12-bolt74-six-file-autonomous-effort-render-preflight.json)

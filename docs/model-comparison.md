@@ -1,5 +1,7 @@
 # Current model comparison
 
+**12 December.** All three Bolt 74B SQLite arms have terminal dispositions. Thinking off delivered the query in **502.66 s**. Thinking on and efficient both reached **1,200 s** without visible SQL. Efficient streamed **2,231 reasoning characters** and reached a native decode counter of **494**. Both deadlines remain unscored, and the off answer awaits the isolated frozen suite. The same server cleared the slot and started the first supplied changed-rule case with **353 prompt tokens**. [Three effort outcomes](../reports/2026-12-12-bolt74-sql-effort-closed-and-supplied-rule-start.json)
+
 **12 December.** Bolt 74B's thinking-on SQLite arm hit the **1,200 s** deadline with **2,018 streamed reasoning characters** and no visible SQL. The native log reached a **498-token** decode counter, then recorded cancellation and slot release. The same process started efficient mode with **129 input tokens**, versus **122** in the thinking-off and thinking-on arms. The timed-out result remains unscored. [Terminal stream and handoff](../reports/2026-12-12-bolt74-sql-thinking-on-deadline-and-efficient-handoff.json)
 
 **12 December.** Bolt 74B's thinking-off SQLite case delivered one bare query in **502.66 s**. The unchanged source nests a window call and compares with only the previous interval's end. The nested-overlap counterexample and terminal stream are verified. The isolated score is pending, and the thinking-on arm is now active. [First SQL source review](../reports/2026-12-12-bolt74-frozen-sql-off-first-source-review.json)

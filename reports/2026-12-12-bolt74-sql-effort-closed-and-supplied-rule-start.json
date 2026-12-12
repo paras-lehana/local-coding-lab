@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "date": "2026-12-12",
+  "profile": "Bolt 74B, 4K CPU f16, one slot, 2.5 GiB process working-set ceiling",
+  "case_deadline_seconds": 1200,
+  "efficient_request_file_to_terminal_file_seconds": 1200.0126106739044,
+  "sql_cases": {
+    "frozen-sql-islands-off": {
+      "status": "complete",
+      "request_sha256": "46ed5a6f8e312ec5435d14dfb0ce0070abf023dc4654615b2a5250f8b742226b",
+      "case_sha256": "30eb285199d4051f0ddb709d709a1805f3da102dc493e6c52423bdcead6f53fc",
+      "rendered_tokens": 122,
+      "wire_seconds": 502.6570000000065,
+      "stream": {
+        "full_file_sha256": "b3bc5dab2cf90cbb3e726e2c6d0b6581fdd466e1a35750daec400b8ab46d0c85",
+        "event_rows": 178,
+        "finish_markers": [
+          "stop"
+        ],
+        "first_event_seconds": 69.90700000000652,
+        "first_visible_seconds": 69.90700000000652,
+        "last_event_seconds": 502.6570000000065,
+        "visible_character_count": 653,
+        "reasoning_character_count": 0,
+        "visible_sha256": "0721539eda6676b2546f6607357a4394ab246796fe1ffd0d46c51669e63b2728",
+        "complete_last_line": true
+      },
+      "executed_sql_score": null
+    },
+    "frozen-sql-islands-on": {
+      "status": "incomplete",
+      "request_sha256": "1c8d05ec07ffbb6e89d7f621c16ec5f93e148524f1651ef69ea87732e81f5034",
+      "case_sha256": "814366a08dbd9d8fe75189ae1a82b6a032d9103854d7ba2cc6cf97e7f34d18ba",
+      "rendered_tokens": 122,
+      "wire_seconds": null,
+      "stream": {
+        "full_file_sha256": "245728f8779b604dc0c6d688b29af04a2aff03198acab1ef1133dcae058db487",
+        "event_rows": 490,
+        "finish_markers": [],
+        "first_event_seconds": 71.53100000001723,
+        "first_visible_seconds": null,
+        "last_event_seconds": 1197.4060000000172,
+        "visible_character_count": 0,
+        "reasoning_character_count": 2018,
+        "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete_last_line": true
+      },
+      "executed_sql_score": null
+    },
+    "frozen-sql-islands-efficient": {
+      "status": "incomplete",
+      "request_sha256": "89a4edac36196a174da0be82de0c473c7bec84eff8b8b9c72c3111a8b3ac3ffb",
+      "case_sha256": "e4f57700f1f6271c2fc2e748f6813f15e5138c56e097514e5523447d18b6929b",
+      "rendered_tokens": 129,
+      "wire_seconds": null,
+      "stream": {
+        "full_file_sha256": "3958b420b2d61643d6125a8985b9172311d2238f3e9c3bb0af3912513b793f1f",
+        "event_rows": 493,
+        "finish_markers": [],
+        "first_event_seconds": 80.18799999999464,
+        "first_visible_seconds": null,
+        "last_event_seconds": 1195.4220000000205,
+        "visible_character_count": 0,
+        "reasoning_character_count": 2231,
+        "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete_last_line": true
+      },
+      "executed_sql_score": null
+    }
+  },
+  "efficient_last_logged_decode_counter": 494,
+  "efficient_last_logged_decode_tps": 0.44,
+  "native_release_proof": {
+    "cancel": "48.36.584.882 W srv          stop: cancel task, id_task = 690",
+    "release": "48.38.981.185 I slot      release: id  0 | task 690 | stop processing: n_tokens = 623, truncated = 0",
+    "idle_seen": true,
+    "next_prompt": "48.39.569.949 I slot   operator(): id  0 | task 1197 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 353",
+    "normalized_log_prefix_sha256": "2d8ef98507f058cbc81594dfbfc3bb03e773773a8ec976616c18b6958e888967"
+  },
+  "next_supplied_rule": {
+    "status_at_seal": "native-prefill-started",
+    "request_sha256": "01b33bb1c2c7dd2e319c3ecc77c85583eb2e1b30b1131195bc52368598980e5f",
+    "prompt_tokens": 353,
+    "render_sha256": "edea22903ef230846b340b03ade6828269bec438b06ff73c4a5fe7317a27268b",
+    "exact_updated_tool_return_sha256": "7885115675bfc66151063d35c3207d36e5ac0a59de71f9a72efa6f73c4061dd1",
+    "supplied_return": true,
+    "old_rule_absent_in_return": true,
+    "answer_grade": null
+  }
+}
