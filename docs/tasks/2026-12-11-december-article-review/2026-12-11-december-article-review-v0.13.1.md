@@ -24,14 +24,15 @@ reports**. **Zero expanded checklists are complete.**
 
 ### Additions to the experiment order
 
-**13 December · readiness and compact lane.** The leading Qwen4, Qwen3,
-LFM3 and worker-pool observer still owns the first admission window. The
-latest sample has 2.38 GiB available RAM, including reclaimable pages. The
-existing Qwen3.5-0.8B Q6/Q8 context observers follow it. A new observer is
-registered for the twelve matched coding tasks per quant after that handoff.
-It needs 6 GiB RAM and 12 GiB available commit. There are no new native
-responses or grades from these queued scopes yet.
-[Matched coding queue](../../../reports/2026-12-13-qwen35-0p8b-matched-frozen-coding-queue.md)
+**13 December 05:15 IST · handoff to the compact lane.** The leading
+Qwen4, Qwen3, LFM3 and worker-pool observer closed with zero launches.
+Available RAM peaked at 3.2842 GiB. All four remain open. Qwen3.5-0.8B
+Q6 verified the closeout and started sampling for admission. Q8 follows,
+then the twelve matched coding tasks per quant. Those scopes need 6 GiB
+RAM and 12 GiB available commit. E: gained about 249 MiB after reversible
+compression of exact published pages. Native results remain open.
+[Verified handoff and disk recovery](../../../reports/2026-12-13-published-table-page-allocation-recovery.md)
+· [Matched coding queue](../../../reports/2026-12-13-qwen35-0p8b-matched-frozen-coding-queue.md)
 
 The compact Qwen file comparison follows the coding observer. Four frozen
 arms compare Q6 and Q8 with the original path list and with just the root

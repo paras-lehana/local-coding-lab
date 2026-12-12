@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · preserve room for native results.** The owner wants
+safe resource recovery while continuing the complete model checklist.
+Verified six live observers. Used reversible NTFS compression on
+768 exact published report pages to recover about 249 MiB on E:.
+Each page retained its checked-in bytes and path. Native admission
+still depends on available RAM.
+[Storage receipt](../reports/2026-12-13-published-table-page-allocation-recovery.md)
+
 **13 December · close the compact Qwen vision dependency.** The owner
 wants safe resource recovery and continued work through all checklist
 areas. The idle Ollama server had zero resident models. Reclaimed only a

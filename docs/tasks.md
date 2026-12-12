@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · widen disk headroom for the live queue.** Compressed
+768 published table pages in place after matching their committed Git
+blobs. Rechecked exact bytes and file identity. E: gained about 249 MiB
+and now sits about 255 MiB above the queued coding disk threshold.
+The lead RAM window closed after 900 samples, with zero launches. The
+compact Qwen Q6 observer verified the closure and took the next window.
+[Measured allocation and verified handoff](../reports/2026-12-13-published-table-page-allocation-recovery.md)
+
 **13 December · reclaim storage and install the compact Qwen projector.**
 Recovered 133,312,512 bytes from a timed-range sample and reinstallable
 wheel caches. Resumed the 204,987,232-byte transfer after an 8 MiB partial
