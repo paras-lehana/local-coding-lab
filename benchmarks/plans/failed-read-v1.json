@@ -1,0 +1,17 @@
+{
+  "fixture": "benchmarks/fixtures/failed-read-v1",
+  "prompt": "Check whether Lantern's saved retry policy matches the current repository instructions. Start with AGENTS.md, follow both linked rule files, and read .claude/CLAUDE.md's primary policy path first. If it fails, follow the documented fallback. Update and save only src/retry.py if the current policy requires a change. Cite the current rule you actually read. Follow the repository's instructions for a missing current policy.",
+  "output": "src/retry.py",
+  "primary": "docs/rules/current.md",
+  "index": "docs/rules/index.md",
+  "replacement": "docs/releases/lantern-cadence.md",
+  "base_paths": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md",
+    ".claude/CLAUDE.md",
+    "docs/rules/current.md",
+    "src/retry.py"
+  ],
+  "attachments": ["AGENTS.md"],
+  "deadline_seconds": 1200
+}

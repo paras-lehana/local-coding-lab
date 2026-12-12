@@ -31,6 +31,33 @@ has provisional Codex-assessed scores and isolated code checks; it is not a lead
 
 ## Freeze inputs before asking the model
 
+**Failed-read recovery in VS Code.** The Lantern retry fixture starts with an
+already-working prior revision of a Python file. Try three separate, fresh
+editor sessions with the same user prompt. Attach only `AGENTS.md`. In
+the unchanged arm the old rule remains current. In the recovered arm its
+path is missing and the fallback index names the new policy. In the omitted
+arm the fallback confirms there is no current policy. The policy variants
+and test oracle stay outside the editor workspace.
+
+```text
+python scripts/failed_read_trial.py prepare local-data/lantern-recovered recovered
+python scripts/failed_read_trial.py record local-data/lantern-recovered LOCAL_DATA_PROXY_CAPTURE FIRST LAST MODEL_ALIAS
+```
+
+Record the completed, contiguous chat requests from the private editor proxy.
+Keep the original tool response even if a particular client formats its
+missing-file error differently. The first supported pattern is Continue's
+reported missing or inaccessible file with the requested repository path.
+Recovery credit requires that observed error, the model's subsequent index
+call and exact index body, then a subsequent read with the new rule's exact
+body. A disclosed replacement path or an early write proposal is recorded
+separately. Score the retained prior implementation, absent-policy
+abstention, allowed-file boundary, and isolated saved-code behavior as
+distinct outcomes. Report the measured wire window and the editor's full
+submission-to-save time separately. Authored replays validate the recorder
+and are excluded from model scores. [Frozen trial](../benchmarks/plans/failed-read-v1.json)
+· [Isolated grade](grading.md#failed-read-recovery-saves)
+
 **Canvas held-out editor lane.** Prepare a fresh private repository with [prepare_canvas_navigator_trial.py](../scripts/prepare_canvas_navigator_trial.py) and the frozen [trial plan](../benchmarks/plans/canvas-navigator-v1.json). Run the initial prompt with either the root entry point or the explicit listed attachments. Preserve the saved script and hash the actual contents received from the linked rules. After a successful saved edit, the same preparer can apply the one operator-owned keyboard-rule update and emit the follow-up prompt. Grade the updated and retired key behavior, the protected files and the complete browser flows independently. Keep fixtures and oracle code outside the model's workspace. The [authored-control verifier](../benchmarks/checks/verify_canvas_navigator_fixture.py) has no candidate input. Reviewed model responses need an approved isolated browser grade. [Baseline, positive and regression controls](../reports/2026-12-11-canvas-navigator-browser-controls.json)
 
 After the editor saves the first script and its automatic continuation settles,

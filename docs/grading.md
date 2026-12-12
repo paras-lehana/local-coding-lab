@@ -104,6 +104,26 @@ This correction was made during the 15 October campaign: original results are
 retained, unchanged candidates were rerun, and the report identifies affected
 scores. The positive control includes leading line/block comments.
 
+## Failed-read recovery saves
+
+Review the exact `retry.saved.py` produced by the private editor trial.
+For a completed recovered arm, stage that file unchanged by supplying its
+reviewed SHA-256. The source hash must also match the wire evidence. Use
+the existing Linux isolation runner with the prepared directory.
+
+```text
+python scripts/failed_read_trial.py stage-grade local-data/lantern-recovered REVIEWED_SHA256
+python3 scripts/run_isolated.py --directory local-data/lantern-recovered/grading --output local-data/lantern-recovered/grade.json
+```
+
+The five independent behavior groups check changed progression, saturation
+for large attempts, negative values, invalid argument types and exact result
+type. The omitted and unchanged arms use starting-versus-saved bytes for
+their no-edit checks. File recovery, scope changes and early tool proposals
+are recorded separately from code behavior. The staged empty model-test
+file means the prompt requested no generated tests. Model-authored saves
+still require isolated execution before a behavior score is assigned.
+
 ## Canvas editor saves
 
 Review the exact sealed JavaScript and run

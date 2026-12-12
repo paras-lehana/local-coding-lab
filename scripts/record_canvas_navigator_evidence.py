@@ -39,13 +39,13 @@ def read_file_path(function):
     return next(iter(paths)) if len(paths) == 1 else None
 
 
-def completed_response(body):
-    """Extract actual server tool identities, never model-written citation claims."""
+def completed_message(body):
+    """Decode the visible final and tool calls from the exact response body."""
     if body.lstrip().startswith(b"{"):
         choice, = json.loads(body)["choices"]
         message = choice["message"]
-        reads = {tool["id"]: read_file_path(tool["function"]) for tool in message.get("tool_calls") or []}
-        return choice["finish_reason"], bool("".join(text_parts(message)).strip()), reads
+        return (choice["finish_reason"], "".join(text_parts(message)),
+                message.get("tool_calls") or [])
 
     finish = None
     content = []
@@ -63,22 +63,30 @@ def completed_response(body):
             if delta.get("content"):
                 content.append(delta["content"])
             for item in delta.get("tool_calls") or []:
-                call = calls.setdefault(item["index"], {"id": None, "name": "", "arguments": ""})
+                call = calls.setdefault(item["index"], {
+                    "id": None, "function": {"name": "", "arguments": ""},
+                })
                 if item.get("id"):
                     if call["id"] not in (None, item["id"]):
                         raise ValueError("Conflicting response tool IDs")
                     call["id"] = item["id"]
                 for key, text in (item.get("function") or {}).items():
                     if key in ("name", "arguments") and text:
-                        call[key] += text
+                        call["function"][key] += text
     if finish is None:
         raise ValueError("The streamed response has no finish reason")
-    return finish, bool("".join(content).strip()), {
-        call["id"]: read_file_path(call) for call in calls.values() if call["id"]
+    return finish, "".join(content), [call for call in calls.values() if call["id"]]
+
+
+def completed_response(body):
+    """Reduce a verified server response to the existing Canvas evidence fields."""
+    finish, text, calls = completed_message(body)
+    return finish, bool(text.strip()), {
+        call["id"]: read_file_path(call["function"]) for call in calls
     }
 
 
-def match_deliveries(messages, prompt, expected, server_reads):
+def match_deliveries(messages, prompt, expected, server_reads, read_returns=None):
     user_index = next((idx for idx in range(len(messages) - 1, -1, -1)
                        if messages[idx]["role"] == "user"), None)
     if user_index is None:
@@ -103,7 +111,10 @@ def match_deliveries(messages, prompt, expected, server_reads):
                 if path and server_reads.get(identifier) == path:
                     in_history[identifier] = path
         if message["role"] == "tool":
-            path = in_history.get(message.get("tool_call_id"))
+            identifier = message.get("tool_call_id")
+            path = in_history.get(identifier)
+            if path is not None and read_returns is not None:
+                read_returns.append((identifier, path, tuple(text_parts(message))))
             if path not in expected:
                 continue
             for part in text_parts(message):
@@ -119,7 +130,7 @@ def match_deliveries(messages, prompt, expected, server_reads):
     return attachments, reads
 
 
-def verify_wire(wire, first, last, alias, prompt, expected):
+def verify_wire(wire, first, last, alias, prompt, expected, *, trace=None):
     union_attachments = set()
     union_reads = set()
     server_reads = {}
@@ -138,8 +149,12 @@ def verify_wire(wire, first, last, alias, prompt, expected):
         call = json.loads(request)
         if call["model"] != alias or not isinstance(call["messages"], list):
             raise ValueError(f"Capture {num} does not match the trial model")
-        attachments, reads = match_deliveries(call["messages"], prompt, expected, server_reads)
-        finish, visible_text, calls = completed_response(response)
+        returns = [] if trace is not None else None
+        attachments, reads = match_deliveries(call["messages"], prompt, expected, server_reads, returns)
+        finish, text, tools = completed_message(response)
+        calls = {tool["id"]: read_file_path(tool["function"]) for tool in tools}
+        if trace is not None:
+            trace(num, call["messages"], returns, reads, text, tools)
         for identifier, path in calls.items():
             if path is None:
                 continue
@@ -155,7 +170,7 @@ def verify_wire(wire, first, last, alias, prompt, expected):
             "started_utc": receipt["started_utc"],
             "finished_utc": receipt["finished_utc"],
             "finish_reason": finish,
-            "visible_text_present": visible_text,
+            "visible_text_present": bool(text.strip()),
             "exact_attachment_paths": sorted(attachments),
             "verified_model_read_paths": sorted(reads),
         })

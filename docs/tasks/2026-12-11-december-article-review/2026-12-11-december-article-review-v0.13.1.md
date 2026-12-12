@@ -84,6 +84,15 @@ pins**. **Zero expanded checklists are complete.** These are separate counts.
 
 ### What changed in the live queue
 
+The failed-read recovery benchmark is frozen and its three private VS Code
+workspaces are prepared. Authored wire controls exercise the actual receipt
+reader, source order, save staging, omission and unchanged arms. A guessed
+path, early write and mismatched tool ID do not earn recovery credit. The
+positive code passes five independent behavior groups. The prior policy
+fails the two changed-behavior groups and preserves the input contract.
+Live Continue, the equivalent Copilot failure receipt, and isolated
+model-output grading remain open. [Experiment and commands](../../methodology.md#freeze-inputs-before-asking-the-model)
+
 Two admission windows expired without running the requested candidate work.
 The same-profile Qwen3 Q4 observer peaked at **5.73 GiB** available, below
 its **6.0 GiB** floor. The isolated worker-pool grade observer peaked at
