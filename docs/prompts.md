@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December.** Verified all four anchor requests against the completed or timed-out 2.5 GiB receipts. Reused the pinned native launch and load margin, checked the stored render controls and rejected an oversized synthetic token count. [Matched residency plan](../reports/2026-12-12-bolt74-ws3p5-identical-prompt-followup-plan.json)
+
 **12 December.** Matched the unchanged changed-rule reply against the terminal stream and exact supplied file return. Recorded correct numeric value and failed full-rule fidelity as separate outcomes. Verified the matched thinking-on handoff. [Changed-rule evidence](../reports/2026-12-12-bolt74-supplied-changed-rule-off-complete-and-on-handoff.json)
 
 **12 December.** Verified all three terminal SQLite streams, the efficient deadline, clean slot release and the first changed-rule request. Confirmed the updated exact tool return was supplied without the stale value. Autonomous file reads and the supplied-return trials retain their own outcomes. [Verified results](../reports/2026-12-12-bolt74-sql-effort-closed-and-supplied-rule-start.json)
