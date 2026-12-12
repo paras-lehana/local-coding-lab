@@ -11,13 +11,14 @@
 
 ## Current checkpoint and resume order
 
-The canonical ledger records **1,681 attempts across 1,784 configurations**.
+The canonical ledger records **1,689 attempts across 1,792 configurations**.
 All **58/58** distinct roster checkpoints have returned a native reply.
-**0/58** have completed their expanded checklists. The latest seven rows add
+**0/58** have completed their expanded checklists. The previous seven-row update added
 four Q6 idle-history controls, two Qwen3 finals and one tool-markup partial.
-The partial has no final-answer grade. Qwen4's verified Continue save remains
+The partial has no final-answer grade. Eight later rows record the matched and quoted LFM3 histories.
+Qwen4's verified Continue save remains
 in the ledger.
-[Ledger snapshot](../../../reports/2026-12-13-compact-native-canonical-adoption.json) ·
+[Ledger snapshot](../../../reports/2026-12-13-lfm3-matched-idle-canonical-adoption.json) ·
 [Full experiment matrix](../../experiment-matrix.md)
 
 | Order | Done | Next test and decision |
