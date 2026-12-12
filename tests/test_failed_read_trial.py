@@ -7,8 +7,8 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from failed_read_trial import LOCAL, RecoveryTrace, frozen, prepare, record, stage
-from prepare_canvas_navigator_trial import digest
+from failed_read_trial import RecoveryTrace, frozen, prepare, record, stage
+from prepare_canvas_navigator_trial import ROOT, digest
 from record_canvas_navigator_evidence import completed_message, completed_response
 
 AUTHORED = b"""def retry_delay_ms(attempt):
@@ -69,7 +69,7 @@ class Replay:
 class FailedReadTrialTests(unittest.TestCase):
     def setUp(self) -> None:
         """Use disposable Git workspaces and frozen public test data."""
-        self.container = self.enterContext(tempfile.TemporaryDirectory(dir=LOCAL))
+        self.container = self.enterContext(tempfile.TemporaryDirectory(dir=ROOT))
         self.home = Path(self.container)
         self.plan, _, self.files = frozen()
 
