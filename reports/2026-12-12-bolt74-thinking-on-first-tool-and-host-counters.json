@@ -1,0 +1,50 @@
+{
+  "captured_at": "2026-12-12T10:13:54+05:30",
+  "scope": "Matched cold opening requests in two 8K CPU f16 arms. Same owned server, single slot and 2.5 GiB working-set cap.",
+  "identical_wire_except_effort": true,
+  "prompt_tokens": 630,
+  "cached_tokens": 0,
+  "first_tool_comparison": {
+    "off": {
+      "first_event_seconds": 364.7970000000205,
+      "prefill_seconds": 364.616545,
+      "native_decode_tokens": 27,
+      "native_decode_seconds": 61.934313,
+      "visible_final_characters": 0,
+      "streamed_reasoning_characters": 0,
+      "tool_turn_seconds": 426.7190000000119,
+      "stream_sha256": "b65e166e93e04c0438168776b6e095a7a6d2b831efcc005dd91a5c8b27cc97bd",
+      "first_exact_source_return": "AGENTS.md"
+    },
+    "on": {
+      "first_event_seconds": 389.9219999999914,
+      "prefill_seconds": 389.719339,
+      "native_decode_tokens": 39,
+      "native_decode_seconds": 88.63015,
+      "visible_final_characters": 0,
+      "streamed_reasoning_characters": 48,
+      "tool_turn_seconds": 478.5469999999914,
+      "stream_sha256": "36458a05762e0499400e15e4dc8eb4cce11fa4f023e3e18ef0c62598662c59cd",
+      "first_exact_source_return": "AGENTS.md"
+    }
+  },
+  "thinking_on_added_seconds": 51.82799999997951,
+  "thinking_on_second_turn_host_window": {
+    "samples": 7,
+    "collect_started_at": "2026-12-12T10:13:00.8222823+05:30",
+    "collect_ended_at": "2026-12-12T10:13:16.8958027+05:30",
+    "stream_emitted_bytes_during_capture": false,
+    "median_logical_e_read_mib_per_second": 453.8155666954715,
+    "median_system_page_read_operations_per_second": 10751.388361227593,
+    "median_owned_process_faults_per_second": 124865,
+    "median_owned_process_working_set_gib": 2.4998550415039062,
+    "median_owned_process_private_commit_gib": 0.5406112670898438,
+    "source_sha256": "b6c72059acdbf1a1335ebbd175e7299537ddb9b3f0762041fbb74ec92c6798fd",
+    "interpretation": "Host-wide counters have no exclusive process attribution. Process faults include soft faults. This window has no visible or reasoning stream and does not identify native prefill completion."
+  },
+  "final_instruction_grade_at_capture": null,
+  "source_evidence": [
+    "reports/2026-12-12-bolt74-six-files-thinking-off-deadline.json",
+    "reports/2026-12-12-bolt74-file-delivery-sequence-registered.json"
+  ]
+}
