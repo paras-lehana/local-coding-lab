@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · reclaim storage and install the compact Qwen projector.**
+Recovered 133,312,512 bytes from a timed-range sample and reinstallable
+wheel caches. Resumed the 204,987,232-byte transfer after an 8 MiB partial
+and verified the full publisher hash. Registered Q6 and Q8 for the exact
+diagnostics screenshot and omission control behind file discovery. Native
+image handling stays open. [Acquisition and live registration](../reports/2026-12-13-qwen35-0p8b-vision-projector-and-queue.md)
+
 **13 December · recover native file-route evidence.** Added the offline
 route reviewer and checked seven archived responses. Four followed the
 root-router-policy order, with two visible finals and two timeouts. All

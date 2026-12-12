@@ -39,6 +39,12 @@ path. Offline rendered bytes match across quantizations. The loopback
 controls carried six exact file returns through each arm. Native grounding
 still needs admitted inference. [File-discovery queue](../../../reports/2026-12-13-qwen35-0p8b-matched-file-discovery-queue.md)
 
+The compact Qwen vision observer follows the file probes. The verified F16
+projector fits after reclaiming one expired download sample and four exact
+package-cache bodies. The same diagnostic screenshot and omission control
+are bound for Q6 and Q8. Native admission requires 6.5 GiB RAM.
+[Projector and screenshot queue](../../../reports/2026-12-13-qwen35-0p8b-vision-projector-and-queue.md)
+
 1. **Qwen4 stays first for the owner's actual workflow.** Use the saved edit
    as the baseline. Finish the changed-rule save before Copilot and the
    Canvas task. In the same slot, hold source, output allowance and deadline

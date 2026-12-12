@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · close the compact Qwen vision dependency.** The owner
+wants safe resource recovery and continued work through all checklist
+areas. The idle Ollama server had zero resident models. Reclaimed only a
+disposable transfer sample and verified wheel caches. Installed the exact
+F16 projector and registered four matched screenshot and omission
+requests. Apps stayed open, and native vision results remain pending.
+[Scope and evidence](../reports/2026-12-13-qwen35-0p8b-vision-projector-and-queue.md)
+
 **13 December · continue file-use grading from archived streams.** The
 owner wants verifiable file and instruction results for the active
 campaign. Added a route check that binds each claimed return to a previous
