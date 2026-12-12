@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December ? measure the Bolt queue's scoped memory trim.** Used the previously calibrated Windows trim on seven exact sleeping observers. Measured before, immediately after, after settling and again **86 s** later. Verified the same downloader and queue owners throughout. No user applications were closed. [Private-receipt digest and public counters](../reports/2026-12-12-bolt74-live-transfer-idle-waiter-ram.json)
+
 **12 December ? prepare Bolt's coding and file-rule comparisons during transfer.** Reused the pinned local template renderer. Supplied the explicit empty-tool fields required by the renderer in the SQLite request. Verified all six renders, including the unchanged SQLite content and newly supplied rule. Rejected a missing efficient marker and a stale tool return in offline checks. Dry-ran the first native command and verified that an unverified transfer cannot reach review. [Exact preflight](../reports/2026-12-12-bolt74-frozen-coding-and-rule-render-preflight.json)
 
 **12 December ? extend Qwen4's real occupied-context ladder.** Verified the previous 16K Job closure and CPU command, reopened the frozen 32K packet, and re-tokenized all four requests with the verified vocabulary-only runtime. The runner rejected an altered render, an altered token count and a substituted token at the same count in offline checks. Registered the native test behind GPT-OSS high/512. [32K registration](../reports/2026-12-12-qwen4-q4-cpu32k-actual-source-replay-preflight.json)

@@ -1,0 +1,424 @@
+{
+  "date": "2026-12-12",
+  "scope": "Single working-set trim of verified sleeping Python queue observers during Bolt transfer",
+  "calibration_sha256": "a28b3db5e5a77f8bd1c557199f5f6d224ba8ec4708efb89ca0eda86cf356cfb0",
+  "medians": {
+    "before": {
+      "available_bytes": 6858905600,
+      "sum_waiter_resident_bytes": 374317056,
+      "sum_waiter_private_commit_bytes": 296787968
+    },
+    "immediate": {
+      "available_bytes": 6905155584,
+      "sum_waiter_resident_bytes": 0,
+      "sum_waiter_private_commit_bytes": 296787968
+    },
+    "settled": {
+      "available_bytes": 7220248576,
+      "sum_waiter_resident_bytes": 0,
+      "sum_waiter_private_commit_bytes": 296787968
+    }
+  },
+  "observations": {
+    "before": [
+      {
+        "monotonic_seconds": 146659.796,
+        "system_available_bytes": 6860914688,
+        "waiter_resident_bytes": {
+          "GPT-OSS low SQL grade": 52748288,
+          "GPT-OSS resident replay": 53772288,
+          "GPT-OSS medium SQL grade": 52981760,
+          "Qwen4 saved history": 50814976,
+          "Qwen4 Continue": 53153792,
+          "GPT-OSS capped high": 55173120,
+          "Qwen4 32K source replay": 55672832
+        },
+        "waiter_private_commit_bytes": {
+          "GPT-OSS low SQL grade": 42094592,
+          "GPT-OSS resident replay": 42614784,
+          "GPT-OSS medium SQL grade": 42364928,
+          "Qwen4 saved history": 39305216,
+          "Qwen4 Continue": 41799680,
+          "GPT-OSS capped high": 44576768,
+          "Qwen4 32K source replay": 44032000
+        }
+      },
+      {
+        "monotonic_seconds": 146660.437,
+        "system_available_bytes": 6860201984,
+        "waiter_resident_bytes": {
+          "GPT-OSS low SQL grade": 52748288,
+          "GPT-OSS resident replay": 53772288,
+          "GPT-OSS medium SQL grade": 52981760,
+          "Qwen4 saved history": 50814976,
+          "Qwen4 Continue": 53153792,
+          "GPT-OSS capped high": 55173120,
+          "Qwen4 32K source replay": 55672832
+        },
+        "waiter_private_commit_bytes": {
+          "GPT-OSS low SQL grade": 42094592,
+          "GPT-OSS resident replay": 42614784,
+          "GPT-OSS medium SQL grade": 42364928,
+          "Qwen4 saved history": 39305216,
+          "Qwen4 Continue": 41799680,
+          "GPT-OSS capped high": 44576768,
+          "Qwen4 32K source replay": 44032000
+        }
+      },
+      {
+        "monotonic_seconds": 146661.093,
+        "system_available_bytes": 6857609216,
+        "waiter_resident_bytes": {
+          "GPT-OSS low SQL grade": 52748288,
+          "GPT-OSS resident replay": 53772288,
+          "GPT-OSS medium SQL grade": 52981760,
+          "Qwen4 saved history": 50814976,
+          "Qwen4 Continue": 53153792,
+          "GPT-OSS capped high": 55173120,
+          "Qwen4 32K source replay": 55672832
+        },
+        "waiter_private_commit_bytes": {
+          "GPT-OSS low SQL grade": 42094592,
+          "GPT-OSS resident replay": 42614784,
+          "GPT-OSS medium SQL grade": 42364928,
+          "Qwen4 saved history": 39305216,
+          "Qwen4 Continue": 41799680,
+          "GPT-OSS capped high": 44576768,
+          "Qwen4 32K source replay": 44032000
+        }
+      },
+      {
+        "monotonic_seconds": 146661.75,
+        "system_available_bytes": 6844424192,
+        "waiter_resident_bytes": {
+          "GPT-OSS low SQL grade": 52748288,
+          "GPT-OSS resident replay": 53772288,
+          "GPT-OSS medium SQL grade": 52981760,
+          "Qwen4 saved history": 50814976,
+          "Qwen4 Continue": 53153792,
+          "GPT-OSS capped high": 55173120,
+          "Qwen4 32K source replay": 55672832
+        },
+        "waiter_private_commit_bytes": {
+          "GPT-OSS low SQL grade": 42094592,
+          "GPT-OSS resident replay": 42614784,
+          "GPT-OSS medium SQL grade": 42364928,
+          "Qwen4 saved history": 39305216,
+          "Qwen4 Continue": 41799680,
+          "GPT-OSS capped high": 44576768,
+          "Qwen4 32K source replay": 44032000
+        }
+      }
+    ],
+    "immediate": [
+      {
+        "monotonic_seconds": 146662.5,
+        "system_available_bytes": 6875344896,
+        "waiter_resident_bytes": {
+          "GPT-OSS low SQL grade": 0,
+          "GPT-OSS resident replay": 0,
+          "GPT-OSS medium SQL grade": 0,
+          "Qwen4 saved history": 0,
+          "Qwen4 Continue": 0,
+          "GPT-OSS capped high": 0,
+          "Qwen4 32K source replay": 0
+        },
+        "waiter_private_commit_bytes": {
+          "GPT-OSS low SQL grade": 42094592,
+          "GPT-OSS resident replay": 42614784,
+          "GPT-OSS medium SQL grade": 42364928,
+          "Qwen4 saved history": 39305216,
+          "Qwen4 Continue": 41799680,
+          "GPT-OSS capped high": 44576768,
+          "Qwen4 32K source replay": 44032000
+        }
+      },
+      {
+        "monotonic_seconds": 146663.14,
+        "system_available_bytes": 6882471936,
+        "waiter_resident_bytes": {
+          "GPT-OSS low SQL grade": 0,
+          "GPT-OSS resident replay": 0,
+          "GPT-OSS medium SQL grade": 0,
+          "Qwen4 saved history": 0,
+          "Qwen4 Continue": 0,
+          "GPT-OSS capped high": 0,
+          "Qwen4 32K source replay": 0
+        },
+        "waiter_private_commit_bytes": {
+          "GPT-OSS low SQL grade": 42094592,
+          "GPT-OSS resident replay": 42614784,
+          "GPT-OSS medium SQL grade": 42364928,
+          "Qwen4 saved history": 39305216,
+          "Qwen4 Continue": 41799680,
+          "GPT-OSS capped high": 44576768,
+          "Qwen4 32K source replay": 44032000
+        }
+      },
+      {
+        "monotonic_seconds": 146663.796,
+        "system_available_bytes": 6927839232,
+        "waiter_resident_bytes": {
+          "GPT-OSS low SQL grade": 0,
+          "GPT-OSS resident replay": 0,
+          "GPT-OSS medium SQL grade": 0,
+          "Qwen4 saved history": 0,
+          "Qwen4 Continue": 0,
+          "GPT-OSS capped high": 0,
+          "Qwen4 32K source replay": 0
+        },
+        "waiter_private_commit_bytes": {
+          "GPT-OSS low SQL grade": 42094592,
+          "GPT-OSS resident replay": 42614784,
+          "GPT-OSS medium SQL grade": 42364928,
+          "Qwen4 saved history": 39305216,
+          "Qwen4 Continue": 41799680,
+          "GPT-OSS capped high": 44576768,
+          "Qwen4 32K source replay": 44032000
+        }
+      },
+      {
+        "monotonic_seconds": 146664.453,
+        "system_available_bytes": 6986723328,
+        "waiter_resident_bytes": {
+          "GPT-OSS low SQL grade": 0,
+          "GPT-OSS resident replay": 0,
+          "GPT-OSS medium SQL grade": 0,
+          "Qwen4 saved history": 0,
+          "Qwen4 Continue": 0,
+          "GPT-OSS capped high": 0,
+          "Qwen4 32K source replay": 0
+        },
+        "waiter_private_commit_bytes": {
+          "GPT-OSS low SQL grade": 42094592,
+          "GPT-OSS resident replay": 42614784,
+          "GPT-OSS medium SQL grade": 42364928,
+          "Qwen4 saved history": 39305216,
+          "Qwen4 Continue": 41799680,
+          "GPT-OSS capped high": 44576768,
+          "Qwen4 32K source replay": 44032000
+        }
+      }
+    ],
+    "settled": [
+      {
+        "monotonic_seconds": 146672.453,
+        "system_available_bytes": 7214829568,
+        "waiter_resident_bytes": {
+          "GPT-OSS low SQL grade": 0,
+          "GPT-OSS resident replay": 0,
+          "GPT-OSS medium SQL grade": 0,
+          "Qwen4 saved history": 0,
+          "Qwen4 Continue": 0,
+          "GPT-OSS capped high": 0,
+          "Qwen4 32K source replay": 0
+        },
+        "waiter_private_commit_bytes": {
+          "GPT-OSS low SQL grade": 42094592,
+          "GPT-OSS resident replay": 42614784,
+          "GPT-OSS medium SQL grade": 42364928,
+          "Qwen4 saved history": 39305216,
+          "Qwen4 Continue": 41799680,
+          "GPT-OSS capped high": 44576768,
+          "Qwen4 32K source replay": 44032000
+        }
+      },
+      {
+        "monotonic_seconds": 146673.093,
+        "system_available_bytes": 7225667584,
+        "waiter_resident_bytes": {
+          "GPT-OSS low SQL grade": 0,
+          "GPT-OSS resident replay": 0,
+          "GPT-OSS medium SQL grade": 0,
+          "Qwen4 saved history": 0,
+          "Qwen4 Continue": 0,
+          "GPT-OSS capped high": 0,
+          "Qwen4 32K source replay": 0
+        },
+        "waiter_private_commit_bytes": {
+          "GPT-OSS low SQL grade": 42094592,
+          "GPT-OSS resident replay": 42614784,
+          "GPT-OSS medium SQL grade": 42364928,
+          "Qwen4 saved history": 39305216,
+          "Qwen4 Continue": 41799680,
+          "GPT-OSS capped high": 44576768,
+          "Qwen4 32K source replay": 44032000
+        }
+      },
+      {
+        "monotonic_seconds": 146673.75,
+        "system_available_bytes": 7210856448,
+        "waiter_resident_bytes": {
+          "GPT-OSS low SQL grade": 0,
+          "GPT-OSS resident replay": 0,
+          "GPT-OSS medium SQL grade": 0,
+          "Qwen4 saved history": 0,
+          "Qwen4 Continue": 0,
+          "GPT-OSS capped high": 0,
+          "Qwen4 32K source replay": 0
+        },
+        "waiter_private_commit_bytes": {
+          "GPT-OSS low SQL grade": 42094592,
+          "GPT-OSS resident replay": 42614784,
+          "GPT-OSS medium SQL grade": 42364928,
+          "Qwen4 saved history": 39305216,
+          "Qwen4 Continue": 41799680,
+          "GPT-OSS capped high": 44576768,
+          "Qwen4 32K source replay": 44032000
+        }
+      },
+      {
+        "monotonic_seconds": 146674.406,
+        "system_available_bytes": 7229526016,
+        "waiter_resident_bytes": {
+          "GPT-OSS low SQL grade": 0,
+          "GPT-OSS resident replay": 0,
+          "GPT-OSS medium SQL grade": 0,
+          "Qwen4 saved history": 0,
+          "Qwen4 Continue": 0,
+          "GPT-OSS capped high": 0,
+          "Qwen4 32K source replay": 0
+        },
+        "waiter_private_commit_bytes": {
+          "GPT-OSS low SQL grade": 42094592,
+          "GPT-OSS resident replay": 42614784,
+          "GPT-OSS medium SQL grade": 42364928,
+          "Qwen4 saved history": 39305216,
+          "Qwen4 Continue": 41799680,
+          "GPT-OSS capped high": 44576768,
+          "Qwen4 32K source replay": 44032000
+        }
+      }
+    ]
+  },
+  "observer_receipt_sha256": {
+    "GPT-OSS low SQL grade": "261ac7bddcc379e8ad9f1c6dab01fd053db6cd8e76f7993df13db6338b562fd3",
+    "GPT-OSS resident replay": "ac12ba4ccf671ef0bc23aa7c1b83e59e54a5a3232389c30c75f9b48e5535e42f",
+    "GPT-OSS medium SQL grade": "c2e08980ad66e9fdff6669b00ff7c79fab337fafab6152c1223b573673b20042",
+    "Qwen4 saved history": "53352a42be9094e0837c8d8a916e74485f244ab80783ce7cba7793248f5eb9fd",
+    "Qwen4 Continue": "9a705dacd42d02a585d71530b47b902d29eed71014d2aaa2cc3fe916c2e9f313",
+    "GPT-OSS capped high": "08e7970ff83a7494473a2cbf2064901f622b52457863e1100d5b109cc8636f77",
+    "Qwen4 32K source replay": "02383b654f6daa450084e6ad4360030d9dabf840b3069a1cd8e16ab0fe54afcf"
+  },
+  "transfer": {
+    "range_offset_before_bytes": 14629732352,
+    "range_offset_after_bytes": 14763950080,
+    "target_bytes": 22018326528,
+    "owning_transfer_process_was_not_trimmed": true
+  },
+  "observed_waiters": 7,
+  "all_seven_waiters_and_transfer_owner_still_live": true,
+  "processes_terminated": 0,
+  "global_standby_purge": false,
+  "limits": "Summed working sets may count shared pages more than once. The host-wide available-RAM counter includes separate desktop and downloader activity. Model admission uses fresh sampling after transfer.",
+  "follow_up": {
+    "seconds_since_last_settled_sample": 86.07800000000861,
+    "medians": {
+      "available_bytes": 7077584896,
+      "sum_waiter_resident_bytes": 10928128,
+      "sum_waiter_private_commit_bytes": 296755200
+    },
+    "samples": [
+      {
+        "monotonic_seconds": 146760.484,
+        "system_available_bytes": 7062577152,
+        "waiter_resident_bytes": {
+          "GPT-OSS low SQL grade": 1380352,
+          "GPT-OSS resident replay": 1417216,
+          "GPT-OSS medium SQL grade": 1392640,
+          "Qwen4 saved history": 1404928,
+          "Qwen4 Continue": 1462272,
+          "GPT-OSS capped high": 1396736,
+          "Qwen4 32K source replay": 2473984
+        },
+        "waiter_private_commit_bytes": {
+          "GPT-OSS low SQL grade": 42094592,
+          "GPT-OSS resident replay": 42614784,
+          "GPT-OSS medium SQL grade": 42364928,
+          "Qwen4 saved history": 39305216,
+          "Qwen4 Continue": 41799680,
+          "GPT-OSS capped high": 44576768,
+          "Qwen4 32K source replay": 43999232
+        }
+      },
+      {
+        "monotonic_seconds": 146761.14,
+        "system_available_bytes": 7045410816,
+        "waiter_resident_bytes": {
+          "GPT-OSS low SQL grade": 1380352,
+          "GPT-OSS resident replay": 1417216,
+          "GPT-OSS medium SQL grade": 1392640,
+          "Qwen4 saved history": 1404928,
+          "Qwen4 Continue": 1462272,
+          "GPT-OSS capped high": 1396736,
+          "Qwen4 32K source replay": 2473984
+        },
+        "waiter_private_commit_bytes": {
+          "GPT-OSS low SQL grade": 42094592,
+          "GPT-OSS resident replay": 42614784,
+          "GPT-OSS medium SQL grade": 42364928,
+          "Qwen4 saved history": 39305216,
+          "Qwen4 Continue": 41799680,
+          "GPT-OSS capped high": 44576768,
+          "Qwen4 32K source replay": 43999232
+        }
+      },
+      {
+        "monotonic_seconds": 146761.796,
+        "system_available_bytes": 7108395008,
+        "waiter_resident_bytes": {
+          "GPT-OSS low SQL grade": 1380352,
+          "GPT-OSS resident replay": 1417216,
+          "GPT-OSS medium SQL grade": 1392640,
+          "Qwen4 saved history": 1404928,
+          "Qwen4 Continue": 1462272,
+          "GPT-OSS capped high": 1396736,
+          "Qwen4 32K source replay": 2473984
+        },
+        "waiter_private_commit_bytes": {
+          "GPT-OSS low SQL grade": 42094592,
+          "GPT-OSS resident replay": 42614784,
+          "GPT-OSS medium SQL grade": 42364928,
+          "Qwen4 saved history": 39305216,
+          "Qwen4 Continue": 41799680,
+          "GPT-OSS capped high": 44576768,
+          "Qwen4 32K source replay": 43999232
+        }
+      },
+      {
+        "monotonic_seconds": 146762.437,
+        "system_available_bytes": 7092592640,
+        "waiter_resident_bytes": {
+          "GPT-OSS low SQL grade": 1380352,
+          "GPT-OSS resident replay": 1417216,
+          "GPT-OSS medium SQL grade": 1392640,
+          "Qwen4 saved history": 1404928,
+          "Qwen4 Continue": 1462272,
+          "GPT-OSS capped high": 1396736,
+          "Qwen4 32K source replay": 2473984
+        },
+        "waiter_private_commit_bytes": {
+          "GPT-OSS low SQL grade": 42094592,
+          "GPT-OSS resident replay": 42614784,
+          "GPT-OSS medium SQL grade": 42364928,
+          "Qwen4 saved history": 39305216,
+          "Qwen4 Continue": 41799680,
+          "GPT-OSS capped high": 44576768,
+          "Qwen4 32K source replay": 43999232
+        }
+      }
+    ],
+    "verified_completed_bytes": 15569256448,
+    "same_owner_chain": true
+  },
+  "bolt_ram_floor_bytes": 7113539584,
+  "two_consecutive_host_ram_samples_at_or_above_floor": {
+    "before": false,
+    "immediate": false,
+    "settled": true,
+    "follow_up": false
+  },
+  "first_reply_native_admitted_by_this_observation": false,
+  "private_action_receipt_sha256": "edd95ddc45da8d470470a7bb3b6ae83818455f00a62fbf02c3429dbe62f4a7ee",
+  "operating_system": "Windows"
+}
