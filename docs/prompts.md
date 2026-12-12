@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · editor admission and isolated follow-through.** Verified all 31 Qwen4 admission samples and the absence of a new editor request. Confirmed Bolt's NaN expiry defect against the unchanged code and observed the next LFM3 format experiment reach admission. [RAM and isolated result](../reports/2026-12-12-qwen4-passive-ram-and-bolt74-held-out-constructor.json)
+
 **12 December · research follow-through.** Checked the GSQ-RCO publisher's lookup-table and KV notes. Added a same-trunk BF16 and Q8_0 condition to the plan and confirmed an exact Q8_0 table reuse route from the publisher's public file metadata. No model transfer or score was recorded. [Preflight](../reports/2026-12-12-qwen4-gsq-publisher-table-and-kv-preflight.json)
 
 **12 December · autonomous campaign continuation.** Verified QAD-Q4_0's three output limits against the native stream, exact requests and Windows Job receipt. QAD's higher token rate did not yield a complete answer on these coding prompts. A raw SQL envelope remains a separate experiment from the isolated query grade. The Qwen4 editor observer took the serial handoff. [Coding results](../reports/2026-12-12-lfm3-qad-matched-three-coding-closeout.json) · [Continuation plan](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)

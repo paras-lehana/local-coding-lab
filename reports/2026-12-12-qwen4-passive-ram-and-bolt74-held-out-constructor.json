@@ -1,0 +1,37 @@
+{
+  "schema": "local-coding-lab-qwen4-ram-and-bolt-constructor-followup-v1",
+  "recorded_at": "2026-12-12T13:38:24+05:30",
+  "qwen4_editor": {
+    "decision_sha256": "f7368169d80d84cbdaf5a7b41906f06c5e7ac121652f14974b19214ea89491c0",
+    "prior_lfm3_terminal_collector_sha256": "7701766a1d9c08b04deba4417d025d33fdd40030f9278f2b0b36f80c786b3107",
+    "sample_count": 31,
+    "required_available_gib": 7.0,
+    "available_gib_min": 6.249755859375,
+    "available_gib_median": 6.390575408935547,
+    "available_gib_max": 6.575592041015625,
+    "admitted": false,
+    "new_editor_requests": 0
+  },
+  "bolt_74b_constructor": {
+    "original_behavior_score": "34/34",
+    "original_raw_format_pass": false,
+    "frozen_grade_sha256": "3219c3fc0c903ebd7aef2a8e61d378cabafce8d193ca32b0750e9a8f0551fa01",
+    "source_sha256": "ab275aabe7f12e5f30d4d3432c5e4f39c392a7fac74c5e172d554af637849174",
+    "response_sha256": "03cbdcc4a30efb524aa3c82b0ac7c7c154bb1c088f456abc241262fb4ad37b06",
+    "edge_program_sha256": "d92e21dbdf49f1d341f11546d725a2a35ed333c7f2c29c89078ebcbcede006a5",
+    "isolated_receipt_sha256": "2ea8f6f74ce883bb9e4d0508baa9d3a9cfc0b5ff391e596474908abf80d680e8",
+    "native_inference_for_this_followup": false,
+    "result": {
+      "rejects_nan_ttl": false,
+      "retains_nan_value_after_elapsed_time": true,
+      "rejects_boolean_capacity": true
+    }
+  },
+  "handoff": {
+    "next_experiment": "LFM3 Q6_K generic JSON versus typed two-file map",
+    "verified_bolt_terminal_result_sha256": "f7a79bbdfbf42517f2400b9a91f7ce40bae205ee4c21e3d7f43d91ddbc199353",
+    "next_registration_sha256": "1a49855cd60ab1a77947f52599b6533826ee6c2588f0526e9beb260252024a52",
+    "idle_engine_inventory_before_next_sample_sha256": "5b661c7f5d285e948b3734ba08d14e75c6955e9f1f734f43b9c8b2cadcc1039d",
+    "completed_memory_admission_files_at_snapshot": []
+  }
+}
