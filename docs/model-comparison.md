@@ -1,5 +1,7 @@
 # Current model comparison
 
+**12 December.** The three Bolt supplied-rule effort arms returned the updated numeric value and failed the full-rule check. Thinking on and efficient returned byte-identical assignment text in **407.25 s** and **406.77 s**. The omission control is live at **293 input tokens** and has no supplied tool return. [Matched replies and omission handoff](../reports/2026-12-12-bolt74-supplied-rule-cohort-and-omission-start.json)
+
 **12 December.** Bolt 74B's thinking-on supplied-rule reply took **407.25 s** and returned the current assignment `retries = 2`. The strict and boundary-normalized full-rule checks both failed. Thinking off delivered the correct numeral in **224.00 s** at the same **353 input tokens**. Efficient mode started with the same supplied rule and **360 input tokens**. [Paired replies and efficient handoff](../reports/2026-12-12-bolt74-supplied-changed-rule-on-complete-and-efficient-handoff.json)
 
 **12 December.** Bolt 74B returned the numeral **2** in **224.00 s** from the supplied changed-rule prompt with thinking off. The retry value matches the current source. The strict and whitespace-normalized full-rule checks both failed. The first answer had **353 uncached input tokens** and **221.63 s** of prefill. Thinking on started with the same prompt and supplied tool return. [Changed-rule evidence](../reports/2026-12-12-bolt74-supplied-changed-rule-off-complete-and-on-handoff.json)

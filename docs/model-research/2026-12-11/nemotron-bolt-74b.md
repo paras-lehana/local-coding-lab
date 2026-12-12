@@ -1,5 +1,7 @@
 # NVIDIA Nemotron 3.5 Bolt 74B-A9B on the RTX 3080
 
+**12 December.** The three Bolt supplied-rule effort arms returned the updated numeric value and failed the full-rule check. Thinking on and efficient returned byte-identical assignment text in **407.25 s** and **406.77 s**. The omission control is live at **293 input tokens** and has no supplied tool return. [Matched replies and omission handoff](../../../reports/2026-12-12-bolt74-supplied-rule-cohort-and-omission-start.json)
+
 **12 December.** Froze a separate whole-rule wording diagnostic for Bolt 74B. It keeps the system instruction, exact supplied source, sampling and effort controls, and asks explicitly for the whole rule including indentation and line breaks. Six offline renders cover supplied and omitted source across off, on and efficient. The existing thinking-off omission is the matched baseline for the new thinking-off omission. Original exact-text scores remain in the main benchmark. [Diagnostic preflight](../../../reports/2026-12-12-bolt74-aligned-verbatim-rule-render-preflight.json)
 
 **12 December.** Bolt 74B's thinking-on supplied-rule reply took **407.25 s** and returned the current assignment `retries = 2`. The strict and boundary-normalized full-rule checks both failed. Thinking off delivered the correct numeral in **224.00 s** at the same **353 input tokens**. Efficient mode started with the same supplied rule and **360 input tokens**. [Paired replies and efficient handoff](../../../reports/2026-12-12-bolt74-supplied-changed-rule-on-complete-and-efficient-handoff.json)

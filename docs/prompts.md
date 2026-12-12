@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December.** Reassembled and compared the three terminal streams, verified the same visible string from on and efficient, and checked that the live omission request contained neither file return. [Verified cohort and new dispatch](../reports/2026-12-12-bolt74-supplied-rule-cohort-and-omission-start.json)
+
 **12 December.** Checked the altered user wording by restoring the original in memory and comparing the complete request payload. Verified the updated return and absence cases under all three modes with the pinned renderer. The diagnostic is ready for later native replay. [Frozen render receipt](../reports/2026-12-12-bolt74-aligned-verbatim-rule-render-preflight.json)
 
 **12 December.** Verified the exact assignment in the thinking-on stream and scored it separately from the requested full rule. Matched the next efficient payload to the same supplied return. Verified the eight waiters and their live predecessors before sampling their private resident pages. [Reply](../reports/2026-12-12-bolt74-supplied-changed-rule-on-complete-and-efficient-handoff.json) [Windows counters](../reports/2026-12-12-bolt74-verified-waiter-private-residency.json)

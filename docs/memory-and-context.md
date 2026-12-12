@@ -1,5 +1,7 @@
 # RAM, VRAM, quantization and context
 
+**12 December.** Seven samples during Bolt's efficient supplied-rule reasoning recorded median **91.33 MiB/s** of logical reads on E:, **3,001 Windows page-read operations/s** and **478,464 process faults/s**. The Windows and volume rates cover the host. Process faults also include memory-resolved faults. [Verified sampling window](../reports/2026-12-12-bolt74-supplied-rule-cohort-and-omission-start.json)
+
 **12 December.** Measured eight registered lab waiters during Bolt inference across three read-only samples. Median summed working set was **297.0 MiB**, including **199.4 MiB** of private resident pages. Median private commit was **215.3 MiB**. The private resident figure quantifies those processes' footprint. The passive exit measurement will show the observed change in Windows available RAM. [Sample and process scope](../reports/2026-12-12-bolt74-verified-waiter-private-residency.json) [Microsoft counter definitions](https://learn.microsoft.com/en-us/windows/win32/api/psapi/ns-psapi-process_memory_counters_ex2)
 
 **12 December.** All three Bolt SQLite modes held about **2.5 GiB** of process working set during their matched elapsed windows. The minimum Windows available RAM was **4.05 GiB** off, **3.99 GiB** on and **4.01 GiB** efficient. The attached observer will sample the exact owned model exit before the editor's independent admission check. Its pre/post-exit result is pending. [Three-mode Windows samples](../reports/2026-12-12-bolt74-three-effort-memory-and-passive-exit-registration.json)

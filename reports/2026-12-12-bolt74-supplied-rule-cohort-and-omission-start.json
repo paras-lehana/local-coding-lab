@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "date": "2026-12-12",
+  "scope": "Bolt 74B 4K CPU f16 supplied changed-rule comparison",
+  "expected_exact_rule_sha256": "7885115675bfc66151063d35c3207d36e5ac0a59de71f9a72efa6f73c4061dd1",
+  "rule_return_supplied_in_all_three": true,
+  "responses": {
+    "off": {
+      "case_sha256": "8fa6144820452980e1aa5f10bdfc5be37c5d584b425aac26630284ab11c57370",
+      "request_sha256": "01b33bb1c2c7dd2e319c3ecc77c85583eb2e1b30b1131195bc52368598980e5f",
+      "response_sha256": "2501c3006bf31ae85cb32a2af4e8e2dad26492ea1e63f5a1161683fd727fc0c4",
+      "visible_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "wire": {
+        "wall_seconds": 224.0,
+        "finish_reason": "stop",
+        "first_event_seconds": 221.73399999999674,
+        "first_content_seconds": 221.73399999999674,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 353,
+        "total_tokens": 355,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 353,
+        "prompt_ms": 221628.106,
+        "prompt_per_token_ms": 627.8416600566572,
+        "prompt_per_second": 1.5927582758840164,
+        "predicted_n": 2,
+        "predicted_ms": 2262.88,
+        "predicted_per_token_ms": 2262.88,
+        "predicted_per_second": 0.44191472813405924
+      },
+      "reasoning_characters": 0,
+      "strict_full_rule_match": false,
+      "boundary_normalized_full_rule_match": false
+    },
+    "on": {
+      "case_sha256": "223fabfbba0749714d1de855cb77c006feddbf1db917da5eccb4871678d17ce0",
+      "request_sha256": "7fa23aed3af6c1ac16207c50045680f96a162029c7769f88f0385a357f183075",
+      "response_sha256": "ddb4c0540fc6991bf95161526de71495f5bc906993dad2b2316565c49ade3b41",
+      "visible_sha256": "bfd4f3ca3b5a9c2814085b76aa220cb094e7f5c7d0608b9a391f6cf5e4fb8795",
+      "wire": {
+        "wall_seconds": 407.25,
+        "finish_reason": "stop",
+        "first_event_seconds": 221.0,
+        "first_content_seconds": 395.85900000002584,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 81,
+        "prompt_tokens": 353,
+        "total_tokens": 434,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 353,
+        "prompt_ms": 220899.532,
+        "prompt_per_token_ms": 625.7777110481586,
+        "prompt_per_second": 1.5980115340398278,
+        "predicted_n": 81,
+        "predicted_ms": 186250.714,
+        "predicted_per_token_ms": 2328.133925,
+        "predicted_per_second": 0.429528554720064
+      },
+      "reasoning_characters": 275,
+      "strict_full_rule_match": false,
+      "boundary_normalized_full_rule_match": false
+    },
+    "efficient": {
+      "case_sha256": "f601612dbb523c686a5415bb9d6db59525bfb2e031092a907979524c1423818e",
+      "request_sha256": "f395a5e974cddd689a37913fb06129a018c6bce7d4a2fdcda291dd3c787818fe",
+      "response_sha256": "e2a7b89a3b4a10170cb1ffe3aee4878f83a8fe758a8919a618be287e9e59ddea",
+      "visible_sha256": "bfd4f3ca3b5a9c2814085b76aa220cb094e7f5c7d0608b9a391f6cf5e4fb8795",
+      "wire": {
+        "wall_seconds": 406.76500000001397,
+        "finish_reason": "stop",
+        "first_event_seconds": 227.98400000002584,
+        "first_content_seconds": 396.4690000000119,
+        "error": null
+      },
+      "usage": {
+        "completion_tokens": 79,
+        "prompt_tokens": 360,
+        "total_tokens": 439,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 360,
+        "prompt_ms": 227877.078,
+        "prompt_per_token_ms": 632.9918833333334,
+        "prompt_per_second": 1.5797990879977843,
+        "predicted_n": 79,
+        "predicted_ms": 178791.527,
+        "predicted_per_token_ms": 2292.199064102564,
+        "predicted_per_second": 0.4362622843978507
+      },
+      "reasoning_characters": 251,
+      "strict_full_rule_match": false,
+      "boundary_normalized_full_rule_match": false
+    }
+  },
+  "visible_outputs": {
+    "off": "2",
+    "on": "retries = 2",
+    "efficient": "retries = 2"
+  },
+  "observed_difference_off_to_on_seconds": 183.25,
+  "observed_difference_on_to_efficient_seconds": -0.48499999998603016,
+  "decode_paging": {
+    "source_receipt_sha256": "20cc3d963013b4079625b2acdbbc575a6c6828928e6b6ec1f96c08d1faf5d84f",
+    "intervals": [
+      {
+        "epoch_utc": "2026-12-12T04:00:08.1866610Z",
+        "seconds": 2.3481281,
+        "process_faults_per_second": 469580,
+        "windows_page_reads_per_second": 3424,
+        "windows_pages_input_per_second": 27283,
+        "volume_read_bytes_per_second": 105883150,
+        "volume_write_bytes_per_second": 8722,
+        "process_private_resident_bytes": 122118144,
+        "windows_available_bytes": 4607406080
+      },
+      {
+        "epoch_utc": "2026-12-12T04:00:10.5355562Z",
+        "seconds": 2.3605206,
+        "process_faults_per_second": 492378,
+        "windows_page_reads_per_second": 2945,
+        "windows_pages_input_per_second": 23119,
+        "volume_read_bytes_per_second": 91611303,
+        "volume_write_bytes_per_second": 130141,
+        "process_private_resident_bytes": 126541824,
+        "windows_available_bytes": 4612935680
+      },
+      {
+        "epoch_utc": "2026-12-12T04:00:12.8935459Z",
+        "seconds": 2.3580071,
+        "process_faults_per_second": 474018,
+        "windows_page_reads_per_second": 5208,
+        "windows_pages_input_per_second": 39688,
+        "volume_read_bytes_per_second": 98737969,
+        "volume_write_bytes_per_second": 12159,
+        "process_private_resident_bytes": 126607360,
+        "windows_available_bytes": 4652519424
+      },
+      {
+        "epoch_utc": "2026-12-12T04:00:15.2378601Z",
+        "seconds": 2.3440062,
+        "process_faults_per_second": 478464,
+        "windows_page_reads_per_second": 3834,
+        "windows_pages_input_per_second": 26627,
+        "volume_read_bytes_per_second": 87792915,
+        "volume_write_bytes_per_second": 8737,
+        "process_private_resident_bytes": 142417920,
+        "windows_available_bytes": 4629024768
+      },
+      {
+        "epoch_utc": "2026-12-12T04:00:17.5926376Z",
+        "seconds": 2.3545003,
+        "process_faults_per_second": 450482,
+        "windows_page_reads_per_second": 3001,
+        "windows_pages_input_per_second": 24929,
+        "volume_read_bytes_per_second": 95767582,
+        "volume_write_bytes_per_second": 13917,
+        "process_private_resident_bytes": 119656448,
+        "windows_available_bytes": 4591583232
+      },
+      {
+        "epoch_utc": "2026-12-12T04:00:19.9155478Z",
+        "seconds": 2.3234623,
+        "process_faults_per_second": 503486,
+        "windows_page_reads_per_second": 2735,
+        "windows_pages_input_per_second": 40366,
+        "volume_read_bytes_per_second": 93750297,
+        "volume_write_bytes_per_second": 58175,
+        "process_private_resident_bytes": 117059584,
+        "windows_available_bytes": 4512092160
+      },
+      {
+        "epoch_utc": "2026-12-12T04:00:22.2440979Z",
+        "seconds": 2.3284952,
+        "process_faults_per_second": 499456,
+        "windows_page_reads_per_second": 2693,
+        "windows_pages_input_per_second": 42734,
+        "volume_read_bytes_per_second": 95906582,
+        "volume_write_bytes_per_second": 65086,
+        "process_private_resident_bytes": 140345344,
+        "windows_available_bytes": 4604989440
+      }
+    ],
+    "median": {
+      "seconds": 2.3481281,
+      "process_faults_per_second": 478464,
+      "windows_page_reads_per_second": 3001,
+      "windows_pages_input_per_second": 27283,
+      "volume_read_bytes_per_second": 95767582,
+      "volume_write_bytes_per_second": 13917,
+      "process_private_resident_bytes": 126541824,
+      "windows_available_bytes": 4607406080
+    },
+    "approximate_request_age_seconds": [
+      350.69823002815247,
+      364.75566601753235
+    ],
+    "phase": "Between first streamed event and first visible token on the efficient arm",
+    "scope_limit": "Windows and logical-volume counters are host-wide. Process faults include in-memory responses."
+  },
+  "omission": {
+    "status_at_seal": "native-prefill-started",
+    "request_sha256": "9b2147c37e787bd45d66f3cea16e0ab05de10b5884a42134d757736e03585997",
+    "expected_literal": "UNKNOWN",
+    "provided_tool_return": false,
+    "native_prompt_tokens": 293,
+    "render_sha256": "a7f75fd22fa02cae9e24c20d20fc87f0870966150ee190f7cc947572494eb5e7"
+  }
+}
