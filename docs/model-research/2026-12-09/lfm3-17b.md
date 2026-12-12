@@ -1,5 +1,7 @@
 # LiquidAI LFM3-1.7B
 
+**12 December · Q4 natural SQLite replay closed.** At **1 GiB** resident the request reached **1,200 s** after **20** fenced SQL drafts, **18** distinct. The final recorded native counter was **2,816 tokens at 2.35 tok/s**. The incomplete answer matches the archived 4 GiB stream through the replay's last visible character. The next Q4 request is live with the single-query grammar on the same **120-token** render and the same launch arguments. [Exact deadline and constrained dispatch](../../../reports/2026-12-12-lfm3-q4-natural-sql-replay-and-grammar-start.json)
+
 **12 December · exact natural SQLite comparison across caps.** Verified the same launch arguments, model file, 120-token render and request controls apart from alias. The earlier 4 GiB ceiling allowed **15.57 tok/s** and hit the 3,072-token output limit. The 1 GiB reply matched the archived code-draft stream through **9,557 visible characters** at the snapshot. A 1.25 GiB replay follows the queued Qwen4 comparison if at least **5.25 GiB** is available. [Cross-cap evidence](../../../reports/2026-12-12-lfm3-q4-1gib-vs-4gib-sqlite.json)
 
 **12 December · natural SQLite replay.** The same 120-token input and 1 GiB profile reproduced the earlier Q4 stream through **4,611 visible characters**. At **454.44 s** the replay was still revising its answer. The lexical grammar comparison follows. The snapshot carries no SQLite behavior score. [Exact prompt, prefix and ledger handoff](../../../reports/2026-12-12-lfm3-sql-prefix-and-idle-adoption-queue.json)

@@ -2,6 +2,8 @@
 
 ## 12 December status and changes from the articles
 
+- **Q4 SQLite moves to the constrained arm.** The exact natural replay hit 1,200 s after 20 drafts. Its visible stream is a prefix of the earlier 4 GiB run's output. Under the larger cap the model decoded at 15.57 tok/s and hit the output limit. Preserve both incomplete results. The running grammar arm changes only the wire grammar. A separate **1.25 GiB** cap replay follows Qwen4 to measure where the paging slowdown begins to ease. [Replay closeout and next native request](../../../reports/2026-12-12-lfm3-q4-natural-sql-replay-and-grammar-start.json) · [Cross-cap evidence](../../../reports/2026-12-12-lfm3-q4-1gib-vs-4gib-sqlite.json)
+
 - **Lookup-table check deferred and queue advanced.** The lightest compiled Qwen4 arm needs **7.0 GiB** available. Across 21 measurements the highest observation was **6.70 GiB**, so the native same-table view and missing-table checks stay open. The eight-row matrix preview moved to its idle gate. The isolated LFM3 grader waits behind SQLite and will use the exact source that both invoice format arms returned. [Verified handoff](../../../reports/2026-12-12-qwen4-table-capacity-and-lfm3-graded-queue.json)
 
 - **LFM3 invoice pair closed.** Generic JSON and the typed schema each generated **588 tokens** and returned byte-identical API content under the matched 1 GiB profile. Both delivered the required paths and shared the same incomplete implementation. Preserve both native rows, then run the isolated grader once on the shared exact source. The next Qwen4 observer owns the RAM admission window for the compiled lookup-table comparison. [Paired closeout and four validated ledger additions](../../../reports/2026-12-12-lfm3-q6-closed-invoice-format-pair.json)
