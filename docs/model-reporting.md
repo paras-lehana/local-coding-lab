@@ -1,5 +1,7 @@
 # Evidence records for every model
 
+**12 December.** Reconciled five model checklists with recent evidence for Qwen4, Bolt 74B, GPT-OSS 20B, Flint 1.1 and LFM3. The verifier checked **53** distinct response reports and **26** distinct checklist reports. **58** trained checkpoints have native responses and all **58** expanded checklists remain open. The Bolt Python grade and parallel-file RAM stop have two additional schema-verified ledger rows. After LFM3, the queue runs Bolt's NaN and Boolean constructor checks in isolation, then checks the complete Qwen4 lookup table digest from the retained shard in an idle window. [Roster verification and queued checks](../reports/2026-12-12-review-queue-and-roster-evidence-update.json)
+
 Owner requirement, 23 October 2026: every model tested must have a standalone
 report as well as an entry in the current comparison. These are the source
 material for later model-specific and comparative blog posts.

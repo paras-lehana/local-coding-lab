@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-12",
+  "roster_sha256": "f1b6aa2574aaa4c2659654981f1843b08724706afc70692556547cfac2b8e761",
+  "roster_records": 58,
+  "observed_inference_checkpoints": 58,
+  "completed_expanded_checklists": 0,
+  "verified_distinct_response_evidence_reports": 53,
+  "verified_distinct_checklist_evidence_reports": 26,
+  "changed_checklists": [
+    "M18",
+    "M21",
+    "M43",
+    "M53",
+    "M56"
+  ],
+  "new_ledger_rows_preflight_sha256": "dc22d8b12bf0421e0ef6adcdbb5be44c750ad4b695686341cfe692b39e1086fc",
+  "verified_new_rows": [
+    {
+      "id": "nemotron-bolt-74b-24gb.cpu4k-ws2p5-ttl-lru-thinking-off-dec12.isolated-r2",
+      "outcome": "completed",
+      "integrity_sha256": "d576ac3348d176f7c1d9eabaa20b9f1cc8a9adb18a7af1126a8c2f4e71f8f1a8"
+    },
+    {
+      "id": "nemotron-bolt-74b-24gb.cpu8k-f16-ws2p5-parallel-file-cue-ram-stop-dec12.r1",
+      "outcome": "resource-stopped",
+      "integrity_sha256": "8e9ee004ff0f3cea2ec64b68f33b4186c85c97d46ec823fc531c6996a96eccad"
+    }
+  ],
+  "included_in_published_table": false,
+  "queued_after_active_lfm3": [
+    {
+      "task": "Bolt TTL constructor edge diagnostics in isolated Linux",
+      "registration_sha256": "fe8e1a7b9b6100d52f2219e232fade2ce4bddde417f2caea99f8c569c7dc8f6c",
+      "checks": [
+        "NaN TTL rejection and retention check",
+        "Boolean capacity rejection"
+      ],
+      "result_at_registration": null
+    },
+    {
+      "task": "Complete Qwen4 lookup tensor digest against the standalone publisher artifact",
+      "registration_sha256": "f84630df4e45c64d6007e7c31e0393fea8dc227e5e17e8d64c161716218a6923",
+      "weight_bytes_to_read": 11520258048,
+      "publisher_header_bytes": 192,
+      "writes_model_file": false,
+      "result_at_registration": null
+    }
+  ]
+}
