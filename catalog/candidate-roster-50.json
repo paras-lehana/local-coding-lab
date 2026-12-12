@@ -1445,20 +1445,54 @@
       "test_question": "Tiny standalone control and optional later draft; draft speed and standalone quality separate",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "recorded",
-        "native_response": "observed-see-report",
-        "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
-        "model_specific_usp": "partial-or-not-tried",
-        "live_vscode_latest": "not-tried",
+        "artifact_identity": "Exact Q8_0 weights hash-verified before retirement. The pinned artifact can be restored for open tests.",
+        "native_response": "CPU0 Q8_0 greeting and supplied context responses observed in the 16K slot.",
+        "actual_file_grounding": "The native file run made zero successful reads and claimed all six. The outer Markdown fence fails the raw JSON contract.",
+        "common_coding": "Eight original frozen tasks failed their isolated grade. Three outputs truncated and the worker-pool grader exhausted its heap. The exact worker-pool source accepts Infinity and NaN. Its bounded isolated retry remains open.",
+        "long_context": "The actual 1,029-token supplied-context case and changed-rule/omission controls ran in a 16K slot. Larger occupied context and physical occupied KV growth remain open.",
+        "useful_precision_and_settings": "Measured CPU Q8_0, CPU q8_0 KV and thinking off. Q6, native thinking, other placements and matched quantization controls remain open.",
+        "model_specific_usp": "Native compact CPU and supplied history measured. Hindi source/identifier tests and vision remain open.",
+        "live_vscode_latest": "The checked Continue preparation deferred on Windows commit before the frontend. Actual UI request count, editor changes and freshness remain unmeasured.",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "pending-for-current-campaign",
+        "report_retirement_review": "Completed exact-file retirement after documenting the finite baseline. Open expanded tests, native trace, settings and restore pins are retained.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md",
-      "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json"
+      "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
+      "checklist_evidence": {
+        "artifact_identity": {
+          "evidence_reference": "reports/2026-12-04-qwen35-0p8b-artifact-retirement.json",
+          "evidence_sha256": "f39de6a2195724fde15b2247353bf8cdab17843d117d0688c930e40ead44279f"
+        },
+        "native_response": {
+          "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
+          "evidence_sha256": "f39a519f56c884618991085b1495b6b5452574a9bc7c6351deecdbcc0bd8e537"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-file.json",
+          "evidence_sha256": "3a2145a504b96ab534f5fcd9c0d1c4cd3420dabf382512fecf0202ab5f159369"
+        },
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-13-qwen35-0p8b-worker-pool-source-and-grader-admission.json",
+          "evidence_sha256": "c4e27b9e638ea89d6d1a39bcebe27c5846295a84c42480a90a98741b2b8a44a0"
+        },
+        "long_context": {
+          "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
+          "evidence_sha256": "f39a519f56c884618991085b1495b6b5452574a9bc7c6351deecdbcc0bd8e537"
+        },
+        "useful_precision_and_settings": {
+          "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
+          "evidence_sha256": "f39a519f56c884618991085b1495b6b5452574a9bc7c6351deecdbcc0bd8e537"
+        },
+        "live_vscode_latest": {
+          "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-ui-refusal.json",
+          "evidence_sha256": "27d0a240177575b0ce0f047e8af588464b126d58bedccd4caa8d6e7524ebd6e5"
+        },
+        "report_retirement_review": {
+          "evidence_reference": "reports/2026-12-04-qwen35-0p8b-artifact-retirement.json",
+          "evidence_sha256": "f39de6a2195724fde15b2247353bf8cdab17843d117d0688c930e40ead44279f"
+        }
+      }
     },
     {
       "roster_id": "M28",

@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-13",
+  "scope": "Static diagnosis of the exact archived Qwen3.5-0.8B worker-pool answer and a stopped, separately bounded isolated-grader retry.",
+  "identity": "Qwen3.5-0.8B Q8_0",
+  "original_answer": {
+    "native_request_sha256": "a4bdc03f24a7680c071752f61ac3fb6bc4ce113cbf7d9986f2ef3afa51456801",
+    "native_response_sha256": "47789086cf5ddf60f61a4b55146df690a367c02ffad200745ecae805e3d4719a",
+    "selected_response_sha256": "8023b0f273d35573010567018ee0972f9ed4f3c192a3ddb16d5ba8c9bfe62c23",
+    "prior_grade_receipt_sha256": "d305427a0ddd51fe1f71df01c6365ebf007b806114cf9f0dc5a3e9d1c4200824",
+    "native_report_sha256": "38c05c4c706b6041291839e02944b97e58ad5c1a5c12126c86c0ffda3cdb3db4",
+    "selected_source_sha256": "4ac11a6c7cd771391bcd242c4c73bef98541c80f90f3a2a1a2060abc97dbed55",
+    "strict_raw_source_only": false
+  },
+  "original_frozen_grade": {
+    "status": "unscored-infrastructure",
+    "checks_passed": null,
+    "checks_run": null,
+    "historical_worker_exit": 134
+  },
+  "static_findings": [
+    {
+      "case": "invalid Infinity",
+      "observation": "Infinity passes the positive-number check. The inner loop grows both the batch and the callback set while its item index stays fixed. Its count never reaches Infinity. This source path accounts for unbounded growth consistent with the archived V8 heap-exhaustion receipt."
+    },
+    {
+      "case": "invalid NaN",
+      "observation": "NaN passes the input check and makes the inner loop comparison false. The function returns array entries instead of rejecting with RangeError."
+    },
+    {
+      "case": "order and bounded parallelism",
+      "observation": "The code adds callback closures to the set without calling them. For non-empty input and limit 2, the code reaches its limit and throws the set rather than returning callback results."
+    }
+  ],
+  "new_executable_grade": null,
+  "first_isolated_retry": {
+    "status": "stopped-during-guest-startup",
+    "native_requests": 0,
+    "executed_candidate_checks": 0,
+    "initial_host_available_gib": 3.7954025268554688,
+    "min_host_available_gib": 2.82501220703125,
+    "host_stop_floor_gib": 3,
+    "observation_samples": 14,
+    "private_host_receipt_sha256": "d7878316af805fef2b51cedb7528b970576b9ab2f305da81caaf08f5102fad51",
+    "waiting_processes_restored": 3
+  },
+  "retry": {
+    "entry_available_ram_gib": 4.5,
+    "yield_for_native_at_gib": 5.1,
+    "scope": "Run each of ten original named assertions separately with authored controls, a 64 MiB Node heap and the same Linux namespace. Preserve the original eleven-check record.",
+    "waiting_receipt_sha256": "79907c9254f25b9f99d1bfd1721b9389a1c86f2859ff0ebd3d18982c9ab418b6"
+  }
+}
