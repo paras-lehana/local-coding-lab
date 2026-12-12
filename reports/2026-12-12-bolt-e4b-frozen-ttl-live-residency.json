@@ -1,0 +1,68 @@
+{
+  "schema": "local-coding-lab-bolt-e4b-frozen-ttl-live-residency-v1",
+  "recorded_at": "2026-12-12T15:05:21+05:30",
+  "request_sha256": "d370ecf38dea95c7cc2be02655e1431b44c2903a4904d52b6956d94f779882b1",
+  "counter_receipt_sha256": "3a24aa81a54bc344e8fbad2dc474b8cce5f76e20e81ef33b3987e2ea3a0a0bdb",
+  "native_pid": 75224,
+  "connected_collector_pid": 68148,
+  "profile": {
+    "working_set_cap_gib": 2,
+    "ctx_size": 8192,
+    "rendered_tokens": 165,
+    "cpu_f16_kv_mib": 173,
+    "thinking": "off"
+  },
+  "visible_stream": {
+    "initial": {
+      "sse_records": 180,
+      "sse_verified_prefix_bytes": 57549,
+      "sse_prefix_sha256": "f7e9a89a4276e200cade59874b8b6520b90b6226e9e641a886f0c12c5faa4963",
+      "sse_first_seconds": 4.421999999991385,
+      "sse_last_seconds": 230.28100000001723,
+      "first_visible_seconds": 4.421999999991385,
+      "first_reasoning_seconds": null,
+      "visible_characters": 694,
+      "reasoning_characters": 0,
+      "visible_sha256": "0cb74e9f610e8d8b018c09caa5b3245c8f159b39c59265d33ab0de8a0805a281",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    },
+    "latest": {
+      "sse_records": 192,
+      "sse_verified_prefix_bytes": 61401,
+      "sse_prefix_sha256": "972fe6a8f3a1406bfcfe130803a4a25c533e11d2001e0119c93f7ed895579be6",
+      "sse_first_seconds": 4.421999999991385,
+      "sse_last_seconds": 245.42199999999139,
+      "first_visible_seconds": 4.421999999991385,
+      "first_reasoning_seconds": null,
+      "visible_characters": 730,
+      "reasoning_characters": 0,
+      "visible_sha256": "ff58b44d80694f80faa4dfc309fc5fd47bf2eda806279e4903da29b5637a3258",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    },
+    "visible_characters_added": 36
+  },
+  "counters": {
+    "samples": 8,
+    "duration_seconds": 15.452488,
+    "median_process_faults_per_second": 573757.6680389473,
+    "median_system_page_reads_per_second": 4.568296025582458,
+    "median_system_transition_faults_per_second": 584363.8433515483,
+    "median_working_set_gib": 1.9999885559082031,
+    "median_private_resident_mib": 19.044921875,
+    "median_available_ram_gib": 4.353105545043945,
+    "logical_e_volume_read_bytes": 196608
+  },
+  "source_review": {
+    "constructor_prefix": "The visible validation accepts the held-out Boolean capacity and NaN TTL cases under ordinary Python type and comparison rules.",
+    "complete_answer_or_executable_grade_at_snapshot": false
+  },
+  "limits": "Process fault counts include soft faults. Logical E volume bytes include all processes. The visible stream does not yet carry native generated-token timings or a final answer."
+}
