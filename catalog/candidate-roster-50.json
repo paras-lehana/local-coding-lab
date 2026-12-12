@@ -994,15 +994,53 @@
         "status": "incomplete",
         "artifact_identity": "Full IQ2_XXS SHA verified. The Q1 file was retired after separately verifying its local hash and restore route.",
         "native_response": "Five of six exact short replies with clean Job closure for IQ2_XXS. Q1 had zero of six exact at the matched high-effort profile.",
-        "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
-        "model_specific_usp": "partial-or-not-tried",
+        "actual_file_grounding": "Both effort arms retrieved six files without a scored final. The q8 archived replay emitted only six textual read calls. The held-out changed-rule, omission and actual editor checks remain open.",
+        "common_coding": "Completed high/512 Python passed 34/34 behavior checks with a fenced-format miss and later NaN and Boolean defects. Two separate SQLite arms passed 0/20 each. Full coding suite remains open.",
+        "long_context": "The 2,116-token archived six-file prompt and CPU 4K q8_0 replay are measured. Context scaling and physical cache growth remain open. The alternate prompt sizes are offline byte counts.",
+        "useful_precision_and_settings": "Q1 and IQ2 native sampler pair and distinct low/high IQ2 arms measured. The native template matched the archived prompt and now renders ten final-delivery controls. Q4, added KV pairings and follow-up generation remain open.",
+        "model_specific_usp": "Routed-value attention verified in metadata and two exact Hindi literals observed under IQ2. Advertised long context and the full Indic suite remain open.",
         "live_vscode_latest": "not-tried",
-        "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "pending-for-current-campaign",
+        "seeds_and_held_out": "Matched short sampler seeds were exercised. The archived high/512 Python candidate failed the two targeted held-out input types. Broader repeated and held-out checks remain open.",
+        "report_retirement_review": "The verified IQ2_XXS file was rotated for Sarvam with an immutable restore pin. Remaining trials require exact artifact restore and fresh admission.",
         "full_checklist_complete": false
+      },
+      "checklist_evidence": {
+        "artifact_identity": {
+          "evidence_reference": "reports/2026-12-11-k2-iq2-matched-sampling-closed.json",
+          "evidence_sha256": "57db44294c9633db9652ce498c1ce933370cae9589b9272758e335c476cc31ca"
+        },
+        "native_response": {
+          "evidence_reference": "reports/2026-12-11-k2-iq2-matched-sampling-closed.json",
+          "evidence_sha256": "57db44294c9633db9652ce498c1ce933370cae9589b9272758e335c476cc31ca"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-13-k2-archived-tool-echo-and-final-render.json",
+          "evidence_sha256": "14864198d3d50c25483bdc09b3242b18680c5f6372e54cf305f3494388393012"
+        },
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-11-k2-high512-heldout-and-compact-queue-closure.json",
+          "evidence_sha256": "6becc4f1a501558eeeb4da12c11d69b7a0059651b115e3fd26b14a10f8172446"
+        },
+        "long_context": {
+          "evidence_reference": "reports/2026-12-12-k2-q8-archived-final-and-sarvam-transfer.json",
+          "evidence_sha256": "6ec2d5132b71cf3aecb899c4053323e0b30f3889175c0b95bae94f28f3ed934f"
+        },
+        "useful_precision_and_settings": {
+          "evidence_reference": "reports/2026-12-13-k2-archived-tool-echo-and-final-render.json",
+          "evidence_sha256": "14864198d3d50c25483bdc09b3242b18680c5f6372e54cf305f3494388393012"
+        },
+        "model_specific_usp": {
+          "evidence_reference": "reports/2026-12-11-k2-mova-q1-attention-cache-geometry.json",
+          "evidence_sha256": "fc1efe33270ca87cd6ce269652d7d36df710eed521e1a10ed9955bbf93481555"
+        },
+        "seeds_and_held_out": {
+          "evidence_reference": "reports/2026-12-11-k2-high512-heldout-and-compact-queue-closure.json",
+          "evidence_sha256": "6becc4f1a501558eeeb4da12c11d69b7a0059651b115e3fd26b14a10f8172446"
+        },
+        "report_retirement_review": {
+          "evidence_reference": "reports/2026-12-12-k2-q8-archived-final-and-sarvam-transfer.json",
+          "evidence_sha256": "6ec2d5132b71cf3aecb899c4053323e0b30f3889175c0b95bae94f28f3ed934f"
+        }
       },
       "model_report": "docs/tasks/2026-10-24-k2-mova/2026-10-24-k2-mova-v0.9.0.md",
       "evidence_reference": "reports/2026-12-11-k2-iq2-matched-sampling-closed.json",

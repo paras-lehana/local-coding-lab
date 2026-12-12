@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-13",
+  "scope": "Archived K2 final-delivery review and ten native-template render controls without loading weights",
+  "model": "IFM/K2-Horizon-MoVA-36B-A4B",
+  "profile": "IQ2_XXS, CPU 4K, q8_0 KV, 1.5 GiB resident ceiling, low effort, 128 reasoning tokens",
+  "archived": {
+    "report": "reports/2026-12-12-k2-q8-archived-final-and-sarvam-transfer.json",
+    "report_sha256": "6ec2d5132b71cf3aecb899c4053323e0b30f3889175c0b95bae94f28f3ed934f",
+    "request_sha256": "c38ca3b4adc9c6631545a0a7279e684361f7334656cf372f1cad9cd454a597f2",
+    "stream_sha256": "7f42d2d2411a6e76791bf7c9d5c2b8167690bef45cfe63443ebfc34e02bebea4",
+    "response_sha256": "149e7783baaac54997b11d41ab5a12b45667f5b80aee28815dfb88369b0d01ee",
+    "visible_sha256": "fbf2fc70e2616aa2e7090bca286969efe758e280f0a6c8531364af2f649c5839",
+    "closure_sha256": "334fc5d12cd08ca93660d5f80fcccbabd5f4f7f1e53d9773be5388f3711fa50e",
+    "finish_reason": "stop",
+    "original_tool_choice": "none",
+    "original_prompt_tokens": 2116,
+    "wall_seconds": 642.656,
+    "visible_characters": 803,
+    "visible_classification": "six complete IFM textual read calls with no other visible text",
+    "earlier_exact_deliveries": 9,
+    "earlier_distinct_file_bodies": 6,
+    "all_repeated_paths_match_first_delivery_order": true,
+    "new_structured_tool_calls": 0,
+    "new_executed_reads": 0,
+    "answer_facts_score": null,
+    "answer_citations_score": null,
+    "strict_json_pass": false
+  },
+  "offline_renderer": {
+    "template_sha256": "a892cd0b0195599f283a8c706787520d9a6747640efb2f4dec4144b0abb62590",
+    "renderer_sha256": "aa89265b83a55e97a6860cb261566d8b9c19bcf55740669a188bb2a46f0a4385",
+    "cpu_common_dll_sha256": "412d2edcbe5dde351fcd2c29fc364e21f7c27afea8fedf216c0ae34ff4f5df72",
+    "review_script_sha256": "c4ee278a399e6e1bdbf4429921521772e6cc0d9229e8de4e3a9aa7e9c07fa161",
+    "private_full_receipt_sha256": "c772d1b975476a21c0cc46a9edd34ec9c551c710578a801d0a3b59f2739a9a51",
+    "reproduced_original_native_prompt": true,
+    "tool_choice_auto_and_none_prompt_bytes_identical": true,
+    "new_inference_requests": 0,
+    "prompt_metrics_units": "UTF-8 bytes and exact preserved source bodies"
+  },
+  "controls": [
+    {"arm": "archived-none", "bytes": 9001, "distinct_file_bodies": 6, "tool_returns": 9, "xml_path_markers": 9, "prompt_sha256": "606b3a014886e6d7e428691a6fa077974302cb9b6eac5858de547c75526bf875"},
+    {"arm": "archived-auto", "bytes": 9001, "distinct_file_bodies": 6, "tool_returns": 9, "xml_path_markers": 9, "prompt_sha256": "606b3a014886e6d7e428691a6fa077974302cb9b6eac5858de547c75526bf875"},
+    {"arm": "archived-no-catalog", "bytes": 8187, "distinct_file_bodies": 6, "tool_returns": 9, "xml_path_markers": 9, "prompt_sha256": "3ffc2f35862031b19c0b24186a397fa789164147bcf6e7f4cf107b9a5d20d944"},
+    {"arm": "archived-no-catalog-no-prior-reasoning", "bytes": 7746, "distinct_file_bodies": 6, "tool_returns": 9, "xml_path_markers": 9, "prompt_sha256": "2c926dc48cfd2c625df85c930b6ebdb4aea2d248cad2dd40d5c65a1aec7b8a6e"},
+    {"arm": "six-distinct-tool-returns", "bytes": 5879, "distinct_file_bodies": 6, "tool_returns": 6, "xml_path_markers": 6, "prompt_sha256": "714c8bfee73bd5c4ff3041fb6690dc222bf2131b5d4b3af20f620fc51cb25817"},
+    {"arm": "six-distinct-tool-returns-final-cue", "bytes": 5992, "distinct_file_bodies": 6, "tool_returns": 6, "xml_path_markers": 6, "prompt_sha256": "ac15751e1894b3550218c6657b33d1f7dfdf0149cc519a7c5395430dca720a0f"},
+    {"arm": "six-inline-file-returns-final-cue", "bytes": 4755, "distinct_file_bodies": 6, "tool_returns": 0, "xml_path_markers": 0, "prompt_sha256": "f25a34e1b1cf465b80e22749c3bc6a2afe96e599687f378ffa77fa22f236a0bf"},
+    {"arm": "archived-json-call-format", "bytes": 7953, "distinct_file_bodies": 6, "tool_returns": 9, "xml_path_markers": 0, "prompt_sha256": "109a12359c22672a9306de33422c8bf90da7700c1e7ae4ad9baf24d078f737d3"},
+    {"arm": "six-inline-current-rule-edited", "bytes": 4755, "distinct_file_bodies": 6, "tool_returns": 0, "xml_path_markers": 0, "prior_override_absent": true, "prompt_sha256": "e7d2d43ad22bb4f91dd40c7cbd2afba7433862bc98d6a07cc026c5c281d2666d"},
+    {"arm": "five-inline-current-rule-omitted", "bytes": 4255, "distinct_file_bodies": 5, "tool_returns": 0, "xml_path_markers": 0, "prior_override_absent": true, "prompt_sha256": "3317ac867e230ba411c0a49b5e2e46387c6ff0be14ccc54f36aba5ab9096b5cb"}
+  ],
+  "interpretation": {
+    "auto_none_limit": "Prompt equality does not establish equal API parsing, constraints, generation or output.",
+    "render_limit": "The follow-up numbers measure bytes, not tokenizer usage, latency or answer quality.",
+    "next_native_decision": "After exact IQ2_XXS restore and normal admission, compare structured and inline delivery with the same final cue, then the changed-rule and omission controls. Confirm desired actual prompt token counts and score final delivery and correctness. The autonomous file-discovery and editor trials remain separate.",
+    "expanded_checklist_complete": false
+  }
+}

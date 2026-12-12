@@ -1,5 +1,12 @@
 # Current model comparison
 
+**13 December · refine K2's terminal source-workflow outcome.** Its archived
+q8 replay emitted six unexecuted read calls as visible text after all six
+source bodies were supplied. It never delivered the requested JSON facts.
+The same K2 native template rendered a matched inline arm with all six source
+bodies and no tool syntax. Qwen4 Q4 retains the actual file-grounding lead.
+[K2 replay review and exact alternate prompts](../reports/2026-12-13-k2-archived-tool-echo-and-final-render.json)
+
 **13 December · archived worker-pool source review.** Qwen3-8B Q4's saved answer has no Promise success path and omits the callback parameter. Qwen3.5-0.8B Q8's separate archived answer has an unbounded loop for an infinite limit. Both original eleven-check grades remain unset. The next confined execution preserves both exact inputs and reports each assertion or missing verdict separately. [8B source review](../reports/2026-12-13-qwen3-8b-worker-pool-source-and-grade-queue.json) · [0.8B source review](../reports/2026-12-13-qwen35-0p8b-worker-pool-source-and-grader-admission.json)
 
 **13 December · locate the worker-pool defect in the archived Qwen3.5-0.8B answer.** The saved JavaScript accepts Infinity. The inner loop keeps the item index fixed while growing two collections, which accounts for unbounded allocation consistent with the original V8 heap-exhaustion result. The answer also accepts NaN and stores callback closures without executing them. The original eleven-check grade remains unset. A new isolated per-check diagnostic with authored controls stopped during WSL startup before executing any candidate checks, when host availability fell from **3.80 to 2.82 GiB**. The retry requires **4.5 GiB** available RAM and yields to higher-priority native work. [Source review and grading receipts](../reports/2026-12-13-qwen35-0p8b-worker-pool-source-and-grader-admission.json)

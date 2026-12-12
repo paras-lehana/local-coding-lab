@@ -84,6 +84,14 @@ pins**. **Zero expanded checklists are complete.** These are separate counts.
 
 ### What changed in the live queue
 
+**K2 final delivery.** The exact archived q8 reply is a textual echo of six
+already delivered source calls. The template renders identical prompt bytes
+for that archive under `auto` and `none`. The matched final-cue pair gives the
+same six source bodies in structured history or inline, at **5,992** and
+**4,755** bytes respectively. These are candidate inputs for a future
+admitted retry, followed by the current-rule edit and omission controls.
+Keep original output and tool-read grades separate. [K2 traces and prompt pins](../../../reports/2026-12-13-k2-archived-tool-echo-and-final-render.json)
+
 The failed-read recovery benchmark is frozen and its three private VS Code
 workspaces are prepared. Authored wire controls exercise the actual receipt
 reader, source order, save staging, omission and unchanged arms. A guessed
