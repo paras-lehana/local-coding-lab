@@ -5,12 +5,13 @@
 
 ## Current checkpoint and resume order
 
-The canonical ledger records **1,669 attempts across 1,772 configurations**.
+The canonical ledger records **1,674 attempts across 1,777 configurations**.
 All **58/58** distinct roster checkpoints have returned a native reply.
-**0/58** have completed their expanded checklists. The extra accepted row is
-the existing Qwen4 Continue save and its isolated grade. The article review
-and publisher checks made zero new model requests.
-[Ledger snapshot](../../../reports/2026-12-12-qwen4-continue-original-save-canonical-adoption.json) ·
+**0/58** have completed their expanded checklists. The latest five rows add
+compact Qwen3 Q4's three final responses and two tool-only responses. The
+tool-only replies carry no final-answer grade. Qwen4's verified Continue
+save remains in the ledger.
+[Ledger snapshot](../../../reports/2026-12-12-qwen3-06b-q4-compact-canonical-adoption.json) ·
 [Full experiment matrix](../../experiment-matrix.md)
 
 | Order | Done | Next test and decision |
