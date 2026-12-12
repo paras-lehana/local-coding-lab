@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · continue the comparison across models.** Verified the high-effort paging record from the owned GPT-OSS job. Took the Qwen4 saved-history question from offline rendering to a registered native comparison with the exact updated source and matching requests. Kept the actual Continue changed-rule workflow open separately. [Paging windows](../reports/2026-12-12-gpt-oss20b-harmony-three-effort-paging.json) · [Archive and runtime pins](../reports/2026-12-12-qwen4-saved-history-thinking-native-replay-preflight.json)
+
 **12 December · review the second completed GPT-OSS effort arm.** Verified the prior live prefix against the completed medium stream, matched the terminal reply and request hashes, and reviewed the bare SQL. Registered the isolated grader for those unchanged bytes and confirmed the high-effort dispatch. [Exact medium response evidence](../reports/2026-12-12-gpt-oss20b-harmony-medium-sql-source-review.json)
 
 **12 December · continue with a matched residency control.** Verified the two paging windows against the live GPT-OSS listener and exact low and medium requests. Registered the larger-residency low-effort replay without changing the prompt or native server arguments. [Measured comparison](../reports/2026-12-12-gpt-oss20b-low-medium-matched-paging.json) · [Replay gates](../reports/2026-12-12-gpt-oss20b-ws3-matched-sql-replay-preflight.json)

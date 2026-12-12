@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-12",
+  "scope": "Native direct Qwen4 comparison using synthetic saved-editor history",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "fixture": {
+    "source_packet_sha256": "54d985f47f767b5b152b93ed3e625d7249d8836bbb66e2f7a232016bcc302cdf",
+    "current_rule_sha256": "f93400fc96759d5ef0758ba2222b03ad67a545368d8dd3afa0fa9892908bc1c5",
+    "archived_wire_sha256": "65e55189554fac5335bb551e6930adb35a0200d600d859534c876f41e79cbeba",
+    "fresh_content_sha256": "b575235d22ac876b9372cb8001e07744237cc50130704cde714a05c17077494a",
+    "request_payload_sha256": {
+      "preserve": "bd30fa64708db10f3f1fc69eb1419f57d06880807dfadea60e4d2f0d34376284",
+      "drop-old": "ad3b1981dbd8ca173c42070d8ced62ea2f5fb3829cf677e6f80d5ba2b4eb6c2b"
+    },
+    "earlier_offline_report_sha256": "873a63874f062432a1e0ff0e30c280b60c7a41cf2b83f53b6f1769f62c6eff8d"
+  },
+  "profiles": [
+    {
+      "native_command_sha256": "629c135fab3daf9164d75e00b832a08a46b0df484263aa13878cdba70be46a55",
+      "original_editor_command_sha256": "8a411d271a6053f9a081bf59a86c11c3cc47f5c47ac1cba8d1eaf8110277a7b7",
+      "job_helper_sha256": "f3894027853aebeff05f239f474f77e5de3a32a2717a6240ffc8e57ba202658d",
+      "working_set_ceiling_gib": 2.5,
+      "admission_and_stop": {
+        "load_min_ram_free_gib": 8.5,
+        "load_min_commit_available_gib": 12.0,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3.0,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "cpu_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356"
+    },
+    {
+      "native_command_sha256": "629c135fab3daf9164d75e00b832a08a46b0df484263aa13878cdba70be46a55",
+      "original_editor_command_sha256": "8a411d271a6053f9a081bf59a86c11c3cc47f5c47ac1cba8d1eaf8110277a7b7",
+      "job_helper_sha256": "f3894027853aebeff05f239f474f77e5de3a32a2717a6240ffc8e57ba202658d",
+      "working_set_ceiling_gib": 2.0,
+      "admission_and_stop": {
+        "load_min_ram_free_gib": 8.0,
+        "load_min_commit_available_gib": 12.0,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3.0,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "cpu_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356"
+    }
+  ],
+  "context_tokens": 8192,
+  "kv": "CPU q8_0",
+  "cache_prompt": false,
+  "arms": {
+    "preserve": true,
+    "drop-old": false
+  },
+  "deadline_seconds": 1200,
+  "output_allowance": 1024,
+  "reasoning_budget": 512,
+  "request_change": "Supply the exact updated rule and disable new tool calls in both arms. The only paired toggle is preserve_thinking.",
+  "qualification": "Verify both actual renders and count input before each request. The native run is a direct history replay separate from a live editor changed-rule test.",
+  "serial_predecessor": "Isolated GPT-OSS medium-effort SQLite grade",
+  "controller_sha256": "718df00be6735eac6b03a162097a8e023dc44d2fe7eaaeb70d8a72f6ffa1a03f",
+  "native_requests_at_preflight": 0
+}

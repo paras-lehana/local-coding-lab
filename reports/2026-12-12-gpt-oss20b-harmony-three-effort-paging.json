@@ -1,0 +1,182 @@
+{
+  "schema": "local-coding-lab-harmony-three-effort-paging-v1",
+  "date": "2026-12-12",
+  "prior_low_medium_report": "reports/2026-12-12-gpt-oss20b-low-medium-matched-paging.json",
+  "prior_low_medium_report_sha256": "01c4be597eada16b42bd15c42d31fe168e28d869b5bee4bdf00178010d471e70",
+  "high_observation_sha256": "d7b4f593b3b36382f9b565b1777c6245cee2d6b8821fb77c8902a5b32bd33a07",
+  "high_samples": [
+    {
+      "timestamp_utc": "2026-12-12T00:38:30.4389742Z",
+      "request_age_seconds": 334.82149169999997,
+      "interval_seconds": 3.3257244,
+      "process_faults_per_second": 438207,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_page_reads_per_second": 1674,
+      "windows_pages_input_per_second": 13832,
+      "windows_transition_faults_per_second": 457748,
+      "volume_read_bytes_per_second": 52568406,
+      "volume_write_bytes_per_second": 34485,
+      "process_private_resident_bytes": 32149504,
+      "windows_available_bytes": 4988092416,
+      "windows_standby_bytes": 4966150144
+    },
+    {
+      "timestamp_utc": "2026-12-12T00:38:33.7714942Z",
+      "request_age_seconds": 338.1540117,
+      "interval_seconds": 3.3334305,
+      "process_faults_per_second": 463452,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_page_reads_per_second": 1813,
+      "windows_pages_input_per_second": 15380,
+      "windows_transition_faults_per_second": 481181,
+      "volume_read_bytes_per_second": 61605321,
+      "volume_write_bytes_per_second": 67582,
+      "process_private_resident_bytes": 44687360,
+      "windows_available_bytes": 5043937280,
+      "windows_standby_bytes": 5014671360
+    },
+    {
+      "timestamp_utc": "2026-12-12T00:38:37.0936073Z",
+      "request_age_seconds": 341.4761248,
+      "interval_seconds": 3.3221713,
+      "process_faults_per_second": 464934,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_page_reads_per_second": 2585,
+      "windows_pages_input_per_second": 28997,
+      "windows_transition_faults_per_second": 469546,
+      "volume_read_bytes_per_second": 115769529,
+      "volume_write_bytes_per_second": 16028,
+      "process_private_resident_bytes": 22835200,
+      "windows_available_bytes": 5017030656,
+      "windows_standby_bytes": 4995047424
+    },
+    {
+      "timestamp_utc": "2026-12-12T00:38:40.4257226Z",
+      "request_age_seconds": 344.8082401,
+      "interval_seconds": 3.3321013,
+      "process_faults_per_second": 455727,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_page_reads_per_second": 1257,
+      "windows_pages_input_per_second": 35220,
+      "windows_transition_faults_per_second": 480001,
+      "volume_read_bytes_per_second": 42947688,
+      "volume_write_bytes_per_second": 54087,
+      "process_private_resident_bytes": 28295168,
+      "windows_available_bytes": 5049040896,
+      "windows_standby_bytes": 5024534528
+    },
+    {
+      "timestamp_utc": "2026-12-12T00:38:43.7630778Z",
+      "request_age_seconds": 348.14559529999997,
+      "interval_seconds": 3.3372156,
+      "process_faults_per_second": 510654,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_page_reads_per_second": 1019,
+      "windows_pages_input_per_second": 8714,
+      "windows_transition_faults_per_second": 525679,
+      "volume_read_bytes_per_second": 34962569,
+      "volume_write_bytes_per_second": 15956,
+      "process_private_resident_bytes": 34672640,
+      "windows_available_bytes": 5009235968,
+      "windows_standby_bytes": 4991787008
+    },
+    {
+      "timestamp_utc": "2026-12-12T00:38:47.1212672Z",
+      "request_age_seconds": 351.5037847,
+      "interval_seconds": 3.3584659,
+      "process_faults_per_second": 420113,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_page_reads_per_second": 1821,
+      "windows_pages_input_per_second": 18273,
+      "windows_transition_faults_per_second": 443629,
+      "volume_read_bytes_per_second": 70661443,
+      "volume_write_bytes_per_second": 42686,
+      "process_private_resident_bytes": 39079936,
+      "windows_available_bytes": 5020827648,
+      "windows_standby_bytes": 4997881856
+    },
+    {
+      "timestamp_utc": "2026-12-12T00:38:50.4621798Z",
+      "request_age_seconds": 354.8446973,
+      "interval_seconds": 3.3408296,
+      "process_faults_per_second": 481944,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_page_reads_per_second": 2129,
+      "windows_pages_input_per_second": 14798,
+      "windows_transition_faults_per_second": 489874,
+      "volume_read_bytes_per_second": 56166246,
+      "volume_write_bytes_per_second": 42911,
+      "process_private_resident_bytes": 19472384,
+      "windows_available_bytes": 5050990592,
+      "windows_standby_bytes": 5000986624
+    }
+  ],
+  "arm_summary": {
+    "low": {
+      "request_sha256": "1795e15a2b8fee99caae60ce64fa768a0cc624d4ae0af93a9c362a26ba03d382",
+      "median": {
+        "windows_page_reads_per_second": 2244,
+        "volume_read_bytes_per_second": 68689036,
+        "process_faults_per_second": 410105,
+        "windows_available_bytes": 5088407552,
+        "windows_standby_bytes": 5053579264
+      },
+      "request_age_seconds": [
+        331.888884,
+        335.343803,
+        338.715497,
+        342.13371,
+        345.450464,
+        348.816659,
+        352.145591
+      ]
+    },
+    "medium": {
+      "request_sha256": "0061b6dc486454060695b988ca00c23595aff44379a2fb022738808a40f1b9d7",
+      "median": {
+        "windows_page_reads_per_second": 3044,
+        "volume_read_bytes_per_second": 80499370,
+        "process_faults_per_second": 441736,
+        "windows_available_bytes": 5109800960,
+        "windows_standby_bytes": 5089673216
+      },
+      "request_age_seconds": [
+        333.7549121,
+        337.10247039999996,
+        340.429915,
+        343.7825405,
+        347.1294855,
+        350.5029359,
+        353.8637746
+      ]
+    },
+    "high": {
+      "request_sha256": "68659e848f8fc21942a2c81cb2d435ff814b3f297dd08a145a0b396ffd8f2424",
+      "median": {
+        "windows_page_reads_per_second": 1813,
+        "volume_read_bytes_per_second": 56166246,
+        "process_faults_per_second": 463452,
+        "windows_available_bytes": 5020827648,
+        "windows_standby_bytes": 4997881856
+      },
+      "request_age_seconds": [
+        334.82149169999997,
+        338.1540117,
+        341.4761248,
+        344.8082401,
+        348.14559529999997,
+        351.5037847,
+        354.8446973
+      ]
+    }
+  },
+  "same_owned_cpu_process": true,
+  "same_wire_except_effort": true,
+  "identical_rendered_prompt_tokens": 165,
+  "same_resident_cap_gib": 2.5,
+  "sample_count_per_arm": 7,
+  "memory_intervention": false,
+  "scope": "Compare live host and volume counters at roughly matched request ages. Phases can differ. Order was low, medium, high in one process.",
+  "limits": "Volume and paging counters include other processes. The three windows are not proof of a causal effort-to-storage effect.",
+  "high_behavior_outcome_at_measurement": null
+}
