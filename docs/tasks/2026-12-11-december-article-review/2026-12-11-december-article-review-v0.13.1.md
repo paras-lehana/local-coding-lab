@@ -84,6 +84,15 @@ reports**. **Zero expanded checklists are complete.**
 
 ### What changed in the live queue
 
+**Compact coding control during admission.** The exact twelve-task Qwen3.5
+0.8B Q8 archive gives the queued Q6 comparison concrete error categories.
+Five Python selections parse and still fail their behavior tests. Three
+responses stop at the output cap, and the worker-pool case still needs an
+isolated per-check result. Use the same limits for the first comparison and
+raise the allowance only in a separate cutoff diagnostic. The 0.8B checkpoint
+remains a lightweight control for the December hardware guide's shortlist.
+[Archived coding failures](../../../reports/2026-12-13-qwen35-0p8b-q8-archived-coding-failures.json)
+
 **Qwen3.5-0.8B Q6_K acquisition.** Recovered **223.93 MiB** from one exact
 stock runtime ZIP and verified all 21 installed dependencies. The full Q6
 weight is now hash-verified. Eight serialized tokenizer records match Q8.

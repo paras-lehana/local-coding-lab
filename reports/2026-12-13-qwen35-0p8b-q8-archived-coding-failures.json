@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-13",
+  "model": "Qwen3.5-0.8B Q8_0",
+  "scope": "Static review of exact archived coding requests, replies and isolated evaluator results",
+  "original_report": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-full12.json",
+  "original_report_sha256": "38c05c4c706b6041291839e02944b97e58ad5c1a5c12126c86c0ffda3cdb3db4",
+  "verification": {
+    "matching_request_hashes": 12,
+    "matching_response_hashes": 12,
+    "matching_selected_source_hashes": 9,
+    "matching_isolated_outcome_hashes": 9,
+    "matching_namespace_probe_hashes": 9,
+    "python_selected_sources_parsed_with_ast": 5,
+    "native_requests_sent": 0,
+    "candidate_sources_executed_for_this_review": 0,
+    "new_grades": 0
+  },
+  "summary": {
+    "native_stops": 9,
+    "native_length_limits": 3,
+    "graded_tasks": 8,
+    "whole_tasks_passed": 0,
+    "unscored_tasks": 4,
+    "whole_suite_score": null
+  },
+  "tasks": [
+    {
+      "id": "intervals",
+      "finish_reason": "stop",
+      "output_tokens": 506,
+      "observed_output": "closed Python fence",
+      "checks_passed": 42,
+      "checks_expected": 105,
+      "failure": "The containment search compares each interval to itself and removes it. The isolated grader observes empty results where nonempty intervals are expected."
+    },
+    {
+      "id": "ttl_lru",
+      "finish_reason": "stop",
+      "output_tokens": 875,
+      "observed_output": "closed Python fence",
+      "checks_passed": 0,
+      "checks_expected": 34,
+      "failure": "The source compares a clock callable directly with stored expiry tuples. Twenty-three evaluator checks report that TypeError. Invalid input and eviction logic also fail."
+    },
+    {
+      "id": "dag",
+      "finish_reason": "stop",
+      "output_tokens": 450,
+      "observed_output": "closed Python fence",
+      "checks_passed": 0,
+      "checks_expected": 64,
+      "failure": "Every case raises AttributeError when the function calls sort on a set."
+    },
+    {
+      "id": "csv_stream",
+      "finish_reason": "length",
+      "output_tokens": 2048,
+      "observed_output": "open Python fence and repeated assignments at the cutoff",
+      "checks_passed": null,
+      "failure": "The reply reaches the allowance with its code still open."
+    },
+    {
+      "id": "schedule",
+      "finish_reason": "stop",
+      "output_tokens": 309,
+      "observed_output": "closed Python fence",
+      "checks_passed": 7,
+      "checks_expected": 61,
+      "failure": "The greedy accumulation updates the reported maximum only on the alternate branch. The isolated oracle observes zero on many profitable schedules."
+    },
+    {
+      "id": "inventory_fix",
+      "finish_reason": "stop",
+      "output_tokens": 361,
+      "observed_output": "closed Python fence",
+      "checks_passed": 4,
+      "checks_expected": 10,
+      "failure": "The function checks and mutates its request aggregate while leaving the caller's stock untouched. Quantity validation also permits floats and does not reject actual booleans."
+    },
+    {
+      "id": "multi_file",
+      "finish_reason": "length",
+      "output_tokens": 2048,
+      "observed_output": "cut off within an encoded file body",
+      "checks_passed": null,
+      "failure": "The reply ends inside a numeric literal in an embedded file payload and never closes the required envelope."
+    },
+    {
+      "id": "sql_report",
+      "finish_reason": "stop",
+      "output_tokens": 160,
+      "observed_output": "bare SQL",
+      "checks_passed": 0,
+      "checks_expected": 20,
+      "failure": "All fixtures reject the nonexistent quantity column. The final SELECT also names paid_order_count, which the CTE does not expose."
+    },
+    {
+      "id": "sql_islands",
+      "finish_reason": "stop",
+      "output_tokens": 67,
+      "observed_output": "bare SQL",
+      "checks_passed": 0,
+      "checks_expected": 20,
+      "failure": "The query returns individual booking rows using a strict-containment filter. Every fixture expects merged intervals."
+    },
+    {
+      "id": "ts_validation",
+      "finish_reason": "stop",
+      "output_tokens": 298,
+      "observed_output": "closed TypeScript fence",
+      "checks_passed": 0,
+      "checks_expected": 26,
+      "failure": "Strict compilation reports TS18046 on query.trim. Each of the other 25 checks records query.trim is not a function."
+    },
+    {
+      "id": "js_pool",
+      "finish_reason": "stop",
+      "output_tokens": 503,
+      "observed_output": "closed JavaScript fence",
+      "checks_passed": null,
+      "failure": "The isolated outcome reports a V8 heap abort. Source accepts Infinity and has a growing inner loop with an unchanged item index. The existing per-check replay remains pending."
+    },
+    {
+      "id": "js_merge",
+      "finish_reason": "length",
+      "output_tokens": 2048,
+      "observed_output": "open JavaScript fence",
+      "checks_passed": null,
+      "failure": "The reply reaches the allowance before the requested code response closes."
+    }
+  ],
+  "comparison_rules": [
+    "Replay each frozen request with its original output limit before using a larger-limit diagnostic.",
+    "Record terminal delivery, source format and isolated behavior separately.",
+    "Keep pool behavior unset until the reviewed isolated per-check runner produces candidate results.",
+    "Use a fresh Q8 arm on the same CPU build as Q6 before attributing a change to weight quantization."
+  ]
+}

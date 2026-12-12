@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · refresh the article decisions and continue the compact
+precision comparison.** Rechecked the article ledger, the publisher cards,
+the live observer identities and the original twelve-task Qwen3.5-0.8B Q8
+archive. Recorded exact failure categories and the decision rule for the Q6
+replay. The eight original failures and four unscored cases remain intact.
+[Article status](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)
+· [Coding review](../reports/2026-12-13-qwen35-0p8b-q8-archived-coding-failures.json)
+
 **13 December · advance the pinned Qwen3.5-0.8B Q6 follow-up.** Verified and
 retired one restorable runtime ZIP after checking all preserved executable
 dependencies. Downloaded the exact Q6 model and compared the complete

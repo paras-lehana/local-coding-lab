@@ -1,5 +1,13 @@
 # Current model comparison
 
+**13 December · distinguish weak compact coding from output cutoffs.** All
+five Qwen3.5-0.8B Q8 Python selections parse and still fail whole-task
+behavior. Bare SQL fails via a missing column on one task and incorrect
+results on the other. Three replies reach the cap. The worker-pool heap
+abort remains unscored along with the three incomplete replies. The verified
+Q6 acquisition is queued for matched qualification.
+[Exact archive review](../reports/2026-12-13-qwen35-0p8b-q8-archived-coding-failures.json)
+
 **13 December · Flash-Next's 51K final stopped early.** The IQ3_XXS final
 stopped at 293 tokens with zero visible text under an 8,192-token allowance.
 Both final-turn replays recovered six facts. Prefill accounted for **95.45%**
