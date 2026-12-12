@@ -1,5 +1,7 @@
 # Experiment coverage index
 
+**13 December · add the awake cache and cold tool-history trials.** The matrix contains **1,707 attempts across 1,810 configurations**. It adds 16 LFM3 attempts, including eight exact setups, and two Qwen3 Q8 attempts. The Qwen3 deduplicated arm returned calls with no final grade. [Adoption](../reports/2026-12-13-awake-and-dedup-canonical-adoption.json) · [Tables](../reports/2026-12-13-experiment-tables-awake-and-dedup-v1/index.md) · [Manifest](../reports/2026-12-13-experiment-tables-awake-and-dedup-v1/manifest.json)
+
 **13 December · add eight matched LFM3 idle cases.** The matrix now contains **1,689 attempts across 1,792 configurations**. The matched Q6 arm passed four and the Q4 quoted-history arm passed three. Each literal, terminal status and prefix count has its own row. [Adoption](../reports/2026-12-13-lfm3-matched-idle-canonical-adoption.json) · [Tables](../reports/2026-12-13-experiment-tables-lfm3-matched-idle-v1/index.md) · [Manifest](../reports/2026-12-13-experiment-tables-lfm3-matched-idle-v1/manifest.json)
 
 **13 December · add the seven compact native results.** The matrix now contains **1,681 attempts across 1,784 configurations**. LFM3 Q6 passed four idle/history controls. Qwen3 Q4 delivered two final answers that failed the strict rubric and one tool-text partial. [Adoption](../reports/2026-12-13-compact-native-canonical-adoption.json) · [Tables](../reports/2026-12-13-experiment-tables-compact-native-v1/index.md) · [Manifest](../reports/2026-12-13-experiment-tables-compact-native-v1/manifest.json)
