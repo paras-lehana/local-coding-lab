@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-12",
+  "scope": "Offline exact template render and tokenizer. No engine load or model reply.",
+  "delivery": "Supplied replay. Neither arm performs new tool calls.",
+  "calibration_sha256": "721427a2511802a15e2dea65e7af19d03fd48d292a87bfd7523655b47b0f88a7",
+  "parent_replay_report_sha256": "01e4a451c7ff0070b9d9a131c4e8c218424d4bcfa81ebec3946a1186fbc71304",
+  "source_change": {
+    "fixture_file_sha256": "faa4e0ae1c4f27696b271c641698808a8822bf9667ce75710e37d418aefe5729",
+    "original_failure_position_one_based": 3,
+    "changed_json_fields": [
+      "messages[2].tool_calls[2].function.arguments",
+      "messages[5].content"
+    ],
+    "retained_other_tool_results": 5,
+    "identical_prior_messages_and_tool_schema": true,
+    "identical_tool_ids_and_order": true
+  },
+  "models": {
+    "qwen3-0.6b-q4": {
+      "template_sha256": "5da44855ab7e0641774d5ed0ff0b4f89671d01df7d316e54d06557a962211cb4",
+      "arms": {
+        "second-native-request-deduplicated": {
+          "presentation": "second-native-request-deduplicated",
+          "request_sha256": "154ac064f1b5f7c3020a796f179f2d4e689f349fe7495370d291a6dc942470d1",
+          "render_sha256": "edbe8ab1eeb236d8b7cfefdd7ab01e0962794ff1d35e5b9bfe50eb328fa76d75",
+          "token_vector_sha256": "0bf533a5b83639f74d8eabda30d516976fcca91bcf4e091aeb90c5b97ac1825d",
+          "render_bytes": 5672,
+          "prompt_tokens": 1460,
+          "slot_headroom_after_1024_output": {
+            "2048": -436,
+            "4096": 1612,
+            "8192": 5708
+          }
+        },
+        "second-native-request-router-corrected": {
+          "presentation": "second-native-request-router-corrected",
+          "request_sha256": "1376035bc73dd0d05b01f76ae651e77246fea9da1838134470a7ed0da2e3912f",
+          "render_sha256": "8e70223eab367a44917fe9ada6b86801c375d73b3630b1e4602c341fccb5ba92",
+          "token_vector_sha256": "ac031feab6db6105277dc9b6dbf4b1c79a99f1bfef42ee3c643d722d5cbf6a67",
+          "render_bytes": 6040,
+          "prompt_tokens": 1573,
+          "slot_headroom_after_1024_output": {
+            "2048": -549,
+            "4096": 1499,
+            "8192": 5595
+          }
+        }
+      },
+      "unchanged_prefix_tokens": 558,
+      "changed_input_tokens": 113,
+      "shared_slot_headroom_by_output_allowance": {
+        "2048": {
+          "256": 219,
+          "384": 91,
+          "512": -37,
+          "768": -293,
+          "1024": -549
+        },
+        "4096": {
+          "256": 2267,
+          "384": 2139,
+          "512": 2011,
+          "768": 1755,
+          "1024": 1499
+        }
+      }
+    },
+    "qwen3-0.6b-q8": {
+      "template_sha256": "5da44855ab7e0641774d5ed0ff0b4f89671d01df7d316e54d06557a962211cb4",
+      "arms": {
+        "second-native-request-deduplicated": {
+          "presentation": "second-native-request-deduplicated",
+          "request_sha256": "154ac064f1b5f7c3020a796f179f2d4e689f349fe7495370d291a6dc942470d1",
+          "render_sha256": "edbe8ab1eeb236d8b7cfefdd7ab01e0962794ff1d35e5b9bfe50eb328fa76d75",
+          "token_vector_sha256": "0bf533a5b83639f74d8eabda30d516976fcca91bcf4e091aeb90c5b97ac1825d",
+          "render_bytes": 5672,
+          "prompt_tokens": 1460,
+          "slot_headroom_after_1024_output": {
+            "2048": -436,
+            "4096": 1612,
+            "8192": 5708
+          }
+        },
+        "second-native-request-router-corrected": {
+          "presentation": "second-native-request-router-corrected",
+          "request_sha256": "1376035bc73dd0d05b01f76ae651e77246fea9da1838134470a7ed0da2e3912f",
+          "render_sha256": "8e70223eab367a44917fe9ada6b86801c375d73b3630b1e4602c341fccb5ba92",
+          "token_vector_sha256": "ac031feab6db6105277dc9b6dbf4b1c79a99f1bfef42ee3c643d722d5cbf6a67",
+          "render_bytes": 6040,
+          "prompt_tokens": 1573,
+          "slot_headroom_after_1024_output": {
+            "2048": -549,
+            "4096": 1499,
+            "8192": 5595
+          }
+        }
+      },
+      "unchanged_prefix_tokens": 558,
+      "changed_input_tokens": 113,
+      "shared_slot_headroom_by_output_allowance": {
+        "2048": {
+          "256": 219,
+          "384": 91,
+          "512": -37,
+          "768": -293,
+          "1024": -549
+        },
+        "4096": {
+          "256": 2267,
+          "384": 2139,
+          "512": 2011,
+          "768": 1755,
+          "1024": 1499
+        }
+      }
+    },
+    "qwen4-35b-q4": {
+      "template_sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+      "arms": {
+        "second-native-request-deduplicated": {
+          "presentation": "second-native-request-deduplicated",
+          "request_sha256": "154ac064f1b5f7c3020a796f179f2d4e689f349fe7495370d291a6dc942470d1",
+          "render_sha256": "09d8a66699d03f53473dfa939f98dd350a63a581184c76590eda37617be352e9",
+          "token_vector_sha256": "82eb0c7d76688276ab1b2043d57c76d8fc80c28e07c6cd8714149ea877b4d735",
+          "render_bytes": 5752,
+          "prompt_tokens": 1527,
+          "slot_headroom_after_1024_output": {
+            "2048": -503,
+            "4096": 1545,
+            "8192": 5641
+          }
+        },
+        "second-native-request-router-corrected": {
+          "presentation": "second-native-request-router-corrected",
+          "request_sha256": "1376035bc73dd0d05b01f76ae651e77246fea9da1838134470a7ed0da2e3912f",
+          "render_sha256": "17f5f0b813f6bfd206cfe722734a650558b7744b7caa230860a6c205a0321230",
+          "token_vector_sha256": "34e8e8f710b0f5a90f1b72c18de2319ac5915cf14fc7dda2fb85efb113847eb2",
+          "render_bytes": 6120,
+          "prompt_tokens": 1641,
+          "slot_headroom_after_1024_output": {
+            "2048": -617,
+            "4096": 1431,
+            "8192": 5527
+          }
+        }
+      },
+      "unchanged_prefix_tokens": 601,
+      "changed_input_tokens": 114,
+      "shared_slot_headroom_by_output_allowance": {
+        "2048": {
+          "256": 151,
+          "384": 23,
+          "512": -105,
+          "768": -361,
+          "1024": -617
+        },
+        "4096": {
+          "256": 2199,
+          "384": 2071,
+          "512": 1943,
+          "768": 1687,
+          "1024": 1431
+        }
+      }
+    }
+  },
+  "native_followup": {
+    "state_at_capture": "registered and waiting for exact predecessor closures",
+    "launch_plan_sha256": "71f8c64458da5bf1ce588e06314828c93f91839f6575b18bb405585e8bd700e8",
+    "cpu_context_tokens": 2048,
+    "answer_allowance": 384,
+    "cache_k": "q8_0",
+    "cache_v": "q8_0",
+    "working_set_cap_gib": 0.75,
+    "start_min_ram_gib": 4.75,
+    "start_min_commit_gib": 8,
+    "stop_min_ram_gib": 3.0,
+    "input_tokens": [
+      1460,
+      1573
+    ],
+    "new_tool_calls_planned": 0,
+    "native_requests_observed_for_this_pair": 0
+  },
+  "earlier_compact_admission": {
+    "state": "rapid available-memory change after inventory exited prior observer before any lease or worker",
+    "prior_prelease_receipt_sha256": "e1073878d291fa78fbcb8442b2d6d22050b6f20edb894b8a44fff5882007afaa",
+    "recovery": "transient post-inventory changes now return to sampling with the same memory constraints"
+  }
+}
