@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the model checklists while native jobs wait for admission.** Graded eleven exact archived identifier replies under the frozen rubric. Documented the sentence-period issue separately, verified the two open translation replies and saved the disambiguated follow-up prompt. The original strict and human-review outcomes remain intact. [Indic review](../reports/2026-12-13-indic-command-and-translation-archive-review.json)
+
 **13 December · continue with the verified inference and grading queues waiting on RAM.** Used the sealed K2 response to distinguish a visible tool-syntax echo from an attempted JSON answer. Verified all six archived source bodies and exercised ten controlled prompts in the exact native template, including changed and omitted material. The original benchmark grade remains unset, and the new arms are prepared for actual inference. [Measured offline controls](../reports/2026-12-13-k2-archived-tool-echo-and-final-render.json)
 
 **13 December · carry on with safe RAM review and the full model checklist.** Checked the live inference scopes and confirmed Ollama reported zero loaded models. Bound the waiting 0.8B grader to the current three exact native waiters with the prior memory thresholds. Verified the archived Qwen3-8B JavaScript and prepared its confined assertion inputs. The roster now links the measured 8B follow-ups. No candidate was executed during the source review. [Exact evidence](../reports/2026-12-13-qwen3-8b-worker-pool-source-and-grade-queue.json)

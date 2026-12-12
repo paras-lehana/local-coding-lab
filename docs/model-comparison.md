@@ -1,5 +1,13 @@
 # Current model comparison
 
+**13 December · reassess the Indic command-copy miss.** Across eleven exact
+archived configurations, Qwen4 Q4, Qwen3-4B Instruct Q6 and Qwen3-8B Q4 passed
+the unchanged command-copy rubric. Qwen3.5-9B's only miss was the prompt's
+terminal period. The same punctuation appears inside the fenced Qwen3.5-2B
+and Coder-7B answers. Those two models separately delivered strict JSON
+translations that each passed six meaning criteria in Codex review. Their
+original broader Indic grades stand. [Archived results and follow-up prompt](../reports/2026-12-13-indic-command-and-translation-archive-review.json)
+
 **13 December · refine K2's terminal source-workflow outcome.** Its archived
 q8 replay emitted six unexecuted read calls as visible text after all six
 source bodies were supplied. It never delivered the requested JSON facts.

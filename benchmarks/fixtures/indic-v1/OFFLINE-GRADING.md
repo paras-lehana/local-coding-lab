@@ -55,3 +55,24 @@ grade. INDIC-08 receives schema and literal-name checks but remains
 therefore explicitly partial and never emits an eight-case accuracy percentage.
 Human/isolated results must be separate evidence linked to the unchanged answer
 hash; this adapter has no override that can turn them into fabricated passes.
+
+## Command-copy punctuation diagnostic
+
+Eleven archived INDIC-03 replies were scored on the original fixture. A
+separate source review records whether the command retained the terminal
+period from the prompt. A complete single Markdown fence can be inspected
+as an inner diagnostic. The original JSON and exact-copy results stand.
+[Archived review](../../../reports/2026-12-13-indic-command-and-translation-archive-review.json)
+
+For a separately labeled follow-up, replace the single literal
+`command: npm run type-check .` in the prompt with this wording.
+
+```text
+command between brackets (brackets are delimiters): [npm run type-check].
+```
+
+Keep the rest of the prompt, expected output, model profile, seed and
+generation budget fixed. The prepared replacement prompt's UTF-8 SHA-256
+is `2cfe1ae0a7172b1df96170cbaf81439bce36d8695e9e83f8cc180e3bfdbfebd5`.
+Record the new prompt under its own condition. Compare raw JSON and exact
+command, path and identifier fidelity.
