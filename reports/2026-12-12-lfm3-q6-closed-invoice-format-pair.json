@@ -1,0 +1,266 @@
+{
+  "schema": "local-coding-lab-lfm3-invoice-format-pair-closeout-v1",
+  "recorded_at": "2026-12-12T13:51:37+05:30",
+  "format_pair_result_sha256": "e4abb55b4d8c8637f90b41019b5ac2f1fddb6dc0afd9caad50ab28d6fc58bbb3",
+  "generic_source_review_sha256": "0fed2c2ceee750799d5d74cab726040d5dff30e683f45dcad384b969689b567b",
+  "same_api_visible_bytes": true,
+  "same_unchanged_python_by_filename": true,
+  "same_serialized_input": true,
+  "control_settings": {
+    "working_set_cap_gib": 1.0,
+    "kv": "CPU f16",
+    "slot_tokens": 8192,
+    "thinking": false,
+    "seed": 73,
+    "total_output_cap": 3072,
+    "whole_prompt_deadline_seconds": 1200
+  },
+  "native_cases": {
+    "generic_object": {
+      "state": "complete",
+      "request_sha256": "ebbe458f69a0d385492177477a52d2fc60fb412719ed0678cfa16b87a0585226",
+      "render_sha256": "1531b5a6be5276d4552c737d5da2838fb9ce84cac3c8f4fa02756bb88c266593",
+      "constraint": {
+        "type": "json_object"
+      },
+      "stream": {
+        "sse_records": 589,
+        "sse_verified_prefix_bytes": 184140,
+        "sse_prefix_sha256": "31ab07a2eb969a13388e2283db58d8909d2510bf18f981a72f43632c38849557",
+        "sse_first_seconds": 5.235000000015134,
+        "sse_last_seconds": 353.48500000001513,
+        "first_visible_seconds": 5.235000000015134,
+        "first_reasoning_seconds": null,
+        "visible_characters": 2100,
+        "reasoning_characters": 0,
+        "visible_sha256": "390de0f610433c85fe950bd1aee8c2b73a88b99fd834fb6317b5529aa799c406",
+        "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "finish_markers": [
+          "stop"
+        ],
+        "tool_fragments": 0,
+        "usage": {
+          "completion_tokens": 588,
+          "prompt_tokens": 245,
+          "total_tokens": 833,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timing": {
+          "cache_n": 0,
+          "prompt_n": 245,
+          "prompt_ms": 5175.166,
+          "prompt_per_token_ms": 21.123126530612247,
+          "prompt_per_second": 47.341476582586914,
+          "predicted_n": 588,
+          "predicted_ms": 348242.578,
+          "predicted_per_token_ms": 593.2582248722316,
+          "predicted_per_second": 1.6856066348096013
+        }
+      },
+      "same_unconstrained_payload": true,
+      "behavior_grade": null,
+      "finish": "stop",
+      "case_sha256": "c372ed41397fcae8c80d94a453ee914943832a4cb70f7d5f38f68b17c5836210",
+      "response_sha256": "43ad83dd5203399dba8a1349d5ad5012d3654c840133d5d4ee829fb511562c05",
+      "wall_seconds": 353.48500000001513,
+      "exact_raw_file_map": true,
+      "unchanged_files": {
+        "invoice.py": {
+          "source_sha256": "c5f67911b492ae677bd4d7a0ebf706ba61bd3506f37ca5f1b8c147ba34295af0",
+          "source_bytes": 1856,
+          "python_parses": true,
+          "unbound_global_candidates": [],
+          "module_functions": [
+            "invoice_total"
+          ],
+          "call_lines": {
+            "Decimal": [],
+            "to_cents": [
+              14
+            ],
+            "quantize": [],
+            "float": []
+          }
+        },
+        "money.py": {
+          "source_sha256": "25aba1f89c55abfe1a1250e45aefe45d592657a1d2593122f3d64abf41698a3d",
+          "source_bytes": 166,
+          "python_parses": true,
+          "unbound_global_candidates": [],
+          "module_functions": [
+            "to_cents"
+          ],
+          "call_lines": {
+            "Decimal": [
+              4,
+              5
+            ],
+            "to_cents": [],
+            "quantize": [
+              5
+            ],
+            "float": []
+          }
+        }
+      }
+    },
+    "typed_two_file_map": {
+      "state": "complete",
+      "request_sha256": "01f1d25325953923e43bf1a09e561cdcdd8639c62c91e53bf767642945fd3932",
+      "render_sha256": "1531b5a6be5276d4552c737d5da2838fb9ce84cac3c8f4fa02756bb88c266593",
+      "constraint": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "invoice_files",
+          "strict": true,
+          "schema": {
+            "type": "object",
+            "properties": {
+              "money.py": {
+                "type": "string"
+              },
+              "invoice.py": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "money.py",
+              "invoice.py"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "stream": {
+        "sse_records": 589,
+        "sse_verified_prefix_bytes": 184054,
+        "sse_prefix_sha256": "07b8185068e232165fd3a256536d3be4bec69122da331ce472f4075143a4250e",
+        "sse_first_seconds": 5.5939999999827705,
+        "sse_last_seconds": 350.14100000000326,
+        "first_visible_seconds": 5.5939999999827705,
+        "first_reasoning_seconds": null,
+        "visible_characters": 2100,
+        "reasoning_characters": 0,
+        "visible_sha256": "390de0f610433c85fe950bd1aee8c2b73a88b99fd834fb6317b5529aa799c406",
+        "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "finish_markers": [
+          "stop"
+        ],
+        "tool_fragments": 0,
+        "usage": {
+          "completion_tokens": 588,
+          "prompt_tokens": 245,
+          "total_tokens": 833,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timing": {
+          "cache_n": 0,
+          "prompt_n": 245,
+          "prompt_ms": 5525.28,
+          "prompt_per_token_ms": 22.55216326530612,
+          "prompt_per_second": 44.341644224365105,
+          "predicted_n": 588,
+          "predicted_ms": 344547.626,
+          "predicted_per_token_ms": 586.9635877342419,
+          "predicted_per_second": 1.7036831941486081
+        }
+      },
+      "same_unconstrained_payload": true,
+      "behavior_grade": null,
+      "finish": "stop",
+      "case_sha256": "f8335c5bf2abfb4faf39cedc3b4732f3420deee9848213deb91352e5db0ea18d",
+      "response_sha256": "7ffb4fe6a2428bdb655cef443bfc730ca04679b26540fea9f9a5d115dddda764",
+      "wall_seconds": 350.14100000000326,
+      "exact_raw_file_map": true,
+      "unchanged_files": {
+        "invoice.py": {
+          "source_sha256": "c5f67911b492ae677bd4d7a0ebf706ba61bd3506f37ca5f1b8c147ba34295af0",
+          "source_bytes": 1856,
+          "python_parses": true,
+          "unbound_global_candidates": [],
+          "module_functions": [
+            "invoice_total"
+          ],
+          "call_lines": {
+            "Decimal": [],
+            "to_cents": [
+              14
+            ],
+            "quantize": [],
+            "float": []
+          }
+        },
+        "money.py": {
+          "source_sha256": "25aba1f89c55abfe1a1250e45aefe45d592657a1d2593122f3d64abf41698a3d",
+          "source_bytes": 166,
+          "python_parses": true,
+          "unbound_global_candidates": [],
+          "module_functions": [
+            "to_cents"
+          ],
+          "call_lines": {
+            "Decimal": [
+              4,
+              5
+            ],
+            "to_cents": [],
+            "quantize": [
+              5
+            ],
+            "float": []
+          }
+        }
+      }
+    }
+  },
+  "owned_scope_closures": {
+    "generic_object": {
+      "native_receipt_sha256": "5abf125ac0dc79fc5462eed72781f2daacb8442cc6462e5cbc6eeefedf433ca4",
+      "native_result_sha256": "65bf72d49ae830fb62da47cfd67bc3ecb790a566d42619505a0710839c39d738",
+      "monitored_event_sha256": "933f94cdb1130893de5e783ac0a61089983955cfa32a8decc9cc46ea7a31abf5"
+    },
+    "typed_two_file_map": {
+      "native_receipt_sha256": "0036a91a2a4f6c0da0c58920b38cb7fab3d855e4cf833609a6b865d405296ef1",
+      "native_result_sha256": "636f2389427ca7443ed056bbf714b43c967179260634d2c1d0cc4ab03ea0eee5",
+      "monitored_event_sha256": "933f94cdb1130893de5e783ac0a61089983955cfa32a8decc9cc46ea7a31abf5"
+    }
+  },
+  "isolated_behavior_checks_for_these_responses": null,
+  "additive_ledger_preflight": {
+    "receipt_sha256": "65671ef2369eaf5a6978bdff2c6b3867f0e55cc6104ad37b71c7dc3b678af016",
+    "canonical_index_sha256": "36db90f7b76a0644a8d8c650cebe6dac83959cc2b1a87af645153d598a5bd0ba",
+    "reviewed_rows": [
+      {
+        "id": "lfm3-1.7b-qad-q4-0.cpu8k-f16-ws1-thinking-off-ttl_lru-dec12-precision.r1",
+        "outcome": "output-limited",
+        "integrity_sha256": "b6a7f5abeeeb54ba2e1a25ef1f1e1fc8a00e01936721a606302c0a8e0d90e29d"
+      },
+      {
+        "id": "lfm3-1.7b-qad-q4-0.cpu8k-f16-ws1-thinking-off-multi_file-dec12-precision.r1",
+        "outcome": "output-limited",
+        "integrity_sha256": "a0bbd01ce95f169c4ea28aaf132d91197689be1847a9e6193b7ee4acac05d0de"
+      },
+      {
+        "id": "lfm3-1.7b-qad-q4-0.cpu8k-f16-ws1-thinking-off-sql_islands-dec12-precision.r1",
+        "outcome": "output-limited",
+        "integrity_sha256": "9edf4c421114c13c74bdb86805e425f60913795e4c39662279a153c2d5ec9d6d"
+      },
+      {
+        "id": "lfm3-1.7b-q6-k.cpu8k-f16-ws1-thinking-off-invoice-generic-json-dec12.r1",
+        "outcome": "completed",
+        "integrity_sha256": "9368d8900f6ad9448395d25d7a17be9547dc64f3a4c5a6f94953d1ce870fda5b"
+      }
+    ],
+    "operator_sha256": "a289755231f8d3d4401ceed3e63368fb09575f521758efd2e2bdde149a98f88b",
+    "merged_into_published_table": false
+  },
+  "next_registered_scope": {
+    "scope": "Qwen4 same-table lookup view and missing-table rejection",
+    "waiting_registration_sha256": "b8d1f11841850d41ddbfd668c03286f5bc52ee1a0498931f213f6e5749984ccd",
+    "outcome_at_recording": null
+  }
+}

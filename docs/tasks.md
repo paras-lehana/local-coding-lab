@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December.** Both LFM3 Q6_K invoice format arms stopped at **588 output tokens** with byte-identical API text and unchanged Python. Both Windows Jobs closed with matching monitored event records. Preflight verified four additive ledger rows from QAD and generic JSON. Their publication and the typed row follow the existing matrix export. The serial queue advanced to the compiled Qwen4 lookup-table check. [Exact pair and handoff](../reports/2026-12-12-lfm3-q6-closed-invoice-format-pair.json)
+
 **12 December.** LFM3 Q6_K's generic JSON invoice ended normally in **353.49 s** with the exact two paths and parseable Python. Source review found in-loop rounding, an unused tax argument, a Boolean-quantity validation gap and a missing return. The original API reply is preserved for isolated grading. The typed two-file arm started on the same exact input after the first Job closed. [Verified generic closure and typed dispatch](../reports/2026-12-12-lfm3-q6-generic-json-invoice-closeout.json)
 
 **12 December.** Qwen4's isolated Continue retry deferred at **6.58 GiB** peak across 31 samples against **7.0 GiB** required. No new editor request was sent. The serial queue then completed Bolt's held-out isolated constructor checks. Its code rejects Boolean capacity but allows NaN TTL and retains the entry after time advances. The LFM3 Q6 invoice format pair advanced to RAM admission. [Exact RAM decision, source pin and handoff](../reports/2026-12-12-qwen4-passive-ram-and-bolt74-held-out-constructor.json)
