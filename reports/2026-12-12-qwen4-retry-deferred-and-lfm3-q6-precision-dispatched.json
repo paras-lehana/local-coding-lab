@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-12",
+  "qwen4_editor": {
+    "outcome": "capacity-deferred-before-workbench",
+    "decision_sha256": "cf1a49c7f158fe4552759163c8dba428bc7524b24d1ef65d2be8297d112c5f6c",
+    "samples": 31,
+    "available_ram_gib_peak": 5.304470062255859,
+    "required_at_least_gib": 7.0,
+    "native_requests": 0
+  },
+  "published_ledger": {
+    "attempts": 1553,
+    "configurations": 1690,
+    "adoption_report": "reports/2026-12-12-bolt74-native-files-and-ttl-canonical-adoption.json",
+    "adoption_sha256": "d2b51d60cc27226f6ea3d9e5027f39bf4982fb798f5d4d1e4f4bb7f58e4347cf"
+  },
+  "lfm3_comparison": {
+    "plan_sha256": "fefb39f8e7bb4905c1dd927aea2b7fe8ad90ec0c2e344c7d364a6c3839fabb15",
+    "operator_sha256": "acd0265bd47ab0a0d7a8a2aafc81e9731470ccbf3000ff2f8d07ff60fbf03f7e",
+    "precision_order": [
+      "Q6_K",
+      "Q4_K_M",
+      "QAD-Q4_0"
+    ],
+    "all_cases": [
+      {
+        "id": "ttl_lru",
+        "text_sha256": "3383e1e24fb23965296b15aaa4bc9f1c4a565f6aa16e92aba92ae56d33110c61",
+        "thinking": false
+      },
+      {
+        "id": "multi_file",
+        "text_sha256": "80703e56f04186bc02b51ead777eb5ffb2f243abd3bd941e2ac66d669da04fcf",
+        "thinking": false
+      },
+      {
+        "id": "sql_islands",
+        "text_sha256": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+        "thinking": false
+      }
+    ],
+    "resident_ceiling_gib": 1.0,
+    "launch_floor_gib": 5.0,
+    "running_stop_floor_gib": 3.0,
+    "native_slot": {
+      "context_tokens": 8192,
+      "kv": "CPU f16",
+      "gpu_layers": 0,
+      "slots": 1
+    },
+    "fresh_native_available_ram_gib": 5.353065490722656
+  },
+  "first_case": {
+    "variant": "Q6_K",
+    "artifact": {
+      "filename": "LFM3-1.7B-Q6_K.gguf",
+      "bytes": 1427638304,
+      "sha256": "54e1bd947c77167823d45bf495f1c3e2d226ca7fb242f83cfa141ee3a6ab55c6",
+      "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/LFM3-1.7B-Q6_K.gguf",
+      "filename_on_e": "LFM3-1.7B-Q6_K.gguf",
+      "recorded_transfer_sha256": "0088495ad4f66ba6f7b74f22f048d3b3119976babde03d161a10c361d456d67b"
+    },
+    "observer_scope": "owned CPU native",
+    "request_sha256": "b54ff559466ae44f01efc52f6775d9de47b6cc62bf6c83be609bc223cc262fab",
+    "native_render_sha256": "86d0f90c65b7ec7491a6b2ba44dd34adaefdbeb796adc332b475da2b39d66b3f",
+    "input_tokens": 178,
+    "thinking": false,
+    "output_limit": 3072,
+    "whole_prompt_deadline_seconds": 1200,
+    "cpu_attention_kv_mib": 101.0,
+    "cpu_recurrent_state_mib": 0.61,
+    "available_ram_at_readiness_gib": 4.3960113525390625,
+    "working_set_at_readiness_gib": 0.9999923706054688,
+    "isolated_grade_at_dispatch": null
+  }
+}
