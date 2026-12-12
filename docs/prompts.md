@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December.** Bolt 74B thinking off returned **5/6 exact source files** in the live tool workflow. It reached the **1,200 s** deadline before the local override was read or a final answer arrived. The file workflow remains unscored. Thinking on has started with the same **630-token** input length and the verified different effort render. [First arm result and thinking-on handoff](../reports/2026-12-12-bolt74-six-files-thinking-off-deadline.json)
+
 **12 December.** Bolt 74B returned the exact `.github/copilot-instructions.md` tool result after `AGENTS.md`. The second request's **866 input tokens** used **656 cached prefix tokens** and evaluated **210 new tokens** in **129.12 s**. The cold **630-token** opener took **364.62 s** to prefill. These are consecutive tool turns with different inputs. The final six-file grade stays open. The same six Python and TypeScript cases are queued again after the compact Qwen4 retry. [Native prefix reuse](../reports/2026-12-12-bolt74-native-file-tool-prefix-reuse.json)
 
 **12 December.** The first Bolt tool call used the exact `AGENTS.md` path. The next live request carried the benchmark's line-numbered tool response, bound to the original call ID. The opening prompt used a cold slot. The second request enables prefix reuse, with actual reused tokens pending. [Live file-return and queue evidence](../reports/2026-12-12-bolt74-first-live-file-return-and-cooldown-queue.json)

@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-12",
+  "scope": "One bounded Bolt 74B live six-file arm before continued effort comparison",
+  "available_source_count": 6,
+  "exact_reads_fed_back": [
+    {
+      "source": "AGENTS.md",
+      "input_tokens": 630,
+      "cached_tokens": 0,
+      "new_tokens": 630,
+      "prefill_seconds": 364.616545,
+      "decode_tokens_per_second": 0.4197996028469711
+    },
+    {
+      "source": ".github/copilot-instructions.md",
+      "input_tokens": 866,
+      "cached_tokens": 656,
+      "new_tokens": 210,
+      "prefill_seconds": 129.119189,
+      "decode_tokens_per_second": 0.4256976471393054
+    },
+    {
+      "source": ".claude/CLAUDE.md",
+      "input_tokens": 1039,
+      "cached_tokens": 896,
+      "new_tokens": 143,
+      "prefill_seconds": 90.183312,
+      "decode_tokens_per_second": 0.43276165566704344
+    },
+    {
+      "source": "docs/policies/runtime.md",
+      "input_tokens": 1227,
+      "cached_tokens": 1069,
+      "new_tokens": 158,
+      "prefill_seconds": 93.883447,
+      "decode_tokens_per_second": 0.42400739565814
+    },
+    {
+      "source": "docs/hosts/studio.md",
+      "input_tokens": 1399,
+      "cached_tokens": 1255,
+      "new_tokens": 144,
+      "prefill_seconds": 88.26742,
+      "decode_tokens_per_second": 0.4189282742288843
+    }
+  ],
+  "missing_source_paths": [
+    "docs/policies/local-overrides.md"
+  ],
+  "outcome": "deadline",
+  "wall_seconds": 1200.1560000000172,
+  "executable_or_instruction_grade": null,
+  "final_answer_streamed": false,
+  "last_request_stream_bytes": 0,
+  "collection_sha256": "8c812045b1107389e70697412fee2d4941d3746dc6880f043ea51c5b63207251",
+  "on": {
+    "status": "started",
+    "actual_opening_tokens": 630,
+    "opening_render_sha256": "04999b81485e6593eaef5d99873ee6b095cbc3e3e556d35c7215e7d71cf01e5a",
+    "opening_request_sha256": "43fc2726fcac0d978ff00f6953b12887e8924819517e619ff008993c2bfe54cb"
+  },
+  "same_context_and_profile": {
+    "cpu_cache": "f16",
+    "context_tokens": 8192,
+    "resident_cap_gib": 2.5
+  },
+  "sources": [
+    "reports/2026-12-12-bolt74-autonomous-six-file-native-plan.json",
+    "reports/2026-12-12-bolt74-native-file-tool-prefix-reuse.json"
+  ]
+}
