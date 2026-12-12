@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December ? close the matched GPT-OSS SQLite effort comparison.** The high arm reached **1,200 s** with no visible SQL. The owned 4K CPU slot closed cleanly. Bolt 74B's serial controller moved on to its fresh RAM and exact storage checks. Low and medium completed and are queued for unchanged isolated grades. [Three-arm closeout](../reports/2026-12-12-gpt-oss20b-harmony-sql-effort-closeout.json)
+
 **12 December · register the actual Continue retry after the archive replay.** Preserved the reviewed Qwen4 CPU 8K configuration, **3.0 GiB** working set, and **9.0 GiB** idle admission. Rechecked exact source and renderer tool IDs. The owned synthetic editor session waits for the direct-history scope to close or defer. [Queued same-conversation workflow](../reports/2026-12-12-qwen4-live-editor-after-history-replay-preflight.json)
 
 **12 December · measure the high-effort window and register the next Qwen4 test.** Verified all three GPT-OSS windows against the same owned listener and the exact matched requests. The high-effort window recorded **53.56 MiB/s** median E: reads. The live high request retains the same deadline. Registered a native Qwen4 history replay that toggles old reasoning and grades the changed label and chat marker after the GPT-OSS isolated grades, with fresh RAM admission. [GPT-OSS windows](../reports/2026-12-12-gpt-oss20b-harmony-three-effort-paging.json) · [Qwen4 native replay](../reports/2026-12-12-qwen4-saved-history-thinking-native-replay-preflight.json)

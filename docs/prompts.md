@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December ? close the matched GPT-OSS SQLite effort comparison.** Rechecked all three request preimages and stream records against the signed owned closeout. The high stream contained reasoning only and ended at the benchmark deadline. The automatic Bolt retry took over the queue. [Verified request and stream records](../reports/2026-12-12-gpt-oss20b-harmony-sql-effort-closeout.json)
+
 **12 December · keep the live Qwen4 changed-rule test in the queue.** Verified the earlier saved patch evidence and checked the same renderer tool controls, CPU profile and admission against the prior deferral. Registered the next owned Continue workbench after the direct replay. [Live preflight](../reports/2026-12-12-qwen4-live-editor-after-history-replay-preflight.json)
 
 **12 December · continue the comparison across models.** Verified the high-effort paging record from the owned GPT-OSS job. Took the Qwen4 saved-history question from offline rendering to a registered native comparison with the exact updated source and matching requests. Kept the actual Continue changed-rule workflow open separately. [Paging windows](../reports/2026-12-12-gpt-oss20b-harmony-three-effort-paging.json) · [Archive and runtime pins](../reports/2026-12-12-qwen4-saved-history-thinking-native-replay-preflight.json)

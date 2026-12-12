@@ -1,0 +1,211 @@
+{
+  "schema": "local-coding-lab/gpt-oss-harmony-sql-closeout-v1",
+  "date": "2026-12-12",
+  "task": "frozen-coding-v1/sql_islands",
+  "profile": {
+    "review_date": "2026-12-12",
+    "task": "frozen-coding-v1/sql_islands",
+    "suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "same_prompt_sha256": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+    "request_payload_sha256": {
+      "low": "32d64116bbe8003eaf1a6fe4cb453f0751f8003f107856efd711f6cedcf6f525",
+      "medium": "96bed559b20476802a73b5728a86f2a281315665b2457acc885752b0bfeace17",
+      "high": "528ee7b5c7871b22a3f26f91c2a1f072fd49d80e43cde32a9112adf542032840"
+    },
+    "native_script_sha256": "9eb0db4f7113bd5beea37f932eee47e661e2c27d1741bdcc6e1f52bdfd3fa48f",
+    "first_native_reference": "reports/2026-12-12-gpt-oss20b-mxfp4-first-literals.json",
+    "first_native_reference_sha256": "947a28b4e44394986674fbc2be6018d80f6488c6092c6f4acf014eefdc35fdae",
+    "render_and_dispatch_router_sha256": "01392468926e7975e2cbc7fc484918e797de715d279b0b8ce7cbf7a35ecd9459",
+    "effort_parser_source_sha256": "120dd1e035a40851a1c045b512b7f0627539e5bc74319cb2dc362328778f1dc0",
+    "native_args_sha256": "9b44f2c56ebc1978c9b7fd96a655088aa7f55be6a68d1f8496eeae48cc690d07",
+    "context_tokens": 4096,
+    "resident_ceiling_gib": 2.5,
+    "memory_floors": {
+      "load_min_ram_free_gib": 6.5,
+      "load_min_commit_available_gib": 10,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "seed": 73,
+    "temperature": 0,
+    "maximum_total_generated_tokens": 2048,
+    "whole_prompt_deadline_seconds_per_arm": 1200,
+    "order": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "cpu_only_one_slot": true,
+    "prefix_reuse": false,
+    "fresh_process_per_arm": false,
+    "queue": "After the owned compact Bolt scope closes or defers",
+    "measurement_scope": "Fixed-order within one process. OS weight residency can differ across arms. Strict source and isolated behavior require subsequent review.",
+    "at_preflight_native_requests_dispatched": 0
+  },
+  "owned_closeout": {
+    "outcome": "closed",
+    "cases": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "result_sha256": "e566441a155a86e99935ee2ba71e6987708fbd5809f120cf6d011642f889cf98",
+    "owned_job_sha256": "7a327c538805f5be14995eea4f491621f36a6fc3462ee6045baaa5a03bf9d58b"
+  },
+  "arms": {
+    "low": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "error": null,
+      "render": {
+        "tokens": 165,
+        "normalized_render_sha256": "82704610b3e49efe006b63c059d7665ca2034096c9c285c069a3d44a8103004d",
+        "render_sha256": "f7f805d21dedf9672a4e9c2515bcf4510cb645860b5e6e8da80d486cdd55a54b",
+        "effort": "low"
+      },
+      "usage": {
+        "completion_tokens": 407,
+        "prompt_tokens": 165,
+        "total_tokens": 572,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 165,
+        "prompt_ms": 35046.667,
+        "prompt_per_token_ms": 212.40404242424242,
+        "prompt_per_second": 4.7080083250141875,
+        "predicted_n": 407,
+        "predicted_ms": 370736.153,
+        "predicted_per_token_ms": 913.1432339901478,
+        "predicted_per_second": 1.095118446676011
+      },
+      "wire": {
+        "wall_seconds": 405.85899999999674,
+        "finish_reason": "stop",
+        "first_event_seconds": 35.125,
+        "first_content_seconds": 228.34400000001187,
+        "error": null
+      },
+      "request_sha256": "1795e15a2b8fee99caae60ce64fa768a0cc624d4ae0af93a9c362a26ba03d382",
+      "response_sha256": "edf39550280b74e7e13a94b9c1e4900ff89733d3fc8f0541faaf6ee2691bbcba",
+      "case_receipt_sha256": "6a9c330bab86b100f72ad1ca849b4774a92a943b7ace5849e177135933bf0b44",
+      "stream": {
+        "full_file_sha256": "7a4a6aadb30773d15e36c3a78698e3fbb5a11566096decc4c5fe01ac2940323b",
+        "event_rows": 400,
+        "finish_markers": [
+          "stop"
+        ],
+        "first_event_seconds": 35.125,
+        "first_visible_seconds": 228.34400000001187,
+        "last_event_seconds": 405.85899999999674,
+        "visible_character_count": 761,
+        "reasoning_character_count": 900,
+        "visible_sha256": "e7d8ba14d33eede5c7e577f14b2ce278a03dfb3dfde08813515f863d88da0ddf",
+        "complete_last_line": true
+      },
+      "isolated_grade": null
+    },
+    "medium": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "error": null,
+      "render": {
+        "tokens": 165,
+        "normalized_render_sha256": "82704610b3e49efe006b63c059d7665ca2034096c9c285c069a3d44a8103004d",
+        "render_sha256": "84ea58130af831b78ca2022cec0b5fc7a4232eaf2ef91b72bf7a7e4d42fdf6a3",
+        "effort": "medium"
+      },
+      "usage": {
+        "completion_tokens": 1033,
+        "prompt_tokens": 165,
+        "total_tokens": 1198,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 165,
+        "prompt_ms": 32264.185,
+        "prompt_per_token_ms": 195.54051515151517,
+        "prompt_per_second": 5.114029689576848,
+        "predicted_n": 1033,
+        "predicted_ms": 971837.525,
+        "predicted_per_token_ms": 941.7030281007752,
+        "predicted_per_second": 1.0619058983136094
+      },
+      "wire": {
+        "wall_seconds": 1004.2189999999828,
+        "finish_reason": "stop",
+        "first_event_seconds": 32.375,
+        "first_content_seconds": 806.5939999999828,
+        "error": null
+      },
+      "request_sha256": "0061b6dc486454060695b988ca00c23595aff44379a2fb022738808a40f1b9d7",
+      "response_sha256": "d067735c885d9352d6d51687398951e2f7bf7b0bf0755e4101d75455d748c1c1",
+      "case_receipt_sha256": "afa3b7de332102387c1852fff0af311903c3f888f26ab4883bbf2f717dd643f3",
+      "stream": {
+        "full_file_sha256": "4f5e595b7cd90aa3e60e0aab4afe2ae42904a5864a94163dceb1987e8307dd6e",
+        "event_rows": 1026,
+        "finish_markers": [
+          "stop"
+        ],
+        "first_event_seconds": 32.375,
+        "first_visible_seconds": 806.5939999999828,
+        "last_event_seconds": 1004.2030000000086,
+        "visible_character_count": 896,
+        "reasoning_character_count": 3400,
+        "visible_sha256": "b3794546ad1049fb6ad7723190739654ef3fa29eb48c33588e9d8b38449ee962",
+        "complete_last_line": true
+      },
+      "isolated_grade": null
+    },
+    "high": {
+      "status": "incomplete",
+      "finish_reason": null,
+      "error": "whole_prompt_deadline",
+      "render": {
+        "tokens": 165,
+        "normalized_render_sha256": "82704610b3e49efe006b63c059d7665ca2034096c9c285c069a3d44a8103004d",
+        "render_sha256": "db98907a649c5bc952b4acf3eed8dfe17e401ed280372ce6c5850357617014c1",
+        "effort": "high"
+      },
+      "usage": null,
+      "native_timing": null,
+      "wire": null,
+      "request_sha256": "68659e848f8fc21942a2c81cb2d435ff814b3f297dd08a145a0b396ffd8f2424",
+      "response_sha256": null,
+      "case_receipt_sha256": "e8feed6e61007f4da76068ff6b53e82fdc0110d71f4d4f1befe1cee912896bb1",
+      "stream": {
+        "full_file_sha256": "d71b93da9c4ff6cb04632c90c4d90d7dfe99ce46a35d3d80580096585cab9d2c",
+        "event_rows": 1240,
+        "finish_markers": [],
+        "first_event_seconds": 42.35999999998603,
+        "first_visible_seconds": null,
+        "last_event_seconds": 1199.2969999999914,
+        "visible_character_count": 0,
+        "reasoning_character_count": 5218,
+        "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete_last_line": true
+      },
+      "isolated_grade": null,
+      "native_cancellation_counter": {
+        "generated_tokens": 1244,
+        "decode_tokens_per_second": 1.07,
+        "native_log_sha256": "9a66791708c0ed18b45b97a5f07b1762db152c5266c438d0b686affdfa2680a1"
+      }
+    }
+  },
+  "interpretation": {
+    "low": "Strict source format failed. Reviewed SQL uses the immediately previous end and can misgroup nested intervals.",
+    "medium": "Strict source format passed. Reviewed SQL uses the running maximum of earlier endpoints. Isolated behavior grade pending.",
+    "high": "The client reached its 1200-second deadline during reasoning. It received no visible SQL or terminal finish marker. No correctness score.",
+    "comparison_limit": "Single fixed-order SQLite case in one process. Windows weight residency can differ across arms. Stream events differ from native token counts."
+  }
+}

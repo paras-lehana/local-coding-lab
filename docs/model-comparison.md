@@ -1,5 +1,7 @@
 # Current model comparison
 
+**12 December ? close the matched GPT-OSS SQLite effort comparison.** With one CPU slot, the same **165-token** request and a **2.5 GiB** resident cap, low finished in **405.86 s**, medium in **1,004.22 s**, and high reached **1,200 s** without visible SQL. Medium met the query-only contract and addressed the nested-interval error on source review. Isolated grades for both completed answers are pending. [Exact matched results](../reports/2026-12-12-gpt-oss20b-harmony-sql-effort-closeout.json)
+
 **12 December · GPT-OSS medium addresses the nested-interval error in source review.** The unchanged medium reply uses a running earlier maximum and passed the query-only format. It completed in **1,004.22 s**, against **405.86 s** for low at the same **165-token** input and **2.5 GiB** cap. Both replies await isolated behavior scores. [Verified response evidence](../reports/2026-12-12-gpt-oss20b-harmony-medium-sql-source-review.json)
 
 **12 December · Flint 1.1 publisher sampler isolated grades.** Against greedy at the same native profile, the sampler's Python reply completes sooner and falls from **34/34 to 4/34** behavior checks. All 30 operation traces fail on the returned cache. Both TypeScript answers score **24/26**, but the publisher sampler fails strict compilation and the explicit-undefined default case. The sampler's SQLite answer reached its output limit. [Exact isolated grades and source hashes](../reports/2026-12-12-flint11-publisher-sampler-isolated-grades.json)
