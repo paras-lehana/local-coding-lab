@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**12 December · adopt the GPT-OSS final replay, Bolt RAM admissions and LFM3 idle cases.** The canonical ledger now contains **1,668 attempts / 1,771 configurations**. [Adoption](../reports/2026-12-12-gpt-bolt-lfm3-lifecycle-ledger-adoption.json) · [Tables](../reports/2026-12-12-experiment-tables-gpt-bolt-lfm3-lifecycle-v1/index.md)
+
+
+**12 December · context capacity and idle restart.** All three 8K Bolt RAM KV profiles and both 16K occupied-history profiles deferred before startup. Verified 11,690 rendered tokens against the wider fixture and preserved zero-generation dispositions. LFM3 Q4 then ran two native 30-second idle cycles, sleeping at about 21 MiB resident and waking for regular chat requests. Warm reuse was 37 tokens out of 81 and both wake requests reused zero. The model failed the same history marker both warm and after resend. [Bolt admission](../reports/2026-12-12-bolt-e4b-kv-and-16k-occupied-admission.json) · [LFM3 native evidence](../reports/2026-12-12-lfm3-q4-native-idle-wake-and-history.json)
+
+
 **12 December · review the Qwen4 and local hosting articles, then continue the
 plan.** Reread the project approach, methodology and reporting guide. Crosschecked
 the eleven article summaries against the published matrix and primary model

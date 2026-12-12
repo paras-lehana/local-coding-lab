@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-12",
+  "candidate": "Nemotron 3.5 Bolt E4B Q4_K_M",
+  "context_capacity_tokens": 8192,
+  "native_scope_disposition": "All three proposed settings deferred before launch.",
+  "native_scope_sha256": "7f24c42ebb4999da7c80fa6576a596f3916d0ae4afc62abb6d53a72a4d31134c",
+  "exact_registered_plan_sha256": "8f841e6c109bc66ca3c62db13af4485015b557ad509a8e57ebf5017427922eba",
+  "settings": {
+    "fa-on-f16-f16": {
+      "original_args_sha256": "e3801c357c3df665d2a96de44a875753dcead8f36da063c7966c966de8c7c529",
+      "native_args_sha256": "0f5f2174f5143be48816dfdb303d106d7a32249256416a9e543d3953b6134c16",
+      "fixtures_sha256": "9ed6ba24511c21b50a91b56431d2c35159091cdc8c3ee15876dcd80866ecc586",
+      "context_tokens": 8192,
+      "resident_ceiling_gib": 2.0,
+      "flash_attention_requested": "on",
+      "kv_k_requested": "f16",
+      "kv_v_requested": "f16",
+      "outcome": "capacity-deferred",
+      "requests": 0,
+      "startup_ram_floor_gib": 6.25,
+      "samples": 16,
+      "peak_available_ram_gib": 5.724662780761719,
+      "available_commit_at_ram_peak_gib": 22.081390380859375,
+      "admission_sha256": "bb87640f0183453e0038c124aa1c32c5aa0ceab7c1a39f959243e3097119be72",
+      "projected_ram_kv_mib": 158.0
+    },
+    "fa-on-q8-f16": {
+      "original_args_sha256": "e3801c357c3df665d2a96de44a875753dcead8f36da063c7966c966de8c7c529",
+      "native_args_sha256": "d07c1aac49ae87da35232e9516ab6df5c48d28b5a58505dc21a8c756be238934",
+      "fixtures_sha256": "9ed6ba24511c21b50a91b56431d2c35159091cdc8c3ee15876dcd80866ecc586",
+      "context_tokens": 8192,
+      "resident_ceiling_gib": 2.0,
+      "flash_attention_requested": "on",
+      "kv_k_requested": "q8_0",
+      "kv_v_requested": "f16",
+      "outcome": "capacity-deferred",
+      "requests": 0,
+      "startup_ram_floor_gib": 6.25,
+      "samples": 16,
+      "peak_available_ram_gib": 5.594932556152344,
+      "available_commit_at_ram_peak_gib": 22.35385513305664,
+      "admission_sha256": "d9ea7c73c9b3c0b9450d2d9390c5ef7a7fd440b1628ae26f48bee00178fbb168",
+      "projected_ram_kv_mib": 120.96875
+    },
+    "fa-on-q8-q8": {
+      "original_args_sha256": "e3801c357c3df665d2a96de44a875753dcead8f36da063c7966c966de8c7c529",
+      "native_args_sha256": "8562597ee3b091a85202056b4e0696e81bdb58ecd1aa75f1547a25ec322b6e7c",
+      "fixtures_sha256": "9ed6ba24511c21b50a91b56431d2c35159091cdc8c3ee15876dcd80866ecc586",
+      "context_tokens": 8192,
+      "resident_ceiling_gib": 2.0,
+      "flash_attention_requested": "on",
+      "kv_k_requested": "q8_0",
+      "kv_v_requested": "q8_0",
+      "outcome": "capacity-deferred",
+      "requests": 0,
+      "startup_ram_floor_gib": 6.25,
+      "samples": 16,
+      "peak_available_ram_gib": 5.850311279296875,
+      "available_commit_at_ram_peak_gib": 22.37759017944336,
+      "admission_sha256": "57b156de0792d6ab38aebf520192c6e8339ce82abffc9011b3710d0e7f73d1d8",
+      "projected_ram_kv_mib": 83.9375
+    }
+  },
+  "qwen4_editor": {
+    "outcome": "capacity-deferred-before-workbench",
+    "observer_decision_sha256": "00e6beff24d49162e447c9a221ee5f2aa9617eaab390b35e503fc6fce89dcf9a",
+    "available_ram_samples": 46,
+    "minimum_required_ram_gib": 7,
+    "peak_available_ram_gib": 5.907001495361328,
+    "new_editor_model_requests": 0,
+    "next_native_scope": "Bolt E4B 8K CPU KV type isolation"
+  },
+  "earlier_measured_attention_buffers_mib": [
+    128,
+    45
+  ],
+  "static_source_projection_sha256": "5b888e208c48086fd4d41353e5d6c5b8ed32fe020e83db5bc6a2beb862f2568f",
+  "evidence_limit": "The three rows are capacity results. Configured slot, projected allocation, resident RAM and occupied input are separate quantities.",
+  "slot16k": {
+    "sweep_sha256": "f04b2b08f77ef9eeb3a7672e92780aada94a1224c4c60a07867b022d691503e1",
+    "calibration_sha256": "a0cacab317d08693579fea9e6966928acb276f842f086e61fa7a7568501e606c",
+    "first_changed_token_offset": 5749,
+    "cold_input_tokens_after_widening": 11690,
+    "case_order": [
+      "cold",
+      "repeat",
+      "middle-edit",
+      "omitted-history"
+    ],
+    "projected_16k_cpu_f16_attention_mib": 301,
+    "settings": {
+      "slot16k-same-5687": {
+        "outcome": "capacity-deferred",
+        "requests": 0,
+        "startup_ram_floor_gib": 6.5,
+        "samples": 16,
+        "planned_cold_input_tokens": 5687,
+        "peak_available_ram_gib": 5.928977966308594,
+        "available_commit_at_ram_peak_gib": 22.39206314086914,
+        "admission_sha256": "2d1b8543ed270fe244cf09149a543a22e56f569ad4685456f1c6e10d452b4171",
+        "requested_args_sha256": "aaa1b6152463a630cdd782eaa95caefd0b5469cd2203849fc25beb02435013ac",
+        "fixture_receipt_sha256": "accee5afd0b5078724c0010a47710c6105ac62b4c0b7a0b6c1d991c090dfd310"
+      },
+      "slot16k-wider": {
+        "outcome": "capacity-deferred",
+        "requests": 0,
+        "startup_ram_floor_gib": 6.5,
+        "samples": 16,
+        "planned_cold_input_tokens": 11690,
+        "peak_available_ram_gib": 5.758647918701172,
+        "available_commit_at_ram_peak_gib": 22.26483154296875,
+        "admission_sha256": "146be4018c5564f8f2a3ffb512ad4e0d5ce47f15a3c59f6f9514082b2ec24b57",
+        "requested_args_sha256": "aaa1b6152463a630cdd782eaa95caefd0b5469cd2203849fc25beb02435013ac",
+        "fixture_receipt_sha256": "f88a3e2cddf20e500e506f600002208b64027783ad3942910c26ede87cc383d9"
+      }
+    }
+  },
+  "conclusion": "All five checked profiles deferred before native launch. Wider-history token counts come from the pinned offline render and tokenizer, and give no native retention result."
+}

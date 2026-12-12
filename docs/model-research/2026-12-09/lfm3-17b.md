@@ -1,5 +1,25 @@
 # LiquidAI LFM3-1.7B
 
+**12 December · confirm the earlier marker reached the model.** All four
+offline render bytes match the native hashes after restoring the model's
+BOS marker. Both full-history prompts contain the earlier label and READY
+turn. The omission includes neither. The Q6 repeat deferred before load
+at **3.709 GiB** available against **5.25 GiB** required, with zero
+native requests. [Exact render and Q6 admission](../../../reports/2026-12-12-lfm3-idle-history-render-and-q6-admission.json)
+
+
+**12 December · native idle wake and supplied history.** The 8K CPU f16
+profile with a **1.25 GiB** resident cap and **30 s** idle timer lowered
+process working set from about **1.23 GiB** awake to **21–22 MiB** asleep.
+Two normal chat requests woke the same process and reused **zero** prompt
+tokens. With warm history, the model reused **37 of 81** tokens and replied
+UNKNOWN. Resending the identical history after wake also returned UNKNOWN.
+The no-history control correctly returned UNKNOWN. This run passes basic
+unload and wake and fails supplied-marker recall. Confirm the same synthetic
+packet with Q6, then compare an explicit quoted source marker separately.
+[Exact output, memory and native event evidence](../../../reports/2026-12-12-lfm3-q4-native-idle-wake-and-history.json)
+
+
 **12 December · original Q6 and QAD SQL grades.** Both constrained replies scored **0/20** in the existing isolated fixtures. SQLite rejected every Q6 fixture near `But`, where its explanation begins, and every QAD fixture near the period in its placeholder. With the earlier Q4 grade, all three matched lexical-envelope replies now have isolated outcomes. [Original reply pins and behavior grades](../../../reports/2026-12-12-lfm3-q6-and-qad-original-sql-isolated.json)
 
 **12 December · physical residency and correctness.** At a **1.25 GiB** cap, Q4_K_M reached **16.94 tok/s** with **1.23 GiB** peak sampled residency. It produced the same **11,976 visible characters** as the earlier **4 GiB** cap and reached the same **3,072-token** limit. At **1 GiB**, the matched prompt decoded at **2.35 tok/s** through the deadline. OS residency between runs was uncontrolled. The separately constrained Q4 response scored **0/20** in isolation, with every fixture reporting a syntax error at its trailing prose. [Matched residency evidence](../../../reports/2026-12-12-lfm3-q4-sqlite-1p25-gib-closeout.json) · [Isolated Q4 grade](../../../reports/2026-12-12-lfm3-q4-whole-sql-and-idle-followups.json)

@@ -1,5 +1,22 @@
 # December article review and experiment decisions
 
+## Subsequent context and idle-wake results
+
+Bolt's three 8K RAM KV arms deferred at **5.595–5.850 GiB** available against
+**6.25 GiB**. Its two 16K arms deferred at **5.929** and **5.759 GiB** against
+**6.50 GiB**. Keep the 8K and 16K matched probe intact. The widened packet
+now has **11,690** offline tokens. A larger allocation is a separate effect
+from processing those extra tokens. [Bolt and Qwen4 admission evidence](../../../reports/2026-12-12-bolt-e4b-kv-and-16k-occupied-admission.json)
+
+The 30-second LFM3 control lowered the resident process from **1.23 GiB**
+to roughly **21 MiB** and woke on two ordinary chat POSTs. The same marker was
+missed both with a warm cache and when history was explicitly resent. Wake
+behavior, prefix reuse and instruction accuracy have independent outcomes.
+A Q6 repeat tests the same task under the same working-set cap, and the
+follow-up with a directly quoted label will test whether prompting contributed
+to the failure. [LFM3 native lifecycle](../../../reports/2026-12-12-lfm3-q4-native-idle-wake-and-history.json)
+
+
 ## Latest status after the Bolt and Sarvam publication
 
 **Coverage.** All **58/58** distinct roster checkpoints have a native response.

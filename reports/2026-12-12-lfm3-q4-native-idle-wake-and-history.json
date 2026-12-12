@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-12",
+  "profile": {
+    "working_set_ceiling_gib": 1.25,
+    "context_tokens": 8192,
+    "cpu_kv": "f16/f16",
+    "idle_seconds": 30,
+    "request_deadline_seconds": 120
+  },
+  "native_job_sha256": "0baa936a9c54190112088862c08bbd4e40e203f1c8458880e158c895d5c49329",
+  "native_result_sha256": "8017594c201ab61184ca139dbcec5da83f4c3291428da1dea0d2d549bd55fb13",
+  "original_refused_before_launch_sha256": "8e90e3d808104657bb206d3d0a56b744f4769a8d9009d621ec618db7b03f6541",
+  "native_sleep_events": [
+    [
+      "0.36.388.961",
+      "entering"
+    ],
+    [
+      "0.39.609.823",
+      "exiting"
+    ],
+    [
+      "1.11.127.252",
+      "entering"
+    ],
+    [
+      "1.14.394.284",
+      "exiting"
+    ]
+  ],
+  "cases": {
+    "establish": {
+      "visible": "READY",
+      "exact": true,
+      "prompt_tokens": 35,
+      "cached_tokens": 0,
+      "completion_tokens": 3,
+      "benchmark": {
+        "wall_seconds": 0.6879999999946449,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.5780000000086147,
+        "first_content_seconds": 0.5780000000086147,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 35,
+        "prompt_ms": 515.733,
+        "prompt_per_token_ms": 14.73522857142857,
+        "prompt_per_second": 67.86457333542744,
+        "predicted_n": 3,
+        "predicted_ms": 121.267,
+        "predicted_per_token_ms": 60.6335,
+        "predicted_per_second": 16.49253300568168
+      },
+      "request_sha256": "c41d34a287cbdd22473bc72fb3cb366fae1fc4e527aba5771ee7c7a4c857d336",
+      "response_sha256": "4cb88d4707a83aea5dcd4c2d405f9eac8efcfe3530c880c230920dcbe51223ba",
+      "before": {
+        "working_set_gib": 1.2202033996582031,
+        "private_gib": 0.24944686889648438
+      },
+      "after": {
+        "working_set_gib": 1.2278900146484375,
+        "private_gib": 0.2511749267578125
+      }
+    },
+    "warm-history": {
+      "visible": "UNKNOWN",
+      "exact": false,
+      "prompt_tokens": 81,
+      "cached_tokens": 37,
+      "completion_tokens": 3,
+      "benchmark": {
+        "wall_seconds": 0.875,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.6879999999946449,
+        "first_content_seconds": 0.6879999999946449,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 37,
+        "prompt_n": 44,
+        "prompt_ms": 621.951,
+        "prompt_per_token_ms": 14.135250000000001,
+        "prompt_per_second": 70.74512300808263,
+        "predicted_n": 3,
+        "predicted_ms": 190.01,
+        "predicted_per_token_ms": 95.005,
+        "predicted_per_second": 10.525761802010422
+      },
+      "request_sha256": "7aa8293c32020f9cc07675828e3e239cca2ade81ad9badb436a2ae59533d60dd",
+      "response_sha256": "958fd70bbc9ea44412892803e20fb5f905689488f400ec5beedfc8e7adabfcf9",
+      "before": {
+        "working_set_gib": 1.2278900146484375,
+        "private_gib": 0.2511749267578125
+      },
+      "after": {
+        "working_set_gib": 1.2280921936035156,
+        "private_gib": 0.2512626647949219
+      }
+    },
+    "wake-without-history": {
+      "visible": "UNKNOWN",
+      "exact": true,
+      "prompt_tokens": 43,
+      "cached_tokens": 0,
+      "completion_tokens": 3,
+      "benchmark": {
+        "wall_seconds": 1.312000000005355,
+        "finish_reason": "stop",
+        "first_event_seconds": 1.187000000005355,
+        "first_content_seconds": 1.187000000005355,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 43,
+        "prompt_ms": 496.987,
+        "prompt_per_token_ms": 11.557837209302326,
+        "prompt_per_second": 86.52137782275994,
+        "predicted_n": 3,
+        "predicted_ms": 117.829,
+        "predicted_per_token_ms": 58.9145,
+        "predicted_per_second": 16.973750095477346
+      },
+      "request_sha256": "49f548f5be12c81faf4957b9cf036405b80b5759a3aa4280d5beb92843d737a5",
+      "response_sha256": "8efe07b4c7368a49767b07019c09ab45deebb06afa9cbacf5959420e4ef3bfe6",
+      "before": {
+        "working_set_gib": 0.02056884765625,
+        "private_gib": 0.010692596435546875
+      },
+      "after": {
+        "working_set_gib": 1.2299575805664062,
+        "private_gib": 0.2536430358886719
+      },
+      "passive_sleep_observations": 2,
+      "sleep_samples_sha256": "3171cf5273a320f2a1165ef0919e0a4b75c2f09cb0ea9e5c89d667fc17beded4"
+    },
+    "wake-with-history": {
+      "visible": "UNKNOWN",
+      "exact": false,
+      "prompt_tokens": 81,
+      "cached_tokens": 0,
+      "completion_tokens": 3,
+      "benchmark": {
+        "wall_seconds": 1.797000000020489,
+        "finish_reason": "stop",
+        "first_event_seconds": 1.6560000000172295,
+        "first_content_seconds": 1.6560000000172295,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 81,
+        "prompt_ms": 888.988,
+        "prompt_per_token_ms": 10.975160493827161,
+        "prompt_per_second": 91.11484069526247,
+        "predicted_n": 3,
+        "predicted_ms": 139.596,
+        "predicted_per_token_ms": 69.798,
+        "predicted_per_second": 14.327058081893464
+      },
+      "request_sha256": "804018968ab15cb6400334aabe88bf15102586629f73db44e4b8de62301dce5f",
+      "response_sha256": "d1b944d0168c3b53a657e7ddbf00b645e9c0eb5d38b1042e589f5486e74879a6",
+      "before": {
+        "working_set_gib": 0.021190643310546875,
+        "private_gib": 0.01178741455078125
+      },
+      "after": {
+        "working_set_gib": 1.2302742004394531,
+        "private_gib": 0.254058837890625
+      },
+      "passive_sleep_observations": 2,
+      "sleep_samples_sha256": "de8bed49e6716b965e1ad4ddca2b3d7fd0fd6a1038d9d25e2594b5790ba487b4"
+    }
+  },
+  "contrast": {
+    "before_sleep_visible": "UNKNOWN",
+    "after_resend_visible": "UNKNOWN",
+    "supplied_label_recovery_passes": 0,
+    "warm_and_resent_history_payloads_equal": true,
+    "cache_retained_after_sleep": false
+  },
+  "interpretation": "The same owned process freed most measured residency in two idle periods and woke on a regular chat POST. The native prefix cache was empty on both wake requests. The model failed this supplied marker with warm and resent history, so this trial does not establish successful context recall."
+}

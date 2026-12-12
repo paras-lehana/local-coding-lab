@@ -1,5 +1,8 @@
 # Experiment coverage index
 
+**12 December · adopt the GPT-OSS final replay, Bolt RAM admissions and LFM3 idle cases.** The canonical ledger now contains **1,668 attempts / 1,771 configurations**. [Adoption](../reports/2026-12-12-gpt-bolt-lfm3-lifecycle-ledger-adoption.json) · [Tables](../reports/2026-12-12-experiment-tables-gpt-bolt-lfm3-lifecycle-v1/index.md) · [Manifest](../reports/2026-12-12-experiment-tables-gpt-bolt-lfm3-lifecycle-v1/manifest.json)
+
+
 **12 December · adopt Bolt’s batch screen and Sarvam’s coding and Hindi controls.** The canonical matrix contains **1,657 attempts across 1,760 configurations** and preserves all earlier attempt seals. [Current table](../reports/2026-12-12-experiment-tables-bolt-batch-sarvam-v1/index.md) · [Manifest](../reports/2026-12-12-experiment-tables-bolt-batch-sarvam-v1/manifest.json) · [Adoption](../reports/2026-12-12-bolt-batch-sarvam-canonical-adoption.json)
 
 **12 December · adopt eight matched Bolt checkpoint turns.** All **1,642** earlier attempts are preserved. The eight new rows record the 5,687-token replay and both omission controls with their native grades. [Tables](../reports/2026-12-12-experiment-tables-bolt-checkpoints-v1/index.md) · [Manifest](../reports/2026-12-12-experiment-tables-bolt-checkpoints-v1/manifest.json) · [Adoption](../reports/2026-12-12-bolt-checkpoints-canonical-adoption.json)

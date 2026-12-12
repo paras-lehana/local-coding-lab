@@ -1,5 +1,15 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**12 December · RAM KV and occupied-context update.** The 8K Flash Attention comparison
+deferred before model load at the same **6.25 GiB** startup gate in every arm.
+The 16K comparison held the same source payload first, at **5,687** planned
+tokens, then increased it to **11,690**. Both deferred at the **6.50 GiB**
+gate. The wider fixture is tokenizer-verified, with the first changed token
+at offset **5,749**. It has no native retention or code score. Reserve size,
+native occupied tokens and physically resident pages remain separate measures.
+[Five checked admissions, exact settings and wider fixture](../../../reports/2026-12-12-bolt-e4b-kv-and-16k-occupied-admission.json)
+
+
 **12 December · fresh 16/16 comparison completed.** The fresh baseline matched the archived native command and the **5,687-token** prompt. The final again matched the `64/64` answer byte for byte. Fresh `16/16` took **110.73 s** of prefill and **313.58 s** total, versus **79.59 s** and **278.61 s** at `64/64`. The separate launches did not control Windows weight residency. [Exact comparison](../../../reports/2026-12-12-bolt-e4b-b16-u16-fresh-baseline-verified.json)
 
 **12 December · logical and physical batch screen.** On the fixed 5,687-token cold prompt, `64/16` delivered the same answer as the archived `16/16` baseline with similar timings. Changing only the physical microbatch to 64 reduced native prefill from **114.08 to 79.59 s**. Each admitted profile has one observation. Both reproduced all seven facts and six citations. [Exact timings and memory witness](../../../reports/2026-12-12-bolt-e4b-batch-screen-verified.json)
