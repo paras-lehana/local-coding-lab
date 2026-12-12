@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · autonomous coding comparison.** Verified the LFM3 Q6 generic JSON completion against native events and the unchanged prompt. The returned file map passes the raw format check. Recorded the missing return, unused tax, premature rounding and type check for the isolated grade. The typed-schema request is live on the same prompt. [Evidence](../reports/2026-12-12-lfm3-q6-generic-json-invoice-closeout.json)
+
 **12 December · editor admission and isolated follow-through.** Verified all 31 Qwen4 admission samples and the absence of a new editor request. Confirmed Bolt's NaN expiry defect against the unchanged code and observed the next LFM3 format experiment reach admission. [RAM and isolated result](../reports/2026-12-12-qwen4-passive-ram-and-bolt74-held-out-constructor.json)
 
 **12 December · research follow-through.** Checked the GSQ-RCO publisher's lookup-table and KV notes. Added a same-trunk BF16 and Q8_0 condition to the plan and confirmed an exact Q8_0 table reuse route from the publisher's public file metadata. No model transfer or score was recorded. [Preflight](../reports/2026-12-12-qwen4-gsq-publisher-table-and-kv-preflight.json)

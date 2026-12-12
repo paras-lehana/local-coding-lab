@@ -1,0 +1,173 @@
+{
+  "schema": "local-coding-lab-lfm3-q6-generic-json-closure-v1",
+  "recorded_at": "2026-12-12T13:46:09+05:30",
+  "condition": {
+    "working_set_cap_gib": 1.0,
+    "kv": "CPU f16",
+    "slot_tokens": 8192,
+    "thinking": false,
+    "seed": 73,
+    "total_output_cap": 3072,
+    "whole_prompt_deadline_seconds": 1200
+  },
+  "original_q6_unconstrained_report_sha256": "8eb2d83c28cf151c7d2b7e169e622df54426582a9c2ede821eaea68b1be17dd9",
+  "generic_object": {
+    "state": "complete",
+    "request_sha256": "ebbe458f69a0d385492177477a52d2fc60fb412719ed0678cfa16b87a0585226",
+    "render_sha256": "1531b5a6be5276d4552c737d5da2838fb9ce84cac3c8f4fa02756bb88c266593",
+    "constraint": {
+      "type": "json_object"
+    },
+    "stream": {
+      "sse_records": 589,
+      "sse_verified_prefix_bytes": 184140,
+      "sse_prefix_sha256": "31ab07a2eb969a13388e2283db58d8909d2510bf18f981a72f43632c38849557",
+      "sse_first_seconds": 5.235000000015134,
+      "sse_last_seconds": 353.48500000001513,
+      "first_visible_seconds": 5.235000000015134,
+      "first_reasoning_seconds": null,
+      "visible_characters": 2100,
+      "reasoning_characters": 0,
+      "visible_sha256": "390de0f610433c85fe950bd1aee8c2b73a88b99fd834fb6317b5529aa799c406",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [
+        "stop"
+      ],
+      "tool_fragments": 0,
+      "usage": {
+        "completion_tokens": 588,
+        "prompt_tokens": 245,
+        "total_tokens": 833,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "cache_n": 0,
+        "prompt_n": 245,
+        "prompt_ms": 5175.166,
+        "prompt_per_token_ms": 21.123126530612247,
+        "prompt_per_second": 47.341476582586914,
+        "predicted_n": 588,
+        "predicted_ms": 348242.578,
+        "predicted_per_token_ms": 593.2582248722316,
+        "predicted_per_second": 1.6856066348096013
+      }
+    },
+    "same_unconstrained_payload": true,
+    "behavior_grade": null,
+    "finish": "stop",
+    "case_sha256": "c372ed41397fcae8c80d94a453ee914943832a4cb70f7d5f38f68b17c5836210",
+    "response_sha256": "43ad83dd5203399dba8a1349d5ad5012d3654c840133d5d4ee829fb511562c05",
+    "wall_seconds": 353.48500000001513,
+    "exact_raw_file_map": true,
+    "unchanged_files": {
+      "invoice.py": {
+        "source_sha256": "c5f67911b492ae677bd4d7a0ebf706ba61bd3506f37ca5f1b8c147ba34295af0",
+        "source_bytes": 1856,
+        "python_parses": true,
+        "unbound_global_candidates": [],
+        "module_functions": [
+          "invoice_total"
+        ],
+        "call_lines": {
+          "Decimal": [],
+          "to_cents": [
+            14
+          ],
+          "quantize": [],
+          "float": []
+        }
+      },
+      "money.py": {
+        "source_sha256": "25aba1f89c55abfe1a1250e45aefe45d592657a1d2593122f3d64abf41698a3d",
+        "source_bytes": 166,
+        "python_parses": true,
+        "unbound_global_candidates": [],
+        "module_functions": [
+          "to_cents"
+        ],
+        "call_lines": {
+          "Decimal": [
+            4,
+            5
+          ],
+          "to_cents": [],
+          "quantize": [
+            5
+          ],
+          "float": []
+        }
+      }
+    }
+  },
+  "generic_object_native_closeout": {
+    "receipt_sha256": "5abf125ac0dc79fc5462eed72781f2daacb8442cc6462e5cbc6eeefedf433ca4",
+    "native_result_sha256": "65bf72d49ae830fb62da47cfd67bc3ecb790a566d42619505a0710839c39d738",
+    "owned_job_empty": true,
+    "events_unchanged": true,
+    "events_sha256": "933f94cdb1130893de5e783ac0a61089983955cfa32a8decc9cc46ea7a31abf5"
+  },
+  "invoice_source_review": {
+    "followup_behavior_grade": null,
+    "no_return_statement": true,
+    "unused_tax_rate_argument": true,
+    "calls_to_cents_per_line_before_multiplying": true,
+    "qty_checks_int_without_boolean_exclusion": true,
+    "comment_lines": 10,
+    "comment_characters": 1307,
+    "comment_text_discusses_missing_implementation": true
+  },
+  "typed_dispatch_at_snapshot": {
+    "state": "streaming",
+    "request_sha256": "01f1d25325953923e43bf1a09e561cdcdd8639c62c91e53bf767642945fd3932",
+    "render_sha256": "1531b5a6be5276d4552c737d5da2838fb9ce84cac3c8f4fa02756bb88c266593",
+    "constraint": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "invoice_files",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "money.py": {
+              "type": "string"
+            },
+            "invoice.py": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "money.py",
+            "invoice.py"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "stream": {
+      "sse_records": 68,
+      "sse_verified_prefix_bytes": 21126,
+      "sse_prefix_sha256": "8dbe809f163e6dcd558e1ab188a1988b4b4a7d1bee3c93f1bfd198e0efc8629d",
+      "sse_first_seconds": 5.5939999999827705,
+      "sse_last_seconds": 44.655999999988126,
+      "first_visible_seconds": 5.5939999999827705,
+      "first_reasoning_seconds": null,
+      "visible_characters": 201,
+      "reasoning_characters": 0,
+      "visible_sha256": "37156540c18eba1093fefb54591a49b1fe72cbbee55db3c053f447920f96a34c",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    },
+    "same_unconstrained_payload": true,
+    "behavior_grade": null
+  },
+  "calibration": {
+    "strict_file_map_negative_controls": 4,
+    "static_global_control": true
+  },
+  "scope_note": "Exact API assistant content and strings were preserved. No generated code was executed. Verify the typed arm and then run the existing isolated suite on reviewed unchanged file values during an idle serial slot."
+}
