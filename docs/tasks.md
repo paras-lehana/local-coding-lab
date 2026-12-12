@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December.** Bound eight new Windows paging samples to Q6's live SQLite collector and compared them with Q4's earlier exact-prompt sample at **1 GiB**. Q6 reported **1.67 tok/s** and about **533,000 process faults/s**. Both sampled E: read counters stayed at zero. The two windows cover different token ranges and carry no correctness grade. [Owned-request counters](../reports/2026-12-12-lfm3-q4-q6-sql-paging-volume-witness.json)
+
 **12 December.** Q6's natural SQLite replay reproduced the archived prefix through **3,791 visible characters** at **579.06 s**. Registered the unchanged Q4 grammar reply for isolation after the 1.25 GiB control, then registered Bolt E4B's thinking-off and thinking-on runs on three frozen coding prompts. The Bolt launch preflight verified matched arguments and the reviewed Windows history binder. [Live replay and verified registrations](../reports/2026-12-12-lfm3-sql-isolation-and-bolt-e4b-frozen-code-queue.json)
 
 **12 December.** Q4's constrained SQLite reply ended with a normal stop after **436 tokens** in **177.02 s**. It passed the lexical matcher and failed the SQL-only contract because its terminator ends a prose explanation. Its owned Windows Job closed cleanly. The Q6_K natural arm is streaming the matched prompt. [Final reply and serial handoff](../reports/2026-12-12-lfm3-q4-sql-envelope-complete-and-q6-dispatch.json)

@@ -1,0 +1,63 @@
+{
+  "schema": "local-coding-lab-lfm3-two-quants-live-sql-counters-v1",
+  "recorded_at": "2026-12-12T14:32:54+05:30",
+  "profile": {
+    "worker_resident_cap_gib": 1.0,
+    "kv": "CPU f16",
+    "context_tokens": 8192,
+    "rendered_tokens": 120
+  },
+  "exact_api_payload_except_alias": true,
+  "distinct_quant_weights_sha256": {
+    "q4": "3793e1e6e2266919d6e015287221b41100175a98eddaba92e111aed3b05c93c4",
+    "q6": "54e1bd947c77167823d45bf495f1c3e2d226ca7fb242f83cfa141ee3a6ab55c6"
+  },
+  "measurements": {
+    "q4": {
+      "request_sha256": "70eec926eac4ad7c633bad955d36e3dd7822d59cda73871922a46b5122f0fd4f",
+      "exact_render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+      "counter_capture_sha256": "23bbeae55a932cf34bd98cbfaf7ce2e580e4f17e624b5ff8aad80761fb66cc09",
+      "samples": 8,
+      "interval_seconds": 15.4467754,
+      "native_generation_at_open": {
+        "tokens": 2096,
+        "cumulative_rate": 2.39
+      },
+      "native_generation_at_close": {
+        "tokens": 2138,
+        "cumulative_rate": 2.39
+      },
+      "median_process_page_faults_per_s": 476099.4645469371,
+      "median_host_page_reads_per_s": 21.363636363636363,
+      "median_host_transition_faults_per_s": 489832.34624145785,
+      "median_total_residency_mib": 1023.91015625,
+      "median_private_residency_mib": 15.60546875,
+      "median_host_available_gib": 5.471042633056641,
+      "observed_e_volume_read_bytes": 0
+    },
+    "q6": {
+      "request_sha256": "dd0a6bb17b22a28af13509fa64a11a06d1cb7095b7e5105e52235cf8a21ce845",
+      "exact_render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+      "counter_capture_sha256": "3db570cea633e5c6812e03f082c885e2f942e630e95e2f3c2a70be1b0d385290",
+      "samples": 8,
+      "interval_seconds": 15.4360561,
+      "native_generation_at_open": {
+        "tokens": 1107,
+        "cumulative_rate": 1.67
+      },
+      "native_generation_at_close": {
+        "tokens": 1130,
+        "cumulative_rate": 1.67
+      },
+      "median_process_page_faults_per_s": 532766.2052158127,
+      "median_host_page_reads_per_s": 1.3568521031207599,
+      "median_host_transition_faults_per_s": 550669.4286960314,
+      "median_total_residency_mib": 1024.015625,
+      "median_private_residency_mib": 13.609375,
+      "median_host_available_gib": 5.3144073486328125,
+      "observed_e_volume_read_bytes": 0
+    }
+  },
+  "limits": "Both windows are bound to the active native request. The generated token ranges differ. Whole-system transition and page-read counters cannot identify the process or file responsible. Process faults include soft faults. No logical E volume reads were observed in either window.",
+  "current_cohort_terminal_behavior_score_at_capture": null
+}
