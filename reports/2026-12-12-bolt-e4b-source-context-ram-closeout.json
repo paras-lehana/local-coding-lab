@@ -1,0 +1,78 @@
+{
+  "schema": "local-coding-lab-bolt-e4b-source-context-ram-closeout-v1",
+  "date": "2026-12-12",
+  "parent_closeout_sha256": "7f4f538d071b627ff9478a2794e015d510d68a2eae579cc7df34b05e9fdfe604",
+  "control": {
+    "slot_tokens": 8192,
+    "parallel_slots": 1,
+    "kv": "CPU f16",
+    "thinking": "off",
+    "working_set_ceiling_gib": 2.25,
+    "admission_available_gib": 6.25,
+    "run_floor_gib": 3
+  },
+  "cases": {
+    "short-cp0": {
+      "planned_input_tokens": 3800,
+      "maximum_checkpoints": 0,
+      "status": "ram-floor-stop",
+      "dispatched": true,
+      "dispatched_case": "cold",
+      "job_closed": true,
+      "monitored_event_history_unchanged": true,
+      "grade": null,
+      "rendered_sha256": "71e10d40e60e5de60b41a87bb0a0825c410af6d56b12c5ea2528e58f1de616bf",
+      "request_sha256": "353bcb0991780b7a13dc9e3018eecab72ed87221ac880ce7179b19686802b65e",
+      "result_sha256": "e1adc8384227a4af4bbf00449ce6cd6696897de6407216c8f86e2b2fe4be78e0",
+      "stream_sha256": "f000e40c3960cf07009b2e57b137e5714a5fbb359a1c8cc5e26869658f93cc87",
+      "last_available_ram_gib": 2.9054336547851562,
+      "peak_working_set_gib": 2.2500762939453125,
+      "cpu_kv_native_allocations_mib": [
+        128.0,
+        45.0
+      ],
+      "checkpoint_allocations_mib": [],
+      "visible_characters": 239,
+      "first_visible_seconds": 72.04699999999139,
+      "last_stream_seconds": 196.76499999998487
+    },
+    "long-cp0": {
+      "planned_input_tokens": 5687,
+      "maximum_checkpoints": 0,
+      "status": "capacity-deferred",
+      "dispatched": false,
+      "admission_sha256": "c247480026ed742e823d77273cab64ee4f44434e63f27c4a2862e02d3147d345",
+      "admission_peak_available_gib": 6.220848083496094
+    },
+    "long-cp4": {
+      "planned_input_tokens": 5687,
+      "maximum_checkpoints": 4,
+      "status": "ram-floor-stop",
+      "dispatched": true,
+      "dispatched_case": "cold",
+      "job_closed": true,
+      "monitored_event_history_unchanged": true,
+      "grade": null,
+      "rendered_sha256": "7ae0966ab9270825abfe72741dadcc2c30a16a8b88513fdcc46527562216ed16",
+      "request_sha256": "0094b211a4e0fc1952079b06f5996999298f01bda0b41032a5af613b6463a3ca",
+      "result_sha256": "00396e7923d9e0c98b45a8063159a87a8688a6423d0dccb97462a38aefcf14fa",
+      "stream_sha256": null,
+      "last_available_ram_gib": 2.9886131286621094,
+      "peak_working_set_gib": 2.2500228881835938,
+      "cpu_kv_native_allocations_mib": [
+        128.0,
+        45.0
+      ],
+      "checkpoint_allocations_mib": [
+        0.04,
+        20.006,
+        20.006,
+        20.006
+      ],
+      "visible_characters": 0,
+      "first_visible_seconds": null,
+      "last_stream_seconds": null
+    }
+  },
+  "interpretation": "Both launched arms closed at the host RAM floor. The checkpoint allocation is engine-reported state, not an observed change in physical RAM caused solely by checkpoints. Neither request completed. The repeat, middle edit and omitted history remain untested on these profiles."
+}
