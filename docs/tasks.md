@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December.** Verified the live Q4 SQLite grammar request and a prose revision after its initial query draft. A semicolon inside an apostrophe-delimited region is legal under the lexical rule. Preserved the native prefix and calibrated a separate source reviewer to distinguish a final query from repeated drafts. The request remains active. [Grammar boundary and exact prefix](../reports/2026-12-12-lfm3-q4-sql-grammar-prose-prefix.json)
+
 **12 December.** The Q4 natural SQLite replay reached the **1,200 s** deadline with **20** closed query drafts and no final. The owned Windows Job exited with unchanged monitored events. The matched single-query grammar request is now streaming. The separate **1.25 GiB** memory comparison is registered behind Qwen4 at its **5.25 GiB** RAM admission. [Terminal result and exact follow-up registrations](../reports/2026-12-12-lfm3-q4-natural-sql-replay-and-grammar-start.json)
 
 **12 December.** Matched the live 1 GiB Q4 SQLite replay to the earlier 4 GiB native request. The archive peaked at **1.23 GiB resident** during its cohort and reached the output limit at **15.57 tok/s**. The live answer reproduced the same unfinished draft sequence with **476,099 process faults/s** and zero E: volume reads in the sampled window. Registered a fresh **1.25 GiB** cap replay behind Qwen4. [Exact request and counter proof](../reports/2026-12-12-lfm3-q4-1gib-vs-4gib-sqlite.json)

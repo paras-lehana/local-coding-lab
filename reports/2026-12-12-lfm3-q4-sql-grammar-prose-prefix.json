@@ -1,0 +1,50 @@
+{
+  "schema": "local-coding-lab-lfm3-q4-lexical-grammar-live-limit-v1",
+  "recorded_at": "2026-12-12T14:19:37+05:30",
+  "native": {
+    "state": "streaming",
+    "variant": "Q4_K_M",
+    "mode": "query-envelope",
+    "request_sha256": "0b09eeaf51ee75d74289e60d2f26a67f1d10e00e338d396b08101acb6cc91bf6",
+    "render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+    "rendered_tokens": 120,
+    "stream": {
+      "sse_records": 354,
+      "sse_verified_prefix_bytes": 111104,
+      "sse_prefix_sha256": "0581b1174b9d58cb07146b0fccef6f174ee9439dd5a790b4516c3e003d4abb27",
+      "sse_first_seconds": 1.375,
+      "sse_last_seconds": 142.59400000001187,
+      "first_visible_seconds": 1.375,
+      "first_reasoning_seconds": null,
+      "visible_characters": 1443,
+      "reasoning_characters": 0,
+      "visible_sha256": "f285a98c9e6504a96dddfad6e2c6824446e3c64592a2b4e7b77be73161068f63",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    },
+    "drafts": {
+      "complete_fenced_sql_drafts": 0,
+      "distinct_exact_drafts": 0,
+      "first_draft_sha256": null
+    },
+    "behavior_grade": null
+  },
+  "verified_grammar_sha256": "ac193c9c65b1a9cacc9e07862e7bdebf01a3e125d1cdffe61969300dd7dc4a9c",
+  "stream_prefix_sha256": "ccd3401d18d9570e618583048382a400656902c655e45b7e04fa86c9691e7b8c",
+  "answer_prefix_sha256": "52aa2f4b5f7da257e3a20b2fbcb6220c773837ccaa1d4fb2840a6f285bd2d0f7",
+  "native_answer_prose_boundary_offset": 670,
+  "apostrophe_before_semicolon_offset": 680,
+  "semicolon_offset": 688,
+  "observed_stream_ends_with_native_final": false,
+  "lexical_control": {
+    "fixture_description": "An unfinished SELECT followed by prose whose apostrophe begins a quoted field.",
+    "accepts_semicolon_inside_single_quotes_after_prose": true,
+    "control_sha256": "734e592499bcdb4e261371514f8fb9ee15da42bf65781edf69d230d6cf0baeef",
+    "rejects_second_unquoted_terminator_in_control": true,
+    "candidate_sql_executed": false
+  },
+  "interpretation": "A SELECT prefix and a lexical terminator do not prevent a model from embedding self-revision in query text. Evaluate the finished visible reply and unchanged SQLite behavior separately."
+}

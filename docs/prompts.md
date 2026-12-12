@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · grammar behavior during live SQLite inference.** The exact lexical constraint admitted an answer prefix that began with SQL and continued with prose. Validated the source-selection checks without executing any generated answer. [Bound request and observed limit](../reports/2026-12-12-lfm3-q4-sql-grammar-prose-prefix.json)
+
 **12 December · SQLite handoff.** Verified the Q4 natural deadline, full 20-draft stream, unchanged monitored events and the matched grammar request. The 1.25 GiB memory comparison has a live waiting process. [Case and handoff evidence](../reports/2026-12-12-lfm3-q4-natural-sql-replay-and-grammar-start.json)
 
 **12 December · cross-cap memory evidence.** Verified that the archived and live Q4 SQLite requests use the same model, command and payload apart from alias. The earlier session used a 4 GiB cap, peaked at 1.23 GiB resident and reached the output limit without a gradeable final. Measured E: volume and paging counters on the active 1 GiB replay. A 1.25 GiB replay has a live observer behind Qwen4. [Matched source and telemetry](../reports/2026-12-12-lfm3-q4-1gib-vs-4gib-sqlite.json)
