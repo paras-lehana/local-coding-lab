@@ -1,5 +1,7 @@
 # RAM, VRAM, quantization and context
 
+**12 December · measure the cost of the admission inventory.** The existing Windows check took **2.38–2.60 s** and reached **117.4–120.6 MiB** of sampled helper RSS. One full WMI sweep took **1.32–1.37 s** with a similar helper peak. An in-process shadow took **0.03–0.11 s** without launching a helper. All eight idle observations found zero inference engines and an empty Ollama model list. Seven synthetic controls covered rejection of loaded or unreadable state and occupied ports. The current scanner remains in use. Trial the lighter scan as a pre-lease check only after live process matching is verified. Whole-system fluctuations cannot attribute the earlier admission drop. [Matched resource and safety evidence](../reports/2026-12-12-windows-admission-inventory-overhead.json)
+
 **12 December · measure the Continue restart admissions.** The portable VS Code 1.149 workbench opened its owned debugger after readings of **4.60** and **4.55 GiB**. It reached the memory guard before capturing the changed-rule request. The scoped window closed and the same native admission watcher resumed. The trial using the installed VS Code 1.150 image never launched. The 34 samples peaked at **4.35 GiB** against the **4.50 GiB** startup floor. No model requests or new quality scores were added. [Exact admissions and cleanup](../reports/2026-12-12-qwen4-continue-archive-editor-memory-admissions.json)
 
 

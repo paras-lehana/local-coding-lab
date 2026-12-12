@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-12",
+  "scope": "Passive shadow comparison while existing serial inference watches were idle. No native model requests.",
+  "arm_definitions": {
+    "current": "Existing check_single_server, full process inventory, Ollama loaded-model inventory, trial port bind",
+    "single-wmi": "Existing full process inventory alone, followed by the same Ollama and port checks",
+    "in-process": "Python Windows process API sweep with engine and command-line filters, followed by the same Ollama and port checks"
+  },
+  "observations": [
+    {
+      "implementation": "current",
+      "elapsed_seconds": 2.538497,
+      "system_available_start_bytes": 4308054016,
+      "system_available_min_bytes": 4265598976,
+      "system_available_end_bytes": 4351397888,
+      "samples": 39,
+      "peak_direct_helper_rss_bytes": 123133952,
+      "peak_direct_helper_private_commit_bytes": 102326272,
+      "known_engines": 0,
+      "ollama_daemon_or_runner_count": 1,
+      "ollama_loaded_models": 0
+    },
+    {
+      "implementation": "in-process",
+      "elapsed_seconds": 0.108831,
+      "system_available_start_bytes": 4357025792,
+      "system_available_min_bytes": 4346900480,
+      "system_available_end_bytes": 4345352192,
+      "samples": 2,
+      "peak_direct_helper_rss_bytes": 0,
+      "peak_direct_helper_private_commit_bytes": 0,
+      "known_engines": 0,
+      "ollama_daemon_or_runner_count": 1,
+      "ollama_loaded_models": 0
+    },
+    {
+      "implementation": "in-process",
+      "elapsed_seconds": 0.028907,
+      "system_available_start_bytes": 4346236928,
+      "system_available_min_bytes": 4346236928,
+      "system_available_end_bytes": 4349419520,
+      "samples": 1,
+      "peak_direct_helper_rss_bytes": 0,
+      "peak_direct_helper_private_commit_bytes": 0,
+      "known_engines": 0,
+      "ollama_daemon_or_runner_count": 1,
+      "ollama_loaded_models": 0
+    },
+    {
+      "implementation": "current",
+      "elapsed_seconds": 2.452896,
+      "system_available_start_bytes": 4358336512,
+      "system_available_min_bytes": 4291190784,
+      "system_available_end_bytes": 4353187840,
+      "samples": 39,
+      "peak_direct_helper_rss_bytes": 126464000,
+      "peak_direct_helper_private_commit_bytes": 103485440,
+      "known_engines": 0,
+      "ollama_daemon_or_runner_count": 1,
+      "ollama_loaded_models": 0
+    },
+    {
+      "implementation": "current",
+      "elapsed_seconds": 2.595817,
+      "system_available_start_bytes": 4597788672,
+      "system_available_min_bytes": 4549709824,
+      "system_available_end_bytes": 4617715712,
+      "samples": 40,
+      "peak_direct_helper_rss_bytes": 124309504,
+      "peak_direct_helper_private_commit_bytes": 101994496,
+      "known_engines": 0,
+      "ollama_daemon_or_runner_count": 1,
+      "ollama_loaded_models": 0
+    },
+    {
+      "implementation": "single-wmi",
+      "elapsed_seconds": 1.32485,
+      "system_available_start_bytes": 4617719808,
+      "system_available_min_bytes": 4549394432,
+      "system_available_end_bytes": 4602990592,
+      "samples": 22,
+      "peak_direct_helper_rss_bytes": 125145088,
+      "peak_direct_helper_private_commit_bytes": 97427456,
+      "known_engines": 0,
+      "ollama_daemon_or_runner_count": 1,
+      "ollama_loaded_models": 0
+    },
+    {
+      "implementation": "single-wmi",
+      "elapsed_seconds": 1.365777,
+      "system_available_start_bytes": 4602421248,
+      "system_available_min_bytes": 4536619008,
+      "system_available_end_bytes": 4581081088,
+      "samples": 22,
+      "peak_direct_helper_rss_bytes": 125169664,
+      "peak_direct_helper_private_commit_bytes": 103309312,
+      "known_engines": 0,
+      "ollama_daemon_or_runner_count": 1,
+      "ollama_loaded_models": 0
+    },
+    {
+      "implementation": "current",
+      "elapsed_seconds": 2.379848,
+      "system_available_start_bytes": 4581101568,
+      "system_available_min_bytes": 4446838784,
+      "system_available_end_bytes": 4504117248,
+      "samples": 38,
+      "peak_direct_helper_rss_bytes": 123424768,
+      "peak_direct_helper_private_commit_bytes": 102424576,
+      "known_engines": 0,
+      "ollama_daemon_or_runner_count": 1,
+      "ollama_loaded_models": 0
+    }
+  ],
+  "summary": {
+    "current": {
+      "elapsed_seconds": {
+        "min": 2.379848,
+        "max": 2.595817,
+        "median": 2.4956965
+      },
+      "peak_direct_helper_rss_bytes": {
+        "min": 123133952,
+        "max": 126464000,
+        "median": 123867136.0
+      },
+      "peak_direct_helper_private_commit_bytes": {
+        "min": 101994496,
+        "max": 103485440,
+        "median": 102375424.0
+      },
+      "observations": 4
+    },
+    "single-wmi": {
+      "elapsed_seconds": {
+        "min": 1.32485,
+        "max": 1.365777,
+        "median": 1.3453135
+      },
+      "peak_direct_helper_rss_bytes": {
+        "min": 125145088,
+        "max": 125169664,
+        "median": 125157376.0
+      },
+      "peak_direct_helper_private_commit_bytes": {
+        "min": 97427456,
+        "max": 103309312,
+        "median": 100368384.0
+      },
+      "observations": 2
+    },
+    "in-process": {
+      "elapsed_seconds": {
+        "min": 0.028907,
+        "max": 0.108831,
+        "median": 0.068869
+      },
+      "peak_direct_helper_rss_bytes": {
+        "min": 0,
+        "max": 0,
+        "median": 0.0
+      },
+      "peak_direct_helper_private_commit_bytes": {
+        "min": 0,
+        "max": 0,
+        "median": 0.0
+      },
+      "observations": 2
+    }
+  },
+  "negative_controls": [
+    "known active engine",
+    "daemon has a loaded model",
+    "daemon returned non-list model inventory",
+    "running daemon refused connection",
+    "unknown transport failure",
+    "occupied benchmark port",
+    "no daemon plus connection refused accepted"
+  ],
+  "provenance_sha256": [
+    "9b88ed2f011eafab184195ec1eb8a67052df9794809cafaf9b6586a9934c78b8",
+    "ef3ee348c19cfab94cf23968477cc7ead4058cee5df33f1c76753bb1a5d22986"
+  ],
+  "limits": [
+    "Sampled peak RSS covers direct subprocesses. It excludes WMI provider host memory and the observer itself.",
+    "Whole-system available memory includes independent desktop activity. The differences cannot establish the cause of a prior admission drop.",
+    "Live comparisons reached the idle classification only. Active-engine and failure controls were synthetic. Tagged helper process verification remains open.",
+    "A lighter pre-lease inventory has no authority to replace native process, endpoint or event checks."
+  ],
+  "canonical_guard_changed": false,
+  "owner_app_or_daemon_stopped": false,
+  "native_model_requests": 0,
+  "synthetic_process_api_controls": [
+    "named native engine without command line",
+    "Python engine command",
+    "Ollama daemon and runner distinction",
+    "ordinary Python ignored",
+    "access-denied and empty command lines rejected",
+    "already exited process skipped"
+  ],
+  "synthetic_process_api_receipt_sha256": "c00522b31cbe194e5295498317862d9e37106e7986e0272ede50c458b7f7a4d6",
+  "shadow_measurement_source_sha256": "348c6b7b062dcb8da12054f49035473dfbe9eb1d7e46232705c54376cd29bdc8"
+}
