@@ -1,0 +1,106 @@
+{
+  "schema": "local-coding-lab-bolt-e4b-frozen-source-turn-vocabulary-v1",
+  "source_renderer_receipt_sha256": "396eeb83253784ba4af43d93688df932ddf3043c10511bc1ef1ddf4169f18d15",
+  "model_template_receipt_sha256": "f1ff98ce072ba3290a867556ad0029482905f45bbcce2d9cb3aaadd72fb0190c",
+  "installed_text_artifact_sha256": "813360d24b7a366bd376f6ad479d4064d33c00568a9ca69eee514832f31f6514",
+  "transfer_sha256": "bffe7b6a6719c4c711536e93b31daf3b5b17804ee60d591a9f789220e4b42944",
+  "native_short_calibration": {
+    "request_sha256": "d370ecf38dea95c7cc2be02655e1431b44c2903a4904d52b6956d94f779882b1",
+    "token_count": 165,
+    "render_matches_byte_for_byte": true
+  },
+  "offline_render_only_template_sha256": "7e475ce2fc26d6a988cf9019f6874f6eebe0e05569a78e092a884f7c469559f3",
+  "slot_tokens": 8192,
+  "reserved_generation_tokens": 1024,
+  "rows": {
+    "short-cold": {
+      "source_sha256": "6eb9f003c1cb1b54b430bf567d11e42699674b49ee442ac3d0288bc53a367a83",
+      "prior_public_evidence_sha256": "a834f0efc90a6effce706f7413dcc2e4de7f68ed2783d636900fecf09674e0d9",
+      "packet_sha256": "410eac5345e96ca4e07a5217472f29389e36314066b2bf95122ce1845272b4c8",
+      "serialized_prompt_sha256": "71e10d40e60e5de60b41a87bb0a0825c410af6d56b12c5ea2528e58f1de616bf",
+      "prompt_tokens": 3800,
+      "user_turn_count": 4,
+      "user_turn_start_tokens": [
+        0,
+        1003,
+        1786,
+        2610
+      ],
+      "fits_with_output_and_128_token_reserve": true
+    },
+    "long-cold": {
+      "source_sha256": "f4b2c8394bad5b5306e8638e2d039048c3249cf5d21c7099ee54aae8826acfa3",
+      "prior_public_evidence_sha256": "e29e700672849c65848c526845288541fcd5ba061d371e1c9af7413b89b104db",
+      "packet_sha256": "f4b2c8394bad5b5306e8638e2d039048c3249cf5d21c7099ee54aae8826acfa3",
+      "serialized_prompt_sha256": "7ae0966ab9270825abfe72741dadcc2c30a16a8b88513fdcc46527562216ed16",
+      "prompt_tokens": 5687,
+      "user_turn_count": 4,
+      "user_turn_start_tokens": [
+        0,
+        1522,
+        2729,
+        3978
+      ],
+      "fits_with_output_and_128_token_reserve": true
+    },
+    "short-middle-edit": {
+      "source_sha256": "b4c4419372320d0f89bf9dfc5c6f4855393ac1819a35ccc0d86b7700a1c288d5",
+      "prior_public_evidence_sha256": "a834f0efc90a6effce706f7413dcc2e4de7f68ed2783d636900fecf09674e0d9",
+      "packet_sha256": "c2cc6f43d9e232ceac91eacaf73e6485ef5ff55ee17d9f472eb2baef8604a903",
+      "serialized_prompt_sha256": "b2ee4a107f566cf2e214641877407e75dacfeca0c70c53c5d75c70bc99a06ed7",
+      "prompt_tokens": 3800,
+      "user_turn_count": 4,
+      "user_turn_start_tokens": [
+        0,
+        1003,
+        1786,
+        2610
+      ],
+      "fits_with_output_and_128_token_reserve": true,
+      "first_changed_token_offset": 1805
+    },
+    "long-middle-edit": {
+      "source_sha256": "97c2bc2c72d45ef75c858dd9b597bf5d7bceae5afe0d9856382b398e3be1f19b",
+      "prior_public_evidence_sha256": "e29e700672849c65848c526845288541fcd5ba061d371e1c9af7413b89b104db",
+      "packet_sha256": "97c2bc2c72d45ef75c858dd9b597bf5d7bceae5afe0d9856382b398e3be1f19b",
+      "serialized_prompt_sha256": "28a67352666cbfee9a629468c9136b833b374c24c66c2e341e846e1efc652c5a",
+      "prompt_tokens": 5687,
+      "user_turn_count": 4,
+      "user_turn_start_tokens": [
+        0,
+        1522,
+        2729,
+        3978
+      ],
+      "fits_with_output_and_128_token_reserve": true,
+      "first_changed_token_offset": 2748
+    },
+    "short-omitted-history": {
+      "source_sha256": "34e36ce1321d8f4bc31343c7fbf46f86c860446b75b138fe88e3f11fdb5413e8",
+      "prior_public_evidence_sha256": "a834f0efc90a6effce706f7413dcc2e4de7f68ed2783d636900fecf09674e0d9",
+      "packet_sha256": "a27a24e80528d4bcda6a3a27f1588f8da8ac0f1609422316af8b6693ba065b3f",
+      "serialized_prompt_sha256": "346ec22f915a58ee0b7dfa60f966db1733d02f93ad2b3f1d7fd3cc410ff0ec4d",
+      "prompt_tokens": 55,
+      "user_turn_count": 1,
+      "user_turn_start_tokens": [
+        0
+      ],
+      "fits_with_output_and_128_token_reserve": true
+    },
+    "long-omitted-history": {
+      "source_sha256": "da348f432013c658c9fb579081f613338045ece338bcd2a4a7013117f03f3dad",
+      "prior_public_evidence_sha256": "e29e700672849c65848c526845288541fcd5ba061d371e1c9af7413b89b104db",
+      "packet_sha256": "a27a24e80528d4bcda6a3a27f1588f8da8ac0f1609422316af8b6693ba065b3f",
+      "serialized_prompt_sha256": "346ec22f915a58ee0b7dfa60f966db1733d02f93ad2b3f1d7fd3cc410ff0ec4d",
+      "prompt_tokens": 55,
+      "user_turn_count": 1,
+      "user_turn_start_tokens": [
+        0
+      ],
+      "fits_with_output_and_128_token_reserve": true
+    }
+  },
+  "released_native_template_unchanged": true,
+  "new_native_inference": false,
+  "limits": "Offline rendering pins thinking off and permits only the embedded template's outer user-turn whitespace trim. The synthetic documents are supplied in the prompt. This says nothing about live IDE file selection or actual cache reuse."
+}

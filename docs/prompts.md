@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · verify Bolt's original code and reuse the exact source tasks.** Matched the full TTL/LRU reply to the native stream, parsed it without executing candidate code, and confirmed its closing fence breaks the raw output. Used the same pinned Bolt vocabulary on the existing cold, changed and omitted source packets. [Verified final reply](../reports/2026-12-12-bolt-e4b-ttl-normal-stop-source-fail.json) · [Token calibration](../reports/2026-12-12-bolt-e4b-source-turn-vocabulary-preflight.json)
+
 **12 December · retest Bolt E4B with more physical RAM.** Kept its frozen TTL/LRU question and effective native settings fixed. Bound the later thinking-off and thinking-on replay to one shared higher cap, chosen after the current inference and matrix work release their Jobs. [Exact comparison and registration](../reports/2026-12-12-bolt-e4b-higher-residency-ttl-registration.json)
 
 **12 December · diagnose Bolt E4B's constrained decode.** Bound eight passive samples to one established loopback request and the exact recorded prompt. Verified **173 MiB** of allocated attention K/V and inspected the generated constructor prefix without executing it. [Native counters and source witness](../reports/2026-12-12-bolt-e4b-frozen-ttl-live-residency.json)

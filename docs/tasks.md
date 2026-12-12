@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December.** Bolt E4B finished the thinking-off TTL/LRU response in **865.80 s**. The unchanged output fails Python syntax at its lone closing fence. The invoice request is now streaming. Measured the shared synthetic source packets at **3,800** and **5,687** tokens with Bolt's vocabulary. Both fit the 8K slot with the defined output allowance. [Terminal answer and next native request](../reports/2026-12-12-bolt-e4b-ttl-normal-stop-source-fail.json) · [Source calibration](../reports/2026-12-12-bolt-e4b-source-turn-vocabulary-preflight.json)
+
 **12 December.** Registered Bolt E4B's exact higher-residency TTL/LRU pair after the SQLite grades and matrix retry. Verified both ends of the cap ladder with offline command checks. The live **2 GiB** baseline and the later pair share the frozen question, **8K** CPU slot and response settings. Both thinking modes in the new pair will use the same admitted ceiling. [Verified waiting worker and launch controls](../reports/2026-12-12-bolt-e4b-higher-residency-ttl-registration.json)
 
 **12 December.** Sampled Bolt E4B's owned live TTL/LRU request at **2 GiB**. Its Windows working set held near the cap and faulted about **574,000 times/s**. E: recorded **192 KiB** of reads across the entire eight-sample window. The exact prefix exposes two held-out constructor issues. The final answer and the frozen execution grade are still open. [Owned request, counters and source review](../reports/2026-12-12-bolt-e4b-frozen-ttl-live-residency.json)
