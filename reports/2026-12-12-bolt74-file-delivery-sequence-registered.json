@@ -1,0 +1,44 @@
+{
+  "registered_at": "2026-12-12T10:11:41+05:30",
+  "openers_and_variant_renders": "reports/2026-12-12-bolt74-file-delivery-render-preflight.json",
+  "render_preflight_sha256": "57a2f9daa3f1f8fa2d969b32562a9a2aa6e58c9bf9598cbfc758422b4eae7be8",
+  "plan_sha256": "14bd515ddc9007df3923ee372dfa395838c55e28665f4283449b4737e6a18c71",
+  "registration_sha256": "04b88f59ed9dae6f54c44fc66ad1132576422c2968c32e1c08b6fb949913331f",
+  "runner_sha256": "6927bd2a68c4a34cbc253824715748555b19bb685b3d37f7d001225cbcb807eb",
+  "arms": [
+    "parallel-cue",
+    "supplied",
+    "parallel-flag"
+  ],
+  "after": "Bolt Python and TypeScript cooldown retry",
+  "profile": {
+    "runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+    "command_sha256": "02c47b6b2051198f34c1d1ddef650b1b9ec63770a97eea0fa29e36a275912921",
+    "working_set_ceiling_gib": 2.5,
+    "allocated_context_tokens": 8192,
+    "owned_job_seconds": 10000,
+    "memory_floors": {
+      "load_min_ram_free_gib": 6.65625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "job_helper_sha256": "467a55c532c2a884af1ec3040f9906857c116d5d31d564c103cc25a237ace494"
+  },
+  "native_requests_dispatched": 0,
+  "local_harness": {
+    "simulated_delivery_arms_passed": [
+      "parallel-cue",
+      "supplied",
+      "parallel-flag"
+    ],
+    "invalid_one_of_two_tool_returns_blocked_before_dispatch": true,
+    "native_renderer_used_in_preflight": true,
+    "native_inference_used_in_harness": false
+  },
+  "readiness_note": "First offline supplied packet omitted keys required by the small renderer utility. Released preflight uses an explicit empty tool list and disabled tool choice.",
+  "scoring_scope": "Keep native tool delivery, supplied evidence, exact final and citations distinct. The dispatch flag has an identical opening template, so verify behavior on the server before assuming unchanged generation."
+}

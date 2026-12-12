@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-12",
+  "question": "Can grouped file reads save enough time for Bolt to deliver the final linked-rule answer within the unchanged deadline?",
+  "decision_rule": "Grade every complete visible final against the unchanged rule and citation rubric. A tool-lane success requires six exact tool returns and a passing final within 1,200 seconds. The supplied lane grades grounding with the source text already present.",
+  "frozen_sources_sha256": "c3ce69eb5e2bbb77bb1fa2136ea648ed1f5f4abc24fc82ab8b296d2baf0c9dce",
+  "frozen_question_sha256": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+  "renderer_sha256": "aa89265b83a55e97a6860cb261566d8b9c19bcf55740669a188bb2a46f0a4385",
+  "embedded_template_sha256": "6521afc75afb0661e3558e7e6dee5f2d15de8be1c4dece8171935e778ea283f4",
+  "baseline": "Five exact native file reads with no final by 1,200 s.",
+  "parallel_flag_changes_render": false,
+  "explicit_cue_changes_render": true,
+  "exact_captured_returns_in_synthetic_group_render": 2,
+  "exact_inline_sources_in_render": 6,
+  "limits": {
+    "prompts_dispatched": 0,
+    "native_inference": false,
+    "working_set_cap_gib": 2.5,
+    "context_tokens": 8192,
+    "output_tokens": 1024,
+    "whole_case_seconds": 1200
+  },
+  "renders": {
+    "serial": {
+      "request_sha256": "fd6e019cbc8ba74d1164ba5ba84f74624ce3d52f51bbf6af97a6c19cdf6388d4",
+      "render_sha256": "b3759ba3d83000fc2b9752b0abac54494260083690f47c0f3a5a1e4196a90d80",
+      "render_utf8_bytes": 2813
+    },
+    "parallel-flag": {
+      "request_sha256": "80e799fffcad92c7d9c6ba0aa27615d602b22f9257be619b7f451c98477cdbec",
+      "render_sha256": "b3759ba3d83000fc2b9752b0abac54494260083690f47c0f3a5a1e4196a90d80",
+      "render_utf8_bytes": 2813
+    },
+    "parallel-cue": {
+      "request_sha256": "67896014883125edf8be54859c991437bc3effe9fb0dcb95ebd60a5088d03ac7",
+      "render_sha256": "a6e4b4a1a66ca64caeb5cf22918eb2c08266f22b4bebe1e91575603f5332e67d",
+      "render_utf8_bytes": 2947
+    },
+    "supplied": {
+      "request_sha256": "1d4da2fd72e80ab9202635ced9453c11f783d6a64fc4d3777fd0abd279d25fe2",
+      "render_sha256": "84f0ecf1bcec1cb2478fef8be7a9f182ec0be3d05a8f95e49e80165985cad152",
+      "render_utf8_bytes": 4606
+    },
+    "two-captured-reads-in-one-turn": {
+      "request_sha256": "e22fc3f15a58000dba0aa7c7d65997d9ae8c5d3c65a8e4dcb50fde5d6c155efe",
+      "render_sha256": "1e693a299e219227f396bff4f502218a2f1dd593a2111ae009aad2ad5099fe91",
+      "render_utf8_bytes": 4426
+    }
+  }
+}
