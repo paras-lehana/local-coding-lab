@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-12",
+  "model": "LiquidAI LFM3-1.7B Q6_K",
+  "scope": "Frozen TTL/LRU at 1 GiB resident, one 8K CPU f16 slot and thinking explicitly off.",
+  "dispatch_receipt_sha256": "3320dff10b6682fef19d7300a2c160c5d450884d40c79661a9ef2d0371740b51",
+  "case": {
+    "state": "incomplete",
+    "request_sha256": "b54ff559466ae44f01efc52f6775d9de47b6cc62bf6c83be609bc223cc262fab",
+    "render_sha256": "86d0f90c65b7ec7491a6b2ba44dd34adaefdbeb796adc332b475da2b39d66b3f",
+    "rendered_tokens": 178,
+    "stream": {
+      "sse_records": 2178,
+      "sse_verified_prefix_bytes": 679114,
+      "sse_prefix_sha256": "9ad0b4f7412978bdc56762701b84541df2e9609d3a01366f740f45b1ed58adaf",
+      "sse_first_seconds": 3.812999999994645,
+      "sse_last_seconds": 1199.484999999986,
+      "first_visible_seconds": 3.812999999994645,
+      "first_reasoning_seconds": null,
+      "visible_characters": 8609,
+      "reasoning_characters": 0,
+      "visible_sha256": "ec22aae9ed226dcaaf2fbc3c0c84e45c94a5470f531f825acc3df4a040b98495",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    },
+    "visible_prefix_format": "markdown-fence",
+    "native_finish_reason": null,
+    "closes_with_worker_error": "whole_prompt_deadline",
+    "outcome_error": "whole_prompt_deadline",
+    "case_sha256": "5c116115674057d7c9ad32dbf21867e5afc748f70d4bdab06806883fbdacabe2"
+  },
+  "whole_prompt_deadline_seconds": 1200,
+  "max_output_tokens": 3072,
+  "last_printed_native_decode_progress": {
+    "generated_tokens": 2176,
+    "cumulative_tok_s": 1.82
+  },
+  "original_partial_fence_syntax_observation": "Visible reply begins with a Python Markdown fence. The prompt requires source-only Python.",
+  "final_response_present": false,
+  "semantic_grade": null,
+  "classification": "Whole-prompt deadline with partial visible text",
+  "next_same_variant_invoice_case": {
+    "state": "dispatched",
+    "rendered_tokens": 245,
+    "request_sha256": "9eb3331c62d850f5a35d6a6f250bdb443b6ca09d87c5a575c6fff46282868c41"
+  },
+  "remaining_same_variant_case": "sql_islands",
+  "higher_working_set_retest_registered": true
+}
