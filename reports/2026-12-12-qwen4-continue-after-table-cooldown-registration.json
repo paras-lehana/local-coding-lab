@@ -1,0 +1,42 @@
+{
+  "schema": "local-coding-lab-qwen4-continue-after-table-retry-registration-v1",
+  "recorded_at": "2026-12-12T15:41:45+05:30",
+  "plan_sha256": "7191c5de055d21bd889c15e40fdb5193f30f99e12b27aa76344706ca1590e031",
+  "waiting_sha256": "46b258c549c0d1f8142171ddff5cffc5ba6af791d5a993f49e5380730a410314",
+  "profile_order": [
+    {
+      "working_set_gib": 3.0,
+      "available_ram_gib": 9.0
+    },
+    {
+      "working_set_gib": 2.0,
+      "available_ram_gib": 8.0
+    },
+    {
+      "working_set_gib": 1.25,
+      "available_ram_gib": 7.25
+    },
+    {
+      "working_set_gib": 1.0,
+      "available_ram_gib": 7.0
+    }
+  ],
+  "previous_admission_peak_gib": 6.575592041015625,
+  "unchanged_admission_and_stop": {
+    "load_min_ram_free_gib": 9.0,
+    "load_min_commit_available_gib": 12.0,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3.0,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "real_saved_reference_grade_sha256": "bb4331f7c57b17e33c3ca28c8d0389c347f9edbc20cd84073a1c83f5f8bcda9c",
+  "exact_editor_profile_sha256": "d47595b0afb1c2aefcfaf83562ef077ee4139c3fcee7b8ad51c5a40ff915134d",
+  "verified_waiting_worker": true,
+  "verified_table_predecessor_alive": true,
+  "workbench_opened_at_registration": false,
+  "native_requests_at_registration": 0,
+  "scope": "Run the same two-tool Continue benchmark in an isolated workbench. Verify the model receives the real linked attachments, performs the saved edit and rereads the changed rule in the same conversation. Retain the original recorded code for grading.",
+  "admission": "Use the largest previously reviewed ceiling after two consecutive qualifying samples. If memory remains below the existing floor, write a new capacity disposition before opening the workbench."
+}

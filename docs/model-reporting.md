@@ -1,5 +1,7 @@
 # Evidence records for every model
 
+**12 December · reconcile current checklist evidence.** The audit verifies **58** native-response identities and **31** distinct checklist reports. All expanded checklists remain open. **48** roster rows record the latest live VS Code exercise as untried. The other ten describe a range from launch deferral to a verified saved edit. Current Bolt E4B coding, source-length calibration, GPT-OSS tool registration and Qwen4 source and table checks are now pinned in the roster. A registered run stays open until its native or editor result is recorded. [Checklist counts and updated evidence](../reports/2026-12-12-checklist-audit-and-live-editor-gap.json)
+
 **12 December.** Reconciled five model checklists with recent evidence for Qwen4, Bolt 74B, GPT-OSS 20B, Flint 1.1 and LFM3. The verifier checked **53** distinct response reports and **26** distinct checklist reports. **58** trained checkpoints have native responses and all **58** expanded checklists remain open. The Bolt Python grade and parallel-file RAM stop have two additional schema-verified ledger rows. After LFM3, the queue runs Bolt's NaN and Boolean constructor checks in isolation, then checks the complete Qwen4 lookup table digest from the retained shard in an idle window. [Roster verification and queued checks](../reports/2026-12-12-review-queue-and-roster-evidence-update.json)
 
 Owner requirement, 23 October 2026: every model tested must have a standalone

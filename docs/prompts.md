@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · audit open checklist work and register the real editor test.** Updated the pinned Bolt E4B, LFM3, GPT-OSS and Qwen4 rows without changing any completion status. For Qwen4, retained the actual editor-save benchmark, the same two tools and the original changed-rule question. The accepted edit and same-chat reread remain native editor checks. [Coverage audit](../reports/2026-12-12-checklist-audit-and-live-editor-gap.json) · [Unchanged Continue workflow](../reports/2026-12-12-qwen4-continue-after-table-cooldown-registration.json)
+
 **12 December · check the safe RAM recovery options.** Compared the last live Bolt sample with two fresh readings before its next model scope. Verified the later standby count and the memory of the seven scheduled lab workers. No applications closed and no process working sets changed. [Passive handoff and RAM accounting](../reports/2026-12-12-bolt-e4b-idle-ram-release-and-waiter-budget.json)
 
 **12 December · match thinking-mode paging and retry Qwen4 after cooldown.** Bound each Bolt sample to its live request and exact collector. Kept final delivery separate from reasoning. Reused Qwen4's pinned table-loader controls and the earlier RAM, commit and VRAM floors for the next owned attempt. [Mode and memory evidence](../reports/2026-12-12-bolt-e4b-ttl-thinking-mode-matched-paging.json) · [Registered table retry](../reports/2026-12-12-qwen4-table-after-gpt-and-bolt-sql-registration.json)

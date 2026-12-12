@@ -1,0 +1,121 @@
+{
+  "schema": "local-coding-lab-checklist-campaign-audit-20261212-v1",
+  "recorded_at": "2026-12-12T15:42:55+05:30",
+  "roster_sha256": "1cb69bcb3a5d7d6c14aed632f7792a887344385b3d7baf92984d3f084a45ac28",
+  "native_response_verified": 58,
+  "full_checklists_verified": 0,
+  "verified_distinct_response_reports": 53,
+  "verified_distinct_checklist_reports": 31,
+  "checklist_annotation_counts": {
+    "actual_file_grounding": {
+      "see-model-report-or-not-tried": 29,
+      "explicit checklist annotation": 27,
+      "not-tried": 2
+    },
+    "common_coding": {
+      "see-model-report-or-not-tried": 30,
+      "explicit checklist annotation": 28
+    },
+    "long_context": {
+      "partial-or-not-tried": 28,
+      "explicit checklist annotation": 29,
+      "not-tried": 1
+    },
+    "useful_precision_and_settings": {
+      "partial-or-not-tried": 27,
+      "explicit checklist annotation": 31
+    },
+    "live_vscode_latest": {
+      "not-tried": 48,
+      "explicit checklist annotation": 10
+    },
+    "seeds_and_held_out": {
+      "partial-or-not-tried": 50,
+      "not-tried": 8
+    }
+  },
+  "limits": "These counts describe the current roster text. An explicit annotation can be a completed, partial, declined or prospective test. Generic notes require source review and are not evidence of coverage.",
+  "recorded_due_next": {
+    "qwen4_real_continue_same_chat_reread": "Verified observer waits behind the owned table comparison",
+    "qwen4_copilot_save": "Open. No new owned Copilot save is queued in this pass.",
+    "finalist_new_seeds": "Seed 74/75 and qualifying held-out grades remain prospective in the current queue.",
+    "gpt_oss_actual_grounding": "Registered three effort arms; no newly dispatched source request",
+    "bolt_e4b_source_recall": "Two calibrated lengths are registered; no fresh occupied-context result",
+    "lfm3_q6_and_qad_sqlite": "Whole-answer behavior grades scheduled"
+  },
+  "live_continue_registration_sha256": "46b258c549c0d1f8142171ddff5cffc5ba6af791d5a993f49e5380730a410314",
+  "updated_model_axis_evidence": {
+    "M43": {
+      "useful_precision_and_settings": {
+        "evidence_reference": "reports/2026-12-12-gpt-oss20b-harmony-high512-native-closeout.json",
+        "evidence_sha256": "39584ac802c343064d60ca3b508c9107d381760efaa9d89a3fdf1e7239345a30"
+      },
+      "native_response": {
+        "evidence_reference": "reports/2026-12-12-gpt-oss20b-mxfp4-first-literals.json",
+        "evidence_sha256": "947a28b4e44394986674fbc2be6018d80f6488c6092c6f4acf014eefdc35fdae"
+      },
+      "artifact_identity": {
+        "evidence_reference": "reports/2026-12-12-gpt-oss20b-mxfp4-first-literals.json",
+        "evidence_sha256": "947a28b4e44394986674fbc2be6018d80f6488c6092c6f4acf014eefdc35fdae"
+      },
+      "common_coding": {
+        "evidence_reference": "reports/2026-12-12-gpt-oss20b-harmony-medium-sql-isolated-grade.json",
+        "evidence_sha256": "6095446e00cfa885d7dd21eb2dc75bd4da6ad456006684635a87b9f97bcb8dc2"
+      },
+      "actual_file_grounding": {
+        "evidence_reference": "reports/2026-12-12-gpt-oss20b-harmony-six-source-effort-serial-registration.json",
+        "evidence_sha256": "99cdbceb2020ee6c79b0277f02e29e11db913530f659a09b04c2ffa5b060e0bb"
+      }
+    },
+    "M53": {
+      "actual_file_grounding": {
+        "evidence_reference": "reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json",
+        "evidence_sha256": "78cb8532782c4ed669d6fc7eb24d59112c17d0b470729e4c352342d5de4b7e17"
+      },
+      "common_coding": {
+        "evidence_reference": "reports/2026-12-06-qwen4-35b-q4-experts4-ts_validation3072-isolated-grade.json",
+        "evidence_sha256": "6e5be7d6b5df3069034bd77a17a01af11a4260433a742f4e1b494ba256448d6e"
+      },
+      "long_context": {
+        "evidence_reference": "reports/2026-12-10-qwen4-q4-cpu16k-occupied-closed.json",
+        "evidence_sha256": "95ccab728b111c5246de9bce81f12728f1ec0b788c7ee7072c6c2143f35472bf"
+      },
+      "useful_precision_and_settings": {
+        "evidence_reference": "reports/2026-12-12-lfm3-q6-sql-deadline-and-qwen4-lookup-match.json",
+        "evidence_sha256": "2c2e400055dc3ef2afcc44728e5a9bc4479ccd6501bff14732f66f1d11e07b57"
+      },
+      "live_vscode_latest": {
+        "evidence_reference": "reports/2026-12-12-qwen4-continue-after-table-cooldown-registration.json",
+        "evidence_sha256": "37e82fb28504b036f60d2592c18ac5988fea5de2ea360e517b4d581c8599e666"
+      }
+    },
+    "M56": {
+      "actual_file_grounding": {
+        "evidence_reference": "reports/2026-12-10-lfm3-q4-eager-deferred-real-grounding.json",
+        "evidence_sha256": "159f1aa56fb44bf0733c3f7b0fb24cdc12c8ae3cec57165ba2705e50ef34ed0c"
+      },
+      "common_coding": {
+        "evidence_reference": "reports/2026-12-10-lfm3-q4-cpu8k-frozen-full12-and-thinking.json",
+        "evidence_sha256": "266aa718345435518c2cba766f09d1a6d97b2722b7f2398d3355b8d370c2f80a"
+      },
+      "useful_precision_and_settings": {
+        "evidence_reference": "reports/2026-12-12-lfm3-qad-sql-envelope-closeout.json",
+        "evidence_sha256": "10a939ed1d4675fbdce513844609b588a87b8513492185722051195081ea360e"
+      }
+    },
+    "M57": {
+      "common_coding": {
+        "evidence_reference": "reports/2026-12-12-bolt-e4b-off-coding-closed-and-thinking-on-dispatch.json",
+        "evidence_sha256": "b4d77c98d99efded3db7edb8bdd40bae73a99f67258fbd67f3d57e49dd4b9ee3"
+      },
+      "long_context": {
+        "evidence_reference": "reports/2026-12-12-bolt-e4b-source-context-serial-registration.json",
+        "evidence_sha256": "cae0339b401f86192f670d63d6be006de02e02fe18a2a12c417216f4acfe7957"
+      },
+      "useful_precision_and_settings": {
+        "evidence_reference": "reports/2026-12-12-bolt-e4b-ttl-thinking-mode-matched-paging.json",
+        "evidence_sha256": "6598395402d9e92ea055f1d40df0082cf417982725c398156456b024751ee43a"
+      }
+    }
+  }
+}
