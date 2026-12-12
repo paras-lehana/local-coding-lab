@@ -24,6 +24,17 @@
 
 ## 9 December 2026 · eleven articles on local coding
 
+**12 December · latest matched results.** On Bolt E4B, the fresh 16/16 and
+64/64 batch arms delivered identical answers on the same 5,687-token request.
+The latter saved **31.14 s** in prefill and **34.97 s** overall. This supports
+testing physical microbatch locally. Qwen4, GPU placement and longer occupied
+prompts still need their own controls. The GPT-OSS tool-free final had **109**
+fewer input tokens and stopped at its RAM guard before output. This separates
+a smaller request from a measured time to a correct answer. The
+[updated research and execution status](docs/tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md#latest-status-after-the-bolt-and-sarvam-publication)
+links every current disposition. [Bolt matched batch](reports/2026-12-12-bolt-e4b-b16-u16-fresh-baseline-verified.json) ·
+[GPT-OSS paired evidence](reports/2026-12-12-gpt-oss-harmony-post-read-pair-verified.json)
+
 **12 December follow-up on Inkling.** Strata publishes an Inkling SQ-10 text pack of **10.47 GB** and a separate **0.637 GB** vision file. The engine advertises 4 GiB minimum startup and recommends 12 GiB for SQ-10. We pinned the exact files and verified the text pack's 4 KiB header. A full transfer needs about **22.25 GiB** free with the current disk reserve, against **12.86 GiB** measured. Qualify the exact NVIDIA engine and text pack at 4K with drafting off, then reuse the same pack for DSpark on/off. Use the released three-pass graph and preserve the separate native IQ2_XXS and conventional-precision controls. [Strata Inkling model card](https://huggingface.co/strata-engine/Inkling-2-Mini-Strata) [Pinned pack and preset evidence](reports/2026-12-12-inkling-strata-and-bonsai-mtp-publisher-preflight.json)
 
 **12 December follow-up on Bonsai.** Prism's released RTX 4090 MTP preset almost doubled decode, while its released build reduced 2K prefill from **3,137 to 2,468 tok/s**. Our RTX 3080 has no matching publisher result. Pin the same PTQ1_0 MTP file for off/on and compare both a long prompt with a short final and a coding request with a longer final. The portable Q2_0 file remains the stock-versus-Prism control. Neither transfer fits the current disk reserve. [Prism's pinned CUDA preset](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/blob/28a7093cc25bc151cc2b284c5570f12ce343fdcf/presets/llama.cpp/mtp-cuda.json)
@@ -85,6 +96,16 @@
 **Follow-up on the December recommendations.** LiquidAI's exact LFM3-1.7B Q4 is 1.10 GB. Its text checkpoint is a candidate for deferred tools, Hindi paths and instruction retrieval. NVIDIA's Bolt E4B text file is 6.18 GB and has a separately pinned projector. Test text tool use first and measure any image contribution with an omitted-image control. Both models have source-pinned roster entries. LFM3 Q4 returned exact `READY` with both thinking modes. The Hindi-path request reached the 512-token output limit. [Measured LFM3 baseline](reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json) [LFM3](docs/model-research/2026-12-09/lfm3-17b.md) · [Bolt E4B](docs/model-research/2026-12-09/nemotron-bolt-e4b.md)
 
 Read ten supplied articles in full and the Strata article supplied in the message. Numbers in the second column belong to the cited author or publisher. The third column records what we measured here or could verify from the implementation. The last column gives the test that could change a deployment decision. [Campaign status, ranking and run order](docs/tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md#12-december-status-and-changes-from-the-articles)
+
+
+**Publisher corrections.** Qwen Cloud now lists the hosted 35B model mentioned
+in “Will Qwen 435B Run on Your PC?” The article's no-hosted-API statement was
+time-specific. For Bonsai, distinguish the three packings of the same trained
+ternary weights from changing quantization precision. The publisher recommends
+medium or xhigh effort. Low may render on this template, and Prism says its
+behavior is close to xhigh. Score an actual native low response only if testing
+that fallback. [Qwen Cloud model catalog](https://docs.qwencloud.com/developer-guides/getting-started/text-generation-models) ·
+[PrismML model card](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)
 
 | Supplied article | What the author reports | What it means on our RTX 3080 | Experiment or decision |
 |---|---|---|---|

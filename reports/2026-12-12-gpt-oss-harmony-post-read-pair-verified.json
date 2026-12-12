@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-12",
+  "plan_sha256": "86033250a6e97814c004d6e3a3984eb367d30da60d405e7bce54549e6da54df0",
+  "arm_receipts": {
+    "original-catalog": {
+      "outcome": "incomplete",
+      "collector_error": "worker_exit_2",
+      "native_status": "observer-stop",
+      "native_stop_reason": "param1-cpu-short-worker-finished",
+      "native_receipt_sha256": "e195c2052546ae0c538dcc4f675ac91d3f16f3895ad1ad512ff55fb27c6c897a",
+      "native_result_sha256": "ef4c1eb1b822c5dbb3219850e0563f49942d9dfe37e055e068e8aba4497e4ec2",
+      "payload_sha256": "29c482bd635c326c88245aa7b410a4d6948f75607cfda14061c9ea2400994997",
+      "request_sha256": "4bd9bd9bff4180c6d302aa7c8aa0e4708a106e1e7e47fc05b8a26daac5659ee9",
+      "render_sha256": "d8875786b6d902d2f38c3276b411787a798527ec151adafc90895c99c928e392",
+      "actual_input_tokens": 1726,
+      "exact_archived_returns": 6,
+      "requested_catalog_names": [
+        "lookup_region_name",
+        "read_file",
+        "search_tools"
+      ],
+      "emitted_tool_names": [
+        "search_tools"
+      ],
+      "live_tools_executed": 0,
+      "new_generation_requests": 1,
+      "timing": {
+        "cache_n": 0,
+        "prompt_n": 1726,
+        "prompt_ms": 587790.298,
+        "prompt_per_token_ms": 340.5505782155272,
+        "prompt_per_second": 2.936421383396158,
+        "predicted_n": 39,
+        "predicted_ms": 49529.448,
+        "predicted_per_token_ms": 1303.4065263157893,
+        "predicted_per_second": 0.7672203413209855
+      },
+      "stream": {
+        "full_file_sha256": "e904a87b38ac4613601e60bfd929bb18b77f817831f4b069a640e27773098581",
+        "event_rows": 28,
+        "finish_markers": [
+          "tool_calls"
+        ],
+        "first_event_seconds": 587.875,
+        "first_visible_seconds": null,
+        "last_event_seconds": 637.4059999999881,
+        "visible_character_count": 0,
+        "reasoning_character_count": 71,
+        "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete_last_line": true
+      },
+      "allocated_scores": null,
+      "response_sha256": "c85f7d56fe349dc405c28f69af6d2d83c63702ce50dd71de54c49189e7c569d9",
+      "finish_reason": "tool_calls",
+      "output_tokens": 39,
+      "wall": {
+        "wall_seconds": 637.4059999999881,
+        "finish_reason": "tool_calls",
+        "first_event_seconds": 587.875,
+        "first_content_seconds": null,
+        "error": "unexpected_finish_reason"
+      },
+      "visible_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "visible_text_length": 0,
+      "memory": {
+        "minimum_available_ram_gib": 3.901172637939453,
+        "peak_working_set_gib": 2.0000343322753906
+      },
+      "prefill_counter_window": {
+        "sha256": "828f6b9d6e72b3e06a11f3b2088f109c7cfda88a9a4d1884b2af8a708aaac15c",
+        "seconds": 10.4447482,
+        "native_token_advance": 32,
+        "e_volume_read_mib_per_second": 437.6331697224401,
+        "process_faults_per_second": 130148.757439648,
+        "limitation": "Windows E volume and system counters include all concurrent activity. Process faults include soft faults."
+      }
+    },
+    "disable-tools-after-read": {
+      "outcome": "infrastructure_error",
+      "collector_error": "worker_exit_1",
+      "native_status": "observer-stop",
+      "native_stop_reason": "ram_free_gib below 3 or unavailable",
+      "native_receipt_sha256": "bfa06cd1ce24177d5b64fbda651c7fe1efbeae0fa593d06bd0232f247182bc10",
+      "native_result_sha256": "cb8aa216ccdc500ff2f70aa5052e3d719d521654c3322e5a94b0b030698819be",
+      "payload_sha256": "56852a4020dc50a9b70da48de4534ccbb03f951269fe6770196ea1629d26ca96",
+      "request_sha256": "14c589446f36f4d449235094cc2ffae61be7fd9b96cfb96d4146a2e98dc8fa82",
+      "render_sha256": "04f7842d86bc85566bcc113231053f2f6c11950651f436b40c3e1eecd38ae9d4",
+      "actual_input_tokens": 1617,
+      "exact_archived_returns": 6,
+      "requested_catalog_names": [],
+      "emitted_tool_names": [],
+      "live_tools_executed": 0,
+      "new_generation_requests": 1,
+      "timing": null,
+      "stream": {
+        "full_file_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "event_rows": 0,
+        "finish_markers": [],
+        "first_event_seconds": null,
+        "first_visible_seconds": null,
+        "last_event_seconds": null,
+        "visible_character_count": 0,
+        "reasoning_character_count": 0,
+        "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete_last_line": true
+      },
+      "allocated_scores": null,
+      "memory": {
+        "minimum_available_ram_gib": 2.9517822265625,
+        "peak_working_set_gib": 2.000030517578125
+      },
+      "prefill_counter_window": {
+        "sha256": "215182df8ac1a0adcc5eeb39525d4edb091923ba3b57fe59ca41a79963600169",
+        "seconds": 10.4846037,
+        "native_token_advance": 32,
+        "e_volume_read_mib_per_second": 445.4977337388537,
+        "process_faults_per_second": 122388.22150235398,
+        "limitation": "Windows E volume and system counters include all concurrent activity. Process faults include soft faults."
+      }
+    }
+  },
+  "comparison_boundary": "All six archived tool responses were kept in the message history. No autonomous file retrieval is counted in this replay.",
+  "terminal_pair_sha256": "1d97696eba2984e658547d11c1a475250345cf99a110df1af301a94c2ece6668",
+  "matched_counter_witness_sha256": "98341ef8cbb46891fd713095844bdf7459558bb93d14855c4044e785a651e9b3",
+  "passive_exit_witness_sha256": "e215a5cace6ac121cc9f982f065be07b3f044b7bc92d587d5059a774cb324909"
+}

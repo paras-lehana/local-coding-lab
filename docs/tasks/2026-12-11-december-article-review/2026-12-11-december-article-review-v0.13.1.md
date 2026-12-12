@@ -1,5 +1,66 @@
 # December article review and experiment decisions
 
+## Latest status after the Bolt and Sarvam publication
+
+**Coverage.** All **58/58** distinct roster checkpoints have a native response.
+**0/58** have completed every expanded checklist item. The published ledger
+contains **1,657 sealed attempts across 1,760 configurations**. The new
+GPT-OSS pair is sealed separately and excluded from those totals.
+[Canonical adoption](../../../reports/2026-12-12-bolt-batch-sarvam-canonical-adoption.json) ·
+[Configuration tables](../../../reports/2026-12-12-experiment-tables-bolt-batch-sarvam-v1/index.md)
+
+| Workstream | Completed | Pending and decision |
+|---|---|---|
+| Qwen4 editor and context | Q4 linked-file probe **9/9 facts, 8/8 citations**. Exact Continue save **6/6** isolated merge groups. The CPU 12,267-token case used **1,070.45 s** of prefill in **1,161.26 s** total. | Finish the same-chat changed-rule case and a fresh Copilot save. The repeated admission keeps the existing **7 GiB** available-RAM floor. Use a compact read/edit schema and test prefix reuse before raising context. [Editor grade](../../../reports/2026-12-11-qwen4-continue-exact-saved-merge-behavior.json) · [Occupied input](../../../reports/2026-12-10-qwen4-q4-cpu16k-occupied-closed.json) |
+| Bolt E4B host memory | At **5,687 actual input tokens** four checkpoints reused **2,728** tokens and cut the changed turn's prefill from **109.93 to 58.44 s**. The fresh logical/physical batch pair **16/16 → 64/64** gave the same answer, saving **31.14 s** of prefill and **34.97 s** overall. | The CPU KV sweep follows the Qwen4 scope. Use one 8K slot, identical requests and working-set cap. Establish f16/f16 with Flash Attention before switching K, then V, to q8_0. Compare admitted measured memory, prompt reuse, exact answers and elapsed time. The 16K occupied-history fixture is staged privately and awaits tokenizer calibration. [Checkpoint pair](../../../reports/2026-12-12-bolt-e4b-5687-checkpoint-pair-complete.json) · [Fresh batch control](../../../reports/2026-12-12-bolt-e4b-b16-u16-fresh-baseline-verified.json) |
+| GPT-OSS and Sarvam | GPT-OSS's corrected final-only pair sent the same six archived source replies. With the tool catalog it fully processed **1,726 tokens**, then requested tool search without a visible answer after **637.41 s**. With tools disabled it rendered **1,617 tokens** but stopped below **3 GiB** available RAM after reaching at least **1,600** prefill tokens. There was no visible output. Sarvam's two Hindi finals translated an exact filename and its code hit the output limit. | Treat the GPT controls as **partial** and **resource-stopped**. Keep both unscored. Shortening schema input alone did not establish a completed answer. Keep Sarvam's source-copy failure distinct from general Hindi ability. [Post-read pair](../../../reports/2026-12-12-gpt-oss-harmony-post-read-pair-verified.json) · [Sarvam controls](../../../reports/2026-12-12-sarvam30-compact-coding-and-hindi-verified.json) |
+| Precision, engines and compact alternatives | Qwen4 Q4 and its table are pinned. The matched Windows SM86 stock/Tandem build linked. Inkling IQ2 delivered six file returns, timed out on the final and scored **4/34** on TTL/LRU. Bonsai PTQ1_0 passed **34/34** on its unchanged inner TTL/LRU code, with a wrapper failure and a separate NaN defect. | Finish the Qwen4 table control, then hold the table fixed across higher trunk precision. The matched Tandem run and newer Strata packs need their respective admission and GPU qualification. Compare portable Inkling Q4 with its released three-pass graph and finish the Bonsai precision/runtime controls before considering an adapter. [Table pins](../../../reports/2026-12-10-qwen4-constant-engram-precision-preflight.json) · [Windows build](../../../reports/2026-12-12-tandem-windows-fork-linked-and-passive-ram.json) · [Inkling](../../model-research/2026-12-02/inkling.md) · [Bonsai](../2026-12-05-qwen4-35b-plan/bonsai-2.5.md) |
+
+The two GPT-OSS launches averaged **437.63 and 445.50 MiB/s E: reads** over
+the same 32-token prefill interval (**1,568 to 1,600**) at the same **2 GiB**
+resident ceiling. The minimum RAM sample was **3.901 and 2.952 GiB**,
+respectively. Those disk counters include all E: activity. The observation is
+consistent with substantial read pressure in both arms. It does not identify
+which files accounted for those reads or establish a performance gain from
+removing tools. Both owned Jobs closed with unchanged monitored event history.
+[Matched native receipts](../../../reports/2026-12-12-gpt-oss-harmony-post-read-pair-verified.json)
+
+**Priority for the 3080.** Keep Qwen4 Q4 as the instruction-heavy reference,
+Qwen3.5-9B as the faster reference, and Bonsai as the compact challenger.
+Flash-Next is the large challenger on the same saved-edit and changed-rule tests.
+Treat reasoning off or low as a short-task control. Keep high with the measured
+512-token ceiling for the linked-file reference. Test xhigh for difficult
+coding with a separate final-output reserve, then compare the delivered code
+against the lower-effort result. Win conditions are a correct save and current
+citations at the original deadline. A new optimization must beat its own
+baseline on those outcomes before it changes the model ranking.
+
+**Publisher cross-checks.** Qwen lists **35B** main parameters, **3B**
+active, a **20B** n-gram table and **2B** MTP. Official GGUFs are available
+at Q4_K_M, Q6_K and Q8_0. The article's “435B” is the 35B model already run
+here. Qwen Cloud now lists qwen4-35b-a3b as served. Qwen4-Max has a
+separate 2.4T architecture and published API. Alibaba's open release list
+contains no separate 435B checkpoint. The published one-million-token spec
+requires its own practical occupancy and throughput validation here.
+[Qwen model card](https://huggingface.co/Qwen/Qwen4-35B-A3B) ·
+[Official GGUF guide](https://huggingface.co/blog/qwen4#llamacpp) ·
+[Qwen Cloud](https://docs.qwencloud.com/developer-guides/getting-started/text-generation-models) ·
+[Qwen4-Max announcement](https://github.com/AlibabaCloud-Official/Qwen4/discussions/1)
+
+Prism describes PTQ1_0, PQ2_0 and standard Q2_0 as different packings of the
+same trained ternary Bonsai 2.5. Test the portable Q2_0 across runtimes first,
+then change packing inside Prism. For effort, compare supported **medium**
+and **xhigh** with a fixed answer allowance. The local template accepts the
+string low, but Prism says low behaves close to xhigh, so keep it as an
+explicit fallback diagnostic and verify native generation. This distinction
+makes fine-tuning premature while runtime, format and effort remain open.
+[PrismML model and runtime card](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) ·
+[Pinned Bonsai comparison](../2026-12-05-qwen4-35b-plan/bonsai-2.5.md)
+
+Earlier checkpoints below are retained in time order. Use this section and the
+[ranked metrics](#ranking-and-current-position) for the current snapshot.
+
+
 ## 12 December continuation checkpoint
 
 **Latest batch and editor outcomes.** Increasing Bolt’s logical batch alone from `16/16` to `64/16` showed no speed gain against the archived baseline. At `64/64`, the case reached visible text in **79.67 s** and finished in **278.61 s** with the same answer. The `64/16` turn took **319.56 s**. The fresh `16/16` arm deferred, so the archived result and its new retry stay separate. Qwen4’s subsequent idle window peaked at **6.758 GiB**, below **7 GiB**, and produced no new editor result. Sarvam follows the idle ledger work, then the fresh Bolt control. [Batch and passive RAM results](../../../reports/2026-12-12-bolt-e4b-batch-screen-verified.json) · [Exact Qwen4 disposition](../../../reports/2026-12-12-qwen4-after-bolt-batch-screen-deferral-verified.json)

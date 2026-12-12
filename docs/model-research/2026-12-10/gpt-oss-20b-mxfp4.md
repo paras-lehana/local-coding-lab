@@ -1,5 +1,12 @@
 # OpenAI gpt-oss-20b · native MXFP4 and Harmony
 
+**12 December · terminal post-read pair.** Both corrected Harmony inputs matched
+all six archived source strings. The original-catalog turn processed its full
+1,726-token prompt, then requested tool discovery without a visible answer.
+The tool-free turn rendered 1,617 tokens, reached at least 1,600 in native
+prefill and stopped below the 3 GiB running RAM floor. Neither arm ran fresh
+tools or produced a gradeable final. [Exact outcome and disk comparison](../../../reports/2026-12-12-gpt-oss-harmony-post-read-pair-verified.json)
+
 **12 December · verify archived file bytes before final-turn generation.** Both owned CPU attempts admitted and reached readiness. The first coverage checker stopped at Harmony’s double-encoded tool returns and sent zero generation requests. The installed template reproduced all six exact returns in both arms after decoding the outer JSON string. For each arm, the corrected checker rejected missing, changed, reordered and duplicate returns offline. It keeps the medium effort and earlier payloads fixed for the owned retry. [Exact render controls and prior disposition](../../../reports/2026-12-12-gpt-oss-harmony-archived-tool-render-fix.json)
 
 **12 December · guided file workflow reached the deadline.** It called six valid paths without any outside the fixture, versus two outside the fixture in the open-string arm. Five exact returns reached completed follow-ups. The sixth reached the final request, where the model wrote 648 visible characters by the 1,200-second limit. The final remains unscored. The new compact row is a deadline, with all four earlier attempt seals preserved. [Native comparison](../../../reports/2026-12-12-gpt-oss-guided-path-native-closeout-and-ram.json) · [Verified ledger row](../../../reports/2026-12-12-gpt-oss-guided-file-ledger-row-verified.json)

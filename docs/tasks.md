@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**12 December · reconcile the eleven supplied articles against the latest runs.**
+Updated the live plan and article table against the **1,657** published rows.
+Sealed both corrected GPT-OSS final-only attempts with identical source bodies
+and the actual native stop disposition. Matched disk samples in the same input
+token range. The two replay rows await the next canonical append. The existing
+Qwen4 editor admission and subsequent Bolt KV sweep follow the publisher.
+[Rankings and run order](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md#latest-status-after-the-bolt-and-sarvam-publication) ·
+[Exact paired evidence](../reports/2026-12-12-gpt-oss-harmony-post-read-pair-verified.json)
+
 **12 December · adopt Bolt’s batch screen and Sarvam’s coding and Hindi controls.** The canonical matrix contains **1,657 attempts across 1,760 configurations** and preserves all earlier attempt seals. [Canonical adoption](../reports/2026-12-12-bolt-batch-sarvam-canonical-adoption.json)
 
 **12 December · repair the GPT-OSS post-read verifier.** The two admitted engine scopes closed with zero generation requests after the source checker rejected both rendered prompts. Reproduced the installed template offline, recovered all six exact bytestrings from each Harmony history, and passed eight rejection controls. The corrected pair is registered under fresh admission. [Render proof](../reports/2026-12-12-gpt-oss-harmony-archived-tool-render-fix.json)

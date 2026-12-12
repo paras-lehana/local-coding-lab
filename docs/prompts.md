@@ -1,5 +1,14 @@
 # Prompt log — Local Coding Lab
 
+**12 December · review the Qwen4 and local hosting articles, then continue the
+plan.** Reread the project approach, methodology and reporting guide. Crosschecked
+the eleven article summaries against the published matrix and primary model
+and runtime documents. Updated rankings by metric, verified the closed
+GPT-OSS pair and kept the live editor, KV and engine comparisons open where
+their acceptance tests remain pending.
+[Individual summaries](../articles.md#9-december-2026--eleven-articles-on-local-coding) ·
+[Current plan and ranking](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)
+
 **12 December · adopt Bolt’s batch screen and Sarvam’s coding and Hindi controls.** The canonical matrix contains **1,657 attempts across 1,760 configurations** and preserves all earlier attempt seals. [Canonical adoption](../reports/2026-12-12-bolt-batch-sarvam-canonical-adoption.json)
 
 **12 December · continue the serial evaluation through the fresh Bolt baseline and the GPT-OSS retry.** Verified byte-identical fresh Bolt output, sealed the three Sarvam and four batch dispositions for the next matrix append, and corrected the pre-generation Harmony byte check after an empty-run closeout. [Corrected verification](../reports/2026-12-12-gpt-oss-harmony-archived-tool-render-fix.json) · [Seven sealed attempts](../reports/2026-12-12-bolt-batch-and-sarvam-seven-rows-verified.json)

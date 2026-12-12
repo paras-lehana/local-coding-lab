@@ -1,5 +1,13 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**12 December · publisher-supported effort comparison.** The embedded
+template rendered the low value, but Prism says its behavior is close to
+xhigh. Compare medium and xhigh as the supported pair on exact tool and
+code inputs. Keep low as a separately labeled native fallback diagnostic
+and enable_thinking=false as a separate mode. Preserve the same output
+budget and report visible finals, reasoning length and executable behavior.
+[PrismML generation parameters](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF#-generation-parameters)
+
 **12 December.** Prism's released RTX 4090 MTP preset almost doubled decode, while its released build reduced 2K prefill from **3,137 to 2,468 tok/s**. Our RTX 3080 has no matching publisher result. Pin the same PTQ1_0 MTP file for off/on and compare both a long prompt with a short final and a coding request with a longer final. The portable Q2_0 file remains the stock-versus-Prism control. Neither transfer fits the current disk reserve. [Prism's pinned CUDA preset](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/blob/28a7093cc25bc151cc2b284c5570f12ce343fdcf/presets/llama.cpp/mtp-cuda.json) [Pinned artifacts](../../../reports/2026-12-12-inkling-strata-and-bonsai-mtp-publisher-preflight.json)
 
 **10 December · sparse-attention derivative.** A community QSA build adds about **200 MiB** of distilled indexer tensors while retaining the ternary base. Its 128K structured-recall suite scored **201/240** with QSA versus **225/240** with dense attention, despite identical **19/20** Python and **12/12** tool results in a smaller 8K screen. The author's matched A10G 128K q8 test went from **30.08 to 48.43 tok/s**, while peak VRAM differed by only **78 MiB**. For this project the recall loss matters more than decode speed. Keep dense first, then test the same QSA artifact and runtime with `LLAMA_QSA_DENSE=1` versus QSA, initially with drafting off. Compare changed instructions, one-character path decoys, missing values, actual occupied context and exact source citations before any promotion. [Author's matched results](https://huggingface.co/sahenjp/Ternary-Bonsai-2.5-27B-QSA-GGUF#benchmarks)
