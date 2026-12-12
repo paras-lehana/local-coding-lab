@@ -1,0 +1,104 @@
+{
+  "schema": "local-coding-lab-lfm3-q6-natural-close-and-grammar-dispatch-v1",
+  "recorded_at": "2026-12-12T14:41:17+05:30",
+  "cohort_plan_sha256": "9ef4b8151abf073ab91ba7ea7a5d1ba7b3e433de8b89a0217d53a251b0320e05",
+  "control": "One 8192-token CPU f16 slot, 1 GiB residency ceiling, 3072 predicted tokens, 1200-second deadline, thinking off",
+  "closed_natural": {
+    "state": "incomplete",
+    "variant": "Q6_K",
+    "mode": "natural",
+    "request_sha256": "dd0a6bb17b22a28af13509fa64a11a06d1cb7095b7e5105e52235cf8a21ce845",
+    "render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+    "rendered_tokens": 120,
+    "stream": {
+      "sse_records": 1989,
+      "sse_verified_prefix_bytes": 620698,
+      "sse_prefix_sha256": "c7da3f8cc4e5e984ff5597cb8b242c9ab18a14784069a77c87dd6321bff3b0e0",
+      "sse_first_seconds": 2.7660000000032596,
+      "sse_last_seconds": 1199.1719999999914,
+      "first_visible_seconds": 2.7660000000032596,
+      "first_reasoning_seconds": null,
+      "visible_characters": 7849,
+      "reasoning_characters": 0,
+      "visible_sha256": "c2e787cf3c2503d98b5c2c6b69695396c704682758b3f912befb9c8bbb4baa71",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    },
+    "drafts": {
+      "complete_fenced_sql_drafts": 4,
+      "distinct_exact_drafts": 4,
+      "first_draft_sha256": "69675969cedd4dcda7088d127a5a19f9ca259dffcc4c30a69d3adc94bd0ae4cf"
+    },
+    "behavior_grade": null,
+    "finish": null,
+    "outcome_error": "whole_prompt_deadline",
+    "case_sha256": "6a5645a40a132e819ca3e94a43991100a2fc78f0ded8142703cfb8b084730913",
+    "closed_job_sha256": "1ee633914c78057a84df0d0a8d2d713b4576a1b9d43ab6e39e7d550b783c7ceb"
+  },
+  "last_native_progress": {
+    "generated_tokens": 1985,
+    "cumulative_tok_s": 1.66
+  },
+  "previous_replay_comparison": {
+    "archived_response_record_sha256": "2c2e400055dc3ef2afcc44728e5a9bc4479ccd6501bff14732f66f1d11e07b57",
+    "same_payload_except_model_alias": true,
+    "same_render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+    "archived_visible_characters": 8405,
+    "compared_identical_prefix_characters": 7849,
+    "compared_identical_prefix_sha256": "c2e787cf3c2503d98b5c2c6b69695396c704682758b3f912befb9c8bbb4baa71",
+    "archived_drafts": {
+      "complete_fenced_sql_drafts": 4,
+      "distinct_exact_drafts": 4,
+      "first_draft_sha256": "69675969cedd4dcda7088d127a5a19f9ca259dffcc4c30a69d3adc94bd0ae4cf"
+    },
+    "replay_drafts": {
+      "complete_fenced_sql_drafts": 4,
+      "distinct_exact_drafts": 4,
+      "first_draft_sha256": "69675969cedd4dcda7088d127a5a19f9ca259dffcc4c30a69d3adc94bd0ae4cf"
+    },
+    "replay_visible_characters": 7849
+  },
+  "matched_grammar_dispatch": {
+    "state": "streaming",
+    "variant": "Q6_K",
+    "mode": "query-envelope",
+    "request_sha256": "c5225a0350797d9c6ac8181cd26cbb67a5071030dbd2184b290386205fb99e02",
+    "render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+    "rendered_tokens": 120,
+    "stream": {
+      "sse_records": 15,
+      "sse_verified_prefix_bytes": 4679,
+      "sse_prefix_sha256": "9e2293731801ada8f4e24a1de58e8d0073a355be9847067e9bf57939a922aaa0",
+      "sse_first_seconds": 2.875,
+      "sse_last_seconds": 10.344000000011874,
+      "first_visible_seconds": 2.875,
+      "first_reasoning_seconds": null,
+      "visible_characters": 68,
+      "reasoning_characters": 0,
+      "visible_sha256": "b1682563e360a4e530309333933bf74861ec2f540afb2421ad76243286273321",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    },
+    "drafts": {
+      "complete_fenced_sql_drafts": 0,
+      "distinct_exact_drafts": 0,
+      "first_draft_sha256": null
+    },
+    "behavior_grade": null
+  },
+  "grammar_sha256": "ac193c9c65b1a9cacc9e07862e7bdebf01a3e125d1cdffe61969300dd7dc4a9c",
+  "same_native_arguments_as_natural_replay": true,
+  "verified_single_native_pid_at_snapshot": 21536,
+  "interpretation_limit": "Earlier natural request ran after other tasks. The replay uses a fresh Job. Windows weight residency was not controlled between those runs.",
+  "pending": [
+    "Q6 grammar final and behavior",
+    "QAD natural and grammar",
+    "shared invoice isolation and ledger adoption"
+  ]
+}

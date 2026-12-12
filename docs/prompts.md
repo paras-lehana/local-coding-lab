@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · finish the matched Q6 SQLite replay.** Verified the original frozen prompt, the complete archived stream prefix and the released Windows Job. The constrained successor is the sole native inference process at the snapshot. Both runs use one 8K CPU f16 slot at the same 1 GiB ceiling. [Closed case and active request](../reports/2026-12-12-lfm3-q6-natural-sql-replay-and-grammar-start.json)
+
 **12 December · compare live SQLite paging at the fixed cap.** Verified Q4 and Q6 requests against their exact 120-token renderer receipts and matched 1 GiB settings. Captured Q6's owned memory and E: volume counters without trimming the process or closing applications. [Two-quant telemetry](../reports/2026-12-12-lfm3-q4-q6-sql-paging-volume-witness.json)
 
 **12 December · keep the SQLite and next-model queue moving.** Bound the complete Q4 reply to the isolated whole-answer evaluator. Verified four visible Q6 drafts against the earlier exact replay. Registered the installed Bolt E4B for matched coding prompts and effort modes after the isolated check. [Exact evidence and registered profiles](../reports/2026-12-12-lfm3-sql-isolation-and-bolt-e4b-frozen-code-queue.json)
