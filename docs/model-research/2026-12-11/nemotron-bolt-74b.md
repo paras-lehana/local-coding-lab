@@ -1,5 +1,7 @@
 # NVIDIA Nemotron 3.5 Bolt 74B-A9B on the RTX 3080
 
+**12 December ? resume the exact partial after the download read error.** The controller retained **20.83 GB** and compared three 4 KiB ranges with the pinned publisher file. Download resumed with certificate validation and the full SHA-256 gate. No further model files were retired. [Exact recovery](../../../reports/2026-12-12-bolt74-tls-exact-prefix-recovery.json)
+
 **12 December ? first-reply RAM margin during the transfer.** A one-time trim of seven sleeping lab observers briefly raised host availability above **6.625 GiB**. The **86 s** follow-up was back to **6.592 GiB**. The downloader was untouched. The first native reply still needs its normal post-transfer RAM and commit samples. [Scoped measurements](../../../reports/2026-12-12-bolt74-live-transfer-idle-waiter-ram.json)
 
 **12 December ? exact effort preflight for coding and file rules.** Rendered the frozen SQLite request and a supplied changed tool result with thinking off, on and efficient. Off changes the assistant generation suffix. Efficient adds one marker to the user message and retains the new rule and its file path. A test with the stale rule failed the preflight. Begin with the ordinary 2K first-reply scope. A subsequent 4K CPU f16 SQLite comparison keeps **2,048** generated tokens, cache reuse off and **1,200 seconds** per request. Model output and live tool discovery remain open. [Pinned inputs and renderer proof](../../../reports/2026-12-12-bolt74-frozen-coding-and-rule-render-preflight.json)

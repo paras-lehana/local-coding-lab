@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December ? preserve the Bolt partial and repair the blocked follow-ups.** Verified TLS on fresh range requests, compared three local and publisher ranges, and relaunched with exact resume. The capped GPT-OSS worker had loaded but sent no model request because its collector resolved the baseline in the wrong scope. Rechecked the fixed binding under the new scope. Qwen4 32K had deferred at **7.49 GiB** available. Its fresh observer is registered behind the repaired chain. [Recovery](../reports/2026-12-12-bolt74-tls-exact-prefix-recovery.json) ? [Repaired GPT-OSS preflight](../reports/2026-12-12-gpt-oss20b-high512-sql-preflight-repaired.json)
+
 **12 December ? adopt the closed GPT-OSS coding cohort during Bolt transfer.** Rechecked the exact request, stream, native closure, resource counters and raw source-format judgments before appending three separate outcomes. Re-rendered all 22 matrix pages and kept the existing evidence seals. [Adoption record](../reports/2026-12-12-gpt-oss20b-harmony-sql-canonical-adoption.json)
 
 **12 December ? measure the Bolt queue's scoped memory trim.** Used the previously calibrated Windows trim on seven exact sleeping observers. Measured before, immediately after, after settling and again **86 s** later. Verified the same downloader and queue owners throughout. No user applications were closed. [Private-receipt digest and public counters](../reports/2026-12-12-bolt74-live-transfer-idle-waiter-ram.json)

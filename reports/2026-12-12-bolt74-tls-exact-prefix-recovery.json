@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-12",
+  "target": {
+    "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/resolve/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+    "bytes": 22018326528,
+    "revision": "e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246",
+    "sha256": "91d63363e782c8a3d5f4be42816eba8e0d42dd2530bd07a7d0d2dc440599af75"
+  },
+  "interrupted_transfer": {
+    "error_class": "SSLError",
+    "record_reason": "DECRYPTION_FAILED_OR_BAD_RECORD_MAC",
+    "archived_terminal_sha256": "efed025db6dfa5f4850dc62eca473f9cf57342b7cf917111a8c3c88b27f0e338",
+    "native_started_in_this_transfer": false
+  },
+  "recovery": {
+    "prefix_receipt_sha256": "30813caca88ea8a14255225416b2d11600e73d61b009aaeb5d556ba88243f8ee",
+    "resume_from_byte": 20832059392,
+    "last_completed_byte_after_resume": 21234712576,
+    "prefix_comparisons": [
+      {
+        "offset": 0,
+        "bytes": 4096,
+        "sha256": "7dfd0a68614bbade3b158317587ed1a38fe668d322df317cbb6dfe9db6c5db9d"
+      },
+      {
+        "offset": 10415505408,
+        "bytes": 4096,
+        "sha256": "d32c0d737fb9be4184a8a4a39270b69e9bdbd43a3005043bebf884d91ccc557b"
+      },
+      {
+        "offset": 20832055296,
+        "bytes": 4096,
+        "sha256": "cfbaed7cc26fa9a274d145d18b34c022b55c1794b67fcf853c2b947d0441f6d7"
+      }
+    ],
+    "full_file_sha256_gate_retained": true,
+    "no_additional_model_rotation": true,
+    "certificate_validation_retained": true
+  },
+  "interrupted_queue": {
+    "capped_harmony_native_closed_job_sha256": "8dd6cf5d460a3e5a1764832fbedb18e0d62225844346f057ac5c21f93fd69594",
+    "capped_harmony_model_requests_before_collector_stopped": 0,
+    "capped_harmony_error": "The collector looked for the archived request inside the new output scope.",
+    "repaired_preflight_sha256": "10f6739984f608b91abd1e207795ff3c83a75d763b337b99bdb8bd8bb809f1d6",
+    "qwen4_32k_prior_available_ram_max_gib": 7.488788604736328,
+    "qwen4_32k_required_available_ram_gib": 10.0,
+    "qwen4_32k_prior_admission_sha256": "a67eb7a96cc2ac3c14442de12901382ac4b3aeb4cf3f8d24901cfef7c0c2e896",
+    "transfer_high_and_q32_registration_sha256": [
+      "5b34a493928a743489996336ae8a164925500873f45b11656b8aa08376b54cb8",
+      "adab67d49cc3c87f63ef61c824352c01a7b7f90a452b64d7dff08eb43e01207b",
+      "4a1c4218c40dee058af94673ebdccbfd22bbee58b8dbcc7618fdce6b1636a737"
+    ]
+  }
+}

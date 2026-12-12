@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December ? resume Bolt after the TLS record error and restore the queue.** Compared the saved file to the same pinned publisher revision at three offsets. Resumed at **20.83 GB** and verified resumed ranges through **21.23 GB**. The complete SHA-256 is still required. Reconnected both isolated grades and the subsequent native and editor tests. [Recovery evidence](../reports/2026-12-12-bolt74-tls-exact-prefix-recovery.json)
+
 **12 December ? add all three verified GPT-OSS SQLite efforts to the ledger.** Low and medium are completed responses awaiting isolated grades. High is a deadline with no visible SQL and has no correctness grade. The additive update preserves all **1,529** previous evidence seals. [Adoption record](../reports/2026-12-12-gpt-oss20b-harmony-sql-canonical-adoption.json)
 
 **12 December ? check safe RAM recovery during Bolt transfer.** Verified the exact sleeping observers through their predecessor process and birth records. Trimmed their resident sets once while the transfer kept moving. The settled RAM samples cleared the Bolt floor, but the **86 s** follow-up missed it. The controller will recheck RAM and commit after full verification. [Measured intervention](../reports/2026-12-12-bolt74-live-transfer-idle-waiter-ram.json)
