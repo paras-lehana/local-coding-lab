@@ -3,17 +3,61 @@
 **12 December · original live edit timing.** The first tool call spent **281.95 s** reading 1,399 uncached tokens. In the final edit turn, **1,649 of 1,746** prompt tokens were reused. Native timing shows **26.67 s** for the remaining prefill and **686.14 s** generating 914 tokens. Test generation controls on this warm edit and prefill controls on the cold read. [Exact timing, input and RAM window](../../../reports/2026-12-12-qwen4-original-continue-prefill-versus-decode.json)
 
 
-## Current checkpoint
+## Current checkpoint and resume order
 
-The canonical ledger has **1,668 attempts / 1,771 configurations** and all
-**58** trained checkpoints have a native reply. Every expanded checklist
-still has open items. The Qwen4 changed-rule editor proof and Copilot save
-remain open. Both LFM3 Q6 and the Q4 quoted-label repeat deferred before native
-work. The admission observer allows the first eligible scope after two samples
-and uses the existing startup, commit and runtime guards.
-[Current table](../../../reports/2026-12-12-experiment-tables-gpt-bolt-lfm3-lifecycle-v1/index.md) ·
-[Idle RAM and queue](../../../reports/2026-12-12-lab-idle-ram-audit-and-next-lane.json)
+The canonical ledger records **1,669 attempts across 1,772 configurations**.
+All **58/58** distinct roster checkpoints have returned a native reply.
+**0/58** have completed their expanded checklists. The extra accepted row is
+the existing Qwen4 Continue save and its isolated grade. The article review
+and publisher checks made zero new model requests.
+[Ledger snapshot](../../../reports/2026-12-12-qwen4-continue-original-save-canonical-adoption.json) ·
+[Full experiment matrix](../../experiment-matrix.md)
 
+| Order | Done | Next test and decision |
+|---|---|---|
+| 1. Keep the admitted CPU work moving | The latest owner-scoped cold editor retry deferred. The portable workbench reached the RAM stop before recording a changed-rule request. LFM3 Q4's 30-second idle wake worked twice and missed the same marker even after explicit history replay. The Qwen3 0.6B Q4 is downloaded and hash-verified against the Q8 tokenizer and graph. | Continue the existing admission observer. Qwen4 needs **7 GiB** in the registered save-and-reread scope, LFM3 needs **5.25 GiB** and Qwen3 Q4 needs **4.75 GiB** plus its unchanged commit and stop limits. Preserve the Q8 matched repeat and its later Q4 companion. A small early Q4 slot can use a narrower window while the wider observer is idle. Grade the inline test as supplied-source only. [Editor deferrals](../../../reports/2026-12-12-qwen4-continue-archive-editor-memory-admissions.json) · [Idle wake](../../../reports/2026-12-12-lfm3-q4-native-idle-wake-and-history.json) · [Small Q4 preflight](../../../reports/2026-12-12-qwen3-06b-q4-stock-artifact-and-compact-preflight.json) |
+| 2. Finish Qwen4 in the editor | Q4, bounded high, leads on linked facts and citations. In Continue the saved edit passed 6/6 independent groups. The first cold turn processed 1,399 new tokens in 281.95 s. The final turn reused 1,649 of 1,746 tokens and generated for 686.14 s. | Continue on the exact kept session, capture a real reread after changing one rule, save again and grade the exact file against both current and superseded rules. Then run the same exercise in Copilot. Test cold-tool prefill and warm-edit generation independently. Compare off, low, bounded high (512) and native xhigh at a fixed completion allowance and deadline with the correct final visible. [Save](../../../reports/2026-12-11-qwen4-continue-exact-saved-merge-behavior.json) · [Prefill and generation](../../../reports/2026-12-12-qwen4-original-continue-prefill-versus-decode.json) |
+| 3. Test context and precision independently | Qwen4's four-checkpoint 6,236-token edit lowered native prefill from 769.84 s to 449.45 s at the same accuracy. Direct CPU tracing established fixed configured arenas and varying resident pages. | Compare cold, exact repeat, middle change, omitted source and reset under one slot. Use 8K, 16K, 32K, 64K and 128K only at admitted occupied rungs, reporting actual new and cached tokens, reserved bytes, resident pages, RAM and VRAM. Compare CPU f16 with q8_0, then q4 only when supported and useful, holding weights and prompt fixed. Qualify default, explicit same table and rejected/missing table behavior before the fixed-table Q4, Q5 and Q6 comparison. Replay failed CSV/JavaScript and one linked-source task before widening the suite. [Measured replay](../../../reports/2026-12-10-qwen4-multiturn-6236-cp4-spacing1024-closed.json) · [Cache pages](../../../reports/2026-12-11-qwen4-16k-kv-page-sweep-closed.json) · [Precision pins](../../../reports/2026-12-10-qwen4-constant-engram-precision-preflight.json) |
+| 4. Compare Windows engines before another large download | Stock and Tandem v0.6.0 Windows SM86 server builds linked. Neither has measured performance in the new matched GPU cohort. | After the lab's GPU admission passes, run the installed Qwen4 once per pinned engine with no draft or approximate routing. Compare tuned stock with cache disabled, stock with cache enabled, then Tandem at the same cache bytes and verified upload-only placement. Use three balanced repeats with observed standby/SSD activity and separate cold, repeat and changed-prefix timings. Report actual effective cache and tool/code outcomes. Test Strata v0.2.29 in the identical artifact and table condition if the loader supports it. If a pack changes, compare the complete deployments. Keep the Linux direct SSD path and HotRod as separately identified experiments. [Windows build receipt](../../../reports/2026-12-12-tandem-windows-fork-linked-and-passive-ram.json) · [Pinned Tandem source](https://github.com/ewhacc/tandem.cpp/tree/4220f7f5322e760306500abdfc9b26d0bab0a046) · [Strata release](https://github.com/Niko1221/Strata/releases/tag/v0.2.29) |
+| 5. Test compact alternatives and rank the hard challengers | Bonsai PTQ1_0, portable Inkling IQ2, both Flints and Flash-Next have native evidence. Their expanded code/editor/quant matrices remain open. The small Inkling CUDA source and complete text metadata are now pinned. | Give Bonsai Q2_0 a matched stock/Prism arm before changing its packing. Keep the PTQ1_0 incident profile quarantined. Test Inkling higher precision with its released three-pass graph, and LookAtMyQuant as a separate profile when source, tools, storage and GPU admit it. Finish Flint's remaining long source and code controls. Compare Flash-Next raw and Strata to Qwen4 on the same changed-rule task. Test bounded stock effort before Flash/Qwen4 recurrence or any drafter. Lightning, Gemma and the rest of the roster retain their existing checklist. [Inkling](../../model-research/2026-12-02/inkling.md) · [Bonsai](../2026-12-05-qwen4-35b-plan/bonsai-2.5.md) · [Expanded campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md) |
+
+**How to advance.** Prioritize correct saved code and fresh sources, then
+whole-task elapsed time. Record a plain greeting separately. A greeting with
+no visible reply within ten minutes fails practical use. Keep the frozen
+1,200-second coding scores comparable and retain longer instruction-heavy
+diagnostics with their actual limits. Before rotating an exact artifact,
+preserve its publisher identities, settings, raw evidence and outstanding
+checklist. Another checkpoint can run while a different lane is deferred.
+Use one owned engine and preserve the reviewed Windows event checks.
+
+### Publisher updates that change the article decisions
+
+- **The 5.4 GB Inkling pack acquired a CUDA route.** The article describes its
+  Mac test. The current card and pinned code support a separate NVIDIA route.
+  The current revision lists **5,377,589,094 bytes** for the full repository
+  excluding vision, including its **121,820,328-byte** steering file. The native
+  driver has a Windows DLL path and the 3080 tuning entry uses a nearest-A4500
+  heuristic. Native Windows CLI, dependencies, a no-draft baseline and 10 GiB
+  execution remain unqualified. The conservative text download needs
+  **17.51 GiB free** before runtime dependencies and scratch. E: had **12.54
+  GiB** at capture. The pinned Windows CUDA PyTorch wheel is another **1.85 GiB**
+  compressed. Include installed dependencies and scratch in the rotation budget.
+  The wheel filenames and hashes are verified in publisher metadata. Actual
+  imports and kernel execution still need a guarded, no-weight qualification. Begin with the full codec, exact English and Devanagari
+  literals, then the same SQLite, Python and six-file tasks. A Latin-only
+  vocabulary mode would invalidate the multilingual comparison.
+  [Publisher inventory and source hashes](../../../reports/2026-12-12-inkling-lamq-cuda-and-qwen4-publisher-inventory.json) ·
+  [Publisher CUDA documentation](https://github.com/ShinMegamiBoson/lookatmyquant/blob/8401f0dd1163c3b98de73b2f0aea63493442125b/runtime_cuda/README.md)
+- **Qwen4 Q6 is a packaging decision.** The Hugging Face launch guide lists
+  an official Q6_K. The current pinned ggml-org tree contains Q2_K, byte-identical
+  Q4_K and Q4_K_M files, and Q8_0. The Unsloth fixed-table Q6 remains the practical
+  candidate for isolating trunk precision. "Qwen 435B" in the article means
+  Qwen4-35B-A3B, with 35B main parameters, 3B active, a separate 20B lookup table
+  and optional 2B MTP. The advertised 1,048,576 tokens describe the model.
+  Local file and history correctness are measured at actual occupied lengths.
+  [Launch guide](https://huggingface.co/blog/qwen4#llamacpp) ·
+  [File inventory](../../../reports/2026-12-12-inkling-lamq-cuda-and-qwen4-publisher-inventory.json) ·
+  [Fixed-table ladder](../../../reports/2026-12-10-qwen4-constant-engram-precision-preflight.json)
 
 ## Subsequent context and idle-wake results
 
@@ -70,9 +114,9 @@ citations at the original deadline. A new optimization must beat its own
 baseline on those outcomes before it changes the model ranking.
 
 **Publisher cross-checks.** Qwen lists **35B** main parameters, **3B**
-active, a **20B** n-gram table and **2B** MTP. Official GGUFs are available
-at Q4_K_M, Q6_K and Q8_0. The article's “435B” is the 35B model already run
-here. Qwen Cloud now lists qwen4-35b-a3b as served. Qwen4-Max has a
+active, a **20B** n-gram table and **2B** MTP. The launch guide lists Q4_K_M,
+Q6_K and Q8_0. The pinned current ggml-org tree omits Q6_K. The article's
+“435B” is the 35B model already run here. Qwen Cloud now lists qwen4-35b-a3b as served. Qwen4-Max has a
 separate 2.4T architecture and published API. Alibaba's open release list
 contains no separate 435B checkpoint. The published one-million-token spec
 requires its own practical occupancy and throughput validation here.
@@ -305,7 +349,7 @@ Reviewed against the RTX 3080 10 GiB and 64 GB Windows lab, with apps open and o
 | **Ollama Is Good, But This Local AI Alternative Is Faster** | Strata stages MoE experts across VRAM, RAM and SSD and can expose a local Claude Code endpoint. The article describes drafting and a slow first request. | It gives a client demo without a controlled Ollama comparison. Start current Strata with a complete text pack, exact expert routing, one slot and drafting off. Verify the actual draft state. Match cold, repeat, middle edit and saved changes. Treat expert cache, saved conversations and evaluator KV separately. [Strata release](https://github.com/Niko1221/Strata/releases/tag/v0.2.29) |
 | **Best Local LLMs in December** | A practical hardware shortlist including LFM3, small Gemmas, GPT-OSS, Bolt, Lightning, Inkling and Qwen4. It separates file size from OS and cache costs. | LFM3 qualifies for tiny exact requests. Bolt is the quick linked-file control and a vision/tool candidate. Test screenshot value with an omitted-image control. Add Lightning 30B after the current queue for long sessions and tool use. Its pinned 18.90 GB Q4_0 declares 262K, and its six attention blocks project only 24 MiB f16 KV at 4K before recurrent and compute state. [LFM3 and Bolt records](../../models.md) · [Lightning plan and artifact](../../model-research/2026-12-11/nemotron-lightning-30b.md) |
 | **Tandem vs Official llama.cpp** | The cited performance depends on RAM and disk. Tandem handles hot experts on the GPU and splits misses between CPU work and uploads. Recent upstream llama.cpp also has an expert cache. | Windows is now a source-build option. Compare base upstream cache off/on and Tandem at equal cache budget on the actual GPU, with no drafting or approximation. Run the SSD-constrained Linux comparison separately if useful. [v0.6.0 source](https://github.com/ewhacc/tandem.cpp/tree/4220f7f5322e760306500abdfc9b26d0bab0a046) |
-| **Two 26B-Plus Models Under 6GB** | The smallest Bonsai requires Prism's runtime. The 5.4 GB Inkling pack is an Apple-specific project whose coding evidence is short-task only. | Try Bonsai Q2_0 with a verified mainline conversion and PQ2_0 in Prism. Keep PTQ1_0 as the existing quality control. On Windows, the verified Inkling IQ2_XXS is 8.49 GB. Try a conventional Inkling quant after the low-bit code review and a disk handoff. Establish repeatable failures and a disjoint validation set before fine-tuning. [Prism formats](https://github.com/PrismML-Eng/Bonsai-demo/blob/main/MODEL-FORMATS.md) · [Inkling](../../model-research/2026-12-02/inkling.md) |
+| **Two 26B-Plus Models Under 6GB** | The smallest Bonsai requires Prism's runtime. The article tests a 5.4 GB Inkling pack on Apple. The current pack also documents a CUDA route. The article's coding evidence is from short tasks. | Try Bonsai Q2_0 with a verified mainline conversion and PQ2_0 in Prism. Keep PTQ1_0 as the existing quality control. The verified portable Inkling IQ2_XXS is 8.49 GB. Keep the new 5.4 GB LookAtMyQuant Windows/CUDA qualification and conventional Inkling precision in separate trials after storage admission. Establish repeatable failures and a disjoint validation set before fine-tuning. [Prism formats](https://github.com/PrismML-Eng/Bonsai-demo/blob/main/MODEL-FORMATS.md) · [Inkling](../../model-research/2026-12-02/inkling.md) |
 
 The original [articles table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) preserves the author-level evidence and links.
 
