@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · continue the entire benchmark plan.** Independently checked all completed GPT-OSS medium wire turns. It received six exact files and missed the deadline while searching for an absent key. Two same-turn Windows counter windows verified active decode near the working-set cap. Froze a post-read tool-choice comparison and registered the real Qwen4 Continue test behind the table qualification. [Exact outcomes, inputs and queue](../reports/2026-12-12-gpt-oss-medium-file-closeout-and-qwen4-continue-queue.json)
+
 **12 December · preserve the exact benchmark outcome and continue the plan.** The compact registry accepted the GPT-OSS low deadline row without a final-answer grade. The next same-table Qwen4 qualification waits in the live serial queue for clean closure and fresh admission. [Verified records and registered experiment](../reports/2026-12-12-gpt-oss-low-row-and-qwen4-table-idle-queue.json)
 
 **12 December · continue the complete-checklist campaign.** Verified the closed low-effort GPT-OSS trial with six exact reads and no final at the deadline. Confirmed clean closure and native dispatch of the same initial request at medium. The next matched low comparison advertises a single file reader. [Recorded outcome and next native arm](../reports/2026-12-12-gpt-oss20b-low-six-files-deadline-and-medium-live.json)
