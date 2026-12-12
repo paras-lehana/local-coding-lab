@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-12",
+  "model": "LiquidAI LFM3-1.7B Q6_K",
+  "profile": "1 GiB working-set ceiling, single 8K CPU f16 slot and thinking off",
+  "case": "multi_file",
+  "native": {
+    "state": "complete",
+    "request_sha256": "9eb3331c62d850f5a35d6a6f250bdb443b6ca09d87c5a575c6fff46282868c41",
+    "render_sha256": "1531b5a6be5276d4552c737d5da2838fb9ce84cac3c8f4fa02756bb88c266593",
+    "rendered_tokens": 245,
+    "stream": {
+      "sse_records": 748,
+      "sse_verified_prefix_bytes": 234084,
+      "sse_prefix_sha256": "5ef4240f830cde2bd3a38e169b7ed70402943267eca50d082477185556052d53",
+      "sse_first_seconds": 5.296999999991385,
+      "sse_last_seconds": 420.6719999999914,
+      "first_visible_seconds": 5.296999999991385,
+      "first_reasoning_seconds": null,
+      "visible_characters": 3041,
+      "reasoning_characters": 0,
+      "visible_sha256": "1d501273e0f5b1e5c5eaac16033615893cea9dec55b587d89d97a92ba2ea117e",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [
+        "stop"
+      ],
+      "tool_fragments": 0,
+      "usage": {
+        "completion_tokens": 746,
+        "prompt_tokens": 245,
+        "total_tokens": 991,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "cache_n": 0,
+        "prompt_n": 245,
+        "prompt_ms": 5226.215,
+        "prompt_per_token_ms": 21.33148979591837,
+        "prompt_per_second": 46.879051091468675,
+        "predicted_n": 746,
+        "predicted_ms": 415371.119,
+        "predicted_per_token_ms": 557.5451261744967,
+        "predicted_per_second": 1.7935767941535674
+      }
+    },
+    "visible_prefix_format": "other",
+    "native_finish_reason": "stop",
+    "closes_with_worker_error": null,
+    "outcome_error": null,
+    "case_sha256": "8ed8c733923ef08e85e2c36432f7327fed0556d77edbe023353bcfab5ca6b90a",
+    "response_sha256": "f671dd3e00a746456675675553729ec81cb76f791d59367d408ae9a0f2433f91",
+    "wire": {
+      "wall_seconds": 420.6719999999914,
+      "finish_reason": "stop",
+      "first_event_seconds": 5.296999999991385,
+      "first_content_seconds": 5.296999999991385,
+      "error": null
+    }
+  },
+  "original_request_tool_count": 0,
+  "verified_registered_raw_prefix_bytes": 197814,
+  "original_exact_two_file_json_format_pass": false,
+  "fixture_actions_executed": 0,
+  "source_review": {
+    "extraction": "Two literal update-style blocks in the visible answer. Each source value is preserved exactly for syntax inspection.",
+    "source_sha256": {
+      "money.py": "8133601b0a52e6d869e0e97bbbda5120fb9db82f06b5a6b8c7f1b07ec5a91aa0",
+      "invoice.py": "674655e4e7c1dd186ca437642eadbbd686c7e4ef42790693fe59f491b296a546"
+    },
+    "exact_value_spans_utf8": {
+      "money.py": [
+        87,
+        656
+      ],
+      "invoice.py": [
+        785,
+        3003
+      ]
+    },
+    "both_python_bodies_parse": true,
+    "static_findings": [
+      "The cents helper rounds dollars to an integer before multiplying by 100.",
+      "The invoice module refers to Decimal without importing or binding it.",
+      "The invoice multiplies by the nonzero tax rate itself. The contract requires one plus the rate."
+    ],
+    "raw_behavior_grade": null,
+    "optional_extracted_source_diagnostic_grade": null
+  },
+  "native_response_format_pair": {
+    "plan_sha256": "e3c102791741de0660aed6491061fe578abf0c515f24fc1e02336cfba8361cac",
+    "registered_sha256": "0002981f2dec13a7af17a917a8fd376fb7c36f1e88ae790412f140c8569fed58",
+    "modes": [
+      "generic_object",
+      "typed_two_file_map"
+    ],
+    "subsequent_requests_at_seal": 0,
+    "other_sampling_and_budget_settings_match": true
+  },
+  "next_frozen_case": {
+    "task": "sql_islands",
+    "state": "dispatched",
+    "input_tokens": 120,
+    "request_sha256": "16f20cf48ca2cefb6d5feec561950b71a23a28df510991e4a7931e2d3bd7896c"
+  }
+}
