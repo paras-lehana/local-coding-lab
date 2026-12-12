@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-13",
+  "scope": "Exact working-set trim of three blocked lab observers before midnight, followed by separate LFM3 registration.",
+  "observed_trim_at": "2026-12-12T23:58:40.857391+05:30",
+  "trim_receipt_sha256": "9b1f49be622d3f956c70c1916c09bc023380b6a853f89666d858851070bb83e3",
+  "earlier_trim_receipt_sha256": "0b2c39daa40901e761003d3621e1d6ffe7c17100520d101b46b6e7566a46614b",
+  "controllers_trimmed": 3,
+  "controllers_still_running": 3,
+  "summed_working_set_drop_bytes": 59125760,
+  "available_ram_before_bytes": 5478854656,
+  "available_ram_over_40_seconds": [
+    {
+      "seconds_since_trim": 0.0,
+      "available_ram_bytes": 5460496384,
+      "change_bytes": -18358272
+    },
+    {
+      "seconds_since_trim": 1.0,
+      "available_ram_bytes": 5471203328,
+      "change_bytes": -7651328
+    },
+    {
+      "seconds_since_trim": 2.0,
+      "available_ram_bytes": 5482991616,
+      "change_bytes": 4136960
+    },
+    {
+      "seconds_since_trim": 5.0,
+      "available_ram_bytes": 5503852544,
+      "change_bytes": 24997888
+    },
+    {
+      "seconds_since_trim": 10.0,
+      "available_ram_bytes": 5501956096,
+      "change_bytes": 23101440
+    },
+    {
+      "seconds_since_trim": 20.0,
+      "available_ram_bytes": 5465235456,
+      "change_bytes": -13619200
+    },
+    {
+      "seconds_since_trim": 30.0,
+      "available_ram_bytes": 5410603008,
+      "change_bytes": -68251648
+    },
+    {
+      "seconds_since_trim": 40.0,
+      "available_ram_bytes": 5420126208,
+      "change_bytes": -58728448
+    }
+  ],
+  "owner_thread_or_app_stopped": false,
+  "standby_purged": false,
+  "original_start_floor_reached_in_post_trim_samples": false,
+  "interpretation": "The working-set sum can include shared pages. System available memory fluctuates independently. The sample shows a transient 24 MiB rise and no sustained increase.",
+  "lfm3_q6_followup": {
+    "stated_scope": "Separate 1.0 GiB working-set profile with the same 4 GiB additional RAM margin.",
+    "lower_residency_gib": 1.0,
+    "load_min_available_ram_gib": 5.0,
+    "runtime_stop_available_ram_gib": 3.0,
+    "load_min_commit_gib": 12,
+    "context_tokens": 8192,
+    "idle_seconds": 30,
+    "number_of_original_messages_arrays": 4,
+    "same_precise_messages": true,
+    "original_1p25_profile_waiting": true,
+    "registered_profile_sha256": "e791a3c98064538dd355509b749dbaf5cad9cba42aab7afe8d8aecb78eb3b2fd",
+    "lease_plan_sha256": "4148bd52d280e836af3397a50280906574f4e2e8ecca3edd79378576f9009a8a",
+    "state_at_publication": "waiting for resource admission; zero new outputs"
+  }
+}
