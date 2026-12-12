@@ -1,5 +1,8 @@
 # RAM, VRAM, quantization and context
 
+**12 December · check idle RAM and queue the next eligible profile.** Three idle samples gave **2.996 GiB** median available RAM, including **2.872 GiB** standby. The ownership screen found no lab engine or workbench to release. The quoted-label follow-up deferred at **3.082 GiB** against **5.25 GiB**, before native work. An owned observer looks for two consecutive eligible samples before handing off to Qwen4 Continue, the LFM3 Q6 comparison, or the Q4 prompt wording control. [Measured idle window and admission](../reports/2026-12-12-lab-idle-ram-audit-and-next-lane.json)
+
+
 **12 December · Sarvam’s owned exit.** The 4K CPU Job held about **2 GiB** resident at the last live sample. Available RAM went from **4.43 GiB** to **6.53 GiB** in about **0.50 s** across the exit. No app or cache was changed during observation. The next engine uses its own admission check. [Exact passive sample pair](../reports/2026-12-12-sarvam30-compact-coding-and-hindi-verified.json)
 
 **12 December · passive exit and prefill controls.** In the Bolt `64/64` arm, Windows available RAM rose from **4.32 to 6.50 GiB** across **0.40 s** at owned process exit. The final native sample held about **2 GiB** resident. The observer changed no apps or caches. Qwen4’s next idle samples peaked at **6.758 GiB**, about **248 MiB** below the live editor’s minimum. [Exact process and passive samples](../reports/2026-12-12-bolt-e4b-batch-screen-verified.json) · [Live editor admission](../reports/2026-12-12-qwen4-after-bolt-batch-screen-deferral-verified.json)

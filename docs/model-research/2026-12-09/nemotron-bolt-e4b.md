@@ -1,5 +1,18 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**12 December · spoken configuration fixture.** The prepared original,
+replacement and omitted-audio requests share the same question and sampler.
+Two synthetic mono WAVs carry different labels and retry counts. The pinned
+server source accepts raw Base64 through input_audio.data when audio is
+enabled. Nine authored rubric controls verified exact fields, integer and
+null types, and rejection of stale or invented answers. The required projector
+is **991,551,840 bytes** and the transfer is **920.3 MiB** short with the
+reserve applied. First verify the exact CPU audio route and processor counters
+when that pack and fresh RAM admission are available. Keep native image
+understanding, audio grounding and text coding independently scored.
+[Exact fixture, expected outputs and disk calculation](../../../reports/2026-12-12-bolt-e4b-spoken-config-fixture-preflight.json)
+
+
 **12 December · RAM KV and occupied-context update.** The 8K Flash Attention comparison
 deferred before model load at the same **6.25 GiB** startup gate in every arm.
 The 16K comparison held the same source payload first, at **5,687** planned

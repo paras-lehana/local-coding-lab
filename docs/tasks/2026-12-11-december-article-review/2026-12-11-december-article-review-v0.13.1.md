@@ -1,5 +1,17 @@
 # December article review and experiment decisions
 
+## Current checkpoint
+
+The canonical ledger has **1,668 attempts / 1,771 configurations** and all
+**58** trained checkpoints have a native reply. Every expanded checklist
+still has open items. The Qwen4 changed-rule editor proof and Copilot save
+remain open. Both LFM3 Q6 and the Q4 quoted-label repeat deferred before native
+work. The admission observer allows the first eligible scope after two samples
+and uses the existing startup, commit and runtime guards.
+[Current table](../../../reports/2026-12-12-experiment-tables-gpt-bolt-lfm3-lifecycle-v1/index.md) ·
+[Idle RAM and queue](../../../reports/2026-12-12-lab-idle-ram-audit-and-next-lane.json)
+
+
 ## Subsequent context and idle-wake results
 
 Bolt's three 8K RAM KV arms deferred at **5.595–5.850 GiB** available against
@@ -18,6 +30,8 @@ to the failure. [LFM3 native lifecycle](../../../reports/2026-12-12-lfm3-q4-nati
 
 
 ## Latest status after the Bolt and Sarvam publication
+
+This snapshot precedes the current checkpoint above. Its ranks retain their original measured scope.
 
 **Coverage.** All **58/58** distinct roster checkpoints have a native response.
 **0/58** have completed every expanded checklist item. The published ledger

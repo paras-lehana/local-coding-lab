@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**12 December · qualify Bolt’s spoken configuration test offline.** Two distinct synthesized clips and the audio omission share one text question. Verified exact request bytes, the pinned server parser and nine rubric checks. The projector transfer is **920.3 MiB** short with the current reserve. Native vision/audio remain open. [Fixture, source path and budget](../reports/2026-12-12-bolt-e4b-spoken-config-fixture-preflight.json)
+
+
+**12 December · check idle RAM and queue the next eligible profile.** Three idle samples gave **2.996 GiB** median available RAM, including **2.872 GiB** standby. The ownership screen found no lab engine or workbench to release. The quoted-label follow-up deferred at **3.082 GiB** against **5.25 GiB**, before native work. An owned observer looks for two consecutive eligible samples before handing off to Qwen4 Continue, the LFM3 Q6 comparison, or the Q4 prompt wording control. [Measured idle window and admission](../reports/2026-12-12-lab-idle-ram-audit-and-next-lane.json)
+
+
 **12 December · adopt the GPT-OSS final replay, Bolt RAM admissions and LFM3 idle cases.** The canonical ledger now contains **1,668 attempts / 1,771 configurations**. [Adoption](../reports/2026-12-12-gpt-bolt-lfm3-lifecycle-ledger-adoption.json) · [Tables](../reports/2026-12-12-experiment-tables-gpt-bolt-lfm3-lifecycle-v1/index.md)
 
 

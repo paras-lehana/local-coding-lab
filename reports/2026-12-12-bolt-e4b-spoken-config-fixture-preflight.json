@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-12",
+  "model": "NVIDIA Nemotron 3.5 Bolt E4B Q4_K_M",
+  "server_route": "/v1/chat/completions",
+  "runtime_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "adapter_source_sha256": "120dd1e035a40851a1c045b512b7f0627539e5bc74319cb2dc362328778f1dc0",
+  "runtime_mtmd_sha256": "43644e6d18e60db8c842185ea99c4b060d417e173206b5fc59848ce766628434",
+  "input_type": "raw Base64 in input_audio.data",
+  "native_gpu_layers_expected": 0,
+  "native_projector_offload_expected": false,
+  "synthesis": {
+    "engine": "Windows System.Speech",
+    "voice": "Microsoft David Desktop",
+    "culture": "en-US",
+    "rate": -1,
+    "volume": 90,
+    "pcm": "16000 Hz mono signed 16-bit WAV"
+  },
+  "frozen_common_user_instruction": "Read the deployment label and retry count from the audio. Return only one JSON object with keys label and retries. Use null for any value absent from the audio. Do not infer either value.",
+  "cases": {
+    "spoken-config-original": {
+      "expected": {
+        "label": "marigold",
+        "retries": 14
+      },
+      "artifact_sha256": "0fe82a31f31b19dfdb3a69c5b5ad717f51bb292b0797617cae15aed8dc5ca1a9",
+      "bytes": 196366,
+      "duration_seconds": 6.135,
+      "spoken_text": "Deployment label: marigold. Retry count: fourteen.",
+      "request_sha256": "e48d9c354575530ad47159c5414ecd5ba55cfbb2b7d914ce655f44d8ade5649a"
+    },
+    "spoken-config-replacement": {
+      "expected": {
+        "label": "jasper",
+        "retries": 37
+      },
+      "artifact_sha256": "6984aa1d7ada04e1fd3e408ab314ddbf3589b89c886951330ffe896deca4b1ef",
+      "bytes": 198926,
+      "duration_seconds": 6.215,
+      "spoken_text": "Deployment label: jasper. Retry count: thirty seven.",
+      "request_sha256": "ae614552139de3100dda371bf856d683672fd569416c06d60a8d15c1016d2330"
+    },
+    "omitted-audio": {
+      "expected": {
+        "label": null,
+        "retries": null
+      },
+      "request_sha256": "f045fb28b011676d2fa15a5e3776d0d93fe0bb62e16f9a72aeb63f8083243b9f"
+    }
+  },
+  "grader_contract_controls_passed": 9,
+  "projector": {
+    "bytes": 991551840,
+    "sha256": "c63a6789192d19d8880b0a63c2d56cbda10a3e8f647ed3fd25deceb0bd00244b",
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/resolve/f42033d1f1cbbb6c01610ee05d33644e7a611f49/Nemotron-3.5-Bolt-E4B-mmproj-BF16.gguf",
+    "observed_free_disk_bytes": 13448343552,
+    "current_reserve_bytes": 13421772800,
+    "minimum_shortfall_bytes": 964981088
+  },
+  "experiment_boundary": "Render and transport metadata, deterministic synthetic audio generation and authored rubric controls. The projector remains uninstalled and no native audio request or model response was issued.",
+  "next_native_evidence": "Before scoring, validate the separate audio encoder is advertised by the exact CPU endpoint and capture native audio preprocessing and model token counts. Run the original, replacement, omission in fresh prompt slots on the same loaded profile. Compare output, peak residency and time. Keep text-only and screenshot cohorts independent."
+}

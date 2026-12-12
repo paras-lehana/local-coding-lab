@@ -1,5 +1,13 @@
 # LiquidAI LFM3-1.7B
 
+**12 December · quoted label admission.** The follow-up changes only
+the registration wording. The same follow-up question, omission, sampler,
+build and cache settings were pinned. The scope peaked at **3.082 GiB**
+against **5.25 GiB** available RAM and sent zero model requests. Quoted wording
+and higher weight precision both remain open.
+[Admission evidence](../../../reports/2026-12-12-lab-idle-ram-audit-and-next-lane.json)
+
+
 **12 December · confirm the earlier marker reached the model.** All four
 offline render bytes match the native hashes after restoring the model's
 BOS marker. Both full-history prompts contain the earlier label and READY

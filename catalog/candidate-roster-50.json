@@ -2323,7 +2323,7 @@
         "status": "incomplete",
         "artifact_identity": "Exact GGML MXFP4 transfer resumed and passed its full immutable SHA-256.",
         "native_response": "Exact English and Hindi terminal literals in 38.531 and 50.484 seconds, with Harmony reasoning in its own API field.",
-        "actual_file_grounding": "Low and medium each verified six exact returns and reached the workflow deadline without a visible final. High verified two. The guided path test requested only the six valid paths and began a visible answer before the deadline. The final has no correctness grade. Archived final-turn and actual editor checks remain open.",
+        "actual_file_grounding": "Low and medium each verified six exact returns and reached the workflow deadline without a visible final. High verified two. The guided path test requested only the six valid paths and began a visible answer before the deadline. The final has no correctness grade. Archived final-turn and actual editor checks remain open. The corrected final-only control with the original catalog requested search_tools, and the tool-free arm stopped at the running RAM guard. Both reused archived source returns without new reads.",
         "common_coding": "Medium Harmony returned a source-only SQLite reply that passed 20/20 isolated checks. Low failed all 20 in the same question. Remaining coding tasks and editor work are open.",
         "long_context": "partial-or-not-tried",
         "useful_precision_and_settings": "Medium completed the frozen SQLite task with 20/20 isolated checks. Low returned a query that scored 0/20. Both stock high and high with a 512-token analysis-block limit timed out without visible SQL. Cross-task effort and placement controls remain open.",
@@ -2883,7 +2883,7 @@
         "long_context": "Cold, repeated and middle-edit requests completed at 12,267 occupied tokens. The 67-token omission check also completed. Larger occupied settings remain open.",
         "useful_precision_and_settings": "High/512 is measured on installed Q4. The full local IQ4_NL lookup-table digest matches the publisher's standalone table. Compiled same-table loading and the fixed-table Q4/Q5/Q6 precision comparison remain open.",
         "model_specific_usp": "incomplete: 12/12 screenshot fields, 6/6 deterministic Indic checks and 9/9 isolated bilingual code checks. Image omission was detected but raw JSON failed. Video is pending",
-        "live_vscode_latest": "The independently graded Continue save passed six merge groups. The latest changed-rule retry deferred before opening the workbench at a peak of 6.758 GiB against a 7 GiB minimum. Same-chat reread and Copilot remain open.",
+        "live_vscode_latest": "The independently graded Continue save passed six merge groups. The latest changed-rule retry deferred before opening the workbench at a peak of 6.758 GiB against a 7 GiB minimum. Same-chat reread and Copilot remain open. The quiet retry follows fresh 7 GiB admission. The last retry sent zero requests.",
         "seeds_and_held_out": "not-tried",
         "report_retirement_review": "incomplete: model report and ledger published with current limitations. Verified Q4 shards remain installed for the active comparisons",
         "full_checklist_complete": false
@@ -3050,7 +3050,7 @@
         "native_response": "Exact READY with thinking off/on: 0.406 and 4.297 seconds wire. Hindi literal reached the output limit.",
         "actual_file_grounding": "The Q4 eager and deferred variants each received all six exact file bodies. All four 8K native finals used the 1,024-token output limit and returned zero visible final text. Facts and citations remain ungraded for those four arms.",
         "common_coding": "Q4 thinking off delivered three complete replies across 12 frozen coding tasks. The other nine used the full 3,072-token budget. All three thinking-on controls returned zero visible final text.",
-        "long_context": "not-tried",
+        "long_context": "8K CPU f16 lifecycle completed both wake cycles with zero reused tokens after wake. The earlier label was in both exact 81-token prompts and both replies missed it. Larger occupied history remains open.",
         "useful_precision_and_settings": "All six matched SQLite controls for Q4, Q6 and separately distilled QAD closed. All constrained replies stopped normally and failed the SQL-only contract. All three whole original queries scored 0/20 in the isolated SQLite fixtures.",
         "model_specific_usp": "Native compact global and local K/V and recurrent allocation measured. Deferred reader framing verified on native renders. Live discovery pending.",
         "live_vscode_latest": "not-tried",
@@ -3072,6 +3072,10 @@
         "useful_precision_and_settings": {
           "evidence_reference": "reports/2026-12-12-lfm3-q6-and-qad-original-sql-isolated.json",
           "evidence_sha256": "72b5af4fb09a49c18f38525e941a87b649c52413b4b14bbe5d550ddb03178c82"
+        },
+        "long_context": {
+          "evidence_reference": "reports/2026-12-12-lfm3-q4-native-idle-wake-and-history.json",
+          "evidence_sha256": "bd9bada13f84bd6ada4534ea588967a39ea4200115aae067e2b772892d53d057"
         }
       }
     },
@@ -3112,9 +3116,9 @@
         "native_response": "Both exact READY replies and exact Hindi path",
         "actual_file_grounding": "Both 8K CPU modes read all six exact files. Thinking off returned in 98.66 s, scoring 7/9 facts and 6/8 citations. Strict schema, read inventory and null absence citation failed. Thinking on reached its 1,024-token limit after 308.45 s without a visible final.",
         "common_coding": "Isolated review of the original thinking-off responses scored the invoice 14/15 and the bare SQL query 0/20. The original TTL/LRU answer failed raw source-only syntax. The full suite and other thinking modes remain open.",
-        "long_context": "The 3,800-token cohort and both 5,687-token checkpoint settings completed. Four checkpoints reused 2,728 tokens after a rule changed. Every final matched between the paired settings. Larger occupied inputs and editor discovery remain open.",
+        "long_context": "The 3,800-token cohort and both 5,687-token checkpoint settings completed. Four checkpoints reused 2,728 tokens after a rule changed. Every final matched between the paired settings. Larger occupied inputs and editor discovery remain open. The two new 16K profiles sent zero requests. The larger fixture calibrated at 11,690 tokens offline.",
         "useful_precision_and_settings": "At the same 2 GiB resident and 5,687-token CPU f16 prompt, the fresh 16/16 baseline and 64/64 returned byte-identical answers. Prefill was 110.73 and 79.59 seconds respectively. Other KV settings and quantizations remain open.",
-        "model_specific_usp": "offline paired thinking and conversational render controls, projector metadata and partial DFlash geometry verified; live compatibility and behavior pending",
+        "model_specific_usp": "offline paired thinking and conversational render controls, projector metadata and partial DFlash geometry verified; live compatibility and behavior pending Pinned spoken-audio original, replacement and omission are prepared, with no native audio result.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "not-tried",
         "report_retirement_review": "pending",
@@ -3134,6 +3138,10 @@
         "useful_precision_and_settings": {
           "evidence_reference": "reports/2026-12-12-bolt-e4b-b16-u16-fresh-baseline-verified.json",
           "evidence_sha256": "dde3eb3801c217e884a59b3d91d4a7dcb5bd2cbb26bfe19865eff87fe2dd95ce"
+        },
+        "model_specific_usp": {
+          "evidence_reference": "reports/2026-12-12-bolt-e4b-spoken-config-fixture-preflight.json",
+          "evidence_sha256": "e138a6112cc3a0028c942c1f492a54f60ebe8778b6b413e2ff2f153a56898f86"
         }
       }
     },

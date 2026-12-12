@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-12",
+  "idle_host_observations": {
+    "witness_sha256": "0ff8547418f49ac64bd3782253a6ad5ca663f2f0a3e5cbf6cd4879f3f7701aa0",
+    "samples": 3,
+    "median_available_ram_gib": 2.99609375,
+    "median_standby_gib": 2.8722877502441406,
+    "any_owned_engine_observed": false,
+    "any_lab_marked_editor_or_worker_observed": false,
+    "scope_intervention": false,
+    "median_private_resident_gib": {
+      "Code": 11.76650619506836,
+      "msedge": 10.977489471435547,
+      "msedgewebview2": 1.7983169555664062
+    },
+    "observation_boundary": "A passive process marker sweep and performance counters. Standby is part of Windows available memory. Grouped residency gives no cause or reclaimable amount."
+  },
+  "lfm3_q4_quoted_label": {
+    "outcome": "capacity-deferred",
+    "requests": 0,
+    "admission_sha256": "9e9cffdff1e38f7a6ade2e87c67808a17e4bf4c0a526a252ae2f290052e3c1ec",
+    "peak_available_ram_gib": 3.081523895263672,
+    "startup_ram_floor_gib": 5.25,
+    "coverage": "Admission only. The quoted wording has no native answer."
+  },
+  "next_lane": {
+    "plan_sha256": "b209b51e46e954c0446937bd3c07df8ec5fad9791e957faff2bdef7362fd8436",
+    "scopes": {
+      "qwen4-continue-save-and-reread": {
+        "operator_sha256": "7a3724f858ae04bcddf5d0e4697fb7d0a4424446b20af40169fa80cac4d38744",
+        "plan_sha256": "0e20fa62922425d6670da0f689f751c36d1cd40deef6c96a4e3b85aae4e329fe",
+        "start_ram_floor_gib": 7.0
+      },
+      "lfm3-q6-matched-idle-history": {
+        "operator_sha256": "9a385a3cd215b90f99e9cd7edffb1e5b7670c141c49fc69078054b0c1325c16c",
+        "plan_sha256": "0b88e41cbec32483bf299bbc20b394df8bb94a082d9a9931cc5a94fbfb908ac8",
+        "start_ram_floor_gib": 5.25
+      },
+      "lfm3-q4-quoted-label": {
+        "operator_sha256": "bc44dec87a948ecb3f91dc0b58077389e3e2c0a100cdc0469e5bac7d32a83f81",
+        "plan_sha256": "0c7c802004443e2897c8a340f4db138b13abb2b35e002ed04c152d28b6ccdd1a",
+        "start_ram_floor_gib": 5.25
+      }
+    },
+    "sample_interval_seconds": 20,
+    "maximum_idle_watch_seconds": 1800,
+    "baseline_gate": "Two consecutive Windows available RAM and commit screens, then the original native guard and held-out request.",
+    "claim": "Exact prepared scopes. This record contains no new native result."
+  }
+}
