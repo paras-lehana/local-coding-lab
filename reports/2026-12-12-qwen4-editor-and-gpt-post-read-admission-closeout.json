@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-12",
+  "qwen4_q4_continue": {
+    "receipt_sha256": "971e70a013408654081c680012995e15bc773d6d59be60a9e02869d730e95634",
+    "samples": 31,
+    "minimum_available_ram_gib": 5.4938201904296875,
+    "peak_available_ram_gib": 6.437385559082031,
+    "startup_floor_gib": 7.0,
+    "model_requests": 0,
+    "outcome": "capacity-deferred-before-workbench",
+    "new_workbench_started": false,
+    "scope": "Fresh Continue saved edit and same-chat changed-rule reread. Earlier graded save remains valid."
+  },
+  "gpt_oss_medium_final_pair": {
+    "scope": "One-turn replay after six verified source returns. Original tool catalog compared with tool_choice none and no catalog.",
+    "terminal_sha256": "78c5419aa926ac1ffb96a55803364019cf402b743ce772922057a4c1e8db4ac7",
+    "arms": {
+      "original-catalog": {
+        "receipt_sha256": "910454a732f7fdf3b46d2e82a924e1c92fe6a3d5f607b93eda1cf0d7c0c4b57c",
+        "samples": 24,
+        "minimum_available_ram_gib": 5.590923309326172,
+        "peak_available_ram_gib": 5.877353668212891,
+        "startup_floor_gib": 6.0,
+        "model_requests": 0,
+        "outcome": "capacity-deferred",
+        "result_sha256": "864ff5f989429d2a5be17e6eea60d906ec133dffcbbb9c4509e313e60d9ba17b"
+      },
+      "disable-tools-after-read": {
+        "receipt_sha256": "2b994ce7635d72abcfebc7e6ba6e828e146353b99242f6d61e774d91ceac0e2b",
+        "samples": 24,
+        "minimum_available_ram_gib": 5.667945861816406,
+        "peak_available_ram_gib": 5.867000579833984,
+        "startup_floor_gib": 6.0,
+        "model_requests": 0,
+        "outcome": "capacity-deferred",
+        "result_sha256": "864ff5f989429d2a5be17e6eea60d906ec133dffcbbb9c4509e313e60d9ba17b"
+      }
+    },
+    "paired_effect": null
+  },
+  "registered_idle_publication": {
+    "outcome_at_registration": "waiting-for-guided-path-arm",
+    "preflight_sha256": "1c35c0f6a4f546c099b33606de9e878763f2c54e922f9ac5cf255e1bc9885e12",
+    "waiting_receipt_sha256": "ddc4f4bdbf2bfc85d286f1b9faa3d1668ac11495e3f3975515da9d8d19489080",
+    "source_snapshot_sha256": "aec5741d9ae9161b670becfe087bd1dc4e5a6781b10a64a1a42459fc0e6fefb1",
+    "four_original_row_seals": [
+      "d8b458be8541f7825c069975a368cb5a61f0fca58224f9c0e3977f4574b42201",
+      "604d0a1740221afb499921ccd8cb5f41250200e3177547a8aaebd1e6a8b3980c",
+      "51b1137416e940b63da0754dc673d41730ac07bcc353bd621608e4aacfe2cb7b",
+      "e20e4e3196cfe2ff2f21d593e1d968d79a2471449133f4d032d6d10ce39861f5"
+    ],
+    "combined_compact_validation_rows": 52,
+    "minimum_available_ram_bytes": 5368709120,
+    "minimum_disk_available_bytes": 13555990528
+  }
+}

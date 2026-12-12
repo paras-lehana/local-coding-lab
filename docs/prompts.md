@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · article decisions and the next native handoff.** Revisited the benchmark approach and the eleven article records. Confirmed Qwen4's real editor deferral and both GPT-OSS replay admission outcomes. Updated the next experiment criteria for long input, reasoning and engine comparisons. [Exact receipts](../reports/2026-12-12-qwen4-editor-and-gpt-post-read-admission-closeout.json) · [Article plan and ranking](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)
+
 **12 December · preserve the exact model and resource outcome.** The one-tool trial ended at the RAM guard after five completed follow-up reads and the final six-file prefill. Corrected its compact row to `resource-stopped`, with the prior three seals preserved and no final-answer grade. Verified the next owned Qwen4 observer. [Verified outcome and handoff](../reports/2026-12-12-gpt-oss-one-tool-resource-stop-and-qwen4-handoff.json)
 
 **12 December · compare actual path selection under the smaller catalog.** Checked both frozen-path errors and their elapsed time in the native one-tool trace. Registered an otherwise matched path-enum arm and the independent terminal audit. [Live trace and new schema test](../reports/2026-12-12-gpt-oss-read-path-enum-registered.json)
