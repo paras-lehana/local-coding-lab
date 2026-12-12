@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December.** Q6_K's constrained SQLite answer stopped after **468 tokens in 281.69 s**. The exact output passed the lexical matcher and failed the SQL-only contract because the final semicolon ends an explanation. Its Windows Job closed with unchanged monitored events. Confirmed the separately distilled QAD-Q4_0 started the same **120-token** SQLite render. [Terminal Q6 reply and verified next request](../reports/2026-12-12-lfm3-q6-sql-envelope-complete-and-qad-dispatch.json)
+
 **12 December.** Verified that the streaming Q6 SQLite grammar arm follows its first query with a prose revision. Its two window counts are identical on all surviving rows, so the outer filter would return none. Preserved the exact prefix without executing generated SQL. All three closed native rows passed additive ledger validation after publication, with behavior grades left open. [Exact prefix and source proof](../reports/2026-12-12-lfm3-q6-sql-envelope-draft-review.json)
 
 **12 December.** LFM3 Q6_K reached the **1,200 s** SQLite deadline after four distinct fenced drafts. Its entire **7,849-character** stream matches the earlier replay through the same point. The last native counter reached **1,985 tokens at 1.66 tok/s**. The Job closed cleanly. The next Q6_K request is streaming with the lexical envelope and the same launch arguments. [Replay and native handoff](../reports/2026-12-12-lfm3-q6-natural-sql-replay-and-grammar-start.json)

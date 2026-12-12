@@ -1,0 +1,107 @@
+{
+  "schema": "local-coding-lab-lfm3-q6-constrained-sql-completion-v1",
+  "recorded_at": "2026-12-12T14:47:14+05:30",
+  "cohort_plan_sha256": "9ef4b8151abf073ab91ba7ea7a5d1ba7b3e433de8b89a0217d53a251b0320e05",
+  "earlier_source_review_sha256": "52fa0b6f6c02715653b9aba024370b6ddcadd925b6233c4c6ed6881434ddb45b",
+  "q6_natural_report_sha256": "05a1c54a0a6e1576be87f0fe4cc9fb007fb3378241a760f692ac878d7c4e6f9d",
+  "q4_constrained_report_sha256": "6ad5deb7f4796a86324faef859e2250aeff3890680e81b2ad6f0a49b493a3b94",
+  "terminal_constrained_reply": {
+    "state": "complete",
+    "variant": "Q6_K",
+    "mode": "query-envelope",
+    "request_sha256": "c5225a0350797d9c6ac8181cd26cbb67a5071030dbd2184b290386205fb99e02",
+    "render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+    "rendered_tokens": 120,
+    "stream": {
+      "sse_records": 470,
+      "sse_verified_prefix_bytes": 146932,
+      "sse_prefix_sha256": "743d28f594d4b894f5b7d6a0a1ae34ce8d64dd050f06f45743d99e72477ee792",
+      "sse_first_seconds": 2.875,
+      "sse_last_seconds": 281.68700000000536,
+      "first_visible_seconds": 2.875,
+      "first_reasoning_seconds": null,
+      "visible_characters": 1779,
+      "reasoning_characters": 0,
+      "visible_sha256": "5eaf63c1a980002c359b8b75ec9045784fefee6145d2e0359e113699e41e8898",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [
+        "stop"
+      ],
+      "tool_fragments": 0,
+      "usage": {
+        "completion_tokens": 468,
+        "prompt_tokens": 120,
+        "total_tokens": 588,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "cache_n": 0,
+        "prompt_n": 120,
+        "prompt_ms": 2819.0,
+        "prompt_per_token_ms": 23.491666666666667,
+        "prompt_per_second": 42.56828662646328,
+        "predicted_n": 468,
+        "predicted_ms": 278811.26,
+        "predicted_per_token_ms": 597.0262526766595,
+        "predicted_per_second": 1.674968220437008
+      }
+    },
+    "drafts": {
+      "complete_fenced_sql_drafts": 0,
+      "distinct_exact_drafts": 0,
+      "first_draft_sha256": null
+    },
+    "behavior_grade": null,
+    "finish": "stop",
+    "outcome_error": null,
+    "case_sha256": "807496b724260d444bc9e771600ee8d18d209cd01b0242612fed7438e238d167",
+    "response_sha256": "3ec4efadc9c098e1517a12762d053cb05dfc3fb33c92f419349c6de32d00290b",
+    "wall_seconds": 281.68700000000536,
+    "closed_job_sha256": "39010a39173bdae7e8b698edd72a99c1333d817b361a41be0ce0e403cfe325f5",
+    "strict_query_envelope_pass": true,
+    "manual_review_candidate_kind": "strict-query-envelope",
+    "unchanged_query_candidate_sha256": "5eaf63c1a980002c359b8b75ec9045784fefee6145d2e0359e113699e41e8898"
+  },
+  "manual_review": {
+    "raw_sql_only_format_pass": false,
+    "unchanged_response_has_trailing_prose": true,
+    "prose_utf8_byte_offset": 584,
+    "final_semicolon_terminates_prose": true,
+    "initial_query_rejects_all_valid_rows": true,
+    "isolated_sql_behavior_grade": null
+  },
+  "qad_natural_dispatch": {
+    "state": "streaming",
+    "variant": "QAD-Q4_0",
+    "mode": "natural",
+    "request_sha256": "ddc11161e7717a9046dde64e22bb833f2dbddf571a57d544cf7c753357431291",
+    "render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+    "rendered_tokens": 120,
+    "stream": {
+      "sse_records": 1030,
+      "sse_verified_prefix_bytes": 325746,
+      "sse_prefix_sha256": "095e215b9eff038fbc87cfc32a0c039140b54351b46da581a18737e3913bf684",
+      "sse_first_seconds": 2.2030000000086147,
+      "sse_last_seconds": 58.75,
+      "first_visible_seconds": 2.2030000000086147,
+      "first_reasoning_seconds": null,
+      "visible_characters": 4331,
+      "reasoning_characters": 0,
+      "visible_sha256": "eba364f6814cb03bb3f099b8205d887d9fb88efa885c6296bb853d1bb1007c23",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    },
+    "drafts": {
+      "complete_fenced_sql_drafts": 6,
+      "distinct_exact_drafts": 6,
+      "first_draft_sha256": "2a6b4a7ee9aef5471dad0afa876eee65f7b752d5adcfccfe9aee5aeec31e48ef"
+    },
+    "behavior_grade": null
+  },
+  "verified_single_native_pid_at_snapshot": 73268
+}
