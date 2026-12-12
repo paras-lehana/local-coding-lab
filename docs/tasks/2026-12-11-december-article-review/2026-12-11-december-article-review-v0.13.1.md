@@ -2,6 +2,8 @@
 
 ## 12 December status and changes from the articles
 
+- **Qwen4's changed-rule Continue run is registered behind Bolt and the idle ledger export.** The isolated workbench keeps the same Q4 model, one 8K CPU slot, q8_0 KV and the frozen save/reread exercise. It checks the largest working-set ceiling admitted by two fresh RAM samples. The ceilings are **3.0, 2.0 and 1.25 GiB**, with **9.0, 8.0 and 7.25 GiB** available RAM required. The native backend rechecks admission after the workbench opens. The compact history result is API evidence. Actual saved edit and changed-rule grades are pending. [Registered preflight](../../../reports/2026-12-12-qwen4-continue-compact-after-bolt74-plan.json)
+
 - **Current checkpoint.** All **58/58** planned checkpoint identities have a native response. All 58 expanded checklists still have open conditions. The published ledger holds **1,532 attempts across 1,672 configurations**. Six verified Bolt and GPT-OSS rows are registered for export after the pending Bolt comparison. [Canonical ledger](../../experiment-matrix.md)
 - **Paired Qwen4 history replay complete.** Dropping three old reasoning blocks kept the current rule and earliest chat marker exact. It removed **612 input tokens** and shortened the answer by **69.78 s** at the same **1.25 GiB** CPU cap. The sampled working set stayed near 1.25 GiB in both arms. Bolt's seven-case comparison passed fresh admission and sent its first SQLite prompt. Continue and Copilot still need fresh saves. [Verified paired replies and Windows samples](../../../reports/2026-12-12-qwen4-archive-thinking-retention-pair-closed.json)
 

@@ -1,0 +1,38 @@
+{
+  "working_set_gib": 3.0,
+  "admission_and_stop": {
+    "load_min_ram_free_gib": 9.0,
+    "load_min_commit_available_gib": 12.0,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3.0,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "reference_edit_grade_sha256": "bb4331f7c57b17e33c3ca28c8d0389c347f9edbc20cd84073a1c83f5f8bcda9c",
+  "historical_isolation_source_sha256": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9",
+  "editor_profile_sha256": "d47595b0afb1c2aefcfaf83562ef077ee4139c3fcee7b8ad51c5a40ff915134d",
+  "controller_sha256": "7fae947c8a30174503536629dc74620370a45c2493293564db9d77116a7d9e28",
+  "profile_reuse_source_sha256": "2f2e57921432d681bf087e107a66bd257e7840b54afb77fb6358de8c247fd8b9",
+  "verified_api_history_sha256": "f0350eba0202437ef5ce46f5a75aefce4d206ec92986f96f6b682360dfd8a9ed",
+  "profile_order": [
+    {
+      "working_set_gib": 3.0,
+      "available_ram_gib": 9.0
+    },
+    {
+      "working_set_gib": 2.0,
+      "available_ram_gib": 8.0
+    },
+    {
+      "working_set_gib": 1.25,
+      "available_ram_gib": 7.25
+    }
+  ],
+  "reserved_ram_above_cap_gib": 6.0,
+  "selection": "Use the largest reviewed ceiling admitted by both fresh samples. The owned backend independently rechecks its native floors after opening the isolated editor.",
+  "serial_predecessor": "Closed Bolt 74B scope and verified idle ledger preview",
+  "scope": "Exact CPU 8K q8_0 two-tool Continue workbench, actual accepted edit and fresh changed rule in the same conversation",
+  "qualification_limit": "The 1.25 GiB arm has an API history witness. Its editor test remains prospective.",
+  "native_requests_at_preflight": 0
+}

@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December.** Checked the exact native receipt and existing editor fixture. Verified the backend memory binding at **1.25 GiB** and selector boundaries for available RAM and commit. The archived renderer checks accepted the original tool arguments and rejected altered IDs and cancelled streams. The serial watcher remains registered while Bolt runs. [Workplan](../reports/2026-12-12-qwen4-continue-compact-after-bolt74-plan.json)
+
 **12 December.** Matched Bolt's first terminal stream to the frozen request and reviewed the original query without executing it. Revalidated the pair of Qwen4 history rows together with the six pending Bolt and GPT-OSS rows. Earlier seals held, and both new history metrics default to not-tried for older configurations. [Native first-reply evidence](../reports/2026-12-12-bolt74-frozen-sql-off-first-source-review.json)
 
 **12 December.** Verified both frozen history payloads against the emitted streams, independently parsed both rule and marker values, compared the paired Windows windows, checked the clean native Job and retained the fixed run order in the report. [Verified paired replies and Windows samples](../reports/2026-12-12-qwen4-archive-thinking-retention-pair-closed.json)
