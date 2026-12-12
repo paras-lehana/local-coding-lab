@@ -1,0 +1,84 @@
+{
+  "schema": "local-coding-lab-lfm3-qad-matched-paging-v1",
+  "date": "2026-12-12",
+  "model": "LiquidAI LFM3-1.7B QAD Q4_0",
+  "case": "frozen TTL/LRU Python",
+  "request_sha256": "c57fd89fdd318b46595c866b56903056fc9f728870d5ceb097b65d9cbf96f54e",
+  "native_dispatch_sha256": "8bd36e602aeb54553bb548dcf59e3cfa4cef78c42d7231290ac120735e742c80",
+  "raw_counters_sha256": "07254530939070c3c4840ffecda15d58f9242892d81416b9d59f7ac4b9844c7e",
+  "scope": "One verified live native request on the matched CPU 8K f16 1 GiB profile",
+  "window_start_utc": "2026-12-12T07:49:46.3835842+00:00",
+  "window_end_utc": "2026-12-12T07:50:02.9894630+00:00",
+  "sample_count": 8,
+  "native_decode_counter_first": {
+    "tokens": 1174,
+    "cumulative_rate": 17.66
+  },
+  "native_decode_counter_last": {
+    "tokens": 1485,
+    "cumulative_rate": 17.54
+  },
+  "process_median_faults_per_second": 2490.770067913736,
+  "process_median_working_set_gib": 0.9999542236328125,
+  "process_median_private_commit_gib": 0.25150299072265625,
+  "host_median_available_ram_gib": 5.218954086303711,
+  "host_windows_transition_faults_per_second": 12001.569858712715,
+  "host_windows_page_reads_per_second": 2.1331058020477816,
+  "volume_e_total_read_bytes_in_window": 0,
+  "older_q6_same_prompt_same_cap": {
+    "report_sha256": "5062e49a463b173a58215b767dd49a4a83cce84a9563f497496a6cdf023517e8",
+    "decode_tokens_per_second": 1.83,
+    "process_median_faults_per_second": 583092.2777591316,
+    "median_resident_gib": 0.9999904632568359,
+    "host_median_available_ram_gib": 4.447343826293945,
+    "volume_e_total_read_bytes_in_window": 0
+  },
+  "current_stream_at_review": {
+    "wire": {
+      "sse_records": 2277,
+      "sse_verified_prefix_bytes": 719963,
+      "sse_prefix_sha256": "22b369fd28e41d0c6787c210a91c279aa033ddd2d55b0530ba84c4944b71810a",
+      "sse_first_seconds": 2.860000000015134,
+      "sse_last_seconds": 147.31299999999464,
+      "first_visible_seconds": 2.860000000015134,
+      "first_reasoning_seconds": null,
+      "visible_characters": 9334,
+      "reasoning_characters": 0,
+      "visible_sha256": "ef34b9b1f37831c8ba52ee9787aa388ee068d7c8089342ca17afb9191075fea9",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    },
+    "starts_with_markdown_fence": true,
+    "whole_answer_complete": false
+  },
+  "quality_grade": null,
+  "hosts_caches_controlled": false,
+  "interpretation": "QAD is a distinct distilled checkpoint. The process counters show far fewer faults with the same ceiling and zero E logical read bytes in both windows. Token trajectories, OS residency and run order differ. The counters give no per-file attribution and do not prove a single cause.",
+  "early_window_median_private_working_set_mib": 28.46875,
+  "second_window": {
+    "raw_receipt_sha256": "b52af2d5f4bbcd538c3393610b2ec37a807603a243cc07b50a8436b79045b7e4",
+    "same_live_request_and_pid": true,
+    "window_start_utc": "2026-12-12T07:51:41.9500758+00:00",
+    "window_end_utc": "2026-12-12T07:51:57.6710313+00:00",
+    "native_decode_counter_first": {
+      "tokens": 2642,
+      "cumulative_rate": 14.48
+    },
+    "native_decode_counter_last": {
+      "tokens": 2767,
+      "cumulative_rate": 13.99
+    },
+    "process_median_faults_per_second": 237425.60075390423,
+    "host_transition_faults_per_second": 260593.70786516854,
+    "host_page_reads_per_second": 0.449438202247191,
+    "process_median_working_set_gib": 0.9999122619628906,
+    "process_median_private_working_set_mib": 42.134765625,
+    "process_median_private_commit_gib": 0.2525196075439453,
+    "host_median_available_ram_gib": 5.230583190917969,
+    "volume_e_total_read_bytes_in_window": 0
+  },
+  "within_same_qad_request_finding": "Later in the same generation, process page faults rose while the rolling cumulative decode rate fell. E volume reads remained zero, total residency remained capped and private residency was higher. Sequence length and system activity were uncontrolled. The sampling does not isolate KV pages or prove causation."
+}
