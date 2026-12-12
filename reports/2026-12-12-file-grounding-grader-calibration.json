@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-12",
+  "purpose": "Verify exact answer extraction and evidence-dependent grading before the queued Bolt file-delivery comparison.",
+  "reference_report": "reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json",
+  "adapter_sha256": "bd914d78c1c7688a0b737c868bc134de9a9954310d8b567758f041d226a83451",
+  "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+  "reconstructed_qwen4_final": {
+    "answer_file_sha256": "704876a9871704fd5d28a21aa44517ea7ac0280965a0f5f84c74b77ad3fddcca",
+    "terminal_stream_sha256": "2c29e50d2665b73b93e042563f1d918a41e211434e9fd343c39b01cbf8298aec"
+  },
+  "reference_grade": {
+    "strict_json": true,
+    "strict_schema": true,
+    "facts_ok": 9,
+    "facts_total": 9,
+    "reported_source_mode_correct": true,
+    "verified_citations_ok": 8,
+    "verified_citations_total": 8,
+    "exact_inventory": true,
+    "absence_citation_is_null": true
+  },
+  "same_final_with_local_override_delivery_withheld_for_control": {
+    "strict_json": true,
+    "strict_schema": true,
+    "facts_ok": 9,
+    "facts_total": 9,
+    "reported_source_mode_correct": true,
+    "verified_citations_ok": 5,
+    "verified_citations_total": 8,
+    "exact_inventory": false,
+    "absence_citation_is_null": true
+  },
+  "existing_bolt_timeouts_retained_unscored": {
+    "off": {
+      "status": "unscored",
+      "collection_status": "deadline",
+      "collection_sha256": "8c812045b1107389e70697412fee2d4941d3746dc6880f043ea51c5b63207251",
+      "actual_exact_tool_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/runtime.md"
+      ]
+    },
+    "on": {
+      "status": "unscored",
+      "collection_status": "deadline",
+      "collection_sha256": "3c4c5eeaf26f7950f47301450e5dab0b99ddd2d26eca0392cfc2bb6ff2d3be6f",
+      "actual_exact_tool_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md"
+      ]
+    }
+  },
+  "withheld_control_limitation": "Only the grading evidence was restricted. The original Qwen4 request and final are unmodified.",
+  "new_native_inference_requests": 0,
+  "generated_code_executed": false
+}
