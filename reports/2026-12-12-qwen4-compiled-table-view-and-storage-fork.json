@@ -1,0 +1,218 @@
+{
+  "schema": "local-coding-lab-qwen4-table-view-recovery-preflight-v1",
+  "recorded_at": "2026-12-12T12:51:37+05:30",
+  "compiled_runtime": {
+    "target": "b13016-ple-view-experimental-cpu-v1",
+    "base_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+    "backend": "cpu-only",
+    "runtime_files_verified": 10,
+    "modified_binary_names": [
+      "llama.dll"
+    ],
+    "loader_sha256": "026369598b542db67eb42969f8b80674e66b9496bb8810ec1127c8d2984a7c9f",
+    "stock_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+    "experimental_manifest_sha256": "d375a858420f1b7ce237b6e69301c7ba28b377b35cd21f6ea54e57292608fc6a",
+    "original_build_receipt_sha256": "b2c8964ab49d9b674fcc38a87f2d0441c17f3c0ab5ba90bdcfd91dbd61a2d34a"
+  },
+  "older_preload_dispositions": [
+    {
+      "sha256": "4b5c6152a46d4251b0d5da65c1a59a97a2c985306c62bd923b4b1ba0e8be4354",
+      "disposition": {
+        "phase": "capacity-deferred",
+        "mode": "ordinary",
+        "previous": {},
+        "available_ram_gib": 9.816596984863281,
+        "available_commit_gib": 13.908065795898438
+      }
+    },
+    {
+      "sha256": "b81ca276c3d31701c92780eda84c756f5538649eb64add3710d0377cf90d1a24",
+      "disposition": {
+        "phase": "capacity-deferred",
+        "available": {
+          "time": 1796871597.132988,
+          "platform": "win32",
+          "ram_total_gib": 63.909725189208984,
+          "ram_free_gib": 7.199554443359375,
+          "commit_limit_gib": 95.05354690551758,
+          "commit_available_gib": 11.596115112304688,
+          "vram_total_mib": 10240.0,
+          "vram_free_mib": 6292.0,
+          "gpu_c": 35.81,
+          "gpu": "NVIDIA GeForce RTX 3080",
+          "driver": "621.47"
+        }
+      }
+    }
+  ],
+  "preflight": {
+    "runtime_profile_plan_sha256": "726741621ae378ff25ec3ab308caf862ef53a573b652e10c47c6e2943bdaa083",
+    "registration_sha256": "b8d1f11841850d41ddbfd668c03286f5bc52ee1a0498931f213f6e5749984ccd",
+    "predecessor_process_live_at_sample": true,
+    "profiles": [
+      {
+        "resident_cap_gib": 4.0,
+        "load_ram_gib": 10.0
+      },
+      {
+        "resident_cap_gib": 3.5,
+        "load_ram_gib": 9.5
+      },
+      {
+        "resident_cap_gib": 3.0,
+        "load_ram_gib": 9.0
+      },
+      {
+        "resident_cap_gib": 2.0,
+        "load_ram_gib": 8.0
+      },
+      {
+        "resident_cap_gib": 1.25,
+        "load_ram_gib": 7.25
+      },
+      {
+        "resident_cap_gib": 1.0,
+        "load_ram_gib": 7.0
+      }
+    ],
+    "matching_output_and_usage_required": true,
+    "missing_tensor_rejection_required": true,
+    "native_inference_in_latest_scope": false,
+    "native_publisher_trunk_load_qualified": false,
+    "archive_notes": "The old source review used the older history binder. The new preflight uses the reviewed CPU history binder from the current editor scope."
+  },
+  "disk": {
+    "updated_projection_reference_sha256": "f5279fc21662093f01dc0e5dff0b6d9bc2dda4cba219c57394345a52aa1ae7a3",
+    "fixed_table_pins_sha256": "17207b8d258e96d2ff04902d12655f9b32cbe089521e00358d59de70da856184",
+    "current_free_bytes": 13611008000,
+    "preserved_reserve_bytes": 13421772800,
+    "potential_avoided_table_copy_bytes": 11520258240,
+    "routes": [
+      {
+        "donor_keys": [],
+        "condition": "reuse_existing_file_if_native_view_qualifies",
+        "free_before_acquisition_bytes": 13611008000,
+        "per_trunk_margin_bytes": {
+          "UD-Q4_K_M": -23475093600,
+          "UD-Q5_K_M": -26828587616,
+          "UD-Q6_K": -28997746784
+        }
+      },
+      {
+        "donor_keys": [],
+        "condition": "copy_standalone_reference_table",
+        "free_before_acquisition_bytes": 13611008000,
+        "per_trunk_margin_bytes": {
+          "UD-Q4_K_M": -34995351840,
+          "UD-Q5_K_M": -38348845856,
+          "UD-Q6_K": -40518005024
+        }
+      },
+      {
+        "donor_keys": [
+          "bolt74"
+        ],
+        "condition": "reuse_existing_file_if_native_view_qualifies",
+        "free_before_acquisition_bytes": 35629334528,
+        "per_trunk_margin_bytes": {
+          "UD-Q4_K_M": -1456767072,
+          "UD-Q5_K_M": -4810261088,
+          "UD-Q6_K": -6979420256
+        }
+      },
+      {
+        "donor_keys": [
+          "bolt74"
+        ],
+        "condition": "copy_standalone_reference_table",
+        "free_before_acquisition_bytes": 35629334528,
+        "per_trunk_margin_bytes": {
+          "UD-Q4_K_M": -12977025312,
+          "UD-Q5_K_M": -16330519328,
+          "UD-Q6_K": -18499678496
+        }
+      },
+      {
+        "donor_keys": [
+          "bolt74",
+          "sarvam_m"
+        ],
+        "condition": "reuse_existing_file_if_native_view_qualifies",
+        "free_before_acquisition_bytes": 42836369408,
+        "per_trunk_margin_bytes": {
+          "UD-Q4_K_M": 5750267808,
+          "UD-Q5_K_M": 2396773792,
+          "UD-Q6_K": 227614624
+        }
+      },
+      {
+        "donor_keys": [
+          "bolt74",
+          "sarvam_m"
+        ],
+        "condition": "copy_standalone_reference_table",
+        "free_before_acquisition_bytes": 42836369408,
+        "per_trunk_margin_bytes": {
+          "UD-Q4_K_M": -5769990432,
+          "UD-Q5_K_M": -9123484448,
+          "UD-Q6_K": -11292643616
+        }
+      },
+      {
+        "donor_keys": [
+          "bolt74",
+          "sarvam30"
+        ],
+        "condition": "reuse_existing_file_if_native_view_qualifies",
+        "free_before_acquisition_bytes": 46666067968,
+        "per_trunk_margin_bytes": {
+          "UD-Q4_K_M": 9579966368,
+          "UD-Q5_K_M": 6226472352,
+          "UD-Q6_K": 4057313184
+        }
+      },
+      {
+        "donor_keys": [
+          "bolt74",
+          "sarvam30"
+        ],
+        "condition": "copy_standalone_reference_table",
+        "free_before_acquisition_bytes": 46666067968,
+        "per_trunk_margin_bytes": {
+          "UD-Q4_K_M": -1940291872,
+          "UD-Q5_K_M": -5293785888,
+          "UD-Q6_K": -7462945056
+        }
+      },
+      {
+        "donor_keys": [
+          "bolt74",
+          "sarvam_m",
+          "sarvam30"
+        ],
+        "condition": "reuse_existing_file_if_native_view_qualifies",
+        "free_before_acquisition_bytes": 53873102848,
+        "per_trunk_margin_bytes": {
+          "UD-Q4_K_M": 16787001248,
+          "UD-Q5_K_M": 13433507232,
+          "UD-Q6_K": 11264348064
+        }
+      },
+      {
+        "donor_keys": [
+          "bolt74",
+          "sarvam_m",
+          "sarvam30"
+        ],
+        "condition": "copy_standalone_reference_table",
+        "free_before_acquisition_bytes": 53873102848,
+        "per_trunk_margin_bytes": {
+          "UD-Q4_K_M": 5266743008,
+          "UD-Q5_K_M": 1913248992,
+          "UD-Q6_K": -255910176
+        }
+      }
+    ],
+    "weight_files_removed_or_written": 0
+  }
+}
