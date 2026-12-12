@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**12 December · advance model testing after the high-effort deadline.** Verified all three GPT-OSS source-effort outcomes and the observed RAM after the owned high process exited. Verified both Dhir coding grades, fixed the publisher import, and exercised the exact published-copy path with deletion intercepted. The one-tool run started in its own native process while the recovery waits. [Full transition record](../reports/2026-12-12-gpt-oss-dhir-passive-handoff-and-ledger-recovery.json)
+
+**12 December · continue testing and look for safe RAM savings.** Measured the private resident footprint of the active lab workers. Registered a leaner wait for the next exact matrix preflight, preserving the earlier observers and their original scopes. [Measured new and existing waiting processes](../reports/2026-12-12-ledger-waiter-private-ram-witness.json)
+
 **12 December · continue the high-effort run and test the final-request comparison.** Verified the owned high-inference process and its first decode window. Validated the same six archived tool returns and the tool switch with authored controls, then registered both native arms after the live editor trial. Audited available RAM and existing disk-copy candidates without changing workstation processes or files. [Execution queue and resource evidence](../reports/2026-12-12-gpt-oss-post-read-pair-registered-and-high-sampled.json)
 
 **12 December · continue the entire benchmark plan.** Independently checked all completed GPT-OSS medium wire turns. It received six exact files and missed the deadline while searching for an absent key. Two same-turn Windows counter windows verified active decode near the working-set cap. Froze a post-read tool-choice comparison and registered the real Qwen4 Continue test behind the table qualification. [Exact outcomes, inputs and queue](../reports/2026-12-12-gpt-oss-medium-file-closeout-and-qwen4-continue-queue.json)

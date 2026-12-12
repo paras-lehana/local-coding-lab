@@ -1,0 +1,88 @@
+{
+  "schema": "local-coding-lab-gpt-oss-effort-dhir-grading-passive-handoff-v1",
+  "observed_at": "2026-12-12T17:44:26+05:30",
+  "gpt_oss_effort_closeout": {
+    "proof_reference": "reports/2026-12-12-gpt-oss-harmony-file-efforts-terminal.json",
+    "proof_sha256": "52b2d3a4700c2bf2d83c9534da64f65b50a6e42ed1daca23ba575653e2093fde",
+    "file_deliveries_verified_after_completed_turn": {
+      "low": 6,
+      "medium": 6,
+      "high": 2
+    },
+    "workflow_outcomes": {
+      "low": "deadline_without_visible_final",
+      "medium": "deadline_without_visible_final",
+      "high": "deadline_without_visible_final"
+    },
+    "high_completed_tool_calls": {
+      "read_file": 3
+    },
+    "compact_ledger_rows": [
+      {
+        "id": "gpt-oss-20b-mxfp4.cpu4k-f16-ws2-harmony-low-eager3-six-files.r1",
+        "outcome": "deadline",
+        "integrity_sha256": "d8b458be8541f7825c069975a368cb5a61f0fca58224f9c0e3977f4574b42201"
+      },
+      {
+        "id": "gpt-oss-20b-mxfp4.cpu4k-f16-ws2-harmony-medium-eager3-six-files.r1",
+        "outcome": "deadline",
+        "integrity_sha256": "604d0a1740221afb499921ccd8cb5f41250200e3177547a8aaebd1e6a8b3980c"
+      },
+      {
+        "id": "gpt-oss-20b-mxfp4.cpu4k-f16-ws2-harmony-high-eager3-six-files.r1",
+        "outcome": "deadline",
+        "integrity_sha256": "51b1137416e940b63da0754dc673d41730ac07bcc353bd621608e4aacfe2cb7b"
+      }
+    ],
+    "compact_ledger_snapshot_sha256": "114d0288de832d70f1a7036d2d318c4d1e3d5d697e2fb39a26b065191e2d9254",
+    "full_matrix_updated": false
+  },
+  "passive_exit": {
+    "raw_receipt_sha256": "5cc822c5c41ef748fa9f275ec7a2a5693aaeeecc6380443647220346d784159c",
+    "seconds_between_samples": 0.454,
+    "available_gib_before": 4.34024,
+    "available_gib_after": 6.49092,
+    "owned_working_set_gib_last_live": 1.9999,
+    "dhir_grading_started_by_first_post_exit_sample": false,
+    "apps_closed_or_page_lists_changed_by_observer": false,
+    "scope": "Normal owned Job shutdown and two Windows system samples, with other desktop activity uncontrolled."
+  },
+  "dhir_coding_disposition": {
+    "stock_task_passes": 0,
+    "no_repack_task_passes": 0,
+    "task_count_per_arm": 12,
+    "stock_isolated_evidence_sha256": "3375e6d6da094893ebd45702618312b100ab85f5589369db8a92304210046ba4",
+    "no_repack_isolated_evidence_sha256": "a3af6fb4697644a2ced4c28849154bb3e3a06d7d1c8a8134180f3048b47510ac",
+    "comparison_of_checks_fully_reached_in_both_arms": {
+      "tasks": 11,
+      "checks_per_arm": 483,
+      "stock_checks_passed": 86,
+      "no_repack_checks_passed": 112
+    },
+    "no_repack_js_pool_full_fixture_reached": false,
+    "original_publication_failure": "Missing json import in the private disk-copy check before admission.",
+    "failure_log_sha256": "54fa127a20558a888ea591a56efd9d529fe5240b058d3d6ff3d3d15413709c4c",
+    "corrected_operator_sha256": "c3c3b3bf3be2cca70f3c0874b53803e03ee1ee5e39d271cadc6aac33515b6ee4",
+    "compact_rows_verified": 48,
+    "delete_intercepted_during_copy_check": {
+      "sha256": "e88a8bfb9a9381af19469a5d0be62f8256176a6488c34fed66acefadb5f8d715",
+      "bytes": 115803,
+      "published_commit": "b84b06b"
+    },
+    "recovery_live_registration_sha256": "e760877c2d857ffad5e729eead3ee526e8dfe1e4f4ad79e99ca5520b05fbc08b",
+    "recovery_plan_sha256": "bb00759814d513cad0b8c642705c470ebfb48883d3e93a47c768d93bf2ce3994",
+    "published_matrix_unchanged_sha256": "aee4de0acc042f866ff10ac09dc7e85c3802405494f205ea65dbb9f5ae09e9a5"
+  },
+  "one_tool_native_handoff": {
+    "still_running": true,
+    "old_and_new_rendered_tokens": [
+      489,
+      435
+    ],
+    "initial_request_fields_other_than_tools_matched": true,
+    "sole_tool_name": "read_file",
+    "source_bundle_sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a",
+    "new_initial_wire_sha256": "2e4a1eaddd1aa2a3bb60aa2e895e1f97ebc26e4b26fe09f6ea02fa21760128eb",
+    "outcome_at_observation": "pending"
+  }
+}
