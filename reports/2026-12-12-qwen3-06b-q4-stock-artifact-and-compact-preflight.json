@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-12",
+  "storage_recovery": {
+    "outcome": "completed",
+    "proof_sha256": "3b5b2f75405019abb306984330c22615e48e448a2eb4a3ddb1af602c42ec10d3",
+    "deleted_count": 383,
+    "removed_logical_bytes": 186052385,
+    "before_free_bytes": 13680803840,
+    "after_free_bytes": 13867339776,
+    "free_delta_bytes": 186535936,
+    "deleted_identity_receipt_sha256": "7d952fa36d7c49915a97aa81fbf3231bbeccd79c53edefd986daa0260a6daf06",
+    "reason_if_paused": null,
+    "retained_all_raw_answers": true,
+    "weights_removed": 0
+  },
+  "quantization": {
+    "original_q8_bytes": 639447744,
+    "q4_bytes_saved_against_q8": 242742272,
+    "scope": "Exact download and header match. Native benchmark requests remain pending.",
+    "artifact": {
+      "filename": "Qwen3-0.6B-Q4_K_M.gguf",
+      "bytes": 396705472,
+      "sha256": "ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a",
+      "repo": "unsloth/Qwen3-0.6B-GGUF",
+      "revision": "50968a4468ef4233ed78cd7c3de230dd1d61a56b",
+      "url": "https://huggingface.co/unsloth/Qwen3-0.6B-GGUF/resolve/50968a4468ef4233ed78cd7c3de230dd1d61a56b/Qwen3-0.6B-Q4_K_M.gguf"
+    },
+    "baseline_q8_sha256": "e150ed544dfe6016930c026a93913a5e3184181ebfe6ab2223ae01dd0491784c",
+    "target_name": "qwen3-0p6b-q4_k_m-unsloth-50968a4/Qwen3-0.6B-Q4_K_M.gguf",
+    "download_plan_sha256": "fd97cab667cee4a247331abec7afa295b581991534650e2f203c3b8a0a0c0659",
+    "storage_recovery_receipt_sha256": "38bce2e62750efa41cdc7f25438368909e219e2b6d519ef9b798c10473a499f2",
+    "prior_q8_native_receipt_sha256": "1bb639fe01f691acb1debc5399ede1237cb67ceb30c4036f7e6781a1bad7b7ef",
+    "q4_tensor_types": {
+      "0": 113,
+      "14": 29,
+      "12": 168
+    },
+    "q8_tensor_types": {
+      "0": 113,
+      "8": 197
+    },
+    "architecture_geometry_identical": true,
+    "tensor_shapes_identical": true,
+    "serialized_tokenizer_entries_identical": true,
+    "tokenizer_entry_count_q4": 9,
+    "tokenizer_entry_count_q8": 9,
+    "differing_tokenizer_fields": [],
+    "template_sha256_q4": "5da44855ab7e0641774d5ed0ff0b4f89671d01df7d316e54d06557a962211cb4",
+    "template_sha256_q8": "5da44855ab7e0641774d5ed0ff0b4f89671d01df7d316e54d06557a962211cb4",
+    "free_after_bytes": 13470621696,
+    "reserve_bytes": 13421772800,
+    "native_requests": 0,
+    "new_model_identity": false
+  },
+  "compact_cpu_control": {
+    "receipt_sha256": "a7882b69161b509ff92b2e638d1de2c68465f282dfcd7186f843266ef663e0e9",
+    "profile_plan_sha256": "0f0f921bb5ed87d1ca67c2af8061260277340ec1f8b658a80077cfe97092c429",
+    "serial_queue_waiting_receipt_sha256": "bbd8ef0b3895d54662803247560e71bcaf7318b30416f486b1481d119a1b75b1",
+    "supplied_input_tokens": 990,
+    "output_allowance": 768,
+    "slot_tokens": 2048,
+    "resident_cap_gib": 0.75,
+    "available_ram_floor_gib": 4.75,
+    "available_commit_floor_gib": 8,
+    "expected_q8_kv_mib": 119,
+    "native_requests": 0,
+    "next_cases": [
+      "Exact English greeting",
+      "Exact Hindi path",
+      "Supplied six-file facts and citations"
+    ],
+    "comparison_boundary": "This compact deployment arm changes slot capacity, cache precision and working-set ceiling from the existing 4K f16 Q8 profile. To isolate weight quantization, run the same Q4 and Q8 inputs with the same native settings and admission."
+  }
+}

@@ -1,5 +1,8 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**12 December · preserve the published previews and stage a compact Q4 control.** Recovered **178 MiB** on E: from **383** independently verified copies of already published files. The raw answers and weights stayed in place. The **396,705,472-byte Qwen3 0.6B Q4_K_M** now matches its publisher SHA-256. Its nine tokenizer entries, chat template and all tensor shapes match the installed same-revision Q8. E: retained **12.545 GiB** free after transfer. The queued CPU 2K q8 pilot reserves **768** output tokens after **990** measured input tokens and needs **4.75 GiB** available RAM. It tests bare greetings and the supplied six-file rubric. The native Q4 score and the matched Q4/Q8 comparison remain open. [Exact artifact and input evidence](../../../reports/2026-12-12-qwen3-06b-q4-stock-artifact-and-compact-preflight.json)
+
+
 **12 December · calibrate a replay before retesting file quality.** The 4K native request had 2,698 input tokens. Removing only seven byte-identical successful tool returns reduces the replay to 1,460. The same five file bodies and the failed `claude/CLAUDE.md` lookup remain. The full six-file control costs 1,613 with numbered tool replies, 1,408 with raw tool replies and 1,003 with inline files. A native replay still needs the original CPU 4K f16 admission and separate grading for source delivery and correctness. [Measured formatting variants](../../../reports/2026-12-12-six-file-token-cost-and-repeat-control.json)
 
 

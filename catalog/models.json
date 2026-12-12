@@ -569,8 +569,24 @@
       "upstream": "https://huggingface.co/Qwen/Qwen3-0.6B",
       "license": "apache-2.0",
       "architecture": "qwen3",
-      "status": "3Dec2026 physical-E full-hash-verified artifact and parsed-header source review; native admission/inference/coding/IDE unrun. Catalog presence is not a model response.",
+      "status": "Full-hash verified on E:. CPU 4K native six-file trial reached five distinct sources and earned 3/9 facts and 0/8 grounded citations. See the Qwen3 0.6B report for coding and context evidence.",
       "thinking": "Original switchable checkpoint; initial native false/off only"
+    },
+    "qwen3-0.6b-q4-k-m": {
+      "name": "Qwen3-0.6B-Q4_K_M",
+      "repo": "unsloth/Qwen3-0.6B-GGUF",
+      "revision": "50968a4468ef4233ed78cd7c3de230dd1d61a56b",
+      "filename": "Qwen3-0.6B-Q4_K_M.gguf",
+      "bytes": 396705472,
+      "sha256": "ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a",
+      "url": "https://huggingface.co/unsloth/Qwen3-0.6B-GGUF/resolve/50968a4468ef4233ed78cd7c3de230dd1d61a56b/Qwen3-0.6B-Q4_K_M.gguf",
+      "upstream": "https://huggingface.co/Qwen/Qwen3-0.6B",
+      "license": "apache-2.0",
+      "architecture": "qwen3",
+      "status": "12 December. Verified download and metadata on physical E:. Tokenizer, template and tensor shapes match the Q8 control. Native trials pending.",
+      "thinking": "Original switchable checkpoint. The compact pilot uses thinking off.",
+      "local_relative_path": "qwen3-0p6b-q4_k_m-unsloth-50968a4/Qwen3-0.6B-Q4_K_M.gguf",
+      "qualification_report": "reports/2026-12-12-qwen3-06b-q4-stock-artifact-and-compact-preflight.json"
     },
     "qwen3-4b-instruct2507-q6": {
       "name": "Qwen3-4B-Instruct-2507-Q6_K",

@@ -1,5 +1,8 @@
 # Task log — Local Coding Lab
 
+**12 December · preserve the published previews and stage a compact Q4 control.** Recovered **178 MiB** on E: from **383** independently verified copies of already published files. The raw answers and weights stayed in place. The **396,705,472-byte Qwen3 0.6B Q4_K_M** now matches its publisher SHA-256. Its nine tokenizer entries, chat template and all tensor shapes match the installed same-revision Q8. E: retained **12.545 GiB** free after transfer. [Storage and quantization evidence](../reports/2026-12-12-qwen3-06b-q4-stock-artifact-and-compact-preflight.json)
+
+
 **12 December · measure the Continue restart admissions.** The portable VS Code 1.149 workbench opened its owned debugger after readings of **4.60** and **4.55 GiB**. It reached the memory guard before capturing the changed-rule request. The scoped window closed and the same native admission watcher resumed. The trial using the installed VS Code 1.150 image never launched. The 34 samples peaked at **4.35 GiB** against the **4.50 GiB** startup floor. No model requests or new quality scores were added. [Exact admissions and cleanup](../reports/2026-12-12-qwen4-continue-archive-editor-memory-admissions.json)
 
 
