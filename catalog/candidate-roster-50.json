@@ -3065,7 +3065,7 @@
         "actual_file_grounding": "The Q4 eager and deferred variants each received all six exact file bodies. All four 8K native finals used the 1,024-token output limit and returned zero visible final text. Facts and citations remain ungraded for those four arms.",
         "common_coding": "Q4 thinking off delivered three complete replies across 12 frozen coding tasks. The other nine used the full 3,072-token budget. All three thinking-on controls returned zero visible final text.",
         "long_context": "At 8K configured, the matched awake 89-token history recovered the label 0/2 with Q4 prefix reuse, 2/2 on a Q4 full replay, and 4/4 on Q6. Both native sleep setups also woke while rebuilding the resent history from zero cached tokens. Larger occupied prompts and live editor continuity remain open.",
-        "useful_precision_and_settings": "The Q4, Q6 and QAD whole SQLite replies scored 0/20 in isolation. The separate awake cache comparison passed 4/4 on Q6 and 2/4 on Q4 with identical synthetic prompts. A matched awake QAD response and a full coding precision comparison remain open.",
+        "useful_precision_and_settings": "The separate awake cache comparison passed 4/4 on Q6 and 2/4 on Q4 with identical synthetic prompts. The separately trained QAD derivative has its own archived file and SQL grades and an open awake comparison. Further controlled coding comparisons remain open.",
         "model_specific_usp": "Native compact global and local K/V and recurrent allocation measured. Deferred reader framing verified on native renders. Live discovery pending.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "not-tried",
@@ -3084,8 +3084,8 @@
           "evidence_sha256": "266aa718345435518c2cba766f09d1a6d97b2722b7f2398d3355b8d370c2f80a"
         },
         "useful_precision_and_settings": {
-          "evidence_reference": "reports/2026-12-12-lfm3-q6-and-qad-original-sql-isolated.json",
-          "evidence_sha256": "72b5af4fb09a49c18f38525e941a87b649c52413b4b14bbe5d550ddb03178c82"
+          "evidence_reference": "reports/2026-12-13-lfm3-qad-checkpoint-evidence.json",
+          "evidence_sha256": "744f4db3f93a381fb6a690c26040fb92b575826ec94a450ec69b877cb4c8b6c2"
         },
         "long_context": {
           "evidence_reference": "reports/2026-12-13-lfm3-awake-prefix-cache-matched-quants.json",

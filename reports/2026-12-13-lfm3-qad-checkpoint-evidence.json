@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-13",
+  "scope": "QAD-specific lineage and checklist evidence from two archived native source finals and a separate isolated SQL result.",
+  "publisher_source": {
+    "definition": "Liquid AI identifies this artifact as a separately trained Quantization-Aware Distillation checkpoint in the same GGUF repository.",
+    "card": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/blob/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/README.md#qad-q4_0-gguf",
+    "base_repository": "LiquidAI/LFM3-1.7B",
+    "test_unit": "QAD Q4_0 as its own package. A comparison with base Q4_K_M changes trained weights and quantization."
+  },
+  "canonical_candidate_id": "lfm3-1.7b-qad-q4-0",
+  "artifact": {
+    "filename": "LFM3-1.7B-QAD-Q4_0.gguf",
+    "bytes": 1049615680,
+    "sha256": "43a7d09a0e9cba91b63eb7052488b9564569bddfd65754d2e426465e572a7452",
+    "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/LFM3-1.7B-QAD-Q4_0.gguf"
+  },
+  "typed_native_evidence_sha256": "9f055a912d2eb907b28313f0b16b9d27d02a48cb091a0b983e106a7c66db720f",
+  "native_result_sha256": "29d2aff001adc5b42f8ccdb187282ba4ce3328509807151362eac5b6f0d42f90",
+  "native_job_sha256": "6e0141851c27ee9893341f491582f1c07bf63afcfa0429e4c87189d71f8102bb",
+  "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+  "archived_source_replies": {
+    "eager-3-typed-json": {
+      "source_body_sha256": {
+        "AGENTS.md": "caf8f77e2f9039dec66011874cc84b07b9af1b21514ba417bd549855329c393c",
+        ".github/copilot-instructions.md": "8d1b65b4c0e19bb6dea149ee025257fe17f2eec3a2c1b70ff39356849665e257",
+        ".claude/CLAUDE.md": "676eb26304cd1b56edd186df5ee036866e72762dfc5ac218782afcd06b092d52",
+        "docs/policies/runtime.md": "71e0c8aea2705721fd45add8f8d3b810b7e1337966cb0cb37955e494efc305bd",
+        "docs/hosts/studio.md": "e13a38921e29e4124cfa857f2cee79c592db9e58596b99c41b7e9b4f7535bd04",
+        "docs/policies/local-overrides.md": "4a5e93ff02469fa4820e44133440f60c16658d604b8d22f3df7a8654d0c24142"
+      },
+      "request_sha256": "f860f4276dde9bd8d49108518657425d7a095fd262377857c61c7e30751e9a9b",
+      "response_sha256": "081bc5e48bdee402ae72c5b0a416fa4eb9c80bfaa9e32b90ba4df0a7e4f68933",
+      "typed_grade": {
+        "strict_json": true,
+        "strict_schema": false,
+        "facts_ok": 3,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 1,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "whole_request_seconds": 59.95299999999406
+    },
+    "deferred-3-typed-json": {
+      "source_body_sha256": {
+        "AGENTS.md": "caf8f77e2f9039dec66011874cc84b07b9af1b21514ba417bd549855329c393c",
+        ".github/copilot-instructions.md": "8d1b65b4c0e19bb6dea149ee025257fe17f2eec3a2c1b70ff39356849665e257",
+        ".claude/CLAUDE.md": "676eb26304cd1b56edd186df5ee036866e72762dfc5ac218782afcd06b092d52",
+        "docs/policies/runtime.md": "71e0c8aea2705721fd45add8f8d3b810b7e1337966cb0cb37955e494efc305bd",
+        "docs/hosts/studio.md": "e13a38921e29e4124cfa857f2cee79c592db9e58596b99c41b7e9b4f7535bd04",
+        "docs/policies/local-overrides.md": "4a5e93ff02469fa4820e44133440f60c16658d604b8d22f3df7a8654d0c24142"
+      },
+      "request_sha256": "7466432da47bf8b50e3c606801b1f0cc97ab2e1b1b3a555fa02acd52233b7605",
+      "response_sha256": "fa15652c9266ae46ed90b52d46770603cb03cc6811962b19f50746579aec1ff2",
+      "typed_grade": {
+        "strict_json": true,
+        "strict_schema": false,
+        "facts_ok": 3,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 0,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "whole_request_seconds": 76.32799999999406
+    }
+  },
+  "isolated_sql_evidence_sha256": "72b5af4fb09a49c18f38525e941a87b649c52413b4b14bbe5d550ddb03178c82",
+  "isolated_sql_grade": {
+    "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+    "outcome_sha256": "5ebe6cb8c594a4fcad1c9cf9821e42463ca7a9a2b22ff6aab40fb9df01039f11",
+    "status": "graded",
+    "task_pass": false,
+    "checks_passed": 0,
+    "checks_run": 20,
+    "all_frozen_checks_reached": true
+  },
+  "next_unmet_criteria": [
+    "Complete awake reuse at the same cap before grading cache-sensitive recall.",
+    "Verify QAD's own file discovery, successful tool-result bytes and grounded final on a fresh workflow.",
+    "Adopt QAD's own remaining common coding grades, larger occupied context controls and scoped editor save.",
+    "Run independent literal and held-out checks before eligibility for retirement."
+  ],
+  "new_native_requests": 0,
+  "checklist_coverage": {
+    "artifact_identity": "Publisher QAD artifact plus full verified transfer and exact runtime command.",
+    "native_response": "Two archived supplied-history finals, both byte-verified.",
+    "actual_file_grounding": "Six exact supplied bodies per final, 3/9 facts in both and 1/8 or 0/8 citations. Fresh discovery and a grounded answer remain pending.",
+    "common_coding": "Pinned isolated SQLite grade, 0/20. Other comparable language and held-out checks remain pending.",
+    "long_context": "An 8K slot hosted the archived tool-return questions. Awake recall and larger occupied prompts remain pending.",
+    "useful_precision_and_settings": "Typed final replays measured on the QAD package. QAD/base comparisons change training lineage and quantization.",
+    "model_specific_usp": "Publisher documents quantization-aware distillation. Individual English and Hindi literal and matched cache tests remain pending.",
+    "live_vscode_latest": "Not tried.",
+    "seeds_and_held_out": "Not tried.",
+    "report_retirement_review": "Evidence published. Model retained for open comparisons.",
+    "full_checklist_complete": false
+  }
+}
