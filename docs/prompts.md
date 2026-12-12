@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December.** Reconciled all seven case receipts with the final collector result, verified the exact omission tool name and arguments, and checked the owned native exit and passive memory samples. [Full closure and samples](../reports/2026-12-12-bolt74-seven-cases-closed-and-passive-ram.json)
+
 **12 December.** Reassembled and compared the three terminal streams, verified the same visible string from on and efficient, and checked that the live omission request contained neither file return. [Verified cohort and new dispatch](../reports/2026-12-12-bolt74-supplied-rule-cohort-and-omission-start.json)
 
 **12 December.** Checked the altered user wording by restoring the original in memory and comparing the complete request payload. Verified the updated return and absence cases under all three modes with the pinned renderer. The diagnostic is ready for later native replay. [Frozen render receipt](../reports/2026-12-12-bolt74-aligned-verbatim-rule-render-preflight.json)

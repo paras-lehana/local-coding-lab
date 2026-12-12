@@ -1,5 +1,7 @@
 # RAM, VRAM, quantization and context
 
+**12 December.** The first passive sample after Bolt's exact owned process exit showed **2,627.56 MiB** more available Windows RAM than the median of the last live samples. Six post-exit readings ranged from **6.55 to 6.97 GiB**. The smallest queued editor profile needs **7.25 GiB** available. The editor checks again after the ledger export. [Exact exit boundary](../reports/2026-12-12-bolt74-seven-cases-closed-and-passive-ram.json)
+
 **12 December.** Seven samples during Bolt's efficient supplied-rule reasoning recorded median **91.33 MiB/s** of logical reads on E:, **3,001 Windows page-read operations/s** and **478,464 process faults/s**. The Windows and volume rates cover the host. Process faults also include memory-resolved faults. [Verified sampling window](../reports/2026-12-12-bolt74-supplied-rule-cohort-and-omission-start.json)
 
 **12 December.** Measured eight registered lab waiters during Bolt inference across three read-only samples. Median summed working set was **297.0 MiB**, including **199.4 MiB** of private resident pages. Median private commit was **215.3 MiB**. The private resident figure quantifies those processes' footprint. The passive exit measurement will show the observed change in Windows available RAM. [Sample and process scope](../reports/2026-12-12-bolt74-verified-waiter-private-residency.json) [Microsoft counter definitions](https://learn.microsoft.com/en-us/windows/win32/api/psapi/ns-psapi-process_memory_counters_ex2)

@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December.** Bolt's seven-case 4K CPU f16 Job closed with unchanged monitored Windows events. The omission control requested the exact allowlisted file through `read_file` in **251.56 s**. The fixed control did not execute the call, and the stream delivered no final `UNKNOWN`. The omission stayed unscored. The separate autonomous file-read test remains queued. The serial ledger export picked up the handoff. [Closed cohort and RAM evidence](../reports/2026-12-12-bolt74-seven-cases-closed-and-passive-ram.json)
+
 **12 December.** The three Bolt supplied-rule effort arms returned the updated numeric value and failed the full-rule check. Thinking on and efficient returned byte-identical assignment text in **407.25 s** and **406.77 s**. The omission control is live at **293 input tokens** and has no supplied tool return. [Matched replies and omission handoff](../reports/2026-12-12-bolt74-supplied-rule-cohort-and-omission-start.json)
 
 **12 December.** Froze a separate whole-rule wording diagnostic for Bolt 74B. It keeps the system instruction, exact supplied source, sampling and effort controls, and asks explicitly for the whole rule including indentation and line breaks. Six offline renders cover supplied and omitted source across off, on and efficient. The existing thinking-off omission is the matched baseline for the new thinking-off omission. Original exact-text scores remain in the main benchmark. [Diagnostic preflight](../reports/2026-12-12-bolt74-aligned-verbatim-rule-render-preflight.json)
