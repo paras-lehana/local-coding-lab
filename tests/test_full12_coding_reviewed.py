@@ -112,6 +112,12 @@ class ClassificationContracts(unittest.TestCase):
 
 
 class SourceAndCompilerContracts(unittest.TestCase):
+    def test_grading_helpers_match_current_isolation_source(self):
+        """Catch isolation runner updates that leave grading pins stale."""
+        self.assertEqual(D.trusted_helpers().PINS, D.PINS)
+        isolation = D.ROOT / "scripts/run_isolated.py"
+        self.assertEqual(D.digest(isolation), D.PINS["isolation"])
+
     def test_explicit_second_replacement_fence_is_used_unchanged(self):
         content = 'Old:\n```python\nold()\n```\nReplacement:\n```python\nnew()\n```'
         self.assertEqual(D.selected_source(content, {"kind": "fence", "index": 1}), "new()")
@@ -198,6 +204,29 @@ class ReviewAdmissionContracts(unittest.TestCase):
                 _, rows = D.review_plan(run, review)
             self.assertEqual(len(rows), 12)
             self.assertTrue(all(row["reason"] == "not-run" and row["task_pass"] is None for row in rows))
+
+    def test_accepts_equal_numeric_launcher_and_collector_temperature(self):
+        """Keep all other sampler fields exact when the default is an int."""
+        with tempfile.TemporaryDirectory() as temp:
+            run = Path(temp)
+            state, collected, review, questions, sources = self.fixture(run)
+            sampler = state["request_sampling"]
+            sampler["temperature"] = 0
+            with patch.object(D, "read", side_effect=lambda path: sources[path]), \
+                    patch.object(D, "digest", return_value="a" * 64), \
+                    patch.object(D, "frozen_questions", return_value=questions):
+                _, rows = D.review_plan(run, review)
+                self.assertEqual(len(rows), 12)
+                self.assertIs(type(sampler["temperature"]), int)
+                for invalid in (False, "0", 0.1):
+                    with self.subTest(temperature=invalid):
+                        sampler["temperature"] = invalid
+                        with self.assertRaisesRegex(ValueError, "Recorded temperature differs"):
+                            D.review_plan(run, review)
+                sampler["temperature"] = 0
+                sampler["top_k"] = 20.0
+                with self.assertRaisesRegex(ValueError, "Recorded sampling/cap differs"):
+                    D.review_plan(run, review)
 
     def test_decimal_model_profile_reaches_reviewed_run_plan(self):
         with tempfile.TemporaryDirectory() as temp:

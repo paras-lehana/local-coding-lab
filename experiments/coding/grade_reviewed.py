@@ -23,7 +23,7 @@ PINS = {
     "suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
     "python": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
     "javascript": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
-    "isolation": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9",
+    "isolation": "a018e24f6143348c9e7e0d8f3abd0ef52b51d85643f59dd81a7feb7a2a5f0fe2",
 }
 
 

@@ -133,13 +133,15 @@ or create a complete four-task accuracy score. See the
 
 ## Frozen implementation and offline checks
 
-The public adapter is copied byte-for-byte from the approved campaign adapter;
-its preparation-time docstring is retained for identity. The original frozen
+The public adapter originally came from the approved campaign adapter. Its
+preparation-time docstring is retained for provenance. Its current isolation
+pin tracks the runner with optional Canvas limits and the same coding defaults.
+The original frozen
 Python/JavaScript evaluators likewise remain unchanged, including legacy
 formatting. Hashes and provenance are listed in the
 [fixture directory](../../benchmarks/checks/coding-v1/README.md).
 The adapter SHA256 is
-`396458ceae2354357464342547d266d4ca5afff50517a4d6b6f05098ea29bfc1`.
+`c9b58e86affce4cae5d550c7717866c27c60b6a86085fc872ed96b15f6dab28e`.
 
 ```sh
 python -m unittest discover -s tests -p test_common_coding_reviewed.py

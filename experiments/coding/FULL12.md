@@ -154,19 +154,24 @@ graded or passed: always inspect `overall_twelve_task_score` and row statuses.
 
 ## Provenance and pure contract tests
 
-The public adapter derives from the root-reviewed private v2 source SHA256
+The initial public adapter derived from the root-reviewed private v2 source SHA256
 `f49ad5ef6c51de3325556e81c8293039b1c145eb351d6d11c91a2622848661c9`.
 Its only source change is the repository locator from `parents[3]` to
 `parents[2]`; all grading, isolation, version and classification behavior stays
-identical. The original preparation docstring is retained for provenance. The
-unchanged four-task I/O helper stays pinned at
-`396458ceae2354357464342547d266d4ca5afff50517a4d6b6f05098ea29bfc1`.
+identical at import. The original preparation docstring is retained for
+provenance. The current adapter accepts equal numeric temperatures across the
+launcher and collector, which can serialize the default as `0` and `0.0`.
+Review manifests and on-wire requests still bind their original bytes and types.
+The four-task I/O helper is pinned at
+`c9b58e86affce4cae5d550c7717866c27c60b6a86085fc872ed96b15f6dab28e`.
+Both adapters pin the current isolation runner, whose optional Canvas limits
+preserve the coding graders' existing defaults.
 
 ```sh
 python3 -m unittest discover -s tests -p test_full12_coding_reviewed.py
 ```
 
-These22pure contract tests use synthetic receipts, temporary files and mocks.
+These pure contract tests use synthetic receipts, temporary files and mocks.
 They do not launch a model, namespace, Node, compiler or generated answer.
 Their only adaptation is the public source locator. Passing contract tests do
 not replace actual namespace/compiler controls or source review.

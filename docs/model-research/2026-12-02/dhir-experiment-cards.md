@@ -1,5 +1,22 @@
 # Dhir experiment cards: 2 December 2026
 
+**12 December · full no-repack coding result.** All **12** original answers completed and ran in the confined grader. **0/12** met the complete task contract. Median delivery was **17.0 s**. Five raw replies used no wrapper, and seven needed the original fenced implementation for grading. Available Windows RAM rose from **4.67 to 6.35 GiB** across the final live sample and normal postflight **6.20 s** later. The stock retry passed a fresh **6 GiB** gate after the weight hash and submitted `intervals` with the same request and all 12 matching native token counts. [Isolated grades and passive RAM](../../../reports/2026-12-12-dhir-q4-no-repack-full12-isolated-and-passive-exit.json) · [Stock dispatch](../../../reports/2026-12-12-dhir-stock-full12-native-dispatch-and-gpt-files-queue.json)
+
+| Frozen task | Passed / executed | Source or behavior finding |
+|---|---:|---|
+| Intervals | 26/105 | Incorrect subtraction on overlapping intervals |
+| TTL/LRU | 4/34 | Rejects a callable clock |
+| Dependency order | 49/64 | Does not consistently choose the smallest available task name |
+| Streaming CSV | 0/120 | Indexes the input as a sequence and does not parse fields across chunks |
+| Scheduling | 18/61 | Considers only the immediately preceding job |
+| Inventory | 5/10 | Checks request totals rather than available stock |
+| Two-file invoice | 7/15 | Uses floating-point money conversion and references an undefined `Decimal` |
+| SQL report | 0/20 | Selects fields from the wrong tables |
+| SQL islands | 0/20 | Selects distinct intervals without merging them |
+| Strict TypeScript | 1/26 | Strict compilation failed and most pagination cases failed. |
+| JavaScript pool | 0/1 | Redeclares `index`, so the implementation fails to load. |
+| JavaScript merge | 2/8 | Concatenates replacement arrays and shares nested references with the inputs. |
+
 **12 December · DH08 live comparison.** The installed Dhir 2B Q4 fit the same 4K/f16 CPU allocation in both launch conditions. The default arm allocated **803.25 MiB** of repacked weights and crossed the **3 GiB** host RAM floor before a coding request. At the live snapshot, `--no-repack` reached **1.71 GiB** peak sampled working set and **0.57 GiB** private commit, versus **2.47/1.35 GiB** in the interrupted default arm. Both reserved **448 MiB** KV. The no-repack arm passed a native greeting and sent the first of 12 frozen coding questions. It still needs full collection and isolated grading. Compare the stock arm at a fresh admission before drawing a speed or correctness conclusion. [Exact live and stopped evidence](../../../reports/2026-12-12-dhir-q4-repack-ram-stop-and-full12-no-repack-dispatch.json)
 
 Predeclared before loading. These cards supplement the [research record](dhir.md)

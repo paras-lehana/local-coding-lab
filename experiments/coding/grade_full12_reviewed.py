@@ -29,9 +29,9 @@ PINS = {
     "suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
     "python": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
     "javascript": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
-    "isolation": "f40bb8e86e7fe4006afaeb51615bb07cb64ae8f9e3c2e2438ed5ce4db6913cd9",
+    "isolation": "a018e24f6143348c9e7e0d8f3abd0ef52b51d85643f59dd81a7feb7a2a5f0fe2",
 }
-HELPER_SHA = "396458ceae2354357464342547d266d4ca5afff50517a4d6b6f05098ea29bfc1"
+HELPER_SHA = "c9b58e86affce4cae5d550c7717866c27c60b6a86085fc872ed96b15f6dab28e"
 NODE_SHA = "67ca5783febb8bf85736c79fcdd92c8d6d465a0eb2a082672bcdfa76a506751c"
 MAX_JSON = 4 * 1024**2
 
@@ -298,10 +298,19 @@ def review_plan(run, review):
             and deadline == state.get("deadline_seconds_per_case")
             and (deadline <= 1200 or collected.get("cohort") == "extended-diagnostic")
             and collected.get("max_tokens") == state.get("max_tokens"), "Recorded case budget differs")
+    # The launcher's integer default is parsed as a float by the collector.
+    sampling = state.get("request_sampling")
+    temperature = collected.get("temperature")
+    require(isinstance(sampling, dict)
+            and type(sampling.get("temperature")) in (int, float)
+            and type(temperature) in (int, float)
+            and sampling["temperature"] == temperature,
+            "Recorded temperature differs")
+    expected_sampling = {"temperature": temperature, "top_p": 0.95,
+                         "top_k": 20, "min_p": 0, "seed": collected.get("seed")}
     require(type(collected["max_tokens"]) is int and collected["max_tokens"] > 0
-            and fingerprint(state.get("request_sampling")) == fingerprint({
-                "temperature": collected.get("temperature"), "top_p": 0.95, "top_k": 20,
-                "min_p": 0, "seed": collected.get("seed")}), "Recorded sampling/cap differs")
+            and fingerprint(sampling | {"temperature": temperature})
+            == fingerprint(expected_sampling), "Recorded sampling/cap differs")
     raw_rows = collected.get("tasks", [])
     require(isinstance(raw_rows, list) and tuple(row.get("task") for row in raw_rows) == TASKS[:len(raw_rows)],
             "Collected full12 task order differs")
