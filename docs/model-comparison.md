@@ -1,5 +1,16 @@
 # Current model comparison
 
+**13 December · separate reading supplied paths from discovering them.** The
+same six-path opening prompt led Bonsai 2.5 to request all six files before
+receiving `AGENTS.md`. Qwen4 opened the root, then the two linked instruction
+files, then the three policy sources. Both received seven exact tool returns
+including one repeat. Qwen4 had **9/9 facts and 8/8 citations**. Bonsai had
+**8/9 and 7/8**, with one Devanagari substitution after receiving the correct
+host file. Bonsai finished **66.55 s** sooner because its prefill was **272.53 s**
+shorter, offsetting **206.41 s** more decode. The two model and runtime profiles
+differ. Root-only opening requests are ready to test ordering without the
+path list. [Exact wire comparison](../reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json)
+
 **13 December · distinguish weak compact coding from output cutoffs.** All
 five Qwen3.5-0.8B Q8 Python selections parse and still fail whole-task
 behavior. Bare SQL fails via a missing column on one task and incorrect

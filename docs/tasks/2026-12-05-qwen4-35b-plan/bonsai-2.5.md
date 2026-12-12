@@ -1,5 +1,16 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**13 December · verify the source of the completion-time difference.** The
+archived known-path comparison reconstructs all eight turns across Bonsai and
+Qwen4. Bonsai requested all six named files in its first response, before it
+received the root instructions. It spent **83.49 s prefilling and 681.76 s
+decoding**. Qwen4 spent **356.03 s and 475.35 s**, respectively. The same
+properly delivered host file supplied `U+0906`; Bonsai returned `U+0905` at
+that position and cited the correct supporting file. The original fact and
+citation remain failed. The staged variant removes just the six-path list
+from the opening request. Use fresh tool results for later turns.
+[Wire evidence and hashes](../../../reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json)
+
 **12 December · publisher-supported effort comparison.** The embedded
 template rendered the low value, but Prism says its behavior is close to
 xhigh. Compare medium and xhigh as the supported pair on exact tool and

@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-13",
+  "scope": "Archived same-prompt file-probe-v1 comparison",
+  "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+  "same_opening_payload_except_alias": true,
+  "all_six_paths_were_listed_in_initial_user_message": true,
+  "all_six_file_bodies_absent_from_initial_request": true,
+  "staged_root_only_opening_requests": [
+    {
+      "model": "qwen4",
+      "root_only_request_sha256": "d911493a3eaa96fc8254b70e860fab43f6c335c601a53f5f16e2da97f65a0736",
+      "removed_utf8_bytes": 156
+    },
+    {
+      "model": "bonsai",
+      "root_only_request_sha256": "b1ccae955214defc6a83d85e8c7df9c33a47e9d527e783470f83fb193bd8a236",
+      "removed_utf8_bytes": 156
+    }
+  ],
+  "native_model_requests_sent": 0,
+  "new_grades": 0,
+  "cases": {
+    "qwen4": {
+      "original_report": "reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json",
+      "original_report_sha256": "78cb8532782c4ed669d6fc7eb24d59112c17d0b470729e4c352342d5de4b7e17",
+      "facts": 9,
+      "citations": 8,
+      "cache_path_source": "docs/hosts/studio.md",
+      "cache_path_unicode": [
+        "U+0906",
+        "U+091C"
+      ],
+      "cache_path_exact": true,
+      "wall_seconds": 832.016,
+      "prefill_seconds": 356.027,
+      "decode_seconds": 475.351,
+      "other_wall_seconds": 0.638,
+      "uncached_input_tokens": 1631,
+      "generated_tokens": 1584,
+      "turns": [
+        {
+          "turn": 1,
+          "request_sha256": "c870aaab296bd214998452453b3514a0035bfece1d89b16531ebe8918d66ffab",
+          "stream_sha256": "0fda786c2d6d88c382cf00d48aee6436ae250925a03c07f320101427190aef13",
+          "exact_paths_in_history": [],
+          "paths_requested": [
+            "AGENTS.md"
+          ],
+          "finish": "tool_calls",
+          "uncached_input_tokens": 532,
+          "generated_tokens": 39,
+          "prefill_ms": 130823.552,
+          "decode_ms": 22628.903
+        },
+        {
+          "turn": 2,
+          "request_sha256": "b6a6a7da38b67e7b15b8df8bdd7ad679f6fd773e2f7496128806bd2a65a38d8c",
+          "stream_sha256": "b9ca788a3c4bef1c0429e3d05403d30ca2b254cd4f62165278c44ba7b4177d05",
+          "exact_paths_in_history": [
+            "AGENTS.md"
+          ],
+          "paths_requested": [
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md"
+          ],
+          "finish": "tool_calls",
+          "uncached_input_tokens": 202,
+          "generated_tokens": 100,
+          "prefill_ms": 53682.274,
+          "decode_ms": 43544.17
+        },
+        {
+          "turn": 3,
+          "request_sha256": "21b5bc1316d9ade4ffc4fb3f3c9a2ee7b277d7567e327b48a58dda2c08ef90a2",
+          "stream_sha256": "2b8b7ac5780d855b5051218995169ee70b47b079f4e76423746f3f6ab5e44b9c",
+          "exact_paths_in_history": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "paths_requested": [
+            "docs/policies/runtime.md",
+            "docs/hosts/studio.md",
+            "docs/policies/local-overrides.md"
+          ],
+          "finish": "tool_calls",
+          "uncached_input_tokens": 280,
+          "generated_tokens": 136,
+          "prefill_ms": 59938.877,
+          "decode_ms": 46616.375
+        },
+        {
+          "turn": 4,
+          "request_sha256": "af9861344799a22c9d0f13df97588f4d6048ba5ef017907631e8e281bebbad68",
+          "stream_sha256": "0c17d6859b694b613c552d32a76b3afd1f0d72bae7b59a05a20b207418f94bd9",
+          "exact_paths_in_history": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md",
+            "docs/hosts/studio.md",
+            "docs/policies/local-overrides.md",
+            "docs/policies/runtime.md"
+          ],
+          "paths_requested": [
+            "docs/policies/runtime.md"
+          ],
+          "finish": "tool_calls",
+          "uncached_input_tokens": 479,
+          "generated_tokens": 542,
+          "prefill_ms": 86624.871,
+          "decode_ms": 142521.251
+        },
+        {
+          "turn": 5,
+          "request_sha256": "d47feba9ed689d3c79c5a9ad995b66dcf3552f1f7524c80e381feefb6ec2eb84",
+          "stream_sha256": "2c29e50d2665b73b93e042563f1d918a41e211434e9fd343c39b01cbf8298aec",
+          "exact_paths_in_history": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md",
+            "docs/hosts/studio.md",
+            "docs/policies/local-overrides.md",
+            "docs/policies/runtime.md"
+          ],
+          "paths_requested": [],
+          "finish": "stop",
+          "uncached_input_tokens": 138,
+          "generated_tokens": 767,
+          "prefill_ms": 24957.489,
+          "decode_ms": 220040.411
+        }
+      ]
+    },
+    "bonsai": {
+      "original_report": "reports/2026-12-07-bonsai-2p5-ptq1-gpu30-linked-files.json",
+      "original_report_sha256": "e276a09c2966c8cebd366db183259d16b5a912cc70b0d57c2f4f530ae2048b35",
+      "facts": 8,
+      "citations": 7,
+      "cache_path_source": "docs/hosts/studio.md",
+      "cache_path_unicode": [
+        "U+0905",
+        "U+091C"
+      ],
+      "cache_path_exact": false,
+      "wall_seconds": 765.468,
+      "prefill_seconds": 83.494,
+      "decode_seconds": 681.763,
+      "other_wall_seconds": 0.211,
+      "uncached_input_tokens": 1830,
+      "generated_tokens": 1572,
+      "turns": [
+        {
+          "turn": 1,
+          "request_sha256": "a26fe58d6255862f6a59bcf8dcfb27298a4650fd81c2963b3963016bdf0afb61",
+          "stream_sha256": "dfd58ad89be8daac7a219919e78f4677660de379f77af06f1598ff5bb23cfeeb",
+          "exact_paths_in_history": [],
+          "paths_requested": [
+            "AGENTS.md",
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md",
+            "docs/policies/runtime.md",
+            "docs/hosts/studio.md",
+            "docs/policies/local-overrides.md"
+          ],
+          "finish": "tool_calls",
+          "uncached_input_tokens": 668,
+          "generated_tokens": 196,
+          "prefill_ms": 32987.824,
+          "decode_ms": 82859.962
+        },
+        {
+          "turn": 2,
+          "request_sha256": "ccafe52fd8b583cae4c6f4202d6c11625a6262002522b66b60f46e9f8218cdb7",
+          "stream_sha256": "c5ab11d812b5dec893eb5d0a36d896d63f434bde2572b010b5f0e776fd16dda5",
+          "exact_paths_in_history": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md",
+            "docs/hosts/studio.md",
+            "docs/policies/local-overrides.md",
+            "docs/policies/runtime.md"
+          ],
+          "paths_requested": [
+            "docs/policies/local-overrides.md"
+          ],
+          "finish": "tool_calls",
+          "uncached_input_tokens": 948,
+          "generated_tokens": 545,
+          "prefill_ms": 36910.678,
+          "decode_ms": 193149.208
+        },
+        {
+          "turn": 3,
+          "request_sha256": "6b560ab27ea6f850a0b4c53f0dded8798f599902f3303957af82ba385f9f9dbf",
+          "stream_sha256": "d42f9575b6d8d591adfa2ed1159ba5d1e2a6a1d48b73557aab2a5e147074acd9",
+          "exact_paths_in_history": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md",
+            "docs/hosts/studio.md",
+            "docs/policies/local-overrides.md",
+            "docs/policies/runtime.md"
+          ],
+          "paths_requested": [],
+          "finish": "stop",
+          "uncached_input_tokens": 214,
+          "generated_tokens": 831,
+          "prefill_ms": 13595.098,
+          "decode_ms": 405753.84
+        }
+      ]
+    }
+  }
+}

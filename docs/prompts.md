@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the file-workflow comparison.** Verified the exact
+archived Bonsai and Qwen4 tool calls, delivered bytes, reader order, output
+and timing. Recorded why six successful reads and a faster finish did not
+by themselves establish better instruction following. Prepared two root-only
+opening inputs for native follow-up.
+[Evidence and pending control](../reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json)
+
 **13 December · continue the actual editor checklist while the native queue
 waits on RAM.** Validated all three Lantern workspace roots and added proof
 of ordered root and linked instruction delivery to the recorder. Authored

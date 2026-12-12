@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · compare Bonsai and Qwen4 on the exact known-path task.**
+Reconstructed eight native turns, seven exact file returns per run, and both
+finals. Bonsai requested all six listed paths together and saved time in
+prefill. Qwen4 followed the instruction paths in order and retained the exact
+Devanagari value. Verified the original grades and staged root-only opening
+payloads. [Exact comparison](../reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json)
+
 **13 December · verify actual linked instruction discovery.** Rechecked all
 three frozen Lantern editor workspaces. Extended the wire recorder to require
 exact `.github` and `.claude` tool returns before the first primary policy

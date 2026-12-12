@@ -84,6 +84,15 @@ reports**. **Zero expanded checklists are complete.**
 
 ### What changed in the live queue
 
+**Known-path comparison and root-only follow-up.** Verified all eight
+archived Qwen4 and Bonsai turns under the same opening question and visible
+path list. The exact tool batches show why a correct inventory alone gives
+limited evidence of instruction discovery. Bonsai placed all six reads in
+its opener. Qwen4 waited for the root and both linked instruction returns
+before calling for the policy sources. The root-only openings keep the original
+tool schema, reasoning allowance and sampling. Test each in a fresh slot with
+its own file returns after admission. [Reconstructed turns and prepared inputs](../../../reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json)
+
 **Linked instruction discovery in the editor.** The three prepared Lantern
 workspaces still match their frozen bytes. The recorder now measures whether
 the model gets exact `.github` and `.claude` tool returns before attempting
