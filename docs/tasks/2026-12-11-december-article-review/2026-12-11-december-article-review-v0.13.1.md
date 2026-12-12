@@ -84,6 +84,14 @@ reports**. **Zero expanded checklists are complete.**
 
 ### What changed in the live queue
 
+**Linked instruction discovery in the editor.** The three prepared Lantern
+workspaces still match their frozen bytes. The recorder now measures whether
+the model gets exact `.github` and `.claude` tool returns before attempting
+the primary policy. Authored controls preserved fallback credit while
+withholding route credit for skipped links, late returns or an extra source
+attachment. The native Qwen4, Bonsai and Inkling editor checks remain pending.
+[Controls and workspace proof](../../../reports/2026-12-13-lantern-linked-instruction-order-controls.json)
+
 **Matched Q8 arm restored.** The 512-expert Strata draft cache reproduced
 byte for byte from its retained GGUF. Retiring that exact cache freed the
 space for the Qwen3.5-0.8B Q8 control. Its observer follows Q6 on the same

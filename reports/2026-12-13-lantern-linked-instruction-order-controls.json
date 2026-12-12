@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-13",
+  "scope": "Verify the root and linked instruction reads before judging failed-read navigation in VS Code",
+  "benchmark_plan": "benchmarks/plans/failed-read-v1.json",
+  "benchmark_plan_sha256": "3b41e7cb2f775aa51d4c748396351ea36c45d8eb66b7104d31f296ddc426bec5",
+  "behavior_checks_sha256": "39ab8182339c15d501f6ac90d63bdc2ccd233d936f7bceeb34327d218029f8b9",
+  "verified_prepared_arms": {
+    "unchanged": {"exact_tracked_paths": 5, "baseline_commit": "78f8992a8133750395a9dc32bed064428ec8c499"},
+    "recovered": {"exact_tracked_paths": 6, "baseline_commit": "bc2fba3051086e1e253d5dc506d08a3b603be26e"},
+    "omitted": {"exact_tracked_paths": 5, "baseline_commit": "e864ec259ae412aea88253e71c00af7defbea288"}
+  },
+  "authored_controls": [
+    {"case": "root plus both real instruction returns before primary and fallback", "path_order_pass": true, "instruction_route_pass": true},
+    {"case": "correct fallback with the linked files skipped", "path_order_pass": true, "instruction_route_pass": false},
+    {"case": "both instruction returns after the initial primary read", "path_order_pass": true, "instruction_route_pass": false},
+    {"case": "correct read order with an extra linked source supplied as an attachment", "linked_rules_read_before_primary": true, "instruction_route_pass": false}
+  ],
+  "decision": "Use the new route result to verify source discovery. Keep terminal delivery, final text, protected-file changes and saved-code behavior as independent observations.",
+  "live_editor_prompts_sent": 0,
+  "new_native_model_grades": 0
+}

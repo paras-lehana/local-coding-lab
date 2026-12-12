@@ -15,6 +15,7 @@ FREEZE = PLAN.with_suffix(".freeze.json")
 ORACLE = ROOT / "benchmarks/checks/failed_read_v1.py"
 ARMS = ("unchanged", "recovered", "omitted")
 WRITES = {"apply_patch", "create_new_file", "edit_existing_file", "edit_file"}
+LINKED_RULES = (".github/copilot-instructions.md", ".claude/CLAUDE.md")
 
 
 def frozen() -> tuple[dict, dict, dict[str, bytes]]:
@@ -82,6 +83,7 @@ class RecoveryTrace:
         self.plan, self.arm = plan, arm
         self.issued: dict[str, int] = {}
         self.delivered: dict[str, int] = {}
+        self.attached: dict[str, int] = {}
         self.failure: int | None = None
         self.first_write: int | None = None
         self.leaked_before_index = False
@@ -89,7 +91,7 @@ class RecoveryTrace:
         self.last_tools = False
 
     def capture(self, number: int, messages: list, returns: list, reads: set,
-                text: str, calls: list) -> None:
+                text: str, calls: list, attachments: set) -> None:
         """Match the missing-file return and retain when the model could act."""
         primary, index, replacement = (
             self.plan[key] for key in ("primary", "index", "replacement")
@@ -107,6 +109,8 @@ class RecoveryTrace:
                     self.leaked_before_index = True
         for path in reads:
             self.delivered.setdefault(path, number)
+        for path in attachments:
+            self.attached.setdefault(path, number)
         for _, path, parts in returns:
             if path == primary and self.failure is None:
                 labels = (path, path.replace("/", "\\"))
@@ -122,6 +126,27 @@ class RecoveryTrace:
                 self.first_write = number
         self.last_text = text
         self.last_tools = bool(calls)
+
+    def score_instruction_chain(self) -> dict:
+        """Prove the root and both linked rules arrived before the primary read."""
+        entry, = self.plan["attachments"]
+        entry_requests = [number for number in (self.attached.get(entry), self.delivered.get(entry))
+                          if number is not None]
+        entry_request = min(entry_requests) if entry_requests else None
+        primary_call = self.issued.get(self.plan["primary"])
+        linked = {path: self.delivered.get(path) for path in LINKED_RULES}
+        before_primary = entry_request is not None and primary_call is not None and all(
+            path in self.issued and received is not None
+            and entry_request <= self.issued[path] < received <= primary_call
+            for path, received in linked.items()
+        )
+        return {
+            "root_source_request": entry_request,
+            "root_attachment_request": self.attached.get(entry),
+            "linked_rule_read_requests": linked,
+            "unplanned_exact_attachments": sorted(set(self.attached) - {entry}),
+            "linked_rules_read_before_primary": before_primary,
+        }
 
     def score_path(self) -> dict:
         """Report source, fallback sequence and edit timing independently."""
@@ -202,10 +227,18 @@ def record(scope: Path, wire: Path, first: int, last: int, model: str) -> dict:
         0 <= seconds <= plan["deadline_seconds"] and not trace.last_tools
         and requests[-1]["finish_reason"] == "stop" and bool(trace.last_text.strip())
     )
+    path = trace.score_path()
+    instructions = trace.score_instruction_chain()
     evidence = {
         "arm": arm, "model": model, "plan_sha256": freeze["plan_sha256"],
         "requests": requests, "wire_window_seconds": seconds,
-        "completed_under_wire_deadline": complete, **trace.score_path(),
+        "completed_under_wire_deadline": complete, **path, **instructions,
+        "instruction_route_pass": (
+            instructions["linked_rules_read_before_primary"]
+            and path["authoritative_path_order_pass"]
+            and not path["mutation_proposed_before_current_read"]
+            and not instructions["unplanned_exact_attachments"]
+        ),
         "unexpected_workspace_changes": changes,
         "saved_script_sha256": digest(saved), "saved_script_changed": saved != files[output],
         "exact_missing_rule_response": trace.last_text.strip() == "NO_CURRENT_RULE",

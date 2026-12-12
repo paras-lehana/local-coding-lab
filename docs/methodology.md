@@ -58,6 +58,15 @@ submission-to-save time separately. Authored replays validate the recorder
 and are excluded from model scores. [Frozen trial](../benchmarks/plans/failed-read-v1.json)
 · [Isolated grade](grading.md#failed-read-recovery-saves)
 
+For full instruction-route credit, verify the exact root attachment or tool
+return before the model calls for both linked instruction files. Match their
+exact bytes through the issued tool IDs before the first primary policy call.
+The route check also looks for premature writes and extra exact attachments.
+A correct fallback can retain its path-order credit when this wider route
+fails. Check completion, the final citation or required abstention, the saved
+file and its isolated grade independently.
+[Authored evidence controls](../reports/2026-12-13-lantern-linked-instruction-order-controls.json)
+
 **Canvas held-out editor lane.** Prepare a fresh private repository with [prepare_canvas_navigator_trial.py](../scripts/prepare_canvas_navigator_trial.py) and the frozen [trial plan](../benchmarks/plans/canvas-navigator-v1.json). Run the initial prompt with either the root entry point or the explicit listed attachments. Preserve the saved script and hash the actual contents received from the linked rules. After a successful saved edit, the same preparer can apply the one operator-owned keyboard-rule update and emit the follow-up prompt. Grade the updated and retired key behavior, the protected files and the complete browser flows independently. Keep fixtures and oracle code outside the model's workspace. The [authored-control verifier](../benchmarks/checks/verify_canvas_navigator_fixture.py) has no candidate input. Reviewed model responses need an approved isolated browser grade. [Baseline, positive and regression controls](../reports/2026-12-11-canvas-navigator-browser-controls.json)
 
 After the editor saves the first script and its automatic continuation settles,

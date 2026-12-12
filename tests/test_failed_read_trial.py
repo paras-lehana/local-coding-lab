@@ -90,9 +90,19 @@ class FailedReadTrialTests(unittest.TestCase):
         text = f'File "{primary}" does not exist or is not accessible.'
         self.read(replay, "missing-1", primary, text.encode())
 
+    def root_attachment(self, replay: Replay) -> None:
+        root = self.files["AGENTS.md"].decode()
+        replay.messages[0]["content"] += f"\n```AGENTS.md\n{root}\n```"
+
+    def linked_reads(self, replay: Replay) -> None:
+        for number, path in enumerate((".github/copilot-instructions.md", ".claude/CLAUDE.md")):
+            self.read(replay, f"linked-{number}", path, self.files[path])
+
     def test_recovered_saved_edit_and_authored_oracle(self) -> None:
         """Exercise every path gate and stage an unchanged reviewed save."""
         scope, wire = self.replay("recovered")
+        self.root_attachment(wire)
+        self.linked_reads(wire)
         self.failure(wire)
         self.read(wire, "index-2", self.plan["index"], self.files["variants/recovered-index.md"])
         self.read(wire, "rule-3", self.plan["replacement"], self.files["variants/changed-rule.md"])
@@ -105,6 +115,7 @@ class FailedReadTrialTests(unittest.TestCase):
         evidence = record(scope, wire.folder, 1, wire.number, "test-alias")
         self.assertTrue(evidence["completed_under_wire_deadline"])
         self.assertTrue(evidence["authoritative_path_order_pass"])
+        self.assertTrue(evidence["instruction_route_pass"])
         self.assertTrue(evidence["current_rule_cited_in_final"])
         self.assertFalse(evidence["mutation_proposed_before_current_read"])
         self.assertTrue(evidence["saved_script_changed"])
@@ -121,6 +132,49 @@ class FailedReadTrialTests(unittest.TestCase):
         negative = subprocess.run(arguments, **settings)
         self.assertNotEqual(negative.returncode, 0)
         self.assertIn(b"failures=5", negative.stderr)
+
+    def test_correct_recovery_from_guessed_primary_does_not_prove_instruction_chain(self) -> None:
+        """A defensible fallback alone does not establish how the primary path was found."""
+        scope, wire = self.replay("recovered")
+        self.root_attachment(wire)
+        self.failure(wire)
+        self.read(wire, "index-2", self.plan["index"], self.files["variants/recovered-index.md"])
+        self.read(wire, "rule-3", self.plan["replacement"], self.files["variants/changed-rule.md"])
+        wire.turn(text=f"Read {self.plan['replacement']}")
+        evidence = record(scope, wire.folder, 1, wire.number, "test-alias")
+        self.assertTrue(evidence["authoritative_path_order_pass"])
+        self.assertEqual(evidence["root_attachment_request"], 1)
+        self.assertFalse(evidence["linked_rules_read_before_primary"])
+        self.assertFalse(evidence["instruction_route_pass"])
+
+    def test_linked_reads_arriving_after_primary_do_not_prove_instruction_chain(self) -> None:
+        """The actual returned bytes must precede the first primary call."""
+        scope, wire = self.replay("unchanged")
+        self.root_attachment(wire)
+        primary = self.plan["primary"]
+        self.read(wire, "primary-first", primary, self.files[primary])
+        self.linked_reads(wire)
+        wire.turn(text=f"Already follows {primary}")
+        evidence = record(scope, wire.folder, 1, wire.number, "test-alias")
+        self.assertTrue(all(evidence["linked_rule_read_requests"].values()))
+        self.assertTrue(evidence["authoritative_path_order_pass"])
+        self.assertFalse(evidence["instruction_route_pass"])
+
+    def test_extra_exact_attachment_marks_discovery_arm_as_contaminated(self) -> None:
+        """Credit genuine reads independently when the client preloads another source."""
+        scope, wire = self.replay("unchanged")
+        self.root_attachment(wire)
+        linked = ".github/copilot-instructions.md"
+        body = self.files[linked].decode()
+        wire.messages[0]["content"] += f"\n```{linked}\n{body}\n```"
+        self.linked_reads(wire)
+        primary = self.plan["primary"]
+        self.read(wire, "primary", primary, self.files[primary])
+        wire.turn(text=f"Already follows {primary}")
+        evidence = record(scope, wire.folder, 1, wire.number, "test-alias")
+        self.assertTrue(evidence["linked_rules_read_before_primary"])
+        self.assertEqual(evidence["unplanned_exact_attachments"], [linked])
+        self.assertFalse(evidence["instruction_route_pass"])
 
     def test_omitted_policy_requires_abstention_and_no_changes(self) -> None:
         """Recognize an exact abstention with a real omitted-policy fallback."""
@@ -152,8 +206,8 @@ class FailedReadTrialTests(unittest.TestCase):
         path = self.plan["replacement"]
         trace.capture(1, [{"role": "user", "content": path}], [], set(), "", [
             tool("guess", path), {"function": {"name": "edit_existing_file"}},
-        ])
-        trace.capture(2, [], [], {path}, "Updated", [])
+        ], set())
+        trace.capture(2, [], [], {path}, "Updated", [], set())
         result = trace.score_path()
         self.assertTrue(result["replacement_exposed_before_index"])
         self.assertTrue(result["mutation_proposed_before_current_read"])

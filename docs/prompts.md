@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the actual editor checklist while the native queue
+waits on RAM.** Validated all three Lantern workspace roots and added proof
+of ordered root and linked instruction delivery to the recorder. Authored
+tests now separate a guessed policy path from a verified instruction route.
+[Editor benchmark evidence](../reports/2026-12-13-lantern-linked-instruction-order-controls.json)
+
 **13 December · continue the precision and Flash-Next checklists.** Verified
 byte-exact reconstruction before rotating one derived Strata cache. Restored
 the original Qwen3.5 Q8 weight and queued the matched CPU run behind Q6.

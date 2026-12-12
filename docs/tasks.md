@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · verify actual linked instruction discovery.** Rechecked all
+three frozen Lantern editor workspaces. Extended the wire recorder to require
+exact `.github` and `.claude` tool returns before the first primary policy
+request for instruction-route credit. Authored controls cover skipped links,
+late returns and extra attachments. The live runs remain pending admission.
+[Evidence](../reports/2026-12-13-lantern-linked-instruction-order-controls.json)
+
 **13 December · restore the same-runtime Qwen3.5 Q8 control.** Reconstructed
 all 512 experts of the idle Strata draft cache into an exact checksum and
 retired its reproducible binary. Kept the source and dense draft files. The

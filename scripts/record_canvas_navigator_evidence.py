@@ -154,7 +154,7 @@ def verify_wire(wire, first, last, alias, prompt, expected, *, trace=None):
         finish, text, tools = completed_message(response)
         calls = {tool["id"]: read_file_path(tool["function"]) for tool in tools}
         if trace is not None:
-            trace(num, call["messages"], returns, reads, text, tools)
+            trace(num, call["messages"], returns, reads, text, tools, attachments)
         for identifier, path in calls.items():
             if path is None:
                 continue
