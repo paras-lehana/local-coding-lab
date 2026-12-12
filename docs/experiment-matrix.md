@@ -1,5 +1,7 @@
 # Experiment coverage index
 
+**12 December · adopt Bolt’s batch screen and Sarvam’s coding and Hindi controls.** The canonical matrix contains **1,657 attempts across 1,760 configurations** and preserves all earlier attempt seals. [Current table](../reports/2026-12-12-experiment-tables-bolt-batch-sarvam-v1/index.md) · [Manifest](../reports/2026-12-12-experiment-tables-bolt-batch-sarvam-v1/manifest.json) · [Adoption](../reports/2026-12-12-bolt-batch-sarvam-canonical-adoption.json)
+
 **12 December · adopt eight matched Bolt checkpoint turns.** All **1,642** earlier attempts are preserved. The eight new rows record the 5,687-token replay and both omission controls with their native grades. [Tables](../reports/2026-12-12-experiment-tables-bolt-checkpoints-v1/index.md) · [Manifest](../reports/2026-12-12-experiment-tables-bolt-checkpoints-v1/manifest.json) · [Adoption](../reports/2026-12-12-bolt-checkpoints-canonical-adoption.json)
 
 **12 December · adopt the guided GPT and Bolt context rows.** The ledger now has **1,642 attempts**. The update preserves all earlier attempts and adds five GPT file workflows and four Bolt context replies. [Tables](../reports/2026-12-12-experiment-tables-gpt-bolt-nine-v1/index.md) · [Manifest](../reports/2026-12-12-experiment-tables-gpt-bolt-nine-v1/manifest.json)

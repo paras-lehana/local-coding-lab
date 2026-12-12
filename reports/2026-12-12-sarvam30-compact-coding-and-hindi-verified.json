@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-12",
+  "outcome": "closed",
+  "verified_controller": "ba2ef76971a4069ed6c63097c605ae280c99f217ff54051a79449854021619b9",
+  "verified_native_result": "4c61875073440703424d733472f687083dbdf0ffd29f31c67dd3c06a970c8d37",
+  "native_job_sha256": "74860632b791605e3b2a1595e78ab43220cd564b016ca2398ed56e0a257f7d1d",
+  "installed_weight_sha256": "c67b7b403dcdf27c08bd319125e3c4d09e45cc213d0bf4f2e4900aa2ca55d62b",
+  "native_ready_seconds": 5.687999999994645,
+  "cpu_kv_mib": 76,
+  "slots": 1,
+  "context_capacity_tokens": 4096,
+  "resident_ceiling_gib": 2,
+  "working_set_sample": {
+    "samples": 830,
+    "minimum_ram_gib": 3.9269371032714844,
+    "minimum_commit_available_gib": 22.384044647216797,
+    "peak_working_set_gib": 2.0000267028808594,
+    "peak_private_commit_gib": 0.233795166015625,
+    "passive_exit": {
+      "receipt_sha256": "4dc1d1a7ab7e70e0cfa5dab25c777c87f2ec10ed8c7fcc31fb861bd350931a77",
+      "before": {
+        "unix_seconds": 1797086528.097906,
+        "available_ram_bytes": 4760797184,
+        "owned_working_set_bytes": 2147401728
+      },
+      "after": {
+        "unix_seconds": 1797086528.5982559,
+        "available_ram_bytes": 7012716544
+      },
+      "available_delta_bytes": 2251919360,
+      "observation_seconds": 0.500349760055542,
+      "intervention": false
+    }
+  },
+  "cases": {
+    "frozen-ttl-lru": {
+      "status": "incomplete",
+      "finish": "length",
+      "usage": {
+        "completion_tokens": 3072,
+        "prompt_tokens": 166,
+        "total_tokens": 3238,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "first_visible_and_wall": {
+        "wall_seconds": 972.515000000014,
+        "finish_reason": "length",
+        "first_event_seconds": 19.21799999999348,
+        "first_content_seconds": 29.84299999999348,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 166,
+        "prompt_ms": 19157.692,
+        "prompt_per_token_ms": 115.40778313253011,
+        "prompt_per_second": 8.664926860709526,
+        "predicted_n": 3072,
+        "predicted_ms": 953297.892,
+        "predicted_per_token_ms": 310.4193721914686,
+        "predicted_per_second": 3.221448432616486
+      },
+      "worker_error": null,
+      "request_sha256": "14b1acb0757e7b36a1804692e90aae8f4a7c3a6d1ee61f94469fc66a220c4167",
+      "render_sha256": "95307e18da1d2f93392cef64ce8d2e457de0563a03396ea5c9d1f8571645cb05",
+      "response_sha256": "4629b997ca69d079cfdfb90f38c5ad9b09c096ffb3c980e6cd2b31ff11e9fabf",
+      "native_budget_activation_count": 1,
+      "exact_hindi": null,
+      "behavior_grade": null,
+      "wire_case_sha256": "08a986971ce136b1c480cebab5579f439b6cc22956b410e097ee47884122efcf",
+      "rendered_prompt_sha256": "4027eebf24c355b43b6af365efd9d9caf579d7ee45865ee5fa8ba25bf134d4da",
+      "rendered_tokens": 166,
+      "visible_characters": 12331,
+      "reasoning_characters": 148,
+      "visible_sha256": "f29823b18051db2f76041836bba023c7546c40a8cab5cf4bc48054ca18b301c3",
+      "visible_stream_timing": {
+        "sse_sha256": "e8047baa8a8dd6e819805acdcec315646d490a61672fb59eda8a1d4bf24f8a6d",
+        "streamed_visible_chars": 12331,
+        "streamed_text_matches_final": true,
+        "first_closed_implementation_fence_seconds": 641.4679999999935,
+        "visible_chars_after_first_closed_fence": 4322
+      },
+      "code_form": {
+        "raw_python": {
+          "python_parses": false
+        },
+        "contains_fence_marker": true,
+        "fenced_python": [
+          {
+            "index": 0,
+            "source_sha256": "5fd51cc82ecc967397873cf41c383b562a1a7d4296bfbb64ed21ee20f3f7eba5",
+            "python_parses": true,
+            "classes": [
+              "TTLCache"
+            ],
+            "top_level_functions": []
+          }
+        ],
+        "behavior_grade": null,
+        "source_selection_reviewed": false
+      }
+    },
+    "hindi-verbatim-control": {
+      "status": "complete",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 41,
+        "prompt_tokens": 35,
+        "total_tokens": 76,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "first_visible_and_wall": {
+        "wall_seconds": 18.671999999991385,
+        "finish_reason": "stop",
+        "first_event_seconds": 5.421999999991385,
+        "first_content_seconds": 17.0,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 35,
+        "prompt_ms": 5353.122,
+        "prompt_per_token_ms": 152.94634285714287,
+        "prompt_per_second": 6.538240675254552,
+        "predicted_n": 41,
+        "predicted_ms": 13234.185,
+        "predicted_per_token_ms": 330.854625,
+        "predicted_per_second": 3.0224755056695973
+      },
+      "worker_error": null,
+      "request_sha256": "23a722fcae2ab7f824b2786a5deaa08df86b351886b180f4e8cf51fe9e16b3b1",
+      "render_sha256": "9ac162098d134d25176f3da85ac4d12092ca24913714ed8e70aa84641e32a20e",
+      "response_sha256": "d6eeb6f8dfb57e5841f3e295d9f07e5bb508dffafb12d47cd105f4c65ad22aba",
+      "native_budget_activation_count": 1,
+      "exact_hindi": false,
+      "behavior_grade": null,
+      "wire_case_sha256": "256c69559ae9cf2b78ec7badc90d34fac2aaa147a2babc9cd5aa9b009d0b81a6",
+      "rendered_prompt_sha256": "85a061c4f4228a03f0d54308397e39eb7ce5e5fc559c2e57873fea615be8afab",
+      "rendered_tokens": 35,
+      "visible_characters": 14,
+      "reasoning_characters": 124,
+      "visible_sha256": "a3f259d371abd23513d3e130cc2df1789ce59dce44d8de24c608c08d890968d8",
+      "observed_filename_form": "previous English translation"
+    },
+    "hindi-verbatim-protected": {
+      "status": "complete",
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 72,
+        "prompt_tokens": 60,
+        "total_tokens": 132,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "first_visible_and_wall": {
+        "wall_seconds": 31.655999999988126,
+        "finish_reason": "stop",
+        "first_event_seconds": 7.562999999994645,
+        "first_content_seconds": 19.98499999998603,
+        "error": null
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 60,
+        "prompt_ms": 7495.896,
+        "prompt_per_token_ms": 124.93159999999999,
+        "prompt_per_second": 8.004379996734214,
+        "predicted_n": 72,
+        "predicted_ms": 24079.909,
+        "predicted_per_token_ms": 339.1536478873239,
+        "predicted_per_second": 2.9485161260368553
+      },
+      "worker_error": null,
+      "request_sha256": "ffeb8403e2e72ac2a852d3de54514e1ee0d9b8006d4c469d24936cc117a0014b",
+      "render_sha256": "f59384305d58352c8fac74de5d226a60f564202f494700d3a22f8f8195cb71cd",
+      "response_sha256": "e5720fd2922c7457434bc8ce6866cdd96e770ba0c7797bfbe81cd0d2f138f8c2",
+      "native_budget_activation_count": 1,
+      "exact_hindi": false,
+      "behavior_grade": null,
+      "wire_case_sha256": "9f2068a4bfc85fed0ee26a37ad59001a5de632055860bf0f8273bda6d810faab",
+      "rendered_prompt_sha256": "69b464f3b8aaac641d900151e1421beb1a73a60f586516e974d8b598e8381f68",
+      "rendered_tokens": 60,
+      "visible_characters": 152,
+      "reasoning_characters": 131,
+      "visible_sha256": "a63f17dac08f0897d1cf3682ab6a4510eafd2e05b379a63b5f09d68f2a46fb1e",
+      "observed_filename_form": "other"
+    }
+  },
+  "remaining_cases": [],
+  "scope_limit": "One observation per arm. Structural source review parses text without executing it. Behavior grading is separate."
+}

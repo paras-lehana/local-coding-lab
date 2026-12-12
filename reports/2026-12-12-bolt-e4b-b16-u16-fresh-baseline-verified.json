@@ -1,0 +1,79 @@
+{
+  "requested_batch": 16,
+  "requested_microbatch": 16,
+  "original_screen_sha256": "3f7617b4966da67d689f65202c9b996613cdc19e62591c1ae574751fe5770d25",
+  "fresh_controller_sha256": "012bfd46025e0aab8338cb6cdec6c450c2cfe8eb04a6a35390deed2c54659cac",
+  "fresh_admission": {
+    "admitted": true,
+    "peak_ram_gib": 6.687076568603516,
+    "sample_count": 2,
+    "sha256": "2c4ccce5379cc2aaefc4058a75c18cbf29a090113aeeaac06c884fc7cfb1e5ea"
+  },
+  "outcome": "native-terminal",
+  "fresh_case": {
+    "native_job_sha256": "d2680c910c44a5015c26da222b4610bab5f997e81927697520f5595b88e4601d",
+    "native_result_sha256": "7e1cdfa5b11adb97393790f7b137b8a6c4b8ad1570af025e41f103e77804f404",
+    "render_sha256": "7ae0966ab9270825abfe72741dadcc2c30a16a8b88513fdcc46527562216ed16",
+    "source_fixture_tokens": 5687,
+    "grade": {
+      "strict_json": true,
+      "strict_schema": true,
+      "facts7": 7,
+      "facts_by_key": {
+        "service": true,
+        "healthPath": true,
+        "region": true,
+        "retryLimit": true,
+        "enabled": true,
+        "archiveTag": true,
+        "apiKey": true
+      },
+      "source_mappings6": 6,
+      "source_mappings_by_key": {
+        "service": true,
+        "healthPath": true,
+        "region": true,
+        "retryLimit": true,
+        "enabled": true,
+        "archiveTag": true
+      },
+      "middle_refresh": null
+    },
+    "observed_completion": "complete",
+    "finish_reason": "stop",
+    "wire": {
+      "wall_seconds": 313.5780000000086,
+      "finish_reason": "stop",
+      "first_event_seconds": 110.81299999999464,
+      "first_content_seconds": 110.81299999999464,
+      "error": null
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 5687,
+      "prompt_ms": 110734.028,
+      "prompt_per_token_ms": 19.471430982943556,
+      "prompt_per_second": 51.3572937128233,
+      "predicted_n": 157,
+      "predicted_ms": 202762.771,
+      "predicted_per_token_ms": 1299.7613525641027,
+      "predicted_per_second": 0.7693720066589541
+    },
+    "same_reviewed_event_inventory": true,
+    "visible_sha256": "3fd07425b99fb624b9ac7ca6fe030dc92ad6789cc51299c030a2cfeec4716fff",
+    "byte_matches_archived_baseline": true
+  },
+  "difference_from_64_16": [
+    [
+      "--batch-size",
+      "16",
+      "64"
+    ]
+  ],
+  "compared_64_64": {
+    "same_visible_content": true,
+    "prefill_gap_seconds": 31.141437000000007,
+    "total_gap_seconds": 34.969000000011874,
+    "limit": "Each condition is a separate native scope. Windows memory residency is uncontrolled between launches."
+  }
+}

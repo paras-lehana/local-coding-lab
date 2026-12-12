@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-12",
+  "prior_pair_status": "render-validator-rejected-existing-source-encoding",
+  "generation_requests_in_prior_pair": 0,
+  "prior_controller_sha256": "f858872634cbecfd8af050710be830afebd08237e8e8ee0b315db17cad63bc85",
+  "corrected_preflight_sha256": "86033250a6e97814c004d6e3a3984eb367d30da60d405e7bce54549e6da54df0",
+  "recreated_template_sha256": "a4c9919cbbd4acdd51ccffe22da049264b1b73e59055fa58811a99efbd7c8146",
+  "offline_renderer_sha256": "aa89265b83a55e97a6860cb261566d8b9c19bcf55740669a188bb2a46f0a4385",
+  "runtime_common_sha256": "412d2edcbe5dde351fcd2c29fc364e21f7c27afea8fedf216c0ae34ff4f5df72",
+  "recovered_paths_and_checks": {
+    "original-catalog": {
+      "offline_render_sha256": "d8875786b6d902d2f38c3276b411787a798527ec151adafc90895c99c928e392",
+      "six_exact_source_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "announced_tools": [
+        "lookup_region_name",
+        "read_file",
+        "search_tools"
+      ],
+      "negative_controls_passed": 4,
+      "prior_no_request_job_sha256": "36bc4e6a22263850416c61de9a7e00d04ca0755c986b21f8aec507e89f678a70",
+      "prior_failed_thread_log_sha256": "7d9b27cb00ba38a5c0ee18a9cb7b8166f900c7b9885502d992e8e93e8f0babce"
+    },
+    "disable-tools-after-read": {
+      "offline_render_sha256": "04f7842d86bc85566bcc113231053f2f6c11950651f436b40c3e1eecd38ae9d4",
+      "six_exact_source_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "announced_tools": [],
+      "negative_controls_passed": 4,
+      "prior_no_request_job_sha256": "1bff5aa3fafea1f42dd31a53f06e4458830078640e1fb4ed42f31fcec399509f",
+      "prior_failed_thread_log_sha256": "655b995b0bedfcfb2799d062c8ec40344e8a2fa55de605c31e82029af75e8cbf"
+    }
+  },
+  "identical_frozen_request_source_sha256": "c6aef4a518bd8faf14e36253faa275368769916e177fa367c462a96cf0608c89",
+  "scope": "The actual Harmony envelope decodes to a string containing the original serialized tool message. Decode and compare all six tool envelopes in order before generation. The two requests differ only in their active tool catalog and tool choice.",
+  "quality_results_at_preflight": null,
+  "first_corrected_native_dispatch": {
+    "mode": "original-catalog",
+    "actual_request_sha256": "4bd9bd9bff4180c6d302aa7c8aa0e4708a106e1e7e47fc05b8a26daac5659ee9",
+    "native_render_sha256": "d8875786b6d902d2f38c3276b411787a798527ec151adafc90895c99c928e392",
+    "native_prompt_tokens": 1726,
+    "exact_source_returns": 6,
+    "medium_effort": true,
+    "declared_tools": [
+      "lookup_region_name",
+      "read_file",
+      "search_tools"
+    ],
+    "render_verified_before_generation": true
+  }
+}

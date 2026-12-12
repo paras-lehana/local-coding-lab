@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**12 December · adopt Bolt’s batch screen and Sarvam’s coding and Hindi controls.** The canonical matrix contains **1,657 attempts across 1,760 configurations** and preserves all earlier attempt seals. [Canonical adoption](../reports/2026-12-12-bolt-batch-sarvam-canonical-adoption.json)
+
+**12 December · continue the serial evaluation through the fresh Bolt baseline and the GPT-OSS retry.** Verified byte-identical fresh Bolt output, sealed the three Sarvam and four batch dispositions for the next matrix append, and corrected the pre-generation Harmony byte check after an empty-run closeout. [Corrected verification](../reports/2026-12-12-gpt-oss-harmony-archived-tool-render-fix.json) · [Seven sealed attempts](../reports/2026-12-12-bolt-batch-and-sarvam-seven-rows-verified.json)
+
+**12 December · continue the settings and model checklist.** Completed the guarded Sarvam readiness retry, verified the two matched Unicode prompts, kept the output-limited implementation unscored, and rechecked roster evidence pins. Registered the unchanged GPT-OSS final-turn replay after the fresh Bolt baseline. [Sarvam native evidence](../reports/2026-12-12-sarvam30-compact-coding-and-hindi-verified.json)
+
 **12 December · continue the full settings and model checklist.** Completed both admitted Bolt batch arms, checked every visible answer byte against the archived baseline, and observed resident memory release after the owned process closed. Verified the next editor disposition. Registered unchanged Sarvam and a fresh Bolt baseline in sequence. [Measured batch screen](../reports/2026-12-12-bolt-e4b-batch-screen-verified.json) · [Editor disposition](../reports/2026-12-12-qwen4-after-bolt-batch-screen-deferral-verified.json)
 
 **12 December · recheck the article decisions and continue the queue.** Reread the benchmark approach, campaign logs and supplied claims. Closed the Bolt source/checkpoint comparison and reconciled the latest nine-row adoption. Kept the ranking separated by actual file use, saved edits, coding behavior and occupied context, with further tests ordered in the living plan. [Article decisions](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md) · [Native paired evidence](../reports/2026-12-12-bolt-e4b-5687-checkpoint-pair-complete.json)
