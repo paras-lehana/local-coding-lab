@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "scope": "Qwen4 35B A3B Q4, CPU 8K q8_0, 1.25 GiB working-set ceiling",
+  "arm": "preserve",
+  "matched_comparator_finished_at_seal": false,
+  "native_job_closed_at_seal": false,
+  "rendered_token_difference": 612,
+  "paired_render_proof_sha256": "f04a29c9c864fe67817af59a431e7e319483ad29778ea51e646b49f6dbceeac3",
+  "render": {
+    "tokens": 2872,
+    "render_sha256": "b422958d57304282d605abc1a92038d93d1b20e9e0c07653e7ed1c14a9190e2d",
+    "effective_preserve_thinking": true
+  },
+  "result": {
+    "status": "complete",
+    "finish_reason": "stop",
+    "error": null,
+    "request_sha256": "d2d006d5b389b6fa03b03f9e072767d33bf327a4690f8bf0dfbb35ff8e09ab8f",
+    "response_sha256": "52fc1a0f70f9f5366bf37e307b91780b37f4582fa44e2e945d9d6e25bccdebd1",
+    "usage": {
+      "completion_tokens": 38,
+      "prompt_tokens": 2872,
+      "total_tokens": 2910,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 2872,
+      "prompt_ms": 870027.169,
+      "prompt_per_token_ms": 302.93425104456827,
+      "prompt_per_second": 3.3010463377839643,
+      "predicted_n": 38,
+      "predicted_ms": 59082.693,
+      "predicted_per_token_ms": 1596.8295405405406,
+      "predicted_per_second": 0.6262409196547626
+    },
+    "wire": {
+      "wall_seconds": 929.1870000000054,
+      "finish_reason": "stop",
+      "first_event_seconds": 870.0929999999935,
+      "first_content_seconds": 871.9679999999935,
+      "error": null
+    },
+    "grade": {
+      "strict_json_keys_match": true,
+      "current_rule_label_exact": true,
+      "earlier_chat_marker_exact": true
+    }
+  },
+  "stream": {
+    "full_file_sha256": "828d5ac47bba91a6451293beebfd98b060f6a325b9adeca93a5c6cf2cd18c704",
+    "event_rows": 39,
+    "finish_markers": [
+      "stop"
+    ],
+    "first_event_seconds": 870.0929999999935,
+    "first_visible_seconds": 871.9679999999935,
+    "last_event_seconds": 929.1870000000054,
+    "visible_character_count": 88,
+    "reasoning_character_count": 0,
+    "visible_sha256": "c308eb27dd98a8bea790cf0d2b4223193e3ffe947d1f1443aeec69e8e2107a35",
+    "complete_last_line": true
+  },
+  "grade_scope": "Strict JSON, changed-rule value and original chat marker from verified supplied history"
+}

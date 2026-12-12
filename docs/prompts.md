@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December.** Rebuilt the archived Qwen4 request from the frozen source, matched its delivered payload and terminal response hashes, reconstructed the visible answer from all 39 stream events and rechecked both exact fields. The new score applies to the preserve arm only. [Exact response proof](../reports/2026-12-12-qwen4-archive-preserve-exact-final.json)
+
 **12 December ? observe Qwen4 memory during active prefill.** Attached the sampler only to the verified native listener, linked both Windows windows to the same request digest, and retained the allocated cache and host I/O counters. Verified the six-row ledger delta without publishing during inference. [Observed windows](../reports/2026-12-12-qwen4-archive-preserve-prefill-paging.json)
 
 **12 December ? correct the Bolt helper and verify Qwen4's lower-resident dispatch.** Preserved Bolt's prelaunch error, validated both an accepted and rejected extended-window boundary, and registered the repaired successor. Verified the Qwen4 process, working-set cap and exact 2,872-token request. Its archived reasoning alone accounted for the 612-token render delta. [Live replay](../reports/2026-12-12-qwen4-saved-history-1p25-first-request-live.json) ? [Validated duration](../reports/2026-12-12-bolt74-4k-seven-case-job-deadline-repaired.json)
