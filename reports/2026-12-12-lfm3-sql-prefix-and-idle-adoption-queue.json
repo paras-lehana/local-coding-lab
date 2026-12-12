@@ -1,0 +1,125 @@
+{
+  "schema": "local-coding-lab-lfm3-sql-exact-prefix-and-adoption-queue-v1",
+  "recorded_at": "2026-12-12T14:04:23+05:30",
+  "q4_natural_live": {
+    "request_sha256": "70eec926eac4ad7c633bad955d36e3dd7822d59cda73871922a46b5122f0fd4f",
+    "render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+    "archived_request_sha256": "2ba056af6d6e5bd163afd1172fd2cf4f519705821c02055b00f5b77490d20d04",
+    "rendered_tokens": 120,
+    "resident_cap_gib": 1.0,
+    "host_available_gib_at_snapshot": 5.353595733642578,
+    "host_commit_available_gib_at_snapshot": 22.90536117553711,
+    "whole_prompt_deadline_seconds": 1200,
+    "same_request_except_alias": true,
+    "all_observed_visible_text_matches_archived_prefix": true,
+    "archived_full_stream_sha256": "481affcb708eeeeefbd6cca5335e60429a75333d69748d9a0bd14379d673144c",
+    "native_snapshot": {
+      "sse_records": 1118,
+      "sse_verified_prefix_bytes": 351613,
+      "sse_prefix_sha256": "1b2722ebe730b1bd24d006544932649f3546b740b734c8bdc20a789822524297",
+      "sse_first_seconds": 1.3280000000086147,
+      "sse_last_seconds": 454.43700000000536,
+      "first_visible_seconds": 1.3280000000086147,
+      "first_reasoning_seconds": null,
+      "visible_characters": 4611,
+      "reasoning_characters": 0,
+      "visible_sha256": "e6186123da0f7fa52fa8ba8a26c2671d604bee5d50284a56b2b773902e81a79b",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    },
+    "behavior_grade": null
+  },
+  "idle_queue": {
+    "plan_sha256": "d2c0531105682ba403d4328a07afc7b636e337d7d2c5d7cd83667e4e622d8152",
+    "verified_waiter_registration_sha256": "8aa62bb179c78218177da75fe969f4d279c485370cb3c57f0e6d1eefbd27a615",
+    "frozen_base_attempts": 1553,
+    "first_verified_additions": 8,
+    "additional_verified_rows": [
+      {
+        "id": "lfm3-1.7b-qad-q4-0.cpu8k-f16-ws1-thinking-off-ttl_lru-dec12-precision.r1",
+        "outcome": "output-limited",
+        "integrity_sha256": "b6a7f5abeeeb54ba2e1a25ef1f1e1fc8a00e01936721a606302c0a8e0d90e29d"
+      },
+      {
+        "id": "lfm3-1.7b-qad-q4-0.cpu8k-f16-ws1-thinking-off-multi_file-dec12-precision.r1",
+        "outcome": "output-limited",
+        "integrity_sha256": "a0bbd01ce95f169c4ea28aaf132d91197689be1847a9e6193b7ee4acac05d0de"
+      },
+      {
+        "id": "lfm3-1.7b-qad-q4-0.cpu8k-f16-ws1-thinking-off-sql_islands-dec12-precision.r1",
+        "outcome": "output-limited",
+        "integrity_sha256": "9edf4c421114c13c74bdb86805e425f60913795e4c39662279a153c2d5ec9d6d"
+      },
+      {
+        "id": "lfm3-1.7b-q6-k.cpu8k-f16-ws1-thinking-off-invoice-generic-json-dec12.r1",
+        "outcome": "completed",
+        "integrity_sha256": "9368d8900f6ad9448395d25d7a17be9547dc64f3a4c5a6f94953d1ce870fda5b"
+      },
+      {
+        "id": "lfm3-1.7b-q4-k-m.cpu8k-f16-ws1-thinking-off-sql_islands-dec12-precision.r1",
+        "outcome": "deadline",
+        "integrity_sha256": "86cfdd6c06df15cc1f9b682e96869d51e3ab1b907c350e8e8fe58eba647460c2"
+      },
+      {
+        "id": "lfm3-1.7b-q4-k-m.cpu8k-f16-ws1-thinking-off-invoice-raw-dec12.r1",
+        "outcome": "completed",
+        "integrity_sha256": "61c1efea81c5904a4478b6e280e1d393153c29b98cc67cd0aa313b3578a99c84"
+      },
+      {
+        "id": "lfm3-1.7b-q4-k-m.cpu8k-f16-ws1-thinking-off-invoice-raw-dec12.isolated-r2",
+        "outcome": "completed",
+        "integrity_sha256": "ac139ac44c7c977170aae1d53aac9dd521af225fe7f1abfb183f2fc1369cef2f"
+      },
+      {
+        "id": "lfm3-1.7b-q6-k.cpu8k-f16-ws1-thinking-off-invoice-json-schema-dec12.r1",
+        "outcome": "completed",
+        "integrity_sha256": "24c62fc3fb4c7c3dc8cceaf03f0ecf816acc768c4f9052de29c440719b71f6ed"
+      }
+    ],
+    "conditional_exact_invoice_grade_rows": 2,
+    "publication_at_snapshot": false
+  },
+  "disk": {
+    "free_bytes": 13531262976,
+    "work_admission_bytes": 13555990528,
+    "required_additional_bytes": 24727552,
+    "separate_published_file_witnesses": [
+      {
+        "published_table": "2026-12-12-experiment-tables-bolt74-gpt-oss-qwen4-history-v1",
+        "file": "page-0001.csv",
+        "bytes": 452696,
+        "sha256": "7c85a6d192e451a75d842a90eca6a1d1c75a23c37802029a7b0322753da4848c"
+      },
+      {
+        "published_table": "2026-12-12-experiment-tables-bolt74-native-file-effort-v1",
+        "file": "page-0001.csv",
+        "bytes": 459582,
+        "sha256": "f110552c208b8e0ee99ee934108671bbfad33334ec3e3f6406adb87a1be420e5"
+      },
+      {
+        "published_table": "2026-12-12-experiment-tables-gpt-sarvam-flint-mistral-v1",
+        "file": "page-0001.csv",
+        "bytes": 453204,
+        "sha256": "cbed6321b00307fe576ba50738d60ed955b6b6df5df690ddaeecf2e5960be1fa"
+      },
+      {
+        "published_table": "2026-12-12-experiment-tables-gpt-oss20b-harmony-sql-v1",
+        "file": "page-0001.csv",
+        "bytes": 453204,
+        "sha256": "cbed6321b00307fe576ba50738d60ed955b6b6df5df690ddaeecf2e5960be1fa"
+      },
+      {
+        "published_table": "2026-12-12-experiment-tables-flint-coder-k2-sarvam-mistral-v1",
+        "file": "page-0001.csv",
+        "bytes": 453204,
+        "sha256": "cbed6321b00307fe576ba50738d60ed955b6b6df5df690ddaeecf2e5960be1fa"
+      }
+    ],
+    "identity_verified_against_upstream_revision": "d077e533ef6c0b4783e3fe100c52a3f77375820a",
+    "verification_sha256": "8e1c6353ca5061de50996a1ec500e0f7b162369a5faf8584ba08d8271e5ed685",
+    "exact_preview_files_removed_at_snapshot": 0
+  }
+}

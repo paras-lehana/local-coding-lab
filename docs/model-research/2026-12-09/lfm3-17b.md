@@ -1,5 +1,7 @@
 # LiquidAI LFM3-1.7B
 
+**12 December · natural SQLite replay.** The same 120-token input and 1 GiB profile reproduced the earlier Q4 stream through **4,611 visible characters**. At **454.44 s** the replay was still revising its answer. The lexical grammar comparison follows. The snapshot carries no SQLite behavior score. [Exact prompt, prefix and ledger handoff](../../../reports/2026-12-12-lfm3-sql-prefix-and-idle-adoption-queue.json)
+
 **12 December · matched Q4 invoice isolated grade.** The original two-file JSON scored **9/15** on all frozen checks. All seven rounding-helper cases passed. All four invoice calculations failed because `Decimal` was undefined. Two quantity checks failed with a `NameError` and a `TypeError` instead of `ValueError`. The original, byte-preserved reply retains its valid JSON format result. [Isolated result and exact response pins](../../../reports/2026-12-12-lfm3-q4-invoice-grade-and-native-matrix-preview.json)
 
 **12 December · both invoice format controls closed.** The typed schema gave the same exact API text and Python source as generic JSON. Both stopped normally at **588 generated tokens**, at **350.14 s** and **353.49 s** respectively. Both carry the same missing return and tax defects. The preserved code still needs its isolated behavior grade. One exact source grade can apply to both native attempts because their two file values are byte-identical. [Paired closeout and additive ledger preflight](../../../reports/2026-12-12-lfm3-q6-closed-invoice-format-pair.json)
