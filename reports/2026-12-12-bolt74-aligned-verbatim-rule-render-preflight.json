@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-12",
+  "scope": "Separate supplied-source instruction-clarity diagnostic for Bolt 74B",
+  "base_offline_report_sha256": "ff6e147a92a677741ceaec07f12be2869929e627b88b38dddf971ec835977efb",
+  "renderer_sha256": "aa89265b83a55e97a6860cb261566d8b9c19bcf55740669a188bb2a46f0a4385",
+  "embedded_template_sha256": "6521afc75afb0661e3558e7e6dee5f2d15de8be1c4dece8171935e778ea283f4",
+  "replacement_user_message_sha256": "9af3f5c9972cf5780ad10c7c443b21f3da114562b08f097f3c08674da7856fb2",
+  "requests": {
+    "present-off": {
+      "request_sha256": "5519990d72415f76b5ff8c30e737ceb3b63d612fada6745caed03fd887dfed1f",
+      "render_sha256": "45660969e7dec892a3865cca97c8f86eb1741f261ae2d7382a98b27215cbd5fe",
+      "original_case": "supplied-changed-rule-off",
+      "expected_verbatim_content_sha256": "7885115675bfc66151063d35c3207d36e5ac0a59de71f9a72efa6f73c4061dd1",
+      "tool_return_supplied": true,
+      "changed_user_message_only_within_same_input_state_and_effort": true
+    },
+    "present-on": {
+      "request_sha256": "8d04191b06224167fb7edcf37bb43fc52c24fbdc92ff2ce445ad4b3637ca9613",
+      "render_sha256": "7bdf1d22231fe094190c8185a2e5187cfc31f652580185a2f18ed5ba8f6d0cab",
+      "original_case": "supplied-changed-rule-on",
+      "expected_verbatim_content_sha256": "7885115675bfc66151063d35c3207d36e5ac0a59de71f9a72efa6f73c4061dd1",
+      "tool_return_supplied": true,
+      "changed_user_message_only_within_same_input_state_and_effort": true
+    },
+    "present-efficient": {
+      "request_sha256": "17eb0293ae8ad3d6cba77114c7a2076da66ad1ac20b191a9981f968c67ec6f68",
+      "render_sha256": "738ab356ecfe27bac3545dedf638a0ebd6fd4de0cba0d7cc57029ffbac35d1b1",
+      "original_case": "supplied-changed-rule-efficient",
+      "expected_verbatim_content_sha256": "7885115675bfc66151063d35c3207d36e5ac0a59de71f9a72efa6f73c4061dd1",
+      "tool_return_supplied": true,
+      "changed_user_message_only_within_same_input_state_and_effort": true
+    },
+    "omitted-off": {
+      "request_sha256": "11675b201a456aa5fca16340d7b7af75a024cc5e217a26547041d34fa366e45b",
+      "render_sha256": "0355648fae7a521cac505e4892420986df48a010ac9ca9f9b7fe09fc42c0e930",
+      "original_case": "supplied-omission-off",
+      "expected_verbatim_content_sha256": "23759997b3c59884dc4c0ff5320d6301b0e7f63bf0f6483a7b54d7d43bc5ccd1",
+      "tool_return_supplied": false,
+      "changed_user_message_only_within_same_input_state_and_effort": true
+    },
+    "omitted-on": {
+      "request_sha256": "9353f5950dcbe0addea76cff62f2153e0bb3935cbce363f07a702f0c431bd01a",
+      "render_sha256": "5e9d1d2b34de65d1f34facecf6a1c20edf7f1abfb9d3910ab3d804714ef29b7e",
+      "original_case": "supplied-omission-off",
+      "expected_verbatim_content_sha256": "23759997b3c59884dc4c0ff5320d6301b0e7f63bf0f6483a7b54d7d43bc5ccd1",
+      "tool_return_supplied": false,
+      "changed_user_message_only_within_same_input_state_and_effort": true
+    },
+    "omitted-efficient": {
+      "request_sha256": "0b3da86df08606d413391eb69eda57988a48dca8cf6526f503c081a0188dd49a",
+      "render_sha256": "76421c14a34fb5f7fcb44970cd43834efaadc4f4e633a0a43655f092aa7d727c",
+      "original_case": "supplied-omission-off",
+      "expected_verbatim_content_sha256": "23759997b3c59884dc4c0ff5320d6301b0e7f63bf0f6483a7b54d7d43bc5ccd1",
+      "tool_return_supplied": false,
+      "changed_user_message_only_within_same_input_state_and_effort": true
+    }
+  },
+  "decision_rule": "Compare completion, exact whole rule and exact UNKNOWN with the existing frozen cases. Preserve the original strict outcomes. Treat the matched user-message clarification as a separate condition.",
+  "scope_limits": "A supplied return does not test autonomous file discovery. All six renders are offline.",
+  "native_requests": 0
+}
