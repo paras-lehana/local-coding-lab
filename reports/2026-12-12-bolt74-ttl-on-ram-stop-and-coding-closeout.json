@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-12",
+  "model": "NVIDIA Nemotron 3.5 Bolt 74B-A9B 24GB",
+  "scope": "Closed 4K CPU f16 single-slot native coding cohort, with a 2.5 GiB working-set ceiling.",
+  "closure": {
+    "native_result_sha256": "18df1776c8db22558d816ed02e2d6d1808799a8d3517c28196e5fbf41fd2679a",
+    "native_job_sha256": "edfaa8d5b7319789c7764aa7599fc8a6678259620d3e153c8dd43b884d435fa8",
+    "monitored_event_history_sha256": "80aabce303b73734012c6c10e7a2c5d64015ad3eccc4194341d689c7cb586fae",
+    "owned_job_empty": true,
+    "owned_process_exited": true,
+    "cleanup_errors": [],
+    "guard_stop_reason": "ram_free_gib below 3 or unavailable"
+  },
+  "stop_sample": {
+    "utc": "2026-12-12T05:50:00.779537+00:00",
+    "available_ram_gib": 2.9522666931152344,
+    "available_commit_gib": 22.59396743774414,
+    "free_vram_mib": 6176.0,
+    "working_set_gib": 2.5000152587890625,
+    "memory_trace_sha256": "5a94387d60264a415cf3045fe19c81f8b9c7a1debb6b9f373cf05bd303a5d99c"
+  },
+  "thinking_off": {
+    "case_sha256": "bf79fac1707bde4f55fa654f2a0fa0720e23158cf97b9dde47d4a3f0cd80ffe4",
+    "status": "complete",
+    "wire_seconds": 922.8120000000054,
+    "review": "reports/2026-12-12-bolt74-ttl-off-first-source-review.json",
+    "isolated_behavior_grade": null
+  },
+  "thinking_on": {
+    "case_sha256": "ca470a7fe29424115a0240bc62f855a3bded0cf60bec0b6a5b175908f0bf0824",
+    "request_sha256": "22df71a0314bb045007240273eb3cc49b1550011917cc12cd96b94e0adadd33c",
+    "wire_sha256": "5eb4a9d9a9e4caa42a758334feaa55cde3dd6a63bc45bdb6175790711c7b83c0",
+    "last_stream_seconds": 823.9690000000119,
+    "reasoning_characters": 1177,
+    "visible_characters": 0,
+    "grade": null,
+    "collector_status": "infrastructure_error",
+    "collector_follow_on_error": "worker_exit_1 / connection reset",
+    "experimental_disposition": "ram-floor-stop"
+  },
+  "not_dispatched": [
+    "ttl_lru-efficient",
+    "ts_validation-off",
+    "ts_validation-on",
+    "ts_validation-efficient"
+  ],
+  "passive_after_exit_sample": {
+    "available_bytes": 5991608320,
+    "standby_bytes": 5977137152,
+    "observed_at": "2026-12-12T05:51:28.1343454+00:00",
+    "owned_native_id_alive": false,
+    "available_gib_since_last_live_sample": 2.6278533935546875
+  },
+  "passive_observation_limitation": "Available physical RAM includes standby pages. The whole-system increase after exit has no one-process attribution.",
+  "linked_sample_sha256": "9703b4f180b156bc8a3cf6a22b018a89389357916532c6792f6860da96b984a2",
+  "next_qwen4_admission_receipt_pending_at_seal": true
+}
