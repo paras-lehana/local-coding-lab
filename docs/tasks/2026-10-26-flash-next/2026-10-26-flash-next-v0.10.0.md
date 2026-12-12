@@ -1,5 +1,16 @@
 # Qwen3.8-Flash-Next: refreshed quant and engine investigation
 
+**13 December · draft expert cache rotation.** The lab regenerated the pinned
+Strata Q2_0 draft expert blob in memory, covering all **512 experts**. Its
+complete SHA-256 matched the 707,788,800-byte runtime file. That derived
+`rt/experts.bin` was retired on E:. The exact `mtp-q2_0.gguf`, `rt/dense.bin`
+and `rt/dense.txt` remain available. Before an MTP trial using this older pack,
+run the restore script with the hashes in the receipt and `--output` pointing
+to `rt/experts.bin` in that pack. Budget the full derived file on disk. Omitting
+`--output` checks the reconstruction without allocating the output file.
+[Exact provenance and storage measurement](../../../reports/2026-12-13-strata-mtp-cache-rotation-and-qwen35-q8.json)
+· [Restore script](../../../scripts/restore_strata_mtp_experts.py)
+
 **13 December · verify the 51K empty-final failure and test the frontend retry.**
 The original IQ3_XXS final request supplied **51,534 tokens**, reused **51,481**,
 and ended with `stop` after **293 generated tokens**. The 294 archived SSE

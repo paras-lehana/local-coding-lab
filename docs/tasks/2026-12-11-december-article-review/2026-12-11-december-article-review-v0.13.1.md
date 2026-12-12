@@ -84,6 +84,13 @@ reports**. **Zero expanded checklists are complete.**
 
 ### What changed in the live queue
 
+**Matched Q8 arm restored.** The 512-expert Strata draft cache reproduced
+byte for byte from its retained GGUF. Retiring that exact cache freed the
+space for the Qwen3.5-0.8B Q8 control. Its observer follows Q6 on the same
+CPU build and five initial cases. Restore the verified draft cache before
+running that older Strata MTP profile. The precision and drafting quality
+measurements remain open. [Storage and pair registration](../../../reports/2026-12-13-strata-mtp-cache-rotation-and-qwen35-q8.json)
+
 **Compact coding control during admission.** The exact twelve-task Qwen3.5
 0.8B Q8 archive gives the queued Q6 comparison concrete error categories.
 Five Python selections parse and still fail their behavior tests. Three

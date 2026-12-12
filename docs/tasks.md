@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · restore the same-runtime Qwen3.5 Q8 control.** Reconstructed
+all 512 experts of the idle Strata draft cache into an exact checksum and
+retired its reproducible binary. Kept the source and dense draft files. The
+full Q8 download then fit above the 12.5 GiB reserve. Its matched CPU observer
+is registered behind Q6 with the same first five cases and entry floors.
+[Evidence and restore procedure](../reports/2026-12-13-strata-mtp-cache-rotation-and-qwen35-q8.json)
+
 **13 December · acquire Qwen3.5-0.8B Q6_K and stage its native comparison.**
 Reverified 21 installed stock llama.cpp files, then retired its exact
 re-downloadable ZIP. The release added **223.93 MiB** of free space. The full

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-13",
+  "scope": "Reproduce an idle Flash-Next draft cache, rotate that exact derived file, and restore the matched Qwen3.5-0.8B Q8 control",
+  "draft_cache": {
+    "upstream_source": "https://github.com/Niko1221/Strata/blob/477ac13cbe8e582c20484871ce459d20d82df09d/tools/mtp_rt.py",
+    "restore_script": "scripts/restore_strata_mtp_experts.py",
+    "restore_script_sha256": "28fd3a336e12a3fb4a4cb1f04fe624d70fa68c722dd1f427d370571b1cd92047",
+    "source_gguf": {
+      "filename": "mtp-q2_0.gguf",
+      "bytes": 889017216,
+      "sha256": "a22206a4d74eafbf31063a84610292535fb3b49af9a339963817fd04aed81e4d",
+      "retained": true
+    },
+    "derived_relative_path": "rt/experts.bin",
+    "derived_bytes": 707788800,
+    "derived_sha256": "09398406be61f1f54c93861f449e48b8df0bfccbc9ec9b2b7636775a6ea9244f",
+    "exact_experts_reconstructed_and_hashed": 512,
+    "original_matches_reconstruction": true,
+    "retired": true,
+    "dense_bin_and_manifest_retained": true,
+    "free_before_bytes": 13654417408,
+    "free_after_bytes": 14362275840,
+    "observed_volume_gain_bytes": 707858432,
+    "retirement_receipt_sha256": "097f83555d1ca91f17397d02e56185b52fa93d6e637a6a2457f2ec397f64e5e7",
+    "restore_output_path_controls": ["authored publication", "existing output rejection", "failed digest cleanup"],
+    "measured_native_drafting_throughput": null
+  },
+  "qwen_q8": {
+    "publisher_url": "https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF/resolve/6ab461498e2023f6e3c1baea90a8f0fe38ab64d0/Qwen3.5-0.8B-Q8_0.gguf?download=true",
+    "artifact_bytes": 811843840,
+    "artifact_sha256": "0ad885ffd4bb022fc4f0d33a3308fa108ef8613159d3b3a67e23abca056b7a6c",
+    "full_hash_verified": true,
+    "verified_tensor_count": 320,
+    "disk_reserve_bytes": 13421772800,
+    "disk_free_after_download_bytes": 13549899776,
+    "seconds_through_verification": 79.216
+  },
+  "paired_native_registration": {
+    "observer_plan_sha256": "2d83ebad964e729a2aac067f56514fd2439f1533991bde13116019a2b96025e3",
+    "predecessor": "Qwen3.5-0.8B Q6 CPU qualification",
+    "staged_request_bodies": 18,
+    "initial_cases": ["greeting", "1024-cold", "1024-repeat", "1024-middle-edit", "1024-omitted-history"],
+    "flags_matched_except_model_file_and_alias": true,
+    "slot_count": 1,
+    "context_limit_tokens": 16384,
+    "cpu_kv": "q8_0",
+    "working_set_gib": 2,
+    "available_ram_gib_required": 6,
+    "available_commit_gib_required": 12,
+    "stop_available_ram_gib": 3,
+    "native_requests_sent_by_this_work": 0,
+    "new_grades": 0
+  }
+}

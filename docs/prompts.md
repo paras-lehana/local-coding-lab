@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the precision and Flash-Next checklists.** Verified
+byte-exact reconstruction before rotating one derived Strata cache. Restored
+the original Qwen3.5 Q8 weight and queued the matched CPU run behind Q6.
+The cache proof and test registration add no inference grades.
+[Exact report](../reports/2026-12-13-strata-mtp-cache-rotation-and-qwen35-q8.json)
+
 **13 December · refresh the article decisions and continue the compact
 precision comparison.** Rechecked the article ledger, the publisher cards,
 the live observer identities and the original twelve-task Qwen3.5-0.8B Q8
