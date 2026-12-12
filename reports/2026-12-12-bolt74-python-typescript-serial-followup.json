@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-12",
+  "operator_sha256": "23dc3249dc8c82e03ed02132493100a14ea3771f5241b520ce276f9793ac30af",
+  "profile": {
+    "runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+    "command_sha256": "73c193b81885fafc116feb6e186b1004da992bd7b6c3974908c51e33b123bf69",
+    "working_set_ceiling_gib": 2.5,
+    "allocated_context_tokens": 4096,
+    "owned_job_seconds": 10000,
+    "memory_floors": {
+      "load_min_ram_free_gib": 6.625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    }
+  },
+  "frozen_render_preflight_sha256": "5c64cc24ce058509cd119807eaac894bad1c022789d34e9d18563cf6d765f437",
+  "unchanged_active_cpu_launch": true,
+  "case_order": [
+    "ttl_lru-off",
+    "ttl_lru-on",
+    "ttl_lru-efficient",
+    "ts_validation-off",
+    "ts_validation-on",
+    "ts_validation-efficient"
+  ],
+  "case_deadline_seconds": 1200,
+  "output_tokens": 3072,
+  "predecessor_registration_sha256": "4f2feb313c910f8c8053544b91d5e7b5a969bdebbb8ba99a78f3fe94ef8c6842",
+  "serial_predecessor": "Bolt SQLite grade attempt after the compact Qwen4 Continue scope",
+  "scope": "Six live Python and TypeScript effort cases. Fresh memory checks and exact live render and token checks before generation.",
+  "requests_dispatched_at_registration": 0
+}

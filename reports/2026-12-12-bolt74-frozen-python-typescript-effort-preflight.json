@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-12",
+  "model": "NVIDIA Nemotron 3.5 Bolt 74B",
+  "frozen_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "renderer_sha256": "aa89265b83a55e97a6860cb261566d8b9c19bcf55740669a188bb2a46f0a4385",
+  "embedded_template_sha256": "6521afc75afb0661e3558e7e6dee5f2d15de8be1c4dece8171935e778ea283f4",
+  "baseline_sql_and_file_plan_sha256": "ff6e147a92a677741ceaec07f12be2869929e627b88b38dddf971ec835977efb",
+  "workloads": {
+    "ttl_lru": {
+      "prompt_sha256": "3383e1e24fb23965296b15aaa4bc9f1c4a565f6aa16e92aba92ae56d33110c61",
+      "modes": {
+        "off": {
+          "request_sha256": "088decb2659ef4f2c01eadadd7992b5869da9f1cdd256581f493640e4dc37dbd",
+          "render_sha256": "e31e62dde0e0d6853395aaf8ebae1d9ee6609ab872b849ed9a8e03fc376d8109",
+          "render_utf8_bytes": 822,
+          "template_kwargs": {
+            "enable_thinking": false,
+            "medium_effort": false
+          }
+        },
+        "on": {
+          "request_sha256": "01b945c31a2d05634c582ac089a0535dad9c3012e146241cfb9e2712182606a5",
+          "render_sha256": "0116840a1b4e877189b3f491fbfdc74e3a0dfc6cb311bdbfbb3a8eee28d3e151",
+          "render_utf8_bytes": 815,
+          "template_kwargs": {
+            "enable_thinking": true,
+            "medium_effort": false
+          }
+        },
+        "efficient": {
+          "request_sha256": "b57f143bb8c3ec4d11fe6c9a13b94ff25742ee9eba3bf588f34b23b0e57c10eb",
+          "render_sha256": "f7750296152ce8686aa1e159cc36ef14f0b7f9260045cd43463b5a37936e22d2",
+          "render_utf8_bytes": 846,
+          "template_kwargs": {
+            "enable_thinking": true,
+            "medium_effort": true
+          }
+        }
+      }
+    },
+    "ts_validation": {
+      "prompt_sha256": "1a23a5f679558fa3242562447508dc001d4d4f16f9571f105804987cf2dadc7e",
+      "modes": {
+        "off": {
+          "request_sha256": "0b776c224d0c9de3f7f1308a06cf159ea625b3e8aac6d224176be692244f3f57",
+          "render_sha256": "51290f03b0bc415318a89abb0683d3a4d81abd8644f75d88dd293e827c6c70da",
+          "render_utf8_bytes": 894,
+          "template_kwargs": {
+            "enable_thinking": false,
+            "medium_effort": false
+          }
+        },
+        "on": {
+          "request_sha256": "eb6b2548e78c787868efbd2bc0e7261d8b84b0b4de3a8710b7314d51a4a37cfa",
+          "render_sha256": "c2d74f3af98863c2419ce511cd8b1bb006fc12f7ce76393fc4e64abea1863369",
+          "render_utf8_bytes": 887,
+          "template_kwargs": {
+            "enable_thinking": true,
+            "medium_effort": false
+          }
+        },
+        "efficient": {
+          "request_sha256": "874a4a141b434b98d31e0c115662f69ec2ca293e7b0789c4b677a55537f5f15a",
+          "render_sha256": "fa3e4874a0a240cc039fc924f4e98c4480f595b47559bedc920fde709f8106fc",
+          "render_utf8_bytes": 918,
+          "template_kwargs": {
+            "enable_thinking": true,
+            "medium_effort": true
+          }
+        }
+      }
+    }
+  },
+  "comparison": {
+    "model_profile": "Same 4K CPU f16 text profile as the active Bolt cohort",
+    "context_tokens": 4096,
+    "max_output_tokens": 3072,
+    "deadline_seconds": 1200,
+    "remaining_input_tokens_after_reserved_output_and_margin": 896,
+    "cache_prompt": false,
+    "seed": 73,
+    "temperature": 0
+  },
+  "proof": {
+    "exact_single_frozen_prompt_per_render": true,
+    "off_changes_only_assistant_suffix": true,
+    "efficient_inserts_only_one_user_marker": true,
+    "negative_missing_marker_rejected": true
+  },
+  "next_gate": "Verify final live prompt hashes and real token counts within the context budget before dispatch.",
+  "inference_requests": 0
+}
