@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December.** Registered three Bolt E4B source controls behind the higher-residency coding pair. Verified the two context lengths use identical native arguments at zero checkpoints. The second long arm changes only checkpoint count from zero to four. Each requires native-render agreement and tests cold, repeat, changed and omitted source. [Prepared arms and verified worker](../reports/2026-12-12-bolt-e4b-source-context-serial-registration.json)
+
 **12 December.** Bolt E4B finished the thinking-off TTL/LRU response in **865.80 s**. The unchanged output fails Python syntax at its lone closing fence. The invoice request is now streaming. Measured the shared synthetic source packets at **3,800** and **5,687** tokens with Bolt's vocabulary. Both fit the 8K slot with the defined output allowance. [Terminal answer and next native request](../reports/2026-12-12-bolt-e4b-ttl-normal-stop-source-fail.json) · [Source calibration](../reports/2026-12-12-bolt-e4b-source-turn-vocabulary-preflight.json)
 
 **12 December.** Registered Bolt E4B's exact higher-residency TTL/LRU pair after the SQLite grades and matrix retry. Verified both ends of the cap ladder with offline command checks. The live **2 GiB** baseline and the later pair share the frozen question, **8K** CPU slot and response settings. Both thinking modes in the new pair will use the same admitted ceiling. [Verified waiting worker and launch controls](../reports/2026-12-12-bolt-e4b-higher-residency-ttl-registration.json)

@@ -1,0 +1,96 @@
+{
+  "schema": "local-coding-lab-bolt-e4b-source-replay-registration-v1",
+  "recorded_at": "2026-12-12T15:19:21+05:30",
+  "plan_sha256": "10e175e292f869fe532e47736af108fdc5c7a9e2db6db3bca62ed87ddd35971f",
+  "verified_waiting_sha256": "6da7c64b3a55c659792284bf24f8b771eec549be23eba7368f98dd302ec8c7a0",
+  "owned_worker_live": true,
+  "predecessor_live": true,
+  "planned": {
+    "operator_sha256": "866b3d645a13ac1eb5d1f7674318f9f9f9a0d813fd36e35b0f61f1bd1472b9c9",
+    "source_fixture_sha256": "9ed6ba24511c21b50a91b56431d2c35159091cdc8c3ee15876dcd80866ecc586",
+    "previous_registration_sha256": "76e7a8fe53d510ad7abb7e7bca885b077c7554af8fdce171943601b2416cb43f",
+    "native_collector_sha256": "8441984f6791ebf2b9e01d38d4707dcd6f2cf2e827ca9f76550b53eaa1666353",
+    "frozen_scoring_rubric_sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8",
+    "runtime_profile": "One 8K CPU slot, f16 KV, thinking off, no drafting and no tools",
+    "arms": {
+      "short-cp0": {
+        "source_rung": "short",
+        "checkpoint_count": 0,
+        "minimum_spacing": 1024,
+        "actual_prompt_sizes": {
+          "cold": 3800,
+          "repeat": 3800,
+          "middle-edit": 3800,
+          "omitted-history": 55
+        }
+      },
+      "long-cp0": {
+        "source_rung": "long",
+        "checkpoint_count": 0,
+        "minimum_spacing": 1024,
+        "actual_prompt_sizes": {
+          "cold": 5687,
+          "repeat": 5687,
+          "middle-edit": 5687,
+          "omitted-history": 55
+        }
+      },
+      "long-cp4": {
+        "source_rung": "long",
+        "checkpoint_count": 4,
+        "minimum_spacing": 1024,
+        "actual_prompt_sizes": {
+          "cold": 5687,
+          "repeat": 5687,
+          "middle-edit": 5687,
+          "omitted-history": 55
+        }
+      }
+    },
+    "residency_admissions": [
+      [
+        4.5,
+        8.5
+      ],
+      [
+        3.5,
+        7.5
+      ],
+      [
+        3.0,
+        7.0
+      ],
+      [
+        2.5,
+        6.5
+      ],
+      [
+        2.25,
+        6.25
+      ],
+      [
+        2.0,
+        6.0
+      ],
+      [
+        1.5,
+        5.5
+      ]
+    ],
+    "case_order": [
+      "cold",
+      "repeat",
+      "middle-edit",
+      "omitted-history"
+    ],
+    "token_allowance": 1024,
+    "request_deadline_seconds": 1200
+  },
+  "preflight": {
+    "equal_native_arguments_for_short_and_long_when_checkpointing_off": true,
+    "sole_changed_native_setting_between_the_two_long_arms": "checkpoint count 0 to 4",
+    "budget_within_slot_for_all_archived_inputs": true,
+    "new_inference_at_registration": 0
+  },
+  "scope_limit": "This replays supplied synthetic file text. A separate live IDE run must prove file discovery and a saved edit."
+}
