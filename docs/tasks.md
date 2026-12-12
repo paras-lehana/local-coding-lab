@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December.** Bolt 74B's thinking-on SQLite arm hit the **1,200 s** deadline with **2,018 streamed reasoning characters** and no visible SQL. The native log reached a **498-token** decode counter, then recorded cancellation and slot release. The same process started efficient mode with **129 input tokens**, versus **122** in the thinking-off and thinking-on arms. The timed-out result remains unscored. [Terminal stream and handoff](../reports/2026-12-12-bolt74-sql-thinking-on-deadline-and-efficient-handoff.json)
+
 **12 December.** Bolt's frozen Python TTL/LRU and TypeScript validation cases are registered in all three effort modes behind the reviewed SQLite grade attempt. Verified six actual offline renders and the unchanged CPU launch recipe. Each request allows **3,072 output tokens** and **1,200 s**, with a single **4K** slot. Native token count and renderer hashes are checked before dispatch. [Queued follow-up](../reports/2026-12-12-bolt74-python-typescript-serial-followup.json)
 
 **12 December.** Registered a read-only audit for all seven Bolt cases after the owned Job closes. Verified its render checks and first terminal event stream against the actual request. The thinking-off SQLite answer has a separate isolated grade registration behind the serial Continue scope. The live thinking-on answer remains pending. [Measured resource window and grade registration](../reports/2026-12-12-bolt74-sql-residency-and-grade-queue.json)

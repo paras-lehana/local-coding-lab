@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December.** Checked the exact thinking-on request against the frozen template and reconstructed its 490 complete stream events. Verified the deadline receipt, idle slot and next efficient request without changing the active native process. [Terminal stream and handoff](../reports/2026-12-12-bolt74-sql-thinking-on-deadline-and-efficient-handoff.json)
+
 **12 December.** Froze six Bolt Python and TypeScript inputs using the exact publisher template. Verified the existing launcher arguments and tested the acceptance check against six archived renders, an altered render and an oversized synthetic token vector. The native follow-up waits behind the isolated SQLite grade attempt. [Verified preflight](../reports/2026-12-12-bolt74-frozen-python-typescript-effort-preflight.json)
 
 **12 December.** Verified only the thinking switch changed across the two live Bolt SQL requests, compared the same elapsed telemetry windows, and pinned the unchanged off answer and frozen sandbox inputs. Source-only and isolated execution evidence stay separate. [Measured resource window and grade registration](../reports/2026-12-12-bolt74-sql-residency-and-grade-queue.json)
