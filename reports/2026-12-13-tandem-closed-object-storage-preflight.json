@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-13",
+  "scope": "Lossless NTFS compression control and measured storage recovery on closed Tandem compiler objects",
+  "closed_build": {
+    "closeout_report": "reports/2026-12-12-tandem-windows-fork-linked-and-passive-ram.json",
+    "closeout_report_sha256": "daffed148f812baed698cab0b5793dfea3bf466ab75a878fd057fa6dd4b3886b",
+    "compiled_fork_revision": "4220f7f5322e760306500abdfc9b26d0bab0a046",
+    "owned_build_closed_verified": true,
+    "runtime_files_verified_before_and_after_sample": 9,
+    "runtime_files_pinned_in_closeout": 8,
+    "locally_pinned_common_dll_sha256": "9060827580070e31ce17fa16aa7eed9013d23b96f2f8b0b4b76638c1ed8d551d"
+  },
+  "measured_sample": {
+    "sample_result_sha256": "8f139a8c91719aeb1b91a9d0d56a59b302d459e2bd348f06e6d6eb60c290981b",
+    "probe_program_sha256": "7701645e32e540a4084447cbff122177c35312d0c972709959fc4ee64e8275f4",
+    "closed_objects_sampled": 12,
+    "disposable_slices": 36,
+    "source_bytes_per_slice": 65536,
+    "plain_sample_bytes": 2359296,
+    "compressed_sample_bytes": 679936,
+    "physical_sample_bytes_saved_while_packed": 1679360,
+    "all_samples_decompressed_with_exact_original_bytes": true,
+    "temporary_slice_files_cleaned_up": true,
+    "permanent_compiler_objects_modified": false,
+    "weights_modified": false,
+    "owner_apps_closed": false,
+    "model_requests": 0
+  },
+  "bounded_followup": {
+    "plan_sha256": "c8187ed0cb32fadbd7f2c005bb6f88416129991da7bf97ad719451b5fd45c10b",
+    "controller_sha256": "ac1008d78f6bfa7f02e98c93b983bf4fbf52f8e03bb44871f1d25c3bba6e652e",
+    "waiting_receipt_sha256": "c8f249438a94632c8c50d9af462259c30fbd987e8aa1837f1b58b0273deb730d",
+    "object_files_in_closed_tree": 334,
+    "objects_in_verified_bounded_manifest": 74,
+    "current_selected_allocation_bytes": 218102974,
+    "observer_duration_seconds": 1800,
+    "entry_ram_gib_min_inclusive": 3.1,
+    "entry_ram_gib_max_exclusive": 4.45,
+    "required_adjacent_ram_samples": 2,
+    "observer_samples_at_check": 18,
+    "observer_high_available_ram_bytes_at_check": 2427854848,
+    "live_storage_actions_at_check": 0,
+    "ram_boundary_controls_passed": 4,
+    "outside_build_path_rejected": true
+  },
+  "applied_first_window": {
+    "closeout_sha256": "0fa58c34a94572effa87f5ca986f490c8b6d996526f06e6836c776bc43c3beaf",
+    "rows_sha256": "84e3410676a77d1c819366555c70f636d169165646050cc6c0a4bca84f9bda4d",
+    "closed_objects_compressed_and_hash_verified": 2,
+    "physical_object_bytes_saved": 10265689,
+    "volume_free_before": 13456117760,
+    "volume_free_after": 13466378240,
+    "all_nine_runtime_hashes_match": true,
+    "disposable_control": {
+      "plain_allocated_bytes": 86016,
+      "compressed_allocated_bytes": 12288,
+      "restored_allocated_bytes": 86016,
+      "restored_bytes_match": true
+    },
+    "stop_condition": "Storage admission changed before the next object action",
+    "model_weights_changed": false,
+    "owner_apps_closed": false,
+    "model_requests": 0
+  },
+  "resumption": {
+    "initial_remaining_objects": 72,
+    "controller_sha256": "94b1490577235ff5b09f27fb2d9e5b13d1c315b5501810531b5f5837ae54f31c",
+    "waiting_receipt_sha256": "986e8c36f0f38af8a461c36632471795cd2137babf6f53a52788e605cd85cb86",
+    "closeout_sha256": "7a26f26d5acac2e6b7d6d3e7c028a9c050f8a8c7de84d6b1e643e16b85c481d4",
+    "rows_sha256": "111ce44497eac2c2c8f6f118a1a1eb12bc908e9eeb5d137bd5008f7f8961a530",
+    "first_two_objects_verified_again_before_resuming": true,
+    "same_entry_ram_band_and_two_sequential_samples": true,
+    "wait_limit_seconds": 1800,
+    "additional_objects_compressed_and_hash_verified": 72,
+    "remaining_objects_in_manifest": 0,
+    "additional_allocation_bytes_saved": 136329317,
+    "cumulative_allocation_bytes_saved": 146595006,
+    "observed_resume_volume_delta_bytes": 135311360,
+    "all_nine_runtime_hashes_match": true,
+    "hard_failure": null
+  },
+  "disk_context": {
+    "observed_free_bytes": 13456142336,
+    "standard_reserve_bytes": 13421772800,
+    "example_k2_iq2_exact_restore_bytes": 10640708064,
+    "example_k2_shortfall_before_transfer_scratch_bytes": 10606338528,
+    "post_batch_observed_free_bytes": 13585907712,
+    "post_batch_example_k2_shortfall_before_transfer_scratch_bytes": 10476573152,
+    "sample_results_establish_full_object_savings": false
+  }
+}

@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · test reversible Tandem storage savings.** Twelve closed
+compiler objects supplied 36 disposable NTFS samples. Packed allocation fell
+from **2.25 MiB to 0.65 MiB**, with exact bytes restored. All nine runtime
+binaries still match their pins. Two objects saved **9.79 MiB** before the
+first idle window closed. A later window finished the remaining 72. All
+**74** compressed objects kept their original hashes, saving **139.80 MiB**
+of physical allocation. The post-batch free-space check leaves the K2
+restore short by **9.76 GiB** under the existing reserve. [Storage evidence](../reports/2026-12-13-tandem-closed-object-storage-preflight.json)
+
 **13 December · verify eleven archived Indic copy attempts and two translation replies.** Three raw command-copy replies passed, one missed only the terminal period, and seven failed raw JSON. Two of those seven used fences and copied the same terminal period inside them. The two newly reviewed translations passed strict schema and all six Codex meaning criteria, with human validation still open. Prepared a bracket-delimited follow-up and pinned Qwen3.5-2B and Coder-7B's broader recorded checklist evidence. [Source and scores](../reports/2026-12-13-indic-command-and-translation-archive-review.json)
 
 **13 December · resolve K2's archived file-answer failure mode.** Reconstructed all 803 visible characters. They were six textual read calls with no new actual reads or scored answer. Ten offline native-template controls verify the original prompt hash, `auto`/`none` equality, and the reduction from 9,001 to 4,755 UTF-8 bytes in the six-file inline arm. Byte measures and source delivery stay separate from model quality. The alternate prompts and current-rule controls are prepared pending exact weight restore and native admission. [K2 closeout and render controls](../reports/2026-12-13-k2-archived-tool-echo-and-final-render.json)

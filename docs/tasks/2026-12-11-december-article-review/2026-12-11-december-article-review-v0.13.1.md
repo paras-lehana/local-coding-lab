@@ -7,9 +7,9 @@ Qwen, Prism, Thinking Machines, Strata and Tandem publisher material. The
 [article ledger](../../../articles.md#9-december-2026--eleven-articles-on-local-coding)
 summarizes every piece and records what transfers to Windows. The lab has
 **58 of 58 tracked checkpoint identities with native replies**, **1,707 sealed
-attempts across 1,810 configurations**, and **42 distinct checklist evidence
-pins**. **Zero expanded checklists are complete.** These are separate counts.
-[Coverage](../../../reports/2026-12-13-qwen35-0p8b-worker-pool-source-and-grader-admission.json)
+attempts across 1,810 configurations**, and **69 verified checklist
+reports**. **Zero expanded checklists are complete.**
+[Roster and report pins](../../../catalog/candidate-roster-50.json)
 · [Canonical matrix](../../experiment-matrix.md)
 
 | Metric | Measured lead or useful reference | Limitation |
@@ -83,6 +83,15 @@ pins**. **Zero expanded checklists are complete.** These are separate counts.
    · [Exact local preflight](../../../reports/2026-12-11-flash-loop-adapter-pinned-preflight.json)
 
 ### What changed in the live queue
+
+**Tandem storage.** The linked compiler tree now has a reversible, scoped
+allocation test. The disposable NTFS sample used **2.25 MiB** plain and
+**0.65 MiB** compressed and round-tripped every sampled byte. The first
+idle window saved **9.79 MiB** on two inactive objects. A later window
+finished the other 72 for a measured total of **139.80 MiB** saved. All 74
+object hashes and the closed fork's nine executable and library hashes
+match. Matched GPU generation remains pending.
+[Packing control and exact scope](../../../reports/2026-12-13-tandem-closed-object-storage-preflight.json)
 
 **K2 final delivery.** The exact archived q8 reply is a textual echo of six
 already delivered source calls. The template renders identical prompt bytes
