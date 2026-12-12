@@ -1,5 +1,8 @@
 # Task log — Local Coding Lab
 
+**12 December · reconcile older native status and live editor timings.** Two checklist fields now cite their original verified responses. Native coverage remains 58, with all expanded checklists open. The first tool call spent **281.95 s** reading 1,399 uncached tokens. In the final edit turn, **1,649 of 1,746** prompt tokens were reused. Native timing shows **26.67 s** for the remaining prefill and **686.14 s** generating 914 tokens. Test generation controls on this warm edit and prefill controls on the cold read. [Checklist evidence](../reports/2026-12-12-roster-native-status-reconciliation.json) · [Timing](../reports/2026-12-12-qwen4-original-continue-prefill-versus-decode.json)
+
+
 **12 December · verified Qwen4 Continue save added to the matrix.** The original 8K CPU q8 run used two exact delivered files, saved the Python edit in 19m 03s, and passed 6/6 isolated behavior groups. The changed-rule Continue reply and Copilot save remain open. [Evidence](../reports/2026-12-12-qwen4-continue-original-save-canonical-adoption.json) · [Tables](../reports/2026-12-12-experiment-tables-qwen4-saved-editor-v1/index.md) · [Manifest](../reports/2026-12-12-experiment-tables-qwen4-saved-editor-v1/manifest.json)
 
 

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-12",
+  "scope": "Align two stale checklist fields to already counted native replies",
+  "model_count": 58,
+  "complete_expanded": 0,
+  "fresh_native_requests": 0,
+  "records": [
+    {
+      "roster_id": "M28",
+      "prior_checklist_native_response": "not-tried",
+      "new_checklist_native_response": "Historical Q6_K hybrid 25-layer run completed the bare greeting in 0.266 s on the stream and the four 1K supplied-context variants. No new inference in this reconciliation.",
+      "quant": "Q6_K",
+      "gpu_layers": 25,
+      "greeting_wire_seconds": 0.26600000000325963,
+      "source_path": "reports/2026-12-04-qwen35-2b-q6-gpu25-cpukv16k-qualification.json",
+      "source_sha256": "0473b2dfbe447d37216d9b2fb29e1b51b72f088cf382f3942df155e23028d668",
+      "first_checkpoint_reply_already_counted": true,
+      "full_checklist_complete": false
+    },
+    {
+      "roster_id": "M35",
+      "prior_checklist_native_response": "not-tried",
+      "new_checklist_native_response": "Historical Q4_K_M hybrid 5-layer run completed the bare greeting in 2.781 s on the stream and the four 1K supplied-context variants. No new inference in this reconciliation.",
+      "quant": "Q4_K_M",
+      "gpu_layers": 5,
+      "greeting_wire_seconds": 2.7810000000172295,
+      "source_path": "reports/2026-12-04-qwen25-coder7-q4-gpu5-cpukv16k-qualification.json",
+      "source_sha256": "009dfef320226d1aeed12d5f23130f073e051a8c5b0acdbf96f88ca7f404a016",
+      "first_checkpoint_reply_already_counted": true,
+      "full_checklist_complete": false
+    }
+  ]
+}

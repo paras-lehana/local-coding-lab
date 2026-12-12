@@ -1,5 +1,8 @@
 # December article review and experiment decisions
 
+**12 December · original live edit timing.** The first tool call spent **281.95 s** reading 1,399 uncached tokens. In the final edit turn, **1,649 of 1,746** prompt tokens were reused. Native timing shows **26.67 s** for the remaining prefill and **686.14 s** generating 914 tokens. Test generation controls on this warm edit and prefill controls on the cold read. [Exact timing, input and RAM window](../../../reports/2026-12-12-qwen4-original-continue-prefill-versus-decode.json)
+
+
 ## Current checkpoint
 
 The canonical ledger has **1,668 attempts / 1,771 configurations** and all

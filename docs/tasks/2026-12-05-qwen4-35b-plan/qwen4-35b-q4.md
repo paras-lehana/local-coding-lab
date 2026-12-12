@@ -1,5 +1,8 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**12 December · original live edit timing.** The first tool call spent **281.95 s** reading 1,399 uncached tokens. In the final edit turn, **1,649 of 1,746** prompt tokens were reused. Native timing shows **26.67 s** for the remaining prefill and **686.14 s** generating 914 tokens. Test generation controls on this warm edit and prefill controls on the cold read. [Exact timing, input and RAM window](../../../reports/2026-12-12-qwen4-original-continue-prefill-versus-decode.json)
+
+
 **12 December · latest saved-edit and reread retry deferred.** After the Bolt batch screen closed, 31 fresh admission samples peaked at **6.758 GiB**, about **248 MiB** below the **7 GiB** minimum. The workbench stayed unopened and the operator sent zero requests. The previous graded edit stands. The actual same-chat changed-rule reread and Copilot stay open. [Exact admission disposition](../../../reports/2026-12-12-qwen4-after-bolt-batch-screen-deferral-verified.json)
 
 **12 December · reserve the next owned idle window for the real Continue retry.** The previous editor trial stopped at admission. The new observer follows Bolt's batch comparisons and preserves the existing model, actual edit and changed-rule steps, two fresh samples, and the **7 GiB** minimum. [Verified serial registration](../../../reports/2026-12-12-qwen4-owned-editor-after-bolt-screen-registration.json)
