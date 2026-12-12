@@ -1,0 +1,107 @@
+{
+  "schema": "local-coding-lab-gpt-oss-sql-source-review-v1",
+  "date": "2026-12-12",
+  "case": "sql-islands-medium",
+  "benchmark": "frozen-coding-v1/sql_islands",
+  "reviewed_selection": {
+    "kind": "whole-answer"
+  },
+  "native_closeout_pending_at_review": true,
+  "strict_source_format_pass": true,
+  "isolated_grade": null,
+  "request_sha256": "0061b6dc486454060695b988ca00c23595aff44379a2fb022738808a40f1b9d7",
+  "response_sha256": "d067735c885d9352d6d51687398951e2f7bf7b0bf0755e4101d75455d748c1c1",
+  "case_sha256": "afa3b7de332102387c1852fff0af311903c3f888f26ab4883bbf2f717dd643f3",
+  "stream_sha256": "4f5e595b7cd90aa3e60e0aab4afe2ae42904a5864a94163dceb1987e8307dd6e",
+  "visible_sha256": "b3794546ad1049fb6ad7723190739654ef3fa29eb48c33588e9d8b38449ee962",
+  "selected_query_sha256": "b3794546ad1049fb6ad7723190739654ef3fa29eb48c33588e9d8b38449ee962",
+  "live_stream_prefix_sealed": {
+    "observed_at_utc": "2026-12-12T00:29:39.253125+00:00",
+    "case": "sql-islands-medium",
+    "request_sha256": "0061b6dc486454060695b988ca00c23595aff44379a2fb022738808a40f1b9d7",
+    "stream_prefix_bytes": 263907,
+    "stream_prefix_sha256": "fd9d9adb735f3a1db131549afe6e0f6a13ec14d40aca0bc0586b9fc6cc6c1eb0",
+    "stat_directory_size_bytes": 263907,
+    "prefix_event_count": 809,
+    "last_event_seconds": 807.2660000000033,
+    "reasoning_events": 806,
+    "reasoning_characters": 3400,
+    "visible_events": 2,
+    "visible_characters": 10,
+    "terminal_events": 0
+  },
+  "both_arms_profile": {
+    "working_set_gib": 2.5,
+    "context_tokens": 4096,
+    "actual_uncached_input_tokens": 165,
+    "total_output_cap": 2048,
+    "whole_prompt_seconds": 1200
+  },
+  "case_timing": {
+    "low": {
+      "usage": {
+        "completion_tokens": 407,
+        "prompt_tokens": 165,
+        "total_tokens": 572,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 165,
+        "prompt_ms": 35046.667,
+        "prompt_per_token_ms": 212.40404242424242,
+        "prompt_per_second": 4.7080083250141875,
+        "predicted_n": 407,
+        "predicted_ms": 370736.153,
+        "predicted_per_token_ms": 913.1432339901478,
+        "predicted_per_second": 1.095118446676011
+      },
+      "wire": {
+        "wall_seconds": 405.85899999999674,
+        "finish_reason": "stop",
+        "first_event_seconds": 35.125,
+        "first_content_seconds": 228.34400000001187,
+        "error": null
+      },
+      "reasoning_characters": 900,
+      "visible_characters": 761
+    },
+    "medium": {
+      "usage": {
+        "completion_tokens": 1033,
+        "prompt_tokens": 165,
+        "total_tokens": 1198,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 165,
+        "prompt_ms": 32264.185,
+        "prompt_per_token_ms": 195.54051515151517,
+        "prompt_per_second": 5.114029689576848,
+        "predicted_n": 1033,
+        "predicted_ms": 971837.525,
+        "predicted_per_token_ms": 941.7030281007752,
+        "predicted_per_second": 1.0619058983136094
+      },
+      "wire": {
+        "wall_seconds": 1004.2189999999828,
+        "finish_reason": "stop",
+        "first_event_seconds": 32.375,
+        "first_content_seconds": 806.5939999999828,
+        "error": null
+      },
+      "reasoning_characters": 3400,
+      "visible_characters": 896
+    }
+  },
+  "reviewed_behavior": [
+    "The query filters invalid intervals and uses a running maximum of prior endpoints, so it keeps a nested interval chain together and merges touching boundaries.",
+    "The unchanged complete source is ready for the isolated frozen checks. Source review establishes no executable score."
+  ],
+  "low_reference": "reports/2026-12-12-gpt-oss20b-harmony-low-sql-source-review.json"
+}

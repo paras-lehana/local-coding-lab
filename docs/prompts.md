@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · review the second completed GPT-OSS effort arm.** Verified the prior live prefix against the completed medium stream, matched the terminal reply and request hashes, and reviewed the bare SQL. Registered the isolated grader for those unchanged bytes and confirmed the high-effort dispatch. [Exact medium response evidence](../reports/2026-12-12-gpt-oss20b-harmony-medium-sql-source-review.json)
+
 **12 December · continue with a matched residency control.** Verified the two paging windows against the live GPT-OSS listener and exact low and medium requests. Registered the larger-residency low-effort replay without changing the prompt or native server arguments. [Measured comparison](../reports/2026-12-12-gpt-oss20b-low-medium-matched-paging.json) · [Replay gates](../reports/2026-12-12-gpt-oss20b-ws3-matched-sql-replay-preflight.json)
 
 **12 December · continue through the first GPT-OSS coding reply.** Collected seven read-only paging samples while the exact low-effort SQLite request was active, verified the stopped request and reply hashes, reviewed the unchanged SQL fence and registered its isolated grade after Bolt. The benchmark continues with the other effort settings. [Original-answer review](../reports/2026-12-12-gpt-oss20b-harmony-low-sql-source-review.json) · [Paging measurements](../reports/2026-12-12-gpt-oss20b-low-sql-decode-paging-window.json)

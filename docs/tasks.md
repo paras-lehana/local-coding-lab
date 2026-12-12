@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December · close GPT-OSS medium and dispatch high.** Medium completed in **1,004.22 s**. Its bare SQLite query uses all earlier endpoints instead of the immediately prior one. Reviewed the exact unchanged source and registered it for isolated grading after the cap replay. The same owned 4K process started the high-effort request. [Medium source review and matched timing](../reports/2026-12-12-gpt-oss20b-harmony-medium-sql-source-review.json)
+
 **12 December · match low and medium paging and schedule a larger resident cap.** The active GPT-OSS CPU process used the same **2.5 GiB** limit and **165-token** question in both arms. At matching request ages E: median reads were **65.51 and 76.77 MiB/s**. The exact low-effort request is queued at **3.0 GiB** resident after Bolt and isolated grading. The cohort remains active. [Matched measurements and queue](../reports/2026-12-12-gpt-oss20b-low-medium-matched-paging.json)
 
 **12 December · close and review the first GPT-OSS coding reply.** Low effort finished SQLite in **405.86 s**. The fence fails strict format and the query groups nested intervals with the previous end rather than the maximum earlier end. The exact unchanged SQL is registered for isolated grading after Bolt. Seven live samples captured **65.51 MiB/s** median E: reads. Medium and high remain in the common cohort. [Source review](../reports/2026-12-12-gpt-oss20b-harmony-low-sql-source-review.json) · [Paging window](../reports/2026-12-12-gpt-oss20b-low-sql-decode-paging-window.json)
