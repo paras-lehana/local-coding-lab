@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-13",
+  "scope": "Link two unchanged Flint sampler grades to their canonical native runs",
+  "previous_index_sha256": "84716b666a322a2750a67be1fd596f9c7c52d927bdce88e2381fdc12a47d3686",
+  "index_sha256": "556335c859a08b16fd422b8357f6db5db525ccf79d98b11d9c37e4b0eeb253f4",
+  "preserved_attempts": 1707,
+  "attempts": 1709,
+  "configurations": 1810,
+  "new_model_requests": 0,
+  "replaced_configuration_parts": [
+    "experiment-ledger-dhir-full12-pair-20261212.parts/configurations-0010.json"
+  ],
+  "new_parts": [
+    "catalog/experiment-ledger-flint-sampler-grades-20261213.parts/configurations-0001.json",
+    "catalog/experiment-ledger-flint-sampler-grades-20261213.parts/attempts-0002.json",
+    "catalog/experiment-ledger-flint-sampler-grades-20261213.parts/selection_history-0003.json"
+  ],
+  "rendered_page_number": 5,
+  "unchanged_table_pages_reused": 30,
+  "manifest": "reports/2026-12-13-experiment-tables-flint-sampler-grades-v1/manifest.json",
+  "manifest_sha256": "7066dd486d2ebe412298be585b68dda83017bf97cd721be2ac1e62b47e8a6d2a",
+  "sql_grade": null,
+  "grades": {
+    "ttl_lru": {
+      "native_attempt": "dec2-flint11-unsloth-ud-iq2-xxs.cpu4k-f16-ws3p5-publisher-sampler-ttl_lru.r1",
+      "native_seal": "97ead9899ed81aaf8f742437898a9fad0075b16e2393a61a8b562e6205813e3b",
+      "grade_attempt": "dec2-flint11-unsloth-ud-iq2-xxs.cpu4k-f16-ws3p5-publisher-sampler-ttl_lru.isolated-r2",
+      "grade_seal": "61f19e027e43948883468177c96932e3602ba73a58ec6d9d076c5dc6b1e5be7b",
+      "behavior": {
+        "value": 4,
+        "denominator": 34,
+        "complete": true
+      }
+    },
+    "ts_validation": {
+      "native_attempt": "dec2-flint11-unsloth-ud-iq2-xxs.cpu4k-f16-ws3p5-publisher-sampler-ts_validation.r1",
+      "native_seal": "e83ef3489a7b520cf73b526bed408d963fae4f340ab3e733e96ac7b2e367636a",
+      "grade_attempt": "dec2-flint11-unsloth-ud-iq2-xxs.cpu4k-f16-ws3p5-publisher-sampler-ts_validation.isolated-r2",
+      "grade_seal": "a0d8b9f0bf768f1cf6e4ccd47caacf58e4161176139643c6466e4d9bb1c95f4d",
+      "behavior": {
+        "value": 24,
+        "denominator": 26,
+        "complete": true
+      }
+    }
+  },
+  "start_available_ram_bytes": 2011279360,
+  "end_available_ram_bytes": 1792331776,
+  "exporter_peak_working_set_bytes": 560234496
+}

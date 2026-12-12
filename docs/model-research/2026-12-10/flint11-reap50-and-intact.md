@@ -1,5 +1,15 @@
 # Flint 1.1 intact and expert-pruned comparisons
 
+**13 December · sampler behavior grades attached to the exact native runs.**
+On the matched Python request, the publisher sampler finished about **40 s**
+sooner and passed **4/34**, down from **34/34** with greedy generation.
+TypeScript scored **24/26** in both arms. The sampled answer failed strict
+compilation and mishandled an explicit `undefined`. The greedy answer compiled
+and missed two input cases. The sampled SQLite hit the cap and has no grade.
+For the current 4K coding profile, keep greedy as the reference and test the
+sampling package with more output room and repeat seeds separately.
+[Isolated grades and preserved run identities](../../../reports/2026-12-13-flint-sampler-grades-canonical-adoption.json)
+
 **12 December · run the publisher sampler on matched code requests.** On the same 4K CPU and 3.5 GiB working-set profile, SQLite exhausted **2,048 tokens** in **377.33 s** versus a complete greedy reply in **77.66 s**. Python completed in **116.03 s**, versus **156.41 s**. Its fenced implementation returns the default on live hits. TypeScript took **174.06 s**, versus **88.63 s**. Static review found union member access without narrowing and incorrect handling of an explicit `undefined`. The original greedy grades remain valid, and these new answers still await isolated checks. [Exact settings and response review](../../../reports/2026-12-12-flint11-publisher-sampler-closed.json)
 
 **12 December · two isolated constructor checks.** The unchanged Python answer accepted `True` as capacity and accepted a NaN TTL. The NaN entry remained readable after the test clock advanced **1,000,000 seconds**. This post-review check applies to both byte-identical RAM arms. The original frozen behavior result remains **34/34**. [Isolated constructor diagnostics](../../../reports/2026-12-12-flint11-ttl-constructor-diagnostics.json)

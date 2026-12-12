@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · finish the Flint sampler ledger follow-up.** Reconciled two
+already-isolated grades with their exact native requests. Published Python
+4/34 and TypeScript 24/26 as separate behavior measurements, with the SQL
+cutoff left open. No new model request was needed.
+[Canonical record](../reports/2026-12-13-flint-sampler-grades-canonical-adoption.json)
+
 **13 December · continue the file-workflow checklists.** Verified exact tool
 results in later serialized requests and recorded whether those requests
 received server events or finish markers. Applied the new collector check to

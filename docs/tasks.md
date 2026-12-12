@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**13 December · publish two outstanding Flint 1.1 sampler grades.** Verified
+each isolated grade against the original returned source and attached the
+results to their canonical configurations. Rebuilt one table page. Preserved
+every earlier seal and the unscored SQLite cutoff.
+[Adoption and measured scope](../reports/2026-12-13-flint-sampler-grades-canonical-adoption.json)
+
 **13 December · verify API tool returns after the read.** Added follow-up
 evidence to the standard collector. Reverified seven carried returns in each
 completed Qwen4 and Bonsai archive, and six observed with three terminal in

@@ -6,7 +6,7 @@ Reread the lab's methodology, the eleven supplied pieces, and the current
 Qwen, Prism, Thinking Machines, Strata and Tandem publisher material. The
 [article ledger](../../../articles.md#9-december-2026--eleven-articles-on-local-coding)
 summarizes every piece and records what transfers to Windows. The lab has
-**58 of 58 tracked checkpoint identities with native replies**, **1,707 sealed
+**58 of 58 tracked checkpoint identities with native replies**, **1,709 sealed
 attempts across 1,810 configurations**, and **82 verified checklist
 reports**. **Zero expanded checklists are complete.**
 [Roster and report pins](../../../catalog/candidate-roster-50.json)
@@ -243,12 +243,14 @@ the confined Linux process admits. [Native admission and evaluator receipt](../.
 
 ## Current checkpoint and resume order
 
-The canonical ledger records **1,707 attempts across 1,810 configurations**.
+The canonical ledger records **1,709 attempts across 1,810 configurations**.
 All **58/58** distinct roster checkpoints have returned a native reply.
 **0/58** have completed their expanded checklists. The previous seven-row update added
 four Q6 idle-history controls, two Qwen3 finals and one tool-markup partial.
 The partial has no final-answer grade. Eight later rows record the matched and quoted LFM3 histories.
-The latest 18 cover the awake cache comparison and two Qwen3 Q8 history requests.
+The preceding 18 cover the awake cache comparison and two Qwen3 Q8 history requests.
+Two newer entries attach the existing Flint sampler grades to the original
+native replies. [Exact grade adoption](../../../reports/2026-12-13-flint-sampler-grades-canonical-adoption.json)
 Qwen4's verified Continue save remains
 in the ledger.
 [Ledger snapshot](../../../reports/2026-12-13-awake-and-dedup-canonical-adoption.json) ·

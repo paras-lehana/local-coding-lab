@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**13 December · attach two Flint 1.1 sampler grades.** The matrix now has
+**1,709 attempts across 1,810 configurations**. The existing sampler rows
+show **4/34** behavior checks on Python TTL/LRU and **24/26** on TypeScript.
+The sampled SQLite reply reached the output cap and remains unscored. All
+1,707 earlier attempt seals match. One table page was rebuilt and 30 reused.
+[Adoption receipt](../reports/2026-12-13-flint-sampler-grades-canonical-adoption.json)
+· [Updated tables](../reports/2026-12-13-experiment-tables-flint-sampler-grades-v1/index.md)
+· [Manifest](../reports/2026-12-13-experiment-tables-flint-sampler-grades-v1/manifest.json)
+
 **13 December · add the awake cache and cold tool-history trials.** The matrix contains **1,707 attempts across 1,810 configurations**. It adds 16 LFM3 attempts, including eight exact setups, and two Qwen3 Q8 attempts. The Qwen3 deduplicated arm returned calls with no final grade. [Adoption](../reports/2026-12-13-awake-and-dedup-canonical-adoption.json) · [Tables](../reports/2026-12-13-experiment-tables-awake-and-dedup-v1/index.md) · [Manifest](../reports/2026-12-13-experiment-tables-awake-and-dedup-v1/manifest.json)
 
 **13 December · add eight matched LFM3 idle cases.** The matrix now contains **1,689 attempts across 1,792 configurations**. The matched Q6 arm passed four and the Q4 quoted-history arm passed three. Each literal, terminal status and prefix count has its own row. [Adoption](../reports/2026-12-13-lfm3-matched-idle-canonical-adoption.json) · [Tables](../reports/2026-12-13-experiment-tables-lfm3-matched-idle-v1/index.md) · [Manifest](../reports/2026-12-13-experiment-tables-lfm3-matched-idle-v1/manifest.json)
