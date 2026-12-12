@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**13 December · register the compact precision coding replay.** Verified
+the twelve archived requests and both exact installed profiles. The
+observer waits behind the context checks to run the 24 unchanged prompts.
+Native inference, source review and isolation-grade adoption remain open.
+[Controls and queue receipt](../reports/2026-12-13-qwen35-0p8b-matched-frozen-coding-queue.md)
+
 **13 December · publish two outstanding Flint 1.1 sampler grades.** Verified
 each isolated grade against the original returned source and attached the
 results to their canonical configurations. Rebuilt one table page. Preserved

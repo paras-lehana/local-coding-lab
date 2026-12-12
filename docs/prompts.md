@@ -1,5 +1,14 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the expanded comparison while RAM is tight.** The
+owner wants the plan carried through autonomously and safe memory cleanup
+where it helps. Only lab observers and tray helpers were eligible for
+inspection. Reclaiming the observers would lose the queue and recover too
+little for admission. Verified 24 frozen Qwen3.5-0.8B coding requests and
+registered the one-Job sequence behind their context controls. Apps stayed
+open. The current ranking stands pending new replies and isolated grades.
+[Matched comparison receipt](../reports/2026-12-13-qwen35-0p8b-matched-frozen-coding-queue.md)
+
 **13 December · finish the Flint sampler ledger follow-up.** Reconciled two
 already-isolated grades with their exact native requests. Published Python
 4/34 and TypeScript 24/26 as separate behavior measurements, with the SQL
