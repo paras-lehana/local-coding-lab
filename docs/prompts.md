@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · memory comparison and next model.** Measured the active and archived LFM3 Q4 SQLite runs between about 1,000 and 1,400 generated tokens. The Qwen4 table qualification now has a verified observer behind the merged ledger publisher, with the exact compiled runtime and previous thresholds. [RAM samples](../reports/2026-12-12-lfm3-q4-sql-matched-paging-window.json) · [Next native registration](../reports/2026-12-12-qwen4-table-admission-after-merged-ledger.json)
+
 **12 December · verified replay and publication handoff.** The Q4 natural SQLite replay is reproducing the archived stream on the same prompt. Validated eight more ledger attempts, checked exact published copies for later space recovery and verified the replacement publisher waiting behind the shared invoice grader. [Replay and publication receipt](../reports/2026-12-12-lfm3-sql-prefix-and-idle-adoption-queue.json)
 
 **12 December · isolated Q4 invoice grade and matrix preview.** Verified **9/15** behavior checks on the exact Q4 JSON. The table preview verified all eight additions and the previous attempt records. SQLite advanced to a shared 1 GiB profile. [Grade and preview evidence](../reports/2026-12-12-lfm3-q4-invoice-grade-and-native-matrix-preview.json)

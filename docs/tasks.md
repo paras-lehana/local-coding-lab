@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December.** Registered Qwen4's compiled table check directly after the merged ledger publisher. Source and argument checks preserve all three native controls and all existing admission settings. The active Q4 SQLite replay and its archived mate both decoded about **2.3 tok/s** in matched token windows at **1 GiB** resident. [Verified Qwen4 registration](../reports/2026-12-12-qwen4-table-admission-after-merged-ledger.json) · [Matched paging evidence](../reports/2026-12-12-lfm3-q4-sql-matched-paging-window.json)
+
 **12 December.** The 1 GiB Q4 SQLite replay matched the earlier output prefix through **4,611 visible characters** at **454.44 s**. Verified eight additional ledger rows and registered their merged publication behind the live SQLite runs and shared invoice grade. Storage admission was **23.58 MiB** short. Checked one separate byte-identical page from each of five already published tables as potential storage recovery. No preview pages were removed in this step. [Live replay and idle publication plan](../reports/2026-12-12-lfm3-sql-prefix-and-idle-adoption-queue.json)
 
 **12 December.** The unchanged LFM3 Q4 invoice reply scored **9/15** in isolation. All four invoice calculations raised the missing `Decimal` error. The matrix preview verified **1,561 attempts across 1,696 configurations** and preserved all **1,553** published attempt records. The six SQLite controls selected one **1 GiB** profile. [Grade, preview and admission](../reports/2026-12-12-lfm3-q4-invoice-grade-and-native-matrix-preview.json)

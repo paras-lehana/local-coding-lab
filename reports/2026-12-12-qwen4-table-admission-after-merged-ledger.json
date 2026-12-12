@@ -1,0 +1,55 @@
+{
+  "schema": "local-coding-lab-qwen4-retry-after-merged-ledger-v1",
+  "recorded_at": "2026-12-12T14:08:19+05:30",
+  "previous_capacity_result_sha256": "689a3ddbe9d3f4f7b652b2d9a7d731a9cdfbe77a65186d52b53d3ffffed0eb60",
+  "previous_max_available_gib": 6.696720123291016,
+  "same_profile_as_earlier_sha256": "726741621ae378ff25ec3ab308caf862ef53a573b652e10c47c6e2943bdaa083",
+  "retry_plan_sha256": "21a4d04fdad14caceea762fed6159f2d6f24f8119a2785e4d5f4667d064d2868",
+  "verified_waiter_sha256": "038f1784120c92a5e25cc263e7771443645daaea9addf333eb01651733edc6bc",
+  "verified_publisher_registration_sha256": "8aa62bb179c78218177da75fe969f4d279c485370cb3c57f0e6d1eefbd27a615",
+  "loader_sha256": "026369598b542db67eb42969f8b80674e66b9496bb8810ec1127c8d2984a7c9f",
+  "runtime_files_verified": 10,
+  "profiles": [
+    {
+      "resident_cap_gib": 4.0,
+      "load_ram_gib": 10.0
+    },
+    {
+      "resident_cap_gib": 3.5,
+      "load_ram_gib": 9.5
+    },
+    {
+      "resident_cap_gib": 3.0,
+      "load_ram_gib": 9.0
+    },
+    {
+      "resident_cap_gib": 2.0,
+      "load_ram_gib": 8.0
+    },
+    {
+      "resident_cap_gib": 1.25,
+      "load_ram_gib": 7.25
+    },
+    {
+      "resident_cap_gib": 1.0,
+      "load_ram_gib": 7.0
+    }
+  ],
+  "admission_and_stop": {
+    "load_min_ram_free_gib": 7.0,
+    "load_min_commit_available_gib": 12.0,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3.0,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "exact_modes": [
+    "ordinary",
+    "self-table",
+    "missing-table"
+  ],
+  "weights_loaded_at_registration": false,
+  "ordinary_override_and_missing_table_need_live_results": true,
+  "separate_publisher_trunk_qualification_still_needed": true
+}

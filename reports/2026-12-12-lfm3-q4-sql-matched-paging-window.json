@@ -1,0 +1,69 @@
+{
+  "schema": "local-coding-lab-lfm3-q4-sql-matched-decode-window-v1",
+  "recorded_at": "2026-12-12T14:08:01+05:30",
+  "profile": {
+    "model": "LFM3-1.7B Q4_K_M",
+    "resident_cap_gib": 1,
+    "kv": "CPU f16",
+    "slot_tokens": 8192,
+    "thinking": false
+  },
+  "serialized_prompt_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+  "same_payload_except_alias": true,
+  "visible_current_prefix_matches_archive": {
+    "characters": 6603,
+    "event_observation": {
+      "sse_records": 1628,
+      "sse_verified_prefix_bytes": 511648,
+      "sse_prefix_sha256": "3925c2096b2c81139a714613d04fa2f71a16d369e92f9b22c0d05b20c95d68a3",
+      "sse_first_seconds": 1.3280000000086147,
+      "sse_last_seconds": 672.5469999999914,
+      "first_visible_seconds": 1.3280000000086147,
+      "first_reasoning_seconds": null,
+      "visible_characters": 6603,
+      "reasoning_characters": 0,
+      "visible_sha256": "3c82cc29e0d93633539529b4ad98e015101172eb0e303584f32d5ace4c5134b7",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    }
+  },
+  "earlier_request_window": {
+    "progress_endpoints": {
+      "first_token_count": 1005,
+      "last_token_count": 1402,
+      "interval_seconds": 173.74265100000002,
+      "approx_decode_tok_s": 2.2849887331349628
+    },
+    "wall_clock_samples": 139,
+    "faults_per_second": 454375.4662630104,
+    "available_ram_median_gib": 5.202796936035156,
+    "working_set_median_mib": 1024.01171875,
+    "process_private_commit_median_mib": 259.30859375,
+    "native_log_snapshot_sha256": "6169d3f579d23c259fa36c8c393a0f5ba901cf8771a776aa3ddb5a7474170d70",
+    "native_log_snapshot_bytes": 103962,
+    "memory_snapshot_sha256": "d3607684d02a9d113f1b341f013c1f3db7882317ae743f5c34fbcd81c582f46d",
+    "memory_snapshot_bytes": 1067546
+  },
+  "live_exact_replay_window": {
+    "progress_endpoints": {
+      "first_token_count": 1004,
+      "last_token_count": 1400,
+      "interval_seconds": 167.7340359999999,
+      "approx_decode_tok_s": 2.360880411892076
+    },
+    "wall_clock_samples": 135,
+    "faults_per_second": 470606.51819918386,
+    "available_ram_median_gib": 5.384426116943359,
+    "working_set_median_mib": 1024.0078125,
+    "process_private_commit_median_mib": 258.078125,
+    "native_log_snapshot_sha256": "992568ee236a8e81af46d490c4ed8134bf5de40ae19d77c1446db27927671b2f",
+    "native_log_snapshot_bytes": 38853,
+    "memory_snapshot_sha256": "3ae53b10a3dd7a7d8b35c8aeb36028d664bbfcadafca3ddfa61e528a94df43c6",
+    "memory_snapshot_bytes": 282460
+  },
+  "comparison_limit": "Counters include soft and hard process page faults. No file-level or disk-throughput measurement was taken for this window. Cache state and normal desktop activity were uncontrolled. Telemetry is aligned to the process creation timestamp with a two-second inset.",
+  "native_terminal_or_behavior_at_snapshot": null
+}
