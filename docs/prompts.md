@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · isolated Q4 invoice grade and matrix preview.** Verified **9/15** behavior checks on the exact Q4 JSON. The table preview verified all eight additions and the previous attempt records. SQLite advanced to a shared 1 GiB profile. [Grade and preview evidence](../reports/2026-12-12-lfm3-q4-invoice-grade-and-native-matrix-preview.json)
+
 **12 December · continue the serial queue.** Verified Qwen4's 21-sample RAM deferral and the matrix worker's idle check. Scheduled the common unchanged LFM3 invoice answer for one isolated grade after the SQLite control runs. [Admission and grade registration](../reports/2026-12-12-qwen4-table-capacity-and-lfm3-graded-queue.json)
 
 **12 December · finish the profile comparison and advance.** Verified byte-identical API content and source bytes for both LFM3 Q6 invoice formatting controls. Preserved their independent timings and the open isolated grade. Validated four additive ledger seals. The owned backend exited and the next Qwen4 lookup-table observer began admission. [Paired native evidence](../reports/2026-12-12-lfm3-q6-closed-invoice-format-pair.json)

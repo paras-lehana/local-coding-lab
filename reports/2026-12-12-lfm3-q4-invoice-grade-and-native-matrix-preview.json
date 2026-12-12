@@ -1,0 +1,126 @@
+{
+  "schema": "local-coding-lab-lfm3-q4-invoice-grade-and-matrix-preview-v1",
+  "recorded_at": "2026-12-12T13:56:29+05:30",
+  "q4_invoice": {
+    "grade_sha256": "c68d619c044cf0e04b45f32aa6cc5429bc1e09d28e448d0aa8855d4ac2955e52",
+    "terminal_sha256": "96992eeb3caf00ea2838d06920b28e7b75455aaeb081a557282a5ead924ddcf4",
+    "exact_evidence": {
+      "permit_sha256": "10d2195b7acaf8a84481c7b710495fcb5bf946328196e56fcd640c45cebd068a",
+      "observation": {
+        "review_sha256": "27312c8a7e43750a8c4f7ab00e46147e873e1840168c8a35abaed62f4bd0bc5b",
+        "raw_response_sha256": "9b3b43524928f5e684e95dfe1e2b188ca5177e448784588105fa0be3a662bb37",
+        "unchanged_source_sha256": {
+          "money.py": "687391a5fed15b4ea188848d2c77ce9032a0d89f427b54bc90a52951168858cf",
+          "invoice.py": "f40ca755e3d48df661e283513bd387dd65876965d08d63aef047c4a030e3c737"
+        }
+      },
+      "result": {
+        "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+        "outcome_sha256": "16fb857e3f716f94724eb4f8fccec4412697cf0ed5d64082be0ba8c36e845b6d",
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 9,
+        "checks_run": 15,
+        "all_frozen_checks_reached": true
+      },
+      "untouched_raw_answer_format_pass": true,
+      "extracted_source_diagnostic": false
+    },
+    "failed": [
+      {
+        "label": "invoice 0",
+        "passed": false,
+        "error": "NameError: name 'Decimal' is not defined"
+      },
+      {
+        "label": "invoice 1",
+        "passed": false,
+        "error": "NameError: name 'Decimal' is not defined"
+      },
+      {
+        "label": "invoice 2",
+        "passed": false,
+        "error": "NameError: name 'Decimal' is not defined"
+      },
+      {
+        "label": "invoice 3",
+        "passed": false,
+        "error": "NameError: name 'Decimal' is not defined"
+      },
+      {
+        "label": "invalid quantity 1.5",
+        "passed": false,
+        "error": "NameError: name 'Decimal' is not defined"
+      },
+      {
+        "label": "invalid quantity '2'",
+        "passed": false,
+        "error": "TypeError: '<' not supported between instances of 'str' and 'int'"
+      }
+    ]
+  },
+  "eight_row_preview": {
+    "result_sha256": "9eb943b6ce07717691f309c80be3b27a0c4d04ac93f8e7423e9b8d1110eef9f7",
+    "outcome": "preview-verified",
+    "prior_attempts_preserved": 1553,
+    "attempts": 1561,
+    "configuration_rows": 1696,
+    "columns": 362,
+    "pages": 23,
+    "rows": [
+      {
+        "id": "nemotron-bolt-74b-24gb.cpu4k-ws2p5-ttl-lru-thinking-off-dec12.isolated-r2",
+        "outcome": "completed",
+        "integrity_sha256": "d576ac3348d176f7c1d9eabaa20b9f1cc8a9adb18a7af1126a8c2f4e71f8f1a8"
+      },
+      {
+        "id": "nemotron-bolt-74b-24gb.cpu8k-f16-ws2p5-parallel-file-cue-ram-stop-dec12.r1",
+        "outcome": "resource-stopped",
+        "integrity_sha256": "8e9ee004ff0f3cea2ec64b68f33b4186c85c97d46ec823fc531c6996a96eccad"
+      },
+      {
+        "id": "lfm3-1.7b-q6-k.cpu8k-f16-ws1-thinking-off-ttl_lru-dec12-precision.r1",
+        "outcome": "deadline",
+        "integrity_sha256": "a41e1dcc8d9f4944b1272ab53dcd9b88c00024dde84382a1576094d30b0838f6"
+      },
+      {
+        "id": "lfm3-1.7b-q6-k.cpu8k-f16-ws1-thinking-off-multi_file-dec12-precision.r1",
+        "outcome": "completed",
+        "integrity_sha256": "876b0b3177bff54913bde6e4056ed9bece664616738b142d2d73185867602de3"
+      },
+      {
+        "id": "lfm3-1.7b-q6-k.cpu8k-f16-ws1-thinking-off-sql_islands-dec12-precision.r1",
+        "outcome": "deadline",
+        "integrity_sha256": "76da43fd8f2e070b83dcfd3a343351e0207da76b4333c977a1d5880990252d8e"
+      },
+      {
+        "id": "lfm3-1.7b-q6-k.cpu8k-f16-ws2-thinking-off-ttl_lru-dec12-precision.r1",
+        "outcome": "output-limited",
+        "integrity_sha256": "9fe566fb08d5abd6341619ed6138ac43e63cf50076b4ae902f15dc9d2a5f3d6f"
+      },
+      {
+        "id": "lfm3-1.7b-q4-k-m.cpu8k-f16-ws1-thinking-off-ttl_lru-dec12-precision.r1",
+        "outcome": "deadline",
+        "integrity_sha256": "f3475ecf1c22d0da0c319ffbe90b569a38efa30bad1d6c90eb922adb55c8ff83"
+      },
+      {
+        "id": "lfm3-1.7b-q6-k.cpu8k-f16-ws1-thinking-off-multi_file-dec12-precision.isolated-r2",
+        "outcome": "completed",
+        "integrity_sha256": "e61f257d8a1986f8d46e013dff48b721f6cfc02f4d52b337038db41d5aa09f8a"
+      }
+    ],
+    "old_index_sha256": "36db90f7b76a0644a8d8c650cebe6dac83959cc2b1a87af645153d598a5bd0ba",
+    "candidate_index_sha256": "b4bb68a3b5d901ec8776df6477beb08cc875baff3a3e52685517b0f2e9c8d9c1",
+    "manifest_sha256": "71514bcd0e8a5be4ef9f778981dc93371f253a990d9c7f94a7eaa325a40fe162",
+    "data_sha256": "64e72381842888002dd2607e49c0f64bc10d95b22298d4b263d3f81a30d5857c",
+    "canonical_adopted": false
+  },
+  "next_sql": {
+    "waiting_sha256": "60268f0b16af99d30ac863e29739f42e0c9819c0bd68ea2fdd41196764a23c9b",
+    "admission_profile_at_snapshot": [
+      1.0,
+      5.0
+    ],
+    "new_native_request_at_snapshot": []
+  }
+}
