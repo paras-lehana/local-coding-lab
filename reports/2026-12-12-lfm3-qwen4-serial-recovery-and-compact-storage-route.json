@@ -1,0 +1,129 @@
+{
+  "schema": "local-coding-lab-resumed-precision-serial-queue-and-disk-review-v1",
+  "snapshot_at": "2026-12-12T12:45:22+05:30",
+  "observed_backend": {
+    "pid": 54208,
+    "owned_by_controller_pid": 73288,
+    "working_set_mib": 1023.98
+  },
+  "os_available_ram_bytes": 5536178176,
+  "controllers_in_serial_order": [
+    {
+      "registration_sha256": "688a54203d3f34ce4ce808ed98ba0daea794c83d5422235cf975ed5356629e2a",
+      "operator": "resume_lfm3_q4_variants_after_reviewed_q6.py",
+      "pid": 73288,
+      "working_set_mib": 57.7,
+      "plan_sha256": "71d8c86781efd1447f8426e495ac1933ab1ab1333b0ee0ed17a16473d8db3c25"
+    },
+    {
+      "registration_sha256": "5dba347be8462e02a5c13eefc29972470bf5d83f24402c4f6f05182d6a56d2df",
+      "operator": "retry_qwen4_continue_after_resumed_lfm3.py",
+      "pid": 73184,
+      "working_set_mib": 51.69,
+      "plan_sha256": "142333b65b6307e82b5fa60201c1a96018fd4e84af3e5f76bb92d9a719baae9f"
+    },
+    {
+      "registration_sha256": "9fa4e92b381dbcf7490d2b25cb6579ff146e59307f92456e11dd30ba34f7c741",
+      "operator": "retry_bolt_constructor_edges_after_qwen4.py",
+      "pid": 71888,
+      "working_set_mib": 31.86
+    },
+    {
+      "registration_sha256": "1a49855cd60ab1a77947f52599b6533826ee6c2588f0526e9beb260252024a52",
+      "operator": "resume_lfm3_invoice_formats_after_bolt_edges.py",
+      "pid": 17160,
+      "working_set_mib": 51.11,
+      "plan_sha256": "a47e099daef3d94ac56668d001cc7141d7bb0910ade8a5777d93c58b04337350"
+    }
+  ],
+  "remaining_editor_profile_order": [
+    {
+      "working_set_gib": 3.0,
+      "available_ram_gib": 9.0
+    },
+    {
+      "working_set_gib": 2.0,
+      "available_ram_gib": 8.0
+    },
+    {
+      "working_set_gib": 1.25,
+      "available_ram_gib": 7.25
+    },
+    {
+      "working_set_gib": 1.0,
+      "available_ram_gib": 7.0
+    }
+  ],
+  "current_frozen_python_request": {
+    "state": "dispatched",
+    "request_sha256": "053d662cc114715bdfc4f7f587058e573685174cf3df8b382669f2e4cdc73fed",
+    "render_sha256": "86d0f90c65b7ec7491a6b2ba44dd34adaefdbeb796adc332b475da2b39d66b3f",
+    "rendered_tokens": 178,
+    "stream": {
+      "sse_records": 1364,
+      "sse_verified_prefix_bytes": 428683,
+      "sse_prefix_sha256": "504652635bed0530f04baf7f70a8c8bc48ce8f2d054019e26395dcbc2dae7477",
+      "sse_first_seconds": 2.0320000000065193,
+      "sse_last_seconds": 581.2039999999979,
+      "first_visible_seconds": 2.0320000000065193,
+      "first_reasoning_seconds": null,
+      "visible_characters": 5654,
+      "reasoning_characters": 0,
+      "visible_sha256": "7287e768d1ddfaf748248a549f7e5252c6fc70d872b5beaf3b6fc9b857c131a5",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    },
+    "visible_prefix_format": "markdown-fence"
+  },
+  "serial_registration_does_not_count_as_completed_test": true,
+  "storage_alternative": {
+    "previous_preflight_path": "reports/2026-12-12-qwen4-fixed-table-loader-and-storage-path.json",
+    "preflight_sha256": "17207b8d258e96d2ff04902d12655f9b32cbe089521e00358d59de70da856184",
+    "free_bytes_at_sample": 13612613632,
+    "reserve_bytes": 13421772800,
+    "three_reference_donors": [
+      "bolt74",
+      "sarvam30",
+      "sarvam_m"
+    ],
+    "projections": [
+      {
+        "condition": "three already-pinned donors",
+        "projected_free_bytes": 53874708480,
+        "margin_after_arm_with_reserve_bytes": {
+          "UD-Q4_K_M": 5268348640,
+          "UD-Q5_K_M": 1914854624,
+          "UD-Q6_K": -254304544
+        }
+      },
+      {
+        "condition": "three pinned donors plus compact Qwen CPU fixture",
+        "projected_free_bytes": 54514155520,
+        "margin_after_arm_with_reserve_bytes": {
+          "UD-Q4_K_M": 5907795680,
+          "UD-Q5_K_M": 2554301664,
+          "UD-Q6_K": 385142496
+        }
+      }
+    ],
+    "compact_alternate": {
+      "model": "Qwen/Qwen3-0.6B",
+      "relative_path": "Qwen3-0.6B-Q8_0.gguf",
+      "logical_bytes": 639447744,
+      "conservative_recoverable_bytes": 639447040,
+      "publisher_revision": "50968a4468ef4233ed78cd7c3de230dd1d61a56b",
+      "restore_sha256": "e150ed544dfe6016930c026a93913a5e3184181ebfe6ab2223ae01dd0491784c",
+      "restore_url": "https://huggingface.co/unsloth/Qwen3-0.6B-GGUF/resolve/50968a4468ef4233ed78cd7c3de230dd1d61a56b/Qwen3-0.6B-Q8_0.gguf",
+      "local_inventory_transfer_sha256": "04819685ce215366319262474f094339d8aca2c3febe7f55f75cac0f34818150",
+      "previous_file_test_path": "reports/2026-12-10-qwen3-06b-q8-cpu4k-six-file-grounding.json",
+      "previous_file_test_sha256": "1bb639fe01f691acb1debc5399ede1237cb67ceb30c4036f7e6781a1bad7b7ef",
+      "verify_full_local_hash_at_idle_before_any_retirement": true
+    },
+    "plan": "Keep the installed Qwen4 baseline, GPT-OSS and LFM3 Q6. Recalculate against observed space after any already planned one-file rotations. Consider the compact control only if the remaining gap requires it and no queued process needs it. Keep its restore and open matrix cells.",
+    "workspace_files_retired": 0,
+    "model_bytes_written": 0
+  }
+}
