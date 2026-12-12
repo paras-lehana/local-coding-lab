@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · keep the SQLite and next-model queue moving.** Bound the complete Q4 reply to the isolated whole-answer evaluator. Verified four visible Q6 drafts against the earlier exact replay. Registered the installed Bolt E4B for matched coding prompts and effort modes after the isolated check. [Exact evidence and registered profiles](../reports/2026-12-12-lfm3-sql-isolation-and-bolt-e4b-frozen-code-queue.json)
+
 **12 December · constrained Q4 closeout.** Checked the final 436-token answer against native events. The lexical matcher passed a response that still included prose after SQL. Preserved the original reply and verified that the same SQLite prompt is now running under Q6_K. [Final and handoff](../reports/2026-12-12-lfm3-q4-sql-envelope-complete-and-q6-dispatch.json)
 
 **12 December · grammar behavior during live SQLite inference.** The exact lexical constraint admitted an answer prefix that began with SQL and continued with prose. Validated the source-selection checks without executing any generated answer. [Bound request and observed limit](../reports/2026-12-12-lfm3-q4-sql-grammar-prose-prefix.json)

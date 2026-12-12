@@ -1,0 +1,107 @@
+{
+  "schema": "local-coding-lab-verified-sql-grade-and-bolt-e4b-queue-v1",
+  "recorded_at": "2026-12-12T14:29:34+05:30",
+  "active_q6_sql": {
+    "state": "streaming",
+    "variant": "Q6_K",
+    "mode": "natural",
+    "request_sha256": "dd0a6bb17b22a28af13509fa64a11a06d1cb7095b7e5105e52235cf8a21ce845",
+    "render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+    "rendered_tokens": 120,
+    "stream": {
+      "sse_records": 891,
+      "sse_verified_prefix_bytes": 278329,
+      "sse_prefix_sha256": "55ce5295c542096c632682e7b6ee341ad67e2d16f9e32d6203a542bd14352079",
+      "sse_first_seconds": 2.7660000000032596,
+      "sse_last_seconds": 534.75,
+      "first_visible_seconds": 2.7660000000032596,
+      "first_reasoning_seconds": null,
+      "visible_characters": 3512,
+      "reasoning_characters": 0,
+      "visible_sha256": "5d4ffe658fbb7c550362dcec12009ce2fc9b3a487a1303ed820a014facbd21aa",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    },
+    "drafts": {
+      "complete_fenced_sql_drafts": 4,
+      "distinct_exact_drafts": 4,
+      "first_draft_sha256": "69675969cedd4dcda7088d127a5a19f9ca259dffcc4c30a69d3adc94bd0ae4cf"
+    },
+    "behavior_grade": null
+  },
+  "q4_isolated": {
+    "registration_sha256": "32f84bc600378ec94ad21c768da9b0ee6869ce578bbb4c9cd0c495509cee0d79",
+    "reviewed_whole_response": {
+      "request_sha256": "0b09eeaf51ee75d74289e60d2f26a67f1d10e00e338d396b08101acb6cc91bf6",
+      "response_sha256": "a1b07485ea2de06421778a6635a7987a77b772217bcc7d2831c6a35b2f2030be",
+      "unchanged_query_candidate_sha256": "e22d2c7b11ff677754e8bb323a6cb7db6204f64708c241b36d36575c80ce0815",
+      "closed_job_sha256": "05c02a040a8ce75490c131ef8c75971455ca8144d8a025b771988b9b5550d5be"
+    },
+    "queued_after": "Q4_K_M 1.25 GiB natural SQLite control",
+    "new_isolated_result_at_registration": null
+  },
+  "next_Bolt_E4B": {
+    "verified_registration_sha256": "c60b347f911d193301ff4929a9a72aa5c6a1695ce5c78addeb8c6b9951e38b33",
+    "plan_sha256": "78e8548ee3b8a1fc3553057dd3fd7c5890c2673c37ef9db770bffbdd3c5132b6",
+    "ordered_cases": [
+      "ttl_lru",
+      "multi_file",
+      "sql_islands"
+    ],
+    "thinking_modes": [
+      "off",
+      "on"
+    ],
+    "question_sha256": {
+      "ttl_lru": "3383e1e24fb23965296b15aaa4bc9f1c4a565f6aa16e92aba92ae56d33110c61",
+      "multi_file": "80703e56f04186bc02b51ead777eb5ffb2f243abd3bd941e2ac66d669da04fcf",
+      "sql_islands": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6"
+    },
+    "available_ram_profiles": [
+      [
+        3.5,
+        7.5
+      ],
+      [
+        2.5,
+        6.5
+      ],
+      [
+        2.0,
+        6.0
+      ],
+      [
+        1.5,
+        5.5
+      ]
+    ],
+    "native_settings": "CPU only, one slot, f16 KV, Flash Attention off, drafting off",
+    "context_tokens": 8192,
+    "per_prompt_deadline_seconds": 1200,
+    "max_output_tokens": 3072,
+    "proof_of_reviewed_history": "b14fd23ac42558aec19a9943812249492dcb832178b0c166af73c73c5bf722b5",
+    "lowest_cap_gib_launch_comparison": {
+      "cap": 1.5,
+      "same_normalized_argv_sha256": "6cb249f65a911c36208500b6e6dc115f200500e5e32bdae7a5971746210fa268"
+    },
+    "native_requests_at_registration": 0
+  },
+  "q6_natural_exact_replay": {
+    "same_api_payload_except_alias": true,
+    "earlier_wire_sha256": "16f20cf48ca2cefb6d5feec561950b71a23a28df510991e4a7931e2d3bd7896c",
+    "visible_prefix_characters": 3791,
+    "observed_seconds": 579.0629999999946,
+    "verified_visible_prefix_sha256": "9738faec64a37859fd17b1487b641040ae3f220a1985d3b7495aee150174f8cd",
+    "verified_earlier_stream_sha256": "f53371131b6e27d977fbc2bf97ba8c65377aeb598910265517eb3bc8b5a3df31",
+    "all_visible_prefix_matches_earlier_attempt": true,
+    "draft_analysis": {
+      "complete_fenced_sql_drafts": 4,
+      "distinct_exact_drafts": 4,
+      "first_draft_sha256": "69675969cedd4dcda7088d127a5a19f9ca259dffcc4c30a69d3adc94bd0ae4cf"
+    },
+    "completed_query_observed": false
+  }
+}
