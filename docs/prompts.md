@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue storage and RAM admission checks.** Selected six
+pinned idle CUDA DLLs and compressed each independently, preserving paths and
+hashes. Verified the 443.74 MiB file-allocation reduction separately from the
+free-volume counter. Verified the pinned small Q6 quant's header and current
+transfer headroom in a separate bounded check. [Disk evidence](../reports/2026-12-13-cold-cuda-runtime-allocation-recovery.json) · [Header proof](../reports/2026-12-13-qwen35-0p8b-q6-bounded-header-preflight.json)
+
 **13 December · continue Flash-Next's long-context checklist.** Verified the
 native 51K empty-final stream and its two diagnostic replays. Tested the
 pinned Strata retry off and on over loopback using the exact archived request

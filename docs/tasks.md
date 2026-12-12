@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · recover physical CUDA runtime storage.** Six DLLs in two idle
+versioned runtimes were compressed under exclusive handles. All file IDs and
+published hashes match. Their independent allocation fell by **443.74 MiB** and
+E: gained **443.48 MiB** during the batch. The measured remaining space above
+the ordinary model reserve was **610.85 MiB**. A bounded Qwen3.5-0.8B Q6_K
+header check subsequently matched the archived Q8 shapes and template. Its
+full transfer would then leave only **864,000 bytes** before scratch. The
+live queue still depends on available RAM. [Allocation and provenance](../reports/2026-12-13-cold-cuda-runtime-allocation-recovery.json) · [Exact header](../reports/2026-12-13-qwen35-0p8b-q6-bounded-header-preflight.json)
+
 **13 December · separate Flash-Next's empty final from its context speed.**
 Reconstructed the original 294 SSE events and both long-prompt replays.
 The original stopped after 293 generated tokens with no final. Prefill

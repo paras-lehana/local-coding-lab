@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-13",
+  "scope": "Bounded Qwen3.5-0.8B Q6_K header and Q8 baseline comparison",
+  "source": {
+    "repo": "unsloth/Qwen3.5-0.8B-GGUF",
+    "revision": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+    "file": "Qwen3.5-0.8B-Q6_K.gguf",
+    "publisher_api_metadata_sha256": "5c0b4ff3908779cfd4173497bf53c70d73408eff5cd41d16613f9239c95df5c2",
+    "expected_artifact_bytes": 639029504,
+    "expected_artifact_sha256": "8408c5c222111cec253682b49eece2a02ed641ded68490001ec4ee160e71098e"
+  },
+  "evidence": {
+    "http_status": 206,
+    "range": "bytes 0-11534335/639029504",
+    "range_bytes": 11534336,
+    "range_sha256": "83bb25c9dbdde6a84f0db06d591c9ead096a871fc66a3933b473516c71ed3ac4",
+    "gguf_version": 3,
+    "metadata_end_bytes": 10943082,
+    "tensor_data_start": 10961920,
+    "archived_q8_header_path": "catalog/qwen35-0p8b-headers/qwen35-0p8b-q8.json",
+    "archived_q8_header_sha256": "130ed1ed729c218527a58639b5d246b5f659693f69b73899bde5b8a8757004a6",
+    "matching_tensor_names_and_shapes": 320,
+    "matching_architecture_metadata_fields": 18,
+    "matching_tokenizer_scalar_fields": 4,
+    "embedded_template_sha256": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67",
+    "embedded_template_exact_match": true,
+    "q6_types": {
+      "0": 133,
+      "14": 133,
+      "8": 54
+    },
+    "q8_types": {
+      "0": 133,
+      "8": 187
+    }
+  },
+  "observed_disk_free_bytes": 14061666304,
+  "ordinary_reserve_bytes": 13421772800,
+  "exact_weight_transfer_slack_before_scratch_bytes": 864000,
+  "scope_limit": "Metadata region only. The baseline Q8 export omits vocabulary and merge arrays. Full weight acquisition, vocabulary equivalence and native trial remain open.",
+  "complete_weights_downloaded": false,
+  "native_inference_requests": 0
+}

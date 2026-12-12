@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-13",
+  "scope": "Transparent compression of six independently stored DLLs in two inactive CUDA runtimes",
+  "filesystem": "NTFS",
+  "prior_pin_report": "reports/2026-12-10-bolt-e4b-runtime-duplicate-storage-review.json",
+  "prior_pin_report_sha256": "ad829f188d656b86a8ab22059f37c4a9c15c31ec347d2f53dd993252d13e4cc3",
+  "prior_compression_method_report": "reports/2026-12-11-cold-runtime-compaction-and-volume-stop.json",
+  "controller_sha256": "6a7dd5a1fa3ae9406b660b9c4fb390dd2a992ac1b2bfef3a16a523d50cbec0b5",
+  "exclusive_helper_sha256": "128edddf0c93674d749b094c99ac9376e26aaf4c0623829539701672a3154bfd",
+  "plan_sha256": "f582d9f21a510ddcf842b298f1b78cef6d935f41227397fd29104490c1fcd1e6",
+  "terminal_receipt_sha256": "6579b521dbf4373b7c73bade8390e8c6bfb9312a5fb0a230d65106385f205422",
+  "admission_samples_sha256": "e10924244d2a0b046030f3168439380d1051e5df6c35212d0dea1d1fcb7f2df1",
+  "observed_inactive_runtime_folders": ["b11838", "b11838-noprefetch-v1"],
+  "procedure": {
+    "entry_available_ram_gib": [3.1, 4.4],
+    "lower_ram_bound_inclusive": true,
+    "upper_ram_bound_exclusive": true,
+    "minimum_disk_free_bytes": 5368709120,
+    "consecutive_entry_samples": 2,
+    "native_and_download_inventory_rechecked_before_each_file": true,
+    "fresh_ram_and_active_engine_check_after_the_initial_digest": true,
+    "exclusive_handle_used": true,
+    "published_hashes_verified_before_and_after_compression": true,
+    "all_six_paths_and_file_identities_preserved": true,
+    "files_remain_independently_allocated": true,
+    "links_created": 0,
+    "model_artifacts_changed": 0,
+    "native_model_requests": 0
+  },
+  "measurements_per_copy": [
+    {
+      "binary": "ggml-cuda.dll",
+      "copies": 2,
+      "same_sha256": "2a236ec493a338827e09bc9960a0f2659a8d26a7f6df5ee3bddcc5537dac39c0",
+      "allocated_before_bytes": 577741824,
+      "allocated_after_bytes": 400707584,
+      "reclaimed_per_copy_bytes": 177034240
+    },
+    {
+      "binary": "cublasLt64_12.dll",
+      "copies": 2,
+      "same_sha256": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+      "allocated_before_bytes": 473551360,
+      "allocated_after_bytes": 422408192,
+      "reclaimed_per_copy_bytes": 51143168
+    },
+    {
+      "binary": "cublas64_12.dll",
+      "copies": 2,
+      "same_sha256": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c",
+      "allocated_before_bytes": 100033536,
+      "allocated_after_bytes": 95563776,
+      "reclaimed_per_copy_bytes": 4469760
+    }
+  ],
+  "physical_allocation_reclaimed_bytes": 465294336,
+  "observed_volume_free_before_bytes": 13597270016,
+  "observed_volume_free_after_bytes": 14062297088,
+  "observed_volume_free_increase_bytes": 465027072,
+  "followup_free_space_bytes": 14062292992,
+  "ordinary_model_storage_reserve_bytes": 13421772800,
+  "free_after_model_reserve_bytes": 640520192,
+  "example_exact_qwen35_0p8b_q6_bytes": 639029504,
+  "remaining_after_example_q6_and_reserve_bytes_before_scratch": 1490688,
+  "scope_limit": "The batch frees disk allocation. Inference RAM, DLL load latency and runtime speed have no new measurements."
+}

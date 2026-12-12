@@ -7,7 +7,7 @@ Qwen, Prism, Thinking Machines, Strata and Tandem publisher material. The
 [article ledger](../../../articles.md#9-december-2026--eleven-articles-on-local-coding)
 summarizes every piece and records what transfers to Windows. The lab has
 **58 of 58 tracked checkpoint identities with native replies**, **1,707 sealed
-attempts across 1,810 configurations**, and **74 verified checklist
+attempts across 1,810 configurations**, and **75 verified checklist
 reports**. **Zero expanded checklists are complete.**
 [Roster and report pins](../../../catalog/candidate-roster-50.json)
 · [Canonical matrix](../../experiment-matrix.md)
@@ -83,6 +83,17 @@ reports**. **Zero expanded checklists are complete.**
    · [Exact local preflight](../../../reports/2026-12-11-flash-loop-adapter-pinned-preflight.json)
 
 ### What changed in the live queue
+
+**CUDA runtime storage.** Six idle DLLs in b11838 and its no-prefetch build
+kept their original paths, file IDs and hashes after transparent compression.
+They released **443.74 MiB** of physical allocation and the entire E: volume
+gained **443.48 MiB** during the batch. The ordinary model storage reserve
+leaves **610.85 MiB** free. The pinned Qwen3.5-0.8B Q6_K exceeds 609 MiB and
+would leave **1.42 MiB** before transfer scratch at that snapshot. The
+subsequent in-memory Q6 header check matched the Q8 tensor shapes and
+template. The transfer margin fell to **864,000 bytes** by then. Pending
+native runs still require their existing available-RAM thresholds.
+[Exact storage results](../../../reports/2026-12-13-cold-cuda-runtime-allocation-recovery.json) · [Bounded header and reserve check](../../../reports/2026-12-13-qwen35-0p8b-q6-bounded-header-preflight.json)
 
 **Flash-Next final-turn control.** The archived 51K-input IQ3_XXS no-answer
 case ended at 293 generated tokens. An exact warm replay recovered all six
