@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-12",
+  "native_scope": "Same 8K CPU f16 server and 2.5 GiB working set ceiling",
+  "same_files_and_new_prefill_tokens_in_second_tool_turn": true,
+  "off_native": [
+    {
+      "file": "AGENTS.md",
+      "input_tokens": 630,
+      "reused_prefix_tokens": 0,
+      "new_prefill_tokens": 630,
+      "prefill_seconds": 364.616545,
+      "decode_tokens": 27,
+      "decode_seconds": 61.934313,
+      "reasoning_character_count": 0,
+      "stream_sha256": "b65e166e93e04c0438168776b6e095a7a6d2b831efcc005dd91a5c8b27cc97bd"
+    },
+    {
+      "file": ".github/copilot-instructions.md",
+      "input_tokens": 866,
+      "reused_prefix_tokens": 656,
+      "new_prefill_tokens": 210,
+      "prefill_seconds": 129.119189,
+      "decode_tokens": 31,
+      "decode_seconds": 70.472553,
+      "reasoning_character_count": 0,
+      "stream_sha256": "68bf51b6095c56dd3fb55427a95b1bfa5a13ca051d6913766ded69122f044f0f"
+    }
+  ],
+  "on_native": [
+    {
+      "file": "AGENTS.md",
+      "input_tokens": 630,
+      "reused_prefix_tokens": 0,
+      "new_prefill_tokens": 630,
+      "prefill_seconds": 389.719339,
+      "decode_tokens": 39,
+      "decode_seconds": 88.63015,
+      "reasoning_character_count": 48,
+      "stream_sha256": "36458a05762e0499400e15e4dc8eb4cce11fa4f023e3e18ef0c62598662c59cd"
+    },
+    {
+      "file": ".github/copilot-instructions.md",
+      "input_tokens": 878,
+      "reused_prefix_tokens": 668,
+      "new_prefill_tokens": 210,
+      "prefill_seconds": 137.084974,
+      "decode_tokens": 71,
+      "decode_seconds": 161.37636600000002,
+      "reasoning_character_count": 149,
+      "stream_sha256": "26632bfd75e69a11642269ec3d5dac7290fa666a767d550365916f9c08e0ac9d"
+    }
+  ],
+  "second_turn_thinking_extra_decode_tokens": 40,
+  "second_turn_thinking_extra_decode_seconds": 90.90381300000001,
+  "offline_renderer": {
+    "full_render_matches_live_input_sha256": "9b70ebfe001e2a4d6a1e21d0cfd9a744de7e18502f1ebd40533ed946ccd0a059",
+    "comparison": {
+      "current-live": {
+        "thought_blocks_from_live_request_present": 2,
+        "exact_live_tool_returns_present": 2,
+        "utf8_prompt_bytes": 4695,
+        "render_sha256": "9b70ebfe001e2a4d6a1e21d0cfd9a744de7e18502f1ebd40533ed946ccd0a059"
+      },
+      "current-strip-fields": {
+        "thought_blocks_from_live_request_present": 0,
+        "exact_live_tool_returns_present": 2,
+        "utf8_prompt_bytes": 4496,
+        "render_sha256": "658ee3ab68ce535bd9f3fc3d3af5e6ef5ad75b8e501c86fc4ac84df4be77b6b3"
+      },
+      "current-template-preserve": {
+        "thought_blocks_from_live_request_present": 2,
+        "exact_live_tool_returns_present": 2,
+        "utf8_prompt_bytes": 4695,
+        "render_sha256": "9b70ebfe001e2a4d6a1e21d0cfd9a744de7e18502f1ebd40533ed946ccd0a059"
+      },
+      "next-user-default": {
+        "thought_blocks_from_live_request_present": 0,
+        "exact_live_tool_returns_present": 2,
+        "utf8_prompt_bytes": 4561,
+        "render_sha256": "c88c83ec1080faf8153f1e17673cc9169142fc97b9f92cc54edd7bc1a0007a19"
+      },
+      "next-user-template-preserve": {
+        "thought_blocks_from_live_request_present": 2,
+        "exact_live_tool_returns_present": 2,
+        "utf8_prompt_bytes": 4760,
+        "render_sha256": "510444c56091a9994a251f791fcf87cf611b3c33b0b33c5a7b3221b15f5cee0b"
+      }
+    },
+    "inference_requests_added": 0,
+    "conclusion": "The default Bolt template retains thought in the current user turn and truncates it after a new user turn. The offline stripping check alone does not measure cache hits or answer quality."
+  },
+  "instruction_final_at_capture": null
+}
