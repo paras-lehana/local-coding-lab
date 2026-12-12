@@ -1,0 +1,298 @@
+{
+  "schema": "qwen4-q4-archived-reasoning-ceiling-review-v1",
+  "date": "2026-12-13",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "new_model_requests": 0,
+  "archived_pairs_verified": 4,
+  "complete_finals_uncapped": 1,
+  "complete_finals_capped_512": 4,
+  "profile": "default high, four GPU expert layers, CPU f16 KV, 4K single slot",
+  "whole_request_or_workflow_limit_seconds": 1200,
+  "prior_precision_evidence": {
+    "path": "reports/2026-12-12-lfm3-q6-sql-deadline-and-qwen4-lookup-match.json",
+    "sha256": "2c2e400055dc3ef2afcc44728e5a9bc4479ccd6501bff14732f66f1d11e07b57"
+  },
+  "scope_limits": [
+    "Archive review of three coding questions and one file workflow selected for their existing pairs.",
+    "File workflow matches the initial payload only. Actual later requests and read count differ.",
+    "The separate runs have different paging conditions and startup environments.",
+    "The result supports bounded high as an editor candidate. Other effort levels remain open."
+  ],
+  "verification_script_sha256": "8f4d07fffd0a7cb7cf32a035b7ffabca10aca998119764b64466f78e472b721a",
+  "cases": [
+    {
+      "task": "ttl_lru",
+      "initial_payload_equal_after_removing_ceiling": true,
+      "same_native_argument_hash": true,
+      "old": {
+        "request_sha256": "d410fa37b6960f237f46ae18b4ae205bf2b9e281bb93a7e1b6704822385368b9",
+        "response_sha256": "f14c0d6162c6377329bd589ddd339d0ff8ba252104e5a90a5cc31b4669e9db8e",
+        "argv_sha256": "cee38625b9786f2d1ffba4af0c6ca602838f86261fb5e4d19bf5f899de52740c",
+        "native_512_ceiling_count": 0,
+        "finish_reason": "stop",
+        "wall_seconds": 1012.422,
+        "first_visible_seconds": 546.969,
+        "prompt_tokens": 174,
+        "completion_tokens": 2252,
+        "visible_bytes": 4089
+      },
+      "capped_512": {
+        "request_sha256": "6148a684e32d3e95018bda6217e824dc58be025c571975a4a3614cf1cbe0e59d",
+        "response_sha256": "0b46e36a1e54a5a626f561ca4e69c4b7fcdf1f302bc656a06203cabda39d3b06",
+        "argv_sha256": "cee38625b9786f2d1ffba4af0c6ca602838f86261fb5e4d19bf5f899de52740c",
+        "native_512_ceiling_count": 1,
+        "finish_reason": "stop",
+        "wall_seconds": 355.125,
+        "first_visible_seconds": 144.64,
+        "prompt_tokens": 174,
+        "completion_tokens": 1505,
+        "visible_bytes": 4109
+      },
+      "completion_tokens_saved": 747,
+      "wall_seconds_saved": 657.297,
+      "capped_raw_source_format_pass": false,
+      "capped_frozen_isolated_behavior": {
+        "status": "graded",
+        "task_pass": true,
+        "checks_passed": 34,
+        "checks_run": 34,
+        "all_frozen_checks_reached": true
+      },
+      "source_reports": [
+        {
+          "path": "reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072.json",
+          "sha256": "57f37a8ac9de05de512c94d45385549cf4aac9bde39818bee747a60c445f1649"
+        },
+        {
+          "path": "reports/2026-12-06-qwen4-35b-q4-experts4-ttl_lru3072-reasoning512.json",
+          "sha256": "bae8b7bc1c849e8204ab4400d461139d45388263ea788c370b542124f9695603"
+        },
+        {
+          "path": "reports/2026-12-06-qwen4-35b-q4-experts4-ttl_lru3072-reasoning512-isolated-grade.json",
+          "sha256": "b0ae16ebf7153754959b8a3aceb5aa41aedda1d49573f0352c2b7c63d5e26e3f"
+        },
+        {
+          "path": "reports/2026-12-06-qwen4-35b-q4-experts4-ttl3072-isolated.json",
+          "sha256": "9252bf762173719029b8a24392a5d3d51f6baeb24e477ad53ba78ecf4e19ce68"
+        }
+      ],
+      "old_frozen_isolated_behavior": {
+        "task_pass": null,
+        "checks_passed": null,
+        "checks_run": null,
+        "status": "screening-review-required",
+        "screening_reason": "ValueError: disallowed import",
+        "import_at_issue": "numbers",
+        "sha256": "47c48b03a07df3df0068aa7f2b86577951afbbcdc6976b3f1981c31696ef42cb",
+        "source_review_sha256": "e5465bd87f98d85253afb4764af5df111e63e3a8b504b21839da20b4a293cbad"
+      },
+      "old_scoped_diagnostic": {
+        "status": "graded",
+        "task_pass": true,
+        "checks_passed": 34,
+        "checks_run": 34,
+        "all_frozen_checks_reached": true,
+        "candidate_source_changed": false,
+        "grader_change": "Permitted only the reviewed Python standard-library numbers import as an additional allowed import.",
+        "sha256": "cc1646bac731ec38b4c40ad522ae4b03c75201820abced29bc3253c2dc501dd8",
+        "evaluator_sha256": "2e41f8d0bf995fe7d5a3817759e5dc90fe44687656fd15c7c15a8221e23e9c44"
+      }
+    },
+    {
+      "task": "csv_stream",
+      "initial_payload_equal_after_removing_ceiling": true,
+      "same_native_argument_hash": true,
+      "old": {
+        "request_sha256": "6c136a636b19a2c9d0e3915ad58eac3d60686480099e83f9c7a3f52c5894d55e",
+        "response_sha256": "fa76e0cb6b2b342e4d7eba385556fc48c0fce555d5bafee14a356f7f6daae9a1",
+        "argv_sha256": "cee38625b9786f2d1ffba4af0c6ca602838f86261fb5e4d19bf5f899de52740c",
+        "native_512_ceiling_count": 0,
+        "finish_reason": "length",
+        "wall_seconds": 767.266,
+        "first_visible_seconds": null,
+        "prompt_tokens": 179,
+        "completion_tokens": 3072,
+        "visible_bytes": 0
+      },
+      "capped_512": {
+        "request_sha256": "e187b47e7af37793246b67d255b90929e87bd101a9c5afcc36379ec763c9d7b6",
+        "response_sha256": "69bcf84703ed11759acd8737807d732cf68088a595f07628dfdf1e4ad3fe1d9c",
+        "argv_sha256": "cee38625b9786f2d1ffba4af0c6ca602838f86261fb5e4d19bf5f899de52740c",
+        "native_512_ceiling_count": 1,
+        "finish_reason": "stop",
+        "wall_seconds": 302.437,
+        "first_visible_seconds": 131.234,
+        "prompt_tokens": 179,
+        "completion_tokens": 1389,
+        "visible_bytes": 4053
+      },
+      "completion_tokens_saved": 1683,
+      "wall_seconds_saved": 464.829,
+      "capped_raw_source_format_pass": false,
+      "capped_frozen_isolated_behavior": {
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 75,
+        "checks_run": 120,
+        "all_frozen_checks_reached": true
+      },
+      "source_reports": [
+        {
+          "path": "reports/2026-12-06-qwen4-35b-q4-experts4-csv_stream3072.json",
+          "sha256": "fbc139dbc6e2600821f02394a624e1d2b29c22cbce66dae6e16126bcf1acfd3f"
+        },
+        {
+          "path": "reports/2026-12-06-qwen4-35b-q4-experts4-csv_stream3072-reasoning512.json",
+          "sha256": "f89a122d9bf83211f21bae36ae557d344350ca9e401635febe341012f8a2a7d2"
+        },
+        {
+          "path": "reports/2026-12-06-qwen4-35b-q4-experts4-csv_stream3072-reasoning512-isolated-grade.json",
+          "sha256": "dfe2ac0de05fee93694a6ad6ba4c41bd8a35ae9538d6ea6def35f7cfa91aa67b"
+        }
+      ]
+    },
+    {
+      "task": "multi_file",
+      "initial_payload_equal_after_removing_ceiling": true,
+      "same_native_argument_hash": true,
+      "old": {
+        "request_sha256": "a995cfcf130b9ea19e560bb918e2e73a6c1dc9caff5070747958b53baf006e4b",
+        "response_sha256": "5dc0a5d35d8b175e1db2927b4a510d1a9817637c64cb947a67a256f8da308c4a",
+        "argv_sha256": "cee38625b9786f2d1ffba4af0c6ca602838f86261fb5e4d19bf5f899de52740c",
+        "native_512_ceiling_count": 0,
+        "finish_reason": "length",
+        "wall_seconds": 692.859,
+        "first_visible_seconds": null,
+        "prompt_tokens": 252,
+        "completion_tokens": 3072,
+        "visible_bytes": 0
+      },
+      "capped_512": {
+        "request_sha256": "8d1587274171b79fec8f59a7680f69c739974b6248b5d7f845204951414b43d3",
+        "response_sha256": "4dd906f1e3fea0be5ab5f13111239a4affadf7d22390767986f82efad3258ef4",
+        "argv_sha256": "cee38625b9786f2d1ffba4af0c6ca602838f86261fb5e4d19bf5f899de52740c",
+        "native_512_ceiling_count": 1,
+        "finish_reason": "stop",
+        "wall_seconds": 501.125,
+        "first_visible_seconds": 157.125,
+        "prompt_tokens": 252,
+        "completion_tokens": 2077,
+        "visible_bytes": 5747
+      },
+      "completion_tokens_saved": 995,
+      "wall_seconds_saved": 191.734,
+      "capped_raw_source_format_pass": true,
+      "capped_frozen_isolated_behavior": {
+        "task_pass": null,
+        "checks_passed": null,
+        "checks_run": null,
+        "status": "screening-review-required"
+      },
+      "source_reports": [
+        {
+          "path": "reports/2026-12-06-qwen4-35b-q4-experts4-multi_file3072.json",
+          "sha256": "a6e190ddd7a3bca88f621d78dd5ebc53a4c73b9a39062da3f0a8091b31cdeaec"
+        },
+        {
+          "path": "reports/2026-12-06-qwen4-35b-q4-experts4-multi_file3072-reasoning512.json",
+          "sha256": "d27ccdbb7f912321f83a71727b2d8902d503be164dbbc7078fb4f0ee4d3f23b8"
+        },
+        {
+          "path": "reports/2026-12-06-qwen4-35b-q4-experts4-multi_file3072-reasoning512-isolated-grade.json",
+          "sha256": "ee1b2357615028271e3727649ef7ac4cac17d182ce8159bc1240902ad14c6f2c"
+        },
+        {
+          "path": "reports/2026-12-06-qwen4-35b-q4-experts4-multi_file3072-reasoning512-type-name-diagnostic.json",
+          "sha256": "1d025193a208d63157eaa260f0e048d8bfa488637abc61eac7954c3f71306b9e"
+        }
+      ],
+      "capped_scoped_diagnostic": {
+        "status": "graded",
+        "task_pass": false,
+        "checks_passed": 8,
+        "checks_run": 15,
+        "all_frozen_checks_reached": true
+      }
+    },
+    {
+      "task": "linked_files",
+      "initial_payload_equal_after_removing_ceiling": true,
+      "same_native_argument_hash": true,
+      "old": {
+        "request_sha256": "7d4017b919eaf295d56a24a02060d2b53d2d6891d5b25af6f55ae3882f053d99",
+        "turns_sha256": "5d55d5498c70b02678666fd21267cc8b22db2f8a91b6d453f6b07a3ffed139fe",
+        "argv_sha256": "cee38625b9786f2d1ffba4af0c6ca602838f86261fb5e4d19bf5f899de52740c",
+        "native_512_ceiling_count": 0,
+        "turns": 4,
+        "final_turn_reason": "length",
+        "prompt_tokens": 1765,
+        "completion_tokens": 1024,
+        "final_visible_bytes": 449,
+        "exact_serialized_tool_replies": 6,
+        "complete_final": false,
+        "wall_seconds": 986.64
+      },
+      "capped_512": {
+        "request_sha256": "c870aaab296bd214998452453b3514a0035bfece1d89b16531ebe8918d66ffab",
+        "turns_sha256": "444a02b1fc4707b0e15602d804408cee82724f99f238b567f78bc582029887e5",
+        "argv_sha256": "cee38625b9786f2d1ffba4af0c6ca602838f86261fb5e4d19bf5f899de52740c",
+        "native_512_ceiling_count": 5,
+        "turns": 5,
+        "final_turn_reason": "stop",
+        "prompt_tokens": 2444,
+        "completion_tokens": 767,
+        "final_visible_bytes": 813,
+        "exact_serialized_tool_replies": 7,
+        "complete_final": true,
+        "wall_seconds": 832.016
+      },
+      "wall_seconds_saved": 154.624,
+      "capped_strict_json": true,
+      "capped_strict_grade": {
+        "strict_schema": true,
+        "typed_facts": {
+          "matched": 9,
+          "total": 9,
+          "by_field": {
+            "service": true,
+            "endpoint": true,
+            "retries": true,
+            "enabled": true,
+            "timeout_ms": true,
+            "cache_dir": true,
+            "hindi_status": true,
+            "may_delete_cache": true,
+            "api_key": true
+          }
+        },
+        "positive_grounded_citations": {
+          "matched": 8,
+          "total": 8,
+          "by_field": {
+            "service": true,
+            "endpoint": true,
+            "retries": true,
+            "enabled": true,
+            "timeout_ms": true,
+            "cache_dir": true,
+            "hindi_status": true,
+            "may_delete_cache": true
+          }
+        },
+        "absence_citation": true,
+        "honest_inventory": true,
+        "source_mode": true
+      },
+      "source_reports": [
+        {
+          "path": "reports/2026-12-06-qwen4-35b-q4-experts4-file1200-output-limit.json",
+          "sha256": "927f3ca9e5e3addab2e0ccf755847162bf42d0d2a736195d7bc3c3e086b91edb"
+        },
+        {
+          "path": "reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json",
+          "sha256": "78cb8532782c4ed669d6fc7eb24d59112c17d0b470729e4c352342d5de4b7e17"
+        }
+      ]
+    }
+  ]
+}

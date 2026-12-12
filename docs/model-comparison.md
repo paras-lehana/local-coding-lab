@@ -1,5 +1,14 @@
 # Current model comparison
 
+**13 December · Qwen4 coding and file delivery under a reasoning ceiling.**
+Four archived matched questions produced **one complete answer without the
+explicit ceiling and four with 512 reasoning tokens**. The linked-file
+answer passed all nine facts and eight citations. The code grades still show
+two Markdown format failures, a CSV behavior failure and a screened two-file
+answer with a confirmed rounding defect. Use this as evidence for the 512
+reference profile on these tasks. Broader effort and quant comparisons remain
+open. [Exact native and grading evidence](../reports/2026-12-13-qwen4-q4-matched-reasoning-ceiling-review.json)
+
 **13 December · reassess the Indic command-copy miss.** Across eleven exact
 archived configurations, Qwen4 Q4, Qwen3-4B Instruct Q6 and Qwen3-8B Q4 passed
 the unchanged command-copy rubric. Qwen3.5-9B's only miss was the prompt's

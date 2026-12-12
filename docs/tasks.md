@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · verify four Qwen4 reasoning-budget pairs.** Original payloads
+matched after removing the 512-token ceiling, and all eight native launch
+argument hashes matched. The archive went from **one complete final to
+four**. The capped TTL/LRU code passed 34/34 behaviors after fence extraction,
+CSV passed 75/120, and the two-file answer passed 8/15 in a narrower diagnostic.
+The linked-file answer passed all facts and citations. Keep 512 as the first
+editor reference and preserve the full effort and precision sweep. [Native archive review](../reports/2026-12-13-qwen4-q4-matched-reasoning-ceiling-review.json)
+
 **13 December · test reversible Tandem storage savings.** Twelve closed
 compiler objects supplied 36 disposable NTFS samples. Packed allocation fell
 from **2.25 MiB to 0.65 MiB**, with exact bytes restored. All nine runtime

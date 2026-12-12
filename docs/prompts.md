@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the checklist while native admission is pending.**
+Verified eight historical Qwen4 native runs for the effect of a 512-token
+reasoning ceiling. Restored the original distinction between delivery,
+source format, frozen behavior and scoped diagnostics, and pinned the result
+in the model checklist. [Exact comparison](../reports/2026-12-13-qwen4-q4-matched-reasoning-ceiling-review.json)
+
 **13 December · continue safe resource work while native tests wait.**
 Verified the live observers and checked the lab's storage candidates.
 Ran lossless NTFS controls on disposable sections of closed Tandem build

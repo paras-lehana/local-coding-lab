@@ -84,6 +84,13 @@ reports**. **Zero expanded checklists are complete.**
 
 ### What changed in the live queue
 
+**Qwen4 effort reference.** Four archived matched trials completed one final
+without an explicit ceiling and four at **512 reasoning tokens**. Two of the
+completed coding replies still failed behavior checks. Keep high/512 for the
+first changed-rule editor arm. Compare off, low and xhigh under the same
+output allowance and a fixed task before widening the number of settings.
+[Archive and exact grade pins](../../../reports/2026-12-13-qwen4-q4-matched-reasoning-ceiling-review.json)
+
 **Tandem storage.** The linked compiler tree now has a reversible, scoped
 allocation test. The disposable NTFS sample used **2.25 MiB** plain and
 **0.65 MiB** compressed and round-tripped every sampled byte. The first

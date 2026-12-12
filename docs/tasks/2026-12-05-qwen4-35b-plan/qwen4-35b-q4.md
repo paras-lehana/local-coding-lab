@@ -1,5 +1,27 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · verified archived 512-token reasoning ceiling.** These four
+selected paired trials match the initial request once the ceiling is removed,
+as well as the native argument hash. The file workflow diverges after the
+initial request. Later tool use increased from six verified returns to seven.
+The native traces confirm 512 in every capped turn. The eight runs closed
+their owned Jobs, and the archive review did not launch a model.
+
+| Task | Default high without explicit ceiling | Default high with 512 | Quality of capped answer |
+|---|---|---|---|
+| TTL/LRU | Complete, 1,012.422 s | Complete, 355.125 s | Markdown fence. Unchanged inner code passed 34/34 frozen checks. |
+| Streaming CSV | Length limit, zero visible code, 767.266 s | Complete, 302.437 s | Markdown fence. Unchanged inner code passed 75/120. |
+| Two-file invoice | Length limit, zero visible code, 692.859 s | Complete, 501.125 s | Strict JSON. Frozen grader screened the source. Scoped diagnostic 8/15, with half-cent errors. |
+| Linked instructions | Length limit during JSON, 986.640 s | Complete, 832.016 s | Strict JSON, 9/9 facts and 8/8 citations, with correct absence. |
+
+The baseline TTL/LRU also passed 34/34 in the separate diagnostic that allowed
+one additional standard-library import. Each arm had its own paging and
+startup environment. For the next admitted editor comparison, keep high/512
+as the reference. Hold model, verified files and visible output allowance
+fixed when comparing the other effort settings. Include CSV and invoice
+again after the original changed-rule save, since both exercises finished
+under the cap and still had behavior defects. [Archive and grader pins](../../../reports/2026-12-13-qwen4-q4-matched-reasoning-ceiling-review.json)
+
 **12 December · measure the Continue restart admissions.** The portable VS Code 1.149 workbench opened its owned debugger after readings of **4.60** and **4.55 GiB**. It reached the memory guard before capturing the changed-rule request. The scoped window closed and the same native admission watcher resumed. The trial using the installed VS Code 1.150 image never launched. The 34 samples peaked at **4.35 GiB** against the **4.50 GiB** startup floor. No model requests or new quality scores were added. [Exact admissions and cleanup](../../../reports/2026-12-12-qwen4-continue-archive-editor-memory-admissions.json)
 
 
