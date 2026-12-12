@@ -1,0 +1,52 @@
+{
+  "schema": "local-coding-lab-gpt-oss-sql-source-review-v1",
+  "date": "2026-12-12",
+  "case": "sql-islands-low",
+  "native_closeout_pending_at_review": true,
+  "benchmark": "frozen-coding-v1/sql_islands",
+  "reviewed_selection": {
+    "kind": "fence",
+    "index": 0
+  },
+  "strict_source_format_pass": false,
+  "isolated_grade": null,
+  "case_sha256": "6a9c330bab86b100f72ad1ca849b4774a92a943b7ace5849e177135933bf0b44",
+  "request_sha256": "1795e15a2b8fee99caae60ce64fa768a0cc624d4ae0af93a9c362a26ba03d382",
+  "response_sha256": "edf39550280b74e7e13a94b9c1e4900ff89733d3fc8f0541faaf6ee2691bbcba",
+  "stream_sha256": "7a4a6aadb30773d15e36c3a78698e3fbb5a11566096decc4c5fe01ac2940323b",
+  "visible_sha256": "e7d8ba14d33eede5c7e577f14b2ce278a03dfb3dfde08813515f863d88da0ddf",
+  "unchanged_inner_sha256": "0af7d7d37771ac4a047df69bca67adcac59c054b7a9541a59e2b4abfa547a1ee",
+  "context_tokens": 4096,
+  "reasoning_effort": "low",
+  "native_timing": {
+    "cache_n": 0,
+    "prompt_n": 165,
+    "prompt_ms": 35046.667,
+    "prompt_per_token_ms": 212.40404242424242,
+    "prompt_per_second": 4.7080083250141875,
+    "predicted_n": 407,
+    "predicted_ms": 370736.153,
+    "predicted_per_token_ms": 913.1432339901478,
+    "predicted_per_second": 1.095118446676011
+  },
+  "wire_timing": {
+    "wall_seconds": 405.85899999999674,
+    "finish_reason": "stop",
+    "first_event_seconds": 35.125,
+    "first_content_seconds": 228.34400000001187,
+    "error": null
+  },
+  "usage": {
+    "completion_tokens": 407,
+    "prompt_tokens": 165,
+    "total_tokens": 572,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "findings": [
+    "Whole reply has a Markdown SQL fence, which fails the frozen query-only format.",
+    "The window compares only to LAG(end). With intervals (0,10), (2,3), and (8,9), the last start is compared to 3 even though the first interval covers it. The intended union is (0,10)."
+  ],
+  "paging_evidence": "reports/2026-12-12-gpt-oss20b-low-sql-decode-paging-window.json"
+}

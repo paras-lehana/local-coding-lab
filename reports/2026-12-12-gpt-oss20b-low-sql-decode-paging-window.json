@@ -1,0 +1,178 @@
+{
+  "schema": "local-coding-lab-process-decode-paging-v1",
+  "date": "2026-12-12",
+  "scope": "Live GPT-OSS 20B low-effort frozen SQLite decode",
+  "preflight": "reports/2026-12-12-gpt-oss20b-harmony-sql-effort-preflight.json",
+  "preflight_sha256": "89a6e02c7cdbadc823d1860724d4dfcd4d4039213530bdc5592741309c47fd1d",
+  "request_sha256": "1795e15a2b8fee99caae60ce64fa768a0cc624d4ae0af93a9c362a26ba03d382",
+  "native_command_sha256": "968ff3a28ae5ef23e348a5a468e947fd719d04bb38256137175c24358171f749",
+  "sampling_receipt_sha256": "e55acdc08558a35f3c3a0154b3296e944e939eecf8971f5598a41f3547491c86",
+  "served_input_tokens": 165,
+  "working_set_ceiling_gib": 2.5,
+  "window_request_ages_seconds": [
+    331.888884,
+    335.343803,
+    338.715497,
+    342.13371,
+    345.450464,
+    348.816659,
+    352.145591
+  ],
+  "sample_count": 7,
+  "median_available_memory_standby_share_percent": 99.42729736107607,
+  "summary": {
+    "process_faults_per_second": {
+      "minimum": 378948,
+      "median": 410105,
+      "maximum": 449523
+    },
+    "process_accounted_io_read_bytes_per_second": {
+      "minimum": 0,
+      "median": 0,
+      "maximum": 0
+    },
+    "windows_page_reads_per_second": {
+      "minimum": 1152,
+      "median": 2244,
+      "maximum": 3052
+    },
+    "windows_pages_input_per_second": {
+      "minimum": 10024,
+      "median": 19426,
+      "maximum": 27310
+    },
+    "windows_transition_faults_per_second": {
+      "minimum": 395896,
+      "median": 439095,
+      "maximum": 464103
+    },
+    "volume_read_bytes_per_second": {
+      "minimum": 39387730,
+      "median": 68689036,
+      "maximum": 107739220
+    },
+    "volume_write_bytes_per_second": {
+      "minimum": 15819,
+      "median": 38872,
+      "maximum": 87029
+    },
+    "process_private_resident_bytes": {
+      "minimum": 5332992,
+      "median": 31297536,
+      "maximum": 43646976
+    },
+    "windows_available_bytes": {
+      "minimum": 4970065920,
+      "median": 5088407552,
+      "maximum": 5108736000
+    },
+    "windows_standby_bytes": {
+      "minimum": 4938678272,
+      "median": 5053579264,
+      "maximum": 5090275328
+    }
+  },
+  "samples": [
+    {
+      "timestamp_utc": "2026-12-12T00:14:56.6830737Z",
+      "interval_seconds": 3.3416041,
+      "process_faults_per_second": 410105,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_page_reads_per_second": 2244,
+      "windows_pages_input_per_second": 17378,
+      "windows_transition_faults_per_second": 439095,
+      "volume_read_bytes_per_second": 66862681,
+      "volume_write_bytes_per_second": 87029,
+      "process_private_resident_bytes": 41250816,
+      "windows_available_bytes": 5096255488,
+      "windows_standby_bytes": 5074599936
+    },
+    {
+      "timestamp_utc": "2026-12-12T00:15:00.1379923Z",
+      "interval_seconds": 3.4597941,
+      "process_faults_per_second": 442151,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_page_reads_per_second": 2309,
+      "windows_pages_input_per_second": 17841,
+      "windows_transition_faults_per_second": 451802,
+      "volume_read_bytes_per_second": 68689036,
+      "volume_write_bytes_per_second": 74585,
+      "process_private_resident_bytes": 31297536,
+      "windows_available_bytes": 5108736000,
+      "windows_standby_bytes": 5090275328
+    },
+    {
+      "timestamp_utc": "2026-12-12T00:15:03.5096862Z",
+      "interval_seconds": 3.3718718,
+      "process_faults_per_second": 380600,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_page_reads_per_second": 2114,
+      "windows_pages_input_per_second": 20213,
+      "windows_transition_faults_per_second": 402759,
+      "volume_read_bytes_per_second": 39675890,
+      "volume_write_bytes_per_second": 38872,
+      "process_private_resident_bytes": 38076416,
+      "windows_available_bytes": 5033615360,
+      "windows_standby_bytes": 5004787712
+    },
+    {
+      "timestamp_utc": "2026-12-12T00:15:06.9278998Z",
+      "interval_seconds": 3.418313699999999,
+      "process_faults_per_second": 384425,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_page_reads_per_second": 1152,
+      "windows_pages_input_per_second": 10024,
+      "windows_transition_faults_per_second": 395896,
+      "volume_read_bytes_per_second": 39387730,
+      "volume_write_bytes_per_second": 28758,
+      "process_private_resident_bytes": 16863232,
+      "windows_available_bytes": 5088407552,
+      "windows_standby_bytes": 5056704512
+    },
+    {
+      "timestamp_utc": "2026-12-12T00:15:10.2446530Z",
+      "interval_seconds": 3.316731899999999,
+      "process_faults_per_second": 443831,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_page_reads_per_second": 2369,
+      "windows_pages_input_per_second": 24227,
+      "windows_transition_faults_per_second": 464103,
+      "volume_read_bytes_per_second": 96854704,
+      "volume_write_bytes_per_second": 29639,
+      "process_private_resident_bytes": 43646976,
+      "windows_available_bytes": 5097984000,
+      "windows_standby_bytes": 5053579264
+    },
+    {
+      "timestamp_utc": "2026-12-12T00:15:13.6108484Z",
+      "interval_seconds": 3.366091800000003,
+      "process_faults_per_second": 378948,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_page_reads_per_second": 2098,
+      "windows_pages_input_per_second": 19426,
+      "windows_transition_faults_per_second": 401733,
+      "volume_read_bytes_per_second": 73544224,
+      "volume_write_bytes_per_second": 15819,
+      "process_private_resident_bytes": 5332992,
+      "windows_available_bytes": 4970065920,
+      "windows_standby_bytes": 4938678272
+    },
+    {
+      "timestamp_utc": "2026-12-12T00:15:16.9397802Z",
+      "interval_seconds": 3.3286798999999974,
+      "process_faults_per_second": 449523,
+      "process_accounted_io_read_bytes_per_second": 0,
+      "windows_page_reads_per_second": 3052,
+      "windows_pages_input_per_second": 27310,
+      "windows_transition_faults_per_second": 461721,
+      "volume_read_bytes_per_second": 107739220,
+      "volume_write_bytes_per_second": 65217,
+      "process_private_resident_bytes": 29016064,
+      "windows_available_bytes": 5065785344,
+      "windows_standby_bytes": 5039284224
+    }
+  ],
+  "intervention": false,
+  "limits": "Process faults include in-memory transition faults. Windows paging and E volume traffic are host-wide. The overlap is consistent with paging during decode and does not attribute all disk traffic to the checkpoint.",
+  "next_control": "Repeat the exact low-effort request from a fresh scope with the current 2.5 GiB and an admitted larger resident ceiling. Track system and exact weight-volume counters at matching decode phases."
+}
