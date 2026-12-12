@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-12",
+  "checkpoint": "NVIDIA Nemotron 3.5 Bolt 74B-A9B",
+  "artifact": {
+    "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/resolve/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+    "bytes": 22018326528,
+    "revision": "e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246",
+    "sha256": "91d63363e782c8a3d5f4be42816eba8e0d42dd2530bd07a7d0d2dc440599af75"
+  },
+  "suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "renderer_sha256": "aa89265b83a55e97a6860cb261566d8b9c19bcf55740669a188bb2a46f0a4385",
+  "embedded_template_sha256": "6521afc75afb0661e3558e7e6dee5f2d15de8be1c4dece8171935e778ea283f4",
+  "operator_sha256": "64fdba33f8154cb3c088cc1ef419b55796e3d755e92fbab4697c3b935617e719",
+  "first_reply_profile": {
+    "native_args_sha256": "d2cf0eefa4a5fc74e571c24bd34ae3c0eb5b664faea01fe6cdba43abaa2f217a",
+    "memory_floors": {
+      "load_min_ram_free_gib": 6.625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    }
+  },
+  "workloads": {
+    "frozen-sql-islands": {
+      "off": {
+        "payload_sha256": "06b032efd81cfcbc40968486a636abf074e49c439c2dad43a07e6adf496f6e20",
+        "render_sha256": "2fe8345e1ef2d4b68ecd61471a1248682833bdf6541a8a82f1f2689c5528f9b6",
+        "template_kwargs": {
+          "enable_thinking": false,
+          "medium_effort": false
+        }
+      },
+      "on": {
+        "payload_sha256": "8377f3182a4fe5df2cbaebc25f36f8244f8f1c887c0fe14126155d4b31fb970a",
+        "render_sha256": "e4cafa9d221641fecf5825253105b5fa3b554c86b77fc26679cab9d5d5b423ae",
+        "template_kwargs": {
+          "enable_thinking": true,
+          "medium_effort": false
+        }
+      },
+      "efficient": {
+        "payload_sha256": "6861600efc4bb2da84826886844497dc134489544d614b296d33759fb9d825d3",
+        "render_sha256": "8d937f4295e441dd59f3f63da3ca2e491527d5045960124c2d296836bf9ddfeb",
+        "template_kwargs": {
+          "enable_thinking": true,
+          "medium_effort": true
+        }
+      }
+    },
+    "supplied-changed-rule": {
+      "off": {
+        "payload_sha256": "1bc488d3ce92a7dfb709af8717a23fe622c775fc60598eda8ff3d1dd28f1b9c4",
+        "render_sha256": "edea22903ef230846b340b03ade6828269bec438b06ff73c4a5fe7317a27268b",
+        "template_kwargs": {
+          "enable_thinking": false,
+          "medium_effort": false
+        }
+      },
+      "on": {
+        "payload_sha256": "87bd753f5379611dad74f5ce8aee8a93e56f3b3983c061d01006719705ed58f3",
+        "render_sha256": "bf00ea3e6d0a5aa15867aa1ca51117fec20f6299a4d48ee9cdc29c1a577fa87c",
+        "template_kwargs": {
+          "enable_thinking": true,
+          "medium_effort": false
+        }
+      },
+      "efficient": {
+        "payload_sha256": "445b1297bc8c504191f654608d10788ec01f7ee22a832a2c9332afa03465eb76",
+        "render_sha256": "1c5c63988d6636a5a69d4030c8a234129c0bdec37aceaee1e42043aaec93b818",
+        "template_kwargs": {
+          "enable_thinking": true,
+          "medium_effort": true
+        }
+      }
+    }
+  },
+  "proof": {
+    "off_changes_only_assistant_suffix": true,
+    "efficient_inserts_one_user_marker": true,
+    "changed_tool_return_retained_in_every_arm": true,
+    "stale_tool_return_rejected": true,
+    "missing_efficiency_marker_rejected": true
+  },
+  "planned_native_comparison": {
+    "slot_capacity_tokens": 4096,
+    "cpu_resident_limit_gib": 2.5,
+    "sql_total_output_tokens": 2048,
+    "sql_whole_prompt_seconds": 1200,
+    "sql_cache_prompt": false,
+    "sql_seed": 73
+  },
+  "scope": "Six actual offline renders. No model requests or tools executed. Supplied tool-return history is distinct from autonomous file reads.",
+  "first_reply_dry_run": {
+    "verified_native_args_sha256": "d2cf0eefa4a5fc74e571c24bd34ae3c0eb5b664faea01fe6cdba43abaa2f217a",
+    "resident_limit_gib": 2.5,
+    "slot_capacity_tokens": 2048,
+    "cache_k_and_v": "f16",
+    "device": "CPU",
+    "controller_source_sha256": "f53511532770ad168213c2503d19e8961a572b90d03b259e9ef9a08423160b05",
+    "unverified_transfer_receipt_rejected": true,
+    "used_synthetic_receipt": true,
+    "actual_native_review_or_launch": false
+  }
+}
