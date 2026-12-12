@@ -1,0 +1,79 @@
+{
+  "schema": "local-coding-lab-lfm3-q4-whole-sql-and-serial-followups-v1",
+  "recorded_at": "2026-12-12T14:58:47+05:30",
+  "q4_exact_grade": {
+    "permit_sha256": "a6c7ce21923eb7d1a371ceb6df5e9f790faf1e4e1f41c843efd816601ffa1cf4",
+    "original_reply": {
+      "request_sha256": "0b09eeaf51ee75d74289e60d2f26a67f1d10e00e338d396b08101acb6cc91bf6",
+      "response_sha256": "a1b07485ea2de06421778a6635a7987a77b772217bcc7d2831c6a35b2f2030be",
+      "unchanged_query_candidate_sha256": "e22d2c7b11ff677754e8bb323a6cb7db6204f64708c241b36d36575c80ce0815",
+      "closed_job_sha256": "05c02a040a8ce75490c131ef8c75971455ca8144d8a025b771988b9b5550d5be"
+    },
+    "source_only_format_pass": false,
+    "scope": "unchanged entire visible answer",
+    "isolated_grade": {
+      "probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+      "outcome_sha256": "08f5ee9098a3c0d609bd4940f7722e4065c1b41c0d3fa977c7ff9ce51f2d894f",
+      "status": "graded",
+      "task_pass": false,
+      "checks_passed": 0,
+      "checks_run": 20,
+      "all_frozen_checks_reached": true
+    }
+  },
+  "grade_receipt_sha256": "7b524709ce77bf7ba44cddc671daeb1a0dd5082c3f741470cc5e84ff808e1b7b",
+  "checked_whole_reply": true,
+  "common_fixture_failure": "OperationalError: near \"But\": syntax error",
+  "native_fixtures_completed": 20,
+  "q6_and_qad_isolation_waiting": {
+    "receipt_sha256": "6e44bb26422c25bd0859a966d12dcd40492cd1bc42f092f6a68e7beaf0b544fd",
+    "pid": 70856,
+    "predecessor_pid": 57680
+  },
+  "ledger_recheck_waiting": {
+    "receipt_sha256": "139d97ae9134ab0b310fa6a21b5e844f8c82707d16319982418331df7f98f9b4",
+    "pid": 75256,
+    "predecessor_pid": 70856
+  },
+  "retry_plan_sha256": "fbe16f8a000b2f02da4fb70dbc8831a909376f7c41bcb2a493e26d10973ed313",
+  "new_attempts_preflight": 24,
+  "publication_admission": {
+    "consecutive_samples": 2,
+    "required_available_ram_bytes": 5368709120,
+    "required_disk_bytes": 13555990528
+  },
+  "stable_settings": {
+    "source": "whole unmodified answer",
+    "sandbox": "pinned WSL isolation"
+  },
+  "bolt_e4b_native_dispatch": {
+    "verified_at": "2026-12-12T15:00:51+05:30",
+    "native_pid": 75224,
+    "resident_cap_gib": 2.0,
+    "admission_available_ram_gib": 6.0,
+    "case": "TTL/LRU, thinking off",
+    "question_sha256": "3383e1e24fb23965296b15aaa4bc9f1c4a565f6aa16e92aba92ae56d33110c61",
+    "registered_plan_sha256": "78e8548ee3b8a1fc3553057dd3fd7c5890c2673c37ef9db770bffbdd3c5132b6",
+    "request_sha256": "d370ecf38dea95c7cc2be02655e1431b44c2903a4904d52b6956d94f779882b1",
+    "render_sha256": "6d280d96df43eaf0142c5d92073372d38aec0d80540217a55e37c608d1651f15",
+    "rendered_tokens": 165,
+    "stream": {
+      "sse_records": 40,
+      "sse_verified_prefix_bytes": 12737,
+      "sse_prefix_sha256": "c1d1dd94a0d22797d3d0fa45ed0770885473e4a6f8e8a3a2d44accb51a0d64f4",
+      "sse_first_seconds": 4.421999999991385,
+      "sse_last_seconds": 53.14100000000326,
+      "first_visible_seconds": 4.421999999991385,
+      "first_reasoning_seconds": null,
+      "visible_characters": 132,
+      "reasoning_characters": 0,
+      "visible_sha256": "f9baa13996bc5ff04e8e0acf9e9b21531611b090a0996d8c69cb1c88c1116d30",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [],
+      "tool_fragments": 0,
+      "usage": null,
+      "timing": null
+    },
+    "isolated_behavior_grade": null
+  }
+}

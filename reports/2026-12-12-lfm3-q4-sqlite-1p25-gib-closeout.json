@@ -1,0 +1,77 @@
+{
+  "schema": "local-coding-lab-lfm3-q4-sqlite-1p25-cap-closeout-v1",
+  "recorded_at": "2026-12-12T14:58:08+05:30",
+  "equal_payload_render_and_launch_except_alias": true,
+  "all_visible_bytes_match_4gib_control": true,
+  "ref_1gib_report_sha256": "2fb01b4b405171c73484f014b3fbb6a0ca8082c1c7034962ad54fe27526bbfd4",
+  "ref_4gib_report_sha256": "b92c9b6b4a678bd56fce7916ce04b6ef3294b731ee4e6855cfa41adcf8372cc8",
+  "q4_1p25gib_case": {
+    "state": "incomplete",
+    "variant": "Q4_K_M",
+    "mode": "natural",
+    "request_sha256": "d732b8e95bd6a22c2652b940738a07bcbd2b7c0dbcf2af5c7f8d7d292001934c",
+    "render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+    "rendered_tokens": 120,
+    "stream": {
+      "sse_records": 3075,
+      "sse_verified_prefix_bytes": 966236,
+      "sse_prefix_sha256": "02d0f84d9246d3f65a2cea904d419000278ef99994bec0836e7051af476c281d",
+      "sse_first_seconds": 0.9690000000118744,
+      "sse_last_seconds": 182.20300000000861,
+      "first_visible_seconds": 0.9690000000118744,
+      "first_reasoning_seconds": null,
+      "visible_characters": 11976,
+      "reasoning_characters": 0,
+      "visible_sha256": "3ad8a9c68f31098531dace37eaaf4bf0ea458939055962c043dd394ea6a3141d",
+      "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finish_markers": [
+        "length"
+      ],
+      "tool_fragments": 0,
+      "usage": {
+        "completion_tokens": 3072,
+        "prompt_tokens": 120,
+        "total_tokens": 3192,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timing": {
+        "cache_n": 0,
+        "prompt_n": 120,
+        "prompt_ms": 902.801,
+        "prompt_per_token_ms": 7.523341666666667,
+        "prompt_per_second": 132.91965782049422,
+        "predicted_n": 3072,
+        "predicted_ms": 181235.429,
+        "predicted_per_token_ms": 59.015118528166724,
+        "predicted_per_second": 16.944810498393228
+      }
+    },
+    "drafts": {
+      "complete_fenced_sql_drafts": 21,
+      "distinct_exact_drafts": 19,
+      "first_draft_sha256": "8a2775f370be01cfb3230627396e560a7c2316280823f1507e74490d86b958ee"
+    },
+    "behavior_grade": null,
+    "finish": "length",
+    "outcome_error": "output_limit_or_empty_or_nonfinal_answer",
+    "case_sha256": "5cc29c24cc30ce423c5d8df15ba49e2858ddeacadccb3fa2454408904de0f3a0",
+    "response_sha256": "2390c14e7ddcc7817615ca7cfaf14e55f9dd2c9052df4a15df66cae6b0503a6d",
+    "wall_seconds": 182.20300000000861,
+    "closed_job_sha256": "0e683922ac8bc662b620e4fbeed1d0f15bfb7d2c50a1e67a0944fb2ff5130778"
+  },
+  "sampled_memory": {
+    "memory_samples": 132,
+    "peak_sampled_process_resident_gib": 1.2302017211914062,
+    "min_system_available_ram_gib": 5.072200775146484
+  },
+  "qwen4_table_admission": {
+    "outcome": "capacity-deferred",
+    "available_ram_samples": 21,
+    "max_available_ram_gib": 6.62762451171875,
+    "lightest_mode_min_gib": 7.0,
+    "result_sha256": "16e2dd9361e56a79673280b0a4a8a9917187b3c6ce56773b39abedc1b06c9c23"
+  },
+  "limits": "Windows weight residency and other workstation activity were not controlled between runs. No SQLite final has an isolated grade in this comparison."
+}
