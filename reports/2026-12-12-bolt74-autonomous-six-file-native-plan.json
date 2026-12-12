@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-12",
+  "operator_sha256": "bc7e441026f0a9c4963f06f10dec49aa6a59368389c0b521fd002aa2dca509e6",
+  "render_preflight_sha256": "82bd6134d021e12c7ff43524d2e7024f8d4905391ae9a4f412330024d1c6a493",
+  "profile": {
+    "runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+    "command_sha256": "02c47b6b2051198f34c1d1ddef650b1b9ec63770a97eea0fa29e36a275912921",
+    "working_set_ceiling_gib": 2.5,
+    "allocated_context_tokens": 8192,
+    "owned_job_seconds": 10000,
+    "memory_floors": {
+      "load_min_ram_free_gib": 6.65625,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "job_helper_sha256": "467a55c532c2a884af1ec3040f9906857c116d5d31d564c103cc25a237ace494"
+  },
+  "modes": [
+    "off",
+    "on",
+    "efficient"
+  ],
+  "output_tokens": 1024,
+  "deadline_seconds": 1200,
+  "input": "Original standard system message, exact six-file question and only the read-only fixture tool",
+  "parameter_control": "Only the requested thinking flags change across the three arms. Cold opening and caching for later tool turns are the same.",
+  "context_buffer_provision": "8K f16 has 32 MiB additional reserved KV in the admission estimate. Verify the actual allocation at load.",
+  "required_evidence": "Verify each live render and tokenizer budget. Count only matched exact source contents returned in successful calls. Independently review complete finals.",
+  "serial_predecessor_registration_sha256": "1cd513de5074ba52701c67d3f6e42642d1c2be96fcfccd2e4a8fd85f1390c767",
+  "requests_at_registration": 0
+}

@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-12",
+  "model": "NVIDIA Nemotron 3.5 Bolt 74B",
+  "embedded_template_sha256": "6521afc75afb0661e3558e7e6dee5f2d15de8be1c4dece8171935e778ea283f4",
+  "renderer_sha256": "aa89265b83a55e97a6860cb261566d8b9c19bcf55740669a188bb2a46f0a4385",
+  "frozen_question_sha256": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+  "frozen_source_map_sha256": "c3ce69eb5e2bbb77bb1fa2136ea648ed1f5f4abc24fc82ab8b296d2baf0c9dce",
+  "first_request_from_original_benchmark_worker_sha256": "6a5f2300a8e81342e412fcf18c533f7159c863477eafc852db2156db53e786c0",
+  "worker_source_sha256": "73d227075eef536e2a56dabf66808d5e5941c5da80748c9e3e5e4e720cb834a1",
+  "operator_sha256": "2216ad73fe9df1adc565806d0c15ac5905427813e58d856ef078c72411f8e2da",
+  "comparisons": {
+    "system-opening": {
+      "off_changes_only_generation_suffix": true,
+      "on_equals_efficient_bytes": false
+    },
+    "system-after-root": {
+      "off_changes_only_generation_suffix": true,
+      "on_equals_efficient_bytes": false
+    },
+    "user-prefix-opening": {
+      "off_changes_only_generation_suffix": true,
+      "on_equals_efficient_bytes": false
+    },
+    "user-prefix-after-root": {
+      "off_changes_only_generation_suffix": true,
+      "on_equals_efficient_bytes": false
+    }
+  },
+  "renders": {
+    "system-opening-off": {
+      "mode": "off",
+      "layout": "system",
+      "turn": "opening",
+      "request_sha256": "2464b539523ed7a9039f2a038e93d09c025996e362a3e5e2066c83b68b7d8d41",
+      "render_sha256": "b3759ba3d83000fc2b9752b0abac54494260083690f47c0f3a5a1e4196a90d80",
+      "render_utf8_bytes": 2813,
+      "efficient_marker_count": 0,
+      "exact_frozen_root_return_present": false
+    },
+    "system-opening-on": {
+      "mode": "on",
+      "layout": "system",
+      "turn": "opening",
+      "request_sha256": "e670b7e0f378adadf95b9cc972e13e110a5da5da13c423081688a2d680e48c10",
+      "render_sha256": "04999b81485e6593eaef5d99873ee6b095cbc3e3e556d35c7215e7d71cf01e5a",
+      "render_utf8_bytes": 2806,
+      "efficient_marker_count": 0,
+      "exact_frozen_root_return_present": false
+    },
+    "system-opening-efficient": {
+      "mode": "efficient",
+      "layout": "system",
+      "turn": "opening",
+      "request_sha256": "015c3e5bb6ca2729b8cd205f1867b0c3964c1721ee6af86b618f94fc24b11eac",
+      "render_sha256": "11073adda84d2987b2c9630a1fb453783dd4decdd2ed14b589006dcbfc70baf6",
+      "render_utf8_bytes": 2837,
+      "efficient_marker_count": 1,
+      "exact_frozen_root_return_present": false
+    },
+    "system-after-root-off": {
+      "mode": "off",
+      "layout": "system",
+      "turn": "after-root",
+      "request_sha256": "9b1eae1336a6456acf25969ea0872b19def5110f27d0ceab2c0b68d5431db684",
+      "render_sha256": "f10c1b080bc6f3be2d682e54c81eb4b686614aea497831ef635d958ef5a8a5f2",
+      "render_utf8_bytes": 3763,
+      "efficient_marker_count": 0,
+      "exact_frozen_root_return_present": true
+    },
+    "system-after-root-on": {
+      "mode": "on",
+      "layout": "system",
+      "turn": "after-root",
+      "request_sha256": "42fb974ae77ea8f4430b651fbc520dc3df34462c5c4cdcd315f574da728c3191",
+      "render_sha256": "ab61044832797ef75bb97512154947f98b3b7828e1373ec61e8a715a83d42830",
+      "render_utf8_bytes": 3756,
+      "efficient_marker_count": 0,
+      "exact_frozen_root_return_present": true
+    },
+    "system-after-root-efficient": {
+      "mode": "efficient",
+      "layout": "system",
+      "turn": "after-root",
+      "request_sha256": "00898fc03c2ef87ba1be50e0a40ae652f253cf1339d8409299336be2a22e612d",
+      "render_sha256": "3d2c7b92a74909a1b1844953200d4ac32dd961c5b8a8e6d2a89e4c157ad922d5",
+      "render_utf8_bytes": 3787,
+      "efficient_marker_count": 1,
+      "exact_frozen_root_return_present": true
+    },
+    "user-prefix-opening-off": {
+      "mode": "off",
+      "layout": "user-prefix",
+      "turn": "opening",
+      "request_sha256": "e44bb353388f7ec1f808244ff0f50e7db9096701dbee98000439fc49cac17f36",
+      "render_sha256": "63126ceeffb756df2461940b376ca7caa7df540431eda91e97e896de387152f3",
+      "render_utf8_bytes": 2813,
+      "efficient_marker_count": 0,
+      "exact_frozen_root_return_present": false
+    },
+    "user-prefix-opening-on": {
+      "mode": "on",
+      "layout": "user-prefix",
+      "turn": "opening",
+      "request_sha256": "c7d324366c64b04bf4e012c96e0fbf8e39e6c4f05bcf0d2e3f42b2f64f9724ca",
+      "render_sha256": "28bea7b3e31e355452f4fbc9b8d346df683aabe3ec04474f7a286cf2f4046f24",
+      "render_utf8_bytes": 2806,
+      "efficient_marker_count": 0,
+      "exact_frozen_root_return_present": false
+    },
+    "user-prefix-opening-efficient": {
+      "mode": "efficient",
+      "layout": "user-prefix",
+      "turn": "opening",
+      "request_sha256": "634246c136763e2835d64850f08176e7dabcfdef713bbe575b0b164d3eb87d7c",
+      "render_sha256": "48e27465d8dcead5b72121ff26fe84c10834306c0f0dede14263b105862490f6",
+      "render_utf8_bytes": 2837,
+      "efficient_marker_count": 1,
+      "exact_frozen_root_return_present": false
+    },
+    "user-prefix-after-root-off": {
+      "mode": "off",
+      "layout": "user-prefix",
+      "turn": "after-root",
+      "request_sha256": "9cbf7fbca813331ef2d2b3a57cc5b9bb76b9b4609d8f1b7f2dde2b62ba30927c",
+      "render_sha256": "2db939809c280119af8958acf7c088b9576b90bca66f69811433fe259377d2aa",
+      "render_utf8_bytes": 3763,
+      "efficient_marker_count": 0,
+      "exact_frozen_root_return_present": true
+    },
+    "user-prefix-after-root-on": {
+      "mode": "on",
+      "layout": "user-prefix",
+      "turn": "after-root",
+      "request_sha256": "3ebafabdcf7fe6220266f6ed1abda50c8f69ae909a2f2c9e699fc7f4ef4fe301",
+      "render_sha256": "64cc133759cd95ddf1928fe304fbc1672a45f929fb5624d16cc32e57ed423b7c",
+      "render_utf8_bytes": 3756,
+      "efficient_marker_count": 0,
+      "exact_frozen_root_return_present": true
+    },
+    "user-prefix-after-root-efficient": {
+      "mode": "efficient",
+      "layout": "user-prefix",
+      "turn": "after-root",
+      "request_sha256": "42effec50c290f1b9d78a888345bd81f98aa302af4c73c241a11c21f3ffc4bd6",
+      "render_sha256": "94d3dcfb9c52dd9bb20815e39af60e28ecb4097fa151d83cc828afb8e1685b42",
+      "render_utf8_bytes": 3787,
+      "efficient_marker_count": 1,
+      "exact_frozen_root_return_present": true
+    }
+  },
+  "controls": {
+    "output_tokens": 1024,
+    "planned_context_tokens": 4096,
+    "deadline_seconds": 1200,
+    "separate_user_role_control": true
+  },
+  "scope": "Opening and supplied exact root-tool return rendered offline. Actual discovery and answer quality await a native experiment.",
+  "inference_requests": 0
+}
