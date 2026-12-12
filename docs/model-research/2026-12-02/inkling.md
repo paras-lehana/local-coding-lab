@@ -1,5 +1,14 @@
 # Inkling 2: requested Small and separate Mini
 
+**13 December · IQ2 weight rotation verified.** The earlier removal receipt
+matches the exact **8,486,237,632-byte** portable weight and its retained
+restore pin. The file is absent from E:. Its original **4/34** Python result
+and capped **0/20** SQL result are now linked from the candidate checklist.
+For a quality comparison, the next positive evidence must come from an exact
+higher-precision native run or a new controlled IQ2 replay after restore.
+Actual editor saves, larger occupied inputs and vision remain open.
+[Exact prior removal and grading evidence](../../../reports/2026-12-13-inkling-iq2-retirement-receipt-review.json)
+
 **12 December · LookAtMyQuant 5.4 GB gains a CUDA path.** The current text tree is **5,377,589,094 bytes** including its steering artifact, with a separate **636,563,480-byte** vision file. The native PTX driver recognizes Ampere and calls the Windows NVIDIA driver DLL. The published 3080 tuning entry borrows a measured A4500 profile. Verify the pinned Windows toolchain, no-draft loader and three-pass graph before downloading. The ordinary 12.5 GiB reserve puts the text-only transfer at **17.51 GiB free** plus runtime scratch. Under fresh GPU admission, start with one 2K slot and full vocabulary. Compare small literal, SQLite, TTL/LRU and six-file completion against the portable IQ2/UD-Q4 and Strata SQ-10 as separate deployments. Hold the pack fixed for KV or drafter controls. The article's Mac timing and publisher CUDA evaluation are external evidence. [Pinned files and source](../../../reports/2026-12-12-inkling-lamq-cuda-and-qwen4-publisher-inventory.json) · [Model revision](https://huggingface.co/shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-5.4GB/tree/fe2cabf23719a4b629484d00ea39cff76453ac5f)
 
 **12 December.** Strata publishes an Inkling SQ-10 text pack of **10.47 GB** and a separate **0.637 GB** vision file. The engine advertises 4 GiB minimum startup and recommends 12 GiB for SQ-10. We pinned the exact files and verified the text pack's 4 KiB header. A full transfer needs about **22.25 GiB** free with the current disk reserve, against **12.86 GiB** measured. Qualify the exact NVIDIA engine and text pack at 4K with drafting off, then reuse the same pack for DSpark on/off. Use the released three-pass graph and preserve the separate native IQ2_XXS and conventional-precision controls. [Strata Inkling model card](https://huggingface.co/strata-engine/Inkling-2-Mini-Strata) [Pinned artifacts](../../../reports/2026-12-12-inkling-strata-and-bonsai-mtp-publisher-preflight.json)

@@ -1,5 +1,15 @@
 # Evidence records for every model
 
+**13 December · reconcile six checkpoint checklists with their receipts.**
+The roster verifies **82 distinct checklist reports** and **53 distinct
+response reports** across **58 checkpoints with native replies**. Inkling's
+two isolated failures and its exact retirement receipt are now linked. Both
+restored compact Qwen precisions are explicitly queued. Qwen4 and Bonsai
+keep their known-path grades and the open root-only follow-up. The audit also
+counts report pins and explicit `not-tried` annotations by axis, including
+**44** models with `not-tried` recorded for the latest VS Code test. **Zero
+expanded checklists are complete.** [Reconciliation and counts](../reports/2026-12-13-checklist-reconciliation.json)
+
 **12 December · recheck the tracked checklist evidence.** Bolt E4B’s latest matched context and batch results, Sarvam’s compact coding and Hindi controls, GPT-OSS’s guided file trial and Qwen4’s current IDE deferral are reflected in the roster. The verifier still finds **58** native-response checkpoints and **zero** fully closed expanded checklists. [Current roster](../catalog/candidate-roster-50.json)
 
 **12 December · reconcile current checklist evidence.** The audit verifies **58** native-response identities and **31** distinct checklist reports. All expanded checklists remain open. **48** roster rows record the latest live VS Code exercise as untried. The other ten describe a range from launch deferral to a verified saved edit. Current Bolt E4B coding, source-length calibration, GPT-OSS tool registration and Qwen4 source and table checks are now pinned in the roster. A registered run stays open until its native or editor result is recorded. [Checklist counts and updated evidence](../reports/2026-12-12-checklist-audit-and-live-editor-gap.json)

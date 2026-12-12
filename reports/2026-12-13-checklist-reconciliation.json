@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-13",
+  "scope": "Evidence reconciliation for six checkpoint checklists",
+  "roster_sha256_before": "66cf5bf0b0d11513a11007bce2f72dde5a5e46e4892f10ffd7e4857aff3b21d6",
+  "roster_sha256_after": "9994b811d74b0c108b6dd7e554deb8fd231bb32501a5555c9b980f05ceac3d45",
+  "native_reply_checkpoints": 58,
+  "fully_completed_expanded_checklists": 0,
+  "verified_response_reports": 53,
+  "verified_distinct_checklist_reports_before": 75,
+  "verified_distinct_checklist_reports_after": 82,
+  "axis_counts": {
+    "artifact_identity": {
+      "exact_report_pin": 9,
+      "recorded_not_tried": 0
+    },
+    "native_response": {
+      "exact_report_pin": 11,
+      "recorded_not_tried": 0
+    },
+    "actual_file_grounding": {
+      "exact_report_pin": 16,
+      "recorded_not_tried": 2
+    },
+    "common_coding": {
+      "exact_report_pin": 19,
+      "recorded_not_tried": 0
+    },
+    "long_context": {
+      "exact_report_pin": 13,
+      "recorded_not_tried": 0
+    },
+    "useful_precision_and_settings": {
+      "exact_report_pin": 15,
+      "recorded_not_tried": 0
+    },
+    "model_specific_usp": {
+      "exact_report_pin": 8,
+      "recorded_not_tried": 1
+    },
+    "live_vscode_latest": {
+      "exact_report_pin": 5,
+      "recorded_not_tried": 44
+    },
+    "seeds_and_held_out": {
+      "exact_report_pin": 1,
+      "recorded_not_tried": 8
+    },
+    "report_retirement_review": {
+      "exact_report_pin": 9,
+      "recorded_not_tried": 0
+    }
+  },
+  "axis_counts_scope": "Exact report pins and literal not-tried annotations are independent counts, not completeness or coverage grades.",
+  "supporting_reports": {
+    "bonsai_frozen_ttl_lru_grade": {
+      "evidence_reference": "reports/2026-12-07-bonsai-2p5-ptq1-gpu30-ttl_lru512.json",
+      "evidence_sha256": "df22493b5ad610289bb77cf4f6018a0ff8f572b0650b0bd7b19a181a69cf2265"
+    },
+    "inkling_original_python_grade": {
+      "evidence_reference": "reports/2026-12-11-inkling-mini-iq2-cpu4k-frozen-code-reviewed.json",
+      "evidence_sha256": "8ec96bf6590dadcdfc79924b24cdfa844003085e4aa9633b2c4b085dd7ff0907"
+    }
+  },
+  "new_model_requests": 0,
+  "new_grades": 0,
+  "updated_pins": {
+    "M14": {
+      "report_retirement_review": {
+        "evidence_reference": "reports/2026-12-13-strata-mtp-cache-rotation-and-qwen35-q8.json",
+        "evidence_sha256": "7429262af0849ae6acb906fb0ab7d216d5d76f989afcd660d9c8005755a81461"
+      }
+    },
+    "M26": {
+      "artifact_identity": {
+        "evidence_reference": "reports/2026-12-13-inkling-iq2-retirement-receipt-review.json",
+        "evidence_sha256": "9a05005532ae7f3e71868ab2618767abfcc31b57211b07055db0c6270fb7c483"
+      },
+      "common_coding": {
+        "evidence_reference": "reports/2026-12-11-inkling-mini-sql-cap128-780s-reviewed.json",
+        "evidence_sha256": "3f063598629b4e10f88be88ee93fccb533ba621fef80ba4ea6aa55738d188cce"
+      },
+      "actual_file_grounding": {
+        "evidence_reference": "reports/2026-12-10-inkling-iq2-cpu4k-real-linked-files.json",
+        "evidence_sha256": "7e28aa78fa05995459afc93bc9607350e68a444d4b0dfee2866e306a585dca7f"
+      },
+      "native_response": {
+        "evidence_reference": "reports/2026-12-10-inkling-cpu2k-low-post-watchdog-native.json",
+        "evidence_sha256": "d85d7ad766a9c98a662a6cf35a9ded56b5a2b997f40dc7743688595cf1573a83"
+      },
+      "useful_precision_and_settings": {
+        "evidence_reference": "reports/2026-12-11-inkling-mini-cpu4k-sql-delivery-controls-measured.json",
+        "evidence_sha256": "008d7cca318100ef0e90a04aee62b6cfedade3975ddf6bcc27d17fdbfc0b8f12"
+      },
+      "report_retirement_review": {
+        "evidence_reference": "reports/2026-12-13-inkling-iq2-retirement-receipt-review.json",
+        "evidence_sha256": "9a05005532ae7f3e71868ab2618767abfcc31b57211b07055db0c6270fb7c483"
+      }
+    },
+    "M27": {
+      "artifact_identity": {
+        "evidence_reference": "reports/2026-12-13-strata-mtp-cache-rotation-and-qwen35-q8.json",
+        "evidence_sha256": "7429262af0849ae6acb906fb0ab7d216d5d76f989afcd660d9c8005755a81461"
+      },
+      "common_coding": {
+        "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q8-archived-coding-failures.json",
+        "evidence_sha256": "dcb4697b598bdc7252a1f57558481d355081b4c37072ddd2e7830a62f4dbebeb"
+      },
+      "useful_precision_and_settings": {
+        "evidence_reference": "reports/2026-12-13-strata-mtp-cache-rotation-and-qwen35-q8.json",
+        "evidence_sha256": "7429262af0849ae6acb906fb0ab7d216d5d76f989afcd660d9c8005755a81461"
+      },
+      "report_retirement_review": {
+        "evidence_reference": "reports/2026-12-13-strata-mtp-cache-rotation-and-qwen35-q8.json",
+        "evidence_sha256": "7429262af0849ae6acb906fb0ab7d216d5d76f989afcd660d9c8005755a81461"
+      }
+    },
+    "M53": {
+      "actual_file_grounding": {
+        "evidence_reference": "reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json",
+        "evidence_sha256": "38da8b2764893e387dd684cb7ee9244e1999c0a26194fd81a0b4302fe0925289"
+      }
+    },
+    "M54": {
+      "native_response": {
+        "evidence_reference": "reports/2026-12-07-bonsai-2p5-ptq1-gpu30-gpu40-qualification-pair.json",
+        "evidence_sha256": "003fc1809db9e2b47317b4daea8db59c96a5aba24be9fb62573c49ed46995022"
+      },
+      "actual_file_grounding": {
+        "evidence_reference": "reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json",
+        "evidence_sha256": "38da8b2764893e387dd684cb7ee9244e1999c0a26194fd81a0b4302fe0925289"
+      },
+      "common_coding": {
+        "evidence_reference": "reports/2026-12-07-bonsai-2p5-gpu30-ttl-nan-diagnostic.json",
+        "evidence_sha256": "8eeb01f994ab276ae18daeb4ed6e44f2ee2c953d1d36fb2b6256148e99ca639d"
+      },
+      "long_context": {
+        "evidence_reference": "reports/2026-12-07-bonsai-2p5-ptq1-gpu40-context1k-cpuf16.json",
+        "evidence_sha256": "babfd4e5837845b001378ca3c2effc8b2fefb852039812ee2cc5ed3f90203d2a"
+      },
+      "model_specific_usp": {
+        "evidence_reference": "reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json",
+        "evidence_sha256": "38da8b2764893e387dd684cb7ee9244e1999c0a26194fd81a0b4302fe0925289"
+      }
+    },
+    "M58": {
+      "report_retirement_review": {
+        "evidence_reference": "reports/2026-12-10-inkling-exact-rotation-and-flint-admission.json",
+        "evidence_sha256": "6aa32e3ccc09544c76e050d70235897b9db9e448b8750111b3e51e58bef368a2"
+      }
+    }
+  }
+}

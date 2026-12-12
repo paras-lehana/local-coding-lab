@@ -677,7 +677,7 @@
         "model_specific_usp": "partial-or-not-tried",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "Both raw Q2 shard restore pins are recorded. The last remaining local shard was exactly rehashed before retirement. The open native benchmarks stay on the checklist.",
+        "report_retirement_review": "The raw Q2 shard set has exact restore pins. The older Strata draft expert cache was reproduced byte for byte and retired. Restore it from its retained GGUF for the legacy MTP arm. Native comparisons remain open.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-10-26-flash-next/2026-10-26-flash-next-v0.10.0.md",
@@ -704,8 +704,8 @@
           "evidence_sha256": "48035c9aa2a83e1b1f711b859c9fda73b973f4215c5f83dcc6b3ffe4610bc387"
         },
         "report_retirement_review": {
-          "evidence_reference": "reports/2026-12-10-flash-q2-remaining-shard-rotation.json",
-          "evidence_sha256": "4c65f2f374ee4062827a89d87df9c84f212ae7d3f279a236e1bc1f5d2aab83fe"
+          "evidence_reference": "reports/2026-12-13-strata-mtp-cache-rotation-and-qwen35-q8.json",
+          "evidence_sha256": "7429262af0849ae6acb906fb0ab7d216d5d76f989afcd660d9c8005755a81461"
         }
       }
     },
@@ -1450,16 +1450,16 @@
       "test_question": "Looped model long-source retention and separate vision-document grounding",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "Exact portable IQ2_XXS size and SHA-256 fully verified. Pinned author GGUF and alternate packs remain distinct.",
+        "artifact_identity": "Exact portable IQ2_XXS produced native replies after a full SHA-256 check. The exact weight is retired with a preserved restore pin. The author GGUF and other packs remain distinct.",
         "native_response": "Two exact completed literals. READY 33.05 s, Hindi path 112.56 s.",
         "actual_file_grounding": "Six exact file bodies reached the final 1,789-token request. The 1,200 s deadline ended the reasoning stream with zero visible answer characters. No fact or citation grade.",
-        "common_coding": "see-model-report-or-not-tried",
+        "common_coding": "Original TTL/LRU passed 4/34. The original SQL timed out before visible code. The capped SQL finished in 282.94 s and passed 0/20. Other frozen tasks remain unrun.",
         "long_context": "Measured 264 MiB f16 attention at 2K and 328 MiB at 4K, with 3.66 MiB recurrent state in both. Configured capacity and occupied recall remain separate.",
-        "useful_precision_and_settings": "Matched minimal, high and xhigh at 1.5 GiB all passed both literals. Exact English times were 33.05, 48.11 and 50.81 s. More precision, drafting and alternative placement remain open.",
+        "useful_precision_and_settings": "Native minimal, high and xhigh each passed the literal pair. On the matched SQL delivery screen, native none still reasoned. The 128-token ceiling made SQL visible. Ordinary higher precision, KV and drafting trials remain open.",
         "model_specific_usp": "Three-pass portable loop model copied the exact Hindi path and discovered all six sources. Its visible final, code and vision checks remain open.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "pending-for-current-campaign",
+        "report_retirement_review": "Verified the closed IQ2_XXS removal receipt and current absent file. Restore pin and both isolated coding grades are preserved. Higher precision, full editor work and context remain open.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-02/inkling.md",
@@ -1474,6 +1474,32 @@
             "expected_sha256": "2f953a44281cf861b19ccfdb2ce65f7648e1e92bda4af3729893604fd907c544"
           }
         ]
+      },
+      "checklist_evidence": {
+        "artifact_identity": {
+          "evidence_reference": "reports/2026-12-13-inkling-iq2-retirement-receipt-review.json",
+          "evidence_sha256": "9a05005532ae7f3e71868ab2618767abfcc31b57211b07055db0c6270fb7c483"
+        },
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-11-inkling-mini-sql-cap128-780s-reviewed.json",
+          "evidence_sha256": "3f063598629b4e10f88be88ee93fccb533ba621fef80ba4ea6aa55738d188cce"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-10-inkling-iq2-cpu4k-real-linked-files.json",
+          "evidence_sha256": "7e28aa78fa05995459afc93bc9607350e68a444d4b0dfee2866e306a585dca7f"
+        },
+        "native_response": {
+          "evidence_reference": "reports/2026-12-10-inkling-cpu2k-low-post-watchdog-native.json",
+          "evidence_sha256": "d85d7ad766a9c98a662a6cf35a9ded56b5a2b997f40dc7743688595cf1573a83"
+        },
+        "useful_precision_and_settings": {
+          "evidence_reference": "reports/2026-12-11-inkling-mini-cpu4k-sql-delivery-controls-measured.json",
+          "evidence_sha256": "008d7cca318100ef0e90a04aee62b6cfedade3975ddf6bcc27d17fdbfc0b8f12"
+        },
+        "report_retirement_review": {
+          "evidence_reference": "reports/2026-12-13-inkling-iq2-retirement-receipt-review.json",
+          "evidence_sha256": "9a05005532ae7f3e71868ab2618767abfcc31b57211b07055db0c6270fb7c483"
+        }
       }
     },
     {
@@ -1509,24 +1535,24 @@
       "test_question": "Tiny standalone control and optional later draft; draft speed and standalone quality separate",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "Q8_0 was rehashed before retirement and has an immutable restore pin. The full 639,029,504-byte Q6_K artifact is installed and SHA-256 verified.",
+        "artifact_identity": "Q8_0 and Q6_K are both installed and full-hash verified. The restored Q8 exactly matches the earlier retired artifact.",
         "native_response": "CPU0 Q8_0 greeting and supplied context responses observed in the 16K slot.",
         "actual_file_grounding": "The native file run made zero successful reads and claimed all six. The outer Markdown fence fails the raw JSON contract.",
-        "common_coding": "Eight original frozen tasks failed their isolated grade. Three outputs truncated and the worker-pool grader exhausted its heap. The exact worker-pool source accepts Infinity and NaN. Its bounded isolated retry remains open.",
+        "common_coding": "Eight isolated whole-task failures and four unscored outcomes. All five selected Python bodies parse. Three responses hit the output cap and the worker pool exhausted the isolated heap. The bounded pool retry and matched Q6 coding remain open.",
         "long_context": "The actual 1,029-token supplied-context case and changed-rule/omission controls ran in a 16K slot. Larger occupied context and physical occupied KV growth remain open.",
-        "useful_precision_and_settings": "Measured Q8_0 with CPU q8_0 KV and thinking off. Installed Q6_K matches all eight serialized tokenizer records, including vocabulary, merges and template. The greeting and four context requests are queued for the CPU-only build. Native Q6 replies, a fresh Q8 comparison on that build and other settings remain open.",
+        "useful_precision_and_settings": "The historical Q8_0 CPU q8_0 KV arm ran with thinking off. Both exact weights are staged for a shared CPU-only runtime with 18 matched request bodies. The five-case Q8 qualification waits behind Q6. New native results and the coding follow-up remain open.",
         "model_specific_usp": "Native compact CPU and supplied history measured. Hindi source/identifier tests and vision remain open.",
         "live_vscode_latest": "The checked Continue preparation deferred on Windows commit before the frontend. Actual UI request count, editor changes and freshness remain unmeasured.",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "Completed exact-file retirement after documenting the finite baseline. Open expanded tests, native trace, settings and restore pins are retained.",
+        "report_retirement_review": "Historical Q8 retirement is documented. Both Q8_0 and Q6_K are now retained for the same-runtime comparison. Expanded tests remain open.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md",
       "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
       "checklist_evidence": {
         "artifact_identity": {
-          "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q6-acquired-and-queued.json",
-          "evidence_sha256": "7b842cf6a23f2a6cb4915dee07cea4db130190f0a3c06a0481b775e3da407d18"
+          "evidence_reference": "reports/2026-12-13-strata-mtp-cache-rotation-and-qwen35-q8.json",
+          "evidence_sha256": "7429262af0849ae6acb906fb0ab7d216d5d76f989afcd660d9c8005755a81461"
         },
         "native_response": {
           "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
@@ -1537,24 +1563,24 @@
           "evidence_sha256": "3a2145a504b96ab534f5fcd9c0d1c4cd3420dabf382512fecf0202ab5f159369"
         },
         "common_coding": {
-          "evidence_reference": "reports/2026-12-13-qwen35-0p8b-worker-pool-source-and-grader-admission.json",
-          "evidence_sha256": "c4e27b9e638ea89d6d1a39bcebe27c5846295a84c42480a90a98741b2b8a44a0"
+          "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q8-archived-coding-failures.json",
+          "evidence_sha256": "dcb4697b598bdc7252a1f57558481d355081b4c37072ddd2e7830a62f4dbebeb"
         },
         "long_context": {
           "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
           "evidence_sha256": "f39a519f56c884618991085b1495b6b5452574a9bc7c6351deecdbcc0bd8e537"
         },
         "useful_precision_and_settings": {
-          "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q6-acquired-and-queued.json",
-          "evidence_sha256": "7b842cf6a23f2a6cb4915dee07cea4db130190f0a3c06a0481b775e3da407d18"
+          "evidence_reference": "reports/2026-12-13-strata-mtp-cache-rotation-and-qwen35-q8.json",
+          "evidence_sha256": "7429262af0849ae6acb906fb0ab7d216d5d76f989afcd660d9c8005755a81461"
         },
         "live_vscode_latest": {
           "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-ui-refusal.json",
           "evidence_sha256": "27d0a240177575b0ce0f047e8af588464b126d58bedccd4caa8d6e7524ebd6e5"
         },
         "report_retirement_review": {
-          "evidence_reference": "reports/2026-12-04-qwen35-0p8b-artifact-retirement.json",
-          "evidence_sha256": "f39de6a2195724fde15b2247353bf8cdab17843d117d0688c930e40ead44279f"
+          "evidence_reference": "reports/2026-12-13-strata-mtp-cache-rotation-and-qwen35-q8.json",
+          "evidence_sha256": "7429262af0849ae6acb906fb0ab7d216d5d76f989afcd660d9c8005755a81461"
         }
       }
     },
@@ -3104,7 +3130,7 @@
         "status": "incomplete",
         "artifact_identity": "done: all three GGUFs verified and loaded",
         "native_response": "done: guarded cold and repeated READY, plus exact CPU greetings at both 4 and 6 GiB working-set ceilings",
-        "actual_file_grounding": "Six exact reads, 9/9 facts and 8/8 grounded citations in the high/512 workflow. Changed live rule and expanded coverage remain open.",
+        "actual_file_grounding": "Six exact file sources, 9/9 facts and 8/8 citations. With all six paths supplied up front, Qwen4 still read the root, both linked instructions, then the policies in order. A root-only opener is staged. Live changed-rule delivery remains open.",
         "common_coding": "Frozen strict TypeScript passed 26/26 on this Q4 profile. More coding configurations and held-out checks remain open.",
         "long_context": "Cold, repeated and middle-edit requests completed at 12,267 occupied tokens. The 67-token omission check also completed. Larger occupied settings remain open.",
         "useful_precision_and_settings": "The matched Q4 archive has four complete finals with high/512 versus one without the explicit reasoning ceiling. Frozen behavior and format results differ by task. The full local IQ4_NL lookup-table digest matches the publisher's standalone table. Compiled same-table loading, the fixed-table Q4/Q5/Q6 comparison and the native effort sweep remain open.",
@@ -3119,8 +3145,8 @@
       "evidence_sha256": "0e75eecaef74d14105120b75abdf4dfd5e5a6820936598ff3c722612c2704929",
       "checklist_evidence": {
         "actual_file_grounding": {
-          "evidence_reference": "reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json",
-          "evidence_sha256": "78cb8532782c4ed669d6fc7eb24d59112c17d0b470729e4c352342d5de4b7e17"
+          "evidence_reference": "reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json",
+          "evidence_sha256": "38da8b2764893e387dd684cb7ee9244e1999c0a26194fd81a0b4302fe0925289"
         },
         "common_coding": {
           "evidence_reference": "reports/2026-12-06-qwen4-35b-q4-experts4-ts_validation3072-isolated-grade.json",
@@ -3176,11 +3202,11 @@
         "status": "incomplete",
         "artifact_identity": "fully locally verified",
         "native_response": "six exact native greetings across GPU30 and GPU40",
-        "actual_file_grounding": "six actual files; 8/9 typed facts and 7/8 grounded citations",
+        "actual_file_grounding": "Six exact source bodies, 8/9 facts and 7/8 citations. Bonsai requested all six advertised paths in its first turn, before it received the root. A root-only opener is staged.",
         "common_coding": "isolated TTL/LRU 34/34, source-format and supplemental NaN failures",
         "long_context": "997 actual tokens with all four f16 controls passed; CPU q8 replay interrupted",
         "useful_precision_and_settings": "three effort conditions and two GPU placements; higher quant and long-context tuning pending",
-        "model_specific_usp": "three-turn actual linked-file workflow delivered with one literal path error",
+        "model_specific_usp": "The three-turn known-path tool workflow finished and preserved the full read inventory. The final cache path substituted U+0905 for the source U+0906. Fresh source discovery and recovery remain open.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "not-tried",
         "report_retirement_review": "initial evidence published; weights retained",
@@ -3188,7 +3214,29 @@
       },
       "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md",
       "lineage_review": "Count the vendor-released agentic 2.5 checkpoint once. It shares the Qwen3.8 parent and Bonsai 2 ternary format. PTQ1_0, Q2_0, PQ2_0 and MTP are configuration variants of this release.",
-      "evidence_reference": "reports/2026-12-07-bonsai-2p5-ptq1-gpu30-qualification.json"
+      "evidence_reference": "reports/2026-12-07-bonsai-2p5-ptq1-gpu30-qualification.json",
+      "checklist_evidence": {
+        "native_response": {
+          "evidence_reference": "reports/2026-12-07-bonsai-2p5-ptq1-gpu30-gpu40-qualification-pair.json",
+          "evidence_sha256": "003fc1809db9e2b47317b4daea8db59c96a5aba24be9fb62573c49ed46995022"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json",
+          "evidence_sha256": "38da8b2764893e387dd684cb7ee9244e1999c0a26194fd81a0b4302fe0925289"
+        },
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-07-bonsai-2p5-gpu30-ttl-nan-diagnostic.json",
+          "evidence_sha256": "8eeb01f994ab276ae18daeb4ed6e44f2ee2c953d1d36fb2b6256148e99ca639d"
+        },
+        "long_context": {
+          "evidence_reference": "reports/2026-12-07-bonsai-2p5-ptq1-gpu40-context1k-cpuf16.json",
+          "evidence_sha256": "babfd4e5837845b001378ca3c2effc8b2fefb852039812ee2cc5ed3f90203d2a"
+        },
+        "model_specific_usp": {
+          "evidence_reference": "reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json",
+          "evidence_sha256": "38da8b2764893e387dd684cb7ee9244e1999c0a26194fd81a0b4302fe0925289"
+        }
+      }
     },
     {
       "roster_id": "M55",
@@ -3413,11 +3461,17 @@
         "model_specific_usp": "Hindi path copy and sentence completion observed. Independent bilingual rubric pending.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "not-tried",
-        "report_retirement_review": "pending",
+        "report_retirement_review": "The exact Base Q2_K file was hash-verified and retired with an immutable restore pin. Code, actual source use and context remain open.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-10/param1-7b-base-q2.md",
-      "evidence_reference": "reports/2026-12-10-param1-7b-base-q2-cpu-first-qualification.json"
+      "evidence_reference": "reports/2026-12-10-param1-7b-base-q2-cpu-first-qualification.json",
+      "checklist_evidence": {
+        "report_retirement_review": {
+          "evidence_reference": "reports/2026-12-10-inkling-exact-rotation-and-flint-admission.json",
+          "evidence_sha256": "6aa32e3ccc09544c76e050d70235897b9db9e448b8750111b3e51e58bef368a2"
+        }
+      }
     }
   ]
 }

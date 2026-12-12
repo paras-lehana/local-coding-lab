@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-13",
+  "scope": "Verify the exact prior Inkling IQ2 weight handoff for the live checklist",
+  "artifact": {
+    "filename": "Inkling-2-Mini-UD-IQ2_XXS.gguf",
+    "bytes": 8486237632,
+    "sha256": "2f953a44281cf861b19ccfdb2ce65f7648e1e92bda4af3729893604fd907c544",
+    "restore_url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/resolve/8078d149286eec7193795413b9e0643da6d11fa1/Mainline_Support/Inkling-2-Mini-UD-IQ2_XXS.gguf_file",
+    "restore_prefix_sha256": "527ee9a8eac07fc69af277c264ea5bf5c0f037c442b5c3336c18aa10d2096bd6"
+  },
+  "closed_retirement_receipt_sha256": "03f0ba524ca7ad378620786b6332bcce1dbc746dd86c93b83d07b5e22f4907f0",
+  "prior_removal_verified_full_local_sha256": true,
+  "prior_removal_deployment_configurations_checked": 6,
+  "disk_bytes_free_prior_to_removal": 6588788736,
+  "disk_bytes_free_after_removal": 15075020800,
+  "verified_weight_absent_at_review": true,
+  "original_ttl_lru_grade": {
+    "checks_passed": 4,
+    "checks_run": 34,
+    "report": "reports/2026-12-11-inkling-mini-iq2-cpu4k-frozen-code-reviewed.json",
+    "report_sha256": "8ec96bf6590dadcdfc79924b24cdfa844003085e4aa9633b2c4b085dd7ff0907"
+  },
+  "capped_sql_grade": {
+    "checks_passed": 0,
+    "checks_run": 20,
+    "report": "reports/2026-12-11-inkling-mini-sql-cap128-780s-reviewed.json",
+    "report_sha256": "3f063598629b4e10f88be88ee93fccb533ba621fef80ba4ea6aa55738d188cce"
+  },
+  "remaining": ["ordinary higher-precision comparison", "actual file final and editor save", "larger occupied context and source change", "vision", "expanded coding and held-out checks"],
+  "new_files_removed": 0,
+  "new_native_requests": 0
+}

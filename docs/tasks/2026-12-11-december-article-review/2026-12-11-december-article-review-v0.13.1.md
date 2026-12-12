@@ -7,10 +7,11 @@ Qwen, Prism, Thinking Machines, Strata and Tandem publisher material. The
 [article ledger](../../../articles.md#9-december-2026--eleven-articles-on-local-coding)
 summarizes every piece and records what transfers to Windows. The lab has
 **58 of 58 tracked checkpoint identities with native replies**, **1,707 sealed
-attempts across 1,810 configurations**, and **75 verified checklist
+attempts across 1,810 configurations**, and **82 verified checklist
 reports**. **Zero expanded checklists are complete.**
 [Roster and report pins](../../../catalog/candidate-roster-50.json)
 · [Canonical matrix](../../experiment-matrix.md)
+· [Checklist reconciliation](../../../reports/2026-12-13-checklist-reconciliation.json)
 
 | Metric | Measured lead or useful reference | Limitation |
 |---|---|---|

@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · reconcile the benchmark checklists against local receipts.**
+Updated six roster entries with exact status and evidence, including Inkling's
+retired file and grading results, Qwen3.5's restored Q8 control, and the
+incomplete known-path and editor follow-ups. Verified all report digests and
+kept the expanded campaign open. [Audit and pins](../reports/2026-12-13-checklist-reconciliation.json)
+
 **13 December · continue the file-workflow comparison.** Verified the exact
 archived Bonsai and Qwen4 tool calls, delivered bytes, reader order, output
 and timing. Recorded why six successful reads and a faster finish did not

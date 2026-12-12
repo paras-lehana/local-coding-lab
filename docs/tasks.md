@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · reconcile six checkpoint checklists.** Pinned seven additional
+distinct reports. Verified Inkling's prior exact-file removal, attached its
+Python and capped SQL grades, and corrected the restored compact Qwen Q8
+entry. Preserved the known-path versus discovery distinction for Qwen4 and
+Bonsai, the Flash draft-cache restore step, and the retired Param-1-7B pin.
+[Checklist audit](../reports/2026-12-13-checklist-reconciliation.json)
+
 **13 December · compare Bonsai and Qwen4 on the exact known-path task.**
 Reconstructed eight native turns, seven exact file returns per run, and both
 finals. Bonsai requested all six listed paths together and saved time in
