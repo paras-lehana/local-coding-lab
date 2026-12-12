@@ -2,7 +2,9 @@
 
 ## 12 December continuation checkpoint
 
-All eleven articles are summarized below and in the [article ledger](../../../articles.md#9-december-2026--eleven-articles-on-local-coding). The first-response survey reached **58/58** trained checkpoints. **Zero** have closed every expanded checklist item. The published matrix contains **1,577 attempts across 1,709 configurations**. A measured response, capacity deferral and isolated grade each have their own status. [Coverage audit](../../../reports/2026-12-12-checklist-audit-and-live-editor-gap.json) · [Published tables and CSVs](../../../reports/2026-12-12-experiment-tables-lfm3-sql-cohort-v1/index.md)
+All eleven articles are summarized below and in the [article ledger](../../../articles.md#9-december-2026--eleven-articles-on-local-coding). The first-response survey reached **58/58** trained checkpoints. **Zero** have closed every expanded checklist item. The published matrix contains **1,585 attempts across 1,712 configurations**. A measured response, capacity deferral and isolated grade each have their own status. [Coverage audit](../../../reports/2026-12-12-checklist-audit-and-live-editor-gap.json) · [Published tables and CSVs](../../../reports/2026-12-12-experiment-tables-lfm3-bolt-exact-coding-v1/index.md)
+
+**Current serial queue.** GPT-OSS 20B MXFP4 low verified all six exact file reads, then reached the **1,200 s** deadline with no visible answer. Three unsuccessful searches occupied **482.94 s** of the workflow. Medium began the same 489-token request on the same CPU memory profile. High follows. Stock Dhir's twelve unchanged outputs then await isolated grading and verified matrix publication. The queued low one-tool replay can show whether reducing the catalog changes final-answer delivery. [Closed low and native medium dispatch](../../../reports/2026-12-12-gpt-oss20b-low-six-files-deadline-and-medium-live.json) · [Controlled replay and publication queue](../../../reports/2026-12-12-gpt-oss-read-file-only-and-dhir-idle-publication-registered.json)
 
 ### Decisions for this workstation
 

@@ -1,0 +1,105 @@
+{
+  "schema": "local-coding-lab-gpt-oss-six-file-effort-native-closeout-v1",
+  "observed_at": "2026-12-12T16:59:48+05:30",
+  "model": "gpt-oss-20b",
+  "weight_quantization": "MXFP4",
+  "profile": {
+    "context_limit": 4096,
+    "parallel_slots": 1,
+    "placement": "CPU-only",
+    "key_cache_type": "f16",
+    "value_cache_type": "f16",
+    "resident_ceiling_gib": 2.0,
+    "ram_start_floor_gib": 6.0,
+    "ram_stop_floor_gib": 3.0,
+    "output_cap_per_turn": 1024,
+    "workflow_deadline_seconds": 1200
+  },
+  "low": {
+    "outcome": "deadline-without-visible-final",
+    "score_status": "unscored-incomplete",
+    "wall_seconds": 1200.094,
+    "completed_tool_turns": 9,
+    "calls": {
+      "read_file": 6,
+      "search_tools": 3
+    },
+    "exact_completed_file_deliveries_in_order": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md",
+      ".claude/CLAUDE.md",
+      "docs/policies/runtime.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md"
+    ],
+    "tool_searches": [
+      {
+        "query": "router",
+        "turn_seconds": 107.485,
+        "catalog_result": "No matching fixture tool."
+      },
+      {
+        "query": "hindi_status",
+        "turn_seconds": 89.765,
+        "catalog_result": "No matching fixture tool."
+      },
+      {
+        "query": "api_key",
+        "turn_seconds": 285.687,
+        "catalog_result": "No matching fixture tool."
+      }
+    ],
+    "tool_search_turn_seconds_total": 482.937,
+    "completed_turn_prompt_tokens": [
+      489,
+      729,
+      782,
+      962,
+      1016,
+      1209,
+      1381,
+      1559,
+      1795
+    ],
+    "incomplete_tenth_turn": {
+      "stream_records": 114,
+      "visible_final_characters": 0
+    },
+    "peak_resident_gib": 2.00003,
+    "peak_process_private_gib": 0.39059,
+    "lowest_available_host_ram_gib": 3.98581,
+    "owned_job_empty": true,
+    "monitor_event_inventory_unchanged": true,
+    "file_access_validation": "Exact fixture tool JSON with matching call IDs in wire requests followed by a completed native turn with matching observed and rendered token counts.",
+    "timing_interpretation": "Search-turn time includes prefill and generation. Removing those tool schemas can change later model choices and runtime. The sum is not a predicted speedup.",
+    "artifact_sha256": {
+      "result.json": "0a5df94f533785e84d5fa52dbcf20ecd03d888c8e5caf8afe5f0f7b18e6bd0a7",
+      "grounded-grade.json": "6ed5e5c4678f8e17a9039bedf7bc1d1c29bef5317405b6e1123e767bf831f22c",
+      "native/receipt.json": "e1ee55d2ae010705a776b7c4fa98d9fd2d026aa674bb93994f1f5a2a558f1ece",
+      "eager-3/freeze.json": "c99f4f9d8548fd0784ca47c4b99c0f639132458d60ea2ee990830d5c03bcfa9a",
+      "eager-3/turns.json": "67f4992d4ce0a97050921ef5d5793378e40c65f095d0bac09682e1b13cd7d59d",
+      "eager-3/tools.json": "a05eecc575eb2f8bf564e4b39fcccdcc5a0f447e91ffda6268de291bbafb5d0f",
+      "eager-3/request-09.json": "7611987c74b029ae90c22ad7cb3b282f759aa20a1a7aa5207fdd48fea005d3c4",
+      "eager-3/stream-09.jsonl": "7472843225fe3eda8112a2fa6f57c54e81aee43707f4501d3b789e869d69a35b",
+      "events-before.json": "933f94cdb1130893de5e783ac0a61089983955cfa32a8decc9cc46ea7a31abf5",
+      "events-after.json": "933f94cdb1130893de5e783ac0a61089983955cfa32a8decc9cc46ea7a31abf5",
+      "memory.jsonl": "b400d2dc91a5477f7f7c5f90a5316c7739d851ff86e48fdaa9a30b473d2302d1"
+    }
+  },
+  "medium": {
+    "status": "native-first-request-prefill-observed",
+    "request_matches_low": true,
+    "only_native_argument_change": "reasoning_effort",
+    "first_uncached_prompt_tokens": 489,
+    "render_sha256": "365fec063903fc60ec22aeb12401ef5f88efada68306d40abb01e59e00409c2c",
+    "sampled_available_ram_gib": [
+      6.55909,
+      6.5677
+    ],
+    "admission_sha256": "51683cbae2b6bfc0093aaae9247b100d2c1f4a816bace59f3e160f9a9bdffebe",
+    "first_request_sha256": "93d8a720f612e9fa248f65bab1eb112897396c777c718eac34af99437a6c25c8",
+    "outcome": "pending-at-observation"
+  },
+  "high": "pending-in-serial-cohort",
+  "read_file_only": "registered-after-stock-dhir-grade-and-matrix-publication"
+}

@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · continue the complete-checklist campaign.** Verified the closed low-effort GPT-OSS trial with six exact reads and no final at the deadline. Confirmed clean closure and native dispatch of the same initial request at medium. The next matched low comparison advertises a single file reader. [Recorded outcome and next native arm](../reports/2026-12-12-gpt-oss20b-low-six-files-deadline-and-medium-live.json)
+
 **12 December · advance the active GPT-OSS and Dhir sequence.** Verified the actual tool calls and delivered sources on completed GPT-OSS turns. Queued a matched one-tool trial behind stock-source grading and the matrix publisher. The publication worker verifies exact public counterparts before any idle disk reclamation. [Active observations and planned controls](../reports/2026-12-12-gpt-oss-read-file-only-and-dhir-idle-publication-registered.json)
 
 **12 December · prepare the Dhir full-suite matrix append.** Validated delivery and behavior separately for both memory settings and preserved pending stock grades. Verified the live serial review observer while testing continued. [Exact matrix preflight](../reports/2026-12-12-dhir-full12-paired-delivery-and-grade-ledger-preflight.json)
