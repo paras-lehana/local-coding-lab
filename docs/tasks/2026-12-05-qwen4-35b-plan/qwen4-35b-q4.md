@@ -1,5 +1,7 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**12 December ? add smaller resident caps to the saved-history replay.** The same direct archive test retains the original **8K** context, q8_0 cache, reasoning budget, payloads and **1,200 s** deadline. The **1.25 and 1.0 GiB** fallbacks retain **6 GiB** system headroom and the existing stop rules. The original larger caps remain first in admission order. A fresh RAM check follows Bolt's native scope. These smaller caps may increase weight paging. [Four-profile preflight](../../../reports/2026-12-12-qwen4-saved-history-lower-resident-replay-preflight.json)
+
 **12 December ? the new actual Continue changed-rule retry deferred.** Windows reached at most **7.16 GiB** against the verified **9 GiB** start requirement. The owned synthetic workbench was never created. Its earlier saved edit and isolated score stand. Live changed-rule retention remains open. [Measured workbench gate](../../../reports/2026-12-12-qwen4-continue-after-history-replay-ram-deferred.json)
 
 **12 December ? native saved-history replay deferred.** The two-arm archive test still has no native reply. Available RAM reached **7.14 GiB**, short of the smaller **2 GiB** resident profile's **8 GiB** entry gate. The archived source bytes and marker are unchanged for the next admitted replay. [Measured gate](../../../reports/2026-12-12-qwen4-saved-history-replay-ram-deferred.json)

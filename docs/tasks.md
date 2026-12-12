@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December ? register an unchanged Qwen4 replay for lower available RAM.** The same **8K CPU q8_0** archive and its two reasoning-retention requests use a paired **1.25 or 1.0 GiB** resident fallback after Bolt. The original **2.5 and 2.0 GiB** profiles remain preferred if admitted. With the existing **6 GiB** headroom, the new profiles need **7.25 or 7.00 GiB** in two fresh samples. [Pinned fixture and admission](../reports/2026-12-12-qwen4-saved-history-lower-resident-replay-preflight.json)
+
 **12 December ? verify the live Harmony budget transition.** The repaired high arm started and exhausted its first **512-token** analysis budget. It then entered another analysis block with a fresh budget and no visible answer. Preserved the live prefix and kept the original deadline. [Exact observation](../reports/2026-12-12-gpt-oss20b-harmony-high512-budget-rearmed-live.json)
 
 **12 December ? shorten wide-matrix export between inference runs.** Page sizing now measures each row's contribution once in CSV and Markdown, then renders each complete page. The 96-row control produced byte-identical tables and manifests and reduced rows passed through the renderer from **16,834 to 384**. The scoped ledger suite passed all **28 tests**. Five verified Bolt and GPT-OSS receipts are ready for the next idle adoption.
