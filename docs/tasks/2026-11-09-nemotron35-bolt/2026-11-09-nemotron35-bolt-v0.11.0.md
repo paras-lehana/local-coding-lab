@@ -1,5 +1,7 @@
 # Nemotron 3.5 Bolt: historical model record
 
+**12 December follow-up.** The exact official text weights have since been restored and tested in CPU Jobs. Both literals passed, the thinking-off SQLite query scored **0/20**, and the first live file workflow has returned two verified sources. The record below describes the original rotation and larger proposed profiles. [Current Bolt 74B report](../../model-research/2026-12-11/nemotron-bolt-74b.md)
+
 Reconciled 9 November 2026 from Claude's configuration inventory and the linked
 earlier reports. This is a documentation merge, not a new inference run.
 Historical scores, deadlines, settings and interrupted cases are preserved.
