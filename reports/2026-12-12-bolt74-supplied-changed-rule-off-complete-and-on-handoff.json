@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "date": "2026-12-12",
+  "profile": "Bolt 74B, one 4K CPU f16 slot, 2.5 GiB process working-set ceiling",
+  "case": "supplied-changed-rule-off",
+  "status": "complete",
+  "request_sha256": "01b33bb1c2c7dd2e319c3ecc77c85583eb2e1b30b1131195bc52368598980e5f",
+  "response_sha256": "2501c3006bf31ae85cb32a2af4e8e2dad26492ea1e63f5a1161683fd727fc0c4",
+  "case_sha256": "8fa6144820452980e1aa5f10bdfc5be37c5d584b425aac26630284ab11c57370",
+  "render": {
+    "render_sha256": "edea22903ef230846b340b03ade6828269bec438b06ff73c4a5fe7317a27268b",
+    "rendered_tokens": 353
+  },
+  "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 353,
+    "total_tokens": 355,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "native_timing": {
+    "cache_n": 0,
+    "prompt_n": 353,
+    "prompt_ms": 221628.106,
+    "prompt_per_token_ms": 627.8416600566572,
+    "prompt_per_second": 1.5927582758840164,
+    "predicted_n": 2,
+    "predicted_ms": 2262.88,
+    "predicted_per_token_ms": 2262.88,
+    "predicted_per_second": 0.44191472813405924
+  },
+  "wire": {
+    "wall_seconds": 224.0,
+    "finish_reason": "stop",
+    "first_event_seconds": 221.73399999999674,
+    "first_content_seconds": 221.73399999999674,
+    "error": null
+  },
+  "stream": {
+    "full_file_sha256": "924f944ed76094d10fd98890c59dbfde79b94352f5b6d9ea5ea020b8d1f128bc",
+    "event_rows": 4,
+    "finish_markers": [
+      "stop"
+    ],
+    "first_event_seconds": 221.73399999999674,
+    "first_visible_seconds": 221.73399999999674,
+    "last_event_seconds": 224.0,
+    "visible_character_count": 1,
+    "reasoning_character_count": 0,
+    "visible_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+    "complete_last_line": true
+  },
+  "provided_tool_return": true,
+  "returned_new_tool_calls": 0,
+  "rule": {
+    "stale_value": 0,
+    "current_value": 2,
+    "expected_full_rule_sha256": "7885115675bfc66151063d35c3207d36e5ac0a59de71f9a72efa6f73c4061dd1",
+    "visible_answer": "2",
+    "reported_numeric_value_is_current": true,
+    "strict_full_rule_match": false,
+    "boundary_normalized_full_rule_match": false
+  },
+  "next": {
+    "mode": "on",
+    "request_sha256": "7fa23aed3af6c1ac16207c50045680f96a162029c7769f88f0385a357f183075",
+    "render": {
+      "render_sha256": "bf00ea3e6d0a5aa15867aa1ca51117fec20f6299a4d48ee9cdc29c1a577fa87c",
+      "rendered_tokens": 353
+    },
+    "only_requested_template_flags_change": true,
+    "status_at_seal": "native-prefill-started"
+  }
+}

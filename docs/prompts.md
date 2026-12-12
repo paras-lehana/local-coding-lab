@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December.** Matched the unchanged changed-rule reply against the terminal stream and exact supplied file return. Recorded correct numeric value and failed full-rule fidelity as separate outcomes. Verified the matched thinking-on handoff. [Changed-rule evidence](../reports/2026-12-12-bolt74-supplied-changed-rule-off-complete-and-on-handoff.json)
+
 **12 December.** Verified all three terminal SQLite streams, the efficient deadline, clean slot release and the first changed-rule request. Confirmed the updated exact tool return was supplied without the stale value. Autonomous file reads and the supplied-return trials retain their own outcomes. [Verified results](../reports/2026-12-12-bolt74-sql-effort-closed-and-supplied-rule-start.json)
 
 **12 December.** Verified the efficient arm reused the same request fields outside the effort flags, and checked its telemetry against the frozen off/on windows. Validated the two synthetic PNG identities, base64 round trips, projector pin, text-only runtime receipt and current disk bytes. [Vision preflight](../reports/2026-12-12-bolt74-vision-packet-and-projector-storage-preflight.json)
