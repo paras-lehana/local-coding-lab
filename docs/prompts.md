@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December.** Verified both frozen history payloads against the emitted streams, independently parsed both rule and marker values, compared the paired Windows windows, checked the clean native Job and retained the fixed run order in the report. [Verified paired replies and Windows samples](../reports/2026-12-12-qwen4-archive-thinking-retention-pair-closed.json)
+
 **12 December.** Rebuilt the archived Qwen4 request from the frozen source, matched its delivered payload and terminal response hashes, reconstructed the visible answer from all 39 stream events and rechecked both exact fields. The new score applies to the preserve arm only. [Exact response proof](../reports/2026-12-12-qwen4-archive-preserve-exact-final.json)
 
 **12 December ? observe Qwen4 memory during active prefill.** Attached the sampler only to the verified native listener, linked both Windows windows to the same request digest, and retained the allocated cache and host I/O counters. Verified the six-row ledger delta without publishing during inference. [Observed windows](../reports/2026-12-12-qwen4-archive-preserve-prefill-paging.json)

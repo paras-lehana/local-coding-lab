@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "date": "2026-12-12",
+  "scope": "Qwen4 35B A3B Q4, CPU, one 8192-token slot, q8_0 K and V, 1.25 GiB process working-set ceiling",
+  "condition": "Exact supplied current file and archived chat history. Native preview verified only three earlier reasoning blocks change.",
+  "session_order": [
+    "preserve",
+    "drop-old"
+  ],
+  "shared_generation_settings": {
+    "seed": 73,
+    "reasoning_budget_tokens": 512,
+    "maximum_output_tokens": 1024,
+    "deadline_seconds": 1200,
+    "cache_prompt": false,
+    "request_effort_override": null
+  },
+  "closed_job_sha256": "418bdd6975c38ea1ec57abd54c4322259084e0838752413d7f063d744d76ee77",
+  "process_result_sha256": "9c785b5e6eb94fa38d4bb83c954b2cd1ef489ec778bf7257b0e0d7267af52477",
+  "private_verification_sha256": "ae120706704e1628444dd775b8ed88815dda5e5ebf572910e5ae78bc4f4bdc79",
+  "historical_events_unchanged": true,
+  "resource_observations": "Windows page reads and E: reads cover the host. Intervals bracket matching prefill targets. Individual KV arena residency is unmeasured.",
+  "arms": {
+    "preserve": {
+      "case_sha256": "fb7c11764a7b37457877f3d73663f0c211195808a0177907a0792487931a896c",
+      "request_sha256": "d2d006d5b389b6fa03b03f9e072767d33bf327a4690f8bf0dfbb35ff8e09ab8f",
+      "response_sha256": "52fc1a0f70f9f5366bf37e307b91780b37f4582fa44e2e945d9d6e25bccdebd1",
+      "stream_sha256": "828d5ac47bba91a6451293beebfd98b060f6a325b9adeca93a5c6cf2cd18c704",
+      "visible_sha256": "c308eb27dd98a8bea790cf0d2b4223193e3ffe947d1f1443aeec69e8e2107a35",
+      "reasoning_character_count": 0,
+      "grade": {
+        "strict_json_keys_match": true,
+        "current_rule_label_exact": true,
+        "earlier_chat_marker_exact": true
+      },
+      "usage": {
+        "completion_tokens": 38,
+        "prompt_tokens": 2872,
+        "total_tokens": 2910,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 2872,
+        "prompt_ms": 870027.169,
+        "prompt_per_token_ms": 302.93425104456827,
+        "prompt_per_second": 3.3010463377839643,
+        "predicted_n": 38,
+        "predicted_ms": 59082.693,
+        "predicted_per_token_ms": 1596.8295405405406,
+        "predicted_per_second": 0.6262409196547626
+      },
+      "wire": {
+        "wall_seconds": 929.1870000000054,
+        "finish_reason": "stop",
+        "first_event_seconds": 870.0929999999935,
+        "first_content_seconds": 871.9679999999935,
+        "error": null
+      },
+      "counter_sample": {
+        "status": "recorded",
+        "sha256": "050fd76f205f1b49cfb8f91b6883c116bcfbd838167883a60891e3fc5505d969",
+        "windows": [
+          {
+            "target_tokens": 1600,
+            "status": "sampled",
+            "observed_tokens": [
+              1600,
+              1632
+            ],
+            "intervals": 4,
+            "working_set_mib": 1279.9765625,
+            "private_resident_mib": 46.30859375,
+            "private_commit_mib": 976.21484375,
+            "host_available_gib": 5.829296112060547,
+            "host_page_read_ops_per_second": 10310.0,
+            "volume_reads_mib_per_second": 474.7190799713135
+          },
+          {
+            "target_tokens": 2048,
+            "status": "sampled",
+            "observed_tokens": [
+              2080,
+              2112
+            ],
+            "intervals": 4,
+            "working_set_mib": 1279.857421875,
+            "private_resident_mib": 34.69140625,
+            "private_commit_mib": 976.2421875,
+            "host_available_gib": 5.630136489868164,
+            "host_page_read_ops_per_second": 10629.0,
+            "volume_reads_mib_per_second": 471.65138721466064
+          }
+        ]
+      }
+    },
+    "drop-old": {
+      "case_sha256": "e0290df2ddbc368581916d1302ed518897912f9c8bc88502b8915265d0f77ab8",
+      "request_sha256": "bdf07d0084936dc5b073e9cd8011df3cc39c27f8fd13e71fb027d901d1836874",
+      "response_sha256": "00be39fed16b6d2ae11f458a014c206ef5b1acfdac8a05323d8bd65ced68eb9c",
+      "stream_sha256": "4991b1dafd5168e8e3b4645443987872cc7308a3ddb5579a081fbf2db76c3760",
+      "visible_sha256": "c308eb27dd98a8bea790cf0d2b4223193e3ffe947d1f1443aeec69e8e2107a35",
+      "reasoning_character_count": 125,
+      "grade": {
+        "strict_json_keys_match": true,
+        "current_rule_label_exact": true,
+        "earlier_chat_marker_exact": true
+      },
+      "usage": {
+        "completion_tokens": 73,
+        "prompt_tokens": 2260,
+        "total_tokens": 2333,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 2260,
+        "prompt_ms": 747695.733,
+        "prompt_per_token_ms": 330.8388199115044,
+        "prompt_per_second": 3.0226198977117873,
+        "predicted_n": 73,
+        "predicted_ms": 111585.267,
+        "predicted_per_token_ms": 1549.7953750000001,
+        "predicted_per_second": 0.6452464732642527
+      },
+      "wire": {
+        "wall_seconds": 859.4070000000065,
+        "finish_reason": "stop",
+        "first_event_seconds": 747.8280000000086,
+        "first_content_seconds": 803.4379999999946,
+        "error": null
+      },
+      "counter_sample": {
+        "status": "recorded",
+        "sha256": "8829d72cdf17e2a18f9bfbb3eaf3a73b912473c983d8bd99a28e86e35aefe210",
+        "windows": [
+          {
+            "target_tokens": 1600,
+            "status": "sampled",
+            "observed_tokens": [
+              1600,
+              1632
+            ],
+            "intervals": 4,
+            "working_set_mib": 1279.890625,
+            "private_resident_mib": 37.51171875,
+            "private_commit_mib": 976.7421875,
+            "host_available_gib": 5.8542938232421875,
+            "host_page_read_ops_per_second": 11447.5,
+            "volume_reads_mib_per_second": 538.8285622596741
+          },
+          {
+            "target_tokens": 2048,
+            "status": "sampled",
+            "observed_tokens": [
+              2048,
+              2080
+            ],
+            "intervals": 4,
+            "working_set_mib": 1279.875,
+            "private_resident_mib": 32.322265625,
+            "private_commit_mib": 976.7421875,
+            "host_available_gib": 5.757076263427734,
+            "host_page_read_ops_per_second": 11573.0,
+            "volume_reads_mib_per_second": 511.23131704330444
+          }
+        ]
+      }
+    }
+  },
+  "drop_old_observed_reduction": {
+    "uncached_input_tokens": 612,
+    "prefill_seconds": 122.33143599999998,
+    "wall_seconds": 69.77999999999884
+  },
+  "reliability_scope": "One completed pair in fixed order. Both answers retain both exact facts. Changed live editor follow-up and other tasks remain open.",
+  "verified_serial_successor": {
+    "model": "Nemotron 3.5 Bolt 74B",
+    "configuration": "CPU 4096-token slot, f16 cache, 2.5 GiB working-set ceiling",
+    "admission_sha256": "69eac46478d89744226fb90e37277a089b9566648a80c0e645d1684daf9af05c",
+    "available_ram_samples_gib": [
+      7.4871978759765625,
+      7.559967041015625
+    ],
+    "verified_render_cases": 7,
+    "render_bundle_sha256": "44b365fda806e135ba74904c24c80c7e6f60f33a8912ca64b9357cf00e9e8395",
+    "first_case": "frozen-sql-islands-off",
+    "first_request_sha256": "46ed5a6f8e312ec5435d14dfb0ce0070abf023dc4654615b2a5250f8b742226b",
+    "first_input_tokens_accepted": 122,
+    "quality_grade_at_seal": null
+  }
+}
