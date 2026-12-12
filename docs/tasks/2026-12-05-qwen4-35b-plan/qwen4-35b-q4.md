@@ -1,5 +1,8 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**12 December · measure the Continue restart admissions.** The portable VS Code 1.149 workbench opened its owned debugger after readings of **4.60** and **4.55 GiB**. It reached the memory guard before capturing the changed-rule request. The scoped window closed and the same native admission watcher resumed. The trial using the installed VS Code 1.150 image never launched. The 34 samples peaked at **4.35 GiB** against the **4.50 GiB** startup floor. No model requests or new quality scores were added. [Exact admissions and cleanup](../../../reports/2026-12-12-qwen4-continue-archive-editor-memory-admissions.json)
+
+
 **12 December · original live edit timing.** The first tool call spent **281.95 s** reading 1,399 uncached tokens. In the final edit turn, **1,649 of 1,746** prompt tokens were reused. Native timing shows **26.67 s** for the remaining prefill and **686.14 s** generating 914 tokens. Test generation controls on this warm edit and prefill controls on the cold read. [Exact timing, input and RAM window](../../../reports/2026-12-12-qwen4-original-continue-prefill-versus-decode.json)
 
 

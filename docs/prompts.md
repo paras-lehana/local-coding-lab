@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**12 December · measure the Continue restart admissions.** The portable VS Code 1.149 workbench opened its owned debugger after readings of **4.60** and **4.55 GiB**. It reached the memory guard before capturing the changed-rule request. The scoped window closed and the same native admission watcher resumed. The trial using the installed VS Code 1.150 image never launched. The 34 samples peaked at **4.35 GiB** against the **4.50 GiB** startup floor. No model requests or new quality scores were added. [Exact admissions and cleanup](../reports/2026-12-12-qwen4-continue-archive-editor-memory-admissions.json)
+
+
 **12 December · calibrate the repeated file-read comparison.** Repeated reads added 1,178–1,392 input tokens across four tokenizer pairs. Preserved the original missing-path error and all five delivered files. Verified both published Qwen3 input counts after forwarding the thinking flag. [Exact offline record](../reports/2026-12-12-six-file-token-cost-and-repeat-control.json)
 
 

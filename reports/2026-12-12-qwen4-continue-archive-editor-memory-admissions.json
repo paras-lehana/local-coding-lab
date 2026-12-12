@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-12",
+  "scope": "Isolated restored-history transport. No native model or accepted quality result.",
+  "portable_1_149_0": {
+    "status": "memory-stop-after-owned-debugger-opened",
+    "lease_result_sha256": "b2120e1ed970db7c16c5cd79f771633b3b4d61d9c7750d767e72e2423a54a760",
+    "editor_launch_receipt_sha256": "1d2b1fc33974fd71655fe8925cac9c612f430f503d3a5c1db2677b44a75f8c75",
+    "portable_admission_samples": [
+      {
+        "available_ram_bytes": 4936957952,
+        "available_commit_bytes": 21161562112,
+        "time": "2026-12-12T22:47:54.862708+05:30"
+      },
+      {
+        "available_ram_bytes": 4885143552,
+        "available_commit_bytes": 21124763648,
+        "time": "2026-12-12T22:47:56.863030+05:30"
+      }
+    ],
+    "time_from_first_admission_sample_to_cleanup_seconds": 39.104,
+    "original_watcher_resumed_and_pending": true,
+    "native_requests": 0,
+    "captured_followup": false,
+    "limitation": "The launcher stopped with a combined memory-or-duration guard receipt within 40 seconds of the first admission sample. This was earlier than the 166-second deadline. The exact failing memory reading and which memory counter crossed its floor were not persisted."
+  },
+  "installed_1_150_0": {
+    "status": "capacity-deferred",
+    "editor_launched": false,
+    "native_requests": 0,
+    "initial_ram_floor_gib": 4.5,
+    "initial_commit_floor_gib": 12,
+    "count": 34,
+    "sample_sha256": "ba23dfd3e00122552bd99c4494ec82ac3eb998506064da107519ef8b3253b168",
+    "available_ram_min_bytes": 4062072832,
+    "available_ram_max_bytes": 4675100672,
+    "sha256": "ec7c9153b9ed80bdef5ee75e1bcf3c34258dce911469b19c4ec43b724863f28a",
+    "shared_image_hypothesis": "A new dedicated workbench using the same executable image as the running VS Code process may share physical code pages. The denied profile provides no launch measurement or comparison of usage."
+  },
+  "scope_left_open": {
+    "live_continue_archive_restore": true,
+    "native_same_chat_changed_rule": true,
+    "copilot_save": true
+  }
+}
