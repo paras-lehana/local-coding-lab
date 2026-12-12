@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December.** Closed LFM3 QAD-Q4_0 with unchanged monitored Windows events. All three exact coding requests hit the 3,072-token limit. The invoice failed JSON parsing and SQLite produced 15 fenced drafts without a final. The existing Qwen4 Continue observer advanced to its fresh RAM checks after the owned backend exited. [Matched coding closeout](../reports/2026-12-12-lfm3-qad-matched-three-coding-closeout.json) · [Editor recovery queue](../reports/2026-12-12-lfm3-qwen4-serial-recovery-and-compact-storage-route.json)
+
 **12 December.** QAD-Q4_0 reached **3,072 output tokens** in **243.19 s** on the matched Python request, leaving no complete answer to grade. Its same-request paging windows rose from **2,491** to **237,426 process page faults/s** while cumulative decode slowed. Both windows had zero E: read bytes. It then advanced to the **245-token** invoice. [Terminal result](../reports/2026-12-12-lfm3-qad-ttl-output-limit-and-invoice-dispatch.json) · [Paging measurements](../reports/2026-12-12-lfm3-qad-matched-ttl-paging-window.json)
 
 **12 December.** Closed the LFM3 Q4_K_M native Job with unchanged monitored Windows events. SQLite reached the deadline after **19** closed SQL fences and no complete answer. The owned controller then verified and loaded QAD-Q4_0, starting the exact **178-token** Python stream at the same **1 GiB** cap. The QAD command changes only the weight file and model alias. [Verified closeout and first QAD request](../reports/2026-12-12-lfm3-q4-closed-and-qad-matched-dispatch.json)

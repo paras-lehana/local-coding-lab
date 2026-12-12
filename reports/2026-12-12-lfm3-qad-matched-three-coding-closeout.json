@@ -1,0 +1,211 @@
+{
+  "schema": "local-coding-lab-lfm3-qad-matched-three-coding-closure-v1",
+  "recorded_at": "2026-12-12T13:31:40+05:30",
+  "case_conditions": {
+    "working_set_cap_gib": 1,
+    "context_tokens": 8192,
+    "cache": "CPU f16",
+    "thinking": false,
+    "whole_prompt_deadline_seconds": 1200,
+    "generated_token_limit": 3072
+  },
+  "plan_sha256": "71d8c86781efd1447f8426e495ac1933ab1ab1333b0ee0ed17a16473d8db3c25",
+  "model": "LiquidAI LFM3-1.7B QAD Q4_0",
+  "checkpoint_note": "Separately distilled QAD weights. This comparison does not isolate the effect of quantization.",
+  "three_serialized_prompts_match_q4_and_q6": true,
+  "qad_cases": {
+    "ttl_lru": {
+      "state": "incomplete",
+      "request_sha256": "c57fd89fdd318b46595c866b56903056fc9f728870d5ceb097b65d9cbf96f54e",
+      "render_sha256": "86d0f90c65b7ec7491a6b2ba44dd34adaefdbeb796adc332b475da2b39d66b3f",
+      "rendered_tokens": 178,
+      "stream": {
+        "sse_records": 3075,
+        "sse_verified_prefix_bytes": 972911,
+        "sse_prefix_sha256": "b5d0a72b766d04e7fdb1ac6bf60f4199faf18d69e0d2af7296a8eca302bcdd73",
+        "sse_first_seconds": 2.860000000015134,
+        "sse_last_seconds": 243.18799999999464,
+        "first_visible_seconds": 2.860000000015134,
+        "first_reasoning_seconds": null,
+        "visible_characters": 12481,
+        "reasoning_characters": 0,
+        "visible_sha256": "3b55c2eace5f53ee0b4de1bb4a799511894916bdbf8f046b2b631faa500e9681",
+        "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "finish_markers": [
+          "length"
+        ],
+        "tool_fragments": 0,
+        "usage": {
+          "completion_tokens": 3072,
+          "prompt_tokens": 178,
+          "total_tokens": 3250,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timing": {
+          "cache_n": 0,
+          "prompt_n": 178,
+          "prompt_ms": 2794.459,
+          "prompt_per_token_ms": 15.699207865168539,
+          "prompt_per_second": 63.69748133717475,
+          "predicted_n": 3072,
+          "predicted_ms": 240328.892,
+          "predicted_per_token_ms": 78.25753565613806,
+          "predicted_per_second": 12.778322133653411
+        }
+      },
+      "visible_prefix_format": "markdown-fence",
+      "native_finish_reason": "length",
+      "closes_with_worker_error": null,
+      "outcome_error": "output_limit_or_empty_or_nonfinal_answer",
+      "case_sha256": "34410412578fcccf67c7242045373e1cfa5a422e614f058aca9e450154b48ee7",
+      "response_sha256": "140c2babefb4f6e24dc78dd4d0cb268d7a254f32c44090412b778d02fbfbfd40",
+      "wire": {
+        "wall_seconds": 243.18799999999464,
+        "finish_reason": "length",
+        "first_event_seconds": 2.860000000015134,
+        "first_content_seconds": 2.860000000015134,
+        "error": null
+      }
+    },
+    "multi_file": {
+      "state": "incomplete",
+      "request_sha256": "56624f3416bd5d957d1feafc436c4da5e46f1a50e9a113cd4e815354d3a9f636",
+      "render_sha256": "1531b5a6be5276d4552c737d5da2838fb9ce84cac3c8f4fa02756bb88c266593",
+      "rendered_tokens": 245,
+      "stream": {
+        "sse_records": 3075,
+        "sse_verified_prefix_bytes": 972066,
+        "sse_prefix_sha256": "bf68df18ee07e2eba92486577e001c93b8920545f3febc6a4fc772f485338535",
+        "sse_first_seconds": 4.0,
+        "sse_last_seconds": 257.875,
+        "first_visible_seconds": 4.0,
+        "first_reasoning_seconds": null,
+        "visible_characters": 11484,
+        "reasoning_characters": 0,
+        "visible_sha256": "335072641a6f6e52c4421d7df3f78583bdea00f1c1f956b72af00811325e83f4",
+        "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "finish_markers": [
+          "length"
+        ],
+        "tool_fragments": 0,
+        "usage": {
+          "completion_tokens": 3072,
+          "prompt_tokens": 245,
+          "total_tokens": 3317,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timing": {
+          "cache_n": 0,
+          "prompt_n": 245,
+          "prompt_ms": 3943.41,
+          "prompt_per_token_ms": 16.095551020408163,
+          "prompt_per_second": 62.12896959737892,
+          "predicted_n": 3072,
+          "predicted_ms": 253880.92,
+          "predicted_per_token_ms": 82.67043959622274,
+          "predicted_per_second": 12.096222118621597
+        }
+      },
+      "visible_prefix_format": "other",
+      "native_finish_reason": "length",
+      "closes_with_worker_error": null,
+      "outcome_error": "output_limit_or_empty_or_nonfinal_answer",
+      "case_sha256": "7672982fb43935af487dae043c992d88aeea740732743a15697faac7263c8242",
+      "response_sha256": "cad9a99060624add5dfcaab2e49ad78524b5ca936f1c449a9676c2559459f63d",
+      "wire": {
+        "wall_seconds": 257.875,
+        "finish_reason": "length",
+        "first_event_seconds": 4.0,
+        "first_content_seconds": 4.0,
+        "error": null
+      }
+    },
+    "sql_islands": {
+      "state": "incomplete",
+      "request_sha256": "b1916e89aca197c8370ba894fe3e062dc3e68aa6cddc45bf598c0efdac65e538",
+      "render_sha256": "685bafcdf3842568e752bdaadda65efcb7f657abf119cc09c9404123b974a2ca",
+      "rendered_tokens": 120,
+      "stream": {
+        "sse_records": 3075,
+        "sse_verified_prefix_bytes": 973328,
+        "sse_prefix_sha256": "fbb0a39dde1cc0eeeafc115bf03f3ab83eb125278eb653c16bcc3ce023ec31d5",
+        "sse_first_seconds": 2.264999999984866,
+        "sse_last_seconds": 252.65599999998813,
+        "first_visible_seconds": 2.264999999984866,
+        "first_reasoning_seconds": null,
+        "visible_characters": 12919,
+        "reasoning_characters": 0,
+        "visible_sha256": "7eb19359a9fc7c3985c82ec26663004ead38432f162aa690cfebff987e865f98",
+        "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "finish_markers": [
+          "length"
+        ],
+        "tool_fragments": 0,
+        "usage": {
+          "completion_tokens": 3072,
+          "prompt_tokens": 120,
+          "total_tokens": 3192,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timing": {
+          "cache_n": 0,
+          "prompt_n": 120,
+          "prompt_ms": 2206.905,
+          "prompt_per_token_ms": 18.390875,
+          "prompt_per_second": 54.37479184649996,
+          "predicted_n": 3072,
+          "predicted_ms": 250395.814,
+          "predicted_per_token_ms": 81.5355955714751,
+          "predicted_per_second": 12.264582026918388
+        }
+      },
+      "visible_prefix_format": "markdown-fence",
+      "native_finish_reason": "length",
+      "closes_with_worker_error": null,
+      "outcome_error": "output_limit_or_empty_or_nonfinal_answer",
+      "case_sha256": "61104dde6cceb971f490e69df164f6244e148d0b6f41f09afcfbd65200c876a9",
+      "response_sha256": "de6620133279c0f5e6438e73182c182e0ba9fc679844bb653827b290d87295ce",
+      "wire": {
+        "wall_seconds": 252.65599999998813,
+        "finish_reason": "length",
+        "first_event_seconds": 2.264999999984866,
+        "first_content_seconds": 2.264999999984866,
+        "error": null
+      }
+    }
+  },
+  "invoice_source_review": {
+    "first_apparent_file_map_contains_unescaped_quotes_in_invoice_value": true,
+    "raw_format_pass": false,
+    "diagnosis": {
+      "valid_json": false,
+      "line": 3,
+      "column": 1164,
+      "zero_based_character": 1410,
+      "error": "Expecting ',' delimiter"
+    },
+    "behavior_grade": null
+  },
+  "sqlite_source_review": {
+    "complete_sql_fences": 15,
+    "first_closed_fence_seconds": 7.937,
+    "first_query_sha256": "2a6b4a7ee9aef5471dad0afa876eee65f7b752d5adcfccfe9aee5aeec31e48ef",
+    "first_query_source_finding": "Grouping by the original interval endpoints keeps overlapping bookings separate. The model explicitly rejected the first draft in the next text.",
+    "behavior_grade": null
+  },
+  "closeout": {
+    "result_sha256": "84fdfd9bfd4bb44a28b4cce7c9f9ddb3a3c127b8cd0531f61d99e357aa83f64d",
+    "native_receipt_sha256": "1dab140aa21f1389183ff8f12049e7c04a6a38b04ba371fca7d2191346399faf",
+    "unchanged_monitored_event_records": true,
+    "events_sha256": "933f94cdb1130893de5e783ac0a61089983955cfa32a8decc9cc46ea7a31abf5",
+    "owned_job_empty": true,
+    "owned_process_exited": true
+  },
+  "queued_sql_response_envelope_preflight_sha256": "8404b4abdf936ed6393125d5e119f31e25f7318eea87818820747e59401faebd"
+}
