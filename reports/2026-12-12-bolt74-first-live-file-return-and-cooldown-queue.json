@@ -1,0 +1,45 @@
+{
+  "recorded_at": "2026-12-12T09:53:20+05:30",
+  "scope": "In-progress first six-file arm and ordered idle follow-ups",
+  "expected_source_count": 6,
+  "first_live_arm": {
+    "reasoning": "off",
+    "allocated_slot_tokens": 8192,
+    "cache_precision": "CPU f16",
+    "working_set_cap_gib": 2.5,
+    "available_ram_gib_at_native_admission": 7.188892364501953,
+    "opening_finish_reason": "tool_calls",
+    "opening_prompt_tokens": 630,
+    "opening_cached_tokens": 0,
+    "opening_prefill_seconds": 364.616545,
+    "opening_decode_tokens_per_second": 0.4197996028469711,
+    "first_stream_event_seconds": 364.7970000000205,
+    "file_call_turn_last_event_seconds": 426.7190000000119,
+    "tool": "read_file",
+    "first_verified_source": "AGENTS.md",
+    "fixture_exact_line_numbered_return": true,
+    "file_sources_confirmed_so_far": 1,
+    "second_request_prompt_tokens": 866,
+    "second_request_prefix_cache_requested": true,
+    "second_request_cached_tokens": null,
+    "final_instruction_score": null,
+    "request_sha256": "fd6e019cbc8ba74d1164ba5ba84f74624ce3d52f51bbf6af97a6c19cdf6388d4",
+    "follow_up_sha256": "42a9bc9fe748dc3e9928efa010bc100819e8812be30da655eb565d9b9a8c7275",
+    "first_stream_sha256": "b65e166e93e04c0438168776b6e095a7a6d2b831efcc005dd91a5c8b27cc97bd"
+  },
+  "idle_ledger_followup": {
+    "expected_prior_attempt_seals": 1540,
+    "closed_native_rows_verified": 7,
+    "additional_isolated_grade_rows_verified": 1,
+    "registered_after": "Bolt 3.5 GiB residency comparison or capacity deferral",
+    "registration_sha256": "519f392570c739fc983422450784779de8d7c24fa591fdbb181f143f07cec209",
+    "published": false
+  },
+  "compact_editor_retry": {
+    "after": "Verified idle ledger export",
+    "registration_sha256": "c9827eae7608ba0336b680c932646b0ccab7bcd4dae8a5d485a306a439c7d0d3",
+    "plan_sha256": "dfcddbd63aefb06816b34483f86847d025c62d743414793cb1fde2726ff9708b",
+    "same_exact_workload_and_ram_gates": true,
+    "frontend_edits_or_requests_at_registration": 0
+  }
+}

@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December.** The first Bolt tool call used the exact `AGENTS.md` path. The next live request carried the benchmark?s line-numbered tool response, bound to the original call ID. The opening prompt used a cold slot. The second request enables prefix reuse, with actual reused tokens pending. [Live file-return and queue evidence](../reports/2026-12-12-bolt74-first-live-file-return-and-cooldown-queue.json)
+
 **12 December.** The isolated Bolt grader reused the original thinking-off SQLite response as supplied and ran all 20 frozen fixtures. The Python and TypeScript scope stopped before dispatch. The later six-file observer uses the preflighted system-message and real read-tool workflow with unchanged fixture contents. [Stage evidence](../reports/2026-12-12-bolt74-isolated-sql-and-post-exit-admission.json)
 
 **12 December.** Reconciled all seven case receipts with the final collector result, verified the exact omission tool name and arguments, and checked the owned native exit and passive memory samples. [Full closure and samples](../reports/2026-12-12-bolt74-seven-cases-closed-and-passive-ram.json)
