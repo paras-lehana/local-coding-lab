@@ -1,0 +1,196 @@
+{
+  "schema": "local-coding-lab-dhir-full12-paired-delivery-and-grade-ledger-preflight-v1",
+  "observed_at": "2026-12-12T16:43:22+05:30",
+  "canonical_index_sha256_at_preflight": "aee4de0acc042f866ff10ac09dc7e85c3802405494f205ea65dbb9f5ae09e9a5",
+  "source_operator_sha256": "2f85881acba11e1f0c9b021a6f68ba2799289692ed67b9995bd545defc3a7ff0",
+  "stock_grade_waiting_sha256": "996627dfd8dcbb236cb0800e69c974bab35702e10ed8f94843678fbe2c00866a",
+  "stock_grade_controller_verified_live": true,
+  "canonical_adopted": false,
+  "source_reviewed_stock_answers": 12,
+  "stock_behavior_grades_pending": true,
+  "note": "The single JavaScript pool compile/load failure has an observed false behavioral result. The frozen behavior vector cell has no score because execution did not reach those assertions.",
+  "native_rows": 24,
+  "grade_rows": 12,
+  "rows": [
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-intervals-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "42986b35624a84ae416f4fadf2a68f558560c7ab3eb20fa09f060d89d0ab33fa"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-intervals-dec12.r2",
+      "outcome": "completed",
+      "integrity_sha256": "bb20c62a959d3f703e94158d8dbd60c75e2a0eab799b0bac21b203b336912098"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-ttl_lru-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "88df209a261bc62334a6ef956a00690f8569cb4ae9abda7c7fb62ec52d342c1c"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-ttl_lru-dec12.r2",
+      "outcome": "completed",
+      "integrity_sha256": "75c9f3dde0c1897d4579d4ac0b32d2e8ea2a4a3201434e8ce3747f2fff04dd0a"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-dag-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "d92f9c88a15d8c4dc4619abe9b2b17c3947218a6bbc3eec295b4eb68e9b8944e"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-dag-dec12.r2",
+      "outcome": "completed",
+      "integrity_sha256": "dca5ac2a4b0ff8063921f069577be0eca5e3331dc9390ba96543ddca6139b5c9"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-csv_stream-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "87a72208bc0becfe9bfd9ca02ad565f91527d3e1fb7050a858ec8df844137875"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-csv_stream-dec12.r2",
+      "outcome": "completed",
+      "integrity_sha256": "eff414a5094cec715a69302ccb23ed8e7fa1b5fe8fa601ea682e5ad41916d139"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-schedule-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "f1be471d2af26086d3e7fd38ee1ba158d37d0c255cf09972800c116b042a488c"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-schedule-dec12.r2",
+      "outcome": "completed",
+      "integrity_sha256": "97f18988ea09e2b9c82515817e1011d8b7c87913224d38086789b2e0ea49ef54"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-inventory_fix-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "99a0bf6daa97fcba5b45d3dd73b4485bc27b9d9369175bb594feb851eaac30e4"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-inventory_fix-dec12.r2",
+      "outcome": "completed",
+      "integrity_sha256": "1c5f7317e93dc0102ce7d1a5e7205f908cdb5f75d2d73ba12feb4296f8122428"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-multi_file-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "bab19eee395338e3f97a1617964a1462d6abdbe1273a7431b16f0a80a6705841"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-multi_file-dec12.r2",
+      "outcome": "completed",
+      "integrity_sha256": "e7b43b6445eed39e29bd4e8e0dc3bb1567f1ed3470dd9c8e6ac85991d06e8824"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-sql_report-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "73d8a0f7ebc7ff673335dc3ecb23a400807cd665e603a8383b5e88cfc0034f56"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-sql_report-dec12.r2",
+      "outcome": "completed",
+      "integrity_sha256": "b845e1e2dc8c15ab274f38ec3ef5de3698bda28f63f3d0ed6a13868c1ee78e27"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-sql_islands-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "2794231400e316b1d2b17f0f7e1964a4e74bf189cf8efb17c49239521bd9659e"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-sql_islands-dec12.r2",
+      "outcome": "completed",
+      "integrity_sha256": "6909bae1817dbb6108cb920492a06031e66b901dd9701d69e27a9ba6908a8210"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-ts_validation-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "236f38e26a7f3dd0d2dd009e012d03d6c519e506be6df61390449ed44a9ce212"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-ts_validation-dec12.r2",
+      "outcome": "completed",
+      "integrity_sha256": "ba4ca15ef376c08f8ab87db4aee64b2b6d7ad7b877d4008246e286e0b6f5232b"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-js_pool-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "acb9ae6ce5ccbdcc88faea10169607ffef3083f01285882c1bf2cc6441151ea1"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-js_pool-dec12.r2",
+      "outcome": "completed",
+      "integrity_sha256": "372a4af5b4863c74126b3597ef4ee65ba3f3e1a0b4cf3adbb4d6427233e5d328"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-js_merge-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "66beab24793ff93407d1bb24ad7497fd4d20c073ae1ba7d093ea1836de9480c9"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-no-repack-full12-js_merge-dec12.r2",
+      "outcome": "completed",
+      "integrity_sha256": "06c6d18e5b5c63b3877fd3727b26803393929cbe5379207a4d8919fd05cb4c42"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-repack-full12-intervals-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "bb43f0a77d86adeefe0dcf1459922e38d5cf07ea2c8c58f045ae7c42aef46398"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-repack-full12-ttl_lru-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "106ea04dc4d392e5335b32387cc1a11aa4f2762b72099977a6f90f798bf0ebca"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-repack-full12-dag-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "f728ec0959841e4824c05aef59fc65ea048b6dae6203961c7bb37947663af0a4"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-repack-full12-csv_stream-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "a8fb574c565a0689d905c078ecce1dfd7efb272b5a3808ffe6b7947529ab9cbc"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-repack-full12-schedule-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "1fc774ea33aad6bc1d48ab234788ca7aec2765c6bb868419bc81d1072ece472b"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-repack-full12-inventory_fix-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "c52a3dd332cefe6b4a90196c33427782c35db1299eb21eb6f5b2a627b6e9f8f1"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-repack-full12-multi_file-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "955d469453040a2fe353426163e75ee56d062f1cd8cfa206031684297d91231a"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-repack-full12-sql_report-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "3b3c556e7033c55a99874fd9530aad0f170744cb770ece58857dd20c5a63a365"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-repack-full12-sql_islands-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "c428ba0713eac8eaf4e5d9f8c61adbb4c38309e317132ce7136b444085d99898"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-repack-full12-ts_validation-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "031e2b8af03da15f6d5e03a4033eca528b59ee5ed80afb5ed992cb3d17c817c4"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-repack-full12-js_pool-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "aba315a8a5afff6d24227d55105f0d6a49f187124ff794971e42422a1c1eab77"
+    },
+    {
+      "id": "dec2-dhir2-q4.cpu4k-f16-repack-full12-js_merge-dec12.r1",
+      "outcome": "completed",
+      "integrity_sha256": "8df954913f5277aeb77dbadf2082d0858eccc20a7c66b49d7eaf9e67e7856a35"
+    }
+  ]
+}

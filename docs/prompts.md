@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · prepare the Dhir full-suite matrix append.** Validated delivery and behavior separately for both memory settings and preserved pending stock grades. Verified the live serial review observer while testing continued. [Exact matrix preflight](../reports/2026-12-12-dhir-full12-paired-delivery-and-grade-ledger-preflight.json)
+
 **12 December · close the Dhir memory comparison and advance the file suite.** Checked all 12 stock and no-repack actual requests, measured the available-RAM change across the stock process exit, and approved the unchanged stock sources for later isolated grading. The GPT-OSS six-file test reached native low-effort prefill. [Matched evidence and serial grading registration](../reports/2026-12-12-dhir-stock-full12-closeout-and-gpt-low-live.json)
 
 **12 December · grade the unchanged Dhir answers.** Reviewed each final source and verified the safe namespace, all request and source hashes, and 12 isolated outcomes. Corrected two grading harness refusals for equivalent temperature encodings and a stale isolation pin. Verified the stock Dhir retry in flight and the next GPT-OSS file comparison. [Reviewed full-suite evidence](../reports/2026-12-12-dhir-q4-no-repack-full12-isolated-and-passive-exit.json) · [Serial trial](../reports/2026-12-12-dhir-stock-full12-native-dispatch-and-gpt-files-queue.json)
