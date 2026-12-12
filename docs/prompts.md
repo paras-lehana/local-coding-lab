@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December · continue the serial queue.** Verified Qwen4's 21-sample RAM deferral and the matrix worker's idle check. Scheduled the common unchanged LFM3 invoice answer for one isolated grade after the SQLite control runs. [Admission and grade registration](../reports/2026-12-12-qwen4-table-capacity-and-lfm3-graded-queue.json)
+
 **12 December · finish the profile comparison and advance.** Verified byte-identical API content and source bytes for both LFM3 Q6 invoice formatting controls. Preserved their independent timings and the open isolated grade. Validated four additive ledger seals. The owned backend exited and the next Qwen4 lookup-table observer began admission. [Paired native evidence](../reports/2026-12-12-lfm3-q6-closed-invoice-format-pair.json)
 
 **12 December · autonomous coding comparison.** Verified the LFM3 Q6 generic JSON completion against native events and the unchanged prompt. The returned file map passes the raw format check. Recorded the missing return, unused tax, premature rounding and type check for the isolated grade. The typed-schema request is live on the same prompt. [Evidence](../reports/2026-12-12-lfm3-q6-generic-json-invoice-closeout.json)
