@@ -626,16 +626,23 @@ def write_paged_tables(directory: Path, data: dict,
             files.append((name, content))
         pages.append(page)
 
+    # Headers and footers stay fixed. Each encoded row adds the same bytes
+    # whether it is alone or follows another row on the page.
+    overhead = {kind: len(content) for kind, content in encoded([]).items()}
+    sizes = overhead.copy()
     for row in rows:
-        candidate = [*current, row]
-        if current and any(len(raw) > part_bytes
-                           for raw in encoded(candidate).values()):
+        additions = {kind: len(content) - overhead[kind]
+                     for kind, content in encoded([row]).items()}
+        if current and any(sizes[kind] + length > part_bytes
+                           for kind, length in additions.items()):
             append_page(current)
             current = []
-        current.append(row)
-        require(all(len(raw) <= part_bytes
-                    for raw in encoded(current).values()),
+            sizes = overhead.copy()
+        for kind, length in additions.items():
+            sizes[kind] += length
+        require(all(size <= part_bytes for size in sizes.values()),
                 "One table row/header exceeds the chosen page limit")
+        current.append(row)
     if current or not rows:
         append_page(current)
     manifest = storage_bytes({

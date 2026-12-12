@@ -1,5 +1,7 @@
 # Task log — Local Coding Lab
 
+**12 December ? shorten wide-matrix export between inference runs.** Page sizing now measures each row's contribution once in CSV and Markdown, then renders each complete page. The 96-row control produced byte-identical tables and manifests and reduced rows passed through the renderer from **16,834 to 384**. The scoped ledger suite passed all **28 tests**. Five verified Bolt and GPT-OSS receipts are ready for the next idle adoption.
+
 **12 December ? record the actual Continue workbench deferral.** The same-chat changed-rule scope reached **7.16 GiB** available across 16 samples. It required **9.00 GiB** before opening the workbench. No editor or engine was opened by this scope. The next GPT-OSS high/512 observer passed its own smaller RAM check. [Actual admission](../reports/2026-12-12-qwen4-continue-after-history-replay-ram-deferred.json)
 
 **12 December ? defer the exact Qwen4 saved-history replay at the RAM gate.** Sixteen idle samples reached at most **7.14 GiB** against **8.00 GiB** required by its smaller **2 GiB** resident arm. No native request started. The actual Continue changed-rule scope proceeds to its own **9.00 GiB** check. [Admission evidence](../reports/2026-12-12-qwen4-saved-history-replay-ram-deferred.json)

@@ -312,6 +312,34 @@ class CampaignLedgerTests(unittest.TestCase):
         self.assertIn("\\|line<br>next", campaign.render(data, "markdown"))
         self.assertIn("'=SUM", campaign.render(data, "csv"))
 
+    def test_paged_export_matches_whole_rows_at_exact_byte_limit(self) -> None:
+        """UTF-8, Markdown escaping and CSV quoting preserve page boundaries."""
+        data = base_ledger()
+        configs = data["candidates"][0]["configurations"]
+        template = configs.pop()
+        for index in (1, 2, 3):
+            configs.append(deepcopy(template) | {
+                "id": f"qwen-row-{index}",
+                "label": '=SUM(1,2)|\\?????? ' * (index + 1) + '\r\n"next"',
+            })
+        headers, rows = campaign.table_rows(data)
+        formats = (("markdown", "md"), ("csv", "csv"))
+        limit = max(len(campaign.render_table(headers, rows[:2], fmt)
+                        .encode("utf-8")) for fmt, _ in formats)
+        with tempfile.TemporaryDirectory() as parent:
+            output = Path(parent) / "pages"
+            campaign.write_paged_tables(output, data, part_bytes=limit)
+            manifest = campaign.read_json(output / "manifest.json")
+            self.assertEqual([page["configuration_ids"]
+                              for page in manifest["pages"]],
+                             [["qwen-row-1", "qwen-row-2"], ["qwen-row-3"]])
+            for number, selected in enumerate((rows[:2], rows[2:]), start=1):
+                for fmt, extension in formats:
+                    expected = campaign.render_table(headers, selected, fmt)
+                    self.assertEqual(
+                        (output / f"page-{number:04}.{extension}").read_bytes(),
+                        expected.encode("utf-8"))
+
     def test_exports_show_requested_and_effective_dimensions(self) -> None:
         """A report distinguishes intent, observed settings and absent data."""
         data = base_ledger()
