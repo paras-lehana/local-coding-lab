@@ -1,0 +1,43 @@
+{
+  "review_date": "2026-12-12",
+  "task": "frozen-coding-v1/sql_islands",
+  "suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "same_prompt_sha256": "38728ff3a2b873337904fd6a490629085e3d850acf1189917eef7492e88abab6",
+  "request_payload_sha256": {
+    "low": "32d64116bbe8003eaf1a6fe4cb453f0751f8003f107856efd711f6cedcf6f525",
+    "medium": "96bed559b20476802a73b5728a86f2a281315665b2457acc885752b0bfeace17",
+    "high": "528ee7b5c7871b22a3f26f91c2a1f072fd49d80e43cde32a9112adf542032840"
+  },
+  "native_script_sha256": "9eb0db4f7113bd5beea37f932eee47e661e2c27d1741bdcc6e1f52bdfd3fa48f",
+  "first_native_reference": "reports/2026-12-12-gpt-oss20b-mxfp4-first-literals.json",
+  "first_native_reference_sha256": "947a28b4e44394986674fbc2be6018d80f6488c6092c6f4acf014eefdc35fdae",
+  "render_and_dispatch_router_sha256": "01392468926e7975e2cbc7fc484918e797de715d279b0b8ce7cbf7a35ecd9459",
+  "effort_parser_source_sha256": "120dd1e035a40851a1c045b512b7f0627539e5bc74319cb2dc362328778f1dc0",
+  "native_args_sha256": "9b44f2c56ebc1978c9b7fd96a655088aa7f55be6a68d1f8496eeae48cc690d07",
+  "context_tokens": 4096,
+  "resident_ceiling_gib": 2.5,
+  "memory_floors": {
+    "load_min_ram_free_gib": 6.5,
+    "load_min_commit_available_gib": 10,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "seed": 73,
+  "temperature": 0,
+  "maximum_total_generated_tokens": 2048,
+  "whole_prompt_deadline_seconds_per_arm": 1200,
+  "order": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "cpu_only_one_slot": true,
+  "prefix_reuse": false,
+  "fresh_process_per_arm": false,
+  "queue": "After the owned compact Bolt scope closes or defers",
+  "measurement_scope": "Fixed-order within one process. OS weight residency can differ across arms. Strict source and isolated behavior require subsequent review.",
+  "at_preflight_native_requests_dispatched": 0
+}
