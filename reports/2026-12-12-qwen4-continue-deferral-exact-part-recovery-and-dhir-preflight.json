@@ -1,0 +1,71 @@
+{
+  "schema": "local-coding-lab-serial-closeout-parts-recovery-and-dhir-next-preflight-v1",
+  "date": "2026-12-12",
+  "qwen4_continue": {
+    "outcome": "capacity-deferred-before-workbench",
+    "model_requests_sent": 0,
+    "samples": 31,
+    "peak_available_gib": 5.323589324951172,
+    "required_gib": 7,
+    "decision_sha256": "f74176360eab2a2c857284c40abc9d9555bcbf95695e1de695370c7a27cca6c1"
+  },
+  "safe_recovery": {
+    "first_worker_failed_before_export": "Missing published counterpart for a different preview",
+    "first_result_sha256": "04b3f05693ac7b93a2d0d8435886110ed90a0e8bf7ffe1987d947ac34b8ef915",
+    "second_result_sha256": "50a8b1b15d64fd53b4b4d88460581173ea35aab28979d93303d5805e27035132",
+    "exact_private_split_parts_removed": 30,
+    "prior_table_pages_absent_from_preview": 46,
+    "working_tree_public_copy_hashes_verified": true,
+    "free_before_verified_split_recovery_bytes": 13542301696,
+    "free_after_verified_split_recovery_bytes": 13556490240,
+    "recovery_sha256": "bfcecf8982c2a2107fe31fa555852c4405f3471d8e739c0ac262e9b76ff17562",
+    "latest_registration_sha256": "7886b2caae7b68321c131767af949a7244dad07bb97bc214c159fd0a13bc795b"
+  },
+  "next_dhir_preflight": {
+    "native_requests": 0,
+    "graph_native_context": 16384,
+    "cpu_context_for_comparison": 4096,
+    "cpu_cache": "f16 K/V",
+    "verified_binary_hashes": {
+      "llama-server.exe": "343768f0fd6fdb785e0cfa83f9576502d39deaa4b1a67e469e36938f444ef6ea",
+      "ggml-base.dll": "4af761b17be31e73dc1c1602a4172c4b80740ce3ac0a438a182ec17a5ba25b59",
+      "ggml-cpu.dll": "7fa5ca204ab68518a4d4817715044ebee61a542abeee5fda18a43f2271d4ed4f",
+      "ggml.dll": "bb7b5b75ac458700c0928a1d1b91cdcbe5633f72aadc88ec725c8ae2d8b97d61",
+      "llama-common.dll": "fc4f665f00b8c079c45b8a493745083352d51c3718d5e1c8d10e7d119abf6a8c",
+      "llama-server-impl.dll": "b7f470ddbe537f47bcbfff8626e7b1c4eac2f2eb500ddb4b6e66a886310ebeb6",
+      "llama.dll": "2c1c4dc8980209986ee360157d234497819d49e132b85c68b280f10271387614",
+      "mtmd.dll": "c2e95fbd8bc4de51f296e84fcc62960f1b3247322fe48cfa5ce78bff038788a0"
+    },
+    "prior_four_case_report_sha256": "cb3a1b4b3f36589dfe7012c8288d1d9195a0e26645cbbda10e3a8b2211b5794f",
+    "new_weight_size_verified": 1286077216,
+    "new_full_weight_hash_done": false,
+    "control_flags_delta": [
+      "--no-repack"
+    ],
+    "profile_sha256": {
+      "standard": "84d653250241ae749bbaa1ac07fc39bcb4a183da14cb1da52d7b1562b2839f65",
+      "no_repack": "0ff3e171bb4ffd7b2a362629945a03e3d039e8a6e4416a7bbd93709ada1f5314"
+    },
+    "coding_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "exact_case_ids": [
+      "intervals",
+      "ttl_lru",
+      "dag",
+      "csv_stream",
+      "schedule",
+      "inventory_fix",
+      "multi_file",
+      "sql_report",
+      "sql_islands",
+      "ts_validation",
+      "js_pool",
+      "js_merge"
+    ],
+    "request_controls": {
+      "seed": 73,
+      "temperature": 0,
+      "per_case_seconds": 1200,
+      "max_output_tokens": 2048
+    }
+  }
+}

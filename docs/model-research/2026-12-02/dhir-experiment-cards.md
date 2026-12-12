@@ -1,5 +1,7 @@
 # Dhir experiment cards: 2 December 2026
 
+**12 December · DH08 live comparison.** The installed Dhir 2B Q4 fit the same 4K/f16 CPU allocation in both launch conditions. The default arm allocated **803.25 MiB** of repacked weights and crossed the **3 GiB** host RAM floor before a coding request. At the live snapshot, `--no-repack` reached **1.71 GiB** peak sampled working set and **0.57 GiB** private commit, versus **2.47/1.35 GiB** in the interrupted default arm. Both reserved **448 MiB** KV. The no-repack arm passed a native greeting and sent the first of 12 frozen coding questions. It still needs full collection and isolated grading. Compare the stock arm at a fresh admission before drawing a speed or correctness conclusion. [Exact live and stopped evidence](../../../reports/2026-12-12-dhir-q4-repack-ram-stop-and-full12-no-repack-dispatch.json)
+
 Predeclared before loading. These cards supplement the [research record](dhir.md)
 and [campaign](../../tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md).
 
