@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**12 December ? correct the Bolt helper and verify Qwen4's lower-resident dispatch.** Preserved Bolt's prelaunch error, validated both an accepted and rejected extended-window boundary, and registered the repaired successor. Verified the Qwen4 process, working-set cap and exact 2,872-token request. Its archived reasoning alone accounted for the 612-token render delta. [Live replay](../reports/2026-12-12-qwen4-saved-history-1p25-first-request-live.json) ? [Validated duration](../reports/2026-12-12-bolt74-4k-seven-case-job-deadline-repaired.json)
+
+**12 December ? record the 32K occupied-source deferral and next handoff.** Verified seven admission samples, the absent native scope and the following Bolt observer's qualified reading. The **24,570-token** Qwen4 trial still needs inference. [Measured admission](../reports/2026-12-12-qwen4-32k-occupied-ram-deferred.json)
+
 **12 December ? preserve the full capped high disposition.** Verified the sealed live prefixes against the terminal stream and log, matched the actual requested budget, and recorded the clean native closeout. No visible SQL reached the collector by the deadline. [Closed evidence](../reports/2026-12-12-gpt-oss20b-harmony-high512-native-closeout.json)
 
 **12 December ? keep the saved-history question fixed while expanding resident-cap choices.** Matched the exact original request hashes and model command. Tested that the selector uses the best admitted profile and requires two qualifying samples. Registered both original and compact options behind Bolt without altering the separate editor gate. [Compact profile proof](../reports/2026-12-12-qwen4-saved-history-lower-resident-replay-preflight.json)

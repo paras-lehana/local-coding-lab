@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**12 December ? run the compact Qwen4 replay and repair Bolt's launcher.** The **1.25 GiB** 8K Qwen4 profile passed fresh admission. Actual native rendering used **2,872** tokens when retaining old reasoning and **2,260** when dropping it. The first request is live. Bolt's earlier launcher rejected the job duration before local inference. A validated **10,000 s** helper preserves all seven **1,200 s** cases and the new observer waits behind Qwen4. [Qwen4 live receipt](../reports/2026-12-12-qwen4-saved-history-1p25-first-request-live.json) ? [Bolt repair](../reports/2026-12-12-bolt74-4k-seven-case-job-deadline-repaired.json)
+
+**12 December ? Qwen4 32K deferred and Bolt passed its next gate.** Seven samples reached **7.50 GiB** against the **10 GiB** reservation for the matched **4 GiB** resident test. The native 32K scope never opened. Bolt's smaller CPU scope passed fresh RAM admission. [Exact disposition](../reports/2026-12-12-qwen4-32k-occupied-ram-deferred.json)
+
 **12 December ? close capped GPT-OSS high at the deadline.** The run completed no visible SQL within **1,200 s**. The verified sampler forced two analysis ends and reactivated on two new analysis starts. The Job closed and the Qwen4 32K admission worker advanced. [Exact terminal stream and sampler events](../reports/2026-12-12-gpt-oss20b-harmony-high512-native-closeout.json)
 
 **12 December ? register an unchanged Qwen4 replay for lower available RAM.** The same **8K CPU q8_0** archive and its two reasoning-retention requests use a paired **1.25 or 1.0 GiB** resident fallback after Bolt. The original **2.5 and 2.0 GiB** profiles remain preferred if admitted. With the existing **6 GiB** headroom, the new profiles need **7.25 or 7.00 GiB** in two fresh samples. [Pinned fixture and admission](../reports/2026-12-12-qwen4-saved-history-lower-resident-replay-preflight.json)
