@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "date": "2026-12-12",
+  "condition": "Bolt 74B CPU 4096 tokens, one f16 KV slot, 2.5 GiB resident ceiling",
+  "host_visible_ram_gib": 63.909725189208984,
+  "native_allocated_mib": {
+    "attention_kv": 32.0,
+    "recurrent_state": 164.69
+  },
+  "previous_2048_slot_allocated_mib": {
+    "attention_kv": 16.0,
+    "recurrent_state": 164.69
+  },
+  "exact_sources": {
+    "2k_report_sha256": "4d694f7405add580d3d291db2e0d7914979c6e436ea656a403e3e68c9f9cb427",
+    "thinking_off_review_sha256": "221feb3a38c849b08f7c9edecff53d421af42e53b61fa315cbef6a4845398520",
+    "first_request_sha256": "46ed5a6f8e312ec5435d14dfb0ce0070abf023dc4654615b2a5250f8b742226b",
+    "second_request_sha256": "1c8d05ec07ffbb6e89d7f621c16ec5f93e148524f1651ef69ea87732e81f5034",
+    "telemetry_prefix_bytes": 474613,
+    "telemetry_prefix_sha256": "47d60d59331b422c1152247170db196d2f375356d9fdce0bd8f01d74b05c5dad",
+    "grade_observer_registration_sha256": "4f2feb313c910f8c8053544b91d5e7b5a969bdebbb8ba99a78f3fe94ef8c6842"
+  },
+  "matched_time_window_seconds_after_request_file_last_write": [
+    120,
+    480
+  ],
+  "limits": "Request-file time approximates dispatch. Process page-fault counters include faults satisfied from memory and do not measure physical disk reads. Samples do not isolate KV arena residency.",
+  "native_second_sql_terminal_at_seal": false,
+  "matched_elapsed_window": {
+    "off": {
+      "sample_count": 288,
+      "first_offset_seconds": 120.79183387756348,
+      "last_offset_seconds": 478.9458510875702,
+      "min_os_available_ram_gib": 4.0548095703125,
+      "min_os_available_commit_gib": 22.672405242919922,
+      "median_process_working_set_gib": 2.499967575073242,
+      "max_process_private_commit_gib": 0.4905738830566406,
+      "process_page_fault_counter_delta": 161128660
+    },
+    "on": {
+      "sample_count": 295,
+      "first_offset_seconds": 120.75157570838928,
+      "last_offset_seconds": 479.0149450302124,
+      "min_os_available_ram_gib": 3.98651123046875,
+      "min_os_available_commit_gib": 22.873191833496094,
+      "median_process_working_set_gib": 2.499969482421875,
+      "max_process_private_commit_gib": 0.490570068359375,
+      "process_page_fault_counter_delta": 177619195
+    }
+  },
+  "first_sql_grade_queue": {
+    "scope": "Frozen SQLite suite on the verified unchanged thinking-off answer",
+    "serial_predecessor": "Compact Qwen4 Continue follow-up closure or documented deferral",
+    "checks": "Verified source and complete stream, owned receipts and engine inventory, pinned isolated adapter and inputs",
+    "executable_score_at_seal": null
+  }
+}

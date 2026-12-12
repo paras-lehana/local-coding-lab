@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+**12 December.** Verified only the thinking switch changed across the two live Bolt SQL requests, compared the same elapsed telemetry windows, and pinned the unchanged off answer and frozen sandbox inputs. Source-only and isolated execution evidence stay separate. [Measured resource window and grade registration](../reports/2026-12-12-bolt74-sql-residency-and-grade-queue.json)
+
 **12 December.** Checked the exact native receipt and existing editor fixture. Verified the backend memory binding at **1.25 GiB** and selector boundaries for available RAM and commit. The archived renderer checks accepted the original tool arguments and rejected altered IDs and cancelled streams. The serial watcher remains registered while Bolt runs. [Workplan](../reports/2026-12-12-qwen4-continue-compact-after-bolt74-plan.json)
 
 **12 December.** Matched Bolt's first terminal stream to the frozen request and reviewed the original query without executing it. Revalidated the pair of Qwen4 history rows together with the six pending Bolt and GPT-OSS rows. Earlier seals held, and both new history metrics default to not-tried for older configurations. [Native first-reply evidence](../reports/2026-12-12-bolt74-frozen-sql-off-first-source-review.json)
