@@ -1,5 +1,15 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · return the same-chat changed-rule edit to the live queue.**
+The new observer follows the compact and LFM3 tests and gives the owned
+Continue workbench first priority at its existing floors. The four
+reviewed CPU working-set ceilings remain **3.0, 2.0, 1.25 and 1.0 GiB**,
+requiring **9.0, 8.0, 7.25 and 7.0 GiB** available RAM respectively.
+Keep the 8K slot, q8_0 cache, two exposed tools and exact saved-edit
+fixture. After the first save, verify the real reread and grade the next
+save against the updated rule. The new workbench still awaits admission.
+[Current serial queue](../../../reports/2026-12-13-priority-checks-after-lfm3-queue.json)
+
 **13 December · verified archived 512-token reasoning ceiling.** These four
 selected paired trials match the initial request once the ceiling is removed,
 as well as the native argument hash. The file workflow diverges after the

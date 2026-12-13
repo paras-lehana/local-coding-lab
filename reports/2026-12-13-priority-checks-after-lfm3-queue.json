@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-13",
+  "scope": "Resume benchmark checks that previously closed before dispatch",
+  "prior_evidence": {
+    "no_dispatch_report": "reports/2026-12-13-native-admission-predecessor-close-and-recovery.json",
+    "preceding_live_queue": "reports/2026-12-13-lfm3-final-budget-activation-queue.json",
+    "qwen4_editor_reference": "reports/2026-12-11-qwen4-continue-exact-saved-merge-behavior.json",
+    "qwen3_q8_reference": "reports/2026-12-13-qwen3-q8-tool-history-dedup-native.json",
+    "lfm3_awake_reference": "reports/2026-12-13-lfm3-awake-prefix-cache-matched-quants.json"
+  },
+  "decision_order": [
+    "qwen4-editor",
+    "qwen3-q4-dedup",
+    "lfm3-qad-awake",
+    "m27-isolated-checks"
+  ],
+  "cases": {
+    "qwen4-editor": {
+      "test": "Actual save and exact changed-rule reread in the same owned Continue conversation",
+      "profile": "Qwen4 Q4, CPU, 8K, q8_0 KV, one server slot, two tools",
+      "working_set_profiles_gib": [
+        3.0,
+        2.0,
+        1.25,
+        1.0
+      ],
+      "minimum_available_ram_per_profile_gib": [
+        9.0,
+        8.0,
+        7.25,
+        7.0
+      ],
+      "minimum_available_commit_gib": 12
+    },
+    "qwen3-q4-dedup": {
+      "test": "Matched 2698-token original and 1460-token deduplicated prompt against the archived Q8 pair",
+      "profile": "Qwen3 0.6B Q4, CPU, 4K, 2 GiB working-set ceiling",
+      "minimum_available_ram_gib": 6,
+      "minimum_available_commit_gib": 8
+    },
+    "lfm3-qad-awake": {
+      "test": "Eight-case awake QAD prefix-history control",
+      "condition": "Only if the earlier observer did not dispatch this exact suite",
+      "minimum_available_ram_gib": 5.25,
+      "minimum_available_commit_gib": 12
+    },
+    "m27-isolated-checks": {
+      "test": "Worker-pool checks on the reviewed, original archived answer in an isolated guest",
+      "available_ram_band_gib": "4.5 inclusive to 5.1 exclusive",
+      "running_host_stop_floor_gib": 3
+    }
+  },
+  "controls": {
+    "fresh_adjacent_samples_required": 2,
+    "resource_window_seconds": 7200,
+    "minimum_disk_free_bytes": 13421772800,
+    "boundary_and_terminal_controls_passed": 14,
+    "exact_reviewed_worker_sha256": {
+      "qwen4-editor": "7a3724f858ae04bcddf5d0e4697fb7d0a4424446b20af40169fa80cac4d38744",
+      "qwen3-q4-dedup": "83627b671742046c61b5ec1f01be17aafaa8663d5dccd654cef4431ad4c34d89",
+      "lfm3-qad-awake": "3bca39300b43f407a9d6ed438001b9b133e1979f712839053125704a3b1ebbe6",
+      "m27-isolated-checks": "31f39e1cd217d963a657d8fa2411ce7ecc13fbb342d31bf6778b0288a1e09bc7"
+    },
+    "operator_sha256": "272e321f90f3ee597e31b1e436f03b0e2655acdd80e181883d82d42196b1c489",
+    "prior_no_dispatch_terminal_sha256": "d18514f213d40918c66c34e06209ba548522f1f44c81aaf0579c07ec1b3b3903"
+  },
+  "registration": {
+    "status": "live, waiting on the bound LFM3 final-budget observer",
+    "waiting_receipt_sha256": "9fe97b736db02d5d8d990f6ab2cba479c24ca41df1396b96827d9a28d8750368",
+    "plan_sha256": "caf985fc05cdd5744c4962b53a0a1b9382d266c2a76c3f229e12dc16c09d4710",
+    "predecessor_plan_sha256": "9aec3f9a477545239d7985bb453e7b6b5f04a341ec62c5749ea6c5d4e503e6d9",
+    "predecessor_waiting_sha256": "b3de29595ffdf03add00597db06380070280900da7a1932bd23d9118588af8ec",
+    "observed_available_ram_mib": 1760,
+    "observed_available_commit_bytes": 16825896960,
+    "observed_available_disk_bytes": 13603659776,
+    "new_native_requests": 0,
+    "new_editor_workbenches": 0,
+    "new_isolated_grades": 0
+  }
+}

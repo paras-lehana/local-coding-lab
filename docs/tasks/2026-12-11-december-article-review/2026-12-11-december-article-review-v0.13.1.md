@@ -25,6 +25,18 @@ reports**. **Zero expanded checklists are complete.**
 
 ### Additions to the experiment order
 
+**13 December 06:59 IST · resume the editor and smaller deferred checks.**
+The earlier four-test observer closed before dispatching any test. A new
+observer follows the live LFM3 final-budget comparison. In an admitted
+window it gives priority to Qwen4's exact Continue save and same-chat
+changed-rule reread, then Qwen3-0.6B Q4's matched tool-history replay.
+The LFM3 QAD awake check remains eligible if the earlier chain never
+dispatches it. The separate archived worker-pool grade can use its
+4.5–5.1 GiB window. The existing native and editor guards stay in place.
+Fourteen offline checks covered admission boundaries and safe predecessor
+closeouts. No editor or model has been opened by the new observer.
+[Priority handoff and exact gates](../../../reports/2026-12-13-priority-checks-after-lfm3-queue.json)
+
 **13 December 06:48 IST · test the final answer budget after six exact reads.**
 The next live observer follows the three-package LFM3 comparison. It repeats
 the eager three-tool workflow on each package whose matched run reports all

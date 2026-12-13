@@ -1,5 +1,14 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**13 December · matched Q4 replay returned to the live queue.** The
+observer follows LFM3 and retains the original **2,698** and **1,460**
+token control requests. The Q4 comparison uses the same CPU 4K profile
+as the Q8 trial and changes only the artifact and alias. Admission needs
+**6 GiB** available RAM and **8 GiB** available commit. This measures
+whether the speed-versus-final-delivery pattern survives the quant
+change. New Q4 replies remain pending.
+[Verified handoff and gates](../../../reports/2026-12-13-priority-checks-after-lfm3-queue.json)
+
 **13 December · verify the original file route.** The opening response
 requested all five valid paths before receiving the root. It included
 a separate unsuccessful router lookup. Five exact sources reached the

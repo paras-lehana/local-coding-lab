@@ -1,5 +1,18 @@
 # Task log — Local Coding Lab
 
+**13 December · return the deferred Qwen and grading checks to the queue.**
+Verified the earlier four-test observer closed without a dispatch.
+Registered its follow-up behind the live LFM3 final-budget observer.
+The successor preserves the exact Qwen4 Continue changed-rule test,
+the Qwen3-0.6B Q4 matched replay, the conditional QAD awake check and
+the isolated worker-pool grade. Fourteen admission and handoff controls
+passed. The live RAM sample was about **1.72 GiB**. Native requests and
+the workbench are still pending. Node syntax-checked both archived
+worker-pool replies against their exact source hashes. Their behavior
+grades remain open.
+[Exact priority handoff](../reports/2026-12-13-priority-checks-after-lfm3-queue.json)
+· [Archive syntax checks](../reports/2026-12-13-worker-pool-archived-syntax-check.json)
+
 **13 December · isolate LFM3's final-answer budget.** Replayed both budget
 arms offline against the archived eager route. The original six tool
 requests matched in each replay. The 2,440-token request with all six

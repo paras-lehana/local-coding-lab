@@ -1,5 +1,13 @@
 # Current model comparison
 
+**13 December · parse the two archived JavaScript worker-pool answers.**
+Node 24.14.0 accepted the exact code-fence contents from Qwen3.5-0.8B Q8
+and Qwen3-8B Q4. The syntax control rejected malformed JavaScript. The
+original replies still fail the source-only format, and both behavior
+grades remain unset. The prior source reviews identify defects in
+loop termination, worker scheduling and Promise completion.
+[Syntax evidence and source hashes](../reports/2026-12-13-worker-pool-archived-syntax-check.json)
+
 **13 December · verify screenshot delivery before grading.** Both native
 engines received the same PNG bytes and their omission controls decoded
 zero image tokens. Qwen4 Q4 decoded **882 image tokens**, returned raw JSON
