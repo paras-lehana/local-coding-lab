@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · qualify the Nemotron Lightning vocabulary and template.**
+Verified the exact 12 MiB publisher range and 13 token vectors from
+18 rendered prompts. The file-workflow template carried six exact
+sources in 1,887 input tokens. The native sequence starts with short
+English and Hindi controls when storage and runtime gates admit it.
+[Artifact, prompt and mode checks](../reports/2026-12-13-nemotron-lightning-native-vocabulary.md)
+
 **13 December · verify source placement and thinking on Bolt and LFM3.**
 Both pinned compact vocabularies matched their archived native short
 controls. Verified 36 renders and 28 distinct vectors on the Qwen4

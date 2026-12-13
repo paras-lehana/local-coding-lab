@@ -1,0 +1,334 @@
+{
+  "schema": "nemotron-lightning-vocabulary-and-native-template-v1",
+  "scope": "Pinned b13016 CPU vocabulary-only preprocessing. No inference server, model response, figures for running fit or generated tokens.",
+  "publisher_preflight_sha256": "d861e96524cb4ac9587c1c4791bcf5f7893a761a04a8ae795c6fc734b179a32c",
+  "runtime_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "renderer_sha256": "aa89265b83a55e97a6860cb261566d8b9c19bcf55740669a188bb2a46f0a4385",
+  "tokenizer_sha256": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+  "staged_artifact": {
+    "model_artifact_sha256": "b09a3de2c7459c63590e23f4ddc52670d12dc7c28fd834e71cb6c917423b133b",
+    "exact_bounded_prefix_bytes": 12582912,
+    "exact_bounded_prefix_sha256": "98c3d542f43c8945d9d94cefff3f06a93a2d86261a6d6802d1ae753f32c429d4",
+    "native_architecture_label": "nemotron_h_moe",
+    "tokenizer_pre_type": "pixtral",
+    "configured_context_tokens": 262144,
+    "tensors_omitted": 401,
+    "metadata_fields_retained": 62,
+    "vocabulary_only_bytes": 7871776,
+    "vocabulary_only_sha256": "91324a786566a54c192feb210c4d3624fbd66d25a8503b7a8533da79d59b3bae",
+    "template_sha256": "58933db77d3099b4f78c55a38347a72e1ea05b97d6bd8f38775303dc0194e0a9"
+  },
+  "context_comparison_source_sha256": "014dcc9560861a956e563279372031a668884c08e712d321b86c7f33c4cb3309",
+  "floor_available_ram_bytes_for_metadata_only": 1610612736,
+  "native_model_generation_requests": 0,
+  "unique_vectors": 13,
+  "largest_child_working_set_bytes": 109142016,
+  "template_controls": {
+    "thinking_changes_render": true,
+    "ready_shared_prefix_across_thinking_switch": 20,
+    "explicit_named_efforts_equal_render": true,
+    "named_efforts_checked": [
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "distinct_older_reasoning_can_be_omitted": true,
+    "previous_visible_answer_retained": true
+  },
+  "indic_prompt": {
+    "name": "INDIC-03-exact-identifiers",
+    "fixture_sha256": "5644a01ca569839e7d1753b8c8e5d910fe835bf9581412bbae2333285e643393",
+    "exact_prompt_bytes_present_in_both_renders": true
+  },
+  "six_frozen_sources": {
+    "original_request_sha256": "03ed74eccd3785e596ddb581adced90dfb635e158d7a3d04c9c0ad9e5f783142",
+    "paths": [
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      "AGENTS.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md",
+      "docs/policies/runtime.md"
+    ],
+    "exact_returns_present_in_both_rendered_templates": 6,
+    "rendered_prompt_sha256": [
+      "f7559f343d94260964e5f9dfd39cd63031c97cc5657c09e11807354b9d68318c",
+      "b5520abb0368401cc80f9521430b6ba98cf9053cb91ff890dcd2a00ff3397a33"
+    ]
+  },
+  "source_position_thinking_off": {
+    "original-middle": {
+      "original_native_tokens": 11720,
+      "edited_native_tokens": 11720,
+      "shared_prefix_tokens": 5763,
+      "minimum_fresh_tokens_if_full_prefix_reused": 5957
+    },
+    "late": {
+      "original_native_tokens": 11720,
+      "edited_native_tokens": 11720,
+      "shared_prefix_tokens": 11493,
+      "minimum_fresh_tokens_if_full_prefix_reused": 227
+    }
+  },
+  "observations": {
+    "ready-off": {
+      "input_tokens": 21,
+      "input_sha256": "7d862ee0e9684d9b1d35734c30df5058905e24a8838799f32602d58e19065593",
+      "token_vector_sha256": "15583719d9846b3cdadb13c9422fc372c1ad4ba276455e09f45efec6c158167b",
+      "host_available_before_child_bytes": 1727664128,
+      "child_peak_working_set_bytes": 108933120,
+      "child_peak_pagefile_usage_bytes": 104935424,
+      "spare_tokens_at_16k_after_1024_output": 15339,
+      "rendered_prompt_sha256": "7d862ee0e9684d9b1d35734c30df5058905e24a8838799f32602d58e19065593",
+      "template_flags": {
+        "enable_thinking": false
+      },
+      "frozen_message_and_tools_sha256": "bb3c034b052ac33dda69dd2b1fe292053458d466ea55729847ee9ec1425c1441"
+    },
+    "indic-path-off": {
+      "input_tokens": 116,
+      "input_sha256": "0a28fd02725de6dd86a24a96cb3fb4891628714f9106d12f3e5a108a7f4f6b69",
+      "token_vector_sha256": "1d16f3d85d2f38fd369c21456fa882c597d0be3b1f347647fe2902a55cae099f",
+      "host_available_before_child_bytes": 1738158080,
+      "child_peak_working_set_bytes": 109105152,
+      "child_peak_pagefile_usage_bytes": 105013248,
+      "spare_tokens_at_16k_after_1024_output": 15244,
+      "rendered_prompt_sha256": "0a28fd02725de6dd86a24a96cb3fb4891628714f9106d12f3e5a108a7f4f6b69",
+      "template_flags": {
+        "enable_thinking": false
+      },
+      "frozen_message_and_tools_sha256": "748283787b9034b0d3f256b48a865137eaeb4f8f06553191efd43f99c50eff35"
+    },
+    "ready-on": {
+      "input_tokens": 21,
+      "input_sha256": "a23abe0ea9708f2a7b3a64213ecff8ade104c9127f03c868576c93b6e46465a9",
+      "token_vector_sha256": "03d8b1e9e6e1a3fe5effd996fcd30ec04ef111705dec5ba778516ab7a2e18f34",
+      "host_available_before_child_bytes": 1723092992,
+      "child_peak_working_set_bytes": 108994560,
+      "child_peak_pagefile_usage_bytes": 104968192,
+      "spare_tokens_at_16k_after_1024_output": 15339,
+      "rendered_prompt_sha256": "a23abe0ea9708f2a7b3a64213ecff8ade104c9127f03c868576c93b6e46465a9",
+      "template_flags": {
+        "enable_thinking": true
+      },
+      "frozen_message_and_tools_sha256": "bb3c034b052ac33dda69dd2b1fe292053458d466ea55729847ee9ec1425c1441"
+    },
+    "indic-path-on": {
+      "input_tokens": 116,
+      "input_sha256": "35356d2ca725d11d5bbfb1013236f05960a84f8f007f9b6ccf7db8dffd351bc4",
+      "token_vector_sha256": "d670b538a9d1c0dc82cc112b11a7a99d5a72a2407c551ad97ae641a00c645352",
+      "host_available_before_child_bytes": 1672065024,
+      "child_peak_working_set_bytes": 108994560,
+      "child_peak_pagefile_usage_bytes": 105021440,
+      "spare_tokens_at_16k_after_1024_output": 15244,
+      "rendered_prompt_sha256": "35356d2ca725d11d5bbfb1013236f05960a84f8f007f9b6ccf7db8dffd351bc4",
+      "template_flags": {
+        "enable_thinking": true
+      },
+      "frozen_message_and_tools_sha256": "748283787b9034b0d3f256b48a865137eaeb4f8f06553191efd43f99c50eff35"
+    },
+    "effort-low": {
+      "input_tokens": 21,
+      "input_sha256": "a23abe0ea9708f2a7b3a64213ecff8ade104c9127f03c868576c93b6e46465a9",
+      "token_vector_sha256": "03d8b1e9e6e1a3fe5effd996fcd30ec04ef111705dec5ba778516ab7a2e18f34",
+      "host_available_before_child_bytes": 1723092992,
+      "child_peak_working_set_bytes": 108994560,
+      "child_peak_pagefile_usage_bytes": 104968192,
+      "spare_tokens_at_16k_after_1024_output": 15339,
+      "rendered_prompt_sha256": "a23abe0ea9708f2a7b3a64213ecff8ade104c9127f03c868576c93b6e46465a9",
+      "template_flags": {
+        "enable_thinking": true,
+        "reasoning_effort": "low"
+      },
+      "frozen_message_and_tools_sha256": "bb3c034b052ac33dda69dd2b1fe292053458d466ea55729847ee9ec1425c1441"
+    },
+    "effort-medium": {
+      "input_tokens": 21,
+      "input_sha256": "a23abe0ea9708f2a7b3a64213ecff8ade104c9127f03c868576c93b6e46465a9",
+      "token_vector_sha256": "03d8b1e9e6e1a3fe5effd996fcd30ec04ef111705dec5ba778516ab7a2e18f34",
+      "host_available_before_child_bytes": 1723092992,
+      "child_peak_working_set_bytes": 108994560,
+      "child_peak_pagefile_usage_bytes": 104968192,
+      "spare_tokens_at_16k_after_1024_output": 15339,
+      "rendered_prompt_sha256": "a23abe0ea9708f2a7b3a64213ecff8ade104c9127f03c868576c93b6e46465a9",
+      "template_flags": {
+        "enable_thinking": true,
+        "reasoning_effort": "medium"
+      },
+      "frozen_message_and_tools_sha256": "bb3c034b052ac33dda69dd2b1fe292053458d466ea55729847ee9ec1425c1441"
+    },
+    "effort-high": {
+      "input_tokens": 21,
+      "input_sha256": "a23abe0ea9708f2a7b3a64213ecff8ade104c9127f03c868576c93b6e46465a9",
+      "token_vector_sha256": "03d8b1e9e6e1a3fe5effd996fcd30ec04ef111705dec5ba778516ab7a2e18f34",
+      "host_available_before_child_bytes": 1723092992,
+      "child_peak_working_set_bytes": 108994560,
+      "child_peak_pagefile_usage_bytes": 104968192,
+      "spare_tokens_at_16k_after_1024_output": 15339,
+      "rendered_prompt_sha256": "a23abe0ea9708f2a7b3a64213ecff8ade104c9127f03c868576c93b6e46465a9",
+      "template_flags": {
+        "enable_thinking": true,
+        "reasoning_effort": "high"
+      },
+      "frozen_message_and_tools_sha256": "bb3c034b052ac33dda69dd2b1fe292053458d466ea55729847ee9ec1425c1441"
+    },
+    "effort-xhigh": {
+      "input_tokens": 21,
+      "input_sha256": "a23abe0ea9708f2a7b3a64213ecff8ade104c9127f03c868576c93b6e46465a9",
+      "token_vector_sha256": "03d8b1e9e6e1a3fe5effd996fcd30ec04ef111705dec5ba778516ab7a2e18f34",
+      "host_available_before_child_bytes": 1723092992,
+      "child_peak_working_set_bytes": 108994560,
+      "child_peak_pagefile_usage_bytes": 104968192,
+      "spare_tokens_at_16k_after_1024_output": 15339,
+      "rendered_prompt_sha256": "a23abe0ea9708f2a7b3a64213ecff8ade104c9127f03c868576c93b6e46465a9",
+      "template_flags": {
+        "enable_thinking": true,
+        "reasoning_effort": "xhigh"
+      },
+      "frozen_message_and_tools_sha256": "bb3c034b052ac33dda69dd2b1fe292053458d466ea55729847ee9ec1425c1441"
+    },
+    "history-keep": {
+      "input_tokens": 70,
+      "input_sha256": "fc97cff6447aa9228988a423b02c1e8550e1a4b9b9bc3742c37a8a46738f12d2",
+      "token_vector_sha256": "8ac3f9a8779578cd98e3e5a1aa3cf3658d3cfa0feca98a79b06228c8aa5a43bc",
+      "host_available_before_child_bytes": 1625698304,
+      "child_peak_working_set_bytes": 109080576,
+      "child_peak_pagefile_usage_bytes": 105148416,
+      "spare_tokens_at_16k_after_1024_output": 15290,
+      "rendered_prompt_sha256": "fc97cff6447aa9228988a423b02c1e8550e1a4b9b9bc3742c37a8a46738f12d2",
+      "template_flags": {
+        "enable_thinking": true,
+        "truncate_history_thinking": false
+      },
+      "frozen_message_and_tools_sha256": "ef776a668d1c4e23bb2bcee3caf778fb9897208ea6c129d7a58817d1102de865"
+    },
+    "history-drop": {
+      "input_tokens": 56,
+      "input_sha256": "f3afa621a7bc43c0bbe751ab0430977a5021089b22e222b2e1f7fa5facbd8d71",
+      "token_vector_sha256": "4bd0a91b0e6f2394610dc903bf515ec96f7655fa617235e9ee48f55246f4dd00",
+      "host_available_before_child_bytes": 1612472320,
+      "child_peak_working_set_bytes": 108969984,
+      "child_peak_pagefile_usage_bytes": 104968192,
+      "spare_tokens_at_16k_after_1024_output": 15304,
+      "rendered_prompt_sha256": "f3afa621a7bc43c0bbe751ab0430977a5021089b22e222b2e1f7fa5facbd8d71",
+      "template_flags": {
+        "enable_thinking": true,
+        "truncate_history_thinking": true
+      },
+      "frozen_message_and_tools_sha256": "ef776a668d1c4e23bb2bcee3caf778fb9897208ea6c129d7a58817d1102de865"
+    },
+    "six-file-off": {
+      "input_tokens": 1887,
+      "input_sha256": "f7559f343d94260964e5f9dfd39cd63031c97cc5657c09e11807354b9d68318c",
+      "token_vector_sha256": "07b323ebd45921415e9d9506400a03a8aab1cdab83804aa5ce76ad1a974aec6a",
+      "host_available_before_child_bytes": 1668632576,
+      "child_peak_working_set_bytes": 108949504,
+      "child_peak_pagefile_usage_bytes": 104919040,
+      "spare_tokens_at_16k_after_1024_output": 13473,
+      "rendered_prompt_sha256": "f7559f343d94260964e5f9dfd39cd63031c97cc5657c09e11807354b9d68318c",
+      "template_flags": {
+        "enable_thinking": false
+      },
+      "frozen_message_and_tools_sha256": "99de30c910c58c0295a4c7ff9aa98a96927804e0ad79e17239474e99c23b6175"
+    },
+    "six-file-on": {
+      "input_tokens": 1887,
+      "input_sha256": "b5520abb0368401cc80f9521430b6ba98cf9053cb91ff890dcd2a00ff3397a33",
+      "token_vector_sha256": "92c995831e663ebe4b5cd5e34a09e89357da471a1d0cc7ebdea1e0bf46bec1ab",
+      "host_available_before_child_bytes": 1692008448,
+      "child_peak_working_set_bytes": 108965888,
+      "child_peak_pagefile_usage_bytes": 105013248,
+      "spare_tokens_at_16k_after_1024_output": 13473,
+      "rendered_prompt_sha256": "b5520abb0368401cc80f9521430b6ba98cf9053cb91ff890dcd2a00ff3397a33",
+      "template_flags": {
+        "enable_thinking": true
+      },
+      "frozen_message_and_tools_sha256": "99de30c910c58c0295a4c7ff9aa98a96927804e0ad79e17239474e99c23b6175"
+    },
+    "original-middle-cold": {
+      "input_tokens": 11720,
+      "input_sha256": "8cf26096fbd30be85ce6b7867cd538f1709bf5e75484f9f099e915b4e8aebe50",
+      "token_vector_sha256": "062741a71989906c460e139dc902266ad3e5bb11bed2579b0ba028f177956f24",
+      "host_available_before_child_bytes": 1692626944,
+      "child_peak_working_set_bytes": 109121536,
+      "child_peak_pagefile_usage_bytes": 105070592,
+      "spare_tokens_at_16k_after_1024_output": 3640,
+      "rendered_prompt_sha256": "8cf26096fbd30be85ce6b7867cd538f1709bf5e75484f9f099e915b4e8aebe50",
+      "template_flags": {
+        "enable_thinking": false
+      },
+      "frozen_message_and_tools_sha256": "ef7abf3968d1d31c06756bc51b05174419a6533d955e8911798d23304da2e359"
+    },
+    "original-middle-middle-edit": {
+      "input_tokens": 11720,
+      "input_sha256": "e80cf84545935a41d08d9f1cb0afd19037f67a311f9b8f041ca5339fd85203b3",
+      "token_vector_sha256": "f966f4cce13c0303e68d528c55d24b05f5aa93ccb02e798273cfca764eb6cedf",
+      "host_available_before_child_bytes": 1626947584,
+      "child_peak_working_set_bytes": 109142016,
+      "child_peak_pagefile_usage_bytes": 105050112,
+      "spare_tokens_at_16k_after_1024_output": 3640,
+      "rendered_prompt_sha256": "e80cf84545935a41d08d9f1cb0afd19037f67a311f9b8f041ca5339fd85203b3",
+      "template_flags": {
+        "enable_thinking": false
+      },
+      "frozen_message_and_tools_sha256": "4e7f9bb9e689e1d95f090dd122a0b41291a1d37dee65f9ca50cc3076a97f43fa"
+    },
+    "original-middle-omitted-history": {
+      "input_tokens": 62,
+      "input_sha256": "327dedaedbad4173a95336108b936cdf790423fe1020c827a9b6d0820fc4526e",
+      "token_vector_sha256": "5e6a764ca9fc9b3a01a925db4fe9cc28e5f7a2bd2c5b1a7454ea1ea122db32be",
+      "host_available_before_child_bytes": 1635364864,
+      "child_peak_working_set_bytes": 109010944,
+      "child_peak_pagefile_usage_bytes": 105054208,
+      "spare_tokens_at_16k_after_1024_output": 15298,
+      "rendered_prompt_sha256": "327dedaedbad4173a95336108b936cdf790423fe1020c827a9b6d0820fc4526e",
+      "template_flags": {
+        "enable_thinking": false
+      },
+      "frozen_message_and_tools_sha256": "a27a24e80528d4bcda6a3a27f1588f8da8ac0f1609422316af8b6693ba065b3f"
+    },
+    "late-cold": {
+      "input_tokens": 11720,
+      "input_sha256": "18e4685a1557298d8225b4f2065d727a9e96d19bdafac6ce54be9f5cfac766b9",
+      "token_vector_sha256": "c6ae5f9016feff333cdc3125303725d02d9de0a9cf0db86994b5751d16f1e1c7",
+      "host_available_before_child_bytes": 1668689920,
+      "child_peak_working_set_bytes": 109125632,
+      "child_peak_pagefile_usage_bytes": 105054208,
+      "spare_tokens_at_16k_after_1024_output": 3640,
+      "rendered_prompt_sha256": "18e4685a1557298d8225b4f2065d727a9e96d19bdafac6ce54be9f5cfac766b9",
+      "template_flags": {
+        "enable_thinking": false
+      },
+      "frozen_message_and_tools_sha256": "ea4c922727c3ae18ae81511e41cccf23a1101f4f636a9391f026462f853a7450"
+    },
+    "late-middle-edit": {
+      "input_tokens": 11720,
+      "input_sha256": "4bd0080b5c947ec65eff2d713e338783a8770e4607f02e3574892b8da4520c18",
+      "token_vector_sha256": "cda2643c94bf712a880d6d3f00263ec7bfbfcc2c7f3c427141ba90a80109290a",
+      "host_available_before_child_bytes": 1737666560,
+      "child_peak_working_set_bytes": 109101056,
+      "child_peak_pagefile_usage_bytes": 105082880,
+      "spare_tokens_at_16k_after_1024_output": 3640,
+      "rendered_prompt_sha256": "4bd0080b5c947ec65eff2d713e338783a8770e4607f02e3574892b8da4520c18",
+      "template_flags": {
+        "enable_thinking": false
+      },
+      "frozen_message_and_tools_sha256": "e7b5b48f0f89bf241c2f5e13e7d25334a8ade007cbf0c3c4a3423265a95ef176"
+    },
+    "late-omitted-history": {
+      "input_tokens": 62,
+      "input_sha256": "327dedaedbad4173a95336108b936cdf790423fe1020c827a9b6d0820fc4526e",
+      "token_vector_sha256": "5e6a764ca9fc9b3a01a925db4fe9cc28e5f7a2bd2c5b1a7454ea1ea122db32be",
+      "host_available_before_child_bytes": 1635364864,
+      "child_peak_working_set_bytes": 109010944,
+      "child_peak_pagefile_usage_bytes": 105054208,
+      "spare_tokens_at_16k_after_1024_output": 15298,
+      "rendered_prompt_sha256": "327dedaedbad4173a95336108b936cdf790423fe1020c827a9b6d0820fc4526e",
+      "template_flags": {
+        "enable_thinking": false
+      },
+      "frozen_message_and_tools_sha256": "a27a24e80528d4bcda6a3a27f1588f8da8ac0f1609422316af8b6693ba065b3f"
+    }
+  }
+}

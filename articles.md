@@ -42,6 +42,14 @@ articles' newer models and settings.
 
 ## 9 December 2026 · eleven articles on local coding
 
+**13 December follow-up on Nemotron Lightning 30B.** Its pinned Q4_0
+metadata works with the native CPU tokenizer. The guide's candidate
+carries the six frozen file returns in 1,887 input tokens. Thinking
+on/off changes the template, and the four tested named effort labels
+produce identical renders. Use the 4K source-grounding plan once
+full-weight storage and inference admission are available.
+[Measured template and vocabulary](reports/2026-12-13-nemotron-lightning-native-vocabulary.md)
+
 **13 December follow-up on long-input hosting.** The original Qwen3.6
 Q4 expert-cache deployment delivered a complete 640-record result in
 365.38 s and reused 51,565 of 51,660 tokens on the first follow-up.

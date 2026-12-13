@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · test Lightning preprocessing from a bounded GGUF range.**
+Used the pinned b13016 renderer and native tokenizer with a zero-tensor
+copy of the metadata. Measured thinking, history trimming, Hindi path,
+six exact file returns and two edited-source placements. The full
+weight and generation remain pending.
+[Prompt pressure and transport evidence](../reports/2026-12-13-nemotron-lightning-native-vocabulary.md)
+
 **13 December · compare compact vocabulary and thinking layouts.**
 Reused the three exact source placements and matched each compact model
 against its own original native short prompt. Measured source edit and

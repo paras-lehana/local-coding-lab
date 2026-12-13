@@ -1,5 +1,15 @@
 # December article review and experiment decisions
 
+## 13 December · verify the guide's Lightning candidate before transfer
+
+The [Lightning vocabulary check](../../../reports/2026-12-13-nemotron-lightning-native-vocabulary.md)
+advances the 30B-A3B candidate beyond header inspection. Its exact
+six-file prompt occupies 1,887 tokens with either thinking setting
+inside a 4K slot. All four named efforts render identically. Use
+the two measured thinking settings for first native comparisons.
+The full file and reserve need about 30.10 GiB available on E:.
+First-generation quality and real editor checks remain pending.
+
 ## 13 December · calibrate Bolt and LFM3 on the 12K source placement test
 
 The original source packet fits both compact tokenizers with a 1,024-token
