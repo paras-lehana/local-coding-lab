@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**14 December ? separate invoice draft correctness from final delivery.**
+Four diagnostic columns record complete source pairs, behavior checks,
+the requested shared helper and time to the first complete JSON map.
+The ledger has **2,167 sealed attempts across 1,891 configurations**.
+All 2,166 prior seals are preserved.
+[Tables](../reports/2026-12-14-experiment-tables-lfm3-invoice-drafts-v1/index.md)
+· [Page manifest](../reports/2026-12-14-experiment-tables-lfm3-invoice-drafts-v1/manifest.json)
+? [Adoption receipt](../reports/2026-12-14-lfm3-invoice-draft-matrix-adoption.json)
+
 **14 December · add three LFM3 draft histories.**
 The table has **2,166 sealed attempts across 1,891 configurations**.
 Seven diagnostic columns capture the natural-stream draft results.

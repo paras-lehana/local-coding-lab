@@ -1,5 +1,14 @@
 # LiquidAI LFM3-1.7B
 
+**14 December ? QAD invoice revision diagnostics.** Two complete
+drafts passed **15/15** frozen checks. The first used two named fences
+and closed at **139.093 s**. The second was a two-file JSON map inside
+prose and closed at **186.297 s**. Both bypassed the required shared
+money helper. The reply ended at its original output cap. Compare
+the same native QAD request with generic and typed JSON constraints
+after the pending awake and linked-file trials.
+[Exact draft and control evidence](../../../reports/2026-12-14-lfm3-invoice-draft-wasi-comparison.md)
+
 **14 December · audit the closed SQLite drafts.** The three natural
 streams produced 39 fully fenced attempts. QAD's twelfth draft
 passed 8/20 by returning one interval per resource. Its subsequent

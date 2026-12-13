@@ -1,5 +1,13 @@
 # 2 December 2026 expanded model campaign
 
+**14 December ? compact multi-file coding.** Two LFM3 QAD invoice
+drafts passed 15/15 behavior checks and both bypassed the required
+helper. The original native reply remains output-limited. Follow the
+queued Qwen4 editor and cache pair, then LFM3 awake and file cases
+before the matched QAD schema experiment. There are 58 checkpoints
+with native responses and zero closed expanded checklists.
+[Receipt and exact conditions](../../../reports/2026-12-14-lfm3-invoice-draft-wasi-comparison.md)
+
 **13 December · supplemental coding progress.** Twelve archived CSV
 replies have full 32-check diagnostics. The unchanged Qwen4 high/512
 reply leads with **12/32**, with Coder 14B at **1/32**. The ledger now

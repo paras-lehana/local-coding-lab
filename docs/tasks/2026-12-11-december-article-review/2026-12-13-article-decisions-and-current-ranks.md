@@ -42,7 +42,7 @@ and engine comparison are still open.
 
 ## Current state and next run
 
-There are **58/58 native-response checkpoints**, **2,166 sealed attempts**
+There are **58/58 native-response checkpoints**, **2,167 sealed attempts**
 and **1,891 configurations**. All 58 expanded checklists retain open cases.
 The primary compact Qwen context observer recorded **474 samples**, a
 **4.91 GiB** peak against **6 GiB** required, and zero launches. The

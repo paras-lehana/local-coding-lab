@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December ? grade LFM3 QAD's complete invoice drafts.**
+Two revisions passed **15/15** isolated behavior checks at **139.093 s**
+and **186.297 s**. Both duplicated rounding and omitted the shared
+helper required by the prompt. The original reply remains output-limited.
+The future matched QAD native schema pair stays behind the current editor,
+cache and linked-file runs. [Exact replay and settings](../reports/2026-12-14-lfm3-invoice-draft-wasi-comparison.md)
+
 **14 December · compare all closed LFM3 SQLite drafts.**
 Evaluated 37 distinct exact queries across the three natural and
 three grammar-constrained streams. QAD produced one 8/20 draft

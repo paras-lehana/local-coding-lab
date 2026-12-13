@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**14 December ? continue the coding checklist while the editor waits.**
+Verified the transport, timestamps and exact source bodies of two complete
+LFM3 QAD invoice drafts. The original behavior suite and independent helper
+call check now have separate diagnostic results.
+[Results and native follow-up](../reports/2026-12-14-lfm3-invoice-draft-wasi-comparison.md)
+
 **14 December · verify whether LFM3 revisions improved SQLite correctness.**
 Reconstructed the exact fenced drafts from the pinned transport
 and timed each closure. Measured them alongside the terminal grammar
