@@ -1,5 +1,14 @@
 # December article review and experiment decisions
 
+**13 December ? isolate literal-copying and rule precedence in the next comparisons.**
+Twelve archived profiles give seven parsed answers. The cache directory
+is exact in two and the Hindi status in three. Correct source paths
+sometimes disagree with the copied value. Record those two fields and
+the cache-deletion source separately in each Qwen4 replay. In the changed-rule
+check require the new value, the exact evidence path and correct unchanged
+neighbouring settings. Retain each original invocation's opening hints.
+[Per-field archive matrix](../../../reports/2026-12-13-six-file-archived-fact-and-citation-errors.md)
+
 **13 December ? final-answer grading ready for the next replay.** Use the
 existing 4K Qwen4 packets and the new strict receipt grader. Count visible
 text, structured calls, malformed tool markup, schema and evidence-backed

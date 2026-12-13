@@ -1,5 +1,12 @@
 # Dhir2B Q4: measured Hindi/Hinglish CPU diagnostic
 
+**13 December ? separate Dhir's missed files from answer delivery.**
+The archived Q4 run received five of six exact source files and stopped
+with invalid JSON. Its earlier manual review recorded three correct facts.
+Q8 received all six and exhausted the 4K slot before a final. Use the two
+outcomes as separate controls when testing more context.
+[Verified route and output dispositions](../../../reports/2026-12-13-six-file-archived-fact-and-citation-errors.md)
+
 **13 December archive comparison.** The same Hindi translation prompt produced
 strict JSON and all six rubric passes on Dhir 2B Q4 CPU and GPU. Its
 Q8 CPU run passed all six meaning checks inside Markdown and failed the

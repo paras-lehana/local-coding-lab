@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December ? verify all nine fields in the capped known-path archive.**
+The high/512 reply copied the mixed-script cache path and Hindi status
+exactly, cited the cache-deletion condition and reported the six verified
+files. Use these fields as the exact replay controls. Root-only discovery
+and the changed-rule editor turn remain separate.
+[Cross-model source and field table](../../../reports/2026-12-13-six-file-archived-fact-and-citation-errors.md)
+
 **13 December ? distinguish a fast visible response from a final.**
 In the pinned parser, final-only converted the authored read-call markup
 to visible text with zero structured calls. The exact archived valid

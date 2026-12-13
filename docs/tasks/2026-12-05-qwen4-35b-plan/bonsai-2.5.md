@@ -1,5 +1,11 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**13 December ? distinguish a correct citation from a wrong literal.**
+Bonsai's known-path file probe supplied all six files. Its only wrong
+fact was the cache directory, despite citing the correct host document.
+Keep that exact mixed-script path in the next precision and editor tests.
+[Per-field results](../../../reports/2026-12-13-six-file-archived-fact-and-citation-errors.md)
+
 **13 December ? check the first request with all six exact files.**
 The captured Bonsai template retained all six returns in the final-only
 render. Removing the catalog saved **1,137 bytes** and reduced the prefix

@@ -1,5 +1,11 @@
 # Qwen3-14B IQ3_XXS on the compact CPU profile
 
+**13 December ? isolate the timeout precedence miss.**
+The exact six-file reply at thinking off matched the runtime's default
+timeout instead of the effective value. The cache path and Hindi status
+also differed. The capped comparison still needs fresh admission.
+[Verified field outcomes](../../../reports/2026-12-13-six-file-archived-fact-and-citation-errors.md)
+
 **13 December · verify the thinking-off file order.** The first four
 read turns opened the root, `.github`, `.claude` and the first policy in
 that order. The remaining policies followed, and all six exact returns

@@ -1,5 +1,12 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**13 December ? inspect Bolt's root-only answer field by field.**
+The thinking-off arm read all six paths. It cited the expected documents
+for the cache path and Hindi status and still got both literals wrong.
+The thinking-on arm reached the output cap. Compare the exact literals
+and claimed inventory when testing a new effort profile.
+[Matched archive field review](../../../reports/2026-12-13-six-file-archived-fact-and-citation-errors.md)
+
 **13 December ? the closing cue changes Bolt's reasoning frame.**
 After a tool reply the model sees the opening thought tag already in the
 prompt. Adding the final user cue moves the generation point to a fresh

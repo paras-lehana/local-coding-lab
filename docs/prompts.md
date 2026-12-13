@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? identify which settings the file models actually get wrong.**
+Continued the model checklist with 12 archived tool profiles. Checked typed
+facts, grounded citations and verified input files separately. Carried
+forward the exact-literal and permission checks to the Qwen4 replay.
+[Field-level findings and evidence](../reports/2026-12-13-six-file-archived-fact-and-citation-errors.md)
+
 **13 December ? use the frozen grading rubric after the tool handoff.**
 Continued the existing model checklist while the compact trial waited
 for RAM. Reconstructed the archived terminal streams, tested the common

@@ -1,5 +1,13 @@
 # Current model comparison
 
+**13 December ? compare which facts actually survive six-file delivery.**
+Across 12 archived profiles, seven JSON replies allowed field review. Only
+**2/7** copied the exact cache path and **3/7** copied the Hindi status.
+Three replies cited the expected cache-path file and still gave the wrong
+value. Dhir 5B read just the root and reversed the deletion rule. The
+profiles differ in entry prompts and runtime.
+[Per-model and per-field results](../reports/2026-12-13-six-file-archived-fact-and-citation-errors.md)
+
 **13 December ? distinguish a real final from visible tool markup.**
 With final-only enabled, all five archived templates rendered the authored
 tool syntax as visible text without a structured call. This behavior held

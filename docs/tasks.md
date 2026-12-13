@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December ? verify failure patterns across twelve archived file profiles.**
+Reconstructed the original requests and terminal answers. Seven parsed
+objects qualify for field-level review, with five delivery failures kept
+separate. Added exact per-field records for wrong literals, wrong citations,
+unread evidence and guessed operational permission. The next live replay
+has individual checks for the cache path, Hindi status and permission source.
+[Exact cross-model report](../reports/2026-12-13-six-file-archived-fact-and-citation-errors.md)
+
 **13 December ? verify the final-answer grader on real archived wire.**
 Reproduced four original file grades and the Bolt thinking-on output
 limit. The pinned b13016 library parsed **240** matched authored cases

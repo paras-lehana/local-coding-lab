@@ -1,5 +1,12 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**13 December ? identify the Q4 closing-cue substitutions.** With six
+supplied file returns, the parseable Q4 answer used the runtime defaults
+for endpoint, retries, enabled, timeout and cache directory. It scored
+**3/9 facts and 0/8 grounded citations**. Keep this Q4 final-only replay
+separate from the Q8 file-retrieval comparison below.
+[Per-field archive outcomes](../../../reports/2026-12-13-six-file-archived-fact-and-citation-errors.md)
+
 **13 December · matched Q4 replay returned to the live queue.** The
 observer follows LFM3 and retains the original **2,698** and **1,460**
 token control requests. The Q4 comparison uses the same CPU 4K profile

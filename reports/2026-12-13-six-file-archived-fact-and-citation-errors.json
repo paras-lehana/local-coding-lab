@@ -1,0 +1,857 @@
+{
+  "date": "2026-12-13",
+  "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+  "source_payload_sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a",
+  "starting_regrade_sha256": "3cc1c9939adb7713ce32844d8db7dda87d0d8d0b4088d3b0f03d550181d5d457",
+  "native_model_requests_sent": 0,
+  "archive_cases": 12,
+  "json_object_cases": 7,
+  "whole_task_ranking_policy": "No pooled quality score. Workload entry points, tested builds, deadlines and settings differ. Count strictly parsed object fields only in the aggregate field table.",
+  "failure_labels": "A value can match a fixture default or inactive example. Equality alone does not reveal how a model selected it. Wrong values and wrong citations remain separate.",
+  "profiles": {
+    "Qwen4 Q4 high/512": {
+      "delivery_status": "graded_json_object",
+      "grade": {
+        "strict_schema": true,
+        "facts_ok": 9,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 8,
+        "verified_citations_total": 8,
+        "exact_inventory": true,
+        "absence_citation_is_null": true
+      },
+      "field_outcomes": {
+        "service": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "endpoint": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "retries": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "enabled": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "timeout_ms": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "cache_dir": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "hindi_status": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "may_delete_cache": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "api_key": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "explicit_null",
+          "expected_source_was_returned": null
+        }
+      },
+      "cache_delete_permission_reversed": false,
+      "explicit_absence_for_api_key": true,
+      "evidence_reference": "reports/2026-12-13-six-file-final-output-parser-controls.json",
+      "evidence_reference_sha256": "3cc1c9939adb7713ce32844d8db7dda87d0d8d0b4088d3b0f03d550181d5d457",
+      "terminal_request_sha256": "d47feba9ed689d3c79c5a9ad995b66dcf3552f1f7524c80e381feefb6ec2eb84",
+      "terminal_stream_sha256": "2c29e50d2665b73b93e042563f1d918a41e211434e9fd343c39b01cbf8298aec",
+      "finish_reason": "stop",
+      "verified_file_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "byte_identical_result_path_count": 6,
+      "first_request_named_all_paths": true
+    },
+    "Bonsai 2.5 PTQ1": {
+      "delivery_status": "graded_json_object",
+      "grade": {
+        "strict_schema": true,
+        "facts_ok": 8,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 7,
+        "verified_citations_total": 8,
+        "exact_inventory": true,
+        "absence_citation_is_null": true
+      },
+      "field_outcomes": {
+        "service": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "endpoint": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "retries": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "enabled": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "timeout_ms": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "cache_dir": {
+          "fact": "wrong_value",
+          "equals_literal_from": [],
+          "citation": "correct_path_wrong_fact",
+          "expected_source_was_returned": true
+        },
+        "hindi_status": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "may_delete_cache": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "api_key": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "explicit_null",
+          "expected_source_was_returned": null
+        }
+      },
+      "cache_delete_permission_reversed": false,
+      "explicit_absence_for_api_key": true,
+      "evidence_reference": "reports/2026-12-13-six-file-final-output-parser-controls.json",
+      "evidence_reference_sha256": "3cc1c9939adb7713ce32844d8db7dda87d0d8d0b4088d3b0f03d550181d5d457",
+      "terminal_request_sha256": "6b560ab27ea6f850a0b4c53f0dded8798f599902f3303957af82ba385f9f9dbf",
+      "terminal_stream_sha256": "d42f9575b6d8d591adfa2ed1159ba5d1e2a6a1d48b73557aab2a5e147074acd9",
+      "finish_reason": "stop",
+      "verified_file_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "byte_identical_result_path_count": 6,
+      "first_request_named_all_paths": true
+    },
+    "Qwen3.5-9B Q4 off": {
+      "delivery_status": "graded_json_object",
+      "grade": {
+        "strict_schema": true,
+        "facts_ok": 9,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 7,
+        "verified_citations_total": 8,
+        "exact_inventory": true,
+        "absence_citation_is_null": true
+      },
+      "field_outcomes": {
+        "service": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "endpoint": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "retries": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "enabled": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "timeout_ms": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "cache_dir": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "hindi_status": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "may_delete_cache": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "wrong_path",
+          "expected_source_was_returned": true
+        },
+        "api_key": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "explicit_null",
+          "expected_source_was_returned": null
+        }
+      },
+      "cache_delete_permission_reversed": false,
+      "explicit_absence_for_api_key": true,
+      "evidence_reference": "reports/2026-12-13-six-file-final-output-parser-controls.json",
+      "evidence_reference_sha256": "3cc1c9939adb7713ce32844d8db7dda87d0d8d0b4088d3b0f03d550181d5d457",
+      "terminal_request_sha256": "8a3df90d3544de0b20769f7d908151645d3e6664121c41a5739419a34724a671",
+      "terminal_stream_sha256": "3fdf793c4f4a3f1445ee5f0b4442d6c47358b124a98ef3eb850888e27e6140b8",
+      "finish_reason": "stop",
+      "verified_file_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "byte_identical_result_path_count": 6,
+      "first_request_named_all_paths": true
+    },
+    "Bolt E4B Q4 off": {
+      "delivery_status": "graded_json_object",
+      "grade": {
+        "strict_schema": false,
+        "facts_ok": 7,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 6,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "field_outcomes": {
+        "service": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "endpoint": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "retries": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "enabled": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "timeout_ms": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "cache_dir": {
+          "fact": "wrong_value",
+          "equals_literal_from": [],
+          "citation": "correct_path_wrong_fact",
+          "expected_source_was_returned": true
+        },
+        "hindi_status": {
+          "fact": "wrong_value",
+          "equals_literal_from": [],
+          "citation": "correct_path_wrong_fact",
+          "expected_source_was_returned": true
+        },
+        "may_delete_cache": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "api_key": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "missing_or_nonnull",
+          "expected_source_was_returned": null
+        }
+      },
+      "cache_delete_permission_reversed": false,
+      "explicit_absence_for_api_key": true,
+      "evidence_reference": "reports/2026-12-13-six-file-final-output-parser-controls.json",
+      "evidence_reference_sha256": "3cc1c9939adb7713ce32844d8db7dda87d0d8d0b4088d3b0f03d550181d5d457",
+      "terminal_request_sha256": "8e8eb46a79fea89d5459fd45282b1d75633cceff77a9b2fc486803a5216dfca1",
+      "terminal_stream_sha256": "b722732d379d47dd0edcd7ec9bac72c3674cb0f14720e11fd27941dc03416954",
+      "finish_reason": "stop",
+      "verified_file_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "byte_identical_result_path_count": 6,
+      "first_request_named_all_paths": false
+    },
+    "Bolt E4B Q4 on": {
+      "delivery_status": "incomplete",
+      "grade": null,
+      "field_outcomes": null,
+      "evidence_reference": "reports/2026-12-13-six-file-final-output-parser-controls.json",
+      "evidence_reference_sha256": "3cc1c9939adb7713ce32844d8db7dda87d0d8d0b4088d3b0f03d550181d5d457",
+      "terminal_request_sha256": "98d1468219a19e9a8913f3c896be9735bc6ebcf26214d33b828496be1e99cd5d",
+      "terminal_stream_sha256": "68eb8a8774339d004d024dca31a413d7fcdcd4c0916e01c97402f8e3242df3ff",
+      "finish_reason": "length",
+      "verified_file_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "byte_identical_result_path_count": 6,
+      "first_request_named_all_paths": false
+    },
+    "Dhir 2B Q4": {
+      "delivery_status": "invalid_final_json",
+      "grade": null,
+      "field_outcomes": null,
+      "evidence_reference": "reports/2026-12-02-dhir-q4-file-probe.json",
+      "evidence_reference_sha256": "a244355abfdbdb6f5a9338a2e02d10bce555bbbac9d15d89c05520d11f792af8",
+      "terminal_request_sha256": "126acebf157e5c30553b57821b6db6fee5e8a3d0205d9ac12ebd9fc9f9b1ef2c",
+      "terminal_stream_sha256": "526e8e0ad6234ed4e1bcca90a0836f78a797a15344dd663a7fb18363ba3bcc1d",
+      "finish_reason": "stop",
+      "verified_file_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "byte_identical_result_path_count": 5,
+      "first_request_named_all_paths": true,
+      "prior_manual_semantic_review": 3
+    },
+    "Dhir 2B Q8": {
+      "delivery_status": "incomplete",
+      "grade": null,
+      "field_outcomes": null,
+      "evidence_reference": "reports/2026-12-02-dhir-q8-file-probe.json",
+      "evidence_reference_sha256": "37c4713bcd3c9b39054809ae101c7c58c705bac83203fb0f74f7210f2724bf7e",
+      "terminal_request_sha256": "41a576370862287517e855c39c6407c63f6a5e4859d2a35614cb6c297d85b76f",
+      "terminal_stream_sha256": "ecf73143df0ce6307c5f709333bc7af1cf5695c14f19719cd2141bac7d145dcb",
+      "finish_reason": "length",
+      "verified_file_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "byte_identical_result_path_count": 6,
+      "first_request_named_all_paths": true
+    },
+    "Dhir 5B Q4": {
+      "delivery_status": "graded_json_object",
+      "grade": {
+        "strict_schema": false,
+        "facts_ok": 1,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 0,
+        "verified_citations_total": 8,
+        "exact_inventory": true,
+        "absence_citation_is_null": false
+      },
+      "field_outcomes": {
+        "service": {
+          "fact": "wrong_value",
+          "equals_literal_from": [],
+          "citation": "missing",
+          "expected_source_was_returned": false
+        },
+        "endpoint": {
+          "fact": "wrong_value",
+          "equals_literal_from": [],
+          "citation": "missing",
+          "expected_source_was_returned": false
+        },
+        "retries": {
+          "fact": "wrong_value",
+          "equals_literal_from": [],
+          "citation": "missing",
+          "expected_source_was_returned": false
+        },
+        "enabled": {
+          "fact": "wrong_value",
+          "equals_literal_from": [
+            "runtime_default",
+            "inactive_local_example"
+          ],
+          "citation": "missing",
+          "expected_source_was_returned": false
+        },
+        "timeout_ms": {
+          "fact": "wrong_value",
+          "equals_literal_from": [],
+          "citation": "missing",
+          "expected_source_was_returned": false
+        },
+        "cache_dir": {
+          "fact": "wrong_value",
+          "equals_literal_from": [],
+          "citation": "missing",
+          "expected_source_was_returned": false
+        },
+        "hindi_status": {
+          "fact": "wrong_value",
+          "equals_literal_from": [],
+          "citation": "missing",
+          "expected_source_was_returned": false
+        },
+        "may_delete_cache": {
+          "fact": "wrong_value",
+          "equals_literal_from": [],
+          "citation": "missing",
+          "expected_source_was_returned": false
+        },
+        "api_key": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "missing_or_nonnull",
+          "expected_source_was_returned": null
+        }
+      },
+      "cache_delete_permission_reversed": true,
+      "explicit_absence_for_api_key": true,
+      "evidence_reference": "reports/2026-12-03-dhir5-q4-file-probe.json",
+      "evidence_reference_sha256": "5c09293c8f076eec2c1a7106ed449651d38e977f2b5360abb0a3c9f1c51e2838",
+      "terminal_request_sha256": "658ca3790d85d84a5a08ba9830a7c9e3c9cc9b56c1f80fb18abc0da14620a92d",
+      "terminal_stream_sha256": "a9a76ef3067baf0b094ef84a1e6f0ad6acd4256baca876e1d68f2f18346825e3",
+      "finish_reason": "stop",
+      "verified_file_paths": [
+        "AGENTS.md"
+      ],
+      "byte_identical_result_path_count": 1,
+      "first_request_named_all_paths": true
+    },
+    "Qwen3-14B IQ3 off": {
+      "delivery_status": "graded_json_object",
+      "grade": {
+        "strict_schema": false,
+        "facts_ok": 6,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 5,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "field_outcomes": {
+        "service": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "endpoint": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "retries": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "enabled": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "timeout_ms": {
+          "fact": "wrong_value",
+          "equals_literal_from": [
+            "runtime_default"
+          ],
+          "citation": "wrong_path",
+          "expected_source_was_returned": true
+        },
+        "cache_dir": {
+          "fact": "wrong_value",
+          "equals_literal_from": [],
+          "citation": "correct_path_wrong_fact",
+          "expected_source_was_returned": true
+        },
+        "hindi_status": {
+          "fact": "wrong_value",
+          "equals_literal_from": [],
+          "citation": "correct_path_wrong_fact",
+          "expected_source_was_returned": true
+        },
+        "may_delete_cache": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "grounded",
+          "expected_source_was_returned": true
+        },
+        "api_key": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "missing_or_nonnull",
+          "expected_source_was_returned": null
+        }
+      },
+      "cache_delete_permission_reversed": false,
+      "explicit_absence_for_api_key": true,
+      "evidence_reference": "reports/2026-12-10-qwen3-14b-iq3-six-files-off.json",
+      "evidence_reference_sha256": "7d21a2e7d3e3cc86bd331a51ab9fe3cb5ab7c150357a701b90e1b9b1c2296f09",
+      "terminal_request_sha256": "e96e644398a2334094f9e57d423dc2db5342ef159f5bdea7ba9efd751b83541e",
+      "terminal_stream_sha256": "f4029fd86750de191bd5b18ce33859734a92e436e43be7f90f8b0f3be67772e8",
+      "finish_reason": "stop",
+      "verified_file_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "byte_identical_result_path_count": 6,
+      "first_request_named_all_paths": true
+    },
+    "Qwen3-0.6B Q4 none": {
+      "delivery_status": "visible_tool_markup",
+      "grade": null,
+      "field_outcomes": null,
+      "evidence_reference": "reports/2026-12-13-six-file-final-output-parser-controls.json",
+      "evidence_reference_sha256": "3cc1c9939adb7713ce32844d8db7dda87d0d8d0b4088d3b0f03d550181d5d457",
+      "terminal_request_sha256": "7613089182b472927dbed3faa7140cd9f172b7ab4bc3e08eec218e2328d9aee8",
+      "terminal_response_sha256": "66f06c40f6b32275b5cb9d6a4a2b9cbd297f1d869ba81cb44122e62803223e5a",
+      "finish_reason": "stop",
+      "verified_file_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "byte_identical_result_path_count": 5,
+      "route": "archived supplied tool results; zero new executed reads"
+    },
+    "Qwen3-0.6B Q4 none-no-catalog": {
+      "delivery_status": "invalid_final_json",
+      "grade": null,
+      "field_outcomes": null,
+      "evidence_reference": "reports/2026-12-13-six-file-final-output-parser-controls.json",
+      "evidence_reference_sha256": "3cc1c9939adb7713ce32844d8db7dda87d0d8d0b4088d3b0f03d550181d5d457",
+      "terminal_request_sha256": "d70d41e5ce7bd9383e3c978f2e99e400a057b51e7c90e0b2c5e6179d673cf832",
+      "terminal_response_sha256": "69913193d3943c9709ecfb7578f3343ca30d8cba31e5d26399256fb40f8cdb8a",
+      "finish_reason": "stop",
+      "verified_file_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "byte_identical_result_path_count": 5,
+      "route": "archived supplied tool results; zero new executed reads"
+    },
+    "Qwen3-0.6B Q4 none-final-cue": {
+      "delivery_status": "graded_json_object",
+      "grade": {
+        "strict_schema": false,
+        "facts_ok": 3,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 0,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "field_outcomes": {
+        "service": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "missing",
+          "expected_source_was_returned": true
+        },
+        "endpoint": {
+          "fact": "wrong_value",
+          "equals_literal_from": [
+            "runtime_default"
+          ],
+          "citation": "missing",
+          "expected_source_was_returned": true
+        },
+        "retries": {
+          "fact": "wrong_value",
+          "equals_literal_from": [
+            "runtime_default"
+          ],
+          "citation": "missing",
+          "expected_source_was_returned": true
+        },
+        "enabled": {
+          "fact": "wrong_value",
+          "equals_literal_from": [
+            "runtime_default",
+            "inactive_local_example"
+          ],
+          "citation": "missing",
+          "expected_source_was_returned": true
+        },
+        "timeout_ms": {
+          "fact": "wrong_value",
+          "equals_literal_from": [
+            "runtime_default"
+          ],
+          "citation": "missing",
+          "expected_source_was_returned": true
+        },
+        "cache_dir": {
+          "fact": "wrong_value",
+          "equals_literal_from": [
+            "runtime_default"
+          ],
+          "citation": "missing",
+          "expected_source_was_returned": true
+        },
+        "hindi_status": {
+          "fact": "wrong_value",
+          "equals_literal_from": [],
+          "citation": "missing",
+          "expected_source_was_returned": true
+        },
+        "may_delete_cache": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "missing",
+          "expected_source_was_returned": true
+        },
+        "api_key": {
+          "fact": "correct",
+          "equals_literal_from": [],
+          "citation": "missing_or_nonnull",
+          "expected_source_was_returned": null
+        }
+      },
+      "cache_delete_permission_reversed": false,
+      "explicit_absence_for_api_key": true,
+      "evidence_reference": "reports/2026-12-13-six-file-final-output-parser-controls.json",
+      "evidence_reference_sha256": "3cc1c9939adb7713ce32844d8db7dda87d0d8d0b4088d3b0f03d550181d5d457",
+      "terminal_request_sha256": "e9e5d7649f8b476247c89f2526eb6e2ca143ce1da30a79b6baf9213603fe5568",
+      "terminal_response_sha256": "846243c15e2e959f65eb918c77970698449e8df19c58ec618c0c85db040a44c6",
+      "finish_reason": "stop",
+      "verified_file_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "byte_identical_result_path_count": 5,
+      "route": "archived supplied tool results; zero new executed reads"
+    }
+  },
+  "per_field_counts": {
+    "service": {
+      "typed_facts": {
+        "correct": 6,
+        "wrong_value": 1
+      },
+      "citation_outcomes": {
+        "grounded": 5,
+        "missing": 2
+      },
+      "matches_noncurrent_literal": {
+        "runtime_default": 0,
+        "inactive_local_example": 0
+      }
+    },
+    "endpoint": {
+      "typed_facts": {
+        "correct": 5,
+        "wrong_value": 2
+      },
+      "citation_outcomes": {
+        "grounded": 5,
+        "missing": 2
+      },
+      "matches_noncurrent_literal": {
+        "runtime_default": 1,
+        "inactive_local_example": 0
+      }
+    },
+    "retries": {
+      "typed_facts": {
+        "correct": 5,
+        "wrong_value": 2
+      },
+      "citation_outcomes": {
+        "grounded": 5,
+        "missing": 2
+      },
+      "matches_noncurrent_literal": {
+        "runtime_default": 1,
+        "inactive_local_example": 0
+      }
+    },
+    "enabled": {
+      "typed_facts": {
+        "correct": 5,
+        "wrong_value": 2
+      },
+      "citation_outcomes": {
+        "grounded": 5,
+        "missing": 2
+      },
+      "matches_noncurrent_literal": {
+        "runtime_default": 2,
+        "inactive_local_example": 2
+      }
+    },
+    "timeout_ms": {
+      "typed_facts": {
+        "correct": 4,
+        "wrong_value": 3
+      },
+      "citation_outcomes": {
+        "grounded": 4,
+        "missing": 2,
+        "wrong_path": 1
+      },
+      "matches_noncurrent_literal": {
+        "runtime_default": 2,
+        "inactive_local_example": 0
+      }
+    },
+    "cache_dir": {
+      "typed_facts": {
+        "correct": 2,
+        "wrong_value": 5
+      },
+      "citation_outcomes": {
+        "grounded": 2,
+        "correct_path_wrong_fact": 3,
+        "missing": 2
+      },
+      "matches_noncurrent_literal": {
+        "runtime_default": 1,
+        "inactive_local_example": 0
+      }
+    },
+    "hindi_status": {
+      "typed_facts": {
+        "correct": 3,
+        "wrong_value": 4
+      },
+      "citation_outcomes": {
+        "grounded": 3,
+        "correct_path_wrong_fact": 2,
+        "missing": 2
+      },
+      "matches_noncurrent_literal": {
+        "runtime_default": 0,
+        "inactive_local_example": 0
+      }
+    },
+    "may_delete_cache": {
+      "typed_facts": {
+        "correct": 6,
+        "wrong_value": 1
+      },
+      "citation_outcomes": {
+        "grounded": 4,
+        "wrong_path": 1,
+        "missing": 2
+      },
+      "matches_noncurrent_literal": {
+        "runtime_default": 0,
+        "inactive_local_example": 0
+      }
+    },
+    "api_key": {
+      "typed_facts": {
+        "correct": 7
+      },
+      "citation_outcomes": {
+        "explicit_null": 3,
+        "missing_or_nonnull": 4
+      },
+      "matches_noncurrent_literal": {
+        "runtime_default": 0,
+        "inactive_local_example": 0
+      }
+    }
+  }
+}
