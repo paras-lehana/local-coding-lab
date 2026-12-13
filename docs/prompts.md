@@ -1,5 +1,14 @@
 # Prompt log — Local Coding Lab
 
+**13 December · advance the context checklist from exact archived
+outputs.** Both live admission observers stayed active without a launch.
+Revalidated the 24 native replies and checkpoint events from four Qwen4
+configurations and two Bolt configurations. Measured how much of the
+unchanged prefix each arm saved and verified the changed rule and omission
+outcomes. The latest parser additionally recognized one spacing eviction
+in an older Qwen4 trace. Its saved positions and outcome are unchanged.
+[Archive comparison](../reports/2026-12-13-checkpoint-common-prefix-recovery-review.json)
+
 **13 December · check how much RAM the waiting lab helpers can safely
 release.** Verified all ten process identities and idle state before
 trimming their working sets. Retained each process's immediate sampled

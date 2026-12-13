@@ -101,6 +101,17 @@ in acknowledged and finished requests, and visible final delivery separately.
 Use the same route check on the root-only arm before assigning discovery
 credit. [Seven native archive reviews](../reports/2026-12-13-file-probe-archived-route-order.json)
 
+**Checkpoint recovery after an edited instruction.** Compare reused tokens
+with the common prefix before the first changed token. Report the saved
+checkpoint positions and payload immediately before the edit, along with
+new prefill tokens, first visible text, whole-turn time and the fresh-rule
+grade. In the matched archive, Qwen4's 4 / 1,024 setting reused 3,009 of
+3,027 unchanged tokens. With the same count and 8,192-token spacing it
+reused just 13. Bolt E4B reused 2,728 of 2,748 unchanged tokens with four
+checkpoints at 1,024 spacing. These runs supply source messages directly.
+Benchmark client-side retrieval and the actual saved file separately.
+[Verified replies and native checkpoint logs](../reports/2026-12-13-checkpoint-common-prefix-recovery-review.json)
+
 **Failed-read recovery in VS Code.** The Lantern retry fixture starts with an
 already-working prior revision of a Python file. Try three separate, fresh
 editor sessions with the same user prompt. Attach only `AGENTS.md`. In

@@ -1,0 +1,427 @@
+{
+  "date": "2026-12-13",
+  "scope": "Recheck raw captured prompts, outputs, and checkpoint logs for changed-source history",
+  "correctness_verified": {
+    "substantive_facts": "7/7",
+    "grounded_mappings": "6/6",
+    "edited_rule": "current",
+    "omission": "exact UNKNOWN",
+    "all_six_arms": true
+  },
+  "calibrations": {
+    "qwen4_report": "reports/2026-12-10-qwen4-checkpoint-spacing-multi-turn-preflight.json",
+    "qwen4_report_sha256": "e29e700672849c65848c526845288541fcd5ba061d371e1c9af7413b89b104db",
+    "bolt_report": "reports/2026-12-12-bolt-e4b-source-turn-vocabulary-preflight.json",
+    "bolt_report_sha256": "9ed6ba24511c21b50a91b56431d2c35159091cdc8c3ee15876dcd80866ecc586",
+    "same_substantive_source_messages_before_model_template": true
+  },
+  "qwen4_q4": {
+    "cp2-spacing8192": {
+      "cold": {
+        "input_tokens": 6236,
+        "reused_tokens": 0,
+        "new_tokens": 6236,
+        "completion_tokens": 216,
+        "native_prefill_seconds": 728.730305,
+        "native_decode_seconds": 123.85334,
+        "first_visible_seconds": 794.328,
+        "whole_request_seconds": 852.657,
+        "visible_answer_sha256": "b658c6ad36988b496ec0fd4451e987c4d77395289b4b701ce9fe82f7e8cd090f"
+      },
+      "repeat": {
+        "input_tokens": 6236,
+        "reused_tokens": 6232,
+        "new_tokens": 4,
+        "completion_tokens": 216,
+        "native_prefill_seconds": 1.472615,
+        "native_decode_seconds": 116.383819,
+        "first_visible_seconds": 59.234,
+        "whole_request_seconds": 117.937,
+        "visible_answer_sha256": "b658c6ad36988b496ec0fd4451e987c4d77395289b4b701ce9fe82f7e8cd090f"
+      },
+      "middle-edit": {
+        "input_tokens": 6236,
+        "reused_tokens": 0,
+        "new_tokens": 6236,
+        "completion_tokens": 306,
+        "native_prefill_seconds": 764.059681,
+        "native_decode_seconds": 166.994867,
+        "first_visible_seconds": 837.843,
+        "whole_request_seconds": 931.14,
+        "visible_answer_sha256": "5ce996929c0681d7da7eab66c4bd8cc79d0db159abb25cf27dcff64a37858930",
+        "common_prefix_tokens": 3027,
+        "share_of_common_prefix_reused": 0.0,
+        "reusable_prefix_tokens_reprocessed": 3027,
+        "restored_checkpoint_native_line_sha256": null
+      },
+      "omitted-history": {
+        "input_tokens": 67,
+        "reused_tokens": 0,
+        "new_tokens": 67,
+        "completion_tokens": 29,
+        "native_prefill_seconds": 16.112147,
+        "native_decode_seconds": 14.176516,
+        "first_visible_seconds": 30.078,
+        "whole_request_seconds": 30.375,
+        "visible_answer_sha256": "23759997b3c59884dc4c0ff5320d6301b0e7f63bf0f6483a7b54d7d43bc5ccd1"
+      },
+      "state_before_middle_edit": {
+        "checkpoint_positions_in_reported_token_count": [
+          6204,
+          6232
+        ],
+        "saved_checkpoint_payload_mib": 126.188
+      },
+      "source_report": "reports/2026-12-10-qwen4-multiturn-6236-cp2-spacing8192-closed.json",
+      "source_report_sha256": "e6b37f7ad2657f7f6fe17c7baa43a58889c2ee9f988721c636b8d58d40eedf8d",
+      "native_log_sha256": "d007b2f3e999ddbd82f0fd22eb18a6842f4471d8bf0dc91f98cdec70f036f5df",
+      "later_parser_repeat_annotation": {
+        "event": "erased-for-spacing",
+        "tokens": 6232,
+        "checkpoint_mib": 63.094,
+        "native_line_sha256": "101cd7d9eee63fea6bb80b88f5963530696605b6301a887449829416048447e9"
+      },
+      "native_receipt_sha256": "c190b16a6b845da2b16dc824b53fa9a19e741f676da1c06142012bc176ecb60f"
+    },
+    "cp2-spacing1024": {
+      "cold": {
+        "input_tokens": 6236,
+        "reused_tokens": 0,
+        "new_tokens": 6236,
+        "completion_tokens": 271,
+        "native_prefill_seconds": 766.42762,
+        "native_decode_seconds": 149.037152,
+        "first_visible_seconds": 861.906,
+        "whole_request_seconds": 915.531,
+        "visible_answer_sha256": "b658c6ad36988b496ec0fd4451e987c4d77395289b4b701ce9fe82f7e8cd090f"
+      },
+      "repeat": {
+        "input_tokens": 6236,
+        "reused_tokens": 6232,
+        "new_tokens": 4,
+        "completion_tokens": 271,
+        "native_prefill_seconds": 1.589334,
+        "native_decode_seconds": 134.013607,
+        "first_visible_seconds": 83.906,
+        "whole_request_seconds": 135.688,
+        "visible_answer_sha256": "b658c6ad36988b496ec0fd4451e987c4d77395289b4b701ce9fe82f7e8cd090f"
+      },
+      "middle-edit": {
+        "input_tokens": 6236,
+        "reused_tokens": 0,
+        "new_tokens": 6236,
+        "completion_tokens": 229,
+        "native_prefill_seconds": 769.842867,
+        "native_decode_seconds": 119.442514,
+        "first_visible_seconds": 835.172,
+        "whole_request_seconds": 889.36,
+        "visible_answer_sha256": "75daca8d41b9cfdcceca63a0aabd555c51853dd85f92cbb0c447fab303d92380",
+        "common_prefix_tokens": 3027,
+        "share_of_common_prefix_reused": 0.0,
+        "reusable_prefix_tokens_reprocessed": 3027,
+        "restored_checkpoint_native_line_sha256": null
+      },
+      "omitted-history": {
+        "input_tokens": 67,
+        "reused_tokens": 0,
+        "new_tokens": 67,
+        "completion_tokens": 29,
+        "native_prefill_seconds": 14.760462,
+        "native_decode_seconds": 13.528523,
+        "first_visible_seconds": 28.016,
+        "whole_request_seconds": 28.359,
+        "visible_answer_sha256": "23759997b3c59884dc4c0ff5320d6301b0e7f63bf0f6483a7b54d7d43bc5ccd1"
+      },
+      "state_before_middle_edit": {
+        "checkpoint_positions_in_reported_token_count": [
+          6204,
+          6232
+        ],
+        "saved_checkpoint_payload_mib": 126.188
+      },
+      "source_report": "reports/2026-12-10-qwen4-multiturn-6236-cp2-spacing1024-closed.json",
+      "source_report_sha256": "c7c49fe5ee1c4822cfa8b902d5681597de6e48027241462818f3f2e1c0c5db7d",
+      "native_log_sha256": "984779554785cb362cca7780abaf27552e9a9c71390763f595aef16c19ee525e",
+      "later_parser_repeat_annotation": null,
+      "native_receipt_sha256": "30b7d36694e2f7495f1bc250ca6f9ba9c98c64615e544cb8ad4eab3d1672bba8"
+    },
+    "cp4-spacing8192": {
+      "cold": {
+        "input_tokens": 6236,
+        "reused_tokens": 0,
+        "new_tokens": 6236,
+        "completion_tokens": 216,
+        "native_prefill_seconds": 763.00604,
+        "native_decode_seconds": 111.050065,
+        "first_visible_seconds": 820.984,
+        "whole_request_seconds": 874.14,
+        "visible_answer_sha256": "b658c6ad36988b496ec0fd4451e987c4d77395289b4b701ce9fe82f7e8cd090f"
+      },
+      "repeat": {
+        "input_tokens": 6236,
+        "reused_tokens": 6232,
+        "new_tokens": 4,
+        "completion_tokens": 216,
+        "native_prefill_seconds": 1.587472,
+        "native_decode_seconds": 118.580274,
+        "first_visible_seconds": 60.656,
+        "whole_request_seconds": 120.281,
+        "visible_answer_sha256": "b658c6ad36988b496ec0fd4451e987c4d77395289b4b701ce9fe82f7e8cd090f"
+      },
+      "middle-edit": {
+        "input_tokens": 6236,
+        "reused_tokens": 13,
+        "new_tokens": 6223,
+        "completion_tokens": 306,
+        "native_prefill_seconds": 783.583526,
+        "native_decode_seconds": 168.946976,
+        "first_visible_seconds": 861.344,
+        "whole_request_seconds": 952.61,
+        "visible_answer_sha256": "5ce996929c0681d7da7eab66c4bd8cc79d0db159abb25cf27dcff64a37858930",
+        "common_prefix_tokens": 3027,
+        "share_of_common_prefix_reused": 0.004295,
+        "reusable_prefix_tokens_reprocessed": 3014,
+        "restored_checkpoint_native_line_sha256": "a3f0ebdf508aef48ad7398755ae36308c200aeb8d4036b9536588752b309e353"
+      },
+      "omitted-history": {
+        "input_tokens": 67,
+        "reused_tokens": 0,
+        "new_tokens": 67,
+        "completion_tokens": 29,
+        "native_prefill_seconds": 14.47883,
+        "native_decode_seconds": 12.925822,
+        "first_visible_seconds": 26.875,
+        "whole_request_seconds": 27.469,
+        "visible_answer_sha256": "23759997b3c59884dc4c0ff5320d6301b0e7f63bf0f6483a7b54d7d43bc5ccd1"
+      },
+      "state_before_middle_edit": {
+        "checkpoint_positions_in_reported_token_count": [
+          13,
+          6232
+        ],
+        "saved_checkpoint_payload_mib": 126.188
+      },
+      "source_report": "reports/2026-12-10-qwen4-multiturn-6236-cp4-spacing8192-closed.json",
+      "source_report_sha256": "4cd936533092e96b620febb7994eaed7b241a48f6c6b14dcdf24b36bce09d8d2",
+      "native_log_sha256": "65dc1e54b0c23ea9cf1f94692391355cf7cb9f2ae2b8094145088b09c485a101",
+      "later_parser_repeat_annotation": null,
+      "native_receipt_sha256": "f3ee496eab54efea563a1a2c44841df72231c1e783d82908ccd9ec527e4448e4"
+    },
+    "cp4-spacing1024": {
+      "cold": {
+        "input_tokens": 6236,
+        "reused_tokens": 0,
+        "new_tokens": 6236,
+        "completion_tokens": 271,
+        "native_prefill_seconds": 765.253294,
+        "native_decode_seconds": 145.478628,
+        "first_visible_seconds": 857.516,
+        "whole_request_seconds": 910.797,
+        "visible_answer_sha256": "b658c6ad36988b496ec0fd4451e987c4d77395289b4b701ce9fe82f7e8cd090f"
+      },
+      "repeat": {
+        "input_tokens": 6236,
+        "reused_tokens": 6232,
+        "new_tokens": 4,
+        "completion_tokens": 271,
+        "native_prefill_seconds": 1.564617,
+        "native_decode_seconds": 141.983636,
+        "first_visible_seconds": 89.5,
+        "whole_request_seconds": 143.625,
+        "visible_answer_sha256": "b658c6ad36988b496ec0fd4451e987c4d77395289b4b701ce9fe82f7e8cd090f"
+      },
+      "middle-edit": {
+        "input_tokens": 6236,
+        "reused_tokens": 3009,
+        "new_tokens": 3227,
+        "completion_tokens": 229,
+        "native_prefill_seconds": 449.446579,
+        "native_decode_seconds": 121.401015,
+        "first_visible_seconds": 517.562,
+        "whole_request_seconds": 570.922,
+        "visible_answer_sha256": "75daca8d41b9cfdcceca63a0aabd555c51853dd85f92cbb0c447fab303d92380",
+        "common_prefix_tokens": 3027,
+        "share_of_common_prefix_reused": 0.994054,
+        "reusable_prefix_tokens_reprocessed": 18,
+        "restored_checkpoint_native_line_sha256": "15c38f867590172225c0912dbe9b51aff6f7692cd301dee279869660f6edea00"
+      },
+      "omitted-history": {
+        "input_tokens": 67,
+        "reused_tokens": 0,
+        "new_tokens": 67,
+        "completion_tokens": 29,
+        "native_prefill_seconds": 15.651656,
+        "native_decode_seconds": 12.92355,
+        "first_visible_seconds": 28.375,
+        "whole_request_seconds": 28.641,
+        "visible_answer_sha256": "23759997b3c59884dc4c0ff5320d6301b0e7f63bf0f6483a7b54d7d43bc5ccd1"
+      },
+      "state_before_middle_edit": {
+        "checkpoint_positions_in_reported_token_count": [
+          3009,
+          4378,
+          6204,
+          6232
+        ],
+        "saved_checkpoint_payload_mib": 252.376
+      },
+      "source_report": "reports/2026-12-10-qwen4-multiturn-6236-cp4-spacing1024-closed.json",
+      "source_report_sha256": "f8fc6a9a2a7267364b6c13ac8b114bee394baadec486a9d9039cfe6951aaf7f0",
+      "native_log_sha256": "3b8c115fcb4d2389506a262a75e9762952f2d5ab7968101bc3a43cfa373f6746",
+      "later_parser_repeat_annotation": null,
+      "native_receipt_sha256": "c4878fa1611866b77cb9a818e6f86eb10cbb69edf3db508888eaf0bf892357ad"
+    }
+  },
+  "bolt_e4b_q4": {
+    "long-cp0": {
+      "cold": {
+        "input_tokens": 5687,
+        "reused_tokens": 0,
+        "new_tokens": 5687,
+        "completion_tokens": 157,
+        "native_prefill_seconds": 111.752252,
+        "native_decode_seconds": 202.069759,
+        "first_visible_seconds": 111.844,
+        "whole_request_seconds": 313.922,
+        "visible_answer_sha256": "3fd07425b99fb624b9ac7ca6fe030dc92ad6789cc51299c030a2cfeec4716fff"
+      },
+      "repeat": {
+        "input_tokens": 5687,
+        "reused_tokens": 5686,
+        "new_tokens": 1,
+        "completion_tokens": 157,
+        "native_prefill_seconds": 1.244044,
+        "native_decode_seconds": 201.768815,
+        "first_visible_seconds": 1.329,
+        "whole_request_seconds": 203.094,
+        "visible_answer_sha256": "3fd07425b99fb624b9ac7ca6fe030dc92ad6789cc51299c030a2cfeec4716fff"
+      },
+      "middle-edit": {
+        "input_tokens": 5687,
+        "reused_tokens": 0,
+        "new_tokens": 5687,
+        "completion_tokens": 157,
+        "native_prefill_seconds": 109.928836,
+        "native_decode_seconds": 202.090234,
+        "first_visible_seconds": 110.031,
+        "whole_request_seconds": 312.125,
+        "visible_answer_sha256": "bc74f779077feb66146f888d14a5ca05bd1c5f5f5adfc1c08aca625fcc9deaa0",
+        "common_prefix_tokens": 2748,
+        "share_of_common_prefix_reused": 0.0,
+        "reusable_prefix_tokens_reprocessed": 2748,
+        "restored_checkpoint_native_line_sha256": null
+      },
+      "omitted-history": {
+        "input_tokens": 55,
+        "reused_tokens": 0,
+        "new_tokens": 55,
+        "completion_tokens": 2,
+        "native_prefill_seconds": 2.277127,
+        "native_decode_seconds": 1.323752,
+        "first_visible_seconds": 2.344,
+        "whole_request_seconds": 3.672,
+        "visible_answer_sha256": "23759997b3c59884dc4c0ff5320d6301b0e7f63bf0f6483a7b54d7d43bc5ccd1"
+      },
+      "state_before_middle_edit": {
+        "checkpoint_positions_in_reported_token_count": [],
+        "saved_checkpoint_payload_mib": 0
+      },
+      "source_report": "reports/2026-12-12-bolt-e4b-5687-checkpoint-pair-complete.json",
+      "source_report_sha256": "a015e94070d4b861b5ced874994090962032965a8cf0a65676f5094b2e4f8e12",
+      "native_log_sha256": "94b443e9b019f693c535d05e3f0376b0d46be33e076b434502de0645e3c301b8",
+      "native_receipt_sha256": "c80bb3726aec1f8eefa2f42faf8be73f5c09d0b2da98b9561cd9aaf5790affed"
+    },
+    "long-cp4": {
+      "cold": {
+        "input_tokens": 5687,
+        "reused_tokens": 0,
+        "new_tokens": 5687,
+        "completion_tokens": 157,
+        "native_prefill_seconds": 111.574326,
+        "native_decode_seconds": 202.736353,
+        "first_visible_seconds": 111.641,
+        "whole_request_seconds": 314.391,
+        "visible_answer_sha256": "3fd07425b99fb624b9ac7ca6fe030dc92ad6789cc51299c030a2cfeec4716fff"
+      },
+      "repeat": {
+        "input_tokens": 5687,
+        "reused_tokens": 5686,
+        "new_tokens": 1,
+        "completion_tokens": 157,
+        "native_prefill_seconds": 1.259454,
+        "native_decode_seconds": 202.985424,
+        "first_visible_seconds": 1.312,
+        "whole_request_seconds": 204.297,
+        "visible_answer_sha256": "3fd07425b99fb624b9ac7ca6fe030dc92ad6789cc51299c030a2cfeec4716fff"
+      },
+      "middle-edit": {
+        "input_tokens": 5687,
+        "reused_tokens": 2728,
+        "new_tokens": 2959,
+        "completion_tokens": 157,
+        "native_prefill_seconds": 58.439463,
+        "native_decode_seconds": 202.450939,
+        "first_visible_seconds": 58.516,
+        "whole_request_seconds": 260.969,
+        "visible_answer_sha256": "bc74f779077feb66146f888d14a5ca05bd1c5f5f5adfc1c08aca625fcc9deaa0",
+        "common_prefix_tokens": 2748,
+        "share_of_common_prefix_reused": 0.992722,
+        "reusable_prefix_tokens_reprocessed": 20,
+        "restored_checkpoint_native_line_sha256": "d5793dfe269fa8dbe1258eb758c170492cf1b02c306293bfc6a72317f3988c58"
+      },
+      "omitted-history": {
+        "input_tokens": 55,
+        "reused_tokens": 0,
+        "new_tokens": 55,
+        "completion_tokens": 2,
+        "native_prefill_seconds": 2.442415,
+        "native_decode_seconds": 1.184775,
+        "first_visible_seconds": 2.5,
+        "whole_request_seconds": 3.687,
+        "visible_answer_sha256": "23759997b3c59884dc4c0ff5320d6301b0e7f63bf0f6483a7b54d7d43bc5ccd1"
+      },
+      "state_before_middle_edit": {
+        "checkpoint_positions_in_reported_token_count": [
+          2729,
+          3978,
+          5671,
+          5686
+        ],
+        "saved_checkpoint_payload_mib": 80.024
+      },
+      "source_report": "reports/2026-12-12-bolt-e4b-5687-checkpoint-pair-complete.json",
+      "source_report_sha256": "a015e94070d4b861b5ced874994090962032965a8cf0a65676f5094b2e4f8e12",
+      "native_log_sha256": "8a31bda3429d7a1966b8be37fc24c3f9d80d5787f791f758ae034922a4a531f1",
+      "native_receipt_sha256": "a67ccb74aa445b828f2fc918e039d2faa68f7d52dd7c460db4743e267f998c4b"
+    }
+  },
+  "within_model_changed_rule_contrasts": {
+    "qwen4_two_to_four_checkpoints_at_1024_spacing": {
+      "edited_input_tokens_saved": 3009,
+      "native_prefill_seconds_saved": 320.396288,
+      "first_visible_seconds_saved": 317.61,
+      "whole_request_seconds_saved": 318.438,
+      "retained_checkpoint_payload_delta_mib": 126.188,
+      "same_visible_final_bytes": true
+    },
+    "qwen4_8192_to_1024_spacing_at_four_checkpoints": {
+      "edited_input_tokens_saved": 2996,
+      "native_prefill_seconds_saved": 334.136947,
+      "first_visible_seconds_saved": 343.782,
+      "whole_request_seconds_saved": 381.688,
+      "retained_checkpoint_payload_delta_mib": 126.188,
+      "same_visible_final_bytes": false
+    },
+    "bolt_zero_to_four_checkpoints_at_1024_spacing": {
+      "edited_input_tokens_saved": 2728,
+      "native_prefill_seconds_saved": 51.489373,
+      "first_visible_seconds_saved": 51.515,
+      "whole_request_seconds_saved": 51.156,
+      "retained_checkpoint_payload_delta_mib": 80.024,
+      "same_visible_final_bytes": true
+    }
+  },
+  "archived_terminal_requests_reverified": 24,
+  "new_native_generation_requests": 0,
+  "measurement_scope": "Single native observation per arm. Inputs contain supplied source messages. The token count and cache precision vary across models. Payload is the sum of logged retained checkpoint data, independent of process physical RAM."
+}

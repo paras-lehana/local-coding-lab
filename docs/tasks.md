@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · audit Qwen4 and Bolt's edited-prefix recovery.** Rechecked
+24 archived native requests and their exact checkpoint logs. Narrow
+spacing plus four checkpoints recovered over **99%** of each model's
+shared prefix on the frozen middle edit, while preserving the current
+rule and source mappings. The audit distinguishes logged saved state
+from process memory, and reported timings from client-side file discovery.
+No new model loads or behavior scores.
+[Six verified context arms](../reports/2026-12-13-checkpoint-common-prefix-recovery-review.json)
+
 **13 December · test safe memory recovery on the live queue.** One bounded
 trim of ten idle lab helpers reduced their combined working sets by
 **415.5 MiB**. The host peaked at **1.67 GiB** available during the 15-second

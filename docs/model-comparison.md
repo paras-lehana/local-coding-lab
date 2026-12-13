@@ -1,5 +1,15 @@
 # Current model comparison
 
+**13 December · compare edited-prefix recovery on the same frozen rules.**
+Reverified 24 terminal native requests across six archived Qwen4 and Bolt
+E4B arms. Four checkpoints at 1,024-token spacing captured **99.4%** of
+Qwen4's unchanged prefix and **99.3%** of Bolt's. For Qwen4, moving from
+two to four at that spacing saved **318.44 s** on the edited turn with the
+same visible final and **126.188 MiB** more saved checkpoint payload.
+Bolt's zero-to-four comparison saved **51.16 s** and kept the same final.
+Every substantive answer still scored **7/7 facts and 6/6 mappings**.
+[Exact native measurements](../reports/2026-12-13-checkpoint-common-prefix-recovery-review.json)
+
 **13 December · parse the two archived JavaScript worker-pool answers.**
 Node 24.14.0 accepted the exact code-fence contents from Qwen3.5-0.8B Q8
 and Qwen3-8B Q4. The syntax control rejected malformed JavaScript. The

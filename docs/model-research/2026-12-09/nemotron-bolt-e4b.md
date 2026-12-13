@@ -53,6 +53,14 @@ native occupied tokens and physically resident pages remain separate measures.
 
 **12 December · 5,687-token repeat passed with 5,686 cached.** The cold and repeat arms returned identical answers with **7/7 facts and 6/6 citations**. Prefill fell from **111.75 s to 1.24 s**. An edited middle prompt forced a full prefill. A separate cold screen is queued after Sarvam to vary logical batch and physical microbatch individually at the same residency. [Measured results and registration](../../../reports/2026-12-12-bolt-e4b-long-repeat-and-batch-comparison-registration.json)
 
+**13 December · verify the actual retained checkpoints.** In the already
+completed 5,687-token comparison, four checkpoints at 1,024-token spacing
+held **80.024 MiB** of checkpoint payload immediately before the edit and
+recovered **2,728 of 2,748** unchanged tokens. Compared with zero
+checkpoints, the edited turn reached first visible text **51.52 s**
+earlier and finished **51.16 s** earlier with the same answer bytes.
+[Closed-run logs and prompt verification](../../../reports/2026-12-13-checkpoint-common-prefix-recovery-review.json)
+
 **12 December · longer cold answer passed.** At the same **2 GiB** cap, **5,687** actual input tokens yielded byte-identical output to the **3,800**-token cold case, with **7/7 facts and 6/6 citations**. Prefill took **111.75 s** versus **72.36 s**. Decode stayed around **0.77 tok/s** in both. The changed rule and checkpoint-pair answers remain open. [Cold comparison and window](../../../reports/2026-12-12-bolt-e4b-cold-3800-5687-exact-grounding-and-window.json)
 
 **12 December · 5,687 actual input tokens reached native prefill.** The 2 GiB zero-checkpoint arm admitted at **6.69 and 6.66 GiB** available RAM. The cold result and the matched four-checkpoint scope are still open. [Dispatch receipt](../../../reports/2026-12-12-bolt-long-live-and-recovery-registrations.json)

@@ -1,5 +1,16 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · quantify checkpoint spacing before the next changed-rule
+run.** At four configured checkpoints, tightening spacing from 8,192 to
+1,024 recovered **3,009** unchanged tokens instead of **13**. It saved
+**334.14 s** of prefill and **381.69 s** on the whole edited turn. Both
+finals met the same facts and citation rubric. At 1,024 spacing, moving
+from two to four checkpoints saved **318.44 s** with byte-identical
+answers and **126.188 MiB** more checkpoint payload. Keep the pending
+Continue reference on its registered settings. Use the four-checkpoint
+profile for a separate editor comparison once the reference save and
+reread are verified. [Matched request and log audit](../../../reports/2026-12-13-checkpoint-common-prefix-recovery-review.json)
+
 **13 December · return the same-chat changed-rule edit to the live queue.**
 The new observer follows the compact and LFM3 tests and gives the owned
 Continue workbench first priority at its existing floors. The four
