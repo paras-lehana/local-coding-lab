@@ -6,6 +6,7 @@ verdict. Every original request used the same frozen worker-pool prompt and
 received a terminal model reply. The archived grade of each reply was read
 through its original request, response and isolation evidence.
 [Exact receipts and individual checks](2026-12-13-archived-javascript-worker-pools.json)
+· [Canonical configuration table](2026-12-13-experiment-tables-js-pool-v1/index.md)
 
 The top comparable score was **9/11** for Dhir 2B Q4 CPU, including its stock
 repack run. Those two replies contained the same implementation after

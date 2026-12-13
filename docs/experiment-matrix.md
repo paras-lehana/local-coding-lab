@@ -1,9 +1,16 @@
 # Experiment coverage index
 
-**13 December · distinguish worker-pool grades from missing verdicts.**
-The companion report links 19 original replies to eleven full verdicts,
-two compile/load failures, and six absent verdicts. The 300 ms Gemma
-diagnostic has its own result. [Worker-pool outcomes](../reports/2026-12-13-archived-javascript-worker-pools.md)
+**13 December · add original worker-pool verdicts to the main table.**
+Fourteen columns show all eleven checks, the total, reply format, and the
+verdict disposition. Eleven deployments have numeric results. Two
+compile/load failures and six absent verdicts use explicit inapplicable
+behavior cells. The other 1,801 configurations default to `not-tried`
+for these columns. The ledger now contains **1,820 configurations and
+1,843 snapshots**. The 300 ms Gemma diagnostic keeps its separate grade.
+[Current configuration table](../reports/2026-12-13-experiment-tables-js-pool-v1/index.md)
+· [Manifest](../reports/2026-12-13-experiment-tables-js-pool-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-13-js-pool-matrix-adoption.json)
+· [Original worker-pool outcomes](../reports/2026-12-13-archived-javascript-worker-pools.md)
 
 **13 December · add the eight JavaScript merge checks to the main table.**
 Ten new columns include each frozen check, the total and whether the
@@ -12,7 +19,7 @@ reply was unfenced. They have measured values for 37 deployments and
 the capped Qwen3 1.7B, two Qwen3.5 4B GPU33 runs and Gemma QAT CPU.
 The ledger holds **1,819 configurations and 1,824 evidence snapshots**.
 All 1,787 earlier attempt seals and 442,269 earlier explicit cells verified.
-[Current tables](../reports/2026-12-13-experiment-tables-js-merge-v1/index.md)
+[JavaScript merge tables](../reports/2026-12-13-experiment-tables-js-merge-v1/index.md)
 · [Manifest](../reports/2026-12-13-experiment-tables-js-merge-v1/manifest.json)
 · [Adoption receipt](../reports/2026-12-13-js-merge-matrix-adoption.json)
 

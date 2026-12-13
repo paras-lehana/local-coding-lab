@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · index all 19 worker-pool dispositions.** Recovered the
+original Qwen3 1.7B Q6 GPU16K run with a requested 512-token reasoning
+cap. Its terminal model reply produced no checker verdict. The main
+table has eleven numeric grades and eight explicit unscored dispositions,
+with 1,824 prior attempt seals and 442,671 prior cells verified.
+[Canonical adoption report](../reports/2026-12-13-js-pool-matrix-adoption.json)
+
 **13 December · verify the live admission head and publish worker-pool cases.**
 The compact vision observer advanced past the earlier file stage and is
 looking for 6.5 GiB available RAM. Its first 58 samples all passed the

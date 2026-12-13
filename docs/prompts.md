@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · preserve the original worker-pool checker dispositions.**
+Added the frozen checks to the main ledger. Matched the missing Qwen3 1.7B
+profile to its original payload and launch settings. The compile/load
+failures and missing verdicts carry no behavior score. The separately
+bounded Gemma diagnostic stays with its own configuration.
+[Ledger adoption and preserved selections](../reports/2026-12-13-js-pool-matrix-adoption.json)
+
 **13 December · audit the pending launch and salvage worker-pool checks.**
 The active compact vision samples show a physical RAM gap with enough
 commit. For 19 original worker-pool prompts, loaded the exact candidate
