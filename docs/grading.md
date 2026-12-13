@@ -50,6 +50,18 @@ outputs as infrastructure failures, then retry unchanged inputs and limits in
 new result files. Record the selected result and both hashes; never count a
 process-creation failure as an incorrect model answer or relax isolation.
 
+For the owned Continue merge exercise, `scripts/verify_editor_reread.py`
+checks the read-only follow-up against the original request, the pinned changed
+rule, and the actual request and response bodies. Pass `--wire`, `--first`,
+`--last`, `--initial-request`, `--packet`, `--fresh-rule`, and `--output`.
+The first and last indices are inclusive and cover only the changed-rule
+question and its tool continuations. The verifier requires a backend-issued
+read in that window, exact source bytes in the final request, and an exact
+two-field JSON answer. Exit code 2 means that a verified receipt has an
+incomplete or incorrect result. The changed-rule second-save grade is part
+of the separate Canvas exercise.
+[Control results](../reports/2026-12-13-qwen4-continue-reread-verifier.json)
+
 A passing finite suite is not proof of a correct implementation. The frozen
 private merge checks missed local-only keys and nested mutable values inside
 shallow copies. Additional checks exposed both after source review. Preserve

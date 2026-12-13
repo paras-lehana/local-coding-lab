@@ -1,5 +1,16 @@
 # Task log — Local Coding Lab
 
+**13 December · verify the Continue changed-rule scoring boundary.**
+Added a replay verifier that ties the current rule in the final request to a
+tool call issued after the follow-up prompt. Nine controls passed. Three real
+earlier receipts matched, including the exact host-document return. The
+cancelled automatic turn remains unscored. The queued merge task has one save
+and a read-only follow-up. The held-out Canvas task owns the second-save test.
+The frozen worker-pool grade deferred after **1,350** samples peaked at
+**3.02 GiB** available against its **4.5 GiB** floor. Its dependent supplement
+also exited pending. Both have zero fresh grading outputs.
+[Verifier and archive evidence](../reports/2026-12-13-qwen4-continue-reread-verifier.json)
+
 **13 December · test whether Strata can reuse the installed Qwen4.**
 Official intake recognized all 882 tensors across three shards.
 The stock splitter exited successfully on the first shard and wrote zero

@@ -93,6 +93,13 @@ the dense conversion receipt before comparing code quality.
 
 ### Additions to the experiment order
 
+**13 December · distinguish the two changed-rule checks.** The queued Continue
+merge exercise grades the first accepted save and a same-chat reread followed
+by an exact answer. The new verifier requires a read issued after the second
+user message and the current rule in the final request. The held-out Canvas
+exercise requires a second save and tests the changed key in the browser.
+Scores from the earlier save remain intact. [Scoring boundary and controls](../../../reports/2026-12-13-qwen4-continue-reread-verifier.json)
+
 **13 December · register the supplemental worker-pool batch.** The
 registered observer waits for the frozen Qwen3-8B grade and then uses
 the existing **4.5–5.1 GiB** idle band. It yields if the Qwen3.5 Q8

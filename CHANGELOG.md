@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.13.11 - 2026-12-13 (campaign in progress)
+
+- Add recorded Continue reread validation against the backend-issued tool
+  call, current rule, and exact visible final answer.
+- Verify three earlier live wire receipts and preserve the cancelled-turn
+  disposition. The changed-rule rerun and separate Canvas save are pending.
+
 ## 0.13.10 - 2026-12-04 (campaign in progress)
 
 - Record Granite H-Tiny Q4 as the 26th response-observed identity. Its bounded

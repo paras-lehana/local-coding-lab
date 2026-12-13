@@ -1,5 +1,14 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · require proof of the new rule in the final Continue request.**
+The replay verifier checks the original user message, the current response
+window, the backend-issued read, the returned bytes, and the exact visible
+answer. It distinguishes a correct answer from an independently verified
+reread. The earlier 6/6 saved edit remains graded. Its automatic continuation
+was cancelled. The pending same-chat merge follow-up answers a question. The
+held-out Canvas test grades a second saved edit under a changed rule.
+[Verifier and historical controls](../../../reports/2026-12-13-qwen4-continue-reread-verifier.json)
+
 **13 December · check the installed weights for Strata.** The pinned
 intake recognized the model. The stock splitter returned success with
 zero tensors because the first shard only holds metadata. A shard-aware

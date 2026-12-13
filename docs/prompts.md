@@ -1,5 +1,10 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the Qwen4 editor comparison while memory is tight.**
+Traced the earlier save, implemented the post-question tool-return check, and
+recorded the distinction between the reread and second-save workloads.
+[Wire and grading evidence](../reports/2026-12-13-qwen4-continue-reread-verifier.json)
+
 **13 December · check whether the current Qwen4 can supply a Strata baseline.**
 Ran the pinned intake and splitter on the installed three-shard Q4_K_M.
 Verified the stock output, calculated all 140 merged tensor splits and

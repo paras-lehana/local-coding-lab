@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-13",
+  "scope": "Evidence boundary for the actual Qwen4 Continue changed-rule question",
+  "verifier": "scripts/verify_editor_reread.py",
+  "source_pins": {
+    "scripts/verify_editor_reread.py": "cf4d01ac4031803dcc7a0ffe993ba055ac45a82b6b5feb5e80f4ddc7b0e78a60",
+    "scripts/record_canvas_navigator_evidence.py": "ae8d19ab715a07e20949a318bb93c3900ff35406cb9fd67a99d26480eb1297e2",
+    "tests/test_verify_editor_reread.py": "4716689b7b357e72e9933a068a328f114059974d9e2b78c72fadc93e4da97ef6"
+  },
+  "archived_wire": {
+    "source": "Original Qwen4 Continue save session. Only the scoped exact source read and four receipt positions are checked here.",
+    "initial_request_sha256": "e74e2d794ceba0b22a93e6aca9ec44cbe5bc2d18fdd43b8b51dd04fcf5f39619",
+    "fresh_rule_sha256": "f93400fc96759d5ef0758ba2222b03ad67a545368d8dd3afa0fa9892908bc1c5",
+    "completed_receipts": [
+      {
+        "request_number": 1,
+        "request_sha256": "e74e2d794ceba0b22a93e6aca9ec44cbe5bc2d18fdd43b8b51dd04fcf5f39619",
+        "response_sha256": "5e511e1a261e00824edbd6115bf9c199660e25b6d3b06011391f1e7fdabbe4a9",
+        "started_utc": "2026-12-10T23:10:37.691117+00:00",
+        "finished_utc": "2026-12-10T23:16:39.976285+00:00",
+        "finish_reason": "tool_calls",
+        "visible_text_present": false,
+        "exact_attachment_paths": [],
+        "verified_model_read_paths": []
+      },
+      {
+        "request_number": 2,
+        "request_sha256": "07967326b683667ee3fead04d19f488ef98fefbf095a7cfae56ab9a472077510",
+        "response_sha256": "d9d9b1b03fed263afd68fb7fe139ff77ce0b04a461afdab302f82358bf81ac7e",
+        "started_utc": "2026-12-10T23:16:40.246182+00:00",
+        "finished_utc": "2026-12-10T23:17:40.276436+00:00",
+        "finish_reason": "tool_calls",
+        "visible_text_present": false,
+        "exact_attachment_paths": [],
+        "verified_model_read_paths": []
+      },
+      {
+        "request_number": 3,
+        "request_sha256": "6c607bdbe55fd4ee723344aca7d3bb5991613fe958186dce8280c8e8d1787170",
+        "response_sha256": "fbed69723c3bb6ad50cd930f3400663d71503e4e86d1d7f9b7e77e73c5283983",
+        "started_utc": "2026-12-10T23:17:40.399969+00:00",
+        "finished_utc": "2026-12-10T23:29:33.259331+00:00",
+        "finish_reason": "tool_calls",
+        "visible_text_present": false,
+        "exact_attachment_paths": [],
+        "verified_model_read_paths": [
+          "docs/host.md"
+        ]
+      }
+    ],
+    "pinned_project_document": "docs/host.md",
+    "pinned_project_document_sha256": "13e41df574cc7ec6a65426345c1a2eb45463e1d97eae42ac3e38f2b4dc060931",
+    "verified_backend_tool_return_request": 3,
+    "old_recording_rejected_for_changed_rule_question": true,
+    "request_4_cancelled_before_reply_rejected": true
+  },
+  "authored_controls": {
+    "passed": 9,
+    "names": [
+      "exact read and answer",
+      "historical tool return",
+      "user attachment",
+      "unissued tool ID",
+      "current rule dropped from final request",
+      "duplicate JSON fields",
+      "wrong current-rule hash",
+      "earlier marker injected into new prompt",
+      "cancelled response"
+    ]
+  },
+  "experiment_boundary": {
+    "original_merge_save": "2026-12-11-qwen4-continue-exact-saved-merge-behavior.json",
+    "queued_merge_followup": "Requires a new rule read and an exact answer in the original session.",
+    "held_out_canvas": "Requires a second saved edit after the authoritative control rule changes.",
+    "new_model_requests": 0,
+    "new_editor_workbenches": 0,
+    "new_model_behavior_scores": 0
+  },
+  "capacity_updates_while_editing": {
+    "frozen_worker_pool_grade": {
+      "outcome": "capacity-deferred",
+      "samples": 1350,
+      "maximum_available_ram_bytes": 3245731840,
+      "grade_dispatched": false,
+      "minimum_available_ram_bytes": 4831838208,
+      "terminal_sha256": "1604df828977b3ef342c829d62d3d19ba7b27956870a4ab167b04d847845f970"
+    },
+    "supplemental_worker_pool_checks": {
+      "outcome": "frozen-grade-still-pending",
+      "grade_dispatched": false,
+      "terminal_sha256": "63190c5c792d33a16fe8ed921d2edeb683a4e30ffd7eb25ecdb671e6323e3e5b"
+    }
+  }
+}
