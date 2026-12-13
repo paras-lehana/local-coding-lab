@@ -1,5 +1,20 @@
 # Task log — Local Coding Lab
 
+**14 December ? test exact invoice totals and helper use across models.**
+The guarded replay evaluated 14 distinct module pairs on five new
+cases. Coder 14B Q4 was the only implementation to pass all five
+total, helper and immutability checks. The LFM3 QAD drafts passed
+the five total checks and omitted the helper. The separate Qwen4
+scope passed one total and all five exact helper calls.
+[Model-by-model results](../reports/2026-12-14-invoice-helper-behavior-wasi.md)
+
+**14 December ? register the three LFM3 QAD invoice formats.**
+Verified the exact native command, three matched requests and the
+live predecessor. The pending native arms share one 8K CPU slot,
+f16 KV, a 1 GiB resident ceiling and a 5.25 GiB available RAM
+requirement. The observer will verify the predecessor Jobs before
+launch. [Registration and control checks](../reports/2026-12-14-lfm3-qad-invoice-format-registration.json)
+
 **14 December ? grade LFM3 QAD's complete invoice drafts.**
 Two revisions passed **15/15** isolated behavior checks at **139.093 s**
 and **186.297 s**. Both duplicated rounding and omitted the shared

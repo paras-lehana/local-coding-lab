@@ -36,4 +36,7 @@ f16 KV and 1 GiB working-set ceiling fixed. Require a native stop, exactly
 two files, all 15 behavior checks and the explicit helper-use check.
 Keep the frozen invoice inputs separate from any next instruction variant.
 A typed schema can restrict the output shape. It supplies no check of the
-Python call graph. The new native arms are pending.
+Python call graph. A dedicated observer now waits behind the earlier
+awake and linked-file runs. It verified the three request packets and
+sent zero new model requests at registration.
+[Live queue registration](2026-12-14-lfm3-qad-invoice-format-registration.json)

@@ -1,0 +1,186 @@
+{
+  "schema": "local-coding-lab-qwen4-invoice-scoped-type-name-diagnostic-v1",
+  "prior_frozen_grade_untouched": true,
+  "strict_helper_screen_untouched": true,
+  "archived_money_code_finding": {
+    "money_return_line": 56,
+    "operation": "Multiply dollars by 100, quantize cents to 0.01, then convert to int and truncate fractional cents."
+  },
+  "evidence_sha256": "347a893f91327e054685fee90dd78bcdd4db83027bc7280c9a9aa5c93e5d6539",
+  "operator_scope": "prior type-name allowance only",
+  "prior_scope_receipt_sha256": "1d025193a208d63157eaa260f0e048d8bfa488637abc61eac7954c3f71306b9e",
+  "evaluator_sha256": "f4cbed10838e7c1da3bbe45124ac22ef90339d595ac645dd2e0653bb05004daa",
+  "source_pair_sha256": "b6cae1e37b5d1253600b923b77b633466192cf29762bc87e7369af79a65867bc",
+  "unchanged_source_sha256_by_file": {
+    "money.py": "931fec587c87f2fd6f188015656462dad55def3d0810cae742a8ee2cf5775414",
+    "invoice.py": "b4e19b267a97fbccca090c4d83ef7f31e30bb991e4fdf3f65a7d2e7599c6a80d"
+  },
+  "native_requests": 0,
+  "receipt": {
+    "status": "exited",
+    "returncode": 0,
+    "wall_seconds": 3.204,
+    "peak_sampled_working_set_bytes": 310194176,
+    "available_ram_before_bytes": 3850752000,
+    "available_ram_minimum_bytes": 3600072704,
+    "stdin_sha256": "03edc75a7e9eb7ec59139a91ad1b38915373557f05c99291fc912fd4ae4beef7",
+    "stdout_sha256": "d6b742e36d568b1c684db30fe7b450eefe05e233fd5c01e7ad4664a2a40d1604",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "results": {
+    "scoped_qwen4": {
+      "status": "graded",
+      "cases": {
+        "subcent_rows": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "Decimal",
+              "value": "0.0098"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": true,
+          "error_type": null
+        },
+        "signed_cancellation": {
+          "exact_cents": true,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "Decimal",
+              "value": "0.00011"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": true,
+          "error_type": null
+        },
+        "tax_crosses_half_cent": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "Decimal",
+              "value": "0.005175"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": true,
+          "error_type": null
+        },
+        "negative_half_cent": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "Decimal",
+              "value": "-0.00500"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": true,
+          "error_type": null
+        },
+        "large_cent_integer": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "Decimal",
+              "value": "90071992547409.895"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": true,
+          "error_type": null
+        }
+      },
+      "correct_cents": 1,
+      "untouched_inputs": 5,
+      "delegated_exact_once": 5,
+      "all_requirements": 1
+    },
+    "reference": {
+      "status": "graded",
+      "cases": {
+        "subcent_rows": {
+          "exact_cents": true,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "Decimal",
+              "value": "0.0098"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": true,
+          "error_type": null
+        },
+        "signed_cancellation": {
+          "exact_cents": true,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "Decimal",
+              "value": "0.00011"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": true,
+          "error_type": null
+        },
+        "tax_crosses_half_cent": {
+          "exact_cents": true,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "Decimal",
+              "value": "0.005175"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": true,
+          "error_type": null
+        },
+        "negative_half_cent": {
+          "exact_cents": true,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "Decimal",
+              "value": "-0.00500"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": true,
+          "error_type": null
+        },
+        "large_cent_integer": {
+          "exact_cents": true,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "Decimal",
+              "value": "90071992547409.895"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": true,
+          "error_type": null
+        }
+      },
+      "correct_cents": 5,
+      "untouched_inputs": 5,
+      "delegated_exact_once": 5,
+      "all_requirements": 5
+    },
+    "outside_allowance": {
+      "status": "load-failed",
+      "error_type": "ValueError",
+      "error": "introspection is not allowed in a pure coding task"
+    }
+  },
+  "original_frozen_score_changed": false
+}

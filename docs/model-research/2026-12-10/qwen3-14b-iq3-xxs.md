@@ -1,5 +1,11 @@
 # Qwen3-14B IQ3_XXS on the compact CPU profile
 
+**14 December ? held-out invoice check.** The original IQ3_XXS
+reply supplied the exact subtotal to the money helper in all five
+cases. The helper used half-even rounding and returned the wrong
+cents on the negative half-cent input. The earlier 11/15 stays in
+the frozen suite. [Exact archived comparison](../../../reports/2026-12-14-invoice-helper-behavior-wasi.md)
+
 **13 December · strongest raw two-file JSON reply in the archive.**
 The CPU IQ3_XXS reply passes **11/15**, with all four invoice cases
 correct. It misses three standalone half-cent rounding cases and

@@ -26,6 +26,7 @@
 | 2. Faster grounded answers | **Qwen3.5-9B Q4**, thinking off. 9/9 facts and 7/8 citations in 346.11 s. | Its wrong citation was for a cache-deletion rule. |
 | 3. Compact coding | **Bonsai 2.5 27B PTQ1_0**, 8/9 facts, 7/8 citations and 34/34 behavior checks on the unchanged inner TTL/LRU code. | It fenced the source, changed a Hindi path character and failed a separate NaN case. |
 | Broad frozen coding | **Original Recursive Flint UD-IQ3_XXS**, 11/12 tasks and 374 passing checks. | One output limit. Flint 1.1 has its own results. |
+| Two-file invoice behavior | **Qwen2.5-Coder 14B Q4 CPU**, 5/5 held-out for arithmetic and exact helper reuse. | Earlier reply was fenced and accepted a Boolean quantity. [Results](../../../reports/2026-12-14-invoice-helper-behavior-wasi.md) |
 | Strict SQLite | **GPT-OSS 20B MXFP4, medium**, 20/20 and query-only format. | One task. The low reply failed and the high replies reached the cutoff. |
 | Deep Python dependency graphs | **Qwen4 Q4, four experts and high effort**, 4/4 supplemental cases and 64/64 original checks. **Qwen3 4B Instruct 2507 Q6**, 3/4 supplemental and 63/64 original. | The 4B reply raises a false cycle on duplicate prerequisites. The supplement grades the archived replies without new generation. [Complete table](../../../reports/2026-12-14-dependency-scale-archive.md) |
 | Fast linked-file scan | **Bolt E4B Q4**, thinking off. 7/9 facts and 6/8 citations in 98.66 s. | The inventory and absent-file cases failed. |
@@ -42,7 +43,7 @@ and engine comparison are still open.
 
 ## Current state and next run
 
-There are **58/58 native-response checkpoints**, **2,167 sealed attempts**
+There are **58/58 native-response checkpoints**, **2,184 sealed attempts**
 and **1,891 configurations**. All 58 expanded checklists retain open cases.
 The primary compact Qwen context observer recorded **474 samples**, a
 **4.91 GiB** peak against **6 GiB** required, and zero launches. The
@@ -60,6 +61,7 @@ artifact check. [Experiment table](../../experiment-matrix.md)
 | 1 | Qwen4 Continue changed-rule trial is sampling for admission. Its smallest profile needs 7 GiB available. Verify returned bytes, the saved change and behavior under both rules, then repeat in Copilot. [Live admission receipt](../../../reports/2026-12-14-compact-q4-output-closeout-and-qwen4-editor-admission.json) |
 | 2 | Qwen4's 12,267-token cache pair is queued. It holds q8 K/V and a 16K slot fixed and compares zero versus four checkpoints. Its load floor is 10 GiB. [Exact conditions](../../../reports/2026-12-13-qwen4-12267-after-editor-registration.md) |
 | 3 | LFM3's original eight awake and twelve tool/file requests follow Qwen4. Its load floor is 5.25 GiB. [Live handoff](../../../reports/2026-12-13-lfm3-after-current-qwen4-cache-registration.md) |
+| 3a | The matched QAD invoice formats follow the LFM3 file runs. Require a stopped response, exact file names, behavior and shared helper use. [Live registration](../../../reports/2026-12-14-lfm3-qad-invoice-format-registration.json) |
 | 4 | Compact Qwen remains open for the 4,096-output TypeScript and JavaScript pair and the 36 occupied-context requests. The current output replay's admission window closed below 6 GiB. [Closeout](../../../reports/2026-12-14-compact-q4-output-closeout-and-qwen4-editor-admission.json) |
 | 5 | Higher Qwen4 precision, conventional/compact Inkling and Bonsai pack variants await space. Use a fixed lookup and drafting off first. Compare source grounding, failed-read recovery, Hindi literals, executable code and the saved diff. Test MTP separately. |
 | 6 | Stock and Tandem Windows builds are linked, and the Strata Windows route has a signed artifact preflight. CUDA execution remains open. Start with stock expert cache off/on and same-GGUF Tandem, then Strata on its own verified pack. Compare stock Flash and the two-pass overlay separately at matched effort and output. [Windows Tandem](../../../reports/2026-12-12-tandem-windows-fork-linked-and-passive-ram.json) · [Strata](../../../reports/2026-12-13-strata-230-signed-windows-route-and-memory.json) |

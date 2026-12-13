@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**14 December ? extend the invoice archive with shared-helper checks.**
+The ledger has **2,184 sealed attempts across 1,891 configurations**.
+Seventeen added diagnoses record source loading, five exact-cent
+checks, five exact-helper-call checks and the joint score.
+All 2,167 prior seals and selections remain.
+[Current tables](../reports/2026-12-14-experiment-tables-invoice-helper-v1/index.md)
+? [Page manifest](../reports/2026-12-14-experiment-tables-invoice-helper-v1/manifest.json)
+? [Adoption receipt](../reports/2026-12-14-invoice-helper-matrix-adoption.json)
+
 **14 December ? separate invoice draft correctness from final delivery.**
 Four diagnostic columns record complete source pairs, behavior checks,
 the requested shared helper and time to the first complete JSON map.

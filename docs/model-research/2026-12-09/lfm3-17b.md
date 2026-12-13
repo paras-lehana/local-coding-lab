@@ -1,5 +1,11 @@
 # LiquidAI LFM3-1.7B
 
+**14 December ? queue the three QAD invoice formats.** Natural,
+generic JSON and typed JSON share the original prompt, working-set
+limit and budgets. The dedicated observer waits for the awake and
+linked-file trials. Native finals and behavior grades remain
+pending. [Qualified observer](../../../reports/2026-12-14-lfm3-qad-invoice-format-registration.json)
+
 **14 December ? QAD invoice revision diagnostics.** Two complete
 drafts passed **15/15** frozen checks. The first used two named fences
 and closed at **139.093 s**. The second was a two-file JSON map inside

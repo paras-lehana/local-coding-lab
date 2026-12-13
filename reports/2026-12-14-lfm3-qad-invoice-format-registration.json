@@ -1,0 +1,68 @@
+{
+  "schema": "local-coding-lab-lfm3-qad-invoice-queue-registration-v1",
+  "recorded_at": "2026-12-14T02:28:52+05:30",
+  "state": "live-waiting-on-awake-and-file-predecessor",
+  "native_requests": 0,
+  "observer_readiness_sha256": "dd74fc6e795c682f162688a931dad51c469267b6ae11a9a1772d00ea2479d39e",
+  "runner_qualification_sha256": "00452a630ed887e432d835d68293e3d9d6e8cbba60ca6f4092a0cfdbec1b0158",
+  "observer_process_verified": true,
+  "observer_children": 0,
+  "observer_working_set_mib": 29.72,
+  "available_ram_gib_at_registration_check": 3.289,
+  "parent_observer_verified_live": true,
+  "predecessor_sha256": {
+    "registration": "40af57e2dab7f2a741ed6ca5bd20aecb7db94a16e264c724edd00acdf874b870",
+    "plan": "f992c0f241f919250d66f04f509e870fc74973e3d833b44454590d4e75cd9e6f"
+  },
+  "admission": {
+    "consecutive_samples": 2,
+    "ram_gib": 5.25,
+    "commit_gib": 12,
+    "free_vram_mib": 1024,
+    "free_disk_gib": 12.5,
+    "active_ram_stop_gib": 3
+  },
+  "matched_arms": [
+    "natural",
+    "generic_object",
+    "typed_two_file_map"
+  ],
+  "request_bytes_sha256": {
+    "natural": "3a7f26f7df6400702c053e3ac53496ebc79f4813fc0463900709a59d7ef2baf7",
+    "generic_object": "dbb23c56bfed080acaae4120f1760b507990ff61388dba5ac560c3365869c49d",
+    "typed_two_file_map": "dc4d3b4a1d12345409d5b745bfb9b3b5bd7961a3c1ee0db46acaeb111762322a"
+  },
+  "matched_generator": {
+    "deadline_seconds": 1200,
+    "max_tokens": 3072,
+    "ctx": 8192,
+    "kv": "CPU f16",
+    "working_set_cap_gib": 1,
+    "ram_floor_gib": 5.25,
+    "commit_floor_gib": 12,
+    "thinking": false,
+    "seed": 73
+  },
+  "readiness_checks": [
+    "exact collector",
+    "matched render options",
+    "original command matched",
+    "RAM, commit and VRAM floor boundaries",
+    "seed drift rejected",
+    "extra prose rejected",
+    "missing file rejected",
+    "duplicate key rejected",
+    "normal stop and length cutoff distinguished in synthetic wire",
+    "missing reply and altered request controls",
+    "predecessor process birth and exact observer command verified"
+  ],
+  "pin_original_render_sha256": "1531b5a6be5276d4552c737d5da2838fb9ce84cac3c8f4fa02756bb88c266593",
+  "pinned_original_archive": "reports/2026-12-12-lfm3-qad-matched-three-coding-closeout.json",
+  "artifact_sha256": "43a7d09a0e9cba91b63eb7052488b9564569bddfd65754d2e426465e572a7452",
+  "run_order": [
+    "Qwen4 changed-rule Continue",
+    "Qwen4 matched cache checkpoint pair",
+    "LFM3 awake cache and linked files",
+    "LFM3 QAD invoice formats"
+  ]
+}

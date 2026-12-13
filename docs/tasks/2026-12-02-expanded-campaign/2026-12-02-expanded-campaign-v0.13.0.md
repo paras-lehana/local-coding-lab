@@ -1,5 +1,17 @@
 # 2 December 2026 expanded model campaign
 
+**14 December ? compare repeatable cross-file correctness.** A
+held-out invoice diagnostic now separates the right output from use
+of the required shared helper. All 58 model checklists still have
+open work. [Supplemental results](../../../reports/2026-12-14-invoice-helper-behavior-wasi.md)
+
+**14 December ? register the next QAD coding comparison.** Three
+held-constant invoice requests are queued behind the Qwen4 editor,
+checkpoint pair, and LFM3 awake/cache and file-tool tests. The next
+decision requires a completed native response, exact two-file JSON
+and an isolated behavior and shared-helper grade.
+[Registration and exact settings](../../../reports/2026-12-14-lfm3-qad-invoice-format-registration.json)
+
 **14 December ? compact multi-file coding.** Two LFM3 QAD invoice
 drafts passed 15/15 behavior checks and both bypassed the required
 helper. The original native reply remains output-limited. Follow the

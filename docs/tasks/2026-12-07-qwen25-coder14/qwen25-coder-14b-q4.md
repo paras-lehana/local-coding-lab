@@ -1,5 +1,11 @@
 # Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
 
+**14 December ? held-out invoice check.** The archived CPU Q4
+reply passed 5/5 jointly for exact cents, input immutability and one
+call to the imported money helper. The original fenced reply still
+failed raw delivery and accepted a Boolean quantity in the earlier
+suite. [Cross-model grade](../../../reports/2026-12-14-invoice-helper-behavior-wasi.md)
+
 **14 December · isolate the exact raw FIM insertion.** The 14B CPU
 assembly passed **4/10** held-out equality tests, the same result as
 7B. It raised five unhashable-input errors and suppressed one repeated

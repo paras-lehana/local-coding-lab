@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December ? invoice rounding diagnostic.** Q4 experts4 high/512
+passed **5/5** exact helper calls and **1/5** totals under the earlier
+type-name allowance. The helper truncated fractional cents after
+rounding to a hundredth of a cent. The strict evaluator screen and
+the earlier scoped 8/15 are preserved.
+[Exact invoice receipt](../../../reports/2026-12-14-qwen4-invoice-scoped-helper-wasi.json)
+
 **14 December · start Continue admission after the compact closeout.**
 The changed-rule reread and save trial verified the predecessor's
 exit and began sampling. Its 1 GiB working-set profile requires

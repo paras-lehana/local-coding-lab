@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+**14 December ? compare calculations against the explicit helper rule.**
+Reused the exact archived invoice sources and instrumented the normal
+money helper import. Measured exact cents and helper delegation
+separately. No production ranking or frozen score changed.
+[Holdout and graded archive](../reports/2026-12-14-invoice-helper-behavior-wasi.md)
+
+**14 December ? continue the QAD invoice comparison automatically.**
+Registered the natural, generic JSON and typed JSON cases behind the
+existing LFM3 queue. Verified unchanged sampling, original command,
+exact formatting checks and live ownership. Zero model requests were
+sent at registration. [Queue evidence](../reports/2026-12-14-lfm3-qad-invoice-format-registration.json)
+
 **14 December ? continue the coding checklist while the editor waits.**
 Verified the transport, timestamps and exact source bodies of two complete
 LFM3 QAD invoice drafts. The original behavior suite and independent helper
