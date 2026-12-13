@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? use the frozen grading rubric after the tool handoff.**
+Continued the existing model checklist while the compact trial waited
+for RAM. Reconstructed the archived terminal streams, tested the common
+library's tool parsing and checked which visible replies qualify as final
+JSON. [Report and archived wire grades](../reports/2026-12-13-six-file-final-output-parser-controls.json)
+
 ## 13 December ? six-file continuation closeout
 
 > new blogs coming in, add to research, plan etc, then we continue our plan. after researching and planning, give me the current status, whats done in plan, whats pending, best model by rank and by different metrics, your take , your short summary etc

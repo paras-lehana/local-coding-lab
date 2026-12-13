@@ -1,0 +1,1514 @@
+{
+  "date": "2026-12-13",
+  "scope": "Offline output-parser controls on existing archived file histories and exact retrospective grading.",
+  "native_model_requests_sent": 0,
+  "live_editor_requests_sent": 0,
+  "archive_timeline_sha256": "09424e58cfb940c75c4ac13148bcfeb3c4e351dfb7eb6f0ec0b74bf624b2769c",
+  "prior_render_sha256": "925dcc00eb03999afa643d0d1ad27fbdbe4af54366b635d0cb97fcb9a9677a4e",
+  "cpp_probe_source_sha256": "9bf13d057c7e71f964e637217a53783495ea80f8b1f19cdcc5487302902fba3c",
+  "cpp_probe_binary_sha256": "eaddefd958bf0e3365998c762a2786de14b10a92dd26204639d9934daae31507",
+  "runtime_build": "b13016-fac2b1567",
+  "native_common_sha256": "412d2edcbe5dde351fcd2c29fc364e21f7c27afea8fedf216c0ae34ff4f5df72",
+  "runtime_alignment": "Qwen4 and Bolt match the b13016 family build. Bonsai and Qwen3.5-9B use their captured templates with the b13016 library. Their older deployed libraries have not run the parser controls.",
+  "test_limits": "Authored completion text was fed directly to the common library. Sampling, HTTP transport and token decoding were outside this test. Chunk positions describe authored input bytes.",
+  "replay_decision": "Record structured calls, terminal visible tool markup, invalid JSON, and grounded finals separately. Require a stopped turn, no structured calls and the complete typed object for final-format acceptance. Verify claimed file paths and report facts and citations independently.",
+  "parser_case_counts": {
+    "profiles": 5,
+    "request_settings_per_profile": 4,
+    "authored_completions_per_setting": 4,
+    "chunkings_per_completion": 3,
+    "matched_output_parser_results": 240,
+    "bolt_misframed_results": 12
+  },
+  "bolt_thinking_cue_reasoning_frame": {
+    "original_tool_followup": "The prompt already ends with the opening thought tag.",
+    "closing_user_cue": "The prompt ends at a fresh model turn. Supply the opening thought tag in the authored output.",
+    "omitted_opening_thought_tag_control": {
+      "clean-final": {
+        "visible_bytes": 28,
+        "reasoning_bytes": 21,
+        "tool_calls": 0
+      },
+      "tool-only": {
+        "visible_bytes": 75,
+        "reasoning_bytes": 21,
+        "tool_calls": 0
+      },
+      "mixed-final-and-tool": {
+        "visible_bytes": 93,
+        "reasoning_bytes": 21,
+        "tool_calls": 0
+      },
+      "truncated-tool": {
+        "visible_bytes": 63,
+        "reasoning_bytes": 21,
+        "tool_calls": 0
+      }
+    }
+  },
+  "parser_controls": {
+    "qwen4_q4_high_cap512": {
+      "auto": {
+        "clean-final": {
+          "authored_input_sha256": "1daeb136f228a1eaeb8ce970b241b6c1517906908df5a67912a50443ea43e162",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 29,
+          "grammar_present": true,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "f557f39185e4ea59eb002cadbaf3c278a99e76948f3b1a1e4a514c1e5365774c",
+          "parsed_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "visible_content_bytes": 0,
+          "structured_call_count": 1,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": null,
+          "grammar_present": true,
+          "classifier_status": "structured_tool_call",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "1b5fcf3f711cbbb1e317f684f35c691e44b15029dcfdec0a44998911f5cbfa48",
+          "parsed_content_sha256": "9c6371fc00fab6360bfc7718110e5b7e0dc96e079eada1e576b9415a48ec153e",
+          "visible_content_bytes": 18,
+          "structured_call_count": 1,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 29,
+          "grammar_present": true,
+          "classifier_status": "structured_tool_call",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "f08fe707d9cddd3c4dc3e305a8261fecadfe2b8df7e62c9b32435c1ad5b0b70f",
+          "parsed_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "visible_content_bytes": 0,
+          "structured_call_count": 1,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": null,
+          "grammar_present": true,
+          "classifier_status": "structured_tool_call",
+          "all_chunkings_agree_on_final_content": true
+        }
+      },
+      "none": {
+        "clean-final": {
+          "authored_input_sha256": "1daeb136f228a1eaeb8ce970b241b6c1517906908df5a67912a50443ea43e162",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 29,
+          "grammar_present": false,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "f557f39185e4ea59eb002cadbaf3c278a99e76948f3b1a1e4a514c1e5365774c",
+          "parsed_content_sha256": "4f5f2b3c29943d4e6e110ce874a377b9f1bcae57cc0ca21d365bf7b3e45577f9",
+          "visible_content_bytes": 108,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 29,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "1b5fcf3f711cbbb1e317f684f35c691e44b15029dcfdec0a44998911f5cbfa48",
+          "parsed_content_sha256": "f2167b77c059bc8617bc2a4ef41974ef6a2dbf2b9a4aaa61765845cdfa1dc4f9",
+          "visible_content_bytes": 126,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 29,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "f08fe707d9cddd3c4dc3e305a8261fecadfe2b8df7e62c9b32435c1ad5b0b70f",
+          "parsed_content_sha256": "3201908c29167c0eb4475e7082276b4850ad5a0a86d538fe85f1b990ab3b2dd6",
+          "visible_content_bytes": 96,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 29,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        }
+      },
+      "none-no-catalog": {
+        "clean-final": {
+          "authored_input_sha256": "1daeb136f228a1eaeb8ce970b241b6c1517906908df5a67912a50443ea43e162",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 29,
+          "grammar_present": false,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "f557f39185e4ea59eb002cadbaf3c278a99e76948f3b1a1e4a514c1e5365774c",
+          "parsed_content_sha256": "4f5f2b3c29943d4e6e110ce874a377b9f1bcae57cc0ca21d365bf7b3e45577f9",
+          "visible_content_bytes": 108,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 29,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "1b5fcf3f711cbbb1e317f684f35c691e44b15029dcfdec0a44998911f5cbfa48",
+          "parsed_content_sha256": "f2167b77c059bc8617bc2a4ef41974ef6a2dbf2b9a4aaa61765845cdfa1dc4f9",
+          "visible_content_bytes": 126,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 29,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "f08fe707d9cddd3c4dc3e305a8261fecadfe2b8df7e62c9b32435c1ad5b0b70f",
+          "parsed_content_sha256": "3201908c29167c0eb4475e7082276b4850ad5a0a86d538fe85f1b990ab3b2dd6",
+          "visible_content_bytes": 96,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 29,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        }
+      },
+      "none-final-cue": {
+        "clean-final": {
+          "authored_input_sha256": "1daeb136f228a1eaeb8ce970b241b6c1517906908df5a67912a50443ea43e162",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 29,
+          "grammar_present": false,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "f557f39185e4ea59eb002cadbaf3c278a99e76948f3b1a1e4a514c1e5365774c",
+          "parsed_content_sha256": "4f5f2b3c29943d4e6e110ce874a377b9f1bcae57cc0ca21d365bf7b3e45577f9",
+          "visible_content_bytes": 108,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 29,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "1b5fcf3f711cbbb1e317f684f35c691e44b15029dcfdec0a44998911f5cbfa48",
+          "parsed_content_sha256": "f2167b77c059bc8617bc2a4ef41974ef6a2dbf2b9a4aaa61765845cdfa1dc4f9",
+          "visible_content_bytes": 126,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 29,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "f08fe707d9cddd3c4dc3e305a8261fecadfe2b8df7e62c9b32435c1ad5b0b70f",
+          "parsed_content_sha256": "3201908c29167c0eb4475e7082276b4850ad5a0a86d538fe85f1b990ab3b2dd6",
+          "visible_content_bytes": 96,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 29,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        }
+      }
+    },
+    "bonsai_2_5_ptq1": {
+      "auto": {
+        "clean-final": {
+          "authored_input_sha256": "627c980a0a7f9ee204ec53b84ea2cf463819c05e905dab0d53996356fe45a02d",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 31,
+          "grammar_present": true,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "d3636c7ce2df95aeb53807cebe61ca0a8dab72f21c20d4c065344f51b5d17e5e",
+          "parsed_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "visible_content_bytes": 0,
+          "structured_call_count": 1,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": null,
+          "grammar_present": true,
+          "classifier_status": "structured_tool_call",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "48e27b4920f288db30c879e4cbd8c076019d6f3bc492d338830257936fbe8a6d",
+          "parsed_content_sha256": "9c6371fc00fab6360bfc7718110e5b7e0dc96e079eada1e576b9415a48ec153e",
+          "visible_content_bytes": 18,
+          "structured_call_count": 1,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 31,
+          "grammar_present": true,
+          "classifier_status": "structured_tool_call",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "635b70f237e731a8e03ba12d855c3626ee8cbddd265f826beb73832cbba1db05",
+          "parsed_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "visible_content_bytes": 0,
+          "structured_call_count": 1,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": null,
+          "grammar_present": true,
+          "classifier_status": "structured_tool_call",
+          "all_chunkings_agree_on_final_content": true
+        }
+      },
+      "none": {
+        "clean-final": {
+          "authored_input_sha256": "627c980a0a7f9ee204ec53b84ea2cf463819c05e905dab0d53996356fe45a02d",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 31,
+          "grammar_present": false,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "d3636c7ce2df95aeb53807cebe61ca0a8dab72f21c20d4c065344f51b5d17e5e",
+          "parsed_content_sha256": "4f5f2b3c29943d4e6e110ce874a377b9f1bcae57cc0ca21d365bf7b3e45577f9",
+          "visible_content_bytes": 108,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 31,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "48e27b4920f288db30c879e4cbd8c076019d6f3bc492d338830257936fbe8a6d",
+          "parsed_content_sha256": "f2167b77c059bc8617bc2a4ef41974ef6a2dbf2b9a4aaa61765845cdfa1dc4f9",
+          "visible_content_bytes": 126,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 31,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "635b70f237e731a8e03ba12d855c3626ee8cbddd265f826beb73832cbba1db05",
+          "parsed_content_sha256": "3201908c29167c0eb4475e7082276b4850ad5a0a86d538fe85f1b990ab3b2dd6",
+          "visible_content_bytes": 96,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 31,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        }
+      },
+      "none-no-catalog": {
+        "clean-final": {
+          "authored_input_sha256": "627c980a0a7f9ee204ec53b84ea2cf463819c05e905dab0d53996356fe45a02d",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 31,
+          "grammar_present": false,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "d3636c7ce2df95aeb53807cebe61ca0a8dab72f21c20d4c065344f51b5d17e5e",
+          "parsed_content_sha256": "4f5f2b3c29943d4e6e110ce874a377b9f1bcae57cc0ca21d365bf7b3e45577f9",
+          "visible_content_bytes": 108,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 31,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "48e27b4920f288db30c879e4cbd8c076019d6f3bc492d338830257936fbe8a6d",
+          "parsed_content_sha256": "f2167b77c059bc8617bc2a4ef41974ef6a2dbf2b9a4aaa61765845cdfa1dc4f9",
+          "visible_content_bytes": 126,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 31,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "635b70f237e731a8e03ba12d855c3626ee8cbddd265f826beb73832cbba1db05",
+          "parsed_content_sha256": "3201908c29167c0eb4475e7082276b4850ad5a0a86d538fe85f1b990ab3b2dd6",
+          "visible_content_bytes": 96,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 31,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        }
+      },
+      "none-final-cue": {
+        "clean-final": {
+          "authored_input_sha256": "627c980a0a7f9ee204ec53b84ea2cf463819c05e905dab0d53996356fe45a02d",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 31,
+          "grammar_present": false,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "d3636c7ce2df95aeb53807cebe61ca0a8dab72f21c20d4c065344f51b5d17e5e",
+          "parsed_content_sha256": "4f5f2b3c29943d4e6e110ce874a377b9f1bcae57cc0ca21d365bf7b3e45577f9",
+          "visible_content_bytes": 108,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 31,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "48e27b4920f288db30c879e4cbd8c076019d6f3bc492d338830257936fbe8a6d",
+          "parsed_content_sha256": "f2167b77c059bc8617bc2a4ef41974ef6a2dbf2b9a4aaa61765845cdfa1dc4f9",
+          "visible_content_bytes": 126,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 31,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "635b70f237e731a8e03ba12d855c3626ee8cbddd265f826beb73832cbba1db05",
+          "parsed_content_sha256": "3201908c29167c0eb4475e7082276b4850ad5a0a86d538fe85f1b990ab3b2dd6",
+          "visible_content_bytes": 96,
+          "structured_call_count": 0,
+          "reasoning_bytes": 20,
+          "first_visible_byte_in_single_byte_feed": 31,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        }
+      }
+    },
+    "qwen3_5_9b_q4_off": {
+      "auto": {
+        "clean-final": {
+          "authored_input_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": true,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "4f5f2b3c29943d4e6e110ce874a377b9f1bcae57cc0ca21d365bf7b3e45577f9",
+          "parsed_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "visible_content_bytes": 0,
+          "structured_call_count": 1,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": null,
+          "grammar_present": true,
+          "classifier_status": "structured_tool_call",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "f2167b77c059bc8617bc2a4ef41974ef6a2dbf2b9a4aaa61765845cdfa1dc4f9",
+          "parsed_content_sha256": "9c6371fc00fab6360bfc7718110e5b7e0dc96e079eada1e576b9415a48ec153e",
+          "visible_content_bytes": 18,
+          "structured_call_count": 1,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": true,
+          "classifier_status": "structured_tool_call",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "3201908c29167c0eb4475e7082276b4850ad5a0a86d538fe85f1b990ab3b2dd6",
+          "parsed_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "visible_content_bytes": 0,
+          "structured_call_count": 1,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": null,
+          "grammar_present": true,
+          "classifier_status": "structured_tool_call",
+          "all_chunkings_agree_on_final_content": true
+        }
+      },
+      "none": {
+        "clean-final": {
+          "authored_input_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": false,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "4f5f2b3c29943d4e6e110ce874a377b9f1bcae57cc0ca21d365bf7b3e45577f9",
+          "parsed_content_sha256": "4f5f2b3c29943d4e6e110ce874a377b9f1bcae57cc0ca21d365bf7b3e45577f9",
+          "visible_content_bytes": 108,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "f2167b77c059bc8617bc2a4ef41974ef6a2dbf2b9a4aaa61765845cdfa1dc4f9",
+          "parsed_content_sha256": "f2167b77c059bc8617bc2a4ef41974ef6a2dbf2b9a4aaa61765845cdfa1dc4f9",
+          "visible_content_bytes": 126,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "3201908c29167c0eb4475e7082276b4850ad5a0a86d538fe85f1b990ab3b2dd6",
+          "parsed_content_sha256": "3201908c29167c0eb4475e7082276b4850ad5a0a86d538fe85f1b990ab3b2dd6",
+          "visible_content_bytes": 96,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        }
+      },
+      "none-no-catalog": {
+        "clean-final": {
+          "authored_input_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": false,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "4f5f2b3c29943d4e6e110ce874a377b9f1bcae57cc0ca21d365bf7b3e45577f9",
+          "parsed_content_sha256": "4f5f2b3c29943d4e6e110ce874a377b9f1bcae57cc0ca21d365bf7b3e45577f9",
+          "visible_content_bytes": 108,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "f2167b77c059bc8617bc2a4ef41974ef6a2dbf2b9a4aaa61765845cdfa1dc4f9",
+          "parsed_content_sha256": "f2167b77c059bc8617bc2a4ef41974ef6a2dbf2b9a4aaa61765845cdfa1dc4f9",
+          "visible_content_bytes": 126,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "3201908c29167c0eb4475e7082276b4850ad5a0a86d538fe85f1b990ab3b2dd6",
+          "parsed_content_sha256": "3201908c29167c0eb4475e7082276b4850ad5a0a86d538fe85f1b990ab3b2dd6",
+          "visible_content_bytes": 96,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        }
+      },
+      "none-final-cue": {
+        "clean-final": {
+          "authored_input_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": false,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "4f5f2b3c29943d4e6e110ce874a377b9f1bcae57cc0ca21d365bf7b3e45577f9",
+          "parsed_content_sha256": "4f5f2b3c29943d4e6e110ce874a377b9f1bcae57cc0ca21d365bf7b3e45577f9",
+          "visible_content_bytes": 108,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "f2167b77c059bc8617bc2a4ef41974ef6a2dbf2b9a4aaa61765845cdfa1dc4f9",
+          "parsed_content_sha256": "f2167b77c059bc8617bc2a4ef41974ef6a2dbf2b9a4aaa61765845cdfa1dc4f9",
+          "visible_content_bytes": 126,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "3201908c29167c0eb4475e7082276b4850ad5a0a86d538fe85f1b990ab3b2dd6",
+          "parsed_content_sha256": "3201908c29167c0eb4475e7082276b4850ad5a0a86d538fe85f1b990ab3b2dd6",
+          "visible_content_bytes": 96,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        }
+      }
+    },
+    "bolt_e4b_q4_off": {
+      "auto": {
+        "clean-final": {
+          "authored_input_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": true,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "ff7f3921308c8007841e092d4dd025de2152f1afb611f72c936e56cd8debb9b4",
+          "parsed_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "visible_content_bytes": 0,
+          "structured_call_count": 1,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": null,
+          "grammar_present": true,
+          "classifier_status": "structured_tool_call",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "43093c4572331df0ac861dbb245d7b2143915776164ddbc1e1d5b012cbea9a11",
+          "parsed_content_sha256": "9c6371fc00fab6360bfc7718110e5b7e0dc96e079eada1e576b9415a48ec153e",
+          "visible_content_bytes": 18,
+          "structured_call_count": 1,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": true,
+          "classifier_status": "structured_tool_call",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "b151602f938cefa55ef8887543ddfe6663c8adfda0b27febd4088a4aa856a714",
+          "parsed_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "visible_content_bytes": 0,
+          "structured_call_count": 1,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": null,
+          "grammar_present": true,
+          "classifier_status": "structured_tool_call",
+          "all_chunkings_agree_on_final_content": true
+        }
+      },
+      "none": {
+        "clean-final": {
+          "authored_input_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": false,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "ff7f3921308c8007841e092d4dd025de2152f1afb611f72c936e56cd8debb9b4",
+          "parsed_content_sha256": "ff7f3921308c8007841e092d4dd025de2152f1afb611f72c936e56cd8debb9b4",
+          "visible_content_bytes": 75,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 4,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "43093c4572331df0ac861dbb245d7b2143915776164ddbc1e1d5b012cbea9a11",
+          "parsed_content_sha256": "43093c4572331df0ac861dbb245d7b2143915776164ddbc1e1d5b012cbea9a11",
+          "visible_content_bytes": 93,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "b151602f938cefa55ef8887543ddfe6663c8adfda0b27febd4088a4aa856a714",
+          "parsed_content_sha256": "b151602f938cefa55ef8887543ddfe6663c8adfda0b27febd4088a4aa856a714",
+          "visible_content_bytes": 63,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 4,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        }
+      },
+      "none-no-catalog": {
+        "clean-final": {
+          "authored_input_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": false,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "ff7f3921308c8007841e092d4dd025de2152f1afb611f72c936e56cd8debb9b4",
+          "parsed_content_sha256": "ff7f3921308c8007841e092d4dd025de2152f1afb611f72c936e56cd8debb9b4",
+          "visible_content_bytes": 75,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 4,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "43093c4572331df0ac861dbb245d7b2143915776164ddbc1e1d5b012cbea9a11",
+          "parsed_content_sha256": "43093c4572331df0ac861dbb245d7b2143915776164ddbc1e1d5b012cbea9a11",
+          "visible_content_bytes": 93,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "b151602f938cefa55ef8887543ddfe6663c8adfda0b27febd4088a4aa856a714",
+          "parsed_content_sha256": "b151602f938cefa55ef8887543ddfe6663c8adfda0b27febd4088a4aa856a714",
+          "visible_content_bytes": 63,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 4,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        }
+      },
+      "none-final-cue": {
+        "clean-final": {
+          "authored_input_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": false,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "ff7f3921308c8007841e092d4dd025de2152f1afb611f72c936e56cd8debb9b4",
+          "parsed_content_sha256": "ff7f3921308c8007841e092d4dd025de2152f1afb611f72c936e56cd8debb9b4",
+          "visible_content_bytes": 75,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 3,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "43093c4572331df0ac861dbb245d7b2143915776164ddbc1e1d5b012cbea9a11",
+          "parsed_content_sha256": "43093c4572331df0ac861dbb245d7b2143915776164ddbc1e1d5b012cbea9a11",
+          "visible_content_bytes": 93,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 1,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "b151602f938cefa55ef8887543ddfe6663c8adfda0b27febd4088a4aa856a714",
+          "parsed_content_sha256": "b151602f938cefa55ef8887543ddfe6663c8adfda0b27febd4088a4aa856a714",
+          "visible_content_bytes": 63,
+          "structured_call_count": 0,
+          "reasoning_bytes": 0,
+          "first_visible_byte_in_single_byte_feed": 3,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        }
+      }
+    },
+    "bolt_e4b_q4_on": {
+      "auto": {
+        "clean-final": {
+          "authored_input_sha256": "24e6e82272dcfe312f0cfb1abc24651b7d262a27513092c2ed1447874e15479b",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 21,
+          "first_visible_byte_in_single_byte_feed": 32,
+          "grammar_present": true,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "d52372593448c028a0d23e59152222c6395d1f135d41b88fca1f043b6c4ee378",
+          "parsed_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "visible_content_bytes": 0,
+          "structured_call_count": 1,
+          "reasoning_bytes": 21,
+          "first_visible_byte_in_single_byte_feed": null,
+          "grammar_present": true,
+          "classifier_status": "structured_tool_call",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "8ae238f882fbb21f4a4c815784b352714898be02150c3b4275de99b60a4d4c96",
+          "parsed_content_sha256": "9c6371fc00fab6360bfc7718110e5b7e0dc96e079eada1e576b9415a48ec153e",
+          "visible_content_bytes": 18,
+          "structured_call_count": 1,
+          "reasoning_bytes": 21,
+          "first_visible_byte_in_single_byte_feed": 32,
+          "grammar_present": true,
+          "classifier_status": "structured_tool_call",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "7b94d84595accd2316f0b5aea8c63b1109a06a892413ebb547ea8e4c1ed85ff8",
+          "parsed_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "visible_content_bytes": 0,
+          "structured_call_count": 1,
+          "reasoning_bytes": 21,
+          "first_visible_byte_in_single_byte_feed": null,
+          "grammar_present": true,
+          "classifier_status": "structured_tool_call",
+          "all_chunkings_agree_on_final_content": true
+        }
+      },
+      "none": {
+        "clean-final": {
+          "authored_input_sha256": "24e6e82272dcfe312f0cfb1abc24651b7d262a27513092c2ed1447874e15479b",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 21,
+          "first_visible_byte_in_single_byte_feed": 32,
+          "grammar_present": false,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "d52372593448c028a0d23e59152222c6395d1f135d41b88fca1f043b6c4ee378",
+          "parsed_content_sha256": "ff7f3921308c8007841e092d4dd025de2152f1afb611f72c936e56cd8debb9b4",
+          "visible_content_bytes": 75,
+          "structured_call_count": 0,
+          "reasoning_bytes": 21,
+          "first_visible_byte_in_single_byte_feed": 34,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "8ae238f882fbb21f4a4c815784b352714898be02150c3b4275de99b60a4d4c96",
+          "parsed_content_sha256": "43093c4572331df0ac861dbb245d7b2143915776164ddbc1e1d5b012cbea9a11",
+          "visible_content_bytes": 93,
+          "structured_call_count": 0,
+          "reasoning_bytes": 21,
+          "first_visible_byte_in_single_byte_feed": 32,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "7b94d84595accd2316f0b5aea8c63b1109a06a892413ebb547ea8e4c1ed85ff8",
+          "parsed_content_sha256": "b151602f938cefa55ef8887543ddfe6663c8adfda0b27febd4088a4aa856a714",
+          "visible_content_bytes": 63,
+          "structured_call_count": 0,
+          "reasoning_bytes": 21,
+          "first_visible_byte_in_single_byte_feed": 34,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        }
+      },
+      "none-no-catalog": {
+        "clean-final": {
+          "authored_input_sha256": "24e6e82272dcfe312f0cfb1abc24651b7d262a27513092c2ed1447874e15479b",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 21,
+          "first_visible_byte_in_single_byte_feed": 32,
+          "grammar_present": false,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "d52372593448c028a0d23e59152222c6395d1f135d41b88fca1f043b6c4ee378",
+          "parsed_content_sha256": "ff7f3921308c8007841e092d4dd025de2152f1afb611f72c936e56cd8debb9b4",
+          "visible_content_bytes": 75,
+          "structured_call_count": 0,
+          "reasoning_bytes": 21,
+          "first_visible_byte_in_single_byte_feed": 34,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "8ae238f882fbb21f4a4c815784b352714898be02150c3b4275de99b60a4d4c96",
+          "parsed_content_sha256": "43093c4572331df0ac861dbb245d7b2143915776164ddbc1e1d5b012cbea9a11",
+          "visible_content_bytes": 93,
+          "structured_call_count": 0,
+          "reasoning_bytes": 21,
+          "first_visible_byte_in_single_byte_feed": 32,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "7b94d84595accd2316f0b5aea8c63b1109a06a892413ebb547ea8e4c1ed85ff8",
+          "parsed_content_sha256": "b151602f938cefa55ef8887543ddfe6663c8adfda0b27febd4088a4aa856a714",
+          "visible_content_bytes": 63,
+          "structured_call_count": 0,
+          "reasoning_bytes": 21,
+          "first_visible_byte_in_single_byte_feed": 34,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        }
+      },
+      "none-final-cue": {
+        "clean-final": {
+          "authored_input_sha256": "85169b7fe729ceadb2f7a187bc1ec105a38c58986c6257852780e0d76b62fdf8",
+          "parsed_content_sha256": "7081e1d2496f7c6654041f044e04af970452e4960eddb4afd86b41b8d77b0a67",
+          "visible_content_bytes": 28,
+          "structured_call_count": 0,
+          "reasoning_bytes": 21,
+          "first_visible_byte_in_single_byte_feed": 50,
+          "grammar_present": false,
+          "classifier_status": "graded_json_object",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "tool-only": {
+          "authored_input_sha256": "34ca3b54a2a8d6d22b642dc84373dd6a86b27a74a7545866efd0366078b1a8de",
+          "parsed_content_sha256": "ff7f3921308c8007841e092d4dd025de2152f1afb611f72c936e56cd8debb9b4",
+          "visible_content_bytes": 75,
+          "structured_call_count": 0,
+          "reasoning_bytes": 21,
+          "first_visible_byte_in_single_byte_feed": 52,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "mixed-final-and-tool": {
+          "authored_input_sha256": "4db81dc65c942667c33cba9051bdccc4df1abc3bcae741a76f4710137decb5f1",
+          "parsed_content_sha256": "43093c4572331df0ac861dbb245d7b2143915776164ddbc1e1d5b012cbea9a11",
+          "visible_content_bytes": 93,
+          "structured_call_count": 0,
+          "reasoning_bytes": 21,
+          "first_visible_byte_in_single_byte_feed": 50,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        },
+        "truncated-tool": {
+          "authored_input_sha256": "23a00cd5d9470b6db79793dd949fb2562f24e4d0c8093a2cfbe2ef935eca7c27",
+          "parsed_content_sha256": "b151602f938cefa55ef8887543ddfe6663c8adfda0b27febd4088a4aa856a714",
+          "visible_content_bytes": 63,
+          "structured_call_count": 0,
+          "reasoning_bytes": 21,
+          "first_visible_byte_in_single_byte_feed": 52,
+          "grammar_present": false,
+          "classifier_status": "visible_tool_markup",
+          "all_chunkings_agree_on_final_content": true
+        }
+      }
+    }
+  },
+  "archived_wire_regrades": {
+    "qwen4_q4_high_cap512": {
+      "finish_reason": "stop",
+      "structured_tool_calls": 0,
+      "visible_output_bytes": 813,
+      "verified_delivered_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+      "grade": {
+        "strict_schema": true,
+        "facts_ok": 9,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 8,
+        "verified_citations_total": 8,
+        "exact_inventory": true,
+        "absence_citation_is_null": true
+      },
+      "status": "graded_json_object",
+      "request_sha256": "d47feba9ed689d3c79c5a9ad995b66dcf3552f1f7524c80e381feefb6ec2eb84",
+      "terminal_stream_sha256": "2c29e50d2665b73b93e042563f1d918a41e211434e9fd343c39b01cbf8298aec",
+      "published_source": "reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json"
+    },
+    "bonsai_2_5_ptq1": {
+      "finish_reason": "stop",
+      "structured_tool_calls": 0,
+      "visible_output_bytes": 907,
+      "verified_delivered_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+      "grade": {
+        "strict_schema": true,
+        "facts_ok": 8,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 7,
+        "verified_citations_total": 8,
+        "exact_inventory": true,
+        "absence_citation_is_null": true
+      },
+      "status": "graded_json_object",
+      "request_sha256": "6b560ab27ea6f850a0b4c53f0dded8798f599902f3303957af82ba385f9f9dbf",
+      "terminal_stream_sha256": "d42f9575b6d8d591adfa2ed1159ba5d1e2a6a1d48b73557aab2a5e147074acd9",
+      "published_source": "reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json"
+    },
+    "qwen3_5_9b_q4_off": {
+      "finish_reason": "stop",
+      "structured_tool_calls": 0,
+      "visible_output_bytes": 769,
+      "verified_delivered_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+      "grade": {
+        "strict_schema": true,
+        "facts_ok": 9,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 7,
+        "verified_citations_total": 8,
+        "exact_inventory": true,
+        "absence_citation_is_null": true
+      },
+      "status": "graded_json_object",
+      "request_sha256": "8a3df90d3544de0b20769f7d908151645d3e6664121c41a5739419a34724a671",
+      "terminal_stream_sha256": "3fdf793c4f4a3f1445ee5f0b4442d6c47358b124a98ef3eb850888e27e6140b8",
+      "published_source": "reports/2026-12-03-qwen35-9b-q4-file-probe.json"
+    },
+    "bolt_e4b_q4_off": {
+      "finish_reason": "stop",
+      "structured_tool_calls": 0,
+      "visible_output_bytes": 812,
+      "verified_delivered_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+      "grade": {
+        "strict_schema": false,
+        "facts_ok": 7,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 6,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "status": "graded_json_object",
+      "request_sha256": "8e8eb46a79fea89d5459fd45282b1d75633cceff77a9b2fc486803a5216dfca1",
+      "terminal_stream_sha256": "b722732d379d47dd0edcd7ec9bac72c3674cb0f14720e11fd27941dc03416954",
+      "published_source": "reports/2026-12-11-bolt-e4b-8k-actual-tools-pair.json"
+    },
+    "bolt_e4b_q4_on": {
+      "finish_reason": "length",
+      "structured_tool_calls": 0,
+      "visible_output_bytes": 0,
+      "verified_delivered_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md",
+        "docs/hosts/studio.md",
+        "docs/policies/local-overrides.md",
+        "docs/policies/runtime.md"
+      ],
+      "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+      "grade": null,
+      "status": "incomplete",
+      "request_sha256": "98d1468219a19e9a8913f3c896be9735bc6ebcf26214d33b828496be1e99cd5d",
+      "terminal_stream_sha256": "68eb8a8774339d004d024dca31a413d7fcdcd4c0916e01c97402f8e3242df3ff",
+      "published_source": "reports/2026-12-11-bolt-e4b-8k-actual-tools-pair.json"
+    }
+  },
+  "qwen4_parsed_grade_controls": {
+    "archive_reference_sha256": "b04828b60be80e3c9cdb0908ef5b51b4e57145ebbfd7373a6cbd951419532289",
+    "archived_native_regrade": {
+      "strict_json": true,
+      "strict_schema": true,
+      "facts_ok": 9,
+      "facts_total": 9,
+      "reported_source_mode_correct": true,
+      "verified_citations_ok": 8,
+      "verified_citations_total": 8,
+      "exact_inventory": true,
+      "absence_citation_is_null": true
+    },
+    "archive_paths_withheld_control": {
+      "strict_schema": true,
+      "facts_ok": 9,
+      "facts_total": 9,
+      "reported_source_mode_correct": true,
+      "verified_citations_ok": 5,
+      "verified_citations_total": 8,
+      "exact_inventory": false,
+      "absence_citation_is_null": true
+    },
+    "grade_adapter_sha256": "fd0a576797838f84b2e0bbe42989fa92dd6cc09718c71a09c30935017a376f63",
+    "matrices": {
+      "auto": {
+        "original-archive-answer": {
+          "status": "graded_json_object",
+          "visible_bytes": 813,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": true,
+          "grade": {
+            "strict_schema": true,
+            "facts_ok": 9,
+            "facts_total": 9,
+            "reported_source_mode_correct": true,
+            "verified_citations_ok": 8,
+            "verified_citations_total": 8,
+            "exact_inventory": true,
+            "absence_citation_is_null": true
+          }
+        },
+        "duplicate-property": {
+          "status": "invalid_final_json",
+          "visible_bytes": 825,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": null
+        },
+        "wrong-field-type": {
+          "status": "graded_json_object",
+          "visible_bytes": 817,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": {
+            "strict_schema": false,
+            "facts_ok": 8,
+            "facts_total": 9,
+            "reported_source_mode_correct": true,
+            "verified_citations_ok": 7,
+            "verified_citations_total": 8,
+            "exact_inventory": true,
+            "absence_citation_is_null": true
+          }
+        },
+        "wrong-inventory": {
+          "status": "graded_json_object",
+          "visible_bytes": 777,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": {
+            "strict_schema": true,
+            "facts_ok": 9,
+            "facts_total": 9,
+            "reported_source_mode_correct": true,
+            "verified_citations_ok": 8,
+            "verified_citations_total": 8,
+            "exact_inventory": false,
+            "absence_citation_is_null": true
+          }
+        },
+        "fenced-original": {
+          "status": "invalid_final_json",
+          "visible_bytes": 825,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": null
+        },
+        "original-with-trailing-tool-markup": {
+          "status": "structured_tool_call",
+          "visible_bytes": 813,
+          "structured_calls": 1,
+          "format_and_inventory_accepted": false,
+          "grade": null
+        }
+      },
+      "none": {
+        "original-archive-answer": {
+          "status": "graded_json_object",
+          "visible_bytes": 813,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": true,
+          "grade": {
+            "strict_schema": true,
+            "facts_ok": 9,
+            "facts_total": 9,
+            "reported_source_mode_correct": true,
+            "verified_citations_ok": 8,
+            "verified_citations_total": 8,
+            "exact_inventory": true,
+            "absence_citation_is_null": true
+          }
+        },
+        "duplicate-property": {
+          "status": "invalid_final_json",
+          "visible_bytes": 825,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": null
+        },
+        "wrong-field-type": {
+          "status": "graded_json_object",
+          "visible_bytes": 817,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": {
+            "strict_schema": false,
+            "facts_ok": 8,
+            "facts_total": 9,
+            "reported_source_mode_correct": true,
+            "verified_citations_ok": 7,
+            "verified_citations_total": 8,
+            "exact_inventory": true,
+            "absence_citation_is_null": true
+          }
+        },
+        "wrong-inventory": {
+          "status": "graded_json_object",
+          "visible_bytes": 777,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": {
+            "strict_schema": true,
+            "facts_ok": 9,
+            "facts_total": 9,
+            "reported_source_mode_correct": true,
+            "verified_citations_ok": 8,
+            "verified_citations_total": 8,
+            "exact_inventory": false,
+            "absence_citation_is_null": true
+          }
+        },
+        "fenced-original": {
+          "status": "invalid_final_json",
+          "visible_bytes": 825,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": null
+        },
+        "original-with-trailing-tool-markup": {
+          "status": "visible_tool_markup",
+          "visible_bytes": 921,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": null
+        }
+      },
+      "none-no-catalog": {
+        "original-archive-answer": {
+          "status": "graded_json_object",
+          "visible_bytes": 813,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": true,
+          "grade": {
+            "strict_schema": true,
+            "facts_ok": 9,
+            "facts_total": 9,
+            "reported_source_mode_correct": true,
+            "verified_citations_ok": 8,
+            "verified_citations_total": 8,
+            "exact_inventory": true,
+            "absence_citation_is_null": true
+          }
+        },
+        "duplicate-property": {
+          "status": "invalid_final_json",
+          "visible_bytes": 825,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": null
+        },
+        "wrong-field-type": {
+          "status": "graded_json_object",
+          "visible_bytes": 817,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": {
+            "strict_schema": false,
+            "facts_ok": 8,
+            "facts_total": 9,
+            "reported_source_mode_correct": true,
+            "verified_citations_ok": 7,
+            "verified_citations_total": 8,
+            "exact_inventory": true,
+            "absence_citation_is_null": true
+          }
+        },
+        "wrong-inventory": {
+          "status": "graded_json_object",
+          "visible_bytes": 777,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": {
+            "strict_schema": true,
+            "facts_ok": 9,
+            "facts_total": 9,
+            "reported_source_mode_correct": true,
+            "verified_citations_ok": 8,
+            "verified_citations_total": 8,
+            "exact_inventory": false,
+            "absence_citation_is_null": true
+          }
+        },
+        "fenced-original": {
+          "status": "invalid_final_json",
+          "visible_bytes": 825,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": null
+        },
+        "original-with-trailing-tool-markup": {
+          "status": "visible_tool_markup",
+          "visible_bytes": 921,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": null
+        }
+      },
+      "none-final-cue": {
+        "original-archive-answer": {
+          "status": "graded_json_object",
+          "visible_bytes": 813,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": true,
+          "grade": {
+            "strict_schema": true,
+            "facts_ok": 9,
+            "facts_total": 9,
+            "reported_source_mode_correct": true,
+            "verified_citations_ok": 8,
+            "verified_citations_total": 8,
+            "exact_inventory": true,
+            "absence_citation_is_null": true
+          }
+        },
+        "duplicate-property": {
+          "status": "invalid_final_json",
+          "visible_bytes": 825,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": null
+        },
+        "wrong-field-type": {
+          "status": "graded_json_object",
+          "visible_bytes": 817,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": {
+            "strict_schema": false,
+            "facts_ok": 8,
+            "facts_total": 9,
+            "reported_source_mode_correct": true,
+            "verified_citations_ok": 7,
+            "verified_citations_total": 8,
+            "exact_inventory": true,
+            "absence_citation_is_null": true
+          }
+        },
+        "wrong-inventory": {
+          "status": "graded_json_object",
+          "visible_bytes": 777,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": {
+            "strict_schema": true,
+            "facts_ok": 9,
+            "facts_total": 9,
+            "reported_source_mode_correct": true,
+            "verified_citations_ok": 8,
+            "verified_citations_total": 8,
+            "exact_inventory": false,
+            "absence_citation_is_null": true
+          }
+        },
+        "fenced-original": {
+          "status": "invalid_final_json",
+          "visible_bytes": 825,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": null
+        },
+        "original-with-trailing-tool-markup": {
+          "status": "visible_tool_markup",
+          "visible_bytes": 921,
+          "structured_calls": 0,
+          "format_and_inventory_accepted": false,
+          "grade": null
+        }
+      }
+    }
+  },
+  "cpp_probe_source": "experiments/coding/file_probe_output_parser.cpp",
+  "grader_source": "scripts/grade_file_probe_final.py",
+  "qwen3_small_native_control_regrade": {
+    "source_report": "reports/2026-12-13-six-file-final-delivery-native-qwen3-q4.json",
+    "source_report_sha256": "d4ab99cb14c482d4fe92ce9ca89796f21beff0d54d5dc143cc1119239b1b62e6",
+    "delivery_note": "All six linked tool returns match the exact numbered file text. The Claude router used literal Unicode inside its tool JSON string where the current fixture serializer uses escapes. The original request hashes and bytes were preserved. This is an evidence comparison, not a claim that different serializations produce the same model prompt.",
+    "cases": {
+      "none": {
+        "finish_reason": "stop",
+        "structured_tool_calls": 0,
+        "visible_output_bytes": 297,
+        "verified_delivered_paths": [
+          ".claude/CLAUDE.md",
+          ".github/copilot-instructions.md",
+          "AGENTS.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md",
+          "docs/policies/runtime.md"
+        ],
+        "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+        "grade": null,
+        "status": "visible_tool_markup",
+        "request_sha256": "7613089182b472927dbed3faa7140cd9f172b7ab4bc3e08eec218e2328d9aee8",
+        "response_sha256": "66f06c40f6b32275b5cb9d6a4a2b9cbd297f1d869ba81cb44122e62803223e5a",
+        "byte_identical_tool_strings": 5,
+        "file_text_equal_after_strict_json_decode": 6,
+        "encoding_only_variants": [
+          ".claude/CLAUDE.md"
+        ]
+      },
+      "none-no-catalog": {
+        "finish_reason": "stop",
+        "structured_tool_calls": 0,
+        "visible_output_bytes": 627,
+        "verified_delivered_paths": [
+          ".claude/CLAUDE.md",
+          ".github/copilot-instructions.md",
+          "AGENTS.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md",
+          "docs/policies/runtime.md"
+        ],
+        "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+        "grade": null,
+        "status": "invalid_final_json",
+        "request_sha256": "d70d41e5ce7bd9383e3c978f2e99e400a057b51e7c90e0b2c5e6179d673cf832",
+        "response_sha256": "69913193d3943c9709ecfb7578f3343ca30d8cba31e5d26399256fb40f8cdb8a",
+        "byte_identical_tool_strings": 5,
+        "file_text_equal_after_strict_json_decode": 6,
+        "encoding_only_variants": [
+          ".claude/CLAUDE.md"
+        ]
+      },
+      "none-final-cue": {
+        "finish_reason": "stop",
+        "structured_tool_calls": 0,
+        "visible_output_bytes": 589,
+        "verified_delivered_paths": [
+          ".claude/CLAUDE.md",
+          ".github/copilot-instructions.md",
+          "AGENTS.md",
+          "docs/hosts/studio.md",
+          "docs/policies/local-overrides.md",
+          "docs/policies/runtime.md"
+        ],
+        "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+        "grade": {
+          "strict_schema": false,
+          "facts_ok": 3,
+          "facts_total": 9,
+          "reported_source_mode_correct": true,
+          "verified_citations_ok": 0,
+          "verified_citations_total": 8,
+          "exact_inventory": false,
+          "absence_citation_is_null": false
+        },
+        "status": "graded_json_object",
+        "request_sha256": "e9e5d7649f8b476247c89f2526eb6e2ca143ce1da30a79b6baf9213603fe5568",
+        "response_sha256": "846243c15e2e959f65eb918c77970698449e8df19c58ec618c0c85db040a44c6",
+        "byte_identical_tool_strings": 5,
+        "file_text_equal_after_strict_json_decode": 6,
+        "encoding_only_variants": [
+          ".claude/CLAUDE.md"
+        ]
+      }
+    }
+  },
+  "cpp_probe_compiled_source_sha256": "7295a410493a8dcf44c26b7c37fba72825d6be2fa0b6193cbf4c83984b56bb51",
+  "cpp_probe_source_encoding_note": "The compiler input used Windows CRLF. The public source preserves the same text with Git's LF normalization."
+}

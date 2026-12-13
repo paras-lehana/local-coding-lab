@@ -1,5 +1,13 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**13 December ? the closing cue changes Bolt's reasoning frame.**
+After a tool reply the model sees the opening thought tag already in the
+prompt. Adding the final user cue moves the generation point to a fresh
+model turn. The authored parser control needed its own opening thought tag
+for the usual reasoning and final split. The original thinking-off archive
+regraded to **7/9 facts and 6/8 citations**. The on arm remains incomplete.
+[Matched parser and archive evidence](../../../reports/2026-12-13-six-file-final-output-parser-controls.json)
+
 **13 December ? compare thinking on and off at the six-file handoff.**
 Final-only kept the same rendered prompt in each mode. An explicit closing
 cue removed **1,861 bytes** of earlier reasoning bodies with thinking on

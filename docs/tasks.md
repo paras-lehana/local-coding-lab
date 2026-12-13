@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**13 December ? verify the final-answer grader on real archived wire.**
+Reproduced four original file grades and the Bolt thinking-on output
+limit. The pinned b13016 library parsed **240** matched authored cases
+across five profiles and three chunk sizes. A separate Bolt control
+showed that a closing cue restarts its reasoning frame. The grader
+reports visible tool markup separately from complete JSON and never
+executes a tool. The existing Qwen3-0.6B native trial also validates the
+visible-markup classification. The public offline suite passed all **516**
+tests. [Exact evidence](../reports/2026-12-13-six-file-final-output-parser-controls.json)
+
 **13 December ? check effort changes in an existing Qwen4 session.**
 Four offline renders kept all six returns. High preserved **4,672**
 shared bytes with the preceding request. Low, xhigh and off each

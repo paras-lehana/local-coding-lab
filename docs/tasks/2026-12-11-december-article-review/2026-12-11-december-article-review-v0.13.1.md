@@ -1,5 +1,12 @@
 # December article review and experiment decisions
 
+**13 December ? final-answer grading ready for the next replay.** Use the
+existing 4K Qwen4 packets and the new strict receipt grader. Count visible
+text, structured calls, malformed tool markup, schema and evidence-backed
+facts separately. None-only still lets tool syntax appear as visible text
+in authored controls. Keep the effect on real coding and final delivery
+open until native admission and matching. [Parser and archived grades](../../../reports/2026-12-13-six-file-final-output-parser-controls.json)
+
 **13 December ? prepare the exact Qwen4 native replay.** Eight packets
 cover cold and warmed versions of four controls. A pinned one-token
 primer reconstructs the preceding input for each warm arm. The first

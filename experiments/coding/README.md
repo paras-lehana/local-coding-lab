@@ -8,6 +8,29 @@ This screen selects `intervals`, `ttl_lru`, `js_pool`, and `js_merge` from the
 frozen twelve-task suite. It is a diagnostic subset, not a twelve-task score,
 complete model ranking or proof that a passing implementation is correct.
 
+## Reproduce the six-file final-output parser control
+
+Use the same llama.cpp checkout and common library build as the
+[parser report](../../reports/2026-12-13-six-file-final-output-parser-controls.json).
+Compile `file_probe_output_parser.cpp` as C++17 with that checkout's
+`common`, `include` and `ggml/include` paths and its `llama-common` import
+library. Run the binary with the matching CPU library directory on PATH.
+
+```text
+parse.exe archived-template.jinja adapted-renderer-request.json authored-completions.json
+python scripts/grade_file_probe_final.py final-wire-receipt.json
+```
+
+The adapted request carries the archived messages, tools, `tool_choice`,
+`parallel_tool_calls` and `chat_template_kwargs` including
+`enable_thinking`. The completion file maps descriptive labels to authored
+strings in the corresponding template's output format. Feed the text after
+the generation prompt, including an opening thought marker only when the
+prompt has not already emitted it. The probe compares one-byte, seven-byte
+and contiguous inputs. It loads the common library and does not load
+weights or execute tool calls. The grade command takes the displayed text
+and delivery evidence from an independently verified terminal wire receipt.
+
 ## Collect on the qualified Windows setup
 
 The owned collector currently supports the exact catalog-pinned Dhir2B and

@@ -84,6 +84,14 @@ cases, all six returned sources appeared in requests with native stream
 events. Three appeared in follow-up turns with a recorded finish reason.
 [Native archive and authored controls](../reports/2026-12-13-file-probe-followup-delivery-controls.json)
 
+For an exact final replay, pass the saved wire receipt into the
+[strict file-probe grader](../scripts/grade_file_probe_final.py). Give it
+`content` from the displayed assistant stream, the terminal `finish_reason`,
+the count of `structured_tool_calls`, and `verified_delivered_paths` from the
+earlier confirmed file returns. Raw tool markup in invalid JSON never
+satisfies final delivery. Tool finish and output limits remain unscored.
+Only the exact original reply is graded. [Archived calibration and parser controls](../reports/2026-12-13-six-file-final-output-parser-controls.json)
+
 For archived file probes, run the route reviewer on the folder containing
 `sources.json`, `request-00.json` and the matching `stream-00.jsonl` sequence:
 

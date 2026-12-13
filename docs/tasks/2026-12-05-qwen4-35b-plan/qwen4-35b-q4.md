@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December ? distinguish a fast visible response from a final.**
+In the pinned parser, final-only converted the authored read-call markup
+to visible text with zero structured calls. The exact archived valid
+answer still passed the original **9/9 facts and 8/8 citations** after
+parsing with all four settings. Use the strict grader in the pending
+native replay. [Parser and grader evidence](../../../reports/2026-12-13-six-file-final-output-parser-controls.json)
+
 **13 December ? effort changes can invalidate the warm prefix.** On the
 same six-file final-only packet, explicit `high` matched the default.
 Switching to `low`, `xhigh`, or off left just **46 leading bytes** in

@@ -39,6 +39,13 @@ inline source delivery and retain the tool-reading label.
 
 ## Review
 
+The [offline final grader](../../../scripts/grade_file_probe_final.py)
+takes a JSON receipt with `content`, `finish_reason`, `structured_tool_calls`
+and `verified_delivered_paths`. Supply the exact displayed answer and paths
+established by the tool evidence, never the model's claimed inventory.
+It distinguishes visible tool markup, a structured call, an incomplete turn
+and a JSON reply. Its fact, citation and inventory results are independent.
+
 The grader-only declarative specification is
 [`../../checks/file-probe-v1.json`](../../checks/file-probe-v1.json), outside this
 fixture's accessible map. It is **not executable** and is never sent to the model.

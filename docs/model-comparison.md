@@ -1,5 +1,18 @@
 # Current model comparison
 
+**13 December ? distinguish a real final from visible tool markup.**
+With final-only enabled, all five archived templates rendered the authored
+tool syntax as visible text without a structured call. This behavior held
+across three stream chunk sizes in the b13016 parser. Regrading the exact
+archived wire preserved Qwen4 **9/9 and 8/8**, Bonsai **8/9 and 7/8**,
+Qwen3.5-9B **9/9 and 7/8**, and Bolt off **7/9 and 6/8**. The Bolt
+thinking-on stream reached its cap and remains incomplete.
+In the previously measured Qwen3-0.6B native trial, final-only emitted
+297 visible characters of tool markup and zero structured calls. Adding
+a closing cue produced a JSON object with **3/9 facts and 0/8 grounded
+citations**. Both had all six source texts.
+[Parser controls and archive regrades](../reports/2026-12-13-six-file-final-output-parser-controls.json)
+
 **13 December ? test the six-file answer handoff without loading weights.**
 A final-only request left the rendered prompt unchanged in all five
 archived profiles. Removing the catalog shortened the prompt while
