@@ -1,5 +1,11 @@
 # LiquidAI LFM3-1.7B
 
+**13 December update.** The next matched QAD, Q4 and Q6 file-tool job
+has a renewed serial handoff. All four authored tool routes preserved
+their exact opening requests when rechecked with stricter read evidence.
+The native comparison waits for the compact Qwen output-limit lane.
+[Exact registration and test conditions](../../../reports/2026-12-13-lfm3-file-tool-after-q4-rebind.json)
+
 **13 December ? archived frozen-coding delivery.** The CPU8K Q4
 thinking-off profile began all twelve answers within a minute. Only
 three completed, and the two full isolated verdicts had zero full

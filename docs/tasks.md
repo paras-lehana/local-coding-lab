@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December ? rebind the next LFM3 package comparison.**
+The old watcher rejected the unfinished compact occupied-context job
+before creating a native process. A fresh observer waits for the verified
+two-case Qwen output-limit replay to release its slot. Four authored
+file-tool routes retained their original request hashes and six successful
+fixture reads each with the stricter read-evidence verifier. QAD, Q4 and
+Q6 native results remain open at the original admission floors.
+[Rehearsal and serial registration](../reports/2026-12-13-lfm3-file-tool-after-q4-rebind.json)
+
 **13 December ? queue a 4,096-token replay for the two clipped Q4 replies.**
 Verified the archived 188-token TypeScript and 134-token worker-pool
 renders and the original 2,048-token terminal replies. The new requests
