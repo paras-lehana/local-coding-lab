@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · stage the two archived worker-pool diagnostics after CSV.**
+Both earlier observers deferred below 4.5 GiB. A live successor binds
+the exact archived Qwen3.5-0.8B Q8 and Qwen3-8B Q4 replies. It waits
+for the CSV observer and its native owners to close. Seven control
+checks passed. Fifteen roster coding fields now cite exact results and
+open work. [Queue and checklist evidence](../reports/2026-12-13-worker-pool-serial-archive-resume.md)
+
 **13 December · reconcile original twelve-task coding coverage.**
 Verified 13 precise launch settings. Qwen4 high passed seven fully
 graded tasks, with four output limits and one source screen. Its

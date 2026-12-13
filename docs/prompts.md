@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · requeue two unchanged worker-pool answers and reconcile coding checklists.**
+Bound the exact native request and source hashes. Preserved the previous
+capacity deferrals. The serial observer retains the 4.5 GiB entry and
+3 GiB host stop floors. Fifteen model records now point to their
+verified outcome or next grading step.
+[Registration and roster hashes](../reports/2026-12-13-worker-pool-serial-archive-resume.md)
+
 **13 December · audit coherent frozen coding cohorts and recover exact JavaScript follow-ups.**
 Verified 156 captured requests against their original 12-task suite
 and effective request options. Both original Qwen4 512-token

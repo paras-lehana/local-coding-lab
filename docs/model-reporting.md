@@ -1,5 +1,13 @@
 # Evidence records for every model
 
+**13 December · pin current coding coverage for 15 roster entries.**
+The coding checklist now reflects coherent full-suite coverage, exact
+cache and interval outcomes, and the two archived worker-pool answers
+queued behind CSV grading. The native identity tally remains **58**
+and all expanded checklists remain open.
+[Model-by-model evidence changes](../reports/2026-12-13-checklist-frozen-coding-and-worker-pool-resume.json)
+· [Serial grading queue](../reports/2026-12-13-worker-pool-serial-archive-resume.md)
+
 **13 December · separate same-setting coding coverage from mixed sessions.**
 Thirteen cohorts have exact frozen request, setting and completion
 evidence. Four supply 12 full task verdicts. The Coder 14B collection

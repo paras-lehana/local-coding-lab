@@ -1,5 +1,15 @@
 # December article review and experiment decisions
 
+## 13 December · restore a serial worker-pool grading window
+
+The old Qwen3.5-0.8B and Qwen3-8B diagnostics have terminal capacity
+deferrals. The new observer follows the live CSV grading owner and
+requires verified native closure, idle Ubuntu and two 4.5 GiB RAM
+samples. Both original sources and their unchanged
+assertions are pinned. Fifteen per-model coding checklist entries
+now cite exact source, delivery and behavior evidence.
+[Serial queue and model evidence](../../../reports/2026-12-13-worker-pool-serial-archive-resume.md)
+
 ## 13 December · review full-suite delivery by setting
 
 Verified all 156 original frozen task requests in 13 coherent

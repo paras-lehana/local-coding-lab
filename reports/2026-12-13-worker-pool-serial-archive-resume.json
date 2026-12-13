@@ -1,0 +1,75 @@
+{
+  "schema": "local-coding-lab-serial-worker-pool-archive-resume-v1",
+  "date": "2026-12-13",
+  "scope": "Sequence the two unchanged archived worker-pool implementations after the verified CSV diagnostics owner.",
+  "candidate_inputs": {
+    "qwen35-08b-q8": {
+      "native_request_sha256": "a4bdc03f24a7680c071752f61ac3fb6bc4ce113cbf7d9986f2ef3afa51456801",
+      "native_response_sha256": "47789086cf5ddf60f61a4b55146df690a367c02ffad200745ecae805e3d4719a",
+      "selected_response_sha256": "8023b0f273d35573010567018ee0972f9ed4f3c192a3ddb16d5ba8c9bfe62c23",
+      "prior_grade_receipt_sha256": "d305427a0ddd51fe1f71df01c6365ebf007b806114cf9f0dc5a3e9d1c4200824",
+      "native_report_sha256": "38c05c4c706b6041291839e02944b97e58ad5c1a5c12126c86c0ffda3cdb3db4",
+      "selected_source_sha256": "4ac11a6c7cd771391bcd242c4c73bef98541c80f90f3a2a1a2060abc97dbed55",
+      "strict_raw_source_only": false,
+      "native_report": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-full12.json"
+    },
+    "qwen3-8b-q4": {
+      "native_response_sha256": "b8e73b3da30c5ee4fe89c2ede4843d386c76530dc3ddf4d15751d3cd688b05a6",
+      "native_request_sha256": "1b50db1767d281f0a85cf841107e14302bebbaa3d17fc3e3e0f6ccded224c12a",
+      "native_report_sha256": "b46395f3143b2576a5179ae010ba0b1606f4e675b35f6c2d67e810afca3f82d1",
+      "selected_source_sha256": "35ce3b5a680946b3242365b60aca3936b3cb8dc429db5426fc7a214952f73030",
+      "strict_raw_source_only": false,
+      "original_expected_checks": 11,
+      "native_report": "reports/2026-12-05-qwen3-8b-q4-gpu37-tail8.json"
+    }
+  },
+  "previous_capacity_deferrals": {
+    "qwen35-08b-q8": {
+      "result_sha256": "a4d40b4c504e176deae4c7d1e1ed474982483f57bbf666e37ec467da409c1f73",
+      "disposition": "capacity-deferred",
+      "maximum_available_ram_bytes": 4263297024
+    },
+    "qwen3-8b-q4": {
+      "result_sha256": "1604df828977b3ef342c829d62d3d19ba7b27956870a4ab167b04d847845f970",
+      "disposition": "capacity-deferred",
+      "maximum_available_ram_bytes": 3245731840
+    }
+  },
+  "controls": {
+    "real-csv-process-and-no-dispatch": true,
+    "two-sample-4p5-entry": true,
+    "two-sample-3p0-stop": true,
+    "closed-predecessor-and-exact-native-closure": true,
+    "reject-changed-closure": true,
+    "cancel-preserves-completed-first-candidate": true,
+    "reject-unregistered-worker-scope": true
+  },
+  "job": {
+    "observer_identity_verified": true,
+    "observer_pid": 76888,
+    "plan_sha256": "c41eefc43ce1a831412d1680a567b4201494301949ac18a3a7176ac73b07c4f5",
+    "waiting_receipt_sha256": "6210ff230b99d827ee8e9b59ac836e4fc28fae37daaa7a649bc651e1dc67eea6",
+    "csv_predecessor_verified_live": true,
+    "csv_predecessor_plan_sha256": "f8427e924fc423a5191b1f303f6a71b9d61596e19f7c36b4d24fc67a151721ba",
+    "csv_predecessor_waiting_sha256": "e0706994ad925d2d627f33b86c9856225f8a503bab8fd0da357435ca959f54cd",
+    "available_ram_at_verification_bytes": 2230984704,
+    "host_entry_available_ram_bytes": 4831838208,
+    "host_stop_available_ram_bytes": 3221225472,
+    "per_case_wall_seconds": 65,
+    "host_wall_seconds": 160,
+    "diagnostic_checks_per_case": 10,
+    "model_requests_started": 0,
+    "candidate_executions_started": 0,
+    "wsl_guest_started": false
+  },
+  "file_hashes": {
+    "collect_worker_pool_after_csv_in_wsl.py": "3aa61f3684fa56b5a3c9361eab8ad69eea1535567c3f4d30ffbce5501d9c7db3",
+    "grade_m27_pool_independent_checks.py": "e66b8fdcca0b83e041c2a0db7bd7765819ea1e476e3da53d9be89dec2a24bfb5",
+    "grade_m32_pool_independent_checks.py": "251dd876013f615a8117facb6420a2db4e8a28bbde248414d59fd7599671f75a",
+    "collect_csv_v2_isolated_in_wsl.py": "fef4e0c0c55a140f9fd07ab65a9c14f579791d229f6351df4d313acaa9988e89",
+    "2026-12-13-m32-worker-pool-reviewed-input.json": "0b4ec27684cbb47bf4e934a2951df0fa797d878b42e4429faeeca52f53f2bbd5",
+    "evaluate_js.cjs": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+    "run_isolated.py": "a018e24f6143348c9e7e0d8f3abd0ef52b51d85643f59dd81a7feb7a2a5f0fe2",
+    "windows_observer": "dbb86635f3c6ff8a4adfed081e9b22de40899acdffa81414d8105392c23b97d1"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "schema": "local-coding-lab-checklist-frozen-coding-reconciliation-v1",
+  "date": "2026-12-13",
+  "roster_before_sha256": "eb3e03e52a7ac8a188ca21a533f79576ccca075738827f0a69993771b940893d",
+  "roster_after_sha256": "4fb84f1f2c75d2eec91f75fc668a3764ccf1d968a70c7273ce273c0750b8d536",
+  "native_identity_changes": 0,
+  "full_checklists_closed": 0,
+  "changed_axis": "common_coding",
+  "affected_model_count": 15,
+  "new_model_requests": 0,
+  "linked_models": {
+    "M15": {
+      "trained_checkpoint_id": "zenteiq-ai/Dhir-2B",
+      "previous_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-12-gpt-oss-dhir-passive-handoff-and-ledger-recovery.json",
+        "evidence_sha256": "c4526c1af99f6d88c8dd6e19b5f48c75e41878838b5f5ecda2e7c8d2a25e4c2c"
+      },
+      "new_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+        "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
+      }
+    },
+    "M16": {
+      "trained_checkpoint_id": "zenteiq-ai/Dhir-5B-A1.7B",
+      "previous_common_coding_evidence": null,
+      "new_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-13-archived-interval-subtraction.json",
+        "evidence_sha256": "efccfcbd0d124e0684ea4e3ed66fbaea5ca47f74cc3a973656727013c46936f0"
+      }
+    },
+    "M17": {
+      "trained_checkpoint_id": "Qwen/Qwen3.5-9B",
+      "previous_common_coding_evidence": null,
+      "new_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-13-archived-ttl-cache.json",
+        "evidence_sha256": "228ceb59a64385f0359892a45f65d6102e6a8e70da11d94253cff12556b9d0f6"
+      }
+    },
+    "M19": {
+      "trained_checkpoint_id": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16",
+      "previous_common_coding_evidence": null,
+      "new_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-13-archived-ttl-cache.json",
+        "evidence_sha256": "228ceb59a64385f0359892a45f65d6102e6a8e70da11d94253cff12556b9d0f6"
+      }
+    },
+    "M27": {
+      "trained_checkpoint_id": "Qwen/Qwen3.5-0.8B",
+      "previous_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-13-worker-pool-archived-syntax-check.json",
+        "evidence_sha256": "f3da7b48188370177bd450dfc534e6ad02f61c05110258d3030831f0e677a753"
+      },
+      "new_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-13-worker-pool-serial-archive-resume.json",
+        "evidence_sha256": "4864e1288f763162d05499edf8fa088cdb6d74b35ac0420c0f80af1af1c1efe5"
+      }
+    },
+    "M28": {
+      "trained_checkpoint_id": "Qwen/Qwen3.5-2B",
+      "previous_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-04-qwen35-2b-q6-full12.json",
+        "evidence_sha256": "b4b550218778f3ed77cc931f151d0e18a7617c38ee8fbf59c6a8d7f3737b76e7"
+      },
+      "new_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+        "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
+      }
+    },
+    "M29": {
+      "trained_checkpoint_id": "Qwen/Qwen3.5-4B",
+      "previous_common_coding_evidence": null,
+      "new_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+        "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
+      }
+    },
+    "M31": {
+      "trained_checkpoint_id": "Qwen/Qwen3-4B-Instruct-2507",
+      "previous_common_coding_evidence": null,
+      "new_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+        "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
+      }
+    },
+    "M32": {
+      "trained_checkpoint_id": "Qwen/Qwen3-8B",
+      "previous_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-13-qwen3-8b-worker-pool-gap-observer.json",
+        "evidence_sha256": "af0626aacd8302fb9bfe5832516658f334bb051689691cef609c7086efd5d56b"
+      },
+      "new_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-13-worker-pool-serial-archive-resume.json",
+        "evidence_sha256": "4864e1288f763162d05499edf8fa088cdb6d74b35ac0420c0f80af1af1c1efe5"
+      }
+    },
+    "M36": {
+      "trained_checkpoint_id": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "previous_common_coding_evidence": null,
+      "new_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-13-archived-python-inventory-and-invoice.json",
+        "evidence_sha256": "0822c7042432acda41f97df9ec7eab32ab2633c7a31fbf2366f6ba2322da6705"
+      }
+    },
+    "M47": {
+      "trained_checkpoint_id": "microsoft/Phi-4-mini-instruct",
+      "previous_common_coding_evidence": null,
+      "new_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-13-archived-ttl-cache.json",
+        "evidence_sha256": "228ceb59a64385f0359892a45f65d6102e6a8e70da11d94253cff12556b9d0f6"
+      }
+    },
+    "M50": {
+      "trained_checkpoint_id": "google/gemma-3-4b-it",
+      "previous_common_coding_evidence": null,
+      "new_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-13-archived-ttl-cache.json",
+        "evidence_sha256": "228ceb59a64385f0359892a45f65d6102e6a8e70da11d94253cff12556b9d0f6"
+      }
+    },
+    "M51": {
+      "trained_checkpoint_id": "Qwen/Qwen3-1.7B",
+      "previous_common_coding_evidence": null,
+      "new_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+        "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
+      }
+    },
+    "M53": {
+      "trained_checkpoint_id": "Qwen/Qwen4-35B-A3B",
+      "previous_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-06-qwen4-35b-q4-experts4-ts_validation3072-isolated-grade.json",
+        "evidence_sha256": "6e5be7d6b5df3069034bd77a17a01af11a4260433a742f4e1b494ba256448d6e"
+      },
+      "new_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+        "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
+      }
+    },
+    "M56": {
+      "trained_checkpoint_id": "LiquidAI/LFM3-1.7B",
+      "previous_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-12-lfm3-shared-invoice-format-isolated.json",
+        "evidence_sha256": "146230ac075426ace7a48a4919acb57f7aba714f5f143d59f981e2106a0e357b"
+      },
+      "new_common_coding_evidence": {
+        "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+        "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
+      }
+    }
+  }
+}

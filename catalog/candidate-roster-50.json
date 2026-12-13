@@ -745,7 +745,7 @@
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
         "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "CPU Q4 stock and no-repack completed all 12 original replies. Both passed 0/12 whole tasks in isolation. Eleven tasks reached all frozen checks in both arms. No-repack's JavaScript pool failed at module load.",
+        "common_coding": "CPU Q4 repack and no-repack each delivered all 12 frozen answers. Repack reached 12 full verdicts, while no-repack reached 11 after the worker-pool source failed to load. Neither setting passed a complete frozen task.",
         "long_context": "partial-or-not-tried",
         "useful_precision_and_settings": "partial-or-not-tried",
         "model_specific_usp": "partial-or-not-tried",
@@ -758,8 +758,8 @@
       "evidence_reference": "reports/2026-12-03-dhir-cpu-gpu-greetings.json",
       "checklist_evidence": {
         "common_coding": {
-          "evidence_reference": "reports/2026-12-12-gpt-oss-dhir-passive-handoff-and-ledger-recovery.json",
-          "evidence_sha256": "c4526c1af99f6d88c8dd6e19b5f48c75e41878838b5f5ecda2e7c8d2a25e4c2c"
+          "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+          "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
         },
         "report_retirement_review": {
           "evidence_reference": "reports/2026-12-12-bolt-e4b-projector-transfer-and-media-outcome.json",
@@ -803,7 +803,7 @@
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
         "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
+        "common_coding": "The original 5B CPU Q4 interval reply passed 26/105 frozen checks and was unfenced. Its matched common-coding cache reply passed the four constructor checks and zero stateful traces. The expanded coding suite remains open.",
         "long_context": "partial-or-not-tried",
         "useful_precision_and_settings": "partial-or-not-tried",
         "model_specific_usp": "partial-or-not-tried",
@@ -813,7 +813,13 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-03-dhir5/2026-12-03-dhir5-v0.13.0.md",
-      "evidence_reference": "reports/2026-12-03-dhir5-q4-indic.json"
+      "evidence_reference": "reports/2026-12-03-dhir5-q4-indic.json",
+      "checklist_evidence": {
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-13-archived-interval-subtraction.json",
+          "evidence_sha256": "efccfcbd0d124e0684ea4e3ed66fbaea5ca47f74cc3a973656727013c46936f0"
+        }
+      }
     },
     {
       "roster_id": "M17",
@@ -851,7 +857,7 @@
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
         "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
+        "common_coding": "The two CPU16K Q4 capped cache replies passed 34/34 at reasoning limits of 512 and 1,024. Thinking off scored 4/34 with a smaller total output allowance. Separate full-suite and editor work remains open.",
         "long_context": "partial-or-not-tried",
         "useful_precision_and_settings": "partial-or-not-tried",
         "model_specific_usp": "partial-or-not-tried",
@@ -861,7 +867,13 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md",
-      "evidence_reference": "reports/2026-12-03-qwen35-9b-q4-greetings.json"
+      "evidence_reference": "reports/2026-12-03-qwen35-9b-q4-greetings.json",
+      "checklist_evidence": {
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-13-archived-ttl-cache.json",
+          "evidence_sha256": "228ceb59a64385f0359892a45f65d6102e6a8e70da11d94253cff12556b9d0f6"
+        }
+      }
     },
     {
       "roster_id": "M18",
@@ -972,7 +984,7 @@
         "artifact_identity": "publisher Q5_K_M verified byte for byte and inspected",
         "native_response": "one-loop CPU 2K f16 exact READY in 25.407 s; Hindi path hit cap without a final",
         "actual_file_grounding": "tool schema renders; no read call graded yet",
-        "common_coding": "see-model-report-or-not-tried",
+        "common_coding": "The original CPU Q5 response was the only unfenced 34/34 cache reply in the archive and took 211.67 seconds. The separate NaN probe kept the value after the clock advanced. Full-suite and editor coverage remain open.",
         "long_context": "partial-or-not-tried",
         "useful_precision_and_settings": "partial-or-not-tried",
         "model_specific_usp": "partial-or-not-tried",
@@ -983,7 +995,13 @@
       },
       "model_report": "docs/tasks/2026-12-07-dory-4b/dory-4b-q5.md",
       "evidence_reference": "reports/2026-12-07-dory-4b-q5-cpu-2k-loop1-per-loop-f16.json",
-      "retirement_reference": "reports/2026-12-10-dory4b-retirement-for-sarvam-m.json"
+      "retirement_reference": "reports/2026-12-10-dory4b-retirement-for-sarvam-m.json",
+      "checklist_evidence": {
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-13-archived-ttl-cache.json",
+          "evidence_sha256": "228ceb59a64385f0359892a45f65d6102e6a8e70da11d94253cff12556b9d0f6"
+        }
+      }
     },
     {
       "roster_id": "M20",
@@ -1538,7 +1556,7 @@
         "artifact_identity": "Q4_K_M, Q6_K and restored Q8_0 are installed and full-hash verified. The Q4 header matches 320 tensor names and shapes and the tokenizer records across all three.",
         "native_response": "CPU0 Q8_0 greeting and supplied context responses observed in the 16K slot.",
         "actual_file_grounding": "The native file run made zero successful reads and claimed all six. The outer Markdown fence fails the raw JSON contract.",
-        "common_coding": "Eight isolated whole-task failures and four unscored outcomes. Five selected Python bodies parse. The exact JavaScript worker-pool selection also parses; the old behavior grade remains unresolved after heap exhaustion. Matched coding is still queued.",
+        "common_coding": "Q8 CPU16K delivered nine of 12 frozen replies. Eight reached full checks and none passed an entire task. The worker-pool reply remains unscored after heap exhaustion. Its unchanged source now has a live isolated diagnostic observer behind CSV grading.",
         "long_context": "The 1,029-token native Q8 supplied-history and changed-rule controls remain measured. The matched 4,125-, 8,208- and 12,256-token fixtures are calibrated for Q4/Q6/Q8; the 36 native requests remain queued.",
         "useful_precision_and_settings": "Q6's first 6 GiB admission window deferred without requests. The verified Q8 observer is sampling; Q4 and the matched coding, file, media and longer-context lanes follow. Historical Q8 q8_0 KV and thinking-off measurements remain separate.",
         "model_specific_usp": "Native compact CPU and supplied history measured. Hindi source/identifier tests and vision remain open.",
@@ -1563,8 +1581,8 @@
           "evidence_sha256": "3a2145a504b96ab534f5fcd9c0d1c4cd3420dabf382512fecf0202ab5f159369"
         },
         "common_coding": {
-          "evidence_reference": "reports/2026-12-13-worker-pool-archived-syntax-check.json",
-          "evidence_sha256": "f3da7b48188370177bd450dfc534e6ad02f61c05110258d3030831f0e677a753"
+          "evidence_reference": "reports/2026-12-13-worker-pool-serial-archive-resume.json",
+          "evidence_sha256": "4864e1288f763162d05499edf8fa088cdb6d74b35ac0420c0f80af1af1c1efe5"
         },
         "long_context": {
           "evidence_reference": "reports/2026-12-13-qwen35-0p8b-occupied-context-calibration-and-queue.json",
@@ -1620,7 +1638,7 @@
         "artifact_identity": "recorded",
         "native_response": "Historical Q6_K hybrid 25-layer run completed the bare greeting in 0.266 s on the stream and the four 1K supplied-context variants. No new inference in this reconciliation.",
         "actual_file_grounding": "The native Q6 run read all six files. Its fenced answer carried 7/9 typed facts and 0/8 valid citations in the inner diagnostic.",
-        "common_coding": "Q6 full-12 produced ten numeric task failures and two unresolved rows. The composite remains unset.",
+        "common_coding": "Q6 GPU25 delivered 11 of 12 frozen replies and reached ten full task verdicts. The invoice hit its output cap and TTL/LRU stopped at source screening. No complete task passed at this setting.",
         "long_context": "At 12,256 supplied input tokens, facts, middle edit and omission passed while all six exact literal citations failed. Longer occupied input and physical cache growth remain open.",
         "useful_precision_and_settings": "Q6 and Q8 configurations exercised 1K and 12K supplied-context controls and selected coding pairs; broader matched precision and context remain open.",
         "model_specific_usp": "Eight Indic replies delivered. The frozen deterministic score is 1/6. The archived strict-JSON translation passed all six Codex meaning criteria; independent human review remains open.",
@@ -1643,8 +1661,8 @@
           "evidence_sha256": "73d7a0555b4c11c5e2ebd16de194979192475c249f2d789cd0223f79a019c540"
         },
         "common_coding": {
-          "evidence_reference": "reports/2026-12-04-qwen35-2b-q6-full12.json",
-          "evidence_sha256": "b4b550218778f3ed77cc931f151d0e18a7617c38ee8fbf59c6a8d7f3737b76e7"
+          "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+          "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
         },
         "long_context": {
           "evidence_reference": "reports/2026-12-04-qwen35-2b-q6-gpu25-cpukv16k-context12.json",
@@ -1706,7 +1724,7 @@
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
         "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
+        "common_coding": "The Q6 CPU4K off profile delivered ten of 12 replies with nine full verdicts. Q6 GPU33 4K off also delivered ten, reached ten full verdicts and passed the TTL/LRU task. Both hit the output limit on streaming CSV and the worker pool.",
         "long_context": "partial-or-not-tried",
         "useful_precision_and_settings": "partial-or-not-tried",
         "model_specific_usp": "partial-or-not-tried",
@@ -1716,7 +1734,13 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md",
-      "evidence_reference": "reports/2026-12-03-qwen35-4b-q6-cpu4k-greetings.json"
+      "evidence_reference": "reports/2026-12-03-qwen35-4b-q6-cpu4k-greetings.json",
+      "checklist_evidence": {
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+          "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
+        }
+      }
     },
     {
       "roster_id": "M30",
@@ -1802,7 +1826,7 @@
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
         "actual_file_grounding": "baseline-failed3of6reads-see-report",
-        "common_coding": "full12-baseline0passes",
+        "common_coding": "Q6 GPU16K delivered all 12 answers and reached all frozen verdicts, with no full task pass. Its interval implementation passed 98/105 in 4.72 seconds, including two mutation failures after equal outputs.",
         "long_context": "1K-and12K-supplied-context-tested",
         "useful_precision_and_settings": "Q6-GPU37-q8KV16K-tested; other-arms-pending",
         "model_specific_usp": "Hindi-baseline-tested",
@@ -1812,7 +1836,13 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-03-qwen3-dense/qwen3-4b-instruct2507-q6.md",
-      "evidence_reference": "reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-qualification.json"
+      "evidence_reference": "reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-qualification.json",
+      "checklist_evidence": {
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+          "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
+        }
+      }
     },
     {
       "roster_id": "M32",
@@ -1850,7 +1880,7 @@
         "artifact_identity": "Exact Q4 and Q6 weights, headers and shared template verified before retirement. Quantizer conversion-input parity remains unverified.",
         "native_response": "Exact greetings and supplied context observed in CPU and CUDA conditions. The linked short baseline is CPU 4K.",
         "actual_file_grounding": "Six native files produced 5/9 facts and 3/8 grounded citations. The later thinking-on reply made zero reads. Fresh changed-file retrieval is unproved.",
-        "common_coding": "Q4 and Q6 native-thinking TTL/LRU each passed 34 behavior checks with a raw-format miss. The unchanged archived worker-pool selection parses but has reviewed source defects and lacks a behavior grade. Its isolated grader is live at the lower-memory admission band.",
+        "common_coding": "Q4 and Q6 native-thinking TTL/LRU each passed 34 behavior checks with fenced replies. The exact Q4 worker-pool reply remains unscored. Its previous lower-memory observer closed below admission. The source now has a live isolated retry observer behind CSV grading.",
         "long_context": "The 29,666-token supplied-source replay passed seven facts, six mappings, the changed rule and omission. Cache page attribution, 128K input and actual editor file retention remain open.",
         "useful_precision_and_settings": "Measured Q4 and Q6, thinking on/off, CPU/GPU use and cache placement. Placement and cache precision change in the 29K contrast. There is no isolated Q4-to-Q6 quality attribution.",
         "model_specific_usp": "Observed native thinking and tools. Eight Indic responses delivered with 3/6 strict deterministic checks. Separate translation and code diagnostics do not produce an overall Indic score.",
@@ -1873,8 +1903,8 @@
           "evidence_sha256": "a9cb7ee4f42fed3e38507e2cd4118f4a5d63bf37804fbc4fba50f3f67d4656bd"
         },
         "common_coding": {
-          "evidence_reference": "reports/2026-12-13-qwen3-8b-worker-pool-gap-observer.json",
-          "evidence_sha256": "af0626aacd8302fb9bfe5832516658f334bb051689691cef609c7086efd5d56b"
+          "evidence_reference": "reports/2026-12-13-worker-pool-serial-archive-resume.json",
+          "evidence_sha256": "4864e1288f763162d05499edf8fa088cdb6d74b35ac0420c0f80af1af1c1efe5"
         },
         "long_context": {
           "evidence_reference": "reports/2026-12-05-qwen3-8b-q4-ws4p5-gpuq4kv-context29k-replay.json",
@@ -2144,7 +2174,7 @@
         "artifact_identity": "verified-full-local-sha",
         "native_response": "complete-exact-English-and-Hindi-literals-on-CPU",
         "actual_file_grounding": "native-six-file-case-zero-reads-and-zero-grounded-citations",
-        "common_coding": "frozen TTL/LRU 4 of 34 and FIM 6 of 11; new common coding groups in progress",
+        "common_coding": "The Q4 CPU invoice implementation passed 14/15, and the inventory fix passed 10/10. The interval answer changed inputs in 59 cases after returning the right intervals. The 12-task collection spans 6 and 8.5 GiB working-set ceilings and the FIM and TTL/LRU results retain separate settings.",
         "long_context": "1,039 actual tokens completed on 4K f16 and q8_0 with 1,038-token repeat reuse and fenced answers; higher occupancy pending",
         "useful_precision_and_settings": "matched f16 and q8_0 CPU cache tests; 6 GiB live Q4 coding and an earlier 8.5 GiB qualification; higher weight precision pending",
         "model_specific_usp": "exact Hindi path and native raw FIM format verified; nested containers failed the FIM tests",
@@ -2154,7 +2184,13 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-07-qwen25-coder14/qwen25-coder-14b-q4.md",
-      "evidence_reference": "reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-first-qualification.json"
+      "evidence_reference": "reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-first-qualification.json",
+      "checklist_evidence": {
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-13-archived-python-inventory-and-invoice.json",
+          "evidence_sha256": "0822c7042432acda41f97df9ec7eab32ab2633c7a31fbf2366f6ba2322da6705"
+        }
+      }
     },
     {
       "roster_id": "M37",
@@ -2794,7 +2830,7 @@
         "artifact_identity": "own-full-hash-header-runtime-template-verified",
         "native_response": "observed-cpu4k-greeting-and1k",
         "actual_file_grounding": "baseline-zero-reads-falseclaim-v3-serving-failure-unscored",
-        "common_coding": "ttl-diagnostic4of34-jsmerge4of8-dag1of64-wholefail-nine-untried",
+        "common_coding": "Phi-4-mini Q8 CPU4K reached the original frozen TTL/LRU suite and scored 8/34. The Q4 reply stopped at source screening, then scored 33/34 with a print-enabled diagnostic evaluator. Q6 source-screen and diagnostic outcomes remain separate.",
         "long_context": "1k-replay-cache1-1011-412-0-format-fail-omission-pass-longer-untried",
         "useful_precision_and_settings": "partial-or-not-tried",
         "model_specific_usp": "indic-six1of6strict-tool-generation-unresolved-text-only",
@@ -2804,7 +2840,13 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-04-phi4-mini/2026-12-04-phi4-mini-q6-v0.13.11.md",
-      "evidence_reference": "reports/2026-12-04-phi4-mini-instruct-q6-cpu4k-hard2g-protocol.json"
+      "evidence_reference": "reports/2026-12-04-phi4-mini-instruct-q6-cpu4k-hard2g-protocol.json",
+      "checklist_evidence": {
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-13-archived-ttl-cache.json",
+          "evidence_sha256": "228ceb59a64385f0359892a45f65d6102e6a8e70da11d94253cff12556b9d0f6"
+        }
+      }
     },
     {
       "roster_id": "M48",
@@ -2938,7 +2980,7 @@
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
         "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "see-model-report-or-not-tried",
+        "common_coding": "The QAT Q4_0 CPU and GPU35 TTL/LRU replies each passed four constructor checks and zero stateful traces. The CPU and GPU settings retain separate exact request and artifact evidence. Full common coding remains open.",
         "long_context": "partial-or-not-tried",
         "useful_precision_and_settings": "partial-or-not-tried",
         "model_specific_usp": "partial-or-not-tried",
@@ -2976,6 +3018,12 @@
         "qat_equated_to_plain_post_training_quantization": false,
         "additional_identity_for_qat_or_quantizer_claimed": false,
         "original_M50_roster_source_and_artifact_preserved": true
+      },
+      "checklist_evidence": {
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-13-archived-ttl-cache.json",
+          "evidence_sha256": "228ceb59a64385f0359892a45f65d6102e6a8e70da11d94253cff12556b9d0f6"
+        }
       }
     },
     {
@@ -3014,7 +3062,7 @@
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
         "actual_file_grounding": "baseline-failed-see-report",
-        "common_coding": "full12-baseline0passes",
+        "common_coding": "At the same 2,048-token output cap, Q6 GPU16K off returned all 12 complete answers and reached all frozen verdicts. Native uncapped returned zero visible finals. The 512-token reasoning ceiling returned ten complete answers; nine reached full grades.",
         "long_context": "1K-and12K-supplied-context-tested",
         "useful_precision_and_settings": "OFF-ON-uncapped-and-cap512-tested; other-arms-pending",
         "model_specific_usp": "Hindi-baseline-tested",
@@ -3024,7 +3072,13 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-03-qwen3-dense/qwen3-17b-q6.md",
-      "evidence_reference": "reports/2026-12-03-qwen3-17b-q6-gpu16k-qualification.json"
+      "evidence_reference": "reports/2026-12-03-qwen3-17b-q6-gpu16k-qualification.json",
+      "checklist_evidence": {
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+          "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
+        }
+      }
     },
     {
       "roster_id": "M52",
@@ -3131,7 +3185,7 @@
         "artifact_identity": "done: all three GGUFs verified and loaded",
         "native_response": "done: guarded cold and repeated READY, plus exact CPU greetings at both 4 and 6 GiB working-set ceilings",
         "actual_file_grounding": "Six exact file sources, 9/9 facts and 8/8 citations. With all six paths supplied up front, Qwen4 still read the root, both linked instructions, then the policies in order. A root-only opener is staged. Live changed-rule delivery remains open.",
-        "common_coding": "Frozen strict TypeScript passed 26/26 on this Q4 profile. More coding configurations and held-out checks remain open.",
+        "common_coding": "Four-expert Q4 default high passed all seven fully graded tasks, including strict TypeScript at 26/26. Four other requests hit the output cap and TTL/LRU stopped at screening. Separate capped grades and CPU retries retain their conditions. Both matching GPU JavaScript request checks passed offline.",
         "long_context": "The 12,267-token supplied-history cohort completed cold, repeat, edited-rule and omission controls. At 6,236 input tokens, four checkpoints at 1,024-token spacing reused 3,009 of 3,027 common-prefix tokens and preserved the edited rule and all source mappings. Larger occupied inputs and editor retention remain open.",
         "useful_precision_and_settings": "The matched Q4 archive has four complete finals with high/512 versus one without the explicit reasoning ceiling. Frozen behavior and format results differ by task. The full local IQ4_NL lookup-table digest matches the publisher's standalone table. Compiled same-table loading, the fixed-table Q4/Q5/Q6 comparison and the native effort sweep remain open.",
         "model_specific_usp": "incomplete: 12/12 screenshot fields, 6/6 deterministic Indic checks and 9/9 isolated bilingual code checks. Image omission was detected but raw JSON failed. Video is pending",
@@ -3149,8 +3203,8 @@
           "evidence_sha256": "38da8b2764893e387dd684cb7ee9244e1999c0a26194fd81a0b4302fe0925289"
         },
         "common_coding": {
-          "evidence_reference": "reports/2026-12-06-qwen4-35b-q4-experts4-ts_validation3072-isolated-grade.json",
-          "evidence_sha256": "6e5be7d6b5df3069034bd77a17a01af11a4260433a742f4e1b494ba256448d6e"
+          "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+          "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
         },
         "long_context": {
           "evidence_reference": "reports/2026-12-13-checkpoint-common-prefix-recovery-review.json",
@@ -3323,7 +3377,7 @@
         "artifact_identity": "Publisher artifact pinned and the full installed file verified",
         "native_response": "Exact READY with thinking off/on: 0.406 and 4.297 seconds wire. Hindi literal reached the output limit.",
         "actual_file_grounding": "All four archived Q4 eager/deferred tool routes delivered all six exact files and exhausted the 1,024-token final allowance with zero visible bytes. The matched Q4/Q6/QAD package comparison is queued, followed by a conditional reasoning-ceiling versus total-output test.",
-        "common_coding": "Base Q4 thinking off delivered three complete replies across 12 frozen coding tasks; the other nine hit the 3,072-token ceiling. The base Q6 invoice source shared by two formats passed 10/15 checks. The separately constrained Q6 and QAD SQLite replies each scored 0/20. More matched coding remains open.",
+        "common_coding": "Base Q4 CPU8K thinking off delivered three of 12 frozen replies at the 3,072-token cap. The original invoice scored 9/15 and TypeScript 23/26. The JavaScript alternatives have separate diagnostics. Its later base Q6 invoice 10/15 and separate QAD SQLite result retain different settings.",
         "long_context": "At 8K configured, the matched awake 89-token history recovered the label 0/2 with Q4 prefix reuse, 2/2 on a Q4 full replay, and 4/4 on Q6. Both native sleep setups also woke while rebuilding the resent history from zero cached tokens. Larger occupied prompts and live editor continuity remain open.",
         "useful_precision_and_settings": "Matched 89-token awake cache controls passed 4/4 on base Q6 and 2/4 on base Q4. The separate QAD checkpoint has its own archived results and an awake-history trial queued before the live file-tool comparison.",
         "model_specific_usp": "Native compact global and local K/V and recurrent allocation measured. Deferred reader framing verified on native renders. Live discovery pending.",
@@ -3340,8 +3394,8 @@
           "evidence_sha256": "605127cc24423f2b31e6af438f332d9748c24dc5a99d90b27d50802eee3ac3c7"
         },
         "common_coding": {
-          "evidence_reference": "reports/2026-12-12-lfm3-shared-invoice-format-isolated.json",
-          "evidence_sha256": "146230ac075426ace7a48a4919acb57f7aba714f5f143d59f981e2106a0e357b"
+          "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+          "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
         },
         "useful_precision_and_settings": {
           "evidence_reference": "reports/2026-12-13-lfm3-matched-package-real-tools-queue.json",
