@@ -1,5 +1,12 @@
 # Current model comparison
 
+**13 December · compare worker-pool behavior and missing verdicts.**
+Eleven original responses had all frozen check results. Dhir 2B Q4 CPU
+reached 9/11 in two runs with the same implementation. It missed ordered
+bounded execution and synchronous success. Only Coder 7B passed ordered
+bounded execution. Two load failures and six absent verdicts remain
+outside the numeric comparison. [Exact receipts](../reports/2026-12-13-archived-javascript-worker-pools.md)
+
 **13 December · separate deep cloning from immediate immutability.** In
 37 JavaScript merge runs, 34 left inputs unchanged during the call, while
 15 deeply copied left-only branches. Qwen4 Q4 passed 8/8 with fenced

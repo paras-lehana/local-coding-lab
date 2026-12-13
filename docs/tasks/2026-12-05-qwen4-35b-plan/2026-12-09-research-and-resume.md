@@ -1,5 +1,11 @@
 # December 9 · Qwen4, Inkling and the next engine comparison
 
+**13 December · locate the first active admission gate.** The compact
+vision plan has acknowledged the file stage's capacity deferral. Its
+6.5 GiB available RAM floor was unmet across the first 58 samples, with a
+peak of 2.09 GiB. Eleven linked observer identities and their plan hashes
+were verified. [Live admission receipt](../../../reports/2026-12-13-live-serial-admission-head.json)
+
 **13 December · recover four merge profiles and free storage.** The main
 ledger now carries the eight frozen checks for all 37 measured deployments.
 Transparent compression of published tables reclaimed **465.53 MiB** and

@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · audit the pending launch and salvage worker-pool checks.**
+The active compact vision samples show a physical RAM gap with enough
+commit. For 19 original worker-pool prompts, loaded the exact candidate
+reply and checker receipts. Entries that stopped before the full set of
+verdicts have an explicit disposition and no numeric score.
+[Launch and resource evidence](../reports/2026-12-13-live-serial-admission-head.json)
+· [Original worker-pool receipts](../reports/2026-12-13-archived-javascript-worker-pools.json)
+
 **13 December · recover space from completed matrix exports.** Used
 transparent compression on tracked generated tables and index parts.
 Every compressed file matched its earlier content hash. The operation

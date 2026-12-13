@@ -1,5 +1,16 @@
 # Task log — Local Coding Lab
 
+**13 December · verify the live admission head and publish worker-pool cases.**
+The compact vision observer advanced past the earlier file stage and is
+looking for 6.5 GiB available RAM. Its first 58 samples all passed the
+12 GiB commit floor and peaked at 2.09 GiB available RAM. Eleven linked
+observers were verified by Windows process identity and their plan files.
+The worker-pool comparison records eleven complete results, two load
+failures and six missing verdicts. No engine or isolated worker started
+for these reviews.
+[Live launch gate](../reports/2026-12-13-live-serial-admission-head.json)
+· [Worker-pool comparison](../reports/2026-12-13-archived-javascript-worker-pools.md)
+
 **13 December · free E drive space by compressing published tables.**
 NTFS compression reclaimed **465.53 MiB** across 2,040 tracked generated
 documents. Verified each file against its pre-compression SHA256 and the

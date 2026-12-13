@@ -1,5 +1,10 @@
 # Experiment coverage index
 
+**13 December · distinguish worker-pool grades from missing verdicts.**
+The companion report links 19 original replies to eleven full verdicts,
+two compile/load failures, and six absent verdicts. The 300 ms Gemma
+diagnostic has its own result. [Worker-pool outcomes](../reports/2026-12-13-archived-javascript-worker-pools.md)
+
 **13 December · add the eight JavaScript merge checks to the main table.**
 Ten new columns include each frozen check, the total and whether the
 reply was unfenced. They have measured values for 37 deployments and
