@@ -1,5 +1,6 @@
 """Verify the file-bound activation and fixed context reserve."""
 
+from copy import deepcopy
 import json
 import unittest
 
@@ -57,6 +58,32 @@ class FinalBudgetTests(unittest.TestCase):
         messages = self.payload["messages"]
         messages.extend(messages[-2:])
         self.assertIs(self.budget("reasoning-256"), self.payload)
+
+    def test_unchanged_for_duplicate_path_key(self):
+        function = self.payload["messages"][-2]["tool_calls"][0]["function"]
+        function["arguments"] = '{"path":"different.md","path":"docs/rule.md"}'
+        self.assertIs(self.budget("output-2048"), self.payload)
+
+    def test_unchanged_for_blank_or_nontext_call_ids(self):
+        for identifier in ("", "  ", None, 7):
+            with self.subTest(identifier=identifier):
+                payload = deepcopy(self.payload)
+                payload["messages"][-2]["tool_calls"][0]["id"] = identifier
+                payload["messages"][-1]["tool_call_id"] = identifier
+                self.assertIs(budget_after_reads(
+                    payload, self.sources, "output-2048", 2440, 8192,
+                ), payload)
+
+    def test_orphan_response_requires_fresh_call_id(self):
+        messages = self.payload["messages"]
+        messages.insert(1, messages[-1].copy())
+        self.assertIs(self.budget("output-2048"), self.payload)
+
+        retry = deepcopy(messages[-2:])
+        retry[0]["tool_calls"][0]["id"] = "fresh-id"
+        retry[1]["tool_call_id"] = "fresh-id"
+        messages.extend(retry)
+        self.assertEqual(self.budget("output-2048")["max_tokens"], 2048)
 
     def test_rejects_output_ceiling_beyond_the_fixed_slot(self):
         with self.assertRaisesRegex(ValueError, "exceeds native slot"):

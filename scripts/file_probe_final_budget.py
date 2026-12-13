@@ -1,8 +1,7 @@
 """Apply a final-answer budget only after exact synthetic file delivery."""
 
-import json
-
 from benchmark import read_fixture
+from scripts.file_probe_read_evidence import read_response_pairs
 from scripts.run_coding_candidate import require_reserve
 
 
@@ -14,39 +13,11 @@ BUDGET_CHANGES = {
 
 def exact_read_paths(messages: list[dict], sources: dict[str, str]) -> set[str]:
     """Find exact returns linked to unambiguous assistant read calls."""
-    pending = {}
-    delivered = {}
-    seen = set()
-    ambiguous = set()
-    for message in messages:
-        if message["role"] == "assistant":
-            pending.clear()
-            for call in message.get("tool_calls") or []:
-                identifier = call["id"]
-                if identifier in seen:
-                    ambiguous.add(identifier)
-                seen.add(identifier)
-                function = call["function"]
-                if function["name"] != "read_file":
-                    continue
-                try:
-                    arguments = json.loads(function["arguments"])
-                except (ValueError, TypeError):
-                    continue
-                if (isinstance(arguments, dict) and set(arguments) == {"path"}
-                        and isinstance(arguments["path"], str)
-                        and arguments["path"] in sources):
-                    pending[identifier] = arguments["path"]
-        elif message["role"] == "tool":
-            identifier = message["tool_call_id"]
-            if identifier in delivered:
-                ambiguous.add(identifier)
-            path = pending.pop(identifier, None)
-            if path is not None and message["content"] == read_fixture(path, sources):
-                delivered[identifier] = path
-        else:
-            pending.clear()
-    return {path for key, path in delivered.items() if key not in ambiguous}
+    pairs = read_response_pairs(messages, sources)
+    return {
+        path for (_, _, path), _, content in pairs
+        if content == read_fixture(path, sources)
+    }
 
 
 def budget_after_reads(

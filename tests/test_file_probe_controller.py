@@ -163,6 +163,36 @@ class FileProbeControllerTests(unittest.TestCase):
             self.assertFalse(result["tool_reads_observed"])
             self.assertEqual(result["successful_read_paths"], [])
 
+    def test_local_read_and_unbound_delivery_stay_separate(self) -> None:
+        """A successful local read does not settle an ambiguous wire reply."""
+        sources = {"AGENTS.md": "root"}
+        content = controller.benchmark.read_fixture("AGENTS.md", sources)
+        call = {"id": "root", "function": {
+            "name": "read_file", "arguments": '{"path":"AGENTS.md"}',
+        }}
+        entry = {"call": call, "response": json.loads(content)}
+        assistant = {"role": "assistant", "tool_calls": [call]}
+        tool = {"role": "tool", "tool_call_id": call["id"], "content": content}
+        cases = (
+            ("late", [assistant, {"role": "user", "content": "Next."}, tool],
+             [entry]),
+            ("duplicate receipt", [assistant, tool], [entry, entry]),
+        )
+        for label, messages, entries in cases:
+            with self.subTest(label=label), tempfile.TemporaryDirectory() as tmp:
+                run = Path(tmp)
+                controller.owner.save_json(run / "sources.json", sources)
+                controller.owner.save_json(run / "tools.json", entries)
+                controller.owner.save_json(run / "request-00.json", {
+                    "messages": messages,
+                })
+                (run / "stream-00.jsonl").write_text(json.dumps({"event": {
+                    "choices": [{"finish_reason": "stop"}],
+                }}) + "\n", encoding="utf-8")
+                result = controller.read_observations(run)
+                self.assertEqual(result["successful_read_paths"], ["AGENTS.md"])
+                self.assertEqual(result["followup_delivery"]["terminal_followup_paths"], [])
+
     def test_deadline_is_one_whole_worker_budget_and_is_unscored(self):
         """All tool turns share the same parent cap; no next retry occurs."""
         with tempfile.TemporaryDirectory() as directory, \

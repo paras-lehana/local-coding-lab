@@ -23,6 +23,10 @@ sys.path.insert(0, str(ROOT))
 import benchmark  # noqa: E402
 import lab  # noqa: E402
 import trial  # noqa: E402
+from scripts.file_probe_read_evidence import (  # noqa: E402
+    parse_read_arguments, read_response_pairs, valid_call_id,
+)
+from scripts.grade_indic_v1 import strict_json  # noqa: E402
 from scripts import run_indic_candidate as owner  # noqa: E402
 
 FIXTURE = ROOT / "benchmarks/fixtures/file-probe-v1"
@@ -112,6 +116,7 @@ def followup_delivery(run: Path, expected: dict) -> dict:
     """Count exact tool returns in requests with a recorded server response."""
     observed, terminal = set(), set()
     requests = sorted(run.glob("request-*.json")) if expected else []
+    allowed = {response["path"] for _, response in expected.values()}
     for request in requests:
         number = request.stem.removeprefix("request-")
         stream = run / f"stream-{number}.jsonl"
@@ -132,23 +137,16 @@ def followup_delivery(run: Path, expected: dict) -> dict:
         if not responded:
             continue
         messages = lab.read_json(request)["messages"]
-        issued = set()
-        for message in messages:
-            if message["role"] == "assistant":
-                for call in message.get("tool_calls") or []:
-                    identifier = call.get("id")
-                    if identifier in expected and call == expected[identifier][0]:
-                        issued.add(identifier)
-            elif message["role"] == "tool":
-                identifier = message.get("tool_call_id")
-                if identifier not in issued:
-                    continue
-                try:
-                    body = json.loads(message.get("content"))
-                except (ValueError, TypeError):
-                    continue
-                if body != expected[identifier][1]:
-                    continue
+        for signature, call, content in read_response_pairs(messages, allowed):
+            identifier = signature[0]
+            recorded = expected.get(identifier)
+            if recorded is None or call != recorded[0]:
+                continue
+            try:
+                body = strict_json(content)
+            except ValueError:
+                continue
+            if body == recorded[1]:
                 observed.add(identifier)
                 if finished:
                     terminal.add(identifier)
@@ -169,33 +167,32 @@ def read_observations(run: Path) -> dict:
         raise ValueError("Tool receipt is not a list")
     successful = []
     expected = {}
-    ambiguous = set()
+    seen, ambiguous = set(), set()
     for entry in entries:
-        response = entry.get("response") if isinstance(entry, dict) else None
+        if not isinstance(entry, dict) or not isinstance(entry.get("call"), dict):
+            continue
+        call = entry["call"]
+        identifier = call.get("id")
+        has_id = valid_call_id(identifier)
+        if has_id:
+            if identifier in seen:
+                ambiguous.add(identifier)
+            seen.add(identifier)
+        response = entry.get("response")
         if not isinstance(response, dict):
             continue
         name = response.get("path")
         if not isinstance(name, str) or name not in sources:
             continue
-        call = entry.get("call", {}).get("function", {})
-        try:
-            arguments = json.loads(call.get("arguments", ""))
-        except (ValueError, TypeError):
+        parsed = parse_read_arguments(call.get("function"), sources)
+        if parsed is None or parsed[1] != name:
             continue
-        if (call.get("name") == "read_file"
-                and isinstance(arguments, dict)
-                and arguments.get("path") == name
-                and response == json.loads(benchmark.read_fixture(name,
-                                                                 sources))):
+        if response == json.loads(benchmark.read_fixture(name, sources)):
             successful.append(name)
-            new_call = entry["call"]
-            identifier = new_call.get("id")
-            if isinstance(identifier, str) and identifier:
-                pair = (new_call, response)
-                if expected.setdefault(identifier, pair) != pair:
-                    ambiguous.add(identifier)
+            if has_id:
+                expected[identifier] = call, response
     for identifier in ambiguous:
-        del expected[identifier]
+        expected.pop(identifier, None)
     return {
         "tool_reads_observed": bool(successful),
         "successful_read_paths": sorted(set(successful)),
