@@ -1,5 +1,11 @@
 # December article review and experiment decisions
 
+**14 December · extend the coding comparison to multiple calls.**
+Qwen4 Q4 and Qwen2.5-Coder 14B Q4 both pass **18/18** carried-stock and
+**18/18** independently reset inventory stages. This checks exact
+balances, validation precedence and request preservation after rejection.
+[All sixteen deployments and guest receipts](../../../reports/2026-12-14-inventory-transaction-holdout-wasi.md)
+
 ## Latest status and resume order
 
 **14 December · verify the LFM3 SQLite revision pattern.**

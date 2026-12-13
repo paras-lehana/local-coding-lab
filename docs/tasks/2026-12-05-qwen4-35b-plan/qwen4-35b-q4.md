@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · add the carried-stock inventory check.**
+The original high-effort implementation passed **18/18** stages in each
+mode and left stock unchanged for **8/8** rejected calls in each mode.
+The 10/10 original grade and the next saved-edit test remain separate.
+[Inventories and controls](../../../reports/2026-12-14-inventory-transaction-holdout-wasi.md)
+
 **14 December ? TypeScript pagination holdout.** Q4 high passed
 **14/14** mixed-field runtime cases and exposed both requested
 exports. It is the only archived deployment to combine those

@@ -1,5 +1,11 @@
 # 2 December 2026 expanded model campaign
 
+**14 December ? complete the archived inventory transaction holdout.**
+16 deployments have exact carried-state and reset-state scores.
+Count the test in the behavioral coverage column. Keep three-seed
+inference and live editor coverage open.
+[Steps and evidence](../../../reports/2026-12-14-inventory-transaction-holdout-wasi.md)
+
 **14 December ? complete the archived pagination holdout.** The
 new comparison tests both field-level errors and actual TypeScript
 module exports. It covers 23 configurations, including the recovered

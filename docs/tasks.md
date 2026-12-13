@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · grade sequential inventory reservations.**
+Replayed 16 exact candidates across eighteen stages in each mode.
+2 passed every check in both modes. All native editor and
+checkpoint follow-ups keep their separate admission requirements.
+[Carried-stock and reset results](../reports/2026-12-14-inventory-transaction-holdout-wasi.md)
+
 **14 December ? replay TypeScript pagination and recover the LFM3 grade.**
 Qwen4 passed the 14 mixed-field cases, strict compilation and both
 exports. Qwen3 4B tied at runtime and failed the compiler and export

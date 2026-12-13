@@ -30,7 +30,7 @@
 | Large-coordinate interval subtraction | **Qwen4 Q4 high and Qwen3 4B Instruct Q6**, both 20/20 across the same coordinate transforms. | Both raw replies were fenced. Their original frozen results were 105/105 and 98/105. [Results](../../../reports/2026-12-14-interval-coordinate-scale-wasi.md) |
 | TypeScript pagination | **Qwen4 Q4 high**, 14/14 runtime, strict compilation and both requested exports. | The original reply was fenced. Qwen3 4B also passed runtime and failed compilation and exports. [Results](../../../reports/2026-12-14-pagination-mixed-field-holdout-wasi.md) |
 | Strict SQLite | **GPT-OSS 20B MXFP4 medium** led raw interval delivery at 20/20 frozen and 5/5 held-out. **Qwen4 Q4 high** passed both held-out SQL tasks, 5/5 each. | Qwen4 returned fenced queries. GPT-OSS low passed 3/5 intervals and has no paired reporting result. [Source and behavior](../../../reports/2026-12-14-sqlite-schema-and-data-holdout-wasi.md) |
-| Deep Python dependency graphs | **Qwen4 Q4, four experts and high effort**, 4/4 supplemental cases and 64/64 original checks. **Qwen3 4B Instruct 2507 Q6**, 3/4 supplemental and 63/64 original. | The 4B reply raises a false cycle on duplicate prerequisites. The supplement grades the archived replies without new generation. [Complete table](../../../reports/2026-12-14-dependency-scale-archive.md) |
+| Deep Python dependency graphs | **Qwen4 Q4, four expert layers on GPU and high effort**, 4/4 supplemental cases and 64/64 original checks. **Qwen3 4B Instruct 2507 Q6**, 3/4 supplemental and 63/64 original. | The 4B reply raises a false cycle on duplicate prerequisites. The supplement grades the archived replies without new generation. [Complete table](../../../reports/2026-12-14-dependency-scale-archive.md) |
 | Fast linked-file scan | **Bolt E4B Q4**, thinking off. 7/9 facts and 6/8 citations in 98.66 s. | The inventory and absent-file cases failed. |
 | Larger two-turn file history | **Qwen3.6-35B Q4 with 2 GiB expert cache**, passed at 52,030 peak input tokens in 365.38 s. **Gemma 4 26B QAT** passed the same fixture at 52,231 tokens in 631.56 s. | Separate workload from the supplied 29,666-token Qwen3-8B edit and the 12,267-token Qwen4 cache replay. |
 | Legacy public workflows | **Gemma 4 26B A4B QAT**, 57/60. | It missed a linked rule. |
@@ -43,9 +43,15 @@ and engine comparison are still open.
 [Ranked handoff and exact results](../2026-12-05-qwen4-35b-plan/2026-12-11-article-decisions-and-handoff.md#current-leaders-by-task)
 · [Verified long-history archive](../../../reports/2026-12-13-archived-long-history-verification.md)
 
+**14 December · extend the coding comparison to multiple calls.**
+Qwen4 Q4 and Qwen2.5-Coder 14B Q4 both pass **18/18** carried-stock and
+**18/18** independently reset inventory stages. This checks exact
+balances, validation precedence and request preservation after rejection.
+[All sixteen deployments and guest receipts](../../../reports/2026-12-14-inventory-transaction-holdout-wasi.md)
+
 ## Current state and next run
 
-There are **58/58 native-response checkpoints**, **2,277 sealed attempts**
+There are **58/58 native-response checkpoints**, **2,293 sealed attempts**
 and **1,891 configurations**. All 58 expanded checklists retain open cases.
 The primary compact Qwen context observer recorded **474 samples**, a
 **4.91 GiB** peak against **6 GiB** required, and zero launches. The

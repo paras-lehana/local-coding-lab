@@ -1,5 +1,11 @@
 # Article ledger: claims, evidence and experiments
 
+**14 December ? stress-test the Python coding claims.**
+Qwen4 Q4 and Coder 14B Q4 both pass the archived inventory follow-up
+with retained stock. Several models lost later valid reservations after
+a failed call. Short single-call scores leave that defect hidden.
+[Both replay modes and model results](reports/2026-12-14-inventory-transaction-holdout-wasi.md)
+
 **13 December · screen an alternate Qwen4 precision family.** Three
 AgentionAI Q4/Q5/Q6 headers share a template and omit the lookup table.
 The released Q8 table is 20.27 GiB. The smaller IQ4 table is a separate

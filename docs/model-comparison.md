@@ -1,5 +1,10 @@
 # Current model comparison
 
+**14 December · Python inventory transactions.**
+2 of 16 graded deployments passed all eighteen stages in
+both modes. The check counts rejection behavior, exact balances and
+unchanged requests separately. [Carried-stock and reset results](../reports/2026-12-14-inventory-transaction-holdout-wasi.md)
+
 **14 December · grade LFM3's SQLite draft sequence.**
 Base Q4 and base Q6 returned no passing fixtures in their closed
 drafts. QAD's twelfth draft passed 8/20 by grouping each resource

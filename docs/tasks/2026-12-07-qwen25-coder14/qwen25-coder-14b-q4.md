@@ -1,5 +1,11 @@
 # Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
 
+**14 December ? verify inventory rollback and retries.**
+The exact CPU Q4 answer passed **18/18** stages with either carried
+or reset stock. It preserved stock on **8/8** rejections in each
+mode, including invalid-quantity precedence and very large integers.
+[Complete transaction comparison](../../../reports/2026-12-14-inventory-transaction-holdout-wasi.md)
+
 **14 December ? held-out invoice check.** The archived CPU Q4
 reply passed 5/5 jointly for exact cents, input immutability and one
 call to the imported money helper. The original fenced reply still

@@ -1,5 +1,10 @@
 # Prompt log — Local Coding Lab
 
+**14 December · verify stock after failed reservations.**
+The campaign's held-out extension checks sixteen exact archived Python
+functions across stateful and independently reset runs. It preserves the
+original benchmark evidence and queue. [Carried-stock and reset results](../reports/2026-12-14-inventory-transaction-holdout-wasi.md)
+
 **14 December ? check pagination with mixed valid and invalid fields.**
 Tested 21 unchanged TypeScript implementations under the pinned
 compiler and bounded QuickJS runtime. Preserved the earlier strict

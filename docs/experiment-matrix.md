@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**14 December · add carried-state Python inventory checks.**
+The matrix has **2,293 sealed attempts across 1,891
+configurations**. Eight metrics distinguish state carried over
+rejections from the same calls with independently reset stock.
+[Current tables](../reports/2026-12-14-experiment-tables-inventory-transaction-holdout-v1/index.md)
+· [Page manifest](../reports/2026-12-14-experiment-tables-inventory-transaction-holdout-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-inventory-transaction-holdout-matrix-adoption.json)
+
 **14 December ? add pagination field isolation and module exports.**
 The matrix has **2,277 sealed attempts across 1,891 configurations**.
 Twenty-three archived deployments gained scoped results. The LFM3 Q4

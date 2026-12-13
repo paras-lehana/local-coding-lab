@@ -1,5 +1,10 @@
 # Evidence records for every model
 
+**14 December · add sequential inventory checks.**
+Qwen4 Q4 and Qwen2.5-Coder 14B Q4 now have pinned carried and reset stock
+outcomes. Shared coverage preserves the original scores and records
+separate rejection and input-preservation checks. [Carried-stock and reset results](../reports/2026-12-14-inventory-transaction-holdout-wasi.md)
+
 **14 December · resolve LFM3's closed-draft coding evidence.**
 The checklist records the QAD draft's 8/20 peak and return to zero,
 with separate outcomes for Q4 and Q6. The natural-stream deadlines
