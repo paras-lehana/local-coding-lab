@@ -1,5 +1,10 @@
 # Prompt log — Local Coding Lab
 
+**13 December · stage a single official Qwen4 recurrence arm.**
+Kept the full release archive, rebuilt the smaller T3 container from its
+unaltered tensor payloads and staged the matching CPU executable.
+[Artifact and safe-space evidence](../reports/2026-12-13-qwen4-official-t3-single-arm-staged.json)
+
 **13 December · advance the Qwen4 recurrence comparison while RAM is tight.**
 Verified the exact Windows release, reproduced both publisher conversions,
 and measured the shared first-pass tensor differences before choosing the

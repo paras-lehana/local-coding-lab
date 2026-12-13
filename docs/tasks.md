@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · stage the official Qwen4 three-pass arm in plain files.**
+The CPU binary and source-only T3 GGUF fit after the earlier compressed
+attempts reached the space guard. Verified all 27 tensor payloads and both
+file hashes. The full ZIP remains intact. The stage finished with **4.49 MiB**
+above the existing volume reserve and sent zero model requests.
+[Exact disk and archive receipts](../reports/2026-12-13-qwen4-official-t3-single-arm-staged.json)
+
 **13 December · verify the complete Windows Qwen4 recurrence release.**
 The CPU executable passed its version and help checks. All 52 learned
 adapter tensors matched conversion of the pinned publisher exports. The

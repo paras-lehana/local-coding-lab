@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-13",
+  "scope": "Physically stage the official Windows CPU binary and official T3 values while preserving the full verified release ZIP",
+  "preceding_report": {
+    "file": "2026-12-13-qwen4-windows-loop-release-closure.json",
+    "sha256": "4a9c9378399f5b60718acf8593e88dabc4b2a33efbb3c4dd7bb2622ad6873e74"
+  },
+  "attempts_with_ntfs_directory_compression": [
+    {
+      "date": "2026-12-13",
+      "scope": "Official Qwen4 three-pass arm, one matching release binary and source-only GGUF subset",
+      "release_archive_sha256": "c544da42ca62b912057be1311501fdace512a87bba099fb85c6fc9b97ae24cf6",
+      "release_full_gguf_sha256": "a9388bb7be806a0546b0605c7af93645a4a04b32b22c8593b1c96d9e37136dd0",
+      "reserve_bytes": 13421772800,
+      "scratch_margin_bytes": 8388608,
+      "minimum_free_bytes": 13430136832,
+      "initial_free_bytes": 13488300032,
+      "model_requests": 0,
+      "disposition": "disk-deferred-cleaned",
+      "detail": "The pending write would exceed the disk budget",
+      "final_free_bytes": 13488300032,
+      "runtime_started": false,
+      "archive_retained": true
+    },
+    {
+      "date": "2026-12-13",
+      "scope": "Official Qwen4 three-pass arm, one matching release binary and source-only GGUF subset",
+      "release_archive_sha256": "c544da42ca62b912057be1311501fdace512a87bba099fb85c6fc9b97ae24cf6",
+      "release_full_gguf_sha256": "a9388bb7be806a0546b0605c7af93645a4a04b32b22c8593b1c96d9e37136dd0",
+      "reserve_bytes": 13421772800,
+      "scratch_margin_bytes": 0,
+      "minimum_free_bytes": 13423640576,
+      "initial_free_bytes": 13488295936,
+      "model_requests": 0,
+      "disposition": "disk-deferred-cleaned",
+      "detail": "The pending write would exceed the disk budget",
+      "final_free_bytes": 13488295936,
+      "runtime_started": false,
+      "archive_retained": true
+    },
+    {
+      "date": "2026-12-13",
+      "scope": "Official Qwen4 three-pass arm, verified source-only GGUF subset, engine stays in archive",
+      "release_archive_sha256": "c544da42ca62b912057be1311501fdace512a87bba099fb85c6fc9b97ae24cf6",
+      "release_full_gguf_sha256": "a9388bb7be806a0546b0605c7af93645a4a04b32b22c8593b1c96d9e37136dd0",
+      "reserve_bytes": 13421772800,
+      "scratch_margin_bytes": 0,
+      "minimum_free_bytes": 13423628288,
+      "initial_free_bytes": 13488283648,
+      "model_requests": 0,
+      "disposition": "disk-deferred-cleaned",
+      "detail": "The pending write would exceed the disk budget",
+      "final_free_bytes": 13488283648,
+      "runtime_started": false,
+      "archive_retained": true
+    }
+  ],
+  "plain_staged_adapter": {
+    "date": "2026-12-13",
+    "scope": "Official Qwen4 three-pass arm, verified source-only GGUF subset, engine stays in archive",
+    "release_archive_sha256": "c544da42ca62b912057be1311501fdace512a87bba099fb85c6fc9b97ae24cf6",
+    "release_full_gguf_sha256": "a9388bb7be806a0546b0605c7af93645a4a04b32b22c8593b1c96d9e37136dd0",
+    "reserve_bytes": 13421772800,
+    "scratch_margin_bytes": 0,
+    "minimum_free_bytes": 13434531840,
+    "initial_free_bytes": 13488271360,
+    "model_requests": 0,
+    "disposition": "staged-official-three-pass-adapter-only",
+    "status": "artifacts-only",
+    "verified_files": {
+      "qwen4-official-t3-subset.gguf": {
+        "bytes": 46991552,
+        "sha256": "60ebc516b64dc6845f2a6b21e2dbb5e2488c2988e460e8fbca44ca322654b5ab",
+        "allocated_bytes": 46991552
+      }
+    },
+    "verified_tensor_payloads": 27,
+    "official_learned_payloads_unchanged": 26,
+    "source_other_pass_omitted_tensor_count": 26,
+    "final_free_bytes": 13441277952,
+    "runtime_started": false,
+    "archive_retained": true
+  },
+  "plain_staged_binary": {
+    "initial_free_bytes": 13441273856,
+    "minimum_free_bytes": 13426483200,
+    "reserve_bytes": 13421772800,
+    "started": false,
+    "binary": {
+      "bytes": 14788096,
+      "sha256": "65cda858b579350aad4b2ec0864e588ab134dc34d857369e231ab1ab80b9f2d4"
+    },
+    "status": "staged",
+    "ending_free_bytes": 13426483200
+  },
+  "method": {
+    "source": "Original Windows release ZIP, verified by SHA-256",
+    "selection": "All loop3 tensors plus the original loop.info tensor. Omit the 26 loop2 tensors. Rebuild GGUF offsets and tensor count; retain the original metadata and payloads.",
+    "storage": "Sequential plain files with flushed bounded writes, filesystem free-space samples, output SHA-256 and clean removal on capacity deferral",
+    "scope_identity": "This is a subset container preserving the exact official T3 payload. The full dual-pass release remains locally staged as its ZIP. The base Qwen4 GGUF and lookup files were unchanged."
+  },
+  "native_admission": {
+    "model_requests": 0,
+    "engine_started": false,
+    "pending": [
+      "Sufficient startup memory and durable output headroom",
+      "One-pass source-grounded qualification",
+      "Official T3 checks and independent T2 and same-coefficient comparisons"
+    ],
+    "benchmark_scope": "Do not attach the T3-only file to an official T2 run. Use its pinned T2 bundle or the separately identified derived T2 control."
+  }
+}

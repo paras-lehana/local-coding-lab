@@ -891,6 +891,16 @@ resident qualification and first real answer remain pending.
 [Exact archive, conversion and command probe](../../../reports/2026-12-13-qwen4-windows-loop-release-closure.json) ·
 [Official Windows release](https://github.com/internet-projects/looped-qwen4/releases/tag/llama-4066b9d-loop5)
 
+**13 December · a single official three-pass arm is staged.** The budgeted
+NTFS-compressed subset trials reached the reserve guard and cleaned their
+temporary outputs. Plain staging passed. The T3 GGUF contains **26 original
+learned tensors and the original info tensor**. Its new directory excludes
+the official T2 tensors and retains the exact T3 values. The CPU executable
+matches the archive byte for byte. The ZIP remains available for the later
+official T2 and derived control. At staging closure E: had **4.49 MiB**
+above the existing reserve. Recheck RAM, disk and startup behavior before
+the first model load. [Exact staging and allocation checks](../../../reports/2026-12-13-qwen4-official-t3-single-arm-staged.json)
+
 ## Ranking and current position
 
 | Rank or metric | Lead in the recorded workload | Limit |

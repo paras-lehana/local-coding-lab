@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · stage a single official Windows recurrence arm.** The
+released CPU executable and a **46,991,552-byte** T3 GGUF subset passed
+exact SHA-256 and tensor checks. The subset retains the 26 original
+learned tensors and original configuration tensor. The full ZIP and
+base Q4 assets remain intact. The binary still needs guarded startup
+and real inference admission. [One-arm staging evidence](../../../reports/2026-12-13-qwen4-official-t3-single-arm-staged.json)
+
 **13 December · validate the Windows recurrence artifacts.** The
 complete Windows CPU ZIP matched its published SHA-256. The bundled
 executable ran its version and help commands. All 52 learned GGUF tensors
