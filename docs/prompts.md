@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? carry field-level correctness into the canonical matrix.**
+Matched 12 archived file cases to their original configuration and
+graded field evidence. Added separate columns for exact typed facts
+and grounded citations while retaining the earlier aggregate grades.
+[Immutable evidence receipt](../reports/2026-12-13-file-fields-canonical-adoption.json)
+
 **13 December ? preserve disk capacity for the next owned benchmark.**
 Checked whether live model processes or inactive build artifacts could
 restore headroom. Recovered disk space through a reversible, hash-verified

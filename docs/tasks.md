@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December ? attach exact fact and citation results to 12 matrix rows.**
+Added 18 field columns and verified all 1,738 previous attempt seals and
+**441,728** previous explicit metric cells. The matrix records seven
+parsed JSON replies and five ungradeable outputs. The 1,799 other
+configurations show `not-tried` for the new fields.
+[Exact adoption and page counts](../reports/2026-12-13-file-fields-canonical-adoption.json)
+
 **13 December ? recover disk margin without retiring weights.** Compressed
 38 inactive linker or compiler outputs in place and independently checked
 their hashes again. E: gained **131.87 MiB** and now has roughly **175 MiB**

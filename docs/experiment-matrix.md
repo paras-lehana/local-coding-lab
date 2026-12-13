@@ -1,5 +1,17 @@
 # Experiment coverage index
 
+**13 December ? show exact answers and citations by field.**
+Eighteen columns record typed facts, grounded citations and the required
+null citation for the missing key. Seven archived configurations have
+field results. Five have no gradeable JSON final, and the remaining
+**1,799** are marked `not-tried` for these fields. The ledger contains
+**1,750 evidence snapshots across 1,811 configurations** and keeps all
+**1,738** earlier seals.
+[Markdown and CSV pages](../reports/2026-12-13-experiment-tables-file-fields-v1/index.md)
+? [Manifest](../reports/2026-12-13-experiment-tables-file-fields-v1/manifest.json)
+? [Field review](../reports/2026-12-13-six-file-archived-fact-and-citation-errors.md)
+? [Adoption receipt](../reports/2026-12-13-file-fields-canonical-adoption.json)
+
 **13 December · show file retrieval and terminal-answer timing.** Four
 columns record the first backend event with all sources, remaining workflow
 time, first visible text in the terminal answer, and further reads after

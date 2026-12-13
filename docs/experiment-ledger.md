@@ -1,5 +1,13 @@
 # Experiment coverage ledger
 
+**13 December ? field-level evidence in the current matrix.** All nine
+facts have typed match columns. Each supporting citation has a separate
+column for grounded credit. This preserves cases such as Qwen3.5-9B's
+correct deletion decision with the wrong citation and Bonsai's wrong
+path value despite citing the right document. Each row remains on its
+original runtime and route configuration.
+[Current field matrix](../reports/2026-12-13-experiment-tables-file-fields-v1/index.md)
+
 **13 December · distinguish screenshot delivery from model accuracy.** The
 comparison tables record the frozen PNG's presence on the wire, successful
 image token and batch counts, and exact omission output. The 1,806

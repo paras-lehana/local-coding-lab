@@ -1,5 +1,12 @@
 # December article review and experiment decisions
 
+**13 December ? track literal and citation outcomes in the main table.**
+The canonical ledger now holds 1,750 snapshots across 1,811 settings.
+Filter the exact mixed-script cache path, Hindi status and permission
+citation independently. Reuse those same fields for the next Qwen4
+native replay and changed-rule editor control.
+[Current matrix](../../../reports/2026-12-13-experiment-tables-file-fields-v1/index.md)
+
 **13 December ? give the queued compact tests more disk headroom.**
 Compressed 38 independent inactive Dhir and Tandem build intermediates.
 The measured free-space gain was **131.87 MiB**. All paths and hashes
