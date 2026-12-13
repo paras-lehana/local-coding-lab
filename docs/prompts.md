@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? test a near-admission working-set trim and recover context coverage.**
+Verified all three waiting process identities. The measured action removed
+resident pages without closing processes, purging standby, or changing
+private commit. The recovered context queue preserves the three quants,
+three lengths, four cases per length and original launch policy.
+[Memory evidence](../reports/2026-12-13-compact-idle-waiter-trim-and-lfm3-retry.json)
+? [Context recovery](../reports/2026-12-13-qwen35-0p8b-occupied-context-serial-recovery.json)
+
 **13 December ? distinguish tool discovery from the first file read.**
 Reconstructed 32 original LFM3 Q4 requests and event streams after the
 route reviewer had treated discovery as the first read. The two

@@ -1,5 +1,16 @@
 # Task log — Local Coding Lab
 
+**13 December ? measure safe RAM recovery and restore the compact context ladder.**
+The first 1 GiB LFM3 file test deferred before review and restored the Qwen
+watcher. Near 5 GiB, trimming three verified idle lab working sets removed
+127.21 MiB from their reported resident totals. Windows available RAM
+rose 119.71 MiB at the peak and remained 83.79 MiB above its last baseline
+after 20 seconds. The LFM3 retry retains its 5 GiB native floor.
+The three-quant Qwen context ladder is again registered behind the
+active native queue, with all 36 exact cases and original admission.
+[RAM samples and bounded retry](../reports/2026-12-13-compact-idle-waiter-trim-and-lfm3-retry.json)
+? [Restored context ladder](../reports/2026-12-13-qwen35-0p8b-occupied-context-serial-recovery.json)
+
 **13 December ? verify LFM3 file discovery and prepare a 1 GiB Q6 run.**
 Replayed all 32 original Q4 turns. Both deferred routes discovered the
 reader before their first file read, and all four routes delivered six

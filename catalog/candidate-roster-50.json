@@ -1557,7 +1557,7 @@
         "native_response": "Q4_K_M and Q8_0 CPU0 greeting and supplied-context responses were observed in the 16K slot.",
         "actual_file_grounding": "The native file run made zero successful reads and claimed all six. The outer Markdown fence fails the raw JSON contract.",
         "common_coding": "Q4 delivered 10/12 frozen replies. Seven reached complete behavior checks, two failed initial loading, one source-screened and two capped. Zero graded tasks passed. Historical Q8 delivered nine of 12 and eight reached full checks, with none passing.",
-        "long_context": "Q4 and Q8 1,029-token native supplied-history controls measured. Q4 recovers all facts but fails exact paths on all three source cases. The matched 4,125-, 8,208- and 12,256-token context controls remain open.",
+        "long_context": "Q4 and Q8 have native 1,029-token controls. Q4 recovered the facts but missed strict paths. The 36 Q4/Q6/Q8 tests at 4,125, 8,208 and 12,256 calibrated tokens with cold, repeat, edit and omitted-history arms are restored in a guarded serial queue.",
         "useful_precision_and_settings": "Q6/Q8 matched Indic admission deferred. CPU Q4 is measured at 16K, q8_0 KV and thinking off. Exact two-case Q4 output-limit replay registered at 4,096 tokens behind its 6 GiB entry floor.",
         "model_specific_usp": "Native compact CPU and supplied history measured. Hindi source/identifier tests and vision remain open.",
         "live_vscode_latest": "The checked Continue preparation deferred on Windows commit before the frontend. Actual UI request count, editor changes and freshness remain unmeasured.",
@@ -1585,8 +1585,8 @@
           "evidence_sha256": "f2fcca40ec21cc21df120e5082d82cd33d21f71cb5b64f8e49d2d973a6353540"
         },
         "long_context": {
-          "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q4-live-qualification.json",
-          "evidence_sha256": "52b103564966ff57af995938a8849f3bf2a95824edb228313dd47c4c405ab203"
+          "evidence_reference": "reports/2026-12-13-qwen35-0p8b-occupied-context-serial-recovery.json",
+          "evidence_sha256": "a6ae1b718264ec95124beddc4a8d25e7974f13d249781349e056cd960f2a9313"
         },
         "useful_precision_and_settings": {
           "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q4-output4096-admission.json",
@@ -3379,7 +3379,7 @@
         "actual_file_grounding": "Both eager and both deferred native Q4 routes delivered all six exact sources with the root as the first file read. Each final reached the 1,024-token cap. The matched QAD/Q4/Q6 and the separate 1 GiB Q6 file test remain open.",
         "common_coding": "Base Q4 CPU8K thinking off delivered three of 12 frozen replies at the 3,072-token cap. The original invoice scored 9/15 and TypeScript 23/26. The JavaScript alternatives have separate diagnostics. Its later base Q6 invoice 10/15 and separate QAD SQLite result retain different settings.",
         "long_context": "At 8K configured, the matched awake 89-token history recovered the label 0/2 with Q4 prefix reuse, 2/2 on a Q4 full replay, and 4/4 on Q6. Both native sleep setups also woke while rebuilding the resent history from zero cached tokens. Larger occupied prompts and live editor continuity remain open.",
-        "useful_precision_and_settings": "Matched Q6 and Q4 awake cache checks passed 4/4 and 2/4. Q6 also completed the native 1 GiB idle-history test at the same configured 8K. The separate 1 GiB Q6 file-tool trial waits for its original 5 GiB entry floor.",
+        "useful_precision_and_settings": "Matched Q6 and Q4 awake cache controls scored 4/4 and 2/4. Q6 also completed the native 1 GiB idle-history check. Its separate file-tool run deferred before review and has a fresh guarded retry after a bounded idle lab process trim.",
         "model_specific_usp": "Compact CPU KV and recurrent allocation measured. Both native deferred routes discovered the reader before reading the root and delivering all six exact files. Final facts, citations and matched precision remain open.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "not-tried",
@@ -3398,8 +3398,8 @@
           "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
         },
         "useful_precision_and_settings": {
-          "evidence_reference": "reports/2026-12-13-lfm3-q6-ws1-file-grounding-gap-registration.json",
-          "evidence_sha256": "179e7fcab1934721e548b20bf1c234aa4a4831fc8d173df601bc4b8c664b9abb"
+          "evidence_reference": "reports/2026-12-13-compact-idle-waiter-trim-and-lfm3-retry.json",
+          "evidence_sha256": "e14cae708706b1c7adaf7d4d602e33ca890f857342c044fffd8a689a718ff1f5"
         },
         "long_context": {
           "evidence_reference": "reports/2026-12-13-lfm3-awake-prefix-cache-matched-quants.json",

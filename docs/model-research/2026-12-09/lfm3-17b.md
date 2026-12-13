@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**13 December ? repeat the 1 GiB file-test admission.** The first
+guarded file-tool attempt returned to the queue before native review.
+A measured trim of three idle lab watchers recovered a brief window
+above 5 GiB. The same Q6 eager file case is registered with the original
+native floor and fresh pre-review memory evidence.
+[Admission and memory samples](../../../reports/2026-12-13-compact-idle-waiter-trim-and-lfm3-retry.json)
+
 **13 December ? distinguish discovery from source use.** Both deferred
 Q4 routes discovered the file reader before requesting `AGENTS.md`.
 All references arrived in order over the four archived runs, but no

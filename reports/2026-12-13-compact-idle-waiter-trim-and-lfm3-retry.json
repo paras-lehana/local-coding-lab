@@ -1,0 +1,97 @@
+{
+  "schema": "one-bounded-idle-lab-working-set-trim-v1",
+  "date": "2026-12-13",
+  "reason": "The first compact LFM3 admission stopped before review. Measure a plausible reversible intervention near the unchanged 5 GiB entry floor.",
+  "previous_lower_profile_outcome": "capacity-deferred-before-review",
+  "previous_attempt_sha256": "6eb047a25ac9225f8a6901631747981e72f21cc9fb5c5de527275126f6e2a2f8",
+  "previous_restoration_sha256": "1f126fbcbf47a9b3fe47bc768b792b4e16ac8809f44014626afb8375bad82380",
+  "processes_terminated": 0,
+  "standby_purged": false,
+  "trim_receipt_sha256": "abe366b1a429bb43d7b934c3915dc9319ea5e0a252ffd3e8c8225df8095b319e",
+  "summed_immediate_process_working_set_drop_bytes": 133394432,
+  "watchers": [
+    {
+      "working_set_before": 38297600,
+      "working_set_after": 0,
+      "private_commit_before": 26882048,
+      "private_commit_after": 26882048,
+      "same_instance_live": true,
+      "waiting_claim_sha256": "775ba30f859784d99d75219d75e4b9d49100f05599260526cf1f77dff196be64",
+      "scope": "2026-12-13-qwen35-q4-exact-output4096"
+    },
+    {
+      "working_set_before": 54706176,
+      "working_set_after": 0,
+      "private_commit_before": 44085248,
+      "private_commit_after": 44085248,
+      "same_instance_live": true,
+      "waiting_claim_sha256": "a59e3a593c6dcbd03932a8c0488930a1667d4d2a6db5375ebf65c07b9e87ee1b",
+      "scope": "2026-12-13-lfm3-real-tools-after-exact-q4"
+    },
+    {
+      "working_set_before": 40390656,
+      "working_set_after": 0,
+      "private_commit_before": 30232576,
+      "private_commit_after": 30232576,
+      "same_instance_live": true,
+      "waiting_claim_sha256": "257de664323f2147674beb40b0bd13a1874893e80f44b7635c52e0f902209dc7",
+      "scope": "2026-12-13-qwen35-08b-occupied-context-recovery"
+    }
+  ],
+  "before": [
+    {
+      "available_ram_bytes": 5320409088,
+      "available_commit_bytes": 18989842432,
+      "time": "2026-12-13T18:08:34.516541+05:30"
+    },
+    {
+      "available_ram_bytes": 5326639104,
+      "available_commit_bytes": 18982375424,
+      "time": "2026-12-13T18:08:36.518337+05:30"
+    }
+  ],
+  "post_samples": [
+    {
+      "available_ram_bytes": 5317459968,
+      "available_commit_bytes": 18970914816,
+      "time": "2026-12-13T18:08:36.998001+05:30",
+      "elapsed_since_trim_seconds": 0
+    },
+    {
+      "available_ram_bytes": 5376696320,
+      "available_commit_bytes": 18971381760,
+      "time": "2026-12-13T18:08:37.998772+05:30",
+      "elapsed_since_trim_seconds": 1
+    },
+    {
+      "available_ram_bytes": 5421301760,
+      "available_commit_bytes": 18947076096,
+      "time": "2026-12-13T18:08:39.999388+05:30",
+      "elapsed_since_trim_seconds": 3
+    },
+    {
+      "available_ram_bytes": 5428699136,
+      "available_commit_bytes": 18982244352,
+      "time": "2026-12-13T18:08:42.999844+05:30",
+      "elapsed_since_trim_seconds": 6
+    },
+    {
+      "available_ram_bytes": 5452165120,
+      "available_commit_bytes": 19035770880,
+      "time": "2026-12-13T18:08:49.000463+05:30",
+      "elapsed_since_trim_seconds": 12
+    },
+    {
+      "available_ram_bytes": 5414502400,
+      "available_commit_bytes": 18998546432,
+      "time": "2026-12-13T18:08:57.000970+05:30",
+      "elapsed_since_trim_seconds": 20
+    }
+  ],
+  "peak_observed_host_gain_bytes": 125526016,
+  "host_gain_at_20s_bytes": 87863296,
+  "native_load_floor_gib": 5,
+  "next_observer_minimum_gib": 5.05,
+  "next_registered_plan_sha256": "7f943bde1fc2bacbc425cf0c648e27d612381ee9a49b0c7025637979a80a053f",
+  "native_result_at_publication": null
+}
