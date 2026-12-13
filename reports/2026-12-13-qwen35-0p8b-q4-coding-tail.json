@@ -1,0 +1,112 @@
+{
+  "schema": "compact-q4-remaining-coding-delivery-v1",
+  "date": "2026-12-13",
+  "preceding_nine_finals_report_sha256": "3c02d82e66208b8ad7162c272caaed19cae3eb03fe0b546879fe3fecba3fea44",
+  "owner_result_sha256": "7d42cf9a33fce2c661a7e4902734f776ae9fcadc303ced03e004c24f77ce58dd",
+  "owner_plan_sha256": "5c8941dc7be226d50084434224373382091fe7d888666f1cbfd3ba168d70826c",
+  "attempts": [
+    {
+      "trial": "trial-001",
+      "requested": [
+        "ts_validation",
+        "js_pool",
+        "js_merge"
+      ],
+      "disposition": "closed",
+      "receipt": {
+        "job_sha256": "adc49e03de8ba516ed7727bb7360b5c82dc0311a1052855e2925d101c832a178",
+        "native_result_sha256": "a4c949acdb5a4247cb240b77697bd92ee555476a5af464347b2d8c52536ff2f0",
+        "captured_cases": [
+          "ts_validation",
+          "js_pool",
+          "js_merge"
+        ],
+        "greeting_completed": null
+      },
+      "closure_sha256": "ddf42429dc88275300577caa088f85e266ff1a88078dbfa7fc46e24a0dc8c4cc",
+      "native_event_history_sha256": "947fb4415b05b34d991cab052fc1c7d2805a26831f969f2471ca591b057c3aac"
+    }
+  ],
+  "cases": {
+    "ts_validation": {
+      "finish_reason": "length",
+      "status": "incomplete",
+      "request_sha256": "4032ef4255715f150d8a5d823d7744c7de666d1f3fd6aec9d473fb4fafc7eabf",
+      "response_sha256": "9710f5b14041be830afc019c13a9480cbe192cdcc1ea30dbc3f8d345fa22861b",
+      "stream_sha256": "4bb1ff213bbab0168c2c9402aff5dd82302152bb4ac05c8dbb106e644e389281",
+      "prompt_render_sha256": "fad0b2cec8ea40300f5d746854c918a0f785b7ef931f7100a09dbac4c53ba042",
+      "measured": {
+        "events": 2051,
+        "first_event_s": 1.0310000000172295,
+        "reasoning_first_s": null,
+        "first_nonblank_s": 1.0310000000172295,
+        "terminal_s": 75.32799999997951,
+        "wall_s": 75.32799999997951,
+        "completed_s": null,
+        "reasoning_channel_observed": false,
+        "prompt_tokens": 188,
+        "cached_tokens": 0,
+        "output_tokens": 2048,
+        "native_reasoning_token_count": null,
+        "prefill_s": 0.995293,
+        "decode_tps": 27.55483793023726
+      },
+      "isolated_grade": null
+    },
+    "js_pool": {
+      "finish_reason": "length",
+      "status": "incomplete",
+      "request_sha256": "6c7ddda9e6cd2ffb8005a5b0aaa87b535f05a2fb9a2db327d591fb3937d61ef7",
+      "response_sha256": "eeb8d2a7708ab2d0e7c9682598a586cedc6200ccaab59788478f74510f022501",
+      "stream_sha256": "fdbad6757eb23276af8d376a8d75c1759aeaaf48dd0c9d1c17aabd3966527baa",
+      "prompt_render_sha256": "43a0eb0a72d2576507829c2ad5e585b3b4821cc233fe1a3565464373b3eb8c00",
+      "measured": {
+        "events": 2051,
+        "first_event_s": 0.6719999999622814,
+        "reasoning_first_s": null,
+        "first_nonblank_s": 0.6719999999622814,
+        "terminal_s": 78.01499999995576,
+        "wall_s": 78.01499999995576,
+        "completed_s": null,
+        "reasoning_channel_observed": false,
+        "prompt_tokens": 134,
+        "cached_tokens": 0,
+        "output_tokens": 2048,
+        "native_reasoning_token_count": null,
+        "prefill_s": 0.639269,
+        "decode_tps": 26.468976813965078
+      },
+      "isolated_grade": null
+    },
+    "js_merge": {
+      "finish_reason": "stop",
+      "status": "complete",
+      "request_sha256": "8594181758c4c6a3a6df216da79661b599d6e57d503173c74fea5d069308cda4",
+      "response_sha256": "6d24a569695ccbea5e32b215d4d5ef6fbb791b50f3900156c91a4343bdb096dd",
+      "stream_sha256": "fcc011a3f5b7845327222c64706c630b561c1a7cdfe7ec4fb8a1ac229235a7a3",
+      "prompt_render_sha256": "142ed641fd9c9abb3c2ff6a4b9c4e80e7165dbf66b3b887a012f48f8a31ded07",
+      "measured": {
+        "events": 812,
+        "first_event_s": 0.7810000000172295,
+        "reasoning_first_s": null,
+        "first_nonblank_s": 0.7810000000172295,
+        "terminal_s": 31.59399999998277,
+        "wall_s": 31.59399999998277,
+        "completed_s": 31.59399999998277,
+        "reasoning_channel_observed": false,
+        "prompt_tokens": 130,
+        "cached_tokens": 0,
+        "output_tokens": 810,
+        "native_reasoning_token_count": null,
+        "prefill_s": 0.73334,
+        "decode_tps": 26.25974641524436
+      },
+      "isolated_grade": null
+    }
+  },
+  "combined": {
+    "attempted_frozen_tasks": 12,
+    "normal_finals": 10,
+    "isolated_behavior_grades": 0
+  }
+}

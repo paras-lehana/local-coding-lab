@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December 17:40 IST ? close Qwen3.5 0.8B Q4 frozen coding delivery.**
+The tail completed all three requests with unchanged monitored Windows
+events. TypeScript and the JavaScript worker pool used all 2,048 tokens.
+JavaScript merge ended normally in 31.59 seconds. The profile has now
+received every frozen case, with 10/12 normal finals. Isolated fixture
+scores and matched larger output limits remain open.
+[Three tail attempts and combined delivery](../reports/2026-12-13-qwen35-0p8b-q4-coding-tail.json)
+
 **13 December 17:35 IST ? preserve nine compact Q4 coding finals.**
 The exact retry recovered nine normal replies. TypeScript was interrupted
 at 2.94 GiB available RAM. Cleanup completed with unchanged monitored

@@ -1,5 +1,11 @@
 # Current model comparison
 
+**13 December ? finish the compact Qwen3.5 0.8B Q4 coding requests.**
+Ten of twelve frozen cases ended normally. TypeScript and JavaScript
+worker pool exceeded the 2,048-token output limit. One completed Python
+reply failed static syntax parsing. Isolated behavior grades are pending.
+[Delivery and cap outcomes](../reports/2026-12-13-qwen35-0p8b-q4-coding-tail.json)
+
 **13 December ? test Qwen3.5 0.8B Q4 at 1,029 occupied tokens.**
 CPU-only greeting completed in 0.437 s. Three supplied-source replies
 scored 7/7 facts each, with 0/6, 0/6 and 2/6 exact citations. The
