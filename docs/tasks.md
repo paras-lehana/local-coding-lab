@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**13 December ? verify the compact Q4 interval syntax failure in isolation.**
+The sandbox preflight passed. The original reply failed its first load
+check. The 105 behavior checks could not run. This result remains
+separate from the ten normally delivered replies.
+[Exact isolated result](../reports/2026-12-13-qwen35-0p8b-q4-intervals-isolated.json)
+
 **13 December 17:40 IST ? close Qwen3.5 0.8B Q4 frozen coding delivery.**
 The tail completed all three requests with unchanged monitored Windows
 events. TypeScript and the JavaScript worker pool used all 2,048 tokens.
