@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**14 December ? add SQLite reporting and interval schema diagnostics.**
+Five columns preserve read-only execution, correct rows, correct
+names, joint results and guest instruction-budget interruptions.
+The matrix now has **2,254 attempts across 1,891 configurations**.
+Each of the previous 2,205 seals is preserved.
+[Current tables](../reports/2026-12-14-experiment-tables-sqlite-schema-holdout-v1/index.md)
+? [Page manifest](../reports/2026-12-14-experiment-tables-sqlite-schema-holdout-v1/manifest.json)
+? [Adoption receipt](../reports/2026-12-14-sqlite-schema-holdout-matrix-adoption.json)
+
 **14 December ? add interval coordinate-scale checks.**
 Seven metrics record per-arm passes, exact outputs, unchanged inputs
 and verdict invariance. The ledger has **2,205 sealed attempts across

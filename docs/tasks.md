@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December ? verify archived SQLite row and column contracts.**
+Forty-eight exact queries made 240 calls on targeted fixtures.
+Qwen4 passed both five-case tasks, and GPT-OSS medium passed all five
+interval cases. GPT-OSS low and K2 each passed three interval cases.
+[Results and replay evidence](../reports/2026-12-14-sqlite-schema-and-data-holdout-wasi.md)
+
 **14 December ? verify large interval endpoints on 21 archived deployments.**
 Eighteen fixed implementations made 360 bounded calls. Qwen4 Q4 and
 Qwen3 4B Instruct Q6 each passed all 20 checks. Candidate verdicts

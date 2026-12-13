@@ -1,5 +1,10 @@
 # Prompt log — Local Coding Lab
 
+**14 December ? continue the SQLite checklist with data and schema checks.**
+Replayed the archived reporting and interval queries against fixed
+database edge cases and checked the column description as well as
+ordered values. [Full model comparison](../reports/2026-12-14-sqlite-schema-and-data-holdout-wasi.md)
+
 **14 December ? close the archived interval coordinate-scale gap.**
 Ran the earlier selected interval sources on five paired geometries.
 Used independent checks for the result and input preservation, then

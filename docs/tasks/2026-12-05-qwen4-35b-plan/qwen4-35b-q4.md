@@ -1,5 +1,10 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December ? SQLite schema and data holdout.** The exact archived
+Q4 high-effort queries passed 5/5 reporting and 5/5 interval cases
+for both rows and requested column names. The original responses
+were fenced. [Exact archived comparison](../../../reports/2026-12-14-sqlite-schema-and-data-holdout-wasi.md)
+
 **14 December ? interval holdout.** The exact archived answer passed
 all 20 supplemental checks. It handled five interval shapes under
 small, large positive, large negative and trillion-unit scaling

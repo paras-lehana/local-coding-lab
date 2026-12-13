@@ -1,5 +1,11 @@
 # 2 December 2026 expanded model campaign
 
+**14 December ? complete the archived SQLite schema holdout.**
+The 49 original configurations now carry separate five-case results
+for exact data and column names. The next native editor and cache
+cases retain their registered order. Model seed and editor
+checklists remain open. [Verified results](../../../reports/2026-12-14-sqlite-schema-and-data-holdout-wasi.md)
+
 **14 December ? execute the large-coordinate interval holdout.**
 Twenty matched cases independently check exact intervals and mutated
 inputs. Twenty-one archived configurations now carry those verdicts.

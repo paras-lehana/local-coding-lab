@@ -1,5 +1,11 @@
 # OpenAI gpt-oss-20b · native MXFP4 and Harmony
 
+**14 December ? held-out SQLite result schema.** Medium effort
+gave the correct rows and column names on all five interval databases.
+Low effort passed three and split nested bookings using the preceding
+row's end. Both archived payloads used seed 73 and a 2,048-token
+allowance. [Exact results](../../../reports/2026-12-14-sqlite-schema-and-data-holdout-wasi.md)
+
 **12 December · terminal post-read pair.** Both corrected Harmony inputs matched
 all six archived source strings. The original-catalog turn processed its full
 1,726-token prompt, then requested tool discovery without a visible answer.
