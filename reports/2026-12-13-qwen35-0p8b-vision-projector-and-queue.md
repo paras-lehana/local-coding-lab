@@ -79,3 +79,11 @@ agree, apply the original rubric to the unchanged reply.
 python scripts/review_media_log.py path/to/image-present/native-request-log.bin image
 python scripts/review_media_log.py path/to/image-omitted/native-request-log.bin omitted
 ```
+
+The registered postflight observer now performs this review automatically
+after the native scope closes. The grader checks the six evidence file
+hashes, frozen request, completed native media batches, matching streamed
+answer and original deadline. The archived Qwen4 and Gemma results
+reproduced. Both compact request layouts also passed an authored replay
+using Qwen4 archive bytes. The compact models still need native image
+requests. [Grader and observer verification](2026-12-13-screenshot-grader-and-compact-postflight.json)

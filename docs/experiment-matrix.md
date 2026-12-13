@@ -8,6 +8,7 @@ Gemma 3 12B decoded **256 in 16**. Both omission requests recorded
 seals remain intact, bringing the matrix to **1,720 evidence snapshots
 across 1,810 configurations**. The four snapshots reuse earlier requests.
 [Updated tables](../reports/2026-12-13-experiment-tables-screenshot-delivery-v1/index.md)
+· [Manifest](../reports/2026-12-13-experiment-tables-screenshot-delivery-v1/manifest.json)
 · [Adoption receipt](../reports/2026-12-13-screenshot-delivery-canonical-adoption.json)
 
 **13 December · add verified instruction-route measurements.** The matrix

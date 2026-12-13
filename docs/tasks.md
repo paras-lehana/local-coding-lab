@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · automate scoring after the queued screenshot runs.**
+The offline grader reproduced all four original Qwen4 and Gemma cases.
+Four authored replays verified the exact Q6 and Q8 request bindings and
+the native closeout layout. A live postflight worker now follows the
+compact vision queue and will grade completed, verified replies when it
+closes. No native compact image requests or grades have arrived.
+[Scoring and registration evidence](../reports/2026-12-13-screenshot-grader-and-compact-postflight.json)
+
 **13 December · add screenshot delivery to the canonical comparison.**
 Adopted four archived observations on the existing Qwen4 and Gemma 3
 configurations. The original model answers, grades and attempt seals remain

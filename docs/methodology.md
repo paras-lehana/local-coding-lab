@@ -41,6 +41,20 @@ The omission arm requires zero media activity in the same kind of log slice.
 Then grade exact JSON, field values, extra rows and missing-value handling.
 [Verified screenshot pair](../reports/2026-12-13-archived-native-screenshot-delivery.json)
 
+Use the offline screenshot grader for the frozen diagnostic case. Supply
+the SHA-256 pins for the six exact input files, prompt text and PNG from the
+bound capture. It checks the archived request and the finished stream before
+assigning a result. An exclusive Markdown fence can receive a diagnostic
+score while the original response fails the strict JSON requirement.
+
+```powershell
+python scripts/grade_visual_diagnostics.py pins.json present --request request.json --response response.json --events request.events.jsonl --log native-request-log.bin --job receipt.json --rubric grader-only.json
+```
+
+Use `omitted` for the paired control and its own request, response, stream
+and log pins. The expected omitted reply has an empty diagnostics list and
+a null build commit. [Checked archive and compact integration](../reports/2026-12-13-screenshot-grader-and-compact-postflight.json)
+
 **Root-only API file discovery.** The owned file-probe controller accepts
 `--root-only` to omit the `Available paths` list. The frozen question still
 names `AGENTS.md`; the same six files are available only through `read_file`.

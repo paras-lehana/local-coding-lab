@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the model and settings checklist.** The compact
+vision queue still waits on RAM. The offline grader verified both archived
+models and all four bound compact request layouts using authored replay.
+Registered a worker that grades the exact native replies once the owned
+scope closes. [Archive and registration](../reports/2026-12-13-screenshot-grader-and-compact-postflight.json)
+
 **13 December · continue the model and settings checklist.** Registered
 four verified screenshot observations in the master table and linked the
 original Qwen4 and Gemma 3 model reports. The ledger distinguishes the

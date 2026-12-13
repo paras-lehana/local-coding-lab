@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-13",
+  "scope": "Deterministic screenshot grading and compact vision completion monitoring",
+  "grader": "scripts/grade_visual_diagnostics.py",
+  "grader_sha256": "682aeb56ece8952fbe39b4e6bcbe750f04f3b0213eba54f77db55c976baa0bba",
+  "archive_report": "reports/2026-12-13-archived-native-screenshot-delivery.json",
+  "archive_report_sha256": "444772bfbbbadade31c0004f3e1f327dec6dacf774923988ebdb8b70842d33f9",
+  "original_capture_review": {
+    "Qwen4-omitted": {
+      "terminal_answer_verified": true,
+      "strict_json_delivered": false,
+      "exact": false,
+      "strict_result": null,
+      "unchanged_fence_diagnostic": null,
+      "native_media": {
+        "media_matches_packet": true,
+        "decode_sequence_complete": true,
+        "completed_media_chunks": 0,
+        "decoded_media_batches": 0,
+        "decoded_media_tokens": 0,
+        "request_encoder_trace_lines": 0
+      },
+      "offline_grade_sha256": "d286bbd9e6f0d2bc0740b2186b0be7c633d7728eccb2fc2c48e6ac32632cbc5a"
+    },
+    "Qwen4-present": {
+      "terminal_answer_verified": true,
+      "strict_json_delivered": true,
+      "exact": true,
+      "strict_result": {
+        "diagnostic_fields_correct": 12,
+        "diagnostic_fields_total": 12,
+        "diagnostic_rows": 2,
+        "extra_rows": 0,
+        "missing_rows": 0,
+        "build_commit_exact": true,
+        "exact": true
+      },
+      "unchanged_fence_diagnostic": null,
+      "native_media": {
+        "media_matches_packet": true,
+        "decode_sequence_complete": true,
+        "completed_media_chunks": 1,
+        "decoded_media_batches": 28,
+        "decoded_media_tokens": 882,
+        "request_encoder_trace_lines": 1
+      },
+      "offline_grade_sha256": "557da372475c5ea81499ad3056cabb3b35ae8dfb1cb79cecd0e88329ce8916e1"
+    },
+    "Gemma-omitted": {
+      "terminal_answer_verified": true,
+      "strict_json_delivered": false,
+      "exact": false,
+      "strict_result": null,
+      "unchanged_fence_diagnostic": {
+        "diagnostic_fields_correct": 0,
+        "diagnostic_fields_total": 0,
+        "diagnostic_rows": 5,
+        "extra_rows": 5,
+        "missing_rows": 0,
+        "build_commit_exact": true,
+        "exact": false
+      },
+      "native_media": {
+        "media_matches_packet": true,
+        "decode_sequence_complete": true,
+        "completed_media_chunks": 0,
+        "decoded_media_batches": 0,
+        "decoded_media_tokens": 0,
+        "request_encoder_trace_lines": 0
+      },
+      "offline_grade_sha256": "a9907ecf98c349e99bcd6e0443c0452261b7131ff2b6c5ae89b2dc1665d7558c"
+    },
+    "Gemma-present": {
+      "terminal_answer_verified": true,
+      "strict_json_delivered": false,
+      "exact": false,
+      "strict_result": null,
+      "unchanged_fence_diagnostic": {
+        "diagnostic_fields_correct": 10,
+        "diagnostic_fields_total": 12,
+        "diagnostic_rows": 4,
+        "extra_rows": 2,
+        "missing_rows": 0,
+        "build_commit_exact": true,
+        "exact": false
+      },
+      "native_media": {
+        "media_matches_packet": true,
+        "decode_sequence_complete": true,
+        "completed_media_chunks": 1,
+        "decoded_media_batches": 16,
+        "decoded_media_tokens": 256,
+        "request_encoder_trace_lines": 1
+      },
+      "offline_grade_sha256": "d3f3f8ad0bca2e13153af27e60ba5f79c55cdaa077691f0b1dbf15baf74916d5"
+    }
+  },
+  "authored_integration_controls": {
+    "Q6_K": {
+      "receipt_sha256": "6c272c23dd8ea460f9601a6b6212364018b321062bab5a82db52069020a95895",
+      "cases": 2,
+      "classification": "authored replay of archived Qwen4 bytes"
+    },
+    "Q8_0": {
+      "receipt_sha256": "b255dc64c60ad577a4f2672c3f798f804587724a10a9a8335bbc6b004e1baac9",
+      "cases": 2,
+      "classification": "authored replay of archived Qwen4 bytes"
+    }
+  },
+  "live_grading_registration": {
+    "queue_plan_sha256": "331074580c9e124f0e3db4885a30f0e4cc76c29cacd742867d13050dac6efd0e",
+    "watcher_source_sha256": "96744e7829b01eb5be8bb9a7b9c1b43eb97eeb0d1e250ae5a64c11c4840762bd",
+    "watcher_marker_sha256": "dcef6ec4473d1c0bb117a511470d9d99b2e04858e35777e01bb8743b6d2d37d4",
+    "observer_working_set_bytes": 29147136,
+    "vision_queue_verified_live": true,
+    "postflight_observer_verified_live": true,
+    "terminal_native_data_present": false,
+    "result_location": "compact vision scope / postflight / result.json"
+  },
+  "native_model_requests_in_this_review": 0,
+  "new_native_grades_at_registration": 0,
+  "coverage_limit": "Authored replay exercises the exact compact request bindings and closure path. Original Qwen4 and Gemma scores are reproduced. Neither compact weight made a native screenshot request in this review."
+}
