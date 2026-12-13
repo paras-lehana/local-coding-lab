@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-13",
+  "scope": "Qwen3.5-0.8B Q6 native admission window and verified Q8 continuation",
+  "q6": {
+    "outcome": "capacity-deferred",
+    "native_requests": 0,
+    "maximum_available_ram_bytes": 3128680448,
+    "terminal_sha256": "f1fe7c4b2c392c78ad667e92d286a4296e93113595e5f79f334715c15921023c",
+    "samples": 900,
+    "samples_sha256": "36a3dec8d33af75440d91dab885017819b806699625a79bac1f4d275a5f9b9d1",
+    "first_sample_local": "2026-12-13T05:14:47.615452+05:30",
+    "last_sample_local": "2026-12-13T07:14:40.936522+05:30",
+    "required_available_ram_gib": 6,
+    "required_available_commit_gib": 12,
+    "ram_eligible_samples": 0
+  },
+  "q8": {
+    "state": "live admission sampler verified after Q6 exited",
+    "accepted_predecessor_sha256": "f1fe7c4b2c392c78ad667e92d286a4296e93113595e5f79f334715c15921023c",
+    "predecessor_receipt_sha256": "3ce78476454831823507ed9678dcdfffe5d028a3b4133b769814c781f4f348b2",
+    "first_sample_local": "2026-12-13T07:14:49.630338+05:30",
+    "sample_count_at_check": 4,
+    "required_available_ram_gib": 6,
+    "required_available_commit_gib": 12,
+    "model_qualified_at_check": false
+  },
+  "disk": {
+    "artifact": "50 published Markdown and CSV pages",
+    "volume_free_before_bytes": 13573177344,
+    "volume_free_after_bytes": 13590306816,
+    "total_file_allocation_reclaimed_bytes": 17033693,
+    "manifest_hashes_verified_after_ntfs_compression": true,
+    "allocation_receipt_sha256": "55420150ed55d5ee9122ece931d254847a5c70894e2ed132df406f92ab9736cd",
+    "model_weights_removed": 0
+  }
+}

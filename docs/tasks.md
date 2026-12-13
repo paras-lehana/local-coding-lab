@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · verify the compact Q6-to-Q8 handoff.** The Q6 observer
+closed at the resource gate with zero requests after **900** samples
+peaking at **2.91 GiB** available RAM. Confirmed that the original Q8
+process is alive, has acknowledged the exact receipt and is sampling for
+its **6 GiB** gate. Lossless compression of 50 published table pages
+recovered **16.34 MiB** of free disk space. All published page hashes
+matched afterward.
+[Handoff and allocated-disk evidence](../reports/2026-12-13-qwen35-q6-admission-and-q8-handoff.json)
+
 **13 December · adopt the archived JavaScript syntax results.** Added a
 parser-only metric on the original Qwen3.5-0.8B Q8 and Qwen3-8B Q4
 worker-pool configurations. The canonical ledger preserves all **1,720**

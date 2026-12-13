@@ -5,7 +5,10 @@ Qwen3.5-0.8B Q6 observer remained active while the resource floor was not
 met. Adopted the two exact archived JavaScript syntax checks into the
 canonical ledger and exposed the field in the public tables. The first
 1,720 attempt records remain unchanged and no new behavior grade was
-assigned. [Canonical receipt and measurements](../reports/2026-12-13-worker-pool-syntax-canonical-adoption.json)
+assigned. Continued observing until Q6's capacity-only receipt appeared
+and the unchanged Q8 observer began sampling. No model weights were
+removed. [Canonical receipt and measurements](../reports/2026-12-13-worker-pool-syntax-canonical-adoption.json)
+· [Observed handoff](../reports/2026-12-13-qwen35-q6-admission-and-q8-handoff.json)
 
 **13 December · continue through the existing checklist without manual
 handoffs.** Checked live process identities and the final receipt of the
