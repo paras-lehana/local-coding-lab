@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · advance the Qwen4 recurrence comparison while RAM is tight.**
+Verified the exact Windows release, reproduced both publisher conversions,
+and measured the shared first-pass tensor differences before choosing the
+one-, two- and three-pass controls.
+[Runtime and source receipts](../reports/2026-12-13-qwen4-windows-loop-release-closure.json)
+
 **13 December · continue the Qwen4 editor comparison while memory is tight.**
 Traced the earlier save, implemented the post-question tool-return check, and
 recorded the distinction between the reread and second-save workloads.

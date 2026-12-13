@@ -869,6 +869,28 @@ The original [articles table](../../../articles.md#9-december-2026--eleven-artic
 
 **Qwen4 recurrence as a separate efficiency experiment.** The later v2.2 author reports 4,305 rollouts. Under matched reasoning and answer budgets, three passes scored 82.57% versus 81.98% for stock xhigh (reported paired p=0.795). The structured-planner benchmark kept its score with less thinking. Hard coding and math were slower on average. The pinned version-3 artifact is **51,253,688 bytes**, 46 F32 tensors, and has a 1,236-byte sidecar. Its measured file size differs from the card's 24.4 MB description. This is header and publisher checksum evidence. A full local download and compatible loader remain pending. Compare one, two and three passes only in a compatible runtime, with the same weights, fixed effective effort, equal output reserve, one slot and drafting off. Use the native high+512 profile as an extra practical comparison. A useful win means more correct, grounded finals in the same time and memory, including a changed-rule turn. [Pinned model card](https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B/tree/1574631bdf25566d969a65292cc41234da4228c8) · [Size, schema and identity](../../../reports/2026-12-11-qwen4-recurrence-v22-tandem-v060-preflight.json)
 
+**13 December · verified Windows recurrence assets and the limits of the
+depth comparison.** The full CPU release ZIP and bundled GGUF matched their
+published checksums. The archive's CRLF patch matched the pinned LF source.
+The executable launched for `--version` and `--help` only. The
+official converter rebuilt all 26 tensors per publisher bundle byte for
+byte. Sixteen equal-shaped tensors are shared. In ten pass-conditioned
+tensors, the first slice differs at all 81,920 values. The official T2/T3
+comparison therefore measures two learned configurations. I generated a
+separate T2 adapter from the T3 first-pass slices and checked all 27 tensor
+names and shapes, including the runtime info tensor. All 26 learned payloads
+matched the T3 source bytes. Recreate it from the pinned archive and qualify
+its native loader before measuring depth. Keep LoopCD zero and MTP off.
+
+The verified archive remains staged. Ordinary full extraction would exceed
+the existing disk reserve by about **38.6 MiB** at the measured snapshot.
+The limited NTFS extraction also reached its space guard. Its temporary
+output was removed and volume free space returned to the starting value.
+The original Windows backend includes its prefetch path. An owned startup,
+resident qualification and first real answer remain pending.
+[Exact archive, conversion and command probe](../../../reports/2026-12-13-qwen4-windows-loop-release-closure.json) ·
+[Official Windows release](https://github.com/internet-projects/looped-qwen4/releases/tag/llama-4066b9d-loop5)
+
 ## Ranking and current position
 
 | Rank or metric | Lead in the recorded workload | Limit |

@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-13",
+  "publisher_revision": "1574631bdf25566d969a65292cc41234da4228c8",
+  "converter_revision": "95d78ff348822e4ae354239ac1e0cc11f67756cd",
+  "converter_sha256": "0e29345f3c336fb633bfe6214f6bc1e101c0a7b55df7a48273e08e74230d565c",
+  "pinned_original_source": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B/tree/1574631bdf25566d969a65292cc41234da4228c8",
+  "archive_release": "https://github.com/internet-projects/looped-qwen4/releases/tag/llama-4066b9d-loop5",
+  "zip": {
+    "filename": "looped-qwen4-llama-win-x64-cpu.zip",
+    "archive_sha256": "c544da42ca62b912057be1311501fdace512a87bba099fb85c6fc9b97ae24cf6",
+    "compressed_bytes": 52170109,
+    "all_member_digests": {
+      "NOTICE.md": {
+        "bytes": 849,
+        "sha256": "83fbe8158b7697b1b3b0767b800b0d227a7eaf6ed4bc2cc27c20f5eb4d163453"
+      },
+      "README.md": {
+        "bytes": 4306,
+        "sha256": "d97bdab285d834da4fd5ce9212c7f417f62520bdcd1ca6a92de0d61429da2d45"
+      },
+      "LICENSE-llama.cpp": {
+        "bytes": 1099,
+        "sha256": "bcd8ec749126d45cb06737d0690295d73df4b6e7e194205bcf91190368f27285"
+      },
+      "llama-server.exe": {
+        "bytes": 14788096,
+        "sha256": "65cda858b579350aad4b2ec0864e588ab134dc34d857369e231ab1ab80b9f2d4"
+      },
+      "BUILD.txt": {
+        "bytes": 162,
+        "sha256": "118e1c2d9ebecc544b3fbdaeb2098b1c6e93f31d9169b8b6ec26a8dbccf5fbfd"
+      },
+      "looped-qwen4-loop.gguf": {
+        "bytes": 93654944,
+        "sha256": "a9388bb7be806a0546b0605c7af93645a4a04b32b22c8593b1c96d9e37136dd0"
+      },
+      "qwen4exp-loop.patch": {
+        "bytes": 28453,
+        "sha256": "8f0b4226d909a1d0b85291a7e6354c214b03d1f3bb7cf3197ada46978e870759"
+      },
+      "LICENSE": {
+        "bytes": 1074,
+        "sha256": "d7966368bfc0762d3726e44285008269827fafb8b3f666cef8a8235e77197d54"
+      }
+    },
+    "expanded_bytes": 108478983,
+    "extraction_completed": false,
+    "binaries_launched": true,
+    "binaries_launched_scope": "Verified flags-only probe in a temporary directory. Model assets were never extracted for inference."
+  },
+  "loop_info": {
+    "core_range_half_open": [
+      12,
+      28
+    ],
+    "windows_default_passes": 3,
+    "loopcd_2_through_8": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sha256": "3dac91fbc098441fbd79ebf890c6fb6614ae586938246974ba93031a7ffbeda3"
+  },
+  "export_validation": [
+    {
+      "passes": 2,
+      "publisher_bundles": {
+        "loop_adapter_mlx.json": {
+          "bytes": 799,
+          "sha256": "614a2011c0f32c84901ca74021c77368bb0f91f8db8b3e1a16b40e28a60b1cc3"
+        },
+        "loop_adapter_mlx.safetensors": {
+          "bytes": 23891136,
+          "sha256": "29ad0883ac13cae577831a80fd68779f416fac9efb453212aef7c17526b42833"
+        }
+      },
+      "combined_target_tensor_count": 26,
+      "rebuilt_values_matched_byte_for_byte": 26,
+      "mismatches": []
+    },
+    {
+      "passes": 3,
+      "publisher_bundles": {
+        "loop_adapter_mlx.json": {
+          "bytes": 799,
+          "sha256": "b7ad4f04d3fd4265a3a7a4ad7a08de13ef24db60d0053e0c539336e63c0cc0f8"
+        },
+        "loop_adapter_mlx.safetensors": {
+          "bytes": 24515568,
+          "sha256": "48a982575a45f3da3a5afb3845418cf8ba154d68e696b377ee6262486d498d66"
+        }
+      },
+      "combined_target_tensor_count": 26,
+      "rebuilt_values_matched_byte_for_byte": 26,
+      "mismatches": []
+    }
+  ],
+  "t2_to_t3_direct_comparison": {
+    "same_named_tensor_groups": 26,
+    "same_shape_groups": 16,
+    "different_values_among_same_shape_groups": 0,
+    "different_values_names": [],
+    "interpretation": "Sixteen shared tensors match, but all ten per-pass tensors already differ in their shared first-pass slices. The publisher's two-versus-three-pass comparison changes pass-conditioned coefficients and depth.",
+    "expanded_per_pass_groups": [
+      "blk.15.loopN_mix_gamma.weight",
+      "blk.15.loopN_mix_opd.weight",
+      "blk.19.loopN_mix_gamma.weight",
+      "blk.19.loopN_mix_opd.weight",
+      "blk.23.loopN_mix_gamma.weight",
+      "blk.23.loopN_mix_opd.weight",
+      "blk.27.loopN_mix_gamma.weight",
+      "blk.27.loopN_mix_opd.weight",
+      "loopN.entry_gm.weight",
+      "loopN.entry_gs.weight"
+    ],
+    "shared_prefix_values_that_differ": [
+      "blk.15.loopN_mix_gamma.weight",
+      "blk.15.loopN_mix_opd.weight",
+      "blk.19.loopN_mix_gamma.weight",
+      "blk.19.loopN_mix_opd.weight",
+      "blk.23.loopN_mix_gamma.weight",
+      "blk.23.loopN_mix_opd.weight",
+      "blk.27.loopN_mix_gamma.weight",
+      "blk.27.loopN_mix_opd.weight",
+      "loopN.entry_gm.weight",
+      "loopN.entry_gs.weight"
+    ],
+    "shared_values_checked_byte_for_byte_groups": 26,
+    "numerical_first_pass_differences": {
+      "loopN.entry_gs.weight": {
+        "shared_values": 8192,
+        "changed_values": 8192,
+        "max_abs_delta": 0.014301836490631104,
+        "median_abs_delta": 0.0017859544605016708
+      },
+      "loopN.entry_gm.weight": {
+        "shared_values": 8192,
+        "changed_values": 8192,
+        "max_abs_delta": 0.018390681594610214,
+        "median_abs_delta": 0.001996368868276477
+      },
+      "blk.15.loopN_mix_gamma.weight": {
+        "shared_values": 8192,
+        "changed_values": 8192,
+        "max_abs_delta": 0.017316659912467003,
+        "median_abs_delta": 0.002068566856905818
+      },
+      "blk.15.loopN_mix_opd.weight": {
+        "shared_values": 8192,
+        "changed_values": 8192,
+        "max_abs_delta": 0.014870047569274902,
+        "median_abs_delta": 0.001961231231689453
+      },
+      "blk.19.loopN_mix_gamma.weight": {
+        "shared_values": 8192,
+        "changed_values": 8192,
+        "max_abs_delta": 0.018952472135424614,
+        "median_abs_delta": 0.002189710270613432
+      },
+      "blk.19.loopN_mix_opd.weight": {
+        "shared_values": 8192,
+        "changed_values": 8192,
+        "max_abs_delta": 0.015819966793060303,
+        "median_abs_delta": 0.0020728707313537598
+      },
+      "blk.23.loopN_mix_gamma.weight": {
+        "shared_values": 8192,
+        "changed_values": 8192,
+        "max_abs_delta": 0.020952967926859856,
+        "median_abs_delta": 0.002509878948330879
+      },
+      "blk.23.loopN_mix_opd.weight": {
+        "shared_values": 8192,
+        "changed_values": 8192,
+        "max_abs_delta": 0.015626609325408936,
+        "median_abs_delta": 0.0022174417972564697
+      },
+      "blk.27.loopN_mix_gamma.weight": {
+        "shared_values": 8192,
+        "changed_values": 8192,
+        "max_abs_delta": 0.01943843811750412,
+        "median_abs_delta": 0.002780251030344516
+      },
+      "blk.27.loopN_mix_opd.weight": {
+        "shared_values": 8192,
+        "changed_values": 8192,
+        "max_abs_delta": 0.016841650009155273,
+        "median_abs_delta": 0.002207159996032715
+      }
+    }
+  },
+  "storage": {
+    "e_free_bytes_after_keeping_verified_zip": 13489774592,
+    "reserve_bytes": 13421772800,
+    "additional_bytes_for_full_plain_extraction": 108478983,
+    "shortfall_for_plain_extraction_excluding_scratch": 40477191,
+    "compressed_staging_trial": {
+      "before_free_bytes": 13489143808,
+      "reserved_bytes": 13421772800,
+      "additional_scratch_margin_bytes": 8388608,
+      "minimum_free_bytes": 13436993536,
+      "verified_staged_files": {},
+      "disposition": "insufficient-space-at-current-reserve-temporary-output-cleaned",
+      "ending_free_bytes": 13489143808,
+      "engine_started": false,
+      "scope_limit": "NTFS file allocation and checksum validation only. Record staging and measure runtime lookup and setup separately."
+    }
+  },
+  "native_inference": 0,
+  "raw_v3_safetensors_checkpoint_compared": false,
+  "scope_limit": "Compares both upstream MLX exports to the Windows GGUF using its official converter and checks the release ZIP. Raw v3 training format, live inference, and cross-engine speed or logits remain separate.",
+  "windows_runtime_static_check": {
+    "build_label": [
+      "llama.cpp 4066b9d406ec1dd4f82809cd735f515adca607ce + qwen4exp loop patch, variant win-x64-cpu",
+      "repacked from llama-4066b9d-loop4: same llama-server, new loop file"
+    ],
+    "x86_64_pe32_plus": true,
+    "static_imports": [
+      "ADVAPI32.dll",
+      "api-ms-win-crt-convert-l1-1-0.dll",
+      "api-ms-win-crt-environment-l1-1-0.dll",
+      "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-locale-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "api-ms-win-crt-time-l1-1-0.dll",
+      "api-ms-win-crt-utility-l1-1-0.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "VCOMP140.DLL",
+      "VCRUNTIME140.dll",
+      "VCRUNTIME140_1.dll",
+      "WS2_32.dll"
+    ],
+    "system32_files_found": [
+      "ADVAPI32.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "VCOMP140.DLL",
+      "VCRUNTIME140.dll",
+      "VCRUNTIME140_1.dll",
+      "WS2_32.dll"
+    ],
+    "delay_import_directory_present": false,
+    "archive_patch_equal_to_pinned_github_source_after_crlf_normalization": true,
+    "source_lf_patch_sha256": "d325ae4274bb436b5e4901daf6321ee9147fc4073e61c325768dd56664bbf1ef",
+    "limitations": "PE table and static source. Executable startup additionally verified via the flags-only command probe. Model loading and runtime-generating dependencies remain untested."
+  },
+  "windows_runtime_command_probe": {
+    "exact_release_executable_sha256": "65cda858b579350aad4b2ec0864e588ab134dc34d857369e231ab1ab80b9f2d4",
+    "commands": {
+      "--version": {
+        "exit_code": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "cbcf574d277cfba79dfb5f4f0e640faeb4a696acc857ec529fd840b1e53144bd",
+        "reported_build": [
+          "version: 1.1.1-dev (build 1, commit 4066b9d)"
+        ]
+      },
+      "--help": {
+        "exit_code": 0,
+        "stdout_sha256": "c371b84764fd66d18f67be31c4df6c9b263de197228b7fc7236b7ee4fb97e8ac",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "verified_loop_options": [
+          "--loop",
+          "--loop-file",
+          "--loop-cd"
+        ]
+      }
+    },
+    "temporary_executable_removed": true,
+    "model_loaded_or_endpoint_started": false
+  },
+  "native_admission_next": [
+    "Stage an isolated matching release or a no-prefetch Windows CPU build on adequate disk space.",
+    "First compare the same pinned binary at one pass on the installed Q4 target against the matched plain build. Require genuine text and source-grounded exact output before expanding.",
+    "Compare the official T2 and T3 packs as different learned configurations. Keep LoopCD at zero and MTP off, and hold the base weights, lookup, window, budgets and input fixed.",
+    "Recreate the hash-pinned derived two-pass adapter from the first slice of the T3 per-pass tensors. Its tensor names, shapes and exact payloads match the expected T2 ABI. Qualify native loading before using it for depth-only claims."
+  ],
+  "derived_depth_only_control": {
+    "temporary_file_name": "qwen4-derived-t2-from-t3.gguf",
+    "output_bytes": 46663840,
+    "output_sha256": "7eb06566965f97f0da013505c3f9acb91f7d7c4b2898717fb3a57a855fc11a4c",
+    "writer_revision": "3cf03257f219afbe7334045ff7c6a06ac68c627d",
+    "tensor_count": 27,
+    "learned_tensor_count": 26,
+    "retained_complete_t3_tensors": 16,
+    "retained_t3_first_pass_slices": 10,
+    "unchanged_raw_payload_matches": 26,
+    "expected_names_and_shapes_matched_official_t2": true,
+    "control_info_values": [
+      12,
+      28,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "temporary_file_removed_after_verification": true,
+    "native_loader_or_quality_verified": false
+  }
+}

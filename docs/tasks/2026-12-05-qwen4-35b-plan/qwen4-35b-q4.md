@@ -1,5 +1,15 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · validate the Windows recurrence artifacts.** The
+complete Windows CPU ZIP matched its published SHA-256. The bundled
+executable ran its version and help commands. All 52 learned GGUF tensors
+matched the pinned T2 and T3 exports. All 81,920 reviewed coefficients
+in shared first-pass slices differ, while all 16 equal-shaped tensors
+match. A separate 46,663,840-byte T2 diagnostic preserves the first T3
+repeated-pass values byte for byte and passed the static format checks.
+The installed Q4 shards remain the target for all native comparisons.
+[Exact artifact and command verification](../../../reports/2026-12-13-qwen4-windows-loop-release-closure.json)
+
 **13 December · require proof of the new rule in the final Continue request.**
 The replay verifier checks the original user message, the current response
 window, the backend-issued read, the returned bytes, and the exact visible

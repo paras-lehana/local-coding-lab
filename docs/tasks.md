@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · verify the complete Windows Qwen4 recurrence release.**
+The CPU executable passed its version and help checks. All 52 learned
+adapter tensors matched conversion of the pinned publisher exports. The
+two bundles share 16 tensors. The first-pass slices of their 10 other
+tensors differ at all 81,920 coefficients. A temporary T2 control from the
+T3 slices passed all 26 payload checks. The verified archive remains staged.
+No model was loaded.
+[Full archive, tensor and command evidence](../reports/2026-12-13-qwen4-windows-loop-release-closure.json)
+
 **13 December · verify the Continue changed-rule scoring boundary.**
 Added a replay verifier that ties the current rule in the final request to a
 tool call issued after the follow-up prompt. Nine controls passed. Three real
