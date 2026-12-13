@@ -1,5 +1,18 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the bench queue through both compact Qwen gaps.**
+Rebound the two pending output-cap replays behind LFM3 and the 36-case
+context comparison. Tested their dependency decisions and exercised all
+eight authored repetition controls through the same request worker.
+The updated queue retains the hardware and memory admission checks.
+[Exact request and queue evidence](../reports/2026-12-13-compact-q4-replay-and-repetition-transport.json)
+
+Retired the one lab observer whose late-handoff condition became
+impossible once the original LFM3 handoff succeeded. Windows available
+RAM fell during the observation window. The three working queue
+observers retained their identities.
+[Process and memory sampling](../reports/2026-12-13-compact-late-handoff-observer-retirement.json)
+
 **13 December · verify and protect the live queue handoff.**
 Measured the available handoff time from the actual observer start
 times and registered a recovery observer for the specific late-Qwen

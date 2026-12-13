@@ -1,0 +1,107 @@
+{
+  "captured_at": "2026-12-13T19:55:29+05:30",
+  "scope": "Requeue the exact cap-only replay and verify the repetition controls' collector transport with authored streams.",
+  "cap_only_replay": {
+    "cases": [
+      "ts_validation",
+      "js_pool"
+    ],
+    "original_terminal": {
+      "outcome": "capacity-deferred",
+      "sha256": "cceaf4051ef52d8f14901bc3433b627ceea9df99608179f62beb44640e7db8a5"
+    },
+    "exact_new_launch_plan_sha256": "b7cc813c905a371e9d5ca4c1dff36e18cb74e33c1cb6ac744db20b3a332d499d",
+    "observer_plan_sha256": "c2290413d6a285bbe0abe09d9d21ec73c51d711a29a50d958efce5232487cf7b",
+    "observer_waiting_marker_sha256": "6f5e4ccaeb9342ac76733909e458135d0aad461dbd78e3014aa9a4f8af8fe8e2",
+    "prerequisites": [
+      "2026-12-13-lfm3-real-tools-after-exact-q4",
+      "2026-12-13-qwen35-08b-occupied-context-recovery"
+    ],
+    "frozen_native_profile_sha256": "27d57ea48951adf9648244098f76abfc31171e3568f472bb621ef74f324d8e27",
+    "available_ram_at_native_entry_gib": 6,
+    "deadline_per_request_seconds": 1200,
+    "dependency_controls_passed": 10
+  },
+  "offline_transport": {
+    "request_worker_sha256": "45dc6a53fd243693d360c95100317856da778283327db9b263b115da6eb331ce",
+    "stream_client_sha256": "6a84f4d1fda31ac1d24eccc91b5d4ca964e711d37e62efd8f4fc022379072353",
+    "original_control_evidence_sha256": "8a6d5b170546b9e99ce73a6a4a1a9a8c5e03c5b9475c01d9932a58e28f137339",
+    "synthetic_replies": 8,
+    "payloads": {
+      "ts_validation-penalty1.00-window64.json": {
+        "sha256": "7b06176e28d039665e004b406ff283067c1ecc19b77a8c8e6529fd9459f00696",
+        "output_cap": 2048,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 64,
+        "request_body_sha256": "f28bb09e2203ddac51b6313311adebd5356e6691d15c3d159f17229e9587589f",
+        "all_serialized_fields_match": true,
+        "synthetic_stream_terminal": "stop"
+      },
+      "ts_validation-penalty1.12-window64.json": {
+        "sha256": "122bdc2a3b8e7b1e478f2a47df494bf606fdcfb64de840c6971b5a3d1f27489b",
+        "output_cap": 2048,
+        "repeat_penalty": 1.12,
+        "repeat_last_n": 64,
+        "request_body_sha256": "71d8bcfde68f0beeacec61fac6abc7577c919194496ba8139c38f732d23b20cf",
+        "all_serialized_fields_match": true,
+        "synthetic_stream_terminal": "stop"
+      },
+      "ts_validation-penalty1.00-window256.json": {
+        "sha256": "7665c18fd0562fe8f32da0e31c04a7c54cc01dacc6c6ee62702d87b1209741a5",
+        "output_cap": 2048,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 256,
+        "request_body_sha256": "2813d48eb752a4c8cc686b70f5faff19e35cf907bded91c935fd969c51665b2c",
+        "all_serialized_fields_match": true,
+        "synthetic_stream_terminal": "stop"
+      },
+      "ts_validation-penalty1.12-window256.json": {
+        "sha256": "8e1398d8200c6f23e2f548558a370e66557d3d97f899104a633d4729856e8c21",
+        "output_cap": 2048,
+        "repeat_penalty": 1.12,
+        "repeat_last_n": 256,
+        "request_body_sha256": "3e7ed4cfd7ecd914e67868a2feb5d543304beb23e3004d9f5c657e2549aaa385",
+        "all_serialized_fields_match": true,
+        "synthetic_stream_terminal": "stop"
+      },
+      "js_pool-penalty1.00-window64.json": {
+        "sha256": "cdfc5fa5233a74b9453f931793d09eb9302e236809495b184969d88dbbc238a5",
+        "output_cap": 2048,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 64,
+        "request_body_sha256": "425ae93ecfd57401d794ff1609ddab6294e270ab384b4ad68b0b840e8a7edc02",
+        "all_serialized_fields_match": true,
+        "synthetic_stream_terminal": "stop"
+      },
+      "js_pool-penalty1.12-window64.json": {
+        "sha256": "fc9d3eef061636ef60d247e1c84d0507659509c6742eb53178c443f172009176",
+        "output_cap": 2048,
+        "repeat_penalty": 1.12,
+        "repeat_last_n": 64,
+        "request_body_sha256": "50f8445a5a6e7fb73201889f5907258d9856a1f3d9be1a7aa1b51eb41d5e1af0",
+        "all_serialized_fields_match": true,
+        "synthetic_stream_terminal": "stop"
+      },
+      "js_pool-penalty1.00-window256.json": {
+        "sha256": "a14b9329b119f703d37126eb661b770c7fef507c7b91151377c65fdf8dbabae3",
+        "output_cap": 2048,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 256,
+        "request_body_sha256": "35ed184935951e2a251f6232b6ebfe3247c79eeb977a926a00cdda03bd97f31f",
+        "all_serialized_fields_match": true,
+        "synthetic_stream_terminal": "stop"
+      },
+      "js_pool-penalty1.12-window256.json": {
+        "sha256": "f9b3584e46a60db8f7489af6004087d0c9ee630d2c33181a7ee1a235f17cecb0",
+        "output_cap": 2048,
+        "repeat_penalty": 1.12,
+        "repeat_last_n": 256,
+        "request_body_sha256": "64eebcfbfdfb41027b31e0537d625100ed7ff699e924ebf3471c8ef171381623",
+        "all_serialized_fields_match": true,
+        "synthetic_stream_terminal": "stop"
+      }
+    }
+  },
+  "new_native_requests": 0,
+  "behavior_or_sampling_effect_result": null
+}

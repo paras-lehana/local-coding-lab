@@ -1,5 +1,21 @@
 # Task log — Local Coding Lab
 
+**13 December · restore both Qwen coding replays to the serial queue.**
+The retry watches the active LFM3 and occupied-context processes. Both
+4,096-token requests and their native launch profile match the deferred
+run. Ten controls verified which predecessor outcomes allow dispatch.
+Eight separate repetition packets reached an authored loopback listener
+through the coding collector with every request field preserved.
+[Retry and transport evidence](../reports/2026-12-13-compact-q4-replay-and-repetition-transport.json)
+
+**13 December · close the unused late-handoff observer.**
+The original LFM3 process had already authenticated the Qwen closeout
+and started normal admission. The fallback could no longer take its
+late-handoff branch. Its owned process had a **21.11 MiB** working set
+and **12.12 MiB** private commit before exit. Windows available RAM was
+**66.73 MiB lower** after 20 seconds. The three active queue observers
+retained their process identities. [Retirement and RAM samples](../reports/2026-12-13-compact-late-handoff-observer-retirement.json)
+
 **13 December · verify the handoff from compact Qwen to LFM3.**
 The 4,096-token Qwen replay ended at the admission gate with both
 coding problems pending. The separate 1 GiB LFM3 Q6 watcher sampled

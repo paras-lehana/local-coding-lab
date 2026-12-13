@@ -1,0 +1,50 @@
+{
+  "outcome": "retired-after-verified-original-handoff",
+  "observer_program_sha256": "ac45d2c0d0530d34f710fbbe52dc743851092ae928681c25327752475b5d366a",
+  "observer_wait_marker_sha256": "e7b07d5039fbc2f3d6adb69e1566f97eaf43fc47132e584198444ccbc0beceae",
+  "ordinary_lfm3_handoff_receipt_sha256": "dba14a8442fb50c3adff9d80aa48a816426449930a8e730b9e35791b78d97d25",
+  "original_qwen_receipt_sha256": "cceaf4051ef52d8f14901bc3433b627ceea9df99608179f62beb44640e7db8a5",
+  "retired_owned_observers": 1,
+  "retired_process_had_children": false,
+  "retired_process_working_set_bytes": 22130688,
+  "retired_process_private_commit_bytes": 12713984,
+  "retired_observer_exit_code": 15,
+  "other_observers_verified_running": 3,
+  "interrupted_model_inference": 0,
+  "apps_terminated": 0,
+  "before": {
+    "time": "2026-12-13T19:56:46.557+05:30",
+    "available_ram_bytes": 5271351296,
+    "available_commit_bytes": 17600012288
+  },
+  "after": [
+    {
+      "time": "2026-12-13T19:56:46.563+05:30",
+      "available_ram_bytes": 5282951168,
+      "available_commit_bytes": 17612156928
+    },
+    {
+      "time": "2026-12-13T19:56:48.564+05:30",
+      "available_ram_bytes": 5287264256,
+      "available_commit_bytes": 17692180480
+    },
+    {
+      "time": "2026-12-13T19:56:51.564+05:30",
+      "available_ram_bytes": 5245976576,
+      "available_commit_bytes": 17684779008
+    },
+    {
+      "time": "2026-12-13T19:56:56.564+05:30",
+      "available_ram_bytes": 5229772800,
+      "available_commit_bytes": 17680617472
+    },
+    {
+      "time": "2026-12-13T19:57:06.564+05:30",
+      "available_ram_bytes": 5201383424,
+      "available_commit_bytes": 17586786304
+    }
+  ],
+  "host_available_ram_delta_at_20s_bytes": -69967872,
+  "interpretation": "Whole-host RAM samples include concurrent activity. Working-set and private-commit readings describe the retired observer.",
+  "private_retirement_receipt_sha256": "c93023890f0cefaaa4ee5969029a28a758cb8c7569a07ba3ede0afebca6d3dc8"
+}

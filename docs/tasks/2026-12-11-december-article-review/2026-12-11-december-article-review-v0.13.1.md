@@ -40,8 +40,11 @@ article review.
 
 1. **Keep the live queue.** Finish the LFM3 package comparison and its
    registered compact context successor as their admission gates clear.
-   Rebind both clipped Qwen cases after the current queue in a fresh
-   6 GiB scope. Run the output-only comparison before varying repetition.
+   The two clipped Qwen cases are registered behind both in a fresh
+   **6 GiB** scope. Run the output-only comparison before varying
+   repetition. The real request worker forwarded all eight prepared
+   repetition controls unchanged to an authored loopback endpoint.
+   [Dispatch and transport receipts](../../../reports/2026-12-13-compact-q4-replay-and-repetition-transport.json)
 2. **Finish the Qwen4 changed-rule workflow.** Verify current policy bytes
    at the model boundary, an actual saved diff, and a correct omission
    response in separate sessions. Prioritize Continue, then Copilot and
