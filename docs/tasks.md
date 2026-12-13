@@ -7384,3 +7384,16 @@ screen allowance. Every 2B case stops at the missing clock
 constructor argument. Qwen4 control matched 34/34. The older 0.8B
 Q8 error list matched after postponing annotations in the 3.12 guest.
 See reports/2026-12-13-wasi-archived-ttl-screen-diagnostics.json.
+
+13 December 22:32 IST. A bounded QuickJS guest ran the unchanged
+supplemental settlement fixture on four archived JavaScript answers.
+Flint scored 3/3, Qwen4 CPU capped 1/3, and Coder 14B and Qwen3 8B 0/3.
+Four authored controls match the original Node verdicts. The native
+observer stayed in its own admission window. See reports/2026-12-13-quickjs-worker-pool-settlement-diagnostic.md.
+
+13 December 22:40 IST. Adopted four supplemental settlement rows and
+four metrics, preserving 2,086 sealed attempts. The three verified
+native watchers and their Python shims/consoles totaled 103.5 MiB
+sampled working set with no owned inference engine loaded. No
+worker, desktop app, or memory cache was terminated or purged.
+See reports/2026-12-13-quickjs-settlement-matrix-adoption.json.

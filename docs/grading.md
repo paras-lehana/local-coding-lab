@@ -181,6 +181,13 @@ uninterpretable output. Exit zero indicates that the verdict was collected.
 Read the individual `checks` and the separate unhandled-rejection field.
 [Guarded registration and exact inputs](../reports/2026-12-13-worker-pool-settlement-guarded-registration.json)
 
+The separate QuickJS/WebAssembly diagnostic uses the same functions
+under a deterministic virtual clock. The exact frozen Linux/Node
+fixture remains the reference for the original eleven checks and
+process-level unhandled rejections. The guest reproduced four authored
+settlement control outcomes, including their negative messages, before
+running four archived answers. [Diagnostic and isolation scope](../reports/2026-12-13-quickjs-worker-pool-settlement-diagnostic.md)
+
 ## Model-authored tests
 
 Record the number of tests that actually ran. An empty successful exit

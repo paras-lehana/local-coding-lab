@@ -1,0 +1,424 @@
+{
+  "date": "2026-12-13",
+  "scope": "Four exact archived JavaScript worker-pool implementations tested with the unchanged supplemental settlement fixture inside QuickJS in WebAssembly with virtual timers. Frozen Linux/Node grades and runtime-specific rejection tracking stay separate.",
+  "new_native_requests": 0,
+  "whole_process_unhandled_rejection_observation": null,
+  "per_case_scores_out_of_three": {
+    "flint": 3,
+    "qwen4_cpu": 1,
+    "coder14": 0,
+    "qwen3_8b": 0
+  },
+  "guest_constraints": {
+    "memory_mib": 32,
+    "stack_kib": 512,
+    "wall_ms": 800,
+    "scheduler_cycles": 400,
+    "timers": "All callbacks and a deterministic virtual clock are inside the guest. The host pumps pending promise jobs before each timer.",
+    "no_module_loader": true,
+    "host_callbacks_exposed_to_guest": 0
+  },
+  "host_constraints": {
+    "node_old_space_mib": 64,
+    "running_ram_floor_gib": 3,
+    "working_set_guard_mib": 256,
+    "entry_min_gib": 3.35,
+    "last_test_process_has_exited": true,
+    "peak_sampled_mib": 58.140625
+  },
+  "authored_control_vectors_matched": 4,
+  "authored_control_assertions_matched": 12,
+  "virtual_timer_v8_rehearsal": {
+    "strict-wait-and-fail-fast": {
+      "checks": [
+        {
+          "name": "reject-before-unresolved-peer-finishes",
+          "passed": true
+        },
+        {
+          "name": "wait-for-replacement-worker",
+          "passed": true
+        },
+        {
+          "name": "preserve-null-rejection-and-stop",
+          "passed": true
+        }
+      ],
+      "timerSteps": 2
+    },
+    "wait-for-all-peers-on-error": {
+      "checks": [
+        {
+          "name": "reject-before-unresolved-peer-finishes",
+          "passed": false,
+          "reason": "the first rejection did not reach the caller while a peer was pending"
+        },
+        {
+          "name": "wait-for-replacement-worker",
+          "passed": true
+        },
+        {
+          "name": "preserve-null-rejection-and-stop",
+          "passed": true
+        }
+      ],
+      "timerSteps": 2
+    },
+    "detached-refill": {
+      "checks": [
+        {
+          "name": "reject-before-unresolved-peer-finishes",
+          "passed": true
+        },
+        {
+          "name": "wait-for-replacement-worker",
+          "passed": false,
+          "reason": "the pool settled while its replacement worker was pending"
+        },
+        {
+          "name": "preserve-null-rejection-and-stop",
+          "passed": true
+        }
+      ],
+      "timerSteps": 1
+    },
+    "discard-null-rejection": {
+      "checks": [
+        {
+          "name": "reject-before-unresolved-peer-finishes",
+          "passed": true
+        },
+        {
+          "name": "wait-for-replacement-worker",
+          "passed": true
+        },
+        {
+          "name": "preserve-null-rejection-and-stop",
+          "passed": false,
+          "reason": "the pool did not preserve the first rejection reason"
+        }
+      ],
+      "timerSteps": 2
+    }
+  },
+  "short_capacity_window": {
+    "samples": 74,
+    "max_ram_bytes": 3216363520,
+    "started_guest": false,
+    "log_sha256": "0f25d1565521f547614893acf576e3a55a34ffe494fe18eb3272903cf99b7cec"
+  },
+  "admission": {
+    "authored": {
+      "sample_log_sha256": "365aafd15501b465c9d3896a4fd02919ee95bbee42b929e10074bd7e20f18ea6",
+      "samples": 28,
+      "last_two_available_ram_bytes": [
+        3639017472,
+        3635605504
+      ]
+    },
+    "archived": {
+      "sample_log_sha256": "fc42a61c4c848847ae16d2dcb08f1dfce11cb7d6dafbebf10c7beee5fc085a63",
+      "samples": 4,
+      "last_two_available_ram_bytes": [
+        3602677760,
+        3608432640
+      ]
+    }
+  },
+  "registration_sha256": "b6ce3d5aeafaeb58f8d5d450fed339019882231aa2112081b3f167d6373b3727",
+  "source_receipts": {
+    "fixture_sha256": "c3469a2a04041466957400136c730713c97284818fd886ccfd23a925f08b0313",
+    "runner_sha256": "28db89b3f28d5b8cb5b6ce0578ded04d3e7dea75b0980124879059c9c08b2082",
+    "packet_plan_sha256": "832e2b1468e290bdfef98d5407d2adac5c24151b57b461b35374f4fa7304082d",
+    "cross_model_review_sha256": "fba17a7dc4ca22b9eec069cf7334d665df8f518a884b1352e60a71e9e5b2e99c",
+    "registry_packages": {
+      "quickjs-emscripten-core": {
+        "version": "0.32.0",
+        "url": "https://registry.npmjs.org/quickjs-emscripten-core/-/quickjs-emscripten-core-0.32.0.tgz",
+        "integrity": "sha512-QFnPfjFey8EqknSrSxe1hZrf1/8z7/6s1QzGOmKo6++02r7QRRX7ZoyNaZh7JuVjWsVW87KnQrbZqnHkOAzUyg==",
+        "tarball_bytes": 174141
+      },
+      "@jitl/quickjs-wasmfile-release-sync": {
+        "version": "0.32.0",
+        "url": "https://registry.npmjs.org/@jitl/quickjs-wasmfile-release-sync/-/quickjs-wasmfile-release-sync-0.32.0.tgz",
+        "integrity": "sha512-BKNDI/TPBfGlLNGYpLrhcDGXmIk4xHm4MRAisOBnOzpXVn9HZWsfmMAc9WMBrAHjvvds6HOikKeaOBKdPdpVrg==",
+        "tarball_bytes": 254219
+      },
+      "@jitl/quickjs-ffi-types": {
+        "version": "0.32.0",
+        "url": "https://registry.npmjs.org/@jitl/quickjs-ffi-types/-/quickjs-ffi-types-0.32.0.tgz",
+        "integrity": "sha512-v9T+GQpmk43VDJ7d72sf0Nexhk+ArvtUihW27dy7lqAl0zBObFKtSBBIm5RBjwIhE8VwsPPm9PNuvPvNqLWUEg==",
+        "tarball_bytes": 10005
+      }
+    },
+    "runtime_artifact_manifest_sha256": "6a48f112d01f7172de726a7c80f55666654490c94017e4d2541c1007248c3497",
+    "case_input_pins": {
+      "flint": {
+        "candidate_file": "flint.candidate.js",
+        "candidate_sha256": "1c2e22bbe0b076a1f6a5086250a2dfd4b37c7350bf50b28373df1523657e919c",
+        "request_sha256": "57e7962f9c3db49af43e8346fed959d9a1fc15f0798cdbc84f2e4503403201a3",
+        "response_sha256": "0772f7a20f6ef834001c20418434d838f21d49e3d12fc8b090527a4052b68e40",
+        "profile": "Recursive Flint UD-IQ3_XXS"
+      },
+      "qwen4_cpu": {
+        "candidate_file": "qwen4_cpu.candidate.js",
+        "candidate_sha256": "de8d55f2326b171c3768af9799ebc7ef60fa7ec436944ff36a4b6e723f4d7a7c",
+        "request_sha256": "15d786422f75dcdbfcfc55556a4448ddc2af3b7aa2ef89284154fdac0f7a466c",
+        "response_sha256": "a1c6c909b5236a4dba5bef93d5c31b0026d5b21b268e442e64ebc2774fbcc7f1",
+        "profile": "Qwen4-35B Q4, CPU q8 KV, reasoning cap 512"
+      },
+      "coder14": {
+        "candidate_file": "coder14.candidate.js",
+        "candidate_sha256": "a075a9a6769184962f8fe6a0e72542fdc26673ec386765044d6d421388f92136",
+        "request_sha256": "6aa9e34db5190f282a092b5d1338b2ad3478053ce34439d065dfb012d0e9e15f",
+        "response_sha256": "81487fceef3fb59ff6d39e271ebf0333ee3a01b37ca1d850304ade11bdd4f348",
+        "profile": "Qwen2.5-Coder-14B Q4"
+      },
+      "qwen3_8b": {
+        "request_sha256": "1b50db1767d281f0a85cf841107e14302bebbaa3d17fc3e3e0f6ccded224c12a",
+        "response_sha256": "b8e73b3da30c5ee4fe89c2ede4843d386c76530dc3ddf4d15751d3cd688b05a6",
+        "selected_source_sha256": "35ce3b5a680946b3242365b60aca3936b3cb8dc429db5426fc7a214952f73030",
+        "profile": "Qwen3-8B Q4, GPU37"
+      }
+    },
+    "authored_results": {
+      "strict-wait-and-fail-fast": {
+        "checks": [
+          {
+            "name": "reject-before-unresolved-peer-finishes",
+            "passed": true
+          },
+          {
+            "name": "wait-for-replacement-worker",
+            "passed": true
+          },
+          {
+            "name": "preserve-null-rejection-and-stop",
+            "passed": true
+          }
+        ],
+        "guest_capabilities": {
+          "process": "undefined",
+          "require": "undefined",
+          "fetch": "undefined",
+          "WebAssembly": "undefined",
+          "read": "undefined",
+          "requireViaConstructor": "undefined"
+        },
+        "timer_steps": 2
+      },
+      "wait-for-all-peers-on-error": {
+        "checks": [
+          {
+            "name": "reject-before-unresolved-peer-finishes",
+            "passed": false,
+            "reason": "the first rejection did not reach the caller while a peer was pending"
+          },
+          {
+            "name": "wait-for-replacement-worker",
+            "passed": true
+          },
+          {
+            "name": "preserve-null-rejection-and-stop",
+            "passed": true
+          }
+        ],
+        "guest_capabilities": {
+          "process": "undefined",
+          "require": "undefined",
+          "fetch": "undefined",
+          "WebAssembly": "undefined",
+          "read": "undefined",
+          "requireViaConstructor": "undefined"
+        },
+        "timer_steps": 2
+      },
+      "detached-refill": {
+        "checks": [
+          {
+            "name": "reject-before-unresolved-peer-finishes",
+            "passed": true
+          },
+          {
+            "name": "wait-for-replacement-worker",
+            "passed": false,
+            "reason": "the pool settled while its replacement worker was pending"
+          },
+          {
+            "name": "preserve-null-rejection-and-stop",
+            "passed": true
+          }
+        ],
+        "guest_capabilities": {
+          "process": "undefined",
+          "require": "undefined",
+          "fetch": "undefined",
+          "WebAssembly": "undefined",
+          "read": "undefined",
+          "requireViaConstructor": "undefined"
+        },
+        "timer_steps": 1
+      },
+      "discard-null-rejection": {
+        "checks": [
+          {
+            "name": "reject-before-unresolved-peer-finishes",
+            "passed": true
+          },
+          {
+            "name": "wait-for-replacement-worker",
+            "passed": true
+          },
+          {
+            "name": "preserve-null-rejection-and-stop",
+            "passed": false,
+            "reason": "the pool did not preserve the first rejection reason"
+          }
+        ],
+        "guest_capabilities": {
+          "process": "undefined",
+          "require": "undefined",
+          "fetch": "undefined",
+          "WebAssembly": "undefined",
+          "read": "undefined",
+          "requireViaConstructor": "undefined"
+        },
+        "timer_steps": 2
+      }
+    },
+    "archived_results": {
+      "flint": {
+        "checks": [
+          {
+            "name": "reject-before-unresolved-peer-finishes",
+            "passed": true
+          },
+          {
+            "name": "wait-for-replacement-worker",
+            "passed": true
+          },
+          {
+            "name": "preserve-null-rejection-and-stop",
+            "passed": true
+          }
+        ],
+        "guest_capabilities": {
+          "process": "undefined",
+          "require": "undefined",
+          "fetch": "undefined",
+          "WebAssembly": "undefined",
+          "read": "undefined",
+          "requireViaConstructor": "undefined"
+        },
+        "timer_steps": 2
+      },
+      "qwen4_cpu": {
+        "checks": [
+          {
+            "name": "reject-before-unresolved-peer-finishes",
+            "passed": false,
+            "reason": "the first rejection did not reach the caller while a peer was pending"
+          },
+          {
+            "name": "wait-for-replacement-worker",
+            "passed": false,
+            "reason": "the pool did not return both results in input order"
+          },
+          {
+            "name": "preserve-null-rejection-and-stop",
+            "passed": true
+          }
+        ],
+        "guest_capabilities": {
+          "process": "undefined",
+          "require": "undefined",
+          "fetch": "undefined",
+          "WebAssembly": "undefined",
+          "read": "undefined",
+          "requireViaConstructor": "undefined"
+        },
+        "timer_steps": 4
+      },
+      "coder14": {
+        "checks": [
+          {
+            "name": "reject-before-unresolved-peer-finishes",
+            "passed": false,
+            "reason": "the first rejection did not reach the caller while a peer was pending"
+          },
+          {
+            "name": "wait-for-replacement-worker",
+            "passed": false,
+            "reason": "the pool settled while its replacement worker was pending"
+          },
+          {
+            "name": "preserve-null-rejection-and-stop",
+            "passed": false,
+            "reason": "the pool did not preserve the first rejection reason"
+          }
+        ],
+        "guest_capabilities": {
+          "process": "undefined",
+          "require": "undefined",
+          "fetch": "undefined",
+          "WebAssembly": "undefined",
+          "read": "undefined",
+          "requireViaConstructor": "undefined"
+        },
+        "timer_steps": 1
+      },
+      "qwen3_8b": {
+        "checks": [
+          {
+            "name": "reject-before-unresolved-peer-finishes",
+            "passed": false,
+            "reason": "the first two workers did not start together"
+          },
+          {
+            "name": "wait-for-replacement-worker",
+            "passed": false,
+            "reason": "the replacement worker did not start"
+          },
+          {
+            "name": "preserve-null-rejection-and-stop",
+            "passed": false,
+            "reason": "the pool did not preserve the first rejection reason"
+          }
+        ],
+        "guest_capabilities": {
+          "process": "undefined",
+          "require": "undefined",
+          "fetch": "undefined",
+          "WebAssembly": "undefined",
+          "read": "undefined",
+          "requireViaConstructor": "undefined"
+        },
+        "timer_steps": 2
+      }
+    },
+    "authored_host_receipt": {
+      "status": "exited",
+      "returncode": 0,
+      "elapsed_seconds": 0.36,
+      "sampled_peak_working_set_bytes": 58376192,
+      "minimum_available_ram_bytes": 3590303744,
+      "node_sha256": "63c259c81e5d472b5f11c8d506070130cb04a1ecf84b80377a34ed6ec9048088",
+      "packet_sha256": "3a49338c19b09b25d2e1449958ce21e1bc4d835a4e983f85ee8da7bb0e8eaaa4",
+      "stdout_sha256": "6982f55ccb0fdefa5a7342119ed01d4f024d87357821baa5969af8a5127ae043",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "archived_host_receipt": {
+      "status": "exited",
+      "returncode": 0,
+      "elapsed_seconds": 0.312,
+      "sampled_peak_working_set_bytes": 60964864,
+      "minimum_available_ram_bytes": 3572068352,
+      "node_sha256": "63c259c81e5d472b5f11c8d506070130cb04a1ecf84b80377a34ed6ec9048088",
+      "packet_sha256": "479cd891a264fb3e3b18b8b8158779d611f7e73aeab2472906c15492725638dd",
+      "stdout_sha256": "f865b5b7ad4513aec9ff76a32f6886c2e999f6e8ba226aea3a1a624b1d4d1207",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "process_unhandled_rejection_observation": null,
+    "new_native_requests": 0
+  }
+}

@@ -1,5 +1,11 @@
 # Current model comparison
 
+**13 December · compare worker-pool settlement.** Flint UD-IQ3_XXS
+passed **3/3** new virtual-time checks, the capped Qwen4 CPU answer
+passed **1/3** and Qwen2.5-Coder-14B Q4 and Qwen3-8B Q4 each passed **0/3**.
+The fixture tests delivery of the first error, waiting for replacement
+work and preserving a null rejection. [Results and runtime limits](../reports/2026-12-13-quickjs-worker-pool-settlement-diagnostic.md)
+
 **13 December · replay two archived TTL/LRU load outcomes.**
 Qwen3 0.6B Q8 raises `NameError` at the class header before any
 behavior check. Qwen3.5 2B Q6 reaches **0/34** in a separate

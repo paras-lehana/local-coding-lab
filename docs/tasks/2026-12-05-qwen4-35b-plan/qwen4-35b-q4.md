@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · worker-pool settlement.** The archived CPU q8 KV
+answer with a 512-token reasoning cap passed **1/3** virtual-time checks.
+It retained the null rejection and failed prompt rejection with a pending
+peer and ordered completion after a replacement worker. The separate
+frozen-runtime behavior grade remains unchanged. [Exact diagnostic](../../../reports/2026-12-13-quickjs-worker-pool-settlement-diagnostic.md)
+
 **13 December · queue the checked Continue follow-up.** The live
 runner now passes the settled changed-rule turn through the latest
 rule-return grader. The rehearsal combines the real archived opening

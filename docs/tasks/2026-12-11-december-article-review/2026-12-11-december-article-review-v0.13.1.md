@@ -2,6 +2,14 @@
 
 ## Latest status and resume order
 
+**13 December, 22:32 IST.** The virtual-time worker-pool grader found
+an admitted RAM window. All four archived answers completed the three
+supplemental settlement checks in the isolated QuickJS guest. Flint
+scored 3/3, Qwen4 1/3, and Coder 14B and Qwen3 8B 0/3. The four
+maintainer-authored controls matched the saved Node results. The
+Windows Node wrapper peaked at 58.1 MiB sampled working set.
+[Exact virtual-time results](../../../reports/2026-12-13-quickjs-worker-pool-settlement-diagnostic.md)
+
 **13 December, 22:15 IST.** Replayed two screened cache answers. Qwen3
 0.6B Q8 reproduces its class-definition failure. Qwen3.5 2B Q6 scores
 0/34 in the lock-only diagnostic because the constructor omits the

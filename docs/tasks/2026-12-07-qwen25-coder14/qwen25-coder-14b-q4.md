@@ -1,5 +1,10 @@
 # Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
 
+**13 December · worker-pool settlement.** The unchanged archived
+answer passed **0/3** supplemental virtual-time checks. It settled
+while a replacement worker was pending and lost the null rejection.
+[Exact diagnostic and original reply pins](../../../reports/2026-12-13-quickjs-worker-pool-settlement-diagnostic.md)
+
 **13 December · verify unchanged fill-in-the-middle behavior.** The 14B
 and 7B replies have the identical syntax tree and five isolated errors
 under the same 83-token request. The 14B's 32.33 s server response was

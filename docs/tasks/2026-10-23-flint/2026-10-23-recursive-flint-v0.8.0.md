@@ -1,5 +1,11 @@
 # Recursive Flint on RTX 3080 10 GB
 
+**13 December · worker-pool settlement.** The same archived UD-IQ3_XXS
+implementation that passed the original 11 checks also passed **3/3**
+supplemental virtual-time checks. It returns the first error while a
+peer is pending, waits for replacement work, and preserves null rejection.
+[Exact diagnostic](../../../reports/2026-12-13-quickjs-worker-pool-settlement-diagnostic.md)
+
 **Current take — 10 November, experiment still active:** Flint shows useful
 instruction-following evidence, but this native-reasoning configuration does
 not reliably finish. Keep Qwen Q4 as the retained reference; no Flint variant

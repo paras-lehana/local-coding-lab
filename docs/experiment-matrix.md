@@ -1,5 +1,15 @@
 # Experiment coverage index
 
+**13 December · add the worker-pool settlement diagnostic.** Four
+archived answers were checked with virtual timers in QuickJS. Three
+settlement indicators and their total stay distinct from the original
+Node score and unhandled rejection check. The current tables contain
+**2,090 attempts across 1,888 configurations**. All 2,086 earlier
+attempt seals were retained.
+[Current tables](../reports/2026-12-13-experiment-tables-quickjs-settlement-v1/index.md)
+· [Page manifest](../reports/2026-12-13-experiment-tables-quickjs-settlement-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-13-quickjs-settlement-matrix-adoption.json)
+
 **13 December · record the Qwen3.5 2B Q6 TTL constructor diagnostic.**
 The unchanged reply failed all 34 fixture calls at construction. The
 original screen and attempt seals are preserved. The matrix has
