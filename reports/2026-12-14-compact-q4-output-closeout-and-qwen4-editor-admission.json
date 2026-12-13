@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-14",
+  "captured_local": "2026-12-14T01:51:56.821281+05:30",
+  "scope": "Observed transition from compact Q4 output replay to the Qwen4 Continue changed-rule admission.",
+  "compact_q4_output4096": {
+    "outcome": "capacity-deferred",
+    "entry_available_ram_gib": 6,
+    "native_requests": 0,
+    "pending": [
+      "ts_validation",
+      "js_pool"
+    ],
+    "sample_count": 480,
+    "eligible_samples": 0,
+    "samples_sha256": "d070dc54e1e94adfbd8c7fb430f5475977280fa788248773de1eee9c7736c3bf",
+    "peak_ram_bytes": 4695597056,
+    "first_sample_local": "2026-12-13T23:49:54.173796+05:30",
+    "last_sample_local": "2026-12-14T01:49:39.852398+05:30",
+    "terminal_sha256": "cceaf4051ef52d8f14901bc3433b627ceea9df99608179f62beb44640e7db8a5",
+    "handoff_sha256": "470649a001063c5471f3331c57fb2c2c3c8cde1b0da0ef362aa7732a6d7201ca",
+    "queued_plan_sha256": "b7cc813c905a371e9d5ca4c1dff36e18cb74e33c1cb6ac744db20b3a332d499d"
+  },
+  "qwen4_continue": {
+    "outcome_at_capture": "live-admission-after-verified-compact-exit",
+    "native_requests": 0,
+    "editor_opened": false,
+    "profile_order": [
+      {
+        "working_set_gib": 3.0,
+        "available_ram_gib": 9.0
+      },
+      {
+        "working_set_gib": 2.0,
+        "available_ram_gib": 8.0
+      },
+      {
+        "working_set_gib": 1.25,
+        "available_ram_gib": 7.25
+      },
+      {
+        "working_set_gib": 1.0,
+        "available_ram_gib": 7.0
+      }
+    ],
+    "original_wait_seconds": 7200,
+    "eligible_samples": 0,
+    "observed_sample_count": 9,
+    "observation_sha256": "7b09de23961a6b07d28e07c5aff9709418416491764a843b63db611daf57f598",
+    "smallest_entry_available_ram_gib": 7,
+    "peak_available_ram_gib": 3.721088409423828,
+    "entry_commit_available_gib": 12,
+    "verified_predecessors_sha256": "0bef7c20ec1ffdbdc51b2769c22899cd8d0ef1054a58d1d95cc4616278a8a676",
+    "verified_compact_handoff_sha256": "470649a001063c5471f3331c57fb2c2c3c8cde1b0da0ef362aa7732a6d7201ca",
+    "active_plan_sha256": "ae71e35ca907e3be419e80556edcae1d8690697a47f2a33fc5a503004655e96d",
+    "observer_identity_verified": true
+  },
+  "native_scores_added": 0,
+  "prior_roster_evidence": {
+    "M27": {
+      "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q4-output4096-admission.json",
+      "evidence_sha256": "8b402608c2aaa84db9a0a1d29a2420e00841069ed902c425eea74b9c179c5040"
+    },
+    "M53": {
+      "evidence_reference": "reports/2026-12-13-qwen4-editor-latest-rule-runner-queued.json",
+      "evidence_sha256": "11e6be39404b76b2c379588f486b99f8dc15f65ff292acbaee80589842922dda"
+    }
+  }
+}

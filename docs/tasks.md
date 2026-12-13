@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · hand the native queue to Qwen4 Continue.**
+The compact 4,096-output retry recorded **480** samples, zero
+eligible and a **4.37 GiB** peak. Both requests remain pending.
+The Qwen4 successor verified the exact closeout and began its own
+RAM admission. [Terminal and active successor](../reports/2026-12-14-compact-q4-output-closeout-and-qwen4-editor-admission.json)
+
 **14 December · test cache implementations with exact integer clocks.**
 The supplemental fixture checked five deterministic cases against the
 thirteen distinct sources from the 15 top frozen deployments.

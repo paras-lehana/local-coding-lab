@@ -2,11 +2,18 @@
 
 ## Latest status and resume order
 
+**14 December · advance to Qwen4's Continue changed-rule trial.**
+The compact 4,096-output replay closed without either request.
+Its **480 observations** peaked at **4.37 GiB** against **6 GiB**
+required. The Qwen4 successor verified the handoff and began
+sampling under its existing **7 GiB** minimum. The cache pair and
+LFM3 remain serial successors.
+[Terminal and live admission evidence](../../../reports/2026-12-14-compact-q4-output-closeout-and-qwen4-editor-admission.json)
+
 **14 December · compare exact cache clocks.**
 The Qwen4 Q4 high/512 cache reply passed 3/5 supplemental cases.
 It lost integer precision while the other 14 perfect frozen
-deployments passed all five. The native compact output replay is
-still first, followed by Qwen4's editor and cache comparisons.
+deployments passed all five.
 [Clock and eviction diagnoses](../../../reports/2026-12-14-ttl-clock-boundaries.md)
 
 **14 December · grade the archived autocomplete outputs.**

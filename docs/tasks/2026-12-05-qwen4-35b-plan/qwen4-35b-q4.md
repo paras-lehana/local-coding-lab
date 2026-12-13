@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · start Continue admission after the compact closeout.**
+The changed-rule reread and save trial verified the predecessor's
+exit and began sampling. Its 1 GiB working-set profile requires
+7 GiB available RAM and 12 GiB available commit.
+[Active admission evidence](../../../reports/2026-12-14-compact-q4-output-closeout-and-qwen4-editor-admission.json)
+
 **14 December · check exact TTL clock precision.** The four-expert
 high/512 implementation passed 3/5 supplemental cases. It cast the
 lifetime to float and expired values early in both integer cases.

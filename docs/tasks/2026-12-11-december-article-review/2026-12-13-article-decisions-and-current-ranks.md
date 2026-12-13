@@ -57,10 +57,10 @@ artifact check. [Experiment table](../../experiment-matrix.md)
 
 | Order | Status and next pass condition |
 |---|---|
-| 1 | The compact Qwen 4,096-output replay now waits for RAM. Grade the two exact TypeScript and JavaScript regenerations. The 36 occupied-context requests remain pending. |
-| 2 | Qwen4 Continue changed-rule trial is queued. Verify the latest returned bytes, the saved change and old regressions. Follow with the matching Copilot edit. [Editor registration](../../../reports/2026-12-13-qwen4-editor-latest-rule-runner-queued.json) |
-| 3 | Qwen4's 12,267-token cache pair is queued. It holds q8 K/V and a 16K slot fixed and compares zero versus four checkpoints. Its load floor is 10 GiB. [Exact conditions](../../../reports/2026-12-13-qwen4-12267-after-editor-registration.md) |
-| 4 | LFM3's original eight awake and twelve tool/file requests follow Qwen4. Its load floor is 5.25 GiB. [Live handoff](../../../reports/2026-12-13-lfm3-after-current-qwen4-cache-registration.md) |
+| 1 | Qwen4 Continue changed-rule trial is sampling for admission. Its smallest profile needs 7 GiB available. Verify returned bytes, the saved change and behavior under both rules, then repeat in Copilot. [Live admission receipt](../../../reports/2026-12-14-compact-q4-output-closeout-and-qwen4-editor-admission.json) |
+| 2 | Qwen4's 12,267-token cache pair is queued. It holds q8 K/V and a 16K slot fixed and compares zero versus four checkpoints. Its load floor is 10 GiB. [Exact conditions](../../../reports/2026-12-13-qwen4-12267-after-editor-registration.md) |
+| 3 | LFM3's original eight awake and twelve tool/file requests follow Qwen4. Its load floor is 5.25 GiB. [Live handoff](../../../reports/2026-12-13-lfm3-after-current-qwen4-cache-registration.md) |
+| 4 | Compact Qwen remains open for the 4,096-output TypeScript and JavaScript pair and the 36 occupied-context requests. The current output replay's admission window closed below 6 GiB. [Closeout](../../../reports/2026-12-14-compact-q4-output-closeout-and-qwen4-editor-admission.json) |
 | 5 | Higher Qwen4 precision, conventional/compact Inkling and Bonsai pack variants await space. Use a fixed lookup and drafting off first. Compare source grounding, failed-read recovery, Hindi literals, executable code and the saved diff. Test MTP separately. |
 | 6 | Stock and Tandem Windows builds are linked, and the Strata Windows route has a signed artifact preflight. CUDA execution remains open. Start with stock expert cache off/on and same-GGUF Tandem, then Strata on its own verified pack. Compare stock Flash and the two-pass overlay separately at matched effort and output. [Windows Tandem](../../../reports/2026-12-12-tandem-windows-fork-linked-and-passive-ram.json) · [Strata](../../../reports/2026-12-13-strata-230-signed-windows-route-and-memory.json) |
 

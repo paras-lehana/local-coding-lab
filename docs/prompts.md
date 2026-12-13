@@ -1,5 +1,10 @@
 # Prompt log — Local Coding Lab
 
+**14 December · verify the next native trial after compact closeout.**
+Watched the original compact admission window end and verified that
+the Qwen4 Continue owner accepted its terminal receipt and began
+sampling. [Exact handoff evidence](../reports/2026-12-14-compact-q4-output-closeout-and-qwen4-editor-admission.json)
+
 **14 December · check precision bugs beyond the frozen cache score.**
 Ran a fixed supplemental suite on the exact archived implementations
 that passed all 34 frozen checks. Verified loss of integer timing
