@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · verify six Continue analyses on the same four attachments.**
+All four source files reached each model byte-for-byte. Qwen4 delivered
+the only complete analysis. Three replies hit the output limit and two
+were interrupted. Reverified Qwen4's separate 6/6 saved-file grade and
+Dory's later edit attempt, which left the synthetic workspace unchanged.
+[Actual wire and save comparison](../reports/2026-12-13-continue-four-attachment-wire-comparison.md)
+
 **13 December · verify the generated-test verdicts for 19 router replies.**
 Eight launch settings used the same question and independent checker body.
 Four replies passed every authored test while missing independent

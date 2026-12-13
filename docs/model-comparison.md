@@ -1,5 +1,13 @@
 # Current model comparison
 
+**13 December · compare six actual Continue four-file requests.**
+The six requests carried the same exact file contents and core
+question. Qwen4 completed all six analysis items in 193.31 s.
+Three models hit their output budget and two stopped mid-response.
+A later Qwen4 save passed 6/6 independent groups. Dory's separate
+edit request returned no visible content before the recorder stopped.
+[Wire versus edit outcomes](../reports/2026-12-13-continue-four-attachment-wire-comparison.md)
+
 **13 December · compare generated tests with independent merge checks.**
 Qwen3-Coder-30B had two 7/7 authored suites with only 2/6 and 3/6
 independent groups passing. GLM-4.7-Flash Q6 had two fully passing

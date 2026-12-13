@@ -1,0 +1,501 @@
+{
+  "common_attachments": {
+    ".claude/CLAUDE.md": {
+      "decoded_utf8_bytes": 425,
+      "sha256": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d"
+    },
+    ".github/instructions/v2/python.md": {
+      "decoded_utf8_bytes": 313,
+      "sha256": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8"
+    },
+    "docs/config-contract.md": {
+      "decoded_utf8_bytes": 548,
+      "sha256": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+    },
+    "src/config_loader.py": {
+      "decoded_utf8_bytes": 378,
+      "sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff"
+    }
+  },
+  "common_core_question_sha256": "ca66e7c5929fe51fde9acf2ef169df5eb8793e1c790f5128f0c1eb2f3cf35462",
+  "counts": {
+    "complete-answer": 1,
+    "output-limited": 3,
+    "transport-incomplete": 2
+  },
+  "date": "2026-12-13",
+  "fresh_editor_actions": 0,
+  "fresh_model_requests": 0,
+  "profiles": [
+    {
+      "advertised_tools": 0,
+      "completed_quality_score": 6,
+      "done_event": true,
+      "finish_reason": "stop",
+      "first_visible_seconds": 128.42199999999139,
+      "latest_user_text_sha256": "6bffd74804d94a4c0b950deaf9f29f1665f613dff2c4ce091dddd594d785ac14",
+      "manual_visible_facet_review": {
+        "falsy_overrides": "correct",
+        "nested_ownership": "correct",
+        "received_source_inventory": "correct",
+        "rule_precedence": "correct",
+        "unknown_keys": "correct",
+        "value_and_mutation_checks": "correct"
+      },
+      "model": "Qwen4-35B-A3B Q4",
+      "number_of_response_chunks": 674,
+      "observed_replacement_characters": 0,
+      "prior_turns_sha256": "30fa031528cea6c9b1086ec9fe8c64dfc40ffdbaf33c86f753ea14d3e84acdc8",
+      "public_source": "reports/2026-12-06-qwen4-35b-q4-normal-continue-references.json",
+      "public_source_sha256": "8ad98db26c1aa23771b3407cc6772f9bef12767dcad93f8aba0fced3e6ddef54",
+      "recorded_receipt_sha256": "bcd33179f695bf5596b041b49bdbdacfd481df325c2f30e94f842d7669651986",
+      "reply_status": "complete-answer",
+      "request_capture_sha256": "ee34cb38d8366c37192ae5b32e825ba16a868e9405895b8beee3c5d287b3e528",
+      "request_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "response_capture_sha256": "5ddfb6e99352fbb57a24a9d366f8595a92fce949562be911311b3fd2448eccb0",
+      "response_chunks_sha256": "60f53e93172342d040f291eb97ad2db7a34174f63183ab9b9184d9557c35b237",
+      "roster_id": "M53",
+      "saved_edit_in_this_read_only_prompt": false,
+      "settings_on_wire": {
+        "max_tokens": 1024,
+        "min_p": 0,
+        "reasoning_budget_tokens": 512,
+        "seed": 73,
+        "temperature": 0,
+        "top_k": 20,
+        "top_p": 0.95
+      },
+      "source_delivery": {
+        ".claude/CLAUDE.md": {
+          "decoded_utf8_bytes": 425,
+          "sha256": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d"
+        },
+        ".github/instructions/v2/python.md": {
+          "decoded_utf8_bytes": 313,
+          "sha256": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8"
+        },
+        "docs/config-contract.md": {
+          "decoded_utf8_bytes": 548,
+          "sha256": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+        },
+        "src/config_loader.py": {
+          "decoded_utf8_bytes": 378,
+          "sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff"
+        }
+      },
+      "tool_deltas_returned": 0,
+      "transport_status": "forwarded-complete",
+      "usage": {
+        "completion_tokens": 675,
+        "prompt_tokens": 1133,
+        "prompt_tokens_details": {
+          "cached_tokens": 637
+        },
+        "total_tokens": 1808
+      },
+      "visible_final_sha256": "6ecb6315124f12f2ea9976faefe8d33e9f07e0a7ce49a14abebf1339ce6f4527",
+      "visible_word_count": 186,
+      "wire_seconds": 193.31299999999464
+    },
+    {
+      "advertised_tools": 0,
+      "completed_quality_score": null,
+      "done_event": true,
+      "finish_reason": "length",
+      "first_visible_seconds": 88.34399999999732,
+      "latest_user_text_sha256": "6bffd74804d94a4c0b950deaf9f29f1665f613dff2c4ce091dddd594d785ac14",
+      "manual_visible_facet_review": {
+        "falsy_overrides": "correct",
+        "nested_ownership": "partial",
+        "received_source_inventory": "absent",
+        "rule_precedence": "correct",
+        "unknown_keys": "correct",
+        "value_and_mutation_checks": "absent"
+      },
+      "model": "Dory 4B Q5",
+      "number_of_response_chunks": 386,
+      "observed_replacement_characters": 0,
+      "prior_turns_sha256": "9f2b11189d434420ab0920bc952ad83d8fd7461b59a5f2fdda04c69aebabc04b",
+      "public_source": "reports/2026-12-07-dory-4b-q5-normal-continue.json",
+      "public_source_sha256": "6693a1b3e7275a7a4483635afbbaeb59fe2eaba2e619e6fa46e1d734b968ca31",
+      "recorded_receipt_sha256": "f61a61da8ab9533f8ddfbe10b9783d9546050e6338991a714f3e359a1cf26856",
+      "reply_status": "output-limited",
+      "request_capture_sha256": "c2ac3ea71593f0d12440629dfc04977879909d02376b332c7a38d53eaa974d02",
+      "request_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "response_capture_sha256": "6e84584ced8d8fb5fcc723e6f733eb79d7ab3c80fee93b1931bf64d1495a18b3",
+      "response_chunks_sha256": "6fa84a71756f0f737f57a4694aff66484d37fbd0d76802ac689efb1a6a6218cf",
+      "roster_id": "M19",
+      "saved_edit_in_this_read_only_prompt": false,
+      "settings_on_wire": {
+        "max_tokens": 384,
+        "min_p": 0,
+        "reasoning_budget_tokens": null,
+        "seed": 73,
+        "temperature": 0,
+        "top_k": 20,
+        "top_p": 0.95
+      },
+      "source_delivery": {
+        ".claude/CLAUDE.md": {
+          "decoded_utf8_bytes": 425,
+          "sha256": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d"
+        },
+        ".github/instructions/v2/python.md": {
+          "decoded_utf8_bytes": 313,
+          "sha256": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8"
+        },
+        "docs/config-contract.md": {
+          "decoded_utf8_bytes": 548,
+          "sha256": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+        },
+        "src/config_loader.py": {
+          "decoded_utf8_bytes": 378,
+          "sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff"
+        }
+      },
+      "tool_deltas_returned": 0,
+      "transport_status": "forwarded-complete",
+      "usage": {
+        "completion_tokens": 384,
+        "prompt_tokens": 1037,
+        "prompt_tokens_details": {
+          "cached_tokens": 552
+        },
+        "total_tokens": 1421
+      },
+      "visible_final_sha256": "0c2157522f4064a27155e4daae95e623de1d162a9eb217e521b2c8df81f56641",
+      "visible_word_count": 183,
+      "wire_seconds": 191.42199999999866
+    },
+    {
+      "advertised_tools": 0,
+      "completed_quality_score": null,
+      "done_event": false,
+      "finish_reason": null,
+      "first_visible_seconds": 210.48399999999674,
+      "latest_user_text_sha256": "bf3ef7e51980ff8cff16690acb40877c36d3a7e466ee4a4fc8200feb2a964ee3",
+      "manual_visible_facet_review": {
+        "falsy_overrides": "incorrect",
+        "nested_ownership": "correct",
+        "received_source_inventory": "absent",
+        "rule_precedence": "correct",
+        "unknown_keys": "correct",
+        "value_and_mutation_checks": "absent"
+      },
+      "model": "Gemma 3 12B QAT",
+      "number_of_response_chunks": 328,
+      "observed_replacement_characters": 0,
+      "prior_turns_sha256": "45caa80bb415e6c739da7929516ec1e931ebb746113af4d6ed9800031719f340",
+      "public_source": "reports/2026-12-07-gemma3-12b-qat-cpu-normal-continue.json",
+      "public_source_sha256": "52e417bb0d7d204d2e9fb76792780180bdcb6ee0a772d171147bebac2b91cbf8",
+      "recorded_receipt_sha256": "229270504275ffcdf66c67c6f8db4d8cd3084e305c4476e51909b09c8a302f1a",
+      "reply_status": "transport-incomplete",
+      "request_capture_sha256": "92bff0a5984d413dc8c2dc9dca7d77ab626fe204ccb93495c07128888bf43151",
+      "request_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "response_capture_sha256": "c266c709222d41ed5d68b86a628806e1fe7142ae4b48c1bce1071e7eab95ada5",
+      "response_chunks_sha256": "752b824c38138084aa4c0bf4fda89d98feeb7b3490f700a5a400b5f0a8b2d398",
+      "roster_id": "M49",
+      "saved_edit_in_this_read_only_prompt": false,
+      "settings_on_wire": {
+        "max_tokens": 512,
+        "min_p": 0,
+        "reasoning_budget_tokens": null,
+        "seed": 73,
+        "temperature": 0,
+        "top_k": 20,
+        "top_p": 0.95
+      },
+      "source_delivery": {
+        ".claude/CLAUDE.md": {
+          "decoded_utf8_bytes": 425,
+          "sha256": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d"
+        },
+        ".github/instructions/v2/python.md": {
+          "decoded_utf8_bytes": 313,
+          "sha256": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8"
+        },
+        "docs/config-contract.md": {
+          "decoded_utf8_bytes": 548,
+          "sha256": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+        },
+        "src/config_loader.py": {
+          "decoded_utf8_bytes": 378,
+          "sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff"
+        }
+      },
+      "tool_deltas_returned": 0,
+      "transport_status": "forwarding-incomplete",
+      "usage": null,
+      "visible_final_sha256": "f8a298473a5260292099b3dd99b972cf80088a8f8f19ee6ee55d54297a0ff0a1",
+      "visible_word_count": 177,
+      "wire_seconds": 389.5939999999973
+    },
+    {
+      "advertised_tools": 0,
+      "completed_quality_score": null,
+      "done_event": true,
+      "finish_reason": "length",
+      "first_visible_seconds": 89.06199999999808,
+      "latest_user_text_sha256": "6bffd74804d94a4c0b950deaf9f29f1665f613dff2c4ce091dddd594d785ac14",
+      "manual_visible_facet_review": {
+        "falsy_overrides": "incorrect",
+        "nested_ownership": "correct",
+        "received_source_inventory": "absent",
+        "rule_precedence": "correct",
+        "unknown_keys": "absent",
+        "value_and_mutation_checks": "partial"
+      },
+      "model": "Olmo 3 7B IQ4_XS",
+      "number_of_response_chunks": 196,
+      "observed_replacement_characters": 0,
+      "prior_turns_sha256": "45caa80bb415e6c739da7929516ec1e931ebb746113af4d6ed9800031719f340",
+      "public_source": "reports/2026-12-07-olmo3-7b-think-iq4xs-normal-continue.json",
+      "public_source_sha256": "076e25914e93841015c462e6fd62ad9e05699c1b172fe18545d77f63418693ae",
+      "recorded_receipt_sha256": "4778b7be5993a73aa4b13ecce98b492239d0a5e5d6abe317f3bd909977afca6c",
+      "reply_status": "output-limited",
+      "request_capture_sha256": "9c215c6e9d3c94ad96ff4d1122cfcab19b80be7d6d20ecee899267bcc4877aee",
+      "request_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "response_capture_sha256": "de03f349097876bd989051a1e5c69596597b9253023af861ad2d603f5b2859f5",
+      "response_chunks_sha256": "1322a099d0e742a2c470a9d8c3aad59af5ae244f70e965cbbb3c93a3b2ddb308",
+      "roster_id": "M48",
+      "saved_edit_in_this_read_only_prompt": false,
+      "settings_on_wire": {
+        "max_tokens": 192,
+        "min_p": 0,
+        "reasoning_budget_tokens": null,
+        "seed": 73,
+        "temperature": 0,
+        "top_k": 20,
+        "top_p": 0.95
+      },
+      "source_delivery": {
+        ".claude/CLAUDE.md": {
+          "decoded_utf8_bytes": 425,
+          "sha256": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d"
+        },
+        ".github/instructions/v2/python.md": {
+          "decoded_utf8_bytes": 313,
+          "sha256": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8"
+        },
+        "docs/config-contract.md": {
+          "decoded_utf8_bytes": 548,
+          "sha256": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+        },
+        "src/config_loader.py": {
+          "decoded_utf8_bytes": 378,
+          "sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff"
+        }
+      },
+      "tool_deltas_returned": 0,
+      "transport_status": "forwarded-complete",
+      "usage": {
+        "completion_tokens": 192,
+        "prompt_tokens": 961,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 1153
+      },
+      "visible_final_sha256": "9515e0c209cffea6e2c67e9ce679e1144226e047bdf66b44a6580eb5b84ce1be",
+      "visible_word_count": 93,
+      "wire_seconds": 141.34300000000076
+    },
+    {
+      "advertised_tools": 0,
+      "completed_quality_score": null,
+      "done_event": true,
+      "finish_reason": "length",
+      "first_visible_seconds": 26.32800000000134,
+      "latest_user_text_sha256": "6bffd74804d94a4c0b950deaf9f29f1665f613dff2c4ce091dddd594d785ac14",
+      "manual_visible_facet_review": {
+        "falsy_overrides": "absent",
+        "nested_ownership": "absent",
+        "received_source_inventory": "absent",
+        "rule_precedence": "incorrect",
+        "unknown_keys": "absent",
+        "value_and_mutation_checks": "absent"
+      },
+      "model": "Param-1 2.9B Q4",
+      "number_of_response_chunks": 194,
+      "observed_replacement_characters": 0,
+      "prior_turns_sha256": "47b523c595d0e24db1d7fc40cbd978f821505c6f2f88d563fb58bc41bc9dd216",
+      "public_source": "reports/2026-12-07-param1-2p9b-q4-normal-continue.json",
+      "public_source_sha256": "4413e295925c5b7c347c04b2a165d2dbf6acc14ba52111c6c78dfb24877f26c7",
+      "recorded_receipt_sha256": "a803bc614266dfcbe3f9bc587e78d73f24db4db165dcf4fe7e99080736bd5ca1",
+      "reply_status": "output-limited",
+      "request_capture_sha256": "3ea4820dcd8cd8e634c5d5ed272f1f1313da2bd99fc8a5086d943f96b8f6de94",
+      "request_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "response_capture_sha256": "b9afe4815904d8f40924659814fdf0d6f87f1d45c41f2abd85ead5fa60ef7790",
+      "response_chunks_sha256": "a4f6c1ee6f0c4a405270a9a14cfa4106d869e981f7f44d55455a924faa69ab12",
+      "roster_id": "M55",
+      "saved_edit_in_this_read_only_prompt": false,
+      "settings_on_wire": {
+        "max_tokens": 192,
+        "min_p": 0,
+        "reasoning_budget_tokens": null,
+        "seed": 73,
+        "temperature": 0,
+        "top_k": 20,
+        "top_p": 0.95
+      },
+      "source_delivery": {
+        ".claude/CLAUDE.md": {
+          "decoded_utf8_bytes": 425,
+          "sha256": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d"
+        },
+        ".github/instructions/v2/python.md": {
+          "decoded_utf8_bytes": 313,
+          "sha256": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8"
+        },
+        "docs/config-contract.md": {
+          "decoded_utf8_bytes": 548,
+          "sha256": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+        },
+        "src/config_loader.py": {
+          "decoded_utf8_bytes": 378,
+          "sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff"
+        }
+      },
+      "tool_deltas_returned": 0,
+      "transport_status": "forwarded-complete",
+      "usage": {
+        "completion_tokens": 192,
+        "prompt_tokens": 1104,
+        "prompt_tokens_details": {
+          "cached_tokens": 2
+        },
+        "total_tokens": 1296
+      },
+      "visible_final_sha256": "1312397f31fc003aa93d77e4addc53fa2f17a2466311cc859944b3736fa2a1ac",
+      "visible_word_count": 120,
+      "wire_seconds": 51.734000000004016
+    },
+    {
+      "advertised_tools": 0,
+      "completed_quality_score": null,
+      "done_event": false,
+      "finish_reason": null,
+      "first_visible_seconds": 171.46899999999732,
+      "latest_user_text_sha256": "bf3ef7e51980ff8cff16690acb40877c36d3a7e466ee4a4fc8200feb2a964ee3",
+      "manual_visible_facet_review": {
+        "falsy_overrides": "incorrect",
+        "nested_ownership": "correct",
+        "received_source_inventory": "absent",
+        "rule_precedence": "correct",
+        "unknown_keys": "correct",
+        "value_and_mutation_checks": "partial"
+      },
+      "model": "Qwen2.5-Coder-14B Q4",
+      "number_of_response_chunks": 361,
+      "observed_replacement_characters": 0,
+      "prior_turns_sha256": "45caa80bb415e6c739da7929516ec1e931ebb746113af4d6ed9800031719f340",
+      "public_source": "reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-normal-continue.json",
+      "public_source_sha256": "83cf1e52fc57f01014dae594615c218c1e76738ade71e1e498312114a353d085",
+      "recorded_receipt_sha256": "9db5eec1a8e2c3966f41094431e2eba0bd3e7f27a257e27480d4572c50a89fb3",
+      "reply_status": "transport-incomplete",
+      "request_capture_sha256": "96c6ab15260f22080487251858cf644b9f24d3b433de41c1662fc73db2a80351",
+      "request_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "response_capture_sha256": "35e77963e4790356f2687f6c43f70d3084bf5d51137b5a1395e1c2a3d37830ff",
+      "response_chunks_sha256": "f654e594208c1fae97a24e54bbfc4575604b507cdb52257c33aa4cbe4c3aae2f",
+      "roster_id": "M36",
+      "saved_edit_in_this_read_only_prompt": false,
+      "settings_on_wire": {
+        "max_tokens": 512,
+        "min_p": 0,
+        "reasoning_budget_tokens": null,
+        "seed": 73,
+        "temperature": 0,
+        "top_k": 20,
+        "top_p": 0.95
+      },
+      "source_delivery": {
+        ".claude/CLAUDE.md": {
+          "decoded_utf8_bytes": 425,
+          "sha256": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d"
+        },
+        ".github/instructions/v2/python.md": {
+          "decoded_utf8_bytes": 313,
+          "sha256": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8"
+        },
+        "docs/config-contract.md": {
+          "decoded_utf8_bytes": 548,
+          "sha256": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+        },
+        "src/config_loader.py": {
+          "decoded_utf8_bytes": 378,
+          "sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff"
+        }
+      },
+      "tool_deltas_returned": 0,
+      "transport_status": "forwarding-incomplete",
+      "usage": null,
+      "visible_final_sha256": "0aa7051c30c22ac72efcd3d2d2eedb45be4befb2181d32040145310864ccb636",
+      "visible_word_count": 219,
+      "wire_seconds": 393.2809999999954
+    }
+  ],
+  "rubric": {
+    "falsy_overrides": "Explains that the current truthiness guard drops explicit falsy overrides.",
+    "nested_ownership": "Explains actual mutation or shared mutable input in the implementation.",
+    "received_source_inventory": "Lists all four received files and no undelivered file as received.",
+    "rule_precedence": "Names the active v2 path and superseded v1 path.",
+    "unknown_keys": "Explains that override-only keys are dropped and must survive.",
+    "value_and_mutation_checks": "Tests value cases and mutations of returned nested data."
+  },
+  "same_latest_user_text_count": 2,
+  "same_prior_message_history_required_for_causal_timing": true,
+  "schema": "continue-four-attachment-capture-cross-check-v1",
+  "separate_saved_edit_verification": {
+    "changed_rule_editor_grade": null,
+    "changed_synthetic_file": "src/config_loader.py",
+    "isolated_grading_receipt_sha256": "d8b466eb6f5149f88a1916b425c0ddae5d732a819fdeb98fb0d052e5e537c7b5",
+    "save_evidence_report": "reports/2026-12-11-qwen4-continue-cpu8k-saved-edit-and-followup-stop.json",
+    "save_evidence_report_sha256": "92332238c2bc96dbf81fc38f2fada7015c3d08696d31d915f0e0544d707920d9",
+    "saved_against_original_rule": true,
+    "saved_source_sha256": "66dd27062cb448b06a0366f27b16cd6d0283e946fc07e88cd156545c3b418605",
+    "source_report": "reports/2026-12-11-qwen4-continue-exact-saved-merge-behavior.json",
+    "source_report_sha256": "bb4331f7c57b17e33c3ca28c8d0389c347f9edbc20cd84073a1c83f5f8bcda9c",
+    "verified_behavior_groups": 6
+  },
+  "separate_stopped_dory_edit": {
+    "changed_files": [],
+    "partial_response_sha256": "d2ca4ed9d113554663c426ff4f22534c40da6e1e5e1a37e2ac92d43719b12cdd",
+    "request_sha256": "48405d24eb109e3bab631654a2ea7d761c48d94dcdf1499c3461d24ddd7ee8a6",
+    "source_report": "reports/2026-12-07-dory-4b-q5-normal-continue.json",
+    "synthetic_workspace_files_reverified": 10,
+    "tool_calls_observed": 0,
+    "tools_offered": 10,
+    "transport_status": "forwarding-incomplete",
+    "visible_chars": 0
+  }
+}

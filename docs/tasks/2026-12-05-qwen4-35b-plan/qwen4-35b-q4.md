@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · verify six deployments on the original Continue analysis.**
+All six received exact source files. Qwen4 answered all six review items
+and ended normally. The later accepted save still passes its exact
+6/6 isolated grade. The same-chat changed-rule request remains open.
+[Wire and accepted edit comparison](../../../reports/2026-12-13-continue-four-attachment-wire-comparison.md)
+
 **13 December · register the 12,267-token checkpoint pair.** The observer
 is waiting behind the existing serial queue. It will keep the 16,384-token
 CPU slot, q8_0 K and V, 4 GiB working-set ceiling and the original four

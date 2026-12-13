@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · compare actual source delivery and edit outcomes in Continue.**
+Verified six byte-matched four-file deliveries from captured request bodies.
+Measured visible output from the original SSE chunk boundaries and kept
+output limits and interrupted transport distinct. Independently checked
+the separate Qwen4 accepted edit and Dory's unchanged test workspace.
+[Wire and saved-file evidence](../reports/2026-12-13-continue-four-attachment-wire-comparison.md)
+
 **13 December · recover actual authored-test execution and blind spots.**
 Matched 19 original router replies to archived isolated test processes,
 verified the six independent method results and checked eight separate

@@ -1,5 +1,12 @@
 # NVIDIA Dory 4B Q5_K_M · Windows CPU comparison
 
+**13 December · verify the existing Continue trial.** The four
+attachments reached the model byte-for-byte. Dory identified the active
+rule and both falsy-value and unknown-key defects before reaching its
+384-token output limit. Its later edit request stopped with zero tool
+calls and no changed files. The live editor checklist now reflects these
+attempts. [Wire and unchanged workspace evidence](../../../reports/2026-12-13-continue-four-attachment-wire-comparison.md)
+
 **13 December · frozen cache benchmark.** The original Q5 CPU reply
 was the only unfenced **34/34** implementation among 57 archived
 deployments. It took **211.67 s** and failed the separate NaN case by
