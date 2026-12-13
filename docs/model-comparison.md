@@ -1,5 +1,11 @@
 # Current model comparison
 
+**13 December ? check LFM3 Q4 file routing after discovery.**
+Both discovery routes and both eagerly exposed tool routes delivered all
+six exact sources in the required order. Each reply ran into the original
+output limit, so strict final facts and citations remain unscored.
+[Reconstructed requests and original finishes](../reports/2026-12-13-lfm3-deferred-root-route-exact-recheck.json)
+
 **13 December ? verify compact Qwen3.5 0.8B Q4 coding accuracy.**
 Ten replies completed and nine received a verdict, with seven reaching
 all behavior checks and zero passing a full task. The clipped pair and

@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December ? verify LFM3 file discovery and prepare a 1 GiB Q6 run.**
+Replayed all 32 original Q4 turns. Both deferred routes discovered the
+reader before their first file read, and all four routes delivered six
+exact source returns in order. All four still lacked a normal final.
+The separate Q6 CPU tool test uses its qualified 1 GiB working-set
+tier and keeps the pending Qwen admission ahead of it.
+[Original route evidence](../reports/2026-12-13-lfm3-deferred-root-route-exact-recheck.json)
+? [Q6 gap registration](../reports/2026-12-13-lfm3-q6-ws1-file-grounding-gap-registration.json)
+
 **13 December ? rebind the next LFM3 package comparison.**
 The old watcher rejected the unfinished compact occupied-context job
 before creating a native process. A fresh observer waits for the verified

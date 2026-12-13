@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? distinguish tool discovery from the first file read.**
+Reconstructed 32 original LFM3 Q4 requests and event streams after the
+route reviewer had treated discovery as the first read. The two
+deferred routes read the root first. All four finals remain capped.
+An invalid first read still fails route order.
+[Exact LFM3 route recheck](../reports/2026-12-13-lfm3-deferred-root-route-exact-recheck.json)
+
 **13 December ? finish isolated compact Q4 coding review.**
 Rechecked the twelve captured messages, terminal bytes and empty Windows
 Jobs. Ran nine archived finals through the existing WSL fixture runners

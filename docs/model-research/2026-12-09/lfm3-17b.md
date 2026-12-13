@@ -1,5 +1,13 @@
 # LiquidAI LFM3-1.7B
 
+**13 December ? distinguish discovery from source use.** Both deferred
+Q4 routes discovered the file reader before requesting `AGENTS.md`.
+All references arrived in order over the four archived runs, but no
+response finished normally. The next separate Q6 eager route uses the
+previously qualified 1 GiB working-set tier.
+[Verified file routes](../../../reports/2026-12-13-lfm3-deferred-root-route-exact-recheck.json)
+? [Q6 scoped test](../../../reports/2026-12-13-lfm3-q6-ws1-file-grounding-gap-registration.json)
+
 **13 December update.** The next matched QAD, Q4 and Q6 file-tool job
 has a renewed serial handoff. All four authored tool routes preserved
 their exact opening requests when rechecked with stricter read evidence.

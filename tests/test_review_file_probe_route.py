@@ -53,6 +53,41 @@ class FileProbeRouteTests(unittest.TestCase):
         self.assertTrue(result["terminal_visible_final"])
         self.assertEqual(result["source_paths_carried_into_terminal_turn"], sorted(route.ALLOWED))
 
+    def test_tool_discovery_before_root_preserves_read_order(self):
+        for name in ("search_tools", "get_tool"):
+            index = self.index
+            self.index += 1
+            self.write(f"request-{index:02}.json", {"messages": self.messages})
+            call = {"id": f"discover-{index}", "function": {"name": name, "arguments": "{}"}}
+            event = {"event": {"choices": [{
+                "delta": {"tool_calls": [call | {"index": 0}]},
+                "finish_reason": "tool_calls",
+            }]}}
+            self.write(f"stream-{index:02}.jsonl", event)
+            self.messages.extend([
+                {"role": "assistant", "tool_calls": [call]},
+                {"role": "tool", "tool_call_id": call["id"], "content": "{}"},
+            ])
+        self.turn((route.ROOT,))
+        self.turn(tuple(route.ROUTERS))
+        self.turn(route.POLICIES)
+        self.turn()
+        result = route.review(self.run_path)
+        self.assertEqual(result["first_terminal_tool_batch"], [None])
+        self.assertEqual(result["first_terminal_read_batch"], [route.ROOT])
+        self.assertTrue(result["root_only_ordered_route"])
+
+    def test_bad_read_cannot_be_treated_as_tool_discovery(self):
+        self.turn(("missing.md",))
+        self.turn((route.ROOT,))
+        self.turn(tuple(route.ROUTERS))
+        self.turn(route.POLICIES)
+        self.turn()
+        result = route.review(self.run_path)
+        self.assertEqual(result["first_terminal_read_batch"], [None])
+        self.assertFalse(result["ordered_root_then_routers_then_policy"])
+        self.assertEqual(result["source_paths_acknowledged_by_server"], sorted(route.ALLOWED))
+
     def test_known_paths_preserve_order_but_cannot_prove_root_only(self):
         self.messages[0]["content"] += "\nAvailable paths:\n" + "\n".join(route.probe.ALLOWED)
         self.turn((route.ROOT,))

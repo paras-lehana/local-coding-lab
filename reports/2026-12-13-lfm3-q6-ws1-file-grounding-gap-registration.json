@@ -1,0 +1,30 @@
+{
+  "schema": "lfm3-ws1-file-grounding-gap-admission-v1",
+  "registration_sha256": "d575358f1fc8747976c46d3d416e40088b3d2aba029092d057882c36447c6d3e",
+  "source_sha256": "003ff3ee2f3a69618fda8728c41d9b5f869deb7c5d01b8245d17ccb75a570415",
+  "benchmark": "eager-3",
+  "matched_artifact": {
+    "filename": "LFM3-1.7B-Q6_K.gguf",
+    "bytes": 1427638304,
+    "sha256": "54e1bd947c77167823d45bf495f1c3e2d226ca7fb242f83cfa141ee3a6ab55c6",
+    "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/LFM3-1.7B-Q6_K.gguf"
+  },
+  "qualified_history_profile_sha256": "d1adeeb2a54f6f7d0b8fbfb95081c9829e666f5b0d9ba1c600da65df5e2b0088",
+  "opening_request_sha256": "1f97b822c2b35ad1cdee075c3c587a1ac0d722f199056b1c2ad9e3502a89bb6f",
+  "memory_policy": {
+    "model_working_set_limit_gib": 1.0,
+    "minimum_available_gib": 5.0,
+    "maximum_gap_available_gib_exclusive": 5.99,
+    "running_floor_gib": 3,
+    "entry_commit_floor_gib": 12
+  },
+  "slot": {
+    "tokens": 8192,
+    "placement": "CPU",
+    "kv": "f16"
+  },
+  "native_requests_observed": 0,
+  "observation_samples": 73,
+  "peak_available_ram_bytes": 5037338624,
+  "recovery": "Existing queue has priority. Verified idle observer and its prior admission plan are preserved. Lease has a watchdog for restoration after trial closure."
+}

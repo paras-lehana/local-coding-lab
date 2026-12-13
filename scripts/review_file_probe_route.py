@@ -34,7 +34,7 @@ def read_call(call: dict) -> tuple[str, str, str] | None:
 def stream_turn(path: Path) -> dict:
     """Reassemble call fragments while keeping partial turns separate."""
     calls = {}
-    result = {"observed": False, "finish": None, "visible": False, "calls": [],
+    result = {"observed": False, "finish": None, "visible": False, "calls": [], "read_calls": [],
               "tool_fragments": 0, "stream_sha256": None}
     if not path.is_file():
         return result
@@ -73,7 +73,12 @@ def stream_turn(path: Path) -> dict:
     if error:
         result["finish"] = None
     if result["finish"] == "tool_calls":
-        result["calls"] = [read_call(calls[index]) for index in sorted(calls)]
+        for index in sorted(calls):
+            call = calls[index]
+            signature = read_call(call)
+            result["calls"].append(signature)
+            if call["function"]["name"] == "read_file":
+                result["read_calls"].append(signature)
     return result
 
 
@@ -108,7 +113,8 @@ def review(run: Path) -> dict:
     opening_text = json.dumps(probe.lab.read_json(requests[0]), ensure_ascii=False)
     visible_paths = [name for name in probe.ALLOWED if name in opening_text]
     issued, first, observed, terminal = set(), {}, set(), set()
-    first_batch = None
+    first_tool_batch = None
+    first_read_batch = None
     rows = []
     for index, path in enumerate(requests):
         payload = probe.lab.read_json(path)
@@ -118,9 +124,11 @@ def review(run: Path) -> dict:
             observed.update(carried)
         if stream["finish"]:
             terminal.update(carried)
-        valid = [call for call in stream["calls"] if call is not None]
-        if stream["calls"] and first_batch is None:
-            first_batch = [call[2] if call else None for call in stream["calls"]]
+        valid = [call for call in stream["read_calls"] if call is not None]
+        if stream["calls"] and first_tool_batch is None:
+            first_tool_batch = [call[2] if call else None for call in stream["calls"]]
+        if stream["read_calls"] and first_read_batch is None:
+            first_read_batch = [call[2] if call else None for call in stream["read_calls"]]
         for call in valid:
             first.setdefault(call[2], (index, carried))
         issued.update(valid)
@@ -139,12 +147,13 @@ def review(run: Path) -> dict:
         if name in prerequisites and prerequisites[name] - evidence
     }
     all_requested = set(first) == ALLOWED
-    ordered = all_requested and first_batch == [ROOT] and not early_calls
+    ordered = all_requested and first_read_batch == [ROOT] and not early_calls
     last = rows[-1]
     final = last["finish"] == "stop" and last["visible_text"] and not last["tool_fragments"]
     return {
         "opening_named_paths": visible_paths,
-        "first_terminal_tool_batch": first_batch,
+        "first_terminal_tool_batch": first_tool_batch,
+        "first_terminal_read_batch": first_read_batch,
         "first_read_turn": {name: turn for name, (turn, _) in first.items()},
         "missing_prerequisites_at_first_read": early_calls,
         "all_six_paths_requested": all_requested,

@@ -101,8 +101,10 @@ python scripts/review_file_probe_route.py --run local-data/my-file-probe --outpu
 
 The reviewer reconstructs earlier emitted tool calls, then matches exact
 line-numbered returns in later requests. An ordered route starts with only
-the root read. Each router's first read requires the returned root in that
-request. Each policy's first read requires the root and both routers.
+the root in the first file-read batch. Tool discovery may precede that read.
+An invalid first file-read batch fails the route check. Each router's first
+read requires the returned root in that request. Each policy's first read
+requires the root and both routers.
 The report checks the whole opening payload for supplied path names, including
 tool definitions and path enums. It records terminal tool requests, exact returns
 in acknowledged and finished requests, and visible final delivery separately.
