@@ -1,5 +1,16 @@
 # December article review and experiment decisions
 
+## 13 December · calibrate Bolt and LFM3 on the 12K source placement test
+
+The original source packet fits both compact tokenizers with a 1,024-token
+reply reserve inside the 16K slot. Late placement adds 6,271 matching
+tokens on LFM3 and 5,459 on Bolt. Bolt's thinking switch leaves only two
+matching tokens, so run each effort with its own warm primer before
+comparing latency. LFM3 keeps the whole user prompt and changes the
+final assistant marker. Keep the actual file-use, final-answer and
+runtime cache checks open.
+[Tokenizer controls and exact packet hashes](../../../reports/2026-12-13-source-order-cross-vocabulary.md)
+
 ## 13 December · test source placement after the 12K checkpoint comparison
 
 The latest tokenizer control freezes early, middle and late positions

@@ -1,5 +1,12 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**13 December · check source placement and thinking mode.**
+Late placement gives 10,952 matching edit-prefix tokens with thinking
+off, up from 5,493 in the middle. An on/off switch on unchanged input
+shares only two leading tokens because of the inserted system turn.
+Warm each mode from its own primer before comparing native inference.
+[Exact frames and tokenizer results](../../../reports/2026-12-13-source-order-cross-vocabulary.md)
+
 **13 December · regrade eight occupied-context replies.** Both f16
 profiles reapplied the edited rule and returned exact omission. At
 5,687 input tokens, four checkpoints reused 2,728 tokens on the

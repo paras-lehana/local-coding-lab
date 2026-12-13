@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · verify source placement and thinking on Bolt and LFM3.**
+Both pinned compact vocabularies matched their archived native short
+controls. Verified 36 renders and 28 distinct vectors on the Qwen4
+source-position packet. LFM3 and Bolt both gained over 5,400 exact
+matching edit-prefix tokens from the late placement. Their mode-switch
+effects differ. Raw and judged inference outcomes remain pending.
+[Comparison and proposed native controls](../reports/2026-12-13-source-order-cross-vocabulary.md)
+
 **13 December · freeze the Qwen4 12K source-position comparison.**
 Seven zero-weight native tokenizer calls verified all 12 matched request
 and render pins. Moving just the regional file from the middle to the

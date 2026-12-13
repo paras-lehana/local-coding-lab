@@ -1,5 +1,14 @@
 # RAM, VRAM, quantization and context
 
+**13 December · source order and thinking mode across three tokenizers.**
+The final file placement raised the matching edit prefix by **6,271**
+tokens on LFM3 and **5,459** on Bolt E4B, beside Qwen4's 6,000.
+Switching thinking modes on the same cold input left **12,799**
+matching LFM3 tokens and **two** on Bolt. LFM3 changes an assistant
+marker near the end. Bolt inserts an early system turn. The next
+native comparison will warm each mode independently.
+[Matched source and mode calibration](../reports/2026-12-13-source-order-cross-vocabulary.md)
+
 **13 December · move a frequently changed source behind stable history.**
 On the exact 12,267-token Qwen4 fixture, the native tokenizer found
 **640**, **6,043** and **12,043** matching tokens when the one edited

@@ -1,5 +1,13 @@
 # LiquidAI LFM3-1.7B
 
+**13 December · check source placement and thinking mode.**
+The same source packet preserves 12,799 matching leading tokens when
+thinking switches, while moving the changed file from the middle to the
+end raises edit-prefix overlap from 6,301 to 12,572 tokens. These are
+vocabulary measurements. Actual warm reuse and revised-source accuracy
+need a native run.
+[Exact frames and tokenizer results](../../../reports/2026-12-13-source-order-cross-vocabulary.md)
+
 **13 December · ready the answer-budget follow-up.** For a package that
 obtains all six sources but leaves the final empty at the original cap,
 compare a 256-token reasoning ceiling with a separate 2,048-token total

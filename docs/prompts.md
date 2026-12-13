@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · compare compact vocabulary and thinking layouts.**
+Reused the three exact source placements and matched each compact model
+against its own original native short prompt. Measured source edit and
+thinking switch separately. Checked every render and distinct vector.
+[Source-position and effort calibration](../reports/2026-12-13-source-order-cross-vocabulary.md)
+
 **13 December · calibrate how source order changes cacheable history.**
 Preserved one changing source block and every other source byte, then
 measured three placements with Qwen4's native tokenizer. Checked
