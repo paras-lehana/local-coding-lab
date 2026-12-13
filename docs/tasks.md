@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December ? put the deferred compact quants back in the running queue.**
+Verified a new observer with the unchanged 24 compact coding baseline
+requests and nine conditional 4,096-token controls. It waits for the
+four existing observers to close and for fresh admission. Measured
+2.01 GiB available and found that standby already accounts for 1.55 GiB
+of it. [Recovery and RAM evidence](../reports/2026-12-13-compact-coding-queue-recovery.md)
+
 **13 December ? verify the Qwen4 replay worker and close the compact wait.**
 The worker accepted all eight exact file packets against the archived
 native vectors and refused altered inputs, wrong cache use and incomplete

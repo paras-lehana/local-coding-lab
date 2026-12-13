@@ -1,5 +1,12 @@
 # December article review and experiment decisions
 
+**13 December ? restore autonomous compact dispatch after the closed wait.**
+A verified live observer retains 24 baseline and nine conditional
+larger-output requests. The Q4, occupied-context, LFM3 and priority
+scopes keep their existing order. Native execution needs fresh admission
+after those scopes close. Windows already counts the standby cache as
+available RAM. [Recovery plan and evidence](../../../reports/2026-12-13-compact-coding-queue-recovery.md)
+
 **13 December ? close the initial compact admission window and stage replay collection.**
 The compact Q6/Q8 coding observer ended after 900 samples with no
 launches and the larger-output follower ended pending its baseline.

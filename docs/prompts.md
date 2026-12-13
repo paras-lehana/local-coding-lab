@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? retain the original inputs across compact queue recovery.**
+Reused the old request and configuration hashes in a fresh run scope.
+The replacement observer waits on verified process identities and
+terminal receipts. It admits the larger-cap controls only after the
+original native baseline validator succeeds.
+[Recovery and checks](../reports/2026-12-13-compact-coding-queue-recovery.md)
+
 **13 December ? make the Qwen4 cold and warm controls executable.**
 Bound the exact requests to their frozen files, server-side prompt and
 token vector. The worker checks the slot and live cache receipts before

@@ -1,0 +1,50 @@
+{
+  "status": "live-waiting-for-earlier-lanes",
+  "observed_pid": 77060,
+  "observer_birth_unix_seconds": 1797141235.6022685,
+  "registration_sha256": "2da84cf76f922a33b0361db7ceb1c2a5eefb4d8d223b42816fcacd932306149e",
+  "observer_script_sha256": "34d37e8e02d4373f04c5ddb54c18c6679cd44155035264afb7e8abb4a728e644",
+  "observer_memory_sample": {
+    "measured_at": "2026-12-13T11:25:10.1445050+05:30",
+    "memory_bytes": {
+      "available bytes": 2155704320,
+      "free & zero page list bytes": 486457344,
+      "standby cache core bytes": 49770496,
+      "standby cache normal priority bytes": 1618243584,
+      "standby cache reserve bytes": 1232896,
+      "modified page list bytes": 32608256,
+      "committed bytes": 84436099072,
+      "commit limit": 100650459136
+    },
+    "lab_observers": 5,
+    "observer_private_commit_bytes": 182272000,
+    "recovery_observer_resident_bytes": 42577920,
+    "disk_free_bytes": 13599219712,
+    "loaded_named_engines": 0
+  },
+  "host_counter_receipt_sha256": "6d961ec62b1d79705fcf6d1f6d4d7f94d750434681748d468dc7ab248d680100",
+  "standby_bytes": 1669246976,
+  "waiting_receipt_sha256": "011efdfc19cf95a53aa7d6069b3b618646caa99d6a5412c0fd8f89f5699423ea",
+  "original_pair_closure_sha256": "a5b353dfb6263adcfc9821b0689730415ea022b5cde40f1ce6539db4429c46c5",
+  "original_cap_closure_sha256": "8f918c85d65cc9b63767c5f7f3d66564e98127b15131f8889a8c792454d7f1aa",
+  "baseline_plan_sha256": "d1dea6b94687d379d6a48f32271a637d9b41ffaebe2fcb25b85beb4c96d19181",
+  "larger_cap_plan_sha256": "5be6c5bbe6c298ca057ae2e92ab633f6d59d008ba00e16401afa46b282f46956",
+  "live_dependency_count": 4,
+  "dependency_waiting_receipts": {
+    "2026-12-13-qwen35-08b-q4-full-matched": "9d988e07a22b027424e3f4046b3827477e59f131885fb1ec12f554b562528912",
+    "2026-12-13-qwen35-08b-occupied-context-jobs": "e7a65a38afbf68d7aa7a6b6daf4b38376ba440b52edb79c1b03c9cd04601e620",
+    "2026-12-13-lfm3-matched-package-real-tools": "abbb59c42ba48c26573cf32bd36b55ab164f5b4abdc0280145803f1f12336778",
+    "2026-12-13-priority-checks-after-lfm3-budget": "9fe97b736db02d5d8d990f6ab2cba479c24ca41df1396b96827d9a28d8750368"
+  },
+  "baseline_requests_pending": 24,
+  "larger_cap_requests_pending": 9,
+  "preserved_memory_floors": {
+    "load_min_ram_free_gib": 6,
+    "load_min_commit_available_gib": 12,
+    "stop_min_ram_free_gib": 3
+  },
+  "minimum_disk_bytes": 13455327232,
+  "generation_requests_dispatched": 0,
+  "offline_control_suites_passed": 4,
+  "offline_control_script_sha256": "74bb7daada99d38e9d90c70c233893fefb5df488d3fcbdc461e720f38083e857"
+}
