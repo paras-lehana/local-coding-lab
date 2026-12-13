@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December 17:35 IST ? preserve nine compact Q4 coding finals.**
+The exact retry recovered nine normal replies. TypeScript was interrupted
+at 2.94 GiB available RAM. Cleanup completed with unchanged monitored
+Windows events. The current serial retry covers TypeScript and both
+JavaScript tasks under the original 6 GiB entry and 3 GiB running limits.
+[Exact requests, guard and partial delivery](../reports/2026-12-13-qwen35-0p8b-q4-native-coding-retry.json)
+
 **13 December 17:25 IST ? close Qwen3.5 0.8B Q4 qualification and retry coding.**
 All five native controls completed. The 1,029-token source cases recovered
 the stated facts and missed strict citations. The first coding worker
