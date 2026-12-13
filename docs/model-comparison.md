@@ -1,5 +1,11 @@
 # Current model comparison
 
+**13 December ? verify compact Qwen3.5 0.8B Q4 coding accuracy.**
+Ten replies completed and nine received a verdict, with seven reaching
+all behavior checks and zero passing a full task. The clipped pair and
+screened inventory carry no verdicts.
+[Per-task scores and defects](../reports/2026-12-13-qwen35-0p8b-q4-completed-frozen-grades.md)
+
 **13 December ? finish the compact Qwen3.5 0.8B Q4 coding requests.**
 Ten of twelve frozen cases ended normally. TypeScript and JavaScript
 worker pool exceeded the 2,048-token output limit. One completed Python

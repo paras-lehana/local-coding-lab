@@ -1,5 +1,19 @@
 # Task log — Local Coding Lab
 
+**13 December ? queue a 4,096-token replay for the two clipped Q4 replies.**
+Verified the archived 188-token TypeScript and 134-token worker-pool
+renders and the original 2,048-token terminal replies. The new requests
+change only the total token cap. A bounded observer retains the original
+6 GiB entry and 3 GiB running floors.
+[Exact baseline and registration](../reports/2026-12-13-qwen35-0p8b-q4-output4096-admission.json)
+
+**13 December ? finish the original compact Q4 coding grades.**
+Nine replies received verdicts, including two first-load failures.
+Seven reached the full fixtures and zero passed a full task.
+Inventory remains screened and TypeScript and worker pool reached the
+native 2,048-token limit. Keep those three statuses distinct.
+[Frozen coding scores and individual defects](../reports/2026-12-13-qwen35-0p8b-q4-completed-frozen-grades.md)
+
 **13 December ? verify the compact Q4 interval syntax failure in isolation.**
 The sandbox preflight passed. The original reply failed its first load
 check. The 105 behavior checks could not run. This result remains

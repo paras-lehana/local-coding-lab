@@ -1,5 +1,12 @@
 # Evidence records for every model
 
+**13 December ? refresh the Qwen3.5 0.8B Q4 checklist.**
+The roster now pins the five native qualification replies, the frozen
+coding verdicts and the registered larger-output controls. Ten coding
+requests completed and no graded fixture passed. Keep the larger context,
+actual file reading, vision, Indic and live editor checks open.
+[M27 checklist](../catalog/candidate-roster-50.json)
+
 **13 December · pin current coding coverage for 15 roster entries.**
 The coding checklist now reflects coherent full-suite coverage, exact
 cache and interval outcomes, and the two archived worker-pool answers

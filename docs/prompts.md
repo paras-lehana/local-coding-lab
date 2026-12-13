@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? finish isolated compact Q4 coding review.**
+Rechecked the twelve captured messages, terminal bytes and empty Windows
+Jobs. Ran nine archived finals through the existing WSL fixture runners
+and reused the exact interval-load verdict. Preserved one source-screen
+decision and two output-limit outcomes.
+[Individual results and reproducing evidence](../reports/2026-12-13-qwen35-0p8b-q4-completed-frozen-grades.md)
+
 **13 December ? grade the compact Q4 occupied source controls.**
 Replayed five exact requests and streams. Compared cold, repeat, changed
 middle source and omitted history with the original source bytes. Exact

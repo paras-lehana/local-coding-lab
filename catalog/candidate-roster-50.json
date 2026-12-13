@@ -1549,16 +1549,16 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "small",
-      "runtime_gate": "OwnQ8 CPU0/16K/CPUq8KV/OFF greeting and1K qualifiers observed; originalGPU25 refusal preserved. Actualfile/code/editor and expandedcoverage are separate; originalprospectiveQ6 remains untried.",
+      "runtime_gate": "Own Q8 and Q4 CPU0/16K/q8_0 KV/think-off greeting and 1K qualifiers observed. Exact Q4 frozen coding reached all prompts. Q6 and extended context, file, media, Indic and editor coverage remain open.",
       "test_question": "Tiny standalone control and optional later draft; draft speed and standalone quality separate",
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "Q4_K_M, Q6_K and restored Q8_0 are installed and full-hash verified. The Q4 header matches 320 tensor names and shapes and the tokenizer records across all three.",
-        "native_response": "CPU0 Q8_0 greeting and supplied context responses observed in the 16K slot.",
+        "native_response": "Q4_K_M and Q8_0 CPU0 greeting and supplied-context responses were observed in the 16K slot.",
         "actual_file_grounding": "The native file run made zero successful reads and claimed all six. The outer Markdown fence fails the raw JSON contract.",
-        "common_coding": "Q8 CPU16K delivered nine of 12 frozen replies. Eight reached full checks and none passed an entire task. The worker-pool reply remains unscored after heap exhaustion. Its unchanged source now has a live isolated diagnostic observer behind CSV grading.",
-        "long_context": "The 1,029-token native Q8 supplied-history and changed-rule controls remain measured. The matched 4,125-, 8,208- and 12,256-token fixtures are calibrated for Q4/Q6/Q8; the 36 native requests remain queued.",
-        "useful_precision_and_settings": "Q6's first 6 GiB admission window deferred without requests. The verified Q8 observer is sampling; Q4 and the matched coding, file, media and longer-context lanes follow. Historical Q8 q8_0 KV and thinking-off measurements remain separate.",
+        "common_coding": "Q4 delivered 10/12 frozen replies. Seven reached complete behavior checks, two failed initial loading, one source-screened and two capped. Zero graded tasks passed. Historical Q8 delivered nine of 12 and eight reached full checks, with none passing.",
+        "long_context": "Q4 and Q8 1,029-token native supplied-history controls measured. Q4 recovers all facts but fails exact paths on all three source cases. The matched 4,125-, 8,208- and 12,256-token context controls remain open.",
+        "useful_precision_and_settings": "Q6/Q8 matched Indic admission deferred. CPU Q4 is measured at 16K, q8_0 KV and thinking off. Exact two-case Q4 output-limit replay registered at 4,096 tokens behind its 6 GiB entry floor.",
         "model_specific_usp": "Native compact CPU and supplied history measured. Hindi source/identifier tests and vision remain open.",
         "live_vscode_latest": "The checked Continue preparation deferred on Windows commit before the frontend. Actual UI request count, editor changes and freshness remain unmeasured.",
         "seeds_and_held_out": "partial-or-not-tried",
@@ -1573,24 +1573,24 @@
           "evidence_sha256": "a471b88512b3a0a91b02b62ff6152f949474fbb172ddb1181385c22c44bfd732"
         },
         "native_response": {
-          "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
-          "evidence_sha256": "f39a519f56c884618991085b1495b6b5452574a9bc7c6351deecdbcc0bd8e537"
+          "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q4-live-qualification.json",
+          "evidence_sha256": "52b103564966ff57af995938a8849f3bf2a95824edb228313dd47c4c405ab203"
         },
         "actual_file_grounding": {
           "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-file.json",
           "evidence_sha256": "3a2145a504b96ab534f5fcd9c0d1c4cd3420dabf382512fecf0202ab5f159369"
         },
         "common_coding": {
-          "evidence_reference": "reports/2026-12-13-worker-pool-serial-archive-resume.json",
-          "evidence_sha256": "4864e1288f763162d05499edf8fa088cdb6d74b35ac0420c0f80af1af1c1efe5"
+          "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q4-completed-frozen-grades.json",
+          "evidence_sha256": "f2fcca40ec21cc21df120e5082d82cd33d21f71cb5b64f8e49d2d973a6353540"
         },
         "long_context": {
-          "evidence_reference": "reports/2026-12-13-qwen35-0p8b-occupied-context-calibration-and-queue.json",
-          "evidence_sha256": "618f91bc8be16e77d3a3cee8e543ac3f94cb0d5302178a0e45f88e47a203c449"
+          "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q4-live-qualification.json",
+          "evidence_sha256": "52b103564966ff57af995938a8849f3bf2a95824edb228313dd47c4c405ab203"
         },
         "useful_precision_and_settings": {
-          "evidence_reference": "reports/2026-12-13-qwen35-q6-admission-and-q8-handoff.json",
-          "evidence_sha256": "309b12e0a548b10fb8fbf0eaead8c16c760d57b5ccd4684c427b6aaac380f09a"
+          "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q4-output4096-admission.json",
+          "evidence_sha256": "8b402608c2aaa84db9a0a1d29a2420e00841069ed902c425eea74b9c179c5040"
         },
         "live_vscode_latest": {
           "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-ui-refusal.json",
