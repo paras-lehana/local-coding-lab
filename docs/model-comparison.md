@@ -1,5 +1,11 @@
 # Current model comparison
 
+**13 December · test a policy-precedence reminder on Qwen3 0.6B Q4.**
+Both cold replies used the same six supplied files and scored **3/9
+facts and 0/8 grounded citations**. The reminder changed the answer
+without correcting any additional fact. The original cue reproduced
+its earlier visible answer byte for byte. [Exact matched CPU pair](../reports/2026-12-13-qwen3-precedence-cue-native-pair.json)
+
 **13 December · inspect compact Qwen3.5 0.8B Q4's inventory implementation.**
 The unchanged response ignores caller stock, compares requests against
 their own subtotal, and accepts invalid float and Boolean quantities.

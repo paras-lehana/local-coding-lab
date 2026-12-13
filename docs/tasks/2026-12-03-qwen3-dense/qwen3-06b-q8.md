@@ -1,5 +1,14 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**13 December · compare two closing instructions on compact Q4.**
+Replacing only the final user message with a cue about policy order
+and citations changed input from **1,605 to 1,609 tokens**. Both cold
+replies preserved the same three correct facts and zero grounded
+citations. Neither met the strict schema, and the modified cue used
+**230 output tokens versus 200**. The matched original exactly
+reproduced the earlier control, including its five wrong defaults.
+[Native pair and per-field evidence](../../../reports/2026-12-13-qwen3-precedence-cue-native-pair.json)
+
 **13 December ? identify the Q4 closing-cue substitutions.** With six
 supplied file returns, the parseable Q4 answer used the runtime defaults
 for endpoint, retries, enabled, timeout and cache directory. It scored

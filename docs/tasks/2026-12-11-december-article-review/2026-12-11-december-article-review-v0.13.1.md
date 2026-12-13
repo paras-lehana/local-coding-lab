@@ -2,6 +2,14 @@
 
 ## Latest status and resume order
 
+**13 December, 20:19 IST.** The two compact Qwen3 Q4 closing-cue
+requests finished in the existing **0.75 GiB** CPU scope, with the same
+**3/9 facts and 0/8 grounded citations**. Both are in the matrix, which
+now has **2,083 attempts across 1,886 configurations**. The original
+LFM3 observer is back at the front of the queue. The occupied-context
+ladder and two output-cap replays still follow it.
+[Native comparison](../../../reports/2026-12-13-qwen3-precedence-cue-native-pair.json) · [Table adoption](../../../reports/2026-12-13-qwen3-precedence-cue-matrix-adoption.json)
+
 **13 December, 19:49 IST.** The compact Q4 output-cap replay released
 its slot after 480 samples. Available RAM peaked at **5.82 GiB** against
 its **6 GiB** entry floor. The verified LFM3 successor is now first in

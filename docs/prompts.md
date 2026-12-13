@@ -1,5 +1,14 @@
 # Prompt log — Local Coding Lab
 
+**13 December · keep testing within the available RAM.**
+An owned-process trim required two near-floor samples and closed
+without acting. A smaller qualified CPU slot admitted a separate
+Qwen3 Q4 comparison. Changing just the closing instruction made
+the answer longer while the same six sources yielded the same
+three correct facts and zero grounded citations. The original
+LFM3 process resumed after verified native Job closure.
+[Exact comparison](../reports/2026-12-13-qwen3-precedence-cue-native-pair.json)
+
 **13 December · advance coding evaluation while the LFM3 RAM gate polls.**
 Verified two completed archived worker-pool replies and traced how each
 can leave a successful caller waiting. The original sandbox returned

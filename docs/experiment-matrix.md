@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**13 December · add two compact Qwen3 Q4 closing cues.** Both delivered
+complete JSON with **3/9 facts and 0/8 grounded citations**, and both
+missed the required schema. Each configuration retains its exact
+answer, request, CPU profile and per-field result. The ledger now holds
+**2,083 attempts across 1,886 configurations** and preserves the 2,081
+earlier seals and 33 existing table pages.
+[Current tables](../reports/2026-12-13-experiment-tables-precedence-cue-v1/index.md) · [Adoption receipt](../reports/2026-12-13-qwen3-precedence-cue-matrix-adoption.json)
+
 **13 December ? index the compact Qwen Q4 qualification and coding results.**
 The table now contains **1,884 configurations and 2,081 sealed attempts**.
 Seventeen added rows cover five qualification cases and twelve coding

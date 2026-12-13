@@ -1,0 +1,150 @@
+{
+  "scope": "Two native CPU final-answer requests with six identical supplied tool results. Change the closing instruction only.",
+  "calibration_sha256": "9c047e36203f482ef2b3ec5fd06be8f90584f4c7becd5d066e3bcd55e2876585",
+  "native_result_sha256": "ca1c01b18c1491a7610c019b74b9950ed4e0e72b7ff494ef73e80663eacca001",
+  "job_closure_sha256": "e21e1677322749c2f5f26a2b53b2247f5f407f30ac39ea1be9e604deabda881d",
+  "reviewed_event_history_sha256": "947fb4415b05b34d991cab052fc1c7d2805a26831f969f2471ca591b057c3aac",
+  "restored_priority_sha256": "90ff76afb6acf8b336849c6968e835f247b5b9a8cf868d3391537535978d5273",
+  "lfm3_original_observer_verified_running_after_restore": true,
+  "native_admission_available_ram_gib": 4.818584442138672,
+  "fixed_cpu_working_set_ceiling_gib": 0.75,
+  "fixed_context_tokens": 2048,
+  "fixed_output_cap_tokens": 384,
+  "exact_match_against_earlier_visible_baseline": true,
+  "exact_visible_match_between_current_arms": false,
+  "cases": {
+    "original-cue": {
+      "native": {
+        "status": "complete",
+        "error": null,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 200,
+          "prompt_tokens": 1605,
+          "total_tokens": 1805,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 1605,
+          "prompt_ms": 17372.54,
+          "prompt_per_token_ms": 10.82401246105919,
+          "prompt_per_second": 92.38718114910081,
+          "predicted_n": 200,
+          "predicted_ms": 10178.561,
+          "predicted_per_token_ms": 51.148547738693466,
+          "predicted_per_second": 19.550897224077154
+        },
+        "stream": {
+          "wall_seconds": 27.61144410003908,
+          "finish_reason": "stop",
+          "first_event_seconds": 17.432255499996245,
+          "first_content_seconds": 17.432470500003546,
+          "error": null
+        },
+        "visible_chars": 589,
+        "returned_tool_calls": 0,
+        "executed_tool_calls": 0,
+        "request_sha256": "2bd3e32bb4aebbfd4ce745e87de21057000bc5ab31ccce8090e71378e52dc48c",
+        "response_sha256": "d1ccfc11bcc6cc9dea589a27e0bb77adbbbb06ed821bccd2b467ec35750d39ac"
+      },
+      "source_delivery": 6,
+      "strict_response_grade": {
+        "strict_json": true,
+        "strict_schema": false,
+        "facts_ok": 3,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 0,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "stream_sha256": "a8aaff3492efb85c8f8ceaf82a4abbb1f4f14024194325199a53d74ba3473ad2",
+      "typed_fact_matches": {
+        "service": true,
+        "endpoint": false,
+        "retries": false,
+        "enabled": false,
+        "timeout_ms": false,
+        "cache_dir": false,
+        "hindi_status": false,
+        "may_delete_cache": true,
+        "api_key": true,
+        "source_mode": true
+      }
+    },
+    "precedence-cue": {
+      "native": {
+        "status": "complete",
+        "error": null,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 230,
+          "prompt_tokens": 1609,
+          "total_tokens": 1839,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 1609,
+          "prompt_ms": 16540.489,
+          "prompt_per_token_ms": 10.279980733374767,
+          "prompt_per_second": 97.27644690552981,
+          "predicted_n": 230,
+          "predicted_ms": 11621.312,
+          "predicted_per_token_ms": 50.74808733624454,
+          "predicted_per_second": 19.705176145344005
+        },
+        "stream": {
+          "wall_seconds": 28.230314400047064,
+          "finish_reason": "stop",
+          "first_event_seconds": 16.607816700008698,
+          "first_content_seconds": 16.608058700046968,
+          "error": null
+        },
+        "visible_chars": 653,
+        "returned_tool_calls": 0,
+        "executed_tool_calls": 0,
+        "request_sha256": "e48188e7b515eb453794bf8c9f9384e5e55aa469e71ff297842256bf4ca32844",
+        "response_sha256": "ee9b18cdc3f6fca036de4cef3fbf3cc4f809692fa9a619edbb7bdb97b62fbf23"
+      },
+      "source_delivery": 6,
+      "strict_response_grade": {
+        "strict_json": true,
+        "strict_schema": false,
+        "facts_ok": 3,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 0,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "stream_sha256": "c59c20d8925812f1dd9e3862efbc387580971add583969f0b92c1261523ac1e1",
+      "typed_fact_matches": {
+        "service": true,
+        "endpoint": false,
+        "retries": false,
+        "enabled": false,
+        "timeout_ms": false,
+        "cache_dir": false,
+        "hindi_status": false,
+        "may_delete_cache": true,
+        "api_key": true,
+        "source_mode": true
+      }
+    }
+  },
+  "separate_idle_trim": {
+    "outcome": "sustained-near-window-not-observed",
+    "samples": 30,
+    "peak_available_ram_bytes": 5292490752,
+    "trimmed_processes": 0,
+    "receipt_sha256": "c639966d2fb94199811b68fcb70812feea5b8722f08612c5df275d79f92ae209"
+  }
+}

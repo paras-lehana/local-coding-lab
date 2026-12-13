@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · test a policy-precedence cue in the compact CPU slot.**
+The original and new Qwen3 0.6B Q4 cues completed in **27.61** and
+**28.23 s** with six identical supplied file bodies. The original cue
+reproduced its earlier answer byte for byte. Both scored **3/9 facts**
+and **0/8 grounded citations**, and both missed the strict schema.
+The Job closed and restored LFM3's original observer. The separate
+88-second RAM check found no sustained trim window and touched no
+working sets. [Native requests, scores and RAM evidence](../reports/2026-12-13-qwen3-precedence-cue-native-pair.json)
+
 **13 December · review two JavaScript grades that returned no output.**
 Reconstructed the original Qwen3 1.7B Q6 capped reply and Qwen3.5 9B Q4
 reply from their native streams. Both passed syntax checking and lack a
