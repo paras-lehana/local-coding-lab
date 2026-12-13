@@ -1,5 +1,11 @@
 # December 9 · Qwen4, Inkling and the next engine comparison
 
+**13 December · extend TypeScript coverage to 22 deployments.**
+DeepSeek 14B compiles while failing all invalid-input checks. Qwen3 14B
+passes 18 of those checks, with a strict type error and missing valid
+boundary behavior. Keep both types of failure visible in the next coding
+round. [Four recovered runs and serving profiles](../../../reports/2026-12-13-typescript-older-receipt-recovery.md)
+
 **13 December · review the strict TypeScript contract before the next code run.**
 Qwen4 is the only 26/26 deployment in this 18-run archive. Keep the raw
 source-only outcome separate from strict compilation and runtime checks.

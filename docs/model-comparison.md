@@ -1,5 +1,12 @@
 # Current model comparison
 
+**13 December · recover four older TypeScript results.** Qwen3 14B
+IQ3_XXS passed **20/26**, mainly by rejecting invalid inputs. DeepSeek
+14B compiled and passed all valid inputs, yet failed all 19 invalid-input
+checks for **6/26**. Gemma 4B QAT scored **4/26** and Qwen3 8B **3/26**.
+The 22-deployment comparison keeps runtime checks separate from build and
+reply format. [Four recovered results](../reports/2026-12-13-typescript-older-receipt-recovery.md)
+
 **13 December · separate TypeScript compilation, behavior and format.**
 Qwen4 35B Q4 passed **26/26**, with a fenced reply. Qwen3 4B Instruct
 passed all **25 runtime checks** and failed strict compilation. Flint's

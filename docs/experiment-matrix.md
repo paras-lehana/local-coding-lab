@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**13 December · fill four older TypeScript rows.** The ten TypeScript
+columns now contain **22 measured configurations**. The remaining
+1,793 have `not-tried` in those fields. The main index covers **1,815
+configurations and 1,787 snapshots** with all 1,783 prior seals intact.
+[Current configuration tables](../reports/2026-12-13-experiment-tables-typescript-v2/index.md)
+· [Manifest](../reports/2026-12-13-experiment-tables-typescript-v2/manifest.json)
+· [Adoption proof](../reports/2026-12-13-typescript-recovery-matrix-adoption.json)
+
 **13 December · filter the original TypeScript results in the main table.**
 Ten new columns cover strict compilation, reply format, runtime checks,
 TypeErrors, and five input conditions. All 18 archived results have
@@ -8,7 +16,7 @@ Qwen3 1.7B Q6 with the requested 512-token reasoning cap. The other
 1,797 rows default to `not-tried` for the new fields. The matrix now
 contains **1,815 configurations and 1,783 snapshots**. All 1,765 earlier
 attempt seals and 442,031 earlier explicit cells verified unchanged.
-[Current configuration tables](../reports/2026-12-13-experiment-tables-typescript-v1/index.md)
+[Original TypeScript configuration tables](../reports/2026-12-13-experiment-tables-typescript-v1/index.md)
 · [Manifest](../reports/2026-12-13-experiment-tables-typescript-v1/manifest.json)
 · [Original results](../reports/2026-12-13-archived-typescript-pagination-comparison.md)
 · [Adoption receipt](../reports/2026-12-13-typescript-canonical-adoption.json)

@@ -1,5 +1,11 @@
 # DeepSeek-R1-Distill-Qwen-14B Q4_K_M on Windows
 
+**13 December · unpack the 256-cap TypeScript grade.** The CPU answer
+with an 8.5 GiB resident cap passed strict compilation and all four valid
+input checks. All 19 invalid-input checks failed, giving 6/26. The
+original complete fenced response took 610.484 s.
+[Recovered TypeScript checks](../../../reports/2026-12-13-typescript-older-receipt-recovery.md)
+
 A separate owned retry is queued for the exact multi-file prompt and the Hindi literal. It selects an admitted 6.5 to 8.5 GiB working-set ceiling and measures the original literal, a cue at the same 256-token budget, 64 and zero-token cue variants, and an uncapped control at that ceiling. The operating-system, commit and guarded-stop limits are preserved. Keep the resulting performance arm distinct from the earlier 8 and 8.5 GiB admission refusals.
 
 ## 10 December isolated grading

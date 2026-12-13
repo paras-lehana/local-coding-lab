@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · compare the older answers on the same pagination contract.**
+The request text and compiled source were checked through the original
+receipt chains. The model-facing message hash matches the first 18
+deployments. The result preserves compiler, source format and each
+individual behavior check.
+[Additional archived evidence](../reports/2026-12-13-typescript-older-receipt-recovery.json)
+
 **13 December · put TypeScript checks beside each original deployment.**
 The two missing rows use their original profile and HTTP request. The
 512-token reasoning cap is stored as requested because enforcement was

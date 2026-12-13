@@ -1,5 +1,11 @@
 # Qwen3-14B IQ3_XXS on the compact CPU profile
 
+**13 December · unpack the 20/26 TypeScript score.** The 1.5 GiB
+resident-cap run passed 18 of 19 invalid-input checks, but only one of
+four valid inputs. The original fenced reply took 976.703 s and failed
+strict checking with TS2345.
+[Same-prompt comparisons](../../../reports/2026-12-13-typescript-older-receipt-recovery.md)
+
 **13 December ? isolate the timeout precedence miss.**
 The exact six-file reply at thinking off matched the runtime's default
 timeout instead of the effective value. The cache path and Hindi status

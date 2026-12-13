@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · verify four older TypeScript grading receipts.**
+Verified the original frozen prompt, reply, selected code and complete
+isolated check record. DeepSeek 14B compiled but failed all 19 paired
+invalid-input checks. Qwen3 14B IQ3_XXS passed 20/26 with a compiler error.
+The older records extend the comparison to 22 deployments.
+[Results and exact provenance](../reports/2026-12-13-typescript-older-receipt-recovery.md)
+
 **13 December · recover the two missing TypeScript configurations.**
 Qwen3.5 4B Q6 GPU33 passed 23/26 with the same source as CPU. Qwen3
 1.7B Q6 with a requested cap of 512 passed 1/26. The ledger selects ten
