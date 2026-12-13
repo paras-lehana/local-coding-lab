@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · queue native LFM3 inventory and worker-pool retries.**
+The live observer follows the six LFM3 batch arms. Four conditions
+cross the source-only instruction with reply caps of 3,072 and 4,096.
+All eight mock captures passed. Native delivery and grades remain open.
+[Plan and admission controls](../reports/2026-12-14-lfm3-inventory-worker-native-registration.md)
+
 **14 December · grade LFM3 inventory and worker-pool drafts.**
 The sixth inventory fence passed **10/10** frozen checks and both
 **18/18** transaction modes. The worker-pool draft passed **5/10**,

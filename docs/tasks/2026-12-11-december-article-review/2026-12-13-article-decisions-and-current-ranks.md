@@ -1,5 +1,11 @@
 # December articles, current leaders and next experiments
 
+**14 December · add a native follow-up for the LFM3 draft findings.**
+The live successor compares the source-only instruction and a larger
+output cap in four arms. It follows the six batch comparisons and
+uses the existing 5.25 GiB admission floor.
+[Eight verified mock captures and exact plan](../../../reports/2026-12-14-lfm3-inventory-worker-native-registration.md)
+
 **14 December · test LFM3 inventory and worker-pool drafts.**
 The late inventory block passed all ten frozen and all 36 transaction
 checks. The worker-pool block scored **5/10** on limit validation.

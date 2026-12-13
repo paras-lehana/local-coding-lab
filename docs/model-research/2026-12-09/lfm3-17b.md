@@ -1,5 +1,11 @@
 # LiquidAI LFM3-1.7B
 
+**14 December · compare native code instructions and output limits.**
+The live successor has four arms across the original and source-only
+instructions and the 3,072- and 4,096-token caps. Both frozen prompts
+and all sampling controls stay fixed. It follows the six batch
+comparisons. [Pinned plan](../../../reports/2026-12-14-lfm3-inventory-worker-native-registration.md)
+
 **14 December · recover inventory and worker-pool draft behavior.**
 A later inventory block closed at **158.781 s** and passed all ten
 frozen checks and all 36 transaction checks. The first block passed

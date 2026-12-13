@@ -7463,3 +7463,14 @@ checks and both 18/18 transaction modes. Its worker-pool fence got 5/10
 by validating limits. The canonical matrix now has 2,320 seals across
 1,891 configurations. Keep both original output-limited outcomes and
 leave complete native replies open. [Replay and plan](../reports/2026-12-14-lfm3-inventory-and-worker-pool-drafts.md)
+
+
+## 2026-12-14 — Register native LFM3 delivery follow-up
+
+Pinned the original inventory and worker-pool inputs and their previous
+scores. Bound four arms for the response instruction and output budget.
+Eight mocked captures, six negative controls and ten handoff controls
+passed. Verified that the waiting observer and batch predecessor were
+live, with zero native requests from this new scope. The tests leave the
+original output limits and pending native behavior grades intact.
+[Registration](../reports/2026-12-14-lfm3-inventory-worker-native-registration.md)
