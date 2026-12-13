@@ -1,5 +1,11 @@
 # Worker-pool assertions for Qwen3.5 0.8B Q8 and Qwen3 8B Q4
 
+**Follow-up.** The two 8B promises remained pending after all guest
+jobs and timers drained, giving the 8B reply two passes across ten
+virtual-time checks. The compact Infinity trace confirmed a runtime
+interruption before the cleanup assertion. It remains unscored.
+[New traces and controls](2026-12-14-worker-pool-quiescence-and-interrupt.md)
+
 The original Node grade for Qwen3.5 0.8B ended in a heap failure.
 Qwen3 8B's original grader returned no verdict. Both complete
 implementations were rerun one assertion at a time in bounded

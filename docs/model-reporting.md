@@ -1,5 +1,11 @@
 # Evidence records for every model
 
+**14 December · reconcile two worker-pool checklist entries.**
+Qwen3 8B Q4 has a complete ten-case virtual-time result. Qwen3.5
+0.8B Q8 retains the independently confirmed Infinity interruption.
+Both original Node grades remain open.
+[Exact evidence and previous pins](../reports/2026-12-14-worker-pool-quiescence-matrix-adoption.json)
+
 **14 December · finish Gemma's previously unscored graph cases.**
 The QAT common coding checklist now cites the exact 2/4 supplemental
 result. Its frozen grade and broader model checklist retain their

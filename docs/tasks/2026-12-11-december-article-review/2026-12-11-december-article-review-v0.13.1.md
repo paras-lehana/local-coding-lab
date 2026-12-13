@@ -2,6 +2,13 @@
 
 ## Latest status and resume order
 
+**14 December · settle the archived worker-pool diagnostics.**
+Qwen3 8B Q4 passed two of ten virtual-time checks after the two
+previously unresolved promises were observed at quiescence. The
+compact Q8 case reached the guest runtime limit and remains unscored.
+The native compact Q4 output replay stays first in the queue.
+[Worker-pool evidence](../../../reports/2026-12-14-worker-pool-quiescence-and-interrupt.md)
+
 **14 December · close the seventeen-reply dependency supplement.**
 Gemma 3 4B QAT's exact reply passed both recovered deep cases,
 for 2/4 overall. The compact output replay is still first in the

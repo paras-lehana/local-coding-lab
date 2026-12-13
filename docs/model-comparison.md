@@ -1,5 +1,11 @@
 # Current model comparison
 
+**14 December · verify worker-pool promises and guest interruptions.**
+Qwen3 8B Q4 passed **2/10** in independent virtual time. Empty
+input and NaN left no runnable work to settle their promises.
+The compact Q8 Infinity call hit the guest interrupt and has no
+correctness grade. [Exact controls and model results](../reports/2026-12-14-worker-pool-quiescence-and-interrupt.md)
+
 **14 December · complete Gemma 3 4B QAT's two deep cases.**
 The GPU35 reply handled the long chain and disconnected cycle, for
 **2/4** complete checks. The wide DAG and Unicode still failed.

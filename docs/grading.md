@@ -193,6 +193,15 @@ silent replies and one thinking-off comparison. Silence in the
 original fixture still has an unset frozen verdict.
 [Exact follow-up checks](../reports/2026-12-13-silent-pool-quickjs-results.md)
 
+For a bounded virtual-time assertion, record the runtime interrupt flag
+separately from any reported pass or failure. A JavaScript assertion can
+catch an execution interrupt and return a failed check. Treat that result
+as a resource stop. A failure to settle can be observed independently when
+the guest has exhausted its scheduled timers and promise jobs and the
+runtime reports no interruption. Calibrate both paths with a deliberate
+loop, a deliberately pending promise and a valid delayed response.
+[Observed controls](../reports/2026-12-14-worker-pool-quiescence-and-interrupt.md)
+
 Ten original worker-pool assertions also ran one at a time in
 fresh guests for the two archived responses whose Node runs
 returned no grade. The outcome records keep assertion failures,

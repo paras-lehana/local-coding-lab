@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · distinguish pending worker pools from grading interruption.**
+Replayed two unresolved Qwen3 8B cases and captured the compact Q8
+Infinity error before guest cleanup. The bounded controls verified
+the virtual timer and the trapped-interrupt paths.
+[Worker-pool report](../reports/2026-12-14-worker-pool-quiescence-and-interrupt.md)
+
 **14 December · recover Gemma's long-chain and disconnected-cycle verdicts.**
 Both fresh isolated guests passed under the longer fuel allowance.
 The original Gemma reply scored 2/4 overall. All seventeen archived

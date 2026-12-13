@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**14 December · recover exact worker-pool observations during the native wait.**
+The 8B result now includes both unsettled promises. An authored loop
+verified that a swallowed CPU interruption can look like a failed
+assertion without carrying a correctness verdict.
+[Independent replay and controls](../reports/2026-12-14-worker-pool-quiescence-and-interrupt.md)
+
 **14 December · resume the remaining Gemma cases under the native RAM wait.**
 An available RAM window admitted both exact long-graph runs. Recorded
 the missing verdicts, the intact earlier scores and the unchanged

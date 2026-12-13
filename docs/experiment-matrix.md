@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**14 December · record exact worker-pool quiescence and interruption.**
+Updated four cells across the two original configurations and sealed
+two archived attempts. The ledger has **2,146 attempts across 1,891
+configurations**. All 2,144 prior attempt seals are intact.
+[Current tables](../reports/2026-12-14-experiment-tables-pool-quiescence-v1/index.md)
+· [Page manifest](../reports/2026-12-14-experiment-tables-pool-quiescence-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-worker-pool-quiescence-matrix-adoption.json)
+
 **14 December · finish Gemma's archived dependency replay.**
 Two case verdicts and three aggregate metrics bring the ledger to
 **2,144 attempts across 1,891 configurations**. All earlier
