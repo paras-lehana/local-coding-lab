@@ -1,5 +1,11 @@
 # Qwen3-Coder-Next 80B: historical model record
 
+**13 December · regrade the original tool-history wire.**
+The first archived 120-record run stopped at the ledger request with an
+empty stream. The separate recovery profile finished at 10,102 peak
+input tokens in 1,177.59 s, with all facts and correct count.
+[Matched evidence](../../../reports/2026-12-13-archived-long-history-verification.md)
+
 Reconciled 9 November 2026 from Claude's configuration inventory and the linked
 earlier reports. This is a documentation merge, not a new inference run.
 Historical scores, deadlines, settings and interrupted cases are preserved.

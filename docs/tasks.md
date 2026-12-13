@@ -1,5 +1,16 @@
 # Task log — Local Coding Lab
 
+**13 December · verify 26 archived two-turn instruction and history runs.**
+Rebuilt 175 completions and one interrupted wire request on October
+15–16, plus 24 requests across four October 18 engine arms. Good early,
+middle and late facts did not guarantee the correct count or file
+inventory. The 640-record Qwen3.6 Q4 expert-cache setting led at
+365.38 s and 52,030 peak tokens. Gemma 26B reached 52,231. Match
+cold and warm file delivery before applying this benchmark to a new
+runtime. The current Qwen4 editor and context queue still needs its
+own outcomes.
+[Exact long-history evidence](../reports/2026-12-13-archived-long-history-verification.md)
+
 **13 December · increase the compact queue's E: reserve.**
 Applied reversible NTFS compression to 370 tracked matrix files and
 168 older preview copies with exact published counterparts. Rechecked

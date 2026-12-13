@@ -1,5 +1,21 @@
 # December article review and experiment decisions
 
+## 13 December · verify 52K two-turn history from actual file reads
+
+The October archive adds a larger occupied-history reference for the mixed
+CPU/GPU scheduling and long-prompt articles. On the 640-record fixture,
+the Qwen3.6 Q4 2,048 MiB expert-cache profile passed in **365.38 s** with
+**52,030** peak input tokens. Gemma 4 26B QAT reached **52,231** and took
+**631.56 s**. Qwen3.6's matched mmap Q6 delivered the same six facts and
+count in **3,296.89 s**. Twenty-five completed runs carried exact prior
+file bytes. Only 19 also met the count, format and read-inventory contract.
+Keep the 120/320/640 cases as separately scored occupied-input rungs.
+After the 12K native replay, use the same source bytes, read restrictions
+and changed-runtime questions for larger shortlisted profiles as they
+reach the required occupancy. The 640-record run deliberately stays
+distinct from a saved code edit and the omitted-history control.
+[All 26 original runs](../../../reports/2026-12-13-archived-long-history-verification.md)
+
 ## 13 December · restore a serial worker-pool grading window
 
 The old Qwen3.5-0.8B and Qwen3-8B diagnostics have terminal capacity

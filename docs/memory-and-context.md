@@ -1,5 +1,16 @@
 # RAM, VRAM, quantization and context
 
+**13 December · distinguish full history from cached history at 52K.**
+The server saw **51,660** tokens on Qwen3.6 Q4's first 640-record
+follow-up and reused **51,565**. Gemma 4 31B received **9,779** tokens
+on its first 120-record follow-up and reused **zero**, despite the full
+original ledger being present. The next Gemma tool turn reused
+**10,056**. Qwen3.6's 2,048 MiB expert-cache profile showed **20.38 GiB**
+peak RSS and **5.27 GiB** dedicated VRAM at readiness across the native
+session. The measured RAM includes the model and other buffers. The
+linked KV occupancy ladder gives the separate context-residency evidence.
+[Wire, cache and history evidence](../reports/2026-12-13-archived-long-history-verification.md)
+
 **13 December ? widen disk headroom before the compact coding queue.**
 Transparent NTFS compression recovered **131.87 MiB** in the free-space
 counter across 38 inactive Dhir and Tandem link and object outputs. Each

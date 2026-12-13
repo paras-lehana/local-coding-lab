@@ -1,5 +1,10 @@
 # Kimi-Linear-48B-A3B: historical model record
 
+**13 December · regrade the original tool-history wire.**
+The f16-KV run at 17,277 native input tokens recovered all six facts and
+reported 242 records on the 120-record fixture.
+[Matched evidence](../../../reports/2026-12-13-archived-long-history-verification.md)
+
 Reconciled 9 November 2026 from Claude's configuration inventory and the linked
 earlier reports. This is a documentation merge, not a new inference run.
 Historical scores, deadlines, settings and interrupted cases are preserved.

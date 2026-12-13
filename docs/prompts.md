@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · verify earlier multi-turn context at 120, 320 and 640
+records.** Audited frozen cases, source versions, original requests
+and stream receipts for 26 runs and four separate engine controls.
+Scored exact counts, 6/6 facts
+and truthful inventory independently. The compact observer and Qwen4
+live follow-up remain tracked in the active plan.
+[Report and reproducible auditor](../reports/2026-12-13-archived-long-history-verification.md)
+
 **13 December · recover disk headroom while the native queue waits.**
 Limited the operation to generated result tables and exact older
 copies. Verified the published Git blobs before changing NTFS

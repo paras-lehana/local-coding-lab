@@ -1,5 +1,17 @@
 # Current model comparison
 
+**13 December · verify the long-history tool cases past 50K actual tokens.**
+On the 640-record case Qwen3.6 Q4 with a 2,048 MiB expert cache passed
+in **365.38 s** at **52,030** peak input tokens. Gemma 4 26B QAT
+passed at **52,231** in **631.56 s**. The matched Qwen3.6 Q6 passed
+in **3,296.89 s**. Gemma 4 31B and Coder-Next 80B completed the
+120-record case. All 25 completed runs recovered the six facts, and
+only 19 met the count, format and read-inventory contract.
+The separate Strata Flash-Next 120-record arm passed in 219.01 s.
+The 640-record Strata arm received 51,534 input tokens and stopped
+without a visible final despite reusing 51,481 on its last request.
+[Per-deployment scores and original wire checks](../reports/2026-12-13-archived-long-history-verification.md)
+
 **13 December · compare six actual Continue four-file requests.**
 The six requests carried the same exact file contents and core
 question. Qwen4 completed all six analysis items in 193.31 s.

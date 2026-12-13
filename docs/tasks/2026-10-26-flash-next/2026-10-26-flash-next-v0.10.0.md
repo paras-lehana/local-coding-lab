@@ -1,5 +1,14 @@
 # Qwen3.8-Flash-Next: refreshed quant and engine investigation
 
+**13 December · compare the exact frozen tool history across engines.**
+The 32K Strata IQ3_XXS run passed at 10,556 peak input tokens in
+219.01 s. Its final answer matched the Qwen3.6 Q4 llama.cpp control
+byte-for-byte. The 128K Strata run counted 640 records and reread the
+correct file, then stopped with an empty final despite reusing 51,481
+of 51,534 tokens on the final request. The prior replays retain their
+separate six-fact diagnostic results.
+[Matched history and wire receipts](../../../reports/2026-12-13-archived-long-history-verification.md)
+
 **13 December · draft expert cache rotation.** The lab regenerated the pinned
 Strata Q2_0 draft expert blob in memory, covering all **512 experts**. Its
 complete SHA-256 matched the 707,788,800-byte runtime file. That derived

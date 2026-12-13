@@ -42,6 +42,18 @@ articles' newer models and settings.
 
 ## 9 December 2026 · eleven articles on local coding
 
+**13 December follow-up on long-input hosting.** The original Qwen3.6
+Q4 expert-cache deployment delivered a complete 640-record result in
+365.38 s and reused 51,565 of 51,660 tokens on the first follow-up.
+The dense Gemma 31B follow-up carried the original file and reused zero
+tokens in its 120-record test. Flash-Next on Strata passed at 120
+records in 219.01 s. On the 640-record test its final request reused
+51,481 tokens and stopped without a visible answer. Replay the actual
+changed-file request
+when comparing engine settings, and keep history delivery, prefill,
+generation and file-instruction accuracy as separate measurements.
+[Historical source and timing audit](reports/2026-12-13-archived-long-history-verification.md)
+
 **12 December · latest matched results.** On Bolt E4B, the fresh 16/16 and
 64/64 batch arms delivered identical answers on the same 5,687-token request.
 The latter saved **31.14 s** in prefill and **34.97 s** overall. This supports
