@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December ? adopt the compact Qwen Q4 native results.**
+Verified five qualification requests, twelve frozen coding captures and
+the separate TypeScript RAM-stop stream. Published 17 configurations
+and 18 attempts while retaining all 2,063 earlier seals. The table keeps
+source-screened and capped outcomes separate from behavior verdicts.
+[Configuration pages](../reports/2026-12-13-experiment-tables-compact-q4-native-v1/index.md)
+? [Exact adoption](../reports/2026-12-13-compact-q4-native-matrix-adoption.json)
+
 **13 December 18:12 IST ? close the post-trim LFM3 guard attempt.**
 The fresh Q6 worker passed review at 5.10 GiB and measured 5.03 GiB after
 review. The last native admission sample fell to 4.84 GiB. The guard

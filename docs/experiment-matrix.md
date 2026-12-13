@@ -1,5 +1,16 @@
 # Experiment coverage index
 
+**13 December ? index the compact Qwen Q4 qualification and coding results.**
+The table now contains **1,884 configurations and 2,081 sealed attempts**.
+Seventeen added rows cover five qualification cases and twelve coding
+tasks. The extra TypeScript attempt retains 1,390 visible characters from
+its RAM stop. Its later 2,048-token cutoff has a separate attempt in the
+same configuration. The screened and capped replies have no behavior
+verdict. All 2,063 earlier seals and 33 published table pages are retained.
+[Current configuration tables](../reports/2026-12-13-experiment-tables-compact-q4-native-v1/index.md)
+? [Page manifest](../reports/2026-12-13-experiment-tables-compact-q4-native-v1/manifest.json)
+? [Exact adoption](../reports/2026-12-13-compact-q4-native-matrix-adoption.json)
+
 **13 December · filter the two-turn history runs by measured context and result.**
 Twenty-one columns cover the actual prompt tokens, first follow-up
 reuse and prefill, the original count and format, fresh reads, all

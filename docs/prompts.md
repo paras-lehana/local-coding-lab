@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? carry compact Q4 evidence into the main matrix.**
+Rechecked the exact archived scope, command, wire bytes, result and closure
+before adding the qualification and coding rows. Preserved TypeScript's
+partial RAM-stop stream and its later output-limited attempt separately.
+[Original and added attempt seals](../reports/2026-12-13-compact-q4-native-matrix-adoption.json)
+
 **13 December ? test a near-admission working-set trim and recover context coverage.**
 Verified all three waiting process identities. The measured action removed
 resident pages without closing processes, purging standby, or changing
