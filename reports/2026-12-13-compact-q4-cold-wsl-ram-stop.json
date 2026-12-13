@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-13",
+  "scope": "Verify a guarded Windows WSL grading startup and the parallel native admission clock.",
+  "original_inventory_source_review_sha256": "a44f56fc6d7d6e35e9bdaf5bb7f7b1165bf71e6e2584a9472d22de1c67eff62f",
+  "previous_cap_deferred_receipt_sha256": "e863cf83af6574f99d71a9c35b2b7706bcdcf657d35b1f9f124100fc515a5843",
+  "retry_receipts": {
+    "waiting.json": "63fe678ea90421d3c6f587e6a1eac369d2d4e788bf8d51fa2335a89e85731cf4",
+    "launch.json": "dcf6b6d4fb2d35ba83553d51a435263c8e1b3ff1ff28d101317fe615a43feafa",
+    "result.json": "82b474971b2c3acbc1ca44797f16e647e66455241cb26e6ed3f79226c5010333",
+    "worker.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "entry_ram_samples_bytes": [
+    4832464896,
+    4849721344,
+    4850085888
+  ],
+  "host_running_floor_bytes": 3221225472,
+  "release_deadline_seconds": 55,
+  "launch_marker_time": "2026-12-13T19:03:57.201+05:30",
+  "return_marker_time": "2026-12-13T19:04:02.256+05:30",
+  "elapsed_between_markers_seconds": 5.055,
+  "interpretation": "The supervisor requested a stop before its time limit. The supervisor checks Windows available RAM against its 3 GiB running floor. The independent observer also recorded available RAM below the floor immediately after release.",
+  "independent_ram_samples": {
+    "before_boot": {
+      "available_ram_bytes": 4833542144,
+      "available_commit_bytes": 17707089920,
+      "time": "2026-12-13T19:03:54.919746+05:30"
+    },
+    "while_booting": [
+      {
+        "available_ram_bytes": 4716085248,
+        "available_commit_bytes": 17608708096,
+        "time": "2026-12-13T19:03:57.981929+05:30"
+      },
+      {
+        "available_ram_bytes": 3368886272,
+        "available_commit_bytes": 16105730048,
+        "time": "2026-12-13T19:04:01.044477+05:30"
+      }
+    ],
+    "after_release_below_floor": {
+      "available_ram_bytes": 2815229952,
+      "available_commit_bytes": 15359352832,
+      "time": "2026-12-13T19:04:04.105745+05:30"
+    }
+  },
+  "windows_guest_observation": {
+    "process_image": "vmmemWSL",
+    "working_set_mib_at_19_05_13": 1229,
+    "running_distribution_list_empty_at_19_05_31": true
+  },
+  "isolated_behavior_grade": null,
+  "sandbox_work_directory_created": false,
+  "new_native_inference_requests_in_this_attempt": 0,
+  "native_priority_observer": {
+    "attached_lfm3_plan_sha256": "a7968153e205033d01697fc92b345e2c8ed43fcdc079ada49581eee274c0762f",
+    "track": "LFM3 Q6_K one-arm real-tool result",
+    "observed_scope_registered": true,
+    "same_qwen_priority_observer": "775ba30f859784d99d75219d75e4b9d49100f05599260526cf1f77dff196be64",
+    "physical_ram_range_gib_on_prelease": [
+      5.2,
+      5.99
+    ],
+    "terminal_receipt_sha256": "379d0d6f7159ea38c67106dc3b0dcbb5df5d5a7f5d85b55186afe4dce7a04f4d",
+    "terminal_outcome": "capacity-deferred",
+    "samples": 157,
+    "peak_available_ram_bytes": 4933353472,
+    "native_cases": 0
+  },
+  "storage_first_interval": {
+    "terminal_receipt_sha256": "481cc3739b469d0ab244bf7740f5af5e21ea260bb908fc3c9d904fa9518a9c46",
+    "physical_ram_peak_bytes": 6284312576,
+    "files_changed_in_first_interval": 0
+  }
+}

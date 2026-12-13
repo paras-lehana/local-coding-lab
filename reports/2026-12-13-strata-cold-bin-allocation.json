@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-13",
+  "scope": "Lossless NTFS compression of independently stored historical Strata binaries",
+  "outcome": "partial-capacity-stop",
+  "plan_sha256": "397a465c83187e754425469e0c9a7fc62d5828dc79bfbb7f016ec10b377fc9be",
+  "files": [
+    {
+      "relative_path": "strata-engine-0.1.59-cuda13/strata.exe",
+      "logical_bytes": 305884672,
+      "sha256_before": "12a21cddb83e3af14c36478590676e5749b0075dedd3568e8630848f20ad819f",
+      "sha256_after": "12a21cddb83e3af14c36478590676e5749b0075dedd3568e8630848f20ad819f",
+      "same_file_identity": true,
+      "file_links": 1,
+      "allocated_bytes_before": 305884672,
+      "allocated_bytes_after": 183103488,
+      "allocated_bytes_reclaimed": 122781184,
+      "elapsed_seconds_exclusive_handle": 3.75
+    },
+    {
+      "relative_path": "strata-engine-0.1.59-cuda13/cublasLt64_13.dll",
+      "logical_bytes": 478140016,
+      "sha256_before": "680561bdc5d8a8c921e9ae974e6b60a6608c9d9fca8c0fd125e9da08c5c33ff1",
+      "sha256_after": "680561bdc5d8a8c921e9ae974e6b60a6608c9d9fca8c0fd125e9da08c5c33ff1",
+      "same_file_identity": true,
+      "file_links": 1,
+      "allocated_bytes_before": 478140016,
+      "allocated_bytes_after": 402935808,
+      "allocated_bytes_reclaimed": 75204208,
+      "elapsed_seconds_exclusive_handle": 7.531
+    }
+  ],
+  "samples": 2,
+  "available_ram_peak_bytes": 3711623168,
+  "ram_window_bytes": [
+    3328599654,
+    4724464025
+  ],
+  "free_bytes_at_registration": 13869109248,
+  "free_bytes_before_compression": 13869109248,
+  "free_bytes_after": 13763190784,
+  "file_allocation_reclaimed_bytes": 197985392,
+  "weights_changed": 0,
+  "apps_closed": 0,
+  "native_requests": 0,
+  "scope_plan": [
+    {
+      "relative_path": "strata-engine-0.1.59-cuda13/strata.exe",
+      "published_hash": "12a21cddb83e3af14c36478590676e5749b0075dedd3568e8630848f20ad819f",
+      "bytes": 305884672,
+      "file_identity": [
+        8809306872435814349,
+        281474976860944,
+        305884672,
+        1
+      ],
+      "allocated_before": 305884672,
+      "publisher_report": "reports/2026-12-11-verified-runtime-archive-space-recovery.json",
+      "publisher_report_sha256": "6010eda9d690271e3497c44849bde562155b956cd1e41ad2b8b54b1a4ce92478",
+      "manifest_sha256": "102238fc50b9941a990cafcb0ead565eaf34ae235685d8fbdd4471774f066f88"
+    },
+    {
+      "relative_path": "strata-engine-0.1.59-cuda13/cublasLt64_13.dll",
+      "published_hash": "680561bdc5d8a8c921e9ae974e6b60a6608c9d9fca8c0fd125e9da08c5c33ff1",
+      "bytes": 478140016,
+      "file_identity": [
+        8809306872435814349,
+        281474976860941,
+        478140016,
+        1
+      ],
+      "allocated_before": 478140016,
+      "publisher_report": "reports/2026-12-11-verified-runtime-archive-space-recovery.json",
+      "publisher_report_sha256": "6010eda9d690271e3497c44849bde562155b956cd1e41ad2b8b54b1a4ce92478",
+      "manifest_sha256": "102238fc50b9941a990cafcb0ead565eaf34ae235685d8fbdd4471774f066f88"
+    },
+    {
+      "relative_path": "strata-engine-0.1.59-cuda13/cublas64_13.dll",
+      "published_hash": "b5846446f2a151ca24b74b8113d4ca32c52105ad89d4c2f1bc56a4ccffa9ea61",
+      "bytes": 51776624,
+      "file_identity": [
+        8809306872435814349,
+        281474976860940,
+        51776624,
+        1
+      ],
+      "allocated_before": 51776624,
+      "publisher_report": "reports/2026-12-11-verified-runtime-archive-space-recovery.json",
+      "publisher_report_sha256": "6010eda9d690271e3497c44849bde562155b956cd1e41ad2b8b54b1a4ce92478",
+      "manifest_sha256": "102238fc50b9941a990cafcb0ead565eaf34ae235685d8fbdd4471774f066f88"
+    },
+    {
+      "relative_path": "strata-engine-0.1.50-cuda13/strata.exe",
+      "published_hash": "5745022e7c8f743cfee83544da7d3672cd86103c854f23600e2c69ddd6593bef",
+      "bytes": 206539776,
+      "file_identity": [
+        8809306872435814349,
+        844424930144490,
+        206539776,
+        1
+      ],
+      "allocated_before": 206539776,
+      "publisher_report": "reports/2026-10-26-article-qualification.json",
+      "publisher_report_sha256": "b50daecb6e0b7855edb7f314ab44d2c36522b3058412174fa1ad0732c8f1d56c",
+      "manifest_sha256": "8fcae729727469c5d657c1d0b736d2fc184fd127ed70f1f7423348c88feb148b"
+    },
+    {
+      "relative_path": "strata-engine-0.1.50-cuda13/cublasLt64_13.dll",
+      "published_hash": "680561bdc5d8a8c921e9ae974e6b60a6608c9d9fca8c0fd125e9da08c5c33ff1",
+      "bytes": 478140016,
+      "file_identity": [
+        8809306872435814349,
+        844424930144487,
+        478140016,
+        1
+      ],
+      "allocated_before": 478140016,
+      "publisher_report": "reports/2026-10-26-article-qualification.json",
+      "publisher_report_sha256": "b50daecb6e0b7855edb7f314ab44d2c36522b3058412174fa1ad0732c8f1d56c",
+      "manifest_sha256": "8fcae729727469c5d657c1d0b736d2fc184fd127ed70f1f7423348c88feb148b"
+    },
+    {
+      "relative_path": "strata-engine-0.1.50-cuda13/cublas64_13.dll",
+      "published_hash": "b5846446f2a151ca24b74b8113d4ca32c52105ad89d4c2f1bc56a4ccffa9ea61",
+      "bytes": 51776624,
+      "file_identity": [
+        8809306872435814349,
+        844424930144486,
+        51776624,
+        1
+      ],
+      "allocated_before": 51776624,
+      "publisher_report": "reports/2026-10-26-article-qualification.json",
+      "publisher_report_sha256": "b50daecb6e0b7855edb7f314ab44d2c36522b3058412174fa1ad0732c8f1d56c",
+      "manifest_sha256": "8fcae729727469c5d657c1d0b736d2fc184fd127ed70f1f7423348c88feb148b"
+    }
+  ],
+  "memory_receipt_sha256": "e4648006020a233ba999afe93ec97b704352da7764fadd7a1e6abe2b271632b5",
+  "terminal_receipt_sha256": "5dd5558eb3df59afa7e1e416ef05f6ef868ddd7b79155ee2884ba175bcaa4b64",
+  "first_empty_observer_receipt_sha256": "481cc3739b469d0ab244bf7740f5af5e21ea260bb908fc3c9d904fa9518a9c46",
+  "second_empty_observer_receipt_sha256": "32b2bfc5b58d39e8cc0833b050e83c5862e63608b8b99298a8e6dd3ff62968ea",
+  "observability_correction": "The broad engine classifier matched the name of the original maintenance script. A new maintenance filename describes only the compression job. The original native-engine classifier and all gates are retained.",
+  "classifier_controls_confirmed": {
+    "prior_maintenance_command_detected_as_engine": true,
+    "current_maintenance_command_detected_as_engine": false,
+    "real_llama_server_detected_as_engine": true,
+    "real_strata_executable_detected_as_engine": true,
+    "python_strata_module_detected_as_engine": true
+  },
+  "overall_volume_free_delta_bytes": -105918464,
+  "additional_manifest_paths_deferred": 4,
+  "volume_measurement_limit": "Exact file allocation decreased. Whole-volume free space also reflects concurrent writes elsewhere on E: and cannot attribute the difference to a process."
+}

@@ -239,6 +239,14 @@ the input.
 
 ## Screening false positives
 
+The 13 December compact Q4 inventory retry passed the 4.50 GiB Windows
+entry check and reached the WSL launcher. Available RAM fell below the
+3 GiB running floor during cold guest startup, before it created the
+sandbox's work directory. Preserve the terminal receipt without an
+isolated grade. On a later retry, allow enough time and headroom to
+verify guest startup and completion as separate stages from entry.
+[Cold WSL startup measurements](../reports/2026-12-13-compact-q4-cold-wsl-ram-stop.json)
+
 On24October the legacy JavaScript coding grader rejected a local scheduler
 function named `process()` through a lexical capability filter. Source review
 confirmed that it did not access Node's global process object. Preserve such

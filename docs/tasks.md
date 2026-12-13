@@ -1,5 +1,21 @@
 # Task log — Local Coding Lab
 
+**13 December · measure the cold grader stop and reclaim older runtime allocation.**
+The exact compact Q4 inventory retry passed its 4.50 GiB entry check.
+The host stopped the cold WSL process about five seconds later, before
+the sandbox produced any checks. The independent monitor recorded
+2.62 GiB after the stop. The LFM3 Q6 alternate file run closed before
+launch after 157 samples at a 4.59 GiB peak. The main compact replay owns
+the next eligible native slot. [Cold startup and LFM3 evidence](../reports/2026-12-13-compact-q4-cold-wsl-ram-stop.json)
+
+Two exact historical Strata files now occupy **188.81 MiB less** on E:.
+Their hashes and file IDs matched after transparent NTFS compression.
+Volume-wide free space fell **101.01 MiB** over the same interval.
+The batch stopped with four paths still pending. The earlier maintenance
+filename was misclassified as an engine. A more precise filename
+allowed the existing guard to admit the compression.
+[Measured allocation and process checks](../reports/2026-12-13-strata-cold-bin-allocation.json)
+
 **13 December · review the screened Q4 inventory answer.**
 Verified the original archived request, response, fixture and empty Job.
 Static review confirms that the answer never uses the caller's stock and

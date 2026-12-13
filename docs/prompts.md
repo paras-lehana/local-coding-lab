@@ -1,5 +1,15 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the checks through the recovered RAM windows.**
+The exact isolated inventory replay started and hit the host RAM floor
+before creating a sandbox result. The separate LFM3 Q6 low-residency
+observer closed without inference. The eligible storage pass reclaimed
+188.81 MiB of file allocation across two older Strata binaries. E: free
+space fell 101.01 MiB during the same interval. The main Qwen replay's
+inference guard retains its original entry and running checks.
+[Grader and LFM3 receipts](../reports/2026-12-13-compact-q4-cold-wsl-ram-stop.json) ·
+[Exact binary measurements](../reports/2026-12-13-strata-cold-bin-allocation.json)
+
 **13 December · continue the queued model tests and check available RAM.**
 The original inventory source screen rejected its type-name expression.
 Verified the unchanged model answer separately and identified the stock,
