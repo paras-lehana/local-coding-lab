@@ -2,6 +2,14 @@
 
 ## Latest status and resume order
 
+**13 December, 19:49 IST.** The compact Q4 output-cap replay released
+its slot after 480 samples. Available RAM peaked at **5.82 GiB** against
+its **6 GiB** entry floor. The verified LFM3 successor is now first in
+line with its QAD short-reply check at a **5.25 GiB** floor. Its first
+reading was **4.91 GiB**. Both capped Qwen cases still need new replies.
+The nine-condition occupied-context ladder remains behind LFM3.
+[Exact memory and handoff record](../../../reports/2026-12-13-qwen35-q4-replay-capacity-and-lfm3-handoff.json)
+
 **13 December, 18:31 IST.** The sealed matrix has **2,081 attempts across
 1,884 configurations**. All **58** tracked checkpoints have a native reply.
 **Zero** have completed the expanded checklist. The newest matrix adoption
@@ -30,9 +38,10 @@ sustained review threshold. This capacity result earns no quality
 credit. No new engine, downloads or process stops were needed for the
 article review.
 
-1. **Keep the live queue.** The next Qwen Q4 replay requires 6 GiB at
-   entry. Complete the two clipped coding cases and the registered compact
-   context and LFM3 package comparisons when their own gates clear.
+1. **Keep the live queue.** Finish the LFM3 package comparison and its
+   registered compact context successor as their admission gates clear.
+   Rebind both clipped Qwen cases after the current queue in a fresh
+   6 GiB scope. Run the output-only comparison before varying repetition.
 2. **Finish the Qwen4 changed-rule workflow.** Verify current policy bytes
    at the model boundary, an actual saved diff, and a correct omission
    response in separate sessions. Prioritize Continue, then Copilot and

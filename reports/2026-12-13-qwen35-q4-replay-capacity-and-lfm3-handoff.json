@@ -1,0 +1,74 @@
+{
+  "captured_at": "2026-12-13T19:49:15+05:30",
+  "scope": "Verify the completed RAM checks and original serial delivery to the next model.",
+  "original_live_identity_evidence_sha256": "4cf74fd92171c9b8fb8923556e28fc3d82752c3e138350d1a80404361ef85508",
+  "qwen35_q4_4096": {
+    "sample_count": 480,
+    "first_sample": "2026-12-13T17:48:47.455495+05:30",
+    "last_sample": "2026-12-13T19:48:44.422395+05:30",
+    "minimum_available_ram_bytes": 1951608832,
+    "maximum_available_ram_bytes": 6252617728,
+    "minimum_available_commit_bytes": 13484613632,
+    "outcome": "capacity-deferred",
+    "entry_ram_floor_gib": 6,
+    "native_requests": 0,
+    "still_pending": [
+      "ts_validation",
+      "js_pool"
+    ],
+    "terminal_sha256": "cceaf4051ef52d8f14901bc3433b627ceea9df99608179f62beb44640e7db8a5",
+    "admission_samples_sha256": "3f87ac6fed5f4d930bd38206b933f0aa96dbdad5193f9d463845d018c11ef5ff"
+  },
+  "lfm3_alternate": {
+    "sample_count": 158,
+    "first_sample": "2026-12-13T19:36:07.825460+05:30",
+    "last_sample": "2026-12-13T19:44:07.775979+05:30",
+    "minimum_available_ram_bytes": 4279259136,
+    "maximum_available_ram_bytes": 5518544896,
+    "minimum_available_commit_bytes": 16745496576,
+    "outcome": "capacity-deferred",
+    "sustained_review_floor_gib": 5.2,
+    "runtime_entry_floor_gib": 5.0,
+    "native_requests": 0,
+    "process_exit_verified": true,
+    "terminal_sha256": "00ef32fb4815bd778c855ea718426e5ef8d5f99b835c79b0f0ac5130bc3385f7",
+    "samples_sha256": "1e412fcd04d539ff28d44883fae3089115501e87905e537b6d0117d8f0a50f12",
+    "program_sha256": "44b188fef25f20c3c3be3ff143e17f7906c9156c52958d691a7367dbe53f895b"
+  },
+  "optional_idle_working_set_trim": {
+    "sample_count": 34,
+    "first_sample": "2026-12-13T19:36:31.883156+05:30",
+    "last_sample": "2026-12-13T19:37:37.904180+05:30",
+    "minimum_available_ram_bytes": 5039448064,
+    "maximum_available_ram_bytes": 5298139136,
+    "minimum_available_commit_bytes": 17456365568,
+    "outcome": "capacity-window-not-observed",
+    "measurement_band_start_gib": 5.04,
+    "measurement_band_end_gib_exclusive": 5.2,
+    "processes_trimmed": 0,
+    "apps_terminated": 0,
+    "standby_purged": false,
+    "receipt_sha256": "f14511980ea6761610fc22dad61ec730fe706bec61a9d350848cea929c555582"
+  },
+  "lfm3_original_successor": {
+    "entry_ram_floor_gib": 5.25,
+    "first_admission_sample": {
+      "time": 1797171551.2660847,
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 4.909061431884766,
+      "commit_available_gib": 16.487152099609375,
+      "vram_free_mib": 6025.0,
+      "disk_free_bytes": 14239752192,
+      "admissible": false
+    },
+    "first_admission_lane": "qad-awake",
+    "verified_observer_alive": true,
+    "accepted_predecessor_sha256": "cceaf4051ef52d8f14901bc3433b627ceea9df99608179f62beb44640e7db8a5",
+    "predecessor_marker_sha256": "dba14a8442fb50c3adff9d80aa48a816426449930a8e730b9e35791b78d97d25"
+  },
+  "compact_occupied_context": {
+    "observer_alive": true,
+    "order": "after the LFM3 successor"
+  },
+  "model_quality_or_context_result": null
+}

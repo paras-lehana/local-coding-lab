@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**13 December · verify the handoff from compact Qwen to LFM3.**
+The 4,096-token Qwen replay ended at the admission gate with both
+coding problems pending. The separate 1 GiB LFM3 Q6 watcher sampled
+158 times and peaked at 5.14 GiB before closing with zero requests.
+The original LFM3 comparison accepted the exact Qwen receipt and
+started observing for its QAD short-reply control. The 36-request
+occupied-context ladder remains behind it. The idle-process trim
+measurement closed before any working sets were changed.
+[Terminal receipts and first successor sample](../reports/2026-12-13-qwen35-q4-replay-capacity-and-lfm3-handoff.json)
+
 **13 December · explain the two capped compact Q4 coding replies.**
 Reconstructed the exact streams. TypeScript emitted 53 complete
 comparisons against zero strings. The worker-pool reply emitted twelve
