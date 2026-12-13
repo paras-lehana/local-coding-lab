@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December ? render the final-only handoff against existing six-file runs.**
+Verified 25 offline renders across five archived profiles. Final-only kept
+each rendered prompt byte-for-byte, including its catalog and all six
+verified tool returns. Removing the catalog moved the first changed byte
+towards the front of every warm prefix. Added separate follow-ups for the
+closing cue and the empty-catalog case. No native generation or grade changed.
+[Measurements and limits](../reports/2026-12-13-archived-six-source-tool-choice-render.md)
+
 **13 December · adopt the six-file timing measurements in the experiment matrix.**
 Added four columns and five archived evidence snapshots without changing
 any model grades. Independently verified all **1,733** earlier seals,

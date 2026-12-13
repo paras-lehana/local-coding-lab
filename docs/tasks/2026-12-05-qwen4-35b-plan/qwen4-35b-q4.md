@@ -1,5 +1,13 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December ? isolate the six-file final answer.** Changing only
+`tool_choice` to `none` preserved the rendered input and all six file
+returns. Removing the catalog saved **601 bytes** and reduced the prefix
+shared with the preceding request from **4,672 to 51 bytes**. The
+original archive reported **1,286 reused tokens**. The matched native
+replay keeps the original high/512 profile and 1,024-token output limit.
+[Offline controls and follow-up](../../../reports/2026-12-13-archived-six-source-tool-choice-render.md)
+
 **13 December · retain the Windows recurrence comparison files.** The
 official two-pass adapter keeps all 26 release weight payloads. Its default
 and configuration tensor select two passes. The separate same-coefficient

@@ -1,5 +1,36 @@
 # December article review and experiment decisions
 
+## 13 December six-source handoff controls
+
+All **58** checkpoint identities have a native reply. The expanded
+checklists are still open. The published experiment ledger holds
+**1,738 evidence snapshots across 1,811 configurations**. The eleven
+article reviews and task-specific ranking remain available.
+[Latest ledger](../../experiment-matrix.md)
+? [Article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding)
+? [Ranked handoff](../2026-12-05-qwen4-35b-plan/2026-12-11-article-decisions-and-handoff.md#current-leaders-by-task)
+
+- **Done.** Verified 25 renders across the five archived profiles. Keeping
+  the catalog while setting final-only preserves the entire rendered
+  prompt. An empty catalog preserves six files and breaks the prefix
+  early. The separate closing cue affects older reasoning in Bolt.
+  [Offline measurements and runtime alignment](../../../reports/2026-12-13-archived-six-source-tool-choice-render.md)
+- **Active native queue.** The Qwen3.5 compact coding observer still owns the
+  next admission. It uses the unchanged **6 GiB** available-RAM gate. Compact
+  context, LFM3 tools and the priority queue retain their serial order.
+  [Existing queue receipt](../../../reports/2026-12-13-six-file-timeline-canonical-adoption.json)
+- **Next six-file check.** After the occupied queue clears, calibrate
+  Qwen4's original 4K input against native render or token counts, then
+  compare `auto` with `none` at the unchanged 512 reasoning and 1,024 total
+  output limits. Count visible final, time, tool events, facts and grounded
+  citations. Warm each arm from the same preceding request. Compare the cue
+  and empty catalog independently if needed. Repeat on Bolt with unchanged
+  thinking controls, then calibrate Bonsai's and Qwen3.5-9B's native builds.
+  Verify the 9B weight digest and restore it physically to E before loading.
+  Reproduce the chosen intervention in a dedicated editor and verify the
+  current rule after a source change.
+  [Exact original and final-only hashes](../../../reports/2026-12-13-six-file-answer-timeline-and-final-only-controls.json)
+
 ## 13 December article decisions and live status
 
 Reread the lab's methodology, the eleven supplied pieces, and the current

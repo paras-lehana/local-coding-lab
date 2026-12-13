@@ -1,5 +1,13 @@
 # Current model comparison
 
+**13 December ? test the six-file answer handoff without loading weights.**
+A final-only request left the rendered prompt unchanged in all five
+archived profiles. Removing the catalog shortened the prompt while
+reducing the prefix shared with the preceding request. Qwen4's exact
+archive is first in the matched generation plan. Native timing and model
+ranks are unchanged.
+[Render measurements](../reports/2026-12-13-archived-six-source-tool-choice-render.md)
+
 **13 December · compare file-answer timing by configuration.** The
 configuration matrix now displays all-source arrival, time remaining, final
 visibility and additional reads for five archived runs. Other configurations

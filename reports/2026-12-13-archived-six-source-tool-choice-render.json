@@ -1,0 +1,507 @@
+{
+  "source_timeline_sha256": "09424e58cfb940c75c4ac13148bcfeb3c4e351dfb7eb6f0ec0b74bf624b2769c",
+  "standalone_renderer_build": "b13016-fac2b1567",
+  "renderer_sha256": "aa89265b83a55e97a6860cb261566d8b9c19bcf55740669a188bb2a46f0a4385",
+  "common_dll_sha256": "412d2edcbe5dde351fcd2c29fc364e21f7c27afea8fedf216c0ae34ff4f5df72",
+  "cpu_tokenizer_sha256": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+  "matrices": {
+    "qwen4_q4_high_cap512": {
+      "original_build": "b13016-fac2b1567",
+      "template_sha256": "32f281fe8dda4d01939d4e09d77804c507b5217f341525ec1b1e495638e9c64b",
+      "thinking_template_control": {
+        "enable_thinking": true
+      },
+      "parallel_tool_calls": true,
+      "source_tool_returns": 6,
+      "source_e_gguf_available": true,
+      "recorded_original_prompt_tokens": 1765,
+      "recorded_original_cached_tokens": 1286,
+      "recorded_previous_prompt_tokens": 1151,
+      "original_and_previous_prompt_counts_calibrated": false,
+      "archived_max_output_tokens": 1024,
+      "archived_slot": 4096,
+      "case_arms": {
+        "auto": {
+          "status": "rendered",
+          "sha256": "df0cdaf6cca7df27b816f20f74f1c52673aadd78f621404d4563a5873ae0ce47",
+          "bytes": 6614,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": false,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": true,
+          "common_prefix_bytes_with_auto": 6614,
+          "common_prefix_bytes_with_previous_auto": 4672,
+          "adapted_renderer_input_sha256": "6dbc64b739ea857963700941d4d2b89ecd02d516b113a2b56d8695ce91fdf43d"
+        },
+        "none": {
+          "status": "rendered",
+          "sha256": "df0cdaf6cca7df27b816f20f74f1c52673aadd78f621404d4563a5873ae0ce47",
+          "bytes": 6614,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": false,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": true,
+          "common_prefix_bytes_with_auto": 6614,
+          "common_prefix_bytes_with_previous_auto": 4672,
+          "adapted_renderer_input_sha256": "e05cdac758bc4e280175da2f7fdbb5b9ba158f9c66fba7504c5afc13fb43581c"
+        },
+        "none-no-catalog": {
+          "status": "rendered",
+          "sha256": "a6b940ff935e16db00ca980cc90557b60791d40eeabe14f01786053b34ed2783",
+          "bytes": 6013,
+          "catalog_description_visible": false,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": false,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": false,
+          "common_prefix_bytes_with_auto": 51,
+          "common_prefix_bytes_with_previous_auto": 51,
+          "adapted_renderer_input_sha256": "70399c354595c78ffb35a9dae167bdfd7abac1034ba52f2d4f6b2be050ad7b6e"
+        },
+        "none-final-cue": {
+          "status": "rendered",
+          "sha256": "6f34467e5f40e6e6647ffe1aead135b791eddd2382f2bf2ce6529d35f02025e2",
+          "bytes": 6753,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": true,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": false,
+          "common_prefix_bytes_with_auto": 6597,
+          "common_prefix_bytes_with_previous_auto": 4672,
+          "adapted_renderer_input_sha256": "ecc9d9439d16dbb1ed0263eefa0209a28ce909d417812ed141ea03e950af4578"
+        },
+        "previous-auto": {
+          "status": "rendered",
+          "sha256": "61acd7f9f990ba7f286b9f0889155dfd0f8963ac7574a8b45a8da6df176d4312",
+          "bytes": 4672,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 3,
+          "final_cue_visible": false,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": false,
+          "common_prefix_bytes_with_auto": 4672,
+          "common_prefix_bytes_with_previous_auto": 4672,
+          "adapted_renderer_input_sha256": "d6a357d9a6e3866cb70c0a935b6f2b84e9cdae34c880d36a9f71c92b43f75e74"
+        }
+      },
+      "archived_reasoning_message_samples": {
+        "blocks": 3,
+        "full_content_bytes_visible_in_auto": 396,
+        "full_content_bytes_visible_in_closing_cue": 396
+      },
+      "archived_native_slot_headroom_after_1024_output": 1307,
+      "source_archive_request_sha256": "af9861344799a22c9d0f13df97588f4d6048ba5ef017907631e8e281bebbad68",
+      "none_counterfactual_request_sha256": "b555631069e0ccbe6fada3a41bd7f5d015e1d114c1915b4ef4e67a6d927d87ed",
+      "only_none_keeps_auto_bytes_among_changed_controls": true
+    },
+    "bonsai_2_5_ptq1": {
+      "original_build": "b12303-ba8becbe8",
+      "template_sha256": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
+      "thinking_template_control": {
+        "enable_thinking": true
+      },
+      "parallel_tool_calls": true,
+      "source_tool_returns": 6,
+      "source_e_gguf_available": true,
+      "recorded_original_prompt_tokens": 1811,
+      "recorded_original_cached_tokens": 863,
+      "recorded_previous_prompt_tokens": 668,
+      "original_and_previous_prompt_counts_calibrated": false,
+      "archived_max_output_tokens": 1024,
+      "archived_slot": 4096,
+      "case_arms": {
+        "auto": {
+          "status": "rendered",
+          "sha256": "abccd241302e5c2faaf8bd8ccb7ae3e2aa0912e7f6034e985e6ca640a8452205",
+          "bytes": 6935,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": false,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": true,
+          "common_prefix_bytes_with_auto": 6935,
+          "common_prefix_bytes_with_previous_auto": 2976,
+          "adapted_renderer_input_sha256": "397c8e05f5107f858bffb9b2851ffbaad0d37bdb8992ac67591eb4fc6921daa3"
+        },
+        "none": {
+          "status": "rendered",
+          "sha256": "abccd241302e5c2faaf8bd8ccb7ae3e2aa0912e7f6034e985e6ca640a8452205",
+          "bytes": 6935,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": false,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": true,
+          "common_prefix_bytes_with_auto": 6935,
+          "common_prefix_bytes_with_previous_auto": 2976,
+          "adapted_renderer_input_sha256": "a961ba5717ae034774628a5ed63e9e6fe8a14830872936844707aa1da4be9940"
+        },
+        "none-no-catalog": {
+          "status": "rendered",
+          "sha256": "3c8f85edd2a7176dbaf5a83163943ea221f636a8f5ceec61b8446768b85e4f5c",
+          "bytes": 5798,
+          "catalog_description_visible": false,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": false,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": false,
+          "common_prefix_bytes_with_auto": 228,
+          "common_prefix_bytes_with_previous_auto": 228,
+          "adapted_renderer_input_sha256": "6245273e2fd9e7b25daab2ef0a79459a366adc35165109f7388bb5c6cdd424d8"
+        },
+        "none-final-cue": {
+          "status": "rendered",
+          "sha256": "1599ce8018b9f1625fb3ec7ed49ed2679bba4eb054081e8cb5a32b3f03627e59",
+          "bytes": 7074,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": true,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": false,
+          "common_prefix_bytes_with_auto": 6917,
+          "common_prefix_bytes_with_previous_auto": 2976,
+          "adapted_renderer_input_sha256": "a372dc6a0c25a8b73226cee4467ed464d440054814a40c247846c5b42ccf6306"
+        },
+        "previous-auto": {
+          "status": "rendered",
+          "sha256": "79d3cf7565f3f92387e34cebeacf27f809161c63d94b6b5ed7c03d905f513853",
+          "bytes": 2976,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 0,
+          "final_cue_visible": false,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": false,
+          "common_prefix_bytes_with_auto": 2976,
+          "common_prefix_bytes_with_previous_auto": 2976,
+          "adapted_renderer_input_sha256": "7bb69ab10290d582700a40aa2d7c0314d93df64f0874c9806a19108038921192"
+        }
+      },
+      "archived_reasoning_message_samples": {
+        "blocks": 1,
+        "full_content_bytes_visible_in_auto": 63,
+        "full_content_bytes_visible_in_closing_cue": 63
+      },
+      "archived_native_slot_headroom_after_1024_output": 1261,
+      "source_archive_request_sha256": "ccafe52fd8b583cae4c6f4202d6c11625a6262002522b66b60f46e9f8218cdb7",
+      "none_counterfactual_request_sha256": "9a112dd104b8b4eb88658b5cf01d00bde3fcbecb759df73f4976e5c633186885",
+      "only_none_keeps_auto_bytes_among_changed_controls": true
+    },
+    "qwen3_5_9b_q4_off": {
+      "original_build": "b11838-4231b23dc",
+      "template_sha256": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67",
+      "thinking_template_control": {
+        "enable_thinking": false
+      },
+      "parallel_tool_calls": true,
+      "source_tool_returns": 6,
+      "source_e_gguf_available": false,
+      "recorded_original_prompt_tokens": 1820,
+      "recorded_original_cached_tokens": 1604,
+      "recorded_previous_prompt_tokens": 1574,
+      "original_and_previous_prompt_counts_calibrated": false,
+      "archived_max_output_tokens": 1024,
+      "archived_slot": 4096,
+      "case_arms": {
+        "auto": {
+          "status": "rendered",
+          "sha256": "ab8b5e30267fe1f416b74522f405f4a8b0dd3b646346c90c664c3878f9ea53d1",
+          "bytes": 7064,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": false,
+          "same_render_as_auto": true,
+          "common_prefix_bytes_with_auto": 7064,
+          "common_prefix_bytes_with_previous_auto": 6333,
+          "adapted_renderer_input_sha256": "d4578770d0d0569c194913754ba26c59d9ee5c11f9417247c2d9aa5a094bdbbc"
+        },
+        "none": {
+          "status": "rendered",
+          "sha256": "ab8b5e30267fe1f416b74522f405f4a8b0dd3b646346c90c664c3878f9ea53d1",
+          "bytes": 7064,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": false,
+          "same_render_as_auto": true,
+          "common_prefix_bytes_with_auto": 7064,
+          "common_prefix_bytes_with_previous_auto": 6333,
+          "adapted_renderer_input_sha256": "2dbcb628b621315b448c33d40ff1b6637a7a53e766f18d8294c4455a041545d2"
+        },
+        "none-no-catalog": {
+          "status": "rendered",
+          "sha256": "a70e18e0aad1111b20ac9a09ebdfe802de9840f98bdbd7afe50f7efc1f1cca33",
+          "bytes": 5927,
+          "catalog_description_visible": false,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": false,
+          "same_render_as_auto": false,
+          "common_prefix_bytes_with_auto": 19,
+          "common_prefix_bytes_with_previous_auto": 19,
+          "adapted_renderer_input_sha256": "9e2429c2c53c2627baab4d2812e17da3f12700119de966b4ca1dfadf3ef59191"
+        },
+        "none-final-cue": {
+          "status": "rendered",
+          "sha256": "06795ad6973481887b8ba940287f4edf1bce7dc2665ab1a6986f5819aea6595f",
+          "bytes": 7089,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": true,
+          "same_render_as_auto": false,
+          "common_prefix_bytes_with_auto": 2761,
+          "common_prefix_bytes_with_previous_auto": 2761,
+          "adapted_renderer_input_sha256": "4e167b7bcfed28e3a8bc88b311a974d06c6acbfbd95213164ed06d21c696a11e"
+        },
+        "previous-auto": {
+          "status": "rendered",
+          "sha256": "7fb28ce1c946244a931713c90f09482e5c2fbbf3c77a38c26c30e2a9d7e609d3",
+          "bytes": 6333,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 5,
+          "final_cue_visible": false,
+          "same_render_as_auto": false,
+          "common_prefix_bytes_with_auto": 6333,
+          "common_prefix_bytes_with_previous_auto": 6333,
+          "adapted_renderer_input_sha256": "f87936b862e565608ed2c8ed7230e1e3cc503d25cec74e4af79a6f38af19ca3a"
+        }
+      },
+      "archived_reasoning_message_samples": {
+        "blocks": 0,
+        "full_content_bytes_visible_in_auto": 0,
+        "full_content_bytes_visible_in_closing_cue": 0
+      },
+      "archived_native_slot_headroom_after_1024_output": 1252,
+      "source_archive_request_sha256": "b8475880ff4387bcd7a1aa97002ea0d4b974240067a7c27e2fe116d15b88b5f4",
+      "none_counterfactual_request_sha256": "bfcdc4f7296ff30d1d1db27016ebc121067a3df5760758cad41dd92ef3aaca60",
+      "only_none_keeps_auto_bytes_among_changed_controls": true
+    },
+    "bolt_e4b_q4_off": {
+      "original_build": "b13016-fac2b1567",
+      "template_sha256": "eb6e372b1e1dbdb3782d3c264a292afb446df162d3afaed6a8d7052c570fb571",
+      "thinking_template_control": {
+        "enable_thinking": false,
+        "conversational_mode": false
+      },
+      "parallel_tool_calls": true,
+      "source_tool_returns": 6,
+      "source_e_gguf_available": true,
+      "recorded_original_prompt_tokens": 1699,
+      "recorded_original_cached_tokens": 1466,
+      "recorded_previous_prompt_tokens": 1443,
+      "original_and_previous_prompt_counts_calibrated": false,
+      "archived_max_output_tokens": 1024,
+      "archived_slot": 8192,
+      "case_arms": {
+        "auto": {
+          "status": "rendered",
+          "sha256": "88cf785bf44268091dae54f3209b8c8258b953fb5594e8a4c972b50431f49b0e",
+          "bytes": 5957,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": false,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": true,
+          "common_prefix_bytes_with_auto": 5957,
+          "common_prefix_bytes_with_previous_auto": 5304,
+          "adapted_renderer_input_sha256": "69764eeef4a7980c411ae6215d95fc61f2a33032dec435b692b4b2db54abf05f"
+        },
+        "none": {
+          "status": "rendered",
+          "sha256": "88cf785bf44268091dae54f3209b8c8258b953fb5594e8a4c972b50431f49b0e",
+          "bytes": 5957,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": false,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": true,
+          "common_prefix_bytes_with_auto": 5957,
+          "common_prefix_bytes_with_previous_auto": 5304,
+          "adapted_renderer_input_sha256": "31194d869e49a9729ae76afc20430cf91f6967842571e86f5645d9d94f946667"
+        },
+        "none-no-catalog": {
+          "status": "rendered",
+          "sha256": "0e6c218901a6092683039ab6c58f035f6d6b5072635e2b240f76dc7191002b75",
+          "bytes": 5303,
+          "catalog_description_visible": false,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": false,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": false,
+          "common_prefix_bytes_with_auto": 143,
+          "common_prefix_bytes_with_previous_auto": 143,
+          "adapted_renderer_input_sha256": "ce806deb07403618132c425645f1ac7b781b24067c447c24971eb6d6dffff032"
+        },
+        "none-final-cue": {
+          "status": "rendered",
+          "sha256": "5e74d7daf62dd263f4d924c3a8154b2d86399b1c86c37260d9198741d53dd82f",
+          "bytes": 6109,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": true,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": false,
+          "common_prefix_bytes_with_auto": 5957,
+          "common_prefix_bytes_with_previous_auto": 5304,
+          "adapted_renderer_input_sha256": "ac87c05f1b63528c355ab027abe2f328dce2c3fcad5482b389313161ad627be1"
+        },
+        "previous-auto": {
+          "status": "rendered",
+          "sha256": "d1f22afba1df7a52a92266b379b0a83b52c820fe5b5a37f5719c3d81e71dff4c",
+          "bytes": 5304,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 5,
+          "final_cue_visible": false,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": false,
+          "common_prefix_bytes_with_auto": 5304,
+          "common_prefix_bytes_with_previous_auto": 5304,
+          "adapted_renderer_input_sha256": "a788619e9330a4ba554647d1228593097c0443bec21de47ec53fa9625402b641"
+        }
+      },
+      "archived_reasoning_message_samples": {
+        "blocks": 0,
+        "full_content_bytes_visible_in_auto": 0,
+        "full_content_bytes_visible_in_closing_cue": 0
+      },
+      "archived_native_slot_headroom_after_1024_output": 5469,
+      "source_archive_request_sha256": "8e8eb46a79fea89d5459fd45282b1d75633cceff77a9b2fc486803a5216dfca1",
+      "none_counterfactual_request_sha256": "5b453e28189c74524b74529a8fca31cde8014efe444190497b844091c9d34972",
+      "only_none_keeps_auto_bytes_among_changed_controls": true
+    },
+    "bolt_e4b_q4_on": {
+      "original_build": "b13016-fac2b1567",
+      "template_sha256": "eb6e372b1e1dbdb3782d3c264a292afb446df162d3afaed6a8d7052c570fb571",
+      "thinking_template_control": {
+        "enable_thinking": true,
+        "conversational_mode": false
+      },
+      "parallel_tool_calls": true,
+      "source_tool_returns": 6,
+      "source_e_gguf_available": true,
+      "recorded_original_prompt_tokens": 2276,
+      "recorded_original_cached_tokens": 2015,
+      "recorded_previous_prompt_tokens": 1998,
+      "original_and_previous_prompt_counts_calibrated": false,
+      "archived_max_output_tokens": 1024,
+      "archived_slot": 8192,
+      "case_arms": {
+        "auto": {
+          "status": "rendered",
+          "sha256": "d608cff6bced3a5fbe7cfa3ed34981fb53bc974ad186661c6f422d90644ed60a",
+          "bytes": 8032,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": false,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": true,
+          "common_prefix_bytes_with_auto": 8032,
+          "common_prefix_bytes_with_previous_auto": 7298,
+          "adapted_renderer_input_sha256": "636fcf4127df418965555a93f050bab47d5eba088541827bdd54b32934b6db11"
+        },
+        "none": {
+          "status": "rendered",
+          "sha256": "d608cff6bced3a5fbe7cfa3ed34981fb53bc974ad186661c6f422d90644ed60a",
+          "bytes": 8032,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": false,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": true,
+          "common_prefix_bytes_with_auto": 8032,
+          "common_prefix_bytes_with_previous_auto": 7298,
+          "adapted_renderer_input_sha256": "2c54c1c854d9c0023410d97c26fa0f45295c1888f3059670ab186da79377ef90"
+        },
+        "none-no-catalog": {
+          "status": "rendered",
+          "sha256": "c0daf41144acf12c2ba3858603dc42ebc9b90d8eb4369c67099f9a8963a01f0a",
+          "bytes": 7378,
+          "catalog_description_visible": false,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": false,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": false,
+          "common_prefix_bytes_with_auto": 153,
+          "common_prefix_bytes_with_previous_auto": 153,
+          "adapted_renderer_input_sha256": "2684fcff3aeed152d4f03b8b8c4746e0478271cdd1fd00ecf14d4905d88cbf57"
+        },
+        "none-final-cue": {
+          "status": "rendered",
+          "sha256": "959a10a786b650274a5118f77002f6f2eceb4e48ed353b63c8b742e665b69c70",
+          "bytes": 6119,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 6,
+          "final_cue_visible": true,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": false,
+          "common_prefix_bytes_with_auto": 2151,
+          "common_prefix_bytes_with_previous_auto": 2151,
+          "adapted_renderer_input_sha256": "d0abcc1725183ba0fb781fd885ac215a760050bab9780a18550926de221212ec"
+        },
+        "previous-auto": {
+          "status": "rendered",
+          "sha256": "ec29f7acd99979e0dda25407404ee64584478069d3aedaec15f2110eaa3a07f0",
+          "bytes": 7298,
+          "catalog_description_visible": true,
+          "exact_source_bodies_retained": 5,
+          "final_cue_visible": false,
+          "tokenization_status": "ram_window_closed",
+          "same_render_as_auto": false,
+          "common_prefix_bytes_with_auto": 7298,
+          "common_prefix_bytes_with_previous_auto": 7298,
+          "adapted_renderer_input_sha256": "f29207ff52704fbb9926d5a64de48075d124546cf819df5788c3306a3aaa7ad8"
+        }
+      },
+      "archived_reasoning_message_samples": {
+        "blocks": 6,
+        "full_content_bytes_visible_in_auto": 1861,
+        "full_content_bytes_visible_in_closing_cue": 0
+      },
+      "archived_native_slot_headroom_after_1024_output": 4892,
+      "source_archive_request_sha256": "98d1468219a19e9a8913f3c896be9735bc6ebcf26214d33b828496be1e99cd5d",
+      "none_counterfactual_request_sha256": "b2bc4117f3d379dea22ba39bcf0c081aae7469f3ac70ad8b2cfc83b726afc598",
+      "only_none_keeps_auto_bytes_among_changed_controls": true
+    }
+  },
+  "native_model_requests_sent": 0,
+  "renderer_invocations": 25,
+  "admission": {
+    "available_ram_bytes": 2308911104,
+    "available_commit_bytes": 16363511808,
+    "time": "2026-12-13T09:46:41.321707+05:30"
+  },
+  "post": {
+    "available_ram_bytes": 2335969280,
+    "available_commit_bytes": 16419876864,
+    "time": "2026-12-13T09:47:43.428762+05:30"
+  },
+  "date": "2026-12-13",
+  "scope": "Archive-matched tool-result verification and offline render through the pinned b13016 common library, using archived model templates. No native model generation was performed.",
+  "benchmark": "file-probe-v1",
+  "pinned_archive_path": "reports/2026-12-13-six-file-answer-timeline-and-final-only-controls.json",
+  "tokenization_status": "Deferred on current available RAM. Qwen3.5-9B also needs physical E-drive restoration before a new vocabulary or inference test. Original native usage is from the archived requests. Byte prefix lengths are not token counts.",
+  "runtime_alignment": "Qwen4 and Bolt original family build matched the offline library version. Bonsai and Qwen3.5-9B use their captured earlier templates with a different library build. Native prompt byte equivalence to the archived deployments has not been independently calibrated.",
+  "controls": {
+    "auto": "First archive request with exact returns from all six verified fixture paths.",
+    "none": "Change only tool_choice from the implicit auto default to none.",
+    "none-no-catalog": "Same as none, with an empty tools list. Preserve prior successful call/return history.",
+    "none-final-cue": "Same as none, with one closing user message that requests the final JSON from the six existing results.",
+    "previous-auto": "Immediately previous native request, rendered for byte-prefix comparison only."
+  },
+  "queue_order": [
+    "When the active native queue yields and the exact profile admits, start with Qwen4 archived auto versus none. Keep prompts, prior replies, thinking cap, seed and output allowance pinned, and measure the enforced tool events and displayed content.",
+    "If none produces tool-like text or no final, compare the closing cue and empty catalog independently. Measure cold and warmed prefixes. Prepare the warm slot with the same preceding request for every arm.",
+    "Use Bolt thinking off as a fast route control and thinking on as the reasoning-cap control. Match the original exact prompt in /apply-template or via native input-token counts before attributing differences.",
+    "Recalibrate the Bonsai and Qwen3.5-9B exact native runtimes before inference. Verify the full hash and restore Qwen3.5-9B physically to E before loading it.",
+    "Score facts, grounded citations, rule changes, visible final delivery and time. Rerun the winning variant in the dedicated editor before claiming a saved-edit benefit."
+  ],
+  "queued_next_native_checkpoint": {
+    "scope": "Compact Qwen3.5 frozen coding",
+    "plan_sha256": "d1dea6b94687d379d6a48f32271a637d9b41ffaebe2fcb25b85beb4c96d19181",
+    "observed_at": "2026-12-13T09:51:02.542244+05:30",
+    "available_ram_bytes": 2928144384,
+    "available_commit_bytes": 16777273344,
+    "minimum_available_ram_bytes": 6442450944,
+    "status": "observer sampling; no native launch observed"
+  }
+}

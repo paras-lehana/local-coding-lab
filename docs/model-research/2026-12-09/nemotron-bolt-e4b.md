@@ -1,5 +1,11 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**13 December ? compare thinking on and off at the six-file handoff.**
+Final-only kept the same rendered prompt in each mode. An explicit closing
+cue removed **1,861 bytes** of earlier reasoning bodies with thinking on
+and still carried all six verified tool returns. Native delivery and grades
+for this cue remain open. [Exact template evidence](../../../reports/2026-12-13-archived-six-source-tool-choice-render.md)
+
 **12 December · physical projector and native media disposition.** Transferred and full-hash verified the pinned Bolt E4B BF16 media projector. E: retained **12.80 GiB** after the transfer. Fresh admission peaked at **4.456 GiB** against **7.25 GiB**. There were **zero native media requests**. [Verified result](../../../reports/2026-12-12-bolt-e4b-projector-transfer-and-media-outcome.json)
 
 

@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? compare framing after the sixth exact file arrives.**
+Pinned each archived handoff and compared the unchanged request, final-only,
+final-only with an empty catalog, and final-only with a closing cue. Checked
+the same source returns and the byte prefix shared with the preceding turn.
+[Control definitions and request hashes](../reports/2026-12-13-archived-six-source-tool-choice-render.json)
+
 **13 December · carry the file-answer timing into the configuration ledger.**
 Bound the five archived traces to their original deployed configurations and
 published the complete paged table. Model scores and live-run order stand.

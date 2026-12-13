@@ -1,5 +1,12 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**13 December ? check the first request with all six exact files.**
+The captured Bonsai template retained all six returns in the final-only
+render. Removing the catalog saved **1,137 bytes** and reduced the prefix
+shared with the preceding request from **2,976 to 228 bytes**. Calibrate
+the exact Prism runtime before treating that as a measured prefill cost.
+[Offline controls and runtime alignment](../../../reports/2026-12-13-archived-six-source-tool-choice-render.md)
+
 **13 December · archived file-route check.** The first response requested
 all six listed paths before any source body arrived. All six exact returns
 later reached finished requests, and the original final grade stands.
