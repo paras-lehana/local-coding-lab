@@ -1,5 +1,11 @@
 # 2 December 2026 expanded model campaign
 
+**14 December ? execute the large-coordinate interval holdout.**
+Twenty matched cases independently check exact intervals and mutated
+inputs. Twenty-one archived configurations now carry those verdicts.
+Native model sampling under three seeds remains a separate checklist
+item. [Methods and results](../../../reports/2026-12-14-interval-coordinate-scale-wasi.md)
+
 **14 December ? compare repeatable cross-file correctness.** A
 held-out invoice diagnostic now separates the right output from use
 of the required shared helper. All 58 model checklists still have

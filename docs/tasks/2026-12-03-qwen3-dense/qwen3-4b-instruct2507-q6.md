@@ -1,5 +1,12 @@
 # Qwen3-4B-Instruct-2507 Q6: strong supplied-context recall, unreliable coding
 
+**14 December ? interval holdout.** The exact archived answer passed
+all 20 supplemental checks. It handled five interval shapes under
+small, large positive, large negative and trillion-unit scaling
+conditions and preserved the inputs. The original fenced answer
+keeps its own score and format result. Inference with three distinct
+seeds remains open. [Model-by-model evidence](../../../reports/2026-12-14-interval-coordinate-scale-wasi.md)
+
 **14 December · supplemental dependency resolution.** The Q6 answer
 passed three of four cases. It counted duplicate prerequisites more
 than once, then decremented each unique outgoing edge only once.

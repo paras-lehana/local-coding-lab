@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December ? verify large interval endpoints on 21 archived deployments.**
+Eighteen fixed implementations made 360 bounded calls. Qwen4 Q4 and
+Qwen3 4B Instruct Q6 each passed all 20 checks. Candidate verdicts
+matched across coordinate transforms, while the authored float and
+mutation controls failed where expected.
+[Exact experiment and model results](../reports/2026-12-14-interval-coordinate-scale-wasi.md)
+
 **14 December ? test exact invoice totals and helper use across models.**
 The guarded replay evaluated 14 distinct module pairs on five new
 cases. Coder 14B Q4 was the only implementation to pass all five

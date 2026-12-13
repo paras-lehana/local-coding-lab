@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**14 December ? add interval coordinate-scale checks.**
+Seven metrics record per-arm passes, exact outputs, unchanged inputs
+and verdict invariance. The ledger has **2,205 sealed attempts across
+1,891 configurations** and retains all 2,184 earlier seals.
+[Current tables](../reports/2026-12-14-experiment-tables-interval-coordinate-scale-v1/index.md)
+? [Page manifest](../reports/2026-12-14-experiment-tables-interval-coordinate-scale-v1/manifest.json)
+? [Adoption receipt](../reports/2026-12-14-interval-coordinate-scale-matrix-adoption.json)
+
 **14 December ? extend the invoice archive with shared-helper checks.**
 The ledger has **2,184 sealed attempts across 1,891 configurations**.
 Seventeen added diagnoses record source loading, five exact-cent

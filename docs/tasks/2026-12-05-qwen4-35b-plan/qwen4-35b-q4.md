@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December ? interval holdout.** The exact archived answer passed
+all 20 supplemental checks. It handled five interval shapes under
+small, large positive, large negative and trillion-unit scaling
+conditions and preserved the inputs. The original fenced answer
+keeps its own score and format result. Inference with three distinct
+seeds remains open. [Model-by-model evidence](../../../reports/2026-12-14-interval-coordinate-scale-wasi.md)
+
 **14 December ? invoice rounding diagnostic.** Q4 experts4 high/512
 passed **5/5** exact helper calls and **1/5** totals under the earlier
 type-name allowance. The helper truncated fractional cents after

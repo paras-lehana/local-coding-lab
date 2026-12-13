@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**14 December ? close the archived interval coordinate-scale gap.**
+Ran the earlier selected interval sources on five paired geometries.
+Used independent checks for the result and input preservation, then
+adopted 21 scoped model configurations without changing their scores.
+[Results and receipts](../reports/2026-12-14-interval-coordinate-scale-wasi.md)
+
 **14 December ? compare calculations against the explicit helper rule.**
 Reused the exact archived invoice sources and instrumented the normal
 money helper import. Measured exact cents and helper delegation
