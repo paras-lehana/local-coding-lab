@@ -35,6 +35,14 @@ definitions. The CPU profile uses 16,384 context tokens, CPU q8_0 K/V,
 2,048 output tokens and thinking off. [Native qualification and capture](2026-12-13-qwen35-0p8b-q4-live-qualification.md) ? [Remaining coding delivery](2026-12-13-qwen35-0p8b-q4-coding-tail.json)
 
 The failures include delivery, formatting, signature and algorithm
-errors. Higher output limits can test whether the two clipped replies
-finish. A completed answer on this compact configuration still needs
-fixture verification before use in a coding workflow.
+errors. The TypeScript reply spent **1,854 of 2,048 visible stream
+fragments** in an unfinished conditional comparing strings of zeros.
+The worker-pool reply spent **1,259 of 2,048** in a repeated-example
+suffix and never declared `mapLimit`. Both streams ended at the cap.
+The queued 4,096-token replay changes only the output limit. A separate
+prepared comparison holds the original cap and tests repetition penalties
+of 1.00 and 1.12 with 64- and 256-token lookbacks. It needs native replies
+and the unchanged fixture checks before any quality conclusion. The
+1.00 arms leave the repetition multiplier disabled and serve as a
+control for whether the lookback alone changes the output.
+[Exact stream reconstruction and control packets](2026-12-13-qwen35-q4-capped-output-repetition.json)

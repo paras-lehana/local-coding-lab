@@ -1,0 +1,126 @@
+{
+  "captured_at": "2026-12-13T19:35:03+05:30",
+  "scope": "Reconstruct two capped streams and prepare matched repetition controls on their original prompts.",
+  "source_report_sha256": "31105e02d092b28f209e38b6ff6ca19d15921f36c954b311fb767a3ab3ef078f",
+  "queued_output_only_plan_sha256": "14cfde641790546b9883fdb7c4d6e5449485aa389386b87731c6d6b3d02be98a",
+  "runtime_control_checks": {
+    "runtime_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+    "schema_sha256": "a142e3ee190802f8afccf020185d8126a2c1c349fed4edd208e2618a9eb00c99",
+    "sampling_defaults_sha256": "8aa4024ab599c29ee4b0828f0ae58088dc489bb64bdb13ad0135c8689054dee5",
+    "explicit_repeat_controls_at_launch": false,
+    "source_defaults": {
+      "repeat_penalty": 1.0,
+      "repeat_last_n": 64
+    },
+    "penalties_before_temperature": true,
+    "native_effect": null
+  },
+  "cases": {
+    "ts_validation": {
+      "visible_characters": 3140,
+      "newlines": 10,
+      "visible_content_fragments": 2048,
+      "closed_fence": false,
+      "isolated_behavior_grade": null,
+      "finish_reason": "length",
+      "repetition_shape": "Increasing lengths of all-zero string literals in one unfinished conditional.",
+      "complete_all_zero_comparisons": 53,
+      "first_complete_zero_literal_length": 3,
+      "last_complete_zero_literal_length": 56,
+      "missing_zero_lengths": [
+        37
+      ],
+      "trailing_unclosed_zero_literal_length": 30,
+      "suffix": {
+        "first_overlapping_content_fragment": 195,
+        "first_overlapping_content_seconds": 8.452999999979511,
+        "content_fragments_in_suffix": 1854,
+        "visible_characters_in_suffix": 2445
+      },
+      "static_observation": "The emitted condition would reject any normal object via instanceof Object.",
+      "archive_pins": {
+        "request_sha256": "4032ef4255715f150d8a5d823d7744c7de666d1f3fd6aec9d473fb4fafc7eabf",
+        "response_sha256": "9710f5b14041be830afc019c13a9480cbe192cdcc1ea30dbc3f8d345fa22861b",
+        "stream_sha256": "4bb1ff213bbab0168c2c9402aff5dd82302152bb4ac05c8dbb106e644e389281",
+        "prompt_render_sha256": "fad0b2cec8ea40300f5d746854c918a0f785b7ef931f7100a09dbac4c53ba042"
+      }
+    },
+    "js_pool": {
+      "visible_characters": 4966,
+      "newlines": 186,
+      "visible_content_fragments": 2048,
+      "closed_fence": false,
+      "isolated_behavior_grade": null,
+      "finish_reason": "length",
+      "repetition_shape": "Repeated JSDoc examples inside an unclosed comment.",
+      "example_headers_seen": 20,
+      "identical_complete_example_blocks": 12,
+      "duplicated_complete_example_characters": 2530,
+      "suffix": {
+        "first_overlapping_content_fragment": 790,
+        "first_overlapping_content_seconds": 27.125,
+        "content_fragments_in_suffix": 1259,
+        "visible_characters_in_suffix": 2799
+      },
+      "static_observation": "The visible stream never reached a function declaration.",
+      "archive_pins": {
+        "request_sha256": "6c7ddda9e6cd2ffb8005a5b0aaa87b535f05a2fb9a2db327d591fb3937d61ef7",
+        "response_sha256": "eeb8d2a7708ab2d0e7c9682598a586cedc6200ccaab59788478f74510f022501",
+        "stream_sha256": "fdbad6757eb23276af8d376a8d75c1759aeaaf48dd0c9d1c17aabd3966527baa",
+        "prompt_render_sha256": "43a0eb0a72d2576507829c2ad5e585b3b4821cc233fe1a3565464373b3eb8c00"
+      }
+    }
+  },
+  "prepared_follow_up_packets": {
+    "ts_validation-penalty1.00-window64.json": {
+      "sha256": "7b06176e28d039665e004b406ff283067c1ecc19b77a8c8e6529fd9459f00696",
+      "output_cap": 2048,
+      "repeat_penalty": 1.0,
+      "repeat_last_n": 64
+    },
+    "ts_validation-penalty1.12-window64.json": {
+      "sha256": "122bdc2a3b8e7b1e478f2a47df494bf606fdcfb64de840c6971b5a3d1f27489b",
+      "output_cap": 2048,
+      "repeat_penalty": 1.12,
+      "repeat_last_n": 64
+    },
+    "ts_validation-penalty1.00-window256.json": {
+      "sha256": "7665c18fd0562fe8f32da0e31c04a7c54cc01dacc6c6ee62702d87b1209741a5",
+      "output_cap": 2048,
+      "repeat_penalty": 1.0,
+      "repeat_last_n": 256
+    },
+    "ts_validation-penalty1.12-window256.json": {
+      "sha256": "8e1398d8200c6f23e2f548558a370e66557d3d97f899104a633d4729856e8c21",
+      "output_cap": 2048,
+      "repeat_penalty": 1.12,
+      "repeat_last_n": 256
+    },
+    "js_pool-penalty1.00-window64.json": {
+      "sha256": "cdfc5fa5233a74b9453f931793d09eb9302e236809495b184969d88dbbc238a5",
+      "output_cap": 2048,
+      "repeat_penalty": 1.0,
+      "repeat_last_n": 64
+    },
+    "js_pool-penalty1.12-window64.json": {
+      "sha256": "fc9d3eef061636ef60d247e1c84d0507659509c6742eb53178c443f172009176",
+      "output_cap": 2048,
+      "repeat_penalty": 1.12,
+      "repeat_last_n": 64
+    },
+    "js_pool-penalty1.00-window256.json": {
+      "sha256": "a14b9329b119f703d37126eb661b770c7fef507c7b91151377c65fdf8dbabae3",
+      "output_cap": 2048,
+      "repeat_penalty": 1.0,
+      "repeat_last_n": 256
+    },
+    "js_pool-penalty1.12-window256.json": {
+      "sha256": "f9b3584e46a60db8f7489af6004087d0c9ee630d2c33181a7ee1a235f17cecb0",
+      "output_cap": 2048,
+      "repeat_penalty": 1.12,
+      "repeat_last_n": 256
+    }
+  },
+  "decision_rule": "Measure normal stop with complete raw source first, then check unchanged code in the isolated grader. Report repetition separately. Retain the cap-only replay before attributing any difference to a penalty.",
+  "new_native_requests": 0
+}

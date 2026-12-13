@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · explain the two capped compact Q4 coding replies.**
+Reconstructed the exact streams. TypeScript emitted 53 complete
+comparisons against zero strings. The worker-pool reply emitted twelve
+byte-identical complete example blocks and no function declaration.
+The 4,096-token queue changes only the cap. Eight prepared controls
+hold it at 2,048 and vary repetition penalty and lookback. No native
+request or fixture grade was added by this retrospective check.
+[Stream reconstruction and control pins](../reports/2026-12-13-qwen35-q4-capped-output-repetition.json)
+
 **13 December · protect the LFM3 and context handoff from a late Qwen replay.**
 The two live observer start times leave an estimated **447 seconds** between
 the end of Qwen's admission window and the LFM3 wait timeout. Qwen's two
