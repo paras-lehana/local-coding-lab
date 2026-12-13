@@ -66,6 +66,15 @@ matched 1,200-second Qwen4 and Bonsai inputs use the separately guarded native
 scope. Actual VS Code behavior has its own test.
 [Loopback proof and frozen inputs](../reports/2026-12-13-root-only-file-probe-worker-controls.json)
 
+For a model that retrieves the necessary files and exhausts its answer
+budget, hold the initial tool requests fixed and vary the budget after
+delivery. The [LFM3 budget control](../scripts/file_probe_final_budget.py)
+requires all expected tool responses to match the pinned fixture, including
+their links to the original read calls. Its two arms vary the reasoning
+ceiling and total output separately and check the actual context reserve.
+Count native reasoning-budget activations and keep incomplete answers
+ungraded. [Archive rehearsal and registered run](../reports/2026-12-13-lfm3-final-budget-activation-queue.json)
+
 The file-probe collector reports exact local reads, returns in requests that
 received a server event, and returns carried by a turn with a recorded finish
 reason. An observed return requires the same assistant call and exact tool

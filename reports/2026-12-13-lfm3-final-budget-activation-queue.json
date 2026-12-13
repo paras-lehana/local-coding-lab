@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-13",
+  "scope": "Effect of reasoning versus total completion budget after exact tool delivery",
+  "prior_native_grounding": "reports/2026-12-10-lfm3-q4-eager-deferred-real-grounding.json",
+  "prior_native_budget_parser": "reports/2026-12-10-lfm3-publisher-sampling-capped-reasoning.json",
+  "predecessor_report": "reports/2026-12-13-lfm3-matched-package-real-tools-queue.json",
+  "activation": {
+    "eligible_packages": [
+      "QAD-Q4_0",
+      "Q4_K_M",
+      "Q6_K"
+    ],
+    "eligibility": "Matched eager-3 original closed with six verified file bodies, finish length at 1024 completion tokens, and zero visible answer",
+    "workflow": "Request fixture files through eager-3 from a new owned slot. Apply the single change only after all six exact source responses are present and linked to unambiguous calls.",
+    "arms": {
+      "reasoning-256": {
+        "reasoning_budget_tokens": 256
+      },
+      "output-2048": {
+        "max_tokens": 2048
+      }
+    },
+    "reserved_slot_tokens": 8192,
+    "whole_workflow_deadline_seconds": 1200,
+    "matched_profile": "CPU f16 KV, 1.25 GiB process working-set ceiling, one slot, mmap, seed 73 and temperature 0",
+    "required_available_ram_gib": 5.25,
+    "minimum_running_available_ram_gib": 3,
+    "required_available_commit_gib": 12,
+    "disk_reserve_gib": 12.5
+  },
+  "offline_rehearsal": {
+    "transport": "Mocked; replayed the original assistant tool call sequence and pinned historical request hashes",
+    "unchanged_tool_turns_per_arm": 6,
+    "final_rendered_input_tokens": 2440,
+    "cases": {
+      "reasoning-256": {
+        "applied_fields": {
+          "reasoning_budget_tokens": 256
+        },
+        "baseline_sha256": "306b8dbd3075fcef891a374e2bcaef0514a771066d3f1f37002880bebe83dd69",
+        "adjusted_request_sha256": "a0eeef1049c6662f8221468e047566b1324a45b7c0aa9f0eba81a3d61753ad38"
+      },
+      "output-2048": {
+        "applied_fields": {
+          "max_tokens": 2048
+        },
+        "baseline_sha256": "306b8dbd3075fcef891a374e2bcaef0514a771066d3f1f37002880bebe83dd69",
+        "adjusted_request_sha256": "faf14ac5b25cc53d31b95200fb669dd05ffb00e98d305cc25a07615f1bcaf4b0"
+      }
+    },
+    "focused_tests_passed": 5,
+    "model_requests": 0
+  },
+  "current_registration": {
+    "status": "live observer awaiting the matched package controller's terminal receipt",
+    "plan_sha256": "9aec3f9a477545239d7985bb453e7b6b5f04a341ec62c5749ea6c5d4e503e6d9",
+    "observer_waiting_sha256": "b3de29595ffdf03add00597db06380070280900da7a1932bd23d9118588af8ec",
+    "controlled_operator_sha256": "7200e6fe3cdb6e6effcacd3ace1643f34bbf357af5db98c11aec27567586515b",
+    "portable_budget_helper_sha256": "1519f3195c4da7047895e0ecb718d97974e25c3fdb4fc24dc8c2a0cf3d238a24",
+    "verified_predecessor_waiting_sha256": "abbb59c42ba48c26573cf32bd36b55ab164f5b4abdc0280145803f1f12336778",
+    "available_ram_mib_at_check": 1499,
+    "disk_free_bytes_at_check": 13604990976,
+    "later_queue_inventory": {
+      "alive_observers": 12,
+      "summed_process_working_sets_mib": 456.9,
+      "working_sets_may_include_shared_pages": true,
+      "ollama_loaded_models": 0,
+      "terminated_processes": 0
+    },
+    "new_native_results": 0
+  }
+}

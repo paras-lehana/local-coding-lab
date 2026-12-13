@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · isolate LFM3's final-answer budget.** Replayed both budget
+arms offline against the archived eager route. The original six tool
+requests matched in each replay. The 2,440-token request with all six
+sources acquired exactly one setting change. Five tests cover the
+activation boundary, altered and ambiguous returns, and output reserve.
+Registered the conditional observer behind the matched three-package
+trial. Native requests remain pending.
+[Matched control and live receipt](../reports/2026-12-13-lfm3-final-budget-activation-queue.json)
+
 **13 December · article decisions and the next LFM3 file-tool trial.**
 Reviewed all eleven pieces and updated the priorities for changed rules,
 matched Windows engines, higher precision and finished answers. Bound the

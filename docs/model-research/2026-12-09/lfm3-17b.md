@@ -1,5 +1,14 @@
 # LiquidAI LFM3-1.7B
 
+**13 December · ready the answer-budget follow-up.** For a package that
+obtains all six sources but leaves the final empty at the original cap,
+compare a 256-token reasoning ceiling with a separate 2,048-token total
+output allowance. The frozen tool requests stay identical up to the six
+exact returns. Two offline replays proved the first change occurs on
+the 2,440-token final request. A second serial observer is live behind the
+matched package trial. Native grades are pending.
+[Rehearsal and admission receipt](../../../reports/2026-12-13-lfm3-final-budget-activation-queue.json)
+
 **13 December · compare all three packages on live file-tool delivery.**
 The next serial observer follows the compact Qwen context comparison.
 After the QAD awake-history check, it runs eager and deferred tool

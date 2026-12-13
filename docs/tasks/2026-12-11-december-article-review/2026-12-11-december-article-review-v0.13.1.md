@@ -25,6 +25,18 @@ reports**. **Zero expanded checklists are complete.**
 
 ### Additions to the experiment order
 
+**13 December 06:48 IST · test the final answer budget after six exact reads.**
+The next live observer follows the three-package LFM3 comparison. It repeats
+the eager three-tool workflow on each package whose matched run reports all
+six verified reads and exhausts 1,024 completion tokens without visible text.
+In one new arm the reasoning ceiling is 256 at the original 1,024-token
+total. In the other the total rises to 2,048 while the reasoning behavior
+stays at the original setting. Apply the change only after the native model
+requests the six actual files. Two offline rehearsals reproduced the first
+six requests and changed exactly one field on the 2,440-token final input.
+The same 1,200-second workflow deadline and 5.25 GiB RAM entry floor apply.
+[Verified controls and live registration](../../../reports/2026-12-13-lfm3-final-budget-activation-queue.json)
+
 **13 December 06:37 IST · continue with the compact file-tool comparison.**
 The observer now waits behind the Qwen3.5-0.8B occupied-context worker.
 It first runs the eight-case LFM3 QAD awake-history control, then the same

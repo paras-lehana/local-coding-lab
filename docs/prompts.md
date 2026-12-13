@@ -1,5 +1,14 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the model checklist while native work waits for
+headroom.** Verified the compact Qwen and matched LFM3 processes are live.
+Prepared the two conditional post-read controls for LFM3. Their archived
+tool requests and complete source history matched, while either the
+reasoning ceiling or total completion limit changed. Registered the next
+observer behind the current LFM3 worker. Roughly 1.46 GiB RAM was available
+at registration and the local service reported zero loaded models.
+[Proof, settings and open execution](../reports/2026-12-13-lfm3-final-budget-activation-queue.json)
+
 **13 December · review each new article, update the plan, rank the models
 and continue.** Reviewed the full article set against publisher material,
 the native ledger and current workbench reports. Qwen4 remains the
