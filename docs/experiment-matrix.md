@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**13 December · inspect the original JavaScript merge checks.** The
+companion table covers 37 completed deployments and 30 distinct
+implementations. It identifies nested array copying and recursive key
+filtering separately from immediate input immutability. All 37 original
+request, response and isolated outcome hashes are retained.
+[JavaScript merge table](../reports/2026-12-13-archived-javascript-deep-merge.md)
+
 **13 December · fill four older TypeScript rows.** The ten TypeScript
 columns now contain **22 measured configurations**. The remaining
 1,793 have `not-tried` in those fields. The main index covers **1,815

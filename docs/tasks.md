@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · compare 37 JavaScript merge runs from the archive.**
+Bound each original reply to the identical frozen prompt, selected code
+and eight isolated check outcomes. Qwen4 passed every behavior check.
+Phi Q4 missed the combined case on both CPU and GPU, and Qwen3.5 9B
+showed a small improvement at the 1,024-token reasoning cap.
+[Per-check and per-configuration results](../reports/2026-12-13-archived-javascript-deep-merge.md)
+
 **13 December · verify four older TypeScript grading receipts.**
 Verified the original frozen prompt, reply, selected code and complete
 isolated check record. DeepSeek 14B compiled but failed all 19 paired

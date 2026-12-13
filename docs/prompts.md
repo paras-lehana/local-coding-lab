@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · compare archived answers to the frozen deep-merge prompt.**
+Checked 37 terminal requests against the original message, then read their
+complete isolated outcomes. The review keeps source formatting and each
+clone and replacement requirement visible. It generated no new replies.
+[Pinned source and grade receipts](../reports/2026-12-13-archived-javascript-deep-merge.json)
+
 **13 December · compare the older answers on the same pagination contract.**
 The request text and compiled source were checked through the original
 receipt chains. The model-facing message hash matches the first 18

@@ -1,5 +1,13 @@
 # Current model comparison
 
+**13 December · separate deep cloning from immediate immutability.** In
+37 JavaScript merge runs, 34 left inputs unchanged during the call, while
+15 deeply copied left-only branches. Qwen4 Q4 passed 8/8 with fenced
+source. Both Phi-4-mini Q4 profiles passed 7/8 and missed the combined
+object, array and null case. Qwen3.5 9B Q4 with a requested 1,024-token
+cap passed 5/8, up from 4/8 with thinking off.
+[Complete comparison and exact settings](../reports/2026-12-13-archived-javascript-deep-merge.md)
+
 **13 December · recover four older TypeScript results.** Qwen3 14B
 IQ3_XXS passed **20/26**, mainly by rejecting invalid inputs. DeepSeek
 14B compiled and passed all valid inputs, yet failed all 19 invalid-input

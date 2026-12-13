@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · recover the complete JavaScript merge grade.** The CPU
+Q4 run with a requested 512-token reasoning cap passed all eight frozen
+checks after fence extraction. Its original response took 437.8 seconds.
+It was the only 8/8 in the 37-deployment archive.
+[Original request and check outcomes](../../../reports/2026-12-13-archived-javascript-deep-merge.md)
+
 **13 December · compare the uncapped high-effort TypeScript answer.**
 The 4K Q4 run passed strict compilation and all 25 runtime checks. It
 used a fence despite the source-only instruction. It led the archived
