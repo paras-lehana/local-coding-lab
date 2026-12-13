@@ -1,5 +1,12 @@
 # Current model comparison
 
+**13 December · inspect compact Qwen3.5 0.8B Q4's inventory implementation.**
+The unchanged response ignores caller stock, compares requests against
+their own subtotal, and accepts invalid float and Boolean quantities.
+This source review adds concrete failure evidence to the screened answer.
+The original frozen verdict remains unset, and the separate isolated
+diagnostic awaits RAM. [Exact source and admission receipt](../reports/2026-12-13-qwen35-0p8b-q4-inventory-source-review.json)
+
 **13 December ? check LFM3 Q4 file routing after discovery.**
 Both discovery routes and both eagerly exposed tool routes delivered all
 six exact sources in the required order. Each reply ran into the original

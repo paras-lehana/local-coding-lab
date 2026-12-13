@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the queued model tests and check available RAM.**
+The original inventory source screen rejected its type-name expression.
+Verified the unchanged model answer separately and identified the stock,
+quantity and unknown-SKU errors from source. The isolated retry closed
+below its entry floor and carries no behavior score. No owner apps were
+closed. The active native queue retains its existing admission.
+[Source review and memory evidence](../reports/2026-12-13-qwen35-0p8b-q4-inventory-source-review.json)
+
 **13 December · review eleven articles and report the current rankings.**
 The owner requested each article's conclusion, changes to the experiment
 plan, and current leaders by task. Rechecked the Qwen4, Bonsai, Inkling,

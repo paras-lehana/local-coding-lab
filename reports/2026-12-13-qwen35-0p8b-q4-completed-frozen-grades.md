@@ -16,7 +16,7 @@ because three prompts lack verdicts. [Exact hashes and grades](2026-12-13-qwen35
 | `dag` | 1/64 | Updates prerequisite degrees in the wrong direction and errors on valid graphs. |
 | `csv_stream` | 4/120 | Treats chunks as quote markers, missing ordinary records and split cases. |
 | `schedule` | 7/61 | Accumulates a local total but returns the unchanged zero. |
-| `inventory_fix` | ? | The original evaluator screens `type(qty).__name__`; no isolated behavior verdict. |
+| `inventory_fix` | ? | The original evaluator screens `type(qty).__name__`. Static review finds no reads or writes of the supplied stock and confirms validation accepts floats and Booleans. [Separate source review](2026-12-13-qwen35-0p8b-q4-inventory-source-review.json) |
 | `multi_file` | 0/1 | Malformed JSON prevents loading the two files. |
 | `sql_report` | 0/20 | Queries an absent `name` column. |
 | `sql_islands` | 0/20 | Selects distinct intervals and never merges overlaps. |

@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · review the screened Q4 inventory answer.**
+Verified the original archived request, response, fixture and empty Job.
+Static review confirms that the answer never uses the caller's stock and
+accepts positive floats and Booleans. The isolated observer closed after
+50 samples, peaking at 4.42 GiB against its 4.50 GiB entry floor. The
+working-set trim did not run because the two qualifying samples were
+missing. The separate 4,096-output native replay remains in the queue.
+[Exact source review and admission receipt](../reports/2026-12-13-qwen35-0p8b-q4-inventory-source-review.json)
+
 **13 December · review the new articles and set prefill targets for the next phase.**
 Rechecked ten attachments and the pasted Strata piece against the publisher
 materials and local results. Calculated cold prefill and prefix reuse targets

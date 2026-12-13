@@ -1,0 +1,58 @@
+{
+  "schema": "compact-q4-inventory-source-review-v1",
+  "captured_at": "2026-12-13T18:48:00+05:30",
+  "task": "inventory_fix",
+  "scope": "Static analysis of one frozen response and an observation of isolated-grader admission.",
+  "request_and_source_pins": {
+    "original_grades_sha256": "f2fcca40ec21cc21df120e5082d82cd33d21f71cb5b64f8e49d2d973a6353540",
+    "wire_request_sha256": "4b77844aee1a6a2e0d60a00d7b51e3f32953687a4df051593dca8ad0fd42a7f1",
+    "wire_response_sha256": "84060d1a1482281384d48119ee8a947486d2332053d9cb2fae588fd95424642a",
+    "source_sha256": "9688089beda692b74272aaa4f7c965fa6ed45c66c8b2faa50fcfe237b3db3082",
+    "original_evaluator_sha256": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+    "frozen_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "sandbox_runner_sha256": "a018e24f6143348c9e7e0d8f3abd0ef52b51d85643f59dd81a7feb7a2a5f0fe2",
+    "source_screen": "reviewed-type-name-expression",
+    "screened_node_count": 2
+  },
+  "original_screen_preserved": true,
+  "source_only_contract_ok": false,
+  "stock_variable_references_inside_function": 0,
+  "source_findings": [
+    {
+      "fixture": "atomic case 0",
+      "finding": "Two requests of three units are compared with a request subtotal of six. Actual available stock of five is never used."
+    },
+    {
+      "fixture": "atomic case 1",
+      "finding": "The function cannot see that the second SKU is short of one unit."
+    },
+    {
+      "fixture": "atomic case 2",
+      "finding": "The function checks the keys built from its own requests, so the unknown zero-quantity SKU is treated as present."
+    },
+    {
+      "fixture": "atomic case 3",
+      "finding": "The function returns success with caller stock unchanged. It only subtracts from a local subtotal dictionary."
+    },
+    {
+      "fixture": "validate all before mutation 1.2",
+      "finding": "The validation explicitly permits float quantities."
+    },
+    {
+      "fixture": "validate all before mutation True",
+      "finding": "The int type check accepts bool."
+    }
+  ],
+  "isolated_grade": null,
+  "admission": {
+    "available_ram_floor_bytes": 4831838208,
+    "observed_peak_available_bytes": 4749811712,
+    "observed_samples": 50,
+    "observer_result_sha256": "e863cf83af6574f99d71a9c35b2b7706bcdcf657d35b1f9f124100fc515a5843",
+    "trim_receipt_sha256": "6537fc729c5baf43f1ba8dd0a4abd3d40258b3f4e49b54826e5d4ddafc42d669",
+    "trim_peak_available_bytes": 4693221376,
+    "trim_applied": false,
+    "operating_system_apps_terminated": 0,
+    "new_inference_requests": 0
+  }
+}
