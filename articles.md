@@ -1,5 +1,15 @@
 # Article ledger: claims, evidence and experiments
 
+**13 December · verify the coding claims on exact local tasks.** The
+Qwen4 articles motivate testing coding beyond short puzzle scores.
+Qwen4 Q4 passed **10/10** atomic inventory checks. Its separate raw
+two-file JSON reply failed the frozen source screen. Coder 14B Q4
+led invoice behavior at **14/15**, while Qwen3 14B IQ3_XXS led
+the raw-format subset at **11/15**. Keep correctness, payload format
+and editor acceptance as separate comparisons when evaluating the
+articles' newer models and settings.
+[Task-level results and original configs](reports/2026-12-13-archived-python-inventory-and-invoice.md)
+
 **13 December · priorities after checking all eleven December pieces.** Keep the article-by-article reviews below. Use Qwen4's verified Continue save as the code-quality baseline, Qwen3.5-9B as the faster file-grounding reference, and GPT-OSS 20B medium as the strict SQLite control. The Bonsai and Inkling articles also motivate a held-out recovery test in which the first tool call fails and the model must use the actual result before making a saved edit. Keep training and adapter work behind that result and the matched runtime comparisons. [Current ranks, decision rules and next runs](docs/tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md#13-december-article-decisions-and-live-status)
 
 **13 December · align the reasoning article with the pinned overlay scorecard.** The article's LiveCodeBench figures belong to its cited sample. At the pinned merged-adapter revision, the publisher's 40-case thinking subset moves from **23/40 to 32/40** while its 164-case direct HumanEval+ subset moves from **156/164 to 154/164**. Keep hard reasoning and quick direct coding as separate comparisons. The file manifest and sidecar still match the earlier pin. Inkling's publisher also says its lowest effort retains some reasoning. Label that arm minimum in comparisons against Qwen4's explicit off mode. [Pinned Flash overlay scorecard](https://huggingface.co/sliderforthewin/Looped-Qwen3.8-Flash-Next/blob/c707de020992f96d20171addb696cf5a1b5938a2/README.md) · [Inkling model card](https://huggingface.co/thinkingmachines/Inkling-2-Mini)

@@ -1,5 +1,13 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · original Python answers by failure mode.** The archived
+Q4 experts4 inventory request passed all **10/10** checks, tied with
+Coder 14B Q4. The capped high/512 invoice reply met the raw JSON
+requirement and failed the frozen source screen. The existing scoped
+diagnostic passed **8/15** after allowing type-name access. Preserve
+the two outcomes and compare changed settings on the same frozen task.
+[Cross-model comparison](../../../reports/2026-12-13-archived-python-inventory-and-invoice.md)
+
 **13 December · put the original Python algorithm results in context.**
 The high-effort four-expert Q4 profile passed 64/64 dependency checks and
 61/61 weighted scheduling checks. It was the only deployment in the

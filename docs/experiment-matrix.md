@@ -1,5 +1,18 @@
 # Experiment coverage index
 
+**13 December · add atomic inventory and two-file invoice checks.**
+Eleven columns give full and grouped behavior scores, load acceptance
+and raw reply format. Sixteen inventory and ten invoice requests reached
+all frozen checks. Four invoice load failures have inapplicable behavior
+cells. Three original configurations were recovered. The main table has
+**1,827 configurations, 1,906 evidence snapshots and 459 columns**.
+The import preserved 1,876 old attempt seals and
+443,236 earlier explicit cells.
+[Current configuration tables](../reports/2026-12-13-experiment-tables-inventory-invoice-v1/index.md)
+· [Manifest](../reports/2026-12-13-experiment-tables-inventory-invoice-v1/manifest.json)
+· [Adoption evidence](../reports/2026-12-13-inventory-invoice-matrix-adoption.json)
+· [Per-profile comparison](../reports/2026-12-13-archived-python-inventory-and-invoice.md)
+
 **13 December · add dependency and scheduling checks to the main table.**
 Fifteen columns record grouped dependency checks, scheduling profit,
 input mutation and reply format. The table covers 17 dependency and 16

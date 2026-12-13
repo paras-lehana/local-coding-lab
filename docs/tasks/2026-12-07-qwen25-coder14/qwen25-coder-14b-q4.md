@@ -1,5 +1,11 @@
 # Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
 
+**13 December · Python contracts.** The original CPU Q4 replies pass
+**10/10** atomic inventory checks and lead the two-file invoice archive
+with **14/15**. The invoice reply wraps its JSON in a fence and accepts
+Boolean quantity. All seven rounding and all four invoice cases pass.
+[Archived task comparison](../../../reports/2026-12-13-archived-python-inventory-and-invoice.md)
+
 **13 December · inspect the archived Python optimization result.** The
 CPU answer matched all 60 small weighted-profit cases. It sorted the
 input in place and failed 42 immutability checks, leaving the original

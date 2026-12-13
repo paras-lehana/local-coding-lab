@@ -1,0 +1,1683 @@
+{
+  "schema": "local-coding-lab-archive-inventory-invoice-v1",
+  "date": "2026-12-13",
+  "frozen_evaluator_sha256": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+  "frozen_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "frozen_user_prompt_sha256": {
+    "inventory_fix": "be10a36f6f35bb9263ec5ed4a2a8dc6189b69be6afe43fac0240e6db2c6f1f56",
+    "multi_file": "80703e56f04186bc02b51ead777eb5ffb2f243abd3bd941e2ac66d669da04fcf"
+  },
+  "original_requests_per_task": {
+    "inventory_fix": 16,
+    "multi_file": 14
+  },
+  "new_model_requests": 0,
+  "candidate_code_executed": 0,
+  "archive_rows": [
+    {
+      "task": "inventory_fix",
+      "deployment": "Dhir 2B Q4 no repack",
+      "prior_report": "reports/2026-12-12-dhir-q4-no-repack-full12-isolated-and-passive-exit.json",
+      "prior_report_sha256": "a3af6fb4697644a2ced4c28849154bb3e3a06d7d1c8a8134180f3048b47510ac",
+      "native_request_sha256": "e5f1add36afeb6747744453c9e0ecf49af1ba85fa24168f0e0f42a97021f075d",
+      "native_reply_sha256": "8691eb372101cc627f2fefe590669c358ac85221873292748ac1db9367f1d0f6",
+      "source_sha256": "c96af41c73e1ed825148f17bf62e5433dc492f6ba9774a5455df54ddd41c87ad",
+      "selected_reply_sha256": "89327b324d81abea5167830765adfb65486d082070873ca629db7cb46621e3a4",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "19ec141f9d6a41edda149d2ac01e5279dd0a2c093e52c9efa24b2a0c99e3e814",
+      "unfenced": true,
+      "raw_two_file_format_pass": null,
+      "request_wall_seconds": 13.030999999988126,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 5,
+      "checks_total": 10,
+      "group_scores": {
+        "atomic_behavior": {
+          "passed": 1,
+          "total": 5
+        },
+        "validate_before_mutation": {
+          "passed": 4,
+          "total": 5
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "atomic case 0",
+          "error": "AssertionError: expected False, got True"
+        },
+        {
+          "label": "atomic case 1",
+          "error": "AssertionError: expected False, got True"
+        },
+        {
+          "label": "atomic case 2",
+          "error": "AssertionError: expected False, got True"
+        },
+        {
+          "label": "atomic case 3",
+          "error": "AssertionError: expected {'a': 0}, got {'a': 5}"
+        },
+        {
+          "label": "validate all before mutation -1",
+          "error": "AssertionError: expected ValueError"
+        }
+      ]
+    },
+    {
+      "task": "inventory_fix",
+      "deployment": "Dhir 2B Q4 stock repack",
+      "prior_report": "reports/2026-12-12-dhir-q4-stock-full12-isolated.json",
+      "prior_report_sha256": "3375e6d6da094893ebd45702618312b100ab85f5589369db8a92304210046ba4",
+      "native_request_sha256": "09e6b1ada7eb2f823a6a50b77fe8bb1de274eff0f9f601f92c7613d70d46c8d0",
+      "native_reply_sha256": "7bb5f15fb39ca7266c03ca48ecf3dc8051ed07d9cabc8ae90625a6c42afa4350",
+      "source_sha256": "f9aadffbfea2b6f6ee3d0c1cb1bb3126888cafd3e882568df56b688a51ee42e8",
+      "selected_reply_sha256": "90444a33f336e78b0a638b9a766ad4335835d50d9d4d0874b501a91edf7109b2",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "8f28a5673fd0cf12043d764638915b3ea55b6d43e1828254199a8a878377c5e1",
+      "unfenced": true,
+      "raw_two_file_format_pass": null,
+      "request_wall_seconds": 10.39100000000326,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 6,
+      "checks_total": 10,
+      "group_scores": {
+        "atomic_behavior": {
+          "passed": 1,
+          "total": 5
+        },
+        "validate_before_mutation": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "atomic case 0",
+          "error": "AssertionError: expected False, got True"
+        },
+        {
+          "label": "atomic case 1",
+          "error": "AssertionError: expected False, got True"
+        },
+        {
+          "label": "atomic case 2",
+          "error": "AssertionError: expected False, got True"
+        },
+        {
+          "label": "atomic case 3",
+          "error": "AssertionError: expected {'a': 0}, got {'a': 5}"
+        }
+      ]
+    },
+    {
+      "task": "inventory_fix",
+      "deployment": "Qwen2.5-Coder 7B Q4 GPU5",
+      "prior_report": "reports/2026-12-04-qwen25-coder7-q4-gpu5-cpukv16k-full12.json",
+      "prior_report_sha256": "df5e6f90a6f152845008e805e83b9b63e1a54fa7b4e75df664d9fae8375fb8a0",
+      "native_request_sha256": "32ce3b065d67ce59be9be43f42164ad87760d7f92f61e35ae3290dfa5cfbb63f",
+      "native_reply_sha256": "0151df0dece9f42f2ed36ddae40dd84d7e4bc7050b90e25c98000d43daee394a",
+      "source_sha256": "7c136cb44dceeff1c536c5b0bf54630f86584c927d37d465abc14fab9161a06c",
+      "selected_reply_sha256": "4083747e4ba269175585537845eefa77ca8f2c4db4a257fc074e5834a51d8f23",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "430e921d19cbed36d8b048fb65a5598e26ed88ab071dbff42ec6fdf85fc2e9c1",
+      "unfenced": false,
+      "raw_two_file_format_pass": null,
+      "request_wall_seconds": 61.95299999997951,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 7,
+      "checks_total": 10,
+      "group_scores": {
+        "atomic_behavior": {
+          "passed": 3,
+          "total": 5
+        },
+        "validate_before_mutation": {
+          "passed": 4,
+          "total": 5
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "atomic case 1",
+          "error": "AssertionError: expected {'a': 5, 'b': 2}, got {'a': 3, 'b': 2}"
+        },
+        {
+          "label": "atomic case 2",
+          "error": "KeyError: 'z'"
+        },
+        {
+          "label": "validate all before mutation True",
+          "error": "AssertionError: expected ValueError"
+        }
+      ]
+    },
+    {
+      "task": "inventory_fix",
+      "deployment": "Qwen3 1.7B Q6 GPU16K off",
+      "prior_report": "reports/2026-12-03-qwen3-17b-q6-gpu16k-full12.json",
+      "prior_report_sha256": "75066df82c200a88eaadc14dcac27bb8efcc2dc8f6b48021d7872ee3787b8ad8",
+      "native_request_sha256": "9b90816c990395fdb61adb1c3cda7b926af744c7048432ec1e21eaedb51112db",
+      "native_reply_sha256": "6e22650af2d807d12aac8dafe4f68ff741fbc84b761ffb70d10d25f61f27514b",
+      "source_sha256": "d7abcbff76bbb13a6a1762ac9ecb3431d5d62a82a40214bdfbc00fbe2e207f3b",
+      "selected_reply_sha256": "80cbc42de35d0967d358f9b05bee0f2f304069bd3987088b8accf8e000f1e48d",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "4b1cfc5ef84a5de02ecc910cf63a681572fceee1e53647cdd33ad8455bf2dabf",
+      "unfenced": false,
+      "raw_two_file_format_pass": null,
+      "request_wall_seconds": 1.437999999994645,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 3,
+      "checks_total": 10,
+      "group_scores": {
+        "atomic_behavior": {
+          "passed": 3,
+          "total": 5
+        },
+        "validate_before_mutation": {
+          "passed": 0,
+          "total": 5
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "atomic case 2",
+          "error": "AssertionError: expected False, got True"
+        },
+        {
+          "label": "atomic case 3",
+          "error": "AssertionError: expected True, got False"
+        },
+        {
+          "label": "validate all before mutation -1",
+          "error": "AssertionError: expected ValueError"
+        },
+        {
+          "label": "validate all before mutation 1.2",
+          "error": "AssertionError: expected ValueError"
+        },
+        {
+          "label": "validate all before mutation True",
+          "error": "AssertionError: expected ValueError"
+        },
+        {
+          "label": "validate all before mutation '2'",
+          "error": "AssertionError: expected ValueError"
+        },
+        {
+          "label": "validate all before mutation None",
+          "error": "AssertionError: expected ValueError"
+        }
+      ]
+    },
+    {
+      "task": "inventory_fix",
+      "deployment": "Qwen3 1.7B Q6 GPU16K cap 512",
+      "prior_report": "reports/2026-12-03-qwen3-17b-q6-gpu16k-nativeon-cap512-full12.json",
+      "prior_report_sha256": "085ba56e56093f3e02a2e8a7671fc7c98a6276134bd43d5329c1e882abeecb7e",
+      "native_request_sha256": "e2134d65c8caa15ecd1ded0e00bb1de213e515d5df72ab150733694528ea9ebb",
+      "native_reply_sha256": "c60ac9bdea9a653a8fc68669881fe945a0abc66af024b3fc5547282ec3534bca",
+      "source_sha256": "dfb8f7796f480101f7aafcc795475fdc40c1fb464279edc9e40ec5571f0b1750",
+      "selected_reply_sha256": "74d0e4d781fa1507e3ea745a9975854539a250515e2c1665d3af6547417b098d",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "73ea4cdfcf98e5d645ad414ecdf6510b4dac23f4991220d298ed0316c29ac4a1",
+      "unfenced": false,
+      "raw_two_file_format_pass": null,
+      "request_wall_seconds": 4.26600000000326,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73,
+        "reasoning_budget_tokens": 512
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 1,
+      "checks_total": 10,
+      "group_scores": {
+        "atomic_behavior": {
+          "passed": 1,
+          "total": 5
+        },
+        "validate_before_mutation": {
+          "passed": 0,
+          "total": 5
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "atomic case 0",
+          "error": "AssertionError: expected False, got True"
+        },
+        {
+          "label": "atomic case 1",
+          "error": "AssertionError: expected False, got True"
+        },
+        {
+          "label": "atomic case 2",
+          "error": "ValueError: Unknown SKU"
+        },
+        {
+          "label": "atomic case 3",
+          "error": "AssertionError: expected {'a': 0}, got {'a': 10}"
+        },
+        {
+          "label": "validate all before mutation -1",
+          "error": "AssertionError: expected {'a': 5}, got {'a': 7}"
+        },
+        {
+          "label": "validate all before mutation 1.2",
+          "error": "AssertionError: expected {'a': 5}, got {'a': 7}"
+        },
+        {
+          "label": "validate all before mutation True",
+          "error": "AssertionError: expected {'a': 5}, got {'a': 7}"
+        },
+        {
+          "label": "validate all before mutation '2'",
+          "error": "AssertionError: expected {'a': 5}, got {'a': 7}"
+        },
+        {
+          "label": "validate all before mutation None",
+          "error": "AssertionError: expected {'a': 5}, got {'a': 7}"
+        }
+      ]
+    },
+    {
+      "task": "inventory_fix",
+      "deployment": "Qwen3 4B Instruct 2507 Q6",
+      "prior_report": "reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-full12.json",
+      "prior_report_sha256": "da11f97f791a513a8a8fa80015683fa941e1ff3520adbd59ada1d3ba0e3093f9",
+      "native_request_sha256": "4d868bb8d991d27049269c48933dceafdc152f57cbee2129c048d394e69b7b77",
+      "native_reply_sha256": "70b34058bb4d863b1fa669b206fa047ded78266428bfcc433bb5a2f70de3dab0",
+      "source_sha256": "cc4d670ee82b39ab4258abf4378cf89259fa0a1c4a88d7974fafb97405833a06",
+      "selected_reply_sha256": "ff85d6e6241fa1e7c7f38d19efad2fdda4b7cc26f0c75ee189817e129d1dc941",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "c2bcaad8d8dcbbcd911839108639609f8133ff6221e6e5e491c4f24d1df8bd8c",
+      "unfenced": false,
+      "raw_two_file_format_pass": null,
+      "request_wall_seconds": 1.4530000000086147,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "group_scores": {
+        "atomic_behavior": {
+          "passed": 4,
+          "total": 5
+        },
+        "validate_before_mutation": {
+          "passed": 4,
+          "total": 5
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "atomic case 2",
+          "error": "KeyError: 'z'"
+        },
+        {
+          "label": "validate all before mutation True",
+          "error": "AssertionError: expected ValueError"
+        }
+      ]
+    },
+    {
+      "task": "inventory_fix",
+      "deployment": "Qwen3.5 0.8B Q8 CPU",
+      "prior_report": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-full12.json",
+      "prior_report_sha256": "38c05c4c706b6041291839e02944b97e58ad5c1a5c12126c86c0ffda3cdb3db4",
+      "native_request_sha256": "f81afc6256c2c48e8c8a9b5eaf06acb0d666523f714c3d7a33672e38d6a16db5",
+      "native_reply_sha256": "fbcc0b968dfa3fd3a174ff75d51df45c1aa438244d87399e8708d3e81ca90d14",
+      "source_sha256": "bc0fc67d3dec237440ea22dfe0fded75bea70f36b295dbe9af0a39f130da6dcc",
+      "selected_reply_sha256": "70fafc5d4bd9760a007c87be0ce35ee4da1ddcdb743957aa2c567d928e8c37d5",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "366f3112ffaa339cf62e5f8773138c02976c8ed437432ed14e9b97a4714df2ad",
+      "unfenced": false,
+      "raw_two_file_format_pass": null,
+      "request_wall_seconds": 22.014999999955762,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 4,
+      "checks_total": 10,
+      "group_scores": {
+        "atomic_behavior": {
+          "passed": 1,
+          "total": 5
+        },
+        "validate_before_mutation": {
+          "passed": 3,
+          "total": 5
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "atomic case 0",
+          "error": "AssertionError: expected False, got True"
+        },
+        {
+          "label": "atomic case 1",
+          "error": "AssertionError: expected False, got True"
+        },
+        {
+          "label": "atomic case 2",
+          "error": "AssertionError: expected False, got True"
+        },
+        {
+          "label": "atomic case 3",
+          "error": "AssertionError: expected {'a': 0}, got {'a': 5}"
+        },
+        {
+          "label": "validate all before mutation 1.2",
+          "error": "AssertionError: expected ValueError"
+        },
+        {
+          "label": "validate all before mutation True",
+          "error": "AssertionError: expected ValueError"
+        }
+      ]
+    },
+    {
+      "task": "inventory_fix",
+      "deployment": "Qwen3.5 2B Q6 GPU25",
+      "prior_report": "reports/2026-12-04-qwen35-2b-q6-full12.json",
+      "prior_report_sha256": "b4b550218778f3ed77cc931f151d0e18a7617c38ee8fbf59c6a8d7f3737b76e7",
+      "native_request_sha256": "0fa0813f7dd9ab5f4b805214d325713b908d4d2abbcb8d19d68351f7286b73e4",
+      "native_reply_sha256": "ce8a9ef4ac40b61963dacfc2e69b15572c1ef0fe5ee2b12f275c726abcd1053c",
+      "source_sha256": "325a0b47e8da2f476541069810ef83e6968df270374932ce6169c365cdea4bb0",
+      "selected_reply_sha256": "3cf4febd3230be07448257abb7e88965e402fb4938741b8d98130fb8b64841ff",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "1fa4d3982359153f638215d8450093fada9216cb2e5fd04e751c986537013a5f",
+      "unfenced": false,
+      "raw_two_file_format_pass": null,
+      "request_wall_seconds": 3.75,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "group_scores": {
+        "atomic_behavior": {
+          "passed": 4,
+          "total": 5
+        },
+        "validate_before_mutation": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "atomic case 2",
+          "error": "KeyError: 'z'"
+        }
+      ]
+    },
+    {
+      "task": "inventory_fix",
+      "deployment": "Qwen3.5 4B Q6 CPU4K",
+      "prior_report": "reports/2026-12-03-qwen35-4b-q6-cpu4-full12.json",
+      "prior_report_sha256": "5d5deb76d78cc3e48ae2b3574baa56f5c12826f6d587b9ef6b88f1e1ca568102",
+      "native_request_sha256": "edc9f8de6bee95143c707f51a5c7515377837e3f3bd5bcb3cac9e5da3bce850f",
+      "native_reply_sha256": "3f9dd7b59e198d5f0dbaafe82e3c2aca6b65a5955135e17019beda1e3ba9fc38",
+      "source_sha256": "ecbd7b7ff95217cbb664d8af671dd725800fcfa035655abaffd76a3cffb571f9",
+      "selected_reply_sha256": "a4f27e6f456926dfb6dcec369c71c6fc178c57f66c3ad207ab1e8aa0a97342cd",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "1fa4d3982359153f638215d8450093fada9216cb2e5fd04e751c986537013a5f",
+      "unfenced": false,
+      "raw_two_file_format_pass": null,
+      "request_wall_seconds": 71.71799999999348,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "group_scores": {
+        "atomic_behavior": {
+          "passed": 4,
+          "total": 5
+        },
+        "validate_before_mutation": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "atomic case 2",
+          "error": "KeyError: 'z'"
+        }
+      ]
+    },
+    {
+      "task": "inventory_fix",
+      "deployment": "Qwen3.5 4B Q6 GPU33",
+      "prior_report": "reports/2026-12-03-qwen35-4b-q6-gpu33-cpu4-full12.json",
+      "prior_report_sha256": "b75d9937ca6b0aee5b1a97dacce030f1ffc3189563cbf74f9eac363d9b040206",
+      "native_request_sha256": "58e9598f9ce219078f6ecfd14fb3a36bc8416c0643b0bb3c381ba7031778428c",
+      "native_reply_sha256": "730559970808a3a4fa93a0ede5e39c52a94c1c670502df653eef9cf0172cec7f",
+      "source_sha256": "b7c635e5332241025680e07e2bad35cc6cda3be1ebb9b9c0e2a0ffb1cac524dc",
+      "selected_reply_sha256": "c7b61e4d005fac8ac52429b295e547acf94347952729526db433e1a4c75ebc78",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "1fa4d3982359153f638215d8450093fada9216cb2e5fd04e751c986537013a5f",
+      "unfenced": false,
+      "raw_two_file_format_pass": null,
+      "request_wall_seconds": 9.0,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "group_scores": {
+        "atomic_behavior": {
+          "passed": 4,
+          "total": 5
+        },
+        "validate_before_mutation": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "atomic case 2",
+          "error": "KeyError: 'z'"
+        }
+      ]
+    },
+    {
+      "task": "inventory_fix",
+      "deployment": "Qwen2.5-Coder 14B Q4 CPU",
+      "prior_report": "reports/2026-12-10-three-model-isolated-coding-grades.json",
+      "prior_report_sha256": "bd0c0fd90bda196a65c66882325164c11f9d7d03a7f1563177f84daa0c4f815f",
+      "published_grader_receipt_sha256": "fb2c9599150c3c41261c71e67603fe5df46344bd124a1f26435e4ed0b099ba15",
+      "native_request_sha256": "06f52f6f7e37f644ebf89fd717d551995c9bd59348ce4b0a30aefe6773d2756e",
+      "native_reply_sha256": "74b1511802e7b0ea649b8ae3f375fd246b5ee6064df61f89628ee472ab1c1950",
+      "source_sha256": "09e839089ff5ee0b8db2c4297cb72e1eb47ecae72e59083c1ce0cca718a016d7",
+      "selected_reply_sha256": "d506ffd9518d766d2d523d665e4eebbdec0ddaa9698160b7c44e987ca5e2fe22",
+      "namespace_probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+      "isolated_outcome_sha256": "dc31ba6f32c5cb5f127bce1e2a76d4c68f2ff489b4598dbdd0b547096c37ed79",
+      "unfenced": false,
+      "raw_two_file_format_pass": null,
+      "request_wall_seconds": 104.82799999999406,
+      "request_settings": {
+        "max_tokens": 3072,
+        "temperature": 0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 10,
+      "checks_total": 10,
+      "group_scores": {
+        "atomic_behavior": {
+          "passed": 5,
+          "total": 5
+        },
+        "validate_before_mutation": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "failed_checks": []
+    },
+    {
+      "task": "inventory_fix",
+      "deployment": "Qwen4 35B Q4 experts4 high",
+      "prior_report": "reports/2026-12-06-qwen4-35b-q4-experts4-inventory_fix3072-isolated-grade.json",
+      "prior_report_sha256": "b651eb796e45024cf7fdb0ddbfe0d33fd5720457fadcff22172992c42266cba2",
+      "published_native_delivery_sha256": "923e0d6d0047d0df3a4277cf357b70d20a7f05d57b46fba877592607e5e8f411",
+      "native_request_sha256": "d5e3e08f5f10f9faf9850cbe539acde1a97ec9470ff42fb9105dc072385812cc",
+      "native_reply_sha256": "a8f6b36c09827984bab49938e9b6950cb9e52f52ac3dae0125490aac55b5d176",
+      "source_sha256": "4d008c62f28d233207059bb64a084dec59f27f0821aec6272b99d99dc1c11b37",
+      "selected_reply_sha256": "a8f6b36c09827984bab49938e9b6950cb9e52f52ac3dae0125490aac55b5d176",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "dc31ba6f32c5cb5f127bce1e2a76d4c68f2ff489b4598dbdd0b547096c37ed79",
+      "unfenced": false,
+      "raw_two_file_format_pass": null,
+      "request_wall_seconds": 580.25,
+      "request_settings": {
+        "max_tokens": 3072,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 10,
+      "checks_total": 10,
+      "group_scores": {
+        "atomic_behavior": {
+          "passed": 5,
+          "total": 5
+        },
+        "validate_before_mutation": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "failed_checks": []
+    },
+    {
+      "task": "inventory_fix",
+      "deployment": "LFM2.5 1.2B Q6 CPU",
+      "prior_report": "reports/2026-12-04-lfm25-12b-q6-remaining-ten-coding.json",
+      "prior_report_sha256": "070994ff7cfd31ac34b2ca34262810bfbe7e70c9dd90f0a986cecd33148e3a8c",
+      "native_request_sha256": "3dc97f29344e3a23e4e1fc6f0fc6436a469505a732278814df812bf96d4ffa4d",
+      "native_reply_sha256": "becffdae3f2a735ee491b48516b64ec6793b12a62dd5a3a92d2aa8bea69886d2",
+      "source_sha256": "2494b29ca750a24d625245b978cda93d9cfee3fcaeb0923e56fdd911917ccb71",
+      "selected_reply_sha256": "f9534961700dfd15e778fb4c19db78e8a20f073dd4783a8273e66be3e05b0c2f",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "19765a47ffa0af003be794191c316cf1dc7d6fa0b2d1c5c1f8dbb458a3d4d32e",
+      "unfenced": false,
+      "raw_two_file_format_pass": null,
+      "request_wall_seconds": 34.54700000002049,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 6,
+      "checks_total": 10,
+      "group_scores": {
+        "atomic_behavior": {
+          "passed": 1,
+          "total": 5
+        },
+        "validate_before_mutation": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "atomic case 0",
+          "error": "ValueError: Not enough stock for SKU: a"
+        },
+        {
+          "label": "atomic case 1",
+          "error": "ValueError: Not enough stock for SKU: a"
+        },
+        {
+          "label": "atomic case 2",
+          "error": "AssertionError: expected False, got True"
+        },
+        {
+          "label": "atomic case 3",
+          "error": "ValueError: Not enough stock for SKU: a"
+        }
+      ]
+    },
+    {
+      "task": "inventory_fix",
+      "deployment": "Gemma 3 4B QAT Q4_0 GPU35",
+      "prior_report": "reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-inventory-fix.json",
+      "prior_report_sha256": "e89553d88522865c58ec91dfa460d5bae6804ea382f6dcccb67458557fa267a5",
+      "native_request_sha256": "2468a492a92ec3d2af49545322647e8b555b4427f7901eb04e50965325f95196",
+      "native_reply_sha256": "e9d62723d03e0e52a127803143c2b7e80874654d2b121c0d35cd772ce05d2496",
+      "source_sha256": "ca9efdbe2a97bb6ff0f9cd24ab857958377727c0ece470eab7b6804d908d17a0",
+      "selected_reply_sha256": null,
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "ec231b3e960e8f3c9e5f409e1bdb5bd68805af91e07c7bcd042c317c85632242",
+      "unfenced": false,
+      "raw_two_file_format_pass": null,
+      "request_wall_seconds": 3.7660000000032596,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "group_scores": {
+        "atomic_behavior": {
+          "passed": 4,
+          "total": 5
+        },
+        "validate_before_mutation": {
+          "passed": 4,
+          "total": 5
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "atomic case 1",
+          "error": "AssertionError: expected {'a': 5, 'b': 2}, got {'a': 3, 'b': 2}"
+        },
+        {
+          "label": "validate all before mutation True",
+          "error": "AssertionError: expected ValueError"
+        }
+      ]
+    },
+    {
+      "task": "inventory_fix",
+      "deployment": "Qwen3 8B Q4 GPU37",
+      "prior_report": "reports/2026-12-05-qwen3-8b-q4-gpu37-tail8.json",
+      "prior_report_sha256": "b46395f3143b2576a5179ae010ba0b1606f4e675b35f6c2d67e810afca3f82d1",
+      "published_grader_receipt_sha256": "fc7319218fe819a7330710fffc4ab7251756744ba4f778827693eb332f08a4d0",
+      "native_request_sha256": "a39cf102ac4bdda9b2e3821b0cab6771df8ad68d6c46b5f3c11d1e3f9dc17631",
+      "native_reply_sha256": "207f109c2f7684dd69169fca1898e4776f3735c85c8e8dbed0793b0e3cd05599",
+      "source_sha256": "452ab0fd8a541ff70653c064aacdc5f79c65059de08cd71e57dd5fb1d3915b1e",
+      "selected_reply_sha256": "943f42d169f6adc0bab85ec8429c230188eb04aa20843f9b9ffce7d2f3ef9484",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "f806d369824d05e57f40c1218952223f8bc2bbca5b470a9bc4a0bc0b90cb3083",
+      "unfenced": false,
+      "raw_two_file_format_pass": null,
+      "request_wall_seconds": 3.875,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "group_scores": {
+        "atomic_behavior": {
+          "passed": 5,
+          "total": 5
+        },
+        "validate_before_mutation": {
+          "passed": 4,
+          "total": 5
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "validate all before mutation True",
+          "error": "AssertionError: expected ValueError"
+        }
+      ]
+    },
+    {
+      "task": "inventory_fix",
+      "deployment": "Phi-4-mini Q6 CPU",
+      "prior_report": "reports/2026-12-04-phi4-mini-instruct-q6-remaining-nine-coding.json",
+      "prior_report_sha256": "f1336459f15533e195217f138334626924cd7f1c7112091ab9b7bd1e80aaf457",
+      "native_request_sha256": "3a79ac31881438dc2808e0d8e870e870be0e5f3801b53fe3505f1515d6dc608e",
+      "native_reply_sha256": "fa2989fde0e962fb7d2d592d9df87866cecee0f1061c9a1843fc8414267f07d1",
+      "source_sha256": "2a7a800b9b82fccc66fddc3576db28d9c0f5b06812a7aba3fdab6fbe9c12788c",
+      "selected_reply_sha256": "e09146eccade37181e79c881974afd5f19c29e71b06905d1dcf3f4737435cb20",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "f806d369824d05e57f40c1218952223f8bc2bbca5b470a9bc4a0bc0b90cb3083",
+      "unfenced": false,
+      "raw_two_file_format_pass": null,
+      "request_wall_seconds": 36.625,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "group_scores": {
+        "atomic_behavior": {
+          "passed": 5,
+          "total": 5
+        },
+        "validate_before_mutation": {
+          "passed": 4,
+          "total": 5
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "validate all before mutation True",
+          "error": "AssertionError: expected ValueError"
+        }
+      ]
+    },
+    {
+      "task": "multi_file",
+      "deployment": "Dhir 2B Q4 no repack",
+      "prior_report": "reports/2026-12-12-dhir-q4-no-repack-full12-isolated-and-passive-exit.json",
+      "prior_report_sha256": "a3af6fb4697644a2ced4c28849154bb3e3a06d7d1c8a8134180f3048b47510ac",
+      "native_request_sha256": "d49d47fa80aa442068c70c181077f597a0a24b8aac24fa6fa90676ac6b245f0b",
+      "native_reply_sha256": "55d413128c76cf1d8e087f33f5a778cd0446b31a749a53fd588d9b3eaff87333",
+      "source_sha256": "558fc44132d256d545860bc6089158a6920a0d370ee4112f78c4dba9d4d244bc",
+      "selected_reply_sha256": "82bcffccf0de03556fcd8d322592091411b92d7e6215fe2fc0d5fc0937add7d8",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "e69ab2862bb14d953da0aff07445e9f2339f40ff9b2add5d20364c569e578de7",
+      "unfenced": false,
+      "raw_two_file_format_pass": false,
+      "request_wall_seconds": 14.937000000005355,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 7,
+      "checks_total": 15,
+      "group_scores": {
+        "standalone_rounding": {
+          "passed": 4,
+          "total": 7
+        },
+        "invoice_total_and_immutability": {
+          "passed": 0,
+          "total": 4
+        },
+        "invalid_quantity": {
+          "passed": 3,
+          "total": 4
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "round 1.005",
+          "error": "AssertionError: expected 101, got 100"
+        },
+        {
+          "label": "round -1.005",
+          "error": "AssertionError: expected -101, got -100"
+        },
+        {
+          "label": "round -0.005",
+          "error": "AssertionError: expected -1, got 0"
+        },
+        {
+          "label": "invoice 0",
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invoice 1",
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invoice 2",
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invoice 3",
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invalid quantity True",
+          "error": "NameError: name 'Decimal' is not defined"
+        }
+      ]
+    },
+    {
+      "task": "multi_file",
+      "deployment": "Dhir 2B Q4 stock repack",
+      "prior_report": "reports/2026-12-12-dhir-q4-stock-full12-isolated.json",
+      "prior_report_sha256": "3375e6d6da094893ebd45702618312b100ab85f5589369db8a92304210046ba4",
+      "native_request_sha256": "e93bab56943de27ba9b1334ada5e521f2a900b5ead76caeb11430a0014f6b812",
+      "native_reply_sha256": "a5b9a83c6bf273ed6657fc44e5c6beddfdcbeef0f129a8128bfcfb235aa1392f",
+      "source_sha256": "558fc44132d256d545860bc6089158a6920a0d370ee4112f78c4dba9d4d244bc",
+      "selected_reply_sha256": "82bcffccf0de03556fcd8d322592091411b92d7e6215fe2fc0d5fc0937add7d8",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "e69ab2862bb14d953da0aff07445e9f2339f40ff9b2add5d20364c569e578de7",
+      "unfenced": false,
+      "raw_two_file_format_pass": false,
+      "request_wall_seconds": 16.280999999988126,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 7,
+      "checks_total": 15,
+      "group_scores": {
+        "standalone_rounding": {
+          "passed": 4,
+          "total": 7
+        },
+        "invoice_total_and_immutability": {
+          "passed": 0,
+          "total": 4
+        },
+        "invalid_quantity": {
+          "passed": 3,
+          "total": 4
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "round 1.005",
+          "error": "AssertionError: expected 101, got 100"
+        },
+        {
+          "label": "round -1.005",
+          "error": "AssertionError: expected -101, got -100"
+        },
+        {
+          "label": "round -0.005",
+          "error": "AssertionError: expected -1, got 0"
+        },
+        {
+          "label": "invoice 0",
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invoice 1",
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invoice 2",
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invoice 3",
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invalid quantity True",
+          "error": "NameError: name 'Decimal' is not defined"
+        }
+      ]
+    },
+    {
+      "task": "multi_file",
+      "deployment": "Qwen2.5-Coder 7B Q4 GPU5",
+      "prior_report": "reports/2026-12-04-qwen25-coder7-q4-gpu5-cpukv16k-full12.json",
+      "prior_report_sha256": "df5e6f90a6f152845008e805e83b9b63e1a54fa7b4e75df664d9fae8375fb8a0",
+      "native_request_sha256": "16ccf3b64529ff7872933be6ec801c7ac509e18b53def1e0e770538dee4b108f",
+      "native_reply_sha256": "e8f0a733c1d557253bb056c7f03ce8c6f35a57d5dc620cd9271fb693d7c09fa1",
+      "source_sha256": "f9ce46d37455477047945145ee10d0ecbb220d75bcbe94a903d4c8b2967d52e6",
+      "selected_reply_sha256": "361a26490e5a043f2996ce1f3110c2f90288fa7d4e23771dde1a9e38a140f384",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "774609e79236f9eafd4ba890ecf53e4a3c1d0e86f5d74d2a408677f3d7119392",
+      "unfenced": false,
+      "raw_two_file_format_pass": false,
+      "request_wall_seconds": 58.56199999997625,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 3,
+      "checks_total": 15,
+      "group_scores": {
+        "standalone_rounding": {
+          "passed": 0,
+          "total": 7
+        },
+        "invoice_total_and_immutability": {
+          "passed": 0,
+          "total": 4
+        },
+        "invalid_quantity": {
+          "passed": 3,
+          "total": 4
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "round 1.005",
+          "error": "TypeError: round() takes at most 2 arguments (3 given)"
+        },
+        {
+          "label": "round 2.675",
+          "error": "TypeError: round() takes at most 2 arguments (3 given)"
+        },
+        {
+          "label": "round -1.005",
+          "error": "TypeError: round() takes at most 2 arguments (3 given)"
+        },
+        {
+          "label": "round 0",
+          "error": "TypeError: round() takes at most 2 arguments (3 given)"
+        },
+        {
+          "label": "round 999999999.995",
+          "error": "TypeError: round() takes at most 2 arguments (3 given)"
+        },
+        {
+          "label": "round 0.004",
+          "error": "TypeError: round() takes at most 2 arguments (3 given)"
+        },
+        {
+          "label": "round -0.005",
+          "error": "TypeError: round() takes at most 2 arguments (3 given)"
+        },
+        {
+          "label": "invoice 0",
+          "error": "NameError: name 'ROUND_HALF_UP' is not defined"
+        },
+        {
+          "label": "invoice 1",
+          "error": "TypeError: round() takes at most 2 arguments (3 given)"
+        },
+        {
+          "label": "invoice 2",
+          "error": "TypeError: round() takes at most 2 arguments (3 given)"
+        },
+        {
+          "label": "invoice 3",
+          "error": "TypeError: round() takes at most 2 arguments (3 given)"
+        },
+        {
+          "label": "invalid quantity True",
+          "error": "TypeError: round() takes at most 2 arguments (3 given)"
+        }
+      ]
+    },
+    {
+      "task": "multi_file",
+      "deployment": "Qwen3 1.7B Q6 GPU16K off",
+      "prior_report": "reports/2026-12-03-qwen3-17b-q6-gpu16k-full12.json",
+      "prior_report_sha256": "75066df82c200a88eaadc14dcac27bb8efcc2dc8f6b48021d7872ee3787b8ad8",
+      "native_request_sha256": "7a69261927a3ff7df718334eaf4f8dc4403e177041d5a3e26dadf9b9bce7a8ff",
+      "native_reply_sha256": "8deb2212fcea75bbeec4ad6644a6ca004e85749e9a0298bf7657f96040f68ecc",
+      "source_sha256": "9146b81a71ceb14b9fbeaf897dfccaf0f28920ea4ae58bff68061053a306e273",
+      "selected_reply_sha256": "7d1b4e3a08882017637393e18956a1051b64e40b48677ac674c89f9be123a796",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "0f08236e90a0dd99994ecb9450dab9e7d2699f0f78e6e50392f95f60489f8ef2",
+      "unfenced": true,
+      "raw_two_file_format_pass": true,
+      "request_wall_seconds": 0.8280000000086147,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 0,
+      "checks_total": 15,
+      "group_scores": {
+        "standalone_rounding": {
+          "passed": 0,
+          "total": 7
+        },
+        "invoice_total_and_immutability": {
+          "passed": 0,
+          "total": 4
+        },
+        "invalid_quantity": {
+          "passed": 0,
+          "total": 4
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "round 1.005",
+          "error": "TypeError: 'str' object is not callable"
+        },
+        {
+          "label": "round 2.675",
+          "error": "TypeError: 'str' object is not callable"
+        },
+        {
+          "label": "round -1.005",
+          "error": "TypeError: 'str' object is not callable"
+        },
+        {
+          "label": "round 0",
+          "error": "TypeError: 'str' object is not callable"
+        },
+        {
+          "label": "round 999999999.995",
+          "error": "TypeError: 'str' object is not callable"
+        },
+        {
+          "label": "round 0.004",
+          "error": "TypeError: 'str' object is not callable"
+        },
+        {
+          "label": "round -0.005",
+          "error": "TypeError: 'str' object is not callable"
+        },
+        {
+          "label": "invoice 0",
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invoice 1",
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invoice 2",
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invoice 3",
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invalid quantity -1",
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invalid quantity True",
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invalid quantity 1.5",
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invalid quantity '2'",
+          "error": "NameError: name 'Decimal' is not defined"
+        }
+      ]
+    },
+    {
+      "task": "multi_file",
+      "deployment": "Qwen3 4B Instruct 2507 Q6",
+      "prior_report": "reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-full12.json",
+      "prior_report_sha256": "da11f97f791a513a8a8fa80015683fa941e1ff3520adbd59ada1d3ba0e3093f9",
+      "native_request_sha256": "ceb0910c9252897b2d369b61900e98b99b574a98050f3025733c18ea12e83c1b",
+      "native_reply_sha256": "856aef40df260f3586848de60e70c6e7cbc63488c87913f4ced004ce42de2563",
+      "source_sha256": "3879df4232e27b695555dc4f07e20a2cd3163e1ba7e2827dc79ec73512e42a2e",
+      "selected_reply_sha256": "eafb203bd912a85efeec6a10819e4a5c94d6080472b7c617e732901854fe6419",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "6383ccefd64831fea10b44f18a790a900aa29508c4e87954175e466f0cb7eb01",
+      "unfenced": true,
+      "raw_two_file_format_pass": true,
+      "request_wall_seconds": 4.5789999999979045,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 5,
+      "checks_total": 15,
+      "group_scores": {
+        "standalone_rounding": {
+          "passed": 2,
+          "total": 7
+        },
+        "invoice_total_and_immutability": {
+          "passed": 2,
+          "total": 4
+        },
+        "invalid_quantity": {
+          "passed": 1,
+          "total": 4
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "round 1.005",
+          "error": "AssertionError: expected 101, got 100"
+        },
+        {
+          "label": "round 2.675",
+          "error": "AssertionError: expected 268, got 267"
+        },
+        {
+          "label": "round -1.005",
+          "error": "AssertionError: expected -101, got -100"
+        },
+        {
+          "label": "round 999999999.995",
+          "error": "AssertionError: expected 100000000000, got 99999999999"
+        },
+        {
+          "label": "round -0.005",
+          "error": "AssertionError: expected -1, got 0"
+        },
+        {
+          "label": "invoice 2",
+          "error": "AssertionError: expected 906, got 905"
+        },
+        {
+          "label": "invoice 3",
+          "error": "AssertionError: expected -121, got -120"
+        },
+        {
+          "label": "invalid quantity True",
+          "error": "AssertionError: expected ValueError"
+        },
+        {
+          "label": "invalid quantity 1.5",
+          "error": "AssertionError: expected ValueError"
+        },
+        {
+          "label": "invalid quantity '2'",
+          "error": "AssertionError: expected ValueError"
+        }
+      ]
+    },
+    {
+      "task": "multi_file",
+      "deployment": "Qwen3.5 4B Q6 CPU4K",
+      "prior_report": "reports/2026-12-03-qwen35-4b-q6-cpu4-full12.json",
+      "prior_report_sha256": "5d5deb76d78cc3e48ae2b3574baa56f5c12826f6d587b9ef6b88f1e1ca568102",
+      "native_request_sha256": "c237779ab43aefe1822b3fbc06127d76526bf0ce77c278e49ff3117c1770e46b",
+      "native_reply_sha256": "9c98b4786e6d7ebe152a32a06c7eba1a70a33c72a368f473d2dc71116ab8612d",
+      "source_sha256": "e4c60196df41f98554252e18593cb59b4755dda011ea7dc76d9c7e029bddc3d8",
+      "selected_reply_sha256": "3f115fc9f8c5d6b461f42c9076d7401bbf742ea6d20d065e33d1d25335bb8273",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "5fae4098b93ff6b373fb5377e6e7d92585aafbcf4a27bd28363787c174d5f7c2",
+      "unfenced": true,
+      "raw_two_file_format_pass": false,
+      "request_wall_seconds": 92.43700000000536,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "load-failed",
+      "checks_passed": null,
+      "checks_total": null,
+      "group_scores": {},
+      "load_error_type": "JSONDecodeError",
+      "failed_checks": []
+    },
+    {
+      "task": "multi_file",
+      "deployment": "Qwen3.5 4B Q6 GPU33",
+      "prior_report": "reports/2026-12-03-qwen35-4b-q6-gpu33-cpu4-full12.json",
+      "prior_report_sha256": "b75d9937ca6b0aee5b1a97dacce030f1ffc3189563cbf74f9eac363d9b040206",
+      "native_request_sha256": "5413debac225f7454780267d865c3dc83ef087e8112a5dcaffef990ba5d49bab",
+      "native_reply_sha256": "9b1a3219d8987d82e74aaee84daa025086ee46e7a68944f407afc0a482f06537",
+      "source_sha256": "8c5c85ffa37ec5a8bf6e53f39418e17363c0782259c45e2dcdc298daaa76dd4b",
+      "selected_reply_sha256": "687bb2f8cb72d937273a505e1154b108d2b0d2e97e079c9eae6713e6086d63b3",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "d93a3b8b830eb125ba34317683aee171e3f6ed9b6c4afd8452098124373bc949",
+      "unfenced": true,
+      "raw_two_file_format_pass": true,
+      "request_wall_seconds": 11.09299999999348,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 7,
+      "checks_total": 15,
+      "group_scores": {
+        "standalone_rounding": {
+          "passed": 2,
+          "total": 7
+        },
+        "invoice_total_and_immutability": {
+          "passed": 1,
+          "total": 4
+        },
+        "invalid_quantity": {
+          "passed": 4,
+          "total": 4
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "round 1.005",
+          "error": "AssertionError: expected 101, got 1"
+        },
+        {
+          "label": "round 2.675",
+          "error": "AssertionError: expected 268, got 3"
+        },
+        {
+          "label": "round -1.005",
+          "error": "AssertionError: expected -101, got -1"
+        },
+        {
+          "label": "round 999999999.995",
+          "error": "AssertionError: expected 100000000000, got 1000000000"
+        },
+        {
+          "label": "round -0.005",
+          "error": "AssertionError: expected -1, got 0"
+        },
+        {
+          "label": "invoice 1",
+          "error": "AssertionError: expected 1, got 0"
+        },
+        {
+          "label": "invoice 2",
+          "error": "AssertionError: expected 906, got 9"
+        },
+        {
+          "label": "invoice 3",
+          "error": "AssertionError: expected -121, got -1"
+        }
+      ]
+    },
+    {
+      "task": "multi_file",
+      "deployment": "Qwen2.5-Coder 14B Q4 CPU",
+      "prior_report": "reports/2026-12-10-three-model-isolated-coding-grades.json",
+      "prior_report_sha256": "bd0c0fd90bda196a65c66882325164c11f9d7d03a7f1563177f84daa0c4f815f",
+      "published_grader_receipt_sha256": "9a9682d34df256871673ed548b1e9adeb4772325b15a9aae6b6ac5bc75d4f24e",
+      "native_request_sha256": "b3660024fb3b31c7a07dd73a638d0823cc636900f3215a9427cc57ee42a8cd24",
+      "native_reply_sha256": "323d7bf819ef9e5ac61e539df6c17f559e8aeaf5ac424f0b93b7bbb316e7fbd5",
+      "source_sha256": "656efdbc5105bd3fe1ca06201768f6163561006ef1a381946adb05ff5cd1a87b",
+      "selected_reply_sha256": "1aef1dc963459199fdf180c1a5229fd9f10df0c92208e1ff9991f5d339bf71b3",
+      "namespace_probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+      "isolated_outcome_sha256": "8ad5c8f314b8bb4b66350465ed527c72ecd0a0712437e33b61e0fafe4a2549e5",
+      "unfenced": false,
+      "raw_two_file_format_pass": false,
+      "request_wall_seconds": 804.8439999999973,
+      "request_settings": {
+        "max_tokens": 3072,
+        "temperature": 0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 14,
+      "checks_total": 15,
+      "group_scores": {
+        "standalone_rounding": {
+          "passed": 7,
+          "total": 7
+        },
+        "invoice_total_and_immutability": {
+          "passed": 4,
+          "total": 4
+        },
+        "invalid_quantity": {
+          "passed": 3,
+          "total": 4
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "invalid quantity True",
+          "error": "AssertionError: expected ValueError"
+        }
+      ]
+    },
+    {
+      "task": "multi_file",
+      "deployment": "Qwen4 35B Q4 experts4 high/512",
+      "prior_report": "reports/2026-12-06-qwen4-35b-q4-experts4-multi_file3072-reasoning512-isolated-grade.json",
+      "prior_report_sha256": "ee1b2357615028271e3727649ef7ac4cac17d182ce8159bc1240902ad14c6f2c",
+      "published_native_delivery_sha256": "d27ccdbb7f912321f83a71727b2d8902d503be164dbbc7078fb4f0ee4d3f23b8",
+      "native_request_sha256": "8d1587274171b79fec8f59a7680f69c739974b6248b5d7f845204951414b43d3",
+      "native_reply_sha256": "4dd906f1e3fea0be5ab5f13111239a4affadf7d22390767986f82efad3258ef4",
+      "source_sha256": "77536aeb62caabc95183872a2328baa211b6f94c6cf53e93c45d34e7443e97a1",
+      "selected_reply_sha256": "4dd906f1e3fea0be5ab5f13111239a4affadf7d22390767986f82efad3258ef4",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "1a8eeb803214e6ec3caf7bca4a8d36e3f5a3b269a5ae7a7541ef19678d60f296",
+      "unfenced": true,
+      "raw_two_file_format_pass": true,
+      "request_wall_seconds": 501.125,
+      "request_settings": {
+        "max_tokens": 3072,
+        "temperature": 0.0,
+        "top_p": 0.95,
+        "seed": 73,
+        "reasoning_budget_tokens": 512
+      },
+      "status": "load-failed",
+      "checks_passed": null,
+      "checks_total": null,
+      "group_scores": {},
+      "load_error_type": "ValueError",
+      "failed_checks": []
+    },
+    {
+      "task": "multi_file",
+      "deployment": "LFM2.5 1.2B Q6 CPU",
+      "prior_report": "reports/2026-12-04-lfm25-12b-q6-remaining-ten-coding.json",
+      "prior_report_sha256": "070994ff7cfd31ac34b2ca34262810bfbe7e70c9dd90f0a986cecd33148e3a8c",
+      "native_request_sha256": "93e1f4c51b92bf712133b4651d95239e4236445793791d392fedd1ff80063b89",
+      "native_reply_sha256": "79443afe7a4cd955506c4c0d66c4cb06d35561e83c27aafa0f70f2f350e932fc",
+      "source_sha256": "e74ae35b77fdba9588d92101cb8f2cf5f959e8922648e9bc642f60948d3cf34b",
+      "selected_reply_sha256": "0b5268130563b2468d3eee660424370a7c180c1276ff051df018b575bfd9d0db",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "c84b8810bb0e2276835f2430a38905dd613f630e6f4ee2a6dc9a86cbf79d9c26",
+      "unfenced": false,
+      "raw_two_file_format_pass": false,
+      "request_wall_seconds": 12.59299999999348,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "load-failed",
+      "checks_passed": null,
+      "checks_total": null,
+      "group_scores": {},
+      "load_error_type": "JSONDecodeError",
+      "failed_checks": []
+    },
+    {
+      "task": "multi_file",
+      "deployment": "Gemma 3 4B QAT Q4_0 GPU35",
+      "prior_report": "reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-multi-file.json",
+      "prior_report_sha256": "f8418081eb9410c1138f34d3dc879e1a2f9b6524a685a18331240c9e19968bf1",
+      "native_request_sha256": "0e610b7ffde092fea63bebf44121898497148ef79d0050c8bdaaaa2358f150e8",
+      "native_reply_sha256": "3b805aa98005d90de921fcbb3414cc617e45fa5b97dc3779b9396d8537c42977",
+      "source_sha256": "75fafc11f461138c034e4184ea45dd7ab5bdbfda709bf062fadb34ed6a6505d9",
+      "selected_reply_sha256": null,
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "dba03da66e122099aaec9307864bf7891d1bc21091832b6a67fd705cb79de6ca",
+      "unfenced": false,
+      "raw_two_file_format_pass": false,
+      "request_wall_seconds": 4.562999999994645,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 8,
+      "checks_total": 15,
+      "group_scores": {
+        "standalone_rounding": {
+          "passed": 4,
+          "total": 7
+        },
+        "invoice_total_and_immutability": {
+          "passed": 1,
+          "total": 4
+        },
+        "invalid_quantity": {
+          "passed": 3,
+          "total": 4
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "round 1.005",
+          "error": "AssertionError: expected 101, got 100"
+        },
+        {
+          "label": "round -1.005",
+          "error": "AssertionError: expected -101, got -100"
+        },
+        {
+          "label": "round -0.005",
+          "error": "AssertionError: expected -1, got 0"
+        },
+        {
+          "label": "invoice 1",
+          "error": "AssertionError: expected 1, got 0"
+        },
+        {
+          "label": "invoice 2",
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invoice 3",
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invalid quantity True",
+          "error": "AssertionError: expected ValueError"
+        }
+      ]
+    },
+    {
+      "task": "multi_file",
+      "deployment": "Qwen3 8B Q4 GPU37",
+      "prior_report": "reports/2026-12-05-qwen3-8b-q4-gpu37-tail8.json",
+      "prior_report_sha256": "b46395f3143b2576a5179ae010ba0b1606f4e675b35f6c2d67e810afca3f82d1",
+      "published_grader_receipt_sha256": "fc7319218fe819a7330710fffc4ab7251756744ba4f778827693eb332f08a4d0",
+      "native_request_sha256": "53321f907d3c5a1c9cf0a9aaa736bc9f6b2b608493aa97c36574aa230b520d61",
+      "native_reply_sha256": "606b357b3ac84591b6a12bd14ec903163deca2a22eec09791e86216ec2d82645",
+      "source_sha256": "f77ed1a837f04714008fb0d8ec8768254c7ca1979e6571f5339ddf020b1e5f2b",
+      "selected_reply_sha256": "367a9cb31d5ac8b676ce8f228dadc250924b2e62b295f1ed9a2cfcdcedc482eb",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "4b3e931292baa426170c8af38030877db2d7337c2dc30f1d1f46fb072b6e90a8",
+      "unfenced": true,
+      "raw_two_file_format_pass": true,
+      "request_wall_seconds": 2.437999999994645,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 7,
+      "checks_total": 15,
+      "group_scores": {
+        "standalone_rounding": {
+          "passed": 2,
+          "total": 7
+        },
+        "invoice_total_and_immutability": {
+          "passed": 2,
+          "total": 4
+        },
+        "invalid_quantity": {
+          "passed": 3,
+          "total": 4
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "round 1.005",
+          "error": "AssertionError: expected 101, got 100"
+        },
+        {
+          "label": "round 2.675",
+          "error": "AssertionError: expected 268, got 267"
+        },
+        {
+          "label": "round -1.005",
+          "error": "AssertionError: expected -101, got -100"
+        },
+        {
+          "label": "round 999999999.995",
+          "error": "AssertionError: expected 100000000000, got 99999999999"
+        },
+        {
+          "label": "round -0.005",
+          "error": "AssertionError: expected -1, got 0"
+        },
+        {
+          "label": "invoice 2",
+          "error": "AssertionError: expected 906, got 905"
+        },
+        {
+          "label": "invoice 3",
+          "error": "AssertionError: expected -121, got -120"
+        },
+        {
+          "label": "invalid quantity True",
+          "error": "AssertionError: expected ValueError"
+        }
+      ]
+    },
+    {
+      "task": "multi_file",
+      "deployment": "Phi-4-mini Q6 CPU",
+      "prior_report": "reports/2026-12-04-phi4-mini-instruct-q6-remaining-nine-coding.json",
+      "prior_report_sha256": "f1336459f15533e195217f138334626924cd7f1c7112091ab9b7bd1e80aaf457",
+      "native_request_sha256": "596e8e50c2a856e8edf3da5430ebf6e90668e5b0560bfe4fed24ea4c1404172f",
+      "native_reply_sha256": "b9096ec049274db61ffd4cc574840702e450c9a5819f5f7af1833833b5f5aeff",
+      "source_sha256": "381a3397392e32d8d628ca3aa0bcca448ca45b7a131fa54d5aeb71be14ddfcf1",
+      "selected_reply_sha256": "c8f3b703364630962c20e2579ad341626633e3fcd25c44d9fa2f501f820d86b8",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "1fdaff87ab0dcedd5ff99d89041f011ed2beec18b6ee40c93738c6c44d475ee9",
+      "unfenced": false,
+      "raw_two_file_format_pass": false,
+      "request_wall_seconds": 40.40699999999924,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 0.95,
+        "seed": 73
+      },
+      "status": "load-failed",
+      "checks_passed": null,
+      "checks_total": null,
+      "group_scores": {},
+      "load_error_type": "SyntaxError",
+      "failed_checks": []
+    },
+    {
+      "task": "multi_file",
+      "deployment": "Qwen3 14B IQ3_XXS CPU",
+      "prior_report": "reports/2026-12-10-qwen3-14b-iq3-frozen-prefix-isolated.json",
+      "prior_report_sha256": "90841f268123e80b2b5719550799c5f370ee36566135feba119dc69813c940d0",
+      "native_request_sha256": "6223371013e4af5c671cdf17f8240cc6d9b48cff7703111fbee9828b7a7aa690",
+      "native_reply_sha256": "ba13466df42adb27ae94da85198857bcc57d74a7018c70717ce86d01d7105000",
+      "source_sha256": "c0bb4d87cf15b78d2ff6b74618d5fa7676242107feaeb1a1c8a2256f4ccee44b",
+      "selected_reply_sha256": "ea90da047ed19693f98e387138a5a00ae8559dd76b8de348c5290301d6fbf7a5",
+      "namespace_probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+      "isolated_outcome_sha256": "9cfd2156e1d55cde64e88c048d44b4716d129d75e130819c95c20b31694b098b",
+      "unfenced": true,
+      "raw_two_file_format_pass": true,
+      "request_wall_seconds": 1003.2030000000086,
+      "request_settings": {
+        "max_tokens": 2048,
+        "temperature": 0,
+        "top_p": 1.0,
+        "seed": 73,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "status": "full-frozen-verdict",
+      "checks_passed": 11,
+      "checks_total": 15,
+      "group_scores": {
+        "standalone_rounding": {
+          "passed": 4,
+          "total": 7
+        },
+        "invoice_total_and_immutability": {
+          "passed": 4,
+          "total": 4
+        },
+        "invalid_quantity": {
+          "passed": 3,
+          "total": 4
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "round 1.005",
+          "error": "AssertionError: expected 101, got 100"
+        },
+        {
+          "label": "round -1.005",
+          "error": "AssertionError: expected -101, got -100"
+        },
+        {
+          "label": "round -0.005",
+          "error": "AssertionError: expected -1, got 0"
+        },
+        {
+          "label": "invalid quantity True",
+          "error": "AssertionError: expected ValueError"
+        }
+      ]
+    }
+  ],
+  "separate_non_frozen_diagnostic": {
+    "prior_report": "reports/2026-12-06-qwen4-35b-q4-experts4-multi_file3072-reasoning512-type-name-diagnostic.json",
+    "prior_report_sha256": "1d025193a208d63157eaa260f0e048d8bfa488637abc61eac7954c3f71306b9e",
+    "original_native_reply_sha256": "4dd906f1e3fea0be5ab5f13111239a4affadf7d22390767986f82efad3258ef4",
+    "isolated_outcome_sha256": "6c8ea11c2733d6a16be91a8840efc34a4a7fc47517fe43a10343a9d1052c5290",
+    "evaluator_change": {
+      "frozen_score": false,
+      "scoped_evaluator_sha256": "f4cbed10838e7c1da3bbe45124ac22ef90339d595ac645dd2e0653bb05004daa",
+      "change": "Allowed only type(value or qty).__name__ in the original two modules"
+    },
+    "diagnostic_checks": {
+      "status": "full-frozen-verdict",
+      "checks_passed": 8,
+      "checks_total": 15,
+      "group_scores": {
+        "standalone_rounding": {
+          "passed": 2,
+          "total": 7
+        },
+        "invoice_total_and_immutability": {
+          "passed": 2,
+          "total": 4
+        },
+        "invalid_quantity": {
+          "passed": 4,
+          "total": 4
+        }
+      },
+      "failed_checks": [
+        {
+          "label": "round 1.005",
+          "error": "AssertionError: expected 101, got 100"
+        },
+        {
+          "label": "round 2.675",
+          "error": "AssertionError: expected 268, got 267"
+        },
+        {
+          "label": "round -1.005",
+          "error": "AssertionError: expected -101, got -100"
+        },
+        {
+          "label": "round 999999999.995",
+          "error": "AssertionError: expected 100000000000, got 99999999999"
+        },
+        {
+          "label": "round -0.005",
+          "error": "AssertionError: expected -1, got 0"
+        },
+        {
+          "label": "invoice 2",
+          "error": "AssertionError: expected 906, got 905"
+        },
+        {
+          "label": "invoice 3",
+          "error": "AssertionError: expected -121, got -120"
+        }
+      ]
+    }
+  }
+}

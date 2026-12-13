@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the plan and refresh task-specific ranks.**
+Bound original isolated receipts to the unchanged synthetic Python
+inventory and two-module invoice prompts. Verified 30 exact native
+replies and the relevant frozen evaluator. Preserve Qwen4's separate
+relaxed-evaluator diagnostic and the original output-limit result.
+[Prompt, request, reply and receipt hashes](../reports/2026-12-13-archived-python-inventory-and-invoice.json)
+· [Canonical matrix adoption](../reports/2026-12-13-inventory-invoice-matrix-adoption.json)
+
 **13 December · select archived Python outcomes on their original settings.**
 Bound the four missing configurations through their saved generation
 requests and runtime profiles. Added score columns with the original

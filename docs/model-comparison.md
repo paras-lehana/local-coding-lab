@@ -1,5 +1,13 @@
 # Current model comparison
 
+**13 December · compare atomic fixes and exact money across two files.**
+Qwen4 Q4 and Coder 14B Q4 pass **10/10** inventory checks. Coder 14B
+leads invoice behavior at **14/15** and accepts a Boolean quantity.
+Qwen3 14B IQ3_XXS gives the strongest raw JSON response at **11/15**.
+Four replies fail to load, including Qwen4's raw JSON with restricted
+introspection. The separate relaxed-evaluator run scores 8/15.
+[Thirty original responses and case groups](../reports/2026-12-13-archived-python-inventory-and-invoice.md)
+
 **13 December · distinguish Python ordering, profit, and mutation.**
 Qwen4 Q4 passed 64/64 dependency checks and 61/61 scheduling checks.
 Qwen3 4B Instruct missed only the repeated dependency, which it treated

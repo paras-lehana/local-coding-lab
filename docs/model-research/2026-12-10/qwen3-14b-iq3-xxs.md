@@ -1,5 +1,11 @@
 # Qwen3-14B IQ3_XXS on the compact CPU profile
 
+**13 December · strongest raw two-file JSON reply in the archive.**
+The CPU IQ3_XXS reply passes **11/15**, with all four invoice cases
+correct. It misses three standalone half-cent rounding cases and
+accepts Boolean quantity.
+[Archived task comparison](../../../reports/2026-12-13-archived-python-inventory-and-invoice.md)
+
 **13 December · unpack the 20/26 TypeScript score.** The 1.5 GiB
 resident-cap run passed 18 of 19 invalid-input checks, but only one of
 four valid inputs. The original fenced reply took 976.703 s and failed

@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · recover inventory and invoice correctness.**
+Grouped the original outcomes of 30 completed replies. Qwen4 Q4 and
+Coder 14B Q4 pass atomic reservation. Coder 14B gets 14/15 on the two-file
+invoice and incorrectly accepts a Boolean. Strict JSON, module loading,
+rounding and invoice totals are visible separately.
+[Per-profile comparison](../reports/2026-12-13-archived-python-inventory-and-invoice.md)
+· [Canonical matrix adoption](../reports/2026-12-13-inventory-invoice-matrix-adoption.json)
+
 **13 December · adopt all 33 original Python algorithm grades.**
 Recovered dependency and scheduling configurations for capped Qwen3
 1.7B Q6 and Qwen3.5 4B Q6 GPU33. The new columns distinguish correct

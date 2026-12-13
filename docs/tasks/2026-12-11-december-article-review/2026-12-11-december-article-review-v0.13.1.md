@@ -1,5 +1,38 @@
 # December article review and experiment decisions
 
+## 13 December · checkpoint after exact coding archive review
+
+The [main ledger](../../experiment-matrix.md) now indexes **1,827 settings
+and 1,906 evidence snapshots**. All **58** model identities reached a
+native reply. **Zero** have completed the expanded checklist. This
+checkpoint adds 30 archived Python answers to the main configuration table.
+Qwen4 remains the linked-rule and verified Continue-save reference.
+Use Coder 14B Q4 as the exact-invoice behavior control (**14/15**),
+Qwen3 14B IQ3_XXS as the strongest raw two-file JSON in this archive
+(**11/15**), and both Qwen4 and Coder 14B on inventory (**10/10**).
+Flint retains its broader frozen coding lead.
+[New coding comparison](../../../reports/2026-12-13-archived-python-inventory-and-invoice.md)
+· [Current ranks](../../model-comparison.md)
+
+Continue the registered compact vision, Indic, file and coding queues.
+At 13:52 IST the host had **1.64 GiB** available RAM out of **63.91 GiB**
+visible and **12.94 GiB** free on E:. The vision stage requires
+**6.5 GiB** available RAM. Eleven registered observer processes were
+still present. The latest archive work used no native model requests.
+Preserve the queue's exact floors, review any earlier finished steps
+independently, and retain the changed-rule editor, matched CUDA
+Tandem, Strata, higher precision and compact alternatives as open
+follow-ups. Execute and grade the registered workloads as their
+original launch conditions are met.
+
+The [eleven article summaries](#findings-for-each-article) and
+[article evidence table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding)
+remain the basis for those choices. The article's `435B` title leads
+to the same Qwen4-35B-A3B used in the editor. Alibaba documents 35B
+trunk parameters, 3B active, plus 20B n-gram embedding and 2B MTP.
+Verify a distinct official artifact before any separate 435B trial.
+[Qwen4 publisher card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+
 **13 December ? queue the isolated CSV follow-up.**
 The new live observer waits for the existing six benchmark owners,
 then runs the original 12 selected answers through the frozen 32-check
