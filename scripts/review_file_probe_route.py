@@ -12,6 +12,8 @@ if __package__ in {None, ""}:
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from scripts import run_file_probe_candidate as probe
+from scripts.file_probe_read_evidence import parse_read_call, read_response_pairs
+from scripts.grade_indic_v1 import strict_json
 
 
 ROOT, *ROUTERS, RUNTIME, HOST, OVERRIDES = probe.ALLOWED
@@ -26,22 +28,7 @@ def file_sha(path: Path) -> str:
 
 def read_call(call: dict) -> tuple[str, str, str] | None:
     """Return a raw, matchable signature and the one allowed literal path."""
-    function = call.get("function", {})
-    identifier, arguments = call.get("id"), function.get("arguments")
-    if not isinstance(identifier, str) or not identifier or not isinstance(arguments, str):
-        return None
-    if function.get("name") != "read_file":
-        return None
-    try:
-        parsed = json.loads(arguments)
-    except ValueError:
-        return None
-    if not isinstance(parsed, dict) or set(parsed) != {"path"}:
-        return None
-    path = parsed["path"]
-    if isinstance(path, str) and path in ALLOWED:
-        return identifier, arguments, path
-    return None
+    return parse_read_call(call, ALLOWED)
 
 
 def stream_turn(path: Path) -> dict:
@@ -92,25 +79,13 @@ def stream_turn(path: Path) -> dict:
 
 def exact_returns(messages: list, issued: set, expected: dict) -> set[str]:
     """Require an earlier emitted call and its exact fixture response on wire."""
-    active = {}
     delivered = set()
-    for message in messages:
-        if message["role"] == "assistant":
-            active = {}
-            for tool in message.get("tool_calls") or []:
-                signature = read_call(tool)
-                identifier = tool.get("id")
-                if isinstance(identifier, str):
-                    active[identifier] = signature if identifier not in active else None
-        if message["role"] != "tool":
-            continue
-        identifier = message.get("tool_call_id")
-        signature = active.pop(identifier, None) if isinstance(identifier, str) else None
-        if signature is None or signature not in issued:
+    for signature, _, content in read_response_pairs(messages, ALLOWED):
+        if signature not in issued:
             continue
         try:
-            body = json.loads(message.get("content"))
-        except (TypeError, ValueError):
+            body = strict_json(content)
+        except ValueError:
             continue
         if body == expected[signature[2]]:
             delivered.add(signature[2])

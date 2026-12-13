@@ -115,3 +115,23 @@ class FileProbeRouteTests(unittest.TestCase):
         result = route.review(self.run_path)
         self.assertFalse(result["all_six_paths_requested"])
         self.assertNotIn(route.ROOT, result["source_paths_acknowledged_by_server"])
+
+    def test_response_cannot_cross_a_user_turn(self):
+        self.turn((route.ROOT,))
+        self.messages.insert(-1, {"role": "user", "content": "New question."})
+        self.turn()
+        self.assertEqual(
+            route.review(self.run_path)["source_paths_acknowledged_by_server"], []
+        )
+
+    def test_duplicate_keys_do_not_supply_source_evidence(self):
+        self.assertIsNone(route.read_call({"id": "root", "function": {
+            "name": "read_file", "arguments": '{"path":"x","path":"AGENTS.md"}',
+        }}))
+        self.turn((route.ROOT,))
+        valid_body = self.messages[-1]["content"]
+        self.messages[-1]["content"] = '{"path":"another-file",' + valid_body[1:]
+        self.turn()
+        self.assertEqual(
+            route.review(self.run_path)["source_paths_acknowledged_by_server"], []
+        )
