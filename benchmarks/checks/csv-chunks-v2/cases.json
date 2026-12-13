@@ -1,0 +1,369 @@
+{
+  "schema_version": 1,
+  "benchmark": "csv-chunks-v2",
+  "frozen_user_prompt_sha256": "a300c66fc87c135fd85650ee30edb360a0c8df14f5a8880a1456303814603312",
+  "cohort_note": "Additional grading frozen on 13 December 2026 after studying archived v1 failures. Archive use is post-review. Future evaluation uses the same model-facing prompt without these checks.",
+  "cases": [
+    {
+      "id": "split-crlf-and-escaped-quote",
+      "partitions": {
+        "single": [
+          "left,\"a\"\"b\"\r\nright,\"line1\r\nline2\"\r\n"
+        ],
+        "targeted": [
+          "left,\"a\"",
+          "\"b\"\r",
+          "\nright,\"line1\r",
+          "\nline2\"\r",
+          "\n"
+        ],
+        "uneven": [
+          "lef",
+          "t",
+          ",\"",
+          "a\"\"b\"",
+          "\r\nri",
+          "ght",
+          ",",
+          "\"l",
+          "ine1\r",
+          "\nlin",
+          "e2\"",
+          "\r",
+          "\n"
+        ],
+        "internal-empty": [
+          "left,\"a\"",
+          "",
+          "\"b\"\r",
+          "\nright,\"line1\r",
+          "\nline2\"\r",
+          "",
+          "",
+          "\n"
+        ]
+      },
+      "expected_rows": [
+        [
+          "left",
+          "a\"b"
+        ],
+        [
+          "right",
+          "line1\r\nline2"
+        ]
+      ]
+    },
+    {
+      "id": "blank-between-records",
+      "partitions": {
+        "single": [
+          "x,y\r\n\r\nz,\n"
+        ],
+        "targeted": [
+          "x,y\r",
+          "\n\r",
+          "\nz,",
+          "\n"
+        ],
+        "uneven": [
+          "x,y",
+          "\r",
+          "\n\r",
+          "\nz,\n"
+        ],
+        "internal-empty": [
+          "x,y\r",
+          "",
+          "\n\r",
+          "\nz,",
+          "",
+          "",
+          "\n"
+        ]
+      },
+      "expected_rows": [
+        [
+          "x",
+          "y"
+        ],
+        [
+          ""
+        ],
+        [
+          "z",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "quoted-newlines-across-records",
+      "partitions": {
+        "single": [
+          "\"a\r\nb\",\"a\"\"b\"\n\"c\n,d\",last"
+        ],
+        "targeted": [
+          "\"a\r",
+          "\nb\",\"a\"",
+          "\"b\"\n\"c",
+          "\n,d\",",
+          "last"
+        ],
+        "uneven": [
+          "\"a\r",
+          "\n",
+          "b\"",
+          ",\"a\"\"",
+          "b\"\n\"",
+          "c\n,",
+          "d",
+          "\",",
+          "last"
+        ],
+        "internal-empty": [
+          "\"a\r",
+          "",
+          "\nb\",\"a\"",
+          "\"b\"\n\"c",
+          "\n,d\",",
+          "",
+          "",
+          "last"
+        ]
+      },
+      "expected_rows": [
+        [
+          "a\r\nb",
+          "a\"b"
+        ],
+        [
+          "c\n,d",
+          "last"
+        ]
+      ]
+    },
+    {
+      "id": "unicode-and-empty-last-field",
+      "partitions": {
+        "single": [
+          "??,\"??\"\"???\"\r\n???,"
+        ],
+        "targeted": [
+          "?",
+          "?,\"??\"",
+          "\"??",
+          "?\"\r",
+          "\n???",
+          ","
+        ],
+        "uneven": [
+          "??,",
+          "\"",
+          "??",
+          "\"\"???",
+          "\"\r\n?",
+          "??,"
+        ],
+        "internal-empty": [
+          "?",
+          "",
+          "?,\"??\"",
+          "\"??",
+          "?\"\r",
+          "\n???",
+          "",
+          "",
+          ","
+        ]
+      },
+      "expected_rows": [
+        [
+          "??",
+          "??\"???"
+        ],
+        [
+          "???",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "consecutive-blank-records",
+      "partitions": {
+        "single": [
+          "\r\n\n\r\n"
+        ],
+        "targeted": [
+          "\r",
+          "\n",
+          "\n\r",
+          "\n"
+        ],
+        "uneven": [
+          "\r\n\n",
+          "\r",
+          "\n"
+        ],
+        "internal-empty": [
+          "\r",
+          "",
+          "\n",
+          "\n\r",
+          "",
+          "",
+          "\n"
+        ]
+      },
+      "expected_rows": [
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "escaped-quote-before-delimiter",
+      "partitions": {
+        "single": [
+          ",\"\"\r\n\"\"\"\",\r\nend,,"
+        ],
+        "targeted": [
+          ",\"",
+          "\"\r",
+          "\n\"",
+          "\"\"",
+          "\",\r",
+          "\nend,",
+          ","
+        ],
+        "uneven": [
+          ",\"\"",
+          "\r",
+          "\n\"",
+          "\"\"\",\r",
+          "\nend",
+          ",,"
+        ],
+        "internal-empty": [
+          ",\"",
+          "",
+          "\"\r",
+          "\n\"",
+          "\"\"",
+          "\",\r",
+          "\nend,",
+          "",
+          "",
+          ","
+        ]
+      },
+      "expected_rows": [
+        [
+          "",
+          ""
+        ],
+        [
+          "\"",
+          ""
+        ],
+        [
+          "end",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "quoted-comma-and-trailing-delimiter",
+      "partitions": {
+        "single": [
+          "\"x,y\",\"z\"\"w\",tail,"
+        ],
+        "targeted": [
+          "\"x,",
+          "y\",\"z\"",
+          "\"w\",",
+          "ta",
+          "il,"
+        ],
+        "uneven": [
+          "\"x,",
+          "y",
+          "\",",
+          "\"z\"\"w",
+          "\",ta",
+          "il,"
+        ],
+        "internal-empty": [
+          "\"x,",
+          "",
+          "y\",\"z\"",
+          "\"w\",",
+          "ta",
+          "",
+          "",
+          "il,"
+        ]
+      },
+      "expected_rows": [
+        [
+          "x,y",
+          "z\"w",
+          "tail",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "spaces-and-interior-empty-chunks",
+      "partitions": {
+        "single": [
+          " left ,\" right \"\n\"\",\"x\r\ny\""
+        ],
+        "targeted": [
+          " le",
+          "ft ,\" rig",
+          "ht \"\n\"",
+          "\",\"x\r",
+          "\ny\""
+        ],
+        "uneven": [
+          " le",
+          "f",
+          "t ",
+          ",\" ri",
+          "ght ",
+          "\"\n\"",
+          "\"",
+          ",\"",
+          "x\r\ny\""
+        ],
+        "internal-empty": [
+          " le",
+          "",
+          "ft ,\" rig",
+          "ht \"\n\"",
+          "\",\"x\r",
+          "",
+          "",
+          "\ny\""
+        ]
+      },
+      "expected_rows": [
+        [
+          " left ",
+          " right "
+        ],
+        [
+          "",
+          "x\r\ny"
+        ]
+      ]
+    }
+  ]
+}

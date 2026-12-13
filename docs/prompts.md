@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? keep the CSV prompt and extend the grading only.**
+Pinned eight inputs with four chunk partitions each. The additional
+fixture stays outside the model-facing prompt. Authored controls passed
+32/32, 8/32 and 0/32 for the reference, per-chunk parser and iterator
+length error. Archived candidates remain staged.
+[Fixture and source evidence](../reports/2026-12-13-csv-v2-diagnostic-registration.md)
+
 **13 December ? preserve every replay message on the Qwen4 CPU route.**
 Eight CPU request pins change only the served model alias. Original
 render and token-vector pins remain required before generation. The CPU

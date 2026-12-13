@@ -1,0 +1,138 @@
+{
+  "benchmark": "csv-chunks-v2",
+  "fixture_sha256": "b8595c5e90f2dbb8f6abcb2f177fa273be1c4260de71182a3ca5d2baf07b86f4",
+  "runner_sha256": "59287f3071e9e0d19695e692697f4c07f4501bfa5591ae1cce1cbe4a1718dbed",
+  "isolated_wrapper_sha256": "258daf45aa04ed0f4ce0a63f30c9f68236a85ae3a3ebfe3ae859daa3e2f7c57e",
+  "original_archive_receipt_sha256": "19cdac38285f5c292e6a734a77b731440b04e5a7181268b21741037db26d1dd0",
+  "reviews": {
+    "Qwen4 35B Q4, high/512": {
+      "reviewed_source_sha256": "d0faa9ff2aa3c4be755ca5bcc2b2144bf5dbbe8bc41bdbc39dd5d7d950b62acf",
+      "native_request_sha256": "e187b47e7af37793246b67d255b90929e87bd101a9c5afcc36379ec763c9d7b6",
+      "native_response_sha256": "69bcf84703ed11759acd8737807d732cf68088a595f07628dfdf1e4ad3fe1d9c",
+      "original_isolated_outcome_sha256": "091ef39f101e0d7936550c2fbfec7d8adc03c6777893d49ebb9e910c82853721"
+    },
+    "Qwen2.5-Coder 14B Q4": {
+      "reviewed_source_sha256": "61d9f6ee05eb013b7cfc59ecd1fbb78ae89d4a40c9ed76dd21d86e83dcbee87c",
+      "native_request_sha256": "202d028152fe7bff42dc8d98a2ee48d4efc8abd02f53ef8f3a8b59171e180737",
+      "native_response_sha256": "7d6813eca820b8aebfb36fca1690252d6e210b912cde1ede58f016362a3577bd",
+      "original_isolated_outcome_sha256": "a708aa7b6b73e9036227335e33ef3b57f261350823c95b782668b78591a54f4f"
+    },
+    "Qwen2.5-Coder 7B Q4": {
+      "reviewed_source_sha256": "a8c3c78123c14c7bb506733f5904f64ee7ce7939b3490c07795e3bec72537c29",
+      "native_request_sha256": "7c6cf9dbcaba583d156a70a243b3026a4a14fe2bd34117ec0aeb4c369b1eeefc",
+      "native_response_sha256": "1d7327872e136e531c39fd82ab9f24f557f6c4d2fd5da7719c776a3f9ab8e40c",
+      "original_isolated_outcome_sha256": "7188b51d0e7407f04a3d04393b6ed6c654e3ceb450188ca02237ab199839d918"
+    },
+    "Phi-4-mini Q6": {
+      "reviewed_source_sha256": "d5e35567b0ea3c314f7cb37e48e9ed55fac755d0d1c272172f57f06ee399978d",
+      "native_request_sha256": "3d5b9693006838910ac8c3c04b1ba14a40ad73fb42d8acbe82d28ee21b0dac7a",
+      "native_response_sha256": "3a5ea1c707ac155f6928156be17543ef2b738539a74d3d07ac2ad46527684242",
+      "original_isolated_outcome_sha256": "f2937004a2ca2fae932bbe8af2a5f170839389c5d5b32534262488a6e68a9fd3"
+    },
+    "Qwen3.5 2B Q6": {
+      "reviewed_source_sha256": "6f8901c81a3cb2de600b514789da0e4dcc4e57f5d1f816fca2d4dec4d422e1b8",
+      "native_request_sha256": "0500dc0d05965d82fb6bf4fc02440750975559d2892ff757e6a3845e3d932380",
+      "native_response_sha256": "91d71bb8f68f30edd25c0d7bc06725c7968e303812ad75d10ea649c19ea8f998",
+      "original_isolated_outcome_sha256": "7b384348012374876bc33c8517f4fc062fbc25fb7555a2532d46306291a1e204"
+    },
+    "Qwen3 1.7B Q6, off": {
+      "reviewed_source_sha256": "99cab18e45e6187319de87c8cccf186527c8ae9ed8b5b2414b6ded5e59893b15",
+      "native_request_sha256": "98dee05a81665f0584814ae802c37d9b84e945b8e448f758e70faf0791e16583",
+      "native_response_sha256": "4dc9f899d093e339cfa5344baef9d98a8cebae5a4ba3f530d8a914f2dde28a6f",
+      "original_isolated_outcome_sha256": "7ccf2ea9f80268b014db9ddc770af52c23349ff5219529112af2ccb92ceda0ae"
+    },
+    "Qwen3 1.7B Q6, thinking cap 512": {
+      "reviewed_source_sha256": "740682941ab0d5a3262ccc7dc568f482de2582c71aa409fe35dd06a9e18577b8",
+      "native_request_sha256": "5db1b788bacc7a99b7a0783261a290d0c3aa6fa4a24abd3f9beac3760e12dcc6",
+      "native_response_sha256": "94be50c2225281a72fefe79f9cbdfffc9b1c5e34194f6936f045df6e8ba82590",
+      "original_isolated_outcome_sha256": "5efbe839cfc5e1f4160af7625fe8057602327cab66143216ef5d650a5afb0dbb"
+    },
+    "Qwen3 4B Instruct 2507 Q6": {
+      "reviewed_source_sha256": "1883b5228f35fe73e0c2bad3359338f3bb3a8fa67ad983a514702d2e50b69797",
+      "native_request_sha256": "d09ac25d7dd7e1fd6e6ec4bf3c680817621a70c68fa89ae7eda5ac65e31d85f4",
+      "native_response_sha256": "4ecb9417c6567d424270221afccf202033ce8631cb8b553ff8dbff58d4f68f7b",
+      "original_isolated_outcome_sha256": "e1367d506413d08feb5594df1794bff55cbb41d43eac5e8c4bf19c8887717aaa"
+    },
+    "Gemma 3 4B QAT Q4_0": {
+      "reviewed_source_sha256": "b2e2b6758c21bb49edf513fedf4e8144c8c7abdba61f7761e2cfccfaeb64b506",
+      "native_request_sha256": "333fc3b429f0fe1608e788e551d4ee76a064052b3b9b4a22272fb56e01bbe290",
+      "native_response_sha256": "b31bab61a6cbb653085d356bbf11a2ef77e761b8caa73c554ee127b497c184c9",
+      "original_isolated_outcome_sha256": "7c4b44d98eea3cbdf6f918ff5eb2d1663062edc514ca190d7fa918c10b3ff8c5"
+    },
+    "LFM2.5 1.2B Q6": {
+      "reviewed_source_sha256": "e596ce4562022aa4ab94f533d6b1bba505435e89dc13d84d6e2cf606843b4b1f",
+      "native_request_sha256": "b363af89362f4e09c70a2fc67c679701d4e18e1920a268f4e95b5bdf8ea9f323",
+      "native_response_sha256": "0ab350f8fff867ae38fb90f4bae86edff22e0bdeec32059839142081b7d78a22",
+      "original_isolated_outcome_sha256": "94e192acca7a7e48c19d25e6a9e9a0f90b19d8243ae4d708ca9687c547171294"
+    },
+    "Dhir 2B Q4, publisher no-repack": {
+      "reviewed_source_sha256": "27ed774f281d957b1295c86dc4b3ee6208e203c276328f56f9517b6ca692b726",
+      "native_request_sha256": "e807332b0b5cdcb04aa59640ae53d4973e56c5321c71974b9a7e26a058c9947f",
+      "native_response_sha256": "811e45cffd61ed64efd779115c5d41046582c430fc3831e873395d8046eab0f2",
+      "original_isolated_outcome_sha256": "94e192acca7a7e48c19d25e6a9e9a0f90b19d8243ae4d708ca9687c547171294"
+    },
+    "Dhir 2B Q4, stock repack": {
+      "reviewed_source_sha256": "86dfbea2e056570c4081bdd664427bca57823f07fd098988028de432e7d7091f",
+      "native_request_sha256": "8782895de64c352d583be234ad546ac4fbda519734a75e99b123620f9d1b1523",
+      "native_response_sha256": "a3bdc8159c829669d35e81585af634448879f4cd648242865dfe42afa9ec9ca7",
+      "original_isolated_outcome_sha256": "94e192acca7a7e48c19d25e6a9e9a0f90b19d8243ae4d708ca9687c547171294"
+    }
+  },
+  "missing_complete_final": [
+    {
+      "profile": "Qwen4 35B Q4, high uncapped",
+      "reason": "original-output-limit"
+    },
+    {
+      "profile": "Qwen3.5 0.8B Q8",
+      "reason": "original-output-limit"
+    },
+    {
+      "profile": "Qwen3 1.7B Q6, thinking uncapped",
+      "reason": "original-output-limit"
+    }
+  ],
+  "candidate_programs_executed": 0,
+  "model_generation_requests": 0,
+  "scope_status": "frozen-and-staged",
+  "host_admission_at_staging": {
+    "available_ram_bytes": 1709821952,
+    "prior_isolated_wsl_start_floor_bytes": 4831838208
+  },
+  "trusted_controls": {
+    "reference": {
+      "checks_passed": 32,
+      "checks_total": 32,
+      "per_partition_passes": {
+        "single": 8,
+        "targeted": 8,
+        "uneven": 8,
+        "internal-empty": 8
+      }
+    },
+    "parse_each_chunk": {
+      "checks_passed": 8,
+      "checks_total": 32,
+      "per_partition_passes": {
+        "single": 8,
+        "targeted": 0,
+        "uneven": 0,
+        "internal-empty": 0
+      }
+    },
+    "call_len_on_iterator": {
+      "checks_passed": 0,
+      "checks_total": 32,
+      "per_partition_passes": {
+        "single": 0,
+        "targeted": 0,
+        "uneven": 0,
+        "internal-empty": 0
+      }
+    }
+  },
+  "staging_receipt_sha256": "4c185167197585125ef45736bc0bb763663668f44e684c3dcde3b16c206416e2",
+  "frozen_v1_prompt_sha256": "a300c66fc87c135fd85650ee30edb360a0c8df14f5a8880a1456303814603312",
+  "candidate_results_pending": 12,
+  "available_linux_guest_at_check": "Ubuntu WSL2 stopped"
+}

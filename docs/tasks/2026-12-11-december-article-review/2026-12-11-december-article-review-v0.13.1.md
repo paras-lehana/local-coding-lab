@@ -1,5 +1,12 @@
 # December article review and experiment decisions
 
+**13 December ? freeze multi-boundary CSV grading on the original prompt.**
+Eight record inputs now have four partitions each, including multiple
+boundaries and internal empty chunks. Twelve original selected sources
+are ready for the isolated collector. The earlier 120-check grades
+remain the base comparison. The new cohort has no model scores yet.
+[Supplemental fixture and controls](../../../reports/2026-12-13-csv-v2-diagnostic-registration.md)
+
 **13 December ? queue the matched file handoff on Qwen4 CPU.**
 The 8K CPU q8_0 profile from the closed saved-history test is the
 separate replay cohort. All eight requests preserve the calibrated

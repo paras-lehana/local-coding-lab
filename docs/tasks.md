@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December ? freeze extra CSV chunk-boundary checks.**
+Added 32 checks across eight inputs with several breaks and empty chunks
+inside the stream. The reference passed 32/32. The per-chunk parser passed
+only the eight single-chunk checks. Staged 12 unchanged archived sources
+for isolated grading at the prior WSL admission floor.
+[Diagnostic and registration](../reports/2026-12-13-csv-v2-diagnostic-registration.md)
+
 **13 December ? queue the eight Qwen4 file replays on a verified CPU profile.**
 The original CUDA history check rejects the current events. The CPU
 observer waits behind the compact recovery queue and retains all 25

@@ -217,6 +217,16 @@ per-user task ceiling from 128 to 192 fixed the launch in the matched
 two-CPU arm. The browser scope stayed at 128 tasks and 512 MiB, with a
 measured peak of 99 tasks and about 432 MiB. [Isolated renderer controls](../reports/2026-12-11-tandem-stock-complete-and-canvas-linux-controls.json) · [Verified portable runtime](../reports/2026-12-11-canvas-portable-linux-runtime-and-stock-resume.json)
 
+## Supplemental CSV chunk diagnostics
+
+The [CSV chunk diagnostic](../benchmarks/checks/csv-chunks-v2/README.md)
+uses the original streaming CSV prompt and adds 32 checks for multiple
+chunk boundaries and empty chunks inside the iterable. Keep these
+results separate from the original 120-check score. Archived responses
+enter this cohort as post-review diagnostics. Future model-facing
+requests use the same frozen prompt with the check data kept outside
+the input.
+
 ## Screening false positives
 
 On24October the legacy JavaScript coding grader rejected a local scheduler
