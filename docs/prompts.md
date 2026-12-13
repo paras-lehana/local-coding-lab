@@ -1,5 +1,10 @@
 # Prompt log — Local Coding Lab
 
+**13 December · verify and publish missing checklist evidence.** Rerun
+the original history audit and bind the reproduced results to seven
+context checklists. Preserve both the actual saved-code grade and the
+pending reread for Qwen4. [Original selections and exact report pins](../reports/2026-12-13-history-and-editor-roster-evidence.json)
+
 **13 December · queue the corrected live Qwen4 reread.** Pair the
 existing bounded Continue save and post-edit settlement controls with
 the updated final rule grader. Verify the integration through the

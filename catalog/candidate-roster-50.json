@@ -139,7 +139,7 @@
         "native_response": "observed-see-report",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
+        "long_context": "Q4 with a 2,048 MiB expert cache passed the 640-record linked-history task at 52,030 actual tokens in 365.38 s. Larger occupied editor context and same-task repeatability remain open.",
         "useful_precision_and_settings": "partial-or-not-tried",
         "model_specific_usp": "partial-or-not-tried",
         "live_vscode_latest": "not-tried",
@@ -148,7 +148,13 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-10-24-qwen-coverage/2026-10-24-qwen36-v0.9.0.md",
-      "evidence_reference": "reports/2026-12-02-legacy-scorecard.json"
+      "evidence_reference": "reports/2026-12-02-legacy-scorecard.json",
+      "checklist_evidence": {
+        "long_context": {
+          "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
+          "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+        }
+      }
     },
     {
       "roster_id": "M04",
@@ -187,7 +193,7 @@
         "native_response": "observed-see-report",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
+        "long_context": "64K QAT passed the 640-record linked-history task at 52,231 actual tokens in 631.56 s. The separate 320-record run returned 318. Live changed-rule editor and broader context controls remain open.",
         "useful_precision_and_settings": "partial-or-not-tried",
         "model_specific_usp": "partial-or-not-tried",
         "live_vscode_latest": "not-tried",
@@ -196,7 +202,13 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-10-24-gemma26-coverage/2026-10-24-gemma26-v0.9.0.md",
-      "evidence_reference": "reports/2026-10-25-gemma26-cpu26-public.json"
+      "evidence_reference": "reports/2026-10-25-gemma26-cpu26-public.json",
+      "checklist_evidence": {
+        "long_context": {
+          "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
+          "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+        }
+      }
     },
     {
       "roster_id": "M05",
@@ -235,7 +247,7 @@
         "native_response": "observed-see-report",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
+        "long_context": "Balanced UD-Q4 passed the 120-record task at 11,396 actual tokens. The Q4 f16-KV, Q5 and Q6 profiles recovered all six facts but reported 243, 243 and 242. Larger occupied context and the live editor remain open.",
         "useful_precision_and_settings": "partial-or-not-tried",
         "model_specific_usp": "partial-or-not-tried",
         "live_vscode_latest": "not-tried",
@@ -244,7 +256,13 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-11-09-glm47-flash/2026-11-09-glm47-flash-v0.11.0.md",
-      "evidence_reference": "reports/2026-12-02-legacy-scorecard.json"
+      "evidence_reference": "reports/2026-12-02-legacy-scorecard.json",
+      "checklist_evidence": {
+        "long_context": {
+          "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
+          "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+        }
+      }
     },
     {
       "roster_id": "M06",
@@ -283,7 +301,7 @@
         "native_response": "observed-see-report",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
+        "long_context": "Dense QAT passed the 120-record task at 10,133 actual tokens in the extended 2,029.03 s trial. The first follow-up reused zero tokens. No larger-record completion is recorded in this cohort.",
         "useful_precision_and_settings": "partial-or-not-tried",
         "model_specific_usp": "partial-or-not-tried",
         "live_vscode_latest": "not-tried",
@@ -292,7 +310,13 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-11-09-gemma4-31b/2026-11-09-gemma4-31b-v0.11.0.md",
-      "evidence_reference": "reports/2026-10-16-gemma31.json"
+      "evidence_reference": "reports/2026-10-16-gemma31.json",
+      "checklist_evidence": {
+        "long_context": {
+          "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
+          "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+        }
+      }
     },
     {
       "roster_id": "M07",
@@ -331,7 +355,7 @@
         "native_response": "observed-see-report",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
+        "long_context": "At 9,974 actual tokens, the balanced 30B profile returned six facts and the correct 120 count. READY and the read inventory failed. Larger occupied cases and live editor grading remain open.",
         "useful_precision_and_settings": "partial-or-not-tried",
         "model_specific_usp": "partial-or-not-tried",
         "live_vscode_latest": "not-tried",
@@ -340,7 +364,13 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-11-09-qwen3-coder30/2026-11-09-qwen3-coder30-v0.11.0.md",
-      "evidence_reference": "reports/2026-10-15-campaign.md"
+      "evidence_reference": "reports/2026-10-15-campaign.md",
+      "checklist_evidence": {
+        "long_context": {
+          "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
+          "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+        }
+      }
     },
     {
       "roster_id": "M08",
@@ -379,7 +409,7 @@
         "native_response": "observed-see-report",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
+        "long_context": "At 17,277 actual tokens, Kimi Linear Q4 f16 KV recovered all six facts and reread the changed file, but reported 242 instead of 120. Larger occupied cases and live editor grading remain open.",
         "useful_precision_and_settings": "partial-or-not-tried",
         "model_specific_usp": "partial-or-not-tried",
         "live_vscode_latest": "not-tried",
@@ -388,7 +418,13 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-11-09-kimi-linear-48b/2026-11-09-kimi-linear-48b-v0.11.0.md",
-      "evidence_reference": "reports/2026-10-15-campaign.md"
+      "evidence_reference": "reports/2026-10-15-campaign.md",
+      "checklist_evidence": {
+        "long_context": {
+          "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
+          "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+        }
+      }
     },
     {
       "roster_id": "M09",
@@ -427,7 +463,7 @@
         "native_response": "observed-see-report",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
-        "long_context": "partial-or-not-tried",
+        "long_context": "The 80B Q4 recovery profile passed the 120-record task at 10,102 actual tokens in 1,177.59 s. The first native profile stopped on the ledger turn. The 640-record and current editor trials remain open.",
         "useful_precision_and_settings": "partial-or-not-tried",
         "model_specific_usp": "partial-or-not-tried",
         "live_vscode_latest": "not-tried",
@@ -436,7 +472,13 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-11-09-qwen3-coder-next80/2026-11-09-qwen3-coder-next80-v0.11.0.md",
-      "evidence_reference": "reports/2026-10-16-coder-next.json"
+      "evidence_reference": "reports/2026-10-16-coder-next.json",
+      "checklist_evidence": {
+        "long_context": {
+          "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
+          "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+        }
+      }
     },
     {
       "roster_id": "M10",
@@ -3189,7 +3231,7 @@
         "long_context": "The 12,267-token supplied-history cohort completed cold, repeat, edited-rule and omission controls. At 6,236 input tokens, four checkpoints at 1,024-token spacing reused 3,009 of 3,027 common-prefix tokens and preserved the edited rule and all source mappings. Larger occupied inputs and editor retention remain open.",
         "useful_precision_and_settings": "The matched Q4 archive has four complete finals with high/512 versus one without the explicit reasoning ceiling. Frozen behavior and format results differ by task. The full local IQ4_NL lookup-table digest matches the publisher's standalone table. Compiled same-table loading, the fixed-table Q4/Q5/Q6 comparison and the native effort sweep remain open.",
         "model_specific_usp": "incomplete: 12/12 screenshot fields, 6/6 deterministic Indic checks and 9/9 isolated bilingual code checks. Image omission was detected but raw JSON failed. Video is pending",
-        "live_vscode_latest": "Continue completed all six analysis items on four byte-exact attachments. The later accepted save passed all six independent merge groups. The same-chat reread and save wait in the active serial queue, with a 7 GiB minimum admission. Copilot remains open.",
+        "live_vscode_latest": "A real Continue save passed all six isolated merge checks. The new source-freshness replay is queued behind LFM3 and compact Qwen. The changed-rule result and Copilot save remain open.",
         "seeds_and_held_out": "not-tried",
         "report_retirement_review": "incomplete: model report and ledger published with current limitations. Verified Q4 shards remain installed for the active comparisons",
         "full_checklist_complete": false
@@ -3215,8 +3257,8 @@
           "evidence_sha256": "7e659a84e963a58380b588dcf1de20e1c3f4e6c721ee994f5f6063819c98e87c"
         },
         "live_vscode_latest": {
-          "evidence_reference": "reports/2026-12-13-priority-checks-after-lfm3-queue.json",
-          "evidence_sha256": "d1e0fb6a3d10fb49de42bf16160ee7f2abf0e8da74e8506feff0ff11ed0dd4e1"
+          "evidence_reference": "reports/2026-12-11-qwen4-continue-exact-saved-merge-behavior.json",
+          "evidence_sha256": "bb4331f7c57b17e33c3ca28c8d0389c347f9edbc20cd84073a1c83f5f8bcda9c"
         }
       }
     },

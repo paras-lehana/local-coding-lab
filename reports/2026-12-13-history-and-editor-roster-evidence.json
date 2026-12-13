@@ -1,0 +1,242 @@
+{
+  "scope": "Reconcile exact historical linked-history results and a real saved editor grade with eight roster checklists.",
+  "archive_recheck": {
+    "published_archive_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a",
+    "independent_rerun_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a",
+    "identical_file_bytes": true,
+    "verified_archived_runs": 30
+  },
+  "original_roster_sha256": "0f911ebc020d8334ee3f6b67fe076408ce15a8d54bd2d8da85a0f1bcbdb78e66",
+  "new_roster_sha256": "92f6ea497934d5c733e3e884a3d9b145fd2bfc7b73c1697520a079304d80bea6",
+  "distinct_checklist_reports_before": 83,
+  "distinct_checklist_reports_after": 85,
+  "distinct_response_reports_verified": 53,
+  "native_checkpoints_observed": 58,
+  "expanded_checklists_open": 58,
+  "highlighted_runs": {
+    "M03": {
+      "archive": "2026-10-15-campaign/qwen-cache2048-finalist/context-large-unrestricted",
+      "expected_count": 640,
+      "status": "completed",
+      "peak_input": 52030,
+      "first_followup_cached": 51565,
+      "wall_seconds": 365.375,
+      "inside_1200_seconds": true,
+      "whole_contract": true,
+      "reported_count": 640
+    },
+    "M04": {
+      "archive": "2026-10-15-campaign/gemma26-64k-followup/context-large-v1",
+      "expected_count": 640,
+      "status": "completed",
+      "peak_input": 52231,
+      "first_followup_cached": 51086,
+      "wall_seconds": 631.5629999999983,
+      "inside_1200_seconds": true,
+      "whole_contract": true,
+      "reported_count": 640
+    },
+    "M05": {
+      "archive": "2026-10-15-campaign/glm47-q4-balanced/context-v1",
+      "expected_count": 120,
+      "status": "completed",
+      "peak_input": 11396,
+      "first_followup_cached": 11177,
+      "wall_seconds": 259.8590000000004,
+      "inside_1200_seconds": true,
+      "whole_contract": true,
+      "reported_count": 120
+    },
+    "M06": {
+      "archive": "2026-10-16-expansion/gemma31-publisher64-public/context-v1",
+      "expected_count": 120,
+      "status": "completed",
+      "peak_input": 10133,
+      "first_followup_cached": 0,
+      "wall_seconds": 2029.0309999999881,
+      "inside_1200_seconds": false,
+      "whole_contract": true,
+      "reported_count": 120
+    },
+    "M09": {
+      "archive": "2026-10-16-expansion/coder-next-recovery64-public/context-v1",
+      "expected_count": 120,
+      "status": "completed",
+      "peak_input": 10102,
+      "first_followup_cached": 9937,
+      "wall_seconds": 1177.5939999999973,
+      "inside_1200_seconds": true,
+      "whole_contract": true,
+      "reported_count": 120
+    },
+    "M04-count-failure": {
+      "archive": "2026-10-15-campaign/gemma26-64k-followup/context-extended-v1",
+      "expected_count": 320,
+      "status": "completed",
+      "peak_input": 26172,
+      "first_followup_cached": 25603,
+      "wall_seconds": 467.04699999999866,
+      "inside_1200_seconds": true,
+      "whole_contract": false,
+      "reported_count": 318
+    },
+    "M05-count-failures": [
+      {
+        "archive": "2026-10-15-campaign/glm47-q4-f16/context-v1",
+        "expected_count": 120,
+        "status": "completed",
+        "peak_input": 9634,
+        "first_followup_cached": 9415,
+        "wall_seconds": 153.84400000000005,
+        "inside_1200_seconds": true,
+        "whole_contract": false,
+        "reported_count": 243
+      },
+      {
+        "archive": "2026-10-15-campaign/glm47-q5-balanced/context-v1",
+        "expected_count": 120,
+        "status": "completed",
+        "peak_input": 10168,
+        "first_followup_cached": 9831,
+        "wall_seconds": 213.25,
+        "inside_1200_seconds": true,
+        "whole_contract": false,
+        "reported_count": 243
+      },
+      {
+        "archive": "2026-10-15-campaign/glm47-q6-balanced/context-v1",
+        "expected_count": 120,
+        "status": "completed",
+        "peak_input": 10137,
+        "first_followup_cached": 9736,
+        "wall_seconds": 261.07800000000134,
+        "inside_1200_seconds": true,
+        "whole_contract": false,
+        "reported_count": 242
+      }
+    ],
+    "M09-interrupted": {
+      "archive": "2026-10-16-expansion/coder-next-noprefetch64-public/context-v1",
+      "expected_count": 120,
+      "status": "worker_error",
+      "peak_input": 657,
+      "first_followup_cached": null,
+      "wall_seconds": 383.3590000000113,
+      "inside_1200_seconds": false,
+      "whole_contract": null,
+      "reported_count": null
+    },
+    "M07": {
+      "archive": "2026-10-15-campaign/qwencoder30-balanced/context-v1",
+      "expected_count": 120,
+      "status": "completed",
+      "peak_input": 9974,
+      "first_followup_cached": 9808,
+      "wall_seconds": 96.625,
+      "inside_1200_seconds": true,
+      "whole_contract": false,
+      "reported_count": 120
+    },
+    "M08": {
+      "archive": "2026-10-15-campaign/kimi-linear-q4-f16/context-v1",
+      "expected_count": 120,
+      "status": "completed",
+      "peak_input": 17277,
+      "first_followup_cached": 17101,
+      "wall_seconds": 236.125,
+      "inside_1200_seconds": true,
+      "whole_contract": false,
+      "reported_count": 242
+    }
+  },
+  "editor_queue": {
+    "evidence_reference": "reports/2026-12-13-qwen4-editor-latest-rule-runner-queued.json",
+    "evidence_sha256": "11e6be39404b76b2c379588f486b99f8dc15f65ff292acbaee80589842922dda"
+  },
+  "checklist_changes": {
+    "M03": {
+      "axis": "long_context",
+      "prior_selection": null,
+      "prior_status": "partial-or-not-tried",
+      "new_selection": {
+        "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
+        "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+      },
+      "new_status": "Q4 with a 2,048 MiB expert cache passed the 640-record linked-history task at 52,030 actual tokens in 365.38 s. Larger occupied editor context and same-task repeatability remain open."
+    },
+    "M04": {
+      "axis": "long_context",
+      "prior_selection": null,
+      "prior_status": "partial-or-not-tried",
+      "new_selection": {
+        "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
+        "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+      },
+      "new_status": "64K QAT passed the 640-record linked-history task at 52,231 actual tokens in 631.56 s. The separate 320-record run returned 318. Live changed-rule editor and broader context controls remain open."
+    },
+    "M05": {
+      "axis": "long_context",
+      "prior_selection": null,
+      "prior_status": "partial-or-not-tried",
+      "new_selection": {
+        "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
+        "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+      },
+      "new_status": "Balanced UD-Q4 passed the 120-record task at 11,396 actual tokens. The Q4 f16-KV, Q5 and Q6 profiles recovered all six facts but reported 243, 243 and 242. Larger occupied context and the live editor remain open."
+    },
+    "M06": {
+      "axis": "long_context",
+      "prior_selection": null,
+      "prior_status": "partial-or-not-tried",
+      "new_selection": {
+        "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
+        "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+      },
+      "new_status": "Dense QAT passed the 120-record task at 10,133 actual tokens in the extended 2,029.03 s trial. The first follow-up reused zero tokens. No larger-record completion is recorded in this cohort."
+    },
+    "M07": {
+      "axis": "long_context",
+      "prior_selection": null,
+      "prior_status": "partial-or-not-tried",
+      "new_selection": {
+        "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
+        "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+      },
+      "new_status": "At 9,974 actual tokens, the balanced 30B profile returned six facts and the correct 120 count. READY and the read inventory failed. Larger occupied cases and live editor grading remain open."
+    },
+    "M08": {
+      "axis": "long_context",
+      "prior_selection": null,
+      "prior_status": "partial-or-not-tried",
+      "new_selection": {
+        "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
+        "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+      },
+      "new_status": "At 17,277 actual tokens, Kimi Linear Q4 f16 KV recovered all six facts and reread the changed file, but reported 242 instead of 120. Larger occupied cases and live editor grading remain open."
+    },
+    "M09": {
+      "axis": "long_context",
+      "prior_selection": null,
+      "prior_status": "partial-or-not-tried",
+      "new_selection": {
+        "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
+        "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+      },
+      "new_status": "The 80B Q4 recovery profile passed the 120-record task at 10,102 actual tokens in 1,177.59 s. The first native profile stopped on the ledger turn. The 640-record and current editor trials remain open."
+    },
+    "M53": {
+      "axis": "live_vscode_latest",
+      "prior_selection": {
+        "evidence_reference": "reports/2026-12-13-priority-checks-after-lfm3-queue.json",
+        "evidence_sha256": "d1e0fb6a3d10fb49de42bf16160ee7f2abf0e8da74e8506feff0ff11ed0dd4e1"
+      },
+      "prior_status": "Continue completed all six analysis items on four byte-exact attachments. The later accepted save passed all six independent merge groups. The same-chat reread and save wait in the active serial queue, with a 7 GiB minimum admission. Copilot remains open.",
+      "new_selection": {
+        "evidence_reference": "reports/2026-12-11-qwen4-continue-exact-saved-merge-behavior.json",
+        "evidence_sha256": "bb4331f7c57b17e33c3ca28c8d0389c347f9edbc20cd84073a1c83f5f8bcda9c"
+      },
+      "new_status": "A real Continue save passed all six isolated merge checks. The new source-freshness replay is queued behind LFM3 and compact Qwen. The changed-rule result and Copilot save remain open."
+    }
+  },
+  "new_native_requests": 0
+}

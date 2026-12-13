@@ -3,7 +3,8 @@
 **13 December · regrade the original tool-history wire.**
 The first archived 120-record run stopped at the ledger request with an
 empty stream. The separate recovery profile finished at 10,102 peak
-input tokens in 1,177.59 s, with all facts and correct count.
+input tokens in 1,177.59 s, with all six facts, the correct count and
+the full read-inventory contract. The 640-record trial is open.
 [Matched evidence](../../../reports/2026-12-13-archived-long-history-verification.md)
 
 Reconciled 9 November 2026 from Claude's configuration inventory and the linked

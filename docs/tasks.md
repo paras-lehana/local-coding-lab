@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · reconcile exact native history with eight checklists.**
+The offline verifier reproduced all 30 archived runs byte for byte.
+Seven long-context checklist entries now link the exact evidence. The
+GLM model report now records the balanced Q4 pass and the three count
+failures. Qwen4's editor checklist points to the accepted save that
+passed all six isolated groups. The live reread remains queued.
+[Exact evidence and selections](../reports/2026-12-13-history-and-editor-roster-evidence.json)
+
 **13 December · connect the revised grader to Qwen4's live runner.**
 The new owned Continue observer waits for the LFM3, compact context
 and compact output-cap lanes to close. It retains two fresh admission

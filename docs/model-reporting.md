@@ -1,5 +1,13 @@
 # Evidence records for every model
 
+**13 December · attach archived history and real editor evidence.**
+Reproduced the 30 archived history results byte for byte. Seven model
+checklists now identify their measured context result, including the
+80B Coder-Next recovery and the extended 31B Gemma pass. The GLM
+record now separates its balanced Q4 pass from three count errors.
+Qwen4's editor checklist points to the verified 6/6 saved-file grade
+and records the new reread as queued. [Eight checklist updates](../reports/2026-12-13-history-and-editor-roster-evidence.json)
+
 **13 December ? refresh the Qwen3.5 0.8B Q4 checklist.**
 The roster now pins the five native qualification replies, the frozen
 coding verdicts and the registered larger-output controls. Ten coding

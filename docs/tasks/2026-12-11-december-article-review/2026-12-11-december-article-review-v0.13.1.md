@@ -2,6 +2,13 @@
 
 ## Latest status and resume order
 
+**13 December, 21:23 IST.** The raw history audit reproduced all 30
+archived outcomes byte for byte. Seven model checklists now link the
+measured long-context evidence. The Qwen4 editor checklist points to
+the real 6/6 saved-code grade and carries the pending same-chat reread.
+The ledger has 58 response-observed identities, and all expanded
+checklists retain open cases. [Evidence reconciliation](../../../reports/2026-12-13-history-and-editor-roster-evidence.json)
+
 **13 December, 21:16 IST.** The Qwen4 Continue save and changed-rule
 observer is live behind the primary LFM3 comparison, compact context
 ladder and compact Q4 output replays. It uses the reviewed **8K CPU q8_0**
