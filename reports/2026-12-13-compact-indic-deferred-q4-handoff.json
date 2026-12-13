@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-13",
+  "scope": "Compact Q6/Q8 Indic admission closure and verified Qwen3.5 0.8B Q4 successor handoff",
+  "closure": {
+    "pid": 76236,
+    "outcome": "capacity-deferred",
+    "native_attempts": 0,
+    "sample_count": 900,
+    "peak_available_ram_bytes": 2436861952,
+    "terminal_sample": {
+      "available_ram_bytes": 1639964672,
+      "available_commit_bytes": 15183740928,
+      "time": "2026-12-13T17:15:01.897568+05:30"
+    },
+    "ram_entry_gib": 6,
+    "terminal_receipt_sha256": "83081da66921b030f3dd0a1a9a0417139c249349bebb9d612ae60ae3b82b1422",
+    "sample_log_sha256": "5e652b5c93fd46c46ed74a76549ec434f303706742d14a4066d3029224ef28c0"
+  },
+  "live_successor": {
+    "pid": 71856,
+    "registered_wrapper_sha256": "bfd9b0a0d74c63288e76f21488ef36b8085c57617ac7ada74acc63c8f4d68ccd",
+    "registration_sha256": "27d57ea48951adf9648244098f76abfc31171e3568f472bb621ef74f324d8e27",
+    "evidence_receipt_sha256": "1ed4fde29dded61a384ff90d4033e3d5b8c9846b9ce6944fd1377f49ddc5dd38",
+    "already_admitted": false,
+    "native_requests": 0,
+    "observed_samples": 8,
+    "latest_sample": {
+      "available_ram_bytes": 1627938816,
+      "available_commit_bytes": 15231561728,
+      "time": "2026-12-13T17:16:10.436716+05:30"
+    },
+    "memory_floors": {
+      "load_min_ram_free_gib": 6,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "native_context_tokens": 16384,
+    "planned_cases": [
+      "greeting",
+      "1024-cold",
+      "1024-repeat",
+      "1024-middle-edit",
+      "1024-omitted-history"
+    ]
+  }
+}

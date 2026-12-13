@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December 17:15 IST · verify the compact Indic deadline and handoff.**
+The Q6/Q8 observer closed after 900 admission samples, with 2.27 GiB
+peak against the 6 GiB entry floor and zero native attempts. The
+Qwen3.5-0.8B Q4 observer accepted its exact terminal receipt and
+began its own admission checks for the greeting and four occupied
+context cases.
+[Verified successor and exact stop receipt](../reports/2026-12-13-compact-indic-deferred-q4-handoff.json)
+
 **13 December · bind file-read credit to the correct tool turn.**
 Reproduced ambiguous responses that previously activated the larger
 final-answer budget. The hardened verifier and six new regression
