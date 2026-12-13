@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-13",
+  "scope": "One bounded Windows working-set trim of ten waiting lab controllers",
+  "native_waiter_registration_sha256": "a4270ec196de948fc1115fba4aae5fd684396e8d43bf7446ed147cba1450be54",
+  "operation": "K32EmptyWorkingSet through creation-time verified handles to childless lab-owned processes",
+  "had_inference_engine_at_checks": false,
+  "owner_applications_terminated": 0,
+  "selected_processes_terminated": 0,
+  "active_native_or_grading_samplers_touched": 0,
+  "standby_list_changed": false,
+  "host_available_ram_bytes_before": [
+    1560162304,
+    1581350912,
+    1593937920
+  ],
+  "immediate_selected_working_set_reduction_bytes": 435703808,
+  "sum_selected_private_commit_before_bytes": 330395648,
+  "sum_selected_private_commit_after_bytes": 330395648,
+  "follow_up": [
+    {
+      "elapsed_seconds": 0.0,
+      "host_available_ram_bytes": 1757634560,
+      "sum_selected_working_sets_bytes": 3252224
+    },
+    {
+      "elapsed_seconds": 2.0,
+      "host_available_ram_bytes": 1776660480,
+      "sum_selected_working_sets_bytes": 6840320
+    },
+    {
+      "elapsed_seconds": 8.0,
+      "host_available_ram_bytes": 1795985408,
+      "sum_selected_working_sets_bytes": 11165696
+    },
+    {
+      "elapsed_seconds": 15.0,
+      "host_available_ram_bytes": 1714589696,
+      "sum_selected_working_sets_bytes": 17481728
+    }
+  ],
+  "selected_processes": [
+    {
+      "scope": "2026-12-13-compact-precision-frozen-coding",
+      "rss_before_bytes": 36274176,
+      "rss_immediately_after_bytes": 0,
+      "private_commit_before_bytes": 25919488,
+      "private_commit_after_bytes": 25919488
+    },
+    {
+      "scope": "2026-12-13-compact-file-probe-matched-r2",
+      "rss_before_bytes": 39645184,
+      "rss_immediately_after_bytes": 0,
+      "private_commit_before_bytes": 28475392,
+      "private_commit_after_bytes": 28475392
+    },
+    {
+      "scope": "2026-12-13-compact-qwen-matched-vision",
+      "rss_before_bytes": 38932480,
+      "rss_immediately_after_bytes": 0,
+      "private_commit_before_bytes": 27496448,
+      "private_commit_after_bytes": 27496448
+    },
+    {
+      "scope": "2026-12-13-compact-indic-bounded-thinking",
+      "rss_before_bytes": 39403520,
+      "rss_immediately_after_bytes": 0,
+      "private_commit_before_bytes": 29302784,
+      "private_commit_after_bytes": 29302784
+    },
+    {
+      "scope": "2026-12-13-qwen35-08b-q4-matched-cpu",
+      "rss_before_bytes": 35311616,
+      "rss_immediately_after_bytes": 0,
+      "private_commit_before_bytes": 24838144,
+      "private_commit_after_bytes": 24838144
+    },
+    {
+      "scope": "2026-12-13-qwen35-08b-q4-full-matched",
+      "rss_before_bytes": 39936000,
+      "rss_immediately_after_bytes": 0,
+      "private_commit_before_bytes": 30126080,
+      "private_commit_after_bytes": 30126080
+    },
+    {
+      "scope": "2026-12-13-qwen35-08b-occupied-context-jobs",
+      "rss_before_bytes": 39268352,
+      "rss_immediately_after_bytes": 0,
+      "private_commit_before_bytes": 28794880,
+      "private_commit_after_bytes": 28794880
+    },
+    {
+      "scope": "2026-12-13-lfm3-matched-package-real-tools",
+      "rss_before_bytes": 55132160,
+      "rss_immediately_after_bytes": 0,
+      "private_commit_before_bytes": 44691456,
+      "private_commit_after_bytes": 44691456
+    },
+    {
+      "scope": "2026-12-13-lfm3-final-budget-after-matched-tools",
+      "rss_before_bytes": 54820864,
+      "rss_immediately_after_bytes": 0,
+      "private_commit_before_bytes": 44453888,
+      "private_commit_after_bytes": 44453888
+    },
+    {
+      "scope": "2026-12-13-priority-checks-after-lfm3-budget",
+      "rss_before_bytes": 56979456,
+      "rss_immediately_after_bytes": 0,
+      "private_commit_before_bytes": 46297088,
+      "private_commit_after_bytes": 46297088
+    }
+  ],
+  "existing_grader_entry_ram_gib": 4.5,
+  "existing_native_entry_ram_gib": 6,
+  "grading_candidate_executed": false,
+  "native_model_requests": 0,
+  "measurement_boundary": "Working sets may contain shared pages. Process working-set reduction is not host-wide uniquely freed memory. Host RAM samples include unrelated desktop activity."
+}

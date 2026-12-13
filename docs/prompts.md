@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · check how much RAM the waiting lab helpers can safely
+release.** Verified all ten process identities and idle state before
+trimming their working sets. Retained each process's immediate sampled
+working set and commit, plus four host samples over 15 seconds. The
+observed headroom remained below both thresholds and neither observer
+dispatched.
+[Memory recovery measurement and limits](../reports/2026-12-13-idle-queue-working-set-trim.json)
+
 **13 December · continue the checklist while compact Q8 waits.** Verified
 the live queue and found an independent path for the archived Qwen3-8B
 worker-pool grade at its existing lower RAM requirement. Reused the

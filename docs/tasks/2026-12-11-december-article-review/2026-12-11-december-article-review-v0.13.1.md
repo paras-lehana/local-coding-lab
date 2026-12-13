@@ -25,6 +25,16 @@ reports**. **Zero expanded checklists are complete.**
 
 ### Additions to the experiment order
 
+**13 December 07:25 IST · measure recoverable RAM from idle bench helpers.**
+Trimmed ten verified, childless lab waiters once through creation-time
+checked Windows process handles. Their summed working sets fell by
+**415.5 MiB** immediately. The highest host reading in the next 15 seconds
+was **1.67 GiB**, about **193 MiB** above the highest of the three preceding
+samples. Private commit stayed at **315.09 MiB** for the selected processes.
+Both live samplers and the desktop apps remained active. The observed
+host headroom still fell below the **4.5 GiB** grader and **6 GiB** native
+entry floors. [Before, after and follow-up samples](../../../reports/2026-12-13-idle-queue-working-set-trim.json)
+
 **13 December 07:21 IST · allow a short isolated grade during the Q8 wait.**
 The archived Qwen3-8B Q4 worker-pool grade can use an idle window from
 **4.50 GiB** available RAM up to **5.10 GiB**. The native compact Q8 test

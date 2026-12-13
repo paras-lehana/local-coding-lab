@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · test safe memory recovery on the live queue.** One bounded
+trim of ten idle lab helpers reduced their combined working sets by
+**415.5 MiB**. The host peaked at **1.67 GiB** available during the 15-second
+follow-up, below both entry thresholds. Private commit was unchanged.
+The active Q8 and 8B grading observers remained live. Desktop applications
+and the system standby list were untouched.
+[Exact process and host samples](../reports/2026-12-13-idle-queue-working-set-trim.json)
+
 **13 December · let the 8B archive grader use the lower-memory window.**
 The compact Q8 process is still sampling. A verified 8B grading observer
 can use the **4.5 to 5.1 GiB** idle band while native admission requires
