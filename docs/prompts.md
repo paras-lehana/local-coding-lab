@@ -7474,3 +7474,14 @@ passed. Verified that the waiting observer and batch predecessor were
 live, with zero native requests from this new scope. The tests leave the
 original output limits and pending native behavior grades intact.
 [Registration](../reports/2026-12-14-lfm3-inventory-worker-native-registration.md)
+
+
+## 2026-12-14 — Compare archived worker-pool settlement across models
+
+Rebound 19 exact native responses to the previous frozen evidence and
+replayed 18 distinct sources in the pinned QuickJS guest. Sixteen sources
+spanning 17 deployments got a settlement verdict. Twelve ledger rows were
+added and five previous selections were reproduced. An exact trim of the
+queued LFM3 observer reduced its reported working set 55.67 MiB while
+preserving private commit and the live process. No new model requests.
+[Archive results](../reports/2026-12-14-worker-pool-settlement-archive-extension.md)

@@ -1,5 +1,11 @@
 # December articles, current leaders and next experiments
 
+**14 December · compare worker-pool settlement across 19 deployments.**
+Dhir 2B Q4's **9/11** frozen result was **1/3** on the supplemental
+fixture. The earlier Flint reply remains the sole **3/3**.
+LFM3's new observer stayed live after trimming its idle working set.
+[Grading and memory measurements](../../../reports/2026-12-14-worker-pool-settlement-archive-extension.md)
+
 **14 December · add a native follow-up for the LFM3 draft findings.**
 The live successor compares the source-only instruction and a larger
 output cap in four arms. It follows the six batch comparisons and
@@ -90,7 +96,7 @@ balances, validation precedence and request preservation after rejection.
 
 ## Current state and next run
 
-There are **58/58 native-response checkpoints**, **2,320 sealed attempts**
+There are **58/58 native-response checkpoints**, **2,332 sealed attempts**
 and **1,891 configurations**. All 58 expanded checklists retain open cases.
 The primary compact Qwen context observer recorded **474 samples**, a
 **4.91 GiB** peak against **6 GiB** required, and zero launches. The

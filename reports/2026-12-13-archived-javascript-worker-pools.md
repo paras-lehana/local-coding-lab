@@ -1,5 +1,10 @@
 # JavaScript worker-pool outcomes across 19 deployments
 
+**14 December follow-up.** The supplemental virtual-time comparison
+graded 17 of these exact replies. Two JavaScript loads failed. No graded
+reply rejected promptly while a peer was unresolved.
+[All supplemental results](2026-12-14-worker-pool-settlement-archive-extension.md)
+
 Eleven archived deployments returned all eleven frozen check verdicts. Two
 failed at the evaluator's compile/load step, and six returned no check
 verdict. Every original request used the same frozen worker-pool prompt and

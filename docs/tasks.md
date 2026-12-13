@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · extend archived worker-pool settlement.**
+Seventeen of 19 deployments received three-check verdicts. None
+passed the pending-peer rejection check. The new LFM3 observer stayed
+live after a **55.67 MiB** working-set trim with identical private
+commit. [Exact grading and RAM evidence](../reports/2026-12-14-worker-pool-settlement-archive-extension.md)
+
 **14 December · queue native LFM3 inventory and worker-pool retries.**
 The live observer follows the six LFM3 batch arms. Four conditions
 cross the source-only instruction with reply caps of 3,072 and 4,096.

@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**14 December · extend the worker-pool settlement comparison.**
+The matrix contains **2,332 sealed attempts across 1,891 configurations**.
+Twelve rows gain supplemental behavior verdicts from exact terminal
+source. [Current tables](../reports/2026-12-14-experiment-tables-js-pool-extension-v1/index.md)
+· [Page manifest](../reports/2026-12-14-experiment-tables-js-pool-extension-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-worker-pool-settlement-archive-adoption.json)
+
 **14 December · replay LFM3 inventory and worker-pool drafts.**
 The matrix has **2,320 sealed attempts across 1,891 configurations**.
 The additions record two exact output-limited streams and preserve their
