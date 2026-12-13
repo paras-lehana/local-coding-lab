@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · test cache implementations with exact integer clocks.**
+The supplemental fixture checked five deterministic cases against the
+thirteen distinct sources from the 15 top frozen deployments.
+Qwen4 Q4 high/512 rounded two valid integer inputs and expired early.
+[Isolated clock results](../reports/2026-12-14-ttl-clock-boundaries.md)
+
 **14 December · run the held-out FIM cases on both original insertions.**
 Two distinct Python guests reused the exact archived model answers
 and the frozen prefix and suffix. Each Coder variant passed four

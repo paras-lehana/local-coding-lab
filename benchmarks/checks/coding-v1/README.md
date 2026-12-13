@@ -40,3 +40,8 @@ answers require source review followed by the isolated process described in
 [the grading guide](../../../docs/grading.md). Preserve partial answers as
 unscored. The default four-question Dhir screen and its output budget form a
 separate diagnostic cohort; they are not a complete twelve-task result.
+
+The separate [TTL clock-boundary module](ttl_clock_boundaries.py) checks
+fractional ticks, exact large-integer expiry, eviction and replacement
+on reviewed implementations in the isolated Python guest.
+[Example results and controls](../../../reports/2026-12-14-ttl-clock-boundaries.md)

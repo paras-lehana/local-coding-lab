@@ -2,6 +2,13 @@
 
 ## Latest status and resume order
 
+**14 December · compare exact cache clocks.**
+The Qwen4 Q4 high/512 cache reply passed 3/5 supplemental cases.
+It lost integer precision while the other 14 perfect frozen
+deployments passed all five. The native compact output replay is
+still first, followed by Qwen4's editor and cache comparisons.
+[Clock and eviction diagnoses](../../../reports/2026-12-14-ttl-clock-boundaries.md)
+
 **14 December · grade the archived autocomplete outputs.**
 Coder 7B and 14B each passed **4/10** held-out equality cases under
 isolated execution. Their original frozen **6/11** results retain

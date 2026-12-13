@@ -1,5 +1,11 @@
 # Evidence records for every model
 
+**14 December · record clock and expiry outcomes for nine model identities.**
+Fifteen exact deployments with 34/34 original cache results now have
+five supplemental checks apiece. The broader coding and editor
+checklists retain their separate status.
+[Checklist pins and measurements](../reports/2026-12-14-ttl-clock-boundaries-adoption.json)
+
 **14 December · pin both archived FIM equality verdicts.**
 The Coder 7B and 14B common coding records now identify their
 independent 4/10 held-out result. Both keep their frozen coding

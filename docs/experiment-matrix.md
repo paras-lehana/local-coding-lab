@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**14 December · add deterministic TTL cache clock checks.**
+Fifteen original configurations now have five case verdicts and an
+aggregate result. The ledger has **2,163 attempts across 1,891
+configurations**, preserving all 2,148 earlier attempt seals.
+[Current tables](../reports/2026-12-14-experiment-tables-ttl-clock-boundaries-v1/index.md)
+· [Page manifest](../reports/2026-12-14-experiment-tables-ttl-clock-boundaries-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-ttl-clock-boundaries-adoption.json)
+
 **14 December · add the two isolated FIM equality results.**
 The exact 7B and 14B deployments each have ten case verdicts and an
 aggregate grade. The earlier captures also establish 7B's native

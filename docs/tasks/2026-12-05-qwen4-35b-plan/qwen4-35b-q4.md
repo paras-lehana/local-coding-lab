@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · check exact TTL clock precision.** The four-expert
+high/512 implementation passed 3/5 supplemental cases. It cast the
+lifetime to float and expired values early in both integer cases.
+The original 34/34 behavior grade remains recorded.
+[Targeted cases across fifteen deployments](../../../reports/2026-12-14-ttl-clock-boundaries.md)
+
 **14 December · supplemental dependency resolution.** The four-expert
 Q4 high answer passed all four cases. It preserved caller data and
 handled a 1,250-task chain, duplicate prerequisites, Unicode order and

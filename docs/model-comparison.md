@@ -1,5 +1,11 @@
 # Current model comparison
 
+**14 December · compare TTL expiry at integer precision boundaries.**
+Qwen4 Q4 high/512 passed **3/5**. Casting the lifetime to float
+caused early expiry in both large-integer cases. The other 14
+deployments passed all five. Each had passed **34/34** frozen checks.
+[Deterministic cases and exact deployments](../reports/2026-12-14-ttl-clock-boundaries.md)
+
 **14 December · test the archived 7B and 14B FIM insertions.**
 Both exact assemblies passed **4/10** held-out equality cases.
 They raised five type errors on unhashable inputs and discarded

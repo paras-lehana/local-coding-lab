@@ -1,5 +1,10 @@
 # Archived TTL/LRU cache behavior
 
+**Follow-up.** All 15 deployments with a perfect frozen score completed
+five supplemental clock and expiry cases. Qwen4 Q4 high/512 failed
+the two large-integer cases and the other 14 deployments passed all five.
+[Supplemental results](2026-12-14-ttl-clock-boundaries.md)
+
 The original task tests four invalid constructor inputs and thirty
 stateful traces. These receipts cover **57 original native requests**.
 **51** reached all behavior checks, and **six** stopped at source
