@@ -1,5 +1,12 @@
 # 2 December 2026 expanded model campaign
 
+**14 December ? complete the archived pagination holdout.** The
+new comparison tests both field-level errors and actual TypeScript
+module exports. It covers 23 configurations, including the recovered
+frozen TypeScript grade for LFM3 Q4. Three-seed inference and live
+editor coverage remain separate.
+[Model results and controls](../../../reports/2026-12-14-pagination-mixed-field-holdout-wasi.md)
+
 **14 December ? complete the archived SQLite schema holdout.**
 The 49 original configurations now carry separate five-case results
 for exact data and column names. The next native editor and cache

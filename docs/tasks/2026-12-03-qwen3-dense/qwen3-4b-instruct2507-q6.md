@@ -1,5 +1,11 @@
 # Qwen3-4B-Instruct-2507 Q6: strong supplied-context recall, unreliable coding
 
+**14 December ? TypeScript pagination holdout.** The archived
+Q6 Instruct answer passed **14/14** mixed-field runtime checks.
+The original strict compiler reported TS2322. Neither the
+parsePagination function nor the Result type was exported.
+[Exact comparison](../../../reports/2026-12-14-pagination-mixed-field-holdout-wasi.md)
+
 **14 December ? interval holdout.** The exact archived answer passed
 all 20 supplemental checks. It handled five interval shapes under
 small, large positive, large negative and trillion-unit scaling

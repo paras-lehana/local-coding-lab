@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**14 December ? add pagination field isolation and module exports.**
+The matrix has **2,277 sealed attempts across 1,891 configurations**.
+Twenty-three archived deployments gained scoped results. The LFM3 Q4
+row also has its verified original frozen 23/26 grade.
+[Current tables](../reports/2026-12-14-experiment-tables-pagination-holdout-v1/index.md)
+? [Page manifest](../reports/2026-12-14-experiment-tables-pagination-holdout-v1/manifest.json)
+? [Adoption receipt](../reports/2026-12-14-pagination-holdout-matrix-adoption.json)
+
 **14 December ? add SQLite reporting and interval schema diagnostics.**
 Five columns preserve read-only execution, correct rows, correct
 names, joint results and guest instruction-budget interruptions.

@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December ? replay TypeScript pagination and recover the LFM3 grade.**
+Qwen4 passed the 14 mixed-field cases, strict compilation and both
+exports. Qwen3 4B tied at runtime and failed the compiler and export
+requirements. The existing LFM3 **23/26** frozen verdict is now
+selected with its original hashes. [Exact archive](../reports/2026-12-14-pagination-mixed-field-holdout-wasi.md)
+
 **14 December ? verify archived SQLite row and column contracts.**
 Forty-eight exact queries made 240 calls on targeted fixtures.
 Qwen4 passed both five-case tasks, and GPT-OSS medium passed all five

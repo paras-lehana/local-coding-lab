@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**14 December ? check pagination with mixed valid and invalid fields.**
+Tested 21 unchanged TypeScript implementations under the pinned
+compiler and bounded QuickJS runtime. Preserved the earlier strict
+compiler, runtime, raw-format and source grades separately.
+[Full holdout and TypeScript export results](../reports/2026-12-14-pagination-mixed-field-holdout-wasi.md)
+
 **14 December ? continue the SQLite checklist with data and schema checks.**
 Replayed the archived reporting and interval queries against fixed
 database edge cases and checked the column description as well as

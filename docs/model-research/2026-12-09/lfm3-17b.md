@@ -1,5 +1,13 @@
 # LiquidAI LFM3-1.7B
 
+**14 December ? recover TypeScript and test the mixed-field cases.**
+The ledger now selects the original **23/26** for Q4 thinking off.
+The exact archived source passed **12/14** new runtime checks and
+exported neither pagination symbol. It accepted an unsafe integer
+string and a fractional page size. The original strict TypeScript
+compile emitted two TS1005 diagnostics.
+[Comparison and evidence](../../../reports/2026-12-14-pagination-mixed-field-holdout-wasi.md)
+
 **14 December ? queue the three QAD invoice formats.** Natural,
 generic JSON and typed JSON share the original prompt, working-set
 limit and budgets. The dedicated observer waits for the awake and

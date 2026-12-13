@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December ? TypeScript pagination holdout.** Q4 high passed
+**14/14** mixed-field runtime cases and exposed both requested
+exports. It is the only archived deployment to combine those
+results with strict compilation. Its original raw reply used
+a Markdown fence. [Exact TypeScript evidence](../../../reports/2026-12-14-pagination-mixed-field-holdout-wasi.md)
+
 **14 December ? SQLite schema and data holdout.** The exact archived
 Q4 high-effort queries passed 5/5 reporting and 5/5 interval cases
 for both rows and requested column names. The original responses
