@@ -1,5 +1,14 @@
 # Current model comparison
 
+**13 December · distinguish stateful cache behavior from source screening.**
+Fifteen deployments passed **34/34** across 57 original replies.
+Qwen3.5 4B Q6 GPU33 led the passing requests at **14.64 s** with
+a fenced reply. Dory 4B Q5 was the only unfenced 34/34 reply in
+the archive. Qwen4 Q4 high with the 512-token cap passed the frozen
+suite and a separate NaN TTL check. Six source-screened replies and
+five modified-evaluator diagnostics remain visible.
+[Cache behavior and exact settings](../reports/2026-12-13-archived-ttl-cache.md)
+
 **13 December · report interval correctness and input mutation separately.**
 Qwen4 35B Q4 passed **105/105**. Qwen3 4B Instruct Q6 passed **98/105**
 in **4.72 s** with two failures from input mutation. Coder 14B Q4

@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · recover the frozen cache behavior evidence.**
+Of 57 original replies, 51 reached every check and 15 passed all 34.
+Twenty replies rejected the constructor inputs and passed zero
+stateful traces. Qwen3.5 4B Q6 GPU33 returned a passing fenced answer
+in 14.64 s. The review preserved the original screening failures
+and five separate relaxed evaluator results.
+[Per-profile cache comparison](../reports/2026-12-13-archived-ttl-cache.md)
+· [Canonical adoption](../reports/2026-12-13-ttl-archive-matrix-adoption.json)
+
 **13 December · reconcile interval subtraction behavior.**
 Twenty-one original checker outcomes separate returned interval equality
 and unchanged inputs. Qwen4 Q4 remains the 105/105 reference. The

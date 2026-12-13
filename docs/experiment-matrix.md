@@ -1,5 +1,18 @@
 # Experiment coverage index
 
+**13 December · index frozen stateful cache grades.**
+Nine columns distinguish constructor validation, trace results, raw
+format and source screening. Fifty-seven original request snapshots
+were added, including four recovered settings. The ledger has
+**1,837 configurations, 2,033 snapshots and 484 columns**.
+All 1,976 earlier attempt seals and 444,062 prior
+explicit cells are preserved. Relaxed evaluator results remain in
+their own records.
+[Current configuration tables](../reports/2026-12-13-experiment-tables-ttl-archive-v1/index.md)
+· [Manifest](../reports/2026-12-13-experiment-tables-ttl-archive-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-13-ttl-archive-matrix-adoption.json)
+· [Cache comparison](../reports/2026-12-13-archived-ttl-cache.md)
+
 **13 December · expose interval results and input mutation.**
 Eight additional columns cover complete behavior, equal output, input
 mutation after correct output, other errors and unfenced delivery.

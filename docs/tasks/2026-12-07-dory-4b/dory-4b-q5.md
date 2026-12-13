@@ -1,5 +1,11 @@
 # NVIDIA Dory 4B Q5_K_M · Windows CPU comparison
 
+**13 December · frozen cache benchmark.** The original Q5 CPU reply
+was the only unfenced **34/34** implementation among 57 archived
+deployments. It took **211.67 s** and failed the separate NaN case by
+retaining the value after elapsed time.
+[Cache comparison](../../../reports/2026-12-13-archived-ttl-cache.md)
+
 **13 December · verify the file order in the 525-second archive.** Dory
 asked for the root, then the two instruction routers, then the three
 policies. Six exact file returns reached acknowledged requests, with three

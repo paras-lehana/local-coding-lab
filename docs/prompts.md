@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · bind the TTL/LRU test to its original receipts.**
+Verified 57 exact native requests and kept five print/import
+diagnostics separate. Constructor checks, stateful trace first
+failures and raw answer format have their own verdicts.
+[Original question, response and isolation pins](../reports/2026-12-13-archived-ttl-cache.json)
+
 **13 December · reconcile unchanged interval task receipts.**
 Bound 21 previously collected candidate answers to the frozen
 interval-subtraction prompt. Verified both ordered assertions without

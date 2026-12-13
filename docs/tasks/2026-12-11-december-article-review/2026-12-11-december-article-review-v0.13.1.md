@@ -1,5 +1,17 @@
 # December article review and experiment decisions
 
+## 13 December · cache task and reasoning settings
+
+The current matrix contains **1,837 settings and 2,033 evidence
+snapshots**. Qwen3.5 4B Q6 GPU33 provides the fastest passing cache
+implementation in this archive. Dory 4B Q5 produced the only unfenced
+34/34 reply. Qwen4 high with a 512-token reasoning ceiling also rejects
+NaN in a separate held-out case. Keep each original evaluator and
+whole-request budget visible. The completed Qwen3 8B GPU12K native
+and capped runs give a useful **34/34 versus 5/34** control.
+[Cache comparison](../../../reports/2026-12-13-archived-ttl-cache.md)
+· [Live experiment index](../../experiment-matrix.md)
+
 ## 13 December · recover interval results and input preservation
 
 The current matrix records **1,833 settings and 1,976 snapshots**.
