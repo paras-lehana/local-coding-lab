@@ -1,5 +1,17 @@
 # Experiment coverage index
 
+**13 December · show file retrieval and terminal-answer timing.** Four
+columns record the first backend event with all sources, remaining workflow
+time, first visible text in the terminal answer, and further reads after
+complete delivery. Five archived configurations have timing data. The
+other **1,806** rows show `not-tried`. Bolt thinking on reached its cap,
+so terminal-answer timing is marked `not-applicable` with the reason.
+The table contains **1,738 evidence snapshots across 1,811 configurations**
+and retains all **1,733** earlier seals and the selected grades.
+[Markdown and CSV pages](../reports/2026-12-13-experiment-tables-six-file-timeline-v1/index.md)
+· [Manifest](../reports/2026-12-13-experiment-tables-six-file-timeline-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-13-six-file-timeline-canonical-adoption.json)
+
 **13 December · distinguish Hindi translation and strict JSON.** The
 configuration table now shows both results on **11** archived deployments.
 It recovers Qwen3-1.7B Q6's original case and keeps all **1,722** earlier

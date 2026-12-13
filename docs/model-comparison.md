@@ -1,5 +1,13 @@
 # Current model comparison
 
+**13 December · compare file-answer timing by configuration.** The
+configuration matrix now displays all-source arrival, time remaining, final
+visibility and additional reads for five archived runs. Other configurations
+carry the default `not-tried` status for these measurements. Original fact
+and citation scores are preserved.
+[Configuration table](../reports/2026-12-13-experiment-tables-six-file-timeline-v1/index.md)
+· [Verified adoption](../reports/2026-12-13-six-file-timeline-canonical-adoption.json)
+
 **13 December · compare the time to actually see a grounded file answer.**
 On the known-path opening, capped Qwen4 began its final at **760.36 s** and
 kept **9/9 facts and 8/8 citations**. Qwen3.5-9B first emitted text at

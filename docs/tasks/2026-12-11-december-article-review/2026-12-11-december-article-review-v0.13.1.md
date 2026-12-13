@@ -6,7 +6,7 @@ Reread the lab's methodology, the eleven supplied pieces, and the current
 Qwen, Prism, Thinking Machines, Strata and Tandem publisher material. The
 [article ledger](../../../articles.md#9-december-2026--eleven-articles-on-local-coding)
 summarizes every piece and records what transfers to Windows. The lab has
-**58 of 58 tracked checkpoint identities with native replies**, **1,733 sealed
+**58 of 58 tracked checkpoint identities with native replies**, **1,738 sealed
 evidence snapshots across 1,811 configurations**, and **82 verified checklist
 reports**. **Zero expanded checklists are complete.**
 [Roster and report pins](../../../catalog/candidate-roster-50.json)
@@ -45,6 +45,10 @@ Qwen4, Bonsai and Bolt have their model weights on E:. The Qwen3.5-9B
 link resolves to the older C staging copy. Reverify it and restore the
 model physically to E: before its native replay.
 [Exact source delivery and phase timings](../../../reports/2026-12-13-six-file-answer-timeline-and-final-only-controls.json)
+
+The four phase measurements are indexed on the five original configurations.
+Earlier grades remain selected and every other row shows `not-tried` for
+these measures. [Updated matrix](../../../reports/2026-12-13-experiment-tables-six-file-timeline-v1/index.md).
 
 ### Current publisher revisions and next admitted runs
 

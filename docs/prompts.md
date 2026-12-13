@@ -1,5 +1,10 @@
 # Prompt log — Local Coding Lab
 
+**13 December · carry the file-answer timing into the configuration ledger.**
+Bound the five archived traces to their original deployed configurations and
+published the complete paged table. Model scores and live-run order stand.
+[Evidence adoption and exact table pins](../reports/2026-12-13-six-file-timeline-canonical-adoption.json)
+
 **13 December · measure where grounded answers spend their time.**
 Checked exact source returns and visibility in five archived runs. Prepared
 one controlled tool-choice change at the first fully grounded request for

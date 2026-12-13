@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · adopt the six-file timing measurements in the experiment matrix.**
+Added four columns and five archived evidence snapshots without changing
+any model grades. Independently verified all **1,733** earlier seals,
+**16,662** existing metric selections, and all 50 page hashes. Reversible
+compression recovered space from 11 inactive build outputs and the new
+table pages while preserving their bytes.
+[Updated table](../reports/2026-12-13-experiment-tables-six-file-timeline-v1/index.md)
+· [Adoption checks](../reports/2026-12-13-six-file-timeline-canonical-adoption.json)
+
 **13 December · split six-file latency into retrieval and final answer.**
 Replayed five archived wire traces and checked which request first carried
 all six exact files. Qwen4 and Bonsai reread a file after that point. Qwen3.5
