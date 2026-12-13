@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? queue the compact Qwen larger-reply comparison.** Wired the
+nine prepared packets to the same owned backend as the original benchmark.
+The worker verifies each quant's 2,048-token receipt and the live prompt
+before running its matched 4,096-token trial.
+[Verified observer and inputs](../reports/2026-12-13-compact-higher-output-native-queue.json)
+
 **13 December ? continue the compact Qwen precision checklist.**
 Checked every archived coding prompt before the next trial. The validated
 inputs make it possible to vary quantization and then the reply cap

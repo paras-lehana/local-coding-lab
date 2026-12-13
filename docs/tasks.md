@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December ? put the nine compact output-cap trials behind their baselines.**
+The observer acknowledged the exact Q4, Q6 and Q8 request plan. It waits
+for the original coding and priority lanes to close. Authored tests accept
+the pinned inputs and refuse changed templates, changed token vectors and
+changed baseline receipts before generation. Live model requests remain pending.
+[Queue registration and controls](../reports/2026-12-13-compact-higher-output-native-queue.json)
+
 **13 December ? calibrate the next three-quant coding comparison.**
 Reverified the tokenizer and template bytes shared by compact Q4, Q6
 and Q8, and all 36 alias-adjusted coding payloads. All twelve offline

@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-13",
+  "observed_at": "2026-12-13T10:37:19.845676+05:30",
+  "benchmark": "Qwen3.5-0.8B Q4_K_M/Q6_K/Q8_0 coding reply limit",
+  "state": "owned observer running and waiting for the existing baseline and priority lanes",
+  "observer_program_sha256": "a803c17732013cf78604ccad8c0139e75edff199404aa7a65a0028e1dc402e5f",
+  "observer_plan_sha256": "5be6c5bbe6c298ca057ae2e92ab633f6d59d008ba00e16401afa46b282f46956",
+  "observer_working_set_bytes": 23085056,
+  "standard_collector_sha256": "ec920a05d220f824cb2a50cc60d78f0817945c72ff59a596a16bdc48d54d4dd0",
+  "published_calibration_sha256": "31ea7d0fc688c61d9459f27b2ee6746fa74aa14e7b83b9279174dd6fc73d3b56",
+  "predecessors": {
+    "2026-12-13-compact-precision-frozen-coding": {
+      "plan_sha256": "d1dea6b94687d379d6a48f32271a637d9b41ffaebe2fcb25b85beb4c96d19181",
+      "waiting_sha256": "83aaef7ae2822d40b395bd094720c03c71103f92cd969cdf1b7100064d791423",
+      "controller_sha256": "ec920a05d220f824cb2a50cc60d78f0817945c72ff59a596a16bdc48d54d4dd0",
+      "observed_live": true
+    },
+    "2026-12-13-qwen35-08b-q4-full-matched": {
+      "plan_sha256": "9d4929c7f99796c31c90cf4aee6dde762f327cf4721814756aa5f29154e6c46a",
+      "waiting_sha256": "9d988e07a22b027424e3f4046b3827477e59f131885fb1ec12f554b562528912",
+      "controller_sha256": "c9555c7d37b578a9e5859b88bd26bf401bbae08bb9d7012050f6586481f57219",
+      "observed_live": true
+    },
+    "2026-12-13-priority-checks-after-lfm3-budget": {
+      "plan_sha256": "caf985fc05cdd5744c4962b53a0a1b9382d266c2a76c3f229e12dc16c09d4710",
+      "waiting_sha256": "9fe97b736db02d5d8d990f6ab2cba479c24ca41df1396b96827d9a28d8750368",
+      "controller_sha256": "272e321f90f3ee597e31b1e436f03b0e2655acdd80e181883d82d42196b1c489",
+      "observed_live": true
+    }
+  },
+  "full_2048_native_baseline_required": true,
+  "native_2048_receipt_required_per_case": true,
+  "submitted_model_generation_requests": 0,
+  "frozen_requests": {
+    "csv_stream": {
+      "request_hashes": {
+        "Q4_K_M": "d3d8461cde807a06d40f6537d9e894a72a5906c364b2f7aa3c91520ba23ef379",
+        "Q6_K": "d4aff20861e1a48817a4349a5f0f90f1b0436f136d1765a07b361b18c6a60744",
+        "Q8_0": "e89d036d0c52777da3350c57efb710ee31f8b6ccef601bcb64cea47e3c2921c1"
+      },
+      "expected_native_inputs": {
+        "Q4_K_M": {
+          "tokens": 169,
+          "render_sha256": "372ba515d37208dd8ea218de2deaa72e126ddad0376bcff8ad5270c3b64bf06b",
+          "token_ids_sha256": "8ef31e39eb8b525b20359b313f04539b9c796ebea876f82b32845fda4fab948b"
+        },
+        "Q6_K": {
+          "tokens": 169,
+          "render_sha256": "372ba515d37208dd8ea218de2deaa72e126ddad0376bcff8ad5270c3b64bf06b",
+          "token_ids_sha256": "8ef31e39eb8b525b20359b313f04539b9c796ebea876f82b32845fda4fab948b"
+        },
+        "Q8_0": {
+          "tokens": 169,
+          "render_sha256": "372ba515d37208dd8ea218de2deaa72e126ddad0376bcff8ad5270c3b64bf06b",
+          "token_ids_sha256": "8ef31e39eb8b525b20359b313f04539b9c796ebea876f82b32845fda4fab948b"
+        }
+      }
+    },
+    "multi_file": {
+      "request_hashes": {
+        "Q4_K_M": "5ee242cedd5bb8f79b28c75b4b3452476ed2189b1933ac32e92d2db119d7a74a",
+        "Q6_K": "b65b116cf9b0288b77d338698ea6d5679ced701fadaaf174cab00933390a8153",
+        "Q8_0": "70373b1b9e0de04ff94370cf706a4ad8b5d005a7c08f4943d857e1a12b0ee1d8"
+      },
+      "expected_native_inputs": {
+        "Q4_K_M": {
+          "tokens": 242,
+          "render_sha256": "2a9b0bcc561e6acc2ee06e1326d600bd19aed2365d1b492d9486ef5d2d7b7d52",
+          "token_ids_sha256": "8e74c3e5019498e5df0b7305903ab5f04626158bd4b2d61c99876368cd89ae0a"
+        },
+        "Q6_K": {
+          "tokens": 242,
+          "render_sha256": "2a9b0bcc561e6acc2ee06e1326d600bd19aed2365d1b492d9486ef5d2d7b7d52",
+          "token_ids_sha256": "8e74c3e5019498e5df0b7305903ab5f04626158bd4b2d61c99876368cd89ae0a"
+        },
+        "Q8_0": {
+          "tokens": 242,
+          "render_sha256": "2a9b0bcc561e6acc2ee06e1326d600bd19aed2365d1b492d9486ef5d2d7b7d52",
+          "token_ids_sha256": "8e74c3e5019498e5df0b7305903ab5f04626158bd4b2d61c99876368cd89ae0a"
+        }
+      }
+    },
+    "js_merge": {
+      "request_hashes": {
+        "Q4_K_M": "82baa3fd62b8c2c332d8d43c91cecf9ff7d1601f77ccd1a3f8e62cdc76b72411",
+        "Q6_K": "ae389819167178ae05ffe155ea73a5cd9cd015127d4baeb9fe38b357473c2156",
+        "Q8_0": "f654564d8acca00df926776bc691f24b9176f11179e11ae2cc379eb29356e401"
+      },
+      "expected_native_inputs": {
+        "Q4_K_M": {
+          "tokens": 130,
+          "render_sha256": "142ed641fd9c9abb3c2ff6a4b9c4e80e7165dbf66b3b887a012f48f8a31ded07",
+          "token_ids_sha256": "d08f5fdb50b22459dc889154dc8902998657e15e4fec5373ea340218b9647309"
+        },
+        "Q6_K": {
+          "tokens": 130,
+          "render_sha256": "142ed641fd9c9abb3c2ff6a4b9c4e80e7165dbf66b3b887a012f48f8a31ded07",
+          "token_ids_sha256": "d08f5fdb50b22459dc889154dc8902998657e15e4fec5373ea340218b9647309"
+        },
+        "Q8_0": {
+          "tokens": 130,
+          "render_sha256": "142ed641fd9c9abb3c2ff6a4b9c4e80e7165dbf66b3b887a012f48f8a31ded07",
+          "token_ids_sha256": "d08f5fdb50b22459dc889154dc8902998657e15e4fec5373ea340218b9647309"
+        }
+      }
+    }
+  },
+  "request_count": 9,
+  "current_and_control_output_caps": [
+    2048,
+    4096
+  ],
+  "configured_context_tokens": 16384,
+  "per_task_deadline_seconds": 1200,
+  "minimum_available_ram_gib": 6,
+  "minimum_available_commit_gib": 12,
+  "native_input_policy": "Compare rendered input and native token IDs against the calibrated thinking-off fixture before any generation. If an ancestor defers the required baseline, keep the larger-cap trial pending.",
+  "authored_qualification": {
+    "request_and_route_checks_sha256": "4d3028809c0789a9b9ea6a2987b9e6a455a8c1ba6fc55ac155623760c95a1bcb",
+    "checks": {
+      "bound_payloads": 9,
+      "live_predecessors_verified": 3,
+      "accepted_mock_native_baselines": 9,
+      "controller_import_and_worker_binding_verified": true,
+      "matched_authored_input_reaches_mock_generation": true,
+      "rejects_altered_template_before_generation": true,
+      "rejects_altered_token_before_generation": true,
+      "mock_native_generation_only": true,
+      "new_native_model_requests": 0
+    },
+    "terminal_checks_sha256": "62f2e5bde86f030360a6e64221c73a11428fd2b7651a327c1ddf51f658cc9b08",
+    "terminal_checks": {
+      "live_identity_is_wait": true,
+      "missing_terminal_receipt_rejected": true,
+      "capacity_deferral_keeps_baseline_pending": true,
+      "verified_closed_status_accepted": true,
+      "altered_native_result_rejected": true
+    }
+  },
+  "verified_launcher_configurations": {
+    "evidence_sha256": "5af1eb39c720fc8847b605abcaab8b7fa5094316dd38fe168c6bb5a9e2227824",
+    "profiles": {
+      "Q4_K_M": {
+        "ctx": 16384,
+        "gpu_layers": 0,
+        "cap": 4096,
+        "slots": 1,
+        "kv": "q8_0",
+        "memory": {
+          "load_min_ram_free_gib": 6,
+          "load_min_commit_available_gib": 12,
+          "stop_min_ram_free_gib": 3
+        },
+        "deadline": 1200,
+        "configuration_matches_sealed_original": true
+      },
+      "Q6_K": {
+        "ctx": 16384,
+        "gpu_layers": 0,
+        "cap": 4096,
+        "slots": 1,
+        "kv": "q8_0",
+        "memory": {
+          "load_min_ram_free_gib": 6,
+          "load_min_commit_available_gib": 12,
+          "stop_min_ram_free_gib": 3
+        },
+        "deadline": 1200,
+        "configuration_matches_sealed_original": true
+      },
+      "Q8_0": {
+        "ctx": 16384,
+        "gpu_layers": 0,
+        "cap": 4096,
+        "slots": 1,
+        "kv": "q8_0",
+        "memory": {
+          "load_min_ram_free_gib": 6,
+          "load_min_commit_available_gib": 12,
+          "stop_min_ram_free_gib": 3
+        },
+        "deadline": 1200,
+        "configuration_matches_sealed_original": true
+      }
+    },
+    "model_processes_started_for_check": 0
+  }
+}

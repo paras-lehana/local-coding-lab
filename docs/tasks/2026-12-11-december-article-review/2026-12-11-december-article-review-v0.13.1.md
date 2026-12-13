@@ -1,5 +1,12 @@
 # December article review and experiment decisions
 
+**13 December ? register nine matched compact output-cap runs.** The live
+observer waits behind the standard Q6/Q8 coding, Q4 and priority lanes.
+It verifies the exact native 2,048-token baselines and the same rendered
+inputs and token IDs before the 4,096-token requests. Authored mismatches
+refused generation. A deferred baseline leaves the extension pending.
+[Registration, scope and limits](../../../reports/2026-12-13-compact-higher-output-native-queue.json)
+
 **13 December ? calibrate compact Qwen inputs and isolate the output limit.**
 Q4, Q6 and Q8 have exact matching tokenizer bytes. All **36** queued
 coding inputs matched their frozen prompt apart from the model alias.
