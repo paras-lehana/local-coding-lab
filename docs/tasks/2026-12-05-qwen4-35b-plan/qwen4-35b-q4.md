@@ -1,5 +1,13 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · check the installed weights for Strata.** The pinned
+intake recognized the model. The stock splitter returned success with
+zero tensors because the first shard only holds metadata. A shard-aware
+build would preserve the Q4_K expert payloads and may reuse the original
+lookup table in place. Its required dense packing changes sampled Q8_0
+values. Keep this as a derived-weight trial and preserve the installed
+GGUF as the stock/Tandem control. [Exact reuse preflight](../../../reports/2026-12-13-strata-installed-qwen4-gguf-reuse-preflight.json)
+
 **13 December · quantify checkpoint spacing before the next changed-rule
 run.** At four configured checkpoints, tightening spacing from 8,192 to
 1,024 recovered **3,009** unchanged tokens instead of **13**. It saved

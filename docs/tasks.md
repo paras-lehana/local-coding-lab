@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · test whether Strata can reuse the installed Qwen4.**
+Official intake recognized all 882 tensors across three shards.
+The stock splitter exited successfully on the first shard and wrote zero
+tensors. A shard-aware split would need at least **35.24 GiB** of free
+staging space including the reserve. Its dense pack changes sampled Q8_0
+values. The full Control archive matched the signed feed. Keep the official
+Compact v3 route pair as the first same-weights Strata comparison. [Exact header, storage and conversion evidence](../reports/2026-12-13-strata-installed-qwen4-gguf-reuse-preflight.json)
+
 **13 December · verify Strata's signed Windows route and real v3 headers.**
 Confirmed the same signed 0.1.79 component declares the main and lite
 Qwen4 routes. Verified three downloaded pack manifests against their

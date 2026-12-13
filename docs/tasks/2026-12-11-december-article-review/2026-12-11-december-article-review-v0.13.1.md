@@ -47,9 +47,10 @@ source checks did not start an inference engine or download weights.
 The 0.2.30 Ed25519 feed verifies against the pinned release key. The
 0.1.79 CUDA 13 package declares both Qwen4 routes and includes SM86.
 A bounded prefix read reached the build record and CUDA library entry.
-The full package and its dependency closure remain pending. Both new
-v3 packs and Compact v2 returned Qwen4 manifests whose hashes matched
-their headers.
+The full Control ZIP matched the signed SHA-256 and declared file sizes.
+It is staged for installation. The CUDA archive and dependency
+closure remain pending. Both new v3 packs and Compact v2 returned Qwen4
+manifests whose hashes matched their headers.
 
 1. After disk and RAM admission, verify the complete Control and CUDA 13
    archive hashes and the unpacked component manifest. Keep the existing
@@ -68,6 +69,27 @@ The conservative Compact v3 staging calculation is **43.0 GiB** free,
 including the installed Control and engine, retained archives, estimated
 dense conversion output and the lab's reserve. Extra scratch remains
 to be measured. [Full preflight](../../../reports/2026-12-13-strata-230-signed-windows-route-and-memory.json)
+
+**Installed GGML-org Q4_K_M reuse.** The 0.2.30 intake recognized the
+installed 40-layer model, with **875/875** expected tensors after merged
+aliases and seven permitted extras. The stock splitter returned success
+and produced **zero tensors** from the metadata-only first shard. A
+shard-aware conversion would split 140 fused tensors into contiguous
+source rows, preserve all 120 Q4_K routed expert tensors and leave the
+IQ4_NL lookup in the second original shard. The pinned lookup reader
+calculates aligned jobs from that table's offset. Check that path with a
+bounded read on the actual Windows binary before any full conversion.
+
+The proposed conversion needs **35.24 GiB** free including the runtime and
+reserve, before scratch. The drive had **12.67 GiB** free. Two independent
+GGUF implementations agreed that Q8_0-to-BF16 conversion changes **3,953 of
+4,096** sampled values. Keep the original Q4_K_M for llama.cpp versus
+Tandem and run the two Strata routes on the same Compact v3 pack first.
+If the derived-pack comparison is useful later, qualify a shard-aware
+split on a synthetic fixture, verify all routed-byte hashes and publish
+the dense conversion receipt before comparing code quality.
+[Official splitter](https://github.com/Niko1221/Strata/blob/68d642db54d4e41054f74ff09d9d173dbcaa446d/terminal/tools/qwen4_split_gguf.py)
+· [Exact local preflight](../../../reports/2026-12-13-strata-installed-qwen4-gguf-reuse-preflight.json)
 
 ### Additions to the experiment order
 

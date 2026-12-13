@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-13",
+  "scope": "Installed GGML-org Qwen4 Q4_K_M reuse for a Windows Strata comparison",
+  "pinned_source_revision": "68d642db54d4e41054f74ff09d9d173dbcaa446d",
+  "upstream_sources": {
+    "qwen4_intake.py": {
+      "sha256": "e76070620a1dda46c11194e498baa2e4ab0f4f626e429f805ff7238dfde1bdfc"
+    },
+    "gguf_reader.py": {
+      "sha256": "9e87f1fc96ddb45cfc4f21b244e552d363ca253f8da90658e3e2674cdbba3f8b"
+    },
+    "qwen4_split_gguf.py": {
+      "sha256": "8c277e135e82f81541a8ad321ae0c899c655c551a4c372eb78177e52283b6a68"
+    },
+    "iq_pack.py": {
+      "sha256": "b9f9f956aa375f1c1e8c615f2c3abe2d62aa434251e72a13b46358f2d842faf1"
+    },
+    "ngram.cpp": {
+      "sha256": "0215c8c238f725224d09cd33a2658c4c104779813508f5689a160e5048b0dfe5"
+    },
+    "gguf_reader.hpp": {
+      "sha256": "0cbcee0ac75b19130ad0c0625c3b2763d6f4705aca57d3096eeac7a6f5a2bc62"
+    },
+    "q4_lite.hpp": {
+      "sha256": "5440bdf36c8e0f5794a222a22c28a9b8bd77705a698910376b6ff32c090e9c0f"
+    },
+    "ple_reader.cpp": {
+      "sha256": "8da73eb35466c42fe960493aa8202ffc3c690f08653a1d416051c5abc7038e97"
+    },
+    "_paths.py": {
+      "sha256": "d5b26a047c527de372224715b1b9507f50d69f19e36de88f24d2c81739b1c75e"
+    },
+    "strata_gguf.py": {
+      "sha256": "f16d80023d8ee4e547ac03a20a7fcaef17a4e9c61ec19bb5597f59acd38a4547"
+    },
+    "strata_gguf_core.py": {
+      "sha256": "fdcafed489d9ab6dee9c3ebe8f73ed8b7d94768370decc0f123cd234d04dc1e6"
+    },
+    "strata_quants.py": {
+      "sha256": "7adc2e0e2c490a25f661173c432a774130c65cf89efbe87471cacf9edbbba729"
+    },
+    "strata_quant_tables.py": {
+      "sha256": "e2393f86a98696a11fa8365635653709af2627732030f65a94629053b56b95b3"
+    }
+  },
+  "source_shards": [
+    {
+      "name": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+      "bytes": 10948032,
+      "header_bytes": 10948032,
+      "header_sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+      "tensors": 0
+    },
+    {
+      "name": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+      "bytes": 27989660224,
+      "header_bytes": 8768,
+      "header_sha256": "8997b125ab7eebbbb664f99274176314c90dca06279f2e851c4c6a39edb38eb4",
+      "tensors": 118
+    },
+    {
+      "name": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+      "bytes": 4897230240,
+      "header_bytes": 48032,
+      "header_sha256": "728d32bd36b902bee3faf72e39c0a6eedaa6566372dd6336dde6015ed840395b",
+      "tensors": 764
+    }
+  ],
+  "official_header_only_intake": {
+    "case": "B",
+    "geometry": "q4_lite",
+    "architecture": "qwen4exp",
+    "blocks": 40,
+    "embedding_width": 2048,
+    "tensors": 882,
+    "layout": {
+      "wanted": 875,
+      "found": 875,
+      "missing": [],
+      "reshaped": [],
+      "mixed": [],
+      "unknown": [],
+      "known_unlisted": 7,
+      "ok": true
+    },
+    "cuda_listed": true,
+    "source_types": {
+      "F32": 324,
+      "Q4_K": 120,
+      "IQ4_NL": 1,
+      "Q8_0": 304,
+      "BF16": 133
+    },
+    "description": "Publisher intake with one thread and no tokenizer build. The generic 48-layer Flash geometry differs. The signed release has a dedicated q4_lite CUDA component for SM86."
+  },
+  "stock_splitter": "One GGUFReader and one tensor directory. The first shard supplies metadata with zero tensors. iq_pack also refuses the original merged tensor names.",
+  "trunk_conversion_preflight": {
+    "method": "Used pinned merged_splits, GGUF tensor-size arithmetic and pack form rules. Calculated ranges and alignment without emitting a converted artifact.",
+    "fused_tensors_with_contiguous_complete_row_coverage": {
+      "attn_qkv_gate.weight": 30,
+      "hc_ffn_down_inject.weight": 40,
+      "ssm_beta_alpha.weight": 30,
+      "hc_attn_down_inject.weight": 40
+    },
+    "output_tensors": 1021,
+    "output_types": {
+      "F32": 324,
+      "Q4_K": 120,
+      "Q8_0": 374,
+      "BF16": 203
+    },
+    "routed_tensors_copied_byte_for_byte_by_the_proposed_split": 120,
+    "all_routed_source_types": [
+      "Q4_K"
+    ],
+    "embedded_nextn_layers": 0,
+    "raw_trunk_payload_bytes": 21366575616,
+    "aligned_trunk_payload_bytes_excluding_header": 21366575616
+  },
+  "lookup_reuse": {
+    "file": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+    "type": "IQ4_NL",
+    "shape": [
+      128,
+      160003584
+    ],
+    "absolute_offset": 302031424,
+    "bytes": 11520258048,
+    "other_tensors_in_shard": 117,
+    "offset_mod_4096": 576,
+    "static_result": "Pinned PleStore accepts the table inside this multi-tensor shard and passes its parsed offset to PleReader. PleReader calculates aligned I/O jobs from the absolute address. Opening the actual file with Windows direct I/O remains untested.",
+    "standalone_table_byte_equivalence_receipt": "2026-12-12-lfm3-q6-sql-deadline-and-qwen4-lookup-match.json"
+  },
+  "dense_pack_preflight": {
+    "expected_conversions_by_src_dst": {
+      "Q8_0 -> BF16": 121,
+      "F32 -> BF16": 80,
+      "BF16 -> F16": 1
+    },
+    "native_nonexpert_quantized_tensors": 253,
+    "aligned_dense_bin_bytes_if_compatibility_conversion_succeeds": 776098304,
+    "payload_samples_only": {
+      "F32 -> BF16": {
+        "tensors": 16,
+        "values": 4096,
+        "changed": 0,
+        "max_abs_delta": 0.0,
+        "changed_examples": []
+      },
+      "Q8_0 -> BF16": {
+        "tensors": 16,
+        "values": 4096,
+        "changed": 3953,
+        "max_abs_delta": 0.00077056884765625,
+        "changed_examples": [
+          {
+            "tensor": "blk.0.hc_attn_down.weight",
+            "shard": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+            "absolute_offset": 3704621344,
+            "sample_bytes": 272,
+            "sample_sha256": "573f9260e5f05b38652c14694de4eba4b3cbc825fc361b3126c9a32a4e8dc820",
+            "values": 256,
+            "changed": 246,
+            "max_abs_delta": 0.00024175643920898438
+          },
+          {
+            "tensor": "blk.10.hc_attn_inject.weight",
+            "shard": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+            "absolute_offset": 3801390880,
+            "sample_bytes": 272,
+            "sample_sha256": "5efaac69e6465ff7cde43c6e6cd7bafab43cdf72c8feeda74d10e48b6d70e6f4",
+            "values": 256,
+            "changed": 243,
+            "max_abs_delta": 0.00012111663818359375
+          },
+          {
+            "tensor": "blk.13.hc_attn_down.weight",
+            "shard": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+            "absolute_offset": 3099032480,
+            "sample_bytes": 272,
+            "sample_sha256": "453b3c36bec72b6e2d7966acefd07d900d10ae6334ed6e5c3a4a22dcc617aa35",
+            "values": 256,
+            "changed": 253,
+            "max_abs_delta": 0.0004749298095703125
+          }
+        ]
+      },
+      "BF16 -> F16": {
+        "tensors": 1,
+        "values": 256,
+        "changed": 0,
+        "max_abs_delta": 0.0,
+        "changed_examples": []
+      }
+    },
+    "comparison_limit": "Same checkpoint and proposed routed weights. A bounded Q8_0 sample changes values after the required BF16 conversion. Record conversion receipts and treat cross-engine results as a derived-weight comparison.",
+    "sample_decoder": {
+      "source": "ggml-org GGUF Python, local Strata source checkout",
+      "revision": "3cf03257f219afbe7334045ff7c6a06ac68c627d",
+      "ggml_quants_sha256": "123b9d5741ede6ca8a321d7e08d43c8a0bd9fb53ec4f786323f5d9b9a214b4e8",
+      "strata_quant_reference_sha256": "7adc2e0e2c490a25f661173c432a774130c65cf89efbe87471cacf9edbbba729",
+      "references_agree_element_by_element": true,
+      "method": "First 256 values from up to 16 evenly spaced tensor names per conversion. These small samples identify changes and do not estimate full-model error."
+    }
+  },
+  "storage": {
+    "e_free_bytes_at_preflight": 13608296448,
+    "lab_reserve_bytes": 13421772800,
+    "signed_cuda13_control_archives_and_extracted_bytes": 2271051486,
+    "no_lookup_download_known_staging_bytes_including_reserve": 37835498206,
+    "shortfall_bytes": 24227201758,
+    "excludes": "New GGUF header, index files, optional duplicated lookup table or one-file consolidation scratch, and exact converter temporary files."
+  },
+  "native_inference_requests": 0,
+  "new_gguf_or_dense_pack_written": "The stock splitter temporary metadata-only witness was removed. No converted trunk or dense pack was written.",
+  "next": "Prefer the supported Compact v3 route for a same-weights engine pair. Keep this conversion as a separate custom checkpoint audit. If staged, start with a shard-aware synthetic fixture and explicit float-conversion checks before writing the real trunk.",
+  "stock_splitter_actual_first_shard_witness": {
+    "exit_code": 0,
+    "reported_outputs": [
+      "the file has no in-file MTP block (block_count 40); nothing to cut",
+      "wrote stock-splitter-output.gguf: 0 tensors, trunk 40 (+0 MTP left out), 320 splits"
+    ],
+    "output_tensor_count": 0,
+    "output_bytes": 10947936,
+    "temporary_output_removed": true
+  },
+  "windows_control_archive_verified": {
+    "archive_bytes": 63715634,
+    "sha256": "4030f65db047f78a5eb07c308122b5744243692dd8a9a1df17ef3735d90ea4a5",
+    "entry_count": 3541,
+    "entrypoint": "strata.py",
+    "uncompressed_bytes": 208729517,
+    "signatures": "length and SHA-256 matched the already-verified Ed25519 release feed",
+    "extracted": false,
+    "executed": false
+  },
+  "cuda13_engine_archive_fully_downloaded": false
+}

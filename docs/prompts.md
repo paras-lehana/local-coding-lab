@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · check whether the current Qwen4 can supply a Strata baseline.**
+Ran the pinned intake and splitter on the installed three-shard Q4_K_M.
+Verified the stock output, calculated all 140 merged tensor splits and
+checked dense rounding with two independent GGUF implementations.
+[Reproduced conversion boundary](../reports/2026-12-13-strata-installed-qwen4-gguf-reuse-preflight.json)
+
 **13 December · resolve the pending Strata Windows package identity.**
 Verified the signed release feed, the exact CUDA 13 component and three
 bound model manifests. Updated the experiment to compare both executables

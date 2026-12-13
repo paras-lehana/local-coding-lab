@@ -157,6 +157,16 @@ scratch. Measure the peak during an admitted native run.
 [Signed feed, real headers and exact input sizes](reports/2026-12-13-strata-230-signed-windows-route-and-memory.json)
 · [Strata release](https://github.com/Niko1221/Strata/releases/tag/v0.2.30)
 
+**Can the existing Qwen4 replace the official Strata pack?** The pinned
+intake reads the whole three-file family. The stock splitter reads only the
+first shard and produced an empty tensor directory with exit code zero.
+The proposed split needs a **19.90 GiB** trunk and a separate dense pack.
+The source permits reading the **10.73 GiB** lookup table from the second
+shard. Windows direct I/O on that file still needs a live check. Required
+Q8_0-to-BF16 packing changed **3,953 of 4,096** sampled values. The official
+Compact v3 pack remains the first route comparison with matched weights.
+[Local splitter and conversion witness](reports/2026-12-13-strata-installed-qwen4-gguf-reuse-preflight.json)
+
 ### 13 December follow-up
 
 The rows above summarize all ten attachments and the pasted Strata article.
