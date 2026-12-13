@@ -1,0 +1,1024 @@
+{
+  "ended_local": "2026-12-14T00:22:36.693680+05:30",
+  "initial_seven_exact_results_sha256": "f687aa9f6bd884342acd259675ea45d87b756f6a22e9bbaaf3e7e8bdac4d73ac",
+  "newly_dispatched": 6,
+  "qualification_and_scope": {
+    "scope": "The 13 remaining archived scheduling deployments",
+    "decision_rule": "Count profit only when returned, score preserved input separately, and stop the larger fixture at the existing 12000 candidate line limit. A WASI process exit must be zero before accepting complete guest output.",
+    "previous_supplement_sha256": "e07fe8cb1ee16a5e42c3939a814e8e453be39421a28e375f4f096e4fc14aed67",
+    "frozen_schedule_archive_sha256": "8cf0761335779db2b4de5596bec55e221063e73b19fefca235568b7e67075ed3",
+    "fixture_sha256": "39afa3a5cbec2a502cfc4add8f7563b981b786789dfafb1dc643a81e3b26d188",
+    "runtime_pins": {
+      "wasmtime.exe": {
+        "bytes": 39529984,
+        "sha256": "6386502b2369300a764008f8e430f39c3bba56e639606b8ee66e289f7a86ba48"
+      },
+      "python-3.12.0.wasm": {
+        "url": "https://github.com/vmware-labs/webassembly-language-runtimes/releases/download/python/3.12.0%2B20231211-040d5a6/python-3.12.0.wasm",
+        "bytes": 26267204,
+        "sha256": "e5dc5a398b07b54ea8fdb503bf68fb583d533f10ec3f930963e02b9505f7a763"
+      }
+    },
+    "host_admission_gib": [
+      3.35,
+      5.3
+    ],
+    "bounded_observation_seconds": 480,
+    "candidate_pins": {
+      "Dhir 2B Q4 no repack": {
+        "native_request_sha256": "5e936cf426427b8f1f9e79a3b4744de81375d05840c8815017090a0995eb4862",
+        "native_reply_sha256": "4f54da117835df4b8bf18af3c230233571ef0b268683d8a3c246fbbcc9f7067b",
+        "prior_report": "reports/2026-12-12-dhir-q4-no-repack-full12-isolated-and-passive-exit.json",
+        "prior_report_sha256": "a3af6fb4697644a2ced4c28849154bb3e3a06d7d1c8a8134180f3048b47510ac",
+        "selected_source_sha256": "323129150d8b1a77412cc956e651b7d201e06ce1245a3430cdf5a5fe20bd2f90",
+        "checks_passed": 18,
+        "checks_total": 61,
+        "unfenced_reply": false
+      },
+      "Dhir 2B Q4 stock repack": {
+        "native_request_sha256": "a5828ffec9db889618fa23d686e367436aabb12c62c3939c9f6ae68902bdfa77",
+        "native_reply_sha256": "c80766f5c0659a6d77bd7b6be5bd10f088b29b69183a3197dcd15de9db303194",
+        "prior_report": "reports/2026-12-12-dhir-q4-stock-full12-isolated.json",
+        "prior_report_sha256": "3375e6d6da094893ebd45702618312b100ab85f5589369db8a92304210046ba4",
+        "selected_source_sha256": "3a02e7e4134953983823c3965541388363d1c057aa63be45283af9083b29a2ae",
+        "checks_passed": 12,
+        "checks_total": 61,
+        "unfenced_reply": true
+      },
+      "Qwen2.5-Coder 7B Q4 GPU5": {
+        "native_request_sha256": "5fc37f0b24ef7b5587ddf0a41c84c8ee1ff2945827e29347ba054352180dbbc8",
+        "native_reply_sha256": "68b6afc7774fb267b5ab48681e690c247781f1077b8cf744aa49c385fc571760",
+        "prior_report": "reports/2026-12-04-qwen25-coder7-q4-gpu5-cpukv16k-full12.json",
+        "prior_report_sha256": "df5e6f90a6f152845008e805e83b9b63e1a54fa7b4e75df664d9fae8375fb8a0",
+        "selected_source_sha256": "fa3874cfe566c2935a3ff08159bf6a2b9f6f831918c31334f877c534cfa89206",
+        "checks_passed": 12,
+        "checks_total": 61,
+        "unfenced_reply": false
+      },
+      "Qwen3 1.7B Q6 GPU16K off": {
+        "native_request_sha256": "0a6420e167f30aa37475134b30f0fc506bcbfee9125cf704051e1a53b263b3c2",
+        "native_reply_sha256": "c513971edc9c574c84ff974559c7bdc53ede9116a60b8f29d87de00298659dd0",
+        "prior_report": "reports/2026-12-03-qwen3-17b-q6-gpu16k-full12.json",
+        "prior_report_sha256": "75066df82c200a88eaadc14dcac27bb8efcc2dc8f6b48021d7872ee3787b8ad8",
+        "selected_source_sha256": "554ead8e17dedf5fd203bd5ef916197939531af183876cb5a2821c52ac591716",
+        "checks_passed": 17,
+        "checks_total": 61,
+        "unfenced_reply": false
+      },
+      "Qwen3 1.7B Q6 GPU16K cap 512": {
+        "native_request_sha256": "225953599d1ff732c9fcf1bbf511cd27fccb3a670017ddd992ba29abde7811bb",
+        "native_reply_sha256": "c052cfe93212364371597e401a70fd42b1295f4b90886d28b1fae33a62dde795",
+        "prior_report": "reports/2026-12-03-qwen3-17b-q6-gpu16k-nativeon-cap512-full12.json",
+        "prior_report_sha256": "085ba56e56093f3e02a2e8a7671fc7c98a6276134bd43d5329c1e882abeecb7e",
+        "selected_source_sha256": "df9462a4961355464ffa03f2ad1358851841e8735d3b4729eaa76d6e4e60520e",
+        "checks_passed": 15,
+        "checks_total": 61,
+        "unfenced_reply": false
+      },
+      "Qwen3 4B Instruct 2507 Q6": {
+        "native_request_sha256": "96ddc818e0212ada233430717f61c8b865223cf3dd304c06880a05acfa31af20",
+        "native_reply_sha256": "343fdbbea6cbbeddb8c48d390237a32137bec03225d13864af01d1a2cbb65549",
+        "prior_report": "reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-full12.json",
+        "prior_report_sha256": "da11f97f791a513a8a8fa80015683fa941e1ff3520adbd59ada1d3ba0e3093f9",
+        "selected_source_sha256": "ac2e919879c4b0b877db9dc4856bf1aa02dd06f36d45908a5e80a912465c13de",
+        "checks_passed": 19,
+        "checks_total": 61,
+        "unfenced_reply": false
+      },
+      "Qwen3.5 0.8B Q8 CPU": {
+        "native_request_sha256": "80b6baf0aa32a915a024deaa9b80c476aa479faeaed056f4376dcb13ae4ef803",
+        "native_reply_sha256": "a3adf5b602df48aa01004e29b68c5d74deaa5c749c33f1225b2e7d0dcae55a33",
+        "prior_report": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-full12.json",
+        "prior_report_sha256": "38c05c4c706b6041291839e02944b97e58ad5c1a5c12126c86c0ffda3cdb3db4",
+        "selected_source_sha256": "a13dd1126bb61aa6afef194f12da82df2f0e1150a6cc768241c902c257241237",
+        "checks_passed": 7,
+        "checks_total": 61,
+        "unfenced_reply": false
+      },
+      "Qwen3.5 2B Q6 GPU25": {
+        "native_request_sha256": "065a8284447583b9ef10c0c9d34405c843d744bfe3a9f0efdf1e78fbf2530c1e",
+        "native_reply_sha256": "775466c2b994df1998844933586e8b8c804c806b1fd15c5509cec0d42abdf439",
+        "prior_report": "reports/2026-12-04-qwen35-2b-q6-full12.json",
+        "prior_report_sha256": "b4b550218778f3ed77cc931f151d0e18a7617c38ee8fbf59c6a8d7f3737b76e7",
+        "selected_source_sha256": "1605b120b116e7bbd9fcca3d8b1c239c2925021d4020fd9104db735936d5a1d1",
+        "checks_passed": 18,
+        "checks_total": 61,
+        "unfenced_reply": false
+      },
+      "Qwen3.5 4B Q6 CPU4K": {
+        "native_request_sha256": "617427b5a66862dfa213c95adcbf6d2ab541af8d41c05c51ac1db5860bbf390e",
+        "native_reply_sha256": "b96349e8d63654eeb13ce48b488ba42455408eab5b4ecbb4a05290857c190690",
+        "prior_report": "reports/2026-12-03-qwen35-4b-q6-cpu4-full12.json",
+        "prior_report_sha256": "5d5deb76d78cc3e48ae2b3574baa56f5c12826f6d587b9ef6b88f1e1ca568102",
+        "selected_source_sha256": "26b9d4a5e69ac5ba51cce89fa5a79c49d4dd52ae593a9ca125c857bbf8f6690a",
+        "checks_passed": 39,
+        "checks_total": 61,
+        "unfenced_reply": false
+      },
+      "Qwen3.5 4B Q6 GPU33": {
+        "native_request_sha256": "5bfaa60ae24b8268605664c74038c0ab02cca49168fb34028b89c2d2f839a75a",
+        "native_reply_sha256": "19c7542a6df5627b3ef36225f966b8c6c89f9e04d139d29c92e91b726e4ffdce",
+        "prior_report": "reports/2026-12-03-qwen35-4b-q6-gpu33-cpu4-full12.json",
+        "prior_report_sha256": "b75d9937ca6b0aee5b1a97dacce030f1ffc3189563cbf74f9eac363d9b040206",
+        "selected_source_sha256": "902283291cef0357617f59e2450c251fd8078e876cb264b021b6801c10aea2ab",
+        "checks_passed": 52,
+        "checks_total": 61,
+        "unfenced_reply": false
+      },
+      "LFM2.5 1.2B Q6 CPU": {
+        "native_request_sha256": "3a8b7ae80b7d3e6a851233723a20bc9689aef9990efda19a04d77d5ad527584f",
+        "native_reply_sha256": "307a34a3eb43b39103bc1309068c4c7eb9679d13173d0d3c7e69b4331cab0d4f",
+        "prior_report": "reports/2026-12-04-lfm25-12b-q6-remaining-ten-coding.json",
+        "prior_report_sha256": "070994ff7cfd31ac34b2ca34262810bfbe7e70c9dd90f0a986cecd33148e3a8c",
+        "selected_source_sha256": "0a46881ac6237bbb87828253116b53beaaef19252c61851e73afbc76e2ca2224",
+        "checks_passed": 12,
+        "checks_total": 61,
+        "unfenced_reply": false
+      },
+      "Qwen3 8B Q4 GPU37": {
+        "native_request_sha256": "fe62c8ddc2de267c911921bf638571d61c1244675fc263e40e476dc7ac37551f",
+        "native_reply_sha256": "703de5091f7821daf70f700e2567811f285af6ba170f5eb4c6f95553a93a10fd",
+        "prior_report": "reports/2026-12-05-qwen3-8b-q4-gpu37-tail8.json",
+        "prior_report_sha256": "b46395f3143b2576a5179ae010ba0b1606f4e675b35f6c2d67e810afca3f82d1",
+        "selected_source_sha256": "fe110af4369fc80ea7246087b3b444b03f2590ad51e7de0e916698083d858f2f",
+        "checks_passed": 17,
+        "checks_total": 61,
+        "unfenced_reply": false
+      },
+      "Phi-4-mini Q6 CPU": {
+        "native_request_sha256": "92dc43ecf1462bb44cac03a705278341f25a088e2615736d10dcb4964b726515",
+        "native_reply_sha256": "e049d7d638a32666e81303aba7d03f90fbce6b22638bd5701c00a1d264c76bf5",
+        "prior_report": "reports/2026-12-04-phi4-mini-instruct-q6-remaining-nine-coding.json",
+        "prior_report_sha256": "f1336459f15533e195217f138334626924cd7f1c7112091ab9b7bd1e80aaf457",
+        "selected_source_sha256": "7d9e980a0ca268fa613e73080827a3cedc30dcaa999beabf2943a017fb6e125e",
+        "checks_passed": 12,
+        "checks_total": 61,
+        "unfenced_reply": true
+      }
+    }
+  },
+  "attempted_arms": 13,
+  "completed_arms": 11,
+  "results": {
+    "Dhir 2B Q4 no repack": {
+      "native_request_sha256": "5e936cf426427b8f1f9e79a3b4744de81375d05840c8815017090a0995eb4862",
+      "native_reply_sha256": "4f54da117835df4b8bf18af3c230233571ef0b268683d8a3c246fbbcc9f7067b",
+      "prior_report": "reports/2026-12-12-dhir-q4-no-repack-full12-isolated-and-passive-exit.json",
+      "prior_report_sha256": "a3af6fb4697644a2ced4c28849154bb3e3a06d7d1c8a8134180f3048b47510ac",
+      "selected_source_sha256": "323129150d8b1a77412cc956e651b7d201e06ce1245a3430cdf5a5fe20bd2f90",
+      "checks_passed": 18,
+      "checks_total": 61,
+      "unfenced_reply": false,
+      "disposition": "completed",
+      "checks": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "returned",
+          "expected": 31,
+          "observed": 23,
+          "profit_correct": false,
+          "input_preserved": false,
+          "python_line_events": 34
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "returned",
+          "expected": 9223372036854775828,
+          "observed": 9223372036854775828,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 27
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 512,
+          "observed": 512,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 3585
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "returned",
+          "expected": 442,
+          "observed": 1,
+          "profit_correct": false,
+          "input_preserved": false,
+          "python_line_events": 386
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 1009,
+          "observed": 1,
+          "profit_correct": false,
+          "input_preserved": false,
+          "python_line_events": 3074
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.203,
+        "peak_sampled_working_set_bytes": 309678080,
+        "available_ram_before_bytes": 3603148800,
+        "available_ram_minimum_bytes": 3318784000,
+        "stdin_sha256": "452bc8ec888fa48bddd310925f8f17311105425b21417e9a3280d9228704ff88",
+        "stdout_sha256": "6c49f7c7b55693d5d157f12023578c89da88c4eb36b0bceee3eade11052439f9",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "qualified_start_available_bytes": [
+        3621191680,
+        3603013632
+      ]
+    },
+    "Dhir 2B Q4 stock repack": {
+      "native_request_sha256": "a5828ffec9db889618fa23d686e367436aabb12c62c3939c9f6ae68902bdfa77",
+      "native_reply_sha256": "c80766f5c0659a6d77bd7b6be5bd10f088b29b69183a3197dcd15de9db303194",
+      "prior_report": "reports/2026-12-12-dhir-q4-stock-full12-isolated.json",
+      "prior_report_sha256": "3375e6d6da094893ebd45702618312b100ab85f5589369db8a92304210046ba4",
+      "selected_source_sha256": "3a02e7e4134953983823c3965541388363d1c057aa63be45283af9083b29a2ae",
+      "checks_passed": 12,
+      "checks_total": 61,
+      "unfenced_reply": true,
+      "disposition": "completed",
+      "checks": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "raised-ValueError",
+          "expected": 31,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 12
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "raised-ValueError",
+          "expected": 9223372036854775828,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 11
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "raised-ValueError",
+          "expected": 512,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 519
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "raised-ValueError",
+          "expected": 442,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 71
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "raised-ValueError",
+          "expected": 1009,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 519
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.109,
+        "peak_sampled_working_set_bytes": 310321152,
+        "available_ram_before_bytes": 3622518784,
+        "available_ram_minimum_bytes": 3385724928,
+        "stdin_sha256": "6cf8b6ecbdeef24778f377e796e6fa8f0f6f56229e121f4615e596d5bffdc21c",
+        "stdout_sha256": "274848dec7a62431c659def06fa63211f8036f5bfc5e122680618b0d8484c433",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "qualified_start_available_bytes": [
+        3608023040,
+        3648880640
+      ]
+    },
+    "Qwen2.5-Coder 7B Q4 GPU5": {
+      "native_request_sha256": "5fc37f0b24ef7b5587ddf0a41c84c8ee1ff2945827e29347ba054352180dbbc8",
+      "native_reply_sha256": "68b6afc7774fb267b5ab48681e690c247781f1077b8cf744aa49c385fc571760",
+      "prior_report": "reports/2026-12-04-qwen25-coder7-q4-gpu5-cpukv16k-full12.json",
+      "prior_report_sha256": "df5e6f90a6f152845008e805e83b9b63e1a54fa7b4e75df664d9fae8375fb8a0",
+      "selected_source_sha256": "fa3874cfe566c2935a3ff08159bf6a2b9f6f831918c31334f877c534cfa89206",
+      "checks_passed": 12,
+      "checks_total": 61,
+      "unfenced_reply": false,
+      "disposition": "completed",
+      "checks": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "returned",
+          "expected": 31,
+          "observed": 31,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 40
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "returned",
+          "expected": 9223372036854775828,
+          "observed": 9223372036854775828,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 32
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 512,
+          "observed": 512,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 4094
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "returned",
+          "expected": 442,
+          "observed": 442,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 4353
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "line-budget",
+          "expected": 1009,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 12001
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.234,
+        "peak_sampled_working_set_bytes": 309993472,
+        "available_ram_before_bytes": 3614662656,
+        "available_ram_minimum_bytes": 3361652736,
+        "stdin_sha256": "9bb7594e55032d392a15ecda3587f42fe90806b3b3f967f0521927940621e45b",
+        "stdout_sha256": "9c2725cf87ad92a618388a042e0d5cec92adb6219bd7aa8780f40a7bd61bd149",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "qualified_start_available_bytes": [
+        3611889664,
+        3613249536
+      ]
+    },
+    "Qwen3 1.7B Q6 GPU16K off": {
+      "native_request_sha256": "0a6420e167f30aa37475134b30f0fc506bcbfee9125cf704051e1a53b263b3c2",
+      "native_reply_sha256": "c513971edc9c574c84ff974559c7bdc53ede9116a60b8f29d87de00298659dd0",
+      "prior_report": "reports/2026-12-03-qwen3-17b-q6-gpu16k-full12.json",
+      "prior_report_sha256": "75066df82c200a88eaadc14dcac27bb8efcc2dc8f6b48021d7872ee3787b8ad8",
+      "selected_source_sha256": "554ead8e17dedf5fd203bd5ef916197939531af183876cb5a2821c52ac591716",
+      "checks_passed": 17,
+      "checks_total": 61,
+      "unfenced_reply": false,
+      "disposition": "completed",
+      "checks": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "returned",
+          "expected": 31,
+          "observed": 5,
+          "profit_correct": false,
+          "input_preserved": false,
+          "python_line_events": 32
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "returned",
+          "expected": 9223372036854775828,
+          "observed": 4611686018427387904,
+          "profit_correct": false,
+          "input_preserved": false,
+          "python_line_events": 26
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 512,
+          "observed": 1,
+          "profit_correct": false,
+          "input_preserved": false,
+          "python_line_events": 3074
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "returned",
+          "expected": 442,
+          "observed": 1,
+          "profit_correct": false,
+          "input_preserved": false,
+          "python_line_events": 386
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 1009,
+          "observed": 1,
+          "profit_correct": false,
+          "input_preserved": false,
+          "python_line_events": 3074
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.219,
+        "peak_sampled_working_set_bytes": 309886976,
+        "available_ram_before_bytes": 3636297728,
+        "available_ram_minimum_bytes": 3399684096,
+        "stdin_sha256": "d8d20cfe7a86985c12d2297a6a5757e08b8e28c0c2b5d0e7cb50c4598778c34e",
+        "stdout_sha256": "1a535fc9acf296e360f3441e824697ab04de025512f39c724a0037998ed83476",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "qualified_start_available_bytes": [
+        3616157696,
+        3636121600
+      ]
+    },
+    "Qwen3 1.7B Q6 GPU16K cap 512": {
+      "native_request_sha256": "225953599d1ff732c9fcf1bbf511cd27fccb3a670017ddd992ba29abde7811bb",
+      "native_reply_sha256": "c052cfe93212364371597e401a70fd42b1295f4b90886d28b1fae33a62dde795",
+      "prior_report": "reports/2026-12-03-qwen3-17b-q6-gpu16k-nativeon-cap512-full12.json",
+      "prior_report_sha256": "085ba56e56093f3e02a2e8a7671fc7c98a6276134bd43d5329c1e882abeecb7e",
+      "selected_source_sha256": "df9462a4961355464ffa03f2ad1358851841e8735d3b4729eaa76d6e4e60520e",
+      "checks_passed": 15,
+      "checks_total": 61,
+      "unfenced_reply": false,
+      "disposition": "completed",
+      "checks": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "returned",
+          "expected": 31,
+          "observed": 37,
+          "profit_correct": false,
+          "input_preserved": false,
+          "python_line_events": 61
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "returned",
+          "expected": 9223372036854775828,
+          "observed": 18446744073709551686,
+          "profit_correct": false,
+          "input_preserved": false,
+          "python_line_events": 45
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "line-budget",
+          "expected": 512,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 12001
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "returned",
+          "expected": 442,
+          "observed": 14176,
+          "profit_correct": false,
+          "input_preserved": false,
+          "python_line_events": 1505
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "line-budget",
+          "expected": 1009,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 12001
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.328,
+        "peak_sampled_working_set_bytes": 309444608,
+        "available_ram_before_bytes": 3670642688,
+        "available_ram_minimum_bytes": 3378233344,
+        "stdin_sha256": "ab8ed8620a1da3182e117cdd54a28fc5aeecab7eb4f7c717ce8037e8a85fa9c6",
+        "stdout_sha256": "dadf238d7bbe2bd5d93e6580f01f599a4d4e53181fa4bf221ae714ca5023fbd4",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "qualified_start_available_bytes": [
+        3652919296,
+        3644612608
+      ]
+    },
+    "Qwen3 4B Instruct 2507 Q6": {
+      "native_request_sha256": "96ddc818e0212ada233430717f61c8b865223cf3dd304c06880a05acfa31af20",
+      "native_reply_sha256": "343fdbbea6cbbeddb8c48d390237a32137bec03225d13864af01d1a2cbb65549",
+      "prior_report": "reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-full12.json",
+      "prior_report_sha256": "da11f97f791a513a8a8fa80015683fa941e1ff3520adbd59ada1d3ba0e3093f9",
+      "selected_source_sha256": "ac2e919879c4b0b877db9dc4856bf1aa02dd06f36d45908a5e80a912465c13de",
+      "checks_passed": 19,
+      "checks_total": 61,
+      "unfenced_reply": false,
+      "disposition": "completed",
+      "checks": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "returned",
+          "expected": 31,
+          "observed": 31,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 73
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "returned",
+          "expected": 9223372036854775828,
+          "observed": 9223372036854775828,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 59
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 512,
+          "observed": 512,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 7169
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "returned",
+          "expected": 442,
+          "observed": 442,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 6630
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "line-budget",
+          "expected": 1009,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 12001
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.359,
+        "peak_sampled_working_set_bytes": 310607872,
+        "available_ram_before_bytes": 3628163072,
+        "available_ram_minimum_bytes": 3377938432,
+        "stdin_sha256": "351ed9d6e4b8a52c83d322c72e510d881652725fba6ffde14f60fee183cf95d4",
+        "stdout_sha256": "30b8ceae2900f783e2deac78f7b471f49bdba4f86e87483b23ec206314f9b0a6",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "qualified_start_available_bytes": [
+        3636436992,
+        3629314048
+      ]
+    },
+    "Qwen3.5 0.8B Q8 CPU": {
+      "native_request_sha256": "80b6baf0aa32a915a024deaa9b80c476aa479faeaed056f4376dcb13ae4ef803",
+      "native_reply_sha256": "a3adf5b602df48aa01004e29b68c5d74deaa5c749c33f1225b2e7d0dcae55a33",
+      "prior_report": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-full12.json",
+      "prior_report_sha256": "38c05c4c706b6041291839e02944b97e58ad5c1a5c12126c86c0ffda3cdb3db4",
+      "selected_source_sha256": "a13dd1126bb61aa6afef194f12da82df2f0e1150a6cc768241c902c257241237",
+      "checks_passed": 7,
+      "checks_total": 61,
+      "unfenced_reply": false,
+      "disposition": "completed",
+      "checks": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "returned",
+          "expected": 31,
+          "observed": 0,
+          "profit_correct": false,
+          "input_preserved": false,
+          "python_line_events": 32
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "returned",
+          "expected": 9223372036854775828,
+          "observed": 0,
+          "profit_correct": false,
+          "input_preserved": false,
+          "python_line_events": 27
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 512,
+          "observed": 0,
+          "profit_correct": false,
+          "input_preserved": true,
+          "python_line_events": 2567
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "returned",
+          "expected": 442,
+          "observed": 0,
+          "profit_correct": false,
+          "input_preserved": true,
+          "python_line_events": 327
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 1009,
+          "observed": 0,
+          "profit_correct": false,
+          "input_preserved": true,
+          "python_line_events": 2567
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.078,
+        "peak_sampled_working_set_bytes": 310423552,
+        "available_ram_before_bytes": 3637948416,
+        "available_ram_minimum_bytes": 3344994304,
+        "stdin_sha256": "97d04af6fbdfeb385dbeb8946fe8d7041703ef7166ae82166ff3dfcd9a132f10",
+        "stdout_sha256": "139c30ed231f892ebc6a828dee845f8dac8e32bf97bc28455c3d8eeb81cf9d7a",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "qualified_start_available_bytes": [
+        3636064256,
+        3636121600
+      ]
+    },
+    "Qwen3.5 2B Q6 GPU25": {
+      "native_request_sha256": "065a8284447583b9ef10c0c9d34405c843d744bfe3a9f0efdf1e78fbf2530c1e",
+      "native_reply_sha256": "775466c2b994df1998844933586e8b8c804c806b1fd15c5509cec0d42abdf439",
+      "prior_report": "reports/2026-12-04-qwen35-2b-q6-full12.json",
+      "prior_report_sha256": "b4b550218778f3ed77cc931f151d0e18a7617c38ee8fbf59c6a8d7f3737b76e7",
+      "selected_source_sha256": "1605b120b116e7bbd9fcca3d8b1c239c2925021d4020fd9104db735936d5a1d1",
+      "checks_passed": 18,
+      "checks_total": 61,
+      "unfenced_reply": false,
+      "disposition": "guest-fuel",
+      "checks": null,
+      "guest": {
+        "status": "exited",
+        "returncode": 3,
+        "wall_seconds": 3.297,
+        "peak_sampled_working_set_bytes": 310128640,
+        "available_ram_before_bytes": 3790352384,
+        "available_ram_minimum_bytes": 3573477376,
+        "stdin_sha256": "4dc1957830091c2a5f6172a3d9734cccbf18afab70e6562439d17d68d7a67f40",
+        "stdout_sha256": "845acb75abdf0224db7929417eb8ffa3e4f4bc510682ccef99db156cefbbc6d7",
+        "stderr_sha256": "e6905f8537b33bc2a0c8e1b23a1789e4d44c409d32f4435840333f78b93d11cb"
+      },
+      "qualified_start_available_bytes": [
+        3791450112,
+        3790831616
+      ]
+    },
+    "Qwen3.5 4B Q6 CPU4K": {
+      "native_request_sha256": "617427b5a66862dfa213c95adcbf6d2ab541af8d41c05c51ac1db5860bbf390e",
+      "native_reply_sha256": "b96349e8d63654eeb13ce48b488ba42455408eab5b4ecbb4a05290857c190690",
+      "prior_report": "reports/2026-12-03-qwen35-4b-q6-cpu4-full12.json",
+      "prior_report_sha256": "5d5deb76d78cc3e48ae2b3574baa56f5c12826f6d587b9ef6b88f1e1ca568102",
+      "selected_source_sha256": "26b9d4a5e69ac5ba51cce89fa5a79c49d4dd52ae593a9ca125c857bbf8f6690a",
+      "checks_passed": 39,
+      "checks_total": 61,
+      "unfenced_reply": false,
+      "disposition": "completed",
+      "checks": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "returned",
+          "expected": 31,
+          "observed": 31,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 47
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "returned",
+          "expected": 9223372036854775828,
+          "observed": 9223372036854775848,
+          "profit_correct": false,
+          "input_preserved": true,
+          "python_line_events": 38
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 512,
+          "observed": 512,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 4610
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "returned",
+          "expected": 442,
+          "observed": 442,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 578
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 1009,
+          "observed": 1009,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 4610
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.281,
+        "peak_sampled_working_set_bytes": 309997568,
+        "available_ram_before_bytes": 3808485376,
+        "available_ram_minimum_bytes": 3586998272,
+        "stdin_sha256": "d44e819417a494e01caabf75738a33f9c10eee889bd472dc16f808892ed1d2cc",
+        "stdout_sha256": "1e922e97fc705e88d6760f41fed404eae3879a8357af3cc611e487d5400a01d4",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "qualified_start_available_bytes": [
+        3810754560,
+        3806670848
+      ]
+    },
+    "Qwen3.5 4B Q6 GPU33": {
+      "native_request_sha256": "5bfaa60ae24b8268605664c74038c0ab02cca49168fb34028b89c2d2f839a75a",
+      "native_reply_sha256": "19c7542a6df5627b3ef36225f966b8c6c89f9e04d139d29c92e91b726e4ffdce",
+      "prior_report": "reports/2026-12-03-qwen35-4b-q6-gpu33-cpu4-full12.json",
+      "prior_report_sha256": "b75d9937ca6b0aee5b1a97dacce030f1ffc3189563cbf74f9eac363d9b040206",
+      "selected_source_sha256": "902283291cef0357617f59e2450c251fd8078e876cb264b021b6801c10aea2ab",
+      "checks_passed": 52,
+      "checks_total": 61,
+      "unfenced_reply": false,
+      "disposition": "completed",
+      "checks": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "returned",
+          "expected": 31,
+          "observed": 31,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 43
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "returned",
+          "expected": 9223372036854775828,
+          "observed": 9223372036854775828,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 36
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 512,
+          "observed": 512,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 3592
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "returned",
+          "expected": 442,
+          "observed": 1,
+          "profit_correct": false,
+          "input_preserved": true,
+          "python_line_events": 456
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 1009,
+          "observed": 1,
+          "profit_correct": false,
+          "input_preserved": true,
+          "python_line_events": 3592
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.282,
+        "peak_sampled_working_set_bytes": 310358016,
+        "available_ram_before_bytes": 3797790720,
+        "available_ram_minimum_bytes": 3541082112,
+        "stdin_sha256": "0d8688e58e84d26f8944684d3f5f5f9afdc238f644e2321ed6820c2a3e9fc5a5",
+        "stdout_sha256": "589edeb8a840481ead102eda96debdf1884fbb6e168757f89b97e7dc2b11bcc8",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "qualified_start_available_bytes": [
+        3798421504,
+        3807043584
+      ]
+    },
+    "LFM2.5 1.2B Q6 CPU": {
+      "native_request_sha256": "3a8b7ae80b7d3e6a851233723a20bc9689aef9990efda19a04d77d5ad527584f",
+      "native_reply_sha256": "307a34a3eb43b39103bc1309068c4c7eb9679d13173d0d3c7e69b4331cab0d4f",
+      "prior_report": "reports/2026-12-04-lfm25-12b-q6-remaining-ten-coding.json",
+      "prior_report_sha256": "070994ff7cfd31ac34b2ca34262810bfbe7e70c9dd90f0a986cecd33148e3a8c",
+      "selected_source_sha256": "0a46881ac6237bbb87828253116b53beaaef19252c61851e73afbc76e2ca2224",
+      "checks_passed": 12,
+      "checks_total": 61,
+      "unfenced_reply": false,
+      "disposition": "completed",
+      "checks": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "returned",
+          "expected": 31,
+          "observed": 31,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 63
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "returned",
+          "expected": 9223372036854775828,
+          "observed": 9223372036854775828,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 52
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 512,
+          "observed": 512,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 5636
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "returned",
+          "expected": 442,
+          "observed": 442,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 4614
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "line-budget",
+          "expected": 1009,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 12001
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.281,
+        "peak_sampled_working_set_bytes": 310009856,
+        "available_ram_before_bytes": 3827298304,
+        "available_ram_minimum_bytes": 3561738240,
+        "stdin_sha256": "4db018ec9eba9175058303e2b19cd51d492a5bde8dad4f51a3a69189cc674732",
+        "stdout_sha256": "ed59d43c6c896a9e159423b97be3059d002ad3bf2ac607e376586796edd2140a",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "qualified_start_available_bytes": [
+        3824750592,
+        3825614848
+      ]
+    },
+    "Qwen3 8B Q4 GPU37": {
+      "native_request_sha256": "fe62c8ddc2de267c911921bf638571d61c1244675fc263e40e476dc7ac37551f",
+      "native_reply_sha256": "703de5091f7821daf70f700e2567811f285af6ba170f5eb4c6f95553a93a10fd",
+      "prior_report": "reports/2026-12-05-qwen3-8b-q4-gpu37-tail8.json",
+      "prior_report_sha256": "b46395f3143b2576a5179ae010ba0b1606f4e675b35f6c2d67e810afca3f82d1",
+      "selected_source_sha256": "fe110af4369fc80ea7246087b3b444b03f2590ad51e7de0e916698083d858f2f",
+      "checks_passed": 17,
+      "checks_total": 61,
+      "unfenced_reply": false,
+      "disposition": "completed",
+      "checks": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "returned",
+          "expected": 31,
+          "observed": 31,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 89
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "returned",
+          "expected": 9223372036854775828,
+          "observed": 9223372036854775828,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 65
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "line-budget",
+          "expected": 512,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 12001
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "returned",
+          "expected": 442,
+          "observed": 442,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 1639
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "line-budget",
+          "expected": 1009,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 12001
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.391,
+        "peak_sampled_working_set_bytes": 309149696,
+        "available_ram_before_bytes": 3853225984,
+        "available_ram_minimum_bytes": 3523223552,
+        "stdin_sha256": "59f71c7d4b58963a3057942db4740eb9db39e0a7a02388ac1493b8cb2a3d3b4f",
+        "stdout_sha256": "0252fbe47beebe3ed74a9d750441397186870f39cf30e79a011f10cba371c12d",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "qualified_start_available_bytes": [
+        3794923520,
+        3849973760
+      ]
+    },
+    "Phi-4-mini Q6 CPU": {
+      "native_request_sha256": "92dc43ecf1462bb44cac03a705278341f25a088e2615736d10dcb4964b726515",
+      "native_reply_sha256": "e049d7d638a32666e81303aba7d03f90fbce6b22638bd5701c00a1d264c76bf5",
+      "prior_report": "reports/2026-12-04-phi4-mini-instruct-q6-remaining-nine-coding.json",
+      "prior_report_sha256": "f1336459f15533e195217f138334626924cd7f1c7112091ab9b7bd1e80aaf457",
+      "selected_source_sha256": "7d9e980a0ca268fa613e73080827a3cedc30dcaa999beabf2943a017fb6e125e",
+      "checks_passed": 12,
+      "checks_total": 61,
+      "unfenced_reply": true,
+      "disposition": "guest-fuel",
+      "checks": null,
+      "guest": {
+        "status": "exited",
+        "returncode": 3,
+        "wall_seconds": 3.406,
+        "peak_sampled_working_set_bytes": 310747136,
+        "available_ram_before_bytes": 3799699456,
+        "available_ram_minimum_bytes": 3592089600,
+        "stdin_sha256": "cedc9f42d06cb1e940841f385705a1e78bd42134899801ba4cfa1f72bbeecce7",
+        "stdout_sha256": "20b8c7ac59771cf187a7cc33d3bfb354b9d6575d21990c5d4c6143d1e4214cbe",
+        "stderr_sha256": "be0e2b3a8fa0c2bae3d7b3d8ca2bfb991fc233bd15377cf9a8464e4689ce4810"
+      },
+      "qualified_start_available_bytes": [
+        3802955776,
+        3795456000
+      ]
+    }
+  },
+  "unrun_deployments": [],
+  "new_model_requests": 0,
+  "frozen_scores_changed": false
+}

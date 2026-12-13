@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**14 December · broaden the weighted-scheduling replay.**
+The additional 11 clean archived replies extend the six overlap metrics
+to their original configurations. The matrix now has **2,124 attempts
+in 1,891 configurations**. All previous 2,113 attempt seals were verified.
+The two fuel-aborted combined guests remain unscored.
+[Current tables](../reports/2026-12-14-experiment-tables-schedule-cohort-v1/index.md)
+· [Page manifest](../reports/2026-12-14-experiment-tables-schedule-cohort-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-schedule-overlap-cohort-matrix-adoption.json)
+
 **14 December · check scheduler overlap and input preservation.**
 The weighted-scheduling supplement adds six metrics, four sealed
 archival attempts and an exact Flint task row. The matrix now has

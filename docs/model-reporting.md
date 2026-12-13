@@ -1,5 +1,13 @@
 # Evidence records for every model
 
+**14 December · reconcile scheduling with the coding checklists.**
+Updated **12 model checklists** with pinned supplemental scheduling
+verdicts. The compact Qwen3.5 context item now cites the original
+36-request admission closeout and records those tests as unfinished.
+The count remains **58 response-observed checkpoints** and **zero fully
+closed expanded checklists**.
+[Evidence reconciliation](../reports/2026-12-14-scheduling-checklist-reconciliation.json)
+
 **13 December · reconcile 19 checklist entries across 16 models.**
 Current pointers identify the newest live Qwen4 and LFM3 observers,
 the terminal Qwen3.5 4K deferral, and exact matched quant, worker-pool

@@ -1,5 +1,12 @@
 # Current model comparison
 
+**14 December · compare additional archived schedulers.**
+The CPU and GPU Qwen3.5 4B Q6 arms preserved every input and passed
+four and three full cases respectively. Five other completed replies
+hit the 512-overlap limit. All 11 completed replies missed at least
+one part of the contract. The original frozen verdicts remain separate.
+[Exact cohort](../reports/2026-12-14-schedule-overlap-cohort.md)
+
 **14 December · check scheduler overlap and input preservation.**
 Qwen4 Q4 and original Flint passed five supplemental scheduling cases. The two tested input shapes distinguish an immediate compatible predecessor from a fully overlapping set.
 [Exact supplemental results](../reports/2026-12-14-archive-schedule-overlap-wasi.md)

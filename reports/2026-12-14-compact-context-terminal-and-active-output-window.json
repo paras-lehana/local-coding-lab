@@ -1,0 +1,59 @@
+{
+  "captured_local": "2026-12-14T00:24:58.016071+05:30",
+  "scope": "Original compact context deferral and live exact output-limit successor",
+  "original_36_request_context_scope": {
+    "samples": 474,
+    "first": {
+      "available_ram_bytes": 4720308224,
+      "available_commit_bytes": 16847200256,
+      "time": "2026-12-13T21:49:24.872906+05:30",
+      "eligible": false
+    },
+    "last": {
+      "available_ram_bytes": 3548086272,
+      "available_commit_bytes": 14914019328,
+      "time": "2026-12-13T23:49:19.268015+05:30",
+      "eligible": false
+    },
+    "sha256": "25bf462667c303244874e50832d7fd4d7f845517affe9a640f617067cb931158",
+    "max_available_ram_bytes": 5273866240,
+    "eligible_observations": 0,
+    "ram_load_floor_bytes": 6442450944,
+    "native_requests": 0,
+    "terminal_sha256": "39d28c9c8e835e010cfee96eeb3f37edc970db6e9b4f2dbcf5132318de642585",
+    "outcome": "capacity-deferred"
+  },
+  "exact_output_limit_retry": {
+    "samples": 141,
+    "first": {
+      "available_ram_bytes": 3590627328,
+      "available_commit_bytes": 14571270144,
+      "time": "2026-12-13T23:49:54.173796+05:30",
+      "eligible": false
+    },
+    "last": {
+      "available_ram_bytes": 3264450560,
+      "available_commit_bytes": 14587506688,
+      "time": "2026-12-14T00:24:54.373601+05:30",
+      "eligible": false
+    },
+    "sha256": "8574a6a64dcc09432c9865c81136019323e08a79d219481f5b79a0207af1ac08",
+    "max_available_ram_bytes": 4119937024,
+    "eligible_observations": 0,
+    "worker_pid": 82144,
+    "parent_pid": 92888,
+    "plan_sha256": "b7cc813c905a371e9d5ca4c1dff36e18cb74e33c1cb6ac744db20b3a332d499d",
+    "waiting_receipt_sha256": "21178abc9f80b9189d89c89419d51b814bd47dcf182e8fb24a52dd552d2a08e7",
+    "ram_load_floor_bytes": 6442450944,
+    "workers_still_sampling_at_capture": true,
+    "pending_successor_pids": [
+      36928,
+      87700,
+      62792
+    ]
+  },
+  "ollama_models_loaded": 0,
+  "summed_resident_bytes_across_five_native_observers": 186466304,
+  "owner_processes_terminated": 0,
+  "new_native_requests": 0
+}

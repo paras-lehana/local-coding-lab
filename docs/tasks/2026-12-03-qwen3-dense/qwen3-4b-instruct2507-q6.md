@@ -1,5 +1,9 @@
 # Qwen3-4B-Instruct-2507 Q6: strong supplied-context recall, unreliable coding
 
+**14 December · supplemental weighted scheduling.**
+Instruct 2507 Q6 produced 4/4 correct returned profits and preserved 0/5 inputs.
+[All cases and original verdicts](../../../reports/2026-12-14-schedule-overlap-cohort.md)
+
 **13 December · supplemental CSV.** The exact CSV reply scored
 **0/32** on the supplemental multi-boundary fixture. All 32 returned
 different rows. Its original score was **4/120**.

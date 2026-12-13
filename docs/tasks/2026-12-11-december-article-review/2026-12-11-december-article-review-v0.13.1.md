@@ -2,6 +2,23 @@
 
 ## Latest status and resume order
 
+**14 December · expand the same scheduling benchmark.**
+Eleven more archived replies have complete supplemental case verdicts.
+The CPU4K Qwen3.5 4B Q6 reply passed four cases and the GPU33 reply
+passed three. The separate follow-up holds two fuel-exhausted replies
+open for individual cases. The native output replay still has priority.
+[Archived cohort and exact settings](../../../reports/2026-12-14-schedule-overlap-cohort.md)
+
+**14 December · verify the compact native handoff.**
+The 36-request context observer closed before inference after 474
+samples. The 4,096-output successor verified that exact closure and
+continued sampling. Its first 141 samples reached **3.84 GiB**
+against a **6 GiB** floor, with zero eligible observations. All five
+native observers accounted for at most **177.8 MiB** of summed
+resident memory, and Ollama reported no loaded models. Qwen4 Continue,
+its cache comparison and LFM3 stay behind the output replay.
+[Exact terminal and live sampling evidence](../../../reports/2026-12-14-compact-context-terminal-and-active-output-window.json)
+
 **14 December · check scheduler overlap and input preservation.**
 Qwen4 and Flint passed five independent weighted-scheduling cases. Preserve the frozen scores. The compact Q4 output-cap and Qwen4–LFM3 native handoffs remain separate.
 [Exact supplemental results](../../../reports/2026-12-14-archive-schedule-overlap-wasi.md)

@@ -1,5 +1,14 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue the full checklist while RAM is tight.**
+Pinned the archived scheduling cohort, completed 11 additional
+bounded replays, and updated the experiment matrix and model reports.
+Verified the original compact context capacity deferral and the live
+output replay observer. Two additional scheduling replies retain their
+fuel-aborted disposition pending an isolated case replay.
+[Archived results](../reports/2026-12-14-schedule-overlap-cohort.md)
+· [Checklist evidence](../reports/2026-12-14-scheduling-checklist-reconciliation.json)
+
 **14 December · check scheduler overlap and input preservation.**
 Continued the coding checklist during the compact native RAM wait. Bound four original scheduling replies to the same supplemental verifier and kept the outcome of each isolated execution.
 [Exact supplemental results](../reports/2026-12-14-archive-schedule-overlap-wasi.md)

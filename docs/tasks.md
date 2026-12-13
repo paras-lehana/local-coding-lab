@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**14 December · finish 11 additional archive schedulers.**
+The expanded cohort preserved two runtime fuel exits for isolated
+follow-up and adopted 11 clean diagnoses on the original deployments. Verified the compact
+context closeout and live output-budget successor while below its RAM
+threshold.
+[Cohort](../reports/2026-12-14-schedule-overlap-cohort.md)
+· [Live handoff](../reports/2026-12-14-compact-context-terminal-and-active-output-window.json)
+· [Checklist reconciliation](../reports/2026-12-14-scheduling-checklist-reconciliation.json)
+
 **14 December · check scheduler overlap and input preservation.**
 Bounded archival execution covered shuffled, adjacent and fully overlapping intervals. Qwen4 and Flint passed all five checks. The machine-readable receipt records the individual outcomes and admission limits.
 [Exact supplemental results](../reports/2026-12-14-archive-schedule-overlap-wasi.md)

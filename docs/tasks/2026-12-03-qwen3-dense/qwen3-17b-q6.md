@@ -1,5 +1,10 @@
 # Qwen3-1.7B Q6: fast dense control, weak thinking-off coding
 
+**14 December · supplemental weighted scheduling.**
+Q6 thinking off produced 0/5 correct returned profits and preserved 0/5 inputs.
+Q6 reasoning cap 512 produced 0/3 correct returned profits and preserved 0/5 inputs.
+[All cases and original verdicts](../../../reports/2026-12-14-schedule-overlap-cohort.md)
+
 **13 December · supplemental worker pool.** The capped reply scored
 **0/3**. It failed to start two workers together, failed to start the
 replacement, and lost a null rejection. Thinking off scored **1/3**
