@@ -2,6 +2,15 @@
 
 ## Latest status and resume order
 
+**13 December, 23:15 IST.** A smaller RAM window admitted both
+Qwen3 0.6B Q8 final-answer cases. The matched Q4 and Q8 requests
+all preserved **1,605** input tokens and six exact file bodies.
+Every answer retrieved **3/9 facts**. Only Q8 with a constrained
+reply gained one grounded citation. The owned CPU Job closed and
+restored the compact context observer. Qwen4's Continue and 12K
+checkpoint comparisons remain queued behind the compact work.
+[Native grades and memory accounting](../../../reports/2026-12-13-qwen3-q8-2k-matched-final-native.md)
+
 **13 December, 23:02 IST.** The matched Qwen4 12K comparison is back in
 the native queue after the current Continue trial. The same four prompts
 and both original CPU q8 profiles are pinned. Twelve handoff controls

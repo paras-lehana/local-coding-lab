@@ -1,0 +1,107 @@
+{
+  "observed_outcome": "two-native-responses-closed",
+  "plan_sha256": "864bc7e72d3b38b692cdf9e7aa7b4c89c95a1b688ca9fc64d121b71a5c77233e",
+  "waiting_marker_sha256": "61e485dd5dc6c5ce175f01d526ca799972ea85323c86d3737325406592278843",
+  "artifact_verified": {
+    "filename": "Qwen3-0.6B-Q8_0.gguf",
+    "bytes": 639447744,
+    "sha256": "e150ed544dfe6016930c026a93913a5e3184181ebfe6ab2223ae01dd0491784c"
+  },
+  "six_file_cases": {
+    "original-cue": {
+      "request_sha256": "bc7c9f4d3112ed1e2ed53a9b4cd496e82eb723076bce9b14855cfcc39ca313f3",
+      "render_sha256": "f47a55eada4b0d427f8fd6df4fe3fa114de535e9084f156b4033f4fba04e1083",
+      "token_vector_sha256": "fba78ad82517b4b1e113a39c59a8bdb34acc96a75561be0878145482fab5cb01",
+      "tokens": 1605,
+      "slot_2k_remaining_with_384_output": 59,
+      "exact_supplied_file_bodies": 6,
+      "documented_tool_catalog_visible": true
+    },
+    "typed-final": {
+      "request_sha256": "5de3081b8b71f06b64ec01fb01c6edbacfc132dc439f9bf6fa6e706380b0ca95",
+      "render_sha256": "f47a55eada4b0d427f8fd6df4fe3fa114de535e9084f156b4033f4fba04e1083",
+      "token_vector_sha256": "fba78ad82517b4b1e113a39c59a8bdb34acc96a75561be0878145482fab5cb01",
+      "tokens": 1605,
+      "slot_2k_remaining_with_384_output": 59,
+      "exact_supplied_file_bodies": 6,
+      "documented_tool_catalog_visible": true
+    }
+  },
+  "native_profile": {
+    "source_sha256": "d7b920623c571e855a18473f6c8ccb713c736725dfbfb1d69bb222b2d7b7cc2e",
+    "runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+    "preceding_cpu_witness": "aaf04271a4394a754f295ba657fe2c1606a24ff925c9ea20f10e6f5d510d80fe",
+    "windows_incident_sha256": "df82e7e7d5872c8bd7b1a360e11700e58142d2981736552476717e68d5991405",
+    "args_sha256": "aa6c0ecbf28abd2621ddea4728178f79c7c2f4cd7aab911ef3cd8f026a09124e",
+    "whole_job_seconds": 285,
+    "working_set_cap_gib": 0.75,
+    "gpu_offload": false,
+    "admission_and_stop": {
+      "load_min_ram_free_gib": 10.0,
+      "load_min_commit_available_gib": 12.0,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3.0,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "worker_sha256": "1c4867fa7cff195cfbed9705d336628da5701a1c4164b256ad1682490cc2eeb5",
+    "artifact_transfer_sha256": "7414d016f867d81930ea946a2bca4e008e7324286ad2edcdff3ee59070b62c2f",
+    "launcher_source_sha256": "fbc76084f425ce1a04cb21e08ce401fb8b967a7a914c07631f7ae008b8a1af6e",
+    "native_args_sha256": "23f2c64b5cd728a7f1dbb32346946aeb60d176e315b2fdcd15d42d50c269b405",
+    "job_helper": "f3894027853aebeff05f239f474f77e5de3a32a2717a6240ffc8e57ba202658d",
+    "memory_floors": {
+      "load_min_ram_free_gib": 4.75,
+      "load_min_commit_available_gib": 8,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3.0,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "reviewed_incident_sha256": "b14fd23ac42558aec19a9943812249492dcb832178b0c166af73c73c5bf722b5"
+  },
+  "prior_q4_exact_command_sha256": "dee86449c37d603c9ee227e71c9097c77323268740f3419bd3c88ab2a13f1aab",
+  "controlled_argument_differences": [
+    "GGUF file",
+    "loopback model alias"
+  ],
+  "verification_controls": {
+    "source": "b33b2b6b44ab8bac652c0199b374d79f56d93d471df1727415707f019d43cbc1",
+    "rubric": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+    "plan": "864bc7e72d3b38b692cdf9e7aa7b4c89c95a1b688ca9fc64d121b71a5c77233e",
+    "observer_birth": 1797183653.9688177,
+    "five_admission_boundary_controls_passed": true,
+    "archived_q4_grades_reproduced": {
+      "original-cue": {
+        "facts_ok": 3,
+        "verified_citations_ok": 0,
+        "strict_json": true
+      },
+      "typed-final": {
+        "facts_ok": 3,
+        "verified_citations_ok": 0,
+        "strict_json": true
+      }
+    },
+    "native_requests_in_controls": 0
+  },
+  "registration_source_hashes": {
+    "controller": "63f20d3d1325b6cd97a3e2352dbd5545f6b0a07609414ca141d52fc45ff9f2b1",
+    "lease": "b981d74ca9f83075993e7532c4ee44a1b5d8cc9edecdfe95f2a36cd49eb6d9a7",
+    "collector": "4a4fd19839ef102120431bb8bdbf0ed015254135c4120e8e93acdc7a86a46ace",
+    "q4_native_launcher": "e575afa1f5720b15af3e772bcf74509e3878fbe962c5197b20c573619760ddf4",
+    "q4_reference": "ba3e213bc24b182330bdc5f1388b3f145f8987d2f76be64680ae6399fa7c2ad8",
+    "calibration": "3a7441ffd5d066035f636cd7fa5c8bfa0d00d52a1500f790046329b525ddf8ab",
+    "q4_reference_command": "dee86449c37d603c9ee227e71c9097c77323268740f3419bd3c88ab2a13f1aab"
+  },
+  "host_ram_sample_report_sha256": "e44e41e69bd5cc6f88059a96f57f7812011f484481e979d33324e6a3b988a65f",
+  "worker_identity_receipt_sha256": "fb33ccd7770ebb32bcca80948c5eb651a1423198d73c30abee536f7ca500c8cf",
+  "headroom_band_gib": [
+    4.75,
+    5.25
+  ],
+  "working_set_gib": 0.75,
+  "capacity_tokens": 2048,
+  "candidate_process_pid_recorded": true
+}

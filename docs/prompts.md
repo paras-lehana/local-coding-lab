@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · use a RAM opening for the matched weight test.**
+The two Qwen3 Q8 requests reached native inference and returned
+complete replies. Validating the same six-file requests against the
+archived Q4 replies isolated the quantitative result. Q8 left all
+six wrong fact values in place. The schema-constrained reply gained
+one citation. [Native grades and ownership](../reports/2026-12-13-qwen3-q8-2k-matched-final-native.md)
+
 **13 December · continue the remaining cache and coding checks.**
 Restored the 12K matched Qwen4 checkpoint experiment behind the
 current editor queue using its original commands and capacity limits.

@@ -1,5 +1,13 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**13 December · matched Q4 and Q8 final-answer test.** All four
+answers carried the same six file bodies and resolved **3/9 facts**.
+Only Q8 with a requested schema earned a grounded citation, **1/8**
+for the cache-deletion rule. It still failed the exact inventory and
+absent-source citation. Q8 ran both cases in a single 2K CPU Job with
+119 MiB allocated KV. The Job closed and the compact queue resumed.
+[Exact settings, timings and grades](../../../reports/2026-12-13-qwen3-q8-2k-matched-final-native.md)
+
 **13 December · reproduce the Q8 TTL/LRU load failure.** Its fenced
 answer declared `class TTLCache(capacity, ttl, clock)` with `capacity`
 undefined at class definition. The exact original answer reached no

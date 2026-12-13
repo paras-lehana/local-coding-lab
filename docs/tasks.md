@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · test both matched Q8 file replies and restore priority.**
+The exact six-source Q8 control and typed final closed in **42.44 s**
+and **38.06 s**. Both scored **3/9 facts**. Grounded citations were
+**0/8** and **1/8**. The native Job closed at the same 0.75 GiB
+working-set ceiling as the reference, and its guard restored the
+compact context observer. [Native pair and RAM snapshots](../reports/2026-12-13-qwen3-q8-2k-matched-final-native.md)
+
 **13 December · recover the Qwen4 12K checkpoint comparison.** The
 previous grading dependency ended before any model load. The fresh
 observer is live behind the current Continue changed-rule run. It

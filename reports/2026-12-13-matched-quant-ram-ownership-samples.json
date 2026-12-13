@@ -1,0 +1,88 @@
+{
+    "scope":  "Read-only Windows memory counters and exact lab waiters",
+    "caption":  "Windows admits against available physical memory, which includes standby",
+    "definition":  "https://learn.microsoft.com/windows/win32/api/sysinfoapi/ns-sysinfoapi-memorystatusex",
+    "ownership":  [
+                      {
+                          "label":  "compact-context",
+                          "observer_pid":  960,
+                          "observer_start_time":  "2026-12-13T12:36:38.1070860Z",
+                          "shim_pid":  3964,
+                          "waiting_receipt_sha256":  "257de664323f2147674beb40b0bd13a1874893e80f44b7635c52e0f902209dc7"
+                      },
+                      {
+                          "label":  "compact-output",
+                          "observer_pid":  92888,
+                          "observer_start_time":  "2026-12-13T14:23:50.6347430Z",
+                          "shim_pid":  0,
+                          "waiting_receipt_sha256":  "6f5e4ccaeb9342ac76733909e458135d0aad461dbd78e3014aa9a4f8af8fe8e2"
+                      },
+                      {
+                          "label":  "continue-changed-rule",
+                          "observer_pid":  36928,
+                          "observer_start_time":  "2026-12-13T15:45:48.9358460Z",
+                          "shim_pid":  77236,
+                          "waiting_receipt_sha256":  "ad84f68867585a044c726aef4b59bb05234fade528f656df9f3e1936a324319a"
+                      },
+                      {
+                          "label":  "qwen4-12k-checkpoints",
+                          "observer_pid":  87700,
+                          "observer_start_time":  "2026-12-13T17:28:51.4031100Z",
+                          "shim_pid":  86528,
+                          "waiting_receipt_sha256":  "3130ec3aeeecdc493300fa126832c641f5c41eddcb3841db0dbe860996f846e9"
+                      },
+                      {
+                          "label":  "compact-q8-match",
+                          "observer_pid":  91748,
+                          "observer_start_time":  "2026-12-13T17:40:53.9688170Z",
+                          "shim_pid":  88100,
+                          "waiting_receipt_sha256":  "61e485dd5dc6c5ce175f01d526ca799972ea85323c86d3737325406592278843"
+                      }
+                  ],
+    "samples":  [
+                    {
+                        "started_at":  "2026-12-13T23:13:35.5967935+05:30",
+                        "captured_through":  "2026-12-13T23:13:36.7058323+05:30",
+                        "available_bytes":  4852350976,
+                        "available_commit_bytes":  17055019008,
+                        "standby_bytes":  4241108992,
+                        "zero_and_free_bytes":  611241984,
+                        "available_component_total_bytes":  4852350976,
+                        "modified_bytes":  40034304,
+                        "owned_total_working_set_bytes":  187129856,
+                        "owned_private_working_set_bytes":  116072448,
+                        "native_engine_or_wsl_processes":  0
+                    },
+                    {
+                        "started_at":  "2026-12-13T23:13:38.7236665+05:30",
+                        "captured_through":  "2026-12-13T23:13:39.7849362+05:30",
+                        "available_bytes":  4829077504,
+                        "available_commit_bytes":  17040908288,
+                        "standby_bytes":  4239716352,
+                        "zero_and_free_bytes":  589361152,
+                        "available_component_total_bytes":  4829077504,
+                        "modified_bytes":  40009728,
+                        "owned_total_working_set_bytes":  187129856,
+                        "owned_private_working_set_bytes":  116072448,
+                        "native_engine_or_wsl_processes":  0
+                    },
+                    {
+                        "started_at":  "2026-12-13T23:13:41.7980923+05:30",
+                        "captured_through":  "2026-12-13T23:13:42.8653918+05:30",
+                        "available_bytes":  4967165952,
+                        "available_commit_bytes":  17042604032,
+                        "standby_bytes":  4260450304,
+                        "zero_and_free_bytes":  706715648,
+                        "available_component_total_bytes":  4967165952,
+                        "modified_bytes":  40173568,
+                        "owned_total_working_set_bytes":  187129856,
+                        "owned_private_working_set_bytes":  116072448,
+                        "native_engine_or_wsl_processes":  0
+                    }
+                ],
+    "primary_floor_bytes":  6442450944,
+    "quant_gap_floor_bytes":  5100273664,
+    "owner_apps_closed":  0,
+    "ram_trim_operations":  0,
+    "weights_removed":  0
+}

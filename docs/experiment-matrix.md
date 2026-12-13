@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**13 December · add the native matched Q8 final-answer requests.**
+The two new configurations join the exact Q4 controls. The tables
+contain **2,107 attempts across 1,890 configurations**, with all
+2,105 earlier attempt seals preserved.
+[Current tables](../reports/2026-12-13-experiment-tables-qwen3-q8-matched-tail-v1/index.md)
+· [Page manifest](../reports/2026-12-13-experiment-tables-qwen3-q8-matched-tail-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-13-qwen3-q8-matched-tail-matrix-adoption.json)
+
 **13 December · verify three archived worker pools.** The separate
 virtual-time metrics now include Qwen3 1.7B thinking off and capped,
 and Qwen3.5 9B. The current table contains **2,105 attempts across

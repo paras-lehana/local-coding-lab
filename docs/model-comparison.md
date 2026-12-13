@@ -1,5 +1,12 @@
 # Current model comparison
 
+**13 December · isolate a higher weight quant on the same file prompt.**
+Qwen3 0.6B Q4 and Q8 both returned **3/9 facts** with and without
+the output schema. With a schema, Q8 raised grounded citations from
+**0/8 to 1/8** and still failed the complete file rubric. All cases
+rendered the same 1,605-token prompt for their CPU 2K profile.
+[Matched profile and grades](../reports/2026-12-13-qwen3-q8-2k-matched-final-native.md)
+
 **13 December · worker-pool checks after a silent grader exit.** Qwen3.5
 9B Q4 and Qwen3 1.7B Q6 thinking off each passed **1/3** supplemental
 tests. Both preserved a null rejection and failed to deliver the first
