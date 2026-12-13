@@ -1,5 +1,12 @@
 # December articles, current leaders and next experiments
 
+**14 December · verify free space and the live queue.**
+Verified 184 closed request archives after lossless compression.
+E: reported **12.62 GiB** free. The first **158** Qwen4 cache admission
+samples peaked at **3.81 GiB** available versus the **10 GiB** load floor.
+The Qwen4 cache pair and the queued LFM3 controls stay in that order.
+[Measured storage and memory](../../../reports/2026-12-14-closed-native-trace-compression.md)
+
 **14 December · compare LFM3's early Python drafts.**
 Eight archived TTL/LRU runs include one executable draft scoring **4/34**.
 The Q6 residency comparison reached the same syntax-invalid first draft
@@ -107,7 +114,7 @@ ranges do not show interchangeable lookup payloads or native compatibility.
 | AP-Q5_K_M | 25.44 GiB | 48.67 GiB | 37.94 GiB |
 | AP-Q6_K | 28.16 GiB | 51.39 GiB | 40.66 GiB |
 
-These estimates include the existing 12 GiB reserve and exclude extra
+These estimates include the 12.5 GiB reserve and exclude extra
 scratch. AP-Q6 with the publisher's own Q8 lookup needs 60.93 GiB free.
 Prefer the existing Unsloth shared-table comparison first. Screen AP as a
 secondary quantizer after verifying the intended lookup is actually

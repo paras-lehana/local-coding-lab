@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · reclaim disk space from verified closed traces.**
+All 184 archived requests kept their exact hashes. NTFS allocation
+fell by **36.20 MiB**, with **12.62 GiB** free at the end. The Qwen4
+cache observer remained below admission.
+[Storage and live queue evidence](../reports/2026-12-14-closed-native-trace-compression.md)
+
 **14 December · grade closed LFM3 TTL/LRU drafts.**
 Reviewed eight exact limited streams. The single runnable TTLCache
 draft scored **4/34**. A bounded trim of three idle lab processes

@@ -7439,3 +7439,16 @@ Next steps
 - Compare higher-precision and alternative engine settings on the same code and instructions.
 - Resume queued runs as memory and disk space permit. All 58 checkpoints have replied, and each still has open tests.
 ```
+
+
+## 2026-12-14 — Keep the ranked experiment queue moving
+
+Rechecked the eleven-article review, the primary Qwen4 and engine
+sources and the ranked plan. Verified the live Qwen4 cache observer
+and its three LFM3 successor watchers. The first 158 samples never
+met the load floor. Compressed 184 closed archives and independently
+verified their original SHA-256 digests and Job receipts. Measured
+36.20 MiB less allocation. No new model scores. Continue the Qwen4
+cache pair, LFM3 package and input-shape controls, and registered
+editor, quantization and engine comparisons in their current order.
+[Storage and queue evidence](../reports/2026-12-14-closed-native-trace-compression.md)
