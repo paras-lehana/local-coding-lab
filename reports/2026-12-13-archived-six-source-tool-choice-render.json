@@ -503,5 +503,51 @@
     "available_commit_bytes": 16777273344,
     "minimum_available_ram_bytes": 6442450944,
     "status": "observer sampling; no native launch observed"
+  },
+  "qwen4_final_only_effort_render": {
+    "scope": "Fixed Qwen4 six-source final-only history. Vary only the template's thinking enable and named effort in the supported pair. No inference or tokenization for these four late changes.",
+    "reference": "The preceding request used the original default high effort.",
+    "observations": {
+      "low": {
+        "status": "rendered",
+        "sha256": "7ea6b8aea21805785ab3b5bccd44facfe8aa84ca3b6dffd8bcde757cdefb075b",
+        "bytes": 6613,
+        "exact_paths_retained": 6,
+        "same_as_default_high": false,
+        "prefix_with_preceding_high_bytes": 46,
+        "prefix_with_default_high_bytes": 46,
+        "renderer_input_sha256": "4eb5421a7109f1d838cc3c663ba96894ed0efa99d9b478c795f441360e4efe00"
+      },
+      "high": {
+        "status": "rendered",
+        "sha256": "df0cdaf6cca7df27b816f20f74f1c52673aadd78f621404d4563a5873ae0ce47",
+        "bytes": 6614,
+        "exact_paths_retained": 6,
+        "same_as_default_high": true,
+        "prefix_with_preceding_high_bytes": 4672,
+        "prefix_with_default_high_bytes": 6614,
+        "renderer_input_sha256": "816c6a73b1a978cf84d3446234c93c944c8f19509d7a2a5e12e400442cfbb330"
+      },
+      "xhigh": {
+        "status": "rendered",
+        "sha256": "1864b55238b1f7d9b23750921a77643fa4939f0ccebbbd45bd88c2d052edbe76",
+        "bytes": 6615,
+        "exact_paths_retained": 6,
+        "same_as_default_high": false,
+        "prefix_with_preceding_high_bytes": 46,
+        "prefix_with_default_high_bytes": 46,
+        "renderer_input_sha256": "a922a0616ff34bcfa4e0ae9c35c00a73dd62b5128f9c9987d10cf40ca0ccdeed"
+      },
+      "off": {
+        "status": "rendered",
+        "sha256": "1c494c3d713178d961af98e70a578e373da5951a06678979d93ad18a268e21f8",
+        "bytes": 6621,
+        "exact_paths_retained": 6,
+        "same_as_default_high": false,
+        "prefix_with_preceding_high_bytes": 46,
+        "prefix_with_default_high_bytes": 46,
+        "renderer_input_sha256": "e34df4a92e2284a01f9d132e1c6881546e32507f549b2d87eba7c9b6ce39a696"
+      }
+    }
   }
 }

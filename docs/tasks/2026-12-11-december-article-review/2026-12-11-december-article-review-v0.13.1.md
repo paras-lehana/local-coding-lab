@@ -1,5 +1,12 @@
 # December article review and experiment decisions
 
+**13 December ? prepare the exact Qwen4 native replay.** Eight packets
+cover cold and warmed versions of four controls. A pinned one-token
+primer reconstructs the preceding input for each warm arm. The first
+comparison runs unchanged and final-only requests. Model generation
+requires native input calibration and fresh resource admission.
+[Request and primer hashes](../../../reports/2026-12-13-qwen4-six-file-native-handoff-preflight.json)
+
 ## 13 December six-source handoff controls
 
 All **58** checkpoint identities have a native reply. The expanded
@@ -19,6 +26,12 @@ article reviews and task-specific ranking remain available.
   next admission. It uses the unchanged **6 GiB** available-RAM gate. Compact
   context, LFM3 tools and the priority queue retain their serial order.
   [Existing queue receipt](../../../reports/2026-12-13-six-file-timeline-canonical-adoption.json)
+- **Qwen4 effort comparison prepared.** Explicit high matches the default
+  on the verified six-file packet. Low, xhigh and off change the prompt
+  near its start. Warm each effort independently for the quality
+  comparison, with the same 512 reasoning and 1,024 total allowances. A
+  mid-chat effort switch gets a separate prefill measurement.
+  [Matched effort render](../../../reports/2026-12-13-archived-six-source-tool-choice-render.md)
 - **Next six-file check.** After the occupied queue clears, calibrate
   Qwen4's original 4K input against native render or token counts, then
   compare `auto` with `none` at the unchanged 512 reasoning and 1,024 total

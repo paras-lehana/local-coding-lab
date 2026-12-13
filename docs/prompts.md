@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? prepare the exact Qwen4 native replay.** Eight packets
+cover cold and warmed versions of four controls. A pinned one-token
+primer reconstructs the preceding input for each warm arm. The first
+comparison runs unchanged and final-only requests. Model generation
+requires native input calibration and fresh resource admission.
+[Request and primer hashes](../reports/2026-12-13-qwen4-six-file-native-handoff-preflight.json)
+
+**13 December ? verify the requested Qwen4 thinking settings.** Rendered
+the same six-file final-only input with low, high, xhigh and off. High
+matched the default, and the other settings changed the start of the prompt.
+[Effort controls](../reports/2026-12-13-archived-six-source-tool-choice-render.md)
+
 **13 December ? compare framing after the sixth exact file arrives.**
 Pinned each archived handoff and compared the unchanged request, final-only,
 final-only with an empty catalog, and final-only with a closing cue. Checked

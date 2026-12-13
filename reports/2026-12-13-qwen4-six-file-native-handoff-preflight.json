@@ -1,0 +1,88 @@
+{
+  "source_timeline_sha256": "09424e58cfb940c75c4ac13148bcfeb3c4e351dfb7eb6f0ec0b74bf624b2769c",
+  "offline_render_receipt_sha256": "925dcc00eb03999afa643d0d1ad27fbdbe4af54366b635d0cb97fcb9a9677a4e",
+  "pinned_native_server": "b13016-fac2b1567",
+  "context_slot": 4096,
+  "original_native_usage": {
+    "prompt_tokens": 1765,
+    "cached_tokens": 1286
+  },
+  "warm_primer_sha256": "6c21fae203f282f61d7fb70cd9615694beed0584d35229d323ec81ab5fd7ef8c",
+  "warm_primer_execution": "On a fresh owned slot before each warm arm. Request one output token and execute no tools. Require exact native render and verify that reused prompt tokens were reported for the measured request.",
+  "run_order": [
+    "cold.auto",
+    "cold.none",
+    "warm.auto",
+    "warm.none"
+  ],
+  "conditional_followup": [
+    "none-final-cue",
+    "none-no-catalog"
+  ],
+  "native_model_requests_sent": 0,
+  "arms": {
+    "cold": {
+      "auto": {
+        "request_sha256": "03ed74eccd3785e596ddb581adced90dfb635e158d7a3d04c9c0ad9e5f783142",
+        "exact_file_returns": 6,
+        "client_executes_new_tools": false,
+        "reasoning_budget_tokens": 512,
+        "output_allowance_toks": 1024
+      },
+      "none": {
+        "request_sha256": "d296e93ebb18059c2e3101eade8cf0c47cabb99f188ac43b6e82fced387d1837",
+        "exact_file_returns": 6,
+        "client_executes_new_tools": false,
+        "reasoning_budget_tokens": 512,
+        "output_allowance_toks": 1024
+      },
+      "none-no-catalog": {
+        "request_sha256": "1d9ac2da1eaff68bbf61f54f739f5e6e0b183eec46c903b7c459c01d6af37206",
+        "exact_file_returns": 6,
+        "client_executes_new_tools": false,
+        "reasoning_budget_tokens": 512,
+        "output_allowance_toks": 1024
+      },
+      "none-final-cue": {
+        "request_sha256": "bf9fe35c68924e06e8b62392be3be8906e326ba422aab0dde44e81a73ae0aba9",
+        "exact_file_returns": 6,
+        "client_executes_new_tools": false,
+        "reasoning_budget_tokens": 512,
+        "output_allowance_toks": 1024
+      }
+    },
+    "warm": {
+      "auto": {
+        "request_sha256": "22632110bec7a235012dee786549387f8b3974104abee03fb41136448091f7b4",
+        "exact_file_returns": 6,
+        "client_executes_new_tools": false,
+        "reasoning_budget_tokens": 512,
+        "output_allowance_toks": 1024
+      },
+      "none": {
+        "request_sha256": "5587a8752792dc43b5ba8f9ce26d7c058e4e861ad75148b864a0668bedf5677e",
+        "exact_file_returns": 6,
+        "client_executes_new_tools": false,
+        "reasoning_budget_tokens": 512,
+        "output_allowance_toks": 1024
+      },
+      "none-no-catalog": {
+        "request_sha256": "c5ff922b85b9494d5f532a051b536f71ccbb942b9431a8921585e4763e12db4a",
+        "exact_file_returns": 6,
+        "client_executes_new_tools": false,
+        "reasoning_budget_tokens": 512,
+        "output_allowance_toks": 1024
+      },
+      "none-final-cue": {
+        "request_sha256": "d22b0ed1b3b024011b4f7da4bfb6ef3f90d81c16f3e60f87d321b19ed5f05bb6",
+        "exact_file_returns": 6,
+        "client_executes_new_tools": false,
+        "reasoning_budget_tokens": 512,
+        "output_allowance_toks": 1024
+      }
+    }
+  },
+  "private_plan_sha256": "27a97483c966d4156c15792adf9b2ffa1d1deaaa7e8246eabdeb0aab725daa05",
+  "status": "Inputs prepared. Wait for current native queue completion and fresh admission.",
+  "native_calibration": "Use /apply-template and exact native prompt tokens against archived auto. Measure the four first-arm requests only after calibration. On a token-count mismatch stop before grading."
+}

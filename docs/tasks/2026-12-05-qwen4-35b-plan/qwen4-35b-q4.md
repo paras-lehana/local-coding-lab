@@ -1,5 +1,13 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December ? effort changes can invalidate the warm prefix.** On the
+same six-file final-only packet, explicit `high` matched the default.
+Switching to `low`, `xhigh`, or off left just **46 leading bytes** in
+common with the preceding high-effort request, versus **4,672** when high
+was retained. All six file results survived. Compare each effort in its own
+warmed session before scoring a mid-chat switch.
+[Four-effort input comparison](../../../reports/2026-12-13-archived-six-source-tool-choice-render.md)
+
 **13 December ? isolate the six-file final answer.** Changing only
 `tool_choice` to `none` preserved the rendered input and all six file
 returns. Removing the catalog saved **601 bytes** and reduced the prefix

@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December ? check effort changes in an existing Qwen4 session.**
+Four offline renders kept all six returns. High preserved **4,672**
+shared bytes with the preceding request. Low, xhigh and off each
+preserved **46**. Add separately warmed effort comparisons before timing
+or grading a mid-chat switch.
+[Four-effort measurement](../reports/2026-12-13-archived-six-source-tool-choice-render.md)
+
 **13 December ? render the final-only handoff against existing six-file runs.**
 Verified 25 offline renders across five archived profiles. Final-only kept
 each rendered prompt byte-for-byte, including its catalog and all six

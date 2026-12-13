@@ -33,6 +33,16 @@ bodies while retaining all six tool returns. These are byte comparisons.
 The archived token counts are measured and the new arms still need native
 tokenization and cache timings. [Exact per-arm measurements](2026-12-13-archived-six-source-tool-choice-render.json)
 
+An additional Qwen4 render held the final-only packet and all six files
+fixed while varying effort. Explicit `high` matched the original default
+and kept **4,672 bytes** in common with the preceding high-effort request.
+`low`, `xhigh`, and off each kept only **46 common bytes**, even though
+their input lengths differed by at most seven bytes from high. Compare
+efforts in independently warmed sessions, then test a mid-chat switch as
+its own latency case. Keep the 512-token reasoning and 1,024-token output
+limits in the first quality comparison.
+[Four exact effort renders](2026-12-13-archived-six-source-tool-choice-render.json)
+
 Start the replay with Qwen4's original versus final-only request, with its
 512-token reasoning cap and 1,024-token output limit. Use the same warm-up
 request for each warmed arm and verify the actual input and reused token
