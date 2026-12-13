@@ -1,5 +1,16 @@
 # Experiment coverage index
 
+**14 December · check scheduler overlap and input preservation.**
+The weighted-scheduling supplement adds six metrics, four sealed
+archival attempts and an exact Flint task row. The matrix now has
+**2,113 attempts in 1,891 configurations**. All 2,109 previous attempt
+seals were verified. Other configurations default to untried for the
+new metrics.
+[Current tables](../reports/2026-12-14-experiment-tables-schedule-overlap-v1/index.md)
+· [Page manifest](../reports/2026-12-14-experiment-tables-schedule-overlap-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-schedule-overlap-matrix-adoption.json)
+· [Exact supplemental results](../reports/2026-12-14-archive-schedule-overlap-wasi.md)
+
 **13 December · publish individual bounded worker-pool results.**
 Ten separate assertions per model capture both a count of verdicts
 and each exact pass, failure or unscored disposition. The tables have

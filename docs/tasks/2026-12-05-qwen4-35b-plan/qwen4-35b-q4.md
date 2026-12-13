@@ -1,5 +1,8 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · supplemental weighted scheduling.** The original high-effort scheduler returned every exact profit and preserved all five inputs. It completed the fully overlapping 512-job case in 4,104 observed Python line events.
+[Five isolated cases and original verdicts](../../../reports/2026-12-14-archive-schedule-overlap-wasi.md)
+
 **13 December · alternate Q4/Q5/Q6 release.** The pinned AgentionAI
 trunks share a chat-template digest and omit the lookup table. With a
 qualified IQ4 lookup on disk, their new transfers would need 34.01,

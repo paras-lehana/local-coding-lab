@@ -1,5 +1,9 @@
 # Current model comparison
 
+**14 December · check scheduler overlap and input preservation.**
+Qwen4 Q4 and original Flint passed five supplemental scheduling cases. The two tested input shapes distinguish an immediate compatible predecessor from a fully overlapping set.
+[Exact supplemental results](../reports/2026-12-14-archive-schedule-overlap-wasi.md)
+
 **13 December · replay the original worker-pool assertions individually.**
 Qwen3.5 0.8B Q8 yielded three passes from nine verdicts. Qwen3 8B
 Q4 yielded two from eight. The 0.8B Infinity guest aborted during

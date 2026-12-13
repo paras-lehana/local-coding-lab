@@ -1,0 +1,449 @@
+{
+  "captured_local": "2026-12-14T00:11:59.992007+05:30",
+  "initial_capacity_receipt_sha256": "d12a1084ac17f1b23f8947ab4dd3d465bca17090c8beaebac116acfe11c6c265",
+  "earlier_guest_fuel_receipt_sha256": "130eefe17174135d653659a31d4d4c2d418da0afd7463ce194560dbeb2f7acd1",
+  "earlier_20000_line_receipt_sha256": "3aa8d98d70a31ca8e71f0d9bf303f9bd3985403ac44495cb55bd1937dc2d9c6e",
+  "frozen_import_boundary": "The exact extract and namespace functions run in the guest. Frozen task dispatch is inaccessible. The supplemental fixture supplies its own independent oracle.",
+  "difference_from_earlier_guest": "The earlier 150,000-line guest exhausted its instruction fuel. This run omits the unused frozen suite imports and uses a 12,000-line candidate limit without increasing guest fuel or host limits.",
+  "verified_console_capacity_receipt_sha256": "1d8f0f8fdef95e9418b0deb1e5937620cc14bd75780301044fd0f5baebaecdb8",
+  "host_samples_sha256": "0dc7c067233cd882879dcadccc78ce5f442aedfaa7783a1903bbeaf6816e4582",
+  "initial_admission_observation": "The original sampler treated its existing direct Windows System32 console host as a worker. The retry verified the console executable, PID and creation time. All other child identities remain disallowed.",
+  "scope": "Supplemental replay of four exact archived weighted interval scheduling replies",
+  "frozen_evaluator_sha256": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+  "frozen_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "supplement_sha256": "39afa3a5cbec2a502cfc4add8f7563b981b786789dfafb1dc643a81e3b26d188",
+  "measured_quantity": "Python line events in original extracted candidate code, excluding native-library lines",
+  "candidate_line_budget_per_case": 12000,
+  "guest_limits": {
+    "memory_mib": 128,
+    "fuel": 1300000000,
+    "timeout_seconds": 8,
+    "mounts": 0,
+    "network": false
+  },
+  "guest_pins": {
+    "wasmtime.exe": {
+      "bytes": 39529984,
+      "sha256": "6386502b2369300a764008f8e430f39c3bba56e639606b8ee66e289f7a86ba48"
+    },
+    "python-3.12.0.wasm": {
+      "url": "https://github.com/vmware-labs/webassembly-language-runtimes/releases/download/python/3.12.0%2B20231211-040d5a6/python-3.12.0.wasm",
+      "bytes": 26267204,
+      "sha256": "e5dc5a398b07b54ea8fdb503bf68fb583d533f10ec3f930963e02b9505f7a763"
+    }
+  },
+  "positive_and_negative_controls_passed": true,
+  "unrun_arms": [],
+  "cases": {
+    "authored_binary": {
+      "prelaunch_available_ram_bytes": [
+        3610562560,
+        3637813248
+      ],
+      "isolated_guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.266,
+        "peak_sampled_working_set_bytes": 310128640,
+        "available_ram_before_bytes": 3633426432,
+        "available_ram_minimum_bytes": 3364499456,
+        "stdin_sha256": "fc9815ebe92d6d768a82668c03a555b3e694a9bd660434babb1253f1672e6754",
+        "stdout_sha256": "22220a173ef258a67f9b5cb8b2ba0f0cb21266ccb5fa3363c2598f3b70481863",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cases": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "returned",
+          "expected": 31,
+          "observed": 31,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 30
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "returned",
+          "expected": 9223372036854775828,
+          "observed": 9223372036854775828,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 25
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 512,
+          "observed": 512,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 2565
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "returned",
+          "expected": 442,
+          "observed": 442,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 325
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 1009,
+          "observed": 1009,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 2565
+        }
+      },
+      "exit_category": "completed"
+    },
+    "authored_quadratic": {
+      "prelaunch_available_ram_bytes": [
+        3634556928,
+        3647385600
+      ],
+      "isolated_guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.25,
+        "peak_sampled_working_set_bytes": 310091776,
+        "available_ram_before_bytes": 3641917440,
+        "available_ram_minimum_bytes": 3404038144,
+        "stdin_sha256": "5b82dffdbbf4c1d4b867a0b44e3d14fa45aa8113750636fd5d3039f4a9efe8bb",
+        "stdout_sha256": "d785bfa09d5e141720f39d3c33a05ab05ad94bc4396f88c5d61ae626b9a60575",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cases": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "returned",
+          "expected": 31,
+          "observed": 31,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 37
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "returned",
+          "expected": 9223372036854775828,
+          "observed": 9223372036854775828,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 32
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 512,
+          "observed": 512,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 2564
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "returned",
+          "expected": 442,
+          "observed": 442,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 4356
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "line-budget",
+          "expected": 1009,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 12001
+        }
+      },
+      "exit_category": "completed"
+    },
+    "qwen4_q4_high": {
+      "original_report": "reports/2026-12-06-qwen4-35b-q4-experts4-schedule3072-isolated-grade.json",
+      "original_report_sha256": "04a2c6833b17962d2514af17279bd19b3eb926824b83739ae1915df72a034285",
+      "response_sha256": "568a6f22344195e3b7a7af2ef0a1ae8d084b9f2bb1693566e7a64d12816549df",
+      "prior_disposition": "61/61 archived functions. Raw fence failed the source-only contract.",
+      "prelaunch_available_ram_bytes": [
+        3639709696,
+        3645947904
+      ],
+      "isolated_guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.296,
+        "peak_sampled_working_set_bytes": 310534144,
+        "available_ram_before_bytes": 3639701504,
+        "available_ram_minimum_bytes": 3374268416,
+        "stdin_sha256": "6aaeed8933838e23de45f9de89536f1d2bea8293229a0f142917e7c3a860c299",
+        "stdout_sha256": "f3b170b433c7e5f30910075bdeaff6716f7affee2e25a6c6f6f309e129fb221f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cases": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "returned",
+          "expected": 31,
+          "observed": 31,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 48
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "returned",
+          "expected": 9223372036854775828,
+          "observed": 9223372036854775828,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 40
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 512,
+          "observed": 512,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 4104
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "returned",
+          "expected": 442,
+          "observed": 442,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 520
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 1009,
+          "observed": 1009,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 4104
+        }
+      },
+      "exit_category": "completed"
+    },
+    "coder14_q4_ws8p5": {
+      "original_report": "reports/2026-12-10-qwen25-coder14-ws8p5-schedule-source-review.json",
+      "original_report_sha256": "1f2d8eeae4c2958f11f3e6c77dbed46d402041cb9ae0cc5cbac5aec4b1d03fbe",
+      "response_sha256": "0bd9ee3da5e0f4ef2d62a79d5ac11ccfae60574b3021691d6c8b62fad90a9a15",
+      "prior_disposition": "Source review reported caller mutation and a quadratic backward scan.",
+      "prelaunch_available_ram_bytes": [
+        3627941888,
+        3690446848
+      ],
+      "isolated_guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.282,
+        "peak_sampled_working_set_bytes": 310312960,
+        "available_ram_before_bytes": 3691716608,
+        "available_ram_minimum_bytes": 3369566208,
+        "stdin_sha256": "640bcf298252afe371c77ddcd399fdbc51377975954f74611b8efb3235d9ac2d",
+        "stdout_sha256": "11af54ca7b4d71a89e01f1666ea50a56e27bc7849dd8e49a97dcfe7851ac44b9",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cases": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "returned",
+          "expected": 31,
+          "observed": 31,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 45
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "returned",
+          "expected": 9223372036854775828,
+          "observed": 9223372036854775828,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 36
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 512,
+          "observed": 512,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 4606
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "returned",
+          "expected": 442,
+          "observed": 442,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 4417
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "line-budget",
+          "expected": 1009,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 12001
+        }
+      },
+      "exit_category": "completed"
+    },
+    "gemma3_4b_qat_gpu35": {
+      "original_report": "reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-schedule.json",
+      "original_report_sha256": "5d5d65754a875b7a6c96e65682930b4cd38dacaafb341c21a4ef78775617b76d",
+      "response_sha256": "92a69222169bcdf96717cf342107705696443e11a9b9992720a3a8d0d8431df5",
+      "prior_disposition": "Source review reported caller mutation and a quadratic backward scan.",
+      "prelaunch_available_ram_bytes": [
+        3640340480,
+        3640279040
+      ],
+      "isolated_guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.141,
+        "peak_sampled_working_set_bytes": 310304768,
+        "available_ram_before_bytes": 3632160768,
+        "available_ram_minimum_bytes": 3424366592,
+        "stdin_sha256": "e0b549ad02456d947ab9192f3a57acf49b59bdb40d406581dd6e79cd873f7020",
+        "stdout_sha256": "160fb47249c7692e7199832c736737fe015846e8dc308e5c5fe1d87a14f41e26",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cases": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "returned",
+          "expected": 31,
+          "observed": 31,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 51
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "returned",
+          "expected": 9223372036854775828,
+          "observed": 9223372036854775828,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 40
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 512,
+          "observed": 512,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 5628
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "returned",
+          "expected": 442,
+          "observed": 442,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 4480
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "line-budget",
+          "expected": 1009,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 12001
+        }
+      },
+      "exit_category": "completed"
+    },
+    "original_flint": {
+      "original_report": "reports/2026-10-23-flint-coding.json",
+      "original_report_sha256": "90317eb27f9939fbbde754ddc0cc8257fc7c2fc269a07db678f36b3b6696333e",
+      "response_sha256": "f02f2a82c29ce96bbd43ae65dd6f614946edab1f81e89de1c538fce470e14845",
+      "prior_disposition": "61/61 archived checks.",
+      "prelaunch_available_ram_bytes": [
+        3645157376,
+        3616206848
+      ],
+      "isolated_guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.234,
+        "peak_sampled_working_set_bytes": 310296576,
+        "available_ram_before_bytes": 3606097920,
+        "available_ram_minimum_bytes": 3372003328,
+        "stdin_sha256": "617622a029d6342452a7e73521a733aded2249909becb9b18c72bc6a20d61981",
+        "stdout_sha256": "22220a173ef258a67f9b5cb8b2ba0f0cb21266ccb5fa3363c2598f3b70481863",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cases": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "returned",
+          "expected": 31,
+          "observed": 31,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 30
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "returned",
+          "expected": 9223372036854775828,
+          "observed": 9223372036854775828,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 25
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 512,
+          "observed": 512,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 2565
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "returned",
+          "expected": 442,
+          "observed": 442,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 325
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "returned",
+          "expected": 1009,
+          "observed": 1009,
+          "profit_correct": true,
+          "input_preserved": true,
+          "python_line_events": 2565
+        }
+      },
+      "exit_category": "completed"
+    }
+  },
+  "native_requests": 0,
+  "frozen_scores_changed": false,
+  "capsule_sha256": "44ba28119be6ccd70919e3d8f1e5b17b44e1854dda830bb9e908dd0926948c65",
+  "all_four_candidate_guests_exited_successfully": true
+}

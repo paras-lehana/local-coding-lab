@@ -1,5 +1,8 @@
 # Recursive Flint on RTX 3080 10 GB
 
+**14 December · supplemental weighted scheduling.** The original UD-IQ3_XXS scheduling reply preserved all five inputs and returned every exact profit. The 512-job overlap case took 2,565 observed Python line events.
+[Five isolated cases and original verdicts](../../../reports/2026-12-14-archive-schedule-overlap-wasi.md)
+
 **13 December · worker-pool settlement.** The same archived UD-IQ3_XXS
 implementation that passed the original 11 checks also passed **3/3**
 supplemental virtual-time checks. It returns the first error while a

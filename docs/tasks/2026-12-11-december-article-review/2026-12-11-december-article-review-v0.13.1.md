@@ -2,6 +2,10 @@
 
 ## Latest status and resume order
 
+**14 December · check scheduler overlap and input preservation.**
+Qwen4 and Flint passed five independent weighted-scheduling cases. Preserve the frozen scores. The compact Q4 output-cap and Qwen4–LFM3 native handoffs remain separate.
+[Exact supplemental results](../../../reports/2026-12-14-archive-schedule-overlap-wasi.md)
+
 **13 December, 23:52 IST.** The main 36-request compact context observer
 closed before loading. Its 474 samples peaked at 4.91 GiB against its
 6 GiB threshold. The 4,096-output replay verified the terminal and

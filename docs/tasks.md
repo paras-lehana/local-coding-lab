@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+**14 December · check scheduler overlap and input preservation.**
+Bounded archival execution covered shuffled, adjacent and fully overlapping intervals. Qwen4 and Flint passed all five checks. The machine-readable receipt records the individual outcomes and admission limits.
+[Exact supplemental results](../reports/2026-12-14-archive-schedule-overlap-wasi.md)
+
 **13 December · update the article decisions and verify the next owner.**
 Three alternate Qwen4 precision files passed bounded header inspection.
 The compact 36-request observer closed at its RAM gate, and the

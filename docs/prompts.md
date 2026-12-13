@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+**14 December · check scheduler overlap and input preservation.**
+Continued the coding checklist during the compact native RAM wait. Bound four original scheduling replies to the same supplemental verifier and kept the outcome of each isolated execution.
+[Exact supplemental results](../reports/2026-12-14-archive-schedule-overlap-wasi.md)
+
 **13 December · incorporate eleven article findings and update the plan.**
 Revisited the reviews and task leaders, checked the compact handoff,
 and bounded the alternate Qwen4 precision family by reading four
