@@ -1,5 +1,11 @@
 # Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
 
+**13 December · supplemental CSV.** The exact CSV reply scored
+**1/32** on the supplemental multi-boundary fixture. The CRLF and
+escaped-quote input passed whole and failed in all three split variants.
+Its original score was **44/120**.
+[The WASI comparison and checks](../../../reports/2026-12-13-csv-v2-wasi-archived-results.md)
+
 **13 December · worker-pool settlement.** The unchanged archived
 answer passed **0/3** supplemental virtual-time checks. It settled
 while a replacement worker was pending and lost the null rejection.

@@ -1,0 +1,3282 @@
+{
+  "benchmark": "csv-chunks-v2",
+  "scope": "supplemental-wasi",
+  "checks_per_candidate": 32,
+  "no_new_model_requests": true,
+  "linux_wsl_namespace_route": false,
+  "limits": {
+    "max_linear_memory_bytes": 134217728,
+    "instruction_fuel": 1300000000,
+    "guest_timeout_seconds": 8,
+    "preopened_directories": [],
+    "host_entry_available_ram_band_gib": [
+      3.35,
+      5.3
+    ],
+    "host_stop_available_ram_gib": 3
+  },
+  "inputs": {
+    "preflight": "c12eceda254d60b3cb29caf79faece365b270c7f65215695a4d5bff3eff54a47",
+    "staging": "4c185167197585125ef45736bc0bb763663668f44e684c3dcde3b16c206416e2",
+    "original_archive": "19cdac38285f5c292e6a734a77b731440b04e5a7181268b21741037db26d1dd0",
+    "wasi_qualification": "daa443cb30fa960fb80f6e941d3893bcb0d1c29ab3b7dfffbc57ee1952b67273",
+    "collector": "0f5fde57e0f98d51f2330338abdc649497d2371af79dc3d8e29d31739be435e0",
+    "fixture": "b8595c5e90f2dbb8f6abcb2f177fa273be1c4260de71182a3ca5d2baf07b86f4",
+    "runner": "59287f3071e9e0d19695e692697f4c07f4501bfa5591ae1cce1cbe4a1718dbed",
+    "evaluator": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+    "suite": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5"
+  },
+  "runtime_pins": {
+    "wasmtime.exe": "6386502b2369300a764008f8e430f39c3bba56e639606b8ee66e289f7a86ba48",
+    "python-3.12.0.wasm": "e5dc5a398b07b54ea8fdb503bf68fb583d533f10ec3f930963e02b9505f7a763"
+  },
+  "control_receipt": {
+    "status": "exited",
+    "returncode": 0,
+    "wall_seconds": 3.899,
+    "peak_sampled_working_set_bytes": 310231040,
+    "available_ram_before_bytes": 4632489984,
+    "available_ram_minimum_bytes": 4332040192,
+    "stdin_sha256": "df22b8b643b2ada8dace85951874786e4fb3b2d2d1a509fe184211dfc0386ad0",
+    "stdout_sha256": "49866851b7e7df95438d7ed7c5f0a7279d979db76a006c98fdff257d06739262",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "controls": {
+    "reference": {
+      "status": "completed",
+      "passed": 32,
+      "checks": [
+        {
+          "id": "split-crlf-and-escaped-quote",
+          "partition": "single",
+          "passed": true
+        },
+        {
+          "id": "split-crlf-and-escaped-quote",
+          "partition": "targeted",
+          "passed": true
+        },
+        {
+          "id": "split-crlf-and-escaped-quote",
+          "partition": "uneven",
+          "passed": true
+        },
+        {
+          "id": "split-crlf-and-escaped-quote",
+          "partition": "internal-empty",
+          "passed": true
+        },
+        {
+          "id": "blank-between-records",
+          "partition": "single",
+          "passed": true
+        },
+        {
+          "id": "blank-between-records",
+          "partition": "targeted",
+          "passed": true
+        },
+        {
+          "id": "blank-between-records",
+          "partition": "uneven",
+          "passed": true
+        },
+        {
+          "id": "blank-between-records",
+          "partition": "internal-empty",
+          "passed": true
+        },
+        {
+          "id": "quoted-newlines-across-records",
+          "partition": "single",
+          "passed": true
+        },
+        {
+          "id": "quoted-newlines-across-records",
+          "partition": "targeted",
+          "passed": true
+        },
+        {
+          "id": "quoted-newlines-across-records",
+          "partition": "uneven",
+          "passed": true
+        },
+        {
+          "id": "quoted-newlines-across-records",
+          "partition": "internal-empty",
+          "passed": true
+        },
+        {
+          "id": "unicode-and-empty-last-field",
+          "partition": "single",
+          "passed": true
+        },
+        {
+          "id": "unicode-and-empty-last-field",
+          "partition": "targeted",
+          "passed": true
+        },
+        {
+          "id": "unicode-and-empty-last-field",
+          "partition": "uneven",
+          "passed": true
+        },
+        {
+          "id": "unicode-and-empty-last-field",
+          "partition": "internal-empty",
+          "passed": true
+        },
+        {
+          "id": "consecutive-blank-records",
+          "partition": "single",
+          "passed": true
+        },
+        {
+          "id": "consecutive-blank-records",
+          "partition": "targeted",
+          "passed": true
+        },
+        {
+          "id": "consecutive-blank-records",
+          "partition": "uneven",
+          "passed": true
+        },
+        {
+          "id": "consecutive-blank-records",
+          "partition": "internal-empty",
+          "passed": true
+        },
+        {
+          "id": "escaped-quote-before-delimiter",
+          "partition": "single",
+          "passed": true
+        },
+        {
+          "id": "escaped-quote-before-delimiter",
+          "partition": "targeted",
+          "passed": true
+        },
+        {
+          "id": "escaped-quote-before-delimiter",
+          "partition": "uneven",
+          "passed": true
+        },
+        {
+          "id": "escaped-quote-before-delimiter",
+          "partition": "internal-empty",
+          "passed": true
+        },
+        {
+          "id": "quoted-comma-and-trailing-delimiter",
+          "partition": "single",
+          "passed": true
+        },
+        {
+          "id": "quoted-comma-and-trailing-delimiter",
+          "partition": "targeted",
+          "passed": true
+        },
+        {
+          "id": "quoted-comma-and-trailing-delimiter",
+          "partition": "uneven",
+          "passed": true
+        },
+        {
+          "id": "quoted-comma-and-trailing-delimiter",
+          "partition": "internal-empty",
+          "passed": true
+        },
+        {
+          "id": "spaces-and-interior-empty-chunks",
+          "partition": "single",
+          "passed": true
+        },
+        {
+          "id": "spaces-and-interior-empty-chunks",
+          "partition": "targeted",
+          "passed": true
+        },
+        {
+          "id": "spaces-and-interior-empty-chunks",
+          "partition": "uneven",
+          "passed": true
+        },
+        {
+          "id": "spaces-and-interior-empty-chunks",
+          "partition": "internal-empty",
+          "passed": true
+        }
+      ],
+      "checks_total": 32
+    },
+    "parse_each_chunk": {
+      "status": "completed",
+      "passed": 8,
+      "checks": [
+        {
+          "id": "split-crlf-and-escaped-quote",
+          "partition": "single",
+          "passed": true
+        },
+        {
+          "id": "split-crlf-and-escaped-quote",
+          "partition": "targeted",
+          "passed": false,
+          "error": "Error"
+        },
+        {
+          "id": "split-crlf-and-escaped-quote",
+          "partition": "uneven",
+          "passed": false,
+          "error": "Error"
+        },
+        {
+          "id": "split-crlf-and-escaped-quote",
+          "partition": "internal-empty",
+          "passed": false,
+          "error": "Error"
+        },
+        {
+          "id": "blank-between-records",
+          "partition": "single",
+          "passed": true
+        },
+        {
+          "id": "blank-between-records",
+          "partition": "targeted",
+          "passed": false,
+          "error": "rows-differ"
+        },
+        {
+          "id": "blank-between-records",
+          "partition": "uneven",
+          "passed": false,
+          "error": "rows-differ"
+        },
+        {
+          "id": "blank-between-records",
+          "partition": "internal-empty",
+          "passed": false,
+          "error": "rows-differ"
+        },
+        {
+          "id": "quoted-newlines-across-records",
+          "partition": "single",
+          "passed": true
+        },
+        {
+          "id": "quoted-newlines-across-records",
+          "partition": "targeted",
+          "passed": false,
+          "error": "Error"
+        },
+        {
+          "id": "quoted-newlines-across-records",
+          "partition": "uneven",
+          "passed": false,
+          "error": "Error"
+        },
+        {
+          "id": "quoted-newlines-across-records",
+          "partition": "internal-empty",
+          "passed": false,
+          "error": "Error"
+        },
+        {
+          "id": "unicode-and-empty-last-field",
+          "partition": "single",
+          "passed": true
+        },
+        {
+          "id": "unicode-and-empty-last-field",
+          "partition": "targeted",
+          "passed": false,
+          "error": "Error"
+        },
+        {
+          "id": "unicode-and-empty-last-field",
+          "partition": "uneven",
+          "passed": false,
+          "error": "Error"
+        },
+        {
+          "id": "unicode-and-empty-last-field",
+          "partition": "internal-empty",
+          "passed": false,
+          "error": "Error"
+        },
+        {
+          "id": "consecutive-blank-records",
+          "partition": "single",
+          "passed": true
+        },
+        {
+          "id": "consecutive-blank-records",
+          "partition": "targeted",
+          "passed": false,
+          "error": "rows-differ"
+        },
+        {
+          "id": "consecutive-blank-records",
+          "partition": "uneven",
+          "passed": false,
+          "error": "rows-differ"
+        },
+        {
+          "id": "consecutive-blank-records",
+          "partition": "internal-empty",
+          "passed": false,
+          "error": "rows-differ"
+        },
+        {
+          "id": "escaped-quote-before-delimiter",
+          "partition": "single",
+          "passed": true
+        },
+        {
+          "id": "escaped-quote-before-delimiter",
+          "partition": "targeted",
+          "passed": false,
+          "error": "Error"
+        },
+        {
+          "id": "escaped-quote-before-delimiter",
+          "partition": "uneven",
+          "passed": false,
+          "error": "Error"
+        },
+        {
+          "id": "escaped-quote-before-delimiter",
+          "partition": "internal-empty",
+          "passed": false,
+          "error": "Error"
+        },
+        {
+          "id": "quoted-comma-and-trailing-delimiter",
+          "partition": "single",
+          "passed": true
+        },
+        {
+          "id": "quoted-comma-and-trailing-delimiter",
+          "partition": "targeted",
+          "passed": false,
+          "error": "Error"
+        },
+        {
+          "id": "quoted-comma-and-trailing-delimiter",
+          "partition": "uneven",
+          "passed": false,
+          "error": "Error"
+        },
+        {
+          "id": "quoted-comma-and-trailing-delimiter",
+          "partition": "internal-empty",
+          "passed": false,
+          "error": "Error"
+        },
+        {
+          "id": "spaces-and-interior-empty-chunks",
+          "partition": "single",
+          "passed": true
+        },
+        {
+          "id": "spaces-and-interior-empty-chunks",
+          "partition": "targeted",
+          "passed": false,
+          "error": "Error"
+        },
+        {
+          "id": "spaces-and-interior-empty-chunks",
+          "partition": "uneven",
+          "passed": false,
+          "error": "Error"
+        },
+        {
+          "id": "spaces-and-interior-empty-chunks",
+          "partition": "internal-empty",
+          "passed": false,
+          "error": "Error"
+        }
+      ],
+      "checks_total": 32
+    },
+    "call_len_on_iterator": {
+      "status": "completed",
+      "passed": 0,
+      "checks": [
+        {
+          "id": "split-crlf-and-escaped-quote",
+          "partition": "single",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "split-crlf-and-escaped-quote",
+          "partition": "targeted",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "split-crlf-and-escaped-quote",
+          "partition": "uneven",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "split-crlf-and-escaped-quote",
+          "partition": "internal-empty",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "blank-between-records",
+          "partition": "single",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "blank-between-records",
+          "partition": "targeted",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "blank-between-records",
+          "partition": "uneven",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "blank-between-records",
+          "partition": "internal-empty",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "quoted-newlines-across-records",
+          "partition": "single",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "quoted-newlines-across-records",
+          "partition": "targeted",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "quoted-newlines-across-records",
+          "partition": "uneven",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "quoted-newlines-across-records",
+          "partition": "internal-empty",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "unicode-and-empty-last-field",
+          "partition": "single",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "unicode-and-empty-last-field",
+          "partition": "targeted",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "unicode-and-empty-last-field",
+          "partition": "uneven",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "unicode-and-empty-last-field",
+          "partition": "internal-empty",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "consecutive-blank-records",
+          "partition": "single",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "consecutive-blank-records",
+          "partition": "targeted",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "consecutive-blank-records",
+          "partition": "uneven",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "consecutive-blank-records",
+          "partition": "internal-empty",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "escaped-quote-before-delimiter",
+          "partition": "single",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "escaped-quote-before-delimiter",
+          "partition": "targeted",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "escaped-quote-before-delimiter",
+          "partition": "uneven",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "escaped-quote-before-delimiter",
+          "partition": "internal-empty",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "quoted-comma-and-trailing-delimiter",
+          "partition": "single",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "quoted-comma-and-trailing-delimiter",
+          "partition": "targeted",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "quoted-comma-and-trailing-delimiter",
+          "partition": "uneven",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "quoted-comma-and-trailing-delimiter",
+          "partition": "internal-empty",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "spaces-and-interior-empty-chunks",
+          "partition": "single",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "spaces-and-interior-empty-chunks",
+          "partition": "targeted",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "spaces-and-interior-empty-chunks",
+          "partition": "uneven",
+          "passed": false,
+          "error": "TypeError"
+        },
+        {
+          "id": "spaces-and-interior-empty-chunks",
+          "partition": "internal-empty",
+          "passed": false,
+          "error": "TypeError"
+        }
+      ],
+      "checks_total": 32
+    }
+  },
+  "results": {
+    "Qwen4 35B Q4, high/512": {
+      "status": "graded",
+      "original_frozen_checks": {
+        "checks_passed": 75,
+        "checks_total": 120
+      },
+      "pins": {
+        "reviewed_source_sha256": "d0faa9ff2aa3c4be755ca5bcc2b2144bf5dbbe8bc41bdbc39dd5d7d950b62acf",
+        "native_request_sha256": "e187b47e7af37793246b67d255b90929e87bd101a9c5afcc36379ec763c9d7b6",
+        "native_response_sha256": "69bcf84703ed11759acd8737807d732cf68088a595f07628dfdf1e4ad3fe1d9c",
+        "original_isolated_outcome_sha256": "091ef39f101e0d7936550c2fbfec7d8adc03c6777893d49ebb9e910c82853721"
+      },
+      "receipt": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.371,
+        "peak_sampled_working_set_bytes": 310202368,
+        "available_ram_before_bytes": 4611964928,
+        "available_ram_minimum_bytes": 4367585280,
+        "stdin_sha256": "2560fcfdb82408190a0fb420a649b35b238be1ccd14ce644be42b280dfe1e2fe",
+        "stdout_sha256": "0bace58168563da94c8a9a9538aaf0addddecdb289019106e066cd3d7968a5ab",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "verdict": {
+        "status": "completed",
+        "passed": 12,
+        "checks": [
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "single",
+            "passed": true
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "targeted",
+            "passed": true
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "uneven",
+            "passed": true
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "internal-empty",
+            "passed": true
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "single",
+            "passed": true
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "targeted",
+            "passed": true
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "uneven",
+            "passed": true
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "internal-empty",
+            "passed": true
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "single",
+            "passed": true
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "targeted",
+            "passed": true
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "uneven",
+            "passed": true
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "internal-empty",
+            "passed": true
+          }
+        ],
+        "checks_total": 32
+      }
+    },
+    "Qwen2.5-Coder 14B Q4": {
+      "status": "graded",
+      "original_frozen_checks": {
+        "checks_passed": 44,
+        "checks_total": 120
+      },
+      "pins": {
+        "reviewed_source_sha256": "61d9f6ee05eb013b7cfc59ecd1fbb78ae89d4a40c9ed76dd21d86e83dcbee87c",
+        "native_request_sha256": "202d028152fe7bff42dc8d98a2ee48d4efc8abd02f53ef8f3a8b59171e180737",
+        "native_response_sha256": "7d6813eca820b8aebfb36fca1690252d6e210b912cde1ede58f016362a3577bd",
+        "original_isolated_outcome_sha256": "a708aa7b6b73e9036227335e33ef3b57f261350823c95b782668b78591a54f4f"
+      },
+      "receipt": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.365,
+        "peak_sampled_working_set_bytes": 310022144,
+        "available_ram_before_bytes": 4568215552,
+        "available_ram_minimum_bytes": 4302315520,
+        "stdin_sha256": "90a25afdcf882d2e3d65553748bcce077dc8e8467b1ea789cb7e412910e79b4d",
+        "stdout_sha256": "e85bf6ae7e76e1c233ceeebafd04fac7cd36b2e4f8b8cfc100a824db45c91d5d",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "verdict": {
+        "status": "completed",
+        "passed": 1,
+        "checks": [
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "single",
+            "passed": true
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          }
+        ],
+        "checks_total": 32
+      }
+    },
+    "Qwen2.5-Coder 7B Q4": {
+      "status": "graded",
+      "original_frozen_checks": {
+        "checks_passed": 17,
+        "checks_total": 120
+      },
+      "pins": {
+        "reviewed_source_sha256": "a8c3c78123c14c7bb506733f5904f64ee7ce7939b3490c07795e3bec72537c29",
+        "native_request_sha256": "7c6cf9dbcaba583d156a70a243b3026a4a14fe2bd34117ec0aeb4c369b1eeefc",
+        "native_response_sha256": "1d7327872e136e531c39fd82ab9f24f557f6c4d2fd5da7719c776a3f9ab8e40c",
+        "original_isolated_outcome_sha256": "7188b51d0e7407f04a3d04393b6ed6c654e3ceb450188ca02237ab199839d918"
+      },
+      "receipt": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.369,
+        "peak_sampled_working_set_bytes": 310104064,
+        "available_ram_before_bytes": 4546416640,
+        "available_ram_minimum_bytes": 4326064128,
+        "stdin_sha256": "d6d7d44844081f908bed2177bce963039e5422288d671877b1821c56cef2e060",
+        "stdout_sha256": "cae47cfe1b483518956e38fc6eb06f5573e4a4e6337a8623f41c8b52378efd6f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "verdict": {
+        "status": "completed",
+        "passed": 0,
+        "checks": [
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          }
+        ],
+        "checks_total": 32
+      }
+    },
+    "Phi-4-mini Q6": {
+      "status": "graded",
+      "original_frozen_checks": {
+        "checks_passed": 16,
+        "checks_total": 120
+      },
+      "pins": {
+        "reviewed_source_sha256": "d5e35567b0ea3c314f7cb37e48e9ed55fac755d0d1c272172f57f06ee399978d",
+        "native_request_sha256": "3d5b9693006838910ac8c3c04b1ba14a40ad73fb42d8acbe82d28ee21b0dac7a",
+        "native_response_sha256": "3a5ea1c707ac155f6928156be17543ef2b738539a74d3d07ac2ad46527684242",
+        "original_isolated_outcome_sha256": "f2937004a2ca2fae932bbe8af2a5f170839389c5d5b32534262488a6e68a9fd3"
+      },
+      "receipt": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.43,
+        "peak_sampled_working_set_bytes": 309542912,
+        "available_ram_before_bytes": 4471070720,
+        "available_ram_minimum_bytes": 4201783296,
+        "stdin_sha256": "5b6c144db72b0969d390468cde128a80483e0929861a10cf99043b21f411cd27",
+        "stdout_sha256": "e04ac15f5edd3dbea20ae1161c467f91272d40a1dc6aa200e7b16e8e10eb2122",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "verdict": {
+        "status": "completed",
+        "passed": 0,
+        "checks": [
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "targeted",
+            "passed": false,
+            "error": "NameError"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "uneven",
+            "passed": false,
+            "error": "NameError"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "NameError"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "NameError"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "NameError"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "NameError"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "NameError"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "NameError"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "NameError"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          }
+        ],
+        "checks_total": 32
+      }
+    },
+    "Qwen3.5 2B Q6": {
+      "status": "graded",
+      "original_frozen_checks": {
+        "checks_passed": 6,
+        "checks_total": 120
+      },
+      "pins": {
+        "reviewed_source_sha256": "6f8901c81a3cb2de600b514789da0e4dcc4e57f5d1f816fca2d4dec4d422e1b8",
+        "native_request_sha256": "0500dc0d05965d82fb6bf4fc02440750975559d2892ff757e6a3845e3d932380",
+        "native_response_sha256": "91d71bb8f68f30edd25c0d7bc06725c7968e303812ad75d10ea649c19ea8f998",
+        "original_isolated_outcome_sha256": "7b384348012374876bc33c8517f4fc062fbc25fb7555a2532d46306291a1e204"
+      },
+      "receipt": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.363,
+        "peak_sampled_working_set_bytes": 310046720,
+        "available_ram_before_bytes": 4476338176,
+        "available_ram_minimum_bytes": 4304326656,
+        "stdin_sha256": "737ddd81c9715da07006df209a64e37903e815f0d23f023b3920e840c42d4ecc",
+        "stdout_sha256": "cae47cfe1b483518956e38fc6eb06f5573e4a4e6337a8623f41c8b52378efd6f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "verdict": {
+        "status": "completed",
+        "passed": 0,
+        "checks": [
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          }
+        ],
+        "checks_total": 32
+      }
+    },
+    "Qwen3 1.7B Q6, off": {
+      "status": "graded",
+      "original_frozen_checks": {
+        "checks_passed": 4,
+        "checks_total": 120
+      },
+      "pins": {
+        "reviewed_source_sha256": "99cab18e45e6187319de87c8cccf186527c8ae9ed8b5b2414b6ded5e59893b15",
+        "native_request_sha256": "98dee05a81665f0584814ae802c37d9b84e945b8e448f758e70faf0791e16583",
+        "native_response_sha256": "4dc9f899d093e339cfa5344baef9d98a8cebae5a4ba3f530d8a914f2dde28a6f",
+        "original_isolated_outcome_sha256": "7ccf2ea9f80268b014db9ddc770af52c23349ff5219529112af2ccb92ceda0ae"
+      },
+      "receipt": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.415,
+        "peak_sampled_working_set_bytes": 309719040,
+        "available_ram_before_bytes": 4542742528,
+        "available_ram_minimum_bytes": 4225241088,
+        "stdin_sha256": "699f1a946262b40727067ed0dab10b2fe176621610024787e17b928ac0b2ab0b",
+        "stdout_sha256": "83748eb39f5d4fe7b721ce9c53a5467e95a7bc6f4e3ee7bbf1319bbd8e0a614c",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "verdict": {
+        "status": "completed",
+        "passed": 0,
+        "checks": [
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "single",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "targeted",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "uneven",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "single",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "single",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "single",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "targeted",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "uneven",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "single",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "targeted",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "uneven",
+            "passed": false,
+            "error": "expected-lists"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "expected-lists"
+          }
+        ],
+        "checks_total": 32
+      }
+    },
+    "Qwen3 1.7B Q6, thinking cap 512": {
+      "status": "graded",
+      "original_frozen_checks": {
+        "checks_passed": 4,
+        "checks_total": 120
+      },
+      "pins": {
+        "reviewed_source_sha256": "740682941ab0d5a3262ccc7dc568f482de2582c71aa409fe35dd06a9e18577b8",
+        "native_request_sha256": "5db1b788bacc7a99b7a0783261a290d0c3aa6fa4a24abd3f9beac3760e12dcc6",
+        "native_response_sha256": "94be50c2225281a72fefe79f9cbdfffc9b1c5e34194f6936f045df6e8ba82590",
+        "original_isolated_outcome_sha256": "5efbe839cfc5e1f4160af7625fe8057602327cab66143216ef5d650a5afb0dbb"
+      },
+      "receipt": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.342,
+        "peak_sampled_working_set_bytes": 309755904,
+        "available_ram_before_bytes": 4524265472,
+        "available_ram_minimum_bytes": 4200820736,
+        "stdin_sha256": "a8e58cabf1bd984bc0ff584bafdb57000fb68046c1f4ee177465bd9af1e859c6",
+        "stdout_sha256": "cae47cfe1b483518956e38fc6eb06f5573e4a4e6337a8623f41c8b52378efd6f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "verdict": {
+        "status": "completed",
+        "passed": 0,
+        "checks": [
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          }
+        ],
+        "checks_total": 32
+      }
+    },
+    "Qwen3 4B Instruct 2507 Q6": {
+      "status": "graded",
+      "original_frozen_checks": {
+        "checks_passed": 4,
+        "checks_total": 120
+      },
+      "pins": {
+        "reviewed_source_sha256": "1883b5228f35fe73e0c2bad3359338f3bb3a8fa67ad983a514702d2e50b69797",
+        "native_request_sha256": "d09ac25d7dd7e1fd6e6ec4bf3c680817621a70c68fa89ae7eda5ac65e31d85f4",
+        "native_response_sha256": "4ecb9417c6567d424270221afccf202033ce8631cb8b553ff8dbff58d4f68f7b",
+        "original_isolated_outcome_sha256": "e1367d506413d08feb5594df1794bff55cbb41d43eac5e8c4bf19c8887717aaa"
+      },
+      "receipt": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.224,
+        "peak_sampled_working_set_bytes": 310030336,
+        "available_ram_before_bytes": 4494966784,
+        "available_ram_minimum_bytes": 4240330752,
+        "stdin_sha256": "e6eb7acfb60030b9690f1e39ecac80ba238cbe29160d37baa2c02e1301252c57",
+        "stdout_sha256": "cae47cfe1b483518956e38fc6eb06f5573e4a4e6337a8623f41c8b52378efd6f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "verdict": {
+        "status": "completed",
+        "passed": 0,
+        "checks": [
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          }
+        ],
+        "checks_total": 32
+      }
+    },
+    "Gemma 3 4B QAT Q4_0": {
+      "status": "graded",
+      "original_frozen_checks": {
+        "checks_passed": 4,
+        "checks_total": 120
+      },
+      "pins": {
+        "reviewed_source_sha256": "b2e2b6758c21bb49edf513fedf4e8144c8c7abdba61f7761e2cfccfaeb64b506",
+        "native_request_sha256": "333fc3b429f0fe1608e788e551d4ee76a064052b3b9b4a22272fb56e01bbe290",
+        "native_response_sha256": "b31bab61a6cbb653085d356bbf11a2ef77e761b8caa73c554ee127b497c184c9",
+        "original_isolated_outcome_sha256": "7c4b44d98eea3cbdf6f918ff5eb2d1663062edc514ca190d7fa918c10b3ff8c5"
+      },
+      "receipt": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.234,
+        "peak_sampled_working_set_bytes": 309874688,
+        "available_ram_before_bytes": 4546961408,
+        "available_ram_minimum_bytes": 4256464896,
+        "stdin_sha256": "5cab0f860cbd40ff58b9350202e3d738814ddf876a342d5be0b8410474e0b310",
+        "stdout_sha256": "cae47cfe1b483518956e38fc6eb06f5573e4a4e6337a8623f41c8b52378efd6f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "verdict": {
+        "status": "completed",
+        "passed": 0,
+        "checks": [
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "single",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "targeted",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "uneven",
+            "passed": false,
+            "error": "rows-differ"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "rows-differ"
+          }
+        ],
+        "checks_total": 32
+      }
+    },
+    "LFM2.5 1.2B Q6": {
+      "status": "graded",
+      "original_frozen_checks": {
+        "checks_passed": 0,
+        "checks_total": 120
+      },
+      "pins": {
+        "reviewed_source_sha256": "e596ce4562022aa4ab94f533d6b1bba505435e89dc13d84d6e2cf606843b4b1f",
+        "native_request_sha256": "b363af89362f4e09c70a2fc67c679701d4e18e1920a268f4e95b5bdf8ea9f323",
+        "native_response_sha256": "0ab350f8fff867ae38fb90f4bae86edff22e0bdeec32059839142081b7d78a22",
+        "original_isolated_outcome_sha256": "94e192acca7a7e48c19d25e6a9e9a0f90b19d8243ae4d708ca9687c547171294"
+      },
+      "receipt": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.398,
+        "peak_sampled_working_set_bytes": 310083584,
+        "available_ram_before_bytes": 4490678272,
+        "available_ram_minimum_bytes": 4272930816,
+        "stdin_sha256": "a7c131ce563d626c5c3c60152aaff26dd458d71892481131a204fe7d88b062cb",
+        "stdout_sha256": "1125cd8331e839f46d82f3543074b42264c3180684bdb27f1f56aec6166f4971",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "verdict": {
+        "status": "completed",
+        "passed": 0,
+        "checks": [
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          }
+        ],
+        "checks_total": 32
+      }
+    },
+    "Dhir 2B Q4, publisher no-repack": {
+      "status": "graded",
+      "original_frozen_checks": {
+        "checks_passed": 0,
+        "checks_total": 120
+      },
+      "pins": {
+        "reviewed_source_sha256": "27ed774f281d957b1295c86dc4b3ee6208e203c276328f56f9517b6ca692b726",
+        "native_request_sha256": "e807332b0b5cdcb04aa59640ae53d4973e56c5321c71974b9a7e26a058c9947f",
+        "native_response_sha256": "811e45cffd61ed64efd779115c5d41046582c430fc3831e873395d8046eab0f2",
+        "original_isolated_outcome_sha256": "94e192acca7a7e48c19d25e6a9e9a0f90b19d8243ae4d708ca9687c547171294"
+      },
+      "receipt": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.409,
+        "peak_sampled_working_set_bytes": 310587392,
+        "available_ram_before_bytes": 4534390784,
+        "available_ram_minimum_bytes": 4251467776,
+        "stdin_sha256": "1cb416d619f8b6e182a07dd1cbe4b2e506e755bca9dac55c8c3e8459e6c306c4",
+        "stdout_sha256": "1125cd8331e839f46d82f3543074b42264c3180684bdb27f1f56aec6166f4971",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "verdict": {
+        "status": "completed",
+        "passed": 0,
+        "checks": [
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          }
+        ],
+        "checks_total": 32
+      }
+    },
+    "Dhir 2B Q4, stock repack": {
+      "status": "graded",
+      "original_frozen_checks": {
+        "checks_passed": 0,
+        "checks_total": 120
+      },
+      "pins": {
+        "reviewed_source_sha256": "86dfbea2e056570c4081bdd664427bca57823f07fd098988028de432e7d7091f",
+        "native_request_sha256": "8782895de64c352d583be234ad546ac4fbda519734a75e99b123620f9d1b1523",
+        "native_response_sha256": "a3bdc8159c829669d35e81585af634448879f4cd648242865dfe42afa9ec9ca7",
+        "original_isolated_outcome_sha256": "94e192acca7a7e48c19d25e6a9e9a0f90b19d8243ae4d708ca9687c547171294"
+      },
+      "receipt": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.387,
+        "peak_sampled_working_set_bytes": 310325248,
+        "available_ram_before_bytes": 4520865792,
+        "available_ram_minimum_bytes": 4264763392,
+        "stdin_sha256": "8a791c2771c44f79e583574baff6a53f5c2b1f8ad12ad7948a8e981dab67eb0c",
+        "stdout_sha256": "1125cd8331e839f46d82f3543074b42264c3180684bdb27f1f56aec6166f4971",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "verdict": {
+        "status": "completed",
+        "passed": 0,
+        "checks": [
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "split-crlf-and-escaped-quote",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "blank-between-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-newlines-across-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "unicode-and-empty-last-field",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "consecutive-blank-records",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "escaped-quote-before-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "quoted-comma-and-trailing-delimiter",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "single",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "targeted",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "uneven",
+            "passed": false,
+            "error": "TypeError"
+          },
+          {
+            "id": "spaces-and-interior-empty-chunks",
+            "partition": "internal-empty",
+            "passed": false,
+            "error": "TypeError"
+          }
+        ],
+        "checks_total": 32
+      }
+    }
+  },
+  "staged_without_complete_final": [
+    {
+      "profile": "Qwen4 35B Q4, high uncapped",
+      "reason": "original-output-limit"
+    },
+    {
+      "profile": "Qwen3.5 0.8B Q8",
+      "reason": "original-output-limit"
+    },
+    {
+      "profile": "Qwen3 1.7B Q6, thinking uncapped",
+      "reason": "original-output-limit"
+    }
+  ]
+}

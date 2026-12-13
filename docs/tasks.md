@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · close the staged CSV supplemental batch.** Verified all
+twelve exact sources in separate bounded WASI guests after three authored
+controls reproduced their expected partition scores. Qwen4 scored 12/32,
+Coder 14B 1/32, and the others 0/32. The prior Linux observer rejected
+an earlier terminal disposition before executing a candidate. The current
+native queue stayed live. [CSV report and receipts](../reports/2026-12-13-csv-v2-wasi-archived-results.md)
+
 **13 December · trace the ledger count errors.** Rechecked six exact
 native count requests. The frozen file had 120 records on 242 physical
 lines. The three failed GLM profiles each saw one numbered copy and

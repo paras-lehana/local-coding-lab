@@ -1,5 +1,12 @@
 # Qwen3-1.7B Q6: fast dense control, weak thinking-off coding
 
+**13 December · supplemental CSV.** Thinking-off and cap-512 CSV
+replies both scored **0/32** on the supplemental fixture. Thinking off
+returned the wrong output type in 28 checks. The capped reply returned
+wrong rows in all 32. Both originally scored **4/120**. The uncapped
+reply had reached its output limit and remains unscored.
+[The WASI comparison and checks](../../../reports/2026-12-13-csv-v2-wasi-archived-results.md)
+
 **13 December ? matched stream review.** At the same 2,048-token
 total limit, the 512-token thinking ceiling recovered 10/12 normal
 answers from 0/12 uncapped, while thinking off delivered 12/12. All three

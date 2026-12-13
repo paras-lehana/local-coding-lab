@@ -1,5 +1,10 @@
 # Qwen3-4B-Instruct-2507 Q6: strong supplied-context recall, unreliable coding
 
+**13 December · supplemental CSV.** The exact CSV reply scored
+**0/32** on the supplemental multi-boundary fixture. All 32 returned
+different rows. Its original score was **4/120**.
+[The WASI comparison and checks](../../../reports/2026-12-13-csv-v2-wasi-archived-results.md)
+
 **13 December · interval-subtraction control.** The original GPU Q6
 reply finished in **4.72 s** and passed **98/105** frozen checks. It
 returned equal results in 100 cases, then failed input preservation

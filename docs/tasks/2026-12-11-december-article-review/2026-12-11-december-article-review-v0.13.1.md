@@ -2,6 +2,17 @@
 
 ## Latest status and resume order
 
+**13 December, 22:48 IST.** The isolated WASI guest completed all
+32 supplemental CSV checks on twelve exact archived replies. Qwen4
+high/512 scored 12/32, Coder 14B 1/32, and ten other profiles 0/32.
+Three output-limited responses remain unscored. The earlier WSL CSV
+observer rejected an old prerequisite receipt and stopped before launch.
+The old dependent worker-pool and Qwen4 12K checkpoint observers are
+also terminal and need fresh independent registration. The newer compact
+context, larger-output replay and Qwen4 Continue changed-rule observers
+are separate and were live after grading.
+[All scores and failure types](../../../reports/2026-12-13-csv-v2-wasi-archived-results.md)
+
 **13 December, 22:32 IST.** The virtual-time worker-pool grader found
 an admitted RAM window. All four archived answers completed the three
 supplemental settlement checks in the isolated QuickJS guest. Flint

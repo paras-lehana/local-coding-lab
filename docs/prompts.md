@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the checklist during the low-RAM window.**
+The exact twelve complete CSV sources ran in bounded WASI guests. All
+three authored controls reproduced the prior results, and all historical
+attempt seals were preserved. The earlier CSV/worker/Qwen4 checkpoint
+chain ended on a prerequisite disposition. The active compact context
+and changed-rule observers remain separate. [Result and original grades](../reports/2026-12-13-csv-v2-wasi-archived-results.md)
+
 **13 December · test the file transport behind a wrong count.** Verify
 the exact archived response and the file returned by the tool. Stage
 separate numbering and separator changes while preserving the record

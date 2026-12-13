@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**13 December · compare twelve archived CSV implementations.** The five
+supplemental WASI metrics record the total and each partition category.
+The current tables contain **2,102 sealed attempts in 1,888 configurations**.
+All **2,090** preceding attempt seals were verified.
+[Current tables](../reports/2026-12-13-experiment-tables-csv-v2-wasi-v1/index.md)
+· [Page manifest](../reports/2026-12-13-experiment-tables-csv-v2-wasi-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-13-csv-v2-wasi-matrix-adoption.json)
+
 **13 December · add the worker-pool settlement diagnostic.** Four
 archived answers were checked with virtual timers in QuickJS. Three
 settlement indicators and their total stay distinct from the original

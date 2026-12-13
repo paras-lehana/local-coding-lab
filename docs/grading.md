@@ -272,6 +272,12 @@ enter this cohort as post-review diagnostics. Future model-facing
 requests use the same frozen prompt with the check data kept outside
 the input.
 
+The separate Windows WASI diagnostic uses the unchanged v2 case loader
+and scoring loop in a mount-free Python 3.12 guest. It reproduced
+three authored controls before grading twelve archived candidates.
+The original namespace wrapper and its Linux verdicts retain their
+own scope. [WASI results and qualification](../reports/2026-12-13-csv-v2-wasi-archived-results.md)
+
 ## Screening false positives
 
 The 13 December compact Q4 inventory retry passed the 4.50 GiB Windows

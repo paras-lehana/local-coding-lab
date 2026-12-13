@@ -1,5 +1,12 @@
 # 2 December 2026 expanded model campaign
 
+**13 December · supplemental coding progress.** Twelve archived CSV
+replies have full 32-check diagnostics. The unchanged Qwen4 high/512
+reply leads with **12/32**, with Coder 14B at **1/32**. The ledger now
+has **2,102 attempts and 1,888 configurations**. The overall checkpoint
+count is **58**, and **zero** expanded checklists are complete.
+[Results and original grades](../../../reports/2026-12-13-csv-v2-wasi-archived-results.md) · [Current matrix](../../experiment-matrix.md)
+
 **12 December · article-driven handoff.** The current matrix has **1,585 attempts and 1,712 configurations**, with **58/58** trained checkpoints responding and **0** fully closed expanded checklists. GPT-OSS low and medium each read all six sources and timed out without a final. Stock Dhir grading and matrix publication follow the GPT-OSS effort comparison. The one-tool control, Qwen4 table qualification and real Continue save/reread now have a serial order. The [current ranked status and resume order](../2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md#12-december-continuation-checkpoint) specifies the remaining Qwen4, Flash-Next, Tandem, Strata, Bonsai and Inkling comparisons.
 
 **12 December.** Added a **1.0 GiB** Qwen4 editor working-set choice with a **7.0 GiB** admission floor. The last failed window had **six adjacent sample pairs** that would have met the new floor. The exact Continue save and changed-rule test, CPU 8K slot, q8_0 cache, six GiB headroom, and stop limits stay fixed. The new test waits behind the active Bolt coding suite. The same three Bolt file variants wait behind Qwen4. [Fallback and current queue](../../../reports/2026-12-12-qwen4-editor-1gib-fallback-and-serial-queue.json)

@@ -1,5 +1,11 @@
 # Current model comparison
 
+**13 December · test mixed CSV boundaries.** Qwen4 Q4 high/512
+passed **12/32** checks, all partitions of three inputs. Coder 14B
+passed **1/32** and failed every split of the successful whole input.
+The other ten complete replies passed **0/32**. These are supplemental
+isolated results. [Scores, failure types and exact evidence](../reports/2026-12-13-csv-v2-wasi-archived-results.md)
+
 **13 December · compare worker-pool settlement.** Flint UD-IQ3_XXS
 passed **3/3** new virtual-time checks, the capped Qwen4 CPU answer
 passed **1/3** and Qwen2.5-Coder-14B Q4 and Qwen3-8B Q4 each passed **0/3**.

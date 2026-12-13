@@ -1,5 +1,11 @@
 # Evidence records for every model
 
+**13 December · compare twelve archived CSV implementations.** Ten model
+reports link the complete supplemental check results, including the
+thinking-cap pair for Qwen3 1.7B and the repack pair for Dhir 2B.
+Original coding results stay in their respective cohorts. All 58
+expanded checklists remain open. [Paired score table](../reports/2026-12-13-csv-v2-wasi-archived-results.md)
+
 **13 December · attach archived history and real editor evidence.**
 Reproduced the 30 archived history results byte for byte. Seven model
 checklists now identify their measured context result, including the

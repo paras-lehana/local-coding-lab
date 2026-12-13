@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · supplemental CSV.** The exact high/512 CSV reply scored
+**12/32** on the supplemental multi-boundary fixture, passing every
+partition of three inputs and none of the other five. Its original
+**75/120** score and the uncapped output limit remain recorded.
+[The WASI comparison and checks](../../../reports/2026-12-13-csv-v2-wasi-archived-results.md)
+
 **13 December · worker-pool settlement.** The archived CPU q8 KV
 answer with a 512-token reasoning cap passed **1/3** virtual-time checks.
 It retained the null rejection and failed prompt rejection with a pending
