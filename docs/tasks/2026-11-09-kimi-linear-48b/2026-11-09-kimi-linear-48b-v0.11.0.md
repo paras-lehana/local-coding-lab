@@ -1,5 +1,14 @@
 # Kimi-Linear-48B-A3B: historical model record
 
+**13 December · keep the latest identical ledger copy.** The exact
+vocabulary reproduced the archived count request at 17,060 tokens.
+Removing line numbers while retaining both copies saves 1,206 tokens.
+Keeping only the later exact copy saves 8,153 with numbers retained.
+Use the 32K slot for the paired run. The most compact one-copy request
+has only seven tokens of headroom in 16K with its full reply allowance.
+The new requests have no count or freshness grades yet.
+[Matched token budgets](../../../reports/2026-12-13-ledger-transport-token-budgets.md)
+
 **13 December · inspect duplicate ledger delivery.** The exact count
 request held two copies of the numbered 120-record ledger. Kimi
 reported 242, with no recorded explanation for the count. Keep both
