@@ -1,5 +1,18 @@
 # Prompt log — Local Coding Lab
 
+**13 December · review each new article, update the plan, rank the models
+and continue.** Reviewed the full article set against publisher material,
+the native ledger and current workbench reports. Qwen4 remains the
+instruction/edit leader. Flint leads frozen coding, Gemma 4 the public
+workflow suite, and Qwen3-8B the occupied-input replay. All 58 tracked
+checkpoints have native replies and all expanded checklists remain open.
+Registered the next LFM3 package comparison, verified the worker and
+grader offline, and checked 32 archived Q4 turn pairs. All four arms
+delivered all six sources and hit the final output cap. No additional
+native responses were collected.
+[Article summaries and experiment decisions](../articles.md#13-december-follow-up) ·
+[Evidence and queue](../reports/2026-12-13-lfm3-matched-package-real-tools-queue.json)
+
 **13 December · extend the long-context checklist.** Prepared matched
 4K, 8K and 12K occupied inputs across the three compact Qwen weights.
 Reproduced five archived native token sequences, regraded their unchanged

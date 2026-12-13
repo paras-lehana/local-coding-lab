@@ -1,5 +1,18 @@
 # Task log — Local Coding Lab
 
+**13 December · article decisions and the next LFM3 file-tool trial.**
+Reviewed all eleven pieces and updated the priorities for changed rules,
+matched Windows engines, higher precision and finished answers. Bound the
+next serial worker to the compact Qwen tail. Rechecked 32 archived LFM3
+Q4 turns and found all six file bodies delivered in every arm. All four
+original finals hit the output cap. Four mocked LFM3 workflows
+matched their archived cold request hashes, checked six exact file returns
+each and exercised the original grader. The eight QAD awake cases and
+twelve three-package file workflows remain queued behind live admission.
+[Article review](../articles.md#13-december-follow-up) ·
+[Rankings and pending order](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md) ·
+[Live observer receipt](../reports/2026-12-13-lfm3-matched-package-real-tools-queue.json)
+
 **13 December · calibrate and queue longer occupied inputs.** The pinned
 offline tokenizer reproduced five native Q8 token sequences exactly.
 The three new rungs contain **4,125**, **8,208** and **12,256** input

@@ -1,5 +1,19 @@
 # LiquidAI LFM3-1.7B
 
+**13 December · compare all three packages on live file-tool delivery.**
+The next serial observer follows the compact Qwen context comparison.
+After the QAD awake-history check, it runs eager and deferred tool
+discovery with 3 and 16 tools on each package. Files start outside the
+prompt. The review counts exact tool returns acknowledged in later turns
+and scores facts, citations and strict JSON only for completed original
+finals. Rechecking the **32** archived Q4 request and stream pairs
+verified that all four arms read the entry point first and delivered all
+six exact sources. All four original finals reached the 1,024-token cap.
+The next matched run tests whether package choice improves answer delivery
+after successful reads. All four offline rehearsals matched the archived
+cold request hashes. Native admission needs 5.25 GiB available RAM.
+[Archived wire review and queue](../../../reports/2026-12-13-lfm3-matched-package-real-tools-queue.json)
+
 **13 December · bind the QAD package to its own checklist evidence.** Liquid AI identifies QAD Q4_0 as a separately trained distillation checkpoint. The original two QAD finals came from an 8K CPU slot and each contained the six exact supplied file bodies. Both score **3/9 facts**, with **1/8** and **0/8** grounded citations. Its independent isolated SQLite answer scores **0/20**. The QAD checklist tracks these outcomes and its open awake cache, live file, context, editor and held-out checks. This is a review of archived responses. The repository-based roster count stays at 58. [Archived response verification and open checklist](../../../reports/2026-12-13-lfm3-qad-checkpoint-evidence.json) [Liquid AI's pinned model card](https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/blob/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/README.md#qad-q4_0-gguf)
 
 **13 December · QAD awake cache comparison queued.** All **11** serialized tokenizer fields and all **287** tensor names and shapes match across the installed Q4, Q6 and QAD packages. The third package can use the same 89-token fixture, CPU f16 KV, 8K slot and 1.25 GiB resident ceiling. The live trial requires **5.25 GiB** available RAM. During the passive checks, Windows peaked at **3.58 GiB** available. Six verified lab waiters totaled at most **35.5 MiB** private resident or **73.2 MiB** summed working set. Closing all six would still leave the host short of admission. No processes were terminated or trimmed. The exact source and configuration findings are reflected in the Qwen3 and LFM3 roster checklists. The QAD preflight sent zero native requests. [Exact preflight and passive samples](../../../reports/2026-12-13-lfm3-qad-cache-preflight-and-owned-ram.json)

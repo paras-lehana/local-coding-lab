@@ -1,0 +1,140 @@
+{
+    "date":  "2026-12-13",
+    "scope":  "Matched LFM3 live file tool collection after the compact Qwen occupied-context worker",
+    "prior_grounding_report":  "reports/2026-12-10-lfm3-q4-eager-deferred-real-grounding.json",
+    "prior_distillation_report":  "reports/2026-12-13-lfm3-qad-checkpoint-evidence.json",
+    "prior_awake_match":  "reports/2026-12-13-lfm3-awake-prefix-cache-matched-quants.json",
+    "provenance":  {
+                       "compare_lfm3_packages_real_tools_after_compact.py":  "a62d77e80ff89e6df59f0dabe6d3309e0218578dc6a0835f38cbefd088bbbc0c",
+                       "lfm3_grounding.py":  "fd279bc735efd2ccf0df2860d32ee3efccb97ccae1c6011247a96a961744508e",
+                       "lfm3_grounding_grade.py":  "ffd0d36a9e4497b74c08793b892b3d6131f85c749008968faa97eef0a7a0a25c",
+                       "2026-12-10-lfm3-q4-eager-deferred-real-grounding.json":  "159f1aa56fb44bf0733c3f7b0fb24cdc12c8ae3cec57165ba2705e50ef34ed0c",
+                       "file-probe-v1.json":  "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+                       "fingerprints.json":  "84f15863a695c3de7ad8b5fe5158c9fc3746823b4706cb98bb9defa2c3f754be",
+                       "run_lfm3_qad_quoted_prefix_awake.py":  "3bca39300b43f407a9d6ed438001b9b133e1979f712839053125704a3b1ebbe6",
+                       "lfm3-q4-quoted-cache-on-off-awake-plan.json":  "072ad67f515bbe6f9de2be486c79d72ee6129dcb2fd2725a721157b7855e19c0",
+                       "continue_compact_lfm3_frozen_precision.py":  "acd0265bd47ab0a0d7a8a2aafc81e9731470ccbf3000ff2f8d07ff60fbf03f7e",
+                       "command.json":  "49fbc3920b68afa0993f62f45de3b99323b8c01a41d18402f60edc8120cd43aa"
+                   },
+    "artifacts":  {
+                      "QAD-Q4_0":  {
+                                       "filename":  "LFM3-1.7B-QAD-Q4_0.gguf",
+                                       "bytes":  1049615680,
+                                       "sha256":  "43a7d09a0e9cba91b63eb7052488b9564569bddfd65754d2e426465e572a7452",
+                                       "url":  "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/LFM3-1.7B-QAD-Q4_0.gguf"
+                                   },
+                      "Q4_K_M":  {
+                                     "filename":  "LFM3-1.7B-Q4_K_M.gguf",
+                                     "bytes":  1099627808,
+                                     "sha256":  "3793e1e6e2266919d6e015287221b41100175a98eddaba92e111aed3b05c93c4",
+                                     "url":  "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/LFM3-1.7B-Q4_K_M.gguf"
+                                 },
+                      "Q6_K":  {
+                                   "filename":  "LFM3-1.7B-Q6_K.gguf",
+                                   "bytes":  1427638304,
+                                   "sha256":  "54e1bd947c77167823d45bf495f1c3e2d226ca7fb242f83cfa141ee3a6ab55c6",
+                                   "url":  "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/LFM3-1.7B-Q6_K.gguf"
+                               }
+                  },
+    "comparison_unit":  "Base Q4 vs base Q6 is a weight-quantization comparison. QAD is a separately distilled package.",
+    "runtime":  {
+                    "build":  "b13016-noprefetch-cpu-qwen4-v1",
+                    "device":  "CPU",
+                    "context_slot_tokens":  8192,
+                    "kv_k":  "f16",
+                    "kv_v":  "f16",
+                    "kv_placement":  "CPU",
+                    "slots":  1,
+                    "mmap":  true,
+                    "idle_sleep":  false,
+                    "seed":  73,
+                    "temperature":  0,
+                    "wall_seconds_per_complete_workflow":  1200,
+                    "max_output_tokens_per_turn":  1024
+                },
+    "registration":  {
+                         "status":  "live observer, waiting for predecessor and native admission",
+                         "plan_sha256":  "a9ae9b4e35f6f9b5c8cd7486a2d19617a43a9144fe34077dc0227dd40f4489b0",
+                         "observer_waiting_sha256":  "abbb59c42ba48c26573cf32bd36b55ab164f5b4abdc0280145803f1f12336778",
+                         "predecessor_plan_sha256":  "c44851723b8c386ed54aa394f7e7c784eab97d39d90f4c203ce4c135cef99c93",
+                         "predecessor_id":  "compact Qwen3.5-0.8B occupied-context comparison",
+                         "order":  [
+                                       "qad-awake",
+                                       "QAD-Q4_0",
+                                       "Q4_K_M",
+                                       "Q6_K"
+                                   ],
+                         "awake_cases":  8,
+                         "planned_native_file_workflows":  12,
+                         "arms_per_package":  [
+                                                  "eager-3",
+                                                  "deferred-3",
+                                                  "deferred-16",
+                                                  "eager-16"
+                                              ],
+                         "admission":  {
+                                           "ram_gib":  5.25,
+                                           "commit_gib":  12,
+                                           "idle_vram_guard_mib":  1024,
+                                           "disk_bytes":  13421772800,
+                                           "running_ram_stop_gib":  3,
+                                           "resident_cap_gib":  1.25
+                                       },
+                         "available_ram_mib_at_check":  1557,
+                         "available_commit_bytes_at_check":  16841490432,
+                         "disk_free_bytes_at_check":  13607211008,
+                         "local_ollama_loaded_models_at_check":  0,
+                         "native_requests_during_registration":  0,
+                         "new_grades":  0
+                     },
+    "rehearsal":  {
+                      "kind":  "Authored responses with mocked transport through the original frozen worker and grader",
+                      "cold_requests_match_archived_sha256":  4,
+                      "cases":  {
+                                    "eager-3":  {
+                                                    "original_cold_request_sha256":  "1f97b822c2b35ad1cdee075c3c587a1ac0d722f199056b1c2ad9e3502a89bb6f",
+                                                    "mocked_read_count":  6
+                                                },
+                                    "deferred-3":  {
+                                                       "original_cold_request_sha256":  "da84f1fb444d14139c2f9b0f5ab368b9447acf7f2b38ae73db5cf9333e6f5825",
+                                                       "mocked_read_count":  6
+                                                   },
+                                    "deferred-16":  {
+                                                        "original_cold_request_sha256":  "9a9d4730a0f8db712a605856735f9ceb5031888ee43469a42f7bae38a418ae8f",
+                                                        "mocked_read_count":  6
+                                                    },
+                                    "eager-16":  {
+                                                     "original_cold_request_sha256":  "025680fd31c07813ec58d9e3627a23c6b64055f5d3d34bcba5663b3c6cee50b4",
+                                                     "mocked_read_count":  6
+                                                 }
+                                }
+                  },
+    "archived_q4_baseline_review": {
+        "reviewed_native_request_stream_hash_pairs": 32,
+        "matched_original_native_job_receipt": true,
+        "all_arms_read_entrypoint_first": true,
+        "exact_sources_in_acknowledged_requests_per_arm": 6,
+        "last_turn_completion_tokens_per_arm": 1024,
+        "last_turn_visible_bytes_per_arm": 0,
+        "arm_outcomes": {
+            "eager-3": {"native_turns": 7, "wall_seconds": 131.578, "status": "incomplete-length"},
+            "deferred-3": {"native_turns": 9, "wall_seconds": 199.0, "status": "incomplete-length"},
+            "deferred-16": {"native_turns": 9, "wall_seconds": 194.328, "status": "incomplete-length"},
+            "eager-16": {"native_turns": 7, "wall_seconds": 171.985, "status": "incomplete-length"}
+        },
+        "new_model_requests": 0
+    },
+    "planned_after_matched_cohort": {
+        "status": "conditional, not registered",
+        "condition": "Matched packages repeat cap exits with no visible answer",
+        "route": "eager-3",
+        "reasoning_ceiling_arm": {"reasoning_tokens": 256, "total_output_tokens": 1024},
+        "output_ceiling_arm": {"reasoning": "same as original arm", "total_output_tokens": 2048},
+        "deadline_seconds_per_workflow": 1200
+    },
+    "scoring":  {
+                    "completed_final":  "Grade the original final with exact JSON, schema, facts, real citations and absence checks",
+                    "incomplete_final":  "Preserve terminal status and independently count exact bodies acknowledged in later turns",
+                    "decision_rule":  "Advance only on completed grounded answers. Use full workflow wall time and process or host resources to compare usable deployments."
+                }
+}

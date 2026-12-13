@@ -25,6 +25,41 @@ reports**. **Zero expanded checklists are complete.**
 
 ### Additions to the experiment order
 
+**13 December 06:37 IST · continue with the compact file-tool comparison.**
+The observer now waits behind the Qwen3.5-0.8B occupied-context worker.
+It first runs the eight-case LFM3 QAD awake-history control, then the same
+four live file-tool arms on QAD Q4_0, base Q4_K_M and base Q6_K. Each package
+gets a fresh 8K CPU slot with f16 RAM KV and a 1.25 GiB working-set ceiling.
+QAD has separately distilled weights. Compare it as a deployment package.
+All four mocked controls reproduced the earlier cold request SHA-256 and
+carried six exact file returns end to end. The native comparison needs
+5.25 GiB available RAM. The PC had about 1.52 GiB available at registration,
+and Ollama's loaded-model list was empty. No new inference has run.
+Rechecking 32 earlier native request and stream pairs
+confirmed the entry point came first and all six source returns reached
+the model in every arm. Each original final used 1,024 completion tokens
+and delivered zero visible bytes. If the matched packages repeat that
+pattern, use the shortest eager route to test a 256-token reasoning ceiling
+at the original 1,024-token total, then a separate 2,048-token total at
+original effort. The archived final-turn-only thinking toggle still hit
+the cap. Score the end-to-end runs independently of the supplied-history
+replays. [Archived final-turn control](../../../reports/2026-12-10-lfm3-exact-final-thinking-off-replay.json)
+[Live registration and frozen settings](../../../reports/2026-12-13-lfm3-matched-package-real-tools-queue.json)
+
+### What changes after rereading the articles
+
+| Order | Decision | Evidence that advances the plan |
+|---|---|---|
+| 1 | Finish Qwen4's same-chat rule change in Continue, then Copilot and the held-out Canvas project. | Capture original request bytes and effective thinking mode. Verify that the model reads the new authoritative source and saves code that passes the updated tests. An identical-source control and an omission control distinguish freshness from guesses. |
+| 2 | Separate context occupancy, cache reuse and quantization. | Use the same occupied prompt for CPU f16 and supported q8 KV, then cold, repeat, middle edit and omission at higher rungs. For Qwen4 Q4/Q5/Q6, hold the lookup table fixed. Keep the effort and draft-depth comparisons separate. |
+| 3 | Run the matched Windows engine baseline when CUDA inference qualifies. | Stock cache off, stock cache on, and Tandem with the same GGUF and effective cache bytes. Strata Compact on its own pack is a deployment comparison. Track approximate routing, MTP and conversation snapshots as separate changes. |
+| 4 | Put Flash-Next, Bonsai and Inkling through the same file/edit contract. | Plain Flash effort first, then its two-pass adapter. Portable Bonsai Q2_0 before packing or fine-tuning. Conventional-precision Inkling at the released three passes first, with the 5.4 GB build as a separate experimental route. A model advances on code and verified source results. Track deadline, empty final, malformed source and behavior failure distinctly. |
+
+All eleven source summaries and the reasons for those tests are in the
+[article ledger](../../../articles.md#9-december-2026--eleven-articles-on-local-coding).
+The [Windows Tandem build](../../../reports/2026-12-12-tandem-windows-fork-linked-and-passive-ram.json)
+is complete. Its matched local inference comparison remains open.
+
 **13 December 06:27 IST · extend the compact context benchmark.** The
 matched Q4, Q6 and Q8 worker now follows the compact comparison with 36
 requests at three measured input lengths. Source edits and omission use

@@ -129,6 +129,44 @@ that fallback. [Qwen Cloud model catalog](https://docs.qwencloud.com/developer-g
 | **Tandem.cpp vs Official llama.cpp**, Loengnavy | Tandem runs some expert-cache misses on CPU while others are fetched to GPU. On the cited 5070 Ti, Tandem/Strata scored 50.9/30.8 tok/s at a 32 GB RAM budget and 76.5/86.3 at 64 GB. | The ordering reverses with RAM. Recent upstream expert-cache controls also deserve a tuned baseline. A separate Windows route, moe-cache v0.3.9.2, ships a CPU/Vulkan kit with Qwen4 support and an exact-mode control. Its publisher reports no matched speed gain for this release. Keep an identical-weights stock versus plugin comparison separate from Tandem and Strata. [Pinned Windows engine check](reports/2026-12-10-windows-moe-cache-and-tandem-preflight.json) On our actual 10 GiB GPU and 31 GiB WSL guest the v0.5.3 launcher chose mmap, CPU experts and a GPU expert cache for both candidate packs. Fourteen selected launcher tests passed. No Tandem tokens were generated. [Pinned implementation](https://github.com/ewhacc/tandem.cpp/tree/59551209cc29eae785cc09cf1d9d78a4ea755acc) | Compare upstream cache off/on to the fork with the identical GGUF in the same OS, drafting and approximate routes initially off. Match cache bytes, occupancy and source workload. [Local preflight and measurement design](docs/tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md#engine-comparison) |
 | **Two 26B-Plus Models Under 6GB**, Anubhav | Bonsai's trained ternary PTQ1_0 is about 5.994 GB. Inkling's 5.4 GB custom Apple build peaked at about 6.4 GB in the reported test. Short Python examples looked promising, with differences in the steps needed to finish. | Different formats require different runtimes. Our Bonsai passed 34/34 isolated cache behaviors, accepted a NaN TTL and miscopied one Devanagari value. Windows b13016 includes Inkling architecture definitions. The ordinary Mini IQ4_NL artifact is 17.63 GB. [PrismML](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) · [Apple-specific Inkling pack](https://huggingface.co/shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-5.4GB) · [Windows candidate](https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF/tree/0bdc580634ceac4c4d921f452777bf44228de9af) | Compare Bonsai PTQ1_0 with stock Q2_0 and, where supported, PQ2_0. Retest literal paths, save, reread and error recovery. Evaluate trainable-base compatibility and a held-out error set before spending GPU time on fine-tuning. |
 
+### 13 December follow-up
+
+The rows above summarize all ten attachments and the pasted Strata article.
+The [current plan and rank by task](docs/tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)
+carry the test decisions forward.
+
+- **Qwen4 hosting and coding.** The Mac hosting article's small lookup table
+  and the ROCm demo's 64K setting motivate two different controls. On this
+  PC, measure lookup-table page reads at a fixed quant first. Separately
+  verify one exact saved browser edit. The Qwen3.6 comparison's low-effort
+  result motivates matching total output budgets before comparing effort or
+  draft depth. The 57B headline counts auxiliary components and the 435B
+  title refers to the published 35B release. [Publisher architecture and limits](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- **Inkling and the loop adapter.** The headline Inkling comparison's mixed
+  worker counts and truncation make raw ranks fragile. Locally IQ2_XXS
+  delivered all six file bodies before its final-answer deadline. It later
+  returned SQL that scored 0/20 under a longer allowance. Give the released
+  three-pass graph a higher-precision matched arm before judging the
+  checkpoint. The Flash-Next loop should earn its place on complete correct
+  responses per hour, including easy tasks and prompt processing. [Inkling review](docs/model-research/2026-12-02/inkling.md)
+  · [Flash loop card](https://huggingface.co/sliderforthewin/Looped-Qwen3.8-Flash-Next)
+- **Strata and Tandem.** Keep the Ollama article's cold/warm client distinction.
+  Score Qwen4 across a restart and a real file edit before crediting snapshot
+  reuse. Tandem and its upstream Windows baseline are both linked. Their
+  matched RTX 3080 trials remain open. Start with stock expert cache off/on
+  and Tandem at the same effective cache capacity and exact route. Report
+  cold prefill, decode, resident memory, I/O and result repeatability. Test
+  Linux direct SSD I/O separately. [Strata catalog](https://github.com/Niko1221/Strata#models)
+  · [Tandem platform limits](https://github.com/ewhacc/tandem.cpp#limits)
+  · [Windows build receipt](reports/2026-12-12-tandem-windows-fork-linked-and-passive-ram.json)
+- **Small candidates.** The December guide's LFM3 pick now has a matched
+  three-package file-tool follow-up. The under-6-GB article's Bonsai and
+  custom Inkling still merit separate precision rows. The local Bonsai
+  known-path comparison leaves autonomous discovery open. Run root-only,
+  failed-read recovery, Unicode paths and a saved edit before deciding
+  whether fine-tuning is warranted. [LFM3 registration](reports/2026-12-13-lfm3-matched-package-real-tools-queue.json)
+  · [Matched known-path evidence](reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json)
+
 **12 December · deployment implications.** Test Qwen4 logical batch and physical microbatch in separate sweeps on actual cold inputs. Strata lists Compact for 12 GiB and makes a 6 GiB startup claim. The 11.49 GB v2 trunk still needs the 11.52 GB Q4 lookup table. The newer v3 QAT trunk is 15.26 GB and needs loader verification before transfer. Qualify the exact pack at 10 GiB with a fixed context and an exact-route, no-draft baseline. Strata 0.2.29 can replace the Qwen4 draft head on startup, so verify the actual loaded file before measuring a draft configuration. Within the matched stock/Tandem comparison, include a repeated fixed CPU-share probe because Tandem documents timing sensitivity even with greedy sampling. [Revised plan](docs/tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md#12-december-status-and-changes-from-the-articles) · [Strata release](https://github.com/Niko1221/Strata/releases/tag/v0.2.29) · [Tandem source](https://github.com/ewhacc/tandem.cpp)
 
 **11 December · compact baseline refinement.** Prism publishes six Bonsai 2.5 GGUFs across three same-weight packings and their MTP counterparts. All six headers have matching trunk shapes and the same template. The MTP files add one declared prediction layer. Test the same plain Q2_0 in both runtimes first, then the three plain packings in one supported Prism build. Use the same MTP-bearing file for draft off and on. Keep the known Hindi, NaN and source-freshness checks. That order can identify runtime and inference problems before proposing fine-tuning. [Exact publisher metadata](reports/2026-12-11-bonsai25-packing-draft-publisher-pins.json) · [Bounded headers](reports/2026-12-11-bonsai25-packing-draft-header-preflight.json) · [Prism format documentation](https://github.com/PrismML-Eng/Bonsai-demo/blob/main/MODEL-FORMATS.md)
