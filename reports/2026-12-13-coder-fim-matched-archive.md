@@ -1,5 +1,9 @@
 # Qwen2.5-Coder raw insertion comparison
 
+**Follow-up.** Both exact original assemblies have since been tested in
+isolated Python guests. Each passed **4/10** on the held-out equality
+cases. [Isolated follow-up](2026-12-14-coder-fim-isolated-equality.md)
+
 The 7B and 14B deployments received **the same 83 native prompt tokens**
 on the frozen stable-unique task. Their raw request bodies differed only
 in the model alias. The 14B insertion adds one final line feed. Both

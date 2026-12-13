@@ -1,5 +1,11 @@
 # Current model comparison
 
+**14 December · test the archived 7B and 14B FIM insertions.**
+Both exact assemblies passed **4/10** held-out equality cases.
+They raised five type errors on unhashable inputs and discarded
+one NaN occurrence. The frozen scores stay at **6/11**.
+[Isolated results](../reports/2026-12-14-coder-fim-isolated-equality.md)
+
 **14 December · verify worker-pool promises and guest interruptions.**
 Qwen3 8B Q4 passed **2/10** in independent virtual time. Empty
 input and NaN left no runnable work to settle their promises.

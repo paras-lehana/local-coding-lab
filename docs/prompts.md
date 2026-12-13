@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue the autocomplete checklist during the native RAM wait.**
+Completed the two planned isolated FIM equality grades on the original
+7B and 14B insertions. Retained the frozen scores and separated the
+still-open editor autocomplete tests.
+[Exact FIM comparison](../reports/2026-12-14-coder-fim-isolated-equality.md)
+
 **14 December · recover exact worker-pool observations during the native wait.**
 The 8B result now includes both unsettled promises. An authored loop
 verified that a swallowed CPU interruption can look like a failed

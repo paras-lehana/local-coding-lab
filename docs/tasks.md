@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · run the held-out FIM cases on both original insertions.**
+Two distinct Python guests reused the exact archived model answers
+and the frozen prefix and suffix. Each Coder variant passed four
+equality cases. The direct-equality control passed all ten.
+[Isolated FIM results](../reports/2026-12-14-coder-fim-isolated-equality.md)
+
 **14 December · distinguish pending worker pools from grading interruption.**
 Replayed two unresolved Qwen3 8B cases and captured the compact Q8
 Infinity error before guest cleanup. The bounded controls verified

@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**14 December · add the two isolated FIM equality results.**
+The exact 7B and 14B deployments each have ten case verdicts and an
+aggregate grade. The earlier captures also establish 7B's native
+round trip and 14B's 83-token input. The ledger has **2,148 attempts across 1,891
+configurations** and retains all 2,146 earlier attempt seals.
+[Current tables](../reports/2026-12-14-experiment-tables-fim-equality-v1/index.md)
+· [Page manifest](../reports/2026-12-14-experiment-tables-fim-equality-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-coder-fim-equality-matrix-adoption.json)
+
 **14 December · record exact worker-pool quiescence and interruption.**
 Updated four cells across the two original configurations and sealed
 two archived attempts. The ledger has **2,146 attempts across 1,891

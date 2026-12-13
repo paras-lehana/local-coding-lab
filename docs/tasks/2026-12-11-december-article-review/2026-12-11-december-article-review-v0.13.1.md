@@ -2,6 +2,12 @@
 
 ## Latest status and resume order
 
+**14 December · grade the archived autocomplete outputs.**
+Coder 7B and 14B each passed **4/10** held-out equality cases under
+isolated execution. Their original frozen **6/11** results retain
+their own scope. A new insertion and editor timings remain open.
+[Exact isolated comparison](../../../reports/2026-12-14-coder-fim-isolated-equality.md)
+
 **14 December · settle the archived worker-pool diagnostics.**
 Qwen3 8B Q4 passed two of ten virtual-time checks after the two
 previously unresolved promises were observed at quiescence. The

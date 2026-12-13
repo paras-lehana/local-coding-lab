@@ -1,5 +1,11 @@
 # Evidence records for every model
 
+**14 December · pin both archived FIM equality verdicts.**
+The Coder 7B and 14B common coding records now identify their
+independent 4/10 held-out result. Both keep their frozen coding
+grades and open editor-autocomplete cases.
+[Evidence and previous checklist pins](../reports/2026-12-14-coder-fim-equality-matrix-adoption.json)
+
 **14 December · reconcile two worker-pool checklist entries.**
 Qwen3 8B Q4 has a complete ten-case virtual-time result. Qwen3.5
 0.8B Q8 retains the independently confirmed Infinity interruption.

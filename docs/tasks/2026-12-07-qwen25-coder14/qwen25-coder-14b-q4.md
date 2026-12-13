@@ -1,5 +1,10 @@
 # Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
 
+**14 December · isolate the exact raw FIM insertion.** The 14B CPU
+assembly passed **4/10** held-out equality tests, the same result as
+7B. It raised five unhashable-input errors and suppressed one repeated
+NaN reference. [Exact comparison](../../../reports/2026-12-14-coder-fim-isolated-equality.md)
+
 **14 December · supplemental weighted scheduling.** The archived 8.5 GiB CPU reply returned four correct profits and reordered every input. The 512-job all-overlap case reached the trace ceiling without a profit verdict.
 [Five isolated cases and original verdicts](../../../reports/2026-12-14-archive-schedule-overlap-wasi.md)
 
