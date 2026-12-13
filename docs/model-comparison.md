@@ -1,5 +1,12 @@
 # Current model comparison
 
+**13 December · separate TypeScript compilation, behavior and format.**
+Qwen4 35B Q4 passed **26/26**, with a fenced reply. Qwen3 4B Instruct
+passed all **25 runtime checks** and failed strict compilation. Flint's
+two samplers both scored **24/26** and failed different checks. The 18
+archived runs contain 16 distinct implementations.
+[Pagination comparison](../reports/2026-12-13-archived-typescript-pagination-comparison.md)
+
 **13 December ? show the CSV results alongside the rest of the benchmark.**
 The new columns make it possible to filter for compile acceptance, raw
 format, partition regressions, and errors from taking the length of the

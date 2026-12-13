@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · keep one pagination prompt and distinguish three outcomes.**
+The audit used the original task message and isolated outcomes. It records
+TypeScript 5.9.3 compilation, 25 runtime checks and whether the raw reply
+used a fence. Two pairs produced identical implementations.
+[Checks and original receipts](../reports/2026-12-13-archived-typescript-pagination-comparison.md)
+
 **13 December ? schedule the supplemental CSV grading on the frozen answers.**
 The batch rechecks the original 12 selected source hashes and isolates
 each candidate separately. It starts only after the existing owners

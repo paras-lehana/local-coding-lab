@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · compare the uncapped high-effort TypeScript answer.**
+The 4K Q4 run passed strict compilation and all 25 runtime checks. It
+used a fence despite the source-only instruction. It led the archived
+pagination test, which covered 18 deployments with different settings.
+[Aligned archive and settings](../../../reports/2026-12-13-archived-typescript-pagination-comparison.md)
+
 **13 December ? register the separate 8K CPU file replay.**
 The original 4K CUDA history check rejects the current Windows event
 history. The verified CPU-only 8K q8_0 profile retains all 25 reviewed

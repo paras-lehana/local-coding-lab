@@ -1,5 +1,11 @@
 # Experiment coverage index
 
+**13 December · inspect TypeScript pagination failures by input.**
+The companion table maps the original 18 deployments to their archived
+strict compiler, runtime and source format results. It includes both
+Flint sampler packages and the matching Qwen3.5 4B CPU and CUDA replies.
+[Per-deployment TypeScript table](../reports/2026-12-13-archived-typescript-pagination-comparison.md)
+
 **13 December ? put frozen CSV partition outcomes in the main table.**
 Five columns cover selected Python syntax, raw source format, inputs
 that pass every partition, split regressions, and iterator-length

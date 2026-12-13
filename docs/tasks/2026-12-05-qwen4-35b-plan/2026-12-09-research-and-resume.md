@@ -1,5 +1,11 @@
 # December 9 · Qwen4, Inkling and the next engine comparison
 
+**13 December · review the strict TypeScript contract before the next code run.**
+Qwen4 is the only 26/26 deployment in this 18-run archive. Keep the raw
+source-only outcome separate from strict compilation and runtime checks.
+Terminal replies and saved editor edits retain their separate evidence.
+[Pagination case-by-case evidence](../../../reports/2026-12-13-archived-typescript-pagination-comparison.md)
+
 **11 December · article decisions and resume marker.** The current ranking, eleven article-specific decisions and checklist status are in the new handoff. Finish the live compact comparisons and idle archive check before checking space for a single pinned Granite H Small trial. Keep Qwen4's saved edit as the main promotion test. [Current handoff](2026-12-11-article-decisions-and-handoff.md)
 
 The 58-checkpoint roster now records **52 with native responses** and **six awaiting a first response**. All 58 expanded checklists still have open work. Qwen3-32B IQ2_XXS is the latest native result. Exact file grounding remains led by **Qwen4 35B Q4**, with **9/9 facts and 8/8 citations** in the six-file workflow. [Checkpoint and evidence catalog](../../../catalog/model-identities.json) · [New dense result](../../model-research/2026-12-11/qwen3-32b-iq2.md) · [Rankings by measured task](#status-and-ranking)

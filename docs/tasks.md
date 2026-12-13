@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · compare TypeScript behavior from the original replies.**
+Verified 18 complete requests, the selected source and each archived
+isolated receipt. Only Qwen4 passed 26/26 and it wrapped the code in a
+fence. Only eight deployments passed strict compilation. The live replay
+and CSV queues were still waiting while this offline review ran.
+[TypeScript results and limitations](../reports/2026-12-13-archived-typescript-pagination-comparison.md)
+
 **13 December ? queue the 12 supplemental CSV grades in isolation.**
 The live observer follows the six existing benchmark owners and checks
 4.5 GiB of available RAM before starting Ubuntu. It saves completed

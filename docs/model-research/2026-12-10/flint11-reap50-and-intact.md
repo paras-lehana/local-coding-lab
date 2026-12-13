@@ -1,5 +1,12 @@
 # Flint 1.1 intact and expert-pruned comparisons
 
+**13 December · compare the exact pagination failures.** Both greedy
+residency profiles produced identical code, passed strict compilation and
+rejected two valid inputs. The publisher sampler handled those inputs,
+failed on explicit `undefined`, and failed strict checking on a union
+member access. Both approaches passed 24/26 total checks.
+[Archived TypeScript breakdown](../../../reports/2026-12-13-archived-typescript-pagination-comparison.md)
+
 **13 December · sampler behavior grades attached to the exact native runs.**
 On the matched Python request, the publisher sampler finished about **40 s**
 sooner and passed **4/34**, down from **34/34** with greedy generation.
