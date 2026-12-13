@@ -1,0 +1,996 @@
+{
+  "checker_difference": "First-line docstring attribution only.",
+  "counts": {
+    "both_pass": 2,
+    "empty_successful_exits": 3,
+    "independent_pass_own_tests_fail_or_empty": 9,
+    "original_replies": 19,
+    "own_tests_pass_independent_fail": 4,
+    "separate_packaging_runs": 8
+  },
+  "date": "2026-12-13",
+  "denominator": "Archived router-v1 replies with both original grading transcripts. Alternate packaging does not add a reply.",
+  "independent_checker_sha256": [
+    "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+    "df76508a9064b3d778027eeacd745f5b6aec78189b21bce959c1bf9eef46dc1f"
+  ],
+  "new_candidate_executions": 0,
+  "new_native_requests": 0,
+  "profiles": [
+    {
+      "answer_lf_text_sha256": "a845909579841a110a0ca17c0df2b900a78b4413bcc24072229efb6f8726be1d",
+      "answer_sha256": "13c64a0411a839ed6a81c3e2cf02759b24aaab8fbc3a0f5501b9e8be7d71b764",
+      "case": "core-seed73",
+      "deployment": "qwen36-q4",
+      "first_request_sha256": "d9beb75f577050b45fc903aa656bb3840d8309d051e6fb7927067ee1f9fa073f",
+      "max_output_tokens": 16384,
+      "public_source": "reports/2026-10-17-qwen-precision.json",
+      "public_source_sha256": "3b46b5bff549d1efa47ba547f5238aa854c84e054777403dc036545b369c100c",
+      "reasoning_budget_tokens": null,
+      "recorded_run": {
+        "candidate_source_sha256": "f3b646b6bbfaa93862d5a1304f2e923b919f4b9db341993c52c855df8f96291c",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 6,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "3c891e9cb54eeedd10b025f7819618aa9996a40b1d27457438cba8080bb1d07f",
+        "model_written": {
+          "declared_test_methods": 7,
+          "disposition": "failing-or-incomplete-tests",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {
+            "errors": 1
+          },
+          "returncode": 1,
+          "tests_run": 7
+        },
+        "packaged_test_source_sha256": "2590994ab1af97ce61296b96e59fcecb521b21c06bdfc484b991cea3c45783c5",
+        "test_packaging": "reviewed-test-adapter-or-fixture-preamble"
+      },
+      "review_sha256": "23bcf1df10a4035eee70daf7f99de963d26cdf38c3f70b198aa055570bc09b03",
+      "seed": 73,
+      "temperature": 0.6
+    },
+    {
+      "answer_lf_text_sha256": "6ec06a062e2acb2136b2abeb154943e906a70e97b4a3b2d354a0abe5a060b7cd",
+      "answer_sha256": "fe5ddcf02ca09576be4ee5bb692c0f78aeb40e770b68deba8ceed05d814ddf95",
+      "case": "core-seed74",
+      "deployment": "qwen36-q4",
+      "first_request_sha256": "a3ea3530f7790efe1cf28cb552485fe792771e907d3956efc01fcab53b5c4c42",
+      "max_output_tokens": 16384,
+      "public_source": "reports/2026-10-17-qwen-precision.json",
+      "public_source_sha256": "3b46b5bff549d1efa47ba547f5238aa854c84e054777403dc036545b369c100c",
+      "reasoning_budget_tokens": null,
+      "recorded_run": {
+        "candidate_source_sha256": "a6284bc9d8f9badd3db84261b054c1a654b963b1fa02bc87599848acf02f4450",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 6,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "f93c778da4c1db08e13584aa6806254d6d58a799ba79d836fd95a40ba1409f01",
+        "model_written": {
+          "declared_test_methods": 7,
+          "disposition": "failing-or-incomplete-tests",
+          "has_missing_name_binding": true,
+          "reported_event_counts": {
+            "errors": 7
+          },
+          "returncode": 1,
+          "tests_run": 7
+        },
+        "packaged_test_source_sha256": "b1834c6914c6a37576fa22c0d39bb9ae392a41a4ef59148a5915f9e5b0f6f203",
+        "test_packaging": "standalone-test-fence"
+      },
+      "review_sha256": "d225aee92796fa08e65b73e452c5e4fb00e65b74207d65d01c12facaeb4bf81f",
+      "seed": 74,
+      "separately_packaged_run": {
+        "candidate_source_sha256": "a6284bc9d8f9badd3db84261b054c1a654b963b1fa02bc87599848acf02f4450",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 6,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "ed51159bf3c2d13862801cb694e786feebf12e75766d28c65943091c068c42f9",
+        "model_written": {
+          "declared_test_methods": 7,
+          "disposition": "all-executed-tests-pass",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {},
+          "returncode": 0,
+          "tests_run": 7
+        },
+        "packaged_test_source_sha256": "e690c53f6aab925e197b826d5cf49add2627f5e33531af93873c3172ca876d77",
+        "test_packaging": "unchanged-implementation-and-test-fences"
+      },
+      "temperature": 0.6
+    },
+    {
+      "answer_lf_text_sha256": "73f38d95a2a47af8099f91a71d43aaeafba282399cb6051ed1a853b8dc9da7df",
+      "answer_sha256": "60359d36f638cd737aaaef431eb9f31b76fcc302fe54fea4b706fafc981382dc",
+      "case": "core-seed75",
+      "deployment": "qwen36-q4",
+      "first_request_sha256": "a1cd763d6b1fdd41f63ba9dfbbaad4c6e8939c04c53ef14e9758400298b94c03",
+      "max_output_tokens": 16384,
+      "public_source": "reports/2026-10-17-qwen-precision.json",
+      "public_source_sha256": "3b46b5bff549d1efa47ba547f5238aa854c84e054777403dc036545b369c100c",
+      "reasoning_budget_tokens": null,
+      "recorded_run": {
+        "candidate_source_sha256": "94ae322da0f95f0225520be3b38b954f8a8f80ff507c99a044d84f327ba5f2f6",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 6,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "16e3126f61c27b70690a126200ec72831efd8882f73c2bb1b4c32dc175a2cb91",
+        "model_written": {
+          "declared_test_methods": 7,
+          "disposition": "failing-or-incomplete-tests",
+          "has_missing_name_binding": true,
+          "reported_event_counts": {
+            "errors": 7
+          },
+          "returncode": 1,
+          "tests_run": 7
+        },
+        "packaged_test_source_sha256": "64e539b75a15cc17deeabced4096ef5d923c6b231f380b42cc787174fed25308",
+        "test_packaging": "standalone-test-fence"
+      },
+      "review_sha256": "6ee6c373f0575bbab92c8a3ca73a91bcee63087a73b74dea8c8346c05c2a7c7f",
+      "seed": 75,
+      "separately_packaged_run": {
+        "candidate_source_sha256": "94ae322da0f95f0225520be3b38b954f8a8f80ff507c99a044d84f327ba5f2f6",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 6,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "ed51159bf3c2d13862801cb694e786feebf12e75766d28c65943091c068c42f9",
+        "model_written": {
+          "declared_test_methods": 7,
+          "disposition": "all-executed-tests-pass",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {},
+          "returncode": 0,
+          "tests_run": 7
+        },
+        "packaged_test_source_sha256": "a0bc2c57bfba191562556de3883e2ad5359b4f47f48d1156f41f730b153cc1a8",
+        "test_packaging": "unchanged-implementation-and-test-fences"
+      },
+      "temperature": 0.6
+    },
+    {
+      "answer_lf_text_sha256": "b0474ffda4366e3d85c23da02c0c1128c22820fce7857becb5fafe84974c6997",
+      "answer_sha256": "f6314001a2fe74c9fe54020185603f80e926f08a8c8ed10e36a0672079a32d16",
+      "case": "core-seed73",
+      "deployment": "qwen36-q6",
+      "first_request_sha256": "d9beb75f577050b45fc903aa656bb3840d8309d051e6fb7927067ee1f9fa073f",
+      "max_output_tokens": 16384,
+      "public_source": "reports/2026-10-17-qwen-precision.json",
+      "public_source_sha256": "3b46b5bff549d1efa47ba547f5238aa854c84e054777403dc036545b369c100c",
+      "reasoning_budget_tokens": null,
+      "recorded_run": {
+        "candidate_source_sha256": "3c70ae68a0ac90ba0dddf9f195feeed9b172a07a57e689927a455eaa4ae73010",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 6,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "04e38a007ad518fac594314ea26636f0c696a06f1f5a68e8c0248179b81eb757",
+        "model_written": {
+          "declared_test_methods": 6,
+          "disposition": "all-executed-tests-pass",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {},
+          "returncode": 0,
+          "tests_run": 6
+        },
+        "packaged_test_source_sha256": "7bebd2afca08c822e55faa60a250ad579ca62828c3e3056e6cc448e5685f86fc",
+        "test_packaging": "standalone-test-fence"
+      },
+      "review_sha256": "c0a6680c52fbbcbb0c3904d9116d78852c67a5846fe26e21b42683f2746c5bad",
+      "seed": 73,
+      "temperature": 0.6
+    },
+    {
+      "answer_lf_text_sha256": "6473a8c663f930ae2fd50641b36eb34fbe62875d1485eb71afa73b6cd0935fe1",
+      "answer_sha256": "4cbb0776627dfab5c27b9851341fd09692a29f2b6fb2932fd5916a7824fbc511",
+      "case": "core-seed74",
+      "deployment": "qwen36-q6",
+      "first_request_sha256": "a3ea3530f7790efe1cf28cb552485fe792771e907d3956efc01fcab53b5c4c42",
+      "max_output_tokens": 16384,
+      "public_source": "reports/2026-10-17-qwen-precision.json",
+      "public_source_sha256": "3b46b5bff549d1efa47ba547f5238aa854c84e054777403dc036545b369c100c",
+      "reasoning_budget_tokens": null,
+      "recorded_run": {
+        "candidate_source_sha256": "526d312d868e024e9bfe3c50ca62f259a2450961e37db3d54d76e59fb817f7ef",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 6,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "99813e8e589b6f553ea725013c33e86ff75ba3eedef08766c882a5babbcad2b7",
+        "model_written": {
+          "declared_test_methods": 7,
+          "disposition": "failing-or-incomplete-tests",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {
+            "failures": 1
+          },
+          "returncode": 1,
+          "tests_run": 7
+        },
+        "packaged_test_source_sha256": "156cc6faf97a783e1c2d6ef66eb96efdfb23eca3fc2955aa3560c577bd1b942b",
+        "test_packaging": "reviewed-test-adapter-or-fixture-preamble"
+      },
+      "review_sha256": "e618511d0a0b59f4d8cdd71de7959f8af72f640d65cd7457684ee7436f72d294",
+      "seed": 74,
+      "temperature": 0.6
+    },
+    {
+      "answer_lf_text_sha256": "be8bc9e2689fe23f677f72e301ed3f8fc06458fc8e488272013ad7244ab6e817",
+      "answer_sha256": "e881a776f0fbe9155c58dc7e4ce12c7172260ad6f3ac0aabc143878aa8afcd36",
+      "case": "core-seed75",
+      "deployment": "qwen36-q6",
+      "first_request_sha256": "a1cd763d6b1fdd41f63ba9dfbbaad4c6e8939c04c53ef14e9758400298b94c03",
+      "max_output_tokens": 16384,
+      "public_source": "reports/2026-10-17-qwen-precision.json",
+      "public_source_sha256": "3b46b5bff549d1efa47ba547f5238aa854c84e054777403dc036545b369c100c",
+      "reasoning_budget_tokens": null,
+      "recorded_run": {
+        "candidate_source_sha256": "744699ff787bae8b27fd21d454883a115d204182fced2dd76ce19f88ed8b2fbd",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 6,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "4d12005dd1d7f81100fae4d6979a2cdfa44ff16c5b7ef5920c56474619e81be1",
+        "model_written": {
+          "declared_test_methods": 7,
+          "disposition": "failing-or-incomplete-tests",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {
+            "failures": 1
+          },
+          "returncode": 1,
+          "tests_run": 7
+        },
+        "packaged_test_source_sha256": "d38be66dc6d9e9a83a70ac385c39826cae56ed132b0ae7e0aac4fcf4acd54c0a",
+        "test_packaging": "standalone-test-fence"
+      },
+      "review_sha256": "c2f716d1412b97d867346544dae7102dd1eb971daac9662ac0b049616319b880",
+      "seed": 75,
+      "temperature": 0.6
+    },
+    {
+      "answer_lf_text_sha256": "3ef5cfbbc4e7f68ac12a3f27b3aadaf7aa4ea069ff3ae8b4a3498cd2fb4215a4",
+      "answer_sha256": "6fb42ad61f690271da72e35b167ebd00e794ecbffd5b3a8e881981731476024a",
+      "case": "core-seed73",
+      "deployment": "coder-next",
+      "first_request_sha256": "89616b7b1ab087ad895ea8e6bddeaddd30d7aef9610963f5a485e427215b86ba",
+      "max_output_tokens": 16384,
+      "public_source": "reports/2026-10-16-coder-next.json",
+      "public_source_sha256": "5ceffc4a819fa0228300f57e5c4f58cb840dc44a51a568d5b4bc71b053078cc3",
+      "reasoning_budget_tokens": null,
+      "recorded_run": {
+        "candidate_source_sha256": "364cd13f873465191b7272f64bfb5f5d3b091bdc02eed78ce319262ca5939bb4",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 6,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "4b81f456f5283fc10070ed347d3220b1ef0e4c94eabfe8c3ce61e7dc5c978c38",
+        "model_written": {
+          "declared_test_methods": 9,
+          "disposition": "empty-successful-exit",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {},
+          "returncode": 0,
+          "tests_run": 0
+        },
+        "packaged_test_source_sha256": "7bda75783cfd59ccab31a1cd2a202a596b417344f7892c76937d431233371afd",
+        "test_packaging": "reviewed-test-adapter-or-fixture-preamble"
+      },
+      "review_sha256": "9567678e785c0f4643eb04c4849ee21c504fc7b8dc93101ef29b64d4927c4fcc",
+      "seed": 73,
+      "separately_packaged_run": {
+        "candidate_source_sha256": "364cd13f873465191b7272f64bfb5f5d3b091bdc02eed78ce319262ca5939bb4",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 6,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "ca7c995a24f2c1bac212fda024704653a704d2cdc60c7a0a7b22f7188de7b6f9",
+        "model_written": {
+          "declared_test_methods": 9,
+          "disposition": "failing-or-incomplete-tests",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {
+            "failures": 1
+          },
+          "returncode": 1,
+          "tests_run": 9
+        },
+        "packaged_test_source_sha256": "417eb036903d52a78ba5c60f28f8a303c4d413607c4fb260923a26eafa4d183e",
+        "test_packaging": "reviewed-test-adapter-or-fixture-preamble"
+      },
+      "temperature": 1.0
+    },
+    {
+      "answer_lf_text_sha256": "d07bc1f12ce7b9672654c9ba64cfc0fe5ad4d33db7eef3dd753a6bbd4a85ccfa",
+      "answer_sha256": "3e72651fa23154a85081d3fa35ddccbeeec60ff3f34eadd08b09764551d2406e",
+      "case": "core-seed73",
+      "deployment": "gemma31",
+      "first_request_sha256": "d9cb8ab30d56ae584d99f013beffa4f5bb83ecac7cf39dc477c94e03ca8704c6",
+      "max_output_tokens": 16384,
+      "public_source": "reports/2026-10-16-gemma31.json",
+      "public_source_sha256": "3127f7aae3edb9c90e61cb1ad0aef78cc79ab28f96ea8b3daf44d3e3f9e593e0",
+      "reasoning_budget_tokens": null,
+      "recorded_run": {
+        "candidate_source_sha256": "b144edf8fa7fb50dd1618402633aa1f39af9e7fb97edac774ee3ac464171f661",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 6,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "04e38a007ad518fac594314ea26636f0c696a06f1f5a68e8c0248179b81eb757",
+        "model_written": {
+          "declared_test_methods": 6,
+          "disposition": "all-executed-tests-pass",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {},
+          "returncode": 0,
+          "tests_run": 6
+        },
+        "packaged_test_source_sha256": "66d110ff2119994999efb9d71e31683e8430c31344e2954dfb53be9af3cf6b45",
+        "test_packaging": "unchanged-implementation-and-test-fences"
+      },
+      "review_sha256": "f610420b282744f1dca109d6a1efe896e8bc460a094f467c00294bdd7348ce60",
+      "seed": 73,
+      "separately_packaged_run": {
+        "candidate_source_sha256": "b144edf8fa7fb50dd1618402633aa1f39af9e7fb97edac774ee3ac464171f661",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 6,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "e574df2fc716df1116673fe4c1a1f6bf5790abc1863e6e94320038f5993d2590",
+        "model_written": {
+          "declared_test_methods": 6,
+          "disposition": "failing-or-incomplete-tests",
+          "has_missing_name_binding": true,
+          "reported_event_counts": {
+            "errors": 6
+          },
+          "returncode": 1,
+          "tests_run": 6
+        },
+        "packaged_test_source_sha256": "bb618af05db56c0f2d33c5dc4a9f5708fe54663b3c90035d5c50f813620b6077",
+        "test_packaging": "standalone-test-fence"
+      },
+      "temperature": 1.0
+    },
+    {
+      "answer_lf_text_sha256": "63bc46add3ea9ca906dc785b51ba9a319a9f7c7117673ad722ce6649979b516f",
+      "answer_sha256": "33f693bafff7861320ab289fad4cb1f3333eaccc9ee5312d68d13d2fa8121859",
+      "case": "core-seed73",
+      "deployment": "coder30",
+      "first_request_sha256": "bb853320e900e90bfb04a4b80d498da2d7d47e6246d61dc246c313f5873b8188",
+      "max_output_tokens": 8192,
+      "public_source": "reports/2026-10-15-campaign.md",
+      "public_source_sha256": "296828d6f6d566d68595a56d9f004771bc937bf4ba5c95486d69d79317e9f643",
+      "reasoning_budget_tokens": 0,
+      "recorded_run": {
+        "candidate_source_sha256": "99a0300f66a9b74c5a4682cd663e67acda73dafa2d9f7f789164324fcf6922d2",
+        "checker_source_sha256": "df76508a9064b3d778027eeacd745f5b6aec78189b21bce959c1bf9eef46dc1f",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "FAIL",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ERROR",
+          "test_nested_defaults_and_unknown_keys": "FAIL",
+          "test_repeated_calls": "FAIL"
+        },
+        "independent_passes": 2,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "8d99edd88d76589a2d721a92560e3cd5210a1892bee143727e1ebac31ddaf9ef",
+        "model_written": {
+          "declared_test_methods": 7,
+          "disposition": "all-executed-tests-pass",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {},
+          "returncode": 0,
+          "tests_run": 7
+        },
+        "packaged_test_source_sha256": "8fb10bc2517f265b48eac9bdf14f43f91b1da45139f3daf94f512de21269de68",
+        "test_packaging": "reviewed-test-adapter-or-fixture-preamble"
+      },
+      "review_sha256": "52ce8fca0d8a75dd9f201b7e238730070e79bcf79fd917a484035d68b23a36ba",
+      "seed": 73,
+      "temperature": 0.6
+    },
+    {
+      "answer_lf_text_sha256": "e100ee7d91d2d8a18db83a8ab973f0c8060a45b212cc15c15d282baf39305093",
+      "answer_sha256": "1a554fedc95a2f3211d9623cfd3dc3d3560b258221fc2eaf6f2f60277d1a3fe5",
+      "case": "core-seed74",
+      "deployment": "coder30",
+      "first_request_sha256": "69c4f0e0c070dab6f6f28f832472b91105fcfb63a31619919ad7d2abd43350cb",
+      "max_output_tokens": 8192,
+      "public_source": "reports/2026-10-15-campaign.md",
+      "public_source_sha256": "296828d6f6d566d68595a56d9f004771bc937bf4ba5c95486d69d79317e9f643",
+      "reasoning_budget_tokens": 0,
+      "recorded_run": {
+        "candidate_source_sha256": "5fd95cac8a5c485cd30e8e75d79240a8fb6807ad170655568a7ee42b2b42e546",
+        "checker_source_sha256": "df76508a9064b3d778027eeacd745f5b6aec78189b21bce959c1bf9eef46dc1f",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "FAIL",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ERROR",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "FAIL"
+        },
+        "independent_passes": 3,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "8161d1b630d3b7532e426ade202f9a8eef1015cb60debd72c785f52042ed1b8e",
+        "model_written": {
+          "declared_test_methods": 7,
+          "disposition": "all-executed-tests-pass",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {},
+          "returncode": 0,
+          "tests_run": 7
+        },
+        "packaged_test_source_sha256": "69c59467ef69b85b0c91df6c5149f75469ba49a4367e54af522e52b9bbdcbba2",
+        "test_packaging": "reviewed-test-adapter-or-fixture-preamble"
+      },
+      "review_sha256": "b9fb6d09caf00d949815ec2af186ba7bb5f85cfdde7175bb3826cccdb2b71e97",
+      "seed": 74,
+      "temperature": 0.6
+    },
+    {
+      "answer_lf_text_sha256": "2192554d0fbb3c677c87236a1dcb59c3eac8cbde85907811862a5ecb10078fb5",
+      "answer_sha256": "2025fbe531e2b49862c6bf8ce02523cb9e68fe6bcfa8294f28dab0f4ae9647b4",
+      "case": "core-seed75",
+      "deployment": "coder30",
+      "first_request_sha256": "f32c10a176f8ef50df52359d89bd22894d494ad7b4d1beb624e1c822f48f0061",
+      "max_output_tokens": 8192,
+      "public_source": "reports/2026-10-15-campaign.md",
+      "public_source_sha256": "296828d6f6d566d68595a56d9f004771bc937bf4ba5c95486d69d79317e9f643",
+      "reasoning_budget_tokens": 0,
+      "recorded_run": {
+        "candidate_source_sha256": "b7ab9cf46077d38aa49c803f367727568d820aa79e0468f51d949c5560bc2f75",
+        "checker_source_sha256": "df76508a9064b3d778027eeacd745f5b6aec78189b21bce959c1bf9eef46dc1f",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "FAIL",
+          "test_dictionary_scalar_conflicts": "FAIL",
+          "test_false_and_empty_values": "FAIL",
+          "test_invalid_roots": "ERROR",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "FAIL"
+        },
+        "independent_passes": 1,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "b992e4c2d957a2e7d57970eacf651d666afa49df44138a601c12af2e20fc3583",
+        "model_written": {
+          "declared_test_methods": 7,
+          "disposition": "empty-successful-exit",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {},
+          "returncode": 0,
+          "tests_run": 0
+        },
+        "packaged_test_source_sha256": "0c095aa0f27aedb4c1ad72198b732d4e81b3e41220e564ec075d729e5cfa3cd5",
+        "test_packaging": "reviewed-test-adapter-or-fixture-preamble"
+      },
+      "review_sha256": "7f52d57d14b864d61606309eb5127e267208394f911b673325fc6dc5abf2e600",
+      "seed": 75,
+      "separately_packaged_run": {
+        "candidate_source_sha256": "b7ab9cf46077d38aa49c803f367727568d820aa79e0468f51d949c5560bc2f75",
+        "checker_source_sha256": "df76508a9064b3d778027eeacd745f5b6aec78189b21bce959c1bf9eef46dc1f",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "FAIL",
+          "test_dictionary_scalar_conflicts": "FAIL",
+          "test_false_and_empty_values": "FAIL",
+          "test_invalid_roots": "ERROR",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "FAIL"
+        },
+        "independent_passes": 1,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "1401699ee5dc9bb708d7b7d6db5580f8625e662a2143b6b852dde7feb3fe068a",
+        "model_written": {
+          "declared_test_methods": 7,
+          "disposition": "failing-or-incomplete-tests",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {
+            "failures": 1
+          },
+          "returncode": 1,
+          "tests_run": 7
+        },
+        "packaged_test_source_sha256": "5b0ef2a8d877711a153c264ee11dc792562356ae489c04540aebb44b56d7edcd",
+        "test_packaging": "reviewed-test-adapter-or-fixture-preamble"
+      },
+      "temperature": 0.6
+    },
+    {
+      "answer_lf_text_sha256": "656a8b25e08fbfc0b290053669443642dd8a688fc0d4b0c1ce03fb4e28cda7a7",
+      "answer_sha256": "9be07038465eca85d3787cce11c32f1ddf2bd7889aaeb04be820bf3aa0059453",
+      "case": "core-seed73",
+      "deployment": "glm47-q6",
+      "first_request_sha256": "917a58ce3e6395a9c3440d2a08caa9371dad220bd35c3f73866d4a014d3d102a",
+      "max_output_tokens": 8192,
+      "public_source": "reports/2026-10-15-campaign.md",
+      "public_source_sha256": "296828d6f6d566d68595a56d9f004771bc937bf4ba5c95486d69d79317e9f643",
+      "reasoning_budget_tokens": 2048,
+      "recorded_run": {
+        "candidate_source_sha256": "990f842e4c9508cb5e8f341350361f2b1916516037c87f7e5088758fdf67b674",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ERROR",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 5,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "590faed41029a2483a9d1f90d21130f68be09ba6ddcc9af87b3ad04c433af61f",
+        "model_written": {
+          "declared_test_methods": 12,
+          "disposition": "all-executed-tests-pass",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {},
+          "returncode": 0,
+          "tests_run": 12
+        },
+        "packaged_test_source_sha256": "08c531375c05831158705eb0fba0b7be0e821e97db090c6a6fd470c3f4a0dc70",
+        "test_packaging": "reviewed-test-adapter-or-fixture-preamble"
+      },
+      "review_sha256": "fc8b0a928ebd8a915b69ab3294a6ede3f03de0eca40704825b6c858a91026641",
+      "seed": 73,
+      "temperature": 0.6
+    },
+    {
+      "answer_lf_text_sha256": "51f47373a1f57a656fce110a7e02df37631f1cc0ff7596020a66b752a6c292df",
+      "answer_sha256": "397eb57ace639fa5eb6a5208f86bb0c77220969621d47a058c36ec55fc93893b",
+      "case": "core-seed74",
+      "deployment": "glm47-q6",
+      "first_request_sha256": "d35fe2b68e72ba5aa0a5fe03697ebd665364f50a7460dcdccecbefb9af1f47f7",
+      "max_output_tokens": 8192,
+      "public_source": "reports/2026-10-15-campaign.md",
+      "public_source_sha256": "296828d6f6d566d68595a56d9f004771bc937bf4ba5c95486d69d79317e9f643",
+      "reasoning_budget_tokens": 2048,
+      "recorded_run": {
+        "candidate_source_sha256": "40cb9398a8818ada6576310fbc507ae5bbbf25c9e27e28ad8f4b01ac3b3d7173",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ERROR",
+          "test_dictionary_scalar_conflicts": "ERROR",
+          "test_false_and_empty_values": "ERROR",
+          "test_invalid_roots": "ERROR",
+          "test_nested_defaults_and_unknown_keys": "ERROR",
+          "test_repeated_calls": "ERROR"
+        },
+        "independent_passes": 0,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "730c49ae2b5382b0a236581431afca64e99ac57bcf234937e3bd8ed0d4c255c8",
+        "model_written": {
+          "declared_test_methods": 9,
+          "disposition": "failing-or-incomplete-tests",
+          "has_missing_name_binding": true,
+          "reported_event_counts": {
+            "errors": 7
+          },
+          "returncode": 1,
+          "tests_run": 9
+        },
+        "packaged_test_source_sha256": "eba705757035466da35a8bd18e58bf7e214327619c45ea1f49694903c984860f",
+        "test_packaging": "reviewed-test-adapter-or-fixture-preamble"
+      },
+      "review_sha256": "bab0b704e98abbad00d6d4b89fad6649df05c48bf6bf5a6e12839e483f2051ca",
+      "seed": 74,
+      "temperature": 0.6
+    },
+    {
+      "answer_lf_text_sha256": "b75b703495b96530bf04789ec004914524df6ad4101ab63c688a69684d35fb8c",
+      "answer_sha256": "e20af9c1098acb691c624223429112e44446d31526325faa23eb073470363743",
+      "case": "core-seed75",
+      "deployment": "glm47-q6",
+      "first_request_sha256": "6be0d54d7196bd849fb1530f4061fd56c5e7750621dbdb5e52bab77616b95374",
+      "max_output_tokens": 8192,
+      "public_source": "reports/2026-10-15-campaign.md",
+      "public_source_sha256": "296828d6f6d566d68595a56d9f004771bc937bf4ba5c95486d69d79317e9f643",
+      "reasoning_budget_tokens": 2048,
+      "recorded_run": {
+        "candidate_source_sha256": "9d3812e37ce01386550d6f0b3fe7d9693c4df5a294cb0cbd62363b6f4ccc51a5",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 6,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "dc06ee66d3c25c97bbc7940735f6256101f8dcb1697240790dcfd41965be73ab",
+        "model_written": {
+          "declared_test_methods": 13,
+          "disposition": "failing-or-incomplete-tests",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {
+            "failures": 1
+          },
+          "returncode": 1,
+          "tests_run": 13
+        },
+        "packaged_test_source_sha256": "620dd650dc322858babf3da8f4c24a162b6c426d7ac5cded5b6b25d759a1f8d0",
+        "test_packaging": "reviewed-test-adapter-or-fixture-preamble"
+      },
+      "review_sha256": "c72464ee517d8fc57a14338ae0f475a98344ec5668b370407765642df07e10a0",
+      "seed": 75,
+      "temperature": 0.6
+    },
+    {
+      "answer_lf_text_sha256": "ad4fedb78e0168f8d37ff048b422c4d9736f24bdc0b3b5b3c5a6188d10baf317",
+      "answer_sha256": "666d7a187c5b25cc702e58131d15965840eca5e8c49f1144462d52c741055462",
+      "case": "core-unrestricted",
+      "deployment": "glm47-q6",
+      "first_request_sha256": "32c5b54c86ab102b726bb1adaa81f5bb11511646e539d32f193e2be416719a66",
+      "max_output_tokens": 16384,
+      "public_source": "reports/2026-10-15-campaign.md",
+      "public_source_sha256": "296828d6f6d566d68595a56d9f004771bc937bf4ba5c95486d69d79317e9f643",
+      "reasoning_budget_tokens": null,
+      "recorded_run": {
+        "candidate_source_sha256": "390a931bd9f1122eaaab76f551fa8446130a573325356daf390eba957335f131",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ERROR",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 5,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "5ffd1b5243a06a0bfaf6501b5b249b5b7925b6e73de066b5bfad0a52a8cd3f3a",
+        "model_written": {
+          "declared_test_methods": 10,
+          "disposition": "all-executed-tests-pass",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {},
+          "returncode": 0,
+          "tests_run": 10
+        },
+        "packaged_test_source_sha256": "6c542ed869ab2c50572389a1af5535f9f5b0b23dcc0bd997f3f2f60804e906b0",
+        "test_packaging": "reviewed-test-adapter-or-fixture-preamble"
+      },
+      "review_sha256": "bcca98399cd831332b0639cab6f056a821dc94790729ca5731e5ecc139e7cbff",
+      "seed": 73,
+      "temperature": 0.6
+    },
+    {
+      "answer_lf_text_sha256": "6ecf30fba59f5c0531cea0a3daf3291cf840373f34763188371a5c3a8ee597ec",
+      "answer_sha256": "70d4dd6c315f6f0e19ff6c26d943b60063da1e71007965e206e3b16a2863a2ff",
+      "case": "core-seed73",
+      "deployment": "glm47-q4-f16",
+      "first_request_sha256": "917a58ce3e6395a9c3440d2a08caa9371dad220bd35c3f73866d4a014d3d102a",
+      "max_output_tokens": 8192,
+      "public_source": "reports/2026-10-15-campaign.md",
+      "public_source_sha256": "296828d6f6d566d68595a56d9f004771bc937bf4ba5c95486d69d79317e9f643",
+      "reasoning_budget_tokens": 2048,
+      "recorded_run": {
+        "candidate_source_sha256": "ebdbd3707dbfb067623c7dd0c6f9055e47ac3ade9b25bc653fb6fcea4d37e6c5",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "FAIL",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 5,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "8f571d692a8248d48b20579cec1781edd58aa7d266fec48801068990dddd2650",
+        "model_written": {
+          "declared_test_methods": 13,
+          "disposition": "failing-or-incomplete-tests",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {
+            "failures": 1
+          },
+          "returncode": 1,
+          "tests_run": 13
+        },
+        "packaged_test_source_sha256": "6a168b7477284b316fc065488e43b82c7c0baedb8e590189153eecc671d6be65",
+        "test_packaging": "reviewed-test-adapter-or-fixture-preamble"
+      },
+      "review_sha256": "df12aac2f155efcf602670bae5dc9be401292bb369dbe91075fcc8c89a526d88",
+      "seed": 73,
+      "temperature": 0.6
+    },
+    {
+      "answer_lf_text_sha256": "8ccda9e01b73ee02c384bab0463d860648a0a0c7b936b142c804d61882bfac23",
+      "answer_sha256": "215d18294fa26c8e7ad5e8b4109704d2398215102dd320dd17d746a0f9679630",
+      "case": "core-unrestricted",
+      "deployment": "glm47-q4-f16",
+      "first_request_sha256": "32c5b54c86ab102b726bb1adaa81f5bb11511646e539d32f193e2be416719a66",
+      "max_output_tokens": 16384,
+      "public_source": "reports/2026-10-15-campaign.md",
+      "public_source_sha256": "296828d6f6d566d68595a56d9f004771bc937bf4ba5c95486d69d79317e9f643",
+      "reasoning_budget_tokens": null,
+      "recorded_run": {
+        "candidate_source_sha256": "b2f20d02808cb9470d912dcfb1a59cfdcfad852b5108231bc1973401992001c3",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 6,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "4b81f456f5283fc10070ed347d3220b1ef0e4c94eabfe8c3ce61e7dc5c978c38",
+        "model_written": {
+          "declared_test_methods": 14,
+          "disposition": "empty-successful-exit",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {},
+          "returncode": 0,
+          "tests_run": 0
+        },
+        "packaged_test_source_sha256": "b38b7a187cc3ac867b75987384aca9100aa1a2bb00bf1b3c1f9849bc72e3e360",
+        "test_packaging": "reviewed-test-adapter-or-fixture-preamble"
+      },
+      "review_sha256": "b16ceddac54a32ef19fed99a26ea948368cc26bec050d8ed63bbbf806a31afc1",
+      "seed": 73,
+      "separately_packaged_run": {
+        "candidate_source_sha256": "b2f20d02808cb9470d912dcfb1a59cfdcfad852b5108231bc1973401992001c3",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 6,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "c2a324ed9f81a830b012d682e552d6485012728a0e6645fae47e4e014bd51e47",
+        "model_written": {
+          "declared_test_methods": 14,
+          "disposition": "failing-or-incomplete-tests",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {
+            "failures": 1
+          },
+          "returncode": 1,
+          "tests_run": 14
+        },
+        "packaged_test_source_sha256": "dc9e9a899854c09179ceb441d642c0b8424e90bb5767b97b352726103e3dfc38",
+        "test_packaging": "reviewed-test-adapter-or-fixture-preamble"
+      },
+      "temperature": 0.6
+    },
+    {
+      "answer_lf_text_sha256": "c17317a3ba8a83b1af915afc19c31acd1c86a0d84ef7996901fc609d363c1d39",
+      "answer_sha256": "31fab0be1030f292b6db8927b630d3605ec79df860e27614a5f4ba60c236b8aa",
+      "case": "core-seed73",
+      "deployment": "kimi-linear-q4-f16",
+      "first_request_sha256": "607a91c7eee1e4bde989dcf8b4d33e9410695d1ec667fa7992f0e622851a3715",
+      "max_output_tokens": 8192,
+      "public_source": "reports/2026-10-15-campaign.md",
+      "public_source_sha256": "296828d6f6d566d68595a56d9f004771bc937bf4ba5c95486d69d79317e9f643",
+      "reasoning_budget_tokens": 0,
+      "recorded_run": {
+        "candidate_source_sha256": "e2b633c0153e71c70037c2d159ae96cda46f1eae29d921f4db902a44160f2e04",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "FAIL",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "FAIL"
+        },
+        "independent_passes": 4,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "4e500d067f1e0ef98c6c1a8a7ea806113f567375c93d3d64fd5b62c21e966044",
+        "model_written": {
+          "declared_test_methods": 8,
+          "disposition": "failing-or-incomplete-tests",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {
+            "failures": 1
+          },
+          "returncode": 1,
+          "tests_run": 8
+        },
+        "packaged_test_source_sha256": "127891959828782993e582d605fc1fc86bf94ac4af59f773dd58dd5b8daaf64a",
+        "test_packaging": "unchanged-implementation-and-test-fences"
+      },
+      "review_sha256": "76e66a1f2cd6715cadf0afd7208a01eeca313abbad6f6bcb3144a94c798b60ec",
+      "seed": 73,
+      "separately_packaged_run": {
+        "candidate_source_sha256": "e2b633c0153e71c70037c2d159ae96cda46f1eae29d921f4db902a44160f2e04",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "FAIL",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "FAIL"
+        },
+        "independent_passes": 4,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "6ec94c36a680457354265468631ef4a8025bec170dfb7dd45702816779e909df",
+        "model_written": {
+          "declared_test_methods": 8,
+          "disposition": "failing-or-incomplete-tests",
+          "has_missing_name_binding": true,
+          "reported_event_counts": {
+            "errors": 8
+          },
+          "returncode": 1,
+          "tests_run": 8
+        },
+        "packaged_test_source_sha256": "8673e8907c1654dee71b2548db995bb08f8b20f540cd4e363a013213e44a53fb",
+        "test_packaging": "standalone-test-fence"
+      },
+      "temperature": 0.6
+    },
+    {
+      "answer_lf_text_sha256": "57ea0c2cfa767aee9760ae02ddf15905079bd12246bf4631c811e02a53bb61db",
+      "answer_sha256": "6c9f7e265ae759ffc34d178f9d3a1fc066f2ee126f4f69a55a7c86ad9bcbbe70",
+      "case": "core-seed75",
+      "deployment": "kimi-linear-q4-f16",
+      "first_request_sha256": "868a87a9886da320a8ea21e1d35d915c23424ce057c687777fe39f6e7a800d32",
+      "max_output_tokens": 8192,
+      "public_source": "reports/2026-10-15-campaign.md",
+      "public_source_sha256": "296828d6f6d566d68595a56d9f004771bc937bf4ba5c95486d69d79317e9f643",
+      "reasoning_budget_tokens": 0,
+      "recorded_run": {
+        "candidate_source_sha256": "d031bf331063fa560edc31eed645af7fb873e7309c8f945bca598f128359ab7e",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 6,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "0bb1b0de9c2391f8e51c6890b3ddd75cb16d1d8b980e1f505e7b88f9d6d72f95",
+        "model_written": {
+          "declared_test_methods": 8,
+          "disposition": "failing-or-incomplete-tests",
+          "has_missing_name_binding": false,
+          "reported_event_counts": {
+            "errors": 1
+          },
+          "returncode": 1,
+          "tests_run": 8
+        },
+        "packaged_test_source_sha256": "9a1dc2e8a2bafe8d7651e01fc92c094761a5f6ec8b47ed4439de134762dc81d4",
+        "test_packaging": "unchanged-implementation-and-test-fences"
+      },
+      "review_sha256": "a3f302db39643f99ab5eeb4b03ce968c7a1c0e0951d33e0264b26e21b74d09e0",
+      "seed": 75,
+      "separately_packaged_run": {
+        "candidate_source_sha256": "d031bf331063fa560edc31eed645af7fb873e7309c8f945bca598f128359ab7e",
+        "checker_source_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+        "independent_groups": {
+          "test_deep_mutable_isolation": "ok",
+          "test_dictionary_scalar_conflicts": "ok",
+          "test_false_and_empty_values": "ok",
+          "test_invalid_roots": "ok",
+          "test_nested_defaults_and_unknown_keys": "ok",
+          "test_repeated_calls": "ok"
+        },
+        "independent_passes": 6,
+        "independent_total": 6,
+        "isolated_receipt_sha256": "c903378daa2222763d5bb732b7171ed5ac7d1b2e4d78ecb8b89d3cc3ef0104f3",
+        "model_written": {
+          "declared_test_methods": 8,
+          "disposition": "failing-or-incomplete-tests",
+          "has_missing_name_binding": true,
+          "reported_event_counts": {
+            "errors": 8
+          },
+          "returncode": 1,
+          "tests_run": 8
+        },
+        "packaged_test_source_sha256": "7474dbf1e270ed9b19d15d26455fca0b70df912b34c91fd2e75a81be26886620",
+        "test_packaging": "standalone-test-fence"
+      },
+      "temperature": 0.6
+    }
+  ],
+  "question_sha256": "492949f958b4b1ab49d8c80a5e8dad9b6a4a9d93aa6db841f02f8eb352a53b3a",
+  "schema": "router-v1-model-authored-test-archive-audit"
+}

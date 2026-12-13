@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · verify the generated-test verdicts for 19 router replies.**
+Eight launch settings used the same question and independent checker body.
+Four replies passed every authored test while missing independent
+behavior. Three scripts exited zero without running tests. Preserved
+eight alternate packaging receipts and updated the six model checklists.
+[Comparison of original runs](../reports/2026-12-13-router-authored-test-cross-check.md)
+
 **13 December · compare the raw 7B and 14B cursor insertions exactly.**
 The requests shared 83 native input tokens and differed only in the
 alias. The 14B reply added one final line feed to the same algorithm.

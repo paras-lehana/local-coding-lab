@@ -153,6 +153,16 @@ uninterpretable output. Exit zero indicates that the verdict was collected.
 Read the individual `checks` and the separate unhandled-rejection field.
 [Guarded registration and exact inputs](../reports/2026-12-13-worker-pool-settlement-guarded-registration.json)
 
+## Model-authored tests
+
+Record the number of tests that actually ran. An empty successful exit
+earns no test-execution credit. Preserve separate receipts when mapping
+an import, adding a runner entry point or combining delivered code and
+test fences. Count independent verdicts by test group, with a failing
+subtest failing its group. A green model-authored suite cannot replace
+the independent groups for the same candidate.
+[Examples from the router-v1 archive](../reports/2026-12-13-router-authored-test-cross-check.md)
+
 ## Failed-read recovery saves
 
 Review the exact `retry.saved.py` produced by the private editor trial.

@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · recover actual authored-test execution and blind spots.**
+Matched 19 original router replies to archived isolated test processes,
+verified the six independent method results and checked eight separate
+packaging variants. Kept empty exits, missing bindings, failed assertions
+and independent implementation failures distinct.
+[Original archived test evidence](../reports/2026-12-13-router-authored-test-cross-check.md)
+
 **13 December · verify the original fill-in-the-middle case across checkpoints.**
 Checked the archived wire bodies, native tokenizer vectors, full source
 assemblies, original isolation outcomes and closed runs. Added ten

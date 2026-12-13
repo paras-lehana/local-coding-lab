@@ -1,5 +1,12 @@
 # Current model comparison
 
+**13 December · compare generated tests with independent merge checks.**
+Qwen3-Coder-30B had two 7/7 authored suites with only 2/6 and 3/6
+independent groups passing. GLM-4.7-Flash Q6 had two fully passing
+authored suites with invalid roots still failing. Across 19 replies,
+three original model-test scripts exited zero with zero tests executed.
+[Exact test counts and packaging variants](../reports/2026-12-13-router-authored-test-cross-check.md)
+
 **13 December · verify the raw Qwen2.5-Coder fill-in-the-middle pair.**
 The 7B and 14B deployments received the same 83 native prompt tokens and
 returned the same Python algorithm. Both original insertions passed
