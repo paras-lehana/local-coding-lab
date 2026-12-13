@@ -1,5 +1,12 @@
 # December article review and experiment decisions
 
+**13 December ? give the queued compact tests more disk headroom.**
+Compressed 38 independent inactive Dhir and Tandem build intermediates.
+The measured free-space gain was **131.87 MiB**. All paths and hashes
+still match. The disk admission margin was **175 MiB** after the pass,
+and the RAM admission remains open.
+[Verified scope and exact residue](../../../reports/2026-12-13-compact-queue-build-intermediate-disk-recovery.json)
+
 **13 December ? register nine matched compact output-cap runs.** The live
 observer waits behind the standard Q6/Q8 coding, Q4 and priority lanes.
 It verifies the exact native 2,048-token baselines and the same rendered

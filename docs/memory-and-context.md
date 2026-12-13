@@ -1,5 +1,14 @@
 # RAM, VRAM, quantization and context
 
+**13 December ? widen disk headroom before the compact coding queue.**
+Transparent NTFS compression recovered **131.87 MiB** in the free-space
+counter across 38 inactive Dhir and Tandem link and object outputs. Each
+file retained its bytes and identity, and a separate control verified
+decompression restores the original allocation. E: rose to about
+**175 MiB** above the compact coding disk threshold. The **6 GiB**
+physical RAM admission remains the pending condition.
+[Physical allocation and file hashes](../reports/2026-12-13-compact-queue-build-intermediate-disk-recovery.json)
+
 **13 December · recover disk allocation from inactive link outputs.** Six
 named Tandem and Dhir static libraries retained the same SHA-256 hashes and
 file identities after NTFS compression. The two measured volume gains

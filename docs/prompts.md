@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? preserve disk capacity for the next owned benchmark.**
+Checked whether live model processes or inactive build artifacts could
+restore headroom. Recovered disk space through a reversible, hash-verified
+pass on inactive build intermediates. The compact coding plan retains
+its existing native resource checks.
+[Storage receipt](../reports/2026-12-13-compact-queue-build-intermediate-disk-recovery.json)
+
 **13 December ? queue the compact Qwen larger-reply comparison.** Wired the
 nine prepared packets to the same owned backend as the original benchmark.
 The worker verifies each quant's 2,048-token receipt and the live prompt

@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December ? recover disk margin without retiring weights.** Compressed
+38 inactive linker or compiler outputs in place and independently checked
+their hashes again. E: gained **131.87 MiB** and now has roughly **175 MiB**
+above the compact coding reserve. The lead and larger-cap observers
+remain live, waiting for RAM and their established prerequisites.
+[Allocation and exact scope](../reports/2026-12-13-compact-queue-build-intermediate-disk-recovery.json)
+
 **13 December ? put the nine compact output-cap trials behind their baselines.**
 The observer acknowledged the exact Q4, Q6 and Q8 request plan. It waits
 for the original coding and priority lanes to close. Authored tests accept

@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-13",
+  "scope": "Reversible NTFS compression of inactive .exp, .obj and .lib build intermediates",
+  "operation": "Set and verify reversible Windows NTFS compression through an exclusive file handle; keep every pathname and original byte sequence.",
+  "disk_before_bytes": 13500592128,
+  "disk_after_bytes": 13638868992,
+  "disk_admission_floor_bytes": 13455327232,
+  "disk_admission_margin_bytes": 183541760,
+  "gain_from_volume_free_counter_bytes": 138276864,
+  "gain_from_sum_of_file_allocations_bytes": 138207400,
+  "files_compacted": 38,
+  "build_counts": {
+    "tandem-v060-win-pair": 6,
+    "dhir-4e70a3aa6f6f": 32
+  },
+  "hashes_and_file_identities_preserved": true,
+  "independent_file_recheck_count": 38,
+  "disposable_reversibility_control": {
+    "identity_and_bytes_restored": true,
+    "original_allocation_bytes": 1966080,
+    "temporary_compressed_allocation_bytes": 245760
+  },
+  "procedure_sha256": "2807aca6c2650e1bf3d6fe4256603c1c639553b2d687bc4aaf4be0c3fcdc65e8",
+  "exact_path_plan_sha256": "1e8009b17c70813d38507f1f211adbd608ac0f51a6743ab3ba674ea52b69069a",
+  "raw_operation_receipts_sha256": "4b705153fd9c54998d97db1ca168bfebd87907f384818d139d0915fb7d913dc1",
+  "raw_terminal_receipt_sha256": "31a744c927f40651f43b56abf92912adf33a7075d05c0cd89de1c42ad91c943b",
+  "scope_limits": {
+    "model_weights_or_installed_runtime_binaries_changed": 0,
+    "owner_applications_closed": 0,
+    "native_model_requests": 0,
+    "physical_ram_gain_attributed_to_disk_operation": null
+  },
+  "files": [
+    {
+      "build_relative_path": "tandem-v060-win-pair/tb/common/llama-common.exp",
+      "logical_bytes": 19095916,
+      "sha256": "4d958cce2825a52cf55b5ada439f23eea2c5e058135aa00130ed86c381695a04",
+      "same_file_identity": true,
+      "allocated_before": 19095916,
+      "allocated_after": 5152768
+    },
+    {
+      "build_relative_path": "tandem-v060-win-pair/ub/common/llama-common.exp",
+      "logical_bytes": 18902009,
+      "sha256": "29ac43d2e1333ffa07dfcafb53f04d774231c5a96e94382d19b2d3b30e340a6d",
+      "same_file_identity": true,
+      "allocated_before": 18902009,
+      "allocated_after": 5091328
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cuda135/common/llama-common.exp",
+      "logical_bytes": 17212049,
+      "sha256": "a7f7995120528bfc64a2c325eafbb348cd4e7a8d31d77d9c403219a6ff54acb7",
+      "same_file_identity": true,
+      "allocated_before": 17212049,
+      "allocated_after": 4673536
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/common/llama-common.exp",
+      "logical_bytes": 17212041,
+      "sha256": "dee474c09dfb30611dcf9e527d36b3539d59b386a19ffdf0c36d247791423976",
+      "same_file_identity": true,
+      "allocated_before": 17212041,
+      "allocated_after": 4673536
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/common/CMakeFiles/llama-common.dir/arg.cpp.obj",
+      "logical_bytes": 5425429,
+      "sha256": "5057251b4bb6ab1419d2f9166ff6443264d86aec2bcef533875ce1964b9fea4d",
+      "same_file_identity": true,
+      "allocated_before": 5425429,
+      "allocated_after": 1785856
+    },
+    {
+      "build_relative_path": "tandem-v060-win-pair/ub/tools/mtmd/mtmd.exp",
+      "logical_bytes": 5375048,
+      "sha256": "6736371bce17efb65a63eab042274a1c2191af56d46f1fd46d4befae9bacdc0e",
+      "same_file_identity": true,
+      "allocated_before": 5375048,
+      "allocated_after": 1536000
+    },
+    {
+      "build_relative_path": "tandem-v060-win-pair/tb/tools/mtmd/mtmd.exp",
+      "logical_bytes": 5375048,
+      "sha256": "5ca957428d78d60210eaba5b80011e2e5b661e065cfc1d81e2baed01543cfd51",
+      "same_file_identity": true,
+      "allocated_before": 5375048,
+      "allocated_after": 1536000
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/tools/server/CMakeFiles/llama-server-impl.dir/server-models.cpp.obj",
+      "logical_bytes": 5361188,
+      "sha256": "dfe97d3859f32ebb3cea04ec3b905d24c381cee7f9d192f289e63ba4c0f85d0b",
+      "same_file_identity": true,
+      "allocated_before": 5361188,
+      "allocated_after": 1728512
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/tools/server/CMakeFiles/server-context.dir/server-context.cpp.obj",
+      "logical_bytes": 5309202,
+      "sha256": "294d56c9b1b9651fd428beb95be8ef80effb8ead0545c73886bcf76aea04ed1b",
+      "same_file_identity": true,
+      "allocated_before": 5309202,
+      "allocated_after": 1835008
+    },
+    {
+      "build_relative_path": "tandem-v060-win-pair/ub/tools/server/llama-server-impl.exp",
+      "logical_bytes": 5080538,
+      "sha256": "b5f640283a4b66c00756edeb33d37ded12c65fb44d23f3ef892eebb0cbbf592c",
+      "same_file_identity": true,
+      "allocated_before": 5080538,
+      "allocated_after": 1404928
+    },
+    {
+      "build_relative_path": "tandem-v060-win-pair/tb/tools/server/llama-server-impl.exp",
+      "logical_bytes": 5080538,
+      "sha256": "12bc29aabb7d4069afc8139ec1dc8c044ec4afa8c8c3591310e29ae519ddd81b",
+      "same_file_identity": true,
+      "allocated_before": 5080538,
+      "allocated_after": 1404928
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/src/CMakeFiles/llama.dir/llama-model.cpp.obj",
+      "logical_bytes": 4913897,
+      "sha256": "4c63150ac7af069bfc38bb79d7bb101ab7e7499fe57e171cd61c489fd3890c34",
+      "same_file_identity": true,
+      "allocated_before": 4913897,
+      "allocated_after": 1462272
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cuda135/tools/server/llama-server-impl.exp",
+      "logical_bytes": 4878945,
+      "sha256": "275d46c1679483b43d39ac444357d3b932be2f3d8cb949dc7ea62f6ff58e7d63",
+      "same_file_identity": true,
+      "allocated_before": 4878945,
+      "allocated_after": 1363968
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/tools/server/llama-server-impl.exp",
+      "logical_bytes": 4878937,
+      "sha256": "77e2e95ddd31d5a0bf12ae39ad560e715ac37a903e9364285be2b6f2ad86a2ac",
+      "same_file_identity": true,
+      "allocated_before": 4878937,
+      "allocated_after": 1363968
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/common/CMakeFiles/llama-common.dir/json.cpp.obj",
+      "logical_bytes": 4803989,
+      "sha256": "4908137e5ce5c6cc85d49f96dd8e89845a57507c3cc802a48a4baaed159d1ebc",
+      "same_file_identity": true,
+      "allocated_before": 4803989,
+      "allocated_after": 1335296
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/common/CMakeFiles/llama-common.dir/chat.cpp.obj",
+      "logical_bytes": 4097820,
+      "sha256": "52ce0720460d4712916fb2dee0cf9d7af2dbccb69ea5c3d4231bfe2b110ce507",
+      "same_file_identity": true,
+      "allocated_before": 4097820,
+      "allocated_after": 1265664
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cuda135/tools/mtmd/mtmd.exp",
+      "logical_bytes": 4067581,
+      "sha256": "8a64a94d18f311491938b3ca529e7bfd9550987e37ae43b203f287d318faf72c",
+      "same_file_identity": true,
+      "allocated_before": 4067581,
+      "allocated_after": 1167360
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/tools/mtmd/mtmd.exp",
+      "logical_bytes": 4067573,
+      "sha256": "bbc7495c3a194f57eab5afe8aaf75f0802465969bd42be0ea5f53dc080068e07",
+      "same_file_identity": true,
+      "allocated_before": 4067573,
+      "allocated_after": 1167360
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/common/CMakeFiles/llama-common.dir/peg-parser.cpp.obj",
+      "logical_bytes": 3965683,
+      "sha256": "41f98d849c18d39b333fff0da4528f1f888ecc8eacfef3f3fc16143aa7ccdf48",
+      "same_file_identity": true,
+      "allocated_before": 3965683,
+      "allocated_after": 1122304
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/common/CMakeFiles/llama-common.dir/preset.cpp.obj",
+      "logical_bytes": 3586306,
+      "sha256": "ec034508df51c45044b2949cbc8a310b99915402014bb75a1573c9830565b411",
+      "same_file_identity": true,
+      "allocated_before": 3586306,
+      "allocated_after": 1060864
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/common/CMakeFiles/llama-common.dir/jinja/value.cpp.obj",
+      "logical_bytes": 3407483,
+      "sha256": "4c53a02f6b2a278fddec4c8c1bdaf80e8d19c99e87ba7e8067be156f90c30c42",
+      "same_file_identity": true,
+      "allocated_before": 3407483,
+      "allocated_after": 1101824
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/tools/server/CMakeFiles/server-context.dir/server-tools.cpp.obj",
+      "logical_bytes": 3291975,
+      "sha256": "07059cce4977a2be4063397bb98131e6535e8bca891d41d20eb3a82404d8b685",
+      "same_file_identity": true,
+      "allocated_before": 3291975,
+      "allocated_after": 1150976
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/common/CMakeFiles/llama-common.dir/download.cpp.obj",
+      "logical_bytes": 3051208,
+      "sha256": "e54565fdc36e0eb371c2a8904c0011d0fc726a2ebf2f12a4b1428a52bf78d881",
+      "same_file_identity": true,
+      "allocated_before": 3051208,
+      "allocated_after": 1089536
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/src/CMakeFiles/llama.dir/llama-model-loader.cpp.obj",
+      "logical_bytes": 2975600,
+      "sha256": "46fe2d0e1c8528f976f039115c5d8ee86d7f66b57dcd0e521753959a2fc01b06",
+      "same_file_identity": true,
+      "allocated_before": 2975600,
+      "allocated_after": 1015808
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/common/CMakeFiles/llama-common.dir/chat-diff-analyzer.cpp.obj",
+      "logical_bytes": 2892175,
+      "sha256": "255e78603e61e32077672ca2d8441a5b53526fa10b16d6852dd59040ea4d4473",
+      "same_file_identity": true,
+      "allocated_before": 2892175,
+      "allocated_after": 872448
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/common/CMakeFiles/llama-common.dir/json-schema-to-grammar.cpp.obj",
+      "logical_bytes": 2762275,
+      "sha256": "03541553202ac3e903387155885a9f443a2d0142b3dd8834bc5d725066317532",
+      "same_file_identity": true,
+      "allocated_before": 2762275,
+      "allocated_after": 872448
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/common/CMakeFiles/llama-common.dir/speculative.cpp.obj",
+      "logical_bytes": 2724813,
+      "sha256": "ac19c9d6e7a95e5ca89d08f3358ed03fb8142c75f7a43e99462f2273ccce87a6",
+      "same_file_identity": true,
+      "allocated_before": 2724813,
+      "allocated_after": 892928
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/tools/server/CMakeFiles/llama-server-impl.dir/server-http.cpp.obj",
+      "logical_bytes": 2722000,
+      "sha256": "c7cd9fa949b1340e0d856a6b41713776f99874c0225df6688ac0092ec941e276",
+      "same_file_identity": true,
+      "allocated_before": 2722000,
+      "allocated_after": 884736
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/tools/mtmd/CMakeFiles/mtmd.dir/mtmd-model.cpp.obj",
+      "logical_bytes": 2659924,
+      "sha256": "400713216358e83c59b765ed1a923eceda0980e84482d0ee1c6d73e1cf05c75c",
+      "same_file_identity": true,
+      "allocated_before": 2659924,
+      "allocated_after": 843776
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/tools/server/CMakeFiles/server-context.dir/server-queue.cpp.obj",
+      "logical_bytes": 2456269,
+      "sha256": "2f69df98ab27613274e2d917c686f6aca307d08770e6c20083b10081711702b4",
+      "same_file_identity": true,
+      "allocated_before": 2456269,
+      "allocated_after": 712704
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/tools/server/CMakeFiles/server-context.dir/server-decision.cpp.obj",
+      "logical_bytes": 2440573,
+      "sha256": "93be436d35d09173954934b0c7dbfbc981345f4dd1b126a9370b5552845beb9f",
+      "same_file_identity": true,
+      "allocated_before": 2440573,
+      "allocated_after": 839680
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/tools/server/CMakeFiles/server-context.dir/server-common.cpp.obj",
+      "logical_bytes": 2360950,
+      "sha256": "4efdbfa45c0ba61f7b349b8035aa00bae13f245da81378e0df1b072a79982f27",
+      "same_file_identity": true,
+      "allocated_before": 2360950,
+      "allocated_after": 815104
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/src/CMakeFiles/llama.dir/llama-vocab.cpp.obj",
+      "logical_bytes": 2332277,
+      "sha256": "d8db0b2b51f0e182114c25c8414787f3250c887f51410f9a3307d83fb3a04478",
+      "same_file_identity": true,
+      "allocated_before": 2332277,
+      "allocated_after": 774144
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/src/CMakeFiles/llama.dir/unicode.cpp.obj",
+      "logical_bytes": 2309177,
+      "sha256": "718f6ec57d348742d167bc394b8e1edef337b4398e0e59b1f0b2f8927a5a56d2",
+      "same_file_identity": true,
+      "allocated_before": 2309177,
+      "allocated_after": 729088
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/tools/mtmd/CMakeFiles/mtmd.dir/mtmd.cpp.obj",
+      "logical_bytes": 2266420,
+      "sha256": "5135b68f6a5af5a104bc3410d0ee5886df22b95ad7a0d3526cdebb278e50cab0",
+      "same_file_identity": true,
+      "allocated_before": 2266420,
+      "allocated_after": 778240
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/src/CMakeFiles/llama.dir/llama-context.cpp.obj",
+      "logical_bytes": 2257191,
+      "sha256": "5ce232c8e166e73decdcc3363676096713e70730d446cb09279bd00231a52ee2",
+      "same_file_identity": true,
+      "allocated_before": 2257191,
+      "allocated_after": 737280
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/src/CMakeFiles/llama.dir/llama-kv-cache.cpp.obj",
+      "logical_bytes": 2161718,
+      "sha256": "9674b3e04b22d071c53faeaaf58e938978ca045499db6944f724a5143de41131",
+      "same_file_identity": true,
+      "allocated_before": 2161718,
+      "allocated_after": 733184
+    },
+    {
+      "build_relative_path": "dhir-4e70a3aa6f6f/build-cpu/tools/server/CMakeFiles/server-context.dir/server-realtime.cpp.obj",
+      "logical_bytes": 2129603,
+      "sha256": "321345db84d8b38f9e381bb865cefe85a64d7274e059ffc9cdc5409286036a48",
+      "same_file_identity": true,
+      "allocated_before": 2129603,
+      "allocated_after": 708608
+    }
+  ]
+}
