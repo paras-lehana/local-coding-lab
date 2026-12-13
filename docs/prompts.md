@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · verify the original fill-in-the-middle case across checkpoints.**
+Checked the archived wire bodies, native tokenizer vectors, full source
+assemblies, original isolation outcomes and closed runs. Added ten
+held-out equality checks and recorded the authored controls separately.
+The original task grade and editor coverage remain separate.
+[Matched raw insertion review](../reports/2026-12-13-coder-fim-matched-archive.md)
+
 **13 December · put the exact 12K Qwen4 checkpoint replay in the live queue.**
 Verified both commands, retained all 25 hardware stopping records and
 kept a fresh zero-checkpoint arm. The observer binds to the live

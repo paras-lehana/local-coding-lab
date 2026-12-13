@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · compare the raw 7B and 14B cursor insertions exactly.**
+The requests shared 83 native input tokens and differed only in the
+alias. The 14B reply added one final line feed to the same algorithm.
+Both archived grades remain 6/11. Ten new authored equality diagnostics
+also expose cross-type duplicates that a separate unhashable bucket
+would retain. The benchmark preserves whole-response and first-visible
+latency as distinct measurements.
+[Exact insertion evidence and diagnostics](../reports/2026-12-13-coder-fim-matched-archive.md)
+
 **13 December · queue the matched Qwen4 12K checkpoint comparison.**
 The live observer is bound to the exact worker-pool predecessor and
 its upstream closures. It will run four checkpoints at 1,024-token

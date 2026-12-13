@@ -1,5 +1,13 @@
 # Current model comparison
 
+**13 December · verify the raw Qwen2.5-Coder fill-in-the-middle pair.**
+The 7B and 14B deployments received the same 83 native prompt tokens and
+returned the same Python algorithm. Both original insertions passed
+**6/11** isolated checks. Their nonstream worker durations were 11.88 s
+and 32.33 s under different launch settings. Ten held-out cases show how
+hashability, cross-type equality and object identity can change correctness.
+[Exact insertion review](../reports/2026-12-13-coder-fim-matched-archive.md)
+
 **13 December · compare occupied context with the same scoring rules.**
 Qwen3-8B Q4 reached **29,666** actual tokens and returned byte-identical
 answers with CPU q8_0 and GPU q4_0. The cold turn took **469.89 s** and

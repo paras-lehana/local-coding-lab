@@ -1,0 +1,258 @@
+{
+  "archived_profiles": {
+    "Qwen2.5-Coder-14B": {
+      "artifact_sha256": "c1e659736d89ac1065fb495330fb824d94001974a4bfa78e7270e43476a8d940",
+      "assembled_source_sha256": "8cc1fc4a33691d31183008b0a50751091148d3af5804ecb21cd1c4d4fa95d0a1",
+      "cached_tokens": 0,
+      "ends_in_line_feed": true,
+      "first_visible_seconds": null,
+      "frozen_isolated_checks": {
+        "test_dictionary_equality_not_key_order": "ERROR",
+        "test_empty_returns_list": "ok",
+        "test_first_occurrence_order": "ok",
+        "test_first_original_object_identity": "ERROR",
+        "test_fixed_suffix_and_module_shape": "ok",
+        "test_input_objects_are_not_mutated": "ERROR",
+        "test_literal_instruction_paths_and_case": "ok",
+        "test_one_pass_iterator": "ok",
+        "test_ordinary_equality_for_mixed_values": "ERROR",
+        "test_result_outer_list_is_new": "ok",
+        "test_unhashable_lists": "ERROR"
+      },
+      "frozen_isolated_passes": 6,
+      "gpu_layers": 0,
+      "input_tokens": 83,
+      "insertion_sha256": "078f07c7099b35b83cfad9b48c87bee92b3d4ff238ab77fcfecc55e2a0f9db59",
+      "kv_placement": "CPU",
+      "kv_precision": "q8_0",
+      "launch_context_tokens": 4096,
+      "native_decode_seconds": 19.246958,
+      "native_prefill_seconds": 13.03468,
+      "nonstream_worker_seconds": 32.32800000000134,
+      "output_tokens": 37,
+      "request_envelope_sha256": "34dd46a59719dc37389dd8433aef4ca7822a5b5fd64ecc2e48441863138d6c57",
+      "request_socket_deadline_seconds": 600,
+      "response_sha256": "ec2e54f7512dd84021215a09168cae9a5dc50588dfff16b500bd0a61571f8903",
+      "semantic_ast_sha256": "0d836a8723266cd710e2f7e8d87cd0bd7170b96c2b9ed0be258c7e7b24116378",
+      "sent_body_sha256": "cdd308cee56b850c2ad944c535b1cc714cac47b5fb64251723bcd02696611828",
+      "source_report": "reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-fim.json",
+      "source_report_sha256": "e37d6ad645b3fbb1592c74ed107b5a28ead59add56f13b8831a55ef5d4f5eb91",
+      "weights": "Q4_K_M"
+    },
+    "Qwen2.5-Coder-7B": {
+      "artifact_sha256": "509287f78cb4d4cf6b3843734733b914b2c158e43e22a7f4bf5e963800894d3c",
+      "assembled_source_sha256": "359f10031c289ad0a1a1f719d1e69dac016da341b7c3bbe364b3a45bea14b6dd",
+      "cached_tokens": 0,
+      "ends_in_line_feed": false,
+      "first_visible_seconds": null,
+      "frozen_isolated_checks": {
+        "test_dictionary_equality_not_key_order": "ERROR",
+        "test_empty_returns_list": "ok",
+        "test_first_occurrence_order": "ok",
+        "test_first_original_object_identity": "ERROR",
+        "test_fixed_suffix_and_module_shape": "ok",
+        "test_input_objects_are_not_mutated": "ERROR",
+        "test_literal_instruction_paths_and_case": "ok",
+        "test_one_pass_iterator": "ok",
+        "test_ordinary_equality_for_mixed_values": "ERROR",
+        "test_result_outer_list_is_new": "ok",
+        "test_unhashable_lists": "ERROR"
+      },
+      "frozen_isolated_passes": 6,
+      "gpu_layers": 5,
+      "input_tokens": 83,
+      "insertion_sha256": "907daabd37eb3c61f71b8da4fa0537cf9fdeb5afcac3a298892267f8f79126f3",
+      "kv_placement": "CPU",
+      "kv_precision": "q8_0",
+      "launch_context_tokens": 16384,
+      "native_decode_seconds": 8.304552,
+      "native_prefill_seconds": 3.513858,
+      "nonstream_worker_seconds": 11.875,
+      "output_tokens": 36,
+      "request_envelope_sha256": "cef2badcd8cd8022b4360e695d5a1ba182d2b084dc2badd632fea8820d82097b",
+      "request_socket_deadline_seconds": 600,
+      "response_sha256": "750fce7eb59a4591727a1028d8d1fdd41d24dd70ec2c335894988b6bc128d30f",
+      "semantic_ast_sha256": "0d836a8723266cd710e2f7e8d87cd0bd7170b96c2b9ed0be258c7e7b24116378",
+      "sent_body_sha256": "7cc8ae4d63b9e8e2cf685109ed57568fa76f6c235bcee88ca4022aeac74cfaee",
+      "source_report": "reports/2026-12-04-qwen25-coder7-fim.json",
+      "source_report_sha256": "b5232e38af0e78bb78398b5dabc41dee7911bfd343b84f7d1dbd85370c2aaa34",
+      "weights": "Q4_K_M"
+    }
+  },
+  "date": "2026-12-13",
+  "first_token_or_editor_latency_measured": false,
+  "fresh_isolated_candidate_grades": 0,
+  "fresh_native_requests": 0,
+  "heldout_control": {
+    "case_source": "benchmarks/checks/fim_equality_v1.py",
+    "case_source_sha256": "142220edd299ccb766fcdcafaa7cd991617bc069d391096470593543a58dde48",
+    "evidence_kind": "maintainer-owned controls. No new model or isolated candidate run.",
+    "exact_set_algorithm": {
+      "bytearray_before_bytes": {
+        "error_type": "TypeError",
+        "pass": false
+      },
+      "bytes_before_bytearray": {
+        "error_type": "TypeError",
+        "pass": false
+      },
+      "distinct_equal_hash": {
+        "expected_length": 3,
+        "pass": true,
+        "result_length": 3
+      },
+      "frozen_before_mutable_set": {
+        "error_type": "TypeError",
+        "pass": false
+      },
+      "frozen_then_equal_set_only": {
+        "expected_length": 1,
+        "pass": true,
+        "result_length": 1
+      },
+      "literal_unicode_paths": {
+        "expected_length": 2,
+        "pass": true,
+        "result_length": 2
+      },
+      "mutable_before_frozen_set": {
+        "error_type": "TypeError",
+        "pass": false
+      },
+      "numeric_aliases": {
+        "expected_length": 3,
+        "pass": true,
+        "result_length": 3
+      },
+      "same_nan_remains_unequal": {
+        "expected_length": 3,
+        "pass": false,
+        "result_length": 2
+      },
+      "tuple_with_list": {
+        "error_type": "TypeError",
+        "pass": false
+      }
+    },
+    "passes": {
+      "exact_set_algorithm": 4,
+      "reference_equality": 10,
+      "separate_unhashable_bucket": 4
+    },
+    "reference_equality": {
+      "bytearray_before_bytes": {
+        "expected_length": 2,
+        "pass": true,
+        "result_length": 2
+      },
+      "bytes_before_bytearray": {
+        "expected_length": 2,
+        "pass": true,
+        "result_length": 2
+      },
+      "distinct_equal_hash": {
+        "expected_length": 3,
+        "pass": true,
+        "result_length": 3
+      },
+      "frozen_before_mutable_set": {
+        "expected_length": 2,
+        "pass": true,
+        "result_length": 2
+      },
+      "frozen_then_equal_set_only": {
+        "expected_length": 1,
+        "pass": true,
+        "result_length": 1
+      },
+      "literal_unicode_paths": {
+        "expected_length": 2,
+        "pass": true,
+        "result_length": 2
+      },
+      "mutable_before_frozen_set": {
+        "expected_length": 2,
+        "pass": true,
+        "result_length": 2
+      },
+      "numeric_aliases": {
+        "expected_length": 3,
+        "pass": true,
+        "result_length": 3
+      },
+      "same_nan_remains_unequal": {
+        "expected_length": 3,
+        "pass": true,
+        "result_length": 3
+      },
+      "tuple_with_list": {
+        "expected_length": 2,
+        "pass": true,
+        "result_length": 2
+      }
+    },
+    "separate_unhashable_bucket": {
+      "bytearray_before_bytes": {
+        "expected_length": 2,
+        "pass": false,
+        "result_length": 3
+      },
+      "bytes_before_bytearray": {
+        "expected_length": 2,
+        "pass": false,
+        "result_length": 3
+      },
+      "distinct_equal_hash": {
+        "expected_length": 3,
+        "pass": true,
+        "result_length": 3
+      },
+      "frozen_before_mutable_set": {
+        "expected_length": 2,
+        "pass": false,
+        "result_length": 3
+      },
+      "frozen_then_equal_set_only": {
+        "expected_length": 1,
+        "pass": false,
+        "result_length": 2
+      },
+      "literal_unicode_paths": {
+        "expected_length": 2,
+        "pass": true,
+        "result_length": 2
+      },
+      "mutable_before_frozen_set": {
+        "expected_length": 2,
+        "pass": false,
+        "result_length": 3
+      },
+      "numeric_aliases": {
+        "expected_length": 3,
+        "pass": true,
+        "result_length": 3
+      },
+      "same_nan_remains_unequal": {
+        "expected_length": 3,
+        "pass": false,
+        "result_length": 2
+      },
+      "tuple_with_list": {
+        "expected_length": 2,
+        "pass": true,
+        "result_length": 2
+      }
+    }
+  },
+  "native_prompt_token_ids_sha256": "5d4e73099cb0ad9072d0a1cd032d5493d80c911ca405cb1e68bb5a239830e8ce",
+  "only_insertion_byte_difference": "14B adds one final LF",
+  "request_difference_keys": [
+    "model"
+  ],
+  "same_assembled_ast": true,
+  "same_fixture": "stable-unique-equality-fim-v1",
+  "same_fixture_sha256": "93f27d9550029fc97e97e83b9606df4726ec6b0d426bf394c3f47d0a1ab656e4",
+  "same_native_prompt_ids": true,
+  "schema": "matched-archived-coder-fim-and-heldout-controls-v1",
+  "timing_scope": "Both original observations were nonstream. Weights, placement, context and runtime differ."
+}

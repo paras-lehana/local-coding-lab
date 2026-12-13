@@ -1,5 +1,12 @@
 # Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
 
+**13 December · verify unchanged fill-in-the-middle behavior.** The 14B
+and 7B replies have the identical syntax tree and five isolated errors
+under the same 83-token request. The 14B's 32.33 s server response was
+measured without streaming. Editor suggestion latency and success on a
+second insertion are open.
+[Exact comparison and held-out checks](../../../reports/2026-12-13-coder-fim-matched-archive.md)
+
 **13 December · distinguish returned values from input preservation.**
 The original CPU Q4 interval reply returned equal intervals on 70/105
 cases. In 59 of them it changed the caller's lists. The unchanged
