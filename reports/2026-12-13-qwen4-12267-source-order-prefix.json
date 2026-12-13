@@ -1,0 +1,197 @@
+{
+  "schema": "qwen4-12267-fixed-source-order-prefix-v1",
+  "original_native_reference_sha256": "95ccab728b111c5246de9bce81f12728f1ec0b788c7ee7072c6c2143f35472bf",
+  "original_vocabulary_packet_sha256": "11d5f76f551ad45f74c421aee1a42da97ac6a65c20df86ff83fd3a655796b3bf",
+  "prior_metadata_only_calibration_sha256": "0af90ff77f1946023b746515b6f5243e670d833beffe1b13ba5f44fd5336bce4",
+  "current_native_queue_registration_sha256": "8602eeb40f275f966d112ab8688b7c4e74b0908fff67be84dd1e646e94982321",
+  "tokenizer_sha256": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+  "zero_tensor_metadata": {
+    "source_complete_metadata_shard_sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+    "source_header_against_installed_bytes_sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+    "source_header_verified_bytes": 10948032,
+    "original_first_shard_tensor_entries": 0,
+    "metadata_records_kept": 60,
+    "metadata_records_omitted": [
+      "split.no",
+      "split.count",
+      "split.tensors.count"
+    ],
+    "zero_tensor_gguf_sha256": "f146ef94397c50c9a96827cbc5066c5847f0bd290ed27a5bd432f5f70a9241af",
+    "zero_tensor_gguf_bytes": 10947936
+  },
+  "minimum_host_available_bytes_for_tokenizer_only": 1610612736,
+  "max_source_position_child_peak_working_set_bytes": 128061440,
+  "native_model_generation_requests": 0,
+  "unique_native_tokenizer_runs": 7,
+  "frozen_scope": {
+    "context_slot_tokens": 16384,
+    "output_ceiling_tokens": 1024,
+    "source_paths": [
+      "docs/policy/start.md",
+      "docs/policy/region.md",
+      "docs/policy/end.md"
+    ],
+    "expected_early_region": "region: amber-east-6",
+    "expected_edited_region": "region: violet-west-9",
+    "frozen_request_count": 12,
+    "changing_content": "one region line",
+    "changing_placement": "the complete region file is moved at a file boundary",
+    "unchanged": "Other source bytes and order, question, template, output budget and sampling"
+  },
+  "observations": {
+    "early": {
+      "native_prompt_measurements": {
+        "cold": {
+          "input_tokens": 12267,
+          "input_sha256": "418eff6f8180924f3d5a60a5cb8e1ccc5707e5ec2f779c2d2327552c282a46ea",
+          "token_vector_sha256": "456d80dc4d2ef25ecfafea886b16db2fa99affcc747afd9edb905819c71ba298",
+          "host_available_before_child_bytes": 1747595264,
+          "child_peak_working_set_bytes": 128061440,
+          "child_peak_pagefile_usage_bytes": 124608512,
+          "spare_slot_tokens_after_output": 3093,
+          "request_sha256": "83a6057b2a711f87ae64af9c83f1d4f0c31a8c8a8bb98bfbecb8846cbfb5e462"
+        },
+        "repeat": {
+          "input_tokens": 12267,
+          "input_sha256": "418eff6f8180924f3d5a60a5cb8e1ccc5707e5ec2f779c2d2327552c282a46ea",
+          "token_vector_sha256": "456d80dc4d2ef25ecfafea886b16db2fa99affcc747afd9edb905819c71ba298",
+          "host_available_before_child_bytes": 1747595264,
+          "child_peak_working_set_bytes": 128061440,
+          "child_peak_pagefile_usage_bytes": 124608512,
+          "spare_slot_tokens_after_output": 3093,
+          "request_sha256": "67e037fba04e7b975663d118b111d2f74e3e8e0f265db1192b7182156b7c8593"
+        },
+        "middle-edit": {
+          "input_tokens": 12267,
+          "input_sha256": "e227cd3a45292fbef16afb381fc181f777222d780ded48474b593fd478bc40e5",
+          "token_vector_sha256": "81daee60e3e618458ffba259842bf2b1b04d0cc74577df5fe9df7aa8b96343ff",
+          "host_available_before_child_bytes": 1724895232,
+          "child_peak_working_set_bytes": 127979520,
+          "child_peak_pagefile_usage_bytes": 124497920,
+          "spare_slot_tokens_after_output": 3093,
+          "request_sha256": "63a8f0b0402526faa9613dbbd669c07759acd5a8021607f39525b3067ae84656"
+        },
+        "omitted-history": {
+          "input_tokens": 67,
+          "input_sha256": "cacefb87390ed815f32000b691c1a036ce70e06b8407d402c2649da22a01e99c",
+          "token_vector_sha256": "8f2879fd3d039b32fe281cac6c60d54d0da6af351537f1c43f1f07e821ff3336",
+          "host_available_before_child_bytes": 1648865280,
+          "child_peak_working_set_bytes": 127791104,
+          "child_peak_pagefile_usage_bytes": 124362752,
+          "spare_slot_tokens_after_output": 15293,
+          "request_sha256": "b568001339900d1ba4ff2b98e8da381fd65a242b835142601f16da0826bd1eca"
+        }
+      },
+      "first_changed_token_offset_zero_based": 640,
+      "fresh_input_at_full_prefix_reuse_lower_bound_tokens": 11627,
+      "repeat_edit_common_prefix_fraction": 0.052172495312627375,
+      "exact_prefix_token_vector_sha256": "28ca9a90c58e27bbccf14c95b9e5668ccdc35bc820263888d62e569c7f517df3"
+    },
+    "original-middle": {
+      "native_prompt_measurements": {
+        "cold": {
+          "input_tokens": 12267,
+          "input_sha256": "d6b538265cb4fc1e6eac57ad57a18b59fedbe31824cc29aa3c95dc5405321b06",
+          "token_vector_sha256": "e1da675b5ec631d19198c99a815de1816886d431784f69ffa251c5fb2a044737",
+          "host_available_before_child_bytes": 1637244928,
+          "child_peak_working_set_bytes": 128040960,
+          "child_peak_pagefile_usage_bytes": 124514304,
+          "spare_slot_tokens_after_output": 3093,
+          "request_sha256": "785571836a7f177cc2d526f1aefe249c7b2478132e19a0334654752dedff2334"
+        },
+        "repeat": {
+          "input_tokens": 12267,
+          "input_sha256": "d6b538265cb4fc1e6eac57ad57a18b59fedbe31824cc29aa3c95dc5405321b06",
+          "token_vector_sha256": "e1da675b5ec631d19198c99a815de1816886d431784f69ffa251c5fb2a044737",
+          "host_available_before_child_bytes": 1637244928,
+          "child_peak_working_set_bytes": 128040960,
+          "child_peak_pagefile_usage_bytes": 124514304,
+          "spare_slot_tokens_after_output": 3093,
+          "request_sha256": "7213445a5c8ebe2a5d75a53076156172d1225f4775175e4bc41bd98cd0a3c2bc"
+        },
+        "middle-edit": {
+          "input_tokens": 12267,
+          "input_sha256": "44eeda1917bdbf4f21eb5e00b5a9b8f08af2abd356a752fc9581739e8a552aec",
+          "token_vector_sha256": "65d95e4bb60ae413f5302395024f71e066d08f60610cd02c9d656e0c6e64dbf7",
+          "host_available_before_child_bytes": 1658085376,
+          "child_peak_working_set_bytes": 127946752,
+          "child_peak_pagefile_usage_bytes": 124407808,
+          "spare_slot_tokens_after_output": 3093,
+          "request_sha256": "37caa92722462c264625db2ffa7079757627c724fe52de9ca0554c0c0d366092"
+        },
+        "omitted-history": {
+          "input_tokens": 67,
+          "input_sha256": "cacefb87390ed815f32000b691c1a036ce70e06b8407d402c2649da22a01e99c",
+          "token_vector_sha256": "8f2879fd3d039b32fe281cac6c60d54d0da6af351537f1c43f1f07e821ff3336",
+          "host_available_before_child_bytes": 1648865280,
+          "child_peak_working_set_bytes": 127791104,
+          "child_peak_pagefile_usage_bytes": 124362752,
+          "spare_slot_tokens_after_output": 15293,
+          "request_sha256": "b568001339900d1ba4ff2b98e8da381fd65a242b835142601f16da0826bd1eca"
+        }
+      },
+      "first_changed_token_offset_zero_based": 6043,
+      "fresh_input_at_full_prefix_reuse_lower_bound_tokens": 6224,
+      "repeat_edit_common_prefix_fraction": 0.4926224830846988,
+      "exact_prefix_token_vector_sha256": "231312e26233c953e4fa6f91ed201f9d4310e34bc9017c778291076f7bc974ac"
+    },
+    "late": {
+      "native_prompt_measurements": {
+        "cold": {
+          "input_tokens": 12267,
+          "input_sha256": "4e31fb607b92c51dcdd24420c91398a7c78697651ce915d3ea941cfc4d4aea5b",
+          "token_vector_sha256": "f109f61903084441cf5f1469db19f072ba41beab604c246c372e27df604da88b",
+          "host_available_before_child_bytes": 1631776768,
+          "child_peak_working_set_bytes": 127922176,
+          "child_peak_pagefile_usage_bytes": 124407808,
+          "spare_slot_tokens_after_output": 3093,
+          "request_sha256": "639e26add4bd4553c60c721c4cd7e7d5eac72563bd962c3cc391847a18908bec"
+        },
+        "repeat": {
+          "input_tokens": 12267,
+          "input_sha256": "4e31fb607b92c51dcdd24420c91398a7c78697651ce915d3ea941cfc4d4aea5b",
+          "token_vector_sha256": "f109f61903084441cf5f1469db19f072ba41beab604c246c372e27df604da88b",
+          "host_available_before_child_bytes": 1631776768,
+          "child_peak_working_set_bytes": 127922176,
+          "child_peak_pagefile_usage_bytes": 124407808,
+          "spare_slot_tokens_after_output": 3093,
+          "request_sha256": "5f3ec87ad865c6ca98a8bbc5c8de4badfed609301cbafeb9ea4d1765d05992d4"
+        },
+        "middle-edit": {
+          "input_tokens": 12267,
+          "input_sha256": "5ce10fd0ddc72629a1793d98d97445c94c836006e4ff516b68fb3c3a0530661a",
+          "token_vector_sha256": "4fb23235b0e8d74340427aca211af7b78c1452365a2fdf9e49edf9e9888a1942",
+          "host_available_before_child_bytes": 1655193600,
+          "child_peak_working_set_bytes": 128040960,
+          "child_peak_pagefile_usage_bytes": 124473344,
+          "spare_slot_tokens_after_output": 3093,
+          "request_sha256": "8967c0182a52c1004948c1b1061694c4db54f36896e0c1d1c22a08e6ee92021b"
+        },
+        "omitted-history": {
+          "input_tokens": 67,
+          "input_sha256": "cacefb87390ed815f32000b691c1a036ce70e06b8407d402c2649da22a01e99c",
+          "token_vector_sha256": "8f2879fd3d039b32fe281cac6c60d54d0da6af351537f1c43f1f07e821ff3336",
+          "host_available_before_child_bytes": 1648865280,
+          "child_peak_working_set_bytes": 127791104,
+          "child_peak_pagefile_usage_bytes": 124362752,
+          "spare_slot_tokens_after_output": 15293,
+          "request_sha256": "b568001339900d1ba4ff2b98e8da381fd65a242b835142601f16da0826bd1eca"
+        }
+      },
+      "first_changed_token_offset_zero_based": 12043,
+      "fresh_input_at_full_prefix_reuse_lower_bound_tokens": 224,
+      "repeat_edit_common_prefix_fraction": 0.9817396266405805,
+      "exact_prefix_token_vector_sha256": "cd6a24e4746ddf86bc2815bb2e40e4137a55a04a6c74a9f90afe217bfb7f6fc6"
+    }
+  },
+  "late_additional_exact_prefix_over_middle_tokens": 6000,
+  "original_middle_native_cached_tokens_cp0": 0,
+  "advance_to_matched_native_after_current_checkpoint_test": true,
+  "future_native_pass_conditions": {
+    "fixed_sample": "Independent cold, repeat, edited and omitted requests per layout.",
+    "baseline": "Use the unchanged original-middle placement with the winning or measured checkpoint setting.",
+    "required_quality": "Retain all 7 facts, 6 source mappings, changed value, null absent value and exact UNKNOWN on omission.",
+    "minimum_material_edited_prefill_improvement_fraction": 0.2
+  },
+  "limits": "Native token equality bounds positional prefix reuse. Runtime cache restoration, latency, memory allocation and answer quality are unmeasured."
+}

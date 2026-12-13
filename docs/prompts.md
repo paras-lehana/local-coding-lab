@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · calibrate how source order changes cacheable history.**
+Preserved one changing source block and every other source byte, then
+measured three placements with Qwen4's native tokenizer. Checked
+all request, render and token-vector hashes and rejected three malformed
+source inputs. Kept inferred reuse limits separate from future native
+runtime results.
+[Calibrated source-order comparison](../reports/2026-12-13-qwen4-12267-source-order-prefix.md)
+
 **13 December · make original instruction-history measurements filterable.**
 Added one configuration per original archived run and 21 independently
 filterable fields. Kept final grades separate from observed partial

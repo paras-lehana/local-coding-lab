@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · freeze the Qwen4 12K source-position comparison.**
+Seven zero-weight native tokenizer calls verified all 12 matched request
+and render pins. Moving just the regional file from the middle to the
+end added 6,000 matching prefix tokens at the same occupied input.
+The observed child peak was 122.13 MiB. Native generation and the live
+editor result remain queued.
+[Source order and acceptance conditions](../reports/2026-12-13-qwen4-12267-source-order-prefix.md)
+
 **13 December · add 30 original history runs to the canonical matrix.**
 The 21 fields distinguish a received ledger, cached tokens, model
 facts, READY/count accuracy and the actual changed-file read.

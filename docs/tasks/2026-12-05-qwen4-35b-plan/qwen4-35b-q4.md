@@ -1,5 +1,14 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · isolate the effect of moving one changing source.**
+The final file position raised the exact edited-input prefix from
+6,043 to 12,043 tokens within the same 12,267-token prompt. The
+native tokenizer confirmed all three placements and the original
+67-token omission case. Add this independent layout comparison after
+the current checkpoint queue. Score the changed fact and citations
+before selecting any layout for the editor.
+[Exact source-position measurements](../../../reports/2026-12-13-qwen4-12267-source-order-prefix.md)
+
 **13 December · verify six deployments on the original Continue analysis.**
 All six received exact source files. Qwen4 answered all six review items
 and ended normally. The later accepted save still passes its exact

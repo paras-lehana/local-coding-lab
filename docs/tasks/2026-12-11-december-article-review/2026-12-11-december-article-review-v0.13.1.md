@@ -1,5 +1,16 @@
 # December article review and experiment decisions
 
+## 13 December · test source placement after the 12K checkpoint comparison
+
+The latest tokenizer control freezes early, middle and late positions
+for the one changing file, using the original 12,267-token source
+bundle. The late placement has **12,043** candidate prefix tokens
+versus **6,043** in the original placement. Compare middle against
+late after the queued checkpoint arms finish. Require the same 7/7
+facts, 6/6 mappings and exact omission verdict, plus a 20% edited
+prefill improvement before trying this ordering in Continue.
+[Exact inputs and measured token prefixes](../../../reports/2026-12-13-qwen4-12267-source-order-prefix.md)
+
 ## 13 December · seal the original tool-history settings
 
 The [configuration matrix](../../../reports/2026-12-13-experiment-tables-history-wire-v1/index.md) holds the

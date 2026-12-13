@@ -1,5 +1,15 @@
 # RAM, VRAM, quantization and context
 
+**13 December · move a frequently changed source behind stable history.**
+On the exact 12,267-token Qwen4 fixture, the native tokenizer found
+**640**, **6,043** and **12,043** matching tokens when the one edited
+file was at the beginning, middle and end respectively. Every full
+request used the same token count and source bytes. The late layout
+adds 6,000 candidate reuse tokens versus the middle. This is the
+limit from matching tokens. The queued checkpoint run will test
+actual reuse and correct answers.
+[Exact source-order calibration](../reports/2026-12-13-qwen4-12267-source-order-prefix.md)
+
 **13 December · distinguish full history from cached history at 52K.**
 The server saw **51,660** tokens on Qwen3.6 Q4's first 640-record
 follow-up and reused **51,565**. Gemma 4 31B received **9,779** tokens
