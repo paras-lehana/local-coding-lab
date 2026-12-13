@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**14 December · extend the exact saved Continue grade.**
+The matrix has **2,294 sealed attempts across 1,891
+configurations**. Four columns record exact results, value types and
+mutable isolation for the original saved file.
+[Current tables](../reports/2026-12-14-experiment-tables-continue-merge-replay-v1/index.md)
+· [Manifest](../reports/2026-12-14-experiment-tables-continue-merge-replay-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-continue-merge-replay-adoption.json)
+
 **14 December · add carried-state Python inventory checks.**
 The matrix has **2,293 sealed attempts across 1,891
 configurations**. Eight metrics distinguish state carried over

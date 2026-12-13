@@ -1,0 +1,90 @@
+{
+  "scope": "Bounded owned Continue admission window and the first sample of its authorized cache successor.",
+  "editor_disposition": {
+    "editor_owner_pid": 36928,
+    "editor_owner_birth": 1797176748.9358468,
+    "editor_disposition": "capacity-deferred-before-workbench",
+    "editor_result_sha256": "72b332cd511157cc29d26d26b8bafac64aa1fc78a778f93e85b265a4a3f6c184",
+    "editor_predecessor_receipt_sha256": "0bef7c20ec1ffdbdc51b2769c22899cd8d0ef1054a58d1d95cc4616278a8a676",
+    "editor_admission_samples_sha256": "e267a67932697cd5621bd6b305f6bc9f8634e5303dc2765482982f53a4fec6ac"
+  },
+  "editor_window": {
+    "samples": 597,
+    "registered_seconds": 7200,
+    "elapsed_sample_seconds": 7195.244544267654,
+    "available_ram_peak_gib": 4.042041778564453,
+    "available_commit_min_gib": 13.160778045654297,
+    "free_vram_min_mib": 5650.0,
+    "profile_order": [
+      {
+        "working_set_gib": 3.0,
+        "available_ram_gib": 9.0
+      },
+      {
+        "working_set_gib": 2.0,
+        "available_ram_gib": 8.0
+      },
+      {
+        "working_set_gib": 1.25,
+        "available_ram_gib": 7.25
+      },
+      {
+        "working_set_gib": 1.0,
+        "available_ram_gib": 7.0
+      }
+    ],
+    "qualifying_samples": {
+      "9.0": 0,
+      "8.0": 0,
+      "7.25": 0,
+      "7.0": 0
+    },
+    "workbench_created": false,
+    "native_requests": 0
+  },
+  "memory_accounting": {
+    "samples": 6,
+    "raw_sha256": "66819991bbf0a1b8b1a422f1a794dae7cccbbf77b0ac101ced018fd660a1b094",
+    "available_ram_median_gib": 3.15380859375,
+    "standby_median_gib": 3.1143150329589844,
+    "free_and_zero_median_mib": 33.908203125,
+    "sum_waiter_working_sets_max_mib": 148.3359375,
+    "optimistic_available_plus_waiter_sets_max_gib": 3.332355499267578,
+    "idle_model_runners_seen": 0,
+    "processes_stopped_or_trimmed": 0,
+    "reference": "https://learn.microsoft.com/windows/win32/api/psapi/ns-psapi-performance_information"
+  },
+  "cache_successor": {
+    "alive_verified": true,
+    "predecessor_receipt_sha256": "78df1ddb7860914c022ac8a103f6ded01f8f113e57214b8445554da488518e9d",
+    "current_arm": "cp4-spacing1024",
+    "available_ram_load_gib": 10,
+    "sample_count": 2,
+    "sample_prefix_sha256": "0e01bc0626628a3e85e537dec7f3caa65f1e52a966eecb479355532d37ee4a28",
+    "latest_sample": {
+      "time": 1797200451.348518,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 3.7898483276367188,
+      "commit_limit_gib": 93.73804473876953,
+      "commit_available_gib": 14.081466674804688,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 5782.0,
+      "gpu_c": 31.84,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47",
+      "eligible": false
+    },
+    "native_requests_as_of_sample": 0
+  },
+  "later_lfm3_registered_load_gib": 5.25,
+  "editor_quality_result": "unscored",
+  "prior_editor_checklist_evidence": {
+    "evidence_reference": "reports/2026-12-14-compact-q4-output-closeout-and-qwen4-editor-admission.json",
+    "evidence_sha256": "3d84aa8ec0bee61d31bfc7e513d9532c1f1211b3d2cdea8ca9a45709ad7eb284"
+  },
+  "replayed_saved_editor_evidence": {
+    "path": "reports/2026-12-14-archived-large-config-merge.json",
+    "sha256": "b7c2320e57b3055eb2f4798e410569064334261e6cbe22ab81dd2a9a0c0722b9"
+  }
+}

@@ -1,5 +1,12 @@
 # 2 December 2026 expanded model campaign
 
+**14 December · continue after the closed editor window.**
+The matched Qwen4 cache successor verified the closeout and advanced to
+its own admission sampling. Replayed the saved Qwen4 edit and historical
+Python responses on larger config merges during the admission interval.
+[Handoff](../../../reports/2026-12-14-qwen4-editor-window-closed-cache-advanced.json)
+· [Exact replay](../../../reports/2026-12-14-archived-large-config-merge.md)
+
 **14 December ? complete the archived inventory transaction holdout.**
 16 deployments have exact carried-state and reset-state scores.
 Count the test in the behavioral coverage column. Keep three-seed

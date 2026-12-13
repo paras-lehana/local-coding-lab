@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · check larger merges and close the editor admission.**
+The original accepted Continue file passed **6/6** and the
+earlier isolated proposal passed **6/6**. The original
+six-group checks and the unrun live changed-rule read are separate.
+[Archived behavior](../../../reports/2026-12-14-archived-large-config-merge.md)
+· [Editor closeout](../../../reports/2026-12-14-qwen4-editor-window-closed-cache-advanced.json)
+
 **14 December · add the carried-stock inventory check.**
 The original high-effort implementation passed **18/18** stages in each
 mode and left stock unchanged for **8/8** rejected calls in each mode.

@@ -1,5 +1,20 @@
 # Task log — Local Coding Lab
 
+**14 December · verify the editor closeout and advance the cache pair.**
+The exact Continue changed-rule observer ended before opening a workbench.
+In **597** samples it peaked at **4.04 GiB** available, below the **7 GiB**
+minimum. The successor checked the terminal hash and began sampling for
+the **10 GiB** matched cache arm. LFM3 follows the pair.
+The largest combined working set of the four idle lab waiters was
+**148.3 MiB**. The standby pages were already counted as available.
+[Measured handoff](../reports/2026-12-14-qwen4-editor-window-closed-cache-advanced.json)
+
+**14 December · compare larger and successive configuration merges.**
+21 archived responses have six-case replay grades. Qwen4's exact
+saved Continue edit passed **6/6** and its earlier proposal
+passed **6/6**. The same-chat changed-rule read keeps its own
+native evidence requirement. [Exact merge results](../reports/2026-12-14-archived-large-config-merge.md)
+
 **14 December · grade sequential inventory reservations.**
 Replayed 16 exact candidates across eighteen stages in each mode.
 2 passed every check in both modes. All native editor and

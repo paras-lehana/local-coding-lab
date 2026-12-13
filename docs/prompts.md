@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue with no RAM cleanup outside the lab.**
+Verified the terminating editor's exact admission record and the live
+cache successor, then exercised the archived Python implementations on
+larger nested inputs and successive overrides.
+[Admission and available-memory data](../reports/2026-12-14-qwen4-editor-window-closed-cache-advanced.json)
+· [Archive replay](../reports/2026-12-14-archived-large-config-merge.md)
+
 **14 December · verify stock after failed reservations.**
 The campaign's held-out extension checks sixteen exact archived Python
 functions across stateful and independently reset runs. It preserves the
