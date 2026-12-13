@@ -1,0 +1,576 @@
+{
+  "date": "2026-12-13",
+  "fixture": "file-probe-v1",
+  "question_sha256": "43ce006529280db3c2a9950a0db9706d83a30b97c37d08a303d890b59a149084",
+  "sources_json_sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a",
+  "public_source_reports": {
+    "known_path_pair": {
+      "path": "reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json",
+      "sha256": "38da8b2764893e387dd684cb7ee9244e1999c0a26194fd81a0b4302fe0925289"
+    },
+    "qwen9": {
+      "path": "reports/2026-12-03-qwen35-9b-q4-file-probe.json",
+      "sha256": "5cd7f17d6a205f63e93e66326808f3b84cb197689be1a1c8da889da5e4988aa2"
+    },
+    "bolt": {
+      "path": "reports/2026-12-11-bolt-e4b-8k-actual-tools-pair.json",
+      "sha256": "f38c4a1499451a9518ed2396bc752f02c49abe917a93b92c67e290be652bc925"
+    }
+  },
+  "source_route_reviewer_sha256": "a464a400d65c624c9b215c553ec77e54b74a9c59c0ad819047d5ce1fba8f5080",
+  "interpretation_limit": "The all-six timing is an observed response event on a request carrying six exact returns and includes that request's own prefill. Bolt timestamps are reconstructed from request-local wire intervals and exclude between-turn overhead. Profiles and named-path hints differ across models.",
+  "cases": {
+    "qwen4_q4_high_cap512": {
+      "opening_named_path_count": 6,
+      "root_only_ordered_route": false,
+      "original_root_router_policy_order": true,
+      "wall_seconds": 832.016,
+      "turn_timestamp_basis": "workflow elapsed time",
+      "elapsed_less_recorded_wire_end_seconds": -0.0,
+      "first_backend_event_with_all_six_sources_seconds": 444.328,
+      "remaining_workflow_seconds_at_all_six_milestone": 387.688,
+      "first_non_whitespace_visible_text_seconds": 760.359,
+      "first_visible_text_on_terminal_answer_turn_seconds": 760.359,
+      "terminal_visible_final": true,
+      "frozen_fact_score": 9,
+      "frozen_citation_score": 8,
+      "extra_tool_read_requests_after_all_six_arrived": 1,
+      "first_complete_source_request_sha256": "af9861344799a22c9d0f13df97588f4d6048ba5ef017907631e8e281bebbad68",
+      "first_complete_source_request_final_only_counterfactual_sha256": "b555631069e0ccbe6fada3a41bd7f5d015e1d114c1915b4ef4e67a6d927d87ed",
+      "final_only_change": "tool_choice none at the first verified six-source request only",
+      "all_six_counterfactual_has_been_run": false,
+      "turns": [
+        {
+          "turn_index": 0,
+          "exact_sources_in_request": 0,
+          "first_backend_event_seconds": 130.906,
+          "last_recorded_event_seconds": 153.531,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 130823.552,
+            "decode": 22628.903
+          }
+        },
+        {
+          "turn_index": 1,
+          "exact_sources_in_request": 1,
+          "first_backend_event_seconds": 207.328,
+          "last_recorded_event_seconds": 250.875,
+          "finish": "tool_calls",
+          "tool_calls": 2,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 53682.274,
+            "decode": 43544.17
+          }
+        },
+        {
+          "turn_index": 2,
+          "exact_sources_in_request": 3,
+          "first_backend_event_seconds": 310.938,
+          "last_recorded_event_seconds": 357.563,
+          "finish": "tool_calls",
+          "tool_calls": 3,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 59938.877,
+            "decode": 46616.375
+          }
+        },
+        {
+          "turn_index": 3,
+          "exact_sources_in_request": 6,
+          "first_backend_event_seconds": 444.328,
+          "last_recorded_event_seconds": 586.844,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 86624.871,
+            "decode": 142521.251
+          }
+        },
+        {
+          "turn_index": 4,
+          "exact_sources_in_request": 6,
+          "first_backend_event_seconds": 611.969,
+          "last_recorded_event_seconds": 832.016,
+          "finish": "stop",
+          "tool_calls": 0,
+          "displayed_content_seen": true,
+          "native_timings_ms": {
+            "prompt": 24957.489,
+            "decode": 220040.411
+          }
+        }
+      ]
+    },
+    "bonsai_2_5_ptq1": {
+      "opening_named_path_count": 6,
+      "root_only_ordered_route": false,
+      "original_root_router_policy_order": false,
+      "wall_seconds": 765.468,
+      "turn_timestamp_basis": "workflow elapsed time",
+      "elapsed_less_recorded_wire_end_seconds": -0.0,
+      "first_backend_event_with_all_six_sources_seconds": 152.89,
+      "remaining_workflow_seconds_at_all_six_milestone": 612.578,
+      "first_non_whitespace_visible_text_seconds": 566.297,
+      "first_visible_text_on_terminal_answer_turn_seconds": 566.297,
+      "terminal_visible_final": true,
+      "frozen_fact_score": 8,
+      "frozen_citation_score": 7,
+      "extra_tool_read_requests_after_all_six_arrived": 1,
+      "first_complete_source_request_sha256": "ccafe52fd8b583cae4c6f4202d6c11625a6262002522b66b60f46e9f8218cdb7",
+      "first_complete_source_request_final_only_counterfactual_sha256": "9a112dd104b8b4eb88658b5cf01d00bde3fcbecb759df73f4976e5c633186885",
+      "final_only_change": "tool_choice none at the first verified six-source request only",
+      "all_six_counterfactual_has_been_run": false,
+      "turns": [
+        {
+          "turn_index": 0,
+          "exact_sources_in_request": 0,
+          "first_backend_event_seconds": 33.031,
+          "last_recorded_event_seconds": 115.906,
+          "finish": "tool_calls",
+          "tool_calls": 6,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 32987.824,
+            "decode": 82859.962
+          }
+        },
+        {
+          "turn_index": 1,
+          "exact_sources_in_request": 6,
+          "first_backend_event_seconds": 152.89,
+          "last_recorded_event_seconds": 346.047,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 36910.678,
+            "decode": 193149.208
+          }
+        },
+        {
+          "turn_index": 2,
+          "exact_sources_in_request": 6,
+          "first_backend_event_seconds": 359.718,
+          "last_recorded_event_seconds": 765.468,
+          "finish": "stop",
+          "tool_calls": 0,
+          "displayed_content_seen": true,
+          "native_timings_ms": {
+            "prompt": 13595.098,
+            "decode": 405753.84
+          }
+        }
+      ]
+    },
+    "qwen3_5_9b_q4_off": {
+      "opening_named_path_count": 6,
+      "root_only_ordered_route": false,
+      "original_root_router_policy_order": true,
+      "wall_seconds": 346.11,
+      "turn_timestamp_basis": "workflow elapsed time",
+      "elapsed_less_recorded_wire_end_seconds": 0.016,
+      "first_backend_event_with_all_six_sources_seconds": 121.797,
+      "remaining_workflow_seconds_at_all_six_milestone": 224.313,
+      "first_non_whitespace_visible_text_seconds": 140.063,
+      "first_visible_text_on_terminal_answer_turn_seconds": 270.563,
+      "terminal_visible_final": true,
+      "frozen_fact_score": 9,
+      "frozen_citation_score": 7,
+      "extra_tool_read_requests_after_all_six_arrived": 2,
+      "first_complete_source_request_sha256": "b8475880ff4387bcd7a1aa97002ea0d4b974240067a7c27e2fe116d15b88b5f4",
+      "first_complete_source_request_final_only_counterfactual_sha256": "bfcdc4f7296ff30d1d1db27016ebc121067a3df5760758cad41dd92ef3aaca60",
+      "final_only_change": "tool_choice none at the first verified six-source request only",
+      "all_six_counterfactual_has_been_run": false,
+      "turns": [
+        {
+          "turn_index": 0,
+          "exact_sources_in_request": 0,
+          "first_backend_event_seconds": 23.625,
+          "last_recorded_event_seconds": 31.594,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 23558.765,
+            "decode": 7961.942
+          }
+        },
+        {
+          "turn_index": 1,
+          "exact_sources_in_request": 1,
+          "first_backend_event_seconds": 39.704,
+          "last_recorded_event_seconds": 48.766,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 8055.256,
+            "decode": 9068.78
+          }
+        },
+        {
+          "turn_index": 2,
+          "exact_sources_in_request": 2,
+          "first_backend_event_seconds": 54.86,
+          "last_recorded_event_seconds": 64.094,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 6034.095,
+            "decode": 9242.977
+          }
+        },
+        {
+          "turn_index": 3,
+          "exact_sources_in_request": 3,
+          "first_backend_event_seconds": 70.391,
+          "last_recorded_event_seconds": 80.235,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 6215.56,
+            "decode": 9854.82
+          }
+        },
+        {
+          "turn_index": 4,
+          "exact_sources_in_request": 4,
+          "first_backend_event_seconds": 86.454,
+          "last_recorded_event_seconds": 95.25,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 6152.578,
+            "decode": 8797.859
+          }
+        },
+        {
+          "turn_index": 5,
+          "exact_sources_in_request": 5,
+          "first_backend_event_seconds": 101.469,
+          "last_recorded_event_seconds": 111.829,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 6171.049,
+            "decode": 10347.793
+          }
+        },
+        {
+          "turn_index": 6,
+          "exact_sources_in_request": 6,
+          "first_backend_event_seconds": 121.797,
+          "last_recorded_event_seconds": 131.172,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 9913.953,
+            "decode": 9373.091
+          }
+        },
+        {
+          "turn_index": 7,
+          "exact_sources_in_request": 6,
+          "first_backend_event_seconds": 140.063,
+          "last_recorded_event_seconds": 264.016,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": true,
+          "native_timings_ms": {
+            "prompt": 8839.921,
+            "decode": 123952.353
+          }
+        },
+        {
+          "turn_index": 8,
+          "exact_sources_in_request": 6,
+          "first_backend_event_seconds": 270.563,
+          "last_recorded_event_seconds": 346.094,
+          "finish": "stop",
+          "tool_calls": 0,
+          "displayed_content_seen": true,
+          "native_timings_ms": {
+            "prompt": 6440.154,
+            "decode": 75536.139
+          }
+        }
+      ]
+    },
+    "bolt_e4b_q4_off": {
+      "opening_named_path_count": 1,
+      "root_only_ordered_route": true,
+      "original_root_router_policy_order": true,
+      "wall_seconds": 98.656,
+      "turn_timestamp_basis": "sum of request-local wire intervals",
+      "elapsed_less_recorded_wire_end_seconds": 0.783,
+      "first_backend_event_with_all_six_sources_seconds": 50.045,
+      "remaining_workflow_seconds_at_all_six_milestone": 48.611,
+      "first_non_whitespace_visible_text_seconds": 50.045,
+      "first_visible_text_on_terminal_answer_turn_seconds": 50.045,
+      "terminal_visible_final": true,
+      "frozen_fact_score": 7,
+      "frozen_citation_score": 6,
+      "extra_tool_read_requests_after_all_six_arrived": 0,
+      "first_complete_source_request_sha256": "8e8eb46a79fea89d5459fd45282b1d75633cceff77a9b2fc486803a5216dfca1",
+      "first_complete_source_request_final_only_counterfactual_sha256": "5b453e28189c74524b74529a8fca31cde8014efe444190497b844091c9d34972",
+      "final_only_change": "tool_choice none at the first verified six-source request only",
+      "all_six_counterfactual_has_been_run": false,
+      "turns": [
+        {
+          "turn_index": 0,
+          "exact_sources_in_request": 0,
+          "first_backend_event_seconds": 9.047,
+          "last_recorded_event_seconds": 11.766,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 8996.484,
+            "decode": 2717.567
+          }
+        },
+        {
+          "turn_index": 1,
+          "exact_sources_in_request": 1,
+          "first_backend_event_seconds": 15.828,
+          "last_recorded_event_seconds": 19.625,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 4006.028,
+            "decode": 3805.164
+          }
+        },
+        {
+          "turn_index": 2,
+          "exact_sources_in_request": 2,
+          "first_backend_event_seconds": 22.265,
+          "last_recorded_event_seconds": 26.109,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 2599.523,
+            "decode": 3838.787
+          }
+        },
+        {
+          "turn_index": 3,
+          "exact_sources_in_request": 3,
+          "first_backend_event_seconds": 29.171,
+          "last_recorded_event_seconds": 32.562,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 2976.175,
+            "decode": 3397.856
+          }
+        },
+        {
+          "turn_index": 4,
+          "exact_sources_in_request": 4,
+          "first_backend_event_seconds": 35.593,
+          "last_recorded_event_seconds": 38.952,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 2962.473,
+            "decode": 3361.13
+          }
+        },
+        {
+          "turn_index": 5,
+          "exact_sources_in_request": 5,
+          "first_backend_event_seconds": 41.874,
+          "last_recorded_event_seconds": 45.655,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 2860.196,
+            "decode": 3784.075
+          }
+        },
+        {
+          "turn_index": 6,
+          "exact_sources_in_request": 6,
+          "first_backend_event_seconds": 50.045,
+          "last_recorded_event_seconds": 97.873,
+          "finish": "stop",
+          "tool_calls": 0,
+          "displayed_content_seen": true,
+          "native_timings_ms": {
+            "prompt": 4323.438,
+            "decode": 47836.766
+          }
+        }
+      ]
+    },
+    "bolt_e4b_q4_on": {
+      "opening_named_path_count": 1,
+      "root_only_ordered_route": true,
+      "original_root_router_policy_order": true,
+      "wall_seconds": 308.453,
+      "turn_timestamp_basis": "sum of request-local wire intervals",
+      "elapsed_less_recorded_wire_end_seconds": 0.688,
+      "first_backend_event_with_all_six_sources_seconds": 138.953,
+      "remaining_workflow_seconds_at_all_six_milestone": 169.5,
+      "first_non_whitespace_visible_text_seconds": null,
+      "first_visible_text_on_terminal_answer_turn_seconds": null,
+      "terminal_visible_final": false,
+      "frozen_fact_score": null,
+      "frozen_citation_score": null,
+      "extra_tool_read_requests_after_all_six_arrived": 0,
+      "first_complete_source_request_sha256": "98d1468219a19e9a8913f3c896be9735bc6ebcf26214d33b828496be1e99cd5d",
+      "first_complete_source_request_final_only_counterfactual_sha256": "b2bc4117f3d379dea22ba39bcf0c081aae7469f3ac70ad8b2cfc83b726afc598",
+      "final_only_change": "tool_choice none at the first verified six-source request only",
+      "all_six_counterfactual_has_been_run": false,
+      "turns": [
+        {
+          "turn_index": 0,
+          "exact_sources_in_request": 0,
+          "first_backend_event_seconds": 8.422,
+          "last_recorded_event_seconds": 66.641,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 8379.475,
+            "decode": 58225.336
+          }
+        },
+        {
+          "turn_index": 1,
+          "exact_sources_in_request": 1,
+          "first_backend_event_seconds": 71.422,
+          "last_recorded_event_seconds": 85.344,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 4727.416,
+            "decode": 13921.003
+          }
+        },
+        {
+          "turn_index": 2,
+          "exact_sources_in_request": 2,
+          "first_backend_event_seconds": 88.484,
+          "last_recorded_event_seconds": 95.125,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 3089.354,
+            "decode": 6646.46
+          }
+        },
+        {
+          "turn_index": 3,
+          "exact_sources_in_request": 3,
+          "first_backend_event_seconds": 98.828,
+          "last_recorded_event_seconds": 115.14,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 3668.428,
+            "decode": 16306.308
+          }
+        },
+        {
+          "turn_index": 4,
+          "exact_sources_in_request": 4,
+          "first_backend_event_seconds": 118.421,
+          "last_recorded_event_seconds": 123.906,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 3217.989,
+            "decode": 5491.09
+          }
+        },
+        {
+          "turn_index": 5,
+          "exact_sources_in_request": 5,
+          "first_backend_event_seconds": 127.515,
+          "last_recorded_event_seconds": 134.109,
+          "finish": "tool_calls",
+          "tool_calls": 1,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 3562.221,
+            "decode": 6583.052
+          }
+        },
+        {
+          "turn_index": 6,
+          "exact_sources_in_request": 6,
+          "first_backend_event_seconds": 138.953,
+          "last_recorded_event_seconds": 307.765,
+          "finish": "length",
+          "tool_calls": 0,
+          "displayed_content_seen": false,
+          "native_timings_ms": {
+            "prompt": 4785.785,
+            "decode": 168820.782
+          }
+        }
+      ]
+    }
+  },
+  "offline_final_only_copies": 5,
+  "new_model_requests": 0,
+  "new_scores": 0,
+  "decision_rule_for_next_native_pair": "Start with the first request that carried six verified source returns. Hold source bodies, history, seed, reasoning and answer limits fixed. Compare the original automatic tool choice with tool_choice none. Score original visible format, exact facts, citations, and whether any tools or tool-like text appears. A faster response earns a practical win only when it retains the existing frozen grade and the correct current-source citation.",
+  "current_model_locations_by_resolved_drive": {
+    "qwen4_q4_high_cap512": {
+      "resolved_drives": [
+        "E:"
+      ],
+      "file_count": 3,
+      "logical_bytes": 32897838496
+    },
+    "bonsai_2_5_ptq1": {
+      "resolved_drives": [
+        "E:"
+      ],
+      "file_count": 1,
+      "logical_bytes": 5993834848
+    },
+    "qwen3_5_9b_q4_off": {
+      "resolved_drives": [
+        "C:"
+      ],
+      "file_count": 1,
+      "logical_bytes": 5680522464
+    },
+    "bolt_e4b_q4_off": {
+      "resolved_drives": [
+        "E:"
+      ],
+      "file_count": 1,
+      "logical_bytes": 6180446624
+    }
+  },
+  "qwen9_restore_receipt": {
+    "path": "reports/2026-12-07-qwen35-9b-q4-duplicate-retirement.json",
+    "sha256": "55b52d871eef7a886a197ca900374d819b5ff02846b2980c2c7d48c227bc18c9",
+    "note": "The visible E path resolves to the retained C staging file. Its byte count matched the receipt at this check. Reverify its full digest and restore it physically to E before this native replay."
+  }
+}

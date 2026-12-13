@@ -23,6 +23,29 @@ reports**. **Zero expanded checklists are complete.**
 | Screenshot-to-JSON | **Qwen4-35B-A3B Q4_K_M** returned raw JSON with **12/12** fields and the hidden commit null. **Gemma 3 12B QAT** decoded the exact same PNG and got **10/12** expected fields inside its original fence, with two extra rows. [Matched image and omission records](../../../reports/2026-12-13-archived-native-screenshot-delivery.json) | Both omission responses failed exact JSON. The runtimes used different placements, so total elapsed times are deployment observations. |
 | Small footprint and quick controls | **Bonsai 2.5 PTQ1_0** scored **8/9 facts, 7/8 citations** and, separately, **34/34** frozen TTL/LRU checks. **LFM3-1.7B Q4** returned exact warm READY in **0.406 s** in its short qualification. [Bonsai](../2026-12-05-qwen4-35b-plan/bonsai-2.5.md) · [LFM3](../../../reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json) | Bonsai accepted NaN in an extra check and altered a Devanagari literal. LFM3's file-workflow finals remain weaker than its greetings. |
 
+### Time spent before and after the sources arrived
+
+| Archived profile | Named paths in the opening | First backend event with all six sources | First visible text in the final turn | Whole workflow | Further read calls after all six |
+|---|---:|---:|---:|---:|---:|
+| Qwen4 Q4 high cap 512 | 6 | 444.33 s | 760.36 s | 832.02 s | 1 |
+| Bonsai 2.5 PTQ1_0 | 6 | 152.89 s | 566.30 s | 765.47 s | 1 |
+| Qwen3.5-9B Q4 off | 6 | 121.80 s | 270.56 s | 346.11 s | 2 |
+| Bolt E4B Q4 off | 1 | ~50.05 s | ~50.05 s | 98.66 s | 0 |
+| Bolt E4B Q4 on | 1 | ~138.95 s | No terminal answer | 308.45 s to cap | 0 |
+
+The source milestone includes the prefill of the first request with all six
+verified returns. Bolt's milestones sum request-local wire times and omit
+under one second of between-turn overhead in each archived run. Both Bolt
+modes followed the linked route from the root. The faster mode passed 7/9
+facts and 6/8 citations. The other three openings listed every permitted
+path. Qwen3.5-9B's earlier visible text at 140.06 s preceded a tool call.
+Compare the first fully grounded request with tool choice automatic and
+disabled at identical budgets. The five offline copies await admission.
+Qwen4, Bonsai and Bolt have their model weights on E:. The Qwen3.5-9B
+link resolves to the older C staging copy. Reverify it and restore the
+model physically to E: before its native replay.
+[Exact source delivery and phase timings](../../../reports/2026-12-13-six-file-answer-timeline-and-final-only-controls.json)
+
 ### Current publisher revisions and next admitted runs
 
 Checked all eleven articles against the saved results again. At **07:44 IST**

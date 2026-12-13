@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · split six-file latency into retrieval and final answer.**
+Replayed five archived wire traces and checked which request first carried
+all six exact files. Qwen4 and Bonsai reread a file after that point. Qwen3.5
+9B requested two more reads. Both Bolt modes discovered the files from
+AGENTS.md alone. Thinking off finished in **98.66 s** with **7/9 facts**.
+Thinking on reached the cap with no visible final. Prepared five exact
+final-only request variants. No inference or grade changed.
+[Phase timings, scope differences and request pins](../reports/2026-12-13-six-file-answer-timeline-and-final-only-controls.json)
+
 **13 December · stage all three Qwen4 recurrence adapters.**
 NTFS compression recovered about **123.6 MiB** across six inactive
 Tandem and Dhir link libraries. Their file identities and SHA-256 hashes

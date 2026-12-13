@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · measure where grounded answers spend their time.**
+Checked exact source returns and visibility in five archived runs. Prepared
+one controlled tool-choice change at the first fully grounded request for
+each original profile.
+[Exact trace and replay evidence](../reports/2026-12-13-six-file-answer-timeline-and-final-only-controls.json)
+
 **13 December · prepare the official and depth-only recurrence comparisons.**
 Recovered disk space from inactive build intermediates with reversible
 compression. Staged both T2 configurations and verified them against their

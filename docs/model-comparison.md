@@ -1,5 +1,14 @@
 # Current model comparison
 
+**13 December · compare the time to actually see a grounded file answer.**
+On the known-path opening, capped Qwen4 began its final at **760.36 s** and
+kept **9/9 facts and 8/8 citations**. Qwen3.5-9B first emitted text at
+**140.06 s** on a turn that still requested a tool. Its terminal answer
+began at **270.56 s** and scored **9/9 and 7/8**. Bolt E4B thinking off
+discovered all six paths from AGENTS.md and finished in **98.66 s** with
+**7/9 and 6/8**. The deployments and path hints differ.
+[Timelines and matched-request controls](../reports/2026-12-13-six-file-answer-timeline-and-final-only-controls.json)
+
 **13 December · separate worker-pool delivery from promise settlement.**
 Eight archived requests contain the exact same user prompt. Original Flint
 passed the historical **11/11** isolated checks. Qwen4 CPU with bounded
