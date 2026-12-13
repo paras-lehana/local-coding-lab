@@ -1,0 +1,182 @@
+{
+  "captured_at": "2026-12-13T20:04:17+05:30",
+  "scope": "Reconstruct two archived silent JavaScript worker-pool grades and test the frozen evaluator on authored controls.",
+  "archived_comparison_sha256": "9b60ba4069db14b241e2849d796bd462b3005f3f504103483b89263ee06a4c66",
+  "original_evaluator_sha256": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+  "frozen_user_prompt_sha256": "7e0aadc19796b6a37f431f6d88d5137b78de7ec5393716d97f24a36bbbf7fa8c",
+  "qwen3_1p7b_thinking_off": {
+    "publication_sha256": "75066df82c200a88eaadc14dcac27bb8efcc2dc8f6b48021d7872ee3787b8ad8",
+    "request_sha256": "c86121dc9b87db75ce7d57d96ba6123c21a84ab078394932d1bf4c0f5f85fbf9",
+    "response_sha256": "557ffb16b5ce32138d4ff9bd95666d63683aa0235db4073521b63ce814821e9d",
+    "stream_sha256": "6eec2f1556b091abbaa35db553dfeacd680f7ee27a6276fa8ab9207a1fba8f7e",
+    "archived_isolation_outcome_sha256": "fdefbe269860f7417b5c4005016d22c3b5200a8e91b26942db6b743cfe7cbe5f",
+    "candidate_source_sha256": "e1c5b7bca3439dfd5095c986115a38d089a4845bc1fa1f4969e77ebb553428e9",
+    "native_stop_receipt_sha256": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+    "exact_jsonl_stream_reconstruction": true,
+    "fenced_original": true,
+    "syntax_check_exit_code": 0,
+    "original_isolated_exit_code": 0,
+    "original_isolated_stdout_bytes": 861,
+    "original_isolated_stderr_bytes": 0,
+    "original_behavior_grade": {
+      "passed": 4,
+      "total": 11
+    }
+  },
+  "qwen3_1p7b_cap512": {
+    "publication_sha256": "085ba56e56093f3e02a2e8a7671fc7c98a6276134bd43d5329c1e882abeecb7e",
+    "request_sha256": "4d5f193b482ff2ed46a3a9315342fac0d52553add447387be16c598d3d36ae6b",
+    "response_sha256": "65341b5d2dc53eee6b196c334e050e3abba2c70b8515add681b550d7712237d2",
+    "stream_sha256": "a9cbbd5d4683540a7442c197ca87ffa2574b0c8141af76e8f9dade88c2879f10",
+    "archived_isolation_outcome_sha256": "0f1446d593124ae534d03dc3d2a2d450a01b0cbcc2bf9a344f1f61e3e160bcda",
+    "candidate_source_sha256": "c59aa100460493917f47e26c44630b76f48a1c2a67b7e47e6bddb8be16ea006c",
+    "native_stop_receipt_sha256": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+    "exact_jsonl_stream_reconstruction": true,
+    "fenced_original": true,
+    "syntax_check_exit_code": 0,
+    "original_isolated_exit_code": 0,
+    "original_isolated_stdout_bytes": 0,
+    "original_isolated_stderr_bytes": 0,
+    "original_behavior_grade": null,
+    "source_anchors": {
+      "outer_promise_constructor": [
+        52
+      ],
+      "empty_resolution": [
+        54
+      ],
+      "dispatch_not_linked_to_outer_settlement": [
+        58
+      ],
+      "worker_count_increases": [
+        25,
+        43
+      ],
+      "appends_by_completion": [
+        13
+      ]
+    },
+    "source_observations": [
+      "The only resolve call returns the empty result. There is no reject call that settles the outer promise.",
+      "A nonempty success has no path to settle the returned promise, even if every scheduled callback fulfills.",
+      "The work count increases without a decrement and can stop processing after starting limit items total.",
+      "Results are pushed as each callback completes instead of being assigned by input index."
+    ]
+  },
+  "qwen35_9b_q4": {
+    "publication_sha256": "9da10912ec08dd40faabe48ba8b68651dbbbe18fcceb5f95d2475fd9337d6f03",
+    "request_sha256": "224e1c43e79f8a9d7e9b28caa84e26b9f7a5205ceb9e1c7ddbc38402945c2ba3",
+    "response_sha256": "b2d0caa452a063bf60b33090868106b317c25ac0403523213b9cba87e9b76d18",
+    "stream_sha256": "0bb7468619a81de252a09412616b696f9bb66ea9697415c665b8608c2ecbe31c",
+    "archived_isolation_outcome_sha256": "0f1446d593124ae534d03dc3d2a2d450a01b0cbcc2bf9a344f1f61e3e160bcda",
+    "candidate_source_sha256": "0fb0c2e158ecfae372d0ab2a1778e35973e4c6ae0e9fed0df9fe1de1a4f9731d",
+    "native_stop_receipt_sha256": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+    "exact_jsonl_stream_reconstruction": true,
+    "fenced_original": false,
+    "syntax_check_exit_code": 0,
+    "original_isolated_exit_code": 0,
+    "original_isolated_stdout_bytes": 0,
+    "original_isolated_stderr_bytes": 0,
+    "original_behavior_grade": null,
+    "source_anchors": {
+      "then_called_directly_on_callback_result": [
+        23
+      ],
+      "completion_callback": [
+        24
+      ],
+      "promise_instance_reject_attempt": [
+        31
+      ],
+      "outer_finish_check": [
+        46
+      ],
+      "finish_called_for_empty_only": [
+        53
+      ],
+      "second_pending_race_arm": [
+        56
+      ]
+    },
+    "source_observations": [
+      "Successful callbacks refill the queue but never invoke the outer finish check, which is called only during an empty input.",
+      "The other race arm never settles. A nonempty successful async input can finish all work without delivering a result.",
+      "A synchronous callback value is used directly with .then. The rejection path calls .reject on ordinary promises."
+    ]
+  },
+  "qwen3_1p7b_off_vs_cap_changed_serialized_fields": [
+    "model",
+    "reasoning_budget_tokens"
+  ],
+  "authored_controls": {
+    "windows_node_version": "v24.14.0",
+    "results": {
+      "authored-completing": {
+        "authored_input_sha256": "ec80804ba2288db46d6916bf0026f11a7b020503fbdf9622d50a7b58b6cce3fd",
+        "exit_code": 0,
+        "stdout_bytes": 523,
+        "stderr_bytes": 0,
+        "grader_verdict": {
+          "passed": 11,
+          "total": 11,
+          "checks": [
+            {
+              "label": "empty",
+              "passed": true
+            },
+            {
+              "label": "invalid 0",
+              "passed": true
+            },
+            {
+              "label": "invalid -1",
+              "passed": true
+            },
+            {
+              "label": "invalid 1.5",
+              "passed": true
+            },
+            {
+              "label": "invalid NaN",
+              "passed": true
+            },
+            {
+              "label": "invalid Infinity",
+              "passed": true
+            },
+            {
+              "label": "order and bounded parallelism",
+              "passed": true
+            },
+            {
+              "label": "synchronous results",
+              "passed": true
+            },
+            {
+              "label": "sync throw preserved",
+              "passed": true
+            },
+            {
+              "label": "no task starts after observed failure",
+              "passed": true
+            },
+            {
+              "label": "no unhandled rejections",
+              "passed": true
+            }
+          ]
+        }
+      },
+      "authored-pending": {
+        "authored_input_sha256": "5d081b151f539b5163db4a903a491beb5511bc24c102076baa7f8d7fba56a783",
+        "exit_code": 0,
+        "stdout_bytes": 0,
+        "stderr_bytes": 0,
+        "grader_verdict": null
+      }
+    }
+  },
+  "candidate_source_runtime_execution_count": 0,
+  "new_native_requests": 0,
+  "decision": "Keep missing historical check verdicts unset. The archived sources are eligible for a separately bounded, isolated settlement diagnostic."
+}

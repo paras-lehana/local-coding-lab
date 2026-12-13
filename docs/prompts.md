@@ -1,5 +1,14 @@
 # Prompt log — Local Coding Lab
 
+**13 December · advance coding evaluation while the LFM3 RAM gate polls.**
+Verified two completed archived worker-pool replies and traced how each
+can leave a successful caller waiting. The original sandbox returned
+zero with empty output for both. The frozen evaluator reproduced that
+outcome on an authored control and produced a full verdict when the
+authored implementation completed. Preserved both historical verdicts
+as unset and prepared the byte-pinned diagnostic inputs.
+[Exact evidence](../reports/2026-12-13-worker-pool-silent-exit-source-review.json)
+
 **13 December · continue the bench queue through both compact Qwen gaps.**
 Rebound the two pending output-cap replays behind LFM3 and the 36-case
 context comparison. Tested their dependency decisions and exercised all

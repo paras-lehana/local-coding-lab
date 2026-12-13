@@ -29,6 +29,16 @@ case. That diagnostic found two settlement timeouts and additional worker
 starts after failure. Neither diagnostic changes the original frozen grade.
 [Qwen4 isolation evidence](2026-12-10-three-model-isolated-coding-grades.json) · [Gemma timeout diagnostic](2026-12-07-gemma3-4b-qat-js-pool-liveness.json)
 
+**13 December follow-up.** Qwen3 1.7B Q6 with a 512-token reasoning
+ceiling resolves its returned promise only for empty input. Qwen3.5 9B
+Q4 runs a completion check only during empty-input setup. On a valid
+nonempty asynchronous input both can leave the caller waiting after
+the callbacks finish. The exact sources pass syntax checking. A trusted
+pending-promise control reproduced the frozen evaluator's silent exit.
+The original behavior verdicts remain unset. Both sources are pinned for
+the separate settlement diagnostic, together with the authored control.
+[Verified source lines, archived outcomes and authored controls](2026-12-13-worker-pool-silent-exit-source-review.json)
+
 For asynchronous JavaScript, keep the ordered-success, synchronous-success,
 and stop-after-failure checks visible independently. A high aggregate
 can conceal an unresolved promise in the normal success path.

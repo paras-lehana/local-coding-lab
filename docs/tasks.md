@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · review two JavaScript grades that returned no output.**
+Reconstructed the original Qwen3 1.7B Q6 capped reply and Qwen3.5 9B Q4
+reply from their native streams. Both passed syntax checking and lack a
+path to resolve valid nonempty asynchronous work. An authored pending
+promise reproduced the original zero exit and empty output. The authored
+completing control passed all **11** frozen checks. Prepared both exact
+sources and a control for a separate isolated settlement diagnostic.
+[Source anchors and evaluator controls](../reports/2026-12-13-worker-pool-silent-exit-source-review.json)
+
 **13 December · restore both Qwen coding replays to the serial queue.**
 The retry watches the active LFM3 and occupied-context processes. Both
 4,096-token requests and their native launch profile match the deferred
