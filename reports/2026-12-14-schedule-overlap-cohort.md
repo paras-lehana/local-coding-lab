@@ -1,5 +1,9 @@
 # Weighted-scheduling overlap across the archived cohort
 
+**Later recovery.** Both single-case replays have their own results.
+The table below preserves the original combined-guest dispositions.
+[Recovery evidence and final case verdicts](2026-12-14-schedule-overlap-single-case-recovery.md)
+
 The first replay found two complete passes on the five new cases.
 This extension isolated **11 more original
 replies** from the 16-deployment frozen archive. No additional reply passed all five cases.

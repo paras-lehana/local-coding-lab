@@ -1,5 +1,11 @@
 # Evidence records for every model
 
+**14 December · pin both scheduling recoveries.**
+Phi-4-mini and Qwen3.5 2B now point to their exact isolated replies
+and observed cases. The wider common coding and expanded checklist
+requirements remain open for both.
+[Checklist evidence](../reports/2026-12-14-overlap-recovery-checklist-evidence.json)
+
 **14 December · verify actual file-workflow evidence.**
 Reconciled 14 file-grounding checklists. Historical root-only discovery
 and current six-file grades retain their own fixtures. Dory now cites

@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · finish two previously fuel-aborted scheduling replies.**
+Retained the three existing clean case receipts and executed the seven
+remaining cases in fresh WASI guests. All 17 archived schedulers now
+have supplemental verdicts.
+[Complete recovery](../reports/2026-12-14-schedule-overlap-single-case-recovery.md)
+
 **14 December · recover exact root-discovery evidence.**
 Reconstructed initial path disclosure, 28 complete active-file routes
 and 29 captured runtime refreshes. Updated 14 actual-file checklist

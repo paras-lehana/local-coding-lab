@@ -1,5 +1,10 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue both outstanding scheduling replies.**
+A qualifying RAM window completed the last seven exact cases. Linked
+the two recovered profiles and preserved their older fuel exits.
+[Single-case recovery](../reports/2026-12-14-schedule-overlap-single-case-recovery.md)
+
 **14 December · continue the actual-file checklist under memory pressure.**
 Replayed the archived request and SSE receipts for source discovery,
 updated 14 model checklists, and kept the separate native editor,

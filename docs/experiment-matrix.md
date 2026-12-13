@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**14 December · close the archived scheduling supplement.**
+Two recovered replies add independently observed numbers to the original
+configurations. The table has **2,126 sealed attempts and 1,891
+configurations**, preserving all 2,124 earlier seals.
+[Current tables](../reports/2026-12-14-experiment-tables-schedule-recovery-v1/index.md)
+· [Page manifest](../reports/2026-12-14-experiment-tables-schedule-recovery-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-schedule-overlap-recovery-matrix-adoption.json)
+
 **14 December · audit root-only source delivery.**
 The 30 archived opening requests and tool traces now have a separate
 source-discovery comparison. The existing fact counts and attempt

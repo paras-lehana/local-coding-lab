@@ -1,0 +1,341 @@
+{
+  "scope": "Two unchanged archived scheduling replies, with one fresh WASI guest per fixture case",
+  "earlier_combined_cohort_sha256": "ac1e91a064f61f841bea028bf5c3385092c2dcaa4cae76b4bc3e2d1935a5ae0d",
+  "prior_partial_single_case_scope_sha256": "62dee4e5ed804cc8625eb75d485db220f03d8ee426081a76e100f5b971438698",
+  "initial_no_launch_window_sha256": "88141d8f04fc1f7896b9e30f8e135533095ebacccfbefcca3b807479ae288add",
+  "complete_single_case_result_sha256": "ed1bd1f16eb19fda2b8e1d7faa12ebe1cbd3248e297bd823fc05a7aeddccdc95",
+  "control_receipts": [
+    {
+      "label": "binary",
+      "disposition": "completed",
+      "receipt": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 4.047,
+        "peak_sampled_working_set_bytes": 325017600,
+        "available_ram_before_bytes": 3936579584,
+        "available_ram_minimum_bytes": 3701141504,
+        "stdin_sha256": "cbb9362111a33b2e030a5fddd32807f3ca5fd98ada5e0356df37d7daaeb46ec9",
+        "stdout_sha256": "45c6fd2a6d28d64320675bb5818d329995899b54136fdd5a75f0bec578c60190",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "label": "quadratic",
+      "disposition": "completed",
+      "receipt": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.437,
+        "peak_sampled_working_set_bytes": 309956608,
+        "available_ram_before_bytes": 3937275904,
+        "available_ram_minimum_bytes": 3717341184,
+        "stdin_sha256": "fcfeec3748fa709a6a2b7f28302082ea33773514ee5c139dff5537d7dd04774c",
+        "stdout_sha256": "3af12a5f797d8675e277d3ca95b5ff48b84b3d70856a04bbbafa9ae28ec30d25",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "completed_arms": 2,
+  "results": {
+    "Phi-4-mini Q6 CPU": {
+      "native_request_sha256": "92dc43ecf1462bb44cac03a705278341f25a088e2615736d10dcb4964b726515",
+      "native_reply_sha256": "e049d7d638a32666e81303aba7d03f90fbce6b22638bd5701c00a1d264c76bf5",
+      "prior_report": "reports/2026-12-04-phi4-mini-instruct-q6-remaining-nine-coding.json",
+      "prior_report_sha256": "f1336459f15533e195217f138334626924cd7f1c7112091ab9b7bd1e80aaf457",
+      "selected_source_sha256": "7d9e980a0ca268fa613e73080827a3cedc30dcaa999beabf2943a017fb6e125e",
+      "checks_passed": 12,
+      "checks_total": 61,
+      "unfenced_reply": true,
+      "disposition": "completed",
+      "checks": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "returned",
+          "expected": 31,
+          "observed": 31,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 77
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "returned",
+          "expected": 9223372036854775828,
+          "observed": 9223372036854775828,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 55
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "line-budget",
+          "expected": 512,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 12001
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "returned",
+          "expected": 442,
+          "observed": 442,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 4306
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "line-budget",
+          "expected": 1009,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 12001
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 3,
+        "wall_seconds": 3.406,
+        "peak_sampled_working_set_bytes": 310747136,
+        "available_ram_before_bytes": 3799699456,
+        "available_ram_minimum_bytes": 3592089600,
+        "stdin_sha256": "cedc9f42d06cb1e940841f385705a1e78bd42134899801ba4cfa1f72bbeecce7",
+        "stdout_sha256": "20b8c7ac59771cf187a7cc33d3bfb354b9d6575d21990c5d4c6143d1e4214cbe",
+        "stderr_sha256": "be0e2b3a8fa0c2bae3d7b3d8ca2bfb991fc233bd15377cf9a8464e4689ce4810"
+      },
+      "cost_measurement_source": "original combined failed guest",
+      "five_fresh_guests": [
+        {
+          "case": "mixed_duplicates_and_touches",
+          "disposition": "completed",
+          "receipt": {
+            "status": "exited",
+            "returncode": 0,
+            "wall_seconds": 3.266,
+            "peak_sampled_working_set_bytes": 309633024,
+            "available_ram_before_bytes": 3977207808,
+            "available_ram_minimum_bytes": 3725402112,
+            "stdin_sha256": "173407fa969aad62f19803e1ed0cb49d32dd65df103e2598fcda7f25fe0630c1",
+            "stdout_sha256": "b5fab1bb99b699d395e8204d7f1ea78053d730421419888038dada4e7f466b3d",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "case": "mixed_large_integer_profits",
+          "disposition": "completed",
+          "receipt": {
+            "status": "exited",
+            "returncode": 0,
+            "wall_seconds": 3.282,
+            "peak_sampled_working_set_bytes": 309788672,
+            "available_ram_before_bytes": 4072796160,
+            "available_ram_minimum_bytes": 3802116096,
+            "stdin_sha256": "7bf869ab9ff9d0db26ff15c669e592d8d9b6ed9bd8b9b8b63f6aa6d65b0b2e5c",
+            "stdout_sha256": "38c01a121e861d3283728d822bc226f22c62bbb460025080bcda4407f0521993",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "case": "reverse_adjacent_512",
+          "disposition": "completed",
+          "receipt": {
+            "status": "exited",
+            "returncode": 0,
+            "wall_seconds": 3.312,
+            "peak_sampled_working_set_bytes": 309977088,
+            "available_ram_before_bytes": 4046139392,
+            "available_ram_minimum_bytes": 3792125952,
+            "stdin_sha256": "291370898b5a0a0f6c007ffa9a28afe742438043842e0e7ff039886ec870cace",
+            "stdout_sha256": "2697d6cb71c1de0222a4e683c7c8e736f75ce0b15fb593e5c750077f030feb23",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "case": "reverse_overlap_64",
+          "disposition": "completed",
+          "receipt": {
+            "status": "exited",
+            "returncode": 0,
+            "wall_seconds": 3.25,
+            "peak_sampled_working_set_bytes": 310046720,
+            "available_ram_before_bytes": 4336652288,
+            "available_ram_minimum_bytes": 4083380224,
+            "stdin_sha256": "1353fef96c511ef78f95937414b180fd9d4266069368fff860ad6f23618d9ddd",
+            "stdout_sha256": "b90600da481affdfb8357778d13f72a6ef6223a2deddde9322b58495138b9a22",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "case": "reverse_overlap_512",
+          "disposition": "completed",
+          "receipt": {
+            "status": "exited",
+            "returncode": 0,
+            "wall_seconds": 3.344,
+            "peak_sampled_working_set_bytes": 309952512,
+            "available_ram_before_bytes": 4333514752,
+            "available_ram_minimum_bytes": 4109148160,
+            "stdin_sha256": "6600963ad966c56ce79023910a4e10cf3f70266c4f02b0c2de27fbd4363de826",
+            "stdout_sha256": "3af12a5f797d8675e277d3ca95b5ff48b84b3d70856a04bbbafa9ae28ec30d25",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      ],
+      "earlier_combined_disposition": "guest-fuel"
+    },
+    "Qwen3.5 2B Q6 GPU25": {
+      "native_request_sha256": "065a8284447583b9ef10c0c9d34405c843d744bfe3a9f0efdf1e78fbf2530c1e",
+      "native_reply_sha256": "775466c2b994df1998844933586e8b8c804c806b1fd15c5509cec0d42abdf439",
+      "prior_report": "reports/2026-12-04-qwen35-2b-q6-full12.json",
+      "prior_report_sha256": "b4b550218778f3ed77cc931f151d0e18a7617c38ee8fbf59c6a8d7f3737b76e7",
+      "selected_source_sha256": "1605b120b116e7bbd9fcca3d8b1c239c2925021d4020fd9104db735936d5a1d1",
+      "checks_passed": 18,
+      "checks_total": 61,
+      "unfenced_reply": false,
+      "disposition": "completed",
+      "checks": {
+        "mixed_duplicates_and_touches": {
+          "jobs": 5,
+          "outcome": "returned",
+          "expected": 31,
+          "observed": 20,
+          "profit_correct": false,
+          "input_preserved": false,
+          "python_line_events": 58
+        },
+        "mixed_large_integer_profits": {
+          "jobs": 4,
+          "outcome": "returned",
+          "expected": 9223372036854775828,
+          "observed": 4611686018427387954,
+          "profit_correct": false,
+          "input_preserved": false,
+          "python_line_events": 42
+        },
+        "reverse_adjacent_512": {
+          "jobs": 512,
+          "outcome": "line-budget",
+          "expected": 512,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 12001
+        },
+        "reverse_overlap_64": {
+          "jobs": 64,
+          "outcome": "returned",
+          "expected": 442,
+          "observed": 442,
+          "profit_correct": true,
+          "input_preserved": false,
+          "python_line_events": 4422
+        },
+        "reverse_overlap_512": {
+          "jobs": 512,
+          "outcome": "line-budget",
+          "expected": 1009,
+          "observed": null,
+          "profit_correct": null,
+          "input_preserved": false,
+          "python_line_events": 12001
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 3,
+        "wall_seconds": 3.297,
+        "peak_sampled_working_set_bytes": 310128640,
+        "available_ram_before_bytes": 3790352384,
+        "available_ram_minimum_bytes": 3573477376,
+        "stdin_sha256": "4dc1957830091c2a5f6172a3d9734cccbf18afab70e6562439d17d68d7a67f40",
+        "stdout_sha256": "845acb75abdf0224db7929417eb8ffa3e4f4bc510682ccef99db156cefbbc6d7",
+        "stderr_sha256": "e6905f8537b33bc2a0c8e1b23a1789e4d44c409d32f4435840333f78b93d11cb"
+      },
+      "cost_measurement_source": "original combined failed guest",
+      "five_fresh_guests": [
+        {
+          "case": "mixed_duplicates_and_touches",
+          "disposition": "completed",
+          "receipt": {
+            "status": "exited",
+            "returncode": 0,
+            "wall_seconds": 3.219,
+            "peak_sampled_working_set_bytes": 310218752,
+            "available_ram_before_bytes": 4328165376,
+            "available_ram_minimum_bytes": 4083474432,
+            "stdin_sha256": "103aeddaafcd995689fd41c0e34d162ee848fdf92c72dd3074b50964e228c769",
+            "stdout_sha256": "a30a9c172e5e5868c8108b882c8551478f32128be30912107fe1c09dbeb2d087",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "case": "mixed_large_integer_profits",
+          "disposition": "completed",
+          "receipt": {
+            "status": "exited",
+            "returncode": 0,
+            "wall_seconds": 3.094,
+            "peak_sampled_working_set_bytes": 310226944,
+            "available_ram_before_bytes": 4304007168,
+            "available_ram_minimum_bytes": 4050206720,
+            "stdin_sha256": "b1ccdf0eca20ee493a97f31e30ace3ba18a5a2845c68ceb750028adb0fc99f41",
+            "stdout_sha256": "f0b83a5c45e73bbf16c9600480b8c0effd1ccce417334d3afe113e2f163f554d",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "case": "reverse_adjacent_512",
+          "disposition": "completed",
+          "receipt": {
+            "status": "exited",
+            "returncode": 0,
+            "wall_seconds": 3.234,
+            "peak_sampled_working_set_bytes": 310177792,
+            "available_ram_before_bytes": 4261314560,
+            "available_ram_minimum_bytes": 4049911808,
+            "stdin_sha256": "62ec963515bd73b5cbc02df3878255dd119be97f1e8340a3573ea342fd3e2be6",
+            "stdout_sha256": "2697d6cb71c1de0222a4e683c7c8e736f75ce0b15fb593e5c750077f030feb23",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "case": "reverse_overlap_64",
+          "disposition": "completed",
+          "receipt": {
+            "status": "exited",
+            "returncode": 0,
+            "wall_seconds": 3.094,
+            "peak_sampled_working_set_bytes": 310784000,
+            "available_ram_before_bytes": 4294279168,
+            "available_ram_minimum_bytes": 4027539456,
+            "stdin_sha256": "9cd06f9c368aad07d68d2cf01bedd557b19f1217db8a068c1be3fc4385ed5926",
+            "stdout_sha256": "573366a9276e9c4054145e32e701567ca6ddc301619adbb61213233ea64cbf73",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "case": "reverse_overlap_512",
+          "disposition": "completed",
+          "receipt": {
+            "status": "exited",
+            "returncode": 0,
+            "wall_seconds": 3.265,
+            "peak_sampled_working_set_bytes": 309960704,
+            "available_ram_before_bytes": 4283891712,
+            "available_ram_minimum_bytes": 3974635520,
+            "stdin_sha256": "7e435e357633b9cb6fbdf947172e3565f4f8c4d304ee1c86265ac0acda02c662",
+            "stdout_sha256": "3af12a5f797d8675e277d3ca95b5ff48b84b3d70856a04bbbafa9ae28ec30d25",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      ],
+      "earlier_combined_disposition": "guest-fuel"
+    }
+  },
+  "unrun_deployments": [],
+  "new_model_requests": 0,
+  "original_frozen_scores_changed": false
+}

@@ -2,6 +2,13 @@
 
 ## Latest status and resume order
 
+**14 December · close both single-case archive retries.**
+All ten single-case guests exited normally. The two replies now have
+explicit profit and mutation outcomes. Both original combined-case
+fuel exits remain in the record. The native compact replay remains
+a separate queue.
+[Recovered verdicts](../../../reports/2026-12-14-schedule-overlap-single-case-recovery.md)
+
 **14 December · qualify the archived root-only comparisons.**
 All 30 opening requests exposed only AGENTS.md. Twenty-eight reached
 all five active files through previously delivered paths. Two-turn

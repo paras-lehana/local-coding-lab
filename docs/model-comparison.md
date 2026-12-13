@@ -1,5 +1,11 @@
 # Current model comparison
 
+**14 December · isolate the last two scheduling replies.**
+Phi-4-mini Q6 returned three correct profits. Qwen3.5 2B Q6 returned
+one of its three correctly. Both reordered all five caller lists and
+reached the line ceiling on both 512-job cases.
+[Exact recovery and original fuel exits](../reports/2026-12-14-schedule-overlap-single-case-recovery.md)
+
 **14 December · distinguish root-only discovery from known-path reads.**
 Across 30 archived workflows, 28 followed the root to all five active
 sources and 29 carried the updated runtime into a later request. The
