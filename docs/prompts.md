@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · finish the four remaining runtime storage entries.**
+Revalidated the first two files against their receipts before applying
+the four updates. Published all six identities, before and after hashes,
+file allocation changes and the separate whole-volume measurements.
+The three native observers remain live and the latest RAM sample is
+below admission. [Verified completion](../reports/2026-12-13-strata-cold-bin-allocation-resumed.json)
+
 **13 December · continue the checks through the recovered RAM windows.**
 The exact isolated inventory replay started and hit the host RAM floor
 before creating a sandbox result. The separate LFM3 Q6 low-residency

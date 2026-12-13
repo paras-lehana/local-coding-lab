@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-13",
+  "scope": "Lossless NTFS compression of independently stored historical Strata binaries",
+  "outcome": "closed",
+  "plan_sha256": "3b1c2cbd422bafb7127a76e1748f714aaba194b33cdc0538bfaf0591dd3f2bb7",
+  "files": [
+    {
+      "relative_path": "strata-engine-0.1.59-cuda13/cublas64_13.dll",
+      "logical_bytes": 51776624,
+      "sha256_before": "b5846446f2a151ca24b74b8113d4ca32c52105ad89d4c2f1bc56a4ccffa9ea61",
+      "sha256_after": "b5846446f2a151ca24b74b8113d4ca32c52105ad89d4c2f1bc56a4ccffa9ea61",
+      "same_file_identity": true,
+      "file_links": 1,
+      "allocated_bytes_before": 51776624,
+      "allocated_bytes_after": 49102848,
+      "allocated_bytes_reclaimed": 2673776,
+      "elapsed_seconds_exclusive_handle": 0.765
+    },
+    {
+      "relative_path": "strata-engine-0.1.50-cuda13/strata.exe",
+      "logical_bytes": 206539776,
+      "sha256_before": "5745022e7c8f743cfee83544da7d3672cd86103c854f23600e2c69ddd6593bef",
+      "sha256_after": "5745022e7c8f743cfee83544da7d3672cd86103c854f23600e2c69ddd6593bef",
+      "same_file_identity": true,
+      "file_links": 1,
+      "allocated_bytes_before": 206539776,
+      "allocated_bytes_after": 117927936,
+      "allocated_bytes_reclaimed": 88611840,
+      "elapsed_seconds_exclusive_handle": 2.265
+    },
+    {
+      "relative_path": "strata-engine-0.1.50-cuda13/cublasLt64_13.dll",
+      "logical_bytes": 478140016,
+      "sha256_before": "680561bdc5d8a8c921e9ae974e6b60a6608c9d9fca8c0fd125e9da08c5c33ff1",
+      "sha256_after": "680561bdc5d8a8c921e9ae974e6b60a6608c9d9fca8c0fd125e9da08c5c33ff1",
+      "same_file_identity": true,
+      "file_links": 1,
+      "allocated_bytes_before": 478140016,
+      "allocated_bytes_after": 402935808,
+      "allocated_bytes_reclaimed": 75204208,
+      "elapsed_seconds_exclusive_handle": 6.75
+    },
+    {
+      "relative_path": "strata-engine-0.1.50-cuda13/cublas64_13.dll",
+      "logical_bytes": 51776624,
+      "sha256_before": "b5846446f2a151ca24b74b8113d4ca32c52105ad89d4c2f1bc56a4ccffa9ea61",
+      "sha256_after": "b5846446f2a151ca24b74b8113d4ca32c52105ad89d4c2f1bc56a4ccffa9ea61",
+      "same_file_identity": true,
+      "file_links": 1,
+      "allocated_bytes_before": 51776624,
+      "allocated_bytes_after": 49102848,
+      "allocated_bytes_reclaimed": 2673776,
+      "elapsed_seconds_exclusive_handle": 0.672
+    }
+  ],
+  "samples": 2,
+  "available_ram_peak_bytes": 3848466432,
+  "ram_window_bytes": [
+    3328599654,
+    4724464025
+  ],
+  "free_bytes_at_registration": 14065840128,
+  "free_bytes_before_compression": 14065840128,
+  "free_bytes_after": 13935775744,
+  "file_allocation_reclaimed_bytes": 169163600,
+  "weights_changed": 0,
+  "apps_closed": 0,
+  "native_requests": 0,
+  "scope_plan": [
+    {
+      "relative_path": "strata-engine-0.1.59-cuda13/cublas64_13.dll",
+      "published_hash": "b5846446f2a151ca24b74b8113d4ca32c52105ad89d4c2f1bc56a4ccffa9ea61",
+      "bytes": 51776624,
+      "file_identity": [
+        8809306872435814349,
+        281474976860940,
+        51776624,
+        1
+      ],
+      "allocated_before": 51776624,
+      "publisher_report": "reports/2026-12-11-verified-runtime-archive-space-recovery.json",
+      "publisher_report_sha256": "6010eda9d690271e3497c44849bde562155b956cd1e41ad2b8b54b1a4ce92478",
+      "manifest_sha256": "102238fc50b9941a990cafcb0ead565eaf34ae235685d8fbdd4471774f066f88"
+    },
+    {
+      "relative_path": "strata-engine-0.1.50-cuda13/strata.exe",
+      "published_hash": "5745022e7c8f743cfee83544da7d3672cd86103c854f23600e2c69ddd6593bef",
+      "bytes": 206539776,
+      "file_identity": [
+        8809306872435814349,
+        844424930144490,
+        206539776,
+        1
+      ],
+      "allocated_before": 206539776,
+      "publisher_report": "reports/2026-10-26-article-qualification.json",
+      "publisher_report_sha256": "b50daecb6e0b7855edb7f314ab44d2c36522b3058412174fa1ad0732c8f1d56c",
+      "manifest_sha256": "8fcae729727469c5d657c1d0b736d2fc184fd127ed70f1f7423348c88feb148b"
+    },
+    {
+      "relative_path": "strata-engine-0.1.50-cuda13/cublasLt64_13.dll",
+      "published_hash": "680561bdc5d8a8c921e9ae974e6b60a6608c9d9fca8c0fd125e9da08c5c33ff1",
+      "bytes": 478140016,
+      "file_identity": [
+        8809306872435814349,
+        844424930144487,
+        478140016,
+        1
+      ],
+      "allocated_before": 478140016,
+      "publisher_report": "reports/2026-10-26-article-qualification.json",
+      "publisher_report_sha256": "b50daecb6e0b7855edb7f314ab44d2c36522b3058412174fa1ad0732c8f1d56c",
+      "manifest_sha256": "8fcae729727469c5d657c1d0b736d2fc184fd127ed70f1f7423348c88feb148b"
+    },
+    {
+      "relative_path": "strata-engine-0.1.50-cuda13/cublas64_13.dll",
+      "published_hash": "b5846446f2a151ca24b74b8113d4ca32c52105ad89d4c2f1bc56a4ccffa9ea61",
+      "bytes": 51776624,
+      "file_identity": [
+        8809306872435814349,
+        844424930144486,
+        51776624,
+        1
+      ],
+      "allocated_before": 51776624,
+      "publisher_report": "reports/2026-10-26-article-qualification.json",
+      "publisher_report_sha256": "b50daecb6e0b7855edb7f314ab44d2c36522b3058412174fa1ad0732c8f1d56c",
+      "manifest_sha256": "8fcae729727469c5d657c1d0b736d2fc184fd127ed70f1f7423348c88feb148b"
+    }
+  ],
+  "memory_receipt_sha256": "ca8c1c818b57e23b9797c8883a1bd68b97dfdec56469ef3078c5658d074f9acd",
+  "initial_report": "reports/2026-12-13-strata-cold-bin-allocation.json",
+  "initial_report_sha256": "6dd858966341802ee0faae9ca05410562ec8588bea1e8e86154fc8e679eb4d9a",
+  "terminal_receipt_sha256": "d3d37ab2204e9aed3e5821357851f57ca89acd5d3a0ec8623522c7f24b15fc8b",
+  "file_count_verified_across_both_passes": 6,
+  "remaining_paths_in_initial_manifest": 0,
+  "total_allocation_reclaimed_bytes": 367148992,
+  "overall_volume_free_delta_second_pass_bytes": -130064384,
+  "volume_free_delta_between_first_entry_and_final_exit_bytes": 66666496,
+  "scope_of_later_verification": "All six files retain their original file identities and the compression flag. NTFS reports the same physical allocations as the in-handle before/after records. The exclusive operations verified the logical content before and after each change."
+}

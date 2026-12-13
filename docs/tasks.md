@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**13 December · complete the historical runtime compaction.**
+Finished the four pending Strata binaries in an eligible RAM window.
+The six files collectively occupy **350.14 MiB less**. The second
+pass saved **161.33 MiB** of file allocation while drive-wide free space
+fell **124.04 MiB**. All six original file IDs and allocation receipts
+were verified again. Record the NTFS compression state when comparing
+future cold-load times for these builds. The Qwen, LFM3 and context
+workers retain their serial order.
+[Second pass and cumulative record](../reports/2026-12-13-strata-cold-bin-allocation-resumed.json)
+
 **13 December · measure the cold grader stop and reclaim older runtime allocation.**
 The exact compact Q4 inventory retry passed its 4.50 GiB entry check.
 The host stopped the cold WSL process about five seconds later, before
