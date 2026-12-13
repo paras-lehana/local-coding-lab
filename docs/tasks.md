@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**13 December · review the new articles and set prefill targets for the next phase.**
+Rechecked ten attachments and the pasted Strata piece against the publisher
+materials and local results. Calculated cold prefill and prefix reuse targets
+from the exact 12,267-token Qwen4 run. Updated ranks, completion counts,
+current capacity and the serial order for the editor, batch, engine, quant
+and compact model follow-ups. No new native request ran in this review.
+[Status and plan](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md#latest-status-and-resume-order) ·
+[Prefill calculations](../reports/2026-12-13-qwen4-prefill-deadline-budget.md) ·
+[Updated Inkling publisher artifact](../reports/2026-12-13-inkling-lamq-5p4gb-v4-publisher-delta.json)
+
 **13 December ? adopt the compact Qwen Q4 native results.**
 Verified five qualification requests, twelve frozen coding captures and
 the separate TypeScript RAM-stop stream. Published 17 configurations

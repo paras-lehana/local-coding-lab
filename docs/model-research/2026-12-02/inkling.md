@@ -1,5 +1,19 @@
 # Inkling 2: requested Small and separate Mini
 
+**13 December · pin the revised 5.4 GB pack.** Publisher revision
+`c01757b7d4d203673df142b123dbe1869e7c63ec` changes all **24** packed layer
+files and about **5.35 GB** of large-file payload. The vision file is
+unchanged. The publisher's CUDA evaluation reports **942/1,206** for
+this build, **766/1,206** for the preceding build and **982/1,206** for
+the teacher. This updates the article's older score context. The
+full text transfer still needs **17.51 GiB** free with reserve before
+runtime scratch. Keep this revision in the isolated CUDA pack lane
+and the portable three-pass GGUF as the ordinary runtime baseline.
+Measure release-minimum effort, correct six-file completion,
+failed-read recovery and held-out edits before comparing draft modes or
+training. [Immutable publisher card](https://huggingface.co/shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-5.4GB/blob/c01757b7d4d203673df142b123dbe1869e7c63ec/README.md)
+· [Exact tree delta](../../../reports/2026-12-13-inkling-lamq-5p4gb-v4-publisher-delta.json)
+
 **13 December · IQ2 weight rotation verified.** The earlier removal receipt
 matches the exact **8,486,237,632-byte** portable weight and its retained
 restore pin. The file is absent from E:. Its original **4/34** Python result

@@ -1,5 +1,32 @@
 # Prompt log — Local Coding Lab
 
+**13 December · review eleven articles and report the current rankings.**
+The owner requested each article's conclusion, changes to the experiment
+plan, and current leaders by task. Rechecked the Qwen4, Bonsai, Inkling,
+Tandem and Strata publisher references and the lab's pinned receipts.
+Qwen4 remains first for instruction-heavy edits. Original Flint leads
+the broad code suite. The new calculation shows why the first long-context
+tuning target is useful prefill and verified prefix reuse. The recorded
+counts distinguish first replies from completed model checklists. Pinned
+the newer 5.4 GB Inkling weights and verified all 24 changed layer payload
+identities through publisher metadata.
+[Reviewed claims](../articles.md#9-december-2026--eleven-articles-on-local-coding) ·
+[Status and resume order](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md#latest-status-and-resume-order)
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — December 13 comparison
+
+What's done
+- Reviewed all eleven articles and checked the claims that affect this workstation. All 58 tracked models have returned a local reply. The deeper model checklists are still open.
+- Qwen4 leads for linked instructions and has a verified saved edit. Original Flint leads the broad coding suite. The older Qwen3.6 profile is the strongest measured long-history reference.
+
+Suggested next steps
+- Prove that the editor rereads an instruction after it changes and saves the correct code in both clients.
+- Compare context reuse and inference engines using the same files and weights. Then retest the strongest models at higher precision and finish the compact challengers.
+```
+
 **13 December ? carry compact Q4 evidence into the main matrix.**
 Rechecked the exact archived scope, command, wire bytes, result and closure
 before adding the qualification and coding rows. Preserved TypeScript's

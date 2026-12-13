@@ -1,5 +1,74 @@
 # December article review and experiment decisions
 
+## Latest status and resume order
+
+**13 December, 18:31 IST.** The sealed matrix has **2,081 attempts across
+1,884 configurations**. All **58** tracked checkpoints have a native reply.
+**Zero** have completed the expanded checklist. The newest matrix adoption
+adds 17 compact Qwen3.5-0.8B Q4 configurations and 18 attempts. Ten of its
+12 coding requests delivered a normal final. Nine received a verdict,
+and zero passed a complete task. Two clipped replies have a registered
+4,096-token replay. [Current matrix](../../experiment-matrix.md) ·
+[Compact grades](../../../reports/2026-12-13-qwen35-0p8b-q4-completed-frozen-grades.md)
+
+| Workload | Current leader or useful control | Open boundary |
+|---|---|---|
+| Linked instructions and saved code | **Qwen4-35B-A3B Q4_K_M**, high with a 512-token reasoning ceiling in the file trial. **9/9 facts, 8/8 citations** in **832.02 s**. A separate Continue save passed **6/6** checks in **19m 03s**. | Same-chat fresh rule and Copilot save. [File trial](../../../reports/2026-12-06-qwen4-35b-q4-experts4-file1200-reasoning512.json) · [Saved edit](../../../reports/2026-12-11-qwen4-continue-exact-saved-merge-behavior.json) |
+| Faster instruction read | **Qwen3.5-9B Q4** got **9/9 facts and 7/8 citations** in **346.11 s**. **Bolt E4B Q4** gave **7/9 and 6/8** in **98.66 s** with thinking off. | The 9B miscited a deletion rule. Bolt missed the read inventory and absence answer. [9B](../../../reports/2026-12-03-qwen35-9b-q4-file-probe.json) · [Bolt](../../../reports/2026-12-11-bolt-e4b-8k-actual-tools-pair.json) |
+| Broad frozen code | **Original Recursive Flint UD-IQ3_XXS**, **11/12** tasks. **GPT-OSS 20B MXFP4 medium** leads strict SQLite intervals at **20/20** with bare SQL. | Flint's CSV capped. The GPT-OSS result covers one SQLite task. [Code comparisons](../../model-comparison.md) · [SQLite grade](../../../reports/2026-12-12-gpt-oss20b-harmony-medium-sql-isolated-grade.json) |
+| Two-turn, tool-grounded history | **Qwen3.6 Q4, 2,048 MiB expert cache** passed at **52,030** peak input tokens in **365.38 s**. **Gemma 4 26B A4B QAT** passed with **52,231** peak input tokens in **631.56 s** and leads the older public workflow at **57/60**. | Qwen4's equivalent long-history and live edit trials are pending. [Exact archive](../../../reports/2026-12-13-archived-long-history-verification.md) |
+| Screenshot and Hindi fixtures | **Qwen4 Q4**, **12/12** screenshot fields, **6/6** Indic cases and **9/9** isolated bilingual code checks. | The screenshot omission arm failed exact JSON. [Matched screenshot runs](../../../reports/2026-12-13-archived-native-screenshot-delivery.json) · [Model record](../2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md) |
+| Compact and large challengers | **Bonsai 2.5 PTQ1_0** returned **8/9 facts**, **7/8 citations**, and separately passed **34/34** TTL/LRU checks. **Strata Flash-Next** passed the shorter two-turn history case in **219.01 s**. | Bonsai accepted NaN and miscopied a Hindi literal. Flash stopped without a final in the 640-record case. Inkling IQ2 read all six sources but did not finish its linked-file answer. [Bonsai](../2026-12-05-qwen4-35b-plan/bonsai-2.5.md) · [Flash history](../../../reports/2026-12-13-archived-long-history-verification.md) · [Inkling](../../model-research/2026-12-02/inkling.md) |
+
+The host snapshot showed **3.45 GiB available of 63.91 GiB visible RAM**,
+**5,898 MiB dedicated VRAM free** as reported by NVIDIA, and **12.92 GiB
+free on E:**. No lab inference process was found. The Qwen Q4 output
+observer and its LFM3 and compact context followers were present.
+The separate LFM3 Q6 1 GiB gap watcher closed without a launch after
+158 samples. Its peak was **5.11 GiB**, short of the **5.20 GiB**
+sustained review threshold. This capacity result earns no quality
+credit. No new engine, downloads or process stops were needed for the
+article review.
+
+1. **Keep the live queue.** The next Qwen Q4 replay requires 6 GiB at
+   entry. Complete the two clipped coding cases and the registered compact
+   context and LFM3 package comparisons when their own gates clear.
+2. **Finish the Qwen4 changed-rule workflow.** Verify current policy bytes
+   at the model boundary, an actual saved diff, and a correct omission
+   response in separate sessions. Prioritize Continue, then Copilot and
+   the held-out Canvas task. The AMD demo is evidence for designing the
+   task. Its cleanup of real files is outside the fixture.
+3. **Tune useful context before buying more weight precision.** Run the
+   queued checkpoint reacquisition pair and the pinned batch/thread
+   screen. The cold 12,267-token Qwen4 turn spent **92.2%** in prefill.
+   With a 300 s answer allowance, 64K fresh input would require
+   **72.82 tok/s**, or at the measured rate about **55,223** reused tokens.
+   Keep the separate long diagnostic lane. Compare 32K, 64K and 128K
+   actual input as quality and memory allow. [Derived prefill targets](../../../reports/2026-12-13-qwen4-prefill-deadline-budget.md)
+4. **Compare engines before adapters.** Start with the already-linked
+   stock and Tandem Windows binaries on the same Qwen4 GGUF, one slot
+   and drafting off. Add the v0.6.1 slot-lending change after that
+   baseline. Run Strata 0.2.30 on the same Compact v3 pack across its
+   two routes if both admit it. Use the identical lookup file across
+   Qwen4 higher-precision trunk runs. The pinned Strata staged route
+   needs about **43.0 GiB** free with reserve. The full pinned Q6 pair
+   needs about **61.13 GiB** free. [Windows Strata preflight](../../../reports/2026-12-13-strata-230-signed-windows-route-and-memory.json) ·
+   [Q6 and Tandem preflights](../../../reports/2026-12-13-article-engine-release-preflight.json)
+5. **Revisit Flash, Inkling and Bonsai on the same hard questions.**
+   Compare Flash stock medium and xhigh before the two-pass overlay.
+   Use portable higher-precision Inkling at its released three passes
+   before drawing conclusions from the experimental 5.4 GB file. The
+   updated 5.4 GB revision changes all 24 packed layers and needs
+   **17.51 GiB** free with reserve before runtime scratch.
+   [New manifest and external grades](../../../reports/2026-12-13-inkling-lamq-5p4gb-v4-publisher-delta.json)
+   For Bonsai, compare PTQ1_0, stock Q2_0 and supported PQ2_0 at the
+   same effort, with a separate publisher-sampling arm. Include tool
+   recovery, exact Hindi values and nonfinite inputs. First verify the
+   full checklist and recovery pins for any weights chosen for rotation.
+
+[All eleven article summaries](#findings-for-each-article) ·
+[Article evidence table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding)
+
 ## 13 December · verify the guide's Lightning candidate before transfer
 
 The [Lightning vocabulary check](../../../reports/2026-12-13-nemotron-lightning-native-vocabulary.md)
