@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-13",
+  "scope": "Reconcile six model checklists against exact new benchmark and queue evidence",
+  "roster_sha256_before": "9994b811d74b0c108b6dd7e554deb8fd231bb32501a5555c9b980f05ceac3d45",
+  "roster_sha256_after": "eb3e03e52a7ac8a188ca21a533f79576ccca075738827f0a69993771b940893d",
+  "verified_distinct_checklist_reports_before": 82,
+  "verified_distinct_checklist_reports_after": 82,
+  "response_reports_verified": 53,
+  "response_observed_checkpoint_count": 58,
+  "expanded_checklists_complete": 0,
+  "changed_models": {
+    "M27": {
+      "trained_checkpoint_id": "Qwen/Qwen3.5-0.8B",
+      "retained_checklist_complete": false,
+      "updated_axes": {
+        "artifact_identity": {
+          "primary_and_supporting_reports": [
+            {
+              "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q4-rotation-and-queue-recovery.json",
+              "evidence_sha256": "a471b88512b3a0a91b02b62ff6152f949474fbb172ddb1181385c22c44bfd732"
+            },
+            {
+              "evidence_reference": "reports/2026-12-13-qwen35-q6-admission-and-q8-handoff.json",
+              "evidence_sha256": "309b12e0a548b10fb8fbf0eaead8c16c760d57b5ccd4684c427b6aaac380f09a"
+            }
+          ],
+          "prior_primary_report": {
+            "evidence_reference": "reports/2026-12-13-strata-mtp-cache-rotation-and-qwen35-q8.json",
+            "evidence_sha256": "7429262af0849ae6acb906fb0ab7d216d5d76f989afcd660d9c8005755a81461"
+          }
+        },
+        "common_coding": {
+          "primary_and_supporting_reports": [
+            {
+              "evidence_reference": "reports/2026-12-13-worker-pool-archived-syntax-check.json",
+              "evidence_sha256": "f3da7b48188370177bd450dfc534e6ad02f61c05110258d3030831f0e677a753"
+            },
+            {
+              "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q8-archived-coding-failures.json",
+              "evidence_sha256": "dcb4697b598bdc7252a1f57558481d355081b4c37072ddd2e7830a62f4dbebeb"
+            }
+          ],
+          "prior_primary_report": {
+            "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q8-archived-coding-failures.json",
+            "evidence_sha256": "dcb4697b598bdc7252a1f57558481d355081b4c37072ddd2e7830a62f4dbebeb"
+          }
+        },
+        "long_context": {
+          "primary_and_supporting_reports": [
+            {
+              "evidence_reference": "reports/2026-12-13-qwen35-0p8b-occupied-context-calibration-and-queue.json",
+              "evidence_sha256": "618f91bc8be16e77d3a3cee8e543ac3f94cb0d5302178a0e45f88e47a203c449"
+            }
+          ],
+          "prior_primary_report": {
+            "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
+            "evidence_sha256": "f39a519f56c884618991085b1495b6b5452574a9bc7c6351deecdbcc0bd8e537"
+          }
+        },
+        "useful_precision_and_settings": {
+          "primary_and_supporting_reports": [
+            {
+              "evidence_reference": "reports/2026-12-13-qwen35-q6-admission-and-q8-handoff.json",
+              "evidence_sha256": "309b12e0a548b10fb8fbf0eaead8c16c760d57b5ccd4684c427b6aaac380f09a"
+            },
+            {
+              "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q4-rotation-and-queue-recovery.json",
+              "evidence_sha256": "a471b88512b3a0a91b02b62ff6152f949474fbb172ddb1181385c22c44bfd732"
+            },
+            {
+              "evidence_reference": "reports/2026-12-13-qwen35-0p8b-occupied-context-calibration-and-queue.json",
+              "evidence_sha256": "618f91bc8be16e77d3a3cee8e543ac3f94cb0d5302178a0e45f88e47a203c449"
+            }
+          ],
+          "prior_primary_report": {
+            "evidence_reference": "reports/2026-12-13-strata-mtp-cache-rotation-and-qwen35-q8.json",
+            "evidence_sha256": "7429262af0849ae6acb906fb0ab7d216d5d76f989afcd660d9c8005755a81461"
+          }
+        }
+      }
+    },
+    "M32": {
+      "trained_checkpoint_id": "Qwen/Qwen3-8B",
+      "retained_checklist_complete": false,
+      "updated_axes": {
+        "common_coding": {
+          "primary_and_supporting_reports": [
+            {
+              "evidence_reference": "reports/2026-12-13-qwen3-8b-worker-pool-gap-observer.json",
+              "evidence_sha256": "af0626aacd8302fb9bfe5832516658f334bb051689691cef609c7086efd5d56b"
+            },
+            {
+              "evidence_reference": "reports/2026-12-13-worker-pool-archived-syntax-check.json",
+              "evidence_sha256": "f3da7b48188370177bd450dfc534e6ad02f61c05110258d3030831f0e677a753"
+            },
+            {
+              "evidence_reference": "reports/2026-12-13-qwen3-8b-worker-pool-source-and-grade-queue.json",
+              "evidence_sha256": "82bdbd4493c6e28acee5b010d5128dc7c0a10b7581cafd9cd1dd00387da2db4d"
+            }
+          ],
+          "prior_primary_report": {
+            "evidence_reference": "reports/2026-12-13-qwen3-8b-worker-pool-source-and-grade-queue.json",
+            "evidence_sha256": "82bdbd4493c6e28acee5b010d5128dc7c0a10b7581cafd9cd1dd00387da2db4d"
+          }
+        }
+      }
+    },
+    "M52": {
+      "trained_checkpoint_id": "Qwen/Qwen3-0.6B",
+      "retained_checklist_complete": false,
+      "updated_axes": {
+        "useful_precision_and_settings": {
+          "primary_and_supporting_reports": [
+            {
+              "evidence_reference": "reports/2026-12-13-priority-checks-after-lfm3-queue.json",
+              "evidence_sha256": "d1e0fb6a3d10fb49de42bf16160ee7f2abf0e8da74e8506feff0ff11ed0dd4e1"
+            },
+            {
+              "evidence_reference": "reports/2026-12-13-six-file-final-delivery-native-qwen3-q4.json",
+              "evidence_sha256": "d4ab99cb14c482d4fe92ce9ca89796f21beff0d54d5dc143cc1119239b1b62e6"
+            }
+          ],
+          "prior_primary_report": {
+            "evidence_reference": "reports/2026-12-13-six-file-final-delivery-native-qwen3-q4.json",
+            "evidence_sha256": "d4ab99cb14c482d4fe92ce9ca89796f21beff0d54d5dc143cc1119239b1b62e6"
+          }
+        }
+      }
+    },
+    "M53": {
+      "trained_checkpoint_id": "Qwen/Qwen4-35B-A3B",
+      "retained_checklist_complete": false,
+      "updated_axes": {
+        "long_context": {
+          "primary_and_supporting_reports": [
+            {
+              "evidence_reference": "reports/2026-12-13-checkpoint-common-prefix-recovery-review.json",
+              "evidence_sha256": "2a47923caf7b1c58fc8b660a218b1cbecc50de8aeed6a451addd91c5ed89bd16"
+            },
+            {
+              "evidence_reference": "reports/2026-12-10-qwen4-q4-cpu16k-occupied-closed.json",
+              "evidence_sha256": "95ccab728b111c5246de9bce81f12728f1ec0b788c7ee7072c6c2143f35472bf"
+            }
+          ],
+          "prior_primary_report": {
+            "evidence_reference": "reports/2026-12-10-qwen4-q4-cpu16k-occupied-closed.json",
+            "evidence_sha256": "95ccab728b111c5246de9bce81f12728f1ec0b788c7ee7072c6c2143f35472bf"
+          }
+        },
+        "live_vscode_latest": {
+          "primary_and_supporting_reports": [
+            {
+              "evidence_reference": "reports/2026-12-13-priority-checks-after-lfm3-queue.json",
+              "evidence_sha256": "d1e0fb6a3d10fb49de42bf16160ee7f2abf0e8da74e8506feff0ff11ed0dd4e1"
+            },
+            {
+              "evidence_reference": "reports/2026-12-11-qwen4-continue-exact-saved-merge-behavior.json",
+              "evidence_sha256": "bb4331f7c57b17e33c3ca28c8d0389c347f9edbc20cd84073a1c83f5f8bcda9c"
+            }
+          ],
+          "prior_primary_report": {
+            "evidence_reference": "reports/2026-12-12-qwen4-after-bolt-batch-screen-deferral-verified.json",
+            "evidence_sha256": "3662a81f594fa5aa524fc1d8664cc63f9d3d79aaaf686ef89c70f1403aba6227"
+          }
+        }
+      }
+    },
+    "M56": {
+      "trained_checkpoint_id": "LiquidAI/LFM3-1.7B",
+      "retained_checklist_complete": false,
+      "updated_axes": {
+        "common_coding": {
+          "primary_and_supporting_reports": [
+            {
+              "evidence_reference": "reports/2026-12-12-lfm3-shared-invoice-format-isolated.json",
+              "evidence_sha256": "146230ac075426ace7a48a4919acb57f7aba714f5f143d59f981e2106a0e357b"
+            },
+            {
+              "evidence_reference": "reports/2026-12-12-lfm3-q6-and-qad-original-sql-isolated.json",
+              "evidence_sha256": "72b5af4fb09a49c18f38525e941a87b649c52413b4b14bbe5d550ddb03178c82"
+            },
+            {
+              "evidence_reference": "reports/2026-12-10-lfm3-q4-cpu8k-frozen-full12-and-thinking.json",
+              "evidence_sha256": "266aa718345435518c2cba766f09d1a6d97b2722b7f2398d3355b8d370c2f80a"
+            }
+          ],
+          "prior_primary_report": {
+            "evidence_reference": "reports/2026-12-10-lfm3-q4-cpu8k-frozen-full12-and-thinking.json",
+            "evidence_sha256": "266aa718345435518c2cba766f09d1a6d97b2722b7f2398d3355b8d370c2f80a"
+          }
+        },
+        "actual_file_grounding": {
+          "primary_and_supporting_reports": [
+            {
+              "evidence_reference": "reports/2026-12-13-lfm3-matched-package-real-tools-queue.json",
+              "evidence_sha256": "605127cc24423f2b31e6af438f332d9748c24dc5a99d90b27d50802eee3ac3c7"
+            },
+            {
+              "evidence_reference": "reports/2026-12-13-lfm3-final-budget-activation-queue.json",
+              "evidence_sha256": "dab01bbf355108f10a8267fc0df60634fedc9f1a8a6f05ab6674e71a83bd3cd7"
+            }
+          ],
+          "prior_primary_report": {
+            "evidence_reference": "reports/2026-12-10-lfm3-q4-eager-deferred-real-grounding.json",
+            "evidence_sha256": "159f1aa56fb44bf0733c3f7b0fb24cdc12c8ae3cec57165ba2705e50ef34ed0c"
+          }
+        },
+        "useful_precision_and_settings": {
+          "primary_and_supporting_reports": [
+            {
+              "evidence_reference": "reports/2026-12-13-lfm3-matched-package-real-tools-queue.json",
+              "evidence_sha256": "605127cc24423f2b31e6af438f332d9748c24dc5a99d90b27d50802eee3ac3c7"
+            },
+            {
+              "evidence_reference": "reports/2026-12-13-lfm3-awake-prefix-cache-matched-quants.json",
+              "evidence_sha256": "d006b0f154fad3c6768258139b371cc1a8ac7413317c21e2c88687f1754405cb"
+            }
+          ],
+          "prior_primary_report": {
+            "evidence_reference": "reports/2026-12-13-lfm3-qad-checkpoint-evidence.json",
+            "evidence_sha256": "744f4db3f93a381fb6a690c26040fb92b575826ec94a450ec69b877cb4c8b6c2"
+          }
+        }
+      }
+    },
+    "M57": {
+      "trained_checkpoint_id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "retained_checklist_complete": false,
+      "updated_axes": {
+        "long_context": {
+          "primary_and_supporting_reports": [
+            {
+              "evidence_reference": "reports/2026-12-13-checkpoint-common-prefix-recovery-review.json",
+              "evidence_sha256": "2a47923caf7b1c58fc8b660a218b1cbecc50de8aeed6a451addd91c5ed89bd16"
+            },
+            {
+              "evidence_reference": "reports/2026-12-12-bolt-e4b-5687-checkpoint-pair-complete.json",
+              "evidence_sha256": "a015e94070d4b861b5ced874994090962032965a8cf0a65676f5094b2e4f8e12"
+            }
+          ],
+          "prior_primary_report": {
+            "evidence_reference": "reports/2026-12-12-bolt-e4b-5687-checkpoint-pair-complete.json",
+            "evidence_sha256": "a015e94070d4b861b5ced874994090962032965a8cf0a65676f5094b2e4f8e12"
+          }
+        }
+      }
+    }
+  },
+  "updated_checklist_axes": 12,
+  "live_queue_verified": {
+    "compact-q8": {
+      "waiting_receipt_sha256": "90e300187da92a49655d7af7da784f16d0eb799a93e07b5a3bc18b42c6749406",
+      "process_confirmed_live": true,
+      "terminal_receipt_present": false
+    },
+    "qwen3-8b-grader": {
+      "waiting_receipt_sha256": "b9118541f248c388237032ae3ef041f608222a69ae049352df7f28de1daed867",
+      "process_confirmed_live": true,
+      "terminal_receipt_present": false
+    },
+    "lfm3-package-tools": {
+      "waiting_receipt_sha256": "abbb59c42ba48c26573cf32bd36b55ab164f5b4abdc0280145803f1f12336778",
+      "process_confirmed_live": true,
+      "terminal_receipt_present": false
+    },
+    "priority-checks": {
+      "waiting_receipt_sha256": "9fe97b736db02d5d8d990f6ab2cba479c24ca41df1396b96827d9a28d8750368",
+      "process_confirmed_live": true,
+      "terminal_receipt_present": false
+    }
+  },
+  "new_native_requests": 0,
+  "new_behavior_grades": 0,
+  "new_weight_retirements": 0,
+  "newly_selected_checklist_sources": [
+    "reports/2026-12-12-lfm3-shared-invoice-format-isolated.json",
+    "reports/2026-12-13-checkpoint-common-prefix-recovery-review.json",
+    "reports/2026-12-13-lfm3-matched-package-real-tools-queue.json",
+    "reports/2026-12-13-priority-checks-after-lfm3-queue.json",
+    "reports/2026-12-13-qwen3-8b-worker-pool-gap-observer.json",
+    "reports/2026-12-13-qwen35-0p8b-occupied-context-calibration-and-queue.json",
+    "reports/2026-12-13-qwen35-0p8b-q4-rotation-and-queue-recovery.json",
+    "reports/2026-12-13-qwen35-q6-admission-and-q8-handoff.json",
+    "reports/2026-12-13-worker-pool-archived-syntax-check.json"
+  ],
+  "superseded_primary_sources_preserved_in_archive": [
+    "reports/2026-12-10-lfm3-q4-cpu8k-frozen-full12-and-thinking.json",
+    "reports/2026-12-10-lfm3-q4-eager-deferred-real-grounding.json",
+    "reports/2026-12-10-qwen4-q4-cpu16k-occupied-closed.json",
+    "reports/2026-12-12-bolt-e4b-5687-checkpoint-pair-complete.json",
+    "reports/2026-12-12-qwen4-after-bolt-batch-screen-deferral-verified.json",
+    "reports/2026-12-13-lfm3-qad-checkpoint-evidence.json",
+    "reports/2026-12-13-qwen3-8b-worker-pool-source-and-grade-queue.json",
+    "reports/2026-12-13-qwen35-0p8b-q8-archived-coding-failures.json",
+    "reports/2026-12-13-six-file-final-delivery-native-qwen3-q4.json"
+  ]
+}

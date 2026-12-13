@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · apply the newest model evidence to the checklist.**
+Verified the live compact Q8, 8B grader, LFM3 file-tool and priority
+observers. Reconciled twelve checklist entries and retained the previous
+report pins alongside the new ones. The updated roster distinguishes
+observed syntax and cache behavior, verified capacity deferrals and tests
+still waiting for admission.
+[Checklist reconciliation](../reports/2026-12-13-checklist-handoff-and-cache-reconciliation.json)
+
 **13 December · advance the context checklist from exact archived
 outputs.** Both live admission observers stayed active without a launch.
 Revalidated the 24 native replies and checkpoint events from four Qwen4

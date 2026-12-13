@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · reconcile twelve checklist entries across six models.**
+Updated Qwen3.5-0.8B, Qwen3-8B, Qwen3-0.6B, Qwen4, LFM3 and Bolt E4B
+using the exact archived syntax, isolated coding and changed-rule records
+plus verified live handoffs. Preserved the original pins in the receipt.
+The native count stays at 58, with every expanded checklist still open.
+[Updated axes and source hashes](../reports/2026-12-13-checklist-handoff-and-cache-reconciliation.json)
+
 **13 December · audit Qwen4 and Bolt's edited-prefix recovery.** Rechecked
 24 archived native requests and their exact checkpoint logs. Narrow
 spacing plus four checkpoints recovered over **99%** of each model's

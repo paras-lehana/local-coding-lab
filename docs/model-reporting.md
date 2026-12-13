@@ -1,5 +1,15 @@
 # Evidence records for every model
 
+**13 December · reconcile the handoffs and measured cache recovery.**
+Updated **12 checklist entries across six checkpoints**. The current
+roster records the compact Q4/Q6/Q8 artifact and queue status, both
+archived JavaScript syntax results, the queued real Continue test, and
+verified Qwen4 and Bolt E4B changed-rule cache results. Nine selected
+report pins changed. The receipt retains all previous pins on the updated
+axes. The roster still verifies **82 distinct checklist reports** and
+**58 checkpoints with native replies**. All expanded checklists remain
+open. [Evidence reconciliation](../reports/2026-12-13-checklist-handoff-and-cache-reconciliation.json)
+
 **13 December · reconcile six checkpoint checklists with their receipts.**
 The roster verifies **82 distinct checklist reports** and **53 distinct
 response reports** across **58 checkpoints with native replies**. Inkling's
