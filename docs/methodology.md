@@ -29,6 +29,14 @@ Its 40-point rubric is separate from the old private 36-point audit and the
 seven-check code diagnostic. The first [placement pair](../reports/2026-10-14-placement.md)
 has provisional Codex-assessed scores and isolated code checks; it is not a leaderboard.
 
+An admission window sets how long a worker can wait to launch. A worker
+admitted near its end can continue through its full request deadlines.
+A downstream observation timeout leaves the current inference slot owned
+by the predecessor. Verify process exit, its native Job receipt, and the
+absence of attempted successor work before re-registering an expired
+successor in a fresh scope.
+[Measured Qwen and LFM3 handoff](../reports/2026-12-13-qwen-lfm3-late-handoff-recovery.json)
+
 ## Freeze inputs before asking the model
 
 For screenshot probes, verify the PNG bytes in the request and reassemble the

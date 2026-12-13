@@ -1,5 +1,17 @@
 # Task log — Local Coding Lab
 
+**13 December · protect the LFM3 and context handoff from a late Qwen replay.**
+The two live observer start times leave an estimated **447 seconds** between
+the end of Qwen's admission window and the LFM3 wait timeout. Qwen's two
+requests can take up to **2,400 seconds** after admission. A recovery observer
+now watches the original process identities and receipts. It can register
+fresh LFM3 and context scopes only after Qwen closes, LFM3 proves it expired
+before running, and the original context waiter proves it stopped for that
+exact LFM3 outcome. The eight decision controls and five synthetic closure
+checks passed. A disposable Windows process also verified that a terminal
+file cannot release a live owner's slot. The original observers are live.
+[Registration and controls](../reports/2026-12-13-qwen-lfm3-late-handoff-recovery.json)
+
 **13 December · complete the historical runtime compaction.**
 Finished the four pending Strata binaries in an eligible RAM window.
 The six files collectively occupy **350.14 MiB less**. The second

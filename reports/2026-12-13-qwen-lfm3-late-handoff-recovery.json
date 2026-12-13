@@ -1,0 +1,66 @@
+{
+  "captured_at": "2026-12-13T19:24:08+05:30",
+  "scope": "Test and register the narrow recovery for a late Qwen native run that outlasts the original downstream observer.",
+  "registered_recovery_plan_sha256": "48f6d6cb7fa35a675c8b703af572742214ce266aacca25c752538e433474bbb1",
+  "watching_receipt_sha256": "e7b07d5039fbc2f3d6adb69e1566f97eaf43fc47132e584198444ccbc0beceae",
+  "observer_source_sha256": "ac45d2c0d0530d34f710fbbe52dc743851092ae928681c25327752475b5d366a",
+  "original_owners": {
+    "2026-12-13-qwen35-q4-exact-output4096": {
+      "pid": 75952,
+      "born": 1797164326.6107423,
+      "program": "extend_compact_q4_exact_output_cutoffs.py",
+      "waiting_sha256": "775ba30f859784d99d75219d75e4b9d49100f05599260526cf1f77dff196be64",
+      "plan_sha256": "14cfde641790546b9883fdb7c4d6e5449485aa389386b87731c6d6b3d02be98a",
+      "program_sha256": "2c499d495cfacb0ce730573d3e49af2cfd3f60cd539c69073dbb1e6548c57fc0"
+    },
+    "2026-12-13-lfm3-real-tools-after-exact-q4": {
+      "pid": 79040,
+      "born": 1797164573.749818,
+      "program": "resume_lfm3_real_tools_after_exact_q4.py",
+      "waiting_sha256": "a59e3a593c6dcbd03932a8c0488930a1667d4d2a6db5375ebf65c07b9e87ee1b",
+      "plan_sha256": "17889d0ebe957d88086f6217ba3e7d59a3c7177fec3d9bb81438fd3f8d9e7bb2",
+      "program_sha256": "8e13d5fe40b8d060d46126ca88745c24529a72de134d144adae1589719bbb9cf"
+    },
+    "2026-12-13-qwen35-08b-occupied-context-recovery": {
+      "pid": 960,
+      "born": 1797165398.107087,
+      "program": "resume_compact_qwen35_occupied_context_exact.py",
+      "waiting_sha256": "257de664323f2147674beb40b0bd13a1874893e80f44b7635c52e0f902209dc7",
+      "plan_sha256": "c2046b5de3cde37d893ee37232898800c44c3d9e95bd0c1c2cdb1171882f8153",
+      "program_sha256": "e7038b51be87598fb79ccb9c50173e162937d6286a2066e9333ad6927f2c2bc4"
+    }
+  },
+  "new_worker_sources": {
+    "2026-12-13-lfm3-real-tools-after-exact-q4": {
+      "program": "retry_lfm3_after_late_compact_exit.py",
+      "scope": "2026-12-13-lfm3-after-late-compact-exit",
+      "sha256": "005f9a37656aa0a67148f8d2fa81b819b03a7238d2b7a05d7c5d88a62f1e03a3"
+    },
+    "2026-12-13-qwen35-08b-occupied-context-recovery": {
+      "program": "retry_occupied_after_late_compact_exit.py",
+      "scope": "2026-12-13-qwen35-08b-context-after-late-compact-exit",
+      "sha256": "c3278daf95a3099583043a8e3c04f967aa3c539139a86484f43320bcf69f382d"
+    }
+  },
+  "estimated_successor_slack_seconds_after_qwen_admission_ends": 447.139,
+  "qwen_native_deadline_sum_seconds": 2400,
+  "synthetic_disposition_controls_passed": 8,
+  "synthetic_closure_controls_passed": 5,
+  "read_only_successor_inputs_verified": {
+    "lfm3_registered_input_set": true,
+    "context_native_requests": 36,
+    "context_setting_groups": 9
+  },
+  "verified_live_parents_at_registration": [
+    "2026-12-13-qwen35-q4-exact-output4096",
+    "2026-12-13-lfm3-real-tools-after-exact-q4",
+    "2026-12-13-qwen35-08b-occupied-context-recovery"
+  ],
+  "recovery_activated_at_capture": false,
+  "native_requests_created": 0,
+  "windows_process_controls": {
+    "receipt_sha256": "7c3e7f76b16ba9a4c2591ba0f86b313870e168a61d648fc4cf36faa64d278e7b",
+    "authenticated_live_process_keeps_slot_even_with_terminal_file": true,
+    "matching_terminal_file_accepted_after_verified_exit": true
+  }
+}

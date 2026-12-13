@@ -1,5 +1,14 @@
 # Prompt log — Local Coding Lab
 
+**13 December · verify and protect the live queue handoff.**
+Measured the available handoff time from the actual observer start
+times and registered a recovery observer for the specific late-Qwen
+scenario. It retains the original workers and uses fresh successor
+scopes only after the bound processes exit with proven receipts.
+Verified the existing LFM3 inputs and all 36 context requests again.
+No new inference ran during the handoff checks.
+[Exact recovery registration](../reports/2026-12-13-qwen-lfm3-late-handoff-recovery.json)
+
 **13 December · finish the four remaining runtime storage entries.**
 Revalidated the first two files against their receipts before applying
 the four updates. Published all six identities, before and after hashes,
