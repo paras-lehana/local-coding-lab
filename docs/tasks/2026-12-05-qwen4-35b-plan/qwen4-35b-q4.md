@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December ? register the separate 8K CPU file replay.**
+The original 4K CUDA history check rejects the current Windows event
+history. The verified CPU-only 8K q8_0 profile retains all 25 reviewed
+stopping records. The live observer is queued to run four cold and four
+warm file controls after compact recovery, at the existing 7.25 GiB RAM
+floor. [Exact CPU configuration and requests](../../../reports/2026-12-13-qwen4-cpu-six-file-replay-registration.md)
+
 **13 December ? identify the capped CSV failures by input.**
 The isolated 75/120 result consists of eight fully passing inputs and
 four uniformly failing inputs. The failures include blank and trailing

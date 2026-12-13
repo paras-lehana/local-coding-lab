@@ -111,8 +111,8 @@ def native_input(api, packet: dict, capacity: int) -> dict:
             "token_vector_sha256": token_sha, "template_output_sha256": expected["input_sha256"]}
 
 
-def native_usage(packet: dict, turn: dict) -> dict:
-    """Require measured cache isolation before applying a quality grade."""
+def native_usage(packet: dict, turn: dict, *, allow_warm_cache_miss: bool = False) -> dict:
+    """Validate the measured cache count against the staged input."""
     usage = turn.get("usage") or {}
     prompt = usage.get("prompt_tokens")
     cached = usage.get("prompt_tokens_details", {}).get("cached_tokens")
@@ -121,14 +121,16 @@ def native_usage(packet: dict, turn: dict) -> dict:
         raise ValueError("Generation did not report the calibrated input and cache usage")
     warm = packet["label"] == "measured" and packet["request"]["cache_prompt"]
     if warm:
-        if not 0 < cached <= min(prompt, expected["prefix_tokens_with_staged_warm_primer"] + 1):
+        minimum = 0 if allow_warm_cache_miss else 1
+        if not minimum <= cached <= min(prompt, expected["prefix_tokens_with_staged_warm_primer"] + 1):
             raise ValueError("Measured warm reuse is outside the staged primer bound")
     elif cached != 0:
         raise ValueError("A fresh cold request reused tokens")
     return usage
 
 
-def collect(prepared: dict, endpoint: str, pid: int, output: Path) -> dict:
+def collect(prepared: dict, endpoint: str, pid: int, output: Path, *,
+            allow_warm_cache_miss: bool = False) -> dict:
     """Collect one previously validated arm. The owner bounds the whole process."""
     endpoint = benchmark.validate_endpoint(endpoint)
     port = urlsplit(endpoint).port or 80
@@ -167,11 +169,16 @@ def collect(prepared: dict, endpoint: str, pid: int, output: Path) -> dict:
         lab.save_json(output / f"{label}.turn.json", turn)
         if label == "primer" and turn["finish_reason"] not in {"stop", "length"}:
             raise ValueError("The one-token primer did not finish")
-        usage = native_usage(packet, turn)
+        usage = native_usage(packet, turn, allow_warm_cache_miss=allow_warm_cache_miss)
         row = {key: turn[key] for key in
                ("first_event_seconds", "first_final_seconds", "finish_reason", "timings")}
         row.update(usage=usage, wall_seconds=wall, request_sha256=packet["sha256"])
         if label == "measured":
+            cached = usage["prompt_tokens_details"]["cached_tokens"]
+            cache_observation = "cold"
+            if packet["request"]["cache_prompt"]:
+                cache_observation = "warm-hit" if cached else "warm-miss"
+            row["cache_observation"] = cache_observation
             row["grade"] = grade_final(turn["content"], turn["finish_reason"],
                                        len(turn["tool_calls"]), packet["delivered"])
         result["turns"][label] = row

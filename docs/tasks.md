@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December ? queue the eight Qwen4 file replays on a verified CPU profile.**
+The original CUDA history check rejects the current events. The CPU
+observer waits behind the compact recovery queue and retains all 25
+reviewed stopping records. It uses the exact CPU 8K q8_0 settings from
+the closed saved-history run and eight alias-adjusted requests.
+[CPU route, floors and proof](../reports/2026-12-13-qwen4-cpu-six-file-replay-registration.md)
+
 **13 December ? adopt the CSV comparison in the canonical matrix.**
 Added five measured columns and two historical Qwen3-1.7B
 configurations. Bound the Coder 14B isolated grade to its original

@@ -1,5 +1,13 @@
 # December article review and experiment decisions
 
+**13 December ? queue the matched file handoff on Qwen4 CPU.**
+The 8K CPU q8_0 profile from the closed saved-history test is the
+separate replay cohort. All eight requests preserve the calibrated
+messages and tool returns. The observer follows the compact recovery
+queue and retains the 25 recorded Windows stops. CUDA replay still
+requires a current GPU qualification.
+[Native queue and offline controls](../../../reports/2026-12-13-qwen4-cpu-six-file-replay-registration.md)
+
 **13 December ? record the CSV configuration and partition results.**
 The canonical dataset now covers **1,813 configurations** and
 **1,765 snapshots**. The two newly listed Qwen3-1.7B CSV results

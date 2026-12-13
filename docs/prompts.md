@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? preserve every replay message on the Qwen4 CPU route.**
+Eight CPU request pins change only the served model alias. Original
+render and token-vector pins remain required before generation. The CPU
+replay records an intended warm request with zero reuse as a cache miss.
+Its results belong to the 8K q8_0 CPU profile.
+[Replay registration and conditions](../reports/2026-12-13-qwen4-cpu-six-file-replay-registration.md)
+
 **13 December ? bind CSV behavior to the exact model settings.**
 Selected the five archived CSV metrics on the original configurations.
 Recovered both Qwen3-1.7B thinking-on requests and kept their different

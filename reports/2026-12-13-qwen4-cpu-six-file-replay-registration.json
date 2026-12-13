@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-13",
+  "scope": "Eight exact file-handoff requests on the previously verified one-slot CPU profile.",
+  "live_observer_pid": 66764,
+  "live_observer_birth_unix_seconds": 1797143664.0791662,
+  "waiting_receipt_sha256": "ad9508bc0ed9a8fc7a2a8903ab48a0ecfd16c8197d48bb25b3e921c92a63e129",
+  "controller_sha256": "28dcf5eabeada48105ce995a27a316683a70f6891200ccbb0d3320266aa07642",
+  "controller_plan_sha256": "3aa784509f465f539fa6c9a17ad3ade7b0a0a204ed8968b34f4a8c7352b89cb6",
+  "worker_sha256": "f3ea79feaad8b61d2e1eb1267b66e18edb14e1e92ec958c1685423f92e02c3fa",
+  "cpu_configuration": {
+    "native_command_sha256": "629c135fab3daf9164d75e00b832a08a46b0df484263aa13878cdba70be46a55",
+    "original_editor_command_sha256": "8a411d271a6053f9a081bf59a86c11c3cc47f5c47ac1cba8d1eaf8110277a7b7",
+    "job_helper_sha256": "f3894027853aebeff05f239f474f77e5de3a32a2717a6240ffc8e57ba202658d",
+    "working_set_ceiling_gib": 1.25,
+    "admission_and_stop": {
+      "load_min_ram_free_gib": 7.25,
+      "load_min_commit_available_gib": 12.0,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3.0,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "cpu_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+    "closed_reference_job_sha256": "418bdd6975c38ea1ec57abd54c4322259084e0838752413d7f063d744d76ee77",
+    "alias": "lab-qwen4-35b-q4km-cpu-8k",
+    "slot_tokens": 8192,
+    "gpu_offload_layers": 0,
+    "cpu_kv_cache": [
+      "q8_0",
+      "q8_0"
+    ]
+  },
+  "post_compact_predecessor": {
+    "pid": 77060,
+    "created": 1797141235.6022685,
+    "plan_sha256": "2da84cf76f922a33b0361db7ceb1c2a5eefb4d8d223b42816fcacd932306149e",
+    "stage": "existing-lanes",
+    "waiting_sha256": "011efdfc19cf95a53aa7d6069b3b618646caa99d6a5412c0fd8f89f5699423ea",
+    "controller_sha256": "34d37e8e02d4373f04c5ddb54c18c6679cd44155035264afb7e8abb4a728e644"
+  },
+  "archived_cuda_history_guard_disposition": "Windows has a new or changed stopping event",
+  "reviewed_windows_stop_records": 25,
+  "matched_request_order": [
+    "cold.auto",
+    "cold.none",
+    "warm.auto",
+    "warm.none",
+    "cold.none-final-cue",
+    "cold.none-no-catalog",
+    "warm.none-final-cue",
+    "warm.none-no-catalog"
+  ],
+  "matched_request_pins": {
+    "cold.auto": {
+      "measured": {
+        "source_request_sha256": "03ed74eccd3785e596ddb581adced90dfb635e158d7a3d04c9c0ad9e5f783142",
+        "cpu_request_sha256": "8f50f52394201b70afd6cb92c96a2ccb59f6bd7973f84e016531c5e042407bf0",
+        "expected_render_sha256": "df0cdaf6cca7df27b816f20f74f1c52673aadd78f621404d4563a5873ae0ce47",
+        "expected_token_vector_sha256": "fe2b7ca481c3a11d9fe2f1af7cc8973ec202c9c55add310070d14111725334a6"
+      }
+    },
+    "cold.none": {
+      "measured": {
+        "source_request_sha256": "d296e93ebb18059c2e3101eade8cf0c47cabb99f188ac43b6e82fced387d1837",
+        "cpu_request_sha256": "d358c09c3bd625436feb0c4698382eb9bd7b04946075ea3ea5cc61f451067823",
+        "expected_render_sha256": "df0cdaf6cca7df27b816f20f74f1c52673aadd78f621404d4563a5873ae0ce47",
+        "expected_token_vector_sha256": "fe2b7ca481c3a11d9fe2f1af7cc8973ec202c9c55add310070d14111725334a6"
+      }
+    },
+    "warm.auto": {
+      "primer": {
+        "source_request_sha256": "6c21fae203f282f61d7fb70cd9615694beed0584d35229d323ec81ab5fd7ef8c",
+        "cpu_request_sha256": "dedc7d1c6e2f5c2a65845c04b91a9d176a9f7ff8ec2ded28b558951f70c3cbce",
+        "expected_render_sha256": "61acd7f9f990ba7f286b9f0889155dfd0f8963ac7574a8b45a8da6df176d4312",
+        "expected_token_vector_sha256": "6373ee2263b5b654f45661eeecf8ba8c9388ff6c94e78c233d2a90922d5dd07d"
+      },
+      "measured": {
+        "source_request_sha256": "22632110bec7a235012dee786549387f8b3974104abee03fb41136448091f7b4",
+        "cpu_request_sha256": "c3694e3a822954efc5eb5c6908beb96e49d72b008cc49bc4ad8dc2b3a6471ce7",
+        "expected_render_sha256": "df0cdaf6cca7df27b816f20f74f1c52673aadd78f621404d4563a5873ae0ce47",
+        "expected_token_vector_sha256": "fe2b7ca481c3a11d9fe2f1af7cc8973ec202c9c55add310070d14111725334a6"
+      }
+    },
+    "warm.none": {
+      "primer": {
+        "source_request_sha256": "6c21fae203f282f61d7fb70cd9615694beed0584d35229d323ec81ab5fd7ef8c",
+        "cpu_request_sha256": "dedc7d1c6e2f5c2a65845c04b91a9d176a9f7ff8ec2ded28b558951f70c3cbce",
+        "expected_render_sha256": "61acd7f9f990ba7f286b9f0889155dfd0f8963ac7574a8b45a8da6df176d4312",
+        "expected_token_vector_sha256": "6373ee2263b5b654f45661eeecf8ba8c9388ff6c94e78c233d2a90922d5dd07d"
+      },
+      "measured": {
+        "source_request_sha256": "5587a8752792dc43b5ba8f9ce26d7c058e4e861ad75148b864a0668bedf5677e",
+        "cpu_request_sha256": "73425ad8c0bb09aec7b35eac62e529e0c49d392cd824953ce6cf7e34d674ef81",
+        "expected_render_sha256": "df0cdaf6cca7df27b816f20f74f1c52673aadd78f621404d4563a5873ae0ce47",
+        "expected_token_vector_sha256": "fe2b7ca481c3a11d9fe2f1af7cc8973ec202c9c55add310070d14111725334a6"
+      }
+    },
+    "cold.none-final-cue": {
+      "measured": {
+        "source_request_sha256": "bf9fe35c68924e06e8b62392be3be8906e326ba422aab0dde44e81a73ae0aba9",
+        "cpu_request_sha256": "2004cf793d4c1aabcb8205e3af7613998ddd1d356f69ce74052aa18bf00e232a",
+        "expected_render_sha256": "6f34467e5f40e6e6647ffe1aead135b791eddd2382f2bf2ce6529d35f02025e2",
+        "expected_token_vector_sha256": "27009f50cf7ca9b22988304c890da5658d1136018683ec594abc097a7b5f5fd2"
+      }
+    },
+    "cold.none-no-catalog": {
+      "measured": {
+        "source_request_sha256": "1d9ac2da1eaff68bbf61f54f739f5e6e0b183eec46c903b7c459c01d6af37206",
+        "cpu_request_sha256": "7afa7e5b5cbea4d8cd38ac9c1d02435ae57cb8d3316f57af4acdbbb7d93b85e2",
+        "expected_render_sha256": "a6b940ff935e16db00ca980cc90557b60791d40eeabe14f01786053b34ed2783",
+        "expected_token_vector_sha256": "7e9dcdfc74fe18848c2bf17bfad28054511d53d6ca295267932103bfd8ede465"
+      }
+    },
+    "warm.none-final-cue": {
+      "primer": {
+        "source_request_sha256": "6c21fae203f282f61d7fb70cd9615694beed0584d35229d323ec81ab5fd7ef8c",
+        "cpu_request_sha256": "dedc7d1c6e2f5c2a65845c04b91a9d176a9f7ff8ec2ded28b558951f70c3cbce",
+        "expected_render_sha256": "61acd7f9f990ba7f286b9f0889155dfd0f8963ac7574a8b45a8da6df176d4312",
+        "expected_token_vector_sha256": "6373ee2263b5b654f45661eeecf8ba8c9388ff6c94e78c233d2a90922d5dd07d"
+      },
+      "measured": {
+        "source_request_sha256": "d22b0ed1b3b024011b4f7da4bfb6ef3f90d81c16f3e60f87d321b19ed5f05bb6",
+        "cpu_request_sha256": "ebd72f26a5bc29159617952c89cbefdf106ac7eeca2f885227190603c1e5473e",
+        "expected_render_sha256": "6f34467e5f40e6e6647ffe1aead135b791eddd2382f2bf2ce6529d35f02025e2",
+        "expected_token_vector_sha256": "27009f50cf7ca9b22988304c890da5658d1136018683ec594abc097a7b5f5fd2"
+      }
+    },
+    "warm.none-no-catalog": {
+      "primer": {
+        "source_request_sha256": "6c21fae203f282f61d7fb70cd9615694beed0584d35229d323ec81ab5fd7ef8c",
+        "cpu_request_sha256": "dedc7d1c6e2f5c2a65845c04b91a9d176a9f7ff8ec2ded28b558951f70c3cbce",
+        "expected_render_sha256": "61acd7f9f990ba7f286b9f0889155dfd0f8963ac7574a8b45a8da6df176d4312",
+        "expected_token_vector_sha256": "6373ee2263b5b654f45661eeecf8ba8c9388ff6c94e78c233d2a90922d5dd07d"
+      },
+      "measured": {
+        "source_request_sha256": "c5ff922b85b9494d5f532a051b536f71ccbb942b9431a8921585e4763e12db4a",
+        "cpu_request_sha256": "066ffab3050c04ad1183904bff7111f7f6d25cf555c3c4a77d3c2ef13bef3fbf",
+        "expected_render_sha256": "a6b940ff935e16db00ca980cc90557b60791d40eeabe14f01786053b34ed2783",
+        "expected_token_vector_sha256": "7e9dcdfc74fe18848c2bf17bfad28054511d53d6ca295267932103bfd8ede465"
+      }
+    }
+  },
+  "old_cuda_lane_rerun_still_pending": true,
+  "actual_generation_requests": 0,
+  "longest_admission_window_seconds": 172800,
+  "disk_minimum_bytes": 13455327232,
+  "total_deadline_per_arm_seconds": 1200,
+  "first_startup_observer_exit_log_sha256": "5b7e824ce89e570f8b5a3cccee37293c4b422b78a2fc3f622f847b23b08eb06e",
+  "tested_cpu_control_suites": 5,
+  "tested_original_4k_worker_suites": 4,
+  "cpu_offline_test_driver_sha256": "eda0e963695eacd18944c0c4ea0606d9469e9e60de666cdcccfa7d1af8bf2c51"
+}
