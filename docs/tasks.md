@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · grade closed LFM3 TTL/LRU drafts.**
+Reviewed eight exact limited streams. The single runnable TTLCache
+draft scored **4/34**. A bounded trim of three idle lab processes
+reduced their working sets by **87.2 MiB**, and the isolated
+grader ran in the observed memory window. [Exact results](../reports/2026-12-14-lfm3-ttl-archived-drafts-and-ram.md)
+
 **14 December · identify a batch difference in LFM3's warm replay.**
 Verified all sixteen original prompt traces and reconstructed both token
 vectors. Warm and cold evaluate different ranges at batch size 32.

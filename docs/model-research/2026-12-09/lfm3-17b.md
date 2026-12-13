@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**14 December · check TTL/LRU drafts across eight archived runs.**
+The two Q6 residency profiles closed the same malformed first fence.
+Only Q4 thinking off with the publisher sampler produced a runnable
+draft. It passed **4/34**, failing all 30 operation traces. The eight
+original final-answer outcomes retain their recorded limits.
+[Per-profile comparison and RAM measurement](../../../reports/2026-12-14-lfm3-ttl-archived-drafts-and-ram.md)
+
 **14 December · count the original prefill chunks.**
 The 89-token cold histories used **32, 32, 25** new tokens per chunk.
 Warm replay reused 45 tokens and processed **32, 12**. Both packages used

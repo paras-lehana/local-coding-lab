@@ -1,5 +1,10 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue archived coding checks and test scoped RAM recovery.**
+Grade the exact closed visible TTL/LRU drafts and record a one-shot
+working-set trim on the three verified idle lab observers.
+[Stream and memory evidence](../reports/2026-12-14-lfm3-ttl-archived-drafts-and-ram.md)
+
 **14 December · continue the matched cache investigation within available RAM.**
 Replayed only the tokenizer and audited the archived inference logs,
 then queued native controls that align warm and cold chunk boundaries.

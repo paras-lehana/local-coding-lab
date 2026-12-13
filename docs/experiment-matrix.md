@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**14 December · add exact LFM3 TTL/LRU draft outcomes.**
+The matrix has **2,318 sealed attempts across 1,891
+configurations**. Eight original requests now distinguish closed
+fences, syntax failures, runnable drafts and time to completion of a
+fence. [Current tables](../reports/2026-12-14-experiment-tables-lfm3-ttl-drafts-v1/index.md)
+· [Manifest](../reports/2026-12-14-experiment-tables-lfm3-ttl-drafts-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-lfm3-ttl-draft-adoption.json)
+
 **14 December · add exact LFM3 prompt chunk measurements.**
 The matrix has **2,310 sealed attempts across 1,891
 configurations**. Sixteen original requests now have chunk counts and

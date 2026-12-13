@@ -1,5 +1,11 @@
 # 2 December 2026 expanded model campaign
 
+**14 December · compare LFM3's early Python drafts.**
+Eight archived TTL/LRU runs include one executable draft scoring **4/34**.
+The Q6 residency comparison reached the same syntax-invalid first draft
+at different times. The native final-score checks retain their own
+conditions. [Archive and RAM evidence](../../../reports/2026-12-14-lfm3-ttl-archived-drafts-and-ram.md)
+
 **14 December · add the matched prompt-batching follow-up.**
 Sixteen LFM3 cache requests now have exact chunk counts. The single-
 token and suffix-aligned variants are queued for Q4, Q6 and QAD after

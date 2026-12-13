@@ -1,5 +1,11 @@
 # December articles, current leaders and next experiments
 
+**14 December · compare LFM3's early Python drafts.**
+Eight archived TTL/LRU runs include one executable draft scoring **4/34**.
+The Q6 residency comparison reached the same syntax-invalid first draft
+at different times. The native final-score checks retain their own
+conditions. [Archive and RAM evidence](../../../reports/2026-12-14-lfm3-ttl-archived-drafts-and-ram.md)
+
 **14 December · verify LFM3 warm and cold batch boundaries.**
 The archive has the same 89-token sequence in both arms. Warm used two
 new prompt chunks and cold used three. The single-token and aligned-
@@ -64,7 +70,7 @@ balances, validation precedence and request preservation after rejection.
 
 ## Current state and next run
 
-There are **58/58 native-response checkpoints**, **2,310 sealed attempts**
+There are **58/58 native-response checkpoints**, **2,318 sealed attempts**
 and **1,891 configurations**. All 58 expanded checklists retain open cases.
 The primary compact Qwen context observer recorded **474 samples**, a
 **4.91 GiB** peak against **6 GiB** required, and zero launches. The
