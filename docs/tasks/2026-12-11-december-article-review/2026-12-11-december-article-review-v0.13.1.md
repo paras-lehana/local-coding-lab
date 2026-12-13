@@ -2,6 +2,16 @@
 
 ## Latest status and resume order
 
+**13 December, 21:30 IST.** Audited six archived count requests for
+the 120-record ledger. The three failed GLM runs referred to record
+242, which was the last tool-added line number. Kimi saw two ledger
+copies and did not provide a count explanation. The four new packet
+conditions per profile isolate numbering and blank separators. Replay
+the original and plain-file variants on the same restored model and
+runtime first, checking first-turn count and format. Then run the two
+compact variants and repeat the winning transport on the full two-turn
+history fixture. [Prepared packets and exact evidence](../../../reports/2026-12-13-ledger-record-count-line-number-ablation.json)
+
 **13 December, 21:23 IST.** The raw history audit reproduced all 30
 archived outcomes byte for byte. Seven model checklists now link the
 measured long-context evidence. The Qwen4 editor checklist points to

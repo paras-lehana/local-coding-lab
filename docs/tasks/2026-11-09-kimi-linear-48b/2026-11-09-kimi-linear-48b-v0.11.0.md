@@ -1,5 +1,11 @@
 # Kimi-Linear-48B-A3B: historical model record
 
+**13 December · inspect duplicate ledger delivery.** The exact count
+request held two copies of the numbered 120-record ledger. Kimi
+reported 242, with no recorded explanation for the count. Keep both
+copies when testing the rendering format. Compare one copy separately
+to test duplication. [Request and count evidence](../../../reports/2026-12-13-ledger-record-count-line-number-ablation.json)
+
 **13 December · regrade the original tool-history wire.**
 The f16-KV run at 17,277 native input tokens recovered all six facts and
 reported 242 records on the 120-record fixture.

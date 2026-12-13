@@ -90,12 +90,16 @@ JSON keys, a fresh runtime read and the correct read inventory.
   returned the correct count and 6/6 facts in **1,177.59 s** and recovered
   from a misspelled Claude path. The archive has no 640-record completion
   for either of these checkpoints.
-- **What full marks hide.** Four GLM runs and Kimi returned 242 or 243
+- **What full marks hide.** Three GLM runs and Kimi returned 242 or 243
   instead of 120 while answering all six follow-up facts. Qwen3-Coder
   30B answered the facts in **96.62 s** and omitted READY and its read
   inventory. None of the completed runs retried the unavailable ledger.
   Recovery from that particular error and recall with the ledger
-  omitted remain separate tests.
+  omitted remain separate tests. The 120-record file had 242 physical
+  lines. All three failed GLM count requests contained one exact ledger
+  return, and their recorded explanations referred to a record numbered
+  242. The Kimi request carried two copies and had no recorded explanation
+  for its count. [Four transport controls for each of six profiles](2026-12-13-ledger-record-count-line-number-ablation.json)
 
 The 640-record cases are a two-turn controlled retrieval test. The next
 live comparison should retain the same source bytes, carryover message

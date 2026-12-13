@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · trace the ledger count errors.** Rechecked six exact
+native count requests. The frozen file had 120 records on 242 physical
+lines. The three failed GLM profiles each saw one numbered copy and
+referred to a nonexistent record 242. Kimi saw two copies. Prepared
+**24 matched packets** varying line prefixes and blank separators.
+Removing line prefixes alone saves **1,102 request bytes per ledger
+copy**. Native token counts and answers remain open.
+[Archive and preflight evidence](../reports/2026-12-13-ledger-record-count-line-number-ablation.json)
+
 **13 December · reconcile exact native history with eight checklists.**
 The offline verifier reproduced all 30 archived runs byte for byte.
 Seven long-context checklist entries now link the exact evidence. The

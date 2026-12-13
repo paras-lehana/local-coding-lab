@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · test the file transport behind a wrong count.** Verify
+the exact archived response and the file returned by the tool. Stage
+separate numbering and separator changes while preserving the record
+lines, all three factual markers, other sources and original request
+settings. [Checked archive and four controls per profile](../reports/2026-12-13-ledger-record-count-line-number-ablation.json)
+
 **13 December · verify and publish missing checklist evidence.** Rerun
 the original history audit and bind the reproduced results to seven
 context checklists. Preserve both the actual saved-code grade and the
