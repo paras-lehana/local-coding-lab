@@ -1,0 +1,39 @@
+{
+  "schema": "compact-vision-capacity-closeout-and-indic-handoff-v1",
+  "model": "Qwen3.5-0.8B",
+  "vision": {
+    "status": "capacity-deferred",
+    "plan_sha256": "e0df2d9ef586a1c16d23997056cbb60d6323976520e53323949be9466c247198",
+    "terminal_sha256": "92f2013a68d4be475ec3e6e3e725e51b872608f39ebb8695bd7c2930da78b744",
+    "terminal_observer_exited": true,
+    "planned_quants": [
+      "Q6_K",
+      "Q8_0"
+    ],
+    "native_attempts": 0,
+    "accuracy": null,
+    "required_ram_gib": 6.5,
+    "required_commit_gib": 12,
+    "records_sha256": "3066ba4801fd4262e48916ac7d54441fca30777121dbe5586ccc294c4de06367",
+    "sample_count": 900,
+    "first_sample": "2026-12-13T13:15:02.672599+05:30",
+    "last_sample": "2026-12-13T15:14:56.116558+05:30",
+    "minimum_available_ram_gib": 1.323334,
+    "maximum_available_ram_gib": 2.488289,
+    "qualifying_samples": 0
+  },
+  "indic_successor": {
+    "status": "active-admission-poll",
+    "plan_sha256": "132d0912141268c90c2770daf384f4610302ff16b65fcadcce4c8957b341ce64",
+    "predecessor_validation_sha256": "3d9ad07b74d6630c93b3c07ace8d2754d073968cc6c13392671db09f53608f86",
+    "native_attempts_seen": 0,
+    "first_sample": "2026-12-13T15:15:08.492453+05:30",
+    "last_sample_at_check": "2026-12-13T15:17:16.516145+05:30",
+    "planned_job_count": 12,
+    "planned_case_count": 44,
+    "thinking_budget_tokens": 256,
+    "required_ram_gib": 6,
+    "required_commit_gib": 12,
+    "required_disk_bytes": 13455327232
+  }
+}

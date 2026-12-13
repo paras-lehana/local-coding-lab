@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · close the compact vision wait and verify the Indic handoff.**
+Qwen3.5-0.8B vision reached a maximum of 2.49 GiB available RAM across
+900 samples against 6.5 GiB required. Q6 and Q8 vision remain unscored
+and the observer exited. The next Q6/Q8 Indic observer accepted that
+terminal receipt and began polling at its existing 6 GiB entry floor.
+[Verified handoff](../reports/2026-12-13-compact-vision-capacity-closeout-and-indic-handoff.json)
+
 **13 December · verify occupied context across four model families.**
 Regraded 68 terminal replies across 18 settings against the frozen
 context fixture. Seventeen passed all four cases. At 4,118 tokens the
