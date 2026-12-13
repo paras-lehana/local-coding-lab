@@ -86,6 +86,21 @@ def completed_response(body):
     }
 
 
+def matches_file_return(parts: tuple[str, ...], path: str, expected: str) -> bool:
+    """Match the exact plain-text or wrapped file body sent to the model."""
+    for part in parts:
+        if part == expected:
+            return True
+        try:
+            wrapped = json.loads(part)
+        except ValueError:
+            continue
+        if (isinstance(wrapped, dict) and wrapped.get("path") == path
+                and wrapped.get("content") == expected):
+            return True
+    return False
+
+
 def match_deliveries(messages, prompt, expected, server_reads, read_returns=None):
     user_index = next((idx for idx in range(len(messages) - 1, -1, -1)
                        if messages[idx]["role"] == "user"), None)
@@ -113,20 +128,13 @@ def match_deliveries(messages, prompt, expected, server_reads, read_returns=None
         if message["role"] == "tool":
             identifier = message.get("tool_call_id")
             path = in_history.get(identifier)
-            if path is not None and read_returns is not None:
-                read_returns.append((identifier, path, tuple(text_parts(message))))
-            if path not in expected:
+            if path is None or (path not in expected and read_returns is None):
                 continue
-            for part in text_parts(message):
-                if part == expected[path]:
-                    reads.add(path)
-                    continue
-                try:
-                    wrapped = json.loads(part)
-                except ValueError:
-                    continue
-                if isinstance(wrapped, dict) and wrapped.get("path") == path and wrapped.get("content") == expected[path]:
-                    reads.add(path)
+            parts = tuple(text_parts(message))
+            if read_returns is not None:
+                read_returns.append((identifier, path, parts))
+            if path in expected and matches_file_return(parts, path, expected[path]):
+                reads.add(path)
     return attachments, reads
 
 

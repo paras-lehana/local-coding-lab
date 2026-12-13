@@ -97,6 +97,46 @@ class EditorRereadTests(unittest.TestCase):
         self.capture(7, [self.first, self.question], "stop", self.answer)
         self.assertFalse(self.grade(7)["verified_reread_and_answer"])
 
+    def test_stale_later_read_blocks_freshness_credit(self):
+        earlier = self.chain()
+        later_call = deepcopy(self.call) | {"id": "read-current-again"}
+        self.capture(6, earlier, "tool_calls", calls=[later_call])
+        later_return = self.returned | {"tool_call_id": "read-current-again", "content": "Label: old-oak\n"}
+        self.capture(7, [*earlier, {"role": "assistant", "tool_calls": [later_call]}, later_return],
+                     "stop", self.answer)
+        proof = self.grade(7)
+        self.assertTrue(proof["exact_answer"])
+        self.assertTrue(proof["new_rule_tool_return_in_final_request"])
+        self.assertFalse(proof["latest_rule_tool_return_matches"])
+        self.assertFalse(proof["verified_reread_and_answer"])
+
+    def test_fresh_later_read_supersedes_earlier_stale_return(self):
+        earlier = self.chain()
+        earlier[-1] = self.returned | {"content": "Label: old-oak\n"}
+        later_call = deepcopy(self.call) | {"id": "read-current-again"}
+        self.capture(6, earlier, "tool_calls", calls=[later_call])
+        later_return = self.returned | {"tool_call_id": "read-current-again", "content": json.dumps({
+            "path": self.packet["rule"], "content": self.rule.decode(),
+        })}
+        self.capture(7, [*earlier, {"role": "assistant", "tool_calls": [later_call]}, later_return],
+                     "stop", self.answer)
+        self.assertTrue(self.grade(7)["verified_reread_and_answer"])
+
+    def test_conflicting_returns_for_one_call_block_freshness_credit(self):
+        earlier = self.chain()
+        stale = self.returned | {"content": "Label: old-oak\n"}
+        self.capture(6, [*earlier[:-1], stale, self.returned], "stop", self.answer)
+        proof = self.grade()
+        self.assertTrue(proof["exact_answer"])
+        self.assertTrue(proof["conflicting_latest_rule_tool_returns"])
+        self.assertFalse(proof["verified_reread_and_answer"])
+
+    def test_identical_repeated_return_for_one_call_remains_valid(self):
+        self.capture(6, [*self.chain(), self.returned], "stop", self.answer)
+        proof = self.grade()
+        self.assertFalse(proof["conflicting_latest_rule_tool_returns"])
+        self.assertTrue(proof["verified_reread_and_answer"])
+
     def test_duplicate_json_fields_cannot_pass(self):
         repeated = self.answer[:-1] + ', "current_rule_label": "current-pine"}'
         self.capture(6, self.chain(), "stop", repeated)

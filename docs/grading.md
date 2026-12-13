@@ -56,8 +56,11 @@ rule, and the actual request and response bodies. Pass `--wire`, `--first`,
 `--last`, `--initial-request`, `--packet`, `--fresh-rule`, and `--output`.
 The first and last indices are inclusive and cover only the changed-rule
 question and its tool continuations. The verifier requires a backend-issued
-read in that window, exact source bytes in the final request, and an exact
-two-field JSON answer. Exit code 2 means that a verified receipt has an
+read in that window, exact source bytes in the latest bound rule return in
+the final request, and an exact two-field JSON answer. A stale later return
+or contradictory returns under the latest call ID prevent a passing grade.
+The receipt records any exact delivery, latest-return match, and answer
+accuracy separately. Exit code 2 means that a verified receipt has an
 incomplete or incorrect result. The changed-rule second-save grade is part
 of the separate Canvas exercise.
 [Control results](../reports/2026-12-13-qwen4-continue-reread-verifier.json)

@@ -2,6 +2,15 @@
 
 ## Latest status and resume order
 
+**13 December, 21:06 IST.** The earlier separate 1 GiB Q6 admission
+window ended with **177 samples**, a **4.17 GiB** peak and zero
+requests. The primary LFM3 comparison and both compact Qwen successors
+remain live. For the pending Qwen4 editor replay, the follow-up grader
+now distinguishes an exact rule anywhere in the final prompt from the
+latest bound read. Later stale bytes and contradictory returns of the
+latest call fail the freshness check. Authored wire controls reproduced
+both false passes before the change. [LFM3 closeout](../../../reports/2026-12-13-lfm3-telemetry-safe-observer-window-closeout.json) · [Grading rules](../../grading.md)
+
 **13 December, 20:57 IST.** The Q6 warm observer had returned early
 with a queue-advance message. The primary scope was still sampling.
 A read-only probe caught its short NVIDIA telemetry child. The

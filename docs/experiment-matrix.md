@@ -5,7 +5,7 @@ submitted JSON Schema. It independently retains **3/9 facts and 0/8
 grounded citations** and fails the frozen inventory and missing-source
 checks. The extension preserves all **2,083** previous attempts and
 **33** table pages. The current counts are **2,084 attempts and 1,887
-configurations**. [Current tables](../reports/2026-12-13-experiment-tables-qwen3-typed-final-v1/index.md) · [Adoption receipt](../reports/2026-12-13-qwen3-typed-final-matrix-adoption.json)
+configurations**. [Current tables](../reports/2026-12-13-experiment-tables-qwen3-typed-final-v1/index.md) · [Page manifest](../reports/2026-12-13-experiment-tables-qwen3-typed-final-v1/manifest.json) · [Adoption receipt](../reports/2026-12-13-qwen3-typed-final-matrix-adoption.json)
 
 **13 December · add two compact Qwen3 Q4 closing cues.** Both delivered
 complete JSON with **3/9 facts and 0/8 grounded citations**, and both

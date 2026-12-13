@@ -1,5 +1,16 @@
 # Task log — Local Coding Lab
 
+**13 December · correct the editor's changed-rule grader.** Authored
+wire captures reproduced two false passes. In one capture, a later
+tool read returned stale bytes after an exact read. In the other, the
+same tool call ID had contradictory returns. Both now fail freshness
+credit. A later unambiguous current read and an identical repeated
+return still qualify. The smaller LFM3 observer ended its **177-sample**
+window at a **4.17 GiB** peak, with zero native requests. The primary
+and both downstream observers were live after closure.
+[Current matrix](experiment-matrix.md) now links its exact page manifest.
+[Grading rules](grading.md) · [LFM3 closeout](../reports/2026-12-13-lfm3-telemetry-safe-observer-window-closeout.json)
+
 **13 December · keep the Q6 observer alive through telemetry.** The
 earlier warm observer exited, while the primary LFM3 process was
 still sampling RAM. A passive probe caught its temporary `nvidia-smi`

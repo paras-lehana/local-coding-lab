@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · grade the newest verified rule read in Continue.**
+An authored replay with current bytes followed by a stale result
+now fails the changed-rule check. The grader also rejects
+contradictory returns under one call ID. A later fresh read can
+supersede stale history. These are wire controls for the pending
+live reread. [Changed-rule grading](../../grading.md)
+
 **13 December ? archived default-high coding replies.** The four-expert
 GPU launch began 9/12 answers and completed 8/12. Seven passed every
 fixture check. The observed median first visible answer was 316.48 seconds,

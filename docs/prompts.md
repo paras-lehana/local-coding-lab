@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · prevent stale tool results from passing the reread.**
+Preserve the edited-rule question, exact final JSON and backend-issued
+read evidence. Grade the latest bound source return and record when a
+tool call has conflicting returns. Four authored controls cover stale
+and fresh ordering, conflicting copies and identical retransmission.
+[Updated grader](../scripts/verify_editor_reread.py)
+
 **13 December · recover a false handoff signal.** Verify the first
 observer's exit against the primary process and its sample stream.
 Treat a temporary subprocess as a reason to wait. The next native
