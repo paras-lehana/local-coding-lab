@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · put the exact 12K Qwen4 checkpoint replay in the live queue.**
+Verified both commands, retained all 25 hardware stopping records and
+kept a fresh zero-checkpoint arm. The observer binds to the live
+worker-pool process and requires its terminal receipt and fresh memory
+admission before any native load. Context grading, first-visible time,
+token reuse and the 20-minute score window are recorded separately.
+[Registration and offline controls](../reports/2026-12-13-qwen4-12267-checkpoint-live-queue.json)
+
 **13 December · verify the earlier occupied-context replies and prepare the next rung.**
 Replayed the grading on 68 exact response captures with their archived
 prompt and response hashes. Compared a fixed q8_0 placement pair and a

@@ -313,6 +313,12 @@ source checks did not start an inference engine or download weights.
 | Strata Qwen4 v3 | New **0.2.30** publishes Compact/Balanced v3 and can select its main engine for out-of-VRAM packs on NVIDIA. The publisher's comparison changes the pack and route together. Compact v3 + Q4 lookup requires at least **37.44 GiB** free including the existing reserve, before runtime or scratch. Windows main-engine package closure is pending. | Pin the next engine and full pack/table manifest. Establish a same-pack route pair only if both routes admit it. Hold the table constant for a v2/v3 quality pair where the same route supports both. If either cannot load, compare the complete deployments in separate rows. Keep drafting and approximate routing off for the first pair. [Release](https://github.com/Niko1221/Strata/releases/tag/v0.2.30) · [Publisher files](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata/tree/7075570aadec5c33168c9295521d032bc2b83c48) |
 | Qwen4 higher precision, Inkling, Bonsai | The ggml-org tree still has Q2/Q4/Q8, with no Q6 shard. Unsloth Q6 is available. Its Q6_K_XL pair needs **61.13 GiB** free including reserve before any scratch. A trunk-only **40.86 GiB** transfer requires the exact target table already verified locally. | Test lookup precision and trunk precision separately. Run Inkling's conventional higher quant at the released three passes and Q2_0 Bonsai on stock before the 5.4 GB custom route or any fine-tune. Keep the Hindi literal and the failed-read recovery in both comparisons. |
 
+**12K Qwen4 queue update.** The four-checkpoint test and fresh
+zero-checkpoint control are now registered behind the worker-pool
+observer. The 12K fixture's four requests and limits are fixed. The
+earlier two-checkpoint and extra-residency trials still need admission.
+[Observed queue registration](../../../reports/2026-12-13-qwen4-12267-checkpoint-live-queue.json)
+
 ### Strata Windows staged comparison
 
 The 0.2.30 Ed25519 feed verifies against the pinned release key. The

@@ -1,0 +1,102 @@
+{
+  "schema": "qwen4-12267-checkpoints-observer-registration-v1",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "outcome": "live-waiting-for-exact-predecessor",
+  "controller_registered": true,
+  "observer_pid": 76472,
+  "observer_created_epoch": 1797155742.8285933,
+  "plan_sha256": "afbbc86ac84e2d427a109a08d08eb17bfd724012223fe9d5a51d97e658e42952",
+  "observer_marker_sha256": "d610917c185674f788c228e59e8b7e624801bcfd7faa0392f3d143e1b8bc453b",
+  "predecessor_observer_pid": 76888,
+  "predecessor_plan_sha256": "c41eefc43ce1a831412d1680a567b4201494301949ac18a3a7176ac73b07c4f5",
+  "predecessor_marker_sha256": "6210ff230b99d827ee8e9b59ac836e4fc28fae37daaa7a649bc651e1dc67eea6",
+  "method_preflight": "reports/2026-12-13-qwen4-12267-checkpoint-spacing-preflight.json",
+  "preflight_sha256": "4f872ab5002d9ff020d6961062079b532ebfc7addcf43b6e9a752f4bfcb472d3",
+  "controller_sha256": "0605d8bd64fc6c7461bb097a196f23764023b4d74c01abeea1bcb60f7993d31d",
+  "controls_receipt_sha256": "38d3c0d0aa5b78ace092bf97bdac8352e9de9fd4eee8eb044e978e640f880b81",
+  "offline_check_passes": [
+    "pinned archived prompts and fixture",
+    "exact commands with unchanged memory limits and 25 retained stops",
+    "successor refuses dispatch while original observer is alive",
+    "exact token collection and interior common prefix",
+    "repeat drift and no-op edit rejected",
+    "late arm remains unscored in the matched comparison",
+    "cross-arm tokenizer change rejected",
+    "RAM and commit floors enforced separately"
+  ],
+  "native_requests_seen": 0,
+  "execution_order": [
+    "cp4-spacing1024",
+    "cp0-current-control"
+  ],
+  "requests_per_arm": [
+    "cold",
+    "repeat",
+    "middle-edit",
+    "omitted-history"
+  ],
+  "original_request_hashes": {
+    "cold": "785571836a7f177cc2d526f1aefe249c7b2478132e19a0334654752dedff2334",
+    "repeat": "7213445a5c8ebe2a5d75a53076156172d1225f4775175e4bc41bd98cd0a3c2bc",
+    "middle-edit": "37caa92722462c264625db2ffa7079757627c724fe52de9ca0554c0c0d366092",
+    "omitted-history": "b568001339900d1ba4ff2b98e8da381fd65a242b835142601f16da0826bd1eca"
+  },
+  "score_window_seconds": 1200,
+  "case_deadline_seconds": 2400,
+  "native_job_deadline_seconds": 10000,
+  "working_set_ceiling_gib": 4.0,
+  "admission_and_stop_limits": {
+    "load_min_ram_free_gib": 10.0,
+    "load_min_commit_available_gib": 12,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "verified_profiles": {
+    "cp4-spacing1024": {
+      "command_sha256": "23326fa74c6b35b837ffc0de4ed53501713b364ab9c749a273dbf53a1dc215c8",
+      "job_helper_sha256": "467a55c532c2a884af1ec3040f9906857c116d5d31d564c103cc25a237ace494",
+      "closed_baseline_sha256": "c3a412d013cc4bf157e1202c2e1262aa639a5c867920d29c596bf652db1c8064",
+      "load_and_stop_limits": {
+        "load_min_ram_free_gib": 10.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "cpu_runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+      "actual_input_counts": {
+        "cold": 12267,
+        "repeat": 12267,
+        "middle-edit": 12267,
+        "omitted-history": 67
+      }
+    },
+    "cp0-current-control": {
+      "command_sha256": "c74a60d2ab3f8d4b60f6a3c79a916409b7ca2fcd3791a5556d700a7b7a0f1aae",
+      "job_helper_sha256": "467a55c532c2a884af1ec3040f9906857c116d5d31d564c103cc25a237ace494",
+      "closed_baseline_sha256": "c3a412d013cc4bf157e1202c2e1262aa639a5c867920d29c596bf652db1c8064",
+      "load_and_stop_limits": {
+        "load_min_ram_free_gib": 10.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "cpu_runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+      "actual_input_counts": {
+        "cold": 12267,
+        "repeat": 12267,
+        "middle-edit": 12267,
+        "omitted-history": 67
+      }
+    }
+  },
+  "interpretation": "One checkpoint comparison with separate fresh closures. The prior two-checkpoint and extra-residency trials remain pending. No live editor reads or new scores are represented."
+}

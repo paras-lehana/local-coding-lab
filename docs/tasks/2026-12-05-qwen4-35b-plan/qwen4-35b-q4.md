@@ -1,5 +1,14 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · register the 12,267-token checkpoint pair.** The observer
+is waiting behind the existing serial queue. It will keep the 16,384-token
+CPU slot, q8_0 K and V, 4 GiB working-set ceiling and the original four
+requests. The four-checkpoint run is followed by a fresh zero-checkpoint
+control. The controller verifies the unchanged prefix by native token ID,
+then measures reuse, time to visible output, edited-rule accuracy and
+the omission check.
+[Live registration](../../../reports/2026-12-13-qwen4-12267-checkpoint-live-queue.json)
+
 **13 December · regrade three occupied CPU context rungs.** The 4,066,
 6,144 and 12,267-token runs passed all four fixture cases each. The
 12,267-token cold turn took 1,160.89 s on the wire and the edit took

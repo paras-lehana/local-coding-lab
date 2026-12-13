@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · queue the matched Qwen4 12K checkpoint comparison.**
+The live observer is bound to the exact worker-pool predecessor and
+its upstream closures. It will run four checkpoints at 1,024-token
+spacing, then a fresh zero-checkpoint control with the same four
+requests. Both retain the 10 GiB RAM and 12 GiB commit entry floors.
+Eight offline controls passed. No Qwen4 request was sent.
+[Live registration](../reports/2026-12-13-qwen4-12267-checkpoint-live-queue.json)
+
 **13 December · close the compact vision wait and verify the Indic handoff.**
 Qwen3.5-0.8B vision reached a maximum of 2.49 GiB available RAM across
 900 samples against 6.5 GiB required. Q6 and Q8 vision remain unscored
