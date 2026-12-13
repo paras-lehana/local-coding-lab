@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · verify the compact Qwen thinking toggle.** Eleven paired
+offline renders isolate the open versus closed thinking suffix. Two
+questions also reproduce identical bytes under three named efforts.
+Registered 44 Q6 and Q8 native requests for Hindi, Hinglish and frozen
+code after the vision comparison.
+[Matched controls and queue](../reports/2026-12-13-qwen35-0p8b-indic-and-bounded-thinking-queue.md)
+
 **13 December · publish archived route measurements in the matrix.** Bound
 seven wire reviews to the exact earlier configurations. Four new columns
 preserve path exposure, route order, acknowledged source returns and

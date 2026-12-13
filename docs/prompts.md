@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · advance the language and effort checklist.** The owner
+wants native coverage for Hindi and real differences between thinking
+settings. The compact Qwen template changes only its generation suffix
+under the boolean switch. The checked effort names leave the thinking-on
+renders identical. Queued the bounded comparison across both weights.
+Native answers and grades remain pending.
+[Measured template behavior and registered scope](../reports/2026-12-13-qwen35-0p8b-indic-and-bounded-thinking-queue.md)
+
 **13 December · continue the verified model checklist.** The owner wants
 the full configuration matrix to reflect completed checks while the
 native comparisons wait for RAM. Adopted seven archived file-route

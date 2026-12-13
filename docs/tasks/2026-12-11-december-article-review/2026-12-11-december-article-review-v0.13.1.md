@@ -46,6 +46,13 @@ package-cache bodies. The same diagnostic screenshot and omission control
 are bound for Q6 and Q8. Native admission requires 6.5 GiB RAM.
 [Projector and screenshot queue](../../../reports/2026-12-13-qwen35-0p8b-vision-projector-and-queue.md)
 
+Both compact weights also have a queued off/on comparison on the eight
+Indic questions and three earlier code requests. Offline template checks
+show that the boolean changes the generation suffix. The checked low,
+high and xhigh labels render identically. The live ON arm requests a
+256-token reasoning budget, with 6 GiB available RAM required at entry.
+[Exact thinking and Indic controls](../../../reports/2026-12-13-qwen35-0p8b-indic-and-bounded-thinking-queue.md)
+
 1. **Qwen4 stays first for the owner's actual workflow.** Use the saved edit
    as the baseline. Finish the changed-rule save before Copilot and the
    Canvas task. In the same slot, hold source, output allowance and deadline
