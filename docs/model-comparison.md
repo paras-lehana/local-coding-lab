@@ -1,5 +1,11 @@
 # Current model comparison
 
+**14 December · complete Gemma 3 4B QAT's two deep cases.**
+The GPU35 reply handled the long chain and disconnected cycle, for
+**2/4** complete checks. The wide DAG and Unicode still failed.
+All seventeen archived deployments now have four-case verdicts.
+[Recovered cases](../reports/2026-12-14-gemma-dependency-depth-recovery.md)
+
 **14 December · check dependency resolution on deeper graphs.**
 Qwen4 Q4 high passed all four cases. Qwen3 4B Instruct Q6 passed
 three and raised a false cycle on the wide acyclic graph with

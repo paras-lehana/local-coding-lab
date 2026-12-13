@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · recover Gemma's long-chain and disconnected-cycle verdicts.**
+Both fresh isolated guests passed under the longer fuel allowance.
+The original Gemma reply scored 2/4 overall. All seventeen archived
+dependency replies now have complete supplemental results.
+[Recovery report](../reports/2026-12-14-gemma-dependency-depth-recovery.md)
+
 **14 December · expand the archived dependency benchmark.**
 Grade the unchanged replies from seventeen deployments on depth,
 frontier order, Unicode and disconnected cycles. Preserve the original

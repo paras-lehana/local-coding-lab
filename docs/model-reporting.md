@@ -1,5 +1,11 @@
 # Evidence records for every model
 
+**14 December · finish Gemma's previously unscored graph cases.**
+The QAT common coding checklist now cites the exact 2/4 supplemental
+result. Its frozen grade and broader model checklist retain their
+separate status.
+[Recovered cases and model pins](../reports/2026-12-14-gemma-dependency-matrix-adoption.json)
+
 **14 December · grade the archived dependency replies at scale.**
 Common coding checklists now cite exact deep-chain, mutable-input,
 frontier and disconnected-cycle findings. Individual clean cases

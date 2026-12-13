@@ -1,5 +1,10 @@
 # Dependency resolution at realistic graph depth
 
+**Follow-up.** The two initially unscored Gemma cases subsequently passed.
+Gemma finished at **2/4** and all seventeen replies have complete verdicts.
+The table below records the original supplemental review.
+[Recovered cases and updated total](2026-12-14-gemma-dependency-depth-recovery.md)
+
 Qwen4 35B Q4 high passed all four additional dependency cases.
 Qwen3 4B Instruct Q6 handled the 1,250-task chain, Unicode ordering and
 the disconnected cycle. It raised a false cycle when duplicate

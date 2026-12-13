@@ -2,6 +2,12 @@
 
 ## Latest status and resume order
 
+**14 December · close the seventeen-reply dependency supplement.**
+Gemma 3 4B QAT's exact reply passed both recovered deep cases,
+for 2/4 overall. The compact output replay is still first in the
+native queue, ahead of Qwen4's editor/cache and the LFM3 trials.
+[Recovered Gemma cases](../../../reports/2026-12-14-gemma-dependency-depth-recovery.md)
+
 **14 December · stress the archived dependency answers.**
 Qwen4 Q4 high handled four additional graph cases. Qwen3 4B
 Instruct Q6 handled the deep chain, Unicode and the disconnected

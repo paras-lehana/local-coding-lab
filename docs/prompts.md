@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**14 December · resume the remaining Gemma cases under the native RAM wait.**
+An available RAM window admitted both exact long-graph runs. Recorded
+the missing verdicts, the intact earlier scores and the unchanged
+native queue.
+[Recovery report](../reports/2026-12-14-gemma-dependency-depth-recovery.md)
+
 **14 December · continue testing archived replies while native RAM is tight.**
 Reused the exact original model replies for a fixed dependency graph
 supplement. The isolated grades distinguish caller mutation, false
