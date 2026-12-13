@@ -20,6 +20,7 @@ reports**. **Zero expanded checklists are complete.**
 | Broad coding and strict SQL | **Recursive Flint UD-IQ3_XXS** returned passing code on **11/12** frozen tasks. **GPT-OSS 20B medium** returned raw SQLite that passed **20/20**. Qwen4 also passed **20/20** behavior checks after extracting the unchanged SQL from its fence. [Coding comparison](../../model-comparison.md) · [SQL behavior and format](../../../reports/2026-12-12-sql-islands-source-and-behavior-cross-model.json) | Flint's CSV hit the output ceiling. The SQLite result covers one question. |
 | Public workflow suite | **Gemma 4 26B A4B QAT** scored **57/60**. [Workflow comparison](../../model-comparison.md) | The suite differs from the live editor and private instructions cohorts. |
 | Occupied context | **Qwen3-8B Q4**, GPU q4 KV, passed **7/7 facts and 6/6 mappings** at **29,666 actual input tokens**, including a changed rule. Qwen4 passed the separate **12,267-token** CPU cohort. [Qwen3-8B](../../../reports/2026-12-05-qwen3-8b-q4-ws4p5-gpuq4kv-context29k-replay.json) · [Qwen4](../../../reports/2026-12-10-qwen4-q4-cpu16k-occupied-closed.json) | Both tests supplied sources. Retrieval and edited-file rereads must be measured in the client. |
+| Screenshot-to-JSON | **Qwen4-35B-A3B Q4_K_M** returned raw JSON with **12/12** fields and the hidden commit null. **Gemma 3 12B QAT** decoded the exact same PNG and got **10/12** expected fields inside its original fence, with two extra rows. [Matched image and omission records](../../../reports/2026-12-13-archived-native-screenshot-delivery.json) | Both omission responses failed exact JSON. The runtimes used different placements, so total elapsed times are deployment observations. |
 | Small footprint and quick controls | **Bonsai 2.5 PTQ1_0** scored **8/9 facts, 7/8 citations** and, separately, **34/34** frozen TTL/LRU checks. **LFM3-1.7B Q4** returned exact warm READY in **0.406 s** in its short qualification. [Bonsai](../2026-12-05-qwen4-35b-plan/bonsai-2.5.md) · [LFM3](../../../reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json) | Bonsai accepted NaN in an extra check and altered a Devanagari literal. LFM3's file-workflow finals remain weaker than its greetings. |
 
 ### Additions to the experiment order
@@ -45,6 +46,11 @@ projector fits after reclaiming one expired download sample and four exact
 package-cache bodies. The same diagnostic screenshot and omission control
 are bound for Q6 and Q8. Native admission requires 6.5 GiB RAM.
 [Projector and screenshot queue](../../../reports/2026-12-13-qwen35-0p8b-vision-projector-and-queue.md)
+
+The old vision collector recognizes one encoder log format. Offline review
+confirmed the batched format in both reference runs. Review the isolated log
+and completed decode batches at compact vision closeout before interpreting
+a null grade. [Decode review](../../../reports/2026-12-13-archived-native-screenshot-delivery.json)
 
 Both compact weights also have a queued off/on comparison on the eight
 Indic questions and three earlier code requests. Offline template checks

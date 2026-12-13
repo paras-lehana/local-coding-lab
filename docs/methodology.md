@@ -31,6 +31,16 @@ has provisional Codex-assessed scores and isolated code checks; it is not a lead
 
 ## Freeze inputs before asking the model
 
+For screenshot probes, verify the PNG bytes in the request and reassemble the
+terminal SSE answer before grading. Apply `scripts/review_media_log.py` to the
+isolated native request log. The batched server and the older per-slice helper
+emit different encoder messages. A media batch contributes tokens only when
+its matching decode-completion record is present. Keep the decoder count
+distinct from the prompt token delta, which includes text wrapper tokens.
+The omission arm requires zero media activity in the same kind of log slice.
+Then grade exact JSON, field values, extra rows and missing-value handling.
+[Verified screenshot pair](../reports/2026-12-13-archived-native-screenshot-delivery.json)
+
 **Root-only API file discovery.** The owned file-probe controller accepts
 `--root-only` to omit the `Available paths` list. The frozen question still
 names `AGENTS.md`; the same six files are available only through `read_file`.

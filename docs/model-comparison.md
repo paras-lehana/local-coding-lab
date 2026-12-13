@@ -1,5 +1,15 @@
 # Current model comparison
 
+**13 December · verify screenshot delivery before grading.** Both native
+engines received the same PNG bytes and their omission controls decoded
+zero image tokens. Qwen4 Q4 decoded **882 image tokens**, returned raw JSON
+with **12/12 fields**, and left the hidden commit null. Gemma 3 12B QAT
+decoded **256 image tokens** and returned fenced JSON with **10/12 fields**
+on the two expected rows, both codes wrong and two extra rows. Neither
+omission returned the exact empty result. The archived times reflect the
+original GPU/CPU placements and memory ceilings.
+[Exact requests, streams and decode counts](../reports/2026-12-13-archived-native-screenshot-delivery.json)
+
 **13 December · seven archived file routes reconstructed.** Every opening
 named all six paths. Qwen4 Q4 and Qwen3-14B IQ3_XXS followed the root and
 routers before opening the policies, received all six exact sources in

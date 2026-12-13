@@ -57,3 +57,25 @@ Both quant launch settings were validated offline. The observer acknowledged
 plan SHA-256 `331074580c9e124f0e3db4885a30f0e4cc76c29cacd742867d13050dac6efd0e`.
 There were zero new native vision requests and zero new vision grades at
 registration. [Per-model record](../docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md)
+
+## Review the batched native media log at closeout
+
+The prepared collector requires the older `encoding image slice` message.
+The pinned llama-server source also batches the encoder and emits
+`encoding mtmd batch`. The Qwen4 and Gemma archives used that route.
+Their request logs contain **882 and 256** successfully decoded image tokens,
+respectively. Both omission logs show zero. A null vision grade from the
+legacy marker does not establish an image-processing failure.
+[Pinned batching code](https://github.com/ggml-org/llama.cpp/blob/fac2b1567e5ad734819fb2d30287d7e64721255d/tools/server/server-context.cpp#L901-L937)
+· [Pinned decoder and completion record](https://github.com/ggml-org/llama.cpp/blob/fac2b1567e5ad734819fb2d30287d7e64721255d/tools/mtmd/mtmd-helper.cpp#L161-L186)
+· [Archived request and reply evidence](2026-12-13-archived-native-screenshot-delivery.json)
+
+After the existing observers finish, verify the request and response hashes,
+terminal stream and owned Job receipt. Run these from the repository root
+with the stored path for each case. If a packet and its decode evidence
+agree, apply the original rubric to the unchanged reply.
+
+```powershell
+python scripts/review_media_log.py path/to/image-present/native-request-log.bin image
+python scripts/review_media_log.py path/to/image-omitted/native-request-log.bin omitted
+```

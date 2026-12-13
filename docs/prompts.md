@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the model and settings checklist.** Available RAM
+kept new model dispatch waiting. Verified that the same screenshot and
+question reached both archived native models. Added a request-log check
+for the batched encoder path and confirmed the image-present and omission
+results. Updated the comparison and the procedure used to grade the queued
+compact Qwen vision tests.
+[Exact archived evidence](../reports/2026-12-13-archived-native-screenshot-delivery.json)
+
 **13 December · advance the language and effort checklist.** The owner
 wants native coverage for Hindi and real differences between thinking
 settings. The compact Qwen template changes only its generation suffix

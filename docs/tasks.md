@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · verify the native screenshot baseline.** An offline log
+review now recognizes the batched encoder path and requires matching
+decode-completion lines. Reconstructed all four original streamed replies
+and verified actual image processing in the two supplied-image arms.
+Qwen4 passed all 12 fields, and the unchanged Gemma fence contained ten
+correct fields and two extra rows. Both omission answers missed exact JSON.
+Apply the same review to compact Q6 and Q8 when their pinned runs close.
+[Transport, timing and output evidence](../reports/2026-12-13-archived-native-screenshot-delivery.json)
+
 **13 December · verify the compact Qwen thinking toggle.** Eleven paired
 offline renders isolate the open versus closed thinking suffix. Two
 questions also reproduce identical bytes under three named efforts.
