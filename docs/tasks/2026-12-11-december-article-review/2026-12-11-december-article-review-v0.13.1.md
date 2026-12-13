@@ -25,6 +25,14 @@ reports**. **Zero expanded checklists are complete.**
 
 ### Additions to the experiment order
 
+**13 December 06:16 IST · match the Q4 follow-up workload.** After the
+Q4 greeting and context controls, the registered observer can submit
+the same 38 coding, file, vision and Indic requests as the higher
+precisions. The owned jobs retain their admission thresholds. E: has
+**176.06 MiB** above the existing disk floor after reversible compression
+of exact published pages. Native quality remains open.
+[Queue and storage evidence](../../../reports/2026-12-13-qwen35-0p8b-q4-full-match-and-disk-reserve.json)
+
 **13 December 06:08 IST · repair the compact queue and add Q4.** The Q8
 launch would have looked for Q6's review receipt. A simulated handoff
 verified the corrected Q8 scope, and the dependent observers were

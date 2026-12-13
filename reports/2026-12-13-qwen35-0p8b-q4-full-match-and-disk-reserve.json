@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-13",
+  "scope": "Complete matched Q4 input registration and restore E drive reserve",
+  "q4_child_plan_sha256": "9d4929c7f99796c31c90cf4aee6dde762f327cf4721814756aa5f29154e6c46a",
+  "q4_qualification_plan_sha256": "27d57ea48951adf9648244098f76abfc31171e3568f472bb621ef74f324d8e27",
+  "baseline_plans": {
+    "coding": "d1dea6b94687d379d6a48f32271a637d9b41ffaebe2fcb25b85beb4c96d19181",
+    "file": "877f89257ca7cc27ccd5bc2aa4129c55a9519989fb1acde093f5d6ab786b72cd",
+    "vision": "e0df2d9ef586a1c16d23997056cbb60d6323976520e53323949be9466c247198",
+    "indic": "132d0912141268c90c2770daf384f4610302ff16b65fcadcce4c8957b341ce64"
+  },
+  "collector_sha256": {
+    "coding": "ec920a05d220f824cb2a50cc60d78f0817945c72ff59a596a16bdc48d54d4dd0",
+    "file": "ae09f1a7a95e692e02c6a1b07b29d0de55fbe30905011967c31e723335f13596",
+    "vision": "e99b5cb967920eb447fd068b588725a8dbbc916943588d19940b741416e27376",
+    "indic": "8f44f96909e484e199a2461875fa1454d9c54d0d8807a0b87000ea86a5f8dd60"
+  },
+  "matched_native_requests_pending": {
+    "coding": 12,
+    "linked_file_routes": 2,
+    "image_present_and_omission": 2,
+    "indic_and_frozen_code_by_reasoning_setting": 22
+  },
+  "matched_controls": {
+    "ctx_tokens": 16384,
+    "resident_ceiling_gib": 2,
+    "kv_key": "q8_0",
+    "kv_value": "q8_0",
+    "kv_device": "CPU",
+    "qualifying_requests_dispatch_first": true,
+    "reasoning_arm_budget_tokens": 256,
+    "image_admission_available_ram_gib": 6.5,
+    "memory_policy": {
+      "load_min_ram_free_gib": 6,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "file_opening_and_return_templates_match": true,
+    "indic_off_on_templates_match": true,
+    "coding_payloads_match_except_alias": true,
+    "screenshot_png_unchanged": true
+  },
+  "authored_control": {
+    "mocked_dispatches": 15,
+    "tested_resuming_after_partial": [
+      "coding",
+      "indic"
+    ],
+    "receipt_sha256": "705a92e9ac8aa1c7391275e64377533a54cdb0fbbfbbda85135bfab07b9c61cf"
+  },
+  "live_parent_and_waiter_verified": true,
+  "waiter_receipt_sha256": "9d988e07a22b027424e3f4046b3827477e59f131885fb1ec12f554b562528912",
+  "disk_recovery": {
+    "files_compacted": 517,
+    "published_commit": "f774514defba034fe5b2141a2261b2b802b0e6a0",
+    "free_before_bytes": 13465120768,
+    "free_after_bytes": 13639942144,
+    "volume_gain_bytes": 174821376,
+    "measured_allocation_reclaimed_bytes": 173971572,
+    "disk_admission_floor_bytes": 13455327232,
+    "remaining_margin_bytes": 184614912,
+    "file_receipts_sha256": "70f2ad1bd3a0d1ae67a185bff4b1332e867067ea382ea368cb301bd87d84b45f",
+    "original_logical_bytes_preserved": true,
+    "files_removed": 0
+  },
+  "native_model_requests_in_this_update": 0,
+  "new_native_model_grades": 0
+}

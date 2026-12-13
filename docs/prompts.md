@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the complete precision comparison.** Q4 now
+has the same coding, linked-file, screenshot and Indic workloads staged
+as Q6 and Q8. Verified the launch settings and partial-batch continuation.
+Recovered disk space through in-place compression of published tables.
+The native workers still need an available-RAM window.
+[Matched follow-up and resource verification](../reports/2026-12-13-qwen35-0p8b-q4-full-match-and-disk-reserve.json)
+
 **13 December · keep the quantization comparison moving.** Rechecked
 memory and found no loaded model to release. Restored disk headroom with
 one exact, recoverable draft rotation. Verified the Q4 model and all 18

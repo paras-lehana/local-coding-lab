@@ -1,5 +1,13 @@
 # RAM, VRAM, quantization and context
 
+**13 December · recover disk headroom for the compact cohort.** After the
+Q4 acquisition, E: had 9.34 MiB above the benchmark disk floor. NTFS
+compression of 517 published Markdown and CSV pages raised that margin
+to 176.06 MiB. Every file retained its exact bytes and identity. This
+operation measured disk allocation and added no inference or RAM
+measurements.
+[Disk and queue receipt](../reports/2026-12-13-qwen35-0p8b-q4-full-match-and-disk-reserve.json)
+
 **13 December · QAD awake cache comparison queued.** All **11** serialized tokenizer fields and all **287** tensor names and shapes match across the installed Q4, Q6 and QAD packages. The third package can use the same 89-token fixture, CPU f16 KV, 8K slot and 1.25 GiB resident ceiling. The live trial requires **5.25 GiB** available RAM. During the passive checks, Windows peaked at **3.58 GiB** available. Six verified lab waiters totaled at most **35.5 MiB** private resident or **73.2 MiB** summed working set. Closing all six would still leave the host short of admission. No processes were terminated or trimmed. The exact source and configuration findings are reflected in the Qwen3 and LFM3 roster checklists. The QAD preflight sent zero native requests. [Exact preflight and passive samples](../reports/2026-12-13-lfm3-qad-cache-preflight-and-owned-ram.json)
 
 **13 December · same awake history gives different results with Q4 prefix reuse.** The Q4 and Q6 runs used a single 8K slot, CPU f16 KV, a 1.25 GiB resident ceiling and idle sleep disabled. Every scored request used the same 89-token render and token IDs. Q4 recovered the label in **2/2** full replays and returned `UNKNOWN` in **2/2** replays that reused 45 tokens. Q6 recovered it in **4/4**, including both with reuse. Q4 cached prefill took **0.478–0.583 s** versus **1.006–1.055 s** for full prefill. Q6 calls ended in **5.063–5.906 s**. All eight setup replies were exact `READY`. For this fixture, Q4 without reuse is a reproducible workaround. General file recall and the internal cause remain open. [Matched request, token and closure evidence](../reports/2026-12-13-lfm3-awake-prefix-cache-matched-quants.json)

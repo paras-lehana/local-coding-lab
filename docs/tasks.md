@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · extend Q4 to the full compact comparison.** The registered
+follow-up runs 12 coding prompts, both file routes, both screenshot arms,
+and 22 Indic and coding prompts across two thinking settings. Offline
+checks matched Q4 request bodies and rendered templates to the earlier
+quants. An authored replay verified continuation after partial batches.
+Transparent NTFS compression of 517 published table pages added
+**166.72 MiB** of free disk space while preserving their committed bytes.
+[Matched queue and disk receipt](../reports/2026-12-13-qwen35-0p8b-q4-full-match-and-disk-reserve.json)
+
 **13 December · acquire compact Q4 and correct the Q8 launch handoff.**
 Rotated one hash-verified, restorable Strata draft asset. The compact Q4
 transfer verified all **532,517,120 bytes**. Its tokenizer and tensor shapes
