@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December 18:12 IST ? close the post-trim LFM3 guard attempt.**
+The fresh Q6 worker passed review at 5.10 GiB and measured 5.03 GiB after
+review. The last native admission sample fell to 4.84 GiB. The guard
+refused before process creation, with zero requests. The Qwen observer
+was restored and remains ahead of the LFM3 and compact context queues.
+[Three measured boundaries and restored queue](../reports/2026-12-13-lfm3-q6-ws1-after-trim-admission-closeout.json)
+
 **13 December ? measure safe RAM recovery and restore the compact context ladder.**
 The first 1 GiB LFM3 file test deferred before review and restored the Qwen
 watcher. Near 5 GiB, trimming three verified idle lab working sets removed

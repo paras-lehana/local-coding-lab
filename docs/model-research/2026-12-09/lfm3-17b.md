@@ -1,5 +1,10 @@
 # LiquidAI LFM3-1.7B
 
+**13 December ? close the post-trim 1 GiB file trial at admission.**
+The 5.03 GiB post-review snapshot met the 5 GiB floor. The authoritative
+launch snapshot was 4.84 GiB, so no model process or request started.
+[Verified terminal admission](../../../reports/2026-12-13-lfm3-q6-ws1-after-trim-admission-closeout.json)
+
 **13 December ? repeat the 1 GiB file-test admission.** The first
 guarded file-tool attempt returned to the queue before native review.
 A measured trim of three idle lab watchers recovered a brief window
