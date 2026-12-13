@@ -1,5 +1,23 @@
 # Prompt log — Local Coding Lab
 
+**13 December · review new Qwen4, reasoning and engine articles.**
+The owner asked for an article-by-article review, an updated experiment plan,
+completed and pending work, and practical leaders for coding. The eleven
+summaries and local implications are linked from the campaign. Qwen4 keeps the
+linked-instruction and verified Continue lead. Qwen3.5-9B is the faster grounded
+control. The next admitted editor run verifies the changed rule from source and
+grades the actual saved file. The updated engine plan pins Tandem 0.6.1 and
+Strata 0.2.30 separately from the existing Windows builds. The Tandem source
+patch reproduced the publisher's file. No new model inference ran in this
+research pass. [Article ledger](../articles.md#9-december-2026--eleven-articles-on-local-coding)
+· [Plan and ranks](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md#13-december-article-decisions-and-live-status)
+· [Release evidence](../reports/2026-12-13-article-engine-release-preflight.json)
+
+**13 December · progress while waiting for RAM.**
+Reviewed eleven original responses to the same Hindi instruction for literal
+paths, meaning and raw JSON. Eight configurations met all these requirements.
+[Offline translation review](../reports/2026-12-13-indic-translation-rubric-archive-extension.json)
+
 **13 December · apply the newest model evidence to the checklist.**
 Verified the live compact Q8, 8B grader, LFM3 file-tool and priority
 observers. Reconciled twelve checklist entries and retained the previous

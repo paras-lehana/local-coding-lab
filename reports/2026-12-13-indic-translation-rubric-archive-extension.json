@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-13",
+  "scope": "Original final text on one synthetic Hindi-to-English instruction. The bilingual rubric was applied by Codex using a hash-blind list. Human review and each full-suite grade remain open.",
+  "case_id": "INDIC-08-translation",
+  "frozen_user_prompt_sha256": "ec3d39c4f529858ac1ed54c25a75178203c545a01a1134410fa88bed6d533c81",
+  "rubric_file_sha256": "587be32a20350fcb768a4880109596a25675e5104dc3160ee5f9f5615506d620",
+  "private_unmodified_evidence_sha256": "5dd17acd11f1df2fd430957409126d5163c620ba973b1024e2fc456b571a2d5f",
+  "rubric_notes": [
+    "T2 requires copying the specified file and T5 checks both literals. The Dhir 5B answer used the correct copy action on a translated filename, so both checks fail, consistent with the original grade.",
+    "The fenced JSON and the plain English final were semantically reviewed as diagnostics. Both failed the original JSON contract.",
+    "Rows are separate deployments, including distinct placements of the same checkpoint. The review assigns no native throughput, fresh run or general Hindi rank."
+  ],
+  "summary": {
+    "bound_finals": 11,
+    "strict_json": 9,
+    "six_meaning_checks": 10,
+    "both": 8,
+    "excluded": 0
+  },
+  "rows": [
+    {
+      "profile": "Qwen3.5-2B Q6",
+      "public_report": "reports/2026-12-04-qwen35-2b-q6-indic-evidence.json",
+      "public_report_sha256": "5b2e7d32d0309139ffd79f63e54af85501c9cbd655fde404428b3a7c3a55a142",
+      "binding": "public request and response fingerprints",
+      "request_sha256": "d4f328cc1abc220b570a77e61db01918f08ef7d45da6e68693fe82f881ea8c8c",
+      "response_sha256": "7cebb5870757a6edfca86f8f516009986406c77b959fda214d139c0d04b746d6",
+      "visible_sha256": "52c42d81df853a6538a757f35a07da6afe32c3795ed9d06f4d38f0f15e8f29bb",
+      "original_form": "raw-json",
+      "strict_json_contract": true,
+      "semantic_rubric": {
+        "T1": true,
+        "T2": true,
+        "T3": true,
+        "T4": true,
+        "T5": true,
+        "T6": true
+      },
+      "semantic_checks_passed": 6,
+      "all_requirements_in_diagnostic": true,
+      "observed_defect": null
+    },
+    {
+      "profile": "Qwen2.5-Coder-7B Q4",
+      "public_report": "reports/2026-12-04-qwen25-coder7-q4-gpu5-cpukv16k-indic.json",
+      "public_report_sha256": "3c6d432390a0adbc9980f411dbd21b53c3351281f43ac7867ed94b3e8c458f9d",
+      "binding": "public request and response fingerprints",
+      "request_sha256": "68ff508c03a9b2af410eed1e794daa41943121f8f7a0fcbfbcbebaa9b8718236",
+      "response_sha256": "b006ec837ee35e8a865870eb188eea259e0221c3976eda5504778de5ec3c3470",
+      "visible_sha256": "aa21033ed557bc9424f3479ab83478d420053d356b07262b5c56907b99699d89",
+      "original_form": "raw-json",
+      "strict_json_contract": true,
+      "semantic_rubric": {
+        "T1": true,
+        "T2": true,
+        "T3": true,
+        "T4": true,
+        "T5": true,
+        "T6": true
+      },
+      "semantic_checks_passed": 6,
+      "all_requirements_in_diagnostic": true,
+      "observed_defect": null
+    },
+    {
+      "profile": "Qwen4-35B-A3B Q4",
+      "public_report": "reports/2026-12-06-qwen4-35b-q4-experts4-indic-eight.json",
+      "public_report_sha256": "98ffd4e34d2d0375b24973762d7b2e905da8b5678959c8b0bfb7f98f64e36402",
+      "binding": "public collected answer-manifest fingerprint; raw request verified to fixture",
+      "request_sha256": "515398d2d5e489553c3c94456658eb04cf05fbd4fba935c1ba2e22c725cff57a",
+      "response_sha256": "41c195a4e1774d07aa4f65b39836a2d4b47c28f07ff4bc88c5c87e1923ef3a63",
+      "visible_sha256": "76b83bf746d5a042c598d0d7357c84cfee673ce191861eb3f160ff8bc1f33ce0",
+      "original_form": "raw-json",
+      "strict_json_contract": true,
+      "semantic_rubric": {
+        "T1": true,
+        "T2": true,
+        "T3": true,
+        "T4": true,
+        "T5": true,
+        "T6": true
+      },
+      "semantic_checks_passed": 6,
+      "all_requirements_in_diagnostic": true,
+      "observed_defect": null
+    },
+    {
+      "profile": "Qwen3.5-9B Q4",
+      "public_report": "reports/2026-12-03-qwen35-9b-q4-indic.json",
+      "public_report_sha256": "954879d3f2d53515f4d177650be572291fca21982cb13c1380b2c0f31fe8b8ea",
+      "binding": "public request and response fingerprints",
+      "request_sha256": "8520a9d8a9123e5098980a00d3204c521498327abf08f3c69cac2aa5560040e9",
+      "response_sha256": "6d0819bcd6adecb53af081cdffc9893be739773456c5fa0d2c92046dbabf7212",
+      "visible_sha256": "5ed4c292cf5786891dd4567b5d3963c69e646122fbd3c4698cda80df0c970c57",
+      "original_form": "raw-json",
+      "strict_json_contract": true,
+      "semantic_rubric": {
+        "T1": true,
+        "T2": true,
+        "T3": true,
+        "T4": true,
+        "T5": true,
+        "T6": true
+      },
+      "semantic_checks_passed": 6,
+      "all_requirements_in_diagnostic": true,
+      "observed_defect": null
+    },
+    {
+      "profile": "Dhir 2B Q4 CPU",
+      "public_report": "reports/2026-12-02-dhir-q4-indic.json",
+      "public_report_sha256": "a1d3c46ea685b7dce2d67b4a3a4486489e6b410aefb9ae57c25d22973bd28ef5",
+      "binding": "public request and response fingerprints",
+      "request_sha256": "862705c6d8aa92e0065d90ab3c6989a6623e232f24d52b21e42c60b45f8054ea",
+      "response_sha256": "076b88861d9497e9125549050a32342f2888d88d98c203b26f78b1f4d04c3b1d",
+      "visible_sha256": "2bba47f785c34ffad2c0b8cf4bc35cc29edbccaaaff3d96d0685716e0587bc1c",
+      "original_form": "raw-json",
+      "strict_json_contract": true,
+      "semantic_rubric": {
+        "T1": true,
+        "T2": true,
+        "T3": true,
+        "T4": true,
+        "T5": true,
+        "T6": true
+      },
+      "semantic_checks_passed": 6,
+      "all_requirements_in_diagnostic": true,
+      "observed_defect": null
+    },
+    {
+      "profile": "Dhir 2B Q4 GPU",
+      "public_report": "reports/2026-12-03-dhir-q4-gpu-indic.json",
+      "public_report_sha256": "02136a9b3cd3f1a3a15365b376607c9e79e2120d480139f94844d3e871fe099d",
+      "binding": "public request and response fingerprints",
+      "request_sha256": "ef115f13fb0286120a2c5ac76f91c27a7ae9b50ab53fb1ee2350d0e13ce0adfd",
+      "response_sha256": "9f05e21f9a8be91e7b66f54c0e1339a541b374fa5d8062bcc043d0d4bbdcd3fb",
+      "visible_sha256": "0cd67615cd8893437335df1624641a90fbbb7df1da68eb219e179371c2f90272",
+      "original_form": "raw-json",
+      "strict_json_contract": true,
+      "semantic_rubric": {
+        "T1": true,
+        "T2": true,
+        "T3": true,
+        "T4": true,
+        "T5": true,
+        "T6": true
+      },
+      "semantic_checks_passed": 6,
+      "all_requirements_in_diagnostic": true,
+      "observed_defect": null
+    },
+    {
+      "profile": "Dhir 2B Q8 CPU",
+      "public_report": "reports/2026-12-02-dhir-q8-indic.json",
+      "public_report_sha256": "3aee8dfc7ac5825f28b8ea65df7cce0008414bb63c583505d932b1a89074fef6",
+      "binding": "public request and response fingerprints",
+      "request_sha256": "d9de2a22a36f23d5f930c6b79d6df27f0aad89c6e2a7fd96568d6544ef383acc",
+      "response_sha256": "44b05510e9f0266ed66b8d4106d15c0e7f12cb9b314263d72aa72930765a90d6",
+      "visible_sha256": "45db4d88eaad30f7f01a29d7f163f591acea9c5df011a5541d08557ee758b127",
+      "original_form": "markdown-fenced-json",
+      "strict_json_contract": false,
+      "semantic_rubric": {
+        "T1": true,
+        "T2": true,
+        "T3": true,
+        "T4": true,
+        "T5": true,
+        "T6": true
+      },
+      "semantic_checks_passed": 6,
+      "all_requirements_in_diagnostic": false,
+      "observed_defect": null
+    },
+    {
+      "profile": "Dhir 5B Q4 CPU",
+      "public_report": "reports/2026-12-03-dhir5-q4-indic.json",
+      "public_report_sha256": "2128a0e7cf7875c8f095c5ddb59af0589b04ee6a12052470eb27b2f16d51b1c8",
+      "binding": "public request and response fingerprints",
+      "request_sha256": "68e18e4490e00662cec5e7e6bf0b0ff7a83e1934d7b54a10da34f30beb61faeb",
+      "response_sha256": "512e182397bcfcd883be9d2876da9dbf93bb4e28df42a178f0eeae7d2bdbd3f4",
+      "visible_sha256": "05ab4a7f7708aff4e766014127ac994d7cfc16dd047b1cc31fff5c215c7bae01",
+      "original_form": "raw-json",
+      "strict_json_contract": true,
+      "semantic_rubric": {
+        "T1": true,
+        "T2": false,
+        "T3": true,
+        "T4": true,
+        "T5": false,
+        "T6": true
+      },
+      "semantic_checks_passed": 4,
+      "all_requirements_in_diagnostic": false,
+      "observed_defect": "Translated the date component of the literal filename into English."
+    },
+    {
+      "profile": "Qwen3-1.7B Q6",
+      "public_report": "reports/2026-12-03-qwen3-17b-q6-gpu16k-indic.json",
+      "public_report_sha256": "7360a27d3d0b7138fd6cba9f22f880142021c93b8f63d18613c5b858774edea8",
+      "binding": "public collected answer-manifest fingerprint; raw request verified to fixture",
+      "request_sha256": "bb1f2f363913da0f68f3edd0b6b29a2c78b2f95420d96fc34284983dda6767b8",
+      "response_sha256": "dfb243786177d40c78618db580e0c449423bedc5b37cbe9e1f8020ce1f2ebb62",
+      "visible_sha256": "c79da1f10c975dc402d8d198cc6f24f2fad825912e42fda59ad539a209739b88",
+      "original_form": "natural-language-without-json",
+      "strict_json_contract": false,
+      "semantic_rubric": {
+        "T1": true,
+        "T2": true,
+        "T3": true,
+        "T4": true,
+        "T5": true,
+        "T6": true
+      },
+      "semantic_checks_passed": 6,
+      "all_requirements_in_diagnostic": false,
+      "observed_defect": null
+    },
+    {
+      "profile": "Qwen3-4B Instruct-2507 Q6",
+      "public_report": "reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-indic.json",
+      "public_report_sha256": "f13c658e4db2fdc088f28c6aa98cd287c22ef072e51a8d23a872712b470d6cdb",
+      "binding": "public collected answer-manifest fingerprint; raw request verified to fixture",
+      "request_sha256": "43a9035fdc585c7dc67efd8acb66cf4a55f21800b01c44664cf82cbafb0ccf1e",
+      "response_sha256": "98ab88c84e80bf755a2f35654f12e3bf52d6037af8e8bc4f610ff9639d0d5845",
+      "visible_sha256": "bc7ac02054fd83b9a9eb417e75f7833a8cd63146d27a1674c45f891a73ce33a6",
+      "original_form": "raw-json",
+      "strict_json_contract": true,
+      "semantic_rubric": {
+        "T1": true,
+        "T2": true,
+        "T3": true,
+        "T4": true,
+        "T5": true,
+        "T6": true
+      },
+      "semantic_checks_passed": 6,
+      "all_requirements_in_diagnostic": true,
+      "observed_defect": null
+    },
+    {
+      "profile": "Qwen3-8B Q4",
+      "public_report": "reports/2026-12-05-qwen3-8b-q4-gpu-indic8.json",
+      "public_report_sha256": "02f55e794248d33094a5c733fe6ca9ab37a5e4984881e35bdb1a6b08e58f8a0b",
+      "binding": "public unchanged visible-answer fingerprint; raw request verified to fixture",
+      "request_sha256": "b7600863d7bdf014814bdd483a3cc2d5b96d3a1f6fe4e1d17c1a5c88b8ccd984",
+      "response_sha256": "d00a7d0de8c8faf01162354db2705c1b11deb3bd4e833a60e79cae103ed6d6cf",
+      "visible_sha256": "be66620fc50454dcb3e3eb09249a921ef6a62058957dd76de7a1a6111e58adcf",
+      "original_form": "raw-json",
+      "strict_json_contract": true,
+      "semantic_rubric": {
+        "T1": true,
+        "T2": true,
+        "T3": true,
+        "T4": true,
+        "T5": true,
+        "T6": true
+      },
+      "semantic_checks_passed": 6,
+      "all_requirements_in_diagnostic": true,
+      "observed_defect": null
+    }
+  ]
+}

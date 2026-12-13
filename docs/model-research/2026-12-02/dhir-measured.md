@@ -1,5 +1,11 @@
 # Dhir2B Q4: measured Hindi/Hinglish CPU diagnostic
 
+**13 December archive comparison.** The same Hindi translation prompt produced
+strict JSON and all six rubric passes on Dhir 2B Q4 CPU and GPU. Its
+Q8 CPU run passed all six meaning checks inside Markdown and failed the
+raw JSON contract. This is one recorded case per profile.
+[Exact reply bindings and Codex review](../../../reports/2026-12-13-indic-translation-rubric-archive-extension.json)
+
 **12 December · matched Q4 coding results adopted.** The stock and no-repack runs completed all twelve frozen responses and each passed **0/12** complete tasks after isolated grading. The matrix retains both deliveries and grades as separate attempts, including the JavaScript compile/load failure and its unrun behavior vector. [Full matched evidence](../../../reports/2026-12-12-gpt-oss-dhir-passive-handoff-and-ledger-recovery.json) · [Canonical adoption](../../../reports/2026-12-12-dhir-full12-pair-canonical-adoption.json)
 
 Dhir completed all eight short questions quickly, but **passed only2/6 exact

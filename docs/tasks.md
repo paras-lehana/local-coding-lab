@@ -1,5 +1,22 @@
 # Task log — Local Coding Lab
 
+**13 December · refresh the article decisions and pin two engine updates.**
+Reread the lab approach and reviewed the ten attachments and pasted Strata
+piece against current evidence. Verified the Tandem 0.6.1 cache-lending
+change on a disposable source copy, pinned Strata 0.2.30 Compact/Balanced v3,
+and rechecked Qwen4's available GGUFs. Windows had **2.19 GiB** available RAM
+and **12.70 GiB** free on E:. Existing admission observers remained eligible
+to continue sampling. No new native model requests or ranking changes.
+[Article summaries](../articles.md#9-december-2026--eleven-articles-on-local-coding)
+· [Updated run order](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md#current-publisher-revisions-and-next-admitted-runs)
+· [Engine and storage evidence](../reports/2026-12-13-article-engine-release-preflight.json)
+
+**13 December · extend the original Hindi translation comparison.**
+Bound eleven finals to the unchanged source prompt and archived evidence.
+Nine met the JSON contract and ten passed all six meaning checks. Eight
+passed both in a Codex review. The Dhir 5B filename error preserves its
+previous four-of-six grade. [Response bindings and grades](../reports/2026-12-13-indic-translation-rubric-archive-extension.json)
+
 **13 December · reconcile twelve checklist entries across six models.**
 Updated Qwen3.5-0.8B, Qwen3-8B, Qwen3-0.6B, Qwen4, LFM3 and Bolt E4B
 using the exact archived syntax, isolated coding and changed-rule records

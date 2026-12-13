@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-13",
+  "captured_local": "2026-12-13T07:44:55+05:30",
+  "scope": "Publisher catalog recheck, local Tandem source compatibility and live host admission observation. No model download, engine build, launch, or inference.",
+  "tandem": {
+    "catalog_url": "https://github.com/ewhacc/tandem.cpp/compare/4220f7f5322e760306500abdfc9b26d0bab0a046...6bf15136c20b06490b2b4073669fcb0521132b56",
+    "base": "4220f7f5322e760306500abdfc9b26d0bab0a046",
+    "v061": "6bf15136c20b06490b2b4073669fcb0521132b56",
+    "commits_ahead": 1,
+    "commits_behind": 0,
+    "source_files_changed": [
+      "src/llama-moe-cache.cpp"
+    ],
+    "source_loc_added": 19,
+    "source_loc_deleted": 4,
+    "patch_url": "https://github.com/ewhacc/tandem.cpp/commit/6bf15136c20b06490b2b4073669fcb0521132b56.patch",
+    "patch_sha256": "f1e902c51b5f8421a147bb5f0e805a2c610c092863317bc1fc1e04a243f682f9",
+    "source_preimage_sha256": "b9566aec2238c782d3c67ddb76e8cc516f210abe45f172816c5da3ff7e040f03",
+    "source_postimage_sha256": "406c6f3fd95c40d28af395be596091fab08eb6be097e042130b5483bb2b2dcf7",
+    "source_postimage_git_blob": "e9ffa09c065c6a1f0d3ebf79348eed7002ecab22",
+    "patched_disposable_copy_matches_publisher_byte_for_byte": true,
+    "existing_source_unchanged": true,
+    "behavior_from_source": "With automatic slot lending enabled, try progressively lower retained slots per group if the first reservation falls short. An explicit LLAMA_MOE_LEND_KEEP pins the floor and bypasses the automatic reduction."
+  },
+  "strata": {
+    "release": "https://github.com/Niko1221/Strata/releases/tag/v0.2.30",
+    "git_commit": "68d642db54d4e41054f74ff09d9d173dbcaa446d",
+    "published_utc": "2026-12-12T19:29:07Z",
+    "catalog": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata/tree/7075570aadec5c33168c9295521d032bc2b83c48",
+    "model_revision": "7075570aadec5c33168c9295521d032bc2b83c48",
+    "source_of_hashes": "Hugging Face blobs=true LFS metadata and GitHub release API digests, with no full artifact transfer",
+    "q4_lite_windows_cuda12": {
+      "bytes": 1292520881,
+      "sha256": "54c7c99d548f90021e8a748838bc98f1cebdd483348ece4e32679f1a0b9915d5"
+    },
+    "q4_lite_windows_cuda13": {
+      "bytes": 756392366,
+      "sha256": "b0c3e95ac45bc3dd25aa7139e426fb53cc9fbbe9b3ca7d05f73c95d927d90425"
+    },
+    "main_windows_engine_closure_verified": false,
+    "model_files": [
+      {
+        "name": "Qwen4-35B-A3B-Compact.strata",
+        "bytes": 11489329152,
+        "sha256": "57bd0ebba1813cbbc0677803fe63ea35a09bb6131273da765a8a2dde979a4829"
+      },
+      {
+        "name": "Qwen4-35B-A3B-Compact-v3.strata",
+        "bytes": 15262613504,
+        "sha256": "8719b8a8062958b26345759020c6f72317ef1a1acd83df2387ca032cf226cbf7"
+      },
+      {
+        "name": "Qwen4-35B-A3B-Balanced-v3.strata",
+        "bytes": 24869666816,
+        "sha256": "ee776ee9d5603d0c61d8242e536235c908ba99a582a9f1a7527a0044216a8044"
+      },
+      {
+        "name": "Qwen4-35B-A3B-PLE-Q4.gguf",
+        "bytes": 11520226288,
+        "sha256": "2d98fe1c307fa80497dfc5e10ac47afddee0154a210f420431fe51831cda2c60"
+      },
+      {
+        "name": "Qwen4-35B-A3B-PLE-Q8_0.gguf",
+        "bytes": 21760423792,
+        "sha256": "d40e5a44c5859d1a9c215c219feb1108d212898f8f3b74565703e3147d7bbf56"
+      },
+      {
+        "name": "Qwen4-35B-A3B-MTP-ptq-e45bb9529f2e.strata",
+        "bytes": 375226368,
+        "sha256": "33251c4b0d37c7f1daae070c85d27636310a097a7353f5595f6e9114a4632248"
+      }
+    ]
+  },
+  "qwen4": {
+    "ggml_org_gguf_publisher_revision": "a13293c9b6e09d4a3d767b3f5cad8e0b8491eb11",
+    "ggml_org_gguf_q6_shards": 0,
+    "unsloth_gguf_publisher_revision": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
+    "unsloth_ud_q6_k_xl_trunk": {
+      "bytes": 30450999392,
+      "sha256": "106ea147064cf7844dd3c078c294542cdf71280bb71cd9fed33a3cfebbf41f33"
+    },
+    "unsloth_ud_q6_k_xl_table_shard": {
+      "bytes": 21760487616,
+      "sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e"
+    }
+  },
+  "admission": {
+    "available_physical_kib": 2298676,
+    "available_virtual_kib": 16293556,
+    "free_E_bytes": 13633540096,
+    "existing_storage_reserve_bytes": 13421772800,
+    "smallest_eligible_8b_archive_grading_available_gib": 4.5,
+    "compact_qwen35_q8_available_gib": 6,
+    "qwen4_continue_available_gib": 7,
+    "model_loads_this_check": 0,
+    "minimum_free_disk_before_scratch": {
+      "strata_compact_v2_and_q4_table_bytes": 36431328240,
+      "strata_compact_v3_and_q4_table_bytes": 40204612592,
+      "strata_balanced_v3_and_q4_table_bytes": 49811665904,
+      "strata_compact_v3_and_q8_table_bytes": 50444810096,
+      "unsloth_q6_xl_both_shards_bytes": 65633259808,
+      "unsloth_q6_xl_trunk_only_if_same_target_table_verified_bytes": 43872772192
+    }
+  }
+}

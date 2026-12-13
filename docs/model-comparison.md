@@ -1,5 +1,15 @@
 # Current model comparison
 
+**13 December · engine and quant recheck.** Qwen4 Q4 continues to lead
+this lab's linked instructions and verified editor-save workload. Qwen3.5-9B
+remains the quicker grounded control and Flash-Next is the larger challenger.
+Stock and Tandem v0.6.0 Windows builds are ready for the matched GPU baseline
+after admission. The Tandem v0.6.1 code change was verified against the exact
+published source. Strata 0.2.30 Compact v3 changes both pack and intended
+route relative to v2. The two updates remain pending local token generation.
+[Ranked checkpoint and exact next runs](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md#13-december-article-decisions-and-live-status)
+· [Publisher and source evidence](../reports/2026-12-13-article-engine-release-preflight.json)
+
 **13 December · compare edited-prefix recovery on the same frozen rules.**
 Reverified 24 terminal native requests across six archived Qwen4 and Bolt
 E4B arms. Four checkpoints at 1,024-token spacing captured **99.4%** of
@@ -84,6 +94,15 @@ terminal period. The same punctuation appears inside the fenced Qwen3.5-2B
 and Coder-7B answers. Those two models separately delivered strict JSON
 translations that each passed six meaning criteria in Codex review. Their
 original broader Indic grades stand. [Archived results and follow-up prompt](../reports/2026-12-13-indic-command-and-translation-archive-review.json)
+
+**13 December · compare Hindi translation and exact output together.**
+Eight of eleven archived finals met all requirements in the Codex review.
+Dhir 2B Q8 CPU wrapped its otherwise correct translation in Markdown.
+Qwen3-1.7B Q6 sent correct plain English without JSON. Dhir 5B Q4 CPU returned
+valid JSON but translated the filename, preserving its prior **4/6** grade.
+Dhir 2B Q4 passed both requirements on CPU and GPU. This single prompt leaves
+the full Indic checklist and human review open.
+[Comparison with exact response hashes](../reports/2026-12-13-indic-translation-rubric-archive-extension.json)
 
 **13 December · refine K2's terminal source-workflow outcome.** Its archived
 q8 replay emitted six unexecuted read calls as visible text after all six

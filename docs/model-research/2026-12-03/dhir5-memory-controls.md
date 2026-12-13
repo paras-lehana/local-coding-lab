@@ -1,5 +1,11 @@
 # Dhir5 Q4 memory controls after CPU qualification
 
+**13 December archive comparison.** The original Dhir 5B Q4 response
+preserved the copy-first sequence and file count in raw JSON. It translated
+the required filename, leaving its original **4/6** translation rubric score.
+Eight other configurations passed meaning and format on the same case.
+[Comparison against the same Hindi prompt](../../../reports/2026-12-13-indic-translation-rubric-archive-extension.json)
+
 Prepared3December2026. These four profiles are unrun plans, separate from the
 measured CPU4K default. The coordinator alone authorizes and starts a fresh run.
 No weight, runtime, clock, pagefile, owner application or historical receipt
