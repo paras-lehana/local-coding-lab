@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the remaining cache and coding checks.**
+Restored the 12K matched Qwen4 checkpoint experiment behind the
+current editor queue using its original commands and capacity limits.
+The unchanged worker-pool replies also reached all three supplemental
+checks. The original silent outcomes retain their empty frozen grade.
+[Cache registration](../reports/2026-12-13-qwen4-12267-after-editor-registration.md)
+· [Worker-pool results](../reports/2026-12-13-silent-pool-quickjs-results.md)
+
 **13 December · continue the checklist during the low-RAM window.**
 The exact twelve complete CSV sources ran in bounded WASI guests. All
 three authored controls reproduced the prior results, and all historical

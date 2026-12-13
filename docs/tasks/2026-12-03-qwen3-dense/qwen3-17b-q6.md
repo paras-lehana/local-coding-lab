@@ -1,5 +1,12 @@
 # Qwen3-1.7B Q6: fast dense control, weak thinking-off coding
 
+**13 December · supplemental worker pool.** The capped reply scored
+**0/3**. It failed to start two workers together, failed to start the
+replacement, and lost a null rejection. Thinking off scored **1/3**
+by preserving the null rejection, but settled while the replacement
+was pending. The original Node grades remain unset for capped and
+**4/11** for off. [Exact virtual-time checks](../../../reports/2026-12-13-silent-pool-quickjs-results.md)
+
 **13 December · supplemental CSV.** Thinking-off and cap-512 CSV
 replies both scored **0/32** on the supplemental fixture. Thinking off
 returned the wrong output type in 28 checks. The capped reply returned

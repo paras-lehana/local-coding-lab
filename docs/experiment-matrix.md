@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**13 December · verify three archived worker pools.** The separate
+virtual-time metrics now include Qwen3 1.7B thinking off and capped,
+and Qwen3.5 9B. The current table contains **2,105 attempts across
+1,888 configurations** with all 2,102 earlier seals retained.
+[Current tables](../reports/2026-12-13-experiment-tables-silent-pool-v1/index.md)
+· [Page manifest](../reports/2026-12-13-experiment-tables-silent-pool-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-13-silent-pool-quickjs-matrix-adoption.json)
+
 **13 December · compare twelve archived CSV implementations.** The five
 supplemental WASI metrics record the total and each partition category.
 The current tables contain **2,102 sealed attempts in 1,888 configurations**.

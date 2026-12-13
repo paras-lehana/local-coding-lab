@@ -1,5 +1,11 @@
 # Current model comparison
 
+**13 December · worker-pool checks after a silent grader exit.** Qwen3.5
+9B Q4 and Qwen3 1.7B Q6 thinking off each passed **1/3** supplemental
+tests. Both preserved a null rejection and failed to deliver the first
+asynchronous rejection while a peer was pending. The 1.7B capped reply
+passed **0/3**. [Exact failures and original verdicts](../reports/2026-12-13-silent-pool-quickjs-results.md)
+
 **13 December · test mixed CSV boundaries.** Qwen4 Q4 high/512
 passed **12/32** checks, all partitions of three inputs. Coder 14B
 passed **1/32** and failed every split of the successful whole input.

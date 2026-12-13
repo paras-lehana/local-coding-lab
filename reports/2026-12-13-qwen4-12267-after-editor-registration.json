@@ -1,0 +1,110 @@
+{
+  "schema": "qwen4-checkpoint-recovery-after-editor-v1",
+  "observed_at": "2026-12-13T23:02:31.706138+05:30",
+  "outcome": "live-waiting-for-current-editor",
+  "observer": {
+    "pid": 87700,
+    "created": 1797182931.40311,
+    "plan_sha256": "0e8aa2c4488953c295ccd12230e1cbcedd262f62b4f8707f9ad79c0877172777",
+    "waiting_marker_sha256": "3130ec3aeeecdc493300fa126832c641f5c41eddcb3841db0dbe860996f846e9",
+    "controller_sha256": "2dd5377d0754b52aedce1b721d7e2f91fb14b46b1c4da043fd98999cbe6b1a83"
+  },
+  "current_editor": {
+    "pid": 36928,
+    "created": 1797176748.9358468,
+    "waiting_sha256": "ad84f68867585a044c726aef4b59bb05234fade528f656df9f3e1936a324319a",
+    "plan_sha256": "ae71e35ca907e3be419e80556edcae1d8690697a47f2a33fc5a503004655e96d",
+    "script_sha256": "c8ee9ecb8adaa6b7870bfe7dbbd8e2e1c8f24a6fba79f56fc29a24cfbc59a7e3"
+  },
+  "older_attempt": {
+    "registration_sha256": "afbbc86ac84e2d427a109a08d08eb17bfd724012223fe9d5a51d97e658e42952",
+    "terminal_sha256": "261b903ee2aeeb785a05419fbf4d5a9e53074c93e035fb3882a9c8de1493e9c1",
+    "public_registration_sha256": "8602eeb40f275f966d112ab8688b7c4e74b0908fff67be84dd1e646e94982321",
+    "no_native_requests_before_stop": true
+  },
+  "source_preflight_sha256": "4f872ab5002d9ff020d6961062079b532ebfc7addcf43b6e9a752f4bfcb472d3",
+  "frozen_cases": {
+    "cold": "785571836a7f177cc2d526f1aefe249c7b2478132e19a0334654752dedff2334",
+    "repeat": "7213445a5c8ebe2a5d75a53076156172d1225f4775175e4bc41bd98cd0a3c2bc",
+    "middle-edit": "37caa92722462c264625db2ffa7079757627c724fe52de9ca0554c0c0d366092",
+    "omitted-history": "b568001339900d1ba4ff2b98e8da381fd65a242b835142601f16da0826bd1eca"
+  },
+  "profile_controls": {
+    "cp4-spacing1024": {
+      "command_sha256": "23326fa74c6b35b837ffc0de4ed53501713b364ab9c749a273dbf53a1dc215c8",
+      "job_helper_sha256": "467a55c532c2a884af1ec3040f9906857c116d5d31d564c103cc25a237ace494",
+      "closed_baseline_sha256": "c3a412d013cc4bf157e1202c2e1262aa639a5c867920d29c596bf652db1c8064",
+      "load_and_stop_limits": {
+        "load_min_ram_free_gib": 10.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "cpu_runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+      "actual_input_counts": {
+        "cold": 12267,
+        "repeat": 12267,
+        "middle-edit": 12267,
+        "omitted-history": 67
+      }
+    },
+    "cp0-current-control": {
+      "command_sha256": "c74a60d2ab3f8d4b60f6a3c79a916409b7ca2fcd3791a5556d700a7b7a0f1aae",
+      "job_helper_sha256": "467a55c532c2a884af1ec3040f9906857c116d5d31d564c103cc25a237ace494",
+      "closed_baseline_sha256": "c3a412d013cc4bf157e1202c2e1262aa639a5c867920d29c596bf652db1c8064",
+      "load_and_stop_limits": {
+        "load_min_ram_free_gib": 10.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "cpu_runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+      "actual_input_counts": {
+        "cold": 12267,
+        "repeat": 12267,
+        "middle-edit": 12267,
+        "omitted-history": 67
+      }
+    }
+  },
+  "arm_order": [
+    "cp4-spacing1024",
+    "cp0-current-control"
+  ],
+  "experiment_limits": {
+    "working_set_ceiling_gib": 4.0,
+    "entry_ram_gib": 10.0,
+    "entry_commit_gib": 12.0,
+    "runtime_ram_stop_gib": 3.0,
+    "case_deadline_seconds": 2400,
+    "score_window_seconds": 1200,
+    "job_deadline_seconds": 10000,
+    "context_slot_tokens": 16384,
+    "context_actual_tokens": 12267,
+    "predecessor_wait_seconds": 604800,
+    "admission_wait_seconds_per_arm": 7200
+  },
+  "authored_controls_sha256": "6c2b40c60d5dbaa7b2085229dbdb075ef4d9bbea994f31a165d2f5f6e67191eb",
+  "authored_controls": [
+    "bind-exact-live-owner",
+    "reject-reused-process-as-live",
+    "reject-unexpected-observer-command",
+    "reject-changed-pins",
+    "live-owner-precedes-terminal-evidence",
+    "refuse-review-needed-or-unknown-exit",
+    "accept-verified-prelaunch-deferral",
+    "refuse-mismatched-deferral-samples",
+    "refuse-workbench-after-claimed-prelaunch-deferral",
+    "accept-verified-editor-and-backend-closure",
+    "refuse-nonclosed-editor-phase",
+    "refuse-changed-native-predecessor-ownership"
+  ],
+  "active_editor_first": true,
+  "native_requests_in_recovered_scope_at_observation": 0
+}

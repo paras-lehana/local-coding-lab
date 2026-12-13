@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · 12K checkpoint comparison restored.** The original
+12,267-token comparison now follows the active Continue changed-rule
+trial. Use the same CPU 16K q8_0 profile to compare four checkpoints
+at 1,024-token minimum spacing with zero checkpoints. The test is
+waiting for the verified editor closure and fresh admission.
+[Recovered queue and unchanged limits](../../../reports/2026-12-13-qwen4-12267-after-editor-registration.md)
+
 **13 December · supplemental CSV.** The exact high/512 CSV reply scored
 **12/32** on the supplemental multi-boundary fixture, passing every
 partition of three inputs and none of the other five. Its original

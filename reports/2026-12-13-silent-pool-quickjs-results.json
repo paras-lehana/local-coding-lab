@@ -1,0 +1,226 @@
+{
+  "scope": "three supplemental virtual-time settlement checks",
+  "prior_runtime_and_controls_sha256": "b6fe898aabf4f5e7b23049ec58ee068d9959762ba5800b94c81d54867705e5d2",
+  "collector_sha256": "b1fc2fc77f6e803909eba9f0ae0259a1322e0967f8a68b36646a7bff933c8f23",
+  "reviewed_exact_source_sha256": "e103611edfd5ceb777692aa56cae131afa13334523639ee2a02b64cab768d0f9",
+  "source_packet_sha256": "d6dd1fdc4e1a54f491ab2f0c4c58dcb1de1aaab3024a1842200f609750b562ff",
+  "runner_sha256": "28db89b3f28d5b8cb5b6ce0578ded04d3e7dea75b0980124879059c9c08b2082",
+  "fixture_sha256": "c3469a2a04041466957400136c730713c97284818fd886ccfd23a925f08b0313",
+  "runtime_artifact_manifest_sha256": "6a48f112d01f7172de726a7c80f55666654490c94017e4d2541c1007248c3497",
+  "case_input_pins": {
+    "qwen3-17b-cap512": {
+      "publication_sha256": "085ba56e56093f3e02a2e8a7671fc7c98a6276134bd43d5329c1e882abeecb7e",
+      "request_sha256": "4d5f193b482ff2ed46a3a9315342fac0d52553add447387be16c598d3d36ae6b",
+      "response_sha256": "65341b5d2dc53eee6b196c334e050e3abba2c70b8515add681b550d7712237d2",
+      "stream_sha256": "a9cbbd5d4683540a7442c197ca87ffa2574b0c8141af76e8f9dade88c2879f10",
+      "archived_isolation_outcome_sha256": "0f1446d593124ae534d03dc3d2a2d450a01b0cbcc2bf9a344f1f61e3e160bcda",
+      "candidate_source_sha256": "c59aa100460493917f47e26c44630b76f48a1c2a67b7e47e6bddb8be16ea006c",
+      "native_stop_receipt_sha256": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+      "exact_jsonl_stream_reconstruction": true,
+      "fenced_original": true,
+      "syntax_check_exit_code": 0,
+      "original_isolated_exit_code": 0,
+      "original_isolated_stdout_bytes": 0,
+      "original_isolated_stderr_bytes": 0,
+      "original_behavior_grade": null,
+      "source_anchors": {
+        "outer_promise_constructor": [
+          52
+        ],
+        "empty_resolution": [
+          54
+        ],
+        "dispatch_not_linked_to_outer_settlement": [
+          58
+        ],
+        "worker_count_increases": [
+          25,
+          43
+        ],
+        "appends_by_completion": [
+          13
+        ]
+      },
+      "source_observations": [
+        "The only resolve call returns the empty result. There is no reject call that settles the outer promise.",
+        "A nonempty success has no path to settle the returned promise, even if every scheduled callback fulfills.",
+        "The work count increases without a decrement and can stop processing after starting limit items total.",
+        "Results are pushed as each callback completes instead of being assigned by input index."
+      ]
+    },
+    "qwen35-9b": {
+      "publication_sha256": "9da10912ec08dd40faabe48ba8b68651dbbbe18fcceb5f95d2475fd9337d6f03",
+      "request_sha256": "224e1c43e79f8a9d7e9b28caa84e26b9f7a5205ceb9e1c7ddbc38402945c2ba3",
+      "response_sha256": "b2d0caa452a063bf60b33090868106b317c25ac0403523213b9cba87e9b76d18",
+      "stream_sha256": "0bb7468619a81de252a09412616b696f9bb66ea9697415c665b8608c2ecbe31c",
+      "archived_isolation_outcome_sha256": "0f1446d593124ae534d03dc3d2a2d450a01b0cbcc2bf9a344f1f61e3e160bcda",
+      "candidate_source_sha256": "0fb0c2e158ecfae372d0ab2a1778e35973e4c6ae0e9fed0df9fe1de1a4f9731d",
+      "native_stop_receipt_sha256": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+      "exact_jsonl_stream_reconstruction": true,
+      "fenced_original": false,
+      "syntax_check_exit_code": 0,
+      "original_isolated_exit_code": 0,
+      "original_isolated_stdout_bytes": 0,
+      "original_isolated_stderr_bytes": 0,
+      "original_behavior_grade": null,
+      "source_anchors": {
+        "then_called_directly_on_callback_result": [
+          23
+        ],
+        "completion_callback": [
+          24
+        ],
+        "promise_instance_reject_attempt": [
+          31
+        ],
+        "outer_finish_check": [
+          46
+        ],
+        "finish_called_for_empty_only": [
+          53
+        ],
+        "second_pending_race_arm": [
+          56
+        ]
+      },
+      "source_observations": [
+        "Successful callbacks refill the queue but never invoke the outer finish check, which is called only during an empty input.",
+        "The other race arm never settles. A nonempty successful async input can finish all work without delivering a result.",
+        "A synchronous callback value is used directly with .then. The rejection path calls .reject on ordinary promises."
+      ]
+    },
+    "qwen3-17b-off": {
+      "publication_sha256": "75066df82c200a88eaadc14dcac27bb8efcc2dc8f6b48021d7872ee3787b8ad8",
+      "request_sha256": "c86121dc9b87db75ce7d57d96ba6123c21a84ab078394932d1bf4c0f5f85fbf9",
+      "response_sha256": "557ffb16b5ce32138d4ff9bd95666d63683aa0235db4073521b63ce814821e9d",
+      "stream_sha256": "6eec2f1556b091abbaa35db553dfeacd680f7ee27a6276fa8ab9207a1fba8f7e",
+      "archived_isolation_outcome_sha256": "fdefbe269860f7417b5c4005016d22c3b5200a8e91b26942db6b743cfe7cbe5f",
+      "candidate_source_sha256": "e1c5b7bca3439dfd5095c986115a38d089a4845bc1fa1f4969e77ebb553428e9",
+      "native_stop_receipt_sha256": "e2f36d4441970b6b29eb0d1dd948215894829806b0070039e567a386e4f04bb4",
+      "exact_jsonl_stream_reconstruction": true,
+      "fenced_original": true,
+      "syntax_check_exit_code": 0,
+      "original_isolated_exit_code": 0,
+      "original_isolated_stdout_bytes": 861,
+      "original_isolated_stderr_bytes": 0,
+      "original_behavior_grade": {
+        "passed": 4,
+        "total": 11
+      }
+    }
+  },
+  "archived_results": {
+    "qwen3-17b-cap512": {
+      "checks": [
+        {
+          "name": "reject-before-unresolved-peer-finishes",
+          "passed": false,
+          "reason": "the first two workers did not start together"
+        },
+        {
+          "name": "wait-for-replacement-worker",
+          "passed": false,
+          "reason": "the replacement worker did not start"
+        },
+        {
+          "name": "preserve-null-rejection-and-stop",
+          "passed": false,
+          "reason": "the pool did not preserve the first rejection reason"
+        }
+      ],
+      "guest_capabilities": {
+        "process": "undefined",
+        "require": "undefined",
+        "fetch": "undefined",
+        "WebAssembly": "undefined",
+        "read": "undefined",
+        "requireViaConstructor": "undefined"
+      },
+      "timer_steps": 5
+    },
+    "qwen35-9b": {
+      "checks": [
+        {
+          "name": "reject-before-unresolved-peer-finishes",
+          "passed": false,
+          "reason": "the first rejection did not reach the caller while a peer was pending"
+        },
+        {
+          "name": "wait-for-replacement-worker",
+          "passed": false,
+          "reason": "the replacement worker did not start"
+        },
+        {
+          "name": "preserve-null-rejection-and-stop",
+          "passed": true
+        }
+      ],
+      "guest_capabilities": {
+        "process": "undefined",
+        "require": "undefined",
+        "fetch": "undefined",
+        "WebAssembly": "undefined",
+        "read": "undefined",
+        "requireViaConstructor": "undefined"
+      },
+      "timer_steps": 3
+    },
+    "qwen3-17b-off": {
+      "checks": [
+        {
+          "name": "reject-before-unresolved-peer-finishes",
+          "passed": false,
+          "reason": "the first rejection did not reach the caller while a peer was pending"
+        },
+        {
+          "name": "wait-for-replacement-worker",
+          "passed": false,
+          "reason": "the pool settled while its replacement worker was pending"
+        },
+        {
+          "name": "preserve-null-rejection-and-stop",
+          "passed": true
+        }
+      ],
+      "guest_capabilities": {
+        "process": "undefined",
+        "require": "undefined",
+        "fetch": "undefined",
+        "WebAssembly": "undefined",
+        "read": "undefined",
+        "requireViaConstructor": "undefined"
+      },
+      "timer_steps": 1
+    }
+  },
+  "per_case_scores_out_of_three": {
+    "qwen3-17b-cap512": 0,
+    "qwen35-9b": 1,
+    "qwen3-17b-off": 1
+  },
+  "authored_controls_match_previous": true,
+  "authored_host_receipt": {
+    "status": "exited",
+    "returncode": 0,
+    "elapsed_seconds": 0.594,
+    "sampled_peak_working_set_bytes": 58945536,
+    "minimum_available_ram_bytes": 4046065664,
+    "node_sha256": "63c259c81e5d472b5f11c8d506070130cb04a1ecf84b80377a34ed6ec9048088",
+    "packet_sha256": "3a49338c19b09b25d2e1449958ce21e1bc4d835a4e983f85ee8da7bb0e8eaaa4",
+    "stdout_sha256": "6982f55ccb0fdefa5a7342119ed01d4f024d87357821baa5969af8a5127ae043",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "archived_host_receipt": {
+    "status": "exited",
+    "returncode": 0,
+    "elapsed_seconds": 0.313,
+    "sampled_peak_working_set_bytes": 59142144,
+    "minimum_available_ram_bytes": 4071530496,
+    "node_sha256": "63c259c81e5d472b5f11c8d506070130cb04a1ecf84b80377a34ed6ec9048088",
+    "packet_sha256": "1c8b6c9ab69e9ab1041b0462045a69afec177543c9f376889e33bda01861147e",
+    "stdout_sha256": "542756f29b3dccb6c7c30d88ade4f7cab6141e327436e1ee9e10183b9e5d16f2",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "native_requests": 0,
+  "process_unhandled_rejection_observation": null
+}

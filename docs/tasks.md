@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · recover the Qwen4 12K checkpoint comparison.** The
+previous grading dependency ended before any model load. The fresh
+observer is live behind the current Continue changed-rule run. It
+preserves both original arms, four cases and resource floors. Twelve
+handoff controls passed. A separate isolated QuickJS diagnostic tested
+three exact archived worker pools and closed with scores of 0/3, 1/3
+and 1/3. [Observer](../reports/2026-12-13-qwen4-12267-after-editor-registration.md)
+· [Worker-pool results](../reports/2026-12-13-silent-pool-quickjs-results.md)
+
 **13 December · close the staged CSV supplemental batch.** Verified all
 twelve exact sources in separate bounded WASI guests after three authored
 controls reproduced their expected partition scores. Qwen4 scored 12/32,

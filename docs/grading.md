@@ -188,6 +188,11 @@ process-level unhandled rejections. The guest reproduced four authored
 settlement control outcomes, including their negative messages, before
 running four archived answers. [Diagnostic and isolation scope](../reports/2026-12-13-quickjs-worker-pool-settlement-diagnostic.md)
 
+A second guest run applies the same three checks to two originally
+silent replies and one thinking-off comparison. Silence in the
+original fixture still has an unset frozen verdict.
+[Exact follow-up checks](../reports/2026-12-13-silent-pool-quickjs-results.md)
+
 ## Model-authored tests
 
 Record the number of tests that actually ran. An empty successful exit

@@ -2,6 +2,16 @@
 
 ## Latest status and resume order
 
+**13 December, 23:02 IST.** The matched Qwen4 12K comparison is back in
+the native queue after the current Continue trial. The same four prompts
+and both original CPU q8 profiles are pinned. Twelve handoff controls
+passed, and the recovered comparison is waiting for the live editor
+observer to terminate. A separate QuickJS diagnostic exercised two
+originally silent worker pools and their thinking-off reference. The
+three profiles scored 0/3, 1/3 and 1/3 on its settlement checks.
+[Recovered comparison](../../../reports/2026-12-13-qwen4-12267-after-editor-registration.md)
+· [Exact worker-pool outcomes](../../../reports/2026-12-13-silent-pool-quickjs-results.md)
+
 **13 December, 22:48 IST.** The isolated WASI guest completed all
 32 supplemental CSV checks on twelve exact archived replies. Qwen4
 high/512 scored 12/32, Coder 14B 1/32, and ten other profiles 0/32.
