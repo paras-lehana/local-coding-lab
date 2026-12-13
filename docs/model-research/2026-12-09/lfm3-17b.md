@@ -289,3 +289,5 @@ The offline grader waits for the closed retrieval Job. It requires the exact too
 4. Rotate through the verified QAD and higher quants with the same prompts and profiling after the baseline's report. A held-out user task and seeds 74 and 75 determine whether useful accuracy survives.
 
 Vision, audio and image output are inapplicable to this text checkpoint. The LFM3 family lists other checkpoints for those modalities. The native short-response screen is complete. File, coding, occupied-context, higher-precision, editor and held-out trials remain pending.
+
+On 13 December, the 1 GiB Q6 CPU file arm finished its artifact and Windows history review at 4.67 GiB available. The observer handed off at 5.01 GiB, and the worker measured 4.97 GiB against its 5 GiB entry floor. It returned before starting the server. The original LFM3 observer resumed, and this attempt produced zero model requests. [Admission measurements and control cases](../../../reports/2026-12-13-lfm3-q6-file-arm-pre-reviewed-admission.json)

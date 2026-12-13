@@ -1,0 +1,128 @@
+{
+  "scope": "Identical original-cue prompt, six supplied tool results, and a value-free JSON schema.",
+  "baseline_report_sha256": "d72540bbb9dd9ba333af44e7fea545f510f6842d557ceb2a76ec9cf7846b184c",
+  "calibration_sha256": "e3a37555293e3023d4b95eda20e8af413d295ba4cf98e3177607aeeb23546509",
+  "native_result_sha256": "1c5967ea3790ecbaa29c88f6ba950492152e77a6122256d46062652f3fb08810",
+  "native_closure_sha256": "24279fe2f18d144585ffddaca7a77a782eb59ff7172eb623e727df2550e6f947",
+  "restoration_sha256": "f3b4f751d68eb83d0f0801a714e461c12c9c7809337104e7fe53dd0a26591ba3",
+  "unchanged_reviewed_history_sha256": "947fb4415b05b34d991cab052fc1c7d2805a26831f969f2471ca591b057c3aac",
+  "earlier_pre_launch_attempt": {
+    "worker_available_ram_gib": 4.827610015869141,
+    "terminal_sha256": "dad1ccc4e88697f9d7936a62ab684a9729aa58790b0decfc246c4ef6906146de",
+    "worker_log_sha256": "7ffd9b0abf654fc80f4f067d7e6025aca869e757fc7936ebdefdb299b01c8188",
+    "outcome": "initial worker sample passed; a later native RAM check rejected entry"
+  },
+  "warm_controller": {
+    "plan_sha256": "9673f60c2d480c4048130a40ce0edeb883a1673bd6df8af29dd92c8a7c58869d",
+    "two_native_entry_ram_gib": [
+      4.967796325683594,
+      4.9489288330078125
+    ],
+    "final_native_available_ram_gib": 4.882347106933594,
+    "working_set_ceiling_gib": 0.75
+  },
+  "baseline": {
+    "strict_response_grade": {
+      "strict_json": true,
+      "strict_schema": false,
+      "facts_ok": 3,
+      "facts_total": 9,
+      "reported_source_mode_correct": true,
+      "verified_citations_ok": 0,
+      "verified_citations_total": 8,
+      "exact_inventory": false,
+      "absence_citation_is_null": false
+    },
+    "stream": {
+      "wall_seconds": 27.61144410003908,
+      "finish_reason": "stop",
+      "first_event_seconds": 17.432255499996245,
+      "first_content_seconds": 17.432470500003546,
+      "error": null
+    },
+    "usage": {
+      "completion_tokens": 200,
+      "prompt_tokens": 1605,
+      "total_tokens": 1805,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "typed_final": {
+    "native": {
+      "status": "complete",
+      "error": null,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 262,
+        "prompt_tokens": 1605,
+        "total_tokens": 1867,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1605,
+        "prompt_ms": 18005.72,
+        "prompt_per_token_ms": 11.218517133956388,
+        "prompt_per_second": 89.1383404829132,
+        "predicted_n": 262,
+        "predicted_ms": 13834.621,
+        "predicted_per_token_ms": 53.006210727969346,
+        "predicted_per_second": 18.865713777052513
+      },
+      "stream": {
+        "wall_seconds": 31.90700000000652,
+        "finish_reason": "stop",
+        "first_event_seconds": 18.07799999997951,
+        "first_content_seconds": 18.07799999997951,
+        "error": null
+      },
+      "visible_chars": 816,
+      "returned_tool_calls": 0,
+      "executed_tool_calls": 0,
+      "request_sha256": "12c986d1202c86bcb75879ffc5b71d30fae993655a67bffe5a570ac16a825557",
+      "response_sha256": "fd2f61ac505339dcb1c71f18fb6c90d3619b0595fa8187751ac73d8cc9390303"
+    },
+    "source_delivery": 6,
+    "strict_response_grade": {
+      "strict_json": true,
+      "strict_schema": false,
+      "facts_ok": 3,
+      "facts_total": 9,
+      "reported_source_mode_correct": true,
+      "verified_citations_ok": 0,
+      "verified_citations_total": 8,
+      "exact_inventory": false,
+      "absence_citation_is_null": false
+    },
+    "stream_sha256": "c99df39baf9ac09daf8f64afc67d50863443a6a1cc3eeb524e09406616fdb82e",
+    "typed_fact_matches": {
+      "service": true,
+      "endpoint": false,
+      "retries": false,
+      "enabled": false,
+      "timeout_ms": false,
+      "cache_dir": false,
+      "hindi_status": false,
+      "may_delete_cache": true,
+      "api_key": true,
+      "source_mode": true
+    }
+  },
+  "wire_schema_validation": {
+    "baseline_valid": false,
+    "baseline_error_keywords": [
+      "type"
+    ],
+    "typed_valid": true,
+    "inventory_sorted_and_unique": false,
+    "absence_citation_is_null": false
+  },
+  "deltas_on_complete_reply": {
+    "facts": 0,
+    "citations": 0
+  }
+}

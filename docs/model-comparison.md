@@ -1,5 +1,12 @@
 # Current model comparison
 
+**13 December · enforce answer types in Qwen3 0.6B Q4.** The packet
+with a schema had the same six file results and **1,605** input tokens
+as the original. It finished in **31.91 s** versus **27.61 s** and
+passed the submitted schema. Both scored **3/9 facts and 0/8 grounded
+citations**. The typed response still failed the frozen inventory and
+missing-source rules. [Matched response, schema and grades](../reports/2026-12-13-qwen3-0p6b-q4-typed-final-native.json)
+
 **13 December · test a policy-precedence reminder on Qwen3 0.6B Q4.**
 Both cold replies used the same six supplied files and scored **3/9
 facts and 0/8 grounded citations**. The reminder changed the answer

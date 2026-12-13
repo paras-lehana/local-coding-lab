@@ -1,5 +1,13 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**13 December · replay the compact Q4 final with a typed response.**
+One `response_format` field changed. The original prompt, six source
+bodies and 384-token allowance were identical. The new response passed
+the submitted schema and still applied the same wrong values. It
+finished in **31.91 s**, with **3/9 facts and 0/8 grounded citations**.
+The file inventory and absent-source citation still failed.
+[Native response and original comparison](../../../reports/2026-12-13-qwen3-0p6b-q4-typed-final-native.json)
+
 **13 December · compare two closing instructions on compact Q4.**
 Replacing only the final user message with a cue about policy order
 and citations changed input from **1,605 to 1,609 tokens**. Both cold

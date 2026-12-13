@@ -1,5 +1,28 @@
 # Task log — Local Coding Lab
 
+**13 December · grade the completed typed Qwen3 control.** The first
+lease failed the native RAM recheck. Initializing the collector
+before the second observation passed both entry samples and the
+native admission at **4.88 GiB**. The **31.91 s** final passed the
+submitted schema and scored the same **3/9 facts and 0/8 citations**.
+The original LFM3 observer resumed after verified closure.
+[Compared replies and admission receipts](../reports/2026-12-13-qwen3-0p6b-q4-typed-final-native.json)
+
+**13 December · register a typed Qwen3 final-answer control.** The
+pinned renderer and tokenizer reproduced the exact six-source
+**1,605-token** prompt after adding only `response_format`. The
+observing CPU slot requires 4.75 GiB available, with a 5 GiB upper
+bound for the temporary handoff. [Preflight](../reports/2026-12-13-qwen3-0p6b-q4-typed-final-preflight.json)
+
+**13 December · move the LFM3 Q6 review ahead of admission.**
+Verified the 1 GiB CPU command, weight digest and Windows history at
+**4.67 GiB** available before observing for a native launch. The native
+entry and running floors remain **5 GiB** and **3 GiB**. Six authored
+controls checked the handoff, including priority at **5.25 GiB**.
+Two observer samples cleared **5 GiB**. The worker then measured
+**4.97 GiB** and returned before launch. The original queue resumed.
+[Offline review, measured window and control outcomes](../reports/2026-12-13-lfm3-q6-file-arm-pre-reviewed-admission.json)
+
 **13 December · test a policy-precedence cue in the compact CPU slot.**
 The original and new Qwen3 0.6B Q4 cues completed in **27.61** and
 **28.23 s** with six identical supplied file bodies. The original cue

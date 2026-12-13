@@ -2,6 +2,38 @@
 
 ## Latest status and resume order
 
+**13 December, 20:46 IST.** The LFM3 Q6 file arm's reviewed imports
+are ready before observation. The same 1 GiB CPU command requires
+**5 GiB** available to launch and checks Windows history before the
+native run. The three-package comparison retains priority at
+**5.25 GiB**. The occupied-context and output-cap replays remain
+behind it. [Prior launch-boundary evidence](../../../reports/2026-12-13-lfm3-q6-file-arm-pre-reviewed-admission.json)
+
+**13 December, 20:41 IST.** Qwen3 Q4's typed final passed the
+submitted JSON Schema in **31.91 s**. The same six sources still
+yielded **3/9 facts and 0/8 grounded citations**, and the inventory
+list and absent source remained wrong. The first lease failed the
+second stage of RAM admission. The next lease initialized the
+collector ahead of the memory check and ran at **4.88 GiB** available.
+The Job closed and returned ownership to the original LFM3 observer.
+Coverage is now **2,084 attempts across 1,887 configurations**.
+[Exact matched result](../../../reports/2026-12-13-qwen3-0p6b-q4-typed-final-native.json) · [Current tables](../../../reports/2026-12-13-experiment-tables-qwen3-typed-final-v1/index.md)
+
+**13 December, 20:37 IST.** The smaller Qwen3 Q4 follow-up keeps the
+original six sources, **1,605 input tokens**, 384-token output budget
+and rendered prompt. Its sole request change is a JSON schema that
+supplies the shape and types. It observes only between **4.75 GiB**
+and **5 GiB** available, before the LFM3 range. Native grading is
+pending. [Calibrated request and admission](../../../reports/2026-12-13-qwen3-0p6b-q4-typed-final-preflight.json)
+
+**13 December, 20:32 IST.** The separately reviewed **1 GiB LFM3 Q6**
+file arm cleared the observer gate twice, then measured **4.97 GiB**
+at worker start against its unchanged **5 GiB** requirement. It
+produced zero requests and restored the original LFM3 observer. In
+the preceding primary-queue samples, **17 adjacent pairs** had
+enough RAM and commit for the smaller arm's range. Those observations
+still need fresh worker admission. [Exact pre-review and closeout](../../../reports/2026-12-13-lfm3-q6-file-arm-pre-reviewed-admission.json)
+
 **13 December, 20:19 IST.** The two compact Qwen3 Q4 closing-cue
 requests finished in the existing **0.75 GiB** CPU scope, with the same
 **3/9 facts and 0/8 grounded citations**. Both are in the matrix, which

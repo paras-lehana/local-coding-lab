@@ -1,0 +1,35 @@
+{
+  "scope": "One schema-constrained follow-up to the exact original-cue reply, with six previously supplied file bodies.",
+  "status": "registered-and-observing-at-capture",
+  "baseline_report": "2026-12-13-qwen3-precedence-cue-native-pair.json",
+  "baseline_visible_behavior": {
+    "strict_json": true,
+    "strict_schema": false,
+    "facts_ok": 3,
+    "facts_total": 9,
+    "grounded_citations_ok": 0,
+    "grounded_citations_total": 8
+  },
+  "only_new_request_field": "response_format",
+  "schema_contains_answer_values_or_source_paths": false,
+  "prompt": {
+    "tokens": 1605,
+    "exact_supplied_file_bodies": 6,
+    "render_sha256": "f47a55eada4b0d427f8fd6df4fe3fa114de535e9084f156b4033f4fba04e1083",
+    "token_vector_sha256": "fba78ad82517b4b1e113a39c59a8bdb34acc96a75561be0878145482fab5cb01",
+    "same_render_and_token_vector_as_baseline": true,
+    "output_allowance": 384,
+    "context_capacity": 2048,
+    "unreserved_tokens": 59
+  },
+  "scope_limits": {
+    "cpu_working_set_ceiling_gib": 0.75,
+    "ram_entry_floor_gib": 4.75,
+    "ram_running_floor_gib": 3.0,
+    "commit_entry_floor_gib": 8.0,
+    "lease_upper_ram_gib_exclusive": 5.0
+  },
+  "calibration_sha256": "e3a37555293e3023d4b95eda20e8af413d295ba4cf98e3177607aee6b23546509",
+  "plan_sha256": "7d02af24aaa83f6ee18d889dc43fc9ff69a92edcf84b92d6b9dcfdebff089531",
+  "native_quality_result_at_capture": null
+}

@@ -1,0 +1,112 @@
+{
+  "captured_at": "2026-12-13T20:31:59+05:30",
+  "scope": "One LFM3 Q6 eager file arm with offline artifact and Windows history review.",
+  "same_native_ram_floor_gib": 5.0,
+  "same_running_floor_gib": 3.0,
+  "priority_start_floor_gib": 5.25,
+  "working_set_gib": 1.0,
+  "review_available_ram_gib": 4.671073913574219,
+  "complete_review_sha256": "00704c1fc8c548931bdae63fcbaace91b631bd124bb6627be1f8fcb1172a5e5c",
+  "reviewed_history_records": 75,
+  "reviewed_stopping_event_count": 25,
+  "staged_setup_sha256": "378ebbcb14d9c4f148875abdf74eba03f6c171395c9a7a25da1215fd5cf5805f",
+  "plan_sha256": "21c65035efcd8c04870cf37eb6ccd272b500dca1ce5bb90d2c3827e29519bcd7",
+  "terminal_sha256": "99116e28d048fe40e5178a57fd251e90e3cdd704710f62083f01da1670bae672",
+  "primary_observer_status_at_capture": "live",
+  "terminal": {
+    "outcome": "capacity-deferred-before-run",
+    "worker_exit": 0,
+    "result_sha256": "5f264cb4706da1372330ec1b6ff1a0cc1c44844247df827bf5697297f539a86d",
+    "cases": {}
+  },
+  "memory_window": {
+    "samples": 114,
+    "minimum_ram_bytes": 4941582336,
+    "maximum_ram_bytes": 5389684736,
+    "eligible_samples": 2,
+    "eligible_adjacent_pairs": 1,
+    "first": "2026-12-13T20:25:48.519513+05:30",
+    "last": "2026-12-13T20:31:34.239293+05:30"
+  },
+  "historical_primary_band_comparison": {
+    "sample_count": 207,
+    "latest_sample_unix_time": 1797174118.5133398,
+    "peak_available_ram_gib": 5.171787261962891,
+    "old_narrow_range_samples": 0,
+    "new_range_samples": 26,
+    "new_range_adjacent_pairs": 17,
+    "observed_sample_prefix_sha256": "eae646ec70d9f7f331541dd6205a4e59ac55b029b557a2ef6eb86f959b051a75",
+    "scope": "Historical primary queue samples. This compares RAM and commit only; a native guard checks fresh conditions independently."
+  },
+  "authored_admission_controls": {
+    "scope": "authored control of handoff into unchanged guard",
+    "native_launches": 0,
+    "controller_sha256": "572568306f186fa84fdc2b3652ee63ea3df2d5e0268587d04658fcd623261482",
+    "controls": [
+      {
+        "available_ram_gib": 4.99,
+        "available_commit_gib": 16.0,
+        "engine_idle": true,
+        "original_launch_function_reached_in_mock": false
+      },
+      {
+        "available_ram_gib": 5.0,
+        "available_commit_gib": 16.0,
+        "engine_idle": true,
+        "original_launch_function_reached_in_mock": true
+      },
+      {
+        "available_ram_gib": 5.12,
+        "available_commit_gib": 16.0,
+        "engine_idle": true,
+        "original_launch_function_reached_in_mock": true
+      },
+      {
+        "available_ram_gib": 5.25,
+        "available_commit_gib": 16.0,
+        "engine_idle": true,
+        "original_launch_function_reached_in_mock": false
+      },
+      {
+        "available_ram_gib": 5.12,
+        "available_commit_gib": 11.99,
+        "engine_idle": true,
+        "original_launch_function_reached_in_mock": false
+      },
+      {
+        "available_ram_gib": 5.12,
+        "available_commit_gib": 16.0,
+        "engine_idle": false,
+        "original_launch_function_reached_in_mock": false
+      }
+    ],
+    "receipt_sha256": "5374b8f1dd437cb31be08ea0c6858b1e84e55a9cee78774296af87ad49eda8db"
+  },
+  "worker_admission": {
+    "time": 1797174098.7691898,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 4.96649169921875,
+    "commit_limit_gib": 93.73804473876953,
+    "commit_available_gib": 16.73016357421875,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6066.0,
+    "gpu_c": 37.88,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47",
+    "passes_native_floor": false
+  },
+  "worker_admission_sha256": "6052a23e80ed20469ca91fbf4342abc81bdd56f4543428e49cd3ade6cc72e56c",
+  "restoration_sha256": "d16f53953af9fcaaa289e69cfb36b13c73410817204927e11f6cb25cbb2ced8a",
+  "native": {
+    "native_cases": 0,
+    "candidate_request_file_count": 0
+  },
+  "post_ownership_memory": {
+    "receipt_sha256": "56bc9aa74e09587a616a0536b4ad96d3e17c1110dd8be359c14e2bbe737e6495",
+    "available_ram_gib": 5.00592041015625,
+    "available_commit_gib": 16.782878875732422,
+    "time": "2026-12-13T20:31:34.617440+05:30",
+    "available_ram_drop_to_worker_sample_mib": 40.375
+  }
+}

@@ -1,5 +1,25 @@
 # Prompt log — Local Coding Lab
 
+**13 December · close the typed Qwen3 replay.** The original and
+constrained requests had the same rendered input and six file
+returns. Schema validation passed for the constrained output, with
+the same fact and citation scores. The native request, response and
+event stream matched the frozen rubric run. [Outcome](../reports/2026-12-13-qwen3-0p6b-q4-typed-final-native.json)
+
+**13 December · separate answer format from source accuracy.** Use
+the earlier exact original-cue request and add a schema with field
+names and types. Require the same rendered input and token IDs
+before comparing strict final format and grounded facts. The owned
+observer is registered. [Preflight](../reports/2026-12-13-qwen3-0p6b-q4-typed-final-preflight.json)
+
+**13 December · test whether prior review gives LFM3 Q6 a viable gap.**
+Staged artifact and Windows history checks before the brief native
+admission interval. The launcher retained both fresh RAM checks and
+the exact reviewed command. Six authored cases covered the entry and
+priority boundaries, insufficient commit and a busy engine. The live
+window produced zero native requests.
+[Exact registration and closeout](../reports/2026-12-13-lfm3-q6-file-arm-pre-reviewed-admission.json)
+
 **13 December · keep testing within the available RAM.**
 An owned-process trim required two near-floor samples and closed
 without acting. A smaller qualified CPU slot admitted a separate
