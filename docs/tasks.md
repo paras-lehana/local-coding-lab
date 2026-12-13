@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · recover the two missing TypeScript configurations.**
+Qwen3.5 4B Q6 GPU33 passed 23/26 with the same source as CPU. Qwen3
+1.7B Q6 with a requested cap of 512 passed 1/26. The ledger selects ten
+new metrics for each of the 18 archived results. No model was loaded by
+this import.
+[Canonical table and verification](../reports/2026-12-13-typescript-canonical-adoption.json)
+
 **13 December · compare TypeScript behavior from the original replies.**
 Verified 18 complete requests, the selected source and each archived
 isolated receipt. Only Qwen4 passed 26/26 and it wrapped the code in a

@@ -1,10 +1,17 @@
 # Experiment coverage index
 
-**13 December · inspect TypeScript pagination failures by input.**
-The companion table maps the original 18 deployments to their archived
-strict compiler, runtime and source format results. It includes both
-Flint sampler packages and the matching Qwen3.5 4B CPU and CUDA replies.
-[Per-deployment TypeScript table](../reports/2026-12-13-archived-typescript-pagination-comparison.md)
+**13 December · filter the original TypeScript results in the main table.**
+Ten new columns cover strict compilation, reply format, runtime checks,
+TypeErrors, and five input conditions. All 18 archived results have
+measured values. Two historical rows recover Qwen3.5 4B Q6 GPU33 and
+Qwen3 1.7B Q6 with the requested 512-token reasoning cap. The other
+1,797 rows default to `not-tried` for the new fields. The matrix now
+contains **1,815 configurations and 1,783 snapshots**. All 1,765 earlier
+attempt seals and 442,031 earlier explicit cells verified unchanged.
+[Current configuration tables](../reports/2026-12-13-experiment-tables-typescript-v1/index.md)
+· [Manifest](../reports/2026-12-13-experiment-tables-typescript-v1/manifest.json)
+· [Original results](../reports/2026-12-13-archived-typescript-pagination-comparison.md)
+· [Adoption receipt](../reports/2026-12-13-typescript-canonical-adoption.json)
 
 **13 December ? put frozen CSV partition outcomes in the main table.**
 Five columns cover selected Python syntax, raw source format, inputs

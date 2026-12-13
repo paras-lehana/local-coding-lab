@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · put TypeScript checks beside each original deployment.**
+The two missing rows use their original profile and HTTP request. The
+512-token reasoning cap is stored as requested because enforcement was
+unmeasured. The 18 new selections carry the existing isolated outcomes
+with the old registry cells and seals preserved.
+[Ledger adoption proof](../reports/2026-12-13-typescript-canonical-adoption.json)
+
 **13 December · keep one pagination prompt and distinguish three outcomes.**
 The audit used the original task message and isolated outcomes. It records
 TypeScript 5.9.3 compilation, 25 runtime checks and whether the raw reply
