@@ -119,6 +119,21 @@ This correction was made during the 15 October campaign: original results are
 retained, unchanged candidates were rerun, and the report identifies affected
 scores. The positive control includes leading line/block comments.
 
+## WASI Python inventory diagnostic
+
+One reviewed inventory response was graded in CPython 3.12.0 under
+Wasmtime 50.0.4 on Windows. The guest received the runner, frozen suite,
+and exact answer through standard input. It received no host directory
+mounts, environment variables, network, or WASI threads. The filesystem
+and networking controls failed as expected, and an infinite loop hit
+the fuel limit. A 128 MiB guest-memory limit, host deadline, and sampled
+host memory guard bounded execution. The runner reproduced the Linux
+inventory totals for three archived inputs and the failure labels for
+two of them. The Q4 response's four passes are a separate diagnostic
+with a hash-bound source-screen allowance. Keep established Linux
+results for the other tasks and runtimes.
+[Runtime and unchanged-input controls](../reports/2026-12-13-qwen35-0p8b-q4-inventory-wasi-diagnostic.json)
+
 ## Worker-pool settlement diagnostics
 
 Use the frozen JavaScript scorer for the existing eleven checks. The separate

@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**13 December · record the Qwen3.5 Q4 inventory WASI diagnostic.**
+The archived source passed **4/10** after review of two exact
+expressions. Its original frozen screening result is retained. The
+matrix now contains **2,085 attempts across 1,887 configurations**.
+The new attempt records an isolated check of existing output.
+[Current tables](../reports/2026-12-13-experiment-tables-inventory-wasi-v1/index.md)
+· [Page manifest](../reports/2026-12-13-experiment-tables-inventory-wasi-v1/manifest.json) · [Preserved seals](../reports/2026-12-13-inventory-wasi-matrix-adoption.json)
+
 **13 December · add compact Qwen3's typed final.** The response fits the
 submitted JSON Schema. It independently retains **3/9 facts and 0/8
 grounded citations** and fails the frozen inventory and missing-source

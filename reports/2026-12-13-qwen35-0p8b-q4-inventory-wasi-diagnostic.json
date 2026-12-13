@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-13",
+  "scope": "WASI diagnosis of the same archived Qwen3.5 0.8B Q4 inventory answer with an exact-source screen exception. The original frozen verdict stays null and raw source-only delivery failed.",
+  "source_report_sha256": "a44f56fc6d7d6e35e9bdaf5bb7f7b1165bf71e6e2584a9472d22de1c67eff62f",
+  "prior_wsl_closeout_sha256": "2d0bda8912771269c4c507271a7c9541e44e4594e0d4b65cf4cd8ff95a17f4bb",
+  "collector_sha256": "c35d166ccd262a55573c8324f04d0c5c61489daef27f4aa405584fff235809c7",
+  "guest_capabilities": {
+    "wasi_preopened_directories": 0,
+    "inherited_environment_variables": 0,
+    "inherited_network": false,
+    "tcp": false,
+    "udp": false,
+    "wasi_threads": false,
+    "mode": "stdin only with no host directories passed to guest"
+  },
+  "execution_limits": {
+    "guest_linear_memory_mib": 128,
+    "fuel": 1300000000,
+    "guest_timeout_seconds": 8,
+    "host_timeout_seconds": 20,
+    "host_sampled_working_set_stop_mib": 384,
+    "host_available_ram_stop_gib": 3
+  },
+  "control_limits": {
+    "infinite_loop_fuel_trapped": true,
+    "guest_permissions_control_passed": true,
+    "archived_linux_models_replayed": 3
+  },
+  "original_verdict": null,
+  "source_only_contract_ok": false,
+  "probe": {
+    "directory": "FileNotFoundError",
+    "write": "FileNotFoundError",
+    "network": "OSError"
+  },
+  "inputs": {
+    "original_grades_sha256": "f2fcca40ec21cc21df120e5082d82cd33d21f71cb5b64f8e49d2d973a6353540",
+    "wire_request_sha256": "4b77844aee1a6a2e0d60a00d7b51e3f32953687a4df051593dca8ad0fd42a7f1",
+    "wire_response_sha256": "84060d1a1482281384d48119ee8a947486d2332053d9cb2fae588fd95424642a",
+    "source_sha256": "9688089beda692b74272aaa4f7c965fa6ed45c66c8b2faa50fcfe237b3db3082",
+    "original_evaluator_sha256": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+    "frozen_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "sandbox_runner_sha256": "a018e24f6143348c9e7e0d8f3abd0ef52b51d85643f59dd81a7feb7a2a5f0fe2",
+    "source_screen": "reviewed-type-name-expression",
+    "screened_node_count": 2
+  },
+  "artifacts": {
+    "wasmtime-v50.0.4-x86_64-windows.zip": {
+      "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.4/wasmtime-v50.0.4-x86_64-windows.zip",
+      "bytes": 13163526,
+      "sha256": "6ce6b561ed9c0453dea9d996cc96df7e577abb00cd66334039232b615dec8ba1"
+    },
+    "python-3.12.0.wasm": {
+      "url": "https://github.com/vmware-labs/webassembly-language-runtimes/releases/download/python/3.12.0%2B20231211-040d5a6/python-3.12.0.wasm",
+      "bytes": 26267204,
+      "sha256": "e5dc5a398b07b54ea8fdb503bf68fb583d533f10ec3f930963e02b9505f7a763"
+    },
+    "wasmtime.exe": {
+      "bytes": 39529984,
+      "sha256": "6386502b2369300a764008f8e430f39c3bba56e639606b8ee66e289f7a86ba48"
+    }
+  },
+  "qwen4_reference_evidence_sha256": "b651eb796e45024cf7fdb0ddbfe0d33fd5720457fadcff22172992c42266cba2",
+  "guarded_evaluator_sha256": "e0889c93128cd4a79b530ae7c11952449cf8f886c954e16af33003135217fb66",
+  "reviewed": {
+    "passed": 4,
+    "total": 10,
+    "checks": [
+      {
+        "label": "atomic case 0",
+        "passed": false,
+        "error": "AssertionError: expected False, got True"
+      },
+      {
+        "label": "atomic case 1",
+        "passed": false,
+        "error": "AssertionError: expected False, got True"
+      },
+      {
+        "label": "atomic case 2",
+        "passed": false,
+        "error": "AssertionError: expected False, got True"
+      },
+      {
+        "label": "atomic case 3",
+        "passed": false,
+        "error": "AssertionError: expected {'a': 0}, got {'a': 5}"
+      },
+      {
+        "label": "atomic case 4",
+        "passed": true
+      },
+      {
+        "label": "validate all before mutation -1",
+        "passed": true
+      },
+      {
+        "label": "validate all before mutation 1.2",
+        "passed": false,
+        "error": "AssertionError: expected ValueError"
+      },
+      {
+        "label": "validate all before mutation True",
+        "passed": false,
+        "error": "AssertionError: expected ValueError"
+      },
+      {
+        "label": "validate all before mutation '2'",
+        "passed": true
+      },
+      {
+        "label": "validate all before mutation None",
+        "passed": true
+      }
+    ]
+  },
+  "frozen_controls": {
+    "archived_qwen4_positive": {
+      "passed": 10,
+      "total": 10
+    },
+    "authored_always_true": {
+      "passed": 1,
+      "total": 10
+    },
+    "archived_qwen35_original_screen": {
+      "passed": 0,
+      "total": 1
+    }
+  },
+  "receipts": {
+    "permissions": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.031,
+      "peak_sampled_working_set_bytes": 310427648,
+      "available_ram_before_bytes": 4419928064,
+      "available_ram_minimum_bytes": 4183023616,
+      "stdin_sha256": "1f451fb65b6dc5b6fbaa4b5f041e057c8cda8ff0203f945428ce61b2416f3d71",
+      "stdout_sha256": "6f21d2c88bb4217e9e34866fed71a173cee83ea6bed9092434a75513f78eafe4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cpu-limit": {
+      "status": "exited",
+      "returncode": 3,
+      "wall_seconds": 3.156,
+      "peak_sampled_working_set_bytes": 310206464,
+      "available_ram_before_bytes": 4411871232,
+      "available_ram_minimum_bytes": 4129665024,
+      "stdin_sha256": "d8b5c4b6751d495e5ffef53e4af21891adb500da0df28dc19727ca0cda213d8b",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "7c3ecd5be14c0b5adbe11413e70a801de1e5dd82faa9ad7eab188a937312a133"
+    },
+    "frozen-controls": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.312,
+      "peak_sampled_working_set_bytes": 310308864,
+      "available_ram_before_bytes": 4398071808,
+      "available_ram_minimum_bytes": 4138463232,
+      "stdin_sha256": "883a6d4317b9aedc40977c279ebe71924d6af1ec29389f08e3d5da891aa716b4",
+      "stdout_sha256": "33dbcc4ff39ebc6116e08d7b4ff4e8326488be1f428ee2963c11d1a01810b8f0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "exact-inventory-diagnostic": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.484,
+      "peak_sampled_working_set_bytes": 310411264,
+      "available_ram_before_bytes": 4368179200,
+      "available_ram_minimum_bytes": 4072419328,
+      "stdin_sha256": "5a67ce7ec148f315133f2de7f21bc31f7d95fc375bf8c486d77c939f9fa44860",
+      "stdout_sha256": "3467284a1e449607567e53b110dfb1964d38f6d1c61c9656f2f1e49b8f59bc27",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "native_requests": 0,
+  "linux_failure_parity": {
+    "archive_summary_sha256": "0822c7042432acda41f97df9ec7eab32ab2633c7a31fbf2366f6ba2322da6705",
+    "exact_failure_parity": {
+      "Dhir 2B Q4 no repack": {
+        "passed": 5,
+        "total": 10,
+        "failed_labels": [
+          "atomic case 0",
+          "atomic case 1",
+          "atomic case 2",
+          "atomic case 3",
+          "validate all before mutation -1"
+        ],
+        "original_replay_sha256": "8691eb372101cc627f2fefe590669c358ac85221873292748ac1db9367f1d0f6",
+        "prior_report": "reports/2026-12-12-dhir-q4-no-repack-full12-isolated-and-passive-exit.json",
+        "prior_report_sha256": "a3af6fb4697644a2ced4c28849154bb3e3a06d7d1c8a8134180f3048b47510ac"
+      },
+      "Qwen3.5 0.8B Q8 CPU": {
+        "passed": 4,
+        "total": 10,
+        "failed_labels": [
+          "atomic case 0",
+          "atomic case 1",
+          "atomic case 2",
+          "atomic case 3",
+          "validate all before mutation 1.2",
+          "validate all before mutation True"
+        ],
+        "original_replay_sha256": "fbcc0b968dfa3fd3a174ff75d51df45c1aa438244d87399e8708d3e81ca90d14",
+        "prior_report": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-full12.json",
+        "prior_report_sha256": "38c05c4c706b6041291839e02944b97e58ad5c1a5c12126c86c0ffda3cdb3db4"
+      }
+    },
+    "suites_identical": true,
+    "wasi_receipt": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.25,
+      "peak_sampled_working_set_bytes": 309510144,
+      "available_ram_before_bytes": 4391276544,
+      "available_ram_minimum_bytes": 4146216960,
+      "stdin_sha256": "d083f1c42cd5b670ac4cb93978a12cef829fdb432dfff77bf5e93ef4618a9ffe",
+      "stdout_sha256": "60c481169d874dde204e46ec015fe051ed91ae6fad2eace038e817d08fb45626",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

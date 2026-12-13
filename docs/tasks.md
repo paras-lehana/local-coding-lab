@@ -7368,3 +7368,12 @@ the earlier identical Kimi return saved 8,153 on the numbered original.
 No new inference or scoring. The serial LFM3, compact Qwen and Qwen4
 Continue chain remains below its reviewed available-RAM entry floors.
 See reports/2026-12-13-ledger-transport-token-budgets.md.
+
+13 December 22:04 IST. WASI diagnostic graded the exact screened Qwen3.5
+0.8B Q4 inventory reply 4/10. Three archived Linux controls reproduced
+their totals and two reproduced the individual failing checks. The
+diagnostic peaked near 296 MiB sampled host working set. Original raw
+format and source screen remain separate. Canonical index retains all
+2,084 original seals and adds one diagnostic attempt. The compact
+native worker still waits for its reviewed RAM floor. See
+reports/2026-12-13-qwen35-0p8b-q4-inventory-wasi-diagnostic.json.

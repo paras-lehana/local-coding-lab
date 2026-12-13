@@ -1,5 +1,14 @@
 # Current model comparison
 
+**13 December · grade the screened Qwen3.5 0.8B Q4 inventory answer.**
+The exact response passed **4/10** in a separate hash-bound WASI
+diagnostic. It failed all four substantive stock/atomicity cases and
+accepted floats and Booleans. Its archived Q8 answer failed the same six
+checks. The profiles differ in several settings, so this score gives no
+isolated quantization effect. The original source-only failure and empty
+frozen verdict are retained.
+[Exact inventory results](../reports/2026-12-13-qwen35-0p8b-q4-inventory-wasi-diagnostic.json)
+
 **13 December · enforce answer types in Qwen3 0.6B Q4.** The packet
 with a schema had the same six file results and **1,605** input tokens
 as the original. It finished in **31.91 s** versus **27.61 s** and

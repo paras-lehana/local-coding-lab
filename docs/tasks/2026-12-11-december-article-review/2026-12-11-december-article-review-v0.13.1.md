@@ -2,6 +2,15 @@
 
 ## Latest status and resume order
 
+**13 December, 22:04 IST.** Graded the screened Qwen3.5 0.8B Q4
+inventory answer in a bounded, mount-free WASI guest. It passed 4/10 in
+a separate diagnostic. The unchanged evaluator reproduced the archived
+Qwen4, Qwen3.5 Q8 and Dhir inventory scores, including the failure labels
+for Q8 and Dhir. The diagnostic took 3.48 seconds and used about 296 MiB
+of sampled working set. Keep the original source-format and screening
+results. The native queue stayed in its admission window.
+[Diagnostic and runtime parity](../../../reports/2026-12-13-qwen35-0p8b-q4-inventory-wasi-diagnostic.json)
+
 **13 December, 21:50 IST.** The LFM3 package window closed before load.
 Its 586 samples peaked at 5.17 GiB available RAM against 5.25 GiB
 required. The compact Qwen3.5 occupied-context observer verified the
