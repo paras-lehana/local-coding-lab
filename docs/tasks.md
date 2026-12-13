@@ -1,5 +1,21 @@
 # Task log — Local Coding Lab
 
+**13 December 17:25 IST ? close Qwen3.5 0.8B Q4 qualification and retry coding.**
+All five native controls completed. The 1,029-token source cases recovered
+the stated facts and missed strict citations. The first coding worker
+refused before native creation when available RAM fell from two qualifying
+samples to 5.57 GiB. A new serial retry uses the same twelve cases and
+the same 6 GiB floor. The old dependent lanes retain their review receipts.
+[Live qualification and coding handoff](../reports/2026-12-13-qwen35-0p8b-q4-live-qualification.md)
+
+**13 December ? distinguish visible coding output from successful delivery.**
+Rebuilt 156 native streams and matched their archived usage and final bytes.
+A 512-token ceiling restored 10/12 complete Qwen3 1.7B replies from 0/12
+with uncapped thinking. None of the compact model's three effort profiles
+passed a full fixture. Preserve delivery and grading as separate gates
+when continuing each model in the live queue.
+[All cohorts and matched controls](../reports/2026-12-13-frozen-coding-visible-delivery.md)
+
 **13 December 17:15 IST · verify the compact Indic deadline and handoff.**
 The Q6/Q8 observer closed after 900 admission samples, with 2.27 GiB
 peak against the 6 GiB entry floor and zero native attempts. The

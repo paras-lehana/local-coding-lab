@@ -1,5 +1,18 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? grade the compact Q4 occupied source controls.**
+Replayed five exact requests and streams. Compared cold, repeat, changed
+middle source and omitted history with the original source bytes. Exact
+citations scored 0/6, 0/6 and 2/6 in the three source cases.
+[Source scores and native counters](../reports/2026-12-13-qwen35-0p8b-q4-live-qualification.md)
+
+**13 December ? check answer arrival, completion and fixture grades independently.**
+Replayed the original serialized coding streams. Verified first text,
+normal stop, native counters, frozen grades and the exact 512-token
+request override. Retain the 2,048/3,072 total-output budgets in the
+comparison and leave unreported native reasoning counts empty.
+[Replay protocol and exact evidence](../reports/2026-12-13-frozen-coding-visible-delivery.md)
+
 **13 December · recheck file-probe read receipts.**
 Reproduced duplicate-key, ambiguous-ID and wrong-turn cases, then
 exercised the shared matching rules across budget, collector and

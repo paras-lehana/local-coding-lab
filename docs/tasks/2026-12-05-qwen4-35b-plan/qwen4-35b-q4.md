@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December ? archived default-high coding replies.** The four-expert
+GPU launch began 9/12 answers and completed 8/12. Seven passed every
+fixture check. The observed median first visible answer was 316.48 seconds,
+and six prompts completed within ten minutes. Keep this original
+3,072-token total cap separate from the later targeted ceiling controls.
+[Per-task timings and output limits](../../../reports/2026-12-13-frozen-coding-visible-delivery.md)
+
 **13 December · isolate the effect of moving one changing source.**
 The final file position raised the exact edited-input prefix from
 6,043 to 12,043 tokens within the same 12,267-token prompt. The

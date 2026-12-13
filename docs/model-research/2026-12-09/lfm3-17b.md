@@ -1,5 +1,11 @@
 # LiquidAI LFM3-1.7B
 
+**13 December ? archived frozen-coding delivery.** The CPU8K Q4
+thinking-off profile began all twelve answers within a minute. Only
+three completed, and the two full isolated verdicts had zero full
+passes. Nine reached the 3,072-token output ceiling.
+[Original stream and behavior counts](../../../reports/2026-12-13-frozen-coding-visible-delivery.md)
+
 **13 December · check source placement and thinking mode.**
 The same source packet preserves 12,799 matching leading tokens when
 thinking switches, while moving the changed file from the middle to the

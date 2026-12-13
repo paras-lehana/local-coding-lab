@@ -1,5 +1,11 @@
 # Dhir2B Q4: measured Hindi/Hinglish CPU diagnostic
 
+**13 December ? CPU stock and no-repack replay.** Both Q4 CPU4K
+profiles completed all twelve requests. Omitting repack improved
+median decode from 11.79 to 12.64 tok/s, with seven shorter paired
+completions and zero full passes in either profile.
+[Matched native settings and stream timings](../../../reports/2026-12-13-frozen-coding-visible-delivery.md)
+
 **13 December ? separate Dhir's missed files from answer delivery.**
 The archived Q4 run received five of six exact source files and stopped
 with invalid JSON. Its earlier manual review recorded three correct facts.

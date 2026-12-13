@@ -1,5 +1,12 @@
 # Qwen3-1.7B Q6: fast dense control, weak thinking-off coding
 
+**13 December ? matched stream review.** At the same 2,048-token
+total limit, the 512-token thinking ceiling recovered 10/12 normal
+answers from 0/12 uncapped, while thinking off delivered 12/12. All three
+arms produced zero full fixture passes. The off and capped median normal
+reply took 1.62 and 3.31 seconds, respectively.
+[Response timings and exact controls](../../../reports/2026-12-13-frozen-coding-visible-delivery.md)
+
 **13 December ? record both thinking-on CSV attempts.**
 Both requests used the same GPU16K f16-KV profile, seed and 2,048-token
 overall reply allowance. The request with a **512-token reasoning cap**

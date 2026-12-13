@@ -1,5 +1,20 @@
 # Current model comparison
 
+**13 December ? test Qwen3.5 0.8B Q4 at 1,029 occupied tokens.**
+CPU-only greeting completed in 0.437 s. Three supplied-source replies
+scored 7/7 facts each, with 0/6, 0/6 and 2/6 exact citations. The
+repeat reused zero prompt tokens. The model returned exact `UNKNOWN`
+when source and history were omitted.
+[Memory, stream and source checks](../reports/2026-12-13-qwen35-0p8b-q4-live-qualification.md)
+
+**13 December ? compare coding delivery and thinking overhead.**
+Qwen4 Q4 delivered eight normal finals and seven full passes on twelve
+frozen tasks. LFM3 began all twelve inside a minute and completed three.
+Qwen3 1.7B Q6 completed 12/12 with thinking off, 10/12 at a 512-token
+reasoning ceiling and 0/12 uncapped under the 2,048-token output ceiling.
+All three 1.7B profiles had zero full passes.
+[All thirteen settings and exact response timelines](../reports/2026-12-13-frozen-coding-visible-delivery.md)
+
 **13 December · verify the long-history tool cases past 50K actual tokens.**
 On the 640-record case Qwen3.6 Q4 with a 2,048 MiB expert cache passed
 in **365.38 s** at **52,030** peak input tokens. Gemma 4 26B QAT
