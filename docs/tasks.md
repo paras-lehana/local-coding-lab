@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · increase the compact queue's E: reserve.**
+Applied reversible NTFS compression to 370 tracked matrix files and
+168 older preview copies with exact published counterparts. Rechecked
+all 538 logical hashes, Git blob identities and physical allocations.
+The files released **143.49 MiB**, leaving **492.83 MiB** above the
+compact queue's existing disk floor. The Indic observer still waits
+for 6 GiB available RAM.
+[Measured recovery](../reports/2026-12-13-published-matrix-and-preview-storage-recovery.json)
+
 **13 December · verify six Continue analyses on the same four attachments.**
 All four source files reached each model byte-for-byte. Qwen4 delivered
 the only complete analysis. Three replies hit the output limit and two

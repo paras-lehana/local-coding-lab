@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · recover disk headroom while the native queue waits.**
+Limited the operation to generated result tables and exact older
+copies. Verified the published Git blobs before changing NTFS
+compression, exercised reversibility on a disposable control in both
+batches and independently rechecked all 538 files. Model and runtime
+files were outside the operation.
+[Allocation and custody receipt](../reports/2026-12-13-published-matrix-and-preview-storage-recovery.json)
+
 **13 December · compare actual source delivery and edit outcomes in Continue.**
 Verified six byte-matched four-file deliveries from captured request bodies.
 Measured visible output from the original SSE chunk boundaries and kept

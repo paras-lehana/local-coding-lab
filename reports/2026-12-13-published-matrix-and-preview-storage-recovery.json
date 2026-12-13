@@ -1,0 +1,54 @@
+{
+  "schema": "published-document-and-preview-copy-storage-recovery-v1",
+  "date": "2026-12-13",
+  "published_commit": "2aab139e1bffc8fc739715fc74241d38099e6b15",
+  "source_scope": "Tracked published matrix files and separate inactive preview copies matching a published Git blob. NTFS metadata changed in place.",
+  "available_ram_floor_bytes": 1449551462,
+  "batches": [
+    {
+      "asset_group": "published-worktree",
+      "files_verified_again": 370,
+      "file_allocation_bytes_recovered": 106261786,
+      "volume_free_before_bytes": 13821591552,
+      "volume_free_after_bytes": 13927784448,
+      "plan_sha256": "1adc45208ab7eb7c111d0172661e6946e1268d3f10b13e066c7c77f30b471c4f",
+      "operation_transcript_sha256": "ec75647bce1cdd08d020a1bfc8c0684d27dc2b86d2491f27971a6df1cfadacea",
+      "terminal_receipt_sha256": "b19cffad38bedd040b5ac05d111d9f7851cb4ed4324ba3541cc979d0f4438a35",
+      "selector_source_sha256": "d28358159a1d63af048134473fc854c33d1d053469de77ab862a4336eda99ad6",
+      "disposable_roundtrip": {
+        "original_allocated": 835584,
+        "compressed_allocated": 106496,
+        "original_identity_and_bytes_restored": true
+      }
+    },
+    {
+      "asset_group": "older-matching-preview-copies",
+      "files_verified_again": 168,
+      "file_allocation_bytes_recovered": 44198719,
+      "volume_free_before_bytes": 13927772160,
+      "volume_free_after_bytes": 13972094976,
+      "plan_sha256": "8c2e1ea0961a95ce86f86a9866f1d7f8d1e606bc8df85effe76eb4e6d35d93e9",
+      "operation_transcript_sha256": "231c743256c1191d1ca04c17fd4fdaa1d2394bd4ea23baeee2baa126b4d88f3b",
+      "terminal_receipt_sha256": "497417c8b996a3f475d75c4ec036cfbbed2462126c45570d0001d9ce61f83d56",
+      "selector_source_sha256": "be2d7e478716a52ab2f70738d76472a76176c2cad20f9566940f29cbf639ccbb",
+      "disposable_roundtrip": {
+        "original_allocated": 835584,
+        "compressed_allocated": 106496,
+        "original_identity_and_bytes_restored": true
+      }
+    }
+  ],
+  "changes_to_model_or_runtime_files": 0,
+  "owner_applications_closed": 0,
+  "model_requests_sent": 0,
+  "files_deleted_from_evidence": 0,
+  "verified_independent_file_count": 538,
+  "verified_file_allocation_bytes_recovered": 150460505,
+  "volume_free_gain_bytes": 150503424,
+  "volume_free_after_bytes": 13972094976,
+  "compact_queue_disk_floor_bytes": 13455327232,
+  "compact_queue_starting_disk_margin_bytes": 366264320,
+  "compact_queue_ending_disk_margin_bytes": 516767744,
+  "assigned_physical_ram_release_bytes": null,
+  "native_admission_still_pending": "Indic 6 GiB available physical RAM with its existing commit and disk thresholds."
+}
