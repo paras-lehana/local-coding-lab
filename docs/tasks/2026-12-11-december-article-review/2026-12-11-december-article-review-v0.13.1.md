@@ -1,5 +1,18 @@
 # December article review and experiment decisions
 
+## 13 December · recover interval results and input preservation
+
+The current matrix records **1,833 settings and 1,976 snapshots**.
+For interval subtraction, Qwen4 Q4 passes all 105 frozen checks.
+Qwen3 4B Instruct Q6 provides the fast comparison at 98/105, with two
+input-mutation failures after matching the oracle. Coder 14B performed
+well on the invoice task and changed inputs in 59 interval cases where
+it had already returned equal output. Keep input preservation in the
+held-out coding and saved-edit comparisons. The archive review
+adds no inference results and leaves all live admissions unchanged.
+[Interval comparison](../../../reports/2026-12-13-archived-interval-subtraction.md)
+· [Experiment matrix](../../experiment-matrix.md)
+
 ## 13 December · compare all available frozen SQLite receipts
 
 The canonical matrix now records **1,831 settings and 1,955 snapshots**.

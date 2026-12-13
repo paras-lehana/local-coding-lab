@@ -1,5 +1,16 @@
 # Experiment coverage index
 
+**13 December · expose interval results and input mutation.**
+Eight additional columns cover complete behavior, equal output, input
+mutation after correct output, other errors and unfenced delivery.
+Two historical Qwen3.5 4B GPU33 launch records were recovered. The
+ledger contains **1,833 configurations, 1,976 snapshots and 475
+columns**. The import preserved all 1,955 earlier attempts
+and 443,878 prior explicit cells.
+[Current configuration tables](../reports/2026-12-13-experiment-tables-interval-archive-v1/index.md)
+· [Manifest](../reports/2026-12-13-experiment-tables-interval-archive-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-13-interval-archive-matrix-adoption.json)
+
 **13 December · index 49 exact SQLite results.**
 Eight columns expose correct fixtures, broken outputs and raw reply
 format. Four historical settings were recovered. The ledger now has

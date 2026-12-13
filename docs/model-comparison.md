@@ -1,5 +1,12 @@
 # Current model comparison
 
+**13 December · report interval correctness and input mutation separately.**
+Qwen4 35B Q4 passed **105/105**. Qwen3 4B Instruct Q6 passed **98/105**
+in **4.72 s** with two failures from input mutation. Coder 14B Q4
+returned equal intervals on **70/105** and passed **11/105** overall.
+Four deployments changed inputs after producing correct results.
+[Per-profile interval results](../reports/2026-12-13-archived-interval-subtraction.md)
+
 **13 December · compare reporting and nested-interval SQL behavior.**
 Qwen4 Q4 high with four GPU expert layers passed both tasks at
 **20/20** with Markdown-fenced SQL. GPT-OSS 20B medium passed the

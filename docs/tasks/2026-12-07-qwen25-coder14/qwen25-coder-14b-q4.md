@@ -1,5 +1,12 @@
 # Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
 
+**13 December · distinguish returned values from input preservation.**
+The original CPU Q4 interval reply returned equal intervals on 70/105
+cases. In 59 of them it changed the caller's lists. The unchanged
+implementation passed **11/105** complete frozen checks. Keep the
+input snapshot in future matched edits.
+[Interval evidence](../../../reports/2026-12-13-archived-interval-subtraction.md)
+
 **13 December · Python contracts.** The original CPU Q4 replies pass
 **10/10** atomic inventory checks and lead the two-file invoice archive
 with **14/15**. The invoice reply wraps its JSON in a fence and accepts

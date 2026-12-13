@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · reconcile unchanged interval task receipts.**
+Bound 21 previously collected candidate answers to the frozen
+interval-subtraction prompt. Verified both ordered assertions without
+executing candidate code. Only failures after equal output receive
+confirmed mutation credit.
+[Request and verdict pins](../reports/2026-12-13-archived-interval-subtraction.json)
+
 **13 December · compare archived SQLite reporting and interval prompts.**
 Verified 17 reporting and 32 interval requests against their pinned
 frozen prompts, original replies and isolated outcomes. Query correctness

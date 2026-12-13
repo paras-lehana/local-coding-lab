@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · reconcile interval subtraction behavior.**
+Twenty-one original checker outcomes separate returned interval equality
+and unchanged inputs. Qwen4 Q4 remains the 105/105 reference. The
+4B Instruct reply finished in 4.72 s with 98 passes. Coder 14B matched
+70 outputs and committed input mutations in 59 of them.
+[Behavior and format by deployment](../reports/2026-12-13-archived-interval-subtraction.md)
+· [Canonical adoption](../reports/2026-12-13-interval-archive-matrix-adoption.json)
+
 **13 December · recover reporting and interval SQLite verdicts.**
 Qwen4 Q4 scored 20/20 on both tasks. GPT-OSS medium scored 20/20 on
 intervals without fencing the query. The comparison distinguishes

@@ -1,5 +1,12 @@
 # Qwen3-4B-Instruct-2507 Q6: strong supplied-context recall, unreliable coding
 
+**13 December · interval-subtraction control.** The original GPU Q6
+reply finished in **4.72 s** and passed **98/105** frozen checks. It
+returned equal results in 100 cases, then failed input preservation
+in two. The original reply was fenced. Use this profile for a fast
+matched comparison where callers need immutable input.
+[Archived comparison](../../../reports/2026-12-13-archived-interval-subtraction.md)
+
 **13 December · distinguish the scheduling result from mutation.** This
 Q6 answer returned the right profit in all 60 small scheduling cases,
 but its direct sort changed 42 input lists. Dependency ordering passed
