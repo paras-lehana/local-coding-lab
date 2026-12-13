@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**14 December · add three LFM3 draft histories.**
+The table has **2,166 sealed attempts across 1,891 configurations**.
+Seven diagnostic columns capture the natural-stream draft results.
+The original terminal dispositions and all 2,163 prior seals remain.
+[Current tables](../reports/2026-12-14-experiment-tables-lfm3-sql-drafts-v1/index.md)
+· [Page manifest](../reports/2026-12-14-experiment-tables-lfm3-sql-drafts-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-lfm3-sql-draft-matrix-adoption.json)
+
 **14 December · add deterministic TTL cache clock checks.**
 Fifteen original configurations now have five case verdicts and an
 aggregate result. The ledger has **2,163 attempts across 1,891

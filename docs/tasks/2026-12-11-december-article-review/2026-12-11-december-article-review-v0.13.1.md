@@ -2,6 +2,13 @@
 
 ## Latest status and resume order
 
+**14 December · verify the LFM3 SQLite revision pattern.**
+The three natural streams emitted 39 closed SQL drafts. QAD reached
+8/20 on draft 12 and returned to zero. All three grammar-constrained
+replies ended normally and passed zero fixtures. Keep the pending
+LFM3 native tool/file comparison in its queue after Qwen4.
+[Complete draft measurements](../../../reports/2026-12-14-lfm3-sql-draft-wasi-comparison.md)
+
 **14 December · advance to Qwen4's Continue changed-rule trial.**
 The compact 4,096-output replay closed without either request.
 Its **480 observations** peaked at **4.37 GiB** against **6 GiB**

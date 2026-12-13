@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**14 December · audit the closed SQLite drafts.** The three natural
+streams produced 39 fully fenced attempts. QAD's twelfth draft
+passed 8/20 by returning one interval per resource. Its subsequent
+drafts fell back to zero. The three grammar-constrained replies
+ended normally and each passed zero of the frozen SQLite fixtures.
+[Isolated draft comparison](../../../reports/2026-12-14-lfm3-sql-draft-wasi-comparison.md)
+
 **13 December · restore the package comparison.** The earlier
 window closed at 5.17 GiB available against 5.25 GiB required and
 sent zero requests. A fresh observer waits for the current Qwen4

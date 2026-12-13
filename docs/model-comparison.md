@@ -1,5 +1,11 @@
 # Current model comparison
 
+**14 December · grade LFM3's SQLite draft sequence.**
+Base Q4 and base Q6 returned no passing fixtures in their closed
+drafts. QAD's twelfth draft passed 8/20 by grouping each resource
+into one interval. Its last three drafts and all three completed
+grammar replies scored 0/20. [Exact sequence and controls](../reports/2026-12-14-lfm3-sql-draft-wasi-comparison.md)
+
 **14 December · compare TTL expiry at integer precision boundaries.**
 Qwen4 Q4 high/512 passed **3/5**. Casting the lifetime to float
 caused early expiry in both large-integer cases. The other 14

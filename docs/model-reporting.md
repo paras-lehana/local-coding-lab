@@ -1,5 +1,11 @@
 # Evidence records for every model
 
+**14 December · resolve LFM3's closed-draft coding evidence.**
+The checklist records the QAD draft's 8/20 peak and return to zero,
+with separate outcomes for Q4 and Q6. The natural-stream deadlines
+and output cap still have no final-answer grade.
+[Model checklist and exact measurements](../reports/2026-12-14-lfm3-sql-draft-matrix-adoption.json)
+
 **14 December · record clock and expiry outcomes for nine model identities.**
 Fifteen exact deployments with 34/34 original cache results now have
 five supplemental checks apiece. The broader coding and editor

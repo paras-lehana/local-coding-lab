@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · compare all closed LFM3 SQLite drafts.**
+Evaluated 37 distinct exact queries across the three natural and
+three grammar-constrained streams. QAD produced one 8/20 draft
+before returning to zero. The three completed grammar queries
+each scored 0/20. [Archived SQLite comparison](../reports/2026-12-14-lfm3-sql-draft-wasi-comparison.md)
+
 **14 December · hand the native queue to Qwen4 Continue.**
 The compact 4,096-output retry recorded **480** samples, zero
 eligible and a **4.37 GiB** peak. Both requests remain pending.

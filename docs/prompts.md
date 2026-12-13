@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**14 December · verify whether LFM3 revisions improved SQLite correctness.**
+Reconstructed the exact fenced drafts from the pinned transport
+and timed each closure. Measured them alongside the terminal grammar
+queries under the immutable SQLite fixtures.
+[Exact results and grading distinction](../reports/2026-12-14-lfm3-sql-draft-wasi-comparison.md)
+
 **14 December · verify the next native trial after compact closeout.**
 Watched the original compact admission window end and verified that
 the Qwen4 Continue owner accepted its terminal receipt and began
