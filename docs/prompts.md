@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · recover a false handoff signal.** Verify the first
+observer's exit against the primary process and its sample stream.
+Treat a temporary subprocess as a reason to wait. The next native
+admission keeps the exact command and still requires a clear engine
+check, two eligible samples and the reviewed RAM floors.
+[Observed transition and authored controls](../reports/2026-12-13-lfm3-priority-telemetry-observer-recovery.json)
+
 **13 December · close the typed Qwen3 replay.** The original and
 constrained requests had the same rendered input and six file
 returns. Schema validation passed for the constrained output, with

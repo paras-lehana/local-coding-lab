@@ -1,0 +1,116 @@
+{
+  "captured": "2026-12-13T20:57:06.480935+05:30",
+  "scope": "Observer continuity and available RAM. No weight or model-quality result.",
+  "earlier_observation": {
+    "reported_outcome": "priority-has-advanced",
+    "samples": 101,
+    "peak_ram_gib": 4.899700164794922,
+    "native_leased": false,
+    "terminal_sha256": "55da81ad4dda54d9e339f186b6ac819299868edaa3ec3de3500d6909014c44d4"
+  },
+  "reproduced_interruption": {
+    "observation_sha256": "080a58bd3d68654420a001711ee93a2284aaf14f66477e1ab5689c2f173c58b7",
+    "observer_child": "nvidia-smi.exe",
+    "passive_samples": 382,
+    "new_primary_telemetry_samples": 3,
+    "actual_native_dispatch": false,
+    "scope": "Independent reproduction. The earlier observer did not log its exact child at exit."
+  },
+  "authored_controls": {
+    "receipt_sha256": "d6441e92a8b6f08d1bb50271802a47d80c9a46491a3519542ad5bf229ca392e7",
+    "cases": [
+      {
+        "dispatch_marker": false,
+        "parent_status": "running",
+        "child_names": [],
+        "outcome": "idle"
+      },
+      {
+        "dispatch_marker": false,
+        "parent_status": "running",
+        "child_names": [
+          "conhost.exe"
+        ],
+        "outcome": "idle"
+      },
+      {
+        "dispatch_marker": false,
+        "parent_status": "running",
+        "child_names": [
+          "nvidia-smi.exe"
+        ],
+        "outcome": "transient-priority-busy"
+      },
+      {
+        "dispatch_marker": false,
+        "parent_status": "running",
+        "child_names": [
+          "unknown.exe"
+        ],
+        "outcome": "transient-priority-busy"
+      },
+      {
+        "dispatch_marker": false,
+        "parent_status": "stopped",
+        "child_names": [],
+        "outcome": "transient-priority-busy"
+      },
+      {
+        "dispatch_marker": true,
+        "parent_status": "running",
+        "child_names": [],
+        "outcome": "priority-has-advanced"
+      }
+    ]
+  },
+  "fresh_observer": {
+    "plan_sha256": "45fd96e24662f0f37dd0f3a929370a3f6f4dcc883b59d43cb8f339da8e4d08cf",
+    "waiting_sha256": "492494ecb7630021cbd0236153132ad72bcbb09ce8ad706da3ebc6dc569c91a5",
+    "verified_process_live": true,
+    "samples": 56,
+    "telemetry_idle_transitions": 1,
+    "first_reproduced_wait": {
+      "available_ram_bytes": 4439957504,
+      "available_commit_bytes": 16544583680,
+      "time": "2026-12-13T20:54:21.160683+05:30",
+      "primary": {
+        "state": "transient-priority-busy",
+        "children": [
+          "nvidia-smi.exe"
+        ],
+        "status": "running"
+      }
+    },
+    "next_idle_sample": {
+      "available_ram_bytes": 4458602496,
+      "available_commit_bytes": 16559665152,
+      "time": "2026-12-13T20:54:24.217907+05:30",
+      "primary": {
+        "state": "idle",
+        "children": [],
+        "status": "running"
+      }
+    },
+    "sample_peak_ram_gib": 4.167186737060547,
+    "native_ram_floor_gib": 5.0,
+    "priority_ram_floor_gib": 5.25,
+    "native_requests": 0
+  },
+  "current_ram": {
+    "available_gib": 3.9139251708984375,
+    "commit_available_gib": 14.675060272216797,
+    "foreground_app": "Edge",
+    "working_sets_trimmed": 0,
+    "applications_closed": 0
+  },
+  "passive_ram_reclaim_check": {
+    "captured_at": "2026-12-13T20:59:24.8556504+05:30",
+    "available_bytes": 3872235520,
+    "standby_bytes_already_in_available": 3831283712,
+    "verified_observers": 4,
+    "sum_private_resident_bytes": 91693056,
+    "sum_working_set_bytes_including_shared_pages": 124506112,
+    "sampling": "Windows process performance counters and live command-line and creation-time rechecks.",
+    "actions": []
+  }
+}

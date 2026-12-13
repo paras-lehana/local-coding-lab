@@ -2,6 +2,14 @@
 
 ## Latest status and resume order
 
+**13 December, 20:57 IST.** The Q6 warm observer had returned early
+with a queue-advance message. The primary scope was still sampling.
+A read-only probe caught its short NVIDIA telemetry child. The
+corrected observer waited for the child to exit and resumed idle
+sampling on its next poll. Its native run and the three-package
+comparison wait for **5 GiB** and **5.25 GiB** respectively.
+[Exact observer and RAM evidence](../../../reports/2026-12-13-lfm3-priority-telemetry-observer-recovery.json)
+
 **13 December, 20:46 IST.** The LFM3 Q6 file arm's reviewed imports
 are ready before observation. The same 1 GiB CPU command requires
 **5 GiB** available to launch and checks Windows history before the

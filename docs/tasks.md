@@ -1,5 +1,17 @@
 # Task log — Local Coding Lab
 
+**13 December · keep the Q6 observer alive through telemetry.** The
+earlier warm observer exited, while the primary LFM3 process was
+still sampling RAM. A passive probe caught its temporary `nvidia-smi`
+child. The corrected observer exercised six controls and recorded a
+live return to idle on its next sample. It keeps the original **5 GiB**
+entry floor and the primary comparison's priority at **5.25 GiB**.
+Four verified queued workers held **87.4 MiB** of private resident
+memory against a **1.39 GiB** shortfall at a later snapshot. Windows
+already counted the standby pages as available. The workers stayed
+in place.
+[Reproduction and current launch status](../reports/2026-12-13-lfm3-priority-telemetry-observer-recovery.json)
+
 **13 December · grade the completed typed Qwen3 control.** The first
 lease failed the native RAM recheck. Initializing the collector
 before the second observation passed both entry samples and the

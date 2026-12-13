@@ -1,5 +1,11 @@
 # LiquidAI LFM3-1.7B
 
+**13 December · restore the pending Q6 file run's RAM check.** The
+primary observer continued sampling after the smaller observer
+exited. A new live observation saw the `nvidia-smi` child and resumed
+sampling when it exited. Both queue entries preserve their original
+memory requirements. [Process and admission evidence](../../../reports/2026-12-13-lfm3-priority-telemetry-observer-recovery.json)
+
 **13 December ? close the post-trim 1 GiB file trial at admission.**
 The 5.03 GiB post-review snapshot met the 5 GiB floor. The authoritative
 launch snapshot was 4.84 GiB, so no model process or request started.
