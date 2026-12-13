@@ -229,6 +229,16 @@ the model answer to turn the original run into a clean benchmark.
 
 ## Evidence and grading
 
+The context ladder scores strict JSON, exact typed facts, exact source
+mappings and refreshed values independently. Its omission question uses
+a separate `UNKNOWN` check. Run the offline grader on a verified,
+complete response using
+`python scripts/grade_context_ladder.py middle-edit answer.txt`.
+The grader keeps fact and mapping scores unset when raw JSON fails.
+Use the native token vector and cache counters to establish actual
+input length and reuse. [Verified compact calibration and original
+grades](../reports/2026-12-13-qwen35-0p8b-occupied-context-calibration-and-queue.json)
+
 Each run saves its manifest, source snapshot, prompt, outgoing requests, streamed
 events, separate reasoning/final text, tool responses, available timings/usage,
 and completion status. Preserve runtime logs and memory telemetry beside them.

@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · calibrate and queue longer occupied inputs.** The pinned
+offline tokenizer reproduced five native Q8 token sequences exactly.
+The three new rungs contain **4,125**, **8,208** and **12,256** input
+tokens. The live worker is registered behind the compact comparison
+for 36 matched cold, repeat, middle-edit and omission requests. The
+deterministic grader reproduced the archived Q8 cold answer's 7/7
+facts and 2/6 source mappings. No new native replies have arrived.
+[Calibration, original grades and live registration](../reports/2026-12-13-qwen35-0p8b-occupied-context-calibration-and-queue.json)
+
 **13 December · extend Q4 to the full compact comparison.** The registered
 follow-up runs 12 coding prompts, both file routes, both screenshot arms,
 and 22 Indic and coding prompts across two thinking settings. Offline

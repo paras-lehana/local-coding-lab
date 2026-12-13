@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · extend the long-context checklist.** Prepared matched
+4K, 8K and 12K occupied inputs across the three compact Qwen weights.
+Reproduced five archived native token sequences, regraded their unchanged
+context replies, and checked that a changed token vector prevents dispatch.
+The longer native comparison is queued behind the existing tests.
+[Occupied-context verification](../reports/2026-12-13-qwen35-0p8b-occupied-context-calibration-and-queue.json)
+
 **13 December · continue the complete precision comparison.** Q4 now
 has the same coding, linked-file, screenshot and Indic workloads staged
 as Q6 and Q8. Verified the launch settings and partial-batch continuation.

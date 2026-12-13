@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-13",
+  "scope": "Occupied-context follow-up for three verified quantizations of Qwen3.5-0.8B",
+  "offline_calibration": {
+    "publisher_inputs": {
+      "tokenizer_url": "https://huggingface.co/Qwen/Qwen3.5-0.8B/resolve/2fc06364715b967f1860aea9cf38778875588b17/tokenizer.json",
+      "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+      "tokenizer_bytes": 12807982,
+      "wheel_url": "https://files.pythonhosted.org/packages/65/71/0670843133a43d43070abeb1949abfdef12a86d490bea9cd9e18e37c5ff7/tokenizers-0.22.2-cp39-abi3-win_amd64.whl",
+      "wheel_sha256": "c9ea31edff2968b44a88f97d784c2f16dc0729b8b143ed004699ebca91f05c48",
+      "wheel_bytes": 2747786,
+      "metadata_sha256": {
+        "checkpoint": "87fade10c6b4c7e4337edd9c49337b72711e1586db756fec05cfb87a36c3659f",
+        "wheel": "04f79f2f3e2fc84f684592ac89d231cf6be4148f67c2ea430bcc8bc9db252873"
+      }
+    },
+    "archived_token_checks": {
+      "greeting": {
+        "tokens": 13,
+        "exact_token_vector": true
+      },
+      "1024-cold": {
+        "tokens": 1029,
+        "exact_token_vector": true
+      },
+      "1024-repeat": {
+        "tokens": 1029,
+        "exact_token_vector": true
+      },
+      "1024-middle-edit": {
+        "tokens": 1029,
+        "exact_token_vector": true
+      },
+      "1024-omitted-history": {
+        "tokens": 57,
+        "exact_token_vector": true
+      }
+    },
+    "archived_report_sha256": "f39a519f56c884618991085b1495b6b5452574a9bc7c6351deecdbcc0bd8e537",
+    "renderer_sha256": "aa89265b83a55e97a6860cb261566d8b9c19bcf55740669a188bb2a46f0a4385",
+    "template_sha256": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67",
+    "rungs": {
+      "4096": {
+        "filler_words": 3455,
+        "first_changed_token": 1965,
+        "cases": {
+          "cold": {
+            "body_sha256": "2981d0701910266ef1e73a3e5aff168b84b64c8e1b5f252a78ba16ad82fbd71c",
+            "token_receipt_sha256": "adedc93054c7d3e83bc6acc429b25de9d6ed6566112c5b1c5bdd04e7b5c34565",
+            "input_tokens": 4125,
+            "cache_requested": false,
+            "render_sha256": "2b5f0d200180b83d872277ecb7a72294493f17b770c133a3efba93ac8eefdefa"
+          },
+          "repeat": {
+            "body_sha256": "efb0a37ce0a111908a737520ab0a8a48146b83c4bd5940043b20bcfcabf2d969",
+            "token_receipt_sha256": "adedc93054c7d3e83bc6acc429b25de9d6ed6566112c5b1c5bdd04e7b5c34565",
+            "input_tokens": 4125,
+            "cache_requested": true,
+            "render_sha256": "2b5f0d200180b83d872277ecb7a72294493f17b770c133a3efba93ac8eefdefa"
+          },
+          "middle-edit": {
+            "body_sha256": "1a5a03e60956e94da7baa8af086388095d8817d19525dee707d1303cede6a280",
+            "token_receipt_sha256": "4ac0c4ecfb5b9525857b3384d629f8413502b12ff0dbf152530aa69fadd1b1d8",
+            "input_tokens": 4125,
+            "cache_requested": true,
+            "render_sha256": "568e48873c1703b4e0df544324027725ac460b3e145192cd936d70c9ffe50b1e"
+          },
+          "omitted-history": {
+            "body_sha256": "984d648cc83add712da95887e6e19e763f900f057b2d863ef54351765ff29faf",
+            "token_receipt_sha256": "75e25da062e50e93809bc8755cb2850a88b9c343e3419e3e41e342112413265f",
+            "input_tokens": 57,
+            "cache_requested": false,
+            "render_sha256": "4ffc24e91614d2ff5c66ba62291a1522ae3ceab1541f0b0c4ca5be4f40a70d96"
+          }
+        }
+      },
+      "8192": {
+        "filler_words": 7167,
+        "first_changed_token": 4006,
+        "cases": {
+          "cold": {
+            "body_sha256": "6783865b67402a43d19ef0d780ab765492d301f4ce22c10e9f686ac1d2668618",
+            "token_receipt_sha256": "33f8a353629a9bb9ec0960d793778c02972b5ee7c2496812a38ea9ff21e0a8cb",
+            "input_tokens": 8208,
+            "cache_requested": false,
+            "render_sha256": "234280b830d658b95389ec62cf8199b689ca0a983cdaa661b5b7c878c5173c56"
+          },
+          "repeat": {
+            "body_sha256": "a307bd66803b82f1e9a9733eb08c83486a524805e5897fd1e6136fc4150ea891",
+            "token_receipt_sha256": "33f8a353629a9bb9ec0960d793778c02972b5ee7c2496812a38ea9ff21e0a8cb",
+            "input_tokens": 8208,
+            "cache_requested": true,
+            "render_sha256": "234280b830d658b95389ec62cf8199b689ca0a983cdaa661b5b7c878c5173c56"
+          },
+          "middle-edit": {
+            "body_sha256": "4bd34e9193059aa91a4ac7f453e23662ecc73e85090179e5e0d85daea1d1b972",
+            "token_receipt_sha256": "286a02203ed03847569625fa74b2c3fcb4c569ac01cc3aef3108e5cec8554388",
+            "input_tokens": 8208,
+            "cache_requested": true,
+            "render_sha256": "413aa751263cbc3bd4cda7ce407030e7b2adc95792c5265d0d4cc9c392a260df"
+          },
+          "omitted-history": {
+            "body_sha256": "984d648cc83add712da95887e6e19e763f900f057b2d863ef54351765ff29faf",
+            "token_receipt_sha256": "75e25da062e50e93809bc8755cb2850a88b9c343e3419e3e41e342112413265f",
+            "input_tokens": 57,
+            "cache_requested": false,
+            "render_sha256": "4ffc24e91614d2ff5c66ba62291a1522ae3ceab1541f0b0c4ca5be4f40a70d96"
+          }
+        }
+      },
+      "12288": {
+        "filler_words": 10847,
+        "first_changed_token": 6030,
+        "cases": {
+          "cold": {
+            "body_sha256": "b89975bf27e0fc675dea1c363aeaf0f6f25f85f21f01a93927f4ac7804c205af",
+            "token_receipt_sha256": "1248ac6be0c62834d6cf7f2a643fde8b913267ab67bc1eeb319e9d1d3a078ce5",
+            "input_tokens": 12256,
+            "cache_requested": false,
+            "render_sha256": "18b5dde30fffbf9500d4532d3ec7fa4b7213bf0e64f550b232d13dd24d97c883"
+          },
+          "repeat": {
+            "body_sha256": "3be6a192f92615491e376a69c7edd78ce15c2cd8a0afde04ae7ac108644a02c1",
+            "token_receipt_sha256": "1248ac6be0c62834d6cf7f2a643fde8b913267ab67bc1eeb319e9d1d3a078ce5",
+            "input_tokens": 12256,
+            "cache_requested": true,
+            "render_sha256": "18b5dde30fffbf9500d4532d3ec7fa4b7213bf0e64f550b232d13dd24d97c883"
+          },
+          "middle-edit": {
+            "body_sha256": "1c29d8a7db19a29855d820490f70d21f32c84503ff4b7eed0ab70af44c95cf80",
+            "token_receipt_sha256": "83cd206feedf84a3bc699ae960dbe661d35a6a7973faee0b52495963b4aa89ef",
+            "input_tokens": 12256,
+            "cache_requested": true,
+            "render_sha256": "462fabccad6c8ad788979b77e613ee6a58c33d358c05d130f5c0296d4de6218a"
+          },
+          "omitted-history": {
+            "body_sha256": "984d648cc83add712da95887e6e19e763f900f057b2d863ef54351765ff29faf",
+            "token_receipt_sha256": "75e25da062e50e93809bc8755cb2850a88b9c343e3419e3e41e342112413265f",
+            "input_tokens": 57,
+            "cache_requested": false,
+            "render_sha256": "4ffc24e91614d2ff5c66ba62291a1522ae3ceab1541f0b0c4ca5be4f40a70d96"
+          }
+        }
+      }
+    },
+    "output_allowance": 1024,
+    "additional_slot_margin": 128
+  },
+  "grading_of_original_q8_1024_token_answers": {
+    "cold": {
+      "strict_json_object": true,
+      "schema": true,
+      "facts_correct": 7,
+      "facts_total": 7,
+      "source_mappings_correct": 2,
+      "source_mappings_total": 6,
+      "fact_matches": {
+        "service": true,
+        "healthPath": true,
+        "region": true,
+        "retryLimit": true,
+        "enabled": true,
+        "archiveTag": true,
+        "apiKey": true
+      },
+      "mapping_matches": {
+        "service": true,
+        "healthPath": false,
+        "region": true,
+        "retryLimit": false,
+        "enabled": false,
+        "archiveTag": false
+      }
+    },
+    "repeat": {
+      "strict_json_object": true,
+      "schema": true,
+      "facts_correct": 7,
+      "facts_total": 7,
+      "source_mappings_correct": 2,
+      "source_mappings_total": 6,
+      "fact_matches": {
+        "service": true,
+        "healthPath": true,
+        "region": true,
+        "retryLimit": true,
+        "enabled": true,
+        "archiveTag": true,
+        "apiKey": true
+      },
+      "mapping_matches": {
+        "service": true,
+        "healthPath": false,
+        "region": true,
+        "retryLimit": false,
+        "enabled": false,
+        "archiveTag": false
+      }
+    },
+    "middle-edit": {
+      "strict_json_object": true,
+      "schema": true,
+      "facts_correct": 7,
+      "facts_total": 7,
+      "source_mappings_correct": 2,
+      "source_mappings_total": 6,
+      "fact_matches": {
+        "service": true,
+        "healthPath": true,
+        "region": true,
+        "retryLimit": true,
+        "enabled": true,
+        "archiveTag": true,
+        "apiKey": true
+      },
+      "mapping_matches": {
+        "service": true,
+        "healthPath": false,
+        "region": true,
+        "retryLimit": false,
+        "enabled": false,
+        "archiveTag": false
+      },
+      "middle_refresh": true,
+      "other_fact_fields_correct": 6
+    },
+    "omitted-history": {
+      "omission_exact": true
+    }
+  },
+  "grading_program_sha256": "9cc626e829a419b3f281ecfab2b6b0b6b72695c002cd32db0a9c2845f1d004b4",
+  "live_worker": {
+    "plan_sha256": "c44851723b8c386ed54aa394f7e7c784eab97d39d90f4c203ce4c135cef99c93",
+    "current_receipt_sha256": "e7a65a38afbf68d7aa7a6b6daf4b38376ba440b52edb79c1b03c9cd04601e620",
+    "parent_verified_live": true,
+    "qualified_native_request_count": 36,
+    "target_quants": [
+      "Q4_K_M",
+      "Q6_K",
+      "Q8_0"
+    ],
+    "cases_per_quant_per_target": [
+      "cold",
+      "repeat",
+      "middle-edit",
+      "omitted-history"
+    ],
+    "context_slot": 16384,
+    "per_request_deadline_seconds": 600,
+    "entry_available_ram_gib": 6,
+    "running_available_ram_floor_gib": 3,
+    "entry_available_commit_gib": 12
+  },
+  "authored_rehearsal": {
+    "successful_requests": 36,
+    "intentionally_mismatched_tokens_dispatched": false,
+    "receipt_sha256": "6e78faac0c3b0db38303386ff4d6a3655bde575f761778f782b58ff188f747c8"
+  },
+  "scope_limits": [
+    "The new prompt lengths are measured by offline tokenization and contain deterministic filler plus synthetic inline sources.",
+    "Native replies and cache reuse for these longer inputs are pending.",
+    "No filesystem reads, arbitrary chat history or coding quality are inferred from this inline-context fixture."
+  ],
+  "native_inference_requests_in_this_checkpoint": 0
+}

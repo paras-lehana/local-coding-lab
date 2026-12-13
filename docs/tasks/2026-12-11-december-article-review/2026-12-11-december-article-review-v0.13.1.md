@@ -25,6 +25,13 @@ reports**. **Zero expanded checklists are complete.**
 
 ### Additions to the experiment order
 
+**13 December 06:27 IST · extend the compact context benchmark.** The
+matched Q4, Q6 and Q8 worker now follows the compact comparison with 36
+requests at three measured input lengths. Source edits and omission use
+the same frozen rules. The checker distinguishes retention of the facts,
+correct source attribution and actual cache reuse. [Calibration and
+queue](../../../reports/2026-12-13-qwen35-0p8b-occupied-context-calibration-and-queue.json)
+
 **13 December 06:16 IST · match the Q4 follow-up workload.** After the
 Q4 greeting and context controls, the registered observer can submit
 the same 38 coding, file, vision and Indic requests as the higher
