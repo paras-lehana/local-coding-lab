@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-13",
+  "scope": "Supplemental csv-chunks-v2 grading for the existing reviewed sources",
+  "status": "live-waiting-for-native-predecessors",
+  "workspace_plan_sha256": "f8427e924fc423a5191b1f303f6a71b9d61596e19f7c36b4d24fc67a151721ba",
+  "observer_waiting_sha256": "e0706994ad925d2d627f33b86c9856225f8a503bab8fd0da357435ca959f54cd",
+  "live_window_receipt_sha256": "dfb4961ad3eef34cb9f3907a07deae1b134513267f1f4cb016b1e898a8938d1f",
+  "live_host_sample": {
+    "observed_at": "2026-12-13T12:20:46.258032+05:30",
+    "live_pid": 3848,
+    "working_set_bytes": 42164224,
+    "available_ram_bytes": 1651195904,
+    "no_active_wsl_guest": true,
+    "no_native_engine": true,
+    "plan_sha256": "f8427e924fc423a5191b1f303f6a71b9d61596e19f7c36b4d24fc67a151721ba"
+  },
+  "pinned_original_stage_sha256": "4c185167197585125ef45736bc0bb763663668f44e684c3dcde3b16c206416e2",
+  "fixture_sha256": "b8595c5e90f2dbb8f6abcb2f177fa273be1c4260de71182a3ca5d2baf07b86f4",
+  "host_supervisor_sha256": "e0c07f7cb0243f314c1bd7108c128b70c4a2cb6f86705856f2f38cee72bac968",
+  "linux_supervisor_sha256": "fef4e0c0c55a140f9fd07ab65a9c14f579791d229f6351df4d313acaa9988e89",
+  "guarded_windows_observers": {
+    "compact": {
+      "pid": 77060,
+      "created": 1797141235.6022685,
+      "plan_sha256": "2da84cf76f922a33b0361db7ceb1c2a5eefb4d8d223b42816fcacd932306149e",
+      "stage": "existing-lanes",
+      "waiting_sha256": "011efdfc19cf95a53aa7d6069b3b618646caa99d6a5412c0fd8f89f5699423ea",
+      "script_sha256": "34d37e8e02d4373f04c5ddb54c18c6679cd44155035264afb7e8abb4a728e644"
+    },
+    "qwen4": {
+      "pid": 66764,
+      "created": 1797143664.0791662,
+      "plan_sha256": "3aa784509f465f539fa6c9a17ad3ade7b0a0a204ed8968b34f4a8c7352b89cb6",
+      "waiting_sha256": "ad9508bc0ed9a8fc7a2a8903ab48a0ecfd16c8197d48bb25b3e921c92a63e129",
+      "script_sha256": "28dcf5eabeada48105ce995a27a316683a70f6891200ccbb0d3320266aa07642"
+    }
+  },
+  "earlier_native_waiting_receipts": {
+    "2026-12-13-qwen35-08b-q4-full-matched": "9d988e07a22b027424e3f4046b3827477e59f131885fb1ec12f554b562528912",
+    "2026-12-13-qwen35-08b-occupied-context-jobs": "e7a65a38afbf68d7aa7a6b6daf4b38376ba440b52edb79c1b03c9cd04601e620",
+    "2026-12-13-lfm3-matched-package-real-tools": "abbb59c42ba48c26573cf32bd36b55ab164f5b4abdc0280145803f1f12336778",
+    "2026-12-13-priority-checks-after-lfm3-budget": "9fe97b736db02d5d8d990f6ab2cba479c24ca41df1396b96827d9a28d8750368"
+  },
+  "available_ram_entry_bytes": 4831838208,
+  "available_ram_stop_bytes": 3221225472,
+  "entry_consecutive_samples": 2,
+  "stop_consecutive_samples": 2,
+  "batch_wall_seconds": 945,
+  "observer_window_seconds": 604800,
+  "staged_sources": 12,
+  "frozen_checks_per_source": 32,
+  "candidate_processes_started": 0,
+  "new_model_generation_requests": 0,
+  "offline_queue_control_suites": 6,
+  "offline_validation_source_sha256": "4b6b0c0bd5383dcd691124091bd190d37b4aea9939d0a065c5a8bc706e1f4887"
+}

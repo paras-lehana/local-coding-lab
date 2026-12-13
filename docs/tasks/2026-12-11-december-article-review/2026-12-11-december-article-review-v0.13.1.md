@@ -1,5 +1,12 @@
 # December article review and experiment decisions
 
+**13 December ? queue the isolated CSV follow-up.**
+The new live observer waits for the existing six benchmark owners,
+then runs the original 12 selected answers through the frozen 32-check
+supplement at the established WSL entry floor. Its Linux supervisor
+preserves completed receipts when the host requests a stop.
+[Serial queue and admission evidence](../../../reports/2026-12-13-csv-v2-isolated-queue-registration.md)
+
 **13 December ? freeze multi-boundary CSV grading on the original prompt.**
 Eight record inputs now have four partitions each, including multiple
 boundaries and internal empty chunks. Twelve original selected sources

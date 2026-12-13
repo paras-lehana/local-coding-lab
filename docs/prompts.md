@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? schedule the supplemental CSV grading on the frozen answers.**
+The batch rechecks the original 12 selected source hashes and isolates
+each candidate separately. It starts only after the existing owners
+close and fresh admission passes. The 32 supplementary checks stay
+separate from the 120-check historical scores.
+[Queue and control receipts](../reports/2026-12-13-csv-v2-isolated-queue-registration.md)
+
 **13 December ? keep the CSV prompt and extend the grading only.**
 Pinned eight inputs with four chunk partitions each. The additional
 fixture stays outside the model-facing prompt. Authored controls passed

@@ -26,3 +26,6 @@ grading. Three output-limited replies remain unscored. Windows showed
 required **4.5 GiB**, and the Ubuntu guest was stopped. The source receipts
 are ready for the next isolated grading window.
 [Fixture, source and admission receipt](2026-12-13-csv-v2-diagnostic-registration.json)
+
+The [isolated grading observer](2026-12-13-csv-v2-isolated-queue-registration.md)
+now carries this exact staging receipt into the serial queue.

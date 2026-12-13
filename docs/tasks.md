@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December ? queue the 12 supplemental CSV grades in isolation.**
+The live observer follows the six existing benchmark owners and checks
+4.5 GiB of available RAM before starting Ubuntu. It saves completed
+source receipts before advancing and cancels only its owned grader when
+the host crosses the existing stop floor.
+[Live queue and validation](../reports/2026-12-13-csv-v2-isolated-queue-registration.md)
+
 **13 December ? freeze extra CSV chunk-boundary checks.**
 Added 32 checks across eight inputs with several breaks and empty chunks
 inside the stream. The reference passed 32/32. The per-chunk parser passed
