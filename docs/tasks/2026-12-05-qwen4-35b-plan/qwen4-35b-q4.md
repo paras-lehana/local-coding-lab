@@ -1,5 +1,13 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December ? identify the capped CSV failures by input.**
+The isolated 75/120 result consists of eight fully passing inputs and
+four uniformly failing inputs. The failures include blank and trailing
+LF, two CRLF records, and a combined quoted CRLF with an escaped quote.
+Its complete response compiles after fence extraction. The uncapped
+request stopped with zero visible source.
+[Matched CSV profiles](../../../reports/2026-12-13-archived-csv-chunk-comparison.md)
+
 **13 December ? pass the offline replay worker controls.**
 The bounded replay worker accepts all eight exact requests with the
 archived render and tokenizer evidence. It requires zero cached tokens

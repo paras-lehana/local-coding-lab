@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? audit the same streaming CSV requirement across models.**
+Verified the exact user message and original isolated outcomes for the
+matched archive. Added a reader for all 120 frozen checks that identifies
+which input works as a single chunk and breaks on a split. The syntax check compiled the selected source without running it.
+[Evidence and review utility](../reports/2026-12-13-archived-csv-chunk-comparison.md)
+
 **13 December ? retain the original inputs across compact queue recovery.**
 Reused the old request and configuration hashes in a fresh run scope.
 The replacement observer waits on verified process identities and

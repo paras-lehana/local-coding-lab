@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December ? distinguish CSV syntax, record handling and chunk failures.**
+Matched 15 archived CSV requests. All 12 completed sources compile.
+Qwen4 leads this set at 75/120. Coder 14B lost a passing result after a
+chunk split in four cases. Three 0/120 profiles tried to take the length
+of an iterator. Three output-limit replies remain unscored.
+[Exact archived comparison](../reports/2026-12-13-archived-csv-chunk-comparison.md)
+
 **13 December ? put the deferred compact quants back in the running queue.**
 Verified a new observer with the unchanged 24 compact coding baseline
 requests and nine conditional 4,096-token controls. It waits for the

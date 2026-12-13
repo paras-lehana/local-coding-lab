@@ -1,5 +1,13 @@
 # December article review and experiment decisions
 
+**13 December ? compare frozen CSV error modes without re-running models.**
+All twelve completed answers compiled. The archived isolated checks show
+Qwen4 failing whole input families, Coder 14B breaking some passing
+inputs after a split, and three small deployments rejecting the promised
+iterator input. Reuse the per-partition receipt reader on the compact
+2,048- and 4,096-token comparisons as they finish.
+[Matched 15-request CSV evidence](../../../reports/2026-12-13-archived-csv-chunk-comparison.md)
+
 **13 December ? restore autonomous compact dispatch after the closed wait.**
 A verified live observer retains 24 baseline and nine conditional
 larger-output requests. The Q4, occupied-context, LFM3 and priority

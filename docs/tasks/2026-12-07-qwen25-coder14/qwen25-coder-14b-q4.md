@@ -1,5 +1,12 @@
 # Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
 
+**13 December ? locate the CSV chunk-state errors in the frozen checks.**
+The selected source compiles and passes 44/120 isolated checks. Four
+single-chunk inputs lose a passing result at alternate chunk boundaries.
+It does pass all ten partitions of two CRLF-terminated records.
+The original fenced reply still fails the raw source contract.
+[Exact CSV profile comparison](../../../reports/2026-12-13-archived-csv-chunk-comparison.md)
+
 ## 10 December isolated grading
 
 | Frozen task | Checks | Result |

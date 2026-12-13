@@ -1,5 +1,13 @@
 # Current model comparison
 
+**13 December ? compare the same streaming CSV behavior across deployments.**
+Twelve terminal answers produced valid Python syntax. Qwen4 high/512
+passed **75/120**, Coder 14B **44/120**, and Coder 7B **17/120**.
+Three output-limit replies remain ungraded. None of the twelve solved
+all checks. The comparison reveals both partition-invariant failures
+and regressions introduced by splitting a passing input.
+[CSV task comparison](../reports/2026-12-13-archived-csv-chunk-comparison.md)
+
 **13 December ? measure the size and warm-prefix cost of Qwen4 file controls.**
 Final-only keeps all **1,765 input tokens**. Catalog removal saves **151**
 tokens and reduces the **1,151-token** shared warm-up prefix to **11**.
