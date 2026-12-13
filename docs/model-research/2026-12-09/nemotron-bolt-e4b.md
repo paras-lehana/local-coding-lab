@@ -1,5 +1,12 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**13 December · regrade eight occupied-context replies.** Both f16
+profiles reapplied the edited rule and returned exact omission. At
+5,687 input tokens, four checkpoints reused 2,728 tokens on the
+edited turn. Zero checkpoints forced a fresh prefill. The four-checkpoint
+turn finished about 51 seconds sooner.
+[Matched archive and other profile results](../../../reports/2026-12-13-archived-context-ladder-cross-profile.md)
+
 **13 December ? inspect Bolt's root-only answer field by field.**
 The thinking-off arm read all six paths. It cited the expected documents
 for the cache path and Hindi status and still got both literals wrong.

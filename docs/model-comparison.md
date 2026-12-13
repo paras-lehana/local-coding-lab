@@ -1,5 +1,16 @@
 # Current model comparison
 
+**13 December · compare occupied context with the same scoring rules.**
+Qwen3-8B Q4 reached **29,666** actual tokens and returned byte-identical
+answers with CPU q8_0 and GPU q4_0. The cold turn took **469.89 s** and
+**46.41 s** respectively. At a matched 4,118 tokens and fixed q8_0
+precision, GPU KV cut cold prefill from **12.77 s to 4.40 s**.
+Qwen4 Q4 completed its **12,267**-token CPU rung with all facts and
+mappings but zero repeat reuse. Dhir-5B f16 completed 8,199 tokens
+while its q8_0 trial reached the deadline. The instruction-file and
+editor ranks use their dedicated original tests.
+[Per-setting context comparison](../reports/2026-12-13-archived-context-ladder-cross-profile.md)
+
 **13 December · compare the twelve frozen coding tasks within each launch setting.**
 The audit matched **156 requests across 13 settings**. Four settings
 reached all 12 task verdicts and passed no whole task. Qwen4 Q4

@@ -1,0 +1,112 @@
+{
+  "schema": "qwen4-12267-checkpoint-spacing-matched-plan-v1",
+  "status": "offline-controls-verified-native-run-pending",
+  "requested_trial": "Qwen4-35B-A3B Q4_K_M CPU, q8_0 K and V, 16,384 slot, 12,267 substantive input",
+  "control": {
+    "report": "reports/2026-12-10-qwen4-q4-cpu16k-occupied-closed.json",
+    "sha256": "95ccab728b111c5246de9bce81f12728f1ec0b788c7ee7072c6c2143f35472bf"
+  },
+  "shorter_spacing_reference": {
+    "report": "reports/2026-12-10-qwen4-multiturn-6236-cp4-spacing1024-closed.json",
+    "sha256": "f8fc6a9a2a7267364b6c13ac8b114bee394baadec486a9d9039cfe6951aaf7f0"
+  },
+  "checked_control_command_sha256": "018d078dc590e5020032d8e13e6a860202b0b34236dd2ebca8d29144fa7afb40",
+  "checked_shorter_spacing_command_sha256": "46d21ed2807ecf24fe38b567000164ca477093390964a78e941e84cfdb1398ec",
+  "planned_argument_vector_sha256": "480e7500abc331d06aef622392933529fc7274c66ac26037fe21c4cc415266f1",
+  "original_native_closure_sha256": "c3a412d013cc4bf157e1202c2e1262aa639a5c867920d29c596bf652db1c8064",
+  "argument_delta": {
+    "--ctx-checkpoints": [
+      "0",
+      "4"
+    ],
+    "--checkpoint-min-step": [
+      null,
+      "1024"
+    ]
+  },
+  "retained_prior_admission_refusals": {
+    "checkpoints2": {
+      "status": "admission-refused",
+      "available_ram_gib": 9.976402282714844,
+      "available_commit_gib": 13.815345764160156
+    },
+    "resident5-cold": {
+      "status": "admission-refused",
+      "available_ram_gib": 9.964122772216797,
+      "available_commit_gib": 13.816043853759766
+    }
+  },
+  "case_order": [
+    "cold",
+    "repeat",
+    "middle-edit",
+    "omitted-history"
+  ],
+  "requests": {
+    "cold": {
+      "original_request_sha256": "785571836a7f177cc2d526f1aefe249c7b2478132e19a0334654752dedff2334",
+      "original_answer_sha256": "2bc2b467bfc038f7f3adda52827c92af8c77053ac2a9a9ef6ad75db4cf42e675",
+      "original_template_render_sha256": "d6b538265cb4fc1e6eac57ad57a18b59fedbe31824cc29aa3c95dc5405321b06",
+      "original_native_input_tokens": 12267,
+      "cache_prompt": false,
+      "original_reused_tokens": 0,
+      "original_prefill_seconds": 1070.446566,
+      "original_controller_seconds": 1161.265
+    },
+    "repeat": {
+      "original_request_sha256": "7213445a5c8ebe2a5d75a53076156172d1225f4775175e4bc41bd98cd0a3c2bc",
+      "original_answer_sha256": "7e7d98df9d67c138b77f5b4ca02d779ddb9aa79e7fc4132527af7f0bfc5a0d52",
+      "original_template_render_sha256": "d6b538265cb4fc1e6eac57ad57a18b59fedbe31824cc29aa3c95dc5405321b06",
+      "original_native_input_tokens": 12267,
+      "cache_prompt": true,
+      "original_reused_tokens": 0,
+      "original_prefill_seconds": 1066.046326,
+      "original_controller_seconds": 1158.641
+    },
+    "middle-edit": {
+      "original_request_sha256": "37caa92722462c264625db2ffa7079757627c724fe52de9ca0554c0c0d366092",
+      "original_answer_sha256": "d9d31ed3950cfb9d850d5507f06b49c4a7d2a7658c23ab98d901200972aa7e28",
+      "original_template_render_sha256": "44eeda1917bdbf4f21eb5e00b5a9b8f08af2abd356a752fc9581739e8a552aec",
+      "original_native_input_tokens": 12267,
+      "cache_prompt": true,
+      "original_reused_tokens": 0,
+      "original_prefill_seconds": 1088.815426,
+      "original_controller_seconds": 1178.422
+    },
+    "omitted-history": {
+      "original_request_sha256": "b568001339900d1ba4ff2b98e8da381fd65a242b835142601f16da0826bd1eca",
+      "original_answer_sha256": "50bef731dae9b227811a82c6ead9b71c6f8f6fae5fe711de5dc3f051d1613d1a",
+      "original_template_render_sha256": "cacefb87390ed815f32000b691c1a036ce70e06b8407d402c2649da22a01e99c",
+      "original_native_input_tokens": 67,
+      "cache_prompt": false,
+      "original_reused_tokens": 0,
+      "original_prefill_seconds": 12.702315,
+      "original_controller_seconds": 33.094
+    }
+  },
+  "output_ceiling_tokens": 1024,
+  "primary_score_window_seconds": 1200,
+  "existing_diagnostic_case_timeout_seconds": 2400,
+  "existing_job_deadline_seconds": 10000,
+  "existing_load_floors_gib": {
+    "ram_available": 10,
+    "commit_available": 12
+  },
+  "existing_runtime_limits_gib": {
+    "cpu_working_set_ceiling": 4,
+    "stop_available_ram": 3
+  },
+  "launch_conditions": [
+    "Wait for the owned native serial queue to close and validate a fresh current event history.",
+    "Verify the same tokenizer renders and counts, the new exact argument scope and the installed artifact pins.",
+    "Keep the separate two-checkpoint and 5 GiB resident controls in the plan."
+  ],
+  "measure": [
+    "Measure the exact common prefix in native tokens and the position and count of saved checkpoint payloads.",
+    "Record cached and newly read input tokens, visible first output, whole duration and stop reason.",
+    "Regrade seven facts, six source mappings, changed rule and exact omission independently.",
+    "Keep 20-minute scores and extended diagnostic completions distinct."
+  ],
+  "weights_loaded": false,
+  "native_launch_authorized_by_this_artifact": false
+}

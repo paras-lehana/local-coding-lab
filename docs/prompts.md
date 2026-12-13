@@ -1,5 +1,14 @@
 # Prompt log — Local Coding Lab
 
+**13 December · verify the earlier occupied-context replies and prepare the next rung.**
+Replayed the grading on 68 exact response captures with their archived
+prompt and response hashes. Compared a fixed q8_0 placement pair and a
+29,666-token pair varying both placement and precision. The Qwen4 12K
+preflight preserves its four requests, original time limits and required
+admission while adding checkpoint spacing. No additional native reply
+was collected in this review.
+[Archive and pinned next trial](../reports/2026-12-13-archived-context-ladder-cross-profile.md)
+
 **13 December · requeue two unchanged worker-pool answers and reconcile coding checklists.**
 Bound the exact native request and source hashes. Preserved the previous
 capacity deferrals. The serial observer retains the 4.5 GiB entry and

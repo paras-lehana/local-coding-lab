@@ -1,5 +1,17 @@
 # Task log — Local Coding Lab
 
+**13 December · verify occupied context across four model families.**
+Regraded 68 terminal replies across 18 settings against the frozen
+context fixture. Seventeen passed all four cases. At 4,118 tokens the
+matched Qwen3-8B q8_0 GPU-KV profile cut cold prefill from 12.77 to
+4.40 s. The 29,666-token CPU q8_0 and GPU q4_0 profiles produced the
+same visible answers. Dhir q8_0's 8K deadline remains unscored. The
+larger Qwen4 trial now has four pinned requests and a verified
+four-checkpoint argument delta. It awaits native admission and exact
+IDE delivery remains a separate check.
+[Measurements and evidence](../reports/2026-12-13-archived-context-ladder-cross-profile.md)
+· [Qwen4 checkpoint preflight](../reports/2026-12-13-qwen4-12267-checkpoint-spacing-preflight.json)
+
 **13 December · stage the two archived worker-pool diagnostics after CSV.**
 Both earlier observers deferred below 4.5 GiB. A live successor binds
 the exact archived Qwen3.5-0.8B Q8 and Qwen3-8B Q4 replies. It waits

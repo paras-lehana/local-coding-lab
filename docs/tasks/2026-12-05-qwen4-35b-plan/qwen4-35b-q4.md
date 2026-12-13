@@ -1,5 +1,14 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · regrade three occupied CPU context rungs.** The 4,066,
+6,144 and 12,267-token runs passed all four fixture cases each. The
+12,267-token cold turn took 1,160.89 s on the wire and the edit took
+1,178.09 s. The repeat reused zero tokens. The next matched attempt
+needs the separately verified four-checkpoint spacing profile and a
+check of the actual unchanged prompt prefix.
+[Cross-profile context table](../../../reports/2026-12-13-archived-context-ladder-cross-profile.md)
+· [Pinned 12K checkpoint preflight](../../../reports/2026-12-13-qwen4-12267-checkpoint-spacing-preflight.json)
+
 **13 December · original default-high cohort and JavaScript follow-ups.**
 The four-expert Q4 run set reached eight complete answers and
 passed its seven full frozen grades. Worker pool and deep merge
