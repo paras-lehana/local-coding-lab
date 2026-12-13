@@ -1,5 +1,13 @@
 # December article review and experiment decisions
 
+**13 December ? close the initial compact admission window and stage replay collection.**
+The compact Q6/Q8 coding observer ended after 900 samples with no
+launches and the larger-output follower ended pending its baseline.
+Continue the already running LFM3, Q4, occupied-context and priority
+observers. The Qwen4 replay worker passed exact offline packet checks.
+Its original 4K profile waits for fresh native admission.
+[Verified outcomes and run controls](../../../reports/2026-12-13-qwen4-file-replay-worker-and-compact-closure.md)
+
 **13 December ? finish the exact token preflight for the Qwen4 replay.**
 Auto and final-only preserve all **1,765 tokens**. The one-token primer
 sets up a **1,151-token** common input prefix. Catalog removal and

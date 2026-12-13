@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? make the Qwen4 cold and warm controls executable.**
+Bound the exact requests to their frozen files, server-side prompt and
+token vector. The worker checks the slot and live cache receipts before
+applying the existing final-answer rubric. Each measured arm uses a
+fresh owned server. Capacity still prevents the native replay.
+[Worker contract and validation](../reports/2026-12-13-qwen4-file-replay-worker-and-compact-closure.md)
+
 **13 December ? use exact token budgets for the six-file comparison.**
 Calibrated all eight staged Qwen4 request hashes and checked the warm-up
 against the preceding archived request. Added separate matched-effort

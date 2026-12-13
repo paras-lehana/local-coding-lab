@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December ? verify the Qwen4 replay worker and close the compact wait.**
+The worker accepted all eight exact file packets against the archived
+native vectors and refused altered inputs, wrong cache use and incomplete
+streams. The compact coding observer closed after 900 RAM samples with
+zero launches. Its larger-output follower closed pending the baseline.
+The other named observers remain live.
+[Worker checks and terminal receipts](../reports/2026-12-13-qwen4-file-replay-worker-and-compact-closure.md)
+
 **13 December ? calibrate the exact Qwen4 cold and warm file replay.**
 The eight staged requests match their expected prompts. Keeping the
 catalog gives auto and final-only **1,765 identical tokens**. The warm-up

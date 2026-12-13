@@ -1,5 +1,13 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December ? pass the offline replay worker controls.**
+The bounded replay worker accepts all eight exact requests with the
+archived render and tokenizer evidence. It requires zero cached tokens
+on a cold arm and observes a separate one-token primer on a warm arm.
+The admission-only check stopped before load under the preserved
+8 GiB floor. No new model response was collected.
+[Worker and capacity report](../../../reports/2026-12-13-qwen4-file-replay-worker-and-compact-closure.md)
+
 **13 December ? measure the final-only replay's native input lengths.**
 The identical auto and final-only prompts use **1,765 input tokens**.
 The staged warm-up shares **1,151**. Removing the catalog saves **151**
