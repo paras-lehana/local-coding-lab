@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · enable a lower-RAM LFM3 file-grounding turn.**
+One exact Q6 case can use **5.0 to under 6.0 GiB** available while
+Qwen4 remains prelaunch at **10 GiB**. The early observer is live.
+Admission, opening-request and restoration controls passed.
+[Early case and resource gates](../reports/2026-12-14-lfm3-q6-file-gap-registration.md)
+
 **14 December · extend archived worker-pool settlement.**
 Seventeen of 19 deployments received three-check verdicts. None
 passed the pending-peer rejection check. The new LFM3 observer stayed

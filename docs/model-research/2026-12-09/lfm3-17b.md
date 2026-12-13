@@ -1,5 +1,11 @@
 # LiquidAI LFM3-1.7B
 
+**14 December · register one Q6 file-grounding case at 1 GiB resident.**
+The separate observer waits for **5.0 to under 6.0 GiB** available RAM.
+It keeps one owned Job, the same six-file opening and the standard
+hardware and runtime stops. It can run while Qwen4 is still prelaunch.
+[Live registration and controls](../../../reports/2026-12-14-lfm3-q6-file-gap-registration.md)
+
 **14 December · compare native code instructions and output limits.**
 The live successor has four arms across the original and source-only
 instructions and the 3,072- and 4,096-token caps. Both frozen prompts

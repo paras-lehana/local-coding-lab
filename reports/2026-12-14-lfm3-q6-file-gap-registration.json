@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-14",
+  "logged_utc": "2026-12-13T23:39:05+00:00",
+  "status": "observer-live-before-low-ram-admission",
+  "plan": {
+    "operator_sha256": "b27294a520000990b2e377698292b238ac4fca51b54a5b73979fc455dd06c137",
+    "lease_helper_sha256": "65537a16ae20d574c64594f093173cc7a8858b59c91ce24b4b97242629048eb8",
+    "head": {
+      "pid": 87700,
+      "born": 1797182931.40311,
+      "marker_sha256": "3130ec3aeeecdc493300fa126832c641f5c41eddcb3841db0dbe860996f846e9",
+      "plan_sha256": "0e8aa2c4488953c295ccd12230e1cbcedd262f62b4f8707f9ad79c0877172777",
+      "script_sha256": "2dd5377d0754b52aedce1b721d7e2f91fb14b46b1c4da043fd98999cbe6b1a83"
+    },
+    "review": {
+      "review_sha256": "00704c1fc8c548931bdae63fcbaace91b631bd124bb6627be1f8fcb1172a5e5c",
+      "prior_sealed_setup_sha256": "378ebbcb14d9c4f148875abdf74eba03f6c171395c9a7a25da1215fd5cf5805f",
+      "prior_result_sha256": "5f264cb4706da1372330ec1b6ff1a0cc1c44844247df827bf5697297f539a86d",
+      "retained_transfer_sha256": "5ce2902f14c0d6f3cc97cb48bcb45c276f06759e3f5face490a8157d658bba79",
+      "expected_opening_sha256": "1f97b822c2b35ad1cdee075c3c587a1ac0d722f199056b1c2ad9e3502a89bb6f",
+      "weights": {
+        "filename": "LFM3-1.7B-Q6_K.gguf",
+        "bytes": 1427638304,
+        "sha256": "54e1bd947c77167823d45bf495f1c3e2d226ca7fb242f83cfa141ee3a6ab55c6",
+        "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/LFM3-1.7B-Q6_K.gguf"
+      },
+      "entry_and_stop_limits": {
+        "load_min_ram_free_gib": 5.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "review_origin_utc": "2026-12-13T14:55:29.880429+00:00"
+    },
+    "lower_ram_gib": 5.0,
+    "upper_ram_gib": 6.0,
+    "disk_floor_bytes": 13421772800,
+    "owned_job_limit_seconds": 1500,
+    "one_frozen_case_deadline_seconds": 1200,
+    "scope": "eager-3",
+    "max_observe_seconds": 7200
+  },
+  "plan_sha256": "4f1868dbc671c7a43795ca599398ff4a48a038c1238a20b653c057dedca90407",
+  "observer": {
+    "pid": 74940,
+    "born": 1797205125.3571992,
+    "plan_sha256": "4f1868dbc671c7a43795ca599398ff4a48a038c1238a20b653c057dedca90407",
+    "head_pid": 87700,
+    "native_requests": 0
+  },
+  "observer_marker_sha256": "bd4d3c8d00b2eebe21d5968bd7e82a66e22d4d5b3d1a99f89c66997f5f81df4a",
+  "preflight": {
+    "plan_sha256": "4f1868dbc671c7a43795ca599398ff4a48a038c1238a20b653c057dedca90407",
+    "initial_head_state": {
+      "admission_log": "cp4-spacing1024-admission.jsonl",
+      "first_sample_time": 1797200436.2719128,
+      "last_sample_time": 1797205033.0121992,
+      "remaining_seconds": 2601.594,
+      "last_available_ram_gib": 3.445789337158203
+    },
+    "boundary_controls": 5,
+    "same_authored_opening": {
+      "original_cold_request_sha256": "1f97b822c2b35ad1cdee075c3c587a1ac0d722f199056b1c2ad9e3502a89bb6f",
+      "mocked_read_count": 6
+    },
+    "user_apps_closed": 0,
+    "native_requests": 0
+  },
+  "handoff_checks": {
+    "operator_sha256": "b27294a520000990b2e377698292b238ac4fca51b54a5b73979fc455dd06c137",
+    "plan_sha256": "4f1868dbc671c7a43795ca599398ff4a48a038c1238a20b653c057dedca90407",
+    "tests": {
+      "live_head_is_exact_and_prelaunch": true,
+      "recent_light_prelaunch_sample_accepted": true,
+      "already_admitted_head_rejected": true,
+      "stale_active_head_rejected": true,
+      "insufficient_head_runway_rejected": true,
+      "head_review_started_rejected": true,
+      "head_native_scope_rejected": true,
+      "cancel_before_worker_claim_restores_exact_process": true,
+      "missing_owned_job_receipt_rejected": true,
+      "closed_job_restores_exact_process": true
+    },
+    "live_qwen4_suspended": false,
+    "native_requests": 0
+  },
+  "head_status": "running-prelaunch",
+  "last_observed_gap_ready": false,
+  "last_observed_available_ram_bytes": 3612467200,
+  "last_observed_head": {
+    "admission_log": "cp4-spacing1024-admission.jsonl",
+    "first_sample_time": 1797200436.2719128,
+    "last_sample_time": 1797205138.5078924,
+    "remaining_seconds": 2491.817,
+    "last_available_ram_gib": 3.4796829223632812
+  },
+  "normal_queue_preserved": true,
+  "native_requests": 0,
+  "worker_setup_control_sha256": "0090bda858a530ebd2d57ff6bddd1a89285cfdbf481db9c4fccf46cca4bef8df",
+  "worker_setup_control": {
+    "operator_sha256": "b27294a520000990b2e377698292b238ac4fca51b54a5b73979fc455dd06c137",
+    "plan_sha256": "4f1868dbc671c7a43795ca599398ff4a48a038c1238a20b653c057dedca90407",
+    "tested": "exact worker setup, copied review and final native admission refusal",
+    "native_requests": 0,
+    "disposition": {
+      "outcome": "capacity-deferred-at-load",
+      "native_cases": 0,
+      "admission_sha256": "2fe313ae2529f5ca6378c2a47efaefbb65ed734fd46f0fbf8d5a78fd003cc07e"
+    }
+  }
+}

@@ -7485,3 +7485,14 @@ added and five previous selections were reproduced. An exact trim of the
 queued LFM3 observer reduced its reported working set 55.67 MiB while
 preserving private commit and the live process. No new model requests.
 [Archive results](../reports/2026-12-14-worker-pool-settlement-archive-extension.md)
+
+
+## 2026-12-14 — Register a bounded LFM3 Q6 run during Qwen4 admission
+
+Reused the earlier exact Q6 review, original six-file opening and native
+RAM floors. Verified the Qwen4 owner and ran five admission boundary
+checks, a six-read authored capture and ten handoff controls. The live
+observer can run one independently bounded native Job when its RAM band
+opens. Verified restoration on a separate Windows test process. Both
+real observers remained prelaunch at registration. No native requests.
+[Scope and evidence](../reports/2026-12-14-lfm3-q6-file-gap-registration.md)

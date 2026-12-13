@@ -1,5 +1,11 @@
 # December articles, current leaders and next experiments
 
+**14 December · use a shorter RAM window when Qwen4 is still prelaunch.**
+One exact LFM3 Q6 file-grounding arm can precede the regular queue at
+**5.0 to under 6.0 GiB** available, with a verified exclusive handoff.
+The observer was live below admission at registration.
+[Bounded early arm](../../../reports/2026-12-14-lfm3-q6-file-gap-registration.md)
+
 **14 December · compare worker-pool settlement across 19 deployments.**
 Dhir 2B Q4's **9/11** frozen result was **1/3** on the supplemental
 fixture. The earlier Flint reply remains the sole **3/3**.
