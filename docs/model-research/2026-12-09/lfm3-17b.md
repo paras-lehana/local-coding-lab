@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**13 December · restore the package comparison.** The earlier
+window closed at 5.17 GiB available against 5.25 GiB required and
+sent zero requests. A fresh observer waits for the current Qwen4
+cache comparison. It carries forward the QAD awake control and
+all twelve QAD, Q4 and Q6 file-tool workflows.
+[Verified handoff](../../../reports/2026-12-13-lfm3-after-current-qwen4-cache-registration.md)
+
 **13 December · restore the pending Q6 file run's RAM check.** The
 primary observer continued sampling after the smaller observer
 exited. A new live observation saw the `nvidia-smi` child and resumed

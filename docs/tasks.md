@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · restore the LFM3 next-model handoff.** The older
+watcher ended below its 5.25 GiB floor with zero requests. The
+new observer waits on the verified Qwen4 and compact owners and
+preserves all original package conditions. The 4K compact scope
+closed at capacity with no requests. Updated 19 checklist axes
+across 16 checkpoints, retaining earlier evidence seals.
+[LFM3 registration](../reports/2026-12-13-lfm3-after-current-qwen4-cache-registration.md)
+· [Roster reconciliation](../reports/2026-12-13-roster-compact-code-and-native-handoffs.json)
+
 **13 December · recover two archived worker-pool comparisons.**
 The independently bounded checks returned nine verdicts for
 Qwen3.5 0.8B Q8 and eight for Qwen3 8B Q4. The unscored cases

@@ -2,6 +2,16 @@
 
 ## Latest status and resume order
 
+**13 December, 23:39 IST.** The compact 4K lower-residency
+window closed before loading. Of 297 samples, one passed the
+threshold and no two qualifying samples were adjacent. The
+primary 36-request queue is still live. LFM3's earlier package
+window also ended before inference. A verified successor now
+waits after Qwen4's 12K cache comparison and retains the original
+QAD awake, QAD, Q4 and Q6 jobs at the 5.25 GiB load floor.
+[4K closeout](../../../reports/2026-12-13-qwen35-q4-ws075-occupied4k-capacity-closeout.json)
+· [LFM3 successor](../../../reports/2026-12-13-lfm3-after-current-qwen4-cache-registration.md)
+
 **13 December, 23:29 IST.** The Qwen3.5 0.8B Q4 4K observer
 is live for the original 4,125-token cold, repeat and middle-edit
 requests, plus the 57-token omission check. It requires 4.75 GiB

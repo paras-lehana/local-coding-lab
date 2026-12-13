@@ -1,0 +1,358 @@
+{
+  "date": "2026-12-13",
+  "scope": "Native quant, isolated code and scheduling dispositions across verified checklist rows",
+  "roster_sha256_before": "92f6ea497934d5c733e3e884a3d9b145fd2bfc7b73c1697520a079304d80bea6",
+  "roster_sha256_after": "b8a9f19f67dc3762bd5a326d8d132b32052112cb1245637dcff14bb49fc071d8",
+  "exact_checklist_reports_before": 85,
+  "exact_checklist_reports_after": 87,
+  "exact_response_reports_verified": 53,
+  "response_observed_checkpoint_count": 58,
+  "expanded_checklists_complete": 0,
+  "current_serial_owners": {
+    "lfm3_pid": 62792,
+    "qwen4_cache_pid": 87700,
+    "both_process_identities_verified": true
+  },
+  "modified_rows": {
+    "M02": {
+      "checkpoint": "RecursiveSI/flint",
+      "axes": {
+        "common_coding": {
+          "previous_description": "see-model-report-or-not-tried",
+          "previous_evidence": null,
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-10-23-flint-coding.json",
+              "evidence_sha256": "90317eb27f9939fbbde754ddc0cc8257fc7c2fc269a07db678f36b3b6696333e"
+            },
+            {
+              "evidence_reference": "reports/2026-12-13-quickjs-worker-pool-settlement-diagnostic.json",
+              "evidence_sha256": "b6fe898aabf4f5e7b23049ec58ee068d9959762ba5800b94c81d54867705e5d2"
+            }
+          ]
+        }
+      }
+    },
+    "M15": {
+      "checkpoint": "zenteiq-ai/Dhir-2B",
+      "axes": {
+        "common_coding": {
+          "previous_description": "CPU Q4 repack and no-repack each delivered all 12 frozen answers. Repack reached 12 full verdicts, while no-repack reached 11 after the worker-pool source failed to load. Neither setting passed a complete frozen task.",
+          "previous_evidence": {
+            "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+            "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
+          },
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-12-13-csv-v2-wasi-archived-results.json",
+              "evidence_sha256": "da6dd7d2310c03cff8aa9af069ae7b857070f2d1c0b11926c568e34d7a885ecf"
+            }
+          ]
+        }
+      }
+    },
+    "M17": {
+      "checkpoint": "Qwen/Qwen3.5-9B",
+      "axes": {
+        "common_coding": {
+          "previous_description": "The two CPU16K Q4 capped cache replies passed 34/34 at reasoning limits of 512 and 1,024. Thinking off scored 4/34 with a smaller total output allowance. Separate full-suite and editor work remains open.",
+          "previous_evidence": {
+            "evidence_reference": "reports/2026-12-13-archived-ttl-cache.json",
+            "evidence_sha256": "228ceb59a64385f0359892a45f65d6102e6a8e70da11d94253cff12556b9d0f6"
+          },
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-12-13-silent-pool-quickjs-results.json",
+              "evidence_sha256": "6546617ca717ebac5fc5f23c24ac41eb2f0ef1839d01598ad7c2de8fe65e868f"
+            }
+          ]
+        }
+      }
+    },
+    "M27": {
+      "checkpoint": "Qwen/Qwen3.5-0.8B",
+      "axes": {
+        "common_coding": {
+          "previous_description": "Q4 delivered 10/12 frozen replies. Seven reached complete behavior checks, two failed initial loading, one source-screened and two capped. Zero graded tasks passed. Historical Q8 delivered nine of 12 and eight reached full checks, with none passing.",
+          "previous_evidence": {
+            "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q4-completed-frozen-grades.json",
+            "evidence_sha256": "f2fcca40ec21cc21df120e5082d82cd33d21f71cb5b64f8e49d2d973a6353540"
+          },
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-12-13-compact-and-8b-independent-pool-assertions.json",
+              "evidence_sha256": "cf799f08acdb7371cee736109c133a91a2f5507f1f188265e0c955e4683d44c4"
+            }
+          ]
+        },
+        "long_context": {
+          "previous_description": "Q4 and Q8 have native 1,029-token controls. Q4 recovered the facts but missed strict paths. The 36 Q4/Q6/Q8 tests at 4,125, 8,208 and 12,256 calibrated tokens with cold, repeat, edit and omitted-history arms are restored in a guarded serial queue.",
+          "previous_evidence": {
+            "evidence_reference": "reports/2026-12-13-qwen35-0p8b-occupied-context-serial-recovery.json",
+            "evidence_sha256": "a6ae1b718264ec95124beddc4a8d25e7974f13d249781349e056cd960f2a9313"
+          },
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-12-13-qwen35-q4-ws075-occupied4k-capacity-closeout.json",
+              "evidence_sha256": "ee3c00368af7e745ec61d6b5e317506fb7fdd2547bdec7f9841a6481f45d4d1d"
+            }
+          ]
+        }
+      }
+    },
+    "M28": {
+      "checkpoint": "Qwen/Qwen3.5-2B",
+      "axes": {
+        "common_coding": {
+          "previous_description": "Q6 GPU25 delivered 11 of 12 frozen replies and reached ten full task verdicts. The invoice hit its output cap and TTL/LRU stopped at source screening. No complete task passed at this setting.",
+          "previous_evidence": {
+            "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+            "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
+          },
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-12-13-csv-v2-wasi-archived-results.json",
+              "evidence_sha256": "da6dd7d2310c03cff8aa9af069ae7b857070f2d1c0b11926c568e34d7a885ecf"
+            }
+          ]
+        }
+      }
+    },
+    "M31": {
+      "checkpoint": "Qwen/Qwen3-4B-Instruct-2507",
+      "axes": {
+        "common_coding": {
+          "previous_description": "Q6 GPU16K delivered all 12 answers and reached all frozen verdicts, with no full task pass. Its interval implementation passed 98/105 in 4.72 seconds, including two mutation failures after equal outputs.",
+          "previous_evidence": {
+            "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+            "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
+          },
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-12-13-csv-v2-wasi-archived-results.json",
+              "evidence_sha256": "da6dd7d2310c03cff8aa9af069ae7b857070f2d1c0b11926c568e34d7a885ecf"
+            }
+          ]
+        }
+      }
+    },
+    "M32": {
+      "checkpoint": "Qwen/Qwen3-8B",
+      "axes": {
+        "common_coding": {
+          "previous_description": "Q4 and Q6 native-thinking TTL/LRU each passed 34 behavior checks with fenced replies. The exact Q4 worker-pool reply remains unscored. Its previous lower-memory observer closed below admission. The source now has a live isolated retry observer behind CSV grading.",
+          "previous_evidence": {
+            "evidence_reference": "reports/2026-12-13-worker-pool-serial-archive-resume.json",
+            "evidence_sha256": "4864e1288f763162d05499edf8fa088cdb6d74b35ac0420c0f80af1af1c1efe5"
+          },
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-12-13-compact-and-8b-independent-pool-assertions.json",
+              "evidence_sha256": "cf799f08acdb7371cee736109c133a91a2f5507f1f188265e0c955e4683d44c4"
+            }
+          ]
+        }
+      }
+    },
+    "M35": {
+      "checkpoint": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "axes": {
+        "common_coding": {
+          "previous_description": "All twelve answers completed and reached unchanged-source isolated grading. Zero passed the whole task.",
+          "previous_evidence": {
+            "evidence_reference": "reports/2026-12-04-qwen25-coder7-q4-gpu5-cpukv16k-full12.json",
+            "evidence_sha256": "df5e6f90a6f152845008e805e83b9b63e1a54fa7b4e75df664d9fae8375fb8a0"
+          },
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-12-13-csv-v2-wasi-archived-results.json",
+              "evidence_sha256": "da6dd7d2310c03cff8aa9af069ae7b857070f2d1c0b11926c568e34d7a885ecf"
+            }
+          ]
+        }
+      }
+    },
+    "M36": {
+      "checkpoint": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "axes": {
+        "common_coding": {
+          "previous_description": "The Q4 CPU invoice implementation passed 14/15, and the inventory fix passed 10/10. The interval answer changed inputs in 59 cases after returning the right intervals. The 12-task collection spans 6 and 8.5 GiB working-set ceilings and the FIM and TTL/LRU results retain separate settings.",
+          "previous_evidence": {
+            "evidence_reference": "reports/2026-12-13-archived-python-inventory-and-invoice.json",
+            "evidence_sha256": "0822c7042432acda41f97df9ec7eab32ab2633c7a31fbf2366f6ba2322da6705"
+          },
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-12-13-csv-v2-wasi-archived-results.json",
+              "evidence_sha256": "da6dd7d2310c03cff8aa9af069ae7b857070f2d1c0b11926c568e34d7a885ecf"
+            }
+          ]
+        }
+      }
+    },
+    "M46": {
+      "checkpoint": "LiquidAI/LFM2.5-1.2B-Instruct",
+      "axes": {
+        "common_coding": {
+          "previous_description": "twelve-separate-diagnostic-questions-all-whole-contracts-fail-not-matched-full12",
+          "previous_evidence": null,
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-12-13-csv-v2-wasi-archived-results.json",
+              "evidence_sha256": "da6dd7d2310c03cff8aa9af069ae7b857070f2d1c0b11926c568e34d7a885ecf"
+            }
+          ]
+        }
+      }
+    },
+    "M47": {
+      "checkpoint": "microsoft/Phi-4-mini-instruct",
+      "axes": {
+        "common_coding": {
+          "previous_description": "Phi-4-mini Q8 CPU4K reached the original frozen TTL/LRU suite and scored 8/34. The Q4 reply stopped at source screening, then scored 33/34 with a print-enabled diagnostic evaluator. Q6 source-screen and diagnostic outcomes remain separate.",
+          "previous_evidence": {
+            "evidence_reference": "reports/2026-12-13-archived-ttl-cache.json",
+            "evidence_sha256": "228ceb59a64385f0359892a45f65d6102e6a8e70da11d94253cff12556b9d0f6"
+          },
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-12-13-csv-v2-wasi-archived-results.json",
+              "evidence_sha256": "da6dd7d2310c03cff8aa9af069ae7b857070f2d1c0b11926c568e34d7a885ecf"
+            }
+          ]
+        }
+      }
+    },
+    "M50": {
+      "checkpoint": "google/gemma-3-4b-it",
+      "axes": {
+        "common_coding": {
+          "previous_description": "The QAT Q4_0 CPU and GPU35 TTL/LRU replies each passed four constructor checks and zero stateful traces. The CPU and GPU settings retain separate exact request and artifact evidence. Full common coding remains open.",
+          "previous_evidence": {
+            "evidence_reference": "reports/2026-12-13-archived-ttl-cache.json",
+            "evidence_sha256": "228ceb59a64385f0359892a45f65d6102e6a8e70da11d94253cff12556b9d0f6"
+          },
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-12-13-csv-v2-wasi-archived-results.json",
+              "evidence_sha256": "da6dd7d2310c03cff8aa9af069ae7b857070f2d1c0b11926c568e34d7a885ecf"
+            }
+          ]
+        }
+      }
+    },
+    "M51": {
+      "checkpoint": "Qwen/Qwen3-1.7B",
+      "axes": {
+        "common_coding": {
+          "previous_description": "At the same 2,048-token output cap, Q6 GPU16K off returned all 12 complete answers and reached all frozen verdicts. Native uncapped returned zero visible finals. The 512-token reasoning ceiling returned ten complete answers; nine reached full grades.",
+          "previous_evidence": {
+            "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+            "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
+          },
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-12-13-silent-pool-quickjs-results.json",
+              "evidence_sha256": "6546617ca717ebac5fc5f23c24ac41eb2f0ef1839d01598ad7c2de8fe65e868f"
+            },
+            {
+              "evidence_reference": "reports/2026-12-13-csv-v2-wasi-archived-results.json",
+              "evidence_sha256": "da6dd7d2310c03cff8aa9af069ae7b857070f2d1c0b11926c568e34d7a885ecf"
+            }
+          ]
+        }
+      }
+    },
+    "M52": {
+      "checkpoint": "Qwen/Qwen3-0.6B",
+      "axes": {
+        "useful_precision_and_settings": {
+          "previous_description": "Q8_0 ran matched CPU f16/q8_0 cache controls. The compact Q4_K_M 2K CPU q8_0 final-delivery arms recovered at most 3/9 facts with zero grounded citations. The same-profile Q4 replay of the original and deduplicated Q8 history now waits in the serial queue.",
+          "previous_evidence": {
+            "evidence_reference": "reports/2026-12-13-priority-checks-after-lfm3-queue.json",
+            "evidence_sha256": "d1e0fb6a3d10fb49de42bf16160ee7f2abf0e8da74e8506feff0ff11ed0dd4e1"
+          },
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-12-13-qwen3-q8-2k-matched-final-native.json",
+              "evidence_sha256": "c2c87d88b0989278aee2f7956fdcdd10b2e91edacb2a70e65849c019ef0556d7"
+            }
+          ]
+        }
+      }
+    },
+    "M53": {
+      "checkpoint": "Qwen/Qwen4-35B-A3B",
+      "axes": {
+        "long_context": {
+          "previous_description": "The 12,267-token supplied-history cohort completed cold, repeat, edited-rule and omission controls. At 6,236 input tokens, four checkpoints at 1,024-token spacing reused 3,009 of 3,027 common-prefix tokens and preserved the edited rule and all source mappings. Larger occupied inputs and editor retention remain open.",
+          "previous_evidence": {
+            "evidence_reference": "reports/2026-12-13-checkpoint-common-prefix-recovery-review.json",
+            "evidence_sha256": "2a47923caf7b1c58fc8b660a218b1cbecc50de8aeed6a451addd91c5ed89bd16"
+          },
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-12-13-qwen4-12267-after-editor-registration.json",
+              "evidence_sha256": "b5b401b2cc378fd6f9614e73d1c52a6274722618c8a1f868a0a5e9fe3a5ff21f"
+            }
+          ]
+        },
+        "live_vscode_latest": {
+          "previous_description": "A real Continue save passed all six isolated merge checks. The new source-freshness replay is queued behind LFM3 and compact Qwen. The changed-rule result and Copilot save remain open.",
+          "previous_evidence": {
+            "evidence_reference": "reports/2026-12-11-qwen4-continue-exact-saved-merge-behavior.json",
+            "evidence_sha256": "bb4331f7c57b17e33c3ca28c8d0389c347f9edbc20cd84073a1c83f5f8bcda9c"
+          },
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-12-13-qwen4-editor-latest-rule-runner-queued.json",
+              "evidence_sha256": "11e6be39404b76b2c379588f486b99f8dc15f65ff292acbaee80589842922dda"
+            },
+            {
+              "evidence_reference": "reports/2026-12-11-qwen4-continue-exact-saved-merge-behavior.json",
+              "evidence_sha256": "bb4331f7c57b17e33c3ca28c8d0389c347f9edbc20cd84073a1c83f5f8bcda9c"
+            }
+          ]
+        },
+        "common_coding": {
+          "previous_description": "Four-expert Q4 default high passed all seven fully graded tasks, including strict TypeScript at 26/26. Four other requests hit the output cap and TTL/LRU stopped at screening. Separate capped grades and CPU retries retain their conditions. Both matching GPU JavaScript request checks passed offline.",
+          "previous_evidence": {
+            "evidence_reference": "reports/2026-12-13-coherent-frozen-coding-coverage.json",
+            "evidence_sha256": "99b6241b101595f58ca94114b4b542e01cc7311a2e21d11c50018291dfa50fea"
+          },
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-12-13-csv-v2-wasi-archived-results.json",
+              "evidence_sha256": "da6dd7d2310c03cff8aa9af069ae7b857070f2d1c0b11926c568e34d7a885ecf"
+            }
+          ]
+        }
+      }
+    },
+    "M56": {
+      "checkpoint": "LiquidAI/LFM3-1.7B",
+      "axes": {
+        "actual_file_grounding": {
+          "previous_description": "Both eager and both deferred native Q4 routes delivered all six exact sources with the root as the first file read. Each final reached the 1,024-token cap. The matched QAD/Q4/Q6 and the separate 1 GiB Q6 file test remain open.",
+          "previous_evidence": {
+            "evidence_reference": "reports/2026-12-13-lfm3-deferred-root-route-exact-recheck.json",
+            "evidence_sha256": "919b0f8ed22942a6f983ad9e86eec0476790136ffe35566defbded2bcb03385b"
+          },
+          "selected_and_supporting_evidence": [
+            {
+              "evidence_reference": "reports/2026-12-13-lfm3-after-current-qwen4-cache-registration.json",
+              "evidence_sha256": "df11eaffe8cb515404849b4f7b2843ae861136c14949e6d3f738fa54a5ff8a14"
+            },
+            {
+              "evidence_reference": "reports/2026-12-13-lfm3-package-window-and-compact-handoff.json",
+              "evidence_sha256": "ad856e2f61be964b1680c31760f11759e2177bc40d216ee817643b7cde7c7410"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "updated_axis_count": 19,
+  "new_model_requests": 0,
+  "weights_removed": 0
+}

@@ -1,5 +1,13 @@
 # Evidence records for every model
 
+**13 December · reconcile 19 checklist entries across 16 models.**
+Current pointers identify the newest live Qwen4 and LFM3 observers,
+the terminal Qwen3.5 4K deferral, and exact matched quant, worker-pool
+and CSV grades. The reconciliation retains earlier evidence pins.
+It verifies **87** distinct checklist reports, **58** native-response
+identities and **0** fully closed expanded checklists.
+[Exact checklist changes](../reports/2026-12-13-roster-compact-code-and-native-handoffs.json)
+
 **13 December · compare twelve archived CSV implementations.** Ten model
 reports link the complete supplemental check results, including the
 thinking-cap pair for Qwen3 1.7B and the repack pair for Dhir 2B.

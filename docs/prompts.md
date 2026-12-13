@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · carry unresolved model checks forward.** Verified
+the lower-residency Qwen3.5 context deferral, restored the original
+LFM3 package sequence after the current queue, and updated 16 model
+checklists to distinguish the new evidence from open work.
+[Queue and exact controls](../reports/2026-12-13-lfm3-after-current-qwen4-cache-registration.md)
+· [Checklist evidence](../reports/2026-12-13-roster-compact-code-and-native-handoffs.json)
+
 **13 December · continue the compact model's context and coding checks.**
 Registered the exact 4K occupied-context rung under a 0.75 GiB
 resident ceiling. The primary three-quant history sequence remains
