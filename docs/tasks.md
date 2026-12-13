@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · add the eleven archived translation results to the matrix.**
+Retained **1,722** earlier attempt seals and every selected grade. The table
+now includes **1,733** snapshots and **1,811** configurations, including
+Qwen3-1.7B Q6's original translation. The live Qwen3.5 Q8 admission sampler
+and the 8B grading observer were still alive during the work.
+[Canonical evidence and prior pins](../reports/2026-12-13-indic-translation-canonical-adoption.json)
+
 **13 December · refresh the article decisions and pin two engine updates.**
 Reread the lab approach and reviewed the ten attachments and pasted Strata
 piece against current evidence. Verified the Tandem 0.6.1 cache-lending

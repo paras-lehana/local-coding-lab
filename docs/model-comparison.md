@@ -1,5 +1,11 @@
 # Current model comparison
 
+**13 December · recover the Qwen3-1.7B Indic configuration.** Its original
+Q6 GPU16K translation scored **6/6** on the Codex meaning rubric and failed
+strict JSON. The archived request and startup-profile pins establish the
+actual settings on its new table row. Ten other configurations carry the
+same format column. [Configuration tables](../reports/2026-12-13-experiment-tables-indic-translation-v1/index.md)
+
 **13 December · engine and quant recheck.** Qwen4 Q4 continues to lead
 this lab's linked instructions and verified editor-save workload. Qwen3.5-9B
 remains the quicker grounded control and Flash-Next is the larger challenger.

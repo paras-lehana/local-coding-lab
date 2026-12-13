@@ -1,5 +1,15 @@
 # Experiment coverage index
 
+**13 December · distinguish Hindi translation and strict JSON.** The
+configuration table now shows both results on **11** archived deployments.
+It recovers Qwen3-1.7B Q6's original case and keeps all **1,722** earlier
+attempt seals. Eight deployments passed both in the Codex review. The table
+now contains **1,733 evidence snapshots across 1,811 configurations**.
+These records reuse existing replies.
+[Updated tables](../reports/2026-12-13-experiment-tables-indic-translation-v1/index.md)
+· [Manifest](../reports/2026-12-13-experiment-tables-indic-translation-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-13-indic-translation-canonical-adoption.json)
+
 **13 December · show JavaScript syntax separately from behavior.** Two
 archived worker-pool replies now have a Node syntax result on their
 original configurations. The other **1,808** rows show `not-tried` in that

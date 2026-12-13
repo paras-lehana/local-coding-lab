@@ -1,5 +1,12 @@
 # Qwen3-1.7B Q6: fast dense control, weak thinking-off coding
 
+**13 December · recover the original translation in the configuration
+ledger.** The GPU16K Q6 run used thinking off and an independent
+1,024-token output budget. Its plain English passed all six Codex
+meaning checks. The raw reply failed the JSON contract. The earlier
+coding and editor dispositions stand.
+[Exact configuration and response binding](../../../reports/2026-12-13-indic-translation-canonical-adoption.json)
+
 **10 December storage disposition.** Retired the exact tested Q6_K GGUF for the Devstral transfer after verifying the local full hash and the pinned GGUF restore endpoint. The recorded scores and outstanding higher-precision and editor work remain in this report. [Exact storage and recovery receipt](../../../reports/2026-12-10-devstral-compact-storage-rotation-and-capacity.json)
 
 4December2026IST, actual stopped baseline. This checkpoint now establishes the

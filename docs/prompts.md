@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · keep the Hindi scores with the exact weight and settings.**
+Added 11 archived translation results to the configuration table. The
+meaning rubric and original JSON contract retain separate values. One
+previously omitted Qwen3-1.7B Q6 request was recovered from the archive.
+[Exact adoption](../reports/2026-12-13-indic-translation-canonical-adoption.json)
+
 **13 December · review new Qwen4, reasoning and engine articles.**
 The owner asked for an article-by-article review, an updated experiment plan,
 completed and pending work, and practical leaders for coding. The eleven
