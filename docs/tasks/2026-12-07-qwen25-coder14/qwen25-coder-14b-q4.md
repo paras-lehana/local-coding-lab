@@ -1,5 +1,11 @@
 # Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
 
+**13 December · inspect the archived Python optimization result.** The
+CPU answer matched all 60 small weighted-profit cases. It sorted the
+input in place and failed 42 immutability checks, leaving the original
+19/61 total. The same deployed checkpoint's dependency answer passed
+0/64. [Separate Python failure modes](../../../reports/2026-12-13-archived-python-dependency-and-scheduling.md)
+
 **13 December ? locate the CSV chunk-state errors in the frozen checks.**
 The selected source compiles and passes 44/120 isolated checks. Four
 single-chunk inputs lose a passing result at alternate chunk boundaries.

@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · put the original Python algorithm results in context.**
+The high-effort four-expert Q4 profile passed 64/64 dependency checks and
+61/61 weighted scheduling checks. It was the only deployment in the
+33-reply archive to pass either contract. Both selected pieces of code
+came from fenced replies. [Exact comparison](../../../reports/2026-12-13-archived-python-dependency-and-scheduling.md)
+
 **13 December · recover the complete JavaScript merge grade.** The CPU
 Q4 run with a requested 512-token reasoning cap passed all eight frozen
 checks after fence extraction. Its original response took 437.8 seconds.

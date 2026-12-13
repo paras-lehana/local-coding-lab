@@ -1,5 +1,12 @@
 # Qwen3-4B-Instruct-2507 Q6: strong supplied-context recall, unreliable coding
 
+**13 December · distinguish the scheduling result from mutation.** This
+Q6 answer returned the right profit in all 60 small scheduling cases,
+but its direct sort changed 42 input lists. Dependency ordering passed
+63/64. The remaining edge case counted a repeated prerequisite twice
+and incorrectly reported a cycle.
+[Archived breakdown](../../../reports/2026-12-13-archived-python-dependency-and-scheduling.md)
+
 **7 December storage disposition.** This exact inactive Q6 file was retired for the dense 14B trial. All original results and the verified reacquisition pin are retained. [Exact retirement](../../../reports/2026-12-07-dense14b-exact-storage-rotation.json)
 
 ## GPU10, CPU KV and actual Continue,4December

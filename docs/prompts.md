@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · verify archived dependency and scheduling prompts.**
+Read the original isolated checks against the identical frozen prompt
+hash for each task. The dependency reader groups cyclic and acyclic cases.
+The scheduling reader distinguishes incorrect profit from a failed
+immutability check after correct profit.
+[Exact original request and reply hashes](../reports/2026-12-13-archived-python-dependency-and-scheduling.json)
+
 **13 December · preserve the original worker-pool checker dispositions.**
 Added the frozen checks to the main ledger. Matched the missing Qwen3 1.7B
 profile to its original payload and launch settings. The compile/load

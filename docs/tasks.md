@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · recover Python dependency and scheduling behavior by case.**
+Verified 33 requests, replies and isolated outcomes. Qwen4 passed both
+contracts. Qwen3 4B Instruct's dependency score fell to 63/64 on the
+repeated prerequisite. Three schedulers matched all 60 small profits and
+failed 42 input-immutability checks each. No model was loaded during review.
+[Full comparison](../reports/2026-12-13-archived-python-dependency-and-scheduling.md)
+
 **13 December · index all 19 worker-pool dispositions.** Recovered the
 original Qwen3 1.7B Q6 GPU16K run with a requested 512-token reasoning
 cap. Its terminal model reply produced no checker verdict. The main

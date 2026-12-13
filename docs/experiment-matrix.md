@@ -1,5 +1,11 @@
 # Experiment coverage index
 
+**13 December · compare dependency and scheduling checks across deployments.**
+The companion table separates cyclic and acyclic graphs and distinguishes
+incorrect profit from an input mutation after correct profit. It records
+17 dependency and 16 scheduling requests against their original isolated
+outcomes. [Per-case comparisons](../reports/2026-12-13-archived-python-dependency-and-scheduling.md)
+
 **13 December · add original worker-pool verdicts to the main table.**
 Fourteen columns show all eleven checks, the total, reply format, and the
 verdict disposition. Eleven deployments have numeric results. Two

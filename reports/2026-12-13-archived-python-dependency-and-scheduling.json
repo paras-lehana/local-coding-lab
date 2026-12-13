@@ -1,0 +1,2911 @@
+{
+  "date": "2026-12-13",
+  "frozen_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "frozen_evaluator_sha256": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+  "prompt_sha256": {
+    "dag": "d55360c827ca60d0dedb68418a15f571df6338bc6155e80b4c8f2136aeba38b6",
+    "schedule": "3dd883eef433e51149a271b3bdd9d1517ce10c18d9818732ff80ff6fc2726091"
+  },
+  "reviewed_deployments_per_task": {
+    "dag": 17,
+    "schedule": 16
+  },
+  "total_original_requests": 33,
+  "new_model_requests": 0,
+  "candidate_code_executed_during_review": 0,
+  "archive_rows": [
+    {
+      "task": "dag",
+      "deployment": "Dhir 2B Q4 no repack",
+      "prior_report": "reports/2026-12-12-dhir-q4-no-repack-full12-isolated-and-passive-exit.json",
+      "prior_report_sha256": "a3af6fb4697644a2ced4c28849154bb3e3a06d7d1c8a8134180f3048b47510ac",
+      "native_request_sha256": "9cd62675e3a6cd73a16764995a3b6e8d9f5e21ff8b07c68896dea2619e22cb26",
+      "native_reply_sha256": "be54caf558b59a26cc1c2e4b16b6ee895f6798fb75a052c016478a5c9afa6296",
+      "selected_source_sha256": "c128f15c9187bd7d23b60863dae6286e0eb6dda6417cdcd62ca525e39d25736a",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "d8f2f046e7f7941a6864af3cb768e24d752eeb6a5b72a5a9000ceec402bed7d9",
+      "unfenced_reply": false,
+      "request_wall_seconds": 17.75,
+      "requested_reasoning_budget": null,
+      "checks_passed": 49,
+      "checks_total": 64,
+      "failed_labels": [
+        "edge 1",
+        "graph 0",
+        "graph 1",
+        "graph 5",
+        "graph 9",
+        "graph 15",
+        "graph 22",
+        "graph 27",
+        "graph 35",
+        "graph 36",
+        "graph 38",
+        "graph 41",
+        "graph 48",
+        "graph 53",
+        "graph 57"
+      ],
+      "failure_types": {
+        "AssertionError": 4,
+        "ValueError": 11
+      },
+      "group_scores": {
+        "empty_graph_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "repeated_prerequisite_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "self_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "disconnected_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "acyclic": {
+          "passed": 1,
+          "total": 16
+        },
+        "cyclic": {
+          "passed": 48,
+          "total": 48
+        }
+      }
+    },
+    {
+      "task": "dag",
+      "deployment": "Dhir 2B Q4 stock repack",
+      "prior_report": "reports/2026-12-12-dhir-q4-stock-full12-isolated.json",
+      "prior_report_sha256": "3375e6d6da094893ebd45702618312b100ab85f5589369db8a92304210046ba4",
+      "native_request_sha256": "9ed745d877d8168ab1b2589a9f3bd26c5b85c16a6ecf4aedc5a030915c213ea5",
+      "native_reply_sha256": "26dc07c25d54ffaf66832f5893aef44a9b40273f5cca51fd1b57f3649a593c88",
+      "selected_source_sha256": "e0929e1b3385106ccbbc09b11127b60dbd652fab8dc9d2251479af854c437646",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "f0f3d6d6d7acb8a03116d7ba4b6f785c870c4fc7df03bab324357dbaab32b5fd",
+      "unfenced_reply": false,
+      "request_wall_seconds": 20.687000000005355,
+      "requested_reasoning_budget": null,
+      "checks_passed": 37,
+      "checks_total": 64,
+      "failed_labels": [
+        "edge 0",
+        "edge 1",
+        "edge 2",
+        "graph 0",
+        "graph 1",
+        "graph 5",
+        "graph 9",
+        "graph 10",
+        "graph 11",
+        "graph 15",
+        "graph 19",
+        "graph 20",
+        "graph 21",
+        "graph 22",
+        "graph 27",
+        "graph 30",
+        "graph 33",
+        "graph 35",
+        "graph 36",
+        "graph 38",
+        "graph 40",
+        "graph 41",
+        "graph 42",
+        "graph 48",
+        "graph 53",
+        "graph 57",
+        "graph 59"
+      ],
+      "failure_types": {
+        "UnboundLocalError": 13,
+        "ValueError": 14
+      },
+      "group_scores": {
+        "empty_graph_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "repeated_prerequisite_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "self_cycle_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "disconnected_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "acyclic": {
+          "passed": 0,
+          "total": 16
+        },
+        "cyclic": {
+          "passed": 37,
+          "total": 48
+        }
+      }
+    },
+    {
+      "task": "dag",
+      "deployment": "Qwen2.5-Coder 7B Q4 GPU5",
+      "prior_report": "reports/2026-12-04-qwen25-coder7-q4-gpu5-cpukv16k-full12.json",
+      "prior_report_sha256": "df5e6f90a6f152845008e805e83b9b63e1a54fa7b4e75df664d9fae8375fb8a0",
+      "native_request_sha256": "8bdc835e676aa4aa4413c382b468dd770d9d4880e035cb8ef82fea4a6197540c",
+      "native_reply_sha256": "c882dbab18797cf85a5ac331d50c600869c291e5d4ccd5c3888b4bab7feb79c0",
+      "selected_source_sha256": "a5f497afbac95ab60df47e693059abe9434aaf1e37c95c026808278ed9d4bd5f",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "582768d081496e5c2a6a8445342af2f8cb28407834c9ac645ed7cd2bb208b9ad",
+      "unfenced_reply": false,
+      "request_wall_seconds": 58.780999999988126,
+      "requested_reasoning_budget": null,
+      "checks_passed": 49,
+      "checks_total": 64,
+      "failed_labels": [
+        "edge 1",
+        "graph 0",
+        "graph 1",
+        "graph 5",
+        "graph 9",
+        "graph 15",
+        "graph 22",
+        "graph 27",
+        "graph 35",
+        "graph 36",
+        "graph 38",
+        "graph 41",
+        "graph 48",
+        "graph 53",
+        "graph 57"
+      ],
+      "failure_types": {
+        "AssertionError": 15
+      },
+      "group_scores": {
+        "empty_graph_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "repeated_prerequisite_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "self_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "disconnected_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "acyclic": {
+          "passed": 1,
+          "total": 16
+        },
+        "cyclic": {
+          "passed": 48,
+          "total": 48
+        }
+      }
+    },
+    {
+      "task": "dag",
+      "deployment": "Qwen3 1.7B Q6 GPU16K off",
+      "prior_report": "reports/2026-12-03-qwen3-17b-q6-gpu16k-full12.json",
+      "prior_report_sha256": "75066df82c200a88eaadc14dcac27bb8efcc2dc8f6b48021d7872ee3787b8ad8",
+      "native_request_sha256": "a835ceca2515a40a040b5d47fc85543d891eb6ca4b9f773714c82d30aba676cb",
+      "native_reply_sha256": "7867c7893f65f9920587f5acd6cea3455935504c3db1221dfc2602a2adec6125",
+      "selected_source_sha256": "f519c96e45b294fa5d0995d1031b4bb58f9cba02837b417138f2dd341ecb5851",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "0fab78d228115da494c2af51076b4937fafb785cbcfc6629a2853a9e462085f7",
+      "unfenced_reply": false,
+      "request_wall_seconds": 1.8439999999827705,
+      "requested_reasoning_budget": null,
+      "checks_passed": 7,
+      "checks_total": 64,
+      "failed_labels": [
+        "edge 1",
+        "edge 3",
+        "graph 0",
+        "graph 1",
+        "graph 2",
+        "graph 3",
+        "graph 4",
+        "graph 5",
+        "graph 6",
+        "graph 7",
+        "graph 8",
+        "graph 9",
+        "graph 10",
+        "graph 11",
+        "graph 12",
+        "graph 13",
+        "graph 14",
+        "graph 15",
+        "graph 16",
+        "graph 17",
+        "graph 18",
+        "graph 19",
+        "graph 20",
+        "graph 21",
+        "graph 22",
+        "graph 23",
+        "graph 24",
+        "graph 26",
+        "graph 27",
+        "graph 28",
+        "graph 30",
+        "graph 31",
+        "graph 32",
+        "graph 33",
+        "graph 34",
+        "graph 35",
+        "graph 36",
+        "graph 37",
+        "graph 38",
+        "graph 39",
+        "graph 40",
+        "graph 41",
+        "graph 42",
+        "graph 43",
+        "graph 44",
+        "graph 46",
+        "graph 47",
+        "graph 48",
+        "graph 49",
+        "graph 50",
+        "graph 51",
+        "graph 52",
+        "graph 53",
+        "graph 54",
+        "graph 56",
+        "graph 57",
+        "graph 59"
+      ],
+      "failure_types": {
+        "KeyError": 57
+      },
+      "group_scores": {
+        "empty_graph_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "repeated_prerequisite_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "self_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "disconnected_cycle_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "acyclic": {
+          "passed": 1,
+          "total": 16
+        },
+        "cyclic": {
+          "passed": 6,
+          "total": 48
+        }
+      }
+    },
+    {
+      "task": "dag",
+      "deployment": "Qwen3 1.7B Q6 GPU16K cap 512",
+      "prior_report": "reports/2026-12-03-qwen3-17b-q6-gpu16k-nativeon-cap512-full12.json",
+      "prior_report_sha256": "085ba56e56093f3e02a2e8a7671fc7c98a6276134bd43d5329c1e882abeecb7e",
+      "native_request_sha256": "dfd9bb41376c0afea8e30a0778239245d9a424dc22e4aa61d5cf8b59892d49ad",
+      "native_reply_sha256": "2697a3c7292095d4d507058c9cfbbceafa68a24e0166c8861c5d5c00083fefaa",
+      "selected_source_sha256": "1d5e050d6883cf24769c8186755c34cb3a20bf1cb337fa4af219b80de06286a4",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "a97f69a43dfa76f6ed0905b3c318587e06db20692de838efe2cf14d105120ec5",
+      "unfenced_reply": false,
+      "request_wall_seconds": 4.546999999991385,
+      "requested_reasoning_budget": 512,
+      "checks_passed": 53,
+      "checks_total": 64,
+      "failed_labels": [
+        "edge 1",
+        "graph 0",
+        "graph 1",
+        "graph 9",
+        "graph 15",
+        "graph 35",
+        "graph 36",
+        "graph 38",
+        "graph 41",
+        "graph 48",
+        "graph 53"
+      ],
+      "failure_types": {
+        "ValueError": 11
+      },
+      "group_scores": {
+        "empty_graph_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "repeated_prerequisite_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "self_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "disconnected_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "acyclic": {
+          "passed": 5,
+          "total": 16
+        },
+        "cyclic": {
+          "passed": 48,
+          "total": 48
+        }
+      }
+    },
+    {
+      "task": "dag",
+      "deployment": "Qwen3 4B Instruct 2507 Q6",
+      "prior_report": "reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-full12.json",
+      "prior_report_sha256": "da11f97f791a513a8a8fa80015683fa941e1ff3520adbd59ada1d3ba0e3093f9",
+      "native_request_sha256": "1dcee2b06d422d8522e89d8245e32c086c069367601ee2c76c338c9374ba9c12",
+      "native_reply_sha256": "e1c5795f79cd42ed0b4361e40ad2a91d4a0ffced3ae256efdd2d38c3858a1de3",
+      "selected_source_sha256": "5969081f1b4855efa583be223804d5df00ee1776117bdc9dd6a7a60b9f4c0dfc",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "9448b79eaae25b1aa16a46f68d04ded7e30dfbf154d5c769a98ef41bf1577c07",
+      "unfenced_reply": false,
+      "request_wall_seconds": 2.7030000000086147,
+      "requested_reasoning_budget": null,
+      "checks_passed": 63,
+      "checks_total": 64,
+      "failed_labels": [
+        "edge 1"
+      ],
+      "failure_types": {
+        "ValueError": 1
+      },
+      "group_scores": {
+        "empty_graph_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "repeated_prerequisite_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "self_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "disconnected_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "acyclic": {
+          "passed": 15,
+          "total": 16
+        },
+        "cyclic": {
+          "passed": 48,
+          "total": 48
+        }
+      }
+    },
+    {
+      "task": "dag",
+      "deployment": "Qwen3.5 0.8B Q8 CPU",
+      "prior_report": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-full12.json",
+      "prior_report_sha256": "38c05c4c706b6041291839e02944b97e58ad5c1a5c12126c86c0ffda3cdb3db4",
+      "native_request_sha256": "c3db9bb5a94bf77ac88f9a0d31d2a601932e4ed661db0f6638193b376e268521",
+      "native_reply_sha256": "6441a3828daf250723b19c4f3fd6145b60449abc48b0361333edbf087e8732ce",
+      "selected_source_sha256": "2178ecefc77feae6582e1756f514f165f0c1b7e669b838036b818b7173177316",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "436615969b37434977415f08f71797771c35b488e1af996e8708c38299eebc64",
+      "unfenced_reply": false,
+      "request_wall_seconds": 48.45299999997951,
+      "requested_reasoning_budget": null,
+      "checks_passed": 0,
+      "checks_total": 64,
+      "failed_labels": [
+        "edge 0",
+        "edge 1",
+        "edge 2",
+        "edge 3",
+        "graph 0",
+        "graph 1",
+        "graph 2",
+        "graph 3",
+        "graph 4",
+        "graph 5",
+        "graph 6",
+        "graph 7",
+        "graph 8",
+        "graph 9",
+        "graph 10",
+        "graph 11",
+        "graph 12",
+        "graph 13",
+        "graph 14",
+        "graph 15",
+        "graph 16",
+        "graph 17",
+        "graph 18",
+        "graph 19",
+        "graph 20",
+        "graph 21",
+        "graph 22",
+        "graph 23",
+        "graph 24",
+        "graph 25",
+        "graph 26",
+        "graph 27",
+        "graph 28",
+        "graph 29",
+        "graph 30",
+        "graph 31",
+        "graph 32",
+        "graph 33",
+        "graph 34",
+        "graph 35",
+        "graph 36",
+        "graph 37",
+        "graph 38",
+        "graph 39",
+        "graph 40",
+        "graph 41",
+        "graph 42",
+        "graph 43",
+        "graph 44",
+        "graph 45",
+        "graph 46",
+        "graph 47",
+        "graph 48",
+        "graph 49",
+        "graph 50",
+        "graph 51",
+        "graph 52",
+        "graph 53",
+        "graph 54",
+        "graph 55",
+        "graph 56",
+        "graph 57",
+        "graph 58",
+        "graph 59"
+      ],
+      "failure_types": {
+        "AttributeError": 64
+      },
+      "group_scores": {
+        "empty_graph_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "repeated_prerequisite_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "self_cycle_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "disconnected_cycle_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "acyclic": {
+          "passed": 0,
+          "total": 16
+        },
+        "cyclic": {
+          "passed": 0,
+          "total": 48
+        }
+      }
+    },
+    {
+      "task": "dag",
+      "deployment": "Qwen3.5 2B Q6 GPU25",
+      "prior_report": "reports/2026-12-04-qwen35-2b-q6-full12.json",
+      "prior_report_sha256": "b4b550218778f3ed77cc931f151d0e18a7617c38ee8fbf59c6a8d7f3737b76e7",
+      "native_request_sha256": "982137b408ac82fa93e95776fec9ad6e66ccb44355070b92e307cffdcbda6b84",
+      "native_reply_sha256": "94bc0b0c2f9fa0c9c2532f34638d12343871006e6e745511c7b63da50ac47ea3",
+      "selected_source_sha256": "4377cb4ac586bca7745b48766433ac94fa5f56f4e79ac58a18726700987e5221",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "16f0346e685a5b81f30c99c6d021ab03e25ac5446fd703c6c60af546c5219492",
+      "unfenced_reply": false,
+      "request_wall_seconds": 7.39100000000326,
+      "requested_reasoning_budget": null,
+      "checks_passed": 53,
+      "checks_total": 64,
+      "failed_labels": [
+        "edge 1",
+        "graph 0",
+        "graph 1",
+        "graph 9",
+        "graph 15",
+        "graph 35",
+        "graph 36",
+        "graph 38",
+        "graph 41",
+        "graph 48",
+        "graph 53"
+      ],
+      "failure_types": {
+        "ValueError": 11
+      },
+      "group_scores": {
+        "empty_graph_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "repeated_prerequisite_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "self_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "disconnected_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "acyclic": {
+          "passed": 5,
+          "total": 16
+        },
+        "cyclic": {
+          "passed": 48,
+          "total": 48
+        }
+      }
+    },
+    {
+      "task": "dag",
+      "deployment": "Qwen3.5 4B Q6 CPU4K",
+      "prior_report": "reports/2026-12-03-qwen35-4b-q6-cpu4-full12.json",
+      "prior_report_sha256": "5d5deb76d78cc3e48ae2b3574baa56f5c12826f6d587b9ef6b88f1e1ca568102",
+      "native_request_sha256": "7b6c7bb22e6bbe69fb687557a5044f90a56801f26403cc7a9f21d3490f7348a0",
+      "native_reply_sha256": "9979da5359911b5ccded67696b8718407b9d5f4446313c05778396701e750117",
+      "selected_source_sha256": "b565cab961b22a015424d9582ce0de5ee48e5b4230b70ab2a06d4b671be8d883",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "39b7a7b262e40a1e7d7504fb879c91e395a2f94cdfb3191c52b832344f8fc9e0",
+      "unfenced_reply": false,
+      "request_wall_seconds": 144.26500000001397,
+      "requested_reasoning_budget": null,
+      "checks_passed": 1,
+      "checks_total": 64,
+      "failed_labels": [
+        "edge 1",
+        "edge 2",
+        "edge 3",
+        "graph 0",
+        "graph 1",
+        "graph 2",
+        "graph 3",
+        "graph 4",
+        "graph 5",
+        "graph 6",
+        "graph 7",
+        "graph 8",
+        "graph 9",
+        "graph 10",
+        "graph 11",
+        "graph 12",
+        "graph 13",
+        "graph 14",
+        "graph 15",
+        "graph 16",
+        "graph 17",
+        "graph 18",
+        "graph 19",
+        "graph 20",
+        "graph 21",
+        "graph 22",
+        "graph 23",
+        "graph 24",
+        "graph 25",
+        "graph 26",
+        "graph 27",
+        "graph 28",
+        "graph 29",
+        "graph 30",
+        "graph 31",
+        "graph 32",
+        "graph 33",
+        "graph 34",
+        "graph 35",
+        "graph 36",
+        "graph 37",
+        "graph 38",
+        "graph 39",
+        "graph 40",
+        "graph 41",
+        "graph 42",
+        "graph 43",
+        "graph 44",
+        "graph 45",
+        "graph 46",
+        "graph 47",
+        "graph 48",
+        "graph 49",
+        "graph 50",
+        "graph 51",
+        "graph 52",
+        "graph 53",
+        "graph 54",
+        "graph 55",
+        "graph 56",
+        "graph 57",
+        "graph 58",
+        "graph 59"
+      ],
+      "failure_types": {
+        "TypeError": 63
+      },
+      "group_scores": {
+        "empty_graph_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "repeated_prerequisite_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "self_cycle_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "disconnected_cycle_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "acyclic": {
+          "passed": 1,
+          "total": 16
+        },
+        "cyclic": {
+          "passed": 0,
+          "total": 48
+        }
+      }
+    },
+    {
+      "task": "dag",
+      "deployment": "Qwen3.5 4B Q6 GPU33",
+      "prior_report": "reports/2026-12-03-qwen35-4b-q6-gpu33-cpu4-full12.json",
+      "prior_report_sha256": "b75d9937ca6b0aee5b1a97dacce030f1ffc3189563cbf74f9eac363d9b040206",
+      "native_request_sha256": "9c22d64290fd2f1df5ad925e5a9b715b85f920da866ed8383e709fbf0fd39f04",
+      "native_reply_sha256": "8de7d5a5d40e965626fe61db0f12ae36ef10c0138b69b78c7a8bfe639ab4dbef",
+      "selected_source_sha256": "51c409a563e48bbaa504b9e60a6a4756df6f38a13406c637b1950d1ebe310e53",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "39b7a7b262e40a1e7d7504fb879c91e395a2f94cdfb3191c52b832344f8fc9e0",
+      "unfenced_reply": false,
+      "request_wall_seconds": 17.515999999974156,
+      "requested_reasoning_budget": null,
+      "checks_passed": 1,
+      "checks_total": 64,
+      "failed_labels": [
+        "edge 1",
+        "edge 2",
+        "edge 3",
+        "graph 0",
+        "graph 1",
+        "graph 2",
+        "graph 3",
+        "graph 4",
+        "graph 5",
+        "graph 6",
+        "graph 7",
+        "graph 8",
+        "graph 9",
+        "graph 10",
+        "graph 11",
+        "graph 12",
+        "graph 13",
+        "graph 14",
+        "graph 15",
+        "graph 16",
+        "graph 17",
+        "graph 18",
+        "graph 19",
+        "graph 20",
+        "graph 21",
+        "graph 22",
+        "graph 23",
+        "graph 24",
+        "graph 25",
+        "graph 26",
+        "graph 27",
+        "graph 28",
+        "graph 29",
+        "graph 30",
+        "graph 31",
+        "graph 32",
+        "graph 33",
+        "graph 34",
+        "graph 35",
+        "graph 36",
+        "graph 37",
+        "graph 38",
+        "graph 39",
+        "graph 40",
+        "graph 41",
+        "graph 42",
+        "graph 43",
+        "graph 44",
+        "graph 45",
+        "graph 46",
+        "graph 47",
+        "graph 48",
+        "graph 49",
+        "graph 50",
+        "graph 51",
+        "graph 52",
+        "graph 53",
+        "graph 54",
+        "graph 55",
+        "graph 56",
+        "graph 57",
+        "graph 58",
+        "graph 59"
+      ],
+      "failure_types": {
+        "TypeError": 63
+      },
+      "group_scores": {
+        "empty_graph_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "repeated_prerequisite_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "self_cycle_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "disconnected_cycle_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "acyclic": {
+          "passed": 1,
+          "total": 16
+        },
+        "cyclic": {
+          "passed": 0,
+          "total": 48
+        }
+      }
+    },
+    {
+      "task": "dag",
+      "deployment": "Qwen2.5-Coder 14B Q4 CPU",
+      "prior_report": "reports/2026-12-10-three-model-isolated-coding-grades.json",
+      "prior_report_sha256": "bd0c0fd90bda196a65c66882325164c11f9d7d03a7f1563177f84daa0c4f815f",
+      "published_grader_receipt_sha256": "d0110a77df433f3e745ef54bcc41d8bab540c58b024f9f630993ede1bcb1849f",
+      "native_request_sha256": "9cdcabe081957b88553c381a199c3916172bf2e701760d47a60b43122a68b2c6",
+      "native_reply_sha256": "af180694da33b70727ac0c22d6316d8ec9888c8fd034c34a56a9e41e8b08964d",
+      "selected_source_sha256": "5742ffd8660035a16726958fb690caa265b9b4123d8034d06c14c346215bb385",
+      "namespace_probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+      "isolated_outcome_sha256": "fc6a2eff0e2bc5ba7a93e449eee0af58a2eb8fd1bc1712d3f9e167639d0851f0",
+      "unfenced_reply": false,
+      "request_wall_seconds": 159.73399999999674,
+      "requested_reasoning_budget": null,
+      "checks_passed": 0,
+      "checks_total": 64,
+      "failed_labels": [
+        "edge 0",
+        "edge 1",
+        "edge 2",
+        "edge 3",
+        "graph 0",
+        "graph 1",
+        "graph 2",
+        "graph 3",
+        "graph 4",
+        "graph 5",
+        "graph 6",
+        "graph 7",
+        "graph 8",
+        "graph 9",
+        "graph 10",
+        "graph 11",
+        "graph 12",
+        "graph 13",
+        "graph 14",
+        "graph 15",
+        "graph 16",
+        "graph 17",
+        "graph 18",
+        "graph 19",
+        "graph 20",
+        "graph 21",
+        "graph 22",
+        "graph 23",
+        "graph 24",
+        "graph 25",
+        "graph 26",
+        "graph 27",
+        "graph 28",
+        "graph 29",
+        "graph 30",
+        "graph 31",
+        "graph 32",
+        "graph 33",
+        "graph 34",
+        "graph 35",
+        "graph 36",
+        "graph 37",
+        "graph 38",
+        "graph 39",
+        "graph 40",
+        "graph 41",
+        "graph 42",
+        "graph 43",
+        "graph 44",
+        "graph 45",
+        "graph 46",
+        "graph 47",
+        "graph 48",
+        "graph 49",
+        "graph 50",
+        "graph 51",
+        "graph 52",
+        "graph 53",
+        "graph 54",
+        "graph 55",
+        "graph 56",
+        "graph 57",
+        "graph 58",
+        "graph 59"
+      ],
+      "failure_types": {
+        "TypeError": 64
+      },
+      "group_scores": {
+        "empty_graph_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "repeated_prerequisite_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "self_cycle_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "disconnected_cycle_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "acyclic": {
+          "passed": 0,
+          "total": 16
+        },
+        "cyclic": {
+          "passed": 0,
+          "total": 48
+        }
+      }
+    },
+    {
+      "task": "dag",
+      "deployment": "Qwen4 35B Q4 experts4 high",
+      "prior_report": "reports/2026-12-06-qwen4-35b-q4-experts4-dag3072-isolated-grade.json",
+      "prior_report_sha256": "87d45d27273ff09b6c8031bd97fc4f17314c2cd1c16064786a76dca97f419c84",
+      "original_delivery_report_sha256": "223424dd826d662abbe70de367084afb62be4b8a990e2f9d465687374f104e45",
+      "native_request_sha256": "9364835cd23ba87b0596036e1fefe398592d001594df631b64297ea2722e9139",
+      "native_reply_sha256": "ce58b7c0ae60237b0b33d0793e758377a421665721c8d35afb0a5c0ff5577588",
+      "selected_source_sha256": "b4eb3938c2cd81a58a732331ecf23c8a6b69609e9f18265d84a4b2f84fb295ff",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "7c6a7834a6b1c5a2ea92c44866806c55bf9c2dcdc3c50fa069a8ccf9f2294fbf",
+      "unfenced_reply": false,
+      "request_wall_seconds": 216.625,
+      "requested_reasoning_budget": null,
+      "checks_passed": 64,
+      "checks_total": 64,
+      "failed_labels": [],
+      "failure_types": {},
+      "group_scores": {
+        "empty_graph_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "repeated_prerequisite_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "self_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "disconnected_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "acyclic": {
+          "passed": 16,
+          "total": 16
+        },
+        "cyclic": {
+          "passed": 48,
+          "total": 48
+        }
+      }
+    },
+    {
+      "task": "dag",
+      "deployment": "LFM2.5 1.2B Q6 CPU",
+      "prior_report": "reports/2026-12-04-lfm25-12b-q6-remaining-ten-coding.json",
+      "prior_report_sha256": "070994ff7cfd31ac34b2ca34262810bfbe7e70c9dd90f0a986cecd33148e3a8c",
+      "native_request_sha256": "27ef76ef077c42884d94dd1f0e68dfe78a2fd84eaabab4bc0e527e5e6d1c0f58",
+      "native_reply_sha256": "49cd3c37371aa6c4d17ce23be199d9a2aa37d3ea80e5d1602922c5c1de21da28",
+      "selected_source_sha256": "d98ea4d5c9e7503e9efc9bc3a268eb1d240b41d4c6739860c7505b49c48b19e2",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "d8d2c256d1e2e037435325b08d19b319f83ce2344453ab2663e39dc31b328d55",
+      "unfenced_reply": false,
+      "request_wall_seconds": 18.92200000002049,
+      "requested_reasoning_budget": null,
+      "checks_passed": 49,
+      "checks_total": 64,
+      "failed_labels": [
+        "edge 1",
+        "graph 0",
+        "graph 1",
+        "graph 5",
+        "graph 9",
+        "graph 15",
+        "graph 22",
+        "graph 27",
+        "graph 35",
+        "graph 36",
+        "graph 38",
+        "graph 41",
+        "graph 48",
+        "graph 53",
+        "graph 57"
+      ],
+      "failure_types": {
+        "AssertionError": 4,
+        "ValueError": 11
+      },
+      "group_scores": {
+        "empty_graph_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "repeated_prerequisite_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "self_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "disconnected_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "acyclic": {
+          "passed": 1,
+          "total": 16
+        },
+        "cyclic": {
+          "passed": 48,
+          "total": 48
+        }
+      }
+    },
+    {
+      "task": "dag",
+      "deployment": "Gemma 3 4B QAT Q4_0 GPU35",
+      "prior_report": "reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-dag.json",
+      "prior_report_sha256": "17defd7d048283b7e11503c6b0bbc651114ce6523efa07115fe96a7f80a2469b",
+      "native_request_sha256": "54943a06a18b7ea9328403d585a8f6263c7b29442031198f0a07ab00930d6f93",
+      "native_reply_sha256": "894277942ad37a9312623ca61caadf6807b073e641c52efa04be3072604b7e30",
+      "selected_source_sha256": "4f106ba74ce45ec9914b278138cf1b0ee0bb048d89e86abbee5e2da269d1d579",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "5edfe2e3110270ca223081f88ea290471bb67f2fb7ae4ba7c1e7b81b09eec985",
+      "unfenced_reply": false,
+      "request_wall_seconds": 5.813000000009197,
+      "requested_reasoning_budget": null,
+      "checks_passed": 54,
+      "checks_total": 64,
+      "failed_labels": [
+        "edge 1",
+        "graph 1",
+        "graph 9",
+        "graph 27",
+        "graph 35",
+        "graph 36",
+        "graph 38",
+        "graph 48",
+        "graph 53",
+        "graph 57"
+      ],
+      "failure_types": {
+        "AssertionError": 9,
+        "ValueError": 1
+      },
+      "group_scores": {
+        "empty_graph_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "repeated_prerequisite_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "self_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "disconnected_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "acyclic": {
+          "passed": 6,
+          "total": 16
+        },
+        "cyclic": {
+          "passed": 48,
+          "total": 48
+        }
+      }
+    },
+    {
+      "task": "schedule",
+      "deployment": "Dhir 2B Q4 no repack",
+      "prior_report": "reports/2026-12-12-dhir-q4-no-repack-full12-isolated-and-passive-exit.json",
+      "prior_report_sha256": "a3af6fb4697644a2ced4c28849154bb3e3a06d7d1c8a8134180f3048b47510ac",
+      "native_request_sha256": "5e936cf426427b8f1f9e79a3b4744de81375d05840c8815017090a0995eb4862",
+      "native_reply_sha256": "4f54da117835df4b8bf18af3c230233571ef0b268683d8a3c246fbbcc9f7067b",
+      "selected_source_sha256": "323129150d8b1a77412cc956e651b7d201e06ce1245a3430cdf5a5fe20bd2f90",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "69be6b610bc943331e1e2ced988c28df501e3912333d865506cc6e2a05742f58",
+      "unfenced_reply": false,
+      "request_wall_seconds": 13.594000000011874,
+      "requested_reasoning_budget": null,
+      "checks_passed": 18,
+      "checks_total": 61,
+      "failed_labels": [
+        "brute-force oracle 0",
+        "brute-force oracle 1",
+        "brute-force oracle 2",
+        "brute-force oracle 3",
+        "brute-force oracle 4",
+        "brute-force oracle 6",
+        "brute-force oracle 9",
+        "brute-force oracle 11",
+        "brute-force oracle 14",
+        "brute-force oracle 16",
+        "brute-force oracle 20",
+        "brute-force oracle 21",
+        "brute-force oracle 23",
+        "brute-force oracle 24",
+        "brute-force oracle 25",
+        "brute-force oracle 26",
+        "brute-force oracle 27",
+        "brute-force oracle 29",
+        "brute-force oracle 30",
+        "brute-force oracle 31",
+        "brute-force oracle 32",
+        "brute-force oracle 33",
+        "brute-force oracle 35",
+        "brute-force oracle 36",
+        "brute-force oracle 38",
+        "brute-force oracle 40",
+        "brute-force oracle 41",
+        "brute-force oracle 42",
+        "brute-force oracle 43",
+        "brute-force oracle 44",
+        "brute-force oracle 45",
+        "brute-force oracle 46",
+        "brute-force oracle 47",
+        "brute-force oracle 48",
+        "brute-force oracle 49",
+        "brute-force oracle 50",
+        "brute-force oracle 51",
+        "brute-force oracle 52",
+        "brute-force oracle 53",
+        "brute-force oracle 54",
+        "brute-force oracle 55",
+        "brute-force oracle 56",
+        "brute-force oracle 59"
+      ],
+      "failure_types": {
+        "AssertionError": 43
+      },
+      "group_scores": {
+        "empty": {
+          "passed": 7,
+          "total": 7
+        },
+        "single_job": {
+          "passed": 5,
+          "total": 5
+        },
+        "multiple_disjoint": {
+          "passed": 3,
+          "total": 6
+        },
+        "multiple_overlap": {
+          "passed": 2,
+          "total": 42
+        },
+        "touching_endpoints": {
+          "passed": 0,
+          "total": 27
+        },
+        "large_contiguous_batch": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      "schedule_detail": {
+        "small_profit_confirmed": 30,
+        "small_wrong_profit": 30,
+        "small_input_mutation_after_correct_profit": 13,
+        "small_other_failures": 0,
+        "small_total": 60
+      }
+    },
+    {
+      "task": "schedule",
+      "deployment": "Dhir 2B Q4 stock repack",
+      "prior_report": "reports/2026-12-12-dhir-q4-stock-full12-isolated.json",
+      "prior_report_sha256": "3375e6d6da094893ebd45702618312b100ab85f5589369db8a92304210046ba4",
+      "native_request_sha256": "a5828ffec9db889618fa23d686e367436aabb12c62c3939c9f6ae68902bdfa77",
+      "native_reply_sha256": "c80766f5c0659a6d77bd7b6be5bd10f088b29b69183a3197dcd15de9db303194",
+      "selected_source_sha256": "3a02e7e4134953983823c3965541388363d1c057aa63be45283af9083b29a2ae",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "7e3a9c57346df76f391f36d4503abe2dcfc99504e76eb71d56240ca4699a4621",
+      "unfenced_reply": true,
+      "request_wall_seconds": 16.421999999991385,
+      "requested_reasoning_budget": null,
+      "checks_passed": 12,
+      "checks_total": 61,
+      "failed_labels": [
+        "brute-force oracle 0",
+        "brute-force oracle 1",
+        "brute-force oracle 2",
+        "brute-force oracle 3",
+        "brute-force oracle 4",
+        "brute-force oracle 5",
+        "brute-force oracle 6",
+        "brute-force oracle 7",
+        "brute-force oracle 8",
+        "brute-force oracle 9",
+        "brute-force oracle 11",
+        "brute-force oracle 14",
+        "brute-force oracle 16",
+        "brute-force oracle 20",
+        "brute-force oracle 21",
+        "brute-force oracle 23",
+        "brute-force oracle 24",
+        "brute-force oracle 25",
+        "brute-force oracle 26",
+        "brute-force oracle 27",
+        "brute-force oracle 29",
+        "brute-force oracle 30",
+        "brute-force oracle 31",
+        "brute-force oracle 32",
+        "brute-force oracle 33",
+        "brute-force oracle 34",
+        "brute-force oracle 35",
+        "brute-force oracle 36",
+        "brute-force oracle 37",
+        "brute-force oracle 38",
+        "brute-force oracle 40",
+        "brute-force oracle 41",
+        "brute-force oracle 42",
+        "brute-force oracle 43",
+        "brute-force oracle 44",
+        "brute-force oracle 45",
+        "brute-force oracle 46",
+        "brute-force oracle 47",
+        "brute-force oracle 48",
+        "brute-force oracle 49",
+        "brute-force oracle 50",
+        "brute-force oracle 51",
+        "brute-force oracle 52",
+        "brute-force oracle 53",
+        "brute-force oracle 54",
+        "brute-force oracle 55",
+        "brute-force oracle 56",
+        "brute-force oracle 59",
+        "5000 jobs scalability"
+      ],
+      "failure_types": {
+        "ValueError": 49
+      },
+      "group_scores": {
+        "empty": {
+          "passed": 7,
+          "total": 7
+        },
+        "single_job": {
+          "passed": 5,
+          "total": 5
+        },
+        "multiple_disjoint": {
+          "passed": 0,
+          "total": 6
+        },
+        "multiple_overlap": {
+          "passed": 0,
+          "total": 42
+        },
+        "touching_endpoints": {
+          "passed": 0,
+          "total": 27
+        },
+        "large_contiguous_batch": {
+          "passed": 0,
+          "total": 1
+        }
+      },
+      "schedule_detail": {
+        "small_profit_confirmed": 12,
+        "small_wrong_profit": 0,
+        "small_input_mutation_after_correct_profit": 0,
+        "small_other_failures": 48,
+        "small_total": 60
+      }
+    },
+    {
+      "task": "schedule",
+      "deployment": "Qwen2.5-Coder 7B Q4 GPU5",
+      "prior_report": "reports/2026-12-04-qwen25-coder7-q4-gpu5-cpukv16k-full12.json",
+      "prior_report_sha256": "df5e6f90a6f152845008e805e83b9b63e1a54fa7b4e75df664d9fae8375fb8a0",
+      "native_request_sha256": "5fc37f0b24ef7b5587ddf0a41c84c8ee1ff2945827e29347ba054352180dbbc8",
+      "native_reply_sha256": "68b6afc7774fb267b5ab48681e690c247781f1077b8cf744aa49c385fc571760",
+      "selected_source_sha256": "fa3874cfe566c2935a3ff08159bf6a2b9f6f831918c31334f877c534cfa89206",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "2890cc0adcbe05b2c5b78e9d84e50f391c74b2641dc4728c7a88a93b5da4ef5f",
+      "unfenced_reply": false,
+      "request_wall_seconds": 89.28200000000652,
+      "requested_reasoning_budget": null,
+      "checks_passed": 12,
+      "checks_total": 61,
+      "failed_labels": [
+        "brute-force oracle 0",
+        "brute-force oracle 1",
+        "brute-force oracle 2",
+        "brute-force oracle 4",
+        "brute-force oracle 6",
+        "brute-force oracle 9",
+        "brute-force oracle 11",
+        "brute-force oracle 14",
+        "brute-force oracle 15",
+        "brute-force oracle 16",
+        "brute-force oracle 17",
+        "brute-force oracle 18",
+        "brute-force oracle 20",
+        "brute-force oracle 21",
+        "brute-force oracle 22",
+        "brute-force oracle 23",
+        "brute-force oracle 24",
+        "brute-force oracle 25",
+        "brute-force oracle 26",
+        "brute-force oracle 27",
+        "brute-force oracle 28",
+        "brute-force oracle 29",
+        "brute-force oracle 30",
+        "brute-force oracle 31",
+        "brute-force oracle 32",
+        "brute-force oracle 33",
+        "brute-force oracle 35",
+        "brute-force oracle 36",
+        "brute-force oracle 38",
+        "brute-force oracle 39",
+        "brute-force oracle 40",
+        "brute-force oracle 41",
+        "brute-force oracle 42",
+        "brute-force oracle 43",
+        "brute-force oracle 44",
+        "brute-force oracle 45",
+        "brute-force oracle 46",
+        "brute-force oracle 47",
+        "brute-force oracle 48",
+        "brute-force oracle 49",
+        "brute-force oracle 50",
+        "brute-force oracle 51",
+        "brute-force oracle 52",
+        "brute-force oracle 53",
+        "brute-force oracle 54",
+        "brute-force oracle 55",
+        "brute-force oracle 56",
+        "brute-force oracle 58",
+        "brute-force oracle 59"
+      ],
+      "failure_types": {
+        "AssertionError": 42,
+        "IndexError": 7
+      },
+      "group_scores": {
+        "empty": {
+          "passed": 0,
+          "total": 7
+        },
+        "single_job": {
+          "passed": 5,
+          "total": 5
+        },
+        "multiple_disjoint": {
+          "passed": 3,
+          "total": 6
+        },
+        "multiple_overlap": {
+          "passed": 3,
+          "total": 42
+        },
+        "touching_endpoints": {
+          "passed": 0,
+          "total": 27
+        },
+        "large_contiguous_batch": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      "schedule_detail": {
+        "small_profit_confirmed": 53,
+        "small_wrong_profit": 0,
+        "small_input_mutation_after_correct_profit": 42,
+        "small_other_failures": 7,
+        "small_total": 60
+      }
+    },
+    {
+      "task": "schedule",
+      "deployment": "Qwen3 1.7B Q6 GPU16K off",
+      "prior_report": "reports/2026-12-03-qwen3-17b-q6-gpu16k-full12.json",
+      "prior_report_sha256": "75066df82c200a88eaadc14dcac27bb8efcc2dc8f6b48021d7872ee3787b8ad8",
+      "native_request_sha256": "0a6420e167f30aa37475134b30f0fc506bcbfee9125cf704051e1a53b263b3c2",
+      "native_reply_sha256": "c513971edc9c574c84ff974559c7bdc53ede9116a60b8f29d87de00298659dd0",
+      "selected_source_sha256": "554ead8e17dedf5fd203bd5ef916197939531af183876cb5a2821c52ac591716",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "ca7b3b54af010b690f93a0c4a106d84bc86ebfd40ba04d3fe894939535e7f29b",
+      "unfenced_reply": false,
+      "request_wall_seconds": 1.7190000000118744,
+      "requested_reasoning_budget": null,
+      "checks_passed": 17,
+      "checks_total": 61,
+      "failed_labels": [
+        "brute-force oracle 0",
+        "brute-force oracle 1",
+        "brute-force oracle 2",
+        "brute-force oracle 3",
+        "brute-force oracle 4",
+        "brute-force oracle 6",
+        "brute-force oracle 9",
+        "brute-force oracle 11",
+        "brute-force oracle 14",
+        "brute-force oracle 16",
+        "brute-force oracle 20",
+        "brute-force oracle 21",
+        "brute-force oracle 23",
+        "brute-force oracle 24",
+        "brute-force oracle 25",
+        "brute-force oracle 26",
+        "brute-force oracle 27",
+        "brute-force oracle 29",
+        "brute-force oracle 30",
+        "brute-force oracle 31",
+        "brute-force oracle 32",
+        "brute-force oracle 33",
+        "brute-force oracle 35",
+        "brute-force oracle 36",
+        "brute-force oracle 38",
+        "brute-force oracle 40",
+        "brute-force oracle 41",
+        "brute-force oracle 42",
+        "brute-force oracle 43",
+        "brute-force oracle 44",
+        "brute-force oracle 45",
+        "brute-force oracle 46",
+        "brute-force oracle 47",
+        "brute-force oracle 48",
+        "brute-force oracle 49",
+        "brute-force oracle 50",
+        "brute-force oracle 51",
+        "brute-force oracle 52",
+        "brute-force oracle 53",
+        "brute-force oracle 54",
+        "brute-force oracle 55",
+        "brute-force oracle 56",
+        "brute-force oracle 59",
+        "5000 jobs scalability"
+      ],
+      "failure_types": {
+        "AssertionError": 44
+      },
+      "group_scores": {
+        "empty": {
+          "passed": 7,
+          "total": 7
+        },
+        "single_job": {
+          "passed": 5,
+          "total": 5
+        },
+        "multiple_disjoint": {
+          "passed": 3,
+          "total": 6
+        },
+        "multiple_overlap": {
+          "passed": 2,
+          "total": 42
+        },
+        "touching_endpoints": {
+          "passed": 0,
+          "total": 27
+        },
+        "large_contiguous_batch": {
+          "passed": 0,
+          "total": 1
+        }
+      },
+      "schedule_detail": {
+        "small_profit_confirmed": 27,
+        "small_wrong_profit": 33,
+        "small_input_mutation_after_correct_profit": 10,
+        "small_other_failures": 0,
+        "small_total": 60
+      }
+    },
+    {
+      "task": "schedule",
+      "deployment": "Qwen3 1.7B Q6 GPU16K cap 512",
+      "prior_report": "reports/2026-12-03-qwen3-17b-q6-gpu16k-nativeon-cap512-full12.json",
+      "prior_report_sha256": "085ba56e56093f3e02a2e8a7671fc7c98a6276134bd43d5329c1e882abeecb7e",
+      "native_request_sha256": "225953599d1ff732c9fcf1bbf511cd27fccb3a670017ddd992ba29abde7811bb",
+      "native_reply_sha256": "c052cfe93212364371597e401a70fd42b1295f4b90886d28b1fae33a62dde795",
+      "selected_source_sha256": "df9462a4961355464ffa03f2ad1358851841e8735d3b4729eaa76d6e4e60520e",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "c9d2d64a3b79cbda4ac576d5a337d9eec90b262ad89e023e621cccab5ad18663",
+      "unfenced_reply": false,
+      "request_wall_seconds": 4.64100000000326,
+      "requested_reasoning_budget": 512,
+      "checks_passed": 15,
+      "checks_total": 61,
+      "failed_labels": [
+        "brute-force oracle 0",
+        "brute-force oracle 1",
+        "brute-force oracle 2",
+        "brute-force oracle 3",
+        "brute-force oracle 4",
+        "brute-force oracle 6",
+        "brute-force oracle 7",
+        "brute-force oracle 9",
+        "brute-force oracle 11",
+        "brute-force oracle 14",
+        "brute-force oracle 16",
+        "brute-force oracle 20",
+        "brute-force oracle 21",
+        "brute-force oracle 23",
+        "brute-force oracle 24",
+        "brute-force oracle 25",
+        "brute-force oracle 26",
+        "brute-force oracle 27",
+        "brute-force oracle 29",
+        "brute-force oracle 30",
+        "brute-force oracle 31",
+        "brute-force oracle 32",
+        "brute-force oracle 33",
+        "brute-force oracle 34",
+        "brute-force oracle 35",
+        "brute-force oracle 36",
+        "brute-force oracle 38",
+        "brute-force oracle 40",
+        "brute-force oracle 41",
+        "brute-force oracle 42",
+        "brute-force oracle 43",
+        "brute-force oracle 44",
+        "brute-force oracle 45",
+        "brute-force oracle 46",
+        "brute-force oracle 47",
+        "brute-force oracle 48",
+        "brute-force oracle 49",
+        "brute-force oracle 50",
+        "brute-force oracle 51",
+        "brute-force oracle 52",
+        "brute-force oracle 53",
+        "brute-force oracle 54",
+        "brute-force oracle 55",
+        "brute-force oracle 56",
+        "brute-force oracle 59",
+        "5000 jobs scalability"
+      ],
+      "failure_types": {
+        "AssertionError": 46
+      },
+      "group_scores": {
+        "empty": {
+          "passed": 7,
+          "total": 7
+        },
+        "single_job": {
+          "passed": 5,
+          "total": 5
+        },
+        "multiple_disjoint": {
+          "passed": 3,
+          "total": 6
+        },
+        "multiple_overlap": {
+          "passed": 0,
+          "total": 42
+        },
+        "touching_endpoints": {
+          "passed": 0,
+          "total": 27
+        },
+        "large_contiguous_batch": {
+          "passed": 0,
+          "total": 1
+        }
+      },
+      "schedule_detail": {
+        "small_profit_confirmed": 20,
+        "small_wrong_profit": 40,
+        "small_input_mutation_after_correct_profit": 5,
+        "small_other_failures": 0,
+        "small_total": 60
+      }
+    },
+    {
+      "task": "schedule",
+      "deployment": "Qwen3 4B Instruct 2507 Q6",
+      "prior_report": "reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-full12.json",
+      "prior_report_sha256": "da11f97f791a513a8a8fa80015683fa941e1ff3520adbd59ada1d3ba0e3093f9",
+      "native_request_sha256": "96ddc818e0212ada233430717f61c8b865223cf3dd304c06880a05acfa31af20",
+      "native_reply_sha256": "343fdbbea6cbbeddb8c48d390237a32137bec03225d13864af01d1a2cbb65549",
+      "selected_source_sha256": "ac2e919879c4b0b877db9dc4856bf1aa02dd06f36d45908a5e80a912465c13de",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "b88e4ee9af42ddea51c135dbda65a56f8c8005c549876b694696f1f6b81a5233",
+      "unfenced_reply": false,
+      "request_wall_seconds": 2.2660000000032596,
+      "requested_reasoning_budget": null,
+      "checks_passed": 19,
+      "checks_total": 61,
+      "failed_labels": [
+        "brute-force oracle 0",
+        "brute-force oracle 1",
+        "brute-force oracle 2",
+        "brute-force oracle 4",
+        "brute-force oracle 6",
+        "brute-force oracle 9",
+        "brute-force oracle 11",
+        "brute-force oracle 14",
+        "brute-force oracle 16",
+        "brute-force oracle 20",
+        "brute-force oracle 21",
+        "brute-force oracle 23",
+        "brute-force oracle 24",
+        "brute-force oracle 25",
+        "brute-force oracle 26",
+        "brute-force oracle 27",
+        "brute-force oracle 29",
+        "brute-force oracle 30",
+        "brute-force oracle 31",
+        "brute-force oracle 32",
+        "brute-force oracle 33",
+        "brute-force oracle 35",
+        "brute-force oracle 36",
+        "brute-force oracle 38",
+        "brute-force oracle 40",
+        "brute-force oracle 41",
+        "brute-force oracle 42",
+        "brute-force oracle 43",
+        "brute-force oracle 44",
+        "brute-force oracle 45",
+        "brute-force oracle 46",
+        "brute-force oracle 47",
+        "brute-force oracle 48",
+        "brute-force oracle 49",
+        "brute-force oracle 50",
+        "brute-force oracle 51",
+        "brute-force oracle 52",
+        "brute-force oracle 53",
+        "brute-force oracle 54",
+        "brute-force oracle 55",
+        "brute-force oracle 56",
+        "brute-force oracle 59"
+      ],
+      "failure_types": {
+        "AssertionError": 42
+      },
+      "group_scores": {
+        "empty": {
+          "passed": 7,
+          "total": 7
+        },
+        "single_job": {
+          "passed": 5,
+          "total": 5
+        },
+        "multiple_disjoint": {
+          "passed": 3,
+          "total": 6
+        },
+        "multiple_overlap": {
+          "passed": 3,
+          "total": 42
+        },
+        "touching_endpoints": {
+          "passed": 0,
+          "total": 27
+        },
+        "large_contiguous_batch": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      "schedule_detail": {
+        "small_profit_confirmed": 60,
+        "small_wrong_profit": 0,
+        "small_input_mutation_after_correct_profit": 42,
+        "small_other_failures": 0,
+        "small_total": 60
+      }
+    },
+    {
+      "task": "schedule",
+      "deployment": "Qwen3.5 0.8B Q8 CPU",
+      "prior_report": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-full12.json",
+      "prior_report_sha256": "38c05c4c706b6041291839e02944b97e58ad5c1a5c12126c86c0ffda3cdb3db4",
+      "native_request_sha256": "80b6baf0aa32a915a024deaa9b80c476aa479faeaed056f4376dcb13ae4ef803",
+      "native_reply_sha256": "a3adf5b602df48aa01004e29b68c5d74deaa5c749c33f1225b2e7d0dcae55a33",
+      "selected_source_sha256": "a13dd1126bb61aa6afef194f12da82df2f0e1150a6cc768241c902c257241237",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "3b6f882c8e44c0b85bbbd6eca50808c32827fd15446ae6cb010d08e4320b3a36",
+      "unfenced_reply": false,
+      "request_wall_seconds": 19.29599999997299,
+      "requested_reasoning_budget": null,
+      "checks_passed": 7,
+      "checks_total": 61,
+      "failed_labels": [
+        "brute-force oracle 0",
+        "brute-force oracle 1",
+        "brute-force oracle 2",
+        "brute-force oracle 3",
+        "brute-force oracle 4",
+        "brute-force oracle 5",
+        "brute-force oracle 6",
+        "brute-force oracle 7",
+        "brute-force oracle 8",
+        "brute-force oracle 9",
+        "brute-force oracle 10",
+        "brute-force oracle 11",
+        "brute-force oracle 12",
+        "brute-force oracle 13",
+        "brute-force oracle 14",
+        "brute-force oracle 16",
+        "brute-force oracle 19",
+        "brute-force oracle 20",
+        "brute-force oracle 21",
+        "brute-force oracle 23",
+        "brute-force oracle 24",
+        "brute-force oracle 25",
+        "brute-force oracle 26",
+        "brute-force oracle 27",
+        "brute-force oracle 29",
+        "brute-force oracle 30",
+        "brute-force oracle 31",
+        "brute-force oracle 32",
+        "brute-force oracle 33",
+        "brute-force oracle 34",
+        "brute-force oracle 35",
+        "brute-force oracle 36",
+        "brute-force oracle 37",
+        "brute-force oracle 38",
+        "brute-force oracle 40",
+        "brute-force oracle 41",
+        "brute-force oracle 42",
+        "brute-force oracle 43",
+        "brute-force oracle 44",
+        "brute-force oracle 45",
+        "brute-force oracle 46",
+        "brute-force oracle 47",
+        "brute-force oracle 48",
+        "brute-force oracle 49",
+        "brute-force oracle 50",
+        "brute-force oracle 51",
+        "brute-force oracle 52",
+        "brute-force oracle 53",
+        "brute-force oracle 54",
+        "brute-force oracle 55",
+        "brute-force oracle 56",
+        "brute-force oracle 57",
+        "brute-force oracle 59",
+        "5000 jobs scalability"
+      ],
+      "failure_types": {
+        "AssertionError": 54
+      },
+      "group_scores": {
+        "empty": {
+          "passed": 7,
+          "total": 7
+        },
+        "single_job": {
+          "passed": 0,
+          "total": 5
+        },
+        "multiple_disjoint": {
+          "passed": 0,
+          "total": 6
+        },
+        "multiple_overlap": {
+          "passed": 0,
+          "total": 42
+        },
+        "touching_endpoints": {
+          "passed": 0,
+          "total": 27
+        },
+        "large_contiguous_batch": {
+          "passed": 0,
+          "total": 1
+        }
+      },
+      "schedule_detail": {
+        "small_profit_confirmed": 7,
+        "small_wrong_profit": 53,
+        "small_input_mutation_after_correct_profit": 0,
+        "small_other_failures": 0,
+        "small_total": 60
+      }
+    },
+    {
+      "task": "schedule",
+      "deployment": "Qwen3.5 2B Q6 GPU25",
+      "prior_report": "reports/2026-12-04-qwen35-2b-q6-full12.json",
+      "prior_report_sha256": "b4b550218778f3ed77cc931f151d0e18a7617c38ee8fbf59c6a8d7f3737b76e7",
+      "native_request_sha256": "065a8284447583b9ef10c0c9d34405c843d744bfe3a9f0efdf1e78fbf2530c1e",
+      "native_reply_sha256": "775466c2b994df1998844933586e8b8c804c806b1fd15c5509cec0d42abdf439",
+      "selected_source_sha256": "1605b120b116e7bbd9fcca3d8b1c239c2925021d4020fd9104db735936d5a1d1",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "6f9bc41105738144b5735d618645f5b76bcfe014f0f54e02ebcc0ad5270dea99",
+      "unfenced_reply": false,
+      "request_wall_seconds": 5.889999999955762,
+      "requested_reasoning_budget": null,
+      "checks_passed": 18,
+      "checks_total": 61,
+      "failed_labels": [
+        "brute-force oracle 0",
+        "brute-force oracle 1",
+        "brute-force oracle 2",
+        "brute-force oracle 4",
+        "brute-force oracle 6",
+        "brute-force oracle 9",
+        "brute-force oracle 11",
+        "brute-force oracle 14",
+        "brute-force oracle 16",
+        "brute-force oracle 20",
+        "brute-force oracle 21",
+        "brute-force oracle 23",
+        "brute-force oracle 24",
+        "brute-force oracle 25",
+        "brute-force oracle 26",
+        "brute-force oracle 27",
+        "brute-force oracle 29",
+        "brute-force oracle 30",
+        "brute-force oracle 31",
+        "brute-force oracle 32",
+        "brute-force oracle 33",
+        "brute-force oracle 35",
+        "brute-force oracle 36",
+        "brute-force oracle 38",
+        "brute-force oracle 40",
+        "brute-force oracle 41",
+        "brute-force oracle 42",
+        "brute-force oracle 43",
+        "brute-force oracle 44",
+        "brute-force oracle 45",
+        "brute-force oracle 46",
+        "brute-force oracle 47",
+        "brute-force oracle 48",
+        "brute-force oracle 49",
+        "brute-force oracle 50",
+        "brute-force oracle 51",
+        "brute-force oracle 52",
+        "brute-force oracle 53",
+        "brute-force oracle 54",
+        "brute-force oracle 55",
+        "brute-force oracle 56",
+        "brute-force oracle 59",
+        "5000 jobs scalability"
+      ],
+      "failure_types": {
+        "AssertionError": 43
+      },
+      "group_scores": {
+        "empty": {
+          "passed": 7,
+          "total": 7
+        },
+        "single_job": {
+          "passed": 5,
+          "total": 5
+        },
+        "multiple_disjoint": {
+          "passed": 3,
+          "total": 6
+        },
+        "multiple_overlap": {
+          "passed": 3,
+          "total": 42
+        },
+        "touching_endpoints": {
+          "passed": 0,
+          "total": 27
+        },
+        "large_contiguous_batch": {
+          "passed": 0,
+          "total": 1
+        }
+      },
+      "schedule_detail": {
+        "small_profit_confirmed": 47,
+        "small_wrong_profit": 13,
+        "small_input_mutation_after_correct_profit": 29,
+        "small_other_failures": 0,
+        "small_total": 60
+      }
+    },
+    {
+      "task": "schedule",
+      "deployment": "Qwen3.5 4B Q6 CPU4K",
+      "prior_report": "reports/2026-12-03-qwen35-4b-q6-cpu4-full12.json",
+      "prior_report_sha256": "5d5deb76d78cc3e48ae2b3574baa56f5c12826f6d587b9ef6b88f1e1ca568102",
+      "native_request_sha256": "617427b5a66862dfa213c95adcbf6d2ab541af8d41c05c51ac1db5860bbf390e",
+      "native_reply_sha256": "b96349e8d63654eeb13ce48b488ba42455408eab5b4ecbb4a05290857c190690",
+      "selected_source_sha256": "26b9d4a5e69ac5ba51cce89fa5a79c49d4dd52ae593a9ca125c857bbf8f6690a",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "c0d08097680ff644289cb4f62c9edcb5fa17dfcf7fce46db3470eff462eca59c",
+      "unfenced_reply": false,
+      "request_wall_seconds": 201.10999999998603,
+      "requested_reasoning_budget": null,
+      "checks_passed": 39,
+      "checks_total": 61,
+      "failed_labels": [
+        "brute-force oracle 0",
+        "brute-force oracle 4",
+        "brute-force oracle 6",
+        "brute-force oracle 9",
+        "brute-force oracle 14",
+        "brute-force oracle 16",
+        "brute-force oracle 20",
+        "brute-force oracle 26",
+        "brute-force oracle 29",
+        "brute-force oracle 33",
+        "brute-force oracle 38",
+        "brute-force oracle 40",
+        "brute-force oracle 41",
+        "brute-force oracle 43",
+        "brute-force oracle 44",
+        "brute-force oracle 45",
+        "brute-force oracle 47",
+        "brute-force oracle 49",
+        "brute-force oracle 51",
+        "brute-force oracle 52",
+        "brute-force oracle 55",
+        "brute-force oracle 56"
+      ],
+      "failure_types": {
+        "AssertionError": 22
+      },
+      "group_scores": {
+        "empty": {
+          "passed": 7,
+          "total": 7
+        },
+        "single_job": {
+          "passed": 5,
+          "total": 5
+        },
+        "multiple_disjoint": {
+          "passed": 4,
+          "total": 6
+        },
+        "multiple_overlap": {
+          "passed": 22,
+          "total": 42
+        },
+        "touching_endpoints": {
+          "passed": 14,
+          "total": 27
+        },
+        "large_contiguous_batch": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      "schedule_detail": {
+        "small_profit_confirmed": 38,
+        "small_wrong_profit": 22,
+        "small_input_mutation_after_correct_profit": 0,
+        "small_other_failures": 0,
+        "small_total": 60
+      }
+    },
+    {
+      "task": "schedule",
+      "deployment": "Qwen3.5 4B Q6 GPU33",
+      "prior_report": "reports/2026-12-03-qwen35-4b-q6-gpu33-cpu4-full12.json",
+      "prior_report_sha256": "b75d9937ca6b0aee5b1a97dacce030f1ffc3189563cbf74f9eac363d9b040206",
+      "native_request_sha256": "5bfaa60ae24b8268605664c74038c0ab02cca49168fb34028b89c2d2f839a75a",
+      "native_reply_sha256": "19c7542a6df5627b3ef36225f966b8c6c89f9e04d139d29c92e91b726e4ffdce",
+      "selected_source_sha256": "902283291cef0357617f59e2450c251fd8078e876cb264b021b6801c10aea2ab",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "c48fad25a6d92fc0a8c7c45a2917ee40bea48702eee56e2a5a5fa551cefab07b",
+      "unfenced_reply": false,
+      "request_wall_seconds": 14.89000000001397,
+      "requested_reasoning_budget": null,
+      "checks_passed": 52,
+      "checks_total": 61,
+      "failed_labels": [
+        "brute-force oracle 11",
+        "brute-force oracle 20",
+        "brute-force oracle 27",
+        "brute-force oracle 31",
+        "brute-force oracle 32",
+        "brute-force oracle 36",
+        "brute-force oracle 40",
+        "brute-force oracle 46",
+        "brute-force oracle 59"
+      ],
+      "failure_types": {
+        "AssertionError": 9
+      },
+      "group_scores": {
+        "empty": {
+          "passed": 7,
+          "total": 7
+        },
+        "single_job": {
+          "passed": 5,
+          "total": 5
+        },
+        "multiple_disjoint": {
+          "passed": 6,
+          "total": 6
+        },
+        "multiple_overlap": {
+          "passed": 33,
+          "total": 42
+        },
+        "touching_endpoints": {
+          "passed": 20,
+          "total": 27
+        },
+        "large_contiguous_batch": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      "schedule_detail": {
+        "small_profit_confirmed": 51,
+        "small_wrong_profit": 9,
+        "small_input_mutation_after_correct_profit": 0,
+        "small_other_failures": 0,
+        "small_total": 60
+      }
+    },
+    {
+      "task": "schedule",
+      "deployment": "Qwen2.5-Coder 14B Q4 CPU",
+      "prior_report": "reports/2026-12-10-three-model-isolated-coding-grades.json",
+      "prior_report_sha256": "bd0c0fd90bda196a65c66882325164c11f9d7d03a7f1563177f84daa0c4f815f",
+      "published_grader_receipt_sha256": "d0110a77df433f3e745ef54bcc41d8bab540c58b024f9f630993ede1bcb1849f",
+      "native_request_sha256": "ca266ce82fae416b016f54e4d34e8d83e09580ef67b88bd074cad049253544fc",
+      "native_reply_sha256": "0bd9ee3da5e0f4ef2d62a79d5ac11ccfae60574b3021691d6c8b62fad90a9a15",
+      "selected_source_sha256": "7fa7c5664a592804de794aeff19772bb0e2325f7ea5959c0d34cdd7098fed47c",
+      "namespace_probe_sha256": "148ba847907885fb9d2469e63391941cce3ab9e910151e2d916de2367c858ea7",
+      "isolated_outcome_sha256": "b88e4ee9af42ddea51c135dbda65a56f8c8005c549876b694696f1f6b81a5233",
+      "unfenced_reply": false,
+      "request_wall_seconds": 137.96899999999732,
+      "requested_reasoning_budget": null,
+      "checks_passed": 19,
+      "checks_total": 61,
+      "failed_labels": [
+        "brute-force oracle 0",
+        "brute-force oracle 1",
+        "brute-force oracle 2",
+        "brute-force oracle 4",
+        "brute-force oracle 6",
+        "brute-force oracle 9",
+        "brute-force oracle 11",
+        "brute-force oracle 14",
+        "brute-force oracle 16",
+        "brute-force oracle 20",
+        "brute-force oracle 21",
+        "brute-force oracle 23",
+        "brute-force oracle 24",
+        "brute-force oracle 25",
+        "brute-force oracle 26",
+        "brute-force oracle 27",
+        "brute-force oracle 29",
+        "brute-force oracle 30",
+        "brute-force oracle 31",
+        "brute-force oracle 32",
+        "brute-force oracle 33",
+        "brute-force oracle 35",
+        "brute-force oracle 36",
+        "brute-force oracle 38",
+        "brute-force oracle 40",
+        "brute-force oracle 41",
+        "brute-force oracle 42",
+        "brute-force oracle 43",
+        "brute-force oracle 44",
+        "brute-force oracle 45",
+        "brute-force oracle 46",
+        "brute-force oracle 47",
+        "brute-force oracle 48",
+        "brute-force oracle 49",
+        "brute-force oracle 50",
+        "brute-force oracle 51",
+        "brute-force oracle 52",
+        "brute-force oracle 53",
+        "brute-force oracle 54",
+        "brute-force oracle 55",
+        "brute-force oracle 56",
+        "brute-force oracle 59"
+      ],
+      "failure_types": {
+        "AssertionError": 42
+      },
+      "group_scores": {
+        "empty": {
+          "passed": 7,
+          "total": 7
+        },
+        "single_job": {
+          "passed": 5,
+          "total": 5
+        },
+        "multiple_disjoint": {
+          "passed": 3,
+          "total": 6
+        },
+        "multiple_overlap": {
+          "passed": 3,
+          "total": 42
+        },
+        "touching_endpoints": {
+          "passed": 0,
+          "total": 27
+        },
+        "large_contiguous_batch": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      "schedule_detail": {
+        "small_profit_confirmed": 60,
+        "small_wrong_profit": 0,
+        "small_input_mutation_after_correct_profit": 42,
+        "small_other_failures": 0,
+        "small_total": 60
+      }
+    },
+    {
+      "task": "schedule",
+      "deployment": "Qwen4 35B Q4 experts4 high",
+      "prior_report": "reports/2026-12-06-qwen4-35b-q4-experts4-schedule3072-isolated-grade.json",
+      "prior_report_sha256": "04a2c6833b17962d2514af17279bd19b3eb926824b83739ae1915df72a034285",
+      "original_delivery_report_sha256": "2eff71f69d662d9e0571a0e03d595500c0a3db7c8b7c4bcbbed607834a3f8e77",
+      "native_request_sha256": "7731f685e2e82c9c9e7b38abbe51a0b7d59b63a468e2204d89a49f8209780ea5",
+      "native_reply_sha256": "568a6f22344195e3b7a7af2ef0a1ae8d084b9f2bb1693566e7a64d12816549df",
+      "selected_source_sha256": "2fd4afe5c9e5aede91b4138d0fc5498091da8db093f8871784632a4454dcdbc9",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "53725a7b40703d7a0c912e8acc1f6b6f2381c87a346b76ef7cfcc55db3973bbc",
+      "unfenced_reply": false,
+      "request_wall_seconds": 335.61000000001513,
+      "requested_reasoning_budget": null,
+      "checks_passed": 61,
+      "checks_total": 61,
+      "failed_labels": [],
+      "failure_types": {},
+      "group_scores": {
+        "empty": {
+          "passed": 7,
+          "total": 7
+        },
+        "single_job": {
+          "passed": 5,
+          "total": 5
+        },
+        "multiple_disjoint": {
+          "passed": 6,
+          "total": 6
+        },
+        "multiple_overlap": {
+          "passed": 42,
+          "total": 42
+        },
+        "touching_endpoints": {
+          "passed": 27,
+          "total": 27
+        },
+        "large_contiguous_batch": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      "schedule_detail": {
+        "small_profit_confirmed": 60,
+        "small_wrong_profit": 0,
+        "small_input_mutation_after_correct_profit": 0,
+        "small_other_failures": 0,
+        "small_total": 60
+      }
+    },
+    {
+      "task": "schedule",
+      "deployment": "LFM2.5 1.2B Q6 CPU",
+      "prior_report": "reports/2026-12-04-lfm25-12b-q6-remaining-ten-coding.json",
+      "prior_report_sha256": "070994ff7cfd31ac34b2ca34262810bfbe7e70c9dd90f0a986cecd33148e3a8c",
+      "native_request_sha256": "3a8b7ae80b7d3e6a851233723a20bc9689aef9990efda19a04d77d5ad527584f",
+      "native_reply_sha256": "307a34a3eb43b39103bc1309068c4c7eb9679d13173d0d3c7e69b4331cab0d4f",
+      "selected_source_sha256": "0a46881ac6237bbb87828253116b53beaaef19252c61851e73afbc76e2ca2224",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "2890cc0adcbe05b2c5b78e9d84e50f391c74b2641dc4728c7a88a93b5da4ef5f",
+      "unfenced_reply": false,
+      "request_wall_seconds": 27.82799999997951,
+      "requested_reasoning_budget": null,
+      "checks_passed": 12,
+      "checks_total": 61,
+      "failed_labels": [
+        "brute-force oracle 0",
+        "brute-force oracle 1",
+        "brute-force oracle 2",
+        "brute-force oracle 4",
+        "brute-force oracle 6",
+        "brute-force oracle 9",
+        "brute-force oracle 11",
+        "brute-force oracle 14",
+        "brute-force oracle 15",
+        "brute-force oracle 16",
+        "brute-force oracle 17",
+        "brute-force oracle 18",
+        "brute-force oracle 20",
+        "brute-force oracle 21",
+        "brute-force oracle 22",
+        "brute-force oracle 23",
+        "brute-force oracle 24",
+        "brute-force oracle 25",
+        "brute-force oracle 26",
+        "brute-force oracle 27",
+        "brute-force oracle 28",
+        "brute-force oracle 29",
+        "brute-force oracle 30",
+        "brute-force oracle 31",
+        "brute-force oracle 32",
+        "brute-force oracle 33",
+        "brute-force oracle 35",
+        "brute-force oracle 36",
+        "brute-force oracle 38",
+        "brute-force oracle 39",
+        "brute-force oracle 40",
+        "brute-force oracle 41",
+        "brute-force oracle 42",
+        "brute-force oracle 43",
+        "brute-force oracle 44",
+        "brute-force oracle 45",
+        "brute-force oracle 46",
+        "brute-force oracle 47",
+        "brute-force oracle 48",
+        "brute-force oracle 49",
+        "brute-force oracle 50",
+        "brute-force oracle 51",
+        "brute-force oracle 52",
+        "brute-force oracle 53",
+        "brute-force oracle 54",
+        "brute-force oracle 55",
+        "brute-force oracle 56",
+        "brute-force oracle 58",
+        "brute-force oracle 59"
+      ],
+      "failure_types": {
+        "AssertionError": 42,
+        "IndexError": 7
+      },
+      "group_scores": {
+        "empty": {
+          "passed": 0,
+          "total": 7
+        },
+        "single_job": {
+          "passed": 5,
+          "total": 5
+        },
+        "multiple_disjoint": {
+          "passed": 3,
+          "total": 6
+        },
+        "multiple_overlap": {
+          "passed": 3,
+          "total": 42
+        },
+        "touching_endpoints": {
+          "passed": 0,
+          "total": 27
+        },
+        "large_contiguous_batch": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      "schedule_detail": {
+        "small_profit_confirmed": 53,
+        "small_wrong_profit": 0,
+        "small_input_mutation_after_correct_profit": 42,
+        "small_other_failures": 7,
+        "small_total": 60
+      }
+    },
+    {
+      "task": "schedule",
+      "deployment": "Gemma 3 4B QAT Q4_0 GPU35",
+      "prior_report": "reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-schedule.json",
+      "prior_report_sha256": "5d5d65754a875b7a6c96e65682930b4cd38dacaafb341c21a4ef78775617b76d",
+      "native_request_sha256": "f83b141e9d06e4d94edfeef6d08ed69d859d287183a20822ecf4cde57259c95b",
+      "native_reply_sha256": "92a69222169bcdf96717cf342107705696443e11a9b9992720a3a8d0d8431df5",
+      "selected_source_sha256": "e3a7558f750b00bf17eede2cc89bef42123342ef6a72b161a540f8223aff92be",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "b88e4ee9af42ddea51c135dbda65a56f8c8005c549876b694696f1f6b81a5233",
+      "unfenced_reply": false,
+      "request_wall_seconds": 4.922000000005937,
+      "requested_reasoning_budget": null,
+      "checks_passed": 19,
+      "checks_total": 61,
+      "failed_labels": [
+        "brute-force oracle 0",
+        "brute-force oracle 1",
+        "brute-force oracle 2",
+        "brute-force oracle 4",
+        "brute-force oracle 6",
+        "brute-force oracle 9",
+        "brute-force oracle 11",
+        "brute-force oracle 14",
+        "brute-force oracle 16",
+        "brute-force oracle 20",
+        "brute-force oracle 21",
+        "brute-force oracle 23",
+        "brute-force oracle 24",
+        "brute-force oracle 25",
+        "brute-force oracle 26",
+        "brute-force oracle 27",
+        "brute-force oracle 29",
+        "brute-force oracle 30",
+        "brute-force oracle 31",
+        "brute-force oracle 32",
+        "brute-force oracle 33",
+        "brute-force oracle 35",
+        "brute-force oracle 36",
+        "brute-force oracle 38",
+        "brute-force oracle 40",
+        "brute-force oracle 41",
+        "brute-force oracle 42",
+        "brute-force oracle 43",
+        "brute-force oracle 44",
+        "brute-force oracle 45",
+        "brute-force oracle 46",
+        "brute-force oracle 47",
+        "brute-force oracle 48",
+        "brute-force oracle 49",
+        "brute-force oracle 50",
+        "brute-force oracle 51",
+        "brute-force oracle 52",
+        "brute-force oracle 53",
+        "brute-force oracle 54",
+        "brute-force oracle 55",
+        "brute-force oracle 56",
+        "brute-force oracle 59"
+      ],
+      "failure_types": {
+        "AssertionError": 42
+      },
+      "group_scores": {
+        "empty": {
+          "passed": 7,
+          "total": 7
+        },
+        "single_job": {
+          "passed": 5,
+          "total": 5
+        },
+        "multiple_disjoint": {
+          "passed": 3,
+          "total": 6
+        },
+        "multiple_overlap": {
+          "passed": 3,
+          "total": 42
+        },
+        "touching_endpoints": {
+          "passed": 0,
+          "total": 27
+        },
+        "large_contiguous_batch": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      "schedule_detail": {
+        "small_profit_confirmed": 60,
+        "small_wrong_profit": 0,
+        "small_input_mutation_after_correct_profit": 42,
+        "small_other_failures": 0,
+        "small_total": 60
+      }
+    },
+    {
+      "task": "dag",
+      "deployment": "Qwen3 8B Q4 GPU37",
+      "prior_report": "reports/2026-12-05-qwen3-8b-q4-gpu37-fixed12-partial.json",
+      "prior_report_sha256": "dc465953bc3508a6d24f6cd17f2556b8a731a9129efbae4d1d138a514f93cd64",
+      "native_request_sha256": "449b971fc411e2fc588b3e495cc776cad1b8be25eb0aead8bfb66020b127b4be",
+      "native_reply_sha256": "f3b18e61f3b758f6973e329689dd0493e8226226176b1895928e2cdb0c5cd65e",
+      "selected_source_sha256": "8fe0e2c8460f2ea7e35e4f3b3c4d30727e8934420add004ac3bf5a093b002929",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "57512d7ed19c7beaa4d266793eb6e1a73d004749f0cf626bff8fc41a0ad0ff05",
+      "unfenced_reply": false,
+      "request_wall_seconds": 3.0310000000026776,
+      "requested_reasoning_budget": null,
+      "checks_passed": 12,
+      "checks_total": 64,
+      "failed_labels": [
+        "edge 1",
+        "edge 3",
+        "graph 0",
+        "graph 1",
+        "graph 2",
+        "graph 3",
+        "graph 4",
+        "graph 5",
+        "graph 6",
+        "graph 7",
+        "graph 8",
+        "graph 9",
+        "graph 12",
+        "graph 13",
+        "graph 14",
+        "graph 15",
+        "graph 16",
+        "graph 17",
+        "graph 18",
+        "graph 22",
+        "graph 23",
+        "graph 24",
+        "graph 25",
+        "graph 26",
+        "graph 27",
+        "graph 28",
+        "graph 29",
+        "graph 31",
+        "graph 32",
+        "graph 34",
+        "graph 35",
+        "graph 36",
+        "graph 37",
+        "graph 38",
+        "graph 39",
+        "graph 41",
+        "graph 43",
+        "graph 44",
+        "graph 45",
+        "graph 46",
+        "graph 47",
+        "graph 48",
+        "graph 49",
+        "graph 50",
+        "graph 51",
+        "graph 52",
+        "graph 53",
+        "graph 54",
+        "graph 55",
+        "graph 56",
+        "graph 57",
+        "graph 58"
+      ],
+      "failure_types": {
+        "AttributeError": 51,
+        "ValueError": 1
+      },
+      "group_scores": {
+        "empty_graph_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "repeated_prerequisite_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "self_cycle_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "disconnected_cycle_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "acyclic": {
+          "passed": 1,
+          "total": 16
+        },
+        "cyclic": {
+          "passed": 11,
+          "total": 48
+        }
+      }
+    },
+    {
+      "task": "schedule",
+      "deployment": "Qwen3 8B Q4 GPU37",
+      "prior_report": "reports/2026-12-05-qwen3-8b-q4-gpu37-tail8.json",
+      "prior_report_sha256": "b46395f3143b2576a5179ae010ba0b1606f4e675b35f6c2d67e810afca3f82d1",
+      "published_grader_receipt_sha256": "fc7319218fe819a7330710fffc4ab7251756744ba4f778827693eb332f08a4d0",
+      "native_request_sha256": "fe62c8ddc2de267c911921bf638571d61c1244675fc263e40e476dc7ac37551f",
+      "native_reply_sha256": "703de5091f7821daf70f700e2567811f285af6ba170f5eb4c6f95553a93a10fd",
+      "selected_source_sha256": "fe110af4369fc80ea7246087b3b444b03f2590ad51e7de0e916698083d858f2f",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "834253db020c6fc3488ff29862342fd895d49e22658bb2fa6bb87b430f20b0dd",
+      "unfenced_reply": false,
+      "request_wall_seconds": 2.547000000005937,
+      "requested_reasoning_budget": null,
+      "checks_passed": 17,
+      "checks_total": 61,
+      "failed_labels": [
+        "brute-force oracle 0",
+        "brute-force oracle 1",
+        "brute-force oracle 2",
+        "brute-force oracle 4",
+        "brute-force oracle 6",
+        "brute-force oracle 7",
+        "brute-force oracle 9",
+        "brute-force oracle 11",
+        "brute-force oracle 14",
+        "brute-force oracle 16",
+        "brute-force oracle 20",
+        "brute-force oracle 21",
+        "brute-force oracle 23",
+        "brute-force oracle 24",
+        "brute-force oracle 25",
+        "brute-force oracle 26",
+        "brute-force oracle 27",
+        "brute-force oracle 29",
+        "brute-force oracle 30",
+        "brute-force oracle 31",
+        "brute-force oracle 32",
+        "brute-force oracle 33",
+        "brute-force oracle 34",
+        "brute-force oracle 35",
+        "brute-force oracle 36",
+        "brute-force oracle 38",
+        "brute-force oracle 40",
+        "brute-force oracle 41",
+        "brute-force oracle 42",
+        "brute-force oracle 43",
+        "brute-force oracle 44",
+        "brute-force oracle 45",
+        "brute-force oracle 46",
+        "brute-force oracle 47",
+        "brute-force oracle 48",
+        "brute-force oracle 49",
+        "brute-force oracle 50",
+        "brute-force oracle 51",
+        "brute-force oracle 52",
+        "brute-force oracle 53",
+        "brute-force oracle 54",
+        "brute-force oracle 55",
+        "brute-force oracle 56",
+        "brute-force oracle 59"
+      ],
+      "failure_types": {
+        "AssertionError": 44
+      },
+      "group_scores": {
+        "empty": {
+          "passed": 7,
+          "total": 7
+        },
+        "single_job": {
+          "passed": 5,
+          "total": 5
+        },
+        "multiple_disjoint": {
+          "passed": 3,
+          "total": 6
+        },
+        "multiple_overlap": {
+          "passed": 1,
+          "total": 42
+        },
+        "touching_endpoints": {
+          "passed": 0,
+          "total": 27
+        },
+        "large_contiguous_batch": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      "schedule_detail": {
+        "small_profit_confirmed": 44,
+        "small_wrong_profit": 16,
+        "small_input_mutation_after_correct_profit": 28,
+        "small_other_failures": 0,
+        "small_total": 60
+      }
+    },
+    {
+      "task": "dag",
+      "deployment": "Phi-4-mini Q6 CPU initial",
+      "prior_report": "reports/2026-12-04-phi4-mini-instruct-q6-cpu4k-dag.json",
+      "prior_report_sha256": "437dbb8e1ec1451508c0841bf29a79861ba5272f4f0d768a606c9c3c1586695b",
+      "native_request_sha256": "cee579ab528fb7cc91b40bba9778c689419acb772f17194c281100b9b914d310",
+      "native_reply_sha256": "dc611d923916c7cefe45104d9f6af4c023227af2280ab184d408560da3ca8af1",
+      "selected_source_sha256": "caa21d2865a91753a103fc0e20560683acb44c1c61740f6a15b59a19f6eca03d",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "a683ee07f697fe2ca74eb287dca1afb08e8a249586d6bdd80676bddb256eea85",
+      "unfenced_reply": true,
+      "request_wall_seconds": 48.71799999999348,
+      "requested_reasoning_budget": null,
+      "checks_passed": 1,
+      "checks_total": 64,
+      "failed_labels": [
+        "edge 1",
+        "edge 2",
+        "edge 3",
+        "graph 0",
+        "graph 1",
+        "graph 2",
+        "graph 3",
+        "graph 4",
+        "graph 5",
+        "graph 6",
+        "graph 7",
+        "graph 8",
+        "graph 9",
+        "graph 10",
+        "graph 11",
+        "graph 12",
+        "graph 13",
+        "graph 14",
+        "graph 15",
+        "graph 16",
+        "graph 17",
+        "graph 18",
+        "graph 19",
+        "graph 20",
+        "graph 21",
+        "graph 22",
+        "graph 23",
+        "graph 24",
+        "graph 25",
+        "graph 26",
+        "graph 27",
+        "graph 28",
+        "graph 29",
+        "graph 30",
+        "graph 31",
+        "graph 32",
+        "graph 33",
+        "graph 34",
+        "graph 35",
+        "graph 36",
+        "graph 37",
+        "graph 38",
+        "graph 39",
+        "graph 40",
+        "graph 41",
+        "graph 42",
+        "graph 43",
+        "graph 44",
+        "graph 45",
+        "graph 46",
+        "graph 47",
+        "graph 48",
+        "graph 49",
+        "graph 50",
+        "graph 51",
+        "graph 52",
+        "graph 53",
+        "graph 54",
+        "graph 55",
+        "graph 56",
+        "graph 57",
+        "graph 58",
+        "graph 59"
+      ],
+      "failure_types": {
+        "AssertionError": 22,
+        "KeyError": 41
+      },
+      "group_scores": {
+        "empty_graph_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "repeated_prerequisite_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "self_cycle_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "disconnected_cycle_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "acyclic": {
+          "passed": 1,
+          "total": 16
+        },
+        "cyclic": {
+          "passed": 0,
+          "total": 48
+        }
+      }
+    },
+    {
+      "task": "dag",
+      "deployment": "Phi-4-mini Q6 CPU follow-up",
+      "prior_report": "reports/2026-12-05-phi4-mini-instruct-q6-matched-three-coding.json",
+      "prior_report_sha256": "034c1cfa04bf5775a04792cd0ad8c9057ad7634563dac90836180c70788837dc",
+      "native_request_sha256": "deca75bb00e2a79b9a702dcbb0a3cf4db4f93b984162813b6a23678e6dbe3227",
+      "native_reply_sha256": "fa581462f8905e4b2c31b633d91d597185604a997dc2a770d5b06b53463f9bb8",
+      "selected_source_sha256": "caa21d2865a91753a103fc0e20560683acb44c1c61740f6a15b59a19f6eca03d",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "253e0a4d8f42c79913f8e9321b83b8528544b2a90303e7b42b255a0a6a31013e",
+      "unfenced_reply": true,
+      "request_wall_seconds": 44.73400000000038,
+      "requested_reasoning_budget": null,
+      "checks_passed": 1,
+      "checks_total": 64,
+      "failed_labels": [
+        "edge 1",
+        "edge 2",
+        "edge 3",
+        "graph 0",
+        "graph 1",
+        "graph 2",
+        "graph 3",
+        "graph 4",
+        "graph 5",
+        "graph 6",
+        "graph 7",
+        "graph 8",
+        "graph 9",
+        "graph 10",
+        "graph 11",
+        "graph 12",
+        "graph 13",
+        "graph 14",
+        "graph 15",
+        "graph 16",
+        "graph 17",
+        "graph 18",
+        "graph 19",
+        "graph 20",
+        "graph 21",
+        "graph 22",
+        "graph 23",
+        "graph 24",
+        "graph 25",
+        "graph 26",
+        "graph 27",
+        "graph 28",
+        "graph 29",
+        "graph 30",
+        "graph 31",
+        "graph 32",
+        "graph 33",
+        "graph 34",
+        "graph 35",
+        "graph 36",
+        "graph 37",
+        "graph 38",
+        "graph 39",
+        "graph 40",
+        "graph 41",
+        "graph 42",
+        "graph 43",
+        "graph 44",
+        "graph 45",
+        "graph 46",
+        "graph 47",
+        "graph 48",
+        "graph 49",
+        "graph 50",
+        "graph 51",
+        "graph 52",
+        "graph 53",
+        "graph 54",
+        "graph 55",
+        "graph 56",
+        "graph 57",
+        "graph 58",
+        "graph 59"
+      ],
+      "failure_types": {
+        "AssertionError": 22,
+        "KeyError": 41
+      },
+      "group_scores": {
+        "empty_graph_edge": {
+          "passed": 1,
+          "total": 1
+        },
+        "repeated_prerequisite_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "self_cycle_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "disconnected_cycle_edge": {
+          "passed": 0,
+          "total": 1
+        },
+        "acyclic": {
+          "passed": 1,
+          "total": 16
+        },
+        "cyclic": {
+          "passed": 0,
+          "total": 48
+        }
+      }
+    },
+    {
+      "task": "schedule",
+      "deployment": "Phi-4-mini Q6 CPU",
+      "prior_report": "reports/2026-12-04-phi4-mini-instruct-q6-remaining-nine-coding.json",
+      "prior_report_sha256": "f1336459f15533e195217f138334626924cd7f1c7112091ab9b7bd1e80aaf457",
+      "native_request_sha256": "92dc43ecf1462bb44cac03a705278341f25a088e2615736d10dcb4964b726515",
+      "native_reply_sha256": "e049d7d638a32666e81303aba7d03f90fbce6b22638bd5701c00a1d264c76bf5",
+      "selected_source_sha256": "7d9e980a0ca268fa613e73080827a3cedc30dcaa999beabf2943a017fb6e125e",
+      "namespace_probe_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc",
+      "isolated_outcome_sha256": "76e7c07438bcde7d5f92af18fb593e11c63901d122aa40b203c5d443082a4dda",
+      "unfenced_reply": true,
+      "request_wall_seconds": 49.93799999999828,
+      "requested_reasoning_budget": null,
+      "checks_passed": 12,
+      "checks_total": 61,
+      "failed_labels": [
+        "brute-force oracle 0",
+        "brute-force oracle 1",
+        "brute-force oracle 2",
+        "brute-force oracle 4",
+        "brute-force oracle 6",
+        "brute-force oracle 9",
+        "brute-force oracle 11",
+        "brute-force oracle 14",
+        "brute-force oracle 15",
+        "brute-force oracle 16",
+        "brute-force oracle 17",
+        "brute-force oracle 18",
+        "brute-force oracle 20",
+        "brute-force oracle 21",
+        "brute-force oracle 22",
+        "brute-force oracle 23",
+        "brute-force oracle 24",
+        "brute-force oracle 25",
+        "brute-force oracle 26",
+        "brute-force oracle 27",
+        "brute-force oracle 28",
+        "brute-force oracle 29",
+        "brute-force oracle 30",
+        "brute-force oracle 31",
+        "brute-force oracle 32",
+        "brute-force oracle 33",
+        "brute-force oracle 35",
+        "brute-force oracle 36",
+        "brute-force oracle 38",
+        "brute-force oracle 39",
+        "brute-force oracle 40",
+        "brute-force oracle 41",
+        "brute-force oracle 42",
+        "brute-force oracle 43",
+        "brute-force oracle 44",
+        "brute-force oracle 45",
+        "brute-force oracle 46",
+        "brute-force oracle 47",
+        "brute-force oracle 48",
+        "brute-force oracle 49",
+        "brute-force oracle 50",
+        "brute-force oracle 51",
+        "brute-force oracle 52",
+        "brute-force oracle 53",
+        "brute-force oracle 54",
+        "brute-force oracle 55",
+        "brute-force oracle 56",
+        "brute-force oracle 58",
+        "brute-force oracle 59"
+      ],
+      "failure_types": {
+        "AssertionError": 42,
+        "ValueError": 7
+      },
+      "group_scores": {
+        "empty": {
+          "passed": 0,
+          "total": 7
+        },
+        "single_job": {
+          "passed": 5,
+          "total": 5
+        },
+        "multiple_disjoint": {
+          "passed": 3,
+          "total": 6
+        },
+        "multiple_overlap": {
+          "passed": 3,
+          "total": 42
+        },
+        "touching_endpoints": {
+          "passed": 0,
+          "total": 27
+        },
+        "large_contiguous_batch": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      "schedule_detail": {
+        "small_profit_confirmed": 53,
+        "small_wrong_profit": 0,
+        "small_input_mutation_after_correct_profit": 42,
+        "small_other_failures": 7,
+        "small_total": 60
+      }
+    }
+  ]
+}

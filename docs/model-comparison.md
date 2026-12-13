@@ -1,5 +1,12 @@
 # Current model comparison
 
+**13 December · distinguish Python ordering, profit, and mutation.**
+Qwen4 Q4 passed 64/64 dependency checks and 61/61 scheduling checks.
+Qwen3 4B Instruct missed only the repeated dependency, which it treated
+as a cycle. Three scheduling replies matched all 60 small profit results
+and still scored 19/61 because they sorted the caller's list in place.
+[33 original replies and check groups](../reports/2026-12-13-archived-python-dependency-and-scheduling.md)
+
 **13 December · compare worker-pool behavior and missing verdicts.**
 Eleven original responses had all frozen check results. Dhir 2B Q4 CPU
 reached 9/11 in two runs with the same implementation. It missed ordered
