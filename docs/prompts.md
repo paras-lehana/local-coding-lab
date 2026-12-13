@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? continue the compact Qwen precision checklist.**
+Checked every archived coding prompt before the next trial. The validated
+inputs make it possible to vary quantization and then the reply cap
+independently, at the same slot, seed and deadline.
+[Verified request and tokenizer controls](../reports/2026-12-13-compact-coding-input-and-output-cap-calibration.md)
+
 **13 December ? identify which settings the file models actually get wrong.**
 Continued the model checklist with 12 archived tool profiles. Checked typed
 facts, grounded citations and verified input files separately. Carried

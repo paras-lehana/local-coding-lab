@@ -1,5 +1,12 @@
 # Current model comparison
 
+**13 December ? separate compact Qwen coding failures from its output cap.**
+All twelve Qwen3.5-0.8B prompts use **96?242 input tokens**. Q4, Q6 and
+Q8 share exact tokenizer and template metadata. CSV streaming, invoice and
+deep merge hit the old reply limit with room in the slot. Their larger-cap
+tests are prepared alongside the fixed-budget baseline.
+[Matched input calibration](../reports/2026-12-13-compact-coding-input-and-output-cap-calibration.md)
+
 **13 December ? compare which facts actually survive six-file delivery.**
 Across 12 archived profiles, seven JSON replies allowed field review. Only
 **2/7** copied the exact cache path and **3/7** copied the Hindi status.

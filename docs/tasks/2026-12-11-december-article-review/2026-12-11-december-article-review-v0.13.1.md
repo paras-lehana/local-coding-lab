@@ -1,5 +1,14 @@
 # December article review and experiment decisions
 
+**13 December ? calibrate compact Qwen inputs and isolate the output limit.**
+Q4, Q6 and Q8 have exact matching tokenizer bytes. All **36** queued
+coding inputs matched their frozen prompt apart from the model alias.
+The older Q8 run reached its 2,048 reply limit on CSV, invoice and merge
+with spare room in its 16K context. After the standard 2,048 run, compare
+a 4,096 output allowance on those three tasks in each quant. Keep the
+native resource checks, seed and per-task deadline fixed.
+[Verified calibration and nine follow-up request hashes](../../../reports/2026-12-13-compact-coding-input-and-output-cap-calibration.md)
+
 **13 December ? isolate literal-copying and rule precedence in the next comparisons.**
 Twelve archived profiles give seven parsed answers. The cache directory
 is exact in two and the Hindi status in three. Correct source paths

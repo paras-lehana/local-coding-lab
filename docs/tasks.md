@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December ? calibrate the next three-quant coding comparison.**
+Reverified the tokenizer and template bytes shared by compact Q4, Q6
+and Q8, and all 36 alias-adjusted coding payloads. All twelve offline
+thinking-off input counts match the old native Q8 counts. Prepared
+nine exact longer-output controls for the three old cutoffs. No model
+generation was sent.
+[Exact token and cap evidence](../reports/2026-12-13-compact-coding-input-and-output-cap-calibration.md)
+
 **13 December ? verify failure patterns across twelve archived file profiles.**
 Reconstructed the original requests and terminal answers. Seven parsed
 objects qualify for field-level review, with five delivery failures kept
