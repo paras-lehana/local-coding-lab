@@ -135,6 +135,28 @@ that fallback. [Qwen Cloud model catalog](https://docs.qwencloud.com/developer-g
 - **Strata article.** Strata 0.2.30 adds Compact and Balanced v3 and prefers a RAM-expert route when a supported NVIDIA card cannot hold the pack. The publisher's RTX 5070 comparison reports **2.0–2.2×** prompt throughput with the new pack and route, while very short-context decode fell to **0.82×**. Pin the pack, table, engine and active draft head. Compare routes on the same pack where possible. Compact v3 plus its Q4 lookup requires **24.94 GiB** just for those two artifacts. [Release](https://github.com/Niko1221/Strata/releases/tag/v0.2.30) · [Pinned publisher files](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata/tree/7075570aadec5c33168c9295521d032bc2b83c48)
 - **Qwen4 quantization.** The public ggml-org GGUF catalog remains at the existing revision, with Q2_K, Q4_K, Q4_K_M and Q8_0. The Unsloth Q6_K_XL publisher pair remains a higher-precision candidate. The Strata Q8 lookup and the Unsloth second shard have different exact fingerprints. Only reuse a table after verifying compatibility and the intended file identity. [Artifact and storage preflight](reports/2026-12-13-article-engine-release-preflight.json)
 
+### Windows Strata deployment check
+
+The signed 0.2.30 feed declares the 0.1.79 component's main-route
+capability. The pinned launcher source selects `strata.exe` or
+`strata-q4-lite.exe` from that component. The CUDA 13
+variant lists SM86 and a 580.65 minimum NVIDIA driver. The workstation
+reported SM86 and driver 621.47. The package prefix and three model
+section-zero manifests were read with bounded ranges. All three model
+manifests identify Qwen4, and their recorded section digests matched.
+
+The launcher's main-route estimate reads **total installed RAM**. It can
+choose the main route on a 64 GiB machine while running apps leave too
+little available RAM for this lab. For Compact v3 at 8K, with pictures and
+drafting off, the publisher formula gives **19.62 GiB** with all 10 GiB
+of VRAM usable and **23.34 GiB** with the sampled free VRAM. These are plan
+estimates with the publisher's system reserve. The separate Q4 lookup
+table is **10.73 GiB** on disk. The 8K same-pack comparison needs about
+**43.0 GiB** free under the conservative staging calculation, before extra
+scratch. Measure the peak during an admitted native run.
+[Signed feed, real headers and exact input sizes](reports/2026-12-13-strata-230-signed-windows-route-and-memory.json)
+· [Strata release](https://github.com/Niko1221/Strata/releases/tag/v0.2.30)
+
 ### 13 December follow-up
 
 The rows above summarize all ten attachments and the pasted Strata article.

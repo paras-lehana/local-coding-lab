@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · verify Strata's signed Windows route and real v3 headers.**
+Confirmed the same signed 0.1.79 component declares the main and lite
+Qwen4 routes. Verified three downloaded pack manifests against their
+header digests. Compact v3's conservative staging estimate is **43.0 GiB**
+free before extra scratch. The publisher's route choice uses total
+installed RAM. Full packages and native inference remain pending.
+[Exact release and range evidence](../reports/2026-12-13-strata-230-signed-windows-route-and-memory.json)
+
 **13 December · register isolated worker-pool settlement grading.**
 Added a Linux-only runner with pinned inputs, namespace and read-only mount
 checks, and bounded Node execution. Verified three exact archived sources

@@ -1,0 +1,380 @@
+{
+  "date": "2026-12-13",
+  "scope": "Signed publisher metadata, bounded binary headers and source-based fit estimates. No engine installation or native inference.",
+  "release": "https://github.com/Niko1221/Strata/releases/tag/v0.2.30",
+  "source_revision": "68d642db54d4e41054f74ff09d9d173dbcaa446d",
+  "signed_feed": {
+    "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.30/strata-feed.json",
+    "sequence": 155,
+    "sha256": "7f8df825587ae65998cfa433cae0bdcaecb000b2e0d87020d2781e29f1d14bcf",
+    "signature_sha256": "0f72e1b772b8c3b6dc42dea029e864e1c5af56afc14aa8f2eb1dee675f9702eb",
+    "public_key_document_sha256": "9f359cb594231e159c2829bc2cece794cc6d3ae925984a3a3873b34c80a10de6",
+    "ed25519_valid": true,
+    "appended_byte_negative_rejected": true
+  },
+  "windows_cuda_q4_lite_packages": [
+    {
+      "archs": [
+        "sm_60",
+        "sm_61",
+        "sm_70",
+        "sm_75",
+        "sm_80",
+        "sm_86",
+        "sm_120",
+        "sm_89",
+        "compute_89"
+      ],
+      "backend": "cuda",
+      "build_id": "bda530469671+cuda12.9",
+      "features": [
+        "strata_on_main"
+      ],
+      "format": "tar.gz",
+      "installed_bytes": 2277290073,
+      "manifest_sha256": "6d7d82fae83f0df206cd21cf67129c14e0d3fcb7fd9c96f6b73404a896c6ff18",
+      "min_driver": {
+        "nvidia": "576.02"
+      },
+      "min_runtime": null,
+      "notes": "",
+      "platform": "windows-x86_64",
+      "sha256": "54c7c99d548f90021e8a748838bc98f1cebdd483348ece4e32679f1a0b9915d5",
+      "shape": "q4_lite",
+      "size": 1292520881,
+      "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.30/strata-q4-lite-0.1.79-windows-x86_64-cuda-cuda12.tar.gz",
+      "variant": "cuda12",
+      "version": "0.1.79"
+    },
+    {
+      "archs": [
+        "sm_75",
+        "sm_86",
+        "sm_89",
+        "sm_120",
+        "compute_120"
+      ],
+      "backend": "cuda",
+      "build_id": "bda530469671+cuda13.0",
+      "features": [
+        "strata_on_main"
+      ],
+      "format": "tar.gz",
+      "installed_bytes": 1242213969,
+      "manifest_sha256": "3d861a82dc9d5790ccd68f07062cf4c2c33bb98f67708bf9e920d3edd336454d",
+      "min_driver": {
+        "nvidia": "580.65"
+      },
+      "min_runtime": null,
+      "notes": "",
+      "platform": "windows-x86_64",
+      "sha256": "b0c3e95ac45bc3dd25aa7139e426fb53cc9fbbe9b3ca7d05f73c95d927d90425",
+      "shape": "q4_lite",
+      "size": 756392366,
+      "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.30/strata-q4-lite-0.1.79-windows-x86_64-cuda-cuda13.tar.gz",
+      "variant": "cuda13",
+      "version": "0.1.79"
+    }
+  ],
+  "windows_control_package": {
+    "entry": "strata.py",
+    "format": "zip",
+    "installed_bytes": 208729517,
+    "platform": "windows-x86_64",
+    "sha256": "4030f65db047f78a5eb07c308122b5744243692dd8a9a1df17ef3735d90ea4a5",
+    "size": 63715634,
+    "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.30/strata-control-0.1.79-windows-x86_64.zip"
+  },
+  "host_metadata": {
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "compute_capability": "8.6",
+    "driver": "621.47",
+    "vram_total_mib": 10240,
+    "vram_free_mib": 6424,
+    "free_E_bytes": 13613547520
+  },
+  "source_digests": {
+    "qwen4_family.py": "6420addcefbfcde3a4d2e67bbfe84d751ecb752f4a4020a5253fab6585dec915",
+    "qwen4_fit.py": "2783fdef81e4668b45808be0a75d40b7bcf8795106a283490c9c779489c5f24a",
+    "package_engine.py": "f9d22f725292367b19f13cb19bbbada9477df35d5c7858145a118dcb443a4aa3",
+    "shape_engine.py": "533269fbda96cf288ad46b1648697f0faf78e17233d1e3ddf5d3f96a757b8cd2"
+  },
+  "inferred_from_pinned_source": {
+    "package": "q4_lite 0.1.79",
+    "main": "strata.exe",
+    "lite": "strata-q4-lite.exe",
+    "hardware_fit_compares_total_ram": true,
+    "default_v2_route": "lite",
+    "parallel_above_one_route": "lite",
+    "converter_may_fall_back_to_lite_when_disk_short": true
+  },
+  "bounded_cuda13_package_prefix": {
+    "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.30/strata-q4-lite-0.1.79-windows-x86_64-cuda-cuda13.tar.gz",
+    "publisher_archive_size": 756392366,
+    "exact_range_bytes": 131072,
+    "prefix_sha256": "126914936a3ddefe27222c4751c9d21c4c44dba4b0512ae15139a5c549f9a749",
+    "visible_archive_entries": [
+      {
+        "name": "BUILD.json",
+        "bytes": 262
+      },
+      {
+        "name": "cublas64_13.dll",
+        "bytes": 51776624
+      }
+    ],
+    "manifest": false,
+    "whole_archive_downloaded": false
+  },
+  "bounded_model_packs": [
+    {
+      "name": "Qwen4-35B-A3B-Compact.strata",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata/resolve/7075570aadec5c33168c9295521d032bc2b83c48/Qwen4-35B-A3B-Compact.strata",
+      "publisher_file_bytes": 11489329152,
+      "verified_header_bytes": 4096,
+      "header_sha256": "0933a88519c6d790b16e7e8ea189d53e8925fbd4f12777ad899563806bc9c698",
+      "header_major_minor": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "profile_code": 0,
+      "section_alignment_bytes": 16384,
+      "manifest_compressed_bytes": 16384,
+      "manifest_sha256": "aec303b56a9ea64d004f1477b5e7cc375a9da188e30e49c31752ccbb1f09195f",
+      "manifest_digest_checked_against_header": true,
+      "section_content_sha256_from_header": {
+        "0": "aec303b56a9ea64d004f1477b5e7cc375a9da188e30e49c31752ccbb1f09195f",
+        "1": "28df3adf13105b5733e66871f4e68313075ebfc06df1b0de69fc99ff11f8e9d3",
+        "2": "7d6f2299b777bab628b62cb74745d4b6f33d151abab5ae1beb5548b8c5689a35",
+        "3": "b2e41a95029e5b550db50ff4f6c655c0350d564c0f2ea38593ab9dd8224f0d99",
+        "4": "a7335dbddb2fec325c2c9b1042a8ef3d5dbd5cca3195e5707681fb901e7df589",
+        "5": "814f1cc77ae029e2027fc2cf96091a77bf4c09560aa9abeaa32a0db4cade1c6e"
+      },
+      "manifest_arch": null,
+      "manifest_model_type": "qwen4_moe",
+      "manifest_decoded_bytes": 132802,
+      "zstd_frame_bytes": 9985,
+      "manifest_format_fields": {
+        "format": "strata_v1.2"
+      }
+    },
+    {
+      "name": "Qwen4-35B-A3B-Compact-v3.strata",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata/resolve/7075570aadec5c33168c9295521d032bc2b83c48/Qwen4-35B-A3B-Compact-v3.strata",
+      "publisher_file_bytes": 15262613504,
+      "verified_header_bytes": 4096,
+      "header_sha256": "84b9ef8b43acd663afa55f7d8ba17c9b1b4d1ee7ba55fa375959aa4d51611f11",
+      "header_major_minor": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "profile_code": 0,
+      "section_alignment_bytes": 16384,
+      "manifest_compressed_bytes": 16384,
+      "manifest_sha256": "f2735dba0b018718148bebfa15b45c4a5704297e97a9eb14e495dcef9f2a9d6d",
+      "manifest_digest_checked_against_header": true,
+      "section_content_sha256_from_header": {
+        "0": "f2735dba0b018718148bebfa15b45c4a5704297e97a9eb14e495dcef9f2a9d6d",
+        "1": "5b52cf1d27085d48a6015778e9a749fadbbafdbe76f48042c59a10cfbece96af",
+        "2": "7d6f2299b777bab628b62cb74745d4b6f33d151abab5ae1beb5548b8c5689a35",
+        "3": "65b3787ec48996191268d28895336aa5c59c1d8fe8ea0689c613e9d0082816ff",
+        "4": "72c717a0822e55bac0932bb26d5a2b70129f6dd8f376e32df8d2ca557ea85014",
+        "5": "22cd3ace9f9f7caf5bd979097100a2ba06bc3e1d2b515ecb246146a44ac0853b"
+      },
+      "manifest_arch": null,
+      "manifest_model_type": "qwen4_moe",
+      "manifest_decoded_bytes": 132735,
+      "zstd_frame_bytes": 10685,
+      "manifest_format_fields": {
+        "format": "strata_v1.2"
+      }
+    },
+    {
+      "name": "Qwen4-35B-A3B-Balanced-v3.strata",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata/resolve/7075570aadec5c33168c9295521d032bc2b83c48/Qwen4-35B-A3B-Balanced-v3.strata",
+      "publisher_file_bytes": 24869666816,
+      "verified_header_bytes": 4096,
+      "header_sha256": "dee0a60a4861e53729dbf749a695fe32acbde109de4f6f2a9702752e933bbaec",
+      "header_major_minor": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "profile_code": 0,
+      "section_alignment_bytes": 16384,
+      "manifest_compressed_bytes": 16384,
+      "manifest_sha256": "4b91303ca2e1c3ede57d992f5d3277dfc5fb1eed1733a063676048bd0333fcf4",
+      "manifest_digest_checked_against_header": true,
+      "section_content_sha256_from_header": {
+        "0": "4b91303ca2e1c3ede57d992f5d3277dfc5fb1eed1733a063676048bd0333fcf4",
+        "1": "f599518eb5a33d7d9405781c225e09a2a78a897bc5953ee1b0e6db279362526b",
+        "2": "7d6f2299b777bab628b62cb74745d4b6f33d151abab5ae1beb5548b8c5689a35",
+        "3": "7b821cad1af0ba261df4b4c1eb21a9b64662fddb544dc7d69bf16968d4b867fd",
+        "4": "0bc0bb8eaf71beae8351bfddaa5edaa0c08fc7f143422dac551194361aa62c85",
+        "5": "e0e3e0c01d58f128cf58b0073c744d7d864e316a8330b884f5b7300bc54bbfef"
+      },
+      "manifest_arch": null,
+      "manifest_model_type": "qwen4_moe",
+      "manifest_decoded_bytes": 132730,
+      "zstd_frame_bytes": 10670,
+      "manifest_format_fields": {
+        "format": "strata_v1.2"
+      }
+    }
+  ],
+  "publisher_fit_estimates": [
+    {
+      "pack": "Qwen4-35B-A3B-Compact.strata",
+      "capacity_tokens": 8192,
+      "whole_tier_fits_installed_vram": false,
+      "publisher_main_ram_estimate_using_installed_vram_gib": 16.102,
+      "publisher_main_ram_estimate_using_sampled_free_vram_gib": 19.829,
+      "nominal_int8_cache_index_and_state_gib": 0.1489,
+      "q4_lookup_bytes_separate_from_main_ram_formula": 11520226288,
+      "storage": {
+        "pack_and_lookup_bytes": 23009555440,
+        "conversion_output_estimate_bytes": 3700000000,
+        "publisher_conversion_headroom_bytes": 5000000000,
+        "ready_storage_plus_lab_reserve_bytes": 41582271726,
+        "conservative_with_engine_and_control_archives_retained_bytes": 42402379726
+      }
+    },
+    {
+      "pack": "Qwen4-35B-A3B-Compact.strata",
+      "capacity_tokens": 32768,
+      "whole_tier_fits_installed_vram": false,
+      "publisher_main_ram_estimate_using_installed_vram_gib": 16.373,
+      "publisher_main_ram_estimate_using_sampled_free_vram_gib": 20.1,
+      "nominal_int8_cache_index_and_state_gib": 0.4199,
+      "q4_lookup_bytes_separate_from_main_ram_formula": 11520226288,
+      "storage": {
+        "pack_and_lookup_bytes": 23009555440,
+        "conversion_output_estimate_bytes": 3700000000,
+        "publisher_conversion_headroom_bytes": 5000000000,
+        "ready_storage_plus_lab_reserve_bytes": 41582271726,
+        "conservative_with_engine_and_control_archives_retained_bytes": 42402379726
+      }
+    },
+    {
+      "pack": "Qwen4-35B-A3B-Compact.strata",
+      "capacity_tokens": 131072,
+      "whole_tier_fits_installed_vram": false,
+      "publisher_main_ram_estimate_using_installed_vram_gib": 17.457,
+      "publisher_main_ram_estimate_using_sampled_free_vram_gib": 21.184,
+      "nominal_int8_cache_index_and_state_gib": 1.5039,
+      "q4_lookup_bytes_separate_from_main_ram_formula": 11520226288,
+      "storage": {
+        "pack_and_lookup_bytes": 23009555440,
+        "conversion_output_estimate_bytes": 3700000000,
+        "publisher_conversion_headroom_bytes": 5000000000,
+        "ready_storage_plus_lab_reserve_bytes": 41582271726,
+        "conservative_with_engine_and_control_archives_retained_bytes": 42402379726
+      }
+    },
+    {
+      "pack": "Qwen4-35B-A3B-Compact-v3.strata",
+      "capacity_tokens": 8192,
+      "whole_tier_fits_installed_vram": false,
+      "publisher_main_ram_estimate_using_installed_vram_gib": 19.616,
+      "publisher_main_ram_estimate_using_sampled_free_vram_gib": 23.343,
+      "nominal_int8_cache_index_and_state_gib": 0.1489,
+      "q4_lookup_bytes_separate_from_main_ram_formula": 11520226288,
+      "storage": {
+        "pack_and_lookup_bytes": 26782839792,
+        "conversion_output_estimate_bytes": 3700000000,
+        "publisher_conversion_headroom_bytes": 5000000000,
+        "ready_storage_plus_lab_reserve_bytes": 45355556078,
+        "conservative_with_engine_and_control_archives_retained_bytes": 46175664078
+      }
+    },
+    {
+      "pack": "Qwen4-35B-A3B-Compact-v3.strata",
+      "capacity_tokens": 32768,
+      "whole_tier_fits_installed_vram": false,
+      "publisher_main_ram_estimate_using_installed_vram_gib": 19.887,
+      "publisher_main_ram_estimate_using_sampled_free_vram_gib": 23.614,
+      "nominal_int8_cache_index_and_state_gib": 0.4199,
+      "q4_lookup_bytes_separate_from_main_ram_formula": 11520226288,
+      "storage": {
+        "pack_and_lookup_bytes": 26782839792,
+        "conversion_output_estimate_bytes": 3700000000,
+        "publisher_conversion_headroom_bytes": 5000000000,
+        "ready_storage_plus_lab_reserve_bytes": 45355556078,
+        "conservative_with_engine_and_control_archives_retained_bytes": 46175664078
+      }
+    },
+    {
+      "pack": "Qwen4-35B-A3B-Compact-v3.strata",
+      "capacity_tokens": 131072,
+      "whole_tier_fits_installed_vram": false,
+      "publisher_main_ram_estimate_using_installed_vram_gib": 20.971,
+      "publisher_main_ram_estimate_using_sampled_free_vram_gib": 24.698,
+      "nominal_int8_cache_index_and_state_gib": 1.5039,
+      "q4_lookup_bytes_separate_from_main_ram_formula": 11520226288,
+      "storage": {
+        "pack_and_lookup_bytes": 26782839792,
+        "conversion_output_estimate_bytes": 3700000000,
+        "publisher_conversion_headroom_bytes": 5000000000,
+        "ready_storage_plus_lab_reserve_bytes": 45355556078,
+        "conservative_with_engine_and_control_archives_retained_bytes": 46175664078
+      }
+    },
+    {
+      "pack": "Qwen4-35B-A3B-Balanced-v3.strata",
+      "capacity_tokens": 8192,
+      "whole_tier_fits_installed_vram": false,
+      "publisher_main_ram_estimate_using_installed_vram_gib": 31.063,
+      "publisher_main_ram_estimate_using_sampled_free_vram_gib": 34.79,
+      "nominal_int8_cache_index_and_state_gib": 0.1489,
+      "q4_lookup_bytes_separate_from_main_ram_formula": 11520226288,
+      "storage": {
+        "pack_and_lookup_bytes": 36389893104,
+        "conversion_output_estimate_bytes": 3700000000,
+        "publisher_conversion_headroom_bytes": 5000000000,
+        "ready_storage_plus_lab_reserve_bytes": 54962609390,
+        "conservative_with_engine_and_control_archives_retained_bytes": 55782717390
+      }
+    },
+    {
+      "pack": "Qwen4-35B-A3B-Balanced-v3.strata",
+      "capacity_tokens": 32768,
+      "whole_tier_fits_installed_vram": false,
+      "publisher_main_ram_estimate_using_installed_vram_gib": 31.334,
+      "publisher_main_ram_estimate_using_sampled_free_vram_gib": 35.061,
+      "nominal_int8_cache_index_and_state_gib": 0.4199,
+      "q4_lookup_bytes_separate_from_main_ram_formula": 11520226288,
+      "storage": {
+        "pack_and_lookup_bytes": 36389893104,
+        "conversion_output_estimate_bytes": 3700000000,
+        "publisher_conversion_headroom_bytes": 5000000000,
+        "ready_storage_plus_lab_reserve_bytes": 54962609390,
+        "conservative_with_engine_and_control_archives_retained_bytes": 55782717390
+      }
+    },
+    {
+      "pack": "Qwen4-35B-A3B-Balanced-v3.strata",
+      "capacity_tokens": 131072,
+      "whole_tier_fits_installed_vram": false,
+      "publisher_main_ram_estimate_using_installed_vram_gib": 32.418,
+      "publisher_main_ram_estimate_using_sampled_free_vram_gib": 36.145,
+      "nominal_int8_cache_index_and_state_gib": 1.5039,
+      "q4_lookup_bytes_separate_from_main_ram_formula": 11520226288,
+      "storage": {
+        "pack_and_lookup_bytes": 36389893104,
+        "conversion_output_estimate_bytes": 3700000000,
+        "publisher_conversion_headroom_bytes": 5000000000,
+        "ready_storage_plus_lab_reserve_bytes": 54962609390,
+        "conservative_with_engine_and_control_archives_retained_bytes": 55782717390
+      }
+    }
+  ],
+  "scope_limits": "RAM figures include the publisher's system reserve and exclude a separately sized lookup table. These are formula outputs, not local resident/commit observations. Disk bounds omit extra tokenizer, temporary scratch and optional modalities.",
+  "full_packages_downloaded": false,
+  "binary_dependency_closure_verified": false,
+  "new_model_requests": 0
+}

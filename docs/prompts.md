@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · resolve the pending Strata Windows package identity.**
+Verified the signed release feed, the exact CUDA 13 component and three
+bound model manifests. Updated the experiment to compare both executables
+with identical v3 weights, table and prompt under the existing admission
+checks. Saved the full staging calculation and its limits.
+[Verified publisher metadata and model headers](../reports/2026-12-13-strata-230-signed-windows-route-and-memory.json)
+
 **13 December · connect the worker-pool checks to the existing isolation.**
 Prepared the unchanged Flint, Qwen4 and Coder 14B sources, the authored
 reference and the hash-pinned runner. Registered a waiter behind the
