@@ -1,5 +1,14 @@
 # December article review and experiment decisions
 
+**13 December ? record the CSV configuration and partition results.**
+The canonical dataset now covers **1,813 configurations** and
+**1,765 snapshots**. The two newly listed Qwen3-1.7B CSV results
+use native thinking with the same profile and output allowance.
+The cap request completed with **4/120** and the uncapped run
+reached its output limit. This improves visibility into delivery
+and preserves the original archived grades.
+[Configuration matrix and receipts](../../../reports/2026-12-13-experiment-tables-csv-archive-v1/index.md)
+
 **13 December ? compare frozen CSV error modes without re-running models.**
 All twelve completed answers compiled. The archived isolated checks show
 Qwen4 failing whole input families, Coder 14B breaking some passing

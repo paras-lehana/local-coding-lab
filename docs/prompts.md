@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? bind CSV behavior to the exact model settings.**
+Selected the five archived CSV metrics on the original configurations.
+Recovered both Qwen3-1.7B thinking-on requests and kept their different
+output and grading dispositions visible. The 512-token reasoning budget
+is recorded as a request setting.
+[Matrix proof and scores](../reports/2026-12-13-csv-chunk-canonical-adoption.json)
+
 **13 December ? audit the same streaming CSV requirement across models.**
 Verified the exact user message and original isolated outcomes for the
 matched archive. Added a reader for all 120 frozen checks that identifies

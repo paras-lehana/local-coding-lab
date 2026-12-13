@@ -1,5 +1,14 @@
 # Qwen3-1.7B Q6: fast dense control, weak thinking-off coding
 
+**13 December ? record both thinking-on CSV attempts.**
+Both requests used the same GPU16K f16-KV profile, seed and 2,048-token
+overall reply allowance. The request with a **512-token reasoning cap**
+produced compilable source and passed **4/120** checks, all for empty
+input. The uncapped request exhausted 2,048 generated tokens without
+a visible final. The archive did not measure native enforcement of
+the requested cap.
+[Exact configurations and scores](../../../reports/2026-12-13-experiment-tables-csv-archive-v1/page-0008.md)
+
 **13 December · recover the original translation in the configuration
 ledger.** The GPU16K Q6 run used thinking off and an independent
 1,024-token output budget. Its plain English passed all six Codex

@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December ? adopt the CSV comparison in the canonical matrix.**
+Added five measured columns and two historical Qwen3-1.7B
+configurations. Bound the Coder 14B isolated grade to its original
+request and reply. The updated matrix covers **1,813 configurations**.
+The original 1,750 seals and 441,939 other explicit cells passed
+verification.
+[CSV table and exact adoption](../reports/2026-12-13-experiment-tables-csv-archive-v1/index.md)
+
 **13 December ? distinguish CSV syntax, record handling and chunk failures.**
 Matched 15 archived CSV requests. All 12 completed sources compile.
 Qwen4 leads this set at 75/120. Coder 14B lost a passing result after a

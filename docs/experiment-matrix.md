@@ -1,5 +1,16 @@
 # Experiment coverage index
 
+**13 December ? put frozen CSV partition outcomes in the main table.**
+Five columns cover selected Python syntax, raw source format, inputs
+that pass every partition, split regressions, and iterator-length
+failures. Twelve configurations have measured values, three output-limit
+runs show those fields as inapplicable, and the other 1,798 show
+`not-tried`. The matrix now contains **1,813 configurations** and
+**1,765 snapshots**.
+[CSV configuration tables](../reports/2026-12-13-experiment-tables-csv-archive-v1/index.md)
+? [Manifest](../reports/2026-12-13-experiment-tables-csv-archive-v1/manifest.json)
+? [Adoption and integrity checks](../reports/2026-12-13-csv-chunk-canonical-adoption.json)
+
 **13 December ? show exact answers and citations by field.**
 Eighteen columns record typed facts, grounded citations and the required
 null citation for the missing key. Seven archived configurations have

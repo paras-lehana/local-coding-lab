@@ -1,5 +1,11 @@
 # Current model comparison
 
+**13 December ? show the CSV results alongside the rest of the benchmark.**
+The new columns make it possible to filter for compile acceptance, raw
+format, partition regressions, and errors from taking the length of the
+supplied iterator. Postflight checks preserved all older selected grades.
+[CSV matrix](../reports/2026-12-13-experiment-tables-csv-archive-v1/index.md)
+
 **13 December ? compare the same streaming CSV behavior across deployments.**
 Twelve terminal answers produced valid Python syntax. Qwen4 high/512
 passed **75/120**, Coder 14B **44/120**, and Coder 7B **17/120**.

@@ -1,5 +1,13 @@
 # Experiment coverage ledger
 
+**13 December ? pin the CSV results to specific configurations.**
+Recovered two historical Qwen3-1.7B thinking-on rows and attached
+the exact partition evidence to 13 existing rows. Qwen2.5-Coder 14B's
+previously unselected CSV behavior cells now show its verified
+**44/120** isolated result. The archive preserves all 1,750 old
+attempt seals and 441,939 other explicit cells.
+[Current CSV matrix](../reports/2026-12-13-experiment-tables-csv-archive-v1/index.md)
+
 **13 December ? field-level evidence in the current matrix.** All nine
 facts have typed match columns. Each supporting citation has a separate
 column for grounded credit. This preserves cases such as Qwen3.5-9B's
