@@ -1,5 +1,15 @@
 # RAM, VRAM, quantization and context
 
+**13 December · line numbering adds from 623 to 1,206 input tokens.**
+Six native count receipts match the local template and tokenizer exactly.
+Removing tool-added line numbers alone saves **623** input tokens in
+GLM, **979** in Qwen3-Coder-30B and **1,206** in the two-copy Kimi
+request. Compacting blank separators as well saves **742–1,444**
+tokens. Each control retains all facts and the original 8,192-token
+output allowance. A matched inference run still needs to test whether
+removing line labels improves record counts.
+[Prompt measurements](../reports/2026-12-13-ledger-transport-token-budgets.md)
+
 **13 December · source order and thinking mode across three tokenizers.**
 The final file placement raised the matching edit prefix by **6,271**
 tokens on LFM3 and **5,459** on Bolt E4B, beside Qwen4's 6,000.

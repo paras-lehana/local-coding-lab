@@ -2,6 +2,17 @@
 
 ## Latest status and resume order
 
+**13 December, 21:43 IST.** Measured all 24 ledger transport packets
+with the corresponding GGUF vocabularies and templates. Six original
+counts matched their saved native usage. Every packet fits the original
+32K slot and 8,192-token reply budget. Plain original layout saves 623
+tokens on GLM, 979 on Qwen3-Coder-30B and 1,206 on Kimi's two-copy
+request. A separate Kimi control keeps only the later exact ledger and
+saves 8,153 tokens with original numbering retained. Run the numbering
+pair first, then the one-copy pair. Count accuracy and KV allocation
+remain open.
+[Tokenization and headroom](../../../reports/2026-12-13-ledger-transport-token-budgets.md)
+
 **13 December, 21:30 IST.** Audited six archived count requests for
 the 120-record ledger. The three failed GLM runs referred to record
 242, which was the last tool-added line number. Kimi saw two ledger

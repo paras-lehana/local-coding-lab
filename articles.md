@@ -219,6 +219,14 @@ Compact v3 pack remains the first route comparison with matched weights.
 
 ### 13 December follow-up
 
+The input-processing article also motivates reducing avoidable tool payload.
+An offline replay matched all six archived GLM, Kimi and Qwen3-Coder
+count-request lengths. Removing tool-added ordinals saved 623–1,206 tokens
+without removing records, source markers or blank separators. Removing
+blank separators as well saved 742–1,444. The next matched inference
+comparison will test whether the model's logical count also improves.
+[Measured input costs](reports/2026-12-13-ledger-transport-token-budgets.md)
+
 The rows above summarize all ten attachments and the pasted Strata article.
 The [current plan and rank by task](docs/tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)
 carry the test decisions forward.

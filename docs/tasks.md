@@ -7360,3 +7360,11 @@ standalone repeatedhi's0cachedtokens. Next: source-gradefile, Indic, common
 coding, matchedcontext/thinking/quant controls subject fresh gates. No editor
 typing, app closure, hardware change, paidAPI, new retirement or production
 promotion. No blanket all-model completion claim.
+
+13 December 21:43 IST. Rendered 24 ledger-format and four Kimi duplicate
+controls with five pinned GGUF header ranges. Six original input counts
+match native usage. Layout alone saved 623 to 1,444 tokens. Removing
+the earlier identical Kimi return saved 8,153 on the numbered original.
+No new inference or scoring. The serial LFM3, compact Qwen and Qwen4
+Continue chain remains below its reviewed available-RAM entry floors.
+See reports/2026-12-13-ledger-transport-token-budgets.md.
