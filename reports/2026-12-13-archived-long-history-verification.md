@@ -7,6 +7,8 @@ returned all six typed facts. Twenty gave the correct ledger count, 19
 also followed the complete output and read-inventory contract, and 17 did
 that within 1,200 seconds. This is a regrade of historical inference.
 [Machine-readable receipt](2026-12-13-archived-long-history-verification.json)
+[Filterable configuration matrix](2026-12-13-experiment-tables-history-wire-v1/index.md)
+[Archive-to-matrix receipt](2026-12-13-history-wire-matrix-adoption.json)
 
 Each run starts from AGENTS.md, follows its linked rules, reads a synthetic
 120-, 320- or 640-record ledger and returns its count. The follow-up changes

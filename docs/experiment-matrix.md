@@ -1,5 +1,18 @@
 # Experiment coverage index
 
+**13 December · filter the two-turn history runs by measured context and result.**
+Twenty-one columns cover the actual prompt tokens, first follow-up
+reuse and prefill, the original count and format, fresh reads, all
+six facts, and the complete workflow. Thirty separate configurations
+keep llama.cpp and Strata, the three ledger sizes, and partial outcomes
+distinct. Older configurations default to not-tried for these fields.
+The matrix holds **1,867 configurations, 2,063 sealed attempts and 505
+columns**. The append preserves all 2,033 prior seals and the earlier
+selection records.
+[Current configuration tables](../reports/2026-12-13-experiment-tables-history-wire-v1/index.md)
+[Page manifest](../reports/2026-12-13-experiment-tables-history-wire-v1/manifest.json)
+[Adoption and page hashes](../reports/2026-12-13-history-wire-matrix-adoption.json)
+
 **13 December · view frozen coding coverage across coherent settings.**
 The cohort comparison groups 156 exact requests without pooling
 settings. It distinguishes complete replies, source screens, full

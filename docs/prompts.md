@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · make original instruction-history measurements filterable.**
+Added one configuration per original archived run and 21 independently
+filterable fields. Kept final grades separate from observed partial
+replies and reused the canonical ledger's prior sealed parts. The compact
+native observer remains queued on the existing memory floor.
+[Raw-to-matrix evidence](../reports/2026-12-13-history-wire-matrix-adoption.json)
+
 **13 December · verify earlier multi-turn context at 120, 320 and 640
 records.** Audited frozen cases, source versions, original requests
 and stream receipts for 26 runs and four separate engine controls.

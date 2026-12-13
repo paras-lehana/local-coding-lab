@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · add 30 original history runs to the canonical matrix.**
+The 21 fields distinguish a received ledger, cached tokens, model
+facts, READY/count accuracy and the actual changed-file read.
+Coder-Next's interrupted request and Flash-Next's empty final retain
+their observed timings and no final grade. GLM Q5 now has its own
+weight variant under the existing GLM-4.7-Flash identity.
+[Main matrix](../reports/2026-12-13-experiment-tables-history-wire-v1/index.md)
+[Verified archive adoption](../reports/2026-12-13-history-wire-matrix-adoption.json)
+
 **13 December · verify 26 archived two-turn instruction and history runs.**
 Rebuilt 175 completions and one interrupted wire request on October
 15–16, plus 24 requests across four October 18 engine arms. Good early,

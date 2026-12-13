@@ -1,5 +1,17 @@
 # December article review and experiment decisions
 
+## 13 December · seal the original tool-history settings
+
+The [configuration matrix](../../../reports/2026-12-13-experiment-tables-history-wire-v1/index.md) holds the
+30 archived history runs separately. Filter by maximum native input and
+first follow-up reused tokens to find the measured depth and warm-path
+timing. Pair those with the fresh read, count, facts and final-contract
+columns before drawing a quality conclusion. The empty and interrupted
+cases keep partial measurements and no unsupported final assessment.
+The latest Qwen4 checkpoint replay will supply fresh editor-oriented
+evidence after admission.
+[Preservation and exact archive mapping](../../../reports/2026-12-13-history-wire-matrix-adoption.json)
+
 ## 13 December · verify 52K two-turn history from actual file reads
 
 The October archive adds a larger occupied-history reference for the mixed
