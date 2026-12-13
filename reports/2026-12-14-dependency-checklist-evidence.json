@@ -1,0 +1,331 @@
+{
+  "roster_before_sha256": "1b62fe6e82a565a7c718403b6f1b69b3969c0ba918d4f45a7a5fc8205ac50953",
+  "roster_after_sha256": "60e518cbebf53636b35c7c3feb74cbde9c8c5eb6e73ba38b6549911ecb94065b",
+  "verified_checklist_reports": 88,
+  "expanded_checklists_complete": 0,
+  "modified": {
+    "M15": {
+      "previous_description": "CPU Q4 repack and no-repack each delivered all 12 frozen answers. Repack reached 12 full verdicts, while no-repack reached 11 after the worker-pool source failed to load. Neither setting passed a complete frozen task. Separate CSV boundary checks on exact archived sources: Dhir 2B Q4, publisher no-repack 0/32, Dhir 2B Q4, stock repack 0/32. Supplemental weighted scheduling: No-repack Q4 returned 2 correct profits in 5 numerical verdicts and preserved 0 of five inputs. Stock repack Q4 returned no numerical verdict and preserved 0 of five inputs.",
+      "previous_evidence": {
+        "evidence_reference": "reports/2026-12-14-schedule-overlap-cohort.json",
+        "evidence_sha256": "ac1e91a064f61f841bea028bf5c3385092c2dcaa4cae76b4bc3e2d1935a5ae0d"
+      },
+      "selected_evidence": {
+        "evidence_reference": "reports/2026-12-14-dependency-scale-archive.json",
+        "evidence_sha256": "3a428c20b0c46a2ba192689174d91e624cf2e74f2e7bfa8483ea360a77626185"
+      },
+      "dependency_scale_outcomes": [
+        [
+          "Q4 no-repack",
+          [
+            1,
+            4,
+            1
+          ],
+          4
+        ],
+        [
+          "Q4 stock-repack",
+          [
+            0,
+            4,
+            0
+          ],
+          4
+        ]
+      ]
+    },
+    "M27": {
+      "previous_description": "Q4 delivered ten frozen replies and did not pass a whole task. The archived Q8 pool returned three passes among nine bounded verdicts. The Infinity guest cleanup aborted and has no verdict. The original native Node grade remains unset. Supplemental weighted scheduling: CPU Q8 returned 0 correct profits in 5 numerical verdicts and preserved 3 of five inputs.",
+      "previous_evidence": {
+        "evidence_reference": "reports/2026-12-14-schedule-overlap-cohort.json",
+        "evidence_sha256": "ac1e91a064f61f841bea028bf5c3385092c2dcaa4cae76b4bc3e2d1935a5ae0d"
+      },
+      "selected_evidence": {
+        "evidence_reference": "reports/2026-12-14-dependency-scale-archive.json",
+        "evidence_sha256": "3a428c20b0c46a2ba192689174d91e624cf2e74f2e7bfa8483ea360a77626185"
+      },
+      "dependency_scale_outcomes": [
+        [
+          "CPU Q8",
+          [
+            0,
+            4,
+            0
+          ],
+          4
+        ]
+      ]
+    },
+    "M28": {
+      "previous_description": "Q6 GPU25 delivered 11 of 12 frozen replies and reached ten full task verdicts. The invoice hit its output cap and TTL/LRU stopped at source screening. No complete task passed at this setting. Separate CSV boundary checks on exact archived sources: Qwen3.5 2B Q6 0/32. Supplemental weighted scheduling returned 1 of three exact profits and changed every input list. Both 512-job cases reached the line limit without a profit verdict.",
+      "previous_evidence": {
+        "evidence_reference": "reports/2026-12-14-schedule-overlap-single-case-recovery.json",
+        "evidence_sha256": "2287fb24b7f74d1f08e4bf70642c719b2b60b93a402bf3e8ce1f58c09901d6a2"
+      },
+      "selected_evidence": {
+        "evidence_reference": "reports/2026-12-14-dependency-scale-archive.json",
+        "evidence_sha256": "3a428c20b0c46a2ba192689174d91e624cf2e74f2e7bfa8483ea360a77626185"
+      },
+      "dependency_scale_outcomes": [
+        [
+          "GPU25 Q6",
+          [
+            1,
+            4,
+            1
+          ],
+          4
+        ]
+      ]
+    },
+    "M29": {
+      "previous_description": "The Q6 CPU4K off profile delivered ten of 12 replies with nine full verdicts. Q6 GPU33 4K off also delivered ten, reached ten full verdicts and passed the TTL/LRU task. Both hit the output limit on streaming CSV and the worker pool. Supplemental weighted scheduling: CPU4K Q6 returned 4 correct profits in 5 numerical verdicts and preserved 5 of five inputs. GPU33 Q6 returned 3 correct profits in 5 numerical verdicts and preserved 5 of five inputs.",
+      "previous_evidence": {
+        "evidence_reference": "reports/2026-12-14-schedule-overlap-cohort.json",
+        "evidence_sha256": "ac1e91a064f61f841bea028bf5c3385092c2dcaa4cae76b4bc3e2d1935a5ae0d"
+      },
+      "selected_evidence": {
+        "evidence_reference": "reports/2026-12-14-dependency-scale-archive.json",
+        "evidence_sha256": "3a428c20b0c46a2ba192689174d91e624cf2e74f2e7bfa8483ea360a77626185"
+      },
+      "dependency_scale_outcomes": [
+        [
+          "CPU4K Q6",
+          [
+            0,
+            4,
+            0
+          ],
+          4
+        ],
+        [
+          "GPU33 Q6",
+          [
+            0,
+            4,
+            0
+          ],
+          4
+        ]
+      ]
+    },
+    "M31": {
+      "previous_description": "Q6 GPU16K delivered all 12 answers and reached all frozen verdicts, with no full task pass. Its interval implementation passed 98/105 in 4.72 seconds, including two mutation failures after equal outputs. Separate CSV boundary checks on exact archived sources: Qwen3 4B Instruct 2507 Q6 0/32. Supplemental weighted scheduling: Instruct 2507 Q6 returned 4 correct profits in 4 numerical verdicts and preserved 0 of five inputs.",
+      "previous_evidence": {
+        "evidence_reference": "reports/2026-12-14-schedule-overlap-cohort.json",
+        "evidence_sha256": "ac1e91a064f61f841bea028bf5c3385092c2dcaa4cae76b4bc3e2d1935a5ae0d"
+      },
+      "selected_evidence": {
+        "evidence_reference": "reports/2026-12-14-dependency-scale-archive.json",
+        "evidence_sha256": "3a428c20b0c46a2ba192689174d91e624cf2e74f2e7bfa8483ea360a77626185"
+      },
+      "dependency_scale_outcomes": [
+        [
+          "Instruct 2507 Q6",
+          [
+            3,
+            4,
+            3
+          ],
+          4
+        ]
+      ]
+    },
+    "M32": {
+      "previous_description": "Q4 and Q6 native-thinking TTL/LRU each passed 34 behavior checks with fenced replies. The exact Q4 worker-pool reply passed two of eight bounded verdicts. Empty input and NaN never settled. Its original Node verdict remains unset. Supplemental weighted scheduling: GPU37 Q4 returned 3 correct profits in 3 numerical verdicts and preserved 0 of five inputs.",
+      "previous_evidence": {
+        "evidence_reference": "reports/2026-12-14-schedule-overlap-cohort.json",
+        "evidence_sha256": "ac1e91a064f61f841bea028bf5c3385092c2dcaa4cae76b4bc3e2d1935a5ae0d"
+      },
+      "selected_evidence": {
+        "evidence_reference": "reports/2026-12-14-dependency-scale-archive.json",
+        "evidence_sha256": "3a428c20b0c46a2ba192689174d91e624cf2e74f2e7bfa8483ea360a77626185"
+      },
+      "dependency_scale_outcomes": [
+        [
+          "GPU37 Q4",
+          [
+            1,
+            4,
+            1
+          ],
+          4
+        ]
+      ]
+    },
+    "M35": {
+      "previous_description": "All twelve answers completed and reached unchanged-source isolated grading. Zero passed the whole task. Separate CSV boundary checks on exact archived sources: Qwen2.5-Coder 7B Q4 0/32. Supplemental weighted scheduling: GPU5 Q4 returned 4 correct profits in 4 numerical verdicts and preserved 0 of five inputs.",
+      "previous_evidence": {
+        "evidence_reference": "reports/2026-12-14-schedule-overlap-cohort.json",
+        "evidence_sha256": "ac1e91a064f61f841bea028bf5c3385092c2dcaa4cae76b4bc3e2d1935a5ae0d"
+      },
+      "selected_evidence": {
+        "evidence_reference": "reports/2026-12-14-dependency-scale-archive.json",
+        "evidence_sha256": "3a428c20b0c46a2ba192689174d91e624cf2e74f2e7bfa8483ea360a77626185"
+      },
+      "dependency_scale_outcomes": [
+        [
+          "GPU5 Q4",
+          [
+            0,
+            4,
+            0
+          ],
+          4
+        ]
+      ]
+    },
+    "M36": {
+      "previous_description": "The Q4 CPU invoice implementation passed 14/15, and the inventory fix passed 10/10. The interval answer changed inputs in 59 cases after returning the right intervals. The 12-task collection spans 6 and 8.5 GiB working-set ceilings and the FIM and TTL/LRU results retain separate settings. Separate CSV boundary checks on exact archived sources: Qwen2.5-Coder 14B Q4 1/32. Supplemental weighted scheduling: 8.5 GiB Q4 CPU returned 4 correct profits in 4 numerical verdicts and preserved 0 of five inputs.",
+      "previous_evidence": {
+        "evidence_reference": "reports/2026-12-14-archive-schedule-overlap-wasi.json",
+        "evidence_sha256": "e07fe8cb1ee16a5e42c3939a814e8e453be39421a28e375f4f096e4fc14aed67"
+      },
+      "selected_evidence": {
+        "evidence_reference": "reports/2026-12-14-dependency-scale-archive.json",
+        "evidence_sha256": "3a428c20b0c46a2ba192689174d91e624cf2e74f2e7bfa8483ea360a77626185"
+      },
+      "dependency_scale_outcomes": [
+        [
+          "CPU Q4",
+          [
+            0,
+            4,
+            0
+          ],
+          4
+        ]
+      ]
+    },
+    "M46": {
+      "previous_description": "twelve-separate-diagnostic-questions-all-whole-contracts-fail-not-matched-full12 Separate CSV boundary checks on exact archived sources: LFM2.5 1.2B Q6 0/32. Supplemental weighted scheduling: CPU Q6 returned 4 correct profits in 4 numerical verdicts and preserved 0 of five inputs.",
+      "previous_evidence": {
+        "evidence_reference": "reports/2026-12-14-schedule-overlap-cohort.json",
+        "evidence_sha256": "ac1e91a064f61f841bea028bf5c3385092c2dcaa4cae76b4bc3e2d1935a5ae0d"
+      },
+      "selected_evidence": {
+        "evidence_reference": "reports/2026-12-14-dependency-scale-archive.json",
+        "evidence_sha256": "3a428c20b0c46a2ba192689174d91e624cf2e74f2e7bfa8483ea360a77626185"
+      },
+      "dependency_scale_outcomes": [
+        [
+          "CPU Q6",
+          [
+            1,
+            4,
+            1
+          ],
+          4
+        ]
+      ]
+    },
+    "M47": {
+      "previous_description": "Phi-4-mini Q8 CPU4K reached the original frozen TTL/LRU suite and scored 8/34. The Q4 reply stopped at source screening, then scored 33/34 with a print-enabled diagnostic evaluator. Q6 source-screen and diagnostic outcomes remain separate. Separate CSV boundary checks on exact archived sources: Phi-4-mini Q6 0/32. Supplemental weighted scheduling returned 3 of three exact profits and changed every input list. Both 512-job cases reached the line limit without a profit verdict.",
+      "previous_evidence": {
+        "evidence_reference": "reports/2026-12-14-schedule-overlap-single-case-recovery.json",
+        "evidence_sha256": "2287fb24b7f74d1f08e4bf70642c719b2b60b93a402bf3e8ce1f58c09901d6a2"
+      },
+      "selected_evidence": {
+        "evidence_reference": "reports/2026-12-14-dependency-scale-archive.json",
+        "evidence_sha256": "3a428c20b0c46a2ba192689174d91e624cf2e74f2e7bfa8483ea360a77626185"
+      },
+      "dependency_scale_outcomes": [
+        [
+          "Initial CPU Q6",
+          [
+            0,
+            4,
+            0
+          ],
+          4
+        ],
+        [
+          "Follow-up CPU Q6",
+          [
+            0,
+            4,
+            0
+          ],
+          4
+        ]
+      ]
+    },
+    "M50": {
+      "previous_description": "The QAT Q4_0 CPU and GPU35 TTL/LRU replies each passed four constructor checks and zero stateful traces. The CPU and GPU settings retain separate exact request and artifact evidence. Full common coding remains open. Separate CSV boundary checks on exact archived sources: Gemma 3 4B QAT Q4_0 0/32. Supplemental weighted scheduling: GPU35 QAT returned 4 correct profits in 4 numerical verdicts and preserved 0 of five inputs.",
+      "previous_evidence": {
+        "evidence_reference": "reports/2026-12-14-archive-schedule-overlap-wasi.json",
+        "evidence_sha256": "e07fe8cb1ee16a5e42c3939a814e8e453be39421a28e375f4f096e4fc14aed67"
+      },
+      "selected_evidence": {
+        "evidence_reference": "reports/2026-12-14-dependency-scale-archive.json",
+        "evidence_sha256": "3a428c20b0c46a2ba192689174d91e624cf2e74f2e7bfa8483ea360a77626185"
+      },
+      "dependency_scale_outcomes": [
+        [
+          "GPU35 QAT",
+          [
+            0,
+            2,
+            0
+          ],
+          2
+        ]
+      ]
+    },
+    "M51": {
+      "previous_description": "At the same 2,048-token output cap, Q6 GPU16K off returned all 12 complete answers and reached all frozen verdicts. Native uncapped returned zero visible finals. The 512-token reasoning ceiling returned ten complete answers; nine reached full grades. In separate virtual-time worker-pool checks, thinking off passed one of three and cap-512 passed zero of three. The original capped Node grade remains unset. Separate CSV boundary checks on exact archived sources: Qwen3 1.7B Q6, off 0/32, Qwen3 1.7B Q6, thinking cap 512 0/32. Supplemental weighted scheduling: Q6 thinking off returned 0 correct profits in 5 numerical verdicts and preserved 0 of five inputs. Q6 reasoning cap 512 returned 0 correct profits in 3 numerical verdicts and preserved 0 of five inputs.",
+      "previous_evidence": {
+        "evidence_reference": "reports/2026-12-14-schedule-overlap-cohort.json",
+        "evidence_sha256": "ac1e91a064f61f841bea028bf5c3385092c2dcaa4cae76b4bc3e2d1935a5ae0d"
+      },
+      "selected_evidence": {
+        "evidence_reference": "reports/2026-12-14-dependency-scale-archive.json",
+        "evidence_sha256": "3a428c20b0c46a2ba192689174d91e624cf2e74f2e7bfa8483ea360a77626185"
+      },
+      "dependency_scale_outcomes": [
+        [
+          "Q6 cap-512",
+          [
+            1,
+            4,
+            1
+          ],
+          4
+        ],
+        [
+          "Q6 thinking-off",
+          [
+            0,
+            4,
+            0
+          ],
+          4
+        ]
+      ]
+    },
+    "M53": {
+      "previous_description": "Four-expert Q4 default high passed all seven fully graded tasks, including strict TypeScript at 26/26. Four other requests hit the output cap and TTL/LRU stopped at screening. Separate capped grades and CPU retries retain their conditions. Both matching GPU JavaScript request checks passed offline. Separate CSV boundary checks on exact archived sources: Qwen4 35B Q4, high/512 12/32. Supplemental weighted scheduling: Four-expert Q4 high returned 5 correct profits in 5 numerical verdicts and preserved 5 of five inputs.",
+      "previous_evidence": {
+        "evidence_reference": "reports/2026-12-14-archive-schedule-overlap-wasi.json",
+        "evidence_sha256": "e07fe8cb1ee16a5e42c3939a814e8e453be39421a28e375f4f096e4fc14aed67"
+      },
+      "selected_evidence": {
+        "evidence_reference": "reports/2026-12-14-dependency-scale-archive.json",
+        "evidence_sha256": "3a428c20b0c46a2ba192689174d91e624cf2e74f2e7bfa8483ea360a77626185"
+      },
+      "dependency_scale_outcomes": [
+        [
+          "Four-expert Q4 high",
+          [
+            4,
+            4,
+            4
+          ],
+          4
+        ]
+      ]
+    }
+  },
+  "native_requests": 0
+}

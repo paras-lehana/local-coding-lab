@@ -2,6 +2,14 @@
 
 ## Latest status and resume order
 
+**14 December · stress the archived dependency answers.**
+Qwen4 Q4 high handled four additional graph cases. Qwen3 4B
+Instruct Q6 handled the deep chain, Unicode and the disconnected
+cycle. Its duplicate prerequisites triggered a false cycle.
+This expands the coding checks with no new inference. The live
+compact, Qwen4 editor/cache, and LFM3 sequence stays pending.
+[Dependency results](../../../reports/2026-12-14-dependency-scale-archive.md)
+
 **14 December · close both single-case archive retries.**
 All ten single-case guests exited normally. The two replies now have
 explicit profit and mutation outcomes. Both original combined-case

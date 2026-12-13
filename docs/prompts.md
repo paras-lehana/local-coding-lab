@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue testing archived replies while native RAM is tight.**
+Reused the exact original model replies for a fixed dependency graph
+supplement. The isolated grades distinguish caller mutation, false
+cycles and recursion failures from guest resource limits.
+[Archived dependency report](../reports/2026-12-14-dependency-scale-archive.md)
+
 **14 December · continue both outstanding scheduling replies.**
 A qualifying RAM window completed the last seven exact cases. Linked
 the two recovered profiles and preserved their older fuel exits.

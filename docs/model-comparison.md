@@ -1,5 +1,13 @@
 # Current model comparison
 
+**14 December · check dependency resolution on deeper graphs.**
+Qwen4 Q4 high passed all four cases. Qwen3 4B Instruct Q6 passed
+three and raised a false cycle on the wide acyclic graph with
+duplicate prerequisites. Coder 7B Q4 hit Python's recursion limit
+on the 1,250-task chain. The original frozen suite scores retain
+their own scope.
+[All seventeen deployments](../reports/2026-12-14-dependency-scale-archive.md)
+
 **14 December · isolate the last two scheduling replies.**
 Phi-4-mini Q6 returned three correct profits. Qwen3.5 2B Q6 returned
 one of its three correctly. Both reordered all five caller lists and

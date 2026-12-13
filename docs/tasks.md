@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · expand the archived dependency benchmark.**
+Grade the unchanged replies from seventeen deployments on depth,
+frontier order, Unicode and disconnected cycles. Preserve the original
+frozen score and separate guest-budget outcomes. The native compact
+output replay remains first in the live queue.
+[Dependency report](../reports/2026-12-14-dependency-scale-archive.md)
+· [Model checklist evidence](../reports/2026-12-14-dependency-checklist-evidence.json)
+
 **14 December · finish two previously fuel-aborted scheduling replies.**
 Retained the three existing clean case receipts and executed the seven
 remaining cases in fresh WASI guests. All 17 archived schedulers now

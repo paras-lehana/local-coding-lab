@@ -1,5 +1,12 @@
 # Evidence records for every model
 
+**14 December · grade the archived dependency replies at scale.**
+Common coding checklists now cite exact deep-chain, mutable-input,
+frontier and disconnected-cycle findings. Individual clean cases
+remain visible even when a reply has no four-case score. The 58
+expanded checklists remain open.
+[Model checklist evidence](../reports/2026-12-14-dependency-checklist-evidence.json)
+
 **14 December · pin both scheduling recoveries.**
 Phi-4-mini and Qwen3.5 2B now point to their exact isolated replies
 and observed cases. The wider common coding and expanded checklist

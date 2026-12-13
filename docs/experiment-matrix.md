@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**14 December · adopt seventeen archived dependency replies.**
+Seven new metrics expose case and aggregate grades from the
+independent deep-graph supplement. The ledger has **2,143 sealed
+attempts across 1,891 configurations**, preserving the 2,126 earlier
+seals. The new entries record archived grades with zero new model requests.
+[Current tables](../reports/2026-12-14-experiment-tables-dependency-scale-v1/index.md)
+· [Page manifest](../reports/2026-12-14-experiment-tables-dependency-scale-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-dependency-scale-matrix-adoption.json)
+
 **14 December · close the archived scheduling supplement.**
 Two recovered replies add independently observed numbers to the original
 configurations. The table has **2,126 sealed attempts and 1,891

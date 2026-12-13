@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · supplemental dependency resolution.** The four-expert
+Q4 high answer passed all four cases. It preserved caller data and
+handled a 1,250-task chain, duplicate prerequisites, Unicode order and
+a disconnected cycle.
+[Exact supplemental results](../../../reports/2026-12-14-dependency-scale-archive.md)
+
 **14 December · supplemental weighted scheduling.** The original high-effort scheduler returned every exact profit and preserved all five inputs. It completed the fully overlapping 512-job case in 4,104 observed Python line events.
 [Five isolated cases and original verdicts](../../../reports/2026-12-14-archive-schedule-overlap-wasi.md)
 

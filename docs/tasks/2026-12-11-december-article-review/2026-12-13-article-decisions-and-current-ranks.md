@@ -27,6 +27,7 @@
 | 3. Compact coding | **Bonsai 2.5 27B PTQ1_0**, 8/9 facts, 7/8 citations and 34/34 behavior checks on the unchanged inner TTL/LRU code. | It fenced the source, changed a Hindi path character and failed a separate NaN case. |
 | Broad frozen coding | **Original Recursive Flint UD-IQ3_XXS**, 11/12 tasks and 374 passing checks. | One output limit. Flint 1.1 has its own results. |
 | Strict SQLite | **GPT-OSS 20B MXFP4, medium**, 20/20 and query-only format. | One task. The low reply failed and the high replies reached the cutoff. |
+| Deep Python dependency graphs | **Qwen4 Q4, four experts and high effort**, 4/4 supplemental cases and 64/64 original checks. **Qwen3 4B Instruct 2507 Q6**, 3/4 supplemental and 63/64 original. | The 4B reply raises a false cycle on duplicate prerequisites. The supplement grades the archived replies without new generation. [Complete table](../../../reports/2026-12-14-dependency-scale-archive.md) |
 | Fast linked-file scan | **Bolt E4B Q4**, thinking off. 7/9 facts and 6/8 citations in 98.66 s. | The inventory and absent-file cases failed. |
 | Larger two-turn file history | **Qwen3.6-35B Q4 with 2 GiB expert cache**, passed at 52,030 peak input tokens in 365.38 s. **Gemma 4 26B QAT** passed the same fixture at 52,231 tokens in 631.56 s. | Separate workload from the supplied 29,666-token Qwen3-8B edit and the 12,267-token Qwen4 cache replay. |
 | Legacy public workflows | **Gemma 4 26B A4B QAT**, 57/60. | It missed a linked rule. |
@@ -41,8 +42,8 @@ and engine comparison are still open.
 
 ## Current state and next run
 
-There are **58/58 native-response checkpoints**, **2,109 sealed attempts**
-and **1,890 configurations**. All 58 expanded checklists retain open cases.
+There are **58/58 native-response checkpoints**, **2,143 sealed attempts**
+and **1,891 configurations**. All 58 expanded checklists retain open cases.
 The primary compact Qwen context observer recorded **474 samples**, a
 **4.91 GiB** peak against **6 GiB** required, and zero launches. The
 successor validated the terminal receipt

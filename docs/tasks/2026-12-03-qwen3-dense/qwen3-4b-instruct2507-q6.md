@@ -1,5 +1,11 @@
 # Qwen3-4B-Instruct-2507 Q6: strong supplied-context recall, unreliable coding
 
+**14 December · supplemental dependency resolution.** The Q6 answer
+passed three of four cases. It counted duplicate prerequisites more
+than once, then decremented each unique outgoing edge only once.
+This produced a false cycle on the acyclic frontier test.
+[Exact supplemental results](../../../reports/2026-12-14-dependency-scale-archive.md)
+
 **14 December · supplemental weighted scheduling.**
 Instruct 2507 Q6 produced 4/4 correct returned profits and preserved 0/5 inputs.
 [All cases and original verdicts](../../../reports/2026-12-14-schedule-overlap-cohort.md)

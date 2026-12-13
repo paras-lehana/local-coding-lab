@@ -1,0 +1,1574 @@
+{
+  "captured_local": "2026-12-14T01:04:43.250543+05:30",
+  "plan": {
+    "scope": "Four new dependency fixtures against 17 exact terminal replies",
+    "decision_rule": "An independent case passes only on exact order or required ValueError and preserved caller input. Any guest without a clean exit leaves its cases unscored.",
+    "sources": {
+      "Qwen4 35B Q4 experts4 high": {
+        "prior_report": "reports/2026-12-06-qwen4-35b-q4-experts4-dag3072-isolated-grade.json",
+        "prior_report_sha256": "87d45d27273ff09b6c8031bd97fc4f17314c2cd1c16064786a76dca97f419c84",
+        "native_request_sha256": "9364835cd23ba87b0596036e1fefe398592d001594df631b64297ea2722e9139",
+        "native_reply_sha256": "ce58b7c0ae60237b0b33d0793e758377a421665721c8d35afb0a5c0ff5577588",
+        "selected_source_sha256": "b4eb3938c2cd81a58a732331ecf23c8a6b69609e9f18265d84a4b2f84fb295ff",
+        "checks_passed": 64,
+        "checks_total": 64,
+        "unfenced_reply": false
+      },
+      "Qwen3 4B Instruct 2507 Q6": {
+        "prior_report": "reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-full12.json",
+        "prior_report_sha256": "da11f97f791a513a8a8fa80015683fa941e1ff3520adbd59ada1d3ba0e3093f9",
+        "native_request_sha256": "1dcee2b06d422d8522e89d8245e32c086c069367601ee2c76c338c9374ba9c12",
+        "native_reply_sha256": "e1c5795f79cd42ed0b4361e40ad2a91d4a0ffced3ae256efdd2d38c3858a1de3",
+        "selected_source_sha256": "5969081f1b4855efa583be223804d5df00ee1776117bdc9dd6a7a60b9f4c0dfc",
+        "checks_passed": 63,
+        "checks_total": 64,
+        "unfenced_reply": false
+      },
+      "Gemma 3 4B QAT Q4_0 GPU35": {
+        "prior_report": "reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-dag.json",
+        "prior_report_sha256": "17defd7d048283b7e11503c6b0bbc651114ce6523efa07115fe96a7f80a2469b",
+        "native_request_sha256": "54943a06a18b7ea9328403d585a8f6263c7b29442031198f0a07ab00930d6f93",
+        "native_reply_sha256": "894277942ad37a9312623ca61caadf6807b073e641c52efa04be3072604b7e30",
+        "selected_source_sha256": "4f106ba74ce45ec9914b278138cf1b0ee0bb048d89e86abbee5e2da269d1d579",
+        "checks_passed": 54,
+        "checks_total": 64,
+        "unfenced_reply": false
+      },
+      "Qwen3 1.7B Q6 GPU16K cap 512": {
+        "prior_report": "reports/2026-12-03-qwen3-17b-q6-gpu16k-nativeon-cap512-full12.json",
+        "prior_report_sha256": "085ba56e56093f3e02a2e8a7671fc7c98a6276134bd43d5329c1e882abeecb7e",
+        "native_request_sha256": "dfd9bb41376c0afea8e30a0778239245d9a424dc22e4aa61d5cf8b59892d49ad",
+        "native_reply_sha256": "2697a3c7292095d4d507058c9cfbbceafa68a24e0166c8861c5d5c00083fefaa",
+        "selected_source_sha256": "1d5e050d6883cf24769c8186755c34cb3a20bf1cb337fa4af219b80de06286a4",
+        "checks_passed": 53,
+        "checks_total": 64,
+        "unfenced_reply": false
+      },
+      "Qwen3.5 2B Q6 GPU25": {
+        "prior_report": "reports/2026-12-04-qwen35-2b-q6-full12.json",
+        "prior_report_sha256": "b4b550218778f3ed77cc931f151d0e18a7617c38ee8fbf59c6a8d7f3737b76e7",
+        "native_request_sha256": "982137b408ac82fa93e95776fec9ad6e66ccb44355070b92e307cffdcbda6b84",
+        "native_reply_sha256": "94bc0b0c2f9fa0c9c2532f34638d12343871006e6e745511c7b63da50ac47ea3",
+        "selected_source_sha256": "4377cb4ac586bca7745b48766433ac94fa5f56f4e79ac58a18726700987e5221",
+        "checks_passed": 53,
+        "checks_total": 64,
+        "unfenced_reply": false
+      },
+      "Dhir 2B Q4 no repack": {
+        "prior_report": "reports/2026-12-12-dhir-q4-no-repack-full12-isolated-and-passive-exit.json",
+        "prior_report_sha256": "a3af6fb4697644a2ced4c28849154bb3e3a06d7d1c8a8134180f3048b47510ac",
+        "native_request_sha256": "9cd62675e3a6cd73a16764995a3b6e8d9f5e21ff8b07c68896dea2619e22cb26",
+        "native_reply_sha256": "be54caf558b59a26cc1c2e4b16b6ee895f6798fb75a052c016478a5c9afa6296",
+        "selected_source_sha256": "c128f15c9187bd7d23b60863dae6286e0eb6dda6417cdcd62ca525e39d25736a",
+        "checks_passed": 49,
+        "checks_total": 64,
+        "unfenced_reply": false
+      },
+      "Qwen2.5-Coder 7B Q4 GPU5": {
+        "prior_report": "reports/2026-12-04-qwen25-coder7-q4-gpu5-cpukv16k-full12.json",
+        "prior_report_sha256": "df5e6f90a6f152845008e805e83b9b63e1a54fa7b4e75df664d9fae8375fb8a0",
+        "native_request_sha256": "8bdc835e676aa4aa4413c382b468dd770d9d4880e035cb8ef82fea4a6197540c",
+        "native_reply_sha256": "c882dbab18797cf85a5ac331d50c600869c291e5d4ccd5c3888b4bab7feb79c0",
+        "selected_source_sha256": "a5f497afbac95ab60df47e693059abe9434aaf1e37c95c026808278ed9d4bd5f",
+        "checks_passed": 49,
+        "checks_total": 64,
+        "unfenced_reply": false
+      },
+      "LFM2.5 1.2B Q6 CPU": {
+        "prior_report": "reports/2026-12-04-lfm25-12b-q6-remaining-ten-coding.json",
+        "prior_report_sha256": "070994ff7cfd31ac34b2ca34262810bfbe7e70c9dd90f0a986cecd33148e3a8c",
+        "native_request_sha256": "27ef76ef077c42884d94dd1f0e68dfe78a2fd84eaabab4bc0e527e5e6d1c0f58",
+        "native_reply_sha256": "49cd3c37371aa6c4d17ce23be199d9a2aa37d3ea80e5d1602922c5c1de21da28",
+        "selected_source_sha256": "d98ea4d5c9e7503e9efc9bc3a268eb1d240b41d4c6739860c7505b49c48b19e2",
+        "checks_passed": 49,
+        "checks_total": 64,
+        "unfenced_reply": false
+      },
+      "Dhir 2B Q4 stock repack": {
+        "prior_report": "reports/2026-12-12-dhir-q4-stock-full12-isolated.json",
+        "prior_report_sha256": "3375e6d6da094893ebd45702618312b100ab85f5589369db8a92304210046ba4",
+        "native_request_sha256": "9ed745d877d8168ab1b2589a9f3bd26c5b85c16a6ecf4aedc5a030915c213ea5",
+        "native_reply_sha256": "26dc07c25d54ffaf66832f5893aef44a9b40273f5cca51fd1b57f3649a593c88",
+        "selected_source_sha256": "e0929e1b3385106ccbbc09b11127b60dbd652fab8dc9d2251479af854c437646",
+        "checks_passed": 37,
+        "checks_total": 64,
+        "unfenced_reply": false
+      },
+      "Qwen3 8B Q4 GPU37": {
+        "prior_report": "reports/2026-12-05-qwen3-8b-q4-gpu37-fixed12-partial.json",
+        "prior_report_sha256": "dc465953bc3508a6d24f6cd17f2556b8a731a9129efbae4d1d138a514f93cd64",
+        "native_request_sha256": "449b971fc411e2fc588b3e495cc776cad1b8be25eb0aead8bfb66020b127b4be",
+        "native_reply_sha256": "f3b18e61f3b758f6973e329689dd0493e8226226176b1895928e2cdb0c5cd65e",
+        "selected_source_sha256": "8fe0e2c8460f2ea7e35e4f3b3c4d30727e8934420add004ac3bf5a093b002929",
+        "checks_passed": 12,
+        "checks_total": 64,
+        "unfenced_reply": false
+      },
+      "Qwen3 1.7B Q6 GPU16K off": {
+        "prior_report": "reports/2026-12-03-qwen3-17b-q6-gpu16k-full12.json",
+        "prior_report_sha256": "75066df82c200a88eaadc14dcac27bb8efcc2dc8f6b48021d7872ee3787b8ad8",
+        "native_request_sha256": "a835ceca2515a40a040b5d47fc85543d891eb6ca4b9f773714c82d30aba676cb",
+        "native_reply_sha256": "7867c7893f65f9920587f5acd6cea3455935504c3db1221dfc2602a2adec6125",
+        "selected_source_sha256": "f519c96e45b294fa5d0995d1031b4bb58f9cba02837b417138f2dd341ecb5851",
+        "checks_passed": 7,
+        "checks_total": 64,
+        "unfenced_reply": false
+      },
+      "Qwen3.5 4B Q6 CPU4K": {
+        "prior_report": "reports/2026-12-03-qwen35-4b-q6-cpu4-full12.json",
+        "prior_report_sha256": "5d5deb76d78cc3e48ae2b3574baa56f5c12826f6d587b9ef6b88f1e1ca568102",
+        "native_request_sha256": "7b6c7bb22e6bbe69fb687557a5044f90a56801f26403cc7a9f21d3490f7348a0",
+        "native_reply_sha256": "9979da5359911b5ccded67696b8718407b9d5f4446313c05778396701e750117",
+        "selected_source_sha256": "b565cab961b22a015424d9582ce0de5ee48e5b4230b70ab2a06d4b671be8d883",
+        "checks_passed": 1,
+        "checks_total": 64,
+        "unfenced_reply": false
+      },
+      "Qwen3.5 4B Q6 GPU33": {
+        "prior_report": "reports/2026-12-03-qwen35-4b-q6-gpu33-cpu4-full12.json",
+        "prior_report_sha256": "b75d9937ca6b0aee5b1a97dacce030f1ffc3189563cbf74f9eac363d9b040206",
+        "native_request_sha256": "9c22d64290fd2f1df5ad925e5a9b715b85f920da866ed8383e709fbf0fd39f04",
+        "native_reply_sha256": "8de7d5a5d40e965626fe61db0f12ae36ef10c0138b69b78c7a8bfe639ab4dbef",
+        "selected_source_sha256": "51c409a563e48bbaa504b9e60a6a4756df6f38a13406c637b1950d1ebe310e53",
+        "checks_passed": 1,
+        "checks_total": 64,
+        "unfenced_reply": false
+      },
+      "Phi-4-mini Q6 CPU initial": {
+        "prior_report": "reports/2026-12-04-phi4-mini-instruct-q6-cpu4k-dag.json",
+        "prior_report_sha256": "437dbb8e1ec1451508c0841bf29a79861ba5272f4f0d768a606c9c3c1586695b",
+        "native_request_sha256": "cee579ab528fb7cc91b40bba9778c689419acb772f17194c281100b9b914d310",
+        "native_reply_sha256": "dc611d923916c7cefe45104d9f6af4c023227af2280ab184d408560da3ca8af1",
+        "selected_source_sha256": "caa21d2865a91753a103fc0e20560683acb44c1c61740f6a15b59a19f6eca03d",
+        "checks_passed": 1,
+        "checks_total": 64,
+        "unfenced_reply": true
+      },
+      "Phi-4-mini Q6 CPU follow-up": {
+        "prior_report": "reports/2026-12-05-phi4-mini-instruct-q6-matched-three-coding.json",
+        "prior_report_sha256": "034c1cfa04bf5775a04792cd0ad8c9057ad7634563dac90836180c70788837dc",
+        "native_request_sha256": "deca75bb00e2a79b9a702dcbb0a3cf4db4f93b984162813b6a23678e6dbe3227",
+        "native_reply_sha256": "fa581462f8905e4b2c31b633d91d597185604a997dc2a770d5b06b53463f9bb8",
+        "selected_source_sha256": "caa21d2865a91753a103fc0e20560683acb44c1c61740f6a15b59a19f6eca03d",
+        "checks_passed": 1,
+        "checks_total": 64,
+        "unfenced_reply": true
+      },
+      "Qwen3.5 0.8B Q8 CPU": {
+        "prior_report": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-full12.json",
+        "prior_report_sha256": "38c05c4c706b6041291839e02944b97e58ad5c1a5c12126c86c0ffda3cdb3db4",
+        "native_request_sha256": "c3db9bb5a94bf77ac88f9a0d31d2a601932e4ed661db0f6638193b376e268521",
+        "native_reply_sha256": "6441a3828daf250723b19c4f3fd6145b60449abc48b0361333edbf087e8732ce",
+        "selected_source_sha256": "2178ecefc77feae6582e1756f514f165f0c1b7e669b838036b818b7173177316",
+        "checks_passed": 0,
+        "checks_total": 64,
+        "unfenced_reply": false
+      },
+      "Qwen2.5-Coder 14B Q4 CPU": {
+        "prior_report": "reports/2026-12-10-three-model-isolated-coding-grades.json",
+        "prior_report_sha256": "bd0c0fd90bda196a65c66882325164c11f9d7d03a7f1563177f84daa0c4f815f",
+        "native_request_sha256": "9cdcabe081957b88553c381a199c3916172bf2e701760d47a60b43122a68b2c6",
+        "native_reply_sha256": "af180694da33b70727ac0c22d6316d8ec9888c8fd034c34a56a9e41e8b08964d",
+        "selected_source_sha256": "5742ffd8660035a16726958fb690caa265b9b4123d8034d06c14c346215bb385",
+        "checks_passed": 0,
+        "checks_total": 64,
+        "unfenced_reply": false
+      }
+    },
+    "prior_frozen_report_sha256": "8cf0761335779db2b4de5596bec55e221063e73b19fefca235568b7e67075ed3",
+    "fixture_sha256": "af8d3bd4754b3a59deabc4e6800e2e31fffcee608673ae81952933d5579874ee",
+    "previously_qualified_host_available_band_gib": [
+      3.35,
+      5.3
+    ],
+    "no_new_model_requests": true,
+    "prior_archive_scope_result_sha256": "48fcf5c19017bdc44c0bee88830cdcb1aa39eab2b679900aa55295f5887c1a4f",
+    "resume_rule": "Retain clean original cohorts and replay a fuel-aborted combined reply in one unchanged case per fresh guest.",
+    "prior_single_case_result_sha256": "02a5dacc04ed29b14d532b41ece6278f9c76a7b17ab814e7abce04475db90dee",
+    "prior_fuel": 1300000000,
+    "depth_recovery_fuel": 3900000000,
+    "depth_recovery_reason": "Retry deep archived cases without altering graph inputs. The larger fuel allowance gives implementations that scan the graph repeatedly time to terminate. Wall time, guest memory and host guards stay fixed.",
+    "final_depth_recovery_prior_result_sha256": "f51fc3c2e7cf5184f51c16f20719ba601f0a2d9ccd83d91eabb9ecb8bb87d7fd",
+    "final_depth_recovery_fuel": 7800000000
+  },
+  "control_admission_complete": true,
+  "controls": {
+    "authored_iterative": {
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": true,
+          "input_preserved": true,
+          "observed_task_count": 1250,
+          "exception_type": null
+        },
+        "released_tasks_preempt_old_frontier": {
+          "expected": "144 tasks",
+          "order_or_cycle_correct": true,
+          "input_preserved": true,
+          "observed_task_count": 144,
+          "exception_type": null
+        },
+        "unicode_order_and_implied_prerequisites": {
+          "expected": "6 tasks",
+          "order_or_cycle_correct": true,
+          "input_preserved": true,
+          "observed_task_count": 6,
+          "exception_type": null
+        },
+        "disconnected_cycle_after_long_chain": {
+          "expected": "ValueError",
+          "order_or_cycle_correct": true,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.437,
+        "peak_sampled_working_set_bytes": 310571008,
+        "available_ram_before_bytes": 3911196672,
+        "available_ram_minimum_bytes": 3643895808,
+        "stdin_sha256": "35f234d5e5f982f7e482963208afc135a2b7aa007c462aa758d4724ce0dd3f80",
+        "stdout_sha256": "96e59e6f83c0a52d8534330730b1d248ecc03a5493b3bc9f3b3b057fa24ac662",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "authored_recursive": {
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "RecursionError"
+        },
+        "released_tasks_preempt_old_frontier": {
+          "expected": "144 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": 144,
+          "exception_type": null
+        },
+        "unicode_order_and_implied_prerequisites": {
+          "expected": "6 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": 6,
+          "exception_type": null
+        },
+        "disconnected_cycle_after_long_chain": {
+          "expected": "ValueError",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "RecursionError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.234,
+        "peak_sampled_working_set_bytes": 310267904,
+        "available_ram_before_bytes": 3909734400,
+        "available_ram_minimum_bytes": 3657678848,
+        "stdin_sha256": "1d2cc91ab2170439c5d5a51ee3d925ec689e893e7126cb207e15064e6b0e3acc",
+        "stdout_sha256": "3dd10bbd48244ce2cf05a72380653d4d9245e06490fb214509b561ff9c66a721",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "results": {
+    "Qwen4 35B Q4 experts4 high": {
+      "prior_report": "reports/2026-12-06-qwen4-35b-q4-experts4-dag3072-isolated-grade.json",
+      "prior_report_sha256": "87d45d27273ff09b6c8031bd97fc4f17314c2cd1c16064786a76dca97f419c84",
+      "native_request_sha256": "9364835cd23ba87b0596036e1fefe398592d001594df631b64297ea2722e9139",
+      "native_reply_sha256": "ce58b7c0ae60237b0b33d0793e758377a421665721c8d35afb0a5c0ff5577588",
+      "selected_source_sha256": "b4eb3938c2cd81a58a732331ecf23c8a6b69609e9f18265d84a4b2f84fb295ff",
+      "checks_passed": 64,
+      "checks_total": 64,
+      "unfenced_reply": false,
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": true,
+          "input_preserved": true,
+          "observed_task_count": 1250,
+          "exception_type": null
+        },
+        "released_tasks_preempt_old_frontier": {
+          "expected": "144 tasks",
+          "order_or_cycle_correct": true,
+          "input_preserved": true,
+          "observed_task_count": 144,
+          "exception_type": null
+        },
+        "unicode_order_and_implied_prerequisites": {
+          "expected": "6 tasks",
+          "order_or_cycle_correct": true,
+          "input_preserved": true,
+          "observed_task_count": 6,
+          "exception_type": null
+        },
+        "disconnected_cycle_after_long_chain": {
+          "expected": "ValueError",
+          "order_or_cycle_correct": true,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.406,
+        "peak_sampled_working_set_bytes": 309985280,
+        "available_ram_before_bytes": 3863998464,
+        "available_ram_minimum_bytes": 3621412864,
+        "stdin_sha256": "e45b4bf3fb5eacbcd06df3bbead26679771fc97cbcf62336d7826a4e35c7d764",
+        "stdout_sha256": "96e59e6f83c0a52d8534330730b1d248ecc03a5493b3bc9f3b3b057fa24ac662",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "Qwen3 4B Instruct 2507 Q6": {
+      "prior_report": "reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-full12.json",
+      "prior_report_sha256": "da11f97f791a513a8a8fa80015683fa941e1ff3520adbd59ada1d3ba0e3093f9",
+      "native_request_sha256": "1dcee2b06d422d8522e89d8245e32c086c069367601ee2c76c338c9374ba9c12",
+      "native_reply_sha256": "e1c5795f79cd42ed0b4361e40ad2a91d4a0ffced3ae256efdd2d38c3858a1de3",
+      "selected_source_sha256": "5969081f1b4855efa583be223804d5df00ee1776117bdc9dd6a7a60b9f4c0dfc",
+      "checks_passed": 63,
+      "checks_total": 64,
+      "unfenced_reply": false,
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": true,
+          "input_preserved": true,
+          "observed_task_count": 1250,
+          "exception_type": null
+        },
+        "released_tasks_preempt_old_frontier": {
+          "expected": "144 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        },
+        "unicode_order_and_implied_prerequisites": {
+          "expected": "6 tasks",
+          "order_or_cycle_correct": true,
+          "input_preserved": true,
+          "observed_task_count": 6,
+          "exception_type": null
+        },
+        "disconnected_cycle_after_long_chain": {
+          "expected": "ValueError",
+          "order_or_cycle_correct": true,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.39,
+        "peak_sampled_working_set_bytes": 309968896,
+        "available_ram_before_bytes": 3870445568,
+        "available_ram_minimum_bytes": 3590316032,
+        "stdin_sha256": "34cdde10c75a66175f482f7e5302aa85ee44f599812cc629bf84eaffe1597ddd",
+        "stdout_sha256": "1306937c2f7d10646de5796cf104159341b003615b4655e7b0c4a0edec13db98",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "Gemma 3 4B QAT Q4_0 GPU35": {
+      "prior_report": "reports/2026-12-05-gemma3-4b-qat-gpu35-cpukv-dag.json",
+      "prior_report_sha256": "17defd7d048283b7e11503c6b0bbc651114ce6523efa07115fe96a7f80a2469b",
+      "native_request_sha256": "54943a06a18b7ea9328403d585a8f6263c7b29442031198f0a07ab00930d6f93",
+      "native_reply_sha256": "894277942ad37a9312623ca61caadf6807b073e641c52efa04be3072604b7e30",
+      "selected_source_sha256": "4f106ba74ce45ec9914b278138cf1b0ee0bb048d89e86abbee5e2da269d1d579",
+      "checks_passed": 54,
+      "checks_total": 64,
+      "unfenced_reply": false,
+      "outcome": "guest-fuel",
+      "checks": null,
+      "guest": {
+        "status": "exited",
+        "returncode": 3,
+        "wall_seconds": 3.25,
+        "peak_sampled_working_set_bytes": 310218752,
+        "available_ram_before_bytes": 3785973760,
+        "available_ram_minimum_bytes": 3535110144,
+        "stdin_sha256": "5cb421fae1a359eadc818afc4cede6b10bd0083abcfd56a5b4b87b5d08cc2431",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "72f8baac4db32972ea42cd15c6732322defdab2984e1f64098ad1fac62384935"
+      }
+    },
+    "Qwen3 1.7B Q6 GPU16K cap 512": {
+      "prior_report": "reports/2026-12-03-qwen3-17b-q6-gpu16k-nativeon-cap512-full12.json",
+      "prior_report_sha256": "085ba56e56093f3e02a2e8a7671fc7c98a6276134bd43d5329c1e882abeecb7e",
+      "native_request_sha256": "dfd9bb41376c0afea8e30a0778239245d9a424dc22e4aa61d5cf8b59892d49ad",
+      "native_reply_sha256": "2697a3c7292095d4d507058c9cfbbceafa68a24e0166c8861c5d5c00083fefaa",
+      "selected_source_sha256": "1d5e050d6883cf24769c8186755c34cb3a20bf1cb337fa4af219b80de06286a4",
+      "checks_passed": 53,
+      "checks_total": 64,
+      "unfenced_reply": false,
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        },
+        "released_tasks_preempt_old_frontier": {
+          "expected": "144 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        },
+        "unicode_order_and_implied_prerequisites": {
+          "expected": "6 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        },
+        "disconnected_cycle_after_long_chain": {
+          "expected": "ValueError",
+          "order_or_cycle_correct": true,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.265,
+        "peak_sampled_working_set_bytes": 309596160,
+        "available_ram_before_bytes": 3739037696,
+        "available_ram_minimum_bytes": 3526213632,
+        "stdin_sha256": "7860cef4f623311441535e18c68e256b58c56379acc5e93fbba3ca46fbba29b4",
+        "stdout_sha256": "c66a0cff01c505557b048f1e3159bbbce5b3ff9e82069ea63de5457a7c6ed904",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "Qwen3.5 2B Q6 GPU25": {
+      "prior_report": "reports/2026-12-04-qwen35-2b-q6-full12.json",
+      "prior_report_sha256": "b4b550218778f3ed77cc931f151d0e18a7617c38ee8fbf59c6a8d7f3737b76e7",
+      "native_request_sha256": "982137b408ac82fa93e95776fec9ad6e66ccb44355070b92e307cffdcbda6b84",
+      "native_reply_sha256": "94bc0b0c2f9fa0c9c2532f34638d12343871006e6e745511c7b63da50ac47ea3",
+      "selected_source_sha256": "4377cb4ac586bca7745b48766433ac94fa5f56f4e79ac58a18726700987e5221",
+      "checks_passed": 53,
+      "checks_total": 64,
+      "unfenced_reply": false,
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        },
+        "released_tasks_preempt_old_frontier": {
+          "expected": "144 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        },
+        "unicode_order_and_implied_prerequisites": {
+          "expected": "6 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        },
+        "disconnected_cycle_after_long_chain": {
+          "expected": "ValueError",
+          "order_or_cycle_correct": true,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.219,
+        "peak_sampled_working_set_bytes": 310247424,
+        "available_ram_before_bytes": 3776401408,
+        "available_ram_minimum_bytes": 3525337088,
+        "stdin_sha256": "5dad0dc94dea20bdb758bcd48ae065721b77c31861478aba94dc777d262751d6",
+        "stdout_sha256": "c66a0cff01c505557b048f1e3159bbbce5b3ff9e82069ea63de5457a7c6ed904",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "Dhir 2B Q4 no repack": {
+      "prior_report": "reports/2026-12-12-dhir-q4-no-repack-full12-isolated-and-passive-exit.json",
+      "prior_report_sha256": "a3af6fb4697644a2ced4c28849154bb3e3a06d7d1c8a8134180f3048b47510ac",
+      "native_request_sha256": "9cd62675e3a6cd73a16764995a3b6e8d9f5e21ff8b07c68896dea2619e22cb26",
+      "native_reply_sha256": "be54caf558b59a26cc1c2e4b16b6ee895f6798fb75a052c016478a5c9afa6296",
+      "selected_source_sha256": "c128f15c9187bd7d23b60863dae6286e0eb6dda6417cdcd62ca525e39d25736a",
+      "checks_passed": 49,
+      "checks_total": 64,
+      "unfenced_reply": false,
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        },
+        "released_tasks_preempt_old_frontier": {
+          "expected": "144 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        },
+        "unicode_order_and_implied_prerequisites": {
+          "expected": "6 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        },
+        "disconnected_cycle_after_long_chain": {
+          "expected": "ValueError",
+          "order_or_cycle_correct": true,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.375,
+        "peak_sampled_working_set_bytes": 309809152,
+        "available_ram_before_bytes": 3600220160,
+        "available_ram_minimum_bytes": 3332247552,
+        "stdin_sha256": "5ad9a621d673dac96281123414f3dac583ce73d508e5ec90eb3298266dd70b48",
+        "stdout_sha256": "c66a0cff01c505557b048f1e3159bbbce5b3ff9e82069ea63de5457a7c6ed904",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "Qwen2.5-Coder 7B Q4 GPU5": {
+      "prior_report": "reports/2026-12-04-qwen25-coder7-q4-gpu5-cpukv16k-full12.json",
+      "prior_report_sha256": "df5e6f90a6f152845008e805e83b9b63e1a54fa7b4e75df664d9fae8375fb8a0",
+      "native_request_sha256": "8bdc835e676aa4aa4413c382b468dd770d9d4880e035cb8ef82fea4a6197540c",
+      "native_reply_sha256": "c882dbab18797cf85a5ac331d50c600869c291e5d4ccd5c3888b4bab7feb79c0",
+      "selected_source_sha256": "a5f497afbac95ab60df47e693059abe9434aaf1e37c95c026808278ed9d4bd5f",
+      "checks_passed": 49,
+      "checks_total": 64,
+      "unfenced_reply": false,
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "RecursionError"
+        },
+        "released_tasks_preempt_old_frontier": {
+          "expected": "144 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": 192,
+          "exception_type": null
+        },
+        "unicode_order_and_implied_prerequisites": {
+          "expected": "6 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": 6,
+          "exception_type": null
+        },
+        "disconnected_cycle_after_long_chain": {
+          "expected": "ValueError",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "RecursionError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.234,
+        "peak_sampled_working_set_bytes": 310280192,
+        "available_ram_before_bytes": 3608395776,
+        "available_ram_minimum_bytes": 3324719104,
+        "stdin_sha256": "4ba394a413a03b6d1f50be70f0949845d99b0d3bc3552c937d70f753ecfe52bb",
+        "stdout_sha256": "9ace4d9cea75f113b3b19264362678bd4af71862fe0d04cc1b5c2eac1857cc1a",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "LFM2.5 1.2B Q6 CPU": {
+      "prior_report": "reports/2026-12-04-lfm25-12b-q6-remaining-ten-coding.json",
+      "prior_report_sha256": "070994ff7cfd31ac34b2ca34262810bfbe7e70c9dd90f0a986cecd33148e3a8c",
+      "native_request_sha256": "27ef76ef077c42884d94dd1f0e68dfe78a2fd84eaabab4bc0e527e5e6d1c0f58",
+      "native_reply_sha256": "49cd3c37371aa6c4d17ce23be199d9a2aa37d3ea80e5d1602922c5c1de21da28",
+      "selected_source_sha256": "d98ea4d5c9e7503e9efc9bc3a268eb1d240b41d4c6739860c7505b49c48b19e2",
+      "checks_passed": 49,
+      "checks_total": 64,
+      "unfenced_reply": false,
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        },
+        "released_tasks_preempt_old_frontier": {
+          "expected": "144 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        },
+        "unicode_order_and_implied_prerequisites": {
+          "expected": "6 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        },
+        "disconnected_cycle_after_long_chain": {
+          "expected": "ValueError",
+          "order_or_cycle_correct": true,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.453,
+        "peak_sampled_working_set_bytes": 310796288,
+        "available_ram_before_bytes": 3601838080,
+        "available_ram_minimum_bytes": 3326345216,
+        "stdin_sha256": "66e5994531b2abfed27c23b16d68ce3640621d649d2caa04f52a11b6bdccc4da",
+        "stdout_sha256": "c66a0cff01c505557b048f1e3159bbbce5b3ff9e82069ea63de5457a7c6ed904",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "Dhir 2B Q4 stock repack": {
+      "prior_report": "reports/2026-12-12-dhir-q4-stock-full12-isolated.json",
+      "prior_report_sha256": "3375e6d6da094893ebd45702618312b100ab85f5589369db8a92304210046ba4",
+      "native_request_sha256": "9ed745d877d8168ab1b2589a9f3bd26c5b85c16a6ecf4aedc5a030915c213ea5",
+      "native_reply_sha256": "26dc07c25d54ffaf66832f5893aef44a9b40273f5cca51fd1b57f3649a593c88",
+      "selected_source_sha256": "e0929e1b3385106ccbbc09b11127b60dbd652fab8dc9d2251479af854c437646",
+      "checks_passed": 37,
+      "checks_total": 64,
+      "unfenced_reply": false,
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "UnboundLocalError"
+        },
+        "released_tasks_preempt_old_frontier": {
+          "expected": "144 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        },
+        "unicode_order_and_implied_prerequisites": {
+          "expected": "6 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        },
+        "disconnected_cycle_after_long_chain": {
+          "expected": "ValueError",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "UnboundLocalError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.265,
+        "peak_sampled_working_set_bytes": 309702656,
+        "available_ram_before_bytes": 3723878400,
+        "available_ram_minimum_bytes": 3470667776,
+        "stdin_sha256": "ee43116fe5c1c8e27fc99ca896149c78c895e82763e18e83581cf2131feb3907",
+        "stdout_sha256": "3d6c51456e9218a8290264897a868fbde44af5119d01154674a34cf7d5b84347",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "Qwen3 8B Q4 GPU37": {
+      "prior_report": "reports/2026-12-05-qwen3-8b-q4-gpu37-fixed12-partial.json",
+      "prior_report_sha256": "dc465953bc3508a6d24f6cd17f2556b8a731a9129efbae4d1d138a514f93cd64",
+      "native_request_sha256": "449b971fc411e2fc588b3e495cc776cad1b8be25eb0aead8bfb66020b127b4be",
+      "native_reply_sha256": "f3b18e61f3b758f6973e329689dd0493e8226226176b1895928e2cdb0c5cd65e",
+      "selected_source_sha256": "8fe0e2c8460f2ea7e35e4f3b3c4d30727e8934420add004ac3bf5a093b002929",
+      "checks_passed": 12,
+      "checks_total": 64,
+      "unfenced_reply": false,
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        },
+        "released_tasks_preempt_old_frontier": {
+          "expected": "144 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "AttributeError"
+        },
+        "unicode_order_and_implied_prerequisites": {
+          "expected": "6 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "AttributeError"
+        },
+        "disconnected_cycle_after_long_chain": {
+          "expected": "ValueError",
+          "order_or_cycle_correct": true,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "ValueError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.36,
+        "peak_sampled_working_set_bytes": 309596160,
+        "available_ram_before_bytes": 3739086848,
+        "available_ram_minimum_bytes": 3412774912,
+        "stdin_sha256": "5a259021cc3096aad3e85c49d56c1da43ccec542631891884305cb443ff1a54b",
+        "stdout_sha256": "7b7628cec2303744a815d769a24445e635cf8eaa1f76667a234933eb2c2aeeac",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "Qwen3 1.7B Q6 GPU16K off": {
+      "prior_report": "reports/2026-12-03-qwen3-17b-q6-gpu16k-full12.json",
+      "prior_report_sha256": "75066df82c200a88eaadc14dcac27bb8efcc2dc8f6b48021d7872ee3787b8ad8",
+      "native_request_sha256": "a835ceca2515a40a040b5d47fc85543d891eb6ca4b9f773714c82d30aba676cb",
+      "native_reply_sha256": "7867c7893f65f9920587f5acd6cea3455935504c3db1221dfc2602a2adec6125",
+      "selected_source_sha256": "f519c96e45b294fa5d0995d1031b4bb58f9cba02837b417138f2dd341ecb5851",
+      "checks_passed": 7,
+      "checks_total": 64,
+      "unfenced_reply": false,
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "KeyError"
+        },
+        "released_tasks_preempt_old_frontier": {
+          "expected": "144 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "KeyError"
+        },
+        "unicode_order_and_implied_prerequisites": {
+          "expected": "6 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "KeyError"
+        },
+        "disconnected_cycle_after_long_chain": {
+          "expected": "ValueError",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "KeyError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.281,
+        "peak_sampled_working_set_bytes": 310013952,
+        "available_ram_before_bytes": 3611512832,
+        "available_ram_minimum_bytes": 3410001920,
+        "stdin_sha256": "933293e4cf6a9d37dfa44d18e866221487a10d151b0194ea17b18c41a7694f01",
+        "stdout_sha256": "c2ebf4d403079c046af53de56653b7c566b70f0127fbc4f40180a240b8d0dda1",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "Qwen3.5 4B Q6 CPU4K": {
+      "prior_report": "reports/2026-12-03-qwen35-4b-q6-cpu4-full12.json",
+      "prior_report_sha256": "5d5deb76d78cc3e48ae2b3574baa56f5c12826f6d587b9ef6b88f1e1ca568102",
+      "native_request_sha256": "7b6c7bb22e6bbe69fb687557a5044f90a56801f26403cc7a9f21d3490f7348a0",
+      "native_reply_sha256": "9979da5359911b5ccded67696b8718407b9d5f4446313c05778396701e750117",
+      "selected_source_sha256": "b565cab961b22a015424d9582ce0de5ee48e5b4230b70ab2a06d4b671be8d883",
+      "checks_passed": 1,
+      "checks_total": 64,
+      "unfenced_reply": false,
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "TypeError"
+        },
+        "released_tasks_preempt_old_frontier": {
+          "expected": "144 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "TypeError"
+        },
+        "unicode_order_and_implied_prerequisites": {
+          "expected": "6 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "TypeError"
+        },
+        "disconnected_cycle_after_long_chain": {
+          "expected": "ValueError",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "TypeError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.156,
+        "peak_sampled_working_set_bytes": 309825536,
+        "available_ram_before_bytes": 3646640128,
+        "available_ram_minimum_bytes": 3340509184,
+        "stdin_sha256": "1960ace408ec4ac79dbc67e606495a7032119edb1b3aa60c789e7225fbba4de2",
+        "stdout_sha256": "9f134ce22b0252901ea4222294a13d841aea8f17f071e53447f21c5561aced64",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "Qwen3.5 4B Q6 GPU33": {
+      "prior_report": "reports/2026-12-03-qwen35-4b-q6-gpu33-cpu4-full12.json",
+      "prior_report_sha256": "b75d9937ca6b0aee5b1a97dacce030f1ffc3189563cbf74f9eac363d9b040206",
+      "native_request_sha256": "9c22d64290fd2f1df5ad925e5a9b715b85f920da866ed8383e709fbf0fd39f04",
+      "native_reply_sha256": "8de7d5a5d40e965626fe61db0f12ae36ef10c0138b69b78c7a8bfe639ab4dbef",
+      "selected_source_sha256": "51c409a563e48bbaa504b9e60a6a4756df6f38a13406c637b1950d1ebe310e53",
+      "checks_passed": 1,
+      "checks_total": 64,
+      "unfenced_reply": false,
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "TypeError"
+        },
+        "released_tasks_preempt_old_frontier": {
+          "expected": "144 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "TypeError"
+        },
+        "unicode_order_and_implied_prerequisites": {
+          "expected": "6 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "TypeError"
+        },
+        "disconnected_cycle_after_long_chain": {
+          "expected": "ValueError",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "TypeError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.297,
+        "peak_sampled_working_set_bytes": 309735424,
+        "available_ram_before_bytes": 3664019456,
+        "available_ram_minimum_bytes": 3385106432,
+        "stdin_sha256": "e5453ffef1d74df41921b4461b2f1a7bf40810c2d73f2ad949400c5143b753c6",
+        "stdout_sha256": "9f134ce22b0252901ea4222294a13d841aea8f17f071e53447f21c5561aced64",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "Phi-4-mini Q6 CPU initial": {
+      "prior_report": "reports/2026-12-04-phi4-mini-instruct-q6-cpu4k-dag.json",
+      "prior_report_sha256": "437dbb8e1ec1451508c0841bf29a79861ba5272f4f0d768a606c9c3c1586695b",
+      "native_request_sha256": "cee579ab528fb7cc91b40bba9778c689419acb772f17194c281100b9b914d310",
+      "native_reply_sha256": "dc611d923916c7cefe45104d9f6af4c023227af2280ab184d408560da3ca8af1",
+      "selected_source_sha256": "caa21d2865a91753a103fc0e20560683acb44c1c61740f6a15b59a19f6eca03d",
+      "checks_passed": 1,
+      "checks_total": 64,
+      "unfenced_reply": true,
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "RecursionError"
+        },
+        "released_tasks_preempt_old_frontier": {
+          "expected": "144 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "KeyError"
+        },
+        "unicode_order_and_implied_prerequisites": {
+          "expected": "6 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "KeyError"
+        },
+        "disconnected_cycle_after_long_chain": {
+          "expected": "ValueError",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "RecursionError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 3,
+        "wall_seconds": 3.407,
+        "peak_sampled_working_set_bytes": 309964800,
+        "available_ram_before_bytes": 3651481600,
+        "available_ram_minimum_bytes": 3397668864,
+        "stdin_sha256": "07361c5b65e99e185fe2785782bc7229f1c87d16a034620a94449f09116b0d1c",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "9f08cd7018cd0dabf8920b6128cb1ab8ea37294066a0ed5992f857ea98d93c2e"
+      }
+    },
+    "Phi-4-mini Q6 CPU follow-up": {
+      "prior_report": "reports/2026-12-05-phi4-mini-instruct-q6-matched-three-coding.json",
+      "prior_report_sha256": "034c1cfa04bf5775a04792cd0ad8c9057ad7634563dac90836180c70788837dc",
+      "native_request_sha256": "deca75bb00e2a79b9a702dcbb0a3cf4db4f93b984162813b6a23678e6dbe3227",
+      "native_reply_sha256": "fa581462f8905e4b2c31b633d91d597185604a997dc2a770d5b06b53463f9bb8",
+      "selected_source_sha256": "caa21d2865a91753a103fc0e20560683acb44c1c61740f6a15b59a19f6eca03d",
+      "checks_passed": 1,
+      "checks_total": 64,
+      "unfenced_reply": true,
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "RecursionError"
+        },
+        "released_tasks_preempt_old_frontier": {
+          "expected": "144 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "KeyError"
+        },
+        "unicode_order_and_implied_prerequisites": {
+          "expected": "6 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "KeyError"
+        },
+        "disconnected_cycle_after_long_chain": {
+          "expected": "ValueError",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "RecursionError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 3,
+        "wall_seconds": 3.312,
+        "peak_sampled_working_set_bytes": 309608448,
+        "available_ram_before_bytes": 3637096448,
+        "available_ram_minimum_bytes": 3428724736,
+        "stdin_sha256": "07361c5b65e99e185fe2785782bc7229f1c87d16a034620a94449f09116b0d1c",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "16768b0b46e401a97cc71fd1fd0a6c226f4d3d4a1d1ee997ae659364fb40b72f"
+      }
+    },
+    "Qwen3.5 0.8B Q8 CPU": {
+      "prior_report": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-full12.json",
+      "prior_report_sha256": "38c05c4c706b6041291839e02944b97e58ad5c1a5c12126c86c0ffda3cdb3db4",
+      "native_request_sha256": "c3db9bb5a94bf77ac88f9a0d31d2a601932e4ed661db0f6638193b376e268521",
+      "native_reply_sha256": "6441a3828daf250723b19c4f3fd6145b60449abc48b0361333edbf087e8732ce",
+      "selected_source_sha256": "2178ecefc77feae6582e1756f514f165f0c1b7e669b838036b818b7173177316",
+      "checks_passed": 0,
+      "checks_total": 64,
+      "unfenced_reply": false,
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "AttributeError"
+        },
+        "released_tasks_preempt_old_frontier": {
+          "expected": "144 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "AttributeError"
+        },
+        "unicode_order_and_implied_prerequisites": {
+          "expected": "6 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "AttributeError"
+        },
+        "disconnected_cycle_after_long_chain": {
+          "expected": "ValueError",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "AttributeError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.281,
+        "peak_sampled_working_set_bytes": 309518336,
+        "available_ram_before_bytes": 3687952384,
+        "available_ram_minimum_bytes": 3328368640,
+        "stdin_sha256": "d8ee04cc31a956dd91292390e8ae53822af1781dfd9912caa222d07866f86b87",
+        "stdout_sha256": "b7d9e4518a4e4cf0bc6d1439b80e0fd28abaf5907f591d4cbdbfb6c3f2c47ce5",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "Qwen2.5-Coder 14B Q4 CPU": {
+      "prior_report": "reports/2026-12-10-three-model-isolated-coding-grades.json",
+      "prior_report_sha256": "bd0c0fd90bda196a65c66882325164c11f9d7d03a7f1563177f84daa0c4f815f",
+      "native_request_sha256": "9cdcabe081957b88553c381a199c3916172bf2e701760d47a60b43122a68b2c6",
+      "native_reply_sha256": "af180694da33b70727ac0c22d6316d8ec9888c8fd034c34a56a9e41e8b08964d",
+      "selected_source_sha256": "5742ffd8660035a16726958fb690caa265b9b4123d8034d06c14c346215bb385",
+      "checks_passed": 0,
+      "checks_total": 64,
+      "unfenced_reply": false,
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "TypeError"
+        },
+        "released_tasks_preempt_old_frontier": {
+          "expected": "144 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "TypeError"
+        },
+        "unicode_order_and_implied_prerequisites": {
+          "expected": "6 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "TypeError"
+        },
+        "disconnected_cycle_after_long_chain": {
+          "expected": "ValueError",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "TypeError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.266,
+        "peak_sampled_working_set_bytes": 310358016,
+        "available_ram_before_bytes": 3617755136,
+        "available_ram_minimum_bytes": 3372900352,
+        "stdin_sha256": "477c379f67d5adc8258aefab93b3102474a1c3e92e5158e47e7aa9390704bbc0",
+        "stdout_sha256": "9f134ce22b0252901ea4222294a13d841aea8f17f071e53447f21c5561aced64",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "partial_single_case_receipts": {
+    "Gemma 3 4B QAT Q4_0 GPU35": {
+      "reverse_dependency_chain": {
+        "outcome": "guest-fuel",
+        "checks": null,
+        "guest": {
+          "status": "exited",
+          "returncode": 3,
+          "wall_seconds": 3.375,
+          "peak_sampled_working_set_bytes": 310022144,
+          "available_ram_before_bytes": 3606188032,
+          "available_ram_minimum_bytes": 3324436480,
+          "stdin_sha256": "4684d23c4926095326279d9d6a439a6e220f49b7ac65eacf01c0346c2755dbf6",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "adc263d950ac08cb1c8f1465c2545732ff2ea559c6ddbbf75db1ab3eb61f805a"
+        }
+      },
+      "released_tasks_preempt_old_frontier": {
+        "outcome": "completed",
+        "checks": {
+          "released_tasks_preempt_old_frontier": {
+            "expected": "144 tasks",
+            "order_or_cycle_correct": false,
+            "input_preserved": true,
+            "observed_task_count": null,
+            "exception_type": "ValueError"
+          }
+        },
+        "guest": {
+          "status": "exited",
+          "returncode": 0,
+          "wall_seconds": 3.078,
+          "peak_sampled_working_set_bytes": 309096448,
+          "available_ram_before_bytes": 3604893696,
+          "available_ram_minimum_bytes": 3333746688,
+          "stdin_sha256": "c524d58f255831f963eb0a97810cde21b2a91265527cbfaac8ed55fe27d7cc2d",
+          "stdout_sha256": "c7810874b65870e4cefc545bbd0517b5e4f62e3d85b05a1defdb5ed2711deaeb",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "unicode_order_and_implied_prerequisites": {
+        "outcome": "completed",
+        "checks": {
+          "unicode_order_and_implied_prerequisites": {
+            "expected": "6 tasks",
+            "order_or_cycle_correct": false,
+            "input_preserved": true,
+            "observed_task_count": 6,
+            "exception_type": null
+          }
+        },
+        "guest": {
+          "status": "exited",
+          "returncode": 0,
+          "wall_seconds": 3.187,
+          "peak_sampled_working_set_bytes": 310321152,
+          "available_ram_before_bytes": 3599994880,
+          "available_ram_minimum_bytes": 3339354112,
+          "stdin_sha256": "4e39880bc6c08bc0b96f63c5f5303964f67b403c743bb6fb0781189870b3c7a3",
+          "stdout_sha256": "8f370b3dac4f41ce04752d92467dd0325011debfe2b98c7d843505e439e27f36",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "disconnected_cycle_after_long_chain": {
+        "outcome": "guest-fuel",
+        "checks": null,
+        "guest": {
+          "status": "exited",
+          "returncode": 3,
+          "wall_seconds": 3.313,
+          "peak_sampled_working_set_bytes": 310284288,
+          "available_ram_before_bytes": 3607588864,
+          "available_ram_minimum_bytes": 3403730944,
+          "stdin_sha256": "4d742e1c81b882e19d0642eb0161c78e31aa69d9fad656f43f414b67405c9031",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "7c3ecd5be14c0b5adbe11413e70a801de1e5dd82faa9ad7eab188a937312a133"
+        }
+      }
+    },
+    "Phi-4-mini Q6 CPU initial": {
+      "reverse_dependency_chain": {
+        "outcome": "guest-fuel",
+        "checks": null,
+        "guest": {
+          "status": "exited",
+          "returncode": 3,
+          "wall_seconds": 3.344,
+          "peak_sampled_working_set_bytes": 309772288,
+          "available_ram_before_bytes": 3688894464,
+          "available_ram_minimum_bytes": 3377426432,
+          "stdin_sha256": "a9f4483583ed7f57cb30aa2abf7b5f3b80c168990ccc28aaf43e1ee86059ac16",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "16768b0b46e401a97cc71fd1fd0a6c226f4d3d4a1d1ee997ae659364fb40b72f"
+        }
+      },
+      "released_tasks_preempt_old_frontier": {
+        "outcome": "completed",
+        "checks": {
+          "released_tasks_preempt_old_frontier": {
+            "expected": "144 tasks",
+            "order_or_cycle_correct": false,
+            "input_preserved": true,
+            "observed_task_count": null,
+            "exception_type": "KeyError"
+          }
+        },
+        "guest": {
+          "status": "exited",
+          "returncode": 0,
+          "wall_seconds": 3.218,
+          "peak_sampled_working_set_bytes": 310337536,
+          "available_ram_before_bytes": 3603656704,
+          "available_ram_minimum_bytes": 3348705280,
+          "stdin_sha256": "b4146ff43da6d5d792591e7deb12374911d57d460a234ba32eebbd6ffa968c51",
+          "stdout_sha256": "25f11998fe8329a8c5a3aa70ed2c21504034b24adc78a54c2f4af8ef4e87ac0f",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "unicode_order_and_implied_prerequisites": {
+        "outcome": "completed",
+        "checks": {
+          "unicode_order_and_implied_prerequisites": {
+            "expected": "6 tasks",
+            "order_or_cycle_correct": false,
+            "input_preserved": true,
+            "observed_task_count": null,
+            "exception_type": "KeyError"
+          }
+        },
+        "guest": {
+          "status": "exited",
+          "returncode": 0,
+          "wall_seconds": 3.204,
+          "peak_sampled_working_set_bytes": 309809152,
+          "available_ram_before_bytes": 3604262912,
+          "available_ram_minimum_bytes": 3372388352,
+          "stdin_sha256": "0edaf006236db0bcb58276262006a9bddff9e39459b9191c7e9d144eed4ca363",
+          "stdout_sha256": "5cf1968b87870541cedc0132bae61e49343d91f0581895abb1cc1c42a0988bce",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "disconnected_cycle_after_long_chain": {
+        "outcome": "guest-fuel",
+        "checks": null,
+        "guest": {
+          "status": "exited",
+          "returncode": 3,
+          "wall_seconds": 3.235,
+          "peak_sampled_working_set_bytes": 310226944,
+          "available_ram_before_bytes": 3615805440,
+          "available_ram_minimum_bytes": 3361669120,
+          "stdin_sha256": "9fbd3e34c11139035b59f3ad7737c8396d2c555d52ca85b7b92efa54c45e3278",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "3be8754d57c67182b1a90d39c3d3b67f8ced0f802ce6076467035308528a969c"
+        }
+      }
+    },
+    "Phi-4-mini Q6 CPU follow-up": {
+      "reverse_dependency_chain": {
+        "outcome": "guest-fuel",
+        "checks": null,
+        "guest": {
+          "status": "exited",
+          "returncode": 3,
+          "wall_seconds": 3.313,
+          "peak_sampled_working_set_bytes": 310403072,
+          "available_ram_before_bytes": 3618197504,
+          "available_ram_minimum_bytes": 3345805312,
+          "stdin_sha256": "a9f4483583ed7f57cb30aa2abf7b5f3b80c168990ccc28aaf43e1ee86059ac16",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "6af1c04ef174c4b1a08989dd2f02b2b3da0b3110805c99bc9370f85553df9f1d"
+        }
+      },
+      "released_tasks_preempt_old_frontier": {
+        "outcome": "completed",
+        "checks": {
+          "released_tasks_preempt_old_frontier": {
+            "expected": "144 tasks",
+            "order_or_cycle_correct": false,
+            "input_preserved": true,
+            "observed_task_count": null,
+            "exception_type": "KeyError"
+          }
+        },
+        "guest": {
+          "status": "exited",
+          "returncode": 0,
+          "wall_seconds": 3.219,
+          "peak_sampled_working_set_bytes": 309657600,
+          "available_ram_before_bytes": 3612082176,
+          "available_ram_minimum_bytes": 3354116096,
+          "stdin_sha256": "b4146ff43da6d5d792591e7deb12374911d57d460a234ba32eebbd6ffa968c51",
+          "stdout_sha256": "25f11998fe8329a8c5a3aa70ed2c21504034b24adc78a54c2f4af8ef4e87ac0f",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "unicode_order_and_implied_prerequisites": {
+        "outcome": "completed",
+        "checks": {
+          "unicode_order_and_implied_prerequisites": {
+            "expected": "6 tasks",
+            "order_or_cycle_correct": false,
+            "input_preserved": true,
+            "observed_task_count": null,
+            "exception_type": "KeyError"
+          }
+        },
+        "guest": {
+          "status": "exited",
+          "returncode": 0,
+          "wall_seconds": 3.172,
+          "peak_sampled_working_set_bytes": 309907456,
+          "available_ram_before_bytes": 3624144896,
+          "available_ram_minimum_bytes": 3358978048,
+          "stdin_sha256": "0edaf006236db0bcb58276262006a9bddff9e39459b9191c7e9d144eed4ca363",
+          "stdout_sha256": "5cf1968b87870541cedc0132bae61e49343d91f0581895abb1cc1c42a0988bce",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "disconnected_cycle_after_long_chain": {
+        "outcome": "guest-fuel",
+        "checks": null,
+        "guest": {
+          "status": "exited",
+          "returncode": 3,
+          "wall_seconds": 3.219,
+          "peak_sampled_working_set_bytes": 309665792,
+          "available_ram_before_bytes": 3635007488,
+          "available_ram_minimum_bytes": 3355385856,
+          "stdin_sha256": "9fbd3e34c11139035b59f3ad7737c8396d2c555d52ca85b7b92efa54c45e3278",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "7bddb59eaefc6dbb4dafd5b74063962ee6f49e517a7584af64acf5435d4cbc92"
+        }
+      }
+    }
+  },
+  "unrun_deployments": [],
+  "completed_archives": 16,
+  "native_requests": 0,
+  "frozen_scores_changed": false,
+  "depth_controls": {
+    "iterative": {
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": true,
+          "input_preserved": true,
+          "observed_task_count": 1250,
+          "exception_type": null
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.366,
+        "peak_sampled_working_set_bytes": 310136832,
+        "available_ram_before_bytes": 3665379328,
+        "available_ram_minimum_bytes": 3276513280,
+        "stdin_sha256": "b7306e27c083d0fd7c05cf53473ff79dd07c402c9bef7ae4f43055b5c30015fd",
+        "stdout_sha256": "79fdfb2b4e529493c3ed674ef0b1a0644d8a875c25de754bdb4f7b17c7332647",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "recursive": {
+      "outcome": "completed",
+      "checks": {
+        "reverse_dependency_chain": {
+          "expected": "1250 tasks",
+          "order_or_cycle_correct": false,
+          "input_preserved": true,
+          "observed_task_count": null,
+          "exception_type": "RecursionError"
+        }
+      },
+      "guest": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.262,
+        "peak_sampled_working_set_bytes": 310321152,
+        "available_ram_before_bytes": 3669528576,
+        "available_ram_minimum_bytes": 3421401088,
+        "stdin_sha256": "18727ccaa36a4951770a1eb166f0fb1e68a2ef7d76b5e80dda92b98f0b938d40",
+        "stdout_sha256": "b433b7fe6019c68ad1a4592331b581867c3dc17687217e1b0cd2f09fe5b9db61",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "depth_recovery": {
+    "Gemma 3 4B QAT Q4_0 GPU35": {
+      "reverse_dependency_chain": {
+        "outcome": "guest-fuel",
+        "checks": null,
+        "guest": {
+          "status": "exited",
+          "returncode": 3,
+          "wall_seconds": 4.511,
+          "peak_sampled_working_set_bytes": 309784576,
+          "available_ram_before_bytes": 3675475968,
+          "available_ram_minimum_bytes": 3469602816,
+          "stdin_sha256": "4684d23c4926095326279d9d6a439a6e220f49b7ac65eacf01c0346c2755dbf6",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "d15b5f5b1fc06c87f30cb716e1f243226918fcbf6adf9d9c113565d6e4338910"
+        }
+      },
+      "disconnected_cycle_after_long_chain": {
+        "outcome": "guest-fuel",
+        "checks": null,
+        "guest": {
+          "status": "exited",
+          "returncode": 3,
+          "wall_seconds": 4.335,
+          "peak_sampled_working_set_bytes": 310091776,
+          "available_ram_before_bytes": 3637387264,
+          "available_ram_minimum_bytes": 3456966656,
+          "stdin_sha256": "4d742e1c81b882e19d0642eb0161c78e31aa69d9fad656f43f414b67405c9031",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "ce9895bacf975f57893dbf321f3c87f673c0573965237dd3c8c1b9406ab1a454"
+        }
+      }
+    },
+    "Phi-4-mini Q6 CPU initial": {
+      "reverse_dependency_chain": {
+        "outcome": "completed",
+        "checks": {
+          "reverse_dependency_chain": {
+            "expected": "1250 tasks",
+            "order_or_cycle_correct": false,
+            "input_preserved": true,
+            "observed_task_count": null,
+            "exception_type": "RecursionError"
+          }
+        },
+        "guest": {
+          "status": "exited",
+          "returncode": 0,
+          "wall_seconds": 3.478,
+          "peak_sampled_working_set_bytes": 310120448,
+          "available_ram_before_bytes": 3623059456,
+          "available_ram_minimum_bytes": 3349172224,
+          "stdin_sha256": "a9f4483583ed7f57cb30aa2abf7b5f3b80c168990ccc28aaf43e1ee86059ac16",
+          "stdout_sha256": "b433b7fe6019c68ad1a4592331b581867c3dc17687217e1b0cd2f09fe5b9db61",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "disconnected_cycle_after_long_chain": {
+        "outcome": "completed",
+        "checks": {
+          "disconnected_cycle_after_long_chain": {
+            "expected": "ValueError",
+            "order_or_cycle_correct": false,
+            "input_preserved": true,
+            "observed_task_count": null,
+            "exception_type": "RecursionError"
+          }
+        },
+        "guest": {
+          "status": "exited",
+          "returncode": 0,
+          "wall_seconds": 3.375,
+          "peak_sampled_working_set_bytes": 309235712,
+          "available_ram_before_bytes": 3619540992,
+          "available_ram_minimum_bytes": 3361554432,
+          "stdin_sha256": "9fbd3e34c11139035b59f3ad7737c8396d2c555d52ca85b7b92efa54c45e3278",
+          "stdout_sha256": "0a81f69904be507a1f04691e1f1940563ee48aad463ab4b3c0085e234bb1bb9e",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "Phi-4-mini Q6 CPU follow-up": {
+      "reverse_dependency_chain": {
+        "outcome": "completed",
+        "checks": {
+          "reverse_dependency_chain": {
+            "expected": "1250 tasks",
+            "order_or_cycle_correct": false,
+            "input_preserved": true,
+            "observed_task_count": null,
+            "exception_type": "RecursionError"
+          }
+        },
+        "guest": {
+          "status": "exited",
+          "returncode": 0,
+          "wall_seconds": 3.605,
+          "peak_sampled_working_set_bytes": 309645312,
+          "available_ram_before_bytes": 3639803904,
+          "available_ram_minimum_bytes": 3305021440,
+          "stdin_sha256": "a9f4483583ed7f57cb30aa2abf7b5f3b80c168990ccc28aaf43e1ee86059ac16",
+          "stdout_sha256": "b433b7fe6019c68ad1a4592331b581867c3dc17687217e1b0cd2f09fe5b9db61",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "disconnected_cycle_after_long_chain": {
+        "outcome": "completed",
+        "checks": {
+          "disconnected_cycle_after_long_chain": {
+            "expected": "ValueError",
+            "order_or_cycle_correct": false,
+            "input_preserved": true,
+            "observed_task_count": null,
+            "exception_type": "RecursionError"
+          }
+        },
+        "guest": {
+          "status": "exited",
+          "returncode": 0,
+          "wall_seconds": 3.387,
+          "peak_sampled_working_set_bytes": 309776384,
+          "available_ram_before_bytes": 3676209152,
+          "available_ram_minimum_bytes": 3403853824,
+          "stdin_sha256": "9fbd3e34c11139035b59f3ad7737c8396d2c555d52ca85b7b92efa54c45e3278",
+          "stdout_sha256": "0a81f69904be507a1f04691e1f1940563ee48aad463ab4b3c0085e234bb1bb9e",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    }
+  },
+  "final_depth_recovery_controls": {
+    "iterative": {
+      "outcome": "capacity-deferred",
+      "checks": null,
+      "guest": null
+    },
+    "recursive": {
+      "outcome": "capacity-deferred",
+      "checks": null,
+      "guest": null
+    }
+  },
+  "final_depth_recovery": {},
+  "source_result_sha256": "e73d89b52f13b3e401d3f6712deb515a176abb54237900524d9079c81e01497f"
+}
