@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**14 December · replay LFM3 inventory and worker-pool drafts.**
+The matrix has **2,320 sealed attempts across 1,891 configurations**.
+The additions record two exact output-limited streams and preserve their
+native finish states. [Current tables](../reports/2026-12-14-experiment-tables-lfm3-inventory-pool-v1/index.md)
+· [Page manifest](../reports/2026-12-14-experiment-tables-lfm3-inventory-pool-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-lfm3-inventory-and-worker-pool-adoption.json)
+
 **14 December · add exact LFM3 TTL/LRU draft outcomes.**
 The matrix has **2,318 sealed attempts across 1,891
 configurations**. Eight original requests now distinguish closed

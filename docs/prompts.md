@@ -7452,3 +7452,14 @@ verified their original SHA-256 digests and Job receipts. Measured
 cache pair, LFM3 package and input-shape controls, and registered
 editor, quantization and engine comparisons in their current order.
 [Storage and queue evidence](../reports/2026-12-14-closed-native-trace-compression.md)
+
+
+## 2026-12-14 — Grade two LFM3 draft archives during cache admission
+
+Verified the two native captures and closed Job receipts. Replay used
+bounded WASI for inventory and isolated QuickJS with virtual time for
+worker-pool checks. LFM3's sixth inventory fence passed 10/10 frozen
+checks and both 18/18 transaction modes. Its worker-pool fence got 5/10
+by validating limits. The canonical matrix now has 2,320 seals across
+1,891 configurations. Keep both original output-limited outcomes and
+leave complete native replies open. [Replay and plan](../reports/2026-12-14-lfm3-inventory-and-worker-pool-drafts.md)

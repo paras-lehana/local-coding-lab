@@ -1,5 +1,12 @@
 # December articles, current leaders and next experiments
 
+**14 December · test LFM3 inventory and worker-pool drafts.**
+The late inventory block passed all ten frozen and all 36 transaction
+checks. The worker-pool block scored **5/10** on limit validation.
+Both original replies reached the output ceiling. Require a complete
+source-only reply on the native replay.
+[Exact draft results](../../../reports/2026-12-14-lfm3-inventory-and-worker-pool-drafts.md)
+
 **14 December · verify free space and the live queue.**
 Verified 184 closed request archives after lossless compression.
 E: reported **12.62 GiB** free. The first **158** Qwen4 cache admission
@@ -77,7 +84,7 @@ balances, validation precedence and request preservation after rejection.
 
 ## Current state and next run
 
-There are **58/58 native-response checkpoints**, **2,318 sealed attempts**
+There are **58/58 native-response checkpoints**, **2,320 sealed attempts**
 and **1,891 configurations**. All 58 expanded checklists retain open cases.
 The primary compact Qwen context observer recorded **474 samples**, a
 **4.91 GiB** peak against **6 GiB** required, and zero launches. The

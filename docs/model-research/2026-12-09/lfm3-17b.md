@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**14 December · recover inventory and worker-pool draft behavior.**
+A later inventory block closed at **158.781 s** and passed all ten
+frozen checks and all 36 transaction checks. The first block passed
+**2/10** frozen checks. The worker-pool block validated five limits
+and produced no callback results. Track complete source-only delivery
+with a native repeat. [Exact grades](../../../reports/2026-12-14-lfm3-inventory-and-worker-pool-drafts.md)
+
 **14 December · check TTL/LRU drafts across eight archived runs.**
 The two Q6 residency profiles closed the same malformed first fence.
 Only Q4 thinking off with the publisher sampler produced a runnable

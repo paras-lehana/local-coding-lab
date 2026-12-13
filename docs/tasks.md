@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · grade LFM3 inventory and worker-pool drafts.**
+The sixth inventory fence passed **10/10** frozen checks and both
+**18/18** transaction modes. The worker-pool draft passed **5/10**,
+all limit validation. The original streams remain output-limited.
+[Exact drafts and next comparisons](../reports/2026-12-14-lfm3-inventory-and-worker-pool-drafts.md)
+
 **14 December · reclaim disk space from verified closed traces.**
 All 184 archived requests kept their exact hashes. NTFS allocation
 fell by **36.20 MiB**, with **12.62 GiB** free at the end. The Qwen4
