@@ -1,5 +1,13 @@
 # Current model comparison
 
+**13 December · replay two archived TTL/LRU load outcomes.**
+Qwen3 0.6B Q8 raises `NameError` at the class header before any
+behavior check. Qwen3.5 2B Q6 reaches **0/34** in a separate
+source-bound diagnostic after its lock import is allowed. The
+constructor lacks the injected clock parameter, so every case stops
+before testing cache state. The original grades are preserved.
+[WASI diagnostics and controls](../reports/2026-12-13-wasi-archived-ttl-screen-diagnostics.json)
+
 **13 December · grade the screened Qwen3.5 0.8B Q4 inventory answer.**
 The exact response passed **4/10** in a separate hash-bound WASI
 diagnostic. It failed all four substantive stock/atomicity cases and
@@ -26,8 +34,8 @@ its earlier visible answer byte for byte. [Exact matched CPU pair](../reports/20
 The unchanged response ignores caller stock, compares requests against
 their own subtotal, and accepts invalid float and Boolean quantities.
 This source review adds concrete failure evidence to the screened answer.
-The original frozen verdict remains unset, and the separate isolated
-diagnostic awaits RAM. [Exact source and admission receipt](../reports/2026-12-13-qwen35-0p8b-q4-inventory-source-review.json)
+The original frozen verdict remains unset. The later WASI diagnostic
+records the behavior separately. [Exact source and admission receipt](../reports/2026-12-13-qwen35-0p8b-q4-inventory-source-review.json)
 
 **13 December ? check LFM3 Q4 file routing after discovery.**
 Both discovery routes and both eagerly exposed tool routes delivered all

@@ -97,6 +97,17 @@ the total output allowance. Keep that difference in the comparison.
 | phi4-mini-instruct-q6-cpu4k-hard2g-lab | Screened | — | — | No | [2536c2a1](2026-12-05-phi4-mini-instruct-q6-matched-three-coding.json) |
 | lab-qwen4-35b-ggml-q4km-4k-experts4 | Screened | — | — | No | [d410fa37](2026-12-06-qwen4-35b-q4-experts4-ttl3072-isolated.json) |
 
+## Later WASI replay
+
+Qwen3 0.6B Q8 fails at class definition before any fixture runs. The
+Qwen3.5 2B Q6 diagnostic allows its one reviewed lock import and runs
+all 34 fixture calls. Every call fails at the constructor because the
+model left out the injected clock argument. The original table keeps
+both scores unset. The archived Qwen3.5 0.8B Q8 control also revealed
+an annotation difference between runtimes. With postponed annotations,
+the WASI run matched the original 34 outcomes and error messages.
+[Bound replay and controls](2026-12-13-wasi-archived-ttl-screen-diagnostics.json)
+
 ## Separate evaluator diagnostics
 
 These runs preserved the original selected code and changed the

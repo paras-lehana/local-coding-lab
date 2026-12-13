@@ -2,6 +2,15 @@
 
 ## Latest status and resume order
 
+**13 December, 22:15 IST.** Replayed two screened cache answers. Qwen3
+0.6B Q8 reproduces its class-definition failure. Qwen3.5 2B Q6 scores
+0/34 in the lock-only diagnostic because the constructor omits the
+injected clock. The unchanged Qwen4 control repeats 34/34. An exact
+0.8B Q8 replay also reproduces all 34 Linux outcomes when the 3.12 guest
+postpones annotations. Keep that interpreter effect separate from model
+quality. The native admission observer remains live.
+[Exact replay and resource receipts](../../../reports/2026-12-13-wasi-archived-ttl-screen-diagnostics.json)
+
 **13 December, 22:04 IST.** Graded the screened Qwen3.5 0.8B Q4
 inventory answer in a bounded, mount-free WASI guest. It passed 4/10 in
 a separate diagnostic. The unchanged evaluator reproduced the archived

@@ -7377,3 +7377,10 @@ format and source screen remain separate. Canonical index retains all
 2,084 original seals and adds one diagnostic attempt. The compact
 native worker still waits for its reviewed RAM floor. See
 reports/2026-12-13-qwen35-0p8b-q4-inventory-wasi-diagnostic.json.
+
+13 December 22:15 IST. Reproduced Qwen3 0.6B Q8 TTL class load failure
+and independently graded Qwen3.5 2B Q6 0/34 with a lock-only source
+screen allowance. Every 2B case stops at the missing clock
+constructor argument. Qwen4 control matched 34/34. The older 0.8B
+Q8 error list matched after postponing annotations in the 3.12 guest.
+See reports/2026-12-13-wasi-archived-ttl-screen-diagnostics.json.

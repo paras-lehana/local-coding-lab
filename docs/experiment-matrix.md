@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**13 December · record the Qwen3.5 2B Q6 TTL constructor diagnostic.**
+The unchanged reply failed all 34 fixture calls at construction. The
+original screen and attempt seals are preserved. The matrix has
+**2,086 attempts across 1,887 configurations**.
+[Current tables](../reports/2026-12-13-experiment-tables-ttl-wasi-v1/index.md)
+· [Page manifest](../reports/2026-12-13-experiment-tables-ttl-wasi-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-13-ttl-wasi-matrix-adoption.json)
+
 **13 December · record the Qwen3.5 Q4 inventory WASI diagnostic.**
 The archived source passed **4/10** after review of two exact
 expressions. Its original frozen screening result is retained. The

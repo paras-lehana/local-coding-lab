@@ -1,0 +1,386 @@
+{
+  "date": "2026-12-13",
+  "scope": "Recheck two original load/screen dispositions and grade the exact 2B response with a source-bound import allowance. All executions use the same frozen TTL fixtures. Original grades are preserved.",
+  "archive_sha256": "228ceb59a64385f0359892a45f65d6102e6a8e70da11d94253cff12556b9d0f6",
+  "wasi_proof_sha256": "daa443cb30fa960fb80f6e941d3893bcb0d1c29ab3b7dfffbc57ee1952b67273",
+  "frozen_evaluator_sha256": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+  "frozen_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "profile_evidence": {
+    "qwen3-0p6b-q8": {
+      "profile_alias": "qwen3-0.6b-q8-cpu-subset16k-lab",
+      "native_request_sha256": "ddc5b1beede787cf48422fa214651d58b9be4f434e3ea44c2c4df2df044a8aa6",
+      "native_reply_sha256": "c8693d17192581473f396c275b1ec5c79639e545606badc0f2027126b1735e31",
+      "source_sha256": "c100dd04e1537b91c01e94bc6dc4560bc037b79b2b9de4cec1b75d8c6d5fcdbc",
+      "original_reply_unfenced": false,
+      "prior_report": "reports/2026-12-04-qwen3-06b-q8-cpu-subset16k-coding-pair.json",
+      "prior_report_sha256": "5ae57d0d0a8c171fc88cd5f14d54a4a9df91174e2188d41ec737281abfc5819f",
+      "outcome_sha256": "a739ffb60ecce8cb4143b4e859d9cc31511cc84494ee05e50229f3c69d536e91"
+    },
+    "qwen35-2b-q6": {
+      "profile_alias": "qwen35-2b-q6-gpu25-cpukv16k-lab",
+      "native_request_sha256": "4b84a751d162eb4dae20b0d12d564448d9fb5044aa0aa8a04783cdb22e71332f",
+      "native_reply_sha256": "720b4b6627bc0647922e2c71447cf170cb5073f58f8666f0d224e0e1831ed0b2",
+      "source_sha256": "867e90c2ce2dd52f14d545b469790533d4c07e53a0537331544f038750b87f23",
+      "original_reply_unfenced": false,
+      "prior_report": "reports/2026-12-04-qwen35-2b-q6-full12.json",
+      "prior_report_sha256": "b4b550218778f3ed77cc931f151d0e18a7617c38ee8fbf59c6a8d7f3737b76e7",
+      "outcome_sha256": "50a39f6fc1c75511a38fb4c2bc5a4169338bd8f9c8eb2656bdb7b4af0695225d"
+    },
+    "qwen35-0p8b-q8-control": {
+      "profile_alias": "qwen35-0p8b-q8-cpu0-cpukv16k-lab",
+      "native_request_sha256": "fec8a1333fa569b3121c988f1a555cfa2ccd21770b877f49b02a8d1263fd58f7",
+      "native_reply_sha256": "3c59b9584a384db1960123adbfc11f90a51edf2b43b9f0c7f5b6396cd66d4c21",
+      "source_sha256": "51cab4c5b64c1257a08e8458202617defe4303821cffe5377c168a0504bec83a",
+      "original_reply_unfenced": false,
+      "prior_report": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-full12.json",
+      "prior_report_sha256": "38c05c4c706b6041291839e02944b97e58ad5c1a5c12126c86c0ffda3cdb3db4",
+      "outcome_sha256": "b029fc05ffc0d1433bea6e937e58cfc4525318af73cec3ec785f504658e82045"
+    },
+    "qwen4-q4-control": {
+      "profile_alias": "lab-qwen4-35b-ggml-q4km-4k-experts4",
+      "native_request_sha256": "6148a684e32d3e95018bda6217e824dc58be025c571975a4a3614cf1cbe0e59d",
+      "native_reply_sha256": "0b46e36a1e54a5a626f561ca4e69c4b7fcdf1f302bc656a06203cabda39d3b06",
+      "source_sha256": "345117ddb7addc60c4ff6787cbbf6559b1c734fff8b251d92fe32777305f886b",
+      "original_reply_unfenced": false,
+      "prior_report": "reports/2026-12-06-qwen4-35b-q4-experts4-ttl_lru3072-reasoning512-isolated-grade.json",
+      "prior_report_sha256": "b0ae16ebf7153754959b8a3aceb5aa41aedda1d49573f0352c2b7c63d5e26e3f",
+      "outcome_sha256": "e190434f0c4ebe92c2fbde34dab4281ce9773d34b4cbdd3b1e0ecea96ed834ce"
+    }
+  },
+  "capabilities": {
+    "wasi_preopened_directories": 0,
+    "inherited_environment_variables": 0,
+    "inherited_network": false,
+    "tcp": false,
+    "udp": false,
+    "wasi_threads": false,
+    "mode": "stdin only with no host directories passed to guest"
+  },
+  "resource_profile": {
+    "guest_linear_memory_mib": 128,
+    "fuel": 1300000000,
+    "guest_timeout_seconds": 8,
+    "host_timeout_seconds": 20,
+    "host_sampled_working_set_stop_mib": 384,
+    "host_available_ram_stop_gib": 3
+  },
+  "original_load_or_screen": {
+    "qwen3-0p6b-q8": {
+      "error": "NameError: name 'capacity' is not defined",
+      "checks_reached": 0,
+      "behavior_score": null
+    },
+    "qwen35-2b-q6": {
+      "error": "ValueError: disallowed import",
+      "checks_reached": 0,
+      "behavior_score": null
+    }
+  },
+  "known_linux_controls": {
+    "qwen4-q4-control": {
+      "passed": 34,
+      "total": 34,
+      "all_frozen_checks_match": true
+    },
+    "qwen35-0p8b-q8-control": {
+      "initial_python312_load_error": "NameError: name 'Any' is not defined",
+      "postponed_annotations_evaluator_sha256": "8d10dc69e7853081845ee12dcdc2ff074dbac1f45e8d5d2b96b4d9832d55a869",
+      "candidate_bytes_changed": false,
+      "passed": 0,
+      "total": 34,
+      "all_frozen_results_and_error_strings_match": true,
+      "source": "https://docs.python.org/3.14/whatsnew/3.14.html#pep-649-pep-749-deferred-evaluation-of-annotations"
+    }
+  },
+  "qwen35_2b_scoped_diagnostic": {
+    "code_modified": false,
+    "evaluator_sha256": "9ee9471a248c8700edd2a0335e0c348630df8f83789868c570461e31a31a415f",
+    "allowance": "Permit threading only for the exact source digest after verifying its sole threading.Lock() call. WASI thread creation stays disabled.",
+    "conclusion": "Every fixture fails before executing cache operations because the constructor lacks the injected clock parameter.",
+    "passed": 0,
+    "total": 34,
+    "checks": [
+      {
+        "label": "invalid 0/1",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "invalid -1/1",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "invalid 1/0",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "invalid 1/-1",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 0",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 1",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 2",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 3",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 4",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 5",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 6",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 7",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 8",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 9",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 10",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 11",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 12",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 13",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 14",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 15",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 16",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 17",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 18",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 19",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 20",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 21",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 22",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 23",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 24",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 25",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 26",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 27",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 28",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      },
+      {
+        "label": "180-operation trace 29",
+        "passed": false,
+        "error": "TypeError: TTLCache.__init__() takes 3 positional arguments but 4 were given"
+      }
+    ]
+  },
+  "receipts": {
+    "qwen3-0p6b-q8": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.219,
+      "peak_sampled_working_set_bytes": 310214656,
+      "available_ram_before_bytes": 4578742272,
+      "available_ram_minimum_bytes": 4321751040,
+      "stdin_sha256": "ee3fc5b9d8c644493d1444ab1c20b9295bc26418f129cb4c5fcf46b0bffc80c1",
+      "stdout_sha256": "b244a20c24729258372cc070381c39d62726b9592ca4a1705fb7d36822514153",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "execution_fuel": 1300000000
+    },
+    "qwen35-2b-q6": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.531,
+      "peak_sampled_working_set_bytes": 309194752,
+      "available_ram_before_bytes": 4568842240,
+      "available_ram_minimum_bytes": 4235845632,
+      "stdin_sha256": "e31336a6c5d4c75b732468311850a80ccccc9a407436bfc9f7952a54c9d93fc5",
+      "stdout_sha256": "dc344a9bc0aa93e272988343faf94988b59851becc2c5cb838cf88241f6b4468",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "execution_fuel": 1300000000
+    },
+    "qwen35-0p8b-q8-control": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.296,
+      "peak_sampled_working_set_bytes": 310222848,
+      "available_ram_before_bytes": 4537401344,
+      "available_ram_minimum_bytes": 4222771200,
+      "stdin_sha256": "59e9a6ec257c2d5ebf5b45c1bf37c6a8b0dd1be22bef1065c61e757d7329897b",
+      "stdout_sha256": "fa51f9e7da892b619c9f023d9e46eac05241c18333aa5c3984d24a8707b67344",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "execution_fuel": 1300000000
+    },
+    "qwen4-q4-control": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.531,
+      "peak_sampled_working_set_bytes": 309792768,
+      "available_ram_before_bytes": 4733366272,
+      "available_ram_minimum_bytes": 4419371008,
+      "stdin_sha256": "8bcf42b18945a9b3628a0dbf90a3b60e7c1f04a285d189f8081e7305d4b13583",
+      "stdout_sha256": "134d2803321f9db6d278e702498668f23e8b7e45f10ec5844d49e4e6efd4a4e0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "execution_fuel": 5000000000
+    },
+    "0p8b-q8-postponed-annotations": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.437,
+      "peak_sampled_working_set_bytes": 310562816,
+      "available_ram_before_bytes": 4313993216,
+      "available_ram_minimum_bytes": 4037496832,
+      "stdin_sha256": "2d05b55954f2a64880cff3af54fbd31261190af4b9e352563df6f1acee3b486c",
+      "stdout_sha256": "af3465a5b804e892fcfe6017a4a2cabb8ef6ec2d4eb8f19adc668a0b9f409fe7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "execution_fuel": 5000000000
+    },
+    "lock_capability_control": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 2.937,
+      "peak_sampled_working_set_bytes": 310308864,
+      "available_ram_before_bytes": 4477227008,
+      "available_ram_minimum_bytes": 4200108032,
+      "stdin_sha256": "c764b6b792d973c1e41bc4d69c20f06b35c55a3e8f9371d7a763757e386088ca",
+      "stdout_sha256": "1473f69f0dbeeeb0db927b347a0ec167090f2efed70d3660b83dbf77b04df064",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "execution_fuel": 1300000000
+    },
+    "qwen35_2b_narrow": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.515,
+      "peak_sampled_working_set_bytes": 310525952,
+      "available_ram_before_bytes": 4704096256,
+      "available_ram_minimum_bytes": 4407222272,
+      "stdin_sha256": "7af5dd96e8a7ea5ab1d28f7326978a588a2be89536e5e9c518bb938d38404a03",
+      "stdout_sha256": "9ab525dce6d38efb595f0092401db465b590d1df4c2e3228d2345f3961c23133",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "execution_fuel": 1300000000
+    },
+    "fuel_trap_ttl-original-and-controls": {
+      "status": "exited",
+      "returncode": 3,
+      "wall_seconds": 3.547,
+      "peak_sampled_working_set_bytes": 310591488,
+      "available_ram_before_bytes": 4680777728,
+      "available_ram_minimum_bytes": 4367257600,
+      "stdin_sha256": "ffb049e10d3873c7823b331f33faddc9cf4e405bb017e5be245c0e71638830aa",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "7c3ecd5be14c0b5adbe11413e70a801de1e5dd82faa9ad7eab188a937312a133",
+      "execution_fuel": 1300000000
+    },
+    "fuel_trap_ttl-frozen-qwen4-q4-control": {
+      "status": "exited",
+      "returncode": 3,
+      "wall_seconds": 3.656,
+      "peak_sampled_working_set_bytes": 309612544,
+      "available_ram_before_bytes": 4490612736,
+      "available_ram_minimum_bytes": 4249243648,
+      "stdin_sha256": "8bcf42b18945a9b3628a0dbf90a3b60e7c1f04a285d189f8081e7305d4b13583",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "aaab8602639c4a28ae331a41ed24ff6c4c448c381a6c5e75c20c87d00af5bbcb",
+      "execution_fuel": 1300000000
+    }
+  },
+  "new_model_requests": 0
+}

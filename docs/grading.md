@@ -134,6 +134,16 @@ with a hash-bound source-screen allowance. Keep established Linux
 results for the other tasks and runtimes.
 [Runtime and unchanged-input controls](../reports/2026-12-13-qwen35-0p8b-q4-inventory-wasi-diagnostic.json)
 
+The TTL/LRU cross-check exposed a Python-version difference. Under
+CPython 3.12, a missing `Any` annotation stops one archived answer
+before fixture calls. Python 3.14 defers ordinary annotations by
+default. A separate 3.12 compilation control with postponed
+annotations reproduced all 34 saved outcomes and error messages for
+that exact answer. Record the interpreter and annotation behavior when
+comparing results. Preserve resource-limit traps as grader outcomes.
+[Exact cross-check](../reports/2026-12-13-wasi-archived-ttl-screen-diagnostics.json)
+· [Python 3.14 annotation semantics](https://docs.python.org/3.14/whatsnew/3.14.html#pep-649-pep-749-deferred-evaluation-of-annotations)
+
 ## Worker-pool settlement diagnostics
 
 Use the frozen JavaScript scorer for the existing eleven checks. The separate

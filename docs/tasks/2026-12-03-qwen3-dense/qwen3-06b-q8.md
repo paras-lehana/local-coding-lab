@@ -1,5 +1,12 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**13 December · reproduce the Q8 TTL/LRU load failure.** Its fenced
+answer declared `class TTLCache(capacity, ttl, clock)` with `capacity`
+undefined at class definition. The exact original answer reached no
+behavior checks. This confirms a load error independently from the
+Q4 file and response-format tests below.
+[Verified archive replay](../../../reports/2026-12-13-wasi-archived-ttl-screen-diagnostics.json)
+
 **13 December · replay the compact Q4 final with a typed response.**
 One `response_format` field changed. The original prompt, six source
 bodies and 384-token allowance were identical. The new response passed
