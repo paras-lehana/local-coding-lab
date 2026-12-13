@@ -44,6 +44,17 @@ source checks did not start an inference engine or download weights.
 
 ### Additions to the experiment order
 
+**13 December · add three worker-pool settlement checks.** The frozen
+grader stays first for the queued Qwen3-8B and Qwen3.5-0.8B archives.
+The separate follow-up uses the exact selected source to check pending
+peers after failure, replacement-worker completion, and a null rejection
+reason. Start the follow-up with the archived Flint pass as the reference,
+then Qwen4 CPU and Coder 14B for the independent failure modes. Keep one
+grader at a time under the original admission and namespace checks.
+The new fixture passed its authored controls on Windows. Archived model
+behavior under the new checks is pending.
+[Eight exact source reviews and author controls](../../../reports/2026-12-13-worker-pool-settlement-cross-model-review.json)
+
 **13 December 07:25 IST · measure recoverable RAM from idle bench helpers.**
 Trimmed ten verified, childless lab waiters once through creation-time
 checked Windows process handles. Their summed working sets fell by

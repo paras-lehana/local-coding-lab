@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the JavaScript grading work while RAM is tight.**
+Compared eight exact archived worker-pool replies. The new authored checks
+distinguish a delayed rejection, premature success and a dropped null
+reason. Original grades stand. Also recovered disk allocation from the new
+published table pages without removing them.
+[Source findings](../reports/2026-12-13-worker-pool-settlement-cross-model-review.json) · [Disk receipt](../reports/2026-12-13-post-indic-table-disk-recovery.json)
+
 **13 December · keep the Hindi scores with the exact weight and settings.**
 Added 11 archived translation results to the configuration table. The
 meaning rubric and original JSON contract retain separate values. One

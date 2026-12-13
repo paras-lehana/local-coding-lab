@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-13",
+  "scope": "Eight archived replies to the same frozen worker-pool prompt. Native settings vary. Source inspection only. New diagnostic executed on maintainer-authored controls.",
+  "frozen_prompt_sha256": "7e0aadc19796b6a37f431f6d88d5137b78de7ec5393716d97f24a36bbbf7fa8c",
+  "frozen_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "source_reviews": [
+    {
+      "profile": "Recursive Flint UD-IQ3_XXS",
+      "publication": "reports/2026-10-23-flint-coding.json",
+      "publication_sha256": "90317eb27f9939fbbde754ddc0cc8257fc7c2fc269a07db678f36b3b6696333e",
+      "binding": "original response hash in public receipt",
+      "request_sha256": "57e7962f9c3db49af43e8346fed959d9a1fc15f0798cdbc84f2e4503403201a3",
+      "response_sha256": "0772f7a20f6ef834001c20418434d838f21d49e3d12fc8b090527a4052b68e40",
+      "selected_source_sha256": "1c2e22bbe0b076a1f6a5086250a2dfd4b37c7350bf50b28373df1523657e919c",
+      "finish_reason": "stop",
+      "visible_characters": 2289,
+      "raw_source_only": false,
+      "request_deadline_seconds": 1200.0,
+      "output_tokens_allowed": 16384,
+      "wall_seconds": 688.1100000000006,
+      "findings": "Historical isolated 11/11. The reviewed code explicitly resolves after all successes and rejects before pending peer callbacks finish. The new checks need isolated execution.",
+      "new_isolated_results": null
+    },
+    {
+      "profile": "Qwen4-35B Q4, CPU q8 KV, reasoning cap 512",
+      "publication": "reports/2026-12-09-qwen4-q4-cpu-capped-js-pool-source-review.json",
+      "publication_sha256": "05a97cb0cc3c69e9df87859a8cedb01200d3442cce4edc09ced56236ddf372a5",
+      "binding": "original response hash in public receipt",
+      "request_sha256": "15d786422f75dcdbfcfc55556a4448ddc2af3b7aa2ef89284154fdac0f7a466c",
+      "response_sha256": "a1c6c909b5236a4dba5bef93d5c31b0026d5b21b268e442e64ebc2774fbcc7f1",
+      "selected_source_sha256": "de8d55f2326b171c3768af9799ebc7ef60fa7ec436944ff36a4b6e723f4d7a7c",
+      "finish_reason": "stop",
+      "visible_characters": 1338,
+      "raw_source_only": false,
+      "request_deadline_seconds": 1200,
+      "output_tokens_allowed": 3072,
+      "wall_seconds": 399.9689999999973,
+      "findings": "No nonempty success path resolves the outer promise. Its catch awaits every worker before rethrowing, so a forever-pending peer also prevents delivery of the first error.",
+      "new_isolated_results": null
+    },
+    {
+      "profile": "Qwen4-35B Q4, four GPU expert layers, high default",
+      "publication": "reports/2026-12-06-qwen4-35b-q4-experts4-js_pool3072.json",
+      "publication_sha256": "b62a1eb97810e51c264f9b1a6e1fdbc3487437a75bbcdcc7ed6f68029f65c3a8",
+      "binding": "original response hash in public receipt",
+      "request_sha256": "7c2369d37ded89e74e1700c998626d374c9c79ac84b568c32d92c0d73a80865c",
+      "response_sha256": "b3efd5b93eb49fa346d30ed058067cb1526052bdf80d329e5c99063b9df1b172",
+      "selected_source_sha256": null,
+      "finish_reason": "length",
+      "visible_characters": 0,
+      "raw_source_only": false,
+      "request_deadline_seconds": 1200.0,
+      "output_tokens_allowed": 3072,
+      "wall_seconds": 618.6559999999881,
+      "findings": "The output limit was reached with zero visible source. Preserve an incomplete delivery and leave behavior unscored.",
+      "new_isolated_results": null
+    },
+    {
+      "profile": "Qwen3.5-9B Q4",
+      "publication": "reports/2026-12-03-qwen35-9b-q4-pool-post-review.json",
+      "publication_sha256": "0ded5c12fbdec0a721e89953e25ab98ce2c15f4ef709c92bdfaa68d2355a0870",
+      "binding": "selected original source hash in public receipt",
+      "request_sha256": "224e1c43e79f8a9d7e9b28caa84e26b9f7a5205ceb9e1c7ddbc38402945c2ba3",
+      "response_sha256": "b2d0caa452a063bf60b33090868106b317c25ac0403523213b9cba87e9b76d18",
+      "selected_source_sha256": "0fb0c2e158ecfae372d0ab2a1778e35973e4c6ae0e9fed0df9fe1de1a4f9731d",
+      "finish_reason": "stop",
+      "visible_characters": 1592,
+      "raw_source_only": true,
+      "request_deadline_seconds": 1200.0,
+      "output_tokens_allowed": 2048,
+      "wall_seconds": 308.39100000000326,
+      "findings": "The original source-only answer rejects synchronous scalar returns because it calls .then directly, and its nonempty success path never invokes the resolver. Both effects were already observed in the older isolated follow-up.",
+      "new_isolated_results": null
+    },
+    {
+      "profile": "Gemma 3 4B QAT",
+      "publication": "reports/2026-12-07-gemma3-4b-qat-js-pool-liveness.json",
+      "publication_sha256": "34bd97cfc1c1edf0508a862ed659f0b605fb9a02bfc84ff1e7557929682a987f",
+      "binding": "original response hash in public receipt",
+      "request_sha256": "83cc7c5b6d631636dd8c94c53aadb1adb315fc52feae3f9b8a003019ad3fe8fc",
+      "response_sha256": "fc26e6faf48c5c54f9f23005654a288f315be99c870fbcdb41a6d20aff9b1ae7",
+      "selected_source_sha256": "713e249e687da1857676a2ceef6666d43967455c8bfc00c08b99a4a2e73426aa",
+      "finish_reason": "stop",
+      "visible_characters": 1605,
+      "raw_source_only": false,
+      "request_deadline_seconds": 281.95300000000134,
+      "output_tokens_allowed": 2048,
+      "wall_seconds": 20.125,
+      "findings": "Only the empty case calls resolve. The finally block schedules another item after rejection and both workers can schedule the same index. Historical bounded diagnostic 8/11.",
+      "new_isolated_results": null
+    },
+    {
+      "profile": "Qwen2.5-Coder-14B Q4",
+      "publication": "reports/2026-12-10-qwen25-coder14-ws8p5-worker-pool-source-review.json",
+      "publication_sha256": "f6e95a70747764b730108ee6a9998f0267179bc46028d51aa416c758bb6516b9",
+      "binding": "original response hash in public receipt",
+      "request_sha256": "6aa9e34db5190f282a092b5d1338b2ad3478053ce34439d065dfb012d0e9e15f",
+      "response_sha256": "81487fceef3fb59ff6d39e271ebf0333ee3a01b37ca1d850304ade11bdd4f348",
+      "selected_source_sha256": "a075a9a6769184962f8fe6a0e72542fdc26673ec386765044d6d421388f92136",
+      "finish_reason": "stop",
+      "visible_characters": 925,
+      "raw_source_only": false,
+      "request_deadline_seconds": 1200,
+      "output_tokens_allowed": 3072,
+      "wall_seconds": 135.48500000000058,
+      "findings": "Recursive refills are detached from the initial Promise.all, so the caller may receive a partially populated array. The truthy error sentinel can ignore a null reason.",
+      "new_isolated_results": null
+    },
+    {
+      "profile": "Qwen3-8B Q4, GPU37",
+      "publication": "reports/2026-12-13-qwen3-8b-worker-pool-source-and-grade-queue.json",
+      "publication_sha256": "82bdbd4493c6e28acee5b010d5128dc7c0a10b7581cafd9cd1dd00387da2db4d",
+      "binding": "original response hash in public receipt",
+      "request_sha256": "1b50db1767d281f0a85cf841107e14302bebbaa3d17fc3e3e0f6ccded224c12a",
+      "response_sha256": "b8e73b3da30c5ee4fe89c2ede4843d386c76530dc3ddf4d15751d3cd688b05a6",
+      "selected_source_sha256": "35ce3b5a680946b3242365b60aca3936b3cb8dc429db5426fc7a214952f73030",
+      "finish_reason": "stop",
+      "visible_characters": 1025,
+      "raw_source_only": false,
+      "request_deadline_seconds": 290.765999999996,
+      "output_tokens_allowed": 2048,
+      "wall_seconds": 2.9689999999973224,
+      "findings": "The callback parameter is absent and the promise has no success resolution. Runtime grade remains open.",
+      "new_isolated_results": null
+    },
+    {
+      "profile": "Qwen3.5-0.8B Q8, CPU",
+      "publication": "reports/2026-12-13-qwen35-0p8b-worker-pool-source-and-grader-admission.json",
+      "publication_sha256": "c4e27b9e638ea89d6d1a39bcebe27c5846295a84c42480a90a98741b2b8a44a0",
+      "binding": "original response hash in public receipt",
+      "request_sha256": "a4bdc03f24a7680c071752f61ac3fb6bc4ce113cbf7d9986f2ef3afa51456801",
+      "response_sha256": "47789086cf5ddf60f61a4b55146df690a367c02ffad200745ecae805e3d4719a",
+      "selected_source_sha256": "4ac11a6c7cd771391bcd242c4c73bef98541c80f90f3a2a1a2060abc97dbed55",
+      "finish_reason": "stop",
+      "visible_characters": 1798,
+      "raw_source_only": false,
+      "request_deadline_seconds": 1200.0,
+      "output_tokens_allowed": 2048,
+      "wall_seconds": 31.625,
+      "findings": "The loop accumulates callbacks without invoking them. The Infinity path grows collections without advancing the item index. Historical heap exhaustion remains an unscored execution.",
+      "new_isolated_results": null
+    }
+  ],
+  "new_diagnostic": {
+    "fixture": "benchmarks/checks/js-pool-settlement-v1.cjs",
+    "fixture_sha256": "c3469a2a04041466957400136c730713c97284818fd886ccfd23a925f08b0313",
+    "controls": "tests/js_pool_settlement_controls.cjs",
+    "controls_sha256": "dcd425387a05fbe213dbf3f9f3333bbb1f83527d0b99bfc4ce30d3c3d553cc3a",
+    "control_receipt_sha256": "e66792c44fa53d3b4de30c5693c556d77915e471b2b45b8ca739620627a73c9e",
+    "result": {
+      "runtime": "v24.14.0",
+      "arms": [
+        {
+          "name": "strict-wait-and-fail-fast",
+          "expected": [
+            true,
+            true,
+            true
+          ],
+          "checks": [
+            {
+              "name": "reject-before-unresolved-peer-finishes",
+              "passed": true
+            },
+            {
+              "name": "wait-for-replacement-worker",
+              "passed": true
+            },
+            {
+              "name": "preserve-null-rejection-and-stop",
+              "passed": true
+            }
+          ]
+        },
+        {
+          "name": "wait-for-all-peers-on-error",
+          "expected": [
+            false,
+            true,
+            true
+          ],
+          "checks": [
+            {
+              "name": "reject-before-unresolved-peer-finishes",
+              "passed": false,
+              "reason": "the first rejection did not reach the caller while a peer was pending"
+            },
+            {
+              "name": "wait-for-replacement-worker",
+              "passed": true
+            },
+            {
+              "name": "preserve-null-rejection-and-stop",
+              "passed": true
+            }
+          ]
+        },
+        {
+          "name": "detached-refill",
+          "expected": [
+            true,
+            false,
+            true
+          ],
+          "checks": [
+            {
+              "name": "reject-before-unresolved-peer-finishes",
+              "passed": true
+            },
+            {
+              "name": "wait-for-replacement-worker",
+              "passed": false,
+              "reason": "the pool settled while its replacement worker was pending"
+            },
+            {
+              "name": "preserve-null-rejection-and-stop",
+              "passed": true
+            }
+          ]
+        },
+        {
+          "name": "discard-null-rejection",
+          "expected": [
+            true,
+            true,
+            false
+          ],
+          "checks": [
+            {
+              "name": "reject-before-unresolved-peer-finishes",
+              "passed": true
+            },
+            {
+              "name": "wait-for-replacement-worker",
+              "passed": true
+            },
+            {
+              "name": "preserve-null-rejection-and-stop",
+              "passed": false,
+              "reason": "the pool did not preserve the first rejection reason"
+            }
+          ]
+        }
+      ]
+    },
+    "archived_model_replies_executed": 0,
+    "original_grades_changed": 0
+  }
+}

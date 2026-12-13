@@ -1,5 +1,16 @@
 # Current model comparison
 
+**13 December · separate worker-pool delivery from promise settlement.**
+Eight archived requests contain the exact same user prompt. Original Flint
+passed the historical **11/11** isolated checks. Qwen4 CPU with bounded
+reasoning delivered JavaScript whose success promise never resolves and
+whose failure can get stuck waiting for a pending peer. Coder 14B can return
+before replacement workers complete. Gemma 3 4B scored **8/11** in its
+bounded follow-up. The uncapped Qwen4 GPU arm reached its output cap with
+zero visible code. Three new checks distinguished the authored failure modes
+without changing any model grade.
+[Source and response pins](../reports/2026-12-13-worker-pool-settlement-cross-model-review.json)
+
 **13 December · recover the Qwen3-1.7B Indic configuration.** Its original
 Q6 GPU16K translation scored **6/6** on the Codex meaning rubric and failed
 strict JSON. The archived request and startup-profile pins establish the

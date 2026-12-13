@@ -104,6 +104,25 @@ This correction was made during the 15 October campaign: original results are
 retained, unchanged candidates were rerun, and the report identifies affected
 scores. The positive control includes leading line/block comments.
 
+## Worker-pool settlement diagnostics
+
+Use the frozen JavaScript scorer for the existing eleven checks. The separate
+settlement fixture adds three post-review cases with controlled promises.
+Verify that an observed rejection reaches the caller while another worker is
+still pending, that success waits for a replacement worker, and that a null
+rejection stops scheduling and reaches the caller intact.
+
+```powershell
+node tests/js_pool_settlement_controls.cjs
+```
+
+That command runs only maintainer-authored controls. Keep reviewed model
+source within the existing Linux namespace and process limits when applying
+the fixture. Give the diagnostic its own result and retain the original
+checker, score, deadline and closure record.
+[Fixture](../benchmarks/checks/js-pool-settlement-v1.cjs)
+· [Control outcomes and archived inputs](../reports/2026-12-13-worker-pool-settlement-cross-model-review.json)
+
 ## Failed-read recovery saves
 
 Review the exact `retry.saved.py` produced by the private editor trial.

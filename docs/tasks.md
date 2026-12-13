@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · distinguish worker-pool completion and failure modes.**
+Matched eight archived requests to the original frozen prompt and reviewed
+their exact source or terminal state. Added separate tests for a stalled peer
+after failure, a detached replacement worker, and a null rejection. The
+positive control and three targeted negatives behaved as expected. Compressed
+the 50 newly published table pages with byte-for-byte verification, reclaiming
+**16.28 MiB** of allocation. Native tests and new isolated grades remain open.
+[Worker-pool findings](../reports/2026-12-13-worker-pool-settlement-cross-model-review.json) · [Disk receipt](../reports/2026-12-13-post-indic-table-disk-recovery.json)
+
 **13 December · add the eleven archived translation results to the matrix.**
 Retained **1,722** earlier attempt seals and every selected grade. The table
 now includes **1,733** snapshots and **1,811** configurations, including
