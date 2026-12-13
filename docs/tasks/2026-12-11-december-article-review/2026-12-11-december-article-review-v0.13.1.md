@@ -901,6 +901,23 @@ official T2 and derived control. At staging closure E: had **4.49 MiB**
 above the existing reserve. Recheck RAM, disk and startup behavior before
 the first model load. [Exact staging and allocation checks](../../../reports/2026-12-13-qwen4-official-t3-single-arm-staged.json)
 
+**13 December · all three recurrence artifacts are locally staged.**
+Reversible compression of six inactive static libraries raised free space
+enough to retain the official T2, official T3, and separately named T3-derived
+T2 control. The official T2 preserves its 26 learned tensors and selects
+two passes in the metadata and info tensor. The derived T2 matches the
+independent prior file digest. Retain one native engine at a time and the
+matched stock one-pass startup. Then test official T2/T3 and the separate
+same-coefficient pair. Zero requests or scores changed in this staging step.
+[Artifact verification and disk receipts](../../../reports/2026-12-13-qwen4-recurrence-three-adapters-staged.json)
+
+**13 December · advance the compact precision queue.** Qwen3.5-0.8B Q8
+completed its two-hour admission window without a model request.
+Available RAM peaked at **3.04 GiB** in 900 samples. The frozen coding
+observer consumed the exact Q6 and Q8 terminal receipts and is
+sampling for its own admission. Keep both quant qualifications open.
+[Terminal and handoff pins](../../../reports/2026-12-13-qwen4-recurrence-three-adapters-staged.json)
+
 ## Ranking and current position
 
 | Rank or metric | Lead in the recorded workload | Limit |

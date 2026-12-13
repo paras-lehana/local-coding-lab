@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-13",
+  "scope": "Retain the official two-pass, official three-pass and same-coefficient two-pass Qwen4 recurrence arms on the Windows disk",
+  "existing_release_archive_retained": {
+    "name": "looped-qwen4-llama-win-x64-cpu.zip",
+    "sha256": "c544da42ca62b912057be1311501fdace512a87bba099fb85c6fc9b97ae24cf6"
+  },
+  "reversible_disk_recovery": {
+    "first_pass": {
+      "date_local": "2026-12-13T09:11:25.457342+05:30",
+      "scope": "Reversible Windows compression of named inactive static-link intermediates only",
+      "existing_reserve_bytes": 13421772800,
+      "initial_free_bytes": 13425721344,
+      "final_free_bytes": 13512511488,
+      "observed_volume_recovery_bytes": 86790144,
+      "allocation_recovery_bytes": 86779078,
+      "items": [
+        {
+          "relative_to_build": "tandem-v060-win-pair/tb/tools/server/server-context.lib",
+          "logical_bytes": 33829774,
+          "sha256": "c93109c2449905f5f23a35d41bde569e8d2f3092a910dded85af8a1998cc56e6",
+          "file_identity_preserved": true,
+          "single_link": true,
+          "allocation_before_bytes": 33829774,
+          "allocation_after_bytes": 10993664,
+          "volume_before_bytes": 13425721344,
+          "volume_after_bytes": 13448560640,
+          "compact_exit_code": 0
+        },
+        {
+          "relative_to_build": "tandem-v060-win-pair/tb/common/llama-common.lib",
+          "logical_bytes": 31842724,
+          "sha256": "9b4ab1c8287c07a2dc5a2fd78849bd2b67610b1da4d6a1a23b720cdb222dd473",
+          "file_identity_preserved": true,
+          "single_link": true,
+          "allocation_before_bytes": 31842724,
+          "allocation_after_bytes": 8048640,
+          "volume_before_bytes": 13448560640,
+          "volume_after_bytes": 13472358400,
+          "compact_exit_code": 0
+        },
+        {
+          "relative_to_build": "dhir-4e70a3aa6f6f/build-cuda135/tools/server/server-context.lib",
+          "logical_bytes": 29796320,
+          "sha256": "9317b92881fcb2de24b3a8bd657549606eae12ad288821b6e38804d497329d75",
+          "file_identity_preserved": true,
+          "single_link": true,
+          "allocation_before_bytes": 29796320,
+          "allocation_after_bytes": 9732096,
+          "volume_before_bytes": 13472358400,
+          "volume_after_bytes": 13492424704,
+          "compact_exit_code": 0
+        },
+        {
+          "relative_to_build": "dhir-4e70a3aa6f6f/build-cpu/tools/server/server-context.lib",
+          "logical_bytes": 29796276,
+          "sha256": "28e2b5b2d04a2498d49279b83a30decf347775ae5958151b33c9210bf6c8a247",
+          "file_identity_preserved": true,
+          "single_link": true,
+          "allocation_before_bytes": 29796276,
+          "allocation_after_bytes": 9711616,
+          "volume_before_bytes": 13492424704,
+          "volume_after_bytes": 13512511488,
+          "compact_exit_code": 0
+        }
+      ],
+      "models_retired": 0,
+      "runtime_binaries_changed": 0,
+      "new_native_requests": 0
+    },
+    "second_pass": {
+      "initial_free_bytes": 13465829376,
+      "ending_free_bytes": 13508665344,
+      "reserve_bytes": 13421772800,
+      "observed_volume_recovery_bytes": 42835968,
+      "allocation_recovery_bytes": 42827972,
+      "files": [
+        {
+          "relative_to_build": "dhir-4e70a3aa6f6f/build-cpu/common/llama-common.lib",
+          "logical_bytes": 28700770,
+          "sha256": "b97e656a143d3f47d7299dfdbbdec09bc69a915c9c53338756c34436f2fe9baa",
+          "file_identity_preserved": true,
+          "volume_before_bytes": 13465829376,
+          "volume_after_bytes": 13487247360,
+          "allocation_before_bytes": 28700770,
+          "allocation_after_bytes": 7286784
+        },
+        {
+          "relative_to_build": "dhir-4e70a3aa6f6f/build-cuda135/common/llama-common.lib",
+          "logical_bytes": 28700770,
+          "sha256": "b97e656a143d3f47d7299dfdbbdec09bc69a915c9c53338756c34436f2fe9baa",
+          "file_identity_preserved": true,
+          "volume_before_bytes": 13487247360,
+          "volume_after_bytes": 13508665344,
+          "allocation_before_bytes": 28700770,
+          "allocation_after_bytes": 7286784
+        }
+      ],
+      "runtime_binaries_changed": 0,
+      "models_retired": 0
+    },
+    "sum_of_observed_window_gains_bytes": 129626112,
+    "combined_compacted_static_link_intermediates": 6,
+    "model_weights_or_runtime_binaries_modified": 0
+  },
+  "staged_files_independently_rehashed": {
+    "official_t3": {
+      "name": "qwen4-official-t3-subset.gguf",
+      "bytes": 46991552,
+      "sha256": "60ebc516b64dc6845f2a6b21e2dbb5e2488c2988e460e8fbca44ca322654b5ab"
+    },
+    "official_t2": {
+      "name": "qwen4-official-t2-subset.gguf",
+      "bytes": 46663872,
+      "sha256": "8dd687472470ccb93b7b79f4e62fc603a0ee3595db673aa8e570a331883d05b7"
+    },
+    "same_coefficient_t2": {
+      "name": "qwen4-derived-t2-from-t3.gguf",
+      "bytes": 46663840,
+      "sha256": "7eb06566965f97f0da013505c3f9acb91f7d7c4b2898717fb3a57a855fc11a4c"
+    },
+    "cpu_executable": {
+      "name": "llama-server.exe",
+      "bytes": 14788096,
+      "sha256": "65cda858b579350aad4b2ec0864e588ab134dc34d857369e231ab1ab80b9f2d4"
+    }
+  },
+  "official_t2_stage": {
+    "date": "2026-12-13",
+    "scope": "Official Qwen4 two-pass arm, verified source-only GGUF subset, engine stays in archive",
+    "release_archive_sha256": "c544da42ca62b912057be1311501fdace512a87bba099fb85c6fc9b97ae24cf6",
+    "release_full_gguf_sha256": "a9388bb7be806a0546b0605c7af93645a4a04b32b22c8593b1c96d9e37136dd0",
+    "reserve_bytes": 13421772800,
+    "scratch_margin_bytes": 0,
+    "minimum_free_bytes": 13454757888,
+    "initial_free_bytes": 13512499200,
+    "model_requests": 0,
+    "disposition": "staged-official-two-pass-adapter-only",
+    "status": "artifacts-only",
+    "verified_files": {
+      "qwen4-official-t2-subset.gguf": {
+        "bytes": 46663872,
+        "sha256": "8dd687472470ccb93b7b79f4e62fc603a0ee3595db673aa8e570a331883d05b7",
+        "allocated_bytes": 46663872
+      }
+    },
+    "verified_tensor_payloads": 27,
+    "container_and_info_default_set_to_two": true,
+    "official_learned_payloads_unchanged": 26,
+    "source_other_pass_omitted_tensor_count": 26,
+    "final_free_bytes": 13465833472,
+    "runtime_started": false,
+    "archive_retained": true
+  },
+  "derived_t2_stage": {
+    "filename": "qwen4-derived-t2-from-t3.gguf",
+    "output_bytes": 46663840,
+    "output_sha256": "7eb06566965f97f0da013505c3f9acb91f7d7c4b2898717fb3a57a855fc11a4c",
+    "previous_derivation_sha256_matched": true,
+    "verified_tensor_count": 27,
+    "learned_tensors_from_official_t3_first_repeated_pass": 26,
+    "default_passes": 2,
+    "core_range_half_open": [
+      12,
+      28
+    ],
+    "reserve_bytes": 13421772800,
+    "free_after_bytes": 13461987328,
+    "stage_receipt_recovery": "The first writer published the verified file and then queried the old temporary path. Reopened the retained file directly and verified its full prior SHA-256 and GGUF directory.",
+    "native_load_attempts": 0
+  },
+  "benchmark_comparisons": [
+    "One pass on the same release executable and base Qwen4 with drafting off establishes the plain control.",
+    "Official two-pass versus official three-pass compares two trained configurations.",
+    "Derived two-pass versus official three-pass holds the original T3 weights and first repeated-pass coefficients fixed. Both use the same base and recorded runtime switches."
+  ],
+  "native_load_attempts": 0,
+  "benchmark_score_changes": 0,
+  "parallel_compact_qwen_queue_handoff": {
+    "compact_qwen3_5_0_8b_q8_native_admission": {
+      "outcome": "capacity-deferred",
+      "native_requests": 0,
+      "maximum_available_ram_bytes": 3262656512,
+      "sample_count": 900,
+      "minimum_available_ram_bytes": 6442450944,
+      "ram_eligible_samples": 0,
+      "terminal_sha256": "75df8cd845704a4f90f5006afd654744175381f1fcc7933670e985c40c11869e",
+      "samples_sha256": "09ebfaa6ae2013e71768f3098c3ceb5b932da460950a9d463f6b62903c6a0c8b",
+      "first_sample_local": "2026-12-13T07:14:49.630338+05:30",
+      "last_sample_local": "2026-12-13T09:14:43.012875+05:30"
+    },
+    "next_frozen_coding_observer": {
+      "accepted_predecessors_sha256": "ed8e06fa24b4ed50ef32b152f67b6d7a3c0ce5ca59883e9e3ae22458d6735f87",
+      "q6_and_q8_status_at_handoff": "neither quant qualified",
+      "admission_samples_at_verification": 15,
+      "latest_sample_at_verification": {
+        "available_ram_bytes": 2463817728,
+        "available_commit_bytes": 16576557056,
+        "time": "2026-12-13T09:16:46.156833+05:30"
+      },
+      "state": "Observer process verified live and sampling its own capacity interval",
+      "native_requests_at_verification": 0
+    }
+  }
+}

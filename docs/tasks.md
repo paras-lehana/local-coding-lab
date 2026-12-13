@@ -1,5 +1,17 @@
 # Task log — Local Coding Lab
 
+**13 December · stage all three Qwen4 recurrence adapters.**
+NTFS compression recovered about **123.6 MiB** across six inactive
+Tandem and Dhir link libraries. Their file identities and SHA-256 hashes
+were unchanged. The official T2 and the derived same-coefficient T2 now
+sit alongside the verified official T3 and CPU executable. All four staged
+files were rehashed. Native inference remains pending.
+The parallel Qwen3.5-0.8B Q8 qualification expired with **0 requests**
+and a **3.04 GiB** peak across 900 samples against the **6 GiB** gate.
+The frozen coding observer accepted the two non-qualifying predecessors
+and opened its own admission window.
+[Exact disk and artifact receipts](../reports/2026-12-13-qwen4-recurrence-three-adapters-staged.json)
+
 **13 December · stage the official Qwen4 three-pass arm in plain files.**
 The CPU binary and source-only T3 GGUF fit after the earlier compressed
 attempts reached the space guard. Verified all 27 tensor payloads and both

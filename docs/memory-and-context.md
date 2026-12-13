@@ -1,5 +1,13 @@
 # RAM, VRAM, quantization and context
 
+**13 December · recover disk allocation from inactive link outputs.** Six
+named Tandem and Dhir static libraries retained the same SHA-256 hashes and
+file identities after NTFS compression. The two measured volume gains
+totaled **123.6 MiB**. That space admitted both Qwen4 two-pass adapters.
+After staging the depth control, E: was **38.35 MiB** above the existing
+reserve. No model weights, running binaries or owner apps were changed.
+[Exact file and volume receipts](../reports/2026-12-13-qwen4-recurrence-three-adapters-staged.json)
+
 **13 December · recover disk headroom for the compact cohort.** After the
 Q4 acquisition, E: had 9.34 MiB above the benchmark disk floor. NTFS
 compression of 517 published Markdown and CSV pages raised that margin

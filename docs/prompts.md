@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · prepare the official and depth-only recurrence comparisons.**
+Recovered disk space from inactive build intermediates with reversible
+compression. Staged both T2 configurations and verified them against their
+independent identities.
+[Reproducible stage and storage measurements](../reports/2026-12-13-qwen4-recurrence-three-adapters-staged.json)
+
 **13 December · stage a single official Qwen4 recurrence arm.**
 Kept the full release archive, rebuilt the smaller T3 container from its
 unaltered tensor payloads and staged the matching CPU executable.

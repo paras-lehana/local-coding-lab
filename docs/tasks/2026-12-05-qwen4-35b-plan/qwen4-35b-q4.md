@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · retain the Windows recurrence comparison files.** The
+official two-pass adapter keeps all 26 release weight payloads. Its default
+and configuration tensor select two passes. The separate same-coefficient
+T2 control reproduces the earlier SHA-256 from the first T3 repeated pass.
+The official T3 and released CPU executable remain verified alongside both.
+Native startup and quality checks stay open. [Exact ready artifacts](../../../reports/2026-12-13-qwen4-recurrence-three-adapters-staged.json)
+
 **13 December · stage a single official Windows recurrence arm.** The
 released CPU executable and a **46,991,552-byte** T3 GGUF subset passed
 exact SHA-256 and tensor checks. The subset retains the 26 original
