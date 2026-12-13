@@ -87,3 +87,8 @@ answer and original deadline. The archived Qwen4 and Gemma results
 reproduced. Both compact request layouts also passed an authored replay
 using Qwen4 archive bytes. The compact models still need native image
 requests. [Grader and observer verification](2026-12-13-screenshot-grader-and-compact-postflight.json)
+
+The subsequent Q8 review-path repair re-registered the vision worker and
+its grader. The earlier receipt documents the original waiting processes.
+Use the new queue receipt for the current plan hashes.
+[Queue recovery](2026-12-13-qwen35-0p8b-q4-rotation-and-queue-recovery.json)

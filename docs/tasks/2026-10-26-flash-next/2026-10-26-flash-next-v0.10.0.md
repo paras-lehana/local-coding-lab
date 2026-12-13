@@ -57,6 +57,13 @@ acceptance rate nor a downloaded draft file is a measured speedup. Release
 gains are hardware-specific and final0.1.59packages were not remeasured by the
 publisher; see [release notes](https://github.com/Niko1221/Strata/releases/tag/v0.2.13).
 
+**13 December · rotate the exact tuned draft pack.** The idle legacy copy
+freed 339,694,592 bytes of allocation for the compact Qwen Q4 arm. The full
+local hash matched Strata's published release, and the first and last
+64 KiB matched the downloadable asset. The vocabulary, license and notice
+remain. Restore the pinned pack before running the open draft-on/off
+comparison. [Rotation and restore evidence](../../../reports/2026-12-13-qwen35-0p8b-q4-rotation-and-queue-recovery.json)
+
 Other prepared controls include graph capture, prefill, larger residency,
 expert-cache count, CPU KV and KV types, worker count and native effort.
 The exact failed resident3/capture arm is excluded from automatic replay.

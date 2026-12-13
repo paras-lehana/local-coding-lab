@@ -25,6 +25,14 @@ reports**. **Zero expanded checklists are complete.**
 
 ### Additions to the experiment order
 
+**13 December 06:08 IST · repair the compact queue and add Q4.** The Q8
+launch would have looked for Q6's review receipt. A simulated handoff
+verified the corrected Q8 scope, and the dependent observers were
+re-registered before dispatch. The Q6 gate kept sampling through the
+handoff. The Q4 download is fully verified and follows the Indic tests
+with the same CPU, slot and KV settings for the first five prompts.
+[Current queue and precision evidence](../../../reports/2026-12-13-qwen35-0p8b-q4-rotation-and-queue-recovery.json)
+
 **13 December 05:15 IST · handoff to the compact lane.** The leading
 Qwen4, Qwen3, LFM3 and worker-pool observer closed with zero launches.
 Available RAM peaked at 3.2842 GiB. All four remain open. Qwen3.5-0.8B

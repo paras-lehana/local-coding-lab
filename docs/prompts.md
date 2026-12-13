@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · keep the quantization comparison moving.** Rechecked
+memory and found no loaded model to release. Restored disk headroom with
+one exact, recoverable draft rotation. Verified the Q4 model and all 18
+request payloads against Q6 and Q8 except their aliases. Replaced the
+dependent queue after verifying the Q8 review-path correction. Native
+admission still depends on available memory.
+[Verified rotation and handoff](../reports/2026-12-13-qwen35-0p8b-q4-rotation-and-queue-recovery.json)
+
 **13 December · continue the model and settings checklist.** The compact
 vision queue still waits on RAM. The offline grader verified both archived
 models and all four bound compact request layouts using authored replay.

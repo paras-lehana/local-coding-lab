@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · acquire compact Q4 and correct the Q8 launch handoff.**
+Rotated one hash-verified, restorable Strata draft asset. The compact Q4
+transfer verified all **532,517,120 bytes**. Its tokenizer and tensor shapes
+match Q6 and Q8. Corrected the Q8 observer to read its own review receipt
+and verified the binding without launching a model. Archived and replaced
+the dependent waiting jobs. The Q6 lead remains live, and Q4 follows the
+Indic and bounded-thinking cohort.
+[Artifact, restore path and current queue](../reports/2026-12-13-qwen35-0p8b-q4-rotation-and-queue-recovery.json)
+
 **13 December · automate scoring after the queued screenshot runs.**
 The offline grader reproduced all four original Qwen4 and Gemma cases.
 Four authored replays verified the exact Q6 and Q8 request bindings and

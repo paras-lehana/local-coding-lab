@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-13",
+  "scope": "Qwen3.5-0.8B matched Q4 acquisition and repair of the compact qualification handoff",
+  "artifact": {
+    "model_repo": "unsloth/Qwen3.5-0.8B-GGUF",
+    "model_revision": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+    "model_url": "https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF/resolve/6ab461498e2023f6e3c1baea90a8f0fe38ab64d0/Qwen3.5-0.8B-Q4_K_M.gguf",
+    "model_file": "Qwen3.5-0.8B-Q4_K_M.gguf",
+    "model_sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517",
+    "model_bytes": 532517120,
+    "model_prefix_sha256": "2b4b6f5802afcd159aa0cdaee1ca08567ea83376c49331f1fed630c5d18d0d8a",
+    "matched_headers": {
+      "matching_tensor_names_and_shapes": 320,
+      "matching_graph_fields": 18,
+      "identical_tokenizer_records": {
+        "tokenizer.ggml.model": {
+          "bytes": 44,
+          "sha256": "0f384efcbf1157be6c063ea506f81e0afa58f71c1ebde0c4f13952b45f2a37a3"
+        },
+        "tokenizer.ggml.pre": {
+          "bytes": 44,
+          "sha256": "031e77b9847190f73c1a2923c2991467f9427a3a04d3e8a1b6c6ca9b677fa44b"
+        },
+        "tokenizer.ggml.tokens": {
+          "bytes": 4853403,
+          "sha256": "6ec5119ca7c8702c28533db65cefad03bc55c382b3c236b5e2779bd7ce5ebefb"
+        },
+        "tokenizer.ggml.token_type": {
+          "bytes": 993329,
+          "sha256": "0706e6f285ddfec41056cf955bb3c73e166a10158ee626761b8471aae8f6fe38"
+        },
+        "tokenizer.ggml.merges": {
+          "bytes": 5086413,
+          "sha256": "a724f2937fb1adcf8ad4d6c2461d6b10a94847182cc2d1ffedd8f5d8082512be"
+        },
+        "tokenizer.ggml.eos_token_id": {
+          "bytes": 43,
+          "sha256": "373e663094405f7d0138ad438f7ee0e8b2d405c7703d9c6b3dfd7323e80662dd"
+        },
+        "tokenizer.ggml.padding_token_id": {
+          "bytes": 47,
+          "sha256": "3957e9d683803c235f5e45412f6be56b062ce2a7ad1b71d3b457b2f1f72e1883"
+        },
+        "tokenizer.chat_template": {
+          "bytes": 7859,
+          "sha256": "c7e9ff68c6246371a93bfa7735783ebe7394446d3913049456aff9393a72a253"
+        }
+      },
+      "headers": {
+        "Q4_K_M": {
+          "general.file_type": 15,
+          "metadata_end_bytes": 10943082,
+          "tensor_data_start": 10961920
+        },
+        "Q6_K": {
+          "general.file_type": 18,
+          "metadata_end_bytes": 10943082,
+          "tensor_data_start": 10961920
+        },
+        "Q8_0": {
+          "general.file_type": 7,
+          "metadata_end_bytes": 10943082,
+          "tensor_data_start": 10961920
+        }
+      },
+      "quant_tensor_type_counts": {
+        "Q4_K_M": {
+          "0": 133,
+          "14": 17,
+          "12": 98,
+          "13": 36,
+          "8": 36
+        },
+        "Q6_K": {
+          "0": 133,
+          "14": 133,
+          "8": 54
+        },
+        "Q8_0": {
+          "0": 133,
+          "8": 187
+        }
+      }
+    },
+    "full_hash_verified": true,
+    "transfer_and_verification_seconds": 57.25,
+    "free_after_transfer_bytes": 13467295744,
+    "required_disk_floor_bytes": 13455327232
+  },
+  "rotation": {
+    "draft_release": "https://github.com/Niko1221/Strata/releases/tag/v0.2.12",
+    "draft_restore_url": "https://github.com/Niko1221/Strata/releases/download/v0.2.12/qwen3.8-flash-next-dflash2.strata1.q4_0-selq4.pack",
+    "draft_asset_id": 720150413,
+    "draft_relative_path": "Strata-data/dflash2-0159-lab/qwen3.8-flash-next-dflash2.strata1.q4_0-selq4.pack",
+    "draft_bytes": 339694592,
+    "draft_sha256": "4df2e5ab2b47c064afbe662e16e4f06569877125c2d0e2123a4ac755266c664c",
+    "draft_remote_ranges": [
+      {
+        "first": 0,
+        "last": 65535,
+        "sha256": "72c08f64a42e9f8326bd347b0c82a1cd832236586aedfcd1d23978ce44c27134"
+      },
+      {
+        "first": 339629056,
+        "last": 339694591,
+        "sha256": "91a3eb4f154881f5fa4c94235d06bd8a1744aca820394622430d221f463b8ee9"
+      }
+    ],
+    "draft_disposition": "Retain historical preparation and restore the exact pack before its matched draft-on/off trial.",
+    "draft_native_accuracy_pending": true,
+    "disk_free_before_bytes": 13660127232,
+    "rotation": {
+      "deleted": true,
+      "preserved_neighbor_files": 3,
+      "free_after_bytes": 13999820800
+    }
+  },
+  "acquisition_receipt_sha256": "c5a82c4bd41d191b9745670c12af9316f2ae231718979d56272ccfa279f323a1",
+  "q8_repair": {
+    "failure": "The Q8 wrapper left the shared launch observer's review path set to Q6.",
+    "validation": "Simulated admission verifies Q8 launch review and receipt lookup use the same Q8 directory.",
+    "original_waiters_preserved_as_evidence": 6,
+    "lead_q6_waiter_reused": true,
+    "handoff_receipt_sha256": "efd3934feb7a42c493644bf9fc09bb5044f7ae7dfe27311a46e6f513616ed52e"
+  },
+  "registered_q4": {
+    "plan_sha256": "27d57ea48951adf9648244098f76abfc31171e3568f472bb621ef74f324d8e27",
+    "exact_requests_matched_except_alias": 18,
+    "entry_ram_gib": 6,
+    "entry_commit_gib": 12,
+    "running_ram_floor_gib": 3,
+    "context_tokens": 16384,
+    "queue_after": "compact Indic and bounded-thinking cohort",
+    "first_cases": [
+      "greeting",
+      "1024-cold",
+      "1024-repeat",
+      "1024-middle-edit",
+      "1024-omitted-history"
+    ]
+  },
+  "current_waiters_verified": [
+    {
+      "scope": "2026-12-13-compact-precision-frozen-coding",
+      "plan_sha256": "d1dea6b94687d379d6a48f32271a637d9b41ffaebe2fcb25b85beb4c96d19181",
+      "waiting_receipt_sha256": "83aaef7ae2822d40b395bd094720c03c71103f92cd969cdf1b7100064d791423"
+    },
+    {
+      "scope": "2026-12-13-compact-file-probe-matched-r2",
+      "plan_sha256": "877f89257ca7cc27ccd5bc2aa4129c55a9519989fb1acde093f5d6ab786b72cd",
+      "waiting_receipt_sha256": "f0f3f140484339f7d1e55db3ef711151574c348727677e05a9bb4b013179b628"
+    },
+    {
+      "scope": "2026-12-13-compact-indic-bounded-thinking",
+      "plan_sha256": "132d0912141268c90c2770daf384f4610302ff16b65fcadcce4c8957b341ce64",
+      "waiting_receipt_sha256": "59b86b33c495a96adc9d1a2a19bb476b387be74d9c38de7715894207a84870ce"
+    },
+    {
+      "scope": "2026-12-13-compact-qwen-matched-vision",
+      "plan_sha256": "e0df2d9ef586a1c16d23997056cbb60d6323976520e53323949be9466c247198",
+      "waiting_receipt_sha256": "d7eb8656e666dff3f7968685e60a4d236d2e4bbda9a1aafa3f0948586945381e"
+    },
+    {
+      "scope": "2026-12-13-qwen35-08b-q4-matched-cpu",
+      "plan_sha256": "27d57ea48951adf9648244098f76abfc31171e3568f472bb621ef74f324d8e27",
+      "waiting_receipt_sha256": "f623b6fb00329bd26374110073d911e2813309a946c8301be037bdb6ac426dd7"
+    },
+    {
+      "scope": "2026-12-13-qwen35-08b-q8-matched-cpu",
+      "plan_sha256": "c4a36483690e8609ee961d615b75af872fb29e78e8623037a0275542ff716305",
+      "waiting_receipt_sha256": "90e300187da92a49655d7af7da784f16d0eb799a93e07b5a3bc18b42c6749406"
+    },
+    {
+      "scope": "2026-12-13-compact-qwen-matched-vision/postflight",
+      "plan_sha256": "e0df2d9ef586a1c16d23997056cbb60d6323976520e53323949be9466c247198",
+      "waiting_receipt_sha256": "4910b8501b796bea9c13c8f47d76bc229c007361d9e89af4316be91524e9ee54"
+    }
+  ],
+  "native_model_requests_in_this_update": 0,
+  "new_native_model_grades": 0
+}
