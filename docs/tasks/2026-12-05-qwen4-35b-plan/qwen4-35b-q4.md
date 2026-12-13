@@ -1,5 +1,13 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · queue the checked Continue follow-up.** The live
+runner now passes the settled changed-rule turn through the latest
+rule-return grader. The rehearsal combines the real archived opening
+with three authored SSE cases. It accepts the fresh case and rejects
+the two cases with stale or conflicting source returns. The real
+editor waits behind LFM3 and both compact Qwen jobs for at least
+**7 GiB** available RAM. [Live registration and authored receipts](../../../reports/2026-12-13-qwen4-editor-latest-rule-runner-queued.json)
+
 **13 December · grade the newest verified rule read in Continue.**
 An authored replay with current bytes followed by a stale result
 now fails the changed-rule check. The grader also rejects

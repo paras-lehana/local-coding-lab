@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · queue the corrected live Qwen4 reread.** Pair the
+existing bounded Continue save and post-edit settlement controls with
+the updated final rule grader. Verify the integration through the
+runner and retain the active serial queue. No native trial started
+during registration. [Exact plan and rehearsal](../reports/2026-12-13-qwen4-editor-latest-rule-runner-queued.json)
+
 **13 December · prevent stale tool results from passing the reread.**
 Preserve the edited-rule question, exact final JSON and backend-issued
 read evidence. Grade the latest bound source return and record when a

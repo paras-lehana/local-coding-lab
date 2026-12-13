@@ -1,0 +1,47 @@
+{
+  "scope": "Register the owned Qwen4 Continue save and changed-rule trial with the latest-return grader.",
+  "status_at_capture": "live-observer-waiting-for-serial-predecessors",
+  "controller_sha256": "c8ee9ecb8adaa6b7870bfe7dbbd8e2e1c8f24a6fba79f56fc29a24cfbc59a7e3",
+  "plan_sha256": "ae71e35ca907e3be419e80556edcae1d8690697a47f2a33fc5a503004655e96d",
+  "profile_reference_sha256": "adaf0d0b77d0ebc4d09219ee178f609d0239ae91a3d80add080a9cce04191859",
+  "compact_handoff_plan_sha256": "c2290413d6a285bbe0abe09d9d21ec73c51d711a29a50d958efce5232487cf7b",
+  "verifier_sha256": "f5b500beb41d2aeda61620463278b941fb20dd2e6d9b1a0ee591739c6a5a63c7",
+  "wire_recorder_sha256": "8a56db7005f8669958d368120be3f6a3c4fdf9e9feef8021397779ae8211d314",
+  "serial_predecessors": [
+    "LFM3 QAD awake check and matched package comparison",
+    "Qwen3.5 0.8B occupied-context ladder",
+    "Qwen3.5 0.8B Q4 output-cap retries"
+  ],
+  "profile_order": [
+    {"working_set_gib": 3.0, "available_ram_gib": 9.0},
+    {"working_set_gib": 2.0, "available_ram_gib": 8.0},
+    {"working_set_gib": 1.25, "available_ram_gib": 7.25},
+    {"working_set_gib": 1.0, "available_ram_gib": 7.0}
+  ],
+  "profile": {
+    "engine": "llama.cpp CPU-only",
+    "context_tokens": 8192,
+    "kv_k": "q8_0",
+    "kv_v": "q8_0",
+    "requested_reasoning_cap": 512,
+    "requested_output_budget": 1024,
+    "entry_available_commit_gib": 12.0,
+    "running_stop_available_ram_gib": 3.0,
+    "admission_requires_two_consecutive_samples": true,
+    "native_backend_rechecks_after_opening_editor": true
+  },
+  "authored_transport_rehearsal": {
+    "receipt_sha256": "305d6d0d4b24675eb7869d9a1507f035e45d8567c71fa270dc0d292f6fdd461d",
+    "original_archived_opening_sha256": "e74e2d794ceba0b22a93e6aca9ec44cbe5bc2d18fdd43b8b51dd04fcf5f39619",
+    "new_turns": "Authored SSE tool calls and final replies. The original capture supplies only the genuine opening request.",
+    "actual_runner_callback_tested": true,
+    "case_outcomes": {
+      "exact_fresh_return": true,
+      "later_stale_return": false,
+      "conflicting_same_call_returns": false
+    }
+  },
+  "native_requests": 0,
+  "workbench_opened": false,
+  "new_model_scores": 0
+}

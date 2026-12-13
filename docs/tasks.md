@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · connect the revised grader to Qwen4's live runner.**
+The new owned Continue observer waits for the LFM3, compact context
+and compact output-cap lanes to close. It retains two fresh admission
+samples and selects among the previously reviewed **7 to 9 GiB**
+RAM thresholds. The actual runner callback accepted a fresh return
+and rejected a later stale return and conflicting copies in authored
+SSE replays based on the original archived opening request.
+[Registration and transport rehearsal](../reports/2026-12-13-qwen4-editor-latest-rule-runner-queued.json)
+
 **13 December · correct the editor's changed-rule grader.** Authored
 wire captures reproduced two false passes. In one capture, a later
 tool read returned stale bytes after an exact read. In the other, the

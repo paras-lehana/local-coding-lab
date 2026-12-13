@@ -2,6 +2,14 @@
 
 ## Latest status and resume order
 
+**13 December, 21:16 IST.** The Qwen4 Continue save and changed-rule
+observer is live behind the primary LFM3 comparison, compact context
+ladder and compact Q4 output replays. It uses the reviewed **8K CPU q8_0**
+profile family and needs at least **7 GiB** available RAM. The owned
+runner's revised freshness callback accepted the fresh authored SSE
+case and rejected stale-later and conflicting-return cases with the
+real archived opening request. [Bound queue and transport evidence](../../../reports/2026-12-13-qwen4-editor-latest-rule-runner-queued.json)
+
 **13 December, 21:06 IST.** The earlier separate 1 GiB Q6 admission
 window ended with **177 samples**, a **4.17 GiB** peak and zero
 requests. The primary LFM3 comparison and both compact Qwen successors
