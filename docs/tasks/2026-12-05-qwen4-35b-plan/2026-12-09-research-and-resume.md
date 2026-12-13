@@ -1,5 +1,13 @@
 # December 9 · Qwen4, Inkling and the next engine comparison
 
+**13 December · recover four merge profiles and free storage.** The main
+ledger now carries the eight frozen checks for all 37 measured deployments.
+Transparent compression of published tables reclaimed **465.53 MiB** and
+the drive showed **13.02 GiB free** afterward. The seven live lab queues
+still require their configured memory admissions.
+[Merged configuration table](../../../reports/2026-12-13-experiment-tables-js-merge-v1/index.md)
+· [Storage receipt](../../../reports/2026-12-13-published-matrix-ntfs-storage.json)
+
 **13 December · extend TypeScript coverage to 22 deployments.**
 DeepSeek 14B compiles while failing all invalid-input checks. Qwen3 14B
 passes 18 of those checks, with a strict type error and missing valid

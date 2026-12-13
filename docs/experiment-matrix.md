@@ -1,5 +1,16 @@
 # Experiment coverage index
 
+**13 December · add the eight JavaScript merge checks to the main table.**
+Ten new columns include each frozen check, the total and whether the
+reply was unfenced. They have measured values for 37 deployments and
+`not-tried` for the other 1,782. Four recovered configurations include
+the capped Qwen3 1.7B, two Qwen3.5 4B GPU33 runs and Gemma QAT CPU.
+The ledger holds **1,819 configurations and 1,824 evidence snapshots**.
+All 1,787 earlier attempt seals and 442,269 earlier explicit cells verified.
+[Current tables](../reports/2026-12-13-experiment-tables-js-merge-v1/index.md)
+· [Manifest](../reports/2026-12-13-experiment-tables-js-merge-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-13-js-merge-matrix-adoption.json)
+
 **13 December · inspect the original JavaScript merge checks.** The
 companion table covers 37 completed deployments and 30 distinct
 implementations. It identifies nested array copying and recursive key
@@ -11,7 +22,7 @@ request, response and isolated outcome hashes are retained.
 columns now contain **22 measured configurations**. The remaining
 1,793 have `not-tried` in those fields. The main index covers **1,815
 configurations and 1,787 snapshots** with all 1,783 prior seals intact.
-[Current configuration tables](../reports/2026-12-13-experiment-tables-typescript-v2/index.md)
+[TypeScript configuration tables](../reports/2026-12-13-experiment-tables-typescript-v2/index.md)
 · [Manifest](../reports/2026-12-13-experiment-tables-typescript-v2/manifest.json)
 · [Adoption proof](../reports/2026-12-13-typescript-recovery-matrix-adoption.json)
 

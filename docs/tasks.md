@@ -1,5 +1,18 @@
 # Task log — Local Coding Lab
 
+**13 December · free E drive space by compressing published tables.**
+NTFS compression reclaimed **465.53 MiB** across 2,040 tracked generated
+documents. Verified each file against its pre-compression SHA256 and the
+published file list. The postflight E drive free space was **13.02 GiB**.
+[Storage and byte-verification receipt](../reports/2026-12-13-published-matrix-ntfs-storage.json)
+
+**13 December · adopt all 37 JavaScript merge outcomes.** The main table
+now supports filtering for deep copying, recursive key filtering, and
+raw reply format. Four earlier launch and request settings were recovered.
+Both Qwen3.5 4B GPU33 records passed 4/8. Gemma QAT CPU passed 3/8 and
+Qwen3 1.7B with the requested cap of 512 passed 2/8.
+[Exact ledger comparison](../reports/2026-12-13-js-merge-matrix-adoption.json)
+
 **13 December · compare 37 JavaScript merge runs from the archive.**
 Bound each original reply to the identical frozen prompt, selected code
 and eight isolated check outcomes. Qwen4 passed every behavior check.

@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+**13 December · recover space from completed matrix exports.** Used
+transparent compression on tracked generated tables and index parts.
+Every compressed file matched its earlier content hash. The operation
+reclaimed **465.53 MiB** of E drive storage.
+[Storage receipt](../reports/2026-12-13-published-matrix-ntfs-storage.json)
+
+**13 December · keep each archived JavaScript result with its native profile.**
+The four missing profiles were checked against the original dispatch and
+reply. The remaining 33 results supplement their existing configurations.
+All older metric selections and evidence seals were preserved.
+[Matrix adoption verification](../reports/2026-12-13-js-merge-matrix-adoption.json)
+
 **13 December · compare archived answers to the frozen deep-merge prompt.**
 Checked 37 terminal requests against the original message, then read their
 complete isolated outcomes. The review keeps source formatting and each

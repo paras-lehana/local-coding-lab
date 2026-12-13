@@ -13,6 +13,7 @@ completed replies. Their isolated graders reached all eight checks. There
 were 30 distinct implementations after ignoring outer whitespace. The
 archive review compared receipts and code text without executing new answers.
 Twelve replies were unfenced. An unfenced reply is only a format observation.
+[Canonical configuration table](2026-12-13-experiment-tables-js-merge-v1/index.md)
 
 | Frozen check | Deployments passing | Distinct implementations passing |
 |---|---:|---:|
