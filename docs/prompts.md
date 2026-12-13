@@ -1,5 +1,10 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue the matched cache investigation within available RAM.**
+Replayed only the tokenizer and audited the archived inference logs,
+then queued native controls that align warm and cold chunk boundaries.
+[Evidence and exact settings](../reports/2026-12-14-lfm3-awake-prefix-batch-boundaries.md)
+
 **14 December · continue with no RAM cleanup outside the lab.**
 Verified the terminating editor's exact admission record and the live
 cache successor, then exercised the archived Python implementations on

@@ -1,5 +1,10 @@
 # 2 December 2026 expanded model campaign
 
+**14 December · add the matched prompt-batching follow-up.**
+Sixteen LFM3 cache requests now have exact chunk counts. The single-
+token and suffix-aligned variants are queued for Q4, Q6 and QAD after
+the existing file and invoice work. [Reproducible boundaries](../../../reports/2026-12-14-lfm3-awake-prefix-batch-boundaries.md)
+
 **14 December · continue after the closed editor window.**
 The matched Qwen4 cache successor verified the closeout and advanced to
 its own admission sampling. Replayed the saved Qwen4 edit and historical

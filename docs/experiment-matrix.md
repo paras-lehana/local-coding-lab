@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**14 December · add exact LFM3 prompt chunk measurements.**
+The matrix has **2,310 sealed attempts across 1,891
+configurations**. Sixteen original requests now have chunk counts and
+first and last chunk sizes. [Current tables](../reports/2026-12-14-experiment-tables-lfm3-batch-boundaries-v1/index.md)
+[Page manifest](../reports/2026-12-14-experiment-tables-lfm3-batch-boundaries-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-lfm3-batch-boundaries-adoption.json)
+
 **14 December · extend the exact saved Continue grade.**
 The matrix has **2,294 sealed attempts across 1,891
 configurations**. Four columns record exact results, value types and

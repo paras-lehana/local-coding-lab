@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · identify a batch difference in LFM3's warm replay.**
+Verified all sixteen original prompt traces and reconstructed both token
+vectors. Warm and cold evaluate different ranges at batch size 32.
+Two new sizes are registered for Q4, Q6 and QAD.
+[Observed boundaries and queued controls](../reports/2026-12-14-lfm3-awake-prefix-batch-boundaries.md)
+
 **14 December · verify the editor closeout and advance the cache pair.**
 The exact Continue changed-rule observer ended before opening a workbench.
 In **597** samples it peaked at **4.04 GiB** available, below the **7 GiB**

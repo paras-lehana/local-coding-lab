@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**14 December · count the original prefill chunks.**
+The 89-token cold histories used **32, 32, 25** new tokens per chunk.
+Warm replay reused 45 tokens and processed **32, 12**. Both packages used
+the same token vector. Additional batch-size 1 and 45 comparisons are
+queued behind the invoice-format observer.
+[Native log audit and next experiment](../../../reports/2026-12-14-lfm3-awake-prefix-batch-boundaries.md)
+
 **14 December ? recover TypeScript and test the mixed-field cases.**
 The ledger now selects the original **23/26** for Q4 thinking off.
 The exact archived source passed **12/14** new runtime checks and

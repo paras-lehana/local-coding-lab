@@ -1,5 +1,11 @@
 # December articles, current leaders and next experiments
 
+**14 December · verify LFM3 warm and cold batch boundaries.**
+The archive has the same 89-token sequence in both arms. Warm used two
+new prompt chunks and cold used three. The single-token and aligned-
+suffix comparisons follow the invoice-format queue.
+[Cache comparison](../../../reports/2026-12-14-lfm3-awake-prefix-batch-boundaries.md)
+
 **14 December · hand off from editor admission to matched cache.**
 The editor observer closed before the workbench. The first cache arm is
 sampling against **10 GiB** available RAM. The archived Continue save and
@@ -58,7 +64,7 @@ balances, validation precedence and request preservation after rejection.
 
 ## Current state and next run
 
-There are **58/58 native-response checkpoints**, **2,294 sealed attempts**
+There are **58/58 native-response checkpoints**, **2,310 sealed attempts**
 and **1,891 configurations**. All 58 expanded checklists retain open cases.
 The primary compact Qwen context observer recorded **474 samples**, a
 **4.91 GiB** peak against **6 GiB** required, and zero launches. The
