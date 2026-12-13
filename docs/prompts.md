@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the checklist and check the live lead.** The
+Qwen3.5-0.8B Q6 observer remained active while the resource floor was not
+met. Adopted the two exact archived JavaScript syntax checks into the
+canonical ledger and exposed the field in the public tables. The first
+1,720 attempt records remain unchanged and no new behavior grade was
+assigned. [Canonical receipt and measurements](../reports/2026-12-13-worker-pool-syntax-canonical-adoption.json)
+
 **13 December · continue through the existing checklist without manual
 handoffs.** Checked live process identities and the final receipt of the
 previous deferred batch. The successor sequences Qwen4's real Continue

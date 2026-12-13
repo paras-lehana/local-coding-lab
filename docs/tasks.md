@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · adopt the archived JavaScript syntax results.** Added a
+parser-only metric on the original Qwen3.5-0.8B Q8 and Qwen3-8B Q4
+worker-pool configurations. The canonical ledger preserves all **1,720**
+prior attempt seals and carries **1,722** snapshots. Regenerated and verified
+25 paired Markdown and CSV pages with behavior grades left open.
+[Adoption and preserved evidence](../reports/2026-12-13-worker-pool-syntax-canonical-adoption.json)
+
 **13 December · return the deferred Qwen and grading checks to the queue.**
 Verified the earlier four-test observer closed without a dispatch.
 Registered its follow-up behind the live LFM3 final-budget observer.

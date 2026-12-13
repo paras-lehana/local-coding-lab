@@ -6,7 +6,7 @@ Reread the lab's methodology, the eleven supplied pieces, and the current
 Qwen, Prism, Thinking Machines, Strata and Tandem publisher material. The
 [article ledger](../../../articles.md#9-december-2026--eleven-articles-on-local-coding)
 summarizes every piece and records what transfers to Windows. The lab has
-**58 of 58 tracked checkpoint identities with native replies**, **1,720 sealed
+**58 of 58 tracked checkpoint identities with native replies**, **1,722 sealed
 evidence snapshots across 1,810 configurations**, and **82 verified checklist
 reports**. **Zero expanded checklists are complete.**
 [Roster and report pins](../../../catalog/candidate-roster-50.json)

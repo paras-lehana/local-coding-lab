@@ -5,8 +5,10 @@ Node 24.14.0 accepted the exact code-fence contents from Qwen3.5-0.8B Q8
 and Qwen3-8B Q4. The syntax control rejected malformed JavaScript. The
 original replies still fail the source-only format, and both behavior
 grades remain unset. The prior source reviews identify defects in
-loop termination, worker scheduling and Promise completion.
-[Syntax evidence and source hashes](../reports/2026-12-13-worker-pool-archived-syntax-check.json)
+loop termination, worker scheduling and Promise completion. The canonical
+table now shows the syntax result on each original configuration.
+[Syntax evidence and source hashes](../reports/2026-12-13-worker-pool-archived-syntax-check.json) ·
+[Canonical adoption](../reports/2026-12-13-worker-pool-syntax-canonical-adoption.json)
 
 **13 December · verify screenshot delivery before grading.** Both native
 engines received the same PNG bytes and their omission controls decoded

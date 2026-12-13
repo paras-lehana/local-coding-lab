@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**13 December · show JavaScript syntax separately from behavior.** Two
+archived worker-pool replies now have a Node syntax result on their
+original configurations. The other **1,808** rows show `not-tried` in that
+column. All **1,720** earlier seals and the original ungraded behavior
+records are preserved. The matrix has **1,722 snapshots across 1,810
+configurations**. [Updated Markdown and CSV tables](../reports/2026-12-13-experiment-tables-worker-pool-syntax-v1/index.md)
+· [Manifest](../reports/2026-12-13-experiment-tables-worker-pool-syntax-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-13-worker-pool-syntax-canonical-adoption.json)
+
 **13 December · show what each model actually decoded from the screenshot.**
 Four archived rows now show whether the PNG was sent and how many image
 tokens and batches completed. Qwen4 decoded **882 tokens in 28 batches**.
