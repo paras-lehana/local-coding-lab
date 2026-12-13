@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · recheck file-probe read receipts.**
+Reproduced duplicate-key, ambiguous-ID and wrong-turn cases, then
+exercised the shared matching rules across budget, collector and
+archive paths. The original seven route results and 26 budget checks
+replayed identically. Keep the live observer's exact hash until it
+closes.
+[Benchmark verifier review](../reports/2026-12-13-file-probe-read-evidence-review.md)
+
 **13 December · test Lightning preprocessing from a bounded GGUF range.**
 Used the pinned b13016 renderer and native tokenizer with a zero-tensor
 copy of the metadata. Measured thinking, history trimming, Hindi path,

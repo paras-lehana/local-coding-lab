@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · bind file-read credit to the correct tool turn.**
+Reproduced ambiguous responses that previously activated the larger
+final-answer budget. The hardened verifier and six new regression
+tests are in a review branch while the live LFM3 observer retains
+its pinned controller. Replayed seven original routes and their
+collector summaries across 26 requests.
+[Before/after controls and compatibility](../reports/2026-12-13-file-probe-read-evidence-review.md)
+
 **13 December · qualify the Nemotron Lightning vocabulary and template.**
 Verified the exact 12 MiB publisher range and 13 token vectors from
 18 rendered prompts. The file-workflow template carried six exact
