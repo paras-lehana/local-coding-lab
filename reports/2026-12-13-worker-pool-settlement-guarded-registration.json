@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-13",
+  "scope": "Hash-pinned preparation, authored controls, and guarded live registration. No archived model code ran.",
+  "review": "reports/2026-12-13-worker-pool-settlement-cross-model-review.json",
+  "review_sha256": "fba17a7dc4ca22b9eec069cf7334d665df8f518a884b1352e60a71e9e5b2e99c",
+  "worker_files": {
+    "reports/2026-12-13-worker-pool-settlement-cross-model-review.json": "fba17a7dc4ca22b9eec069cf7334d665df8f518a884b1352e60a71e9e5b2e99c",
+    "scripts/grade_worker_pool_settlement.py": "0e213ce4986fe746428312a32ce5488a6d61e4fdcdbe95c4d95b6977f9cd07cc",
+    "tests/js_pool_settlement_controls.cjs": "dcd425387a05fbe213dbf3f9f3333bbb1f83527d0b99bfc4ce30d3c3d553cc3a",
+    "scripts/run_isolated.py": "a018e24f6143348c9e7e0d8f3abd0ef52b51d85643f59dd81a7feb7a2a5f0fe2",
+    "benchmarks/checks/js-pool-settlement-v1.cjs": "c3469a2a04041466957400136c730713c97284818fd886ccfd23a925f08b0313",
+    "benchmarks/checks/js-pool-settlement-runner.cjs": "b98096f9388c2b385738a22a75b33f02d7821420d26ebd23fcb961d24999c8f9"
+  },
+  "archived_inputs": {
+    "authored-control": {
+      "candidate_file": "authored-control.candidate.js",
+      "candidate_sha256": "9f3b869cc27f09fd44915cc6003ee1ee45d921b7d6f00b56041960488fa12083",
+      "request_sha256": null,
+      "response_sha256": null,
+      "profile": null
+    },
+    "flint": {
+      "candidate_file": "flint.candidate.js",
+      "candidate_sha256": "1c2e22bbe0b076a1f6a5086250a2dfd4b37c7350bf50b28373df1523657e919c",
+      "request_sha256": "57e7962f9c3db49af43e8346fed959d9a1fc15f0798cdbc84f2e4503403201a3",
+      "response_sha256": "0772f7a20f6ef834001c20418434d838f21d49e3d12fc8b090527a4052b68e40",
+      "profile": "Recursive Flint UD-IQ3_XXS"
+    },
+    "qwen4_cpu": {
+      "candidate_file": "qwen4_cpu.candidate.js",
+      "candidate_sha256": "de8d55f2326b171c3768af9799ebc7ef60fa7ec436944ff36a4b6e723f4d7a7c",
+      "request_sha256": "15d786422f75dcdbfcfc55556a4448ddc2af3b7aa2ef89284154fdac0f7a466c",
+      "response_sha256": "a1c6c909b5236a4dba5bef93d5c31b0026d5b21b268e442e64ebc2774fbcc7f1",
+      "profile": "Qwen4-35B Q4, CPU q8 KV, reasoning cap 512"
+    },
+    "coder14": {
+      "candidate_file": "coder14.candidate.js",
+      "candidate_sha256": "a075a9a6769184962f8fe6a0e72542fdc26673ec386765044d6d421388f92136",
+      "request_sha256": "6aa9e34db5190f282a092b5d1338b2ad3478053ce34439d065dfb012d0e9e15f",
+      "response_sha256": "81487fceef3fb59ff6d39e271ebf0333ee3a01b37ca1d850304ade11bdd4f348",
+      "profile": "Qwen2.5-Coder-14B Q4"
+    }
+  },
+  "packet_sha256": "832e2b1468e290bdfef98d5407d2adac5c24151b57b461b35374f4fa7304082d",
+  "observer_sha256": "d4bb1273f6d0ad5458760a44b94a42c390e0ee52c5e8b81c3a648b1fcd5645ed",
+  "admission_plan_sha256": "828845a202cf38f694e091bb8ca71711642b7ca27eb26903a19b565a2deaed03",
+  "observer_waiting_sha256": "943734e0797b190496bde5090286596d2c8133db2ce441a9530c649462f4fdf2",
+  "frozen_predecessor_pin_sha256": "14cc77022855946d9453d93b10c188e63d88a52be749dd2fd6b57e7c82be015a",
+  "waiting_process_verified": true,
+  "frozen_predecessor_still_live": true,
+  "frozen_predecessor_disposition": "waiting for its existing memory admission",
+  "downstream_native_waiters_verified": 10,
+  "ram_band_gib": {
+    "minimum_inclusive": 4.5,
+    "maximum_exclusive": 5.1
+  },
+  "host_running_stop_ram_gib": 3,
+  "observed_available_ram_bytes": 2165891072,
+  "linux_node_sha256": "67ca5783febb8bf85736c79fcdd92c8d6d465a0eb2a082672bcdfa76a506751c",
+  "runtime_behavior_checks_per_archive": 3,
+  "new_model_requests": 0,
+  "archived_model_code_executed": 0,
+  "new_grades": 0
+}

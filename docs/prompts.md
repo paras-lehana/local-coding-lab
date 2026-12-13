@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · connect the worker-pool checks to the existing isolation.**
+Prepared the unchanged Flint, Qwen4 and Coder 14B sources, the authored
+reference and the hash-pinned runner. Registered a waiter behind the
+active frozen grader. The process and the native queue were verified live.
+[Staged inputs and isolation controls](../reports/2026-12-13-worker-pool-settlement-guarded-registration.json)
+
 **13 December · continue the JavaScript grading work while RAM is tight.**
 Compared eight exact archived worker-pool replies. The new authored checks
 distinguish a delayed rejection, premature success and a dropped null

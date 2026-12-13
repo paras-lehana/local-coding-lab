@@ -44,6 +44,14 @@ source checks did not start an inference engine or download weights.
 
 ### Additions to the experiment order
 
+**13 December · register the supplemental worker-pool batch.** The
+registered observer waits for the frozen Qwen3-8B grade and then uses
+the existing **4.5–5.1 GiB** idle band. It yields if the Qwen3.5 Q8
+native queue advances. The batch stages one authored control followed
+by three exact archived sources, with a **3 GiB** host stop and no
+Windows execution fallback. Candidate results remain pending.
+[Guarded admission and source manifest](../../../reports/2026-12-13-worker-pool-settlement-guarded-registration.json)
+
 **13 December · add three worker-pool settlement checks.** The frozen
 grader stays first for the queued Qwen3-8B and Qwen3.5-0.8B archives.
 The separate follow-up uses the exact selected source to check pending

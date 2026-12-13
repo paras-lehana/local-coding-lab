@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · register isolated worker-pool settlement grading.**
+Added a Linux-only runner with pinned inputs, namespace and read-only mount
+checks, and bounded Node execution. Verified three exact archived sources
+for Flint, Qwen4 CPU and Coder 14B. The observer waits for the existing
+Qwen3-8B grader's successful handoff and the **4.5–5.1 GiB** RAM band.
+The public controls passed. No model code has run in this diagnostic.
+[Verified runner and exact observer](../reports/2026-12-13-worker-pool-settlement-guarded-registration.json)
+
 **13 December · distinguish worker-pool completion and failure modes.**
 Matched eight archived requests to the original frozen prompt and reviewed
 their exact source or terminal state. Added separate tests for a stalled peer

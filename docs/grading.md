@@ -123,6 +123,24 @@ checker, score, deadline and closure record.
 [Fixture](../benchmarks/checks/js-pool-settlement-v1.cjs)
 · [Control outcomes and archived inputs](../reports/2026-12-13-worker-pool-settlement-cross-model-review.json)
 
+Run a reviewed, unchanged `candidate.js` through the pinned Linux Node
+runtime using the exact candidate and runtime digests. Use a fresh receipt
+within ignored grading data.
+
+```bash
+python3 scripts/grade_worker_pool_settlement.py \
+  --candidate /path/to/reviewed/candidate.js --candidate-sha256 "$CANDIDATE_SHA256" \
+  --node /path/to/linux/node --node-sha256 "$NODE_SHA256" \
+  --output local-data/worker-pool-settlement/grade.json
+```
+
+The runner verifies process, mount and network namespace separation and the
+read-only input mounts before opening the candidate in Node. The receipt
+distinguishes valid assertion failures from a timeout, failed preflight or
+uninterpretable output. Exit zero indicates that the verdict was collected.
+Read the individual `checks` and the separate unhandled-rejection field.
+[Guarded registration and exact inputs](../reports/2026-12-13-worker-pool-settlement-guarded-registration.json)
+
 ## Failed-read recovery saves
 
 Review the exact `retry.saved.py` produced by the private editor trial.
