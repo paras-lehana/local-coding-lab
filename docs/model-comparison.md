@@ -1,5 +1,13 @@
 # Current model comparison
 
+**13 December ? measure the size and warm-prefix cost of Qwen4 file controls.**
+Final-only keeps all **1,765 input tokens**. Catalog removal saves **151**
+tokens and reduces the **1,151-token** shared warm-up prefix to **11**.
+A mid-chat switch away from high leaves **9** shared tokens with the
+original high-effort primer. Retain the exact catalog for the initial
+matched replay. Model grades remain unchanged.
+[Exact native token calibration](../reports/2026-12-13-qwen4-six-file-native-token-calibration.md)
+
 **13 December ? separate compact Qwen coding failures from its output cap.**
 All twelve Qwen3.5-0.8B prompts use **96?242 input tokens**. Q4, Q6 and
 Q8 share exact tokenizer and template metadata. CSV streaming, invoice and

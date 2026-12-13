@@ -1,5 +1,14 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December ? measure the final-only replay's native input lengths.**
+The identical auto and final-only prompts use **1,765 input tokens**.
+The staged warm-up shares **1,151**. Removing the catalog saves **151**
+input tokens and changes the shared prefix to **11**. Switching from
+high to low, extra high or off leaves **9** shared tokens. Each tested
+six-file prompt fits the 4K slot with the fixed 1K reply budget. Actual
+cache reuse and answer quality are pending.
+[Matched native tokenizer evidence](../../../reports/2026-12-13-qwen4-six-file-native-token-calibration.md)
+
 **13 December ? verify all nine fields in the capped known-path archive.**
 The high/512 reply copied the mixed-script cache path and Hindi status
 exactly, cited the cache-deletion condition and reported the six verified

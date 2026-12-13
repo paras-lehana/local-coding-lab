@@ -1,5 +1,13 @@
 # December article review and experiment decisions
 
+**13 December ? finish the exact token preflight for the Qwen4 replay.**
+Auto and final-only preserve all **1,765 tokens**. The one-token primer
+sets up a **1,151-token** common input prefix. Catalog removal and
+mid-chat effort switches cut the shared prefix to **11** and **9**,
+respectively. Keep stage warming, matched effort and deliberate effort
+changes as three distinct measurements. Live generation is still pending.
+[Request, token and warm-up evidence](../../../reports/2026-12-13-qwen4-six-file-native-token-calibration.md)
+
 **13 December ? track literal and citation outcomes in the main table.**
 The canonical ledger now holds 1,750 snapshots across 1,811 settings.
 Filter the exact mixed-script cache path, Hindi status and permission

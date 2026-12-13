@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December ? use exact token budgets for the six-file comparison.**
+Calibrated all eight staged Qwen4 request hashes and checked the warm-up
+against the preceding archived request. Added separate matched-effort
+warm controls and recorded the native cache and final-answer fields to
+capture on admission. [Replay evidence](../reports/2026-12-13-qwen4-six-file-native-token-calibration.md)
+
 **13 December ? carry field-level correctness into the canonical matrix.**
 Matched 12 archived file cases to their original configuration and
 graded field evidence. Added separate columns for exact typed facts

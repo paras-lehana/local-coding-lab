@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December ? calibrate the exact Qwen4 cold and warm file replay.**
+The eight staged requests match their expected prompts. Keeping the
+catalog gives auto and final-only **1,765 identical tokens**. The warm-up
+shares **1,151 tokens**. Removing the catalog keeps **11**. Mid-chat
+effort changes keep **9**. Native cache reuse, generation and grades
+remain pending. [Token evidence](../reports/2026-12-13-qwen4-six-file-native-token-calibration.md)
+
 **13 December ? attach exact fact and citation results to 12 matrix rows.**
 Added 18 field columns and verified all 1,738 previous attempt seals and
 **441,728** previous explicit metric cells. The matrix records seven
