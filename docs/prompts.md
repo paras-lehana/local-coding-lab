@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**13 December · incorporate eleven article findings and update the plan.**
+Revisited the reviews and task leaders, checked the compact handoff,
+and bounded the alternate Qwen4 precision family by reading four
+publisher headers and calculating disk requirements.
+[Article decisions, ranks and queue](../docs/tasks/2026-12-11-december-article-review/2026-12-13-article-decisions-and-current-ranks.md)
+
 **13 December · carry unresolved model checks forward.** Verified
 the lower-residency Qwen3.5 context deferral, restored the original
 LFM3 package sequence after the current queue, and updated 16 model
@@ -7274,3 +7280,39 @@ nativeON outputs and actual VS Code coding remain pending. No permission questio
 2026-12-11 23:26 IST continuation. Verified first live Qwen4 trace page counts at readiness and after matched 1,024-token cold input against the closed 16K stock control.
 
 2026-12-11 23:33 IST continuation. Verified both closed 16K Qwen4 Jobs, five matched raw responses and page residency after middle edit, 3K and omission. Registered the restored verified-preview, DeepSeek 4.5 GiB and Tandem sequence after Flint and isolated SQL.
+
+
+## 2026-12-13 — December articles and current model ranking
+
+### Original prompt
+Review the eleven supplied pieces, update the research and experiment plan,
+and give current coverage, task rankings and explicit next steps.
+
+### Post-execution summary
+- **A. Outcome** Updated the article ledger, current leaders and run order.
+- **B. Evidence** Four bounded GGUF reads, checked queue receipts and three
+  GGUF parser unit tests. The alternate files add zero native model scores.
+- **C. Request coverage** All eleven articles have individual summaries
+  and local test decisions in the linked snapshot.
+- **D. Finding** The Qwen 435B title describes the existing 35B-A3B release.
+  The alternate Q6 trunk still depends on the exact external lookup.
+- **E. Pending** Compact replays, changed-rule editor and Copilot, 12K cache,
+  Qwen4 precision, Bonsai and Inkling variants, and matched engine inference.
+- **F. Next steps** Verify fresh source handling first, then compare same
+  inputs across precision and engine changes as resources permit.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — December research and model testing
+
+What's done
+- Reviewed eleven articles and linked their claims to the workstation's existing results.
+- The leading model for project rules read all six files and produced an editor change that passed all six test groups. A smaller model gave quicker answers and missed one citation.
+- Verified higher-precision files and calculated the space they need before downloading.
+
+Next steps
+- Check that the editor reads the latest rule after a file changes, then repeat in Copilot.
+- Compare higher-precision and alternative engine settings on the same code and instructions.
+- Resume queued runs as memory and disk space permit. All 58 checkpoints have replied, and each still has open tests.
+```

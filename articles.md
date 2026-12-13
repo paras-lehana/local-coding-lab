@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**13 December · screen an alternate Qwen4 precision family.** Three
+AgentionAI Q4/Q5/Q6 headers share a template and omit the lookup table.
+The released Q8 table is 20.27 GiB. The smaller IQ4 table is a separate
+loader qualification. Publisher KL comparisons motivate a later screen.
+[Exact header and disk checks](reports/2026-12-13-qwen4-ap-alternate-precision-range-preflight.json)
+· [Eleven article decisions and task ranks](docs/tasks/2026-12-11-december-article-review/2026-12-13-article-decisions-and-current-ranks.md)
+
 **13 December · verify the coding claims on exact local tasks.** The
 Qwen4 articles motivate testing coding beyond short puzzle scores.
 Qwen4 Q4 passed **10/10** atomic inventory checks. Its separate raw

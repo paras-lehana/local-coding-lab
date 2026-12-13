@@ -1,0 +1,254 @@
+{
+  "captured_local": "2026-12-13T23:51:21.454973+05:30",
+  "scope": "Publisher metadata and bounded GGUF header reads. Neither compatibility nor quality is established by parsed headers.",
+  "repository": "agentionai/Qwen4-35B-A3B-AP-GGUF",
+  "revision": "37c3df2adccf05845f1791ac0e4bee9c0fecd1f6",
+  "publisher_metadata": "https://huggingface.co/api/models/agentionai/Qwen4-35B-A3B-AP-GGUF/revision/37c3df2adccf05845f1791ac0e4bee9c0fecd1f6?blobs=true",
+  "parser_sha256": "d957833c7043a756821a1df7585663f4d2f6c9b8a9cccebcb97bb2e7efecf8cf",
+  "observed_volume_free_bytes": 13851074560,
+  "reserve_bytes": 13421772800,
+  "potential_fixed_external_table": {
+    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file",
+    "bytes": 11520258240,
+    "sha256": "da740466adc6ca45106b7bb1612a6f47be3c0079364be382c299aa001287ba2b"
+  },
+  "artifacts": {
+    "AP-Q4_K_XL-noPLE": {
+      "filename": "Qwen4-35B-A3B-AP-Q4_K_XL-noPLE.gguf",
+      "url": "https://huggingface.co/agentionai/Qwen4-35B-A3B-AP-GGUF/resolve/37c3df2adccf05845f1791ac0e4bee9c0fecd1f6/Qwen4-35B-A3B-AP-Q4_K_XL-noPLE.gguf",
+      "bytes": 23099703488,
+      "publisher_sha256": "b558e880cc3f727995939c7ad84bca2427930539ccef2b47e81fad680083287f",
+      "prefix_bytes": 12582912,
+      "prefix_sha256": "6cbf6f4470eb2a07cb07d2524415dbf1f7f133f201240e06d6d98e9f729531d3",
+      "architecture": "qwen4exp",
+      "tensor_count": 1053,
+      "tensor_data_start": 11014848,
+      "version": 3,
+      "split_metadata": {},
+      "has_ple_tensor": false,
+      "ple_tensor": null,
+      "mtp_named_tensors": [
+        {
+          "name": "blk.40.nextn.eh_proj.weight",
+          "type": 8,
+          "shape": [
+            4096,
+            2048
+          ]
+        },
+        {
+          "name": "blk.40.nextn.enorm.weight",
+          "type": 0,
+          "shape": [
+            2048
+          ]
+        },
+        {
+          "name": "blk.40.nextn.hc_head_down.weight",
+          "type": 8,
+          "shape": [
+            8192,
+            256
+          ]
+        },
+        {
+          "name": "blk.40.nextn.hc_head_norm.weight",
+          "type": 0,
+          "shape": [
+            8192
+          ]
+        },
+        {
+          "name": "blk.40.nextn.hc_head_up.weight",
+          "type": 8,
+          "shape": [
+            256,
+            8192
+          ]
+        },
+        {
+          "name": "blk.40.nextn.hnorm.weight",
+          "type": 0,
+          "shape": [
+            8192
+          ]
+        }
+      ],
+      "template_sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+      "free_bytes_required_with_12_gib_reserve": {
+        "if_valid_iq4_table_is_already_available": 36521476288,
+        "with_pinned_external_iq4_table": 48041734528,
+        "with_publisher_q8_table": 58281966656
+      },
+      "fresh_transfer_shortfall_with_pinned_iq4_table": 34190659968
+    },
+    "AP-Q5_K_M-noPLE": {
+      "filename": "Qwen4-35B-A3B-AP-Q5_K_M-noPLE.gguf",
+      "url": "https://huggingface.co/agentionai/Qwen4-35B-A3B-AP-GGUF/resolve/37c3df2adccf05845f1791ac0e4bee9c0fecd1f6/Qwen4-35B-A3B-AP-Q5_K_M-noPLE.gguf",
+      "bytes": 27312881856,
+      "publisher_sha256": "9f529be4e7d96303e30957a2691321d91c52a5a5449f1702853b312a61c6d98e",
+      "prefix_bytes": 12582912,
+      "prefix_sha256": "51a4ed89eadf2b06e2732d5b53afb87d049a5c4ac02e41fe362bfa228795a998",
+      "architecture": "qwen4exp",
+      "tensor_count": 1053,
+      "tensor_data_start": 11014848,
+      "version": 3,
+      "split_metadata": {},
+      "has_ple_tensor": false,
+      "ple_tensor": null,
+      "mtp_named_tensors": [
+        {
+          "name": "blk.40.nextn.eh_proj.weight",
+          "type": 8,
+          "shape": [
+            4096,
+            2048
+          ]
+        },
+        {
+          "name": "blk.40.nextn.enorm.weight",
+          "type": 0,
+          "shape": [
+            2048
+          ]
+        },
+        {
+          "name": "blk.40.nextn.hc_head_down.weight",
+          "type": 8,
+          "shape": [
+            8192,
+            256
+          ]
+        },
+        {
+          "name": "blk.40.nextn.hc_head_norm.weight",
+          "type": 0,
+          "shape": [
+            8192
+          ]
+        },
+        {
+          "name": "blk.40.nextn.hc_head_up.weight",
+          "type": 8,
+          "shape": [
+            256,
+            8192
+          ]
+        },
+        {
+          "name": "blk.40.nextn.hnorm.weight",
+          "type": 0,
+          "shape": [
+            8192
+          ]
+        }
+      ],
+      "template_sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+      "free_bytes_required_with_12_gib_reserve": {
+        "if_valid_iq4_table_is_already_available": 40734654656,
+        "with_pinned_external_iq4_table": 52254912896,
+        "with_publisher_q8_table": 62495145024
+      },
+      "fresh_transfer_shortfall_with_pinned_iq4_table": 38403838336
+    },
+    "AP-Q6_K-noPLE": {
+      "filename": "Qwen4-35B-A3B-AP-Q6_K-noPLE.gguf",
+      "url": "https://huggingface.co/agentionai/Qwen4-35B-A3B-AP-GGUF/resolve/37c3df2adccf05845f1791ac0e4bee9c0fecd1f6/Qwen4-35B-A3B-AP-Q6_K-noPLE.gguf",
+      "bytes": 30236311744,
+      "publisher_sha256": "201e746064481d41629f5bd6897fa55dd3f563eafdd81d7bfdff30cc9c203ce4",
+      "prefix_bytes": 12582912,
+      "prefix_sha256": "7795dfae8febb06ca780065bdd8b16f27e416dad04e9d19b3568df6735f3360d",
+      "architecture": "qwen4exp",
+      "tensor_count": 1053,
+      "tensor_data_start": 11014848,
+      "version": 3,
+      "split_metadata": {},
+      "has_ple_tensor": false,
+      "ple_tensor": null,
+      "mtp_named_tensors": [
+        {
+          "name": "blk.40.nextn.eh_proj.weight",
+          "type": 8,
+          "shape": [
+            4096,
+            2048
+          ]
+        },
+        {
+          "name": "blk.40.nextn.enorm.weight",
+          "type": 0,
+          "shape": [
+            2048
+          ]
+        },
+        {
+          "name": "blk.40.nextn.hc_head_down.weight",
+          "type": 8,
+          "shape": [
+            8192,
+            256
+          ]
+        },
+        {
+          "name": "blk.40.nextn.hc_head_norm.weight",
+          "type": 0,
+          "shape": [
+            8192
+          ]
+        },
+        {
+          "name": "blk.40.nextn.hc_head_up.weight",
+          "type": 8,
+          "shape": [
+            256,
+            8192
+          ]
+        },
+        {
+          "name": "blk.40.nextn.hnorm.weight",
+          "type": 0,
+          "shape": [
+            8192
+          ]
+        }
+      ],
+      "template_sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+      "free_bytes_required_with_12_gib_reserve": {
+        "if_valid_iq4_table_is_already_available": 43658084544,
+        "with_pinned_external_iq4_table": 55178342784,
+        "with_publisher_q8_table": 65418574912
+      },
+      "fresh_transfer_shortfall_with_pinned_iq4_table": 41327268224
+    },
+    "Q8_0-PLE": {
+      "filename": "Qwen4-35B-A3B-Q8_0-PLE.gguf",
+      "url": "https://huggingface.co/agentionai/Qwen4-35B-A3B-AP-GGUF/resolve/37c3df2adccf05845f1791ac0e4bee9c0fecd1f6/Qwen4-35B-A3B-Q8_0-PLE.gguf",
+      "bytes": 21760490368,
+      "publisher_sha256": "6b2add01255102a8fde458df06c3a04b5428641312a714ef1dc52b1e84512f1c",
+      "prefix_bytes": 4096,
+      "prefix_sha256": "8ddee37e48b7955cfc011fabacb745ddce588a7ec369956c3a445877261568e5",
+      "architecture": "qwen4exp",
+      "tensor_count": 1,
+      "tensor_data_start": 2944,
+      "version": 3,
+      "split_metadata": {},
+      "has_ple_tensor": true,
+      "ple_tensor": {
+        "name": "per_layer_token_embd.weight",
+        "shape": [
+          128,
+          160003584
+        ],
+        "type": 8,
+        "offset": 0,
+        "storage_span_bytes": 21760487424
+      },
+      "mtp_named_tensors": [],
+      "template_sha256": null
+    }
+  },
+  "full_weights_transferred": false,
+  "selected_reference_changed": false,
+  "external_iq4_loader_tested": false,
+  "model_requests": 0
+}

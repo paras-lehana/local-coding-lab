@@ -2,6 +2,16 @@
 
 ## Latest status and resume order
 
+**13 December, 23:52 IST.** The main 36-request compact context observer
+closed before loading. Its 474 samples peaked at 4.91 GiB against its
+6 GiB threshold. The 4,096-output replay verified the terminal and
+began its own RAM check. Qwen4 Continue, the Qwen4 12K cache pair and
+LFM3 remain serial successors. Three alternate Qwen4 trunk headers
+verified another separate-lookup package. The current 12.90 GiB free
+on E: does not admit its transfer.
+[Current ranks, eleven articles and pending checklist](2026-12-13-article-decisions-and-current-ranks.md)
+· [Pinned quant ranges](../../../reports/2026-12-13-qwen4-ap-alternate-precision-range-preflight.json)
+
 **13 December, 23:39 IST.** The compact 4K lower-residency
 window closed before loading. Of 297 samples, one passed the
 threshold and no two qualifying samples were adjacent. The

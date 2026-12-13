@@ -1,0 +1,95 @@
+# December articles, current leaders and next experiments
+
+## What the eleven articles change
+
+| Article | Finding and local decision |
+|---|---|
+| Can Your Mac Run Qwen4? | Different Apple apps put the lookup table in different places. The author's MoE decoded faster than dense Qwen3.8-27B. On Windows, measure disk reads and RAM residency for the lookup, trunk and KV separately. |
+| Qwen4 Hands-On | The AMD demo used one slot, q8 KV and a 64K configured context. It produced a playable Canvas game. The shown command gives no evidence of MTP. Our held-out check grades keyboard input, state and reset in the saved project. |
+| Qwen4 Is Finally Open | Qwen4 scored better on short Python exercises at a lower decode rate. Effort arms had different reply limits. Match the total budgets and count correct completed answers. |
+| Qwen4 versus Inkling | Quiz scores were close. Worker counts differed, Inkling had 47 output limits, and the author reported a workaround for Strata conversation snapshots. Compare single-slot finals on equal budgets and isolate the snapshot setting if the failure reproduces. |
+| 3B Active, 57B Inside | Qwen4 has a 35B trunk with 3B active, a 20B lookup and about 2B for drafting. Its native million-token window and selected vendor benchmarks motivate tests with real editor source delivery and saved code. [Qwen model card](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| Will Qwen 435B Run on Your PC? | The body describes **Qwen4-35B-A3B**, already tested here. The cited 94:1 input/output ratio includes cached input in one harness. Compare actual fresh tokens across editor calls. No separate 435B artifact appears in that article or the release list. [Qwen release list](https://github.com/QwenLM/Qwen4#news) |
+| Your Local AI Is Thinking Too Much | The roughly 268 MiB Flash-Next adapter repeats layers. The article reports 34% fewer reasoning tokens and only 2.1% lower wall time. Measure elapsed time to correct code, including incomplete finals, in the paired two-pass run with drafting off. [Pinned adapter](https://huggingface.co/sliderforthewin/Looped-Qwen3.8-Flash-Next/blob/c707de020992f96d20171addb696cf5a1b5938a2/README.md) |
+| Ollama Is Good, But This Local AI Alternative Is Faster | Strata stages experts across VRAM, RAM and disk. The coding demo lacked a controlled Ollama timing. Current Strata release data includes faster prefill and slower short decode on its new route. Test cold, repeated, edited and restarted sessions on the actual 10 GiB configuration. [Strata release](https://github.com/Niko1221/Strata/releases/tag/v0.2.30) |
+| Best Local LLMs in December | LFM3 and Bolt E4B are useful compact controls. LFM3 is quick on greetings and read all six sources, but reached the reply cap. Bolt grounded more facts quickly and has specific inventory and absence errors to retest. |
+| Tandem.cpp vs Official llama.cpp | Tandem splits expert misses between CPU work and GPU transfers. Its ordering with Strata changes at different RAM budgets. Include upstream's own expert cache. Windows uses the OS page cache for cold reads, so measure the Linux direct-SSD route separately. [Fork limits](https://github.com/ewhacc/tandem.cpp#limits) |
+| Two 26B-Plus Models Under 6GB | Bonsai's three packings store the same ternary weights. The custom Inkling publisher has since updated all 24 packed layers and documented CUDA. Test tool-error recovery and code saves with exact version pins. Establish serving baselines before fine-tuning. [Prism formats](https://github.com/PrismML-Eng/Bonsai-demo/blob/main/MODEL-FORMATS.md) · [Pinned Inkling pack](https://huggingface.co/shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-5.4GB/tree/c01757b7d4d203673df142b123dbe1869e7c63ec) |
+
+[Full article reviews, claims and earlier evidence](../../../articles.md#9-december-2026--eleven-articles-on-local-coding)
+
+## Best measured model by task
+
+| Task | Measured result | Limit |
+|---|---|---|
+| 1. Linked rules and a verified edit | **Qwen4-35B-A3B Q4_K_M**, high/512. All six real files, 9/9 facts and 8/8 citations in 832.02 s. The separate Continue edit saved in 19m 03s and passed 6/6 groups. | Changed-rule reread and Copilot save are pending. Some CSV and asynchronous JavaScript cases fail. |
+| 2. Faster grounded answers | **Qwen3.5-9B Q4**, thinking off. 9/9 facts and 7/8 citations in 346.11 s. | Its wrong citation was for a cache-deletion rule. |
+| 3. Compact coding | **Bonsai 2.5 27B PTQ1_0**, 8/9 facts, 7/8 citations and 34/34 behavior checks on the unchanged inner TTL/LRU code. | It fenced the source, changed a Hindi path character and failed a separate NaN case. |
+| Broad frozen coding | **Original Recursive Flint UD-IQ3_XXS**, 11/12 tasks and 374 passing checks. | One output limit. Flint 1.1 has its own results. |
+| Strict SQLite | **GPT-OSS 20B MXFP4, medium**, 20/20 and query-only format. | One task. The low reply failed and the high replies reached the cutoff. |
+| Fast linked-file scan | **Bolt E4B Q4**, thinking off. 7/9 facts and 6/8 citations in 98.66 s. | The inventory and absent-file cases failed. |
+| Larger two-turn file history | **Qwen3.6-35B Q4 with 2 GiB expert cache**, passed at 52,030 peak input tokens in 365.38 s. **Gemma 4 26B QAT** passed the same fixture at 52,231 tokens in 631.56 s. | Separate workload from the supplied 29,666-token Qwen3-8B edit and the 12,267-token Qwen4 cache replay. |
+| Legacy public workflows | **Gemma 4 26B A4B QAT**, 57/60. | It missed a linked rule. |
+| Warm greeting | **LFM3-1.7B Q4**, thinking off, exact answer in 0.406 s. | A short reply leaves file grounding and code safety open. |
+
+The first three positions reflect the owner's instruction-heavy workflow.
+Flash-Next remains a large challenger. Its Q2 Strata greetings completed
+and two earlier IQ3_XXS replays recovered 6/6 facts. A matched saved edit
+and engine comparison are still open.
+[Ranked handoff and exact results](../2026-12-05-qwen4-35b-plan/2026-12-11-article-decisions-and-handoff.md#current-leaders-by-task)
+· [Verified long-history archive](../../../reports/2026-12-13-archived-long-history-verification.md)
+
+## Current state and next run
+
+There are **58/58 native-response checkpoints**, **2,109 sealed attempts**
+and **1,890 configurations**. All 58 expanded checklists retain open cases.
+The primary compact Qwen context observer recorded **474 samples**, a
+**4.91 GiB** peak against **6 GiB** required, and zero launches. The
+successor validated the terminal receipt
+`39d28c9c8e835e010cfee96eeb3f37edc970db6e9b4f2dbcf5132318de642585`.
+The sample stream is pinned by
+`25bf462667c303244874e50832d7fd4d7f845517affe9a640f617067cb931158`.
+The next observer saw **3.48–3.54 GiB** available RAM around 23:52 IST,
+and Ollama reported zero loaded models. E: had **12.90 GiB** free at the
+artifact check. [Experiment table](../../experiment-matrix.md)
+· [Checklist evidence](../../../reports/2026-12-13-roster-compact-code-and-native-handoffs.json)
+
+| Order | Status and next pass condition |
+|---|---|
+| 1 | The compact Qwen 4,096-output replay now waits for RAM. Grade the two exact TypeScript and JavaScript regenerations. The 36 occupied-context requests remain pending. |
+| 2 | Qwen4 Continue changed-rule trial is queued. Verify the latest returned bytes, the saved change and old regressions. Follow with the matching Copilot edit. [Editor registration](../../../reports/2026-12-13-qwen4-editor-latest-rule-runner-queued.json) |
+| 3 | Qwen4's 12,267-token cache pair is queued. It holds q8 K/V and a 16K slot fixed and compares zero versus four checkpoints. Its load floor is 10 GiB. [Exact conditions](../../../reports/2026-12-13-qwen4-12267-after-editor-registration.md) |
+| 4 | LFM3's original eight awake and twelve tool/file requests follow Qwen4. Its load floor is 5.25 GiB. [Live handoff](../../../reports/2026-12-13-lfm3-after-current-qwen4-cache-registration.md) |
+| 5 | Higher Qwen4 precision, conventional/compact Inkling and Bonsai pack variants await space. Use a fixed lookup and drafting off first. Compare source grounding, failed-read recovery, Hindi literals, executable code and the saved diff. Test MTP separately. |
+| 6 | Stock and Tandem Windows builds are linked, and the Strata Windows route has a signed artifact preflight. CUDA execution remains open. Start with stock expert cache off/on and same-GGUF Tandem, then Strata on its own verified pack. Compare stock Flash and the two-pass overlay separately at matched effort and output. [Windows Tandem](../../../reports/2026-12-12-tandem-windows-fork-linked-and-passive-ram.json) · [Strata](../../../reports/2026-12-13-strata-230-signed-windows-route-and-memory.json) |
+
+## Alternate Qwen4 precision
+
+Bounded header reads verified **1,053 tensor descriptors** apiece for the
+three AgentionAI trunks, the same chat-template digest, named MTP tensors
+and no embedded lookup. The publisher's **20.27 GiB** Q8 lookup is one
+tensor with the same dimensions as the candidate IQ4_NL lookup. The
+ranges do not show interchangeable lookup payloads or native compatibility.
+
+| AgentionAI trunk | Trunk size | Free space with candidate IQ4 lookup and reserve | Free space if the lookup is already qualified locally |
+|---|---:|---:|---:|
+| AP-Q4_K_XL | 21.51 GiB | 44.74 GiB | 34.01 GiB |
+| AP-Q5_K_M | 25.44 GiB | 48.67 GiB | 37.94 GiB |
+| AP-Q6_K | 28.16 GiB | 51.39 GiB | 40.66 GiB |
+
+These estimates include the existing 12 GiB reserve and exclude extra
+scratch. AP-Q6 with the publisher's own Q8 lookup needs 60.93 GiB free.
+Prefer the existing Unsloth shared-table comparison first. Screen AP as a
+secondary quantizer after verifying the intended lookup is actually
+loaded and the same inference template is in use. Publisher token-
+distribution agreement supplies a reason to run it. It supplies no local
+grading result. [Exact artifact ranges and digests](../../../reports/2026-12-13-qwen4-ap-alternate-precision-range-preflight.json)
+· [AgentionAI release](https://huggingface.co/agentionai/Qwen4-35B-A3B-AP-GGUF/blob/37c3df2adccf05845f1791ac0e4bee9c0fecd1f6/README.md)
+
+For this PC, prioritize correct source delivery and recovering the right
+prefix. Prefill took **92.2%** of a correct cold Qwen4 12K turn. Logical
+occupancy can grow within an arena allocated up front. Increasing the slot
+only helps after the client delivers the needed files and the server
+processes them in time. Keep high/512 for the measured instruction
+workflow and score uncapped effort on the difficult cases separately.
+[Context and latency budget](../../../reports/2026-12-13-qwen4-prefill-deadline-budget.md)

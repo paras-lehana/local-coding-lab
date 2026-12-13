@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · update the article decisions and verify the next owner.**
+Three alternate Qwen4 precision files passed bounded header inspection.
+The compact 36-request observer closed at its RAM gate, and the
+output-cap replay verified the result. The article snapshot links the
+current rankings and open editor, context, backend and package controls.
+[Current summary](../docs/tasks/2026-12-11-december-article-review/2026-12-13-article-decisions-and-current-ranks.md)
+· [Artifact check](../reports/2026-12-13-qwen4-ap-alternate-precision-range-preflight.json)
+
 **13 December · restore the LFM3 next-model handoff.** The older
 watcher ended below its 5.25 GiB floor with zero requests. The
 new observer waits on the verified Qwen4 and compact owners and

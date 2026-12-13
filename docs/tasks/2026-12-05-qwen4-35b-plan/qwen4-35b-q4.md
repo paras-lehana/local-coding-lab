@@ -1,5 +1,14 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · alternate Q4/Q5/Q6 release.** The pinned AgentionAI
+trunks share a chat-template digest and omit the lookup table. With a
+qualified IQ4 lookup on disk, their new transfers would need 34.01,
+37.94 and 40.66 GiB free including reserve. The publisher's own Q8
+lookup is a separate 20.27 GiB artifact. Use the original Unsloth
+same-table experiment first, with drafting off. This range check
+leaves native loader and coding results open.
+[Exact publisher headers](../../../reports/2026-12-13-qwen4-ap-alternate-precision-range-preflight.json)
+
 **13 December · 12K checkpoint comparison restored.** The original
 12,267-token comparison now follows the active Continue changed-rule
 trial. Use the same CPU 16K q8_0 profile to compare four checkpoints
