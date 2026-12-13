@@ -1,5 +1,11 @@
 # Current model comparison
 
+**13 December · replay the original worker-pool assertions individually.**
+Qwen3.5 0.8B Q8 yielded three passes from nine verdicts. Qwen3 8B
+Q4 yielded two from eight. The 0.8B Infinity guest aborted during
+cleanup, and two 8B cases stayed pending. The original Linux
+grades are preserved. [Complete per-case diagnostics](../reports/2026-12-13-compact-and-8b-independent-pool-assertions.md)
+
 **13 December · isolate a higher weight quant on the same file prompt.**
 Qwen3 0.6B Q4 and Q8 both returned **3/9 facts** with and without
 the output schema. With a schema, Q8 raised grounded citations from

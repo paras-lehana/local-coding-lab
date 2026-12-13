@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**13 December · publish individual bounded worker-pool results.**
+Ten separate assertions per model capture both a count of verdicts
+and each exact pass, failure or unscored disposition. The tables have
+**2,109 attempts in 1,890 configurations**. All 2,107 earlier
+attempt seals were verified.
+[Current tables](../reports/2026-12-13-experiment-tables-independent-pool-wasm-v1/index.md)
+· [Page manifest](../reports/2026-12-13-experiment-tables-independent-pool-wasm-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-13-independent-pool-wasm-matrix-adoption.json)
+
 **13 December · add the native matched Q8 final-answer requests.**
 The two new configurations join the exact Q4 controls. The tables
 contain **2,107 attempts across 1,890 configurations**, with all

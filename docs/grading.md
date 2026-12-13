@@ -193,6 +193,13 @@ silent replies and one thinking-off comparison. Silence in the
 original fixture still has an unset frozen verdict.
 [Exact follow-up checks](../reports/2026-12-13-silent-pool-quickjs-results.md)
 
+Ten original worker-pool assertions also ran one at a time in
+fresh guests for the two archived responses whose Node runs
+returned no grade. The outcome records keep assertion failures,
+unsettled promises and guest cleanup failures distinct. The
+process-level unhandled-rejection field remains unset.
+[Exact independent assertions](../reports/2026-12-13-compact-and-8b-independent-pool-assertions.md)
+
 ## Model-authored tests
 
 Record the number of tests that actually ran. An empty successful exit

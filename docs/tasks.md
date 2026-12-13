@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · recover two archived worker-pool comparisons.**
+The independently bounded checks returned nine verdicts for
+Qwen3.5 0.8B Q8 and eight for Qwen3 8B Q4. The unscored cases
+retain their exact disposal or unsettled status. A separate live
+observer is waiting for the original four Qwen3.5 Q4 4K-context
+requests at a smaller resident ceiling.
+[Independent grades](../reports/2026-12-13-compact-and-8b-independent-pool-assertions.md)
+· [Verified 4K registration](../reports/2026-12-13-qwen35-q4-ws075-occupied4k-registration.json)
+
 **13 December · test both matched Q8 file replies and restore priority.**
 The exact six-source Q8 control and typed final closed in **42.44 s**
 and **38.06 s**. Both scored **3/9 facts**. Grounded citations were

@@ -2,6 +2,17 @@
 
 ## Latest status and resume order
 
+**13 December, 23:29 IST.** The Qwen3.5 0.8B Q4 4K observer
+is live for the original 4,125-token cold, repeat and middle-edit
+requests, plus the 57-token omission check. It requires 4.75 GiB
+available RAM and keeps the original 12 GiB commit and 3 GiB stop
+floors. Its resident ceiling is 0.75 GiB. The 36-request comparison
+retains its existing 6 GiB gate and settings. Two worker-pool archive
+diagnostics yielded 17 observed assertions and three explicitly
+unscored cases.
+[Live 4K profile](../../../reports/2026-12-13-qwen35-q4-ws075-occupied4k-registration.json)
+· [Exact coding verdicts](../../../reports/2026-12-13-compact-and-8b-independent-pool-assertions.md)
+
 **13 December, 23:15 IST.** A smaller RAM window admitted both
 Qwen3 0.6B Q8 final-answer cases. The matched Q4 and Q8 requests
 all preserved **1,605** input tokens and six exact file bodies.

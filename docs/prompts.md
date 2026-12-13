@@ -1,5 +1,14 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the compact model's context and coding checks.**
+Registered the exact 4K occupied-context rung under a 0.75 GiB
+resident ceiling. The primary three-quant history sequence remains
+live. Bounded QuickJS produced 17 assertion verdicts across the
+two archived worker-pool answers. Three cases carry an explicit
+unscored disposition.
+[Run registration](../reports/2026-12-13-qwen35-q4-ws075-occupied4k-registration.json)
+· [Diagnostic report](../reports/2026-12-13-compact-and-8b-independent-pool-assertions.md)
+
 **13 December · use a RAM opening for the matched weight test.**
 The two Qwen3 Q8 requests reached native inference and returned
 complete replies. Validating the same six-file requests against the

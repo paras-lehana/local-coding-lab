@@ -1,0 +1,129 @@
+{
+  "observed_at": "2026-12-13T23:29:36.042273+05:30",
+  "status": "live-waiting-for-4k-rung-admission",
+  "observer": {
+    "pid": 74380,
+    "plan_sha256": "adffb9071375ea1459a37a58bdeadbd21130952885300fde9925ee4423405515",
+    "born": 1797184388.9702206,
+    "waiting_sha256": "933ab824a19b27a1806be6655a616dcfd7490c437fe3403eabf911d2d3dd26f9"
+  },
+  "primary_observer": {
+    "pid": 960,
+    "born": 1797165398.107087,
+    "program": "resume_compact_qwen35_occupied_context_exact.py",
+    "waiting_sha256": "257de664323f2147674beb40b0bd13a1874893e80f44b7635c52e0f902209dc7",
+    "plan_sha256": "c2046b5de3cde37d893ee37232898800c44c3d9e95bd0c1c2cdb1171882f8153",
+    "program_sha256": "e7038b51be87598fb79ccb9c50173e162937d6286a2066e9333ad6927f2c2bc4"
+  },
+  "binding": {
+    "controller": "34451c2cda35ac6115cbbd07924e2b7957209d1a136c917be1be7b3f4bd460e0",
+    "existing_lease": "b981d74ca9f83075993e7532c4ee44a1b5d8cc9edecdfe95f2a36cd49eb6d9a7",
+    "primary_plan": "c2046b5de3cde37d893ee37232898800c44c3d9e95bd0c1c2cdb1171882f8153",
+    "primary_collector": "6a081e667038b2622841a626b533e3469a603566db76d99dc5694c66fd4c208f",
+    "verified_runtime_profile": "27d57ea48951adf9648244098f76abfc31171e3568f472bb621ef74f324d8e27",
+    "paired_context_calibration": "6908d08d63f9ae3cf400f8a948478c7852e024b6b1154aa5efe165b8e81bd487",
+    "prior_native_resource_report": "52b103564966ff57af995938a8849f3bf2a95824edb228313dd47c4c405ab203",
+    "frozen_rubric": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8"
+  },
+  "cases": {
+    "rung": 4096,
+    "rows": [
+      {
+        "target": 4096,
+        "variant": "cold",
+        "occupied_input_tokens": 4125,
+        "cache_requested": false,
+        "request_sha256": "2981d0701910266ef1e73a3e5aff168b84b64c8e1b5f252a78ba16ad82fbd71c",
+        "render_sha256": "2b5f0d200180b83d872277ecb7a72294493f17b770c133a3efba93ac8eefdefa",
+        "token_receipt_sha256": "adedc93054c7d3e83bc6acc429b25de9d6ed6566112c5b1c5bdd04e7b5c34565"
+      },
+      {
+        "target": 4096,
+        "variant": "repeat",
+        "occupied_input_tokens": 4125,
+        "cache_requested": true,
+        "request_sha256": "efb0a37ce0a111908a737520ab0a8a48146b83c4bd5940043b20bcfcabf2d969",
+        "render_sha256": "2b5f0d200180b83d872277ecb7a72294493f17b770c133a3efba93ac8eefdefa",
+        "token_receipt_sha256": "adedc93054c7d3e83bc6acc429b25de9d6ed6566112c5b1c5bdd04e7b5c34565"
+      },
+      {
+        "target": 4096,
+        "variant": "middle-edit",
+        "occupied_input_tokens": 4125,
+        "cache_requested": true,
+        "request_sha256": "1a5a03e60956e94da7baa8af086388095d8817d19525dee707d1303cede6a280",
+        "render_sha256": "568e48873c1703b4e0df544324027725ac460b3e145192cd936d70c9ffe50b1e",
+        "token_receipt_sha256": "4ac0c4ecfb5b9525857b3384d629f8413502b12ff0dbf152530aa69fadd1b1d8"
+      },
+      {
+        "target": 4096,
+        "variant": "omitted-history",
+        "occupied_input_tokens": 57,
+        "cache_requested": false,
+        "request_sha256": "984d648cc83add712da95887e6e19e763f900f057b2d863ef54351765ff29faf",
+        "render_sha256": "4ffc24e91614d2ff5c66ba62291a1522ae3ceab1541f0b0c4ca5be4f40a70d96",
+        "token_receipt_sha256": "75e25da062e50e93809bc8755cb2850a88b9c343e3419e3e41e342112413265f"
+      }
+    ],
+    "input_capacity": 16384,
+    "output_cap": 1024,
+    "deadline_seconds": 600
+  },
+  "profile": {
+    "native_argument_sha256": "80929c27a4349dabd014ddc7debe1983baf6cb92be27ae12048e25fd6797c460",
+    "original_floors": {
+      "load_min_ram_free_gib": 6,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "trial_floors": {
+      "load_min_ram_free_gib": 4.75,
+      "load_min_commit_available_gib": 12,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "original_resident_gib": 2,
+    "trial_resident_gib": 0.75,
+    "max_job_seconds": 5000,
+    "ctx_tokens": 16384
+  },
+  "controls": {
+    "five_memory_boundary_controls_passed": true,
+    "primary_plan_intact": true,
+    "retained_four_original_requests": [
+      "cold",
+      "repeat",
+      "middle-edit",
+      "omitted-history"
+    ],
+    "current_queue_from_registration": {
+      "pid": 960,
+      "born": 1797165398.107087,
+      "program": "resume_compact_qwen35_occupied_context_exact.py",
+      "waiting_sha256": "257de664323f2147674beb40b0bd13a1874893e80f44b7635c52e0f902209dc7",
+      "plan_sha256": "c2046b5de3cde37d893ee37232898800c44c3d9e95bd0c1c2cdb1171882f8153",
+      "program_sha256": "e7038b51be87598fb79ccb9c50173e162937d6286a2066e9333ad6927f2c2bc4"
+    },
+    "controller_sha256": "029731f8ad0b43ff95c25e19b07a4c3653c228ccb7ea11c1e7d5c3ee1c5a2714",
+    "launch_plan_sha256": "adffb9071375ea1459a37a58bdeadbd21130952885300fde9925ee4423405515"
+  },
+  "prelaunch_samples": {
+    "total": 128,
+    "entry_eligible": 1,
+    "available_ram_peak_bytes": 5135097856,
+    "latest_sample": {
+      "available_ram_bytes": 4455776256,
+      "available_commit_bytes": 15765254144,
+      "time": "2026-12-13T23:29:35.437722+05:30"
+    }
+  },
+  "native_requests_at_observation": 0,
+  "separate_primary_three_quant_36_request_plan_preserved": true
+}
