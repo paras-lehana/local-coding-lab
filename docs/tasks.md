@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**13 December · adopt all 33 original Python algorithm grades.**
+Recovered dependency and scheduling configurations for capped Qwen3
+1.7B Q6 and Qwen3.5 4B Q6 GPU33. The new columns distinguish correct
+optimization results from input mutations, and cyclic from acyclic cases.
+The import added 33 archived snapshots and verified all earlier selections.
+[Main configuration table and integrity receipt](../reports/2026-12-13-python-graphs-matrix-adoption.json)
+
 **13 December · recover Python dependency and scheduling behavior by case.**
 Verified 33 requests, replies and isolated outcomes. Qwen4 passed both
 contracts. Qwen3 4B Instruct's dependency score fell to 63/64 on the

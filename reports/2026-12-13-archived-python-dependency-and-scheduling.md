@@ -7,6 +7,7 @@ four-expert GPU profile. This comparison covers **17 dependency runs and
 16 scheduling runs**. Each row links an exact original request, terminal
 reply and isolated outcome to the frozen prompt for its task.
 [Machine-readable check evidence](2026-12-13-archived-python-dependency-and-scheduling.json)
+· [Canonical configuration table](2026-12-13-experiment-tables-python-graphs-v1/index.md)
 
 ## Dependency ordering
 

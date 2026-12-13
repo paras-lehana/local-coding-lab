@@ -1,10 +1,16 @@
 # Experiment coverage index
 
-**13 December · compare dependency and scheduling checks across deployments.**
-The companion table separates cyclic and acyclic graphs and distinguishes
-incorrect profit from an input mutation after correct profit. It records
-17 dependency and 16 scheduling requests against their original isolated
-outcomes. [Per-case comparisons](../reports/2026-12-13-archived-python-dependency-and-scheduling.md)
+**13 December · add dependency and scheduling checks to the main table.**
+Fifteen columns record grouped dependency checks, scheduling profit,
+input mutation and reply format. The table covers 17 dependency and 16
+scheduling runs, with four original configurations recovered from the
+archived launch and dispatch. The main ledger now holds **1,824
+configurations and 1,876 snapshots**. The import verified all 1,843 prior
+attempt seals and 442,941 earlier explicit cells.
+[Current configuration tables](../reports/2026-12-13-experiment-tables-python-graphs-v1/index.md)
+· [Manifest](../reports/2026-12-13-experiment-tables-python-graphs-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-13-python-graphs-matrix-adoption.json)
+· [Per-case comparisons](../reports/2026-12-13-archived-python-dependency-and-scheduling.md)
 
 **13 December · add original worker-pool verdicts to the main table.**
 Fourteen columns show all eleven checks, the total, reply format, and the
@@ -13,7 +19,7 @@ compile/load failures and six absent verdicts use explicit inapplicable
 behavior cells. The other 1,801 configurations default to `not-tried`
 for these columns. The ledger now contains **1,820 configurations and
 1,843 snapshots**. The 300 ms Gemma diagnostic keeps its separate grade.
-[Current configuration table](../reports/2026-12-13-experiment-tables-js-pool-v1/index.md)
+[Worker-pool configuration table](../reports/2026-12-13-experiment-tables-js-pool-v1/index.md)
 · [Manifest](../reports/2026-12-13-experiment-tables-js-pool-v1/manifest.json)
 · [Adoption receipt](../reports/2026-12-13-js-pool-matrix-adoption.json)
 · [Original worker-pool outcomes](../reports/2026-12-13-archived-javascript-worker-pools.md)

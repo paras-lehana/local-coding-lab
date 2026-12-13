@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · select archived Python outcomes on their original settings.**
+Bound the four missing configurations through their saved generation
+requests and runtime profiles. Added score columns with the original
+check denominators. The scheduler fields keep profit, list mutation
+and other errors visible independently.
+[Adoption evidence](../reports/2026-12-13-python-graphs-matrix-adoption.json)
+
 **13 December · verify archived dependency and scheduling prompts.**
 Read the original isolated checks against the identical frozen prompt
 hash for each task. The dependency reader groups cyclic and acyclic cases.
