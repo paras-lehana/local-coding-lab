@@ -1,5 +1,16 @@
 # December article review and experiment decisions
 
+## 13 December · review full-suite delivery by setting
+
+Verified all 156 original frozen task requests in 13 coherent
+settings. Qwen4 Q4 high retains seven fully passing behavior
+verdicts. Its original worker-pool and deep-merge follow-up dry runs
+validated the exact 512-token ceiling. Both old coordinators are
+inactive. Their prefill prerequisite deferred before load. Carry
+the frozen requests forward after separate GPU qualification.
+Live compact and CPU-editor admits retain their existing sequence.
+[Coding coverage and required retries](../../../reports/2026-12-13-coherent-frozen-coding-coverage.md)
+
 ## 13 December · cache task and reasoning settings
 
 The current matrix contains **1,837 settings and 2,033 evidence

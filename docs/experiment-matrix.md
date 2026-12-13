@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**13 December · view frozen coding coverage across coherent settings.**
+The cohort comparison groups 156 exact requests without pooling
+settings. It distinguishes complete replies, source screens, full
+behavior verdicts and which cases still need a native rerun. Four
+profiles have all 12 verdicts. The per-case configuration matrix
+below retains the original rows.
+[Coherent 12-task coverage](../reports/2026-12-13-coherent-frozen-coding-coverage.md)
+
 **13 December · index frozen stateful cache grades.**
 Nine columns distinguish constructor validation, trace results, raw
 format and source screening. Fifty-seven original request snapshots

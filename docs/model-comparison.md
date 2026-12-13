@@ -1,5 +1,13 @@
 # Current model comparison
 
+**13 December · compare the twelve frozen coding tasks within each launch setting.**
+The audit matched **156 requests across 13 settings**. Four settings
+reached all 12 task verdicts and passed no whole task. Qwen4 Q4
+default high passed all seven of its fully graded tasks. Four original
+replies hit the output limit and TTL/LRU was screened.
+The matched JavaScript cap checks pass offline.
+[Coverage and original gaps](../reports/2026-12-13-coherent-frozen-coding-coverage.md)
+
 **13 December · distinguish stateful cache behavior from source screening.**
 Fifteen deployments passed **34/34** across 57 original replies.
 Qwen3.5 4B Q6 GPU33 led the passing requests at **14.64 s** with

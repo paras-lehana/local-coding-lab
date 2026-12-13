@@ -1,5 +1,14 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · original default-high cohort and JavaScript follow-ups.**
+The four-expert Q4 run set reached eight complete answers and
+passed its seven full frozen grades. Worker pool and deep merge
+hit the output limit. The prepared 512-token retries match the
+original input and output budget in both dry runs. The old prefill
+stage deferred at 6,381 MiB free against 7,000 MiB required. Keep
+the original receipts and qualify GPU admission before a new run.
+[Whole original profile and remaining cases](../../../reports/2026-12-13-coherent-frozen-coding-coverage.md)
+
 **13 December · archived SQLite scoring.** Q4 high with four GPU
 expert layers passed **20/20** reporting and **20/20** interval
 fixtures. Both replies fenced their SQL. GPT-OSS 20B medium ties the

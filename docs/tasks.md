@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · reconcile original twelve-task coding coverage.**
+Verified 13 precise launch settings. Qwen4 high passed seven fully
+graded tasks, with four output limits and one source screen. Its
+original GPU worker-pool and deep-merge retry checks passed offline.
+Their earlier predecessor deferred below its 7,000 MiB VRAM load
+floor. Current GPU admission remains a separate qualification.
+[Coverage and retry disposition](../reports/2026-12-13-coherent-frozen-coding-coverage.md)
+
 **13 December · recover the frozen cache behavior evidence.**
 Of 57 original replies, 51 reached every check and 15 passed all 34.
 Twenty replies rejected the constructor inputs and passed zero

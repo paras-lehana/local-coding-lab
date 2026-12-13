@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · audit coherent frozen coding cohorts and recover exact JavaScript follow-ups.**
+Verified 156 captured requests against their original 12-task suite
+and effective request options. Both original Qwen4 512-token
+JavaScript dry runs matched the requested condition. The historical
+prefill attempt stopped on its VRAM admission gate.
+[Request, grade and dry-run evidence](../reports/2026-12-13-coherent-frozen-coding-coverage.json)
+
 **13 December · bind the TTL/LRU test to its original receipts.**
 Verified 57 exact native requests and kept five print/import
 diagnostics separate. Constructor checks, stateful trace first

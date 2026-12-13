@@ -1,5 +1,12 @@
 # Evidence records for every model
 
+**13 December · separate same-setting coding coverage from mixed sessions.**
+Thirteen cohorts have exact frozen request, setting and completion
+evidence. Four supply 12 full task verdicts. The Coder 14B collection
+used two working-set ceilings and keeps its individual evidence.
+The audit shows which settings still need new replies or review.
+[Frozen coding coverage](../reports/2026-12-13-coherent-frozen-coding-coverage.md)
+
 **13 December · reconcile the handoffs and measured cache recovery.**
 Updated **12 checklist entries across six checkpoints**. The current
 roster records the compact Q4/Q6/Q8 artifact and queue status, both
