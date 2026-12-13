@@ -1,5 +1,15 @@
 # Experiment coverage index
 
+**13 December · show what each model actually decoded from the screenshot.**
+Four archived rows now show whether the PNG was sent and how many image
+tokens and batches completed. Qwen4 decoded **882 tokens in 28 batches**.
+Gemma 3 12B decoded **256 in 16**. Both omission requests recorded
+**zero** and neither returned the required empty JSON. All **1,716** earlier
+seals remain intact, bringing the matrix to **1,720 evidence snapshots
+across 1,810 configurations**. The four snapshots reuse earlier requests.
+[Updated tables](../reports/2026-12-13-experiment-tables-screenshot-delivery-v1/index.md)
+· [Adoption receipt](../reports/2026-12-13-screenshot-delivery-canonical-adoption.json)
+
 **13 December · add verified instruction-route measurements.** The matrix
 now contains **1,716 evidence snapshots across 1,810 configurations**.
 Seven archived file workflows add four measures for opening path exposure,

@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · add screenshot delivery to the canonical comparison.**
+Adopted four archived observations on the existing Qwen4 and Gemma 3
+configurations. The original model answers, grades and attempt seals remain
+available. The new columns show exact image delivery, decoded tokens,
+completed batches and omission output. The compact Qwen live workers
+are still waiting on their memory gate.
+[Canonical receipt](../reports/2026-12-13-screenshot-delivery-canonical-adoption.json)
+
 **13 December · verify the native screenshot baseline.** An offline log
 review now recognizes the batched encoder path and requires matching
 decode-completion lines. Reconstructed all four original streamed replies

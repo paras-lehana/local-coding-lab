@@ -1,6 +1,12 @@
 # Experiment coverage ledger
 
-**13 December · searchable file-route evidence.** The current 366-column
+**13 December · distinguish screenshot delivery from model accuracy.** The
+comparison tables record the frozen PNG's presence on the wire, successful
+image token and batch counts, and exact omission output. The 1,806
+unreviewed configurations show `not-tried` in these columns.
+[Current matrix](../reports/2026-12-13-experiment-tables-screenshot-delivery-v1/index.md)
+
+**13 December · searchable file-route evidence.** The preceding 366-column
 export shows how many source paths the original request named, whether first read
 order followed the exact returned prerequisites, and how many source
 returns reached acknowledged and finished requests. These measures can

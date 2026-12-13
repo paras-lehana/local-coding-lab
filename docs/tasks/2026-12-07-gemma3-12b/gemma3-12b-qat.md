@@ -66,6 +66,12 @@ The cold replay's last prefill batch drops from **359.13 s** to **260.71 s**, wh
 
 ## Screenshot diagnostics
 
+The native log shows **16 completed batches of 16 image tokens**. The
+same question with the image omitted decoded zero tokens, and the reply
+contained five diagnostic entries inside a JSON fence. It failed the
+required empty response. The two arms used different working-set ceilings.
+[Exact image and omission evidence](../../../reports/2026-12-13-archived-native-screenshot-delivery.json)
+
 The exact BF16 projector and the benchmark's original PNG reached the CPU runtime. The 4K profile saw **330 input tokens** with the image, including **256 image tokens**. First visible text arrived at **138.469 s** and the complete reply at **291.266 s**. The answer fails raw JSON and the unchanged inner object gives **10/12 exact diagnostic fields**. It gets both diagnostic codes wrong, adds two entries, and correctly returns null for the redacted commit. On the same image rubric, Qwen4 returns strict JSON and **12/12** in **215.468 s** under its previously reported profile. [Gemma pair](../../../reports/2026-12-07-gemma3-12b-qat-cpu-vision-pair.json) · [Qwen4 control](../../../reports/2026-12-06-qwen4-35b-q4-vision-diagnostics.json)
 
 The omission arm receives **72 input tokens** and invents five diagnostics in **196.485 s**. Its 10 GiB resident ceiling allowed a sampled peak of **9.03 GiB**. The image-present arm uses the same native arguments and a separately reviewed 9.5 GiB ceiling after the 14 GiB RAM admission requirement was unavailable. It reaches **9.50 GiB** and leaves at least **3.51 GiB** available during sampling. Both owned Jobs close cleanly and the monitored event history is unchanged. The different ceilings are recorded for the runtime comparison.

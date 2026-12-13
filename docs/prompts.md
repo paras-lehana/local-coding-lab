@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the model and settings checklist.** Registered
+four verified screenshot observations in the master table and linked the
+original Qwen4 and Gemma 3 model reports. The ledger distinguishes the
+number of image tokens processed from output accuracy and leaves earlier
+scores intact. Available RAM kept the compact Qwen native queue waiting.
+[Canonical receipt](../reports/2026-12-13-screenshot-delivery-canonical-adoption.json)
+
 **13 December · continue the model and settings checklist.** Available RAM
 kept new model dispatch waiting. Verified that the same screenshot and
 question reached both archived native models. Added a request-log check

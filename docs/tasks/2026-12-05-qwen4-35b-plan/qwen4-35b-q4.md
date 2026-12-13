@@ -440,6 +440,12 @@ On the 4K mixed q8_0 profile, Qwen4 delivered **all eight answers in strict JSON
 
 ## Screenshot diagnostics
 
+The archived image request decoded **882 image tokens in 28 completed
+batches**. The text-only request decoded zero. The total prompt increased
+by 884 tokens, including the image wrapper. Both observations are now
+recorded on the original configuration rows.
+[Exact input and decoder results](../../../reports/2026-12-13-archived-native-screenshot-delivery.json)
+
 The verified 614,194,208-byte Q8 projector let the same Q4 model read a synthetic diagnostics screenshot. It returned strict JSON with **12/12 exact fields** and `null` for the redacted build commit. The request occupied 968 input tokens and finished in **215.468 s**. The text-only control finished in **88.453 s** and correctly described the missing attachment, then gave a prose explanation and an example instead of the requested single JSON object. Both requests used the 4K slot, mixed q8_0 and a 512-token reasoning ceiling. The projector condition left a minimum of 2,786 MiB VRAM free and reached 7.29 GiB process private commit. This served profile generates text from image inputs. [Screenshot and omission evidence](../../../reports/2026-12-06-qwen4-35b-q4-vision-diagnostics.json)
 
 ## 8 December native tokenizer calibration
