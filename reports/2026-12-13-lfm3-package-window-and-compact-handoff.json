@@ -1,0 +1,31 @@
+{
+  "scope": "Observed serial CPU benchmark admission closeout and successor sampling. No model scores updated.",
+  "lfm3": {
+    "result": "capacity-deferred",
+    "job": "qad-awake",
+    "available_ram_floor_gib": 5.25,
+    "available_ram_peak_gib": 5.171787261962891,
+    "samples": 586,
+    "admissible_samples": 0,
+    "live_cases": 0,
+    "first_sample_local": "2026-12-13T19:49:11.266085+05:30",
+    "last_sample_local": "2026-12-13T21:49:05.640231+05:30",
+    "sample_sha256": "7cd92dd4e0429a1cf741062e0194c1ac7a3437a0662f4b58e4a2c3158cb14333",
+    "terminal_sha256": "5e8dbea61e8eeba6df8da3ca482faaa9bae2e4bf34922bfd16e296b6ab055069"
+  },
+  "compact_qwen35": {
+    "handoff_sha256": "adec8c3d5e72326030bbffc0298243248181b2e51236d4e4fd42f423feb6f170",
+    "available_ram_floor_gib": 6,
+    "first_admission_sample": {
+      "available_ram_bytes": 4720308224,
+      "available_commit_bytes": 16847200256,
+      "time": "2026-12-13T21:49:24.872906+05:30",
+      "eligible": false
+    },
+    "eligible_at_first_sample": false
+  },
+  "after_compact": {
+    "next": "Qwen3.5 Q4 exact-output replay, then actual Qwen4 Continue changed-rule workbench",
+    "qwen4_available_ram_floor_gib": 7
+  }
+}

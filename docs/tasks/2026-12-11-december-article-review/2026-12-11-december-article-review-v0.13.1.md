@@ -2,6 +2,13 @@
 
 ## Latest status and resume order
 
+**13 December, 21:50 IST.** The LFM3 package window closed before load.
+Its 586 samples peaked at 5.17 GiB available RAM against 5.25 GiB
+required. The compact Qwen3.5 occupied-context observer verified the
+closeout and began its own 6 GiB admission window. The exact-output
+replay and Qwen4 Continue changed-rule run remain queued behind it.
+[Terminal and live handoff](../../../reports/2026-12-13-lfm3-package-window-and-compact-handoff.json)
+
 **13 December, 21:43 IST.** Measured all 24 ledger transport packets
 with the corresponding GGUF vocabularies and templates. Six original
 counts matched their saved native usage. Every packet fits the original
