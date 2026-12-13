@@ -1,5 +1,18 @@
 # Experiment coverage index
 
+**13 December · index 49 exact SQLite results.**
+Eight columns expose correct fixtures, broken outputs and raw reply
+format. Four historical settings were recovered. The ledger now has
+**1,831 configurations, 1,955 evidence snapshots and 467 columns**.
+The import retained 1,906 earlier attempt seals and
+443,454 explicit cells. The two Flint
+residency settings retain separate native identities and share the
+verdict on their identical SQL.
+[Current configuration tables](../reports/2026-12-13-experiment-tables-sql-archive-v1/index.md)
+· [Manifest](../reports/2026-12-13-experiment-tables-sql-archive-v1/manifest.json)
+· [Evidence adoption](../reports/2026-12-13-sql-archive-matrix-adoption.json)
+· [SQLite comparison](../reports/2026-12-13-archived-sqlite-reporting-and-islands.md)
+
 **13 December · add atomic inventory and two-file invoice checks.**
 Eleven columns give full and grouped behavior scores, load acceptance
 and raw reply format. Sixteen inventory and ten invoice requests reached

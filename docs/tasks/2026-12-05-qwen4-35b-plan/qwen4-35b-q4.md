@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**13 December · archived SQLite scoring.** Q4 high with four GPU
+expert layers passed **20/20** reporting and **20/20** interval
+fixtures. Both replies fenced their SQL. GPT-OSS 20B medium ties the
+interval result with an unfenced reply. Use the Qwen4 setting as the
+two-task behavior control when comparing the next matched effort and
+editor runs. [Cross-model comparison](../../../reports/2026-12-13-archived-sqlite-reporting-and-islands.md)
+
 **13 December · original Python answers by failure mode.** The archived
 Q4 experts4 inventory request passed all **10/10** checks, tied with
 Coder 14B Q4. The capped high/512 invoice reply met the raw JSON

@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**13 December · compare archived SQLite reporting and interval prompts.**
+Verified 17 reporting and 32 interval requests against their pinned
+frozen prompts, original replies and isolated outcomes. Query correctness
+and original delivery format retain separate fields. Flint's identical
+SQL shares its verdict across two independently observed native replies.
+[Exact evidence](../reports/2026-12-13-archived-sqlite-reporting-and-islands.json)
+
 **13 December · continue the plan and refresh task-specific ranks.**
 Bound original isolated receipts to the unchanged synthetic Python
 inventory and two-module invoice prompts. Verified 30 exact native

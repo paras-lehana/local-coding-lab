@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**13 December · recover reporting and interval SQLite verdicts.**
+Qwen4 Q4 scored 20/20 on both tasks. GPT-OSS medium scored 20/20 on
+intervals without fencing the query. The comparison distinguishes
+wrong ordered rows, schema errors and SQLite execution errors. No
+native response or candidate query ran in the archive review.
+[Per-profile comparison](../reports/2026-12-13-archived-sqlite-reporting-and-islands.md)
+· [Canonical adoption](../reports/2026-12-13-sql-archive-matrix-adoption.json)
+
 **13 December · recover inventory and invoice correctness.**
 Grouped the original outcomes of 30 completed replies. Qwen4 Q4 and
 Coder 14B Q4 pass atomic reservation. Coder 14B gets 14/15 on the two-file

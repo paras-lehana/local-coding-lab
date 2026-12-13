@@ -1,5 +1,12 @@
 # Current model comparison
 
+**13 December · compare reporting and nested-interval SQL behavior.**
+Qwen4 Q4 high with four GPU expert layers passed both tasks at
+**20/20** with Markdown-fenced SQL. GPT-OSS 20B medium passed the
+interval task at **20/20** with an unfenced query. Most reporting
+failures reference unknown columns. Nineteen interval replies executed
+and returned wrong rows. [Exact archived comparison](../reports/2026-12-13-archived-sqlite-reporting-and-islands.md)
+
 **13 December · compare atomic fixes and exact money across two files.**
 Qwen4 Q4 and Coder 14B Q4 pass **10/10** inventory checks. Coder 14B
 leads invoice behavior at **14/15** and accepts a Boolean quantity.

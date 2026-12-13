@@ -1,5 +1,18 @@
 # December article review and experiment decisions
 
+## 13 December · compare all available frozen SQLite receipts
+
+The canonical matrix now records **1,831 settings and 1,955 snapshots**.
+Qwen4 Q4, high with four GPU expert layers, solved both SQLite tasks.
+GPT-OSS medium solved the interval task with an unfenced query. Keep
+raw reply format and correct behavior separate in the matched rerun.
+Watch schema and duplicate amplification in reporting. Include nested
+intervals and touching endpoints in the held-out edit. The original
+score and the held-out editor result retain separate records. Native
+quantization, frontend and context trials remain queued.
+[Comparison and decision](../../../reports/2026-12-13-archived-sqlite-reporting-and-islands.md)
+· [Current configuration matrix](../../experiment-matrix.md)
+
 ## 13 December · checkpoint after exact coding archive review
 
 The [main ledger](../../experiment-matrix.md) now indexes **1,827 settings
