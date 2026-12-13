@@ -143,7 +143,7 @@
         "status": "incomplete",
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
-        "actual_file_grounding": "see-model-report-or-not-tried",
+        "actual_file_grounding": "Q4 at a 2,048 MiB expert-cache setting discovered all five active ledger-fixture files from the AGENTS.md-only opener and verified the changed runtime source on turn two. The 640-record workflow returned the exact count and all six follow-up facts in 365.38 s.",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "Q4 with a 2,048 MiB expert cache passed the 640-record linked-history task at 52,030 actual tokens in 365.38 s. Larger occupied editor context and same-task repeatability remain open.",
         "useful_precision_and_settings": "partial-or-not-tried",
@@ -159,6 +159,10 @@
         "long_context": {
           "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
           "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-14-history-root-discovery-audit.json",
+          "evidence_sha256": "130b42ac0556808c1ffba89a4069afb5e7a9130a5cce4f91a73d79aa7a440b9f"
         }
       }
     },
@@ -197,7 +201,7 @@
         "status": "incomplete",
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
-        "actual_file_grounding": "see-model-report-or-not-tried",
+        "actual_file_grounding": "QAT Q4_0 discovered all five active ledger-fixture files twice from root-only openings and read the changed runtime. It reported 318 for the 320-record run, while the separate 640-record run returned the correct count and all six facts.",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "64K QAT passed the 640-record linked-history task at 52,231 actual tokens in 631.56 s. The separate 320-record run returned 318. Live changed-rule editor and broader context controls remain open.",
         "useful_precision_and_settings": "partial-or-not-tried",
@@ -213,6 +217,10 @@
         "long_context": {
           "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
           "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-14-history-root-discovery-audit.json",
+          "evidence_sha256": "130b42ac0556808c1ffba89a4069afb5e7a9130a5cce4f91a73d79aa7a440b9f"
         }
       }
     },
@@ -251,7 +259,7 @@
         "status": "incomplete",
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
-        "actual_file_grounding": "see-model-report-or-not-tried",
+        "actual_file_grounding": "Balanced UD-Q4 found all five active ledger sources from the root-only opener and recovered all six follow-up facts with the fresh runtime file. Three separate Q4/Q5/Q6 profiles also found those sources but returned counts of 242 or 243 for the 120-record ledger.",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "Balanced UD-Q4 passed the 120-record task at 11,396 actual tokens. The Q4 f16-KV, Q5 and Q6 profiles recovered all six facts but reported 243, 243 and 242. Larger occupied context and the live editor remain open.",
         "useful_precision_and_settings": "partial-or-not-tried",
@@ -267,6 +275,10 @@
         "long_context": {
           "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
           "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-14-history-root-discovery-audit.json",
+          "evidence_sha256": "130b42ac0556808c1ffba89a4069afb5e7a9130a5cce4f91a73d79aa7a440b9f"
         }
       }
     },
@@ -305,7 +317,7 @@
         "status": "incomplete",
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
-        "actual_file_grounding": "see-model-report-or-not-tried",
+        "actual_file_grounding": "The dense QAT Q4_0 profile discovered the five active files and verified the changed runtime from a root-only opener. It answered the 120-record count and six follow-up facts in 2,029.03 s in the extended cohort.",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "Dense QAT passed the 120-record task at 10,133 actual tokens in the extended 2,029.03 s trial. The first follow-up reused zero tokens. No larger-record completion is recorded in this cohort.",
         "useful_precision_and_settings": "partial-or-not-tried",
@@ -321,6 +333,10 @@
         "long_context": {
           "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
           "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-14-history-root-discovery-audit.json",
+          "evidence_sha256": "130b42ac0556808c1ffba89a4069afb5e7a9130a5cce4f91a73d79aa7a440b9f"
         }
       }
     },
@@ -359,7 +375,7 @@
         "status": "incomplete",
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
-        "actual_file_grounding": "see-model-report-or-not-tried",
+        "actual_file_grounding": "Balanced UD-Q4 retrieved four of five active files on the first root-only turn. It read runtime.md only on the follow-up and recovered all six facts, while the original READY and read-inventory contract failed.",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "At 9,974 actual tokens, the balanced 30B profile returned six facts and the correct 120 count. READY and the read inventory failed. Larger occupied cases and live editor grading remain open.",
         "useful_precision_and_settings": "partial-or-not-tried",
@@ -375,6 +391,10 @@
         "long_context": {
           "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
           "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-14-history-root-discovery-audit.json",
+          "evidence_sha256": "130b42ac0556808c1ffba89a4069afb5e7a9130a5cce4f91a73d79aa7a440b9f"
         }
       }
     },
@@ -413,7 +433,7 @@
         "status": "incomplete",
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
-        "actual_file_grounding": "see-model-report-or-not-tried",
+        "actual_file_grounding": "Q4 f16 discovered all five active files, read the obsolete runtime rule once and reread the ledger. The changed runtime and six exact follow-up facts were verified. Its original count of 242 failed the 120-record ledger.",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "At 17,277 actual tokens, Kimi Linear Q4 f16 KV recovered all six facts and reread the changed file, but reported 242 instead of 120. Larger occupied cases and live editor grading remain open.",
         "useful_precision_and_settings": "partial-or-not-tried",
@@ -429,6 +449,10 @@
         "long_context": {
           "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
           "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-14-history-root-discovery-audit.json",
+          "evidence_sha256": "130b42ac0556808c1ffba89a4069afb5e7a9130a5cce4f91a73d79aa7a440b9f"
         }
       }
     },
@@ -467,7 +491,7 @@
         "status": "incomplete",
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
-        "actual_file_grounding": "see-model-report-or-not-tried",
+        "actual_file_grounding": "The recovered Q4 profile corrected the initial Claude path spelling error, then found all five active files and the updated runtime. Its exact 120 count and six follow-up facts finished in 1,177.59 s. The original interrupted run remains separate.",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "The 80B Q4 recovery profile passed the 120-record task at 10,102 actual tokens in 1,177.59 s. The first native profile stopped on the ledger turn. The 640-record and current editor trials remain open.",
         "useful_precision_and_settings": "partial-or-not-tried",
@@ -483,6 +507,10 @@
         "long_context": {
           "evidence_reference": "reports/2026-12-13-archived-long-history-verification.json",
           "evidence_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-14-history-root-discovery-audit.json",
+          "evidence_sha256": "130b42ac0556808c1ffba89a4069afb5e7a9130a5cce4f91a73d79aa7a440b9f"
         }
       }
     },
@@ -718,7 +746,7 @@
         "status": "incomplete",
         "artifact_identity": "recorded",
         "native_response": "Q2 on the static 32K Strata profile returned complete cold and warm greetings in 31.813 and 9.437 seconds.",
-        "actual_file_grounding": "The IQ3_XXS long-history workflow read the changed runtime source and ended without a visible fact object. Two supplied-history final-turn diagnostics each recovered six facts. The live changed-rule edit remains open.",
+        "actual_file_grounding": "The IQ3_XXS Strata 120-record arm discovered all five active files from the root-only opener, refreshed runtime and passed the original count and follow-up contract. At 640 records the same source chain and changed runtime reached the model, but it produced no final fact object. Two supplied-history final-turn diagnostics remain separate.",
         "common_coding": "Four IQ3_XXS coding attempts reached the 1,200-second workflow deadline. The Q2 coding matrix remains open.",
         "long_context": "The IQ3_XXS 51,534-token native final turn used 51,481 cached tokens and ended with zero visible text. A same-payload warm replay and an explicit-medium cold replay each recovered six facts, with unequal cache reuse.",
         "useful_precision_and_settings": "Strata's one-time reasoning-close retry passed an exact-request mock streaming pair after the archived premature stop. Native retry off/on, guarded Q2 and IQ3 comparison, and loop or draft controls remain open.",
@@ -740,8 +768,8 @@
           "evidence_sha256": "50f7396e5848aaf9f85c95ebac1aadf3e7e118f289349a72b927cfbda539e197"
         },
         "actual_file_grounding": {
-          "evidence_reference": "reports/2026-10-18-strata-history-replays.json",
-          "evidence_sha256": "41c8582d5020b46af6abcee748f4f2df06bf8f8ae759f1636c38813d3168276b"
+          "evidence_reference": "reports/2026-12-14-history-root-discovery-audit.json",
+          "evidence_sha256": "130b42ac0556808c1ffba89a4069afb5e7a9130a5cce4f91a73d79aa7a440b9f"
         },
         "long_context": {
           "evidence_reference": "reports/2026-12-13-flash-long-history-close-retry-controls.json",
@@ -792,7 +820,7 @@
         "status": "incomplete",
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
-        "actual_file_grounding": "see-model-report-or-not-tried",
+        "actual_file_grounding": "The known-path Q4 trial verified five source files in the last request, then returned invalid JSON. The Q8 trial verified all six and reached its output limit with no typed final grade.",
         "common_coding": "CPU Q4 repack and no-repack each delivered all 12 frozen answers. Repack reached 12 full verdicts, while no-repack reached 11 after the worker-pool source failed to load. Neither setting passed a complete frozen task. Separate CSV boundary checks on exact archived sources: Dhir 2B Q4, publisher no-repack 0/32, Dhir 2B Q4, stock repack 0/32. Supplemental weighted scheduling: No-repack Q4 returned 2 correct profits in 5 numerical verdicts and preserved 0 of five inputs. Stock repack Q4 returned no numerical verdict and preserved 0 of five inputs.",
         "long_context": "partial-or-not-tried",
         "useful_precision_and_settings": "partial-or-not-tried",
@@ -812,6 +840,10 @@
         "report_retirement_review": {
           "evidence_reference": "reports/2026-12-12-bolt-e4b-projector-transfer-and-media-outcome.json",
           "evidence_sha256": "040b618dfed6390e2b8fe8aa2e5daf75b1ac977044f85bdf49bb1c60a144ed79"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-13-six-file-archived-fact-and-citation-errors.json",
+          "evidence_sha256": "3c4497f68c90c290ac503da2b24a777bd32c3b173643c36c9ad146d457f307a7"
         }
       }
     },
@@ -850,7 +882,7 @@
         "status": "incomplete",
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
-        "actual_file_grounding": "see-model-report-or-not-tried",
+        "actual_file_grounding": "The known-path Q4 trial delivered the root file only. It returned one of nine typed facts and zero of eight grounded citations, and it incorrectly allowed cache deletion.",
         "common_coding": "The original 5B CPU Q4 interval reply passed 26/105 frozen checks and was unfenced. Its matched common-coding cache reply passed the four constructor checks and zero stateful traces. The expanded coding suite remains open.",
         "long_context": "partial-or-not-tried",
         "useful_precision_and_settings": "partial-or-not-tried",
@@ -866,6 +898,10 @@
         "common_coding": {
           "evidence_reference": "reports/2026-12-13-archived-interval-subtraction.json",
           "evidence_sha256": "efccfcbd0d124e0684ea4e3ed66fbaea5ca47f74cc3a973656727013c46936f0"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-13-six-file-archived-fact-and-citation-errors.json",
+          "evidence_sha256": "3c4497f68c90c290ac503da2b24a777bd32c3b173643c36c9ad146d457f307a7"
         }
       }
     },
@@ -904,7 +940,7 @@
         "status": "incomplete",
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
-        "actual_file_grounding": "see-model-report-or-not-tried",
+        "actual_file_grounding": "Thinking-off Q4 received all six exact files after the opening named the paths. It returned all nine facts and seven of eight grounded citations. The cache-deletion decision cited the wrong file. A root-only comparison remains open.",
         "common_coding": "The two CPU16K Q4 capped cache replies passed 34/34 at reasoning limits of 512 and 1,024. Thinking off scored 4/34 with a smaller total output allowance. Separate full-suite and editor work remains open. The Q4 worker-pool implementation passed one of three supplemental settlement checks. Its original Node grade remains unset.",
         "long_context": "partial-or-not-tried",
         "useful_precision_and_settings": "partial-or-not-tried",
@@ -920,6 +956,10 @@
         "common_coding": {
           "evidence_reference": "reports/2026-12-13-silent-pool-quickjs-results.json",
           "evidence_sha256": "6546617ca717ebac5fc5f23c24ac41eb2f0ef1839d01598ad7c2de8fe65e868f"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-13-six-file-archived-fact-and-citation-errors.json",
+          "evidence_sha256": "3c4497f68c90c290ac503da2b24a777bd32c3b173643c36c9ad146d457f307a7"
         }
       }
     },
@@ -1031,7 +1071,7 @@
         "status": "incomplete",
         "artifact_identity": "publisher Q5_K_M verified byte for byte and inspected",
         "native_response": "one-loop CPU 2K f16 exact READY in 25.407 s; Hindi path hit cap without a final",
-        "actual_file_grounding": "tool schema renders; no read call graded yet",
+        "actual_file_grounding": "The Q5 4K loop2 workflow delivered all six files before its deadline, with no final answer to score. The separate budget-128 and full-SWA replay delivered nine results covering the same six paths and still produced no completed final.",
         "common_coding": "The original CPU Q5 response was the only unfenced 34/34 cache reply in the archive and took 211.67 seconds. The separate NaN probe kept the value after the clock advanced. Full-suite and editor coverage remain open.",
         "long_context": "partial-or-not-tried",
         "useful_precision_and_settings": "partial-or-not-tried",
@@ -1048,6 +1088,10 @@
         "common_coding": {
           "evidence_reference": "reports/2026-12-13-archived-ttl-cache.json",
           "evidence_sha256": "228ceb59a64385f0359892a45f65d6102e6a8e70da11d94253cff12556b9d0f6"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-07-dory-4b-q5-cpu-4k-loop2-linked-files.json",
+          "evidence_sha256": "cc9fede29b1815a1139c9dffb86ebe9b0eb4a3b2da2bb33f87e85d22b9574248"
         }
       }
     },
@@ -2014,7 +2058,7 @@
         "status": "incomplete",
         "artifact_identity": "Exact 5.53 GiB IQ3_XXS full SHA-256 verified. Publisher Q4 and converter IQ2 through Q6 pins kept as separate options.",
         "native_response": "Exact greetings with thinking off and cap 256, and exact Hindi path with thinking off. Hindi cap 256 stopped for RAM.",
-        "actual_file_grounding": "Thinking off at 4 GiB independently retrieved all six exact sources and scored 6/9 facts and 5/8 grounded citations in 1,147.38 s. The 2 GiB cap-256 retry read one verified source and had no final at 1,200.17 s. The 2 GiB thinking-off control is queued to resolve the residency difference.",
+        "actual_file_grounding": "Thinking-off IQ3 received all six exact files from a known-path opening. It returned six of nine typed facts and five of eight grounded citations in 1,147.38 s. The separate two-GiB cap-256 trial read one exact source and timed out. True root-only and lower-residency controls remain open.",
         "common_coding": "Three earlier thinking-off responses scored 0/3 task passes and 11/69 checks. The exact TypeScript fence scored 20/26 in isolation and failed strict compilation and raw source-only format.",
         "long_context": "Measured 640 MiB CPU f16 K/V at 4K. Final six-file request used 1,628 actual input tokens. Occupied context and edited instructions open.",
         "useful_precision_and_settings": "Publisher samplers with thinking off and native 256-token cap. Matched sampler, precision and cache controls remain open.",
@@ -2036,6 +2080,12 @@
             "expected_sha256": "a814fb65a1600c17db566cfc8496cadcb5be0883a58b33d289a9e3eefc157c14"
           }
         ]
+      },
+      "checklist_evidence": {
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-13-six-file-archived-fact-and-citation-errors.json",
+          "evidence_sha256": "3c4497f68c90c290ac503da2b24a777bd32c3b173643c36c9ad146d457f307a7"
+        }
       }
     },
     {
@@ -3500,7 +3550,7 @@
         "status": "incomplete",
         "artifact_identity": "Publisher revision and complete local text SHA-256 verified",
         "native_response": "Both exact READY replies and exact Hindi path",
-        "actual_file_grounding": "Both 8K CPU modes read all six exact files. Thinking off returned in 98.66 s, scoring 7/9 facts and 6/8 citations. Strict schema, read inventory and null absence citation failed. Thinking on reached its 1,024-token limit after 308.45 s without a visible final.",
+        "actual_file_grounding": "Both 8K CPU Q4 modes received all six sources without a complete path list in the opener. Thinking off returned seven of nine facts and six of eight citations in 98.66 s with schema, inventory and absence-citation misses. Thinking on reached its 1,024-token limit before the final.",
         "common_coding": "Isolated review of the original thinking-off responses scored the invoice 14/15 and the bare SQL query 0/20. The original TTL/LRU answer failed raw source-only syntax. The full suite and other thinking modes remain open.",
         "long_context": "The 3,800-token cohort and both 5,687-token checkpoint arms completed. Four checkpoints retained 80.024 MiB of saved state before the edit and reused 2,728 of 2,748 common-prefix tokens. All four visible answers matched. The 11,690-token fixture remains calibrated offline; wider occupied input and editor discovery remain open.",
         "useful_precision_and_settings": "At the same 2 GiB resident and 5,687-token CPU f16 prompt, the fresh 16/16 baseline and 64/64 returned byte-identical answers. Prefill was 110.73 and 79.59 seconds respectively. Other KV settings and quantizations remain open.",
@@ -3528,6 +3578,10 @@
         "model_specific_usp": {
           "evidence_reference": "reports/2026-12-12-bolt-e4b-projector-transfer-and-media-outcome.json",
           "evidence_sha256": "040b618dfed6390e2b8fe8aa2e5daf75b1ac977044f85bdf49bb1c60a144ed79"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-13-six-file-archived-fact-and-citation-errors.json",
+          "evidence_sha256": "3c4497f68c90c290ac503da2b24a777bd32c3b173643c36c9ad146d457f307a7"
         }
       }
     },

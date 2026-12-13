@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue the actual-file checklist under memory pressure.**
+Replayed the archived request and SSE receipts for source discovery,
+updated 14 model checklists, and kept the separate native editor,
+context and coding cases open.
+[Reproducible path audit](../reports/2026-12-14-history-root-discovery-audit.md)
+· [Exact checklist changes](../reports/2026-12-14-file-workflow-checklist-reconciliation.json)
+
 **14 December · continue the full checklist while RAM is tight.**
 Pinned the archived scheduling cohort, completed 11 additional
 bounded replays, and updated the experiment matrix and model reports.

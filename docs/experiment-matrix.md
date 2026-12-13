@@ -1,5 +1,11 @@
 # Experiment coverage index
 
+**14 December · audit root-only source delivery.**
+The 30 archived opening requests and tool traces now have a separate
+source-discovery comparison. The existing fact counts and attempt
+seals retain their original values.
+[Root discovery and refresh evidence](../reports/2026-12-14-history-root-discovery-audit.md)
+
 **14 December · broaden the weighted-scheduling replay.**
 The additional 11 clean archived replies extend the six overlap metrics
 to their original configurations. The matrix now has **2,124 attempts

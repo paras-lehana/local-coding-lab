@@ -2,6 +2,14 @@
 
 ## Latest status and resume order
 
+**14 December · qualify the archived root-only comparisons.**
+All 30 opening requests exposed only AGENTS.md. Twenty-eight reached
+all five active files through previously delivered paths. Two-turn
+runtime byte delivery and final-answer completion differ on the
+640-record Flash-Next arm. Keep Qwen4's known-path result separate
+from its pending root-only editor workflow.
+[Exact request and tool-return checks](../../../reports/2026-12-14-history-root-discovery-audit.md)
+
 **14 December · expand the same scheduling benchmark.**
 Eleven more archived replies have complete supplemental case verdicts.
 The CPU4K Qwen3.5 4B Q6 reply passed four cases and the GPU33 reply

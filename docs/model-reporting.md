@@ -1,5 +1,13 @@
 # Evidence records for every model
 
+**14 December · verify actual file-workflow evidence.**
+Reconciled 14 file-grounding checklists. Historical root-only discovery
+and current six-file grades retain their own fixtures. Dory now cites
+six exact delivered paths and the absence of a completed final.
+The independent counts remain 58 native-response checkpoints and
+zero completed expanded checklists.
+[Checks, original values and exact pins](../reports/2026-12-14-file-workflow-checklist-reconciliation.json)
+
 **14 December · reconcile scheduling with the coding checklists.**
 Updated **12 model checklists** with pinned supplemental scheduling
 verdicts. The compact Qwen3.5 context item now cites the original

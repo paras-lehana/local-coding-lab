@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · recover exact root-discovery evidence.**
+Reconstructed initial path disclosure, 28 complete active-file routes
+and 29 captured runtime refreshes. Updated 14 actual-file checklist
+entries, with separate settings for supplied sources, named paths and
+historical root-only runs.
+[Route report](../reports/2026-12-14-history-root-discovery-audit.md)
+· [Checklist evidence](../reports/2026-12-14-file-workflow-checklist-reconciliation.json)
+
 **14 December · finish 11 additional archive schedulers.**
 The expanded cohort preserved two runtime fuel exits for isolated
 follow-up and adopted 11 clean diagnoses on the original deployments. Verified the compact

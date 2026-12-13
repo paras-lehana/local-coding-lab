@@ -1,5 +1,12 @@
 # Current model comparison
 
+**14 December · distinguish root-only discovery from known-path reads.**
+Across 30 archived workflows, 28 followed the root to all five active
+sources and 29 carried the updated runtime into a later request. The
+original Gemma 4 26B 320-record count still fails. Coder-Next recovered
+a mistyped path on the second profile.
+[Model-by-model route audit](../reports/2026-12-14-history-root-discovery-audit.md)
+
 **14 December · compare additional archived schedulers.**
 The CPU and GPU Qwen3.5 4B Q6 arms preserved every input and passed
 four and three full cases respectively. Five other completed replies
