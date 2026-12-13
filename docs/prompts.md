@@ -1,5 +1,71 @@
 # Prompt log — Local Coding Lab
 
+## 13 December ? six-file continuation closeout
+
+> new blogs coming in, add to research, plan etc, then we continue our plan. after researching and planning, give me the current status, whats done in plan, whats pending, best model by rank and by different metrics, your take , your short summary etc
+
+The November plan continues. The eleven supplied write-ups and their implications
+are indexed in the [article table](../articles.md#9-december-2026--eleven-articles-on-local-coding).
+
+### A. Business summary
+
+Published the current file-and-instruction comparison, with the six-source
+handoff and Qwen4 effort results. Qwen4 remains the strongest linked-rule
+candidate. Qwen3.5-9B is the faster grounded reference. Recursive Flint leads
+the broad coding suite. Native follow-ups remain open. [Ranking](tasks/2026-12-05-qwen4-35b-plan/2026-12-11-article-decisions-and-handoff.md#current-leaders-by-task)
+
+### B. Technical summary
+
+Verified 25 archived template renders, four additional Qwen4 effort renders
+and eight native replay packets plus a warm primer. Ran 60 campaign tests and
+the public content audit. Updated the comparison, task and prompt logs, current
+plan, four model records and release reports. The two result commits are
+`f83bbef` and `c377b99`. [Exact rendered inputs](../reports/2026-12-13-archived-six-source-tool-choice-render.json) ? [Native replay preflight](../reports/2026-12-13-qwen4-six-file-native-handoff-preflight.json)
+
+### C. Pointer status
+
+| # | Pointer task | Original pointer text | Status | What was done |
+|---|---|---|---|---|
+| 1 | Review and rank | ?add to research, plan etc? and ?best model by rank and by different metrics? | DONE | Maintained article decisions, evidence and ranks by task. |
+| 2 | Continue experiment plan | ?then we continue our plan? | PARTIALLY DONE | Prepared and verified the file and effort controls. The next native observer is still sampling. |
+
+### D. Additional finding
+
+Changing away from Qwen4's original high effort changed the prompt by byte 46
+even with the same six file returns. This warrants a separate mid-chat timing
+case. Windows had about 2.53 GiB free in the latest sample. No owned model
+server had resident weights to release.
+
+### E. Pending and deferred items
+
+| # | Item | Status | Reason |
+|---|---|---|---|
+| 1 | Qwen3.5 compact frozen coding | Waiting | The exact next profile admits at 6 GiB available RAM. |
+| 2 | Native final-only and effort grading | Prepared | Requires the active queue to clear and native input calibration. |
+| 3 | Expanded model checklists | Open | All 58 checkpoints have a native reply. Each still has follow-up items. |
+
+### F. Agent suggestions
+
+Keep Qwen4 on high within an active chat. Measure xhigh in a separate warmed
+session. Grade the first fully grounded answer before trying to shorten the
+tool list or changing the default.
+
+### G. Manager copy block
+
+```text
+Local Coding Lab ? December benchmark update
+
+What?s done
+- Qwen4 leads the linked-instruction test. Qwen3.5-9B was the faster grounded option, and Recursive Flint led the broad coding suite.
+- The lab verified that stopping further tool requests can preserve all six supplied sources. A live test is still needed to see whether the answer improves.
+- All 58 planned checkpoints have responded at least once. The expanded testing checklist remains open for each.
+
+Suggested next steps
+- Keep Qwen4 on high during an ongoing chat. Compare the higher effort in a separate chat so loading the previous history again does not distort the timing.
+- Let the queued coding trial start when enough memory is available. Then verify the final answer and a fresh rule change in the editor.
+```
+
+
 **13 December ? prepare the exact Qwen4 native replay.** Eight packets
 cover cold and warmed versions of four controls. A pinned one-token
 primer reconstructs the preceding input for each warm arm. The first
