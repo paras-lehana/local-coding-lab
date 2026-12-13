@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**13 December · continue the checklist while compact Q8 waits.** Verified
+the live queue and found an independent path for the archived Qwen3-8B
+worker-pool grade at its existing lower RAM requirement. Reused the
+bounded WSL isolation and watchdog. Verified the exact waiting lead and
+downstream processes. No process was suspended at current headroom, and
+the new grade is pending.
+[Current grading observer](../reports/2026-12-13-qwen3-8b-worker-pool-gap-observer.json)
+
 **13 December · continue the checklist and check the live lead.** The
 Qwen3.5-0.8B Q6 observer remained active while the resource floor was not
 met. Adopted the two exact archived JavaScript syntax checks into the

@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**13 December · let the 8B archive grader use the lower-memory window.**
+The compact Q8 process is still sampling. A verified 8B grading observer
+can use the **4.5 to 5.1 GiB** idle band while native admission requires
+6 GiB. It checked the exact Q8 identity and ten downstream waiters, then
+passed nine boundary and refusal checks. WSL and candidate execution
+remain pending. The observer restores the native lead after its bounded
+grade and exits when Q8 advances.
+[Lease and archived-input evidence](../reports/2026-12-13-qwen3-8b-worker-pool-gap-observer.json)
+
 **13 December · verify the compact Q6-to-Q8 handoff.** The Q6 observer
 closed at the resource gate with zero requests after **900** samples
 peaking at **2.91 GiB** available RAM. Confirmed that the original Q8

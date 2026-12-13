@@ -25,6 +25,17 @@ reports**. **Zero expanded checklists are complete.**
 
 ### Additions to the experiment order
 
+**13 December 07:21 IST · allow a short isolated grade during the Q8 wait.**
+The archived Qwen3-8B Q4 worker-pool grade can use an idle window from
+**4.50 GiB** available RAM up to **5.10 GiB**. The native compact Q8 test
+requires **6 GiB**. The grading observer binds Q8 and ten downstream
+waiters, checks that they are still childless, and temporarily pauses only
+the exact Q8 observer during the isolated grade. A separate watchdog
+restores that observer if the grader exits unexpectedly. The existing WSL
+namespace and host-memory guards apply. The live registration verified nine
+admission and dispatch checks. Candidate execution still awaits headroom.
+[Exact source, guards and live receipt](../../../reports/2026-12-13-qwen3-8b-worker-pool-gap-observer.json)
+
 **13 December 06:59 IST · resume the editor and smaller deferred checks.**
 The earlier four-test observer closed before dispatching any test. A new
 observer follows the live LFM3 final-budget comparison. In an admitted

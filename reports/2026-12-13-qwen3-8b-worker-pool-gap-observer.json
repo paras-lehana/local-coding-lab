@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-13",
+  "scope": "Offer isolated grading of the archived Qwen3-8B Q4 worker-pool answer while compact Q8 waits for native admission",
+  "archive_review": "reports/2026-12-13-qwen3-8b-worker-pool-source-and-grade-queue.json",
+  "syntax_review": "reports/2026-12-13-worker-pool-archived-syntax-check.json",
+  "native_lead_handoff": "reports/2026-12-13-qwen35-q6-admission-and-q8-handoff.json",
+  "archived_response_sha256": "b8e73b3da30c5ee4fe89c2ede4843d386c76530dc3ddf4d15751d3cd688b05a6",
+  "reviewed_input_sha256": "0b4ec27684cbb47bf4e934a2951df0fa797d878b42e4429faeeca52f53f2bbd5",
+  "required_available_ram_gib_inclusive": 4.5,
+  "yield_at_available_ram_gib_exclusive": 5.1,
+  "existing_native_q8_ram_floor_gib": 6,
+  "running_host_stop_ram_gib": 3,
+  "isolated_worker_bounds": {
+    "guest": "Existing WSL Ubuntu and bubblewrap, pinned Node with 64 MiB heap per check",
+    "windows_guest_worker_limit_seconds": 65,
+    "authored_control_before_original_answer": true,
+    "max_wall_seconds_per_selected_check": 4
+  },
+  "registration": {
+    "plan_sha256": "a4270ec196de948fc1115fba4aae5fd684396e8d43bf7446ed147cba1450be54",
+    "wait_receipt_sha256": "b9118541f248c388237032ae3ef041f608222a69ae049352df7f28de1daed867",
+    "native_lead_waiting_sha256": "90e300187da92a49655d7af7da784f16d0eb799a93e07b5a3bc18b42c6749406",
+    "verified_waiting_native_followers": 10,
+    "available_ram_bytes_at_check": 1649528832,
+    "admission_boundary_controls": 4,
+    "lease_refusal_controls": 5,
+    "observation_seconds": 5400,
+    "lease_acquired": false,
+    "native_workers_suspended_at_check": 0,
+    "model_weights_loaded": 0,
+    "new_executable_behavior_grades": 0
+  }
+}
