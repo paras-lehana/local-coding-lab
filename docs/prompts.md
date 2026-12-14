@@ -7,20 +7,23 @@ the final object and link before assigning any native HotRod evidence.
 #### A. Business summary
 
 The last HotRod source compiled successfully using a portable compiler.
-The Windows executable and first model request remain separate checks.
+Its exact object is in the linked Windows static library, and the
+Windows executable has linked. Startup and model evaluation remain open.
 
 #### B. Technical summary
 
 The Clang MSVC-target build emitted a **1,481,653-byte** COFF object.
 Its mixed-compiler ABI witness passed after correcting the probe's
-launch path. The Job closed with **403.57 MiB** peak commit.
+launch path. The Job closed with **403.57 MiB** peak commit. Three
+static library links then passed with **91.56 MiB** peak Job commit.
+The **512 MiB** executable link produced a verified Windows PE.
 
 #### C. Pointer status
 
 | Pointer | Status | Evidence |
 |---|---|---|
 | Release idle lab resources safely | Done for this checkpoint | Closed the idle lab MSVC observer before admission |
-| Complete the HotRod comparison | Partial | Verified object and four-step link graph |
+| Complete the HotRod comparison | Partial | Verified executable. First metadata launch reached a Windows commit error. |
 | Advance LFM3 invoice formats | Partial | Waiting for the native RAM gate |
 
 #### D. Additional findings
@@ -30,8 +33,8 @@ original and CUDA-replay manifests retain their hashes.
 
 #### E. Pending items
 
-Link the mixed-compiler executable and check its version and families.
-Run the matched model comparison after native admission.
+Verify the executable's startup in the changed-cap scope. Run the
+matched model comparison after native admission.
 
 #### F. Suggestions
 
@@ -41,8 +44,9 @@ Q4 shards and synthetic instruction fixture for the first native run.
 #### G. Manager Copy Block
 
 ```text
-The portable compiler resolved the last missing HotRod object. The Windows
-link and the next LFM3 run are queued under the existing memory limits.
+The portable compiler resolved the last missing HotRod object and the
+Windows executable linked. Startup verification and the next LFM3 run
+are queued under the existing memory limits.
 ```
 
 [Exact compiler and link receipts](../reports/2026-12-14-hotrod-clang-expert-control.md)

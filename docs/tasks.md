@@ -2,9 +2,10 @@
 
 **14 December · compile the remaining HotRod host source with Clang.**
 The portable Windows-target driver compiled the exact source in an owned
-Job. The mixed-compiler ABI witness passed. A separate Ninja manifest has
-four dependency links left and retains LFM3's launch priority. The idle
-MSVC admission watcher released its working set without an admitted Job.
+Job. The mixed-compiler ABI witness passed. The bounded Jobs linked all
+three libraries and produced the Windows executable. The first metadata
+launch returned a Windows commit error. Its changed-cap retry waits for
+headroom, and LFM3 retains launch priority.
 [Object proof, ABI witness and link handoff](../reports/2026-12-14-hotrod-clang-expert-control.md)
 
 **14 December · finish the independent CUDA batch and test host compiler stages.**

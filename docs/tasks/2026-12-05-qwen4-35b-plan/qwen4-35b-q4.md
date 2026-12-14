@@ -1,9 +1,10 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
 **14 December · compile the final HotRod source with a portable driver.**
-Clang emitted the exact expert source object, and the mixed-compiler
-ABI witness passed. A separate Windows Ninja graph has four link steps
-left. Its model comparison remains open.
+Clang emitted the expert source object, and the mixed-compiler ABI
+witness passed. Three static libraries and the Windows executable
+linked. The first metadata-only launch reached a commit error. The
+changed-cap startup and the model comparison remain open.
 [Compiler choice and link status](../../../reports/2026-12-14-hotrod-clang-expert-control.md)
 
 **14 December · link the CUDA helper and qualify three more host objects.**

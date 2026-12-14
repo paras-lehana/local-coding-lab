@@ -24,8 +24,30 @@ I closed the verified idle MSVC admission watcher before handing off
 the link window. It had no admitted compiler Job and held **26.31 MiB**
 resident and **16.07 MiB** private commit. Owner applications stayed open.
 
-The mixed-compiler link is waiting for the next suitable Windows memory
-window. LFM3 still has launch priority. Its latest sealed prelaunch
-sample recorded **3.45 GiB** available RAM against **5.25 GiB** required.
-The compiler result earns build evidence only. Inference, model quality,
-and engine performance still require matched native results.
+## Static libraries linked
+
+The full link window expired before launch. A separate **256 MiB** Job
+linked `strata_engine.lib`, `strata_prefill.lib`, and `strata_qwen35.lib`
+in **3.70 s**, peaking at **91.56 MiB** of commit. An independent archive
+read found the full Clang object in `strata_engine.lib` and matched its
+SHA-256. The executable link then completed in **4.74 s** under a
+**512 MiB** Job cap. It produced a **67,411,456-byte** x86-64 PE and
+left zero pending targets in the mixed-compiler graph.
+[Static archive receipts and exact member](2026-12-14-hotrod-clang-static-links.json)
+
+## Windows startup check
+
+The first metadata-only launch exited with `0xC000012D` under a
+**384 MiB** Job cap before producing version or family output.
+The PE imports `cublas64_13.dll`, which in turn imports the pinned
+**499,102,832-byte** `cublasLt64_13.dll`. This identifies a large loader
+dependency. The trace establishes a commit refusal and leaves the specific
+limit unresolved. A second scope uses an **896 MiB** cap and waits for
+enough system headroom. There is also a verified one-link dry run for a
+separate executable that delays cuBLAS until the first call. It uses the
+same compiled objects and leaves the first executable available for
+comparison. [Windows commitment-limit status](https://learn.microsoft.com/openspecs/windows_protocols/ms-erref/596a1078-e883-4972-9bbc-49e60bebca55) · [MSVC delay-load linking](https://learn.microsoft.com/en-us/cpp/build/reference/linker-support-for-delay-loaded-dlls)
+
+LFM3 still has launch priority. Its sample at the archive checkpoint
+was **3.27 GiB** available RAM against **5.25 GiB** required. Model
+quality and engine performance still require matched native results.

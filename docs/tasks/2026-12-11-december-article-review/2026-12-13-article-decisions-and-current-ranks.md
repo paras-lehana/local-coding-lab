@@ -1,8 +1,9 @@
 # December articles, current leaders and next experiments
 
 **14 December · verify a portable compiler for HotRod's final host source.**
-The Windows-target object and ABI witness passed. The mixed-compiler
-engine awaits its four links and a separately admitted model request.
+The Windows-target object, mixed ABI witness and final executable link
+passed. The first startup-only check reached a Windows commit error.
+The changed-cap startup and native model request are still open.
 The current model ranks still use the completed inference tests below.
 [Portable compiler results](../../../reports/2026-12-14-hotrod-clang-expert-control.md)
 
