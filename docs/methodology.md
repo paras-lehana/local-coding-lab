@@ -130,6 +130,16 @@ checkpoints at 1,024 spacing. These runs supply source messages directly.
 Benchmark client-side retrieval and the actual saved file separately.
 [Verified replies and native checkpoint logs](../reports/2026-12-13-checkpoint-common-prefix-recovery-review.json)
 
+**Tool policy and cache comparisons.** Compare the actual rendered
+tokens and tool-result bytes before matching two runtimes. On the
+tested HotRod Qwen4 build, `tool_choice: none` removed the catalog.
+Using it in both the primer and final request raised their shared
+prefix from 11 to 1,000 tokens. For the same-prompt final-only arm,
+keep the same tool catalog and enforce no execution in the client.
+Count unexpected streamed tool calls separately from completed file
+reads. Verify the native reused-token count before grading the cache.
+[Exact HotRod tool-history replay](../reports/2026-12-14-hotrod-six-file-tool-history.md)
+
 **Failed-read recovery in VS Code.** The Lantern retry fixture starts with an
 already-working prior revision of a Python file. Try three separate, fresh
 editor sessions with the same user prompt. Attach only `AGENTS.md`. In

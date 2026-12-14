@@ -2,6 +2,14 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · verify the HotRod six-file tool history.** All
+six file bodies survived the actual HTTP render. HotRod's `none` arm
+removed 151 catalog tokens and left only 11 shared tokens with the
+original primer. The matched `none` primer shared 1,000. The scripted
+stream returned both read calls even under the serial and `none`
+settings. Enforce the tool rule in the client and record actual reuse
+during weighted generation. [Verified transport and primer](../../../reports/2026-12-14-hotrod-six-file-tool-history.md)
+
 **Latest 14 December · replay effective Windows KV placement.** The
 compiled HotRod policy streamed 128K INT8 on 304 of 332 recorded
 samples and used full VRAM residency on the remainder. Confirm effective

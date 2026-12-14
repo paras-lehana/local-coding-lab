@@ -1,0 +1,589 @@
+{
+  "scope": "Pinned HotRod loopback HTTP handler, live Qwen4 tokenizer/template, nine frozen history requests, one matched primer, and three scripted tool-stream probes. Zero model weights, generation or executed file tools.",
+  "outcome": "complete",
+  "native_generation_requests": 0,
+  "initial_module_import_receipt_sha256": "d1b3d2c8d30ec5b2f72c7ad287a914662042647c9281d96ab3d5420df17a0982",
+  "first_http_transport_receipt_sha256": "daeefbf71d19943552e4867a962483a678a70654d03c25467232f41b76bc5642",
+  "interrupted_extension_receipt_sha256": "9c0774f70bd844dbf7aa2dc7670edcd60429a4456d3f27bddda0ed321564a435",
+  "first_entry": {
+    "utc_unix": 1797257587.2547572,
+    "ram_available_bytes": 4623384576,
+    "commit_available_bytes": 14744420352,
+    "disk_free_bytes": 13497036800
+  },
+  "source_sha256": {
+    "serve/server.py": "1c8db6556643e6ebf8ab6050e6ddd57b43ef63981678c024c9f7c4b42ea99d05",
+    "serve/frontend.py": "fb72fad5f1e44e8ee75cb07b894b40c2e5fff268fad0260b7f7fd15fe12f2f4d",
+    "tools/strata_tokenizer.py": "e0cd8d6ae38dda0a4ad7c14f812eb64d5fd6f4fed9c920d4427a14bf585dc9b3"
+  },
+  "tokenizer_sha256": {
+    "chat_template.jinja": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+    "merges.txt": "080cf95432173729d160346b7882bd2a644b07f7a3813a3eb73f4e66787bfde9",
+    "tokenizer.json": "663f63ca97da15a6f0acb2f0bcad9a3e627960407de595760aa93ff7832911a4",
+    "token_type.json": "4b6efcb1612066847b5ad7522d44908d311484f022bd521f470daa621c29db36",
+    "vocab.json": "4ba64f0332abcfb0b600b7df1537d1e836e68009d5fb7cdb77339738dc6365c4"
+  },
+  "witness_sha256": "a6b44d5e8785b35f8721d7c4d722df630be774229ae8c64d332d9e0cee123957",
+  "controller_sha256": "e45d1fefe84e5f727921adec422a2d2cb6211a5ab8585d2aeca5638ae6535c6d",
+  "reused_http_helper_sha256": "de7cbc6463d56c03547fd2f60409b96b581cd007cfed5868f7a8e0674302c0c8",
+  "reference_sha256": "0af90ff77f1946023b746515b6f5243e670d833beffe1b13ba5f44fd5336bce4",
+  "archived_native_proof_sha256": "78cb8532782c4ed669d6fc7eb24d59112c17d0b470729e4c352342d5de4b7e17",
+  "job_helper_sha256": "9ef1c1e5c2fbe5dfdc29862bfde1ac9c9e826e305ce2d84ef2b6597f8cb2b7c0",
+  "final_head_sample": {
+    "time": 1797257585.7267356,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 4.315711975097656,
+    "commit_limit_gib": 93.73804473876953,
+    "commit_available_gib": 13.734745025634766,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6806.0,
+    "gpu_c": 36.88,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47",
+    "disk_free_bytes": 13497036800,
+    "admissible": false
+  },
+  "job": {
+    "schema": "windows-job-stage-v1",
+    "status": "exited",
+    "started_utc": "2026-12-14T14:13:07.342696+00:00",
+    "argv_sha256": "21ea6396b377324eb22ae49249556b04e9d4a306640ce1cead478974655ed924",
+    "environment_sha256": "646426c2ce9dd6aae84ab7687577373bd220e2b76ebdd7ac45d00882454f2304",
+    "limits_requested": {
+      "flags": 8968,
+      "process_bytes": 402653184,
+      "job_bytes": 469762048,
+      "active_process_limit": 16
+    },
+    "deadline_seconds": 65,
+    "cleanup_deadline_seconds": 15,
+    "resumed": true,
+    "memory_limit_hit": "not-inferred-without-limit-notification",
+    "runtime_or_model_hash_verified_here": false,
+    "global_resource_admission_checked_here": false,
+    "cleanup_errors": [],
+    "limits_before_create": {
+      "flags": 8968,
+      "process_bytes": 402653184,
+      "job_bytes": 469762048,
+      "active_process_limit": 16,
+      "peak_process_bytes": 0,
+      "peak_job_bytes": 0
+    },
+    "created_pid": 60632,
+    "limits_before_resume": {
+      "flags": 8968,
+      "process_bytes": 402653184,
+      "job_bytes": 469762048,
+      "active_process_limit": 16,
+      "peak_process_bytes": 512000,
+      "peak_job_bytes": 512000
+    },
+    "resume_requested": true,
+    "resume_previous_suspend_count": 1,
+    "exit_code": 0,
+    "limits_at_cleanup": {
+      "flags": 8968,
+      "process_bytes": 402653184,
+      "job_bytes": 469762048,
+      "active_process_limit": 16,
+      "peak_process_bytes": 150138880,
+      "peak_job_bytes": 152121344
+    },
+    "job_termination_requested": true,
+    "owned_job_empty": true,
+    "owned_process_exited": true,
+    "wall_seconds_including_cleanup": 2.202999999979511
+  },
+  "receipt_sha256": "1b46b8828bfdf7ef718dbf6c416ece08107d2e5f6cc01846be8e352830a3231b",
+  "transport": {
+    "archive_final_sha256": "704876a9871704fd5d28a21aa44517ea7ac0280965a0f5f84c74b77ad3fddcca",
+    "native_generation_requests": 0,
+    "file_tools_executed": 0,
+    "cases": {
+      "warm-primer": {
+        "exact": true,
+        "shared_prefix": 1151,
+        "shared_suffix": 0,
+        "actual_vector_sha256": "6373ee2263b5b654f45661eeecf8ba8c9388ff6c94e78c233d2a90922d5dd07d",
+        "request_sha256": "6c21fae203f282f61d7fb70cd9615694beed0584d35229d323ec81ab5fd7ef8c",
+        "hotrod_render_sha256": "61acd7f9f990ba7f286b9f0889155dfd0f8963ac7574a8b45a8da6df176d4312",
+        "source_bodies": [
+          {
+            "path": "AGENTS.md",
+            "sha256": "54daf984b99136a2acb3edb053757857394eb61a00768a5707ff73d0d43fdc7b",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": ".github/copilot-instructions.md",
+            "sha256": "0260ec0b4ff4077c768dd7503d79c6e89e498b9276e2cdc0bd402cfd459524fb",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": ".claude/CLAUDE.md",
+            "sha256": "6f7d0e099b1c9cd0749991d8d1eff3261455a1b9445ec9185ba1bc3a3d8f07f3",
+            "exact_body_delivered_in_render": true
+          }
+        ],
+        "tools_in_render": [
+          "read_file"
+        ],
+        "input_tokens": 1151,
+        "stock_input_tokens": 1151,
+        "shared_prefix_with_hotrod_primer": 1151,
+        "mock_stop": [
+          "length"
+        ],
+        "sse_final_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sse_final_matches_original_bytes": false,
+        "transport_wall_seconds": 0.008
+      },
+      "cold-auto": {
+        "exact": true,
+        "shared_prefix": 1765,
+        "shared_suffix": 0,
+        "actual_vector_sha256": "fe2b7ca481c3a11d9fe2f1af7cc8973ec202c9c55add310070d14111725334a6",
+        "request_sha256": "03ed74eccd3785e596ddb581adced90dfb635e158d7a3d04c9c0ad9e5f783142",
+        "hotrod_render_sha256": "df0cdaf6cca7df27b816f20f74f1c52673aadd78f621404d4563a5873ae0ce47",
+        "source_bodies": [
+          {
+            "path": "AGENTS.md",
+            "sha256": "54daf984b99136a2acb3edb053757857394eb61a00768a5707ff73d0d43fdc7b",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": ".github/copilot-instructions.md",
+            "sha256": "0260ec0b4ff4077c768dd7503d79c6e89e498b9276e2cdc0bd402cfd459524fb",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": ".claude/CLAUDE.md",
+            "sha256": "6f7d0e099b1c9cd0749991d8d1eff3261455a1b9445ec9185ba1bc3a3d8f07f3",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/policies/runtime.md",
+            "sha256": "a5b07238e4cfb3c29d08c87b999e8e3f5da59e5d409bd6fbc8a472e3b8634a7d",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/hosts/studio.md",
+            "sha256": "ee55cb70310fe65923e535cff4461ad046bd76f772b3580617c7de63f0f7ced8",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/policies/local-overrides.md",
+            "sha256": "82402ba14743768eb3e01f2a1bed8ebaf57851aaf296f1361012fcf60f94a723",
+            "exact_body_delivered_in_render": true
+          }
+        ],
+        "tools_in_render": [
+          "read_file"
+        ],
+        "input_tokens": 1765,
+        "stock_input_tokens": 1765,
+        "shared_prefix_with_hotrod_primer": 1151,
+        "mock_stop": [
+          "stop"
+        ],
+        "sse_final_sha256": "704876a9871704fd5d28a21aa44517ea7ac0280965a0f5f84c74b77ad3fddcca",
+        "sse_final_matches_original_bytes": true,
+        "transport_wall_seconds": 0.023
+      },
+      "cold-none": {
+        "exact": false,
+        "shared_prefix": 11,
+        "shared_suffix": 1603,
+        "actual_vector_sha256": "7e9dcdfc74fe18848c2bf17bfad28054511d53d6ca295267932103bfd8ede465",
+        "request_sha256": "d296e93ebb18059c2e3101eade8cf0c47cabb99f188ac43b6e82fced387d1837",
+        "hotrod_render_sha256": "a6b940ff935e16db00ca980cc90557b60791d40eeabe14f01786053b34ed2783",
+        "source_bodies": [
+          {
+            "path": "AGENTS.md",
+            "sha256": "54daf984b99136a2acb3edb053757857394eb61a00768a5707ff73d0d43fdc7b",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": ".github/copilot-instructions.md",
+            "sha256": "0260ec0b4ff4077c768dd7503d79c6e89e498b9276e2cdc0bd402cfd459524fb",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": ".claude/CLAUDE.md",
+            "sha256": "6f7d0e099b1c9cd0749991d8d1eff3261455a1b9445ec9185ba1bc3a3d8f07f3",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/policies/runtime.md",
+            "sha256": "a5b07238e4cfb3c29d08c87b999e8e3f5da59e5d409bd6fbc8a472e3b8634a7d",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/hosts/studio.md",
+            "sha256": "ee55cb70310fe65923e535cff4461ad046bd76f772b3580617c7de63f0f7ced8",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/policies/local-overrides.md",
+            "sha256": "82402ba14743768eb3e01f2a1bed8ebaf57851aaf296f1361012fcf60f94a723",
+            "exact_body_delivered_in_render": true
+          }
+        ],
+        "tools_in_render": [],
+        "input_tokens": 1614,
+        "stock_input_tokens": 1765,
+        "shared_prefix_with_hotrod_primer": 11,
+        "mock_stop": [
+          "stop"
+        ],
+        "sse_final_sha256": "704876a9871704fd5d28a21aa44517ea7ac0280965a0f5f84c74b77ad3fddcca",
+        "sse_final_matches_original_bytes": true,
+        "transport_wall_seconds": 0.023
+      },
+      "cold-none-no-catalog": {
+        "exact": true,
+        "shared_prefix": 1614,
+        "shared_suffix": 0,
+        "actual_vector_sha256": "7e9dcdfc74fe18848c2bf17bfad28054511d53d6ca295267932103bfd8ede465",
+        "request_sha256": "1d9ac2da1eaff68bbf61f54f739f5e6e0b183eec46c903b7c459c01d6af37206",
+        "hotrod_render_sha256": "a6b940ff935e16db00ca980cc90557b60791d40eeabe14f01786053b34ed2783",
+        "source_bodies": [
+          {
+            "path": "AGENTS.md",
+            "sha256": "54daf984b99136a2acb3edb053757857394eb61a00768a5707ff73d0d43fdc7b",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": ".github/copilot-instructions.md",
+            "sha256": "0260ec0b4ff4077c768dd7503d79c6e89e498b9276e2cdc0bd402cfd459524fb",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": ".claude/CLAUDE.md",
+            "sha256": "6f7d0e099b1c9cd0749991d8d1eff3261455a1b9445ec9185ba1bc3a3d8f07f3",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/policies/runtime.md",
+            "sha256": "a5b07238e4cfb3c29d08c87b999e8e3f5da59e5d409bd6fbc8a472e3b8634a7d",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/hosts/studio.md",
+            "sha256": "ee55cb70310fe65923e535cff4461ad046bd76f772b3580617c7de63f0f7ced8",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/policies/local-overrides.md",
+            "sha256": "82402ba14743768eb3e01f2a1bed8ebaf57851aaf296f1361012fcf60f94a723",
+            "exact_body_delivered_in_render": true
+          }
+        ],
+        "tools_in_render": [],
+        "input_tokens": 1614,
+        "stock_input_tokens": 1614,
+        "shared_prefix_with_hotrod_primer": 11,
+        "mock_stop": [
+          "stop"
+        ],
+        "sse_final_sha256": "704876a9871704fd5d28a21aa44517ea7ac0280965a0f5f84c74b77ad3fddcca",
+        "sse_final_matches_original_bytes": true,
+        "transport_wall_seconds": 0.021
+      },
+      "cold-none-final-cue": {
+        "exact": false,
+        "shared_prefix": 11,
+        "shared_suffix": 1630,
+        "actual_vector_sha256": "ba2117cfe7c42327f790e11304bf9573ab56c907a2cbb3dad2b4d88372f4cb12",
+        "request_sha256": "bf9fe35c68924e06e8b62392be3be8906e326ba422aab0dde44e81a73ae0aba9",
+        "hotrod_render_sha256": "19356ceca8a9116cd6889f51e485cd820b7a36362af20c203538f1bfcd6ad9ba",
+        "source_bodies": [
+          {
+            "path": "AGENTS.md",
+            "sha256": "54daf984b99136a2acb3edb053757857394eb61a00768a5707ff73d0d43fdc7b",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": ".github/copilot-instructions.md",
+            "sha256": "0260ec0b4ff4077c768dd7503d79c6e89e498b9276e2cdc0bd402cfd459524fb",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": ".claude/CLAUDE.md",
+            "sha256": "6f7d0e099b1c9cd0749991d8d1eff3261455a1b9445ec9185ba1bc3a3d8f07f3",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/policies/runtime.md",
+            "sha256": "a5b07238e4cfb3c29d08c87b999e8e3f5da59e5d409bd6fbc8a472e3b8634a7d",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/hosts/studio.md",
+            "sha256": "ee55cb70310fe65923e535cff4461ad046bd76f772b3580617c7de63f0f7ced8",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/policies/local-overrides.md",
+            "sha256": "82402ba14743768eb3e01f2a1bed8ebaf57851aaf296f1361012fcf60f94a723",
+            "exact_body_delivered_in_render": true
+          }
+        ],
+        "tools_in_render": [],
+        "input_tokens": 1641,
+        "stock_input_tokens": 1792,
+        "shared_prefix_with_hotrod_primer": 11,
+        "mock_stop": [
+          "stop"
+        ],
+        "sse_final_sha256": "704876a9871704fd5d28a21aa44517ea7ac0280965a0f5f84c74b77ad3fddcca",
+        "sse_final_matches_original_bytes": true,
+        "transport_wall_seconds": 0.021
+      },
+      "warm-auto": {
+        "exact": true,
+        "shared_prefix": 1765,
+        "shared_suffix": 0,
+        "actual_vector_sha256": "fe2b7ca481c3a11d9fe2f1af7cc8973ec202c9c55add310070d14111725334a6",
+        "request_sha256": "22632110bec7a235012dee786549387f8b3974104abee03fb41136448091f7b4",
+        "hotrod_render_sha256": "df0cdaf6cca7df27b816f20f74f1c52673aadd78f621404d4563a5873ae0ce47",
+        "source_bodies": [
+          {
+            "path": "AGENTS.md",
+            "sha256": "54daf984b99136a2acb3edb053757857394eb61a00768a5707ff73d0d43fdc7b",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": ".github/copilot-instructions.md",
+            "sha256": "0260ec0b4ff4077c768dd7503d79c6e89e498b9276e2cdc0bd402cfd459524fb",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": ".claude/CLAUDE.md",
+            "sha256": "6f7d0e099b1c9cd0749991d8d1eff3261455a1b9445ec9185ba1bc3a3d8f07f3",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/policies/runtime.md",
+            "sha256": "a5b07238e4cfb3c29d08c87b999e8e3f5da59e5d409bd6fbc8a472e3b8634a7d",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/hosts/studio.md",
+            "sha256": "ee55cb70310fe65923e535cff4461ad046bd76f772b3580617c7de63f0f7ced8",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/policies/local-overrides.md",
+            "sha256": "82402ba14743768eb3e01f2a1bed8ebaf57851aaf296f1361012fcf60f94a723",
+            "exact_body_delivered_in_render": true
+          }
+        ],
+        "tools_in_render": [
+          "read_file"
+        ],
+        "input_tokens": 1765,
+        "stock_input_tokens": 1765,
+        "shared_prefix_with_hotrod_primer": 1151,
+        "mock_stop": [
+          "stop"
+        ],
+        "sse_final_sha256": "704876a9871704fd5d28a21aa44517ea7ac0280965a0f5f84c74b77ad3fddcca",
+        "sse_final_matches_original_bytes": true,
+        "transport_wall_seconds": 0.023
+      },
+      "warm-none": {
+        "exact": false,
+        "shared_prefix": 11,
+        "shared_suffix": 1603,
+        "actual_vector_sha256": "7e9dcdfc74fe18848c2bf17bfad28054511d53d6ca295267932103bfd8ede465",
+        "request_sha256": "5587a8752792dc43b5ba8f9ce26d7c058e4e861ad75148b864a0668bedf5677e",
+        "hotrod_render_sha256": "a6b940ff935e16db00ca980cc90557b60791d40eeabe14f01786053b34ed2783",
+        "source_bodies": [
+          {
+            "path": "AGENTS.md",
+            "sha256": "54daf984b99136a2acb3edb053757857394eb61a00768a5707ff73d0d43fdc7b",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": ".github/copilot-instructions.md",
+            "sha256": "0260ec0b4ff4077c768dd7503d79c6e89e498b9276e2cdc0bd402cfd459524fb",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": ".claude/CLAUDE.md",
+            "sha256": "6f7d0e099b1c9cd0749991d8d1eff3261455a1b9445ec9185ba1bc3a3d8f07f3",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/policies/runtime.md",
+            "sha256": "a5b07238e4cfb3c29d08c87b999e8e3f5da59e5d409bd6fbc8a472e3b8634a7d",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/hosts/studio.md",
+            "sha256": "ee55cb70310fe65923e535cff4461ad046bd76f772b3580617c7de63f0f7ced8",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/policies/local-overrides.md",
+            "sha256": "82402ba14743768eb3e01f2a1bed8ebaf57851aaf296f1361012fcf60f94a723",
+            "exact_body_delivered_in_render": true
+          }
+        ],
+        "tools_in_render": [],
+        "input_tokens": 1614,
+        "stock_input_tokens": 1765,
+        "shared_prefix_with_hotrod_primer": 11,
+        "mock_stop": [
+          "stop"
+        ],
+        "sse_final_sha256": "704876a9871704fd5d28a21aa44517ea7ac0280965a0f5f84c74b77ad3fddcca",
+        "sse_final_matches_original_bytes": true,
+        "transport_wall_seconds": 0.022
+      },
+      "warm-none-no-catalog": {
+        "exact": true,
+        "shared_prefix": 1614,
+        "shared_suffix": 0,
+        "actual_vector_sha256": "7e9dcdfc74fe18848c2bf17bfad28054511d53d6ca295267932103bfd8ede465",
+        "request_sha256": "c5ff922b85b9494d5f532a051b536f71ccbb942b9431a8921585e4763e12db4a",
+        "hotrod_render_sha256": "a6b940ff935e16db00ca980cc90557b60791d40eeabe14f01786053b34ed2783",
+        "source_bodies": [
+          {
+            "path": "AGENTS.md",
+            "sha256": "54daf984b99136a2acb3edb053757857394eb61a00768a5707ff73d0d43fdc7b",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": ".github/copilot-instructions.md",
+            "sha256": "0260ec0b4ff4077c768dd7503d79c6e89e498b9276e2cdc0bd402cfd459524fb",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": ".claude/CLAUDE.md",
+            "sha256": "6f7d0e099b1c9cd0749991d8d1eff3261455a1b9445ec9185ba1bc3a3d8f07f3",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/policies/runtime.md",
+            "sha256": "a5b07238e4cfb3c29d08c87b999e8e3f5da59e5d409bd6fbc8a472e3b8634a7d",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/hosts/studio.md",
+            "sha256": "ee55cb70310fe65923e535cff4461ad046bd76f772b3580617c7de63f0f7ced8",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/policies/local-overrides.md",
+            "sha256": "82402ba14743768eb3e01f2a1bed8ebaf57851aaf296f1361012fcf60f94a723",
+            "exact_body_delivered_in_render": true
+          }
+        ],
+        "tools_in_render": [],
+        "input_tokens": 1614,
+        "stock_input_tokens": 1614,
+        "shared_prefix_with_hotrod_primer": 11,
+        "mock_stop": [
+          "stop"
+        ],
+        "sse_final_sha256": "704876a9871704fd5d28a21aa44517ea7ac0280965a0f5f84c74b77ad3fddcca",
+        "sse_final_matches_original_bytes": true,
+        "transport_wall_seconds": 0.021
+      },
+      "warm-none-final-cue": {
+        "exact": false,
+        "shared_prefix": 11,
+        "shared_suffix": 1630,
+        "actual_vector_sha256": "ba2117cfe7c42327f790e11304bf9573ab56c907a2cbb3dad2b4d88372f4cb12",
+        "request_sha256": "d22b0ed1b3b024011b4f7da4bfb6ef3f90d81c16f3e60f87d321b19ed5f05bb6",
+        "hotrod_render_sha256": "19356ceca8a9116cd6889f51e485cd820b7a36362af20c203538f1bfcd6ad9ba",
+        "source_bodies": [
+          {
+            "path": "AGENTS.md",
+            "sha256": "54daf984b99136a2acb3edb053757857394eb61a00768a5707ff73d0d43fdc7b",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": ".github/copilot-instructions.md",
+            "sha256": "0260ec0b4ff4077c768dd7503d79c6e89e498b9276e2cdc0bd402cfd459524fb",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": ".claude/CLAUDE.md",
+            "sha256": "6f7d0e099b1c9cd0749991d8d1eff3261455a1b9445ec9185ba1bc3a3d8f07f3",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/policies/runtime.md",
+            "sha256": "a5b07238e4cfb3c29d08c87b999e8e3f5da59e5d409bd6fbc8a472e3b8634a7d",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/hosts/studio.md",
+            "sha256": "ee55cb70310fe65923e535cff4461ad046bd76f772b3580617c7de63f0f7ced8",
+            "exact_body_delivered_in_render": true
+          },
+          {
+            "path": "docs/policies/local-overrides.md",
+            "sha256": "82402ba14743768eb3e01f2a1bed8ebaf57851aaf296f1361012fcf60f94a723",
+            "exact_body_delivered_in_render": true
+          }
+        ],
+        "tools_in_render": [],
+        "input_tokens": 1641,
+        "stock_input_tokens": 1792,
+        "shared_prefix_with_hotrod_primer": 11,
+        "mock_stop": [
+          "stop"
+        ],
+        "sse_final_sha256": "704876a9871704fd5d28a21aa44517ea7ac0280965a0f5f84c74b77ad3fddcca",
+        "sse_final_matches_original_bytes": true,
+        "transport_wall_seconds": 0.021
+      }
+    },
+    "tool_stream_probes": {
+      "parallel": {
+        "request_sha256": "f7317e7f23f357cd93fa5f2b63aaa956e3d005e3f7eda4a12b416e5a83313b2d",
+        "tool_paths_returned": [
+          "AGENTS.md",
+          ".github/copilot-instructions.md"
+        ],
+        "model_reply_authored": true,
+        "stream_sha256": "79d28d24877c236cec5773eba823f18808538245fd4e4a504a65c81bd3e7a169",
+        "finish_reason": "tool_calls"
+      },
+      "serial": {
+        "request_sha256": "226b2e7186254a8f3fde44a736390f32303e5fc437ff6241c7d5273b2339593e",
+        "tool_paths_returned": [
+          "AGENTS.md",
+          ".github/copilot-instructions.md"
+        ],
+        "model_reply_authored": true,
+        "stream_sha256": "46b96a6fdc372c6a8ad5f50b028cd3acae84297f2dce3f6ae0a8ae6ee34c9b00",
+        "finish_reason": "tool_calls"
+      },
+      "none": {
+        "request_sha256": "c4a6ef7f00d0993179a0efd1f3b6008a04458c1520cdce9e51cda2df7bc45850",
+        "tool_paths_returned": [
+          "AGENTS.md",
+          ".github/copilot-instructions.md"
+        ],
+        "model_reply_authored": true,
+        "stream_sha256": "8e6d362c1740763de9d29e13fd6cdf211e8189c4bd5339245947891540dfde31",
+        "finish_reason": "tool_calls"
+      }
+    },
+    "matched_disabled_catalog_primer": {
+      "request_sha256": "f677bdee7bb65f58b237d1d8906eebb2cd51e04e923f7ac22904680d4a624240",
+      "input_tokens": 1000,
+      "shared_prefix_with_hotrod_warm_none": 1000,
+      "source_bodies_present": 3
+    }
+  },
+  "source_revision": "e7de63f2f414c92acfd33ae74932b7ee993a1b0d",
+  "process_log_sha256": "bf0ed8fdc5b6bbcad46e0cc9d5c8187d312e54c22b35b1e60dd7d6727b19d2dd",
+  "http_requests": 13
+}

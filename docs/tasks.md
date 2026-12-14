@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December · close the HotRod tool-history frontend comparison.**
+The matched `none` primer preserved 1,000 shared tokens. All eight
+final-answer packets forwarded the six archived file bodies, and the
+three tool-stream controls preserved both arguments. Preserve the
+active queue and measure actual recovery with the matched primer.
+[HTTP, tokenizer and SSE records](../reports/2026-12-14-hotrod-six-file-tool-history.md)
+
 **14 December · qualify HotRod KV sizing through 128K.** Replayed
 2,823 conditions per environment through the compiled policy and
 state sizing. Preserve the effective residency count, actual host

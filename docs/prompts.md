@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**14 December · verify HotRod's six-file history before comparing cache.**
+Every exact archived file body reached the frontend. The automatic and
+final-only tool choices changed the tool catalog and the shared prefix.
+The matched primer restored 1,000 shared tokens. The scripted output
+also verified that serial and no-tool execution rules belong in the
+benchmark client. [Exact replay](../reports/2026-12-14-hotrod-six-file-tool-history.md)
+
 **14 December · replay the actual Windows KV placement policy.**
 The long-context comparison now accounts for automatic placement
 changes as available RAM varies. The compiled replay matched the

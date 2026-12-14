@@ -1,5 +1,12 @@
 # Qwen4 release research · hosted Max and open 35B-A3B
 
+**14 December · compare tool-history compatibility.** The HotRod
+automatic arm matched the 1,765-token stock Qwen4 vector. `none`
+removed the tool catalog while preserving all six exact file bodies.
+A matched primer increased the shared prefix from 11 to 1,000
+tokens. Client-side tool execution checks are required for the final-only
+comparison. [HTTP history evidence](../../../reports/2026-12-14-hotrod-six-file-tool-history.md)
+
 **14 December · qualify effective HotRod KV placement.** The compiled
 Windows policy put 128K INT8 in host streaming mode on 304 of 332
 recorded samples. At lower available RAM it produced a full VRAM
