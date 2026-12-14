@@ -1,5 +1,13 @@
 # December article review and experiment decisions
 
+**14 December · verify the lower-disk Qwen4 table path in the compiled loader.**
+The current CPU runtime uses the existing table tensor through a metadata-tested
+NTFS path spelling. It overrides precisely the named lookup and rejects a
+missing lookup. The corrected three-mode inference test follows the active LFM3
+output-budget queue. A successful same-table inference comparison is still the
+requirement before using the alias for a full publisher trunk.
+[Metadata witness, mapped bytes and live native handoff](../../../reports/2026-12-14-qwen4-ple-metadata-route-windows.md)
+
 **14 December · measure generated cache code at 32, 128 and 512 live entries.**
 All **15** archived replies completed the nine behavior checks. At 512 entries,
 16 inserts used **8,320** traced lines for Bonsai and Bolt, **8,384** for Qwen4,

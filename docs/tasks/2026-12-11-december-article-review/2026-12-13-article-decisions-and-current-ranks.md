@@ -1,5 +1,13 @@
 # December articles, current leaders and next experiments
 
+**14 December · advance the fixed-table Qwen4 quantization test.**
+The installed CPU loader accepted the Q4, Q5 and Q6 publisher tensor
+directories with the same IQ4_NL table. The native `READY` comparison now
+follows the current LFM3 queue. A Q6 trunk-only route would leave 0.57 GiB above
+reserve after two eligible exact-file rotations. Those rotations depend on the
+full same-table native result and fresh checks on the donor models.
+[Metadata proof and disk arithmetic](../../../reports/2026-12-14-qwen4-ple-metadata-route-windows.md#higher-precision-metadata-checks)
+
 **14 December · compare correct TTL/LRU programs as their caches fill.**
 All 15 archived deployments passed **9/9**. Bonsai and Bolt tied at **8,320**
 observed lines for 16 inserts at capacity 512. Qwen4 took **8,384**. An authored

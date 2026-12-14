@@ -1,5 +1,13 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · validate the external table route before a model load.**
+The compiled loader treated the original marked filename as a regular numbered
+split. An explicit NTFS stream for the same file reached the PLE override and
+matched the ordinary vocabulary tokens. A separate missing-table file rejected
+at the intended check. Ordinary and alias-backed `READY` runs are queued with
+the same measured RAM gates behind the active LFM3 chain.
+[Exact loader witness and corrected native successor](../../../reports/2026-12-14-qwen4-ple-metadata-route-windows.md)
+
 **14 December ? replay the TTL cache at three capacities.**
 The high/512 reply passed all nine larger-cache checks. Its 16 inserts grew
 from 704 to 8,384 traced lines between capacity 32 and 512. The

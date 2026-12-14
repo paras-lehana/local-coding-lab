@@ -1,5 +1,20 @@
 # Task log — Local Coding Lab
 
+**14 December · qualify the three Unsloth Qwen4 tensor directories.**
+The compiled loader registered **912** tensors using each Q4, Q5 and Q6
+directory plus the existing lookup. The vocabulary witness matched in all
+three cases. A bounded Windows sparse-file method consumed **10.50 MiB** per
+temporary fixture. Full model loading and coding remain open.
+[Exact metadata runs and storage route](../reports/2026-12-14-qwen4-ple-metadata-route-windows.md#higher-precision-metadata-checks)
+
+**14 December · repair the Qwen4 native lookup test's external path.**
+A metadata-only witness reproduced failure on the original same-basename
+`ple-only:` argument. The explicit NTFS stream reached the exact lookup
+override and reproduced the tokenizer output. The missing-table control
+rejected at the expected check. The corrected inference trial is now a live
+successor behind the LFM3 output-budget comparison.
+[Metadata results and native handoff](../reports/2026-12-14-qwen4-ple-metadata-route-windows.md)
+
 **14 December · separate TTL cache correctness from insert work.**
 All 15 archived deployments passed **9/9** at capacities 32, 128 and 512.
 The archived implementations' traced work grew with capacity. The authored

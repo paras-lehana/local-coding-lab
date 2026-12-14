@@ -1,0 +1,207 @@
+{
+  "recorded_at": "2026-12-14T06:39:28+05:30",
+  "schema": "qwen4-unsloth-metadata-only-shared-ple-v1",
+  "proof": {
+    "review_sha256": "17207b8d258e96d2ff04902d12655f9b32cbe089521e00358d59de70da856184",
+    "alias_proof_sha256": "ea37357942172fb0da66cfea0b11e1e7e0b19b93b1604bd1c7b4d511d57f039e",
+    "probe_sha256": "d08594a36d8adac4a973573980089969443c6fcbf47597a82f0dad1013b8ca0c",
+    "cpu_loader_sha256": "026369598b542db67eb42969f8b80674e66b9496bb8810ec1127c8d2984a7c9f",
+    "live_owner": {
+      "waiting_sha256": "3130ec3aeeecdc493300fa126832c641f5c41eddcb3841db0dbe860996f846e9",
+      "editor_closeout_sha256": "72b332cd511157cc29d26d26b8bafac64aa1fc78a778f93e85b265a4a3f6c184",
+      "new_owner_receipt_sha256": "78df1ddb7860914c022ac8a103f6ded01f8f113e57214b8445554da488518e9d"
+    },
+    "modes": [
+      "UD-Q4_K_M",
+      "UD-Q5_K_M",
+      "UD-Q6_K"
+    ],
+    "scope": "Only publisher ranges containing the GGUF tensor directory. Sparse fixtures omit tensor values and require the vocab-only launcher.",
+    "sparse_api_control_sha256": "52a97d37431a7503da3caa6e37943bb503ea2de41064495f34094bfd3341059b",
+    "first_storage_stop_sha256": "196eeacb68a4189c5dea7db83279c33b71b4b0e9c7421cc9ad535f2ef9dde37b",
+    "max_download_bytes": 37748736,
+    "model_weights_loaded": false,
+    "native_inference_requests": 0
+  },
+  "native_inference_requests": 0,
+  "complete_candidate_weights_downloaded": 0,
+  "temporary_trunk_files_retained": 0,
+  "first_sparse_attempt": {
+    "outcome": "python-truncate-allocated-zeroes-and-reached-disk-capacity",
+    "gpu_model_started": false,
+    "temporary_file_removed": true,
+    "sampled_free_gib_before_cleanup": 1.568,
+    "sampled_free_gib_after_cleanup": 13.047,
+    "record_sha256": "196eeacb68a4189c5dea7db83279c33b71b4b0e9c7421cc9ad535f2ef9dde37b"
+  },
+  "checked_sparse_extension": {
+    "logical_bytes": 135266304,
+    "physical_bytes": 65536,
+    "step_limit_bytes": 67108864,
+    "written_directory_bytes": 4096,
+    "directory_sha256": "fa348f8e8bdec968196a69ee608e4844220726ebfc003ba533594f8d5f1be16e"
+  },
+  "trunks": {
+    "UD-Q4_K_M": {
+      "logical_bytes": 23664328800,
+      "physical_bytes": 11010048,
+      "step_limit_bytes": 67108864,
+      "written_directory_bytes": 11006560,
+      "directory_sha256": "b6bf8b4290f9d9dc7cfb120349aea34d7b10e136def849cd04461dbb7c0b8c64",
+      "publisher_prefix_sha256": "61a7c0c380790c67c7ae547f6f9905c28958e67e450f0ba3ecd96d0ba5c302b5",
+      "publisher_trunk_sha256": "d37d19099ff3c2eebc58c0bea9e0919fb4a1a4697d61e6081660762489b5f433",
+      "backbone_tensors": 911,
+      "numbered_table_present": false
+    },
+    "UD-Q5_K_M": {
+      "logical_bytes": 27017822816,
+      "physical_bytes": 11010048,
+      "step_limit_bytes": 67108864,
+      "written_directory_bytes": 11006560,
+      "directory_sha256": "dbccc7dc6e81e6565a4ea3c764f7b5d5011eed70910cc3c391f220f96aeb6c48",
+      "publisher_prefix_sha256": "561e6f48217265cd024417e8429c272802aa118a457ecf54a1dc84fec506e457",
+      "publisher_trunk_sha256": "c771c1adb2327a9948a272853e727b2e416a2e8f05b1f2dd4dfc73a9cb05db5d",
+      "backbone_tensors": 911,
+      "numbered_table_present": false
+    },
+    "UD-Q6_K": {
+      "logical_bytes": 29186981984,
+      "physical_bytes": 11010048,
+      "step_limit_bytes": 67108864,
+      "written_directory_bytes": 11006560,
+      "directory_sha256": "5c336e732ecf54029caa787e1c4b3887f4fbb7992ec845a06c4241387d639317",
+      "publisher_prefix_sha256": "5ccf226eacb863819758ba67a18314c4c64b8328878d25989c4146200aefb338",
+      "publisher_trunk_sha256": "7a514ffeccea084e8e3713aac9b63f0df1d14c39b2aa806b845ae2645d4d550a",
+      "backbone_tensors": 911,
+      "numbered_table_present": false
+    }
+  },
+  "runs": {
+    "UD-Q4_K_M-absent": {
+      "arm": "UD-Q4_K_M-absent",
+      "vocab_only": false,
+      "accepted_external_table": false,
+      "matched_standard_probe": false,
+      "missing_numbered_split_error": true,
+      "tensor_count_lines": [],
+      "result": {
+        "status": "exited",
+        "returncode": 4,
+        "wall_seconds": 0.328,
+        "available_ram_minimum_bytes": 3754176512,
+        "peak_sampled_working_set_bytes": 39124992,
+        "admission": {
+          "admission_log": "cp0-current-control-admission.jsonl",
+          "first_sample_time": 1797207642.586714,
+          "last_sample_time": 1797210340.9415307,
+          "remaining_seconds": 4499.951,
+          "last_available_ram_gib": 3.539867401123047,
+          "first_arm_deferral_sha256": "f667db9bc461ba830f06dd9630f63b3fdfc6edb8e1e5d232df73e7f3053b5366",
+          "available_ram_bytes": 3780292608
+        },
+        "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "b7c99c41539e0f95c17a4df64917a0471e96bb98554a67d8772e3da64c81246d",
+        "stderr_sha256": "00baa1fdc98d234987d145e6811d8e5217789afde4cbb243e5781b65d9b7ac9e"
+      },
+      "output": "VOCAB_REJECTED"
+    },
+    "UD-Q4_K_M-view": {
+      "arm": "UD-Q4_K_M-view",
+      "vocab_only": true,
+      "accepted_external_table": true,
+      "matched_standard_probe": true,
+      "missing_numbered_split_error": false,
+      "tensor_count_lines": [
+        "llama_model_loader: loaded meta data with 70 key-value pairs and 912 tensors from ${METADATA_FIXTURE_DIR}/UD-Q4_K_M\\Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf (version GGUF V3 (latest))"
+      ],
+      "result": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 0.718,
+        "available_ram_minimum_bytes": 3593621504,
+        "peak_sampled_working_set_bytes": 125321216,
+        "admission": {
+          "admission_log": "cp0-current-control-admission.jsonl",
+          "first_sample_time": 1797207642.586714,
+          "last_sample_time": 1797210356.0161738,
+          "remaining_seconds": 4485.209,
+          "last_available_ram_gib": 3.477020263671875,
+          "first_arm_deferral_sha256": "f667db9bc461ba830f06dd9630f63b3fdfc6edb8e1e5d232df73e7f3053b5366",
+          "available_ram_bytes": 3723313152
+        },
+        "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "487e176443e3793b20a8b4ae31d22edde2170417449a6a58ba8067fcd08dda62",
+        "stderr_sha256": "2f6e3f57af7bc0ddeb2165d16ba465296b5d4f05ae230121f2d7316074ca2535"
+      },
+      "output": "VOCAB_OK 248320 11 9947 14642 42427 20668 321 20480 279 22513 26555 4881 13"
+    },
+    "UD-Q5_K_M-view": {
+      "arm": "UD-Q5_K_M-view",
+      "vocab_only": true,
+      "accepted_external_table": true,
+      "matched_standard_probe": true,
+      "missing_numbered_split_error": false,
+      "tensor_count_lines": [
+        "llama_model_loader: loaded meta data with 70 key-value pairs and 912 tensors from ${METADATA_FIXTURE_DIR}/UD-Q5_K_M\\Qwen4-35B-A3B-UD-Q5_K_M-00001-of-00002.gguf (version GGUF V3 (latest))"
+      ],
+      "result": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 0.859,
+        "available_ram_minimum_bytes": 3671343104,
+        "peak_sampled_working_set_bytes": 125329408,
+        "admission": {
+          "admission_log": "cp0-current-control-admission.jsonl",
+          "first_sample_time": 1797207642.586714,
+          "last_sample_time": 1797210386.1500614,
+          "remaining_seconds": 4454.806,
+          "last_available_ram_gib": 3.5309371948242188,
+          "first_arm_deferral_sha256": "f667db9bc461ba830f06dd9630f63b3fdfc6edb8e1e5d232df73e7f3053b5366",
+          "available_ram_bytes": 3799433216
+        },
+        "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "487e176443e3793b20a8b4ae31d22edde2170417449a6a58ba8067fcd08dda62",
+        "stderr_sha256": "73834e11fee79901688ef6558a1ac2c0274636581c0e9a974531a8a1441dbea2"
+      },
+      "output": "VOCAB_OK 248320 11 9947 14642 42427 20668 321 20480 279 22513 26555 4881 13"
+    },
+    "UD-Q6_K-view": {
+      "arm": "UD-Q6_K-view",
+      "vocab_only": true,
+      "accepted_external_table": true,
+      "matched_standard_probe": true,
+      "missing_numbered_split_error": false,
+      "tensor_count_lines": [
+        "llama_model_loader: loaded meta data with 70 key-value pairs and 912 tensors from ${METADATA_FIXTURE_DIR}/UD-Q6_K\\Qwen4-35B-A3B-UD-Q6_K-00001-of-00002.gguf (version GGUF V3 (latest))"
+      ],
+      "result": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 0.75,
+        "available_ram_minimum_bytes": 3541196800,
+        "peak_sampled_working_set_bytes": 125247488,
+        "admission": {
+          "admission_log": "cp0-current-control-admission.jsonl",
+          "first_sample_time": 1797207642.586714,
+          "last_sample_time": 1797210566.9839969,
+          "remaining_seconds": 4274.825,
+          "last_available_ram_gib": 3.4108963012695312,
+          "first_arm_deferral_sha256": "f667db9bc461ba830f06dd9630f63b3fdfc6edb8e1e5d232df73e7f3053b5366",
+          "available_ram_bytes": 3664920576
+        },
+        "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "487e176443e3793b20a8b4ae31d22edde2170417449a6a58ba8067fcd08dda62",
+        "stderr_sha256": "4738f69adee12cd21bc976fa522d27adbf3c5c126673a6e6d1ef671a144a765b"
+      },
+      "output": "VOCAB_OK 248320 11 9947 14642 42427 20668 321 20480 279 22513 26555 4881 13"
+    }
+  },
+  "scratch_cleanup": {
+    "UD-Q4_K_M": "temporary metadata-only sparse file removed",
+    "UD-Q5_K_M": "temporary metadata-only sparse file removed",
+    "UD-Q6_K": "temporary metadata-only sparse file removed"
+  },
+  "physical_weight_payload_written": false,
+  "public_manifest_sha256": "17207b8d258e96d2ff04902d12655f9b32cbe089521e00358d59de70da856184",
+  "registered_weighted_same_table_test_path": "reports/2026-12-14-qwen4-ple-alias-native-successor.json"
+}

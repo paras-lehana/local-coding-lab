@@ -1,0 +1,138 @@
+{
+  "status": "live-waiting-for-exact-LFM3-predecessor",
+  "plan": {
+    "successor_plan": {
+      "operator_sha256": "9d787dc0eb16e4591e50ecfd2c58b25809f5a2c488f511a22ba9f2866e446ae4",
+      "preceding_registration_sha256": "1a49855cd60ab1a77947f52599b6533826ee6c2588f0526e9beb260252024a52",
+      "build_receipt_sha256": "b2c8964ab49d9b674fcc38a87f2d0441c17f3c0ab5ba90bdcfd91dbd61a2d34a",
+      "loader_sha256": "026369598b542db67eb42969f8b80674e66b9496bb8810ec1127c8d2984a7c9f",
+      "cpu_runtime_files": 10,
+      "lookup_digest_proof_sha256": "2c2e400055dc3ef2afcc44728e5a9bc4479ccd6501bff14732f66f1d11e07b57",
+      "profiles": [
+        {
+          "resident_cap_gib": 4.0,
+          "load_ram_gib": 10.0
+        },
+        {
+          "resident_cap_gib": 3.5,
+          "load_ram_gib": 9.5
+        },
+        {
+          "resident_cap_gib": 3.0,
+          "load_ram_gib": 9.0
+        },
+        {
+          "resident_cap_gib": 2.0,
+          "load_ram_gib": 8.0
+        },
+        {
+          "resident_cap_gib": 1.25,
+          "load_ram_gib": 7.25
+        },
+        {
+          "resident_cap_gib": 1.0,
+          "load_ram_gib": 7.0
+        }
+      ],
+      "same_profile_across_modes": true,
+      "admission_and_stop": {
+        "load_min_ram_free_gib": 7.0,
+        "load_min_commit_available_gib": 12.0,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3.0,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "arguments_at_1_gib": {
+        "ordinary": "8aeea3dd6db1bf6261a1dd100d8ce4ac34c0032bad830180f58f8d92564cde5d",
+        "self-table": "3356fb1e35a31372e077828ce74e157e7d1f9d0eadadaeb2c7fb4f832abd4abb",
+        "missing-table": "ec8a38a29ffdc5bbedbf8453272385213c5eab378e0afb734bf500c1b9c53956"
+      },
+      "native_cases_at_preflight": 0
+    },
+    "metadata_route_sha256": "ea37357942172fb0da66cfea0b11e1e7e0b19b93b1604bd1c7b4d511d57f039e",
+    "predecessor": {
+      "pid": 81064,
+      "birth": 1797203940.852462,
+      "marker_sha256": "fb33bf785a82401c288585fb0ad0fbbc53fe86e97ec1b0e8d30149086d89ff58",
+      "plan_sha256": "8c0fd238e333cc4f01ff13943d62e125438aae322f85179925b3ac4a4e87cca9",
+      "preflight_sha256": "a35a460b20e058fbcc5320270b5208cdd0969f49497a426e656791d26ae90e00",
+      "operator_sha256": "4ebb1935d2109d3e1a5261a0e3fab0334eed48613e7cd1a014594637e35dc862"
+    },
+    "registered_mode_order": [
+      "ordinary",
+      "self-table",
+      "missing-table"
+    ],
+    "native_noload_metadata_trials": 5,
+    "native_inference_requests": 0,
+    "native_ram_window_seconds": 7200,
+    "applicable_here": "The explicit path alias is an equivalent view of the reviewed NTFS file that bypasses basename matching."
+  },
+  "live_observer_sha256": "c19ee9d6f91939a8b985986ee748525193236a7ca3b39f60beadaaf2bcf14b81",
+  "plan_sha256": "0dd589c492326e401a6a4a5df4407aa04e94c0644333b51f60f4bb344580e70c",
+  "metadata_report_sha256": "ea37357942172fb0da66cfea0b11e1e7e0b19b93b1604bd1c7b4d511d57f039e",
+  "initial_trim": {
+    "at": "2026-12-14T06:35:39+05:30",
+    "waiting_sha256": "c19ee9d6f91939a8b985986ee748525193236a7ca3b39f60beadaaf2bcf14b81",
+    "pid": 56528,
+    "exact_birth": 1797210036.6867049,
+    "working_set_before_bytes": 57884672,
+    "private_commit_before_bytes": 46850048,
+    "host_available_ram_before_bytes": 3771187200,
+    "samples_after_trim": [
+      {
+        "seconds_after_previous_sample": 0.25,
+        "working_set_bytes": 0,
+        "private_commit_bytes": 46850048,
+        "host_available_ram_bytes": 3792674816
+      },
+      {
+        "seconds_after_previous_sample": 2.5,
+        "working_set_bytes": 0,
+        "private_commit_bytes": 46850048,
+        "host_available_ram_bytes": 3774005248
+      }
+    ],
+    "predecessor_still_running": true,
+    "any_user_application_closed": false
+  },
+  "host_ram_change_last_sample_bytes": 2818048,
+  "next_native_actions": [
+    "ordinary same exact Qwen4 text weights",
+    "alias-backed self-table same Qwen4 weights",
+    "missing per-layer embedding negative control"
+  ],
+  "preserved_native_checks": [
+    "matching ordinary/self-table READY byte output and native usage in both configured effort modes",
+    "exact override log",
+    "missing-table rejection before the listener",
+    "owned Job closure and stopping-event inventory"
+  ],
+  "native_inference_requests": 0,
+  "weights_downloaded": false,
+  "candidate_admitted": false,
+  "authored_handoff_controls": {
+    "passed": [
+      "exact live parent retains priority",
+      "verified prelaunch deferral allows successor",
+      "altered parent identity is refused",
+      "wrong next arm is refused",
+      "unknown closure state is refused",
+      "pinned unstarted reviewed arm is accepted",
+      "untagged native scope during deferral is refused",
+      "exact closed native Job preserves completed earlier arm",
+      "mismatched native Job receipt is refused"
+    ],
+    "native_requests": 0
+  },
+  "settled_observation": {
+    "recorded_at": "2026-12-14T06:41:21+05:30",
+    "process_working_set_bytes": 6246400,
+    "process_private_commit_bytes": 46845952,
+    "notify_same_owner": true,
+    "parent_still_live": true,
+    "native_inference_requests": 0
+  }
+}

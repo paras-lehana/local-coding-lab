@@ -1,0 +1,302 @@
+{
+  "observed_at": "2026-12-14T06:38:21+05:30",
+  "free_bytes": 13998178304,
+  "preserved_reserve_bytes": 13421772800,
+  "reused_lookup_bytes": 11520258240,
+  "pinned_storage_report_sha256": "17207b8d258e96d2ff04902d12655f9b32cbe089521e00358d59de70da856184",
+  "estimated_reclaim_after_future_eligibility": {
+    "bolt74": {
+      "relative_path": "bolt74-official-text-e0fecb6/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+      "logical_bytes": 22018326528,
+      "conservative_allocated_bytes": 22018326528,
+      "hard_links": 1,
+      "restore_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/resolve/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+      "restore_sha256": "91d63363e782c8a3d5f4be42816eba8e0d42dd2530bd07a7d0d2dc440599af75",
+      "validated_prior_report": "reports/2026-12-12-bolt74-rotation-recovered-and-transfer-start.json",
+      "validated_prior_report_sha256": "3fafbdc077eadd2d0bf585f7bd8b19ed1a6e1b8513d12893c2137c02b311d451"
+    },
+    "sarvam30": {
+      "relative_path": "sarvam30-indic-iq2-m-224bcb4/sarvam-30b-IQ2_M-indic.gguf",
+      "logical_bytes": 11036736448,
+      "conservative_allocated_bytes": 11036736448,
+      "hard_links": 1,
+      "restore_url": "https://huggingface.co/deepak-p-yadav/sarvam-30b-IQ2_M-indic/resolve/224bcb4aa50bf6fdd79fbbaded19dde2782e2c0c/sarvam-30b-IQ2_M-indic",
+      "restore_sha256": "c67b7b403dcdf27c08bd319125e3c4d09e45cc213d0bf4f2e4900aa2ca55d62b",
+      "validated_prior_report": "reports/2026-12-11-sarvam30-after-inactive-weight-rotation-preflight.json",
+      "validated_prior_report_sha256": "90dcd1c9952daacd6e5331e8782007c866509249f25c18e7a3fb9b538f53c03a"
+    },
+    "sarvam_m": {
+      "relative_path": "sarvam-m-iq2-8e6121e/sarvamai_sarvam-m-IQ2_XS.gguf",
+      "logical_bytes": 7207034944,
+      "conservative_allocated_bytes": 7207034944,
+      "hard_links": 1,
+      "restore_url": "https://huggingface.co/bartowski/sarvamai_sarvam-m-GGUF/resolve/8e6121e9d6d6161a5587a5233f995ac6c89a5ed9/sarvamai_sarvam-m-IQ2_XS.gguf",
+      "restore_sha256": "7ea97a1b2fa07e679be5a8526cac90219f7c9923294e502b361e6c9dcfd088c4",
+      "validated_prior_report": "reports/2026-12-10-sarvam-m-iq2-cpu4k-first.json",
+      "validated_prior_report_sha256": "e019fe1334492b206db3965d895138ddea06919014e42eb90c0a8c52a063f8e1"
+    }
+  },
+  "margins": [
+    {
+      "optional_retirements_after_dependency_and_restore_checks": [],
+      "freed_bytes": 0,
+      "available_before_transfer_bytes": 13998178304,
+      "trunk_only_margin_bytes": {
+        "UD-Q4_K_M": -23087923296,
+        "UD-Q5_K_M": -26441417312,
+        "UD-Q6_K": -28610576480
+      },
+      "trunk_and_extra_table_margin_bytes": {
+        "UD-Q4_K_M": -34608181536,
+        "UD-Q5_K_M": -37961675552,
+        "UD-Q6_K": -40130834720
+      }
+    },
+    {
+      "optional_retirements_after_dependency_and_restore_checks": [
+        "sarvam_m"
+      ],
+      "freed_bytes": 7207034944,
+      "available_before_transfer_bytes": 21205213248,
+      "trunk_only_margin_bytes": {
+        "UD-Q4_K_M": -15880888352,
+        "UD-Q5_K_M": -19234382368,
+        "UD-Q6_K": -21403541536
+      },
+      "trunk_and_extra_table_margin_bytes": {
+        "UD-Q4_K_M": -27401146592,
+        "UD-Q5_K_M": -30754640608,
+        "UD-Q6_K": -32923799776
+      }
+    },
+    {
+      "optional_retirements_after_dependency_and_restore_checks": [
+        "sarvam30"
+      ],
+      "freed_bytes": 11036736448,
+      "available_before_transfer_bytes": 25034914752,
+      "trunk_only_margin_bytes": {
+        "UD-Q4_K_M": -12051186848,
+        "UD-Q5_K_M": -15404680864,
+        "UD-Q6_K": -17573840032
+      },
+      "trunk_and_extra_table_margin_bytes": {
+        "UD-Q4_K_M": -23571445088,
+        "UD-Q5_K_M": -26924939104,
+        "UD-Q6_K": -29094098272
+      }
+    },
+    {
+      "optional_retirements_after_dependency_and_restore_checks": [
+        "bolt74"
+      ],
+      "freed_bytes": 22018326528,
+      "available_before_transfer_bytes": 36016504832,
+      "trunk_only_margin_bytes": {
+        "UD-Q4_K_M": -1069596768,
+        "UD-Q5_K_M": -4423090784,
+        "UD-Q6_K": -6592249952
+      },
+      "trunk_and_extra_table_margin_bytes": {
+        "UD-Q4_K_M": -12589855008,
+        "UD-Q5_K_M": -15943349024,
+        "UD-Q6_K": -18112508192
+      }
+    },
+    {
+      "optional_retirements_after_dependency_and_restore_checks": [
+        "sarvam30",
+        "sarvam_m"
+      ],
+      "freed_bytes": 18243771392,
+      "available_before_transfer_bytes": 32241949696,
+      "trunk_only_margin_bytes": {
+        "UD-Q4_K_M": -4844151904,
+        "UD-Q5_K_M": -8197645920,
+        "UD-Q6_K": -10366805088
+      },
+      "trunk_and_extra_table_margin_bytes": {
+        "UD-Q4_K_M": -16364410144,
+        "UD-Q5_K_M": -19717904160,
+        "UD-Q6_K": -21887063328
+      }
+    },
+    {
+      "optional_retirements_after_dependency_and_restore_checks": [
+        "bolt74",
+        "sarvam_m"
+      ],
+      "freed_bytes": 29225361472,
+      "available_before_transfer_bytes": 43223539776,
+      "trunk_only_margin_bytes": {
+        "UD-Q4_K_M": 6137438176,
+        "UD-Q5_K_M": 2783944160,
+        "UD-Q6_K": 614784992
+      },
+      "trunk_and_extra_table_margin_bytes": {
+        "UD-Q4_K_M": -5382820064,
+        "UD-Q5_K_M": -8736314080,
+        "UD-Q6_K": -10905473248
+      }
+    },
+    {
+      "optional_retirements_after_dependency_and_restore_checks": [
+        "bolt74",
+        "sarvam30"
+      ],
+      "freed_bytes": 33055062976,
+      "available_before_transfer_bytes": 47053241280,
+      "trunk_only_margin_bytes": {
+        "UD-Q4_K_M": 9967139680,
+        "UD-Q5_K_M": 6613645664,
+        "UD-Q6_K": 4444486496
+      },
+      "trunk_and_extra_table_margin_bytes": {
+        "UD-Q4_K_M": -1553118560,
+        "UD-Q5_K_M": -4906612576,
+        "UD-Q6_K": -7075771744
+      }
+    },
+    {
+      "optional_retirements_after_dependency_and_restore_checks": [
+        "bolt74",
+        "sarvam30",
+        "sarvam_m"
+      ],
+      "freed_bytes": 40262097920,
+      "available_before_transfer_bytes": 54260276224,
+      "trunk_only_margin_bytes": {
+        "UD-Q4_K_M": 17174174624,
+        "UD-Q5_K_M": 13820680608,
+        "UD-Q6_K": 11651521440
+      },
+      "trunk_and_extra_table_margin_bytes": {
+        "UD-Q4_K_M": 5653916384,
+        "UD-Q5_K_M": 2300422368,
+        "UD-Q6_K": 131263200
+      }
+    }
+  ],
+  "smallest_positive_route_per_mode": {
+    "trunk_only_margin_bytes": {
+      "UD-Q4_K_M": {
+        "optional_retirements_after_dependency_and_restore_checks": [
+          "bolt74",
+          "sarvam_m"
+        ],
+        "freed_bytes": 29225361472,
+        "available_before_transfer_bytes": 43223539776,
+        "trunk_only_margin_bytes": {
+          "UD-Q4_K_M": 6137438176,
+          "UD-Q5_K_M": 2783944160,
+          "UD-Q6_K": 614784992
+        },
+        "trunk_and_extra_table_margin_bytes": {
+          "UD-Q4_K_M": -5382820064,
+          "UD-Q5_K_M": -8736314080,
+          "UD-Q6_K": -10905473248
+        }
+      },
+      "UD-Q5_K_M": {
+        "optional_retirements_after_dependency_and_restore_checks": [
+          "bolt74",
+          "sarvam_m"
+        ],
+        "freed_bytes": 29225361472,
+        "available_before_transfer_bytes": 43223539776,
+        "trunk_only_margin_bytes": {
+          "UD-Q4_K_M": 6137438176,
+          "UD-Q5_K_M": 2783944160,
+          "UD-Q6_K": 614784992
+        },
+        "trunk_and_extra_table_margin_bytes": {
+          "UD-Q4_K_M": -5382820064,
+          "UD-Q5_K_M": -8736314080,
+          "UD-Q6_K": -10905473248
+        }
+      },
+      "UD-Q6_K": {
+        "optional_retirements_after_dependency_and_restore_checks": [
+          "bolt74",
+          "sarvam_m"
+        ],
+        "freed_bytes": 29225361472,
+        "available_before_transfer_bytes": 43223539776,
+        "trunk_only_margin_bytes": {
+          "UD-Q4_K_M": 6137438176,
+          "UD-Q5_K_M": 2783944160,
+          "UD-Q6_K": 614784992
+        },
+        "trunk_and_extra_table_margin_bytes": {
+          "UD-Q4_K_M": -5382820064,
+          "UD-Q5_K_M": -8736314080,
+          "UD-Q6_K": -10905473248
+        }
+      }
+    },
+    "trunk_and_extra_table_margin_bytes": {
+      "UD-Q4_K_M": {
+        "optional_retirements_after_dependency_and_restore_checks": [
+          "bolt74",
+          "sarvam30",
+          "sarvam_m"
+        ],
+        "freed_bytes": 40262097920,
+        "available_before_transfer_bytes": 54260276224,
+        "trunk_only_margin_bytes": {
+          "UD-Q4_K_M": 17174174624,
+          "UD-Q5_K_M": 13820680608,
+          "UD-Q6_K": 11651521440
+        },
+        "trunk_and_extra_table_margin_bytes": {
+          "UD-Q4_K_M": 5653916384,
+          "UD-Q5_K_M": 2300422368,
+          "UD-Q6_K": 131263200
+        }
+      },
+      "UD-Q5_K_M": {
+        "optional_retirements_after_dependency_and_restore_checks": [
+          "bolt74",
+          "sarvam30",
+          "sarvam_m"
+        ],
+        "freed_bytes": 40262097920,
+        "available_before_transfer_bytes": 54260276224,
+        "trunk_only_margin_bytes": {
+          "UD-Q4_K_M": 17174174624,
+          "UD-Q5_K_M": 13820680608,
+          "UD-Q6_K": 11651521440
+        },
+        "trunk_and_extra_table_margin_bytes": {
+          "UD-Q4_K_M": 5653916384,
+          "UD-Q5_K_M": 2300422368,
+          "UD-Q6_K": 131263200
+        }
+      },
+      "UD-Q6_K": {
+        "optional_retirements_after_dependency_and_restore_checks": [
+          "bolt74",
+          "sarvam30",
+          "sarvam_m"
+        ],
+        "freed_bytes": 40262097920,
+        "available_before_transfer_bytes": 54260276224,
+        "trunk_only_margin_bytes": {
+          "UD-Q4_K_M": 17174174624,
+          "UD-Q5_K_M": 13820680608,
+          "UD-Q6_K": 11651521440
+        },
+        "trunk_and_extra_table_margin_bytes": {
+          "UD-Q4_K_M": 5653916384,
+          "UD-Q5_K_M": 2300422368,
+          "UD-Q6_K": 131263200
+        }
+      }
+    }
+  },
+  "native_loader_route_precondition": "Full same-table native inference needs to qualify before relying on the trunk-only route.",
+  "retirement_preconditions": "Finish or retain each source checklist, recheck live dependencies and prove full local digest against the exact restore pin.",
+  "local_weight_files_removed": 0,
+  "local_weight_files_written": 0,
+  "native_requests": 0
+}

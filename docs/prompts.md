@@ -1,5 +1,68 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue the model plan and eliminate a known Qwen4 load failure.**
+Verify the live queue and recover real progress on the precision ladder within
+the available RAM and disk. Check the compiled table routing, preserve old
+native receipts, and register the corrected weighted comparison.
+[Lookup metadata and successor](../reports/2026-12-14-qwen4-ple-metadata-route-windows.md)
+
+#### A. Business summary
+
+The lab found and corrected the Qwen4 table path that would have stopped the
+queued test before loading. All three higher-precision file layouts passed
+the real metadata loader check with the shared table. The weighted comparison
+is queued behind the ongoing LFM3 comparison.
+
+#### B. Technical summary
+
+The same-basename `ple-only:` path fell into ordinary split resolution.
+The exact NTFS data-stream path reached the override and returned matching
+vocabulary tokens. The initial sparse extension used the wrong local file API
+and temporarily consumed disk space. Fixture removal restored 13.05 GiB.
+Native EOF calls with bounded steps produced three 10.50 MiB fixtures and all
+three reproduced the reference vocabulary witness. The prelaunch successor
+uses the existing Job and RAM controls, with nine mock closure controls.
+
+#### C. Pointer status
+
+| # | Pointer | Status | Evidence |
+|---|---|---|---|
+| 1 | Reclaim RAM safely | Partial | Trimmed the new waiting process. The later host snapshot gained 2.69 MiB. |
+| 2 | Test all combinations | Partial | Verified the three Qwen4 quantization directories at the metadata stage. |
+| 3 | Continue autonomously | Partial | Registered and verified the live same-table successor behind LFM3. |
+
+#### D. Additional findings
+
+The alias-backed route could avoid a second 10.73 GiB table copy. The current
+Q6 storage projection needs two conditional weight rotations. It depends on
+native table qualification and exact donor checks.
+
+#### E. Pending items
+
+Both ordinary and alias-backed native `READY` arms, the missing-table native
+rejection, and the higher-precision coding comparisons require RAM admission.
+
+#### F. Suggestions
+
+Finish exact weighted parity before copying the table, moving donor weights,
+or increasing the model's weight precision. Compare the source and code
+outcomes only after each quantization completes a native load.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — Qwen4 setup checks
+
+What's done
+- Fixed the file path used by the next Qwen4 test and confirmed that all three planned model versions can read the shared lookup table's metadata.
+- Queued the corrected live test behind the active LFM3 comparison. The workstation's memory requirements still apply.
+- Removed the failed temporary file and recovered disk space. The corrected metadata checks used only 10.50 MiB per temporary fixture.
+
+Suggested next steps
+- Verify that the model gives the same answers with the shared table before downloading higher-precision weights.
+- Compare the three settings on correct coding and file-grounded work once the live runs are admitted.
+```
+
 **14 December · continue all model checklists within the current RAM budget.**
 Verify the live Qwen4 and LFM3 process identities. Reduce the archived grader's
 overhead, test actual generated programs at larger cache capacities, and record

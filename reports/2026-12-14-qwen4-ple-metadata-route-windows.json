@@ -1,0 +1,214 @@
+{
+  "schema": "local-coding-lab-qwen4-ple-metadata-route-v1",
+  "recorded_at": "2026-12-14T06:27:24+05:30",
+  "scope": "Real installed Qwen4 shard metadata, no model context or inference. Successful PLE routing is separate from a full weight load.",
+  "validated_first_file_sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+  "lookup_bytes": 11520258240,
+  "plan": {
+    "cpu_native_inference_requests": 0,
+    "gguf_read_only": true,
+    "candidate_table_written": false,
+    "compile_source_sha256": "4884134fbd0592047a07df5789fe0e2cb84272f5904739ac031d5adc969ce9d0",
+    "probe_sha256": "d08594a36d8adac4a973573980089969443c6fcbf47597a82f0dad1013b8ca0c",
+    "lookup_publisher_sha256": "da740466adc6ca45106b7bb1612a6f47be3c0079364be382c299aa001287ba2b",
+    "lookup_header_bytes": 192,
+    "reference_layout_sha256": "d18a44360e2bbc73c5bcbfb40d1fc9518a0e5525ad37123dc61a95cdf8347815",
+    "runtime_receipt_sha256": "68ec9b0b0a92d9204374f2e65dab884dcd8fd90b500f2ab2be71f2b2460da8ac",
+    "runtime_loader_sha256": "026369598b542db67eb42969f8b80674e66b9496bb8810ec1127c8d2984a7c9f",
+    "stock_loader_sha256": "1e0a094d41dd4a166622545f4f67d68b836e688de1338928831c988b914eec16",
+    "alias_mapping_controls": {
+      "same_physical_file": true,
+      "bytes_mapped_and_compared": 8192,
+      "windows": [
+        {
+          "file_offset": 302031424,
+          "bytes": 4096,
+          "sha256": "34c5457014e9c4ed6e12c7eb6f5ee06eb2e232a9ac0114eb4d3a9ed5fd95ffc9"
+        },
+        {
+          "file_offset": 11822285376,
+          "bytes": 4096,
+          "sha256": "4c12e88b93dd5135d0ad993885b3d0dc36710f07b5f8932b262a5bcb79a0b577"
+        }
+      ]
+    },
+    "prelaunch_owner": {
+      "waiting_sha256": "3130ec3aeeecdc493300fa126832c641f5c41eddcb3841db0dbe860996f846e9",
+      "editor_closeout_sha256": "72b332cd511157cc29d26d26b8bafac64aa1fc78a778f93e85b265a4a3f6c184",
+      "new_owner_receipt_sha256": "78df1ddb7860914c022ac8a103f6ded01f8f113e57214b8445554da488518e9d"
+    },
+    "modes": [
+      "stock",
+      "ordinary",
+      "same-basename",
+      "same-file-stream-alias",
+      "missing-table"
+    ]
+  },
+  "modes": {
+    "stock": {
+      "mode": "stock",
+      "vocabulary_only_marker": true,
+      "ple_override_logged": false,
+      "missing_ple_logged": false,
+      "open_error_with_raw_prefix": false,
+      "markers": [
+        "llama_model_loader: additional 2 GGUFs metadata loaded.",
+        "llama_model_load: vocab only - skipping tensors"
+      ],
+      "result": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 1.5,
+        "available_ram_minimum_bytes": 3628388352,
+        "peak_sampled_working_set_bytes": 125321216,
+        "admission": {
+          "admission_log": "cp0-current-control-admission.jsonl",
+          "first_sample_time": 1797207642.586714,
+          "last_sample_time": 1797209752.7481518,
+          "remaining_seconds": 5088.556,
+          "last_available_ram_gib": 3.4961814880371094,
+          "first_arm_deferral_sha256": "f667db9bc461ba830f06dd9630f63b3fdfc6edb8e1e5d232df73e7f3053b5366",
+          "available_ram_bytes": 3740094464
+        },
+        "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "487e176443e3793b20a8b4ae31d22edde2170417449a6a58ba8067fcd08dda62",
+        "stderr_sha256": "ce0577c657bd5ca89b82ca0b2d3a009976e355c26eb1e0cb56efede28286c848"
+      },
+      "stdout_summary": "VOCAB_OK 248320 11 9947 14642 42427 20668 321 20480 279 22513 26555 4881 13"
+    },
+    "ordinary": {
+      "mode": "ordinary",
+      "vocabulary_only_marker": true,
+      "ple_override_logged": false,
+      "missing_ple_logged": false,
+      "open_error_with_raw_prefix": false,
+      "markers": [
+        "llama_model_loader: additional 2 GGUFs metadata loaded.",
+        "llama_model_load: vocab only - skipping tensors"
+      ],
+      "result": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 0.735,
+        "available_ram_minimum_bytes": 3599368192,
+        "peak_sampled_working_set_bytes": 124936192,
+        "admission": {
+          "admission_log": "cp0-current-control-admission.jsonl",
+          "first_sample_time": 1797207642.586714,
+          "last_sample_time": 1797209767.8151186,
+          "remaining_seconds": 5073.883,
+          "last_available_ram_gib": 3.4340896606445312,
+          "first_arm_deferral_sha256": "f667db9bc461ba830f06dd9630f63b3fdfc6edb8e1e5d232df73e7f3053b5366",
+          "available_ram_bytes": 3707727872
+        },
+        "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "487e176443e3793b20a8b4ae31d22edde2170417449a6a58ba8067fcd08dda62",
+        "stderr_sha256": "ce0577c657bd5ca89b82ca0b2d3a009976e355c26eb1e0cb56efede28286c848"
+      },
+      "stdout_summary": "VOCAB_OK 248320 11 9947 14642 42427 20668 321 20480 279 22513 26555 4881 13"
+    },
+    "same-basename": {
+      "mode": "same-basename",
+      "vocabulary_only_marker": false,
+      "ple_override_logged": false,
+      "missing_ple_logged": false,
+      "open_error_with_raw_prefix": true,
+      "markers": [
+        "gguf_init_from_file: failed to open GGUF file 'ple-only:${QWEN4_REFERENCE_DIR}/Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf' (Invalid argument)",
+        "llama_model_load: error loading model: llama_model_loader: failed to load GGUF split from ple-only:${QWEN4_REFERENCE_DIR}/Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+        "llama_model_load_from_file_impl: failed to load model"
+      ],
+      "result": {
+        "status": "exited",
+        "returncode": 4,
+        "wall_seconds": 0.219,
+        "available_ram_minimum_bytes": 3658534912,
+        "peak_sampled_working_set_bytes": 27869184,
+        "admission": {
+          "admission_log": "cp0-current-control-admission.jsonl",
+          "first_sample_time": 1797207642.586714,
+          "last_sample_time": 1797209782.8911526,
+          "remaining_seconds": 5058.325,
+          "last_available_ram_gib": 3.3915672302246094,
+          "first_arm_deferral_sha256": "f667db9bc461ba830f06dd9630f63b3fdfc6edb8e1e5d232df73e7f3053b5366",
+          "available_ram_bytes": 3672666112
+        },
+        "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "b7c99c41539e0f95c17a4df64917a0471e96bb98554a67d8772e3da64c81246d",
+        "stderr_sha256": "4539da335076780520fd7f7711bef4cffe8b374dcd8d1dd95112c62cb9581566"
+      },
+      "stdout_summary": "VOCAB_REJECTED"
+    },
+    "same-file-stream-alias": {
+      "mode": "same-file-stream-alias",
+      "vocabulary_only_marker": true,
+      "ple_override_logged": true,
+      "missing_ple_logged": false,
+      "open_error_with_raw_prefix": false,
+      "markers": [
+        "llama_model_loader: appended extra GGUF shard ${QWEN4_REFERENCE_DIR}/Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf::$DATA (declared split numbering ignored)",
+        "llama_model_loader: tensor 'per_layer_token_embd.weight' overridden by ${QWEN4_REFERENCE_DIR}/Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf::$DATA",
+        "llama_model_loader: additional 3 GGUFs metadata loaded.",
+        "llama_model_load: vocab only - skipping tensors"
+      ],
+      "result": {
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 0.859,
+        "available_ram_minimum_bytes": 3582427136,
+        "peak_sampled_working_set_bytes": 125009920,
+        "admission": {
+          "admission_log": "cp0-current-control-admission.jsonl",
+          "first_sample_time": 1797207642.586714,
+          "last_sample_time": 1797209828.1325288,
+          "remaining_seconds": 5013.411,
+          "last_available_ram_gib": 3.4505844116210938,
+          "first_arm_deferral_sha256": "f667db9bc461ba830f06dd9630f63b3fdfc6edb8e1e5d232df73e7f3053b5366",
+          "available_ram_bytes": 3689730048
+        },
+        "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "487e176443e3793b20a8b4ae31d22edde2170417449a6a58ba8067fcd08dda62",
+        "stderr_sha256": "c1332bf07fff78400cbd3e6618df27dc58bf7ca3fecb2b91f2bd90506b9814c7"
+      },
+      "stdout_summary": "VOCAB_OK 248320 11 9947 14642 42427 20668 321 20480 279 22513 26555 4881 13"
+    },
+    "missing-table": {
+      "mode": "missing-table",
+      "vocabulary_only_marker": false,
+      "ple_override_logged": false,
+      "missing_ple_logged": true,
+      "open_error_with_raw_prefix": false,
+      "markers": [
+        "llama_model_load: error loading model: ple-only: external shard lacks the per-layer embedding tensor",
+        "llama_model_load_from_file_impl: failed to load model"
+      ],
+      "result": {
+        "status": "exited",
+        "returncode": 4,
+        "wall_seconds": 0.328,
+        "available_ram_minimum_bytes": 3635097600,
+        "peak_sampled_working_set_bytes": 56340480,
+        "admission": {
+          "admission_log": "cp0-current-control-admission.jsonl",
+          "first_sample_time": 1797207642.586714,
+          "last_sample_time": 1797209843.2038496,
+          "remaining_seconds": 4998.159,
+          "last_available_ram_gib": 3.3224334716796875,
+          "first_arm_deferral_sha256": "f667db9bc461ba830f06dd9630f63b3fdfc6edb8e1e5d232df73e7f3053b5366",
+          "available_ram_bytes": 3684958208
+        },
+        "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "b7c99c41539e0f95c17a4df64917a0471e96bb98554a67d8772e3da64c81246d",
+        "stderr_sha256": "c6bc824c5d7ae79afbf34ca9775af5c27c03a5db3e508af2e2eaf6541a63a7a8"
+      },
+      "stdout_summary": "VOCAB_REJECTED"
+    }
+  },
+  "full_weight_loaded": false,
+  "weights_written": 0,
+  "reason_for_raw_prefix_failure": "The basename comparison handles explicitly marked paths before the external-shard parser strips the ple-only prefix.",
+  "metadata_qualified_next_argument_suffix": "::$DATA",
+  "exact_private_scope_result_sha256": "0ece6cfb4b4aa7ab41af8c538a7240a5d29a0d7e6d77747b0b0fdaa9ff24f985",
+  "native_inference_requests": 0
+}

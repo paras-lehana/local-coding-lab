@@ -1,5 +1,11 @@
 # Experiment coverage index
 
+**14 December · verify fixed-table Qwen4 metadata before weighted comparison.**
+The three Unsloth quantization directories reached the compiled vocabulary-only
+loader with the existing table and matching witness tokens. Follow the queued
+same-table inference test before filling the coding result cells.
+[Metadata checks and native successor](../reports/2026-12-14-qwen4-ple-metadata-route-windows.md)
+
 **14 December · compare TTL/LRU work at three cache capacities.**
 The matrix contains **2,359 sealed attempts across 1,891 configurations**.
 Fifteen archived replies gain nine-case behavior verdicts and separate
