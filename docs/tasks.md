@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · finish the independent CUDA batch and test host compiler stages.**
+The build linked `strata_kq.dll`, completed twenty-one CUDA and library
+targets, and left **five** after the later independent and host waves.
+`expert_source.cpp` preprocessed successfully. Its full compile trials
+hit the commit floor. The original build is watching for a higher
+commit window and gives LFM3's generic JSON admission priority.
+[Compiler stages and exact outcomes](../reports/2026-12-14-hotrod-cuda-batch-and-symbol-control.md)
+
 **14 December · link and read back the Windows CUDA kernel library.**
 The resumed build completed twenty-eight targets. The archive contains
 the complete replayed object. Available commit fell to **11.89 GiB**

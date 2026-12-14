@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · link the CUDA helper and qualify three more host objects.**
+The Windows build reached **five** pending targets after the helper DLL
+and three independent C++ files passed. The `expert_source.cpp` compiler
+controls hit the commit guard after successful preprocessing. No native
+HotRod rate, quality score or memory result is available yet.
+[CUDA and host batches](../../../reports/2026-12-14-hotrod-cuda-batch-and-symbol-control.md)
+
 **14 December · verify the linked HotRod kernel library.**
 The archive contains the complete replayed Windows object. The commit
 guard closed the resumed build with **57** alternate targets pending.

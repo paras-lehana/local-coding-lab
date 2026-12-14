@@ -6,8 +6,8 @@ result before advancing the next profile.
 
 #### A. Business summary
 
-The Windows build linked its CUDA kernel library. A separate inspection
-verified the full replayed object inside it. The full engine build is open.
+The Windows build linked its CUDA kernel library and its CUDA helper DLL.
+The latest completed host batches left five targets for the full engine.
 
 #### B. Technical summary
 
@@ -16,6 +16,7 @@ x86-64 COFF. The alternate graph started at **99** pending targets, reached
 **85** after its first stopped Job, and reached **57** in the next Job.
 The system commit guard closed that Job at **11.89 GiB** available. Two
 independent C++ batches then completed **24** targets and left **33**.
+The next 28 exact targets completed, including the three later host objects.
 
 #### C. Pointer status
 
@@ -29,8 +30,9 @@ independent C++ batches then completed **24** targets and left **33**.
 
 The new cap check distinguishes short-lived exiting processes on the same
 owned process handle. It records refusals and retains the system watchdog.
-The smaller batches retained the release compile flags. The next Job
-selects 21 CUDA and library targets while leaving the large C++ file open.
+Four targeted compilation trials stopped on commit. The preprocess-only
+trial emitted valid source without reaching the commit guard. Compiling
+that retained input stopped at the same guard.
 
 #### E. Pending items
 
@@ -51,6 +53,7 @@ LFM3's structured arms and the HotRod inference comparison remain open.
 
 [Replay and resource limits](../reports/2026-12-14-hotrod-native-mmvq-replay-and-build.md)
 · [Linked kernel library](../reports/2026-12-14-hotrod-windows-kernel-library-and-commit-stop.md)
+· [Remaining build and compiler controls](../reports/2026-12-14-hotrod-cuda-batch-and-symbol-control.md)
 
 **14 December · limit compiler residency and verify the LFM3 launch.**
 Test safe RAM limits on owned compiler processes and follow the next

@@ -1,5 +1,11 @@
 # December articles, current leaders and next experiments
 
+**14 December · finish the Windows CUDA helper batch.**
+HotRod linked its CUDA helper DLL and reached five pending Windows build
+targets. LFM3's next invoice format still waits for available RAM. No
+new native result changes the model ranks below.
+[Build, compiler controls and LFM3 gate](../../../reports/2026-12-14-hotrod-cuda-batch-and-symbol-control.md)
+
 **14 December · link the HotRod CUDA kernel library.**
 The resumed Windows build completed twenty-eight targets and preserved
 the exact replayed object inside the linked archive. The Job stopped on

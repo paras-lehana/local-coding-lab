@@ -1,0 +1,206 @@
+{
+  "schema": "local-coding-lab-hotrod-cuda-batch-and-symbol-control-v1",
+  "cuda_batch": {
+    "plan_sha256": "4e3850379584dd080908d7399d43f85fbb9f2a9d1e71fcd86ec24043bed60a0e",
+    "planned_targets": 21,
+    "disk_admission_bytes": 13958643712,
+    "result": {
+      "sha256": "2bc374c16f017151098791ec694b612f6c5ec27eeca1e47071e88db6e419ebc6",
+      "closed": true,
+      "status": "exited",
+      "stop_reason": null,
+      "exit": 0,
+      "elapsed_seconds": 503.15600000001723,
+      "peak_job_commit_bytes": 698634240,
+      "minimum_available_ram_bytes": 4265115648,
+      "remaining_steps": 12
+    }
+  },
+  "cuda_helper_dll": {
+    "bytes": 8072192,
+    "sha256": "86d3c4b490bd12558fa035616b6582f08b30339fcb6008eb208b1a23a5c93a9c",
+    "machine": 34404,
+    "sections": 8
+  },
+  "symbol_control": {
+    "compile_plan_sha256": "13b0bbceaf761a12d9ee396e89e26fb040348b99b8e43bcfdc9ffee692c5b719",
+    "batch": {
+      "plan_sha256": "e247591b375f400f9345606cca68d6422a301cc3ba2d37ed0c909292e47fe96b",
+      "planned_targets": 1,
+      "disk_admission_bytes": 13690208256,
+      "result": {
+        "sha256": "fb6c57a89796ce3e4b174e7f97f93e323d2dc62394c9115fddf56ba57700e2de",
+        "closed": true,
+        "status": "observer-stop",
+        "stop_reason": "available-commit",
+        "exit": 3758096385,
+        "elapsed_seconds": 8.405999999959022,
+        "peak_job_commit_bytes": 1171714048,
+        "minimum_available_ram_bytes": 4112265216,
+        "remaining_steps": 12
+      }
+    },
+    "source_bytes": 554246,
+    "removed_flag": "/Zi",
+    "retained_optimization": [
+      "/O2",
+      "/Ob2"
+    ],
+    "initial_available_commit_bytes": 13886406656,
+    "last_available_commit_bytes": 12783484928,
+    "last_available_ram_bytes": 4112265216,
+    "object_produced": false
+  },
+  "remaining_independent_targets": {
+    "plan_sha256": "47a1fcd96785f073b944e110d01a861a0a40a8bc733b321a7b56538748134bbb",
+    "planned_targets": 4,
+    "disk_admission_bytes": 13958643712,
+    "result": {
+      "sha256": "5bdf38a81ad6595124978d85dc29f5d0ad3e77911c67d02b7e50d005491bde9c",
+      "closed": true,
+      "status": "exited",
+      "stop_reason": null,
+      "exit": 0,
+      "elapsed_seconds": 53.39100000000326,
+      "peak_job_commit_bytes": 735473664,
+      "minimum_available_ram_bytes": 4674506752,
+      "remaining_steps": 8
+    }
+  },
+  "inline_expansion_control": {
+    "plan_sha256": "629801ad34af42ea6abdad4fcfe05795c8f12dcdb710cdf7cef5b748b7d0c9df",
+    "batch": {
+      "plan_sha256": "3c34164c098d42fc99c930c4aa077873b830a49aacbbc554b9e1fcd380684418",
+      "planned_targets": 1,
+      "disk_admission_bytes": 13690208256,
+      "result": {
+        "sha256": "62d2adf3876a29175a28bb4c539ae5143912e0c6a2d959cf1b193b9d82320536",
+        "closed": true,
+        "status": "observer-stop",
+        "stop_reason": "available-commit",
+        "exit": 3758096385,
+        "elapsed_seconds": 9.547000000020489,
+        "peak_job_commit_bytes": 1393676288,
+        "minimum_available_ram_bytes": 3933282304,
+        "remaining_steps": 8
+      }
+    }
+  },
+  "preprocessed_source": {
+    "batch": {
+      "plan_sha256": "2ea483787a59fdafd183c254eeb934848a49b7c07d2cd4d29a09d52942e2be6a",
+      "planned_targets": 1,
+      "disk_admission_bytes": 13690208256,
+      "result": {
+        "sha256": "c0bc9ab8a600be83fb440b78f9546a692ee094809aa8c7f8642eb99066e1437a",
+        "closed": true,
+        "status": "exited",
+        "stop_reason": null,
+        "exit": 0,
+        "elapsed_seconds": 4.125,
+        "peak_job_commit_bytes": 100540416,
+        "minimum_available_ram_bytes": 5061255168,
+        "remaining_steps": 8
+      }
+    },
+    "bytes": 7772835,
+    "sha256": "d9953dcd51a5ecf8bea79fc27ad6cae9d924102d334cf49bb629abba6c29d397"
+  },
+  "preprocessed_compile": {
+    "plan_sha256": "5bda467d584ea13d3d2ce74e84863f35ebb58035203795671bf71bebb0f46a4e",
+    "planned_targets": 1,
+    "disk_admission_bytes": 13690208256,
+    "result": {
+      "sha256": "649aa0b94551917a9e3af1c2760ca4818b95247b6a0e72790f270f3ab74089fa",
+      "closed": true,
+      "status": "observer-stop",
+      "stop_reason": "available-commit",
+      "exit": 3758096385,
+      "elapsed_seconds": 8.405999999959022,
+      "peak_job_commit_bytes": 1384071168,
+      "minimum_available_ram_bytes": 3899916288,
+      "remaining_steps": 8
+    }
+  },
+  "prefill_host": {
+    "plan_sha256": "3be70b1b3c8b49185d2b67883c7767de2e9db10e471519731dd16a98eedae035",
+    "planned_targets": 1,
+    "disk_admission_bytes": 13690208256,
+    "result": {
+      "sha256": "5fa95c67ecbe328e1a2c83fe2ecef7f2ce6954473aaa3a951650ac8d6bc9da15",
+      "closed": true,
+      "status": "exited",
+      "stop_reason": null,
+      "exit": 0,
+      "elapsed_seconds": 25.719000000040978,
+      "peak_job_commit_bytes": 440098816,
+      "minimum_available_ram_bytes": 4438622208,
+      "remaining_steps": 7
+    }
+  },
+  "verify_host": {
+    "plan_sha256": "81acb38e737ae2fc686ce675d87dda6cef54dda93a39fb884ebeedc55c4240b0",
+    "planned_targets": 1,
+    "disk_admission_bytes": 13690208256,
+    "result": {
+      "sha256": "e8cdfb9febe2f46311e6f1febb74e9b8103d5ddfd109265d69af03b7d710ae3d",
+      "closed": true,
+      "status": "exited",
+      "stop_reason": null,
+      "exit": 0,
+      "elapsed_seconds": 16.68699999997625,
+      "peak_job_commit_bytes": 395718656,
+      "minimum_available_ram_bytes": 4614504448,
+      "remaining_steps": 6
+    }
+  },
+  "generate_host": {
+    "plan_sha256": "5f0696dea31b9011f00cf004884af5de16bb4c620a277bbe38ee3e87f980942d",
+    "planned_targets": 1,
+    "disk_admission_bytes": 13690208256,
+    "result": {
+      "sha256": "b9a4dbadbd7dc02e750d24c6a765c5f2f5c1cc6e942154a424f6535e65d37994",
+      "closed": true,
+      "status": "exited",
+      "stop_reason": null,
+      "exit": 0,
+      "elapsed_seconds": 25.23399999999674,
+      "peak_job_commit_bytes": 538017792,
+      "minimum_available_ram_bytes": 4467093504,
+      "remaining_steps": 5
+    }
+  },
+  "unoptimized_control": {
+    "plan_sha256": "558657da5258dc5db64ec0b17f6148d3e9499b61377b36ed695002e479024b3c",
+    "batch": {
+      "plan_sha256": "6e1ce96aa6ed73196e82fb214eba9c21fce54a27435a3f0884e6741bc676a82c",
+      "planned_targets": 1,
+      "disk_admission_bytes": 13690208256,
+      "result": {
+        "sha256": "7735f7b1e7934f7e5a1b2159b010f6e62288e92718f90113b0338163b095f53d",
+        "closed": true,
+        "status": "observer-stop",
+        "stop_reason": "available-commit",
+        "exit": 3758096385,
+        "elapsed_seconds": 8.452999999979511,
+        "peak_job_commit_bytes": 1207926784,
+        "minimum_available_ram_bytes": 3852013568,
+        "remaining_steps": 5
+      }
+    }
+  },
+  "fresh_commit_watch": {
+    "admission_commit_gib": 13.6,
+    "matching_observer_processes": 2,
+    "batch_if_admitted": null
+  },
+  "lfm3_generic_last_sample": {
+    "available_ram_gib": 5.207450866699219,
+    "required_ram_gib": 5.25,
+    "sample_count": 269,
+    "peak_available_ram_gib": 5.322750091552734,
+    "admissible_sample_count": 4,
+    "dispatch_marker_present": false
+  },
+  "native_hotrod_requests": 0
+}
