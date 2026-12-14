@@ -7,6 +7,10 @@ split witness passed the installed Q4 architecture and all **882** tensor
 bounds. Swapped and missing shard controls both rejected. Finish the
 engine build and pack, then run the matched file-grounding and edit tests.
 [Windows build and split proof](../../../reports/2026-12-14-hotrod-windows-sm86-and-split-reader.md)
+The later engine build completed **49** steps before its RAM watchdog
+stopped it. The retry retains those steps. The pack dry run measured
+**708** aligned dense records.
+[Resume and exact pack size](../../../reports/2026-12-14-hotrod-windows-sm86-and-split-reader.md#follow-up-engine-build)
 
 **14 December · compare exact HotRod tokenizer exports.**
 The installed and publisher inputs exported four byte-identical tokenizer

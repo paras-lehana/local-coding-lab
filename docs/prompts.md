@@ -1,5 +1,51 @@
 # Prompt log — Local Coding Lab
 
+**14 December · run the HotRod engine build and price the exact pack.**
+Measure a guarded engine build and determine the real disk requirement
+from the installed Qwen4 tensor headers.
+
+#### A. Business summary
+
+HotRod’s build made partial progress and can resume from its completed
+files. The Qwen4 pack still needs disk space.
+
+#### B. Technical summary
+
+The serial native build completed **49** steps and the watchdog closed
+the compiler below **3 GiB** available RAM. Replaying the pack dry run
+accounted for **708** dense records and exact alignment.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Engine build | Partial | 117 ninja steps left, retry observer registered |
+| Dense pack layout | Done | 1,578,258,944 bytes including padding |
+| Windows inference and coding scores | Pending | Requires linked executable, pack and admission |
+
+#### D. Additional findings
+
+The actual strongest compiler memory use supplies the retry entry buffer.
+
+#### E. Pending items
+
+Complete the build and then reevaluate the disk and RAM gates for packing.
+
+#### F. Suggestions
+
+Measure actual cold prefill and first visible answer when the matched
+HotRod profile qualifies.
+
+#### G. Manager Copy Block
+
+```text
+HotRod completed 49 compilation steps before its Windows RAM guard stopped it.
+The retry keeps those outputs. The pack’s dense file is 1,578,258,944 bytes.
+The end-to-end Windows model test is still pending.
+```
+
+[Guarded build and exact layout](../reports/2026-12-14-hotrod-windows-sm86-and-split-reader.md#follow-up-engine-build)
+
 **14 December · advance the HotRod build while LFM3 waits for RAM.**
 Check the exact pinned Windows CUDA configuration and installed Qwen4
 split using the available disk and memory headroom.

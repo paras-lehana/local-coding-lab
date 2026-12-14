@@ -1,0 +1,63 @@
+{
+  "schema": "hotrod-windows-guarded-engine-build-v1",
+  "compile_attempt": {
+    "receipt_sha256": "e3a8d5757404188b58fdd470c0791274735c0e162f058dc3b957a68cde661072",
+    "log_sha256": "5729f037b475d4699ba8ef674b2809ebb4d72f02d66e8ea6cde47889662c42ed",
+    "wall_seconds": 206.81199999997625,
+    "job_closed": true,
+    "stop_reason": "ram_available_bytes",
+    "gpu_visible": false,
+    "start_ram_bytes": 3688742912,
+    "lowest_available_ram_bytes": 3161878528,
+    "ram_floor_bytes": 3221225472,
+    "peak_job_commit_bytes": 628994048,
+    "run_steps_completed": 49,
+    "remaining_steps": 117
+  },
+  "exact_pack_layout": {
+    "source_sha256": "9ac714f458809055aea2926d5026d3eb75c7bfa4180ef90d1d2f685153257d9f",
+    "stdout_sha256": "963d1274defac96346569f9bc24b19ad9c6b4ba2343072eaa4cafc079b21f247",
+    "dense_rows": 708,
+    "dense_before_alignment_bytes": 1578258944,
+    "dense_aligned_bytes": 1578258944,
+    "dense_padding_bytes": 0,
+    "largest_single_output": {
+      "name": "blk.18.attn_qkv.weight",
+      "shape": "[2048, 8192]",
+      "source_type": "Q8_0",
+      "source_bytes": 17825792,
+      "index_kind": 0,
+      "output_bytes": 17825792,
+      "aligned_output_bytes": 17825792
+    },
+    "largest_bf16_conversion": {
+      "name": "blk.1.ple_value.weight",
+      "shape": "[2048, 2048]",
+      "source_type": "Q8_0",
+      "source_bytes": 4456448,
+      "index_kind": 4,
+      "output_bytes": 8388608,
+      "aligned_output_bytes": 8388608
+    },
+    "reserve_bytes": 13421772800,
+    "side_budget_bytes": 33554432,
+    "total_pack_threshold_bytes": 15033586176,
+    "free_bytes": 14835429376,
+    "gap_bytes": 198156800,
+    "full_tensor_bytes_read": 0,
+    "native_model_requests": 0,
+    "raw_receipt_sha256": "92339ca46e7a5c0cfa675650bbff54f920345c6149b9502b7665ea340bade255"
+  },
+  "retry": {
+    "registered_pid": 91444,
+    "registered_watch_seconds": 1200,
+    "process_ticket_sha256": "fb34b19fea516f9db489dfaeea9640b081730cd9228505847b53f036e45353dd",
+    "ram_entry_bytes": 3850219520,
+    "ram_running_floor_bytes": 3221225472,
+    "already_dispatched_at_check": false,
+    "lfm3_prelaunch_still_owns_priority": true
+  },
+  "live_disk_free_bytes_at_check": 14835437568,
+  "live_gap_for_pack_bytes_at_check": 198148608,
+  "native_model_requests": 0
+}

@@ -48,3 +48,22 @@ declared payload bounds without reading the full tensor payloads.
   first run as a deployment comparison and track that conversion separately.
   These build and reader checks issued zero model requests.
   [Pack conversion and benchmark controls](2026-12-14-hotrod-qwen4-windows-packer-preflight.md)
+
+## Follow-up engine build
+
+The serial build completed **49** steps in **206.81 s**. The
+Windows watchdog observed **2.94 GiB** available RAM against its
+**3.00 GiB** floor and closed the compiler Job. Ninja lists **117**
+steps left and kept the completed outputs, including the BF16 GEMV
+object. The build’s peak Job commit was **599.86 MiB**. A bounded
+retry is watching for **3.59 GiB** available RAM, based on that peak
+and the existing running floor. LFM3 retains priority if it qualifies.
+
+The full pack dry run counted **708** dense records. Every record was
+already aligned to 64 bytes, making the dense file exactly
+**1,578,258,944 bytes**. The largest single record is **17 MiB** and
+the largest BF16 conversion writes **8 MiB**. These sizes describe the
+records, while the process’s peak RAM still needs a measurement.
+At the follow-up snapshot the precise pack, side files and reserve
+required **188.97 MiB** more on E:.
+[Guarded build and exact pack sizing](2026-12-14-hotrod-windows-build-ram-stop-and-pack-layout.json)

@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December · preserve the first HotRod engine build outputs and queue the retry.**
+The Windows RAM monitor closed the serial compiler Job after **49** of
+**166** steps. Ninja retained the outputs. The retry watches for
+**3.59 GiB** available RAM. The dry run gives an exact **1,578,258,944-byte**
+dense output, with about **189 MiB** of disk still needed at the check.
+[Build and pack details](../reports/2026-12-14-hotrod-windows-sm86-and-split-reader.md#follow-up-engine-build)
+
 **14 December · qualify the HotRod Windows build and split reader.**
 All **93** generated CUDA commands target the RTX 3080’s `sm_86`.
 The production Gated DeltaNet object compiled and the upstream GGUF
