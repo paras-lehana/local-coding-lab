@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · verify HotRod's exact launch artifacts.** The linked
+Windows binaries, portable CUDA DLLs, six pack files and GGUF shard one
+matched SHA-256. The planned file aliases still refer to the installed
+shards. Fresh whole-file reads of shards two and three have a separate
+read-only observer. The native run remains open.
+[Runtime and model bytes](../../../reports/2026-12-14-hotrod-qwen4-runtime-artifact-audit.md)
+
 **14 December · qualify the HotRod reply collector.** The corrected
 collector checks the effective serve settings, accepts the cold
 prefill frames, keeps EOS in the raw token stream and grades the exact

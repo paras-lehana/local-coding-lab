@@ -69,3 +69,7 @@ The later [lookup I/O witness](2026-12-14-hotrod-qwen4-ple-io-witness.md)
 loaded real table rows from the installed shards and compared the frozen
 prompt's rows with ggml. It confirms lookup correctness in direct and
 mapped modes before the native run.
+
+The [runtime artifact audit](2026-12-14-hotrod-qwen4-runtime-artifact-audit.md)
+then verified the installed executable, CUDA dependencies, direct pack
+and first GGUF shard. It also pinned the exact runtime tokenizer.

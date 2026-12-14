@@ -1,0 +1,43 @@
+{
+  "schema": "hotrod-artifact-audit-offline-tests-v1",
+  "tested_in_split_windows_jobs": true,
+  "individual_cases_covered": 564,
+  "original_discovery_run_fixture_setup_errors": 1,
+  "omitted_fixture_class_isolated_recovery_passed": true,
+  "ledger_source_or_evidence_changed_between_checks": false,
+  "phases": [
+    {
+      "condition": "offline-validation",
+      "receipt_sha256": "d32025655ad6280af5fa6de818975f365a2f474448b90112c17eb56f1ff2011d",
+      "log_sha256": "87b90438bacba82113f653749260c62251da018b77d790c4454560b0c57fc63b",
+      "exit_code": 1,
+      "owned_job_empty": true,
+      "process_limit_bytes": 402653184,
+      "peak_job_bytes": 364244992,
+      "explicit_individual_test_count": 557,
+      "elapsed_seconds": 49.98499999998603
+    },
+    {
+      "condition": "offline-validation-raised-cap",
+      "receipt_sha256": "8add45cb6a4f710f1dfd5e409538a10b867d2630b900593c66020f6201a01394",
+      "log_sha256": "b3705e40ce2dbf57ab2c3577d98171a4a0a282bdee0112bea4606527585cdd4d",
+      "exit_code": 1,
+      "owned_job_empty": true,
+      "process_limit_bytes": 805306368,
+      "peak_job_bytes": 807403520,
+      "explicit_individual_test_count": null,
+      "elapsed_seconds": 22.06300000002375
+    },
+    {
+      "condition": "seeded-ledger-isolated",
+      "receipt_sha256": "ab78baab13676dc72ebbe64f2d2a55a217171565725dca377c9c7a32d6a3077f",
+      "log_sha256": "0799c28b416ab9e480853df9d7930c2359fe7aee9a50b58fb7931431e162d61b",
+      "exit_code": 0,
+      "owned_job_empty": true,
+      "process_limit_bytes": 1610612736,
+      "peak_job_bytes": 852115456,
+      "explicit_individual_test_count": 7,
+      "elapsed_seconds": 20.07800000003772
+    }
+  ]
+}

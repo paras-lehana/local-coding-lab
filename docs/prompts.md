@@ -1,5 +1,65 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue the first HotRod qualification through exact file checks.**
+Verify the installed pack, runtime and frozen request while keeping
+the current LFM3 inference reservation.
+
+#### A. Business summary
+
+The installed Windows engine, CUDA libraries, model pack and first
+Qwen4 shard passed an exact file-integrity check. The remaining two
+shards have a separate read-only observer. Quality rankings stay tied
+to the completed model experiments.
+
+#### B. Technical summary
+
+Twelve files totaling 1,030,304,503 bytes matched their recorded SHA-256.
+The Windows reader used a 4 MiB aligned buffer and buffered only 2,295
+trailing bytes. Five tokenizer files are pinned and the two pack aliases
+still refer to the original file records. The binary delays cuBLAS.
+The referenced cuBLASLt file also matched the SDK manifest.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| HotRod runtime and pack | Verified | Twelve exact file hashes and both aliases |
+| Larger Qwen4 shards | In admission | Read-only observer registered behind LFM3 |
+| Native LFM3 and HotRod replies | Pending | Existing native admission sequence retained |
+
+#### D. Additional findings
+
+Aligned reads avoid filling the Windows file cache while verifying
+the large artifacts. The final partial sector is checked separately.
+Both targeted Windows tests passed. Two bounded discovery attempts
+encountered a ledger-memory failure. The first ran 557 individual tests
+and the isolated affected class passed seven, for 564 exercised tests.
+All three PowerShell parses passed.
+
+#### E. Pending items
+
+Finish the two large file checks when their observer can run. Retain
+the serial order for the remaining model experiments and report the
+first owned native reply separately.
+
+#### F. Agent suggestions
+
+Keep full artifact identities beside cold, repeated and changed-input
+measurements so engine settings can be compared on the same weights.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — installed Windows engine files verified
+
+What's done
+- Confirmed the installed model engine, required libraries, converted files and first model file match their recorded versions.
+- Prepared the remaining large file checks to run when the workstation has enough memory for the scheduled work.
+
+Suggested next steps
+- Finish the model file check, then use the exact verified setup for the first complete reply and a real coding comparison.
+```
+
 **14 December · continue the HotRod first-reply path during LFM3 admission.**
 Run concrete Windows launch controls without changing the frozen prompt
 or taking the next native slot from the current observer.

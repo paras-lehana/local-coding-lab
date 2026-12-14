@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · verify HotRod's installed runtime and pack bytes.**
+Twelve files and **1,030,304,503 bytes** matched exact hashes, including
+the Windows executable, CUDA DLLs, six pack files and the first Qwen4
+GGUF shard. The two aliases and five tokenizer files are pinned. The
+remaining two shard rechecks have a live read-only observer that yields
+to the active LFM3 reservation.
+[Artifact and queue evidence](../reports/2026-12-14-hotrod-qwen4-runtime-artifact-audit.md)
+
 **14 December · verify HotRod pipe deadline cleanup.**
 The Windows Job stopped a deliberately silent child before readiness
 in **5.015 s** and reported an empty Job. The next native inference scope
