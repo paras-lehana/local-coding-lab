@@ -1,5 +1,18 @@
 # December articles, current leaders and next experiments
 
+**14 December · advance the matched Qwen4 cache comparison.**
+The four-checkpoint arm deferred after **478** samples and **4.13 GiB** peak
+available RAM. Its zero-checkpoint control is sampling against **10 GiB**.
+The early LFM3 Q6 observer verified the new arm and remains active.
+[Live transition receipt](../../../reports/2026-12-14-qwen4-cache-first-arm-deferred-and-control-sampling.json)
+
+**14 December · qualify streaming checks for longer CSV input.**
+Both valid authored controls scored **8/8**. The local-variable trace found
+whole-stream buffering only in the concatenating control. The isolated Qwen4
+Q4 high/512 reply scored **2/8**. The other eleven deployments scored **0/8**.
+The linked-instruction ranks keep their separate measured criteria.
+[Longer fixtures and RAM evidence](../../../reports/2026-12-14-archived-csv-long-streams-wasi.md)
+
 **14 December · verify new storage headroom and repoll the Qwen4 owner.**
 Closed compiler objects use **623.66 MiB** less physical allocation.
 The volume fell to **12.32 GiB** and later recovered to **13.03 GiB**,
@@ -109,7 +122,7 @@ balances, validation precedence and request preservation after rejection.
 
 ## Current state and next run
 
-There are **58/58 native-response checkpoints**, **2,332 sealed attempts**
+There are **58/58 native-response checkpoints**, **2,344 sealed attempts**
 and **1,891 configurations**. All 58 expanded checklists retain open cases.
 The primary compact Qwen context observer recorded **474 samples**, a
 **4.91 GiB** peak against **6 GiB** required, and zero launches. The
@@ -125,7 +138,7 @@ artifact check. [Experiment table](../../experiment-matrix.md)
 | Order | Status and next pass condition |
 |---|---|
 | 1 | Qwen4 Continue reached the end of its admission window after 597 samples, with 4.04 GiB peak against 7 GiB needed. The changed-rule reread and the separate second-save exercise remain open. [Live admission receipt](../../../reports/2026-12-14-compact-q4-output-closeout-and-qwen4-editor-admission.json) |
-| 2 | Qwen4's 12,267-token cache pair is sampling the first arm after verifying editor closure. It holds q8 K/V and a 16K slot fixed and compares zero versus four checkpoints. Its load floor is 10 GiB. [Exact conditions](../../../reports/2026-12-13-qwen4-12267-after-editor-registration.md) |
+| 2 | Qwen4's four-checkpoint 12,267-token arm deferred before load. The zero-checkpoint control is sampling. Both hold q8 K/V and a 16K slot fixed and require 10 GiB to load. [Exact conditions](../../../reports/2026-12-13-qwen4-12267-after-editor-registration.md) · [Live transition](../../../reports/2026-12-14-qwen4-cache-first-arm-deferred-and-control-sampling.json) |
 | 3 | LFM3's original eight awake and twelve tool/file requests follow Qwen4. Its load floor is 5.25 GiB. [Live handoff](../../../reports/2026-12-13-lfm3-after-current-qwen4-cache-registration.md) |
 | 3a | The matched QAD invoice formats follow the LFM3 file runs. Require a stopped response, exact file names, behavior and shared helper use. [Live registration](../../../reports/2026-12-14-lfm3-qad-invoice-format-registration.json) |
 | 4 | Compact Qwen remains open for the 4,096-output TypeScript and JavaScript pair and the 36 occupied-context requests. The current output replay's admission window closed below 6 GiB. [Closeout](../../../reports/2026-12-14-compact-q4-output-closeout-and-qwen4-editor-admission.json) |

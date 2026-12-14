@@ -1,5 +1,20 @@
 # December article review and experiment decisions
 
+**14 December · advance to the zero-checkpoint Qwen4 control.**
+The four-checkpoint arm closed before launch after **478** samples. Keep q8 K/V,
+one 16K slot and the same requests in the zero-checkpoint control. The early
+LFM3 Q6 observer recognized the verified prelaunch transition.
+[Capacity and transition evidence](../../../reports/2026-12-14-qwen4-cache-first-arm-deferred-and-control-sampling.json)
+
+**14 December · qualify a longer streaming CSV supplement.**
+Use the same archived implementations with four longer inputs and two chunk
+layouts. The verified authored controls expose whole-stream concatenation even
+when all eight output checks pass. The first candidate group hit the existing
+host RAM stop. Qwen4 Q4 high/512 completed in a separate guest and scored **2/8**.
+The other eleven implementations each scored **0/8**. The native admission
+queue retains priority.
+[Fixture, trace limits and live retry](../../../reports/2026-12-14-archived-csv-long-streams-wasi.md)
+
 **14 December · extend the coding comparison to multiple calls.**
 Qwen4 Q4 and Qwen2.5-Coder 14B Q4 both pass **18/18** carried-stock and
 **18/18** independently reset inventory stages. This checks exact

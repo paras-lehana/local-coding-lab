@@ -1,5 +1,68 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue after the article review and verify the next live handoff.**
+Check safe RAM headroom, preserve the serial native queue and extend coding
+checks on exact archived replies during unused admission windows. Keep the
+article decisions, current leaders and open cases in the living plan.
+[Archived CSV checks](../reports/2026-12-14-archived-csv-long-streams-wasi.md)
+· [Current ranks and pending tests](tasks/2026-12-11-december-article-review/2026-12-13-article-decisions-and-current-ranks.md)
+
+#### A. Business summary
+
+The eleven article reviews are indexed with their implications for the RTX 3080.
+Qwen4 Q4 remains the leader for linked instructions and an actual saved edit.
+Original Flint leads broad frozen coding. The new CSV grader distinguishes correct
+output from whole-file buffering. Qwen4 passed **2/8** on the longer fixtures.
+The other eleven archived replies each passed **0/8**.
+
+#### B. Technical summary
+
+The CSV report and receipt record four fixtures, two partitions and a corrected
+trace. The task log, model report, matrix and December plans link the result.
+A grouped attempt stopped at 2.974 GiB. All twelve eventually completed. Coder
+14B needed a doubled fuel allowance to exit with the same stdout.
+The four-checkpoint model load deferred after 478 samples and its zero-
+checkpoint control is sampling. The low-RAM LFM3 observer verified the handoff.
+
+#### C. Pointer status
+
+| # | Pointer | Status | Evidence |
+|---|---|---|---|
+| 1 | Add the blogs | Done | Eleven summaries and the corresponding decisions are indexed. |
+| 2 | Give status and ranks | Done | The ranks link the preserved native and archived measures. |
+| 3 | Continue the plan | Partial | All twelve archived CSV replies were scored. The next live cache and tuning arms remain open. |
+
+#### D. Additional findings
+
+Output tests alone could not distinguish a streaming parser from one that joins
+the full input. The corrected authored controls made the distinction observable.
+
+#### E. Pending items
+
+The changed-rule editor run, Qwen4's zero-checkpoint control, the LFM3 queue,
+higher precision and same-weight runtime comparisons remain open.
+
+#### F. Suggestions
+
+Prioritize actual changed-instruction saves, then compare Qwen4 precision with
+the lookup table fixed. Time first useful completion and verify executable code
+in every matched runtime comparison.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — December research and benchmark status
+
+What's done
+- Reviewed eleven articles and recorded which findings are applicable to the workstation.
+- Qwen4 remains the strongest measured option for following linked instructions and making a verified edit. Flint leads the broader fixed coding suite.
+- Added a coding check that detects whole-file buffering even when output is correct. Qwen4 passed two of eight longer CSV checks.
+
+Suggested next steps
+- Compare correct saves after an instruction changes and time the first useful result.
+- Compare higher Qwen4 precision with the rest of the model held fixed, before changing runtimes.
+```
+
 **14 December · continue archived coding checks and test scoped RAM recovery.**
 Grade the exact closed visible TTL/LRU drafts and record a one-shot
 working-set trim on the three verified idle lab observers.

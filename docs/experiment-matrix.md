@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**14 December · add the longer CSV checks for twelve archived replies.**
+The matrix contains **2,344 sealed attempts across 1,891 configurations**.
+The archive results add an eight-check score, a separate partitioned-input
+score and the scoped whole-input string observation for each configuration.
+[Current tables](../reports/2026-12-14-experiment-tables-csv-long-streams-v1/index.md)
+· [Page manifest](../reports/2026-12-14-experiment-tables-csv-long-streams-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-csv-long-streams-adoption.json)
+
 **14 December · extend the worker-pool settlement comparison.**
 The matrix contains **2,332 sealed attempts across 1,891 configurations**.
 Twelve rows gain supplemental behavior verdicts from exact terminal

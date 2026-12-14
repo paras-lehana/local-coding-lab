@@ -1,5 +1,13 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · record longer CSV weaknesses and the live cache transition.**
+The unchanged high/512 CSV reply passed **2/8** longer-input checks. Both
+quoted CRLF fixtures collapsed to a single row. The LF fixture produced an extra
+row. The four-checkpoint live cache arm deferred at a **4.13 GiB** RAM peak
+against **10 GiB** required. Its zero-checkpoint control is sampling before load.
+[CSV evidence](../../../reports/2026-12-14-archived-csv-long-streams-wasi.md)
+· [Verified live transition](../../../reports/2026-12-14-qwen4-cache-first-arm-deferred-and-control-sampling.json)
+
 **14 December · check larger merges and close the editor admission.**
 The original accepted Continue file passed **6/6** and the
 earlier isolated proposal passed **6/6**. The original

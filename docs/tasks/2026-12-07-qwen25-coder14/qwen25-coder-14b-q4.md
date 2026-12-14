@@ -1,5 +1,12 @@
 # Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
 
+**14 December · test the archived CSV parser on longer inputs.**
+The implementation scored **0/8**. It returned three rows for the 28 KB
+quoted field when supplied in one chunk and 614 rows under uneven chunks.
+The single-chunk rows also contained a field mismatch. The same parser
+scored **44/120** on the original checks and **1/32** in the earlier supplement.
+[Exact CSV inputs and all 12 verdicts](../../../reports/2026-12-14-archived-csv-long-streams-wasi.md)
+
 **14 December ? verify inventory rollback and retries.**
 The exact CPU Q4 answer passed **18/18** stages with either carried
 or reset stock. It preserved stock on **8/8** rejections in each

@@ -1,5 +1,20 @@
 # Task log — Local Coding Lab
 
+**14 December · verify the Qwen4 cache arm transition.**
+The four-checkpoint arm closed before dispatch after **478** samples and
+**4.13 GiB** peak available RAM against **10 GiB** required. The zero-checkpoint
+control started sampling at **05:50 IST**. The early LFM3 Q6 observer verified
+the terminal receipt and continued sampling the new arm.
+[Pinned transition and resource samples](../reports/2026-12-14-qwen4-cache-first-arm-deferred-and-control-sampling.json)
+
+**14 December · distinguish streaming CSV from buffered output.**
+The isolated controls both produced correct output on **8/8** checks. Only the
+concatenating reference held the full stream in a traced local. Qwen4 Q4 high/512
+scored **2/8** and returned one row for both quoted CRLF fixtures. All eleven
+other archived implementations scored **0/8**. Coder 14B reproduced its prior
+guest stdout under a doubled fuel allowance and the original memory limits.
+[Exact cases and resource measurements](../reports/2026-12-14-archived-csv-long-streams-wasi.md)
+
 **14 December · recover build space and keep the early LFM3 observer alive.**
 Verified 687 compressed compiler intermediates and **623.66 MiB**
 less file allocation. E: recovered to **13.03 GiB** free at the later recheck. The Q6

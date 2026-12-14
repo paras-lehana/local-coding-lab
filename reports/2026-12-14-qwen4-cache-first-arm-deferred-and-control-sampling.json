@@ -1,0 +1,51 @@
+{
+  "observed_at_ist": "2026-12-14T05:51:56+05:30",
+  "native_requests": 0,
+  "required_available_ram_gib": 10,
+  "required_available_commit_gib": 12,
+  "first_arm": {
+    "checkpoint_count": 4,
+    "min_spacing_tokens": 1024,
+    "disposition": {
+      "outcome": "capacity-deferred",
+      "native_started": false
+    },
+    "disposition_sha256": "f667db9bc461ba830f06dd9630f63b3fdfc6edb8e1e5d232df73e7f3053b5366",
+    "samples_sha256": "c61cdac575d09758ca634f92dad2c08b0d8cacd0fa49cdeec45062768f2b96db",
+    "samples": 478,
+    "eligible_samples": 0,
+    "peak_available_ram_gib": 4.128711700439453,
+    "minimum_available_ram_gib": 2.7237319946289062
+  },
+  "control": {
+    "checkpoint_count": 0,
+    "phase": "prelaunch-sampling",
+    "samples_by_snapshot": 5,
+    "first_sample_time_ist": "2026-12-14T05:50:42+05:30",
+    "first_available_ram_gib": 3.0429954528808594,
+    "first_available_commit_gib": 13.197479248046875,
+    "current_available_ram_gib": 3.5512657165527344,
+    "current_available_vram_mib": 5746.0
+  },
+  "low_ram_lfm3_q6_observer": {
+    "phase": "verified-second-prelaunch-arm",
+    "number_of_verified_samples": 12,
+    "first_verified_sample": {
+      "available_ram_bytes": 3309989888,
+      "available_commit_bytes": 14225805312,
+      "time": "2026-12-14T05:50:43.969267+05:30",
+      "head_status": "prelaunch-gap",
+      "head": {
+        "admission_log": "cp0-current-control-admission.jsonl",
+        "first_sample_time": 1797207642.586714,
+        "last_sample_time": 1797207642.586714,
+        "remaining_seconds": 7198.618,
+        "last_available_ram_gib": 3.0429954528808594,
+        "first_arm_deferral_sha256": "f667db9bc461ba830f06dd9630f63b3fdfc6edb8e1e5d232df73e7f3053b5366"
+      },
+      "ready": false,
+      "disk_free_bytes": 14203588608
+    },
+    "native_started": false
+  }
+}
