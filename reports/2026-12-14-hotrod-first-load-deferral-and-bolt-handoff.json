@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-14",
+  "condition": "HotRod Windows Qwen4 first weighted literal",
+  "settings": {
+    "context_tokens": 2048,
+    "kv_format": "INT8",
+    "kv_location": "VRAM",
+    "explicit_gpu_expert_cache_mib": 0,
+    "drafting": false
+  },
+  "admission": {
+    "minimum_available_ram_gib": 7,
+    "minimum_available_commit_gib": 12,
+    "minimum_free_vram_mib": 7000,
+    "disk_reserve_bytes": 13421772800,
+    "samples": 596,
+    "eligible_samples": 0,
+    "peak_available_ram_gib": 4.731147766113281,
+    "peak_free_vram_mib": 7008,
+    "samples_meeting_vram_floor": 27,
+    "minimum_disk_free_bytes_observed": 13489508352
+  },
+  "outcome": "capacity-deferred-before-load",
+  "native_requests": 0,
+  "quality_score": null,
+  "evidence": {
+    "plan_sha256": "4a5ff1dbbdb623117eae5b986be24d3143ef1b5d65bcf8a689708e95c973df17",
+    "terminal_sha256": "7483e1e057ab5ab46a5cc6e3a163e3744cb6370d812b3fc2c5d1ab31ff7bd90e",
+    "sample_stream_sha256": "887ea118382da46174b54080fa1806480ffe01107012456b355d49f47ea1b160"
+  },
+  "successor": {
+    "condition": "Bolt 74B Q8 vision, thinking off first",
+    "state_at_capture": "sampling for admission",
+    "minimum_available_ram_gib": 8.625,
+    "minimum_available_commit_gib": 13,
+    "minimum_free_vram_mib": 1024,
+    "second_sample_available_ram_gib": 4.170375823974609,
+    "second_sample_admissible": false,
+    "plan_sha256": "331258578b689e1083a03b5e16dd9f6b605038db6ef3e00b8ab4318bc1404e61",
+    "predecessor_closure_sha256": "9ae62ada1ca8e75ad5fa41314f3b54a51e0b647e3fd3931f9cea46629e493057"
+  }
+}

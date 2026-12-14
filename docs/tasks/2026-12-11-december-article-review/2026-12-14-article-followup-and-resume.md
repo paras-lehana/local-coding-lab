@@ -2,6 +2,14 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · advance from HotRod to Bolt vision.** HotRod's first
+weighted request deferred after 596 samples. Available RAM peaked at **4.73
+GiB** against **7 GiB**. Free VRAM passed its threshold in 27 samples.
+Bolt 74B verified HotRod's terminal receipt and started its own admission
+window at **8.625 GiB** required RAM. The HotRod literal and comparisons
+remain open.
+[Exact HotRod terminal and Bolt handoff](../../../reports/2026-12-14-hotrod-first-load-deferral-and-bolt-handoff.json)
+
 **Latest 14 December · use the smaller CPU slot for frozen Indic work.**
 LFM3 Q6 closed its early window without admission. The Qwen3 0.6B Q8 CPU
 worker deferred at its own recheck before loading and restored HotRod's
@@ -257,7 +265,7 @@ working set. No observer was stopped.
 ## Resume in order
 
 1. **Stock Qwen4 lookup admission deferred.** The first ordinary-table arm ended at 597 samples without admission. Retain ordinary and alias-backed replies for a matched window after the active queue.
-2. **HotRod and Bolt vision.** HotRod now owns weighted admission. Run its sealed literal with one 2K slot, INT8 KV in VRAM, mmap experts, zero explicit expert cache and drafting off. Check effective settings, exact READY with EOS, timings and empty Job. The Bolt Q8_0 vision cohort follows HotRod, then the eight LFM3 Q4 coding requests. The LFM3 Q6 file case can use the smaller early window when HotRod's state permits. The checked three-arm weighted HotRod comparison follows that queue.
+2. **Bolt vision and remaining HotRod work.** Bolt Q8_0 vision now owns weighted admission, followed by the eight LFM3 Q4 coding requests and the registered three-arm HotRod comparison. Keep the deferred HotRod literal open for fresh admission with one 2K slot, INT8 KV in VRAM, mmap experts, zero explicit expert cache and drafting off. Check effective settings, exact READY with EOS, timings and empty Job. The LFM3 Q6 file case still needs a fresh smaller window.
 3. **Stock Qwen4 editor and context.** Run the changed-rule reread and second live save in dedicated VS Code. Reopen the deferred 12,267-token cache pair with exact delivery, one 16K slot and q8 KV. Run cold, repeat, changed-middle and omitted-source arms. Record allocated KV, occupied tokens, RAM, commit and dedicated/shared VRAM at ready and after every turn. Extend to occupied 32K, 64K and 128K when preceding lengths finish correctly. Pair INT8 with K8V4 and Q4_0 on HotRod after its INT8 baseline.
 4. **Precision and Swift.** Complete the ordinary versus alias-backed native short test before rotating donor weights. Compare stock Q4/Q5/Q6 with the same loader, table, context, seed and rendered effort. Run stock/Swift Q4 separately with the same quant recipe as closely as the publishers allow, first with drafting off and then with each checkpoint's verified draft head. Require six-source facts and citations, independent code tests and a saved edit. Record truncation.
 5. **Tandem, Strata and Flash.** Use the existing stock/Tandem same-GGUF pair with cache off and matched viable cache bytes. Test automatic slot lending separately. Log disk reads and prefill as well as decode. On verified Strata packs run exact routes and drafting off first, then match draft depth. Compare Flash stock medium/xhigh and the two-pass overlay on the same quant, then run the real saved edit. Record exact blockers for unrun 10 GiB settings.

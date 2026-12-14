@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · first HotRod load deferred.** Peak available RAM was **4.73
+GiB** against **7 GiB** across 596 admission samples. The sealed 2K INT8
+request remains open. Bolt vision verified the terminal receipt and took
+the next admission window.
+[Exact HotRod and Bolt handoff](../../../reports/2026-12-14-hotrod-first-load-deferral-and-bolt-handoff.json)
+
 **14 December · queue the first HotRod native request.** The observer
 is live behind the existing stock alias comparison. Its owned
 rehearsals verify the same frozen input reaches the stand-in with safe
