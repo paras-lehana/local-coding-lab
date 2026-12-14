@@ -1,0 +1,201 @@
+{
+  "schema": "event-reconciliation-wasi-authored-packet-control-v1",
+  "date": "2026-12-15",
+  "fixture": "event-reconciliation-v1",
+  "source": "authored controls",
+  "control_bundle_sha256": "a8f3dff0b3f1f0ccabed0ef2f92cbec57f0f49a8dd55b4cd8f1c1348321d5a4c",
+  "guest": {
+    "wasmtime": "50.0.4",
+    "wasi_python": "3.12.0",
+    "linear_memory_bytes": 134217728,
+    "fuel": 3900000000,
+    "guest_deadline_seconds": 8,
+    "host_deadline_seconds": 18,
+    "preopened_directories": 0,
+    "inherited_environment": false,
+    "network": false,
+    "threads": false
+  },
+  "controls": {
+    "reference": {
+      "grade": {
+        "boundary": {
+          "directory_listing": "FileNotFoundError",
+          "file_creation": "FileNotFoundError",
+          "network_socket": "OSError"
+        },
+        "candidate_sha256": "ef6d34661746ab71308357e32448aa3dd49bf57bd450ab9cec18a45c849def9f",
+        "checker_sha256": "df631069544857aeba8e50c6c74f3248137df871b6458dd422ab19e045920cb6",
+        "console_write_observed": false,
+        "groups": {
+          "test_01_empty": "pass",
+          "test_02_one_active_event": "pass",
+          "test_03_duplicate_version_is_idempotent": "pass",
+          "test_04_permutations_and_seeded_batches": "pass",
+          "test_05_conflicting_same_revision": "pass",
+          "test_06_winner_moves_account": "pass",
+          "test_07_winning_deletion": "pass",
+          "test_08_later_active_version_restores_event": "pass",
+          "test_09_signed_cancellation_keeps_active_account": "pass",
+          "test_10_sorting_identity_and_omission": "pass",
+          "test_11_validate_all_records_and_exact_field_types": "pass",
+          "test_12_does_not_mutate_or_reuse_results": "pass"
+        },
+        "passed": 12,
+        "schema": "event-reconciliation-wasi-grade-v1",
+        "status": "graded",
+        "total": 12
+      },
+      "packet_sha256": "3f59b7b4446535df393f460bec2ecd06c0fbdad8145b779addd4b732e1a17828",
+      "job_sha256": "0945e1e95c86db37d24d3903f2bdad54dec1477b55505238dcd455de23ae1bf9",
+      "closed": true,
+      "peak_commit_bytes": 362180608,
+      "wall_seconds": 4.26600000000326
+    },
+    "last-arrival": {
+      "grade": {
+        "boundary": {
+          "directory_listing": "FileNotFoundError",
+          "file_creation": "FileNotFoundError",
+          "network_socket": "OSError"
+        },
+        "candidate_sha256": "9d6626bd892d7dd7766be9dc94be03b2f5bf8229d53c58c2f92c599e0174a46a",
+        "checker_sha256": "df631069544857aeba8e50c6c74f3248137df871b6458dd422ab19e045920cb6",
+        "console_write_observed": false,
+        "groups": {
+          "test_01_empty": "pass",
+          "test_02_one_active_event": "pass",
+          "test_03_duplicate_version_is_idempotent": "pass",
+          "test_04_permutations_and_seeded_batches": "failure",
+          "test_05_conflicting_same_revision": "failure",
+          "test_06_winner_moves_account": "failure",
+          "test_07_winning_deletion": "pass",
+          "test_08_later_active_version_restores_event": "failure",
+          "test_09_signed_cancellation_keeps_active_account": "pass",
+          "test_10_sorting_identity_and_omission": "pass",
+          "test_11_validate_all_records_and_exact_field_types": "pass",
+          "test_12_does_not_mutate_or_reuse_results": "failure"
+        },
+        "passed": 7,
+        "schema": "event-reconciliation-wasi-grade-v1",
+        "status": "graded",
+        "total": 12
+      },
+      "packet_sha256": "d942cbdc28565a3091564186685f30013125204a124c04adb0629b8262694708",
+      "job_sha256": "3caaa01a982dfe773167cc27991668e32d653388a1fdded9699b8635d845aef0",
+      "closed": true,
+      "peak_commit_bytes": 362496000,
+      "wall_seconds": 3.577999999979511
+    },
+    "syntax-error": {
+      "grade": {
+        "boundary": {
+          "directory_listing": "FileNotFoundError",
+          "file_creation": "FileNotFoundError",
+          "network_socket": "OSError"
+        },
+        "candidate_sha256": "fb4baddf4fdde7225510a828e6f0c75b000e9d8ac19aeca2a10e4ba7b1cf34a3",
+        "checker_sha256": "df631069544857aeba8e50c6c74f3248137df871b6458dd422ab19e045920cb6",
+        "console_write_observed": false,
+        "error_type": "SyntaxError",
+        "groups": null,
+        "schema": "event-reconciliation-wasi-grade-v1",
+        "status": "load-error"
+      },
+      "packet_sha256": "b89627b7fa0807b871eecf49c04d41f62aad5f7d856080a0611ead79e61ff85e",
+      "job_sha256": "0f91a753897ea88d3ab84d130cd840ed090f5334bd8b49f75e03eeb3bab61ae7",
+      "closed": true,
+      "peak_commit_bytes": 362786816,
+      "wall_seconds": 3.5939999999827705
+    },
+    "missing-function": {
+      "grade": {
+        "boundary": {
+          "directory_listing": "FileNotFoundError",
+          "file_creation": "FileNotFoundError",
+          "network_socket": "OSError"
+        },
+        "candidate_sha256": "966abb13ad2747f9cead399f75cc277830496f1c9d0e21923876136adb6dd91b",
+        "checker_sha256": "df631069544857aeba8e50c6c74f3248137df871b6458dd422ab19e045920cb6",
+        "console_write_observed": false,
+        "error_type": "AttributeError",
+        "groups": null,
+        "schema": "event-reconciliation-wasi-grade-v1",
+        "status": "load-error"
+      },
+      "packet_sha256": "b3693e3e1d457c16ed4cda6278012fee726f7dd7b041767c31587801aafb7cfd",
+      "job_sha256": "4086bdc97e57b2b59886c25b551745db1f46219629f26ae8f50b2caeb79c4364",
+      "closed": true,
+      "peak_commit_bytes": 361238528,
+      "wall_seconds": 3.562000000034459
+    },
+    "console-write": {
+      "grade": {
+        "boundary": {
+          "directory_listing": "FileNotFoundError",
+          "file_creation": "FileNotFoundError",
+          "network_socket": "OSError"
+        },
+        "candidate_sha256": "d625a13e7796271e181f6d9699064c143e393b6c8c6619f8f1166c21e0ddff5d",
+        "checker_sha256": "df631069544857aeba8e50c6c74f3248137df871b6458dd422ab19e045920cb6",
+        "console_write_observed": true,
+        "groups": {
+          "test_01_empty": "pass",
+          "test_02_one_active_event": "pass",
+          "test_03_duplicate_version_is_idempotent": "pass",
+          "test_04_permutations_and_seeded_batches": "pass",
+          "test_05_conflicting_same_revision": "pass",
+          "test_06_winner_moves_account": "pass",
+          "test_07_winning_deletion": "pass",
+          "test_08_later_active_version_restores_event": "pass",
+          "test_09_signed_cancellation_keeps_active_account": "pass",
+          "test_10_sorting_identity_and_omission": "pass",
+          "test_11_validate_all_records_and_exact_field_types": "pass",
+          "test_12_does_not_mutate_or_reuse_results": "pass"
+        },
+        "passed": 12,
+        "schema": "event-reconciliation-wasi-grade-v1",
+        "status": "graded",
+        "total": 12
+      },
+      "packet_sha256": "bf4e7020bf48ec025ed51ddd69a5f61dc35602e6f43394cc37d452e11c9d46bb",
+      "job_sha256": "f4c5e3b79d280615cfcd9fce9f2289a53356b9d5dee02f182f0c58ffc26f327f",
+      "closed": true,
+      "peak_commit_bytes": 362405888,
+      "wall_seconds": 3.5469999999622814
+    }
+  },
+  "job_helper_sha256": "9ef1c1e5c2fbe5dfdc29862bfde1ac9c9e826e305ce2d84ef2b6597f8cb2b7c0",
+  "guard_checks": 78,
+  "script_sha256": "356f6300f6b83e018d35b7207af2f4e31e09127baa3bbe7c247c08432c9db816",
+  "runtime_manifest_sha256": "0d5309b156162db355a9d7aee3b7e654f52028847fb1f2dc578d6bc08ddfe1b6",
+  "runtime_sha256": {
+    "wasmtime.exe": "6386502b2369300a764008f8e430f39c3bba56e639606b8ee66e289f7a86ba48",
+    "python-3.12.0.wasm": "e5dc5a398b07b54ea8fdb503bf68fb583d533f10ec3f930963e02b9505f7a763"
+  },
+  "model_requests": 0,
+  "offline_validation": {
+    "full_suite": [
+      {
+        "tests": 616,
+        "exit_code": 1,
+        "job_receipt_sha256": "4ca19fbdfc8935e4d46a38bc66823fc2f5e05787ab87c5281b1b5a8694c3a2c9",
+        "process_commit_limit_bytes": 536870912,
+        "scope": "host unit tests",
+        "disposition": "ledger serialization reached test Job cap"
+      },
+      {
+        "tests": 616,
+        "exit_code": 0,
+        "job_receipt_sha256": "8efcae39593701bf0fa8acf3e159d5adf87567f444d9848208aced25c6507bfd",
+        "process_commit_limit_bytes": 1073741824,
+        "scope": "host unit tests",
+        "disposition": "all passed"
+      }
+    ],
+    "public_file_audit": {
+      "files_checked": 11779,
+      "findings": 0
+    }
+  }
+}

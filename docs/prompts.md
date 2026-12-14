@@ -1,5 +1,10 @@
 # Prompt log — Local Coding Lab
 
+**15 December · prepare an exact, isolated grade for the pending event reply.**
+Pinned the existing checker and reviewed bytes. Tested the packet through
+actual Windows WASI with five authored inputs and checked that host Python
+refuses candidate execution. [Portable grading receipt](../reports/2026-12-15-event-wasi-packet-controls.md)
+
 **15 December · advance the frozen event benchmark during the HotRod wait.**
 Verified the existing Q4 artifact and the exact rendered prompt. A smaller
 vocabulary-only replay cleared the earlier commit constraint. The weighted

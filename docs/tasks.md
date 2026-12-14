@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**15 December · qualify the portable event grader.**
+The Windows WASI packet passed five authored controls. It separated 12/12
+behavior, a last-arrival defect, syntax and missing-function errors, and
+an otherwise correct implementation that writes to the console. Both native
+observers remain active. [Grade controls](../reports/2026-12-15-event-wasi-packet-controls.md)
+
 **15 December · queue the low-memory event coding control.**
 The installed Qwen3 0.6B Q4 rendered the same 341-token input as Q8.
 Separate bounded Windows renderer and tokenizer Jobs confirmed the full

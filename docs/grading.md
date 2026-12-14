@@ -124,6 +124,16 @@ This correction was made during the 15 October campaign: original results are
 retained, unchanged candidates were rerun, and the report identifies affected
 scores. The positive control includes leading line/block comments.
 
+## WASI event reconciliation
+
+The Windows [event grader](../benchmarks/checks/event-reconciliation-v1/README.md#windows-wasi-grading)
+embeds the exact reviewed Python source and the original twelve-group checker
+in a standard-input packet for pinned WASI Python. Group verdicts, load errors
+and writes to the console have distinct fields. The actual model reply still
+requires the original terminal-delivery check and a source review. The
+[isolated authored controls](../reports/2026-12-15-event-wasi-packet-controls.md) verify the loader, scoring
+and guest isolation before a candidate run.
+
 ## WASI Python inventory diagnostic
 
 One reviewed inventory response was graded in CPython 3.12.0 under

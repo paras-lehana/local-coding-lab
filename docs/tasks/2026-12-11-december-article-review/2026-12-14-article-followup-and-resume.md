@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**15 December · run the event quality controls in Windows WASI.**
+The original checker returned 12/12 on the reference and 7/12 on the
+last-arrival mutant. The packet reports load errors and console writes
+separately. When the exact compact Q4 request completes, review and hash
+its visible source, then use the checked guest. HotRod retains its
+weighted reservation. [Grading procedure and controls](../../../reports/2026-12-15-event-wasi-packet-controls.md)
+
 **15 December · validate Qwen3 Q4 and open the event coding window.**
 The two installed Qwen3 weights share the complete event input token vector.
 The Q4 event observer verified the Tandem retry closed at its commit gate.
