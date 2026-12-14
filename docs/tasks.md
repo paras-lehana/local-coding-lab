@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · offer the compact event test an LFM3 prelaunch window.**
+The exact earlier event packet now has a bounded observer at the unchanged
+4.4375 GiB startup check. LFM3 keeps priority. A disposable Windows process
+proved actual pause and restoration. At 22:34 the compact observer had not
+claimed the weighted slot. [Registration and current limits](../reports/2026-12-14-event-pilot-lfm3-window-registration.md)
+
 **14 December · advance the weighted queue from Bolt to LFM3.** Bolt 74B
 closed before load after 590 checks. Its 4.89 GiB RAM peak stayed below
 8.625 GiB. The LFM3 successor verified the exact terminal receipt and

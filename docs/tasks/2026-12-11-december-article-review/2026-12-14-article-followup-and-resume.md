@@ -2,6 +2,13 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · preserve LFM3's slot and watch for a compact event run.**
+The previous exact Qwen3 CPU case can run only when its own RAM and commit
+checks pass below LFM3's load floor. The disposable Windows restoration
+control passed. The compact observer had zero admissions after 67 samples
+and a 3.93 GiB RAM peak. LFM3 and HotRod remain live in the weighted queue.
+[Scoped observer and proof](../../../reports/2026-12-14-event-pilot-lfm3-window-registration.md)
+
 **Latest 14 December · Bolt closes and LFM3 begins checking admission.**
 Bolt 74B vision closed before load after 590 samples with a 4.89 GiB RAM
 peak against 8.625 GiB required. LFM3 verified the receipt and started the

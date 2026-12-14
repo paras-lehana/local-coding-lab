@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-14",
+  "scope": "Conditional repeat of the exact event reconciliation prompt in the LFM3 prelaunch interval",
+  "fixture_id": "event-reconciliation-v1",
+  "registered_plan_sha256": "df144f2c4af5108f45102a6dc4602b744903886e1a63be334aebf8742ffb649f",
+  "registered_operator_sha256": "a7a6c4172f9e243bc5956285c9c07b0ab6e930e5a2e13d81f65268824013c83d",
+  "waiting_receipt_sha256": "41119277237524c8e54fc17a4e5e6073b093bdb7927b1fc8ad3edf8b8bf975de",
+  "authored_preflight_sha256": "660cf1b4c4d495de14b2dbbd0ff2328db297eca92a0861ddd7aa42afc14471d3",
+  "verified_bolt_lfm3_handoff_sha256": "2b7c5a836f10063e0bb38fea7c384dd521752afd12115b0b247e597410ad8b13",
+  "prior_event_plan_sha256": "bf2d23e063cda1436ccdf755ae66b28189c02acc1b315113e4ac666f9fc283f4",
+  "prior_event_terminal_sha256": "95dfe6fb76f4ac36ff52725e7323c0eef11325dce164c7aeb71916d1b29af7f5",
+  "prior_event_peak_available_ram_gib": 4.320461273193359,
+  "configuration_pins": {
+    "frozen_prompt_sha256": "949c7af8f9fee9714c28bb12a3a3896e1aff2c498767ddc58168ed2c6b2e3618",
+    "cpu_profile_sha256": "262e9524248b61547c04278a7a369eca214d8fe8604c721087dee4e51a34eadc"
+  },
+  "observed_settings": {
+    "case_deadline_seconds": 90,
+    "maximum_output_tokens": 1024,
+    "job_deadline_seconds": 180,
+    "minimum_available_ram_gib": 4.25,
+    "yield_at_ram_gib": 4.875,
+    "additional_spawn_headroom_bytes": 201326592,
+    "compact_commit_load_floor_gib": 13.0,
+    "compact_commit_stop_floor_gib": 12.0,
+    "lfm3_priority_load_floor_gib": 5.25,
+    "disk_floor_gib": 12.5,
+    "compact_spawn_entry_gib": 4.4375
+  },
+  "archived_bolt_samples_within_compact_subset": 31,
+  "authored_gate_controls": 5,
+  "authored_restoration_controls": 2,
+  "disposable_windows_observer": {
+    "preflight_error_receipt_sha256": "95d3055c2afa02c4e49df2d76c9456d99e999909dc866b36acbf32adad5bef86",
+    "recovered_receipt_sha256": "94e3a5b98b49a53fb1496a2fa0368ae8d4bd759578cff3b341f509be4f8ebb5c",
+    "higher_priority_sample_refused": true,
+    "closed_owned_job": true,
+    "duration_seconds": 3.8290000000270084,
+    "peak_owned_job_bytes": 56848384,
+    "stopped_heartbeats": 3,
+    "resumed_heartbeats": 4
+  },
+  "progress_when_checked": {
+    "checked_at_windows_local": "2026-12-14T22:34:43.144410+05:30",
+    "compact_samples": 67,
+    "compact_eligible_samples": 0,
+    "peak_compact_available_ram_gib": 3.9261932373046875,
+    "compact_lease_created": false,
+    "native_requests": 0
+  }
+}

@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue the compact event case during the LFM3 wait.**
+The owner requested continuous work with the apps open. Checked the exact
+native watcher identities, retained the compact case and resource limits,
+and witnessed pause-and-resume behavior on a disposable Windows process.
+The compact observer waits for two qualifying samples before claiming a
+work interval. [Measured controls and registration](../reports/2026-12-14-event-pilot-lfm3-window-registration.md)
+
 **14 December · preserve the closed Bolt window and advance LFM3.** The
 live observer completed its Bolt reservation with zero loads. Verified
 its exact terminal receipt and the next observer's first admission sample.
