@@ -1,0 +1,60 @@
+{
+  "observed_at": "2026-12-14T02:21:30.159069+00:00",
+  "closed_predecessors": {
+    "qwen4-12k": {
+      "outcome": "capacity-deferred",
+      "receipt_sha256": "8a1504caf0cf687fe710c62b007245f1742484f309a448d90404b82b53d97c07",
+      "native_closures": {}
+    },
+    "compact-4k": {
+      "outcome": "capacity-deferred",
+      "receipt_sha256": "61047b0df3a5629247c29c23a0dd8f5ce6dcdc137afd50329dc2be76584093d7",
+      "native_closures": {}
+    }
+  },
+  "qwen4_cache_arms": {
+    "cp4-spacing1024": {
+      "samples": 478,
+      "eligible": 0,
+      "maximum_available_ram_gib": 4.128711700439453,
+      "minimum_available_ram_gib": 2.7237319946289062,
+      "latest_available_ram_gib": 3.1444358825683594,
+      "native_started": false,
+      "disposition": "capacity-deferred",
+      "full_admission_log_sha256": "c61cdac575d09758ca634f92dad2c08b0d8cacd0fa49cdeec45062768f2b96db"
+    },
+    "cp0-current-control": {
+      "samples": 478,
+      "eligible": 0,
+      "maximum_available_ram_gib": 4.159023284912109,
+      "minimum_available_ram_gib": 2.4747581481933594,
+      "latest_available_ram_gib": 3.1630477905273438,
+      "native_started": false,
+      "disposition": "capacity-deferred",
+      "full_admission_log_sha256": "99f9aaf79d76778bed324de1bca81ad5f40c373609a86545f9a54a1bb08f2c08"
+    }
+  },
+  "lfm3_handoff_sha256": "0998cbe023669ce3714d2890bf2d63bf5726df1e22b1c15dc1f65a2d5c43efb6",
+  "lfm3_waiting_ticket_sha256": "40af57e2dab7f2a741ed6ca5bd20aecb7db94a16e264c724edd00acdf874b870",
+  "lfm3_job_order": [
+    "qad-awake",
+    "QAD-Q4_0",
+    "Q4_K_M",
+    "Q6_K"
+  ],
+  "lfm3_admission_gates": {
+    "ram_gib": 5.25,
+    "commit_gib": 12,
+    "idle_vram_guard_mib": 1024,
+    "disk_bytes": 13421772800,
+    "running_ram_stop_gib": 3,
+    "resident_cap_gib": 1.25
+  },
+  "lfm3_live_admission_prefix": {
+    "samples": 4,
+    "eligible": 0,
+    "maximum_available_ram_gib": 3.5309371948242188,
+    "minimum_available_ram_gib": 3.1797218322753906,
+    "latest_available_ram_gib": 3.480609893798828
+  }
+}

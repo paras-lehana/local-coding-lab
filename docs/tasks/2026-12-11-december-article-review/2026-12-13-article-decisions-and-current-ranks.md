@@ -1,5 +1,11 @@
 # December articles, current leaders and next experiments
 
+**14 December · the native queue has advanced to LFM3.**
+The two Qwen4 12K checkpoint arms closed before load after **478**
+samples each. The LFM3 observer verified the terminal records and
+started collecting fresh QAD awake admission samples.
+[Verified handoff and active load floor](../../../reports/2026-12-14-qwen4-cache-to-lfm3-verified-release.json)
+
 **14 December · confirm coding behavior with real timers and qualify the lighter pre-lease scan.**
 Flint's original IQ3 answer passed **3/3** settlement checks and Qwen4
 CPU Q4 passed **1/3**. Coder 14B and Qwen3 8B passed **0/3**. This preserves
@@ -171,8 +177,8 @@ artifact check. [Experiment table](../../experiment-matrix.md)
 | Order | Status and next pass condition |
 |---|---|
 | 1 | Qwen4 Continue reached the end of its admission window after 597 samples, with 4.04 GiB peak against 7 GiB needed. The changed-rule reread and the separate second-save exercise remain open. [Live admission receipt](../../../reports/2026-12-14-compact-q4-output-closeout-and-qwen4-editor-admission.json) |
-| 2 | Qwen4's four-checkpoint 12,267-token arm deferred before load. The zero-checkpoint control is sampling. Both hold q8 K/V and a 16K slot fixed and require 10 GiB to load. [Exact conditions](../../../reports/2026-12-13-qwen4-12267-after-editor-registration.md) · [Live transition](../../../reports/2026-12-14-qwen4-cache-first-arm-deferred-and-control-sampling.json) |
-| 3 | LFM3's original eight awake and twelve tool/file requests follow Qwen4. Its load floor is 5.25 GiB. [Live handoff](../../../reports/2026-12-13-lfm3-after-current-qwen4-cache-registration.md) |
+| 2 | Qwen4's four-checkpoint 12,267-token arm deferred before load. The zero-checkpoint control also deferred. Both hold q8 K/V and a 16K slot fixed and require 10 GiB to load. [Exact conditions](../../../reports/2026-12-13-qwen4-12267-after-editor-registration.md) · [Live transition](../../../reports/2026-12-14-qwen4-cache-first-arm-deferred-and-control-sampling.json) |
+| 3 | LFM3's original eight awake and twelve tool/file requests follow Qwen4. QAD awake is sampling at the 5.25 GiB floor. [Live handoff](../../../reports/2026-12-13-lfm3-after-current-qwen4-cache-registration.md) |
 | 3a | The matched QAD invoice formats follow the LFM3 file runs. Require a stopped response, exact file names, behavior and shared helper use. [Live registration](../../../reports/2026-12-14-lfm3-qad-invoice-format-registration.json) |
 | 4 | Compact Qwen remains open for the 4,096-output TypeScript and JavaScript pair and the 36 occupied-context requests. The current output replay's admission window closed below 6 GiB. [Closeout](../../../reports/2026-12-14-compact-q4-output-closeout-and-qwen4-editor-admission.json) |
 | 5 | Higher Qwen4 precision, conventional/compact Inkling and Bonsai pack variants await space. Use a fixed lookup and drafting off first. Compare source grounding, failed-read recovery, Hindi literals, executable code and the saved diff. Test MTP separately. |

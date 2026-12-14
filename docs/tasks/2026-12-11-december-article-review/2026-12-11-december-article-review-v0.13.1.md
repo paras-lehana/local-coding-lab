@@ -1,5 +1,11 @@
 # December article review and experiment decisions
 
+**14 December · the native queue has advanced to LFM3.**
+The two Qwen4 12K checkpoint arms closed before load after **478**
+samples each. The LFM3 observer verified the terminal records and
+started collecting fresh QAD awake admission samples.
+[Verified handoff and active load floor](../../../reports/2026-12-14-qwen4-cache-to-lfm3-verified-release.json)
+
 **14 December · confirm coding behavior with real timers and qualify the lighter pre-lease scan.**
 Flint's original IQ3 answer passed **3/3** settlement checks and Qwen4
 CPU Q4 passed **1/3**. Coder 14B and Qwen3 8B passed **0/3**. This preserves

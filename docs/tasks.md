@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · advance the native queue to LFM3.**
+Both Qwen4 12,267-token cache arms closed before load. Each had **478**
+samples. The four-checkpoint arm peaked at **4.13 GiB** and the zero-checkpoint
+control at **4.16 GiB**, below the **10 GiB** floor. The exact LFM3
+successor accepted both closure receipts and started QAD awake sampling
+at the **5.25 GiB** floor. All four initial samples were below admission.
+[Verified serial handoff](../reports/2026-12-14-qwen4-cache-to-lfm3-verified-release.json)
+
 **14 December · verify rollback sources for the next Qwen4 quant sweep.**
 All three potential donor artifacts matched pinned publisher sizes and LFS
 SHA-256 values. Read a bounded **4 KiB** from each remote restore URL and
